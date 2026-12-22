@@ -14,7 +14,8 @@ fn stats() -> [&'static str; 6] {
     [tr("Attack"), tr("Defence"), tr("Potions"), tr("Health"), tr("Stamina"), tr("Magic")]
 }
 
-fn tick(ui: &mut Ui, cx: &mut GameCtx, line: &str, name: &str) {
+/// A tick box, with its name beside it when `shown`.
+fn tick(ui: &mut Ui, cx: &mut GameCtx, line: &str, name: &str, shown: bool) {
     let p = format!("/{line}");
     let Some(have) = cx.int(&p) else {
         ui.label("");
@@ -22,7 +23,8 @@ fn tick(ui: &mut Ui, cx: &mut GameCtx, line: &str, name: &str) {
     };
     let was = have > 0;
     let mut on = was;
-    let r = ui.add_enabled(cx.can_edit(&p), egui::Checkbox::without_text(&mut on));
+    let text = if shown { name } else { "" };
+    let r = ui.add_enabled(cx.can_edit(&p), egui::Checkbox::new(&mut on, text));
     r.widget_info(|| egui::WidgetInfo::selected(egui::WidgetType::Checkbox, true, on, name));
     if on != was {
         cx.set(&p, json!(i64::from(on)));
@@ -47,11 +49,9 @@ fn number(ui: &mut Ui, cx: &mut GameCtx, line: &str, name: &str, most: Option<i6
 /// A tick for each `(line, name)`, in as many columns as fit.
 fn ticks(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, String)]) {
     row_columns(ui, 210.0, rows.len(), |ui, range, col| {
-        egui::Grid::new((id, col)).num_columns(2).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
+        ui.push_id((id, col), |ui| {
             for (line, name) in &rows[range] {
-                tick(ui, cx, line, name);
-                ui.label(name.as_str()); // i18n-ok: a name of the game
-                ui.end_row();
+                tick(ui, cx, line, name, true);
             }
         });
     });
@@ -75,7 +75,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             for (i, stat) in stats().into_iter().enumerate() {
                 ui.label(stat); // i18n-ok: translated above
                 number(ui, cx, &carried(LEVELS[i]), &format!("{stat}, {}", tr("Level")), None);
-                tick(ui, cx, &carried(RELICS[i]), &format!("{stat}, {}", tr("Hero relic")));
+                tick(ui, cx, &carried(RELICS[i]), &format!("{stat}, {}", tr("Hero relic")), false);
                 ui.end_row();
             }
         });

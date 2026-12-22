@@ -1436,12 +1436,6 @@ Experience in this level
 Fifth fighter
 = Пятый боец
 
-Fifth fighter, save slot 2
-= Пятый боец, сохранение 2
-
-Fifth fighter, save slot 3
-= Пятый боец, сохранение 3
-
 Fines paid
 = Уплачено штрафов
 
@@ -1588,12 +1582,6 @@ Service visits
 
 Sixth fighter
 = Шестой боец
-
-Sixth fighter, save slot 2
-= Шестой боец, сохранение 2
-
-Sixth fighter, save slot 3
-= Шестой боец, сохранение 3
 
 Throwing knives
 = Метательные ножи
@@ -6252,24 +6240,6 @@ Kept credits
 Known
 = Открыта
 
-Kunio
-= Кунио
-
-Kunio, save slot 2
-= Кунио, сохранение 2
-
-Kunio, save slot 3
-= Кунио, сохранение 3
-
-Kyoko
-= Кёко
-
-Kyoko, save slot 2
-= Кёко, сохранение 2
-
-Kyoko, save slot 3
-= Кёко, сохранение 3
-
 Laminator
 = Laminator
 
@@ -6305,15 +6275,6 @@ Materials in storage
 
 Metal tube
 = Metal tube
-
-Misako
-= Мисако
-
-Misako, save slot 2
-= Мисако, сохранение 2
-
-Misako, save slot 3
-= Мисако, сохранение 3
 
 Mouse ball
 = Mouse ball
@@ -6368,15 +6329,6 @@ Resurrect
 
 Rift keys
 = Ключи разлома
-
-Riki
-= Рики
-
-Riki, save slot 2
-= Рики, сохранение 2
-
-Riki, save slot 3
-= Рики, сохранение 3
 
 Roulette wheel
 = Roulette wheel
@@ -12021,8 +11973,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 6 Pale Ore
 = 6 Pale Ore
 
-<n>.sav: your money; the map, mount and play time are shown for reference. Characters and items are kept in the game's own records after the save's properties and are left as they are.
-= <n>.sav: ваши деньги; карта, транспорт и время игры показаны для справки. Персонажи и предметы хранятся в собственных записях игры после свойств сохранения и остаются как есть.
+<n>.sav, one file per save. Your money and play time. Close the game first.
+= <n>.sav, по файлу на сохранение. Деньги и время игры. Сначала закройте игру.
 
 <number>.save in the Ubisoft Connect savegames folder (game 1875 or 1957). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is.
 = <number>.save в папке сохранений Ubisoft Connect (игра 1875 или 1957). Сохранение расшифровывается, распаковывается и упаковывается обратно с проверками блоков; аккаунт, которому оно принадлежит, сохраняется. Сначала закройте игру и отключите облачные сохранения в Ubisoft Connect, иначе старое сохранение может вернуться. Сохранение заканчивается 4-байтовым значением, которое пока не изучено и остаётся как есть.
@@ -13370,9 +13322,6 @@ Chalk pouch
 Challenges
 = Испытания
 
-Challenges (rank 0 to 10)
-= Испытания (ранг от 0 до 10)
-
 Change to
 = Изменить на
 
@@ -13759,9 +13708,6 @@ Crazy Dave's shop (1 = bought)
 
 Creature
 = Существо
-
-Credits (info line)
-= Кредиты (информационная строка)
 
 Credits and clock
 = Кредиты и часы
@@ -14520,9 +14466,6 @@ Every variable in the save, named by the game's own names, is in the Tree under 
 
 Everyone to S++
 = Всем ранг S++
-
-Everything else (ships, stations, wares) is in the Tree.
-= Всё остальное (корабли, станции, товары) находится в Дереве.
 
 Exchange points
 = Очки обмена
@@ -15863,9 +15806,6 @@ Items (ids)
 
 Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them — change one and check it in the game.
 = Предметы, которые есть в штабе, по номеру предмета в игре (перечислены только имеющиеся). Среди них элерий, сплавы и Meld — измените значение и проверьте в игре.
-
-Items HQ holds, by the game's template name.
-= Предметы, которые есть в штабе, по имени шаблона в игре.
 
 Items and currencies
 = Предметы и валюты
@@ -18428,8 +18368,8 @@ Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all)
 Skills learned: {0} of 21
 = Изучено навыков: {0} из 21
 
-Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed
-= Навыки — от 0 до 8, атрибуты — от 0 до 10. Навык можно развить только до его собственного предела, поэтому если поднять здесь уровень выше того, чего мог бы достичь член экипажа, он сохранится как введён
+Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed.
+= Навыки — от 0 до 8, атрибуты — от 0 до 10. Навык можно развить только до его собственного предела, поэтому если поднять здесь уровень выше того, чего мог бы достичь член экипажа, он сохранится как введён.
 
 Skills run 0–100.
 = Навыки — от 0 до 100.
@@ -20089,8 +20029,8 @@ Waypoints
 Weaken minions
 = Ослабить приспешников
 
-Weapon elements (fusion materials you own)
-= Элементы оружия (имеющиеся у вас материалы слияния)
+Weapon elements
+= Элементы оружия
 
 Weapon parts
 = Детали оружия
@@ -20809,8 +20749,8 @@ Whole Dog gem
 Whole Dog key
 = Ключ Whole Dog
 
-<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. The save is an Unreal file holding the whole character as JSON text; it is opened and written back as that string. Close the game first.
-= <id>-<n>-CharacterData.sav в %LOCALAPPDATA%\Frontiers\Saved\SaveGames. Сохранение — файл Unreal, содержащий всего персонажа в виде текста JSON; он открывается и записывается обратно как эта строка. Сначала закройте игру.
+<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. Close the game first.
+= <id>-<n>-CharacterData.sav в %LOCALAPPDATA%\Frontiers\Saved\SaveGames. Сначала закройте игру.
 
 GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs. Close the game first.
 = GameUnlocks.dat в Documents\Streets of Rogue\CloudData. Самородки покупают разблокировки; каждый агент, предмет, черта и этаж указаны с отметкой, разблокированы ли они, и со стоимостью. Сначала закройте игру.
@@ -24647,8 +24587,8 @@ Doctors
 Enemies killed unseen
 = Врагов убито незамеченными
 
-SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are marked complete (true or false).
-= SaveData.xml из %APPDATA%\ToothAndTail. Какие миссии кампании отмечены как пройденные (true или false).
+SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are complete.
+= SaveData.xml из %APPDATA%\ToothAndTail. Какие миссии кампании отмечены как пройденные.
 
 Campaign missions
 = Миссии кампании
@@ -25004,8 +24944,8 @@ Equipment maximum health
 Highest difficulty
 = Наивысшая сложность
 
-LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames (Unreal GVAS). The best rating, best time and number of completions of every mission and mode. Close the game first.
-= LevelStats.sav из %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames (Unreal GVAS). Лучший рейтинг, лучшее время и число прохождений каждой миссии и режима. Сначала закройте игру.
+LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames. The best rating, best time and number of completions of every mission and mode. Close the game first.
+= LevelStats.sav из %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Лучший рейтинг, лучшее время и число прохождений каждой миссии и режима. Сначала закройте игру.
 
 Best rating
 = Лучший рейтинг
@@ -31033,17 +30973,14 @@ Close the game first. The save is decrypted with your Steam account number and e
 Close the game first. The stream cipher and the word checksum are written again. Officers are shown by their number in the save, not by name.
 = Сначала закройте игру. Потоковый шифр и контрольная сумма по словам записываются заново. Офицеры отображаются по их номеру в сохранении, а не по имени.
 
-Crafting materials (you own)
-= Материалы для крафта (имеющиеся)
-
 Dojo
 = Додзё
 
 Musou
 = Musou
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each of the nine campaign slots in use; every encrypted block and its seed are handled.
-= SAVEDATA.BIN из Documents\KoeiTecmo\WARRIORS ALL-STARS\Savedata. Золото и материалы, имеющиеся в каждом из девяти используемых слотов кампании; все зашифрованные блоки и их ключи обрабатываются.
+SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each campaign slot in use. Close the game first.
+= SAVEDATA.BIN из Documents\KoeiTecmo\WARRIORS ALL-STARS\Savedata. Золото и материалы в каждом используемом слоте кампании. Сначала закройте игру.
 
 SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS OROCHI 3 Ultimate\\SAVEDATA. Growth Points, Gems, each officer's Health, Musou, Attack, Defense and Speed, and the weapon attribute orbs and crafting materials you own.
 = SAVEDATA.BIN из Documents\KoeiTecmo\WARRIORS OROCHI 3 Ultimate\SAVEDATA. Очки роста, самоцветы, здоровье, Musou, атака, защита и скорость каждого офицера, а также имеющиеся сферы атрибутов оружия и материалы для крафта.
@@ -31054,35 +30991,8 @@ SAVEDATA00.BIN from Documents\\KoeiTecmo\\SAMURAI WARRIORS 5\\Savedata (made in 
 Shared skill points
 = Общие очки навыков
 
-Slot 1: materials
-= Слот 1: материалы
-
-Slot 2: materials
-= Слот 2: материалы
-
-Slot 3: materials
-= Слот 3: материалы
-
-Slot 4: materials
-= Слот 4: материалы
-
-Slot 5: materials
-= Слот 5: материалы
-
-Slot 6: materials
-= Слот 6: материалы
-
-Slot 7: materials
-= Слот 7: материалы
-
-Slot 8: materials
-= Слот 8: материалы
-
 Slot 9
 = Слот 9
-
-Slot 9: materials
-= Слот 9: материалы
 
 Stock EXP
 = Запас опыта
@@ -31093,8 +31003,8 @@ Stock weapon mastery
 The save is plain data with no checksum. Close the game first. Officers, orbs and materials are shown by their number in the save, not by name; only orbs and materials you own are listed.
 = Сохранение содержит обычные данные без контрольной суммы. Сначала закройте игру. Офицеры, сферы и материалы отображаются по их номеру в сохранении, а не по названию; перечислены только имеющиеся сферы и материалы.
 
-Weapon attribute orbs (fusion materials you own)
-= Сферы атрибутов оружия (имеющиеся материалы для слияния)
+Weapon attribute orbs
+= Сферы атрибутов оружия
 
 save.dat from Documents\\KOEI\\Samurai Warriors 2 (the original 2008 release). Money and the stored stats of each unlocked officer; the checksum is handled.
 = save.dat из Documents\KOEI\Samurai Warriors 2 (оригинальный релиз 2008 года). Деньги и сохранённые характеристики каждого открытого офицера; контрольная сумма обрабатывается.
@@ -31134,8 +31044,8 @@ Times cheated
 Times wasted
 = Раз убит
 
-An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
-= Профиль SPT (user/profiles/<id>.json), обычный файл JSON. Уровень и опыт вашего PMC, навыки, репутация у торговцев, здоровье и пачки рублей, долларов и евро в вашем хранилище.
+An SPT profile (user/profiles/<id>.json), with your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
+= Профиль SPT (user/profiles/<id>.json). Уровень и опыт вашего PMC, навыки, репутация у торговцев, здоровье и пачки рублей, долларов и евро в вашем хранилище.
 
 Currency stacks
 = Пачки валюты
@@ -45888,8 +45798,8 @@ Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Reve
 
 # data/games/slay-the-spire-*.toml (preferences screens)
 
-STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Close the game first.
-= STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect или STSDataWatcher из папки preferences игры (обычный JSON; числа хранятся как текст). Самое высокое открытое Вознесение, победы и поражения, серии побед, пройденные этажи и время игры. Сначала закройте игру.
+STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder. The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Close the game first.
+= STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect или STSDataWatcher из папки preferences игры. Самое высокое открытое Вознесение, победы и поражения, серии побед, пройденные этажи и время игры. Сначала закройте игру.
 
 Highest Ascension unlocked
 = Самое высокое открытое Вознесение
@@ -45918,8 +45828,8 @@ Best Daily Climb score
 Fastest victory (seconds)
 = Самая быстрая победа (секунды)
 
-STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Close the game first.
-= STSUnlockProgress из папки preferences игры (обычный JSON; числа хранятся как текст). Уровень открытия каждого персонажа, а также прогресс и стоимость до следующего открытия. Сначала закройте игру.
+STSUnlockProgress from the game's preferences folder. Each character's unlock level and the progress and cost towards the next unlock. Close the game first.
+= STSUnlockProgress из папки preferences игры. Уровень открытия каждого персонажа, а также прогресс и стоимость до следующего открытия. Сначала закройте игру.
 
 Ironclad unlock level
 = Уровень открытия Ironclad
@@ -47416,17 +47326,11 @@ Neon EXP
 Sophia EXP
 = Опыт: София
 
-slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills.
-= slot_01.sav и другие сохранения в Документы\My Games\Secret of Mana. Деньги, отряд, предметы и навыки оружия и магии.
+slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills. Each skill level takes 100 points.
+= slot_01.sav и другие сохранения в Документы\My Games\Secret of Mana. Деньги, отряд, предметы и навыки оружия и магии. Каждый уровень навыка требует 100 очков.
 
 Game screen: money, each hero's experience, HP and MP, the healing items, and the weapon and magic skills
 = Экран игры: деньги, опыт, ОЗ и ОМ каждого героя, лечебные предметы и навыки оружия и магии
-
-Weapon skills (100 per level)
-= Навыки оружия (100 на уровень)
-
-Magic (100 per level)
-= Магия (100 на уровень)
 
 Royal Jam
 = Маточное молочко
@@ -48210,9 +48114,6 @@ Bonding XP
 
 Dirt
 = Грязь
-
-Weapon condition (0 like new, 1 worn out)
-= Состояние оружия (0 как новое, 1 изношено)
 
 Wear
 = Износ
@@ -49717,8 +49618,8 @@ Adds one copy of every card and leader you don't own yet.
 Counts stop at the most one stack holds. Quest items and things that don't stack are shown only.
 = Количество ограничено размером стопки. Предметы заданий и всё, что не складывается в стопки, только показаны.
 
-Each piece's condition, up to 100. A ✓ marks what Geralt has equipped.
-= Состояние каждого предмета, до 100. Значок ✓ отмечает то, что надето на Геральте.
+Each piece's condition, up to 100. A * marks what Geralt has equipped.
+= Состояние каждого предмета, до 100. Значок * отмечает то, что надето на Геральте.
 
 Gwent cards
 = Карты для гвинта
@@ -54538,3 +54439,84 @@ Chaingun rounds
 
 Shurikens
 = Сюрикены
+
+Barricaded Suspects
+= Забаррикадированные подозреваемые
+
+Active Shooter
+= Активный стрелок
+
+Bomb Threat
+= Угроза взрыва
+
+Hostage Rescue
+= Спасение заложников
+
+Raid
+= Рейд
+
+Mission {0}
+= Миссия {0}
+
+Plane {0}
+= Самолёт {0}
+
+Crew member {0}
+= Сотрудник {0}
+
+Weapon condition
+= Состояние оружия
+
+Stars to spend (solo)
+= Доступные звёзды (соло)
+
+Fighters, save slot 1
+= Бойцы, сохранение 1
+
+Fighters, save slot 2
+= Бойцы, сохранение 2
+
+Fighters, save slot 3
+= Бойцы, сохранение 3
+
+Inventory slot {0}
+= Слот инвентаря {0}
+
+Corral {0}
+= Загон {0}
+
+Coop {0}
+= Курятник {0}
+
+Garden {0}
+= Огород {0}
+
+Silo {0}
+= Бункер {0}
+
+Progress to the next level
+= Прогресс до следующего уровня
+
+Skill points that can be taken back
+= Очки навыков, которые можно вернуть
+
+Lowest difficulty played
+= Самая низкая сложность за игру
+
+Tower {0}
+= Башня {0}
+
+Championship {0}
+= Чемпионат {0}
+
+Your faction's account
+= Счёт вашей фракции
+
+Ships, stations and wares are in the Advanced tab.
+= Корабли, станции и товары — на вкладке «Дополнительно».
+
+What the Avenger has in storage.
+= Что лежит на складе «Мстителя».
+
+Class {0}
+= Класс {0}

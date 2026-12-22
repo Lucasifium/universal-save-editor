@@ -28,13 +28,13 @@ cols = [
 ]
 only = ["SavedProperties.Save.Career.Episode01", "SavedProperties.Save.Career.Episode02", "SavedProperties.Save.Career.Episode03", "SavedProperties.Save.Career.Episode04", "SavedProperties.Save.Career.Episode05", "SavedProperties.Save.Career.Episode06", "SavedProperties.Save.Career.Episode07", "SavedProperties.Save.Career.Episode08", "SavedProperties.Save.Career.Episode09"]
 names = [
-    ["SavedProperties.Save.Career.Episode01", "#1"],
-    ["SavedProperties.Save.Career.Episode02", "#2"],
-    ["SavedProperties.Save.Career.Episode03", "#3"],
-    ["SavedProperties.Save.Career.Episode04", "#4"],
-    ["SavedProperties.Save.Career.Episode05", "#5"],
-    ["SavedProperties.Save.Career.Episode06", "#6"],
-    ["SavedProperties.Save.Career.Episode07", "#7"],
-    ["SavedProperties.Save.Career.Episode08", "#8"],
-    ["SavedProperties.Save.Career.Episode09", "#9"],
+    ["SavedProperties.Save.Career.Episode01", "District 1"],
+    ["SavedProperties.Save.Career.Episode02", "District 2"],
+    ["SavedProperties.Save.Career.Episode03", "District 3"],
+    ["SavedProperties.Save.Career.Episode04", "District 4"],
+    ["SavedProperties.Save.Career.Episode05", "District 5"],
+    ["SavedProperties.Save.Career.Episode06", "District 6"],
+    ["SavedProperties.Save.Career.Episode07", "District 7"],
+    ["SavedProperties.Save.Career.Episode08", "District 8"],
+    ["SavedProperties.Save.Career.Episode09", "District 9"],
 ]

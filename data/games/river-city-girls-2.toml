@@ -15,108 +15,12 @@ rows = [
 ]
 
 [[sections]]
-title = "Misako"
-rows = [
-    ["Money", "/Slots/0/m_allCharacterData/0/Money"],
-    ["Total experience", "/Slots/0/m_allCharacterData/0/XP"],
-    ["Unlocked", "/Slots/0/m_allCharacterData/0/Unlocked"],
-]
-
-[[sections]]
-title = "Kyoko"
-rows = [
-    ["Money", "/Slots/0/m_allCharacterData/1/Money"],
-    ["Total experience", "/Slots/0/m_allCharacterData/1/XP"],
-    ["Unlocked", "/Slots/0/m_allCharacterData/1/Unlocked"],
-]
-
-[[sections]]
-title = "Kunio"
-rows = [
-    ["Money", "/Slots/0/m_allCharacterData/2/Money"],
-    ["Total experience", "/Slots/0/m_allCharacterData/2/XP"],
-    ["Unlocked", "/Slots/0/m_allCharacterData/2/Unlocked"],
-]
-
-[[sections]]
-title = "Riki"
-rows = [
-    ["Money", "/Slots/0/m_allCharacterData/3/Money"],
-    ["Total experience", "/Slots/0/m_allCharacterData/3/XP"],
-    ["Unlocked", "/Slots/0/m_allCharacterData/3/Unlocked"],
-]
-
-[[sections]]
-title = "Fifth fighter"
-rows = [
-    ["Money", "/Slots/0/m_allCharacterData/4/Money"],
-    ["Total experience", "/Slots/0/m_allCharacterData/4/XP"],
-    ["Unlocked", "/Slots/0/m_allCharacterData/4/Unlocked"],
-]
-
-[[sections]]
-title = "Sixth fighter"
-rows = [
-    ["Money", "/Slots/0/m_allCharacterData/5/Money"],
-    ["Total experience", "/Slots/0/m_allCharacterData/5/XP"],
-    ["Unlocked", "/Slots/0/m_allCharacterData/5/Unlocked"],
-]
-
-[[sections]]
 title = "Save slot 2"
 rows = [
     ["Difficulty", "/Slots/1/m_difficulty"],
     ["Day", "/Slots/1/m_day"],
     ["New Game+", "/Slots/1/m_newGamePlus"],
     ["Friendly fire", "/Slots/1/m_friendlyFire"],
-]
-
-[[sections]]
-title = "Misako, save slot 2"
-rows = [
-    ["Money", "/Slots/1/m_allCharacterData/0/Money"],
-    ["Total experience", "/Slots/1/m_allCharacterData/0/XP"],
-    ["Unlocked", "/Slots/1/m_allCharacterData/0/Unlocked"],
-]
-
-[[sections]]
-title = "Kyoko, save slot 2"
-rows = [
-    ["Money", "/Slots/1/m_allCharacterData/1/Money"],
-    ["Total experience", "/Slots/1/m_allCharacterData/1/XP"],
-    ["Unlocked", "/Slots/1/m_allCharacterData/1/Unlocked"],
-]
-
-[[sections]]
-title = "Kunio, save slot 2"
-rows = [
-    ["Money", "/Slots/1/m_allCharacterData/2/Money"],
-    ["Total experience", "/Slots/1/m_allCharacterData/2/XP"],
-    ["Unlocked", "/Slots/1/m_allCharacterData/2/Unlocked"],
-]
-
-[[sections]]
-title = "Riki, save slot 2"
-rows = [
-    ["Money", "/Slots/1/m_allCharacterData/3/Money"],
-    ["Total experience", "/Slots/1/m_allCharacterData/3/XP"],
-    ["Unlocked", "/Slots/1/m_allCharacterData/3/Unlocked"],
-]
-
-[[sections]]
-title = "Fifth fighter, save slot 2"
-rows = [
-    ["Money", "/Slots/1/m_allCharacterData/4/Money"],
-    ["Total experience", "/Slots/1/m_allCharacterData/4/XP"],
-    ["Unlocked", "/Slots/1/m_allCharacterData/4/Unlocked"],
-]
-
-[[sections]]
-title = "Sixth fighter, save slot 2"
-rows = [
-    ["Money", "/Slots/1/m_allCharacterData/5/Money"],
-    ["Total experience", "/Slots/1/m_allCharacterData/5/XP"],
-    ["Unlocked", "/Slots/1/m_allCharacterData/5/Unlocked"],
 ]
 
 [[sections]]
@@ -128,50 +32,56 @@ rows = [
     ["Friendly fire", "/Slots/2/m_friendlyFire"],
 ]
 
-[[sections]]
-title = "Misako, save slot 3"
-rows = [
-    ["Money", "/Slots/2/m_allCharacterData/0/Money"],
-    ["Total experience", "/Slots/2/m_allCharacterData/0/XP"],
-    ["Unlocked", "/Slots/2/m_allCharacterData/0/Unlocked"],
+[[tables]]
+title = "Fighters, save slot 1"
+path = "/Slots/0/m_allCharacterData"
+name = []
+cols = [
+    ["Money", "/Money"],
+    ["Total experience", "/XP"],
+    ["Unlocked", "/Unlocked"],
+]
+names = [
+    ["#1", "Misako"],
+    ["#2", "Kyoko"],
+    ["#3", "Kunio"],
+    ["#4", "Riki"],
+    ["#5", "Fifth fighter"],
+    ["#6", "Sixth fighter"],
 ]
 
-[[sections]]
-title = "Kyoko, save slot 3"
-rows = [
-    ["Money", "/Slots/2/m_allCharacterData/1/Money"],
-    ["Total experience", "/Slots/2/m_allCharacterData/1/XP"],
-    ["Unlocked", "/Slots/2/m_allCharacterData/1/Unlocked"],
+[[tables]]
+title = "Fighters, save slot 2"
+path = "/Slots/1/m_allCharacterData"
+name = []
+cols = [
+    ["Money", "/Money"],
+    ["Total experience", "/XP"],
+    ["Unlocked", "/Unlocked"],
+]
+names = [
+    ["#1", "Misako"],
+    ["#2", "Kyoko"],
+    ["#3", "Kunio"],
+    ["#4", "Riki"],
+    ["#5", "Fifth fighter"],
+    ["#6", "Sixth fighter"],
 ]
 
-[[sections]]
-title = "Kunio, save slot 3"
-rows = [
-    ["Money", "/Slots/2/m_allCharacterData/2/Money"],
-    ["Total experience", "/Slots/2/m_allCharacterData/2/XP"],
-    ["Unlocked", "/Slots/2/m_allCharacterData/2/Unlocked"],
+[[tables]]
+title = "Fighters, save slot 3"
+path = "/Slots/2/m_allCharacterData"
+name = []
+cols = [
+    ["Money", "/Money"],
+    ["Total experience", "/XP"],
+    ["Unlocked", "/Unlocked"],
 ]
-
-[[sections]]
-title = "Riki, save slot 3"
-rows = [
-    ["Money", "/Slots/2/m_allCharacterData/3/Money"],
-    ["Total experience", "/Slots/2/m_allCharacterData/3/XP"],
-    ["Unlocked", "/Slots/2/m_allCharacterData/3/Unlocked"],
-]
-
-[[sections]]
-title = "Fifth fighter, save slot 3"
-rows = [
-    ["Money", "/Slots/2/m_allCharacterData/4/Money"],
-    ["Total experience", "/Slots/2/m_allCharacterData/4/XP"],
-    ["Unlocked", "/Slots/2/m_allCharacterData/4/Unlocked"],
-]
-
-[[sections]]
-title = "Sixth fighter, save slot 3"
-rows = [
-    ["Money", "/Slots/2/m_allCharacterData/5/Money"],
-    ["Total experience", "/Slots/2/m_allCharacterData/5/XP"],
-    ["Unlocked", "/Slots/2/m_allCharacterData/5/Unlocked"],
+names = [
+    ["#1", "Misako"],
+    ["#2", "Kyoko"],
+    ["#3", "Kunio"],
+    ["#4", "Riki"],
+    ["#5", "Fifth fighter"],
+    ["#6", "Sixth fighter"],
 ]

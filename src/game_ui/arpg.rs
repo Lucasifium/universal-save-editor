@@ -256,7 +256,7 @@ pub fn torchlight(ui: &mut Ui, cx: &mut GameCtx) {
                     ui.strong(tr("Spells"));
                     for s in spells {
                         let lvl = cx.int(&join("/Spells", &s)).unwrap_or(0);
-                        ui.label(trf("{0}  (level {1})", &[&s, &lvl]));
+                        ui.label(trf("{0}  (level {1})", &[&spell_name(&s), &lvl]));
                     }
                 }
             });
@@ -268,4 +268,28 @@ pub fn torchlight(ui: &mut Ui, cx: &mut GameCtx) {
         tr("How many are in each stack: equipped, carried and stashed items, by the name the save keeps for them (items that don't stack are 1).")
     };
     stacks(ui, cx, "tl2_items", &["Items".to_string()].into_iter().filter(|g| cx.get(&join("", g)).is_some()).collect::<Vec<_>>(), note);
+}
+
+/// "ARMOR MASTER II" as "Armor Master II": the save writes spells in capitals.
+fn spell_name(raw: &str) -> String {
+    if raw.chars().any(char::is_lowercase) {
+        return raw.to_string();
+    }
+    let word = |w: &str| {
+        if w.chars().all(|c| "IVX".contains(c)) {
+            return w.to_string();
+        }
+        let mut c = w.chars();
+        c.next().map_or_else(String::new, |f| f.to_string() + &c.as_str().to_lowercase())
+    };
+    raw.split(' ').map(word).collect::<Vec<_>>().join(" ")
+}
+
+#[cfg(test)]
+mod tests {
+    #[test]
+    fn spells_lose_their_capitals() {
+        assert_eq!(super::spell_name("SUMMON FLAMING SWORD II"), "Summon Flaming Sword II");
+        assert_eq!(super::spell_name("Heal Self VI"), "Heal Self VI");
+    }
 }

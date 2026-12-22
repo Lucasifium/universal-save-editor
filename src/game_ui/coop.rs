@@ -51,7 +51,7 @@ pub fn phasmophobia(ui: &mut Ui, cx: &mut GameCtx) {
     let names = ["Equipment", "Tiers", "Unlocks", "Statistics"];
     let t = tabs(ui, "phasmo_tabs", &names.iter().map(|s| s.to_string()).collect::<Vec<_>>());
     panel(ui, names[t], |ui| {
-        let q = filter_box(ui, "phasmo_filter", "name");
+        let q = filter_box(ui, "phasmo_filter", tr("Type to filter…"));
         ui.add_space(4.0);
         match t {
             0 => {
@@ -247,7 +247,7 @@ pub fn repo(ui: &mut Ui, cx: &mut GameCtx) {
     let lists = [("In the truck", "itemsPurchased"), ("Bought in total", "itemsPurchasedTotal"), ("Item upgrades", "itemsUpgradesPurchased")];
     let t = tabs(ui, "repo_items", &lists.iter().map(|l| l.0.to_string()).collect::<Vec<_>>());
     panel(ui, lists[t].0, |ui| {
-        let q = filter_box(ui, "repo_filter", "item");
+        let q = filter_box(ui, "repo_filter", tr("Type to filter…"));
         ui.add_space(4.0);
         let rows = filtered(dict_rows(cx, lists[t].1, |k| k.trim_start_matches("Item ").to_string()), &q);
         value_rows(ui, cx, &format!("repo_items_{t}"), &rows);

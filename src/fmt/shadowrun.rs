@@ -235,6 +235,14 @@ fn kind_of(title: &str, points: &[&[u8]]) -> &'static str {
     }
 }
 
+/// A scene id as words: "a3_HK_Hub" is "HK Hub".
+fn scene_name(id: &str) -> String {
+    let act = |p: &str| p.len() < 4 && p[1..].bytes().all(|b| b.is_ascii_digit());
+    let parts: Vec<&str> = id.split('_').filter(|p| !p.is_empty()).collect();
+    let from = usize::from(parts.len() > 1 && parts[0].is_ascii() && act(parts[0]));
+    parts[from..].join(" ")
+}
+
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let (title, points) = open(d)?;
     let mut leaves = vec![];
@@ -244,7 +252,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         let scene = text(point, 4)?;
         let mut row = Map::new();
         let named = text(point, 1).filter(|t| !t.is_empty() && !t.contains("$("));
-        row.insert("Scene".into(), named.unwrap_or(scene).into());
+        row.insert("Scene".into(), named.unwrap_or_else(|| scene_name(&scene)).into());
         if let Some(name) = text(runner, 8) {
             row.insert("Runner".into(), name.into());
         }

@@ -1436,12 +1436,6 @@ Experience in this level
 Fifth fighter
 = Beşinci dövüşçü
 
-Fifth fighter, save slot 2
-= Beşinci dövüşçü, kayıt 2
-
-Fifth fighter, save slot 3
-= Beşinci dövüşçü, kayıt 3
-
 Fines paid
 = Ödenen cezalar
 
@@ -1588,12 +1582,6 @@ Service visits
 
 Sixth fighter
 = Altıncı dövüşçü
-
-Sixth fighter, save slot 2
-= Altıncı dövüşçü, kayıt 2
-
-Sixth fighter, save slot 3
-= Altıncı dövüşçü, kayıt 3
 
 Throwing knives
 = Fırlatma bıçakları
@@ -6252,24 +6240,6 @@ Kept credits
 Known
 = Biliniyor
 
-Kunio
-= Kunio
-
-Kunio, save slot 2
-= Kunio, kayıt 2
-
-Kunio, save slot 3
-= Kunio, kayıt 3
-
-Kyoko
-= Kyoko
-
-Kyoko, save slot 2
-= Kyoko, kayıt 2
-
-Kyoko, save slot 3
-= Kyoko, kayıt 3
-
 Laminator
 = Laminator
 
@@ -6305,15 +6275,6 @@ Materials in storage
 
 Metal tube
 = Metal tube
-
-Misako
-= Misako
-
-Misako, save slot 2
-= Misako, kayıt 2
-
-Misako, save slot 3
-= Misako, kayıt 3
 
 Mouse ball
 = Mouse ball
@@ -6368,15 +6329,6 @@ Resurrect
 
 Rift keys
 = Yarık anahtarları
-
-Riki
-= Riki
-
-Riki, save slot 2
-= Riki, kayıt 2
-
-Riki, save slot 3
-= Riki, kayıt 3
 
 Roulette wheel
 = Roulette wheel
@@ -12021,8 +11973,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 6 Pale Ore
 = 6 Soluk Cevher
 
-<n>.sav: your money; the map, mount and play time are shown for reference. Characters and items are kept in the game's own records after the save's properties and are left as they are.
-= <n>.sav: paranız; harita, binek ve oynama süresi bilgi için gösterilir. Karakterler ve eşyalar, kaydın özelliklerinden sonra oyunun kendi kayıtlarında tutulur ve olduğu gibi bırakılır.
+<n>.sav, one file per save. Your money and play time. Close the game first.
+= <n>.sav, her kayıt için bir dosya. Paranız ve oynama süreniz. Önce oyunu kapatın.
 
 <number>.save in the Ubisoft Connect savegames folder (game 1875 or 1957). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is.
 = Ubisoft Connect kayıt klasöründeki <number>.save (oyun 1875 veya 1957). Kayıt çözülür, açılır ve blok denetimleriyle yeniden paketlenir; ait olduğu hesap korunur. Önce oyunu kapatın ve Ubisoft Connect'te bulut kayıtlarını kapatın, yoksa eski kayıt geri gelebilir. Kayıt, henüz anlaşılamamış 4 baytlık bir değerle biter ve olduğu gibi bırakılır.
@@ -13370,9 +13322,6 @@ Chalk pouch
 Challenges
 = Meydan okumalar
 
-Challenges (rank 0 to 10)
-= Meydan okumalar (0 ile 10 arası rütbe)
-
 Change to
 = Şuna değiştir
 
@@ -13759,9 +13708,6 @@ Crazy Dave's shop (1 = bought)
 
 Creature
 = Yaratık
-
-Credits (info line)
-= Krediler (bilgi satırı)
 
 Credits and clock
 = Krediler ve saat
@@ -14520,9 +14466,6 @@ Every variable in the save, named by the game's own names, is in the Tree under 
 
 Everyone to S++
 = Herkes S++
-
-Everything else (ships, stations, wares) is in the Tree.
-= Geri kalan her şey (gemiler, istasyonlar, mallar) Ağaç içindedir.
 
 Exchange points
 = Takas puanları
@@ -15863,9 +15806,6 @@ Items (ids)
 
 Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them — change one and check it in the game.
 = HQ'nun tuttuğu eşyalar, oyunun eşya numarasına göre (yalnızca sahip olduklarınız listelenir). Elerium, alaşımlar ve Meld bunların arasındadır; birini değiştirin ve oyunda kontrol edin.
-
-Items HQ holds, by the game's template name.
-= HQ'nun tuttuğu eşyalar, oyunun şablon adına göre.
 
 Items and currencies
 = Eşyalar ve para birimleri
@@ -18428,8 +18368,8 @@ Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all)
 Skills learned: {0} of 21
 = Öğrenilen yetenekler: 21 üzerinden {0}
 
-Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed
-= Yetenekler 0 ile 8, nitelikler 0 ile 10 arasındadır. Bir yetenek yalnızca kendi sınırına kadar geliştirilebilir; bu nedenle burada bir mürettebat üyesinin ulaşabileceğinin üzerine çıkarılan seviye yazıldığı gibi korunur
+Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed.
+= Yetenekler 0 ile 8, nitelikler 0 ile 10 arasındadır. Bir yetenek yalnızca kendi sınırına kadar geliştirilebilir; bu nedenle burada bir mürettebat üyesinin ulaşabileceğinin üzerine çıkarılan seviye yazıldığı gibi korunur.
 
 Skills run 0–100.
 = Yetenekler 0–100 arasındadır.
@@ -20089,8 +20029,8 @@ Waypoints
 Weaken minions
 = Yardımcıları zayıflat
 
-Weapon elements (fusion materials you own)
-= Silah elementleri (sahip olduğunuz füzyon malzemeleri)
+Weapon elements
+= Silah elementleri
 
 Weapon parts
 = Silah parçaları
@@ -20809,8 +20749,8 @@ Whole Dog gem
 Whole Dog key
 = Whole Dog anahtarı
 
-<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. The save is an Unreal file holding the whole character as JSON text; it is opened and written back as that string. Close the game first.
-= %LOCALAPPDATA%\Frontiers\Saved\SaveGames içindeki <id>-<n>-CharacterData.sav. Kayıt, tüm karakteri JSON metni olarak tutan bir Unreal dosyasıdır; o dize olarak açılır ve geri yazılır. Önce oyunu kapatın.
+<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. Close the game first.
+= %LOCALAPPDATA%\Frontiers\Saved\SaveGames içindeki <id>-<n>-CharacterData.sav. Önce oyunu kapatın.
 
 GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs. Close the game first.
 = Documents\Streets of Rogue\CloudData içindeki GameUnlocks.dat. Külçelerle kilitli içerikler açılır; her ajan, eşya, özellik ve kat, açık olup olmadığı ve fiyatıyla birlikte listelenir. Önce oyunu kapatın.
@@ -24647,8 +24587,8 @@ Doctors
 Enemies killed unseen
 = Görülmeden öldürülen düşmanlar
 
-SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are marked complete (true or false).
-= %APPDATA%\ToothAndTail içindeki SaveData.xml. Hangi kampanya görevlerinin tamamlandı olarak işaretlendiği (true veya false).
+SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are complete.
+= %APPDATA%\ToothAndTail içindeki SaveData.xml. Hangi kampanya görevlerinin tamamlandı olarak işaretlendiği.
 
 Campaign missions
 = Kampanya görevleri
@@ -25004,8 +24944,8 @@ Equipment maximum health
 Highest difficulty
 = En yüksek zorluk
 
-LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames (Unreal GVAS). The best rating, best time and number of completions of every mission and mode. Close the game first.
-= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames içindeki LevelStats.sav (Unreal GVAS). Her görev ve modun en iyi puanı, en iyi süresi ve tamamlanma sayısı. Önce oyunu kapatın.
+LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames. The best rating, best time and number of completions of every mission and mode. Close the game first.
+= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames içindeki LevelStats.sav. Her görev ve modun en iyi puanı, en iyi süresi ve tamamlanma sayısı. Önce oyunu kapatın.
 
 Best rating
 = En iyi puan
@@ -31033,17 +30973,14 @@ Close the game first. The save is decrypted with your Steam account number and e
 Close the game first. The stream cipher and the word checksum are written again. Officers are shown by their number in the save, not by name.
 = Önce oyunu kapatın. Akış şifresi ve sözcük sağlama toplamı yeniden yazılır. Subaylar adlarıyla değil, kayıttaki numaralarıyla gösterilir.
 
-Crafting materials (you own)
-= Üretim malzemeleri (sahip olduklarınız)
-
 Dojo
 = Dojo
 
 Musou
 = Musou
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each of the nine campaign slots in use; every encrypted block and its seed are handled.
-= Documents\KoeiTecmo\WARRIORS ALL-STARS\Savedata içindeki SAVEDATA.BIN. Kullanımdaki dokuz kampanya slotunun her birindeki altın ve sahip olduğunuz malzemeler; şifreli her blok ve çekirdeği işlenir.
+SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each campaign slot in use. Close the game first.
+= Documents\KoeiTecmo\WARRIORS ALL-STARS\Savedata içindeki SAVEDATA.BIN. Kullanımdaki her kampanya slotunun altını ve malzemeleri. Önce oyunu kapatın.
 
 SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS OROCHI 3 Ultimate\\SAVEDATA. Growth Points, Gems, each officer's Health, Musou, Attack, Defense and Speed, and the weapon attribute orbs and crafting materials you own.
 = Documents\KoeiTecmo\WARRIORS OROCHI 3 Ultimate\SAVEDATA içindeki SAVEDATA.BIN. Gelişim puanları, mücevherler, her subayın sağlığı, Musou, saldırı, savunma ve hızı ile sahip olduğunuz silah nitelik küreleri ve üretim malzemeleri.
@@ -31054,35 +30991,8 @@ SAVEDATA00.BIN from Documents\\KoeiTecmo\\SAMURAI WARRIORS 5\\Savedata (made in 
 Shared skill points
 = Ortak yetenek puanları
 
-Slot 1: materials
-= Slot 1: malzemeler
-
-Slot 2: materials
-= Slot 2: malzemeler
-
-Slot 3: materials
-= Slot 3: malzemeler
-
-Slot 4: materials
-= Slot 4: malzemeler
-
-Slot 5: materials
-= Slot 5: malzemeler
-
-Slot 6: materials
-= Slot 6: malzemeler
-
-Slot 7: materials
-= Slot 7: malzemeler
-
-Slot 8: materials
-= Slot 8: malzemeler
-
 Slot 9
 = Slot 9
-
-Slot 9: materials
-= Slot 9: malzemeler
 
 Stock EXP
 = Biriken EXP
@@ -31093,8 +31003,8 @@ Stock weapon mastery
 The save is plain data with no checksum. Close the game first. Officers, orbs and materials are shown by their number in the save, not by name; only orbs and materials you own are listed.
 = Kayıt, sağlama toplamı olmayan düz veridir. Önce oyunu kapatın. Subaylar, küreler ve malzemeler adlarıyla değil, kayıttaki numaralarıyla gösterilir; yalnızca sahip olduğunuz küreler ve malzemeler listelenir.
 
-Weapon attribute orbs (fusion materials you own)
-= Silah nitelik küreleri (sahip olduğunuz füzyon malzemeleri)
+Weapon attribute orbs
+= Silah nitelik küreleri
 
 save.dat from Documents\\KOEI\\Samurai Warriors 2 (the original 2008 release). Money and the stored stats of each unlocked officer; the checksum is handled.
 = Documents\KOEI\Samurai Warriors 2 içindeki save.dat (2008 tarihli orijinal sürüm). Para ve açılan her subayın saklanan istatistikleri; sağlama toplamı işlenir.
@@ -31134,8 +31044,8 @@ Times cheated
 Times wasted
 = Ölme sayısı
 
-An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
-= Bir SPT profili (user/profiles/<id>.json), düz bir JSON dosyası. PMC'nizin seviyesi ve tecrübesi, yetenekler, tüccar itibarı, sağlık ve deponuzdaki ruble, dolar ve euro yığınları.
+An SPT profile (user/profiles/<id>.json), with your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
+= Bir SPT profili (user/profiles/<id>.json). PMC'nizin seviyesi ve tecrübesi, yetenekler, tüccar itibarı, sağlık ve deponuzdaki ruble, dolar ve euro yığınları.
 
 Currency stacks
 = Para birimi yığınları
@@ -45888,8 +45798,8 @@ Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Reve
 
 # data/games/slay-the-spire-*.toml (preferences screens)
 
-STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Close the game first.
-= Oyunun preferences klasöründeki STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect veya STSDataWatcher (düz JSON; sayılar metin olarak saklanır). Açılmış en yüksek Yükseliş, galibiyet ve yenilgiler, galibiyet serileri, çıkılan katlar ve oynama süresi. Önce oyunu kapatın.
+STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder. The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Close the game first.
+= Oyunun preferences klasöründeki STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect veya STSDataWatcher. Açılmış en yüksek Yükseliş, galibiyet ve yenilgiler, galibiyet serileri, çıkılan katlar ve oynama süresi. Önce oyunu kapatın.
 
 Highest Ascension unlocked
 = Açılmış en yüksek Yükseliş
@@ -45918,8 +45828,8 @@ Best Daily Climb score
 Fastest victory (seconds)
 = En hızlı zafer (saniye)
 
-STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Close the game first.
-= Oyunun preferences klasöründeki STSUnlockProgress (düz JSON; sayılar metin olarak saklanır). Her karakterin kilit açma seviyesi ile sonraki kilit açılışına kadar ilerleme ve maliyet. Önce oyunu kapatın.
+STSUnlockProgress from the game's preferences folder. Each character's unlock level and the progress and cost towards the next unlock. Close the game first.
+= Oyunun preferences klasöründeki STSUnlockProgress. Her karakterin kilit açma seviyesi ile sonraki kilit açılışına kadar ilerleme ve maliyet. Önce oyunu kapatın.
 
 Ironclad unlock level
 = Ironclad kilit seviyesi
@@ -47416,17 +47326,11 @@ Neon EXP
 Sophia EXP
 = Sophia DP
 
-slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills.
-= Belgeler\My Games\Secret of Mana içindeki slot_01.sav ve diğer kayıtlar. Para, grup, eşyalar ile silah ve büyü becerileri.
+slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills. Each skill level takes 100 points.
+= Belgeler\My Games\Secret of Mana içindeki slot_01.sav ve diğer kayıtlar. Para, grup, eşyalar ile silah ve büyü becerileri. Her beceri seviyesi 100 puan ister.
 
 Game screen: money, each hero's experience, HP and MP, the healing items, and the weapon and magic skills
 = Oyun ekranı: para, her kahramanın deneyimi, HP ve MP değerleri, iyileştirme eşyaları ile silah ve büyü becerileri
-
-Weapon skills (100 per level)
-= Silah becerileri (seviye başına 100)
-
-Magic (100 per level)
-= Büyü (seviye başına 100)
 
 Royal Jam
 = Arı sütü
@@ -48210,9 +48114,6 @@ Bonding XP
 
 Dirt
 = Kir
-
-Weapon condition (0 like new, 1 worn out)
-= Silah durumu (0 yeni gibi, 1 yıpranmış)
 
 Wear
 = Aşınma
@@ -49717,8 +49618,8 @@ Adds one copy of every card and leader you don't own yet.
 Counts stop at the most one stack holds. Quest items and things that don't stack are shown only.
 = Sayılar bir yığının alabileceği en fazla miktarda durur. Görev eşyaları ve yığılmayan şeyler yalnızca gösterilir.
 
-Each piece's condition, up to 100. A ✓ marks what Geralt has equipped.
-= Her parçanın durumu, en fazla 100. ✓ işareti Geralt'ın kuşandıklarını gösterir.
+Each piece's condition, up to 100. A * marks what Geralt has equipped.
+= Her parçanın durumu, en fazla 100. * işareti Geralt'ın kuşandıklarını gösterir.
 
 Gwent cards
 = Gwent kartları
@@ -54538,3 +54439,84 @@ Chaingun rounds
 
 Shurikens
 = Şurikenler
+
+Barricaded Suspects
+= Barikat Kurmuş Şüpheliler
+
+Active Shooter
+= Aktif Saldırgan
+
+Bomb Threat
+= Bomba Tehdidi
+
+Hostage Rescue
+= Rehine Kurtarma
+
+Raid
+= Baskın
+
+Mission {0}
+= Görev {0}
+
+Plane {0}
+= Uçak {0}
+
+Crew member {0}
+= Ekip üyesi {0}
+
+Weapon condition
+= Silah durumu
+
+Stars to spend (solo)
+= Harcanacak yıldızlar (solo)
+
+Fighters, save slot 1
+= Savaşçılar, kayıt 1
+
+Fighters, save slot 2
+= Savaşçılar, kayıt 2
+
+Fighters, save slot 3
+= Savaşçılar, kayıt 3
+
+Inventory slot {0}
+= Envanter yuvası {0}
+
+Corral {0}
+= Ağıl {0}
+
+Coop {0}
+= Kümes {0}
+
+Garden {0}
+= Bahçe {0}
+
+Silo {0}
+= Silo {0}
+
+Progress to the next level
+= Sonraki seviyeye ilerleme
+
+Skill points that can be taken back
+= Geri alınabilir yetenek puanları
+
+Lowest difficulty played
+= Oynanan en düşük zorluk
+
+Tower {0}
+= Kule {0}
+
+Championship {0}
+= Şampiyona {0}
+
+Your faction's account
+= Grubunuzun hesabı
+
+Ships, stations and wares are in the Advanced tab.
+= Gemiler, istasyonlar ve mallar Gelişmiş sekmesindedir.
+
+What the Avenger has in storage.
+= Avenger'ın deposundakiler.
+
+Class {0}
+= Sınıf {0}

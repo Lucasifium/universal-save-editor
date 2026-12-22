@@ -699,12 +699,18 @@ fn poi_panel(ui: &mut Ui, map: &WorldMap, v: &mut MapView) {
                     continue;
                 }
                 let c = Color32::from_rgb(kind.color[0], kind.color[1], kind.color[2]);
-                let (r, _) = ui.allocate_exact_size(Vec2::splat(10.0), Sense::hover());
-                ui.painter().rect_filled(r, 2.0, c);
-                let mut on = v.shown[k];
-                if crate::widgets::checkbox(ui, &mut on, format!("{} ({})", kind.name, counts[k])).changed() {
-                    v.shown[k] = on;
-                }
+                // The colour and its tick box are measured together, so they wrap to the next line as one.
+                let text = format!("{} ({})", kind.name, counts[k]);
+                let font = egui::TextStyle::Button.resolve(ui.style());
+                let wide = ui.painter().layout_no_wrap(text.clone(), font, c).size().x + ui.spacing().icon_width + ui.spacing().icon_spacing + ui.spacing().item_spacing.x + 10.0;
+                ui.allocate_ui_with_layout(Vec2::new(wide, ui.spacing().interact_size.y), egui::Layout::left_to_right(egui::Align::Center), |ui| {
+                    let (r, _) = ui.allocate_exact_size(Vec2::splat(10.0), Sense::hover());
+                    ui.painter().rect_filled(r, 0.0, c);
+                    let mut on = v.shown[k];
+                    if crate::widgets::checkbox(ui, &mut on, text).changed() {
+                        v.shown[k] = on;
+                    }
+                });
             }
         });
         if map.pois.is_empty() {

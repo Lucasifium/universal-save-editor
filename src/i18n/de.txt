@@ -1436,12 +1436,6 @@ Experience in this level
 Fifth fighter
 = Fünfter Kämpfer
 
-Fifth fighter, save slot 2
-= Fünfter Kämpfer, Spielstand 2
-
-Fifth fighter, save slot 3
-= Fünfter Kämpfer, Spielstand 3
-
 Fines paid
 = Gezahlte Bußgelder
 
@@ -1588,12 +1582,6 @@ Service visits
 
 Sixth fighter
 = Sechster Kämpfer
-
-Sixth fighter, save slot 2
-= Sechster Kämpfer, Spielstand 2
-
-Sixth fighter, save slot 3
-= Sechster Kämpfer, Spielstand 3
 
 Throwing knives
 = Wurfmesser
@@ -6252,24 +6240,6 @@ Kept credits
 Known
 = Bekannt
 
-Kunio
-= Kunio
-
-Kunio, save slot 2
-= Kunio, Spielstand 2
-
-Kunio, save slot 3
-= Kunio, Spielstand 3
-
-Kyoko
-= Kyoko
-
-Kyoko, save slot 2
-= Kyoko, Spielstand 2
-
-Kyoko, save slot 3
-= Kyoko, Spielstand 3
-
 Laminator
 = Laminator
 
@@ -6305,15 +6275,6 @@ Materials in storage
 
 Metal tube
 = Metal tube
-
-Misako
-= Misako
-
-Misako, save slot 2
-= Misako, Spielstand 2
-
-Misako, save slot 3
-= Misako, Spielstand 3
 
 Mouse ball
 = Mouse ball
@@ -6368,15 +6329,6 @@ Resurrect
 
 Rift keys
 = Riss-Schlüssel
-
-Riki
-= Riki
-
-Riki, save slot 2
-= Riki, Spielstand 2
-
-Riki, save slot 3
-= Riki, Spielstand 3
 
 Roulette wheel
 = Roulette wheel
@@ -12021,8 +11973,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 6 Pale Ore
 = 6 Pale Ore
 
-<n>.sav: your money; the map, mount and play time are shown for reference. Characters and items are kept in the game's own records after the save's properties and are left as they are.
-= <n>.sav: Ihr Geld; Karte, Reittier und Spielzeit werden zur Information angezeigt. Charaktere und Gegenstände liegen in den eigenen Datensätzen des Spiels nach den Eigenschaften des Spielstands und bleiben unverändert.
+<n>.sav, one file per save. Your money and play time. Close the game first.
+= <n>.sav, eine Datei pro Spielstand. Ihr Geld und die Spielzeit. Schließen Sie zuerst das Spiel.
 
 <number>.save in the Ubisoft Connect savegames folder (game 1875 or 1957). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is.
 = <number>.save im Ubisoft-Connect-Spielstandordner (Spiel 1875 oder 1957). Der Spielstand wird entschlüsselt, entpackt und mit seinen Blockprüfungen wieder gepackt; das zugehörige Konto bleibt erhalten. Schließen Sie zuerst das Spiel und schalten Sie Cloud-Spielstände in Ubisoft Connect aus, sonst kann der alte Spielstand zurückkehren. Der Spielstand endet mit einem 4-Byte-Wert, der noch nicht verstanden ist und unverändert bleibt.
@@ -13370,9 +13322,6 @@ Chalk pouch
 Challenges
 = Herausforderungen
 
-Challenges (rank 0 to 10)
-= Herausforderungen (Rang 0 bis 10)
-
 Change to
 = Ändern in
 
@@ -13759,9 +13708,6 @@ Crazy Dave's shop (1 = bought)
 
 Creature
 = Kreatur
-
-Credits (info line)
-= Credits (Infozeile)
 
 Credits and clock
 = Credits und Uhr
@@ -14520,9 +14466,6 @@ Every variable in the save, named by the game's own names, is in the Tree under 
 
 Everyone to S++
 = Alle auf S++
-
-Everything else (ships, stations, wares) is in the Tree.
-= Alles andere (Schiffe, Stationen, Waren) finden Sie im Baum.
 
 Exchange points
 = Tauschpunkte
@@ -15863,9 +15806,6 @@ Items (ids)
 
 Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them — change one and check it in the game.
 = Gegenstände im HQ, nach Gegenstandsnummer des Spiels (nur vorhandene werden aufgeführt). Elerium, Legierungen und Meld gehören dazu — nach einer Änderung im Spiel prüfen.
-
-Items HQ holds, by the game's template name.
-= Gegenstände im HQ, nach Vorlagenname des Spiels.
 
 Items and currencies
 = Gegenstände und Währungen
@@ -18431,8 +18371,8 @@ Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all)
 Skills learned: {0} of 21
 = Erlernte Fertigkeiten: {0} von 21
 
-Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed
-= Fertigkeiten reichen von 0 bis 8, Attribute von 0 bis 10. Eine Fertigkeit lässt sich nur bis zu ihrer eigenen Grenze trainieren; wird hier ein Wert über das hinaus erhöht, was ein Besatzungsmitglied erreichen könnte, bleibt er wie eingegeben
+Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed.
+= Fertigkeiten reichen von 0 bis 8, Attribute von 0 bis 10. Eine Fertigkeit lässt sich nur bis zu ihrer eigenen Grenze trainieren; wird hier ein Wert über das hinaus erhöht, was ein Besatzungsmitglied erreichen könnte, bleibt er wie eingegeben.
 
 Skills run 0–100.
 = Fertigkeiten reichen von 0–100.
@@ -20092,8 +20032,8 @@ Waypoints
 Weaken minions
 = Schergen schwächen
 
-Weapon elements (fusion materials you own)
-= Waffenelemente (Fusionsmaterialien im Besitz)
+Weapon elements
+= Waffenelemente
 
 Weapon parts
 = Waffenteile
@@ -20815,8 +20755,8 @@ Whole Dog gem
 Whole Dog key
 = Whole Dog: Schlüssel
 
-<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. The save is an Unreal file holding the whole character as JSON text; it is opened and written back as that string. Close the game first.
-= <id>-<n>-CharacterData.sav in %LOCALAPPDATA%\Frontiers\Saved\SaveGames. Der Spielstand ist eine Unreal-Datei, die den gesamten Charakter als JSON-Text enthält; sie wird als dieser String geöffnet und zurückgeschrieben. Schließen Sie zuerst das Spiel.
+<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. Close the game first.
+= <id>-<n>-CharacterData.sav in %LOCALAPPDATA%\Frontiers\Saved\SaveGames. Schließen Sie zuerst das Spiel.
 
 GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs. Close the game first.
 = GameUnlocks.dat in Documents\Streets of Rogue\CloudData. Nuggets kaufen Freischaltungen; jeder Agent, jedes Item, jede Eigenschaft und jede Etage wird aufgeführt, samt Freischaltstatus und Kosten. Schließen Sie zuerst das Spiel.
@@ -24653,8 +24593,8 @@ Doctors
 Enemies killed unseen
 = Unbemerkt getötete Gegner
 
-SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are marked complete (true or false).
-= SaveData.xml aus %APPDATA%\ToothAndTail. Welche Kampagnenmissionen als abgeschlossen markiert sind (true oder false).
+SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are complete.
+= SaveData.xml aus %APPDATA%\ToothAndTail. Welche Kampagnenmissionen als abgeschlossen markiert sind.
 
 Campaign missions
 = Kampagnenmissionen
@@ -25010,8 +24950,8 @@ Equipment maximum health
 Highest difficulty
 = Höchste Schwierigkeit
 
-LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames (Unreal GVAS). The best rating, best time and number of completions of every mission and mode. Close the game first.
-= LevelStats.sav aus %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames (Unreal GVAS). Beste Bewertung, beste Zeit und Anzahl der Abschlüsse jeder Mission und jedes Modus. Zuerst das Spiel schließen.
+LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames. The best rating, best time and number of completions of every mission and mode. Close the game first.
+= LevelStats.sav aus %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Beste Bewertung, beste Zeit und Anzahl der Abschlüsse jeder Mission und jedes Modus. Zuerst das Spiel schließen.
 
 Best rating
 = Beste Bewertung
@@ -31039,17 +30979,14 @@ Close the game first. The save is decrypted with your Steam account number and e
 Close the game first. The stream cipher and the word checksum are written again. Officers are shown by their number in the save, not by name.
 = Schließe zuerst das Spiel. Die Stromverschlüsselung und die Wortprüfsumme werden neu geschrieben. Offiziere erscheinen mit ihrer Nummer im Spielstand, nicht mit Namen.
 
-Crafting materials (you own)
-= Herstellungsmaterialien (in deinem Besitz)
-
 Dojo
 = Dojo
 
 Musou
 = Musou
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each of the nine campaign slots in use; every encrypted block and its seed are handled.
-= SAVEDATA.BIN aus Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. Das Gold und die Materialien, die du besitzt, in jedem der neun verwendeten Kampagnen-Spielstände; jeder verschlüsselte Block und sein Seed werden verarbeitet.
+SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each campaign slot in use. Close the game first.
+= SAVEDATA.BIN aus Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. Das Gold und die Materialien in jedem verwendeten Kampagnen-Spielstand. Schließen Sie zuerst das Spiel.
 
 SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS OROCHI 3 Ultimate\\SAVEDATA. Growth Points, Gems, each officer's Health, Musou, Attack, Defense and Speed, and the weapon attribute orbs and crafting materials you own.
 = SAVEDATA.BIN aus Documents\\KoeiTecmo\\WARRIORS OROCHI 3 Ultimate\\SAVEDATA. Wachstumspunkte, Edelsteine, Gesundheit, Musou, Angriff, Verteidigung und Tempo jedes Offiziers sowie die Waffenattribut-Orbs und Herstellungsmaterialien, die du besitzt.
@@ -31060,35 +30997,8 @@ SAVEDATA00.BIN from Documents\\KoeiTecmo\\SAMURAI WARRIORS 5\\Savedata (made in 
 Shared skill points
 = Gemeinsame Fertigkeitspunkte
 
-Slot 1: materials
-= Spielstand 1: Materialien
-
-Slot 2: materials
-= Spielstand 2: Materialien
-
-Slot 3: materials
-= Spielstand 3: Materialien
-
-Slot 4: materials
-= Spielstand 4: Materialien
-
-Slot 5: materials
-= Spielstand 5: Materialien
-
-Slot 6: materials
-= Spielstand 6: Materialien
-
-Slot 7: materials
-= Spielstand 7: Materialien
-
-Slot 8: materials
-= Spielstand 8: Materialien
-
 Slot 9
 = Spielstand 9
-
-Slot 9: materials
-= Spielstand 9: Materialien
 
 Stock EXP
 = EXP-Vorrat
@@ -31099,8 +31009,8 @@ Stock weapon mastery
 The save is plain data with no checksum. Close the game first. Officers, orbs and materials are shown by their number in the save, not by name; only orbs and materials you own are listed.
 = Der Spielstand besteht aus reinen Daten ohne Prüfsumme. Schließe zuerst das Spiel. Offiziere, Orbs und Materialien erscheinen mit ihrer Nummer im Spielstand, nicht mit Namen; es werden nur Orbs und Materialien aufgeführt, die du besitzt.
 
-Weapon attribute orbs (fusion materials you own)
-= Waffenattribut-Orbs (Fusionsmaterial in deinem Besitz)
+Weapon attribute orbs
+= Waffenattribut-Orbs
 
 save.dat from Documents\\KOEI\\Samurai Warriors 2 (the original 2008 release). Money and the stored stats of each unlocked officer; the checksum is handled.
 = save.dat aus Documents\\KOEI\\Samurai Warriors 2 (die ursprüngliche Version von 2008). Geld und die gespeicherten Werte jedes freigeschalteten Offiziers; die Prüfsumme wird verarbeitet.
@@ -31140,8 +31050,8 @@ Times cheated
 Times wasted
 = Mal gestorben
 
-An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
-= Ein SPT-Profil (user/profiles/<id>.json), eine einfache JSON-Datei. Stufe und Erfahrung deines PMC, Fertigkeiten, Händleransehen, Gesundheit und die Stapel an Rubel, Dollar und Euro in deinem Versteck.
+An SPT profile (user/profiles/<id>.json), with your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
+= Ein SPT-Profil (user/profiles/<id>.json). Stufe und Erfahrung deines PMC, Fertigkeiten, Händleransehen, Gesundheit und die Stapel an Rubel, Dollar und Euro in deinem Versteck.
 
 Currency stacks
 = Währungsstapel
@@ -45890,8 +45800,8 @@ Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Reve
 
 # data/games/slay-the-spire-*.toml (preferences screens)
 
-STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Close the game first.
-= STSDataVagabond (Eisenhaut), STSDataTheSilent, STSDataDefect oder STSDataWatcher aus dem Einstellungsordner des Spiels (reines JSON; die Zahlen sind als Text gespeichert). Höchste freigeschaltete Aszension, Siege und Niederlagen, Siegesserien, bestiegene Etagen und Spielzeit. Schließe zuerst das Spiel.
+STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder. The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Close the game first.
+= STSDataVagabond (Eisenhaut), STSDataTheSilent, STSDataDefect oder STSDataWatcher aus dem Einstellungsordner des Spiels. Höchste freigeschaltete Aszension, Siege und Niederlagen, Siegesserien, bestiegene Etagen und Spielzeit. Schließe zuerst das Spiel.
 
 Highest Ascension unlocked
 = Höchste freigeschaltete Aszension
@@ -45920,8 +45830,8 @@ Best Daily Climb score
 Fastest victory (seconds)
 = Schnellster Sieg (Sekunden)
 
-STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Close the game first.
-= STSUnlockProgress aus dem Einstellungsordner des Spiels (reines JSON; die Zahlen sind als Text gespeichert). Freischaltstufe jeder Figur sowie Fortschritt und Kosten bis zur nächsten Freischaltung. Schließe zuerst das Spiel.
+STSUnlockProgress from the game's preferences folder. Each character's unlock level and the progress and cost towards the next unlock. Close the game first.
+= STSUnlockProgress aus dem Einstellungsordner des Spiels. Freischaltstufe jeder Figur sowie Fortschritt und Kosten bis zur nächsten Freischaltung. Schließe zuerst das Spiel.
 
 Ironclad unlock level
 = Freischaltstufe Eisenhaut
@@ -47418,17 +47328,11 @@ Neon EXP
 Sophia EXP
 = Sophia: EP
 
-slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills.
-= slot_01.sav und die anderen Spielstände in Dokumente\My Games\Secret of Mana. Geld, Gruppe, Gegenstände sowie Waffen- und Magiefertigkeiten.
+slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills. Each skill level takes 100 points.
+= slot_01.sav und die anderen Spielstände in Dokumente\My Games\Secret of Mana. Geld, Gruppe, Gegenstände sowie Waffen- und Magiefertigkeiten. Jede Fertigkeitsstufe braucht 100 Punkte.
 
 Game screen: money, each hero's experience, HP and MP, the healing items, and the weapon and magic skills
 = Spielansicht: Geld, Erfahrung, HP und MP jedes Helden, die Heilgegenstände sowie Waffen- und Magiefertigkeiten
-
-Weapon skills (100 per level)
-= Waffenfertigkeiten (100 pro Stufe)
-
-Magic (100 per level)
-= Magie (100 pro Stufe)
 
 Royal Jam
 = Königsgelee
@@ -48212,9 +48116,6 @@ Bonding XP
 
 Dirt
 = Schmutz
-
-Weapon condition (0 like new, 1 worn out)
-= Waffenzustand (0 wie neu, 1 abgenutzt)
 
 Wear
 = Verschleiß
@@ -49719,8 +49620,8 @@ Adds one copy of every card and leader you don't own yet.
 Counts stop at the most one stack holds. Quest items and things that don't stack are shown only.
 = Die Anzahl geht bis zur größten Stapelgröße. Questgegenstände und nicht stapelbare Dinge werden nur angezeigt.
 
-Each piece's condition, up to 100. A ✓ marks what Geralt has equipped.
-= Der Zustand jedes Teils, bis 100. Ein ✓ steht bei dem, was Geralt angelegt hat.
+Each piece's condition, up to 100. A * marks what Geralt has equipped.
+= Der Zustand jedes Teils, bis 100. Ein * steht bei dem, was Geralt angelegt hat.
 
 Gwent cards
 = Gwint-Karten
@@ -54694,3 +54595,84 @@ Chaingun rounds
 
 Shurikens
 = Wurfsterne
+
+Barricaded Suspects
+= Verbarrikadierte Verdächtige
+
+Active Shooter
+= Amokschütze
+
+Bomb Threat
+= Bombendrohung
+
+Hostage Rescue
+= Geiselrettung
+
+Raid
+= Razzia
+
+Mission {0}
+= Mission {0}
+
+Plane {0}
+= Flugzeug {0}
+
+Crew member {0}
+= Crewmitglied {0}
+
+Weapon condition
+= Waffenzustand
+
+Stars to spend (solo)
+= Verfügbare Sterne (solo)
+
+Fighters, save slot 1
+= Kämpfer, Spielstand 1
+
+Fighters, save slot 2
+= Kämpfer, Spielstand 2
+
+Fighters, save slot 3
+= Kämpfer, Spielstand 3
+
+Inventory slot {0}
+= Inventarplatz {0}
+
+Corral {0}
+= Gehege {0}
+
+Coop {0}
+= Hühnerstall {0}
+
+Garden {0}
+= Garten {0}
+
+Silo {0}
+= Silo {0}
+
+Progress to the next level
+= Fortschritt zur nächsten Stufe
+
+Skill points that can be taken back
+= Rücknehmbare Fertigkeitspunkte
+
+Lowest difficulty played
+= Niedrigste gespielte Schwierigkeit
+
+Tower {0}
+= Turm {0}
+
+Championship {0}
+= Meisterschaft {0}
+
+Your faction's account
+= Konto Ihrer Fraktion
+
+Ships, stations and wares are in the Advanced tab.
+= Schiffe, Stationen und Waren stehen im Tab Erweitert.
+
+What the Avenger has in storage.
+= Was im Lager der Avenger liegt.
+
+Class {0}
+= Klasse {0}

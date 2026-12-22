@@ -1436,12 +1436,6 @@ Experience in this level
 Fifth fighter
 = 第五名角色
 
-Fifth fighter, save slot 2
-= 第五名角色，存檔 2
-
-Fifth fighter, save slot 3
-= 第五名角色，存檔 3
-
 Fines paid
 = 已付罰款
 
@@ -1588,12 +1582,6 @@ Service visits
 
 Sixth fighter
 = 第六名角色
-
-Sixth fighter, save slot 2
-= 第六名角色，存檔 2
-
-Sixth fighter, save slot 3
-= 第六名角色，存檔 3
 
 Throwing knives
 = 飛刀
@@ -6252,24 +6240,6 @@ Kept credits
 Known
 = 已發現
 
-Kunio
-= 國夫
-
-Kunio, save slot 2
-= 國夫，存檔位 2
-
-Kunio, save slot 3
-= 國夫，存檔位 3
-
-Kyoko
-= 京子
-
-Kyoko, save slot 2
-= 京子，存檔位 2
-
-Kyoko, save slot 3
-= 京子，存檔位 3
-
 Laminator
 = Laminator
 
@@ -6305,15 +6275,6 @@ Materials in storage
 
 Metal tube
 = Metal tube
-
-Misako
-= 美佐子
-
-Misako, save slot 2
-= 美佐子，存檔位 2
-
-Misako, save slot 3
-= 美佐子，存檔位 3
 
 Mouse ball
 = Mouse ball
@@ -6368,15 +6329,6 @@ Resurrect
 
 Rift keys
 = 裂隙鑰匙
-
-Riki
-= 阿力
-
-Riki, save slot 2
-= 阿力，存檔位 2
-
-Riki, save slot 3
-= 阿力，存檔位 3
 
 Roulette wheel
 = Roulette wheel
@@ -12019,8 +11971,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 6 Pale Ore
 = 6 Pale Ore
 
-<n>.sav: your money; the map, mount and play time are shown for reference. Characters and items are kept in the game's own records after the save's properties and are left as they are.
-= <n>.sav：您的金錢；地圖、坐騎和遊戲時間僅供參考。角色和物品儲存在存檔屬性之後的遊戲自有記錄中，保持不變。
+<n>.sav, one file per save. Your money and play time. Close the game first.
+= <n>.sav，每個存檔一個檔案。金錢和遊戲時間。請先關閉遊戲。
 
 <number>.save in the Ubisoft Connect savegames folder (game 1875 or 1957). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is.
 = <number>.save位於Ubisoft Connect存檔資料夾（遊戲1875或1957）。存檔會被解擾、解包，並連同其塊校驗重新打包；所屬帳號保持不變。請先關閉遊戲，並在Ubisoft Connect中關閉雲存檔，否則舊存檔可能會恢復。
@@ -13370,9 +13322,6 @@ Chalk pouch
 Challenges
 = 挑戰
 
-Challenges (rank 0 to 10)
-= 挑戰（等級0至10）
-
 Change to
 = 更改為
 
@@ -13759,9 +13708,6 @@ Crazy Dave's shop (1 = bought)
 
 Creature
 = 生物
-
-Credits (info line)
-= 信用點（資訊行）
 
 Credits and clock
 = 信用點與時鐘
@@ -14488,9 +14434,6 @@ Every variable in the save, named by the game's own names, is in the Tree under 
 
 Everyone to S++
 = 全員設為 S++
-
-Everything else (ships, stations, wares) is in the Tree.
-= 其他內容(飛船、空間站、商品)在「樹」中。
 
 Exchange points
 = 兌換點數
@@ -15845,9 +15788,6 @@ Items (ids)
 
 Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them — change one and check it in the game.
 = 總部持有的物品(按遊戲物品編號，僅列出已有的)。其中包括 Elerium、合金和 Meld,修改後請在遊戲中確認。
-
-Items HQ holds, by the game's template name.
-= 總部持有的物品(按遊戲模板名稱)。
 
 Items and currencies
 = 物品和貨幣
@@ -18410,8 +18350,8 @@ Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all)
 Skills learned: {0} of 21
 = 已學技能：{0}/21
 
-Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed
-= 技能範圍為0到8，屬性為0到10。技能只能訓練到各自的上限；在此將等級提高到超過船員可達到的值時，仍會按輸入值保留
+Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed.
+= 技能範圍為0到8，屬性為0到10。技能只能訓練到各自的上限；在此將等級提高到超過船員可達到的值時，仍會按輸入值保留。
 
 Skills run 0–100.
 = 技能範圍為0–100。
@@ -20087,8 +20027,8 @@ Waypoints
 Weaken minions
 = 削弱嘍囉
 
-Weapon elements (fusion materials you own)
-= 武器元素（擁有的融合材料）
+Weapon elements
+= 武器元素
 
 Weapon parts
 = 武器零件
@@ -20807,8 +20747,8 @@ Whole Dog gem
 Whole Dog key
 = Whole Dog：鑰匙
 
-<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. The save is an Unreal file holding the whole character as JSON text; it is opened and written back as that string. Close the game first.
-= %LOCALAPPDATA%\Frontiers\Saved\SaveGames 中的 <id>-<n>-CharacterData.sav。該存檔是以JSON文字儲存整個角色的Unreal檔案，會作為該字串開啟並寫回。請先關閉遊戲。
+<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. Close the game first.
+= %LOCALAPPDATA%\Frontiers\Saved\SaveGames 中的 <id>-<n>-CharacterData.sav。請先關閉遊戲。
 
 GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs. Close the game first.
 = 位於 Documents\Streets of Rogue\CloudData 的 GameUnlocks.dat。Nuggets 用於購買解鎖項；每個角色、道具、特質和樓層都會列出解鎖狀態和價格。請先關閉遊戲。
@@ -24645,8 +24585,8 @@ Doctors
 Enemies killed unseen
 = 未被發現擊殺的敵人
 
-SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are marked complete (true or false).
-= %APPDATA%\ToothAndTail 中的 SaveData.xml。哪些戰役任務被標記為已完成(true 或 false)。
+SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are complete.
+= %APPDATA%\ToothAndTail 中的 SaveData.xml。哪些戰役任務被標記為已完成。
 
 Campaign missions
 = 戰役任務
@@ -25002,8 +24942,8 @@ Equipment maximum health
 Highest difficulty
 = 最高難度
 
-LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames (Unreal GVAS). The best rating, best time and number of completions of every mission and mode. Close the game first.
-= 來自 %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames 的 LevelStats.sav(Unreal GVAS)。每個任務和模式的最佳評級、最佳用時和完成次數。請先關閉遊戲。
+LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames. The best rating, best time and number of completions of every mission and mode. Close the game first.
+= 來自 %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames 的 LevelStats.sav。每個任務和模式的最佳評級、最佳用時和完成次數。請先關閉遊戲。
 
 Best rating
 = 最佳評級
@@ -31028,17 +30968,14 @@ Close the game first. The save is decrypted with your Steam account number and e
 Close the game first. The stream cipher and the word checksum are written again. Officers are shown by their number in the save, not by name.
 = 請先關閉遊戲。流密碼和字總和檢查碼會重新寫入。武將按存檔中的編號顯示，而非名字。
 
-Crafting materials (you own)
-= 你擁有的製作材料
-
 Dojo
 = 道場
 
 Musou
 = 無雙
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each of the nine campaign slots in use; every encrypted block and its seed are handled.
-= Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata 中的 SAVEDATA.BIN。九個使用中的戰役存檔位各自的金幣和你擁有的材料；每個加密塊及其種子都會自動處理。
+SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each campaign slot in use. Close the game first.
+= Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata 中的 SAVEDATA.BIN。每個使用中的戰役存檔位的金幣和材料。請先關閉遊戲。
 
 SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS OROCHI 3 Ultimate\\SAVEDATA. Growth Points, Gems, each officer's Health, Musou, Attack, Defense and Speed, and the weapon attribute orbs and crafting materials you own.
 = Documents\\KoeiTecmo\\WARRIORS OROCHI 3 Ultimate\\SAVEDATA 中的 SAVEDATA.BIN。成長點、寶石、每名武將的生命、無雙、攻擊、防禦和速度，以及你擁有的武器屬性寶珠和製作材料。
@@ -31049,35 +30986,8 @@ SAVEDATA00.BIN from Documents\\KoeiTecmo\\SAMURAI WARRIORS 5\\Savedata (made in 
 Shared skill points
 = 共享技能點
 
-Slot 1: materials
-= 存檔位1:材料
-
-Slot 2: materials
-= 存檔位2:材料
-
-Slot 3: materials
-= 存檔位3:材料
-
-Slot 4: materials
-= 存檔位4:材料
-
-Slot 5: materials
-= 存檔位5:材料
-
-Slot 6: materials
-= 存檔位6:材料
-
-Slot 7: materials
-= 存檔位7:材料
-
-Slot 8: materials
-= 存檔位8:材料
-
 Slot 9
 = 存檔位9
-
-Slot 9: materials
-= 存檔位9:材料
 
 Stock EXP
 = 儲備經驗
@@ -31088,8 +30998,8 @@ Stock weapon mastery
 The save is plain data with no checksum. Close the game first. Officers, orbs and materials are shown by their number in the save, not by name; only orbs and materials you own are listed.
 = 此存檔為明文資料，沒有總和檢查碼。請先關閉遊戲。武將、寶珠和材料按存檔中的編號顯示，而非名字；只列出你擁有的寶珠和材料。
 
-Weapon attribute orbs (fusion materials you own)
-= 武器屬性寶珠(你擁有的融合材料)
+Weapon attribute orbs
+= 武器屬性寶珠
 
 save.dat from Documents\\KOEI\\Samurai Warriors 2 (the original 2008 release). Money and the stored stats of each unlocked officer; the checksum is handled.
 = Documents\\KOEI\\Samurai Warriors 2 中的 save.dat(2008年原版)。金錢以及每名已解鎖武將儲存的能力值；總和檢查碼會自動處理。
@@ -31129,8 +31039,8 @@ Times cheated
 Times wasted
 = 死亡次數
 
-An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
-= SPT 配置檔案(user/profiles/<id>.json),一個普通的 JSON 檔案。可編輯 PMC 的等級與經驗、技能、商人聲望、生命值，以及儲藏箱中的盧布、美元和歐元堆疊。
+An SPT profile (user/profiles/<id>.json), with your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
+= SPT 配置檔案(user/profiles/<id>.json)。可編輯 PMC 的等級與經驗、技能、商人聲望、生命值，以及儲藏箱中的盧布、美元和歐元堆疊。
 
 Currency stacks
 = 貨幣堆疊
@@ -45883,8 +45793,8 @@ Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Reve
 
 # data/games/slay-the-spire-*.toml (preferences screens)
 
-STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Close the game first.
-= 遊戲 preferences 資料夾中的 STSDataVagabond(鐵甲戰士)、STSDataTheSilent、STSDataDefect 或 STSDataWatcher(純 JSON;數字以文字形式儲存)。已解鎖的最高進階、勝負場次、連勝、爬過的層數與遊戲時間。請先關閉遊戲。
+STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder. The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Close the game first.
+= 遊戲 preferences 資料夾中的 STSDataVagabond(鐵甲戰士)、STSDataTheSilent、STSDataDefect 或 STSDataWatcher。已解鎖的最高進階、勝負場次、連勝、爬過的層數與遊戲時間。請先關閉遊戲。
 
 Highest Ascension unlocked
 = 已解鎖的最高進階
@@ -45913,8 +45823,8 @@ Best Daily Climb score
 Fastest victory (seconds)
 = 最快勝利(秒)
 
-STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Close the game first.
-= 遊戲 preferences 資料夾中的 STSUnlockProgress(純 JSON;數字以文字形式儲存)。每個角色的解鎖等級，以及距離下一次解鎖的進度與花費。請先關閉遊戲。
+STSUnlockProgress from the game's preferences folder. Each character's unlock level and the progress and cost towards the next unlock. Close the game first.
+= 遊戲 preferences 資料夾中的 STSUnlockProgress。每個角色的解鎖等級，以及距離下一次解鎖的進度與花費。請先關閉遊戲。
 
 Ironclad unlock level
 = 鐵甲戰士解鎖等級
@@ -47411,17 +47321,11 @@ Neon EXP
 Sophia EXP
 = 索菲亞經驗
 
-slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills.
-= Documents\My Games\Secret of Mana 中的 slot_01.sav 等存檔。金錢、隊伍、物品，以及武器和魔法熟練度。
+slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills. Each skill level takes 100 points.
+= Documents\My Games\Secret of Mana 中的 slot_01.sav 等存檔。金錢、隊伍、物品，以及武器和魔法熟練度。技能每 100 點升一級。
 
 Game screen: money, each hero's experience, HP and MP, the healing items, and the weapon and magic skills
 = 遊戲畫面：金錢、每名主角的經驗、HP和MP、恢復物品，以及武器和魔法熟練度
-
-Weapon skills (100 per level)
-= 武器熟練度（每級 100）
-
-Magic (100 per level)
-= 魔法（每級 100）
 
 Royal Jam
 = 蜂王漿
@@ -48205,9 +48109,6 @@ Bonding XP
 
 Dirt
 = 髒汙
-
-Weapon condition (0 like new, 1 worn out)
-= 武器狀態（0 為全新，1 為磨損殆盡）
 
 Wear
 = 磨損
@@ -49712,8 +49613,8 @@ Adds one copy of every card and leader you don't own yet.
 Counts stop at the most one stack holds. Quest items and things that don't stack are shown only.
 = 數量最多為一組的上限。任務物品和不能堆疊的東西僅供檢視。
 
-Each piece's condition, up to 100. A ✓ marks what Geralt has equipped.
-= 每件裝備的耐久狀態，最高 100。✓ 表示傑洛特已裝備。
+Each piece's condition, up to 100. A * marks what Geralt has equipped.
+= 每件裝備的耐久狀態，最高 100。* 表示傑洛特已裝備。
 
 Gwent cards
 = 昆特牌
@@ -54533,3 +54434,84 @@ Chaingun rounds
 
 Shurikens
 = 手裏劍
+
+Barricaded Suspects
+= 據守嫌犯
+
+Active Shooter
+= 持槍襲擊者
+
+Bomb Threat
+= 炸彈威脅
+
+Hostage Rescue
+= 解救人質
+
+Raid
+= 突襲
+
+Mission {0}
+= 任務 {0}
+
+Plane {0}
+= 飛機 {0}
+
+Crew member {0}
+= 隊員 {0}
+
+Weapon condition
+= 武器狀況
+
+Stars to spend (solo)
+= 可用星星（單人）
+
+Fighters, save slot 1
+= 戰士，存檔位 1
+
+Fighters, save slot 2
+= 戰士，存檔位 2
+
+Fighters, save slot 3
+= 戰士，存檔位 3
+
+Inventory slot {0}
+= 物品欄位 {0}
+
+Corral {0}
+= 圍欄 {0}
+
+Coop {0}
+= 雞舍 {0}
+
+Garden {0}
+= 菜園 {0}
+
+Silo {0}
+= 筒倉 {0}
+
+Progress to the next level
+= 升級進度
+
+Skill points that can be taken back
+= 可收回的技能點
+
+Lowest difficulty played
+= 玩過的最低難度
+
+Tower {0}
+= 塔 {0}
+
+Championship {0}
+= 錦標賽 {0}
+
+Your faction's account
+= 你的勢力帳戶
+
+Ships, stations and wares are in the Advanced tab.
+= 艦船、太空站和貨物在「高階」分頁中。
+
+What the Avenger has in storage.
+= 復仇者號倉庫中的物品。
+
+Class {0}
+= 職業 {0}

@@ -137,6 +137,21 @@ fn pouch(b: &mut Builder, d: &[u8], map: &HashMap<u32, usize>, group: &str, name
     }
 }
 
+/// The words of a part's id without the kind before them and the letter and number after:
+/// "DgnObj_Small_SpikeDynamic_A_01" is "Small Spike Dynamic".
+fn part_words(id: &str) -> String {
+    let short = |w: &&str| w.len() == 1 || w.bytes().all(|c| c.is_ascii_digit());
+    let words: Vec<&str> = id.split('_').filter(|w| !w.is_empty() && !w.ends_with("Obj")).filter(|w| !short(w)).collect();
+    let mut out = String::new();
+    for c in words.join(" ").chars() {
+        if c.is_uppercase() && out.ends_with(char::is_lowercase) {
+            out.push(' ');
+        }
+        out.push(c);
+    }
+    if out.is_empty() { id.to_string() } else { out }
+}
+
 /// The equipment pouches, one row per slot with an item. The durability and the bonus can be
 /// changed; the item and what is fused to it are shown as they are.
 fn gear(b: &mut Builder, d: &[u8], map: &HashMap<u32, usize>, g: &Gear) {
@@ -148,7 +163,7 @@ fn gear(b: &mut Builder, d: &[u8], map: &HashMap<u32, usize>, g: &Gear) {
         let shown = item_label(&id).unwrap_or(&id).to_string();
         b.info(&[g.group, &row, "Item"], shown);
         if let Some((f_at, _)) = fused.filter(|(_, f)| i < *f) {
-            let text = item_name(d, f_at + i * 0x40).map(|f| item_label(&f).map(str::to_string).unwrap_or(f)).unwrap_or_default();
+            let text = item_name(d, f_at + i * 0x40).map(|f| item_label(&f).map_or_else(|| part_words(&f), str::to_string)).unwrap_or_default();
             b.info(&[g.group, &row, "Fused with"], text);
         }
         b.ranged(&[g.group, &row, "Durability"], l_at + i * 4, Kind::I32, 1, i64::from(i32::MAX));

@@ -1436,12 +1436,6 @@ Experience in this level
 Fifth fighter
 = 다섯 번째 파이터
 
-Fifth fighter, save slot 2
-= 다섯 번째 파이터, 슬롯 2
-
-Fifth fighter, save slot 3
-= 다섯 번째 파이터, 슬롯 3
-
 Fines paid
 = 낸 벌금
 
@@ -1588,12 +1582,6 @@ Service visits
 
 Sixth fighter
 = 여섯 번째 파이터
-
-Sixth fighter, save slot 2
-= 여섯 번째 파이터, 슬롯 2
-
-Sixth fighter, save slot 3
-= 여섯 번째 파이터, 슬롯 3
 
 Throwing knives
 = 투척용 칼
@@ -6252,24 +6240,6 @@ Kept credits
 Known
 = 발견함
 
-Kunio
-= 쿠니오
-
-Kunio, save slot 2
-= 쿠니오, 저장 슬롯 2
-
-Kunio, save slot 3
-= 쿠니오, 저장 슬롯 3
-
-Kyoko
-= 쿄코
-
-Kyoko, save slot 2
-= 쿄코, 저장 슬롯 2
-
-Kyoko, save slot 3
-= 쿄코, 저장 슬롯 3
-
 Laminator
 = Laminator
 
@@ -6305,15 +6275,6 @@ Materials in storage
 
 Metal tube
 = Metal tube
-
-Misako
-= 미사코
-
-Misako, save slot 2
-= 미사코, 저장 슬롯 2
-
-Misako, save slot 3
-= 미사코, 저장 슬롯 3
 
 Mouse ball
 = Mouse ball
@@ -6368,15 +6329,6 @@ Resurrect
 
 Rift keys
 = 균열 열쇠
-
-Riki
-= 리키
-
-Riki, save slot 2
-= 리키, 저장 슬롯 2
-
-Riki, save slot 3
-= 리키, 저장 슬롯 3
 
 Roulette wheel
 = Roulette wheel
@@ -12021,8 +11973,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 6 Pale Ore
 = 6 Pale Ore
 
-<n>.sav: your money; the map, mount and play time are shown for reference. Characters and items are kept in the game's own records after the save's properties and are left as they are.
-= <n>.sav: 돈을 편집합니다. 지도, 탈것, 플레이 시간은 참고용으로 표시됩니다. 캐릭터와 아이템은 세이브 속성 뒤에 있는 게임 자체 기록에 보관되며 그대로 유지됩니다.
+<n>.sav, one file per save. Your money and play time. Close the game first.
+= <n>.sav (세이브마다 파일 하나). 소지금과 플레이 시간. 먼저 게임을 종료하세요.
 
 <number>.save in the Ubisoft Connect savegames folder (game 1875 or 1957). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is.
 = Ubisoft Connect 세이브 폴더의 <number>.save(게임 1875 또는 1957). 세이브는 암호 해제 및 압축 해제된 후 블록 검사와 함께 다시 압축됩니다. 세이브가 속한 계정은 유지됩니다. 먼저 게임을 닫고 Ubisoft Connect에서 클라우드 세이브를 끄세요. 그렇지 않으면 이전 세이브가 돌아올 수 있습니다. 세이브는 아직 이해되지 않은 4바이트 값으로 끝나며 그대로 유지됩니다.
@@ -13370,9 +13322,6 @@ Chalk pouch
 Challenges
 = 도전 과제
 
-Challenges (rank 0 to 10)
-= 도전 과제 (랭크 0~10)
-
 Change to
 = 변경할 값
 
@@ -13759,9 +13708,6 @@ Crazy Dave's shop (1 = bought)
 
 Creature
 = 생물
-
-Credits (info line)
-= 크레딧 (정보 줄)
 
 Credits and clock
 = 크레딧 및 시계
@@ -14520,9 +14466,6 @@ Every variable in the save, named by the game's own names, is in the Tree under 
 
 Everyone to S++
 = 모두 S++로
-
-Everything else (ships, stations, wares) is in the Tree.
-= 그 밖의 모든 것(함선, 스테이션, 상품)은 트리에 있습니다.
 
 Exchange points
 = 교환 포인트
@@ -15863,9 +15806,6 @@ Items (ids)
 
 Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them — change one and check it in the game.
 = HQ가 보유한 아이템이며, 게임의 아이템 번호 기준입니다(보유 중인 것만 표시). 엘리륨, 합금, Meld도 포함됩니다. 하나를 변경한 뒤 게임에서 확인하세요.
-
-Items HQ holds, by the game's template name.
-= HQ가 보유한 아이템이며, 게임의 템플릿 이름 기준입니다.
 
 Items and currencies
 = 아이템과 화폐
@@ -18428,8 +18368,8 @@ Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all)
 Skills learned: {0} of 21
 = 습득한 스킬: 21개 중 {0}개
 
-Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed
-= 스킬은 0에서 8까지, 능력치는 0에서 10까지입니다. 스킬은 각자의 한계까지만 훈련할 수 있으므로, 승무원이 도달할 수 있는 수준을 넘겨 여기서 레벨을 올려도 입력한 값 그대로 유지됩니다
+Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed.
+= 스킬은 0에서 8까지, 능력치는 0에서 10까지입니다. 스킬은 각자의 한계까지만 훈련할 수 있으므로, 승무원이 도달할 수 있는 수준을 넘겨 여기서 레벨을 올려도 입력한 값 그대로 유지됩니다.
 
 Skills run 0–100.
 = 스킬은 0–100입니다.
@@ -20089,8 +20029,8 @@ Waypoints
 Weaken minions
 = 부하 약화
 
-Weapon elements (fusion materials you own)
-= 무기 원소 (보유한 융합 재료)
+Weapon elements
+= 무기 원소
 
 Weapon parts
 = 무기 부품
@@ -20809,8 +20749,8 @@ Whole Dog gem
 Whole Dog key
 = Whole Dog 열쇠
 
-<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. The save is an Unreal file holding the whole character as JSON text; it is opened and written back as that string. Close the game first.
-= %LOCALAPPDATA%\Frontiers\Saved\SaveGames의 <id>-<n>-CharacterData.sav입니다. 세이브는 캐릭터 전체를 JSON 텍스트로 담고 있는 Unreal 파일이며, 그 문자열로 열어서 다시 기록합니다. 먼저 게임을 종료하세요.
+<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. Close the game first.
+= %LOCALAPPDATA%\Frontiers\Saved\SaveGames의 <id>-<n>-CharacterData.sav입니다. 먼저 게임을 종료하세요.
 
 GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs. Close the game first.
 = Documents\Streets of Rogue\CloudData의 GameUnlocks.dat입니다. 너깃으로 해금을 구입하며, 모든 에이전트, 아이템, 특성, 층이 해금 여부와 비용과 함께 나열됩니다. 먼저 게임을 종료하세요.
@@ -24647,8 +24587,8 @@ Doctors
 Enemies killed unseen
 = 들키지 않고 처치한 적
 
-SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are marked complete (true or false).
-= %APPDATA%\ToothAndTail의 SaveData.xml입니다. 완료로 표시된 캠페인 미션(true 또는 false)을 편집합니다.
+SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are complete.
+= %APPDATA%\ToothAndTail의 SaveData.xml입니다. 완료로 표시된 캠페인 미션을 편집합니다.
 
 Campaign missions
 = 캠페인 미션
@@ -25004,8 +24944,8 @@ Equipment maximum health
 Highest difficulty
 = 최고 난이도
 
-LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames (Unreal GVAS). The best rating, best time and number of completions of every mission and mode. Close the game first.
-= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames의 LevelStats.sav입니다(Unreal GVAS). 모든 미션과 모드의 최고 평가, 최고 기록, 클리어 횟수를 편집합니다. 먼저 게임을 종료하십시오.
+LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames. The best rating, best time and number of completions of every mission and mode. Close the game first.
+= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames의 LevelStats.sav입니다. 모든 미션과 모드의 최고 평가, 최고 기록, 클리어 횟수를 편집합니다. 먼저 게임을 종료하십시오.
 
 Best rating
 = 최고 평가
@@ -31033,17 +30973,14 @@ Close the game first. The save is decrypted with your Steam account number and e
 Close the game first. The stream cipher and the word checksum are written again. Officers are shown by their number in the save, not by name.
 = 먼저 게임을 종료하세요. 스트림 암호와 워드 체크섬이 다시 기록됩니다. 장수는 이름이 아닌 세이브 내 번호로 표시됩니다.
 
-Crafting materials (you own)
-= 제작 재료(보유)
-
 Dojo
 = 도장
 
 Musou
 = 무쌍
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each of the nine campaign slots in use; every encrypted block and its seed are handled.
-= Documents\KoeiTecmo\WARRIORS ALL-STARS\Savedata의 SAVEDATA.BIN입니다. 사용 중인 캠페인 슬롯 아홉 개 각각의 골드와 보유 재료를 편집하며, 암호화된 모든 블록과 시드를 처리합니다.
+SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each campaign slot in use. Close the game first.
+= Documents\KoeiTecmo\WARRIORS ALL-STARS\Savedata의 SAVEDATA.BIN입니다. 사용 중인 각 캠페인 슬롯의 골드와 보유 재료입니다. 먼저 게임을 종료하세요.
 
 SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS OROCHI 3 Ultimate\\SAVEDATA. Growth Points, Gems, each officer's Health, Musou, Attack, Defense and Speed, and the weapon attribute orbs and crafting materials you own.
 = Documents\KoeiTecmo\WARRIORS OROCHI 3 Ultimate\SAVEDATA의 SAVEDATA.BIN입니다. 성장 포인트, 젬, 각 장수의 체력, 무쌍, 공격, 방어, 속도, 그리고 보유한 무기 속성 오브와 제작 재료를 편집합니다.
@@ -31054,35 +30991,8 @@ SAVEDATA00.BIN from Documents\\KoeiTecmo\\SAMURAI WARRIORS 5\\Savedata (made in 
 Shared skill points
 = 공유 스킬 포인트
 
-Slot 1: materials
-= 슬롯 1: 재료
-
-Slot 2: materials
-= 슬롯 2: 재료
-
-Slot 3: materials
-= 슬롯 3: 재료
-
-Slot 4: materials
-= 슬롯 4: 재료
-
-Slot 5: materials
-= 슬롯 5: 재료
-
-Slot 6: materials
-= 슬롯 6: 재료
-
-Slot 7: materials
-= 슬롯 7: 재료
-
-Slot 8: materials
-= 슬롯 8: 재료
-
 Slot 9
 = 슬롯 9
-
-Slot 9: materials
-= 슬롯 9: 재료
 
 Stock EXP
 = 보관 경험치
@@ -31093,8 +31003,8 @@ Stock weapon mastery
 The save is plain data with no checksum. Close the game first. Officers, orbs and materials are shown by their number in the save, not by name; only orbs and materials you own are listed.
 = 이 세이브는 체크섬이 없는 일반 데이터입니다. 먼저 게임을 종료하세요. 장수, 오브, 재료는 이름이 아닌 세이브 내 번호로 표시되며, 보유한 오브와 재료만 나열됩니다.
 
-Weapon attribute orbs (fusion materials you own)
-= 무기 속성 오브(보유한 융합 재료)
+Weapon attribute orbs
+= 무기 속성 오브
 
 save.dat from Documents\\KOEI\\Samurai Warriors 2 (the original 2008 release). Money and the stored stats of each unlocked officer; the checksum is handled.
 = Documents\KOEI\Samurai Warriors 2(2008년 오리지널 출시판)의 save.dat입니다. 돈과 해금된 각 장수의 저장된 능력치를 편집하며, 체크섬을 처리합니다.
@@ -31134,8 +31044,8 @@ Times cheated
 Times wasted
 = 사망 횟수
 
-An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
-= SPT 프로필(user/profiles/<id>.json)로, 일반 JSON 파일입니다. PMC의 레벨과 경험치, 스킬, 상인 평판, 체력, 보관함에 있는 루블, 달러, 유로 묶음을 편집합니다.
+An SPT profile (user/profiles/<id>.json), with your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
+= SPT 프로필(user/profiles/<id>.json)입니다. PMC의 레벨과 경험치, 스킬, 상인 평판, 체력, 보관함에 있는 루블, 달러, 유로 묶음을 편집합니다.
 
 Currency stacks
 = 화폐 묶음
@@ -45891,8 +45801,8 @@ Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Reve
 
 # data/games/slay-the-spire-*.toml (preferences screens)
 
-STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Close the game first.
-= 게임의 preferences 폴더에 있는 STSDataVagabond(아이언클래드), STSDataTheSilent, STSDataDefect 또는 STSDataWatcher(일반 JSON, 숫자는 텍스트로 저장됨). 해금한 최고 승천 단계, 승패, 연승, 오른 층 수, 플레이 시간. 먼저 게임을 닫으세요.
+STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder. The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Close the game first.
+= 게임의 preferences 폴더에 있는 STSDataVagabond(아이언클래드), STSDataTheSilent, STSDataDefect 또는 STSDataWatcher. 해금한 최고 승천 단계, 승패, 연승, 오른 층 수, 플레이 시간. 먼저 게임을 닫으세요.
 
 Highest Ascension unlocked
 = 해금한 최고 승천 단계
@@ -45921,8 +45831,8 @@ Best Daily Climb score
 Fastest victory (seconds)
 = 최단 승리(초)
 
-STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Close the game first.
-= 게임의 preferences 폴더에 있는 STSUnlockProgress(일반 JSON, 숫자는 텍스트로 저장됨). 각 캐릭터의 해금 레벨과 다음 해금까지의 진행도 및 비용. 먼저 게임을 닫으세요.
+STSUnlockProgress from the game's preferences folder. Each character's unlock level and the progress and cost towards the next unlock. Close the game first.
+= 게임의 preferences 폴더에 있는 STSUnlockProgress. 각 캐릭터의 해금 레벨과 다음 해금까지의 진행도 및 비용. 먼저 게임을 닫으세요.
 
 Ironclad unlock level
 = 아이언클래드 해금 레벨
@@ -47421,17 +47331,11 @@ Neon EXP
 Sophia EXP
 = 소피아 경험치
 
-slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills.
-= Documents\My Games\Secret of Mana의 slot_01.sav 등 세이브. 돈, 파티, 아이템, 무기와 마법 숙련도.
+slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills. Each skill level takes 100 points.
+= Documents\My Games\Secret of Mana의 slot_01.sav 등 세이브. 돈, 파티, 아이템, 무기와 마법 숙련도. 스킬은 100포인트마다 한 레벨 오릅니다.
 
 Game screen: money, each hero's experience, HP and MP, the healing items, and the weapon and magic skills
 = 게임 화면: 돈, 영웅별 경험치·HP·MP, 회복 아이템, 무기와 마법 숙련도
-
-Weapon skills (100 per level)
-= 무기 숙련도 (레벨당 100)
-
-Magic (100 per level)
-= 마법 (레벨당 100)
 
 Royal Jam
 = 로열 젤리
@@ -48215,9 +48119,6 @@ Bonding XP
 
 Dirt
 = 더러움
-
-Weapon condition (0 like new, 1 worn out)
-= 무기 상태 (0은 새것, 1은 낡음)
 
 Wear
 = 마모
@@ -49722,8 +49623,8 @@ Adds one copy of every card and leader you don't own yet.
 Counts stop at the most one stack holds. Quest items and things that don't stack are shown only.
 = 개수는 한 묶음의 최대치까지입니다. 퀘스트 아이템과 겹쳐지지 않는 물건은 표시만 됩니다.
 
-Each piece's condition, up to 100. A ✓ marks what Geralt has equipped.
-= 각 장비의 상태이며 최대 100입니다. ✓는 게롤트가 착용 중인 장비입니다.
+Each piece's condition, up to 100. A * marks what Geralt has equipped.
+= 각 장비의 상태이며 최대 100입니다. *는 게롤트가 착용 중인 장비입니다.
 
 Gwent cards
 = 궨트 카드
@@ -54697,3 +54598,84 @@ Chaingun rounds
 
 Shurikens
 = 수리검
+
+Barricaded Suspects
+= 바리케이드 용의자
+
+Active Shooter
+= 총기 난사범
+
+Bomb Threat
+= 폭탄 위협
+
+Hostage Rescue
+= 인질 구출
+
+Raid
+= 급습
+
+Mission {0}
+= 임무 {0}
+
+Plane {0}
+= 비행기 {0}
+
+Crew member {0}
+= 대원 {0}
+
+Weapon condition
+= 무기 상태
+
+Stars to spend (solo)
+= 사용 가능한 별(솔로)
+
+Fighters, save slot 1
+= 전사, 저장 슬롯 1
+
+Fighters, save slot 2
+= 전사, 저장 슬롯 2
+
+Fighters, save slot 3
+= 전사, 저장 슬롯 3
+
+Inventory slot {0}
+= 인벤토리 칸 {0}
+
+Corral {0}
+= 우리 {0}
+
+Coop {0}
+= 닭장 {0}
+
+Garden {0}
+= 정원 {0}
+
+Silo {0}
+= 사일로 {0}
+
+Progress to the next level
+= 다음 레벨까지의 진행도
+
+Skill points that can be taken back
+= 되돌릴 수 있는 스킬 포인트
+
+Lowest difficulty played
+= 플레이한 가장 낮은 난이도
+
+Tower {0}
+= 탑 {0}
+
+Championship {0}
+= 챔피언십 {0}
+
+Your faction's account
+= 내 세력의 계좌
+
+Ships, stations and wares are in the Advanced tab.
+= 함선, 정거장, 상품은 고급 탭에 있습니다.
+
+What the Avenger has in storage.
+= 어벤저 창고에 있는 물품입니다.
+
+Class {0}
+= 클래스 {0}

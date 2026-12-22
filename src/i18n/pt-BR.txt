@@ -1436,12 +1436,6 @@ Experience in this level
 Fifth fighter
 = Quinto lutador
 
-Fifth fighter, save slot 2
-= Quinto lutador, save 2
-
-Fifth fighter, save slot 3
-= Quinto lutador, save 3
-
 Fines paid
 = Multas pagas
 
@@ -1588,12 +1582,6 @@ Service visits
 
 Sixth fighter
 = Sexto lutador
-
-Sixth fighter, save slot 2
-= Sexto lutador, save 2
-
-Sixth fighter, save slot 3
-= Sexto lutador, save 3
 
 Throwing knives
 = Facas de arremesso
@@ -6252,24 +6240,6 @@ Kept credits
 Known
 = Conhecida
 
-Kunio
-= Kunio
-
-Kunio, save slot 2
-= Kunio, save 2
-
-Kunio, save slot 3
-= Kunio, save 3
-
-Kyoko
-= Kyoko
-
-Kyoko, save slot 2
-= Kyoko, save 2
-
-Kyoko, save slot 3
-= Kyoko, save 3
-
 Laminator
 = Laminator
 
@@ -6305,15 +6275,6 @@ Materials in storage
 
 Metal tube
 = Metal tube
-
-Misako
-= Misako
-
-Misako, save slot 2
-= Misako, save 2
-
-Misako, save slot 3
-= Misako, save 3
 
 Mouse ball
 = Mouse ball
@@ -6368,15 +6329,6 @@ Resurrect
 
 Rift keys
 = Chaves da fenda
-
-Riki
-= Riki
-
-Riki, save slot 2
-= Riki, save 2
-
-Riki, save slot 3
-= Riki, save 3
 
 Roulette wheel
 = Roulette wheel
@@ -12021,8 +11973,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 6 Pale Ore
 = 6 Pale Ore
 
-<n>.sav: your money; the map, mount and play time are shown for reference. Characters and items are kept in the game's own records after the save's properties and are left as they are.
-= <n>.sav: seu dinheiro; o mapa, a montaria e o tempo de jogo são mostrados só para referência. Personagens e itens ficam nos registros próprios do jogo após as propriedades do save e não são alterados.
+<n>.sav, one file per save. Your money and play time. Close the game first.
+= <n>.sav, um arquivo por save. Seu dinheiro e o tempo de jogo. Feche o jogo antes.
 
 <number>.save in the Ubisoft Connect savegames folder (game 1875 or 1957). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is.
 = <number>.save na pasta de saves da Ubisoft Connect (jogo 1875 ou 1957). O save é desembaralhado, descompactado e compactado de novo com suas verificações de bloco; a conta a que pertence é mantida. Feche o jogo e desative os saves na nuvem na Ubisoft Connect antes, ou o save antigo pode voltar. O save termina com um valor de 4 bytes que ainda não é compreendido e é mantido como está.
@@ -13370,9 +13322,6 @@ Chalk pouch
 Challenges
 = Desafios
 
-Challenges (rank 0 to 10)
-= Desafios (rank 0 a 10)
-
 Change to
 = Alterar para
 
@@ -13759,9 +13708,6 @@ Crazy Dave's shop (1 = bought)
 
 Creature
 = Criatura
-
-Credits (info line)
-= Créditos (linha de informação)
 
 Credits and clock
 = Créditos e relógio
@@ -14488,9 +14434,6 @@ Every variable in the save, named by the game's own names, is in the Tree under 
 
 Everyone to S++
 = Todos para S++
-
-Everything else (ships, stations, wares) is in the Tree.
-= Todo o resto (naves, estações, mercadorias) está na Árvore.
 
 Exchange points
 = Pontos de troca
@@ -15853,9 +15796,6 @@ Items (ids)
 
 Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them — change one and check it in the game.
 = Itens que a sede guarda, pelo número de item do jogo (só os que você tem são listados). Elerium, ligas e Meld estão entre eles — altere um e confira no jogo.
-
-Items HQ holds, by the game's template name.
-= Itens que a sede guarda, pelo nome de modelo do jogo.
 
 Items and currencies
 = Itens e moedas
@@ -18484,8 +18424,8 @@ Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all)
 Skills learned: {0} of 21
 = Habilidades aprendidas: {0} de 21
 
-Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed
-= As habilidades vão de 0 a 8 e os atributos de 0 a 10. Uma habilidade só pode ser treinada até o seu próprio limite; elevar aqui um nível além do que um tripulante poderia alcançar mantém o valor como digitado
+Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed.
+= As habilidades vão de 0 a 8 e os atributos de 0 a 10. Uma habilidade só pode ser treinada até o seu próprio limite; elevar aqui um nível além do que um tripulante poderia alcançar mantém o valor como digitado.
 
 Skills run 0–100.
 = As habilidades vão de 0–100.
@@ -20143,8 +20083,8 @@ Waypoints
 Weaken minions
 = Enfraquecer lacaios
 
-Weapon elements (fusion materials you own)
-= Elementos de arma (materiais de fusão que você tem)
+Weapon elements
+= Elementos de arma
 
 Weapon parts
 = Peças de arma
@@ -20832,8 +20772,8 @@ Whole Dog gem
 Whole Dog key
 = Whole Dog: chave
 
-<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. The save is an Unreal file holding the whole character as JSON text; it is opened and written back as that string. Close the game first.
-= <id>-<n>-CharacterData.sav em %LOCALAPPDATA%\Frontiers\Saved\SaveGames. O save é um arquivo Unreal que guarda o personagem inteiro como texto JSON; ele é aberto e gravado de volta como essa string. Feche o jogo antes.
+<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. Close the game first.
+= <id>-<n>-CharacterData.sav em %LOCALAPPDATA%\Frontiers\Saved\SaveGames. Feche o jogo antes.
 
 GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs. Close the game first.
 = GameUnlocks.dat em Documents\Streets of Rogue\CloudData. Nuggets compram desbloqueios; cada agente, item, traço e andar é listado com o status de desbloqueio e o custo. Feche o jogo antes.
@@ -24653,8 +24593,8 @@ Doctors
 Enemies killed unseen
 = Inimigos mortos sem ser visto
 
-SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are marked complete (true or false).
-= SaveData.xml de %APPDATA%\ToothAndTail. Quais missões da campanha estão marcadas como concluídas (true ou false).
+SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are complete.
+= SaveData.xml de %APPDATA%\ToothAndTail. Quais missões da campanha estão marcadas como concluídas.
 
 Campaign missions
 = Missões da campanha
@@ -25010,8 +24950,8 @@ Equipment maximum health
 Highest difficulty
 = Dificuldade máxima
 
-LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames (Unreal GVAS). The best rating, best time and number of completions of every mission and mode. Close the game first.
-= LevelStats.sav de %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames (Unreal GVAS). A melhor nota, o melhor tempo e o número de conclusões de cada missão e modo. Feche o jogo antes.
+LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames. The best rating, best time and number of completions of every mission and mode. Close the game first.
+= LevelStats.sav de %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. A melhor nota, o melhor tempo e o número de conclusões de cada missão e modo. Feche o jogo antes.
 
 Best rating
 = Melhor nota
@@ -31039,17 +30979,14 @@ Close the game first. The save is decrypted with your Steam account number and e
 Close the game first. The stream cipher and the word checksum are written again. Officers are shown by their number in the save, not by name.
 = Feche o jogo primeiro. A cifra de fluxo e a soma de verificação de palavras são gravadas de novo. Os oficiais aparecem pelo número no save, não pelo nome.
 
-Crafting materials (you own)
-= Materiais de criação (que você possui)
-
 Dojo
 = Dojo
 
 Musou
 = Musou
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each of the nine campaign slots in use; every encrypted block and its seed are handled.
-= SAVEDATA.BIN de Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. O ouro e os materiais que você possui em cada um dos nove slots de campanha em uso; cada bloco criptografado e sua semente são tratados.
+SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each campaign slot in use. Close the game first.
+= SAVEDATA.BIN de Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. O ouro e os materiais de cada slot de campanha em uso. Feche o jogo antes.
 
 SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS OROCHI 3 Ultimate\\SAVEDATA. Growth Points, Gems, each officer's Health, Musou, Attack, Defense and Speed, and the weapon attribute orbs and crafting materials you own.
 = SAVEDATA.BIN de Documents\\KoeiTecmo\\WARRIORS OROCHI 3 Ultimate\\SAVEDATA. Pontos de crescimento, gemas, e a saúde, Musou, ataque, defesa e velocidade de cada oficial, além dos orbes de atributo de arma e materiais de criação que você possui.
@@ -31060,35 +30997,8 @@ SAVEDATA00.BIN from Documents\\KoeiTecmo\\SAMURAI WARRIORS 5\\Savedata (made in 
 Shared skill points
 = Pontos de habilidade compartilhados
 
-Slot 1: materials
-= Slot 1: materiais
-
-Slot 2: materials
-= Slot 2: materiais
-
-Slot 3: materials
-= Slot 3: materiais
-
-Slot 4: materials
-= Slot 4: materiais
-
-Slot 5: materials
-= Slot 5: materiais
-
-Slot 6: materials
-= Slot 6: materiais
-
-Slot 7: materials
-= Slot 7: materiais
-
-Slot 8: materials
-= Slot 8: materiais
-
 Slot 9
 = Slot 9
-
-Slot 9: materials
-= Slot 9: materiais
 
 Stock EXP
 = EXP armazenada
@@ -31099,8 +31009,8 @@ Stock weapon mastery
 The save is plain data with no checksum. Close the game first. Officers, orbs and materials are shown by their number in the save, not by name; only orbs and materials you own are listed.
 = O save é composto de dados simples, sem soma de verificação. Feche o jogo primeiro. Oficiais, orbes e materiais aparecem pelo número no save, não pelo nome; só são listados os orbes e materiais que você possui.
 
-Weapon attribute orbs (fusion materials you own)
-= Orbes de atributo de arma (materiais de fusão que você possui)
+Weapon attribute orbs
+= Orbes de atributo de arma
 
 save.dat from Documents\\KOEI\\Samurai Warriors 2 (the original 2008 release). Money and the stored stats of each unlocked officer; the checksum is handled.
 = save.dat de Documents\\KOEI\\Samurai Warriors 2 (a versão original de 2008). O dinheiro e os atributos guardados de cada oficial desbloqueado; a soma de verificação é tratada.
@@ -31140,8 +31050,8 @@ Times cheated
 Times wasted
 = Vezes que morreu
 
-An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
-= Um perfil do SPT (user/profiles/<id>.json), um arquivo JSON simples. Nível e experiência do seu PMC, habilidades, reputação com os comerciantes, saúde e as pilhas de rublos, dólares e euros do seu esconderijo.
+An SPT profile (user/profiles/<id>.json), with your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
+= Um perfil do SPT (user/profiles/<id>.json). Nível e experiência do seu PMC, habilidades, reputação com os comerciantes, saúde e as pilhas de rublos, dólares e euros do seu esconderijo.
 
 Currency stacks
 = Pilhas de moeda
@@ -45890,8 +45800,8 @@ Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Reve
 
 # data/games/slay-the-spire-*.toml (preferences screens)
 
-STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Close the game first.
-= STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect ou STSDataWatcher da pasta de preferências do jogo (JSON simples; os números ficam guardados como texto). Maior Ascensão desbloqueada, vitórias e derrotas, sequências, andares subidos e tempo de jogo. Feche o jogo antes.
+STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder. The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Close the game first.
+= STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect ou STSDataWatcher da pasta de preferências do jogo. Maior Ascensão desbloqueada, vitórias e derrotas, sequências, andares subidos e tempo de jogo. Feche o jogo antes.
 
 Highest Ascension unlocked
 = Maior Ascensão desbloqueada
@@ -45920,8 +45830,8 @@ Best Daily Climb score
 Fastest victory (seconds)
 = Vitória mais rápida (segundos)
 
-STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Close the game first.
-= STSUnlockProgress da pasta de preferências do jogo (JSON simples; os números ficam guardados como texto). Nível de desbloqueio de cada personagem, e progresso e custo até o próximo desbloqueio. Feche o jogo antes.
+STSUnlockProgress from the game's preferences folder. Each character's unlock level and the progress and cost towards the next unlock. Close the game first.
+= STSUnlockProgress da pasta de preferências do jogo. Nível de desbloqueio de cada personagem, e progresso e custo até o próximo desbloqueio. Feche o jogo antes.
 
 Ironclad unlock level
 = Nível de desbloqueio do Ironclad
@@ -47418,17 +47328,11 @@ Neon EXP
 Sophia EXP
 = EXP de Sophia
 
-slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills.
-= slot_01.sav e os outros saves em Documentos\My Games\Secret of Mana. Dinheiro, grupo, itens e habilidades de armas e magia.
+slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills. Each skill level takes 100 points.
+= slot_01.sav e os outros saves em Documentos\My Games\Secret of Mana. Dinheiro, grupo, itens e habilidades de armas e magia. Cada nível de habilidade exige 100 pontos.
 
 Game screen: money, each hero's experience, HP and MP, the healing items, and the weapon and magic skills
 = Tela do jogo: dinheiro, experiência, PV e PM de cada herói, itens de cura e habilidades de armas e magia
-
-Weapon skills (100 per level)
-= Habilidades de armas (100 por nível)
-
-Magic (100 per level)
-= Magia (100 por nível)
 
 Royal Jam
 = Geleia real
@@ -48212,9 +48116,6 @@ Bonding XP
 
 Dirt
 = Sujeira
-
-Weapon condition (0 like new, 1 worn out)
-= Estado das armas (0 como nova, 1 desgastada)
 
 Wear
 = Desgaste
@@ -49719,8 +49620,8 @@ Adds one copy of every card and leader you don't own yet.
 Counts stop at the most one stack holds. Quest items and things that don't stack are shown only.
 = As quantidades vão até o máximo de uma pilha. Itens de missão e os que não empilham são só exibidos.
 
-Each piece's condition, up to 100. A ✓ marks what Geralt has equipped.
-= O estado de cada peça, até 100. Um ✓ marca o que Geralt tem equipado.
+Each piece's condition, up to 100. A * marks what Geralt has equipped.
+= O estado de cada peça, até 100. Um * marca o que Geralt tem equipado.
 
 Gwent cards
 = Cartas de gwent
@@ -54540,3 +54441,84 @@ Chaingun rounds
 
 Shurikens
 = Shurikens
+
+Barricaded Suspects
+= Suspeitos entrincheirados
+
+Active Shooter
+= Atirador ativo
+
+Bomb Threat
+= Ameaça de bomba
+
+Hostage Rescue
+= Resgate de reféns
+
+Raid
+= Batida
+
+Mission {0}
+= Missão {0}
+
+Plane {0}
+= Avião {0}
+
+Crew member {0}
+= Membro da equipe {0}
+
+Weapon condition
+= Estado das armas
+
+Stars to spend (solo)
+= Estrelas para gastar (solo)
+
+Fighters, save slot 1
+= Combatentes, save 1
+
+Fighters, save slot 2
+= Combatentes, save 2
+
+Fighters, save slot 3
+= Combatentes, save 3
+
+Inventory slot {0}
+= Espaço de inventário {0}
+
+Corral {0}
+= Curral {0}
+
+Coop {0}
+= Galinheiro {0}
+
+Garden {0}
+= Horta {0}
+
+Silo {0}
+= Silo {0}
+
+Progress to the next level
+= Progresso para o próximo nível
+
+Skill points that can be taken back
+= Pontos de habilidade recuperáveis
+
+Lowest difficulty played
+= Menor dificuldade jogada
+
+Tower {0}
+= Torre {0}
+
+Championship {0}
+= Campeonato {0}
+
+Your faction's account
+= Conta da sua facção
+
+Ships, stations and wares are in the Advanced tab.
+= Naves, estações e mercadorias estão na aba Avançado.
+
+What the Avenger has in storage.
+= O que há no depósito da Avenger.
+
+Class {0}
+= Classe {0}

@@ -507,7 +507,9 @@ pub fn real_cap(opts: &EditOpts, ptr: &str) -> Option<(Value, Value)> {
 /// range or an on/off field kept as 0 or 1. Screens that lay out columns of fields measure it.
 pub fn cap_shown(tree: Option<&crate::tree::TreeDoc>, ptr: &str) -> Option<(Value, String)> {
     let (lo, hi) = tree.and_then(|t| t.range(ptr)).filter(|(lo, hi)| !crate::number_input::is_type_range(lo, hi))?;
-    if !hi.as_f64().is_some_and(|h| h > 1.0) || crate::number_input::is_bit_width(&lo, &hi) {
+    // Two thousand million and up only keeps a number inside its type; the game has no such limit.
+    let game_limit = hi.as_f64().is_some_and(|h| h > 1.0 && h < 2e9 && h != f64::from(i16::MAX));
+    if !game_limit || crate::number_input::is_bit_width(&lo, &hi) {
         return None;
     }
     let text = match &hi {
@@ -573,10 +575,18 @@ fn name_box(resp: Response, opts: &EditOpts) -> Response {
     }
 }
 
+/// "EDifficultyMode::Hell" as "Hell": the choice, without the name of the list it is from.
+fn enum_word(text: &str) -> &str {
+    match text.split_once("::") {
+        Some((list, word)) if list.starts_with('E') && !word.is_empty() && [list, word].iter().all(|t| t.bytes().all(|b| b.is_ascii_alphanumeric() || b == b'_')) => word,
+        _ => text,
+    }
+}
+
 fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32, opts: &EditOpts) -> (Option<Value>, Option<Response>) {
     if !editable {
         let why = opts.tree.map(|t| t.read_only_reason(id_src)).filter(|w| !w.is_empty()).unwrap_or_else(|| tr("Read-only: this value can't be edited safely").into());
-        let r = ui.label(RichText::new(display(v)).weak().italics()).on_hover_text(why);
+        let r = ui.label(RichText::new(enum_word(&display(v))).weak().italics()).on_hover_text(why);
         return (None, Some(r));
     }
     match v {

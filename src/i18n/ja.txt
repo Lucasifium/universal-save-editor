@@ -1436,12 +1436,6 @@ Experience in this level
 Fifth fighter
 = 5人目のファイター
 
-Fifth fighter, save slot 2
-= 5人目のファイター、スロット2
-
-Fifth fighter, save slot 3
-= 5人目のファイター、スロット3
-
 Fines paid
 = 支払った罰金
 
@@ -1588,12 +1582,6 @@ Service visits
 
 Sixth fighter
 = 6人目のファイター
-
-Sixth fighter, save slot 2
-= 6人目のファイター、スロット2
-
-Sixth fighter, save slot 3
-= 6人目のファイター、スロット3
 
 Throwing knives
 = 投げナイフ
@@ -6252,24 +6240,6 @@ Kept credits
 Known
 = 発見済み
 
-Kunio
-= くにお
-
-Kunio, save slot 2
-= くにお、セーブスロット2
-
-Kunio, save slot 3
-= くにお、セーブスロット3
-
-Kyoko
-= きょうこ
-
-Kyoko, save slot 2
-= きょうこ、セーブスロット2
-
-Kyoko, save slot 3
-= きょうこ、セーブスロット3
-
 Laminator
 = Laminator
 
@@ -6305,15 +6275,6 @@ Materials in storage
 
 Metal tube
 = Metal tube
-
-Misako
-= みさこ
-
-Misako, save slot 2
-= みさこ、セーブスロット2
-
-Misako, save slot 3
-= みさこ、セーブスロット3
 
 Mouse ball
 = Mouse ball
@@ -6368,15 +6329,6 @@ Resurrect
 
 Rift keys
 = リフトキー
-
-Riki
-= りき
-
-Riki, save slot 2
-= りき、セーブスロット2
-
-Riki, save slot 3
-= りき、セーブスロット3
 
 Roulette wheel
 = Roulette wheel
@@ -12019,8 +11971,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 6 Pale Ore
 = 6 Pale Ore
 
-<n>.sav: your money; the map, mount and play time are shown for reference. Characters and items are kept in the game's own records after the save's properties and are left as they are.
-= <n>.sav：所持金。マップ、マウント、プレイ時間は参考として表示されます。キャラクターとアイテムはセーブのプロパティの後にあるゲーム独自のレコードに保存されており、そのまま残されます。
+<n>.sav, one file per save. Your money and play time. Close the game first.
+= <n>.sav (セーブごとに1ファイル)。所持金とプレイ時間。先にゲームを閉じてください。
 
 <number>.save in the Ubisoft Connect savegames folder (game 1875 or 1957). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is.
 = <number>.saveはUbisoft Connectのセーブデータフォルダー内（ゲーム1875または1957）。セーブは復号・展開され、ブロックチェックとともに再び圧縮されます。所属するアカウントは保持されます。先にゲームを閉じ、Ubisoft Connectでクラウドセーブをオフにしてください。そうしないと古いセーブが戻ることがあります。セーブの末尾には未解明の4バイト値があり、そのまま保持されます。
@@ -13368,9 +13320,6 @@ Chalk pouch
 Challenges
 = チャレンジ
 
-Challenges (rank 0 to 10)
-= チャレンジ（ランク0～10）
-
 Change to
 = 変更先
 
@@ -13757,9 +13706,6 @@ Crazy Dave's shop (1 = bought)
 
 Creature
 = クリーチャー
-
-Credits (info line)
-= クレジット（情報行）
 
 Credits and clock
 = クレジットと時計
@@ -14486,9 +14432,6 @@ Every variable in the save, named by the game's own names, is in the Tree under 
 
 Everyone to S++
 = 全員をS++に
-
-Everything else (ships, stations, wares) is in the Tree.
-= その他（船、ステーション、商品）はツリーにあります。
 
 Exchange points
 = 交換ポイント
@@ -15843,9 +15786,6 @@ Items (ids)
 
 Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them — change one and check it in the game.
 = 本部が保有するアイテム(ゲーム内のアイテム番号別、所持しているもののみ表示)。エレリウム、合金、メルドも含まれます。変更したらゲームで確認してください。
-
-Items HQ holds, by the game's template name.
-= 本部が保有するアイテム(ゲーム内のテンプレート名別)。
 
 Items and currencies
 = アイテムと通貨
@@ -18411,8 +18351,8 @@ Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all)
 Skills learned: {0} of 21
 = 習得済みスキル：{0}/21
 
-Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed
-= スキルは0～8、属性は0～10です。スキルは各自の上限までしか訓練できませんが、ここで乗組員が到達できる値を超えて上げた場合も、入力どおりに保持されます
+Skills run 0 to 8 and attributes 0 to 10. A skill can only be trained up to its own limit, so raising a level here past what a crew member could reach is kept as typed.
+= スキルは0～8、属性は0～10です。スキルは各自の上限までしか訓練できませんが、ここで乗組員が到達できる値を超えて上げた場合も、入力どおりに保持されます。
 
 Skills run 0–100.
 = スキルは0–100です。
@@ -20084,8 +20024,8 @@ Waypoints
 Weaken minions
 = 手下を弱体化
 
-Weapon elements (fusion materials you own)
-= 武器エレメント（所持している融合素材）
+Weapon elements
+= 武器エレメント
 
 Weapon parts
 = 武器パーツ
@@ -20809,8 +20749,8 @@ Whole Dog gem
 Whole Dog key
 = Whole Dog：カギ
 
-<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. The save is an Unreal file holding the whole character as JSON text; it is opened and written back as that string. Close the game first.
-= %LOCALAPPDATA%\Frontiers\Saved\SaveGames 内の <id>-<n>-CharacterData.sav。セーブはキャラクター全体をJSONテキストとして保持するUnrealファイルで、その文字列として開き、書き戻されます。先にゲームを閉じてください。
+<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. Close the game first.
+= %LOCALAPPDATA%\Frontiers\Saved\SaveGames 内の <id>-<n>-CharacterData.sav。先にゲームを閉じてください。
 
 GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs. Close the game first.
 = Documents\Streets of Rogue\CloudData 内の GameUnlocks.dat。Nuggetでアンロックを購入でき、すべてのエージェント、アイテム、特性、フロアが解放状況と費用付きで一覧表示されます。先にゲームを終了してください。
@@ -24645,8 +24585,8 @@ Doctors
 Enemies killed unseen
 = 見つからずに倒した敵
 
-SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are marked complete (true or false).
-= %APPDATA%\ToothAndTail の SaveData.xml。クリア済みとして記録されているキャンペーンミッション(true または false)。
+SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are complete.
+= %APPDATA%\ToothAndTail の SaveData.xml。クリア済みとして記録されているキャンペーンミッション。
 
 Campaign missions
 = キャンペーンミッション
@@ -25002,8 +24942,8 @@ Equipment maximum health
 Highest difficulty
 = 最高難易度
 
-LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames (Unreal GVAS). The best rating, best time and number of completions of every mission and mode. Close the game first.
-= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames の LevelStats.sav(Unreal GVAS)。各ミッションとモードのベスト評価、ベストタイム、クリア回数。先にゲームを終了してください。
+LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames. The best rating, best time and number of completions of every mission and mode. Close the game first.
+= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames の LevelStats.sav。各ミッションとモードのベスト評価、ベストタイム、クリア回数。先にゲームを終了してください。
 
 Best rating
 = ベスト評価
@@ -31028,17 +30968,14 @@ Close the game first. The save is decrypted with your Steam account number and e
 Close the game first. The stream cipher and the word checksum are written again. Officers are shown by their number in the save, not by name.
 = 先にゲームを終了してください。ストリーム暗号とワードチェックサムが書き直されます。武将は名前ではなくセーブ内の番号で表示されます。
 
-Crafting materials (you own)
-= 所持している製作素材
-
 Dojo
 = 道場
 
 Musou
 = 無双
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each of the nine campaign slots in use; every encrypted block and its seed are handled.
-= Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata の SAVEDATA.BIN。使用中の9つのキャンペーンスロットそれぞれの所持金と所持素材。暗号化された各ブロックとそのシードは自動で処理されます。
+SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each campaign slot in use. Close the game first.
+= Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata の SAVEDATA.BIN。使用中の各キャンペーンスロットの所持金と所持素材。先にゲームを閉じてください。
 
 SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS OROCHI 3 Ultimate\\SAVEDATA. Growth Points, Gems, each officer's Health, Musou, Attack, Defense and Speed, and the weapon attribute orbs and crafting materials you own.
 = Documents\\KoeiTecmo\\WARRIORS OROCHI 3 Ultimate\\SAVEDATA の SAVEDATA.BIN。成長ポイント、宝石、各武将の体力・無双・攻撃・防御・速度、所持している武器属性オーブと製作素材。
@@ -31049,35 +30986,8 @@ SAVEDATA00.BIN from Documents\\KoeiTecmo\\SAMURAI WARRIORS 5\\Savedata (made in 
 Shared skill points
 = 共有スキルポイント
 
-Slot 1: materials
-= スロット1:素材
-
-Slot 2: materials
-= スロット2:素材
-
-Slot 3: materials
-= スロット3:素材
-
-Slot 4: materials
-= スロット4:素材
-
-Slot 5: materials
-= スロット5:素材
-
-Slot 6: materials
-= スロット6:素材
-
-Slot 7: materials
-= スロット7:素材
-
-Slot 8: materials
-= スロット8:素材
-
 Slot 9
 = スロット9
-
-Slot 9: materials
-= スロット9:素材
 
 Stock EXP
 = ストックEXP
@@ -31088,8 +30998,8 @@ Stock weapon mastery
 The save is plain data with no checksum. Close the game first. Officers, orbs and materials are shown by their number in the save, not by name; only orbs and materials you own are listed.
 = このセーブは平文のデータで、チェックサムはありません。先にゲームを終了してください。武将・オーブ・素材は名前ではなくセーブ内の番号で表示され、所持しているオーブと素材だけが表示されます。
 
-Weapon attribute orbs (fusion materials you own)
-= 武器属性オーブ(所持している合成素材)
+Weapon attribute orbs
+= 武器属性オーブ
 
 save.dat from Documents\\KOEI\\Samurai Warriors 2 (the original 2008 release). Money and the stored stats of each unlocked officer; the checksum is handled.
 = Documents\\KOEI\\Samurai Warriors 2 の save.dat(2008年のオリジナル版)。所持金と、解放済みの各武将に保存されている能力値。チェックサムは自動で処理されます。
@@ -31129,8 +31039,8 @@ Times cheated
 Times wasted
 = 死亡した回数
 
-An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
-= SPTプロファイル(user/profiles/<id>.json)。単純なJSONファイルです。PMCのレベルと経験値、スキル、トレーダーとの関係、体力、隠し場所にあるルーブル・ドル・ユーロの束を編集できます。
+An SPT profile (user/profiles/<id>.json), with your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
+= SPTプロファイル(user/profiles/<id>.json)。PMCのレベルと経験値、スキル、トレーダーとの関係、体力、隠し場所にあるルーブル・ドル・ユーロの束を編集できます。
 
 Currency stacks
 = 通貨の束
@@ -45876,8 +45786,8 @@ Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Reve
 
 # data/games/slay-the-spire-*.toml (preferences screens)
 
-STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Close the game first.
-= ゲームの preferences フォルダにある STSDataVagabond(アイアンクラッド)、STSDataTheSilent、STSDataDefect、STSDataWatcher(プレーンなJSON。数値は文字列として保存されています)。解放済みの最高アセンション、勝敗、連勝、登った階数、プレイ時間。先にゲームを閉じてください。
+STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder. The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Close the game first.
+= ゲームの preferences フォルダにある STSDataVagabond(アイアンクラッド)、STSDataTheSilent、STSDataDefect、STSDataWatcher。解放済みの最高アセンション、勝敗、連勝、登った階数、プレイ時間。先にゲームを閉じてください。
 
 Highest Ascension unlocked
 = 解放済みの最高アセンション
@@ -45906,8 +45816,8 @@ Best Daily Climb score
 Fastest victory (seconds)
 = 最速勝利(秒)
 
-STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Close the game first.
-= ゲームの preferences フォルダにある STSUnlockProgress(プレーンなJSON。数値は文字列として保存されています)。各キャラクターの解放レベルと、次の解放までの進行度とコスト。先にゲームを閉じてください。
+STSUnlockProgress from the game's preferences folder. Each character's unlock level and the progress and cost towards the next unlock. Close the game first.
+= ゲームの preferences フォルダにある STSUnlockProgress。各キャラクターの解放レベルと、次の解放までの進行度とコスト。先にゲームを閉じてください。
 
 Ironclad unlock level
 = アイアンクラッドの解放レベル
@@ -47406,17 +47316,11 @@ Neon EXP
 Sophia EXP
 = ソフィアの経験値
 
-slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills.
-= Documents\My Games\Secret of Mana の slot_01.sav などのセーブ。お金、パーティ、アイテム、武器と魔法の熟練度。
+slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills. Each skill level takes 100 points.
+= Documents\My Games\Secret of Mana の slot_01.sav などのセーブ。お金、パーティ、アイテム、武器と魔法の熟練度。スキルは100ポイントごとに1レベル上がります。
 
 Game screen: money, each hero's experience, HP and MP, the healing items, and the weapon and magic skills
 = ゲーム画面: お金、各キャラクターの経験値・HP・MP、回復アイテム、武器と魔法の熟練度
-
-Weapon skills (100 per level)
-= 武器の熟練度 (1レベル = 100)
-
-Magic (100 per level)
-= 魔法 (1レベル = 100)
 
 Royal Jam
 = ローヤルゼリー
@@ -48200,9 +48104,6 @@ Bonding XP
 
 Dirt
 = 汚れ
-
-Weapon condition (0 like new, 1 worn out)
-= 武器の状態（0は新品同様、1は劣化）
 
 Wear
 = 摩耗
@@ -49707,8 +49608,8 @@ Adds one copy of every card and leader you don't own yet.
 Counts stop at the most one stack holds. Quest items and things that don't stack are shown only.
 = 個数は1スタックの上限までです。クエストアイテムとスタックできない物は表示のみです。
 
-Each piece's condition, up to 100. A ✓ marks what Geralt has equipped.
-= 各装備の状態（最大100）です。✓はゲラルトが装備中のものです。
+Each piece's condition, up to 100. A * marks what Geralt has equipped.
+= 各装備の状態（最大100）です。*はゲラルトが装備中のものです。
 
 Gwent cards
 = グウェントカード
@@ -54682,3 +54583,84 @@ Chaingun rounds
 
 Shurikens
 = 手裏剣
+
+Barricaded Suspects
+= 立てこもり犯
+
+Active Shooter
+= 銃撃犯
+
+Bomb Threat
+= 爆破予告
+
+Hostage Rescue
+= 人質救出
+
+Raid
+= 強襲
+
+Mission {0}
+= ミッション{0}
+
+Plane {0}
+= 飛行機{0}
+
+Crew member {0}
+= 隊員{0}
+
+Weapon condition
+= 武器の状態
+
+Stars to spend (solo)
+= 使えるスター(ソロ)
+
+Fighters, save slot 1
+= 戦士、セーブスロット1
+
+Fighters, save slot 2
+= 戦士、セーブスロット2
+
+Fighters, save slot 3
+= 戦士、セーブスロット3
+
+Inventory slot {0}
+= 所持品枠 {0}
+
+Corral {0}
+= 囲い {0}
+
+Coop {0}
+= 鶏小屋 {0}
+
+Garden {0}
+= 菜園 {0}
+
+Silo {0}
+= サイロ {0}
+
+Progress to the next level
+= 次のレベルまでの進み具合
+
+Skill points that can be taken back
+= 取り戻せるスキルポイント
+
+Lowest difficulty played
+= プレイした最低難易度
+
+Tower {0}
+= 塔 {0}
+
+Championship {0}
+= 選手権 {0}
+
+Your faction's account
+= 自分の勢力の口座
+
+Ships, stations and wares are in the Advanced tab.
+= 船、ステーション、商品は「詳細」タブにあります。
+
+What the Avenger has in storage.
+= アベンジャーの倉庫にある物。
+
+Class {0}
+= クラス {0}

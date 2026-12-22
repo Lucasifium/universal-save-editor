@@ -269,6 +269,12 @@ const DARKSIDERS_NAMES: [(&str, &str); 9] = [
     ("Item_Weapon_Nunchaku", "Chains of Scorn"),
 ];
 
+/// The names whose apostrophe the ids leave out: "Keepers Blessing" is "Keeper's Blessing".
+fn apostrophe(name: String) -> String {
+    const WORDS: [(&str, &str); 6] = [("Guardians ", "Guardian's "), ("Keepers ", "Keeper's "), ("Mothers ", "Mother's "), ("Minds ", "Mind's "), ("Houndmasters ", "Houndmaster's "), ("Mud Tooths ", "Mudtooth's ")];
+    WORDS.iter().find_map(|(id, name_)| name.strip_prefix(id).map(|rest| format!("{name_}{rest}"))).unwrap_or(name)
+}
+
 /// Where the player's archive starts in a Darksiders III save.
 fn fury(a: &Archive, objects: &[Object]) -> Option<usize> {
     let mine = objects.iter().find(|o| get(&o.props, "Key", "NameProperty").and_then(|p| a.name(p.at)).is_some_and(|(n, _)| n == "Player"))?;
@@ -393,7 +399,7 @@ fn traits(a: &Archive, me: &Object) -> Option<Vec<(String, usize, i64)>> {
     let mut out = vec![];
     for row in a.rows(get(list, "Traits", "ArrayProperty")?)? {
         if let (Some((_, path)), Some((at, level))) = (a.class(&row, "TraitBP"), a.int(&row, "Level")) {
-            out.push((spaced(short(path).trim_start_matches("Trait_")), at, level));
+            out.push((apostrophe(spaced(short(path).trim_start_matches("Trait_"))), at, level));
         }
     }
     Some(out)
@@ -441,14 +447,14 @@ fn remnant(d: &[u8], at: usize) -> Option<TreeDoc> {
                         }
                     } else if let Some(rest) = id.strip_prefix("Consumable_") {
                         if let Some((at, _)) = a.int(values, "Quantity") {
-                            b.ranged(&["Consumables", &add(&mut used, &mine(&spaced(rest)))], at, Kind::I32, 1, MOST_CONSUMABLE);
+                            b.ranged(&["Consumables", &add(&mut used, &mine(&apostrophe(spaced(rest))))], at, Kind::I32, 1, MOST_CONSUMABLE);
                         }
                     } else if id == "Weapon_Fist" {
                         // Bare hands.
                     } else if let (Some(rest), Some((at, now))) = (id.strip_prefix("Armor_").or(id.strip_prefix("Weapon_")), a.int(values, "Level")) {
                         // Weapons made from a boss stop at 10.
                         let most = if id.starts_with("Armor_") || path.contains("/Basic/") || now > 10 { 20 } else { 10 };
-                        b.ranged(&["Gear", &add(&mut used, &mine(&spaced(rest)))], at, Kind::I32, now.min(1), most);
+                        b.ranged(&["Gear", &add(&mut used, &mine(&apostrophe(spaced(rest))))], at, Kind::I32, now.min(1), most);
                     }
                 }
                 Some(())

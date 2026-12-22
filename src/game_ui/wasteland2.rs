@@ -119,8 +119,9 @@ mod tests {
         assert_eq!([0, 2, 5, 10, 43, 44, 99].map(level), [0, 1, 2, 4, 9, 10, 10]);
         assert_eq!(ranger_name("[@]Max{M}"), "Max");
         assert_eq!(ranger_name("<@>Player One{F}"), "Player One");
-        assert_eq!(item_name("Ammo_5.56mm_S"), "Ammo 5.56mm S");
-        assert_eq!(item_name("UsableShovel"), "Usable Shovel");
+        assert_eq!(item_name("Ammo_5.56mm_S"), "Ammo 5.56mm");
+        assert_eq!(item_name("Usable_PainRelievers_1"), "Pain Relievers");
+        assert_eq!(item_name("Usable_BloodPack_2"), "Blood Pack 2");
         assert!(SKILLS.windows(2).all(|w| w[0].0 < w[1].0));
     }
 }

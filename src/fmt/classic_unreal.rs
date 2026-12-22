@@ -286,7 +286,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         .ok_or("The player is missing from this save.")?;
     let mut b = Builder::new(d);
     let title = all.clone().find(|i| class(*i) == "LevelInfo").and_then(|i| pkg.props(i)).and_then(|p| pkg.string(get(&p, "Title")?));
-    b.info(&["Save", "Level"], title.filter(|t| !t.is_empty()).unwrap_or_else(|| "-".into()));
+    b.info(&["Save", "Level"], title.filter(|t| !t.is_empty()).map_or_else(|| "-".into(), |t| if t.contains(' ') { t } else { crate::fmt::uprops::spaced(&t) }));
     let own = pkg.props(player).ok_or("The player in this save can't be read.")?;
     for (label, name, low, most) in game.values {
         show(&mut b, d, &["Player", label], &own, name, *low, *most);

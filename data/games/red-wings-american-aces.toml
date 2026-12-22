@@ -4,7 +4,7 @@ accent = [190, 60, 50]
 kind = ".NET BinaryFormatter (SaveDatabase)"
 markers = ["/Currency_SinglePlayer", "/AmericaMissionStats_SP", "/Planes_LockStatus"]
 subtitle = 'MySaveData.save from AppData\LocalLow\All in! Games\Red Wings_ American Aces. Skill stars, skills, planes and solo missions. Close the game first.'
-tiles = [["Stars to spend", "/Currency_SinglePlayer"]]
+tiles = [["Stars to spend (solo)", "/Currency_SinglePlayer"]]
 
 [[sections]]
 title = "Stars to spend"
@@ -21,18 +21,21 @@ title = "Planes"
 path = "/Planes_LockStatus"
 name = []
 cols = [["Unlocked", ""]]
+names = [["#", "Plane {0}"]]
 
 [[tables]]
 title = "Skills (solo)"
 path = "/SkillsStatuses_SP"
 name = []
 cols = [["Unlocked", "/Unlocked"], ["Active", "/Active"]]
+names = [["#", "Skill {0}"]]
 
 [[tables]]
 title = "Skills (co-op)"
 path = "/SkillsStatuses_MP"
 name = []
 cols = [["Unlocked", "/Unlocked"], ["Active", "/Active"]]
+names = [["#", "Skill {0}"]]
 
 [[tables]]
 title = "American missions"
@@ -44,6 +47,7 @@ cols = [
     ["Best score", "/totalScore"],
     ["Seconds", "/completionTime"],
 ]
+names = [["#", "Mission {0}"]]
 
 [[tables]]
 title = "Triple Alliance missions"
@@ -55,6 +59,7 @@ cols = [
     ["Best score", "/totalScore"],
     ["Seconds", "/completionTime"],
 ]
+names = [["#", "Mission {0}"]]
 
 [[tables]]
 title = "Triple Entente missions"
@@ -66,3 +71,4 @@ cols = [
     ["Best score", "/totalScore"],
     ["Seconds", "/completionTime"],
 ]
+names = [["#", "Mission {0}"]]

@@ -984,13 +984,13 @@ pub fn xcom2(ui: &mut Ui, cx: &mut GameCtx) {
         });
     }
     let rows: Vec<(String, String)> = match cx.get("/Storage") {
-        Some(Value::Object(m)) => m.iter().filter(|(_, v)| v.as_i64().is_some_and(|n| n > 0)).map(|(k, _)| (words(k), join("/Storage", k))).collect(),
+        Some(Value::Object(m)) => m.iter().filter(|(_, v)| v.as_i64().is_some_and(|n| n > 0)).map(|(k, _)| (template_words(k).replace("Advent", "ADVENT"), join("/Storage", k))).collect(),
         _ => vec![],
     };
     if !rows.is_empty() {
         panel(ui, "Storage", |ui| {
             value_rows(ui, cx, "xcom2_store", &rows);
-            ui.weak(tr("Items HQ holds, by the game's template name."));
+            ui.weak(tr("What the Avenger has in storage."));
         });
     }
 }
@@ -2292,7 +2292,7 @@ fn witcher3_gear(ui: &mut Ui, cx: &mut GameCtx) {
     }
     panel(ui, "Gear", |ui| {
         grouped_rows(ui, cx, "w3_gear", "/Gear", tr("Type to filter…"));
-        ui.weak(tr("Each piece's condition, up to 100. A \u{2713} marks what Geralt has equipped."));
+        ui.weak(tr("Each piece's condition, up to 100. A * marks what Geralt has equipped."));
     });
     let worn: Vec<String> = witcher3_leaves(cx, "/Gear").into_iter().filter(|p| cx.num(p).is_some_and(|v| v < 100.0)).collect();
     if super::quick_action(ui, tr("Repair all items"), tr("Sets every weapon and armour piece Geralt carries to full condition."), !worn.is_empty(), tr("Nothing is damaged.")) {

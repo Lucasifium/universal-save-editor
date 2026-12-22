@@ -138,7 +138,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     let level = memchr::memmem::find(&d[..d.len().min(4096)], b"Levels\\").filter(|at| *at >= 4);
     let level = level.and_then(|at| d.get(at..at.checked_add(u32_at(d, at - 4)? as usize)?)).unwrap_or(b"-");
-    b.info(&["Save", "Level"], String::from_utf8_lossy(level));
+    // `Levels\01_Hatshepsut.wld` is shown as "01 Hatshepsut".
+    let level = String::from_utf8_lossy(level).replace("Levels\\", "").replace(".wld", "").replace('_', " ");
+    b.info(&["Save", "Level"], level);
     // The dead stay dead.
     let health = player.end;
     if u32_at(d, health).map(f32::from_bits).is_some_and(|h| h > 0.0 && h.is_finite()) {
@@ -216,7 +218,7 @@ mod tests {
         let d = save();
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
-        assert_eq!(doc.view.pointer("/Save/Level").unwrap(), "Levels\\01_Hatshepsut.wld");
+        assert_eq!(doc.view.pointer("/Save/Level").unwrap(), "01 Hatshepsut");
         assert_eq!(doc.view.pointer("/Weapons/Colt/Owned").unwrap(), true);
         assert!(doc.set("/Ammo/Bullets", 501.into()).is_err());
         doc.set("/Player/Health", 200.into()).unwrap();

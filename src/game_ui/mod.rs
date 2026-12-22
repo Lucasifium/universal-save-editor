@@ -1222,7 +1222,7 @@ impl GameCtx<'_> {
     /// when the value isn't in this save.
     pub fn editor(&mut self, ui: &mut Ui, p: &str, width: f32) {
         let name = spoken_name(ui, p);
-        self.editor_as(ui, p, width, &name, false);
+        self.editor_as(ui, p, width, &name, false, false);
     }
 
     /// The width that fits the widest current choice among the drop-downs at `paths`, so a
@@ -1241,10 +1241,10 @@ impl GameCtx<'_> {
 
     /// `editor`, whose controls are named `name` for a screen reader.
     pub fn editor_named(&mut self, ui: &mut Ui, p: &str, width: f32, name: &str) {
-        self.editor_as(ui, p, width, name, true);
+        self.editor_as(ui, p, width, name, true, false);
     }
 
-    fn editor_as(&mut self, ui: &mut Ui, p: &str, width: f32, name: &str, copyable: bool) {
+    fn editor_as(&mut self, ui: &mut Ui, p: &str, width: f32, name: &str, copyable: bool, yes_no: bool) {
         let Some(v) = self.get(p).cloned() else { return };
         if self.modified(p) {
             note_edited(ui);
@@ -1252,7 +1252,7 @@ impl GameCtx<'_> {
         let editable = self.can_edit(p);
         let choices = if editable { self.tree.and_then(|t| t.choices(p)) } else { None };
         // One group, so a number's box and its −/+ stay in one cell of a grid.
-        let opts = widgets::EditOpts { tree: self.tree, baseline: Some(self.baseline), name: Some(name).filter(|n| copyable && !n.is_empty()), spoken: Some(name), kind: self.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: true };
+        let opts = widgets::EditOpts { tree: self.tree, baseline: Some(self.baseline).filter(|_| self.modified(p)), name: Some(name).filter(|n| copyable && !n.is_empty()), spoken: Some(name), kind: self.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: true };
         // A value shown twice on one screen (a hero tile and its panel row) got the same widget
         // ids for both boxes: they shared focus and the debug build painted ID-clash warnings.
         // The first box keeps its ids; later ones this frame are told apart by their count.
@@ -1270,8 +1270,13 @@ impl GameCtx<'_> {
             Value::String(s) if choices.is_none() => gamemaker_number(s),
             _ => None,
         };
+        // Yes/no values kept as the text "True"/"False" (.NET) or as 0 and 1 get a switch and are
+        // written back the way they were.
+        let flag = editable && choices.is_none() && (matches!(v.as_str(), Some("True" | "False")) || (yes_no && matches!(v.as_i64(), Some(0 | 1))));
+        let old = v.clone();
         let v = match gm.and_then(serde_json::Number::from_f64) {
             Some(n) => Value::Number(n),
+            None if flag => Value::Bool(v == "True" || v == 1),
             None => v,
         };
         let body = |ui: &mut Ui| match (&choices, &v) {
@@ -1291,6 +1296,8 @@ impl GameCtx<'_> {
         if let Some(nv) = out {
             let nv = match (gm, &nv) {
                 (Some(_), Value::Number(n)) => Value::String(format!("{:.6}", n.as_f64().unwrap_or(0.0))),
+                (None, Value::Bool(on)) if flag && old.is_string() => Value::from(if *on { "True" } else { "False" }),
+                (None, Value::Bool(on)) if flag => Value::from(i64::from(*on)),
                 _ => nv,
             };
             self.set(p, nv);
@@ -1304,6 +1311,12 @@ impl GameCtx<'_> {
         } else {
             self.editor(ui, p, width);
         }
+    }
+
+    /// The editor of a value that is only ever 0 or 1, as a switch.
+    pub fn switch(&mut self, ui: &mut Ui, p: &str, width: f32) {
+        let name = spoken_name(ui, p);
+        self.editor_as(ui, p, width, &name, false, true);
     }
 
     /// An editor without −/+ buttons, for tables with many columns.
@@ -1394,7 +1407,7 @@ impl GameCtx<'_> {
                 } else {
                     (ui.available_width() - 8.0).clamp(60.0, 160.0f32.max(need))
                 };
-                widgets::with_steppers(|| self.editor_as(ui, p, w, caption, false));
+                widgets::with_steppers(|| self.editor_as(ui, p, w, caption, false, false));
             });
         });
     }
@@ -1456,7 +1469,7 @@ impl GameCtx<'_> {
                 find_mark(ui, r.rect, name);
             });
             // Decimals need a wider box than whole numbers. The line has room for −/+ on a phone.
-            widgets::with_steppers(|| self.editor_as(ui, p, box_w, name, false));
+            widgets::with_steppers(|| self.editor_as(ui, p, box_w, name, false, false));
             if let Some((max, color)) = cap {
                 let w = (ui.available_width() - 8.0).max(30.0);
                 bar(ui, w, (n / max) as f32, color, None);
@@ -1655,7 +1668,13 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
             d.insert_temp(egui::Id::new(HERO_TILES), (before, 0usize));
             d.insert_temp(egui::Id::new(HERO_TIME_NOW), false);
         });
-        ui.horizontal_wrapped(add);
+        // With no tiles the row takes no height, so the card ends below the subtitle.
+        let line = std::mem::take(&mut ui.spacing_mut().interact_size.y);
+        ui.horizontal_wrapped(|ui| {
+            ui.spacing_mut().interact_size.y = line;
+            add(ui);
+        });
+        ui.spacing_mut().interact_size.y = line;
         let now = ui.ctx().data_mut(|d| d.remove_temp::<bool>(egui::Id::new(HERO_TIME_NOW))).unwrap_or(false);
         if now != tiles_have_time {
             ui.ctx().data_mut(|d| d.insert_temp(egui::Id::new(HERO_TIME), now));

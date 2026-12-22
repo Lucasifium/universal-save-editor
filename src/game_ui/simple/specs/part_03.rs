@@ -195,10 +195,10 @@ pub(super) const RDR2: Spec = Spec {
         List { title: "Statistics", path: "/Statistics", shape: Shape::Map, names: &[], max: None },
     ],
     tables: &[
-        Table { title: "Challenges (rank 0 to 10)", path: "/Challenges", name: &[], cols: &[("Rank", "/Rank")], only: &[], names: &[] },
+        Table { title: "Challenges", path: "/Challenges", name: &[], cols: &[("Rank", "/Rank")], only: &[], names: &[] },
         Table { title: "Horses", path: "/Horses", name: &[], cols: &[("Bonding XP", "/Bonding XP"), ("Dirt", "/Dirt"), ("Hunger", "/Hunger")], only: &[], names: &[] },
         Table {
-            title: "Weapon condition (0 like new, 1 worn out)",
+            title: "Weapon condition",
             path: "/Weapons",
             name: &[],
             cols: &[("Wear", "/Wear"), ("Rust", "/Rust"), ("Soot", "/Soot"), ("Dirt", "/Dirt")],
@@ -489,7 +489,7 @@ pub(super) const WWZ: Spec = Spec {
         name: &[],
         only: &[],
         cols: &[("Level", "/level"), ("Experience", "/experience"), ("Prestige", "/prestige")],
-        names: &[],
+        names: &[("#", "Class {0}")],
     }],
 };
 

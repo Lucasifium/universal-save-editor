@@ -657,7 +657,60 @@ fn pretty(n: &str) -> String {
         })
         .collect::<Vec<_>>()
         .join(" ");
-    s + used
+    tidy(&s) + used
+}
+
+/// The game's own ids in a readable order: "Peaches Can" is "Canned Peaches", and the prefixes
+/// that sort the ids ("Ro Flower", "Db", "Herb") are dropped.
+fn tidy(name: &str) -> String {
+    const WHOLE: &[(&str, &str)] = &[
+        ("22", ".22 Cartridge"),
+        ("Coffee Gnds Reg", "Ground Coffee"),
+        ("Cornedbeef Can", "Canned Corned Beef"),
+        ("Kidneybeans Can", "Canned Kidney Beans"),
+        ("Jewelrybag Sm", "Small Jewelry Bag"),
+        ("Haycube", "Hay Cube"),
+        ("Sugarcube", "Sugar Cube"),
+        ("Ginseng Elixier", "Ginseng Elixir"),
+        ("Millers Manuscript", "Miller's Manuscript"),
+        ("Alligator Legendary Tooth", "Legendary Alligator Tooth"),
+        ("Cedarwaxwing Feather", "Cedar Waxwing Feather"),
+        ("Bracelet Gold", "Gold Bracelet"),
+        ("Bracelet Silver", "Silver Bracelet"),
+        ("Molotov", "Fire Bottle"),
+        ("Molotov Volatile", "Volatile Fire Bottle"),
+        ("Ro Flower Acunas Star", "Acuña's Star Orchid"),
+        ("Ro Flower Dragons Mouth", "Dragon's Mouth Orchid"),
+        ("Ro Flower Lady Of Night", "Lady of the Night Orchid"),
+        ("Ro Flower Queens", "Queen's Orchid"),
+        ("Ro Flower Sparrows", "Sparrow's Egg Orchid"),
+        ("Herb Black Berry", "Blackberry"),
+        ("Herb Rams Head", "Ram's Head"),
+    ];
+    if let Some((_, n)) = WHOLE.iter().find(|(id, _)| *id == name) {
+        return n.to_string();
+    }
+    if let Some(flower) = name.strip_prefix("Ro Flower ") {
+        return format!("{flower} Orchid");
+    }
+    if let Some(food) = name.strip_suffix(" Can") {
+        return format!("Canned {food}");
+    }
+    ["Herb ", "Cc ", "Db ", "Rc ", "Disco "].iter().find_map(|p| name.strip_prefix(p)).unwrap_or(name).to_string()
+}
+
+/// A weapon's id with its kind last: `REVOLVER_CATTLEMAN_MEXICAN` is "Cattleman Mexican Revolver".
+fn weapon_label(id: &str) -> String {
+    let name = pretty(id.strip_prefix("WEAPON_").unwrap_or(id));
+    let Some((kind, rest)) = name.split_once(' ') else { return name };
+    let rest = [("Semiauto", "Semi-automatic"), ("Doubleaction", "Double-action"), ("Doublebarrel", "Double-barreled"), ("Sawedoff", "Sawed-off"), ("Boltaction", "Bolt Action"), ("Rollingblock", "Rolling Block"), ("Lemat", "LeMat")]
+        .iter()
+        .fold(rest.to_string(), |r, (from, to)| r.replace(from, to));
+    match kind {
+        "Pistol" | "Repeater" | "Revolver" | "Rifle" | "Shotgun" => format!("{rest} {kind}"),
+        "Sniperrifle" => format!("{rest} Rifle"),
+        _ => name,
+    }
 }
 
 /// The satchel's gold bars (sold to fences).
@@ -1215,7 +1268,7 @@ pub fn parse_2(p: &[u8]) -> Option<TreeDoc> {
             if !ok {
                 continue;
             }
-            let mut label = pretty(name.strip_prefix("WEAPON_").unwrap_or(name));
+            let mut label = weapon_label(name);
             let k = seen.entry(label.clone()).or_insert(0);
             *k += 1;
             if *k > 1 {

@@ -49,8 +49,17 @@ fn model(cx: &GameCtx, truck: &str) -> Option<String> {
     parts.iter().filter_map(Value::as_str).find_map(|id| {
         let path = cx.text(&format!("{}/data_path", unit(cx, "vehicle_accessory", id)?))?;
         let name = path.strip_prefix("/def/vehicle/truck/")?.split('/').next()?;
-        Some(model_name(name))
+        Some(truck_name(name))
     })
+}
+
+/// A truck's make and model, with the ones that are written in capitals kept so ("DAF XF Euro6").
+fn truck_name(id: &str) -> String {
+    let word = |w: &str| match w.to_lowercase().as_str() {
+        "daf" | "man" | "xf" | "xd" | "xg" | "cf" | "tgx" | "tgs" | "fh" | "fh16" | "lt" | "hx" | "vnl" | "vnr" => w.to_uppercase(),
+        _ => w.to_string(),
+    };
+    model_name(id).split(' ').map(word).collect::<Vec<_>>().join(" ").replace("Etech", "E-Tech")
 }
 
 fn model_name(id: &str) -> String {
@@ -251,5 +260,7 @@ mod tests {
         assert_eq!(plate("F<offset hshift=4 vshift=-5><img src=/x.mat color=FFFFFFFF>TN 757|germany"), "FTN 757");
         assert_eq!(plate("HP11302|california"), "HP11302");
         assert_eq!(model_name("scania.s_2016"), "Scania S 2016");
+        assert_eq!(truck_name("daf.xf_euro6"), "DAF XF Euro6");
+        assert_eq!(truck_name("volvo.fh16_2012"), "Volvo FH16 2012");
     }
 }

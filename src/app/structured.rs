@@ -204,8 +204,13 @@ impl App {
         #[cfg(not(target_os = "android"))]
         if pick.is_none() && (!list.is_empty() || crate::game_ui::page_tabs(ui.ctx()).is_some()) {
             static DONE: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
-            if let Some(n) = std::env::var("SAVE_EDITOR_SHOT_TAB").ok().and_then(|s| s.parse::<usize>().ok()) {
-                if !DONE.swap(true, std::sync::atomic::Ordering::SeqCst) {
+            let every = shot_all_tabs();
+            if every.is_some() {
+                let shown = crate::game_ui::page_tabs(ui.ctx()).map_or(list.len(), |(_, names)| names.len());
+                SHOT_TABS.store(shown, std::sync::atomic::Ordering::SeqCst);
+            }
+            if let Some(n) = every.or_else(|| std::env::var("SAVE_EDITOR_SHOT_TAB").ok().and_then(|s| s.parse::<usize>().ok())) {
+                if every.is_some() || !DONE.swap(true, std::sync::atomic::Ordering::SeqCst) {
                     match crate::game_ui::page_tabs(ui.ctx()) {
                         Some((id, names)) if n < names.len() => crate::game_ui::open_page(ui.ctx(), &id, n),
                         _ => pick = Some(list.get(n).map(|s| s.title.clone())),

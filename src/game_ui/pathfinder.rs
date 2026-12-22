@@ -21,8 +21,9 @@ const ABILITIES: [(&str, &str); 6] = [
     ("Charisma", "CHA"),
 ];
 
+/// Rogue Trader saves share the layout and still carry an unused `Money`; `Scrap` is theirs alone.
 pub fn is_pathfinder(root: &Value) -> bool {
-    root.pointer("/party/m_EntityData").is_some() && root.pointer("/player/Money").is_some()
+    root.pointer("/party/m_EntityData").is_some() && root.pointer("/player/Money").is_some() && root.pointer("/player/Scrap").is_none()
 }
 
 thread_local! {
