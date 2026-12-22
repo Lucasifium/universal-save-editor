@@ -112,6 +112,21 @@ pub const LAST_REMNANT: Spec = Spec {
     tables: &[],
 };
 
+// ------------------------------------------------------------------ Final Fantasy III (3D Remake)
+
+pub const FF3_3D: Spec = Spec {
+    name: "Final Fantasy III (3D Remake)",
+    tab: "Party",
+    accent: (90, 130, 220),
+    kind: Some(crate::fmt::ff3_3d::KIND),
+    markers: &["/Info/Saves in the file"],
+    subtitle: tx("SAVE.BIN from AppData\\Local\\FF3_Win32 (the 3D version on PC). It holds the three saves and the quicksave; pick one to edit its gil, party, jobs and items."),
+    tiles: &[(tx("Saves in the file"), "/Info/Saves in the file")],
+    sections: &[],
+    lists: &[],
+    tables: &[],
+};
+
 // ------------------------------------------------------------------ Final Fantasy IV: The After Years
 
 pub const FF4AY: Spec = Spec {

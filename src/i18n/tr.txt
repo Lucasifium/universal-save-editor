@@ -43177,6 +43177,21 @@ Magic and abilities
 Learn all magic
 = Tüm büyüleri öğren
 
+SAVE.BIN from AppData\\Local\\FF3_Win32 (the 3D version on PC). It holds the three saves and the quicksave; pick one to edit its gil, party, jobs and items.
+= AppData\Local\FF3_Win32 içindeki SAVE.BIN (PC için 3B sürüm). Üç kaydı ve hızlı kaydı içerir. Gil, grup, meslek ve eşyaları düzenlemek için birini seçin.
+
+Game screen: gil, each party member's experience, HP and job levels, and every item, weapon, piece of armor and spell by name, including ones you don't have, for each save
+= Oyun ekranı: her kayıt için gil, her grup üyesinin deneyimi, HP değeri ve meslek seviyeleri ile sizde olmayanlar dahil adlarıyla tüm eşya, silah, zırh ve büyüler
+
+Levels follow the experience after the next battle.
+= Seviyeler bir sonraki savaştan sonra deneyime göre güncellenir.
+
+Job levels
+= Meslek seviyeleri
+
+Set a number for an item you don't have to add it.
+= Sizde olmayan bir eşyayı eklemek için sayısını girin.
+
 %USERPROFILE%\\Saved Games\\Falcom\\Trails in the Sky 1st Chapter\\savedata\\save<NNN>
 = %USERPROFILE%\Saved Games\Falcom\Trails in the Sky 1st Chapter\savedata\save<NNN>
 

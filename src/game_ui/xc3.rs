@@ -205,6 +205,43 @@ pub fn after_years(ui: &mut Ui, cx: &mut GameCtx) {
     });
 }
 
+/// Final Fantasy III (3D Remake): gil, party, job levels and bag, each with the same tabs for the saves in the file.
+pub fn ff3_remake(ui: &mut Ui, cx: &mut GameCtx) {
+    let names = |cx: &GameCtx, path: &str| match cx.get(path) {
+        Some(Value::Object(m)) => m.keys().cloned().collect::<Vec<String>>(),
+        _ => vec![],
+    };
+    let saves = names(cx, "/Saves");
+    if saves.is_empty() {
+        return;
+    }
+    let pick = |ui: &mut Ui| format!("/Saves/{}", pointer_escape(&saves[name_tabs(ui, "ff3_save", &saves).min(saves.len() - 1)]));
+    panel(ui, tr("Gil"), |ui| {
+        let base = pick(ui);
+        value_rows(ui, cx, "ff3_gil", &[(tr("Gil").to_string(), format!("{base}/Gil"))]);
+    });
+    for (title, part, about) in [
+        (tr("Party"), "Party", tr("Levels follow the experience after the next battle.")),
+        (tr("Job levels"), "Jobs", ""),
+    ] {
+        panel(ui, title, |ui| {
+            let base = pick(ui);
+            let who = names(cx, &format!("{base}/{part}"));
+            if !who.is_empty() {
+                ui.separator();
+                let who = pointer_escape(&who[name_tabs(ui, "ff3_who", &who).min(who.len() - 1)]);
+                group(ui, cx, part, &format!("{base}/{part}/{who}"), about);
+            }
+        });
+    }
+    for (title, part) in [(tr("Items"), "Items"), (tr("Weapons"), "Weapons"), (tr("Armor"), "Armor"), (tr("Magic"), "Magic")] {
+        panel(ui, title, |ui| {
+            let base = pick(ui);
+            group(ui, cx, part, &format!("{base}/{part}"), tr("Set a number for an item you don't have to add it."));
+        });
+    }
+}
+
 /// Final Fantasy XIII: weapons and abilities with a tab for each party member, and accessories.
 pub fn ff13(ui: &mut Ui, cx: &mut GameCtx) {
     let about = tr("Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.");

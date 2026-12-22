@@ -88,6 +88,7 @@
 - Trails in the Sky 1st Chapter: characters are shown by name, and you can set or add every item. Edited saves are now packed the way the game expects.
 - Ys VIII: saves from Ys: Memories of Celceta are no longer mistaken for Ys VIII saves.
 - Secret of Mana (2018): new screen for money, the party, healing items, and weapon and magic skills.
+- Final Fantasy III (3D Remake): new screen for gil, the party's experience, HP and job levels, and every item, weapon, piece of armor and spell by name.
 - Final Fantasy IV: The After Years: new screen for gil, the party's experience, HP, MP and attributes, and every item by name.
 - The Last Remnant: set how many of each item you carry and add consumables, materials, monsters and recipes by name, with a Max crafting materials button.
 - Clair Obscur: Expedition 33: add pictos, weapons, outfits, hairstyles and items you don't have, set picto levels and mark pictos as learned.

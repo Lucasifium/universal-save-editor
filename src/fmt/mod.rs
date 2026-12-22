@@ -422,6 +422,8 @@ pub mod supermetroid;
 pub mod ff6snes;
 pub mod chronotrigger;
 pub mod secretofmana;
+pub mod ff3_3d;
+pub mod ff3_3d_items;
 pub mod ff4ay;
 pub mod som2018;
 pub mod sopffo;
@@ -1604,6 +1606,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if som2018::looks(d) {
         if let Ok(t) = som2018::parse(d) {
+            return Some(t);
+        }
+    }
+    if ff3_3d::looks(d) {
+        if let Ok(t) = ff3_3d::parse(d) {
             return Some(t);
         }
     }

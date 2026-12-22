@@ -43172,6 +43172,21 @@ Magic and abilities
 Learn all magic
 = 學會全部魔法
 
+SAVE.BIN from AppData\\Local\\FF3_Win32 (the 3D version on PC). It holds the three saves and the quicksave; pick one to edit its gil, party, jobs and items.
+= AppData\Local\FF3_Win32 中的 SAVE.BIN（PC 的 3D 版）。其中包含三個存檔和快速存檔。選擇一個即可編輯其金幣、隊伍、職業和物品。
+
+Game screen: gil, each party member's experience, HP and job levels, and every item, weapon, piece of armor and spell by name, including ones you don't have, for each save
+= 遊戲畫面：每個存檔中的金幣、每名隊員的經驗、HP和職業等級，以及按名稱列出的全部物品、武器、防具和魔法，包括尚未擁有的
+
+Levels follow the experience after the next battle.
+= 等級會在下一場戰鬥後依經驗值更新。
+
+Job levels
+= 職業等級
+
+Set a number for an item you don't have to add it.
+= 為尚未擁有的物品填入數量即可新增。
+
 %USERPROFILE%\\Saved Games\\Falcom\\Trails in the Sky 1st Chapter\\savedata\\save<NNN>
 = %USERPROFILE%\Saved Games\Falcom\Trails in the Sky 1st Chapter\savedata\save<NNN>
 

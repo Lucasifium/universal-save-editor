@@ -77,6 +77,7 @@ fn game(d: &[u8]) -> Option<&'static Game> {
     GAMES.iter().find(|g| d.len() == g.size && u32_at(d, 8) == crc(d))
 }
 
+#[cfg(test)]
 pub fn looks(d: &[u8]) -> bool {
     game(d).is_some()
 }

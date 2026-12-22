@@ -281,6 +281,7 @@ The games with a screen of their own are listed under *Game screens* above.
 | Trails through Daybreak, Trails in the Sky 1st Chapter | `user.dat` (one zstd frame with its length in the header, or plain; numbers patched in place, the CRC-32 at 0x08 rewritten) | public saves of both games |
 | Stranger of Paradise: Final Fantasy Origin | `SAVEDATA.BIN` (AES-128-CBC over the whole file; fixed offsets, numbers patched in place) | public save |
 | Secret of Mana (2018) | `slot_NN.sav`, `slot_auto.sav` (`MRDA`, named records without a checksum; numbers patched in place) | public saves |
+| Final Fantasy III (3D Remake) | `SAVE.BIN` (three slots 0x3B40 bytes apart and the quicksave at 0xB1C0; gil, character records and bag entries patched in place, new items put in the first free bag entry, each slot's word sum made again) | a public save |
 | Final Fantasy IV: The After Years | `SAVE.BIN` (33 slots of 0x42F0 bytes; gil, character records and bag entries patched in place, new items put behind the last bag entry, each slot's word sum made again) | a public save |
 | The Last Remnant | plain `savegame00`… (1,719,936 bytes, `SAVE`; gold, Battle Rank, play time, kills and the 12-byte item records at 0x209EC patched in place, the SHA-1 at 0x0C rewritten) | a public save |
 | Mount & Blade: Warband | `sg00.sav` … `sg08.sav` (`WRDR` record stream, read to its end; numbers patched in place) | public samples |

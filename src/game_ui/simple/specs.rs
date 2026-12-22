@@ -294,6 +294,7 @@ pub static SPECS: &[Spec] = &[
     GTASA,
     GTA4,
     LAST_REMNANT,
+    FF3_3D,
     FF4AY,
     SOM2018,
     SOPFFO,

@@ -43167,6 +43167,21 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+SAVE.BIN from AppData\\Local\\FF3_Win32 (the 3D version on PC). It holds the three saves and the quicksave; pick one to edit its gil, party, jobs and items.
+= AppData\Local\FF3_Win32 の SAVE.BIN (PC の 3D 版)。3つのセーブと中断セーブが入っています。1つ選ぶと、ギル、パーティ、ジョブ、アイテムを編集できます。
+
+Game screen: gil, each party member's experience, HP and job levels, and every item, weapon, piece of armor and spell by name, including ones you don't have, for each save
+= ゲーム画面: セーブごとに、ギル、各メンバーの経験値・HP・ジョブレベル、名前で表示される全アイテム・武器・防具・魔法 (持っていないものも追加可能)
+
+Levels follow the experience after the next battle.
+= レベルは次の戦闘のあと、経験値に合わせて上がります。
+
+Job levels
+= ジョブレベル
+
+Set a number for an item you don't have to add it.
+= 持っていないアイテムも、個数を入れると追加されます。
+
 %USERPROFILE%\\Saved Games\\Falcom\\Trails in the Sky 1st Chapter\\savedata\\save<NNN>
 = %USERPROFILE%\Saved Games\Falcom\Trails in the Sky 1st Chapter\savedata\save<NNN>
 

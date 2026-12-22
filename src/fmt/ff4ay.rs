@@ -2,7 +2,8 @@
 //!
 //! The file starts with 33 slots of 0x42F0 bytes, three for each of the ten tales and three more. A slot has
 //! `BABil` at 7, a check value at 0x1C, the size of what follows at 0x20 (0 in an empty slot) and the data from
-//! 0x24: the sum of its little-endian 32-bit words, plus a constant, is the check value.
+//! 0x24: the sum of its little-endian 32-bit words, plus a number, is the check value. The number is the same in
+//! all slots of a file and differs from player to player.
 //!
 //! In a slot, gil is at 0x3A88 with a copy for the load screen at 0x88. The 42 characters are at 0x9C, 0x130 bytes
 //! each: level (u8), experience (+4, u32), highest HP (+0x0A, copy at +0x10), HP (+0x0C), MP (+0x14), highest MP
@@ -19,7 +20,6 @@ const SIZE: usize = 0xC0000;
 const SLOT: usize = 0x42F0;
 const SLOTS: usize = 33;
 const DATA: usize = 0x24;
-const EMPTY_SUM: u32 = 0x039D_1D0B;
 const GIL: usize = 0x3A88;
 const PARTY: usize = 0x9C;
 const RECORD: usize = 0x130;
@@ -74,8 +74,13 @@ fn u32_at(d: &[u8], at: usize) -> u32 {
     u32::from_le_bytes(d[at..at + 4].try_into().unwrap_or_default())
 }
 
-fn sum(slot: &[u8]) -> u32 {
-    slot[DATA..SLOT].chunks_exact(4).fold(EMPTY_SUM, |a, w| a.wrapping_add(u32_at(w, 0)))
+fn sum(slot: &[u8], start: u32) -> u32 {
+    slot[DATA..SLOT].chunks_exact(4).fold(start, |a, w| a.wrapping_add(u32_at(w, 0)))
+}
+
+/// The number the check values of this file start from.
+fn start(d: &[u8]) -> u32 {
+    u32_at(d, 0x1C).wrapping_sub(sum(&d[..SLOT], 0))
 }
 
 fn used(slot: &[u8]) -> bool {
@@ -83,18 +88,23 @@ fn used(slot: &[u8]) -> bool {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE
-        && d.chunks_exact(SLOT).take(SLOTS).all(|s| &s[7..12] == b"BABil" && u32_at(s, 0x1C) == sum(s) && (used(s) || u32_at(s, 0x20) == 0))
-        && d.chunks_exact(SLOT).take(SLOTS).any(used)
+    if d.len() != SIZE {
+        return false;
+    }
+    let start = start(d);
+    d.chunks_exact(SLOT).take(SLOTS).any(used)
+        && d.chunks_exact(SLOT).take(SLOTS).all(|s| &s[7..12] == b"BABil" && u32_at(s, 0x1C) == sum(s, start) && (used(s) || u32_at(s, 0x20) == 0))
 }
 
-fn fix(d: &mut Vec<u8>) {
-    for s in d.chunks_exact_mut(SLOT).take(SLOTS) {
-        if used(s) {
-            let v = sum(s);
-            s[0x1C..0x20].copy_from_slice(&v.to_le_bytes());
-        }
+/// Gives the slots of the edited file their check values.
+fn check(before: &[u8], after: &[u8]) -> Vec<u8> {
+    let mut out = after.to_vec();
+    let start = start(before);
+    for s in out.chunks_exact_mut(SLOT).take(SLOTS).filter(|s| used(s)) {
+        let v = sum(s, start);
+        s[0x1C..0x20].copy_from_slice(&v.to_le_bytes());
     }
+    out
 }
 
 /// The id and count of a bag entry.
@@ -127,6 +137,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Final Fantasy IV: The After Years save".into());
     }
     let mut b = Builder::new(d);
+    b.inside(d, check);
     let mut slots = 0;
     for (n, s) in d.chunks_exact(SLOT).take(SLOTS).enumerate().filter(|(_, s)| used(s)) {
         slots += 1;
@@ -171,7 +182,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.info(&["Info", "Saves in the file"], slots);
-    Ok(b.finish_with(KIND, Checksum::Custom(fix), Some(add_items)).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish_with(KIND, Checksum::None, Some(add_items)).with_note(crate::i18n::tx("Close the game first.")))
 }
 
 #[cfg(test)]
@@ -179,11 +190,11 @@ mod tests {
     use super::*;
     use serde_json::Value;
 
-    fn sample() -> Vec<u8> {
+    fn sample_from(start: u32) -> Vec<u8> {
         let mut d = vec![0u8; SIZE];
         for s in d.chunks_exact_mut(SLOT).take(SLOTS) {
             s[7..12].copy_from_slice(b"BABil");
-            s[0x1C..0x20].copy_from_slice(&EMPTY_SUM.to_le_bytes());
+            s[0x1C..0x20].copy_from_slice(&start.to_le_bytes());
         }
         let s = &mut d[3 * SLOT..4 * SLOT];
         s[0x20..0x24].copy_from_slice(&((SLOT - DATA) as u32).to_le_bytes());
@@ -197,8 +208,13 @@ mod tests {
         s[BAG..BAG + 4].copy_from_slice(&[0x9E, 0x08, 7, 0]);
         s[BAG + 4..BAG + 8].copy_from_slice(&[0x17, 0x09, 1, 0]);
         s[BAG + 8..BAG + 12].copy_from_slice(&[0x17, 0x09, 1, 0]);
-        fix(&mut d);
+        let v = sum(s, start);
+        s[0x1C..0x20].copy_from_slice(&v.to_le_bytes());
         d
+    }
+
+    fn sample() -> Vec<u8> {
+        sample_from(0x039D_1D0B)
     }
 
     #[test]
@@ -221,6 +237,15 @@ mod tests {
         assert_eq!(o[BAG + 12..BAG + 20], [0x0F, 0x08, 1, 0, 0xA3, 0x08, 3, 0]);
         let again = parse(&out).unwrap();
         assert_eq!(again.view.pointer(&format!("{s}/Items/Elixir")), Some(&Value::from(3)));
+    }
+
+    #[test]
+    fn saves_of_other_players_open() {
+        let mut doc = parse(&sample_from(7)).unwrap();
+        doc.set("/Saves/Rydia's Tale, save 1/Gil", Value::from(99)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(looks(&out));
+        assert_eq!(start(&out), 7);
     }
 
     #[test]

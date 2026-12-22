@@ -43180,6 +43180,21 @@ Magic and abilities
 Learn all magic
 = Naucz całej magii
 
+SAVE.BIN from AppData\\Local\\FF3_Win32 (the 3D version on PC). It holds the three saves and the quicksave; pick one to edit its gil, party, jobs and items.
+= SAVE.BIN z AppData\Local\FF3_Win32 (wersja 3D na PC). Zawiera trzy zapisy i szybki zapis. Wybierz jeden, aby edytować gile, drużynę, profesje i przedmioty.
+
+Game screen: gil, each party member's experience, HP and job levels, and every item, weapon, piece of armor and spell by name, including ones you don't have, for each save
+= Ekran gry: gile, doświadczenie, PZ i poziomy profesji każdego członka drużyny oraz wszystkie przedmioty, bronie, części pancerza i czary według nazw, także te, których nie masz, dla każdego zapisu
+
+Levels follow the experience after the next battle.
+= Poziomy dostosują się do doświadczenia po następnej walce.
+
+Job levels
+= Poziomy profesji
+
+Set a number for an item you don't have to add it.
+= Ustaw liczbę przy przedmiocie, którego nie masz, aby go dodać.
+
 %USERPROFILE%\\Saved Games\\Falcom\\Trails in the Sky 1st Chapter\\savedata\\save<NNN>
 = %USERPROFILE%\Saved Games\Falcom\Trails in the Sky 1st Chapter\savedata\save<NNN>
 
