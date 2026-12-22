@@ -2,7 +2,9 @@
 //! White 2 (Nintendo DS) saves: 512 KiB `.sav` files, also the DeSmuME `.dsv` flavour with its
 //! footer. Record and block layouts follow PKHeX (GPL-3.0).
 
-use super::pkm::{crc16_ccitt, name_of, names, Builder, Finish, Gen, Slot, Txt};
+use super::pkm::{crc16_ccitt, Builder, Finish, Gen, Slot, Txt};
+use super::pkm_dex::Dex;
+use super::pkm_rules::Edition;
 use crate::tree::{esc, TreeDoc};
 use serde_json::{Map, Value};
 
@@ -23,11 +25,13 @@ enum Game {
 }
 
 impl Game {
-    #[allow(dead_code)]
-    fn gen(self) -> Gen {
+    fn edition(self) -> Edition {
         match self {
-            Game::BlackWhite | Game::Black2White2 => Gen::G5,
-            _ => Gen::G4,
+            Game::DiamondPearl => Edition::DiamondPearl,
+            Game::Platinum => Edition::Platinum,
+            Game::HeartGoldSoulSilver => Edition::HeartGoldSoulSilver,
+            Game::BlackWhite => Edition::BlackWhite,
+            Game::Black2White2 => Edition::Black2White2,
         }
     }
 }
@@ -115,7 +119,8 @@ pub fn looks(d: &[u8]) -> bool {
 fn finish4(out: &mut Vec<u8>, p: &[usize]) -> Result<Vec<u8>, String> {
     // p: general offset, general len, storage offset, storage len, footer, hgss
     let (go, gl, so, sl, foot, hgss) = (p[0], p[1], p[2], p[3], p[4], p[5]);
-    if hgss == 1 {
+    let storage = crc16_ccitt(&out[so..so + sl - foot]).to_le_bytes();
+    if hgss == 1 && out[so + sl - 2..so + sl] != storage {
         // The game skips boxes it thinks haven't changed, so mark all of them.
         out[so + 0x12000 + 4..so + 0x12000 + 8].copy_from_slice(&0x3_FFFFu32.to_le_bytes());
     }
@@ -178,10 +183,10 @@ fn parse4(file: &[u8], game: Game) -> Result<TreeDoc, String> {
         Game::DiamondPearl => "Pokémon Diamond / Pearl",
         Game::Platinum => "Pokémon Platinum",
         _ => {
-            if d[t + 0x1C] == 13 { "Pokémon SoulSilver" } else { "Pokémon HeartGold" }
+            if d[t + 0x1C] == 8 { "Pokémon SoulSilver" } else { "Pokémon HeartGold" }
         }
     };
-    let mut b = Builder::default();
+    let mut b = Builder::new(game.edition());
     let mut root = Map::new();
     let mut tr = Map::new();
     b.text(&mut tr, "/Trainer", "Name", d, t, 16, 7, Txt::G4);
@@ -213,17 +218,16 @@ fn parse4(file: &[u8], game: Game) -> Result<TreeDoc, String> {
     }
     root.insert("Party".into(), Value::Object(party));
 
-    // Bag: pouch start offsets inside the bag area, (title, offset, slots, max quantity)
+    // Bag: where each pocket starts in it, and its slots
     let base = go + c.bag;
-    type Pouch = (&'static str, usize, usize, u32);
-    let pouches: &[Pouch] = if hgss {
-        &[("Items", 0x000, 165, 999), ("Key items", 0x294, 50, 1), ("TMs & HMs", 0x35C, 100, 99), ("Mail", 0x4F0, 12, 999), ("Medicine", 0x520, 40, 999), ("Berries", 0x5C0, 64, 999), ("Poké Balls", 0x6C0, 24, 999), ("Battle items", 0x720, 13, 999)]
+    let pockets: [(usize, usize); 8] = if hgss {
+        [(0x000, 165), (0x294, 50), (0x35C, 100), (0x4F0, 12), (0x520, 40), (0x5C0, 64), (0x6C0, 24), (0x720, 13)]
     } else {
-        &[("Items", 0x000, 165, 999), ("Key items", 0x294, 50, 1), ("TMs & HMs", 0x35C, 100, 99), ("Mail", 0x4EC, 12, 999), ("Medicine", 0x51C, 40, 999), ("Berries", 0x5BC, 64, 999), ("Poké Balls", 0x6BC, 15, 999), ("Battle items", 0x6F8, 13, 999)]
+        [(0x000, 165), (0x294, 50), (0x35C, 100), (0x4EC, 12), (0x51C, 40), (0x5BC, 64), (0x6BC, 15), (0x6F8, 13)]
     };
     let mut bag = Map::new();
-    for &(title, off, slots, max) in pouches {
-        b.pocket(&mut bag, title, d, base + off, slots, Slot::Pair, 4, max, g);
+    for (kind, (off, slots)) in pockets.into_iter().enumerate() {
+        b.pocket(&mut bag, kind, d, base + off, slots, Slot::Pair);
     }
     root.insert("Bag".into(), Value::Object(bag));
 
@@ -250,8 +254,12 @@ fn parse4(file: &[u8], game: Game) -> Result<TreeDoc, String> {
     }
     root.insert("PC boxes".into(), Value::Object(boxes));
 
-    let _ = name_of;
-    let _ = names;
+    let dex = match game {
+        Game::DiamondPearl => 0x12DC,
+        Game::Platinum => 0x1328,
+        _ => 0x12B8,
+    };
+    b.pokedex(&mut root, d, Dex { off: go + dex, edition: game.edition(), language: d[t + 0x19] });
     let fin = Finish::Custom(finish4, vec![go, c.general, so, c.storage, c.footer, usize::from(hgss)]);
     Ok(b.finish(g, raw, root, kind, fin, NOTE))
 }
@@ -274,7 +282,7 @@ fn parse5(file: &[u8], game: Game) -> Result<TreeDoc, String> {
         (false, _) => "Pokémon Black / White",
         (true, _) => "Pokémon Black 2 / White 2",
     };
-    let mut b = Builder::default();
+    let mut b = Builder::new(game.edition());
     let mut root = Map::new();
     let mut tr = Map::new();
     b.text(&mut tr, "/Trainer", "Name", d, trainer + 4, 16, 7, Txt::U16F);
@@ -301,8 +309,8 @@ fn parse5(file: &[u8], game: Game) -> Result<TreeDoc, String> {
     root.insert("Party".into(), Value::Object(party));
 
     let mut bag = Map::new();
-    for (title, off, slots, max) in [("Items", 0x000, 310, 999), ("Key items", 0x4D8, 83, 1), ("TMs & HMs", 0x624, 109, 1), ("Medicine", 0x7D8, 48, 999), ("Berries", 0x898, 64, 999)] {
-        b.pocket(&mut bag, title, d, bag_at + off, slots, Slot::Pair, 4, max, g);
+    for (kind, (off, slots)) in [(0x000, 310), (0x4D8, 83), (0x624, 109), (0x7D8, 48), (0x898, 64)].into_iter().enumerate() {
+        b.pocket(&mut bag, kind, d, bag_at + off, slots, Slot::Pair);
     }
     root.insert("Bag".into(), Value::Object(bag));
 
@@ -328,6 +336,8 @@ fn parse5(file: &[u8], game: Game) -> Result<TreeDoc, String> {
     }
     root.insert("PC boxes".into(), Value::Object(boxes));
 
+    let dex = blocks[if b2 { 54 } else { 55 }][0];
+    b.pokedex(&mut root, d, Dex { off: dex, edition: game.edition(), language: d[trainer + 0x1E] });
     let flat: Vec<usize> = blocks.iter().flat_map(|x| x.iter().copied()).collect();
     Ok(b.finish(g, file.to_vec(), root, kind, Finish::Custom(finish5, flat), NOTE))
 }
@@ -341,27 +351,6 @@ mod tests {
     #[test]
     #[ignore]
     fn real_saves() {
-        let dir = std::env::var("PKM_SAMPLES").expect("PKM_SAMPLES");
-        for e in std::fs::read_dir(dir).unwrap().flatten() {
-            let d = std::fs::read(e.path()).unwrap();
-            if !looks(&d) {
-                continue;
-            }
-            let mut doc = parse(&d).unwrap();
-            println!("{} -> {}", e.path().display(), doc.kind_name);
-            println!("{}", doc.view["Trainer"]);
-            if let Some(Value::Object(p)) = doc.view.get("Party") {
-                for (k, v) in p {
-                    println!("  {k}: {} lv{} {} nature {} shiny {} stats {}", v["Species"], v["Level"], v["Nickname"], v["Nature"], v["Shiny"], v["Stats"]);
-                }
-            }
-            super::super::pkm::verify_party_stats(&doc.view, if doc.kind_name.contains("Black") && doc.kind_name.contains("2") || doc.kind_name.contains("White") || doc.kind_name == "Pokémon Black" { Gen::G5 } else { Gen::G4 });
-            assert_eq!(doc.to_bytes().unwrap(), d, "unchanged save must be written back identically");
-            doc.set("/Trainer/Money", Value::from(1234)).unwrap();
-            let out = doc.to_bytes().unwrap();
-            let again = parse(&out).unwrap();
-            assert_eq!(again.view.pointer("/Trainer/Money").unwrap(), 1234);
-            println!("  edited money ok");
-        }
+        super::super::pkm::check_real_saves(looks, parse, |k| if k.contains("Black") || k.contains("White") { Gen::G5 } else { Gen::G4 });
     }
 }

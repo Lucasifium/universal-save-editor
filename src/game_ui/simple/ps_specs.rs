@@ -266,6 +266,8 @@ pub const KH2: Spec = Spec {
         Section { title: tx("General"), rows: &[
             (tx("Difficulty"), "/General/Difficulty"),
             ("Munny", "/General/Munny"),
+            (tx("Drive gauge bars"), "/General/Drive gauge bars"),
+            (tx("Summon level"), "/General/Summon level"),
         ] },
         Section { title: tx("Magic"), rows: &[
             ("Fire", "/Magic/Fire"),
@@ -299,6 +301,7 @@ pub const KH2: Spec = Spec {
                 (tx("Level"), "/Level"),
                 (tx("Experience"), "/Experience"),
                 ("HP", "/HP"),
+                (tx("Max HP"), "/Max HP"),
                 ("MP", "/MP"),
                 (tx("Bonus Strength"), "/Bonus Strength"),
                 (tx("Bonus Magic"), "/Bonus Magic"),

@@ -1951,6 +1951,15 @@ const MANY_TABS: usize = 12;
 
 /// A row of tabs; returns the chosen index (remembered under `id`).
 pub fn tabs(ui: &mut Ui, id: &str, names: &[String]) -> usize {
+    tabs_shown(ui, id, names, tr_any)
+}
+
+/// The same for people's names, which stay as they are (Snow isn't the weather).
+pub fn name_tabs(ui: &mut Ui, id: &str, names: &[String]) -> usize {
+    tabs_shown(ui, id, names, |n| n)
+}
+
+fn tabs_shown(ui: &mut Ui, id: &str, names: &[String], show: fn(&str) -> &str) -> usize {
     let mut cur = selection(ui, id).unwrap_or(0).min(names.len().saturating_sub(1));
     // Dozens of names (a Sims 4 save's households) would wrap into a wall of tabs that pushes
     // the page out of sight: they become one drop-down with a search box instead.
@@ -1962,7 +1971,7 @@ pub fn tabs(ui: &mut Ui, id: &str, names: &[String]) -> usize {
             // A plain ComboBox closes on any click, the search box's too: this pop-up stays open
             // until a name is picked or the click lands outside it.
             let wide = 280f32.min(ui.available_width());
-            let head = ui.add_sized([wide, ui.spacing().interact_size.y], egui::Button::new(format!("{}  \u{23F7}", tr_any(&names[cur]))).truncate());
+            let head = ui.add_sized([wide, ui.spacing().interact_size.y], egui::Button::new(format!("{}  \u{23F7}", show(&names[cur]))).truncate());
             if head.clicked() {
                 ui.memory_mut(|m| m.toggle_popup(pop));
                 ui.data_mut(|d| d.insert_temp(pop, true));
@@ -1977,8 +1986,8 @@ pub fn tabs(ui: &mut Ui, id: &str, names: &[String]) -> usize {
                 }
                 let ql = q.to_lowercase();
                 egui::ScrollArea::vertical().max_height(360.0).auto_shrink([true, true]).show(ui, |ui| {
-                    for (i, n) in names.iter().enumerate().filter(|(_, n)| ql.is_empty() || tr_any(n).to_lowercase().contains(&ql)) {
-                        if ui.selectable_label(cur == i, tr_any(n)).clicked() {
+                    for (i, n) in names.iter().enumerate().filter(|(_, n)| ql.is_empty() || show(n).to_lowercase().contains(&ql)) {
+                        if ui.selectable_label(cur == i, show(n)).clicked() {
                             cur = i;
                             ui.memory_mut(|m| m.close_popup());
                         }
@@ -1993,7 +2002,7 @@ pub fn tabs(ui: &mut Ui, id: &str, names: &[String]) -> usize {
     }
     ui.horizontal_wrapped(|ui| {
         for (i, n) in names.iter().enumerate() {
-            if ui.selectable_label(cur == i, tr_any(n)).clicked() {
+            if ui.selectable_label(cur == i, show(n)).clicked() {
                 cur = i;
             }
         }
