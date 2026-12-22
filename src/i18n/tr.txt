@@ -747,6 +747,68 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/darkest.rs
+
+A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
+= Buradan eklenen biblo yenidir; malikâne kendi biblolarını korur. Bazılarını yalnızca bir sınıf takabilir.
+
+Add a disease
+= Hastalık ekle
+
+Add a negative quirk
+= Olumsuz tuhaflık ekle
+
+Add a positive quirk
+= Olumlu tuhaflık ekle
+
+Add a trinket
+= Biblo ekle
+
+Clear all stress
+= Tüm stresi sıfırla
+
+Cure all diseases
+= Tüm hastalıkları iyileştir
+
+Diseases
+= Hastalıklar
+
+Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
+= Oyun ekranı: malikâne (altın, büstler, portreler, tapular, armalar, planlar, parçalar), adıyla eklenip çıkarılan biblolar ve kahraman listesi: ad, seviye, azim TP'si, stres, can, silah ve zırh rütbesi, tuhaflıklar ve hastalıklar (ekle, çıkar, sabitle) ve takılan biblolar. persist.estate.json veya persist.roster.json dosyasını açın; profilin diğer dosyaları Değerler'de görünür
+
+Hero details
+= Kahraman ayrıntıları
+
+Hero {0}
+= Kahraman {0}
+
+Negative
+= Olumsuz
+
+Positive
+= Olumlu
+
+Remove all negative quirks
+= Tüm olumsuz tuhaflıkları kaldır
+
+Removes every disease from every hero, bar the Crimson Curse.
+= Kızıl Lanet dışında her kahramanın tüm hastalıklarını kaldırır.
+
+Removes every negative quirk from every hero, locked in or not.
+= Sabit olsun olmasın, her kahramanın tüm olumsuz tuhaflıklarını kaldırır.
+
+Sets the stress of every hero in the roster to 0.
+= Listedeki her kahramanın stresini 0 yapar.
+
+Trinket
+= Biblo
+
+Trinkets worn by heroes are kept with the heroes, in the roster file. Some can only be worn by one class.
+= Kahramanların taktığı biblolar onlarla birlikte persist.roster.json dosyasındadır. Bazılarını yalnızca bir sınıf takabilir.
+
+{0} in the estate's keeping
+= Malikânede {0} adet
+
 # # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
@@ -3305,9 +3367,6 @@ None match.
 
 None of these codes name “{0}”; they may be for another file in the save folder.
 = Bu kodların hiçbiri “{0}” adını taşımıyor; kayıt klasöründeki başka bir dosyaya ait olabilirler.
-
-None.
-= Yok.
 
 Note: {0}
 = Not: {0}
@@ -18696,9 +18755,6 @@ yes
 {0} (start)
 = {0} (başlangıç)
 
-{0} (upgrade level)
-= {0} (yükseltme seviyesi)
-
 {0} ({1} tiles)
 = {0} ({1} karo)
 
@@ -29429,9 +29485,6 @@ Game screen: the difficulty, each officer's playable flag, life, Musou, attack, 
 
 Game screen: the driver's health, food, water and sleep, the distance driven and the world time, from the .tlds save (a .NET BinaryFormatter file, read and written in place). Checked on a public save
 = Oyun ekranı: sürücünün canı, yiyeceği, suyu ve uykusu, katedilen mesafe ve dünya saati; .tlds kaydından (yerinde okunan ve yazılan bir .NET BinaryFormatter dosyası). Herkese açık bir kayıtta denetlendi
-
-Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards) how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
-= Oyun ekranı: malikâne (altın, büstler, portreler, tapular, armalar, planlar, parçalar), her süs ve malikâne eşyasından kaç tane içerdiği ve kadro (her kahramanın azim XP'si, stresi, HP'si, silah ve zırh derecesi, yetenek yükseltme seviyeleri), yerinde değiştirilir. persist.estate.json veya persist.roster.json dosyasını açın; profilin diğer dosyaları Değerler'de görünür
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = Oyun ekranı: her şeyin kilidi açık anahtarı, VS ve ses seçenekleri, her kupanın Grand Prix ilerlemesi, her sınıfta otuz makinenin tümüyle kazanılan kupalar, yirmi dört pistin tamamının Time Attack süreleri (beş sıra ve en iyi tur) ve Death Race süresi. Her bloğun toplamı kaydederken yeniden oluşturulur; emülatörün .sra ve .srm kayıtları kelimeleri değiştirilmiş ya da değiştirilmemiş olarak açılır. Herkese açık kayıtlarda denetlendi
@@ -42831,8 +42884,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = İkili (ironman) kayıt: değerler yerinde değiştirilir ve dosya ikili kayıt olarak kalır. Oyun büyük olasılıkla değişikliği fark edip bu kampanya için başarım vermeyi bırakır.
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= Blok sağlama toplamları otomatik olarak düzeltilir. Bir Pokémon’un seviyesini değiştirmek deneyimini ve istatistiklerini de ayarlar. Konsolunuzdan çıkardığınız (Checkpoint, JKSM) veya Citra ailesi emülatörlerden gelen kayıtlarda çalışır; gerçek bir 3DS’e geri yazılan Sun/Moon ve Ultra Sun/Moon kayıtlarının imza bloğunun da yeniden yapılması gerekebilir, bu yalnızca donanımda gerekir.
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = Oyunun seviye sınırını aşan veya imkânsız XP’li karakterler yüklenmeyebilir ya da çevrimiçi eşli oyunda reddedilebilir.
@@ -42927,8 +42978,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = Envanter birden fazla şekilde okunabildiği için adetler gösterilir ama değiştirilemez.
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= Kaydın mührü otomatik olarak yeniden oluşturulur. Bir Pokémon’un seviyesini değiştirmek deneyimini ve istatistiklerini de ayarlar. Konsolunuzdaki (JKSV, Checkpoint) veya bir emülatördeki `main` dosyasını kullanın. Scarlet / Violet çantasında yalnızca zaten sahip olduğunuz eşyalar listelenir.
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = Dünya tohumu yalnızca oyunun henüz oluşturmadığı araziyi etkiler. Değiştirmek keşfedilmiş alanları yeniden yapmaz, bu yüzden yeni alanlar onlarla uyuşmayabilir.
@@ -43249,3 +43298,72 @@ Naninovel
 
 Twine
 = Twine
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= Sağlama toplamları ve imza otomatik olarak yenilenir. Bir Pokémon'un seviyesini değiştirmek deneyimini ve istatistiklerini de ayarlar. Konsolundan (Checkpoint, JKSM, JKSV) veya bir emülatörden dışa aktardığın dosyayı kullan.
+
+Not seen
+= Görülmedi
+
+Effort levels
+= Çaba seviyeleri
+
+Dynamax Level
+= Dynamax Seviyesi
+
+Gigantamax
+= Gigantamax
+
+Tera Type
+= Tera Türü
+
+Alpha
+= Alfa
+
+Hyper Training
+= Hiper Antrenman
+
+Satchel
+= Heybe
+
+Picnic ingredients
+= Piknik malzemeleri
+
+All badges
+= Tüm rozetler
+
+Gives you every gym badge you don't have yet.
+= Henüz sahip olmadığın tüm salon rozetlerini verir.
+
+Heal the party
+= Takımı iyileştir
+
+Restores the HP of every Pokémon in the party.
+= Takımdaki tüm Pokémon'ların HP'sini yeniler.
+
+Raises every IV of the Pokémon in the party to its limit.
+= Takımdaki Pokémon'ların tüm IV değerlerini sınırına çıkarır.
+
+Pokédex: see all
+= Pokédex: hepsini gör
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= Pokédex'te karşılaşmadığın tüm Pokémon'ları görüldü olarak işaretler.
+
+Pokédex: catch all
+= Pokédex: hepsini yakala
+
+Marks every Pokémon in the Pokédex as caught.
+= Pokédex'teki tüm Pokémon'ları yakalandı olarak işaretler.
+
+{0} of {2} seen, {1} caught
+= {2} Pokémon'dan {0} görüldü, {1} yakalandı
+
+You have caught them all.
+= Hepsini yakaladın.
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= Sahip olmadığın bir eşyayı eklemek için filtreye adını yaz ve kaç tane istediğini belirle.
+
+Pokédex
+= Pokédex

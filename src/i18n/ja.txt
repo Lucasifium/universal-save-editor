@@ -747,6 +747,68 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/darkest.rs
+
+A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
+= ここで追加した小物は新しいもので、領地の小物は減りません。特定のクラスしか装備できないものもあります。
+
+Add a disease
+= 病気を追加
+
+Add a negative quirk
+= 悪いクセを追加
+
+Add a positive quirk
+= 良いクセを追加
+
+Add a trinket
+= 小物を追加
+
+Clear all stress
+= ストレスをすべて消す
+
+Cure all diseases
+= 病気をすべて治す
+
+Diseases
+= 病気
+
+Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
+= ゲーム画面：領地（ゴールド、胸像、肖像画、権利書、紋章、設計図、欠片）、名前で追加・削除できる小物、名簿（各ヒーローの名前、レベル、決意経験値、ストレス、HP、武器と防具のランク、クセと病気の追加・削除・固定、装備中の小物）。persist.estate.json か persist.roster.json を開いてください。プロフィールのほかのファイルは「値」に表示されます
+
+Hero details
+= ヒーローの詳細
+
+Hero {0}
+= ヒーロー {0}
+
+Negative
+= 悪いクセ
+
+Positive
+= 良いクセ
+
+Remove all negative quirks
+= 悪いクセをすべて消す
+
+Removes every disease from every hero, bar the Crimson Curse.
+= 全ヒーローの病気をすべて消します。深紅の呪いは残ります。
+
+Removes every negative quirk from every hero, locked in or not.
+= 全ヒーローの悪いクセを、固定済みも含めてすべて消します。
+
+Sets the stress of every hero in the roster to 0.
+= 名簿の全ヒーローのストレスを0にします。
+
+Trinket
+= 小物
+
+Trinkets worn by heroes are kept with the heroes, in the roster file. Some can only be worn by one class.
+= ヒーローが装備中の小物は、名簿のファイル（persist.roster.json）にあります。特定のクラスしか装備できないものもあります。
+
+{0} in the estate's keeping
+= 領地に{0}個
+
 # # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
@@ -3305,9 +3367,6 @@ None match.
 
 None of these codes name “{0}”; they may be for another file in the save folder.
 = これらのコードに「{0}」を指すものはありません。セーブフォルダ内の別のファイル用かもしれません。
-
-None.
-= なし。
 
 Note: {0}
 = メモ: {0}
@@ -18694,9 +18753,6 @@ yes
 {0} (start)
 = {0}（開始地点）
 
-{0} (upgrade level)
-= {0}（強化レベル）
-
 {0} ({1} tiles)
 = {0}（{1}タイル）
 
@@ -29427,9 +29483,6 @@ Game screen: the difficulty, each officer's playable flag, life, Musou, attack, 
 
 Game screen: the driver's health, food, water and sleep, the distance driven and the world time, from the .tlds save (a .NET BinaryFormatter file, read and written in place). Checked on a public save
 = ゲーム画面: .tlds セーブ (.NET BinaryFormatter のファイルで、その場で読み書き) のドライバーの体力、食料、水、睡眠、走行距離、ワールド時間。公開セーブで確認済みですが
-
-Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards) how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
-= ゲーム画面: 領地 (ゴールド、胸像、肖像画、権利書、紋章、設計図、破片) が持つ各トリンケットと領地アイテムの数と、ロスター (各ヒーローの決意 XP、ストレス、HP、武器と防具のランク、スキル強化レベル) をその場で変更します。persist.estate.json または persist.roster.json を開いてください。プロフィールのその他のファイルは「値」に表示されます
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = ゲーム画面: 全アンロックのスイッチ、VS とサウンドのオプション、各カップのグランプリの進行状況、全クラスで 30 台すべてのマシンで獲得したカップ、全 24 コースのタイムアタックのタイム (5 位までとベストラップ)、デスレースのタイム。各ブロックの合計値は保存時に作り直されます。エミュレーターの .sra と .srm のセーブはワード入れ替えの有無にかかわらず開きます。公開セーブで確認済みですが
@@ -42821,8 +42874,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = バイナリ（アイアンマン）セーブ：値はその場で変更され、ファイルはバイナリセーブのままです。ゲームが編集に気づき、このキャンペーンの実績を付与しなくなる可能性があります。
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= ブロックのチェックサムは自動的に修正されます。ポケモンのレベルを変えると経験値と能力値も設定されます。本体から取り出したセーブ（Checkpoint、JKSM）やCitra系エミュレーターのセーブに対応します。サン・ムーンやウルトラサン・ウルトラムーンのセーブを実機の3DSに書き戻す場合は、署名ブロックの再作成が必要になることがあります（実機でのみ必要です）。
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = ゲームのレベル上限を超えたキャラクターや、あり得ないXPを持つキャラクターは、読み込めなかったりオンライン協力プレイで拒否されたりすることがあります。
@@ -42917,8 +42968,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = インベントリは複数の読み方ができるため、個数は表示のみで変更できません。
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= セーブの封印は自動的に作り直されます。ポケモンのレベルを変えると経験値と能力値も設定されます。本体（JKSV、Checkpoint）かエミュレーターの`main`ファイルを使ってください。スカーレット・バイオレットのバッグには、すでに持っている道具だけが表示されます。
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = ワールドのシードは、まだ生成されていない地形にのみ影響します。変更しても探索済みの場所は作り直されないため、新しい場所とつながらないことがあります。
@@ -42981,8 +43030,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = バイナリ（アイアンマン）セーブ：値はその場で変更され、ファイルはバイナリセーブのままです。ゲームが編集に気づき、このキャンペーンの実績を付与しなくなる可能性があります。
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= ブロックのチェックサムは自動的に修正されます。ポケモンのレベルを変えると経験値と能力値も設定されます。本体から取り出したセーブ（Checkpoint、JKSM）やCitra系エミュレーターのセーブに対応します。サン・ムーンやウルトラサン・ウルトラムーンのセーブを実機の3DSに書き戻す場合は、署名ブロックの再作成が必要になることがあります（実機でのみ必要です）。
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = ゲームのレベル上限を超えたキャラクターや、あり得ないXPを持つキャラクターは、読み込めなかったりオンライン協力プレイで拒否されたりすることがあります。
@@ -43077,8 +43124,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = インベントリは複数の読み方ができるため、個数は表示のみで変更できません。
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= セーブの封印は自動的に作り直されます。ポケモンのレベルを変えると経験値と能力値も設定されます。本体（JKSV、Checkpoint）かエミュレーターの`main`ファイルを使ってください。スカーレット・バイオレットのバッグには、すでに持っている道具だけが表示されます。
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = ワールドのシードは、まだ生成されていない地形にのみ影響します。変更しても探索済みの場所は作り直されないため、新しい場所とつながらないことがあります。
@@ -43399,3 +43444,72 @@ Naninovel
 
 Twine
 = Twine
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= チェックサムと署名は自動で作り直されます。ポケモンのレベルを変えると経験値と能力値も合わせて変わります。本体から書き出したファイル（Checkpoint、JKSM、JKSV）かエミュレーターのファイルを使ってください。
+
+Not seen
+= 未発見
+
+Effort levels
+= がんばレベル
+
+Dynamax Level
+= ダイマックスレベル
+
+Gigantamax
+= キョダイマックス
+
+Tera Type
+= テラスタイプ
+
+Alpha
+= オヤブン
+
+Hyper Training
+= すごいとっくん
+
+Satchel
+= ポーチ
+
+Picnic ingredients
+= ピクニックの食材
+
+All badges
+= すべてのバッジ
+
+Gives you every gym badge you don't have yet.
+= まだ持っていないジムバッジをすべて入手します。
+
+Heal the party
+= 手持ちを回復
+
+Restores the HP of every Pokémon in the party.
+= 手持ちのポケモン全員の HP を回復します。
+
+Raises every IV of the Pokémon in the party to its limit.
+= 手持ちのポケモンの個体値をすべて上限まで上げます。
+
+Pokédex: see all
+= 図鑑: すべて見つけた
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= 図鑑でまだ出会っていないポケモンをすべて「見つけた」にします。
+
+Pokédex: catch all
+= 図鑑: すべて捕まえた
+
+Marks every Pokémon in the Pokédex as caught.
+= 図鑑のポケモンをすべて「捕まえた」にします。
+
+{0} of {2} seen, {1} caught
+= {2} 匹中 {0} 匹を発見、{1} 匹を捕獲
+
+You have caught them all.
+= すべて捕まえました。
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= 持っていない道具を追加するには、フィルターに名前を入力して個数を設定します。
+
+Pokédex
+= ポケモン図鑑

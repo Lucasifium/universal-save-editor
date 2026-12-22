@@ -127,6 +127,7 @@ pub mod gff4;
 pub mod greedfall;
 pub mod infinity;
 pub mod darkest;
+pub mod darkest_names;
 mod dos2_names;
 pub mod larian;
 pub mod larian_add;
@@ -519,7 +520,10 @@ pub mod pokemon12;
 pub mod pkm;
 pub mod pkm_3ds;
 pub mod pkm_lgpe;
+pub mod pkm_bdsp;
+pub mod pkm_dex;
 pub mod pkm_nds;
+pub mod pkm_rules;
 pub mod pkm_switch;
 pub mod pokemon3;
 #[cfg(not(target_arch = "wasm32"))]
@@ -933,6 +937,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if pkm_switch::looks(d) {
         if let Ok(t) = pkm_switch::parse(d) {
+            return Some(t);
+        }
+    }
+    if pkm_bdsp::looks(d) {
+        if let Ok(t) = pkm_bdsp::parse(d) {
             return Some(t);
         }
     }

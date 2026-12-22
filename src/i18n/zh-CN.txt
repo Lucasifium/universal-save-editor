@@ -747,6 +747,68 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# src/game_ui/darkest.rs
+
+A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
+= 在这里添加的饰品是新的，庄园里的饰品不变。有些饰品只有一种职业能佩戴。
+
+Add a disease
+= 添加疾病
+
+Add a negative quirk
+= 添加负面怪癖
+
+Add a positive quirk
+= 添加正面怪癖
+
+Add a trinket
+= 添加饰品
+
+Clear all stress
+= 清除所有压力
+
+Cure all diseases
+= 治愈所有疾病
+
+Diseases
+= 疾病
+
+Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
+= 游戏界面：庄园（金币、半身像、肖像、地契、纹章、蓝图、碎片），按名称添加和移除饰品，以及英雄名册：每位英雄的名字、等级、决心经验、压力、生命值、武器和护甲等级、怪癖和疾病（添加、移除、固定）与佩戴的饰品。打开 persist.estate.json 或 persist.roster.json；存档的其他文件在“数值”中显示
+
+Hero details
+= 英雄详情
+
+Hero {0}
+= 英雄 {0}
+
+Negative
+= 负面
+
+Positive
+= 正面
+
+Remove all negative quirks
+= 移除所有负面怪癖
+
+Removes every disease from every hero, bar the Crimson Curse.
+= 移除所有英雄的疾病，猩红诅咒除外。
+
+Removes every negative quirk from every hero, locked in or not.
+= 移除所有英雄的负面怪癖，无论是否固定。
+
+Sets the stress of every hero in the roster to 0.
+= 将名册中所有英雄的压力设为 0。
+
+Trinket
+= 饰品
+
+Trinkets worn by heroes are kept with the heroes, in the roster file. Some can only be worn by one class.
+= 英雄佩戴的饰品和英雄一起存在名册文件 persist.roster.json 中。有些饰品只有一种职业能佩戴。
+
+{0} in the estate's keeping
+= 庄园中有 {0} 件
+
 # # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
@@ -3305,9 +3367,6 @@ None match.
 
 None of these codes name “{0}”; they may be for another file in the save folder.
 = 这些代码都不是针对“{0}”的；它们可能属于存档文件夹中的其他文件。
-
-None.
-= 无。
 
 Note: {0}
 = 备注：{0}
@@ -18700,9 +18759,6 @@ yes
 {0} (start)
 = {0}（起点）
 
-{0} (upgrade level)
-= {0}（升级等级）
-
 {0} ({1} tiles)
 = {0}（{1} 格）
 
@@ -29433,9 +29489,6 @@ Game screen: the difficulty, each officer's playable flag, life, Musou, attack, 
 
 Game screen: the driver's health, food, water and sleep, the distance driven and the world time, from the .tlds save (a .NET BinaryFormatter file, read and written in place). Checked on a public save
 = 游戏界面：来自 .tlds 存档（一个 .NET BinaryFormatter 文件，就地读写）的司机的生命值、食物、水和睡眠、行驶距离和世界时间。已在公开存档上检查
-
-Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards) how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
-= 游戏界面：庄园（金币、半身像、肖像、地契、纹章、蓝图、碎片）、其持有的每种饰品和庄园物品的数量，以及名册（每位英雄的 resolve XP、压力、HP、武器和护甲等级、技能升级等级），就地修改。请打开 persist.estate.json 或 persist.roster.json；个人资料的其他文件显示在“数值”中
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = 游戏界面：全部解锁开关、VS 和声音选项、每个杯赛的大奖赛进度、在每个级别中使用全部三十台机体赢得的杯赛、全部二十四条赛道的计时赛成绩（前五名和最佳圈速）以及 Death Race 时间。保存时会重新生成每个区块的校验和；模拟器的 .sra 和 .srm 存档无论字序是否交换均可打开。已在公开存档上检查
@@ -42825,8 +42878,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = 二进制（铁人）存档：数值在原位置修改，文件仍是二进制存档。游戏很可能察觉到修改，并停止为该战役解锁成就。
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= 数据块校验和会自动修正。更改宝可梦的等级时，经验值和能力值也会一并设置。支持从主机导出的存档（Checkpoint、JKSM）或 Citra 系模拟器的存档；把太阳/月亮和究极之日/月的存档写回真实 3DS 时，可能还需要重做签名块，只有实机才需要。
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = 超过游戏等级上限或经验值不可能的角色，可能无法读取，或在联机合作中被拒绝。
@@ -42921,8 +42972,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = 物品栏存在多种读法，因此数量只显示，不能修改。
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= 存档的封印会自动重建。更改宝可梦的等级时，经验值和能力值也会一并设置。请使用主机（JKSV、Checkpoint）或模拟器中的 `main` 文件。朱/紫的背包只列出你已经拥有的道具。
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = 世界种子只影响游戏尚未生成的地形。修改它不会重做已探索区域，因此新区域可能与之衔接不上。
@@ -43243,3 +43292,72 @@ Naninovel
 
 Twine
 = Twine
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= 校验和与签名会自动重做。修改宝可梦的等级时，经验值和能力值也会随之调整。请使用从主机导出的文件（Checkpoint、JKSM、JKSV）或模拟器中的文件。
+
+Not seen
+= 未见过
+
+Effort levels
+= 努力等级
+
+Dynamax Level
+= 极巨化等级
+
+Gigantamax
+= 超极巨化
+
+Tera Type
+= 太晶属性
+
+Alpha
+= 头目
+
+Hyper Training
+= 极限特训
+
+Satchel
+= 随身包
+
+Picnic ingredients
+= 野餐食材
+
+All badges
+= 全部徽章
+
+Gives you every gym badge you don't have yet.
+= 获得所有尚未拥有的道馆徽章。
+
+Heal the party
+= 治疗同行队伍
+
+Restores the HP of every Pokémon in the party.
+= 恢复同行队伍中所有宝可梦的 HP。
+
+Raises every IV of the Pokémon in the party to its limit.
+= 将同行队伍中宝可梦的个体值全部提升到上限。
+
+Pokédex: see all
+= 图鉴：全部见过
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= 将图鉴中尚未遇到的宝可梦全部标记为见过。
+
+Pokédex: catch all
+= 图鉴：全部捕捉
+
+Marks every Pokémon in the Pokédex as caught.
+= 将图鉴中的宝可梦全部标记为已捕捉。
+
+{0} of {2} seen, {1} caught
+= 共 {2} 种，见过 {0} 种，已捕捉 {1} 种
+
+You have caught them all.
+= 你已经全部捕捉了。
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= 要添加没有的道具，请在筛选框中输入名称并设置数量。
+
+Pokédex
+= 宝可梦图鉴

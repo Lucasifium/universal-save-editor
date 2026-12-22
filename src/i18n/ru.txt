@@ -747,6 +747,68 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/game_ui/darkest.rs
+
+A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
+= Добавленная здесь безделушка новая; в поместье всё остаётся. Некоторые может носить только один класс.
+
+Add a disease
+= Добавить болезнь
+
+Add a negative quirk
+= Добавить отрицательную причуду
+
+Add a positive quirk
+= Добавить положительную причуду
+
+Add a trinket
+= Добавить безделушку
+
+Clear all stress
+= Снять весь стресс
+
+Cure all diseases
+= Вылечить все болезни
+
+Diseases
+= Болезни
+
+Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
+= Экран игры: поместье (золото, бюсты, портреты, грамоты, гербы, чертежи, осколки), безделушки, которые добавляются и убираются по названию, и список героев: имя, уровень, опыт решимости, стресс, здоровье, ранг оружия и брони, причуды и болезни (добавить, убрать, закрепить) и надетые безделушки. Откройте persist.estate.json или persist.roster.json; остальные файлы профиля видны во вкладке «Значения»
+
+Hero details
+= Подробнее о герое
+
+Hero {0}
+= Герой {0}
+
+Negative
+= Отрицательные
+
+Positive
+= Положительные
+
+Remove all negative quirks
+= Убрать все отрицательные причуды
+
+Removes every disease from every hero, bar the Crimson Curse.
+= Убирает все болезни у всех героев, кроме Багрового проклятия.
+
+Removes every negative quirk from every hero, locked in or not.
+= Убирает все отрицательные причуды у всех героев, даже закреплённые.
+
+Sets the stress of every hero in the roster to 0.
+= Сбрасывает стресс всех героев списка до 0.
+
+Trinket
+= Безделушка
+
+Trinkets worn by heroes are kept with the heroes, in the roster file. Some can only be worn by one class.
+= Надетые безделушки хранятся вместе с героями, в файле persist.roster.json. Некоторые может носить только один класс.
+
+{0} in the estate's keeping
+= В поместье хранится: {0}
+
 # # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
@@ -3305,9 +3367,6 @@ None match.
 
 None of these codes name “{0}”; they may be for another file in the save folder.
 = Ни один из этих кодов не называет «{0}»; возможно, они относятся к другому файлу в папке сохранений.
-
-None.
-= Нет.
 
 Note: {0}
 = Примечание: {0}
@@ -18696,9 +18755,6 @@ yes
 {0} (start)
 = {0} (начало)
 
-{0} (upgrade level)
-= {0} (уровень улучшения)
-
 {0} ({1} tiles)
 = {0} (плиток: {1})
 
@@ -29429,9 +29485,6 @@ Game screen: the difficulty, each officer's playable flag, life, Musou, attack, 
 
 Game screen: the driver's health, food, water and sleep, the distance driven and the world time, from the .tlds save (a .NET BinaryFormatter file, read and written in place). Checked on a public save
 = Экран игры: здоровье, еда, вода и сон водителя, пройденное расстояние и мировое время из сохранения .tlds (файл .NET BinaryFormatter, чтение и запись на месте). Проверено на публичном сохранении
-
-Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards) how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
-= Экран игры: поместье (золото, бюсты, портреты, акты, гербы, чертежи, осколки), сколько в нём каждой безделушки и предмета поместья, и состав отряда (опыт стойкости, стресс, HP, ранг оружия и брони, уровни улучшения навыков каждого героя), изменяются на месте. Откройте persist.estate.json или persist.roster.json; остальные файлы профиля показываются в «Значениях»
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = Экран игры: переключатель «всё разблокировано», параметры VS и звука, прогресс Гран-при каждого кубка, кубки, выигранные на всех тридцати машинах в каждом классе, время Time Attack (пять мест и лучший круг) на всех двадцати четырёх трассах и время Death Race. Сумма каждого блока пересчитывается при сохранении; сохранения эмулятора .sra и .srm открываются с переставленными словами или без перестановки. Проверено на публичных сохранениях
@@ -42831,8 +42884,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = Двоичное сохранение (ironman): значения меняются на месте, и файл остаётся двоичным. Игра, вероятно, заметит изменение и перестанет начислять достижения за эту кампанию.
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= Контрольные суммы блоков исправляются автоматически. При смене уровня покемона задаются и его опыт и характеристики. Подходит для сохранений, извлечённых из консоли (Checkpoint, JKSM), или из эмуляторов семейства Citra; сохранениям Sun/Moon и Ultra Sun/Moon, записанным обратно на настоящую 3DS, может понадобиться ещё и пересоздать блок подписи, что нужно только на консоли.
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = Персонажи выше предела уровня игры или с невозможным опытом могут не загрузиться или быть отклонены в сетевом кооперативе.
@@ -42927,8 +42978,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = Инвентарь можно прочитать несколькими способами, поэтому количества показаны, но не изменяются.
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= Печать сохранения пересоздаётся автоматически. При смене уровня покемона задаются и его опыт и характеристики. Используйте файл `main` с консоли (JKSV, Checkpoint) или из эмулятора. В сумке Scarlet / Violet показаны только предметы, которые у вас уже есть.
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = Сид мира влияет только на местность, которую игра ещё не создала. Изменение не перестраивает исследованные области, поэтому новые могут с ними не стыковаться.
@@ -43249,3 +43298,72 @@ Naninovel
 
 Twine
 = Twine
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= Контрольные суммы и подпись пересчитываются автоматически. При смене уровня покемона меняются и его опыт, и характеристики. Используйте файл, выгруженный с консоли (Checkpoint, JKSM, JKSV) или из эмулятора.
+
+Not seen
+= Не встречен
+
+Effort levels
+= Уровни усилий
+
+Dynamax Level
+= Уровень Динамакса
+
+Gigantamax
+= Гигантамакс
+
+Tera Type
+= Тера-тип
+
+Alpha
+= Альфа
+
+Hyper Training
+= Гипертренировка
+
+Satchel
+= Сумка
+
+Picnic ingredients
+= Продукты для пикника
+
+All badges
+= Все значки
+
+Gives you every gym badge you don't have yet.
+= Выдаёт все значки залов, которых у вас ещё нет.
+
+Heal the party
+= Вылечить команду
+
+Restores the HP of every Pokémon in the party.
+= Восстанавливает HP всех покемонов в команде.
+
+Raises every IV of the Pokémon in the party to its limit.
+= Повышает все IV покемонов в команде до предела.
+
+Pokédex: see all
+= Покедекс: встретить всех
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= Отмечает всех ещё не встреченных покемонов в Покедексе как встреченных.
+
+Pokédex: catch all
+= Покедекс: поймать всех
+
+Marks every Pokémon in the Pokédex as caught.
+= Отмечает всех покемонов в Покедексе как пойманных.
+
+{0} of {2} seen, {1} caught
+= Встречено {0} из {2}, поймано {1}
+
+You have caught them all.
+= Вы поймали всех.
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= Чтобы добавить предмет, которого у вас нет, введите его название в фильтр и укажите количество.
+
+Pokédex
+= Покедекс

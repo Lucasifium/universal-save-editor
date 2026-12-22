@@ -747,6 +747,68 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# src/game_ui/darkest.rs
+
+A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
+= Un abalorio añadido aquí es nuevo; la hacienda conserva los suyos. Algunos solo puede llevarlos una clase.
+
+Add a disease
+= Añadir una enfermedad
+
+Add a negative quirk
+= Añadir un rasgo negativo
+
+Add a positive quirk
+= Añadir un rasgo positivo
+
+Add a trinket
+= Añadir un abalorio
+
+Clear all stress
+= Quitar todo el estrés
+
+Cure all diseases
+= Curar todas las enfermedades
+
+Diseases
+= Enfermedades
+
+Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
+= Pantalla del juego: la hacienda (oro, bustos, retratos, escrituras, blasones, planos, fragmentos), abalorios que se añaden y quitan por nombre, y la lista de héroes: nombre, nivel, EXP de determinación, estrés, PV, rango de arma y armadura, rasgos y enfermedades (añadir, quitar, fijar) y abalorios puestos. Abre persist.estate.json o persist.roster.json; los demás archivos del perfil se ven en Valores
+
+Hero details
+= Detalles del héroe
+
+Hero {0}
+= Héroe {0}
+
+Negative
+= Negativos
+
+Positive
+= Positivos
+
+Remove all negative quirks
+= Quitar todas los rasgos negativos
+
+Removes every disease from every hero, bar the Crimson Curse.
+= Quita todas las enfermedades de todos los héroes, salvo la Maldición Carmesí.
+
+Removes every negative quirk from every hero, locked in or not.
+= Quita todas los rasgos negativos de todos los héroes, fijados o no.
+
+Sets the stress of every hero in the roster to 0.
+= Pone a 0 el estrés de todos los héroes de la lista.
+
+Trinket
+= Abalorio
+
+Trinkets worn by heroes are kept with the heroes, in the roster file. Some can only be worn by one class.
+= Los abalorios que llevan los héroes están con ellos, en el archivo persist.roster.json. Algunos solo puede llevarlos una clase.
+
+{0} in the estate's keeping
+= {0} guardados en la hacienda
+
 # # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
@@ -3305,9 +3367,6 @@ None match.
 
 None of these codes name “{0}”; they may be for another file in the save folder.
 = Ninguno de estos códigos menciona «{0}»; pueden ser de otro archivo de la carpeta de guardado.
-
-None.
-= Ninguno.
 
 Note: {0}
 = Nota: {0}
@@ -18704,9 +18763,6 @@ yes
 {0} (start)
 = {0} (inicio)
 
-{0} (upgrade level)
-= {0} (nivel de mejora)
-
 {0} ({1} tiles)
 = {0} ({1} baldosas)
 
@@ -29440,9 +29496,6 @@ Game screen: the difficulty, each officer's playable flag, life, Musou, attack, 
 
 Game screen: the driver's health, food, water and sleep, the distance driven and the world time, from the .tlds save (a .NET BinaryFormatter file, read and written in place). Checked on a public save
 = Pantalla del juego: la salud, comida, agua y sueño del conductor, la distancia recorrida y la hora del mundo, de la partida .tlds (un archivo .NET BinaryFormatter, leído y escrito en el sitio). Comprobado con una partida pública
-
-Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards) how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
-= Pantalla del juego: la hacienda (oro, bustos, retratos, escrituras, blasones, planos, fragmentos), cuántos abalorios y objetos de hacienda contiene, y la plantilla (la XP de determinación, el estrés, HP, rango de arma y armadura y niveles de mejora de habilidad de cada héroe), modificados en el sitio. Abra persist.estate.json o persist.roster.json; los otros archivos del perfil aparecen en Valores
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = Pantalla del juego: el interruptor de todo desbloqueado, las opciones de VS y de sonido, el progreso del Grand Prix de cada copa, las copas ganadas con las treinta máquinas en cada clase, los tiempos de Time Attack (cinco puestos y la mejor vuelta) de los veinticuatro circuitos y el tiempo de Death Race. La suma de cada bloque se rehace al guardar; las partidas .sra y .srm del emulador se abren con sus palabras intercambiadas o no. Comprobado con partidas públicas
@@ -42832,8 +42885,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = Partida binaria (ironman): los valores se cambian en su sitio y el archivo sigue siendo una partida binaria. Es probable que el juego note el cambio y deje de otorgar logros en esta campaña.
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= Las sumas de verificación de los bloques se corrigen automáticamente. Al cambiar el nivel de un Pokémon también se ajustan su experiencia y sus estadísticas. Funciona con partidas extraídas de tu consola (Checkpoint, JKSM) o de emuladores de la familia Citra; las partidas de Sol/Luna y Ultrasol/Ultraluna devueltas a una 3DS real pueden necesitar además rehacer el bloque de firma, algo que solo hace falta en la consola.
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = Los personajes por encima del nivel máximo del juego, o con XP imposible, pueden no cargar o ser rechazados en el cooperativo en línea.
@@ -42928,8 +42979,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = El inventario se puede interpretar de varias maneras, así que las cantidades se muestran pero no se pueden cambiar.
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= El sello de la partida se rehace automáticamente. Al cambiar el nivel de un Pokémon también se ajustan su experiencia y sus estadísticas. Usa el archivo `main` de tu consola (JKSV, Checkpoint) o de un emulador. En la mochila de Escarlata / Púrpura solo aparecen los objetos que ya tienes.
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = La semilla del mundo solo cuenta para el terreno que el juego aún no ha generado. Cambiarla no rehace las zonas exploradas, así que las nuevas pueden no encajar con ellas.
@@ -42992,8 +43041,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = Partida binaria (ironman): los valores se cambian en su sitio y el archivo sigue siendo una partida binaria. Es probable que el juego note el cambio y deje de otorgar logros en esta campaña.
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= Las sumas de verificación de los bloques se corrigen automáticamente. Al cambiar el nivel de un Pokémon también se ajustan su experiencia y sus estadísticas. Funciona con partidas extraídas de tu consola (Checkpoint, JKSM) o de emuladores de la familia Citra; las partidas de Sol/Luna y Ultrasol/Ultraluna devueltas a una 3DS real pueden necesitar además rehacer el bloque de firma, algo que solo hace falta en la consola.
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = Los personajes por encima del nivel máximo del juego, o con XP imposible, pueden no cargar o ser rechazados en el cooperativo en línea.
@@ -43088,8 +43135,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = El inventario se puede interpretar de varias maneras, así que las cantidades se muestran pero no se pueden cambiar.
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= El sello de la partida se rehace automáticamente. Al cambiar el nivel de un Pokémon también se ajustan su experiencia y sus estadísticas. Usa el archivo `main` de tu consola (JKSV, Checkpoint) o de un emulador. En la mochila de Escarlata / Púrpura solo aparecen los objetos que ya tienes.
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = La semilla del mundo solo cuenta para el terreno que el juego aún no ha generado. Cambiarla no rehace las zonas exploradas, así que las nuevas pueden no encajar con ellas.
@@ -43410,3 +43455,72 @@ Naninovel
 
 Twine
 = Twine
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= Las sumas de comprobación y la firma se rehacen automáticamente. Al cambiar el nivel de un Pokémon también cambian su experiencia y sus características. Usa el archivo que exportes de la consola (Checkpoint, JKSM, JKSV) o de un emulador.
+
+Not seen
+= No visto
+
+Effort levels
+= Niveles de esfuerzo
+
+Dynamax Level
+= Nivel Dinamax
+
+Gigantamax
+= Gigamax
+
+Tera Type
+= Teratipo
+
+Alpha
+= Alfa
+
+Hyper Training
+= Entrenamiento extremo
+
+Satchel
+= Morral
+
+Picnic ingredients
+= Ingredientes de pícnic
+
+All badges
+= Todas las medallas
+
+Gives you every gym badge you don't have yet.
+= Te da todas las medallas de gimnasio que te faltan.
+
+Heal the party
+= Curar al equipo
+
+Restores the HP of every Pokémon in the party.
+= Restaura los PS de todos los Pokémon del equipo.
+
+Raises every IV of the Pokémon in the party to its limit.
+= Sube al máximo todos los IV de los Pokémon del equipo.
+
+Pokédex: see all
+= Pokédex: ver todos
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= Marca como vistos todos los Pokémon de la Pokédex que no has encontrado.
+
+Pokédex: catch all
+= Pokédex: atrapar todos
+
+Marks every Pokémon in the Pokédex as caught.
+= Marca como atrapados todos los Pokémon de la Pokédex.
+
+{0} of {2} seen, {1} caught
+= {0} de {2} vistos, {1} atrapados
+
+You have caught them all.
+= Los has atrapado a todos.
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= Para añadir un objeto que no tienes, escribe su nombre en el filtro e indica cuántos quieres.
+
+Pokédex
+= Pokédex

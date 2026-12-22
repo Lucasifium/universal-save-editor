@@ -747,6 +747,68 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/darkest.rs
+
+A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
+= 여기서 추가한 장신구는 새것이며 영지의 장신구는 그대로 남습니다. 일부는 한 직업만 착용할 수 있습니다.
+
+Add a disease
+= 질병 추가
+
+Add a negative quirk
+= 부정적 특성 추가
+
+Add a positive quirk
+= 긍정적 특성 추가
+
+Add a trinket
+= 장신구 추가
+
+Clear all stress
+= 스트레스 모두 없애기
+
+Cure all diseases
+= 모든 질병 치료
+
+Diseases
+= 질병
+
+Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
+= 게임 화면: 영지(골드, 흉상, 초상화, 증서, 문장, 설계도, 조각), 이름으로 추가하고 제거하는 장신구, 그리고 영웅 명단: 이름, 레벨, 결의 경험치, 스트레스, HP, 무기와 방어구 등급, 특성과 질병(추가, 제거, 고정), 착용한 장신구. persist.estate.json 또는 persist.roster.json을 여세요. 프로필의 다른 파일은 값에 표시됩니다
+
+Hero details
+= 영웅 상세
+
+Hero {0}
+= 영웅 {0}
+
+Negative
+= 부정적
+
+Positive
+= 긍정적
+
+Remove all negative quirks
+= 부정적 특성 모두 제거
+
+Removes every disease from every hero, bar the Crimson Curse.
+= 모든 영웅의 질병을 없앱니다. 진홍의 저주는 남습니다.
+
+Removes every negative quirk from every hero, locked in or not.
+= 고정 여부와 관계없이 모든 영웅의 부정적 특성을 없앱니다.
+
+Sets the stress of every hero in the roster to 0.
+= 명단에 있는 모든 영웅의 스트레스를 0으로 만듭니다.
+
+Trinket
+= 장신구
+
+Trinkets worn by heroes are kept with the heroes, in the roster file. Some can only be worn by one class.
+= 영웅이 착용한 장신구는 명단 파일(persist.roster.json)에 있습니다. 일부는 한 직업만 착용할 수 있습니다.
+
+{0} in the estate's keeping
+= 영지에 {0}개 보관 중
+
 # # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
@@ -3305,9 +3367,6 @@ None match.
 
 None of these codes name “{0}”; they may be for another file in the save folder.
 = 이 코드 중 “{0}”을(를) 가리키는 것이 없습니다. 세이브 폴더의 다른 파일용일 수 있습니다.
-
-None.
-= 없음.
 
 Note: {0}
 = 참고: {0}
@@ -18696,9 +18755,6 @@ yes
 {0} (start)
 = {0} (시작)
 
-{0} (upgrade level)
-= {0} (강화 레벨)
-
 {0} ({1} tiles)
 = {0} (타일 {1}개)
 
@@ -29429,9 +29485,6 @@ Game screen: the difficulty, each officer's playable flag, life, Musou, attack, 
 
 Game screen: the driver's health, food, water and sleep, the distance driven and the world time, from the .tlds save (a .NET BinaryFormatter file, read and written in place). Checked on a public save
 = 게임 화면: 운전자의 체력, 음식, 물, 수면, 주행 거리, 월드 시간. .tlds 세이브(.NET BinaryFormatter 파일, 제자리에서 읽고 씀) 기준입니다. 공개 세이브로 확인했으며
-
-Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards) how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
-= 게임 화면: 영지(골드, 흉상, 초상화, 증서, 문장, 설계도, 파편), 장신구와 영지 아이템별 보유 수, 로스터(각 영웅의 결의 XP, 스트레스, HP, 무기 및 방어구 랭크, 스킬 강화 레벨). 제자리에서 변경됩니다. persist.estate.json 또는 persist.roster.json을 여세요. 프로필의 다른 파일은 값에 표시됩니다
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = 게임 화면: 모든 것 해금 스위치, VS 및 사운드 옵션, 각 컵의 그랑프리 진행도, 모든 클래스에서 서른 대의 머신 전부로 획득한 컵, 스물네 개 코스 전체의 타임 어택 기록(5위까지와 최고 랩), 데스 레이스 기록. 각 블록의 합계는 저장할 때 다시 만들어지며, 에뮬레이터의 .sra 및 .srm 세이브는 워드 순서 교환 여부와 관계없이 열립니다. 공개 세이브로 확인했으며
@@ -42836,8 +42889,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = 바이너리(아이언맨) 세이브: 값은 제자리에서 바뀌며 파일은 바이너리 세이브로 유지됩니다. 게임이 편집을 알아채고 이 캠페인의 업적 부여를 중단할 가능성이 큽니다.
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= 블록 체크섬은 자동으로 수정됩니다. 포켓몬의 레벨을 바꾸면 경험치와 능력치도 함께 설정됩니다. 콘솔에서 추출한 세이브(Checkpoint, JKSM)나 Citra 계열 에뮬레이터 세이브에서 동작합니다. 썬·문, 울트라썬·울트라문 세이브를 실제 3DS에 되돌려 쓰려면 서명 블록도 다시 만들어야 할 수 있으며, 이는 실기에서만 필요합니다.
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = 게임의 레벨 상한을 넘거나 불가능한 XP를 가진 캐릭터는 불러오지 못하거나 온라인 협동에서 거부될 수 있습니다.
@@ -42932,8 +42983,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = 인벤토리를 여러 방식으로 읽을 수 있어 수량은 표시만 되고 바꿀 수 없습니다.
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= 세이브의 봉인은 자동으로 다시 만듭니다. 포켓몬의 레벨을 바꾸면 경험치와 능력치도 함께 설정됩니다. 콘솔(JKSV, Checkpoint)이나 에뮬레이터의 `main` 파일을 사용하세요. 스칼렛/바이올렛 가방에는 이미 가진 도구만 표시됩니다.
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = 월드 시드는 아직 생성되지 않은 지형에만 영향을 줍니다. 바꿔도 탐험한 지역은 다시 만들어지지 않으므로 새 지역이 어긋날 수 있습니다.
@@ -42996,8 +43045,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = 바이너리(아이언맨) 세이브: 값은 제자리에서 바뀌며 파일은 바이너리 세이브로 유지됩니다. 게임이 편집을 알아채고 이 캠페인의 업적 부여를 중단할 가능성이 큽니다.
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= 블록 체크섬은 자동으로 수정됩니다. 포켓몬의 레벨을 바꾸면 경험치와 능력치도 함께 설정됩니다. 콘솔에서 추출한 세이브(Checkpoint, JKSM)나 Citra 계열 에뮬레이터 세이브에서 동작합니다. 썬·문, 울트라썬·울트라문 세이브를 실제 3DS에 되돌려 쓰려면 서명 블록도 다시 만들어야 할 수 있으며, 이는 실기에서만 필요합니다.
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = 게임의 레벨 상한을 넘거나 불가능한 XP를 가진 캐릭터는 불러오지 못하거나 온라인 협동에서 거부될 수 있습니다.
@@ -43092,8 +43139,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = 인벤토리를 여러 방식으로 읽을 수 있어 수량은 표시만 되고 바꿀 수 없습니다.
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= 세이브의 봉인은 자동으로 다시 만듭니다. 포켓몬의 레벨을 바꾸면 경험치와 능력치도 함께 설정됩니다. 콘솔(JKSV, Checkpoint)이나 에뮬레이터의 `main` 파일을 사용하세요. 스칼렛/바이올렛 가방에는 이미 가진 도구만 표시됩니다.
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = 월드 시드는 아직 생성되지 않은 지형에만 영향을 줍니다. 바꿔도 탐험한 지역은 다시 만들어지지 않으므로 새 지역이 어긋날 수 있습니다.
@@ -43414,3 +43459,72 @@ Naninovel
 
 Twine
 = Twine
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= 체크섬과 서명은 자동으로 다시 만들어집니다. 포켓몬의 레벨을 바꾸면 경험치와 능력치도 함께 바뀝니다. 본체에서 내보낸 파일(Checkpoint, JKSM, JKSV)이나 에뮬레이터의 파일을 사용하세요.
+
+Not seen
+= 발견 안 함
+
+Effort levels
+= 노력 레벨
+
+Dynamax Level
+= 다이맥스 레벨
+
+Gigantamax
+= 거다이맥스
+
+Tera Type
+= 테라스탈 타입
+
+Alpha
+= 우두머리
+
+Hyper Training
+= 대단한 특훈
+
+Satchel
+= 파우치
+
+Picnic ingredients
+= 피크닉 재료
+
+All badges
+= 모든 배지
+
+Gives you every gym badge you don't have yet.
+= 아직 없는 체육관 배지를 모두 얻습니다.
+
+Heal the party
+= 파티 회복
+
+Restores the HP of every Pokémon in the party.
+= 파티에 있는 모든 포켓몬의 HP를 회복합니다.
+
+Raises every IV of the Pokémon in the party to its limit.
+= 파티에 있는 포켓몬의 개체값을 모두 최대로 올립니다.
+
+Pokédex: see all
+= 도감: 모두 발견
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= 도감에서 아직 만나지 못한 포켓몬을 모두 발견한 것으로 표시합니다.
+
+Pokédex: catch all
+= 도감: 모두 잡음
+
+Marks every Pokémon in the Pokédex as caught.
+= 도감의 모든 포켓몬을 잡은 것으로 표시합니다.
+
+{0} of {2} seen, {1} caught
+= {2}마리 중 {0}마리 발견, {1}마리 잡음
+
+You have caught them all.
+= 모두 잡았습니다.
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= 없는 도구를 추가하려면 필터에 이름을 입력하고 개수를 정하세요.
+
+Pokédex
+= 포켓몬 도감
