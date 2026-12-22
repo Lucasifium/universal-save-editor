@@ -1,0 +1,95 @@
+name = "Zombie Driver HD"
+tab = "Driver"
+accent = [170, 50, 40]
+kind = "XML"
+markers = ["/story/campaign/money/@value", "/story/singleMission/money/@value", "/story/campaign/upgrades"]
+subtitle = 'StorInfo.sav from Documents\ZombieDriverHD. Money, the next mission, and the weapon and car upgrades. Close the game first.'
+tiles = [
+    ["Campaign money", "/story/campaign/money/@value"],
+    ["Single mission money", "/story/singleMission/money/@value"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Campaign mission", "/story/campaign/currentMission/@value"],
+    ["Single mission", "/story/singleMission/currentMission/@value"],
+]
+
+[[tables]]
+title = "Campaign: weapons"
+path = "/story/campaign/upgrades/common/upgrade"
+name = ["/@name"]
+cols = [
+    ["Level", "/@level"],
+]
+names = [
+    ["machinegun", "Machine gun"],
+    ["flameThrower", "Flamethrower"],
+    ["railgun", "Railgun"],
+    ["rockets", "Rockets"],
+    ["turbo", "Turbo"],
+]
+
+[[tables]]
+title = "Campaign: cars"
+path = "/story/campaign/upgrades/cars"
+cols = [
+    ["Armor", "/upgrade/=?@name=armor/@level"],
+    ["Ramming", "/upgrade/=?@name=ramming/@level"],
+    ["Speed", "/upgrade/=?@name=speed/@level"],
+]
+names = [
+    ["ambulance", "Ambulance"],
+    ["bulldozer", "Bulldozer"],
+    ["bus", "Bus"],
+    ["fire_truck", "Fire truck"],
+    ["limo", "Limo"],
+    ["military_truck", "Military truck"],
+    ["muscle_car", "Muscle car"],
+    ["police_car", "Police car"],
+    ["rescue_van", "Rescue van"],
+    ["sports_car", "Sports car"],
+    ["super_car", "Super car"],
+    ["tank", "Tank"],
+    ["taxi", "Taxi"],
+]
+
+[[tables]]
+title = "Single mission: weapons"
+path = "/story/singleMission/upgrades/common/upgrade"
+name = ["/@name"]
+cols = [
+    ["Level", "/@level"],
+]
+names = [
+    ["machinegun", "Machine gun"],
+    ["flameThrower", "Flamethrower"],
+    ["railgun", "Railgun"],
+    ["rockets", "Rockets"],
+    ["turbo", "Turbo"],
+]
+
+[[tables]]
+title = "Single mission: cars"
+path = "/story/singleMission/upgrades/cars"
+cols = [
+    ["Armor", "/upgrade/=?@name=armor/@level"],
+    ["Ramming", "/upgrade/=?@name=ramming/@level"],
+    ["Speed", "/upgrade/=?@name=speed/@level"],
+]
+names = [
+    ["ambulance", "Ambulance"],
+    ["bulldozer", "Bulldozer"],
+    ["bus", "Bus"],
+    ["fire_truck", "Fire truck"],
+    ["limo", "Limo"],
+    ["military_truck", "Military truck"],
+    ["muscle_car", "Muscle car"],
+    ["police_car", "Police car"],
+    ["rescue_van", "Rescue van"],
+    ["sports_car", "Sports car"],
+    ["super_car", "Super car"],
+    ["tank", "Tank"],
+    ["taxi", "Taxi"],
+]

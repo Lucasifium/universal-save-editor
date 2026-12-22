@@ -1,0 +1,26 @@
+name = "Coffin Dodgers"
+tab = "Garage"
+accent = [140, 170, 70]
+kind = ".NET BinaryFormatter (Game+GameUpgradeData)"
+markers = ["/totalCoins", "/totalEXP", "/playerUpgradeData"]
+subtitle = 'CoffinDodgersUpgradesData.dat from <install folder>\CoffinDodgers_Data\SaveData. Coins, experience and kart upgrades. Close the game first.'
+tiles = [
+    ["Coins", "/totalCoins"],
+    ["Experience", "/totalEXP"],
+]
+
+[[tables]]
+title = "Upgrades"
+path = "/playerUpgradeData"
+name = ["/upgradeEnumName"]
+cols = [
+    ["Level", "/upgradeLevel"],
+]
+names = [
+    ["engine", "Engine"],
+    ["body", "Body"],
+    ["gearbox", "Gearbox"],
+    ["basket", "Basket"],
+    ["weapon", "Weapon"],
+    ["paint", "Paint"],
+]

@@ -1,0 +1,39 @@
+name = "Monster Sanctuary"
+tab = "Keeper"
+accent = [90, 170, 150]
+kind = ".NET BinaryFormatter (SaveGameData)"
+markers = ["/ActiveMonster", "/InactiveMonster", "/Gold"]
+subtitle = 'Savegame1.dat (one file per slot) from Documents\My Games\Monster Sanctuary\<user id>. Gold, and the level, experience and skill points of every monster in your party, storage and on the farm. Items are kept as numbers and stay in the Tree. Close the game first.'
+tiles = [
+    ["Gold", "/Gold"],
+]
+
+[[tables]]
+title = "Party"
+path = "/ActiveMonster"
+name = ["/Name"]
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/CurrentExp"],
+    ["Skill points", "/SkillPoints"],
+]
+
+[[tables]]
+title = "Monsters in storage"
+path = "/InactiveMonster"
+name = ["/Name"]
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/CurrentExp"],
+    ["Skill points", "/SkillPoints"],
+]
+
+[[tables]]
+title = "Monsters on the farm"
+path = "/FarmMonsters"
+name = ["/Name"]
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/CurrentExp"],
+    ["Skill points", "/SkillPoints"],
+]

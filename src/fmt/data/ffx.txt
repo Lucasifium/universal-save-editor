@@ -487,3 +487,301 @@ M	106	Original	Neslug	1
 M	108	Original	Ultima Buster	1
 M	111	Original	Shinryu	1
 M	104	Original	Nemesis	1
+E	0	Caladbolg	Nirvana	Masamune	Spirit Lance	World Champion	Onion Knight	Godhand
+E	1	Brotherhood	Staff	Dull Blade	Spear	Official Ball	Moogle	Claw
+E	2	Taming Sword	Herding Staff	Beastmaster	Taming Spear	Catcher	Trapper Mog	Iron Grip
+E	3	Crystal Sword	Arc Arcana	Conqueror	Quadforce	Four-on-One	Moomba Quartet	Deus Ex Machina
+E	4	Excalibur	Abraxas	Heaven's Cloud	Gungnir	Grand Slam	Soul of Mog	Kaiser Knuckles
+E	5	Ragnarok	Heavenly Axis	Muramasa	Luin	Blowout	Space Soul	Victorix
+E	6	Balmung	Judgment	Alkaid	Gae Bolg	Rout	Space Master	Unlimited
+E	7	Save the Queen	Seraphim Rod	Peacemaker	Venus Gospel	Tie Breaker	Space King	Warmonger
+E	8	Heartbreaker	Rod of Roses	Genji Blade	Highwind	Winning Streak	Space Force	Overload
+E	9	Lionheart	Nimbus Rod	Dragonkiller	Berserker	Scoring Spree	Space Energy	Override
+E	10	Durandal	Wonder Wing	Painkiller	Horn of the Ronso	Triple Score	Comet Cactuar	Golden Arm
+E	11	Ascalon	Wing Wand	Divider	Chariot	Double Score	Star Cactuar	Golden Hand
+E	12	Ambitious	Wonder Wand	The Nameless	Transmuter	Rookie Star	Lord Cactuar	Ironside
+E	13	Hrunting	Laevatein	Ogrekiller	Kain's Lance	Buzzerbeater	Space Power	Battle Freak
+E	14	Longsword	Staff	Dull Blade	Spear	Official Ball	Moogle	Claw
+E	15	Astral Sword	Astral Rod	Murasame	Astral Spear	Overtime	Magical Cactuar	Infinity
+E	16	Apocalypse	Chaos Rod	Riot Blade	Chaos Lance	Penalty Master	Chaotic Cait Sith	Tempest Claw
+E	17	Longsword	Staff	Dull Blade	Spear	Official Ball	Moogle	Claw
+E	18	Longsword	Staff	Dull Blade	Spear	Official Ball	Moogle	Claw
+E	19	Master Sword	Power Staff	Master Ogre	Giant Spear	Ace Striker	Space Warrior	Spartan
+E	20	Runemaster	Shining Staff	Master Djinn	Titan Lance	Ace Wizard	Space Mage	Brunhilde
+E	21	Warlock	Faerie Staff	Matoya's Blade	Eldritch Lance	Over the Top	Mana Mog	Valkyrie
+E	22	Arc Sword	Magistral Rod	Inducer	Shamanic Spear	Halftime	Cactuar Wizard	Magical Rave
+E	23	Gilventure	El Dorado	Gilmonger	Prospector	Free Agent	Space Bandit	Stickyfingers
+E	24	Tri-Steel	Tri-Rod	Ichimonji	Trident	Tricolor	Moomba Trio	Rising Sun
+E	25	Helter-Skelter	Wicked Wand	Corruptor	Vicious Lance	Triple Penalty	Abaddon Cait Sith	Typhoon Claw
+E	26	Vendetta	Nemesis Rod	Ashura	Dragoon Lance	Turnover	Vengeful Cactuar	Untouchable
+E	27	Avenger	Defender	Kotetsu	Rebel Lance	Rematch	Raging Cactuar	Tit-for-Tat
+E	28	P-Steel	P-Staff	P-Blade	P-Lance	P-Ball	P-Mog	P-Claw
+E	29	M-Steel	M-Staff	M-Blade	M-Lance	M-Ball	M-Mog	M-Claw
+E	30	S-Steel	S-Staff	S-Blade	S-Lance	S-Ball	S-Mog	S-Claw
+E	31	A-Steel	A-Staff	A-Blade	A-Lance	A-Ball	A-Mog	A-Claw
+E	32	Prism Steel	Prism Rod	Prism Blade	Prism Spear	Prism Ball	Prism Cactuar	Prism Claw
+E	33	Mirage Sword	Mirage Rod	Mirage Blade	Mirage Lance	Mirage Ball	Booster Cactuar	Mirage Claw
+E	34	Lifesaver	Healing Rod	Lifegiver	Healer Spear	Comeback	Medical Mog	Survivor
+E	35	Sonic Steel	Wind Rod	Sonic Blade	Sonic Lance	Breakaway	Swift Cactuar	Vanguard
+E	36	Vigilante	Conductor	Sentry	Detector	First Goal	Cactuar Spy	Sonar
+E	37	Dance Macabre	Punisher	Assassin Blade	Thanatos Lance	Sudden Death	Wicked Cait Sith	Executioner
+E	38	Largamente	Impasse	Blockade	Net Spear	Timeout	Chronos Cait Sith	Clockwork
+E	39	Gravestone	Calcite Staff	Stillblade	Rock Buster	Stone Cold	Stone Cait Sith	Colossus
+E	40	Sidewinder	Bizarre Staff	Venomous Blade	Venom Spike	Violation	Toxic Cait Sith	Manticore Claw
+E	41	Nightmare	Staff of Thorns	Dozing Blade	Hypnos Spear	Sleeper	Dreamy Cait Sith	Lights Out
+E	42	Mage Masher	Reticent Staff	Tacit Blade	Mage Hunter	Muffler	Mute Cait Sith	Mage Masher
+E	43	Nightbringer	Darkness Staff	Dark Blade	Darkbringer	Blackout	Dark Cait Sith	Jammer
+E	44	Knight Sword	Monk Staff	Ogre Blade	Knight Lance	Power Play	Power Mog	Iron Claw
+E	45	Wizard Sword	Mage's Staff	Djinn Blade	Wizard Lance	Virtuoso	Magician Mog	The Ogre
+E	46	Double-Edge	Dual Rod	Dual Blade	Twin Lance	Double Header	Moomba Duo	Dual Claw
+E	47	Razzmatazz	Ominous Rod	Chaos Blade	Calamity Spear	Double Penalty	Ominous Cait Sith	Hurricane Claw
+E	48	Deathbringer	Death Wand	Critical Blade	Matador Spear	Rough Play	Fatal Cait Sith	Ninja Claw
+E	49	Stunning Steel	Entangling Rod	Stunner	Web Lance	Delay of Game	Late Cait Sith	Clock Hand
+E	50	Basilisk Steel	Break Rod	Gorgon Gaze	Break Lance	T.K.O.	Fossil Cait Sith	Break Knuckles
+E	51	Poison Steel	Beladonna Wand	Spider's Kiss	Snakehead	Rulebreaker	Noxious Cait Sith	Poison Claw
+E	52	Lullaby Steel	Lullaby Rod	Peaceful Slumber	Dream Lance	Dream Team	Sleepy Cait Sith	Daydreamer
+E	53	Muted Steel	Rod of Silence	Soundless Scream	Silent Spear	Noisebreaker	Quiet Cait Sith	Tongue Holder
+E	54	Twilight Steel	Rod of Darkness	Blurry Moon	Dusk Lance	Blind Pass	Blinding Cait Sith	Eye Poker
+E	55	Hunter's Sword	Rod of Wisdom	Hunter's Blade	Hunter's Spear	Scout	Cactuar Scope	Hawkeye
+E	56	Flametongue	Rod of Fire	Fire Blade	Heat Lance	Fire Ball	Fire Moomba	Hot Knuckles
+E	57	Ice Brand	Rod of Ice	Frost Blade	Ice Lance	Ice Ball	Ice Moomba	Ice Claw
+E	58	Lightning Steel	Rod of Lightning	Thunder Blade	Thunder Spear	Thunder Ball	Thunder Moomba	Shocking Fist
+E	59	Liquid Steel	Rod of Water	Water Blade	Tidal Spear	Water Ball	Water Moomba	Tidal Knuckles
+E	60	Variable Steel	Malleable Staff	Shiranui	Shapeshifter	All-Rounder	Morphing Mog	Flexible Arm
+E	61	Force Saber	Force Rod	Basara Blade	Force Lance	Ovation	Moomba Force	Force Knuckles
+E	62	Baroque Sword	Ductile Rod	Shimmering Blade	Halberd	Switch Hitter	Variable Mog	Devastator
+E	63	Sorcery Sword	Sorcery Rod	Spiritual Blade	Magic Lance	Trickster	Moomba Mage	Magic Knuckles
+E	64	Soldier's Saber	Full Metal Rod	Knight Blade	Full Metal Spear	Striker	Moomba Warrior	Buster Knuckles
+E	65	Rune Steel	Rune Rod	Rune Blade	Rune Lance	Rune Ball	Rune Mog	Magic Claw
+E	66	Enchanted Sword	Enchanted Rod	Magic Blade	Enchanted Lance	Magic Ball	Magical Mog	Magic Glove
+E	67	Fencing Saber	Rod of Striking	Warblade	Striking Spear	Hyper Ball	Buster Mog	Buster Claw
+E	68	Warrior's Sword	Rod of Beating	Nodachi	Heavy Spear	Power Ball	Attack Mog	Buster Glove
+E	69	Slasher	Spiked Rod	Katana	Harpoon	Center Forward	Stinger Mog	Barbed Knuckles
+E	70	Longsword	Staff	Dull Blade	Spear	Official Ball	Moogle	Claw
+E	71	Longsword	Staff	Dull Blade	Spear	Official Ball	Moogle	Claw
+E	72	Longsword	Staff	Dull Blade	Spear	Official Ball	Moogle	Claw
+E	73	Longsword	Staff	Dull Blade	Spear	Official Ball	Moogle	Claw
+E	74	Endless Road	Solomon Ring	Overlord	Pride of the Ronso	Indomitable	Samantha Soul	Dreadnought
+E	75	Genji Shield	Arcane Ring	Genji Bracer	Genji Armlet	Super Goalie	Minerva Bangle	Atlas
+E	76	Emblem	Mythical Ring	Dragon Lord	Sage's Armlet	High Spirits	Mythical Bangle	Celestial
+E	77	Crystal Shield	Sophia Ring	Glutton	Crystal Armlet	Final Four	Draupnir	Invincible
+E	78	Aegis Shield	Aegis Ring	Resistant	Aegis Armlet	Great Four	Aegis Bangle	Armada
+E	79	Golem Shield	Sheltering Ring	Warder	Adamantite	The Guardian	Precious Bangle	Triumph
+E	80	Revive Shield	Saviour Ring	Immortal	Orichalcum	Automatic	Imperial Bangle	Intrepid
+E	81	Rescue Shield	Healing Ring	Healer	Safe Passage	First Aid	Auto Bangle	Goliath
+E	82	Paladin Shield	Forbidding Ring	Undefeated	Ronso Armlet	Keeper	Black Bangle	Argonaut
+E	83	Diamond Shield	Diamond Ring	Diamond Bracer	Diamond Armlet	Diamond Armguard	Diamond Bangle	Diamond Targe
+E	84	Ruby Shield	Ruby Ring	Ruby Bracer	Ruby Armlet	Ruby Armguard	Ruby Bangle	Ruby Targe
+E	85	Dynasty Shield	Fortitude Ring	Battle Bracer	Enhanced Armlet	Power Ace	Queen's Bangle	Warlord
+E	86	Magister Shield	Magical Ring	Magical Bracer	Magical Armlet	Magic Ace	Magister Bangle	Dominator
+E	87	Collector's Shield	Collector Ring	Collector Bracer	Collector Armlet	Best Play	Collector Bangle	Buccaneer
+E	88	Treasure Shield	Treasure Ring	Treasure Bracer	Treasure Armlet	Great Play	Treasure Bangle	Corsair
+E	89	Shield of Hope	Ring of Hope	Bracer of Hope	Armlet of Hope	Benchwarmer	Bangle of Hope	Targe of Hope
+E	90	Assault Shield	Assault Ring	Assault Bracer	Assault Armlet	Triple Save	Assault Bangle	Assault Targe
+E	91	Phantom Shield	Phantom Ring	Phantom Bracer	Phantom Armlet	Element Save	Phantom Bangle	Phantom Targe
+E	92	Recovery Shield	Recovery Ring	Recovery Bracer	Recovery Armlet	Recovery Armguard	Recovery Bangle	Recovery Targe
+E	93	Spiritual Shield	Spiritual Ring	Spiritual Bracer	Spiritual Armlet	Spiritual Armguard	Spiritual Bangle	Spiritual Targe
+E	94	Phoenix Shield	Phoenix Ring	Phoenix Bracer	Phoenix Armlet	Miracle Comeback	Phoenix Bangle	Phoenix Targe
+E	95	Curative Shield	Curative Ring	Curative Bracer	Curative Armlet	Top Shape	Curative Bangle	Curative Targe
+E	96	Rainbow Shield	Rainbow Ring	Rainbow Bracer	Rainbow Armlet	Miracle Save	Rainbow Bangle	Phalanx
+E	97	Shining Shield	Shining Ring	Shining Bracer	Shining Armlet	Last-Ditch	Shining Bangle	Tercio
+E	98	Faerie Shield	Faerie Ring	Faerie Bracer	Faerie Armlet	Triple Guard	Faerie Bangle	Talisman
+E	99	Peaceful Shield	Peaceful Ring	Peaceful Bracer	Peaceful Armlet	Off-Season	Peaceful Bangle	Peaceful Targe
+E	100	Shaman Shield	Shaman Ring	Shaman Bracer	Shaman Armlet	Shaman Armguard	Shaman Bangle	Shaman Targe
+E	101	Barrier Shield	Barrier Ring	Barrier Bracer	Barrier Armlet	Hat Trick	Barrier Bangle	Victorious
+E	102	Star Shield	Star Ring	Star Bracer	Star Armlet	Pep Talk	Star Bangle	Star Targe
+E	103	Marching Shield	Marching Ring	Marching Bracer	Marching Armlet	Auto Armguard	Marching Bangle	Marching Targe
+E	104	Moon Shield	Moon Ring	Moon Bracer	Moon Armlet	Danger Armguard	Moon Bangle	Moon Targe
+E	105	Regen Shield	Regen Ring	Regen Bracer	Regen Armlet	Second Wind	Regen Bangle	Regen Targe
+E	106	Haste Shield	Haste Ring	Haste Bracer	Haste Armlet	Fast Break	Haste Bangle	Haste Targe
+E	107	Reflect Shield	Reflect Ring	Reflect Bracer	Reflect Armlet	Reflect Armguard	Reflect Bangle	Reflect Targe
+E	108	Shell Shield	Shell Ring	Shell Bracer	Shell Armlet	Shell Armguard	Shell Bangle	Shell Targe
+E	109	Protect Shield	Protect Ring	Protect Bracer	Protect Armlet	Protect Armguard	Protect Bangle	Protect Targe
+E	110	Buckler	Ring	Bracer	Armlet	Armguard	Bangle	Targe
+E	111	Platinum Shield	Platinum Ring	Platinum Bracer	Platinum Armlet	Platinum Armguard	Platinum Bangle	Centurion
+E	112	Sapphire Shield	Sapphire Ring	Sapphire Bracer	Sapphire Armlet	Sapphire Armguard	Sapphire Bangle	Echelon
+E	113	Knight's Shield	Power Ring	Knight's Bracer	Knight's Armlet	Power Armguard	Power Bangle	Knight's Targe
+E	114	Wizard Shield	Wizard Ring	Wizard Bracer	Wizard Armlet	Energy Armguard	Wizard Bangle	Wizard Targe
+E	115	Elemental Shield	Elemental Ring	Elemental Bracer	Elemental Armlet	Elemental Armguard	Elemental Bangle	Elemental Targe
+E	116	Defending Shield	Defending Ring	Defending Bracer	Defending Armlet	Low Risk	Savior Bangle	Reliant
+E	117	Crimson Shield	Crimson Ring	Crimson Bracer	Crimson Armlet	Crimson Armguard	Crimson Bangle	Crimson Targe
+E	118	Snow Shield	Snow Ring	Snow Bracer	Snow Armlet	Snow Armguard	Snow Bangle	Snow Targe
+E	119	Ochre Shield	Ochre Ring	Ochre Bracer	Ochre Armlet	Ochre Armguard	Ochre Bangle	Ochre Targe
+E	120	Cerulean Shield	Cerulean Ring	Cerulean Bracer	Cerulean Armlet	Cerulean Armguard	Cerulean Bangle	Cerulean Targe
+E	121	Medical Shield	Medical Ring	Medical Bracer	Medical Armlet	Medical Armguard	Medical Bangle	Medical Targe
+E	122	Lucid Shield	Lucid Ring	Lucid Bracer	Lucid Armlet	Lucid Armguard	Lucid Bangle	Lucid Targe
+E	123	Serene Shield	Serene Ring	Serene Bracer	Serene Armlet	Serene Armguard	Serene Bangle	Dauntless
+E	124	Light Shield	Light Ring	Light Bracer	Light Armlet	Light Armguard	Light Bangle	Light Targe
+E	125	Soul Shield	Soul Ring	Soul Bracer	Soul Armlet	Soul Armguard	Soul Bangle	Soul Targe
+E	126	Blessed Shield	Blessed Ring	Blessed Bracer	Blessed Armlet	Blessed Armguard	Blessed Bangle	Blessed Targe
+E	127	Soft Shield	Soft Ring	Soft Bracer	Soft Armlet	Soft Armguard	Soft Bangle	Soft Targe
+E	128	Serum Shield	Serum Ring	Serum Bracer	Serum Armlet	Serum Armguard	Serum Bangle	Serum Targe
+E	129	Alert Shield	Alert Ring	Alert Bracer	Alert Armlet	Alert Armguard	Alert Bangle	Alert Targe
+E	130	Echo Shield	Echo Ring	Echo Bracer	Echo Armlet	Echo Armguard	Echo Bangle	Echo Targe
+E	131	Bright Shield	Bright Ring	Bright Bracer	Bright Armlet	Bright Armguard	Bright Bangle	Bright Targe
+E	132	Red Shield	Red Ring	Red Bracer	Red Armlet	Red Armguard	Red Bangle	Red Targe
+E	133	White Shield	White Ring	White Bracer	White Armlet	White Armguard	White Bangle	White Targe
+E	134	Yellow Shield	Yellow Ring	Yellow Bracer	Yellow Armlet	Yellow Armguard	Yellow Bangle	Yellow Targe
+E	135	Blue Shield	Blue Ring	Blue Bracer	Blue Armlet	Blue Armguard	Blue Bangle	Blue Targe
+E	136	NulTide Shield	NulTide Ring	NulTide Bracer	NulTide Armlet	NulTide Armguard	NulTide Bangle	NulTide Targe
+E	137	NulBlaze Shield	NulBlaze Ring	NulBlaze Bracer	NulBlaze Armlet	NulBlaze Armguard	NulBlaze Bangle	NulBlaze Targe
+E	138	NulShock Shield	NulShock Ring	NulShock Bracer	NulShock Armlet	NulShock Armguard	NulShock Bangle	NulShock Targe
+E	139	NulFrost Shield	NulFrost Ring	NulFrost Bracer	NulFrost Armlet	NulFrost Armguard	NulFrost Bangle	NulFrost Targe
+E	140	Adept's Shield	Adept's Ring	Adept's Bracer	Adept's Armlet	Adept's Armguard	Adept's Bangle	Adept's Targe
+E	141	Tetra Shield	Tetra Ring	Tetra Bracer	Tetra Armlet	Tetra Armguard	Tetra Bangle	Tetra Targe
+E	142	Mythril Shield	Mythril Ring	Mythril Bracer	Mythril Armlet	Mythril Armguard	Mythril Bangle	Mythril Targe
+E	143	Gold Shield	Gold Ring	Gold Bracer	Gold Armlet	Gold Armguard	Gold Bangle	Gold Targe
+E	144	Emerald Shield	Emerald Ring	Emerald Bracer	Emerald Armlet	Emerald Armguard	Emerald Bangle	Emerald Targe
+E	145	Soldier's Shield	Soldier's Ring	Soldier's Bracer	Soldier's Armlet	Soldier's Armguard	Vita Bangle	Soldier's Targe
+E	146	Mage's Shield	Mage's Ring	Mage's Bracer	Mage's Armlet	Mage's Armguard	Mage's Bangle	Mage's Targe
+E	147	Silver Shield	Silver Ring	Silver Bracer	Silver Armlet	Silver Armguard	Silver Bangle	Silver Targe
+E	148	Onyx Shield	Onyx Ring	Onyx Bracer	Onyx Armlet	Onyx Armguard	Onyx Bangle	Onyx Targe
+E	149	Sorcery Shield	Sorcery Ring	Sorcery Bracer	Sorcery Armlet	Sorcery Armguard	Sorcery Bangle	Sorcery Targe
+E	150	Warrior's Shield	Tough Ring	Warrior's Bracer	Warrior's Armlet	Warrior's Armguard	Tough Bangle	Warrior's Targe
+E	151	Glorious Shield	Glorious Ring	Glorious Bracer	Glorious Armlet	Glorious Armguard	Glorious Bangle	Glorious Targe
+E	152	Metal Shield	Metal Ring	Metal Bracer	Metal Armlet	Metal Armguard	Metal Bangle	Metal Targe
+E	153	Pearl Shield	Pearl Ring	Pearl Bracer	Pearl Armlet	Pearl Armguard	Pearl Bangle	Pearl Targe
+E	154	Magic Shield	Magic Ring	Magic Bracer	Magic Armlet	Magic Armguard	Magic Bangle	Magic Targe
+E	155	Seeker's Shield	Seeker's Ring	Seeker's Bracer	Seeker's Armlet	Seeker's Armguard	Seeker's Bangle	Seeker's Targe
+E	156	Shield	Wide Ring	Guardian Bracer	Guardian Armlet	Guardian Armguard	Guardian Bangle	Guardian Targe
+E	157	Buckler	Ring	Bracer	Armlet	Armguard	Bangle	Targe
+E	158	Sanctuary	Holy Ring	Solidity	Acropolis	Shutout	Eternity	Impervious
+E	159	Buckler	Ring	Bracer	Armlet	Armguard	Bangle	Targe
+E	160	Buckler	Ring	Bracer	Armlet	Armguard	Bangle	Targe
+E	161	Buckler	Ring	Bracer	Armlet	Armguard	Bangle	Targe
+E	162	Buckler	Ring	Bracer	Armlet	Armguard	Bangle	Targe
+E	163	Buckler	Ring	Bracer	Armlet	Armguard	Bangle	Targe
+E	164	Buckler	Ring	Bracer	Armlet	Armguard	Bangle	Targe
+E	165	Buckler	Ring	Bracer	Armlet	Armguard	Bangle	Targe
+E	166	Buckler	Ring	Bracer	Armlet	Armguard	Bangle	Targe
+E	167	Buckler	Ring	Bracer	Armlet	Armguard	Bangle	Targe
+E	168	Buckler	Ring	Bracer	Armlet	Armguard	Bangle	Targe
+E	169	Buckler	Ring	Bracer	Armlet	Armguard	Bangle	Targe
+U	0	Sensor	W
+U	1	First Strike	W
+U	2	Initiative	W
+U	3	Counterattack	W
+U	4	Evade & Counter	W
+U	5	Magic Counter	W
+U	6	Magic Booster	W
+U	7	Alchemy	W
+U	8	Auto-Potion	A
+U	9	Auto-Med	A
+U	10	Auto-Phoenix	A
+U	11	Piercing	W
+U	12	Half MP Cost	W
+U	13	One MP Cost	W
+U	14	Double Overdrive	W
+U	15	Triple Overdrive	W
+U	16	SOS Overdrive	W
+U	17	Overdrive → AP	W
+U	18	Double AP	W
+U	19	Triple AP	W
+U	20	No AP	B
+U	21	Pickpocket	A
+U	22	Master Thief	A
+U	23	Break HP Limit	A
+U	24	Break MP Limit	A
+U	25	Break Damage Limit	W
+U	26	Gillionaire	W
+U	27	HP Stroll	A
+U	28	MP Stroll	A
+U	29	No Encounters	B
+U	30	Firestrike	W
+U	31	Fire Ward	A
+U	32	Fireproof	A
+U	33	Fire Eater	A
+U	34	Icestrike	W
+U	35	Ice Ward	A
+U	36	Iceproof	A
+U	37	Ice Eater	A
+U	38	Lightningstrike	W
+U	39	Lightning Ward	A
+U	40	Lightningproof	A
+U	41	Lightning Eater	A
+U	42	Waterstrike	W
+U	43	Water Ward	A
+U	44	Waterproof	A
+U	45	Water Eater	A
+U	46	Deathstrike	W
+U	47	Deathtouch	W
+U	48	Deathproof	A
+U	49	Death Ward	A
+U	50	Zombiestrike	W
+U	51	Zombietouch	W
+U	52	Zombieproof	A
+U	53	Zombie Ward	A
+U	54	Stonestrike	W
+U	55	Stonetouch	W
+U	56	Stoneproof	A
+U	57	Stone Ward	A
+U	58	Poisonstrike	W
+U	59	Poisontouch	W
+U	60	Poisonproof	A
+U	61	Poison Ward	A
+U	62	Sleepstrike	W
+U	63	Sleeptouch	W
+U	64	Sleepproof	A
+U	65	Sleep Ward	A
+U	66	Silencestrike	W
+U	67	Silencetouch	W
+U	68	Silenceproof	A
+U	69	Silence Ward	A
+U	70	Darkstrike	W
+U	71	Darktouch	W
+U	72	Darkproof	A
+U	73	Dark Ward	A
+U	74	Slowstrike	W
+U	75	Slowtouch	W
+U	76	Slowproof	A
+U	77	Slow Ward	A
+U	78	Confuseproof	A
+U	79	Confuse Ward	A
+U	80	Berserkproof	A
+U	81	Berserk Ward	A
+U	82	Curseproof	A
+U	83	Curse Ward	A
+U	84	Auto-Shell	A
+U	85	Auto-Protect	A
+U	86	Auto-Haste	A
+U	87	Auto-Regen	A
+U	88	Auto-Reflect	A
+U	89	SOS Shell	A
+U	90	SOS Protect	A
+U	91	SOS Haste	A
+U	92	SOS Regen	A
+U	93	SOS Reflect	A
+U	94	SOS NulTide	A
+U	95	SOS NulFrost	A
+U	96	SOS NulShock	A
+U	97	SOS NulBlaze	A
+U	98	Strength +3%	W
+U	99	Strength +5%	W
+U	100	Strength +10%	W
+U	101	Strength +20%	W
+U	102	Magic +3%	W
+U	103	Magic +5%	W
+U	104	Magic +10%	W
+U	105	Magic +20%	W
+U	106	Defense +3%	A
+U	107	Defense +5%	A
+U	108	Defense +10%	A
+U	109	Defense +20%	A
+U	110	Magic Def +3%	A
+U	111	Magic Def +5%	A
+U	112	Magic Def +10%	A
+U	113	Magic Def +20%	A
+U	114	HP +5%	A
+U	115	HP +10%	A
+U	116	HP +20%	A
+U	117	HP +30%	A
+U	118	MP +5%	A
+U	119	MP +10%	A
+U	120	MP +20%	A
+U	121	MP +30%	A
+U	122	Capture	W
+U	124	Distill Power	W
+U	125	Distill Mana	W
+U	126	Distill Speed	W
+U	127	Distill Ability	W
+U	128	Ribbon	A

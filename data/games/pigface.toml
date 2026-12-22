@@ -1,0 +1,24 @@
+name = "PIGFACE"
+tab = "Exit"
+accent = [200, 60, 90]
+markers = ["/_totalMoney", "/_adhesiveAmount", "/_hospitalAmount"]
+subtitle = 'pfSaveData from AppData\LocalLow\titolovesyou\PIGFACE. Money, parts, kills and deaths. Close the game first.'
+tiles = [
+    ["Money", "/_totalMoney"],
+]
+
+[[sections]]
+title = "Parts"
+rows = [
+    ["Adhesive", "/_adhesiveAmount"],
+    ["Electrical", "/_electricalAmount"],
+    ["Medical", "/_hospitalAmount"],
+    ["Metal", "/_metalAmount"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Kills", "/_totalGameKills"],
+    ["Deaths", "/_totalDeathCount"],
+]

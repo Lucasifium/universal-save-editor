@@ -487,6 +487,8 @@ pub enum Layer {
     /// One value per line, each line the base64 of the value's text (Touhou Luna Nights):
     /// opened as a JSON array of numbers and text.
     Base64Values { crlf: bool },
+    /// A text save in a small frame of the game's own (DYSMANTLE, Farm Together, TerraTech…).
+    Framed(fmt::framed::Frame),
 }
 
 impl Layer {
@@ -500,6 +502,7 @@ impl Layer {
             Layer::OldenEra { .. } => "Heroes of Might and Magic: Olden Era save".into(),
             Layer::NineKings => "JSON kept inside JSON (9 Kings)".into(),
             Layer::ContentWarning => "Named JSON parts (Content Warning)".into(),
+            Layer::Framed(f) => f.label().into(),
             Layer::CharXor { .. } => "XORed JSON text".into(),
             Layer::JsonByPath { .. } => "JSON lines (one object per node path)".into(),
             Layer::Base64Values { .. } => "One base64 value per line".into(),
@@ -1382,6 +1385,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::OldenEra { around } => fmt::olden_era::pack(around, &data),
         Layer::NineKings => fmt::nine_kings::pack(&data)?,
         Layer::ContentWarning => fmt::content_warning::pack(&data)?,
+        Layer::Framed(f) => fmt::framed::pack(f, &data)?,
         Layer::CharXor { tail } => fmt::charxor::pack(&data, tail)?,
         Layer::JsonByPath { ends_with_newline } => json_by_path_close(&data, *ends_with_newline)?,
         Layer::Base64Values { crlf } => base64_values_close(&data, *crlf)?,
@@ -1734,10 +1738,21 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             fmt::memcard::ps1_write(image, *offset, &fmt::memcard::Ps1Save { name: String::new(), blocks: blocks.clone() }, &data)?
         }
         Layer::Cdpr { prefix, fzlc, sizes, footer, tagged } => {
-            if data.len() != sizes.iter().map(|&n| n as usize).sum::<usize>() {
-                return Err("this save's data can't change size".into());
-            }
             let mut out = prefix.as_ref().clone();
+            let mut sizes = sizes.clone();
+            if data.len() != sizes.iter().map(|&n| n as usize).sum::<usize>() {
+                // The Witcher 3's chunks are all as big as the first, except the last.
+                // Cyberpunk's section table holds positions in the data, so it stays the same size.
+                // A lone chunk is that last one, so the size the game uses stands in for it.
+                let full = if sizes.len() == 1 { sizes[0].max(0x10_0000) } else { sizes[0] } as usize;
+                let room = (prefix.len() - fzlc - 12) / 12;
+                if *tagged || full == 0 || data.is_empty() || data.len().div_ceil(full) > room {
+                    return Err("this save's data can't change size".into());
+                }
+                sizes = data.chunks(full).map(|c| c.len() as u32).collect();
+                out[fzlc + 4..fzlc + 8].copy_from_slice(&(sizes.len() as u32).to_le_bytes());
+                out[fzlc + 12..].fill(0);
+            }
             let mut at = 0;
             let parts: Vec<(usize, u32)> = sizes
                 .iter()
@@ -1757,6 +1772,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
                 end += chunk.len();
                 let e = fzlc + 12 + 12 * k;
                 out[e..e + 4].copy_from_slice(&(chunk.len() as u32).to_le_bytes());
+                out[e + 4..e + 8].copy_from_slice(&sizes[k].to_le_bytes());
                 if k + 1 < sizes.len() {
                     out[e + 8..e + 12].copy_from_slice(&(end as u32).to_le_bytes());
                 }
@@ -2169,6 +2185,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(opened) = json_by_path_open(data) {
         return Some(opened);
+    }
+    if let Some((frame, text)) = fmt::framed::open(data) {
+        return Some((Layer::Framed(frame), text));
     }
     if data.last() == Some(&0) {
         let end = data.iter().rposition(|&b| b != 0).map_or(0, |i| i + 1);
@@ -3955,6 +3974,26 @@ fn inflate_with_rest(d: &[u8]) -> std::io::Result<(Vec<u8>, &[u8])> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn witcher3_chunks_follow_the_data_size() {
+        // Two 1000-byte chunks and a short one, with room for eight in the header.
+        let start = 16 + 12 * 8;
+        let mut prefix = b"SNFHFZLC".to_vec();
+        prefix.extend([0; 8 + 12 * 8]);
+        prefix[8..12].copy_from_slice(&3u32.to_le_bytes());
+        prefix[12..16].copy_from_slice(&(start as u32).to_le_bytes());
+        let layer = |tagged| Layer::Cdpr { prefix: Arc::new(prefix.clone()), fzlc: 4, sizes: vec![1000, 1000, 10], footer: Arc::new(vec![]), tagged };
+        let peel = |raw: &[u8]| cdpr_plain(raw).unwrap().1;
+        for n in [2010usize, 1500, 3000, 7999] {
+            let data: Vec<u8> = (0..n).map(|k| (k * k % 251) as u8).collect();
+            let raw = encode(&[layer(false)], &Content::Binary(data.clone())).unwrap();
+            assert_eq!(peel(&raw), data, "{n} bytes");
+        }
+        // More than the header has room for, and Cyberpunk's saves, which can't change size.
+        assert!(encode(&[layer(false)], &Content::Binary(vec![1; 8001])).is_err());
+        assert!(encode(&[layer(true)], &Content::Binary(vec![1; 2011])).is_err());
+    }
 
     #[test]
     fn mgsv_save_is_not_taken_by_bioshock() {

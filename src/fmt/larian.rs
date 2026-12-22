@@ -19,7 +19,7 @@ use super::lsf::{self, Lsf};
 use super::lspk;
 use crate::tree::TreeDoc;
 use serde_json::{json, Value};
-use std::collections::HashMap;
+use std::collections::{BTreeMap, HashMap};
 
 pub const DOS2: &str = "Divinity: Original Sin 2 save";
 /// Divinity: Original Sin (Enhanced Edition): the same layout in an older (version 10) package.
@@ -27,6 +27,8 @@ pub const DOS1: &str = "Divinity: Original Sin Enhanced Edition save";
 pub const BG3: &str = "Baldur's Gate 3 save";
 
 pub const ATTRIBUTES: [&str; 6] = ["Strength", "Finesse", "Intelligence", "Constitution", "Memory", "Wits"];
+/// The first game's attributes, in the order its saves list them.
+pub const DOS1_ATTRIBUTES: [&str; 6] = ["Strength", "Dexterity", "Intelligence", "Constitution", "Speed", "Perception"];
 /// Original Sin 2's abilities a player can raise, as (index in `PlayerUpgrade/Abilities`, name):
 /// combat abilities go to 10 points, civil ones to 5 (the game's own enumeration order; names
 /// as the game shows them).
@@ -87,8 +89,10 @@ pub const TALENTS: [(usize, &str); 32] = [
     (108, "Ambidextrous"),
     (109, "Unstable"),
 ];
-const POINTS: [(&str, &str); 4] = [
+const POINTS: [(&str, &str); 5] = [
     ("AttributePoints", "Attribute points"),
+    // The first game has one kind of ability point.
+    ("AbilityPoints", "Ability points"),
     ("CombatAbilityPoints", "Combat ability points"),
     ("CivilAbilityPoints", "Civil ability points"),
     ("TalentPoints", "Talent points"),
@@ -258,8 +262,23 @@ fn add_items(b: &mut Builder, l: &Lsf, plain: &[u8]) {
     }
 }
 
-/// Saves the items chosen under "Add items" into the chosen character's inventory.
+/// Saves the skills ticked under "Learn skills", then the items chosen under "Add items" into the
+/// chosen character's inventory.
 fn add_post(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
+    let mut learn: BTreeMap<usize, Vec<&str>> = BTreeMap::new();
+    for (t, _) in chosen.iter().filter(|(_, c)| c == "true") {
+        if let Some((who, id)) = t.strip_prefix('L').and_then(|t| t.split_once(' ')) {
+            learn.entry(who.parse().map_err(|_| "that character isn't in the save")?).or_default().push(id);
+        }
+    }
+    for (who, ids) in learn {
+        let new = {
+            let l = Lsf::read(out).ok_or("the game data no longer reads")?;
+            let party: Vec<usize> = dos2_party(&l).into_iter().map(|p| p.1).collect();
+            super::larian_add::teach(out, &party, *party.get(who).ok_or("that character isn't in the save")?, &ids)?
+        };
+        *out = new;
+    }
     let adds: Vec<(String, u32)> = chosen.iter().filter_map(|(t, c)| Some((t.strip_prefix('I')?.to_string(), c.strip_prefix("Add ")?.parse().ok()?))).collect();
     if adds.is_empty() {
         return Ok(());
@@ -303,7 +322,9 @@ fn dos2(plain: &[u8], archive: &[u8], pkg: &lspk::Package) -> Option<TreeDoc> {
     // The first game writes LSF version 2 (its package may be an older version too); Original Sin 2 writes 3 or later.
     let dos1 = pkg.version == 10 || lsf::version(plain) == Some(2);
     let mut members = 0;
-    for (key, c) in dos2_party(&l) {
+    let party: Vec<usize> = dos2_party(&l).into_iter().map(|p| p.1).collect();
+    let teach = !dos1 && super::larian_add::can_teach(&l, &party);
+    for (who, (key, c)) in dos2_party(&l).into_iter().enumerate() {
         let Some(stats) = l.child(c, "Stats") else { continue };
         let custom = l.child(c, "PlayerData").and_then(|p| l.child(p, "PlayerCustomData"));
         let text = |k: &str| custom.and_then(|p| l.string_of(p, k)).filter(|s| !s.is_empty());
@@ -318,10 +339,13 @@ fn dos2(plain: &[u8], archive: &[u8], pkg: &lspk::Package) -> Option<TreeDoc> {
         b.info(&cat(&base, &["In party"]), l.int_of(stats, "InParty") == Some(1));
         number(&mut b, &l, &cat(&base, &["Experience"]), stats, "Experience", Some((0, i64::from(i32::MAX))));
         number(&mut b, &l, &cat(&base, &["Vitality"]), c, "Vitality", None);
-        if let Some(up) = l.child(c, "PlayerUpgrade") {
+        // The first game keeps these inside `PlayerData`.
+        let upgrade = l.child(c, "PlayerUpgrade").or_else(|| l.child(c, "PlayerData").filter(|_| dos1).and_then(|p| l.child(p, "PlayerUpgrade")));
+        if let Some(up) = upgrade {
+            let names = if dos1 { DOS1_ATTRIBUTES } else { ATTRIBUTES };
             let attrs: Vec<usize> = l.children_named(up, "Attributes").collect();
-            if attrs.len() == ATTRIBUTES.len() {
-                for (n, name) in attrs.into_iter().zip(ATTRIBUTES) {
+            if attrs.len() == names.len() {
+                for (n, name) in attrs.into_iter().zip(names) {
                     number(&mut b, &l, &cat(&base, &["Attributes", name]), n, "Object", None);
                 }
             }
@@ -346,7 +370,15 @@ fn dos2(plain: &[u8], archive: &[u8], pkg: &lspk::Package) -> Option<TreeDoc> {
             }
         }
         if !dos1 {
-            // Skills the character has learned, by name (read only).
+            // Skills the character has learned, by name, and the ones still to learn from books.
+            if let Some(m) = l.child(c, "SkillManager").filter(|_| teach) {
+                let known: Vec<String> = l.children_named(m, "Skills").filter_map(|s| l.string_of(s, "MapKey")).collect();
+                for (school, ids) in super::dos2_names::LEARNABLE {
+                    for id in ids.iter().filter(|id| !known.iter().any(|k| k == *id)) {
+                        b.choose(&cat(&base, &["Learn skills", school, &skill_name(id)]), format!("L{who} {id}"));
+                    }
+                }
+            }
             let learned: Vec<String> = l
                 .child(c, "SkillManager")
                 .into_iter()
@@ -768,7 +800,7 @@ pub(crate) mod tests {
             ("Stats", 3, vec![("Experience", 4, i32v(3350)), ("IsPlayer", 19, vec![1]), ("InParty", 19, vec![1])]),
             ("PlayerData", 3, vec![]),
             ("PlayerCustomData", 5, vec![("Name", 22, s("Testa")), ("Race", 22, s("Elf"))]),
-            ("PlayerUpgrade", 3, vec![("AttributePoints", 4, i32v(2)), ("CombatAbilityPoints", 4, i32v(1)), ("CivilAbilityPoints", 4, i32v(0)), ("TalentPoints", 4, i32v(1))]),
+            ("PlayerUpgrade", if lsf_version == 2 { 5 } else { 3 }, vec![("AttributePoints", 4, i32v(2)), (if lsf_version == 2 { "AbilityPoints" } else { "CombatAbilityPoints" }, 4, i32v(1)), ("CivilAbilityPoints", 4, i32v(0)), ("TalentPoints", 4, i32v(1))]),
         ];
         for v in [11u32, 12, 10, 13, 10, 14] {
             nodes.push(("Attributes", 7, vec![("Object", 5, v.to_le_bytes().to_vec())]));
@@ -784,9 +816,12 @@ pub(crate) mod tests {
         }
         let skills = nodes.len() as i32;
         nodes.push(("SkillManager", 3, vec![]));
-        nodes.push(("Skills", skills, vec![("MapKey", 22, s("Target_Enrage")), ("IsLearned", 19, vec![1])]));
+        let enrage = nodes.len() as i32;
+        nodes.push(("Skills", skills, vec![("MapKey", 22, s("Target_Enrage")), ("IsLearned", 19, vec![1]), ("IsActivated", 19, vec![1]), ("ZeroMemory", 19, vec![0]), ("ActiveCooldown", 6, 6f32.to_le_bytes().to_vec())]));
+        nodes.push(("SourceConditions", enrage, vec![]));
         nodes.push(("Skills", skills, vec![("MapKey", 22, s("Shout_NotInTheList")), ("IsLearned", 19, vec![1])]));
         nodes.push(("Skills", skills, vec![("MapKey", 22, s("Target_Forgotten")), ("IsLearned", 19, vec![0])]));
+        nodes.push(("TimeItemAddedToSkillManager", skills, vec![("MapKey", 22, s("Target_Enrage")), ("MapValue", 7, 30.5f64.to_le_bytes().to_vec())]));
         let npc = nodes.len() as i32;
         nodes.push(("Character", 2, vec![("Vitality", 4, i32v(9))]));
         nodes.push(("Stats", npc, vec![("Experience", 4, i32v(0)), ("IsPlayer", 19, vec![0])]));
@@ -813,6 +848,34 @@ pub(crate) mod tests {
             assert_eq!(crate::game_ui::detect(&t.kind_name, &t.view), Some(crate::game_ui::Game::Dos2));
             assert_eq!(t.view.pointer("/Party/Testa/Experience"), Some(&json!(3350)));
         }
+    }
+
+    #[test]
+    fn dos2_skills_are_learned_by_name() {
+        use crate::formats::{decode, encode, Content};
+        let mut d = decode(&dos2_save());
+        let Content::Tree(t) = &mut d.content else { panic!("not read") };
+        assert!(t.view.pointer("/Party/Testa/Learn skills/Warfare/Enrage").is_none(), "already known");
+        t.set("/Party/Testa/Learn skills/Pyrokinetic/Fireball", json!(true)).unwrap();
+        t.set("/Party/Testa/Learn skills/Aerotheurge/Tornado", json!(true)).unwrap();
+        t.set("/Party/Testa/Combat abilities/Warfare", json!(4)).unwrap();
+        let out = encode(&d.layers, &d.content).unwrap();
+        let again = decode(&out);
+        let Content::Tree(t) = &again.content else { panic!("re-read failed") };
+        assert_eq!(t.view.pointer("/Party/Testa/Skills"), Some(&json!(["Enrage", "Fireball", "Not In The List", "Tornado"])));
+        assert_eq!(t.view.pointer("/Party/Testa/Combat abilities/Warfare"), Some(&json!(4)));
+        assert!(t.view.pointer("/Party/Testa/Learn skills/Pyrokinetic/Fireball").is_none());
+        let pkg = lspk::read(&out).unwrap();
+        let globals = lsf::unpack(&pkg.file(&out, pkg.find("globals.lsf").unwrap()).unwrap()).unwrap();
+        let l = Lsf::read(&globals).unwrap();
+        let m = l.at_path(&["Characters", "CharacterFactory", "Characters", "Character", "SkillManager"])[0];
+        let new = l.children_named(m, "Skills").find(|&s| l.string_of(s, "MapKey").as_deref() == Some("Tornado_Air")).unwrap();
+        assert_eq!((l.int_of(new, "IsLearned"), l.int_of(new, "IsActivated")), (Some(1), Some(0)), "learned, not memorised");
+        assert!(l.child(new, "SourceConditions").is_some());
+        assert_eq!(l.children_named(m, "TimeItemAddedToSkillManager").count(), 3);
+        // Every skill offered has a name of its own.
+        let names: std::collections::HashSet<String> = crate::fmt::dos2_names::LEARNABLE.iter().flat_map(|s| s.1).map(|id| skill_name(id)).collect();
+        assert_eq!(names.len(), crate::fmt::dos2_names::LEARNABLE.iter().map(|s| s.1.len()).sum::<usize>());
     }
 
     #[test]
@@ -849,10 +912,18 @@ pub(crate) mod tests {
         let up = l.at_path(&["Characters", "CharacterFactory", "Characters", "Character", "PlayerUpgrade"])[0];
         let words: Vec<i64> = l.children_named(up, "Talents").filter_map(|w| l.int_of(w, "Object")).collect();
         assert_eq!(words, vec![0, 1 << 16, 1 << 24, 0]);
-        // The first game's saves get none of this.
-        let d1 = decode(&dos_save(2));
-        let Content::Tree(t1) = &d1.content else { panic!() };
+        // The first game's saves get attributes and points, and none of the rest.
+        let mut d1 = decode(&dos_save(2));
+        let Content::Tree(t1) = &mut d1.content else { panic!() };
         assert!(t1.view.pointer("/Party/Testa/Talents").is_none());
+        assert_eq!(t1.view.pointer("/Party/Testa/Attributes/Dexterity"), Some(&json!(12)));
+        assert_eq!(t1.view.pointer("/Party/Testa/Attributes/Perception"), Some(&json!(14)));
+        t1.set("/Party/Testa/Attributes/Speed", json!(11)).unwrap();
+        t1.set("/Party/Testa/Points/Ability points", json!(4)).unwrap();
+        let again = decode(&encode(&d1.layers, &d1.content).unwrap());
+        let Content::Tree(t1) = &again.content else { panic!() };
+        assert_eq!(t1.view.pointer("/Party/Testa/Attributes/Speed"), Some(&json!(11)));
+        assert_eq!(t1.view.pointer("/Party/Testa/Points/Ability points"), Some(&json!(4)));
     }
 
     #[test]

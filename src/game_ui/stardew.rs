@@ -4,11 +4,12 @@
 //! game knows of) as an on/off value under `Unlocks`, and adding or removing it inserts or
 //! cuts the element (see `fmt::xml::sets`).
 
-use super::{panel, GameCtx};
-use crate::i18n::{tr, trf};
+use super::{cell_grid, panel, select, selection, Cell, GameCtx};
+use crate::fmt::xml::backpack;
+use crate::i18n::{tr, trf, tx};
 use crate::json_view::pointer_escape;
 use crate::widgets::ListBox;
-use eframe::egui::{self, Color32, Ui};
+use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
 
 /// (skill, level key, [(level 5 profession id, name, [(level 10 id, name); 2]); 2]).
@@ -25,6 +26,99 @@ const PROFESSIONS: [Tree; 5] = [
 
 
 
+
+/// The backpack as a grid, twelve slots to a row as in the game, with the details of the slot
+/// clicked last. False for a save whose slots can't be given new items (before version 1.6).
+pub fn backpack(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) -> bool {
+    let Some(Value::Object(rows)) = cx.get("/New items") else { return false };
+    let slots = rows.len();
+    let item = |n: usize| format!("/SaveGame/player/items/Item/{n}");
+    let put = |cx: &GameCtx, n: usize| cx.text(&format!("/New items/{n}/Item")).unwrap_or_default();
+    let cells: Vec<Cell> = (0..slots)
+        .map(|n| {
+            let (new, own) = (put(cx, n), item(n));
+            let (title, stack) = match new.as_str() {
+                backpack::EMPTY | backpack::REMOVE => (String::new(), String::new()),
+                backpack::KEEP => (cx.text(&format!("{own}/name")).unwrap_or_default(), format!("{own}/stack")),
+                _ => (new, format!("/New items/{n}/Stack")),
+            };
+            Cell { count: cx.int(&stack), empty: title.is_empty(), title, modified: cx.modified(&own) || cx.modified(&format!("/New items/{n}")), tint: None }
+        })
+        .collect();
+    panel(ui, "Backpack", |ui| {
+        let mut sel = selection(ui, "sdv_pack");
+        if let Some(i) = cell_grid(ui, &cells, 12, sel, accent) {
+            sel = if sel == Some(i) { None } else { Some(i) };
+            select(ui, "sdv_pack", sel);
+        }
+        ui.add_space(4.0);
+        match sel.filter(|n| *n < slots) {
+            Some(n) => slot_details(ui, cx, n, &item(n)),
+            None => drop(ui.weak(tr("Click a slot to change it. An empty slot can be given an item."))),
+        }
+    });
+    true
+}
+
+/// One backpack slot: the item in it with its numbers, or a list to pick one from.
+fn slot_details(ui: &mut Ui, cx: &mut GameCtx, n: usize, own: &str) {
+    let at = |k: &str| format!("/New items/{n}/{k}");
+    let new = cx.text(&at("Item")).unwrap_or_default();
+    let picked = backpack::item_named(&new);
+    let kept = new == backpack::KEEP;
+    ui.label(RichText::new(trf("Row {0}, column {1}", &[&(n / 12 + 1), &(n % 12 + 1)])).strong());
+    egui::Grid::new("sdv_slot").num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
+        cx.label(ui, "Item", &at("Item"));
+        let shown = match picked {
+            Some(i) => i.name.to_string(),
+            None if kept => cx.text(&format!("{own}/name")).unwrap_or_default(),
+            None => tr(backpack::EMPTY).to_string(),
+        };
+        let names = cx.tree.and_then(|t| t.choices(&at("Item"))).unwrap_or_default();
+        let from = names.iter().position(|n| backpack::item_named(n).is_some()).unwrap_or(0);
+        if let Some(v) = crate::widgets::choice_editor_named(ui, "sdv_item", &shown, &names[from..], 260.0, tr("Item")) {
+            cx.set(&at("Item"), v);
+            cx.set(&at("Stack"), 1.into());
+            cx.set(&at("Quality"), backpack::QUALITIES[0].0.into());
+        }
+        ui.end_row();
+        let (stack, quality) = match picked {
+            Some(i) => ((i.stack() > 1).then(|| at("Stack")), i.has_quality().then(|| at("Quality"))),
+            None if kept => (Some(format!("{own}/stack")), Some(format!("{own}/quality")).filter(|p| matches!(cx.get(&format!("{own}/bigCraftable")), Some(Value::Bool(false))) && cx.get(p).is_some())),
+            None => (None, None),
+        };
+        if let Some(p) = stack {
+            cx.grid_row(ui, "Stack", &p, 160.0);
+        }
+        if let Some(p) = quality {
+            cx.label(ui, "Quality", &p);
+            let now = match cx.get(&p) {
+                Some(Value::String(s)) => s.clone(),
+                v => backpack::QUALITIES.iter().find(|q| v.and_then(Value::as_i64) == Some(q.1)).map(|q| q.0.to_string()).unwrap_or_default(),
+            };
+            let names: Vec<String> = backpack::QUALITIES.iter().map(|q| q.0.to_string()).collect();
+            if let Some(v) = crate::widgets::choice_editor_named(ui, "sdv_quality", &now, &names, 160.0, tr("Quality")) {
+                let number = backpack::QUALITIES.iter().find(|q| v == q.0).map(|q| q.1.into());
+                cx.set(&p, if kept { number.unwrap_or(v) } else { v });
+            }
+            ui.end_row();
+        }
+        if kept && cx.get(&format!("{own}/upgradeLevel")).is_some() {
+            cx.grid_row(ui, tx("Tool level"), &format!("{own}/upgradeLevel"), 160.0);
+        }
+    });
+    ui.add_space(4.0);
+    ui.horizontal(|ui| {
+        if kept && ui.button(tr("Remove item")).clicked() {
+            cx.set(&at("Item"), backpack::REMOVE.into());
+        }
+        if !kept && new != backpack::EMPTY && ui.button(tr("Undo this slot")).clicked() {
+            for k in ["Item", "Stack", "Quality"] {
+                cx.set(&at(k), cx.baseline.pointer(&at(k)).cloned().unwrap_or_default());
+            }
+        }
+    });
+}
 
 /// The recipes the game has, as the save spells them (`list<TAB>name` per line).
 fn recipe_names(list: &str) -> Vec<&'static str> {

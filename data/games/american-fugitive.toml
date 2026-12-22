@@ -1,0 +1,43 @@
+name = "American Fugitive"
+tab = "Fugitive"
+accent = [190, 80, 50]
+kind = "BSON"
+markers = ["/MGR_PLAYERPERSISTANTDATA.Cash", "/MGR_PLAYERPERSISTANTDATAUpgradePoints", "/Unlocks"]
+subtitle = 'AllManagers.dat.bson from AppData\LocalLow\Fallen Tree Games Ltd\American Fugitive\SaveGame\SceneMap_default. Cash, upgrade points, health, ammunition and upgrade levels. Close the game first.'
+tiles = [
+    ["Cash", "/MGR_PLAYERPERSISTANTDATA.Cash"],
+    ["Upgrade points", "/MGR_PLAYERPERSISTANTDATAUpgradePoints"],
+    ["Health", "/CurrentHealth"],
+]
+
+[[sections]]
+title = "Ammunition"
+rows = [
+    ["Handgun", "/Handgun"],
+    ["Rifle", "/Rifle"],
+    ["Shotgun", "/Shotgun"],
+    ["SMG", "/SMG"],
+]
+
+[[lists]]
+title = "Upgrades"
+path = "/Unlocks"
+shape = "map"
+names = [
+    ["InventoryCapacity", "Inventory capacity"],
+    ["MetalDetector", "Metal detector"],
+    ["ImprovedSprint", "Improved sprint"],
+    ["RegenerateHealth", "Regenerate health"],
+    ["IncreaseHoldUpChance", "Increase hold up chance"],
+    ["IncreaseMaxHealth", "Increase max health"],
+    ["AutoHealth", "Auto health"],
+    ["IncreaseAttackChance", "Increase attack chance"],
+    ["WeldingTorch", "Welding torch"],
+    ["ReduceVehicleDamage", "Reduce vehicle damage"],
+    ["ImprovedSneak", "Improved sneak"],
+    ["MeleeDisarm", "Melee disarm"],
+    ["IncreaseFleeChance", "Increase flee chance"],
+    ["ReduceShopPrices", "Reduce shop prices"],
+    ["ExtraDamageToVehicles", "Extra damage to vehicles"],
+    ["AutoCase", "Auto case"],
+]

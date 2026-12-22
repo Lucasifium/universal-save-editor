@@ -1,0 +1,25 @@
+name = "Castle on the Coast"
+tab = "Giraffe"
+accent = [110, 190, 120]
+kind = "Unreal Engine save (core_SG_savedGame_C)"
+markers = ["/flowerPointsInInventory", "/starKeys_spiky_inventory", "/keyStonesCollected"]
+subtitle = 'saveA.sav (one file per slot) from <install folder>\CastleOnTheCoast\Saved\SaveGames. Flower points and the star keys in the bag and found so far. Close the game first.'
+tiles = [
+    ["Flower points", "/flowerPointsInInventory"],
+]
+
+[[sections]]
+title = "Star keys in the bag"
+rows = [
+    ["Spiky star keys", "/starKeys_spiky_inventory"],
+    ["Moon star keys", "/starKeys_moon_inventory"],
+    ["Orb star keys", "/starKeys_orb_inventory"],
+]
+
+[[sections]]
+title = "Star keys found"
+rows = [
+    ["Spiky star keys", "/starKeys_spiky_found"],
+    ["Moon star keys", "/starKeys_moon_found"],
+    ["Orb star keys", "/starKeys_orb_found"],
+]

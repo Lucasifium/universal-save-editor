@@ -1,0 +1,65 @@
+name = "Freeman: Guerrilla Warfare"
+tab = "Commander"
+accent = [140, 130, 80]
+markers = ["/RenownValue", "/credits", "/0_MapAgent", "/weaponPoint"]
+subtitle = 'MapAgent.json from AppData\LocalLow\KK Game Studio\Freeman Guerrilla Warfare\OrdinaryCache\<save>. Credits, renown, level, attributes, skills, weapon points and every soldier. Close the game first.'
+tiles = [
+    ["Credits", "/credits"],
+    ["Renown", "/RenownValue"],
+    ["Level", "/level"],
+    ["Experience", "/curExp"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Points to spend", "/attributePoints"],
+    ["Constitution", "/constitution"],
+    ["Marksmanship", "/marksmanship"],
+    ["Intelligence", "/intelligence"],
+    ["Agility", "/agility"],
+    ["Leadership", "/leadership"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Points to spend", "/playerPoints"],
+    ["First aid", "/firstaid"],
+    ["Medical", "/medical"],
+    ["Training", "/training"],
+    ["Trading", "/trading"],
+    ["Diplomacy", "/diplomacy"],
+    ["Looting", "/looting"],
+    ["Stealing", "/steal"],
+    ["Navigation", "/navigation"],
+    ["Commanding", "/commanding"],
+    ["Inventory management", "/inventorymanagement"],
+    ["Prisoner management", "/prisonermanagement"],
+]
+
+[[sections]]
+title = "Weapon points"
+rows = [
+    ["Points to spend", "/weaponPoint"],
+    ["Pistol", "/pistolPoint"],
+    ["SMG", "/SmgPoint"],
+    ["Rifle", "/riflePoint"],
+    ["Assault rifle", "/assaultRiflePoint"],
+    ["Shotgun", "/shotGunPoint"],
+    ["Machine gun", "/machineGunPoint"],
+    ["Launcher", "/launcherPoint"],
+    ["Melee", "/meleePoint"],
+    ["Throwing", "/throwingPoint"],
+]
+
+[[tables]]
+title = "Soldiers"
+path = "/0_MapAgent/Squads/*/Soldiers"
+name = ["/Name"]
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Exp"],
+    ["Health", "/Health"],
+    ["Morale", "/Morale"],
+]

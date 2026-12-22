@@ -170,3 +170,207 @@ mod tests {
         assert_eq!(ids.len(), passives().len(), "no passive twice");
     }
 }
+
+/// An item that stacks.
+#[derive(Clone, Copy)]
+pub struct Item {
+    pub name: &'static str,
+    /// Most the game keeps in one stack.
+    pub cap: u32,
+    pub material: bool,
+}
+
+/// Items that stack, by id in lower case (the game ignores case in names). Key items, eggs,
+/// schematics and gear are left out.
+pub fn item(id: &str) -> Option<&'static Item> {
+    static LIST: std::sync::OnceLock<std::collections::HashMap<String, Item>> = std::sync::OnceLock::new();
+    let list = LIST.get_or_init(|| {
+        include_str!("data/palworld_items.tsv")
+            .lines()
+            .filter(|l| !l.starts_with('#'))
+            .filter_map(|l| {
+                let mut c = l.split('\t');
+                let id = c.next()?;
+                Some((id, Item { name: c.next()?, cap: c.next()?.parse().ok()?, material: c.next() == Some("m") }))
+            })
+            .flat_map(|(id, item)| [(id.to_ascii_lowercase(), item), (id.to_string(), item)])
+            .collect()
+    });
+    list.get(id).or_else(|| list.get(&id.to_ascii_lowercase()))
+}
+
+/// One stack in a world's item storage: the item's id and where its count is in the file.
+pub struct Stack {
+    pub slot: i32,
+    pub id: String,
+    pub count: i32,
+    pub at: usize,
+}
+
+/// More stacks than this are left unread: listing them would slow a huge world down.
+const MOST_STACKS: usize = 100_000;
+
+/// A cursor over the property lists of a world's item storage.
+struct Walk<'a> {
+    d: &'a [u8],
+    pos: usize,
+}
+
+/// One property: its name, type, struct or list type and value.
+struct Prop<'a> {
+    name: &'a [u8],
+    ty: &'a [u8],
+    of: &'a [u8],
+    start: usize,
+    end: usize,
+}
+
+impl<'a> Walk<'a> {
+    fn i32(&mut self) -> Option<i32> {
+        let b = self.d.get(self.pos..self.pos.checked_add(4)?)?;
+        self.pos += 4;
+        Some(i32::from_le_bytes(b.try_into().ok()?))
+    }
+    fn skip(&mut self, n: usize) -> Option<()> {
+        self.pos = self.pos.checked_add(n).filter(|&p| p <= self.d.len())?;
+        Some(())
+    }
+    /// A plain (one byte per letter) name.
+    fn name(&mut self) -> Option<&'a [u8]> {
+        let n = usize::try_from(self.i32()?).ok()?;
+        let start = self.pos;
+        self.skip(n)?;
+        Some(self.d[start..self.pos].strip_suffix(&[0]).unwrap_or_default())
+    }
+    /// The next property, with the cursor put after it; `Some(None)` at the end of the list.
+    #[allow(clippy::option_option)]
+    fn prop(&mut self) -> Option<Option<Prop<'a>>> {
+        let name = self.name()?;
+        if name == b"None" {
+            return Some(None);
+        }
+        let ty = self.name()?;
+        let size = usize::try_from(self.i32()?).ok()?;
+        self.i32()?;
+        let mut of: &[u8] = b"";
+        match ty {
+            b"StructProperty" => {
+                of = self.name()?;
+                self.skip(16)?;
+            }
+            b"ArrayProperty" | b"SetProperty" | b"ByteProperty" | b"EnumProperty" => of = self.name()?,
+            b"MapProperty" => {
+                of = self.name()?;
+                self.name()?;
+            }
+            b"BoolProperty" => self.skip(1)?,
+            _ => {}
+        }
+        let guid = *self.d.get(self.pos)?;
+        self.skip(if guid == 0 { 1 } else { 17 })?;
+        let start = self.pos;
+        self.skip(size)?;
+        Some(Some(Prop { name, ty, of, start, end: self.pos }))
+    }
+}
+
+/// The stacks of every storage in `ItemContainerSaveData`, whose property type starts at `at`:
+/// (storage id, stacks). `None` when it isn't laid out as expected.
+pub fn storages(d: &[u8], at: usize) -> Option<Vec<(String, Vec<Stack>)>> {
+    let mut w = Walk { d, pos: at };
+    if w.name()? != b"MapProperty" {
+        return None;
+    }
+    let size = usize::try_from(w.i32()?).ok()?;
+    w.i32()?;
+    if w.name()? != b"StructProperty" || w.name()? != b"StructProperty" {
+        return None;
+    }
+    w.skip(1)?;
+    let end = w.pos.checked_add(size).filter(|&e| e <= d.len())?;
+    let mut w = Walk { d: &d[..end], pos: w.pos };
+    if w.i32()? != 0 {
+        return None;
+    }
+    let n = w.i32()?;
+    let (mut out, mut total) = (Vec::new(), 0);
+    for _ in 0..n {
+        let mut id = String::new();
+        while let Some(p) = w.prop()? {
+            if p.name == b"ID" && p.of == b"Guid" && p.end - p.start == 16 {
+                id = d[p.start..p.end].iter().map(|b| format!("{b:02x}")).collect();
+            }
+        }
+        let mut stacks = Vec::new();
+        while let Some(p) = w.prop()? {
+            if p.name == b"Slots" && p.of == b"StructProperty" {
+                slots(&d[..p.end], p.start, &mut stacks)?;
+            }
+        }
+        total += stacks.len();
+        if total > MOST_STACKS {
+            return None;
+        }
+        if !id.is_empty() && !stacks.is_empty() {
+            out.push((id, stacks));
+        }
+    }
+    (w.pos == end).then_some(out)
+}
+
+/// The stacks in one storage's list of slots.
+fn slots(d: &[u8], at: usize, out: &mut Vec<Stack>) -> Option<()> {
+    let mut w = Walk { d, pos: at };
+    let n = w.i32()?;
+    w.name()?;
+    w.name()?;
+    w.skip(8)?;
+    w.name()?;
+    w.skip(16)?;
+    w.skip(1)?;
+    for _ in 0..n {
+        // Early saves keep the slot as properties, later ones as bytes in `RawData`.
+        let (mut slot, mut id, mut count, mut raw) = (0, None, None, None);
+        while let Some(p) = w.prop()? {
+            let mut v = Walk { d: &d[..p.end], pos: p.start };
+            match (p.name, p.ty) {
+                (b"SlotIndex", b"IntProperty") => slot = v.i32()?,
+                (b"StackCount", b"IntProperty") => count = Some((p.start, v.i32()?)),
+                (b"ItemId", b"StructProperty") => {
+                    while let Some(q) = v.prop()? {
+                        if q.name == b"StaticId" && q.ty == b"NameProperty" {
+                            id = Walk { d: &d[..q.end], pos: q.start }.name();
+                        }
+                    }
+                }
+                (b"RawData", b"ArrayProperty") if p.of == b"ByteProperty" => raw = raw_slot(&d[..p.end], p.start),
+                _ => {}
+            }
+        }
+        let found = match (id, count, raw) {
+            (Some(id), Some((at, count)), None) => Some((slot, id, at, count)),
+            (None, None, Some(r)) => Some(r),
+            _ => None,
+        };
+        let Some((slot, id, at, count)) = found else { continue };
+        let Ok(id) = std::str::from_utf8(id) else { continue };
+        if count > 0 && item(id).is_some() {
+            out.push(Stack { slot, id: id.to_string(), count, at });
+        }
+    }
+    (w.pos == d.len()).then_some(())
+}
+
+/// A slot kept as bytes: (slot, item id, where the count is, count).
+fn raw_slot(d: &[u8], at: usize) -> Option<(i32, &[u8], usize, i32)> {
+    let mut w = Walk { d, pos: at };
+    if usize::try_from(w.i32()?).ok()? != d.len() - w.pos {
+        return None;
+    }
+    let slot = w.i32()?;
+    let at = w.pos;
+    let count = w.i32()?;
+    let id = w.name()?;
+    w.skip(32)?; // the item's own two ids
+    (slot >= 0).then_some((slot, id, at, count))
+}

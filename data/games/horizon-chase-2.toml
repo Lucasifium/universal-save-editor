@@ -1,0 +1,32 @@
+name = "Horizon Chase 2"
+tab = "Garage"
+accent = [250, 110, 80]
+markers = ["/payload/playerGame/blueCoinsGeneralCounter", "/payload/playerGame/creditsCounter", "/payload/playerGame/carsData"]
+subtitle = 'PlayerSaveData_0.sav from AppData\Local\HorizonChase2\Saved\SaveGames. Credits, blue coins, and the level, skill points and experience of every car. Close the game first.'
+tiles = [
+    ["Credits", "/payload/playerGame/creditsCounter"],
+    ["Blue coins", "/payload/playerGame/blueCoinsGeneralCounter"],
+]
+
+[[tables]]
+title = "Cars"
+path = "/payload/playerGame/carsData"
+cols = [
+    ["Level", "/carLevel"],
+    ["Skill points", "/skillPoints"],
+    ["Total experience", "/carTotalXp"],
+]
+names = [
+    ["CarItem_A_Sport_01", "A Sport 01"],
+    ["CarItem_C_SUV_01", "C SUV 01"],
+    ["CarItem_D_Sport_01", "D Sport 01"],
+    ["CarItem_E_Sport_02", "E Sport 02"],
+    ["CarItem_F_Sport_01", "F Sport 01"],
+    ["CarItem_G_Muscle_01", "G Muscle 01"],
+    ["CarItem_H_Sport_01", "H Sport 01"],
+    ["CarItem_H_Sport_02", "H Sport 02"],
+    ["CarItem_I_Hatchback_01", "I Hatchback 01"],
+    ["CarItem_I_SUV_01", "I SUV 01"],
+    ["CarItem_J_Hatchback_01", "J Hatchback 01"],
+    ["CarItem_K_Concept_01", "K Concept 01"],
+]

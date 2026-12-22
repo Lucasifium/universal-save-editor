@@ -1,0 +1,19 @@
+name = "Fast & Furious Spy Racers: Rise of SH1FT3R"
+tab = "Racer"
+accent = [230, 150, 30]
+kind = "Unreal Engine save (AfrPersistentUser)"
+markers = ["/ShopData/AvailableCoins", "/PlayerStats/ChampionshipWon", "/PlayerStats/QuickRaceWon"]
+subtitle = 'GameProgression.sav from AppData\Local\3DClouds\FF\Saved\SaveGames. Coins and race totals. Close the game first.'
+tiles = [
+    ["Coins", "/ShopData/AvailableCoins"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Races driven", "/PlayerStats/RacesPlayed"],
+    ["Races won", "/PlayerStats/RacesWon"],
+    ["Quick races won", "/PlayerStats/QuickRaceWon"],
+    ["Championships won", "/PlayerStats/ChampionshipWon"],
+    ["Gadgets used", "/PlayerStats/SkillUsed"],
+]
