@@ -1,0 +1,21 @@
+name = "Hyperdimension Neptunia Re;Birth3"
+tab = "Party"
+accent = [200, 90, 160]
+kind = "Hyperdimension Neptunia Re;Birth3 save"
+markers = ["/Party/Credits"]
+subtitle = '''data0000.sav (one file per slot) from Steam\userdata\<account>\353270\remote. Credits, and each character's level, experience, HP and SP. Close the game first.'''
+tiles = [
+    ["Credits", "/Party/Credits"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["HP without equipment", "/HP without equipment"],
+    ["SP", "/SP"],
+]

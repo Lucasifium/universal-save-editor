@@ -78,6 +78,8 @@ A table's path may hold one `*` step, for rows kept one level further down: `/ch
 lists the items of every chest, and `/journal/*/` the records kept inside every group of
 `journal`. `*!player_` leaves out the entries whose key starts with
 `player_`, and `*?side=0` keeps only those whose `side` is 0 (`/heroes/*?side=0`).
+`/players/*?team=@teams?own=1#id` keeps the players whose `team` is the `id` of an entry of the
+top-level list `teams` whose `own` is 1.
 
 ### Rules
 

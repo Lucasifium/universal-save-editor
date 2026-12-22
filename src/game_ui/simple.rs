@@ -376,15 +376,25 @@ fn holds(v: &Value, key: &str, want: &str) -> bool {
 
 /// The rows of a table whose path has a `*` step: `/chests/*/items` is every item of every chest.
 /// `*!name` leaves out the entries whose key starts with `name`, and `*?key=value` keeps only
-/// those holding that value. A `/` at the end lists what each entry holds itself (`/journal/*/`).
+/// those holding that value. `*?team=@teams?own=1#id` keeps those whose `team` is the `id` of an
+/// entry of the top-level list `teams` whose `own` is 1. A `/` at the end lists what each entry
+/// holds itself (`/journal/*/`).
 /// Returns the path before the `*` and each row's pointer from there.
 fn nested_rows(root: &Value, path: &str) -> Option<(String, Vec<String>)> {
     let (base, step) = path.split_once("/*").filter(|(_, step)| !step.starts_with('*'))?;
     let (step, rest) = step.split_at(step.find('/').unwrap_or(step.len()));
     let own = rest == "/";
     let rest = rest.trim_end_matches('/');
+    // `=@list?key=value#id`: the ids of the entries of another list that hold the value.
+    let picked: Option<Vec<&Value>> = step.split_once("=@").and_then(|(_, from)| {
+        let (list, rule) = from.split_once('?')?;
+        let (k, rule) = rule.split_once('=')?;
+        let (want, id) = rule.split_once('#')?;
+        Some(root.get(list)?.as_array()?.iter().filter(|e| holds(e, k, want)).filter_map(|e| e.get(id)).collect())
+    });
     let keep = |key: &str, v: &Value| match (step.strip_prefix('!'), step.strip_prefix('?').and_then(|s| s.split_once('='))) {
         (Some(prefix), _) => !key.starts_with(prefix),
+        (_, Some((k, _))) if picked.is_some() => v.get(k).is_some_and(|x| picked.as_ref().is_some_and(|ids| ids.contains(&x))),
         (_, Some((k, want))) => holds(v, k, want),
         _ => true,
     };
@@ -1308,6 +1318,8 @@ pub(crate) mod tests {
         assert_eq!(rows("/bags/*!player_/items").unwrap(), ["a~1b/items/3"]);
         assert_eq!(rows("/heroes/*?side=0/army").unwrap(), ["0/army/0", "0/army/1"]);
         assert_eq!(rows("/heroes/*?side=-1").unwrap(), ["1"]);
+        let league = json!({"teams": [{"id": 5, "own": 0}, {"id": 7, "own": 1}], "players": [{"team": 5}, {"team": 7}, {"team": 9}]});
+        assert_eq!(nested_rows(&league, "/players/*?team=@teams?own=1#id").unwrap().1, ["1"]);
         assert_eq!(rows("/heroes/*").unwrap().len(), 2);
         assert_eq!(rows("/bags/player_0/*/").unwrap(), ["items/0"]);
         assert!(rows("/heroes").is_none());

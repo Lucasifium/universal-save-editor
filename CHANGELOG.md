@@ -272,6 +272,35 @@
 - Ancestors: The Humankind Odyssey: new screen for neuronal energy and the health of your clan.
 - Windbound: new screen for sea shards.
 - Wall World: new screen for dust and keys.
+- Hyperdimension Neptunia Re;Birth2: new screen for credits and every character's level, experience, HP and SP.
+- Hyperdimension Neptunia Re;Birth3: new screen for credits and every character's level, experience, HP and SP.
+- Superdimension Neptune VS Sega Hard Girls: new screen for every character's level, experience, HP and SP.
+- Legend of Grimrock II: new screen for health, energy, food, stats and skills of every champion.
+- Spyro Reignited Trilogy: new screen for the lives in all three games.
+- Gas Guzzlers: Combat Carnage: new screen for money, sponsor level and car upgrades.
+- Bloons TD 5: new screen for monkey money, tokens, rank, tower experience, special agents and the monkey lab.
+- The Spell Brigade: new screen for gold, upgrades and the rank of every wizard.
+- Teeto: new screen for points, acts, costumes and the finds in every level.
+- The Smurfs 2: The Prisoner of the Green Stone: new screen for essence, green crystals and health in every slot.
+- Red Wings: American Aces: new screen for skill stars, skills, planes and solo missions.
+- Caravan: new screen for money and the main character's rank, experience, health and stats.
+- Shred a Billion: new screen for money, gold bars, level, experience and skill points.
+- Blood Bowl 2: new screen for the money, staff and players of your offline teams.
+- How They Built the Pyramids: new screen for team coins, and every player's coins, tools and experience.
+- Mafia: The Old Country: new screen for dinari, bandages, whetstones, grenades and ammo.
+- Silent Hill: Townfall: new screen for health and the counts of deaths, saves and enemies killed.
+- Retail Hell: new screen for the money and the food in stock on every day.
+- Megadimension Neptunia VII: new screen for credits and every character's level, experience, HP and SP.
+- Megadimension Neptunia VIIR: new screen for credits and every character's level, experience, HP and SP.
+- Tropico 4: new screen for the treasury and the Swiss bank account.
+- Hard Truck Apocalypse: new screen for money, fuel, and the condition and stats of the truck and its guns.
+- Battle Mages: new screen for the mage's mana, skills and experience, and the towns' stores.
+- Hotline Miami 2: new screen for the open scenes and high scores.
+- Brütal Legend: new screen for fire tributes and the difficulty.
+- The Bard's Tale: new screen for silver, experience, health and mana.
+- Overlord: new screen for gold and how many minions you can lead.
+- Overlord II: new screen for the gold in the tower.
+- Freedom Force: new screen for every hero's experience, character points and power levels.
 
 ## 0.9.15
 

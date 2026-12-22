@@ -430,6 +430,7 @@ pub mod uprops;
 pub mod samson;
 pub mod rama;
 pub mod the_ascent;
+pub mod mafia_toc;
 pub mod olden_era;
 pub mod nine_kings;
 pub mod ysf;
@@ -437,7 +438,17 @@ pub mod gust;
 pub mod ryza;
 pub mod disgaea;
 pub mod xenoverse2;
+pub mod megadimension;
 pub mod neptunia;
+pub mod tropico4;
+pub mod spans;
+pub mod hotline2;
+pub mod brutal_legend;
+pub mod bards_tale;
+pub mod overlord;
+pub mod freedom_force;
+pub mod grimrock2;
+pub mod bloons;
 pub mod wo4;
 pub mod ninokuni;
 pub mod ninokuni2;
@@ -1404,6 +1415,46 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if grimrock2::looks(d) {
+        if let Ok(t) = grimrock2::parse(d) {
+            return Some(t);
+        }
+    }
+    if hotline2::looks(d) {
+        if let Ok(t) = hotline2::parse(d) {
+            return Some(t);
+        }
+    }
+    if brutal_legend::looks(d) {
+        if let Ok(t) = brutal_legend::parse(d) {
+            return Some(t);
+        }
+    }
+    if bards_tale::looks(d) {
+        if let Ok(t) = bards_tale::parse(d) {
+            return Some(t);
+        }
+    }
+    if overlord::looks(d) {
+        if let Ok(t) = overlord::parse(d) {
+            return Some(t);
+        }
+    }
+    if freedom_force::looks(d) {
+        if let Ok(t) = freedom_force::parse(d) {
+            return Some(t);
+        }
+    }
+    if tropico4::looks(d) {
+        if let Ok(t) = tropico4::parse(d) {
+            return Some(t);
+        }
+    }
+    if megadimension::looks(d) {
+        if let Ok(t) = megadimension::parse(d) {
+            return Some(t);
+        }
+    }
     if neptunia::looks(d) {
         if let Ok(t) = neptunia::parse(d) {
             return Some(t);
@@ -2112,6 +2163,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if the_ascent::looks(d) {
         if let Ok(t) = the_ascent::parse(d) {
+            return Some(t);
+        }
+    }
+    if mafia_toc::looks(d) {
+        if let Some(t) = mafia_toc::parse(d) {
             return Some(t);
         }
     }

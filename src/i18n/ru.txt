@@ -747,6 +747,544 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# data/games, indies 9
+
+<name>.dat (one file per slot) from <install folder>\\Data\\SaveGames. Each hero's experience, character points and power levels. Close the game first.
+= <name>.dat (по файлу на слот) из <папка игры>\Data\SaveGames. Опыт, очки персонажа и уровни способностей каждого героя. Сначала закройте игру.
+
+<name>.sav (one file per slot) from %APPDATA%\\Tropico 4\\users. The treasury and the Swiss bank account. Close the game first.
+= <name>.sav (по файлу на слот) из %APPDATA%\Tropico 4\users. Казна и счёт в швейцарском банке. Сначала закройте игру.
+
+Bard
+= Бард
+
+Best condition
+= Лучшее состояние
+
+Character points
+= Очки персонажа
+
+Combat skill
+= Навык боя
+
+Fire tributes
+= Огненные подношения
+
+Game screen: each hero's experience, character points and power levels
+= Экран игры: опыт, очки персонажа и уровни способностей каждого героя
+
+Game screen: fire tributes and the difficulty
+= Экран игры: огненные подношения и сложность
+
+Game screen: gold, and how many minions you can lead at once
+= Экран игры: золото и число миньонов, которых можно вести одновременно
+
+Game screen: money, and the condition, fuel and stats of the truck and its guns
+= Экран игры: деньги, а также состояние, топливо и характеристики грузовика и его оружия
+
+Game screen: silver, experience, health and mana
+= Экран игры: серебро, опыт, здоровье и мана
+
+Game screen: the gold in the tower
+= Экран игры: золото в башне
+
+Game screen: the mage's mana, skills and experience, and the people and stores of the towns
+= Экран игры: мана, навыки и опыт мага, а также жители и запасы городов
+
+Game screen: the scenes you can play, on normal and on hard, and your high scores
+= Экран игры: доступные сцены на обычной и высокой сложности, а также ваши рекорды
+
+Game screen: the treasury and the Swiss bank account
+= Экран игры: казна и счёт в швейцарском банке
+
+Handling
+= Управляемость
+
+High score on hard
+= Рекорд на высокой сложности
+
+Magic skill
+= Навык магии
+
+Most minions
+= Максимум миньонов
+
+Prosperity
+= Процветание
+
+RU0000 (one file per slot) from %LOCALAPPDATA%\\inXile entertainment\\The Bard's Tale\\Saved Games. Silver, experience, health and mana. Close the game first.
+= RU0000 (по файлу на слот) из %LOCALAPPDATA%\inXile entertainment\The Bard's Tale\Saved Games. Серебро, опыт, здоровье и мана. Сначала закройте игру.
+
+Rate of fire
+= Скорострельность
+
+Scenes
+= Сцены
+
+School rank
+= Ранг в школе
+
+Swiss bank account
+= Счёт в швейцарском банке
+
+Torque
+= Крутящий момент
+
+Towns
+= Города
+
+Truck parts and guns
+= Детали и оружие грузовика
+
+Unlocked on hard
+= Открыто на высокой сложности
+
+auto.sav.sav from %APPDATA%\\Doublefine\\BrutalLegend\\<account>. The fire tributes to spend at the Motor Forge, and the difficulty. Close the game first.
+= auto.sav.sav из %APPDATA%\Doublefine\BrutalLegend\<account>. Огненные подношения для Motor Forge и сложность. Сначала закройте игру.
+
+currentmap.xml from <install folder>\\data\\profiles. Money, and the condition, fuel and stats of the truck and its guns. Close the game first.
+= currentmap.xml из <папка игры>\data\profiles. Деньги, а также состояние, топливо и характеристики грузовика и его оружия. Сначала закройте игру.
+
+dynscene_server.xml from <install folder>\\data\\profiles. The mage's mana, skills and experience, and the people and stores of the towns. Close the game first.
+= dynscene_server.xml из <папка игры>\data\profiles. Мана, навыки и опыт мага, а также жители и запасы городов. Сначала закройте игру.
+
+savedata.vfs from Documents\\My Games\\HotlineMiami2. The scenes you can play, on normal and on hard, and your high scores. Close the game first.
+= savedata.vfs из Documents\My Games\HotlineMiami2. Доступные сцены на обычной и высокой сложности, а также ваши рекорды. Сначала закройте игру.
+
+savelist0000_game.bin (one file per slot) from Steam\\userdata\\<account>\\460120\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= savelist0000_game.bin (по файлу на слот) из Steam\userdata\<account>\460120\remote. Кредиты, а также уровень, опыт, ОЗ и ОН каждого персонажа. Сначала закройте игру.
+
+savelist0000_game.bin (one file per slot) from Steam\\userdata\\<account>\\774511\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= savelist0000_game.bin (по файлу на слот) из Steam\userdata\<account>\774511\remote. Кредиты, а также уровень, опыт, ОЗ и ОН каждого персонажа. Сначала закройте игру.
+
+slot1.osg (one file per slot) from Documents\\My Games\\Overlord II. The gold in the tower. Close the game first.
+= slot1.osg (по файлу на слот) из Documents\My Games\Overlord II. Золото в башне. Сначала закройте игру.
+
+slot1.osg.tzf (one file per slot) from Documents\\Overlord. Gold, and how many minions you can lead at once. Close the game first.
+= slot1.osg.tzf (по файлу на слот) из Documents\Overlord. Золото и число миньонов, которых можно вести одновременно. Сначала закройте игру.
+
+# data/games, indies 8
+
+*.profile (one file per profile) from Documents\\Gamepires\\GasGuzzlersCombatCarnage\\Profiles. Money, sponsor level and the upgrades of every car. Close the game first.
+= *.profile (по файлу на профиль) из Documents\Gamepires\GasGuzzlersCombatCarnage\Profiles. Деньги, уровень спонсора и улучшения каждой машины. Сначала закройте игру.
+
+Act 2 open
+= Акт 2 открыт
+
+Act 3 open
+= Акт 3 открыт
+
+Act 4 open
+= Акт 4 открыт
+
+American missions
+= Американские миссии
+
+Apothecary
+= Аптекарь
+
+Assistant coaches
+= Помощники тренера
+
+Bandages
+= Бинты
+
+Bans
+= Запреты
+
+Bell Mage
+= Bell Mage
+
+Bird Mage
+= Bird Mage
+
+Bread
+= Хлеб
+
+Bucket
+= Ведро
+
+Campanelli
+= Campanelli
+
+Cannula refills
+= Заправки канюли
+
+Cheerleaders
+= Черлидеры
+
+Co-op
+= Кооператив
+
+Coins to throw
+= Монеты для броска
+
+Collectibles.sav, StoryProgression.sav from AppData\\Local\\Hangar 13 Games\\Mafia The Old Country\\SaveGames\\<account>. Dinari, and the bandages, grenades and ammo you carry. Close the game first.
+= Collectibles.sav, StoryProgression.sav из AppData\Local\Hangar 13 Games\Mafia The Old Country\SaveGames\<account>. Динары, а также бинты, гранаты и патроны при себе. Сначала закройте игру.
+
+Concentration
+= Концентрация
+
+Dinari
+= Dinari
+
+Explore mode
+= Режим исследования
+
+Extra hands
+= Дополнительные руки
+
+FalconSave.106.sav from AppData\\Local\\Falcon\\Saved\\SaveGames or Steam\\userdata\\<account>\\996580\\remote\\Falcon\\Saved\\SaveGames. The lives in each of the three games. Close the game first.
+= FalconSave.106.sav из AppData\Local\Falcon\Saved\SaveGames или Steam\userdata\<account>\996580\remote\Falcon\Saved\SaveGames. Жизни в каждой из трёх игр. Сначала закройте игру.
+
+Fan factor
+= Фактор фанатов
+
+Flare gun shots
+= Выстрелы из ракетницы
+
+Flute Mage
+= Flute Mage
+
+Game screen: credits, and each character's level, experience, HP and SP
+= Экран игры: кредиты, а также уровень, опыт, ОЗ и ОН каждого персонажа
+
+Game screen: dinari, and the bandages, grenades and ammo you carry
+= Экран игры: динары, а также бинты, гранаты и патроны при себе
+
+Game screen: each champion's health, energy, food, stats and skills
+= Экран игры: здоровье, энергия, сытость, характеристики и навыки каждого героя
+
+Game screen: each character's level, experience, HP and SP
+= Экран игры: уровень, опыт, ОЗ и ОН каждого персонажа
+
+Game screen: essence, green crystals and health in every slot
+= Экран игры: эссенция, зелёные кристаллы и здоровье в каждом слоте
+
+Game screen: gold, upgrades and the rank of every wizard
+= Экран игры: золото, улучшения и ранг каждого волшебника
+
+Game screen: health, and the counters behind the results and achievements
+= Экран игры: здоровье и счётчики для итогов и достижений
+
+Game screen: money and the main character's rank, experience, health and stats
+= Экран игры: деньги, а также ранг, опыт, здоровье и характеристики главного героя
+
+Game screen: money, gold bars, level, experience and skill points
+= Экран игры: деньги, золотые слитки, уровень, опыт и очки навыков
+
+Game screen: money, sponsor level and the upgrades of every car
+= Экран игры: деньги, уровень спонсора и улучшения каждой машины
+
+Game screen: monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab
+= Экран игры: деньги обезьян, жетоны, ранг, опыт башен, особые агенты, особые здания и лаборатория
+
+Game screen: points, acts, costumes and the finds in every level
+= Экран игры: очки, акты, костюмы и находки на каждом уровне
+
+Game screen: skill stars, skills, planes and solo missions
+= Экран игры: звёзды, навыки, самолёты и одиночные миссии
+
+Game screen: team coins, and the coins, tools and experience of every player
+= Экран игры: монеты команды, а также монеты, инструменты и опыт каждого игрока
+
+Game screen: the lives in each of the three games
+= Экран игры: жизни в каждой из трёх игр
+
+Game screen: the money and the food in stock on every day
+= Экран игры: деньги и запас еды в каждый из дней
+
+Game screen: the money, staff and players of your offline teams
+= Экран игры: деньги, персонал и игроки ваших офлайн-команд
+
+Gold gain
+= Прирост золота
+
+Grapples escaped
+= Вырвались из захвата
+
+Green crystals
+= Зелёные кристаллы
+
+Guile
+= Хитрость
+
+Gym
+= Тренажёрный зал
+
+HP without equipment
+= ОЗ без снаряжения
+
+Hand fan
+= Веер
+
+Hatty
+= Hatty
+
+Health regeneration
+= Восстановление здоровья
+
+Heavy weapons
+= Тяжёлое оружие
+
+In use
+= Используется
+
+Key Mage
+= Key Mage
+
+Knife
+= Нож
+
+Light weapons
+= Лёгкое оружие
+
+Lives (slot 1)
+= Жизни (слот 1)
+
+Lives (slot 2)
+= Жизни (слот 2)
+
+Lives (slot 3)
+= Жизни (слот 3)
+
+Local battle, solo
+= Локальный бой, один игрок
+
+Local battle, two players
+= Локальный бой, два игрока
+
+Long weapon
+= Длинное оружие
+
+Ludwig
+= Ludwig
+
+Main character
+= Главный герой
+
+Man of Honor
+= Man of Honor
+
+Management.db from Documents\\BloodBowl2. The money, staff and players of your offline teams. Close the game first.
+= Management.db из Documents\BloodBowl2. Деньги, персонал и игроки ваших офлайн-команд. Сначала закройте игру.
+
+Matches to miss
+= Пропуск матчей
+
+Michael 1
+= Michael 1
+
+Michael 2
+= Michael 2
+
+Michael 3
+= Michael 3
+
+Michael 4
+= Michael 4
+
+Michael 5
+= Michael 5
+
+Monkey money
+= Деньги обезьян
+
+Moon Mage
+= Moon Mage
+
+MySaveData.save from AppData\\LocalLow\\All in! Games\\Red Wings_ American Aces. Skill stars, skills, planes and solo missions. Close the game first.
+= MySaveData.save из AppData\LocalLow\All in! Games\Red Wings_ American Aces. Звёзды, навыки, самолёты и одиночные миссии. Сначала закройте игру.
+
+Number
+= Номер
+
+Objects thrown
+= Брошено предметов
+
+Pickup radius
+= Радиус подбора
+
+Pins
+= Закрепления
+
+Pistol shots
+= Выстрелы из пистолета
+
+Planes
+= Самолёты
+
+Plant Mage
+= Plant Mage
+
+PlayerProfile00.sav from AppData\\Local\\Daedalic Entertainment GmbH\\Caravan. Money and the main character's rank, experience, health and stats. Close the game first.
+= PlayerProfile00.sav из AppData\Local\Daedalic Entertainment GmbH\Caravan. Деньги, а также ранг, опыт, здоровье и характеристики главного героя. Сначала закройте игру.
+
+PlayerSaveFile_1.json (one file per slot) from AppData\\LocalLow\\Eat Pant Games\\Teeto. Points, acts, costumes and the finds in every level. Close the game first.
+= PlayerSaveFile_1.json (по файлу на слот) из AppData\LocalLow\Eat Pant Games\Teeto. Очки, акты, костюмы и находки на каждом уровне. Сначала закройте игру.
+
+Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab. Close the game first.
+= Profile.save из Steam\userdata\<account>\306020\local\Data\Docs. Деньги обезьян, жетоны, ранг, опыт башен, особые агенты, особые здания и лаборатория. Сначала закройте игру.
+
+Rank experience
+= Опыт ранга
+
+Reach
+= Дальность
+
+Reginald
+= Reginald
+
+Retail_*.sav (one file per run) from AppData\\Local\\RetailHell\\Saved\\SaveGames\\Runs. The money and the food in stock on every day. Close the game first.
+= Retail_*.sav (один файл на прохождение) из AppData\Local\RetailHell\Saved\SaveGames\Runs. Деньги и запас еды в каждый из дней. Сначала закройте игру.
+
+Revive speed
+= Скорость возрождения
+
+Revive zone size
+= Размер зоны возрождения
+
+Revives
+= Возрождения
+
+Sausages
+= Сосиски
+
+SaveFile.es3 from AppData\\LocalLow\\BoltBlasterGames\\TheSpellBrigade. Gold, upgrades and the rank of every wizard. Close the game first.
+= SaveFile.es3 из AppData\LocalLow\BoltBlasterGames\TheSpellBrigade. Золото, улучшения и ранг каждого волшебника. Сначала закройте игру.
+
+SaveGame.sav from AppData\\Local\\Townfall\\Saved\\SaveGames. Health, and the counters behind the results and achievements. Close the game first.
+= SaveGame.sav из AppData\Local\Townfall\Saved\SaveGames. Здоровье и счётчики для итогов и достижений. Сначала закройте игру.
+
+Set by the chapter
+= Заданное главой
+
+Shotgun shots
+= Выстрелы из дробовика
+
+Skills (co-op)
+= Навыки (кооператив)
+
+Skills (solo)
+= Навыки (один игрок)
+
+Special agents
+= Особые агенты
+
+Specialty buildings
+= Особые здания
+
+Speed experience
+= Опыт скорости
+
+Spyro 2: Ripto's Rage!
+= Spyro 2: Ripto's Rage!
+
+Spyro the Dragon
+= Spyro the Dragon
+
+Spyro: Year of the Dragon
+= Spyro: Year of the Dragon
+
+Stadium level
+= Уровень стадиона
+
+Star Mage
+= Star Mage
+
+Star player points
+= Очки звёздного игрока
+
+Stars to spend
+= Доступные звёзды
+
+Sun Mage
+= Sun Mage
+
+Team coins
+= Монеты команды
+
+This playthrough
+= Это прохождение
+
+Times spotted
+= Замечен врагом
+
+Tower experience
+= Опыт башен
+
+Triple Alliance missions
+= Миссии Тройственного союза
+
+Triple Entente missions
+= Миссии Антанты
+
+Vampire Mage
+= Vampire Mage
+
+Vionite 1
+= Vionite 1
+
+Vionite 2
+= Vionite 2
+
+Vionite 3
+= Vionite 3
+
+Vionite 4
+= Vionite 4
+
+Vionite 5
+= Vionite 5
+
+Vionite 6
+= Vionite 6
+
+Vionite 7
+= Vionite 7
+
+Water magic
+= Магия воды
+
+Weapon levels
+= Уровни оружия
+
+Whetstones
+= Точильные камни
+
+Window damage
+= Повреждение окна
+
+Wizard King
+= Wizard King
+
+Your players
+= Ваши игроки
+
+Your teams
+= Ваши команды
+
+data0000.sav (one file per slot) from Steam\\userdata\\<account>\\351710\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= data0000.sav (по файлу на слот) из Steam\userdata\<account>\351710\remote. Кредиты, а также уровень, опыт, ОЗ и ОН каждого персонажа. Сначала закройте игру.
+
+data0000.sav (one file per slot) from Steam\\userdata\\<account>\\353270\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= data0000.sav (по файлу на слот) из Steam\userdata\<account>\353270\remote. Кредиты, а также уровень, опыт, ОЗ и ОН каждого персонажа. Сначала закройте игру.
+
+data0000.sav (one file per slot) from Steam\\userdata\\<account>\\571530\\remote. Each character's level, experience, HP and SP. Close the game first.
+= data0000.sav (по файлу на слот) из Steam\userdata\<account>\571530\remote. Уровень, опыт, ОЗ и ОН каждого персонажа. Сначала закройте игру.
+
+flow.sav from AppData\\Local\\SM2\\Saved\\SaveGames. Essence, green crystals and health in every slot. Close the game first.
+= flow.sav из AppData\Local\SM2\Saved\SaveGames. Эссенция, зелёные кристаллы и здоровье в каждом слоте. Сначала закройте игру.
+
+save.json from AppData\\LocalLow\\LightTriadGames\\SHRED A BILLION. Money, gold bars, level, experience and skill points. Close the game first.
+= save.json из AppData\LocalLow\LightTriadGames\SHRED A BILLION. Деньги, золотые слитки, уровень, опыт и очки навыков. Сначала закройте игру.
+
+savegame01.sav (one file per slot) from Documents\\Almost Human\\Legend of Grimrock 2. Each champion's health, energy, food, stats and skills. Close the game first.
+= savegame01.sav (по файлу на слот) из Documents\Almost Human\Legend of Grimrock 2. Здоровье, энергия, сытость, характеристики и навыки каждого героя. Сначала закройте игру.
+
+w1.json (one file per world) from AppData\\LocalLow\\PattezGames\\How They Built the Pyramids\\Saves\\Worlds. Team coins, and the coins, tools and experience of every player. Close the game first.
+= w1.json (один файл на мир) из AppData\LocalLow\PattezGames\How They Built the Pyramids\Saves\Worlds. Монеты команды, а также монеты, инструменты и опыт каждого игрока. Сначала закройте игру.
+
 # data/games, indies 7
 
 0SGP.save from Documents\\Alawar\\WallWorld\\Saves. Dust and keys. Close the game first.

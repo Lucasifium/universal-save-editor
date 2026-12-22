@@ -747,6 +747,544 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# data/games, indies 9
+
+<name>.dat (one file per slot) from <install folder>\\Data\\SaveGames. Each hero's experience, character points and power levels. Close the game first.
+= <ゲームのインストールフォルダー>\Data\SaveGames の <name>.dat（スロットごとに1ファイル）。全ヒーローの経験値・キャラクターポイント・パワーのレベル。先にゲームを終了してください。
+
+<name>.sav (one file per slot) from %APPDATA%\\Tropico 4\\users. The treasury and the Swiss bank account. Close the game first.
+= %APPDATA%\Tropico 4\users の <name>.sav（スロットごとに1ファイル）。国庫とスイス銀行口座。先にゲームを終了してください。
+
+Bard
+= 吟遊詩人
+
+Best condition
+= 最良の状態
+
+Character points
+= キャラクターポイント
+
+Combat skill
+= 戦闘スキル
+
+Fire tributes
+= ファイアートリビュート
+
+Game screen: each hero's experience, character points and power levels
+= ゲーム画面：全ヒーローの経験値・キャラクターポイント・パワーのレベル
+
+Game screen: fire tributes and the difficulty
+= ゲーム画面：ファイアートリビュートと難易度
+
+Game screen: gold, and how many minions you can lead at once
+= ゲーム画面：ゴールドと、一度に率いられるミニオンの数
+
+Game screen: money, and the condition, fuel and stats of the truck and its guns
+= ゲーム画面：所持金、トラックと武器の状態・燃料・性能
+
+Game screen: silver, experience, health and mana
+= ゲーム画面：銀貨、経験値、体力、マナ
+
+Game screen: the gold in the tower
+= ゲーム画面：塔のゴールド
+
+Game screen: the mage's mana, skills and experience, and the people and stores of the towns
+= ゲーム画面：魔術師のマナ・スキル・経験値、町の人口と備蓄
+
+Game screen: the scenes you can play, on normal and on hard, and your high scores
+= ゲーム画面：ノーマルとハードで遊べるシーンと、ハイスコア
+
+Game screen: the treasury and the Swiss bank account
+= ゲーム画面：国庫とスイス銀行口座
+
+Handling
+= 操作性
+
+High score on hard
+= ハードのハイスコア
+
+Magic skill
+= 魔法スキル
+
+Most minions
+= ミニオンの最大数
+
+Prosperity
+= 繁栄度
+
+RU0000 (one file per slot) from %LOCALAPPDATA%\\inXile entertainment\\The Bard's Tale\\Saved Games. Silver, experience, health and mana. Close the game first.
+= %LOCALAPPDATA%\inXile entertainment\The Bard's Tale\Saved Games の RU0000（スロットごとに1ファイル）。銀貨、経験値、体力、マナ。先にゲームを終了してください。
+
+Rate of fire
+= 発射速度
+
+Scenes
+= シーン
+
+School rank
+= 流派のランク
+
+Swiss bank account
+= スイス銀行口座
+
+Torque
+= トルク
+
+Towns
+= 町
+
+Truck parts and guns
+= トラックの部品と武器
+
+Unlocked on hard
+= ハードで解放済み
+
+auto.sav.sav from %APPDATA%\\Doublefine\\BrutalLegend\\<account>. The fire tributes to spend at the Motor Forge, and the difficulty. Close the game first.
+= %APPDATA%\Doublefine\BrutalLegend\<account> の auto.sav.sav。Motor Forgeで使うファイアートリビュートと難易度。先にゲームを終了してください。
+
+currentmap.xml from <install folder>\\data\\profiles. Money, and the condition, fuel and stats of the truck and its guns. Close the game first.
+= <ゲームのインストールフォルダー>\data\profiles の currentmap.xml。所持金、トラックと武器の状態・燃料・性能。先にゲームを終了してください。
+
+dynscene_server.xml from <install folder>\\data\\profiles. The mage's mana, skills and experience, and the people and stores of the towns. Close the game first.
+= <ゲームのインストールフォルダー>\data\profiles の dynscene_server.xml。魔術師のマナ・スキル・経験値、町の人口と備蓄。先にゲームを終了してください。
+
+savedata.vfs from Documents\\My Games\\HotlineMiami2. The scenes you can play, on normal and on hard, and your high scores. Close the game first.
+= Documents\My Games\HotlineMiami2 の savedata.vfs。ノーマルとハードで遊べるシーンと、ハイスコア。先にゲームを終了してください。
+
+savelist0000_game.bin (one file per slot) from Steam\\userdata\\<account>\\460120\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= Steam\userdata\<account>\460120\remote の savelist0000_game.bin（スロットごとに1ファイル）。クレジット、全キャラクターのレベル・経験値・HP・SP。先にゲームを終了してください。
+
+savelist0000_game.bin (one file per slot) from Steam\\userdata\\<account>\\774511\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= Steam\userdata\<account>\774511\remote の savelist0000_game.bin（スロットごとに1ファイル）。クレジット、全キャラクターのレベル・経験値・HP・SP。先にゲームを終了してください。
+
+slot1.osg (one file per slot) from Documents\\My Games\\Overlord II. The gold in the tower. Close the game first.
+= Documents\My Games\Overlord II の slot1.osg（スロットごとに1ファイル）。塔のゴールド。先にゲームを終了してください。
+
+slot1.osg.tzf (one file per slot) from Documents\\Overlord. Gold, and how many minions you can lead at once. Close the game first.
+= Documents\Overlord の slot1.osg.tzf（スロットごとに1ファイル）。ゴールドと、一度に率いられるミニオンの数。先にゲームを終了してください。
+
+# data/games, indies 8
+
+*.profile (one file per profile) from Documents\\Gamepires\\GasGuzzlersCombatCarnage\\Profiles. Money, sponsor level and the upgrades of every car. Close the game first.
+= Documents\Gamepires\GasGuzzlersCombatCarnage\Profiles の *.profile（プロフィールごとに1ファイル）。所持金、スポンサーレベル、全車両の改造。先にゲームを終了してください。
+
+Act 2 open
+= アクト2解放
+
+Act 3 open
+= アクト3解放
+
+Act 4 open
+= アクト4解放
+
+American missions
+= アメリカのミッション
+
+Apothecary
+= 薬師
+
+Assistant coaches
+= アシスタントコーチ
+
+Bandages
+= 包帯
+
+Bans
+= 除外回数
+
+Bell Mage
+= Bell Mage
+
+Bird Mage
+= Bird Mage
+
+Bread
+= パン
+
+Bucket
+= バケツ
+
+Campanelli
+= Campanelli
+
+Cannula refills
+= カニューレの補充
+
+Cheerleaders
+= チアリーダー
+
+Co-op
+= 協力プレイ
+
+Coins to throw
+= 投げるコイン
+
+Collectibles.sav, StoryProgression.sav from AppData\\Local\\Hangar 13 Games\\Mafia The Old Country\\SaveGames\\<account>. Dinari, and the bandages, grenades and ammo you carry. Close the game first.
+= AppData\Local\Hangar 13 Games\Mafia The Old Country\SaveGames\<account> の Collectibles.sav, StoryProgression.sav。ディナーリ、持っている包帯・手榴弾・弾薬。先にゲームを終了してください。
+
+Concentration
+= 集中
+
+Dinari
+= Dinari
+
+Explore mode
+= 探索モード
+
+Extra hands
+= 追加の手
+
+FalconSave.106.sav from AppData\\Local\\Falcon\\Saved\\SaveGames or Steam\\userdata\\<account>\\996580\\remote\\Falcon\\Saved\\SaveGames. The lives in each of the three games. Close the game first.
+= AppData\Local\Falcon\Saved\SaveGamesまたはSteam\userdata\<account>\996580\remote\Falcon\Saved\SaveGames の FalconSave.106.sav。3作品それぞれの残機。先にゲームを終了してください。
+
+Fan factor
+= ファン人気
+
+Flare gun shots
+= 信号銃の発射数
+
+Flute Mage
+= Flute Mage
+
+Game screen: credits, and each character's level, experience, HP and SP
+= ゲーム画面：クレジット、全キャラクターのレベル・経験値・HP・SP
+
+Game screen: dinari, and the bandages, grenades and ammo you carry
+= ゲーム画面：ディナーリ、持っている包帯・手榴弾・弾薬
+
+Game screen: each champion's health, energy, food, stats and skills
+= ゲーム画面：各チャンピオンの体力・エネルギー・満腹度・能力値・スキル
+
+Game screen: each character's level, experience, HP and SP
+= ゲーム画面：全キャラクターのレベル・経験値・HP・SP
+
+Game screen: essence, green crystals and health in every slot
+= ゲーム画面：各スロットのエッセンス、緑のクリスタル、体力
+
+Game screen: gold, upgrades and the rank of every wizard
+= ゲーム画面：ゴールド、強化、全魔法使いのランク
+
+Game screen: health, and the counters behind the results and achievements
+= ゲーム画面：体力、リザルトと実績のカウンター
+
+Game screen: money and the main character's rank, experience, health and stats
+= ゲーム画面：所持金、主人公のランク・経験値・体力・能力値
+
+Game screen: money, gold bars, level, experience and skill points
+= ゲーム画面：所持金、金の延べ棒、レベル、経験値、スキルポイント
+
+Game screen: money, sponsor level and the upgrades of every car
+= ゲーム画面：所持金、スポンサーレベル、全車両の改造
+
+Game screen: monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab
+= ゲーム画面：モンキーマネー、トークン、ランク、タワー経験値、スペシャルエージェント、専門施設、モンキーラボ
+
+Game screen: points, acts, costumes and the finds in every level
+= ゲーム画面：ポイント、アクト、コスチューム、各レベルの発見物
+
+Game screen: skill stars, skills, planes and solo missions
+= ゲーム画面：スター、スキル、飛行機、ソロミッション
+
+Game screen: team coins, and the coins, tools and experience of every player
+= ゲーム画面：チームのコイン、各プレイヤーのコイン・道具・経験値
+
+Game screen: the lives in each of the three games
+= ゲーム画面：3作品それぞれの残機
+
+Game screen: the money and the food in stock on every day
+= ゲーム画面：各日の所持金と食品の在庫
+
+Game screen: the money, staff and players of your offline teams
+= ゲーム画面：オフラインチームの所持金・スタッフ・選手
+
+Gold gain
+= ゴールド獲得量
+
+Grapples escaped
+= つかみから脱出
+
+Green crystals
+= 緑のクリスタル
+
+Guile
+= 狡猾さ
+
+Gym
+= ジム
+
+HP without equipment
+= 装備なしのHP
+
+Hand fan
+= うちわ
+
+Hatty
+= Hatty
+
+Health regeneration
+= 体力回復
+
+Heavy weapons
+= 重武器
+
+In use
+= 使用中
+
+Key Mage
+= Key Mage
+
+Knife
+= ナイフ
+
+Light weapons
+= 軽武器
+
+Lives (slot 1)
+= 残機（スロット1）
+
+Lives (slot 2)
+= 残機（スロット2）
+
+Lives (slot 3)
+= 残機（スロット3）
+
+Local battle, solo
+= ローカル対戦（ソロ）
+
+Local battle, two players
+= ローカル対戦（2人）
+
+Long weapon
+= 長物
+
+Ludwig
+= Ludwig
+
+Main character
+= 主人公
+
+Man of Honor
+= Man of Honor
+
+Management.db from Documents\\BloodBowl2. The money, staff and players of your offline teams. Close the game first.
+= Documents\BloodBowl2 の Management.db。オフラインチームの所持金・スタッフ・選手。先にゲームを終了してください。
+
+Matches to miss
+= 欠場する試合
+
+Michael 1
+= Michael 1
+
+Michael 2
+= Michael 2
+
+Michael 3
+= Michael 3
+
+Michael 4
+= Michael 4
+
+Michael 5
+= Michael 5
+
+Monkey money
+= モンキーマネー
+
+Moon Mage
+= Moon Mage
+
+MySaveData.save from AppData\\LocalLow\\All in! Games\\Red Wings_ American Aces. Skill stars, skills, planes and solo missions. Close the game first.
+= AppData\LocalLow\All in! Games\Red Wings_ American Aces の MySaveData.save。スター、スキル、飛行機、ソロミッション。先にゲームを終了してください。
+
+Number
+= 番号
+
+Objects thrown
+= 投げた物
+
+Pickup radius
+= 回収範囲
+
+Pins
+= 固定回数
+
+Pistol shots
+= ピストルの発射数
+
+Planes
+= 飛行機
+
+Plant Mage
+= Plant Mage
+
+PlayerProfile00.sav from AppData\\Local\\Daedalic Entertainment GmbH\\Caravan. Money and the main character's rank, experience, health and stats. Close the game first.
+= AppData\Local\Daedalic Entertainment GmbH\Caravan の PlayerProfile00.sav。所持金、主人公のランク・経験値・体力・能力値。先にゲームを終了してください。
+
+PlayerSaveFile_1.json (one file per slot) from AppData\\LocalLow\\Eat Pant Games\\Teeto. Points, acts, costumes and the finds in every level. Close the game first.
+= AppData\LocalLow\Eat Pant Games\Teeto の PlayerSaveFile_1.json（スロットごとに1ファイル）。ポイント、アクト、コスチューム、各レベルの発見物。先にゲームを終了してください。
+
+Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab. Close the game first.
+= Steam\userdata\<account>\306020\local\Data\Docs の Profile.save。モンキーマネー、トークン、ランク、タワー経験値、スペシャルエージェント、専門施設、モンキーラボ。先にゲームを終了してください。
+
+Rank experience
+= ランク経験値
+
+Reach
+= リーチ
+
+Reginald
+= Reginald
+
+Retail_*.sav (one file per run) from AppData\\Local\\RetailHell\\Saved\\SaveGames\\Runs. The money and the food in stock on every day. Close the game first.
+= AppData\Local\RetailHell\Saved\SaveGames\Runs の Retail_*.sav（プレイごとに1ファイル）。各日の所持金と食品の在庫。先にゲームを終了してください。
+
+Revive speed
+= 蘇生速度
+
+Revive zone size
+= 蘇生範囲の広さ
+
+Revives
+= 蘇生回数
+
+Sausages
+= ソーセージ
+
+SaveFile.es3 from AppData\\LocalLow\\BoltBlasterGames\\TheSpellBrigade. Gold, upgrades and the rank of every wizard. Close the game first.
+= AppData\LocalLow\BoltBlasterGames\TheSpellBrigade の SaveFile.es3。ゴールド、強化、全魔法使いのランク。先にゲームを終了してください。
+
+SaveGame.sav from AppData\\Local\\Townfall\\Saved\\SaveGames. Health, and the counters behind the results and achievements. Close the game first.
+= AppData\Local\Townfall\Saved\SaveGames の SaveGame.sav。体力、リザルトと実績のカウンター。先にゲームを終了してください。
+
+Set by the chapter
+= 章で決まる装備
+
+Shotgun shots
+= ショットガンの発射数
+
+Skills (co-op)
+= スキル（協力プレイ）
+
+Skills (solo)
+= スキル（ソロ）
+
+Special agents
+= スペシャルエージェント
+
+Specialty buildings
+= 専門施設
+
+Speed experience
+= スピード経験値
+
+Spyro 2: Ripto's Rage!
+= Spyro 2: Ripto's Rage!
+
+Spyro the Dragon
+= Spyro the Dragon
+
+Spyro: Year of the Dragon
+= Spyro: Year of the Dragon
+
+Stadium level
+= スタジアムレベル
+
+Star Mage
+= Star Mage
+
+Star player points
+= スタープレイヤーポイント
+
+Stars to spend
+= 使えるスター
+
+Sun Mage
+= Sun Mage
+
+Team coins
+= チームのコイン
+
+This playthrough
+= 今回のプレイ
+
+Times spotted
+= 見つかった回数
+
+Tower experience
+= タワー経験値
+
+Triple Alliance missions
+= 三国同盟のミッション
+
+Triple Entente missions
+= 三国協商のミッション
+
+Vampire Mage
+= Vampire Mage
+
+Vionite 1
+= Vionite 1
+
+Vionite 2
+= Vionite 2
+
+Vionite 3
+= Vionite 3
+
+Vionite 4
+= Vionite 4
+
+Vionite 5
+= Vionite 5
+
+Vionite 6
+= Vionite 6
+
+Vionite 7
+= Vionite 7
+
+Water magic
+= 水の魔法
+
+Weapon levels
+= 武器レベル
+
+Whetstones
+= 砥石
+
+Window damage
+= 窓の損傷
+
+Wizard King
+= Wizard King
+
+Your players
+= 自分の選手
+
+Your teams
+= 自分のチーム
+
+data0000.sav (one file per slot) from Steam\\userdata\\<account>\\351710\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= Steam\userdata\<account>\351710\remote の data0000.sav（スロットごとに1ファイル）。クレジット、全キャラクターのレベル・経験値・HP・SP。先にゲームを終了してください。
+
+data0000.sav (one file per slot) from Steam\\userdata\\<account>\\353270\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= Steam\userdata\<account>\353270\remote の data0000.sav（スロットごとに1ファイル）。クレジット、全キャラクターのレベル・経験値・HP・SP。先にゲームを終了してください。
+
+data0000.sav (one file per slot) from Steam\\userdata\\<account>\\571530\\remote. Each character's level, experience, HP and SP. Close the game first.
+= Steam\userdata\<account>\571530\remote の data0000.sav（スロットごとに1ファイル）。全キャラクターのレベル・経験値・HP・SP。先にゲームを終了してください。
+
+flow.sav from AppData\\Local\\SM2\\Saved\\SaveGames. Essence, green crystals and health in every slot. Close the game first.
+= AppData\Local\SM2\Saved\SaveGames の flow.sav。各スロットのエッセンス、緑のクリスタル、体力。先にゲームを終了してください。
+
+save.json from AppData\\LocalLow\\LightTriadGames\\SHRED A BILLION. Money, gold bars, level, experience and skill points. Close the game first.
+= AppData\LocalLow\LightTriadGames\SHRED A BILLION の save.json。所持金、金の延べ棒、レベル、経験値、スキルポイント。先にゲームを終了してください。
+
+savegame01.sav (one file per slot) from Documents\\Almost Human\\Legend of Grimrock 2. Each champion's health, energy, food, stats and skills. Close the game first.
+= Documents\Almost Human\Legend of Grimrock 2 の savegame01.sav（スロットごとに1ファイル）。各チャンピオンの体力・エネルギー・満腹度・能力値・スキル。先にゲームを終了してください。
+
+w1.json (one file per world) from AppData\\LocalLow\\PattezGames\\How They Built the Pyramids\\Saves\\Worlds. Team coins, and the coins, tools and experience of every player. Close the game first.
+= AppData\LocalLow\PattezGames\How They Built the Pyramids\Saves\Worlds の w1.json（ワールドごとに1ファイル）。チームのコイン、各プレイヤーのコイン・道具・経験値。先にゲームを終了してください。
+
 # data/games, indies 7
 
 0SGP.save from Documents\\Alawar\\WallWorld\\Saves. Dust and keys. Close the game first.

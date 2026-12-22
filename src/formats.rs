@@ -128,6 +128,8 @@ pub enum Layer {
     Snappy,
     /// gzip in a file kept at one size, filled up with zeros (Windbound); the number is that size.
     PaddedGzip(usize),
+    /// Bloons TD 5: `DGDATA`, a checksum and JSON text with a small number added to each byte.
+    Bloons,
     /// A 12-byte header (12, unpacked size, packed size) and one zlib stream (Wandering Sword).
     SizedZlib,
     /// Bravely Default II: `SAVE`, 1, the unpacked size, then a zlib stream around a GVAS save.
@@ -146,6 +148,8 @@ pub enum Layer {
     Sv4(fmt::sv4::Packed),
     /// Legend of Grimrock `savegameNN.sav`: `GRIM`, a version, the size and a zlib stream of chunks.
     Grimrock(fmt::grimrock::Packed),
+    /// Legend of Grimrock II: the same without the size.
+    Grimrock2(fmt::grimrock2::Packed),
     /// OpenTTD `.sav`: a compression tag (zlib, xz or zstd) and a version, shown as an unpacked `OTTN` file.
     Ottd(fmt::ottd::Packed),
     /// Underrail `global.dat`: a 24-byte header kept as it is, then gzip around a .NET message.
@@ -513,6 +517,7 @@ impl Layer {
             }
             Layer::Gzip => "gzip".into(),
             Layer::PaddedGzip(_) => "gzip, filled up with zeros".into(),
+            Layer::Bloons => "Bloons TD 5 checksum and byte shift".into(),
             Layer::Zlib => "zlib".into(),
             Layer::Deflate => "deflate".into(),
             Layer::Zstd => "zstd".into(),
@@ -530,6 +535,7 @@ impl Layer {
             Layer::Sv6(_) => "RollerCoaster Tycoon 2 chunks (run-length packed, file sum written again)".into(),
             Layer::Sv4(_) => "RollerCoaster Tycoon run-length packing".into(),
             Layer::Grimrock(_) => "Legend of Grimrock save (GRIM header, zlib)".into(),
+            Layer::Grimrock2(_) => "Legend of Grimrock II save (GRIM header, zlib)".into(),
             Layer::Ottd(_) => "OpenTTD save compression".into(),
             Layer::Underrail(_) => "Underrail save (header and gzip)".into(),
             Layer::Ff8Pc(_) => "Final Fantasy VIII PC save (LZSS)".into(),
@@ -1428,6 +1434,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             }
             out
         }
+        Layer::Bloons => fmt::bloons::close(&data),
         Layer::PaddedGzip(size) => {
             let mut out = compress(GzEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?;
             if out.len() > *size {
@@ -1445,6 +1452,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Sv6(p) => fmt::sv6::close(p, &data)?,
         Layer::Sv4(p) => fmt::sv4::close(p, &data)?,
         Layer::Grimrock(p) => fmt::grimrock::close(p, &data)?,
+        Layer::Grimrock2(p) => fmt::grimrock2::close(p, &data)?,
         Layer::Ottd(p) => fmt::ottd::close(p, &data)?,
         Layer::Underrail(p) => fmt::underrail::close(p, &data)?,
         Layer::Ff8Pc(p) => fmt::ff8pc::close(p, &data)?,
@@ -2011,6 +2019,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some((p, inner)) = fmt::grimrock::open(data) {
             return Some((Layer::Grimrock(p), inner));
         }
+        if let Some((p, inner)) = fmt::grimrock2::open(data) {
+            return Some((Layer::Grimrock2(p), inner));
+        }
     }
     if fmt::oblivion_remastered::looks(data) {
         match fmt::oblivion_remastered::unpack(data) {
@@ -2513,6 +2524,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some(v) = fmt::sii::decrypt(data).ok().filter(|v| v.starts_with(b"SiiN") || fmt::bsii::looks(v)) {
             return Some((Layer::Scsc, v));
         }
+    }
+    if let Some(v) = fmt::bloons::open(data) {
+        return Some((Layer::Bloons, v));
     }
     if data.starts_with(&[0x1F, 0x8B]) {
         if let Ok(v) = gunzip(data) {
@@ -4197,6 +4211,8 @@ mod tests {
     fn rpg_maker_mz() { roundtrip(&[Layer::RpgMzZlib]); }
     #[test]
     fn gzip() { roundtrip(&[Layer::Gzip]); }
+    #[test]
+    fn bloons() { roundtrip(&[Layer::Bloons]); }
     #[test]
     fn padded_gzip() {
         roundtrip(&[Layer::PaddedGzip(4096)]);

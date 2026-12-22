@@ -747,6 +747,544 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# data/games, indies 9
+
+<name>.dat (one file per slot) from <install folder>\\Data\\SaveGames. Each hero's experience, character points and power levels. Close the game first.
+= <oyun klasörü>\Data\SaveGames içindeki <name>.dat (slot başına bir dosya). Her kahramanın deneyimi, karakter puanı ve güç seviyeleri. Önce oyunu kapat.
+
+<name>.sav (one file per slot) from %APPDATA%\\Tropico 4\\users. The treasury and the Swiss bank account. Close the game first.
+= %APPDATA%\Tropico 4\users içindeki <name>.sav (slot başına bir dosya). Hazine ve İsviçre banka hesabı. Önce oyunu kapat.
+
+Bard
+= Ozan
+
+Best condition
+= En iyi durum
+
+Character points
+= Karakter puanı
+
+Combat skill
+= Savaş yeteneği
+
+Fire tributes
+= Ateş haraçları
+
+Game screen: each hero's experience, character points and power levels
+= Oyun ekranı: her kahramanın deneyimi, karakter puanı ve güç seviyeleri
+
+Game screen: fire tributes and the difficulty
+= Oyun ekranı: ateş haraçları ve zorluk
+
+Game screen: gold, and how many minions you can lead at once
+= Oyun ekranı: altın ve aynı anda yönetebileceğin köle sayısı
+
+Game screen: money, and the condition, fuel and stats of the truck and its guns
+= Oyun ekranı: para, kamyonun ve silahlarının durumu, yakıtı ve özellikleri
+
+Game screen: silver, experience, health and mana
+= Oyun ekranı: gümüş, deneyim, sağlık ve mana
+
+Game screen: the gold in the tower
+= Oyun ekranı: kuledeki altın
+
+Game screen: the mage's mana, skills and experience, and the people and stores of the towns
+= Oyun ekranı: büyücünün manası, yetenekleri ve deneyimi, kasabaların nüfusu ve stokları
+
+Game screen: the scenes you can play, on normal and on hard, and your high scores
+= Oyun ekranı: normal ve zor modda oynayabileceğin sahneler ve yüksek skorların
+
+Game screen: the treasury and the Swiss bank account
+= Oyun ekranı: hazine ve İsviçre banka hesabı
+
+Handling
+= Yol tutuşu
+
+High score on hard
+= Zor modda yüksek skor
+
+Magic skill
+= Büyü yeteneği
+
+Most minions
+= En fazla köle
+
+Prosperity
+= Refah
+
+RU0000 (one file per slot) from %LOCALAPPDATA%\\inXile entertainment\\The Bard's Tale\\Saved Games. Silver, experience, health and mana. Close the game first.
+= %LOCALAPPDATA%\inXile entertainment\The Bard's Tale\Saved Games içindeki RU0000 (slot başına bir dosya). Gümüş, deneyim, sağlık ve mana. Önce oyunu kapat.
+
+Rate of fire
+= Atış hızı
+
+Scenes
+= Sahneler
+
+School rank
+= Okul rütbesi
+
+Swiss bank account
+= İsviçre banka hesabı
+
+Torque
+= Tork
+
+Towns
+= Kasabalar
+
+Truck parts and guns
+= Kamyon parçaları ve silahları
+
+Unlocked on hard
+= Zor modda açık
+
+auto.sav.sav from %APPDATA%\\Doublefine\\BrutalLegend\\<account>. The fire tributes to spend at the Motor Forge, and the difficulty. Close the game first.
+= %APPDATA%\Doublefine\BrutalLegend\<account> içindeki auto.sav.sav. Motor Forge'da harcanacak ateş haraçları ve zorluk. Önce oyunu kapat.
+
+currentmap.xml from <install folder>\\data\\profiles. Money, and the condition, fuel and stats of the truck and its guns. Close the game first.
+= <oyun klasörü>\data\profiles içindeki currentmap.xml. Para, kamyonun ve silahlarının durumu, yakıtı ve özellikleri. Önce oyunu kapat.
+
+dynscene_server.xml from <install folder>\\data\\profiles. The mage's mana, skills and experience, and the people and stores of the towns. Close the game first.
+= <oyun klasörü>\data\profiles içindeki dynscene_server.xml. Büyücünün manası, yetenekleri ve deneyimi, kasabaların nüfusu ve stokları. Önce oyunu kapat.
+
+savedata.vfs from Documents\\My Games\\HotlineMiami2. The scenes you can play, on normal and on hard, and your high scores. Close the game first.
+= Documents\My Games\HotlineMiami2 içindeki savedata.vfs. Normal ve zor modda oynayabileceğin sahneler ve yüksek skorların. Önce oyunu kapat.
+
+savelist0000_game.bin (one file per slot) from Steam\\userdata\\<account>\\460120\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= Steam\userdata\<account>\460120\remote içindeki savelist0000_game.bin (slot başına bir dosya). Krediler ve her karakterin seviyesi, deneyimi, CP ve SP değerleri. Önce oyunu kapat.
+
+savelist0000_game.bin (one file per slot) from Steam\\userdata\\<account>\\774511\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= Steam\userdata\<account>\774511\remote içindeki savelist0000_game.bin (slot başına bir dosya). Krediler ve her karakterin seviyesi, deneyimi, CP ve SP değerleri. Önce oyunu kapat.
+
+slot1.osg (one file per slot) from Documents\\My Games\\Overlord II. The gold in the tower. Close the game first.
+= Documents\My Games\Overlord II içindeki slot1.osg (slot başına bir dosya). Kuledeki altın. Önce oyunu kapat.
+
+slot1.osg.tzf (one file per slot) from Documents\\Overlord. Gold, and how many minions you can lead at once. Close the game first.
+= Documents\Overlord içindeki slot1.osg.tzf (slot başına bir dosya). Altın ve aynı anda yönetebileceğin köle sayısı. Önce oyunu kapat.
+
+# data/games, indies 8
+
+*.profile (one file per profile) from Documents\\Gamepires\\GasGuzzlersCombatCarnage\\Profiles. Money, sponsor level and the upgrades of every car. Close the game first.
+= Documents\Gamepires\GasGuzzlersCombatCarnage\Profiles içindeki *.profile (profil başına bir dosya). Para, sponsor seviyesi ve her arabanın geliştirmeleri. Önce oyunu kapat.
+
+Act 2 open
+= 2. perde açık
+
+Act 3 open
+= 3. perde açık
+
+Act 4 open
+= 4. perde açık
+
+American missions
+= Amerikan görevleri
+
+Apothecary
+= Eczacı
+
+Assistant coaches
+= Yardımcı koçlar
+
+Bandages
+= Bandajlar
+
+Bans
+= Yasaklamalar
+
+Bell Mage
+= Bell Mage
+
+Bird Mage
+= Bird Mage
+
+Bread
+= Ekmek
+
+Bucket
+= Kova
+
+Campanelli
+= Campanelli
+
+Cannula refills
+= Kanül dolumları
+
+Cheerleaders
+= Amigo kızlar
+
+Co-op
+= Eşli
+
+Coins to throw
+= Atılacak madeni paralar
+
+Collectibles.sav, StoryProgression.sav from AppData\\Local\\Hangar 13 Games\\Mafia The Old Country\\SaveGames\\<account>. Dinari, and the bandages, grenades and ammo you carry. Close the game first.
+= AppData\Local\Hangar 13 Games\Mafia The Old Country\SaveGames\<account> içindeki Collectibles.sav, StoryProgression.sav. Dinari ile yanındaki bandajlar, el bombaları ve mermiler. Önce oyunu kapat.
+
+Concentration
+= Konsantrasyon
+
+Dinari
+= Dinari
+
+Explore mode
+= Keşif modu
+
+Extra hands
+= Ek eller
+
+FalconSave.106.sav from AppData\\Local\\Falcon\\Saved\\SaveGames or Steam\\userdata\\<account>\\996580\\remote\\Falcon\\Saved\\SaveGames. The lives in each of the three games. Close the game first.
+= AppData\Local\Falcon\Saved\SaveGames ya da Steam\userdata\<account>\996580\remote\Falcon\Saved\SaveGames içindeki FalconSave.106.sav. Üç oyunun her birindeki canlar. Önce oyunu kapat.
+
+Fan factor
+= Taraftar etkeni
+
+Flare gun shots
+= İşaret tabancası atışları
+
+Flute Mage
+= Flute Mage
+
+Game screen: credits, and each character's level, experience, HP and SP
+= Oyun ekranı: krediler ve her karakterin seviyesi, deneyimi, CP ve SP değerleri
+
+Game screen: dinari, and the bandages, grenades and ammo you carry
+= Oyun ekranı: dinari ile yanındaki bandajlar, el bombaları ve mermiler
+
+Game screen: each champion's health, energy, food, stats and skills
+= Oyun ekranı: her kahramanın sağlığı, enerjisi, yiyeceği, nitelikleri ve yetenekleri
+
+Game screen: each character's level, experience, HP and SP
+= Oyun ekranı: her karakterin seviyesi, deneyimi, CP ve SP değerleri
+
+Game screen: essence, green crystals and health in every slot
+= Oyun ekranı: her yuvadaki öz, yeşil kristaller ve sağlık
+
+Game screen: gold, upgrades and the rank of every wizard
+= Oyun ekranı: altın, geliştirmeler ve her büyücünün rütbesi
+
+Game screen: health, and the counters behind the results and achievements
+= Oyun ekranı: sağlık ile sonuç ve başarım sayaçları
+
+Game screen: money and the main character's rank, experience, health and stats
+= Oyun ekranı: para ile ana karakterin rütbesi, deneyimi, sağlığı ve nitelikleri
+
+Game screen: money, gold bars, level, experience and skill points
+= Oyun ekranı: para, altın külçeleri, seviye, deneyim ve yetenek puanları
+
+Game screen: money, sponsor level and the upgrades of every car
+= Oyun ekranı: para, sponsor seviyesi ve her arabanın geliştirmeleri
+
+Game screen: monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab
+= Oyun ekranı: maymun parası, jetonlar, rütbe, kule deneyimi, özel ajanlar, özel binalar ve maymun laboratuvarı
+
+Game screen: points, acts, costumes and the finds in every level
+= Oyun ekranı: puanlar, perdeler, kostümler ve her bölümde bulunanlar
+
+Game screen: skill stars, skills, planes and solo missions
+= Oyun ekranı: yıldızlar, yetenekler, uçaklar ve tek kişilik görevler
+
+Game screen: team coins, and the coins, tools and experience of every player
+= Oyun ekranı: takım paraları ve her oyuncunun paraları, aletleri ve deneyimi
+
+Game screen: the lives in each of the three games
+= Oyun ekranı: üç oyunun her birindeki canlar
+
+Game screen: the money and the food in stock on every day
+= Oyun ekranı: her günün parası ve yiyecek stoku
+
+Game screen: the money, staff and players of your offline teams
+= Oyun ekranı: çevrimdışı takımlarının parası, personeli ve oyuncuları
+
+Gold gain
+= Altın kazancı
+
+Grapples escaped
+= Kurtulunan yakalamalar
+
+Green crystals
+= Yeşil kristaller
+
+Guile
+= Kurnazlık
+
+Gym
+= Spor salonu
+
+HP without equipment
+= Ekipmansız CP
+
+Hand fan
+= El yelpazesi
+
+Hatty
+= Hatty
+
+Health regeneration
+= Can yenilenmesi
+
+Heavy weapons
+= Ağır silahlar
+
+In use
+= Kullanımda
+
+Key Mage
+= Key Mage
+
+Knife
+= Bıçak
+
+Light weapons
+= Hafif silahlar
+
+Lives (slot 1)
+= Canlar (yuva 1)
+
+Lives (slot 2)
+= Canlar (yuva 2)
+
+Lives (slot 3)
+= Canlar (yuva 3)
+
+Local battle, solo
+= Yerel savaş, tek kişi
+
+Local battle, two players
+= Yerel savaş, iki kişi
+
+Long weapon
+= Uzun namlulu silah
+
+Ludwig
+= Ludwig
+
+Main character
+= Ana karakter
+
+Man of Honor
+= Man of Honor
+
+Management.db from Documents\\BloodBowl2. The money, staff and players of your offline teams. Close the game first.
+= Documents\BloodBowl2 içindeki Management.db. Çevrimdışı takımlarının parası, personeli ve oyuncuları. Önce oyunu kapat.
+
+Matches to miss
+= Kaçıracağı maçlar
+
+Michael 1
+= Michael 1
+
+Michael 2
+= Michael 2
+
+Michael 3
+= Michael 3
+
+Michael 4
+= Michael 4
+
+Michael 5
+= Michael 5
+
+Monkey money
+= Maymun parası
+
+Moon Mage
+= Moon Mage
+
+MySaveData.save from AppData\\LocalLow\\All in! Games\\Red Wings_ American Aces. Skill stars, skills, planes and solo missions. Close the game first.
+= AppData\LocalLow\All in! Games\Red Wings_ American Aces içindeki MySaveData.save. Yıldızlar, yetenekler, uçaklar ve tek kişilik görevler. Önce oyunu kapat.
+
+Number
+= Numara
+
+Objects thrown
+= Atılan nesneler
+
+Pickup radius
+= Toplama yarıçapı
+
+Pins
+= Sabitlemeler
+
+Pistol shots
+= Tabanca atışları
+
+Planes
+= Uçaklar
+
+Plant Mage
+= Plant Mage
+
+PlayerProfile00.sav from AppData\\Local\\Daedalic Entertainment GmbH\\Caravan. Money and the main character's rank, experience, health and stats. Close the game first.
+= AppData\Local\Daedalic Entertainment GmbH\Caravan içindeki PlayerProfile00.sav. Para ile ana karakterin rütbesi, deneyimi, sağlığı ve nitelikleri. Önce oyunu kapat.
+
+PlayerSaveFile_1.json (one file per slot) from AppData\\LocalLow\\Eat Pant Games\\Teeto. Points, acts, costumes and the finds in every level. Close the game first.
+= AppData\LocalLow\Eat Pant Games\Teeto içindeki PlayerSaveFile_1.json (slot başına bir dosya). Puanlar, perdeler, kostümler ve her bölümde bulunanlar. Önce oyunu kapat.
+
+Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab. Close the game first.
+= Steam\userdata\<account>\306020\local\Data\Docs içindeki Profile.save. Maymun parası, jetonlar, rütbe, kule deneyimi, özel ajanlar, özel binalar ve maymun laboratuvarı. Önce oyunu kapat.
+
+Rank experience
+= Rütbe deneyimi
+
+Reach
+= Erişim
+
+Reginald
+= Reginald
+
+Retail_*.sav (one file per run) from AppData\\Local\\RetailHell\\Saved\\SaveGames\\Runs. The money and the food in stock on every day. Close the game first.
+= AppData\Local\RetailHell\Saved\SaveGames\Runs içindeki Retail_*.sav (her oynanış için bir dosya). Her günün parası ve yiyecek stoku. Önce oyunu kapat.
+
+Revive speed
+= Canlandırma hızı
+
+Revive zone size
+= Canlandırma alanı boyutu
+
+Revives
+= Canlanmalar
+
+Sausages
+= Sosisler
+
+SaveFile.es3 from AppData\\LocalLow\\BoltBlasterGames\\TheSpellBrigade. Gold, upgrades and the rank of every wizard. Close the game first.
+= AppData\LocalLow\BoltBlasterGames\TheSpellBrigade içindeki SaveFile.es3. Altın, geliştirmeler ve her büyücünün rütbesi. Önce oyunu kapat.
+
+SaveGame.sav from AppData\\Local\\Townfall\\Saved\\SaveGames. Health, and the counters behind the results and achievements. Close the game first.
+= AppData\Local\Townfall\Saved\SaveGames içindeki SaveGame.sav. Sağlık ile sonuç ve başarım sayaçları. Önce oyunu kapat.
+
+Set by the chapter
+= Bölümün belirlediği
+
+Shotgun shots
+= Pompalı tüfek atışları
+
+Skills (co-op)
+= Yetenekler (eşli)
+
+Skills (solo)
+= Yetenekler (tek kişi)
+
+Special agents
+= Özel ajanlar
+
+Specialty buildings
+= Özel binalar
+
+Speed experience
+= Hız deneyimi
+
+Spyro 2: Ripto's Rage!
+= Spyro 2: Ripto's Rage!
+
+Spyro the Dragon
+= Spyro the Dragon
+
+Spyro: Year of the Dragon
+= Spyro: Year of the Dragon
+
+Stadium level
+= Stadyum seviyesi
+
+Star Mage
+= Star Mage
+
+Star player points
+= Yıldız oyuncu puanı
+
+Stars to spend
+= Harcanacak yıldızlar
+
+Sun Mage
+= Sun Mage
+
+Team coins
+= Takım paraları
+
+This playthrough
+= Bu oynanış
+
+Times spotted
+= Fark edilme sayısı
+
+Tower experience
+= Kule deneyimi
+
+Triple Alliance missions
+= Üçlü İttifak görevleri
+
+Triple Entente missions
+= Üçlü İtilaf görevleri
+
+Vampire Mage
+= Vampire Mage
+
+Vionite 1
+= Vionite 1
+
+Vionite 2
+= Vionite 2
+
+Vionite 3
+= Vionite 3
+
+Vionite 4
+= Vionite 4
+
+Vionite 5
+= Vionite 5
+
+Vionite 6
+= Vionite 6
+
+Vionite 7
+= Vionite 7
+
+Water magic
+= Su büyüsü
+
+Weapon levels
+= Silah seviyeleri
+
+Whetstones
+= Bileme taşları
+
+Window damage
+= Pencere hasarı
+
+Wizard King
+= Wizard King
+
+Your players
+= Oyuncuların
+
+Your teams
+= Takımların
+
+data0000.sav (one file per slot) from Steam\\userdata\\<account>\\351710\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= Steam\userdata\<account>\351710\remote içindeki data0000.sav (slot başına bir dosya). Krediler ve her karakterin seviyesi, deneyimi, CP ve SP değerleri. Önce oyunu kapat.
+
+data0000.sav (one file per slot) from Steam\\userdata\\<account>\\353270\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= Steam\userdata\<account>\353270\remote içindeki data0000.sav (slot başına bir dosya). Krediler ve her karakterin seviyesi, deneyimi, CP ve SP değerleri. Önce oyunu kapat.
+
+data0000.sav (one file per slot) from Steam\\userdata\\<account>\\571530\\remote. Each character's level, experience, HP and SP. Close the game first.
+= Steam\userdata\<account>\571530\remote içindeki data0000.sav (slot başına bir dosya). Her karakterin seviyesi, deneyimi, CP ve SP değerleri. Önce oyunu kapat.
+
+flow.sav from AppData\\Local\\SM2\\Saved\\SaveGames. Essence, green crystals and health in every slot. Close the game first.
+= AppData\Local\SM2\Saved\SaveGames içindeki flow.sav. Her yuvadaki öz, yeşil kristaller ve sağlık. Önce oyunu kapat.
+
+save.json from AppData\\LocalLow\\LightTriadGames\\SHRED A BILLION. Money, gold bars, level, experience and skill points. Close the game first.
+= AppData\LocalLow\LightTriadGames\SHRED A BILLION içindeki save.json. Para, altın külçeleri, seviye, deneyim ve yetenek puanları. Önce oyunu kapat.
+
+savegame01.sav (one file per slot) from Documents\\Almost Human\\Legend of Grimrock 2. Each champion's health, energy, food, stats and skills. Close the game first.
+= Documents\Almost Human\Legend of Grimrock 2 içindeki savegame01.sav (slot başına bir dosya). Her kahramanın sağlığı, enerjisi, yiyeceği, nitelikleri ve yetenekleri. Önce oyunu kapat.
+
+w1.json (one file per world) from AppData\\LocalLow\\PattezGames\\How They Built the Pyramids\\Saves\\Worlds. Team coins, and the coins, tools and experience of every player. Close the game first.
+= AppData\LocalLow\PattezGames\How They Built the Pyramids\Saves\Worlds içindeki w1.json (her dünya için bir dosya). Takım paraları ve her oyuncunun paraları, aletleri ve deneyimi. Önce oyunu kapat.
+
 # data/games, indies 7
 
 0SGP.save from Documents\\Alawar\\WallWorld\\Saves. Dust and keys. Close the game first.

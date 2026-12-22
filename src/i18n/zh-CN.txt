@@ -747,6 +747,544 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# data/games, indies 9
+
+<name>.dat (one file per slot) from <install folder>\\Data\\SaveGames. Each hero's experience, character points and power levels. Close the game first.
+= <游戏安装文件夹>\Data\SaveGames 中的 <name>.dat（每个存档位一个文件）。每位英雄的经验、角色点数和能力等级。请先关闭游戏。
+
+<name>.sav (one file per slot) from %APPDATA%\\Tropico 4\\users. The treasury and the Swiss bank account. Close the game first.
+= %APPDATA%\Tropico 4\users 中的 <name>.sav（每个存档位一个文件）。国库和瑞士银行账户。请先关闭游戏。
+
+Bard
+= 吟游诗人
+
+Best condition
+= 最佳状态
+
+Character points
+= 角色点数
+
+Combat skill
+= 战斗技能
+
+Fire tributes
+= 火焰贡品
+
+Game screen: each hero's experience, character points and power levels
+= 游戏界面：每位英雄的经验、角色点数和能力等级
+
+Game screen: fire tributes and the difficulty
+= 游戏界面：火焰贡品和难度
+
+Game screen: gold, and how many minions you can lead at once
+= 游戏界面：金币，以及可同时带领的仆从数量
+
+Game screen: money, and the condition, fuel and stats of the truck and its guns
+= 游戏界面：金钱，以及卡车和武器的状态、燃料和属性
+
+Game screen: silver, experience, health and mana
+= 游戏界面：银币、经验、生命值和法力
+
+Game screen: the gold in the tower
+= 游戏界面：塔中的金币
+
+Game screen: the mage's mana, skills and experience, and the people and stores of the towns
+= 游戏界面：法师的法力、技能和经验，以及城镇的人口和库存
+
+Game screen: the scenes you can play, on normal and on hard, and your high scores
+= 游戏界面：普通和困难模式下可玩的场景，以及你的最高分
+
+Game screen: the treasury and the Swiss bank account
+= 游戏界面：国库和瑞士银行账户
+
+Handling
+= 操控
+
+High score on hard
+= 困难模式最高分
+
+Magic skill
+= 魔法技能
+
+Most minions
+= 仆从上限
+
+Prosperity
+= 繁荣度
+
+RU0000 (one file per slot) from %LOCALAPPDATA%\\inXile entertainment\\The Bard's Tale\\Saved Games. Silver, experience, health and mana. Close the game first.
+= %LOCALAPPDATA%\inXile entertainment\The Bard's Tale\Saved Games 中的 RU0000（每个存档位一个文件）。银币、经验、生命值和法力。请先关闭游戏。
+
+Rate of fire
+= 射速
+
+Scenes
+= 场景
+
+School rank
+= 学派等级
+
+Swiss bank account
+= 瑞士银行账户
+
+Torque
+= 扭矩
+
+Towns
+= 城镇
+
+Truck parts and guns
+= 卡车部件和武器
+
+Unlocked on hard
+= 困难模式已解锁
+
+auto.sav.sav from %APPDATA%\\Doublefine\\BrutalLegend\\<account>. The fire tributes to spend at the Motor Forge, and the difficulty. Close the game first.
+= %APPDATA%\Doublefine\BrutalLegend\<account> 中的 auto.sav.sav。可在Motor Forge花费的火焰贡品，以及难度。请先关闭游戏。
+
+currentmap.xml from <install folder>\\data\\profiles. Money, and the condition, fuel and stats of the truck and its guns. Close the game first.
+= <游戏安装文件夹>\data\profiles 中的 currentmap.xml。金钱，以及卡车和武器的状态、燃料和属性。请先关闭游戏。
+
+dynscene_server.xml from <install folder>\\data\\profiles. The mage's mana, skills and experience, and the people and stores of the towns. Close the game first.
+= <游戏安装文件夹>\data\profiles 中的 dynscene_server.xml。法师的法力、技能和经验，以及城镇的人口和库存。请先关闭游戏。
+
+savedata.vfs from Documents\\My Games\\HotlineMiami2. The scenes you can play, on normal and on hard, and your high scores. Close the game first.
+= Documents\My Games\HotlineMiami2 中的 savedata.vfs。普通和困难模式下可玩的场景，以及你的最高分。请先关闭游戏。
+
+savelist0000_game.bin (one file per slot) from Steam\\userdata\\<account>\\460120\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= Steam\userdata\<account>\460120\remote 中的 savelist0000_game.bin（每个存档位一个文件）。点数，以及每个角色的等级、经验、HP和SP。请先关闭游戏。
+
+savelist0000_game.bin (one file per slot) from Steam\\userdata\\<account>\\774511\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= Steam\userdata\<account>\774511\remote 中的 savelist0000_game.bin（每个存档位一个文件）。点数，以及每个角色的等级、经验、HP和SP。请先关闭游戏。
+
+slot1.osg (one file per slot) from Documents\\My Games\\Overlord II. The gold in the tower. Close the game first.
+= Documents\My Games\Overlord II 中的 slot1.osg（每个存档位一个文件）。塔中的金币。请先关闭游戏。
+
+slot1.osg.tzf (one file per slot) from Documents\\Overlord. Gold, and how many minions you can lead at once. Close the game first.
+= Documents\Overlord 中的 slot1.osg.tzf（每个存档位一个文件）。金币，以及可同时带领的仆从数量。请先关闭游戏。
+
+# data/games, indies 8
+
+*.profile (one file per profile) from Documents\\Gamepires\\GasGuzzlersCombatCarnage\\Profiles. Money, sponsor level and the upgrades of every car. Close the game first.
+= Documents\Gamepires\GasGuzzlersCombatCarnage\Profiles 中的 *.profile（每个档案一个文件）。金钱、赞助等级和每辆车的升级。请先关闭游戏。
+
+Act 2 open
+= 第2幕已开放
+
+Act 3 open
+= 第3幕已开放
+
+Act 4 open
+= 第4幕已开放
+
+American missions
+= 美国任务
+
+Apothecary
+= 药剂师
+
+Assistant coaches
+= 助理教练
+
+Bandages
+= 绷带
+
+Bans
+= 禁用次数
+
+Bell Mage
+= Bell Mage
+
+Bird Mage
+= Bird Mage
+
+Bread
+= 面包
+
+Bucket
+= 水桶
+
+Campanelli
+= Campanelli
+
+Cannula refills
+= 套管补充次数
+
+Cheerleaders
+= 啦啦队员
+
+Co-op
+= 合作
+
+Coins to throw
+= 投掷用硬币
+
+Collectibles.sav, StoryProgression.sav from AppData\\Local\\Hangar 13 Games\\Mafia The Old Country\\SaveGames\\<account>. Dinari, and the bandages, grenades and ammo you carry. Close the game first.
+= AppData\Local\Hangar 13 Games\Mafia The Old Country\SaveGames\<account> 中的 Collectibles.sav, StoryProgression.sav。第纳里，以及携带的绷带、手榴弹和弹药。请先关闭游戏。
+
+Concentration
+= 专注
+
+Dinari
+= Dinari
+
+Explore mode
+= 探索模式
+
+Extra hands
+= 额外的手
+
+FalconSave.106.sav from AppData\\Local\\Falcon\\Saved\\SaveGames or Steam\\userdata\\<account>\\996580\\remote\\Falcon\\Saved\\SaveGames. The lives in each of the three games. Close the game first.
+= AppData\Local\Falcon\Saved\SaveGames或Steam\userdata\<account>\996580\remote\Falcon\Saved\SaveGames 中的 FalconSave.106.sav。三部游戏各自的生命数。请先关闭游戏。
+
+Fan factor
+= 球迷指数
+
+Flare gun shots
+= 信号枪射击次数
+
+Flute Mage
+= Flute Mage
+
+Game screen: credits, and each character's level, experience, HP and SP
+= 游戏界面：点数，以及每个角色的等级、经验、HP和SP
+
+Game screen: dinari, and the bandages, grenades and ammo you carry
+= 游戏界面：第纳里，以及携带的绷带、手榴弹和弹药
+
+Game screen: each champion's health, energy, food, stats and skills
+= 游戏界面：每位勇士的生命、能量、食物、属性和技能
+
+Game screen: each character's level, experience, HP and SP
+= 游戏界面：每个角色的等级、经验、HP和SP
+
+Game screen: essence, green crystals and health in every slot
+= 游戏界面：每个存档位的精华、绿色水晶和生命
+
+Game screen: gold, upgrades and the rank of every wizard
+= 游戏界面：金币、升级和每位巫师的等级
+
+Game screen: health, and the counters behind the results and achievements
+= 游戏界面：生命，以及结算和成就所用的计数
+
+Game screen: money and the main character's rank, experience, health and stats
+= 游戏界面：金钱，以及主角的等级、经验、生命和属性
+
+Game screen: money, gold bars, level, experience and skill points
+= 游戏界面：金钱、金条、等级、经验和技能点
+
+Game screen: money, sponsor level and the upgrades of every car
+= 游戏界面：金钱、赞助等级和每辆车的升级
+
+Game screen: monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab
+= 游戏界面：猴子货币、代币、等级、塔经验、特工、特殊建筑和猴子实验室
+
+Game screen: points, acts, costumes and the finds in every level
+= 游戏界面：分数、幕、服装和每个关卡的收集物
+
+Game screen: skill stars, skills, planes and solo missions
+= 游戏界面：星星、技能、飞机和单人任务
+
+Game screen: team coins, and the coins, tools and experience of every player
+= 游戏界面：队伍金币，以及每位玩家的金币、工具和经验
+
+Game screen: the lives in each of the three games
+= 游戏界面：三部游戏各自的生命数
+
+Game screen: the money and the food in stock on every day
+= 游戏界面：每一天的金钱和食品库存
+
+Game screen: the money, staff and players of your offline teams
+= 游戏界面：你的离线球队的金钱、工作人员和球员
+
+Gold gain
+= 金币获取
+
+Grapples escaped
+= 挣脱擒抱次数
+
+Green crystals
+= 绿色水晶
+
+Guile
+= 狡黠
+
+Gym
+= 健身
+
+HP without equipment
+= 无装备时的HP
+
+Hand fan
+= 手扇
+
+Hatty
+= Hatty
+
+Health regeneration
+= 生命恢复
+
+Heavy weapons
+= 重型武器
+
+In use
+= 使用中
+
+Key Mage
+= Key Mage
+
+Knife
+= 刀
+
+Light weapons
+= 轻型武器
+
+Lives (slot 1)
+= 生命（存档位1）
+
+Lives (slot 2)
+= 生命（存档位2）
+
+Lives (slot 3)
+= 生命（存档位3）
+
+Local battle, solo
+= 本地战斗，单人
+
+Local battle, two players
+= 本地战斗，双人
+
+Long weapon
+= 长枪
+
+Ludwig
+= Ludwig
+
+Main character
+= 主角
+
+Man of Honor
+= Man of Honor
+
+Management.db from Documents\\BloodBowl2. The money, staff and players of your offline teams. Close the game first.
+= Documents\BloodBowl2 中的 Management.db。你的离线球队的金钱、工作人员和球员。请先关闭游戏。
+
+Matches to miss
+= 需缺席的比赛
+
+Michael 1
+= Michael 1
+
+Michael 2
+= Michael 2
+
+Michael 3
+= Michael 3
+
+Michael 4
+= Michael 4
+
+Michael 5
+= Michael 5
+
+Monkey money
+= 猴子货币
+
+Moon Mage
+= Moon Mage
+
+MySaveData.save from AppData\\LocalLow\\All in! Games\\Red Wings_ American Aces. Skill stars, skills, planes and solo missions. Close the game first.
+= AppData\LocalLow\All in! Games\Red Wings_ American Aces 中的 MySaveData.save。星星、技能、飞机和单人任务。请先关闭游戏。
+
+Number
+= 号码
+
+Objects thrown
+= 投掷物品次数
+
+Pickup radius
+= 拾取范围
+
+Pins
+= 锁定次数
+
+Pistol shots
+= 手枪射击次数
+
+Planes
+= 飞机
+
+Plant Mage
+= Plant Mage
+
+PlayerProfile00.sav from AppData\\Local\\Daedalic Entertainment GmbH\\Caravan. Money and the main character's rank, experience, health and stats. Close the game first.
+= AppData\Local\Daedalic Entertainment GmbH\Caravan 中的 PlayerProfile00.sav。金钱，以及主角的等级、经验、生命和属性。请先关闭游戏。
+
+PlayerSaveFile_1.json (one file per slot) from AppData\\LocalLow\\Eat Pant Games\\Teeto. Points, acts, costumes and the finds in every level. Close the game first.
+= AppData\LocalLow\Eat Pant Games\Teeto 中的 PlayerSaveFile_1.json（每个存档位一个文件）。分数、幕、服装和每个关卡的收集物。请先关闭游戏。
+
+Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab. Close the game first.
+= Steam\userdata\<account>\306020\local\Data\Docs 中的 Profile.save。猴子货币、代币、等级、塔经验、特工、特殊建筑和猴子实验室。请先关闭游戏。
+
+Rank experience
+= 等级经验
+
+Reach
+= 触及范围
+
+Reginald
+= Reginald
+
+Retail_*.sav (one file per run) from AppData\\Local\\RetailHell\\Saved\\SaveGames\\Runs. The money and the food in stock on every day. Close the game first.
+= AppData\Local\RetailHell\Saved\SaveGames\Runs 中的 Retail_*.sav（每局一个文件）。每一天的金钱和食品库存。请先关闭游戏。
+
+Revive speed
+= 复活速度
+
+Revive zone size
+= 复活区大小
+
+Revives
+= 复活次数
+
+Sausages
+= 香肠
+
+SaveFile.es3 from AppData\\LocalLow\\BoltBlasterGames\\TheSpellBrigade. Gold, upgrades and the rank of every wizard. Close the game first.
+= AppData\LocalLow\BoltBlasterGames\TheSpellBrigade 中的 SaveFile.es3。金币、升级和每位巫师的等级。请先关闭游戏。
+
+SaveGame.sav from AppData\\Local\\Townfall\\Saved\\SaveGames. Health, and the counters behind the results and achievements. Close the game first.
+= AppData\Local\Townfall\Saved\SaveGames 中的 SaveGame.sav。生命，以及结算和成就所用的计数。请先关闭游戏。
+
+Set by the chapter
+= 由章节设定
+
+Shotgun shots
+= 霰弹枪射击次数
+
+Skills (co-op)
+= 技能（合作）
+
+Skills (solo)
+= 技能（单人）
+
+Special agents
+= 特工
+
+Specialty buildings
+= 特殊建筑
+
+Speed experience
+= 速度经验
+
+Spyro 2: Ripto's Rage!
+= Spyro 2: Ripto's Rage!
+
+Spyro the Dragon
+= Spyro the Dragon
+
+Spyro: Year of the Dragon
+= Spyro: Year of the Dragon
+
+Stadium level
+= 球场等级
+
+Star Mage
+= Star Mage
+
+Star player points
+= 明星球员点数
+
+Stars to spend
+= 可用星星
+
+Sun Mage
+= Sun Mage
+
+Team coins
+= 队伍金币
+
+This playthrough
+= 本周目
+
+Times spotted
+= 被发现次数
+
+Tower experience
+= 塔经验
+
+Triple Alliance missions
+= 三国同盟任务
+
+Triple Entente missions
+= 三国协约任务
+
+Vampire Mage
+= Vampire Mage
+
+Vionite 1
+= Vionite 1
+
+Vionite 2
+= Vionite 2
+
+Vionite 3
+= Vionite 3
+
+Vionite 4
+= Vionite 4
+
+Vionite 5
+= Vionite 5
+
+Vionite 6
+= Vionite 6
+
+Vionite 7
+= Vionite 7
+
+Water magic
+= 水魔法
+
+Weapon levels
+= 武器等级
+
+Whetstones
+= 磨刀石
+
+Window damage
+= 窗户损坏
+
+Wizard King
+= Wizard King
+
+Your players
+= 你的球员
+
+Your teams
+= 你的球队
+
+data0000.sav (one file per slot) from Steam\\userdata\\<account>\\351710\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= Steam\userdata\<account>\351710\remote 中的 data0000.sav（每个存档位一个文件）。点数，以及每个角色的等级、经验、HP和SP。请先关闭游戏。
+
+data0000.sav (one file per slot) from Steam\\userdata\\<account>\\353270\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= Steam\userdata\<account>\353270\remote 中的 data0000.sav（每个存档位一个文件）。点数，以及每个角色的等级、经验、HP和SP。请先关闭游戏。
+
+data0000.sav (one file per slot) from Steam\\userdata\\<account>\\571530\\remote. Each character's level, experience, HP and SP. Close the game first.
+= Steam\userdata\<account>\571530\remote 中的 data0000.sav（每个存档位一个文件）。每个角色的等级、经验、HP和SP。请先关闭游戏。
+
+flow.sav from AppData\\Local\\SM2\\Saved\\SaveGames. Essence, green crystals and health in every slot. Close the game first.
+= AppData\Local\SM2\Saved\SaveGames 中的 flow.sav。每个存档位的精华、绿色水晶和生命。请先关闭游戏。
+
+save.json from AppData\\LocalLow\\LightTriadGames\\SHRED A BILLION. Money, gold bars, level, experience and skill points. Close the game first.
+= AppData\LocalLow\LightTriadGames\SHRED A BILLION 中的 save.json。金钱、金条、等级、经验和技能点。请先关闭游戏。
+
+savegame01.sav (one file per slot) from Documents\\Almost Human\\Legend of Grimrock 2. Each champion's health, energy, food, stats and skills. Close the game first.
+= Documents\Almost Human\Legend of Grimrock 2 中的 savegame01.sav（每个存档位一个文件）。每位勇士的生命、能量、食物、属性和技能。请先关闭游戏。
+
+w1.json (one file per world) from AppData\\LocalLow\\PattezGames\\How They Built the Pyramids\\Saves\\Worlds. Team coins, and the coins, tools and experience of every player. Close the game first.
+= AppData\LocalLow\PattezGames\How They Built the Pyramids\Saves\Worlds 中的 w1.json（每个世界一个文件）。队伍金币，以及每位玩家的金币、工具和经验。请先关闭游戏。
+
 # data/games, indies 7
 
 0SGP.save from Documents\\Alawar\\WallWorld\\Saves. Dust and keys. Close the game first.

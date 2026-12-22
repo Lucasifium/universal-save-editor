@@ -747,6 +747,544 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+# data/games, indies 9
+
+<name>.dat (one file per slot) from <install folder>\\Data\\SaveGames. Each hero's experience, character points and power levels. Close the game first.
+= <name>.dat (un fichier par emplacement) dans <dossier du jeu>\Data\SaveGames. Expérience, points de personnage et niveaux de pouvoir de chaque héros. Fermez d'abord le jeu.
+
+<name>.sav (one file per slot) from %APPDATA%\\Tropico 4\\users. The treasury and the Swiss bank account. Close the game first.
+= <name>.sav (un fichier par emplacement) dans %APPDATA%\Tropico 4\users. Le trésor et le compte en Suisse. Fermez d'abord le jeu.
+
+Bard
+= Barde
+
+Best condition
+= Meilleur état
+
+Character points
+= Points de personnage
+
+Combat skill
+= Talent de combat
+
+Fire tributes
+= Tributs de feu
+
+Game screen: each hero's experience, character points and power levels
+= Écran de jeu : expérience, points de personnage et niveaux de pouvoir de chaque héros
+
+Game screen: fire tributes and the difficulty
+= Écran de jeu : tributs de feu et difficulté
+
+Game screen: gold, and how many minions you can lead at once
+= Écran de jeu : or, et nombre de larbins que tu peux mener à la fois
+
+Game screen: money, and the condition, fuel and stats of the truck and its guns
+= Écran de jeu : argent, et état, carburant et caractéristiques du camion et de ses armes
+
+Game screen: silver, experience, health and mana
+= Écran de jeu : argent, expérience, santé et mana
+
+Game screen: the gold in the tower
+= Écran de jeu : l'or de la tour
+
+Game screen: the mage's mana, skills and experience, and the people and stores of the towns
+= Écran de jeu : mana, talents et expérience du mage, et habitants et réserves des villes
+
+Game screen: the scenes you can play, on normal and on hard, and your high scores
+= Écran de jeu : les scènes jouables, en normal et en difficile, et tes meilleurs scores
+
+Game screen: the treasury and the Swiss bank account
+= Écran de jeu : le trésor et le compte en Suisse
+
+Handling
+= Maniabilité
+
+High score on hard
+= Meilleur score en difficile
+
+Magic skill
+= Talent magique
+
+Most minions
+= Maximum de larbins
+
+Prosperity
+= Prospérité
+
+RU0000 (one file per slot) from %LOCALAPPDATA%\\inXile entertainment\\The Bard's Tale\\Saved Games. Silver, experience, health and mana. Close the game first.
+= RU0000 (un fichier par emplacement) dans %LOCALAPPDATA%\inXile entertainment\The Bard's Tale\Saved Games. Argent, expérience, santé et mana. Fermez d'abord le jeu.
+
+Rate of fire
+= Cadence de tir
+
+Scenes
+= Scènes
+
+School rank
+= Rang dans l'école
+
+Swiss bank account
+= Compte en Suisse
+
+Torque
+= Couple
+
+Towns
+= Villes
+
+Truck parts and guns
+= Pièces et armes du camion
+
+Unlocked on hard
+= Débloqué en difficile
+
+auto.sav.sav from %APPDATA%\\Doublefine\\BrutalLegend\\<account>. The fire tributes to spend at the Motor Forge, and the difficulty. Close the game first.
+= auto.sav.sav dans %APPDATA%\Doublefine\BrutalLegend\<account>. Les tributs de feu à dépenser à la Motor Forge, et la difficulté. Fermez d'abord le jeu.
+
+currentmap.xml from <install folder>\\data\\profiles. Money, and the condition, fuel and stats of the truck and its guns. Close the game first.
+= currentmap.xml dans <dossier du jeu>\data\profiles. Argent, et état, carburant et caractéristiques du camion et de ses armes. Fermez d'abord le jeu.
+
+dynscene_server.xml from <install folder>\\data\\profiles. The mage's mana, skills and experience, and the people and stores of the towns. Close the game first.
+= dynscene_server.xml dans <dossier du jeu>\data\profiles. Mana, talents et expérience du mage, et habitants et réserves des villes. Fermez d'abord le jeu.
+
+savedata.vfs from Documents\\My Games\\HotlineMiami2. The scenes you can play, on normal and on hard, and your high scores. Close the game first.
+= savedata.vfs dans Documents\My Games\HotlineMiami2. Les scènes jouables, en normal et en difficile, et tes meilleurs scores. Fermez d'abord le jeu.
+
+savelist0000_game.bin (one file per slot) from Steam\\userdata\\<account>\\460120\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= savelist0000_game.bin (un fichier par emplacement) dans Steam\userdata\<account>\460120\remote. Crédits, et niveau, expérience, PV et PC de chaque personnage. Fermez d'abord le jeu.
+
+savelist0000_game.bin (one file per slot) from Steam\\userdata\\<account>\\774511\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= savelist0000_game.bin (un fichier par emplacement) dans Steam\userdata\<account>\774511\remote. Crédits, et niveau, expérience, PV et PC de chaque personnage. Fermez d'abord le jeu.
+
+slot1.osg (one file per slot) from Documents\\My Games\\Overlord II. The gold in the tower. Close the game first.
+= slot1.osg (un fichier par emplacement) dans Documents\My Games\Overlord II. L'or de la tour. Fermez d'abord le jeu.
+
+slot1.osg.tzf (one file per slot) from Documents\\Overlord. Gold, and how many minions you can lead at once. Close the game first.
+= slot1.osg.tzf (un fichier par emplacement) dans Documents\Overlord. Or, et nombre de larbins que tu peux mener à la fois. Fermez d'abord le jeu.
+
+# data/games, indies 8
+
+*.profile (one file per profile) from Documents\\Gamepires\\GasGuzzlersCombatCarnage\\Profiles. Money, sponsor level and the upgrades of every car. Close the game first.
+= *.profile (un fichier par profil) dans Documents\Gamepires\GasGuzzlersCombatCarnage\Profiles. Argent, niveau de sponsor et améliorations de chaque voiture. Fermez d'abord le jeu.
+
+Act 2 open
+= Acte 2 ouvert
+
+Act 3 open
+= Acte 3 ouvert
+
+Act 4 open
+= Acte 4 ouvert
+
+American missions
+= Missions américaines
+
+Apothecary
+= Apothicaire
+
+Assistant coaches
+= Entraîneurs adjoints
+
+Bandages
+= Bandages
+
+Bans
+= Bannissements
+
+Bell Mage
+= Bell Mage
+
+Bird Mage
+= Bird Mage
+
+Bread
+= Pain
+
+Bucket
+= Seau
+
+Campanelli
+= Campanelli
+
+Cannula refills
+= Canules rechargées
+
+Cheerleaders
+= Pom-pom girls
+
+Co-op
+= Coop
+
+Coins to throw
+= Pièces à lancer
+
+Collectibles.sav, StoryProgression.sav from AppData\\Local\\Hangar 13 Games\\Mafia The Old Country\\SaveGames\\<account>. Dinari, and the bandages, grenades and ammo you carry. Close the game first.
+= Collectibles.sav, StoryProgression.sav dans AppData\Local\Hangar 13 Games\Mafia The Old Country\SaveGames\<account>. Dinari, et les bandages, grenades et munitions que tu portes. Fermez d'abord le jeu.
+
+Concentration
+= Concentration
+
+Dinari
+= Dinari
+
+Explore mode
+= Mode exploration
+
+Extra hands
+= Mains supplémentaires
+
+FalconSave.106.sav from AppData\\Local\\Falcon\\Saved\\SaveGames or Steam\\userdata\\<account>\\996580\\remote\\Falcon\\Saved\\SaveGames. The lives in each of the three games. Close the game first.
+= FalconSave.106.sav dans AppData\Local\Falcon\Saved\SaveGames ou Steam\userdata\<account>\996580\remote\Falcon\Saved\SaveGames. Les vies dans chacun des trois jeux. Fermez d'abord le jeu.
+
+Fan factor
+= Facteur de popularité
+
+Flare gun shots
+= Tirs de pistolet de détresse
+
+Flute Mage
+= Flute Mage
+
+Game screen: credits, and each character's level, experience, HP and SP
+= Écran de jeu : crédits, et niveau, expérience, PV et PC de chaque personnage
+
+Game screen: dinari, and the bandages, grenades and ammo you carry
+= Écran de jeu : dinari, et les bandages, grenades et munitions que tu portes
+
+Game screen: each champion's health, energy, food, stats and skills
+= Écran de jeu : santé, énergie, nourriture, caractéristiques et compétences de chaque champion
+
+Game screen: each character's level, experience, HP and SP
+= Écran de jeu : niveau, expérience, PV et PC de chaque personnage
+
+Game screen: essence, green crystals and health in every slot
+= Écran de jeu : essence, cristaux verts et santé de chaque emplacement
+
+Game screen: gold, upgrades and the rank of every wizard
+= Écran de jeu : or, améliorations et rang de chaque sorcier
+
+Game screen: health, and the counters behind the results and achievements
+= Écran de jeu : la santé et les compteurs des résultats et des succès
+
+Game screen: money and the main character's rank, experience, health and stats
+= Écran de jeu : argent, et rang, expérience, santé et caractéristiques du personnage principal
+
+Game screen: money, gold bars, level, experience and skill points
+= Écran de jeu : argent, lingots d'or, niveau, expérience et points de compétence
+
+Game screen: money, sponsor level and the upgrades of every car
+= Écran de jeu : argent, niveau de sponsor et améliorations de chaque voiture
+
+Game screen: monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab
+= Écran de jeu : argent singe, jetons, rang, expérience des tours, agents spéciaux, bâtiments spécialisés et labo des singes
+
+Game screen: points, acts, costumes and the finds in every level
+= Écran de jeu : points, actes, costumes et trouvailles de chaque niveau
+
+Game screen: skill stars, skills, planes and solo missions
+= Écran de jeu : étoiles, compétences, avions et missions solo
+
+Game screen: team coins, and the coins, tools and experience of every player
+= Écran de jeu : pièces de l'équipe, et pièces, outils et expérience de chaque joueur
+
+Game screen: the lives in each of the three games
+= Écran de jeu : les vies dans chacun des trois jeux
+
+Game screen: the money and the food in stock on every day
+= Écran de jeu : l'argent et la nourriture en stock de chaque jour
+
+Game screen: the money, staff and players of your offline teams
+= Écran de jeu : l'argent, le personnel et les joueurs de tes équipes hors ligne
+
+Gold gain
+= Gain d'or
+
+Grapples escaped
+= Prises esquivées
+
+Green crystals
+= Cristaux verts
+
+Guile
+= Ruse
+
+Gym
+= Salle de sport
+
+HP without equipment
+= PV sans équipement
+
+Hand fan
+= Éventail
+
+Hatty
+= Hatty
+
+Health regeneration
+= Régénération de santé
+
+Heavy weapons
+= Armes lourdes
+
+In use
+= Utilisé
+
+Key Mage
+= Key Mage
+
+Knife
+= Couteau
+
+Light weapons
+= Armes légères
+
+Lives (slot 1)
+= Vies (emplacement 1)
+
+Lives (slot 2)
+= Vies (emplacement 2)
+
+Lives (slot 3)
+= Vies (emplacement 3)
+
+Local battle, solo
+= Combat local, en solo
+
+Local battle, two players
+= Combat local, à deux
+
+Long weapon
+= Arme longue
+
+Ludwig
+= Ludwig
+
+Main character
+= Personnage principal
+
+Man of Honor
+= Man of Honor
+
+Management.db from Documents\\BloodBowl2. The money, staff and players of your offline teams. Close the game first.
+= Management.db dans Documents\BloodBowl2. L'argent, le personnel et les joueurs de tes équipes hors ligne. Fermez d'abord le jeu.
+
+Matches to miss
+= Matchs à manquer
+
+Michael 1
+= Michael 1
+
+Michael 2
+= Michael 2
+
+Michael 3
+= Michael 3
+
+Michael 4
+= Michael 4
+
+Michael 5
+= Michael 5
+
+Monkey money
+= Argent singe
+
+Moon Mage
+= Moon Mage
+
+MySaveData.save from AppData\\LocalLow\\All in! Games\\Red Wings_ American Aces. Skill stars, skills, planes and solo missions. Close the game first.
+= MySaveData.save dans AppData\LocalLow\All in! Games\Red Wings_ American Aces. Étoiles, compétences, avions et missions solo. Fermez d'abord le jeu.
+
+Number
+= Numéro
+
+Objects thrown
+= Objets lancés
+
+Pickup radius
+= Rayon de ramassage
+
+Pins
+= Épingles
+
+Pistol shots
+= Tirs de pistolet
+
+Planes
+= Avions
+
+Plant Mage
+= Plant Mage
+
+PlayerProfile00.sav from AppData\\Local\\Daedalic Entertainment GmbH\\Caravan. Money and the main character's rank, experience, health and stats. Close the game first.
+= PlayerProfile00.sav dans AppData\Local\Daedalic Entertainment GmbH\Caravan. Argent, et rang, expérience, santé et caractéristiques du personnage principal. Fermez d'abord le jeu.
+
+PlayerSaveFile_1.json (one file per slot) from AppData\\LocalLow\\Eat Pant Games\\Teeto. Points, acts, costumes and the finds in every level. Close the game first.
+= PlayerSaveFile_1.json (un fichier par emplacement) dans AppData\LocalLow\Eat Pant Games\Teeto. Points, actes, costumes et trouvailles de chaque niveau. Fermez d'abord le jeu.
+
+Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab. Close the game first.
+= Profile.save dans Steam\userdata\<account>\306020\local\Data\Docs. Argent singe, jetons, rang, expérience des tours, agents spéciaux, bâtiments spécialisés et labo des singes. Fermez d'abord le jeu.
+
+Rank experience
+= Expérience de rang
+
+Reach
+= Portée
+
+Reginald
+= Reginald
+
+Retail_*.sav (one file per run) from AppData\\Local\\RetailHell\\Saved\\SaveGames\\Runs. The money and the food in stock on every day. Close the game first.
+= Retail_*.sav (un fichier par partie) dans AppData\Local\RetailHell\Saved\SaveGames\Runs. L'argent et la nourriture en stock de chaque jour. Fermez d'abord le jeu.
+
+Revive speed
+= Vitesse de réanimation
+
+Revive zone size
+= Taille de la zone de réanimation
+
+Revives
+= Réanimations
+
+Sausages
+= Saucisses
+
+SaveFile.es3 from AppData\\LocalLow\\BoltBlasterGames\\TheSpellBrigade. Gold, upgrades and the rank of every wizard. Close the game first.
+= SaveFile.es3 dans AppData\LocalLow\BoltBlasterGames\TheSpellBrigade. Or, améliorations et rang de chaque sorcier. Fermez d'abord le jeu.
+
+SaveGame.sav from AppData\\Local\\Townfall\\Saved\\SaveGames. Health, and the counters behind the results and achievements. Close the game first.
+= SaveGame.sav dans AppData\Local\Townfall\Saved\SaveGames. La santé et les compteurs des résultats et des succès. Fermez d'abord le jeu.
+
+Set by the chapter
+= Fixé par le chapitre
+
+Shotgun shots
+= Tirs de fusil à pompe
+
+Skills (co-op)
+= Compétences (coop)
+
+Skills (solo)
+= Compétences (solo)
+
+Special agents
+= Agents spéciaux
+
+Specialty buildings
+= Bâtiments spécialisés
+
+Speed experience
+= Expérience de vitesse
+
+Spyro 2: Ripto's Rage!
+= Spyro 2: Ripto's Rage!
+
+Spyro the Dragon
+= Spyro the Dragon
+
+Spyro: Year of the Dragon
+= Spyro: Year of the Dragon
+
+Stadium level
+= Niveau du stade
+
+Star Mage
+= Star Mage
+
+Star player points
+= Points de star
+
+Stars to spend
+= Étoiles à dépenser
+
+Sun Mage
+= Sun Mage
+
+Team coins
+= Pièces de l'équipe
+
+This playthrough
+= Cette partie
+
+Times spotted
+= Fois repéré
+
+Tower experience
+= Expérience des tours
+
+Triple Alliance missions
+= Missions de la Triple-Alliance
+
+Triple Entente missions
+= Missions de la Triple-Entente
+
+Vampire Mage
+= Vampire Mage
+
+Vionite 1
+= Vionite 1
+
+Vionite 2
+= Vionite 2
+
+Vionite 3
+= Vionite 3
+
+Vionite 4
+= Vionite 4
+
+Vionite 5
+= Vionite 5
+
+Vionite 6
+= Vionite 6
+
+Vionite 7
+= Vionite 7
+
+Water magic
+= Magie de l'eau
+
+Weapon levels
+= Niveaux des armes
+
+Whetstones
+= Pierres à aiguiser
+
+Window damage
+= Dégâts de la vitre
+
+Wizard King
+= Wizard King
+
+Your players
+= Tes joueurs
+
+Your teams
+= Tes équipes
+
+data0000.sav (one file per slot) from Steam\\userdata\\<account>\\351710\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= data0000.sav (un fichier par emplacement) dans Steam\userdata\<account>\351710\remote. Crédits, et niveau, expérience, PV et PC de chaque personnage. Fermez d'abord le jeu.
+
+data0000.sav (one file per slot) from Steam\\userdata\\<account>\\353270\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= data0000.sav (un fichier par emplacement) dans Steam\userdata\<account>\353270\remote. Crédits, et niveau, expérience, PV et PC de chaque personnage. Fermez d'abord le jeu.
+
+data0000.sav (one file per slot) from Steam\\userdata\\<account>\\571530\\remote. Each character's level, experience, HP and SP. Close the game first.
+= data0000.sav (un fichier par emplacement) dans Steam\userdata\<account>\571530\remote. Niveau, expérience, PV et PC de chaque personnage. Fermez d'abord le jeu.
+
+flow.sav from AppData\\Local\\SM2\\Saved\\SaveGames. Essence, green crystals and health in every slot. Close the game first.
+= flow.sav dans AppData\Local\SM2\Saved\SaveGames. Essence, cristaux verts et santé de chaque emplacement. Fermez d'abord le jeu.
+
+save.json from AppData\\LocalLow\\LightTriadGames\\SHRED A BILLION. Money, gold bars, level, experience and skill points. Close the game first.
+= save.json dans AppData\LocalLow\LightTriadGames\SHRED A BILLION. Argent, lingots d'or, niveau, expérience et points de compétence. Fermez d'abord le jeu.
+
+savegame01.sav (one file per slot) from Documents\\Almost Human\\Legend of Grimrock 2. Each champion's health, energy, food, stats and skills. Close the game first.
+= savegame01.sav (un fichier par emplacement) dans Documents\Almost Human\Legend of Grimrock 2. Santé, énergie, nourriture, caractéristiques et compétences de chaque champion. Fermez d'abord le jeu.
+
+w1.json (one file per world) from AppData\\LocalLow\\PattezGames\\How They Built the Pyramids\\Saves\\Worlds. Team coins, and the coins, tools and experience of every player. Close the game first.
+= w1.json (un fichier par monde) dans AppData\LocalLow\PattezGames\How They Built the Pyramids\Saves\Worlds. Pièces de l'équipe, et pièces, outils et expérience de chaque joueur. Fermez d'abord le jeu.
+
 # data/games, indies 7
 
 0SGP.save from Documents\\Alawar\\WallWorld\\Saves. Dust and keys. Close the game first.
