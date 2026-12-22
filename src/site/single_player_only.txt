@@ -52,7 +52,14 @@ Car Mechanic Simulator 2018
 Car Mechanic Simulator 2021
 Castle Flipper
 Castle on the Coast
+Castlevania Advance Collection
+Castlevania Dominus Collection
 Castlevania: Aria of Sorrow (GBA, emulator saves)
+Castlevania: Circle of the Moon (GBA, emulator saves)
+Castlevania: Dawn of Sorrow (DS, emulator saves)
+Castlevania: Harmony of Dissonance (GBA, emulator saves)
+Castlevania: Order of Ecclesia (DS, emulator saves)
+Castlevania: Portrait of Ruin (DS, emulator saves)
 Castlevania: Symphony of the Night (PlayStation)
 Cat Goes Fishing
 Cave Story+
@@ -102,12 +109,17 @@ Devil May Cry (PlayStation 2)
 Devil May Cry 5
 Devil May Cry HD Collection (Devil May Cry 1)
 Devil's Hunt
+Diddy Kong Racing (N64, emulator saves)
 Disco Elysium
 Disgaea PC
 Dishonored
 Dishonored 2 / Death of the Outsider
 Don't Starve
 Donkey Kong 64 (N64, emulator saves)
+Donkey Kong Country (SNES, emulator saves)
+Donkey Kong Country 2 (SNES, emulator saves)
+Donkey Kong Country 3 (SNES, emulator saves)
+Donkey Kong Country: Tropical Freeze (Switch)
 Door Kickers
 Dragon Age II
 Dragon Age: Inquisition
@@ -147,11 +159,13 @@ Fallout: New Vegas
 FANTASIAN Neo Dimension
 Fast & Furious Spy Racers: Rise of SH1FT3R
 Final Fantasy IX
+Final Fantasy IX (PlayStation)
 Final Fantasy Pixel Remaster (I-VI)
 Final Fantasy Resonance
 Final Fantasy Tactics (PlayStation)
 Final Fantasy VI (SNES, emulator saves)
 Final Fantasy VII (2013 Steam)
+Final Fantasy VII (PlayStation)
 Final Fantasy VII Rebirth
 Final Fantasy VII Remake Intergrade
 Final Fantasy VIII (PlayStation)
@@ -159,6 +173,7 @@ Final Fantasy VIII Remastered
 Final Fantasy X / X-2 HD Remaster
 Final Fantasy XIII
 Fire Emblem Engage (Switch)
+Fire Emblem: Path of Radiance (GameCube saves)
 Fire Emblem: The Blazing Blade (GBA, emulator saves)
 FNaF World
 Food Truck Simulator
@@ -248,6 +263,9 @@ Kingdom Rush 5: Alliance TD
 Kingdom Rush Frontiers
 Kingdom Rush Origins
 Kingdom Rush Vengeance
+Kirby and the Forgotten Land (Switch)
+Kirby Star Allies (Switch)
+Kirby's Adventure (NES, emulator saves)
 Knights of Braveland
 Kunitsu-Gami: Path of the Goddess
 Legend of Grimrock
@@ -294,6 +312,9 @@ Magicraft
 Majesty 2
 Maneater
 Mario & Luigi: Dream Team (3DS, decrypted saves)
+Mario Kart 8 Deluxe (Switch)
+Mario Party (N64, emulator saves)
+Mario Party 2 (N64, emulator saves)
 Marvel's Midnight Suns
 Marvel's Spider-Man 2
 Marvel's Spider-Man Remastered
@@ -307,6 +328,7 @@ Megabonk
 Metro 2033 Redux
 Metro Exodus
 Metro: Last Light Redux
+Metroid Dread (Switch)
 Mewgenics
 Miasma Chronicles
 Middle-earth: Shadow of War
@@ -315,6 +337,7 @@ Minoria
 Mist Survival
 Momodora: Reverie Under the Moonlight
 Mon Bazou
+Monster Hunter Generations Ultimate (Switch)
 Monster Train 2
 Moonlighter
 Morbid: The Seven Acolytes
@@ -358,6 +381,7 @@ Pathfinder: Kingmaker
 Pathfinder: Wrath of the Righteous
 Pathway
 PC Building Simulator
+Persona 3 (PlayStation 2)
 Persona 3 Portable
 Persona 3 Reload
 Persona 4 Golden
@@ -374,6 +398,7 @@ Plants vs. Zombies (Game of the Year Edition)
 PlayStation 2 memory cards (PCSX2)
 PlayStation memory cards (emulators)
 Pokémon Infinite Fusion
+Pokémon Trading Card Game (Game Boy Color, emulator saves)
 Police Force 2
 Potion Craft: Alchemist Simulator
 PowerWash Simulator
@@ -396,6 +421,7 @@ Resident Evil 4 (2023)
 Resident Evil 7: Biohazard
 Resident Evil Requiem
 Resident Evil Village
+Resident Evil Zero (GameCube saves)
 RimWorld
 Rise of the Tomb Raider
 River City Girls
@@ -424,15 +450,20 @@ Shadow of the Tomb Raider
 Shadow Warrior 3
 Shape of Dreams
 Shin Megami Tensei: Lucifer's Call (PlayStation 2)
+Shining Force (Genesis, emulator saves)
 Silent Hill (PlayStation)
 Silent Hunter 4: Wolves of the Pacific
 SimCity 4
 Single Player Tarkov (SPT)
+Skies of Arcadia Legends (GameCube saves)
 Skyrim (Special / Anniversary Edition)
 Slay the Spire
 Sleeping Dogs: Definitive Edition
 Slime Rancher
 Slime Rancher 2
+Sonic Advance (GBA, emulator saves)
+Sonic Advance 2 (GBA, emulator saves)
+Sonic Advance 3 (GBA, emulator saves)
 Sonic Adventure 2
 Sonic Mania
 Space Haven
@@ -456,11 +487,14 @@ Subnautica 2
 Subnautica: Below Zero
 Suikoden I & II HD Remaster
 Super Mario 64 (N64, emulator saves)
+Super Mario Bros. Wonder (Switch)
 Super Mario Galaxy (Wii, decrypted GameData.bin)
 Super Mario Galaxy 2 (Wii, decrypted GameData.bin)
+Super Mario Odyssey (Switch)
 Super Mario RPG: Legend of the Seven Stars (SNES, emulator saves)
 Super Mario Sunshine (GameCube saves)
 Super Metroid (SNES, emulator saves)
+Super Smash Bros. Brawl (Wii saves)
 Supermarket Simulator
 Supraland Six Inches Under
 Tails of Iron
@@ -490,6 +524,7 @@ The Legend of Heroes: Trails of Cold Steel III
 The Legend of Heroes: Trails of Cold Steel IV
 The Legend of Zelda: A Link to the Past (SNES, emulator saves)
 The Legend of Zelda: Breath of the Wild
+The Legend of Zelda: Link's Awakening (Game Boy and Game Boy Color, emulator saves)
 The Legend of Zelda: Majora's Mask (N64 and GameCube saves)
 The Legend of Zelda: Ocarina of Time (N64 and GameCube saves)
 The Legend of Zelda: Oracle of Ages (Game Boy Color, emulator saves)
@@ -541,6 +576,10 @@ Void Bastards
 Wandering Sword
 Warhammer 40,000: Mechanicus
 Warhammer 40,000: Rogue Trader
+Wario Land 3 (Game Boy Color, emulator saves)
+Wario Land 4 (GBA, emulator saves)
+Wario Land II (Game Boy and Game Boy Color, emulator saves)
+Wario Land: Super Mario Land 3 (Game Boy, emulator saves)
 Warriors All-Stars
 Warriors Orochi
 Warriors Orochi 3 Ultimate Definitive Edition

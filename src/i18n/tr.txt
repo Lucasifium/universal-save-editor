@@ -8633,9 +8633,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = SaveGames klasöründeki bir Slot veya Autosave dosyası. Hurda ve silah parçaları Ark'ın ortak stokudur; her ekip üyesinin kendi seviyesi, sağlığı ve mutasyon puanları vardır.
 
-A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
-= Bir Switch system_data.bin (şifresi çözülmüş). Altın, biletler, çekiçler, atıştırmalıklar, SP ve ruh tahtası eşya sayıları.
-
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = Şifresi çözülmüş bir 3DS kaydı (ML4_001.sav). Madeni paralar, iki kardeşin seviyesi, deneyimi ve istatistikleri ile iyileştirme eşyaları, savaş eşyaları ve fasulye sayıları.
 
@@ -32376,9 +32373,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = Oyun ekranı: altın, Dojo'nun stok EXP'si, ortak yetenek puanları ve stok silah ustalığı ile kalenin keresteleri, mineralleri ve kumaşları; Steam hesap numaranızla şifresi çözülür ve kaydederken yeniden şifrelenir
 
-Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts
-= Oyun ekranı: altın, biletler, çekiçler, atıştırmalıklar, SP ve ruh tahtası eşya sayıları
-
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day
 = Oyun ekranı: altın, odun, demir, taş, mana kristalleri, borç ve gün
 
@@ -40685,11 +40679,6 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 = Oyun ekranı: kullanılan her slot için paralar, Parlak Yıldızlar, Yıldız Parçaları, Mario'nun seviyesi, Yıldız Puanları, HP, FP, BP ve yıldız gücü; slotun iki sağlama toplamı yeniden hesaplanır
 
 # Castlevania: Aria of Sorrow
-A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
-= Bir GBA emülatörünün .sav kaydı. Kullanılan her slot için: seviye, deneyim, altın, HP, MP ve dört nitelik; seviye ve altın kaydın önizlemesine de yazılır.
-
-Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview)
-= Oyun ekranı: kullanılan her slot için seviye, deneyim, altın, HP, MP ve dört nitelik (seviye ve altın önizlemede de)
 
 # Advance Wars
 COs
@@ -40743,30 +40732,9 @@ Sonja
 Sturm
 = Sturm
 
-A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
-= Bir GBA emülatörünün .sav kaydı. En yeni kaydın paraları ve puanları, açılmış KO'lar ve açılmış savaş haritası grupları.
-
-Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups
-= Oyun ekranı: en yeni kaydın paraları ve puanları, açılmış KO'lar ve savaş haritası grupları
-
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = Güç / Büyü
-
-Slot 1 units
-= Slot 1: Birimler
-
-Slot 2 units
-= Slot 2: Birimler
-
-Slot 3 units
-= Slot 3: Birimler
-
-A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
-= Bir GBA emülatörünün .sav kaydı. Kullanılan her slot için: fonlar ile her birimin seviyesi, deneyimi, azami HP'si ve nitelikleri. Askıya alınmış bölüm birimlerin kendi kopyasını tutar: değişiklikleri görmek için bölümü yeniden başlatın.
-
-Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance
-= Oyun ekranı: kullanılan her slot için fonlar ile her birimin seviyesi, deneyimi, azami HP'si, gücü / büyüsü, becerisi, hızı, şansı, savunması ve direnci
 
 # Kingdom Hearts Chain of Memories
 Riku 1
@@ -41095,8 +41063,6 @@ If the name or location shows wrong letters, pick the language Windows was set t
 = Ad veya konum yanlış harflerle görünüyorsa, kayıt yapıldığında Windows'un ayarlı olduğu dili seçin. Bu yalnızca metnin nasıl gösterildiğini değiştirir; kayıt değiştirilmez.
 
 # Bloodborne
-A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
-= Şifresi çözülmüş bir PS4 kaydı (önce şifresini çözün) veya shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 konumundan bir shadPS4 kaydı. Kan yankıları, içgörü, seviye, altı nitelik ve envanterde ile depoda tuttuğunuz sarf malzemeleri ve malzemelerin sayısı; sağlık ve dayanıklılık yalnızca gösterilir. Dosyada sağlama toplamı yoktur. Önce oyunu kapatın ve düzenlenmiş kaydı çevrimiçi oynadığınız bir PlayStation Network profiline koymayın.
 
 # src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
 Bonfires
@@ -41125,9 +41091,6 @@ Bloodtinge
 
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = Önce oyunu kapatın. Bu şifresi çözülmüş bir kayıttır: PS4 dosyasının önce şifresi çözülmelidir ya da bu bir shadPS4 kaydıdır. Gerçek bir PlayStation Network profilini değiştirip çevrimiçi oynamak hesabın yasaklanmasına yol açabilir.
-
-Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Editing a save on a PlayStation Network profile you play online with can get the account banned
-= Oyun ekranı: kan yankıları, içgörü, seviye, altı nitelik ve envanter ile depodaki sarf malzemeleri ve malzemelerin sayısı (sağlık ve dayanıklılık yalnızca gösterilir). Şifresi çözülmüş bir PS4 kaydını veya shadPS4 kaydını açar; dosyada sağlama toplamı yoktur. Çevrimiçi oynadığınız bir PlayStation Network profilindeki kaydı düzenlemek hesabın yasaklanmasına yol açabilir
 
 Insight
 = İçgörü
@@ -42225,9 +42188,6 @@ Opens camaraderie for every soldier shown as "?" in the game's Camaraderie list.
 
 e.g. fire
 = örn. fire
-
-Items, weapons, armor and accessories you already carry, up to 99 of each.
-= Hâlihazırda taşıdığınız eşyalar, silahlar, zırhlar ve aksesuarlar; her birinden en çok 99.
 
 Materia
 = Materia
@@ -47540,6 +47500,945 @@ Game screen: each player character's experience, vitality, attributes, abilities
 
 Close the emulator first.
 = Önce emülatörü kapatın.
+
+Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
+= Önce oyunu veya emülatörü kapat. İşaretlediğin ayların yine de Odyssey'ye konması gerekir. Bir krallığın hikâyesini ilerletenler oyuna bırakılır. Adlar İngilizce görünür.
+
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+= Switch oyunundan File1.bin ile File5.bin arası: altınlar, krallıklara göre Güç Ayları, kıyafetler, şapkalar, hediyelikler ve çıkartmalar.
+
+Moons collected
+= Toplanan aylar
+
+Power Moons
+= Güç Ayları
+
+Life-Up Heart
+= Can Artırıcı Kalp
+
+Assist Mode
+= Yardım Modu
+
+Coins collected in all
+= Toplam toplanan altın
+
+Jump-Rope Challenge
+= İp atlama
+
+Beach Volleyball
+= Plaj voleybolu
+
+Souvenirs
+= Hediyelikler
+
+there is no free slot left
+= boş yuva kalmadı
+
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+= Oyun ekranı: altınlar, Can Artırıcı Kalp, Yardım Modu, iki mini oyun rekoru, krallıklara göre her Güç Ayı ve Mario'nun kıyafetleri, şapkaları, hediyelikleri ve çıkartmaları
+
+File1.bin to File5.bin (title id 0100000000010000)
+= File1.bin ile File5.bin arası (başlık kimliği 0100000000010000)
+
+Banana Juice
+= Muz suyu
+
+Big Switch
+= Büyük düğme
+
+Blue Balloon
+= Mavi balon
+
+Close the game or emulator first.
+= Önce oyunu veya emülatörü kapat.
+
+Close the game or emulator first. Abilities you add early can open areas out of order, so keep a copy of the save.
+= Önce oyunu veya emülatörü kapat. Erken eklediğin yetenekler bölgeleri sıra dışı açabilir, bu yüzden kaydın bir kopyasını sakla.
+
+Close the game or emulator first. Hidden Waddle Dees and missions can be changed in stages you have cleared. Names show in English.
+= Önce oyunu veya emülatörü kapat. Gizli Waddle Dee'ler ve görevler tamamladığın bölümlerde değiştirilebilir. Adlar İngilizce görünür.
+
+Close the game or emulator first. Names show in English.
+= Önce oyunu veya emülatörü kapat. Adlar İngilizce görünür.
+
+Copy Abilities
+= Kopyalama yetenekleri
+
+Cranky Kong Barrel
+= Cranky Kong fıçısı
+
+Crash Guard
+= Çarpma koruması
+
+Diddy Kong Barrel
+= Diddy Kong fıçısı
+
+Dixie Kong Barrel
+= Dixie Kong fıçısı
+
+Dream Friends
+= Hayal arkadaşları
+
+Drifts
+= Driftler
+
+Figures
+= Figürler
+
+Flower Coins
+= Çiçek altınları
+
+Game screen: Banana Coins, balloons and the items from Funky's shop
+= Oyun ekranı: muz paraları, balonlar ve Funky'nin dükkânındaki eşyalar
+
+Game screen: Star Coins, Rare Stones, Waddle Dees, cleared stages, Copy Abilities and figures
+= Oyun ekranı: yıldız paraları, nadir taşlar, Waddle Dee'ler, tamamlanan bölümler, kopyalama yetenekleri ve figürler
+
+Game screen: coins, Flower Coins and the lives of all four players
+= Oyun ekranı: altınlar, çiçek altınları ve dört oyuncunun canları
+
+Game screen: energy, missiles and Power Bombs with their maximums, suits, beams, missiles and every other ability, and play time
+= Oyun ekranı: enerji, füzeler ve Güç Bombaları ile üst sınırları, giysiler, ışınlar, füzeler ve diğer tüm yetenekler, oynama süresi
+
+Game screen: for each file the lives, Point Stars, stages with their Big Switches, and Dream Friends
+= Oyun ekranı: her dosya için canlar, puan yıldızları, büyük düğmeleriyle bölümler ve hayal arkadaşları
+
+Game screen: total coins, drifts, jump boosts and turbos
+= Oyun ekranı: toplam altın, driftler, zıplama hızlanmaları ve turbolar
+
+Green Balloon
+= Yeşil balon
+
+Heart Boost
+= Ek kalp
+
+Hidden Waddle Dees
+= Gizli Waddle Dee'ler
+
+Jump Boosts
+= Zıplama hızlanmaları
+
+Maximum Power Bombs
+= En fazla Güç Bombası
+
+Maximum missiles
+= En fazla füze
+
+Mini-Turbos
+= Mini turbolar
+
+Missions done
+= Tamamlanan görevler
+
+Player 3
+= Oyuncu 3
+
+Player 4
+= Oyuncu 4
+
+Point Stars
+= Puan yıldızları
+
+Power Bombs
+= Güç Bombaları
+
+Rare Stones
+= Nadir taşlar
+
+Rare piece
+= Nadir parça
+
+Red Balloon
+= Kırmızı balon
+
+Samus
+= Samus
+
+Squawks
+= Squawks
+
+Star Coins
+= Yıldız paraları
+
+Super Mini-Turbos
+= Süper mini turbolar
+
+Ultra Mini-Turbos
+= Ultra mini turbolar
+
+common.bmssv in a profile folder (title id 010093801237C000)
+= profil klasöründeki common.bmssv (başlık kimliği 010093801237C000)
+
+common.bmssv in a profile folder: energy, missiles, Power Bombs, suits, beams and abilities.
+= Profil klasöründeki common.bmssv: enerji, füzeler, Güç Bombaları, giysiler, ışınlar ve yetenekler.
+
+file0, file1 or file2 (title id 01004D300C5AE000)
+= file0, file1 veya file2 (başlık kimliği 01004D300C5AE000)
+
+file0, file1 or file2 from the Switch game: Star Coins, Rare Stones, Waddle Dees, Copy Abilities and figures.
+= Switch oyunundan file0, file1 veya file2: yıldız paraları, nadir taşlar, Waddle Dee'ler, kopyalama yetenekleri ve figürler.
+
+game_data.sav (title id 010015100B514000)
+= game_data.sav (başlık kimliği 010015100B514000)
+
+game_data.sav from the Switch game: coins, Flower Coins and every player's lives.
+= Switch oyunundan game_data.sav: altınlar, çiçek altınları ve her oyuncunun canları.
+
+save.bin (title id 0100C1F0051B6000)
+= save.bin (başlık kimliği 0100C1F0051B6000)
+
+save.bin from the Switch game: Banana Coins, balloons and the items from Funky's shop.
+= Switch oyunundan save.bin: muz paraları, balonlar ve Funky'nin dükkânındaki eşyalar.
+
+savedata.dat (title id 01007E3006DDA000)
+= savedata.dat (başlık kimliği 01007E3006DDA000)
+
+savedata.dat from the Switch game: lives, Point Stars, stages and Dream Friends in each of the three files.
+= Switch oyunundan savedata.dat: üç dosyanın her birinde canlar, puan yıldızları, bölümler ve hayal arkadaşları.
+
+userdata.dat (title id 0100152000022000)
+= userdata.dat (başlık kimliği 0100152000022000)
+
+userdata.dat from the Switch game: total coins, drifts and turbos.
+= Switch oyunundan userdata.dat: toplam altın, driftler ve turbolar.
+
+Choose the talisman's second skill before its points
+= Önce tılsımın ikinci becerisini, sonra puanını seç
+
+Fills the first stack of each crafting material in the item box to 99, the most one slot holds, for the hunter you played last. Materials you have none of are left alone.
+= Son oynadığın avcının eşya sandığındaki her malzemenin ilk yığınını, bir gözün sınırı olan 99'a çıkarır. Sahip olmadığın malzemelere dokunulmaz.
+
+Forte
+= Uzmanlık
+
+G Rank points
+= G Rütbesi puanı
+
+Game screen: for every hunter the Hunter Rank, zenny, Wycademy and village points, play time, the item box by name with a Max crafting materials button, talismans with only the skills and points the game can give, and Palico levels
+= Oyun ekranı: her avcı için avcı rütbesi, zenny, akademi ve köy puanları, oynama süresi, malzemeleri doldurma düğmesiyle adlarına göre eşya sandığı, yalnızca oyunun verebileceği beceri ve puanlarla tılsımlar ve Palico seviyeleri
+
+Palicoes
+= Palicolar
+
+Points 1
+= Puan 1
+
+Points 2
+= Puan 2
+
+The two skills of a talisman must differ
+= Bir tılsımın iki becerisi farklı olmalı
+
+Village points
+= Köy puanları
+
+Wycademy points
+= Akademi puanı
+
+system (title id 0100770008DD8000)
+= system (başlık kimliği 0100770008DD8000)
+
+system from the Switch game: zenny, Hunter Rank, points, the item box, talismans and Palicoes of every hunter.
+= Switch oyunundan system: her avcının zenny'si, avcı rütbesi, puanları, eşya sandığı, tılsımları ve Palicoları.
+
+{0} takes {1} to {2} points on this talisman
+= {0} bu tılsımda {1} ile {2} arası puan alır
+
+A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.
+= Bir .sav, .dsv veya .duc dosyası. Kullanılan her yuvanın kendi paneli ve listelerde kendi sütunu vardır.
+
+An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.
+= Bir emülatörün .sav dosyası. Kullanılan her yuvanın kendi paneli ve listelerde kendi sütunu vardır.
+
+Abilities and warps
+= Yetenekler ve ışınlanma
+
+Arm Left
+= Sol kol
+
+Arm Right
+= Sağ kol
+
+Back
+= Sırt
+
+Books, relics and whips
+= Kitaplar, kutsal emanetler ve kırbaçlar
+
+Bullet Soul
+= Mermi ruhu
+
+Cards, magic items and warps
+= Kartlar, büyülü eşyalar ve ışınlanma
+
+Charlotte
+= Charlotte
+
+DSS Action
+= DSS eylemi
+
+DSS Attribute
+= DSS niteliği
+
+Enchant Soul
+= Büyü ruhu
+
+Enchanted Soul
+= Büyülü ruh
+
+Europe
+= Avrupa
+
+Game screen: Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, with the level, stats, gold, equipment, items, souls, cards and relics of every slot in each region
+= Oyun ekranı: Circle of the Moon, Harmony of Dissonance ve Aria of Sorrow; her bölgedeki her yuvanın seviyesi, nitelikleri, altını, donanımı, eşyaları, ruhları, kartları ve kutsal emanetleri
+
+Game screen: Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, with the level, gold, equipment, items, souls, skills, glyphs and relics of every slot in each region
+= Oyun ekranı: Dawn of Sorrow, Portrait of Ruin ve Order of Ecclesia; her bölgedeki her yuvanın seviyesi, altını, donanımı, eşyaları, ruhları, becerileri, glifleri ve kutsal emanetleri
+
+Game screen: the level, gold, equipment, items, abilities and unlocks of every save slot
+= Oyun ekranı: her kayıt yuvasının seviyesi, altını, donanımı, eşyaları, yetenekleri ve açılan içeriği
+
+Glyph Union
+= Glif birliği
+
+Glyphs and relics
+= Glifler ve kutsal emanetler
+
+Guardian Soul
+= Koruyucu ruh
+
+Japan
+= Japonya
+
+Jonathan
+= Jonathan
+
+Korea
+= Kore
+
+Max Hearts
+= En fazla kalp
+
+Skills and relics
+= Beceriler ve kutsal emanetler
+
+Sub
+= İkincil
+
+The PC save of the collection. Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, each with its slots for every region you have played.
+= Koleksiyonun PC kaydı. Circle of the Moon, Harmony of Dissonance ve Aria of Sorrow, her biri oynadığın her bölgenin yuvalarıyla.
+
+The PC save of the collection. Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, each with its slots for every region you have played.
+= Koleksiyonun PC kaydı. Dawn of Sorrow, Portrait of Ruin ve Order of Ecclesia, her biri oynadığın her bölgenin yuvalarıyla.
+
+The emulator's save folder: melonDS keeps <ROM name>.sav next to the ROM, DeSmuME keeps <ROM name>.dsv in its Battery folder
+= Emülatörün kayıt klasörü: melonDS <ROM name>.sav dosyasını ROM'un yanında, DeSmuME <ROM name>.dsv dosyasını Battery klasöründe tutar
+
+USA
+= ABD
+
+Whip
+= Kırbaç
+
+the collection's save file (about 1.6 MB)
+= koleksiyonun kayıt dosyası (yaklaşık 1,6 MB)
+
+the collection's save file (about 4.6 MB)
+= koleksiyonun kayıt dosyası (yaklaşık 4,6 MB)
+
+A .gci file from Dolphin or a memory card. Funds, bonus experience, characters, equipment and the convoy of each slot.
+= Dolphin'den veya hafıza kartından bir .gci dosyası. Her yuvanın parası, bonus deneyimi, karakterleri, ekipmanı ve konvoyu.
+
+An emulator's .sav file. Funds, characters, equipment and Merlinus's stock of each slot in use.
+= Bir emülatörün .sav dosyası. Kullanılan her yuvanın parası, karakterleri, ekipmanı ve Merlinus'un deposu.
+
+Merlinus's stock
+= Merlinus'un deposu
+
+Accessory effect
+= Aksesuar etkisi
+
+Body effect
+= Gövde etkisi
+
+Feet effect
+= Ayak etkisi
+
+Weapon effect
+= Silah etkisi
+
+Effect
+= Etki
+
+Chocobos
+= Chocobolar
+
+Color
+= Renk
+
+Fixed level-ups
+= Sabit seviye artışı
+
+GP
+= GP
+
+Limit breaks
+= Limit saldırıları
+
+Max speed
+= En yüksek hız
+
+Max sprint speed
+= En yüksek depar hızı
+
+Sprint speed
+= Depar hızı
+
+Stable {0}
+= Ahır {0}
+
+Party equipment
+= Grup ekipmanı
+
+Party skills
+= Grup becerileri
+
+Persona 3 and Persona 3 FES from a PlayStation 2 memory card. The Journey and The Answer both open.
+= PlayStation 2 hafıza kartından Persona 3 ve Persona 3 FES. Hem The Journey hem The Answer açılır.
+
+Persona skills
+= Persona becerileri
+
+Reversed
+= Ters
+
+Stat gains
+= İstatistik kazançları
+
+This file has a suspended chapter, which keeps its own copy. Start the chapter again to see what you changed.
+= Bu dosyada kendi kopyasını tutan, ara verilmiş bir bölüm var. Değişiklikleri görmek için bölüme yeniden başlayın.
+
+Up to 99 of each. Give something a count to put it in the bag.
+= Her birinden en fazla 99. Bir şeyi çantaya koymak için adet girin.
+
+Weapon experience
+= Silah deneyimi
+
+Game screen: for each used slot the funds, bonus experience, every character's level, stat gains, weapon experience and equipment, and the convoy
+= Oyun ekranı: kullanılan her yuva için para, bonus deneyim, her karakterin seviyesi, istatistik kazançları, silah deneyimi ve ekipmanı, ayrıca konvoy
+
+Game screen: for each used slot the funds, every unit's level, experience, stats, weapon experience and equipment, and Merlinus's stock
+= Oyun ekranı: kullanılan her yuva için para, her birimin seviyesi, deneyimi, istatistikleri, silah deneyimi ve ekipmanı, ayrıca Merlinus'un deposu
+
+Game screen: gil, GP and play time, every character's level, stats, equipment, materia and limit breaks, items, materia and the chocobo stables
+= Oyun ekranı: gil, GP ve oynama süresi, her karakterin seviyesi, istatistikleri, ekipmanı, materia'sı ve limit saldırıları, eşyalar, materia ve chocobo ahırları
+
+Game screen: gil, records, every item by name, and each character's level, experience, HP, MP, stats and ability AP
+= Oyun ekranı: gil, rekorlar, adıyla her eşya ve her karakterin seviyesi, deneyimi, HP'si, MP'si, istatistikleri ve yetenek AP'si
+
+Game screen: yen, level, social stats, Social Links, the party, Personas with their skills, items and equipment; Persona 3 FES and The Answer too
+= Oyun ekranı: yen, seviye, sosyal istatistikler, Social Link'ler, grup, becerileriyle Persona'lar, eşyalar ve ekipman; Persona 3 FES ve The Answer da var
+
+Weapon 1
+= Silah 1
+
+Weapon 2
+= Silah 2
+
+Weapon 3
+= Silah 3
+
+Weapon 4
+= Silah 4
+
+Weapon 1 uses
+= Silah 1 kullanımı
+
+Weapon 2 uses
+= Silah 2 kullanımı
+
+Weapon 3 uses
+= Silah 3 kullanımı
+
+Weapon 4 uses
+= Silah 4 kullanımı
+
+Item 1 uses
+= Eşya 1 kullanımı
+
+Item 2 uses
+= Eşya 2 kullanımı
+
+Item 3 uses
+= Eşya 3 kullanımı
+
+Item 4 uses
+= Eşya 4 kullanımı
+
+Item 5 uses
+= Eşya 5 kullanımı
+
+Anima
+= Anima
+
+Main character
+= Ana karakter
+
+A decrypted PS4 save, or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Close the game first, and keep an edited save off a PlayStation Network profile you play online with.
+= Şifresi çözülmüş bir PS4 kaydı veya shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005 içindeki bir shadPS4 kaydı. Yankılar, nitelikler, silah seviyeleri, eşyalar ve malzemeler. Önce oyunu kapatın ve düzenlenmiş kaydı çevrimiçi oynadığınız PlayStation Network profilinde kullanmayın.
+
+An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.
+= Bir emülatörün .sav dosyası. En yeni kaydın paraları, puanları, komutanları, haritaları, sefer dereceleri ve War Room rekorları.
+
+Game screen: coins, points, COs, maps, campaign ranks and War Room records of the newest save
+= Oyun ekranı: en yeni kaydın paraları, puanları, komutanları, haritaları, sefer dereceleri ve War Room rekorları
+
+Game screen: blood echoes, insight, level, attributes, weapon levels, and items and materials to add or change in your inventory and storage. Opens a decrypted PS4 save or a shadPS4 save. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= Oyun ekranı: kan yankıları, içgörü, seviye, nitelikler, silah seviyeleri ve envantere veya depoya eklenebilen ya da değiştirilebilen eşyalar ve malzemeler. Şifresi çözülmüş bir PS4 kaydını veya shadPS4 kaydını açar. Çevrimiçi oynadığınız bir PlayStation Network profilindeki kaydı düzenlemek hesabın yasaklanmasına yol açabilir
+
+Advance Campaign
+= Advance seferi
+
+Advance Campaign ranks
+= Advance seferi dereceleri
+
+Campaign ranks
+= Sefer dereceleri
+
+CO
+= Komutan
+
+Maps
+= Haritalar
+
+War Room records
+= War Room rekorları
+
+Kept in
+= Bulunduğu yer
+
+Stored items
+= Depodaki eşyalar
+
+Stored materials
+= Depodaki malzemeler
+
+A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.
+= Şifresi çözülmüş bir Switch system_data.bin dosyası. Dövüşçüler, altın, biletler, çekiçler, atıştırmalıklar, SP ve ruh panosu eşyaları.
+
+Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
+= Oyun ekranı: dövüşçüler, altın, biletler, çekiçler, atıştırmalıklar, SP ve ruh panosu eşyaları
+
+A GameCube memory card save (.gci). An amount of 65535 never runs out.
+= GameCube hafıza kartı kaydı (.gci). 65535 olan miktar hiç bitmez.
+
+A GameCube memory card save (.gci). An item set to 0 leaves the bag, and any other item can be added.
+= GameCube hafıza kartı kaydı (.gci). 0 yapılan eşya çantadan çıkar, başka her eşya eklenebilir.
+
+Abirik Chams given
+= Verilen Abirik Cham'leri
+
+Aika
+= Aika
+
+Amy
+= Amy
+
+An emulator's save file.
+= Bir emülatör kayıt dosyası.
+
+An emulator's save file. Every slot in use has its own column.
+= Bir emülatör kayıt dosyası. Kullanılan her yuvanın kendi sütunu vardır.
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists.
+= Bir emülatör kayıt dosyası. Kullanılan her yuvanın kendi paneli ve listelerde kendi sütunu vardır.
+
+Bear Coins
+= Ayı Paraları
+
+Billy: health
+= Billy: can
+
+Billy: outfit
+= Billy: kıyafet
+
+Bonus Coins
+= Bonus Paralar
+
+Bonus rooms
+= Bonus odaları
+
+Cannon 1
+= Top 1
+
+Cannon 2
+= Top 2
+
+Cannon 3
+= Top 3
+
+Cannon 4
+= Top 4
+
+Cannon 5
+= Top 5
+
+Chams given
+= Verilen Cham'ler
+
+Chao
+= Chao
+
+Chao garden rings
+= Chao bahçesi halkaları
+
+Chaos Angel
+= Chaos Angel
+
+Chaos Emeralds
+= Kaos Zümrütleri
+
+Checkpoint course
+= Kontrol noktası bölümü
+
+Cleared levels
+= Tamamlanan bölümler
+
+Cupil's form
+= Cupil'in biçimi
+
+Current course
+= Geçerli bölüm
+
+Cyber Track
+= Cyber Track
+
+DK Coins
+= DK Paraları
+
+Drachma
+= Drachma
+
+Enrique
+= Enrique
+
+Fina
+= Fina
+
+Final boss defeated
+= Son patron yenildi
+
+Final boss seen
+= Son patronla karşılaşıldı
+
+Flagman D.D high score
+= Flagman D.D rekoru
+
+Game screen: DK Coins, Bear Coins and Bonus Coins for every slot
+= Oyun ekranı: her yuvanın DK, Ayı ve Bonus Paraları
+
+Game screen: Kremkoins, bonus rooms and Hero's Coins for every slot, with the completion rate counted again
+= Oyun ekranı: her yuvanın Kremkoin'leri, bonus odaları ve Kahraman Paraları, tamamlanma oranı yeniden sayılır
+
+Game screen: cleared acts and medals, Chao, special keys, unlocks and versus records
+= Oyun ekranı: tamamlanan bölümler ve madalyalar, Chao, özel anahtarlar, açılanlar ve karşılaşma kayıtları
+
+Game screen: coins, power-ups, all 100 treasures and the musical coins
+= Oyun ekranı: paralar, güçlendirmeler, 100 hazinenin tümü ve müzik paraları
+
+Game screen: each character's zone, the Chaos Emeralds, versus records and Chao garden rings
+= Oyun ekranı: her karakterin bölgesi, Kaos Zümrütleri, karşılaşma kayıtları ve Chao bahçesi halkaları
+
+Game screen: every door, switch and cleared level of all three slots
+= Oyun ekranı: üç yuvanın her kapısı, düğmesi ve tamamlanan bölümü
+
+Game screen: finished levels, bonus rooms and the place on the map for every slot and player, with the completion rate counted again
+= Oyun ekranı: her yuva ve oyuncu için biten bölümler, bonus odaları ve haritadaki yer, tamamlanma oranı yeniden sayılır
+
+Game screen: gold, all six characters with their stats, spells, super moves and equipment, the ship, the crew, discoveries, and every item, weapon and ship part you carry
+= Oyun ekranı: altın, altı karakterin özellikleri, büyüleri, süper hareketleri ve ekipmanı, gemi, mürettebat, keşifler ve taşıdığın her eşya, silah ve gemi parçası
+
+Game screen: health, outfits, items and ammo of both characters, difficulty, unlocked extras, maps and files
+= Oyun ekranı: iki karakterin canı, kıyafetleri, eşyaları ve cephanesi, zorluk, açılan ekstralar, haritalar ve belgeler
+
+Game screen: health, rupees, items and their levels, key items, instruments, dungeon items and photos of every save slot, in the original and DX
+= Oyun ekranı: her yuvanın canı, rupileri, eşyaları ve seviyeleri, önemli eşyaları, enstrümanları, zindan eşyaları ve fotoğrafları, orijinal ve DX
+
+Game screen: lives, hearts, hats, courses and treasures of all three slots
+= Oyun ekranı: üç yuvanın canları, kalpleri, şapkaları, bölümleri ve hazineleri
+
+Game screen: money, medals, minigame scores, difficulty, and the jewel pieces, CDs and Keyzers of both slots
+= Oyun ekranı: para, madalyalar, mini oyun skorları, zorluk ve iki yuvanın mücevher parçaları, CD'leri ve Keyzer'ları
+
+Game screen: stage coins, opened and cleared levels, treasures and picture panels
+= Oyun ekranı: bölüm paraları, açılan ve tamamlanan bölümler, hazineler ve resim panelleri
+
+Game screen: unlocked characters and modes, each character's Chaos Emeralds, versus records and Chao garden rings
+= Oyun ekranı: açılan karakterler ve modlar, her karakterin Kaos Zümrütleri, karşılaşma kayıtları ve Chao bahçesi halkaları
+
+Gilder
+= Gilder
+
+Hero's Coins
+= Kahraman Paraları
+
+Knuckles
+= Knuckles
+
+Kremkoins
+= Kremkoin'ler
+
+Musical coins
+= Müzik paraları
+
+Newest power-up
+= En yeni güçlendirme
+
+Ocean Base
+= Ocean Base
+
+Photos
+= Fotoğraflar
+
+Picture panels
+= Resim panelleri
+
+Power-up
+= Güçlendirme
+
+Rebecca: health
+= Rebecca: can
+
+Rebecca: outfit
+= Rebecca: kıyafet
+
+Recruited
+= Katıldı
+
+Rewards
+= Ödüller
+
+Route 99
+= Route 99
+
+Ship accessories
+= Gemi aksesuarları
+
+Ship items
+= Gemi eşyaları
+
+Ship weapons
+= Gemi silahları
+
+Slot 1: Player 2
+= Yuva 1: 2. oyuncu
+
+Slot 2: Player 2
+= Yuva 2: 2. oyuncu
+
+Slot 3: Player 2
+= Yuva 3: 2. oyuncu
+
+Sonic
+= Sonic
+
+Special keys
+= Özel anahtarlar
+
+Stage coins
+= Bölüm paraları
+
+Sunset Hill
+= Sunset Hill
+
+Super Hard Mode
+= Süper Zor Mod
+
+Super moves
+= Süper hareketler
+
+Tails
+= Tails
+
+The Wario Hop
+= The Wario Hop
+
+The emulator's save folder: Mesen keeps <ROM name>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
+= Emülatörün kayıt klasörü: Mesen <ROM adı>.sav dosyasını Saves\\ içinde, FCEUX sav\\ içinde, RetroArch saves\\ içinde tutar
+
+Thefts
+= Hırsızlıklar
+
+Time Attack enabled
+= Zamana Karşı açık
+
+Total draws
+= Toplam beraberlik
+
+Total losses
+= Toplam yenilgi
+
+Total wins
+= Toplam galibiyet
+
+Toy Kingdom
+= Toy Kingdom
+
+Twinkle Snow
+= Twinkle Snow
+
+Unlocked levels
+= Açılan bölümler
+
+VS records
+= Karşılaşma kayıtları
+
+Value of fish caught
+= Yakalanan balıkların değeri
+
+Vyse
+= Vyse
+
+Wario's Homerun Derby
+= Wario's Homerun Derby
+
+Wario's Roulette
+= Wario's Roulette
+
+Assist trophies
+= Yardımcı kupalar
+
+Boards
+= Oyun tahtaları
+
+Coaster coins
+= Coaster altınları
+
+Coaster lives
+= Coaster canları
+
+Coin matches
+= Altın maçları
+
+DK
+= DK
+
+Fighters in versus matches
+= Karşılaşmalardaki dövüşçüler
+
+Game screen: coins, wins on every board, Bowser Land, every mini-game and the Mini-Game Coaster
+= Oyun ekranı: altınlar, her tahtadaki galibiyetler, Bowser Land, tüm mini oyunlar ve Mini-Game Coaster
+
+Game screen: gold, the squad, every character's stats, items and spells for all three slots
+= Oyun ekranı: üç yuvanın hepsi için altın, birlik ve her karakterin özellikleri, eşyaları ve büyüleri
+
+Game screen: hidden fighters and stages, 544 trophies, 699 stickers, songs, the challenge walls, coins and records
+= Oyun ekranı: gizli dövüşçüler ve arenalar, 544 kupa, 699 çıkartma, şarkılar, meydan okuma duvarları, altınlar ve rekorlar
+
+Game screen: stars, coins, boards, shop items, every mini-game and Mini-Game Island
+= Oyun ekranı: yıldızlar, altınlar, tahtalar, dükkân eşyaları, tüm mini oyunlar ve Mini-Game Island
+
+Golden Hammers
+= Altın çekiçler
+
+Island coins
+= Ada altınları
+
+Island lives
+= Ada canları
+
+Masterpieces
+= Başyapıtlar
+
+Matches reset
+= Sıfırlanan maçlar
+
+Matches watched
+= İzlenen maçlar
+
+Mini-Game Coaster
+= Mini-Game Coaster
+
+Mini-Game Island
+= Mini-Game Island
+
+Mini-games
+= Mini oyunlar
+
+Modes
+= Modlar
+
+Movies
+= Videolar
+
+Other matches
+= Diğer maçlar
+
+Peach
+= Peach
+
+Self-destructs
+= Kendini yok etmeler
+
+Shop items
+= Dükkân eşyaları
+
+Stage parts
+= Arena parçaları
+
+Stars won
+= Kazanılan yıldızlar
+
+Stock matches
+= Can maçları
+
+The autosv0.bin file of a Wii save, as copied off the console or out of an emulator.
+= Konsoldan veya bir emülatörden kopyalanmış Wii kaydının autosv0.bin dosyası.
+
+The battery save of the Genesis game. The squad holds up to twelve characters.
+= Mega Drive oyununun pilli kaydı. Birlik en fazla on iki karakter alır.
+
+The squad has room for twelve. Send someone to the reserve first.
+= Birlikte on iki kişilik yer var. Önce birini yedeğe gönderin.
+
+Time matches
+= Süreli maçlar
+
+Times turned on
+= Açılış sayısı
+
+Wario
+= Wario
+
+Yoshi
+= Yoshi
+
+Slot 1: items and magic
+= Yuva 1: eşyalar ve büyü
+
+Slot 2: items and magic
+= Yuva 2: eşyalar ve büyü
+
+Slot 3: items and magic
+= Yuva 3: eşyalar ve büyü
+
+The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= Emülatörün kayıt klasörü: BlastEm oyuna ait ayrı bir klasörde, Kega Fusion ROM'un yanında veya pilli RAM klasöründe, RetroArch saves\\ içinde tutar
+
+This amount has to be a multiple of 10.
+= Bu tutar 10'un katı olmalı.
+
+Game screen: how many of each of the 228 cards you own, the Master Medals and the Challenge Machine
+= Oyun ekranı: 228 kartın her birinden kaç tane olduğu, Usta Madalyaları ve Meydan Okuma Makinesi
+
+The save of the Game Boy Color game. Choose Continue from Diary to load the changes.
+= Game Boy Color oyununun kaydı. Değişiklikleri yüklemek için "Continue from Diary" seçeneğini seçin.
+
+Bosses and T.T.
+= Bosslar ve T.T.
+
+Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
+= Oyun ekranı: üç yuvanın yarışları, gümüş paraları, bossları, kupaları ve anahtarları, ayrıca Drumstick, T.T. ve Adventure Two
 
 resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
 = resume.save.json ya da bir sav_*.save.json dosyası, %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Her kervanın şöhreti, erzağı, morali ve insanları ile her kahramanın rütbesi, öldürmeleri ve nitelik bonusları. Önce oyunu kapatın.

@@ -402,6 +402,53 @@ pub(super) const ACNH_ISLAND: Spec = Spec {
     ],
 };
 
+pub(super) const FE9: Spec = Spec {
+    name: "Fire Emblem: Path of Radiance",
+    tab: "Army",
+    accent: (70, 110, 90),
+    kind: Some(crate::fmt::fe9::KIND),
+    markers: &[],
+    subtitle: "A .gci file from Dolphin or a memory card. Funds, bonus experience, characters, equipment and the convoy of each slot.",
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[
+        Table { title: "Save slots", path: "/Slots", name: &[], only: &[], names: &[], cols: &[("Chapter", "/Chapter"), ("Difficulty", "/Difficulty"), ("Funds", "/Funds"), ("Bonus experience", "/Bonus experience"), ("Fixed level-ups", "/Fixed level-ups")] },
+        Table { title: "Characters", path: "/Characters", name: &[], only: &[], names: &[], cols: &[("Class", "/Class"), ("Status", "/Status"), ("Level", "/Level"), ("Experience", "/Experience"), ("Battles", "/Battles"), ("Wins", "/Wins")] },
+        Table { title: "Stat gains", path: "/Stat gains", name: &[], only: &[], names: &[], cols: &[("HP", "/HP"), ("Strength", "/Strength"), ("Magic", "/Magic"), ("Skill", "/Skill"), ("Speed", "/Speed"), ("Luck", "/Luck"), ("Defense", "/Defense"), ("Resistance", "/Resistance"), ("Constitution", "/Constitution"), ("Movement", "/Movement")] },
+        Table { title: "Weapon experience", path: "/Weapon experience", name: &[], only: &[], names: &[], cols: &[("Sword", "/Sword"), ("Lance", "/Lance"), ("Axe", "/Axe"), ("Bow", "/Bow"), ("Fire", "/Fire"), ("Thunder", "/Thunder"), ("Wind", "/Wind"), ("Staff", "/Staff")] },
+        Table { title: "Equipment", path: "/Equipment", name: &[], only: &[], names: &[], cols: &[("Weapon 1", "/Weapon 1"), ("Weapon 1 uses", "/Weapon 1 uses"), ("Weapon 2", "/Weapon 2"), ("Weapon 2 uses", "/Weapon 2 uses"), ("Weapon 3", "/Weapon 3"), ("Weapon 3 uses", "/Weapon 3 uses"), ("Weapon 4", "/Weapon 4"), ("Weapon 4 uses", "/Weapon 4 uses"), ("Item 1", "/Item 1"), ("Item 1 uses", "/Item 1 uses"), ("Item 2", "/Item 2"), ("Item 2 uses", "/Item 2 uses"), ("Item 3", "/Item 3"), ("Item 3 uses", "/Item 3 uses"), ("Item 4", "/Item 4"), ("Item 4 uses", "/Item 4 uses")] },
+        Table { title: "Convoy", path: "/Convoy", name: &[], only: &[], names: &[], cols: &[("Item", "/Item"), ("Uses", "/Uses")] },
+    ],
+};
+
+pub(super) const P3_PS2: Spec = Spec {
+    name: "Persona 3 (PlayStation 2)",
+    tab: "Protagonist",
+    accent: (40, 90, 170),
+    kind: Some(crate::fmt::p3ps2::KIND),
+    markers: &[],
+    subtitle: "Persona 3 and Persona 3 FES from a PlayStation 2 memory card. The Journey and The Answer both open.",
+    tiles: &[("Yen", "/Protagonist/Yen"), ("Level", "/Protagonist/Level")],
+    sections: &[
+        Section { title: "Protagonist", rows: &[("Name", "/Protagonist/Name"), ("Story", "/Protagonist/Story"), ("Difficulty", "/Protagonist/Difficulty"), ("Experience", "/Protagonist/Experience"), ("HP", "/Protagonist/HP"), ("SP", "/Protagonist/SP")] },
+        Section { title: "Social stats", rows: &[("Academics", "/Protagonist/Academics"), ("Charm", "/Protagonist/Charm"), ("Courage", "/Protagonist/Courage")] },
+    ],
+    lists: &[
+        List { title: "Items", path: "/Items", shape: Shape::Map, names: &[], max: None },
+        List { title: "Quest items", path: "/Quest items", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[
+        Table { title: "Party", path: "/Party", name: &[], only: &[], names: &[], cols: &[("Persona", "/Persona"), ("Level", "/Level"), ("Experience", "/Experience"), ("HP", "/HP"), ("SP", "/SP"), ("Strength", "/Strength"), ("Magic", "/Magic"), ("Endurance", "/Endurance"), ("Agility", "/Agility"), ("Luck", "/Luck")] },
+        Table { title: "Party skills", path: "/Party skills", name: &[], only: &[], names: &[], cols: &[("Skill 1", "/Skill 1"), ("Skill 2", "/Skill 2"), ("Skill 3", "/Skill 3"), ("Skill 4", "/Skill 4"), ("Skill 5", "/Skill 5"), ("Skill 6", "/Skill 6"), ("Skill 7", "/Skill 7"), ("Skill 8", "/Skill 8")] },
+        Table { title: "Party equipment", path: "/Party equipment", name: &[], only: &[], names: &[], cols: &[("Weapon", "/Weapon"), ("Weapon effect", "/Weapon effect"), ("Body", "/Body"), ("Body effect", "/Body effect"), ("Feet", "/Feet"), ("Feet effect", "/Feet effect"), ("Accessory", "/Accessory"), ("Accessory effect", "/Accessory effect")] },
+        Table { title: "Personas", path: "/Personas", name: &[], only: &[], names: &[], cols: &[("Persona", "/Persona"), ("Level", "/Level"), ("Experience", "/Experience"), ("Strength", "/Strength"), ("Magic", "/Magic"), ("Endurance", "/Endurance"), ("Agility", "/Agility"), ("Luck", "/Luck")] },
+        Table { title: "Persona skills", path: "/Persona skills", name: &[], only: &[], names: &[], cols: &[("Skill 1", "/Skill 1"), ("Skill 2", "/Skill 2"), ("Skill 3", "/Skill 3"), ("Skill 4", "/Skill 4"), ("Skill 5", "/Skill 5"), ("Skill 6", "/Skill 6"), ("Skill 7", "/Skill 7"), ("Skill 8", "/Skill 8")] },
+        Table { title: "Equipment", path: "/Equipment", name: &[], only: &[], names: &[], cols: &[("Item", "/Item"), ("Effect", "/Effect")] },
+        Table { title: "Social Links", path: "/Social Links", name: &[], only: &[], names: &[], cols: &[("Rank", "/Rank"), ("Reversed", "/Reversed"), ("Broken", "/Broken")] },
+    ],
+};
+
 pub(super) const FE_ENGAGE: Spec = Spec {
     name: "Fire Emblem Engage",
     tab: "Army",
@@ -449,5 +496,209 @@ pub(super) const FE_ENGAGE: Spec = Spec {
         Table { title: "Supports", path: "/Supports", name: &["/Unit"], only: &[], cols: &[("With", "/With"), ("Rank", "/Rank")], names: &[] },
         Table { title: "Emblem bonds", path: "/Emblem bonds", name: &["/Emblem"], only: &[], cols: &[("Unit", "/Unit"), ("Level", "/Level")], names: &[] },
         Table { title: "Bond rings", path: "/Bond rings", name: &["/Ring"], only: &[], cols: &[("Copies", "/Copies")], names: &[] },
+    ],
+};
+
+pub(super) const SMO: Spec = Spec {
+    name: "Super Mario Odyssey",
+    tab: "Mario",
+    accent: (200, 60, 50),
+    kind: Some(crate::fmt::smo::KIND),
+    markers: &["/Mario/Coins"],
+    subtitle: "File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.",
+    tiles: &[("Coins", "/Mario/Coins"), ("Moons collected", "/Mario/Moons collected")],
+    sections: &[
+        Section { title: "Mario", rows: &[("Life-Up Heart", "/Mario/Life-Up Heart"), ("Assist Mode", "/Mario/Assist Mode"), ("Coins collected in all", "/Mario/Coins collected in all")] },
+        Section { title: "Records", rows: &[("Jump-Rope Challenge", "/Mario/Jump-Rope Challenge record"), ("Beach Volleyball", "/Mario/Beach Volleyball record")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Power Moons", path: "/Moons", name: &["/Moon"], only: &[], cols: &[("Kingdom", "/Kingdom"), ("Collected", "/Collected")], names: &[] },
+        Table { title: "Outfits", path: "/Outfits", name: &[], only: &[], cols: &[("Owned", "/Owned")], names: &[] },
+        Table { title: "Caps", path: "/Caps", name: &[], only: &[], cols: &[("Owned", "/Owned")], names: &[] },
+        Table { title: "Souvenirs", path: "/Souvenirs", name: &[], only: &[], cols: &[("Owned", "/Owned")], names: &[] },
+        Table { title: "Stickers", path: "/Stickers", name: &[], only: &[], cols: &[("Owned", "/Owned")], names: &[] },
+    ],
+};
+
+pub(super) const MDREAD: Spec = Spec {
+    name: "Metroid Dread",
+    tab: "Samus",
+    accent: (70, 120, 190),
+    kind: Some(crate::fmt::mdread::KIND),
+    markers: &["/Samus/Maximum energy"],
+    subtitle: "common.bmssv in a profile folder: energy, missiles, Power Bombs, suits, beams and abilities.",
+    tiles: &[("Energy", "/Samus/Energy"), ("Missiles", "/Samus/Missiles"), ("Power Bombs", "/Samus/Power Bombs")],
+    sections: &[Section {
+        title: "Samus",
+        rows: &[
+            ("Maximum energy", "/Samus/Maximum energy"), ("Maximum missiles", "/Samus/Maximum missiles"), ("Maximum Power Bombs", "/Samus/Maximum Power Bombs"),
+            ("Area", "/Samus/Area"), ("Play time (seconds)", "/Samus/Play time (seconds)"),
+        ],
+    }],
+    lists: &[],
+    tables: &[Table { title: "Abilities", path: "/Abilities", name: &[], only: &[], cols: &[("Owned", "/Owned")], names: &[] }],
+};
+
+pub(super) const SMBW: Spec = Spec {
+    name: "Super Mario Bros. Wonder",
+    tab: "Mario",
+    accent: (200, 80, 150),
+    kind: Some(crate::fmt::smbw::KIND),
+    markers: &["/Mario/Flower Coins"],
+    subtitle: "game_data.sav from the Switch game: coins, Flower Coins and every player's lives.",
+    tiles: &[("Coins", "/Mario/Coins"), ("Flower Coins", "/Mario/Flower Coins")],
+    sections: &[Section { title: "Lives", rows: &[("Player 1", "/Lives/Player 1"), ("Player 2", "/Lives/Player 2"), ("Player 3", "/Lives/Player 3"), ("Player 4", "/Lives/Player 4")] }],
+    lists: &[],
+    tables: &[],
+};
+
+pub(super) const KIRBY_LAND: Spec = Spec {
+    name: "Kirby and the Forgotten Land",
+    tab: "Kirby",
+    accent: (225, 110, 150),
+    kind: Some(crate::fmt::kirby::FORGOTTEN_LAND),
+    markers: &["/Kirby/Star Coins"],
+    subtitle: "file0, file1 or file2 from the Switch game: Star Coins, Rare Stones, Waddle Dees, Copy Abilities and figures.",
+    tiles: &[("Star Coins", "/Kirby/Star Coins"), ("Rare Stones", "/Kirby/Rare Stones")],
+    sections: &[],
+    lists: &[],
+    tables: &[
+        Table {
+            title: "Stages",
+            path: "/Stages",
+            name: &["/Stage"],
+            only: &[],
+            cols: &[("Cleared", "/Cleared"), ("Hidden Waddle Dees", "/Hidden Waddle Dees"), ("Missions done", "/Missions done")],
+            names: &[],
+        },
+        Table { title: "Copy Abilities", path: "/Copy Abilities", name: &["/Ability"], only: &[], cols: &[("Available", "/Available")], names: &[] },
+        Table { title: "Figures", path: "/Figures", name: &["/Figure"], only: &[], cols: &[("Owned", "/Owned")], names: &[] },
+    ],
+};
+
+pub(super) const KIRBY_ALLIES: Spec = Spec {
+    name: "Kirby Star Allies",
+    tab: "Files",
+    accent: (225, 110, 150),
+    kind: Some(crate::fmt::kirby::STAR_ALLIES),
+    markers: &["/Files"],
+    subtitle: "savedata.dat from the Switch game: lives, Point Stars, stages and Dream Friends in each of the three files.",
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[
+        Table { title: "Files", path: "/Files", name: &[], only: &[], cols: &[("Lives", "/Lives"), ("Point Stars", "/Point Stars")], names: &[] },
+        Table {
+            title: "Stages",
+            path: "/Stages",
+            name: &["/Stage"],
+            only: &[],
+            cols: &[
+                ("File", "/File"), ("Open", "/Open"), ("Unlocked", "/Unlocked"), ("Cleared", "/Cleared"), ("Big Switch", "/Big Switch"),
+                ("Rare piece", "/Rare piece"),
+            ],
+            names: &[],
+        },
+        Table { title: "Dream Friends", path: "/Dream Friends", name: &["/Friend"], only: &[], cols: &[("File", "/File"), ("Unlocked", "/Unlocked")], names: &[] },
+    ],
+};
+
+pub(super) const MK8D: Spec = Spec {
+    name: "Mario Kart 8 Deluxe",
+    tab: "Records",
+    accent: (215, 60, 60),
+    kind: Some(crate::fmt::mk8d::KIND),
+    markers: &["/Records/Coins"],
+    subtitle: "userdata.dat from the Switch game: total coins, drifts and turbos.",
+    tiles: &[("Coins", "/Records/Coins")],
+    sections: &[Section {
+        title: "Records",
+        rows: &[
+            ("Drifts", "/Records/Drifts"), ("Jump Boosts", "/Records/Jump Boosts"), ("Mini-Turbos", "/Records/Mini-Turbos"),
+            ("Super Mini-Turbos", "/Records/Super Mini-Turbos"), ("Ultra Mini-Turbos", "/Records/Ultra Mini-Turbos"),
+        ],
+    }],
+    lists: &[],
+    tables: &[],
+};
+
+pub(super) const DKCTF: Spec = Spec {
+    name: "Donkey Kong Country: Tropical Freeze",
+    tab: "Items",
+    accent: (80, 150, 200),
+    kind: Some(crate::fmt::dkctf::KIND),
+    markers: &["/Items/Banana Coins"],
+    subtitle: "save.bin from the Switch game: Banana Coins, balloons and the items from Funky's shop.",
+    tiles: &[("Banana Coins", "/Items/Banana Coins"), ("Red Balloon", "/Items/Red Balloon")],
+    sections: &[Section {
+        title: "Items",
+        rows: &[
+            ("Squawks", "/Items/Squawks"), ("Crash Guard", "/Items/Crash Guard"), ("Heart Boost", "/Items/Heart Boost"),
+            ("Blue Balloon", "/Items/Blue Balloon"), ("Green Balloon", "/Items/Green Balloon"), ("Banana Juice", "/Items/Banana Juice"),
+            ("Diddy Kong Barrel", "/Items/Diddy Kong Barrel"), ("Dixie Kong Barrel", "/Items/Dixie Kong Barrel"),
+            ("Cranky Kong Barrel", "/Items/Cranky Kong Barrel"),
+        ],
+    }],
+    lists: &[],
+    tables: &[],
+};
+
+pub(super) const MHGU: Spec = Spec {
+    name: "Monster Hunter Generations Ultimate",
+    tab: "Hunters",
+    accent: (190, 140, 60),
+    kind: Some(crate::fmt::mhgu::KIND),
+    markers: &["/Hunters"],
+    subtitle: "system from the Switch game: zenny, Hunter Rank, points, the item box, talismans and Palicoes of every hunter.",
+    tiles: &[],
+    sections: &[],
+    lists: &[List {
+        title: "Crafting materials",
+        path: "/Crafting materials",
+        shape: Shape::Map,
+        names: &[],
+        max: Some(Max {
+            ids: &crate::fmt::mhgu::MATERIALS,
+            cap: 99,
+            caps: &[],
+            estimate: false,
+            label: "",
+            about: "Fills the first stack of each crafting material in the item box to 99, the most one slot holds, for the hunter you played last. Materials you have none of are left alone.",
+        }),
+    }],
+    tables: &[
+        Table {
+            title: "Hunters",
+            path: "/Hunters",
+            name: &["/Name"],
+            only: &[],
+            cols: &[
+                ("Hunter Rank", "/Hunter Rank"), ("Zenny", "/Zenny"), ("Wycademy points", "/Wycademy points"),
+                ("Play time (seconds)", "/Play time (seconds)"),
+            ],
+            names: &[],
+        },
+        Table {
+            title: "Village points",
+            path: "/Village points",
+            name: &["/Village"],
+            only: &[],
+            cols: &[("Hunter", "/Hunter"), ("Points", "/Points"), ("G Rank points", "/G Rank points")],
+            names: &[],
+        },
+        Table { title: "Item box", path: "/Item box", name: &[], only: &[], cols: &[("Item", "/Item"), ("Count", "/Count"), ("Hunter", "/Hunter")], names: &[] },
+        Table {
+            title: "Talismans",
+            path: "/Talismans",
+            name: &["/Talisman"],
+            only: &[],
+            cols: &[
+                ("Skill 1", "/Skill 1"), ("Points 1", "/Points 1"), ("Skill 2", "/Skill 2"), ("Points 2", "/Points 2"), ("Slots", "/Slots"),
+                ("Hunter", "/Hunter"),
+            ],
+            names: &[],
+        },
+        Table { title: "Palicoes", path: "/Palicoes", name: &["/Name"], only: &[], cols: &[("Level", "/Level"), ("Forte", "/Forte"), ("Hunter", "/Hunter")], names: &[] },
     ],
 };

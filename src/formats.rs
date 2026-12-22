@@ -435,6 +435,8 @@ pub enum Layer {
     Kh3 { account: String },
     /// DeSmuME `.dsv`: the footer after the raw DS save, kept as it is.
     Dsv { footer: Arc<Vec<u8>> },
+    /// Action Replay Max DS `.duc`: 500 bytes of its own before the raw DS save, kept as they are.
+    Duc { header: Arc<Vec<u8>> },
     /// Civilization V `.Civ5Save`: an uncompressed header, then the game as one zlib stream
     /// cut into chunks of up to 64 KiB, each after its u32 length (`chunked`; very old saves
     /// may hold one plain stream), then (older builds) a trailer kept as it is.
@@ -670,6 +672,7 @@ impl Layer {
             Layer::Fantasian { record, .. } => format!("FANTASIAN Neo Dimension save ({})", record.name),
             Layer::Kh3 { .. } => "Kingdom Hearts III save encryption".into(),
             Layer::Dsv { .. } => "DeSmuME save (.dsv footer)".into(),
+            Layer::Duc { .. } => "Action Replay save (.duc header)".into(),
             Layer::Ps1Card { blocks, .. } => format!("PlayStation memory card (save in block {})", blocks[0]),
             Layer::Civ5 { .. } => "Civilization V save (compressed game data)".into(),
             Layer::Cdpr { sizes, .. } => format!("CD Projekt RED save ({} LZ4 chunks)", sizes.len()),
@@ -1053,7 +1056,7 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
     };
     if let (Content::Binary(b), None) = (&content, &ctx.hint) {
         let battery = [512, 8192, 32768, 65536, 131072].iter().any(|&n| (n..=n + 48).contains(&b.len()))
-            && matches!(opts.ext.as_str(), "sav" | "srm" | "sa1" | "sa2" | "fla" | "eep" | "dsv");
+            && matches!(opts.ext.as_str(), "sav" | "srm" | "sa1" | "sa2" | "fla" | "eep" | "dsv" | "duc");
         if battery && layers.is_empty() {
             ctx.hint = Some(tx("This looks like a Game Boy / GBA battery save. Use Value search to find a number you know (money, a stat), then edit it. Pokémon Red/Blue/Yellow, Gold/Silver/Crystal and Ruby/Sapphire/Emerald/FireRed/LeafGreen saves get a full editor automatically.").into());
         } else if matches!(layers.last(), Some(Layer::Bnd4 { .. })) {
@@ -1745,6 +1748,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             out
         }
         Layer::Dsv { footer } => [&data[..], footer].concat(),
+        Layer::Duc { header } => [header, &data[..]].concat(),
         Layer::Kh3 { account } => fmt::kh3::close(account, &data)?,
         Layer::Fantasian { original, record } => fmt::fantasian::close(original, record, &data)?,
         Layer::Saturn { kind, original, .. } => fmt::saturn::save(*kind, original, &data)?,
@@ -2230,6 +2234,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(at) = fmt::memcard::dsv_split(data) {
         return Some((Layer::Dsv { footer: Arc::new(data[at..].to_vec()) }, data[..at].to_vec()));
+    }
+    if data.len() > 500 && data.starts_with(b"ARDS000000000001") {
+        return Some((Layer::Duc { header: Arc::new(data[..500].to_vec()) }, data[500..].to_vec()));
     }
     if let Some(json) = fmt::aot3::open(data) {
         ctx.hint = Some(tx("Attack on Titan 3 save: decrypted for you and encrypted again on save. Close the game first.").into());

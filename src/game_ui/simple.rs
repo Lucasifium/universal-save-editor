@@ -1734,6 +1734,7 @@ mod delta_tests {
 pub fn texts() -> Vec<&'static str> {
     let mut out = vec![];
     for s in all().iter() {
+        let from = out.len();
         out.push(s.subtitle);
         out.extend(s.tiles.iter().map(|(c, _)| *c));
         for sec in s.sections {
@@ -1752,6 +1753,11 @@ pub fn texts() -> Vec<&'static str> {
         for t in s.tables {
             out.push(t.title);
             out.extend(t.cols.iter().map(|(h, _)| *h));
+        }
+        // "Dawn of Sorrow: Japan: Slot 1" is translated part by part (see `tr_text`).
+        if s.name.starts_with("Castlevania") && s.name != "Castlevania: Symphony of the Night" {
+            let whole = out.split_off(from);
+            out.extend(whole.iter().flat_map(|t| t.split(": ")).filter(|t| !t.contains(" of ") || t.contains('.')));
         }
     }
     out.retain(|t| !t.is_empty());

@@ -1,0 +1,1754 @@
+# Castlevania saves: game, group, row, offset and step between slots (hex), kind, lowest, highest, list, copies.
+# Offsets and names after RyudoSynbios/game-tools-collection (MIT).
+cotm	Modes	Magician Mode unlocked	b	0	b2	0	0		
+cotm	Modes	Fighter Mode unlocked	b	0	b3	0	0		
+cotm	Modes	Shooter Mode unlocked	b	0	b1	0	0		
+cotm	Modes	Thief Mode unlocked	b	0	b4	0	0		
+cotm	Modes	All modes completed	b	0	b5	0	0		
+cotm	Status	Mode	9c	3d0	u16	0	0	cotm.modes	
+cotm	Unlocks	Warp: Audience Room (Room 2)	a6	3d0	b0	0	0		
+cotm	Unlocks	Warp: Audience Room (Room 3)	a7	3d0	b0	0	0		
+cotm	Unlocks	Warp: Eternal Corridor	a8	3d0	b0	0	0		
+cotm	Unlocks	Warp: Chapel Tower	a9	3d0	b0	0	0		
+cotm	Unlocks	Warp: Observation Tower	aa	3d0	b0	0	0		
+cotm	Status	Level	30c	3d0	u8	1	99		
+cotm	Status	Experience	310	3d0	u32	0	99999999		
+cotm	Status	HP	2d6	3d0	u16	1	9999		
+cotm	Status	MP	2de	3d0	u16	0	9999		
+cotm	Status	Hearts	2e4	3d0	u16	0	999		
+cotm	Status	Subweapon	2e8	3d0	u8	0	0	cotm.subweapons	
+cotm	Status	DSS Action	315	3d0	u8	0	0	cotm.dssAction	
+cotm	Status	DSS Attribute	314	3d0	u8	0	0	cotm.dssAttribute	
+cotm	Status	Body	316	3d0	u8	0	0	cotm.bodies	
+cotm	Status	Arm Right	317	3d0	u8	0	0	cotm.arms	
+cotm	Status	Arm Left	318	3d0	u8	0	0	cotm.arms	
+cotm	Unlocks	Card: Mercury	326	3d0	b0	0	0		
+cotm	Unlocks	Card: Venus	327	3d0	b0	0	0		
+cotm	Unlocks	Card: Jupiter	328	3d0	b0	0	0		
+cotm	Unlocks	Card: Mars	329	3d0	b0	0	0		
+cotm	Unlocks	Card: Diana	32a	3d0	b0	0	0		
+cotm	Unlocks	Card: Apollo	32b	3d0	b0	0	0		
+cotm	Unlocks	Card: Neptune	32c	3d0	b0	0	0		
+cotm	Unlocks	Card: Saturn	32d	3d0	b0	0	0		
+cotm	Unlocks	Card: Uranus	32e	3d0	b0	0	0		
+cotm	Unlocks	Card: Pluto	32f	3d0	b0	0	0		
+cotm	Unlocks	Card: Salamander	31c	3d0	b0	0	0		
+cotm	Unlocks	Card: Serpent	31d	3d0	b0	0	0		
+cotm	Unlocks	Card: Mandragora	31e	3d0	b0	0	0		
+cotm	Unlocks	Card: Golem	31f	3d0	b0	0	0		
+cotm	Unlocks	Card: Cockatrice	320	3d0	b0	0	0		
+cotm	Unlocks	Card: Manticore	321	3d0	b0	0	0		
+cotm	Unlocks	Card: Griffin	322	3d0	b0	0	0		
+cotm	Unlocks	Card: Thunder Bird	323	3d0	b0	0	0		
+cotm	Unlocks	Card: Unicorn	324	3d0	b0	0	0		
+cotm	Unlocks	Card: Black Dog	325	3d0	b0	0	0		
+cotm	Inventory	Leather Armor	395	3d0	u8	0	99		
+cotm	Inventory	Bronze Armor	396	3d0	u8	0	99		
+cotm	Inventory	Gold Armor	397	3d0	u8	0	99		
+cotm	Inventory	Chain Mail	398	3d0	u8	0	99		
+cotm	Inventory	Steel Armor	399	3d0	u8	0	99		
+cotm	Inventory	Platinum Armor	39a	3d0	u8	0	99		
+cotm	Inventory	Diamond Armor	39b	3d0	u8	0	99		
+cotm	Inventory	Mirror Armor	39c	3d0	u8	0	99		
+cotm	Inventory	Needle Armor	39d	3d0	u8	0	99		
+cotm	Inventory	Dark Armor	39e	3d0	u8	0	99		
+cotm	Inventory	Shining Armor	39f	3d0	u8	0	99		
+cotm	Inventory	Cotton Robe	3a0	3d0	u8	0	99		
+cotm	Inventory	Silk Robe	3a1	3d0	u8	0	99		
+cotm	Inventory	Rainbow Robe	3a2	3d0	u8	0	99		
+cotm	Inventory	Magic Robe	3a3	3d0	u8	0	99		
+cotm	Inventory	Sage Robe	3a4	3d0	u8	0	99		
+cotm	Inventory	Cotton Clothes	3a5	3d0	u8	0	99		
+cotm	Inventory	Prison Garb	3a6	3d0	u8	0	99		
+cotm	Inventory	Stylish Suit	3a7	3d0	u8	0	99		
+cotm	Inventory	Night Suit	3a8	3d0	u8	0	99		
+cotm	Inventory	Ninja Garb	3a9	3d0	u8	0	99		
+cotm	Inventory	Soldier Fatigues	3aa	3d0	u8	0	99		
+cotm	Inventory	Double Grips	3ab	3d0	u8	0	99		
+cotm	Inventory	Star Bracelet	3ac	3d0	u8	0	99		
+cotm	Inventory	Strength Ring	3ad	3d0	u8	0	99		
+cotm	Inventory	Hard Ring	3ae	3d0	u8	0	99		
+cotm	Inventory	Intelligence Ring	3af	3d0	u8	0	99		
+cotm	Inventory	Luck Ring	3b0	3d0	u8	0	99		
+cotm	Inventory	Cursed Ring	3b1	3d0	u8	0	99		
+cotm	Inventory	Strength Armband	3b2	3d0	u8	0	99		
+cotm	Inventory	Defense Armband	3b3	3d0	u8	0	99		
+cotm	Inventory	Sage Armband	3b4	3d0	u8	0	99		
+cotm	Inventory	Gambler Armband	3b5	3d0	u8	0	99		
+cotm	Inventory	Wrist Band	3b6	3d0	u8	0	99		
+cotm	Inventory	Gauntlet	3b7	3d0	u8	0	99		
+cotm	Inventory	Arm Guard	3b8	3d0	u8	0	99		
+cotm	Inventory	Magic Gauntlet	3b9	3d0	u8	0	99		
+cotm	Inventory	Miracle Armband	3ba	3d0	u8	0	99		
+cotm	Inventory	Toy Ring	3bb	3d0	u8	0	99		
+cotm	Inventory	Bear Ring	3bc	3d0	u8	0	99		
+cotm	Inventory	Potion	3bd	3d0	u8	0	99		
+cotm	Inventory	Meat	3be	3d0	u8	0	99		
+cotm	Inventory	Spiced Meat	3bf	3d0	u8	0	99		
+cotm	Inventory	Potion High	3c0	3d0	u8	0	99		
+cotm	Inventory	Potion Ex	3c1	3d0	u8	0	99		
+cotm	Inventory	Antidote	3c2	3d0	u8	0	99		
+cotm	Inventory	Cure Curse	3c3	3d0	u8	0	99		
+cotm	Inventory	Mind Restore	3c4	3d0	u8	0	99		
+cotm	Inventory	Mind High	3c5	3d0	u8	0	99		
+cotm	Inventory	Mind Ex	3c6	3d0	u8	0	99		
+cotm	Inventory	Heart	3c7	3d0	u8	0	99		
+cotm	Inventory	Heart High	3c8	3d0	u8	0	99		
+cotm	Inventory	Heart Ex	3c9	3d0	u8	0	99		
+cotm	Inventory	Heart Mega	3ca	3d0	u8	0	99		
+cotm	Unlocks	Dash Boots	3d7	3d0	b0	0	0		
+cotm	Unlocks	Double	3d8	3d0	b0	0	0		
+cotm	Unlocks	Tackle	3d9	3d0	b0	0	0		
+cotm	Unlocks	Kick Boots	3da	3d0	b0	0	0		
+cotm	Unlocks	Heavy Ring	3db	3d0	b0	0	0		
+cotm	Unlocks	Cleansing	3dc	3d0	b0	0	0		
+cotm	Unlocks	Roc Wing	3dd	3d0	b0	0	0		
+cotm	Unlocks	Last Key	3de	3d0	b0	0	0		
+hod	Status	Difficulty	3c3	3f8	u8	0	0	hod.difficulties	
+hod	Status	Gold	3c	3f8	u32	0	9999999		130:3f8
+hod	Status	Level	1c	3f8	u8	1	99		
+hod	Status	Experience	38	3f8	u32	0	9999999		
+hod	Status	Max HP	26	3f8	u16	0	999		
+hod	Status	Max MP	28	3f8	u16	0	999		
+hod	Status	Hearts	34	3f8	u16	0	999		
+hod	Status	Max Hearts	2a	3f8	u16	0	999		
+hod	Status	Strength	2c	3f8	u16	1	999		
+hod	Status	Defense	2e	3f8	u16	1	999		
+hod	Status	Intelligence	30	3f8	u16	1	999		
+hod	Status	Luck	32	3f8	u16	1	999		
+hod	Status	Subweapon	1e	3f8	u8	0	0	hod.subweapons	
+hod	Status	Whip	24	3f8	u8	0	0	hod.whips	
+hod	Status	Body	20	3f8	u8	0	0	hod.armors	
+hod	Status	Accessory 1	21	3f8	u8	0	0	hod.accessories	
+hod	Status	Accessory 2	22	3f8	u8	0	0	hod.accessories	
+hod	Status	Accessory 3	23	3f8	u8	0	0	hod.accessories	
+hod	Unlocks	Whip: Crushing Stone	5c	3f8	b0	0	0		
+hod	Unlocks	Whip: Steel Tip	5c	3f8	b1	0	0		
+hod	Unlocks	Whip: Platinum Tip	5c	3f8	b2	0	0		
+hod	Unlocks	Whip: Energy Circle	5c	3f8	b3	0	0		
+hod	Unlocks	Whip: Bullet Tip	5c	3f8	b4	0	0		
+hod	Unlocks	Whip: Red Stone	5c	3f8	b5	0	0		
+hod	Unlocks	Whip: Blue Stone	5c	3f8	b6	0	0		
+hod	Unlocks	Whip: Yellow Stone	5c	3f8	b7	0	0		
+hod	Unlocks	Whip: Green Stone	5d	3f8	b0	0	0		
+hod	Inventory	Leather Armor	5e	3f8	u8	0	99		
+hod	Inventory	Rubber Armor	5f	3f8	u8	0	99		
+hod	Inventory	Field Armor	60	3f8	u8	0	99		
+hod	Inventory	Plate Coat	61	3f8	u8	0	99		
+hod	Inventory	Cloth Tunic	62	3f8	u8	0	99		
+hod	Inventory	Bronze Armor	63	3f8	u8	0	99		
+hod	Inventory	Rock Leather	64	3f8	u8	0	99		
+hod	Inventory	Cuirass Armor	65	3f8	u8	0	99		
+hod	Inventory	Padded Armor	66	3f8	u8	0	99		
+hod	Inventory	Puff Coat	67	3f8	u8	0	99		
+hod	Inventory	Parade Armor	68	3f8	u8	0	99		
+hod	Inventory	Chain Mail	69	3f8	u8	0	99		
+hod	Inventory	Scale Armor	6a	3f8	u8	0	99		
+hod	Inventory	Healing Mail	6b	3f8	u8	0	99		
+hod	Inventory	Guardian Armor	6c	3f8	u8	0	99		
+hod	Inventory	Fire Mail	6d	3f8	u8	0	99		
+hod	Inventory	Brigandine	6e	3f8	u8	0	99		
+hod	Inventory	Ancient Armor	6f	3f8	u8	0	99		
+hod	Inventory	Heavy Armor	70	3f8	u8	0	99		
+hod	Inventory	Plate Mail	71	3f8	u8	0	99		
+hod	Inventory	Double Mail	72	3f8	u8	0	99		
+hod	Inventory	Sun Armor	73	3f8	u8	0	99		
+hod	Inventory	Moon Armor	74	3f8	u8	0	99		
+hod	Inventory	Battle Armor	75	3f8	u8	0	99		
+hod	Inventory	Walk Armor	76	3f8	u8	0	99		
+hod	Inventory	Silver Armor	77	3f8	u8	0	99		
+hod	Inventory	Ceramic Mail	78	3f8	u8	0	99		
+hod	Inventory	Magical Armor	79	3f8	u8	0	99		
+hod	Inventory	Kaiser Mail	7a	3f8	u8	0	99		
+hod	Inventory	Casual Wear	7b	3f8	u8	0	99		
+hod	Inventory	Summer Clothes	7c	3f8	u8	0	99		
+hod	Inventory	T - Shirt	7d	3f8	u8	0	99		
+hod	Inventory	Thin Robe	7e	3f8	u8	0	99		
+hod	Inventory	Fancy Clothes	7f	3f8	u8	0	99		
+hod	Inventory	Loose Clothing	80	3f8	u8	0	99		
+hod	Inventory	Ramail Coat	81	3f8	u8	0	99		
+hod	Inventory	Blizzard Robe	82	3f8	u8	0	99		
+hod	Inventory	Noble Robe	83	3f8	u8	0	99		
+hod	Inventory	Mystical Robe	84	3f8	u8	0	99		
+hod	Inventory	Lightning Robe	85	3f8	u8	0	99		
+hod	Inventory	War Fatigues	86	3f8	u8	0	99		
+hod	Inventory	Ancient Robe	87	3f8	u8	0	99		
+hod	Inventory	JB's Bracelet	88	3f8	u8	0	99		
+hod	Inventory	Night Goggles	89	3f8	u8	0	99		
+hod	Inventory	MK's Bracelet	8a	3f8	u8	0	99		
+hod	Inventory	Crush Boots	8b	3f8	u8	0	99		
+hod	Inventory	Fancy Bandana	8c	3f8	u8	0	99		
+hod	Inventory	Sturdy Turban	8d	3f8	u8	0	99		
+hod	Inventory	Plain Circlet	8e	3f8	u8	0	99		
+hod	Inventory	Leather Cap	8f	3f8	u8	0	99		
+hod	Inventory	Cloth Helmet	90	3f8	u8	0	99		
+hod	Inventory	Leather Helmet	91	3f8	u8	0	99		
+hod	Inventory	Sallet	92	3f8	u8	0	99		
+hod	Inventory	Bicocette	93	3f8	u8	0	99		
+hod	Inventory	Greek Helm	94	3f8	u8	0	99		
+hod	Inventory	Face-guard	95	3f8	u8	0	99		
+hod	Inventory	Piros Helm	96	3f8	u8	0	99		
+hod	Inventory	Bagonette	97	3f8	u8	0	99		
+hod	Inventory	Barbuta	98	3f8	u8	0	99		
+hod	Inventory	Guardian Helm	99	3f8	u8	0	99		
+hod	Inventory	Armet	9a	3f8	u8	0	99		
+hod	Inventory	Bascinet	9b	3f8	u8	0	99		
+hod	Inventory	Silk Hat	9c	3f8	u8	0	99		
+hod	Inventory	Barrel Helmet	9d	3f8	u8	0	99		
+hod	Inventory	Morion	9e	3f8	u8	0	99		
+hod	Inventory	Kettle Hat	9f	3f8	u8	0	99		
+hod	Inventory	Iron Helmet	a0	3f8	u8	0	99		
+hod	Inventory	Full Helmet	a1	3f8	u8	0	99		
+hod	Inventory	Cabacete	a2	3f8	u8	0	99		
+hod	Inventory	Pot Helm	a3	3f8	u8	0	99		
+hod	Inventory	Silver Tiara	a4	3f8	u8	0	99		
+hod	Inventory	Steel Helmet	a5	3f8	u8	0	99		
+hod	Inventory	Viking Helm	a6	3f8	u8	0	99		
+hod	Inventory	Gold Headband	a7	3f8	u8	0	99		
+hod	Inventory	Platinum Crown	a8	3f8	u8	0	99		
+hod	Inventory	Red Silk Hat	a9	3f8	u8	0	99		
+hod	Inventory	Leather Gloves	aa	3f8	u8	0	99		
+hod	Inventory	Gauntlets	ab	3f8	u8	0	99		
+hod	Inventory	Gloves	ac	3f8	u8	0	99		
+hod	Inventory	Hard Gloves	ad	3f8	u8	0	99		
+hod	Inventory	Guardian Glove	ae	3f8	u8	0	99		
+hod	Inventory	Arm Guards	af	3f8	u8	0	99		
+hod	Inventory	Arm Plates	b0	3f8	u8	0	99		
+hod	Inventory	Bloody Glove	b1	3f8	u8	0	99		
+hod	Inventory	Steel Glove	b2	3f8	u8	0	99		
+hod	Inventory	Leather Boots	b3	3f8	u8	0	99		
+hod	Inventory	Shin Guards	b4	3f8	u8	0	99		
+hod	Inventory	Ankle Guards	b5	3f8	u8	0	99		
+hod	Inventory	Bronze Boots	b6	3f8	u8	0	99		
+hod	Inventory	Guardian Boots	b7	3f8	u8	0	99		
+hod	Inventory	Iron Boots	b8	3f8	u8	0	99		
+hod	Inventory	Greaves	b9	3f8	u8	0	99		
+hod	Inventory	Leggings	ba	3f8	u8	0	99		
+hod	Inventory	Silver Boots	bb	3f8	u8	0	99		
+hod	Inventory	Floating Boots	bc	3f8	u8	0	99		
+hod	Inventory	Platinum Shoes	bd	3f8	u8	0	99		
+hod	Inventory	Infinite Boots	be	3f8	u8	0	99		
+hod	Inventory	Silk Cloak	bf	3f8	u8	0	99		
+hod	Inventory	Velvet Cloak	c0	3f8	u8	0	99		
+hod	Inventory	Emerald Cloak	c1	3f8	u8	0	99		
+hod	Inventory	Wind Cloak	c2	3f8	u8	0	99		
+hod	Inventory	Crimson Cloak	c3	3f8	u8	0	99		
+hod	Inventory	Ninja Cloak	c4	3f8	u8	0	99		
+hod	Inventory	Twilight Cloak	c5	3f8	u8	0	99		
+hod	Inventory	Wristband	c6	3f8	u8	0	99		
+hod	Inventory	Bangle	c7	3f8	u8	0	99		
+hod	Inventory	Kaiser Knuckle	c8	3f8	u8	0	99		
+hod	Inventory	Silver Bangle	c9	3f8	u8	0	99		
+hod	Inventory	Crested Band	ca	3f8	u8	0	99		
+hod	Inventory	Pendant	cb	3f8	u8	0	99		
+hod	Inventory	Lucky Charm	cc	3f8	u8	0	99		
+hod	Inventory	Gold Necklace	cd	3f8	u8	0	99		
+hod	Inventory	Magic Necklace	ce	3f8	u8	0	99		
+hod	Inventory	Medusa Pendant	cf	3f8	u8	0	99		
+hod	Inventory	Heart Choker	d0	3f8	u8	0	99		
+hod	Inventory	Greed Amulet	d1	3f8	u8	0	99		
+hod	Inventory	Mystic Brooch	d2	3f8	u8	0	99		
+hod	Inventory	Cipher's Charm	d3	3f8	u8	0	99		
+hod	Inventory	Mirror Pendant	d4	3f8	u8	0	99		
+hod	Inventory	Lucky Ring	d5	3f8	u8	0	99		
+hod	Inventory	Holy Ring	d6	3f8	u8	0	99		
+hod	Inventory	Rare Ring	d7	3f8	u8	0	99		
+hod	Inventory	Chaos Ring	d8	3f8	u8	0	99		
+hod	Inventory	Nova Ring	d9	3f8	u8	0	99		
+hod	Inventory	Logoth's Ring	da	3f8	u8	0	99		
+hod	Inventory	Heaven's Ring	db	3f8	u8	0	99		
+hod	Inventory	Aurora Ring	dc	3f8	u8	0	99		
+hod	Inventory	Earth Ring	dd	3f8	u8	0	99		
+hod	Inventory	Potion	40	3f8	u8	0	99		
+hod	Inventory	High Potion	41	3f8	u8	0	99		
+hod	Inventory	Elixir	42	3f8	u8	0	99		
+hod	Inventory	Mana Prism	43	3f8	u8	0	99		
+hod	Inventory	Big Mana Prism	44	3f8	u8	0	99		
+hod	Inventory	Drumstick	45	3f8	u8	0	99		
+hod	Inventory	Turkey	46	3f8	u8	0	99		
+hod	Inventory	Anti-venom	47	3f8	u8	0	99		
+hod	Inventory	Uncurse Potion	48	3f8	u8	0	99		
+hod	Inventory	Medicine Jar	49	3f8	u8	0	99		
+hod	Inventory	Lure Key	4a	3f8	u8	0	99		
+hod	Inventory	Skull Key	4b	3f8	u8	0	99		
+hod	Inventory	Floodgate Key	4c	3f8	u8	0	99		
+hod	Inventory	Castle Map 1	4d	3f8	u8	0	99		
+hod	Inventory	Castle Map 2	4e	3f8	u8	0	99		
+hod	Inventory	Castle Map 3	4f	3f8	u8	0	99		
+hod	Inventory	Hint Card 1	50	3f8	u8	0	99		
+hod	Inventory	Hint Card 2	51	3f8	u8	0	99		
+hod	Inventory	Hint Card 3	52	3f8	u8	0	99		
+hod	Inventory	Hint Card 4	53	3f8	u8	0	99		
+hod	Inventory	Hint Card 5	54	3f8	u8	0	99		
+hod	Inventory	Hint Card 6	55	3f8	u8	0	99		
+hod	Inventory	Noon Star	56	3f8	u8	0	99		
+hod	Inventory	Opal	57	3f8	u8	0	99		
+hod	Inventory	Turquoise	58	3f8	u8	0	99		
+hod	Inventory	Sapphire	59	3f8	u8	0	99		
+hod	Inventory	Ruby	5a	3f8	u8	0	99		
+hod	Inventory	Diamond	5b	3f8	u8	0	99		
+hod	Unlocks	Fire Book	de	3f8	b0	0	0		
+hod	Unlocks	Ice Book	de	3f8	b1	0	0		
+hod	Unlocks	Bolt Book	de	3f8	b2	0	0		
+hod	Unlocks	Wind Book	de	3f8	b3	0	0		
+hod	Unlocks	Summoning Tome	de	3f8	b4	0	0		
+hod	Unlocks	Lizard Tail	df	3f8	b0	0	0		
+hod	Unlocks	Sylph Feather	df	3f8	b1	0	0		
+hod	Unlocks	Griffin's Wing	df	3f8	b2	0	0		
+hod	Unlocks	Soul Orb	df	3f8	b3	0	0		
+hod	Unlocks	Fairy Journal	df	3f8	b4	0	0		
+hod	Unlocks	Monster Tome	df	3f8	b5	0	0		
+hod	Unlocks	Eye of Vlad	df	3f8	b6	0	0		
+hod	Unlocks	Heart of Vlad	df	3f8	b7	0	0		
+hod	Unlocks	Rib of Vlad	e0	3f8	b0	0	0		
+hod	Unlocks	Nail of Vlad	e0	3f8	b1	0	0		
+hod	Unlocks	Fang of Vlad	e0	3f8	b2	0	0		
+hod	Unlocks	Vlad's Ring	e0	3f8	b3	0	0		
+hod	Unlocks	Collectible: Chandelier	e3	3f8	b0	0	0		
+hod	Unlocks	Collectible: Tall Clock	e3	3f8	b1	0	0		
+hod	Unlocks	Collectible: Bookshelf	e3	3f8	b2	0	0		
+hod	Unlocks	Collectible: Old Radio	e3	3f8	b3	0	0		
+hod	Unlocks	Collectible: Silver Dishes	e3	3f8	b4	0	0		
+hod	Unlocks	Collectible: Antique Table	e3	3f8	b5	0	0		
+hod	Unlocks	Collectible: Chair	e3	3f8	b6	0	0		
+hod	Unlocks	Collectible: Rocking Chair	e3	3f8	b7	0	0		
+hod	Unlocks	Collectible: Silk Curtain	e4	3f8	b0	0	0		
+hod	Unlocks	Collectible: Ancient Urn	e4	3f8	b1	0	0		
+hod	Unlocks	Collectible: Wizard's Urn	e4	3f8	b2	0	0		
+hod	Unlocks	Collectible: Pretty Vase	e4	3f8	b3	0	0		
+hod	Unlocks	Collectible: Side Table	e4	3f8	b4	0	0		
+hod	Unlocks	Collectible: Teacup	e4	3f8	b5	0	0		
+hod	Unlocks	Collectible: Teapot	e4	3f8	b6	0	0		
+hod	Unlocks	Collectible: Wine Glass	e4	3f8	b7	0	0		
+hod	Unlocks	Collectible: Hero Statue	e5	3f8	b0	0	0		
+hod	Unlocks	Collectible: Smiling Statue	e5	3f8	b1	0	0		
+hod	Unlocks	Collectible: Sage Statue	e5	3f8	b2	0	0		
+hod	Unlocks	Collectible: Raccoon Figure	e5	3f8	b3	0	0		
+hod	Unlocks	Collectible: Lucky Cat	e5	3f8	b4	0	0		
+hod	Unlocks	Collectible: Phonograph	e5	3f8	b5	0	0		
+hod	Unlocks	Collectible: Stuffed Stag	e5	3f8	b6	0	0		
+hod	Unlocks	Collectible: Candleholder	e5	3f8	b7	0	0		
+hod	Unlocks	Collectible: Candlestick	e6	3f8	b0	0	0		
+hod	Unlocks	Collectible: Silver Trinket	e6	3f8	b1	0	0		
+hod	Unlocks	Collectible: Gold Trinket	e6	3f8	b2	0	0		
+hod	Unlocks	Collectible: Strange Mirror	e6	3f8	b3	0	0		
+hod	Unlocks	Collectible: Castle Drawing	e6	3f8	b4	0	0		
+hod	Unlocks	Collectible: King-size Bed	e6	3f8	b5	0	0		
+hod	Unlocks	Collectible: Closet	e6	3f8	b6	0	0		
+aos	Status	Gold	44	8f8	u32	0	999999		1b4:8f8
+aos	Unlocks	Warp: Castle Corridor	484	8f8	b0	0	0		
+aos	Unlocks	Warp: Dance Hall	484	8f8	b1	0	0		
+aos	Unlocks	Warp: Inner Quarters	484	8f8	b2	0	0		
+aos	Unlocks	Warp: Top Floor	484	8f8	b3	0	0		
+aos	Unlocks	Warp: Clock Tower	484	8f8	b4	0	0		
+aos	Unlocks	Warp: Chapel	484	8f8	b5	0	0		
+aos	Unlocks	Warp: Underground Reservoir	484	8f8	b6	0	0		
+aos	Unlocks	Warp: The Arena	484	8f8	b7	0	0		
+aos	Status	Level	2d	8f8	u8	1	99		1ac:8f8
+aos	Status	Experience	40	8f8	u32	0	99999999		
+aos	Status	HP	2e	8f8	u16	1	9999		
+aos	Status	Max HP	32	8f8	u16	1	9999		
+aos	Status	MP	30	8f8	u16	0	9999		
+aos	Status	Max MP	34	8f8	u16	0	9999		
+aos	Status	Strength	36	8f8	u16	1	999		
+aos	Status	Constitution	38	8f8	u16	1	999		
+aos	Status	Intelligence	3a	8f8	u16	1	999		
+aos	Status	Luck	3c	8f8	u16	1	999		
+aos	Status	Bullet Soul	1d	8f8	u8	0	0	aos.bulletSouls	
+aos	Status	Guardian Soul	1e	8f8	u8	0	0	aos.guardianSouls	
+aos	Status	Enchanted Soul	1f	8f8	u8	0	0	aos.enchantedSouls	
+aos	Status	Hand	1c	8f8	u8	0	0	aos.hand	
+aos	Status	Body	20	8f8	u8	0	0	aos.body	
+aos	Status	Accessory	21	8f8	u8	0	0	aos.accessories	
+aos	Souls	Killer Mantle	ea	8f8	lo	0	9		
+aos	Souls	Disc Armor	de	8f8	hi	0	9		
+aos	Souls	Mudman	da	8f8	lo	0	9		
+aos	Souls	Killer Doll	e9	8f8	lo	0	9		
+aos	Souls	Winged Skeleton	d0	8f8	lo	0	9		
+aos	Souls	Bat	d0	8f8	hi	0	9		
+aos	Souls	Skeleton	d1	8f8	lo	0	9		
+aos	Souls	Merman	d1	8f8	hi	0	9		
+aos	Souls	Axe Armor	d2	8f8	lo	0	9		
+aos	Souls	Skull Archer	d2	8f8	hi	0	9		
+aos	Souls	Killer Fish	d3	8f8	lo	0	9		
+aos	Souls	Blue Crow	d3	8f8	hi	0	9		
+aos	Souls	Zombie Solider	d4	8f8	lo	0	9		
+aos	Souls	Ghost	d4	8f8	hi	0	9		
+aos	Souls	Siren	d5	8f8	lo	0	9		
+aos	Souls	Tiny Devil	d5	8f8	hi	0	9		
+aos	Souls	Durga	d6	8f8	lo	0	9		
+aos	Souls	Rock Armor	d6	8f8	hi	0	9		
+aos	Souls	Student Witch	d7	8f8	lo	0	9		
+aos	Souls	Arachne	d7	8f8	hi	0	9		
+aos	Souls	Fleaman	d8	8f8	lo	0	9		
+aos	Souls	Evil Butcher	d8	8f8	hi	0	9		
+aos	Souls	Waiter Skeleton	d9	8f8	lo	0	9		
+aos	Souls	Altair	d9	8f8	hi	0	9		
+aos	Souls	Cockatrice	da	8f8	hi	0	9		
+aos	Souls	Werewolf	db	8f8	lo	0	9		
+aos	Souls	Harpy	db	8f8	hi	0	9		
+aos	Souls	Une	dc	8f8	lo	0	9		
+aos	Souls	Needles	dc	8f8	hi	0	9		
+aos	Souls	Man-Eater	dd	8f8	lo	0	9		
+aos	Souls	Ukoback	dd	8f8	hi	0	9		
+aos	Souls	Fish Head	de	8f8	lo	0	9		
+aos	Souls	Nightmare	df	8f8	lo	0	9		
+aos	Souls	Slime	df	8f8	hi	0	9		
+aos	Souls	Dryad	e0	8f8	lo	0	9		
+aos	Souls	Ripper	e0	8f8	hi	0	9		
+aos	Souls	Werejaguar	e1	8f8	lo	0	9		
+aos	Souls	Weretiger	e1	8f8	hi	0	9		
+aos	Souls	Biphron	e2	8f8	lo	0	9		
+aos	Souls	Mandragora	e2	8f8	hi	0	9		
+aos	Souls	Beam Skeleton	e3	8f8	lo	0	9		
+aos	Souls	Skull Millione	e3	8f8	hi	0	9		
+aos	Souls	Giant Skeleton	e4	8f8	lo	0	9		
+aos	Souls	Gladiator	e4	8f8	hi	0	9		
+aos	Souls	Demon Lord	e5	8f8	lo	0	9		
+aos	Souls	Flame Demon	e5	8f8	hi	0	9		
+aos	Souls	Lightning Doll	e6	8f8	lo	0	9		
+aos	Souls	Valkyrie	e6	8f8	hi	0	9		
+aos	Souls	Bomber Armor	e7	8f8	lo	0	9		
+aos	Souls	Red Minotaur	e7	8f8	hi	0	9		
+aos	Souls	Legion	e8	8f8	lo	0	9		
+aos	Souls	Balore	e8	8f8	hi	0	9		
+aos	Souls	Nemesis	e9	8f8	hi	0	9		
+aos	Souls	Kyoma Demon	ea	8f8	hi	0	9		
+aos	Souls	Chronomage	eb	8f8	lo	0	9		
+aos	Souls	Devil	110	8f8	hi	0	9		
+aos	Souls	Alastor	113	8f8	lo	0	9		
+aos	Souls	Great Armor	10b	8f8	hi	0	9		
+aos	Souls	Giant Bat	108	8f8	hi	0	9		
+aos	Souls	Flying Armor	108	8f8	lo	0	9		
+aos	Souls	Black Panther	109	8f8	lo	0	9		
+aos	Souls	Buer	109	8f8	hi	0	9		
+aos	Souls	Witch	10a	8f8	lo	0	9		
+aos	Souls	Giant Ghost	10a	8f8	hi	0	9		
+aos	Souls	Final Guard	10b	8f8	lo	0	9		
+aos	Souls	Catoblepas	10c	8f8	lo	0	9		
+aos	Souls	Bone Pillar	10c	8f8	hi	0	9		
+aos	Souls	Cagnazzo	10d	8f8	lo	0	9		
+aos	Souls	Big Golem	10d	8f8	hi	0	9		
+aos	Souls	Shadow Knight	10e	8f8	lo	0	9		
+aos	Souls	Creaking Skull	10e	8f8	hi	0	9		
+aos	Souls	Medusa Head	10f	8f8	lo	0	9		
+aos	Souls	Persephone	10f	8f8	hi	0	9		
+aos	Souls	Alura Une	110	8f8	lo	0	9		
+aos	Souls	Manticore	111	8f8	lo	0	9		
+aos	Souls	Curly	111	8f8	hi	0	9		
+aos	Souls	Sky Fish	112	8f8	lo	0	9		
+aos	Souls	Imp	112	8f8	hi	0	9		
+aos	Souls	Death	113	8f8	hi	0	9		
+aos	Souls	Gremlin	133	8f8	lo	0	9		
+aos	Souls	Skula	122	8f8	hi	0	9		
+aos	Souls	Dead Crusader	130	8f8	lo	0	9		
+aos	Souls	Undine	122	8f8	lo	0	9		
+aos	Souls	Zombie Officer	123	8f8	lo	0	9		
+aos	Souls	Iron Golem	123	8f8	hi	0	9		
+aos	Souls	Dead Warrior	124	8f8	lo	0	9		
+aos	Souls	Peeping Eye	124	8f8	hi	0	9		
+aos	Souls	Succubus	125	8f8	lo	0	9		
+aos	Souls	Flesh Golem	125	8f8	hi	0	9		
+aos	Souls	Tsuchinoko	126	8f8	lo	0	9		
+aos	Souls	Giant Worm	126	8f8	hi	0	9		
+aos	Souls	Wooden Golem	127	8f8	lo	0	9		
+aos	Souls	Zombie	127	8f8	hi	0	9		
+aos	Souls	Lubicant	128	8f8	lo	0	9		
+aos	Souls	Headhunter	128	8f8	hi	0	9		
+aos	Souls	Basilisk	129	8f8	lo	0	9		
+aos	Souls	Erinys	129	8f8	hi	0	9		
+aos	Souls	Mimic	12a	8f8	lo	0	9		
+aos	Souls	Arc Demon	12a	8f8	hi	0	9		
+aos	Souls	Poison Worm	12b	8f8	lo	0	9		
+aos	Souls	Ectoplasm	12b	8f8	hi	0	9		
+aos	Souls	Gargoyle	12c	8f8	lo	0	9		
+aos	Souls	Skeleton Knight	12c	8f8	hi	0	9		
+aos	Souls	Minotaur	12d	8f8	lo	0	9		
+aos	Souls	Golem	12d	8f8	hi	0	9		
+aos	Souls	Triton	12e	8f8	lo	0	9		
+aos	Souls	White Dragon	12e	8f8	hi	0	9		
+aos	Souls	Quezcoatl	12f	8f8	lo	0	9		
+aos	Souls	Gorgon	12f	8f8	hi	0	9		
+aos	Souls	Red Crow	130	8f8	hi	0	9		
+aos	Souls	Lilith	131	8f8	lo	0	9		
+aos	Souls	Bael	131	8f8	hi	0	9		
+aos	Souls	Stolas	132	8f8	lo	0	9		
+aos	Souls	Ghost Dancer	132	8f8	hi	0	9		
+aos	Inventory	Knife	68	8f8	u8	0	9		
+aos	Inventory	Baselard	69	8f8	u8	0	9		
+aos	Inventory	Combat Knife	6a	8f8	u8	0	9		
+aos	Inventory	Short Sword	6b	8f8	u8	0	9		
+aos	Inventory	Bastard Sword	6c	8f8	u8	0	9		
+aos	Inventory	Whip Sword	6d	8f8	u8	0	9		
+aos	Inventory	Gladius	6e	8f8	u8	0	9		
+aos	Inventory	Gram	6f	8f8	u8	0	9		
+aos	Inventory	Milican's Sword	70	8f8	u8	0	9		
+aos	Inventory	Hrunting	71	8f8	u8	0	9		
+aos	Inventory	Mystletain	72	8f8	u8	0	9		
+aos	Inventory	Rahab's Sword	73	8f8	u8	0	9		
+aos	Inventory	Durandal	74	8f8	u8	0	9		
+aos	Inventory	Laevatain	75	8f8	u8	0	9		
+aos	Inventory	Burtgang	76	8f8	u8	0	9		
+aos	Inventory	Kaladbolg	77	8f8	u8	0	9		
+aos	Inventory	Vjaya	78	8f8	u8	0	9		
+aos	Inventory	Balmung	79	8f8	u8	0	9		
+aos	Inventory	Broadsword	7a	8f8	u8	0	9		
+aos	Inventory	Scimitar	7b	8f8	u8	0	9		
+aos	Inventory	Claymore	7c	8f8	u8	0	9		
+aos	Inventory	Great Sword	7d	8f8	u8	0	9		
+aos	Inventory	Joyeuse	7e	8f8	u8	0	9		
+aos	Inventory	Dainslef	7f	8f8	u8	0	9		
+aos	Inventory	Ascalon	80	8f8	u8	0	9		
+aos	Inventory	Claimh Solais	81	8f8	u8	0	9		
+aos	Inventory	Final Sword	82	8f8	u8	0	9		
+aos	Inventory	Bamboo Sword	83	8f8	u8	0	9		
+aos	Inventory	Katana	84	8f8	u8	0	9		
+aos	Inventory	Osafune	85	8f8	u8	0	9		
+aos	Inventory	Onikiri	86	8f8	u8	0	9		
+aos	Inventory	Kunitsuna	87	8f8	u8	0	9		
+aos	Inventory	Yasutsuna	88	8f8	u8	0	9		
+aos	Inventory	Muramasa	89	8f8	u8	0	9		
+aos	Inventory	Hammer	8a	8f8	u8	0	9		
+aos	Inventory	Warhammer	8b	8f8	u8	0	9		
+aos	Inventory	Excalibur	8c	8f8	u8	0	9		
+aos	Inventory	Tallhammer	8d	8f8	u8	0	9		
+aos	Inventory	Battle Axe	8e	8f8	u8	0	9		
+aos	Inventory	Death's Sickle	8f	8f8	u8	0	9		
+aos	Inventory	Rapier	90	8f8	u8	0	9		
+aos	Inventory	Estoc	91	8f8	u8	0	9		
+aos	Inventory	Cutall	92	8f8	u8	0	9		
+aos	Inventory	Spear	93	8f8	u8	0	9		
+aos	Inventory	Trident	94	8f8	u8	0	9		
+aos	Inventory	Lance	95	8f8	u8	0	9		
+aos	Inventory	Partizan	96	8f8	u8	0	9		
+aos	Inventory	Gabolg	97	8f8	u8	0	9		
+aos	Inventory	Gungner	98	8f8	u8	0	9		
+aos	Inventory	Ronginus' Spear	99	8f8	u8	0	9		
+aos	Inventory	Cestus	9a	8f8	u8	0	9		
+aos	Inventory	Kaiser Knuckle	9b	8f8	u8	0	9		
+aos	Inventory	Mach Punch	9c	8f8	u8	0	9		
+aos	Inventory	Whip Knuckle	9d	8f8	u8	0	9		
+aos	Inventory	Poison Fist	9e	8f8	u8	0	9		
+aos	Inventory	Handgun	9f	8f8	u8	0	9		
+aos	Inventory	Silver Gun	a0	8f8	u8	0	9		
+aos	Inventory	Positron Rifle	a1	8f8	u8	0	9		
+aos	Inventory	Valmanway	a2	8f8	u8	0	9		
+aos	Inventory	Casual Clothes	a3	8f8	u8	0	9		
+aos	Inventory	Cloth Tunic	a4	8f8	u8	0	9		
+aos	Inventory	Gym Clothes	a5	8f8	u8	0	9		
+aos	Inventory	War Fatigues	a6	8f8	u8	0	9		
+aos	Inventory	Ninja Suit	a7	8f8	u8	0	9		
+aos	Inventory	Soldier Uniform	a8	8f8	u8	0	9		
+aos	Inventory	Pitch Black Suit	a9	8f8	u8	0	9		
+aos	Inventory	Olrox's Suit	aa	8f8	u8	0	9		
+aos	Inventory	Dracula's Tunic	ab	8f8	u8	0	9		
+aos	Inventory	Leather Plate	ac	8f8	u8	0	9		
+aos	Inventory	Copper Plate	ad	8f8	u8	0	9		
+aos	Inventory	Iron Plate	ae	8f8	u8	0	9		
+aos	Inventory	Steel Plate	af	8f8	u8	0	9		
+aos	Inventory	Silver Plate	b0	8f8	u8	0	9		
+aos	Inventory	Gold Plate	b1	8f8	u8	0	9		
+aos	Inventory	Eversing	b2	8f8	u8	0	9		
+aos	Inventory	Samurai Armor	b3	8f8	u8	0	9		
+aos	Inventory	Silk Robe	b4	8f8	u8	0	9		
+aos	Inventory	Elfin Robe	b5	8f8	u8	0	9		
+aos	Inventory	Death's Robe	b6	8f8	u8	0	9		
+aos	Inventory	Demon's Mail	b7	8f8	u8	0	9		
+aos	Inventory	Armor of Fire	b8	8f8	u8	0	9		
+aos	Inventory	Armor of Water	b9	8f8	u8	0	9		
+aos	Inventory	Blocking Mail	ba	8f8	u8	0	9		
+aos	Inventory	Army Jacket	bb	8f8	u8	0	9		
+aos	Inventory	Cape	bc	8f8	u8	0	9		
+aos	Inventory	Crimson Cloak	bd	8f8	u8	0	9		
+aos	Inventory	Black Cloak	be	8f8	u8	0	9		
+aos	Inventory	Pendant	bf	8f8	u8	0	9		
+aos	Inventory	Heart Pendant	c0	8f8	u8	0	9		
+aos	Inventory	Scarf	c1	8f8	u8	0	9		
+aos	Inventory	Red Scarf	c2	8f8	u8	0	9		
+aos	Inventory	Ancient Belt	c3	8f8	u8	0	9		
+aos	Inventory	Black Belt	c4	8f8	u8	0	9		
+aos	Inventory	Skull Necklace	c5	8f8	u8	0	9		
+aos	Inventory	Flame Necklace	c6	8f8	u8	0	9		
+aos	Inventory	Satan's Ring	c7	8f8	u8	0	9		
+aos	Inventory	Tear of Blood	c8	8f8	u8	0	9		
+aos	Inventory	Lucky Charm	c9	8f8	u8	0	9		
+aos	Inventory	Rare Ring	ca	8f8	u8	0	9		
+aos	Inventory	Soul Eater Ring	cb	8f8	u8	0	9		
+aos	Inventory	Rune Ring	cc	8f8	u8	0	9		
+aos	Inventory	Sherman Ring	cd	8f8	u8	0	9		
+aos	Inventory	Gold Ring	ce	8f8	u8	0	9		
+aos	Inventory	Chaos Ring	cf	8f8	u8	0	9		
+aos	Inventory	Potion	48	8f8	u8	0	9		
+aos	Inventory	High Potion	49	8f8	u8	0	9		
+aos	Inventory	Super Potion	4a	8f8	u8	0	9		
+aos	Inventory	Meat Strip	4b	8f8	u8	0	9		
+aos	Inventory	Tasty Meat	4c	8f8	u8	0	9		
+aos	Inventory	Mind Up	4d	8f8	u8	0	9		
+aos	Inventory	High Mind Up	4e	8f8	u8	0	9		
+aos	Inventory	Mana Prism	4f	8f8	u8	0	9		
+aos	Inventory	Anti-Venom	50	8f8	u8	0	9		
+aos	Inventory	Uncurse Potion	51	8f8	u8	0	9		
+aos	Inventory	Potato Pancake	52	8f8	u8	0	9		
+aos	Inventory	Beef Curry	53	8f8	u8	0	9		
+aos	Inventory	Ramen	54	8f8	u8	0	9		
+aos	Inventory	Cream Soda	55	8f8	u8	0	9		
+aos	Inventory	Cream Puff	56	8f8	u8	0	9		
+aos	Inventory	Milk	57	8f8	u8	0	9		
+aos	Inventory	Coffee	58	8f8	u8	0	9		
+aos	Inventory	Tea	59	8f8	u8	0	9		
+aos	Inventory	Pudding	5a	8f8	u8	0	9		
+aos	Inventory	Strawberry	5b	8f8	u8	0	9		
+aos	Inventory	Melon	5c	8f8	u8	0	9		
+aos	Inventory	Grapes	5d	8f8	u8	0	9		
+aos	Inventory	Persimmon	5e	8f8	u8	0	9		
+aos	Inventory	Rotten Meat	5f	8f8	u8	0	9		
+aos	Inventory	Spoiled Milk	60	8f8	u8	0	9		
+aos	Inventory	Skeleteon Key	61	8f8	u8	0	9		
+aos	Inventory	Ancient Book 1	62	8f8	u8	0	9		
+aos	Inventory	Ancient Book 2	63	8f8	u8	0	9		
+aos	Inventory	Ancient Book 3	64	8f8	u8	0	9		
+aos	Inventory	CASTLE MAP 1	65	8f8	u8	0	9		
+aos	Inventory	CASTLE MAP 2	66	8f8	u8	0	9		
+aos	Inventory	CASTLE MAP 3	67	8f8	u8	0	9		
+aos	Unlocks	Ability: Grave Keeper	146	8f8	b0	0	0		
+aos	Unlocks	Ability: Skeleton Blaze	146	8f8	b4	0	0		
+aos	Unlocks	Ability: Malphas	147	8f8	b0	0	0		
+aos	Unlocks	Ability: Kicker Skeleton	147	8f8	b4	0	0		
+aos	Unlocks	Ability: Hippogryph	148	8f8	b0	0	0		
+aos	Unlocks	Ability: Galamoth	148	8f8	b4	0	0		
+dos	Modes	Boss Rush Mode	6a	0	b0	0	0		
+dos	Modes	Sound Mode	6a	0	b1	0	0		
+dos	Modes	Julius Mode	6a	0	b2	0	0		
+dos	Status	Difficulty	491	540	u8	0	0	dos.difficulties	
+dos	Status	Gold	5a4	540	u32	0	9999999		48:4
+dos	Unlocks	Warp: The Lost Village	3e0	540	b0	0	0		
+dos	Unlocks	Warp: Demon Guest House	3e0	540	b1	0	0		
+dos	Unlocks	Warp: Wizardry Lab	3e0	540	b2	0	0		
+dos	Unlocks	Warp: Garden of Madness	3e0	540	b3	0	0		
+dos	Unlocks	Warp: The Dark Chapel	3e0	540	b4	0	0		
+dos	Unlocks	Warp: Condemned Tower	3e0	540	b5	0	0		
+dos	Unlocks	Warp: Mine of Judgment	3e0	540	b6	0	0		
+dos	Unlocks	Warp: Subterranean Hell	3e0	540	b7	0	0		
+dos	Unlocks	Warp: Silenced Ruins	3e1	540	b0	0	0		
+dos	Unlocks	Warp: Cursed Clock Tower	3e1	540	b1	0	0		
+dos	Unlocks	Warp: The Pinnacle	3e1	540	b2	0	0		
+dos	Unlocks	Warp: The Abyss	3e1	540	b3	0	0		
+dos	Status	Level	564	540	u8	1	99		2c:1
+dos	Status	Experience	5a0	540	u32	0	99999999		
+dos	Status	HP	568	540	u16	1	9999		
+dos	Status	Max HP	56a	540	u16	1	9999		
+dos	Status	MP	56c	540	u16	0	9999		
+dos	Status	Max MP	56e	540	u16	0	9999		
+dos	Status	Bullet Soul	570	540	u16	0	0	dos.bulletSouls	
+dos	Status	Guardian Soul	572	540	u16	0	0	dos.guardianSouls	
+dos	Status	Enchant Soul	574	540	u16	0	0	dos.enchantSouls	
+dos	Status	Set A: Bullet Soul	57e	540	u16	0	0	dos.bulletSouls	
+dos	Status	Set A: Guardian Soul	580	540	u16	0	0	dos.guardianSouls	
+dos	Status	Set A: Enchant Soul	582	540	u16	0	0	dos.enchantSouls	
+dos	Status	Set B: Bullet Soul	586	540	u16	0	0	dos.bulletSouls	
+dos	Status	Set B: Guardian Soul	588	540	u16	0	0	dos.guardianSouls	
+dos	Status	Set B: Enchant Soul	58a	540	u16	0	0	dos.enchantSouls	
+dos	Status	Hand	578	540	u16	0	0	dos.hand	
+dos	Status	Body	57a	540	u16	0	0	dos.body	
+dos	Status	Accessory	57c	540	u16	0	0	dos.accessories	
+dos	Status	Set A: Hand	58e	540	u16	0	0	dos.hand	
+dos	Status	Set A: Body	590	540	u16	0	0	dos.body	
+dos	Status	Set A: Accessory	592	540	u16	0	0	dos.accessories	
+dos	Status	Set B: Hand	594	540	u16	0	0	dos.hand	
+dos	Status	Set B: Body	596	540	u16	0	0	dos.body	
+dos	Status	Set B: Accessory	598	540	u16	0	0	dos.accessories	
+dos	Souls	Puppet Master	308	540	lo	0	9		
+dos	Souls	Zephyr	308	540	hi	0	9		
+dos	Souls	Paranoia	309	540	lo	0	9		
+dos	Souls	Imp	309	540	hi	0	9		
+dos	Souls	Skeleton	30a	540	lo	0	9		
+dos	Souls	Zombie	30a	540	hi	0	9		
+dos	Souls	Axe Armor	30b	540	lo	0	9		
+dos	Souls	Student Witch	30b	540	hi	0	9		
+dos	Souls	Warg	30c	540	lo	0	9		
+dos	Souls	Bomber Armor	30c	540	hi	0	9		
+dos	Souls	Amalaric Sniper	30d	540	lo	0	9		
+dos	Souls	Save Troll	30d	540	hi	0	9		
+dos	Souls	Waiter Skeleton	30e	540	lo	0	9		
+dos	Souls	Slime	30e	540	hi	0	9		
+dos	Souls	Yorick	30f	540	lo	0	9		
+dos	Souls	Une	30f	540	hi	0	9		
+dos	Souls	Mandragora	310	540	lo	0	9		
+dos	Souls	Rycuda	310	540	hi	0	9		
+dos	Souls	Fleaman	311	540	lo	0	9		
+dos	Souls	Ripper	311	540	hi	0	9		
+dos	Souls	Guillotiner	312	540	lo	0	9		
+dos	Souls	Killer Clown	312	540	hi	0	9		
+dos	Souls	Malachi	313	540	lo	0	9		
+dos	Souls	Disc Armor	313	540	hi	0	9		
+dos	Souls	Great Axe Armor	314	540	lo	0	9		
+dos	Souls	Slaughterer	314	540	hi	0	9		
+dos	Souls	Hell Boar	315	540	lo	0	9		
+dos	Souls	Frozen Shade	315	540	hi	0	9		
+dos	Souls	Merman	316	540	lo	0	9		
+dos	Souls	Larva	316	540	hi	0	9		
+dos	Souls	Ukoback	317	540	lo	0	9		
+dos	Souls	Decarabia	317	540	hi	0	9		
+dos	Souls	Succubus	318	540	lo	0	9		
+dos	Souls	Slogra	318	540	hi	0	9		
+dos	Souls	Erinys	319	540	lo	0	9		
+dos	Souls	Homonculus	319	540	hi	0	9		
+dos	Souls	Witch	31a	540	lo	0	9		
+dos	Souls	Fish Head	31a	540	hi	0	9		
+dos	Souls	Mollusca	31b	540	lo	0	9		
+dos	Souls	Dead Mate	31b	540	hi	0	9		
+dos	Souls	Killer Fish	31c	540	lo	0	9		
+dos	Souls	Malacoda	31c	540	hi	0	9		
+dos	Souls	Flame Demon	31d	540	lo	0	9		
+dos	Souls	Aguni	31d	540	hi	0	9		
+dos	Souls	Abaddon	31e	540	lo	0	9		
+dos	Souls	Hell Fire	31e	540	hi	0	9		
+dos	Souls	Flying Armor	322	540	hi	0	9		
+dos	Souls	Bat Company	323	540	lo	0	9		
+dos	Souls	Black Panther	323	540	hi	0	9		
+dos	Souls	Armor Knight	324	540	lo	0	9		
+dos	Souls	Spin Devil	324	540	hi	0	9		
+dos	Souls	Skull Archer	325	540	lo	0	9		
+dos	Souls	Ghost	325	540	hi	0	9		
+dos	Souls	Yeti	326	540	lo	0	9		
+dos	Souls	Buer	326	540	hi	0	9		
+dos	Souls	Manticore	327	540	lo	0	9		
+dos	Souls	Mushussu	327	540	hi	0	9		
+dos	Souls	White Dragon	328	540	lo	0	9		
+dos	Souls	Catoblepas	328	540	hi	0	9		
+dos	Souls	Gorgon	329	540	lo	0	9		
+dos	Souls	Persephone	329	540	hi	0	9		
+dos	Souls	Flying Humanoid	32a	540	lo	0	9		
+dos	Souls	Devil	32a	540	hi	0	9		
+dos	Souls	Medusa Head	32b	540	lo	0	9		
+dos	Souls	Final Guard	32b	540	hi	0	9		
+dos	Souls	Werewold	32c	540	lo	0	9		
+dos	Souls	Alura Une	32c	540	hi	0	9		
+dos	Souls	Iron Golem	32d	540	lo	0	9		
+dos	Souls	Bone Ark	32d	540	hi	0	9		
+dos	Souls	Barbariccia	32e	540	lo	0	9		
+dos	Souls	Valkyrie	32e	540	hi	0	9		
+dos	Souls	Bat	32f	540	lo	0	9		
+dos	Souls	Great Arlir	32f	540	hi	0	9		
+dos	Souls	Mini Devil	330	540	lo	0	9		
+dos	Souls	Harpy	330	540	hi	0	9		
+dos	Souls	Corpseweed	331	540	lo	0	9		
+dos	Souls	Quetzalcoatl	331	540	hi	0	9		
+dos	Souls	Needles	332	540	lo	0	9		
+dos	Souls	Alastor	332	540	hi	0	9		
+dos	Souls	Gaibon	333	540	lo	0	9		
+dos	Souls	Gergoth	333	540	hi	0	9		
+dos	Souls	Death	334	540	lo	0	9		
+dos	Souls	Golem	334	540	hi	0	9		
+dos	Souls	Bone Pillar	335	540	lo	0	9		
+dos	Souls	Lilith	335	540	hi	0	9		
+dos	Souls	Ghost Dancer	336	540	lo	0	9		
+dos	Souls	Tanjelly	336	540	hi	0	9		
+dos	Souls	Bugbear	337	540	lo	0	9		
+dos	Souls	Arc Demon	337	540	hi	0	9		
+dos	Souls	Giant Slug	338	540	lo	0	9		
+dos	Souls	Killer Doll	338	540	hi	0	9		
+dos	Souls	Tombstone	339	540	lo	0	9		
+dos	Souls	Treant	339	540	hi	0	9		
+dos	Souls	Ghoul	33a	540	lo	0	9		
+dos	Souls	Skelerang	33a	540	hi	0	9		
+dos	Souls	Skeleton Ape	33b	540	lo	0	9		
+dos	Souls	Dead Warrior	33b	540	hi	0	9		
+dos	Souls	Dead Pirate	33c	540	lo	0	9		
+dos	Souls	Draghignazzo	33c	540	hi	0	9		
+dos	Souls	Heart Eater	33d	540	lo	0	9		
+dos	Souls	Peeping Eye	33d	540	hi	0	9		
+dos	Souls	Skeleton Farmer	33e	540	lo	0	9		
+dos	Souls	The Creature	33e	540	hi	0	9		
+dos	Souls	Mimic	33f	540	lo	0	9		
+dos	Souls	Mothman	33f	540	hi	0	9		
+dos	Souls	Ouja Table	340	540	lo	0	9		
+dos	Souls	Dead Crusader	340	540	hi	0	9		
+dos	Souls	Stolas	341	540	lo	0	9		
+dos	Souls	Wakwak Tree	341	540	hi	0	9		
+dos	Inventory	Bare knuckles	418	540	lo	0	9		
+dos	Inventory	Knife	418	540	hi	0	9		
+dos	Inventory	Combat Knife	419	540	lo	0	9		
+dos	Inventory	Baselard	419	540	hi	0	9		
+dos	Inventory	Cutall	41a	540	lo	0	9		
+dos	Inventory	Cinquedia	41a	540	hi	0	9		
+dos	Inventory	Rapier	41b	540	lo	0	9		
+dos	Inventory	Fleuret	41b	540	hi	0	9		
+dos	Inventory	Main Gauche	41c	540	lo	0	9		
+dos	Inventory	Small Sword	41c	540	hi	0	9		
+dos	Inventory	Estoc	41d	540	lo	0	9		
+dos	Inventory	Whip Sword	41d	540	hi	0	9		
+dos	Inventory	Garian Sword	41e	540	lo	0	9		
+dos	Inventory	Kris Naga	41e	540	hi	0	9		
+dos	Inventory	Nebula	41f	540	lo	0	9		
+dos	Inventory	Short Sword	41f	540	hi	0	9		
+dos	Inventory	Cutlass	420	540	lo	0	9		
+dos	Inventory	Long Sword	420	540	hi	0	9		
+dos	Inventory	Fragarach	421	540	lo	0	9		
+dos	Inventory	Hrunting	421	540	hi	0	9		
+dos	Inventory	Mystletain	422	540	lo	0	9		
+dos	Inventory	Joyeuse	422	540	hi	0	9		
+dos	Inventory	Milican's Sword	423	540	lo	0	9		
+dos	Inventory	Ice Brand	423	540	hi	0	9		
+dos	Inventory	Laevataub	424	540	lo	0	9		
+dos	Inventory	Burtgang	424	540	hi	0	9		
+dos	Inventory	Kaladbolg	425	540	lo	0	9		
+dos	Inventory	Valmanway	425	540	hi	0	9		
+dos	Inventory	Alucard Sword	426	540	lo	0	9		
+dos	Inventory	Claymore	426	540	hi	0	9		
+dos	Inventory	Falchion	427	540	lo	0	9		
+dos	Inventory	Great Sword	427	540	hi	0	9		
+dos	Inventory	Durandal	428	540	lo	0	9		
+dos	Inventory	Dainslef	428	540	hi	0	9		
+dos	Inventory	Ascalon	429	540	lo	0	9		
+dos	Inventory	Balmung	429	540	hi	0	9		
+dos	Inventory	Final Sword	42a	540	lo	0	9		
+dos	Inventory	Claimh Solais	42a	540	hi	0	9		
+dos	Inventory	Spear	42b	540	lo	0	9		
+dos	Inventory	Partizan	42b	540	hi	0	9		
+dos	Inventory	Halberd	42c	540	lo	0	9		
+dos	Inventory	Lance	42c	540	hi	0	9		
+dos	Inventory	Trident	42d	540	lo	0	9		
+dos	Inventory	Brionac	42d	540	hi	0	9		
+dos	Inventory	Geiborg	42e	540	lo	0	9		
+dos	Inventory	Longinus	42e	540	hi	0	9		
+dos	Inventory	Gungner	42f	540	lo	0	9		
+dos	Inventory	Mace	42f	540	hi	0	9		
+dos	Inventory	Morgenstern	430	540	lo	0	9		
+dos	Inventory	Mjollnjr	430	540	hi	0	9		
+dos	Inventory	Axe	431	540	lo	0	9		
+dos	Inventory	Battle Axe	431	540	hi	0	9		
+dos	Inventory	Bhui	432	540	lo	0	9		
+dos	Inventory	Great Axe	432	540	hi	0	9		
+dos	Inventory	Golden Axe	433	540	lo	0	9		
+dos	Inventory	Death Scythe	433	540	hi	0	9		
+dos	Inventory	Blunt Sword	434	540	lo	0	9		
+dos	Inventory	Katana	434	540	hi	0	9		
+dos	Inventory	Kotetsu	435	540	lo	0	9		
+dos	Inventory	Masamune	435	540	hi	0	9		
+dos	Inventory	Osafune	436	540	lo	0	9		
+dos	Inventory	Kunitsuna	436	540	hi	0	9		
+dos	Inventory	Yasutsuna	437	540	lo	0	9		
+dos	Inventory	Muramasa	437	540	hi	0	9		
+dos	Inventory	Brass Knuckles	438	540	lo	0	9		
+dos	Inventory	Cestus	438	540	hi	0	9		
+dos	Inventory	Whip Knuckle	439	540	lo	0	9		
+dos	Inventory	Mach Punch	439	540	hi	0	9		
+dos	Inventory	Kaiser Knuckle	43a	540	lo	0	9		
+dos	Inventory	Handgun	43a	540	hi	0	9		
+dos	Inventory	Silver Gun	43b	540	lo	0	9		
+dos	Inventory	Boomerang	43b	540	hi	0	9		
+dos	Inventory	Chakram	43c	540	lo	0	9		
+dos	Inventory	Tomahawk	43c	540	hi	0	9		
+dos	Inventory	Throwing Sickle	43d	540	lo	0	9		
+dos	Inventory	RPG	43d	540	hi	0	9		
+dos	Inventory	Terror Bear	43e	540	lo	0	9		
+dos	Inventory	Nunchakus	43e	540	hi	0	9		
+dos	Inventory	Whip	43f	540	lo	0	9		
+dos	Inventory	Casual Clothes	440	540	lo	0	9		
+dos	Inventory	Cloth Tunic	440	540	hi	0	9		
+dos	Inventory	Gym Clothes	441	540	lo	0	9		
+dos	Inventory	Kung Fu Suit	441	540	hi	0	9		
+dos	Inventory	Biker Jacket	442	540	lo	0	9		
+dos	Inventory	War Fatigues	442	540	hi	0	9		
+dos	Inventory	Ninja Suit	443	540	lo	0	9		
+dos	Inventory	Three 7s	443	540	hi	0	9		
+dos	Inventory	Justaucorps	444	540	lo	0	9		
+dos	Inventory	Army Jacket	444	540	hi	0	9		
+dos	Inventory	Pitch Black Suit	445	540	lo	0	9		
+dos	Inventory	Olrox's Suit	445	540	hi	0	9		
+dos	Inventory	Dracula's Tunic	446	540	lo	0	9		
+dos	Inventory	Leather Armor	446	540	hi	0	9		
+dos	Inventory	Breastplate	447	540	lo	0	9		
+dos	Inventory	Ring Mail	447	540	hi	0	9		
+dos	Inventory	Scale Mail	448	540	lo	0	9		
+dos	Inventory	Chain Mail	448	540	hi	0	9		
+dos	Inventory	Hauberk	449	540	lo	0	9		
+dos	Inventory	Cuirass	449	540	hi	0	9		
+dos	Inventory	Blocking Mail	44a	540	lo	0	9		
+dos	Inventory	Eversing	44a	540	hi	0	9		
+dos	Inventory	Demon's Mail	44b	540	lo	0	9		
+dos	Inventory	Silk Robe	44b	540	hi	0	9		
+dos	Inventory	Mage Robe	44c	540	lo	0	9		
+dos	Inventory	Elfin Robe	44c	540	hi	0	9		
+dos	Inventory	Wyrm Robe	44d	540	lo	0	9		
+dos	Inventory	Aquarius	44d	540	hi	0	9		
+dos	Inventory	Serenity Robe	44e	540	lo	0	9		
+dos	Inventory	Death's Robe	44e	540	hi	0	9		
+dos	Inventory	Cape	44f	540	lo	0	9		
+dos	Inventory	Traveler Cape	44f	540	hi	0	9		
+dos	Inventory	Crimson Cloak	450	540	lo	0	9		
+dos	Inventory	Black Cloak	450	540	hi	0	9		
+dos	Inventory	Pendant	451	540	lo	0	9		
+dos	Inventory	Heart Pendant	451	540	hi	0	9		
+dos	Inventory	Skull Necklace	452	540	lo	0	9		
+dos	Inventory	Flame Necklace	452	540	hi	0	9		
+dos	Inventory	Rosary	453	540	lo	0	9		
+dos	Inventory	Scarf	453	540	hi	0	9		
+dos	Inventory	Red Scarf	454	540	lo	0	9		
+dos	Inventory	Neck Warmer	454	540	hi	0	9		
+dos	Inventory	Power Belt	455	540	lo	0	9		
+dos	Inventory	Black Belt	455	540	hi	0	9		
+dos	Inventory	Megingiord	456	540	lo	0	9		
+dos	Inventory	Hoop Earring	456	540	hi	0	9		
+dos	Inventory	Turquoise Stud	457	540	lo	0	9		
+dos	Inventory	Silver Stud	457	540	hi	0	9		
+dos	Inventory	Gold Stud	458	540	lo	0	9		
+dos	Inventory	Bloody Stud	458	540	hi	0	9		
+dos	Inventory	Platinum Stud	459	540	lo	0	9		
+dos	Inventory	Tear Of Blood	459	540	hi	0	9		
+dos	Inventory	Lucky Charm	45a	540	lo	0	9		
+dos	Inventory	Mina's Talisman	45a	540	hi	0	9		
+dos	Inventory	Satan's Ring	45b	540	lo	0	9		
+dos	Inventory	Rare Ring	45b	540	hi	0	9		
+dos	Inventory	Soul Eater Ring	45c	540	lo	0	9		
+dos	Inventory	Rune Ring	45c	540	hi	0	9		
+dos	Inventory	Shaman Ring	45d	540	lo	0	9		
+dos	Inventory	Gold Ring	45d	540	hi	0	9		
+dos	Inventory	Chaos Ring	45e	540	lo	0	9		
+dos	Inventory	Potion	3f4	540	lo	0	9		
+dos	Inventory	High Potion	3f4	540	hi	0	9		
+dos	Inventory	Super Potion	3f5	540	lo	0	9		
+dos	Inventory	Mind Up	3f5	540	hi	0	9		
+dos	Inventory	High Mind Up	3f6	540	lo	0	9		
+dos	Inventory	Mana Prism	3f6	540	hi	0	9		
+dos	Inventory	Anti-Venom	3f7	540	lo	0	9		
+dos	Inventory	Uncurse Potion	3f7	540	hi	0	9		
+dos	Inventory	Meat Strip	3f8	540	lo	0	9		
+dos	Inventory	Tasty Meat	3f8	540	hi	0	9		
+dos	Inventory	Rice Ball	3f9	540	lo	0	9		
+dos	Inventory	Mushroom	3f9	540	hi	0	9		
+dos	Inventory	Corn Soup	3fa	540	lo	0	9		
+dos	Inventory	Beef Curry	3fa	540	hi	0	9		
+dos	Inventory	Noodles	3fb	540	lo	0	9		
+dos	Inventory	Cream Soda	3fb	540	hi	0	9		
+dos	Inventory	Cream Puff	3fc	540	lo	0	9		
+dos	Inventory	Milk	3fc	540	hi	0	9		
+dos	Inventory	Coffee	3fd	540	lo	0	9		
+dos	Inventory	Tea	3fd	540	hi	0	9		
+dos	Inventory	Pudding	3fe	540	lo	0	9		
+dos	Inventory	Strawberry	3fe	540	hi	0	9		
+dos	Inventory	Melon	3ff	540	lo	0	9		
+dos	Inventory	Grapes	3ff	540	hi	0	9		
+dos	Inventory	Hamburger	400	540	lo	0	9		
+dos	Inventory	Fried Chicken	400	540	hi	0	9		
+dos	Inventory	Hot Dog	401	540	lo	0	9		
+dos	Inventory	Pumpkin Pie	401	540	hi	0	9		
+dos	Inventory	Pancake	402	540	lo	0	9		
+dos	Inventory	Piroshki	402	540	hi	0	9		
+dos	Inventory	Tinned Spinach	403	540	lo	0	9		
+dos	Inventory	Foie Gras	403	540	hi	0	9		
+dos	Inventory	Caviar	404	540	lo	0	9		
+dos	Inventory	Truffle	404	540	hi	0	9		
+dos	Inventory	Paella	405	540	lo	0	9		
+dos	Inventory	Spaghetti	405	540	hi	0	9		
+dos	Inventory	Ice Cream	406	540	lo	0	9		
+dos	Inventory	Salmon Meuniere	406	540	hi	0	9		
+dos	Inventory	Boiled Starfish	407	540	lo	0	9		
+dos	Inventory	Amanita	407	540	hi	0	9		
+dos	Inventory	Rotten Meat	408	540	lo	0	9		
+dos	Inventory	Spoiled Milk	408	540	hi	0	9		
+dos	Inventory	Rusty Food Tin	409	540	lo	0	9		
+dos	Inventory	CASTLE MAP 0	409	540	hi	0	9		
+dos	Inventory	CASTLE MAP 1	40a	540	lo	0	9		
+dos	Inventory	CASTLE MAP 2	40a	540	hi	0	9		
+dos	Inventory	UMA News 1-1	40b	540	lo	0	9		
+dos	Inventory	UMA News 1-2	40b	540	hi	0	9		
+dos	Inventory	UMA News 1-3	40c	540	lo	0	9		
+dos	Inventory	UMA News 2-1	40c	540	hi	0	9		
+dos	Inventory	UMA News 2-2	40d	540	lo	0	9		
+dos	Inventory	UMA News 2-3	40d	540	hi	0	9		
+dos	Inventory	UMA News 2-4	40e	540	lo	0	9		
+dos	Inventory	UMA News 3-1	40e	540	hi	0	9		
+dos	Inventory	UMA News 3-2	40f	540	lo	0	9		
+dos	Inventory	UMA News 3-3	40f	540	hi	0	9		
+dos	Inventory	UMA News 4	410	540	lo	0	9		
+dos	Inventory	Tower Key	410	540	hi	0	9		
+dos	Inventory	Konami Man	411	540	lo	0	9		
+dos	Inventory	Crown	411	540	hi	0	9		
+dos	Inventory	Bell	412	540	lo	0	9		
+dos	Unlocks	Ability: Balore	342	540	b0	0	0		
+dos	Unlocks	Ability: Malphas	342	540	b4	0	0		
+dos	Unlocks	Ability: Doppelganger	343	540	b0	0	0		
+dos	Unlocks	Ability: Rahab	343	540	b4	0	0		
+dos	Unlocks	Ability: Hippogryph	344	540	b0	0	0		
+dos	Unlocks	Ability: Procel	344	540	b4	0	0		
+dos	Unlocks	Ability: Mud Demon	345	540	b4	0	0		
+por	Status	Gold	3fad	1800	u32	0	99999999		30:28
+por	Status	HP	3f55	1800	u16	1	9999		
+por	Status	Bonus HP	3f41	1800	u16	0	480		
+por	Status	MP	3f59	1800	u16	0	9999		
+por	Status	Bonus MP	3f43	1800	u16	0	320		
+por	Unlocks	Relic: Change Cube	3a7f	1800	b0	0	0		
+por	Unlocks	Relic: Call Cube	3a7f	1800	b4	0	0		
+por	Unlocks	Relic: Skill Cube	3a80	1800	b0	0	0		
+por	Unlocks	Relic: Wait Cube	3a80	1800	b4	0	0		
+por	Unlocks	Relic: Acrobat Cube	3a81	1800	b0	0	0		
+por	Unlocks	Relic: Push Cube	3a81	1800	b4	0	0		
+por	Unlocks	Relic: Lizard Tail	3a82	1800	b0	0	0		
+por	Unlocks	Relic: Stone of Flight	3a82	1800	b4	0	0		
+por	Unlocks	Relic: Griffon Wing	3a83	1800	b0	0	0		
+por	Unlocks	Relic: Strength Glove	3a83	1800	b4	0	0		
+por	Unlocks	Relic: Spinning Art	3a84	1800	b0	0	0		
+por	Unlocks	Relic: Martial Art	3a84	1800	b4	0	0		
+por	Unlocks	Relic: Critical Art	3a85	1800	b0	0	0		
+por	Unlocks	Relic: Whip Skill 1	3a85	1800	b4	0	0		
+por	Unlocks	Relic: Whip Skill 2	3a86	1800	b0	0	0		
+por	Unlocks	Relic: Book of Spirits	3a86	1800	b4	0	0		
+ooe	Status	Gold	3b4	690	u32	0	9999999		
+ooe	Status	HP	358	690	u16	1	9999		
+ooe	Status	Max HP	35a	690	u16	1	9999		
+ooe	Status	MP	35c	690	u16	0	9999		
+ooe	Status	Max MP	35e	690	u16	0	9999		
+ooe	Status	Hearts	360	690	u16	0	999		
+ooe	Status	Max Hearts	362	690	u16	0	999		
+ooe	Status	Main	364	690	u16	0	0	ooe.handGlyphs	
+ooe	Status	Sub	366	690	u16	0	0	ooe.handGlyphs	
+ooe	Status	Back	368	690	u16	0	0	ooe.backGlyphs	
+ooe	Status	Glyph Union	36a	690	u16	0	0	ooe.glyphUnions	
+ooe	Status	Set A: Main	376	690	u16	0	0	ooe.handGlyphs	
+ooe	Status	Set A: Sub	378	690	u16	0	0	ooe.handGlyphs	
+ooe	Status	Set A: Back	37a	690	u16	0	0	ooe.backGlyphs	
+ooe	Status	Set B: Main	388	690	u16	0	0	ooe.handGlyphs	
+ooe	Status	Set B: Sub	38a	690	u16	0	0	ooe.handGlyphs	
+ooe	Status	Set B: Back	38c	690	u16	0	0	ooe.backGlyphs	
+ooe	Status	Set C: Main	39a	690	u16	0	0	ooe.handGlyphs	
+ooe	Status	Set C: Sub	39c	690	u16	0	0	ooe.handGlyphs	
+ooe	Status	Set C: Back	39e	690	u16	0	0	ooe.backGlyphs	
+ooe	Status	Head	36e	690	u16	0	0	ooe.headGears	
+ooe	Status	Body	36c	690	u16	0	0	ooe.bodyGears	
+ooe	Status	Legs	370	690	u16	0	0	ooe.legGears	
+ooe	Status	Accessory 1	372	690	u16	0	0	ooe.accessories	
+ooe	Status	Accessory 2	374	690	u16	0	0	ooe.accessories	
+ooe	Unlocks	Glyph: Confodere	48e	690	b0	0	0		
+ooe	Unlocks	Glyph: Vol Confodere	48f	690	b0	0	0		
+ooe	Unlocks	Glyph: Melio Confodere	490	690	b0	0	0		
+ooe	Unlocks	Glyph: Secare	491	690	b0	0	0		
+ooe	Unlocks	Glyph: Vol Secare	492	690	b0	0	0		
+ooe	Unlocks	Glyph: Melio Secare	493	690	b0	0	0		
+ooe	Unlocks	Glyph: Hasta	494	690	b0	0	0		
+ooe	Unlocks	Glyph: Vol Hasta	495	690	b0	0	0		
+ooe	Unlocks	Glyph: Melio Hasta	496	690	b0	0	0		
+ooe	Unlocks	Glyph: Macir	497	690	b0	0	0		
+ooe	Unlocks	Glyph: Vol Macir	498	690	b0	0	0		
+ooe	Unlocks	Glyph: Melio Macir	499	690	b0	0	0		
+ooe	Unlocks	Glyph: Arcus	49a	690	b0	0	0		
+ooe	Unlocks	Glyph: Vol Arcus	49b	690	b0	0	0		
+ooe	Unlocks	Glyph: Melio Arcus	49c	690	b0	0	0		
+ooe	Unlocks	Glyph: Ascia	49d	690	b0	0	0		
+ooe	Unlocks	Glyph: Vol Ascia	49e	690	b0	0	0		
+ooe	Unlocks	Glyph: Melio Ascia	49f	690	b0	0	0		
+ooe	Unlocks	Glyph: Falcis	4a0	690	b0	0	0		
+ooe	Unlocks	Glyph: Vol Falcis	4a1	690	b0	0	0		
+ooe	Unlocks	Glyph: Melio Falcis	4a2	690	b0	0	0		
+ooe	Unlocks	Glyph: Culter	4a3	690	b0	0	0		
+ooe	Unlocks	Glyph: Vol Culter	4a4	690	b0	0	0		
+ooe	Unlocks	Glyph: Melio Culter	4a5	690	b0	0	0		
+ooe	Unlocks	Glyph: Scutum	4a6	690	b0	0	0		
+ooe	Unlocks	Glyph: Vol Scutum	4a7	690	b0	0	0		
+ooe	Unlocks	Glyph: Melio Scutum	4a8	690	b0	0	0		
+ooe	Unlocks	Glyph: Redire	4a9	690	b0	0	0		
+ooe	Unlocks	Glyph: Cubus	4aa	690	b0	0	0		
+ooe	Unlocks	Glyph: Torpor	4ab	690	b0	0	0		
+ooe	Unlocks	Glyph: Lapiste	4ac	690	b0	0	0		
+ooe	Unlocks	Glyph: Pneuma	4ad	690	b0	0	0		
+ooe	Unlocks	Glyph: Ignis	4ae	690	b0	0	0		
+ooe	Unlocks	Glyph: Vol Ignis	4af	690	b0	0	0		
+ooe	Unlocks	Glyph: Grando	4b0	690	b0	0	0		
+ooe	Unlocks	Glyph: Vol Grando	4b1	690	b0	0	0		
+ooe	Unlocks	Glyph: Fulgur	4b2	690	b0	0	0		
+ooe	Unlocks	Glyph: Vol Fulgur	4b3	690	b0	0	0		
+ooe	Unlocks	Glyph: Luminatio	4b4	690	b0	0	0		
+ooe	Unlocks	Glyph: Vol Luminatio	4b5	690	b0	0	0		
+ooe	Unlocks	Glyph: Umbra	4b6	690	b0	0	0		
+ooe	Unlocks	Glyph: Vol Umbra	4b7	690	b0	0	0		
+ooe	Unlocks	Glyph: Morbus	4b8	690	b0	0	0		
+ooe	Unlocks	Glyph: Nitesco	4b9	690	b0	0	0		
+ooe	Unlocks	Glyph: Acerbatus	4ba	690	b0	0	0		
+ooe	Unlocks	Glyph: Globus	4bb	690	b0	0	0		
+ooe	Unlocks	Glyph: Dextro Custos	4bc	690	b0	0	0		
+ooe	Unlocks	Glyph: Sinestro Custos	4bd	690	b0	0	0		
+ooe	Unlocks	Glyph: Dominus Hatred	4be	690	b0	0	0		
+ooe	Unlocks	Glyph: Dominus Anger	4bf	690	b0	0	0		
+ooe	Unlocks	Glyph: Magnes	4c5	690	b0	0	0		
+ooe	Unlocks	Glyph: Paries	4c6	690	b0	0	0		
+ooe	Unlocks	Glyph: Volaticus	4c7	690	b0	0	0		
+ooe	Unlocks	Glyph: Rapidus Fio	4c8	690	b0	0	0		
+ooe	Unlocks	Glyph: Vis Fio	4c9	690	b0	0	0		
+ooe	Unlocks	Glyph: Fortis Fio	4ca	690	b0	0	0		
+ooe	Unlocks	Glyph: Sapiens Fio	4cb	690	b0	0	0		
+ooe	Unlocks	Glyph: Fides Fio	4cc	690	b0	0	0		
+ooe	Unlocks	Glyph: Felicem Fio	4cd	690	b0	0	0		
+ooe	Unlocks	Glyph: Inire Pecunia	4ce	690	b0	0	0		
+ooe	Unlocks	Glyph: Arma Felix	4cf	690	b0	0	0		
+ooe	Unlocks	Glyph: Arma Chiroptera	4d0	690	b0	0	0		
+ooe	Unlocks	Glyph: Arma Machina	4d1	690	b0	0	0		
+ooe	Unlocks	Glyph: Refectio	4d2	690	b0	0	0		
+ooe	Unlocks	Glyph: Arma Custos	4d3	690	b0	0	0		
+ooe	Unlocks	Glyph: Fidelis Caries	4d4	690	b0	0	0		
+ooe	Unlocks	Glyph: Fidelis Alate	4d5	690	b0	0	0		
+ooe	Unlocks	Glyph: Fidelis Polkir	4d6	690	b0	0	0		
+ooe	Unlocks	Glyph: Fidelis Noctua	4d7	690	b0	0	0		
+ooe	Unlocks	Glyph: Fidelis Medusa	4d8	690	b0	0	0		
+ooe	Unlocks	Glyph: Fidelis Aranea	4d9	690	b0	0	0		
+ooe	Unlocks	Glyph: Fidelis Mortus	4da	690	b0	0	0		
+ooe	Unlocks	Glyph: Dominus Agony	4db	690	b0	0	0		
+ooe	Unlocks	Glyph: Agartha	4dc	690	b0	0	0		
+ooe	Unlocks	Relic: Lizard Tail	4fc	690	b0	0	0		
+ooe	Unlocks	Relic: Ordinary Rock	4fd	690	b0	0	0		
+ooe	Unlocks	Relic: Serpent Scale	4fe	690	b0	0	0		
+ooe	Unlocks	Relic: Glyph Union	4ff	690	b0	0	0		
+ooe	Unlocks	Relic: Glyph Sleeve	500	690	b0	0	0		
+ooe	Unlocks	Relic: Book of Spirits	501	690	b0	0	0		
+por	Inventory	Potion	3bdd	1800	lo	0	9		
+por	Inventory	High Potion	3bdd	1800	hi	0	9		
+por	Inventory	Super Potion	3bde	1800	lo	0	9		
+por	Inventory	Tonic	3bde	1800	hi	0	9		
+por	Inventory	High Tonic	3bdf	1800	lo	0	9		
+por	Inventory	Super Tonic	3bdf	1800	hi	0	9		
+por	Inventory	Anti-Venom	3be0	1800	lo	0	9		
+por	Inventory	Uncurse Potion	3be0	1800	hi	0	9		
+por	Inventory	HP Max up	3be1	1800	lo	0	9		
+por	Inventory	MP Max up	3be1	1800	hi	0	9		
+por	Inventory	Beef Jerky	3be2	1800	lo	0	9		
+por	Inventory	Tasty Meat	3be2	1800	hi	0	9		
+por	Inventory	New York Steak	3be3	1800	lo	0	9		
+por	Inventory	Rice Ball	3be3	1800	hi	0	9		
+por	Inventory	Mushroom	3be4	1800	lo	0	9		
+por	Inventory	Corn Soup	3be4	1800	hi	0	9		
+por	Inventory	Curry	3be5	1800	lo	0	9		
+por	Inventory	Ramen Noodles	3be5	1800	hi	0	9		
+por	Inventory	Mint Sundae	3be6	1800	lo	0	9		
+por	Inventory	Cream Puff	3be6	1800	hi	0	9		
+por	Inventory	Milk	3be7	1800	lo	0	9		
+por	Inventory	Coffee	3be7	1800	hi	0	9		
+por	Inventory	Tea	3be8	1800	lo	0	9		
+por	Inventory	Pudding	3be8	1800	hi	0	9		
+por	Inventory	Strawberry	3be9	1800	lo	0	9		
+por	Inventory	Melon	3be9	1800	hi	0	9		
+por	Inventory	Grapes	3bea	1800	lo	0	9		
+por	Inventory	Hamburger	3bea	1800	hi	0	9		
+por	Inventory	Fried Chicken	3beb	1800	lo	0	9		
+por	Inventory	Hot Dog	3beb	1800	hi	0	9		
+por	Inventory	Pumpkin Pie	3bec	1800	lo	0	9		
+por	Inventory	Pancake	3bec	1800	hi	0	9		
+por	Inventory	Tinned Spinach	3bed	1800	lo	0	9		
+por	Inventory	Foie Gras	3bed	1800	hi	0	9		
+por	Inventory	Caviar	3bee	1800	lo	0	9		
+por	Inventory	Truffle	3bee	1800	hi	0	9		
+por	Inventory	Paella	3bef	1800	lo	0	9		
+por	Inventory	Spaghetti	3bef	1800	hi	0	9		
+por	Inventory	Ice Cream	3bf0	1800	lo	0	9		
+por	Inventory	Meuniere	3bf0	1800	hi	0	9		
+por	Inventory	Boiled Starfish	3bf1	1800	lo	0	9		
+por	Inventory	Wheat Roll	3bf1	1800	hi	0	9		
+por	Inventory	Sachertorte	3bf2	1800	lo	0	9		
+por	Inventory	NY Cheesecake	3bf2	1800	hi	0	9		
+por	Inventory	Mille-feuille	3bf3	1800	lo	0	9		
+por	Inventory	Tarte au Poire	3bf3	1800	hi	0	9		
+por	Inventory	Gateau Fraise	3bf4	1800	lo	0	9		
+por	Inventory	Kugelhopf	3bf4	1800	hi	0	9		
+por	Inventory	Green Tea Cake	3bf5	1800	lo	0	9		
+por	Inventory	Gateau Marron	3bf5	1800	hi	0	9		
+por	Inventory	Langues de Chat	3bf6	1800	lo	0	9		
+por	Inventory	Financier	3bf6	1800	hi	0	9		
+por	Inventory	Tropical Sundae	3bf7	1800	lo	0	9		
+por	Inventory	Pudding Bucket	3bf7	1800	hi	0	9		
+por	Inventory	Piyoko	3bf8	1800	lo	0	9		
+por	Inventory	1000 Year Egg	3bf8	1800	hi	0	9		
+por	Inventory	Jamon Iberico	3bf9	1800	lo	0	9		
+por	Inventory	Spicy Shrimp	3bf9	1800	hi	0	9		
+por	Inventory	Peking Duck	3bfa	1800	lo	0	9		
+por	Inventory	Pasta Carbonara	3bfa	1800	hi	0	9		
+por	Inventory	Penne Arrabiata	3bfb	1800	lo	0	9		
+por	Inventory	Powdered Milk	3bfb	1800	hi	0	9		
+por	Inventory	Rotten Durian	3bfc	1800	lo	0	9		
+por	Inventory	Ground Meat	3bfc	1800	hi	0	9		
+por	Inventory	Noodle Bun	3bfd	1800	lo	0	9		
+por	Inventory	Touch & Pop	3bfd	1800	hi	0	9		
+por	Inventory	Moldy Bread	3bfe	1800	lo	0	9		
+por	Inventory	Penters Natural	3bfe	1800	hi	0	9		
+por	Inventory	Birthday Cake	3bff	1800	lo	0	9		
+por	Inventory	Magical Ticket	3bff	1800	hi	0	9		
+por	Inventory	Beehive	3c00	1800	lo	0	9		
+por	Inventory	Amanita	3c00	1800	hi	0	9		
+por	Inventory	Rotten Meat	3c01	1800	lo	0	9		
+por	Inventory	Spoiled Milk	3c01	1800	hi	0	9		
+por	Inventory	Rusty Food Tin	3c02	1800	lo	0	9		
+por	Inventory	CASTLE MAP 1	3c02	1800	hi	0	9		
+por	Inventory	CASTLE MAP 2	3c03	1800	lo	0	9		
+por	Inventory	CASTLE MAP 3	3c03	1800	hi	0	9		
+por	Inventory	Cog	3c04	1800	lo	0	9		
+por	Inventory	Konami Man	3c04	1800	hi	0	9		
+por	Inventory	Twin Bee	3c05	1800	lo	0	9		
+por	Inventory	Vic Viper	3c05	1800	hi	0	9		
+por	Inventory	Tome of Arms p1	3c06	1800	lo	0	9		
+por	Inventory	Tome of Arms p2	3c06	1800	hi	0	9		
+por	Inventory	Spade	3c07	1800	lo	0	9		
+por	Inventory	Diamond	3c07	1800	hi	0	9		
+por	Inventory	Heart	3c08	1800	lo	0	9		
+por	Inventory	Club	3c08	1800	hi	0	9		
+por	Inventory	Joker	3c09	1800	lo	0	9		
+por	Inventory	Statue's Tear	3c09	1800	hi	0	9		
+por	Inventory	Record Player	3c0a	1800	lo	0	9		
+por	Inventory	Record 1	3c0a	1800	hi	0	9		
+por	Inventory	Record 2	3c0b	1800	lo	0	9		
+por	Inventory	Record 3	3c0b	1800	hi	0	9		
+por	Inventory	Record 4	3c0c	1800	lo	0	9		
+por	Inventory	Record 5	3c0c	1800	hi	0	9		
+por	Inventory	Vampire Killer	3c11	1800	hi	0	9		
+por	Inventory	Vampire Killer (Restored)	3c16	1800	lo	0	9		
+por	Inventory	Leather Whip	3c12	1800	lo	0	9		
+por	Inventory	Steel Whip	3c12	1800	hi	0	9		
+por	Inventory	Rose Stem Whip	3c13	1800	lo	0	9		
+por	Inventory	Medusa Whip	3c13	1800	hi	0	9		
+por	Inventory	Nebula	3c14	1800	lo	0	9		
+por	Inventory	Flame Whip	3c14	1800	hi	0	9		
+por	Inventory	Jet Black Whip	3c15	1800	lo	0	9		
+por	Inventory	Undead Killer	3c15	1800	hi	0	9		
+por	Inventory	Encyclopedia	3c17	1800	lo	0	9		
+por	Inventory	Blank Book	3c17	1800	hi	0	9		
+por	Inventory	Tristan & Isolde	3c18	1800	lo	0	9		
+por	Inventory	Don Quixote	3c18	1800	hi	0	9		
+por	Inventory	Book of Death	3c19	1800	lo	0	9		
+por	Inventory	Tome of Arms 1	3c19	1800	hi	0	9		
+por	Inventory	Tome of Arms 2	3c1a	1800	lo	0	9		
+por	Inventory	Tome of Arms 3	3c1a	1800	hi	0	9		
+por	Inventory	Tome of Arms X	3c1b	1800	lo	0	9		
+por	Inventory	Knife	3c1b	1800	hi	0	9		
+por	Inventory	Combat Knife	3c1c	1800	lo	0	9		
+por	Inventory	Baselard	3c1c	1800	hi	0	9		
+por	Inventory	Katar	3c1d	1800	lo	0	9		
+por	Inventory	Cinquedea	3c1d	1800	hi	0	9		
+por	Inventory	Short Sword	3c1e	1800	lo	0	9		
+por	Inventory	Cutlass	3c1e	1800	hi	0	9		
+por	Inventory	Long Sword	3c1f	1800	lo	0	9		
+por	Inventory	Gladius	3c1f	1800	hi	0	9		
+por	Inventory	Milican's Sword	3c20	1800	lo	0	9		
+por	Inventory	Rahab's Frost	3c20	1800	hi	0	9		
+por	Inventory	Agni's Flame	3c21	1800	lo	0	9		
+por	Inventory	Assassin Blade	3c21	1800	hi	0	9		
+por	Inventory	Heaven's Sword	3c22	1800	lo	0	9		
+por	Inventory	Bakatwa	3c22	1800	hi	0	9		
+por	Inventory	Jagdplaute	3c23	1800	lo	0	9		
+por	Inventory	Stellar Sword	3c23	1800	hi	0	9		
+por	Inventory	Damascus Sword	3c24	1800	lo	0	9		
+por	Inventory	Claymore	3c24	1800	hi	0	9		
+por	Inventory	Falchion	3c25	1800	lo	0	9		
+por	Inventory	Great Sword	3c25	1800	hi	0	9		
+por	Inventory	Zweihander	3c26	1800	lo	0	9		
+por	Inventory	Royal Sword	3c26	1800	hi	0	9		
+por	Inventory	Dragon Slayer	3c27	1800	lo	0	9		
+por	Inventory	Final Sword	3c27	1800	hi	0	9		
+por	Inventory	Holy Claymore	3c28	1800	lo	0	9		
+por	Inventory	Spear	3c28	1800	hi	0	9		
+por	Inventory	Partisan	3c29	1800	lo	0	9		
+por	Inventory	Halberd	3c29	1800	hi	0	9		
+por	Inventory	Lance	3c2a	1800	lo	0	9		
+por	Inventory	Trident	3c2a	1800	hi	0	9		
+por	Inventory	Long Spear	3c2b	1800	lo	0	9		
+por	Inventory	Couse	3c2b	1800	hi	0	9		
+por	Inventory	Sarissa	3c2c	1800	lo	0	9		
+por	Inventory	Alucard's Spear	3c2c	1800	hi	0	9		
+por	Inventory	Axe	3c2d	1800	lo	0	9		
+por	Inventory	Mace	3c2d	1800	hi	0	9		
+por	Inventory	Battle Axe	3c2e	1800	lo	0	9		
+por	Inventory	Morning Star	3c2e	1800	hi	0	9		
+por	Inventory	Bhuj	3c2f	1800	lo	0	9		
+por	Inventory	Great Axe	3c2f	1800	hi	0	9		
+por	Inventory	Voulge	3c30	1800	lo	0	9		
+por	Inventory	Bullova	3c30	1800	hi	0	9		
+por	Inventory	Golden Axe	3c31	1800	lo	0	9		
+por	Inventory	Brass Knuckles	3c31	1800	hi	0	9		
+por	Inventory	Cestus	3c32	1800	lo	0	9		
+por	Inventory	Whip Knuckles	3c32	1800	hi	0	9		
+por	Inventory	Bahg Nahk	3c33	1800	lo	0	9		
+por	Inventory	Bullet Punch	3c33	1800	hi	0	9		
+por	Inventory	Illusion Fist	3c34	1800	lo	0	9		
+por	Inventory	Kaiser Knuckles	3c34	1800	hi	0	9		
+por	Inventory	Vampire Killer (Richter)	3c16	1800	hi	0	9		
+por	Inventory	Tori (Maria)	3c35	1800	lo	0	9		
+por	Unlocks	Skill: Knife	3a56	1800	b0	0	0		
+por	Unlocks	Skill: Axe	3a56	1800	b4	0	0		
+por	Unlocks	Skill: Cross	3a57	1800	b0	0	0		
+por	Unlocks	Skill: Holy Water	3a57	1800	b4	0	0		
+por	Unlocks	Skill: Bible	3a58	1800	b0	0	0		
+por	Unlocks	Skill: Javelin	3a58	1800	b4	0	0		
+por	Unlocks	Skill: Ricochet Rock	3a59	1800	b0	0	0		
+por	Unlocks	Skill: Boomerang	3a59	1800	b4	0	0		
+por	Unlocks	Skill: Bwaka Knife	3a5a	1800	b0	0	0		
+por	Unlocks	Skill: Shuriken	3a5a	1800	b4	0	0		
+por	Unlocks	Skill: Yagyu Shuriken	3a5b	1800	b0	0	0		
+por	Unlocks	Skill: Discus	3a5b	1800	b4	0	0		
+por	Unlocks	Skill: Kunimitsu	3a5c	1800	b0	0	0		
+por	Unlocks	Skill: Kunai	3a5c	1800	b4	0	0		
+por	Unlocks	Skill: Paper Airplane	3a5d	1800	b0	0	0		
+por	Unlocks	Skill: Cream Pie	3a5d	1800	b4	0	0		
+por	Unlocks	Skill: Crossbow	3a5e	1800	b0	0	0		
+por	Unlocks	Skill: Dart	3a5e	1800	b4	0	0		
+por	Unlocks	Skill: Grenade	3a5f	1800	b0	0	0		
+por	Unlocks	Skill: Steel Ball	3a5f	1800	b4	0	0		
+por	Unlocks	Skill: Stonewall	3a60	1800	b0	0	0		
+por	Unlocks	Skill: Offensive Form	3a60	1800	b4	0	0		
+por	Unlocks	Skill: Defensive Form	3a61	1800	b0	0	0		
+por	Unlocks	Skill: Taunt	3a61	1800	b4	0	0		
+por	Unlocks	Skill: Wrecking Ball	3a62	1800	b0	0	0		
+por	Unlocks	Skill: Rampage	3a62	1800	b4	0	0		
+por	Unlocks	Skill: Knee Strike	3a63	1800	b0	0	0		
+por	Unlocks	Skill: Aura Blast	3a63	1800	b4	0	0		
+por	Unlocks	Skill: Rocket Slash	3a64	1800	b0	0	0		
+por	Unlocks	Skill: Toad Morph	3a64	1800	b4	0	0		
+por	Unlocks	Skill: Owl Morph	3a65	1800	b0	0	0		
+por	Unlocks	Skill: Sanctuary	3a65	1800	b4	0	0		
+por	Unlocks	Skill: Speed Up	3a66	1800	b0	0	0		
+por	Unlocks	Skill: Berserker	3a66	1800	b4	0	0		
+por	Unlocks	Skill: Eye for an Eye	3a67	1800	b0	0	0		
+por	Unlocks	Skill: Clear Skies	3a67	1800	b4	0	0		
+por	Unlocks	Skill: Time Stop	3a68	1800	b0	0	0		
+por	Unlocks	Skill: Heal	3a68	1800	b4	0	0		
+por	Unlocks	Skill: Cure Poison	3a69	1800	b0	0	0		
+por	Unlocks	Skill: Cure Curse	3a69	1800	b4	0	0		
+por	Unlocks	Skill: STR Boost	3a6a	1800	b0	0	0		
+por	Unlocks	Skill: CON Boost	3a6a	1800	b4	0	0		
+por	Unlocks	Skill: INT Boost	3a6b	1800	b0	0	0		
+por	Unlocks	Skill: MIND Boost	3a6b	1800	b4	0	0		
+por	Unlocks	Skill: LUCK Boost	3a6c	1800	b0	0	0		
+por	Unlocks	Skill: ALL Boost	3a6c	1800	b4	0	0		
+por	Unlocks	Skill: Gale Force	3a6d	1800	b0	0	0		
+por	Unlocks	Skill: Rock Riot	3a6d	1800	b4	0	0		
+por	Unlocks	Skill: Raging Fire	3a6e	1800	b0	0	0		
+por	Unlocks	Skill: Ice Fang	3a6e	1800	b4	0	0		
+por	Unlocks	Skill: Thunderbolt	3a6f	1800	b0	0	0		
+por	Unlocks	Skill: Spirit of Light	3a6f	1800	b4	0	0		
+por	Unlocks	Skill: Dark Rift	3a70	1800	b0	0	0		
+por	Unlocks	Skill: Tempest	3a70	1800	b4	0	0		
+por	Unlocks	Skill: Stone Circle	3a71	1800	b0	0	0		
+por	Unlocks	Skill: Ice Needle	3a71	1800	b4	0	0		
+por	Unlocks	Skill: Explosion	3a72	1800	b0	0	0		
+por	Unlocks	Skill: Chain Lightning	3a72	1800	b4	0	0		
+por	Unlocks	Skill: Piercing Beam	3a73	1800	b0	0	0		
+por	Unlocks	Skill: Nightmare	3a73	1800	b4	0	0		
+por	Unlocks	Skill: Summon Medusa	3a74	1800	b0	0	0		
+por	Unlocks	Skill: Acidic Bubbles	3a74	1800	b4	0	0		
+por	Unlocks	Skill: Hex	3a75	1800	b0	0	0		
+por	Unlocks	Skill: Salamander	3a75	1800	b4	0	0		
+por	Unlocks	Skill: Cocytus	3a76	1800	b0	0	0		
+por	Unlocks	Skill: Thor's Bellow	3a76	1800	b4	0	0		
+por	Unlocks	Skill: Summon Crow	3a77	1800	b0	0	0		
+por	Unlocks	Skill: Summon Ghost	3a77	1800	b4	0	0		
+por	Unlocks	Skill: Summon Skeleton	3a78	1800	b0	0	0		
+por	Unlocks	Skill: Summon Gunman	3a78	1800	b4	0	0		
+por	Unlocks	Skill: Summon Frog	3a79	1800	b0	0	0		
+por	Inventory	Casual Clothes	3c39	1800	hi	0	9		
+por	Inventory	Hobo's Clothes	3c3a	1800	lo	0	9		
+por	Inventory	Houppelande	3c3a	1800	hi	0	9		
+por	Inventory	Poncho	3c3b	1800	lo	0	9		
+por	Inventory	Combat Fatigues	3c3b	1800	hi	0	9		
+por	Inventory	Adrenaline Gear	3c3c	1800	lo	0	9		
+por	Inventory	Kalasiris	3c3c	1800	hi	0	9		
+por	Inventory	Feather Gear	3c3d	1800	lo	0	9		
+por	Inventory	Tailcoat	3c3d	1800	hi	0	9		
+por	Inventory	Biker's Jacket	3c3e	1800	lo	0	9		
+por	Inventory	Justaucorps	3c3e	1800	hi	0	9		
+por	Inventory	Tuxedo Coat	3c3f	1800	lo	0	9		
+por	Inventory	Battle Jacket	3c3f	1800	hi	0	9		
+por	Inventory	Surcoat	3c40	1800	lo	0	9		
+por	Inventory	Leather Cuirass	3c40	1800	hi	0	9		
+por	Inventory	Copper Plate	3c41	1800	lo	0	9		
+por	Inventory	Iron Plate	3c41	1800	hi	0	9		
+por	Inventory	Silver Plate	3c42	1800	lo	0	9		
+por	Inventory	Gold Plate	3c42	1800	hi	0	9		
+por	Inventory	Lorica	3c43	1800	lo	0	9		
+por	Inventory	Platinum Plate	3c43	1800	hi	0	9		
+por	Inventory	Samurai Plate	3c44	1800	lo	0	9		
+por	Inventory	Holy Mail	3c44	1800	hi	0	9		
+por	Inventory	Berserker Mail	3c45	1800	lo	0	9		
+por	Inventory	Ancient Armor	3c45	1800	hi	0	9		
+por	Inventory	Healing Mail	3c46	1800	lo	0	9		
+por	Inventory	Mirror Cuirass	3c46	1800	hi	0	9		
+por	Inventory	Spiked Mail	3c47	1800	lo	0	9		
+por	Inventory	Scout Armor	3c47	1800	hi	0	9		
+por	Inventory	Heavy Armor	3c48	1800	lo	0	9		
+por	Inventory	Impervious Mail	3c48	1800	hi	0	9		
+por	Inventory	Leather Corset	3c49	1800	lo	0	9		
+por	Inventory	Jade Corset	3c49	1800	hi	0	9		
+por	Inventory	Amethyst Corset	3c4a	1800	lo	0	9		
+por	Inventory	Emerald Corset	3c4a	1800	hi	0	9		
+por	Inventory	Ruby Corset	3c4b	1800	lo	0	9		
+por	Inventory	Sapphire Corset	3c4b	1800	hi	0	9		
+por	Inventory	Lilith Corset	3c4c	1800	lo	0	9		
+por	Inventory	Platinum Corset	3c4c	1800	hi	0	9		
+por	Inventory	Diamond Corset	3c4d	1800	lo	0	9		
+por	Inventory	Kirtle	3c4d	1800	hi	0	9		
+por	Inventory	Miko Dress	3c4e	1800	lo	0	9		
+por	Inventory	Cotton Apron	3c4e	1800	hi	0	9		
+por	Inventory	Silk Negligee	3c4f	1800	lo	0	9		
+por	Inventory	Bathrobe	3c4f	1800	hi	0	9		
+por	Inventory	Frilly Camisole	3c50	1800	lo	0	9		
+por	Inventory	Sequined Dress	3c50	1800	hi	0	9		
+por	Inventory	Clown Shirt	3c51	1800	lo	0	9		
+por	Inventory	Nun's Robes	3c51	1800	hi	0	9		
+por	Inventory	Cocktail Dress	3c52	1800	lo	0	9		
+por	Inventory	Dancer's Blouse	3c52	1800	hi	0	9		
+por	Inventory	Cotehardie	3c53	1800	lo	0	9		
+por	Inventory	Wedding Dress	3c53	1800	hi	0	9		
+por	Inventory	Europa's Dress	3c54	1800	lo	0	9		
+por	Inventory	Dalmatica	3c54	1800	hi	0	9		
+por	Inventory	Princess Coat	3c55	1800	lo	0	9		
+por	Inventory	Robe Decollete	3c55	1800	hi	0	9		
+por	Inventory	Eye for Decay	3c59	1800	hi	0	9		
+por	Inventory	Gambler Glasses	3c5a	1800	lo	0	9		
+por	Inventory	Sunglasses	3c5a	1800	hi	0	9		
+por	Inventory	Thick Glasses	3c5b	1800	lo	0	9		
+por	Inventory	Glasses	3c5b	1800	hi	0	9		
+por	Inventory	Monocle	3c5c	1800	lo	0	9		
+por	Inventory	Goggles	3c5c	1800	hi	0	9		
+por	Inventory	Combat Beret	3c5d	1800	lo	0	9		
+por	Inventory	Uraeus	3c5d	1800	hi	0	9		
+por	Inventory	Royal Crown	3c5e	1800	lo	0	9		
+por	Inventory	Head Guard	3c5e	1800	hi	0	9		
+por	Inventory	Bandana	3c5f	1800	lo	0	9		
+por	Inventory	Iron Helmet	3c5f	1800	hi	0	9		
+por	Inventory	Stone Mask	3c60	1800	lo	0	9		
+por	Inventory	Viking Helmet	3c60	1800	hi	0	9		
+por	Inventory	Ballroom Masque	3c61	1800	lo	0	9		
+por	Inventory	Fedora	3c61	1800	hi	0	9		
+por	Inventory	Porkpie Hat	3c62	1800	lo	0	9		
+por	Inventory	Silk Hat	3c62	1800	hi	0	9		
+por	Inventory	Traveler's Hat	3c63	1800	lo	0	9		
+por	Inventory	Attica Helmet	3c63	1800	hi	0	9		
+por	Inventory	Samurai Helmet	3c64	1800	lo	0	9		
+por	Inventory	Shogun Helmet	3c64	1800	hi	0	9		
+por	Inventory	Skull Mask	3c65	1800	lo	0	9		
+por	Inventory	Velvet Ribbon	3c65	1800	hi	0	9		
+por	Inventory	Witch's Hat	3c66	1800	lo	0	9		
+por	Inventory	Mourning Veil	3c66	1800	hi	0	9		
+por	Inventory	Nun's Habit	3c67	1800	lo	0	9		
+por	Inventory	Open Veil	3c67	1800	hi	0	9		
+por	Inventory	Holy Veil	3c68	1800	lo	0	9		
+por	Inventory	Clover Tiara	3c68	1800	hi	0	9		
+por	Inventory	Pearl Tiara	3c69	1800	lo	0	9		
+por	Inventory	Diamond Tiara	3c69	1800	hi	0	9		
+por	Inventory	Princess Tiara	3c6a	1800	lo	0	9		
+por	Inventory	Muse's Tiara	3c6a	1800	hi	0	9		
+por	Inventory	Midnight Tiara	3c6b	1800	lo	0	9		
+por	Inventory	Arachne Hennin	3c6b	1800	hi	0	9		
+por	Inventory	Sandals	3c6d	1800	hi	0	9		
+por	Inventory	Engineer Boots	3c6e	1800	lo	0	9		
+por	Inventory	Royal Sandals	3c6e	1800	hi	0	9		
+por	Inventory	Combat Boots	3c6f	1800	lo	0	9		
+por	Inventory	Moonwalkers	3c6f	1800	hi	0	9		
+por	Inventory	Slick Boots	3c70	1800	lo	0	9		
+por	Inventory	Spiked Boots	3c70	1800	hi	0	9		
+por	Inventory	Mercury Boots	3c71	1800	lo	0	9		
+por	Inventory	Winged Boots	3c71	1800	hi	0	9		
+por	Inventory	Hiking Boots	3c72	1800	lo	0	9		
+por	Inventory	Oxfords	3c72	1800	hi	0	9		
+por	Inventory	Wingtips	3c73	1800	lo	0	9		
+por	Inventory	Iron Leggings	3c73	1800	hi	0	9		
+por	Inventory	Silver Leggings	3c74	1800	lo	0	9		
+por	Inventory	Gold Leggings	3c74	1800	hi	0	9		
+por	Inventory	Steel Greaves	3c75	1800	lo	0	9		
+por	Inventory	Platinum Leggings	3c75	1800	hi	0	9		
+por	Inventory	Samurai Leggings	3c76	1800	lo	0	9		
+por	Inventory	Enamel Pinheels	3c76	1800	hi	0	9		
+por	Inventory	Inuit Boots	3c77	1800	lo	0	9		
+por	Inventory	Succubus Boots	3c77	1800	hi	0	9		
+por	Inventory	Glamorous Pumps	3c78	1800	lo	0	9		
+por	Inventory	Silent Sandals	3c78	1800	hi	0	9		
+por	Inventory	Artemis Shoes	3c79	1800	lo	0	9		
+por	Inventory	Nun's Shoes	3c79	1800	hi	0	9		
+por	Inventory	Glass Shoes	3c7a	1800	lo	0	9		
+por	Inventory	Prima Shoes	3c7a	1800	hi	0	9		
+por	Inventory	Diamond Shoes	3c7b	1800	lo	0	9		
+por	Inventory	Studded Choker	3c7d	1800	hi	0	9		
+por	Inventory	Charm Necklace	3c7e	1800	lo	0	9		
+por	Inventory	Stella's Locket	3c7e	1800	hi	0	9		
+por	Inventory	Astral Ring	3c7f	1800	lo	0	9		
+por	Inventory	Engagement Ring	3c7f	1800	hi	0	9		
+por	Inventory	Magus Ring	3c80	1800	lo	0	9		
+por	Inventory	Gold Ring	3c80	1800	hi	0	9		
+por	Inventory	Shaman Ring	3c81	1800	lo	0	9		
+por	Inventory	Miser Ring	3c81	1800	hi	0	9		
+por	Inventory	Sage Ring	3c82	1800	lo	0	9		
+por	Inventory	Thief Ring	3c82	1800	hi	0	9		
+por	Inventory	Pearl Ring	3c83	1800	lo	0	9		
+por	Inventory	Tough Ring	3c83	1800	hi	0	9		
+por	Inventory	Master Ring	3c84	1800	lo	0	9		
+por	Inventory	Skull Ring	3c84	1800	hi	0	9		
+por	Inventory	Immunity Ring	3c85	1800	lo	0	9		
+por	Inventory	Blessed Ring	3c85	1800	hi	0	9		
+por	Inventory	Hercules Ring	3c86	1800	lo	0	9		
+por	Inventory	Cape	3c86	1800	hi	0	9		
+por	Inventory	Hero's Cape	3c87	1800	lo	0	9		
+por	Inventory	Blue Cape	3c87	1800	hi	0	9		
+por	Inventory	Elven Cape	3c88	1800	lo	0	9		
+por	Inventory	Assassin's Cape	3c88	1800	hi	0	9		
+por	Inventory	Invisible Cape	3c89	1800	lo	0	9		
+por	Inventory	Holy Mantle	3c89	1800	hi	0	9		
+por	Inventory	Paludamentum	3c8a	1800	lo	0	9		
+por	Inventory	Blessed Ankh	3c8a	1800	hi	0	9		
+por	Inventory	White Corsage	3c8b	1800	lo	0	9		
+por	Inventory	Orchid Corsage	3c8b	1800	hi	0	9		
+por	Inventory	Rose Corsage	3c8c	1800	lo	0	9		
+por	Inventory	Sorceress Crest	3c8c	1800	hi	0	9		
+por	Inventory	Forget-Me-Not	3c8d	1800	lo	0	9		
+por	Inventory	Crystal Necklet	3c8d	1800	hi	0	9		
+por	Inventory	Platinum Chain	3c8e	1800	lo	0	9		
+por	Inventory	Heart Brooch	3c8e	1800	hi	0	9		
+por	Inventory	Astral Brooch	3c8f	1800	lo	0	9		
+por	Inventory	Laurel Brooch	3c8f	1800	hi	0	9		
+por	Inventory	Abalone Brooch	3c90	1800	lo	0	9		
+por	Inventory	Diamond Brooch	3c90	1800	hi	0	9		
+por	Inventory	Moon Brooch	3c91	1800	lo	0	9		
+por	Inventory	Venus Brooch	3c91	1800	hi	0	9		
+por	Skill points	Knife	3cb1	1800	sp	0	300		
+por	Skill points	Axe	3cb3	1800	sp	0	1000		
+por	Skill points	Cross	3cb5	1800	sp	0	2000		
+por	Skill points	Holy Water	3cb7	1800	sp	0	2000		
+por	Skill points	Bible	3cb9	1800	sp	0	2000		
+por	Skill points	Javelin	3cbb	1800	sp	0	1500		
+por	Skill points	Ricochet Rock	3cbd	1800	sp	0	1000		
+por	Skill points	Boomerang	3cbf	1800	sp	0	1500		
+por	Skill points	Bwaka Knife	3cc1	1800	sp	0	1000		
+por	Skill points	Shuriken	3cc3	1800	sp	0	300		
+por	Skill points	Yagyu Shuriken	3cc5	1800	sp	0	1000		
+por	Skill points	Discus	3cc7	1800	sp	0	1500		
+por	Skill points	Kunimitsu	3cc9	1800	sp	0	1000		
+por	Skill points	Kunai	3ccb	1800	sp	0	500		
+por	Skill points	Paper Airplane	3ccd	1800	sp	0	100		
+por	Skill points	Cream Pie	3ccf	1800	sp	0	100		
+por	Skill points	Crossbow	3cd1	1800	sp	0	500		
+por	Skill points	Dart	3cd3	1800	sp	0	200		
+por	Skill points	Grenade	3cd5	1800	sp	0	1500		
+por	Skill points	Steel Ball	3cd7	1800	sp	0	1000		
+por	Skill points	Wrecking Ball	3ce1	1800	sp	0	1000		
+por	Skill points	Aura Blast	3ce7	1800	sp	0	1500		
+por	Skill points	Rocket Slash	3ce9	1800	sp	0	1500		
+por	Status	Jonathan: Weapon	3f65	1800	u16	0	0	por.weapons	
+por	Status	Jonathan: Subweapon	3f67	1800	u16	0	0	por.subweapons	
+por	Status	Jonathan: Body	3f69	1800	u16	0	0	por.jb	
+por	Status	Jonathan: Head	3f6b	1800	u16	0	0	por.jh	
+por	Status	Jonathan: Legs	3f6d	1800	u16	0	0	por.jl	
+por	Status	Jonathan: Accessory 1	3f6f	1800	u16	0	0	por.ja	
+por	Status	Jonathan: Accessory 2	3f71	1800	u16	0	0	por.ja	
+por	Status	Charlotte: Weapon	3fd1	1800	u16	0	0	por.books	
+por	Status	Charlotte: Magic	3fd3	1800	u16	0	0	por.magics	
+por	Status	Charlotte: Body	3fd5	1800	u16	0	0	por.cb	
+por	Status	Charlotte: Head	3fd7	1800	u16	0	0	por.ch	
+por	Status	Charlotte: Legs	3fd9	1800	u16	0	0	por.cl	
+por	Status	Charlotte: Accessory 1	3fdb	1800	u16	0	0	por.ca	
+por	Status	Charlotte: Accessory 2	3fdd	1800	u16	0	0	por.ca	
+por	Modes	Richter Mode	11	0	b1	0	0		
+por	Modes	Sisters Mode	11	0	b2	0	0		
+por	Modes	Old Axe Armor Mode	11	0	b3	0	0		
+por	Modes	Sound Mode	11	0	b4	0	0		
+ooe	Inventory	Potion	502	690	lo	0	9		
+ooe	Inventory	High Potion	503	690	lo	0	9		
+ooe	Inventory	Super Potion	504	690	lo	0	9		
+ooe	Inventory	Tonic	505	690	lo	0	9		
+ooe	Inventory	High Tonic	506	690	lo	0	9		
+ooe	Inventory	Super Tonic	507	690	lo	0	9		
+ooe	Inventory	Heart Repair	508	690	lo	0	9		
+ooe	Inventory	Magical Ticket	509	690	lo	0	9		
+ooe	Inventory	Anti-Venom	50a	690	lo	0	9		
+ooe	Inventory	Uncurse Potion	50b	690	lo	0	9		
+ooe	Inventory	HP Max up	50c	690	lo	0	9		
+ooe	Inventory	MP Max up	50d	690	lo	0	9		
+ooe	Inventory	HEART Max Up	50e	690	lo	0	9		
+ooe	Inventory	Meat	50f	690	lo	0	9		
+ooe	Inventory	Tasty Meat	510	690	lo	0	9		
+ooe	Inventory	Thick Steak	511	690	lo	0	9		
+ooe	Inventory	Raw Killer Fish	512	690	lo	0	9		
+ooe	Inventory	Rice Ball	513	690	lo	0	9		
+ooe	Inventory	Mushroom	514	690	lo	0	9		
+ooe	Inventory	Corn Soup	515	690	lo	0	9		
+ooe	Inventory	Minestrone	516	690	lo	0	9		
+ooe	Inventory	Curry	517	690	lo	0	9		
+ooe	Inventory	Ramen Noodles	518	690	lo	0	9		
+ooe	Inventory	Cream Puff	519	690	lo	0	9		
+ooe	Inventory	Pudding	51a	690	lo	0	9		
+ooe	Inventory	Mocha Eclair	51b	690	lo	0	9		
+ooe	Inventory	Tart Tatin	51c	690	lo	0	9		
+ooe	Inventory	Choco Souffle	51d	690	lo	0	9		
+ooe	Inventory	Crepes Suzette	51e	690	lo	0	9		
+ooe	Inventory	Croque Monsieur	51f	690	lo	0	9		
+ooe	Inventory	Schnitzel	520	690	lo	0	9		
+ooe	Inventory	Eisbein	521	690	lo	0	9		
+ooe	Inventory	Killer Fish BBQ	522	690	lo	0	9		
+ooe	Inventory	Salt	523	690	lo	0	9		
+ooe	Inventory	Mint Sundae	524	690	lo	0	9		
+ooe	Inventory	Milk	525	690	lo	0	9		
+ooe	Inventory	Coffee	526	690	lo	0	9		
+ooe	Inventory	Earl Grey	527	690	lo	0	9		
+ooe	Inventory	Darjeeling Tea	528	690	lo	0	9		
+ooe	Inventory	Red Drops	529	690	lo	0	9		
+ooe	Inventory	Blue Drops	52a	690	lo	0	9		
+ooe	Inventory	Green Drops	52b	690	lo	0	9		
+ooe	Inventory	White Drops	52c	690	lo	0	9		
+ooe	Inventory	Black Drops	52d	690	lo	0	9		
+ooe	Inventory	Amanita	52e	690	lo	0	9		
+ooe	Inventory	Rotten Meat	52f	690	lo	0	9		
+ooe	Inventory	Spoiled Milk	530	690	lo	0	9		
+ooe	Inventory	Eye for Decay	58e	690	lo	0	9		
+ooe	Inventory	L. Eye of God	58f	690	lo	0	9		
+ooe	Inventory	R. Eye of Devil	590	690	lo	0	9		
+ooe	Inventory	Cotton Hat	591	690	lo	0	9		
+ooe	Inventory	Garbo Hat	592	690	lo	0	9		
+ooe	Inventory	Treasure Hat	593	690	lo	0	9		
+ooe	Inventory	Dowsing Hat	594	690	lo	0	9		
+ooe	Inventory	Traveler's Hat	595	690	lo	0	9		
+ooe	Inventory	Ribbon	596	690	lo	0	9		
+ooe	Inventory	Cabriolet	597	690	lo	0	9		
+ooe	Inventory	Babushka	598	690	lo	0	9		
+ooe	Inventory	Caprine	599	690	lo	0	9		
+ooe	Inventory	Crochet	59a	690	lo	0	9		
+ooe	Inventory	Barbarian Helm	59b	690	lo	0	9		
+ooe	Inventory	Knight Helm	59c	690	lo	0	9		
+ooe	Inventory	Crimson Mask	59d	690	lo	0	9		
+ooe	Inventory	Valkyrie Mask	59e	690	lo	0	9		
+ooe	Inventory	Minerva Mask	59f	690	lo	0	9		
+ooe	Inventory	Ruby Pins	5a0	690	lo	0	9		
+ooe	Inventory	Sapphire Pins	5a1	690	lo	0	9		
+ooe	Inventory	Emerald Pins	5a2	690	lo	0	9		
+ooe	Inventory	Diamond Pins	5a3	690	lo	0	9		
+ooe	Inventory	Onyx Pins	5a4	690	lo	0	9		
+ooe	Inventory	Stephanie	5a5	690	lo	0	9		
+ooe	Inventory	Royal Crown	5a6	690	lo	0	9		
+ooe	Inventory	Sword Helm	5a7	690	lo	0	9		
+ooe	Inventory	Rapier Helm	5a8	690	lo	0	9		
+ooe	Inventory	Lance Helm	5a9	690	lo	0	9		
+ooe	Inventory	Hammer Helm	5aa	690	lo	0	9		
+ooe	Inventory	Arrow Helm	5ab	690	lo	0	9		
+ooe	Inventory	Axe Helm	5ac	690	lo	0	9		
+ooe	Inventory	Sickle Helm	5ad	690	lo	0	9		
+ooe	Inventory	Knife Helm	5ae	690	lo	0	9		
+ooe	Inventory	Shield Helm	5af	690	lo	0	9		
+ooe	Inventory	Queen of Hearts	5b0	690	lo	0	9		
+ooe	Inventory	Casual Clothes	573	690	lo	0	9		
+ooe	Inventory	Military Wear	574	690	lo	0	9		
+ooe	Inventory	Rubber Suit	575	690	lo	0	9		
+ooe	Inventory	Reinforced Suit	576	690	lo	0	9		
+ooe	Inventory	Body Suit	577	690	lo	0	9		
+ooe	Inventory	Leather Cuirass	578	690	lo	0	9		
+ooe	Inventory	Copper Plate	579	690	lo	0	9		
+ooe	Inventory	Iron Plate	57a	690	lo	0	9		
+ooe	Inventory	Silver Plate	57b	690	lo	0	9		
+ooe	Inventory	Gold Plate	57c	690	lo	0	9		
+ooe	Inventory	Platinum Plate	57d	690	lo	0	9		
+ooe	Inventory	Mirror Cuirass	57e	690	lo	0	9		
+ooe	Inventory	Heart Cuirass	57f	690	lo	0	9		
+ooe	Inventory	Barbarian Belt	580	690	lo	0	9		
+ooe	Inventory	Knight Cuirass	581	690	lo	0	9		
+ooe	Inventory	Crimson Mail	582	690	lo	0	9		
+ooe	Inventory	Valkyrie Mail	583	690	lo	0	9		
+ooe	Inventory	Minerva Mail	584	690	lo	0	9		
+ooe	Inventory	Cotton Dress	585	690	lo	0	9		
+ooe	Inventory	Silk Dress	586	690	lo	0	9		
+ooe	Inventory	Sequined Dress	587	690	lo	0	9		
+ooe	Inventory	Empire Dress	588	690	lo	0	9		
+ooe	Inventory	Corset Dress	589	690	lo	0	9		
+ooe	Inventory	Party Dress	58a	690	lo	0	9		
+ooe	Inventory	Wedding Dress	58b	690	lo	0	9		
+ooe	Inventory	Robe Decollete	58c	690	lo	0	9		
+ooe	Inventory	Moonwalkers	5b2	690	lo	0	9		
+ooe	Inventory	Mercury Boots	5b3	690	lo	0	9		
+ooe	Inventory	Winged Boots	5b4	690	lo	0	9		
+ooe	Inventory	Combo Boots	5b5	690	lo	0	9		
+ooe	Inventory	Sandals	5b6	690	lo	0	9		
+ooe	Inventory	Sabrina Shoes	5b7	690	lo	0	9		
+ooe	Inventory	Cossack Boots	5b8	690	lo	0	9		
+ooe	Inventory	Baggy Boots	5b9	690	lo	0	9		
+ooe	Inventory	Battle Boots	5ba	690	lo	0	9		
+ooe	Inventory	Ghillie Boots	5bb	690	lo	0	9		
+ooe	Inventory	Cavalier Boots	5bc	690	lo	0	9		
+ooe	Inventory	Iron Leggings	5bd	690	lo	0	9		
+ooe	Inventory	Silver Leggings	5be	690	lo	0	9		
+ooe	Inventory	Gold Leggings	5bf	690	lo	0	9		
+ooe	Inventory	Plat Leggings	5c0	690	lo	0	9		
+ooe	Inventory	Barbarian Shoes	5c1	690	lo	0	9		
+ooe	Inventory	Knight Leggings	5c2	690	lo	0	9		
+ooe	Inventory	Crimson Greaves	5c3	690	lo	0	9		
+ooe	Inventory	Valkyrie Greaves	5c4	690	lo	0	9		
+ooe	Inventory	Minerva Greaves	5c5	690	lo	0	9		
+ooe	Inventory	Protect Ring	5c7	690	lo	0	9		
+ooe	Inventory	Resist Ring	5c8	690	lo	0	9		
+ooe	Inventory	Fool Ring	5c9	690	lo	0	9		
+ooe	Inventory	Magician Ring	5ca	690	lo	0	9		
+ooe	Inventory	Priestess Ring	5cb	690	lo	0	9		
+ooe	Inventory	Empress Ring	5cc	690	lo	0	9		
+ooe	Inventory	Emperor Ring	5cd	690	lo	0	9		
+ooe	Inventory	Hierophant Ring	5ce	690	lo	0	9		
+ooe	Inventory	Lovers Ring	5cf	690	lo	0	9		
+ooe	Inventory	Chariot Ring	5d0	690	lo	0	9		
+ooe	Inventory	Justice Ring	5d1	690	lo	0	9		
+ooe	Inventory	Hermit Ring	5d2	690	lo	0	9		
+ooe	Inventory	Fortune Ring	5d3	690	lo	0	9		
+ooe	Inventory	Strength Ring	5d4	690	lo	0	9		
+ooe	Inventory	Hanged Man Ring	5d5	690	lo	0	9		
+ooe	Inventory	Death Ring	5d6	690	lo	0	9		
+ooe	Inventory	Temperance Ring	5d7	690	lo	0	9		
+ooe	Inventory	Devil Ring	5d8	690	lo	0	9		
+ooe	Inventory	Tower Ring	5d9	690	lo	0	9		
+ooe	Inventory	Star Ring	5da	690	lo	0	9		
+ooe	Inventory	Moon Ring	5db	690	lo	0	9		
+ooe	Inventory	Sun Ring	5dc	690	lo	0	9		
+ooe	Inventory	Judgement Ring	5dd	690	lo	0	9		
+ooe	Inventory	World Ring	5de	690	lo	0	9		
+ooe	Inventory	Archer Ring	5df	690	lo	0	9		
+ooe	Inventory	Blow Ring	5e0	690	lo	0	9		
+ooe	Inventory	Wind Ring	5e1	690	lo	0	9		
+ooe	Inventory	Ruby Ring	5e2	690	lo	0	9		
+ooe	Inventory	Sapphire Ring	5e3	690	lo	0	9		
+ooe	Inventory	Emerald Ring	5e4	690	lo	0	9		
+ooe	Inventory	Diamond Ring	5e5	690	lo	0	9		
+ooe	Inventory	Onyx Ring	5e6	690	lo	0	9		
+ooe	Inventory	Heart Earrings	5e7	690	lo	0	9		
+ooe	Inventory	Gold Ring	5e8	690	lo	0	9		
+ooe	Inventory	Miser Ring	5e9	690	lo	0	9		
+ooe	Inventory	Lucky Clover	5ea	690	lo	0	9		
+ooe	Inventory	Thief Ring	5eb	690	lo	0	9		
+ooe	Inventory	Master Ring	5ec	690	lo	0	9		
+=cotm.modes	0:Vampire Killer	1:Shooter	2:Magician	3:Fighter	4:Thief
+=cotm.subweapons	0:None	1:Knife	2:Axe	3:Holy Water	4:Cross	5:Clock
+=cotm.dssAction	1:DSS Mercury	2:DSS Venus	3:DSS Jupiter	4:DSS Mars	5:DSS Diana	6:DSS Apollo	7:DSS Neptune	8:DSS Saturn	9:DSS Uranus	10:DSS Pluto
+=cotm.dssAttribute	1:DSS Salamander	2:DSS Serpent	3:DSS Mandragora	4:DSS Golem	5:DSS Cockatrice	6:DSS Manticore	7:DSS Griffin	8:DSS Thunder Bird	9:DSS Unicorn	10:DSS Black Dog
+=cotm.bodies	0:None	1:Leather Armor	2:Bronze Armor	3:Gold Armor	4:Chain Mail	5:Steel Armor	6:Platinum Armor	7:Diamond Armor	8:Mirror Armor	9:Needle Armor	10:Dark Armor	11:Shining Armor	12:Cotton Robe	13:Silk Robe	14:Rainbow Robe	15:Magic Robe	16:Sage Robe	17:Cotton Clothes	18:Prison Garb	19:Stylish Suit	20:Night Suit	21:Ninja Garb	22:Soldier Fatigues
+=cotm.arms	0:None	23:Double Grips	24:Star Bracelet	25:Strengh Ring	26:Hard Ring	27:Intelligence Ring	28:Luck Ring	29:Cursed Ring	30:Strength Armband	31:Defense Armband	32:Sage Armband	33:Gambler Armband	34:Wrist Band	35:Gauntlet	36:Arm Guard	37:Magic Gauntlet	38:Miracle Armband	39:Toy Ring	40:Bear Ring
+=hod.difficulties	0:Normal	64:Hard
+=hod.subweapons	0:None	1:Dagger	2:Axe	3:Cross	4:Holy Water	5:Holy Book	6:Sacred Fist	7:Shuriken
+=hod.whips	0:Crushing Stone	1:Steel Tip	2:Platinum Tip	3:Energy Circle	4:Bullet Tip	5:Red Stone	6:Blue Stone	7:Yellow Stone	8:Green Stone	255:None
+=hod.armors	0:Leather Armor	1:Rubber Armor	2:Field Armor	3:Plate Coat	4:Cloth Tunic	5:Bronze Armor	6:Rock Leather	7:Cuirass Armor	8:Padded Armor	9:Puff Coat	10:Parade Armor	11:Chain Mail	12:Scale Armor	13:Healing Mail	14:Guardian Armor	15:Fire Mail	16:Brigandine	17:Ancient Armor	18:Heavy Armor	19:Plate Mail	20:Double Mail	21:Sun Armor	22:Moon Armor	23:Battle Armor	24:Walk Armor	25:Silver Armor	26:Ceramic Mail	27:Magical Armor	28:Kaiser Mail	29:Casual Wear	30:Summer Clothes	31:T - Shirt	32:Thin Robe	33:Fancy Clothes	34:Loose Clothing	35:Ramail Coat	36:Blizzard Robe	37:Noble Robe	38:Mystical Robe	39:Lightning Robe	40:War Fatigues	41:Ancient Robe	255:None
+=hod.accessories	42:JB's Bracelet	43:Night Goggles	44:MK's Bracelet	45:Crush Boots	46:Fancy Bandana	47:Sturdy Turban	48:Plain Circlet	49:Leather Cap	50:Cloth Helmet	51:Leather Helmet	52:Sallet	53:Bicocette	54:Greek Helm	55:Face-guard	56:Piros Helm	57:Bagonette	58:Barbuta	59:Guardian Helm	60:Armet	61:Bascinet	62:Silk Hat	63:Barrel Helmet	64:Morion	65:Kettle Hat	66:Iron Helmet	67:Full Helmet	68:Cabacete	69:Pot Helm	70:Silver Tiara	71:Steel Helmet	72:Viking Helm	73:Gold Headband	74:Platinum Crown	75:Red Silk Hat	76:Leather Gloves	77:Gauntlets	78:Gloves	79:Hard Gloves	80:Guardian Glove	81:Arm Guards	82:Arm Plates	83:Bloody Glove	84:Steel Glove	85:Leather Boots	86:Shin Guards	87:Ankle Guards	88:Bronze Boots	89:Guardian Boots	90:Iron Boots	91:Greaves	92:Leggings	93:Silver Boots	94:Floating Boots	95:Platinum Shoes	96:Infinite Boots	97:Silk Cloak	98:Velvet Cloak	99:Emerald Cloak	100:Wind Cloak	101:Crimson Cloak	102:Ninja Cloak	103:Twilight Cloak	104:Wristband	105:Bangle	106:Kaiser Knuckle	107:Silver Bangle	108:Crested Band	109:Pendant	110:Lucky Charm	111:Gold Necklace	112:Magic Necklace	113:Medusa Pendant	114:Heart Choker	115:Greed Amulet	116:Mystic Brooch	117:Cipher's Charm	118:Mirror Pendant	119:Lucky Ring	120:Holy Ring	121:Rare Ring	122:Chaos Ring	123:Nova Ring	124:Logoth's Ring	125:Heaven's Ring	126:Aurora Ring	127:Earth Ring	255:None
+=aos.bulletSouls	0:None	1:Winged Skeleton	2:Bat	3:Skeleton	4:Merman	5:Axe Armor	6:Skull Archer	7:Killer Fish	8:Blue Crow	9:Zombie Solider	10:Ghost	11:Siren	12:Tiny Devil	13:Durga	14:Rock Armor	15:Student Witch	16:Arachne	17:Fleaman	18:Evil Butcher	19:Waiter Skeleton	20:Altair	21:Mudman	22:Cockatrice	23:Werewolf	24:Harpy	25:Une	26:Needles	27:Man-Eater	28:Ukoback	29:Fish Head	30:Disc Armor	31:Nightmare	32:Slime	33:Dryad	34:Ripper	35:Werejaguar	36:Weretiger	37:Biphron	38:Mandragora	39:Beam Skeleton	40:Skull Millione	41:Giant Skeleton	42:Gladiator	43:Demon Lord	44:Flame Demon	45:Lightning Doll	46:Valkyrie	47:Bomber Armor	48:Red Minotaur	49:Legion	50:Balore	51:Killer Doll	52:Nemesis	53:Killer Mantle	54:Kyoma Demon	55:Chronomage
+=aos.guardianSouls	0:None	1:Giant Bat	2:Flying Armor	3:Black Panther	4:Buer	5:Witch	6:Giant Ghost	7:Final Guard	8:Great Armor	9:Catoblepas	10:Bone Pillar	11:Cagnazzo	12:Big Golem	13:Shadow Knight	14:Creaking Skull	15:Medusa Head	16:Persephone	17:Alura Une	18:Devil	19:Manticore	20:Curly	21:Sky Fish	22:Imp	23:Alastor	24:Death
+=aos.enchantedSouls	0:None	1:Undine	2:Skula	3:Zombie Officer	4:Iron Golem	5:Dead Warrior	6:Peeping Eye	7:Succubus	8:Flesh Golem	9:Tsuchinoko	10:Giant Worm	11:Wooden Golem	12:Zombie	13:Lubicant	14:Headhunter	15:Basilisk	16:Erinys	17:Mimic	18:Arc Demon	19:Poison Worm	20:Ectoplasm	21:Gargoyle	22:Skeleton Knight	23:Minotaur	24:Golem	25:Triton	26:White Dragon	27:Quezcoatl	28:Gorgon	29:Dead Crusader	30:Red Crow	31:Lilith	32:Bael	33:Stolas	34:Ghost Dancer	35:Gremlin
+=aos.hand	0:Knife	1:Baselard	2:Combat Knife	3:Short Sword	4:Bastard Sword	5:Whip Sword	6:Gladius	7:Gram	8:Milican's Sword	9:Hrunting	10:Mystletain	11:Rahab's Sword	12:Durandal	13:Laevatain	14:Burtgang	15:Kaladbolg	16:Vjaya	17:Balmung	18:Broadsword	19:Scimitar	20:Claymore	21:Great Sword	22:Joyeuse	23:Dainslef	24:Ascalon	25:Claimh Solais	26:Final Sword	27:Bamboo Sword	28:Katana	29:Osafune	30:Onikiri	31:Kunitsuna	32:Yasutsuna	33:Muramasa	34:Hammer	35:Warhammer	36:Excalibur	37:Tallhammer	38:Battle Axe	39:Death's Sickle	40:Rapier	41:Estoc	42:Cutall	43:Spear	44:Trident	45:Lance	46:Partizan	47:Gabolg	48:Gungner	49:Ronginus' Spear	50:Cestus	51:Kaiser Knuckle	52:Mach Punch	53:Whip Knuckle	54:Poison Fist	55:Handgun	56:Silver Gun	57:Positron Rifle	58:Valmanway	255:None
+=aos.body	0:Casual Clothes	1:Cloth Tunic	2:Gym Clothes	3:War Fatigues	4:Ninja Suit	5:Soldier Uniform	6:Pitch Black Suit	7:Olrox's Suit	8:Dracula's Tunic	9:Leather Plate	10:Copper Plate	11:Iron Plate	12:Steel Plate	13:Silver Plate	14:Gold Plate	15:Eversing	16:Samurai Armor	17:Silk Robe	18:Elfin Robe	19:Death's Robe	20:Demon's Mail	21:Armor of Fire	22:Armor of Water	23:Blocking Mail	24:Army Jacket	255:None
+=aos.accessories	25:Cape	26:Crimson Cloak	27:Black Cloak	28:Pendant	29:Heart Pendant	30:Scarf	31:Red Scarf	32:Ancient Belt	33:Black Belt	34:Skull Necklace	35:Flame Necklace	36:Satan's Ring	37:Tear of Blood	38:Lucky Charm	39:Rare Ring	40:Soul Eater Ring	41:Rune Ring	42:Sherman Ring	43:Gold Ring	44:Chaos Ring	255:None
+=dos.difficulties	0:Normal	1:Hard
+=dos.bulletSouls	0:Puppet Master	1:Zephyr	2:Paranoia	3:Imp	4:Skeleton	5:Zombie	6:Axe Armor	7:Student Witch	8:Warg	9:Bomber Armor	10:Amalaric Sniper	11:Save Troll	12:Waiter Skeleton	13:Slime	14:Yorick	15:Une	16:Mandragora	17:Rycuda	18:Fleaman	19:Ripper	20:Guillotiner	21:Killer Clown	22:Malachi	23:Disc Armor	24:Great Axe Armor	25:Slaughterer	26:Hell Boar	27:Frozen Shade	28:Merman	29:Larva	30:Ukoback	31:Decarabia	32:Succubus	33:Slogra	34:Erinys	35:Homonculus	36:Witch	37:Fish Head	38:Mollusca	39:Dead Mate	40:Killer Fish	41:Malacoda	42:Flame Demon	43:Aguni	44:Abaddon	45:Hell Fire	65535:None
+=dos.guardianSouls	0:Flying Armor	1:Bat Company	2:Black Panther	3:Armor Knight	4:Spin Devil	5:Skull Archer	6:Ghost	7:Yeti	8:Buer	9:Manticore	10:Mushussu	11:White Dragon	12:Catoblepas	13:Gorgon	14:Persephone	15:Flying Humanoid	16:Devil	17:Medusa Head	18:Final Guard	19:Werewold	20:Alura Une	21:Iron Golem	22:Bone Ark	23:Barbariccia	24:Valkyrie	25:Bat	26:Great Arlir	27:Mini Devil	28:Harpy	29:Corpseweed	30:Quetzalcoatl	31:Needles	32:Alastor	33:Gaibon	34:Gergoth	35:Death	65535:None
+=dos.enchantSouls	0:Golem	1:Bone Pillar	2:Lilith	3:Ghost Dancer	4:Tanjelly	5:Bugbear	6:Arc Demon	7:Giant Slug	8:Killer Doll	9:Tombstone	10:Treant	11:Ghoul	12:Skelerang	13:Skeleton Ape	14:Dead Warrior	15:Dead Pirate	16:Draghignazzo	17:Heart Eater	18:Peeping Eye	19:Skeleton Farmer	20:The Creature	21:Mimic	22:Mothman	23:Ouja Table	24:Dead Crusader	25:Stolas	26:Wakwak Tree	65535:None
+=dos.hand	0:Bare knuckles	1:Knife	2:Combat Knife	3:Baselard	4:Cutall	5:Cinquedia	6:Rapier	7:Fleuret	8:Main Gauche	9:Small Sword	10:Estoc	11:Whip Sword	12:Garian Sword	13:Kris Naga	14:Nebula	15:Short Sword	16:Cutlass	17:Long Sword	18:Fragarach	19:Hrunting	20:Mystletain	21:Joyeuse	22:Milican's Sword	23:Ice Brand	24:Laevataub	25:Burtgang	26:Kaladbolg	27:Valmanway	28:Alucard Sword	29:Claymore	30:Falchion	31:Great Sword	32:Durandal	33:Dainslef	34:Ascalon	35:Balmung	36:Final Sword	37:Claimh Solais	38:Spear	39:Partizan	40:Halberd	41:Lance	42:Trident	43:Brionac	44:Geiborg	45:Longinus	46:Gungner	47:Mace	48:Morgenstern	49:Mjollnjr	50:Axe	51:Battle Axe	52:Bhui	53:Great Axe	54:Golden Axe	55:Death Scythe	56:Blunt Sword	57:Katana	58:Kotetsu	59:Masamune	60:Osafune	61:Kunitsuna	62:Yasutsuna	63:Muramasa	64:Brass Knuckles	65:Cestus	66:Whip Knuckle	67:Mach Punch	68:Kaiser Knuckle	69:Handgun	70:Silver Gun	71:Boomerang	72:Chakram	73:Tomahawk	74:Throwing Sickle	75:RPG	76:Terror Bear	77:Nunchakus	78:Whip	65535:None
+=dos.body	0:Casual Clothes	1:Cloth Tunic	2:Gym Clothes	3:Kung Fu Suit	4:Biker Jacket	5:War Fatigues	6:Ninja Suit	7:Three 7s	8:Justaucorps	9:Army Jacket	10:Pitch Black Suit	11:Olrox's Suit	12:Dracula's Tunic	13:Leather Armor	14:Breastplate	15:Ring Mail	16:Scale Mail	17:Chain Mail	18:Hauberk	19:Cuirass	20:Blocking Mail	21:Eversing	22:Demon's Mail	23:Silk Robe	24:Mage Robe	25:Elfin Robe	26:Wyrm Robe	27:Aquarius	28:Serenity Robe	29:Death's Robe	65535:None
+=dos.accessories	30:Cape	31:Traveler Cape	32:Crimson Cloak	33:Black Cloak	34:Pendant	35:Heart Pendant	36:Skull Necklace	37:Flame Necklace	38:Rosary	39:Scarf	40:Red Scarf	41:Neck Warmer	42:Power Belt	43:Black Belt	44:Megingiord	45:Hoop Earring	46:Turquoise Stud	47:Silver Stud	48:Gold Stud	49:Bloody Stud	50:Platinum Stud	51:Tear Of Blood	52:Lucky Charm	53:Mina's Talisman	54:Satan's Ring	55:Rare Ring	56:Soul Eater Ring	57:Rune Ring	58:Shaman Ring	59:Gold Ring	60:Chaos Ring	65535:None
+=ooe.handGlyphs	0:None	1:Confodere	2:Vol Confodere	3:Melio Confodere	4:Secare	5:Vol Secare	6:Melio Secare	7:Hasta	8:Vol Hasta	9:Melio Hasta	10:Macir	11:Vol Macir	12:Melio Macir	13:Arcus	14:Vol Arcus	15:Melio Arcus	16:Ascia	17:Vol Ascia	18:Melio Ascia	19:Falcis	20:Vol Falcis	21:Melio Falcis	22:Culter	23:Vol Culter	24:Melio Culter	25:Scutum	26:Vol Scutum	27:Melio Scutum	28:Redire	29:Cubus	30:Torpor	31:Lapiste	32:Pneuma	33:Ignis	34:Vol Ignis	35:Grando	36:Vol Grando	37:Fulgur	38:Vol Fulgur	39:Luminatio	40:Vol Luminatio	41:Umbra	42:Vol Umbra	43:Morbus	44:Nitesco	45:Acerbatus	46:Globus	47:Dextro Custos	48:Sinestro Custos	49:Dominus Hatred	50:Dominus Anger
+=ooe.backGlyphs	0:None	1:Magnes	2:Paries	3:Volaticus	4:Rapidus Fio	5:Vis Fio	6:Fortis Fio	7:Sapiens Fio	8:Fides Fio	9:Felicem Fio	10:Inire Pecunia	11:Arma Felix	12:Arma Chiroptera	13:Arma Machina	14:Refectio	15:Arma Custos	16:Fidelis Caries	17:Fidelis Alate	18:Fidelis Polkir	19:Fidelis Noctua	20:Fidelis Medusa	21:Fidelis Aranea	22:Fidelis Mortus	23:Dominus Agony	24:Agartha
+=ooe.glyphUnions	0:None	1:Union Secare	2:Union Ascia	3:Union Falcis	4:Union Macir	5:Union Pneuma	6:Union Lapiste	7:Union Ignis	8:Union Grando	9:Union Fulgur	10:Evanescere	11:Union Luminatio	12:Union Umbra	13:Universitas	14:Mars	15:Mercurius	16:Iupiter	17:Tellus	18:Saturnus	19:Uranus	20:Pluto	21:Pulsus	22:Union Nitesco	23:Venus	24:Dominus	25:Union Scutum	26:Union Agartha	27:Union Hasta	28:Union Culter	29:Union Confodere	30:Union Arcus
+=ooe.headGears	0:None	1:Eye for Decay	2:L. Eye of God	3:R. Eye of Devil	4:Cotton Hat	5:Garbo Hat	6:Treasure Hat	7:Dowsing Hat	8:Traveler's Hat	9:Ribbon	10:Cabriolet	11:Babushka	12:Caprine	13:Crochet	14:Barbarian Helm	15:Knight Helm	16:Crimson Mask	17:Valkyrie Mask	18:Minerva Mask	19:Ruby Pins	20:Sapphire Pins	21:Emerald Pins	22:Diamond Pins	23:Onyx Pins	24:Stephanie	25:Royal Crown	26:Sword Helm	27:Rapier Helm	28:Lance Helm	29:Hammer Helm	30:Arrow Helm	31:Axe Helm	32:Sickle Helm	33:Knife Helm	34:Shield Helm	35:Queen of Hearts
+=ooe.bodyGears	0:None	1:Casual Clothes	2:Military Wear	3:Rubber Suit	4:Reinforced Suit	5:Body Suit	6:Leather Cuirass	7:Copper Plate	8:Iron Plate	9:Silver Plate	10:Gold Plate	11:Platinum Plate	12:Mirror Cuirass	13:Heart Cuirass	14:Barbarian Belt	15:Knight Cuirass	16:Crimson Mail	17:Valkyrie Mail	18:Minerva Mail	19:Cotton Dress	20:Silk Dress	21:Sequined Dress	22:Empire Dress	23:Corset Dress	24:Party Dress	25:Wedding Dress	26:Robe Decollete
+=ooe.legGears	0:None	1:Moonwalkers	2:Mercury Boots	3:Winged Boots	4:Combo Boots	5:Sandals	6:Sabrina Shoes	7:Cossack Boots	8:Baggy Boots	9:Battle Boots	10:Ghillie Boots	11:Cavalier Boots	12:Iron Leggings	13:Silver Leggings	14:Gold Leggings	15:Plat Leggings	16:Barbarian Shoes	17:Knight Leggings	18:Crimson Greaves	19:Valkyrie Greaves	20:Minerva Greaves
+=ooe.accessories	0:None	1:Protect Ring	2:Resist Ring	3:Fool Ring	4:Magician Ring	5:Priestess Ring	6:Empress Ring	7:Emperor Ring	8:Hierophant Ring	9:Lovers Ring	10:Chariot Ring	11:Justice Ring	12:Hermit Ring	13:Fortune Ring	14:Strength Ring	15:Hanged Man Ring	16:Death Ring	17:Temperance Ring	18:Devil Ring	19:Tower Ring	20:Star Ring	21:Moon Ring	22:Sun Ring	23:Judgement Ring	24:World Ring	25:Archer Ring	26:Blow Ring	27:Wind Ring	28:Ruby Ring	29:Sapphire Ring	30:Emerald Ring	31:Diamond Ring	32:Onyx Ring	33:Heart Earrings	34:Gold Ring	35:Miser Ring	36:Lucky Clover	37:Thief Ring	38:Master Ring
+=por.weapons	0:None	1:Vampire Killer	10:Vampire Killer (Restored)	2:Leather Whip	3:Steel Whip	4:Rose Stem Whip	5:Medusa Whip	6:Nebula	7:Flame Whip	8:Jet Black Whip	9:Undead Killer	21:Knife	22:Combat Knife	23:Baselard	24:Katar	25:Cinquedea	26:Short Sword	27:Cutlass	28:Long Sword	29:Gladius	30:Milican's Sword	31:Rahab's Frost	32:Agni's Flame	33:Assassin Blade	34:Heaven's Sword	35:Bakatwa	36:Jagdplaute	37:Stellar Sword	38:Damascus Sword	39:Claymore	40:Falchion	41:Great Sword	42:Zweihander	43:Royal Sword	44:Dragon Slayer	45:Final Sword	46:Holy Claymore	47:Spear	48:Partisan	49:Halberd	50:Lance	51:Trident	52:Long Spear	53:Couse	54:Sarissa	55:Alucard's Spear	56:Axe	57:Mace	58:Battle Axe	59:Morning Star	60:Bhuj	61:Great Axe	62:Voulge	63:Bullova	64:Golden Axe	65:Brass Knuckles	66:Cestus	67:Whip Knuckles	68:Bahg Nahk	69:Bullet Punch	70:Illusion Fist	71:Kaiser Knuckles	11:Vampire Killer (Richter)	72:Tori (Maria)
+=por.subweapons	0:None	10:Knife	11:Axe	12:Cross	13:Holy Water	14:Bible	15:Javelin	16:Ricochet Rock	17:Boomerang	18:Bwaka Knife	19:Shuriken	20:Yagyu Shuriken	21:Discus	22:Kunimitsu	23:Kunai	24:Paper Airplane	25:Cream Pie	26:Crossbow	27:Dart	28:Grenade	29:Steel Ball	30:Stonewall	31:Offensive Form	32:Defensive Form	33:Taunt	34:Wrecking Ball	35:Rampage	36:Knee Strike	37:Aura Blast	38:Rocket Slash	1:Puppet Master (Old Axe Armor)	2:Axe (Richter)	3:Cross (Richter)	4:Holy Water (Richter)	5:Cross (Richter) (2)	6:Seiryu (Maria)	7:Suzaku (Maria)	8:Byakko (Maria)	9:Gnebu (Maria)
+=por.jb	0:None	1:Casual Clothes	2:Hobo's Clothes	3:Houppelande	4:Poncho	5:Combat Fatigues	6:Adrenaline Gear	7:Kalasiris	8:Feather Gear	9:Tailcoat	10:Biker's Jacket	11:Justaucorps	12:Tuxedo Coat	13:Battle Jacket	14:Surcoat	15:Leather Cuirass	16:Copper Plate	17:Iron Plate	18:Silver Plate	19:Gold Plate	20:Lorica	21:Platinum Plate	22:Samurai Plate	23:Holy Mail	24:Berserker Mail	25:Ancient Armor	26:Healing Mail	27:Mirror Cuirass	28:Spiked Mail	29:Scout Armor	30:Heavy Armor	31:Impervious Mail
+=por.jh	0:None	1:Eye for Decay	2:Gambler Glasses	3:Sunglasses	4:Thick Glasses	5:Glasses	6:Monocle	7:Goggles	8:Combat Beret	9:Uraeus	10:Royal Crown	11:Head Guard	12:Bandana	13:Iron Helmet	14:Stone Mask	15:Viking Helmet	16:Ballroom Masque	17:Fedora	18:Porkpie Hat	19:Silk Hat	20:Traveler's Hat	21:Attica Helmet	22:Samurai Helmet	23:Shogun Helmet	24:Skull Mask
+=por.jl	0:None	1:Sandals	2:Engineer Boots	3:Royal Sandals	4:Combat Boots	5:Moonwalkers	6:Slick Boots	7:Spiked Boots	8:Mercury Boots	9:Winged Boots	10:Hiking Boots	11:Oxfords	12:Wingtips	13:Iron Leggings	14:Silver Leggings	15:Gold Leggings	16:Steel Greaves	17:Platinum Leggings	18:Samurai Leggings
+=por.ja	0:None	1:Studded Choker	2:Charm Necklace	3:Stella's Locket	4:Astral Ring	5:Engagement Ring	6:Magus Ring	7:Gold Ring	8:Shaman Ring	9:Miser Ring	10:Sage Ring	11:Thief Ring	12:Pearl Ring	13:Tough Ring	14:Master Ring	15:Skull Ring	16:Immunity Ring	17:Blessed Ring	18:Hercules Ring	19:Cape	20:Hero's Cape	21:Blue Cape	22:Elven Cape	23:Assassin's Cape	24:Invisible Cape	25:Holy Mantle	26:Paludamentum	27:Blessed Ankh
+=por.books	0:None	12:Encyclopedia	13:Blank Book	14:Tristan & Isolde	15:Don Quixote	16:Book of Death	17:Tome of Arms 1	18:Tome of Arms 2	19:Tome of Arms 3	20:Tome of Arms X
+=por.magics	0:None	39:Toad Morph	40:Owl Morph	41:Sanctuary	42:Speed Up	43:Berserker	44:Eye for an Eye	45:Clear Skies	46:Time Stop	47:Heal	48:Cure Poison	49:Cure Curse	50:STR Boost	51:CON Boost	52:INT Boost	53:MIND Boost	54:LUCK Boost	55:ALL Boost	56:Gale Force	57:Rock Riot	58:Raging Fire	59:Ice Fang	60:Thunderbolt	61:Spirit of Light	62:Dark Rift	63:Tempest	64:Stone Circle	65:Ice Needle	66:Explosion	67:Chain Lightning	68:Piercing Beam	69:Nightmare	70:Summon Medusa	71:Acidic Bubbles	72:Hex	73:Salamander	74:Cocytus	75:Thor's Bellow	76:Summon Crow	77:Summon Ghost	78:Summon Skeleton	79:Summon Gunman	80:Summon Frog
+=por.cb	0:None	1:Casual Clothes	2:Hobo's Clothes	3:Houppelande	4:Poncho	5:Combat Fatigues	6:Adrenaline Gear	7:Kalasiris	8:Feather Gear	32:Leather Corset	33:Jade Corset	34:Amethyst Corset	35:Emerald Corset	36:Ruby Corset	37:Sapphire Corset	38:Lilith Corset	39:Platinum Corset	40:Diamond Corset	41:Kirtle	42:Miko Dress	43:Cotton Apron	44:Silk Negligee	45:Bathrobe	46:Frilly Camisole	47:Sequined Dress	48:Clown Shirt	49:Nun's Robes	50:Cocktail Dress	51:Dancer's Blouse	52:Cotehardie	53:Wedding Dress	54:Europa's Dress	55:Dalmatica	56:Princess Coat	57:Robe Decollete
+=por.ch	0:None	1:Eye for Decay	2:Gambler Glasses	3:Sunglasses	4:Thick Glasses	5:Glasses	6:Monocle	7:Goggles	8:Combat Beret	9:Uraeus	10:Royal Crown	20:Traveler's Hat	25:Velvet Ribbon	26:Witch's Hat	27:Mourning Veil	28:Nun's Habit	29:Open Veil	30:Holy Veil	31:Clover Tiara	32:Pearl Tiara	33:Diamond Tiara	34:Princess Tiara	35:Muse's Tiara	36:Midnight Tiara	37:Arachne Hennin
+=por.cl	0:None	1:Sandals	2:Engineer Boots	3:Royal Sandals	4:Combat Boots	5:Moonwalkers	6:Slick Boots	7:Spiked Boots	8:Mercury Boots	9:Winged Boots	19:Enamel Pinheels	20:Inuit Boots	21:Succubus Boots	22:Glamorous Pumps	23:Silent Sandals	24:Artemis Shoes	25:Nun's Shoes	26:Glass Shoes	27:Prima Shoes	28:Diamond Shoes
+=por.ca	0:None	1:Studded Choker	2:Charm Necklace	3:Stella's Locket	4:Astral Ring	5:Engagement Ring	6:Magus Ring	7:Gold Ring	8:Shaman Ring	9:Miser Ring	10:Sage Ring	11:Thief Ring	12:Pearl Ring	13:Tough Ring	14:Master Ring	15:Skull Ring	16:Immunity Ring	17:Blessed Ring	18:Hercules Ring	19:Cape	20:Hero's Cape	21:Blue Cape	22:Elven Cape	23:Assassin's Cape	24:Invisible Cape	25:Holy Mantle	26:Paludamentum	27:Blessed Ankh	28:White Corsage	29:Orchid Corsage	30:Rose Corsage	31:Sorceress Crest	32:Forget-Me-Not	33:Crystal Necklet	34:Platinum Chain	35:Heart Brooch	36:Astral Brooch	37:Laurel Brooch	38:Abalone Brooch	39:Diamond Brooch	40:Moon Brooch	41:Venus Brooch

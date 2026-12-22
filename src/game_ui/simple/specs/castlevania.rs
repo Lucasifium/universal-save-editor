@@ -1,0 +1,282 @@
+//! Castlevania on GBA and DS, and the PC collections of them. Each save slot is a column.
+
+use super::super::{Section, Spec, Table};
+
+/// The rows of one slot's panel.
+macro_rules! rows {
+    ($slot:expr, $top:expr, $($n:expr),+) => { &[$(($n, concat!($top, "/Status/", $n, "/", $slot))),+] };
+}
+
+macro_rules! cotm { ($slot:expr, $top:expr) => { rows!($slot, $top, "Level", "Experience", "HP", "MP", "Hearts", "Mode", "Subweapon", "DSS Action", "DSS Attribute", "Body", "Arm Right", "Arm Left") }; }
+macro_rules! hod { ($slot:expr, $top:expr) => { rows!($slot, $top, "Level", "Experience", "Gold", "Max HP", "Max MP", "Hearts", "Max Hearts", "Difficulty", "Strength", "Defense", "Intelligence", "Luck", "Subweapon", "Whip", "Body", "Accessory 1", "Accessory 2", "Accessory 3") }; }
+macro_rules! aos { ($slot:expr, $top:expr) => { rows!($slot, $top, "Level", "Experience", "Gold", "HP", "Max HP", "MP", "Max MP", "Strength", "Constitution", "Intelligence", "Luck", "Bullet Soul", "Guardian Soul", "Enchanted Soul", "Hand", "Body", "Accessory") }; }
+macro_rules! dos { ($slot:expr, $top:expr) => { rows!($slot, $top, "Level", "Experience", "Gold", "HP", "Max HP", "MP", "Max MP", "Difficulty", "Bullet Soul", "Guardian Soul", "Enchant Soul", "Set A: Bullet Soul", "Set A: Guardian Soul", "Set A: Enchant Soul", "Set B: Bullet Soul", "Set B: Guardian Soul", "Set B: Enchant Soul", "Hand", "Body", "Accessory", "Set A: Hand", "Set A: Body", "Set A: Accessory", "Set B: Hand", "Set B: Body", "Set B: Accessory") }; }
+macro_rules! por { ($slot:expr, $top:expr) => { rows!($slot, $top, "Level", "Gold", "HP", "Bonus HP", "MP", "Bonus MP", "Jonathan: Weapon", "Jonathan: Subweapon", "Jonathan: Body", "Jonathan: Head", "Jonathan: Legs", "Jonathan: Accessory 1", "Jonathan: Accessory 2", "Charlotte: Weapon", "Charlotte: Magic", "Charlotte: Body", "Charlotte: Head", "Charlotte: Legs", "Charlotte: Accessory 1", "Charlotte: Accessory 2") }; }
+macro_rules! ooe { ($slot:expr, $top:expr) => { rows!($slot, $top, "Level", "Gold", "HP", "Max HP", "MP", "Max MP", "Hearts", "Max Hearts", "Main", "Sub", "Back", "Glyph Union", "Set A: Main", "Set A: Sub", "Set A: Back", "Set B: Main", "Set B: Sub", "Set B: Back", "Set C: Main", "Set C: Sub", "Set C: Back", "Head", "Body", "Legs", "Accessory 1", "Accessory 2") }; }
+
+pub const COTM: Spec = Spec {
+    name: "Castlevania: Circle of the Moon",
+    tab: "Nathan",
+    accent: (120, 40, 60),
+    kind: Some(crate::fmt::castlevania::COTM),
+    markers: &[],
+    subtitle: "An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Slot 1", rows: cotm!("Slot 1", "") },
+        Section { title: "Slot 2", rows: cotm!("Slot 2", "") },
+        Section { title: "Slot 3", rows: cotm!("Slot 3", "") },
+        Section { title: "Slot 4", rows: cotm!("Slot 4", "") },
+        Section { title: "Slot 5", rows: cotm!("Slot 5", "") },
+        Section { title: "Slot 6", rows: cotm!("Slot 6", "") },
+        Section { title: "Slot 7", rows: cotm!("Slot 7", "") },
+        Section { title: "Slot 8", rows: cotm!("Slot 8", "") },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Cards, magic items and warps", path: "/Unlocks", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4"), ("Slot 5", "/Slot 5"), ("Slot 6", "/Slot 6"), ("Slot 7", "/Slot 7"), ("Slot 8", "/Slot 8")] },
+        Table { title: "Inventory", path: "/Inventory", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4"), ("Slot 5", "/Slot 5"), ("Slot 6", "/Slot 6"), ("Slot 7", "/Slot 7"), ("Slot 8", "/Slot 8")] },
+        Table { title: "Unlocked modes", path: "/Modes", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Unlocked")] },
+    ],
+};
+
+pub const HOD: Spec = Spec {
+    name: "Castlevania: Harmony of Dissonance",
+    tab: "Juste",
+    accent: (170, 60, 50),
+    kind: Some(crate::fmt::castlevania::HOD),
+    markers: &[],
+    subtitle: "An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Slot 1", rows: hod!("Slot 1", "") },
+        Section { title: "Slot 2", rows: hod!("Slot 2", "") },
+        Section { title: "Slot 3", rows: hod!("Slot 3", "") },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Books, relics and whips", path: "/Unlocks", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+        Table { title: "Inventory", path: "/Inventory", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+        Table { title: "Unlocked modes", path: "/Modes", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Unlocked")] },
+    ],
+};
+
+pub const AOS: Spec = Spec {
+    name: "Castlevania: Aria of Sorrow",
+    tab: "Soma",
+    accent: (90, 70, 150),
+    kind: Some(crate::fmt::castlevania::AOS),
+    markers: &[],
+    subtitle: "An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Slot 1", rows: aos!("Slot 1", "") },
+        Section { title: "Slot 2", rows: aos!("Slot 2", "") },
+        Section { title: "Slot 3", rows: aos!("Slot 3", "") },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Abilities and warps", path: "/Unlocks", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+        Table { title: "Souls", path: "/Souls", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+        Table { title: "Inventory", path: "/Inventory", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+    ],
+};
+
+pub const DOS: Spec = Spec {
+    name: "Castlevania: Dawn of Sorrow",
+    tab: "Soma",
+    accent: (60, 90, 150),
+    kind: Some(crate::fmt::castlevania::DOS),
+    markers: &[],
+    subtitle: "A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Slot 1", rows: dos!("Slot 1", "") },
+        Section { title: "Slot 2", rows: dos!("Slot 2", "") },
+        Section { title: "Slot 3", rows: dos!("Slot 3", "") },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Abilities and warps", path: "/Unlocks", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+        Table { title: "Souls", path: "/Souls", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+        Table { title: "Inventory", path: "/Inventory", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+        Table { title: "Unlocked modes", path: "/Modes", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Unlocked")] },
+    ],
+};
+
+pub const POR: Spec = Spec {
+    name: "Castlevania: Portrait of Ruin",
+    tab: "Party",
+    accent: (150, 110, 50),
+    kind: Some(crate::fmt::castlevania::POR),
+    markers: &[],
+    subtitle: "A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Slot 1", rows: por!("Slot 1", "") },
+        Section { title: "Slot 2", rows: por!("Slot 2", "") },
+        Section { title: "Slot 3", rows: por!("Slot 3", "") },
+        Section { title: "Slot 4", rows: por!("Slot 4", "") },
+        Section { title: "Slot 5", rows: por!("Slot 5", "") },
+        Section { title: "Slot 6", rows: por!("Slot 6", "") },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Skills and relics", path: "/Unlocks", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4"), ("Slot 5", "/Slot 5"), ("Slot 6", "/Slot 6")] },
+        Table { title: "Inventory", path: "/Inventory", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4"), ("Slot 5", "/Slot 5"), ("Slot 6", "/Slot 6")] },
+        Table { title: "Skill points", path: "/Skill points", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4"), ("Slot 5", "/Slot 5"), ("Slot 6", "/Slot 6")] },
+        Table { title: "Unlocked modes", path: "/Modes", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Unlocked")] },
+    ],
+};
+
+pub const OOE: Spec = Spec {
+    name: "Castlevania: Order of Ecclesia",
+    tab: "Shanoa",
+    accent: (70, 60, 120),
+    kind: Some(crate::fmt::castlevania::OOE),
+    markers: &[],
+    subtitle: "A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Slot 1", rows: ooe!("Slot 1", "") },
+        Section { title: "Slot 2", rows: ooe!("Slot 2", "") },
+        Section { title: "Slot 3", rows: ooe!("Slot 3", "") },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Glyphs and relics", path: "/Unlocks", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+        Table { title: "Inventory", path: "/Inventory", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+        Table { title: "Unlocked modes", path: "/Modes", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Unlocked")] },
+    ],
+};
+
+pub const ADVANCE: Spec = Spec {
+    name: "Castlevania Advance Collection",
+    tab: "Slots",
+    accent: (150, 45, 55),
+    kind: Some(crate::fmt::castlevania::ADVANCE),
+    markers: &[],
+    subtitle: "The PC save of the collection. Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, each with its slots for every region you have played.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Circle of the Moon: USA: Slot 1", rows: cotm!("USA: Slot 1", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: USA: Slot 2", rows: cotm!("USA: Slot 2", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: USA: Slot 3", rows: cotm!("USA: Slot 3", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: USA: Slot 4", rows: cotm!("USA: Slot 4", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: USA: Slot 5", rows: cotm!("USA: Slot 5", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: USA: Slot 6", rows: cotm!("USA: Slot 6", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: USA: Slot 7", rows: cotm!("USA: Slot 7", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: USA: Slot 8", rows: cotm!("USA: Slot 8", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: Europe: Slot 1", rows: cotm!("Europe: Slot 1", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: Europe: Slot 2", rows: cotm!("Europe: Slot 2", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: Europe: Slot 3", rows: cotm!("Europe: Slot 3", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: Europe: Slot 4", rows: cotm!("Europe: Slot 4", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: Europe: Slot 5", rows: cotm!("Europe: Slot 5", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: Europe: Slot 6", rows: cotm!("Europe: Slot 6", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: Europe: Slot 7", rows: cotm!("Europe: Slot 7", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: Europe: Slot 8", rows: cotm!("Europe: Slot 8", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: Japan: Slot 1", rows: cotm!("Japan: Slot 1", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: Japan: Slot 2", rows: cotm!("Japan: Slot 2", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: Japan: Slot 3", rows: cotm!("Japan: Slot 3", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: Japan: Slot 4", rows: cotm!("Japan: Slot 4", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: Japan: Slot 5", rows: cotm!("Japan: Slot 5", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: Japan: Slot 6", rows: cotm!("Japan: Slot 6", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: Japan: Slot 7", rows: cotm!("Japan: Slot 7", "/Circle of the Moon") },
+        Section { title: "Circle of the Moon: Japan: Slot 8", rows: cotm!("Japan: Slot 8", "/Circle of the Moon") },
+        Section { title: "Harmony of Dissonance: USA: Slot 1", rows: hod!("USA: Slot 1", "/Harmony of Dissonance") },
+        Section { title: "Harmony of Dissonance: USA: Slot 2", rows: hod!("USA: Slot 2", "/Harmony of Dissonance") },
+        Section { title: "Harmony of Dissonance: USA: Slot 3", rows: hod!("USA: Slot 3", "/Harmony of Dissonance") },
+        Section { title: "Harmony of Dissonance: Europe: Slot 1", rows: hod!("Europe: Slot 1", "/Harmony of Dissonance") },
+        Section { title: "Harmony of Dissonance: Europe: Slot 2", rows: hod!("Europe: Slot 2", "/Harmony of Dissonance") },
+        Section { title: "Harmony of Dissonance: Europe: Slot 3", rows: hod!("Europe: Slot 3", "/Harmony of Dissonance") },
+        Section { title: "Harmony of Dissonance: Japan: Slot 1", rows: hod!("Japan: Slot 1", "/Harmony of Dissonance") },
+        Section { title: "Harmony of Dissonance: Japan: Slot 2", rows: hod!("Japan: Slot 2", "/Harmony of Dissonance") },
+        Section { title: "Harmony of Dissonance: Japan: Slot 3", rows: hod!("Japan: Slot 3", "/Harmony of Dissonance") },
+        Section { title: "Aria of Sorrow: USA: Slot 1", rows: aos!("USA: Slot 1", "/Aria of Sorrow") },
+        Section { title: "Aria of Sorrow: USA: Slot 2", rows: aos!("USA: Slot 2", "/Aria of Sorrow") },
+        Section { title: "Aria of Sorrow: USA: Slot 3", rows: aos!("USA: Slot 3", "/Aria of Sorrow") },
+        Section { title: "Aria of Sorrow: Europe: Slot 1", rows: aos!("Europe: Slot 1", "/Aria of Sorrow") },
+        Section { title: "Aria of Sorrow: Europe: Slot 2", rows: aos!("Europe: Slot 2", "/Aria of Sorrow") },
+        Section { title: "Aria of Sorrow: Europe: Slot 3", rows: aos!("Europe: Slot 3", "/Aria of Sorrow") },
+        Section { title: "Aria of Sorrow: Japan: Slot 1", rows: aos!("Japan: Slot 1", "/Aria of Sorrow") },
+        Section { title: "Aria of Sorrow: Japan: Slot 2", rows: aos!("Japan: Slot 2", "/Aria of Sorrow") },
+        Section { title: "Aria of Sorrow: Japan: Slot 3", rows: aos!("Japan: Slot 3", "/Aria of Sorrow") },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Circle of the Moon: Cards, magic items and warps", path: "/Circle of the Moon/Unlocks", name: &[], only: &[], names: &[], cols: &[("USA: Slot 1", "/USA: Slot 1"), ("USA: Slot 2", "/USA: Slot 2"), ("USA: Slot 3", "/USA: Slot 3"), ("USA: Slot 4", "/USA: Slot 4"), ("USA: Slot 5", "/USA: Slot 5"), ("USA: Slot 6", "/USA: Slot 6"), ("USA: Slot 7", "/USA: Slot 7"), ("USA: Slot 8", "/USA: Slot 8"), ("Europe: Slot 1", "/Europe: Slot 1"), ("Europe: Slot 2", "/Europe: Slot 2"), ("Europe: Slot 3", "/Europe: Slot 3"), ("Europe: Slot 4", "/Europe: Slot 4"), ("Europe: Slot 5", "/Europe: Slot 5"), ("Europe: Slot 6", "/Europe: Slot 6"), ("Europe: Slot 7", "/Europe: Slot 7"), ("Europe: Slot 8", "/Europe: Slot 8"), ("Japan: Slot 1", "/Japan: Slot 1"), ("Japan: Slot 2", "/Japan: Slot 2"), ("Japan: Slot 3", "/Japan: Slot 3"), ("Japan: Slot 4", "/Japan: Slot 4"), ("Japan: Slot 5", "/Japan: Slot 5"), ("Japan: Slot 6", "/Japan: Slot 6"), ("Japan: Slot 7", "/Japan: Slot 7"), ("Japan: Slot 8", "/Japan: Slot 8")] },
+        Table { title: "Circle of the Moon: Inventory", path: "/Circle of the Moon/Inventory", name: &[], only: &[], names: &[], cols: &[("USA: Slot 1", "/USA: Slot 1"), ("USA: Slot 2", "/USA: Slot 2"), ("USA: Slot 3", "/USA: Slot 3"), ("USA: Slot 4", "/USA: Slot 4"), ("USA: Slot 5", "/USA: Slot 5"), ("USA: Slot 6", "/USA: Slot 6"), ("USA: Slot 7", "/USA: Slot 7"), ("USA: Slot 8", "/USA: Slot 8"), ("Europe: Slot 1", "/Europe: Slot 1"), ("Europe: Slot 2", "/Europe: Slot 2"), ("Europe: Slot 3", "/Europe: Slot 3"), ("Europe: Slot 4", "/Europe: Slot 4"), ("Europe: Slot 5", "/Europe: Slot 5"), ("Europe: Slot 6", "/Europe: Slot 6"), ("Europe: Slot 7", "/Europe: Slot 7"), ("Europe: Slot 8", "/Europe: Slot 8"), ("Japan: Slot 1", "/Japan: Slot 1"), ("Japan: Slot 2", "/Japan: Slot 2"), ("Japan: Slot 3", "/Japan: Slot 3"), ("Japan: Slot 4", "/Japan: Slot 4"), ("Japan: Slot 5", "/Japan: Slot 5"), ("Japan: Slot 6", "/Japan: Slot 6"), ("Japan: Slot 7", "/Japan: Slot 7"), ("Japan: Slot 8", "/Japan: Slot 8")] },
+        Table { title: "Circle of the Moon: Unlocked modes", path: "/Circle of the Moon/Modes", name: &[], only: &[], names: &[], cols: &[("USA", "/USA"), ("Europe", "/Europe"), ("Japan", "/Japan")] },
+        Table { title: "Harmony of Dissonance: Books, relics and whips", path: "/Harmony of Dissonance/Unlocks", name: &[], only: &[], names: &[], cols: &[("USA: Slot 1", "/USA: Slot 1"), ("USA: Slot 2", "/USA: Slot 2"), ("USA: Slot 3", "/USA: Slot 3"), ("Europe: Slot 1", "/Europe: Slot 1"), ("Europe: Slot 2", "/Europe: Slot 2"), ("Europe: Slot 3", "/Europe: Slot 3"), ("Japan: Slot 1", "/Japan: Slot 1"), ("Japan: Slot 2", "/Japan: Slot 2"), ("Japan: Slot 3", "/Japan: Slot 3")] },
+        Table { title: "Harmony of Dissonance: Inventory", path: "/Harmony of Dissonance/Inventory", name: &[], only: &[], names: &[], cols: &[("USA: Slot 1", "/USA: Slot 1"), ("USA: Slot 2", "/USA: Slot 2"), ("USA: Slot 3", "/USA: Slot 3"), ("Europe: Slot 1", "/Europe: Slot 1"), ("Europe: Slot 2", "/Europe: Slot 2"), ("Europe: Slot 3", "/Europe: Slot 3"), ("Japan: Slot 1", "/Japan: Slot 1"), ("Japan: Slot 2", "/Japan: Slot 2"), ("Japan: Slot 3", "/Japan: Slot 3")] },
+        Table { title: "Harmony of Dissonance: Unlocked modes", path: "/Harmony of Dissonance/Modes", name: &[], only: &[], names: &[], cols: &[("USA", "/USA"), ("Europe", "/Europe"), ("Japan", "/Japan")] },
+        Table { title: "Aria of Sorrow: Abilities and warps", path: "/Aria of Sorrow/Unlocks", name: &[], only: &[], names: &[], cols: &[("USA: Slot 1", "/USA: Slot 1"), ("USA: Slot 2", "/USA: Slot 2"), ("USA: Slot 3", "/USA: Slot 3"), ("Europe: Slot 1", "/Europe: Slot 1"), ("Europe: Slot 2", "/Europe: Slot 2"), ("Europe: Slot 3", "/Europe: Slot 3"), ("Japan: Slot 1", "/Japan: Slot 1"), ("Japan: Slot 2", "/Japan: Slot 2"), ("Japan: Slot 3", "/Japan: Slot 3")] },
+        Table { title: "Aria of Sorrow: Souls", path: "/Aria of Sorrow/Souls", name: &[], only: &[], names: &[], cols: &[("USA: Slot 1", "/USA: Slot 1"), ("USA: Slot 2", "/USA: Slot 2"), ("USA: Slot 3", "/USA: Slot 3"), ("Europe: Slot 1", "/Europe: Slot 1"), ("Europe: Slot 2", "/Europe: Slot 2"), ("Europe: Slot 3", "/Europe: Slot 3"), ("Japan: Slot 1", "/Japan: Slot 1"), ("Japan: Slot 2", "/Japan: Slot 2"), ("Japan: Slot 3", "/Japan: Slot 3")] },
+        Table { title: "Aria of Sorrow: Inventory", path: "/Aria of Sorrow/Inventory", name: &[], only: &[], names: &[], cols: &[("USA: Slot 1", "/USA: Slot 1"), ("USA: Slot 2", "/USA: Slot 2"), ("USA: Slot 3", "/USA: Slot 3"), ("Europe: Slot 1", "/Europe: Slot 1"), ("Europe: Slot 2", "/Europe: Slot 2"), ("Europe: Slot 3", "/Europe: Slot 3"), ("Japan: Slot 1", "/Japan: Slot 1"), ("Japan: Slot 2", "/Japan: Slot 2"), ("Japan: Slot 3", "/Japan: Slot 3")] },
+    ],
+};
+
+pub const DOMINUS: Spec = Spec {
+    name: "Castlevania Dominus Collection",
+    tab: "Slots",
+    accent: (80, 75, 140),
+    kind: Some(crate::fmt::castlevania::DOMINUS),
+    markers: &[],
+    subtitle: "The PC save of the collection. Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, each with its slots for every region you have played.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Dawn of Sorrow: USA: Slot 1", rows: dos!("USA: Slot 1", "/Dawn of Sorrow") },
+        Section { title: "Dawn of Sorrow: USA: Slot 2", rows: dos!("USA: Slot 2", "/Dawn of Sorrow") },
+        Section { title: "Dawn of Sorrow: USA: Slot 3", rows: dos!("USA: Slot 3", "/Dawn of Sorrow") },
+        Section { title: "Dawn of Sorrow: Europe: Slot 1", rows: dos!("Europe: Slot 1", "/Dawn of Sorrow") },
+        Section { title: "Dawn of Sorrow: Europe: Slot 2", rows: dos!("Europe: Slot 2", "/Dawn of Sorrow") },
+        Section { title: "Dawn of Sorrow: Europe: Slot 3", rows: dos!("Europe: Slot 3", "/Dawn of Sorrow") },
+        Section { title: "Dawn of Sorrow: Japan: Slot 1", rows: dos!("Japan: Slot 1", "/Dawn of Sorrow") },
+        Section { title: "Dawn of Sorrow: Japan: Slot 2", rows: dos!("Japan: Slot 2", "/Dawn of Sorrow") },
+        Section { title: "Dawn of Sorrow: Japan: Slot 3", rows: dos!("Japan: Slot 3", "/Dawn of Sorrow") },
+        Section { title: "Portrait of Ruin: USA: Slot 1", rows: por!("USA: Slot 1", "/Portrait of Ruin") },
+        Section { title: "Portrait of Ruin: USA: Slot 2", rows: por!("USA: Slot 2", "/Portrait of Ruin") },
+        Section { title: "Portrait of Ruin: USA: Slot 3", rows: por!("USA: Slot 3", "/Portrait of Ruin") },
+        Section { title: "Portrait of Ruin: USA: Slot 4", rows: por!("USA: Slot 4", "/Portrait of Ruin") },
+        Section { title: "Portrait of Ruin: USA: Slot 5", rows: por!("USA: Slot 5", "/Portrait of Ruin") },
+        Section { title: "Portrait of Ruin: USA: Slot 6", rows: por!("USA: Slot 6", "/Portrait of Ruin") },
+        Section { title: "Portrait of Ruin: Europe: Slot 1", rows: por!("Europe: Slot 1", "/Portrait of Ruin") },
+        Section { title: "Portrait of Ruin: Europe: Slot 2", rows: por!("Europe: Slot 2", "/Portrait of Ruin") },
+        Section { title: "Portrait of Ruin: Europe: Slot 3", rows: por!("Europe: Slot 3", "/Portrait of Ruin") },
+        Section { title: "Portrait of Ruin: Europe: Slot 4", rows: por!("Europe: Slot 4", "/Portrait of Ruin") },
+        Section { title: "Portrait of Ruin: Europe: Slot 5", rows: por!("Europe: Slot 5", "/Portrait of Ruin") },
+        Section { title: "Portrait of Ruin: Europe: Slot 6", rows: por!("Europe: Slot 6", "/Portrait of Ruin") },
+        Section { title: "Portrait of Ruin: Japan: Slot 1", rows: por!("Japan: Slot 1", "/Portrait of Ruin") },
+        Section { title: "Portrait of Ruin: Japan: Slot 2", rows: por!("Japan: Slot 2", "/Portrait of Ruin") },
+        Section { title: "Portrait of Ruin: Japan: Slot 3", rows: por!("Japan: Slot 3", "/Portrait of Ruin") },
+        Section { title: "Portrait of Ruin: Japan: Slot 4", rows: por!("Japan: Slot 4", "/Portrait of Ruin") },
+        Section { title: "Portrait of Ruin: Japan: Slot 5", rows: por!("Japan: Slot 5", "/Portrait of Ruin") },
+        Section { title: "Portrait of Ruin: Japan: Slot 6", rows: por!("Japan: Slot 6", "/Portrait of Ruin") },
+        Section { title: "Order of Ecclesia: USA: Slot 1", rows: ooe!("USA: Slot 1", "/Order of Ecclesia") },
+        Section { title: "Order of Ecclesia: USA: Slot 2", rows: ooe!("USA: Slot 2", "/Order of Ecclesia") },
+        Section { title: "Order of Ecclesia: USA: Slot 3", rows: ooe!("USA: Slot 3", "/Order of Ecclesia") },
+        Section { title: "Order of Ecclesia: Europe: Slot 1", rows: ooe!("Europe: Slot 1", "/Order of Ecclesia") },
+        Section { title: "Order of Ecclesia: Europe: Slot 2", rows: ooe!("Europe: Slot 2", "/Order of Ecclesia") },
+        Section { title: "Order of Ecclesia: Europe: Slot 3", rows: ooe!("Europe: Slot 3", "/Order of Ecclesia") },
+        Section { title: "Order of Ecclesia: Japan: Slot 1", rows: ooe!("Japan: Slot 1", "/Order of Ecclesia") },
+        Section { title: "Order of Ecclesia: Japan: Slot 2", rows: ooe!("Japan: Slot 2", "/Order of Ecclesia") },
+        Section { title: "Order of Ecclesia: Japan: Slot 3", rows: ooe!("Japan: Slot 3", "/Order of Ecclesia") },
+        Section { title: "Order of Ecclesia: Korea: Slot 1", rows: ooe!("Korea: Slot 1", "/Order of Ecclesia") },
+        Section { title: "Order of Ecclesia: Korea: Slot 2", rows: ooe!("Korea: Slot 2", "/Order of Ecclesia") },
+        Section { title: "Order of Ecclesia: Korea: Slot 3", rows: ooe!("Korea: Slot 3", "/Order of Ecclesia") },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Dawn of Sorrow: Abilities and warps", path: "/Dawn of Sorrow/Unlocks", name: &[], only: &[], names: &[], cols: &[("USA: Slot 1", "/USA: Slot 1"), ("USA: Slot 2", "/USA: Slot 2"), ("USA: Slot 3", "/USA: Slot 3"), ("Europe: Slot 1", "/Europe: Slot 1"), ("Europe: Slot 2", "/Europe: Slot 2"), ("Europe: Slot 3", "/Europe: Slot 3"), ("Japan: Slot 1", "/Japan: Slot 1"), ("Japan: Slot 2", "/Japan: Slot 2"), ("Japan: Slot 3", "/Japan: Slot 3")] },
+        Table { title: "Dawn of Sorrow: Souls", path: "/Dawn of Sorrow/Souls", name: &[], only: &[], names: &[], cols: &[("USA: Slot 1", "/USA: Slot 1"), ("USA: Slot 2", "/USA: Slot 2"), ("USA: Slot 3", "/USA: Slot 3"), ("Europe: Slot 1", "/Europe: Slot 1"), ("Europe: Slot 2", "/Europe: Slot 2"), ("Europe: Slot 3", "/Europe: Slot 3"), ("Japan: Slot 1", "/Japan: Slot 1"), ("Japan: Slot 2", "/Japan: Slot 2"), ("Japan: Slot 3", "/Japan: Slot 3")] },
+        Table { title: "Dawn of Sorrow: Inventory", path: "/Dawn of Sorrow/Inventory", name: &[], only: &[], names: &[], cols: &[("USA: Slot 1", "/USA: Slot 1"), ("USA: Slot 2", "/USA: Slot 2"), ("USA: Slot 3", "/USA: Slot 3"), ("Europe: Slot 1", "/Europe: Slot 1"), ("Europe: Slot 2", "/Europe: Slot 2"), ("Europe: Slot 3", "/Europe: Slot 3"), ("Japan: Slot 1", "/Japan: Slot 1"), ("Japan: Slot 2", "/Japan: Slot 2"), ("Japan: Slot 3", "/Japan: Slot 3")] },
+        Table { title: "Dawn of Sorrow: Unlocked modes", path: "/Dawn of Sorrow/Modes", name: &[], only: &[], names: &[], cols: &[("USA", "/USA"), ("Europe", "/Europe"), ("Japan", "/Japan")] },
+        Table { title: "Portrait of Ruin: Skills and relics", path: "/Portrait of Ruin/Unlocks", name: &[], only: &[], names: &[], cols: &[("USA: Slot 1", "/USA: Slot 1"), ("USA: Slot 2", "/USA: Slot 2"), ("USA: Slot 3", "/USA: Slot 3"), ("USA: Slot 4", "/USA: Slot 4"), ("USA: Slot 5", "/USA: Slot 5"), ("USA: Slot 6", "/USA: Slot 6"), ("Europe: Slot 1", "/Europe: Slot 1"), ("Europe: Slot 2", "/Europe: Slot 2"), ("Europe: Slot 3", "/Europe: Slot 3"), ("Europe: Slot 4", "/Europe: Slot 4"), ("Europe: Slot 5", "/Europe: Slot 5"), ("Europe: Slot 6", "/Europe: Slot 6"), ("Japan: Slot 1", "/Japan: Slot 1"), ("Japan: Slot 2", "/Japan: Slot 2"), ("Japan: Slot 3", "/Japan: Slot 3"), ("Japan: Slot 4", "/Japan: Slot 4"), ("Japan: Slot 5", "/Japan: Slot 5"), ("Japan: Slot 6", "/Japan: Slot 6")] },
+        Table { title: "Portrait of Ruin: Inventory", path: "/Portrait of Ruin/Inventory", name: &[], only: &[], names: &[], cols: &[("USA: Slot 1", "/USA: Slot 1"), ("USA: Slot 2", "/USA: Slot 2"), ("USA: Slot 3", "/USA: Slot 3"), ("USA: Slot 4", "/USA: Slot 4"), ("USA: Slot 5", "/USA: Slot 5"), ("USA: Slot 6", "/USA: Slot 6"), ("Europe: Slot 1", "/Europe: Slot 1"), ("Europe: Slot 2", "/Europe: Slot 2"), ("Europe: Slot 3", "/Europe: Slot 3"), ("Europe: Slot 4", "/Europe: Slot 4"), ("Europe: Slot 5", "/Europe: Slot 5"), ("Europe: Slot 6", "/Europe: Slot 6"), ("Japan: Slot 1", "/Japan: Slot 1"), ("Japan: Slot 2", "/Japan: Slot 2"), ("Japan: Slot 3", "/Japan: Slot 3"), ("Japan: Slot 4", "/Japan: Slot 4"), ("Japan: Slot 5", "/Japan: Slot 5"), ("Japan: Slot 6", "/Japan: Slot 6")] },
+        Table { title: "Portrait of Ruin: Skill points", path: "/Portrait of Ruin/Skill points", name: &[], only: &[], names: &[], cols: &[("USA: Slot 1", "/USA: Slot 1"), ("USA: Slot 2", "/USA: Slot 2"), ("USA: Slot 3", "/USA: Slot 3"), ("USA: Slot 4", "/USA: Slot 4"), ("USA: Slot 5", "/USA: Slot 5"), ("USA: Slot 6", "/USA: Slot 6"), ("Europe: Slot 1", "/Europe: Slot 1"), ("Europe: Slot 2", "/Europe: Slot 2"), ("Europe: Slot 3", "/Europe: Slot 3"), ("Europe: Slot 4", "/Europe: Slot 4"), ("Europe: Slot 5", "/Europe: Slot 5"), ("Europe: Slot 6", "/Europe: Slot 6"), ("Japan: Slot 1", "/Japan: Slot 1"), ("Japan: Slot 2", "/Japan: Slot 2"), ("Japan: Slot 3", "/Japan: Slot 3"), ("Japan: Slot 4", "/Japan: Slot 4"), ("Japan: Slot 5", "/Japan: Slot 5"), ("Japan: Slot 6", "/Japan: Slot 6")] },
+        Table { title: "Portrait of Ruin: Unlocked modes", path: "/Portrait of Ruin/Modes", name: &[], only: &[], names: &[], cols: &[("USA", "/USA"), ("Europe", "/Europe"), ("Japan", "/Japan")] },
+        Table { title: "Order of Ecclesia: Glyphs and relics", path: "/Order of Ecclesia/Unlocks", name: &[], only: &[], names: &[], cols: &[("USA: Slot 1", "/USA: Slot 1"), ("USA: Slot 2", "/USA: Slot 2"), ("USA: Slot 3", "/USA: Slot 3"), ("Europe: Slot 1", "/Europe: Slot 1"), ("Europe: Slot 2", "/Europe: Slot 2"), ("Europe: Slot 3", "/Europe: Slot 3"), ("Japan: Slot 1", "/Japan: Slot 1"), ("Japan: Slot 2", "/Japan: Slot 2"), ("Japan: Slot 3", "/Japan: Slot 3"), ("Korea: Slot 1", "/Korea: Slot 1"), ("Korea: Slot 2", "/Korea: Slot 2"), ("Korea: Slot 3", "/Korea: Slot 3")] },
+        Table { title: "Order of Ecclesia: Inventory", path: "/Order of Ecclesia/Inventory", name: &[], only: &[], names: &[], cols: &[("USA: Slot 1", "/USA: Slot 1"), ("USA: Slot 2", "/USA: Slot 2"), ("USA: Slot 3", "/USA: Slot 3"), ("Europe: Slot 1", "/Europe: Slot 1"), ("Europe: Slot 2", "/Europe: Slot 2"), ("Europe: Slot 3", "/Europe: Slot 3"), ("Japan: Slot 1", "/Japan: Slot 1"), ("Japan: Slot 2", "/Japan: Slot 2"), ("Japan: Slot 3", "/Japan: Slot 3"), ("Korea: Slot 1", "/Korea: Slot 1"), ("Korea: Slot 2", "/Korea: Slot 2"), ("Korea: Slot 3", "/Korea: Slot 3")] },
+        Table { title: "Order of Ecclesia: Unlocked modes", path: "/Order of Ecclesia/Modes", name: &[], only: &[], names: &[], cols: &[("USA", "/USA"), ("Europe", "/Europe"), ("Japan", "/Japan"), ("Korea", "/Korea")] },
+    ],
+};
