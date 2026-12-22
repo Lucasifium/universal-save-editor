@@ -44,9 +44,32 @@ pub const PICKS: &[Pick] = &[
 ];
 
 /// Values the game keeps twice: `(screen, edited value, copy)`. When the first is changed the copy
-/// is set to the same number, so the two never disagree.
+/// is set to the same number, so the two never disagree. A copy that is a yes or no ("owned" beside
+/// a count) is set to whether the number is above 0.
 pub const MIRRORS: &[(&str, &str, &str)] = &[
     ("House Flipper", "/moneyProgress/Money", "/moneyProgress/_money"),
+    ("The Dark Occult", "/Talisman_Count", "/PlayerAttributes/TalismansCounter_10_5B787EE648A7B5756FFEFD93C26DEDCF"),
+    ("Ultimate Fishing Simulator", "/BAIT_MAGGOT_01_amount", "/BAIT_MAGGOT_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_RED_WORM_01_amount", "/BAIT_RED_WORM_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_WAX_WORM_01_amount", "/BAIT_WAX_WORM_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_LEECH_01_amount", "/BAIT_LEECH_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_FLY_01_amount", "/BAIT_FLY_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_DRAGONFLY_01_amount", "/BAIT_DRAGONFLY_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_GRASS_HOPPER_01_amount", "/BAIT_GRASS_HOPPER_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_BREAD_01_amount", "/BAIT_BREAD_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_CORN_01_amount", "/BAIT_CORN_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_PEA_01_amount", "/BAIT_PEA_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_CHEESE_01_amount", "/BAIT_CHEESE_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_DOUGH_BALL_01_amount", "/BAIT_DOUGH_BALL_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_SEMOLINA_BALL_01_amount", "/BAIT_SEMOLINA_BALL_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_MARSHMALLOW_01_amount", "/BAIT_MARSHMALLOW_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_ARTIFICIAL_EGG_01_amount", "/BAIT_ARTIFICIAL_EGG_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_NATURAL_EGG_01_amount", "/BAIT_NATURAL_EGG_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_CUTBAIT_01_amount", "/BAIT_CUTBAIT_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_CUTBAIT_02_amount", "/BAIT_CUTBAIT_02_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_YOUNG_FISH_S_01_amount", "/BAIT_YOUNG_FISH_S_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_YOUNG_FISH_M_01_amount", "/BAIT_YOUNG_FISH_M_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_YOUNG_FISH_L_01_amount", "/BAIT_YOUNG_FISH_L_01_isBought"),
 ];
 
 /// Tables whose rows are named by an id that another list of the same save explains:

@@ -942,8 +942,8 @@ Adoption experience
 Adoption rank
 = 領養等級
 
-Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health and the ammo of every weapon. Close the game first.
-= AppData\Local\PostalREDUX\Saved\SaveGames 中的 Autosave_Classic.sav。生命值和每種武器的彈藥。請先關閉遊戲。
+Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health, armor and the ammo of every weapon. Close the game first.
+= AppData\Local\PostalREDUX\Saved\SaveGames 中的 Autosave_Classic.sav。生命值、護甲和每種武器的彈藥。請先關閉遊戲。
 
 Badge points
 = 徽章點數
@@ -1062,8 +1062,8 @@ Game screen: the bike upgrades of every rider and challenge stars
 Game screen: the day, the time, strength, hunger, hydration, proteins and vegetables
 = 遊戲畫面：天數、時間、力量、飢餓、水分、蛋白質和蔬菜
 
-Game_0.sav (one file per slot) from AppData\\Local\\MR4\\Saved\\SaveGames. The bike upgrades of every rider and challenge stars. Close the game first.
-= AppData\Local\MR4\Saved\SaveGames 中的 Game_0.sav（每個存檔位一個檔案）。每位車手的機車升級和挑戰星數。請先關閉遊戲。
+Game_0.sav (one file per slot) from AppData\\Local\\MR4\\Saved\\SaveGames. The bike upgrades of every rider, challenge stars, skills, tricks and tracks. Close the game first.
+= AppData\Local\MR4\Saved\SaveGames 中的 Game_0.sav（每個存檔位一個檔案）。每位車手的機車升級、挑戰星數、技能、特技和賽道。請先關閉遊戲。
 
 Gears
 = 齒輪
@@ -1110,8 +1110,8 @@ PlayerProfile.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Historic mode
 PlayerProfile.sav from AppData\\Local\\ride3\\Saved\\SaveGames. Credits, experience and events won. Close the game first.
 = AppData\Local\ride3\Saved\SaveGames 中的 PlayerProfile.sav。點數、經驗和獲勝賽事。請先關閉遊戲。
 
-PlayerProfile.sav from AppData\\Local\\ride4\\Saved\\SaveGames. Credits and experience. Close the game first.
-= AppData\Local\ride4\Saved\SaveGames 中的 PlayerProfile.sav。點數和經驗。請先關閉遊戲。
+PlayerProfile.sav from AppData\\Local\\ride4\\Saved\\SaveGames. Credits, experience and manufacturer affinity. Close the game first.
+= AppData\Local\ride4\Saved\SaveGames 中的 PlayerProfile.sav。點數、經驗和廠商好感度。請先關閉遊戲。
 
 PlayerProfile.sav from AppData\\Local\\supercross2\\Saved\\SaveGames. Credits and prestige. Close the game first.
 = AppData\Local\supercross2\Saved\SaveGames 中的 PlayerProfile.sav。點數和威望。請先關閉遊戲。
@@ -1161,8 +1161,8 @@ Secret areas
 Shift
 = 班次
 
-SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps and totals. Close the game first.
-= AppData\Local\SupralandSIU\Saved\SaveGames 中的 SixInchesSave1.sav（每個存檔位一個檔案）。金幣、生命值、劍屬性、跳躍和統計。請先關閉遊戲。
+SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps, abilities and totals. Close the game first.
+= AppData\Local\SupralandSIU\Saved\SaveGames 中的 SixInchesSave1.sav（每個存檔位一個檔案）。金幣、生命值、劍屬性、跳躍、能力和統計。請先關閉遊戲。
 
 Speeding tickets
 = 超速罰單
@@ -1185,8 +1185,8 @@ Voodoo dolls
 Weapons picked up
 = 拾取的武器
 
-gamesaveslot_01.sav (one file per slot) from AppData\\Local\\The_Dark_Occult\\Saved\\SaveGames. Talismans, voodoo dolls and crow eyes. Close the game first.
-= AppData\Local\The_Dark_Occult\Saved\SaveGames 中的 gamesaveslot_01.sav（每個存檔位一個檔案）。護符、巫毒娃娃和烏鴉之眼。請先關閉遊戲。
+gamesaveslot_01.sav (one file per slot) from AppData\\Local\\The_Dark_Occult\\Saved\\SaveGames. Talismans, voodoo dolls, crow eyes and the flashlight battery. Close the game first.
+= AppData\Local\The_Dark_Occult\Saved\SaveGames 中的 gamesaveslot_01.sav（每個存檔位一個檔案）。護符、巫毒娃娃、烏鴉之眼和手電筒電池。請先關閉遊戲。
 
 global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechanic Simulator 2015\\profile1. Money, experience and totals. Close the game first.
 = AppData\LocalLow\Red Dot Games\Car Mechanic Simulator 2015\profile1 中的 global（每個檔案一個檔案）。資金、經驗和統計。請先關閉遊戲。
@@ -1194,8 +1194,8 @@ global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechani
 profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
 = AppData\Local\Quadriga Games\Police Force 2 中的 profiles2.json。每個檔案的分數、班次和支持度。請先關閉遊戲。
 
-saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, strength, hunger, hydration, proteins and vegetables. Close the game first.
-= <遊戲安裝資料夾>\Binaries\Win32 中的 saveGame1.sav（每個存檔位一個檔案）。天數、時間、力量、飢餓、水分、蛋白質和蔬菜。請先關閉遊戲。
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables. Close the game first.
+= <遊戲安裝資料夾>\Binaries\Win32 中的 saveGame1.sav（每個存檔位一個檔案）。天數、時間、生命值、力量、飢餓、水分、蛋白質和蔬菜。請先關閉遊戲。
 
 savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
 = AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves 中的 savedata.json。能力點、能力等級和寵物領養。請先關閉遊戲。
@@ -1457,8 +1457,8 @@ pfSaveData from AppData\\LocalLow\\titolovesyou\\PIGFACE. Money, parts, kills an
 Game screen: shiny objects, golden spatulas, socks and health
 = 遊戲畫面：閃亮物品、金鍋鏟、襪子和生命值
 
-Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks and health. Close the game first.
-= AppData\Local\Pineapple\Saved\SaveGames 中的 Slot1.sav（每個存檔位一個檔案）。閃亮物品、金鍋鏟、襪子和生命值。請先關閉遊戲。
+Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks, health and which worlds are open. Close the game first.
+= AppData\Local\Pineapple\Saved\SaveGames 中的 Slot1.sav（每個存檔位一個檔案）。閃亮物品、金鍋鏟、襪子、生命值和已開放的世界。請先關閉遊戲。
 
 Game screen: jelly, gold doubloons and maximum health
 = 遊戲畫面：果凍、達布隆金幣和最大生命值
@@ -1493,8 +1493,8 @@ saveslot_<id>.dat (one file per slot) from AppData\\LocalLow\\Breadcrumbs\\Yaga\
 Game screen: carrots, radishes and power cells
 = 遊戲畫面：胡蘿蔔、蘿蔔和能量電池
 
-Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes and power cells. Close the game first.
-= AppData\Local\MailMole\Saved\SaveGames 中的 Slot 1 - Gold.sav（每個存檔位一個檔案）。胡蘿蔔、蘿蔔和能量電池。請先關閉遊戲。
+Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes, power cells, the worlds, race times and the outfits you own. Close the game first.
+= AppData\Local\MailMole\Saved\SaveGames 中的 Slot 1 - Gold.sav（每個存檔位一個檔案）。胡蘿蔔、蘿蔔、能量電池、世界、比賽時間和你擁有的服裝。請先關閉遊戲。
 
 Game screen: lives, campaign score and every statistic
 = 遊戲畫面：生命數、戰役得分和所有統計
@@ -1750,8 +1750,8 @@ SaveGame.sav from AppData\\LocalLow\\Awesome Games Studio\\Fury Unleashed. Hero 
 SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina and spirit slots. Close the game first.
 = AppData\Local\Blue Fire\Saved\SaveGames 中的 SaveGame1.sav（每個存檔位一個檔案）。礦石、生命值、耐力和靈魂欄位。請先關閉遊戲。
 
-SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans and Mini-Qwasas. Close the game first.
-= AppData\Local\NoStraightRoads\Saved\SaveGames 中的 SaveGame1_EE.sav（每個存檔位一個檔案）。粉絲和迷你 Qwasa。請先關閉遊戲。
+SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans, Mini-Qwasas, stickers and high scores. Close the game first.
+= AppData\Local\NoStraightRoads\Saved\SaveGames 中的 SaveGame1_EE.sav（每個存檔位一個檔案）。粉絲、迷你 Qwasa、貼紙和最高分。請先關閉遊戲。
 
 SaveSlotIndex1.sav (one file per slot) from AppData\\Local\\SW3\\Saved\\SaveGames. Health and the ammunition of every weapon. Close the game first.
 = AppData\Local\SW3\Saved\SaveGames 中的 SaveSlotIndex1.sav（每個存檔位一個檔案）。生命值和每把武器的彈藥。請先關閉遊戲。
@@ -1798,8 +1798,8 @@ autosave.sav from AppData\\LocalLow\\Antab Studio\\Foreclosed. Upgrade points, l
 profile_1.sav (one file per profile) from AppData\\Local\\DevilsHuntUnreal\\Saved\\SaveGames. Souls and fury. Close the game first.
 = AppData\Local\DevilsHuntUnreal\Saved\SaveGames 中的 profile_1.sav（每個檔案一個檔案）。靈魂和狂怒。請先關閉遊戲。
 
-save1.json (one file per slot) from AppData\\LocalLow\\SpiffyBit\\Scrapnaut\\Saves. Health, hunger, oxygen and the points to spend. Close the game first.
-= AppData\LocalLow\SpiffyBit\Scrapnaut\Saves 中的 save1.json（每個存檔位一個檔案）。生命值、飢餓、氧氣和可用點數。請先關閉遊戲。
+save1.json (one file per slot) from AppData\\LocalLow\\SpiffyBit\\Scrapnaut\\Saves. Health, hunger, oxygen, the day and the points to spend. Close the game first.
+= AppData\LocalLow\SpiffyBit\Scrapnaut\Saves 中的 save1.json（每個存檔位一個檔案）。生命值、飢餓、氧氣、天數和可用點數。請先關閉遊戲。
 
 saveA.sav (one file per slot) from <install folder>\\CastleOnTheCoast\\Saved\\SaveGames. Flower points and the star keys in the bag and found so far. Close the game first.
 = <install folder>\CastleOnTheCoast\Saved\SaveGames 中的 saveA.sav（每個存檔位一個檔案）。花朵點數，以及包中和已找到的星星鑰匙。請先關閉遊戲。
@@ -2666,8 +2666,8 @@ Officers and detectives
 Open houses completed
 = 已完成的看房活動
 
-PROFILE_0 (one file per profile) from AppData\\LocalLow\\PlayWay\\UltimateFishing. Money, level, experience, score and skill points. Rods, reels and bait stay in the Tree. Close the game first.
-= AppData\LocalLow\PlayWay\UltimateFishing 中的 PROFILE_0（每個檔案一個檔案）。金錢、等級、經驗、得分和技能點。魚竿、捲線器和魚餌留在「樹狀」中。請先關閉遊戲。
+PROFILE_0 (one file per profile) from AppData\\LocalLow\\PlayWay\\UltimateFishing. Money, level, experience, score, skill points and bait. Rods and reels stay in the Tree. Close the game first.
+= AppData\LocalLow\PlayWay\UltimateFishing 中的 PROFILE_0（每個檔案一個檔案）。金錢、等級、經驗、得分、技能點和魚餌。魚竿和捲線器留在「樹狀」中。請先關閉遊戲。
 
 Paper Pals
 = Paper Pals
@@ -46685,3 +46685,99 @@ Game screen: each player character's experience, vitality, attributes, abilities
 
 Close the emulator first.
 = 請先關閉模擬器。
+
+Worlds
+= 世界
+
+Tracks
+= 賽道
+
+Crazy
+= 瘋狂
+
+Manufacturer affinity
+= 廠商好感度
+
+Double speed
+= 雙倍速度
+
+Force Cube
+= 力場方塊
+
+Grapple
+= 抓鉤
+
+Translocator
+= 傳送器
+
+Fire gun
+= 火焰槍
+
+Electricity gun
+= 電擊槍
+
+Crouching
+= 下蹲
+
+Higher jumps
+= 更高跳躍
+
+Chest detector
+= 寶箱探測器
+
+Maggots
+= 蛆蟲
+
+Red worms
+= 紅蚯蚓
+
+Wax worms
+= 蠟蟲
+
+Flies
+= 蒼蠅
+
+Dragonflies
+= 蜻蜓
+
+Grasshoppers
+= 蚱蜢
+
+Bread
+= 麵包
+
+Corn
+= 玉米
+
+Peas
+= 豌豆
+
+Cheese
+= 起司
+
+Dough balls
+= 麵團球
+
+Semolina balls
+= 粗麥粉球
+
+Artificial eggs
+= 人造魚卵
+
+Natural eggs
+= 天然魚卵
+
+Cut bait 1
+= 切塊魚餌 1
+
+Cut bait 2
+= 切塊魚餌 2
+
+Small young fish
+= 小型幼魚
+
+Medium young fish
+= 中型幼魚
+
+Large young fish
+= 大型幼魚

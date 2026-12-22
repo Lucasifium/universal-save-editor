@@ -942,8 +942,8 @@ Adoption experience
 Adoption rank
 = Sahiplendirme rütbesi
 
-Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health and the ammo of every weapon. Close the game first.
-= AppData\Local\PostalREDUX\Saved\SaveGames içindeki Autosave_Classic.sav. Can ve her silahın cephanesi. Önce oyunu kapat.
+Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health, armor and the ammo of every weapon. Close the game first.
+= AppData\Local\PostalREDUX\Saved\SaveGames içindeki Autosave_Classic.sav. Can, zırh ve her silahın cephanesi. Önce oyunu kapat.
 
 Badge points
 = Rozet puanları
@@ -1062,8 +1062,8 @@ Game screen: the bike upgrades of every rider and challenge stars
 Game screen: the day, the time, strength, hunger, hydration, proteins and vegetables
 = Oyun ekranı: gün, saat, güç, açlık, su, protein ve sebzeler
 
-Game_0.sav (one file per slot) from AppData\\Local\\MR4\\Saved\\SaveGames. The bike upgrades of every rider and challenge stars. Close the game first.
-= AppData\Local\MR4\Saved\SaveGames içindeki Game_0.sav (slot başına bir dosya). Her sürücünün motosiklet yükseltmeleri ve meydan okuma yıldızları. Önce oyunu kapat.
+Game_0.sav (one file per slot) from AppData\\Local\\MR4\\Saved\\SaveGames. The bike upgrades of every rider, challenge stars, skills, tricks and tracks. Close the game first.
+= AppData\Local\MR4\Saved\SaveGames içindeki Game_0.sav (slot başına bir dosya). Her sürücünün motosiklet yükseltmeleri, meydan okuma yıldızları, beceriler, numaralar ve pistler. Önce oyunu kapat.
 
 Gears
 = Dişliler
@@ -1110,8 +1110,8 @@ PlayerProfile.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Historic mode
 PlayerProfile.sav from AppData\\Local\\ride3\\Saved\\SaveGames. Credits, experience and events won. Close the game first.
 = AppData\Local\ride3\Saved\SaveGames içindeki PlayerProfile.sav. Kredi, deneyim ve kazanılan etkinlikler. Önce oyunu kapat.
 
-PlayerProfile.sav from AppData\\Local\\ride4\\Saved\\SaveGames. Credits and experience. Close the game first.
-= AppData\Local\ride4\Saved\SaveGames içindeki PlayerProfile.sav. Kredi ve deneyim. Önce oyunu kapat.
+PlayerProfile.sav from AppData\\Local\\ride4\\Saved\\SaveGames. Credits, experience and manufacturer affinity. Close the game first.
+= AppData\Local\ride4\Saved\SaveGames içindeki PlayerProfile.sav. Kredi, deneyim ve üretici yakınlığı. Önce oyunu kapat.
 
 PlayerProfile.sav from AppData\\Local\\supercross2\\Saved\\SaveGames. Credits and prestige. Close the game first.
 = AppData\Local\supercross2\Saved\SaveGames içindeki PlayerProfile.sav. Kredi ve prestij. Önce oyunu kapat.
@@ -1161,8 +1161,8 @@ Secret areas
 Shift
 = Vardiya
 
-SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps and totals. Close the game first.
-= AppData\Local\SupralandSIU\Saved\SaveGames içindeki SixInchesSave1.sav (slot başına bir dosya). Para, can, kılıç değerleri, zıplamalar ve toplamlar. Önce oyunu kapat.
+SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps, abilities and totals. Close the game first.
+= AppData\Local\SupralandSIU\Saved\SaveGames içindeki SixInchesSave1.sav (slot başına bir dosya). Para, can, kılıç değerleri, zıplamalar, yetenekler ve toplamlar. Önce oyunu kapat.
 
 Speeding tickets
 = Hız cezaları
@@ -1185,8 +1185,8 @@ Voodoo dolls
 Weapons picked up
 = Alınan silahlar
 
-gamesaveslot_01.sav (one file per slot) from AppData\\Local\\The_Dark_Occult\\Saved\\SaveGames. Talismans, voodoo dolls and crow eyes. Close the game first.
-= AppData\Local\The_Dark_Occult\Saved\SaveGames içindeki gamesaveslot_01.sav (slot başına bir dosya). Tılsımlar, vudu bebekleri ve karga gözleri. Önce oyunu kapat.
+gamesaveslot_01.sav (one file per slot) from AppData\\Local\\The_Dark_Occult\\Saved\\SaveGames. Talismans, voodoo dolls, crow eyes and the flashlight battery. Close the game first.
+= AppData\Local\The_Dark_Occult\Saved\SaveGames içindeki gamesaveslot_01.sav (slot başına bir dosya). Tılsımlar, vudu bebekleri, karga gözleri ve el fenerinin pili. Önce oyunu kapat.
 
 global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechanic Simulator 2015\\profile1. Money, experience and totals. Close the game first.
 = AppData\LocalLow\Red Dot Games\Car Mechanic Simulator 2015\profile1 içindeki global (profil başına bir dosya). Para, deneyim ve toplamlar. Önce oyunu kapat.
@@ -1194,8 +1194,8 @@ global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechani
 profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
 = AppData\Local\Quadriga Games\Police Force 2 içindeki profiles2.json. Her profilin puanı, vardiyası ve onayı. Önce oyunu kapat.
 
-saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, strength, hunger, hydration, proteins and vegetables. Close the game first.
-= <oyun klasörü>\Binaries\Win32 içindeki saveGame1.sav (slot başına bir dosya). Gün, saat, güç, açlık, su, protein ve sebzeler. Önce oyunu kapat.
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables. Close the game first.
+= <oyun klasörü>\Binaries\Win32 içindeki saveGame1.sav (slot başına bir dosya). Gün, saat, can, güç, açlık, su, protein ve sebzeler. Önce oyunu kapat.
 
 savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
 = AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves içindeki savedata.json. Yetenek puanları, yetenek seviyeleri ve hayvan sahiplendirme. Önce oyunu kapat.
@@ -1457,8 +1457,8 @@ pfSaveData from AppData\\LocalLow\\titolovesyou\\PIGFACE. Money, parts, kills an
 Game screen: shiny objects, golden spatulas, socks and health
 = Oyun ekranı: parlak nesneler, altın spatulalar, çoraplar ve can
 
-Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks and health. Close the game first.
-= AppData\Local\Pineapple\Saved\SaveGames içindeki Slot1.sav (slot başına bir dosya). Parlak nesneler, altın spatulalar, çoraplar ve can. Önce oyunu kapat.
+Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks, health and which worlds are open. Close the game first.
+= AppData\Local\Pineapple\Saved\SaveGames içindeki Slot1.sav (slot başına bir dosya). Parlak nesneler, altın spatulalar, çoraplar, can ve açık dünyalar. Önce oyunu kapat.
 
 Game screen: jelly, gold doubloons and maximum health
 = Oyun ekranı: jöle, altın dublonlar ve azami can
@@ -1493,8 +1493,8 @@ saveslot_<id>.dat (one file per slot) from AppData\\LocalLow\\Breadcrumbs\\Yaga\
 Game screen: carrots, radishes and power cells
 = Oyun ekranı: havuç, turp ve güç hücreleri
 
-Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes and power cells. Close the game first.
-= AppData\Local\MailMole\Saved\SaveGames içindeki Slot 1 - Gold.sav (slot başına bir dosya). Havuç, turp ve güç hücreleri. Önce oyunu kapat.
+Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes, power cells, the worlds, race times and the outfits you own. Close the game first.
+= AppData\Local\MailMole\Saved\SaveGames içindeki Slot 1 - Gold.sav (slot başına bir dosya). Havuç, turp, güç hücreleri, dünyalar, yarış süreleri ve kıyafetlerin. Önce oyunu kapat.
 
 Game screen: lives, campaign score and every statistic
 = Oyun ekranı: can hakkı, senaryo puanı ve tüm istatistikler
@@ -1750,8 +1750,8 @@ SaveGame.sav from AppData\\LocalLow\\Awesome Games Studio\\Fury Unleashed. Hero 
 SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina and spirit slots. Close the game first.
 = AppData\Local\Blue Fire\Saved\SaveGames içindeki SaveGame1.sav (slot başına bir dosya). Cevher, can, dayanıklılık ve ruh yuvaları. Önce oyunu kapat.
 
-SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans and Mini-Qwasas. Close the game first.
-= AppData\Local\NoStraightRoads\Saved\SaveGames içindeki SaveGame1_EE.sav (slot başına bir dosya). Hayranlar ve Mini-Qwasa. Önce oyunu kapat.
+SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans, Mini-Qwasas, stickers and high scores. Close the game first.
+= AppData\Local\NoStraightRoads\Saved\SaveGames içindeki SaveGame1_EE.sav (slot başına bir dosya). Hayranlar, Mini-Qwasa, çıkartmalar ve en yüksek skorlar. Önce oyunu kapat.
 
 SaveSlotIndex1.sav (one file per slot) from AppData\\Local\\SW3\\Saved\\SaveGames. Health and the ammunition of every weapon. Close the game first.
 = AppData\Local\SW3\Saved\SaveGames içindeki SaveSlotIndex1.sav (slot başına bir dosya). Can ve her silahın cephanesi. Önce oyunu kapat.
@@ -1798,8 +1798,8 @@ autosave.sav from AppData\\LocalLow\\Antab Studio\\Foreclosed. Upgrade points, l
 profile_1.sav (one file per profile) from AppData\\Local\\DevilsHuntUnreal\\Saved\\SaveGames. Souls and fury. Close the game first.
 = AppData\Local\DevilsHuntUnreal\Saved\SaveGames içindeki profile_1.sav (profil başına bir dosya). Ruhlar ve öfke. Önce oyunu kapat.
 
-save1.json (one file per slot) from AppData\\LocalLow\\SpiffyBit\\Scrapnaut\\Saves. Health, hunger, oxygen and the points to spend. Close the game first.
-= AppData\LocalLow\SpiffyBit\Scrapnaut\Saves içindeki save1.json (slot başına bir dosya). Can, açlık, oksijen ve harcanacak puanlar. Önce oyunu kapat.
+save1.json (one file per slot) from AppData\\LocalLow\\SpiffyBit\\Scrapnaut\\Saves. Health, hunger, oxygen, the day and the points to spend. Close the game first.
+= AppData\LocalLow\SpiffyBit\Scrapnaut\Saves içindeki save1.json (slot başına bir dosya). Can, açlık, oksijen, gün ve harcanacak puanlar. Önce oyunu kapat.
 
 saveA.sav (one file per slot) from <install folder>\\CastleOnTheCoast\\Saved\\SaveGames. Flower points and the star keys in the bag and found so far. Close the game first.
 = <install folder>\CastleOnTheCoast\Saved\SaveGames içindeki saveA.sav (slot başına bir dosya). Çiçek puanları, çantadaki ve şimdiye dek bulunan yıldız anahtarlar. Önce oyunu kapat.
@@ -2666,8 +2666,8 @@ Officers and detectives
 Open houses completed
 = Tamamlanan ev gezmeleri
 
-PROFILE_0 (one file per profile) from AppData\\LocalLow\\PlayWay\\UltimateFishing. Money, level, experience, score and skill points. Rods, reels and bait stay in the Tree. Close the game first.
-= AppData\LocalLow\PlayWay\UltimateFishing içindeki PROFILE_0 (profil başına bir dosya). Para, seviye, deneyim, skor ve yetenek puanları. Oltalar, makaralar ve yemler Ağaç sekmesinde kalır. Önce oyunu kapat.
+PROFILE_0 (one file per profile) from AppData\\LocalLow\\PlayWay\\UltimateFishing. Money, level, experience, score, skill points and bait. Rods and reels stay in the Tree. Close the game first.
+= AppData\LocalLow\PlayWay\UltimateFishing içindeki PROFILE_0 (profil başına bir dosya). Para, seviye, deneyim, skor, yetenek puanları ve yemler. Oltalar ve makaralar Ağaç sekmesinde kalır. Önce oyunu kapat.
 
 Paper Pals
 = Paper Pals
@@ -46690,3 +46690,99 @@ Game screen: each player character's experience, vitality, attributes, abilities
 
 Close the emulator first.
 = Önce emülatörü kapatın.
+
+Worlds
+= Dünyalar
+
+Tracks
+= Pistler
+
+Crazy
+= Çılgın
+
+Manufacturer affinity
+= Üretici yakınlığı
+
+Double speed
+= İki kat hız
+
+Force Cube
+= Güç küpü
+
+Grapple
+= Kanca
+
+Translocator
+= Işınlayıcı
+
+Fire gun
+= Ateş silahı
+
+Electricity gun
+= Elektrik silahı
+
+Crouching
+= Çömelme
+
+Higher jumps
+= Daha yüksek zıplama
+
+Chest detector
+= Sandık dedektörü
+
+Maggots
+= Kurtçuk
+
+Red worms
+= Kırmızı solucan
+
+Wax worms
+= Balmumu kurdu
+
+Flies
+= Sinek
+
+Dragonflies
+= Yusufçuk
+
+Grasshoppers
+= Çekirge
+
+Bread
+= Ekmek
+
+Corn
+= Mısır
+
+Peas
+= Bezelye
+
+Cheese
+= Peynir
+
+Dough balls
+= Hamur topları
+
+Semolina balls
+= İrmik topları
+
+Artificial eggs
+= Yapay yumurta
+
+Natural eggs
+= Doğal yumurta
+
+Cut bait 1
+= Kesilmiş yem 1
+
+Cut bait 2
+= Kesilmiş yem 2
+
+Small young fish
+= Küçük yavru balık
+
+Medium young fish
+= Orta yavru balık
+
+Large young fish
+= Büyük yavru balık

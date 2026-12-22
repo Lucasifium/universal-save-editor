@@ -2,11 +2,12 @@ name = "Scrapnaut"
 tab = "Scrapnaut"
 accent = [160, 140, 110]
 markers = ["/playerData/technologyPoints", "/playerData/alchemyPoints", "/playerData/oxygen", "/saveInfo"]
-subtitle = 'save1.json (one file per slot) from AppData\LocalLow\SpiffyBit\Scrapnaut\Saves. Health, hunger, oxygen and the points to spend. Close the game first.'
+subtitle = 'save1.json (one file per slot) from AppData\LocalLow\SpiffyBit\Scrapnaut\Saves. Health, hunger, oxygen, the day and the points to spend. Close the game first.'
 tiles = [
     ["Health", "/playerData/health"],
     ["Hunger", "/playerData/hunger"],
     ["Oxygen", "/playerData/oxygen"],
+    ["Day", "/currentTime/day"],
 ]
 
 [[sections]]
