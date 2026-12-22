@@ -67,6 +67,7 @@
 - Freelancer: new screen for credits, level, missions and your standing with every faction.
 - Dead Space (2008): new screen for credits, power nodes, health, air, stasis and ammunition.
 - Shadowrun Returns, Dragonfall and Hong Kong: new screens for nuyen and attributes, at every point a save can go back to.
+- The Sims 4: teach teens and grown-ups skills they don't have yet.
 - Nuclear Throne: unlock mutants, B-skins, crowns and hard mode.
 - Gunfire Reborn: new screen for Soul Essence and hero levels.
 - Peglin: new screen to unlock classes, orbs and relics by name, and to set the Cruciball level of each class.

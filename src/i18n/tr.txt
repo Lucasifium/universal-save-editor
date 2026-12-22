@@ -3682,6 +3682,20 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2} puandan {1} kullanıldı
 
+# src/game_ui/sims.rs
+
+Teaches this household's teens and grown-ups every listed skill they don't have, at its highest level. The packs a skill belongs to must be installed.
+= Bu hanedeki gençlere ve yetişkinlere listedeki sahip olmadıkları her yeteneği en yüksek seviyede öğretir. Yeteneğin ait olduğu paketler yüklü olmalıdır.
+
+Every listed skill is already learned.
+= Listedeki tüm yetenekler zaten öğrenilmiş.
+
+Teach a skill:
+= Yetenek öğret:
+
+Teach only skills from packs you have.
+= Yalnızca sahip olduğunuz paketlerin yeteneklerini öğretin.
+
 # src/game_ui/farming.rs
 
 Farming Simulator

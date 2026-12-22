@@ -3682,6 +3682,20 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {1} de {2} pontos usados
 
+# src/game_ui/sims.rs
+
+Teaches this household's teens and grown-ups every listed skill they don't have, at its highest level. The packs a skill belongs to must be installed.
+= Ensina aos adolescentes e adultos desta família todas as habilidades da lista que eles não têm, no nível máximo. Os pacotes de cada habilidade precisam estar instalados.
+
+Every listed skill is already learned.
+= Todas as habilidades da lista já foram aprendidas.
+
+Teach a skill:
+= Ensinar uma habilidade:
+
+Teach only skills from packs you have.
+= Ensine só habilidades de pacotes que você tem.
+
 # src/game_ui/farming.rs
 
 Farming Simulator
