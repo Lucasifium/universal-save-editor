@@ -11,8 +11,12 @@ enum Kind {
     Whole(i64, i64),
     /// Lowest, highest and the number of decimals the game writes.
     Decimal(f64, f64, usize),
+    /// A whole number written with this many decimals.
+    Padded(i64, i64, usize),
     /// Off and on as `0` and `1`.
     Tick,
+    /// One bit of a number that is written with this many decimals.
+    Bit(u32, usize),
 }
 
 #[derive(Clone, Debug)]
@@ -21,6 +25,8 @@ struct Leaf {
     kind: Kind,
     /// Where the length of the text stands as a 32-bit number, for saves that count their text.
     count: Option<usize>,
+    /// What to write around the text of a value the save left out.
+    around: Option<(String, String)>,
 }
 
 #[derive(Clone, Debug)]
@@ -32,18 +38,36 @@ struct Text {
 impl Backend for Text {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
+        let mut bits: Vec<(Range<usize>, u32, usize)> = vec![];
         for (id, v) in changes {
             self.check(*id, v)?;
             let leaf = &self.leaves[*id];
             let text = match leaf.kind {
                 Kind::Whole(low, high) => crate::tree::int_in(v, low.into(), high.into(), "This")?.to_string(),
                 Kind::Decimal(_, _, places) => format!("{:.places$}", v.as_f64().unwrap_or_default()),
+                Kind::Padded(low, high, places) => format!("{:.places$}", crate::tree::int_in(v, low.into(), high.into(), "This")? as f64),
                 Kind::Tick => u8::from(v == &Value::Bool(true)).to_string(),
+                Kind::Bit(bit, places) => {
+                    let at = bits.iter().position(|b| b.0 == leaf.at).unwrap_or_else(|| {
+                        bits.push((leaf.at.clone(), number::<f64>(&self.raw, &leaf.at).unwrap_or_default() as u32, places));
+                        bits.len() - 1
+                    });
+                    let all = &mut bits[at].1;
+                    *all = if v == &Value::Bool(true) { *all | bit } else { *all & !bit };
+                    continue;
+                }
+            };
+            let text = match &leaf.around {
+                Some((before, after)) => format!("{before}{text}{after}"),
+                None => text,
             };
             if let Some(at) = leaf.count {
                 p.add(at, at + 4, (text.len() as u32).to_le_bytes().to_vec());
             }
             p.add(leaf.at.start, leaf.at.end, text.into_bytes());
+        }
+        for (at, all, places) in bits {
+            p.add(at.start, at.end, format!("{:.places$}", f64::from(all)).into_bytes());
         }
         p.apply(&self.raw)
     }
@@ -58,16 +82,20 @@ impl Backend for Text {
     }
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match self.leaves[leaf].kind {
-            Kind::Whole(low, high) => crate::tree::int_in(v, low.into(), high.into(), "This").map(|_| ()),
+            Kind::Whole(low, high) | Kind::Padded(low, high, _) => crate::tree::int_in(v, low.into(), high.into(), "This").map(|_| ()),
             Kind::Decimal(low, high, _) if v.as_f64().is_some_and(|n| (low..=high).contains(&n)) => Ok(()),
             Kind::Decimal(low, high, _) => Err(format!("must be between {low} and {high}")),
-            Kind::Tick if v.is_boolean() => Ok(()),
-            Kind::Tick => Err("must be on or off".into()),
+            Kind::Tick | Kind::Bit(..) if v.is_boolean() => Ok(()),
+            Kind::Tick | Kind::Bit(..) => Err("must be on or off".into()),
         }
     }
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())
     }
+}
+
+fn number<T: std::str::FromStr>(d: &[u8], at: &Range<usize>) -> Option<T> {
+    std::str::from_utf8(d.get(at.clone())?).ok()?.trim().parse().ok()
 }
 
 pub struct TextValues<'a> {
@@ -117,10 +145,6 @@ impl<'a> TextValues<'a> {
         self.put(path, v.into());
     }
 
-    fn number<T: std::str::FromStr>(&self, at: &Range<usize>) -> Option<T> {
-        std::str::from_utf8(self.raw.get(at.clone())?).ok()?.trim().parse().ok()
-    }
-
     fn edit(&mut self, path: &[&str], v: Value, leaf: Leaf) {
         let ptr = self.put(path, v);
         self.editable.insert(ptr, self.leaves.len());
@@ -128,9 +152,9 @@ impl<'a> TextValues<'a> {
     }
 
     fn whole_at(&mut self, path: &[&str], at: Option<Range<usize>>, low: i64, high: i64, count: Option<usize>) {
-        let Some((at, n)) = at.and_then(|at| Some((at.clone(), self.number::<i64>(&at)?))) else { return };
+        let Some((at, n)) = at.and_then(|at| Some((at.clone(), number::<i64>(self.raw, &at)?))) else { return };
         if (low..=high).contains(&n) {
-            self.edit(path, n.into(), Leaf { at, kind: Kind::Whole(low, high), count });
+            self.edit(path, n.into(), Leaf { at, kind: Kind::Whole(low, high), count, around: None });
         } else {
             self.show(path, n);
         }
@@ -149,19 +173,42 @@ impl<'a> TextValues<'a> {
 
     /// Like `whole`, for a number the game writes with `places` decimals.
     pub fn decimal(&mut self, path: &[&str], at: Option<Range<usize>>, low: f64, high: f64, places: usize) {
-        let Some((at, n)) = at.and_then(|at| Some((at.clone(), self.number::<f64>(&at)?))) else { return };
+        let Some((at, n)) = at.and_then(|at| Some((at.clone(), number::<f64>(self.raw, &at)?))) else { return };
         let v = crate::tree::num(n);
         if (low..=high).contains(&n) {
-            self.edit(path, v, Leaf { at, kind: Kind::Decimal(low, high, places), count: None });
+            self.edit(path, v, Leaf { at, kind: Kind::Decimal(low, high, places), count: None, around: None });
         } else {
             self.show(path, v);
         }
     }
 
+    /// A whole number the game writes with `places` decimals.
+    pub fn padded(&mut self, path: &[&str], at: Option<Range<usize>>, low: i64, high: i64, places: usize) {
+        let Some((at, n)) = at.and_then(|at| Some((at.clone(), number::<f64>(self.raw, &at)?))) else { return };
+        if n.fract() == 0.0 && (low as f64..=high as f64).contains(&n) {
+            self.edit(path, (n as i64).into(), Leaf { at, kind: Kind::Padded(low, high, places), count: None, around: None });
+        } else {
+            self.show(path, crate::tree::num(n));
+        }
+    }
+
+    /// A number the save left out because it is zero. It gets `before` and `after` around it at `at`.
+    pub fn missing(&mut self, path: &[&str], at: usize, around: (String, String), low: i64, high: i64, places: usize) {
+        self.edit(path, 0.into(), Leaf { at: at..at, kind: Kind::Padded(low, high, places), count: None, around: Some(around) });
+    }
+
+    /// One bit of a number written with `places` decimals.
+    pub fn bit(&mut self, path: &[&str], at: Option<Range<usize>>, bit: u32, places: usize) {
+        let Some((at, n)) = at.and_then(|at| Some((at.clone(), number::<f64>(self.raw, &at)?))) else { return };
+        if n.fract() == 0.0 && (0.0..=f64::from(u32::MAX)).contains(&n) {
+            self.edit(path, (n as u32 & bit != 0).into(), Leaf { at, kind: Kind::Bit(bit, places), count: None, around: None });
+        }
+    }
+
     pub fn tick(&mut self, path: &[&str], at: Option<Range<usize>>) {
-        let Some((at, n)) = at.and_then(|at| Some((at.clone(), self.number::<u8>(&at)?))) else { return };
+        let Some((at, n)) = at.and_then(|at| Some((at.clone(), number::<u8>(self.raw, &at)?))) else { return };
         if n <= 1 {
-            self.edit(path, (n == 1).into(), Leaf { at, kind: Kind::Tick, count: None });
+            self.edit(path, (n == 1).into(), Leaf { at, kind: Kind::Tick, count: None, around: None });
         }
     }
 

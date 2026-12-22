@@ -47515,3 +47515,78 @@ Napalm weapons
 
 Sniper weapons
 = Armas do atirador
+
+# Classic shooters
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and keys. Close the game first.
+= Um arquivo .dsg da pasta do jogo. Vida, armadura, munição, armas e chaves. Feche o jogo antes.
+Game screen: health, armor, ammo, weapons and keys
+= Tela do jogo: vida, armadura, munição, armas e chaves
+A .sav file from the id1 folder. Health, armor, ammo and weapons. Close the game first.
+= Um arquivo .sav da pasta id1. Vida, armadura, munição e armas. Feche o jogo antes.
+Game screen: health, armor, ammo and weapons
+= Tela do jogo: vida, armadura, munição e armas
+The game.ssv file from the folder of a save. Armor, ammo and weapons. Close the game first.
+= O arquivo game.ssv da pasta de um save. Armadura, munição e armas. Feche o jogo antes.
+Game screen: armor, ammo and weapons
+= Tela do jogo: armadura, munição e armas
+The .hxs file of a save. Mana, weapons and carried items. Close the game first.
+= O arquivo .hxs de um save. Mana, armas e itens carregados. Feche o jogo antes.
+Game screen: mana, weapons and carried items
+= Tela do jogo: mana, armas e itens carregados
+The .gip file named after the map you are on, from the folder of a save. Health, mana and artifacts. Close the game first.
+= O arquivo .gip com o nome do mapa em que você está, da pasta de um save. Vida, mana e artefatos. Feche o jogo antes.
+Game screen: health, mana and artifacts
+= Tela do jogo: vida, mana e artefatos
+A .save file from the savegames folder. Armor, ammo and weapons. Close the game first.
+= Um arquivo .save da pasta savegames. Armadura, munição e armas. Feche o jogo antes.
+A .save file from the savegames folder. Ammo and spirit power. Close the game first.
+= Um arquivo .save da pasta savegames. Munição e poder espiritual. Feche o jogo antes.
+Game screen: ammo and spirit power
+= Tela do jogo: munição e poder espiritual
+A .sav file from the saves folder. Health, armor, ammo, items, weapons and Force powers. Close the game first.
+= Um arquivo .sav da pasta saves. Vida, armadura, munição, itens, armas e poderes da Força. Feche o jogo antes.
+Game screen: health, armor, ammo, items, weapons and Force powers
+= Tela do jogo: vida, armadura, munição, itens, armas e poderes da Força
+A .sav file from the saves folder. Health, armor and ammo. Close the game first.
+= Um arquivo .sav da pasta saves. Vida, armadura e munição. Feche o jogo antes.
+Game screen: health, armor and ammo
+= Tela do jogo: vida, armadura e munição
+Blue mana
+= Mana azul
+Green mana
+= Mana verde
+Weapon pieces
+= Peças de arma
+Armor type
+= Tipo de armadura
+Force powers
+= Poderes da Força
+
+# Return to Castle Wolfenstein, Soldier of Fortune II and Ittle Dew 2
+
+A .svg file from the save folder. Health, armor, ammo and weapons. Close the game first.
+= Um arquivo .svg da pasta save. Vida, armadura, munição e armas. Feche o jogo antes.
+A .sof2 file from the save folder. Health, armor, ammo and grenades. Close the game first.
+= Um arquivo .sof2 da pasta save. Vida, armadura, munição e granadas. Feche o jogo antes.
+Game screen: health, armor, ammo and grenades
+= Tela do jogo: vida, armadura, munição e granadas
+Game screen: health and the level of every item, with shards and lockpicks shown
+= Tela do jogo: vida e o nível de cada item, com fragmentos e gazuas
+A file_1.id2 file from the Saves folder. Health, and the level of each item from 0 to 3. Close the game first.
+= Um arquivo file_1.id2 da pasta Saves. Vida e o nível de cada item, de 0 a 3. Feche o jogo antes.
+Raft pieces
+= Peças da jangada
+
+# Dark Messiah
+
+A .sav file from the mm\SAVE folder. Skill points, health, stamina and arrows. Close the game first.
+= Um arquivo .sav da pasta mm\SAVE. Pontos de habilidade, vida, vigor e flechas. Feche o jogo antes.
+Game screen: skill points, health, stamina and arrows
+= Tela do jogo: pontos de habilidade, vida, vigor e flechas
+game.ssv in the folder of each save
+= game.ssv na pasta de cada save
+<map>.gip in the folder of each save
+= <mapa>.gip na pasta de cada save
+<Steam library>\\steamapps\\common\\Ittle Dew 2 (the Saves folder inside it)
+= <Steam library>\steamapps\common\Ittle Dew 2 (a pasta Saves dentro dela)

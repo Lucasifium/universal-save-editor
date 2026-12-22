@@ -47513,3 +47513,78 @@ Napalm weapons
 
 Sniper weapons
 = Оружие снайпера
+
+# Classic shooters
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and keys. Close the game first.
+= Файл .dsg из папки игры. Здоровье, броня, боеприпасы, оружие и ключи. Сначала закройте игру.
+Game screen: health, armor, ammo, weapons and keys
+= Экран игры: здоровье, броня, боеприпасы, оружие и ключи
+A .sav file from the id1 folder. Health, armor, ammo and weapons. Close the game first.
+= Файл .sav из папки id1. Здоровье, броня, боеприпасы и оружие. Сначала закройте игру.
+Game screen: health, armor, ammo and weapons
+= Экран игры: здоровье, броня, боеприпасы и оружие
+The game.ssv file from the folder of a save. Armor, ammo and weapons. Close the game first.
+= Файл game.ssv из папки сохранения. Броня, боеприпасы и оружие. Сначала закройте игру.
+Game screen: armor, ammo and weapons
+= Экран игры: броня, боеприпасы и оружие
+The .hxs file of a save. Mana, weapons and carried items. Close the game first.
+= Файл .hxs сохранения. Мана, оружие и предметы при себе. Сначала закройте игру.
+Game screen: mana, weapons and carried items
+= Экран игры: мана, оружие и предметы при себе
+The .gip file named after the map you are on, from the folder of a save. Health, mana and artifacts. Close the game first.
+= Файл .gip с названием текущей карты из папки сохранения. Здоровье, мана и артефакты. Сначала закройте игру.
+Game screen: health, mana and artifacts
+= Экран игры: здоровье, мана и артефакты
+A .save file from the savegames folder. Armor, ammo and weapons. Close the game first.
+= Файл .save из папки savegames. Броня, боеприпасы и оружие. Сначала закройте игру.
+A .save file from the savegames folder. Ammo and spirit power. Close the game first.
+= Файл .save из папки savegames. Боеприпасы и сила духа. Сначала закройте игру.
+Game screen: ammo and spirit power
+= Экран игры: боеприпасы и сила духа
+A .sav file from the saves folder. Health, armor, ammo, items, weapons and Force powers. Close the game first.
+= Файл .sav из папки saves. Здоровье, броня, боеприпасы, предметы, оружие и способности Силы. Сначала закройте игру.
+Game screen: health, armor, ammo, items, weapons and Force powers
+= Экран игры: здоровье, броня, боеприпасы, предметы, оружие и способности Силы
+A .sav file from the saves folder. Health, armor and ammo. Close the game first.
+= Файл .sav из папки saves. Здоровье, броня и боеприпасы. Сначала закройте игру.
+Game screen: health, armor and ammo
+= Экран игры: здоровье, броня и боеприпасы
+Blue mana
+= Синяя мана
+Green mana
+= Зелёная мана
+Weapon pieces
+= Части оружия
+Armor type
+= Тип брони
+Force powers
+= Способности Силы
+
+# Return to Castle Wolfenstein, Soldier of Fortune II and Ittle Dew 2
+
+A .svg file from the save folder. Health, armor, ammo and weapons. Close the game first.
+= Файл .svg из папки save. Здоровье, броня, боеприпасы и оружие. Сначала закройте игру.
+A .sof2 file from the save folder. Health, armor, ammo and grenades. Close the game first.
+= Файл .sof2 из папки save. Здоровье, броня, боеприпасы и гранаты. Сначала закройте игру.
+Game screen: health, armor, ammo and grenades
+= Экран игры: здоровье, броня, боеприпасы и гранаты
+Game screen: health and the level of every item, with shards and lockpicks shown
+= Экран игры: здоровье и уровень каждого предмета, а также осколки и отмычки
+A file_1.id2 file from the Saves folder. Health, and the level of each item from 0 to 3. Close the game first.
+= Файл file_1.id2 из папки Saves. Здоровье и уровень каждого предмета от 0 до 3. Сначала закройте игру.
+Raft pieces
+= Части плота
+
+# Dark Messiah
+
+A .sav file from the mm\SAVE folder. Skill points, health, stamina and arrows. Close the game first.
+= Файл .sav из папки mm\SAVE. Очки навыков, здоровье, выносливость и стрелы. Сначала закройте игру.
+Game screen: skill points, health, stamina and arrows
+= Экран игры: очки навыков, здоровье, выносливость и стрелы
+game.ssv in the folder of each save
+= game.ssv в папке каждого сохранения
+<map>.gip in the folder of each save
+= <карта>.gip в папке каждого сохранения
+<Steam library>\\steamapps\\common\\Ittle Dew 2 (the Saves folder inside it)
+= <Steam library>\steamapps\common\Ittle Dew 2 (папка Saves внутри)

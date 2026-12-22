@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Dark Messiah of Might and Magic: new screen for skill points, health, stamina and arrows.
+- Return to Castle Wolfenstein: new screen for health, armor, ammo and weapons.
+- Soldier of Fortune II: Double Helix: new screen for health, armor, ammo and grenades.
+- Ittle Dew 2: new screen for health and item levels.
+- Classic shooters: new screens for Doom II, Quake, Quake II, Quake 4, Doom 3, Hexen, Hexen II and Prey (2006).
+- Star Wars Jedi Knight II: Jedi Outcast and Jedi Academy: new screens for ammo, items, weapons and Force powers.
+- Star Trek: Voyager Elite Force: new screen for health, armor and ammo.
 - Scrapland: new screen for money and lives.
 - Shadowgrounds: Survivor: new screen for weapons, ammo, medikits and upgrade parts.
 - Galaxy on Fire 2: new screen for credits.

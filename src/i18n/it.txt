@@ -47672,3 +47672,78 @@ Napalm weapons
 
 Sniper weapons
 = Armi del cecchino
+
+# Classic shooters
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and keys. Close the game first.
+= Un file .dsg dalla cartella del gioco. Salute, corazza, munizioni, armi e chiavi. Chiudi prima il gioco.
+Game screen: health, armor, ammo, weapons and keys
+= Schermata di gioco: salute, corazza, munizioni, armi e chiavi
+A .sav file from the id1 folder. Health, armor, ammo and weapons. Close the game first.
+= Un file .sav dalla cartella id1. Salute, corazza, munizioni e armi. Chiudi prima il gioco.
+Game screen: health, armor, ammo and weapons
+= Schermata di gioco: salute, corazza, munizioni e armi
+The game.ssv file from the folder of a save. Armor, ammo and weapons. Close the game first.
+= Il file game.ssv dalla cartella di un salvataggio. Corazza, munizioni e armi. Chiudi prima il gioco.
+Game screen: armor, ammo and weapons
+= Schermata di gioco: corazza, munizioni e armi
+The .hxs file of a save. Mana, weapons and carried items. Close the game first.
+= Il file .hxs di un salvataggio. Mana, armi e oggetti trasportati. Chiudi prima il gioco.
+Game screen: mana, weapons and carried items
+= Schermata di gioco: mana, armi e oggetti trasportati
+The .gip file named after the map you are on, from the folder of a save. Health, mana and artifacts. Close the game first.
+= Il file .gip con il nome della mappa in cui ti trovi, dalla cartella di un salvataggio. Salute, mana e manufatti. Chiudi prima il gioco.
+Game screen: health, mana and artifacts
+= Schermata di gioco: salute, mana e manufatti
+A .save file from the savegames folder. Armor, ammo and weapons. Close the game first.
+= Un file .save dalla cartella savegames. Corazza, munizioni e armi. Chiudi prima il gioco.
+A .save file from the savegames folder. Ammo and spirit power. Close the game first.
+= Un file .save dalla cartella savegames. Munizioni e potere spirituale. Chiudi prima il gioco.
+Game screen: ammo and spirit power
+= Schermata di gioco: munizioni e potere spirituale
+A .sav file from the saves folder. Health, armor, ammo, items, weapons and Force powers. Close the game first.
+= Un file .sav dalla cartella saves. Salute, corazza, munizioni, oggetti, armi e poteri della Forza. Chiudi prima il gioco.
+Game screen: health, armor, ammo, items, weapons and Force powers
+= Schermata di gioco: salute, corazza, munizioni, oggetti, armi e poteri della Forza
+A .sav file from the saves folder. Health, armor and ammo. Close the game first.
+= Un file .sav dalla cartella saves. Salute, corazza e munizioni. Chiudi prima il gioco.
+Game screen: health, armor and ammo
+= Schermata di gioco: salute, corazza e munizioni
+Blue mana
+= Mana blu
+Green mana
+= Mana verde
+Weapon pieces
+= Pezzi d'arma
+Armor type
+= Tipo di corazza
+Force powers
+= Poteri della Forza
+
+# Return to Castle Wolfenstein, Soldier of Fortune II and Ittle Dew 2
+
+A .svg file from the save folder. Health, armor, ammo and weapons. Close the game first.
+= Un file .svg dalla cartella save. Salute, corazza, munizioni e armi. Chiudi prima il gioco.
+A .sof2 file from the save folder. Health, armor, ammo and grenades. Close the game first.
+= Un file .sof2 dalla cartella save. Salute, corazza, munizioni e granate. Chiudi prima il gioco.
+Game screen: health, armor, ammo and grenades
+= Schermata di gioco: salute, corazza, munizioni e granate
+Game screen: health and the level of every item, with shards and lockpicks shown
+= Schermata di gioco: salute e livello di ogni oggetto, con frammenti e grimaldelli
+A file_1.id2 file from the Saves folder. Health, and the level of each item from 0 to 3. Close the game first.
+= Un file file_1.id2 dalla cartella Saves. Salute e livello di ogni oggetto, da 0 a 3. Chiudi prima il gioco.
+Raft pieces
+= Pezzi della zattera
+
+# Dark Messiah
+
+A .sav file from the mm\SAVE folder. Skill points, health, stamina and arrows. Close the game first.
+= Un file .sav dalla cartella mm\SAVE. Punti abilità, salute, resistenza e frecce. Chiudi prima il gioco.
+Game screen: skill points, health, stamina and arrows
+= Schermata di gioco: punti abilità, salute, resistenza e frecce
+game.ssv in the folder of each save
+= game.ssv nella cartella di ogni salvataggio
+<map>.gip in the folder of each save
+= <mappa>.gip nella cartella di ogni salvataggio
+<Steam library>\\steamapps\\common\\Ittle Dew 2 (the Saves folder inside it)
+= <Steam library>\steamapps\common\Ittle Dew 2 (la cartella Saves al suo interno)

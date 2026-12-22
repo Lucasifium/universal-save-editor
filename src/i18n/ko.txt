@@ -47674,3 +47674,78 @@ Napalm weapons
 
 Sniper weapons
 = 스나이퍼 무기
+
+# Classic shooters
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and keys. Close the game first.
+= 게임 폴더의 .dsg 파일. 체력, 방어구, 탄약, 무기, 열쇠. 먼저 게임을 종료하세요.
+Game screen: health, armor, ammo, weapons and keys
+= 게임 화면: 체력, 방어구, 탄약, 무기, 열쇠
+A .sav file from the id1 folder. Health, armor, ammo and weapons. Close the game first.
+= id1 폴더의 .sav 파일. 체력, 방어구, 탄약, 무기. 먼저 게임을 종료하세요.
+Game screen: health, armor, ammo and weapons
+= 게임 화면: 체력, 방어구, 탄약, 무기
+The game.ssv file from the folder of a save. Armor, ammo and weapons. Close the game first.
+= 세이브 폴더의 game.ssv 파일. 방어구, 탄약, 무기. 먼저 게임을 종료하세요.
+Game screen: armor, ammo and weapons
+= 게임 화면: 방어구, 탄약, 무기
+The .hxs file of a save. Mana, weapons and carried items. Close the game first.
+= 세이브의 .hxs 파일. 마나, 무기, 소지 아이템. 먼저 게임을 종료하세요.
+Game screen: mana, weapons and carried items
+= 게임 화면: 마나, 무기, 소지 아이템
+The .gip file named after the map you are on, from the folder of a save. Health, mana and artifacts. Close the game first.
+= 세이브 폴더에서 현재 있는 맵 이름이 붙은 .gip 파일. 체력, 마나, 아티팩트. 먼저 게임을 종료하세요.
+Game screen: health, mana and artifacts
+= 게임 화면: 체력, 마나, 아티팩트
+A .save file from the savegames folder. Armor, ammo and weapons. Close the game first.
+= savegames 폴더의 .save 파일. 방어구, 탄약, 무기. 먼저 게임을 종료하세요.
+A .save file from the savegames folder. Ammo and spirit power. Close the game first.
+= savegames 폴더의 .save 파일. 탄약, 영혼의 힘. 먼저 게임을 종료하세요.
+Game screen: ammo and spirit power
+= 게임 화면: 탄약, 영혼의 힘
+A .sav file from the saves folder. Health, armor, ammo, items, weapons and Force powers. Close the game first.
+= saves 폴더의 .sav 파일. 체력, 방어구, 탄약, 아이템, 무기, 포스 능력. 먼저 게임을 종료하세요.
+Game screen: health, armor, ammo, items, weapons and Force powers
+= 게임 화면: 체력, 방어구, 탄약, 아이템, 무기, 포스 능력
+A .sav file from the saves folder. Health, armor and ammo. Close the game first.
+= saves 폴더의 .sav 파일. 체력, 방어구, 탄약. 먼저 게임을 종료하세요.
+Game screen: health, armor and ammo
+= 게임 화면: 체력, 방어구, 탄약
+Blue mana
+= 푸른 마나
+Green mana
+= 녹색 마나
+Weapon pieces
+= 무기 조각
+Armor type
+= 방어구 종류
+Force powers
+= 포스 능력
+
+# Return to Castle Wolfenstein, Soldier of Fortune II and Ittle Dew 2
+
+A .svg file from the save folder. Health, armor, ammo and weapons. Close the game first.
+= save 폴더의 .svg 파일. 체력, 방어구, 탄약, 무기. 먼저 게임을 종료하세요.
+A .sof2 file from the save folder. Health, armor, ammo and grenades. Close the game first.
+= save 폴더의 .sof2 파일. 체력, 방어구, 탄약, 수류탄. 먼저 게임을 종료하세요.
+Game screen: health, armor, ammo and grenades
+= 게임 화면: 체력, 방어구, 탄약, 수류탄
+Game screen: health and the level of every item, with shards and lockpicks shown
+= 게임 화면: 체력과 각 아이템의 레벨, 조각과 자물쇠 따개 수
+A file_1.id2 file from the Saves folder. Health, and the level of each item from 0 to 3. Close the game first.
+= Saves 폴더의 file_1.id2 파일. 체력과 각 아이템의 레벨(0~3). 먼저 게임을 종료하세요.
+Raft pieces
+= 뗏목 조각
+
+# Dark Messiah
+
+A .sav file from the mm\SAVE folder. Skill points, health, stamina and arrows. Close the game first.
+= mm\SAVE 폴더의 .sav 파일. 스킬 포인트, 체력, 스태미나, 화살. 먼저 게임을 종료하세요.
+Game screen: skill points, health, stamina and arrows
+= 게임 화면: 스킬 포인트, 체력, 스태미나, 화살
+game.ssv in the folder of each save
+= 각 세이브 폴더의 game.ssv
+<map>.gip in the folder of each save
+= 각 세이브 폴더의 <맵>.gip
+<Steam library>\\steamapps\\common\\Ittle Dew 2 (the Saves folder inside it)
+= <Steam library>\steamapps\common\Ittle Dew 2(안의 Saves 폴더)

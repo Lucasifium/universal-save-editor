@@ -47513,3 +47513,78 @@ Napalm weapons
 
 Sniper weapons
 = Keskin nişancı silahları
+
+# Classic shooters
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and keys. Close the game first.
+= Oyun klasöründeki bir .dsg dosyası. Sağlık, zırh, cephane, silahlar ve anahtarlar. Önce oyunu kapat.
+Game screen: health, armor, ammo, weapons and keys
+= Oyun ekranı: sağlık, zırh, cephane, silahlar ve anahtarlar
+A .sav file from the id1 folder. Health, armor, ammo and weapons. Close the game first.
+= id1 klasöründeki bir .sav dosyası. Sağlık, zırh, cephane ve silahlar. Önce oyunu kapat.
+Game screen: health, armor, ammo and weapons
+= Oyun ekranı: sağlık, zırh, cephane ve silahlar
+The game.ssv file from the folder of a save. Armor, ammo and weapons. Close the game first.
+= Bir kaydın klasöründeki game.ssv dosyası. Zırh, cephane ve silahlar. Önce oyunu kapat.
+Game screen: armor, ammo and weapons
+= Oyun ekranı: zırh, cephane ve silahlar
+The .hxs file of a save. Mana, weapons and carried items. Close the game first.
+= Bir kaydın .hxs dosyası. Mana, silahlar ve taşınan eşyalar. Önce oyunu kapat.
+Game screen: mana, weapons and carried items
+= Oyun ekranı: mana, silahlar ve taşınan eşyalar
+The .gip file named after the map you are on, from the folder of a save. Health, mana and artifacts. Close the game first.
+= Bir kaydın klasöründe, bulunduğun haritanın adını taşıyan .gip dosyası. Sağlık, mana ve eserler. Önce oyunu kapat.
+Game screen: health, mana and artifacts
+= Oyun ekranı: sağlık, mana ve eserler
+A .save file from the savegames folder. Armor, ammo and weapons. Close the game first.
+= savegames klasöründeki bir .save dosyası. Zırh, cephane ve silahlar. Önce oyunu kapat.
+A .save file from the savegames folder. Ammo and spirit power. Close the game first.
+= savegames klasöründeki bir .save dosyası. Cephane ve ruh gücü. Önce oyunu kapat.
+Game screen: ammo and spirit power
+= Oyun ekranı: cephane ve ruh gücü
+A .sav file from the saves folder. Health, armor, ammo, items, weapons and Force powers. Close the game first.
+= saves klasöründeki bir .sav dosyası. Sağlık, zırh, cephane, eşyalar, silahlar ve Güç yetenekleri. Önce oyunu kapat.
+Game screen: health, armor, ammo, items, weapons and Force powers
+= Oyun ekranı: sağlık, zırh, cephane, eşyalar, silahlar ve Güç yetenekleri
+A .sav file from the saves folder. Health, armor and ammo. Close the game first.
+= saves klasöründeki bir .sav dosyası. Sağlık, zırh ve cephane. Önce oyunu kapat.
+Game screen: health, armor and ammo
+= Oyun ekranı: sağlık, zırh ve cephane
+Blue mana
+= Mavi mana
+Green mana
+= Yeşil mana
+Weapon pieces
+= Silah parçaları
+Armor type
+= Zırh türü
+Force powers
+= Güç yetenekleri
+
+# Return to Castle Wolfenstein, Soldier of Fortune II and Ittle Dew 2
+
+A .svg file from the save folder. Health, armor, ammo and weapons. Close the game first.
+= save klasöründeki bir .svg dosyası. Sağlık, zırh, cephane ve silahlar. Önce oyunu kapat.
+A .sof2 file from the save folder. Health, armor, ammo and grenades. Close the game first.
+= save klasöründeki bir .sof2 dosyası. Sağlık, zırh, cephane ve el bombaları. Önce oyunu kapat.
+Game screen: health, armor, ammo and grenades
+= Oyun ekranı: sağlık, zırh, cephane ve el bombaları
+Game screen: health and the level of every item, with shards and lockpicks shown
+= Oyun ekranı: sağlık ve her eşyanın seviyesi, ayrıca parçalar ve maymuncuklar
+A file_1.id2 file from the Saves folder. Health, and the level of each item from 0 to 3. Close the game first.
+= Saves klasöründeki bir file_1.id2 dosyası. Sağlık ve her eşyanın 0 ile 3 arası seviyesi. Önce oyunu kapat.
+Raft pieces
+= Sal parçaları
+
+# Dark Messiah
+
+A .sav file from the mm\SAVE folder. Skill points, health, stamina and arrows. Close the game first.
+= mm\SAVE klasöründeki bir .sav dosyası. Yetenek puanları, sağlık, dayanıklılık ve oklar. Önce oyunu kapat.
+Game screen: skill points, health, stamina and arrows
+= Oyun ekranı: yetenek puanları, sağlık, dayanıklılık ve oklar
+game.ssv in the folder of each save
+= her kaydın klasöründeki game.ssv
+<map>.gip in the folder of each save
+= her kaydın klasöründeki <harita>.gip
+<Steam library>\\steamapps\\common\\Ittle Dew 2 (the Saves folder inside it)
+= <Steam library>\steamapps\common\Ittle Dew 2 (içindeki Saves klasörü)

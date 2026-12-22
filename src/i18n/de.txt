@@ -47671,3 +47671,78 @@ Napalm weapons
 
 Sniper weapons
 = Waffen des Scharfschützen
+
+# Classic shooters
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and keys. Close the game first.
+= Eine .dsg-Datei aus dem Spielordner. Gesundheit, Rüstung, Munition, Waffen und Schlüssel. Spiel vorher schließen.
+Game screen: health, armor, ammo, weapons and keys
+= Spielansicht: Gesundheit, Rüstung, Munition, Waffen und Schlüssel
+A .sav file from the id1 folder. Health, armor, ammo and weapons. Close the game first.
+= Eine .sav-Datei aus dem Ordner id1. Gesundheit, Rüstung, Munition und Waffen. Spiel vorher schließen.
+Game screen: health, armor, ammo and weapons
+= Spielansicht: Gesundheit, Rüstung, Munition und Waffen
+The game.ssv file from the folder of a save. Armor, ammo and weapons. Close the game first.
+= Die Datei game.ssv aus dem Ordner eines Spielstands. Rüstung, Munition und Waffen. Spiel vorher schließen.
+Game screen: armor, ammo and weapons
+= Spielansicht: Rüstung, Munition und Waffen
+The .hxs file of a save. Mana, weapons and carried items. Close the game first.
+= Die .hxs-Datei eines Spielstands. Mana, Waffen und getragene Gegenstände. Spiel vorher schließen.
+Game screen: mana, weapons and carried items
+= Spielansicht: Mana, Waffen und getragene Gegenstände
+The .gip file named after the map you are on, from the folder of a save. Health, mana and artifacts. Close the game first.
+= Die .gip-Datei mit dem Namen deiner aktuellen Karte, aus dem Ordner eines Spielstands. Gesundheit, Mana und Artefakte. Spiel vorher schließen.
+Game screen: health, mana and artifacts
+= Spielansicht: Gesundheit, Mana und Artefakte
+A .save file from the savegames folder. Armor, ammo and weapons. Close the game first.
+= Eine .save-Datei aus dem Ordner savegames. Rüstung, Munition und Waffen. Spiel vorher schließen.
+A .save file from the savegames folder. Ammo and spirit power. Close the game first.
+= Eine .save-Datei aus dem Ordner savegames. Munition und Geisterkraft. Spiel vorher schließen.
+Game screen: ammo and spirit power
+= Spielansicht: Munition und Geisterkraft
+A .sav file from the saves folder. Health, armor, ammo, items, weapons and Force powers. Close the game first.
+= Eine .sav-Datei aus dem Ordner saves. Gesundheit, Rüstung, Munition, Gegenstände, Waffen und Machtfähigkeiten. Spiel vorher schließen.
+Game screen: health, armor, ammo, items, weapons and Force powers
+= Spielansicht: Gesundheit, Rüstung, Munition, Gegenstände, Waffen und Machtfähigkeiten
+A .sav file from the saves folder. Health, armor and ammo. Close the game first.
+= Eine .sav-Datei aus dem Ordner saves. Gesundheit, Rüstung und Munition. Spiel vorher schließen.
+Game screen: health, armor and ammo
+= Spielansicht: Gesundheit, Rüstung und Munition
+Blue mana
+= Blaues Mana
+Green mana
+= Grünes Mana
+Weapon pieces
+= Waffenteile gefunden
+Armor type
+= Rüstungsart
+Force powers
+= Machtfähigkeiten
+
+# Return to Castle Wolfenstein, Soldier of Fortune II and Ittle Dew 2
+
+A .svg file from the save folder. Health, armor, ammo and weapons. Close the game first.
+= Eine .svg-Datei aus dem Ordner save. Gesundheit, Rüstung, Munition und Waffen. Spiel vorher schließen.
+A .sof2 file from the save folder. Health, armor, ammo and grenades. Close the game first.
+= Eine .sof2-Datei aus dem Ordner save. Gesundheit, Rüstung, Munition und Granaten. Spiel vorher schließen.
+Game screen: health, armor, ammo and grenades
+= Spielansicht: Gesundheit, Rüstung, Munition und Granaten
+Game screen: health and the level of every item, with shards and lockpicks shown
+= Spielansicht: Gesundheit und die Stufe jedes Gegenstands, dazu Splitter und Dietriche
+A file_1.id2 file from the Saves folder. Health, and the level of each item from 0 to 3. Close the game first.
+= Eine Datei wie file_1.id2 aus dem Ordner Saves. Gesundheit und die Stufe jedes Gegenstands von 0 bis 3. Spiel vorher schließen.
+Raft pieces
+= Floßteile
+
+# Dark Messiah
+
+A .sav file from the mm\SAVE folder. Skill points, health, stamina and arrows. Close the game first.
+= Eine .sav-Datei aus dem Ordner mm\SAVE. Fertigkeitspunkte, Gesundheit, Ausdauer und Pfeile. Spiel vorher schließen.
+Game screen: skill points, health, stamina and arrows
+= Spielansicht: Fertigkeitspunkte, Gesundheit, Ausdauer und Pfeile
+game.ssv in the folder of each save
+= game.ssv im Ordner jedes Spielstands
+<map>.gip in the folder of each save
+= <Karte>.gip im Ordner jedes Spielstands
+<Steam library>\\steamapps\\common\\Ittle Dew 2 (the Saves folder inside it)
+= <Steam library>\steamapps\common\Ittle Dew 2 (der Ordner Saves darin)

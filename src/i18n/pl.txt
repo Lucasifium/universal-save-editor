@@ -47516,3 +47516,78 @@ Napalm weapons
 
 Sniper weapons
 = Broń snajpera
+
+# Classic shooters
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and keys. Close the game first.
+= Plik .dsg z folderu gry. Zdrowie, pancerz, amunicja, broń i klucze. Najpierw zamknij grę.
+Game screen: health, armor, ammo, weapons and keys
+= Ekran gry: zdrowie, pancerz, amunicja, broń i klucze
+A .sav file from the id1 folder. Health, armor, ammo and weapons. Close the game first.
+= Plik .sav z folderu id1. Zdrowie, pancerz, amunicja i broń. Najpierw zamknij grę.
+Game screen: health, armor, ammo and weapons
+= Ekran gry: zdrowie, pancerz, amunicja i broń
+The game.ssv file from the folder of a save. Armor, ammo and weapons. Close the game first.
+= Plik game.ssv z folderu zapisu. Pancerz, amunicja i broń. Najpierw zamknij grę.
+Game screen: armor, ammo and weapons
+= Ekran gry: pancerz, amunicja i broń
+The .hxs file of a save. Mana, weapons and carried items. Close the game first.
+= Plik .hxs zapisu. Mana, broń i niesione przedmioty. Najpierw zamknij grę.
+Game screen: mana, weapons and carried items
+= Ekran gry: mana, broń i niesione przedmioty
+The .gip file named after the map you are on, from the folder of a save. Health, mana and artifacts. Close the game first.
+= Plik .gip o nazwie mapy, na której jesteś, z folderu zapisu. Zdrowie, mana i artefakty. Najpierw zamknij grę.
+Game screen: health, mana and artifacts
+= Ekran gry: zdrowie, mana i artefakty
+A .save file from the savegames folder. Armor, ammo and weapons. Close the game first.
+= Plik .save z folderu savegames. Pancerz, amunicja i broń. Najpierw zamknij grę.
+A .save file from the savegames folder. Ammo and spirit power. Close the game first.
+= Plik .save z folderu savegames. Amunicja i moc duchowa. Najpierw zamknij grę.
+Game screen: ammo and spirit power
+= Ekran gry: amunicja i moc duchowa
+A .sav file from the saves folder. Health, armor, ammo, items, weapons and Force powers. Close the game first.
+= Plik .sav z folderu saves. Zdrowie, pancerz, amunicja, przedmioty, broń i moce Mocy. Najpierw zamknij grę.
+Game screen: health, armor, ammo, items, weapons and Force powers
+= Ekran gry: zdrowie, pancerz, amunicja, przedmioty, broń i moce Mocy
+A .sav file from the saves folder. Health, armor and ammo. Close the game first.
+= Plik .sav z folderu saves. Zdrowie, pancerz i amunicja. Najpierw zamknij grę.
+Game screen: health, armor and ammo
+= Ekran gry: zdrowie, pancerz i amunicja
+Blue mana
+= Niebieska mana
+Green mana
+= Zielona mana
+Weapon pieces
+= Części broni
+Armor type
+= Rodzaj pancerza
+Force powers
+= Moce Mocy
+
+# Return to Castle Wolfenstein, Soldier of Fortune II and Ittle Dew 2
+
+A .svg file from the save folder. Health, armor, ammo and weapons. Close the game first.
+= Plik .svg z folderu save. Zdrowie, pancerz, amunicja i broń. Najpierw zamknij grę.
+A .sof2 file from the save folder. Health, armor, ammo and grenades. Close the game first.
+= Plik .sof2 z folderu save. Zdrowie, pancerz, amunicja i granaty. Najpierw zamknij grę.
+Game screen: health, armor, ammo and grenades
+= Ekran gry: zdrowie, pancerz, amunicja i granaty
+Game screen: health and the level of every item, with shards and lockpicks shown
+= Ekran gry: zdrowie i poziom każdego przedmiotu oraz odłamki i wytrychy
+A file_1.id2 file from the Saves folder. Health, and the level of each item from 0 to 3. Close the game first.
+= Plik file_1.id2 z folderu Saves. Zdrowie i poziom każdego przedmiotu od 0 do 3. Najpierw zamknij grę.
+Raft pieces
+= Części tratwy
+
+# Dark Messiah
+
+A .sav file from the mm\SAVE folder. Skill points, health, stamina and arrows. Close the game first.
+= Plik .sav z folderu mm\SAVE. Punkty umiejętności, zdrowie, wytrzymałość i strzały. Najpierw zamknij grę.
+Game screen: skill points, health, stamina and arrows
+= Ekran gry: punkty umiejętności, zdrowie, wytrzymałość i strzały
+game.ssv in the folder of each save
+= game.ssv w folderze każdego zapisu
+<map>.gip in the folder of each save
+= <mapa>.gip w folderze każdego zapisu
+<Steam library>\\steamapps\\common\\Ittle Dew 2 (the Saves folder inside it)
+= <Steam library>\steamapps\common\Ittle Dew 2 (folder Saves w środku)

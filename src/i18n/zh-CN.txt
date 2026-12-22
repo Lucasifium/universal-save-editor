@@ -47507,3 +47507,78 @@ Napalm weapons
 
 Sniper weapons
 = 狙击手武器
+
+# Classic shooters
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and keys. Close the game first.
+= 游戏文件夹中的 .dsg 文件。生命值、护甲、弹药、武器和钥匙。请先关闭游戏。
+Game screen: health, armor, ammo, weapons and keys
+= 游戏界面：生命值、护甲、弹药、武器和钥匙
+A .sav file from the id1 folder. Health, armor, ammo and weapons. Close the game first.
+= id1 文件夹中的 .sav 文件。生命值、护甲、弹药和武器。请先关闭游戏。
+Game screen: health, armor, ammo and weapons
+= 游戏界面：生命值、护甲、弹药和武器
+The game.ssv file from the folder of a save. Armor, ammo and weapons. Close the game first.
+= 存档文件夹中的 game.ssv 文件。护甲、弹药和武器。请先关闭游戏。
+Game screen: armor, ammo and weapons
+= 游戏界面：护甲、弹药和武器
+The .hxs file of a save. Mana, weapons and carried items. Close the game first.
+= 存档的 .hxs 文件。法力、武器和携带的物品。请先关闭游戏。
+Game screen: mana, weapons and carried items
+= 游戏界面：法力、武器和携带的物品
+The .gip file named after the map you are on, from the folder of a save. Health, mana and artifacts. Close the game first.
+= 存档文件夹中以当前地图命名的 .gip 文件。生命值、法力和神器。请先关闭游戏。
+Game screen: health, mana and artifacts
+= 游戏界面：生命值、法力和神器
+A .save file from the savegames folder. Armor, ammo and weapons. Close the game first.
+= savegames 文件夹中的 .save 文件。护甲、弹药和武器。请先关闭游戏。
+A .save file from the savegames folder. Ammo and spirit power. Close the game first.
+= savegames 文件夹中的 .save 文件。弹药和灵魂能量。请先关闭游戏。
+Game screen: ammo and spirit power
+= 游戏界面：弹药和灵魂能量
+A .sav file from the saves folder. Health, armor, ammo, items, weapons and Force powers. Close the game first.
+= saves 文件夹中的 .sav 文件。生命值、护甲、弹药、物品、武器和原力能力。请先关闭游戏。
+Game screen: health, armor, ammo, items, weapons and Force powers
+= 游戏界面：生命值、护甲、弹药、物品、武器和原力能力
+A .sav file from the saves folder. Health, armor and ammo. Close the game first.
+= saves 文件夹中的 .sav 文件。生命值、护甲和弹药。请先关闭游戏。
+Game screen: health, armor and ammo
+= 游戏界面：生命值、护甲和弹药
+Blue mana
+= 蓝色法力
+Green mana
+= 绿色法力
+Weapon pieces
+= 武器碎片
+Armor type
+= 护甲类型
+Force powers
+= 原力能力
+
+# Return to Castle Wolfenstein, Soldier of Fortune II and Ittle Dew 2
+
+A .svg file from the save folder. Health, armor, ammo and weapons. Close the game first.
+= save 文件夹中的 .svg 文件。生命值、护甲、弹药和武器。请先关闭游戏。
+A .sof2 file from the save folder. Health, armor, ammo and grenades. Close the game first.
+= save 文件夹中的 .sof2 文件。生命值、护甲、弹药和手榴弹。请先关闭游戏。
+Game screen: health, armor, ammo and grenades
+= 游戏界面：生命值、护甲、弹药和手榴弹
+Game screen: health and the level of every item, with shards and lockpicks shown
+= 游戏界面：生命值和每件物品的等级，以及碎片和撬锁器
+A file_1.id2 file from the Saves folder. Health, and the level of each item from 0 to 3. Close the game first.
+= Saves 文件夹中的 file_1.id2 文件。生命值和每件物品的等级（0 到 3）。请先关闭游戏。
+Raft pieces
+= 木筏部件
+
+# Dark Messiah
+
+A .sav file from the mm\SAVE folder. Skill points, health, stamina and arrows. Close the game first.
+= mm\SAVE 文件夹中的 .sav 文件。技能点、生命值、耐力和箭。请先关闭游戏。
+Game screen: skill points, health, stamina and arrows
+= 游戏界面：技能点、生命值、耐力和箭
+game.ssv in the folder of each save
+= 每个存档文件夹中的 game.ssv
+<map>.gip in the folder of each save
+= 每个存档文件夹中的 <地图>.gip
+<Steam library>\\steamapps\\common\\Ittle Dew 2 (the Saves folder inside it)
+= <Steam library>\steamapps\common\Ittle Dew 2（其中的 Saves 文件夹）

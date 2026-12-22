@@ -47659,3 +47659,78 @@ Napalm weapons
 
 Sniper weapons
 = スナイパーの武器
+
+# Classic shooters
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and keys. Close the game first.
+= ゲームフォルダーの .dsg ファイル。体力、アーマー、弾薬、武器、鍵。先にゲームを閉じてください。
+Game screen: health, armor, ammo, weapons and keys
+= ゲーム画面: 体力、アーマー、弾薬、武器、鍵
+A .sav file from the id1 folder. Health, armor, ammo and weapons. Close the game first.
+= id1 フォルダーの .sav ファイル。体力、アーマー、弾薬、武器。先にゲームを閉じてください。
+Game screen: health, armor, ammo and weapons
+= ゲーム画面: 体力、アーマー、弾薬、武器
+The game.ssv file from the folder of a save. Armor, ammo and weapons. Close the game first.
+= セーブフォルダーの game.ssv ファイル。アーマー、弾薬、武器。先にゲームを閉じてください。
+Game screen: armor, ammo and weapons
+= ゲーム画面: アーマー、弾薬、武器
+The .hxs file of a save. Mana, weapons and carried items. Close the game first.
+= セーブの .hxs ファイル。マナ、武器、所持アイテム。先にゲームを閉じてください。
+Game screen: mana, weapons and carried items
+= ゲーム画面: マナ、武器、所持アイテム
+The .gip file named after the map you are on, from the folder of a save. Health, mana and artifacts. Close the game first.
+= セーブフォルダーにある、現在のマップ名が付いた .gip ファイル。体力、マナ、アーティファクト。先にゲームを閉じてください。
+Game screen: health, mana and artifacts
+= ゲーム画面: 体力、マナ、アーティファクト
+A .save file from the savegames folder. Armor, ammo and weapons. Close the game first.
+= savegames フォルダーの .save ファイル。アーマー、弾薬、武器。先にゲームを閉じてください。
+A .save file from the savegames folder. Ammo and spirit power. Close the game first.
+= savegames フォルダーの .save ファイル。弾薬、スピリットパワー。先にゲームを閉じてください。
+Game screen: ammo and spirit power
+= ゲーム画面: 弾薬、スピリットパワー
+A .sav file from the saves folder. Health, armor, ammo, items, weapons and Force powers. Close the game first.
+= saves フォルダーの .sav ファイル。体力、アーマー、弾薬、アイテム、武器、フォースの能力。先にゲームを閉じてください。
+Game screen: health, armor, ammo, items, weapons and Force powers
+= ゲーム画面: 体力、アーマー、弾薬、アイテム、武器、フォースの能力
+A .sav file from the saves folder. Health, armor and ammo. Close the game first.
+= saves フォルダーの .sav ファイル。体力、アーマー、弾薬。先にゲームを閉じてください。
+Game screen: health, armor and ammo
+= ゲーム画面: 体力、アーマー、弾薬
+Blue mana
+= 青マナ
+Green mana
+= 緑マナ
+Weapon pieces
+= 武器の破片
+Armor type
+= アーマーの種類
+Force powers
+= フォースの能力
+
+# Return to Castle Wolfenstein, Soldier of Fortune II and Ittle Dew 2
+
+A .svg file from the save folder. Health, armor, ammo and weapons. Close the game first.
+= save フォルダーの .svg ファイル。体力、アーマー、弾薬、武器。先にゲームを閉じてください。
+A .sof2 file from the save folder. Health, armor, ammo and grenades. Close the game first.
+= save フォルダーの .sof2 ファイル。体力、アーマー、弾薬、グレネード。先にゲームを閉じてください。
+Game screen: health, armor, ammo and grenades
+= ゲーム画面: 体力、アーマー、弾薬、グレネード
+Game screen: health and the level of every item, with shards and lockpicks shown
+= ゲーム画面: 体力と各アイテムのレベル、かけらとロックピックの数
+A file_1.id2 file from the Saves folder. Health, and the level of each item from 0 to 3. Close the game first.
+= Saves フォルダーの file_1.id2 ファイル。体力と各アイテムのレベル（0～3）。先にゲームを閉じてください。
+Raft pieces
+= いかだの部品
+
+# Dark Messiah
+
+A .sav file from the mm\SAVE folder. Skill points, health, stamina and arrows. Close the game first.
+= mm\SAVE フォルダーの .sav ファイル。スキルポイント、体力、スタミナ、矢。先にゲームを閉じてください。
+Game screen: skill points, health, stamina and arrows
+= ゲーム画面: スキルポイント、体力、スタミナ、矢
+game.ssv in the folder of each save
+= 各セーブのフォルダー内の game.ssv
+<map>.gip in the folder of each save
+= 各セーブのフォルダー内の <マップ>.gip
+<Steam library>\\steamapps\\common\\Ittle Dew 2 (the Saves folder inside it)
+= <Steam library>\steamapps\common\Ittle Dew 2（中の Saves フォルダー）
