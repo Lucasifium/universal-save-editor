@@ -51,6 +51,7 @@ sys-locale = "0.3"
 # Extra compression wrappers.
 zstd = "0.13"
 lz4_flex = "0.11"
+twox-hash = { version = "2.1", default-features = false, features = ["xxhash3_64"] }
 lzma-rs = "0.3"
 # The faster decoder for the raw LZMA streams of Total War saves (lzma-rs still writes them, so saves keep their exact bytes).
 lzma-rust2 = { version = "0.25", default-features = false, features = ["std"] }

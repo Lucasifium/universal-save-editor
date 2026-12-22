@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Enshrouded: new screen for the character's level, gear upgrades and durability, and the items carried. Materials, food, potions and ammo can be added by name.
 - Palworld: edit gold, materials, food and ammo in every inventory and storage of a world, with a Max crafting materials button.
 - Satisfactory: add materials to empty slots of your inventory and storage containers.
 - No Man's Sky: item names, stacks of crafted products and trade goods added to any inventory, ship, multi-tool and freighter classes, and an Unlock every slot button.

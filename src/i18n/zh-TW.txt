@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# src/game_ui/enshrouded.rs
+
+Add a full stack
+= 新增一整組
+
+Added
+= 已新增
+
+All gear has every upgrade.
+= 所有裝備都已完全升級。
+
+Each upgrade raises the item's level by 1.
+= 每次升級使物品等級提高 1。
+
+Enshrouded
+= Enshrouded
+
+Experience counts from the start of the current level.
+= 經驗值從目前等級開始時計算。
+
+Full durability
+= 最大耐久度
+
+Full water
+= 最大水量
+
+Most upgrades
+= 最大升級次數
+
+Game screen: the character's level, every weapon's and armour piece's upgrades and durability, and the amount of every stack carried. Materials, food, potions, spells and ammo can be added to the bag by name, with a Max crafting materials button
+= 遊戲介面：角色等級、每件武器和護甲的升級次數與耐久度，以及攜帶的每組物品數量。可按名稱向背包新增材料、食物、藥水、法術和彈藥，並有一鍵補滿製作材料的按鈕
+
+Gives every weapon, tool and armour piece you wear or carry all its upgrades.
+= 讓你穿戴或攜帶的每件武器、工具和護甲都獲得全部升級。
+
+Materials, food, potions, spells and ammo can be added. Gear and key items can't.
+= 可以新增材料、食物、藥水、法術和彈藥，不能新增裝備和關鍵物品。
+
+Raises the ores, bars, wood, stone, plants, fabrics and other crafting materials you carry to a full stack each: 250 for most, 1,000 for stone and soil. Keys, trophies, food, potions and gear are left alone.
+= 將你攜帶的礦石、金屬錠、木材、石頭、植物、布料等製作材料各補滿一組：大多數為 250，石頭和泥土為 1,000。鑰匙、戰利品、食物、藥水和裝備保持不變。
+
+Repair all gear
+= 修理所有裝備
+
+Sets every weapon, tool and shield you carry to full durability.
+= 將你攜帶的每件武器、工具和盾牌恢復到最大耐久度。
+
+Skills ({0})
+= 技能（{0}）
+
+Skills can be reset at a Flame Altar in the game.
+= 技能可以在遊戲中的靈火祭壇重置。
+
+This character hasn't been played yet, so it has no inventory.
+= 這個角色還沒有進入過遊戲，因此沒有物品欄。
+
+{0} free slots
+= {0} 個空位
+
 # src/game_ui/palworld.rs
 
 Storage {0}

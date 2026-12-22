@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+# src/game_ui/enshrouded.rs
+
+Add a full stack
+= Ajouter une pile complète
+
+Added
+= Ajoutés
+
+All gear has every upgrade.
+= Tout l'équipement a toutes ses améliorations.
+
+Each upgrade raises the item's level by 1.
+= Chaque amélioration augmente le niveau de l'objet de 1.
+
+Enshrouded
+= Enshrouded
+
+Experience counts from the start of the current level.
+= L'expérience se compte à partir du début du niveau actuel.
+
+Full durability
+= Durabilité maximale
+
+Full water
+= Eau maximale
+
+Most upgrades
+= Améliorations maximales
+
+Game screen: the character's level, every weapon's and armour piece's upgrades and durability, and the amount of every stack carried. Materials, food, potions, spells and ammo can be added to the bag by name, with a Max crafting materials button
+= Écran de jeu : le niveau du personnage, les améliorations et la durabilité de chaque arme et pièce d'armure, et la quantité de chaque pile portée. Matériaux, nourriture, potions, sorts et munitions s'ajoutent au sac par leur nom, avec un bouton pour remplir les matériaux d'artisanat
+
+Gives every weapon, tool and armour piece you wear or carry all its upgrades.
+= Donne toutes ses améliorations à chaque arme, outil et pièce d'armure que vous portez ou transportez.
+
+Materials, food, potions, spells and ammo can be added. Gear and key items can't.
+= On peut ajouter des matériaux, de la nourriture, des potions, des sorts et des munitions, mais pas d'équipement ni d'objets clés.
+
+Raises the ores, bars, wood, stone, plants, fabrics and other crafting materials you carry to a full stack each: 250 for most, 1,000 for stone and soil. Keys, trophies, food, potions and gear are left alone.
+= Porte les minerais, lingots, bois, pierres, plantes, tissus et autres matériaux d'artisanat que vous transportez à une pile complète chacun : 250 pour la plupart, 1 000 pour la pierre et la terre. Les clés, trophées, nourriture, potions et équipements ne changent pas.
+
+Repair all gear
+= Réparer tout l'équipement
+
+Sets every weapon, tool and shield you carry to full durability.
+= Met chaque arme, outil et bouclier que vous transportez à sa durabilité maximale.
+
+Skills ({0})
+= Compétences ({0})
+
+Skills can be reset at a Flame Altar in the game.
+= Les compétences peuvent être réinitialisées à un Autel de la Flamme dans le jeu.
+
+This character hasn't been played yet, so it has no inventory.
+= Ce personnage n'a pas encore été joué, il n'a donc pas d'inventaire.
+
+{0} free slots
+= {0} emplacements libres
+
 # src/game_ui/palworld.rs
 
 Storage {0}

@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# src/game_ui/enshrouded.rs
+
+Add a full stack
+= Añadir una pila completa
+
+Added
+= Añadidos
+
+All gear has every upgrade.
+= Todo el equipo tiene todas las mejoras.
+
+Each upgrade raises the item's level by 1.
+= Cada mejora sube en 1 el nivel del objeto.
+
+Enshrouded
+= Enshrouded
+
+Experience counts from the start of the current level.
+= La experiencia se cuenta desde el inicio del nivel actual.
+
+Full durability
+= Durabilidad máxima
+
+Full water
+= Agua máxima
+
+Most upgrades
+= Mejoras máximas
+
+Game screen: the character's level, every weapon's and armour piece's upgrades and durability, and the amount of every stack carried. Materials, food, potions, spells and ammo can be added to the bag by name, with a Max crafting materials button
+= Pantalla del juego: el nivel del personaje, las mejoras y la durabilidad de cada arma y pieza de armadura, y la cantidad de cada pila que lleva. Se pueden añadir a la bolsa materiales, comida, pociones, hechizos y munición por su nombre, con un botón para llenar los materiales de fabricación
+
+Gives every weapon, tool and armour piece you wear or carry all its upgrades.
+= Da todas las mejoras a cada arma, herramienta y pieza de armadura que llevas puesta o encima.
+
+Materials, food, potions, spells and ammo can be added. Gear and key items can't.
+= Se pueden añadir materiales, comida, pociones, hechizos y munición. El equipo y los objetos clave, no.
+
+Raises the ores, bars, wood, stone, plants, fabrics and other crafting materials you carry to a full stack each: 250 for most, 1,000 for stone and soil. Keys, trophies, food, potions and gear are left alone.
+= Sube los minerales, lingotes, madera, piedra, plantas, telas y otros materiales de fabricación que llevas a una pila completa cada uno: 250 en la mayoría, 1.000 en piedra y tierra. No toca llaves, trofeos, comida, pociones ni equipo.
+
+Repair all gear
+= Reparar todo el equipo
+
+Sets every weapon, tool and shield you carry to full durability.
+= Pone todas las armas, herramientas y escudos que llevas a su durabilidad máxima.
+
+Skills ({0})
+= Habilidades ({0})
+
+Skills can be reset at a Flame Altar in the game.
+= Las habilidades se pueden restablecer en un Altar de la Llama dentro del juego.
+
+This character hasn't been played yet, so it has no inventory.
+= Aún no se ha jugado con este personaje, así que no tiene inventario.
+
+{0} free slots
+= {0} espacios libres
+
 # src/game_ui/palworld.rs
 
 Storage {0}

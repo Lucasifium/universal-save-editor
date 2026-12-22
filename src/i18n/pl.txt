@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# src/game_ui/enshrouded.rs
+
+Add a full stack
+= Dodaj pełny stos
+
+Added
+= Dodane
+
+All gear has every upgrade.
+= Całe wyposażenie ma wszystkie ulepszenia.
+
+Each upgrade raises the item's level by 1.
+= Każde ulepszenie podnosi poziom przedmiotu o 1.
+
+Enshrouded
+= Enshrouded
+
+Experience counts from the start of the current level.
+= Doświadczenie liczy się od początku obecnego poziomu.
+
+Full durability
+= Pełna wytrzymałość
+
+Full water
+= Pełna ilość wody
+
+Most upgrades
+= Najwięcej ulepszeń
+
+Game screen: the character's level, every weapon's and armour piece's upgrades and durability, and the amount of every stack carried. Materials, food, potions, spells and ammo can be added to the bag by name, with a Max crafting materials button
+= Ekran gry: poziom postaci, ulepszenia i wytrzymałość każdej broni i części pancerza oraz ilość każdego noszonego stosu. Do torby można dodawać po nazwie materiały, jedzenie, mikstury, zaklęcia i amunicję, a przycisk uzupełnia materiały rzemieślnicze do maksimum
+
+Gives every weapon, tool and armour piece you wear or carry all its upgrades.
+= Daje wszystkie ulepszenia każdej broni, narzędziu i części pancerza, które masz na sobie lub przy sobie.
+
+Materials, food, potions, spells and ammo can be added. Gear and key items can't.
+= Można dodawać materiały, jedzenie, mikstury, zaklęcia i amunicję. Wyposażenia i kluczowych przedmiotów nie.
+
+Raises the ores, bars, wood, stone, plants, fabrics and other crafting materials you carry to a full stack each: 250 for most, 1,000 for stone and soil. Keys, trophies, food, potions and gear are left alone.
+= Uzupełnia rudy, sztabki, drewno, kamień, rośliny, tkaniny i inne noszone materiały rzemieślnicze do pełnego stosu: 250 dla większości, 1000 dla kamienia i ziemi. Klucze, trofea, jedzenie, mikstury i wyposażenie pozostają bez zmian.
+
+Repair all gear
+= Napraw całe wyposażenie
+
+Sets every weapon, tool and shield you carry to full durability.
+= Przywraca pełną wytrzymałość każdej noszonej broni, narzędziu i tarczy.
+
+Skills ({0})
+= Umiejętności ({0})
+
+Skills can be reset at a Flame Altar in the game.
+= Umiejętności można zresetować w grze przy Ołtarzu Płomienia.
+
+This character hasn't been played yet, so it has no inventory.
+= Tą postacią jeszcze nie grano, więc nie ma ekwipunku.
+
+{0} free slots
+= Wolne miejsca: {0}
+
 # src/game_ui/palworld.rs
 
 Storage {0}

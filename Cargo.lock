@@ -4329,6 +4329,7 @@ dependencies = [
  "snap",
  "sys-locale",
  "toml_edit 0.22.27",
+ "twox-hash",
  "ureq",
  "wasm-bindgen",
  "wasm-bindgen-futures",

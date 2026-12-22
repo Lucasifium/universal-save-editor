@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# src/game_ui/enshrouded.rs
+
+Add a full stack
+= Vollen Stapel hinzufügen
+
+Added
+= Hinzugefügt
+
+All gear has every upgrade.
+= Die ganze Ausrüstung hat alle Verbesserungen.
+
+Each upgrade raises the item's level by 1.
+= Jede Verbesserung erhöht die Stufe des Gegenstands um 1.
+
+Enshrouded
+= Enshrouded
+
+Experience counts from the start of the current level.
+= Die Erfahrung zählt ab Beginn der aktuellen Stufe.
+
+Full durability
+= Volle Haltbarkeit
+
+Full water
+= Volle Wassermenge
+
+Most upgrades
+= Höchstzahl an Verbesserungen
+
+Game screen: the character's level, every weapon's and armour piece's upgrades and durability, and the amount of every stack carried. Materials, food, potions, spells and ammo can be added to the bag by name, with a Max crafting materials button
+= Spielansicht: die Stufe des Charakters, Verbesserungen und Haltbarkeit jeder Waffe und jedes Rüstungsteils und die Menge jedes getragenen Stapels. Materialien, Essen, Tränke, Zauber und Munition lassen sich mit Namen in die Tasche legen, dazu ein Knopf für maximale Handwerksmaterialien
+
+Gives every weapon, tool and armour piece you wear or carry all its upgrades.
+= Gibt jeder Waffe, jedem Werkzeug und jedem Rüstungsteil, das du trägst oder dabeihast, alle Verbesserungen.
+
+Materials, food, potions, spells and ammo can be added. Gear and key items can't.
+= Materialien, Essen, Tränke, Zauber und Munition lassen sich hinzufügen, Ausrüstung und Schlüsselgegenstände nicht.
+
+Raises the ores, bars, wood, stone, plants, fabrics and other crafting materials you carry to a full stack each: 250 for most, 1,000 for stone and soil. Keys, trophies, food, potions and gear are left alone.
+= Füllt Erze, Barren, Holz, Stein, Pflanzen, Stoffe und andere Handwerksmaterialien, die du dabeihast, auf je einen vollen Stapel auf: 250 bei den meisten, 1.000 bei Stein und Erde. Schlüssel, Trophäen, Essen, Tränke und Ausrüstung bleiben unverändert.
+
+Repair all gear
+= Gesamte Ausrüstung reparieren
+
+Sets every weapon, tool and shield you carry to full durability.
+= Setzt jede Waffe, jedes Werkzeug und jeden Schild, den du dabeihast, auf volle Haltbarkeit.
+
+Skills ({0})
+= Fertigkeiten ({0})
+
+Skills can be reset at a Flame Altar in the game.
+= Fertigkeiten lassen sich im Spiel an einem Flammenaltar zurücksetzen.
+
+This character hasn't been played yet, so it has no inventory.
+= Dieser Charakter wurde noch nicht gespielt und hat daher kein Inventar.
+
+{0} free slots
+= {0} freie Plätze
+
 # src/game_ui/palworld.rs
 
 Storage {0}

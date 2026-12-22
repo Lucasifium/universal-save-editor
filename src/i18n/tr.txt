@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/enshrouded.rs
+
+Add a full stack
+= Tam yığın ekle
+
+Added
+= Eklenenler
+
+All gear has every upgrade.
+= Tüm ekipmanın geliştirmeleri tamam.
+
+Each upgrade raises the item's level by 1.
+= Her geliştirme eşyanın seviyesini 1 artırır.
+
+Enshrouded
+= Enshrouded
+
+Experience counts from the start of the current level.
+= Deneyim, mevcut seviyenin başından itibaren sayılır.
+
+Full durability
+= Tam dayanıklılık
+
+Full water
+= Tam su
+
+Most upgrades
+= En fazla geliştirme
+
+Game screen: the character's level, every weapon's and armour piece's upgrades and durability, and the amount of every stack carried. Materials, food, potions, spells and ammo can be added to the bag by name, with a Max crafting materials button
+= Oyun ekranı: karakterin seviyesi, her silah ve zırh parçasının geliştirmeleri ve dayanıklılığı ve taşınan her yığının miktarı. Malzemeler, yiyecekler, iksirler, büyüler ve cephane adlarıyla çantaya eklenebilir, üretim malzemelerini en üste çıkaran bir düğme de var
+
+Gives every weapon, tool and armour piece you wear or carry all its upgrades.
+= Giydiğin veya taşıdığın her silaha, alete ve zırh parçasına tüm geliştirmelerini verir.
+
+Materials, food, potions, spells and ammo can be added. Gear and key items can't.
+= Malzeme, yiyecek, iksir, büyü ve cephane eklenebilir. Ekipman ve anahtar eşyalar eklenemez.
+
+Raises the ores, bars, wood, stone, plants, fabrics and other crafting materials you carry to a full stack each: 250 for most, 1,000 for stone and soil. Keys, trophies, food, potions and gear are left alone.
+= Taşıdığın cevherleri, külçeleri, odunu, taşı, bitkileri, kumaşları ve diğer üretim malzemelerini birer tam yığına çıkarır: çoğu için 250, taş ve toprak için 1.000. Anahtarlara, ganimetlere, yiyeceklere, iksirlere ve ekipmana dokunmaz.
+
+Repair all gear
+= Tüm ekipmanı onar
+
+Sets every weapon, tool and shield you carry to full durability.
+= Taşıdığın her silahı, aleti ve kalkanı tam dayanıklılığa getirir.
+
+Skills ({0})
+= Yetenekler ({0})
+
+Skills can be reset at a Flame Altar in the game.
+= Yetenekler oyunda bir Alev Sunağı'nda sıfırlanabilir.
+
+This character hasn't been played yet, so it has no inventory.
+= Bu karakterle henüz oynanmadı, bu yüzden envanteri yok.
+
+{0} free slots
+= {0} boş yuva
+
 # src/game_ui/palworld.rs
 
 Storage {0}

@@ -513,6 +513,7 @@ pub mod sqlite;
 pub mod gdt;
 pub mod starbound;
 pub mod subnautica;
+pub mod enshrouded;
 pub mod terraria;
 pub mod terraria_world;
 pub mod tomlf;
@@ -1940,6 +1941,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if subnautica::looks(d) {
         if let Ok(t) = subnautica::parse(d) {
+            return Some(t);
+        }
+    }
+    if enshrouded::looks(d) {
+        if let Ok(t) = enshrouded::parse(d) {
             return Some(t);
         }
     }

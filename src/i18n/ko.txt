@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/enshrouded.rs
+
+Add a full stack
+= 한 묶음 가득 추가
+
+Added
+= 추가됨
+
+All gear has every upgrade.
+= 모든 장비의 강화가 끝났습니다.
+
+Each upgrade raises the item's level by 1.
+= 강화할 때마다 아이템 레벨이 1 오릅니다.
+
+Enshrouded
+= Enshrouded
+
+Experience counts from the start of the current level.
+= 경험치는 현재 레벨이 시작된 뒤부터 셉니다.
+
+Full durability
+= 최대 내구도
+
+Full water
+= 최대 물 양
+
+Most upgrades
+= 최대 강화 횟수
+
+Game screen: the character's level, every weapon's and armour piece's upgrades and durability, and the amount of every stack carried. Materials, food, potions, spells and ammo can be added to the bag by name, with a Max crafting materials button
+= 게임 화면: 캐릭터 레벨, 모든 무기와 방어구의 강화와 내구도, 가지고 있는 모든 묶음의 수량. 재료, 음식, 물약, 주문, 탄약을 이름으로 가방에 추가할 수 있고 제작 재료를 최대로 채우는 버튼도 있습니다
+
+Gives every weapon, tool and armour piece you wear or carry all its upgrades.
+= 착용하거나 가지고 있는 모든 무기, 도구, 방어구를 끝까지 강화합니다.
+
+Materials, food, potions, spells and ammo can be added. Gear and key items can't.
+= 재료, 음식, 물약, 주문, 탄약을 추가할 수 있습니다. 장비와 핵심 아이템은 추가할 수 없습니다.
+
+Raises the ores, bars, wood, stone, plants, fabrics and other crafting materials you carry to a full stack each: 250 for most, 1,000 for stone and soil. Keys, trophies, food, potions and gear are left alone.
+= 가지고 있는 광석, 주괴, 나무, 돌, 식물, 천 등 제작 재료를 각각 한 묶음 가득 채웁니다. 대부분 250개, 돌과 흙은 1,000개입니다. 열쇠, 트로피, 음식, 물약, 장비는 그대로 둡니다.
+
+Repair all gear
+= 모든 장비 수리
+
+Sets every weapon, tool and shield you carry to full durability.
+= 가지고 있는 모든 무기, 도구, 방패의 내구도를 최대로 채웁니다.
+
+Skills ({0})
+= 스킬 ({0})
+
+Skills can be reset at a Flame Altar in the game.
+= 스킬은 게임 안의 불꽃 제단에서 초기화할 수 있습니다.
+
+This character hasn't been played yet, so it has no inventory.
+= 아직 플레이하지 않은 캐릭터라 소지품이 없습니다.
+
+{0} free slots
+= 빈 칸 {0}개
+
 # src/game_ui/palworld.rs
 
 Storage {0}

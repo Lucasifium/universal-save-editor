@@ -271,6 +271,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Nautilus (Subnautica item class ids)](https://github.com/SubnauticaModding/Nautilus) | Subnautica Modding | GPL-3.0; ids only |
 | [Subnautica_Autosplitter (Subnautica blueprint numbers)](https://github.com/Sprinter31/Subnautica_Autosplitter) | Sprinter31 | facts only (ids), credited |
 | [stardew-save-editor (Stardew Valley 1.6 item ids, names, prices and weapon values; facts, no code or texts)](https://github.com/colecrouter/stardew-save-editor) | Cole Crouter and contributors | MIT |
+| [enshrouded-game-editor (Enshrouded character file layout)](https://github.com/tremtyachiysr-boop/enshrouded-game-editor) | SergeiRomanovi4 | MIT |
+| [Enshrouded-Save-Editor (Enshrouded item and skill names, ids and stack sizes)](https://github.com/nicolasferreiraxn/Enshrouded-Save-Editor) | Nicolas Ferreira | MIT |
 | [valheim-fch-editor (Valheim character layout, skill ids)](https://github.com/cquaid/valheim-fch-editor) | cQuaid | MIT |
 | [Terraria Wiki (which items are crafting materials, and their stack sizes)](https://terraria.wiki.gg/) | Terraria Wiki contributors | facts only (item ids, types and stack sizes), credited |
 | [Valheim Wiki (material prefab names and stack sizes)](https://valheim.fandom.com/) | Valheim Wiki contributors | facts only (ids and stack sizes), credited |
@@ -374,6 +376,8 @@ Copyright notices of the projects above whose code or tables were used:
 - savegame-editors (Super Smash Bros. Ultimate, Mario Kart 7, Super Kirby Clash save offsets; Breath of the Wild and Tears of the Kingdom hashes, item ids and names): Copyright (c) 2017-2023 Marc Robledo. Licensed under MIT.
 - game-tools-collection (PlayStation save layouts, ids and names: Castlevania: Symphony of the Night, Final Fantasy VIII, Final Fantasy Tactics, Chrono Cross, Resident Evil, Crash Bandicoot, Crash Team Racing, Gran Turismo (including garage car and colour names), Kingdom Hearts, Kingdom Hearts II, .hack / Infection, Mutation, Outbreak and Quarantine, Devil May Cry, Dragon Quest VIII, Grandia II, The Bouncer, Dead or Alive 2, Dragon Ball Z: Budokai Tenkaichi 2, Shin Megami Tensei: Lucifer's Call, Grandia, Kagero: Deception II, Rayman, Silent Hill, Tekken, Tekken 2, Tekken 3, Tony Hawk's Skateboarding): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - LSLib (Larian LSPK package, LSF resource and Osiris story layouts, ported): Copyright (c) Norbyte. Licensed under MIT.
+- enshrouded-game-editor (Enshrouded character file layout): Copyright (c) 2026 SergeiRomanovi4. Licensed under MIT.
+- Enshrouded-Save-Editor (Enshrouded item and skill names, ids and stack sizes): Copyright (c) 2026 Nicolas Ferreira. Licensed under MIT.
 - valheim-fch-editor (Valheim character layout, skill ids): Copyright (c) 2021 cQuaid. Licensed under MIT.
 - hades-save-editor (Hades and Hades II names and the limits Hades II checks): Copyright (c) 2024-2026 Dospacite. Licensed under MIT.
 - obababot (Golden Sun save layout; item, class and Djinn name tables): Copyright (c) 2020 Dyrati. Licensed under MIT.

@@ -158,6 +158,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Elden Ring Nightreign", "rpg"),
     ("ENDER LILIES: Quietus of the Knights", "soulslike"),
     ("Enderal: Forgotten Stories (Special Edition)", "rpg"),
+    ("Enshrouded", "survival"),
     ("Enter the Gungeon", "roguelike"),
     ("Epic Battle Fantasy 5", "rpg"),
     ("Etherlords", "rpg"),
