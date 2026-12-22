@@ -1,0 +1,40 @@
+name = "Rad Rodgers"
+tab = "Rad"
+accent = [110, 80, 210]
+kind = "Unreal Engine save (RadSaveGame)"
+markers = ["/Progress/TotalGems", "/Progress/DustySlam"]
+subtitle = 'DustysMemories.sav from AppData\Local\Rad\Saved\SaveGames. Ammo, extra lives, gems and level progress. Close the game first.'
+tiles = [
+    ["Ammo", "/Progress/Ammo"],
+    ["Gems", "/Progress/TotalGems"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Enemies killed", "/Progress/TotalKills"],
+    ["Deaths", "/Progress/DeathTimes"],
+    ["Dusty slams", "/Progress/DustySlam"],
+    ["Weapons picked up", "/Progress/PickedUpFireModes"],
+]
+
+[[tables]]
+title = "Inventory"
+path = "/Progress/SavedInventory"
+name = ["/PickupClass"]
+cols = [
+    ["Amount", "/Amount"],
+]
+names = [
+    ["/Game/Blueprints/Common/Pickups/OneUp.OneUp_C", "Extra lives"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/Progress/LevelProgress"
+name = ["/LevelID"]
+cols = [
+    ["Gems", "/PickedUpGems"],
+    ["Secret areas", "/SecretAreas"],
+    ["Finished", "/bFinished"],
+]

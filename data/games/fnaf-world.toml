@@ -1,0 +1,62 @@
+name = "FNaF World"
+tab = "Party"
+accent = [200, 140, 40]
+kind = "INI / config"
+markers = ["/fnafw/1have", "/fnafw/tokens"]
+subtitle = 'fnafw1 (2, 3) from AppData\Roaming\MMFApplications. Faz Tokens and the level of every character. Close the game first.'
+tiles = [
+    ["Faz Tokens", "/fnafw/tokens"],
+]
+
+[[sections]]
+title = "Character levels"
+rows = [
+    ["Freddy", "/fnafw/1lv"],
+    ["Bonnie", "/fnafw/2lv"],
+    ["Chica", "/fnafw/3lv"],
+    ["Foxy", "/fnafw/4lv"],
+    ["Toy Bonnie", "/fnafw/5lv"],
+    ["Toy Chica", "/fnafw/6lv"],
+    ["Toy Freddy", "/fnafw/7lv"],
+    ["Mangle", "/fnafw/8lv"],
+    ["Balloon Boy", "/fnafw/9lv"],
+    ["JJ", "/fnafw/10lv"],
+    ["Phantom Freddy", "/fnafw/11lv"],
+    ["Phantom Chica", "/fnafw/12lv"],
+    ["Phantom BB", "/fnafw/13lv"],
+    ["Phantom Foxy", "/fnafw/14lv"],
+    ["Phantom Mangle", "/fnafw/15lv"],
+    ["Withered Bonnie", "/fnafw/16lv"],
+    ["Withered Chica", "/fnafw/17lv"],
+    ["Withered Freddy", "/fnafw/18lv"],
+    ["Withered Foxy", "/fnafw/19lv"],
+    ["Shadow Freddy", "/fnafw/20lv"],
+    ["Marionette", "/fnafw/21lv"],
+    ["Phantom Marionette", "/fnafw/22lv"],
+    ["Golden Freddy", "/fnafw/23lv"],
+    ["Paper Pals", "/fnafw/24lv"],
+    ["Nightmare Freddy", "/fnafw/25lv"],
+    ["Nightmare Bonnie", "/fnafw/26lv"],
+    ["Nightmare Chica", "/fnafw/27lv"],
+    ["Nightmare Foxy", "/fnafw/28lv"],
+    ["Endo-01", "/fnafw/29lv"],
+    ["Endo-02", "/fnafw/30lv"],
+    ["Plushtrap", "/fnafw/31lv"],
+    ["Endoplush", "/fnafw/32lv"],
+    ["Springtrap", "/fnafw/33lv"],
+    ["RWQFSFASXC", "/fnafw/34lv"],
+    ["Crying Child", "/fnafw/35lv"],
+    ["Funtime Foxy", "/fnafw/36lv"],
+    ["Nightmare Fredbear", "/fnafw/37lv"],
+    ["Nightmare", "/fnafw/38lv"],
+    ["Fredbear", "/fnafw/39lv"],
+    ["Spring Bonnie", "/fnafw/40lv"],
+    ["Jack-O-Bonnie", "/fnafw/41lv"],
+    ["Jack-O-Chica", "/fnafw/42lv"],
+    ["Animdude", "/fnafw/43lv"],
+    ["Mr. Chipper", "/fnafw/44lv"],
+    ["Nightmare BB", "/fnafw/45lv"],
+    ["Nightmarionne", "/fnafw/46lv"],
+    ["Coffee", "/fnafw/47lv"],
+    ["Purpleguy", "/fnafw/48lv"],
+]

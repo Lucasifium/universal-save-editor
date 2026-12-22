@@ -1,0 +1,89 @@
+name = "Void Bastards"
+tab = "Prisoner"
+accent = [240, 190, 40]
+kind = "XML"
+markers = ["/SaveData/serializedData/DataContainer/=?value~1#text=PistolBullet/+1/value/#text", "/SaveData/serializedData/DataContainer/=?value~1#text=BioMass/+1/value/#text", "/SaveData/serializedData/DataContainer/=?key=campaign.days/value/#text"]
+subtitle = 'VB.xml from AppData\LocalLow\BlueManchu\VoidBastards\Standalone. Health, ammunition, fuel, food, materials and every part on board. Close the game first.'
+tiles = [
+    ["Health", "/SaveData/serializedData/DataContainer/=?key=playerDamageHandler.CurrentHealth/value/#text"],
+    ["Maximum health", "/SaveData/serializedData/DataContainer/=?key=playerDamageHandler.MaxHealth/value/#text"],
+    ["Day", "/SaveData/serializedData/DataContainer/=?key=campaign.days/value/#text"],
+]
+
+[[sections]]
+title = "Supplies and materials"
+rows = [
+    ["Fuel", "/SaveData/serializedData/DataContainer/=?value~1#text=Fuel/+1/value/#text"],
+    ["Biomass", "/SaveData/serializedData/DataContainer/=?value~1#text=BioMass/+1/value/#text"],
+    ["CPU", "/SaveData/serializedData/DataContainer/=?value~1#text=CPU/+1/value/#text"],
+    ["Duranium", "/SaveData/serializedData/DataContainer/=?value~1#text=Duranium/+1/value/#text"],
+    ["Energy cell", "/SaveData/serializedData/DataContainer/=?value~1#text=EnergyCell/+1/value/#text"],
+    ["Plastic", "/SaveData/serializedData/DataContainer/=?value~1#text=Plastic/+1/value/#text"],
+    ["Nanobot", "/SaveData/serializedData/DataContainer/=?value~1#text=Nanobot/+1/value/#text"],
+    ["Food", "/SaveData/serializedData/DataContainer/=?value~1#text=Food/+1/value/#text"],
+    ["Warp", "/SaveData/serializedData/DataContainer/=?value~1#text=Warp/+1/value/#text"],
+    ["Torpedo", "/SaveData/serializedData/DataContainer/=?value~1#text=Torpedo/+1/value/#text"],
+    ["Resurrect", "/SaveData/serializedData/DataContainer/=?value~1#text=Resurrect/+1/value/#text"],
+]
+
+[[sections]]
+title = "Ammunition"
+rows = [
+    ["Pistol bullet", "/SaveData/serializedData/DataContainer/=?value~1#text=PistolBullet/+1/value/#text"],
+    ["Shotgun shell", "/SaveData/serializedData/DataContainer/=?value~1#text=ShotgunShell/+1/value/#text"],
+    ["Poison dart", "/SaveData/serializedData/DataContainer/=?value~1#text=PoisonDart/+1/value/#text"],
+    ["Mine", "/SaveData/serializedData/DataContainer/=?value~1#text=Mine/+1/value/#text"],
+    ["Bomb", "/SaveData/serializedData/DataContainer/=?value~1#text=Bomb/+1/value/#text"],
+    ["Grenade", "/SaveData/serializedData/DataContainer/=?value~1#text=Grenade/+1/value/#text"],
+    ["Laser charge", "/SaveData/serializedData/DataContainer/=?value~1#text=LaserCharge/+1/value/#text"],
+    ["Power pack", "/SaveData/serializedData/DataContainer/=?value~1#text=PowerPack/+1/value/#text"],
+    ["Decoy", "/SaveData/serializedData/DataContainer/=?value~1#text=Decoy/+1/value/#text"],
+    ["Teleporter charge", "/SaveData/serializedData/DataContainer/=?value~1#text=TeleporterCharge/+1/value/#text"],
+    ["Rad dart", "/SaveData/serializedData/DataContainer/=?value~1#text=RadDart/+1/value/#text"],
+    ["Nail", "/SaveData/serializedData/DataContainer/=?value~1#text=Nail/+1/value/#text"],
+    ["Plasma tube", "/SaveData/serializedData/DataContainer/=?value~1#text=PlasmaTube/+1/value/#text"],
+    ["Shield charge", "/SaveData/serializedData/DataContainer/=?value~1#text=ShieldCharge/+1/value/#text"],
+    ["Scrambler charge", "/SaveData/serializedData/DataContainer/=?value~1#text=ScramblerCharge/+1/value/#text"],
+    ["Vac charge", "/SaveData/serializedData/DataContainer/=?value~1#text=VacCharge/+1/value/#text"],
+]
+
+[[sections]]
+title = "Parts"
+rows = [
+    ["Dot matrix printer", "/SaveData/serializedData/DataContainer/=?value~1#text=DotMatrixPrinter/+1/value/#text"],
+    ["ID card", "/SaveData/serializedData/DataContainer/=?value~1#text=IDCard/+1/value/#text"],
+    ["Infrared sensor", "/SaveData/serializedData/DataContainer/=?value~1#text=InfraredSensor/+1/value/#text"],
+    ["Wiring diagram", "/SaveData/serializedData/DataContainer/=?value~1#text=WiringDiagram/+1/value/#text"],
+    ["Tactical computer", "/SaveData/serializedData/DataContainer/=?value~1#text=TacticalComputer/+1/value/#text"],
+    ["Mouse ball", "/SaveData/serializedData/DataContainer/=?value~1#text=MouseBall/+1/value/#text"],
+    ["Duct tape", "/SaveData/serializedData/DataContainer/=?value~1#text=DuctTape/+1/value/#text"],
+    ["Magnifying glass", "/SaveData/serializedData/DataContainer/=?value~1#text=MagnifyingGlass/+1/value/#text"],
+    ["Drone controller", "/SaveData/serializedData/DataContainer/=?value~1#text=DroneController/+1/value/#text"],
+    ["Combustion chamber", "/SaveData/serializedData/DataContainer/=?value~1#text=CombustionChamber/+1/value/#text"],
+    ["Pleasure stimulator", "/SaveData/serializedData/DataContainer/=?value~1#text=PleasureStimulator/+1/value/#text"],
+    ["Air compressor", "/SaveData/serializedData/DataContainer/=?value~1#text=AirCompressor/+1/value/#text"],
+    ["Absorbent padding", "/SaveData/serializedData/DataContainer/=?value~1#text=AbsorbentPadding/+1/value/#text"],
+    ["Transit regulations", "/SaveData/serializedData/DataContainer/=?value~1#text=TransitRegulations/+1/value/#text"],
+    ["Rubber seal", "/SaveData/serializedData/DataContainer/=?value~1#text=RubberSeal/+1/value/#text"],
+    ["Metal tube", "/SaveData/serializedData/DataContainer/=?value~1#text=MetalTube/+1/value/#text"],
+    ["Obedience collar", "/SaveData/serializedData/DataContainer/=?value~1#text=ObedienceCollar/+1/value/#text"],
+    ["Water based lubricant", "/SaveData/serializedData/DataContainer/=?value~1#text=WaterBasedLubricant/+1/value/#text"],
+    ["Cryo fluid", "/SaveData/serializedData/DataContainer/=?value~1#text=CryoFluid/+1/value/#text"],
+    ["Cool pops", "/SaveData/serializedData/DataContainer/=?value~1#text=CoolPops/+1/value/#text"],
+    ["Form T82B", "/SaveData/serializedData/DataContainer/=?value~1#text=FormT82B/+1/value/#text"],
+    ["Roulette wheel", "/SaveData/serializedData/DataContainer/=?value~1#text=RouletteWheel/+1/value/#text"],
+    ["Handset", "/SaveData/serializedData/DataContainer/=?value~1#text=Handset/+1/value/#text"],
+    ["Atomic clock", "/SaveData/serializedData/DataContainer/=?value~1#text=AtomicClock/+1/value/#text"],
+    ["CO2 insufflator", "/SaveData/serializedData/DataContainer/=?value~1#text=CO2Insufflator/+1/value/#text"],
+    ["Ink", "/SaveData/serializedData/DataContainer/=?value~1#text=Ink/+1/value/#text"],
+    ["CNT stamp", "/SaveData/serializedData/DataContainer/=?value~1#text=CNTStamp/+1/value/#text"],
+    ["Laminator", "/SaveData/serializedData/DataContainer/=?value~1#text=Laminator/+1/value/#text"],
+]
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["Prisoners used", "/SaveData/serializedData/DataContainer/=?key=campaign.respawns/value/#text"],
+    ["Difficulty", "/SaveData/serializedData/DataContainer/=?key=campaign.difficulty/value/#text"],
+    ["Ironman", "/SaveData/serializedData/DataContainer/=?key=campaign.ironman/value/#text"],
+]
