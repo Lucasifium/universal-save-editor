@@ -2666,9 +2666,6 @@ Bring it back from Value search
 Watches the file and refines with the test chosen in Value search as soon as the game writes it again
 = Vigila el archivo y refina con la prueba elegida en Búsqueda de valores en cuanto el juego lo escribe de nuevo
 
-No luck? Try another number type, or
-= ¿Sin suerte? Prueba otro tipo de número, o
-
 The game saved, but you have unsaved changes here, so refining stopped. Revert or save them, then refine.
 = El juego guardó, pero tienes cambios sin guardar aquí, así que el refinado se detuvo. Revíertelos o guárdalos y refina.
 
@@ -30106,9 +30103,6 @@ type a name for the backup
 {0} other files (routes, tutorials, run info) are in the pack too: Tools › Open another file in this archive.
 = En el paquete hay otros {0} archivos (rutas, tutoriales, datos de la partida): Herramientas › Abrir otro archivo de este paquete.
 
-{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left.
-= {0} posiciones tienen ese número. Cámbialo en el juego (gasta o gana algo), guarda, escribe el número nuevo y pulsa Refinar. Repite hasta que queden pocas.
-
 {0} s. Big saves take a moment.
 = {0} s. Las partidas grandes tardan un poco.
 
@@ -42849,6 +42843,96 @@ These are the game's own variable names; values inside characters or other objec
 Ren'Py persistent data
 = Datos compartidos de Ren'Py
 
+All differences
+= Todas las diferencias
+
+Another save of this game has {0} named values, but it isn't the same size, so they may sit elsewhere in this one.
+= Otra partida de este juego tiene {0} valores con nombre, pero no es del mismo tamaño, así que en esta pueden estar en otro sitio.
+
+Any number
+= Cualquier número
+
+Check against which save?
+= ¿Con qué partida comprobar?
+
+Checked against {0}: {1} › {2} possible locations.
+= Comprobado con {0}: {1} › {2} posiciones posibles.
+
+Don't know the name? Tools › Compare with another save lists what changed between an older save and this one.
+= ¿No sabes el nombre? Herramientas › Comparar con otra partida muestra lo que cambió entre una partida anterior y esta.
+
+Don't use them here
+= No usarlos aquí
+
+Every place in the file is still possible. Change the value in the game, save, then refine with Increased, Decreased or Changed.
+= Todas las posiciones del archivo siguen siendo posibles. Cambia el valor en el juego, guarda y refina con Aumentó, Disminuyó o Cambió.
+
+Higher in the other save
+= Mayor en la otra partida
+
+Looks for the number in every size and as a decimal number, so you don't have to know how the game stores it
+= Busca el número en todos los tamaños y como número decimal, así no hace falta saber cómo lo guarda el juego
+
+Lower in the other save
+= Menor en la otra partida
+
+No luck? Untick Aligned or try Big-endian. A game can also keep its number multiplied or hidden: start with Unknown starting value instead, or
+= ¿Sin suerte? Desmarca Alineado o prueba Big-endian. El juego también puede guardar el número multiplicado u oculto: empieza con Valor inicial desconocido, o
+
+Nothing holds that number. Untick Aligned, try Big-endian below, or start with Unknown starting value. Some games keep a number multiplied (12.50 as 1250) or as text.
+= Ninguna posición tiene ese número. Desmarca Alineado, prueba Big-endian abajo o empieza con Valor inicial desconocido. Algunos juegos guardan el número multiplicado (12,50 como 1250) o como texto.
+
+Part of a name or a value. For numbers: =250 finds exactly 250, >100 and <5 more or less, 10..20 a range. Put a name in front to look only there: gold >100
+= Parte de un nombre o de un valor. Para números: =250 busca exactamente 250, >100 y <5 más o menos, 10..20 un intervalo. Pon un nombre delante para buscar solo ahí: gold >100
+
+Pick an older or newer save of the same game. The test above is applied to that save, and only the places that pass it are kept; this save stays open.
+= Elige una partida anterior o posterior del mismo juego. La condición de arriba se aplica a esa partida y solo quedan las posiciones que la cumplen; esta partida sigue abierta.
+
+Refine with another save…
+= Refinar con otra partida…
+
+The editor doesn't know this format, so the names are places in the file and the numbers are its best guess. Click a place to see it in the grid and name it.
+= El editor no conoce este formato, así que los nombres son posiciones del archivo y los números son una estimación. Haz clic en una posición para verla en la cuadrícula y ponerle nombre.
+
+The packed data in this file can be read, but not changed: the file has a checksum or layout of its own that the editor can't write to match, so the game would refuse it.
+= Los datos comprimidos de este archivo se pueden leer, pero no cambiar: el archivo tiene una suma de verificación o una estructura propia que el editor no puede reproducir, y el juego lo rechazaría.
+
+The two saves differ in size, so a value may sit in another place in each.
+= Las dos partidas tienen distinto tamaño, así que un valor puede estar en otra posición en cada una.
+
+These names come from another save of this game. Check that the numbers look right before you change one: some games move their data around.
+= Estos nombres vienen de otra partida de este juego. Comprueba que los números tengan sentido antes de cambiar alguno: algunos juegos mueven sus datos.
+
+This is a picture ({0}), not a save. Games often keep one next to the save it was taken for: look for a file with a similar name.
+= Esto es una imagen ({0}), no una partida. Los juegos suelen guardarla junto a la partida correspondiente: busca un archivo con un nombre parecido.
+
+This is a program or one of its libraries, not a save.
+= Esto es un programa o una de sus bibliotecas, no una partida.
+
+This is a {0} archive. Unpack it first, then open the files inside.
+= Esto es un archivo comprimido {0}. Descomprímelo primero y abre los archivos que contiene.
+
+This save is plain text. Find a number or a name you know, change it here and save; leave the lines and punctuation around it as they are.
+= Esta partida es texto sin formato. Busca un número o un nombre que conozcas, cámbialo aquí y guarda; deja como están las líneas y los signos de alrededor.
+
+Try them here
+= Probarlos aquí
+
+there is more data after this part and nothing the editor knows says where it starts, so a changed file wouldn't load
+= hay más datos después de esta parte y el editor no sabe dónde se indica su inicio, así que un archivo modificado no cargaría
+
+this file has a checksum or signature the editor can't work out, so the game would refuse a changed file
+= este archivo tiene una suma de verificación o una firma que el editor no puede calcular, así que el juego rechazaría un archivo modificado
+
+{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= {0} posiciones tienen ese número. Cámbialo en el juego (gasta o gana algo), guarda, escribe el número nuevo y pulsa Refinar. Repite hasta que queden pocas. ¿Tienes una partida anterior con otro número? Escribe ese número y pulsa Refinar con otra partida.
+
+{0} possible locations
+= {0} posiciones posibles
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= Al principio de este archivo hay un número que el editor no conoce. Si el juego rechaza la partida modificada, probablemente sea una suma de verificación: restaura la copia de seguridad.
+
 Minor
 = Menor
 
@@ -42902,4 +42986,3 @@ Naninovel
 
 Twine
 = Twine
-

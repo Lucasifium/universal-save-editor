@@ -2666,9 +2666,6 @@ Bring it back from Value search
 Watches the file and refines with the test chosen in Value search as soon as the game writes it again
 = Dosyayı izler ve oyun yeniden yazar yazmaz Değer aramasında seçilen sınamayla daraltır
 
-No luck? Try another number type, or
-= Sonuç yok mu? Başka bir sayı türü deneyin veya
-
 The game saved, but you have unsaved changes here, so refining stopped. Revert or save them, then refine.
 = Oyun kaydetti, ama burada kaydedilmemiş değişiklikleriniz var; bu yüzden daraltma durdu. Bunları geri çevirin veya kaydedin, sonra daraltın.
 
@@ -30095,9 +30092,6 @@ type a name for the backup
 {0} other files (routes, tutorials, run info) are in the pack too: Tools › Open another file in this archive.
 = Pakette {0} başka dosya daha var (rotalar, öğreticiler, oyun bilgileri): Araçlar › Bu arşivdeki başka bir dosyayı aç.
 
-{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left.
-= {0} yerde bu sayı var. Oyunda değiştirin (biraz harcayın veya kazanın), kaydedin, yeni sayıyı yazın ve Daralt'a basın. Birkaç tane kalana kadar tekrarlayın.
-
 {0} s. Big saves take a moment.
 = {0} sn. Büyük kayıtlar biraz zaman alır.
 
@@ -42688,6 +42682,96 @@ These are the game's own variable names; values inside characters or other objec
 Ren'Py persistent data
 = Ortak Ren'Py verileri
 
+All differences
+= Tüm farklar
+
+Another save of this game has {0} named values, but it isn't the same size, so they may sit elsewhere in this one.
+= Bu oyunun başka bir kaydında ad verilmiş {0} değer var, ancak boyutu aynı değil; bu kayıtta başka yerlerde olabilirler.
+
+Any number
+= Herhangi bir sayı
+
+Check against which save?
+= Hangi kayıtla karşılaştırılsın?
+
+Checked against {0}: {1} › {2} possible locations.
+= {0} ile karşılaştırıldı: {1} › {2} olası yer.
+
+Don't know the name? Tools › Compare with another save lists what changed between an older save and this one.
+= Adını bilmiyor musunuz? Araçlar › Başka bir kayıtla karşılaştır, daha eski bir kayıtla bu kayıt arasında nelerin değiştiğini listeler.
+
+Don't use them here
+= Burada kullanma
+
+Every place in the file is still possible. Change the value in the game, save, then refine with Increased, Decreased or Changed.
+= Dosyadaki her yer hâlâ olası. Değeri oyunda değiştirin, kaydedin, sonra Arttı, Azaldı veya Değişti ile daraltın.
+
+Higher in the other save
+= Diğer kayıtta daha yüksek
+
+Looks for the number in every size and as a decimal number, so you don't have to know how the game stores it
+= Sayıyı her boyutta ve ondalık sayı olarak arar; oyunun onu nasıl sakladığını bilmeniz gerekmez
+
+Lower in the other save
+= Diğer kayıtta daha düşük
+
+No luck? Untick Aligned or try Big-endian. A game can also keep its number multiplied or hidden: start with Unknown starting value instead, or
+= Sonuç yok mu? Hizalı işaretini kaldırın veya Big-endian deneyin. Oyun sayıyı çarpılmış ya da gizlenmiş olarak da saklayabilir: Bilinmeyen başlangıç değeri ile başlayın veya
+
+Nothing holds that number. Untick Aligned, try Big-endian below, or start with Unknown starting value. Some games keep a number multiplied (12.50 as 1250) or as text.
+= Bu sayı hiçbir yerde yok. Hizalı işaretini kaldırın, aşağıdan Big-endian deneyin veya Bilinmeyen başlangıç değeri ile başlayın. Bazı oyunlar sayıyı çarpılmış (12,50 yerine 1250) veya metin olarak saklar.
+
+Part of a name or a value. For numbers: =250 finds exactly 250, >100 and <5 more or less, 10..20 a range. Put a name in front to look only there: gold >100
+= Bir adın veya değerin parçası. Sayılar için: =250 tam 250'yi, >100 ve <5 daha büyüğü veya küçüğü, 10..20 bir aralığı bulur. Yalnızca orada aramak için başına bir ad yazın: gold >100
+
+Pick an older or newer save of the same game. The test above is applied to that save, and only the places that pass it are kept; this save stays open.
+= Aynı oyunun daha eski veya daha yeni bir kaydını seçin. Yukarıdaki koşul o kayda uygulanır ve yalnızca koşulu sağlayan yerler kalır; bu kayıt açık kalır.
+
+Refine with another save…
+= Başka bir kayıtla daralt…
+
+The editor doesn't know this format, so the names are places in the file and the numbers are its best guess. Click a place to see it in the grid and name it.
+= Düzenleyici bu biçimi tanımıyor; bu yüzden adlar dosyadaki yerlerdir, sayılar ise tahmindir. Bir yeri ızgarada görmek ve adlandırmak için tıklayın.
+
+The packed data in this file can be read, but not changed: the file has a checksum or layout of its own that the editor can't write to match, so the game would refuse it.
+= Bu dosyadaki sıkıştırılmış veriler okunabilir ama değiştirilemez: dosyanın, düzenleyicinin yeniden oluşturamadığı kendine özgü bir sağlama toplamı veya yapısı var; oyun onu reddeder.
+
+The two saves differ in size, so a value may sit in another place in each.
+= İki kaydın boyutu farklı; bir değer her birinde başka bir yerde olabilir.
+
+These names come from another save of this game. Check that the numbers look right before you change one: some games move their data around.
+= Bu adlar bu oyunun başka bir kaydından geliyor. Birini değiştirmeden önce sayıların doğru göründüğünü kontrol edin: bazı oyunlar verilerinin yerini değiştirir.
+
+This is a picture ({0}), not a save. Games often keep one next to the save it was taken for: look for a file with a similar name.
+= Bu bir resim ({0}), kayıt değil. Oyunlar resmi çoğu zaman ait olduğu kaydın yanında tutar: benzer adlı bir dosya arayın.
+
+This is a program or one of its libraries, not a save.
+= Bu bir program veya kitaplıklarından biri, kayıt değil.
+
+This is a {0} archive. Unpack it first, then open the files inside.
+= Bu bir {0} arşivi. Önce arşivi açın, sonra içindeki dosyaları açın.
+
+This save is plain text. Find a number or a name you know, change it here and save; leave the lines and punctuation around it as they are.
+= Bu kayıt düz metin. Bildiğiniz bir sayıyı veya adı bulun, burada değiştirip kaydedin; çevresindeki satırları ve noktalama işaretlerini olduğu gibi bırakın.
+
+Try them here
+= Burada dene
+
+there is more data after this part and nothing the editor knows says where it starts, so a changed file wouldn't load
+= bu bölümden sonra başka veriler var ve düzenleyici başlangıçlarının nerede yazıldığını bilmiyor; değiştirilen dosya yüklenmez
+
+this file has a checksum or signature the editor can't work out, so the game would refuse a changed file
+= bu dosyada düzenleyicinin hesaplayamadığı bir sağlama toplamı veya imza var; oyun değiştirilen dosyayı reddeder
+
+{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= {0} yerde bu sayı var. Oyunda değiştirin (biraz harcayın veya kazanın), kaydedin, yeni sayıyı yazın ve Daralt'a basın. Birkaç tane kalana kadar tekrarlayın. Başka bir sayının olduğu eski bir kaydınız mı var? O sayıyı yazın ve Başka bir kayıtla daralt'a basın.
+
+{0} possible locations
+= {0} olası yer
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= Bu dosyanın başında düzenleyicinin tanımadığı bir sayı var. Oyun değiştirilen kaydı reddederse bu sayı büyük olasılıkla bir sağlama toplamıdır: yedeği geri yükleyin.
+
 Minor
 = Küçük
 
@@ -42741,4 +42825,3 @@ Naninovel
 
 Twine
 = Twine
-

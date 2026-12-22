@@ -2655,7 +2655,7 @@ Add names from a file someone shared (exported names or a template)
 = Namen aus einer geteilten Datei hinzufügen (exportierte Namen oder eine Vorlage)
 
 Find a value, step by step
-= Einen Wert finden, Schritt für Schritt
+= Wert finden, Schritt für Schritt
 
 Hide
 = Ausblenden
@@ -2665,9 +2665,6 @@ Bring it back from Value search
 
 Watches the file and refines with the test chosen in Value search as soon as the game writes it again
 = Überwacht die Datei und verfeinert mit dem in der Wertsuche gewählten Test, sobald das Spiel sie erneut schreibt
-
-No luck? Try another number type, or
-= Kein Erfolg? Anderen Zahlentyp versuchen, oder
 
 The game saved, but you have unsaved changes here, so refining stopped. Revert or save them, then refine.
 = Das Spiel hat gespeichert, aber hier gibt es ungespeicherte Änderungen, daher wurde das Verfeinern gestoppt. Zurücksetzen oder speichern, dann verfeinern.
@@ -30101,9 +30098,6 @@ type a name for the backup
 {0} other files (routes, tutorials, run info) are in the pack too: Tools › Open another file in this archive.
 = {0} weitere Dateien (Routen, Tutorials, Laufinfos) liegen ebenfalls im Paket: Werkzeuge › Weitere Datei in diesem Archiv öffnen.
 
-{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left.
-= {0} Stellen enthalten diese Zahl. Ändern Sie sie im Spiel (etwas ausgeben oder verdienen), speichern Sie, geben Sie die neue Zahl ein und klicken Sie auf Verfeinern. Wiederholen Sie das, bis nur noch wenige übrig sind.
-
 {0} s. Big saves take a moment.
 = {0} s. Große Spielstände brauchen einen Moment.
 
@@ -42850,6 +42844,96 @@ These are the game's own variable names; values inside characters or other objec
 Ren'Py persistent data
 = Gemeinsame Ren'Py-Daten
 
+All differences
+= Alle Unterschiede
+
+Another save of this game has {0} named values, but it isn't the same size, so they may sit elsewhere in this one.
+= Ein anderer Spielstand dieses Spiels hat {0} benannte Werte, ist aber nicht gleich groß. In diesem hier können sie also an anderer Stelle stehen.
+
+Any number
+= Beliebige Zahl
+
+Check against which save?
+= Mit welchem Spielstand abgleichen?
+
+Checked against {0}: {1} › {2} possible locations.
+= Abgeglichen mit {0}: {1} › {2} mögliche Stellen.
+
+Don't know the name? Tools › Compare with another save lists what changed between an older save and this one.
+= Name unbekannt? Werkzeuge › Mit anderem Spielstand vergleichen listet auf, was sich zwischen einem älteren Spielstand und diesem geändert hat.
+
+Don't use them here
+= Hier nicht verwenden
+
+Every place in the file is still possible. Change the value in the game, save, then refine with Increased, Decreased or Changed.
+= Noch kommt jede Stelle der Datei infrage. Ändern Sie den Wert im Spiel, speichern Sie und verfeinern Sie dann mit Erhöht, Verringert oder Geändert.
+
+Higher in the other save
+= Höher im anderen Spielstand
+
+Looks for the number in every size and as a decimal number, so you don't have to know how the game stores it
+= Sucht die Zahl in jeder Größe und als Kommazahl. Sie müssen also nicht wissen, wie das Spiel sie speichert
+
+Lower in the other save
+= Niedriger im anderen Spielstand
+
+No luck? Untick Aligned or try Big-endian. A game can also keep its number multiplied or hidden: start with Unknown starting value instead, or
+= Kein Erfolg? Ausgerichtet abwählen oder Big-Endian versuchen. Manche Spiele speichern die Zahl multipliziert oder versteckt: Dann mit Unbekannter Startwert beginnen, oder
+
+Nothing holds that number. Untick Aligned, try Big-endian below, or start with Unknown starting value. Some games keep a number multiplied (12.50 as 1250) or as text.
+= Diese Zahl steht nirgends. Ausgerichtet abwählen, unten Big-Endian versuchen oder mit Unbekannter Startwert beginnen. Manche Spiele speichern Zahlen multipliziert (12,50 als 1250) oder als Text.
+
+Part of a name or a value. For numbers: =250 finds exactly 250, >100 and <5 more or less, 10..20 a range. Put a name in front to look only there: gold >100
+= Teil eines Namens oder Werts. Für Zahlen: =250 findet genau 250, >100 und <5 mehr oder weniger, 10..20 einen Bereich. Mit einem Namen davor wird nur dort gesucht: gold >100
+
+Pick an older or newer save of the same game. The test above is applied to that save, and only the places that pass it are kept; this save stays open.
+= Wählen Sie einen älteren oder neueren Spielstand desselben Spiels. Die Bedingung oben wird auf ihn angewendet, und nur passende Stellen bleiben übrig. Dieser Spielstand bleibt geöffnet.
+
+Refine with another save…
+= Mit anderem Spielstand verfeinern…
+
+The editor doesn't know this format, so the names are places in the file and the numbers are its best guess. Click a place to see it in the grid and name it.
+= Der Editor kennt dieses Format nicht. Die Namen sind deshalb Stellen in der Datei, und die Zahlen sind geschätzt. Klicken Sie auf eine Stelle, um sie im Raster zu sehen und zu benennen.
+
+The packed data in this file can be read, but not changed: the file has a checksum or layout of its own that the editor can't write to match, so the game would refuse it.
+= Die gepackten Daten in dieser Datei lassen sich lesen, aber nicht ändern: Die Datei hat eine eigene Prüfsumme oder einen Aufbau, den der Editor nicht passend schreiben kann. Das Spiel würde sie ablehnen.
+
+The two saves differ in size, so a value may sit in another place in each.
+= Die beiden Spielstände sind unterschiedlich groß. Ein Wert kann daher in jedem an anderer Stelle stehen.
+
+These names come from another save of this game. Check that the numbers look right before you change one: some games move their data around.
+= Diese Namen stammen aus einem anderen Spielstand dieses Spiels. Prüfen Sie vor einer Änderung, ob die Zahlen stimmen: Manche Spiele verschieben ihre Daten.
+
+This is a picture ({0}), not a save. Games often keep one next to the save it was taken for: look for a file with a similar name.
+= Das ist ein Bild ({0}), kein Spielstand. Spiele legen es oft neben den passenden Spielstand: Suchen Sie nach einer Datei mit ähnlichem Namen.
+
+This is a program or one of its libraries, not a save.
+= Das ist ein Programm oder eine Programmbibliothek, kein Spielstand.
+
+This is a {0} archive. Unpack it first, then open the files inside.
+= Das ist ein {0}-Archiv. Entpacken Sie es zuerst und öffnen Sie dann die Dateien darin.
+
+This save is plain text. Find a number or a name you know, change it here and save; leave the lines and punctuation around it as they are.
+= Dieser Spielstand ist reiner Text. Suchen Sie eine bekannte Zahl oder einen Namen, ändern Sie ihn hier und speichern Sie. Die Zeilen und Satzzeichen drumherum bleiben, wie sie sind.
+
+Try them here
+= Hier ausprobieren
+
+there is more data after this part and nothing the editor knows says where it starts, so a changed file wouldn't load
+= nach diesem Teil folgen weitere Daten, und der Editor weiß nicht, wo deren Anfang vermerkt ist; eine geänderte Datei würde nicht laden
+
+this file has a checksum or signature the editor can't work out, so the game would refuse a changed file
+= diese Datei hat eine Prüfsumme oder Signatur, die der Editor nicht berechnen kann; das Spiel würde eine geänderte Datei ablehnen
+
+{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= {0} Stellen enthalten diese Zahl. Ändern Sie sie im Spiel (etwas ausgeben oder verdienen), speichern Sie, geben Sie die neue Zahl ein und klicken Sie auf Verfeinern. Wiederholen Sie das, bis nur noch wenige übrig sind. Haben Sie einen älteren Spielstand mit einer anderen Zahl? Geben Sie diese ein und klicken Sie auf Mit anderem Spielstand verfeinern.
+
+{0} possible locations
+= {0} mögliche Stellen
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= Am Anfang dieser Datei steht eine Zahl, die der Editor nicht kennt. Lehnt das Spiel den geänderten Spielstand ab, ist sie wahrscheinlich eine Prüfsumme: Stellen Sie dann die Sicherung wieder her.
+
 Minor
 = Kleine
 
@@ -42903,4 +42987,3 @@ Naninovel
 
 Twine
 = Twine
-

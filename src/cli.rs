@@ -145,6 +145,7 @@ fn patch(a: &Args) -> Result<(), String> {
     };
     let inner = d.layers.iter().rev().find_map(|l| match l {
         formats::Layer::ZipEntry { name, .. } | formats::Layer::Copeck { name, .. } => Some(name.clone()),
+        formats::Layer::Packed(p) => p.entry().map(str::to_string),
         formats::Layer::Ps2Card { file, .. } => Some(file.name.clone()),
         formats::Layer::PsSave { name, .. } => Some(name.clone()),
         _ => None,
@@ -309,9 +310,11 @@ fn go(cmd: &str, args: &[String]) -> Result<(), String> {
         "checksum" => {
             let f = a.pos.first().ok_or("usage: checksum <save> [<n>|off]")?;
             let (path, _, d) = open(f, &a)?;
-            let Content::Binary(b) = &d.content else {
+            if !matches!(d.content, Content::Binary(_)) {
                 return Err(format!("{f}: the editor already reads this file ({}); its checksums are handled", formats::describe(&d.layers, &d.content)));
-            };
+            }
+            let b = &formats::with_sums(&d.layers, &d.content)?;
+            let fixed = |s: &crate::fmt::sumfind::Sum| d.layers.iter().any(|l| matches!(l, formats::Layer::Sum(x) if x == s));
             let others: Vec<Vec<u8>> = crate::backups::list(&path).into_iter().filter(|v| v.size as usize == b.len()).take(8).filter_map(|v| std::fs::read(&v.path).ok()).collect();
             let hits = crate::fmt::sumfind::find(b, &others);
             match a.pos.get(1).map(String::as_str) {
@@ -326,7 +329,7 @@ fn go(cmd: &str, args: &[String]) -> Result<(), String> {
                 }
                 None if a.json => println!("{}", serde_json::to_string_pretty(&hits.iter().map(|h| h.describe()).collect::<Vec<_>>()).unwrap()),
                 None if hits.is_empty() => println!("{f}: no known checksum at the start or end of the file"),
-                None => hits.iter().enumerate().for_each(|(i, h)| println!("{:>3}  {}", i + 1, h.describe())),
+                None => hits.iter().enumerate().for_each(|(i, h)| println!("{:>3}  {}{}", i + 1, h.describe(), if fixed(h) { "  (written again on every save)" } else { "" })),
             }
         }
         "steamid" => {

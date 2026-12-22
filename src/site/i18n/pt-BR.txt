@@ -234,8 +234,8 @@ It lists the games whose saves are on your computer, newest first. It also looks
 If the game or a cloud sync changes a save after you open it, the editor asks before writing over it.
 = Se o jogo ou uma sincronização na nuvem mudar um save depois que você o abrir, o editor pergunta antes de sobrescrevê-lo.
 
-For games without a screen, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down.
-= Para jogos sem tela própria, a busca de valores encontra um número que você conhece, como seu ouro, ou um que não conhece, como uma barra de vida: salve, jogue, salve de novo e fique com o que subiu ou desceu.
+For games without a screen, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down. An older save can narrow the results too.
+= Para jogos sem tela própria, a busca de valores encontra um número que você conhece, como seu ouro, ou um que não conhece, como uma barra de vida: salve, jogue, salve de novo e fique com o que subiu ou desceu. Um save mais antigo também ajuda a reduzir os resultados.
 
 You can name the values you found and use those names for every save of that game, or share them with others as a small template file.
 = Você pode dar nome aos valores que encontrou e usar esses nomes em todo save daquele jogo, ou compartilhá-los como um pequeno arquivo de modelo.
