@@ -2,8 +2,9 @@
 //! (vitals, skills and inventory). Values are found by name and left out when a save
 //! doesn't have them.
 
-use crate::i18n::{tr, trf};
-use super::{columns, fact, fmt_num, hero, panel, tabs, GameCtx};
+use crate::i18n::{tr, trf, tx};
+use super::{cell_grid, columns, fact, fmt_num, hero, panel, select, selection, tabs, Cell, GameCtx};
+use crate::fmt::valheim;
 use crate::json_view::pointer_escape;
 use crate::widgets::ListBox;
 use eframe::egui::{self, Color32, RichText, Ui};
@@ -161,9 +162,6 @@ pub fn valheim(ui: &mut Ui, cx: &mut GameCtx) {
     if let Some(v) = cx.int("/Character/Profile version") {
         sub.push(crate::i18n::trf("profile version {0}", &[&v]));
     }
-    if let Some(gp) = cx.text("/Vitals/Guardian power").filter(|s| !s.is_empty()) {
-        sub.push(gp.trim_start_matches("GP_").to_string());
-    }
     let items = keys(cx, "/Inventory");
     let coins: Vec<String> = items.iter().filter(|k| *k == "Coins" || k.starts_with("Coins (")).map(|k| join(&join("/Inventory", k), "Stack")).collect();
     hero(ui, accent, &name, &sub.join("  \u{00B7}  "), |ui| {
@@ -190,12 +188,16 @@ pub fn valheim(ui: &mut Ui, cx: &mut GameCtx) {
                 egui::Grid::new("vh_vitals").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
                     cx.grid_row(ui, "Health", "/Vitals/Health", 90.0);
                     cx.grid_row(ui, "Stamina", "/Vitals/Stamina", 90.0);
+                    cx.grid_row(ui, "Forsaken power", "/Vitals/Guardian power", 160.0);
+                    for k in [tx("Hair"), tx("Beard"), tx("Body")] {
+                        cx.grid_row(ui, k, &join("/Looks", k), 160.0);
+                    }
                 });
                 if let Some(m) = cx.num("/Vitals/Max health") {
                     ui.label(trf("Max health {0}", &[&(fmt_num(m))]));
                 }
                 if let Some(Value::Array(f)) = cx.get("/Vitals/Foods eaten") {
-                    let f: Vec<&str> = f.iter().filter_map(Value::as_str).collect();
+                    let f: Vec<String> = f.iter().filter_map(Value::as_str).map(valheim_short).collect();
                     if !f.is_empty() {
                         ui.label(trf("Foods: {0}", &[&(f.join(", "))]));
                     }
@@ -218,7 +220,8 @@ pub fn valheim(ui: &mut Ui, cx: &mut GameCtx) {
             });
         }
     });
-    let skills = keys(cx, "/Skills");
+    let mut skills = keys(cx, "/Skills");
+    skills.sort_by_key(|k| crate::i18n::tr_any(k).to_lowercase());
     if !skills.is_empty() {
         panel(ui, "Skills", |ui| {
             columns(ui, 300.0, skills.len(), |ui, i| {
@@ -229,40 +232,166 @@ pub fn valheim(ui: &mut Ui, cx: &mut GameCtx) {
         });
     }
     valheim_unlocks(ui, cx);
+    valheim_inventory(ui, cx, accent);
+}
+
+/// The name the game shows for an item of the inventory list: "SwordIron (2)" is "Iron Sword".
+fn valheim_name(key: &str) -> String {
+    let prefab = key.split(" (").next().unwrap_or(key);
+    valheim::item(prefab).map_or_else(|| key.to_string(), |i| i.name.clone())
+}
+
+/// The same without the internal name that tells two items of one name apart.
+fn valheim_short(key: &str) -> String {
+    let name = valheim_name(key);
+    name.split_once(" (").map_or(name.clone(), |(n, _)| n.to_string())
+}
+
+/// The inventory grid, and the details of the slot clicked last.
+fn valheim_inventory(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
+    let slots = keys(cx, "/New items");
+    if slots.is_empty() {
+        return;
+    }
+    let held: Vec<(String, String)> = keys(cx, "/Inventory").into_iter().map(|k| (cx.text(&join(&join("/Inventory", &k), "Slot")).unwrap_or_default(), k)).collect();
+    let item_in = |slot: &str| held.iter().find(|h| h.0 == slot).map(|h| h.1.clone());
+    let put = |cx: &GameCtx, slot: &str| cx.text(&format!("/New items/{slot}/Item")).unwrap_or_default();
     panel(ui, "Inventory", |ui| {
-        if items.is_empty() {
-            ui.weak(tr("The inventory is empty."));
-            return;
-        }
-        let q = filter(ui, "vh_inv", tr("Type to filter…"));
-        let narrow = ui.available_width() < 560.0;
-        egui::Grid::new("vh_inv_grid").num_columns(if narrow { 3 } else { 5 }).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
-            ui.strong(tr("Item"));
-            ui.strong(tr("Stack"));
-            ui.strong(tr("Quality"));
-            if !narrow {
-                ui.strong(tr("Durability"));
-                ui.strong(tr("Slot"));
-            }
-            ui.end_row();
-            for k in items.iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)) {
-                let base = join("/Inventory", k);
-                let equipped = cx.flag(&join(&base, "Equipped"));
-                let label = if equipped { trf("{0} (equipped)", &[&k]) } else { k.clone() };
-                let c = if cx.modified(&join(&base, "Stack")) || cx.modified(&join(&base, "Quality")) { crate::theme::fg(ui, crate::theme::MODIFIED) } else { ui.visuals().text_color() };
-                ui.label(RichText::new(label).color(c));
-                cx.compact(ui, &join(&base, "Stack"), 70.0);
-                cx.compact(ui, &join(&base, "Quality"), 50.0);
-                if !narrow {
-                    cx.compact(ui, &join(&base, "Durability"), 80.0);
-                    ui.weak(cx.text(&join(&base, "Slot")).unwrap_or_default());
+        let cells: Vec<Cell> = slots
+            .iter()
+            .map(|s| {
+                let base = format!("/New items/{s}");
+                let new = put(cx, s);
+                if valheim::item_named(&new).is_some() {
+                    return Cell { title: valheim_short(&new), count: cx.int(&join(&base, "Stack")), empty: false, modified: true, tint: None };
                 }
-                ui.end_row();
-            }
-        });
+                match item_in(s).filter(|_| new != valheim::REMOVE) {
+                    Some(k) => {
+                        let p = join("/Inventory", &k);
+                        Cell { title: valheim_short(&k), count: cx.int(&join(&p, "Stack")), empty: false, modified: cx.modified(&p), tint: None }
+                    }
+                    None => Cell { title: String::new(), count: None, empty: true, modified: cx.modified(&base), tint: None },
+                }
+            })
+            .collect();
+        let mut sel = selection(ui, "vh_inv");
+        if let Some(i) = cell_grid(ui, &cells, valheim::COLUMNS, sel, accent) {
+            sel = if sel == Some(i) { None } else { Some(i) };
+            select(ui, "vh_inv", sel);
+        }
         ui.add_space(4.0);
-        super::crafting::button(super::Game::Valheim, ui, cx);
-        ui.weak(tr("Items are shown by their prefab name. Each item has its own top stack size and quality in the game; going past them may be undone when it loads."));
+        match sel.and_then(|i| slots.get(i)) {
+            Some(s) => valheim_slot(ui, cx, s, item_in(s)),
+            None => drop(ui.weak(tr("Click a slot to change it. An empty slot can be given an item."))),
+        }
+    });
+    super::crafting::button(super::Game::Valheim, ui, cx);
+    // Items that stay, with the game's facts about each.
+    let kept: Vec<(String, &valheim::Item)> = held
+        .iter()
+        .filter(|(slot, _)| put(cx, slot) == valheim::KEEP)
+        .filter_map(|(_, k)| Some((join("/Inventory", k), valheim::item(k.split(" (").next()?)?)))
+        .collect();
+    let worn: Vec<(String, f64)> = kept
+        .iter()
+        .filter(|(_, i)| i.wears())
+        .filter_map(|(p, i)| Some((join(p, "Durability"), i.full(cx.int(&join(p, "Quality"))?))))
+        .filter(|(p, full)| cx.num(p).is_some_and(|d| d < *full))
+        .collect();
+    if super::quick_action(ui, tr("Repair all items"), tr("Sets every tool, weapon, shield and armour piece in the inventory to the full durability of its quality."), !worn.is_empty(), tr("Nothing is damaged.")) {
+        worn.into_iter().for_each(|(p, full)| cx.set(&p, Value::from(full)));
+    }
+    let low: Vec<(String, &valheim::Item)> = kept.into_iter().filter(|(p, i)| i.wears() && cx.can_edit(&join(p, "Quality")) && cx.int(&join(p, "Quality")).is_some_and(|q| q < i.quality)).collect();
+    if super::quick_action(ui, tr("Upgrade all gear"), tr("Raises every tool, weapon, shield and armour piece in the inventory to its highest quality and repairs it."), !low.is_empty(), tr("All gear is at its highest quality.")) {
+        for (p, i) in low {
+            cx.set(&join(&p, "Quality"), i.quality.into());
+            if i.wears() {
+                cx.set(&join(&p, "Durability"), Value::from(i.full(i.quality)));
+            }
+        }
+    }
+}
+
+/// One slot: the item in it with its numbers, or a list to pick one from.
+fn valheim_slot(ui: &mut Ui, cx: &mut GameCtx, slot: &str, held: Option<String>) {
+    let base = format!("/New items/{slot}");
+    let at = |k: &str| join(&base, k);
+    let new = cx.text(&at("Item")).unwrap_or_default();
+    let picked = valheim::item_named(&new);
+    let old = held.as_ref().filter(|_| picked.is_none() && new != valheim::REMOVE).map(|k| join("/Inventory", k));
+    let (x, y) = slot.split_once(',').and_then(|(x, y)| Some((x.parse::<u32>().ok()?, y.parse::<u32>().ok()?))).unwrap_or_default();
+    ui.label(RichText::new(trf("Row {0}, column {1}", &[&(y + 1), &(x + 1)])).strong());
+    let boxes = 160.0;
+    egui::Grid::new("vh_slot").num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
+        cx.label(ui, "Item", &at("Item"));
+        let shown = match (&old, picked) {
+            (Some(p), _) => {
+                let name = held.as_deref().map(valheim_name).unwrap_or_default();
+                if cx.flag(&join(p, "Equipped")) { trf("{0} (equipped)", &[&name]) } else { name }
+            }
+            (_, Some(i)) => i.name.clone(),
+            _ => tr(valheim::EMPTY).to_string(),
+        };
+        let names = cx.tree.and_then(|t| t.choices(&at("Item"))).unwrap_or_default();
+        let from = names.iter().position(|n| n != valheim::EMPTY && n != valheim::KEEP && n != valheim::REMOVE).unwrap_or(0);
+        if let Some(v) = crate::widgets::choice_editor_named(ui, "vh_item", &shown, &names[from..], 260.0, tr("Item")) {
+            cx.set(&at("Item"), v);
+            cx.set(&at("Stack"), 1.into());
+            cx.set(&at("Quality"), 1.into());
+        }
+        ui.end_row();
+        let mut rows: Vec<(&str, String, i64)> = vec![];
+        match (&old, picked) {
+            (Some(p), _) => {
+                let info = held.as_deref().and_then(|k| valheim::item(k.split(" (").next()?));
+                rows.push(("Stack", join(p, "Stack"), info.map_or(0, |i| i.stack)));
+                if info.map_or(true, |i| i.quality > 1) {
+                    rows.push(("Quality", join(p, "Quality"), info.map_or(0, |i| i.quality)));
+                }
+                if info.map_or(true, |i| i.wears()) {
+                    rows.push(("Durability", join(p, "Durability"), 0));
+                }
+            }
+            (_, Some(i)) => {
+                rows.push(("Stack", at("Stack"), i.stack));
+                if i.quality > 1 {
+                    rows.push(("Quality", at("Quality"), i.quality));
+                }
+            }
+            _ => {}
+        }
+        for (label, p, top) in rows {
+            let before = cx.edits.len();
+            if top > 1 {
+                cx.label(ui, label, &p);
+                ui.horizontal(|ui| {
+                    cx.editor_named(ui, &p, boxes, crate::i18n::tr_any(label));
+                    if picked.is_some() {
+                        ui.weak(trf("up to {0}", &[&top]));
+                    }
+                });
+                ui.end_row();
+            } else {
+                cx.grid_row(ui, label, &p, boxes);
+            }
+            // A new item's boxes take any number: held to what the item allows.
+            for e in &mut cx.edits[before..] {
+                if picked.is_some() && e.0 == p {
+                    e.1 = e.1.as_i64().unwrap_or(1).clamp(1, top.max(1)).into();
+                }
+            }
+        }
+    });
+    ui.add_space(4.0);
+    ui.horizontal(|ui| {
+        if old.is_some() && ui.button(tr("Remove item")).clicked() {
+            cx.set(&at("Item"), valheim::REMOVE.into());
+        }
+        if old.is_none() && new != valheim::EMPTY && ui.button(tr("Undo this slot")).clicked() {
+            cx.set(&at("Item"), cx.baseline.pointer(&at("Item")).cloned().unwrap_or_default());
+            cx.set(&at("Stack"), 1.into());
+            cx.set(&at("Quality"), 1.into());
+        }
     });
 }
 
@@ -278,12 +407,14 @@ fn valheim_unlocks(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     panel(ui, "Unlocks", |ui| {
-        egui::Grid::new("vh_unlocks").num_columns(3).spacing([14.0, 4.0]).show(ui, |ui| {
+        egui::Grid::new("vh_unlocks").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
             for (title, key, known) in &rows {
                 let base = join("/Unlock", key);
                 let Some(missing) = cx.int(&join(&base, "Missing")) else { continue };
-                ui.label(&**title); // i18n-ok: already translated
-                ui.label(trf("{0} known, {1} not yet", &[&cx.int(&join("/Progress", known)).unwrap_or(0), &missing]));
+                ui.vertical(|ui| {
+                    ui.label(&**title); // i18n-ok: already translated
+                    ui.weak(trf("{0} known, {1} not yet", &[&cx.int(&join("/Progress", known)).unwrap_or(0), &missing]));
+                });
                 if missing > 0 {
                     cx.editor_named(ui, &join(&base, "All"), 120.0, title);
                 }
@@ -306,6 +437,115 @@ fn valheim_unlocks(ui: &mut Ui, cx: &mut GameCtx) {
         }
         ui.weak(tr("Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are."));
     });
+}
+
+/// Subnautica's `scene-objects.bin`: the player.
+pub fn subnautica(ui: &mut Ui, cx: &mut GameCtx) {
+    let accent = Color32::from_rgb(40, 160, 190);
+    let bag = keys(cx, "/Inventory");
+    let title = cx.text("/Game").unwrap_or_default();
+    hero(ui, accent, &title, &trf("{0} items carried", &[&bag.len()]), |ui| {
+        for k in [tx("Health"), tx("Food"), tx("Water"), tx("Oxygen")] {
+            cx.tile(ui, k, &join("/Player", k), accent);
+        }
+    });
+    let batteries = keys(cx, "/Batteries");
+    if !batteries.is_empty() {
+        panel(ui, "Batteries", |ui| {
+            let names: Vec<String> = batteries.iter().map(|k| cx.text(&format!("/Batteries/{k}/In")).unwrap_or_default()).collect();
+            let rows: Vec<(&str, String, f32)> = batteries.iter().zip(&names).map(|(k, n)| (n.as_str(), format!("/Batteries/{k}/Charge"), 90.0)).collect();
+            cx.value_grid(ui, "sn_batteries", &rows);
+        });
+        let low: Vec<(String, i64)> = batteries
+            .iter()
+            .filter_map(|k| Some((format!("/Batteries/{k}/Charge"), cx.int(&format!("/Batteries/{k}/Capacity"))?)))
+            .filter(|(p, full)| cx.num(p).is_some_and(|n| n < *full as f64))
+            .collect();
+        if super::quick_action(ui, tr("Charge all batteries"), tr("Fills the battery in every tool you carry."), !low.is_empty(), tr("Every battery is full.")) {
+            low.into_iter().for_each(|(p, full)| cx.set(&p, Value::from(full as f64)));
+        }
+    }
+    subnautica_bag(ui, cx, &bag);
+    subnautica_blueprints(ui, cx);
+}
+
+/// What the player carries: a material can be turned into another, and free cells take new ones.
+fn subnautica_bag(ui: &mut Ui, cx: &mut GameCtx, bag: &[String]) {
+    use crate::fmt::subnautica::{CELLS, EMPTY};
+    let first_game = cx.text("/Game").is_some_and(|g| g == "Subnautica");
+    let cells: Vec<String> = keys(cx, "/New items").iter().map(|k| join("/New items", k)).collect();
+    let (used, open): (Vec<String>, Vec<String>) = cells.iter().cloned().partition(|p| cx.text(p).is_some_and(|t| t != EMPTY));
+    panel(ui, "Inventory", |ui| {
+        let sized = cx.get("/Free cells").is_some();
+        if sized {
+            ui.label(trf("{0} of {1} cells free", &[&open.len(), &CELLS]));
+        }
+        if let Some(first) = cells.first() {
+            let names = cx.tree.and_then(|t| t.choices(first)).unwrap_or_default();
+            let id = ui.id().with("sn_add");
+            let picked = ui.data(|d| d.get_temp::<String>(id)).unwrap_or_else(|| "Titanium".into());
+            ui.horizontal_wrapped(|ui| {
+                if let Some(Value::String(v)) = crate::widgets::choice_editor_named(ui, "sn_add", &picked, names.get(1..).unwrap_or_default(), 200.0, tr("Item")) {
+                    ui.data_mut(|d| d.insert_temp(id, v));
+                }
+                ui.add_enabled_ui(!open.is_empty(), |ui| {
+                    if ui.button(tr("Add one")).clicked() {
+                        cx.set(&open[0], picked.clone().into());
+                    }
+                    if ui.button(tr("Fill the free cells")).clicked() {
+                        open.iter().for_each(|p| cx.set(p, picked.clone().into()));
+                    }
+                });
+            });
+        } else if first_game && !sized {
+            ui.weak(tr("Items can't be added here: the size of something you carry isn't known."));
+        }
+        ui.add_space(4.0);
+        let held: Vec<String> = bag.iter().map(|k| format!("/Inventory/{k}/Item")).chain(used).collect();
+        egui::ScrollArea::vertical().show_list(ui, "sn_bag", 420.0, |ui| {
+            columns(ui, 240.0, held.len(), |ui, i| {
+                if cx.can_edit(&held[i]) {
+                    cx.editor_named(ui, &held[i], 220.0, tr("Item"));
+                } else {
+                    ui.label(crate::i18n::tr_any(&cx.text(&held[i]).unwrap_or_default()));
+                }
+            });
+        });
+        if first_game {
+            ui.weak(tr("Materials and supplies can be changed into each other. Tools, equipment and anything tied to the story stay as they are."));
+        }
+    });
+}
+
+fn subnautica_blueprints(ui: &mut Ui, cx: &mut GameCtx) {
+    use crate::fmt::subnautica::LEARNED;
+    let names = keys(cx, "/Blueprints");
+    if names.is_empty() {
+        return;
+    }
+    let knows = |cx: &GameCtx, n: &str| cx.text(&join("/Blueprints", n)).is_some_and(|t| t == LEARNED);
+    let left: Vec<String> = names.iter().filter(|n| !knows(cx, n)).cloned().collect();
+    panel(ui, "Blueprints", |ui| {
+        ui.label(trf("{0} of {1} learned", &[&(names.len() - left.len()), &names.len()]));
+        let query = filter(ui, "sn_blueprints", tr("Filter blueprints…"));
+        let shown: Vec<&String> = names.iter().filter(|n| query.is_empty() || n.to_lowercase().contains(&query)).collect();
+        egui::ScrollArea::vertical().show_list(ui, "sn_blueprint_list", 360.0, |ui| {
+            columns(ui, 260.0, shown.len(), |ui, i| {
+                let p = join("/Blueprints", shown[i]);
+                let mut on = knows(cx, shown[i]);
+                ui.add_enabled_ui(cx.can_edit(&p), |ui| {
+                    if crate::widgets::checkbox(ui, &mut on, shown[i]).changed() {
+                        let v = if on { LEARNED.into() } else { cx.baseline.pointer(&p).cloned().unwrap_or_default() };
+                        cx.set(&p, v);
+                    }
+                });
+            });
+        });
+        ui.weak(tr("The Neptune rocket and other story blueprints aren't listed."));
+    });
+    if super::quick_action(ui, tr("Learn all blueprints"), tr("Learns every blueprint in the list."), !left.is_empty(), tr("Every blueprint is learned.")) {
+        left.iter().for_each(|n| cx.set(&join("/Blueprints", n), LEARNED.into()));
+    }
 }
 
 /// The save keys skills by number ("Skill 250"); this gives the name the game shows.

@@ -1,0 +1,328 @@
+# Dragon Age: Inquisition stackable items (stacks of 99): group, name, asset id, text id, record length in bits
+Cloth	Cotton	905e00de	100814	133
+Cloth	Dales Loden Wool	5e9e49fb	129704	133
+Cloth	Darkened Samite	cfa34b3d	129685	133
+Cloth	Dragon Webbing	172b2d2f	260715	133
+Cloth	Highever Weave	00ee4306	129700	133
+Cloth	Imperial Vestment Cotton	1a832f3f	100815	133
+Cloth	Infused Vyrantium Samite	f1465cc5	129693	133
+Cloth	King's Willow Weave	51456d4d	129680	133
+Cloth	Lambswool	846d7fb9	129689	133
+Cloth	Lustrous Cotton	02f14bde	100817	133
+Cloth	Plaideweave	387653e6	129682	133
+Cloth	Plush Fustian Velvet	14e00d8b	100811	133
+Cloth	Ring Velvet	3d60f8c6	100816	133
+Cloth	Royal Sea Silk	349aff95	100809	133
+Cloth	Samite	6a61b794	129703	133
+Cloth	Silk	3b567dee	100812	133
+Cloth	Silk Brocade	170c124d	100810	133
+Cloth	Velveteen	9b6599c5	100813	133
+Herbs	Amrita Vein	955c1ed8	136876	133
+Herbs	Arbor Blessing	4dc89909	136878	133
+Herbs	Black Lotus	325558d8	115037	133
+Herbs	Blood Lotus	cf3fbf75	100043	133
+Herbs	Crystal Grace	19de66fe	118367	133
+Herbs	Dawn Lotus	00f35243	100431	133
+Herbs	Deathroot	ae2d4ef4	87030	133
+Herbs	Deep Mushroom	894ddb19	87033	133
+Herbs	Dragonthorn	04765d90	100427	133
+Herbs	Elfroot	bd21a547	87035	133
+Herbs	Embrium	ad838ce7	87036	133
+Herbs	Felandaris	27c8ae43	87026	133
+Herbs	Ghoul's Beard	3119a754	100429	133
+Herbs	Prophet's Laurel	bdf625fa	136863	133
+Herbs	Rashvine	a80d37f2	136861	133
+Herbs	Rashvine Nettle	a4cebbb0	136868	133
+Herbs	Royal Elfroot	08ac6551	87034	133
+Herbs	Spindleweed	f2431634	87032	133
+Herbs	Vandal Aria	b47f7de5	136870	133
+Herbs	Witherstalk	61f15bda	136741	133
+Leather	August Ram Fur	d5419892	129699	133
+Leather	Bear Fur	e120cc66	129690	133
+Leather	Bronto Hide	66387119	129687	133
+Leather	Craggy Skin	a51fcfa5	100803	133
+Leather	Deepstalker Webbing	bdbe4077	100801	133
+Leather	Dragon Scales	54942a29	260718	133
+Leather	Druffalo Fur	62df7af3	129679	133
+Leather	Great Bear Fur	21d7555c	129701	133
+Leather	Gurgut Skin	afbf1aaa	100799	133
+Leather	Halla Fur	ef25d05a	129688	133
+Leather	Hardened Gurn Hide	2a895328	281208	133
+Leather	Hound Fur	f6b841ca	129691	133
+Leather	Lurker Scales	fc15460f	100798	133
+Leather	Nugskin	f0edf868	93367	133
+Leather	Phoenix Scales	4c04b886	100797	133
+Leather	Ram Leather	56da226e	167415	133
+Leather	Rough Hide	ab18ffb4	100800	133
+Leather	Snoufleur Skin	c4ab5963	281207	133
+Leather	White Fox Fur	4115421b	129705	133
+Leather	Wyvern Webbing	23550ca0	100804	133
+Leather	Zangolia Scales	86c88a61	100802	133
+Masterwork materials	Essence of Perfection	6e822bea	270919	138
+Masterwork materials	Fade-Touched August Ram II	51094035	280719	138
+Masterwork materials	Fade-Touched August Ram III	51094034	280719	138
+Masterwork materials	Fade-Touched Bloodstone III	2a4ba642	280747	138
+Masterwork materials	Fade-Touched Blue Vitriol II	c0db29c7	280741	138
+Masterwork materials	Fade-Touched Bronto II	ff085812	280720	138
+Masterwork materials	Fade-Touched Cotton III	5dcb480b	280696	138
+Masterwork materials	Fade-Touched Dales Loden Wool II	12f7292f	280713	138
+Masterwork materials	Fade-Touched Dales Loden Wool III	12f7292e	280713	138
+Masterwork materials	Fade-Touched Darkened Samite II	c9a67816	280705	138
+Masterwork materials	Fade-Touched Darkened Samite III	709ffac8	280705	138
+Masterwork materials	Fade-Touched Dawnstone III	29c2e754	280753	138
+Masterwork materials	Fade-Touched Deepstalker II	618715ba	280721	138
+Masterwork materials	Fade-Touched Dragonling II	0e5b7ee5	280722	138
+Masterwork materials	Fade-Touched Dragonling III	0e5b7ee4	280722	138
+Masterwork materials	Fade-Touched Drakestone III	a4cecd31	280742	138
+Masterwork materials	Fade-Touched Everknit Wool III	ebccb641	280707	138
+Masterwork materials	Fade-Touched Gurgut II	655542be	280737	138
+Masterwork materials	Fade-Touched Halla II	701d5a90	280731	138
+Masterwork materials	Fade-Touched Highever Weave II	77f046ed	280709	138
+Masterwork materials	Fade-Touched Hound II	61bf9a00	280724	138
+Masterwork materials	Fade-Touched Imperial Vestment Cotton II	ad60f84b	280714	138
+Masterwork materials	Fade-Touched Infused Vyrantium Samite II	6b4e8f37	280715	138
+Masterwork materials	Fade-Touched Infused Vyrantium Samite III	6b4e8f36	280715	138
+Masterwork materials	Fade-Touched Iron II	125aa670	280743	138
+Masterwork materials	Fade-Touched King's Willow Weave II	f82a5c39	280716	138
+Masterwork materials	Fade-Touched Lazurite II	1f9ef922	280748	138
+Masterwork materials	Fade-Touched Lustrous Cotton II	cc29ee4f	280710	138
+Masterwork materials	Fade-Touched Lustrous Cotton III	cc29ee4e	280710	138
+Masterwork materials	Fade-Touched Nugskin II	bbf564fc	280725	138
+Masterwork materials	Fade-Touched Obsidian II	120cc89f	280749	138
+Masterwork materials	Fade-Touched Obsidian III	120cc89e	280749	138
+Masterwork materials	Fade-Touched Onyx II	0c58956a	280744	138
+Masterwork materials	Fade-Touched Onyx III	0c58956b	280744	138
+Masterwork materials	Fade-Touched Paragon's Luster II	b82c2d87	280750	138
+Masterwork materials	Fade-Touched Paragon's Luster III	b82c2d86	280750	138
+Masterwork materials	Fade-Touched Plush Fustian Velvet II	458ad473	280717	138
+Masterwork materials	Fade-Touched Plush Fustian Velvet III	458ad472	280717	138
+Masterwork materials	Fade-Touched Pyrophite II	d0c147be	280751	138
+Masterwork materials	Fade-Touched Ram III	54502287	280726	138
+Masterwork materials	Fade-Touched Red Hart III	b3b4d545	280738	138
+Masterwork materials	Fade-Touched Ring Velvet II	c79173c1	280711	138
+Masterwork materials	Fade-Touched Ring Velvet III	7a68e56c	280711	138
+Masterwork materials	Fade-Touched Royal Sea Silk III	7e9fb865	280718	138
+Masterwork materials	Fade-Touched Serpentstone II	fd865022	280745	138
+Masterwork materials	Fade-Touched Serpentstone III	fd865023	280745	138
+Masterwork materials	Fade-Touched Silverite II	d47fd305	280756	138
+Masterwork materials	Fade-Touched Silverite III	d47fd304	280756	138
+Masterwork materials	Fade-Touched Stormheart II	a42e1977	280757	138
+Masterwork materials	Fade-Touched Stormheart III	a42e1976	280757	138
+Masterwork materials	Fade-Touched Summer Stone II	eaf54f38	280746	138
+Masterwork materials	Fade-Touched Summer Stone III	eaf54f39	280746	138
+Masterwork materials	Fade-Touched Velveteen III	c647f1f0	280704	138
+Masterwork materials	Fade-Touched Veridium III	a2c08bd6	280752	138
+Masterwork materials	Fade-Touched Volcanic Aurum II	31d5aa47	280758	138
+Masterwork materials	Fade-Touched White Fox II	7fcf63ae	280727	138
+Masterwork materials	Fusing Agent	e8c833fc	151513	138
+Masterwork materials	Golden Halla Hide	a3d04876	243900	138
+Masterwork materials	Great Bear Claws	d7559d3e	151506	138
+Masterwork materials	Halla Horns	a754bc25	151507	138
+Masterwork materials	Heartwood	f158cfdc	151508	138
+Masterwork materials	Ironbark	0bffe7e5	151515	138
+Masterwork materials	Large Dragon Tooth	b21adb7d	151516	138
+Masterwork materials	White Wyvern	d8cd74bf	274838	138
+Masterwork materials	Whitewood	ff359c71	151511	138
+Metal	Bloodstone	3394eb28	99795	133
+Metal	Blue Vitriol	01cebf3f	129697	133
+Metal	Dawnstone	236e35e1	129695	133
+Metal	Dragon Bone	437d8856	260720	133
+Metal	Drakestone	79df1424	129702	133
+Metal	Everite	dbdc1482	100530	133
+Metal	Iron	5e7faa64	87027	133
+Metal	Lazurite	fd640e85	129706	133
+Metal	Nevarrite	278b835a	129681	133
+Metal	Obsidian	486db98b	99794	133
+Metal	Onyx	5e7f04fe	99769	133
+Metal	Paragon's Luster	a526c0ff	99796	133
+Metal	Pyrophite	1076804a	129683	133
+Metal	Serpentstone	350807b6	129696	133
+Metal	Silverite	c56ffbb1	100528	133
+Metal	Summer Stone	a92b7f93	99787	133
+Metal	Veridium	09c74ac3	129684	133
+Metal	Volcanic Aurum	45345cec	100529	133
+Research and requisition items	Ancient Writings	969d4fa0	180007	133
+Research and requisition items	Arcane Horror Research	10821fca	268923	133
+Research and requisition items	Archer Research	835b407a	187533	133
+Research and requisition items	August Ram Research	7e478d95	269921	133
+Research and requisition items	Behemoth Research	54366f61	268718	133
+Research and requisition items	Black Wolf Research	05d1615f	269918	133
+Research and requisition items	Bruiser Research	62a752dd	268576	133
+Research and requisition items	Buzzard Research	69852bf5	269930	133
+Research and requisition items	Corpse Research	92a6c28d	268895	133
+Research and requisition items	Dalish Tome	43b83f59	180018	133
+Research and requisition items	Darkspawn Research	101a6472	269939	133
+Research and requisition items	Decorative Gem	c6f69cae	180013	133
+Research and requisition items	Deepstalker Research	d04e2457	269933	133
+Research and requisition items	Despair Demon Research	49a4b41f	268828	133
+Research and requisition items	Diseased Tissues	70c0b227	265850	133
+Research and requisition items	Dragon Research	77d48984	268924	133
+Research and requisition items	Dragonling Research	fa7ad148	269934	133
+Research and requisition items	Dreamer Research	72af2d5d	268835	133
+Research and requisition items	Expired Cipher	87e9cf73	180017	133
+Research and requisition items	Ferelden Lock	ff2e56cd	180012	133
+Research and requisition items	Ferelden Tome	ff32fb95	180010	133
+Research and requisition items	Foot Soldier Research	26fbd2ad	188790	133
+Research and requisition items	Ghoul Research	d59f6aec	277499	133
+Research and requisition items	Giant Spider Research	1b6d3a86	269913	133
+Research and requisition items	Glass	8aa21b24	277898	133
+Research and requisition items	Gurgut Research	881d8a93	269931	133
+Research and requisition items	Gurn Research	921bc43b	269929	133
+Research and requisition items	Horror Research	9423e26f	268805	133
+Research and requisition items	Hyena Research	d5ec4cae	269919	133
+Research and requisition items	Knight Research	a3c09e42	268806	133
+Research and requisition items	Logging Stand Location	6dc6549c	180019	133
+Research and requisition items	Lurker Research	8b046f62	269936	133
+Research and requisition items	Mabari Research	8de50821	269917	133
+Research and requisition items	Message Fragment	112e889a	180006	133
+Research and requisition items	Nightmare Research	1b5110d2	268869	133
+Research and requisition items	Phoenix Research	12c03798	269935	133
+Research and requisition items	Pride Demon Research	86484dcd	268890	133
+Research and requisition items	Quarry Location	8c622db0	180009	133
+Research and requisition items	Rage Demon Research	e5661576	268879	133
+Research and requisition items	Ram Research	b6d9d86b	269920	133
+Research and requisition items	Recent Cipher	3dc7b6ef	180015	133
+Research and requisition items	Red Templar Archer Research	efc69083	277492	133
+Research and requisition items	Red Templar Foot Soldier Research	51d1d5b4	277491	133
+Research and requisition items	Red Templar Guardsman Research	612c34f8	277490	133
+Research and requisition items	Revenant Research	9ddd3e04	268905	133
+Research and requisition items	Sad Splinter	abcb992c	281241	133
+Research and requisition items	Shade Research	d4c670ce	189135	133
+Research and requisition items	Shadow Research	6d948933	268815	133
+Research and requisition items	Snoufleur Research	14546cda	269926	133
+Research and requisition items	Terror Research	542a0bf9	277489	133
+Research and requisition items	White Fox Research	bed4357c	269915	133
+Research and requisition items	Wyvern Research	65472474	269937	133
+Rune and tonic ingredients	Arcane Horror Heart	915044b9	278820	133
+Rune and tonic ingredients	Blank Runestone	a03a15c9	163341	133
+Rune and tonic ingredients	Corpse Heart	3187f1fe	278819	133
+Rune and tonic ingredients	Corrupted Spider Glands	b0198965	168253	133
+Rune and tonic ingredients	Dragon Blood	32b6fc77	168257	133
+Rune and tonic ingredients	Fire Essence	84734f7c	163342	133
+Rune and tonic ingredients	Frost Essence	92df4298	168267	133
+Rune and tonic ingredients	Giant Spider Glands	5fe434cc	168252	133
+Rune and tonic ingredients	Intense Dragon Blood	07de0ce6	168269	133
+Rune and tonic ingredients	Intense Fire Essence	2bb36ded	168262	133
+Rune and tonic ingredients	Intense Frost Essence	15363b49	168261	133
+Rune and tonic ingredients	Intense Lightning Essence	79ca0e05	168268	133
+Rune and tonic ingredients	Intense Red Lyrium	58699f98	168260	133
+Rune and tonic ingredients	Intense Spirit Essence	20493a90	168256	133
+Rune and tonic ingredients	Lightning Essence	71ca5854	168258	133
+Rune and tonic ingredients	Poison Spider Glands	30419e3d	168265	133
+Rune and tonic ingredients	Pure Dragon Blood	38b078da	168266	133
+Rune and tonic ingredients	Pure Fire Essence	a70e78f1	168264	133
+Rune and tonic ingredients	Pure Frost Essence	90b5b015	168254	133
+Rune and tonic ingredients	Pure Lightning Essence	249bffd9	168259	133
+Rune and tonic ingredients	Pure Red Lyrium	ae015be4	168255	133
+Rune and tonic ingredients	Pure Spirit Essence	eb36d9ec	168270	133
+Rune and tonic ingredients	Revenant Heart	97da9337	278821	133
+Rune and tonic ingredients	Spirit Essence	0a8463c1	168263	133
+Valuables	Amber	f04045dc	138412	133
+Valuables	Amethyst	735121ac	143198	133
+Valuables	Ancient Prisoner Bracelet	2079f659	265114	133
+Valuables	Ander Medallion of Service	24422cd1	170391	133
+Valuables	Antivan Medallion of Service	c475cf40	170345	133
+Valuables	Antivan Toy Soldier	457c1987	170329	133
+Valuables	Aquamarine	29053d7f	143192	133
+Valuables	Avvar Toy Soldier	1a70ce1d	170327	133
+Valuables	Braid of Rank	48cdd9c4	170384	133
+Valuables	Bride Blood Vial	987be484	170387	133
+Valuables	Chantry Candle Stub	47dabd0e	170404	133
+Valuables	Crystal Glass Bear	6b6f1cd9	170361	133
+Valuables	Crystal Griffon	6922cf02	170403	133
+Valuables	D'Onterre Crest Ring	878817d5	261984	133
+Valuables	Dalish Toy Soldier	eaf82394	170398	133
+Valuables	Decorated Pendant	9bfbb375	138409	133
+Valuables	Diamond	57193e87	138394	133
+Valuables	Diamond Earrings	6e3d2c0f	138393	133
+Valuables	Diamond Ring Marriage	6fe0d993	138404	133
+Valuables	Dragon Bounty	48faf4d1	261045	133
+Valuables	Dragon Sketches	e15b3abe	260621	133
+Valuables	Dwarven Dragon Statue	47649c8c	265820	133
+Valuables	Dwarven Plate	4240be6c	265821	133
+Valuables	Dwarven Statuette	3a243187	263845	133
+Valuables	Dwarven Toy Soldier	cc6a92d7	265822	133
+Valuables	Dwarven Vase	acb1d1a1	263844	133
+Valuables	Emerald	a3d9cdb5	138416	133
+Valuables	Engraved Compass	a788b805	138400	133
+Valuables	Engraved Locket	22321628	138391	133
+Valuables	Fake Griffon Feather Charm	c080b252	170328	133
+Valuables	Falcon Crest	fd919047	264383	133
+Valuables	Fereldan Medallion of Service	18fc1299	170380	133
+Valuables	Fereldan Toy Soldier	4ff6a95f	170354	133
+Valuables	Figurine Maferath	011cb015	170351	133
+Valuables	Figurine of Armored Andraste	8dc69221	170336	133
+Valuables	Figurine of Mother Andraste	a359a2aa	170367	133
+Valuables	Figurine of Young Andraste	57c30cc9	170355	133
+Valuables	Fire Agate	396ca2f5	143200	133
+Valuables	Garnet	fc67374e	138418	133
+Valuables	General Medallion of Service	e277f0db	170371	133
+Valuables	Glass Cameo	7fc8b494	170389	133
+Valuables	Glass Fox	6ebfd403	170365	133
+Valuables	Glass Halla	7fdee0f9	170369	133
+Valuables	Gold Bracelet	674b1cf0	138407	133
+Valuables	Gold Dragon Figurine	805f861f	138388	133
+Valuables	Gold Earrings	42e7438d	138397	133
+Valuables	Gold Horn	a3949720	261251	133
+Valuables	Gold Necklace	ce5f9cf5	138403	133
+Valuables	Gold Ring	9cf09b2f	138414	133
+Valuables	Griffin Eye	23b2de7f	138390	133
+Valuables	Griffon Totem	47e0b747	170394	133
+Valuables	Grouse Feather Charm	c55345a2	170386	133
+Valuables	Gurn Gallstone Charm	90f3e719	170338	133
+Valuables	Her Red Braid Woven Bracelet	6328b97a	170346	133
+Valuables	Herb Book	18e39dcf	260446	133
+Valuables	Ivory Halla Figurine	caf7177c	138413	133
+Valuables	Jade	b3d8f948	138406	133
+Valuables	Jade Cameo	b65689d5	170335	133
+Valuables	Larty's Slave Band	b3f27ba2	264247	133
+Valuables	Lover's Knot (1)	aef17399	170362	133
+Valuables	Lover's Knot (2)	aef1739a	170395	133
+Valuables	Mabari Totem	9f26b8a8	170401	133
+Valuables	Maker's Bride Cameo	9f29cb88	170372	133
+Valuables	Malachite	54005476	143202	133
+Valuables	Miniature Crown	4324ea8e	170381	133
+Valuables	Miniature Mask	54bf1f7a	170359	133
+Valuables	Miniature Spinning Wheel	a66579ca	170349	133
+Valuables	Miniature Throne	0c699065	170409	133
+Valuables	Nevarran Toy Soldier	2f65cd9e	170364	133
+Valuables	Nug Totem	775bf163	170399	133
+Valuables	Obsidian Cameo	e5a090ec	170341	133
+Valuables	One Ring	0d93196e	138414	133
+Valuables	Onyx	b3da9342	138389	133
+Valuables	Orlesian Medallion of Service	5d65924d	170383	133
+Valuables	Ornamented Brooch	59bd8a87	138415	133
+Valuables	Paragon Elect Sturhald-Sharok	b1affc5c	170406	133
+Valuables	Pearl	3829b969	170418	133
+Valuables	Personal Locket	2c5369ba	143191	133
+Valuables	Polished Bezoar Charm	6cfea770	170348	133
+Valuables	Porcelain Cameo	e473307c	170344	133
+Valuables	Prayer Stones	32263ce5	170410	133
+Valuables	Quartz	887d905d	143201	133
+Valuables	Raven Totem	be24a4d3	170340	133
+Valuables	Rivaini Medallion of Service	1d7bf5a9	170390	133
+Valuables	Ruby	45626419	138410	133
+Valuables	Silk Handkerchief	0ce2f898	143196	133
+Valuables	Silk Scarf	9daf2045	138395	133
+Valuables	Silver Bracelet	d76aeca5	143199	133
+Valuables	Silver Earrings	69557c78	143197	133
+Valuables	Silver Necklace	3717afe4	143193	133
+Valuables	Silver Necklace Ornate	cb456c99	270868	133
+Valuables	Silver Nug Foot Charm	b84e7d57	170376	133
+Valuables	Silver Ring	8df9c03e	138417	133
+Valuables	Simple Pendant	a22e1131	143194	133
+Valuables	Specialist Crest	edbdbc64	170402	133
+Valuables	Spider Eggs	0762f3f7	265357	133
+Valuables	Spider Ichor	9be6c33d	262219	133
+Valuables	Tavla's Gem Tooth	fcd8e6bf	265098	133
+Valuables	Teddy Bear	e6379d27	260487	133
+Valuables	The Paragon Aeducan	78e8be43	170332	133
+Valuables	The Paragon Astyth the Grey	aaa6b66a	170378	133
+Valuables	The Paragon Branka	4cc69acd	170374	133
+Valuables	The Paragon Hrildan	1013e9eb	170366	133
+Valuables	Topaz	b0e6b3d7	143195	133
+Valuables	Vulture Feather Charm	526ab8a0	170352	133
+Valuables	Wolf Totem	3fbbbfaf	170385	133
+Valuables	Wooden Crow Figurine	df63e498	138420	133
+Valuables	Wooden Mabari Figurine	99617a46	138419	133
+Valuables	Wooden Wolf Figurine	fff9e083	138396	133

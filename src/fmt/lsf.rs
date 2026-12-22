@@ -200,12 +200,12 @@ impl<'a> Lsf<'a> {
             let (ty, len) = (tl & 0x3F, (tl >> 6) as usize);
             if v3 {
                 let at = u32_at(ab, e + 12)? as usize;
-                attrs.push(Attr { name, ty, len, at: values_at + at, idx: i, next: i32_at(ab, e + 8)? });
+                attrs.push(Attr { name, ty, len, at: values_at.checked_add(at)?, idx: i, next: i32_at(ab, e + 8)? });
             } else {
                 // Values follow each other; a node's attributes are those naming it, in order.
                 let node = i32_at(ab, e + 8)?;
-                attrs.push(Attr { name, ty, len, at: values_at + offset, idx: i, next: -1 });
-                offset += len;
+                attrs.push(Attr { name, ty, len, at: values_at.checked_add(offset)?, idx: i, next: -1 });
+                offset = offset.checked_add(len)?;
                 let n = usize::try_from(node).ok().filter(|&n| n < count)?;
                 match last[n] {
                     -1 => first_attr[n] = i as i32,
@@ -214,7 +214,10 @@ impl<'a> Lsf<'a> {
                 last[n] = i as i32;
             }
         }
-        if attrs.iter().any(|a| a.at + a.len > values_at + vb.len()) {
+        // Every value lies inside its section, and a number is as long as its type says, so an
+        // edit can't run into the next value.
+        let end = values_at + vb.len();
+        if attrs.iter().any(|a| a.at.checked_add(a.len).is_none_or(|e| e > end) || kind(a.ty).is_some_and(|k| k.size() != a.len)) {
             return None;
         }
         let mut first_child = vec![-1; count];
