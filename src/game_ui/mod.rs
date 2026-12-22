@@ -21,11 +21,13 @@ mod gungeon;
 mod re_box;
 mod cairn;
 mod coop;
+pub(crate) mod core_keeper;
 pub mod crafting;
 mod darkest;
 mod dead_cells;
 mod dead_rising;
 mod dashboards;
+pub(crate) mod dont_starve;
 pub mod stardew;
 mod deus_ex;
 mod dragon_age;
@@ -37,6 +39,7 @@ mod golden_sun;
 mod half_life;
 mod indie;
 mod infinity;
+mod kenshi;
 mod kotor;
 mod larian;
 mod last_epoch;
@@ -46,9 +49,11 @@ mod octopath;
 mod palworld;
 mod enshrouded;
 mod seven_days;
+mod ark;
 mod astroneer;
 mod dyson_sphere;
 mod paradox;
+mod oni;
 mod oni_map;
 mod pathfinder;
 mod planet_crafter;
@@ -148,6 +153,7 @@ pub fn spec_texts() -> Vec<&'static str> {
     let mut out = simple::texts();
     out.extend(crate::fmt::witcher3::group_names());
     out.extend(crate::fmt::dai::labels());
+    out.extend(crate::fmt::zomboid::labels());
     out
 }
 mod starbound;
@@ -167,6 +173,7 @@ pub mod rpgmaker;
 mod woh;
 mod xc3;
 mod yakuza7;
+mod zomboid;
 
 use crate::i18n::{tr, tr_any, trf};
 use crate::theme;
@@ -205,7 +212,10 @@ pub enum Game {
     Subnautica,
     Enshrouded,
     SevenDays,
+    Zomboid,
     DysonSphere,
+    Ark,
+    CoreKeeper,
     Astroneer,
     OxygenNotIncluded,
     GreenHell,
@@ -345,7 +355,10 @@ impl Game {
             Game::Subnautica => "Subnautica",
             Game::Enshrouded => "Enshrouded",
             Game::SevenDays => "7 Days to Die",
+            Game::Zomboid => "Project Zomboid",
             Game::DysonSphere => "Dyson Sphere Program",
+            Game::Ark => "ARK: Survival Evolved",
+            Game::CoreKeeper => "Core Keeper",
             Game::Astroneer => "Astroneer",
             Game::DarkestDungeon2 => "Darkest Dungeon II",
             Game::GreenHell => "Green Hell",
@@ -370,7 +383,7 @@ impl Game {
             Game::RpgMaker => crate::i18n::tx("Party"),
             Game::Paradox => crate::i18n::tx("Empire"),
             Game::Civ5 | Game::Civ6 | Game::Civ7 => crate::i18n::tx("Civilizations"),
-            Game::Diablo2 | Game::Enshrouded | Game::SevenDays => crate::i18n::tx("Character"),
+            Game::Diablo2 | Game::Enshrouded | Game::SevenDays | Game::Zomboid => crate::i18n::tx("Character"),
             Game::Diablo2Stash => crate::i18n::tx("Stash"),
             Game::Pathfinder => crate::i18n::tx("Party"),
             Game::RimWorld | Game::OxygenNotIncluded => crate::i18n::tx("Colony"),
@@ -448,6 +461,8 @@ impl Game {
             Game::LegoBatman => crate::i18n::tx("Studs"),
             Game::PlanetCrafter => crate::i18n::tx("Terraformer"),
             Game::Satisfactory | Game::DysonSphere => crate::i18n::tx("Factory"),
+            Game::Ark => crate::i18n::tx("Survivors"),
+            Game::CoreKeeper => crate::i18n::tx("Character"),
             Game::Astroneer => crate::i18n::tx("Base"),
             Game::FfResonance => crate::i18n::tx("Party"),
             Game::Ff16 => crate::i18n::tx("Clive"),
@@ -468,7 +483,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Sekiro character" => Game::Sekiro,
         "Terraria player" => Game::Terraria,
         "Terraria world" => Game::TerrariaWorld,
-        k if k.starts_with("Pok\u{00E9}mon") => Game::Pokemon,
+        k if k.starts_with("Pok\u{00E9}mon") && k != crate::fmt::classics::PTCG => Game::Pokemon,
         crate::fmt::essentials::KIND if crate::fmt::essentials::is_infinite_fusion(root) => Game::InfiniteFusion,
         crate::fmt::essentials::KIND | crate::fmt::essentials_classic::KIND => Game::Essentials,
         "Fallout 1 save" | "Fallout 2 save" => Game::Fallout12,
@@ -565,7 +580,9 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         crate::fmt::subnautica::KIND => Game::Subnautica,
         crate::fmt::enshrouded::KIND => Game::Enshrouded,
         crate::fmt::sdtd::KIND => Game::SevenDays,
+        crate::fmt::zomboid::KIND => Game::Zomboid,
         crate::fmt::dyson_sphere::KIND => Game::DysonSphere,
+        crate::fmt::ark::KIND | crate::fmt::ark::CHARACTER => Game::Ark,
         crate::fmt::astroneer::KIND => Game::Astroneer,
         crate::fmt::starbound::KIND_PLAYER => Game::Starbound,
         crate::fmt::fos::KIND => Game::Fallout3Nv,
@@ -583,6 +600,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         crate::fmt::ffr::KIND => Game::FfResonance,
         crate::fmt::ff16::KIND => Game::Ff16,
         crate::fmt::goldensun::KIND_GS1 | crate::fmt::goldensun::KIND_GS2 => Game::GoldenSun,
+        _ if core_keeper::is_character(root) => Game::CoreKeeper,
         _ if coop::is_phasmophobia(root) => Game::Phasmophobia,
         _ if coop::is_lethal_company(root) => Game::LethalCompany,
         _ if coop::is_repo(root) => Game::Repo,
@@ -627,8 +645,13 @@ pub fn quick_button(ui: &Ui, label: impl AsRef<str>, tip: impl AsRef<str>) -> bo
 /// what was added so far. The save lists its free slots under `/New items` by number, each a
 /// choice of item with "Empty" first.
 pub fn add_to_slots(ui: &mut Ui, cx: &mut GameCtx, id: &str) {
+    add_to_slots_of(ui, cx, id, "/New items");
+}
+
+/// The same for free slots listed under `base` (one storage box of many).
+pub fn add_to_slots_of(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str) {
     let number = |p: &String| p.rsplit('/').next().and_then(|n| n.parse::<u32>().ok());
-    let slots: Vec<String> = cx.get("/New items").and_then(Value::as_object).map(|m| m.keys().map(|k| format!("/New items/{k}")).collect()).unwrap_or_default();
+    let slots: Vec<String> = cx.get(base).and_then(Value::as_object).map(|m| m.keys().map(|k| format!("{base}/{k}")).collect()).unwrap_or_default();
     let (used, mut open): (Vec<String>, Vec<String>) = slots.into_iter().partition(|p| cx.text(p).is_some_and(|t| t != "Empty"));
     open.sort_by_key(number);
     ui.label(trf("{0} free slots", &[&open.len()]));
@@ -982,11 +1005,14 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::RimWorld => dashboards::rimworld(ui, cx),
         Game::Enshrouded => enshrouded::show(ui, cx),
         Game::SevenDays => seven_days::show(ui, cx),
+        Game::Zomboid => zomboid::show(ui, cx),
         Game::DysonSphere => dyson_sphere::show(ui, cx),
+        Game::Ark => ark::show(ui, cx),
+        Game::CoreKeeper => core_keeper::show(ui, cx),
         Game::Astroneer => astroneer::show(ui, cx),
         Game::Subnautica if cx.get("/Player").is_some() => survival::subnautica(ui, cx),
         Game::Subnautica => dashboards::subnautica(ui, cx),
-        Game::OxygenNotIncluded => dashboards::oxygen_not_included(ui, cx),
+        Game::OxygenNotIncluded => oni::show(ui, cx),
         Game::GreenHell => screens2::green_hell(ui, cx),
         Game::ReSlot => screens2::re_slot(ui, cx),
         Game::Hogwarts => screens2::hogwarts(ui, cx),
@@ -996,8 +1022,8 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::DyingLight => screens2::dying_light(ui, cx),
         Game::Witcher3 => screens2::witcher3(ui, cx),
         Game::Cyberpunk => screens2::cyberpunk(ui, cx),
-        Game::Kenshi => screens2::kenshi(ui, cx),
-        Game::KenshiSquad => screens2::kenshi_squad(ui, cx),
+        Game::Kenshi => kenshi::show(ui, cx),
+        Game::KenshiSquad => kenshi::squad(ui, cx),
         Game::Palworld => screens2::palworld(ui, cx),
         Game::PalworldWorld => palworld::show(ui, cx),
         Game::P3r => screens2::p3r(ui, cx),
@@ -2158,6 +2184,7 @@ mod tests {
     fn detects_games_from_their_data() {
         assert_eq!(detect("Elden Ring character", &json!({})), Some(Game::EldenRing));
         assert_eq!(detect("Pok\u{00E9}mon Crystal", &json!({})), Some(Game::Pokemon));
+        assert_ne!(detect(crate::fmt::classics::PTCG, &json!({"Medals": {}})), Some(Game::Pokemon));
         assert_eq!(detect("Lua table", &json!({"GAME": {"dollars": 4}, "cardAreas": {}})), Some(Game::Balatro));
         assert_eq!(detect("Lua table", &json!({"unlocked": {"j_joker": true}, "discovered": {}, "alerted": {}})), Some(Game::BalatroMeta));
         assert_eq!(detect("JSON", &json!({"playerData": {"geo": 1}})), Some(Game::HollowKnight));

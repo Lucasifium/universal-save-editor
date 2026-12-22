@@ -494,13 +494,14 @@ impl OniMap {
     /// Reads the grid from the simulation block at `at` in the body.
     pub fn read(body: &[u8], at: usize, len: usize) -> Option<(Vec<Cell>, Vec<f32>, usize, usize)> {
         let sim = body.get(at..at + len)?;
-        if sim.get(..8)? != b"SIMSAVE\0" {
+        if sim.len() < SIM_HEADER || !sim.starts_with(b"SIMSAVE\0") {
             return None;
         }
         let u = |o: usize| u32::from_le_bytes(sim[o..o + 4].try_into().unwrap()) as usize;
         let (sw, sh) = (u(12), u(16));
         let n = sw.checked_mul(sh)?;
-        if sw < 3 || sh < 3 || len != SIM_HEADER + 36 * n {
+        // Cells and germs, then 4 or 12 bytes a cell more, depending on what the game had to keep.
+        if sw < 3 || sh < 3 || !n.checked_mul(36)?.checked_sub(len.checked_sub(SIM_HEADER)?).is_some_and(|short| short == 0 || short == 8 * n) {
             return None;
         }
         let (w, h) = (sw - 2, sh - 2);

@@ -1,0 +1,49 @@
+Mining1	Hard Digging		
+Mining2	Superhard Digging	Mining1	
+Mining3	Super-Duperhard Digging	Mining2	
+Mining4	Hazmat Digging	Mining3	spaced
+Building1	Improved Construction I		
+Building2	Improved Construction II	Building1	
+Building3	Demolition	Building2	
+Farming1	Improved Farming I		
+Farming2	Crop Tending	Farming1	
+Farming3	Improved Farming II	Farming2	
+Ranching1	Critter Ranching I	Farming1	
+Ranching2	Critter Ranching II	Ranching1	
+Researching1	Advanced Research		
+Researching2	Field Research	Researching1	
+Researching3	Astronomy	Researching2	base
+AtomicResearch	Applied Sciences Research	Researching2	spaced
+Astronomy	Astronomy	Researching1	spaced
+SpaceResearch	Data Analysis Researcher	Astronomy	spaced
+RocketPiloting1	Rocket Piloting		spaced
+RocketPiloting2	Rocket Piloting II	RocketPiloting1,Astronomy	spaced
+Cooking1	Grilling		
+Cooking2	Enhanced Seasoning	Cooking1	
+Arting1	Art Fundamentals		
+Arting2	Aesthetic Design	Arting1	
+Arting3	Masterworks	Arting2	
+Hauling1	Improved Carrying I		
+Hauling2	Improved Carrying II	Hauling1	
+ThermalSuits	Suit Sustainability Training	Hauling1,RocketPiloting1	spaced
+ThermalSuits	Suit Sustainability Training	Hauling1	base
+Suits1	Exosuit Training	ThermalSuits	
+Astronauting1	Rocket Piloting	Researching3,Suits1	base
+Astronauting2	Rocket Navigation	Astronauting1	base
+Technicals1	Improved Tinkering		
+Technicals2	Electrical Engineering	Technicals1	
+Engineering1	Mechatronics Engineering	Hauling2,Technicals2	
+Basekeeping1	Improved Strength		
+Basekeeping2	Plumbing	Basekeeping1	
+Pyrotechnics	Pyrotechnics	Basekeeping2	
+Medicine1	Medicine Compounding		
+Medicine2	Bedside Manner	Medicine1	
+Medicine3	Advanced Medical Care	Medicine2	
+BionicsA1	Booster Processing I		bionic
+BionicsA2	Booster Processing II	BionicsA1	bionic
+BionicsA3	Complex Processing	BionicsA2	bionic
+BionicsB1	Improved Gears I		bionic
+BionicsB2	Improved Gears II	BionicsB1	bionic
+BionicsC1	Schematics		bionic
+BionicsC2	Advanced Schematics	BionicsC1	bionic
+BionicsC3	Power Banking	BionicsB2,BionicsC2	bionic

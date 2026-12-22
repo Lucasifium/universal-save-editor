@@ -36,7 +36,9 @@ fn check(body: &[u8]) -> u32 {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() > 16 && u32::from_le_bytes(d[..4].try_into().unwrap()) == check(&d[4..])
+    // The name at the start of the state, from the first few symbols, before the checksum of the
+    // whole file: this is asked about every binary file.
+    d.len() > 16 && lz_decode(&ac_decode(&d[4..d.len().min(132)])).get(4..9) == Some(b"ARKS6") && u32::from_le_bytes(d[..4].try_into().unwrap()) == check(&d[4..])
 }
 
 // ----------------------------------------------------------------- arithmetic coder

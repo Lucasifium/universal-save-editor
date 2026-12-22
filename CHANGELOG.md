@@ -1,5 +1,46 @@
 # Changelog
 
+## Unreleased
+
+- Donkey Kong Country: Tropical Freeze: new screen for Banana Coins, balloons and the items from Funky's shop.
+- Kirby and the Forgotten Land: new screen for Star Coins, Rare Stones, stages, Copy Abilities and figures.
+- Kirby Star Allies: new screen for lives, Point Stars, stages and Dream Friends in all three files.
+- Mario Kart 8 Deluxe: new screen for total coins, drifts and turbos.
+- Metroid Dread: new screen for energy, missiles, Power Bombs, suits, beams and abilities.
+- Super Mario Bros. Wonder: new screen for coins, Flower Coins and lives.
+- Super Mario Odyssey: new screen for coins, Power Moons, outfits, caps, souvenirs and stickers.
+- Monster Hunter Generations Ultimate: new screen for hunters, the item box, talismans and Palicoes, with a Max crafting materials button.
+- Castlevania Advance Collection and Castlevania Dominus Collection: new screens for the six GBA and DS games inside, in every region.
+- Castlevania: new screens for Circle of the Moon, Harmony of Dissonance, Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia. Aria of Sorrow gains souls, items, equipment, abilities and warp rooms.
+- Super Smash Bros. Ultimate: unlock fighters.
+- Skies of Arcadia Legends: new screen for the party, spells, equipment, ship, crew, discoveries and every item.
+- Resident Evil Zero: new screen for health, items, ammo, outfits, unlocked extras, maps and files.
+- The Legend of Zelda: Link's Awakening: new screen for items, instruments, dungeons and photos, in the original and DX.
+- New screens for Donkey Kong Country 1 to 3, Wario Land 1 to 4, Sonic Advance 1 to 3 and Kirby's Adventure, with their levels, treasures and unlocks.
+- New screens for Super Smash Bros. Brawl, Mario Party 1 and 2, Shining Force, Diddy Kong Racing and the Pokémon Trading Card Game.
+- Bloodborne: set the level of each weapon, and add items and materials you don't have yet.
+- Advance Wars: unlock single maps and the Advance Campaign, and edit campaign ranks and War Room records.
+- DS saves in Action Replay `.duc` files open.
+- Final Fantasy VII: add items to the bag, learn limit breaks, and edit GP and your chocobos. PlayStation saves open too.
+- Final Fantasy IX: PlayStation saves from every region now open and can be edited like the Steam ones.
+- Final Fantasy X: saves from the first Japanese PlayStation 2 release open.
+- Persona 3 and Persona 3 FES (PlayStation 2): new screen for yen, levels, the party, Personas and their skills, items, equipment and Social Links.
+- Fire Emblem: Path of Radiance: new screen for funds, characters, stat gains, weapon experience, equipment and the convoy.
+- Fire Emblem: The Blazing Blade: edit weapon experience, equipment and Merlinus's stock.
+- Dragon Quest Builders 2: item changes in the pockets and the bag save again.
+- Dynasty Warriors 7 and Inscryption: some edits that were refused when saving now go through.
+- Castlevania saves from the Game Boy Advance no longer open as Hitman: Blood Money.
+- Zipped saves and large saves such as King's Bounty II open faster.
+- Starbound: add any item to your bags by name, learn techs and recipes, and pick which techs to use.
+- Kenshi: change faction relations, learn research, set weapon and armour grades, and put items into backpacks.
+- Oxygen Not Included: the map now opens for colonies where it said it couldn't be read.
+- Oxygen Not Included: give duplicants the traits, interests and skills you want, fill their health and food, clear their stress, and set how much every geyser gives.
+- Don't Starve and Don't Starve Together: add, swap and remove items in the inventory, backpack and chests, repair gear, freshen food, fill every stack of crafting materials and learn recipes. The season can be changed too.
+- Raft: add items to storage boxes by name, and learn the research table's recipes.
+- Project Zomboid: add or remove traits by name, heal wounds, cure the zombie infection, raise any skill, and bring dead characters back.
+- Core Keeper: click a slot to add, swap or remove any item by name. Skill levels, talents, worn gear, and buttons to repair everything and max your materials.
+- ARK: Survival Evolved: new screen for worlds and characters. Set stat levels, tamed creatures' levels and imprint, item stacks in every box, add items by name, and learn engrams.
+
 ## 0.9.16
 
 > Over 140 new game screens, deeper Elden Ring and Dark Souls edits, Pokémon fan games
