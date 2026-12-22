@@ -8490,15 +8490,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 150cc Star Cup
 = 150cc 스타 컵
 
-1: experience
-= 1: 경험치
-
-1: max EP
-= 1: 최대 EP
-
-1: max HP
-= 1: 최대 HP
-
 2-strip colour filter
 = 2색 필터
 
@@ -8507,15 +8498,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 
 250 points make a heart. 2500 is 10 hearts (3500 for a spouse); a romance candidate above 2000 needs the bouquet event first.
 = 250 포인트가 1하트입니다. 2500은 10하트(배우자는 3500)이며, 2000을 넘는 연애 후보는 먼저 꽃다발 이벤트가 필요합니다.
-
-2: experience
-= 2: 경험치
-
-2: max EP
-= 2: 최대 EP
-
-2: max HP
-= 2: 최대 HP
 
 2x Grenade Launcher
 = 2x Grenade Launcher
@@ -8538,26 +8520,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 3 whistle switches
 = 휘파람 스위치 3개
 
-3: experience
-= 3: 경험치
-
-3: max EP
-= 3: 최대 EP
-
-3: max HP
-= 3: 최대 HP
-
 45 seconds race
 = 45초 레이스
-
-4: experience
-= 4: 경험치
-
-4: max EP
-= 4: 최대 EP
-
-4: max HP
-= 4: 최대 HP
 
 5 Jinjos rescued
 = 진조 5마리 구출
@@ -8634,8 +8598,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = SaveGames 폴더의 Slot 또는 Autosave 파일입니다. 고철과 무기 부품은 방주의 공용 재고이며, 각 분대원은 자신의 레벨, 체력, 돌연변이 포인트를 가집니다.
 
-A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
-= Switch system_data.bin(복호화됨). 골드, 티켓, 해머, 간식, SP, 정령 보드 아이템 개수를 편집합니다.
 
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = 복호화된 3DS 세이브(ML4_001.sav). 코인, 두 형제의 레벨, 경험치, 스탯과 회복 아이템, 전투 아이템, 콩의 개수를 편집합니다.
@@ -9958,9 +9920,6 @@ Chapters unlocked (0–10)
 
 Character: {0}
 = 캐릭터: {0}
-
-Characters 1 to 4
-= 캐릭터 1~4
 
 Charge Dash
 = Charge Dash
@@ -12462,9 +12421,6 @@ Items carried
 Items, constructions and quests are in the Values tab.
 = 아이템, 건설물, 퀘스트는 값 탭에 있습니다.
 
-Items, quartz, equipment and meals
-= 아이템, 석영, 장비, 식사
-
 Items: {0}
 = 아이템: {0}
 
@@ -14833,9 +14789,6 @@ Set every stack to 99
 
 Set your treasury to 9,999,999
 = 국고를 9,999,999로 설정
-
-Sets all eight sepith to 9,999, the most the game holds.
-= 여덟 가지 sepith를 모두 게임이 보유할 수 있는 최대치인 9,999로 설정합니다.
 
 Sets each piece of scrap to a sell value of 200 if it is worth less.
 = 각 고철의 판매 가치가 200보다 낮으면 200으로 설정합니다.
@@ -17215,9 +17168,6 @@ SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gol
 SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back. The gold bars are the treasure-hunting bars you sell to fences, not Online gold.
 = Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id>의 SRDR3<nnnn>입니다(스토리 모드, PC). 세이브는 복호화되고 체크섬은 다시 기록되며 저장할 때 암호화됩니다. 새드백 스택은 변경할 수 있고, 새드백에 없는 보급품은 추가할 수 있습니다(Add to satchel: 세이브 크기를 늘리는 실험적 단계이므로 백업을 해 두세요). 무기는 장전된 탄약을 따로 가지고 있으며 건드리지 않습니다. 챌린지 랭크와 컴펜디엄 체크는 기록만 바꾸며 보상을 지급하지 않습니다. 이름을 아직 알 수 없는 컴펜디엄 항목은 번호로 표시됩니다. 명예와 캠프 자금은 해당하는 저장된 통계도 함께 갱신합니다. 먼저 게임의 Steam/Rockstar 클라우드 세이브를 끄세요. 그렇지 않으면 이전 세이브가 돌아올 수 있습니다. 말은 유대 경험치(어떤 말이든 2,450이면 유대 레벨 4), 더러움, 배고픔을 보여 주고, 각 총기는 마모, 녹, 그을음, 더러움(0은 새것, 1은 낡음)을 보여 줍니다. 금괴는 바꾸거나 추가할 수 있습니다. 금괴는 보물 사냥으로 얻어 장물아비에게 파는 금괴이며, 온라인 골드가 아닙니다.
 
-SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.
-= Saved Games\FALCOM\ED_SORA3의 SVDATnnn.SAV 또는 Auto*.sav입니다. 미라, 세피스, 캐릭터 레벨, 아이템 수량이 들어 있습니다.
-
 SaveData.txt from a Daggerfall Unity save folder (LocalLow\\Daggerfall Workshop\\Daggerfall Unity\\Saves\\<name>-<n>). Gold carried, level, health, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank. Attributes and skills run 0 to 100.
 = Daggerfall Unity 세이브 폴더(LocalLow\Daggerfall Workshop\Daggerfall Unity\Saves\<name>-<n>)의 SaveData.txt입니다. 소지 골드, 레벨, 체력, 여덟 가지 능력치, 35개 스킬 전체, 저항, 평판, 각 지역 은행의 골드가 들어 있습니다. 능력치와 스킬은 0에서 100까지입니다.
 
@@ -17247,9 +17197,6 @@ file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Hea
 
 save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. Weapons, trinkets and slabs are stored as numbers and are not listed.
 = Saved Games\Arkane Studios\Deathloop\base\savegame\<Steam id>\SLOT01의 save.dloop입니다. 세이브의 압축 데이터는 이 PC에 있는 아무 게임의 압축 라이브러리(게임 자체 라이브러리도 가능)로 풀고 다시 압축하며, 파일의 체크섬도 다시 계산됩니다. 먼저 게임을 종료하고 해당 게임의 Steam 클라우드를 끄세요. 그렇지 않으면 Steam이 이전 세이브를 다시 가져올 수 있습니다. 무기, 장신구, 슬랩은 숫자로 저장되어 있어 나열되지 않습니다.
-
-saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, each member's level, experience, HP, EP, CP and stats, and the bag.
-= Saved Games\Falcom\ed8의 saveNNN.dat입니다. 미라, 세피스, 각 멤버의 레벨, 경험치, HP, EP, CP, 스탯, 가방이 들어 있습니다.
 
 savegame.xml from Documents\\Teardown (inside the game's data folder). Cash, tool ammunition and tool upgrades, and each mission's score. Upgrades beyond what the shop sells can look odd in the game.
 = Documents\Teardown(게임 데이터 폴더 안)의 savegame.xml입니다. 현금, 도구 탄약과 도구 강화, 각 미션의 점수가 들어 있습니다. 상점에서 파는 범위를 넘는 강화는 게임에서 이상하게 보일 수 있습니다.
@@ -21139,18 +21086,9 @@ SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\KoeiTecmo\WAR
 SAVEDATA0000.dat from Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
 = Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata의 SAVEDATA0000.dat입니다. 골드, 전략서, 각 장수의 다섯 가지 능력치 보너스를 편집합니다.
 
-SVDATnnn.SAV or Auto*.sav from Saved Games\FALCOM\ED_SORA3. Mira, sepith, character levels and the item counts.
-= Saved Games\FALCOM\ED_SORA3의 SVDATnnn.SAV 또는 Auto*.sav입니다. 미라, 세피스, 캐릭터 레벨, 아이템 개수를 편집합니다.
-
-saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, each member's level, experience, HP, EP, CP and stats, and the bag.
-= Saved Games\Falcom\ed8의 saveNNN.dat입니다. 미라, 세피스, 각 멤버의 레벨, 경험치, HP, EP, CP, 능력치와 가방을 편집합니다.
-
 # src/fmt (first-batch screens)
 Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten. Choosing a difficulty writes every place the game keeps it.
 = 먼저 게임을 종료하고 Steam 클라우드 세이브를 끄십시오. 게임의 체크섬 두 개가 다시 기록됩니다. 난이도를 선택하면 게임이 난이도를 저장하는 모든 위치에 기록됩니다.
-
-Close the game first. Counts of items already in the bag are edited; setting a count to 0 leaves the slot in the bag. The save has no checksum.
-= 먼저 게임을 종료하십시오. 이미 가방에 있는 아이템의 개수가 편집되며, 개수를 0으로 설정해도 슬롯은 가방에 남습니다. 이 세이브에는 체크섬이 없습니다.
 
 Close the game first. Both encrypted blocks are written again with their own seeds. Weapon elements and officers are shown by number; only existing elements (1 or more) and progressed officers are listed.
 = 먼저 게임을 종료하십시오. 암호화된 두 블록이 각자의 시드로 다시 기록됩니다. 무기 속성과 장수는 번호로 표시되며, 존재하는 속성(1 이상)과 진행된 장수만 나열됩니다.
@@ -21172,9 +21110,6 @@ XP at death
 
 Campaign Plus wins
 = 캠페인 플러스 승리
-
-Builder level, experience and stats, mini medals, equipment and the item slots of the pockets and the bag (item ids only; no name list is available). The island files are not opened.
-= 건축가의 레벨, 경험치, 능력치, 미니 메달, 장비, 주머니와 가방의 아이템 슬롯(아이템 ID만 해당, 이름 목록 없음). 섬 파일은 열지 않습니다.
 
 An emulator's 8 KiB .srm / .sav save. Per slot: money, each hero's level, experience, HP and MP, and the level and experience of every weapon and spirit.
 = 에뮬레이터의 8 KiB .srm / .sav 세이브입니다. 슬롯별: 돈, 각 영웅의 레벨, 경험치, HP, MP, 그리고 모든 무기와 정령의 레벨과 경험치.
@@ -22520,9 +22455,6 @@ Rank 0 is Rookie … 7 is Colonel (8 Brigadier with some classes). A stat sets t
 
 Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
 = 캐릭터는 세이브에 저장된 순서대로 번호가 매겨집니다(Cloud가 보통 첫 번째). 게임은 레벨과 장비로 최대 HP와 MP를 다시 계산할 수 있으므로, 변경을 유지하려면 레벨과 경험치를 함께 올리세요.
-
-Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. In Rebirth, level and AP can be changed up to the materia's top level.
-= 세이브에 같은 종류가 여러 개 있는 경우가 많아 각 마테리아는 슬롯 번호와 함께 나열됩니다. 누군가 장착한 마테리아는 제거할 수 없습니다. Rebirth에서는 레벨과 AP를 마테리아의 최고 레벨까지 변경할 수 있습니다.
 
 Items and materials go up to 99. Removing frees the slot when you save. Key items, currencies, outfits, folios and trophies are shown but can't be removed. Armor and accessories someone is wearing can't be removed (in Rebirth they can't be removed at all, only changed in number).
 = 아이템과 재료는 99개까지입니다. 제거하면 저장할 때 슬롯이 비워집니다. 핵심 아이템, 화폐, 의상, 폴리오, 트로피는 표시되지만 제거할 수 없습니다. 누군가 착용 중인 방어구와 액세서리는 제거할 수 없습니다(Rebirth에서는 전혀 제거할 수 없으며 수량만 변경할 수 있습니다).
@@ -32019,12 +31951,6 @@ Game screen: Lunar coins, coins collected, runs and play time of a profile XML. 
 Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe saves
 = 게임 화면: Macca와 회차, 주인공과 각 악마의 레벨, 경험치, HP, MP, 능력치, 스킬, 모든 아이템과 보석의 재고, 특수 아이템. 미국 및 유럽 세이브입니다
 
-Game screen: Mira, the eight kinds of sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and how many of every item, quartz, weapon and meal is in the bag (named)
-= 게임 화면: Mira, 세피스 8종, 각 VII반 멤버의 레벨, 경험치, HP, EP, CP, 능력치 9종, 가방에 든 모든 아이템, 쿼츠, 무기, 요리의 개수(이름별)
-
-Game screen: Mira, the seven kinds of sepith, each character's level, and how many of every item, quartz, weapon and meal the party carries (named)
-= 게임 화면: Mira, 세피스 7종, 각 캐릭터의 레벨, 파티가 가진 모든 아이템, 쿼츠, 무기, 요리의 개수(이름별)
-
 Game screen: Raw Whalebone, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…)
 = 게임 화면: Raw Whalebone, 룬, 그리고 볼트, 총알, 수류탄, 스프링 면도날, 기절 지뢰(각각 플레이어가 소지할 수 있는 한도까지), 그리고 Dishonored 2의 지도와 습득한 뼈 부적 특성 수. checkpoint.dat은 압축 해제 후 저장할 때 확인 값과 함께 다시 압축되며, game.details는 값으로 열립니다(챕터, 혼돈 수준…)
 
@@ -32395,8 +32321,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = 게임 화면: 골드, Dojo의 보관 EXP, 공유 스킬 포인트, 보관 무기 숙련도, 성의 목재, 광물, 직물. Steam 계정 번호로 복호화하고 저장할 때 다시 암호화합니다
 
-Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts
-= 게임 화면: 골드, 티켓, 망치, 간식, SP, 영혼 보드 아이템 개수
 
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day
 = 게임 화면: 골드, 나무, 철, 돌, 마나 크리스털, 대출, 날짜
@@ -32720,9 +32644,6 @@ Game screen: the best rating, best time and times completed of every mission (Le
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points
 = 게임 화면: 예산, 재료 포인트, 레스토랑 레벨, 평점, 좌석, 도시 지도 포인트
 
-Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened
-= 게임 화면: 빌더의 레벨, 경험치, 체력, 공격력, 방어력, 미니 메달, 장비, 주머니와 가방에 있는 아이템의 ID와 수량(슬롯의 CMNDAT.BIN 기준이며, 압축 데이터는 자동으로 열고 다시 봉인합니다). 섬 파일은 열지 않습니다
-
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses
 = 게임 화면: 캐러밴의 명성, 보급품, 사기, 개수 및 각 영웅의 랭크, 처치 수, 능력치 보너스 표
 
@@ -32936,9 +32857,6 @@ Opens as JSON, every value by name. The save's XOR encryption is removed and put
 Opens as JSON, every value by name: the save's LZF layers (the slot file, its boot and global entries, and the JSON kept inside strings) are unpacked and packed again on save. Condition, hunger, thirst, fatigue, skills, inventory and the player's position are in the Tree
 = JSON으로 열림, 이름이 있는 모든 값: 세이브의 LZF 레이어(슬롯 파일, 부팅 및 전역 항목, 문자열 안에 있는 JSON)는 저장할 때 압축을 풀었다가 다시 압축됩니다. 컨디션, 허기, 갈증, 피로, 스킬, 인벤토리, 플레이어 위치는 트리에 있습니다
 
-Opens as JSON, one save slot at a time: money, play time, items and equipment inside each slot, every value by name. The slot is decrypted and encrypted again on save; the other slots are left as they were
-= 세이브 슬롯을 하나씩 JSON으로 엽니다. 각 슬롯의 돈, 플레이 시간, 아이템, 장비 등 모든 값을 이름으로 표시합니다. 열 때 슬롯을 복호화하고 저장할 때 다시 암호화하며, 다른 슬롯은 그대로 유지됩니다
-
 Opens as JSON: gold nuggets, meta bonuses, achievements, characters and stats, every value by name. The save's XOR encryption is removed and put back on save
 = JSON으로 열림: 골드 너깃, 메타 보너스, 업적, 캐릭터, 통계와 이름이 있는 모든 값. 세이브의 XOR 암호화는 제거했다가 저장할 때 다시 적용됩니다
 
@@ -32950,9 +32868,6 @@ Opens as JSON: money, level, experience, ingredients and drinks, every value by 
 
 Opens as JSON: money, the roster, stats, equipment and inventory, every value by name. The save's Triple-DES encryption is removed and put back on save
 = JSON으로 열림: 돈, 로스터, 스탯, 장비, 인벤토리와 이름이 있는 모든 값. 세이브의 Triple-DES 암호화는 제거했다가 저장할 때 다시 적용됩니다
-
-Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
-= JSON으로 열림: 파티, 영입한 스타, 아이템, 룬, 스토리 플래그와 이름이 있는 모든 값. 세이브의 AES 암호화는 제거했다가 저장할 때 같은 솔트로 다시 적용됩니다
 
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists)
 = JSON으로 열림: 16진수 헤더와 base64 래퍼를 제거했다가 다시 씌우므로 모든 값이 이름으로 표시됩니다(체력과 특수 업그레이드, 열쇠, 사망 횟수, 플레이 시간, 압축된 방, 보스, 아이템 목록)
@@ -33019,9 +32934,6 @@ SlotData_0.dat … SlotData_2.dat (one per slot)
 
 Steam\\userdata\\<account>\\1794680\\remote (older builds: %APPDATA%\\Vampire_Survivors\\saves)
 = Steam\userdata\<account>\1794680\remote (이전 빌드: %APPDATA%\Vampire_Survivors\saves)
-
-Steam\\userdata\\<account>\\3375780\\remote (the save folder isn't confirmed yet)
-= Steam\userdata\<account>\3375780\remote (세이브 폴더는 아직 확인되지 않았습니다)
 
 Steam\\userdata\\<account>\\412020\\remote (and its game<n> folders)
 = Steam\userdata\<account>\412020\remote (및 그 안의 game<n> 폴더)
@@ -33229,9 +33141,6 @@ the exported save .txt
 
 the folder the game writes SAVE0.sav to (a Deltatraveler folder under LocalLow is searched; otherwise open the file with the file browser)
 = 게임이 SAVE0.sav를 쓰는 폴더 (LocalLow 아래의 Deltatraveler 폴더를 검색하며, 없으면 파일 탐색기로 파일을 여세요)
-
-the game's save files (zstd-packed)
-= 게임의 세이브 파일 (zstd로 압축)
 
 thp_player_profile_adf (also in each slots folder)
 = thp_player_profile_adf (각 slots 폴더에도 있음)
@@ -34114,12 +34023,6 @@ Kiryu's money, the hostess club's money and his experience. The save has no chec
 
 Level, experience, gold, attributes, unspent points and skill points; the file's size and checksum are fixed when you save. Gold can be at most 10,000 × level on the character.
 = 레벨, 경험치, 골드, 속성, 미사용 포인트, 스킬 포인트입니다. 파일의 크기와 체크섬은 저장할 때 수정됩니다. 골드는 캐릭터에서 최대 10,000 × 레벨까지 가능합니다.
-
-Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values.
-= Mira, DP, 메달, Sepith, 플레이 시간, 난이도, 모든 캐릭터의 능력치, 유대 값입니다.
-
-Mira, the eight sepith and each character's experience, HP and EP.
-= Mira, 여덟 종류의 sepith, 각 캐릭터의 경험치, HP, EP입니다.
 
 Money, experience and skill orbs for each of the five playable characters. The save has no checksum; close the game first.
 = 플레이 가능한 다섯 캐릭터 각각의 돈, 경험치, 스킬 오브입니다. 세이브에는 체크섬이 없습니다. 먼저 게임을 종료하세요.
@@ -40554,19 +40457,7 @@ Toughness
 = 강인함
 
 # The Legend of Heroes: Trails of Cold Steel III
-Close the game first. Counts of items already in the bag are edited by item number; the game's item names are not in the save. Setting a count to 0 leaves the slot in the bag.
-= 먼저 게임을 종료하세요. 이미 가방에 있는 아이템의 개수를 아이템 번호별로 편집합니다. 아이템 이름은 저장 파일에 들어 있지 않습니다. 개수를 0으로 해도 칸은 가방에 남습니다.
-
-Game screen: how many of every item is in the bag, by item number (the save does not hold the game's item names)
-= 게임 화면: 가방에 든 각 아이템의 개수를 아이템 번호별로 표시합니다(저장 파일에는 아이템 이름이 없습니다)
-
-saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
-= Saved Games\FALCOM\ed8_psv3의 saveNNN.dat. 이미 가방에 있는 각 아이템의 개수를 아이템 번호별로 편집합니다. 아이템 이름은 저장 파일에 저장되어 있지 않습니다. 먼저 게임을 종료하세요.
-
 # The Legend of Heroes: Trails of Cold Steel IV
-saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
-= Saved Games\FALCOM\ed8_psv4의 saveNNN.dat(autosave00.dat는 자동 저장). 이미 가방에 있는 각 아이템의 개수를 아이템 번호별로 편집합니다. 아이템 이름은 저장 파일에 저장되어 있지 않습니다. 먼저 게임을 종료하세요.
-
 # Legend of Mana
 Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
 = 먼저 게임을 종료하세요. 저장 파일의 체크섬은 자동으로 다시 기록됩니다. 이 게임의 Steam 클라우드를 끄지 않으면 클라우드 사본이 편집한 저장 파일을 덮어쓸 수 있습니다.
@@ -40711,11 +40602,7 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 = 게임 화면: 사용 중인 슬롯마다 코인, 샤인 스프라이트, Star Pieces, 마리오의 레벨, 스타 포인트, HP, FP, BP, 스타 파워. 슬롯의 체크섬 두 개가 다시 계산됩니다
 
 # Castlevania: Aria of Sorrow
-A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
-= GBA 에뮬레이터의 .sav 세이브입니다. 사용 중인 슬롯마다 레벨, 경험치, 골드, HP, MP, 능력치 4종을 다루며, 레벨과 골드는 세이브 미리보기에도 기록됩니다.
 
-Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview)
-= 게임 화면: 사용 중인 슬롯마다 레벨, 경험치, 골드, HP, MP, 능력치 4종(레벨과 골드는 미리보기에도 반영)
 
 # Advance Wars
 COs
@@ -40769,30 +40656,16 @@ Sonja
 Sturm
 = Sturm
 
-A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
-= GBA 에뮬레이터의 .sav 세이브입니다. 가장 최근 세이브의 코인과 포인트, 해금된 CO, 해금된 배틀 맵 그룹을 다룹니다.
 
-Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups
-= 게임 화면: 가장 최근 세이브의 코인과 포인트, 해금된 CO와 배틀 맵 그룹
 
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = 힘 / 마력
 
-Slot 1 units
-= 슬롯 1: 유닛
 
-Slot 2 units
-= 슬롯 2: 유닛
 
-Slot 3 units
-= 슬롯 3: 유닛
 
-A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
-= GBA 에뮬레이터의 .sav 세이브입니다. 사용 중인 슬롯마다 자금과 각 유닛의 레벨, 경험치, 최대 HP, 능력치를 다룹니다. 중단 저장은 유닛의 사본을 따로 가지므로, 변경을 보려면 챕터를 다시 시작하세요.
 
-Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance
-= 게임 화면: 사용 중인 슬롯마다 자금과 각 유닛의 레벨, 경험치, 최대 HP, 힘 / 마력, 기술, 속도, 행운, 수비, 마방. 슬롯의 체크가 다시 계산됩니다
 
 # Kingdom Hearts Chain of Memories
 Riku 1
@@ -41121,8 +40994,6 @@ If the name or location shows wrong letters, pick the language Windows was set t
 = 이름이나 위치의 글자가 깨져 보이면 저장할 때의 Windows 언어를 선택하세요. 표시만 바뀌며 세이브 파일은 변경되지 않습니다.
 
 # Bloodborne
-A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
-= 복호화된 PS4 세이브(먼저 복호화하세요) 또는 shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 의 shadPS4 세이브. 혈의 유산, 통찰, 레벨, 여섯 가지 능력치, 소지품과 보관함에 있는 소모품과 재료의 수량을 편집합니다. 체력과 스태미나는 표시만 됩니다. 파일에 체크섬이 없습니다. 먼저 게임을 닫고, 온라인으로 플레이하는 PlayStation Network 프로필에 편집한 세이브를 넣지 마세요.
 
 # src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
 Bonfires
@@ -41152,8 +41023,6 @@ Bloodtinge
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = 먼저 게임을 닫으세요. 복호화된 세이브입니다. PS4 파일은 먼저 복호화해야 하며, 아니면 shadPS4 세이브여야 합니다. 실제 PlayStation Network 프로필을 변경하고 온라인에 접속하면 계정이 정지될 수 있습니다.
 
-Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Editing a save on a PlayStation Network profile you play online with can get the account banned
-= 게임 화면: 혈의 유산, 통찰, 레벨, 여섯 가지 능력치, 소지품과 보관함의 소모품 및 재료 수량(체력과 스태미나는 표시만). 복호화된 PS4 세이브 또는 shadPS4 세이브를 엽니다. 파일에 체크섬이 없습니다. 온라인으로 플레이하는 PlayStation Network 프로필의 세이브를 편집하면 계정이 정지될 수 있습니다
 
 Insight
 = 통찰
@@ -42252,8 +42121,6 @@ Opens camaraderie for every soldier shown as "?" in the game's Camaraderie list.
 e.g. fire
 = 예: fire
 
-Items, weapons, armor and accessories you already carry, up to 99 of each.
-= 이미 가지고 있는 아이템, 무기, 방어구, 액세서리이며 각각 최대 99개입니다.
 
 Materia
 = 마테리아
@@ -44108,6 +43975,429 @@ Magic and abilities
 Learn all magic
 = 모든 마법 습득
 
+Transmuter chips
+= 변환 칩
+
+Folios and manuscripts
+= 폴리오와 비전서
+
+Chocobo gear
+= 초코보 장비
+
+Queen's Blood cards
+= 퀸즈 블러드 카드
+
+Treasure Trove
+= 보물 모음
+
+The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
+= 게임은 레벨과 장비로 최대 HP와 MP를 다시 계산할 수 있으므로, 변경을 유지하려면 레벨과 경험치를 함께 올리세요.
+
+Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. Level and AP go up to the materia's top level. In Remake, AP counts from the last level, so it stays below what the next level takes.
+= 세이브에 같은 종류가 여러 개 있는 경우가 많아 각 마테리아는 슬롯 번호와 함께 나열됩니다. 누군가 장착한 마테리아는 제거할 수 없습니다. 레벨과 AP는 마테리아의 최고 레벨까지 올릴 수 있습니다. 리메이크에서는 AP가 지난 레벨부터 계산되므로 다음 레벨에 필요한 양까지입니다.
+
+Gil, the inventory and materia (add, remove and change amounts), weapons, party levels, HP, MP and experience. The game may recalculate max HP and MP from level and equipment when it loads.
+= 길, 소지품과 마테리아(추가, 삭제, 수량 변경), 무기, 파티의 레벨, HP, MP, 경험치입니다. 게임을 불러올 때 레벨과 장비에 따라 최대 HP와 MP가 다시 계산될 수 있습니다.
+
+An added weapon has no upgrades and empty materia slots, like one you just found.
+= 추가한 무기는 막 얻은 무기처럼 강화가 없고 마테리아 슬롯이 비어 있습니다.
+
+Convictions
+= 신념
+
+Liberty conviction
+= 신념: 자유
+
+Utility conviction
+= 신념: 실리
+
+Morality conviction
+= 신념: 도덕
+
+Game screen: money, the three convictions, the level and experience of everyone in your army, and every battle item, upgrade material, medal and accessory by name, including ones you don't have, with a Max crafting materials button
+= 게임 화면: 돈, 세 가지 신념, 부대원 전원의 레벨과 경험치, 그리고 갖고 있지 않은 것까지 모든 전투 아이템, 강화 재료, 훈장, 액세서리를 이름으로 표시하며 제작 재료 최대 버튼이 있습니다
+
+Sets every upgrade material to 99, the most the game holds, including the ones you don't have yet.
+= 아직 없는 것까지 모든 강화 재료를 게임의 최대치인 99로 설정합니다.
+
+TRIANGLE_STRATEGY-SaveData_0.sav to SaveData_9.sav from Documents\My Games\TRIANGLE_STRATEGY\Steam, the autosave too. Money, convictions, everyone's level, and what you carry. The other stats follow a new level in the next battle. Accessories can only go up, because some of them may be worn.
+= Documents\My Games\TRIANGLE_STRATEGY\Steam의 TRIANGLE_STRATEGY-SaveData_0.sav부터 SaveData_9.sav까지와 자동 저장. 돈, 신념, 모두의 레벨, 소지품. 다른 능력치는 다음 전투에서 새 레벨에 맞춰집니다. 액세서리는 착용 중인 것이 있을 수 있어 늘리기만 할 수 있습니다.
+
+TRIANGLE_STRATEGY-SaveData_0.sav … SaveData_9.sav (AutoSaveData is the autosave)
+= TRIANGLE_STRATEGY-SaveData_0.sav … SaveData_9.sav (AutoSaveData는 자동 저장)
+
+Magic items
+= 마법 아이템
+
+Throwing items
+= 투척 아이템
+
+Class items
+= 클래스 체인지 아이템
+
+Seeds
+= 씨앗
+
+Game screen: Lucre, every consumable, magic item, throwing item, class item and seed by name, including ones you don't have, and each party member's level and total experience
+= 게임 화면: 루크, 모든 소비·마법·투척·클래스 체인지 아이템과 씨앗(아직 없는 것도 이름으로 표시), 각 파티원의 레벨과 총 경험치
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, items, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= %LOCALAPPDATA%\Mana\Saved\SaveGames의 SDAT<nn>.sav. 루크, 아이템, 각 파티원의 레벨과 총 경험치. 다른 능력치는 레벨에 맞춰 다시 계산되지 않습니다. 먼저 게임을 종료하세요.
+
+DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
+= gsd1 폴더의 DataN. 포치, 모든 전투원의 레벨, 능력치, 문장과 창고.
+
+DataN in the gsd2 folder. Potch, every fighter's level, stats, gear and runes, the bag and the warehouse.
+= gsd2 폴더의 DataN. 포치, 모든 전투원의 레벨, 능력치, 장비, 문장, 가방과 창고.
+
+Game screens for both games: Potch, every fighter's level, stats and runes, and the warehouse, where you can add items. In the second game also gear, carried items and the bag. Gear and runes keep to what each fighter can wear
+= 두 게임 모두의 게임 화면: 포치, 모든 전투원의 레벨, 능력치, 문장, 그리고 아이템을 추가할 수 있는 창고. 두 번째 게임에서는 장비, 소지 아이템, 가방도 바꿀 수 있습니다. 장비와 문장은 각자 착용할 수 있는 것만 고를 수 있습니다
+
+Head rune
+= 머리 문장
+
+Right hand rune
+= 오른손 문장
+
+Left hand rune
+= 왼손 문장
+
+Weapon rune
+= 무기 문장
+
+Headquarters
+= 본거지
+
+Names
+= 이름
+
+Potch
+= 포치
+
+Rune
+= 문장
+
+savedata.dat or NNN_save.bin. The party, bonds and sepith.
+= savedata.dat 또는 NNN_save.bin. 파티, 인연, Sepith.
+
+Game screen: mira, DP, medals, sepith, difficulty, bonds, and the level, experience, HP, EP, CP and stats of the four in the party
+= 게임 화면: Mira, DP, 메달, Sepith, 난이도, 인연, 그리고 파티 네 명의 레벨, 경험치, HP, EP, CP와 능력치
+
+%USERPROFILE%\\Saved Games\\FALCOM\\Zero\\data<nnnn> (KAI: its own Saved Games folder)
+= %USERPROFILE%\Saved Games\FALCOM\Zero\data<nnnn> (KAI: 자체 Saved Games 폴더)
+
+saveNNN.dat. The yen and items of the story you are playing.
+= saveNNN.dat. 지금 플레이 중인 이야기의 엔과 아이템.
+
+Game screen: yen and items by name. You can add items you don't have
+= 게임 화면: 엔과 아이템(이름으로 표시). 없는 아이템도 추가할 수 있습니다
+
+S-Tokens
+= S-Tokens
+
+G-Tokens
+= G-Tokens
+
+Sets the Onyx Steel and ingredients you carry to 99, a full stack.
+= 가지고 있는 Onyx Steel과 식재료를 한 묶음의 최대치인 99로 설정합니다.
+
+savedata from the folder of a save. The party, sepith and items.
+= 저장 폴더의 savedata. 파티, Sepith, 아이템.
+
+Game screen: mira, S-Tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= 게임 화면: Mira, S-Tokens, Sepith, 난이도, 각 캐릭터의 경험치, HP, EP, CP와 모든 아이템(이름으로 표시). 없는 아이템도 추가할 수 있습니다
+
+Game screen: mira, G-Tokens, casino tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= 게임 화면: Mira, G-Tokens, 카지노 토큰, Sepith, 난이도, 각 캐릭터의 경험치, HP, EP, CP와 모든 아이템(이름으로 표시). 없는 아이템도 추가할 수 있습니다
+
+Game screen: mira, medals, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= 게임 화면: Mira, 메달, Sepith, 난이도, 각 캐릭터의 경험치, HP, EP, CP와 모든 아이템(이름으로 표시). 없는 아이템도 추가할 수 있습니다
+
+Upgrade materials
+= 강화 재료
+
+Food and drinks
+= 음식과 음료
+
+Clothing
+= 의복
+
+Quartz
+= 쿼츠
+
+Arts plug-ins
+= 아츠 플러그인
+
+Arts drivers
+= 아츠 드라이버
+
+Command battles
+= 커맨드 배틀
+
+Field battles
+= 필드 배틀
+
+L.G.C. alignment (points)
+= L.G.C. 얼라인먼트 (포인트)
+
+Gray
+= Gray
+
+user.dat from the folder of a save. The party, L.G.C. alignment, sepith and items.
+= 저장 폴더의 user.dat. 파티, L.G.C. 얼라인먼트, Sepith, 아이템.
+
+user.dat from the folder of a save. The party, sepith and items.
+= 저장 폴더의 user.dat. 파티, Sepith, 아이템.
+
+Set a number for an item you don't have to add it. What a character wears isn't counted here.
+= 없는 아이템에 개수를 넣으면 추가됩니다. 캐릭터가 착용한 것은 여기에 포함되지 않습니다.
+
+Sets the U-Materials you carry to 250, and the Onyx Steel and ingredients to 99. That is the most the game holds.
+= 가지고 있는 U-머티리얼을 250, Onyx Steel과 식재료를 99로 설정합니다. 게임의 최대치입니다.
+
+Game screen: mira, sepith, difficulty, L.G.C. alignment, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= 게임 화면: Mira, Sepith, 난이도, L.G.C. 얼라인먼트, 각 캐릭터의 경험치, HP, EP, CP와 모든 아이템(이름으로 표시). 없는 아이템도 추가할 수 있습니다
+
+Game screen: mira, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= 게임 화면: Mira, Sepith, 난이도, 각 캐릭터의 경험치, HP, EP, CP와 모든 아이템(이름으로 표시). 없는 아이템도 추가할 수 있습니다
+
+%USERPROFILE%\\Saved Games\\Falcom\\Trails in the Sky 1st Chapter\\savedata\\save<NNN>
+= %USERPROFILE%\Saved Games\Falcom\Trails in the Sky 1st Chapter\savedata\save<NNN>
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here.
+= 문서\My Games\The Last Remnant의 savegame00 이후(PC 오리지널판). 골드, 배틀 랭크와 그 경험치, 이름으로 표시되는 아이템 가방을 편집합니다. 개수를 입력하면 없는 아이템도 추가됩니다. 유니언과 장비는 여기서 편집할 수 없습니다.
+
+Game screen (original PC release): gold, Battle Rank and its experience, play time, the Mr. Diggs attempts, and the item bag by name: consumables, crafting materials, monster parts, captured monsters and recipes, including ones you don't have. A Max crafting materials button fills what you carry
+= 게임 화면(PC 오리지널판): 골드, 배틀 랭크와 그 경험치, 플레이 시간, 디그스 씨의 도전 횟수, 이름으로 표시되는 아이템 가방(소모품, 제작 재료, 몬스터 부위, 포획한 몬스터, 제작법, 없는 것도 추가 가능). 가지고 있는 제작 재료를 최대로 채우는 버튼도 있습니다
+
+Sets every material and monster part you carry to 100, the most the game holds.
+= 가지고 있는 모든 재료와 몬스터 부위를 게임의 최대치인 100으로 설정합니다.
+
+Monster parts
+= 몬스터 부위
+
+Captured monsters
+= 포획한 몬스터
+
+Other finds
+= 기타 획득품
+
+SAVEDATA.BIN from Documents\\My Games\\STRANGER OF PARADISE FINAL FANTASY ORIGIN. Materials, job crests, job experience and points, and the money and items of the Rift Labyrinth. Things you haven't found yet show up once you have one.
+= Documents\My Games\STRANGER OF PARADISE FINAL FANTASY ORIGIN의 SAVEDATA.BIN. 재료, 잡 문장, 잡 경험치와 포인트, 균열 미궁의 돈과 아이템. 아직 찾지 못한 것은 하나라도 얻으면 표시됩니다.
+
+Game screen: every material and job crest you have, by name, the experience of each job for all five party members, job points, and the money and items of the Rift Labyrinth
+= 게임 화면: 가지고 있는 모든 재료와 잡 문장(이름으로 표시), 파티원 5명의 잡별 경험치, 잡 포인트, 균열 미궁의 돈과 아이템
+
+Dragon Treasure
+= 용의 보물
+
+Void Treasure
+= 공허의 보물
+
+Manikin Material
+= 모조품 재료
+
+Job crests
+= 잡 문장
+
+Rift Labyrinth items
+= 균열 미궁 아이템
+
+Job experience
+= 잡 경험치
+
+Job points
+= 잡 포인트
+
+Jack EXP
+= 잭 경험치
+
+Ash EXP
+= 애쉬 경험치
+
+Jed EXP
+= 제드 경험치
+
+Neon EXP
+= 네온 경험치
+
+Sophia EXP
+= 소피아 경험치
+
+slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills.
+= Documents\My Games\Secret of Mana의 slot_01.sav 등 세이브. 돈, 파티, 아이템, 무기와 마법 숙련도.
+
+Game screen: money, each hero's experience, HP and MP, the healing items, and the weapon and magic skills
+= 게임 화면: 돈, 영웅별 경험치·HP·MP, 회복 아이템, 무기와 마법 숙련도
+
+Weapon skills (100 per level)
+= 무기 숙련도 (레벨당 100)
+
+Magic (100 per level)
+= 마법 (레벨당 100)
+
+Royal Jam
+= 로열 젤리
+
+Faerie Walnut
+= 요정의 호두
+
+Medical Herb
+= 약초
+
+Cup of Wishes
+= 천사의 성배
+
+Randi
+= 랜디
+
+Primm
+= 프림
+
+Popoi
+= 포포이
+
+SVDATnnn.SAV. Mira, sepith, the levels of the characters and the items.
+= SVDATnnn.SAV. Mira, Sepith, 캐릭터의 레벨과 아이템.
+
+SVDATnnn.SAV or Auto*.sav. Mira, sepith, the levels of the characters and the items.
+= SVDATnnn.SAV 또는 Auto*.sav. Mira, Sepith, 캐릭터의 레벨과 아이템.
+
+Sets the ingredients you carry to 99, the most the game holds.
+= 가지고 있는 재료를 게임의 최대치인 99로 맞춥니다.
+
+saveNNN.dat. The money, sepith and items of the party you are playing.
+= saveNNN.dat. 지금 플레이 중인 파티의 돈, Sepith, 아이템.
+
+Game screen: mira, sepith and every item by name. You can add items you don't have
+= 게임 화면: Mira, Sepith와 모든 아이템(이름으로 표시). 없는 아이템도 추가할 수 있습니다
+
+Saved Games\\FALCOM, in the game's own folder
+= Saved Games\FALCOM 안의 게임 폴더
+
+SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items.
+= AppData\Local\FF4A의 SAVE.BIN(PC용 3D 버전). 모든 이야기의 세이브가 들어 있습니다. 하나를 골라 길, 파티, 아이템을 편집하세요.
+
+Game screen: gil, each party member's experience, max HP, max MP and attributes, and every item by name, including ones you don't have, for each save of every tale
+= 게임 화면: 모든 이야기의 세이브마다 길, 파티원별 경험치·최대 HP·최대 MP·능력치, 이름으로 표시되는 모든 아이템(없는 것도 추가 가능)
+
+Set a number for an item you don't have to add it. Items for the story and tails for trading show once you have them.
+= 없는 아이템도 개수를 입력하면 추가됩니다. 이야기용 아이템과 교환용 꼬리는 획득한 뒤에 표시됩니다.
+
+Saves in the file
+= 파일 안의 세이브
+
+SAVE.BIN from AppData\\Local\\FF3_Win32 (the 3D version on PC). It holds the three saves and the quicksave; pick one to edit its gil, party, jobs and items.
+= AppData\Local\FF3_Win32의 SAVE.BIN(PC용 3D 버전). 세이브 세 개와 빠른 저장이 들어 있습니다. 하나를 골라 길, 파티, 직업, 아이템을 편집하세요.
+
+Game screen: gil, each party member's experience, HP and job levels, and every item, weapon, piece of armor and spell by name, including ones you don't have, for each save
+= 게임 화면: 세이브마다 길, 파티원별 경험치·HP·직업 레벨, 이름으로 표시되는 모든 아이템·무기·방어구·마법(없는 것도 추가 가능)
+
+Levels follow the experience after the next battle.
+= 레벨은 다음 전투가 끝나면 경험치에 맞춰집니다.
+
+Job levels
+= 직업 레벨
+
+Set a number for an item you don't have to add it.
+= 없는 아이템도 개수를 입력하면 추가됩니다.
+
+Analyze every enemy met
+= 만난 적 모두 분석
+
+Marks the enemies you have fought as analyzed, so their weaknesses show.
+= 싸워 본 적을 분석 완료로 표시해 약점이 보이게 합니다.
+
+root.json from Documents\\My Games\\FANTASIAN Neo Dimension\\Steam. One save slot is open at a time. Close the game first.
+= 문서\My Games\FANTASIAN Neo Dimension\Steam의 root.json. 한 번에 저장 슬롯 하나만 열립니다. 먼저 게임을 종료하세요.
+
+Game screen: money, each party member's experience, skill points, HP and MP, the count of every item, and adding items you don't have. One save slot is open at a time and the others are left as they were
+= 게임 화면: 돈, 파티원별 경험치·스킬 포인트·HP·MP, 모든 아이템 수량, 없는 아이템 추가. 한 번에 슬롯 하나만 열리며 나머지는 그대로 유지됩니다
+
+Items go by the names the game uses inside. Special gear, box keys, materials and growth map items show once you have found them.
+= 아이템 이름은 게임 내부에서 쓰는 이름입니다. 특수 장비, 상자 열쇠, 재료, 성장 맵 아이템은 획득한 뒤에 표시됩니다.
+
+Building blocks
+= 건축 블록
+
+Extra hit points
+= 추가 체력
+
+Food and medicine
+= 음식과 약
+
+Furniture
+= 가구
+
+Seeds and plants
+= 씨앗과 식물
+
+Mini medals handed in
+= 건넨 작은 메달
+
+Materials that never run out
+= 떨어지지 않는 재료
+
+Make all of them endless
+= 모두 무한으로 만들기
+
+The game gives these for a completed island list. Materials you haven't found yet aren't listed.
+= 섬 목록을 완성하면 게임에서 주는 것입니다. 아직 찾지 못한 재료는 표시되지 않습니다.
+
+Sets every material in your bag to 999, a full slot. Story items are left alone.
+= 가방의 모든 재료를 한 칸의 최대치인 999개로 설정합니다. 이야기 아이템은 그대로 둡니다.
+
+Set a number for an item you don't have to add it to a free slot of the bag. A second slot of the same item, or the same item in another colour, has a number behind its name.
+= 없는 아이템에 개수를 넣으면 가방의 빈칸에 추가됩니다. 같은 아이템의 두 번째 칸이나 다른 색상은 이름 뒤에 번호가 붙습니다.
+
+CMNDAT.BIN from the folder of a save slot (B00, B01 or B02). The builder, mini medals, equipment and items. Buildings are in other files and don't open here.
+= 저장 슬롯 폴더(B00, B01, B02)의 CMNDAT.BIN. 빌더, 작은 메달, 장비, 아이템. 건축물은 다른 파일에 있어 여기서 열리지 않습니다.
+
+Game screen: the builder's level, experience and stats, mini medals, equipment, and the items of the bag and pockets by name. Items can be added, and materials can be set to never run out
+= 게임 화면: 빌더의 레벨, 경험치와 능력치, 작은 메달, 장비, 가방과 단축 바의 아이템(이름으로 표시). 아이템을 추가하고 재료를 무한으로 만들 수 있습니다
+
+saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
+= Saved Games\Falcom\ed8의 saveNNN.dat. Mira, Sepith, 아이템과 각 멤버의 레벨, 경험치, HP, EP, CP, 능력치.
+
+saveNNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing.
+= saveNNN.dat. Mira, Sepith, 캐릭터의 레벨과 지금 플레이 중인 파티의 아이템.
+
+saveNNN.dat or autosaveNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing.
+= saveNNN.dat 또는 autosaveNN.dat. Mira, Sepith, 캐릭터의 레벨과 지금 플레이 중인 파티의 아이템.
+
+Close the game first. The save has no checksum.
+= 먼저 게임을 종료하세요. 세이브에 체크섬이 없습니다.
+
+Sets the U-Materials and ingredients you carry to the most the game holds. Zemurian Ore is left alone, because the story hands it out.
+= 가지고 있는 U-Material과 재료를 게임의 최대치로 맞춥니다. Zemurian Ore는 스토리에서 주어지므로 그대로 둡니다.
+
+Game screen: Mira, sepith, the levels of the characters and items by name. You can add items you don't have
+= 게임 화면: Mira, Sepith, 캐릭터 레벨과 아이템(이름으로 표시). 없는 아이템도 추가할 수 있습니다
+
+Game screen: Mira, sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and items by name. You can add items you don't have
+= 게임 화면: Mira, Sepith, VII반 각 멤버의 레벨, 경험치, HP, EP, CP와 능력치 9종, 아이템(이름으로 표시). 없는 아이템도 추가할 수 있습니다
+
+saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
+= Saved Games\Falcom\ed8의 saveNNN.dat. Mira, Sepith, 아이템과 각 멤버의 레벨, 경험치, HP, EP, CP, 능력치.
+
+savedata.dat or NNN_save.bin. The party, bonds, sepith and items.
+= savedata.dat 또는 NNN_save.bin. 파티, 인연, Sepith, 아이템.
+
+Detective points (DP)
+= 수사 포인트 (DP)
+
+Arts strength
+= 아츠 공격력
+
+Arts defence
+= 아츠 방어력
+
+Sets the U-Materials, ores, cloths and ingredients you carry to 99, the most the game holds.
+= 가지고 있는 U-머티리얼, 광석, 천, 식재료를 99로 설정합니다. 게임의 최대치입니다.
+
+Game screen: mira, DP, medals, sepith, difficulty, bonds, each character's level, HP, EP, CP and stats, and the bag with every item by name. You can add items you don't have
+= 게임 화면: Mira, DP, 메달, Sepith, 난이도, 인연, 각 캐릭터의 레벨, HP, EP, CP와 능력치, 그리고 가방의 모든 아이템을 이름으로 표시합니다. 없는 아이템도 추가할 수 있습니다
+
 Art manuals
 = 아츠 교본
 
@@ -44975,20 +45265,11 @@ Library files
 Screen filters
 = 화면 필터
 
-In the ring menu
-= 링 메뉴 안
-
 savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).
 = Steam판 savedata.bin. 돈으로 무기를 사고 강화하며, 교환 포인트로 보너스 특전을 삽니다. 구매한 의상, 화면 필터, 무한 탄약, 라이브러리 파일을 여기서 켜고 끌 수 있습니다(피규어는 제외).
 
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = 게임 화면: 돈, 교환 포인트, 구매한 보너스 특전(의상, 화면 필터, 무한 탄약, 라이브러리 파일)(Steam판). 세이브는 복호화되고 체크섬이 다시 계산됩니다. 예전 Games for Windows Live 세이브는 지원하지 않습니다
-
-Game screen: Lucre, item counts (by the game's item codes), and each party member's level and total experience
-= 게임 화면: Lucre, 아이템 개수(게임의 아이템 코드로 표시), 각 파티원의 레벨과 총 경험치
-
-SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
-= %LOCALAPPDATA%\Mana\Saved\SaveGames의 SDAT<nn>.sav. Lucre, 가지고 있는 각 아이템의 개수(소모품, 코인과 카드, 씨앗. 게임의 아이템 코드로 표시), 각 파티원의 레벨과 총 경험치. 링 메뉴에는 한 아이템을 최대 9개까지 넣을 수 있습니다. 그 수는 소지 개수 이하로 유지하세요. 다른 능력치는 레벨에서 다시 계산되지 않습니다. 먼저 게임을 종료하세요.
 
 Research (0 not started, 1 done)
 = 연구 (0 시작 안 함, 1 완료)
@@ -45192,17 +45473,11 @@ Battle Rank experience
 Close the game first. The save's SHA-1 check value is written again for you.
 = 먼저 게임을 닫으세요. 세이브의 SHA-1 확인 값은 자동으로 다시 기록됩니다.
 
-Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten
-= 게임 화면(PC 오리지널판): 골드와 누적 획득 골드, 배틀 랭크와 그 경험치, 플레이 시간, 처치한 몬스터 수, 디그스 씨의 도전 횟수. 세이브의 SHA-1 확인 값을 다시 씁니다
-
 Most attempts allowed
 = 허용되는 최대 도전 횟수
 
 Mr. Diggs
 = 디그스 씨
-
-savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
-= Documents\\My Games\\The Last Remnant의 savegame00 이후(PC 오리지널판). 골드, 배틀 랭크와 그 경험치, 플레이 시간, 처치한 몬스터 수, 디그스 씨의 도전 횟수. 세이브의 SHA-1 확인 값을 다시 씁니다. 유니언, 아이템, 장비는 아직 편집할 수 없습니다.
 
 Milestone perks
 = 마일스톤 퍽
@@ -47726,6 +48001,945 @@ Game screen: each player character's experience, vitality, attributes, abilities
 
 Close the emulator first.
 = 먼저 에뮬레이터를 종료하십시오.
+
+Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
+= 먼저 게임이나 에뮬레이터를 종료하세요. 체크한 문은 오디세이호에 넣어야 합니다. 왕국의 스토리를 진행시키는 문은 게임에서 직접 모아야 합니다. 이름은 영어로 표시됩니다.
+
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+= Switch 게임의 File1.bin~File5.bin: 코인, 왕국별 파워 문, 의상, 모자, 기념품, 스티커.
+
+Moons collected
+= 모은 파워 문
+
+Power Moons
+= 파워 문
+
+Life-Up Heart
+= 라이프 업 하트
+
+Assist Mode
+= 도우미 모드
+
+Coins collected in all
+= 모은 코인 합계
+
+Jump-Rope Challenge
+= 줄넘기
+
+Beach Volleyball
+= 비치발리볼
+
+Souvenirs
+= 기념품
+
+there is no free slot left
+= 남은 빈 칸이 없습니다
+
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+= 게임 화면: 코인, 라이프 업 하트, 도우미 모드, 미니게임 기록 두 가지, 왕국별 모든 파워 문, 마리오가 가진 의상, 모자, 기념품, 스티커
+
+File1.bin to File5.bin (title id 0100000000010000)
+= File1.bin~File5.bin(타이틀 ID 0100000000010000)
+
+Banana Juice
+= 바나나 주스
+
+Big Switch
+= 큰 스위치
+
+Blue Balloon
+= 파란 풍선
+
+Close the game or emulator first.
+= 먼저 게임이나 에뮬레이터를 종료하세요.
+
+Close the game or emulator first. Abilities you add early can open areas out of order, so keep a copy of the save.
+= 먼저 게임이나 에뮬레이터를 종료하세요. 능력을 일찍 추가하면 지역이 순서와 다르게 열릴 수 있으니 세이브 사본을 보관하세요.
+
+Close the game or emulator first. Hidden Waddle Dees and missions can be changed in stages you have cleared. Names show in English.
+= 먼저 게임이나 에뮬레이터를 종료하세요. 숨은 웨이들 디와 미션은 클리어한 스테이지에서 바꿀 수 있습니다. 이름은 영어로 표시됩니다.
+
+Close the game or emulator first. Names show in English.
+= 먼저 게임이나 에뮬레이터를 종료하세요. 이름은 영어로 표시됩니다.
+
+Copy Abilities
+= 카피 능력
+
+Cranky Kong Barrel
+= 크랭키콩 통
+
+Crash Guard
+= 충돌 방지
+
+Diddy Kong Barrel
+= 디디콩 통
+
+Dixie Kong Barrel
+= 딕시콩 통
+
+Dream Friends
+= 드림 프렌즈
+
+Drifts
+= 드리프트
+
+Figures
+= 피규어
+
+Flower Coins
+= 플라워 코인
+
+Game screen: Banana Coins, balloons and the items from Funky's shop
+= 게임 화면: 바나나 코인, 풍선, 펑키 상점의 아이템
+
+Game screen: Star Coins, Rare Stones, Waddle Dees, cleared stages, Copy Abilities and figures
+= 게임 화면: 스타 코인, 레어 스톤, 웨이들 디, 클리어한 스테이지, 카피 능력, 피규어
+
+Game screen: coins, Flower Coins and the lives of all four players
+= 게임 화면: 코인, 플라워 코인, 플레이어 4명의 목숨
+
+Game screen: energy, missiles and Power Bombs with their maximums, suits, beams, missiles and every other ability, and play time
+= 게임 화면: 에너지, 미사일, 파워 봄과 각 최대치, 슈트, 빔, 미사일과 그 밖의 모든 능력, 플레이 시간
+
+Game screen: for each file the lives, Point Stars, stages with their Big Switches, and Dream Friends
+= 게임 화면: 파일별 목숨, 포인트 스타, 큰 스위치가 있는 스테이지, 드림 프렌즈
+
+Game screen: total coins, drifts, jump boosts and turbos
+= 게임 화면: 총 코인, 드리프트, 점프 액션, 터보 횟수
+
+Green Balloon
+= 초록 풍선
+
+Heart Boost
+= 하트 부스트
+
+Hidden Waddle Dees
+= 숨은 웨이들 디
+
+Jump Boosts
+= 점프 액션
+
+Maximum Power Bombs
+= 파워 봄 최대치
+
+Maximum missiles
+= 미사일 최대치
+
+Mini-Turbos
+= 미니 터보
+
+Missions done
+= 완료한 미션
+
+Player 3
+= 플레이어 3
+
+Player 4
+= 플레이어 4
+
+Point Stars
+= 포인트 스타
+
+Power Bombs
+= 파워 봄
+
+Rare Stones
+= 레어 스톤
+
+Rare piece
+= 레어 피스
+
+Red Balloon
+= 빨간 풍선
+
+Samus
+= 사무스
+
+Squawks
+= 스쿽스
+
+Star Coins
+= 스타 코인
+
+Super Mini-Turbos
+= 슈퍼 미니 터보
+
+Ultra Mini-Turbos
+= 울트라 미니 터보
+
+common.bmssv in a profile folder (title id 010093801237C000)
+= 프로필 폴더의 common.bmssv (타이틀 ID 010093801237C000)
+
+common.bmssv in a profile folder: energy, missiles, Power Bombs, suits, beams and abilities.
+= 프로필 폴더의 common.bmssv: 에너지, 미사일, 파워 봄, 슈트, 빔, 능력.
+
+file0, file1 or file2 (title id 01004D300C5AE000)
+= file0, file1 또는 file2 (타이틀 ID 01004D300C5AE000)
+
+file0, file1 or file2 from the Switch game: Star Coins, Rare Stones, Waddle Dees, Copy Abilities and figures.
+= Switch 게임의 file0, file1 또는 file2: 스타 코인, 레어 스톤, 웨이들 디, 카피 능력, 피규어.
+
+game_data.sav (title id 010015100B514000)
+= game_data.sav (타이틀 ID 010015100B514000)
+
+game_data.sav from the Switch game: coins, Flower Coins and every player's lives.
+= Switch 게임의 game_data.sav: 코인, 플라워 코인, 각 플레이어의 목숨.
+
+save.bin (title id 0100C1F0051B6000)
+= save.bin (타이틀 ID 0100C1F0051B6000)
+
+save.bin from the Switch game: Banana Coins, balloons and the items from Funky's shop.
+= Switch 게임의 save.bin: 바나나 코인, 풍선, 펑키 상점의 아이템.
+
+savedata.dat (title id 01007E3006DDA000)
+= savedata.dat (타이틀 ID 01007E3006DDA000)
+
+savedata.dat from the Switch game: lives, Point Stars, stages and Dream Friends in each of the three files.
+= Switch 게임의 savedata.dat: 세 파일 각각의 목숨, 포인트 스타, 스테이지, 드림 프렌즈.
+
+userdata.dat (title id 0100152000022000)
+= userdata.dat (타이틀 ID 0100152000022000)
+
+userdata.dat from the Switch game: total coins, drifts and turbos.
+= Switch 게임의 userdata.dat: 총 코인, 드리프트, 터보 횟수.
+
+Choose the talisman's second skill before its points
+= 호석의 두 번째 스킬을 먼저 고른 뒤 포인트를 입력하세요
+
+Fills the first stack of each crafting material in the item box to 99, the most one slot holds, for the hunter you played last. Materials you have none of are left alone.
+= 마지막으로 플레이한 헌터의 아이템 박스에서 각 소재의 첫 칸을 한 칸 최대치인 99개로 채웁니다. 없는 소재는 그대로 둡니다.
+
+Forte
+= 특기
+
+G Rank points
+= G급 포인트
+
+Game screen: for every hunter the Hunter Rank, zenny, Wycademy and village points, play time, the item box by name with a Max crafting materials button, talismans with only the skills and points the game can give, and Palico levels
+= 게임 화면: 헌터별 헌터 랭크, 제니, 용력원 포인트와 마을 포인트, 플레이 시간, 이름으로 보는 아이템 박스와 소재 최대 버튼, 게임에서 나올 수 있는 스킬과 포인트만 쓰는 호석, 동반자 레벨
+
+Palicoes
+= 동반자
+
+Points 1
+= 포인트 1
+
+Points 2
+= 포인트 2
+
+The two skills of a talisman must differ
+= 호석의 두 스킬은 서로 달라야 합니다
+
+Village points
+= 마을 포인트
+
+Wycademy points
+= 용력원 포인트
+
+system (title id 0100770008DD8000)
+= system (타이틀 ID 0100770008DD8000)
+
+system from the Switch game: zenny, Hunter Rank, points, the item box, talismans and Palicoes of every hunter.
+= Switch 게임의 system: 헌터별 제니, 헌터 랭크, 포인트, 아이템 박스, 호석, 동반자.
+
+{0} takes {1} to {2} points on this talisman
+= 이 호석에서 {0}은(는) {1}~{2}포인트까지 가능합니다
+
+A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.
+= .sav, .dsv 또는 .duc 파일. 사용 중인 슬롯마다 패널이 있고 목록에도 열이 있습니다.
+
+An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.
+= 에뮬레이터의 .sav 파일. 사용 중인 슬롯마다 패널이 있고 목록에도 열이 있습니다.
+
+Abilities and warps
+= 능력과 워프
+
+Arm Left
+= 왼팔
+
+Arm Right
+= 오른팔
+
+Back
+= 등
+
+Books, relics and whips
+= 마도서, 유물, 채찍
+
+Bullet Soul
+= 불릿 소울
+
+Cards, magic items and warps
+= 카드, 매직 아이템, 워프
+
+Charlotte
+= 샬럿
+
+DSS Action
+= DSS 액션
+
+DSS Attribute
+= DSS 속성
+
+Enchant Soul
+= 인챈트 소울
+
+Enchanted Soul
+= 인챈트 소울
+
+Europe
+= 유럽
+
+Game screen: Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, with the level, stats, gold, equipment, items, souls, cards and relics of every slot in each region
+= 게임 화면: Circle of the Moon, Harmony of Dissonance, Aria of Sorrow. 지역별 모든 슬롯의 레벨, 능력치, 골드, 장비, 아이템, 소울, 카드, 유물
+
+Game screen: Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, with the level, gold, equipment, items, souls, skills, glyphs and relics of every slot in each region
+= 게임 화면: Dawn of Sorrow, Portrait of Ruin, Order of Ecclesia. 지역별 모든 슬롯의 레벨, 골드, 장비, 아이템, 소울, 스킬, 글리프, 유물
+
+Game screen: the level, gold, equipment, items, abilities and unlocks of every save slot
+= 게임 화면: 모든 저장 슬롯의 레벨, 골드, 장비, 아이템, 능력, 해금 요소
+
+Glyph Union
+= 글리프 유니온
+
+Glyphs and relics
+= 글리프와 유물
+
+Guardian Soul
+= 가디언 소울
+
+Japan
+= 일본
+
+Jonathan
+= 조나단
+
+Korea
+= 한국
+
+Max Hearts
+= 최대 하트
+
+Skills and relics
+= 스킬과 유물
+
+Sub
+= 서브
+
+The PC save of the collection. Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, each with its slots for every region you have played.
+= 컬렉션의 PC 저장 파일. Circle of the Moon, Harmony of Dissonance, Aria of Sorrow의 플레이한 지역별 슬롯을 보여 줍니다.
+
+The PC save of the collection. Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, each with its slots for every region you have played.
+= 컬렉션의 PC 저장 파일. Dawn of Sorrow, Portrait of Ruin, Order of Ecclesia의 플레이한 지역별 슬롯을 보여 줍니다.
+
+The emulator's save folder: melonDS keeps <ROM name>.sav next to the ROM, DeSmuME keeps <ROM name>.dsv in its Battery folder
+= 에뮬레이터의 저장 폴더: melonDS는 <ROM name>.sav를 ROM 옆에, DeSmuME는 <ROM name>.dsv를 Battery 폴더에 둡니다
+
+USA
+= 미국
+
+Whip
+= 채찍
+
+the collection's save file (about 1.6 MB)
+= 컬렉션의 저장 파일 (약 1.6 MB)
+
+the collection's save file (about 4.6 MB)
+= 컬렉션의 저장 파일 (약 4.6 MB)
+
+A .gci file from Dolphin or a memory card. Funds, bonus experience, characters, equipment and the convoy of each slot.
+= Dolphin 또는 메모리 카드의 .gci 파일. 각 슬롯의 자금, 보너스 경험치, 캐릭터, 장비, 수송대.
+
+An emulator's .sav file. Funds, characters, equipment and Merlinus's stock of each slot in use.
+= 에뮬레이터의 .sav 파일. 사용 중인 각 슬롯의 자금, 캐릭터, 장비, 메를리누스의 보관품.
+
+Merlinus's stock
+= 메를리누스의 보관품
+
+Accessory effect
+= 액세서리 효과
+
+Body effect
+= 몸통 효과
+
+Feet effect
+= 발 효과
+
+Weapon effect
+= 무기 효과
+
+Effect
+= 효과
+
+Chocobos
+= 초코보
+
+Color
+= 색
+
+Fixed level-ups
+= 고정 성장
+
+GP
+= GP
+
+Limit breaks
+= 리미트 브레이크
+
+Max speed
+= 최고 속도
+
+Max sprint speed
+= 최고 질주 속도
+
+Sprint speed
+= 질주 속도
+
+Stable {0}
+= 우리 {0}
+
+Party equipment
+= 동료 장비
+
+Party skills
+= 동료 스킬
+
+Persona 3 and Persona 3 FES from a PlayStation 2 memory card. The Journey and The Answer both open.
+= PlayStation 2 메모리 카드의 페르소나 3와 페르소나 3 FES. The Journey와 The Answer 모두 열립니다.
+
+Persona skills
+= 페르소나 스킬
+
+Reversed
+= 리버스
+
+Stat gains
+= 능력치 성장
+
+This file has a suspended chapter, which keeps its own copy. Start the chapter again to see what you changed.
+= 이 파일에는 중단된 장이 있으며 별도의 사본을 보관합니다. 변경 사항을 보려면 장을 다시 시작하세요.
+
+Up to 99 of each. Give something a count to put it in the bag.
+= 각각 99개까지. 개수를 입력하면 가방에 들어갑니다.
+
+Weapon experience
+= 무기 경험치
+
+Game screen: for each used slot the funds, bonus experience, every character's level, stat gains, weapon experience and equipment, and the convoy
+= 게임 화면: 사용 중인 각 슬롯의 자금, 보너스 경험치, 각 캐릭터의 레벨, 능력치 성장, 무기 경험치, 장비, 수송대
+
+Game screen: for each used slot the funds, every unit's level, experience, stats, weapon experience and equipment, and Merlinus's stock
+= 게임 화면: 사용 중인 각 슬롯의 자금, 각 유닛의 레벨, 경험치, 능력치, 무기 경험치, 장비, 메를리누스의 보관품
+
+Game screen: gil, GP and play time, every character's level, stats, equipment, materia and limit breaks, items, materia and the chocobo stables
+= 게임 화면: 길, GP, 플레이 시간, 각 캐릭터의 레벨, 능력치, 장비, 마테리아, 리미트 브레이크, 아이템, 마테리아, 초코보 우리
+
+Game screen: gil, records, every item by name, and each character's level, experience, HP, MP, stats and ability AP
+= 게임 화면: 길, 기록, 이름이 표시된 모든 아이템, 각 캐릭터의 레벨, 경험치, HP, MP, 능력치, 어빌리티 AP
+
+Game screen: yen, level, social stats, Social Links, the party, Personas with their skills, items and equipment; Persona 3 FES and The Answer too
+= 게임 화면: 엔, 레벨, 인간 파라미터, 커뮤, 동료, 페르소나와 스킬, 아이템, 장비. 페르소나 3 FES와 The Answer도 지원
+
+Weapon 1
+= 무기 1
+
+Weapon 2
+= 무기 2
+
+Weapon 3
+= 무기 3
+
+Weapon 4
+= 무기 4
+
+Weapon 1 uses
+= 무기 1 사용 횟수
+
+Weapon 2 uses
+= 무기 2 사용 횟수
+
+Weapon 3 uses
+= 무기 3 사용 횟수
+
+Weapon 4 uses
+= 무기 4 사용 횟수
+
+Item 1 uses
+= 아이템 1 사용 횟수
+
+Item 2 uses
+= 아이템 2 사용 횟수
+
+Item 3 uses
+= 아이템 3 사용 횟수
+
+Item 4 uses
+= 아이템 4 사용 횟수
+
+Item 5 uses
+= 아이템 5 사용 횟수
+
+Anima
+= 이
+
+Main character
+= 주인공
+
+A decrypted PS4 save, or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Close the game first, and keep an edited save off a PlayStation Network profile you play online with.
+= 복호화한 PS4 세이브 또는 shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005의 shadPS4 세이브. 메아리, 능력치, 무기 레벨, 아이템, 재료. 먼저 게임을 종료하고, 편집한 세이브를 온라인으로 플레이하는 PlayStation Network 프로필에서 쓰지 마세요.
+
+An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.
+= 에뮬레이터의 .sav 파일. 최신 세이브의 코인, 포인트, 사령관, 맵, 캠페인 랭크, War Room 기록.
+
+Game screen: coins, points, COs, maps, campaign ranks and War Room records of the newest save
+= 게임 화면: 최신 세이브의 코인, 포인트, 사령관, 맵, 캠페인 랭크, War Room 기록
+
+Game screen: blood echoes, insight, level, attributes, weapon levels, and items and materials to add or change in your inventory and storage. Opens a decrypted PS4 save or a shadPS4 save. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= 게임 화면: 피의 메아리, 통찰, 레벨, 능력치, 무기 레벨, 소지품과 보관함에 추가하거나 바꿀 수 있는 아이템과 재료. 복호화한 PS4 세이브나 shadPS4 세이브를 엽니다. 온라인으로 플레이하는 PlayStation Network 프로필의 세이브를 편집하면 계정이 정지될 수 있습니다
+
+Advance Campaign
+= Advance 캠페인
+
+Advance Campaign ranks
+= Advance 캠페인 랭크
+
+Campaign ranks
+= 캠페인 랭크
+
+CO
+= 사령관
+
+Maps
+= 맵
+
+War Room records
+= War Room 기록
+
+Kept in
+= 보관 위치
+
+Stored items
+= 보관 중인 아이템
+
+Stored materials
+= 보관 중인 재료
+
+A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.
+= 복호화한 Switch의 system_data.bin. 파이터, 골드, 티켓, 해머, 과자, SP, 스피릿 보드 아이템.
+
+Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
+= 게임 화면: 파이터, 골드, 티켓, 해머, 과자, SP, 스피릿 보드 아이템
+
+A GameCube memory card save (.gci). An amount of 65535 never runs out.
+= 게임큐브 메모리 카드 세이브(.gci)입니다. 수량이 65535이면 줄지 않습니다.
+
+A GameCube memory card save (.gci). An item set to 0 leaves the bag, and any other item can be added.
+= 게임큐브 메모리 카드 세이브(.gci)입니다. 0으로 설정한 아이템은 가방에서 사라지고, 다른 아이템은 무엇이든 추가할 수 있습니다.
+
+Abirik Chams given
+= 준 아비릭 참
+
+Aika
+= 아이카
+
+Amy
+= 에이미
+
+An emulator's save file.
+= 에뮬레이터 세이브 파일입니다.
+
+An emulator's save file. Every slot in use has its own column.
+= 에뮬레이터 세이브 파일입니다. 사용 중인 슬롯마다 열이 하나씩 있습니다.
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists.
+= 에뮬레이터 세이브 파일입니다. 사용 중인 슬롯마다 패널이 있고 목록에 열이 있습니다.
+
+Bear Coins
+= 베어 코인
+
+Billy: health
+= 빌리: 체력
+
+Billy: outfit
+= 빌리: 의상
+
+Bonus Coins
+= 보너스 코인
+
+Bonus rooms
+= 보너스 방
+
+Cannon 1
+= 대포 1
+
+Cannon 2
+= 대포 2
+
+Cannon 3
+= 대포 3
+
+Cannon 4
+= 대포 4
+
+Cannon 5
+= 대포 5
+
+Chams given
+= 준 참
+
+Chao
+= 차오
+
+Chao garden rings
+= 차오 가든 링
+
+Chaos Angel
+= 카오스 엔젤
+
+Chaos Emeralds
+= 카오스 에메랄드
+
+Checkpoint course
+= 체크포인트 코스
+
+Cleared levels
+= 클리어한 레벨
+
+Cupil's form
+= 큐필의 형태
+
+Current course
+= 현재 코스
+
+Cyber Track
+= 사이버 트랙
+
+DK Coins
+= DK 코인
+
+Drachma
+= 드라크마
+
+Enrique
+= 엔리케
+
+Fina
+= 파이나
+
+Final boss defeated
+= 최종 보스 처치
+
+Final boss seen
+= 최종 보스 만남
+
+Flagman D.D high score
+= Flagman D.D 최고 점수
+
+Game screen: DK Coins, Bear Coins and Bonus Coins for every slot
+= 게임 화면: 슬롯별 DK 코인, 베어 코인, 보너스 코인
+
+Game screen: Kremkoins, bonus rooms and Hero's Coins for every slot, with the completion rate counted again
+= 게임 화면: 슬롯별 크렘코인, 보너스 방, 영웅의 코인. 달성률은 다시 계산합니다
+
+Game screen: cleared acts and medals, Chao, special keys, unlocks and versus records
+= 게임 화면: 클리어한 액트와 메달, 차오, 스페셜 키, 해금, 대전 기록
+
+Game screen: coins, power-ups, all 100 treasures and the musical coins
+= 게임 화면: 코인, 파워업, 보물 100개, 음악 코인
+
+Game screen: each character's zone, the Chaos Emeralds, versus records and Chao garden rings
+= 게임 화면: 캐릭터별 존, 카오스 에메랄드, 대전 기록, 차오 가든 링
+
+Game screen: every door, switch and cleared level of all three slots
+= 게임 화면: 세 슬롯의 모든 문, 스위치, 클리어한 레벨
+
+Game screen: finished levels, bonus rooms and the place on the map for every slot and player, with the completion rate counted again
+= 게임 화면: 슬롯과 플레이어별로 끝낸 레벨, 보너스 방, 지도 위치. 달성률은 다시 계산합니다
+
+Game screen: gold, all six characters with their stats, spells, super moves and equipment, the ship, the crew, discoveries, and every item, weapon and ship part you carry
+= 게임 화면: 골드, 여섯 캐릭터의 능력치와 마법, 필살기, 장비, 배, 선원, 발견물, 지닌 모든 아이템과 무기, 배 부품
+
+Game screen: health, outfits, items and ammo of both characters, difficulty, unlocked extras, maps and files
+= 게임 화면: 두 캐릭터의 체력, 의상, 아이템, 탄약, 난이도, 해금한 특전, 지도, 파일
+
+Game screen: health, rupees, items and their levels, key items, instruments, dungeon items and photos of every save slot, in the original and DX
+= 게임 화면: 슬롯별 하트, 루피, 아이템과 레벨, 중요 아이템, 악기, 던전 아이템, 사진. 오리지널과 DX
+
+Game screen: lives, hearts, hats, courses and treasures of all three slots
+= 게임 화면: 세 슬롯의 목숨, 하트, 모자, 코스, 보물
+
+Game screen: money, medals, minigame scores, difficulty, and the jewel pieces, CDs and Keyzers of both slots
+= 게임 화면: 돈, 메달, 미니게임 점수, 난이도, 두 슬롯의 보석 조각, CD, 키저
+
+Game screen: stage coins, opened and cleared levels, treasures and picture panels
+= 게임 화면: 스테이지 코인, 열린 레벨과 클리어한 레벨, 보물, 그림 패널
+
+Game screen: unlocked characters and modes, each character's Chaos Emeralds, versus records and Chao garden rings
+= 게임 화면: 해금한 캐릭터와 모드, 캐릭터별 카오스 에메랄드, 대전 기록, 차오 가든 링
+
+Gilder
+= 길더
+
+Hero's Coins
+= 영웅의 코인
+
+Knuckles
+= 너클즈
+
+Kremkoins
+= 크렘코인
+
+Musical coins
+= 음악 코인
+
+Newest power-up
+= 최신 파워업
+
+Ocean Base
+= 오션 베이스
+
+Photos
+= 사진
+
+Picture panels
+= 그림 패널
+
+Power-up
+= 파워업
+
+Rebecca: health
+= 레베카: 체력
+
+Rebecca: outfit
+= 레베카: 의상
+
+Recruited
+= 영입함
+
+Rewards
+= 보상
+
+Route 99
+= 루트 99
+
+Ship accessories
+= 배 액세서리
+
+Ship items
+= 배 아이템
+
+Ship weapons
+= 배 무기
+
+Slot 1: Player 2
+= 슬롯 1: 플레이어 2
+
+Slot 2: Player 2
+= 슬롯 2: 플레이어 2
+
+Slot 3: Player 2
+= 슬롯 3: 플레이어 2
+
+Sonic
+= 소닉
+
+Special keys
+= 스페셜 키
+
+Stage coins
+= 스테이지 코인
+
+Sunset Hill
+= 선셋 힐
+
+Super Hard Mode
+= 슈퍼 하드 모드
+
+Super moves
+= 필살기
+
+Tails
+= 테일즈
+
+The Wario Hop
+= 와리오 호퍼
+
+The emulator's save folder: Mesen keeps <ROM name>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
+= 에뮬레이터의 세이브 폴더: Mesen은 <ROM 이름>.sav를 Saves\\에, FCEUX는 sav\\에, RetroArch는 saves\\에 저장합니다
+
+Thefts
+= 절도 횟수
+
+Time Attack enabled
+= 타임 어택 해금
+
+Total draws
+= 총 무승부
+
+Total losses
+= 총 패배
+
+Total wins
+= 총 승리
+
+Toy Kingdom
+= 토이 킹덤
+
+Twinkle Snow
+= 트윙클 스노우
+
+Unlocked levels
+= 열린 레벨
+
+VS records
+= 대전 기록
+
+Value of fish caught
+= 잡은 물고기 가치
+
+Vyse
+= 바이스
+
+Wario's Homerun Derby
+= 와리오의 홈런 더비
+
+Wario's Roulette
+= 와리오의 룰렛
+
+Assist trophies
+= 어시스트 피규어
+
+Boards
+= 보드 맵
+
+Coaster coins
+= 코스터 코인
+
+Coaster lives
+= 코스터 남은 목숨
+
+Coin matches
+= 코인제 대전
+
+DK
+= 동키
+
+Fighters in versus matches
+= 대전에 참가한 파이터 수
+
+Game screen: coins, wins on every board, Bowser Land, every mini-game and the Mini-Game Coaster
+= 게임 화면: 코인, 보드별 승리 수, 쿠파 랜드, 모든 미니게임, 미니게임 코스터
+
+Game screen: gold, the squad, every character's stats, items and spells for all three slots
+= 게임 화면: 세 슬롯의 골드, 출전 부대, 모든 캐릭터의 능력치, 아이템, 마법
+
+Game screen: hidden fighters and stages, 544 trophies, 699 stickers, songs, the challenge walls, coins and records
+= 게임 화면: 숨겨진 파이터와 스테이지, 피규어 544종, 스티커 699종, 음악, 도전 과제 벽, 코인, 기록
+
+Game screen: stars, coins, boards, shop items, every mini-game and Mini-Game Island
+= 게임 화면: 스타, 코인, 보드 맵, 상점 아이템, 모든 미니게임, 미니게임 아일랜드
+
+Golden Hammers
+= 골든 해머
+
+Island coins
+= 아일랜드 코인
+
+Island lives
+= 아일랜드 남은 목숨
+
+Masterpieces
+= 명작 체험판
+
+Matches reset
+= 리셋한 대전
+
+Matches watched
+= 관전한 대전
+
+Mini-Game Coaster
+= 미니게임 코스터
+
+Mini-Game Island
+= 미니게임 아일랜드
+
+Mini-games
+= 미니게임
+
+Modes
+= 모드
+
+Movies
+= 무비
+
+Other matches
+= 기타 대전
+
+Peach
+= 피치
+
+Self-destructs
+= 자멸
+
+Shop items
+= 상점 아이템
+
+Stage parts
+= 스테이지 파츠
+
+Stars won
+= 획득한 스타
+
+Stock matches
+= 스톡제 대전
+
+The autosv0.bin file of a Wii save, as copied off the console or out of an emulator.
+= 본체나 에뮬레이터에서 복사한 Wii 세이브의 autosv0.bin 파일입니다.
+
+The battery save of the Genesis game. The squad holds up to twelve characters.
+= 메가 드라이브 게임의 배터리 세이브입니다. 출전 부대는 최대 12명입니다.
+
+The squad has room for twelve. Send someone to the reserve first.
+= 출전 부대는 12명까지입니다. 먼저 누군가를 대기로 보내세요.
+
+Time matches
+= 타임제 대전
+
+Times turned on
+= 실행 횟수
+
+Wario
+= 와리오
+
+Yoshi
+= 요시
+
+Slot 1: items and magic
+= 슬롯 1: 아이템과 마법
+
+Slot 2: items and magic
+= 슬롯 2: 아이템과 마법
+
+Slot 3: items and magic
+= 슬롯 3: 아이템과 마법
+
+The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= 에뮬레이터의 세이브 폴더: BlastEm은 게임별 폴더, Kega Fusion은 ROM 옆이나 배터리 RAM 폴더, RetroArch는 saves\\ 에 저장합니다
+
+This amount has to be a multiple of 10.
+= 이 값은 10의 배수여야 합니다.
+
+Game screen: how many of each of the 228 cards you own, the Master Medals and the Challenge Machine
+= 게임 화면: 카드 228종의 보유 매수, 마스터 메달, 챌린지 머신
+
+The save of the Game Boy Color game. Choose Continue from Diary to load the changes.
+= 게임보이 컬러 게임의 세이브입니다. 변경 내용을 불러오려면 Continue from Diary를 선택하세요.
+
+Bosses and T.T.
+= 보스와 T.T.
+
+Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
+= 게임 화면: 세 슬롯의 레이스, 은화, 보스, 트로피, 열쇠와 드럼스틱, T.T., 어드벤처 투
 
 Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone.
 = 가지고 있는 각 재료를 한 묶음의 최대치까지 올립니다. Ridge-Wood 250, Wire와 Sparker 100, Chillwater와 Metalburn, Metal Vessel 50, 각종 뿌리(Root)와 Processed Metal Block 25, 기계 심장(Heart)과 렌즈(Lens), 동물 뼈(Bone)와 가죽(Skin) 5입니다. Blaze, Echo Shell, 탄약, 보물 상자, 교역품, 수집품은 그대로 둡니다.

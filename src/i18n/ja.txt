@@ -8488,15 +8488,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 150cc Star Cup
 = 150ccスターカップ
 
-1: experience
-= 1：経験値
-
-1: max EP
-= 1：最大EP
-
-1: max HP
-= 1：最大HP
-
 2-strip colour filter
 = 2ストリップカラーフィルター
 
@@ -8505,15 +8496,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 
 250 points make a heart. 2500 is 10 hearts (3500 for a spouse); a romance candidate above 2000 needs the bouquet event first.
 = 250ポイントでハート1個。2500で10個（配偶者は3500）。恋愛対象で2000を超えるには、先にブーケのイベントが必要です。
-
-2: experience
-= 2：経験値
-
-2: max EP
-= 2：最大EP
-
-2: max HP
-= 2：最大HP
 
 2x Grenade Launcher
 = 2x グレネードランチャー
@@ -8536,26 +8518,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 3 whistle switches
 = 笛スイッチ3つ
 
-3: experience
-= 3：経験値
-
-3: max EP
-= 3：最大EP
-
-3: max HP
-= 3：最大HP
-
 45 seconds race
 = 45秒レース
-
-4: experience
-= 4：経験値
-
-4: max EP
-= 4：最大EP
-
-4: max HP
-= 4：最大HP
 
 5 Jinjos rescued
 = ジンジョー5匹救出
@@ -8632,8 +8596,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = SaveGamesフォルダ内のSlotまたはAutosaveファイル。スクラップと武器パーツは方舟の共有ストックで、各分隊員には個別のレベル、体力、ミューテーションポイントがあります。
 
-A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
-= Switchのsystem_data.bin（復号済み）。ゴールド、チケット、ハンマー、おやつ、SP、スピリットボードのアイテム数。
 
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = 復号済みの3DSセーブ（ML4_001.sav）。コイン、兄弟それぞれのレベル、経験値、ステータス、回復アイテム・バトルアイテム・豆の所持数。
@@ -9956,9 +9918,6 @@ Chapters unlocked (0–10)
 
 Character: {0}
 = キャラクター：{0}
-
-Characters 1 to 4
-= キャラクター1～4
 
 Charge Dash
 = Charge Dash
@@ -12442,9 +12401,6 @@ Items carried
 Items, constructions and quests are in the Values tab.
 = アイテム、建造物、クエストは「値」タブにあります。
 
-Items, quartz, equipment and meals
-= アイテム、クオーツ、装備、食事
-
 Items: {0}
 = アイテム: {0}
 
@@ -14813,9 +14769,6 @@ Set every stack to 99
 
 Set your treasury to 9,999,999
 = 国庫を9,999,999に設定
-
-Sets all eight sepith to 9,999, the most the game holds.
-= 8種類すべてのセピスを、ゲームの上限である9,999に設定します。
 
 Sets each piece of scrap to a sell value of 200 if it is worth less.
 = 各スクラップの売値が200未満なら200にします。
@@ -17212,9 +17165,6 @@ SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gol
 SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back. The gold bars are the treasure-hunting bars you sell to fences, not Online gold.
 = Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id>内のSRDR3<nnnn>(ストーリーモード、PC)。セーブは復号され、チェックサムが書き直され、保存時に暗号化されます。サドルバッグのスタックは変更でき、バッグにない物資も追加できます(バッグに追加:セーブが大きくなる試験的な処理です。バックアップを取ってください)。武器は装填済みの弾薬を個別に保持しており、そのまま変更されません。チャレンジランクと図鑑のチェックは記録のみを変更し、報酬は付与されません。名前が未判明の図鑑項目は番号で表示されます。名声とキャンプ資金は、対応する保存済み統計も更新します。先にこのゲームのSteam/Rockstarクラウドセーブをオフにしてください。古いセーブが戻る場合があります。馬は絆XP（どの馬も2,450で絆レベル4に到達）、汚れ、空腹を表示し、各銃は摩耗、錆、煤、汚れ（0は新品同様、1は劣化）を表示します。金の延べ棒は変更・追加できます。金の延べ棒は、宝探しで見つけて故買屋に売るもので、オンラインのゴールドではありません。
 
-SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.
-= Saved Games\FALCOM\ED_SORA3内のSVDATnnn.SAVまたはAuto*.sav。ミラ、セピス、キャラクターレベル、アイテム所持数。
-
 SaveData.txt from a Daggerfall Unity save folder (LocalLow\\Daggerfall Workshop\\Daggerfall Unity\\Saves\\<name>-<n>). Gold carried, level, health, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank. Attributes and skills run 0 to 100.
 = Daggerfall Unityのセーブフォルダ(LocalLow\Daggerfall Workshop\Daggerfall Unity\Saves\<名前>-<n>)内のSaveData.txt。所持ゴールド、レベル、体力、8つの能力値、全35スキル、耐性、評判、各地域の銀行のゴールド。能力値とスキルは0〜100です。
 
@@ -17247,9 +17197,6 @@ file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Hea
 
 save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. Weapons, trinkets and slabs are stored as numbers and are not listed.
 = Saved Games\Arkane Studios\Deathloop\base\savegame\<Steam id>\SLOT01 の save.dloop。セーブの 圧縮データは展開され、このPCにある任意のゲームの 圧縮ライブラリ（ゲーム自体のもので可）で再圧縮され、ファイルのチェックサムも再作成されます。先にゲームを終了し、そのゲームの Steam クラウドをオフにしてください。そうしないと Steam が古いセーブを戻すことがあります。武器、トリンケット、スラブは数値で保存されるため一覧には表示されません。
-
-saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, each member's level, experience, HP, EP, CP and stats, and the bag.
-= Saved Games\Falcom\ed8 の saveNNN.dat。ミラ、セピス、各メンバーのレベル、経験値、HP、EP、CP、能力値、およびバッグ。
 
 savegame.xml from Documents\\Teardown (inside the game's data folder). Cash, tool ammunition and tool upgrades, and each mission's score. Upgrades beyond what the shop sells can look odd in the game.
 = Documents\Teardown（ゲームのデータフォルダ内）の savegame.xml。現金、ツールの弾薬と強化、各ミッションのスコア。ショップで売られている以上の強化は、ゲーム内で不自然に見えることがあります。
@@ -21137,18 +21084,9 @@ SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\KoeiTecmo\WAR
 SAVEDATA0000.dat from Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
 = Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata の SAVEDATA0000.dat。ゴールド、戦略書、各武将の5つの能力ボーナスを編集します。
 
-SVDATnnn.SAV or Auto*.sav from Saved Games\FALCOM\ED_SORA3. Mira, sepith, character levels and the item counts.
-= Saved Games\FALCOM\ED_SORA3 の SVDATnnn.SAV または Auto*.sav。ミラ、セピス、キャラクターのレベル、アイテム数を編集します。
-
-saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, each member's level, experience, HP, EP, CP and stats, and the bag.
-= Saved Games\Falcom\ed8 の saveNNN.dat。ミラ、セピス、各メンバーのレベル、経験値、HP、EP、CP、能力値、バッグを編集します。
-
 # src/fmt (first-batch screens)
 Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten. Choosing a difficulty writes every place the game keeps it.
 = 先にゲームを終了し、Steamクラウドセーブをオフにしてください。ゲームの2つのチェックサムは書き直されます。難易度を選ぶと、ゲームがそれを保存するすべての場所に書き込まれます。
-
-Close the game first. Counts of items already in the bag are edited; setting a count to 0 leaves the slot in the bag. The save has no checksum.
-= 先にゲームを終了してください。すでにバッグにあるアイテムの個数を編集します。個数を0にしてもバッグ内のスロットは残ります。セーブにチェックサムはありません。
 
 Close the game first. Both encrypted blocks are written again with their own seeds. Weapon elements and officers are shown by number; only existing elements (1 or more) and progressed officers are listed.
 = 先にゲームを終了してください。2つの暗号化ブロックはそれぞれのシードで書き直されます。武器エレメントと武将は番号で表示され、既存のエレメント（1以上）と進行済みの武将のみ表示されます。
@@ -21170,9 +21108,6 @@ XP at death
 
 Campaign Plus wins
 = キャンペーン+の勝利数
-
-Builder level, experience and stats, mini medals, equipment and the item slots of the pockets and the bag (item ids only; no name list is available). The island files are not opened.
-= ビルダーのレベル・経験値・能力、ちいさなメダル、装備、ポケットとバッグのアイテム枠(アイテムIDのみ。名前リストはありません)。島のファイルは開きません。
 
 An emulator's 8 KiB .srm / .sav save. Per slot: money, each hero's level, experience, HP and MP, and the level and experience of every weapon and spirit.
 = エミュレーターの8 KiBの.srm / .savセーブ。スロットごとに、所持金、各キャラクターのレベル・経験値・HP・MP、各武器と精霊のレベルと経験値。
@@ -22515,9 +22450,6 @@ Rank 0 is Rookie … 7 is Colonel (8 Brigadier with some classes). A stat sets t
 
 Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
 = キャラクターはセーブに保存されている順に番号が付きます（通常はクラウドが最初）。ゲームはレベルと装備から最大HP・MPを再計算することがあるため、変更を維持するにはレベルと経験値を一緒に上げてください。
-
-Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. In Rebirth, level and AP can be changed up to the materia's top level.
-= マテリアは、同じ種類が複数あることが多いため、スロット番号付きで一覧表示されます。装備中のマテリアは削除できません。リバースでは、レベルとAPをマテリアの最大レベルまで変更できます。
 
 Items and materials go up to 99. Removing frees the slot when you save. Key items, currencies, outfits, folios and trophies are shown but can't be removed. Armor and accessories someone is wearing can't be removed (in Rebirth they can't be removed at all, only changed in number).
 = アイテムと素材は 99 個まで増やせます。削除すると保存時にスロットが空きます。キーアイテム、通貨、衣装、フォリオ、トロフィーは表示されますが削除できません。誰かが装備中の防具とアクセサリーは削除できません（リバースでは一切削除できず、個数の変更のみ可能です）。
@@ -32017,12 +31949,6 @@ Game screen: Lunar coins, coins collected, runs and play time of a profile XML. 
 Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe saves
 = ゲーム画面: Macca と周回数、主人公と各悪魔のレベル、経験値、HP、MP、ステータス、スキル、すべてのアイテムと宝石のストック、特殊アイテム。米国版と欧州版のセーブに対応
 
-Game screen: Mira, the eight kinds of sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and how many of every item, quartz, weapon and meal is in the bag (named)
-= ゲーム画面: Mira、8 種類のセピス、Class VII の各メンバーのレベル、経験値、HP、EP、CP、9 つのステータス、バッグ内のすべてのアイテム、クォーツ、武器、料理の数 (名前付き)
-
-Game screen: Mira, the seven kinds of sepith, each character's level, and how many of every item, quartz, weapon and meal the party carries (named)
-= ゲーム画面: Mira、7 種類のセピス、各キャラクターのレベル、パーティが所持しているすべてのアイテム、クォーツ、武器、料理の数 (名前付き)
-
 Game screen: Raw Whalebone, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…)
 = Dishonored 2 のゲーム画面: Raw Whalebone、ルーン、ボルト、弾丸、グレネード、スプリングレイザー、スタンマイン (それぞれプレイヤーの携行上限まで)、さらにマップと習得済みのボーンチャームの特性数。checkpoint.dat は展開し、保存時にチェック値とともに再び圧縮します。game.details は値として開きます (チャプター、カオスレベルなど)
 
@@ -32393,8 +32319,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = ゲーム画面: ゴールド、道場のストック EXP、共有スキルポイント、ストックされた武器熟練度、城の木材、鉱物、布。Steam アカウント番号で復号して開き、保存時に再び暗号化します
 
-Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts
-= ゲーム画面: ゴールド、チケット、ハンマー、おやつ、SP、スピリットボードのアイテム数
 
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day
 = ゲーム画面: ゴールド、木材、鉄、石、マナクリスタル、借金、日数
@@ -32718,9 +32642,6 @@ Game screen: the best rating, best time and times completed of every mission (Le
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points
 = ゲーム画面: 予算、食材ポイント、レストランのレベル、評価、座席数、街のマップポイント
 
-Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened
-= ゲーム画面: スロットの CMNDAT.BIN にある、ビルダーのレベル、経験値、ヒットポイント、攻撃力と防御力、ちいさなメダル、装備、ポケットとバッグのアイテム ID と数量 (圧縮データは自動で開き、再び封じられます)。島のファイルは開きません
-
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses
 = ゲーム画面: キャラバンの名声、物資、士気、人数、および各ヒーローのランク、撃破数、ステータスボーナスの表
 
@@ -32934,9 +32855,6 @@ Opens as JSON, every value by name. The save's XOR encryption is removed and put
 Opens as JSON, every value by name: the save's LZF layers (the slot file, its boot and global entries, and the JSON kept inside strings) are unpacked and packed again on save. Condition, hunger, thirst, fatigue, skills, inventory and the player's position are in the Tree
 = JSON として開きます。すべての値が名前付きで表示されます: セーブの LZF レイヤー (スロットファイル、そのブートとグローバルのエントリー、文字列に含まれる JSON) は展開され、保存時に再び圧縮されます。コンディション、空腹、渇き、疲労、スキル、インベントリ、プレイヤーの位置はツリーにあります
 
-Opens as JSON, one save slot at a time: money, play time, items and equipment inside each slot, every value by name. The slot is decrypted and encrypted again on save; the other slots are left as they were
-= JSON として、セーブスロットを 1 つずつ開きます: 各スロット内の所持金、プレイ時間、アイテム、装備。すべての値が名前付きで表示されます。スロットは復号して開き、保存時に再び暗号化されます。他のスロットはそのまま残ります
-
 Opens as JSON: gold nuggets, meta bonuses, achievements, characters and stats, every value by name. The save's XOR encryption is removed and put back on save
 = JSON として開きます: ゴールドナゲット、メタボーナス、実績、キャラクターとステータス。すべての値が名前付きで表示されます。セーブの XOR 暗号化は取り除かれ、保存時に元に戻されます
 
@@ -32948,9 +32866,6 @@ Opens as JSON: money, level, experience, ingredients and drinks, every value by 
 
 Opens as JSON: money, the roster, stats, equipment and inventory, every value by name. The save's Triple-DES encryption is removed and put back on save
 = JSON として開きます: 所持金、ロスター、ステータス、装備、インベントリ。すべての値が名前付きで表示されます。セーブの Triple-DES 暗号化は取り除かれ、保存時に元に戻されます
-
-Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
-= JSON として開きます: パーティ、勧誘したスター、アイテム、ルーン、ストーリーのフラグ。すべての値が名前付きで表示されます。セーブの AES 暗号化は取り除かれ、保存時に同じソルトで元に戻されます
 
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists)
 = JSON として開きます: 16 進ヘッダーと base64 ラップは取り除かれて元に戻されるため、すべての値が名前付きで表示されます (体力とスペシャルの強化、鍵、死亡回数、プレイ時間、圧縮された部屋、ボス、アイテムのリスト)
@@ -33017,9 +32932,6 @@ SlotData_0.dat … SlotData_2.dat (one per slot)
 
 Steam\\userdata\\<account>\\1794680\\remote (older builds: %APPDATA%\\Vampire_Survivors\\saves)
 = Steam\userdata\<account>\1794680\remote (古いビルド: %APPDATA%\Vampire_Survivors\saves)
-
-Steam\\userdata\\<account>\\3375780\\remote (the save folder isn't confirmed yet)
-= Steam\userdata\<account>\3375780\remote (セーブフォルダーはまだ確認されていません)
 
 Steam\\userdata\\<account>\\412020\\remote (and its game<n> folders)
 = Steam\userdata\<account>\412020\remote (およびその game<n> フォルダー)
@@ -33227,9 +33139,6 @@ the exported save .txt
 
 the folder the game writes SAVE0.sav to (a Deltatraveler folder under LocalLow is searched; otherwise open the file with the file browser)
 = ゲームが SAVE0.sav を書き込むフォルダー (LocalLow 配下の Deltatraveler フォルダーを検索します。見つからない場合はファイルブラウザーでファイルを開いてください)
-
-the game's save files (zstd-packed)
-= ゲームのセーブファイル (zstd で圧縮)
 
 thp_player_profile_adf (also in each slots folder)
 = thp_player_profile_adf (各 slots フォルダーにもあります)
@@ -34106,12 +34015,6 @@ Kiryu's money, the hostess club's money and his experience. The save has no chec
 
 Level, experience, gold, attributes, unspent points and skill points; the file's size and checksum are fixed when you save. Gold can be at most 10,000 × level on the character.
 = レベル、経験値、ゴールド、属性、未使用ポイント、スキルポイント。保存時にファイルのサイズとチェックサムが修正されます。ゴールドはキャラクターの 10,000 × レベルまでです。
-
-Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values.
-= Mira、DP、メダル、セピス、プレイ時間、難易度、全キャラクターのステータス、絆の値。
-
-Mira, the eight sepith and each character's experience, HP and EP.
-= Mira、8種のセピス、各キャラクターの経験値、HP、EP。
 
 Money, experience and skill orbs for each of the five playable characters. The save has no checksum; close the game first.
 = 5人のプレイアブルキャラクターそれぞれのお金、経験値、スキルオーブ。セーブにチェックサムはありません。先にゲームを閉じてください。
@@ -40656,11 +40559,7 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 = ゲーム画面：使用中のスロットごとに、コイン、シャインシンボル、スターのかけら、マリオのレベル、スターポイント、HP、FP、BP、スターパワー。スロットの2つのチェックサムは計算し直されます
 
 # Castlevania: Aria of Sorrow
-A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
-= GBAエミュレーターの .sav セーブ。使用中のスロットごとに、レベル、経験値、ゴールド、HP、MP、4つの能力値。レベルとゴールドはセーブのプレビューにも書き込まれます。
 
-Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview)
-= ゲーム画面：使用中のスロットごとに、レベル、経験値、ゴールド、HP、MP、4つの能力値(レベルとゴールドはプレビューにも反映)
 
 # Advance Wars
 COs
@@ -40714,30 +40613,16 @@ Sonja
 Sturm
 = Sturm
 
-A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
-= GBAエミュレーターの .sav セーブ。最新のセーブのコインとポイント、解放済みのCO、解放済みのバトルマップのグループ。
 
-Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups
-= ゲーム画面：最新のセーブのコインとポイント、解放済みのCOとバトルマップのグループ
 
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = 力／魔力
 
-Slot 1 units
-= スロット 1：ユニット
 
-Slot 2 units
-= スロット 2：ユニット
 
-Slot 3 units
-= スロット 3：ユニット
 
-A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
-= GBAエミュレーターの .sav セーブ。使用中のスロットごとに、資金と各ユニットのレベル、経験値、最大HP、能力値。中断セーブにはユニットの別コピーがあるため、変更を反映するにはチャプターをやり直してください。
 
-Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance
-= ゲーム画面：使用中のスロットごとに、資金と各ユニットのレベル、経験値、最大HP、力／魔力、技、速さ、幸運、守備、魔防
 
 # Kingdom Hearts Chain of Memories
 Riku 1
@@ -40897,19 +40782,7 @@ Toughness
 = タフネス
 
 # The Legend of Heroes: Trails of Cold Steel III
-Close the game first. Counts of items already in the bag are edited by item number; the game's item names are not in the save. Setting a count to 0 leaves the slot in the bag.
-= 先にゲームを閉じてください。すでにバッグに入っているアイテムの個数をアイテム番号ごとに編集します。アイテム名はセーブデータに含まれていません。個数を 0 にしてもスロットはバッグに残ります。
-
-Game screen: how many of every item is in the bag, by item number (the save does not hold the game's item names)
-= ゲーム画面: バッグ内の各アイテムの個数をアイテム番号ごとに表示（アイテム名はセーブデータに含まれません）
-
-saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
-= Saved Games\FALCOM\ed8_psv3 の saveNNN.dat。すでにバッグにある各アイテムの個数をアイテム番号ごとに編集します。アイテム名はセーブデータに保存されていません。先にゲームを閉じてください。
-
 # The Legend of Heroes: Trails of Cold Steel IV
-saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
-= Saved Games\FALCOM\ed8_psv4 の saveNNN.dat（autosave00.dat はオートセーブ）。すでにバッグにある各アイテムの個数をアイテム番号ごとに編集します。アイテム名はセーブデータに保存されていません。先にゲームを閉じてください。
-
 # Legend of Mana
 Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
 = 先にゲームを閉じてください。セーブデータのチェックサムは自動で書き直されます。このゲームの Steam クラウドをオフにしないと、編集したセーブがクラウド上のコピーで置き換えられることがあります。
@@ -41307,8 +41180,6 @@ Game screen (read only): the game version, scenario and mods from the save's lev
 = ゲーム画面（読み取りのみ）：セーブの level-init.dat にあるゲームのバージョン、シナリオ、Mod（Factorio 2.x）。何も編集しません
 
 # Bloodborne
-A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
-= 復号済みのPS4セーブ(先に復号してください)、または shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 のshadPS4セーブ。血の遺志、啓蒙、レベル、6つの能力値、所持品と倉庫にある消耗品と素材の個数を編集できます。体力とスタミナは表示のみです。ファイルにチェックサムはありません。先にゲームを閉じ、オンラインで遊ぶPlayStation Networkのプロフィールに編集済みセーブを置かないでください。
 
 A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
 = 復号済みのPS4セーブ、または shadPS4\user\savedata\1\<CUSA ID>\SPRJ0005
@@ -41322,8 +41193,6 @@ Bloodtinge
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = 先にゲームを閉じてください。これは復号済みのセーブです。PS4のファイルは先に復号するか、shadPS4のセーブを使ってください。実際のPlayStation Networkのプロフィールを変更してオンラインで遊ぶと、アカウントがBANされることがあります。
 
-Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Editing a save on a PlayStation Network profile you play online with can get the account banned
-= ゲーム画面:血の遺志、啓蒙、レベル、6つの能力値、所持品と倉庫の消耗品と素材の個数(体力とスタミナは表示のみ)。復号済みのPS4セーブまたはshadPS4セーブを開きます。ファイルにチェックサムはありません。オンラインで遊ぶPlayStation Networkのプロフィール上のセーブを編集すると、アカウントがBANされることがあります
 
 Insight
 = 啓蒙
@@ -42237,8 +42106,6 @@ Opens camaraderie for every soldier shown as "?" in the game's Camaraderie list.
 e.g. fire
 = 例: fire
 
-Items, weapons, armor and accessories you already carry, up to 99 of each.
-= すでに持っているアイテム、武器、防具、アクセサリ（各 99 個まで）。
 
 Materia
 = マテリア
@@ -44093,6 +43960,429 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+Transmuter chips
+= チップ
+
+Folios and manuscripts
+= スキルブックと指南書
+
+Chocobo gear
+= チョコボ装備
+
+Queen's Blood cards
+= クイーンズ・ブラッドのカード
+
+Treasure Trove
+= トレジャーコレクション
+
+The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
+= ゲームはレベルと装備から最大HP・MPを再計算することがあるため、変更を維持するにはレベルと経験値を一緒に上げてください。
+
+Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. Level and AP go up to the materia's top level. In Remake, AP counts from the last level, so it stays below what the next level takes.
+= マテリアは、同じ種類が複数あることが多いため、スロット番号付きで一覧表示されます。装備中のマテリアは削除できません。レベルとAPはマテリアの最大レベルまで上げられます。リメイクではAPは前のレベルからの値なので、次のレベルに必要な量までです。
+
+Gil, the inventory and materia (add, remove and change amounts), weapons, party levels, HP, MP and experience. The game may recalculate max HP and MP from level and equipment when it loads.
+= ギル、持ち物とマテリア（追加、削除、個数の変更）、武器、パーティのレベル、HP、MP、経験値。ゲームは読み込み時にレベルと装備から最大HP・MPを再計算することがあります。
+
+An added weapon has no upgrades and empty materia slots, like one you just found.
+= 追加した武器は、手に入れたばかりの武器と同じく、強化なし、マテリア穴は空の状態です。
+
+Convictions
+= 信念
+
+Liberty conviction
+= 信念（自由）
+
+Utility conviction
+= 信念（功利）
+
+Morality conviction
+= 信念（道徳）
+
+Game screen: money, the three convictions, the level and experience of everyone in your army, and every battle item, upgrade material, medal and accessory by name, including ones you don't have, with a Max crafting materials button
+= ゲーム画面: 所持金、3つの信念、部隊全員のレベルと経験値、持っていないものも含むすべての戦闘アイテム・強化素材・勲章・アクセサリーを名前で表示。製作素材を最大にするボタン付き
+
+Sets every upgrade material to 99, the most the game holds, including the ones you don't have yet.
+= まだ持っていないものも含め、すべての強化素材をゲームの上限の99にします。
+
+TRIANGLE_STRATEGY-SaveData_0.sav to SaveData_9.sav from Documents\My Games\TRIANGLE_STRATEGY\Steam, the autosave too. Money, convictions, everyone's level, and what you carry. The other stats follow a new level in the next battle. Accessories can only go up, because some of them may be worn.
+= Documents\My Games\TRIANGLE_STRATEGY\Steam の TRIANGLE_STRATEGY-SaveData_0.sav から SaveData_9.sav とオートセーブ。所持金、信念、全員のレベル、持ち物。ほかの能力値は次の戦闘で新しいレベルに合わせて変わります。アクセサリーは装備中のものがあり得るため、増やすことだけできます。
+
+TRIANGLE_STRATEGY-SaveData_0.sav … SaveData_9.sav (AutoSaveData is the autosave)
+= TRIANGLE_STRATEGY-SaveData_0.sav … SaveData_9.sav (AutoSaveData はオートセーブ)
+
+Magic items
+= 魔法アイテム
+
+Throwing items
+= 投擲アイテム
+
+Class items
+= クラスチェンジアイテム
+
+Seeds
+= 種
+
+Game screen: Lucre, every consumable, magic item, throwing item, class item and seed by name, including ones you don't have, and each party member's level and total experience
+= ゲーム画面：ルク、消費・魔法・投擲・クラスチェンジアイテムと種（持っていないものも含めて名前で表示）、各メンバーのレベルと累計経験値
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, items, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。ルク、アイテム、各メンバーのレベルと累計経験値。ほかの能力値はレベルから計算し直されません。先にゲームを終了してください。
+
+DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
+= gsd1フォルダのDataN。ポッチ、全員のレベル・能力値・紋章、倉庫。
+
+DataN in the gsd2 folder. Potch, every fighter's level, stats, gear and runes, the bag and the warehouse.
+= gsd2フォルダのDataN。ポッチ、全員のレベル・能力値・装備・紋章、持ち物、倉庫。
+
+Game screens for both games: Potch, every fighter's level, stats and runes, and the warehouse, where you can add items. In the second game also gear, carried items and the bag. Gear and runes keep to what each fighter can wear
+= 両作品のゲーム画面：ポッチ、全員のレベル・能力値・紋章、アイテムを追加できる倉庫。2作目では装備、所持アイテム、持ち物も。装備と紋章は各キャラクターが付けられるものだけです
+
+Head rune
+= 頭の紋章
+
+Right hand rune
+= 右手の紋章
+
+Left hand rune
+= 左手の紋章
+
+Weapon rune
+= 武器の紋章
+
+Headquarters
+= 本拠地
+
+Names
+= 名前
+
+Potch
+= ポッチ
+
+Rune
+= 紋章
+
+savedata.dat or NNN_save.bin. The party, bonds and sepith.
+= savedata.dat または NNN_save.bin。パーティ、絆、セピス。
+
+Game screen: mira, DP, medals, sepith, difficulty, bonds, and the level, experience, HP, EP, CP and stats of the four in the party
+= ゲーム画面: ミラ、DP、メダル、セピス、難易度、絆、パーティ4人のレベル、経験値、HP、EP、CP、能力値
+
+%USERPROFILE%\\Saved Games\\FALCOM\\Zero\\data<nnnn> (KAI: its own Saved Games folder)
+= %USERPROFILE%\Saved Games\FALCOM\Zero\data<nnnn>（KAIは専用のSaved Gamesフォルダー）
+
+saveNNN.dat. The yen and items of the story you are playing.
+= saveNNN.dat。プレイ中のストーリーの所持金とアイテム。
+
+Game screen: yen and items by name. You can add items you don't have
+= ゲーム画面: 所持金とアイテム (名前で表示)。持っていないアイテムも追加できます
+
+S-Tokens
+= S-Tokens
+
+G-Tokens
+= G-Tokens
+
+Sets the Onyx Steel and ingredients you carry to 99, a full stack.
+= 所持しているOnyx Steelと食材を、1種類の上限の99にします。
+
+savedata from the folder of a save. The party, sepith and items.
+= セーブフォルダーの savedata。パーティ、セピス、アイテム。
+
+Game screen: mira, S-Tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= ゲーム画面: ミラ、S-Tokens、セピス、難易度、各キャラクターの経験値・HP・EP・CP、すべてのアイテム (名前で表示)。持っていないアイテムも追加できます
+
+Game screen: mira, G-Tokens, casino tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= ゲーム画面: ミラ、G-Tokens、カジノコイン、セピス、難易度、各キャラクターの経験値・HP・EP・CP、すべてのアイテム (名前で表示)。持っていないアイテムも追加できます
+
+Game screen: mira, medals, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= ゲーム画面: ミラ、メダル、セピス、難易度、各キャラクターの経験値・HP・EP・CP、すべてのアイテム (名前で表示)。持っていないアイテムも追加できます
+
+Upgrade materials
+= 強化素材
+
+Food and drinks
+= 料理と飲み物
+
+Clothing
+= 服
+
+Quartz
+= クオーツ
+
+Arts plug-ins
+= アーツプラグイン
+
+Arts drivers
+= アーツドライバ
+
+Command battles
+= コマンドバトル
+
+Field battles
+= フィールドバトル
+
+L.G.C. alignment (points)
+= L.G.C.アライメント (ポイント)
+
+Gray
+= Gray
+
+user.dat from the folder of a save. The party, L.G.C. alignment, sepith and items.
+= セーブフォルダーの user.dat。パーティ、L.G.C.アライメント、セピス、アイテム。
+
+user.dat from the folder of a save. The party, sepith and items.
+= セーブフォルダーの user.dat。パーティ、セピス、アイテム。
+
+Set a number for an item you don't have to add it. What a character wears isn't counted here.
+= 持っていないアイテムに数を入れると追加されます。キャラクターの装備品はここには含まれません。
+
+Sets the U-Materials you carry to 250, and the Onyx Steel and ingredients to 99. That is the most the game holds.
+= 所持しているU-マテリアルを250、Onyx Steelと食材を99にします。ゲームの上限です。
+
+Game screen: mira, sepith, difficulty, L.G.C. alignment, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= ゲーム画面: ミラ、セピス、難易度、L.G.C.アライメント、各キャラクターの経験値・HP・EP・CP、すべてのアイテム (名前で表示)。持っていないアイテムも追加できます
+
+Game screen: mira, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= ゲーム画面: ミラ、セピス、難易度、各キャラクターの経験値・HP・EP・CP、すべてのアイテム (名前で表示)。持っていないアイテムも追加できます
+
+%USERPROFILE%\\Saved Games\\Falcom\\Trails in the Sky 1st Chapter\\savedata\\save<NNN>
+= %USERPROFILE%\Saved Games\Falcom\Trails in the Sky 1st Chapter\savedata\save<NNN>
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here.
+= ドキュメント\My Games\The Last Remnant の savegame00 以降 (PC 版オリジナル)。所持金、バトルランクとその経験値、アイテムの所持数を名前で編集できます。個数を入れると、持っていないアイテムも追加されます。ユニオンと装備はここでは編集できません。
+
+Game screen (original PC release): gold, Battle Rank and its experience, play time, the Mr. Diggs attempts, and the item bag by name: consumables, crafting materials, monster parts, captured monsters and recipes, including ones you don't have. A Max crafting materials button fills what you carry
+= ゲーム画面 (PC 版オリジナル): 所持金、バトルランクとその経験値、プレイ時間、Mr. ディグスの挑戦回数、名前で表示されるアイテムの所持数 (消耗品、クラフト素材、モンスター素材、捕獲したモンスター、レシピ。持っていないものも追加可能)。所持中のクラフト素材を最大にするボタンもあります
+
+Sets every material and monster part you carry to 100, the most the game holds.
+= 所持しているすべての素材とモンスター素材を、ゲームの上限である100にします。
+
+Monster parts
+= モンスター素材
+
+Captured monsters
+= 捕獲したモンスター
+
+Other finds
+= その他の入手品
+
+SAVEDATA.BIN from Documents\\My Games\\STRANGER OF PARADISE FINAL FANTASY ORIGIN. Materials, job crests, job experience and points, and the money and items of the Rift Labyrinth. Things you haven't found yet show up once you have one.
+= Documents\My Games\STRANGER OF PARADISE FINAL FANTASY ORIGIN の SAVEDATA.BIN。素材、ジョブの証、ジョブの経験値とポイント、次元の迷宮のお金とアイテム。まだ見つけていないものは、1つ手に入れると表示されます。
+
+Game screen: every material and job crest you have, by name, the experience of each job for all five party members, job points, and the money and items of the Rift Labyrinth
+= ゲーム画面: 持っている素材とジョブの証 (名前で表示)、5人のメンバーの各ジョブの経験値、ジョブポイント、次元の迷宮のお金とアイテム
+
+Dragon Treasure
+= 竜の財宝
+
+Void Treasure
+= 虚無の財宝
+
+Manikin Material
+= イミテーションの素材
+
+Job crests
+= ジョブの証
+
+Rift Labyrinth items
+= 次元の迷宮のアイテム
+
+Job experience
+= ジョブの経験値
+
+Job points
+= ジョブポイント
+
+Jack EXP
+= ジャックの経験値
+
+Ash EXP
+= アッシュの経験値
+
+Jed EXP
+= ジェドの経験値
+
+Neon EXP
+= ネオンの経験値
+
+Sophia EXP
+= ソフィアの経験値
+
+slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills.
+= Documents\My Games\Secret of Mana の slot_01.sav などのセーブ。お金、パーティ、アイテム、武器と魔法の熟練度。
+
+Game screen: money, each hero's experience, HP and MP, the healing items, and the weapon and magic skills
+= ゲーム画面: お金、各キャラクターの経験値・HP・MP、回復アイテム、武器と魔法の熟練度
+
+Weapon skills (100 per level)
+= 武器の熟練度 (1レベル = 100)
+
+Magic (100 per level)
+= 魔法 (1レベル = 100)
+
+Royal Jam
+= ローヤルゼリー
+
+Faerie Walnut
+= ようせいのくるみ
+
+Medical Herb
+= 薬草
+
+Cup of Wishes
+= てんしのせいはい
+
+Randi
+= ランディ
+
+Primm
+= プリム
+
+Popoi
+= ポポイ
+
+SVDATnnn.SAV. Mira, sepith, the levels of the characters and the items.
+= SVDATnnn.SAV。ミラ、セピス、キャラクターのレベルとアイテム。
+
+SVDATnnn.SAV or Auto*.sav. Mira, sepith, the levels of the characters and the items.
+= SVDATnnn.SAV または Auto*.sav。ミラ、セピス、キャラクターのレベルとアイテム。
+
+Sets the ingredients you carry to 99, the most the game holds.
+= 所持している食材をゲームの上限の99にします。
+
+saveNNN.dat. The money, sepith and items of the party you are playing.
+= saveNNN.dat。プレイ中のパーティの所持金、セピス、アイテム。
+
+Game screen: mira, sepith and every item by name. You can add items you don't have
+= ゲーム画面: ミラ、セピス、すべてのアイテム (名前で表示)。持っていないアイテムも追加できます
+
+Saved Games\\FALCOM, in the game's own folder
+= Saved Games\FALCOM 内のゲームのフォルダー
+
+SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items.
+= AppData\Local\FF4A の SAVE.BIN (PC の 3D 版)。各編のセーブがすべて入っています。1つ選ぶと、ギル、パーティ、アイテムを編集できます。
+
+Game screen: gil, each party member's experience, max HP, max MP and attributes, and every item by name, including ones you don't have, for each save of every tale
+= ゲーム画面: 各編のセーブごとに、ギル、各メンバーの経験値・最大HP・最大MP・能力値、名前で表示される全アイテム (持っていないものも追加可能)
+
+Set a number for an item you don't have to add it. Items for the story and tails for trading show once you have them.
+= 持っていないアイテムも、個数を入れると追加されます。ストーリー用のアイテムと交換用のしっぽは、入手すると表示されます。
+
+Saves in the file
+= ファイル内のセーブ数
+
+SAVE.BIN from AppData\\Local\\FF3_Win32 (the 3D version on PC). It holds the three saves and the quicksave; pick one to edit its gil, party, jobs and items.
+= AppData\Local\FF3_Win32 の SAVE.BIN (PC の 3D 版)。3つのセーブと中断セーブが入っています。1つ選ぶと、ギル、パーティ、ジョブ、アイテムを編集できます。
+
+Game screen: gil, each party member's experience, HP and job levels, and every item, weapon, piece of armor and spell by name, including ones you don't have, for each save
+= ゲーム画面: セーブごとに、ギル、各メンバーの経験値・HP・ジョブレベル、名前で表示される全アイテム・武器・防具・魔法 (持っていないものも追加可能)
+
+Levels follow the experience after the next battle.
+= レベルは次の戦闘のあと、経験値に合わせて上がります。
+
+Job levels
+= ジョブレベル
+
+Set a number for an item you don't have to add it.
+= 持っていないアイテムも、個数を入れると追加されます。
+
+Analyze every enemy met
+= 遭遇した敵をすべて分析
+
+Marks the enemies you have fought as analyzed, so their weaknesses show.
+= 戦ったことのある敵を分析済みにし、弱点が表示されるようにします。
+
+root.json from Documents\\My Games\\FANTASIAN Neo Dimension\\Steam. One save slot is open at a time. Close the game first.
+= ドキュメント\My Games\FANTASIAN Neo Dimension\Steam の root.json。一度に開くセーブスロットは1つです。先にゲームを終了してください。
+
+Game screen: money, each party member's experience, skill points, HP and MP, the count of every item, and adding items you don't have. One save slot is open at a time and the others are left as they were
+= ゲーム画面: お金、各メンバーの経験値・スキルポイント・HP・MP、全アイテムの個数、持っていないアイテムの追加。一度に開くスロットは1つで、他のスロットはそのままです
+
+Items go by the names the game uses inside. Special gear, box keys, materials and growth map items show once you have found them.
+= アイテム名はゲーム内部の名前です。特別な装備、宝箱の鍵、素材、成長マップ用アイテムは、入手すると表示されます。
+
+Building blocks
+= ブロック
+
+Extra hit points
+= 追加HP
+
+Food and medicine
+= 料理と薬
+
+Furniture
+= 家具
+
+Seeds and plants
+= 種と植物
+
+Mini medals handed in
+= 渡したちいさなメダル
+
+Materials that never run out
+= なくならない素材
+
+Make all of them endless
+= すべて無限にする
+
+The game gives these for a completed island list. Materials you haven't found yet aren't listed.
+= 島のリストを完成させるともらえるものです。まだ見つけていない素材は表示されません。
+
+Sets every material in your bag to 999, a full slot. Story items are left alone.
+= ふくろの素材をすべて999個 (1枠の上限) にします。ストーリー用のアイテムは変わりません。
+
+Set a number for an item you don't have to add it to a free slot of the bag. A second slot of the same item, or the same item in another colour, has a number behind its name.
+= 持っていないアイテムに数を入れると、ふくろの空き枠に追加されます。同じアイテムの2つ目の枠や色違いは、名前の後に番号が付きます。
+
+CMNDAT.BIN from the folder of a save slot (B00, B01 or B02). The builder, mini medals, equipment and items. Buildings are in other files and don't open here.
+= セーブスロットのフォルダー (B00、B01、B02) の CMNDAT.BIN。ビルダー、ちいさなメダル、装備、アイテム。建築物は別のファイルにあり、ここでは開けません。
+
+Game screen: the builder's level, experience and stats, mini medals, equipment, and the items of the bag and pockets by name. Items can be added, and materials can be set to never run out
+= ゲーム画面: ビルダーのレベル、経験値、能力値、ちいさなメダル、装備、ふくろとホットバーのアイテム (名前で表示)。アイテムの追加や、素材を無限にすることもできます
+
+saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
+= Saved Games\Falcom\ed8 の saveNNN.dat。ミラ、セピス、アイテムと、各メンバーのレベル、経験値、HP、EP、CP、能力値。
+
+saveNNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing.
+= saveNNN.dat。ミラ、セピス、キャラクターのレベルと、プレイ中のパーティのアイテム。
+
+saveNNN.dat or autosaveNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing.
+= saveNNN.dat または autosaveNN.dat。ミラ、セピス、キャラクターのレベルと、プレイ中のパーティのアイテム。
+
+Close the game first. The save has no checksum.
+= 先にゲームを終了してください。セーブにチェックサムはありません。
+
+Sets the U-Materials and ingredients you carry to the most the game holds. Zemurian Ore is left alone, because the story hands it out.
+= 所持しているU-マテリアルと食材をゲームの上限にします。Zemurian Ore はストーリーで手に入るため変更しません。
+
+Game screen: Mira, sepith, the levels of the characters and items by name. You can add items you don't have
+= ゲーム画面: ミラ、セピス、キャラクターのレベル、アイテム (名前で表示)。持っていないアイテムも追加できます
+
+Game screen: Mira, sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and items by name. You can add items you don't have
+= ゲーム画面: ミラ、セピス、VII組の各メンバーのレベル、経験値、HP、EP、CP、9つの能力値、アイテム (名前で表示)。持っていないアイテムも追加できます
+
+saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
+= Saved Games\Falcom\ed8 の saveNNN.dat。ミラ、セピス、アイテムと、各メンバーのレベル、経験値、HP、EP、CP、能力値。
+
+savedata.dat or NNN_save.bin. The party, bonds, sepith and items.
+= savedata.dat または NNN_save.bin。パーティ、絆、セピス、アイテム。
+
+Detective points (DP)
+= 捜査ポイント (DP)
+
+Arts strength
+= 魔法攻撃力
+
+Arts defence
+= 魔法防御力
+
+Sets the U-Materials, ores, cloths and ingredients you carry to 99, the most the game holds.
+= 所持しているU-マテリアル、鉱石、布、食材を99にします。ゲームの上限です。
+
+Game screen: mira, DP, medals, sepith, difficulty, bonds, each character's level, HP, EP, CP and stats, and the bag with every item by name. You can add items you don't have
+= ゲーム画面: ミラ、DP、メダル、セピス、難易度、絆、各キャラクターのレベル、HP、EP、CP、能力値、そしてバッグの全アイテムを名前で表示。持っていないアイテムも追加できます
+
 Art manuals
 = アーツ教本
 
@@ -44960,20 +45250,11 @@ Library files
 Screen filters
 = 画面フィルター
 
-In the ring menu
-= リングメニュー内
-
 savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).
 = Steam版のsavedata.bin。お金で武器を購入・改造し、交換ポイントでボーナス特典を購入します。購入済みのコスチューム、画面フィルター、弾数無限、ライブラリーのファイルをここでオン・オフできます（フィギュアは対象外）。
 
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = ゲーム画面：お金、交換ポイント、購入済みのボーナス特典（コスチューム、画面フィルター、弾数無限、ライブラリーのファイル）（Steam版）。セーブは復号され、チェックサムは作り直されます。旧Games for Windows Live版のセーブには対応していません
-
-Game screen: Lucre, item counts (by the game's item codes), and each party member's level and total experience
-= ゲーム画面：Lucre、アイテムの所持数（ゲームのアイテムコード表記）、パーティー各メンバーのレベルと累計経験値
-
-SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
-= %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。Lucre、所持している各アイテムの数（消費アイテム、コインとカード、種。ゲームのアイテムコード表記）、パーティー各メンバーのレベルと累計経験値。リングメニューには1つのアイテムを最大9個まで入れられます。その数は所持数以下にしてください。ほかの能力値はレベルから再計算されません。先にゲームを終了してください。
 
 Research (0 not started, 1 done)
 = 研究（0 は未着手、1 は完了）
@@ -45177,17 +45458,11 @@ Battle Rank experience
 Close the game first. The save's SHA-1 check value is written again for you.
 = 先にゲームを閉じてください。セーブの SHA-1 チェック値は自動で書き直されます。
 
-Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten
-= ゲーム画面 (PC 版オリジナル): 所持金と通算獲得金、バトルランクとその経験値、プレイ時間、倒したモンスター数、Mr. ディグスの挑戦回数。セーブの SHA-1 チェック値は書き直されます
-
 Most attempts allowed
 = 挑戦できる最大回数
 
 Mr. Diggs
 = Mr. ディグス
-
-savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
-= Documents\\My Games\\The Last Remnant の savegame00 以降 (PC 版オリジナル)。所持金、バトルランクとその経験値、プレイ時間、倒したモンスター数、Mr. ディグスの挑戦回数。セーブの SHA-1 チェック値は書き直されます。ユニオン、アイテム、装備はまだ編集できません。
 
 Milestone perks
 = マイルストーン・パーク
@@ -47711,6 +47986,945 @@ Game screen: each player character's experience, vitality, attributes, abilities
 
 Close the emulator first.
 = 先にエミュレーターを閉じてください。
+
+Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
+= 先にゲームまたはエミュレーターを終了してください。チェックしたパワームーンは、オデッセイ号に入れる作業が残ります。国のストーリーを進めるムーンはゲーム内で集めてください。名前は英語で表示されます。
+
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+= Switch版のFile1.binからFile5.bin：コイン、国ごとのパワームーン、服、帽子、おみやげ、ステッカー。
+
+Moons collected
+= 集めたパワームーン
+
+Power Moons
+= パワームーン
+
+Life-Up Heart
+= ライフアップハート
+
+Assist Mode
+= おたすけモード
+
+Coins collected in all
+= 集めたコインの合計
+
+Jump-Rope Challenge
+= なわとび
+
+Beach Volleyball
+= ビーチバレー
+
+Souvenirs
+= おみやげ
+
+there is no free slot left
+= 空いている枠がありません
+
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+= ゲーム画面：コイン、ライフアップハート、おたすけモード、ミニゲーム2種の記録、国ごとのすべてのパワームーン、マリオが持っている服・帽子・おみやげ・ステッカー
+
+File1.bin to File5.bin (title id 0100000000010000)
+= File1.binからFile5.bin（タイトルID 0100000000010000）
+
+Banana Juice
+= バナナジュース
+
+Big Switch
+= 大スイッチ
+
+Blue Balloon
+= 青い風船
+
+Close the game or emulator first.
+= 先にゲームまたはエミュレーターを終了してください。
+
+Close the game or emulator first. Abilities you add early can open areas out of order, so keep a copy of the save.
+= 先にゲームまたはエミュレーターを終了してください。早く追加したアビリティで本来より先のエリアに入れることがあるため、セーブのコピーを残してください。
+
+Close the game or emulator first. Hidden Waddle Dees and missions can be changed in stages you have cleared. Names show in English.
+= 先にゲームまたはエミュレーターを終了してください。隠れワドルディとミッションはクリア済みのステージで変更できます。名前は英語で表示されます。
+
+Close the game or emulator first. Names show in English.
+= 先にゲームまたはエミュレーターを終了してください。名前は英語で表示されます。
+
+Copy Abilities
+= コピー能力
+
+Cranky Kong Barrel
+= クランキーコングのタル
+
+Crash Guard
+= クラッシュガード
+
+Diddy Kong Barrel
+= ディディーコングのタル
+
+Dixie Kong Barrel
+= ディクシーコングのタル
+
+Dream Friends
+= ドリームフレンズ
+
+Drifts
+= ドリフト回数
+
+Figures
+= フィギュア
+
+Flower Coins
+= フラワーコイン
+
+Game screen: Banana Coins, balloons and the items from Funky's shop
+= ゲーム画面：バナナコイン、風船、ファンキーの店のアイテム
+
+Game screen: Star Coins, Rare Stones, Waddle Dees, cleared stages, Copy Abilities and figures
+= ゲーム画面：スターコイン、レアストーン、ワドルディ、クリアしたステージ、コピー能力、フィギュア
+
+Game screen: coins, Flower Coins and the lives of all four players
+= ゲーム画面：コイン、フラワーコイン、4人のプレイヤーの残り人数
+
+Game screen: energy, missiles and Power Bombs with their maximums, suits, beams, missiles and every other ability, and play time
+= ゲーム画面：エネルギー、ミサイル、パワーボムとその上限、スーツ、ビーム、ミサイル、その他すべてのアビリティ、プレイ時間
+
+Game screen: for each file the lives, Point Stars, stages with their Big Switches, and Dream Friends
+= ゲーム画面：ファイルごとの残り人数、ポイントスター、大スイッチつきのステージ、ドリームフレンズ
+
+Game screen: total coins, drifts, jump boosts and turbos
+= ゲーム画面：コインの合計、ドリフト、ジャンプアクション、ミニターボの回数
+
+Green Balloon
+= 緑の風船
+
+Heart Boost
+= ハートブースト
+
+Hidden Waddle Dees
+= 隠れワドルディ
+
+Jump Boosts
+= ジャンプアクション回数
+
+Maximum Power Bombs
+= パワーボムの上限
+
+Maximum missiles
+= ミサイルの上限
+
+Mini-Turbos
+= ミニターボ回数
+
+Missions done
+= 達成したミッション
+
+Player 3
+= プレイヤー3
+
+Player 4
+= プレイヤー4
+
+Point Stars
+= ポイントスター
+
+Power Bombs
+= パワーボム
+
+Rare Stones
+= レアストーン
+
+Rare piece
+= レアピース
+
+Red Balloon
+= 赤い風船
+
+Samus
+= サムス
+
+Squawks
+= スコークス
+
+Star Coins
+= スターコイン
+
+Super Mini-Turbos
+= スーパーミニターボ回数
+
+Ultra Mini-Turbos
+= ウルトラミニターボ回数
+
+common.bmssv in a profile folder (title id 010093801237C000)
+= プロフィールフォルダー内のcommon.bmssv（タイトルID 010093801237C000）
+
+common.bmssv in a profile folder: energy, missiles, Power Bombs, suits, beams and abilities.
+= プロフィールフォルダー内のcommon.bmssv：エネルギー、ミサイル、パワーボム、スーツ、ビーム、アビリティ。
+
+file0, file1 or file2 (title id 01004D300C5AE000)
+= file0、file1、file2のいずれか（タイトルID 01004D300C5AE000）
+
+file0, file1 or file2 from the Switch game: Star Coins, Rare Stones, Waddle Dees, Copy Abilities and figures.
+= Switch版のfile0、file1、file2：スターコイン、レアストーン、ワドルディ、コピー能力、フィギュア。
+
+game_data.sav (title id 010015100B514000)
+= game_data.sav（タイトルID 010015100B514000）
+
+game_data.sav from the Switch game: coins, Flower Coins and every player's lives.
+= Switch版のgame_data.sav：コイン、フラワーコイン、各プレイヤーの残り人数。
+
+save.bin (title id 0100C1F0051B6000)
+= save.bin（タイトルID 0100C1F0051B6000）
+
+save.bin from the Switch game: Banana Coins, balloons and the items from Funky's shop.
+= Switch版のsave.bin：バナナコイン、風船、ファンキーの店のアイテム。
+
+savedata.dat (title id 01007E3006DDA000)
+= savedata.dat（タイトルID 01007E3006DDA000）
+
+savedata.dat from the Switch game: lives, Point Stars, stages and Dream Friends in each of the three files.
+= Switch版のsavedata.dat：3つのファイルそれぞれの残り人数、ポイントスター、ステージ、ドリームフレンズ。
+
+userdata.dat (title id 0100152000022000)
+= userdata.dat（タイトルID 0100152000022000）
+
+userdata.dat from the Switch game: total coins, drifts and turbos.
+= Switch版のuserdata.dat：コインの合計、ドリフト、ターボの回数。
+
+Choose the talisman's second skill before its points
+= 先に護石の2つ目のスキルを選んでからポイントを入れてください
+
+Fills the first stack of each crafting material in the item box to 99, the most one slot holds, for the hunter you played last. Materials you have none of are left alone.
+= 最後に遊んだハンターのアイテムボックスで、各素材の最初の1枠を上限の99個にします。持っていない素材はそのままです。
+
+Forte
+= 得意分野
+
+G Rank points
+= G級ポイント
+
+Game screen: for every hunter the Hunter Rank, zenny, Wycademy and village points, play time, the item box by name with a Max crafting materials button, talismans with only the skills and points the game can give, and Palico levels
+= ゲーム画面：ハンターごとのハンターランク、ゼニー、龍歴院ポイントと村ポイント、プレイ時間、名前つきのアイテムボックスと素材を最大にするボタン、ゲームで出る範囲のスキルとポイントに限った護石、オトモのレベル
+
+Palicoes
+= オトモ
+
+Points 1
+= ポイント1
+
+Points 2
+= ポイント2
+
+The two skills of a talisman must differ
+= 護石の2つのスキルは別々のものにしてください
+
+Village points
+= 村ポイント
+
+Wycademy points
+= 龍歴院ポイント
+
+system (title id 0100770008DD8000)
+= system（タイトルID 0100770008DD8000）
+
+system from the Switch game: zenny, Hunter Rank, points, the item box, talismans and Palicoes of every hunter.
+= Switch版のsystem：ハンターごとのゼニー、ハンターランク、ポイント、アイテムボックス、護石、オトモ。
+
+{0} takes {1} to {2} points on this talisman
+= この護石の{0}は{1}から{2}ポイントまでです
+
+A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.
+= .sav、.dsv、.ducファイル。使用中のスロットごとにパネルがあり、一覧にも列があります。
+
+An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.
+= エミュレーターの.savファイル。使用中のスロットごとにパネルがあり、一覧にも列があります。
+
+Abilities and warps
+= アビリティとワープ
+
+Arm Left
+= 左腕
+
+Arm Right
+= 右腕
+
+Back
+= 背中
+
+Books, relics and whips
+= 魔導書、宝具、ムチ
+
+Bullet Soul
+= バレットソウル
+
+Cards, magic items and warps
+= カード、マジックアイテム、ワープ
+
+Charlotte
+= シャーロット
+
+DSS Action
+= DSSアクション
+
+DSS Attribute
+= DSS属性
+
+Enchant Soul
+= エンチャントソウル
+
+Enchanted Soul
+= エンチャントソウル
+
+Europe
+= ヨーロッパ
+
+Game screen: Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, with the level, stats, gold, equipment, items, souls, cards and relics of every slot in each region
+= ゲーム画面：Circle of the Moon、Harmony of Dissonance、Aria of Sorrow。各地域の全スロットのレベル、能力値、ゴールド、装備、アイテム、ソウル、カード、宝具
+
+Game screen: Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, with the level, gold, equipment, items, souls, skills, glyphs and relics of every slot in each region
+= ゲーム画面：Dawn of Sorrow、Portrait of Ruin、Order of Ecclesia。各地域の全スロットのレベル、ゴールド、装備、アイテム、ソウル、スキル、グリフ、宝具
+
+Game screen: the level, gold, equipment, items, abilities and unlocks of every save slot
+= ゲーム画面：全セーブスロットのレベル、ゴールド、装備、アイテム、アビリティ、解放要素
+
+Glyph Union
+= 合成印術
+
+Glyphs and relics
+= グリフと宝具
+
+Guardian Soul
+= ガーディアンソウル
+
+Japan
+= 日本
+
+Jonathan
+= ジョナサン
+
+Korea
+= 韓国
+
+Max Hearts
+= 最大ハート
+
+Skills and relics
+= スキルと宝具
+
+Sub
+= サブ
+
+The PC save of the collection. Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, each with its slots for every region you have played.
+= コレクションのPC版セーブ。Circle of the Moon、Harmony of Dissonance、Aria of Sorrowの、遊んだ地域ごとのスロットを表示します。
+
+The PC save of the collection. Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, each with its slots for every region you have played.
+= コレクションのPC版セーブ。Dawn of Sorrow、Portrait of Ruin、Order of Ecclesiaの、遊んだ地域ごとのスロットを表示します。
+
+The emulator's save folder: melonDS keeps <ROM name>.sav next to the ROM, DeSmuME keeps <ROM name>.dsv in its Battery folder
+= エミュレーターのセーブフォルダー：melonDSは<ROM name>.savをROMの隣に、DeSmuMEは<ROM name>.dsvをBatteryフォルダーに保存します
+
+USA
+= アメリカ
+
+Whip
+= ムチ
+
+the collection's save file (about 1.6 MB)
+= コレクションのセーブファイル（約1.6 MB）
+
+the collection's save file (about 4.6 MB)
+= コレクションのセーブファイル（約4.6 MB）
+
+A .gci file from Dolphin or a memory card. Funds, bonus experience, characters, equipment and the convoy of each slot.
+= Dolphinまたはメモリーカードの.gciファイル。各スロットの資金、ボーナス経験値、キャラクター、装備、輸送隊。
+
+An emulator's .sav file. Funds, characters, equipment and Merlinus's stock of each slot in use.
+= エミュレーターの.savファイル。使用中の各スロットの資金、キャラクター、装備、マリナスの預かり品。
+
+Merlinus's stock
+= マリナスの預かり品
+
+Accessory effect
+= アクセサリーの効果
+
+Body effect
+= 胴体の効果
+
+Feet effect
+= 足の効果
+
+Weapon effect
+= 武器の効果
+
+Effect
+= 効果
+
+Chocobos
+= チョコボ
+
+Color
+= 色
+
+Fixed level-ups
+= 成長固定
+
+GP
+= GP
+
+Limit breaks
+= リミット技
+
+Max speed
+= 最高速度
+
+Max sprint speed
+= 最高ダッシュ速度
+
+Sprint speed
+= ダッシュ速度
+
+Stable {0}
+= 小屋{0}
+
+Party equipment
+= 仲間の装備
+
+Party skills
+= 仲間のスキル
+
+Persona 3 and Persona 3 FES from a PlayStation 2 memory card. The Journey and The Answer both open.
+= PlayStation 2のメモリーカードのペルソナ3とペルソナ3フェス。Episode YourselfもEpisode Aegisも開けます。
+
+Persona skills
+= ペルソナのスキル
+
+Reversed
+= リバース
+
+Stat gains
+= 能力の成長
+
+This file has a suspended chapter, which keeps its own copy. Start the chapter again to see what you changed.
+= このファイルには中断中の章があり、その章は別の写しを持っています。変更を反映するには章を最初からやり直してください。
+
+Up to 99 of each. Give something a count to put it in the bag.
+= それぞれ99個まで。個数を入れると持ち物に加わります。
+
+Weapon experience
+= 武器経験値
+
+Game screen: for each used slot the funds, bonus experience, every character's level, stat gains, weapon experience and equipment, and the convoy
+= ゲーム画面：使用中の各スロットの資金、ボーナス経験値、各キャラクターのレベル、能力の成長、武器経験値、装備、輸送隊
+
+Game screen: for each used slot the funds, every unit's level, experience, stats, weapon experience and equipment, and Merlinus's stock
+= ゲーム画面：使用中の各スロットの資金、各ユニットのレベル、経験値、能力値、武器経験値、装備、マリナスの預かり品
+
+Game screen: gil, GP and play time, every character's level, stats, equipment, materia and limit breaks, items, materia and the chocobo stables
+= ゲーム画面：ギル、GP、プレイ時間、各キャラクターのレベル、能力値、装備、マテリア、リミット技、アイテム、マテリア、チョコボ小屋
+
+Game screen: gil, records, every item by name, and each character's level, experience, HP, MP, stats and ability AP
+= ゲーム画面：ギル、記録、名前付きの全アイテム、各キャラクターのレベル、経験値、HP、MP、能力値、アビリティのAP
+
+Game screen: yen, level, social stats, Social Links, the party, Personas with their skills, items and equipment; Persona 3 FES and The Answer too
+= ゲーム画面：所持金、レベル、人間パラメータ、コミュ、仲間、ペルソナとスキル、アイテム、装備。ペルソナ3フェスとEpisode Aegisにも対応
+
+Weapon 1
+= 武器1
+
+Weapon 2
+= 武器2
+
+Weapon 3
+= 武器3
+
+Weapon 4
+= 武器4
+
+Weapon 1 uses
+= 武器1の使用回数
+
+Weapon 2 uses
+= 武器2の使用回数
+
+Weapon 3 uses
+= 武器3の使用回数
+
+Weapon 4 uses
+= 武器4の使用回数
+
+Item 1 uses
+= アイテム1の使用回数
+
+Item 2 uses
+= アイテム2の使用回数
+
+Item 3 uses
+= アイテム3の使用回数
+
+Item 4 uses
+= アイテム4の使用回数
+
+Item 5 uses
+= アイテム5の使用回数
+
+Anima
+= 理
+
+Main character
+= 主人公
+
+A decrypted PS4 save, or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Close the game first, and keep an edited save off a PlayStation Network profile you play online with.
+= 復号したPS4のセーブ、またはshadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005にあるshadPS4のセーブ。遺志、能力値、武器の強化段階、アイテム、素材。先にゲームを終了し、編集したセーブをオンラインで遊ぶPlayStation Networkのプロフィールで使わないでください。
+
+An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.
+= エミュレーターの.savファイル。最新のセーブのコイン、ポイント、ショーグン、マップ、キャンペーンのランク、War Roomの記録。
+
+Game screen: coins, points, COs, maps, campaign ranks and War Room records of the newest save
+= ゲーム画面: 最新のセーブのコイン、ポイント、ショーグン、マップ、キャンペーンのランク、War Roomの記録
+
+Game screen: blood echoes, insight, level, attributes, weapon levels, and items and materials to add or change in your inventory and storage. Opens a decrypted PS4 save or a shadPS4 save. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= ゲーム画面: 血の遺志、啓蒙、レベル、能力値、武器の強化段階、所持品と保管箱に追加・変更できるアイテムと素材。復号したPS4のセーブ、またはshadPS4のセーブを開きます。オンラインで遊ぶPlayStation Networkのプロフィールのセーブを編集すると、アカウントが停止されることがあります
+
+Advance Campaign
+= Advanceキャンペーン
+
+Advance Campaign ranks
+= Advanceキャンペーンのランク
+
+Campaign ranks
+= キャンペーンのランク
+
+CO
+= ショーグン
+
+Maps
+= マップ
+
+War Room records
+= War Roomの記録
+
+Kept in
+= 保管場所
+
+Stored items
+= 保管中のアイテム
+
+Stored materials
+= 保管中の素材
+
+A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.
+= 復号したSwitchのsystem_data.bin。ファイター、ゴールド、チケット、ハンマー、おかし、SP、スピリッツボードのアイテム。
+
+Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
+= ゲーム画面: ファイター、ゴールド、チケット、ハンマー、おかし、SP、スピリッツボードのアイテム
+
+A GameCube memory card save (.gci). An amount of 65535 never runs out.
+= ゲームキューブのメモリーカードのセーブ (.gci)。数を65535にするとなくなりません。
+
+A GameCube memory card save (.gci). An item set to 0 leaves the bag, and any other item can be added.
+= ゲームキューブのメモリーカードのセーブ (.gci)。0にしたアイテムは袋から消え、ほかのアイテムはどれでも追加できます。
+
+Abirik Chams given
+= あげたアビリク・チャム
+
+Aika
+= アイカ
+
+Amy
+= エミー
+
+An emulator's save file.
+= エミュレーターのセーブファイルです。
+
+An emulator's save file. Every slot in use has its own column.
+= エミュレーターのセーブファイルです。使用中のスロットごとに列があります。
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists.
+= エミュレーターのセーブファイルです。使用中のスロットごとにパネルがあり、一覧には列があります。
+
+Bear Coins
+= ベアーコイン
+
+Billy: health
+= ビリー：体力
+
+Billy: outfit
+= ビリー：衣装
+
+Bonus Coins
+= ボーナスコイン
+
+Bonus rooms
+= ボーナスステージ
+
+Cannon 1
+= 主砲1
+
+Cannon 2
+= 主砲2
+
+Cannon 3
+= 主砲3
+
+Cannon 4
+= 主砲4
+
+Cannon 5
+= 主砲5
+
+Chams given
+= あげたチャム
+
+Chao
+= チャオ
+
+Chao garden rings
+= チャオガーデンのリング
+
+Chaos Angel
+= カオスエンジェル
+
+Chaos Emeralds
+= カオスエメラルド
+
+Checkpoint course
+= チェックポイントのコース
+
+Cleared levels
+= クリアしたステージ
+
+Cupil's form
+= キュピルの形
+
+Current course
+= 現在のコース
+
+Cyber Track
+= サイバートラック
+
+DK Coins
+= DKコイン
+
+Drachma
+= ドラクマ
+
+Enrique
+= エンリケ
+
+Fina
+= ファイナ
+
+Final boss defeated
+= ラスボス撃破
+
+Final boss seen
+= ラスボスに遭遇
+
+Flagman D.D high score
+= Flagman D.D ハイスコア
+
+Game screen: DK Coins, Bear Coins and Bonus Coins for every slot
+= ゲーム画面：各スロットのDKコイン、ベアーコイン、ボーナスコイン
+
+Game screen: Kremkoins, bonus rooms and Hero's Coins for every slot, with the completion rate counted again
+= ゲーム画面：各スロットのクレムコイン、ボーナスステージ、DKコイン。達成率は数え直します
+
+Game screen: cleared acts and medals, Chao, special keys, unlocks and versus records
+= ゲーム画面：クリアしたアクトとメダル、チャオ、スペシャルキー、解放、対戦記録
+
+Game screen: coins, power-ups, all 100 treasures and the musical coins
+= ゲーム画面：コイン、パワーアップ、100個のお宝、おんぷコイン
+
+Game screen: each character's zone, the Chaos Emeralds, versus records and Chao garden rings
+= ゲーム画面：各キャラクターのゾーン、カオスエメラルド、対戦記録、チャオガーデンのリング
+
+Game screen: every door, switch and cleared level of all three slots
+= ゲーム画面：3つのスロットのドア、スイッチ、クリアしたレベル
+
+Game screen: finished levels, bonus rooms and the place on the map for every slot and player, with the completion rate counted again
+= ゲーム画面：各スロットと各プレイヤーのクリアしたステージ、ボーナスステージ、マップ上の場所。達成率は数え直します
+
+Game screen: gold, all six characters with their stats, spells, super moves and equipment, the ship, the crew, discoveries, and every item, weapon and ship part you carry
+= ゲーム画面：ゴールド、6人の能力値・魔法・必殺技・装備、船、乗組員、発見物、持っているアイテム・武器・船のパーツ
+
+Game screen: health, outfits, items and ammo of both characters, difficulty, unlocked extras, maps and files
+= ゲーム画面：2人の体力、衣装、アイテム、弾薬、難易度、解放した特典、地図、ファイル
+
+Game screen: health, rupees, items and their levels, key items, instruments, dungeon items and photos of every save slot, in the original and DX
+= ゲーム画面：各スロットのハート、ルピー、アイテムとそのレベル、だいじなもの、楽器、ダンジョンアイテム、写真。初代とDXに対応
+
+Game screen: lives, hearts, hats, courses and treasures of all three slots
+= ゲーム画面：3つのスロットの残機、ハート、帽子、コース、お宝
+
+Game screen: money, medals, minigame scores, difficulty, and the jewel pieces, CDs and Keyzers of both slots
+= ゲーム画面：お金、メダル、ミニゲームのスコア、難易度、2つのスロットの宝石のかけら、CD、カギバード
+
+Game screen: stage coins, opened and cleared levels, treasures and picture panels
+= ゲーム画面：ステージのコイン、開いたステージとクリアしたステージ、お宝、絵のパネル
+
+Game screen: unlocked characters and modes, each character's Chaos Emeralds, versus records and Chao garden rings
+= ゲーム画面：解放したキャラクターとモード、各キャラクターのカオスエメラルド、対戦記録、チャオガーデンのリング
+
+Gilder
+= ギルダー
+
+Hero's Coins
+= DKコイン
+
+Knuckles
+= ナックルズ
+
+Kremkoins
+= クレムコイン
+
+Musical coins
+= おんぷコイン
+
+Newest power-up
+= 最新のパワーアップ
+
+Ocean Base
+= オーシャンベース
+
+Photos
+= 写真
+
+Picture panels
+= 絵のパネル
+
+Power-up
+= パワーアップ
+
+Rebecca: health
+= レベッカ：体力
+
+Rebecca: outfit
+= レベッカ：衣装
+
+Recruited
+= 仲間
+
+Rewards
+= 報酬
+
+Route 99
+= ルート99
+
+Ship accessories
+= 船のアクセサリー
+
+Ship items
+= 船のアイテム
+
+Ship weapons
+= 船の武器
+
+Slot 1: Player 2
+= スロット1：プレイヤー2
+
+Slot 2: Player 2
+= スロット2：プレイヤー2
+
+Slot 3: Player 2
+= スロット3：プレイヤー2
+
+Sonic
+= ソニック
+
+Special keys
+= スペシャルキー
+
+Stage coins
+= ステージのコイン
+
+Sunset Hill
+= サンセットヒル
+
+Super Hard Mode
+= スーパーハードモード
+
+Super moves
+= 必殺技
+
+Tails
+= テイルス
+
+The Wario Hop
+= ワリオホッパー
+
+The emulator's save folder: Mesen keeps <ROM name>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
+= エミュレーターのセーブフォルダー：Mesenは<ROM名>.savをSaves\\に、FCEUXはsav\\に、RetroArchはsaves\\に保存します
+
+Thefts
+= どろぼうの回数
+
+Time Attack enabled
+= タイムアタック解放
+
+Total draws
+= 引き分け数
+
+Total losses
+= 負け数
+
+Total wins
+= 勝ち数
+
+Toy Kingdom
+= トイキングダム
+
+Twinkle Snow
+= トゥインクルスノー
+
+Unlocked levels
+= 開いたステージ
+
+VS records
+= 対戦記録
+
+Value of fish caught
+= 釣った魚の価値
+
+Vyse
+= ヴァイス
+
+Wario's Homerun Derby
+= ワリオのホームラン競争
+
+Wario's Roulette
+= ワリオのルーレット
+
+Assist trophies
+= アシストフィギュア
+
+Boards
+= ボードマップ
+
+Coaster coins
+= コースターのコイン
+
+Coaster lives
+= コースターの残機
+
+Coin matches
+= コイン制の対戦
+
+DK
+= ドンキー
+
+Fighters in versus matches
+= 対戦に参加したファイター数
+
+Game screen: coins, wins on every board, Bowser Land, every mini-game and the Mini-Game Coaster
+= ゲーム画面：コイン、各ボードの勝利数、クッパランド、すべてのミニゲーム、ミニゲームコースター
+
+Game screen: gold, the squad, every character's stats, items and spells for all three slots
+= ゲーム画面：3つのスロットのゴールド、出撃メンバー、各キャラクターの能力値・アイテム・魔法
+
+Game screen: hidden fighters and stages, 544 trophies, 699 stickers, songs, the challenge walls, coins and records
+= ゲーム画面：隠しファイターとステージ、フィギュア544種、シール699種、曲、クリアゲッター、コイン、戦績
+
+Game screen: stars, coins, boards, shop items, every mini-game and Mini-Game Island
+= ゲーム画面：スター、コイン、ボードマップ、ショップの商品、すべてのミニゲーム、ミニゲームアイランド
+
+Golden Hammers
+= ゴールデンハンマー
+
+Island coins
+= アイランドのコイン
+
+Island lives
+= アイランドの残機
+
+Masterpieces
+= 名作トライアル
+
+Matches reset
+= リセットした対戦
+
+Matches watched
+= 観戦した対戦
+
+Mini-Game Coaster
+= ミニゲームコースター
+
+Mini-Game Island
+= ミニゲームアイランド
+
+Mini-games
+= ミニゲーム
+
+Modes
+= モード
+
+Movies
+= ムービー
+
+Other matches
+= その他の対戦
+
+Peach
+= ピーチ
+
+Self-destructs
+= 自滅
+
+Shop items
+= ショップの商品
+
+Stage parts
+= ステージパーツ
+
+Stars won
+= 獲得したスター
+
+Stock matches
+= ストック制の対戦
+
+The autosv0.bin file of a Wii save, as copied off the console or out of an emulator.
+= Wiiのセーブデータの autosv0.bin ファイル（本体またはエミュレーターからコピーしたもの）。
+
+The battery save of the Genesis game. The squad holds up to twelve characters.
+= メガドライブ版のバッテリーセーブ。出撃メンバーは12人までです。
+
+The squad has room for twelve. Send someone to the reserve first.
+= 出撃メンバーは12人までです。先に誰かを控えに回してください。
+
+Time matches
+= タイム制の対戦
+
+Times turned on
+= 起動回数
+
+Wario
+= ワリオ
+
+Yoshi
+= ヨッシー
+
+Slot 1: items and magic
+= スロット1：アイテムと魔法
+
+Slot 2: items and magic
+= スロット2：アイテムと魔法
+
+Slot 3: items and magic
+= スロット3：アイテムと魔法
+
+The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= エミュレーターのセーブフォルダー：BlastEmはゲームごとのフォルダー、Kega FusionはROMと同じ場所またはバッテリーRAM用のフォルダー、RetroArchは saves\\ に保存します
+
+This amount has to be a multiple of 10.
+= この値は10の倍数にしてください。
+
+Game screen: how many of each of the 228 cards you own, the Master Medals and the Challenge Machine
+= ゲーム画面：228種類のカードの所持枚数、マスターメダル、チャレンジマシーン
+
+The save of the Game Boy Color game. Choose Continue from Diary to load the changes.
+= ゲームボーイカラー版のセーブデータ。変更を読み込むには、メニューで「ダイアリーからはじめる」（Continue from Diary）を選んでください。
+
+Bosses and T.T.
+= ボスとT.T.
+
+Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
+= ゲーム画面：3つのスロットのレース、銀コイン、ボス、トロフィー、鍵と、ドラムスティック、T.T.、アドベンチャー2
 
 Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone.
 = 持っている素材をそれぞれ1スタックの上限まで増やします。Ridge-Woodは250、WireとSparkerは100、Chillwater、Metalburn、Metal Vesselは50、各種の根（Root）とProcessed Metal Blockは25、機械のハート（Heart）とレンズ（Lens）、動物の骨（Bone）と皮（Skin）は5です。Blaze、Echo Shell、弾薬、宝箱、交易品、収集品は変更しません。

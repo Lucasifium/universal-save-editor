@@ -853,7 +853,7 @@ pub(super) const SMASH: Spec = Spec {
     accent: (230, 60, 60),
     kind: Some(crate::fmt::nintendo::SMASH_KIND),
     markers: &["/Main/Gold"],
-    subtitle: "A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.",
+    subtitle: "A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.",
     tiles: &[("Gold", "/Main/Gold"), ("SP", "/Spirits/SP")],
     sections: &[
         Section {
@@ -883,7 +883,14 @@ pub(super) const SMASH: Spec = Spec {
         },
     ],
     lists: &[],
-    tables: &[],
+    tables: &[Table {
+        title: "Fighters",
+        path: "/Fighters",
+        name: &[],
+        cols: &[("Unlocked", "/Unlocked")],
+        only: &[],
+        names: &[],
+    }],
 };
 
 pub(super) const MK7: Spec = Spec {

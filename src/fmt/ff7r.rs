@@ -14,10 +14,15 @@
 
 use super::ff7r_items as items;
 use super::fields::{Builder, Checksum, Kind};
-use crate::tree::TreeDoc;
+use crate::tree::{Rules, TreeDoc};
+use serde_json::Value;
+use std::sync::Arc;
 
 const MARK: &[u8] = b"RESDRESDRESDRESD";
 const FIRST: usize = 0x30;
+
+/// Whose record is whose in Remake.
+const REMAKE_PARTY: [&str; 7] = ["Cloud", "Barret", "Tifa", "Aerith", "Red XIII", "Yuffie", "Sonon"];
 
 fn u32_at(d: &[u8], at: usize) -> Option<u32> {
     Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
@@ -214,6 +219,7 @@ fn tag(t: Table) -> char {
 /// materia chosen to add or remove.
 fn post(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
     post_materia(out, chosen)?;
+    post_weapons(out, chosen)?;
     let put = |out: &mut Vec<u8>, at: usize, v: u32| out[at..at + 4].copy_from_slice(&v.to_le_bytes());
     for (tag, choice) in chosen {
         let t = if tag.starts_with('B') { Table::Rebirth } else { Table::Remake };
@@ -293,7 +299,7 @@ const MATERIA_SLOTS: usize = 1000;
 
 fn materia_ok(d: &[u8], rebirth: bool) -> bool {
     if rebirth {
-        (0..MATERIA_SLOTS).all(|k| u32_at(d, REBIRTH_MATERIA_INV + k * 0x20 + 4) == Some(0x927C0 + k as u32))
+        d.len() >= REBIRTH_MATERIA + MATERIA_SLOTS * 0x20 && (0..MATERIA_SLOTS).all(|k| u32_at(d, REBIRTH_MATERIA_INV + k * 0x20 + 4) == Some(0x927C0 + k as u32))
     } else {
         d.len() >= REMAKE_SUMMONS + 32
             && (0..MATERIA_SLOTS).all(|k| {
@@ -325,6 +331,118 @@ fn remake_slotted(d: &[u8]) -> std::collections::HashSet<i32> {
     held
 }
 
+/// The most AP a Remake materia of this level holds: what the next level takes. The top level keeps the last step.
+fn ap_room(steps: &[u32], level: i64) -> i64 {
+    let at = usize::try_from(level - 1).unwrap_or(0).min(steps.len().saturating_sub(1));
+    steps.get(at).copied().unwrap_or(0).into()
+}
+
+/// Keeps the AP of a Remake materia within its level.
+#[derive(Debug)]
+struct MateriaLevels;
+
+/// The pointer of a materia, and the AP each of its levels takes.
+fn steps_of(ptr: &str) -> Option<(&str, &'static [u32])> {
+    let (at, _) = ptr.strip_prefix("/Materia/").filter(|p| p.ends_with("/Level") || p.ends_with("/AP")).and_then(|_| ptr.rsplit_once('/'))?;
+    let name = at["/Materia/".len()..].rsplit_once(" #")?.0;
+    let id = items::REMAKE_MATERIA.iter().find(|m| m.1 == name)?.0;
+    Some((at, items::REMAKE_LEVELS.iter().find(|m| m.0 == id)?.1))
+}
+
+impl Rules for MateriaLevels {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        let Some((at, steps)) = steps_of(ptr).filter(|_| ptr.ends_with("/Level")) else { return vec![] };
+        let of = |k: &str| view.pointer(&format!("{at}/{k}")).and_then(Value::as_i64);
+        let (Some(level), Some(ap)) = (of("Level"), of("AP")) else { return vec![] };
+        let room = ap_room(steps, level);
+        if ap > room { vec![(format!("{at}/AP"), room.into())] } else { vec![] }
+    }
+
+    fn check(&self, ptr: &str, v: &Value, view: &Value) -> Result<(), String> {
+        let Some((at, steps)) = steps_of(ptr).filter(|_| ptr.ends_with("/AP")) else { return Ok(()) };
+        let level = view.pointer(&format!("{at}/Level")).and_then(Value::as_i64).unwrap_or(1);
+        let room = ap_room(steps, level);
+        if v.as_i64().is_some_and(|n| n > room) {
+            return Err(format!("At this level the materia holds up to {room} AP"));
+        }
+        Ok(())
+    }
+}
+
+// ------------------------------------------------------------------ Remake weapons
+
+/// 128 records of 0x10: id (0 = free), equipment number, 0, 0. A new one goes after the last.
+const WEAPONS: usize = 0xF40;
+const WEAPON_SLOTS: usize = 0x80;
+/// Per weapon record, up to 120: wearer (9 = nobody), id, 0, 0, eight materia slot numbers.
+const WEAPON_SHEETS: usize = 0x40F50;
+const WEAPON_SHEET_SLOTS: usize = 0x78;
+/// 33 records of 0x810, one per weapon in no order: id, owned, level, 0, then the upgrades bought.
+const UPGRADES: usize = 0x141D0;
+const UPGRADE_SIZE: usize = 0x810;
+/// 128 records of 0x10 for the weapons found so far: 02 01 00 00, id.
+const FOUND: usize = 0x740;
+/// 1 to 18 in the main story, 19 on in the Yuffie episode.
+const CHAPTER: usize = 0x42F85;
+
+fn weapon(d: &[u8], k: usize) -> u32 {
+    u32_at(d, WEAPONS + k * 0x10).unwrap_or(0)
+}
+
+/// Where the next weapon goes, when the table and its sheet are free from there on.
+fn weapon_place(d: &[u8]) -> Option<usize> {
+    let k = (0..WEAPON_SLOTS).find(|&k| weapon(d, k) == 0).filter(|k| *k < WEAPON_SHEET_SLOTS)?;
+    let words = |at: usize, n: usize| (0..n).map(|i| u32_at(d, at + 4 * i)).collect::<Option<Vec<u32>>>();
+    let numbered = (0..k).all(|j| u32_at(d, WEAPONS + j * 0x10 + 4) == Some(8 + j as u32));
+    let empty = (k..WEAPON_SLOTS).all(|j| words(WEAPONS + j * 0x10, 4).as_deref() == Some(&[0, u32::MAX, 0, 0]));
+    let mut sheet = vec![9, u32::MAX, 0, 0];
+    sheet.resize(12, u32::MAX);
+    (numbered && empty && words(WEAPON_SHEETS + k * 0x30, 12)? == sheet).then_some(k)
+}
+
+/// The upgrade record of a weapon the save doesn't have yet, if nothing was bought in it.
+fn unowned_upgrades(d: &[u8], id: u32) -> Option<usize> {
+    let r = (0..33).map(|k| UPGRADES + k * UPGRADE_SIZE).find(|&r| u32_at(d, r) == Some(id))?;
+    (u32_at(d, r + 4) == Some(0) && d.get(r + 0x10..r + UPGRADE_SIZE)?.iter().all(|b| *b == 0)).then_some(r)
+}
+
+fn weapons(b: &mut Builder, d: &[u8]) {
+    if !d.get(CHAPTER).is_some_and(|c| (1..=18).contains(c)) {
+        return;
+    }
+    let room = weapon_place(d).is_some();
+    for &(id, name, whose) in items::REMAKE_WEAPONS {
+        if (0..WEAPON_SLOTS).any(|k| weapon(d, k) == id) {
+            b.info(&["Weapons", whose, name], "Owned");
+        } else if room && unowned_upgrades(d, id).is_some() {
+            b.option(&["Weapons", whose, name], vec!["Don't add".into(), "Add".into()], format!("MW{id}"));
+        }
+    }
+}
+
+/// Adds the weapons chosen: with no upgrades and nothing in their slots, as the game hands them out.
+fn post_weapons(out: &mut [u8], chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
+    let put = |out: &mut [u8], at: usize, v: u32| out[at..at + 4].copy_from_slice(&v.to_le_bytes());
+    for (tag, choice) in chosen {
+        let Some(id) = tag.strip_prefix("MW").filter(|_| choice == "Add") else { continue };
+        let id: u32 = id.parse().map_err(|_| "bad request")?;
+        let k = weapon_place(out).ok_or("There is no room for another weapon")?;
+        let up = unowned_upgrades(out, id).ok_or("This weapon can't be added to this save")?;
+        put(out, WEAPONS + k * 0x10, id);
+        put(out, WEAPONS + k * 0x10 + 4, 8 + k as u32);
+        put(out, WEAPON_SHEETS + k * 0x30 + 4, id);
+        put(out, up + 4, 1);
+        let found = (0..WEAPON_SLOTS).map(|j| FOUND + j * 0x10);
+        let last = found.clone().rev().find(|&r| out[r..r + 0x10].iter().any(|b| *b != 0));
+        let next = last.map_or(FOUND, |r| r + 0x10);
+        if !found.clone().any(|r| u32_at(out, r + 4) == Some(id)) && next < FOUND + WEAPON_SLOTS * 0x10 {
+            out[next..next + 4].copy_from_slice(&[2, 1, 0, 0]);
+            put(out, next + 4, id);
+        }
+    }
+    Ok(())
+}
+
 fn materia(b: &mut Builder, d: &[u8], rebirth: bool) {
     let held = if rebirth { Default::default() } else { remake_slotted(d) };
     let mut owned = std::collections::HashSet::new();
@@ -352,7 +470,14 @@ fn materia(b: &mut Builder, d: &[u8], rebirth: bool) {
         // Keyed by slot so a name always means the same record (copies are common).
         let name = format!("{base} #{}", k + 1);
         let ap_table = if rebirth { items::REBIRTH_MATERIA.iter().find(|m| m.0 == id as u32).map(|m| m.3) } else { None };
+        let steps = if rebirth { None } else { items::REMAKE_LEVELS.iter().find(|m| m.0 == id as u32).map(|m| m.1) };
+        let ap_now = i64::from(u32_at(d, ap_at).unwrap_or(0));
         match ap_table {
+            _ if steps.is_some_and(|s| !s.is_empty() && usize::from(level) <= s.len() + 1 && ap_now <= ap_room(s, level.into())) => {
+                let steps = steps.unwrap_or_default();
+                b.ranged(&["Materia", &name, "Level"], lv_at, Kind::U8, 1, steps.len() as i64 + 1);
+                b.ranged(&["Materia", &name, "AP"], ap_at, Kind::U32, 0, steps.iter().max().copied().unwrap_or(0).into());
+            }
             Some(ap) if !ap.is_empty() => {
                 let top = ap.len() as i64;
                 b.ranged(&["Materia", &name, "Level"], lv_at, Kind::U8, 1, top.max(i64::from(level)));
@@ -386,6 +511,8 @@ fn materia(b: &mut Builder, d: &[u8], rebirth: bool) {
 /// Saves the materia chosen under "Remove materia" and "Add materia".
 fn post_materia(out: &mut [u8], chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
     let put = |out: &mut [u8], at: usize, v: u32| out[at..at + 4].copy_from_slice(&v.to_le_bytes());
+    // A place emptied here isn't filled again in the same save, so each name keeps meaning one materia.
+    let mut emptied = vec![];
     for (tag, choice) in chosen {
         let rebirth = tag.starts_with('B');
         let Some(k) = tag[1..].strip_prefix('r') else { continue };
@@ -393,6 +520,7 @@ fn post_materia(out: &mut [u8], chosen: &[(std::sync::Arc<str>, String)]) -> Res
             continue;
         }
         let k: usize = k.parse().map_err(|_| "bad request")?;
+        emptied.push(k);
         if rebirth {
             let a = REBIRTH_MATERIA_INV + k * 0x20;
             out[a + 2] = 0xFF;
@@ -423,7 +551,7 @@ fn post_materia(out: &mut [u8], chosen: &[(std::sync::Arc<str>, String)]) -> Res
         let id: u32 = id.parse().map_err(|_| "bad request")?;
         for _ in 0..n {
             if rebirth {
-                let k = (0..MATERIA_SLOTS).find(|&k| u32_at(out, REBIRTH_MATERIA_INV + k * 0x20 + 8) == Some(u32::MAX)).ok_or("no free materia slot left; remove some materia first")?;
+                let k = (0..MATERIA_SLOTS).find(|&k| !emptied.contains(&k) && u32_at(out, REBIRTH_MATERIA_INV + k * 0x20 + 8) == Some(u32::MAX)).ok_or("no free materia slot left; remove some materia first")?;
                 let order = (0..MATERIA_SLOTS).filter_map(|j| u32_at(out, REBIRTH_MATERIA_INV + j * 0x20 + 0x10)).max().unwrap_or(0);
                 let a = REBIRTH_MATERIA_INV + k * 0x20;
                 out[a + 2] = 6;
@@ -437,7 +565,7 @@ fn post_materia(out: &mut [u8], chosen: &[(std::sync::Arc<str>, String)]) -> Res
                 out[r + 0x10] = 1;
                 out[r + 0x11] = 16;
             } else {
-                let k = (0..MATERIA_SLOTS).find(|&k| out[REMAKE_MATERIA + k * 0x20 + 2] == 0 && u32_at(out, REMAKE_MATERIA + k * 0x20 + 4) == Some(0)).ok_or("no free materia slot left; remove some materia first")?;
+                let k = (0..MATERIA_SLOTS).find(|&k| !emptied.contains(&k) && out[REMAKE_MATERIA + k * 0x20 + 2] == 0 && u32_at(out, REMAKE_MATERIA + k * 0x20 + 4) == Some(0)).ok_or("no free materia slot left; remove some materia first")?;
                 let newest = (0..MATERIA_SLOTS).filter_map(|j| u32_at(out, REMAKE_MATERIA + j * 0x20 + 0x10)).max().unwrap_or(0);
                 let r = REMAKE_MATERIA + k * 0x20;
                 out[r..r + 0x20].fill(0);
@@ -482,7 +610,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if u32_at(d, r + 0x14).unwrap_or(0) == 0 {
             continue;
         }
-        let who = format!("Character {}", k + 1);
+        let known = if rebirth { None } else { REMAKE_PARTY.get(k) };
+        let who = known.map_or_else(|| format!("Character {}", k + 1), |n| n.to_string());
         let w = who.as_str();
         // Levels above the game's cap are kept as they are (they can come from other editors).
         b.ranged(&["Party", w, "Level"], r, Kind::U8, 1, i64::from(d[r].max(cap)));
@@ -498,10 +627,21 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if materia_ok(d, rebirth) {
         materia(&mut b, d, rebirth);
     }
-    Ok(b.finish_with(&format!("{game} save"), Checksum::None, Some(post)).with_note(
+    if !rebirth && d.len() >= REMAKE_SUMMONS + 32 {
+        weapons(&mut b, d);
+    }
+    let note = if rebirth {
         crate::i18n::tx("Gil, the inventory and materia (add, remove and change amounts), party levels, HP, MP and experience. The game \
-         may recalculate max HP and MP from level and equipment when it loads. Weapons aren't listed."),
-    ))
+         may recalculate max HP and MP from level and equipment when it loads. Weapons aren't listed.")
+    } else {
+        crate::i18n::tx("Gil, the inventory and materia (add, remove and change amounts), weapons, party levels, HP, MP and experience. The \
+         game may recalculate max HP and MP from level and equipment when it loads.")
+    };
+    let mut t = b.finish_with(&format!("{game} save"), Checksum::None, Some(post)).with_note(note);
+    if !rebirth {
+        t.rule(Arc::new(MateriaLevels));
+    }
+    Ok(t)
 }
 
 #[cfg(test)]
@@ -522,9 +662,9 @@ pub(crate) mod tests {
         }
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.view.pointer("/Game").unwrap(), "Final Fantasy VII Remake");
-        assert_eq!(doc.view.pointer("/Party/Character 1/HP").unwrap(), 900);
-        assert!(doc.set("/Party/Character 1/Level", serde_json::Value::from(51)).is_err());
-        doc.set("/Party/Character 2/Experience", serde_json::Value::from(12345)).unwrap();
+        assert_eq!(doc.view.pointer("/Party/Cloud/HP").unwrap(), 900);
+        assert!(doc.set("/Party/Cloud/Level", serde_json::Value::from(51)).is_err());
+        doc.set("/Party/Barret/Experience", serde_json::Value::from(12345)).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(u32_at(&out, FIRST + 0x40 + 0x20), Some(12345));
     }
@@ -617,11 +757,57 @@ pub(crate) mod tests {
         doc.set("/Remove materia/Healing #2", serde_json::Value::from("Remove")).unwrap();
         doc.set("/Add materia/Summon/Shiva", serde_json::Value::from("Add")).unwrap();
         doc.set("/Add materia/Magic/Ice", serde_json::Value::from("Add 2")).unwrap();
+        doc.set("/Add materia/Magic/Healing", serde_json::Value::from("Add 1")).unwrap();
         let doc = parse(&doc.to_bytes().unwrap()).unwrap();
         let mut names: Vec<String> = doc.view["Materia"].as_object().unwrap().keys().map(|k| k.split(" #").next().unwrap().to_string()).collect();
         names.sort();
-        assert_eq!(names, ["Fire", "Ice", "Ice", "Shiva"]);
+        assert_eq!(names, ["Fire", "Healing", "Ice", "Ice", "Shiva"]);
+        assert_eq!(doc.view["Materia"].as_object().unwrap().keys().filter(|k| k.starts_with("Healing #2")).count(), 0);
         assert!(doc.view.pointer("/Add materia/Summon/Shiva").is_none());
+    }
+
+    #[test]
+    fn remake_weapons_and_materia_levels() {
+        let mut d = remake_slot();
+        d.resize(0x45000, 0);
+        d[CHAPTER] = 5;
+        let put = |d: &mut [u8], at: usize, v: u32| d[at..at + 4].copy_from_slice(&v.to_le_bytes());
+        for k in 0..WEAPON_SLOTS {
+            put(&mut d, WEAPONS + k * 0x10 + 4, u32::MAX);
+        }
+        for k in 0..WEAPON_SHEET_SLOTS {
+            d[WEAPON_SHEETS + k * 0x30 + 4..][..4].fill(0xFF);
+            d[WEAPON_SHEETS + k * 0x30 + 0x10..][..0x20].fill(0xFF);
+            d[WEAPON_SHEETS + k * 0x30] = 9;
+        }
+        put(&mut d, WEAPONS, 1001);
+        put(&mut d, WEAPONS + 4, 8);
+        for (k, (id, owned)) in [(4003u32, 0u32), (1001, 1), (1003, 0)].into_iter().enumerate() {
+            put(&mut d, UPGRADES + k * UPGRADE_SIZE, id);
+            put(&mut d, UPGRADES + k * UPGRADE_SIZE + 4, owned);
+            put(&mut d, UPGRADES + k * UPGRADE_SIZE + 8, 5);
+        }
+        d[UPGRADES + 2 * UPGRADE_SIZE + 0x40] = 1; // Hardedge isn't owned but has an upgrade: left alone
+        // Fire at level 2 with 100 of the 1200 AP to the next.
+        d[REMAKE_MATERIA..REMAKE_MATERIA + 3].copy_from_slice(&[2, 9, 1]);
+        put(&mut d, REMAKE_MATERIA + 4, 10004);
+        put(&mut d, REMAKE_MATERIA + 8, 100);
+        put(&mut d, REMAKE_MATERIA + 0x18, 1);
+
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert_eq!(doc.view.pointer("/Weapons/Cloud/Buster Sword").unwrap(), "Owned");
+        assert!(doc.view.pointer("/Weapons/Cloud/Hardedge").is_none());
+        doc.set("/Weapons/Aerith/Bladed Staff", "Add".into()).unwrap();
+        assert!(doc.set("/Materia/Fire #1/Level", 4.into()).is_err());
+        doc.set("/Materia/Fire #1/AP", 1200.into()).unwrap();
+        assert!(doc.set("/Materia/Fire #1/AP", 1201.into()).is_err());
+        doc.set("/Materia/Fire #1/Level", 1.into()).unwrap();
+        assert_eq!(doc.view.pointer("/Materia/Fire #1/AP").unwrap(), 300);
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((weapon(&out, 1), u32_at(&out, WEAPONS + 0x14), u32_at(&out, WEAPON_SHEETS + 0x34)), (4003, Some(9), Some(4003)));
+        assert_eq!((u32_at(&out, UPGRADES + 4), u32_at(&out, FOUND + 4)), (Some(1), Some(4003)));
+        assert_eq!(parse(&out).unwrap().view.pointer("/Weapons/Aerith/Bladed Staff").unwrap(), "Owned");
     }
 
     #[test]
@@ -665,6 +851,21 @@ pub(crate) mod tests {
         assert!(doc.view.pointer("/Inventory/Materials").is_none());
     }
 
+    #[test]
+    fn a_cut_rebirth_save_opens_without_its_materia() {
+        let mut d = vec![0u8; 0x80000];
+        d[..4].copy_from_slice(&[0, 0, 1, 0]);
+        d[0x10..0x20].copy_from_slice(MARK);
+        d[0x20] = 2;
+        d[FIRST] = 10;
+        d[FIRST + 0x14] = 100;
+        d[FIRST + 0x54..FIRST + 0x58].copy_from_slice(&[0xFF; 4]);
+        for k in 0..MATERIA_SLOTS {
+            d[REBIRTH_MATERIA_INV + k * 0x20 + 4..][..4].copy_from_slice(&(0x927C0 + k as u32).to_le_bytes());
+        }
+        assert!(parse(&d).unwrap().view.get("Materia").is_none());
+    }
+
     /// Research aid: SAVE_EDITOR_FF7R_DIR = a folder of Remake/Rebirth saves (read only).
     #[test]
     #[ignore]
@@ -679,6 +880,20 @@ pub(crate) mod tests {
                     let inv: Vec<String> = doc.view["Inventory"].as_object().map(|m| m.iter().map(|(k, v)| format!("{k} {}", v.as_object().map_or(0, |o| o.len()))).collect()).unwrap_or_default();
                     let add = doc.view["Add items"].as_object().map_or(0, |m| m.values().map(|v| v.as_object().map_or(0, |o| o.len())).sum::<usize>());
                     println!("{:?}: {} levels {:?} gil {} inventory {inv:?} addable {add}", e.file_name(), doc.kind_name, lv, doc.view["Gil"]);
+                    // SAVE_EDITOR_FF7R_OUT: where copies with every missing weapon and a changed materia go.
+                    let Ok(to) = std::env::var("SAVE_EDITOR_FF7R_OUT") else { continue };
+                    let mut doc = doc;
+                    let adds: Vec<String> = doc.view["Weapons"].as_object().into_iter().flatten().flat_map(|(w, l)| l.as_object().into_iter().flatten().filter(|x| x.1 == "Don't add").map(move |x| format!("/Weapons/{w}/{}", x.0))).collect();
+                    for p in &adds {
+                        doc.set(p, "Add".into()).unwrap();
+                    }
+                    let first = doc.view["Materia"].as_object().and_then(|m| m.iter().find(|m| m.1["Level"] == 1 && m.0.starts_with("Healing"))).map(|m| m.0.clone());
+                    if let Some(m) = &first {
+                        doc.set(&format!("/Materia/{m}/Level"), 3.into()).unwrap();
+                        doc.set(&format!("/Materia/{m}/AP"), 1100.into()).unwrap();
+                    }
+                    println!("   added {adds:?}, changed {first:?}");
+                    std::fs::write(std::path::Path::new(&to).join(e.file_name()), doc.to_bytes().unwrap()).unwrap();
                 }
                 Err(err) => println!("{:?}: {err}", e.file_name()),
             }
