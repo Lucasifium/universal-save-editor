@@ -21,6 +21,7 @@ pub mod borderlands3;
 pub mod bsii;
 pub mod dat1;
 pub mod sii;
+pub mod trucks;
 mod timespinner;
 pub mod totalwar;
 pub mod mgsv;

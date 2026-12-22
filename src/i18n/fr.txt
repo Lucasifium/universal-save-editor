@@ -1751,6 +1751,136 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0} : {1} points utilisés sur {2}
 
+# src/game_ui/farming.rs
+
+Farming Simulator
+= Farming Simulator
+
+Number
+= Nombre
+
+Price
+= Prix
+
+farmland.xml from a savegame folder: which land your farm owns. Money is in farms.xml. Close the game first.
+= farmland.xml d'un dossier de sauvegarde : les terres que possède votre ferme. L'argent est dans farms.xml. Fermez d'abord le jeu.
+
+placeables.xml from a savegame folder: animals, and what is stored in your buildings. Money is in farms.xml. Close the game first.
+= placeables.xml d'un dossier de sauvegarde : les animaux et ce que contiennent vos bâtiments. L'argent est dans farms.xml. Fermez d'abord le jeu.
+
+items.xml from a savegame folder: what is stored in your buildings, bales and pallets. Money is in farms.xml. Close the game first.
+= items.xml d'un dossier de sauvegarde : ce que contiennent vos bâtiments, les balles et les palettes. L'argent est dans farms.xml. Fermez d'abord le jeu.
+
+vehicles.xml from a savegame folder: wear, dirt, age and fuel of your machines. Money is in farms.xml. Close the game first.
+= vehicles.xml d'un dossier de sauvegarde : usure, saleté, âge et carburant de vos machines. L'argent est dans farms.xml. Fermez d'abord le jeu.
+
+Land ({0})
+= Terres ({0})
+
+Your farm has no machines yet.
+= Votre ferme n'a pas encore de machines.
+
+Repair and repaint all
+= Tout réparer et repeindre
+
+Takes the damage and paint wear off every machine you own.
+= Retire les dégâts et l'usure de peinture de toutes vos machines.
+
+Wash all
+= Tout laver
+
+Cleans every machine you own.
+= Nettoie toutes vos machines.
+
+Make all as good as new
+= Tout remettre à neuf
+
+Sets the age and hours of every machine to 0, so it sells for more and needs less upkeep.
+= Remet à 0 l'âge et les heures de chaque machine : elle se revend plus cher et coûte moins en entretien.
+
+Machine
+= Machine
+
+{0}: fuel
+= {0} : carburant
+
+Tanks and loads
+= Réservoirs et chargements
+
+In litres. Keep to what the tank or trailer can hold.
+= En litres. Restez dans ce que le réservoir ou la remorque peut contenir.
+
+In litres. Keep to what the building can hold.
+= En litres. Restez dans ce que le bâtiment peut contenir.
+
+Own all land
+= Posséder toutes les terres
+
+Gives your farm every piece of land nobody owns yet, for free.
+= Donne gratuitement à votre ferme toutes les terres encore sans propriétaire.
+
+Ticked land belongs to your farm. In a multiplayer game that is the first farm; land of the other farms is greyed out.
+= Les terres cochées sont à votre ferme. En multijoueur, c'est la première ferme ; celles des autres sont grisées.
+
+Land {0}
+= Terre {0}
+
+Nothing is stored in your buildings yet.
+= Vos bâtiments ne contiennent encore rien.
+
+Heal all animals
+= Soigner tous les animaux
+
+Sets every animal's health to 100.
+= Met la santé de tous les animaux à 100.
+
+Reproduction
+= Reproduction
+
+Animal
+= Animal
+
+Animals of the same kind and age share a row. Health and reproduction go from 0 to 100, and age is in months.
+= Les animaux de même espèce et de même âge partagent une ligne. La santé et la reproduction vont de 0 à 100, l'âge est en mois.
+
+# src/game_ui/trucks.rs
+
+{0} of {1} visited. Cities the save already lists as visited are greyed out and stay visited, so there is nothing to untick there.
+= {0} sur {1} visitées. Les villes déjà visitées dans la sauvegarde sont grisées et le restent, il n'y a donc rien à décocher.
+
+Cities
+= Villes
+
+Driver and trucks
+= Conducteur et camions
+
+Garages
+= Garages
+
+Own every garage
+= Posséder tous les garages
+
+Buys every garage on the map and makes each one large, for free.
+= Achète gratuitement tous les garages de la carte et les agrandit au maximum.
+
+A tiny garage has room for one truck and driver, a small one for three and a large one for five. A garage can only be sold or made smaller when the places it loses are empty.
+= Un garage minuscule a de la place pour un camion et son chauffeur, un petit pour trois et un grand pour cinq. On ne peut le vendre ou le réduire que si les places perdues sont vides.
+
+No city matches.
+= Aucune ville ne correspond.
+
+Visit every city
+= Visiter toutes les villes
+
+Marks every city with a company or garage as visited, as if you had driven there.
+= Marque comme visitée chaque ville ayant une entreprise ou un garage, comme si vous y étiez allé.
+
+A packed save is written as plain text, which the game opens just the same.
+= Une sauvegarde compressée est écrite en texte simple, que le jeu ouvre de la même façon.
+
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. A packed save is written as plain text, which the game opens just the same. Turn off Steam Cloud first, or the old save may come back.
+= Sauvegarde d'Euro Truck Simulator 2 / American Truck Simulator. L'argent est dans `bank`, l'expérience et les compétences dans `economy`. Les nombres à virgule écrits `&3f000000` s'affichent comme des nombres. Une sauvegarde compressée est écrite en texte simple, que le jeu ouvre de la même façon. Désactivez d'abord Steam Cloud, sinon l'ancienne sauvegarde peut revenir.
+
 # src/game_ui/starbound.rs
 
 Learn all in this list
@@ -4904,6 +5034,18 @@ Pick an item
 = Choisir un objet
 
 # src/games.rs
+
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, bales from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= Écran du jeu : argent et emprunt depuis farms.xml, vos machines depuis vehicles.xml, les terres depuis farmland.xml, les animaux et les stocks depuis placeables.xml, les balles depuis items.xml, et la difficulté, les règles et le temps de jeu depuis careerSavegame.xml
+
+Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml, and your machines from vehicles.xml
+= Écran du jeu : argent, emprunt, difficulté et totaux de la ferme depuis careerSavegame.xml, et vos machines depuis vehicles.xml
+
+Game screen: money, loan, difficulty and game rules from careerSavegame.xml, and your machines from vehicles.xml
+= Écran du jeu : argent, emprunt, difficulté et règles de la partie depuis careerSavegame.xml, et vos machines depuis vehicles.xml
+
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, storage from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= Écran du jeu : argent et emprunt depuis farms.xml, vos machines depuis vehicles.xml, les terres depuis farmland.xml, les stocks depuis items.xml, et la difficulté, les règles et le temps de jeu depuis careerSavegame.xml
 
 Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
 = Écran du jeu : objets par nom dans chaque sac, pixels et autres monnaies, techs, recettes, vaisseau, santé et nourriture
@@ -33378,12 +33520,6 @@ Game screen: money, level, prestige and experience, how many of each item you ow
 Game screen: money, loan limit, experience, skills and ADR classes, each vehicle's fuel, odometer and wear, with buttons to max skills, fill every tank and repair everything. Packed (ScsC) saves are unpacked and packed again with their checksum.
 = Écran de jeu : argent, limite de prêt, expérience, compétences et classes ADR, carburant, compteur kilométrique et usure de chaque véhicule, avec des boutons pour porter les compétences au maximum, remplir tous les réservoirs et tout réparer. Les sauvegardes compressées (ScsC) sont décompressées et recompressées avec leur somme de contrôle.
 
-Game screen: money, loan, difficulty and game rules from careerSavegame.xml (plain XML, every value by name in the Tree)
-= Écran de jeu : argent, prêt, difficulté et règles de jeu depuis careerSavegame.xml (XML simple, chaque valeur par nom dans l'Arbre)
-
-Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml (plain XML, every value by name in the Tree)
-= Écran de jeu : argent, prêt, difficulté et totaux de la ferme depuis careerSavegame.xml (XML simple, chaque valeur par nom dans l'Arbre)
-
 Game screen: money, prestige and the truck's fuel
 = Écran de jeu : argent, prestige et carburant du camion
 
@@ -33543,12 +33679,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not
 = Écran de jeu : l'interrupteur tout-débloqué, les options VS et de son, la progression du Grand Prix de chaque coupe, les coupes remportées avec les trente machines de chaque classe, les temps du Time Attack (cinq places et le meilleur tour) des vingt-quatre circuits et le temps de la Death Race. La somme de chaque bloc est refaite à l'enregistrement ; les sauvegardes .sra et .srm de l'émulateur s'ouvrent avec leurs mots inversés ou non
-
-Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree)
-= Écran de jeu : argent et prêt de la ferme depuis farms.xml, et difficulté, règles de jeu et temps de jeu depuis careerSavegame.xml (XML simple, chaque valeur par nom dans l'Arbre)
-
-Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml; vehicles, fields, placeables and the environment in the Tree. Each savegame is a folder of XML files
-= Écran de jeu : argent et prêt de la ferme depuis farms.xml, et difficulté, règles de jeu et temps de jeu depuis careerSavegame.xml ; véhicules, champs, objets plaçables et environnement dans l'Arbre. Chaque sauvegarde est un dossier de fichiers XML
 
 Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet
 = Écran de jeu : les fonds depuis LIGLOB.DAT dans un dossier d'emplacement de sauvegarde (GAME_1 à GAME_10) ; les autres fichiers .DAT ne sont pas encore modifiables
@@ -47216,9 +47346,6 @@ Close the game first. Level only changes the number the game shows; the stat poi
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = Les modifications vont dans la plus récente des deux copies que garde le jeu, et les sommes de contrôle sont corrigées automatiquement. Changer le niveau d'un Pokémon règle aussi son expérience et ses statistiques. Fermez le jeu dans votre émulateur avant d'enregistrer et ne chargez pas de sauvegarde d'état ensuite (elle écraserait la modification).
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Sauvegarde d'Euro Truck Simulator 2 / American Truck Simulator. L'argent est dans `bank`, l'expérience et les compétences dans `economy`. Les nombres à virgule écrits `&3f000000` s'affichent comme des nombres. Si le fichier était compressé, il est réenregistré dans le format compressé du jeu. Désactivez d'abord Steam Cloud, sinon l'ancienne sauvegarde peut revenir.
-
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = Toutes les parties de game.sav (les plus récentes d'abord) : XP, argent haché et ressources, l'équipement de chacune et l'équipement à ajouter à son niveau de base. Choisissez la partie par son titre et sa date ; le numéro d'emplacement peut différer de la liste du jeu.
 
@@ -48171,9 +48298,6 @@ Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
 = Écran de jeu : niveau, expérience, points de compétence, argent, niveaux de compétences et munitions de chaque sauvegarde de personnage. Chaque arme, bouclier, mod de grenade et mod de classe est listé avec son niveau d'objet
-
-The save is written back in the form it came in: packed, binary or text.
-= La sauvegarde est réécrite sous la forme d'origine : compressée, binaire ou en texte.
 
 Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
 = L'état de la partie, les réglages, les temps des défis et les trophées figurent ici par leur nom. Les objets n'ont que des identifiants : comparez une quantité avec le jeu pour savoir duquel il s'agit. Le texte n'est pas modifiable.

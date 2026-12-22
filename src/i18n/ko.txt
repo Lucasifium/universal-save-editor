@@ -1751,6 +1751,136 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2}포인트 중 {1} 사용
 
+# src/game_ui/farming.rs
+
+Farming Simulator
+= Farming Simulator
+
+Number
+= 수
+
+Price
+= 가격
+
+farmland.xml from a savegame folder: which land your farm owns. Money is in farms.xml. Close the game first.
+= 세이브 폴더의 farmland.xml: 농장이 소유한 땅. 돈은 farms.xml에 있습니다. 먼저 게임을 종료하세요.
+
+placeables.xml from a savegame folder: animals, and what is stored in your buildings. Money is in farms.xml. Close the game first.
+= 세이브 폴더의 placeables.xml: 동물과 건물에 보관된 물품. 돈은 farms.xml에 있습니다. 먼저 게임을 종료하세요.
+
+items.xml from a savegame folder: what is stored in your buildings, bales and pallets. Money is in farms.xml. Close the game first.
+= 세이브 폴더의 items.xml: 건물에 보관된 물품, 베일, 팔레트. 돈은 farms.xml에 있습니다. 먼저 게임을 종료하세요.
+
+vehicles.xml from a savegame folder: wear, dirt, age and fuel of your machines. Money is in farms.xml. Close the game first.
+= 세이브 폴더의 vehicles.xml: 기계의 마모, 오염, 연식, 연료. 돈은 farms.xml에 있습니다. 먼저 게임을 종료하세요.
+
+Land ({0})
+= 땅 ({0})
+
+Your farm has no machines yet.
+= 농장에 아직 기계가 없습니다.
+
+Repair and repaint all
+= 모두 수리하고 도색
+
+Takes the damage and paint wear off every machine you own.
+= 소유한 모든 기계의 손상과 도색 마모를 없앱니다.
+
+Wash all
+= 모두 세차
+
+Cleans every machine you own.
+= 소유한 모든 기계를 깨끗하게 합니다.
+
+Make all as good as new
+= 모두 새것처럼 만들기
+
+Sets the age and hours of every machine to 0, so it sells for more and needs less upkeep.
+= 모든 기계의 연식과 사용 시간을 0으로 만들어 더 비싸게 팔리고 유지비가 줄어듭니다.
+
+Machine
+= 기계
+
+{0}: fuel
+= {0}: 연료
+
+Tanks and loads
+= 연료통과 적재물
+
+In litres. Keep to what the tank or trailer can hold.
+= 단위는 리터입니다. 연료통이나 트레일러의 용량을 넘기지 마세요.
+
+In litres. Keep to what the building can hold.
+= 단위는 리터입니다. 건물의 용량을 넘기지 마세요.
+
+Own all land
+= 모든 땅 소유
+
+Gives your farm every piece of land nobody owns yet, for free.
+= 아직 주인이 없는 모든 땅을 무료로 농장에 줍니다.
+
+Ticked land belongs to your farm. In a multiplayer game that is the first farm; land of the other farms is greyed out.
+= 체크된 땅은 농장 소유입니다. 멀티플레이에서는 첫 번째 농장이며, 다른 농장의 땅은 회색으로 표시됩니다.
+
+Land {0}
+= 땅 {0}
+
+Nothing is stored in your buildings yet.
+= 건물에 아직 보관된 것이 없습니다.
+
+Heal all animals
+= 모든 동물 치료
+
+Sets every animal's health to 100.
+= 모든 동물의 건강을 100으로 만듭니다.
+
+Reproduction
+= 번식
+
+Animal
+= 동물
+
+Animals of the same kind and age share a row. Health and reproduction go from 0 to 100, and age is in months.
+= 같은 종류와 나이의 동물은 한 줄에 표시됩니다. 건강과 번식은 0~100이며 나이는 개월 단위입니다.
+
+# src/game_ui/trucks.rs
+
+{0} of {1} visited. Cities the save already lists as visited are greyed out and stay visited, so there is nothing to untick there.
+= {1}곳 중 {0}곳 방문. 세이브에 이미 방문한 것으로 기록된 도시는 회색으로 표시되고 방문한 상태로 유지되므로 선택을 해제할 수 없습니다.
+
+Cities
+= 도시
+
+Driver and trucks
+= 운전자와 트럭
+
+Garages
+= 차고
+
+Own every garage
+= 모든 차고 소유
+
+Buys every garage on the map and makes each one large, for free.
+= 지도에 있는 모든 차고를 무료로 사서 대형으로 만듭니다.
+
+A tiny garage has room for one truck and driver, a small one for three and a large one for five. A garage can only be sold or made smaller when the places it loses are empty.
+= 초소형 차고에는 트럭과 운전자 한 쌍, 소형에는 세 쌍, 대형에는 다섯 쌍이 들어갑니다. 없어질 자리가 비어 있을 때만 팔거나 줄일 수 있습니다.
+
+No city matches.
+= 일치하는 도시가 없습니다.
+
+Visit every city
+= 모든 도시 방문
+
+Marks every city with a company or garage as visited, as if you had driven there.
+= 회사나 차고가 있는 모든 도시를 직접 다녀온 것처럼 방문한 것으로 표시합니다.
+
+A packed save is written as plain text, which the game opens just the same.
+= 압축된 세이브는 일반 텍스트로 저장되며 게임에서 똑같이 열립니다.
+
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. A packed save is written as plain text, which the game opens just the same. Turn off Steam Cloud first, or the old save may come back.
+= Euro Truck Simulator 2 / American Truck Simulator 세이브입니다. 돈은 `bank`에, 경험치와 기술은 `economy`에 있습니다. `&3f000000` 형식으로 기록된 소수는 숫자로 표시됩니다. 압축된 세이브는 일반 텍스트로 저장되며 게임에서 똑같이 열립니다. 먼저 Steam Cloud를 끄지 않으면 이전 세이브가 되돌아올 수 있습니다.
+
 # src/game_ui/starbound.rs
 
 Learn all in this list
@@ -4904,6 +5034,18 @@ Pick an item
 = 아이템 선택
 
 # src/games.rs
+
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, bales from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= 게임 화면: farms.xml의 돈과 대출, vehicles.xml의 기계, farmland.xml의 땅, placeables.xml의 동물과 저장 물품, items.xml의 베일, careerSavegame.xml의 난이도, 게임 규칙, 플레이 시간
+
+Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml, and your machines from vehicles.xml
+= 게임 화면: careerSavegame.xml의 돈, 대출, 난이도, 농장 합계와 vehicles.xml의 기계
+
+Game screen: money, loan, difficulty and game rules from careerSavegame.xml, and your machines from vehicles.xml
+= 게임 화면: careerSavegame.xml의 돈, 대출, 난이도, 게임 규칙과 vehicles.xml의 기계
+
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, storage from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= 게임 화면: farms.xml의 돈과 대출, vehicles.xml의 기계, farmland.xml의 땅, items.xml의 저장 물품, careerSavegame.xml의 난이도, 게임 규칙, 플레이 시간
 
 Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
 = 게임 화면: 가방별 아이템(이름으로 추가), 픽셀과 기타 화폐, 테크, 제작법, 우주선, 체력과 식량
@@ -33370,12 +33512,6 @@ Game screen: money, level, prestige and experience, how many of each item you ow
 Game screen: money, loan limit, experience, skills and ADR classes, each vehicle's fuel, odometer and wear, with buttons to max skills, fill every tank and repair everything. Packed (ScsC) saves are unpacked and packed again with their checksum.
 = 게임 화면: 돈, 대출 한도, 경험치, 스킬과 ADR 클래스, 각 차량의 연료, 주행 거리계, 마모도. 스킬 최대화, 모든 연료 탱크 채우기, 전부 수리 버튼이 있습니다. 압축된(ScsC) 세이브는 압축을 풀었다가 체크섬과 함께 다시 압축합니다.
 
-Game screen: money, loan, difficulty and game rules from careerSavegame.xml (plain XML, every value by name in the Tree)
-= 게임 화면: 돈, 대출, 난이도, careerSavegame.xml의 게임 규칙(일반 XML, 모든 값은 트리에서 이름으로 표시)
-
-Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml (plain XML, every value by name in the Tree)
-= 게임 화면: 돈, 대출, 난이도, careerSavegame.xml의 농장 합계(일반 XML, 모든 값은 트리에서 이름으로 표시)
-
 Game screen: money, prestige and the truck's fuel
 = 게임 화면: 돈, 프레스티지, 트럭 연료
 
@@ -33535,12 +33671,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not
 = 게임 화면: 모든 것 해금 스위치, VS 및 사운드 옵션, 각 컵의 그랑프리 진행도, 모든 클래스에서 서른 대의 머신 전부로 획득한 컵, 스물네 개 코스 전체의 타임 어택 기록(5위까지와 최고 랩), 데스 레이스 기록. 각 블록의 합계는 저장할 때 다시 만들어지며, 에뮬레이터의 .sra 및 .srm 세이브는 워드 순서 교환 여부와 관계없이 열립니다
-
-Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree)
-= 게임 화면: farms.xml의 농장 돈과 대출, careerSavegame.xml의 난이도, 게임 규칙, 플레이 시간(일반 XML, 모든 값은 트리에서 이름으로 표시)
-
-Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml; vehicles, fields, placeables and the environment in the Tree. Each savegame is a folder of XML files
-= 게임 화면: farms.xml의 농장 돈과 대출, careerSavegame.xml의 난이도, 게임 규칙, 플레이 시간. 차량, 필드, 배치물, 환경은 트리에 있습니다. 각 세이브는 XML 파일이 들어 있는 폴더입니다
 
 Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet
 = 게임 화면: 세이브 슬롯 폴더(GAME_1~GAME_10)의 LIGLOB.DAT에 있는 자금. 다른 .DAT 파일은 아직 편집하지 않습니다
@@ -47220,9 +47350,6 @@ Close the game first. Level only changes the number the game shows; the stat poi
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = 편집 내용은 게임이 보관하는 두 사본 중 최신 사본에 적용되며 체크섬은 자동으로 수정됩니다. 포켓몬의 레벨을 바꾸면 경험치와 능력치도 함께 설정됩니다. 저장하기 전에 에뮬레이터에서 게임을 종료하고, 이후에 스테이트 세이브를 불러오지 마세요(편집 내용을 덮어씁니다).
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Euro Truck Simulator 2 / American Truck Simulator 세이브입니다. 돈은 `bank`에, 경험치와 기술은 `economy`에 있습니다. `&3f000000` 형식으로 기록된 소수는 숫자로 표시됩니다. 압축되어 있던 파일은 게임의 압축 형식으로 다시 저장합니다. 먼저 Steam Cloud를 끄지 않으면 이전 세이브가 되돌아올 수 있습니다.
-
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = game.sav의 모든 저장 게임(최신 순): XP, 핵실버와 자원, 각 세이브가 가진 장비, 기본 레벨로 추가할 수 있는 장비. 제목과 날짜로 세이브를 고르세요. 슬롯 번호는 게임의 목록과 다를 수 있습니다.
 
@@ -48175,9 +48302,6 @@ Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
 = 게임 화면: 각 캐릭터 세이브의 레벨, 경험치, 스킬 포인트, 돈, 스킬 레벨, 탄약. 모든 무기, 방어막, 수류탄 모드, 클래스 모드를 아이템 레벨과 함께 표시합니다
-
-The save is written back in the form it came in: packed, binary or text.
-= 세이브는 원래와 같은 형식(압축, 바이너리 또는 텍스트)으로 다시 저장됩니다.
 
 Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
 = 플레이 상태, 설정, 도전 기록, 트로피가 이름과 함께 표시됩니다. 아이템에는 ID만 있으니 수량을 게임과 비교해 어떤 것인지 확인하세요. 텍스트는 바꿀 수 없습니다.

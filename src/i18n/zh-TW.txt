@@ -1751,6 +1751,136 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}：已用 {1}/{2} 點
 
+# src/game_ui/farming.rs
+
+Farming Simulator
+= Farming Simulator
+
+Number
+= 數量
+
+Price
+= 價格
+
+farmland.xml from a savegame folder: which land your farm owns. Money is in farms.xml. Close the game first.
+= 存檔資料夾中的 farmland.xml：你的農場擁有哪些土地。金錢在 farms.xml 中。請先關閉遊戲。
+
+placeables.xml from a savegame folder: animals, and what is stored in your buildings. Money is in farms.xml. Close the game first.
+= 存檔資料夾中的 placeables.xml：動物以及建築中儲存的物品。金錢在 farms.xml 中。請先關閉遊戲。
+
+items.xml from a savegame folder: what is stored in your buildings, bales and pallets. Money is in farms.xml. Close the game first.
+= 存檔資料夾中的 items.xml：建築中儲存的物品、草捆和棧板。金錢在 farms.xml 中。請先關閉遊戲。
+
+vehicles.xml from a savegame folder: wear, dirt, age and fuel of your machines. Money is in farms.xml. Close the game first.
+= 存檔資料夾中的 vehicles.xml：機械的磨損、髒污、使用年限和燃料。金錢在 farms.xml 中。請先關閉遊戲。
+
+Land ({0})
+= 土地（{0}）
+
+Your farm has no machines yet.
+= 你的農場還沒有機械。
+
+Repair and repaint all
+= 全部維修並重新噴漆
+
+Takes the damage and paint wear off every machine you own.
+= 消除你所有機械的損壞和油漆磨損。
+
+Wash all
+= 全部清洗
+
+Cleans every machine you own.
+= 清潔你所有的機械。
+
+Make all as good as new
+= 全部恢復如新
+
+Sets the age and hours of every machine to 0, so it sells for more and needs less upkeep.
+= 將每台機械的使用年限和工作小時數歸零，這樣賣價更高、維護費更低。
+
+Machine
+= 機械
+
+{0}: fuel
+= {0}：燃料
+
+Tanks and loads
+= 油箱與載貨
+
+In litres. Keep to what the tank or trailer can hold.
+= 單位為公升。請勿超過油箱或拖車的容量。
+
+In litres. Keep to what the building can hold.
+= 單位為公升。請勿超過建築的容量。
+
+Own all land
+= 擁有全部土地
+
+Gives your farm every piece of land nobody owns yet, for free.
+= 免費將所有無主土地歸入你的農場。
+
+Ticked land belongs to your farm. In a multiplayer game that is the first farm; land of the other farms is greyed out.
+= 勾選的土地屬於你的農場。多人遊戲中指第一個農場，其他農場的土地顯示為灰色。
+
+Land {0}
+= 土地 {0}
+
+Nothing is stored in your buildings yet.
+= 你的建築中還沒有儲存任何物品。
+
+Heal all animals
+= 治癒所有動物
+
+Sets every animal's health to 100.
+= 將所有動物的健康設為 100。
+
+Reproduction
+= 繁殖
+
+Animal
+= 動物
+
+Animals of the same kind and age share a row. Health and reproduction go from 0 to 100, and age is in months.
+= 同種類、同年齡的動物共用一行。健康和繁殖為 0 到 100，年齡以月計。
+
+# src/game_ui/trucks.rs
+
+{0} of {1} visited. Cities the save already lists as visited are greyed out and stay visited, so there is nothing to untick there.
+= 已造訪 {0}/{1}。存檔中已標記為造訪過的城市顯示為灰色並保持已造訪狀態，因此無法取消勾選。
+
+Cities
+= 城市
+
+Driver and trucks
+= 司機與卡車
+
+Garages
+= 車庫
+
+Own every garage
+= 擁有全部車庫
+
+Buys every garage on the map and makes each one large, for free.
+= 免費買下地圖上的每個車庫，並升級為大型。
+
+A tiny garage has room for one truck and driver, a small one for three and a large one for five. A garage can only be sold or made smaller when the places it loses are empty.
+= 微型車庫可容納一輛卡車和司機，小型三組，大型五組。只有減少的車位為空時，才能出售或縮小車庫。
+
+No city matches.
+= 沒有符合的城市。
+
+Visit every city
+= 造訪全部城市
+
+Marks every city with a company or garage as visited, as if you had driven there.
+= 將每個有公司或車庫的城市標記為已造訪，如同你親自開車去過。
+
+A packed save is written as plain text, which the game opens just the same.
+= 打包的存檔會以純文字寫入，遊戲同樣可以開啟。
+
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. A packed save is written as plain text, which the game opens just the same. Turn off Steam Cloud first, or the old save may come back.
+= Euro Truck Simulator 2 / American Truck Simulator 存檔。金錢在 `bank` 中，經驗和技能在 `economy` 中。寫成 `&3f000000` 的小數會以數字顯示。打包的存檔會以純文字寫入，遊戲同樣可以開啟。請先關閉 Steam 雲，否則舊存檔可能會恢復。
+
 # src/game_ui/starbound.rs
 
 Learn all in this list
@@ -4904,6 +5034,18 @@ Pick an item
 = 選擇物品
 
 # src/games.rs
+
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, bales from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= 遊戲介面：farms.xml 中的金錢和貸款、vehicles.xml 中的機械、farmland.xml 中的土地、placeables.xml 中的動物和庫存、items.xml 中的草捆，以及 careerSavegame.xml 中的難度、遊戲規則和遊戲時間
+
+Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml, and your machines from vehicles.xml
+= 遊戲介面：careerSavegame.xml 中的金錢、貸款、難度和農場統計，以及 vehicles.xml 中的機械
+
+Game screen: money, loan, difficulty and game rules from careerSavegame.xml, and your machines from vehicles.xml
+= 遊戲介面：careerSavegame.xml 中的金錢、貸款、難度和遊戲規則，以及 vehicles.xml 中的機械
+
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, storage from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= 遊戲介面：farms.xml 中的金錢和貸款、vehicles.xml 中的機械、farmland.xml 中的土地、items.xml 中的庫存，以及 careerSavegame.xml 中的難度、遊戲規則和遊戲時間
 
 Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
 = 遊戲介面：各揹包中的物品（按名稱添加）、像素和其他貨幣、科技、配方、飛船、生命與食物
@@ -33368,12 +33510,6 @@ Game screen: money, level, prestige and experience, how many of each item you ow
 Game screen: money, loan limit, experience, skills and ADR classes, each vehicle's fuel, odometer and wear, with buttons to max skills, fill every tank and repair everything. Packed (ScsC) saves are unpacked and packed again with their checksum.
 = 遊戲畫面：金錢、貸款上限、經驗、技能和 ADR 等級、每輛車的燃料、里程錶和磨損，並帶有將技能拉滿、加滿所有油箱和修復一切的按鈕。經打包（ScsC）的存檔會被解包，並連同總和檢查碼重新打包。
 
-Game screen: money, loan, difficulty and game rules from careerSavegame.xml (plain XML, every value by name in the Tree)
-= 遊戲畫面：來自 careerSavegame.xml 的金錢、貸款、難度和遊戲規則（純 XML，每個數值都以名稱顯示在樹狀檢視中）
-
-Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml (plain XML, every value by name in the Tree)
-= 遊戲畫面：來自 careerSavegame.xml 的金錢、貸款、難度和農場總計（純 XML，每個數值都以名稱顯示在樹狀檢視中）
-
 Game screen: money, prestige and the truck's fuel
 = 遊戲畫面：金錢、聲望和卡車的燃料
 
@@ -33533,12 +33669,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not
 = 遊戲畫面：全部解鎖開關、VS 和聲音選項、每個盃賽的大獎賽進度、在每個級別中使用全部三十臺機體贏得的杯賽、全部二十四條賽道的計時賽成績（前五名和最佳圈速）以及 Death Race 時間。儲存時會重新生成每個區塊的總和檢查碼；模擬器的 .sra 和 .srm 存檔無論字序是否交換均可開啟
-
-Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree)
-= 遊戲畫面：來自 farms.xml 的農場金錢和貸款，以及來自 careerSavegame.xml 的難度、遊戲規則和遊戲時間（純 XML，每個數值都以名稱顯示在樹狀檢視中）
-
-Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml; vehicles, fields, placeables and the environment in the Tree. Each savegame is a folder of XML files
-= 遊戲畫面：來自 farms.xml 的農場金錢和貸款，以及來自 careerSavegame.xml 的難度、遊戲規則和遊戲時間；車輛、農田、可放置物和環境在樹狀檢視中。每個存檔是一個包含 XML 檔案的資料夾
 
 Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet
 = 遊戲畫面：存檔位資料夾（GAME_1 至 GAME_10）中 LIGLOB.DAT 裡的資金；其他 .DAT 檔案暫不支援編輯
@@ -47210,9 +47340,6 @@ Close the game first. Level only changes the number the game shows; the stat poi
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = 修改寫入遊戲保留的兩份副本中較新的一份，總和檢查碼會自動修正。更改寶可夢的等級時，經驗值和能力值也會一併設定。儲存前請在模擬器中關閉遊戲，之後不要讀取即時存檔（那會覆蓋修改）。
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Euro Truck Simulator 2 / American Truck Simulator 存檔。金錢在 `bank` 中，經驗和技能在 `economy` 中。寫成 `&3f000000` 的小數會以數字顯示。原本壓縮的存檔會以遊戲自己的壓縮格式重新儲存。請先關閉 Steam 雲，否則舊存檔可能會恢復。
-
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = game.sav 中的每個存檔（最新的在前）：經驗值、碎銀和資源，各自擁有的裝備，以及可按基礎等級新增的裝備。請按標題和日期選擇存檔；槽位編號可能與遊戲中的清單不同。
 
@@ -48009,9 +48136,6 @@ Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
 = 遊戲畫面：每個角色存檔的等級、經驗、技能點、金錢、技能等級和彈藥。列出每件武器、護盾、手榴彈模組和職業模組及其物品等級
-
-The save is written back in the form it came in: packed, binary or text.
-= 存檔會以原來的形式寫回：壓縮、二進位或文字。
 
 Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
 = 遊戲狀態、設定、挑戰時間和獎盃在這裡都有名稱。物品只有 ID：將數量與遊戲中的數字對照，即可知道是哪一個。文字無法更改。
