@@ -140,6 +140,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [idle-slayer-editor (Idle Slayer XOR phrase; facts only)](https://github.com/Tocdor-creator/idle-slayer-editor) | Tocdor-creator | facts only, credited |
 | [cloverpit-save-editor (CloverPit password and key derivation, ported)](https://github.com/jexxme/cloverpit-save-editor), with [Serialize-Deserialize-Save-CloverPit](https://github.com/mikhael-coder/Serialize-Deserialize-Save-CloverPit) (MIT) | jexxme; mikhael-coder | GPL-3.0; MIT |
 | [FantasianND-Save-Editor (FANTASIAN Neo Dimension save format, key and IV, ported)](https://github.com/mathcodergamer/FantasianND-Save-Editor), with [Fantasian-Save-Transfer](https://github.com/RobThePCGuy/Fantasian-Save-Transfer) | mathcodergamer; RobThePCGuy | GPL-3.0 |
+| [TLR-Save-Editor (The Last Remnant item table and item names, ported)](https://github.com/Balfik/TLR-Save-Editor) | Balfik | MIT |
 | [kh3-save-editor (Kingdom Hearts III save encryption, key, checksums, field positions and item names, ported; its test vectors used for checks)](https://github.com/thirteenth-order/kh3-save-editor) | thirteenth-order | GPL-3.0 |
 | [rf4s_pc_saveedit (Rune Factory 4 Special save layout, CRC span and value limits)](https://github.com/rikimtasu/rf4s_pc_saveedit) | rikimtasu | GPL-3.0 |
 | [ac8-save-editor (Ace Combat 8 packed data layout and checksum salt)](https://github.com/RivaTesu/ac8-save-editor) | RivaTesu | MIT |

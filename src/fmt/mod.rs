@@ -50,6 +50,7 @@ pub mod dq11_items;
 pub mod koei;
 pub mod chronicon;
 pub mod lastremnant;
+pub mod lastremnant_items;
 pub mod dqb2;
 pub mod gothic;
 pub mod saofb;

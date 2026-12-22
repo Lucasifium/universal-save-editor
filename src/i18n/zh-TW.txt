@@ -43229,14 +43229,32 @@ Magic and abilities
 Learn all magic
 = 學會全部魔法
 
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here.
+= 文件\My Games\The Last Remnant 中的 savegame00 及之後（PC 原版）。可編輯金幣、戰鬥等級及其經驗，以及按名稱列出的物品。填入數量即可新增尚未擁有的物品。聯盟和裝備無法在此編輯。
+
+Game screen (original PC release): gold, Battle Rank and its experience, play time, the Mr. Diggs attempts, and the item bag by name: consumables, crafting materials, monster parts, captured monsters and recipes, including ones you don't have. A Max crafting materials button fills what you carry
+= 遊戲畫面（PC 原版）：金幣、戰鬥等級及其經驗、遊戲時間、迪格斯先生的嘗試次數，以及按名稱列出的物品：消耗品、製作材料、怪物部位、捕獲的怪物和配方，包括尚未擁有的。另有按鈕可將攜帶的製作材料補滿
+
+Sets every material and monster part you carry to 100, the most the game holds.
+= 將攜帶的每種材料和怪物部位設為100，即遊戲的上限。
+
+Monster parts
+= 怪物部位
+
+Captured monsters
+= 捕獲的怪物
+
+Other finds
+= 其他收穫
+
+Items go by the names the game uses inside. Special gear, box keys, materials and growth map items show once you have found them.
+= 物品使用遊戲內部的名稱。特殊裝備、箱子鑰匙、材料和成長地圖物品在獲得後才會顯示。
+
 Analyze every enemy met
 = 分析所有遇到過的敵人
 
 Marks the enemies you have fought as analyzed, so their weaknesses show.
 = 將交戰過的敵人標記為已分析，從而顯示其弱點。
-
-Items go by the names the game uses inside. Special gear, materials and growth map items show once you have found them.
-= 物品使用遊戲內部的名稱。特殊裝備、材料和成長地圖物品在獲得後才會顯示。
 
 root.json from Documents\\My Games\\FANTASIAN Neo Dimension\\Steam. One save slot is open at a time. Close the game first.
 = 文件\My Games\FANTASIAN Neo Dimension\Steam 中的 root.json。每次開啟一個存檔位。請先關閉遊戲。
@@ -44328,17 +44346,11 @@ Battle Rank experience
 Close the game first. The save's SHA-1 check value is written again for you.
 = 請先關閉遊戲。存檔的 SHA-1 校驗值會為你重新寫入。
 
-Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save
-= 遊戲畫面（PC 原版）：金幣和累計獲得的金幣、戰鬥等級及其經驗、遊戲時間、擊敗的怪物數和迪格斯先生的嘗試次數；存檔的 SHA-1 校驗值會重寫。已在公開存檔上核對
-
 Most attempts allowed
 = 允許的最多嘗試次數
 
 Mr. Diggs
 = 迪格斯先生
-
-savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
-= Documents\\My Games\\The Last Remnant 中的 savegame00 及之後（PC 原版）。金幣、戰鬥等級及其經驗、遊戲時間、擊敗的怪物數和迪格斯先生的嘗試次數；存檔的 SHA-1 校驗值會重寫。聯盟、物品和裝備暫不可編輯。
 
 Milestone perks
 = 里程碑技能

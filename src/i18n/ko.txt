@@ -43239,14 +43239,32 @@ Magic and abilities
 Learn all magic
 = 모든 마법 습득
 
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here.
+= 문서\My Games\The Last Remnant의 savegame00 이후(PC 오리지널판). 골드, 배틀 랭크와 그 경험치, 이름으로 표시되는 아이템 가방을 편집합니다. 개수를 입력하면 없는 아이템도 추가됩니다. 유니언과 장비는 여기서 편집할 수 없습니다.
+
+Game screen (original PC release): gold, Battle Rank and its experience, play time, the Mr. Diggs attempts, and the item bag by name: consumables, crafting materials, monster parts, captured monsters and recipes, including ones you don't have. A Max crafting materials button fills what you carry
+= 게임 화면(PC 오리지널판): 골드, 배틀 랭크와 그 경험치, 플레이 시간, 디그스 씨의 도전 횟수, 이름으로 표시되는 아이템 가방(소모품, 제작 재료, 몬스터 부위, 포획한 몬스터, 제작법, 없는 것도 추가 가능). 가지고 있는 제작 재료를 최대로 채우는 버튼도 있습니다
+
+Sets every material and monster part you carry to 100, the most the game holds.
+= 가지고 있는 모든 재료와 몬스터 부위를 게임의 최대치인 100으로 설정합니다.
+
+Monster parts
+= 몬스터 부위
+
+Captured monsters
+= 포획한 몬스터
+
+Other finds
+= 기타 획득품
+
+Items go by the names the game uses inside. Special gear, box keys, materials and growth map items show once you have found them.
+= 아이템 이름은 게임 내부에서 쓰는 이름입니다. 특수 장비, 상자 열쇠, 재료, 성장 맵 아이템은 획득한 뒤에 표시됩니다.
+
 Analyze every enemy met
 = 만난 적 모두 분석
 
 Marks the enemies you have fought as analyzed, so their weaknesses show.
 = 싸워 본 적을 분석 완료로 표시해 약점이 보이게 합니다.
-
-Items go by the names the game uses inside. Special gear, materials and growth map items show once you have found them.
-= 아이템 이름은 게임 내부에서 쓰는 이름입니다. 특수 장비, 재료, 성장 맵 아이템은 획득한 뒤에 표시됩니다.
 
 root.json from Documents\\My Games\\FANTASIAN Neo Dimension\\Steam. One save slot is open at a time. Close the game first.
 = 문서\My Games\FANTASIAN Neo Dimension\Steam의 root.json. 한 번에 저장 슬롯 하나만 열립니다. 먼저 게임을 종료하세요.
@@ -44338,17 +44356,11 @@ Battle Rank experience
 Close the game first. The save's SHA-1 check value is written again for you.
 = 먼저 게임을 닫으세요. 세이브의 SHA-1 확인 값은 자동으로 다시 기록됩니다.
 
-Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save
-= 게임 화면(PC 오리지널판): 골드와 누적 획득 골드, 배틀 랭크와 그 경험치, 플레이 시간, 처치한 몬스터 수, 디그스 씨의 도전 횟수. 세이브의 SHA-1 확인 값을 다시 씁니다. 공개 세이브로 확인했습니다
-
 Most attempts allowed
 = 허용되는 최대 도전 횟수
 
 Mr. Diggs
 = 디그스 씨
-
-savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
-= Documents\\My Games\\The Last Remnant의 savegame00 이후(PC 오리지널판). 골드, 배틀 랭크와 그 경험치, 플레이 시간, 처치한 몬스터 수, 디그스 씨의 도전 횟수. 세이브의 SHA-1 확인 값을 다시 씁니다. 유니언, 아이템, 장비는 아직 편집할 수 없습니다.
 
 Milestone perks
 = 마일스톤 퍽

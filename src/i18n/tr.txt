@@ -43234,14 +43234,32 @@ Magic and abilities
 Learn all magic
 = Tüm büyüleri öğren
 
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here.
+= Belgeler\My Games\The Last Remnant içinde savegame00 ve sonrası (orijinal PC sürümü). Altın, savaş rütbesi ve deneyimi ile adlarıyla eşya çantası. Sizde olmayan bir eşyayı eklemek için bir sayı girin. Birlikler ve donanım burada düzenlenemez.
+
+Game screen (original PC release): gold, Battle Rank and its experience, play time, the Mr. Diggs attempts, and the item bag by name: consumables, crafting materials, monster parts, captured monsters and recipes, including ones you don't have. A Max crafting materials button fills what you carry
+= Oyun ekranı (orijinal PC sürümü): altın, savaş rütbesi ve deneyimi, oynama süresi, Bay Diggs denemeleri ve adlarıyla eşya çantası: sarf malzemeleri, üretim malzemeleri, canavar parçaları, yakalanan canavarlar ve tarifler, sizde olmayanlar dahil. Bir düğme taşıdığınız malzemeleri doldurur
+
+Sets every material and monster part you carry to 100, the most the game holds.
+= Taşıdığınız her malzemeyi ve canavar parçasını oyunun en yüksek değeri olan 100 yapar.
+
+Monster parts
+= Canavar parçaları
+
+Captured monsters
+= Yakalanan canavarlar
+
+Other finds
+= Diğer bulunanlar
+
+Items go by the names the game uses inside. Special gear, box keys, materials and growth map items show once you have found them.
+= Eşyalar oyunun içeride kullandığı adlarla görünür. Özel ekipman, sandık anahtarları, malzemeler ve gelişim haritası eşyaları bulduktan sonra listelenir.
+
 Analyze every enemy met
 = Karşılaşılan tüm düşmanları analiz et
 
 Marks the enemies you have fought as analyzed, so their weaknesses show.
 = Savaştığınız düşmanları analiz edilmiş olarak işaretler, böylece zayıflıkları görünür.
-
-Items go by the names the game uses inside. Special gear, materials and growth map items show once you have found them.
-= Eşyalar oyunun içeride kullandığı adlarla görünür. Özel ekipman, malzemeler ve gelişim haritası eşyaları bulduktan sonra listelenir.
 
 root.json from Documents\\My Games\\FANTASIAN Neo Dimension\\Steam. One save slot is open at a time. Close the game first.
 = Belgeler\My Games\FANTASIAN Neo Dimension\Steam içindeki root.json. Aynı anda bir kayıt yuvası açık olur. Önce oyunu kapatın.
@@ -44333,17 +44351,11 @@ Battle Rank experience
 Close the game first. The save's SHA-1 check value is written again for you.
 = Önce oyunu kapat. Kaydın SHA-1 doğrulama değeri senin için yeniden yazılır.
 
-Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save
-= Oyun ekranı (orijinal PC sürümü): altın ve toplam kazanılan altın, savaş rütbesi ve deneyimi, oynama süresi, yenilen canavarlar ve Bay Diggs denemeleri; SHA-1 doğrulama değeri yeniden yazılır. Herkese açık bir kayıtta denetlendi
-
 Most attempts allowed
 = İzin verilen en çok deneme
 
 Mr. Diggs
 = Bay Diggs
-
-savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
-= Documents\\My Games\\The Last Remnant içinde savegame00 ve sonrası (orijinal PC sürümü). Altın, savaş rütbesi ve deneyimi, oynama süresi, yenilen canavarlar ve Bay Diggs denemeleri; SHA-1 doğrulama değeri yeniden yazılır. Birlikler, eşyalar ve donanım henüz düzenlenmiyor.
 
 Milestone perks
 = Kilometre taşı perkleri

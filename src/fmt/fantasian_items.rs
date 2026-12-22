@@ -47,9 +47,7 @@ pub const ITEMS: &[(&str, &str)] = &[
     ("Item_Battle_Fire", "Battle item: Fire"), ("Item_Battle_Ice", "Battle item: Ice"), ("Item_Battle_Light", "Battle item: Light"),
     ("Item_Battle_Poison", "Battle item: Poison"), ("Item_Battle_Research", "Battle item: Research"), ("Item_Battle_Shell", "Battle item: Shell"),
     ("Item_Battle_Slow", "Battle item: Slow"), ("Item_Battle_Stone", "Battle item: Stone"), ("Item_Battle_Thunder", "Battle item: Thunder"),
-    ("WpBoomer_Rk04", "Boomerang rank 4"), ("WpBoomer_Rk05", "Boomerang rank 5"), ("WpBoomer_Rk06", "Boomerang rank 6"),
-    ("Item_BoxKey_Chaos", "Box key: Chaos"), ("Item_BoxKey_DeathMech", "Box key: Death Mech"), ("Item_BoxKey_Gods", "Box key: Gods"),
-    ("Item_BoxKey_Iron", "Box key: Iron"), ("Item_BoxKey_Machine", "Box key: Machine"), ("WpGun_Rk01", "Gun rank 1"),
+    ("WpBoomer_Rk04", "Boomerang rank 4"), ("WpBoomer_Rk05", "Boomerang rank 5"), ("WpBoomer_Rk06", "Boomerang rank 6"), ("WpGun_Rk01", "Gun rank 1"),
     ("WpKnuckle_Rk04", "Knuckle rank 4"), ("WpKnuckle_Rk05", "Knuckle rank 5"), ("WpKnuckle_Rk05_VsMachine", "Knuckle rank 5 Vs Machine"),
     ("WpKnuckle_Rk06", "Knuckle rank 6"), ("Item_Recover_EtherL", "Recovery: Ether L"), ("Item_Recover_EtherS", "Recovery: Ether S"),
     ("Item_Recover_HealEx", "Recovery: Heal EX"), ("Item_Recover_HealStone", "Recovery: Heal Stone"), ("Item_Recover_PotionL", "Recovery: Potion L"),
@@ -80,21 +78,22 @@ pub const ITEMS: &[(&str, &str)] = &[
     ("WpBoomer_OW_EhUlt_00", "Boomerang special EhUlt 00"), ("WpBoomer_OW_EhUlt_01", "Boomerang special EhUlt 01"),
     ("WpBoomer_OW_EhUlt_10", "Boomerang special EhUlt 10"), ("WpBoomer_OW_EhUlt_11", "Boomerang special EhUlt 11"),
     ("WpBoomer_OW_EhUlt_12", "Boomerang special EhUlt 12"), ("WpBoomer_OW_EhUlt_13", "Boomerang special EhUlt 13"),
-    ("WpBoomer_OW_Nm01", "Boomerang special Nm01"), ("WpBoomer_OW_Nm02", "Boomerang special Nm02"),
-    ("Item_Collect_DeathSilver", "Collectible: Death Silver"), ("WpGadget_OW_Eh01_00", "Gadget special Eh01 00"),
-    ("WpGadget_OW_Eh02_00", "Gadget special Eh02 00"), ("WpGadget_OW_Eh03_00", "Gadget special Eh03 00"),
-    ("WpGadget_OW_Eh03_01", "Gadget special Eh03 01"), ("WpGadget_OW_Eh03_02", "Gadget special Eh03 02"),
-    ("WpGadget_OW_Eh03_10", "Gadget special Eh03 10"), ("WpGadget_OW_Eh03_11", "Gadget special Eh03 11"),
-    ("WpGadget_OW_Eh03_12", "Gadget special Eh03 12"), ("WpGadget_OW_EhUlt_00", "Gadget special EhUlt 00"),
-    ("WpGadget_OW_EhUlt_01", "Gadget special EhUlt 01"), ("WpGadget_OW_EhUlt_10", "Gadget special EhUlt 10"),
-    ("WpGadget_OW_EhUlt_11", "Gadget special EhUlt 11"), ("WpGadget_OW_EhUlt_12", "Gadget special EhUlt 12"),
-    ("WpGadget_OW_EhUlt_13", "Gadget special EhUlt 13"), ("WpGadget_OW_Nm01", "Gadget special Nm01"), ("WpGadget_OW_Nm02", "Gadget special Nm02"),
-    ("WpGadget_OW_Nm03", "Gadget special Nm03"), ("Item_Gate_Barrier", "Growth map: Barrier"), ("Item_Gate_Curse", "Growth map: Curse"),
-    ("Item_Gate_DamageDiffuse", "Growth map: Damage Diffuse"), ("Item_Gate_Dark", "Growth map: Dark"),
-    ("Item_Gate_DeliveryLocker", "Growth map: Delivery Locker"), ("Item_Gate_Doping", "Growth map: Doping"), ("Item_Gate_Earth", "Growth map: Earth"),
-    ("Item_Gate_ExtremeBook", "Growth map: Extreme Book"), ("Item_Gate_Fire", "Growth map: Fire"), ("Item_Gate_HackBible", "Growth map: Hack Bible"),
-    ("Item_Gate_Heal", "Growth map: Heal"), ("Item_Gate_Ice", "Growth map: Ice"), ("Item_Gate_Light", "Growth map: Light"),
-    ("Item_Gate_Negotiate", "Growth map: Negotiate"), ("Item_Gate_Quick", "Growth map: Quick"),
+    ("WpBoomer_OW_Nm01", "Boomerang special Nm01"), ("WpBoomer_OW_Nm02", "Boomerang special Nm02"), ("Item_BoxKey_Chaos", "Box key: Chaos"),
+    ("Item_BoxKey_DeathMech", "Box key: Death Mech"), ("Item_BoxKey_Gods", "Box key: Gods"), ("Item_BoxKey_Iron", "Box key: Iron"),
+    ("Item_BoxKey_Machine", "Box key: Machine"), ("Item_Collect_DeathSilver", "Collectible: Death Silver"),
+    ("WpGadget_OW_Eh01_00", "Gadget special Eh01 00"), ("WpGadget_OW_Eh02_00", "Gadget special Eh02 00"),
+    ("WpGadget_OW_Eh03_00", "Gadget special Eh03 00"), ("WpGadget_OW_Eh03_01", "Gadget special Eh03 01"),
+    ("WpGadget_OW_Eh03_02", "Gadget special Eh03 02"), ("WpGadget_OW_Eh03_10", "Gadget special Eh03 10"),
+    ("WpGadget_OW_Eh03_11", "Gadget special Eh03 11"), ("WpGadget_OW_Eh03_12", "Gadget special Eh03 12"),
+    ("WpGadget_OW_EhUlt_00", "Gadget special EhUlt 00"), ("WpGadget_OW_EhUlt_01", "Gadget special EhUlt 01"),
+    ("WpGadget_OW_EhUlt_10", "Gadget special EhUlt 10"), ("WpGadget_OW_EhUlt_11", "Gadget special EhUlt 11"),
+    ("WpGadget_OW_EhUlt_12", "Gadget special EhUlt 12"), ("WpGadget_OW_EhUlt_13", "Gadget special EhUlt 13"),
+    ("WpGadget_OW_Nm01", "Gadget special Nm01"), ("WpGadget_OW_Nm02", "Gadget special Nm02"), ("WpGadget_OW_Nm03", "Gadget special Nm03"),
+    ("Item_Gate_Barrier", "Growth map: Barrier"), ("Item_Gate_Curse", "Growth map: Curse"), ("Item_Gate_DamageDiffuse", "Growth map: Damage Diffuse"),
+    ("Item_Gate_Dark", "Growth map: Dark"), ("Item_Gate_DeliveryLocker", "Growth map: Delivery Locker"), ("Item_Gate_Doping", "Growth map: Doping"),
+    ("Item_Gate_Earth", "Growth map: Earth"), ("Item_Gate_ExtremeBook", "Growth map: Extreme Book"), ("Item_Gate_Fire", "Growth map: Fire"),
+    ("Item_Gate_HackBible", "Growth map: Hack Bible"), ("Item_Gate_Heal", "Growth map: Heal"), ("Item_Gate_Ice", "Growth map: Ice"),
+    ("Item_Gate_Light", "Growth map: Light"), ("Item_Gate_Negotiate", "Growth map: Negotiate"), ("Item_Gate_Quick", "Growth map: Quick"),
     ("Item_Gate_RudyTreasure", "Growth map: Rudy Treasure"), ("Item_Gate_Steal", "Growth map: Steal"), ("Item_Gate_Thunder", "Growth map: Thunder"),
     ("WpGun_OW_Eh01_00", "Gun special Eh01 00"), ("WpGun_OW_Eh01_01", "Gun special Eh01 01"), ("WpGun_OW_Eh01_10", "Gun special Eh01 10"),
     ("WpGun_OW_Eh02_00", "Gun special Eh02 00"), ("WpGun_OW_Eh03_00", "Gun special Eh03 00"), ("WpGun_OW_Eh03_10", "Gun special Eh03 10"),
@@ -136,7 +135,7 @@ pub const ITEMS: &[(&str, &str)] = &[
 ];
 
 /// How many of `ITEMS` can be added; the rest belong to later parts of the game and show once found.
-pub const ADDABLE: usize = 158;
+pub const ADDABLE: usize = 153;
 
 /// Key items, quest items and the divine artifacts of the story: left off the screen.
 pub const STORY: &[&str] = &[

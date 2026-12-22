@@ -38,14 +38,14 @@ pub fn add_item(ui: &mut Ui, cx: &mut GameCtx) {
     let Some(table) = cx.get(TABLE) else { return };
     let missing: Vec<&(&str, &str)> = ITEMS[..ADDABLE].iter().filter(|(id, _)| table["keyList"].as_array().is_some_and(|k| !k.iter().any(|x| x == id))).collect();
     let names: Vec<String> = missing.iter().map(|m| m.1.to_string()).collect();
-    if !names.is_empty() && cx.can_edit(&format!("{TABLE}/keyList")) {
+    if !names.is_empty() {
         if let Some(Value::String(pick)) = choice_editor_named(ui, "fantasian_add_item", tr("Add an item\u{2026}"), &names, 240.0, "") {
             if let Some(t) = missing.iter().find(|m| m.1 == pick).and_then(|m| added(table, m.0)) {
                 cx.set(TABLE, t);
             }
         }
     }
-    ui.weak(tr("Items go by the names the game uses inside. Special gear, materials and growth map items show once you have found them."));
+    ui.weak(tr("Items go by the names the game uses inside. Special gear, box keys, materials and growth map items show once you have found them."));
 }
 
 #[cfg(test)]

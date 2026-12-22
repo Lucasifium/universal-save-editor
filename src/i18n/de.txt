@@ -43236,14 +43236,32 @@ Magic and abilities
 Learn all magic
 = Alle Zauber lernen
 
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here.
+= savegame00 und höher in Dokumente\My Games\The Last Remnant (Originalversion für PC). Gold, Kampfrang und seine Erfahrung sowie der Gegenstandsbeutel mit Namen. Eine Anzahl größer als 0 fügt einen fehlenden Gegenstand hinzu. Verbände und Ausrüstung lassen sich hier nicht bearbeiten.
+
+Game screen (original PC release): gold, Battle Rank and its experience, play time, the Mr. Diggs attempts, and the item bag by name: consumables, crafting materials, monster parts, captured monsters and recipes, including ones you don't have. A Max crafting materials button fills what you carry
+= Spielansicht (Originalversion für PC): Gold, Kampfrang und seine Erfahrung, Spielzeit, die Versuche bei Mr. Diggs und der Gegenstandsbeutel mit Namen: Verbrauchsgüter, Handwerksmaterialien, Monsterteile, gefangene Monster und Rezepte, auch solche, die Sie nicht haben. Eine Schaltfläche füllt die getragenen Handwerksmaterialien auf
+
+Sets every material and monster part you carry to 100, the most the game holds.
+= Setzt jedes Material und jedes Monsterteil, das Sie tragen, auf 100, das Maximum des Spiels.
+
+Monster parts
+= Monsterteile
+
+Captured monsters
+= Gefangene Monster
+
+Other finds
+= Andere Fundstücke
+
+Items go by the names the game uses inside. Special gear, box keys, materials and growth map items show once you have found them.
+= Gegenstände heißen hier so, wie das Spiel sie intern nennt. Besondere Ausrüstung, Truhenschlüssel, Materialien und Gegenstände für die Wachstumskarte erscheinen, sobald Sie sie gefunden haben.
+
 Analyze every enemy met
 = Alle getroffenen Gegner analysieren
 
 Marks the enemies you have fought as analyzed, so their weaknesses show.
 = Markiert die Gegner, gegen die Sie gekämpft haben, als analysiert, sodass ihre Schwächen angezeigt werden.
-
-Items go by the names the game uses inside. Special gear, materials and growth map items show once you have found them.
-= Gegenstände heißen hier so, wie das Spiel sie intern nennt. Besondere Ausrüstung, Materialien und Gegenstände für die Wachstumskarte erscheinen, sobald Sie sie gefunden haben.
 
 root.json from Documents\\My Games\\FANTASIAN Neo Dimension\\Steam. One save slot is open at a time. Close the game first.
 = root.json aus Dokumente\My Games\FANTASIAN Neo Dimension\Steam. Es ist immer ein Speicherplatz geöffnet. Schließen Sie zuerst das Spiel.
@@ -44335,17 +44353,11 @@ Battle Rank experience
 Close the game first. The save's SHA-1 check value is written again for you.
 = Schließe zuerst das Spiel. Der SHA-1-Prüfwert des Spielstands wird für dich neu geschrieben.
 
-Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save
-= Spielansicht (Originalversion für PC): Gold und das insgesamt verdiente Gold, Kampfrang und seine Erfahrung, Spielzeit, besiegte Monster und die Versuche bei Mr. Diggs; der SHA-1-Prüfwert des Spielstands wird neu geschrieben. An einem öffentlichen Spielstand geprüft
-
 Most attempts allowed
 = Höchstzahl der Versuche
 
 Mr. Diggs
 = Mr. Diggs
-
-savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
-= savegame00 und höher in Documents\\My Games\\The Last Remnant (die Originalversion für PC). Gold, Kampfrang und seine Erfahrung, Spielzeit, besiegte Monster und die Versuche bei Mr. Diggs; der SHA-1-Prüfwert des Spielstands wird neu geschrieben. Einheiten, Gegenstände und Ausrüstung sind noch nicht bearbeitbar.
 
 Milestone perks
 = Meilenstein-Perks

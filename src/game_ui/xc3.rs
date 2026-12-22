@@ -48,27 +48,39 @@ fn group(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, about: &str) {
     }
 }
 
+/// Every value under `group` (and its characters) that is below `most` or its own limit, with that limit.
+/// With `held`, only what is carried already.
+fn below(cx: &GameCtx, group: &str, held: bool, most: i64) -> Vec<(String, i64)> {
+    let mut out = vec![];
+    let mut walk = vec![(group.to_string(), cx.get(group))];
+    while let Some((path, v)) = walk.pop() {
+        match v {
+            Some(Value::Object(m)) => walk.extend(m.iter().map(|(k, v)| (format!("{path}/{}", pointer_escape(k)), Some(v)))),
+            Some(Value::Number(n)) => {
+                let most = cx.tree.and_then(|t| t.range(&path)).and_then(|r| r.1.as_i64()).map_or(most, |hi| hi.min(most));
+                if n.as_i64().is_some_and(|n| n < most && (n > 0 || !held)) {
+                    out.push((path, most));
+                }
+            }
+            _ => {}
+        }
+    }
+    out
+}
+
+/// The Last Remnant: the button for the components carried, above the item lists.
+pub fn last_remnant(ui: &mut Ui, cx: &mut GameCtx) {
+    let rows: Vec<_> = ["/Materials", "/Monster parts"].iter().flat_map(|g| below(cx, g, true, crate::fmt::lastremnant::STACK)).collect();
+    if !rows.is_empty() && super::quick_button(ui, tr("Max crafting materials"), tr("Sets every material and monster part you carry to 100, the most the game holds.")) {
+        for (p, n) in rows {
+            cx.set(&p, n.into());
+        }
+    }
+}
+
 /// Xenoblade Chronicles: Definitive Edition: arts and skills with a tab for each character, and
 /// buttons for all of them.
 pub fn xenoblade1(ui: &mut Ui, cx: &mut GameCtx) {
-    // Every value under `group` (and its characters) that is below `most`, or its own limit.
-    let below = |cx: &GameCtx, group: &str, held: bool, most: i64| {
-        let mut out = vec![];
-        let mut walk = vec![(group.to_string(), cx.get(group))];
-        while let Some((path, v)) = walk.pop() {
-            match v {
-                Some(Value::Object(m)) => walk.extend(m.iter().map(|(k, v)| (format!("{path}/{}", pointer_escape(k)), Some(v)))),
-                Some(Value::Number(n)) => {
-                    let most = cx.tree.and_then(|t| t.range(&path)).and_then(|r| r.1.as_i64()).map_or(most, |hi| hi.min(most));
-                    if n.as_i64().is_some_and(|n| n < most && (n > 0 || !held)) {
-                        out.push((path, most));
-                    }
-                }
-                _ => {}
-            }
-        }
-        out
-    };
     for (group, held, most, label, tip) in [
         ("/Materials", true, crate::fmt::xc1::STACK, tr("Max crafting materials"), tr("Sets every material you carry to 99, the most the game holds.")),
         ("/Arts", false, 12, tr("Learn all arts"), tr("Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.")),

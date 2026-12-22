@@ -43234,14 +43234,32 @@ Magic and abilities
 Learn all magic
 = Выучить всю магию
 
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here.
+= savegame00 и далее в папке Документы\My Games\The Last Remnant (оригинальная версия для ПК). Золото, боевой ранг и его опыт, а также сумка с предметами по названиям. Укажите количество, чтобы добавить предмет, которого у вас нет. Союзы и снаряжение здесь не редактируются.
+
+Game screen (original PC release): gold, Battle Rank and its experience, play time, the Mr. Diggs attempts, and the item bag by name: consumables, crafting materials, monster parts, captured monsters and recipes, including ones you don't have. A Max crafting materials button fills what you carry
+= Экран игры (оригинальная версия для ПК): золото, боевой ранг и его опыт, время игры, попытки у мистера Диггса и сумка с предметами по названиям: расходники, материалы для создания, части монстров, пойманные монстры и рецепты, в том числе те, которых у вас нет. Кнопка заполняет материалы, которые вы несёте
+
+Sets every material and monster part you carry to 100, the most the game holds.
+= Устанавливает каждый имеющийся материал и часть монстра на 100, максимум в игре.
+
+Monster parts
+= Части монстров
+
+Captured monsters
+= Пойманные монстры
+
+Other finds
+= Прочие находки
+
+Items go by the names the game uses inside. Special gear, box keys, materials and growth map items show once you have found them.
+= Предметы названы так, как их называет сама игра внутри. Особое снаряжение, ключи от сундуков, материалы и предметы карты развития появляются, когда вы их найдёте.
+
 Analyze every enemy met
 = Изучить всех встреченных врагов
 
 Marks the enemies you have fought as analyzed, so their weaknesses show.
 = Отмечает врагов, с которыми вы сражались, как изученных, и их слабости становятся видны.
-
-Items go by the names the game uses inside. Special gear, materials and growth map items show once you have found them.
-= Предметы названы так, как их называет сама игра внутри. Особое снаряжение, материалы и предметы карты развития появляются, когда вы их найдёте.
 
 root.json from Documents\\My Games\\FANTASIAN Neo Dimension\\Steam. One save slot is open at a time. Close the game first.
 = root.json из папки Документы\My Games\FANTASIAN Neo Dimension\Steam. Открыт один слот за раз. Сначала закройте игру.
@@ -44333,17 +44351,11 @@ Battle Rank experience
 Close the game first. The save's SHA-1 check value is written again for you.
 = Сначала закройте игру. Контрольное значение SHA-1 сохранения будет записано заново.
 
-Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save
-= Экран игры (оригинальная версия для ПК): золото и всего заработанное золото, боевой ранг и его опыт, время игры, побеждённые монстры и попытки у мистера Диггса; контрольное значение SHA-1 перезаписывается. Проверено на публичном сохранении
-
 Most attempts allowed
 = Наибольшее число попыток
 
 Mr. Diggs
 = Мистер Диггс
-
-savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
-= savegame00 и далее в Documents\\My Games\\The Last Remnant (оригинальная версия для ПК). Золото, боевой ранг и его опыт, время игры, побеждённые монстры и попытки у мистера Диггса; контрольное значение SHA-1 перезаписывается. Союзы, предметы и снаряжение пока не редактируются.
 
 Milestone perks
 = Ключевые перки

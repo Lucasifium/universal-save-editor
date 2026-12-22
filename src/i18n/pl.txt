@@ -43237,14 +43237,32 @@ Magic and abilities
 Learn all magic
 = Naucz całej magii
 
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here.
+= savegame00 i dalsze w Dokumenty\My Games\The Last Remnant (oryginalna wersja na PC). Złoto, ranga bitewna i jej doświadczenie oraz torba z przedmiotami według nazw. Ustaw liczbę, aby dodać przedmiot, którego nie masz. Unii i wyposażenia nie można tu edytować.
+
+Game screen (original PC release): gold, Battle Rank and its experience, play time, the Mr. Diggs attempts, and the item bag by name: consumables, crafting materials, monster parts, captured monsters and recipes, including ones you don't have. A Max crafting materials button fills what you carry
+= Ekran gry (oryginalna wersja na PC): złoto, ranga bitewna i jej doświadczenie, czas gry, próby u pana Diggsa oraz torba z przedmiotami według nazw: przedmioty zużywalne, materiały rzemieślnicze, części potworów, schwytane potwory i receptury, także te, których nie masz. Przycisk uzupełnia noszone materiały
+
+Sets every material and monster part you carry to 100, the most the game holds.
+= Ustawia każdy noszony materiał i część potwora na 100, czyli maksimum w grze.
+
+Monster parts
+= Części potworów
+
+Captured monsters
+= Schwytane potwory
+
+Other finds
+= Inne znaleziska
+
+Items go by the names the game uses inside. Special gear, box keys, materials and growth map items show once you have found them.
+= Przedmioty mają nazwy używane wewnątrz gry. Specjalny ekwipunek, klucze do skrzyń, materiały i przedmioty mapy rozwoju pojawiają się po ich znalezieniu.
+
 Analyze every enemy met
 = Przeanalizuj wszystkich spotkanych wrogów
 
 Marks the enemies you have fought as analyzed, so their weaknesses show.
 = Oznacza wrogów, z którymi walczono, jako przeanalizowanych, dzięki czemu widać ich słabości.
-
-Items go by the names the game uses inside. Special gear, materials and growth map items show once you have found them.
-= Przedmioty mają nazwy używane wewnątrz gry. Specjalny ekwipunek, materiały i przedmioty mapy rozwoju pojawiają się po ich znalezieniu.
 
 root.json from Documents\\My Games\\FANTASIAN Neo Dimension\\Steam. One save slot is open at a time. Close the game first.
 = root.json z Dokumenty\My Games\FANTASIAN Neo Dimension\Steam. Otwarty jest zawsze jeden slot. Najpierw zamknij grę.
@@ -44336,17 +44354,11 @@ Battle Rank experience
 Close the game first. The save's SHA-1 check value is written again for you.
 = Najpierw zamknij grę. Wartość kontrolna SHA-1 zapisu zostanie zapisana na nowo.
 
-Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save
-= Ekran gry (oryginalna wersja na PC): złoto i łącznie zdobyte złoto, ranga bitewna i jej doświadczenie, czas gry, pokonane potwory i próby u pana Diggsa; wartość kontrolna SHA-1 jest zapisywana na nowo. Sprawdzone na publicznym zapisie
-
 Most attempts allowed
 = Największa dozwolona liczba prób
 
 Mr. Diggs
 = Pan Diggs
-
-savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
-= savegame00 i dalsze w Documents\\My Games\\The Last Remnant (oryginalna wersja na PC). Złoto, ranga bitewna i jej doświadczenie, czas gry, pokonane potwory i próby u pana Diggsa; wartość kontrolna SHA-1 jest zapisywana na nowo. Unie, przedmioty i wyposażenie nie są jeszcze edytowane.
 
 Milestone perks
 = Atuty kamieni milowych
