@@ -8634,8 +8634,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = SaveGames 폴더의 Slot 또는 Autosave 파일입니다. 고철과 무기 부품은 방주의 공용 재고이며, 각 분대원은 자신의 레벨, 체력, 돌연변이 포인트를 가집니다.
 
-A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
-= Switch system_data.bin(복호화됨). 골드, 티켓, 해머, 간식, SP, 정령 보드 아이템 개수를 편집합니다.
 
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = 복호화된 3DS 세이브(ML4_001.sav). 코인, 두 형제의 레벨, 경험치, 스탯과 회복 아이템, 전투 아이템, 콩의 개수를 편집합니다.
@@ -32395,8 +32393,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = 게임 화면: 골드, Dojo의 보관 EXP, 공유 스킬 포인트, 보관 무기 숙련도, 성의 목재, 광물, 직물. Steam 계정 번호로 복호화하고 저장할 때 다시 암호화합니다
 
-Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts
-= 게임 화면: 골드, 티켓, 망치, 간식, SP, 영혼 보드 아이템 개수
 
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day
 = 게임 화면: 골드, 나무, 철, 돌, 마나 크리스털, 대출, 날짜
@@ -40711,11 +40707,7 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 = 게임 화면: 사용 중인 슬롯마다 코인, 샤인 스프라이트, Star Pieces, 마리오의 레벨, 스타 포인트, HP, FP, BP, 스타 파워. 슬롯의 체크섬 두 개가 다시 계산됩니다
 
 # Castlevania: Aria of Sorrow
-A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
-= GBA 에뮬레이터의 .sav 세이브입니다. 사용 중인 슬롯마다 레벨, 경험치, 골드, HP, MP, 능력치 4종을 다루며, 레벨과 골드는 세이브 미리보기에도 기록됩니다.
 
-Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview)
-= 게임 화면: 사용 중인 슬롯마다 레벨, 경험치, 골드, HP, MP, 능력치 4종(레벨과 골드는 미리보기에도 반영)
 
 # Advance Wars
 COs
@@ -40769,30 +40761,16 @@ Sonja
 Sturm
 = Sturm
 
-A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
-= GBA 에뮬레이터의 .sav 세이브입니다. 가장 최근 세이브의 코인과 포인트, 해금된 CO, 해금된 배틀 맵 그룹을 다룹니다.
 
-Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups
-= 게임 화면: 가장 최근 세이브의 코인과 포인트, 해금된 CO와 배틀 맵 그룹
 
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = 힘 / 마력
 
-Slot 1 units
-= 슬롯 1: 유닛
 
-Slot 2 units
-= 슬롯 2: 유닛
 
-Slot 3 units
-= 슬롯 3: 유닛
 
-A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
-= GBA 에뮬레이터의 .sav 세이브입니다. 사용 중인 슬롯마다 자금과 각 유닛의 레벨, 경험치, 최대 HP, 능력치를 다룹니다. 중단 저장은 유닛의 사본을 따로 가지므로, 변경을 보려면 챕터를 다시 시작하세요.
 
-Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance
-= 게임 화면: 사용 중인 슬롯마다 자금과 각 유닛의 레벨, 경험치, 최대 HP, 힘 / 마력, 기술, 속도, 행운, 수비, 마방. 슬롯의 체크가 다시 계산됩니다
 
 # Kingdom Hearts Chain of Memories
 Riku 1
@@ -41121,8 +41099,6 @@ If the name or location shows wrong letters, pick the language Windows was set t
 = 이름이나 위치의 글자가 깨져 보이면 저장할 때의 Windows 언어를 선택하세요. 표시만 바뀌며 세이브 파일은 변경되지 않습니다.
 
 # Bloodborne
-A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
-= 복호화된 PS4 세이브(먼저 복호화하세요) 또는 shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 의 shadPS4 세이브. 혈의 유산, 통찰, 레벨, 여섯 가지 능력치, 소지품과 보관함에 있는 소모품과 재료의 수량을 편집합니다. 체력과 스태미나는 표시만 됩니다. 파일에 체크섬이 없습니다. 먼저 게임을 닫고, 온라인으로 플레이하는 PlayStation Network 프로필에 편집한 세이브를 넣지 마세요.
 
 # src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
 Bonfires
@@ -41152,8 +41128,6 @@ Bloodtinge
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = 먼저 게임을 닫으세요. 복호화된 세이브입니다. PS4 파일은 먼저 복호화해야 하며, 아니면 shadPS4 세이브여야 합니다. 실제 PlayStation Network 프로필을 변경하고 온라인에 접속하면 계정이 정지될 수 있습니다.
 
-Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Editing a save on a PlayStation Network profile you play online with can get the account banned
-= 게임 화면: 혈의 유산, 통찰, 레벨, 여섯 가지 능력치, 소지품과 보관함의 소모품 및 재료 수량(체력과 스태미나는 표시만). 복호화된 PS4 세이브 또는 shadPS4 세이브를 엽니다. 파일에 체크섬이 없습니다. 온라인으로 플레이하는 PlayStation Network 프로필의 세이브를 편집하면 계정이 정지될 수 있습니다
 
 Insight
 = 통찰
@@ -42252,8 +42226,6 @@ Opens camaraderie for every soldier shown as "?" in the game's Camaraderie list.
 e.g. fire
 = 예: fire
 
-Items, weapons, armor and accessories you already carry, up to 99 of each.
-= 이미 가지고 있는 아이템, 무기, 방어구, 액세서리이며 각각 최대 99개입니다.
 
 Materia
 = 마테리아
@@ -47772,12 +47744,6 @@ Completed (%)
 savedgames from Steam\\userdata\\<account>\\282070\\remote. Heal, feed and rest your survivors by setting a value to 0, and set how much of each item the shelter holds. Close the game first.
 = Steam\\userdata\\<account>\\282070\\remote의 savedgames. 값을 0으로 바꾸면 생존자의 상처와 질병이 낫고 허기와 피로가 사라집니다. 은신처에 있는 아이템 수량도 정할 수 있습니다. 먼저 게임을 종료하세요.
 
-Survivors
-= 생존자
-
-Wounds
-= 상처
-
 Tiredness
 = 피로
 
@@ -47804,3 +47770,942 @@ Game screen: each survivor's hunger, illness, wounds and tiredness, and how much
 
 Game screen: the dynasty's Swiss bank account, with the treasury, population and year shown
 = 게임 화면: 왕조의 스위스 은행 계좌. 국고, 인구, 연도도 표시됩니다
+
+Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
+= 먼저 게임이나 에뮬레이터를 종료하세요. 체크한 문은 오디세이호에 넣어야 합니다. 왕국의 스토리를 진행시키는 문은 게임에서 직접 모아야 합니다. 이름은 영어로 표시됩니다.
+
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+= Switch 게임의 File1.bin~File5.bin: 코인, 왕국별 파워 문, 의상, 모자, 기념품, 스티커.
+
+Moons collected
+= 모은 파워 문
+
+Power Moons
+= 파워 문
+
+Life-Up Heart
+= 라이프 업 하트
+
+Assist Mode
+= 도우미 모드
+
+Coins collected in all
+= 모은 코인 합계
+
+Jump-Rope Challenge
+= 줄넘기
+
+Beach Volleyball
+= 비치발리볼
+
+Souvenirs
+= 기념품
+
+there is no free slot left
+= 남은 빈 칸이 없습니다
+
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+= 게임 화면: 코인, 라이프 업 하트, 도우미 모드, 미니게임 기록 두 가지, 왕국별 모든 파워 문, 마리오가 가진 의상, 모자, 기념품, 스티커
+
+File1.bin to File5.bin (title id 0100000000010000)
+= File1.bin~File5.bin(타이틀 ID 0100000000010000)
+
+Banana Juice
+= 바나나 주스
+
+Big Switch
+= 큰 스위치
+
+Blue Balloon
+= 파란 풍선
+
+Close the game or emulator first.
+= 먼저 게임이나 에뮬레이터를 종료하세요.
+
+Close the game or emulator first. Abilities you add early can open areas out of order, so keep a copy of the save.
+= 먼저 게임이나 에뮬레이터를 종료하세요. 능력을 일찍 추가하면 지역이 순서와 다르게 열릴 수 있으니 세이브 사본을 보관하세요.
+
+Close the game or emulator first. Hidden Waddle Dees and missions can be changed in stages you have cleared. Names show in English.
+= 먼저 게임이나 에뮬레이터를 종료하세요. 숨은 웨이들 디와 미션은 클리어한 스테이지에서 바꿀 수 있습니다. 이름은 영어로 표시됩니다.
+
+Close the game or emulator first. Names show in English.
+= 먼저 게임이나 에뮬레이터를 종료하세요. 이름은 영어로 표시됩니다.
+
+Copy Abilities
+= 카피 능력
+
+Cranky Kong Barrel
+= 크랭키콩 통
+
+Crash Guard
+= 충돌 방지
+
+Diddy Kong Barrel
+= 디디콩 통
+
+Dixie Kong Barrel
+= 딕시콩 통
+
+Dream Friends
+= 드림 프렌즈
+
+Drifts
+= 드리프트
+
+Figures
+= 피규어
+
+Flower Coins
+= 플라워 코인
+
+Game screen: Banana Coins, balloons and the items from Funky's shop
+= 게임 화면: 바나나 코인, 풍선, 펑키 상점의 아이템
+
+Game screen: Star Coins, Rare Stones, Waddle Dees, cleared stages, Copy Abilities and figures
+= 게임 화면: 스타 코인, 레어 스톤, 웨이들 디, 클리어한 스테이지, 카피 능력, 피규어
+
+Game screen: coins, Flower Coins and the lives of all four players
+= 게임 화면: 코인, 플라워 코인, 플레이어 4명의 목숨
+
+Game screen: energy, missiles and Power Bombs with their maximums, suits, beams, missiles and every other ability, and play time
+= 게임 화면: 에너지, 미사일, 파워 봄과 각 최대치, 슈트, 빔, 미사일과 그 밖의 모든 능력, 플레이 시간
+
+Game screen: for each file the lives, Point Stars, stages with their Big Switches, and Dream Friends
+= 게임 화면: 파일별 목숨, 포인트 스타, 큰 스위치가 있는 스테이지, 드림 프렌즈
+
+Game screen: total coins, drifts, jump boosts and turbos
+= 게임 화면: 총 코인, 드리프트, 점프 액션, 터보 횟수
+
+Green Balloon
+= 초록 풍선
+
+Heart Boost
+= 하트 부스트
+
+Hidden Waddle Dees
+= 숨은 웨이들 디
+
+Jump Boosts
+= 점프 액션
+
+Maximum Power Bombs
+= 파워 봄 최대치
+
+Maximum missiles
+= 미사일 최대치
+
+Mini-Turbos
+= 미니 터보
+
+Missions done
+= 완료한 미션
+
+Player 3
+= 플레이어 3
+
+Player 4
+= 플레이어 4
+
+Point Stars
+= 포인트 스타
+
+Power Bombs
+= 파워 봄
+
+Rare Stones
+= 레어 스톤
+
+Rare piece
+= 레어 피스
+
+Red Balloon
+= 빨간 풍선
+
+Samus
+= 사무스
+
+Squawks
+= 스쿽스
+
+Star Coins
+= 스타 코인
+
+Super Mini-Turbos
+= 슈퍼 미니 터보
+
+Ultra Mini-Turbos
+= 울트라 미니 터보
+
+common.bmssv in a profile folder (title id 010093801237C000)
+= 프로필 폴더의 common.bmssv (타이틀 ID 010093801237C000)
+
+common.bmssv in a profile folder: energy, missiles, Power Bombs, suits, beams and abilities.
+= 프로필 폴더의 common.bmssv: 에너지, 미사일, 파워 봄, 슈트, 빔, 능력.
+
+file0, file1 or file2 (title id 01004D300C5AE000)
+= file0, file1 또는 file2 (타이틀 ID 01004D300C5AE000)
+
+file0, file1 or file2 from the Switch game: Star Coins, Rare Stones, Waddle Dees, Copy Abilities and figures.
+= Switch 게임의 file0, file1 또는 file2: 스타 코인, 레어 스톤, 웨이들 디, 카피 능력, 피규어.
+
+game_data.sav (title id 010015100B514000)
+= game_data.sav (타이틀 ID 010015100B514000)
+
+game_data.sav from the Switch game: coins, Flower Coins and every player's lives.
+= Switch 게임의 game_data.sav: 코인, 플라워 코인, 각 플레이어의 목숨.
+
+save.bin (title id 0100C1F0051B6000)
+= save.bin (타이틀 ID 0100C1F0051B6000)
+
+save.bin from the Switch game: Banana Coins, balloons and the items from Funky's shop.
+= Switch 게임의 save.bin: 바나나 코인, 풍선, 펑키 상점의 아이템.
+
+savedata.dat (title id 01007E3006DDA000)
+= savedata.dat (타이틀 ID 01007E3006DDA000)
+
+savedata.dat from the Switch game: lives, Point Stars, stages and Dream Friends in each of the three files.
+= Switch 게임의 savedata.dat: 세 파일 각각의 목숨, 포인트 스타, 스테이지, 드림 프렌즈.
+
+userdata.dat (title id 0100152000022000)
+= userdata.dat (타이틀 ID 0100152000022000)
+
+userdata.dat from the Switch game: total coins, drifts and turbos.
+= Switch 게임의 userdata.dat: 총 코인, 드리프트, 터보 횟수.
+
+Choose the talisman's second skill before its points
+= 호석의 두 번째 스킬을 먼저 고른 뒤 포인트를 입력하세요
+
+Fills the first stack of each crafting material in the item box to 99, the most one slot holds, for the hunter you played last. Materials you have none of are left alone.
+= 마지막으로 플레이한 헌터의 아이템 박스에서 각 소재의 첫 칸을 한 칸 최대치인 99개로 채웁니다. 없는 소재는 그대로 둡니다.
+
+Forte
+= 특기
+
+G Rank points
+= G급 포인트
+
+Game screen: for every hunter the Hunter Rank, zenny, Wycademy and village points, play time, the item box by name with a Max crafting materials button, talismans with only the skills and points the game can give, and Palico levels
+= 게임 화면: 헌터별 헌터 랭크, 제니, 용력원 포인트와 마을 포인트, 플레이 시간, 이름으로 보는 아이템 박스와 소재 최대 버튼, 게임에서 나올 수 있는 스킬과 포인트만 쓰는 호석, 동반자 레벨
+
+Palicoes
+= 동반자
+
+Points 1
+= 포인트 1
+
+Points 2
+= 포인트 2
+
+The two skills of a talisman must differ
+= 호석의 두 스킬은 서로 달라야 합니다
+
+Village points
+= 마을 포인트
+
+Wycademy points
+= 용력원 포인트
+
+system (title id 0100770008DD8000)
+= system (타이틀 ID 0100770008DD8000)
+
+system from the Switch game: zenny, Hunter Rank, points, the item box, talismans and Palicoes of every hunter.
+= Switch 게임의 system: 헌터별 제니, 헌터 랭크, 포인트, 아이템 박스, 호석, 동반자.
+
+{0} takes {1} to {2} points on this talisman
+= 이 호석에서 {0}은(는) {1}~{2}포인트까지 가능합니다
+
+A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.
+= .sav, .dsv 또는 .duc 파일. 사용 중인 슬롯마다 패널이 있고 목록에도 열이 있습니다.
+
+An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.
+= 에뮬레이터의 .sav 파일. 사용 중인 슬롯마다 패널이 있고 목록에도 열이 있습니다.
+
+Abilities and warps
+= 능력과 워프
+
+Arm Left
+= 왼팔
+
+Arm Right
+= 오른팔
+
+Back
+= 등
+
+Books, relics and whips
+= 마도서, 유물, 채찍
+
+Bullet Soul
+= 불릿 소울
+
+Cards, magic items and warps
+= 카드, 매직 아이템, 워프
+
+Charlotte
+= 샬럿
+
+DSS Action
+= DSS 액션
+
+DSS Attribute
+= DSS 속성
+
+Enchant Soul
+= 인챈트 소울
+
+Enchanted Soul
+= 인챈트 소울
+
+Europe
+= 유럽
+
+Game screen: Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, with the level, stats, gold, equipment, items, souls, cards and relics of every slot in each region
+= 게임 화면: Circle of the Moon, Harmony of Dissonance, Aria of Sorrow. 지역별 모든 슬롯의 레벨, 능력치, 골드, 장비, 아이템, 소울, 카드, 유물
+
+Game screen: Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, with the level, gold, equipment, items, souls, skills, glyphs and relics of every slot in each region
+= 게임 화면: Dawn of Sorrow, Portrait of Ruin, Order of Ecclesia. 지역별 모든 슬롯의 레벨, 골드, 장비, 아이템, 소울, 스킬, 글리프, 유물
+
+Game screen: the level, gold, equipment, items, abilities and unlocks of every save slot
+= 게임 화면: 모든 저장 슬롯의 레벨, 골드, 장비, 아이템, 능력, 해금 요소
+
+Glyph Union
+= 글리프 유니온
+
+Glyphs and relics
+= 글리프와 유물
+
+Guardian Soul
+= 가디언 소울
+
+Japan
+= 일본
+
+Jonathan
+= 조나단
+
+Korea
+= 한국
+
+Max Hearts
+= 최대 하트
+
+Skills and relics
+= 스킬과 유물
+
+Sub
+= 서브
+
+The PC save of the collection. Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, each with its slots for every region you have played.
+= 컬렉션의 PC 저장 파일. Circle of the Moon, Harmony of Dissonance, Aria of Sorrow의 플레이한 지역별 슬롯을 보여 줍니다.
+
+The PC save of the collection. Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, each with its slots for every region you have played.
+= 컬렉션의 PC 저장 파일. Dawn of Sorrow, Portrait of Ruin, Order of Ecclesia의 플레이한 지역별 슬롯을 보여 줍니다.
+
+The emulator's save folder: melonDS keeps <ROM name>.sav next to the ROM, DeSmuME keeps <ROM name>.dsv in its Battery folder
+= 에뮬레이터의 저장 폴더: melonDS는 <ROM name>.sav를 ROM 옆에, DeSmuME는 <ROM name>.dsv를 Battery 폴더에 둡니다
+
+USA
+= 미국
+
+Whip
+= 채찍
+
+the collection's save file (about 1.6 MB)
+= 컬렉션의 저장 파일 (약 1.6 MB)
+
+the collection's save file (about 4.6 MB)
+= 컬렉션의 저장 파일 (약 4.6 MB)
+
+A .gci file from Dolphin or a memory card. Funds, bonus experience, characters, equipment and the convoy of each slot.
+= Dolphin 또는 메모리 카드의 .gci 파일. 각 슬롯의 자금, 보너스 경험치, 캐릭터, 장비, 수송대.
+
+An emulator's .sav file. Funds, characters, equipment and Merlinus's stock of each slot in use.
+= 에뮬레이터의 .sav 파일. 사용 중인 각 슬롯의 자금, 캐릭터, 장비, 메를리누스의 보관품.
+
+Merlinus's stock
+= 메를리누스의 보관품
+
+Accessory effect
+= 액세서리 효과
+
+Body effect
+= 몸통 효과
+
+Feet effect
+= 발 효과
+
+Weapon effect
+= 무기 효과
+
+Effect
+= 효과
+
+Chocobos
+= 초코보
+
+Color
+= 색
+
+Fixed level-ups
+= 고정 성장
+
+GP
+= GP
+
+Limit breaks
+= 리미트 브레이크
+
+Max speed
+= 최고 속도
+
+Max sprint speed
+= 최고 질주 속도
+
+Sprint speed
+= 질주 속도
+
+Stable {0}
+= 우리 {0}
+
+Party equipment
+= 동료 장비
+
+Party skills
+= 동료 스킬
+
+Persona 3 and Persona 3 FES from a PlayStation 2 memory card. The Journey and The Answer both open.
+= PlayStation 2 메모리 카드의 페르소나 3와 페르소나 3 FES. The Journey와 The Answer 모두 열립니다.
+
+Persona skills
+= 페르소나 스킬
+
+Reversed
+= 리버스
+
+Stat gains
+= 능력치 성장
+
+This file has a suspended chapter, which keeps its own copy. Start the chapter again to see what you changed.
+= 이 파일에는 중단된 장이 있으며 별도의 사본을 보관합니다. 변경 사항을 보려면 장을 다시 시작하세요.
+
+Up to 99 of each. Give something a count to put it in the bag.
+= 각각 99개까지. 개수를 입력하면 가방에 들어갑니다.
+
+Weapon experience
+= 무기 경험치
+
+Game screen: for each used slot the funds, bonus experience, every character's level, stat gains, weapon experience and equipment, and the convoy
+= 게임 화면: 사용 중인 각 슬롯의 자금, 보너스 경험치, 각 캐릭터의 레벨, 능력치 성장, 무기 경험치, 장비, 수송대
+
+Game screen: for each used slot the funds, every unit's level, experience, stats, weapon experience and equipment, and Merlinus's stock
+= 게임 화면: 사용 중인 각 슬롯의 자금, 각 유닛의 레벨, 경험치, 능력치, 무기 경험치, 장비, 메를리누스의 보관품
+
+Game screen: gil, GP and play time, every character's level, stats, equipment, materia and limit breaks, items, materia and the chocobo stables
+= 게임 화면: 길, GP, 플레이 시간, 각 캐릭터의 레벨, 능력치, 장비, 마테리아, 리미트 브레이크, 아이템, 마테리아, 초코보 우리
+
+Game screen: gil, records, every item by name, and each character's level, experience, HP, MP, stats and ability AP
+= 게임 화면: 길, 기록, 이름이 표시된 모든 아이템, 각 캐릭터의 레벨, 경험치, HP, MP, 능력치, 어빌리티 AP
+
+Game screen: yen, level, social stats, Social Links, the party, Personas with their skills, items and equipment; Persona 3 FES and The Answer too
+= 게임 화면: 엔, 레벨, 인간 파라미터, 커뮤, 동료, 페르소나와 스킬, 아이템, 장비. 페르소나 3 FES와 The Answer도 지원
+
+Weapon 1
+= 무기 1
+
+Weapon 2
+= 무기 2
+
+Weapon 3
+= 무기 3
+
+Weapon 4
+= 무기 4
+
+Weapon 1 uses
+= 무기 1 사용 횟수
+
+Weapon 2 uses
+= 무기 2 사용 횟수
+
+Weapon 3 uses
+= 무기 3 사용 횟수
+
+Weapon 4 uses
+= 무기 4 사용 횟수
+
+Item 1 uses
+= 아이템 1 사용 횟수
+
+Item 2 uses
+= 아이템 2 사용 횟수
+
+Item 3 uses
+= 아이템 3 사용 횟수
+
+Item 4 uses
+= 아이템 4 사용 횟수
+
+Item 5 uses
+= 아이템 5 사용 횟수
+
+Anima
+= 이
+
+Main character
+= 주인공
+
+A decrypted PS4 save, or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Close the game first, and keep an edited save off a PlayStation Network profile you play online with.
+= 복호화한 PS4 세이브 또는 shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005의 shadPS4 세이브. 메아리, 능력치, 무기 레벨, 아이템, 재료. 먼저 게임을 종료하고, 편집한 세이브를 온라인으로 플레이하는 PlayStation Network 프로필에서 쓰지 마세요.
+
+An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.
+= 에뮬레이터의 .sav 파일. 최신 세이브의 코인, 포인트, 사령관, 맵, 캠페인 랭크, War Room 기록.
+
+Game screen: coins, points, COs, maps, campaign ranks and War Room records of the newest save
+= 게임 화면: 최신 세이브의 코인, 포인트, 사령관, 맵, 캠페인 랭크, War Room 기록
+
+Game screen: blood echoes, insight, level, attributes, weapon levels, and items and materials to add or change in your inventory and storage. Opens a decrypted PS4 save or a shadPS4 save. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= 게임 화면: 피의 메아리, 통찰, 레벨, 능력치, 무기 레벨, 소지품과 보관함에 추가하거나 바꿀 수 있는 아이템과 재료. 복호화한 PS4 세이브나 shadPS4 세이브를 엽니다. 온라인으로 플레이하는 PlayStation Network 프로필의 세이브를 편집하면 계정이 정지될 수 있습니다
+
+Advance Campaign
+= Advance 캠페인
+
+Advance Campaign ranks
+= Advance 캠페인 랭크
+
+Campaign ranks
+= 캠페인 랭크
+
+CO
+= 사령관
+
+Maps
+= 맵
+
+War Room records
+= War Room 기록
+
+Kept in
+= 보관 위치
+
+Stored items
+= 보관 중인 아이템
+
+Stored materials
+= 보관 중인 재료
+
+A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.
+= 복호화한 Switch의 system_data.bin. 파이터, 골드, 티켓, 해머, 과자, SP, 스피릿 보드 아이템.
+
+Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
+= 게임 화면: 파이터, 골드, 티켓, 해머, 과자, SP, 스피릿 보드 아이템
+
+A GameCube memory card save (.gci). An amount of 65535 never runs out.
+= 게임큐브 메모리 카드 세이브(.gci)입니다. 수량이 65535이면 줄지 않습니다.
+
+A GameCube memory card save (.gci). An item set to 0 leaves the bag, and any other item can be added.
+= 게임큐브 메모리 카드 세이브(.gci)입니다. 0으로 설정한 아이템은 가방에서 사라지고, 다른 아이템은 무엇이든 추가할 수 있습니다.
+
+Abirik Chams given
+= 준 아비릭 참
+
+Aika
+= 아이카
+
+Amy
+= 에이미
+
+An emulator's save file.
+= 에뮬레이터 세이브 파일입니다.
+
+An emulator's save file. Every slot in use has its own column.
+= 에뮬레이터 세이브 파일입니다. 사용 중인 슬롯마다 열이 하나씩 있습니다.
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists.
+= 에뮬레이터 세이브 파일입니다. 사용 중인 슬롯마다 패널이 있고 목록에 열이 있습니다.
+
+Bear Coins
+= 베어 코인
+
+Billy: health
+= 빌리: 체력
+
+Billy: outfit
+= 빌리: 의상
+
+Bonus Coins
+= 보너스 코인
+
+Bonus rooms
+= 보너스 방
+
+Cannon 1
+= 대포 1
+
+Cannon 2
+= 대포 2
+
+Cannon 3
+= 대포 3
+
+Cannon 4
+= 대포 4
+
+Cannon 5
+= 대포 5
+
+Chams given
+= 준 참
+
+Chao
+= 차오
+
+Chao garden rings
+= 차오 가든 링
+
+Chaos Angel
+= 카오스 엔젤
+
+Chaos Emeralds
+= 카오스 에메랄드
+
+Checkpoint course
+= 체크포인트 코스
+
+Cleared levels
+= 클리어한 레벨
+
+Cupil's form
+= 큐필의 형태
+
+Current course
+= 현재 코스
+
+Cyber Track
+= 사이버 트랙
+
+DK Coins
+= DK 코인
+
+Drachma
+= 드라크마
+
+Enrique
+= 엔리케
+
+Fina
+= 파이나
+
+Final boss defeated
+= 최종 보스 처치
+
+Final boss seen
+= 최종 보스 만남
+
+Flagman D.D high score
+= Flagman D.D 최고 점수
+
+Game screen: DK Coins, Bear Coins and Bonus Coins for every slot
+= 게임 화면: 슬롯별 DK 코인, 베어 코인, 보너스 코인
+
+Game screen: Kremkoins, bonus rooms and Hero's Coins for every slot, with the completion rate counted again
+= 게임 화면: 슬롯별 크렘코인, 보너스 방, 영웅의 코인. 달성률은 다시 계산합니다
+
+Game screen: cleared acts and medals, Chao, special keys, unlocks and versus records
+= 게임 화면: 클리어한 액트와 메달, 차오, 스페셜 키, 해금, 대전 기록
+
+Game screen: coins, power-ups, all 100 treasures and the musical coins
+= 게임 화면: 코인, 파워업, 보물 100개, 음악 코인
+
+Game screen: each character's zone, the Chaos Emeralds, versus records and Chao garden rings
+= 게임 화면: 캐릭터별 존, 카오스 에메랄드, 대전 기록, 차오 가든 링
+
+Game screen: every door, switch and cleared level of all three slots
+= 게임 화면: 세 슬롯의 모든 문, 스위치, 클리어한 레벨
+
+Game screen: finished levels, bonus rooms and the place on the map for every slot and player, with the completion rate counted again
+= 게임 화면: 슬롯과 플레이어별로 끝낸 레벨, 보너스 방, 지도 위치. 달성률은 다시 계산합니다
+
+Game screen: gold, all six characters with their stats, spells, super moves and equipment, the ship, the crew, discoveries, and every item, weapon and ship part you carry
+= 게임 화면: 골드, 여섯 캐릭터의 능력치와 마법, 필살기, 장비, 배, 선원, 발견물, 지닌 모든 아이템과 무기, 배 부품
+
+Game screen: health, outfits, items and ammo of both characters, difficulty, unlocked extras, maps and files
+= 게임 화면: 두 캐릭터의 체력, 의상, 아이템, 탄약, 난이도, 해금한 특전, 지도, 파일
+
+Game screen: health, rupees, items and their levels, key items, instruments, dungeon items and photos of every save slot, in the original and DX
+= 게임 화면: 슬롯별 하트, 루피, 아이템과 레벨, 중요 아이템, 악기, 던전 아이템, 사진. 오리지널과 DX
+
+Game screen: lives, hearts, hats, courses and treasures of all three slots
+= 게임 화면: 세 슬롯의 목숨, 하트, 모자, 코스, 보물
+
+Game screen: money, medals, minigame scores, difficulty, and the jewel pieces, CDs and Keyzers of both slots
+= 게임 화면: 돈, 메달, 미니게임 점수, 난이도, 두 슬롯의 보석 조각, CD, 키저
+
+Game screen: stage coins, opened and cleared levels, treasures and picture panels
+= 게임 화면: 스테이지 코인, 열린 레벨과 클리어한 레벨, 보물, 그림 패널
+
+Game screen: unlocked characters and modes, each character's Chaos Emeralds, versus records and Chao garden rings
+= 게임 화면: 해금한 캐릭터와 모드, 캐릭터별 카오스 에메랄드, 대전 기록, 차오 가든 링
+
+Gilder
+= 길더
+
+Hero's Coins
+= 영웅의 코인
+
+Knuckles
+= 너클즈
+
+Kremkoins
+= 크렘코인
+
+Musical coins
+= 음악 코인
+
+Newest power-up
+= 최신 파워업
+
+Ocean Base
+= 오션 베이스
+
+Photos
+= 사진
+
+Picture panels
+= 그림 패널
+
+Power-up
+= 파워업
+
+Rebecca: health
+= 레베카: 체력
+
+Rebecca: outfit
+= 레베카: 의상
+
+Recruited
+= 영입함
+
+Rewards
+= 보상
+
+Route 99
+= 루트 99
+
+Ship accessories
+= 배 액세서리
+
+Ship items
+= 배 아이템
+
+Ship weapons
+= 배 무기
+
+Slot 1: Player 2
+= 슬롯 1: 플레이어 2
+
+Slot 2: Player 2
+= 슬롯 2: 플레이어 2
+
+Slot 3: Player 2
+= 슬롯 3: 플레이어 2
+
+Sonic
+= 소닉
+
+Special keys
+= 스페셜 키
+
+Stage coins
+= 스테이지 코인
+
+Sunset Hill
+= 선셋 힐
+
+Super Hard Mode
+= 슈퍼 하드 모드
+
+Super moves
+= 필살기
+
+Tails
+= 테일즈
+
+The Wario Hop
+= 와리오 호퍼
+
+The emulator's save folder: Mesen keeps <ROM name>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
+= 에뮬레이터의 세이브 폴더: Mesen은 <ROM 이름>.sav를 Saves\\에, FCEUX는 sav\\에, RetroArch는 saves\\에 저장합니다
+
+Thefts
+= 절도 횟수
+
+Time Attack enabled
+= 타임 어택 해금
+
+Total draws
+= 총 무승부
+
+Total losses
+= 총 패배
+
+Total wins
+= 총 승리
+
+Toy Kingdom
+= 토이 킹덤
+
+Twinkle Snow
+= 트윙클 스노우
+
+Unlocked levels
+= 열린 레벨
+
+VS records
+= 대전 기록
+
+Value of fish caught
+= 잡은 물고기 가치
+
+Vyse
+= 바이스
+
+Wario's Homerun Derby
+= 와리오의 홈런 더비
+
+Wario's Roulette
+= 와리오의 룰렛
+
+Assist trophies
+= 어시스트 피규어
+
+Boards
+= 보드 맵
+
+Coaster coins
+= 코스터 코인
+
+Coaster lives
+= 코스터 남은 목숨
+
+Coin matches
+= 코인제 대전
+
+DK
+= 동키
+
+Fighters in versus matches
+= 대전에 참가한 파이터 수
+
+Game screen: coins, wins on every board, Bowser Land, every mini-game and the Mini-Game Coaster
+= 게임 화면: 코인, 보드별 승리 수, 쿠파 랜드, 모든 미니게임, 미니게임 코스터
+
+Game screen: gold, the squad, every character's stats, items and spells for all three slots
+= 게임 화면: 세 슬롯의 골드, 출전 부대, 모든 캐릭터의 능력치, 아이템, 마법
+
+Game screen: hidden fighters and stages, 544 trophies, 699 stickers, songs, the challenge walls, coins and records
+= 게임 화면: 숨겨진 파이터와 스테이지, 피규어 544종, 스티커 699종, 음악, 도전 과제 벽, 코인, 기록
+
+Game screen: stars, coins, boards, shop items, every mini-game and Mini-Game Island
+= 게임 화면: 스타, 코인, 보드 맵, 상점 아이템, 모든 미니게임, 미니게임 아일랜드
+
+Golden Hammers
+= 골든 해머
+
+Island coins
+= 아일랜드 코인
+
+Island lives
+= 아일랜드 남은 목숨
+
+Masterpieces
+= 명작 체험판
+
+Matches reset
+= 리셋한 대전
+
+Matches watched
+= 관전한 대전
+
+Mini-Game Coaster
+= 미니게임 코스터
+
+Mini-Game Island
+= 미니게임 아일랜드
+
+Mini-games
+= 미니게임
+
+Modes
+= 모드
+
+Movies
+= 무비
+
+Other matches
+= 기타 대전
+
+Peach
+= 피치
+
+Self-destructs
+= 자멸
+
+Shop items
+= 상점 아이템
+
+Stage parts
+= 스테이지 파츠
+
+Stars won
+= 획득한 스타
+
+Stock matches
+= 스톡제 대전
+
+The autosv0.bin file of a Wii save, as copied off the console or out of an emulator.
+= 본체나 에뮬레이터에서 복사한 Wii 세이브의 autosv0.bin 파일입니다.
+
+The battery save of the Genesis game. The squad holds up to twelve characters.
+= 메가 드라이브 게임의 배터리 세이브입니다. 출전 부대는 최대 12명입니다.
+
+The squad has room for twelve. Send someone to the reserve first.
+= 출전 부대는 12명까지입니다. 먼저 누군가를 대기로 보내세요.
+
+Time matches
+= 타임제 대전
+
+Times turned on
+= 실행 횟수
+
+Wario
+= 와리오
+
+Yoshi
+= 요시
+
+Slot 1: items and magic
+= 슬롯 1: 아이템과 마법
+
+Slot 2: items and magic
+= 슬롯 2: 아이템과 마법
+
+Slot 3: items and magic
+= 슬롯 3: 아이템과 마법
+
+The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= 에뮬레이터의 세이브 폴더: BlastEm은 게임별 폴더, Kega Fusion은 ROM 옆이나 배터리 RAM 폴더, RetroArch는 saves\\ 에 저장합니다
+
+This amount has to be a multiple of 10.
+= 이 값은 10의 배수여야 합니다.
+
+Game screen: how many of each of the 228 cards you own, the Master Medals and the Challenge Machine
+= 게임 화면: 카드 228종의 보유 매수, 마스터 메달, 챌린지 머신
+
+The save of the Game Boy Color game. Choose Continue from Diary to load the changes.
+= 게임보이 컬러 게임의 세이브입니다. 변경 내용을 불러오려면 Continue from Diary를 선택하세요.
+
+Bosses and T.T.
+= 보스와 T.T.
+
+Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
+= 게임 화면: 세 슬롯의 레이스, 은화, 보스, 트로피, 열쇠와 드럼스틱, T.T., 어드벤처 투
