@@ -747,6 +747,68 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# src/game_ui/darkest.rs
+
+A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
+= 在这里添加的饰品是新的，庄园里的饰品不变。有些饰品只有一种职业能佩戴。
+
+Add a disease
+= 添加疾病
+
+Add a negative quirk
+= 添加负面怪癖
+
+Add a positive quirk
+= 添加正面怪癖
+
+Add a trinket
+= 添加饰品
+
+Clear all stress
+= 清除所有压力
+
+Cure all diseases
+= 治愈所有疾病
+
+Diseases
+= 疾病
+
+Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
+= 游戏界面：庄园（金币、半身像、肖像、地契、纹章、蓝图、碎片），按名称添加和移除饰品，以及英雄名册：每位英雄的名字、等级、决心经验、压力、生命值、武器和护甲等级、怪癖和疾病（添加、移除、固定）与佩戴的饰品。打开 persist.estate.json 或 persist.roster.json；存档的其他文件在“数值”中显示
+
+Hero details
+= 英雄详情
+
+Hero {0}
+= 英雄 {0}
+
+Negative
+= 负面
+
+Positive
+= 正面
+
+Remove all negative quirks
+= 移除所有负面怪癖
+
+Removes every disease from every hero, bar the Crimson Curse.
+= 移除所有英雄的疾病，猩红诅咒除外。
+
+Removes every negative quirk from every hero, locked in or not.
+= 移除所有英雄的负面怪癖，无论是否固定。
+
+Sets the stress of every hero in the roster to 0.
+= 将名册中所有英雄的压力设为 0。
+
+Trinket
+= 饰品
+
+Trinkets worn by heroes are kept with the heroes, in the roster file. Some can only be worn by one class.
+= 英雄佩戴的饰品和英雄一起存在名册文件 persist.roster.json 中。有些饰品只有一种职业能佩戴。
+
+{0} in the estate's keeping
+= 庄园中有 {0} 件
+
 # # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
@@ -3305,9 +3367,6 @@ None match.
 
 None of these codes name “{0}”; they may be for another file in the save folder.
 = 这些代码都不是针对“{0}”的；它们可能属于存档文件夹中的其他文件。
-
-None.
-= 无。
 
 Note: {0}
 = 备注：{0}
@@ -18703,9 +18762,6 @@ yes
 {0} (start)
 = {0}（起点）
 
-{0} (upgrade level)
-= {0}（升级等级）
-
 {0} ({1} tiles)
 = {0}（{1} 格）
 
@@ -29439,9 +29495,6 @@ Game screen: the difficulty, each officer's playable flag, life, Musou, attack, 
 
 Game screen: the driver's health, food, water and sleep, the distance driven and the world time, from the .tlds save (a .NET BinaryFormatter file, read and written in place). Checked on a public save
 = 游戏界面：来自 .tlds 存档（一个 .NET BinaryFormatter 文件，就地读写）的司机的生命值、食物、水和睡眠、行驶距离和世界时间。已在公开存档上检查
-
-Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards) how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
-= 游戏界面：庄园（金币、半身像、肖像、地契、纹章、蓝图、碎片）、其持有的每种饰品和庄园物品的数量，以及名册（每位英雄的 resolve XP、压力、HP、武器和护甲等级、技能升级等级），就地修改。请打开 persist.estate.json 或 persist.roster.json；个人资料的其他文件显示在“数值”中
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = 游戏界面：全部解锁开关、VS 和声音选项、每个杯赛的大奖赛进度、在每个级别中使用全部三十台机体赢得的杯赛、全部二十四条赛道的计时赛成绩（前五名和最佳圈速）以及 Death Race 时间。保存时会重新生成每个区块的校验和；模拟器的 .sra 和 .srm 存档无论字序是否交换均可打开。已在公开存档上检查
