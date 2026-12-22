@@ -57,6 +57,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [ffxii-save-editor (Final Fantasy XII The Zodiac Age save layout, encryption and names)](https://github.com/mercurialuke/ffxii-save-editor) | mercurialuke | MIT |
 | [ff12tza-utils (Final Fantasy XII The Zodiac Age item, gambit and license names)](https://github.com/LuminaSapphira/ff12tza-utils) | LuminaSapphira | MIT |
 | [ff9SaveLib (Final Fantasy IX save field order, used to place the item list and party records)](https://github.com/EuanFH/ff9SaveLib) | EuanFH | GPL-3.0 |
+| [y0-cli-save (Yakuza 0 item ids, names, limits and places in the save, and the hostess list)](https://github.com/apocalyptech/y0-cli-save) | CJ Kucera (apocalyptech) | BSD-3-Clause |
 | [Memoria (Final Fantasy IX item and ability names and ability costs)](https://github.com/Albeoris/Memoria) | Albeoris and contributors | MIT |
 | [game-tools-collection (Octopath Traveler and Octopath Traveler II item ids, kinds, names and the 99 stack limit; equipment slots, job and support skill names and ids)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Final Fantasy VII item and materia names; its test save used for checks only, not included)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
@@ -243,6 +244,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Ys8SaveEditor (Ys VIII item ids, names and kinds, used for `src/fmt/ys8_items.rs`)](https://github.com/hsuanpai/Ys8SaveEditor) | hsuanpai | facts only (ids and names), credited |
 | [Yggdrasil modding resource (Dragon Quest XI S item ids and names, used for `src/fmt/dq11_items.rs`)](https://sites.google.com/view/dqxi-commands) | Yggdrasil contributors | facts only (ids and names), credited |
 | [Yakuza-Like-A-Dragon-Save-Editor (Yakuza: Like a Dragon item numbers and names, party order)](https://github.com/zXIJz999/Yakuza-Like-A-Dragon-Save-Editor) | zXIJz999 | facts only (ids and names), credited |
+| [XBDE Save Editor (Xenoblade Chronicles: Definitive Edition layout, limits, ids and names)](https://github.com/jinghaihan/xbde-save-editor) | Jing Haihan | MIT |
 | [XC2SaveNETThingy (Xenoblade Chronicles 2 save layout: gold, drivers, item box)](https://github.com/damysteryman/XC2SaveNETThingy) | damysteryman | facts only (offsets), credited |
 | [Xenoblade Data (Xenoblade Chronicles 2 item names, limits and idea levels)](https://xenobladedata.github.io/) | xenobladedata contributors | facts only (names and numbers), credited |
 | [Xenoblade Data (Xenoblade Chronicles 3 item, gem, class and character names, class points)](https://xenobladedata.github.io/) | xenobladedata contributors | facts only (names and numbers), credited |
@@ -280,6 +282,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [FileDBReader (Anno FileDB / BBDom layout; facts, no code)](https://github.com/anno-mods/FileDBReader) | anno-mods | facts only (no licence file; no code used) |
 | [RDAExplorer (Anno RDA 2.2 archive layout; facts, no code)](https://github.com/lysannschlegel/RDAExplorer) | lysannschlegel | facts only (no licence file; no code used) |
 | [astroneer-save (Astroneer container: magic, sizes and the 4 KiB zlib window; facts, no code)](https://github.com/NotFabii/astroneer-save-editor) | NotFabii | MIT |
+| [astroneer-viewer (Astroneer level layout)](https://github.com/dcversus/astroneer-viewer) | dcversus | GPL-3.0 |
 | [satisfactory-file-parser (Satisfactory save chunk layout, levels, object headers and property tags; facts, no code)](https://github.com/etothepii4/satisfactory-file-parser) | etothepii4 | MIT |
 | [SatisfactoryTools (Satisfactory item names, stack sizes, fluid and radioactive flags; facts from its game data, no code or images)](https://github.com/greeny/SatisfactoryTools) | greeny | MIT |
 | [civ7-save-editor (Civilization VII container; facts, no code)](https://github.com/iqqmuT/civ7-save-editor) and [civ7-save-parser (Civilization VII header chunks, markers and player slots; sample saves used for checking, not included)](https://github.com/pydt/civ7-save-parser) | Tuomas Jaakola; Mike Rosack and playyourdamnturn.com | MIT |
@@ -289,11 +292,16 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [wl3 (Wasteland 3 save re-packing: header sizes; facts, no code)](https://github.com/xeus2001/wl3) | xeus2001 | MIT |
 | [w3se (Wasteland 3 save paths for money, attributes and items)](https://github.com/stolinator/w3se) | stolinator | facts only (file layouts, ids and names), credited |
 | [wasteland-3-save-editor (Wasteland 3 skill numbers)](https://github.com/consolelogreece/wasteland-3-save-editor) | R | MIT |
-| [CO-E33 Save Editor (Clair Obscur: Expedition 33 attribute order)](https://github.com/Infarctus/CO-E33_Save_editor) | Infarctus | GPL-3.0 |
+| [CO-E33 Save Editor (Clair Obscur: Expedition 33 attribute order, ids and names)](https://github.com/Infarctus/CO-E33_Save_editor) | Infarctus | GPL-3.0 |
 | [LibLZF (the LZF stream format; the editor has its own implementation)](http://software.schmorp.de/pkg/liblzf.html) | Marc Alexander Lehmann | facts only (format), credited |
 | [Nautilus (Subnautica item class ids)](https://github.com/SubnauticaModding/Nautilus) | Subnautica Modding | GPL-3.0; ids only |
 | [Subnautica_Autosplitter (Subnautica blueprint numbers)](https://github.com/Sprinter31/Subnautica_Autosplitter) | Sprinter31 | facts only (ids), credited |
 | [stardew-save-editor (Stardew Valley 1.6 item ids, names, prices and weapon values; facts, no code or texts)](https://github.com/colecrouter/stardew-save-editor) | Cole Crouter and contributors | MIT |
+| [SaveRepair (Dyson Sphere Program save layout)](https://github.com/tripleInt/SaveRepair) | tripleInt | MIT |
+| [dsvfile (Dyson Sphere Program storage layout and item names)](https://github.com/phoenixx-666/dsvfile) | phoenixx-666 | MIT |
+| [dsp2b (Dyson Sphere Program item ids and stack sizes)](https://github.com/dsp2b/dsp2b) | dsp2b contributors | GPL-3.0 |
+| [enshrouded-game-editor (Enshrouded character file layout)](https://github.com/tremtyachiysr-boop/enshrouded-game-editor) | SergeiRomanovi4 | MIT |
+| [Enshrouded-Save-Editor (Enshrouded item and skill names, ids and stack sizes)](https://github.com/nicolasferreiraxn/Enshrouded-Save-Editor) | Nicolas Ferreira | MIT |
 | [valheim-fch-editor (Valheim character layout, skill ids)](https://github.com/cquaid/valheim-fch-editor) | cQuaid | MIT |
 | [Terraria Wiki (which items are crafting materials, and their stack sizes)](https://terraria.wiki.gg/) | Terraria Wiki contributors | facts only (item ids, types and stack sizes), credited |
 | [Valheim Wiki (material prefab names and stack sizes)](https://valheim.fandom.com/) | Valheim Wiki contributors | facts only (ids and stack sizes), credited |
@@ -353,6 +361,8 @@ Copyright notices of the projects above whose code or tables were used:
 - Elden Ring Nightreign save editor (relic, effect and effect pool tables): Copyright (c) 2024 Ahmed. Licensed under MIT.
 - er-save-manager 1.7.0 (Dark Souls and Dark Souls III carry limits, durabilities and event flags): Copyright (c) 2026 Hapfel. Licensed under MIT.
 - Dark Souls Remastered and Sekiro save editors (item tables): alfizari. Licensed under Apache-2.0.
+- XBDE Save Editor (Xenoblade Chronicles: Definitive Edition layout, limits, ids and names): Copyright (c) 2026 Jing Haihan. Licensed under MIT.
+- y0-cli-save (Yakuza 0 item ids, names, limits and places in the save, and the hostess list): Copyright (c) 2021 CJ Kucera. Licensed under BSD-3-Clause.
 - Nioh 2 save editor (item and effect names): alfizari. Licensed under Apache-2.0.
 - EldenRing-SaveForge (Elden Ring carry and storage limits, weapon and Ash of War data, bell bearing flags): oisis. Licensed under GPL-3.0.
 - ER-Save-Editor (Elden Ring item names): ClayAmore. Licensed under Apache-2.0.
@@ -404,6 +414,11 @@ Copyright notices of the projects above whose code or tables were used:
 - savegame-editors (Super Smash Bros. Ultimate, Mario Kart 7, Super Kirby Clash save offsets; Breath of the Wild and Tears of the Kingdom hashes, item ids and names): Copyright (c) 2017-2023 Marc Robledo. Licensed under MIT.
 - game-tools-collection (PlayStation save layouts, ids and names: Castlevania: Symphony of the Night, Final Fantasy VIII, Final Fantasy Tactics, Chrono Cross, Resident Evil, Crash Bandicoot, Crash Team Racing, Gran Turismo (including garage car and colour names), Kingdom Hearts, Kingdom Hearts II, .hack / Infection, Mutation, Outbreak and Quarantine, Devil May Cry, Dragon Quest VIII, Grandia II, The Bouncer, Dead or Alive 2, Dragon Ball Z: Budokai Tenkaichi 2, Shin Megami Tensei: Lucifer's Call, Grandia, Kagero: Deception II, Rayman, Silent Hill, Tekken, Tekken 2, Tekken 3, Tony Hawk's Skateboarding): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - LSLib (Larian LSPK package, LSF resource and Osiris story layouts, ported): Copyright (c) Norbyte. Licensed under MIT.
+- enshrouded-game-editor (Enshrouded character file layout): Copyright (c) 2026 SergeiRomanovi4. Licensed under MIT.
+- Enshrouded-Save-Editor (Enshrouded item and skill names, ids and stack sizes): Copyright (c) 2026 Nicolas Ferreira. Licensed under MIT.
+- astroneer-viewer (Astroneer level layout): Copyright (c) 2026 dcversus. Licensed under GPL-3.0.
+- SaveRepair (Dyson Sphere Program save layout): Copyright (c) 2026 SaveRepair contributors. Licensed under MIT.
+- dsvfile (Dyson Sphere Program storage layout and item names): Copyright (c) 2021 phoenixx-666. Licensed under MIT.
 - valheim-fch-editor (Valheim character layout, skill ids): Copyright (c) 2021 cQuaid. Licensed under MIT.
 - hades-save-editor (Hades and Hades II names and the limits Hades II checks): Copyright (c) 2024-2026 Dospacite. Licensed under MIT.
 - obababot (Golden Sun save layout; item, class and Djinn name tables): Copyright (c) 2020 Dyrati. Licensed under MIT.

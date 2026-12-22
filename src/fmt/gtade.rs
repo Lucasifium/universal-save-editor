@@ -639,8 +639,10 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             let mut choices = vec![("None".to_string(), 0)];
             choices.extend(weapons(s.game).iter().filter(|w| w.2 == i).map(|w| (w.1.to_string(), u64::from(w.0))));
             b.pick(&["Weapons", slot, "Weapon"], at, Kind::U32, &choices);
+            b.moves(&["Weapons", slot, "Weapon"]);
             if weapons(s.game).iter().any(|w| w.2 == i && w.4 > 0) {
                 b.ranged(&["Weapons", slot, "Ammo"], at + 12, Kind::I32, 0, 99_999);
+                b.follows(&["Weapons", slot, "Ammo"]);
             }
         }
     }
@@ -667,11 +669,13 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             ] {
                 b.ranged(&["Statistics", name], st + at, Kind::I32, 0, hi);
             }
+            b.follows(&["Statistics", "Progress made"]);
             let rampages = (1..=20).filter(|n| s.var(&format!("RAMPAGE_{n:02}_FLAG")).and_then(|at| u32_at(d, at)).is_some_and(|v| v != 0)).count();
             b.info(&["Statistics", "Rampages passed"], format!("{rampages} / 20"));
             for n in 1..=JUMPS {
                 if let Some(at) = s.var(&format!("FLAG_USJ{n}_PASSED")) {
                     b.field(&["Jumps", &format!("Jump {n}"), "Done"], at, Kind::B32);
+                    b.moves(&["Jumps", &format!("Jump {n}"), "Done"]);
                 }
             }
             // The cranes' lists: a car once delivered stays ticked.
@@ -796,6 +800,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
                 let mut next: Vec<(String, u64)> = missions.iter().map(|m| (m.1.to_string(), u64::from(m.0))).collect();
                 next.push(("All done".into(), u64::from(now.max(last))));
                 b.pick(&["Story", who, "Next mission"], at, Kind::U32, &next);
+                b.moves(&["Story", who, "Next mission"]);
                 let part = missions.iter().position(|m| m.0 >= now).unwrap_or(missions.len());
                 b.info(&["Story", who, "Passed"], format!("{part} / {}", missions.len()));
             }
@@ -904,6 +909,10 @@ mod tests {
         assert_eq!((u32_at(&out, s.stats.0 + 0xB0), u32_at(&out, s.stats.0 + 0x70)), (Some(1), Some(1)));
         assert_eq!(out[s.simple + 0x40..s.simple + 0x46], [2, 0, 2, 0, 2, 0]);
         assert_eq!(u32_at(&out, s.player.0 + 0x0F), Some(1234));
+        // The progress counted along with the jump is no reason to refuse the save.
+        assert!(doc.agrees_with(&parse(&out).unwrap()));
+        doc.set("/Statistics/Progress made", Value::from(40)).unwrap();
+        assert!(!doc.agrees_with(&parse(&out).unwrap()));
     }
 
     #[test]

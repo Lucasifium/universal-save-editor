@@ -6,9 +6,14 @@ use rmpv::Value as M;
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 
+/// The fewest zeros after the data that count as filling the file up.
+const FILL: usize = 8;
+
 #[derive(Clone, Debug)]
 struct MsgpackBackend {
     raw: Vec<u8>,
+    /// Where the data ends; anything after it is zeros that fill the file up.
+    end: usize,
     /// The editable values: what each holds and where it is in the file.
     leaves: Vec<(M, usize, usize)>,
 }
@@ -79,6 +84,19 @@ fn convert(orig: &M, v: &Value) -> Result<M, String> {
     })
 }
 
+/// The integer `n` in the form the game used (`head` is the first byte it wrote), when it fits:
+/// a game that reads a field as 32 bits wants all four bytes also for a small number.
+fn same_width(head: u8, n: i128) -> Option<Vec<u8>> {
+    let size = match head {
+        0xcc..=0xcf => 1usize << (head - 0xcc),
+        0xd0..=0xd3 => 1 << (head - 0xd0),
+        _ => return None,
+    };
+    let bits = 8 * size as u32;
+    let fits = if head < 0xd0 { (0..1i128 << bits).contains(&n) } else { (-(1i128 << (bits - 1))..1i128 << (bits - 1)).contains(&n) };
+    fits.then(|| [&[head], &n.to_be_bytes()[16 - size..]].concat())
+}
+
 impl Backend for MsgpackBackend {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         // In place, so everything else keeps the exact bytes the game wrote.
@@ -86,10 +104,22 @@ impl Backend for MsgpackBackend {
         for (id, v) in changes {
             let (was, start, end) = &self.leaves[*id];
             let mut b = vec![];
-            rmpv::encode::write_value(&mut b, &convert(was, v)?).map_err(|e| e.to_string())?;
+            let now = convert(was, v)?;
+            match now.as_u64().map(i128::from).or_else(|| now.as_i64().map(i128::from)).and_then(|n| same_width(self.raw[*start], n)) {
+                Some(kept) => b = kept,
+                None => rmpv::encode::write_value(&mut b, &now).map_err(|e| e.to_string())?,
+            }
             p.add(*start, *end, b);
         }
-        p.apply(&self.raw)
+        let mut out = p.apply(&self.raw[..self.end])?;
+        // A file of a fixed size, filled up with zeros, keeps its size.
+        if self.end < self.raw.len() {
+            if out.len() + FILL > self.raw.len() {
+                return Err("the edited data no longer fits in this save".into());
+            }
+            out.resize(self.raw.len(), 0);
+        }
+        Ok(out)
     }
 
     fn normalize(&self, leaf: usize, v: Value) -> Value {
@@ -168,22 +198,41 @@ impl B {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut rd = d;
     let tree = rmpv::decode::read_value(&mut rd).map_err(|e| e.to_string())?;
-    let strict = rd.is_empty() && matches!(&tree, M::Map(m) if m.len() >= 2 && m.iter().all(|(k, _)| k.is_str()));
+    let end = d.len() - rd.len();
+    let filled = rd.is_empty() || (rd.len() >= FILL && rd.iter().all(|&b| b == 0));
+    let strict = filled && matches!(&tree, M::Map(m) if m.len() >= 2 && m.iter().all(|(k, _)| k.is_str()));
     if !strict {
         return Err("not a MessagePack document".into());
     }
     let mut at = vec![];
-    spans(d, 0, false, &mut at).filter(|&end| end == d.len()).ok_or("not a MessagePack document")?;
+    spans(d, 0, false, &mut at).filter(|&e| e == end).ok_or("not a MessagePack document")?;
     let mut b = B { leaves: vec![], plain: 0, editable: HashMap::new() };
     let view = b.view(&tree, "");
     let leaves = b.leaves.into_iter().map(|(v, n)| at.get(n).map(|&(s, e)| (v, s, e))).collect::<Option<_>>().ok_or("not a MessagePack document")?;
-    let backend = MsgpackBackend { raw: d.to_vec(), leaves };
+    let backend = MsgpackBackend { raw: d.to_vec(), end, leaves };
     Ok(TreeDoc::new(view, b.editable, "MessagePack", Box::new(backend)))
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_filled_up_file_keeps_its_size_and_its_number_forms() {
+        // {"a": int32 0, "b": uint8 0} and zeros up to 32 bytes.
+        let mut raw = vec![0x82, 0xa1, b'a', 0xd2, 0, 0, 0, 0, 0xa1, b'b', 0xcc, 0];
+        let data = raw.len();
+        raw.resize(32, 0);
+        let mut doc = parse(&raw).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), raw);
+        doc.set("/a", Value::from(5)).unwrap();
+        doc.set("/b", Value::from(300)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), 32);
+        assert_eq!(out[..data + 1], [0x82, 0xa1, b'a', 0xd2, 0, 0, 0, 5, 0xa1, b'b', 0xcd, 1, 0x2c]);
+        assert_eq!(parse(&out).unwrap().view, doc.view);
+        assert!(parse(&raw[..data + 3]).is_err(), "a few zeros are not a filled-up file");
+    }
 
     #[test]
     fn round_trip() {
@@ -238,7 +287,7 @@ mod tests {
         }
         let mut want = raw.clone();
         let n = want.len();
-        want.splice(n - 5.., [2]);
+        want[n - 1] = 2;
         let put = |want: &mut Vec<u8>, old: &[u8], new: &[u8]| {
             let at = want.windows(old.len()).position(|w| w == old).unwrap();
             want.splice(at..at + old.len(), new.iter().copied());

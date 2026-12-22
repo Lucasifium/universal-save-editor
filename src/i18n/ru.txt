@@ -1019,6 +1019,187 @@ storageslot0.dat (one file per slot) from AppData\\LocalLow\\Outright Games Ltd\
 Extra hearts
 = Дополнительные сердца
 
+# src/game_ui/astroneer.rs
+
+Full stacks
+= Полные стопки
+
+Astroneer
+= Astroneer
+
+Astroneer save: unpacked for you and packed again on save.
+= Сохранение Astroneer: распаковано автоматически и будет упаковано снова при сохранении.
+
+Everything lying in the world, in storage and in canisters.
+= Всё, что лежит в мире, на складах и в канистрах.
+
+Fills every part-used pack of tethers, extenders, oxygen filters, power cells and glowsticks.
+= Заполняет каждую начатую упаковку тросов, удлинителей, кислородных фильтров, энергоячеек и светящихся палочек.
+
+Fills every part-used resource you carry or left in the world, and every canister that already holds one. Empty canisters stay empty.
+= Заполняет каждый начатый ресурс, который вы несёте или оставили в мире, и каждую канистру, где он уже есть. Пустые канистры останутся пустыми.
+
+Game screen: research bytes, the resources, canisters and packs in your backpack, and every part-used stack and big canister in the world. Max crafting materials fills the resources, and another button refills tethers, filters, extenders and power cells
+= Экран игры: байты исследований, ресурсы, канистры и упаковки в рюкзаке, а также каждая начатая стопка и большая канистра в мире. Одна кнопка заполняет ресурсы, другая пополняет тросы, фильтры, удлинители и энергоячейки
+
+Holds
+= Содержит
+
+Part-used resources and packs, and every big canister that holds something.
+= Начатые ресурсы и упаковки, а также каждая большая канистра с содержимым.
+
+Refill tethers and packs
+= Пополнить тросы и упаковки
+
+Research bytes
+= Байты исследований
+
+Schematics unlocked
+= Открытые чертежи
+
+# src/game_ui/seven_days.rs
+
+7 Days to Die
+= 7 Days to Die
+
+Already done.
+= Уже сделано.
+
+Crafting skills
+= Навыки изготовления
+
+Game screen: level and skill points, health, stamina, food and water, attributes, perks, crafting skills and every book, plus the toolbelt and backpack: stack amounts, gear quality and repairs, adding materials, food, medicine and ammo by name, and a Max crafting materials button
+= Экран игры: уровень и очки навыков, здоровье, выносливость, еда и вода, характеристики, перки, навыки изготовления и все книги, а также пояс и рюкзак: количество, качество и ремонт снаряжения, добавление материалов, еды, лекарств и патронов по названию и кнопка максимума материалов
+
+In the game a perk only works as far as its attribute allows, so raise the attribute too.
+= В игре перк действует лишь настолько, насколько позволяет его характеристика, поэтому поднимите и её.
+
+Materials, food, medicine and ammo can be added. Gear, mods, schematics and building blocks can't.
+= Можно добавлять материалы, еду, лекарства и патроны, но не снаряжение, модификации, схемы и строительные блоки.
+
+Max every crafting skill
+= Все навыки изготовления на максимум
+
+Raises the iron, wood, stone, cloth, parts and other crafting materials you carry to a full stack each. Food, medicine, ammo, coins and gear are left alone.
+= Доводит железо, дерево, камень, ткань, детали и другие материалы, которые вы несёте, до полной стопки каждый. Еда, лекарства, патроны, монеты и снаряжение не меняются.
+
+Read every book
+= Прочитать все книги
+
+Sets every crafting skill to its highest level, as if you had read all its magazines.
+= Ставит каждому навыку изготовления высший уровень, как будто вы прочли все его журналы.
+
+Sets every weapon, tool and armour piece in your toolbelt and backpack to full durability.
+= Полностью восстанавливает прочность всего оружия, инструментов и брони на поясе и в рюкзаке.
+
+Sets health, stamina, food and water to the most they can be right now.
+= Доводит здоровье, выносливость, еду и воду до максимума, возможного сейчас.
+
+The highest level is {0}.
+= Высший уровень: {0}.
+
+The number beside a weapon, tool or armour piece is its quality.
+= Число рядом с оружием, инструментом или бронёй обозначает качество.
+
+The numbers are the volumes you have read. A series' bonus comes with all seven.
+= Номера обозначают прочитанные тома. Бонус серии даётся за все семь.
+
+These go up by 1 for each magazine you read.
+= Растут на 1 за каждый прочитанный журнал.
+
+Ticks every volume of every book series, which also gives each series' bonus.
+= Отмечает все тома каждой серии книг, что даёт и бонус каждой серии.
+
+To edit what you carry, open the file from its own Player folder. The names come from itemmappings.nim in the folder above it. Works with versions 1.0 to 2.6.
+= Чтобы изменить то, что вы несёте, откройте файл из его папки Player. Названия берутся из itemmappings.nim в папке выше. Работает с версиями от 1.0 до 2.6.
+
+Toolbelt
+= Пояс
+
+# src/game_ui/dyson_sphere.rs
+
+Depot {0}
+= Склад {0}
+
+Depots
+= Склады
+
+Depots are in the order they were built, planet by planet. Empty depots and logistics stations aren't listed.
+= Склады идут в порядке постройки, планета за планетой. Пустые склады и логистические станции не показаны.
+
+Depots in use
+= Занятые склады
+
+Dyson Sphere Program
+= Dyson Sphere Program
+
+Raises the ores, ingots and components already in your inventory and in every depot to a full stack each, 100 or 200 for most. Buildings, fuel rods, ammo, matrices and Dark Fog drops are left alone.
+= Доводит руду, слитки и компоненты, которые уже есть в инвентаре и на складах, до полной стопки, обычно 100 или 200. Постройки, топливные стержни, боеприпасы, матрицы и добыча Тёмного тумана не меняются.
+
+Soil pile
+= Грунт
+
+Game screen: the soil pile and the amount of every stack in the inventory and in every depot. Any item can be added to a free inventory slot by name, and Max crafting materials fills the ores, ingots and components
+= Экран игры: грунт и количество в каждой стопке в инвентаре и на каждом складе. Любой предмет можно добавить по названию в свободную ячейку, а кнопка заполняет руду, слитки и компоненты
+
+# src/game_ui/enshrouded.rs
+
+Add a full stack
+= Добавить полную стопку
+
+Added
+= Добавлено
+
+All gear has every upgrade.
+= У всего снаряжения есть все улучшения.
+
+Each upgrade raises the item's level by 1.
+= Каждое улучшение повышает уровень предмета на 1.
+
+Enshrouded
+= Enshrouded
+
+Experience counts from the start of the current level.
+= Опыт считается с начала текущего уровня.
+
+Full durability
+= Полная прочность
+
+Full water
+= Полный запас воды
+
+Most upgrades
+= Максимум улучшений
+
+Game screen: the character's level, every weapon's and armour piece's upgrades and durability, and the amount of every stack carried. Materials, food, potions, spells and ammo can be added to the bag by name, with a Max crafting materials button
+= Экран игры: уровень персонажа, улучшения и прочность каждого оружия и элемента брони, количество в каждой стопке. Материалы, еду, зелья, заклинания и боеприпасы можно добавить в сумку по названию, а кнопка заполняет материалы для крафта до предела
+
+Gives every weapon, tool and armour piece you wear or carry all its upgrades.
+= Даёт все улучшения каждому оружию, инструменту и элементу брони, которые вы носите или несёте.
+
+Materials, food, potions, spells and ammo can be added. Gear and key items can't.
+= Можно добавлять материалы, еду, зелья, заклинания и боеприпасы. Снаряжение и ключевые предметы нельзя.
+
+Raises the ores, bars, wood, stone, plants, fabrics and other crafting materials you carry to a full stack each: 250 for most, 1,000 for stone and soil. Keys, trophies, food, potions and gear are left alone.
+= Доводит руду, слитки, древесину, камень, растения, ткани и другие материалы для крафта, которые вы несёте, до полной стопки: 250 для большинства, 1000 для камня и земли. Ключи, трофеи, еда, зелья и снаряжение не меняются.
+
+Repair all gear
+= Починить всё снаряжение
+
+Sets every weapon, tool and shield you carry to full durability.
+= Восстанавливает полную прочность всего оружия, инструментов и щитов, которые вы несёте.
+
+Skills ({0})
+= Навыки ({0})
+
+Skills can be reset at a Flame Altar in the game.
+= Навыки можно сбросить в игре у Алтаря Пламени.
+
+This character hasn't been played yet, so it has no inventory.
+= Этим персонажем ещё не играли, поэтому инвентаря у него нет.
+
+{0} free slots
+= Свободных ячеек: {0}
 # data/games, indies 5
 
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.
@@ -9460,9 +9641,6 @@ Counters the game keeps for this player (captures, dungeons, effigies). Level an
 Country
 = Страна
 
-Counts only; weapons and picto sit in the list at their owned count.
-= Только количество; оружие и picto находятся в списке с имеющимся количеством.
-
 Courage
 = Отвага
 
@@ -10034,9 +10212,6 @@ Each stack of these the colony has on the map, with its position. A stack can't 
 
 Each upgrade level is its own entry.
 = Каждый уровень улучшения — отдельная запись.
-
-Each weapon you own and the level it has been upgraded to.
-= Каждое оружие, которым вы владеете, и уровень, до которого оно улучшено.
 
 Earned in all
 = Всего получено
@@ -12928,9 +13103,6 @@ PP limit
 Packages
 = Пакеты
 
-Packed saves are opened and packed again for you. In the game's config.cfg, g_save_format 2 makes it write plain text saves.
-= Упакованные сохранения открываются и снова упаковываются за вас. В config.cfg игры значение g_save_format 2 включает запись сохранений в виде обычного текста.
-
 Pain Threshold
 = Болевой порог
 
@@ -13068,9 +13240,6 @@ Plasma
 
 Plasma beam
 = Plasma beam
-
-Plate
-= Тарелка
 
 Platform
 = Платформа
@@ -15911,9 +16080,6 @@ Weaken minions
 
 Weapon elements (fusion materials you own)
 = Элементы оружия (имеющиеся у вас материалы слияния)
-
-Weapon levels
-= Уровни оружия
 
 Weapon parts
 = Детали оружия
@@ -33322,9 +33488,6 @@ Some abilities grow stronger with these totals, such as Frog Drop with frogs cau
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = Гил, очки способностей, медали, опыт каждого персонажа, ожидающий зачисления (потратьте его, отдохнув), и количество предметов. Уровни, HP и характеристики показаны; игра вычисляет их из опыта.
 
-Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
-= Деньги и CP Кирю и Мадзимы, выручка, ожидающая в недвижимости и кабаре-бизнесе, и сложность.
-
 Kiryu's money and the experience he hasn't spent yet.
 = Деньги Кирю и опыт, который он ещё не потратил.
 
@@ -36711,12 +36874,6 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 = SAVEDATA1000 из Steam\userdata\<account>\582010\remote, до Iceborne (расшифровывается, а при сохранении снова шифруется и подписывается); сохранения, записанные после Iceborne, пока не поддерживаются. Зенни и очки исследований каждого охотника и стопки в ящиках предметов, боеприпасов, материалов и украшений (от 1 до 9999), а также в сумках для предметов и боеприпасов (до предела переноски). Ранги, снаряжение и остальное — в Дереве. Сначала закройте игру и дождитесь окончания синхронизации Steam Cloud, иначе он может вернуть свою копию. Другие игроки видят вашего охотника в сети, поэтому ставьте значения, которые могла бы дать игра.
 
 # 7 Days to Die
-<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
-= <id>.ttp из %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player (на сервере — в его папке Saves). Уровень игрока, неизрасходованные очки навыков и пять атрибутов (от 1 до 10) из блока прогресса; проверено на файлах игрока версий 1.0–2.x (версии файла 55 и 57). Перки, книги, инвентарь и остальное — в Дереве. Сначала закройте игру или остановите сервер; на серверах с EasyAntiCheat меняйте только свои миры.
-
-Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x
-= Экран игры: уровень игрока, неизрасходованные очки навыков и пять атрибутов из файла игрока .ttp (читается и правится на месте только блок прогресса, остальная часть файла не меняется). Проверено на общедоступных файлах игрока версий 1.0–2.x
-
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = Поднимает количество каждого материала для изготовления в ящике до 9999, предела для одного предмета. Увеличиваются только материалы, которые уже есть в ящике. Расходники, боеприпасы, товары на продажу и предметы коллабораций не меняются.
@@ -42324,9 +42481,6 @@ Larian save package: its game data is unpacked here and packed again, with the p
 Unreal save with a length in front: unpacked for you and packed again on save.
 = Сохранение Unreal с длиной в начале: распаковано за вас и запаковывается обратно при сохранении.
 
-Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.
-= Сохранение Astroneer: распаковано за вас и запаковывается обратно при сохранении. Найдите поиском значения известное вам число (например, ваши байты) и измените его.
-
 Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.
 = Сохранение Remnant 2: распаковано за вас; его CRC-32 пересчитывается, и оно запаковывается обратно при сохранении. Найдите поиском значения известное вам число (например, лом) и измените его.
 
@@ -42419,9 +42573,6 @@ This looks like a Borderlands 4 save, but no account found from its folder opens
 
 This is an encrypted Monster Hunter Rise save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\1446780\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
 = Это зашифрованное сохранение Monster Hunter Rise, но ни одна учётная запись Steam на этом компьютере его не открывает. Откройте его из собственной папки (Steam\userdata\<account>\1446780\remote\win64_save), чтобы учётная запись нашлась, или введите свой Steam ID (17 цифр) в Инструменты › Расшифровать с паролем.
-
-This truck simulator save is in the game's binary format. In the game's config.cfg set g_save_format to 2 (text), load and save once, then open the new file.
-= Это сохранение симулятора грузовиков в двоичном формате игры. В config.cfg игры установите g_save_format в 2 (текст), загрузитесь и сохранитесь один раз, затем откройте новый файл.
 
 Red Dead Redemption save: decrypted, and encrypted again with its CRC-32 when you save.
 = Сохранение Red Dead Redemption: расшифровано и при сохранении шифруется обратно со своим CRC-32.
@@ -43357,6 +43508,126 @@ Magic and abilities
 
 Learn all magic
 = Выучить всю магию
+
+Art manuals
+= Учебники приёмов
+
+Arts
+= Приёмы
+
+Region affinity
+= Отношения в регионах
+
+Affinity coins
+= Монеты дружбы
+
+Reserve experience
+= Запас опыта
+
+Noponstones
+= Камни нопонов
+
+A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
+= Сохранение основной истории со Switch, из эмулятора или дампа (bfsgame00.sav).
+
+Sets every material you carry to 99, the most the game holds.
+= Ставит 99, наибольшее в игре, для каждого имеющегося материала.
+
+Learn all arts
+= Изучить все приёмы
+
+Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
+= Изучает все приёмы персонажей вашего отряда и поднимает их до высшего уровня. Недостающие приёмы Монадо открывает сюжет.
+
+Learns every skill in the branches your characters have opened.
+= Изучает все навыки в ветках, которые открыли ваши персонажи.
+
+Arts at 0 aren't learned yet. The books a higher level needs count as read.
+= Приёмы на уровне 0 ещё не изучены. Книги, нужные для высоких уровней, считаются прочитанными.
+
+How many skills of each branch are learned, up to 5. The fourth and fifth branches show once their quest is done.
+= Сколько навыков изучено в каждой ветке, не больше 5. Четвёртая и пятая ветки появляются после их задания.
+
+Game screen: money, Noponstones, every character's level, AP, Affinity Coins, arts and skills, affinity, and materials, collectables, art manuals, weapons and armor by name, with Max crafting materials (99 each)
+= Экран игры: деньги, камни нопонов, уровень, ОП, монеты дружбы, приёмы и навыки каждого персонажа, родство, а также материалы, коллекционные предметы, учебники приёмов, оружие и броня по названиям и максимум материалов для крафта (по 99)
+
+bfsgame00.sav (title id 0100FF500E34A000)
+= bfsgame00.sav (title id 0100FF500E34A000)
+
+Pictos
+= Пиктос
+
+Hairstyles
+= Причёски
+
+Get all pictos
+= Получить все пиктос
+
+Adds every picto you don't have, at level 1.
+= Добавляет на уровне 1 все пиктос, которых у вас нет.
+
+Learn all pictos you have
+= Изучить все свои пиктос
+
+Marks the Lumina of each picto you have as learned.
+= Отмечает люмину каждого вашего пиктос как изученную.
+
+Pick a level for a picto you don't have to add it. A learned picto can be used as a Lumina by everyone.
+= Чтобы добавить пиктос, которого у вас нет, выберите его уровень. Изученный пиктос все могут использовать как люмину.
+
+Adds every weapon in the open tab that you don't have, at level 1.
+= Добавляет на уровне 1 всё оружие из открытой вкладки, которого у вас нет.
+
+Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
+= Чтобы добавить оружие, которого у вас нет, выберите его уровень. Высший уровень оружия: {0}.
+
+Only the ones you don't have yet are listed.
+= Показаны только те, которых у вас ещё нет.
+
+Get all outfits
+= Получить все наряды
+
+Get all hairstyles
+= Получить все причёски
+
+Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
+= Деньги, CP, предметы, оружие и снаряжение Кирю и Мадзимы, детали Pocket Circuit, материалы для изготовления, хостес, выручка предприятий и сложность.
+
+How many are in the item box, which you can open at a phone booth. Set a number for something you don't have to add it.
+= Сколько штук лежит в ящике для предметов, который открывается в телефонной будке. Укажите число для того, чего у вас нет, чтобы добавить это.
+
+What you add goes into the item box. The ones you already have can't be taken away here.
+= Добавленное попадёт в ящик для предметов. То, что у вас уже есть, убрать здесь нельзя.
+
+Majima's materials for the weapon workshop.
+= Материалы Мадзимы для оружейной мастерской.
+
+Experience of the hostesses at Majima's cabaret club. The platinum hostesses reach level 40 at 1,800,000, the others level 30 at 800,000. Only the ones you have hired are listed.
+= Опыт хостес в кабаре-клубе Мадзимы. Платиновые достигают 40-го уровня при 1 800 000, остальные 30-го при 800 000. Показаны только нанятые.
+
+Raises every material for the weapon workshop to 999, the most Majima keeps of each, and adds the ones he doesn't have.
+= Поднимает каждый материал для оружейной мастерской до 999, максимума для Мадзимы, и добавляет недостающие.
+
+Get all weapons
+= Получить всё оружие
+
+Get all gear
+= Получить всё снаряжение
+
+Get all rods and darts
+= Получить все удочки и дротики
+
+Get all parts
+= Получить все детали
+
+Fishing rods and darts
+= Удочки и дротики
+
+Pocket circuit
+= Pocket Circuit
+
+Hostesses
+= Хостес
 
 Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
 = Гил, предметы, рекорды отряда, а также уровень, опыт, HP/MP, базовые характеристики и способности каждого персонажа для всех сохранённых игр в файле. Экран загрузки хранит собственную сводку, которая обновится при следующем сохранении в игре.
@@ -45225,8 +45496,8 @@ Close the game first. The save's two checksums are written again when you save. 
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = Изменения вносятся в более новую из двух копий, которые хранит игра, а контрольные суммы исправляются автоматически. При смене уровня покемона задаются и его опыт и характеристики. Перед сохранением закройте игру в эмуляторе и не загружайте после этого сохранение состояния (оно перезапишет изменения).
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `driver_player`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Сохранение Euro Truck Simulator 2 / American Truck Simulator. Деньги хранятся в `bank`, опыт и навыки в `driver_player`. Дробные числа, записанные как `&3f000000`, показаны числами. Если файл был упакован, он снова сохраняется в упакованном формате игры. Сначала отключите Steam Cloud, иначе может вернуться старое сохранение.
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
+= Сохранение Euro Truck Simulator 2 / American Truck Simulator. Деньги хранятся в `bank`, опыт и навыки в `economy`. Дробные числа, записанные как `&3f000000`, показаны числами. Если файл был упакован, он снова сохраняется в упакованном формате игры. Сначала отключите Steam Cloud, иначе может вернуться старое сохранение.
 
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = Все сохранения в game.sav (сначала новые): опыт, рубленое серебро и ресурсы, снаряжение каждого и снаряжение, которое можно добавить на базовом уровне. Выбирайте сохранение по названию и дате; номер слота может отличаться от списка в игре.
@@ -46024,6 +46295,15 @@ Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
 = Экран игры: уровень, опыт, очки навыков, деньги, уровни навыков и боеприпасы в сохранении каждого персонажа. Всё оружие, щиты, модификаторы гранат и классов перечислены с их уровнем предмета
+
+The save is written back in the form it came in: packed, binary or text.
+= Сохранение записывается в том же виде, в каком было: сжатом, двоичном или текстовом.
+
+Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
+= Состояние игры, настройки, время испытаний и трофеи показаны здесь по названиям. У предметов есть только идентификаторы: сравните количество с игрой, чтобы понять, что это. Текст изменить нельзя.
+
+License plate
+= Номерной знак
 
 Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
 = Контрольные суммы и подпись пересчитываются автоматически. При смене уровня покемона меняются и его опыт, и характеристики. Используйте файл, выгруженный с консоли (Checkpoint, JKSM, JKSV) или из эмулятора.

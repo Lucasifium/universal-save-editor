@@ -1,12 +1,17 @@
 //! Clair Obscur: Expedition 33 (`EXPEDITION_*.sav`, an Unreal Engine save): gold, play time,
 //! each party member's level, experience, attribute points and Lumina from Colours of
-//! Lumina, each weapon's level, and the item counts.
+//! Lumina, pictos and weapons with their levels, outfits, hairstyles and the item counts.
+//! What the save doesn't hold yet comes from `fmt/expedition33.rs` ("Add pictos" and so on).
 //! Property names carry a generated suffix (`CurrentLevel_49_97AB…`), so values are found by
 //! the part before it.
 
 use crate::i18n::{tr, trf};
-use super::{columns, fact, fmt_num, hero, panel, tabs, words, GameCtx};
+use super::screens2::{filter_box, value_rows};
+use super::{columns, fact, grid_head, hero, name_tabs, panel, quick_button, row_columns, tabs, words, GameCtx};
+use crate::fmt::expedition33::{is, learned, levels, name_of, TOP_LEVEL};
+use crate::fmt::expedition33_tables::{PICTOS, WEAPONS};
 use crate::json_view::pointer_escape;
+use crate::widgets::{checkbox, ListBox};
 use eframe::egui::{self, Color32, Ui};
 use serde_json::Value;
 
@@ -23,12 +28,127 @@ fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
 
 /// The full key under `base` that starts with `prefix` followed by `_` and a number.
 fn find(cx: &GameCtx, base: &str, prefix: &str) -> Option<String> {
-    keys(cx, base).into_iter().find(|k| k.strip_prefix(prefix).is_some_and(|r| r.starts_with('_') && r[1..].starts_with(|c: char| c.is_ascii_digit())))
+    keys(cx, base).into_iter().find(|k| is(k, prefix))
 }
 
-/// Cosmetic unlocks sit in the item list too; they aren't things to count.
-fn is_cosmetic(name: &str) -> bool {
-    name.starts_with("Skin") || name.starts_with("Face") || name.starts_with("Hair") || name.starts_with("Outfit")
+/// Is this inventory entry shown in another tab (a picto, a weapon or something to wear)?
+fn elsewhere(id: &str) -> bool {
+    ["Skin", "Face", "Hair", "Outfit"].iter().any(|p| id.starts_with(p))
+        || PICTOS.iter().map(|e| e.0).chain(WEAPONS.iter().map(|e| e.1)).any(|e| e.eq_ignore_ascii_case(id))
+}
+
+/// A picto or weapon: its name, where its level is, and where its Lumina's lesson is.
+struct Gear {
+    name: String,
+    level: String,
+    owned: bool,
+    learnt: Option<String>,
+    steps: Option<String>,
+}
+
+/// `ids` with the level each has in this save, or the place to add it.
+fn gear(cx: &GameCtx, ids: impl Iterator<Item = (&'static str, &'static str)>, add: &str) -> Vec<Gear> {
+    let at = |list: &str, all: Vec<(usize, String, String)>| -> std::collections::HashMap<String, (String, String)> {
+        all.into_iter().map(|(i, id, key)| (id.to_ascii_lowercase(), (format!("/{list}/{i}"), key))).collect()
+    };
+    let (levels, lessons) = (at("WeaponProgressions", levels(cx.root)), at("PassiveEffectsProgressions", learned(cx.root)));
+    let mut out: Vec<Gear> = ids
+        .filter_map(|(id, name)| {
+            let id = id.to_ascii_lowercase();
+            let had = levels.get(&id).map(|(base, key)| join(base, key));
+            let owned = had.is_some();
+            let level = had.unwrap_or_else(|| join(add, name));
+            cx.get(&level)?;
+            let lesson = lessons.get(&id);
+            let new = Some(join("/Learn pictos", name)).filter(|p| cx.get(p).is_some());
+            Some(Gear {
+                name: name.to_string(),
+                level,
+                owned,
+                learnt: lesson.map(|(base, key)| join(base, key)).or(new),
+                steps: lesson.and_then(|(base, _)| Some(join(base, &find(cx, base, "LearntSteps")?))),
+            })
+        })
+        .collect();
+    out.sort_by(|a, b| super::simple::natural_cmp(&a.name, &b.name));
+    out
+}
+
+/// Marks a picto's Lumina as learned or not. It takes four wins, which the save counts.
+fn learn(cx: &mut GameCtx, g: &Gear, on: bool) {
+    if let Some(p) = &g.learnt {
+        cx.set(p, on.into());
+    }
+    if let Some(p) = &g.steps {
+        cx.set(p, if on { cx.int(p).unwrap_or(0).max(4) } else { 0 }.into());
+    }
+}
+
+fn pictos(ui: &mut Ui, cx: &mut GameCtx) {
+    let mut rows = gear(cx, PICTOS.iter().copied(), "/Add pictos");
+    let has = |cx: &GameCtx, g: &Gear| g.owned || cx.int(&g.level).unwrap_or(0) > 0;
+    let missing: Vec<&Gear> = rows.iter().filter(|g| !has(cx, g)).collect();
+    if !missing.is_empty() && quick_button(ui, tr("Get all pictos"), tr("Adds every picto you don't have, at level 1.")) {
+        for g in missing {
+            cx.set(&g.level, 1.into());
+        }
+    }
+    let lessons: Vec<&Gear> = rows.iter().filter(|g| has(cx, g) && g.learnt.as_ref().is_some_and(|p| !cx.flag(p) && cx.can_edit(p))).collect();
+    if !lessons.is_empty() && quick_button(ui, tr("Learn all pictos you have"), tr("Marks the Lumina of each picto you have as learned.")) {
+        for g in lessons {
+            learn(cx, g, true);
+        }
+    }
+    let q = filter_box(ui, "e33_pictos", tr("Type to filter…"));
+    rows.retain(|g| q.is_empty() || g.name.to_lowercase().contains(&q));
+    egui::ScrollArea::vertical().show_list(ui, "e33_picto_list", 520.0, |ui| {
+        row_columns(ui, 400.0, rows.len(), |ui, range, col| {
+            egui::Grid::new(("e33_pictos", col)).num_columns(3).spacing([12.0, 4.0]).striped(true).show(ui, |ui| {
+                for h in [tr("Name"), tr("Level"), tr("Learned")] {
+                    grid_head(ui, h);
+                }
+                ui.end_row();
+                for g in &rows[range] {
+                    ui.label(&g.name); // i18n-ok: the game's own name
+                    cx.compact(ui, &g.level, 60.0);
+                    if let Some(p) = &g.learnt {
+                        let mut on = cx.flag(p);
+                        let can = cx.can_edit(p) && (on || has(cx, g));
+                        if ui.add_enabled_ui(can, |ui| crate::widgets::named(checkbox(ui, &mut on, ""), egui::WidgetType::Checkbox, tr("Learned"))).inner.changed() {
+                            learn(cx, g, on);
+                        }
+                    }
+                    ui.end_row();
+                }
+            });
+        });
+    });
+    ui.weak(tr("Pick a level for a picto you don't have to add it. A learned picto can be used as a Lumina by everyone."));
+}
+
+/// Weapons with a tab for each character; a weapon the save doesn't hold is at level 0.
+fn weapons(ui: &mut Ui, cx: &mut GameCtx) {
+    let mut who: Vec<String> = WEAPONS.iter().map(|e| e.0.to_string()).collect();
+    who.dedup();
+    let who = &who[name_tabs(ui, "e33_weapons", &who).min(who.len() - 1)];
+    let rows = gear(cx, WEAPONS.iter().filter(|e| e.0 == who).map(|e| (e.1, e.2)), &join("/Add weapons", who));
+    let missing: Vec<&Gear> = rows.iter().filter(|g| !g.owned && cx.int(&g.level) == Some(0)).collect();
+    if !missing.is_empty() && quick_button(ui, tr("Get all weapons"), tr("Adds every weapon in the open tab that you don't have, at level 1.")) {
+        for g in missing {
+            cx.set(&g.level, 1.into());
+        }
+    }
+    let rows: Vec<(String, String)> = rows.into_iter().map(|g| (g.name, g.level)).collect();
+    value_rows(ui, cx, "e33_weapon_rows", &rows);
+    ui.weak(trf("Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.", &[&TOP_LEVEL]));
+}
+
+/// What each character can still be given to wear.
+fn wear(ui: &mut Ui, cx: &mut GameCtx, base: &str, all: &str) {
+    let who = keys(cx, base);
+    let who = &who[name_tabs(ui, base, &who).min(who.len() - 1)];
+    super::ff12::ticks(ui, cx, &join(base, who), all);
+    ui.weak(tr("Only the ones you don't have yet are listed."));
 }
 
 fn attribute(key: &str) -> String {
@@ -64,12 +184,15 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     });
     let mut names = members.clone();
     names.push("Items".into());
-    let weapons = match cx.get("/WeaponProgressions") {
-        Some(Value::Array(a)) => a.len(),
-        _ => 0,
-    };
-    if weapons > 0 {
-        names.push("Weapons".into());
+    for (name, there) in [
+        ("Pictos", cx.get("/WeaponProgressions").is_some()),
+        ("Weapons", cx.get("/WeaponProgressions").is_some()),
+        ("Outfits", cx.get("/Add outfits").is_some()),
+        ("Hairstyles", cx.get("/Add hairstyles").is_some()),
+    ] {
+        if there {
+            names.push(name.into());
+        }
     }
     let t = tabs(ui, "e33_tabs", &names);
     if t < members.len() {
@@ -104,27 +227,19 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                 });
             }
         });
-    } else if t == members.len() + 1 {
-        panel(ui, "Weapon levels", |ui| {
-            egui::Grid::new("e33_weapons").num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
-                for i in 0..weapons {
-                    let base = format!("/WeaponProgressions/{i}");
-                    let (Some(id), Some(lv)) = (find(cx, &base, "DefinitionID"), find(cx, &base, "CurrentLevel")) else { continue };
-                    let name = cx.text(&join(&base, &id)).unwrap_or_default();
-                    cx.grid_row(ui, &words(&name), &join(&base, &lv), 90.0);
-                }
-            });
-            ui.weak(tr("Each weapon you own and the level it has been upgraded to."));
-        });
-    } else {
-        panel(ui, "Items", |ui| {
-            egui::Grid::new("e33_items").num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
-                for k in keys(cx, "/InventoryItems").into_iter().filter(|k| !is_cosmetic(k)) {
-                    cx.grid_row(ui, &words(&k), &join("/InventoryItems", &k), 90.0);
-                }
-            });
-            ui.weak(tr("Counts only; weapons and picto sit in the list at their owned count."));
-        });
+        return;
     }
-    let _ = fmt_num;
+    match names[t].as_str() {
+        "Pictos" => panel(ui, "Pictos", |ui| pictos(ui, cx)),
+        "Weapons" => panel(ui, "Weapons", |ui| weapons(ui, cx)),
+        "Outfits" => panel(ui, "Outfits", |ui| wear(ui, cx, "/Add outfits", tr("Get all outfits"))),
+        "Hairstyles" => panel(ui, "Hairstyles", |ui| wear(ui, cx, "/Add hairstyles", tr("Get all hairstyles"))),
+        _ => panel(ui, "Items", |ui| {
+            let mut rows: Vec<(String, String)> =
+                keys(cx, "/InventoryItems").into_iter().filter(|k| !elsewhere(k)).map(|k| (name_of(&k).map_or_else(|| words(&k), String::from), join("/InventoryItems", &k))).collect();
+            rows.extend(keys(cx, "/Add items").into_iter().map(|k| (k.clone(), join("/Add items", &k))));
+            rows.sort();
+            value_rows(ui, cx, "e33_items", &rows);
+        }),
+    }
 }
