@@ -788,6 +788,71 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = AppData\LocalLow\Ved\Megabonk\Saves\CloudDir の stats.json。全プレイの合計です。解放と銀は progression.json にあります。先にゲームを終了してください。
 
+# src/game_ui/monster_train.rs
+
+Pyre health
+= 薪火の体力
+
+Most Pyre health
+= 薪火の最大体力
+
+Dragon's hoard
+= 竜の財宝
+
+Most in the dragon's hoard
+= 竜の財宝の上限
+
+Pact shards
+= 契約の欠片
+
+Clans
+= クラン
+
+Clans unlocked
+= 解放済みのクラン
+
+Pyre Hearts
+= パイアハート
+
+Cards discovered
+= 発見したカード
+
+Deck ({0})
+= デッキ（{0}）
+
+Extra attack
+= 追加攻撃力
+
+Extra health
+= 追加体力
+
+Extra cost
+= 追加コスト
+
+Add a copy
+= コピーを追加
+
+A card you change keeps the upgrades of the one it replaces.
+= 変更したカードは、置き換えたカードの強化を引き継ぎます。
+
+metagameSave.json from AppData\LocalLow\Shiny Shoe\MonsterTrain. Covenant levels, clan levels, and the clans, cards and artifacts you have. A run in progress is in the saves folder next to it. Close the game first.
+= AppData\LocalLow\Shiny Shoe\MonsterTrain の metagameSave.json。契約レベル、クランレベル、所持しているクラン、カード、アーティファクト。進行中のランは隣の saves フォルダーにあります。先にゲームを終了してください。
+
+metagameSave.json from AppData\LocalLow\Shiny Shoe\MonsterTrain2. Covenant levels, clan levels, and the clans, Pyre Hearts, souls, cards and artifacts you have. A run in progress is in the saves folder next to it. Close the game first.
+= AppData\LocalLow\Shiny Shoe\MonsterTrain2 の metagameSave.json。契約レベル、クランレベル、所持しているクラン、パイアハート、ソウル、カード、アーティファクト。進行中のランは隣の saves フォルダーにあります。先にゲームを終了してください。
+
+save-singlePlayer.json from the saves folder in AppData\LocalLow\Shiny Shoe\MonsterTrain, while a run is going. Gold, the Pyre and the deck. Close the game first.
+= AppData\LocalLow\Shiny Shoe\MonsterTrain の saves フォルダーにある save-singlePlayer.json（ランの進行中のみ）。ゴールド、薪火、デッキ。先にゲームを終了してください。
+
+save-singlePlayer.json from the saves folder in AppData\LocalLow\Shiny Shoe\MonsterTrain2, while a run is going. Gold, the Pyre and the deck. Close the game first.
+= AppData\LocalLow\Shiny Shoe\MonsterTrain2 の saves フォルダーにある save-singlePlayer.json（ランの進行中のみ）。ゴールド、薪火、デッキ。先にゲームを終了してください。
+
+Game screen: Covenant levels, clan levels, and the clans, cards and artifacts you have; in a run's save, the gold, the Pyre's health, pact shards and every card in the deck
+= ゲーム画面：契約レベル、クランレベル、所持しているクラン、カード、アーティファクト。ランのセーブではゴールド、薪火の体力、契約の欠片、デッキの全カード
+
+Game screen: Covenant levels, clan levels, and the clans, Pyre Hearts, souls, cards and artifacts you have; in a run's save, the gold, the Pyre's health, the dragon's hoard and every card in the deck
+= ゲーム画面：契約レベル、クランレベル、所持しているクラン、パイアハート、ソウル、カード、アーティファクト。ランのセーブではゴールド、薪火の体力、竜の財宝、デッキの全カード
+
 # src/game_ui/messenger.rs
 
 Arcana spells
@@ -33994,9 +34059,6 @@ Game screen: money, store level and points, the store upgrade and storage levels
 Game screen: pesos. Every other inventory count and story flag is in the Tree. Checked on public saves
 = ゲーム画面：ペソ。その他の所持数やストーリーフラグはツリーにあります。公開セーブで確認済み
 
-Game screen: the Covenant level you play at, the highest Covenant unlocked and the story progress. Plain JSON; checked on a public save
-= ゲーム画面：プレイ中の契約レベル、解放済みの最高契約レベル、ストーリーの進行度。プレーンJSON。公開セーブで確認済み
-
 Guild rank
 = ギルドランク
 
@@ -34059,9 +34121,6 @@ Time in game (seconds)
 
 Tracks inspected
 = 調べた足跡
-
-metagameSave.json from AppData\\LocalLow\\Shiny Shoe\\MonsterTrain2 (plain JSON). The Covenant level you play at and the highest you have unlocked, and the story progress. Clan levels and unlocked cards are in the Tree.
-= AppData\LocalLow\Shiny Shoe\MonsterTrain2 の metagameSave.json（プレーンJSON）。プレイ中の契約レベル、解放済みの最高契約レベル、ストーリーの進行度。クランのレベルや解放済みカードはツリーにあります。
 
 # Escape from Duckov
 Game screen: money, experience and the day. Easy Save 3 data (the game's own quirk of writing a value without its key is read); checked on a public save

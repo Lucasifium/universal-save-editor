@@ -788,6 +788,71 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = AppData\LocalLow\Ved\Megabonk\Saves\CloudDir의 stats.json. 모든 플레이의 합계입니다. 해금과 은화는 progression.json에 있습니다. 먼저 게임을 종료하세요.
 
+# src/game_ui/monster_train.rs
+
+Pyre health
+= 장작불 체력
+
+Most Pyre health
+= 장작불 최대 체력
+
+Dragon's hoard
+= 용의 보물
+
+Most in the dragon's hoard
+= 용의 보물 최대치
+
+Pact shards
+= 계약의 파편
+
+Clans
+= 클랜
+
+Clans unlocked
+= 해금한 클랜
+
+Pyre Hearts
+= 파이어 하트
+
+Cards discovered
+= 발견한 카드
+
+Deck ({0})
+= 덱 ({0})
+
+Extra attack
+= 추가 공격력
+
+Extra health
+= 추가 체력
+
+Extra cost
+= 추가 비용
+
+Add a copy
+= 사본 추가
+
+A card you change keeps the upgrades of the one it replaces.
+= 바꾼 카드는 원래 카드의 업그레이드를 그대로 가집니다.
+
+metagameSave.json from AppData\LocalLow\Shiny Shoe\MonsterTrain. Covenant levels, clan levels, and the clans, cards and artifacts you have. A run in progress is in the saves folder next to it. Close the game first.
+= AppData\LocalLow\Shiny Shoe\MonsterTrain의 metagameSave.json. 성약 레벨, 클랜 레벨, 보유한 클랜, 카드, 유물. 진행 중인 런은 옆의 saves 폴더에 있습니다. 먼저 게임을 종료하세요.
+
+metagameSave.json from AppData\LocalLow\Shiny Shoe\MonsterTrain2. Covenant levels, clan levels, and the clans, Pyre Hearts, souls, cards and artifacts you have. A run in progress is in the saves folder next to it. Close the game first.
+= AppData\LocalLow\Shiny Shoe\MonsterTrain2의 metagameSave.json. 성약 레벨, 클랜 레벨, 보유한 클랜, 파이어 하트, 영혼, 카드, 유물. 진행 중인 런은 옆의 saves 폴더에 있습니다. 먼저 게임을 종료하세요.
+
+save-singlePlayer.json from the saves folder in AppData\LocalLow\Shiny Shoe\MonsterTrain, while a run is going. Gold, the Pyre and the deck. Close the game first.
+= AppData\LocalLow\Shiny Shoe\MonsterTrain의 saves 폴더에 있는 save-singlePlayer.json(런 진행 중). 골드, 장작불, 덱. 먼저 게임을 종료하세요.
+
+save-singlePlayer.json from the saves folder in AppData\LocalLow\Shiny Shoe\MonsterTrain2, while a run is going. Gold, the Pyre and the deck. Close the game first.
+= AppData\LocalLow\Shiny Shoe\MonsterTrain2의 saves 폴더에 있는 save-singlePlayer.json(런 진행 중). 골드, 장작불, 덱. 먼저 게임을 종료하세요.
+
+Game screen: Covenant levels, clan levels, and the clans, cards and artifacts you have; in a run's save, the gold, the Pyre's health, pact shards and every card in the deck
+= 게임 화면: 성약 레벨, 클랜 레벨, 보유한 클랜, 카드, 유물. 런 세이브에서는 골드, 장작불 체력, 계약의 파편, 덱의 모든 카드
+
+Game screen: Covenant levels, clan levels, and the clans, Pyre Hearts, souls, cards and artifacts you have; in a run's save, the gold, the Pyre's health, the dragon's hoard and every card in the deck
+= 게임 화면: 성약 레벨, 클랜 레벨, 보유한 클랜, 파이어 하트, 영혼, 카드, 유물. 런 세이브에서는 골드, 장작불 체력, 용의 보물, 덱의 모든 카드
+
 # src/game_ui/messenger.rs
 
 Arcana spells
@@ -34002,9 +34067,6 @@ Game screen: money, store level and points, the store upgrade and storage levels
 Game screen: pesos. Every other inventory count and story flag is in the Tree. Checked on public saves
 = 게임 화면: 페소. 그 밖의 모든 인벤토리 수량과 스토리 플래그는 트리에 있습니다. 공개 세이브로 확인했습니다
 
-Game screen: the Covenant level you play at, the highest Covenant unlocked and the story progress. Plain JSON; checked on a public save
-= 게임 화면: 플레이 중인 서약 레벨, 해제된 가장 높은 서약, 스토리 진행도. 일반 JSON이며, 공개된 세이브로 확인했습니다
-
 Guild rank
 = 길드 등급
 
@@ -34067,9 +34129,6 @@ Time in game (seconds)
 
 Tracks inspected
 = 확인한 흔적
-
-metagameSave.json from AppData\\LocalLow\\Shiny Shoe\\MonsterTrain2 (plain JSON). The Covenant level you play at and the highest you have unlocked, and the story progress. Clan levels and unlocked cards are in the Tree.
-= AppData\LocalLow\Shiny Shoe\MonsterTrain2의 metagameSave.json입니다 (일반 JSON). 플레이 중인 서약 레벨, 해제한 가장 높은 서약, 스토리 진행도를 편집합니다. 클랜 레벨과 해제된 카드는 트리에 있습니다.
 
 # Escape from Duckov
 Game screen: money, experience and the day. Easy Save 3 data (the game's own quirk of writing a value without its key is read); checked on a public save

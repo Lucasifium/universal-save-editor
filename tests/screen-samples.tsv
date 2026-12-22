@@ -254,6 +254,9 @@ Minecraft Dungeons	sample	public saves from savegame.pro and a public backup rep
 MISERY	sample	public world save from a save-sharing site
 Mon Bazou	sample	public saves from savegame.pro (pc-mon-bazou-savegame)
 Monster Hunter: World	sample	public save-sharing site save from before Iceborne (saves since Iceborne are not supported)
+Monster Train	sample	public metagameSave.json from a GitHub repository
+Monster Train: run	sample	public save-singlePlayer.json from the same repository
+Monster Train 2: run	none	no public run save; the same number and deck layout as Monster Train
 Monster Train 2	sample	public metagameSave.json from a save-editor repository (MIT)
 Moonlighter	sample	public save from savegameworld.com (pc-moonlighter-savegame-100)
 Mortal Shell	sample	public saves from savegameworld.com (pc-mortal-shell-savegame)

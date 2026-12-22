@@ -788,6 +788,71 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = stats.json из AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Итоги всех забегов. Открытия и серебро находятся в progression.json. Сначала закройте игру.
 
+# src/game_ui/monster_train.rs
+
+Pyre health
+= Здоровье Пира
+
+Most Pyre health
+= Наибольшее здоровье Пира
+
+Dragon's hoard
+= Сокровища дракона
+
+Most in the dragon's hoard
+= Предел сокровищ дракона
+
+Pact shards
+= Осколки договора
+
+Clans
+= Кланы
+
+Clans unlocked
+= Открытые кланы
+
+Pyre Hearts
+= Сердца Пира
+
+Cards discovered
+= Найденные карты
+
+Deck ({0})
+= Колода ({0})
+
+Extra attack
+= Доп. атака
+
+Extra health
+= Доп. здоровье
+
+Extra cost
+= Доп. стоимость
+
+Add a copy
+= Добавить копию
+
+A card you change keeps the upgrades of the one it replaces.
+= Заменённая карта сохраняет улучшения прежней.
+
+metagameSave.json from AppData\LocalLow\Shiny Shoe\MonsterTrain. Covenant levels, clan levels, and the clans, cards and artifacts you have. A run in progress is in the saves folder next to it. Close the game first.
+= metagameSave.json из AppData\LocalLow\Shiny Shoe\MonsterTrain. Уровни Завета, уровни кланов, а также ваши кланы, карты и артефакты. Текущий забег лежит рядом в папке saves. Сначала закройте игру.
+
+metagameSave.json from AppData\LocalLow\Shiny Shoe\MonsterTrain2. Covenant levels, clan levels, and the clans, Pyre Hearts, souls, cards and artifacts you have. A run in progress is in the saves folder next to it. Close the game first.
+= metagameSave.json из AppData\LocalLow\Shiny Shoe\MonsterTrain2. Уровни Завета, уровни кланов, а также ваши кланы, сердца Пира, души, карты и артефакты. Текущий забег лежит рядом в папке saves. Сначала закройте игру.
+
+save-singlePlayer.json from the saves folder in AppData\LocalLow\Shiny Shoe\MonsterTrain, while a run is going. Gold, the Pyre and the deck. Close the game first.
+= save-singlePlayer.json из папки saves в AppData\LocalLow\Shiny Shoe\MonsterTrain, пока идёт забег. Золото, Пир и колода. Сначала закройте игру.
+
+save-singlePlayer.json from the saves folder in AppData\LocalLow\Shiny Shoe\MonsterTrain2, while a run is going. Gold, the Pyre and the deck. Close the game first.
+= save-singlePlayer.json из папки saves в AppData\LocalLow\Shiny Shoe\MonsterTrain2, пока идёт забег. Золото, Пир и колода. Сначала закройте игру.
+
+Game screen: Covenant levels, clan levels, and the clans, cards and artifacts you have; in a run's save, the gold, the Pyre's health, pact shards and every card in the deck
+= Экран игры: уровни Завета, уровни кланов, а также ваши кланы, карты и артефакты; в сохранении забега золото, здоровье Пира, осколки договора и каждая карта колоды
+
+Game screen: Covenant levels, clan levels, and the clans, Pyre Hearts, souls, cards and artifacts you have; in a run's save, the gold, the Pyre's health, the dragon's hoard and every card in the deck
+= Экран игры: уровни Завета, уровни кланов, а также ваши кланы, сердца Пира, души, карты и артефакты; в сохранении забега золото, здоровье Пира, сокровища дракона и каждая карта колоды
+
 # src/game_ui/messenger.rs
 
 Arcana spells
@@ -33999,9 +34064,6 @@ Game screen: money, store level and points, the store upgrade and storage levels
 Game screen: pesos. Every other inventory count and story flag is in the Tree. Checked on public saves
 = Экран игры: песо. Все остальные количества в инвентаре и сюжетные флаги находятся в дереве. Проверено на публичных сохранениях
 
-Game screen: the Covenant level you play at, the highest Covenant unlocked and the story progress. Plain JSON; checked on a public save
-= Экран игры: уровень Ковенанта, на котором вы играете, самый высокий открытый Ковенант и сюжетный прогресс. Обычный JSON; проверено на публичном сохранении
-
 Guild rank
 = Ранг гильдии
 
@@ -34064,9 +34126,6 @@ Time in game (seconds)
 
 Tracks inspected
 = Осмотрено следов
-
-metagameSave.json from AppData\\LocalLow\\Shiny Shoe\\MonsterTrain2 (plain JSON). The Covenant level you play at and the highest you have unlocked, and the story progress. Clan levels and unlocked cards are in the Tree.
-= metagameSave.json из AppData\LocalLow\Shiny Shoe\MonsterTrain2 (обычный JSON). Уровень Ковенанта, на котором вы играете, самый высокий открытый вами и сюжетный прогресс. Уровни кланов и открытые карты находятся в дереве.
 
 # Escape from Duckov
 Game screen: money, experience and the day. Easy Save 3 data (the game's own quirk of writing a value without its key is read); checked on a public save

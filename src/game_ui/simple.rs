@@ -17,6 +17,7 @@ pub mod gungeon_flags;
 pub mod crosscode_ids;
 pub mod hyper_light_ids;
 pub mod messenger_ids;
+pub mod monster_train_ids;
 pub mod wizard_ids;
 pub mod dave_ids;
 pub mod mortal_shell_2_ids;
@@ -1048,6 +1049,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.name == hyper_light_ids::NAME {
         super::hyper_light::show(ui, cx);
+    }
+    if [monster_train_ids::RUN, monster_train_ids::RUN_2].contains(&s.name) {
+        super::monster_train::show(ui, cx, s.name == monster_train_ids::RUN_2);
     }
     if s.name == "The Messenger" {
         super::messenger::show(ui, cx);

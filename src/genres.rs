@@ -262,6 +262,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Monster Energy Supercross - The Official Videogame 2", "action"),
     ("Monster Outbreak", "survival"),
     ("Monster Sanctuary", "rpg"),
+    ("Monster Train", "roguelike"),
     ("Morbid: The Seven Acolytes", "soulslike"),
     ("MOTHERGUNSHIP", "shooter"),
     ("Moto Racer 4", "action"),

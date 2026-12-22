@@ -85,6 +85,8 @@
 - Mortal Shell II: set weapon and tarstone levels, and see weapons, shells, tarstones and treasures under their names in the game.
 - Hades II: unlock weapons, aspects, tools, familiars, incantations, Arcana cards and keepsakes, and add resources you haven't found yet.
 - TUNIC: tick weapons, tools, cards, hero relics, golden trophies and manual pages, and set upgrade levels. Saves written on Windows now open on the game screen.
+- Monster Train: new screen for Covenant levels, clans, cards and artifacts, and for the gold, Pyre health and deck of a run.
+- Monster Train 2: clan levels, Pyre Hearts, souls, cards and artifacts by name, and the gold, Pyre health and deck of a run.
 - The Messenger: set your Time Shards and tick the Climbing Claws, Wingsuit, Rope Dart and Lightfoot Tabi.
 - Wizard of Legend: unlock any arcana, signature or relic by name.
 - Megabonk: new screen for silver, shop upgrades, characters, unlocks and run totals.
