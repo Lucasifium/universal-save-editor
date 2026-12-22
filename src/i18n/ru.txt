@@ -20256,9 +20256,6 @@ XP at death
 Campaign Plus wins
 = Победы в Campaign Plus
 
-Builder level, experience and stats, mini medals, equipment and the item slots of the pockets and the bag (item ids only; no name list is available). The island files are not opened.
-= Уровень, опыт и характеристики строителя, мини-медали, снаряжение, а также ячейки предметов в карманах и в сумке (только идентификаторы предметов; списка названий нет). Файлы островов не открываются.
-
 An emulator's 8 KiB .srm / .sav save. Per slot: money, each hero's level, experience, HP and MP, and the level and experience of every weapon and spirit.
 = Сохранение эмулятора .srm / .sav размером 8 КиБ. Для каждого слота: деньги, уровень, опыт, HP и MP каждого героя, а также уровень и опыт каждого оружия и духа.
 
@@ -31818,9 +31815,6 @@ Game screen: the best rating, best time and times completed of every mission (Le
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points. Checked on a public save
 = Экран игры: бюджет, очки ингредиентов, уровень ресторана, рейтинг, места и очки на карте города. Проверено на публичном сохранении
 
-Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened. Checked on a public save
-= Экран игры: уровень, опыт, очки здоровья, атака и защита строителя, мини-медали, снаряжение, а также идентификаторы и количество предметов в карманах и сумке из CMNDAT.BIN слота (сжатые данные открываются и снова запечатываются за вас). Файлы острова не открываются. Проверено на публичном сохранении
-
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = Экран игры: слава каравана, припасы, боевой дух и счётчики, а также таблица рангов, убийств и бонусов к характеристикам каждого героя. Проверено на публичном сохранении
 
@@ -43233,6 +43227,45 @@ Magic and abilities
 
 Learn all magic
 = Выучить всю магию
+
+Building blocks
+= Строительные блоки
+
+Extra hit points
+= Дополнительные очки здоровья
+
+Food and medicine
+= Еда и лекарства
+
+Furniture
+= Мебель
+
+Seeds and plants
+= Семена и растения
+
+Mini medals handed in
+= Сданные мини-медали
+
+Materials that never run out
+= Материалы, которые не кончаются
+
+Make all of them endless
+= Сделать все бесконечными
+
+The game gives these for a completed island list. Materials you haven't found yet aren't listed.
+= Игра даёт их за заполненный список острова. Ещё не найденные материалы здесь не показаны.
+
+Sets every material in your bag to 999, a full slot. Story items are left alone.
+= Ставит каждому материалу в сумке 999, полную ячейку. Сюжетные предметы не меняются.
+
+Set a number for an item you don't have to add it to a free slot of the bag. A second slot of the same item, or the same item in another colour, has a number behind its name.
+= Укажите количество для предмета, которого у вас нет, чтобы добавить его в свободную ячейку сумки. У второй ячейки с тем же предметом или у предмета другого цвета после названия стоит номер.
+
+CMNDAT.BIN from the folder of a save slot (B00, B01 or B02). The builder, mini medals, equipment and items. Buildings are in other files and don't open here.
+= CMNDAT.BIN из папки слота сохранения (B00, B01 или B02). Строитель, мини-медали, снаряжение и предметы. Постройки хранятся в других файлах и здесь не открываются.
+
+Game screen: the builder's level, experience and stats, mini medals, equipment, and the items of the bag and pockets by name. Items can be added, and materials can be set to never run out
+= Экран игры: уровень, опыт и характеристики строителя, мини-медали, снаряжение, а также предметы сумки и панели по названиям. Можно добавлять предметы и делать материалы бесконечными
 
 Jack EXP
 = Опыт: Джек

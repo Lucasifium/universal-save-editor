@@ -113,6 +113,37 @@ pub fn birth_by_sleep(ui: &mut Ui, cx: &mut GameCtx) {
     per_character(ui, cx, "/Commands", tr("Commands"), about);
 }
 
+/// Dragon Quest Builders 2: the bag with a tab for each kind of item, the pockets and the materials that never run out.
+pub fn builders2(ui: &mut Ui, cx: &mut GameCtx) {
+    let bag = [
+        (tr("Materials"), "/Bag/Materials"),
+        (tr("Building blocks"), "/Bag/Building blocks"),
+        (tr("Food and medicine"), "/Bag/Food and medicine"),
+        (tr("Seeds and plants"), "/Bag/Seeds and plants"),
+        (tr("Gear"), "/Bag/Gear"),
+        (tr("Furniture"), "/Bag/Furniture"),
+        (tr("Other items"), "/Bag/Other items"),
+    ];
+    let bag: Vec<_> = bag.into_iter().filter(|(_, p)| cx.get(p).is_some()).map(|(n, p)| (n.to_string(), p.to_string())).collect();
+    let rows = below(cx, "/Bag/Materials", true, crate::fmt::dqb2::STACK);
+    if !rows.is_empty() && super::quick_button(ui, tr("Max crafting materials"), tr("Sets every material in your bag to 999, a full slot. Story items are left alone.")) {
+        for (p, n) in rows {
+            cx.set(&p, n.into());
+        }
+    }
+    if matches!(cx.get("/Pockets"), Some(Value::Object(_))) {
+        panel(ui, tr("Hotbar"), |ui| group(ui, cx, "dqb2_pockets", "/Pockets", ""));
+    }
+    let about = tr("Set a number for an item you don't have to add it to a free slot of the bag. A second slot of the same item, or the same item in another colour, has a number behind its name.");
+    grouped(ui, cx, "dqb2_bag", tr("Bag"), about, &bag);
+    if matches!(cx.get("/Never run out"), Some(Value::Object(_))) {
+        panel(ui, tr("Materials that never run out"), |ui| {
+            super::ff12::ticks(ui, cx, "/Never run out", tr("Make all of them endless"));
+            ui.weak(tr("The game gives these for a completed island list. Materials you haven't found yet aren't listed."));
+        });
+    }
+}
+
 /// Final Fantasy IV: The After Years: gil, party and bag, each with the same tabs for the saves in the file.
 pub fn after_years(ui: &mut Ui, cx: &mut GameCtx) {
     let names = |cx: &GameCtx, path: &str| match cx.get(path) {

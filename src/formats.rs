@@ -255,7 +255,7 @@ pub enum Layer {
     CotlBlocks(Arc<fmt::cotl::Blocks>),
     /// Cult of the Lamb on Apple devices: `ZB` in front of a gzip stream.
     CotlZb,
-    /// Dragon Quest Builders 2 common data: an `aerC` header and one zlib stream.
+    /// Dragon Quest Builders 2 common data: an `aerC` header and one zlib stream. The whole file is kept.
     Dqb2 { header: Arc<Vec<u8>> },
     /// Death Stranding 2: XORed chunks, the game data in LZ4 pieces with an MD5.
     Ds2(Arc<fmt::ds2::Wrap>),

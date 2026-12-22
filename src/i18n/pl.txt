@@ -20256,9 +20256,6 @@ XP at death
 Campaign Plus wins
 = Zwycięstwa w Campaign Plus
 
-Builder level, experience and stats, mini medals, equipment and the item slots of the pockets and the bag (item ids only; no name list is available). The island files are not opened.
-= Poziom, doświadczenie i statystyki budowniczego, mini medale, wyposażenie oraz sloty przedmiotów kieszeni i torby (tylko identyfikatory przedmiotów; lista nazw nie jest dostępna). Pliki wyspy nie są otwierane.
-
 An emulator's 8 KiB .srm / .sav save. Per slot: money, each hero's level, experience, HP and MP, and the level and experience of every weapon and spirit.
 = Zapis emulatora .srm / .sav o rozmiarze 8 KiB. Dla każdego slotu: pieniądze, poziom, doświadczenie, HP i MP każdego bohatera oraz poziom i doświadczenie każdej broni i ducha.
 
@@ -31818,9 +31815,6 @@ Game screen: the best rating, best time and times completed of every mission (Le
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points. Checked on a public save
 = Ekran gry: budżet, punkty składników, poziom restauracji, ocena, liczba miejsc i punkty na mapie miasta. Sprawdzono na publicznym zapisie
 
-Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened. Checked on a public save
-= Ekran gry: poziom, doświadczenie, punkty wytrzymałości, atak i obrona budowniczego, mini medale, wyposażenie oraz identyfikatory i ilości przedmiotów w kieszeniach i torbie, z pliku CMNDAT.BIN slotu (skompresowane dane są otwierane i ponownie zapieczętowane za Ciebie). Pliki wyspy nie są otwierane. Sprawdzono na publicznym zapisie
-
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = Ekran gry: sława karawany, zapasy, morale i liczniki oraz tabela rangi, zabójstw i premii do statystyk każdego bohatera. Sprawdzono na publicznym zapisie
 
@@ -43236,6 +43230,45 @@ Magic and abilities
 
 Learn all magic
 = Naucz całej magii
+
+Building blocks
+= Bloki budowlane
+
+Extra hit points
+= Dodatkowe punkty życia
+
+Food and medicine
+= Jedzenie i leki
+
+Furniture
+= Meble
+
+Seeds and plants
+= Nasiona i rośliny
+
+Mini medals handed in
+= Oddane minimedale
+
+Materials that never run out
+= Materiały, które się nie kończą
+
+Make all of them endless
+= Ustaw wszystkie jako nieskończone
+
+The game gives these for a completed island list. Materials you haven't found yet aren't listed.
+= Gra daje je za ukończoną listę wyspy. Materiałów, których jeszcze nie znaleziono, nie ma na liście.
+
+Sets every material in your bag to 999, a full slot. Story items are left alone.
+= Ustawia każdy materiał w torbie na 999, czyli pełne miejsce. Przedmioty fabularne pozostają bez zmian.
+
+Set a number for an item you don't have to add it to a free slot of the bag. A second slot of the same item, or the same item in another colour, has a number behind its name.
+= Podaj liczbę przy przedmiocie, którego nie masz, aby dodać go do wolnego miejsca w torbie. Drugie miejsce z tym samym przedmiotem lub ten sam w innym kolorze ma numer za nazwą.
+
+CMNDAT.BIN from the folder of a save slot (B00, B01 or B02). The builder, mini medals, equipment and items. Buildings are in other files and don't open here.
+= CMNDAT.BIN z folderu miejsca zapisu (B00, B01 lub B02). Budowniczy, minimedale, wyposażenie i przedmioty. Budowle są w innych plikach i nie otwierają się tutaj.
+
+Game screen: the builder's level, experience and stats, mini medals, equipment, and the items of the bag and pockets by name. Items can be added, and materials can be set to never run out
+= Ekran gry: poziom, doświadczenie i statystyki budowniczego, minimedale, wyposażenie oraz przedmioty z torby i paska szybkiego dostępu według nazw. Można dodawać przedmioty i ustawić materiały jako nieskończone
 
 Jack EXP
 = PD: Jack

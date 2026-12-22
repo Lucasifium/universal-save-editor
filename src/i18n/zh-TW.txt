@@ -20254,9 +20254,6 @@ XP at death
 Campaign Plus wins
 = 戰役+勝利次數
 
-Builder level, experience and stats, mini medals, equipment and the item slots of the pockets and the bag (item ids only; no name list is available). The island files are not opened.
-= 建造者的等級、經驗和屬性、小勳章、裝備，以及口袋和背包的物品欄位(僅物品ID,沒有名稱清單)。不會開啟島嶼檔案。
-
 An emulator's 8 KiB .srm / .sav save. Per slot: money, each hero's level, experience, HP and MP, and the level and experience of every weapon and spirit.
 = 模擬器的 8 KiB .srm / .sav 存檔。每個存檔位:金錢、每位英雄的等級、經驗、HP 和 MP,以及每件武器和精靈的等級與經驗。
 
@@ -31816,9 +31813,6 @@ Game screen: the best rating, best time and times completed of every mission (Le
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points. Checked on a public save
 = 遊戲畫面：預算、食材點數、餐廳等級、評分、座位數和城市地圖點數。已在公開存檔上檢查
 
-Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened. Checked on a public save
-= 遊戲畫面：來自存檔位 CMNDAT.BIN 的建造者等級、經驗、生命值、攻擊和防禦、小獎章、裝備，以及口袋和背包中的物品 ID 和數量（壓縮資料會為你開啟並重新封裝）。不會開啟島嶼檔案。已在公開存檔上檢查
-
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = 遊戲畫面：商隊的聲望、補給、士氣和數量，以及每位英雄的等級、擊殺數和屬性加成的表格。已在公開存檔上檢查
 
@@ -43228,6 +43222,45 @@ Magic and abilities
 
 Learn all magic
 = 學會全部魔法
+
+Building blocks
+= 建築方塊
+
+Extra hit points
+= 額外生命值
+
+Food and medicine
+= 食物和藥品
+
+Furniture
+= 家具
+
+Seeds and plants
+= 種子和植物
+
+Mini medals handed in
+= 已上交的小獎章
+
+Materials that never run out
+= 用不完的素材
+
+Make all of them endless
+= 全部設為無限
+
+The game gives these for a completed island list. Materials you haven't found yet aren't listed.
+= 完成一座島的清單後，遊戲會給予這些。尚未找到的素材不會列出。
+
+Sets every material in your bag to 999, a full slot. Story items are left alone.
+= 將袋子中的每種素材設為 999，即一格的上限。劇情物品保持不變。
+
+Set a number for an item you don't have to add it to a free slot of the bag. A second slot of the same item, or the same item in another colour, has a number behind its name.
+= 為沒有的物品輸入數量，即可將其放入袋子的空格。同一物品的第二格或其他顏色的同一物品，名稱後會帶編號。
+
+CMNDAT.BIN from the folder of a save slot (B00, B01 or B02). The builder, mini medals, equipment and items. Buildings are in other files and don't open here.
+= 存檔位資料夾（B00、B01 或 B02）中的 CMNDAT.BIN。建造師、小獎章、裝備和物品。建築保存在其他檔案中，無法在此開啟。
+
+Game screen: the builder's level, experience and stats, mini medals, equipment, and the items of the bag and pockets by name. Items can be added, and materials can be set to never run out
+= 遊戲畫面：建造師的等級、經驗和屬性、小獎章、裝備，以及按名稱列出的袋子和快捷列物品。可以添加物品，也可以讓素材用不完
 
 Jack EXP
 = 傑克經驗

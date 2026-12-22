@@ -20262,9 +20262,6 @@ XP at death
 Campaign Plus wins
 = Siege in Campaign Plus
 
-Builder level, experience and stats, mini medals, equipment and the item slots of the pockets and the bag (item ids only; no name list is available). The island files are not opened.
-= Level, Erfahrung und Werte des Builders, Minimedaillen, Ausrüstung und die Gegenstandsfächer der Taschen und des Beutels (nur Gegenstands-IDs; keine Namensliste verfügbar). Die Inseldateien werden nicht geöffnet.
-
 An emulator's 8 KiB .srm / .sav save. Per slot: money, each hero's level, experience, HP and MP, and the level and experience of every weapon and spirit.
 = Ein 8-KiB-.srm-/.sav-Spielstand eines Emulators. Pro Slot: Geld sowie Stufe, Erfahrung, LP und MP jedes Helden und Stufe und Erfahrung jeder Waffe und jedes Geistes.
 
@@ -31824,9 +31821,6 @@ Game screen: the best rating, best time and times completed of every mission (Le
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points. Checked on a public save
 = Spielansicht: das Budget, Zutatenpunkte, Restaurantlevel, Bewertung, Sitzplätze und Stadtkartenpunkte. An einem öffentlichen Spielstand geprüft
 
-Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened. Checked on a public save
-= Spielansicht: Level, Erfahrung, Trefferpunkte, Angriff und Verteidigung des Builders, die Mini-Medaillen, die Ausrüstung sowie die Gegenstands-IDs und Mengen der Taschen und des Beutels, aus der CMNDAT.BIN des Slots (die komprimierten Daten werden für Sie geöffnet und wieder versiegelt). Die Inseldateien werden nicht geöffnet. An einem öffentlichen Spielstand geprüft
-
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = Spielansicht: Ansehen, Vorräte, Moral und Anzahlen der Karawane sowie eine Tabelle mit Rang, Kills und Wertebonus jedes Helden. An einem öffentlichen Spielstand geprüft
 
@@ -43235,6 +43229,45 @@ Magic and abilities
 
 Learn all magic
 = Alle Zauber lernen
+
+Building blocks
+= Bausteine
+
+Extra hit points
+= Zusätzliche Lebenspunkte
+
+Food and medicine
+= Essen und Medizin
+
+Furniture
+= Möbel
+
+Seeds and plants
+= Samen und Pflanzen
+
+Mini medals handed in
+= Abgegebene Mini-Medaillen
+
+Materials that never run out
+= Materialien, die nie ausgehen
+
+Make all of them endless
+= Alle unerschöpflich machen
+
+The game gives these for a completed island list. Materials you haven't found yet aren't listed.
+= Das Spiel vergibt sie für eine vollständige Insel-Liste. Noch nicht gefundene Materialien stehen nicht in der Liste.
+
+Sets every material in your bag to 999, a full slot. Story items are left alone.
+= Setzt jedes Material in Ihrer Tasche auf 999, einen vollen Platz. Gegenstände der Geschichte bleiben unverändert.
+
+Set a number for an item you don't have to add it to a free slot of the bag. A second slot of the same item, or the same item in another colour, has a number behind its name.
+= Geben Sie bei einem fehlenden Gegenstand eine Anzahl ein, um ihn in einen freien Platz der Tasche zu legen. Ein zweiter Platz mit demselben Gegenstand oder derselbe in anderer Farbe hat eine Nummer hinter dem Namen.
+
+CMNDAT.BIN from the folder of a save slot (B00, B01 or B02). The builder, mini medals, equipment and items. Buildings are in other files and don't open here.
+= CMNDAT.BIN aus dem Ordner eines Speicherplatzes (B00, B01 oder B02). Bauer, Mini-Medaillen, Ausrüstung und Gegenstände. Bauwerke liegen in anderen Dateien und lassen sich hier nicht öffnen.
+
+Game screen: the builder's level, experience and stats, mini medals, equipment, and the items of the bag and pockets by name. Items can be added, and materials can be set to never run out
+= Spielansicht: Stufe, Erfahrung und Werte des Bauers, Mini-Medaillen, Ausrüstung und die Gegenstände von Tasche und Schnellleiste mit Namen. Gegenstände lassen sich hinzufügen, und Materialien können unerschöpflich werden
 
 Jack EXP
 = Jack: EP

@@ -20256,9 +20256,6 @@ XP at death
 Campaign Plus wins
 = Vittorie Campaign Plus
 
-Builder level, experience and stats, mini medals, equipment and the item slots of the pockets and the bag (item ids only; no name list is available). The island files are not opened.
-= Livello, esperienza e statistiche del costruttore, mini medaglie, equipaggiamento e slot degli oggetti di tasche e borsa (solo ID degli oggetti; nessun elenco di nomi disponibile). I file dell'isola non vengono aperti.
-
 An emulator's 8 KiB .srm / .sav save. Per slot: money, each hero's level, experience, HP and MP, and the level and experience of every weapon and spirit.
 = Un salvataggio .srm / .sav da 8 KiB di un emulatore. Per ogni slot: denaro, livello, esperienza, PS e PM di ogni eroe, e livello ed esperienza di ogni arma e spirito.
 
@@ -31818,9 +31815,6 @@ Game screen: the best rating, best time and times completed of every mission (Le
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points. Checked on a public save
 = Schermata del gioco: il budget, i punti ingredienti, il livello del ristorante, la valutazione, i posti a sedere e i punti della mappa della città. Verificato su un salvataggio pubblico
 
-Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened. Checked on a public save
-= Schermata del gioco: livello, esperienza, punti ferita, attacco e difesa del costruttore, le mini medaglie, l'equipaggiamento e gli ID e le quantità degli oggetti nelle tasche e nella borsa, da CMNDAT.BIN dello slot (i dati compressi vengono aperti e risigillati per te). I file dell'isola non vengono aperti. Verificato su un salvataggio pubblico
-
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = Schermata del gioco: fama, provviste, morale e conteggi della carovana e una tabella con grado, uccisioni e bonus alle statistiche di ogni eroe. Verificato su un salvataggio pubblico
 
@@ -43236,6 +43230,45 @@ Magic and abilities
 
 Learn all magic
 = Impara tutte le magie
+
+Building blocks
+= Blocchi da costruzione
+
+Extra hit points
+= Punti vita extra
+
+Food and medicine
+= Cibo e medicine
+
+Furniture
+= Mobili
+
+Seeds and plants
+= Semi e piante
+
+Mini medals handed in
+= Minimedaglie consegnate
+
+Materials that never run out
+= Materiali che non finiscono mai
+
+Make all of them endless
+= Rendili tutti infiniti
+
+The game gives these for a completed island list. Materials you haven't found yet aren't listed.
+= Il gioco li concede quando l'elenco di un'isola è completo. I materiali non ancora trovati non compaiono.
+
+Sets every material in your bag to 999, a full slot. Story items are left alone.
+= Porta ogni materiale nella borsa a 999, uno spazio pieno. Gli oggetti della storia restano invariati.
+
+Set a number for an item you don't have to add it to a free slot of the bag. A second slot of the same item, or the same item in another colour, has a number behind its name.
+= Imposta un numero per un oggetto che non hai per aggiungerlo a uno spazio libero della borsa. Un secondo spazio dello stesso oggetto, o lo stesso in un altro colore, ha un numero dopo il nome.
+
+CMNDAT.BIN from the folder of a save slot (B00, B01 or B02). The builder, mini medals, equipment and items. Buildings are in other files and don't open here.
+= CMNDAT.BIN dalla cartella di uno slot di salvataggio (B00, B01 o B02). Il costruttore, le minimedaglie, l'equipaggiamento e gli oggetti. Le costruzioni sono in altri file e non si aprono qui.
+
+Game screen: the builder's level, experience and stats, mini medals, equipment, and the items of the bag and pockets by name. Items can be added, and materials can be set to never run out
+= Schermata del gioco: livello, esperienza e statistiche del costruttore, minimedaglie, equipaggiamento e gli oggetti di borsa e barra rapida per nome. Si possono aggiungere oggetti e rendere infiniti i materiali
 
 Jack EXP
 = ESP Jack

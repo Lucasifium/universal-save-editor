@@ -20254,9 +20254,6 @@ XP at death
 Campaign Plus wins
 = キャンペーン+の勝利数
 
-Builder level, experience and stats, mini medals, equipment and the item slots of the pockets and the bag (item ids only; no name list is available). The island files are not opened.
-= ビルダーのレベル・経験値・能力、ちいさなメダル、装備、ポケットとバッグのアイテム枠(アイテムIDのみ。名前リストはありません)。島のファイルは開きません。
-
 An emulator's 8 KiB .srm / .sav save. Per slot: money, each hero's level, experience, HP and MP, and the level and experience of every weapon and spirit.
 = エミュレーターの8 KiBの.srm / .savセーブ。スロットごとに、所持金、各キャラクターのレベル・経験値・HP・MP、各武器と精霊のレベルと経験値。
 
@@ -31816,9 +31813,6 @@ Game screen: the best rating, best time and times completed of every mission (Le
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points. Checked on a public save
 = ゲーム画面: 予算、食材ポイント、レストランのレベル、評価、座席数、街のマップポイント。公開セーブで確認済みですが
 
-Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened. Checked on a public save
-= ゲーム画面: スロットの CMNDAT.BIN にある、ビルダーのレベル、経験値、ヒットポイント、攻撃力と防御力、ちいさなメダル、装備、ポケットとバッグのアイテム ID と数量 (圧縮データは自動で開き、再び封じられます)。島のファイルは開きません。公開セーブで確認済みですが
-
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = ゲーム画面: キャラバンの名声、物資、士気、人数、および各ヒーローのランク、撃破数、ステータスボーナスの表。公開セーブで確認済みですが
 
@@ -43223,6 +43217,45 @@ Magic and abilities
 
 Learn all magic
 = 魔法をすべて習得
+
+Building blocks
+= ブロック
+
+Extra hit points
+= 追加HP
+
+Food and medicine
+= 料理と薬
+
+Furniture
+= 家具
+
+Seeds and plants
+= 種と植物
+
+Mini medals handed in
+= 渡したちいさなメダル
+
+Materials that never run out
+= なくならない素材
+
+Make all of them endless
+= すべて無限にする
+
+The game gives these for a completed island list. Materials you haven't found yet aren't listed.
+= 島のリストを完成させるともらえるものです。まだ見つけていない素材は表示されません。
+
+Sets every material in your bag to 999, a full slot. Story items are left alone.
+= ふくろの素材をすべて999個 (1枠の上限) にします。ストーリー用のアイテムは変わりません。
+
+Set a number for an item you don't have to add it to a free slot of the bag. A second slot of the same item, or the same item in another colour, has a number behind its name.
+= 持っていないアイテムに数を入れると、ふくろの空き枠に追加されます。同じアイテムの2つ目の枠や色違いは、名前の後に番号が付きます。
+
+CMNDAT.BIN from the folder of a save slot (B00, B01 or B02). The builder, mini medals, equipment and items. Buildings are in other files and don't open here.
+= セーブスロットのフォルダー (B00、B01、B02) の CMNDAT.BIN。ビルダー、ちいさなメダル、装備、アイテム。建築物は別のファイルにあり、ここでは開けません。
+
+Game screen: the builder's level, experience and stats, mini medals, equipment, and the items of the bag and pockets by name. Items can be added, and materials can be set to never run out
+= ゲーム画面: ビルダーのレベル、経験値、能力値、ちいさなメダル、装備、ふくろとホットバーのアイテム (名前で表示)。アイテムの追加や、素材を無限にすることもできます
 
 Jack EXP
 = ジャックの経験値

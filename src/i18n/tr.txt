@@ -20256,9 +20256,6 @@ XP at death
 Campaign Plus wins
 = Campaign Plus zaferleri
 
-Builder level, experience and stats, mini medals, equipment and the item slots of the pockets and the bag (item ids only; no name list is available). The island files are not opened.
-= İnşaatçının seviyesi, deneyimi ve istatistikleri, mini madalyalar, ekipman ile ceplerin ve çantanın eşya slotları (yalnızca eşya kimlikleri; ad listesi yoktur). Ada dosyaları açılmaz.
-
 An emulator's 8 KiB .srm / .sav save. Per slot: money, each hero's level, experience, HP and MP, and the level and experience of every weapon and spirit.
 = Bir emülatörün 8 KiB'lık .srm / .sav kaydı. Her slot için: para, her kahramanın seviyesi, deneyimi, HP ve MP değerleri ile her silahın ve ruhun seviyesi ve deneyimi.
 
@@ -31818,9 +31815,6 @@ Game screen: the best rating, best time and times completed of every mission (Le
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points. Checked on a public save
 = Oyun ekranı: bütçe, malzeme puanları, restoran seviyesi, puan, koltuklar ve şehir haritası puanları. Herkese açık bir kayıtta denetlendi
 
-Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened. Checked on a public save
-= Oyun ekranı: inşaatçının seviyesi, deneyimi, can puanları, saldırısı ve savunması, mini madalyalar, teçhizat ile ceplerin ve çantanın eşya kimlikleri ve miktarları; yuvanın CMNDAT.BIN dosyasından (sıkıştırılmış veri sizin için açılır ve yeniden mühürlenir). Ada dosyaları açılmaz. Herkese açık bir kayıtta denetlendi
-
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = Oyun ekranı: kervanın şöhreti, erzakı, morali ve sayıları ile her kahramanın derecesi, öldürmeleri ve istatistik bonuslarından oluşan bir tablo. Herkese açık bir kayıtta denetlendi
 
@@ -43233,6 +43227,45 @@ Magic and abilities
 
 Learn all magic
 = Tüm büyüleri öğren
+
+Building blocks
+= Yapı blokları
+
+Extra hit points
+= Ek can puanı
+
+Food and medicine
+= Yiyecek ve ilaç
+
+Furniture
+= Mobilya
+
+Seeds and plants
+= Tohumlar ve bitkiler
+
+Mini medals handed in
+= Teslim edilen mini madalyalar
+
+Materials that never run out
+= Hiç bitmeyen malzemeler
+
+Make all of them endless
+= Hepsini sınırsız yap
+
+The game gives these for a completed island list. Materials you haven't found yet aren't listed.
+= Oyun bunları tamamlanan ada listesi için verir. Henüz bulmadığınız malzemeler listede yoktur.
+
+Sets every material in your bag to 999, a full slot. Story items are left alone.
+= Çantanızdaki her malzemeyi 999 yapar, yani dolu bir yuva. Hikâye eşyalarına dokunulmaz.
+
+Set a number for an item you don't have to add it to a free slot of the bag. A second slot of the same item, or the same item in another colour, has a number behind its name.
+= Sahip olmadığınız bir eşyayı çantanın boş bir yuvasına eklemek için sayısını girin. Aynı eşyanın ikinci yuvasının veya başka renginin adının ardında bir numara bulunur.
+
+CMNDAT.BIN from the folder of a save slot (B00, B01 or B02). The builder, mini medals, equipment and items. Buildings are in other files and don't open here.
+= Bir kayıt yuvasının klasöründeki (B00, B01 veya B02) CMNDAT.BIN. İnşaatçı, mini madalyalar, ekipman ve eşyalar. Yapılar başka dosyalardadır ve burada açılmaz.
+
+Game screen: the builder's level, experience and stats, mini medals, equipment, and the items of the bag and pockets by name. Items can be added, and materials can be set to never run out
+= Oyun ekranı: inşaatçının seviyesi, deneyimi ve özellikleri, mini madalyalar, ekipman, çanta ve kısayol çubuğundaki eşyalar adlarıyla. Eşya eklenebilir ve malzemeler sınırsız yapılabilir
 
 Jack EXP
 = Jack DP

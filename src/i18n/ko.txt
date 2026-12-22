@@ -20256,9 +20256,6 @@ XP at death
 Campaign Plus wins
 = 캠페인 플러스 승리
 
-Builder level, experience and stats, mini medals, equipment and the item slots of the pockets and the bag (item ids only; no name list is available). The island files are not opened.
-= 건축가의 레벨, 경험치, 능력치, 미니 메달, 장비, 주머니와 가방의 아이템 슬롯(아이템 ID만 해당, 이름 목록 없음). 섬 파일은 열지 않습니다.
-
 An emulator's 8 KiB .srm / .sav save. Per slot: money, each hero's level, experience, HP and MP, and the level and experience of every weapon and spirit.
 = 에뮬레이터의 8 KiB .srm / .sav 세이브입니다. 슬롯별: 돈, 각 영웅의 레벨, 경험치, HP, MP, 그리고 모든 무기와 정령의 레벨과 경험치.
 
@@ -31818,9 +31815,6 @@ Game screen: the best rating, best time and times completed of every mission (Le
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points. Checked on a public save
 = 게임 화면: 예산, 재료 포인트, 레스토랑 레벨, 평점, 좌석, 도시 지도 포인트. 공개 세이브로 확인했으며
 
-Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened. Checked on a public save
-= 게임 화면: 빌더의 레벨, 경험치, 체력, 공격력, 방어력, 미니 메달, 장비, 주머니와 가방에 있는 아이템의 ID와 수량(슬롯의 CMNDAT.BIN 기준이며, 압축 데이터는 자동으로 열고 다시 봉인합니다). 섬 파일은 열지 않습니다. 공개 세이브로 확인했으며
-
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = 게임 화면: 캐러밴의 명성, 보급품, 사기, 개수 및 각 영웅의 랭크, 처치 수, 능력치 보너스 표. 공개 세이브로 확인했으며
 
@@ -43238,6 +43232,45 @@ Magic and abilities
 
 Learn all magic
 = 모든 마법 습득
+
+Building blocks
+= 건축 블록
+
+Extra hit points
+= 추가 체력
+
+Food and medicine
+= 음식과 약
+
+Furniture
+= 가구
+
+Seeds and plants
+= 씨앗과 식물
+
+Mini medals handed in
+= 건넨 작은 메달
+
+Materials that never run out
+= 떨어지지 않는 재료
+
+Make all of them endless
+= 모두 무한으로 만들기
+
+The game gives these for a completed island list. Materials you haven't found yet aren't listed.
+= 섬 목록을 완성하면 게임에서 주는 것입니다. 아직 찾지 못한 재료는 표시되지 않습니다.
+
+Sets every material in your bag to 999, a full slot. Story items are left alone.
+= 가방의 모든 재료를 한 칸의 최대치인 999개로 설정합니다. 이야기 아이템은 그대로 둡니다.
+
+Set a number for an item you don't have to add it to a free slot of the bag. A second slot of the same item, or the same item in another colour, has a number behind its name.
+= 없는 아이템에 개수를 넣으면 가방의 빈칸에 추가됩니다. 같은 아이템의 두 번째 칸이나 다른 색상은 이름 뒤에 번호가 붙습니다.
+
+CMNDAT.BIN from the folder of a save slot (B00, B01 or B02). The builder, mini medals, equipment and items. Buildings are in other files and don't open here.
+= 저장 슬롯 폴더(B00, B01, B02)의 CMNDAT.BIN. 빌더, 작은 메달, 장비, 아이템. 건축물은 다른 파일에 있어 여기서 열리지 않습니다.
+
+Game screen: the builder's level, experience and stats, mini medals, equipment, and the items of the bag and pockets by name. Items can be added, and materials can be set to never run out
+= 게임 화면: 빌더의 레벨, 경험치와 능력치, 작은 메달, 장비, 가방과 단축 바의 아이템(이름으로 표시). 아이템을 추가하고 재료를 무한으로 만들 수 있습니다
 
 Jack EXP
 = 잭 경험치

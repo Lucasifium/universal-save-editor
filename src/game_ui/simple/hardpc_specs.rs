@@ -172,6 +172,28 @@ pub const SOPFFO: Spec = Spec {
     ],
 };
 
+// ------------------------------------------------------------------ Dragon Quest Builders 2
+
+pub const DQB2: Spec = Spec {
+    name: "Dragon Quest Builders 2",
+    tab: "Builder",
+    accent: (90, 150, 235),
+    kind: Some(crate::fmt::dqb2::KIND),
+    markers: &["/Builder/Level"],
+    subtitle: tx("CMNDAT.BIN from the folder of a save slot (B00, B01 or B02). The builder, mini medals, equipment and items. Buildings are in other files and don't open here."),
+    tiles: &[(tx("Level"), "/Builder/Level"), (tx("Experience"), "/Builder/Experience"), (tx("Mini medals"), "/Mini medals/Held"), (tx("Mini medals handed in"), "/Mini medals/Deposited")],
+    sections: &[
+    Section { title: tx("Stats"), rows: &[
+        (tx("Hit points"), "/Builder/Hit points"), (tx("Extra hit points"), "/Builder/Hit points bonus"), (tx("Attack"), "/Builder/Attack"), (tx("Defence"), "/Builder/Defence"),
+    ] },
+    Section { title: tx("Equipment"), rows: &[
+        (tx("Weapon"), "/Equipment/Weapon"), (tx("Hammer"), "/Equipment/Hammer"), (tx("Shield"), "/Equipment/Shield"), (tx("Armour"), "/Equipment/Armour"),
+    ] },
+    ],
+    lists: &[],
+    tables: &[],
+};
+
 // ------------------------------------------------------------------ Single Player Tarkov (SPT)
 
 pub const SPT: Spec = Spec {

@@ -298,6 +298,7 @@ pub static SPECS: &[Spec] = &[
     FF4AY,
     SOM2018,
     SOPFFO,
+    DQB2,
     SPT,
     ARKHAM_CITY,
     GRANDIA2,

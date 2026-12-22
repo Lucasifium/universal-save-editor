@@ -52,6 +52,7 @@ pub mod chronicon;
 pub mod lastremnant;
 pub mod lastremnant_items;
 pub mod dqb2;
+pub mod dqb2_items;
 pub mod gothic;
 pub mod saofb;
 pub mod torchlight;

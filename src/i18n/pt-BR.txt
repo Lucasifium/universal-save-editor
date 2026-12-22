@@ -20262,9 +20262,6 @@ XP at death
 Campaign Plus wins
 = Vitórias na Campanha+
 
-Builder level, experience and stats, mini medals, equipment and the item slots of the pockets and the bag (item ids only; no name list is available). The island files are not opened.
-= Nível, experiência e atributos do construtor, minimedalhas, equipamento e os espaços de itens dos bolsos e da bolsa (apenas IDs de itens; não há lista de nomes). Os arquivos de ilha não são abertos.
-
 An emulator's 8 KiB .srm / .sav save. Per slot: money, each hero's level, experience, HP and MP, and the level and experience of every weapon and spirit.
 = Um save .srm / .sav de 8 KiB de emulador. Por slot: dinheiro, nível, experiência, PV e PM de cada herói, e nível e experiência de cada arma e espírito.
 
@@ -31827,9 +31824,6 @@ Game screen: the best rating, best time and times completed of every mission (Le
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points. Checked on a public save
 = Tela do jogo: o orçamento, pontos de ingredientes, nível do restaurante, avaliação, assentos e pontos do mapa da cidade. Verificado em um save público
 
-Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened. Checked on a public save
-= Tela do jogo: o nível, experiência, pontos de vida, ataque e defesa do construtor, as mini medalhas, o equipamento, e os ids e quantidades de itens dos bolsos e da bolsa, a partir do CMNDAT.BIN do slot (os dados compactados são abertos e selados de novo para você). Os arquivos da ilha não são abertos. Verificado em um save público
-
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = Tela do jogo: a renown, os suprimentos, a moral e as contagens da caravana e uma tabela com o rank, abates e bônus de atributos de cada herói. Verificado em um save público
 
@@ -43235,6 +43229,45 @@ Magic and abilities
 
 Learn all magic
 = Aprender todas as magias
+
+Building blocks
+= Blocos de construção
+
+Extra hit points
+= Pontos de vida extras
+
+Food and medicine
+= Comida e remédios
+
+Furniture
+= Móveis
+
+Seeds and plants
+= Sementes e plantas
+
+Mini medals handed in
+= Minimedalhas entregues
+
+Materials that never run out
+= Materiais que nunca acabam
+
+Make all of them endless
+= Tornar todos infinitos
+
+The game gives these for a completed island list. Materials you haven't found yet aren't listed.
+= O jogo concede estes ao completar a lista de uma ilha. Materiais que você ainda não encontrou não aparecem.
+
+Sets every material in your bag to 999, a full slot. Story items are left alone.
+= Define cada material da bolsa em 999, um espaço cheio. Itens da história não mudam.
+
+Set a number for an item you don't have to add it to a free slot of the bag. A second slot of the same item, or the same item in another colour, has a number behind its name.
+= Defina uma quantidade para um item que você não tem para adicioná-lo a um espaço livre da bolsa. Um segundo espaço do mesmo item, ou o mesmo em outra cor, tem um número após o nome.
+
+CMNDAT.BIN from the folder of a save slot (B00, B01 or B02). The builder, mini medals, equipment and items. Buildings are in other files and don't open here.
+= CMNDAT.BIN da pasta de um espaço de salvamento (B00, B01 ou B02). O construtor, as minimedalhas, o equipamento e os itens. As construções ficam em outros arquivos e não abrem aqui.
+
+Game screen: the builder's level, experience and stats, mini medals, equipment, and the items of the bag and pockets by name. Items can be added, and materials can be set to never run out
+= Tela do jogo: nível, experiência e atributos do construtor, minimedalhas, equipamento e os itens da bolsa e da barra rápida por nome. É possível adicionar itens e tornar os materiais infinitos
 
 Jack EXP
 = EXP de Jack
