@@ -13429,7 +13429,7 @@ Wildnisleben
 = Wildnisleben
 
 Will and the shop
-= 意志とショップ
+= Willとショップ
 
 A slot_N_steam.json save. Each hero's experience and whether the hero is unlocked, and the gems, stars, food and fame of a run in progress.
 = slot_N_steam.json のセーブ。各ヒーローの経験値と解放状態、進行中のランの宝石・星・食料・名声を編集できます。

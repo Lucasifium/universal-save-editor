@@ -13432,7 +13432,7 @@ Wildnisleben
 = Wildnisleben
 
 Will and the shop
-= 意志與商店
+= Will 與商店
 
 A slot_N_steam.json save. Each hero's experience and whether the hero is unlocked, and the gems, stars, food and fame of a run in progress.
 = slot_N_steam.json 存檔。每位英雄的經驗和是否已解鎖，以及進行中一局的寶石、星星、食物和聲望。

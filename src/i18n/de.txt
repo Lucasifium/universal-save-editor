@@ -13437,7 +13437,7 @@ Wildnisleben
 = Wildnisleben
 
 Will and the shop
-= Wille und der Laden
+= Will und der Laden
 
 A slot_N_steam.json save. Each hero's experience and whether the hero is unlocked, and the gems, stars, food and fame of a run in progress.
 = Ein Spielstand slot_N_steam.json. Erfahrung jedes Helden und ob er freigeschaltet ist, dazu Edelsteine, Sterne, Proviant und Ruhm eines laufenden Durchgangs.

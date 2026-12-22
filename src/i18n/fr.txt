@@ -13441,7 +13441,7 @@ Wildnisleben
 = Wildnisleben
 
 Will and the shop
-= Volonté et la boutique
+= Will et la boutique
 
 A slot_N_steam.json save. Each hero's experience and whether the hero is unlocked, and the gems, stars, food and fame of a run in progress.
 = Une sauvegarde slot_N_steam.json. L'expérience de chaque héros et s'il est débloqué, ainsi que les gemmes, étoiles, vivres et la renommée d'une partie en cours.
