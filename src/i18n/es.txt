@@ -747,6 +747,868 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# data/games/megabonk.toml
+
+Refresh
+= Refrescar
+
+Tome slots
+= Espacios para tomos
+
+Boombox
+= Radiocasete
+
+Toggler
+= Conmutador
+
+Shop upgrades
+= Mejoras de la tienda
+
+Elites killed
+= Élites eliminados
+
+Minibosses killed
+= Minijefes eliminados
+
+Final bosses killed
+= Jefes finales eliminados
+
+Items picked up
+= Objetos recogidos
+
+Silver earned
+= Plata ganada
+
+Challenges completed
+= Desafíos completados
+
+progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop upgrades, characters, and the characters, weapons, items and skins you have unlocked. Close the game first.
+= progression.json de AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Plata, mejoras de la tienda, personajes y los personajes, armas, objetos y aspectos que has desbloqueado. Cierra antes el juego.
+
+stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
+= stats.json de AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Los totales de todas las partidas. Los desbloqueos y la plata están en progression.json. Cierra antes el juego.
+
+# data/games/timespinner.toml
+
+Orb experience
+= Experiencia de los orbes
+
+Familiar experience
+= Experiencia de los familiares
+
+TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experience, the health, aura and sand upgrades you found, your items and gear, and what your orbs have learned. Close the game first.
+= TSSave.sav de Saved Games\Timespinner\Timespinner\AllPlayers. Dinero, experiencia, las mejoras de salud, aura y arena que encontraste, tus objetos y equipo, y lo que han aprendido tus orbes. Cierra antes el juego.
+
+Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
+= Marca algo y guarda; Lunais lo tendrá desde entonces. Solo aparece lo que aún no tienes, y un hechizo o anillo necesita antes su orbe. Los objetos y el equipo empiezan con uno. Las tarjetas y los objetos de la historia no aparecen.
+
+# src/game_ui/minecraft_dungeons.rs
+
+Gilded with
+= Dorado con
+
+New gear is as strong as the best item you carry. Set its rarity, power and enchantments under Items.
+= El equipo nuevo es tan fuerte como el mejor objeto que llevas. Ajusta su rareza, poder y encantamientos en Objetos.
+
+A hero's save (Players\\Active\\*.dat). Level, emeralds, and everything you wear and carry by name with its rarity, power and enchantments, plus items to add. Close the game first.
+= La partida de un héroe (Players\Active\*.dat). Nivel, esmeraldas y todo lo que llevas por su nombre con rareza, poder y encantamientos, y objetos para añadir. Cierra antes el juego.
+
+Game screen: level, emeralds, gold and Eyes of Ender, the gear you wear, and every weapon, armor and artifact by name, with rarity, power, enchantments and gilding to change and items to add
+= Pantalla del juego: nivel, esmeraldas, oro y ojos de ender, el equipo que llevas y cada arma, armadura y artefacto por su nombre, con rareza, poder, encantamientos y dorado modificables y objetos para añadir
+
+# src/game_ui/minecraft_dungeons_2.rs
+
+Enchantment
+= Encantamiento
+
+Effect
+= Efecto
+
+Own effect
+= Efecto propio
+
+Enchantment books
+= Libros de encantamiento
+
+Enchantment points
+= Puntos de encantamiento
+
+Echo Shards
+= Fragmentos de eco
+
+Village Merchant level
+= Nivel del mercader de la aldea
+
+Blacksmith level
+= Nivel del herrero
+
+Enchantsmith level
+= Nivel del encantador
+
+Melee weapon
+= Arma cuerpo a cuerpo
+
+Ranged weapon
+= Arma a distancia
+
+Talisman
+= Talismán
+
+Opens at level {0}
+= Se abre en el nivel {0}
+
+A book has nothing to change: owning it lets the Enchantsmith use its enchantment.
+= Un libro no tiene nada que cambiar: al tenerlo, el encantador puede usar su encantamiento.
+
+New gear is as strong as the best item you carry. Set its rarity, power and effects under Items.
+= El equipo nuevo es tan fuerte como el mejor objeto que llevas. Ajusta su rareza, poder y efectos en Objetos.
+
+Minecart stations
+= Estaciones de vagonetas
+
+Game screen: emeralds, Echo Shards, level and the town merchants, the twelve gear slots, and every weapon, armor piece, artifact, talisman and enchantment book by name, with rarity, power, effects and enchantment to change and items to add
+= Pantalla del juego: esmeraldas, fragmentos de eco, nivel y los mercaderes del pueblo, los doce huecos de equipo y cada arma, armadura, artefacto, talismán y libro de encantamiento por su nombre, con rareza, poder, efectos y encantamiento modificables y objetos para añadir
+
+A Character .sav file from AppData\\Local\\Dungeons2\\Saved\\SaveGames. Emeralds, level, the town merchants, everything you wear and carry by name with its rarity, power, effects and enchantment, and items to add. Close the game first. Only offline heroes are saved on your PC.
+= Un archivo Character .sav de AppData\Local\Dungeons2\Saved\SaveGames. Esmeraldas, nivel, los mercaderes del pueblo, todo lo que llevas por su nombre con rareza, poder, efectos y encantamiento, y objetos para añadir. Cierra antes el juego. Solo los héroes sin conexión se guardan en tu PC.
+
+# src/game_ui/hellpoint.rs
+
+Game screen: axions, health, energy, the eight stats, equipment, and items by name with the ones you can add
+= Pantalla del juego: axiones, salud, energía, los ocho atributos, equipo y objetos por nombre, con los que puedes añadir
+
+The .hp file of your character from AppData\\LocalLow\\Cradle Games\\Hellpoint. Axions, stats, equipment, and every weapon, armor piece, module, conductor and material by name, with the ones you can add. Close the game first.
+= El archivo .hp de tu personaje, en AppData\LocalLow\Cradle Games\Hellpoint. Axiones, atributos, equipo y todas las armas, piezas de armadura, módulos, conductores y materiales por nombre, con los que puedes añadir. Cierra primero el juego.
+
+Items you don't have yet are greyed out and can be added. Keys, blueprints and story items are listed only once you have them.
+= Los objetos que aún no tienes aparecen en gris y se pueden añadir. Las llaves, los planos y los objetos de la historia solo aparecen cuando ya los tienes.
+
+Only items you carry are listed.
+= Solo aparecen los objetos que llevas.
+
+Body module
+= Módulo corporal
+
+Mind module
+= Módulo mental
+
+Healing method
+= Método de curación
+
+Chest
+= Torso
+
+Main hand
+= Mano principal
+
+Conductors
+= Conductores
+
+Cognition
+= Cognición
+
+Foresight
+= Previsión
+
+Reflex
+= Reflejos
+
+Load
+= Carga
+
+# src/games.rs
+
+Game screen: gold, items by name, items and eggs you can add, and the level, experience and skill points of every monster you keep
+= Pantalla del juego: oro, objetos por nombre, objetos y huevos que puedes añadir, y el nivel, la experiencia y los puntos de habilidad de todos tus monstruos
+
+# src/fmt/monster_sanctuary.rs
+
+Savegame1.dat (one file per slot) from Documents\\My Games\\Monster Sanctuary\\<user id>. Gold, the items you carry by name, food, potions, materials, catalysts and eggs you can add, and the level, experience and skill points of every monster in your party, in storage and on the farm. Close the game first.
+= Savegame1.dat (un archivo por ranura) de Documents\My Games\Monster Sanctuary\<user id>. Oro, los objetos que llevas por su nombre, comida, pociones, materiales, catalizadores y huevos que puedes añadir, y el nivel, la experiencia y los puntos de habilidad de todos tus monstruos. Cierra primero el juego.
+
+Tick an item and save; it joins your inventory. Only items you don't have yet are listed, and each starts with one. Weapons, accessories, keys and story items are left out.
+= Marca un objeto y guarda; se añadirá a tu inventario. Solo aparecen los que aún no tienes, y de cada uno recibes una unidad. No se incluyen armas, accesorios, llaves ni objetos de la historia.
+
+Catalysts
+= Catalizadores
+
+Reward boxes
+= Cajas de recompensa
+
+Level badges
+= Insignias de nivel
+
+Skill potions
+= Pociones de habilidad
+
+# src/fmt/gvas_add.rs
+
+Tunics
+= Túnicas
+
+Game screen: ore, health, stamina, spirit slots and items, and weapons, tunics, spirits and emotes to add
+= Pantalla de juego: mineral, salud, resistencia, ranuras de espíritu y objetos, y armas, túnicas, espíritus y gestos para añadir
+
+SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina, spirit slots, what Umbra carries, and the weapons, tunics, spirits and emotes you can add. Close the game first.
+= SaveGame1.sav (un archivo por ranura) de AppData\Local\Blue Fire\Saved\SaveGames. Mineral, salud, resistencia, ranuras de espíritu, lo que lleva Umbra, y las armas, túnicas, espíritus y gestos que puedes añadir. Cierra antes el juego.
+
+Tick something and save; Umbra has it from then on. Only what you don't have yet is listed.
+= Marca algo y guarda; Umbra lo tendrá desde entonces. Solo aparece lo que aún no tienes.
+
+# src/fmt/gvas_add.rs
+
+Equipped sword
+= Espada equipada
+
+Audio logs
+= Audiodiarios
+
+Game screen: the best deaths and times of every level and part, abilities, the equipped sword, and swords, artifacts and audio logs to add
+= Pantalla de juego: las mejores muertes y tiempos de cada nivel y parte, habilidades, la espada equipada, y espadas, artefactos y audiodiarios para añadir
+
+Tick a sword, artifact or audio log and save; it counts as found from then on. Only ones you don't have yet are listed.
+= Marca una espada, un artefacto o un audiodiario y guarda; desde entonces cuenta como encontrado. Solo aparecen los que aún no tienes.
+
+Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, which abilities are unlocked, your sword, and the swords, artifacts and audio logs you can add. The game has no currency. Close the game first.
+= Ghostrunner.sav de %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<ID de Steam> (los archivos de ajustes y logros que lo acompañan son aparte). Las mejores muertes y tiempos de cada nivel y parte, las habilidades desbloqueadas, tu espada, y las espadas, artefactos y audiodiarios que puedes añadir. El juego no tiene moneda. Cierra antes el juego.
+
+# src/game_ui/momodora.rs
+
+Find an item
+= Buscar un objeto
+
+# src/game_ui/momodora.rs
+
+Game screen: munny, health, and the active and passive items by name
+= Pantalla de juego: munny, salud y los objetos activos y pasivos por nombre
+
+slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health, and the items Kaho carries and wears. Close the game first.
+= slot1.sav (un archivo por ranura) de AppData\Local\MomodoraRUtM. Munny, salud y los objetos que Kaho lleva y tiene equipados. Cierra antes el juego.
+
+Active item
+= Objeto activo
+
+Passive item
+= Objeto pasivo
+
+Only items you have are listed. What you take off goes back to your items.
+= Solo aparecen los objetos que tienes. Lo que te quitas vuelve a tus objetos.
+
+Key items are left out. An equipped item can't be unticked here.
+= Los objetos clave no aparecen. Un objeto equipado no se puede desmarcar aquí.
+
+# src/games.rs
+
+Game screen: money, experience, upgrades, items and gear, and orbs, spells, rings, relics and familiars to add
+= Pantalla de juego: dinero, experiencia, mejoras, objetos y equipo, y orbes, hechizos, anillos, reliquias y familiares para añadir
+
+# src/fmt/deaths_door.rs
+
+Game screen: soul energy, the four stats, life seeds and shrine shards, and weapons, spells, shiny things and doors to add
+= Pantalla del juego: energía de almas, los cuatro atributos, semillas de vida y fragmentos de santuario. Además, armas, hechizos, objetos brillantes y puertas que puedes añadir
+
+Save_slot1.sav (2, 3) from AppData\\LocalLow\\Acid Nerve\\DeathsDoor\\SAVEDATA. Soul energy, the four stats, life seeds and shrine shards. Add weapons, spells, shiny things and doors. Close the game first.
+= Save_slot1.sav (2, 3) de AppData\LocalLow\Acid Nerve\DeathsDoor\SAVEDATA. Energía de almas, los cuatro atributos, semillas de vida y fragmentos de santuario. Añade armas, hechizos, objetos brillantes y puertas. Cierra primero el juego.
+
+Shiny things
+= Objetos brillantes
+
+Doors
+= Puertas
+
+Tick something and save; the crow has it from then on, and it no longer lies in the world. Only what you don't have yet is listed. Story items are left out.
+= Marca algo y guarda; el cuervo lo tendrá desde entonces y ya no estará en el mundo. Solo aparece lo que aún no tienes. Los objetos de la historia no están.
+
+# src/game_ui/simple/specs/part_02.rs
+
+GameSlot_<n>.sav: Lily's level and blight, prayer heals, the spirit upgrade materials and every spirit's level. Add the spirits, relics and abilities you don't have yet.
+= GameSlot_<n>.sav: nivel y Blight de Lily, curaciones de oración, los materiales de mejora de espíritus y el nivel de cada espíritu. Añade los espíritus, reliquias y habilidades que aún no tienes.
+
+Tick a spirit, relic or ability and save; Lily has it from then on. Only ones you don't have yet are listed. A new spirit starts at level 1.
+= Marca un espíritu, una reliquia o una habilidad y guarda; Lily lo tendrá desde entonces. Solo aparece lo que aún no tienes. Un espíritu nuevo empieza en el nivel 1.
+
+Stone Tablet Fragments
+= Fragmentos de tablilla de piedra
+
+Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls, every spirit's level, and any spirit, relic or ability to add
+= Pantalla del juego: nivel, blight (experiencia) y curaciones de oración de Lily, Stagnant Blight, Furious Blight y Ancient Souls, y el nivel de cada espíritu. Además, espíritus, reliquias y habilidades que puedes añadir
+
+# src/game_ui/monster_train.rs
+
+Pyre health
+= Salud de la Pira
+
+Most Pyre health
+= Salud máxima de la Pira
+
+Dragon's hoard
+= Tesoro del dragón
+
+Most in the dragon's hoard
+= Máximo del tesoro del dragón
+
+Pact shards
+= Fragmentos del pacto
+
+Clans
+= Clanes
+
+Clans unlocked
+= Clanes desbloqueados
+
+Pyre Hearts
+= Corazones de la Pira
+
+Cards discovered
+= Cartas descubiertas
+
+Deck ({0})
+= Mazo ({0})
+
+Extra attack
+= Ataque extra
+
+Extra health
+= Salud extra
+
+Extra cost
+= Coste extra
+
+Add a copy
+= Añadir una copia
+
+A card you change keeps the upgrades of the one it replaces.
+= Una carta cambiada conserva las mejoras de la que sustituye.
+
+metagameSave.json from AppData\LocalLow\Shiny Shoe\MonsterTrain. Covenant levels, clan levels, and the clans, cards and artifacts you have. A run in progress is in the saves folder next to it. Close the game first.
+= metagameSave.json de AppData\LocalLow\Shiny Shoe\MonsterTrain. Niveles de Pacto, niveles de clan y los clanes, cartas y artefactos que tienes. La partida en curso está en la carpeta saves de al lado. Cierra antes el juego.
+
+metagameSave.json from AppData\LocalLow\Shiny Shoe\MonsterTrain2. Covenant levels, clan levels, and the clans, Pyre Hearts, souls, cards and artifacts you have. A run in progress is in the saves folder next to it. Close the game first.
+= metagameSave.json de AppData\LocalLow\Shiny Shoe\MonsterTrain2. Niveles de Pacto, niveles de clan y los clanes, corazones de la Pira, almas, cartas y artefactos que tienes. La partida en curso está en la carpeta saves de al lado. Cierra antes el juego.
+
+save-singlePlayer.json from the saves folder in AppData\LocalLow\Shiny Shoe\MonsterTrain, while a run is going. Gold, the Pyre and the deck. Close the game first.
+= save-singlePlayer.json de la carpeta saves en AppData\LocalLow\Shiny Shoe\MonsterTrain, mientras hay una partida en curso. Oro, la Pira y el mazo. Cierra antes el juego.
+
+save-singlePlayer.json from the saves folder in AppData\LocalLow\Shiny Shoe\MonsterTrain2, while a run is going. Gold, the Pyre and the deck. Close the game first.
+= save-singlePlayer.json de la carpeta saves en AppData\LocalLow\Shiny Shoe\MonsterTrain2, mientras hay una partida en curso. Oro, la Pira y el mazo. Cierra antes el juego.
+
+Game screen: Covenant levels, clan levels, and the clans, cards and artifacts you have; in a run's save, the gold, the Pyre's health, pact shards and every card in the deck
+= Pantalla del juego: niveles de Pacto, niveles de clan y los clanes, cartas y artefactos que tienes; en el guardado de una partida, el oro, la salud de la Pira, los fragmentos del pacto y cada carta del mazo
+
+Game screen: Covenant levels, clan levels, and the clans, Pyre Hearts, souls, cards and artifacts you have; in a run's save, the gold, the Pyre's health, the dragon's hoard and every card in the deck
+= Pantalla del juego: niveles de Pacto, niveles de clan y los clanes, corazones de la Pira, almas, cartas y artefactos que tienes; en el guardado de una partida, el oro, la salud de la Pira, el tesoro del dragón y cada carta del mazo
+
+# src/game_ui/messenger.rs
+
+Arcana spells
+= Hechizos arcanos
+
+Signature
+= Distintivo
+
+Find an arcana
+= Buscar un arcano
+
+Find a relic
+= Buscar una reliquia
+
+Ticks everything in this list.
+= Marca todo lo de esta lista.
+
+Also carried (shown only):
+= También llevas (solo se muestra):
+
+Gear you add early lets you into places the story opens later. Shop upgrades are bought in the game with the shards.
+= El equipo que añadas antes de tiempo te deja entrar en lugares que la historia abre más tarde. Las mejoras de la tienda se compran en el juego con los fragmentos.
+
+SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first.
+= SaveGame.txt de %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (cada carácter está cifrado; se descifra y se vuelve a cifrar). Fragmentos de tiempo, equipo, tiempo de juego, muertes y Nueva partida+ de cada ranura. Cierra antes el juego.
+
+Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you
+= Pantalla del juego: fragmentos de tiempo, equipo, tiempo de juego, muertes y número de Nueva partida+ de cada ranura. El texto cifrado se descifra y se vuelve a cifrar por ti
+
+GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.
+= GameData.gd de AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, leído y escrito en el sitio). Gemas del caos, tiempo de juego, atuendos, arcanos y reliquias. Cierra antes el juego.
+
+Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock. .NET BinaryFormatter, read and written in place
+= Pantalla del juego: gemas del caos, tiempo de juego, los atuendos y todos los arcanos, distintivos y reliquias para desbloquear. .NET BinaryFormatter, leído y escrito en el sitio
+
+# src/games.rs
+
+Game screen: silver, gold, shop upgrades, every character's XP and runs, and unlocks for characters, weapons, tomes, items and skins, plus the totals in stats.json. Saves up to version 1.0.17
+= Pantalla del juego: plata, oro, mejoras de la tienda, la experiencia y las partidas de cada personaje, y desbloqueos de personajes, armas, tomos, objetos y aspectos, además de los totales de stats.json. Partidas hasta la versión 1.0.17
+
+# src/game_ui/tunic.rs
+
+Effigies
+= Efigies
+
+Hero relic
+= Reliquia del héroe
+
+Extra card slots
+= Ranuras de carta adicionales
+
+Manual pages
+= Páginas del manual
+
+Pages {0} and {1}
+= Páginas {0} y {1}
+
+Golden trophies
+= Trofeos dorados
+
+A level is what you get for an offering and money at a shrine. The hero relics come late in the story.
+= Un nivel es lo que recibes en un santuario a cambio de una ofrenda y dinero. Las reliquias del héroe llegan tarde en la historia.
+
+A .tunic file from AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. The game writes a new file at every rest, so edit the newest one. Close the game first.
+= Un archivo .tunic de AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. El juego escribe un archivo nuevo en cada descanso, así que edita el más reciente. Cierra antes el juego.
+
+Game screen: money, flasks, berries, bombs, keys and offerings, every weapon and tool, the cards and how many you can wear, upgrade levels, hero relics, golden trophies and the pages of the manual
+= Pantalla de juego: dinero, frascos, bayas, bombas, llaves y ofrendas, todas las armas y herramientas, las cartas y cuántas puedes llevar, niveles de mejora, reliquias del héroe, trofeos dorados y las páginas del manual
+
+# src/games.rs
+
+Game screen: gearbits, keys, medkits, grenades and health, the guns you own, hold and have upgraded, every cloak, sword and companion, the skills from the shops, and the modules, monoliths and warp points of each area
+= Pantalla de juego: gearbits, llaves, botiquines, granadas y salud, las armas que tienes, llevas y has mejorado, cada capa, espada y compañero, las habilidades de las tiendas y los módulos, monolitos y puntos de teletransporte de cada zona
+
+# src/game_ui/hyper_light.rs
+
+Fuchsia
+= Fucsia
+
+Blue-green
+= Verde azulado
+
+Ochre
+= Ocre
+
+North
+= Norte
+
+East
+= Este
+
+South
+= Sur
+
+West
+= Oeste
+
+Town
+= Ciudad
+
+{0}, number {1}
+= {0}, número {1}
+
+Pack
+= Mochila
+
+Gearbits to spend
+= Gearbits por gastar
+
+Medkit places bought
+= Espacios de botiquín comprados
+
+Grenade places bought
+= Espacios de granada comprados
+
+First gun
+= Primera arma
+
+Second gun
+= Segunda arma
+
+Upgraded
+= Mejorada
+
+Companion
+= Compañero
+
+Modules
+= Módulos
+
+The modules you have found in each area. They light up its pillar and open its module doors.
+= Los módulos que has encontrado en cada zona. Activan su pilar y abren sus puertas de módulos.
+
+Monoliths read
+= Monolitos leídos
+
+Warp points
+= Puntos de teletransporte
+
+Drifter
+= Drifter
+
+Medkits
+= Botiquines
+
+Gun energy (%)
+= Energía del arma (%)
+
+HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter. A save only loads on the PC that made it, and editing doesn't change that. Close the game first.
+= HyperLight_RecordOfTheDrifter_0.sav (y _1, _2, _3) de %LOCALAPPDATA%\HyperLightDrifter. Una partida solo carga en el PC que la creó, y editarla no cambia eso. Cierra antes el juego.
+
+# src/game_ui/schedule1.rs
+
+# src/game_ui/dave.rs
+
+Game screen: gold, Bei, chef flames, research and trust points, every sushi ingredient, ore and material by name with a Max crafting materials button, and your staff's levels and skills. The save's encryption is removed and put back on save
+= Pantalla del juego: oro, Bei, llamas de chef, puntos de investigación y de confianza, cada ingrediente de sushi, mineral y material por su nombre con un botón para llenar los materiales de fabricación, y los niveles y habilidades de tu personal. El cifrado de la partida se quita y se vuelve a poner al guardar
+
+Ingredients ({0})
+= Ingredientes ({0})
+
+Ingredient
+= Ingrediente
+
+Branch
+= Sucursal
+
+Materials ({0})
+= Materiales ({0})
+
+Add a material
+= Añadir un material
+
+Pick one
+= Elige uno
+
+Serving
+= Servicio
+
+Procurement
+= Abastecimiento
+
+Appeal
+= Encanto
+
+e.g. tuna
+= p. ej. tuna
+
+e.g. ore
+= p. ej. ore
+
+Raises every ore, salvage and fish part you already have to 9,999, the most the game keeps. Boss parts are left alone.
+= Sube a 9999, el máximo del juego, cada mineral, chatarra y parte de pez que ya tienes. Las partes de jefes no se tocan.
+
+Every material you have is at its most already.
+= Todos los materiales que tienes ya están al máximo.
+
+# src/game_ui/crosscode.rs
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). The auto save is the one the game continues from. Close the game first.
+= cc.save de %LOCALAPPDATA%\CrossCode (el cifrado de cada ranura se quita y se vuelve a poner por ti; las ranuras que no cambies conservan sus bytes). El juego continúa desde el guardado automático. Cierra el juego antes.
+
+Game screen: for the auto save and every save slot, credits, level, experience, the count of every food, trade item and piece of gear by name, and what Lea wears; skill points of the auto save. Key items are left alone, and slots you don't change keep their bytes
+= Pantalla del juego: para el guardado automático y cada ranura, créditos, nivel, experiencia, la cantidad de cada comida, objeto de intercambio y pieza de equipo por su nombre, y lo que lleva puesto Lea; puntos de habilidad del guardado automático. Los objetos clave no se tocan y las ranuras que no cambies conservan sus bytes
+
+Save slot
+= Ranura de guardado
+
+Only what you have
+= Solo lo que tienes
+
+Trade items
+= Objetos de intercambio
+
+Add-on items
+= Objetos de la expansión
+
+Nothing
+= Nada
+
+e.g. sandwich
+= p. ej. sandwich
+
+e.g. leaf
+= p. ej. leaf
+
+e.g. visor
+= p. ej. visor
+
+e.g. skates
+= p. ej. skates
+
+Raises every trade item you already have to 99, in the save slot picked below.
+= Sube a 99 cada objeto de intercambio que ya tienes, en la ranura elegida abajo.
+
+Every trade item you have is at 99 already.
+= Todos los objetos de intercambio que tienes ya están en 99.
+
+# src/game_ui/schedule1.rs
+
+Packaging
+= Envase
+
+Storage racks
+= Estanterías
+
+Not packaged
+= Sin envasar
+
+Relationship
+= Relación
+
+Property
+= Propiedad
+
+Product
+= Producto
+
+Asking price
+= Precio de venta
+
+Listed for sale
+= En venta
+
+Max relationships
+= Relaciones al máximo
+
+People ({0})
+= Personas ({0})
+
+Products ({0})
+= Productos ({0})
+
+e.g. beth
+= p. ej. beth
+
+Every stack is full already.
+= Todas las pilas ya están llenas.
+
+Fill every stack
+= Llenar todas las pilas
+
+Raises every stack you already have to the most that fits one slot.
+= Sube cada pila que ya tienes al máximo que cabe en un hueco.
+
+Raises the ingredients, supplies and packaging you already have to a full stack.
+= Sube los ingredientes, suministros y envases que ya tienes a una pila completa.
+
+Pick an item to fill an empty slot. The last slot holds the cash you carry.
+= Elige un objeto para llenar un hueco vacío. El último hueco guarda el efectivo que llevas.
+
+Sets the relationship with everyone you have unlocked to 5, the highest.
+= Pone en 5, el máximo, la relación con todas las personas que has desbloqueado.
+
+Everyone you have unlocked likes you as much as they can.
+= Todas las personas que has desbloqueado ya te aprecian al máximo.
+
+Relationships go from 0 to 5. Only customers can be unlocked here; suppliers and dealers come with the story.
+= Las relaciones van de 0 a 5. Aquí solo se pueden desbloquear clientes; los proveedores y traficantes llegan con la historia.
+
+Prices go from $1 to $999. Buyers still turn down a price they find too high.
+= Los precios van de 1 $ a 999 $. Los compradores siguen rechazando un precio que les parezca demasiado alto.
+
+Money.json. The cash you carry is in Inventory.json, in the player's own folder.
+= Money.json. El efectivo que llevas está en Inventory.json, en la carpeta del jugador.
+
+One property or business, with the storage racks standing in it
+= Una propiedad o un negocio, con las estanterías que hay dentro
+
+Inventory.json
+= Inventory.json
+
+WorldStorageEntities.json
+= WorldStorageEntities.json
+
+NPCs.json
+= NPCs.json
+
+Products.json
+= Products.json
+
+Game screens for the save's own files: the cash and items you carry, storage racks, bank balance, rank, product prices, relationships, dealers' cash, time of day and the organisation's name
+= Pantallas del juego para los archivos propios de la partida: el efectivo y los objetos que llevas, estanterías, saldo bancario, rango, precios de los productos, relaciones, efectivo de los traficantes, hora del día y nombre de la organización
+
+Money.json, Rank.json, Inventory.json, Products.json, NPCs.json, … (open one file at a time)
+= Money.json, Rank.json, Inventory.json, Products.json, NPCs.json, … (abre los archivos de uno en uno)
+
+# src/games.rs
+
+Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count, unlocked shells, weapons and seals, and weapon and tarstone levels
+= Pantalla del juego: Gold, Gloom y Glimpses, sus totales históricos, la cantidad de cada objeto, los cascarones, armas y sellos desbloqueados, y los niveles de armas y piedras de alquitrán
+
+# src/game_ui/mortal_shell_2.rs
+
+Weapon levels
+= Niveles de armas
+
+Sidearms
+= Armas secundarias
+
+Seals
+= Sellos
+
+Fragile
+= Frágil
+
+Weapon: combat
+= Arma: combate
+
+Weapon: infusion
+= Arma: infusión
+
+Weapon: ability
+= Arma: habilidad
+
+Sidearm: combat
+= Arma secundaria: combate
+
+Sidearm: infusion
+= Arma secundaria: infusión
+
+Sidearm: ability
+= Arma secundaria: habilidad
+
+Tarstones ({0})
+= Piedras de alquitrán ({0})
+
+Max weapon levels
+= Maximizar niveles de armas
+
+Max tarstone levels
+= Maximizar piedras de alquitrán
+
+Raises every weapon listed here to its highest level. No ore is spent.
+= Sube cada arma de esta lista a su nivel máximo. No gasta mineral.
+
+Raises every tarstone you own to level 3.
+= Sube a nivel 3 todas tus piedras de alquitrán.
+
+Every weapon is at its highest level already.
+= Todas las armas están ya al nivel máximo.
+
+Every tarstone is at its highest level already.
+= Todas las piedras de alquitrán están ya al nivel máximo.
+
+Only weapons the save already keeps a level for are listed.
+= Solo aparecen las armas cuyo nivel ya guarda la partida.
+
+# src/game_ui/hades.rs
+
+Add resources
+= Añadir recursos
+
+Aspects go up to rank 5, and 0 means the aspect is locked. The fourth aspect of each weapon is a hidden one; its reveal counts as seen.
+= Los aspectos llegan al rango 5 y 0 significa bloqueado. El cuarto aspecto de cada arma está oculto; su revelación cuenta como vista.
+
+Aspects go up to rank 5. What you own can be lowered to rank 1 but not taken away. The fourth aspect of each weapon is a hidden one; its reveal counts as seen.
+= Los aspectos llegan al rango 5. Lo que tienes puede bajar al rango 1, pero no quitarse. El cuarto aspecto de cada arma está oculto; su revelación cuenta como vista.
+
+Bonds go up to rank 3. A tool is 1 when you have it and 2 when it is upgraded.
+= Los vínculos llegan al rango 3. Una herramienta vale 1 si la tienes y 2 si está mejorada.
+
+Familiars and tools
+= Familiares y herramientas
+
+Game screen: all currencies, weapon aspects and their ranks, House Contractor work, keepsakes, relationships, fish and God Mode
+= Pantalla del juego: todas las monedas, aspectos de armas y sus rangos, obras del contratista de la Casa, recuerdos, relaciones, peces y Modo Dios
+
+Game screen: every resource, weapons, aspects, tools, familiars, incantations, Arcana cards, keepsakes, vows and the Grasp limit
+= Pantalla del juego: todos los recursos, armas, aspectos, herramientas, familiares, conjuros, cartas de Arcanos, recuerdos, votos y el límite de Agarre
+
+Gathering tools
+= Herramientas de recolección
+
+Give and max all of these
+= Dar y maximizar todo esto
+
+Give every weapon and max every aspect
+= Dar todas las armas y maximizar todos los aspectos
+
+House Contractor
+= Contratista de la Casa
+
+Incantations
+= Conjuros
+
+Keepsakes you don't have yet
+= Recuerdos que aún no tienes
+
+Key upgrades
+= Mejoras clave
+
+Lit incantations are done. The ones that move the story along are left to the Cauldron.
+= Los conjuros iluminados ya están hechos. Los que hacen avanzar la historia se dejan al Caldero.
+
+Night upgrades
+= Mejoras de la noche
+
+Resources you haven't found yet. Set a count and save; they join the others.
+= Recursos que aún no has encontrado. Pon una cantidad y guarda; se unirán a los demás.
+
+Supporting upgrades
+= Mejoras de apoyo
+
+The Crossroads
+= La Encrucijada
+
+Weapons and aspects
+= Armas y aspectos
+
+Work that changes your escape attempts. A later step brings the ones before it. Decorations and story work are left to the game.
+= Obras que cambian tus intentos de fuga. Un paso posterior incluye los anteriores. La decoración y las obras de la historia quedan para el juego.
+
+# src/fmt/gvas_items.rs
+
+Everything else is in the Values tab.
+= Todo lo demás está en la pestaña Valores.
+
+Tick an item and save; it joins Eve's inventory. Only items you don't have yet are listed. Story items and add-on content are left out.
+= Marca un objeto y guarda; pasará al inventario de Eve. Solo aparecen los objetos que aún no tienes. No se incluyen objetos de la historia ni contenido adicional.
+
+Tick an item or set a count and save; it joins your bag. Only items you don't have yet are listed. Weapons, keys and story items are left out.
+= Marca un objeto o pon una cantidad y guarda; pasará a tu bolsa. Solo aparecen los objetos que aún no tienes. No se incluyen armas, llaves ni objetos de la historia.
+
+Nano Suits
+= Nanotrajes
+
+Hairstyles
+= Peinados
+
+Glasses
+= Gafas
+
+Earrings
+= Pendientes
+
+Adam and Lily's outfits
+= Trajes de Adam y Lily
+
+Drone packs
+= Paquetes de dron
+
+Exospines
+= Exospines
+
+Amulets
+= Amuletos
+
+Defense parts
+= Piezas de defensa
+
+Clothing
+= Ropa
+
+Upgrade materials
+= Materiales de mejora
+
+StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. The save's checksum is written again on save.
+= StellarBladeSave00.sav en %LOCALAPPDATA%\SB\Saved\SaveGames\<Id. de Steam>. La suma de comprobación se vuelve a escribir al guardar.
+
+Game screen: Ergo, level, humanity, the six stats, and every item by name with its count. Add amulets, defense parts, clothing, consumables and upgrade materials
+= Pantalla del juego: Ergo, nivel, humanidad, las seis características y cada objeto por su nombre con su cantidad. Añade amuletos, piezas de defensa, ropa, consumibles y materiales de mejora
+
+Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and every item by name with its count. Add Nano Suits, hairstyles, accessories, gear and Exospines, or max out the crafting materials
+= Pantalla del juego: salud, escudo, indicadores, nivel, experiencia y puntos de habilidad de Eve, el tiempo de juego y la dificultad, y cada objeto por su nombre con su cantidad. Añade nanotrajes, peinados, accesorios, engranajes y Exospines, o llena los materiales de fabricación
+
+Game screen: health of the player and other characters, money, every item by name with its count and the ammo it holds, and the save count
+= Pantalla del juego: salud del jugador y de otros personajes, dinero, cada objeto por su nombre con su cantidad y la munición que lleva, y el número de guardados
+
+# src/game_ui/re_box.rs
+
 # ARK: Survival Evolved
 
 Game screen: every survivor's stat levels and inventory, tamed creatures' wild and tamed levels and imprint, and the stacks in every storage box, with items added by name and a Max crafting materials button. The character file has stat levels, engram points and every engram
@@ -2712,9 +3574,6 @@ Game screen: money, supplies, oil, building materials, reputation and every hero
 Game screen: money, the day and every ingredient
 = Pantalla del juego: dinero, el día y todos los ingredientes
 
-Game screen: ore, health, stamina and spirit slots
-= Pantalla del juego: mineral, salud, resistencia y ranuras de espíritus
-
 Game screen: souls and fury
 = Pantalla del juego: almas y furia
 
@@ -2798,9 +3657,6 @@ Rounds loaded
 
 SaveGame.sav from AppData\\LocalLow\\Awesome Games Studio\\Fury Unleashed. Hero level, skill points, skill levels and totals. Close the game first.
 = SaveGame.sav de AppData\LocalLow\Awesome Games Studio\Fury Unleashed. Nivel del héroe, puntos de habilidad, niveles de habilidades y totales. Cierra primero el juego.
-
-SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina and spirit slots. Close the game first.
-= SaveGame1.sav (un archivo por ranura) de AppData\Local\Blue Fire\Saved\SaveGames. Mineral, salud, resistencia y ranuras de espíritus. Cierra primero el juego.
 
 SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans, Mini-Qwasas, stickers and high scores. Close the game first.
 = SaveGame1_EE.sav (un archivo por ranura) de AppData\Local\NoStraightRoads\Saved\SaveGames. Fans, Mini-Qwasas, pegatinas y mejores puntuaciones. Cierra primero el juego.
@@ -3523,9 +4379,6 @@ Game screen: FAB chips, stem cells, Erebus tokens and DNA upgrade levels for eac
 Game screen: Faz Tokens and the level of every character
 = Pantalla del juego: Faz Tokens y el nivel de cada personaje
 
-Game screen: axions, health, energy and the healing charge
-= Pantalla del juego: axiones, salud, energía y la carga de curación
-
 Game screen: cash, experience, research points and every component and module in stock
 = Pantalla del juego: dinero, experiencia, puntos de investigación y todos los componentes y módulos en almacén
 
@@ -3538,9 +4391,6 @@ Game screen: fruit and the collected totals
 Game screen: gold and the health and magic upgrades of the first ten save slots, and the Showdown gems
 = Pantalla del juego: oro y las mejoras de salud y magia de las diez primeras ranuras, y las gemas de Showdown
 
-Game screen: gold, and the level, experience and skill points of every monster you keep
-= Pantalla del juego: oro, y el nivel, la experiencia y los puntos de habilidad de todos tus monstruos
-
 Game screen: health, ammunition and the unlocked weapon types
 = Pantalla del juego: salud, munición y los tipos de arma desbloqueados
 
@@ -3549,9 +4399,6 @@ Game screen: level, experience, gold, New Game+ and the levels of the gear and s
 
 Game screen: money for each player of the save
 = Pantalla del juego: dinero de cada jugador de la partida
-
-Game screen: money, experience, and the health, aura and sand upgrades
-= Pantalla del juego: dinero, experiencia y las mejoras de salud, aura y arena
 
 Game screen: money, experience, power, life and magic levels, lives, keys and morality of each save slot
 = Pantalla del juego: dinero, experiencia, niveles de poder, vida y magia, vidas, llaves y moralidad de cada ranura
@@ -3571,9 +4418,6 @@ Game screen: money, salary, the staff limit, the standing with City Hall and the
 Game screen: money, tabs, debt and the skills of every officer
 = Pantalla del juego: dinero, Tabs, deuda y las habilidades de todos los agentes
 
-Game screen: munny, health and maximum health
-= Pantalla del juego: munny, salud y salud máxima
-
 Game screen: points, level, experience and the fish you caught
 = Pantalla del juego: puntos, nivel, experiencia y los peces que has capturado
 
@@ -3582,9 +4426,6 @@ Game screen: quills, T.W.I.T. Coins, butterflies and tonic ingredients
 
 Game screen: scraps, gold and artifacts in the stash, the day and the dungeon record
 = Pantalla del juego: chatarras, oro y artefactos del alijo, el día y el historial de mazmorras
-
-Game screen: soul energy, the four stats, life seeds and shrine shards
-= Pantalla del juego: energía de almas, los cuatro atributos, semillas de vida y fragmentos de santuario
 
 Game screen: the day, the workbench level and the count of every item in the backpack and boxes
 = Pantalla del juego: el día, el nivel del banco de trabajo y la cantidad de cada objeto de la mochila y las cajas
@@ -3808,12 +4649,6 @@ Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. L
 SaveGame_0_0.sav (the host's save) from AppData\\Local\\Helden\\Saved\\SaveGames. The scraps, gold and artifacts in the stash, the day and the dungeon record. Close the game first.
 = SaveGame_0_0.sav (la partida del anfitrión) de AppData\Local\Helden\Saved\SaveGames. Chatarras, oro y artefactos del alijo, el día y el historial de mazmorras. Cierra primero el juego.
 
-Save_slot1.sav (2, 3) from AppData\\LocalLow\\Acid Nerve\\DeathsDoor\\SAVEDATA. Soul energy, the four stats, life seeds and shrine shards. Close the game first.
-= Save_slot1.sav (2, 3) de AppData\LocalLow\Acid Nerve\DeathsDoor\SAVEDATA. Energía de almas, los cuatro atributos, semillas de vida y fragmentos de santuario. Cierra primero el juego.
-
-Savegame1.dat (one file per slot) from Documents\\My Games\\Monster Sanctuary\\<user id>. Gold, and the level, experience and skill points of every monster in your party, storage and on the farm. Items are kept as numbers and stay in the Tree. Close the game first.
-= Savegame1.dat (un archivo por ranura) de Documents\My Games\Monster Sanctuary\<user id>. Oro, y el nivel, la experiencia y los puntos de habilidad de todos tus monstruos. Los objetos se guardan como números y se quedan en el Árbol. Cierra primero el juego.
-
 Scraps
 = Chatarras
 
@@ -3874,17 +4709,11 @@ SystemPlayer.sav, LocalPlayer_2.sav (split screen)
 T.W.I.T. Coins
 = T.W.I.T. Coins
 
-TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experience, kills and the health, aura and sand upgrades you found. Items are kept as numbers and stay in the Tree. Close the game first.
-= TSSave.sav de Saved Games\Timespinner\Timespinner\AllPlayers. Dinero, experiencia y las mejoras de salud, aura y arena. Los objetos se guardan como números y se quedan en el Árbol. Cierra primero el juego.
-
 Tabs
 = Tabs
 
 Tenants housed
 = Inquilinos alojados
-
-The .hp file of your character from AppData\\LocalLow\\Cradle Games\\Hellpoint. Axions, health and energy. Items are kept as ids and stay in the Tree. Close the game first.
-= *.hp de AppData\LocalLow\Cradle Games\Hellpoint. Axiones, salud, energía y la carga de curación. Los objetos se guardan como números y se quedan en el Árbol. Cierra primero el juego.
 
 The .prp file of your game from the Saves folder in the game's install folder. The day, the workbench level and the count of every item you carry or keep in boxes, with money among them. Close the game first.
 = *.prp de <carpeta del juego>\Saves. El día, el nivel del banco de trabajo y la cantidad de cada objeto de la mochila y las cajas. Cierra primero el juego.
@@ -3976,9 +4805,6 @@ slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and 
 slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pagies, the quills already paid to Trowzer, and the health, energy and play coin totals. What you collected in each world stays in the Tree. Close the game first.
 = slot0.dat (1, 2) de AppData\LocalLow\Playtonic Ltd\Yooka-Laylee. Pagies sin gastar, plumas pagadas a Trowzer y los totales de Boosters, Extenders y Play Coins. Lo recogido en cada mundo se queda en el Árbol. Cierra primero el juego.
 
-slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health and maximum health. Items are kept as numbers and stay in the Tree. Close the game first.
-= slot1.sav (un archivo por ranura) de AppData\Local\MomodoraRUtM. Munny, salud y salud máxima. Los objetos se guardan como números y se quedan en el Árbol. Cierra primero el juego.
-
 Save slot 4
 = Ranura de guardado 4
 
@@ -4004,6 +4830,200 @@ Save slot 10
 
 The item goes in a free slot of the box.
 = El objeto va a un espacio libre del baúl.
+
+# src/game_ui/team_cherry.rs
+
+A map shows the rooms you have walked through; the rest fills in at a bench once you have the quill.
+= Un mapa muestra las salas por las que has pasado; el resto se completa en un banco cuando tienes la pluma.
+
+A ticked tool is yours. The number is how many uses it has left; a bench refills it.
+= Una herramienta marcada es tuya. El número indica los usos que le quedan; se rellena en un banco.
+
+Add one of:
+= Añadir uno:
+
+Ascended
+= Ascendido
+
+Attuned
+= Sintonizado
+
+Radiant
+= Radiante
+
+Beaten
+= Vencido
+
+Bellway stations
+= Estaciones de Bellway
+
+Bellways
+= Bellways
+
+Benches
+= Bancos
+
+Black Egg Temple
+= Black Egg Temple
+
+Blue tools
+= Herramientas azules
+
+Red tools
+= Herramientas rojas
+
+Yellow tools
+= Herramientas amarillas
+
+Silk skills
+= Habilidades de seda
+
+Complete the journal
+= Completar el diario
+
+Delicate Flower
+= Delicate Flower
+
+Dreamers
+= Soñadores
+
+Elegant Key
+= Elegant Key
+
+Every boss can be fought in the Hall of Gods. Your wins there stay as they are.
+= Podrás luchar contra todos los jefes en el Salón de los Dioses. Tus victorias allí no cambian.
+
+Give all of these
+= Dar todas estas
+
+Give every map and pin
+= Dar todos los mapas y chinchetas
+
+Gives every creature the kills its notes need. Higher counts stay.
+= Da a cada criatura las muertes que necesitan sus notas. Los valores más altos se mantienen.
+
+Gleaming markers
+= Marcadores relucientes
+
+Scarab markers
+= Marcadores de escarabajo
+
+Shell markers
+= Marcadores de caparazón
+
+Token markers
+= Marcadores de ficha
+
+Godtuner
+= Godtuner
+
+Grubs (Collector's Map)
+= Larvas (mapa del Coleccionista)
+
+Hall of Gods
+= Salón de los Dioses
+
+Hot springs
+= Aguas termales
+
+Hunter's Journal ({0} of {1} complete)
+= Diario del Cazador ({0} de {1} completas)
+
+Hunter's Journal ({0} of {1})
+= Diario del Cazador ({0} de {1})
+
+Kills left
+= Muertes restantes
+
+Kills left counts down to 0, when the hunter's notes on a creature appear.
+= Las muertes restantes bajan hasta 0, cuando aparecen las notas del cazador sobre la criatura.
+
+Lifeblood cocoons
+= Capullos de savia
+
+Maps
+= Mapas
+
+Maps and pins
+= Mapas y chinchetas
+
+Maps and travel
+= Mapas y viajes
+
+Markers
+= Marcadores
+
+Marks every creature as beaten, with its hunter's notes. The Hunter's Mark and the void idols are left to the game.
+= Marca todas las criaturas como vencidas, con las notas del cazador. La Marca del Cazador y los ídolos del vacío quedan para el juego.
+
+Needed
+= Necesarias
+
+Open every station
+= Abrir todas las estaciones
+
+Pins
+= Chinchetas
+
+Pins and markers
+= Chinchetas y marcadores
+
+Shopkeeper's Key
+= Shopkeeper's Key
+
+Stag stations
+= Estaciones de ciervo
+
+Statue
+= Estatua
+
+Tools ({0} of {1})
+= Herramientas ({0} de {1})
+
+Trams
+= Tranvías
+
+Unbreakable Greed
+= Unbreakable Greed
+
+Unbreakable Heart
+= Unbreakable Heart
+
+Unbreakable Strength
+= Unbreakable Strength
+
+Unlock every statue
+= Desbloquear todas las estatuas
+
+Vendors
+= Vendedores
+
+Ventrica stations
+= Estaciones de Ventrica
+
+Ventricas
+= Ventricas
+
+Warriors' graves
+= Tumbas de guerreros
+
+Whispering roots
+= Raíces susurrantes
+
+not met
+= no encontrada
+
+Beastling Call
+= Beastling Call
+
+Elegy of the Deep
+= Elegy of the Deep
+
+Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods; decrypted and encrypted again on save
+= Pantalla del juego: geo, máscaras, muescas, mineral pálido, todos los amuletos y habilidades, hechizos, mapas y chinchetas, el Diario del Cazador, las estaciones de ciervo y el Salón de los Dioses; se descifra y se vuelve a cifrar al guardar
+
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal; decrypted and encrypted again on save
+= Pantalla del juego: rosarios, fragmentos de caparazón, máscaras, seda, aguja, habilidades, emblemas, todas las herramientas y habilidades de seda, objetos, mapas, estaciones y el Diario del Cazador; se descifra y se vuelve a cifrar al guardar
 
 # src/game_ui/re_box.rs
 
@@ -4295,7 +5315,7 @@ Trinkets worn by heroes are kept with the heroes, in the roster file. Some can o
 {0} in the estate's keeping
 = {0} guardados en la hacienda
 
-# # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
+# src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
 = Desbloquear todos los planos encontrados
@@ -4558,7 +5578,7 @@ Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forg
 Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name.
 = Pantalla del juego: monedas, rangos de mejoras, huevos dorados y todos los personajes, fases, armas, arcanos y reliquias por nombre.
 
-# # src/game_ui/brotato.rs
+# src/game_ui/brotato.rs
 
 Brotato
 = Brotato
@@ -4575,7 +5595,7 @@ The Abyss
 The Jungle
 = The Jungle
 
-# # src/game_ui/dead_cells.rs
+# src/game_ui/dead_cells.rs
 
 Weapons and skills
 = Armas y habilidades
@@ -11732,9 +12752,6 @@ Game.json
 GameSave_NN_GD.sav, decrypted for you and encrypted again on save. Gold is the sushi bar's money; Bei buys gear from Duff and Cobra.
 = GameSave_NN_GD.sav, descifrado para usted y cifrado de nuevo al guardar. Gold es el dinero del bar de sushi; Bei compra equipo a Duff y Cobra.
 
-GameSlot_<n>.sav: Lily's level and blight, prayer heals, the spirit-upgrade materials and every spirit's level.
-= GameSlot_<n>.sav: nivel y Blight de Lily, curaciones de oración, los materiales de mejora de espíritus y el nivel de cada espíritu.
-
 GameSpeed
 = GameSpeed
 
@@ -12537,9 +13554,6 @@ Items and currencies
 Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number. 999 is the most the editor lets you set.
 = Los nombres de los objetos vienen de los datos del juego; un objeto que el editor aún no conoce aparece como Item y su número. 999 es el máximo que permite el editor.
 
-Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
-= Los objetos se listan por ID porque los nombres de objetos del juego no están en la partida. Todo lo demás está en la pestaña Valores.
-
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = Los objetos se muestran por nombre de plantilla. Cambiar dinero, niveles o XP solo actualiza la partida; el resumen de la lista de partidas se actualiza la próxima vez que el juego guarde.
 
@@ -12807,9 +13821,6 @@ Lily
 Liquid:
 = Líquido:
 
-Lit = you have the tool. The number is how many uses it has left (for tools that run out).
-= Encendido = tiene la herramienta. El número indica los usos restantes (en herramientas que se agotan).
-
 Lives
 = Vidas
 
@@ -12881,9 +13892,6 @@ Lunar coins collected (total)
 
 Lunchboxes
 = Fiambreras
-
-Lute: Simple
-= Laúd: Simple
 
 Lv
 = Lv
@@ -13325,9 +14333,6 @@ Money spent
 
 Money ÷ 10
 = Dinero ÷ 10
-
-Money.json. Cash you carry is in the player's own files.
-= Money.json. El efectivo que lleva está en los archivos propios del jugador.
 
 Monster Arena
 = Arena de monstruos
@@ -14829,18 +15834,6 @@ Screwdriver
 Seafood
 = Marisco
 
-Seal: Default
-= Sello: predeterminado
-
-Seal: Infinite
-= Sello: infinito
-
-Seal: Slayer
-= Sello: Slayer
-
-Seal: Stone
-= Sello: piedra
-
 Search every list:
 = Buscar en todas las listas:
 
@@ -14966,36 +15959,6 @@ Sharpshooter
 
 Shell game plays
 = Partidas del juego de los cubiletes
-
-Shell: Eredrim
-= Cascarón: Eredrim
-
-Shell: Genessa
-= Cascarón: Genessa
-
-Shell: Gragu
-= Cascarón: Gragu
-
-Shell: Harros
-= Cascarón: Harros
-
-Shell: Knight Lady
-= Cascarón: Knight Lady
-
-Shell: Necrophage
-= Cascarón: Necrophage
-
-Shell: Smert
-= Cascarón: Smert
-
-Shell: Solomon
-= Cascarón: Solomon
-
-Shell: Thorn
-= Cascarón: Thorn
-
-Shell: Tiel
-= Cascarón: Tiel
 
 Shells
 = Cascarones
@@ -16894,51 +17857,6 @@ Weapon parts
 Weapon slots
 = Ranuras de arma
 
-Weapon: Axatana
-= Arma: Axatana
-
-Weapon: Ballistazooka
-= Arma: Ballistazooka
-
-Weapon: Battle Axe
-= Arma: Hacha de batalla
-
-Weapon: Black Needle
-= Arma: Aguja negra
-
-Weapon: Clockwork Scythe
-= Arma: Guadaña de relojería
-
-Weapon: Crossbow
-= Arma: Ballesta
-
-Weapon: Cursed Child
-= Arma: Niño maldito
-
-Weapon: Dagger Axe
-= Arma: Hacha daga
-
-Weapon: Haderns Sword
-= Arma: Espada de Hadern
-
-Weapon: Heavy Hammer
-= Arma: Martillo pesado
-
-Weapon: Machine Gun
-= Arma: Ametralladora
-
-Weapon: Martyrs Blade
-= Arma: Hoja del mártir
-
-Weapon: Nail Shotgun
-= Arma: Escopeta de clavos
-
-Weapon: Parasite Gun
-= Arma: Pistola parásita
-
-Weapon: Trebuchaxe
-= Arma: Trebuchaxe
-
 Weapons and armor (ids per party member)
 = Armas y armaduras (ids por miembro del grupo)
 
@@ -17293,9 +18211,6 @@ A character file from Saved Games\\wolcen\\savegames\\characters (plain JSON). G
 A checkpoint .sav from Documents\\Alpha Protocol\\Checkpoints. Money, experience, skill points, skill ranks, ammunition and gadgets.
 = Un .sav de punto de control de Documents\Alpha Protocol\Checkpoints. Dinero, experiencia, puntos de habilidad, rangos de habilidad, munición y gadgets.
 
-A hero's save (Players\\Active\\*.dat), decrypted; items and enchantments are in the Tree
-= La partida de un héroe (Players\Active\*.dat), descifrada; los objetos y encantamientos están en el Árbol
-
 A profile XML from Steam\\userdata\\<account>\\632360\\remote\\UserProfiles. Lunar coins and the profile's totals. Unlocked achievements, discovered items and the logbook are space-separated lists in the Tree; the per-stat table is under UserProfile > stats.
 = Un XML de perfil de Steam\userdata\<account>\632360\remote\UserProfiles. Monedas lunares y los totales del perfil. Los logros desbloqueados, los objetos descubiertos y el diario de a bordo son listas separadas por espacios en el Árbol; la tabla por estadística está en UserProfile > stats.
 
@@ -17341,8 +18256,7 @@ Saves\\0.celeste … 2.celeste. Times are in ticks of 100 nanoseconds (10,000,00
 Skills and personality go from 0 to 1000; every 100 is one point on the game's bars. Sims carry their file name (user00012 is Characters\\User00012.iff). Townies and visitors are under Other Sims on the Values tab with Rarely needed on.
 = Las habilidades y la personalidad van de 0 a 1000; cada 100 es un punto en las barras del juego. Los sims llevan el nombre de su archivo (user00012 es Characters\User00012.iff). Los habitantes y los visitantes están en Otros sims, en la pestaña Valores, con Poco usados activado.
 
-StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. Item names are the game's internal ids; the save's CRC-32 is written again on save.
-= StellarBladeSave00.sav en %LOCALAPPDATA%\SB\Saved\SaveGames\<Steam id>. Los nombres de objeto son los ids internos del juego; el CRC-32 de la partida se vuelve a escribir al guardar.
+
 
 The save file from %LOCALAPPDATA%\\UNDERTALE_YELLOW (the one with Save1 and Items sections). Stats, gold, equipment names, the eight item slots and the play time. Layout from KockaAdmiralac's uty-save-editor.
 = El archivo de partida de %LOCALAPPDATA%\UNDERTALE_YELLOW (el que tiene las secciones Save1 e Items). Estadísticas, oro, nombres de equipo, las ocho ranuras de objetos y el tiempo de juego. Estructura de uty-save-editor de KockaAdmiralac.
@@ -17812,9 +18726,6 @@ Arteria Leaf
 
 Ascension level
 = Nivel de ascensión
-
-Ash
-= Ceniza
 
 Ashen One
 = Ashen One
@@ -19413,9 +20324,6 @@ Monarch Wings
 
 Moogle Medals
 = Moogle Medals
-
-Moon Dust
-= Polvo lunar
 
 Moonstone
 = Piedra lunar
@@ -22155,9 +23063,6 @@ The game's own record of how you played: kills per area decide the Genocide and 
 
 These are the flags the game checks (progress, NPCs moving in, the Bestiary and achievements aren't changed).
 = Estas son las marcas que comprueba el juego (el progreso, los PNJ que se mudan, el Bestiario y los logros no se modifican).
-
-Tools ({0})
-= Herramientas ({0})
 
 Turning a seed on after the world was made changes some behaviour, not the terrain that was generated.
 = Activar una semilla después de crear el mundo cambia algunos comportamientos, no el terreno ya generado.
@@ -27500,9 +28405,6 @@ Finished games
 Wizard
 = Mago
 
-GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time and the unlocked outfits. Close the game first.
-= GameData.gd de AppData\LocalLow\Contingent99\Wizard of Legend (.NET BinaryFormatter, leído y escrito en el propio archivo). Gemas del caos, tiempo de juego y atuendos desbloqueados. Cierra primero el juego.
-
 Chaos gems
 = Gemas del caos
 
@@ -28031,9 +28933,6 @@ SOS_SaveSlotN.sos from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\Sea of
 
 Ninja
 = Ninja
-
-SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's play time, deaths and New Game Plus. Close the game first.
-= SaveGame.txt de %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (cada carácter está codificado; se descodifica y se vuelve a codificar). El tiempo de juego, las muertes y el Nuevo Juego+ de cada ranura. Cierra primero el juego.
 
 Save slot 1
 = Ranura de guardado 1
@@ -32050,12 +32949,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree)
 = Pantalla del juego: fragmentos de ADN, los récords del piloto y cada ventaja con su nivel y bloqueo, desde CurrentPlayerSave.sav (las ventajas y planos desbloqueados siguen en el Árbol)
 
-Game screen: Ergo, level, humanity, the six stats, and every item's count
-= Pantalla del juego: Ergo, nivel, humanidad, las seis estadísticas y la cantidad de cada objeto
-
-Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and an inventory table with counts and levels (item names are the game's internal ids)
-= Pantalla del juego: salud, escudo, medidores, nivel, experiencia y puntos de habilidad de Eve, el tiempo de juego y la dificultad, y una tabla de inventario con cantidades y niveles (los nombres de los objetos son los ids internos del juego)
-
 Game screen: Ezio's akçe, smoke bombs, throwing knives, poison and bullets. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks
 = Pantalla del juego: akçe, bombas de humo, cuchillos arrojadizos, veneno y balas de Ezio. La partida se desembaraja (la clave de la cuenta se calcula a partir del archivo), se desempaqueta y se vuelve a empaquetar con sus comprobaciones de bloque
 
@@ -32074,9 +32967,6 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten.
 = Pantalla del juego: Gil y tiempo de juego; el nivel de cada personaje (mostrado a partir de la experiencia), experiencia, HP, MP, enemigos derrotados y estadísticas de bonificación; los puntos de despertar y de maestría de cada Visión; cantidades de objetos con un botón «Consumibles al máximo» (99 cada uno, objetos clave intactos); los artefactos que posee, activados o desactivados. Descifrado y cifrado de nuevo con la suma de verificación reescrita
 
-Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal
-= Pantalla del juego: Gold, Gloom y Glimpses, sus totales acumulados, la cantidad de cada objeto y cada concha, arma y sello desbloqueados
-
 Game screen: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the stream cipher, section sums and checksum are rewritten
 = Pantalla del juego: oro, los cinco tomos de estrategia y las bonificaciones de Health, Attack, Defense, Riding y Speed de cada oficial; se reescriben el cifrado de flujo, las sumas de sección y la suma de verificación
 
@@ -32094,9 +32984,6 @@ Game screen: Kiryu's money, the hostess club's money and his experience. The sav
 
 Game screen: LV, EXP, gold, HP and the other stats, equipment names, the eight item slots and play time from the save file
 = Pantalla del juego: LV, EXP, oro, HP y las demás estadísticas, nombres del equipo, las ocho ranuras de objetos y el tiempo de juego del archivo de la partida
-
-Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls, and every spirit's level
-= Pantalla del juego: nivel, blight (experiencia) y curaciones de oración de Lily, Stagnant Blight, Furious Blight y Ancient Souls, y el nivel de cada espíritu
 
 Game screen: Lunar coins, coins collected, runs and play time of a profile XML. Unlocks and logbook lists are in the Tree
 = Pantalla del juego: monedas lunares, monedas recogidas, partidas y tiempo de juego de un XML de perfil. Los desbloqueos y las listas del diario están en el Árbol
@@ -32181,9 +33068,6 @@ Game screen: cash, the player's meters and the hard mode and permadeath flags (m
 
 Game screen: cash
 = Pantalla del juego: efectivo
-
-Game screen: chaos gems, play time and the unlocked outfits. .NET BinaryFormatter, read and written in place
-= Pantalla del juego: gemas del caos, tiempo de juego y los atuendos desbloqueados. .NET BinaryFormatter, leído y escrito en el sitio
 
 Game screen: character level, free skill points and free mastery points. The character is hex text (older files one hex line per section, newer files JSON); the character section is opened as bytes and written back as hex
 = Pantalla del juego: nivel del personaje, puntos de habilidad libres y puntos de maestría libres. El personaje es texto hexadecimal (los archivos antiguos, una línea hexadecimal por sección; los nuevos, JSON); la sección del personaje se abre como bytes y se escribe de nuevo como hexadecimal
@@ -32296,9 +33180,6 @@ Game screen: each player's elemental resources and remaining mana, each hero's l
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml
 = Pantalla del juego: el nivel, experiencia, salud, puntos de atributo, de habilidad y de rasgo, bajas y los siete atributos de cada ranger; las habilidades y los objetos están en el Árbol. Abra <save name>.xml
-
-Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you
-= Pantalla del juego: el tiempo de juego, las muertes y la cantidad de New Game Plus de cada ranura de partida. El texto codificado se decodifica y se vuelve a codificar por usted
 
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place
 = Pantalla del juego: cada ranura del Mania Mode y del Encore Mode (estado, personaje, zona, vidas, puntuación, Chaos Emeralds, continuaciones, próxima fase especial), modificada en el sitio
@@ -32441,8 +33322,7 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack, and every learned skill. Western and Japanese save slots
 = Pantalla del juego: piezas de oro, el nivel, experiencia, HP, SP y atributos de cada personaje, los niveles de magia y de arma, el equipo, los objetos de cada mochila y cada habilidad aprendida. Ranuras de partida occidentales y japonesas
 
-Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save
-= Pantalla del juego: oro, Bei, llamas de chef, puntos de investigación y de confianza, y las existencias de cada ingrediente de sushi. El cifrado XOR de la partida se quita y se vuelve a poner al guardar
+
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic).
 = Pantalla del juego: oro, experiencia, puntuaciones de característica, puntos de golpe, alineamiento, habilidades y tamaños de pila de objetos del jugador (el .sav del módulo, con player.bic sincronizado) o de un personaje de la cámara (.bic).
@@ -32724,9 +33604,6 @@ Game screen: reales, the Jackdaw's wood, metal and cloth (with a Max crafting ma
 Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max crafting materials button that fills the hold to 2,500), tobacco, and ammunition (smoke bombs, rope darts, bullets, mortar shots, heavy shot, burning oil…). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks
 = Pantalla del juego: reales, la madera, el metal, la tela y la piedra del Morrigan (con un botón «Materiales de fabricación al máximo» que llena la bodega hasta 2500), tabaco, y munición (bombas de humo, dardos con cuerda, balas, disparos de mortero, munición pesada, aceite ardiente…). La partida se desembaraja (la clave de la cuenta se calcula a partir del archivo), se desempaqueta y se vuelve a empaquetar con sus comprobaciones de bloque
 
-Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
-= Pantalla del juego: rosarios, fragmentos de concha, máscaras, seda, aguja, habilidades, blasones, herramientas y objetos; descifrado y cifrado de nuevo al guardar.
-
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition
 = Pantalla del juego: puntuación, vidas, nivel, salud, maná, las cuatro estadísticas, puntos por gastar y la munición de cada arma
@@ -32929,8 +33806,7 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again
 = Pantalla del juego: zeni, cada personaje y forma desbloqueable, y la cantidad de cada Z-item y Dragon Ball (Budokai Tenkaichi 2 y Sparking! NEO); se reescriben los indicadores de obtenidos y la suma de verificación de la partida
 
-Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console)
-= Pantallas del juego para los archivos propios de la partida: Money.json (saldo bancario, patrimonio neto, ganancias acumuladas), Rank.json (rango, nivel, XP), Time.json (días, hora del día) y Game.json (nombre de la organización, semilla, consola)
+
 
 GameSaveData<n>.sav (0 is the autosave)
 = GameSaveData<n>.sav (0 es el guardado automático)
@@ -32974,9 +33850,6 @@ LIGLOB.DAT (and the other .DAT files)
 Meta.sav (with SaveState.sav beside it)
 = Meta.sav (con SaveState.sav a su lado)
 
-Money.json, Rank.json, Time.json, Game.json (open one file at a time)
-= Money.json, Rank.json, Time.json, Game.json (abra un archivo a la vez)
-
 N001_Neighborhood.package (one per neighbourhood)
 = N001_Neighborhood.package (uno por vecindario)
 
@@ -33010,11 +33883,6 @@ Opens as JSON: money, level, experience, ingredients and drinks, every value by 
 Opens as JSON: money, the roster, stats, equipment and inventory, every value by name. The save's Triple-DES encryption is removed and put back on save
 = Se abre como JSON: dinero, la plantilla, estadísticas, equipo e inventario, cada valor por nombre. El cifrado Triple-DES de la partida se quita y se vuelve a poner al guardar
 
-Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists)
-= Se abre como JSON: la cabecera hexadecimal y la envoltura base64 se quitan y se vuelven a poner, de modo que cada valor se muestra por nombre (mejoras de salud y especiales, llaves, muertes, tiempo de juego y las listas empaquetadas de salas, jefes y objetos)
-
-Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
-= Se abre como JSON: desbloqueos, progresión y estadísticas, cada valor por nombre. El cifrado AES de la partida se quita y se vuelve a poner al guardar
 
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = Se abre como una partida de Unreal: cada propiedad por nombre, con números y texto modificados en el sitio
@@ -34331,8 +35199,7 @@ Game screen: money, store level and points, the store upgrade and storage levels
 Game screen: pesos. Every other inventory count and story flag is in the Tree
 = Pantalla de juego: pesos. El resto de cantidades del inventario y las marcas de la historia están en el Árbol
 
-Game screen: the Covenant level you play at, the highest Covenant unlocked and the story progress. Plain JSON
-= Pantalla de juego: el nivel de Pacto con el que juegas, el más alto desbloqueado y el progreso de la historia. JSON sin cifrar
+
 
 Guild rank
 = Rango de gremio
@@ -34396,9 +35263,6 @@ Time in game (seconds)
 
 Tracks inspected
 = Rastros inspeccionados
-
-metagameSave.json from AppData\\LocalLow\\Shiny Shoe\\MonsterTrain2 (plain JSON). The Covenant level you play at and the highest you have unlocked, and the story progress. Clan levels and unlocked cards are in the Tree.
-= metagameSave.json de AppData\LocalLow\Shiny Shoe\MonsterTrain2 (JSON sin cifrar). El nivel de Pacto con el que juegas, el más alto desbloqueado y el progreso de la historia. Los niveles de clan y las cartas desbloqueadas están en el Árbol.
 
 # Escape from Duckov
 Game screen: money, experience and the day. Easy Save 3 data (the game's own quirk of writing a value without its key is read)
@@ -36940,9 +37804,6 @@ flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .ba
 = flags.sav de AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> (los archivos .bak de al lado son las copias de seguridad del propio juego). Tu oro, nivel, experiencia, puntos de habilidad y número de muertes; el oro, el nivel, la experiencia y los puntos de habilidad se cambian en los dos sitios donde el juego los guarda. Las marcas del juego (puertas, objetos, jefes) quedan en el Árbol. Cierra el juego antes.
 
 # TUNIC
-A .tunic file from AppData\\LocalLow\\Andrew Shouldice\\Secret Legend\\SAVES. Your money and the stacks you carry, the health and magic lost since the last rest and the bloodstain. Every flag the game keeps (chests, doors, pages) stays in the Tree. Close the game first.
-= Un archivo .tunic de AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. Tu dinero y las pilas que llevas, la salud y la magia perdidas desde el último descanso y la mancha de sangre. Todas las marcas del juego (cofres, puertas, páginas) quedan en el Árbol. Cierra el juego antes.
-
 Antidotes
 = Antídotos
 
@@ -36976,8 +37837,7 @@ Flask shards
 Fox
 = Zorro
 
-Game screen: money and the stacks you carry (flasks, berries, bombs, keys, offerings), the health and magic lost since the last rest and the play time from a .tunic file (plain text lines, edited in place)
-= Pantalla de juego: dinero y las pilas que llevas (frascos, bayas, bombas, llaves, ofrendas), la salud y la magia perdidas desde el último descanso y el tiempo de juego de un archivo .tunic (líneas de texto simple, editadas en el sitio)
+
 
 Green hexagons
 = Hexágonos verdes
@@ -37085,12 +37945,6 @@ Can select
 
 Deaths this run
 = Muertes en esta partida
-
-Game screen: the best deaths and times of every level and part, and which abilities are unlocked, from Ghostrunner.sav (an Unreal save; the game has no currency, so upgrades, swords and collectibles stay in the Tree)
-= Pantalla de juego: las mejores muertes y tiempos de cada nivel y parte, y qué habilidades están desbloqueadas, de Ghostrunner.sav (una partida de Unreal; el juego no tiene moneda, así que las mejoras, las espadas y los coleccionables quedan en el Árbol)
-
-Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, and which abilities are unlocked. The game has no currency. Upgrades, swords and collectibles stay in the Tree. Close the game first.
-= Ghostrunner.sav de %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<ID de Steam> (los archivos de ajustes y logros de al lado son aparte). Las mejores muertes y tiempos de cada nivel y parte, y qué habilidades están desbloqueadas. El juego no tiene moneda. Las mejoras, las espadas y los coleccionables quedan en el Árbol. Cierra el juego antes.
 
 Least deaths
 = Menos muertes
@@ -37307,11 +38161,7 @@ Neutral
 Wave
 = Onda
 
-Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes
-= Pantalla del juego: créditos, nivel, experiencia y puntos de habilidad del guardado automático, y créditos, nivel y experiencia de cada ranura. El cifrado con frase de cada ranura se quita y se vuelve a poner al guardar; las ranuras sin cambios conservan sus bytes
 
-cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
-= cc.save de %LOCALAPPDATA%\CrossCode (el cifrado de cada ranura se quita y se vuelve a poner por ti; las ranuras que no cambies conservan sus bytes). Créditos, nivel, experiencia y puntos de habilidad del guardado automático con el que sigue el juego, y créditos, nivel y experiencia de cada ranura. Cierra el juego antes.
 
 # Rain World screen
 Current slugcat

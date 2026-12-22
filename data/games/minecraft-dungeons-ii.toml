@@ -1,0 +1,5 @@
+name = "Minecraft Dungeons II"
+tab = "Hero"
+accent = [90, 170, 80]
+markers = ["/SerializeMeta/HardFormat", "/CharacterSaveV1/Inventory/Entries", "/CharacterSaveV1/Ability/Attributes"]
+subtitle = 'A Character .sav file from AppData\Local\Dungeons2\Saved\SaveGames. Emeralds, level, the town merchants, everything you wear and carry by name with its rarity, power, effects and enchantment, and items to add. Close the game first. Only offline heroes are saved on your PC.'

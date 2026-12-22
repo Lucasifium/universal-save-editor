@@ -10,7 +10,7 @@
 //! element by element there. Older saves name only `StructProperty`, not which struct, so the
 //! ways a struct can be written are tried until one fills the property exactly (`As`).
 
-use super::gvas_pal as pal;
+use super::{gvas_add as add, gvas_pal as pal};
 use crate::tree::{child, int_in, num, unique_key, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -40,6 +40,11 @@ enum Kind {
     /// A Palworld passive skill: a name in its list, or (`false`) an empty slot after the
     /// list's last name. An empty value means no skill there.
     Passive(bool),
+    /// An item the player doesn't own, by its number in the save's `Adder`: written as a new
+    /// entry of the inventory.
+    Add(u32),
+    /// The same for a list of plain names or numbers, by its number in the `NameAdder`.
+    AddName(u32),
     /// A number inside a JSON text; the flag is whether it is written with decimals.
     JsonNumber(bool),
     /// How many of an item a Palworld storage slot holds, with the most the item stacks to.
@@ -137,6 +142,8 @@ struct P<'a> {
     /// The last list of size fields handed to a value, given again to the next value inside
     /// the same properties.
     last_chain: Arc<[usize]>,
+    /// The lists new entries can be added to, by pointer, once read (see `gvas_add`).
+    spots: HashMap<&'static str, Option<add::Spot>>,
     /// The end of the value being read: nothing past it is taken, so a value that isn't what
     /// it looks like fails at once instead of reading (or decoding as text) the rest of the file.
     limit: usize,
@@ -166,7 +173,7 @@ const NATIVE: &[(&str, &str, usize)] = &[
 
 impl<'a> P<'a> {
     fn new(d: &'a [u8], pos: usize, stopped: &'a std::cell::Cell<Option<Stop>>) -> Self {
-        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]), dialect: Dialect::Plain, depth: 0 }
+        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]), dialect: Dialect::Plain, depth: 0, spots: HashMap::new() }
     }
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
         if self.stopped.get().is_some() {
@@ -261,7 +268,7 @@ impl<'a> P<'a> {
             Kind::Bool => Value::Bool(rd!(u8) != 0),
             Kind::TagBool(_) => Value::Bool(rd!(u8) & TAG_BOOL_TRUE != 0),
             Kind::Str | Kind::Enum => Value::String(self.fstring()?),
-            Kind::NewField(..) | Kind::Passive(_) | Kind::Stack(_) | Kind::JsonNumber(_) | Kind::JsonBool => return Err("not a value kind".into()),
+            Kind::NewField(..) | Kind::Passive(_) | Kind::Add(_) | Kind::AddName(_) | Kind::Stack(_) | Kind::JsonNumber(_) | Kind::JsonBool => return Err("not a value kind".into()),
         };
         Ok(self.leaf(ptr, start, kind, sizes, v))
     }
@@ -358,7 +365,10 @@ impl<'a> P<'a> {
         for &v in &values {
             for &k in &keys {
                 match self.entries(n, k, v, ptr, chain) {
-                    Ok(out) if self.pos == self.limit => return Ok(out),
+                    Ok(out) if self.pos == self.limit => {
+                        self.spot(ptr, start - 4, chain, vec![]);
+                        return Ok(out);
+                    }
                     r => why = r.err().unwrap_or_else(|| "a list of another size".into()),
                 }
                 if self.stopped.get().is_some() {
@@ -369,6 +379,13 @@ impl<'a> P<'a> {
             }
         }
         Err(why)
+    }
+    /// Remembers where a list that can be added to is.
+    fn spot(&mut self, ptr: &str, count_at: usize, sizes: &[usize], starts: Vec<usize>) {
+        let end = self.pos;
+        if let Some(s) = self.spots.get_mut(ptr) {
+            *s = Some(add::Spot { count_at, sizes: sizes.into(), starts, end });
+        }
     }
     /// `n` entries of a map, or of a set when it has no values.
     fn entries(&mut self, n: usize, key: As, value: Option<As>, ptr: &str, chain: &[usize]) -> Result<Value, String> {
@@ -1077,11 +1094,14 @@ impl<'a> P<'a> {
                     }
                     return Ok(Value::Array(out));
                 }
+                let mut starts = vec![];
                 for i in 0..n {
+                    starts.push(self.pos);
                     // Elements of a property-list struct differ in size; each ends at its own "None".
                     let raw = st == "Guid" || NATIVE.iter().any(|(name, _, _)| *name == st);
                     out.push(if raw { self.struct_value(&st, each, &item(i), &chain)? } else { Value::Object(self.props(&item(i), &chain, None)?) });
                 }
+                self.spot(ptr, count_at, &chain, starts);
             }
             "BoolProperty" => (0..n).try_for_each(|i| self.scalar(Kind::Bool, &item(i), sizes).map(|v| out.push(v)))?,
             // An embedded file compressed by Unreal (Hogwarts Legacy's database uses Oodle,
@@ -1110,7 +1130,10 @@ impl<'a> P<'a> {
                 }
             }
             // A byte with an enum type is the enumerator's name.
-            "NameProperty" | "EnumProperty" | "ObjectProperty" | "SoftObjectProperty" | "ByteProperty" => (0..n).try_for_each(|i| self.name(&item(i), sizes).map(|v| out.push(v)))?,
+            "NameProperty" | "EnumProperty" | "ObjectProperty" | "SoftObjectProperty" | "ByteProperty" => {
+                (0..n).try_for_each(|i| self.name(&item(i), sizes).map(|v| out.push(v)))?;
+                self.spot(ptr, count_at, sizes, vec![]);
+            }
             "TextProperty" => (0..n).try_for_each(|i| self.text(&item(i), sizes).map(|v| out.push(v)))?,
             other => {
                 let k = Self::kind_of(other).ok_or("unsupported array type")?;
@@ -1123,6 +1146,9 @@ impl<'a> P<'a> {
                     return Ok(Value::String(format!("<{n} values>")));
                 }
                 (0..n).try_for_each(|i| self.scalar(k, &item(i), sizes).map(|v| out.push(v)))?;
+                if other == "IntProperty" {
+                    self.spot(ptr, count_at, sizes, vec![]);
+                }
             }
         }
         Ok(Value::Array(out))
@@ -1138,6 +1164,9 @@ struct GvasBackend {
     passive_lists: HashMap<usize, String>,
     /// The enumerators the save uses, by enum.
     enums: Arc<HashMap<String, Arc<Vec<String>>>>,
+    /// Makes new inventory entries, in the games where that is known to work.
+    adder: Option<Arc<add::Adder>>,
+    name_adder: Option<Arc<add::NameAdder>>,
 }
 
 /// The bytes of a struct that isn't named: whole numbers or decimals when that is what they
@@ -1177,7 +1206,7 @@ fn key_text(v: &Value) -> String {
     }
 }
 
-fn fstring_bytes(s: &str) -> Vec<u8> {
+pub(super) fn fstring_bytes(s: &str) -> Vec<u8> {
     if s.is_empty() {
         return 0i32.to_le_bytes().to_vec();
     }
@@ -1231,7 +1260,104 @@ fn encode(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
             id if pal::passive_name(id).is_some() => fstring_bytes(id),
             _ => return Err("not a passive skill this editor knows".into()),
         },
+        Kind::Add(_) | Kind::AddName(_) => return Err("not a value kind".into()),
     })
+}
+
+/// A new value for a property `rewrite` copies.
+pub(super) enum Put {
+    Text(String),
+    Int(i64),
+    Bool(bool),
+    Bytes(Vec<u8>),
+}
+
+/// A copy of a property list (older tags) with some of its values replaced: `with` is asked for
+/// each property by its pointer, those of structs inside included.
+pub(super) fn rewrite(list: &[u8], with: &mut dyn FnMut(&str) -> Option<Put>) -> Result<Vec<u8>, String> {
+    let stopped = std::cell::Cell::new(None);
+    let mut p = P::new(list, 0, &stopped);
+    let mut out = Vec::new();
+    rewrite_list(&mut p, "", with, &mut out)?;
+    if p.pos != list.len() {
+        return Err("more than one property list".into());
+    }
+    Ok(out)
+}
+
+fn rewrite_list(p: &mut P, ptr: &str, with: &mut dyn FnMut(&str) -> Option<Put>, out: &mut Vec<u8>) -> Result<(), String> {
+    loop {
+        let from = p.pos;
+        let name = p.fstring()?;
+        if name == "None" {
+            out.extend(&p.d[from..p.pos]);
+            return Ok(());
+        }
+        let here = child(ptr, &name);
+        let ty = p.fstring()?;
+        out.extend(&p.d[from..p.pos]);
+        let size = usize::try_from(p.i32()?).map_err(|_| "bad property size")?;
+        let tag = p.pos;
+        p.i32()?; // array index
+        let put = with(&here);
+        if ty == "BoolProperty" {
+            let value = p.pos;
+            p.u8()?;
+            p.guid()?;
+            out.extend((size as i32).to_le_bytes());
+            out.extend(&p.d[tag..value]);
+            match put {
+                Some(Put::Bool(b)) => out.push(b as u8),
+                None => out.push(p.d[value]),
+                _ => return Err(format!("{name} is on/off")),
+            }
+            out.extend(&p.d[value + 1..p.pos]);
+            continue;
+        }
+        let mut inner = String::new();
+        match ty.as_str() {
+            "StructProperty" => {
+                inner = p.fstring()?;
+                p.take(16)?;
+            }
+            "ByteProperty" | "EnumProperty" | "ArrayProperty" | "SetProperty" => {
+                p.fstring()?;
+            }
+            "MapProperty" => {
+                p.fstring()?;
+                p.fstring()?;
+            }
+            _ => {}
+        }
+        p.guid()?;
+        let start = p.pos;
+        let own_form = inner == "Guid" || NATIVE.iter().any(|n| n.0 == inner);
+        let value = match (put, ty.as_str()) {
+            (None, "StructProperty") if !own_form => {
+                let mut v = Vec::new();
+                rewrite_list(p, &here, with, &mut v)?;
+                if p.pos != start + size {
+                    return Err(format!("{name} has another size"));
+                }
+                v
+            }
+            (None, _) => p.take(size)?.to_vec(),
+            (Some(put), _) => {
+                p.take(size)?;
+                // A byte longer than one is an enumerator's name.
+                let kind = if matches!(ty.as_str(), "NameProperty" | "EnumProperty") || (ty == "ByteProperty" && size > 4) { Some(Kind::Str) } else { P::kind_of(&ty) };
+                match (put, kind) {
+                    (Put::Bytes(b), _) if inner == "Guid" && size == b.len() => b,
+                    (Put::Text(t), Some(Kind::Str)) => fstring_bytes(&t),
+                    (Put::Int(n), Some(k)) if !matches!(k, Kind::Str) => encode(k, &Value::from(n))?,
+                    _ => return Err(format!("{name} is another kind of value")),
+                }
+            }
+        };
+        out.extend((value.len() as i32).to_le_bytes());
+        out.extend(&p.d[tag..start]);
+        out.extend(value);
+    }
 }
 
 /// A whole new property for Palworld character field `f`, holding `v`.
@@ -1261,8 +1387,38 @@ impl Backend for GvasBackend {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
         let mut size_delta: HashMap<usize, i64> = HashMap::new();
+        let mut added = 0;
         for (id, v) in changes {
             let l = &self.leaves[*id];
+            if let (Kind::Add(i), Some(a)) = (l.kind, &self.adder) {
+                let n = a.amount(i as usize, v)?;
+                if n > 0 {
+                    let entry = a.element(&self.raw, i as usize, n, added)?;
+                    let seen = a.unseen(i as usize).map(fstring_bytes);
+                    for (spot, bytes) in [(Some(&a.list), Some(entry)), (a.seen.as_ref(), seen)] {
+                        let (Some(spot), Some(bytes)) = (spot, bytes) else { continue };
+                        for &s in spot.sizes.iter() {
+                            *size_delta.entry(s).or_default() += bytes.len() as i64;
+                        }
+                        *size_delta.entry(spot.count_at).or_default() += 1;
+                        p.add(spot.end, spot.end, bytes);
+                    }
+                    added += 1;
+                }
+                continue;
+            }
+            if let (Kind::AddName(i), Some(a)) = (l.kind, &self.name_adder) {
+                if v.as_bool().ok_or("must be on/off")? {
+                    let (list, id) = a.items[i as usize];
+                    let (spot, bytes) = (&a.lists[list].1, add::entry_bytes(id));
+                    for &s in spot.sizes.iter() {
+                        *size_delta.entry(s).or_default() += bytes.len() as i64;
+                    }
+                    *size_delta.entry(spot.count_at).or_default() += 1;
+                    p.add(spot.end, spot.end, bytes);
+                }
+                continue;
+            }
             let bytes = encode(l.kind, v)?;
             let delta = bytes.len() as i64 - (l.end - l.start) as i64;
             if delta != 0 {
@@ -1310,6 +1466,12 @@ impl Backend for GvasBackend {
                 return Err("must be one of the values the save uses".into());
             }
         }
+        if let (Kind::Add(i), Some(a)) = (kind, &self.adder) {
+            return a.amount(i as usize, v).map(|_| ());
+        }
+        if let Kind::AddName(_) = kind {
+            return v.as_bool().map(|_| ()).ok_or_else(|| "must be on/off".into());
+        }
         encode(kind, v).map(|_| ())
     }
 
@@ -1332,6 +1494,28 @@ impl Backend for GvasBackend {
         static IDS: std::sync::OnceLock<std::sync::Arc<Vec<String>>> = std::sync::OnceLock::new();
         matches!(self.leaves[leaf].kind, Kind::Passive(_))
             .then(|| IDS.get_or_init(|| std::sync::Arc::new(std::iter::once(String::new()).chain(pal::passives().iter().map(|p| p.0.to_string())).collect())).clone())
+    }
+
+    fn reshapes(&self, leaf: usize) -> bool {
+        matches!(self.leaves[leaf].kind, Kind::Add(_) | Kind::AddName(_))
+    }
+
+    fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
+        if let Some(a) = &self.name_adder {
+            let adds = changes.iter().filter_map(|(id, v)| match self.leaves[*id].kind {
+                Kind::AddName(i) if v == &Value::Bool(true) => Some(i as usize),
+                _ => None,
+            });
+            let adds: Vec<usize> = adds.collect();
+            return (!adds.is_empty()).then(|| a.agrees(view, &adds, other));
+        }
+        let a = self.adder.as_ref()?;
+        let adds = changes.iter().filter_map(|(id, v)| match self.leaves[*id].kind {
+            Kind::Add(i) => Some((i as usize, a.amount(i as usize, v).ok()?)),
+            _ => None,
+        });
+        let adds: Vec<(usize, i64)> = adds.filter(|a| a.1 > 0).collect();
+        (!adds.is_empty()).then(|| a.agrees(view, &adds, other))
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -1423,8 +1607,8 @@ pub fn parse_slot(d: &[u8]) -> Result<TreeDoc, String> {
 }
 
 /// The document of a file that was read to its end.
-fn document(mut p: P, props: Map<String, Value>, name: String, raw: Arc<Vec<u8>>) -> TreeDoc {
-    let view = Value::Object(props);
+fn document(mut p: P, props: Map<String, Value>, name: String, raw: Arc<Vec<u8>>, rule: Option<&'static add::Rule>, names: Option<&'static add::NameRule>) -> TreeDoc {
+    let mut view = Value::Object(props);
     let mut enums: HashMap<String, Vec<String>> = HashMap::new();
     // A screen shows names as what they are; without one, the player may change them.
     if !p.names.is_empty() && crate::game_ui::detect(&name, &view).is_none() {
@@ -1442,9 +1626,30 @@ fn document(mut p: P, props: Map<String, Value>, name: String, raw: Arc<Vec<u8>>
         // An added item gives its empty place a type.
         p.editable.extend(p.names.into_iter().filter(|(ptr, _)| super::trials_of_mana::is_item_type(&name, ptr)));
     }
+    let adder = rule.and_then(|r| {
+        let list = p.spots.remove(r.list)??;
+        let seen = r.seen.and_then(|s| p.spots.remove(s)?);
+        let (a, shown, places) = add::Adder::new(&raw, r, &view, list, seen)?;
+        for (i, (group, name)) in places.iter().enumerate() {
+            p.editable.push((child(&child(&child("", add::VIEW), group), name), p.leaves.len()));
+            p.leaves.push(Leaf { start: a.list.end, end: a.list.end, kind: Kind::Add(i as u32), sizes: a.list.sizes.clone(), count: None });
+        }
+        view.as_object_mut()?.insert(add::VIEW.into(), shown);
+        Some(Arc::new(a))
+    });
+    let name_adder = names.and_then(|r| {
+        let (a, shown, places) = add::NameAdder::new(r, &view, |ptr| p.spots.remove(ptr)?)?;
+        for (i, ((group, name), item)) in places.iter().zip(&a.items).enumerate() {
+            let spot = &a.lists[item.0].1;
+            p.editable.push((child(&child(&child("", add::VIEW), group), name), p.leaves.len()));
+            p.leaves.push(Leaf { start: spot.end, end: spot.end, kind: Kind::AddName(i as u32), sizes: spot.sizes.clone(), count: None });
+        }
+        view.as_object_mut()?.insert(add::VIEW.into(), shown);
+        Some(Arc::new(a))
+    });
     let editable: crate::pointers::PtrMap = p.editable.into_iter().collect();
     let enums = Arc::new(enums.into_iter().map(|(k, v)| (k, Arc::new(v))).collect());
-    let backend = GvasBackend { raw, leaves: p.leaves, passive_lists: p.passive_lists, enums };
+    let backend = GvasBackend { raw, leaves: p.leaves, passive_lists: p.passive_lists, enums, adder, name_adder };
     TreeDoc::new(view, editable, name, Box::new(backend))
 }
 
@@ -1471,7 +1676,7 @@ pub fn parse_bare(d: &[u8]) -> Result<TreeDoc, String> {
     if props.is_empty() || d[p.pos..].iter().any(|&b| b != 0) || d.len() - p.pos > 16 {
         return Err("unexpected data after properties".into());
     }
-    Ok(document(p, props, name.to_string(), Arc::new(d.to_vec())))
+    Ok(document(p, props, name.to_string(), Arc::new(d.to_vec()), None, None))
 }
 
 /// `tail_ok`: bytes after the properties (Maneater's world actors) are kept as they are.
@@ -1514,6 +1719,15 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     let class = p.fstring()?;
     p.pal = class.starts_with("/Script/Pal.") && PAL_CHARACTERS.with(|c| c.get());
     p.pal_world = class == "/Script/Pal.PalWorldSaveGame";
+    let short = class.rsplit('.').next().unwrap_or(&class).to_string();
+    let rule = add::rule(&short).filter(|_| !p.full_types);
+    if let Some(r) = rule {
+        p.spots = std::iter::once(r.list).chain(r.seen).map(|l| (l, None)).collect();
+    }
+    let names = add::name_rule(&short).filter(|_| !p.full_types);
+    if let Some(r) = names {
+        p.spots.extend(r.lists.iter().map(|l| (l.0, None)));
+    }
     if p.full_types {
         p.u8()?; // flags byte after the class name (0)
     }
@@ -1572,7 +1786,6 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     if trailing > 16 && stamp != 4 && !tail_ok && d[p.pos..].iter().any(|&b| b != 0) {
         return Err(format!("unexpected data after properties ({trailing} bytes)"));
     }
-    let short = class.rsplit('.').next().unwrap_or(&class).to_string();
     // Fields a Palworld save left out are written the way its other characters' are.
     let early = p.pal_early.unwrap_or(false);
     for l in &mut p.leaves {
@@ -1582,7 +1795,7 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     }
     let raw = own.cloned().unwrap_or_else(|| Arc::new(d.to_vec()));
     let name = if short.is_empty() { "Unreal Engine save".to_string() } else { format!("Unreal Engine save ({short})") };
-    let mut doc = document(p, props, name, raw);
+    let mut doc = document(p, props, name, raw, rule, names);
     if short == super::trials_of_mana::CLASS {
         doc.rule(Arc::new(super::trials_of_mana::Bag));
     }
@@ -1592,6 +1805,7 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
 #[cfg(test)]
 pub(crate) mod tests {
     use super::*;
+    use crate::fmt::gvas_items::{LIES_OF_P, LIES_OF_P_ADD};
 
     /// Doubling this length wraps to nothing where a size has 32 bits, as it does in a browser.
     #[test]
@@ -1696,6 +1910,157 @@ pub(crate) mod tests {
         v.push(0);
         v.extend(body);
         prop(name, "ArrayProperty", &fs("StructProperty"), &v, false)
+    }
+
+    /// A Lies of P character that carries one item and keeps another in the storage box.
+    fn puppet_save() -> Vec<u8> {
+        let mut v = b"GVAS".to_vec();
+        v.extend([3i32, 522, 1009].iter().flat_map(|n| n.to_le_bytes()));
+        v.extend([5, 0, 1, 0, 1, 0, 1, 2, 3, 4]);
+        v.extend(fs("++UE4+Release-4.27"));
+        v.extend([3i32, 0].iter().flat_map(|n| n.to_le_bytes()));
+        v.extend(fs("/Script/LiesofP.LCharacterSaveGame"));
+        let int = |name: &str, n: i32| prop(name, "IntProperty", &[], &n.to_le_bytes(), false);
+        let name = |name: &str, s: &str| prop(name, "NameProperty", &[], &fs(s), false);
+        let entry = |unique: i32, id: &str, count: i32| {
+            let slot = prop("EquipItemSlotType", "EnumProperty", &fs("ELEquipSlotType"), &fs("ELEquipSlotType::E_AMULET_1"), false);
+            let parts = [
+                int("UniqueId", unique), int("UniqueId_ComplexUnit", -1), name("FirstCodeName", id), name("SecondCodeName", "None"),
+                prop("bIsWeapon", "BoolProperty", &[], &[0], true), slot, int("UseItemSlotIndexFirst", 2), int("UseItemSlotIndexSecond", -1),
+                int("Count", count), int("CurrentInfoNoticeCount", 0), int("ReinforceLevel", 3), int("SecondReinforceLevel", 0),
+                prop("bRechargedPulse", "BoolProperty", &[], &[0], true), int("PulseRechargedCount", 0), fs("None"),
+            ];
+            parts.concat()
+        };
+        let object = |name: &str, ty: &str, inside: Vec<u8>| {
+            let mut tag = fs(ty);
+            tag.extend([0u8; 16]);
+            prop(name, "StructProperty", &tag, &[inside, fs("None")].concat(), false)
+        };
+        let lists = [
+            struct_array("PlayerItems", "LItemSaveData", &[entry(5, "Consume_Grinder_1", 2)]),
+            struct_array("LockerItems", "LItemSaveData", &[entry(41, LIES_OF_P_ADD[0].2[0], 1)]),
+        ];
+        let items = object("CharacterItem", "LCharacterItemSaveData", lists.concat());
+        v.extend(object("CharacterSaveData", "LCharacterSaveData", items));
+        v.extend(fs("None"));
+        v.extend(0i32.to_le_bytes());
+        v
+    }
+
+    #[test]
+    fn items_join_the_inventory() {
+        use crate::formats::{verified, Content};
+        let save = puppet_save();
+        let mut t = parse(&save).unwrap();
+        let shown = |id: &str| LIES_OF_P[LIES_OF_P.binary_search_by(|n| n.0.as_bytes().cmp(id.as_bytes())).unwrap()].1;
+        let ((_, _, amulets), (_, most, supplies)) = (LIES_OF_P_ADD[0], LIES_OF_P_ADD[3]);
+        // What is in the storage box is owned too.
+        assert!(t.view.pointer(&child("/Add items/Amulets", shown(amulets[0]))).is_none());
+        let (a, b) = (child("/Add items/Amulets", shown(amulets[1])), child("/Add items/Consumables", shown(supplies[0])));
+        assert!(t.set(&b, Value::from(most + 1)).is_err());
+        assert!(t.set(&a, Value::from(1)).is_err());
+        t.set(&a, Value::Bool(true)).unwrap();
+        t.set(&b, Value::from(4)).unwrap();
+        let out = t.to_bytes().unwrap();
+        let back = parse(&out).unwrap();
+        let list = back.view.pointer("/CharacterSaveData/CharacterItem/PlayerItems").and_then(Value::as_array).unwrap();
+        assert_eq!(list.len(), 3);
+        let mut got: Vec<_> = list[1..].iter().map(|e| (e["FirstCodeName"].as_str().unwrap(), e["Count"].as_i64().unwrap(), e["UniqueId"].as_i64().unwrap())).collect();
+        got.sort_by_key(|g| g.1);
+        assert_eq!((got[0].0, got[0].1, got[1].0, got[1].1), (amulets[1], 1, supplies[0], 4));
+        let mut numbers = [got[0].2, got[1].2];
+        numbers.sort();
+        assert_eq!(numbers, [42, 43], "each new entry has a number of its own");
+        for e in &list[1..] {
+            assert_eq!((e["EquipItemSlotType"].as_str(), e["ReinforceLevel"].as_i64(), e["UseItemSlotIndexFirst"].as_i64()), (Some("ELEquipSlotType::E_NONE"), Some(0), Some(-1)));
+        }
+        let tree = |t: &TreeDoc| Content::Tree(Box::new(t.clone()));
+        assert!(verified(&tree(&back), &tree(&t)));
+        // The unchanged file isn't what was asked for, nor is one with another item in it.
+        assert!(!verified(&tree(&parse(&save).unwrap()), &tree(&t)));
+        let mut other = parse(&save).unwrap();
+        other.set(&child("/Add items/Amulets", shown(amulets[2])), Value::Bool(true)).unwrap();
+        other.set(&b, Value::from(4)).unwrap();
+        assert!(!verified(&tree(&parse(&other.to_bytes().unwrap()).unwrap()), &tree(&t)));
+    }
+
+    /// The start of an Unreal 4.26 save of this class.
+    fn header(class: &str) -> Vec<u8> {
+        let mut save = b"GVAS".to_vec();
+        save.extend([3i32, 522, 1009].iter().flat_map(|n| n.to_le_bytes()));
+        save.extend([4, 0, 26, 0, 0, 0, 1, 2, 3, 4]);
+        save.extend(fs("++UE4+Release-4.26"));
+        save.extend([3i32, 0].iter().flat_map(|n| n.to_le_bytes()));
+        save.extend(fs(class));
+        save
+    }
+
+    #[test]
+    fn numbers_join_their_lists() {
+        let object = |name: &str, inside: Vec<u8>| {
+            let mut tag = fs("Data");
+            tag.extend([0u8; 16]);
+            prop(name, "StructProperty", &tag, &[inside, fs("None")].concat(), false)
+        };
+        let mut save = header("/Script/Ghostrunner.GhostrunnerSaveGameBase");
+        let swords: Vec<u8> = [2i32, 0, 15].iter().flat_map(|n| n.to_le_bytes()).collect();
+        save.extend(object("Swords", prop("UnlockedList", "ArrayProperty", &fs("IntProperty"), &swords, false)));
+        save.extend(object("Collectibles", prop("CollectedStoryItems", "ArrayProperty", &fs("EnumProperty"), &0i32.to_le_bytes(), false)));
+        save.extend(fs("None"));
+        save.extend(0i32.to_le_bytes());
+
+        let mut t = parse(&save).unwrap();
+        assert!(t.view.pointer("/Add items/Swords/Seisouken").is_none());
+        for p in ["Swords/Yama", "Artifacts/Coffee"] {
+            t.set(&format!("/Add items/{p}"), Value::Bool(true)).unwrap();
+        }
+        let back = parse(&t.to_bytes().unwrap()).unwrap();
+        assert_eq!(back.view.pointer("/Swords/UnlockedList"), Some(&serde_json::json!([0, 15, 4])));
+        assert_eq!(back.view.pointer("/Collectibles/CollectedStoryItems"), Some(&serde_json::json!(["ECollectibleStoryItem::Coffee"])));
+        let tree = |t: &TreeDoc| crate::formats::Content::Tree(Box::new(t.clone()));
+        assert!(crate::formats::verified(&tree(&back), &tree(&t)));
+    }
+
+    #[test]
+    fn names_join_their_lists() {
+        use crate::formats::{verified, Content};
+        let mut save = header("/Script/Zenith.SaveData");
+        let names = |name: &str, ids: &[&str]| {
+            let mut v = (ids.len() as i32).to_le_bytes().to_vec();
+            v.extend(ids.iter().flat_map(|i| fs(i)));
+            prop(name, "ArrayProperty", &fs("NameProperty"), &v, false)
+        };
+        let object = |name: &str, inside: Vec<u8>| {
+            let mut tag = fs("Data");
+            tag.extend([0u8; 16]);
+            prop(name, "StructProperty", &tag, &[inside, fs("None")].concat(), false)
+        };
+        // The save has no list of abilities, so none are offered.
+        let lists = [names("ItemSpirits", &["s5000"]), names("ItemPassives", &[])].concat();
+        save.extend(object("Player", object("Inventory", lists)));
+        save.extend(fs("None"));
+        save.extend(0i32.to_le_bytes());
+
+        let mut t = parse(&save).unwrap();
+        assert!(t.view.pointer("/Add items/Spirits/Umbral Knight").is_none());
+        assert!(t.view.pointer("/Add items/Abilities").is_none());
+        let (ulv, ring) = ("/Add items/Spirits/Ulv, the Mad Knight", "/Add items/Relics/Fretia's Ring");
+        assert!(t.set(ulv, Value::from(1)).is_err());
+        t.set(ulv, Value::Bool(true)).unwrap();
+        t.set(ring, Value::Bool(true)).unwrap();
+        let back = parse(&t.to_bytes().unwrap()).unwrap();
+        assert_eq!(back.view.pointer("/Player/Inventory/ItemSpirits"), Some(&serde_json::json!(["s5000", "s5070"])));
+        assert_eq!(back.view.pointer("/Player/Inventory/ItemPassives"), Some(&serde_json::json!(["i_passive_parry"])));
+        let tree = |t: &TreeDoc| Content::Tree(Box::new(t.clone()));
+        assert!(verified(&tree(&back), &tree(&t)));
+        assert!(!verified(&tree(&parse(&save).unwrap()), &tree(&t)));
+        // Left alone, the file is written as it was; another game's lists aren't offered.
+        assert_eq!(parse(&save).unwrap().to_bytes().unwrap(), save);
+        let at = save.windows(5).position(|w| w == b"s5000").unwrap();
+        let mut other = save.clone();
+        other[at] = b'x';
+        assert!(parse(&other).unwrap().view.get("Add items").is_none());
     }
 
     /// One world character's map entry: `player` or a Pal, with the parts a real one carries that
