@@ -13696,20 +13696,11 @@ Run in progress
 Guild experience
 = 길드 경험치
 
-resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. The caravan's renown and supplies and each hero's rank, kills and stat bonuses. Several figures are stored as text; keep them whole numbers.
-= %APPDATA%\TheBannerSaga3\Local Store\save\saga3의 resume.save.json 또는 sav_*.save.json입니다. 캐러밴의 명성과 보급품, 각 영웅의 랭크, 처치 수, 능력치 보너스입니다. 일부 수치는 텍스트로 저장되므로 정수로 유지하세요.
-
 Renown
 = 명성
 
 Supplies
 = 보급품
-
-Caravan
-= 캐러밴
-
-Renown (second copy, keep equal)
-= 명성 (두 번째 사본, 같게 유지)
 
 Morale
 = 사기
@@ -13717,14 +13708,8 @@ Morale
 Fighters
 = 전사
 
-Peasants
-= 농민
-
 Varl
 = Varl
-
-Battles won
-= 승리한 전투
 
 Willpower
 = 의지력
@@ -29590,9 +29575,6 @@ Game screen: the budget, ingredient points, restaurant level, rating, seats and 
 Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened. Checked on a public save
 = 게임 화면: 빌더의 레벨, 경험치, 체력, 공격력, 방어력, 미니 메달, 장비, 주머니와 가방에 있는 아이템의 ID와 수량(슬롯의 CMNDAT.BIN 기준이며, 압축 데이터는 자동으로 열고 다시 봉인합니다). 섬 파일은 열지 않습니다. 공개 세이브로 확인했으며
 
-Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
-= 게임 화면: 캐러밴의 명성, 보급품, 사기, 개수 및 각 영웅의 랭크, 처치 수, 능력치 보너스 표. 공개 세이브로 확인했으며
-
 Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save
 = 게임 화면: 캐릭터의 스킬 경험치, 고대 주화, 최대 체력, 인벤토리 개수(아이템 이름은 공개 샘플에 나타나는 범위까지 표시). 일반 JSON이며, 공개 세이브로 확인했습니다
 
@@ -44529,9 +44511,6 @@ Iver's caravan
 resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
 = resume.save.json 또는 sav_*.save.json: %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. 각 캐러밴의 명성, 보급품, 사기, 인원과 각 영웅의 등급, 처치 수, 능력치 보너스. 먼저 게임을 종료하세요.
 
-Journey
-= 여정
-
 slot<n>.jp or slot<n>.jpz from %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Gold, strix and morale of both caravans, and how loyal and how badly hurt each companion is, at the newest point of the save. Close the game first.
 = slot<n>.jp 또는 slot<n>.jpz: %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. 두 캐러밴의 골드, 스트릭스, 사기와 각 동료의 충성심과 부상 정도. 세이브의 가장 최근 시점 값입니다. 먼저 게임을 종료하세요.
 
@@ -44549,9 +44528,6 @@ Lo Pheng's group
 
 Injury
 = 부상
-
-Dealership
-= 자동차 매장
 
 gamesaves.cfs23 from %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Cash, level, skill points, tools and what you owe in taxes and loans. Close the game first.
 = gamesaves.cfs23: %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. 현금, 레벨, 스킬 포인트, 도구, 내야 할 세금과 대출. 먼저 게임을 종료하세요.
@@ -44864,3 +44840,102 @@ City name
 
 Explorer
 = 탐험가
+
+Game screen: each home city's name, explorer, level, experience and shipment points
+= 게임 화면: 각 홈 시티의 이름, 탐험가, 레벨, 경험치, 수송 점수
+
+Game screen: gold, strix and team morale of both caravans, and each companion's loyalty and injuries
+= 게임 화면: 두 캐러밴의 금, 스트릭스, 사기와 각 동료의 충성도와 부상
+
+Game screen: the treasury, taxes, wages, city mood and health, the four ratings, the mood of the gods and the governor's savings
+= 게임 화면: 국고, 세금, 임금, 도시의 분위기와 건강, 네 가지 평가, 신들의 기분, 총독의 저축
+
+Game screen: cash, level, experience, skill points, tools, taxes and the bank loan
+= 게임 화면: 현금, 레벨, 경험치, 스킬 포인트, 공구, 세금, 은행 대출
+
+Game screen: coins
+= 게임 화면: 코인
+
+the save file, which has no extension
+= 확장자가 없는 세이브 파일
+
+Game screen: money and development points
+= 게임 화면: 돈과 개발 포인트
+
+Game screen: credits, level, experience, skill points, health and oxygen
+= 게임 화면: 크레딧, 레벨, 경험치, 스킬 포인트, 체력, 산소
+
+Game screen: money, customer satisfaction, dish prices and the stored ingredients
+= 게임 화면: 돈, 손님 만족도, 요리 가격, 보관 중인 재료
+
+Game screen: career money, with the stars earned and jobs started shown
+= 게임 화면: 커리어 돈 (얻은 별과 시작한 작업은 표시만)
+
+Game screen: domination points, score, and which districts are locked or dominated
+= 게임 화면: 지배 포인트, 점수, 잠겼거나 지배한 구역
+
+Game screen: the captain's renown, rating, finished patrols, sunk ships and tonnage, and the crew promotions left to give
+= 게임 화면: 함장의 명성과 평가, 완료한 초계, 격침한 배와 톤수, 남은 승무원 진급 수
+
+Game screen: the city's funds, with its mayor and population shown
+= 게임 화면: 도시 자금 (시장과 인구는 표시만)
+
+Game screen: credits, experience, skill and perk points, reputation, and the ship's hull, troops and missiles
+= 게임 화면: 크레딧, 경험치, 스킬 및 특전 포인트, 평판, 함선의 선체, 병력, 미사일
+
+Game screen: money, Bitcoin, followers, subscribers, level, skill points, needs and the loan
+= 게임 화면: 돈, 비트코인, 팔로워, 구독자, 레벨, 스킬 포인트, 욕구, 대출
+
+Game screen: each caravan's renown, supplies, morale and people, and a table of every hero's rank, kills, stat bonuses and injuries
+= 게임 화면: 각 캐러밴의 명성, 보급품, 사기, 사람 수와 모든 영웅의 등급, 처치 수, 능력치 보너스, 부상 표
+
+Game screen: teef, unlocked campaign levels and the kill counters
+= 게임 화면: 이빨, 해금한 캠페인 레벨, 처치 횟수
+
+Game screen: the most goo balls, fewest moves and best time of every finished level
+= 게임 화면: 완료한 각 레벨의 최다 구 볼, 최소 이동 수, 최고 기록
+
+Game screen: which career championships are locked, and the races played and won
+= 게임 화면: 잠긴 커리어 챔피언십과 출전 및 우승한 경주 수
+
+Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+= Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+
+Alette (hooded)
+= 알레트 (두건)
+
+Alette (afterlife)
+= 알레트 (사후 세계)
+
+Rook (afterlife)
+= 루크 (사후 세계)
+
+Dredge hurler
+= 드레지 투척병
+
+Dredge stoneguard
+= 드레지 돌수호자
+
+Dredge stoneguard (preorder)
+= 드레지 돌수호자 (예약 특전)
+
+Dredge stonesinger
+= 드레지 돌노래꾼
+
+Loyalist
+= 충성파
+
+Mender 1
+= 치유사 1
+
+Mender 2
+= 치유사 2
+
+Mender 3
+= 치유사 3
+
+Peasant woman
+= 농부 여자
+
+Peasant man
+= 농부 남자

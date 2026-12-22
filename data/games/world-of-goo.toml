@@ -9,7 +9,7 @@ tiles = [
 ]
 
 [[sections]]
-title = "Levels"
+title = "Player"
 rows = [
     ["Player", "/Values/profile_0/Name"],
     ["Seconds played", "/Values/profile_0/Seconds played"],

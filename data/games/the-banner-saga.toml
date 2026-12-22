@@ -46,6 +46,7 @@ cols = [
 only = ["!narrator"]
 names = [
     ["alette", "Alette"],
+    ["alette_hood", "Alette (hooded)"],
     ["bersi", "Bersi"],
     ["egil", "Egil"],
     ["eirik", "Eirik"],

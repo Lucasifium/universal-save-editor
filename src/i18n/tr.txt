@@ -13696,20 +13696,11 @@ Run in progress
 Guild experience
 = Lonca deneyimi
 
-resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. The caravan's renown and supplies and each hero's rank, kills and stat bonuses. Several figures are stored as text; keep them whole numbers.
-= %APPDATA%\TheBannerSaga3\Local Store\save\saga3 içindeki resume.save.json veya sav_*.save.json. Kervanın şöhreti ve erzağı ile her kahramanın rütbesi, öldürmeleri ve istatistik bonusları. Birkaç rakam metin olarak saklanır; bunları tam sayı tutun.
-
 Renown
 = Şöhret
 
 Supplies
 = Erzak
-
-Caravan
-= Kervan
-
-Renown (second copy, keep equal)
-= Şöhret (ikinci kopya, eşit tutun)
 
 Morale
 = Moral
@@ -13717,14 +13708,8 @@ Morale
 Fighters
 = Savaşçılar
 
-Peasants
-= Köylüler
-
 Varl
 = Varl
-
-Battles won
-= Kazanılan savaşlar
 
 Willpower
 = İrade gücü
@@ -29590,9 +29575,6 @@ Game screen: the budget, ingredient points, restaurant level, rating, seats and 
 Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened. Checked on a public save
 = Oyun ekranı: inşaatçının seviyesi, deneyimi, can puanları, saldırısı ve savunması, mini madalyalar, teçhizat ile ceplerin ve çantanın eşya kimlikleri ve miktarları; yuvanın CMNDAT.BIN dosyasından (sıkıştırılmış veri sizin için açılır ve yeniden mühürlenir). Ada dosyaları açılmaz. Herkese açık bir kayıtta denetlendi
 
-Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
-= Oyun ekranı: kervanın şöhreti, erzakı, morali ve sayıları ile her kahramanın derecesi, öldürmeleri ve istatistik bonuslarından oluşan bir tablo. Herkese açık bir kayıtta denetlendi
-
 Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save
 = Oyun ekranı: karakterin yetenek deneyimi, kadim paralar, azami can ve envanter sayıları (eşyalar, herkese açık örneğin gösterdiği kadarıyla adlandırılır). Düz JSON; herkese açık bir kayıtta denetlendi
 
@@ -44370,9 +44352,6 @@ Iver's caravan
 resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
 = resume.save.json ya da bir sav_*.save.json dosyası, %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Her kervanın şöhreti, erzağı, morali ve insanları ile her kahramanın rütbesi, öldürmeleri ve nitelik bonusları. Önce oyunu kapatın.
 
-Journey
-= Yolculuk
-
 slot<n>.jp or slot<n>.jpz from %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Gold, strix and morale of both caravans, and how loyal and how badly hurt each companion is, at the newest point of the save. Close the game first.
 = slot<n>.jp ya da slot<n>.jpz, %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. İki kervanın altını, strix'i ve morali ile her yoldaşın sadakati ve yaraları, kaydın en yeni noktasındaki haliyle. Önce oyunu kapatın.
 
@@ -44390,9 +44369,6 @@ Lo Pheng's group
 
 Injury
 = Yara
-
-Dealership
-= Galeri
 
 gamesaves.cfs23 from %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Cash, level, skill points, tools and what you owe in taxes and loans. Close the game first.
 = gamesaves.cfs23, %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Nakit, seviye, yetenek puanları, aletler ve vergi ile kredi borcunuz. Önce oyunu kapatın.
@@ -44705,3 +44681,102 @@ City name
 
 Explorer
 = Kâşif
+
+Game screen: each home city's name, explorer, level, experience and shipment points
+= Oyun ekranı: her ana şehrin adı, kâşifi, seviyesi, deneyimi ve sevkiyat puanları
+
+Game screen: gold, strix and team morale of both caravans, and each companion's loyalty and injuries
+= Oyun ekranı: iki kervanın altını, striksi ve morali ile her yoldaşın sadakati ve yaraları
+
+Game screen: the treasury, taxes, wages, city mood and health, the four ratings, the mood of the gods and the governor's savings
+= Oyun ekranı: hazine, vergiler, ücretler, şehrin keyfi ve sağlığı, dört değerlendirme, tanrıların keyfi ve valinin birikimi
+
+Game screen: cash, level, experience, skill points, tools, taxes and the bank loan
+= Oyun ekranı: nakit, seviye, deneyim, yetenek puanları, aletler, vergiler ve banka kredisi
+
+Game screen: coins
+= Oyun ekranı: jetonlar
+
+the save file, which has no extension
+= uzantısı olmayan kayıt dosyası
+
+Game screen: money and development points
+= Oyun ekranı: para ve geliştirme puanları
+
+Game screen: credits, level, experience, skill points, health and oxygen
+= Oyun ekranı: kredi, seviye, deneyim, yetenek puanları, sağlık ve oksijen
+
+Game screen: money, customer satisfaction, dish prices and the stored ingredients
+= Oyun ekranı: para, müşteri memnuniyeti, yemek fiyatları ve depodaki malzemeler
+
+Game screen: career money, with the stars earned and jobs started shown
+= Oyun ekranı: kariyer parası; kazanılan yıldızlar ve başlanan işler gösterilir
+
+Game screen: domination points, score, and which districts are locked or dominated
+= Oyun ekranı: hâkimiyet puanları, skor ve hangi bölgelerin kilitli ya da ele geçirilmiş olduğu
+
+Game screen: the captain's renown, rating, finished patrols, sunk ships and tonnage, and the crew promotions left to give
+= Oyun ekranı: kaptanın ünü ve puanı, tamamlanan devriyeler, batırılan gemiler ve tonaj ile kalan mürettebat terfileri
+
+Game screen: the city's funds, with its mayor and population shown
+= Oyun ekranı: şehrin bütçesi; belediye başkanı ve nüfus gösterilir
+
+Game screen: credits, experience, skill and perk points, reputation, and the ship's hull, troops and missiles
+= Oyun ekranı: kredi, deneyim, yetenek ve avantaj puanları, itibar ile geminin gövdesi, askerleri ve füzeleri
+
+Game screen: money, Bitcoin, followers, subscribers, level, skill points, needs and the loan
+= Oyun ekranı: para, Bitcoin, takipçiler, aboneler, seviye, yetenek puanları, ihtiyaçlar ve kredi
+
+Game screen: each caravan's renown, supplies, morale and people, and a table of every hero's rank, kills, stat bonuses and injuries
+= Oyun ekranı: her kervanın ünü, erzağı, morali ve insanları ile her kahramanın rütbesi, öldürmeleri, değer bonusları ve yaralarının tablosu
+
+Game screen: teef, unlocked campaign levels and the kill counters
+= Oyun ekranı: dişler, açılan sefer bölümleri ve öldürme sayaçları
+
+Game screen: the most goo balls, fewest moves and best time of every finished level
+= Oyun ekranı: bitirilen her bölümdeki en çok goo topu, en az hamle ve en iyi süre
+
+Game screen: which career championships are locked, and the races played and won
+= Oyun ekranı: hangi kariyer şampiyonalarının kilitli olduğu ve girilen ve kazanılan yarışlar
+
+Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+= Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+
+Alette (hooded)
+= Alette (kukuletalı)
+
+Alette (afterlife)
+= Alette (öte dünya)
+
+Rook (afterlife)
+= Rook (öte dünya)
+
+Dredge hurler
+= Dredge fırlatıcı
+
+Dredge stoneguard
+= Dredge taş muhafızı
+
+Dredge stoneguard (preorder)
+= Dredge taş muhafızı (ön sipariş)
+
+Dredge stonesinger
+= Dredge taş ozanı
+
+Loyalist
+= Sadık
+
+Mender 1
+= Şifacı 1
+
+Mender 2
+= Şifacı 2
+
+Mender 3
+= Şifacı 3
+
+Peasant woman
+= Köylü kadın
+
+Peasant man
+= Köylü erkek

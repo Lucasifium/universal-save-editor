@@ -97,7 +97,8 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     b.inside(d, put_back);
     b.info(&["City", "Year"], year);
     b.info(&["City", "Population"], int(36));
-    for (name, o, lo, hi) in [("Treasury", 12, -5_000, 1_000_000_000), ("Tax rate", 8, 0, 25), ("Wages", 10_948, 0, 99), ("City mood", 16, 0, 100), ("City health", 24, 0, 100)] {
+    b.field(&["City", "Treasury"], HALF + 12, Kind::I32);
+    for (name, o, lo, hi) in [("Tax rate", 8, 0, 25), ("Wages", 10_948, 0, 99), ("City mood", 16, 0, 100), ("City health", 24, 0, 100)] {
         b.ranged(&["City", name], HALF + o, Kind::I32, lo, hi);
     }
     b.mirror(&["City", "City health"], HALF + 20);
@@ -110,7 +111,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         b.ranged(&["Gods", god], HALF + 16_985 + i, Kind::U8, 0, 100);
         b.mirror(&["Gods", god], HALF + 16_980 + i);
     }
-    b.ranged(&["Governor", "Savings"], HALF + 17_104, Kind::I32, 0, 1_000_000_000);
+    b.field(&["Governor", "Savings"], HALF + 17_104, Kind::I32);
     if let Some(rank) = usize::try_from(int(17_100)).ok().and_then(|r| RANKS.get(r)) {
         b.info(&["Governor", "Rank"], *rank);
     }

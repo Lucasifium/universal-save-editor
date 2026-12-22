@@ -13696,20 +13696,11 @@ Run in progress
 Guild experience
 = Опыт гильдии
 
-resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. The caravan's renown and supplies and each hero's rank, kills and stat bonuses. Several figures are stored as text; keep them whole numbers.
-= resume.save.json или sav_*.save.json из %APPDATA%\TheBannerSaga3\Local Store\save\saga3. Известность и припасы каравана, а также ранг, убийства и бонусы характеристик каждого героя. Несколько величин хранятся как текст; оставляйте их целыми числами.
-
 Renown
 = Известность
 
 Supplies
 = Припасы
-
-Caravan
-= Караван
-
-Renown (second copy, keep equal)
-= Известность (вторая копия, держите равной)
 
 Morale
 = Боевой дух
@@ -13717,14 +13708,8 @@ Morale
 Fighters
 = Бойцы
 
-Peasants
-= Крестьяне
-
 Varl
 = Varl
-
-Battles won
-= Выиграно сражений
 
 Willpower
 = Сила воли
@@ -29590,9 +29575,6 @@ Game screen: the budget, ingredient points, restaurant level, rating, seats and 
 Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened. Checked on a public save
 = Экран игры: уровень, опыт, очки здоровья, атака и защита строителя, мини-медали, снаряжение, а также идентификаторы и количество предметов в карманах и сумке из CMNDAT.BIN слота (сжатые данные открываются и снова запечатываются за вас). Файлы острова не открываются. Проверено на публичном сохранении
 
-Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
-= Экран игры: слава каравана, припасы, боевой дух и счётчики, а также таблица рангов, убийств и бонусов к характеристикам каждого героя. Проверено на публичном сохранении
-
 Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save
 = Экран игры: опыт навыков персонажа, древние монеты, максимальное здоровье и количество предметов в инвентаре (предметы названы в той мере, в какой их показывает публичный образец). Обычный JSON; проверено на публичном сохранении
 
@@ -44370,9 +44352,6 @@ Iver's caravan
 resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
 = resume.save.json или файл sav_*.save.json из %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Известность, припасы, боевой дух и люди каждого каравана, а также ранг, убийства и прибавки к характеристикам каждого героя. Сначала закройте игру.
 
-Journey
-= Путешествие
-
 slot<n>.jp or slot<n>.jpz from %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Gold, strix and morale of both caravans, and how loyal and how badly hurt each companion is, at the newest point of the save. Close the game first.
 = slot<n>.jp или slot<n>.jpz из %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Золото, стриксы и боевой дух обоих караванов, а также преданность и раны каждого спутника на самый последний момент сохранения. Сначала закройте игру.
 
@@ -44390,9 +44369,6 @@ Lo Pheng's group
 
 Injury
 = Рана
-
-Dealership
-= Автосалон
 
 gamesaves.cfs23 from %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Cash, level, skill points, tools and what you owe in taxes and loans. Close the game first.
 = gamesaves.cfs23 из %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Наличные, уровень, очки навыков, инструменты и ваш долг по налогам и кредитам. Сначала закройте игру.
@@ -44705,3 +44681,102 @@ City name
 
 Explorer
 = Исследователь
+
+Game screen: each home city's name, explorer, level, experience and shipment points
+= Экран игры: название, исследователь, уровень, опыт и очки поставок каждой метрополии
+
+Game screen: gold, strix and team morale of both caravans, and each companion's loyalty and injuries
+= Экран игры: золото, стрикс и боевой дух обоих караванов, преданность и раны каждого спутника
+
+Game screen: the treasury, taxes, wages, city mood and health, the four ratings, the mood of the gods and the governor's savings
+= Экран игры: казна, налоги, жалованье, настроение и здоровье города, четыре рейтинга, расположение богов и сбережения губернатора
+
+Game screen: cash, level, experience, skill points, tools, taxes and the bank loan
+= Экран игры: наличные, уровень, опыт, очки навыков, инструменты, налоги и банковский кредит
+
+Game screen: coins
+= Экран игры: монеты
+
+the save file, which has no extension
+= файл сохранения без расширения
+
+Game screen: money and development points
+= Экран игры: деньги и очки развития
+
+Game screen: credits, level, experience, skill points, health and oxygen
+= Экран игры: кредиты, уровень, опыт, очки навыков, здоровье и кислород
+
+Game screen: money, customer satisfaction, dish prices and the stored ingredients
+= Экран игры: деньги, довольство гостей, цены блюд и запасы продуктов
+
+Game screen: career money, with the stars earned and jobs started shown
+= Экран игры: деньги карьеры; заработанные звёзды и начатые заказы показаны
+
+Game screen: domination points, score, and which districts are locked or dominated
+= Экран игры: очки господства, счёт и какие районы закрыты или захвачены
+
+Game screen: the captain's renown, rating, finished patrols, sunk ships and tonnage, and the crew promotions left to give
+= Экран игры: известность и рейтинг капитана, завершённые походы, потопленные суда и тоннаж, оставшиеся повышения экипажа
+
+Game screen: the city's funds, with its mayor and population shown
+= Экран игры: бюджет города; мэр и население показаны
+
+Game screen: credits, experience, skill and perk points, reputation, and the ship's hull, troops and missiles
+= Экран игры: кредиты, опыт, очки навыков и перков, репутация, корпус, десант и ракеты корабля
+
+Game screen: money, Bitcoin, followers, subscribers, level, skill points, needs and the loan
+= Экран игры: деньги, биткоины, фолловеры, подписчики, уровень, очки навыков, потребности и кредит
+
+Game screen: each caravan's renown, supplies, morale and people, and a table of every hero's rank, kills, stat bonuses and injuries
+= Экран игры: известность, припасы, боевой дух и люди каждого каравана, таблица с рангом, убийствами, бонусами и ранами каждого героя
+
+Game screen: teef, unlocked campaign levels and the kill counters
+= Экран игры: зубы, открытые уровни кампании и счётчики убийств
+
+Game screen: the most goo balls, fewest moves and best time of every finished level
+= Экран игры: больше всего шаров гуу, меньше всего ходов и лучшее время каждого пройденного уровня
+
+Game screen: which career championships are locked, and the races played and won
+= Экран игры: какие чемпионаты карьеры закрыты, сколько гонок пройдено и выиграно
+
+Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+= Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+
+Alette (hooded)
+= Алетта (в капюшоне)
+
+Alette (afterlife)
+= Алетта (загробный мир)
+
+Rook (afterlife)
+= Рук (загробный мир)
+
+Dredge hurler
+= Метатель дредж
+
+Dredge stoneguard
+= Каменный страж дредж
+
+Dredge stoneguard (preorder)
+= Каменный страж дредж (предзаказ)
+
+Dredge stonesinger
+= Каменный певец дредж
+
+Loyalist
+= Верный
+
+Mender 1
+= Целитель 1
+
+Mender 2
+= Целитель 2
+
+Mender 3
+= Целитель 3
+
+Peasant woman
+= Крестьянка
+
+Peasant man
+= Крестьянин

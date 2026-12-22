@@ -13697,20 +13697,11 @@ Run in progress
 Guild experience
 = 公会经验
 
-resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. The caravan's renown and supplies and each hero's rank, kills and stat bonuses. Several figures are stored as text; keep them whole numbers.
-= %APPDATA%\TheBannerSaga3\Local Store\save\saga3 中的 resume.save.json 或 sav_*.save.json。商队的声望和补给，以及每位英雄的等级、击杀数和属性加成。部分数值以文本保存，请保持为整数。
-
 Renown
 = 声望
 
 Supplies
 = 补给
-
-Caravan
-= 商队
-
-Renown (second copy, keep equal)
-= 声望(第二份副本，保持一致)
 
 Morale
 = 士气
@@ -13718,14 +13709,8 @@ Morale
 Fighters
 = 战士
 
-Peasants
-= 农民
-
 Varl
 = 瓦尔
-
-Battles won
-= 胜利战斗
 
 Willpower
 = 意志力
@@ -29594,9 +29579,6 @@ Game screen: the budget, ingredient points, restaurant level, rating, seats and 
 Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened. Checked on a public save
 = 游戏界面：来自存档位 CMNDAT.BIN 的建造者等级、经验、生命值、攻击和防御、小奖章、装备，以及口袋和背包中的物品 ID 和数量（压缩数据会为你打开并重新封装）。不会打开岛屿文件。已在公开存档上检查
 
-Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
-= 游戏界面：商队的声望、补给、士气和数量，以及每位英雄的等级、击杀数和属性加成的表格。已在公开存档上检查
-
 Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save
 = 游戏界面：角色的技能经验、古代硬币、最大生命值和物品栏数量（物品名称以公开样本所能显示的为限）。纯 JSON；已在公开存档上检查
 
@@ -44364,9 +44346,6 @@ Iver's caravan
 resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
 = resume.save.json 或 sav_*.save.json，位于 %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3。每支商队的声望、补给、士气和人员，以及每位英雄的等级、击杀数和属性加成。请先关闭游戏。
 
-Journey
-= 旅程
-
 slot<n>.jp or slot<n>.jpz from %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Gold, strix and morale of both caravans, and how loyal and how badly hurt each companion is, at the newest point of the save. Close the game first.
 = slot<n>.jp 或 slot<n>.jpz，位于 %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods。两支商队的金币、斯特里克斯和士气，以及每位同伴的忠诚度和伤势，取自存档中最新的时间点。请先关闭游戏。
 
@@ -44384,9 +44363,6 @@ Lo Pheng's group
 
 Injury
 = 伤势
-
-Dealership
-= 车行
 
 gamesaves.cfs23 from %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Cash, level, skill points, tools and what you owe in taxes and loans. Close the game first.
 = gamesaves.cfs23，位于 %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data。现金、等级、技能点、工具，以及您欠下的税款和贷款。请先关闭游戏。
@@ -44699,3 +44675,102 @@ City name
 
 Explorer
 = 探险家
+
+Game screen: each home city's name, explorer, level, experience and shipment points
+= 游戏界面：每座主城的名称、探险家、等级、经验和运输点数
+
+Game screen: gold, strix and team morale of both caravans, and each companion's loyalty and injuries
+= 游戏界面：两支商队的金币、鸮羽和士气，以及每名同伴的忠诚度和伤势
+
+Game screen: the treasury, taxes, wages, city mood and health, the four ratings, the mood of the gods and the governor's savings
+= 游戏界面：国库、税收、工资、城市情绪和健康、四项评价、众神的心情和总督的积蓄
+
+Game screen: cash, level, experience, skill points, tools, taxes and the bank loan
+= 游戏界面：现金、等级、经验、技能点、工具、税款和银行贷款
+
+Game screen: coins
+= 游戏界面：金币
+
+the save file, which has no extension
+= 没有扩展名的存档文件
+
+Game screen: money and development points
+= 游戏界面：金钱和开发点数
+
+Game screen: credits, level, experience, skill points, health and oxygen
+= 游戏界面：信用点、等级、经验、技能点、生命值和氧气
+
+Game screen: money, customer satisfaction, dish prices and the stored ingredients
+= 游戏界面：金钱、顾客满意度、菜品价格和库存食材
+
+Game screen: career money, with the stars earned and jobs started shown
+= 游戏界面：生涯金钱，并显示获得的星星和已开始的工作
+
+Game screen: domination points, score, and which districts are locked or dominated
+= 游戏界面：统治点数、得分，以及哪些区域被锁定或已被统治
+
+Game screen: the captain's renown, rating, finished patrols, sunk ships and tonnage, and the crew promotions left to give
+= 游戏界面：艇长的声望和评分、完成的巡逻、击沉的船只和吨位，以及剩余的船员晋升次数
+
+Game screen: the city's funds, with its mayor and population shown
+= 游戏界面：城市资金，并显示市长和人口
+
+Game screen: credits, experience, skill and perk points, reputation, and the ship's hull, troops and missiles
+= 游戏界面：信用点、经验、技能点和专长点、声望，以及飞船的船体、部队和导弹
+
+Game screen: money, Bitcoin, followers, subscribers, level, skill points, needs and the loan
+= 游戏界面：金钱、比特币、关注者、订阅者、等级、技能点、需求和贷款
+
+Game screen: each caravan's renown, supplies, morale and people, and a table of every hero's rank, kills, stat bonuses and injuries
+= 游戏界面：每支商队的声望、补给、士气和人数，以及所有英雄的军衔、击杀、属性加成和伤势表
+
+Game screen: teef, unlocked campaign levels and the kill counters
+= 游戏界面：牙齿、已解锁的战役关卡和击杀计数
+
+Game screen: the most goo balls, fewest moves and best time of every finished level
+= 游戏界面：每个已完成关卡的最多粘粘球数、最少步数和最佳时间
+
+Game screen: which career championships are locked, and the races played and won
+= 游戏界面：哪些生涯锦标赛被锁定，以及参加和获胜的比赛
+
+Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+= Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+
+Alette (hooded)
+= 阿莱特（兜帽）
+
+Alette (afterlife)
+= 阿莱特（来世）
+
+Rook (afterlife)
+= 鲁克（来世）
+
+Dredge hurler
+= 戴吉投掷者
+
+Dredge stoneguard
+= 戴吉石卫
+
+Dredge stoneguard (preorder)
+= 戴吉石卫（预购）
+
+Dredge stonesinger
+= 戴吉石歌者
+
+Loyalist
+= 忠诚者
+
+Mender 1
+= 治疗师1
+
+Mender 2
+= 治疗师2
+
+Mender 3
+= 治疗师3
+
+Peasant woman
+= 农妇
+
+Peasant man
+= 农夫

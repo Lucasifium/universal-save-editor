@@ -13696,20 +13696,11 @@ Run in progress
 Guild experience
 = Doświadczenie gildii
 
-resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. The caravan's renown and supplies and each hero's rank, kills and stat bonuses. Several figures are stored as text; keep them whole numbers.
-= resume.save.json lub sav_*.save.json z %APPDATA%\TheBannerSaga3\Local Store\save\saga3. Renoma i zapasy karawany oraz ranga, zabójstwa i premie do statystyk każdego bohatera. Kilka liczb jest zapisanych jako tekst; zachowaj liczby całkowite.
-
 Renown
 = Renoma
 
 Supplies
 = Zapasy
-
-Caravan
-= Karawana
-
-Renown (second copy, keep equal)
-= Renoma (druga kopia, zachowaj taką samą)
 
 Morale
 = Morale
@@ -13717,14 +13708,8 @@ Morale
 Fighters
 = Wojownicy
 
-Peasants
-= Chłopi
-
 Varl
 = Varl
-
-Battles won
-= Wygrane bitwy
 
 Willpower
 = Siła woli
@@ -29590,9 +29575,6 @@ Game screen: the budget, ingredient points, restaurant level, rating, seats and 
 Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened. Checked on a public save
 = Ekran gry: poziom, doświadczenie, punkty wytrzymałości, atak i obrona budowniczego, mini medale, wyposażenie oraz identyfikatory i ilości przedmiotów w kieszeniach i torbie, z pliku CMNDAT.BIN slotu (skompresowane dane są otwierane i ponownie zapieczętowane za Ciebie). Pliki wyspy nie są otwierane. Sprawdzono na publicznym zapisie
 
-Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
-= Ekran gry: sława karawany, zapasy, morale i liczniki oraz tabela rangi, zabójstw i premii do statystyk każdego bohatera. Sprawdzono na publicznym zapisie
-
 Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save
 = Ekran gry: doświadczenie umiejętności postaci, starożytne monety, maksymalne zdrowie i ilości w ekwipunku (przedmioty nazwane w stopniu, w jakim pokazuje je publiczna próbka). Zwykły JSON; sprawdzono na publicznym zapisie
 
@@ -44373,9 +44355,6 @@ Iver's caravan
 resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
 = resume.save.json albo plik sav_*.save.json z %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Renoma, zapasy, morale i ludzie każdej karawany oraz ranga, zabójstwa i premie do statystyk każdego bohatera. Najpierw zamknij grę.
 
-Journey
-= Podróż
-
 slot<n>.jp or slot<n>.jpz from %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Gold, strix and morale of both caravans, and how loyal and how badly hurt each companion is, at the newest point of the save. Close the game first.
 = slot<n>.jp albo slot<n>.jpz z %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Złoto, strix i morale obu karawan oraz lojalność i rany każdego towarzysza w najnowszym punkcie zapisu. Najpierw zamknij grę.
 
@@ -44393,9 +44372,6 @@ Lo Pheng's group
 
 Injury
 = Rana
-
-Dealership
-= Salon samochodowy
 
 gamesaves.cfs23 from %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Cash, level, skill points, tools and what you owe in taxes and loans. Close the game first.
 = gamesaves.cfs23 z %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Gotówka, poziom, punkty umiejętności, narzędzia oraz zaległe podatki i kredyty. Najpierw zamknij grę.
@@ -44708,3 +44684,63 @@ City name
 
 Explorer
 = Odkrywca
+
+Game screen: each home city's name, explorer, level, experience and shipment points
+= Ekran gry: nazwa, odkrywca, poziom, doświadczenie i punkty dostaw każdej metropolii
+
+Game screen: gold, strix and team morale of both caravans, and each companion's loyalty and injuries
+= Ekran gry: złoto, strix i morale obu karawan oraz lojalność i rany każdego towarzysza
+
+Game screen: the treasury, taxes, wages, city mood and health, the four ratings, the mood of the gods and the governor's savings
+= Ekran gry: skarbiec, podatki, płace, nastrój i zdrowie miasta, cztery oceny, humor bogów i oszczędności gubernatora
+
+Game screen: cash, level, experience, skill points, tools, taxes and the bank loan
+= Ekran gry: gotówka, poziom, doświadczenie, punkty umiejętności, narzędzia, podatki i kredyt bankowy
+
+Game screen: coins
+= Ekran gry: monety
+
+the save file, which has no extension
+= plik zapisu bez rozszerzenia
+
+Game screen: money and development points
+= Ekran gry: pieniądze i punkty rozwoju
+
+Game screen: credits, level, experience, skill points, health and oxygen
+= Ekran gry: kredyty, poziom, doświadczenie, punkty umiejętności, zdrowie i tlen
+
+Game screen: money, customer satisfaction, dish prices and the stored ingredients
+= Ekran gry: pieniądze, zadowolenie klientów, ceny dań i składniki w magazynie
+
+Game screen: career money, with the stars earned and jobs started shown
+= Ekran gry: pieniądze z kariery, a także zdobyte gwiazdki i rozpoczęte zlecenia do wglądu
+
+Game screen: domination points, score, and which districts are locked or dominated
+= Ekran gry: punkty dominacji, wynik oraz dzielnice zablokowane lub zdominowane
+
+Game screen: the captain's renown, rating, finished patrols, sunk ships and tonnage, and the crew promotions left to give
+= Ekran gry: sława i ocena kapitana, ukończone patrole, zatopione statki i tonaż oraz pozostałe awanse załogi
+
+Game screen: the city's funds, with its mayor and population shown
+= Ekran gry: fundusze miasta, a także burmistrz i liczba mieszkańców do wglądu
+
+Game screen: credits, experience, skill and perk points, reputation, and the ship's hull, troops and missiles
+= Ekran gry: kredyty, doświadczenie, punkty umiejętności i atutów, reputacja oraz kadłub, wojsko i rakiety statku
+
+Game screen: money, Bitcoin, followers, subscribers, level, skill points, needs and the loan
+= Ekran gry: pieniądze, Bitcoin, obserwujący, subskrybenci, poziom, punkty umiejętności, potrzeby i pożyczka
+
+Game screen: each caravan's renown, supplies, morale and people, and a table of every hero's rank, kills, stat bonuses and injuries
+= Ekran gry: sława, zapasy, morale i ludzie każdej karawany oraz tabela z rangą, zabójstwami, premiami i ranami każdego bohatera
+
+Game screen: teef, unlocked campaign levels and the kill counters
+= Ekran gry: zęby, odblokowane poziomy kampanii i liczniki zabójstw
+
+Game screen: the most goo balls, fewest moves and best time of every finished level
+= Ekran gry: najwięcej kulek goo, najmniej ruchów i najlepszy czas każdego ukończonego poziomu
+
+Game screen: which career championships are locked, and the races played and won
+= Ekran gry: które mistrzostwa kariery są zablokowane oraz rozegrane i wygrane wyścigi
+
+Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+= Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded

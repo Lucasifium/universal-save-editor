@@ -13703,20 +13703,11 @@ Run in progress
 Guild experience
 = Expérience de la guilde
 
-resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. The caravan's renown and supplies and each hero's rank, kills and stat bonuses. Several figures are stored as text; keep them whole numbers.
-= resume.save.json ou un sav_*.save.json sous %APPDATA%\TheBannerSaga3\Local Store\save\saga3. La renommée et les provisions de la caravane, ainsi que le rang, les victimes et les bonus de chaque héros. Plusieurs valeurs sont stockées en texte ; gardez des nombres entiers.
-
 Renown
 = Renommée
 
 Supplies
 = Provisions
-
-Caravan
-= Caravane
-
-Renown (second copy, keep equal)
-= Renommée (seconde copie, garder identique)
 
 Morale
 = Moral
@@ -13724,14 +13715,8 @@ Morale
 Fighters
 = Combattants
 
-Peasants
-= Paysans
-
 Varl
 = Varl
-
-Battles won
-= Batailles gagnées
 
 Willpower
 = Volonté
@@ -29598,9 +29583,6 @@ Game screen: the budget, ingredient points, restaurant level, rating, seats and 
 Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened. Checked on a public save
 = Écran de jeu : niveau, expérience, points de vie, attaque et défense du bâtisseur, mini médailles, équipement, et identifiants et quantités des objets des poches et du sac, depuis le CMNDAT.BIN de l'emplacement (les données compressées sont ouvertes et rescellées pour vous). Les fichiers de l'île ne sont pas ouverts. Vérifié sur une sauvegarde publique
 
-Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
-= Écran de jeu : renommée, provisions, moral et effectifs de la caravane, et un tableau du rang, des victimes et des bonus de stats de chaque héros. Vérifié sur une sauvegarde publique
-
 Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save
 = Écran de jeu : expérience de compétence, pièces antiques, santé maximale du personnage et quantités de l'inventaire (objets nommés dans la mesure où l'exemple public les montre). JSON simple ; vérifié sur une sauvegarde publique
 
@@ -44525,9 +44507,6 @@ Iver's caravan
 resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
 = resume.save.json ou un fichier sav_*.save.json dans %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. La renommée, les provisions, le moral et les effectifs de chaque caravane, ainsi que le rang, les éliminations et les bonus de chaque héros. Fermez d'abord le jeu.
 
-Journey
-= Voyage
-
 slot<n>.jp or slot<n>.jpz from %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Gold, strix and morale of both caravans, and how loyal and how badly hurt each companion is, at the newest point of the save. Close the game first.
 = slot<n>.jp ou slot<n>.jpz dans %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. L'or, les strix et le moral des deux caravanes, ainsi que la loyauté et les blessures de chaque compagnon, au point le plus récent de la sauvegarde. Fermez d'abord le jeu.
 
@@ -44545,9 +44524,6 @@ Lo Pheng's group
 
 Injury
 = Blessure
-
-Dealership
-= Concession
 
 gamesaves.cfs23 from %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Cash, level, skill points, tools and what you owe in taxes and loans. Close the game first.
 = gamesaves.cfs23 dans %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Argent liquide, niveau, points de compétence, outils et ce que vous devez en taxes et en prêts. Fermez d'abord le jeu.
@@ -44860,3 +44836,102 @@ City name
 
 Explorer
 = Explorateur
+
+Game screen: each home city's name, explorer, level, experience and shipment points
+= Écran de jeu : nom, explorateur, niveau, expérience et points d'envoi de chaque métropole
+
+Game screen: gold, strix and team morale of both caravans, and each companion's loyalty and injuries
+= Écran de jeu : or, strix et moral des deux caravanes, et la loyauté et les blessures de chaque compagnon
+
+Game screen: the treasury, taxes, wages, city mood and health, the four ratings, the mood of the gods and the governor's savings
+= Écran de jeu : le trésor, les impôts, les salaires, l'humeur et la santé de la ville, les quatre notes, l'humeur des dieux et les économies du gouverneur
+
+Game screen: cash, level, experience, skill points, tools, taxes and the bank loan
+= Écran de jeu : argent, niveau, expérience, points de compétence, outils, taxes et prêt bancaire
+
+Game screen: coins
+= Écran de jeu : pièces
+
+the save file, which has no extension
+= le fichier de sauvegarde, sans extension
+
+Game screen: money and development points
+= Écran de jeu : argent et points de développement
+
+Game screen: credits, level, experience, skill points, health and oxygen
+= Écran de jeu : crédits, niveau, expérience, points de compétence, santé et oxygène
+
+Game screen: money, customer satisfaction, dish prices and the stored ingredients
+= Écran de jeu : argent, satisfaction des clients, prix des plats et ingrédients en réserve
+
+Game screen: career money, with the stars earned and jobs started shown
+= Écran de jeu : argent de la carrière, avec les étoiles gagnées et les chantiers commencés affichés
+
+Game screen: domination points, score, and which districts are locked or dominated
+= Écran de jeu : points de domination, score et quartiers verrouillés ou dominés
+
+Game screen: the captain's renown, rating, finished patrols, sunk ships and tonnage, and the crew promotions left to give
+= Écran de jeu : renommée et note du capitaine, patrouilles terminées, navires et tonnage coulés, et les promotions restant à donner
+
+Game screen: the city's funds, with its mayor and population shown
+= Écran de jeu : les fonds de la ville, avec son maire et sa population affichés
+
+Game screen: credits, experience, skill and perk points, reputation, and the ship's hull, troops and missiles
+= Écran de jeu : crédits, expérience, points de compétence et d'atout, réputation, et la coque, les troupes et les missiles du vaisseau
+
+Game screen: money, Bitcoin, followers, subscribers, level, skill points, needs and the loan
+= Écran de jeu : argent, Bitcoin, abonnés gratuits et payants, niveau, points de compétence, besoins et prêt
+
+Game screen: each caravan's renown, supplies, morale and people, and a table of every hero's rank, kills, stat bonuses and injuries
+= Écran de jeu : renommée, provisions, moral et population de chaque caravane, et un tableau du rang, des victimes, des bonus et des blessures de chaque héros
+
+Game screen: teef, unlocked campaign levels and the kill counters
+= Écran de jeu : dents, niveaux de campagne déverrouillés et compteurs de victimes
+
+Game screen: the most goo balls, fewest moves and best time of every finished level
+= Écran de jeu : le plus de boules de goo, le moins de coups et le meilleur temps de chaque niveau terminé
+
+Game screen: which career championships are locked, and the races played and won
+= Écran de jeu : les championnats de carrière verrouillés, et les courses disputées et gagnées
+
+Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+= Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+
+Alette (hooded)
+= Alette (encapuchonnée)
+
+Alette (afterlife)
+= Alette (au-delà)
+
+Rook (afterlife)
+= Rook (au-delà)
+
+Dredge hurler
+= Lanceur dredge
+
+Dredge stoneguard
+= Garde de pierre dredge
+
+Dredge stoneguard (preorder)
+= Garde de pierre dredge (précommande)
+
+Dredge stonesinger
+= Chanteur de pierre dredge
+
+Loyalist
+= Loyaliste
+
+Mender 1
+= Guérisseur 1
+
+Mender 2
+= Guérisseur 2
+
+Mender 3
+= Guérisseur 3
+
+Peasant woman
+= Paysanne
+
+Peasant man
+= Paysan
