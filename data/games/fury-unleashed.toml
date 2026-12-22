@@ -1,0 +1,35 @@
+name = "Fury Unleashed"
+tab = "Hero"
+accent = [230, 120, 40]
+kind = "XML"
+markers = ["/Root/HeroLevel", "/Root/ActualSkillPoints", "/Root/HS.InkCollected"]
+subtitle = 'SaveGame.sav from AppData\LocalLow\Awesome Games Studio\Fury Unleashed. Hero level, skill points, skill levels and totals. Close the game first.'
+tiles = [
+    ["Hero level", "/Root/HeroLevel"],
+    ["Skill points", "/Root/ActualSkillPoints"],
+]
+
+[[sections]]
+title = "Skill levels"
+rows = [
+    ["Maximum health", "/Root/HealthPoints"],
+    ["Melee damage", "/Root/MeleeDamage"],
+    ["Critical chance", "/Root/CriticalChance"],
+    ["Critical damage", "/Root/CriticalDamage"],
+    ["Reload speed", "/Root/ReloadSpeed"],
+    ["Armor durability", "/Root/ArmorDurability"],
+    ["Grenade capacity", "/Root/GrenadesCapacity"],
+    ["Combo time", "/Root/ComboTime"],
+    ["Combo shield", "/Root/ComboShield"],
+    ["Ink pickup range", "/Root/InkPickupRange"],
+    ["Health drop chance", "/Root/HealthDropChance"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Ink collected", "/Root/HS.InkCollected"],
+    ["Enemies killed", "/Root/HS.EnemiesKilled"],
+    ["Bosses beaten", "/Root/HS.BossesKilled"],
+    ["Deaths", "/Root/HS.Deaths"],
+]

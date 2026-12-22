@@ -1,0 +1,57 @@
+name = "Punch Club 2: Fast Forward"
+tab = "Fighter"
+accent = [230, 70, 120]
+kind = "Punch Club 2 save"
+markers = ["/playerData/gameRes/resValues/=?type=_str_lvl/value", "/playerData/gameRes/resValues/=?type=_gpp/value", "/playerData/inventoryList"]
+subtitle = '1.dat (one file per slot) from AppData\LocalLow\Lazy Bear Games\Punch Club 2_ Fast Forward. Money, Good Person Points, stats, condition, reputation and the items you carry. The .info file beside it is only for the load menu. Close the game first.'
+tiles = [
+    ["Money", "/playerData/gameRes/resValues/=?type=_money/value"],
+    ["Good Person Points", "/playerData/gameRes/resValues/=?type=_gpp/value"],
+    ["Day", "/playerData/gameRes/resValues/=?type=day/value"],
+]
+
+[[sections]]
+title = "Stats"
+rows = [
+    ["Strength", "/playerData/gameRes/resValues/=?type=_str_lvl/value"],
+    ["Strength experience", "/playerData/gameRes/resValues/=?type=_str_exp/value"],
+    ["Agility", "/playerData/gameRes/resValues/=?type=_agl_lvl/value"],
+    ["Agility experience", "/playerData/gameRes/resValues/=?type=_agl_exp/value"],
+    ["Stamina", "/playerData/gameRes/resValues/=?type=_stm_lvl/value"],
+    ["Stamina experience", "/playerData/gameRes/resValues/=?type=_stm_exp/value"],
+]
+
+[[sections]]
+title = "Condition"
+rows = [
+    ["Health", "/playerData/gameRes/resValues/=?type=_health/value"],
+    ["Food", "/playerData/gameRes/resValues/=?type=_satiety/value"],
+    ["Energy", "/playerData/gameRes/resValues/=?type=_energy/value"],
+    ["Mood", "/playerData/gameRes/resValues/=?type=_satisfaction/value"],
+    ["Intoxication", "/playerData/gameRes/resValues/=?type=_intoxication/value"],
+    ["Overload", "/playerData/gameRes/resValues/=?type=_overload/value"],
+]
+
+[[sections]]
+title = "Reputation"
+rows = [
+    ["Yakuza", "/playerData/gameRes/resValues/=?type=yakudza_rep/value"],
+    ["Mafia", "/playerData/gameRes/resValues/=?type=mafia_rep/value"],
+    ["Corporation", "/playerData/gameRes/resValues/=?type=corporation_rep/value"],
+]
+
+[[tables]]
+title = "Backpack"
+path = "/playerData/inventoryList/=?id=character_inventory/itemsList"
+name = ["/id"]
+cols = [
+    ["Count", "/value"],
+]
+
+[[tables]]
+title = "Fridge"
+path = "/playerData/inventoryList/=?id=fridge_inventory/itemsList"
+name = ["/id"]
+cols = [
+    ["Count", "/value"],
+]

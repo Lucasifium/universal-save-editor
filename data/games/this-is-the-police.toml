@@ -1,0 +1,41 @@
+name = "This Is the Police"
+tab = "Last day"
+accent = [180, 60, 50]
+kind = "XML"
+markers = ["/GameSave/FinishedDays/GameState/$/Jack/VinylsIds", "/GameSave/FinishedDays/GameState/$/Mafia", "/GameSave/FinishedDays/GameState/$/CityHall"]
+subtitle = 'Save.xml from AppData\LocalLow\Weappy\This Is The Police. The last finished day, which is the one Continue loads: money, salary, staff limit, the standing with City Hall and the mafia, and every officer and detective. Close the game first.'
+tiles = [
+    ["Money", "/GameSave/FinishedDays/GameState/$/Jack/Money"],
+    ["Day", "/GameSave/FinishedDays/GameState/$/Day"],
+]
+
+[[sections]]
+title = "Jack Boyd"
+rows = [
+    ["Salary", "/GameSave/FinishedDays/GameState/$/Jack/Salary"],
+    ["Largest salary", "/GameSave/FinishedDays/GameState/$/Jack/MaxSalary"],
+    ["Warnings received", "/GameSave/FinishedDays/GameState/$/Jack/WarningsReceived"],
+]
+
+[[sections]]
+title = "Department"
+rows = [
+    ["Staff limit", "/GameSave/FinishedDays/GameState/$/Employees/MaxNumEmployees"],
+    ["Officer places", "/GameSave/FinishedDays/GameState/$/Employees/CopSlots"],
+    ["Detective places", "/GameSave/FinishedDays/GameState/$/Employees/DetectivesSlots"],
+    ["City Hall standing", "/GameSave/FinishedDays/GameState/$/CityHall/Loyalty"],
+    ["Mafia standing", "/GameSave/FinishedDays/GameState/$/Mafia/Loyalty"],
+    ["SWAT effectiveness", "/GameSave/FinishedDays/GameState/$/Swat/EffectivenessLevel"],
+    ["SWAT endurance", "/GameSave/FinishedDays/GameState/$/Swat/EnduranceLevel"],
+]
+
+[[tables]]
+title = "Officers and detectives"
+path = "/GameSave/FinishedDays/GameState/$/Employees/Employees/Employee"
+name = ["/Id"]
+cols = [
+    ["Professionalism", "/Professionalism"],
+    ["Energy", "/Energy"],
+    ["Alcoholism", "/Alcoholism"],
+    ["Laziness", "/Laziness"],
+]

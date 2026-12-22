@@ -1,0 +1,16 @@
+name = "Hellpoint"
+tab = "Spawn"
+accent = [200, 70, 50]
+markers = ["/player/healingLevel", "/player/covenant", "/world/breach"]
+subtitle = 'The .hp file of your character from AppData\LocalLow\Cradle Games\Hellpoint. Axions, health and energy. Items are kept as ids and stay in the Tree. Close the game first.'
+tiles = [
+    ["Axions", "/player/currency"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Health", "/player/health"],
+    ["Energy", "/player/energy"],
+    ["Healing charge", "/player/healing"],
+]

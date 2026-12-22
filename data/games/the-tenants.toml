@@ -1,0 +1,34 @@
+name = "The Tenants"
+tab = "Landlord"
+accent = [230, 170, 70]
+markers = ["/GameState/Finances/Money", "/GameState/Progression/PlayerUnlocks"]
+subtitle = 'save0.sav (one file per slot) from AppData\LocalLow\Ancient Forge Studio\The Tenants\Save Files. Money, level, experience, skill points and the leases, bank offers and storage you unlocked. Close the game first.'
+tiles = [
+    ["Money", "/GameState/Finances/Money"],
+    ["Level", "/GameState/Progression/Level"],
+    ["Skill points", "/GameState/Progression/SkillPointsAvailable"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Experience", "/GameState/Progression/Experience"],
+    ["Tenants housed", "/GameState/Progression/TenantsHoused"],
+    ["Open houses completed", "/GameState/Progression/CompletedPlayerOpenHouses"],
+]
+
+[[sections]]
+title = "Unlocked"
+rows = [
+    ["Two-month lease", "/GameState/Progression/PlayerUnlocks/TwoMonthsLease"],
+    ["Four-month lease", "/GameState/Progression/PlayerUnlocks/FourMonthsLease"],
+    ["Six-month lease", "/GameState/Progression/PlayerUnlocks/SixMonthsLease"],
+    ["Twelve-month lease", "/GameState/Progression/PlayerUnlocks/TwelveMonthsLease"],
+    ["Renting single rooms", "/GameState/Progression/PlayerUnlocks/RoomsToRent"],
+    ["Second bank offer", "/GameState/Progression/PlayerUnlocks/SecondBankOffer"],
+    ["Third bank offer", "/GameState/Progression/PlayerUnlocks/ThirdBankOffer"],
+    ["Fourth bank offer", "/GameState/Progression/PlayerUnlocks/FourthBankOffer"],
+    ["Medium storage", "/GameState/Progression/PlayerUnlocks/MediumStorageCapacity"],
+    ["Expert storage", "/GameState/Progression/PlayerUnlocks/ExpertStorageCapacity"],
+    ["Master storage", "/GameState/Progression/PlayerUnlocks/MasterStorageCapacity"],
+]

@@ -1,0 +1,21 @@
+name = "Minoria"
+tab = "Semilla"
+accent = [150, 60, 90]
+markers = ["/current/player_money", "/current/player_maxsp", "/inventory/sword_id"]
+subtitle = 'save0.sav (one file per slot) from AppData\LocalLow\BOMBSERVICE\Minoria\saves. Money, level, experience, maximum health and the attack and defense figures. Items are kept as numbers and stay in the Tree. Close the game first.'
+tiles = [
+    ["Money", "/current/player_money"],
+    ["Level", "/current/player_level"],
+    ["Maximum health", "/current/player_maxhp"],
+]
+
+[[sections]]
+title = "Stats"
+rows = [
+    ["Experience", "/current/player_xp"],
+    ["Experience for the next level", "/current/player_maxxp"],
+    ["Physical attack", "/current/phys_attack"],
+    ["Magic attack", "/current/mag_attack"],
+    ["Physical defense", "/current/phys_defense"],
+    ["Magic defense", "/current/mag_defense"],
+]

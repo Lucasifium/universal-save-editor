@@ -1,0 +1,11 @@
+name = "SpongeBob SquarePants: The Cosmic Shake"
+tab = "SpongeBob"
+accent = [120, 200, 240]
+kind = "Unreal Engine save (CS_SaveGame)"
+markers = ["/PersistentPlayerData/JellyBeans", "/PersistentPlayerData/Doubloons"]
+subtitle = 'Slot0.sav (one file per slot) from AppData\Local\CosmicShake\Saved\SaveGames\<id>. Jelly, gold doubloons and maximum health. Close the game first.'
+tiles = [
+    ["Jelly", "/PersistentPlayerData/JellyBeans"],
+    ["Gold doubloons", "/PersistentPlayerData/Doubloons"],
+    ["Maximum health", "/PersistentPlayerData/MaxHealth"],
+]
