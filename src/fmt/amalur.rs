@@ -430,4 +430,11 @@ mod tests {
         d[HEADER + 30] ^= 1;
         assert!(parse(&d).is_err(), "a wrong checksum is refused");
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("again", &again(), 30);
+        crate::edit_fuzz::edits_hold("packed", &packed(), 30);
+    }
 }

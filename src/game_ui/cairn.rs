@@ -150,7 +150,7 @@ fn grid(ui: &mut Ui, cx: &mut GameCtx, id: &str, list: &str, cols: usize) {
         return;
     };
     let p = format!("{base}/{}", pointer_escape(&keys[i]));
-    egui::Frame::none().fill(super::inset_fill(ui, ACCENT)).rounding(8.0).inner_margin(10.0).show(ui, |ui| {
+    egui::Frame::none().fill(super::inset_fill(ui, ACCENT)).inner_margin(10.0).show(ui, |ui| {
         ui.set_width(ui.available_width());
         ui.horizontal(|ui| {
             ui.label(RichText::new(keys[i].as_str()).strong());

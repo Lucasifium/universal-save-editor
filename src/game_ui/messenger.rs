@@ -47,7 +47,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                 let was = count(SHARDS.0);
                 let mut v = was;
                 let drag = egui::DragValue::new(&mut v).range(0..=MOST).clamp_existing_to_range(false);
-                let r = ui.add_sized([90.0, ui.spacing().interact_size.y], drag);
+                let r = crate::widgets::drag_sized(ui, [90.0, ui.spacing().interact_size.y], drag);
                 r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, SHARDS.1));
                 if v != was && !super::only_left(&r, was as f64, v as f64, MOST as f64, 0) {
                     put(cx, at, &have, SHARDS.0, v);

@@ -164,7 +164,7 @@ fn danger(ui: &mut Ui, cx: &mut GameCtx) {
                         if cx.modified(p) {
                             note_edited(ui);
                         }
-                        let r = ui.add(egui::DragValue::new(&mut v).range(0..=TOP_DANGER).clamp_existing_to_range(false).speed(0.05));
+                        let r = crate::widgets::drag(ui, egui::DragValue::new(&mut v).range(0..=TOP_DANGER).clamp_existing_to_range(false).speed(0.05));
                         r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, format!("{name}, {}", ZONES[z])));
                         if v != was {
                             cx.set(p, Value::from(v));

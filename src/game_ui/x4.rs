@@ -67,7 +67,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         ui.label(trf("The save keeps the player's credits in {0} places; these are the values as the game stores them.", &[&(paths.len())]));
         let mut buf = ui.memory_mut(|m| *m.data.get_temp_mut_or_insert_with(ui.id().with("x4money"), || now));
         ui.horizontal(|ui| {
-            ui.add(eframe::egui::DragValue::new(&mut buf).speed(1000.0).range(0..=i64::MAX / 4));
+            crate::widgets::drag(ui, eframe::egui::DragValue::new(&mut buf).speed(1000.0).range(0..=i64::MAX / 4));
             if super::quick_button(ui, tr("Set credits everywhere"), "") {
                 for p in &paths {
                     cx.set(p, json!(buf));
