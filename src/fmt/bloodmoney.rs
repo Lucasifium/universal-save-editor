@@ -28,7 +28,8 @@ fn money_at(d: &[u8], slot: usize) -> Option<i32> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    if d.len() < MIN_LEN || d.len() > 40_000 || name(d).is_none() {
+    // 32 KB exactly is a cartridge's memory: Castlevania's on the Game Boy Advance starts with a name too.
+    if d.len() < MIN_LEN || d.len() > 40_000 || d.len() == 0x8000 || name(d).is_none() {
         return false;
     }
     // The counters in every header are small (the second one can be -1 for none), and the
@@ -87,6 +88,9 @@ mod tests {
     fn rejects_other_files() {
         assert!(!looks(&[0u8; 24208]));
         assert!(!looks(b"short"));
+        let mut d = made();
+        d.resize(0x8000, 0);
+        assert!(!looks(&d), "a cartridge's memory");
         let mut d = made();
         d[NAME + 5872 * 2 + MONEY + 3] = 0x80;
         assert!(!looks(&d));

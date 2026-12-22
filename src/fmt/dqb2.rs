@@ -51,7 +51,8 @@ fn inflate(file: &[u8]) -> Option<Vec<u8>> {
     Some(plain)
 }
 
-/// Puts the plain data back into `file`, which keeps its size, and records the length in use in the header.
+/// Puts the plain data back into `file` and records the length in use in the header. The file keeps
+/// its size, or gets back the full size if it had been cut short.
 pub fn pack(plain: &[u8], file: &[u8]) -> Result<Vec<u8>, String> {
     if inflate(file).is_some_and(|p| p == plain) {
         return Ok(file.to_vec());
@@ -61,7 +62,7 @@ pub fn pack(plain: &[u8], file: &[u8]) -> Result<Vec<u8>, String> {
     let body = z.finish().map_err(|e| e.to_string())?;
     let used = HEADER + body.len();
     let mut out = file.to_vec();
-    out.resize(out.len().max(used), 0);
+    out.resize(out.len().max(used).max(HEADER + plain.len()), 0);
     out[HEADER..used].copy_from_slice(&body);
     out[0x10..0x14].copy_from_slice(&(used as u32).to_le_bytes());
     Ok(out)
@@ -240,6 +241,9 @@ mod tests {
         let changed = pack(&p, &f).unwrap();
         assert_eq!(changed.len(), file.len());
         assert_eq!(unpack(&changed).unwrap().1, p);
+        let used = u32::from_le_bytes(changed[0x10..0x14].try_into().unwrap()) as usize;
+        assert!(changed[used..].iter().all(|b| *b == 0) && unpack(&changed[..used - 8]).is_none());
+        assert_eq!(pack(&plain, &changed[..used]).unwrap(), pack(&plain, &file).unwrap(), "a shortened file");
     }
 
     /// A bag with wheat twice, the free slot between them, and the flags of either game version.

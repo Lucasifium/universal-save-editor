@@ -1181,27 +1181,26 @@ fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         // Star Wars: Zero Company keeps the campaign in one entry among several Unreal ones.
         None if names.iter().any(|n| n == fmt::zero_company::ENTRY) && fmt::zero_company::BESIDE.iter().all(|b| names.iter().any(|n| n == b)) => fmt::zero_company::ENTRY.to_string(),
         None => {
-            let mut best: Option<(String, (u8, usize))> = None;
-            let mut fallback: Option<(String, usize)> = None;
-            for n in &names {
-                let Some(bytes) = read(&mut zip, n) else { continue };
-                let len = bytes.len();
+            // The likeliest first (by name, then by size), so that only entries up to the first
+            // one that can be edited are decoded.
+            let mut order: Vec<(&String, (u8, u64))> = names.iter().filter_map(|n| Some((n, (save_like(n), zip.by_name(n).ok()?.size())))).collect();
+            order.sort_by_key(|e| std::cmp::Reverse(e.1));
+            let mut editable = |n: &str| {
+                let Some(bytes) = read(&mut zip, n) else { return false };
                 // Decoding a big entry just to rank it is slow (Stellaris' gamestate is tens
                 // of MB): text-looking big entries count as editable without it.
-                let editable = if len > 1 << 20 {
-                    !bytes[..len.min(4096)].contains(&0) || fmt::pdxbin::looks(&bytes) || fmt::pillars::looks(&bytes) || fmt::numenera::packed(&bytes)
+                if bytes.len() > 1 << 20 {
+                    !bytes[..4096].contains(&0) || fmt::pdxbin::looks(&bytes) || fmt::pillars::looks(&bytes) || fmt::numenera::packed(&bytes)
                 } else {
                     !matches!(decode(&bytes).content, Content::Binary(_))
-                };
-                let score = (save_like(n), len);
-                if editable && best.as_ref().is_none_or(|b| score > b.1) {
-                    best = Some((n.clone(), score));
                 }
-                if fallback.as_ref().is_none_or(|b| len > b.1) {
-                    fallback = Some((n.clone(), len));
-                }
-            }
-            best.map(|b| b.0).or(fallback.map(|f| f.0))?
+            };
+            let best = order.iter().map(|e| e.0).find(|n| editable(n)).cloned();
+            // Nothing to edit in any: the largest one that can be read.
+            best.or_else(|| {
+                order.sort_by_key(|e| std::cmp::Reverse(e.1.1));
+                order.iter().map(|e| e.0).find(|n| read(&mut zip, n).is_some()).cloned()
+            })?
         }
     };
     let bytes = read(&mut zip, &chosen)?;
@@ -3586,6 +3585,11 @@ fn peel_xor(data: &[u8], json: &JsonOnce) -> Option<(u8, Vec<u8>)> {
     for target in [b'{', b'[', b'<'] {
         let k = data[0] ^ target;
         if k == 0 {
+            continue;
+        }
+        // The start tells for most files, without going through all of a big one.
+        let start: Vec<u8> = data.iter().take(4096).map(|b| b ^ k).collect();
+        if std::str::from_utf8(&start).is_err_and(|e| e.error_len().is_some()) {
             continue;
         }
         let plain: Vec<u8> = data.iter().map(|b| b ^ k).collect();
