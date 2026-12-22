@@ -255,7 +255,7 @@ pub enum Layer {
     CotlBlocks(Arc<fmt::cotl::Blocks>),
     /// Cult of the Lamb on Apple devices: `ZB` in front of a gzip stream.
     CotlZb,
-    /// Dragon Quest Builders 2 common data: an `aerC` header and one zlib stream.
+    /// Dragon Quest Builders 2 common data: an `aerC` header and one zlib stream. The whole file is kept.
     Dqb2 { header: Arc<Vec<u8>> },
     /// Death Stranding 2: XORed chunks, the game data in LZ4 pieces with an MD5.
     Ds2(Arc<fmt::ds2::Wrap>),
@@ -572,7 +572,7 @@ impl Layer {
             Layer::Rgmh { blocks, .. } => format!("BioShock Remastered save ({} zlib blocks)", blocks.len()),
             Layer::RemedyCrc { .. } => "Control save (CRC-32)".into(),
             Layer::Ffxv { .. } => "Final Fantasy XV save encryption".into(),
-            Layer::Ao { kai } => if kai.is_some() { "Ao no Kiseki KAI save encryption (AES)".into() } else { "Trails to Azure save (zstd)".into() },
+            Layer::Ao { kai } => if kai.is_some() { "Zero or Ao no Kiseki KAI save encryption (AES)".into() } else { "Trails from Zero or to Azure save (zstd)".into() },
             Layer::Forspoken { .. } => "Forspoken save encryption (AES, MD5)".into(),
             Layer::Torchlight(_) => "Torchlight III save (JSON in an Unreal string)".into(),
             Layer::Chronicon(_) => "Chronicon character (hex text)".into(),
@@ -1429,7 +1429,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Gzip => compress(GzEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?,
         Layer::Zlib => compress(ZlibEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?,
         Layer::Deflate => compress(flate2::write::DeflateEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?,
-        Layer::Zstd => zstd::encode_all(&data[..], 3).map_err(io)?,
+        Layer::Zstd => zstd_frame(&data)?,
         Layer::Lz4 => compress(lz4_flex::frame::FrameEncoder::new(Vec::new()), &data)?.finish().map_err(|e| e.to_string())?,
         Layer::Ac8(p) => fmt::ac8::close(p, &data)?,
         Layer::Sv6(p) => fmt::sv6::close(p, &data)?,
@@ -2350,6 +2350,10 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some((meta, json)) = std::str::from_utf8(data).ok().and_then(fmt::regfile::open) {
             return Some((Layer::RegFile(Arc::new(meta)), json));
         }
+    }
+    // (A game with a reader of its own keeps the JSON it holds in text as text.)
+    if std::str::from_utf8(data).is_ok_and(fmt::is_json_game) {
+        return None;
     }
     if let Some(o) = fmt::nested::open(data) {
         return Some((Layer::NestedJson { paths: o.paths, pretty: o.pretty }, o.bytes));
@@ -3831,7 +3835,9 @@ fn classify(data: Vec<u8>, opts: &Options, json: Option<Option<Value>>) -> Conte
     match String::from_utf8(data) {
         Ok(text) => {
             let t = text.trim();
-            if let Some(value) = json.unwrap_or_else(|| parse_json(t)) {
+            if let Some(doc) = fmt::parse_json_game(&text) {
+                Content::Tree(Box::new(doc))
+            } else if let Some(value) = json.unwrap_or_else(|| parse_json(t)) {
                 Content::Json { value: value.into(), layout: Layout::Like(text.into()) }
             } else if crate::progress::was_too_big(text.len()) {
                 // JSON with too many values: the readers of nearly-JSON text would run out too.
@@ -3931,6 +3937,17 @@ fn looks_zlib(d: &[u8]) -> bool {
 
 fn trailing_data() -> std::io::Error {
     std::io::Error::new(std::io::ErrorKind::InvalidData, "extra data after the compressed stream")
+}
+
+/// One zstd frame with the length in its header and the data in a single segment, up to 128 MB. Trails through Daybreak,
+/// Trails in the Sky 1st Chapter and Trails to Azure read no other kind.
+pub(crate) fn zstd_frame(data: &[u8]) -> Result<Vec<u8>, String> {
+    let mut z = zstd::bulk::Compressor::new(3).map_err(|e| e.to_string())?;
+    let window = data.len().max(1024).next_power_of_two().ilog2();
+    if window <= 27 {
+        z.set_parameter(zstd::zstd_safe::CParameter::WindowLog(window)).map_err(|e| e.to_string())?;
+    }
+    z.compress(data).map_err(|e| e.to_string())
 }
 
 /// Decompress gzip, but only if the stream covers the *whole* input. Extra bytes

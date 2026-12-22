@@ -40,6 +40,28 @@
 - Project Zomboid: add or remove traits by name, heal wounds, cure the zombie infection, raise any skill, and bring dead characters back.
 - Core Keeper: click a slot to add, swap or remove any item by name. Skill levels, talents, worn gear, and buttons to repair everything and max your materials.
 - ARK: Survival Evolved: new screen for worlds and characters. Set stat levels, tamed creatures' levels and imprint, item stacks in every box, add items by name, and learn engrams.
+- FANTASIAN Neo Dimension: new screen for money, experience, skill points and items, with adding items you don't have.
+- Stranger of Paradise: Final Fantasy Origin: new screen for materials, job crests, job experience and points, and the Rift Labyrinth's money and items.
+- Dragon Quest Builders 2: items are shown by name, new ones can be added, and materials can be set to never run out. Mini medals now work in saves from the first game version.
+- The Legend of Heroes: Trails into Reverie: new screen for mira, sepith and every item by name, with adding items you don't have.
+- Tokyo Xanadu eX+: new screen for yen and items by name, with adding items you don't have.
+- The Legend of Heroes: Trails in the Sky and Trails in the Sky SC (the original releases): new screens for mira, sepith, levels and items by name.
+- The Legend of Heroes: Trails in the Sky the 3rd: you can add items you don't have, and change HP, EP and CP.
+- The Legend of Heroes: Trails of Cold Steel II: new screen for mira, sepith, levels and items by name.
+- The Legend of Heroes: Trails of Cold Steel I, III and IV: items now have names, and you can add ones you don't have. III and IV also show mira, sepith and levels.
+- Trails from Zero: new screen for mira, DP, medals, sepith, difficulty, bonds and the party.
+- Trails to Azure: every item by name, with adding items you don't have, bonds, and levels above 99.
+- The Legend of Heroes: Trails through Daybreak: new screen for mira, sepith, alignment, the party and every item by name, with adding items you don't have.
+- The Legend of Heroes: Trails through Daybreak II and Trails beyond the Horizon: new screens for mira, tokens, sepith, the party and every item by name, with adding items you don't have.
+- Trails in the Sky 2nd Chapter: new screen for mira, medals, sepith, the party and every item by name, with adding items you don't have.
+- Trails in the Sky 1st Chapter: characters are shown by name, and you can set or add every item. Edited saves are now packed the way the game expects.
+- Secret of Mana (2018): new screen for money, the party, healing items, and weapon and magic skills.
+- Final Fantasy III (3D Remake): new screen for gil, the party's experience, HP and job levels, and every item, weapon, piece of armor and spell by name.
+- Final Fantasy IV: The After Years: new screen for gil, the party's experience, HP, MP and attributes, and every item by name.
+- The Last Remnant: set how many of each item you carry and add consumables, materials, monsters and recipes by name, with a Max crafting materials button.
+- Suikoden I & II HD Remaster: new screens for potch, every fighter's level, stats and runes, and the warehouse, with adding items you don't have. Suikoden II also has gear, carried items and the bag.
+- Trials of Mana: items are shown by name, and you can add ones you don't have.
+- Triangle Strategy: new screen for money, convictions, levels and every item by name, with adding items you don't have.
 - The Sims 2: Pleasantview, Strangetown, Veronaville and the tutorial neighbourhood open, with their families and funds.
 - Warhammer 40,000: Rogue Trader saves open on their own screen instead of the Pathfinder one.
 - Cave Story+ saves open when the first slot is empty.
