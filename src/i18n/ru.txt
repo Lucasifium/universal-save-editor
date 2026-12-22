@@ -22456,9 +22456,6 @@ Rank 0 is Rookie … 7 is Colonel (8 Brigadier with some classes). A stat sets t
 Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
 = Персонажи пронумерованы в порядке, в котором их хранит сохранение (Cloud обычно первый). Игра может пересчитать макс. HP и MP по уровню и снаряжению, поэтому для устойчивых изменений повышайте уровень и опыт вместе.
 
-Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. In Rebirth, level and AP can be changed up to the materia's top level.
-= Каждая материя указана с номером слота, так как в сохранении часто несколько одного вида. Материю, которую кто-то экипировал, удалить нельзя. В Rebirth уровень и AP можно менять до максимального уровня материи.
-
 Items and materials go up to 99. Removing frees the slot when you save. Key items, currencies, outfits, folios and trophies are shown but can't be removed. Armor and accessories someone is wearing can't be removed (in Rebirth they can't be removed at all, only changed in number).
 = Предметы и материалы — до 99. Удаление освобождает слот при сохранении. Ключевые предметы, валюты, наряды, фолио и трофеи показаны, но их нельзя удалить. Броню и аксессуары, надетые кем-то, удалить нельзя (в Rebirth их нельзя удалить вовсе, можно только менять количество).
 
@@ -43972,6 +43969,33 @@ Magic and abilities
 
 Learn all magic
 = Выучить всю магию
+
+Transmuter chips
+= Чипы преобразователя
+
+Folios and manuscripts
+= Фолианты и рукописи
+
+Chocobo gear
+= Снаряжение чокобо
+
+Queen's Blood cards
+= Карты Queen's Blood
+
+Treasure Trove
+= Коллекция сокровищ
+
+The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
+= Игра может пересчитать макс. HP и MP по уровню и снаряжению, поэтому для устойчивых изменений повышайте уровень и опыт вместе.
+
+Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. Level and AP go up to the materia's top level. In Remake, AP counts from the last level, so it stays below what the next level takes.
+= Каждая материя указана с номером слота, так как в сохранении часто несколько одного вида. Материю, которую кто-то экипировал, удалить нельзя. Уровень и AP доходят до максимального уровня материи. В Remake AP считаются от последнего уровня и не превышают того, что нужно для следующего.
+
+Gil, the inventory and materia (add, remove and change amounts), weapons, party levels, HP, MP and experience. The game may recalculate max HP and MP from level and equipment when it loads.
+= Гили, инвентарь и материя (добавление, удаление и изменение количества), оружие, уровни, HP, MP и опыт отряда. При загрузке игра может пересчитать максимум HP и MP по уровню и снаряжению.
+
+An added weapon has no upgrades and empty materia slots, like one you just found.
+= У добавленного оружия нет улучшений, а ячейки материи пусты, как у только что найденного.
 
 Convictions
 = Убеждения
