@@ -1,0 +1,21 @@
+name = "Garbage Truck Simulator 2011"
+tab = "Company"
+accent = [90, 140, 80]
+kind = "XML"
+markers = ["/ArrayOfProfile/Profile/0/HangarVehicleList"]
+subtitle = '''profiles.xml from Documents\Garbage Truck Simulator 2011. Money of every profile, and the fuel and damage of your trucks. Close the game first.'''
+tiles = [
+    ["Money", "/ArrayOfProfile/Profile/0/money"],
+]
+
+[[tables]]
+title = "Profiles"
+path = "/ArrayOfProfile/Profile"
+name = ["/name"]
+cols = [["Money", "/money"], ["Money earned", "/moneyMade"], ["Money spent", "/moneySpent"]]
+
+[[tables]]
+title = "Trucks of the first profile"
+path = "/ArrayOfProfile/Profile/0/HangarVehicleList/HangarVehicle"
+name = ["/name"]
+cols = [["Fuel", "/fuel"], ["Damage", "/damage"]]
