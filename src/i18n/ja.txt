@@ -49510,3 +49510,6 @@ Hats
 
 Turns taken
 = 経過ターン数
+
+Battles won
+= 勝利した戦闘

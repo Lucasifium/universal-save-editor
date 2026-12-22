@@ -49525,3 +49525,6 @@ Hats
 
 Turns taken
 = 진행한 턴
+
+Battles won
+= 승리한 전투
