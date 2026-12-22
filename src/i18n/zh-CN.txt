@@ -747,6 +747,56 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# # src/game_ui/re_box.rs
+
+The item goes in a free slot of the box.
+= 物品会放入箱子的一个空位。
+
+# src/game_ui/re_box.rs
+
+Add to the item box
+= 添加到道具箱
+
+Pick an item
+= 选择物品
+
+# src/games.rs
+
+Ammonomicon
+= 枪械图鉴
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, the hidden Gungeoneers, every shop item and unlock flag, and the guns and items of the Ammonomicon by name. The save's XOR encryption is handled for you
+= 游戏界面：每位枪牢人的霸权信用点、局数、死亡、击杀、金钱、游戏时间和通过的楼层，隐藏的枪牢人，所有商店物品和解锁标记，以及按名称列出的枪械图鉴中的枪和物品。存档的 XOR 加密会自动处理
+
+# src/game_ui/gungeon.rs
+
+Unlock every shop item
+= 解锁所有商店物品
+
+Buys every gun and item the Breach shops sell for Hegemony credits, without spending any.
+= 购买裂隙商店以霸权信用点出售的所有枪械和物品，不花费任何霸权信用点。
+
+Hidden Gungeoneers
+= 隐藏的枪牢人
+
+A ticked Gungeoneer can be picked in the Breach.
+= 勾选的枪牢人可以在裂隙中选择。
+
+Fill the Ammonomicon
+= 填满枪械图鉴
+
+Marks every gun and item as found, so its page can be read.
+= 将所有枪械和物品标记为已发现，其页面即可阅读。
+
+Active items
+= 主动物品
+
+Passive items
+= 被动物品
+
+The guns and items you have come across. Ticking one here doesn't put it in shops or chests while it is still locked.
+= 你遇到过的枪械和物品。在这里勾选不会让尚未解锁的物品出现在商店或宝箱中。
+
 # src/game_ui/palworld.rs
 
 Storage {0}
@@ -3427,9 +3477,6 @@ Paste here
 
 Type to filter…
 = 输入以筛选…
-
-Nothing in this save matches
-= 此存档中没有匹配项
 
 Copy value
 = 复制数值
@@ -12116,8 +12163,8 @@ Slot 8
 Slot points
 = 槽位点数
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
-= SlotA.save（一行版本号，之后是用游戏自己的密钥做过 XOR 的 JSON；两者都会自动处理）。每位枪牢人的统计数据，包括霸权信用点。解锁标记以勾选形式显示在各自的标签页；找到的枪和物品在树状视图中。
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The other tabs hold the hidden Gungeoneers, the Ammonomicon and the unlock flags.
+= SlotA.save（一行版本号，之后是用游戏自己的密钥做过 XOR 的 JSON；两者都会自动处理）。每位枪牢人的统计数据，包括霸权信用点。其他标签页是隐藏的枪牢人、枪械图鉴和解锁标记。
 
 Slots destroyed
 = 已摧毁槽位
@@ -28339,9 +28386,6 @@ Exported {0} names to {1}.
 Files
 = 文件
 
-From this save
-= 来自此存档
-
 Has a screen of its own for this game
 = 此游戏有专属界面
 
@@ -34244,8 +34288,8 @@ data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\88
 = Steam\userdata\<account>\883710\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNslot.bin。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。记录、等级和游戏时间，以及物品栏和道具箱中的数量。物品和武器按名称列出；名称未知的显示为“Item <id>”。请先关闭游戏，并为它关闭 Steam 云。
 
 # Resident Evil 3 (2020)
-data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves. Close the game and turn Steam Cloud off for it first.
-= Steam\userdata\<account>\952060\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNSlot.bin。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。记录、等级和游戏时间，以及物品栏和道具箱中的数量。物品以游戏代码列出（物品，然后是武器）。请先关闭游戏，并为它关闭 Steam 云。
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items and weapons are listed by name; one without a known name shows as "Item <id>". Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\952060\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNSlot.bin。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。记录、等级和游戏时间，以及物品栏和道具箱中的数量。物品和武器按名称列出；名称未知的显示为“Item <id>”。请先关闭游戏，并为它关闭 Steam 云。
 
 Emergency dodges
 = 紧急回避
@@ -34253,8 +34297,8 @@ Emergency dodges
 Nemesis downed
 = 击倒追踪者
 
-Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves
-= 游戏界面：存档次数、游戏时间、等级与等级点数、击杀敌人数、击倒追踪者次数、紧急回避、死亡次数等记录，以及物品栏和道具箱中的数量（物品以游戏代码显示）。存档用游戏自带的密钥解密，保存时重新计算校验和。已用公开存档检查
+Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items and weapons by name). The save is decrypted with the game's key and its checksum made again on save
+= 游戏界面：存档次数、游戏时间、等级与等级点数、击杀敌人数、击倒追踪者次数、紧急回避、死亡次数等记录，以及物品栏和道具箱中的数量（物品和武器按名称显示）。存档用游戏自带的密钥解密，保存时重新计算校验和
 
 # Resident Evil 7: Biohazard
 Restarts
@@ -34276,8 +34320,8 @@ Items crafted
 Game screen: lei, rank points, health, deaths, lei spent, items crafted and the stack sizes in the inventory; a second screen for data00-1.bin edits CP and the number of clears. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves
 = 游戏界面：列伊、等级点数、体力、死亡次数、花费的列伊、制作的物品数以及物品栏中的堆叠数量；data00-1.bin 的第二个界面可编辑 CP 和通关次数。存档用游戏自带的密钥解密，保存时重新计算校验和。已用公开存档检查
 
-data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, by the game's item codes. Checked on public saves. Close the game and turn Steam Cloud off for it first.
-= Steam\userdata\<account>\1196590\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNSlot.bin（CP 和通关次数在 data00-1.bin 中，会在单独的界面打开）。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。列伊、等级点数、记录以及物品栏中的堆叠数量（以游戏的物品代码显示）。请先关闭游戏，并为它关闭 Steam 云。
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, with every item by name. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\1196590\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNSlot.bin（CP 和通关次数在 data00-1.bin 中，会在单独的界面打开）。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。列伊、等级点数、记录以及物品栏中的堆叠数量（物品按名称显示）。请先关闭游戏，并为它关闭 Steam 云。
 
 data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Checked on public saves. Close the game and turn Steam Cloud off for it first.
 = Steam\userdata\<account>\1196590\remote\win64_save 中的 data00-1.bin：额外内容商店的 CP 和通关次数，所有存档位共用。用游戏自带的密钥打开，保存时重新计算校验和。请先关闭游戏，并为它关闭 Steam 云。
@@ -40634,9 +40678,6 @@ Difficulty beaten
 
 Equipped, player {0}
 = 已装备，玩家 {0}
-
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save
-= 游戏界面：每位枪牢人的霸权信用点、尝试次数、死亡、击杀、金钱、游戏时间和已通关层数，以及解锁标记（已击败的 Boss、商店解锁、帮手进度）以勾选形式显示。存档的 XOR 加密会自动处理。已在公开存档上检查
 
 Helper and quest progress
 = 帮手和任务进度
