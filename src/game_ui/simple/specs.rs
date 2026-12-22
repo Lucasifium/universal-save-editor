@@ -150,6 +150,7 @@ pub static SPECS: &[Spec] = &[
     CMS18,
     LONGDRIVE,
     LONGDRIVE_PROP,
+    XC1,
     XC2,
     DQ11,
     YS8,

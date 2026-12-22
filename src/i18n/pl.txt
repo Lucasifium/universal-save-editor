@@ -747,6 +747,187 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# src/game_ui/astroneer.rs
+
+Full stacks
+= Pełne stosy
+
+Astroneer
+= Astroneer
+
+Astroneer save: unpacked for you and packed again on save.
+= Zapis Astroneer: rozpakowany automatycznie i ponownie spakowany przy zapisie.
+
+Everything lying in the world, in storage and in canisters.
+= Wszystko, co leży w świecie, w magazynach i w kanistrach.
+
+Fills every part-used pack of tethers, extenders, oxygen filters, power cells and glowsticks.
+= Uzupełnia każdą napoczętą paczkę lin, przedłużaczy, filtrów tlenu, ogniw energii i świetlików.
+
+Fills every part-used resource you carry or left in the world, and every canister that already holds one. Empty canisters stay empty.
+= Uzupełnia każdy napoczęty surowiec, który niesiesz lub zostawiono w świecie, oraz każdy kanister, który już coś zawiera. Puste kanistry pozostają puste.
+
+Game screen: research bytes, the resources, canisters and packs in your backpack, and every part-used stack and big canister in the world. Max crafting materials fills the resources, and another button refills tethers, filters, extenders and power cells
+= Ekran gry: bajty badań, surowce, kanistry i paczki w plecaku oraz każdy napoczęty stos i duży kanister w świecie. Jeden przycisk uzupełnia surowce, drugi liny, filtry, przedłużacze i ogniwa energii
+
+Holds
+= Zawiera
+
+Part-used resources and packs, and every big canister that holds something.
+= Napoczęte surowce i paczki oraz każdy duży kanister, który coś zawiera.
+
+Refill tethers and packs
+= Uzupełnij liny i paczki
+
+Research bytes
+= Bajty badań
+
+Schematics unlocked
+= Odblokowane schematy
+
+# src/game_ui/seven_days.rs
+
+7 Days to Die
+= 7 Days to Die
+
+Already done.
+= Już zrobione.
+
+Crafting skills
+= Umiejętności wytwarzania
+
+Game screen: level and skill points, health, stamina, food and water, attributes, perks, crafting skills and every book, plus the toolbelt and backpack: stack amounts, gear quality and repairs, adding materials, food, medicine and ammo by name, and a Max crafting materials button
+= Ekran gry: poziom i punkty umiejętności, zdrowie, wytrzymałość, jedzenie i woda, atrybuty, atuty, umiejętności wytwarzania i wszystkie książki, a także pas i plecak: ilości, jakość i naprawa ekwipunku, dodawanie materiałów, jedzenia, leków i amunicji po nazwie oraz przycisk maksymalnych materiałów
+
+In the game a perk only works as far as its attribute allows, so raise the attribute too.
+= W grze atut działa tylko w takim stopniu, na jaki pozwala jego atrybut, więc podnieś też atrybut.
+
+Materials, food, medicine and ammo can be added. Gear, mods, schematics and building blocks can't.
+= Można dodawać materiały, jedzenie, leki i amunicję, ale nie ekwipunek, modyfikacje, schematy ani bloki.
+
+Max every crafting skill
+= Maksymalizuj umiejętności wytwarzania
+
+Raises the iron, wood, stone, cloth, parts and other crafting materials you carry to a full stack each. Food, medicine, ammo, coins and gear are left alone.
+= Uzupełnia żelazo, drewno, kamień, tkaninę, części i inne niesione materiały do pełnego stosu każdy. Jedzenie, leki, amunicja, monety i ekwipunek pozostają bez zmian.
+
+Read every book
+= Przeczytaj wszystkie książki
+
+Sets every crafting skill to its highest level, as if you had read all its magazines.
+= Ustawia każdą umiejętność wytwarzania na najwyższy poziom, jakby przeczytano wszystkie jej czasopisma.
+
+Sets every weapon, tool and armour piece in your toolbelt and backpack to full durability.
+= Przywraca pełną wytrzymałość każdej broni, narzędziu i części pancerza w pasie i plecaku.
+
+Sets health, stamina, food and water to the most they can be right now.
+= Ustawia zdrowie, wytrzymałość, jedzenie i wodę na największe wartości możliwe w tej chwili.
+
+The highest level is {0}.
+= Najwyższy poziom to {0}.
+
+The number beside a weapon, tool or armour piece is its quality.
+= Liczba przy broni, narzędziu lub części pancerza to jej jakość.
+
+The numbers are the volumes you have read. A series' bonus comes with all seven.
+= Liczby to przeczytane tomy. Premia za serię przychodzi po wszystkich siedmiu.
+
+These go up by 1 for each magazine you read.
+= Rosną o 1 z każdym przeczytanym czasopismem.
+
+Ticks every volume of every book series, which also gives each series' bonus.
+= Zaznacza każdy tom każdej serii książek, co daje też premię za każdą serię.
+
+To edit what you carry, open the file from its own Player folder. The names come from itemmappings.nim in the folder above it. Works with versions 1.0 to 2.6.
+= Aby edytować to, co niesiesz, otwórz plik z jego folderu Player. Nazwy pochodzą z itemmappings.nim w folderze wyżej. Działa z wersjami od 1.0 do 2.6.
+
+Toolbelt
+= Pas
+
+# src/game_ui/dyson_sphere.rs
+
+Depot {0}
+= Magazyn {0}
+
+Depots
+= Magazyny
+
+Depots are in the order they were built, planet by planet. Empty depots and logistics stations aren't listed.
+= Magazyny są w kolejności budowy, planeta po planecie. Puste magazyny i stacje logistyczne nie są wymienione.
+
+Depots in use
+= Używane magazyny
+
+Dyson Sphere Program
+= Dyson Sphere Program
+
+Raises the ores, ingots and components already in your inventory and in every depot to a full stack each, 100 or 200 for most. Buildings, fuel rods, ammo, matrices and Dark Fog drops are left alone.
+= Uzupełnia rudy, sztabki i komponenty, które są już w ekwipunku i w magazynach, do pełnego stosu, zwykle 100 lub 200. Budynki, pręty paliwowe, amunicja, matryce i łupy z Mrocznej Mgły pozostają bez zmian.
+
+Soil pile
+= Ziemia
+
+Game screen: the soil pile and the amount of every stack in the inventory and in every depot. Any item can be added to a free inventory slot by name, and Max crafting materials fills the ores, ingots and components
+= Ekran gry: ziemia oraz ilość każdego stosu w ekwipunku i w każdym magazynie. Do wolnego miejsca można dodać dowolny przedmiot po nazwie, a przycisk uzupełnia rudy, sztabki i komponenty
+
+# src/game_ui/enshrouded.rs
+
+Add a full stack
+= Dodaj pełny stos
+
+Added
+= Dodane
+
+All gear has every upgrade.
+= Całe wyposażenie ma wszystkie ulepszenia.
+
+Each upgrade raises the item's level by 1.
+= Każde ulepszenie podnosi poziom przedmiotu o 1.
+
+Enshrouded
+= Enshrouded
+
+Experience counts from the start of the current level.
+= Doświadczenie liczy się od początku obecnego poziomu.
+
+Full durability
+= Pełna wytrzymałość
+
+Full water
+= Pełna ilość wody
+
+Most upgrades
+= Najwięcej ulepszeń
+
+Game screen: the character's level, every weapon's and armour piece's upgrades and durability, and the amount of every stack carried. Materials, food, potions, spells and ammo can be added to the bag by name, with a Max crafting materials button
+= Ekran gry: poziom postaci, ulepszenia i wytrzymałość każdej broni i części pancerza oraz ilość każdego noszonego stosu. Do torby można dodawać po nazwie materiały, jedzenie, mikstury, zaklęcia i amunicję, a przycisk uzupełnia materiały rzemieślnicze do maksimum
+
+Gives every weapon, tool and armour piece you wear or carry all its upgrades.
+= Daje wszystkie ulepszenia każdej broni, narzędziu i części pancerza, które masz na sobie lub przy sobie.
+
+Materials, food, potions, spells and ammo can be added. Gear and key items can't.
+= Można dodawać materiały, jedzenie, mikstury, zaklęcia i amunicję. Wyposażenia i kluczowych przedmiotów nie.
+
+Raises the ores, bars, wood, stone, plants, fabrics and other crafting materials you carry to a full stack each: 250 for most, 1,000 for stone and soil. Keys, trophies, food, potions and gear are left alone.
+= Uzupełnia rudy, sztabki, drewno, kamień, rośliny, tkaniny i inne noszone materiały rzemieślnicze do pełnego stosu: 250 dla większości, 1000 dla kamienia i ziemi. Klucze, trofea, jedzenie, mikstury i wyposażenie pozostają bez zmian.
+
+Repair all gear
+= Napraw całe wyposażenie
+
+Sets every weapon, tool and shield you carry to full durability.
+= Przywraca pełną wytrzymałość każdej noszonej broni, narzędziu i tarczy.
+
+Skills ({0})
+= Umiejętności ({0})
+
+Skills can be reset at a Flame Altar in the game.
+= Umiejętności można zresetować w grze przy Ołtarzu Płomienia.
+
+This character hasn't been played yet, so it has no inventory.
+= Tą postacią jeszcze nie grano, więc nie ma ekwipunku.
+
+{0} free slots
+= Wolne miejsca: {0}
 # data/games, indies 5
 
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.
@@ -9185,9 +9366,6 @@ Counters the game keeps for this player (captures, dungeons, effigies). Level an
 Country
 = Kraj
 
-Counts only; weapons and picto sit in the list at their owned count.
-= Tylko liczby; broń i picto są na liście w posiadanej ilości.
-
 Courage
 = Męstwo
 
@@ -9759,9 +9937,6 @@ Each stack of these the colony has on the map, with its position. A stack can't 
 
 Each upgrade level is its own entry.
 = Każdy poziom ulepszenia to osobny wpis.
-
-Each weapon you own and the level it has been upgraded to.
-= Każda posiadana broń i poziom, do którego została ulepszona.
 
 Earned in all
 = Zdobyte łącznie
@@ -12653,9 +12828,6 @@ PP limit
 Packages
 = Paczki
 
-Packed saves are opened and packed again for you. In the game's config.cfg, g_save_format 2 makes it write plain text saves.
-= Spakowane zapisy są otwierane i pakowane ponownie automatycznie. W pliku config.cfg gry g_save_format 2 sprawia, że gra zapisuje zwykły tekst.
-
 Pain Threshold
 = Próg bólu
 
@@ -12793,9 +12965,6 @@ Plasma
 
 Plasma beam
 = Promień plazmy
-
-Plate
-= Talerz
 
 Platform
 = Platforma
@@ -15636,9 +15805,6 @@ Weaken minions
 
 Weapon elements (fusion materials you own)
 = Żywioły broni (posiadane materiały do fuzji)
-
-Weapon levels
-= Poziomy broni
 
 Weapon parts
 = Części broni
@@ -33044,9 +33210,6 @@ Some abilities grow stronger with these totals, such as Frog Drop with frogs cau
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = Gil, punkty umiejętności, medale, doświadczenie każdej postaci czekające na zaksięgowanie (wydaj je, odpoczywając) i ilości przedmiotów. Poziomy, HP i statystyki są pokazywane; gra wylicza je z doświadczenia.
 
-Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
-= Pieniądze i CP Kiryu i Majimy, utarg czekający w interesach nieruchomościowych i kabaretowych oraz poziom trudności.
-
 Kiryu's money and the experience he hasn't spent yet.
 = Pieniądze Kiryu i doświadczenie, którego jeszcze nie wydał.
 
@@ -36433,12 +36596,6 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 = SAVEDATA1000 z Steam\userdata\<account>\582010\remote, sprzed Iceborne (odszyfrowany, a przy zapisie ponownie zaszyfrowany i podpisany); zapisy utworzone od Iceborne nie są jeszcze obsługiwane. Zenny i punkty badań każdego łowcy oraz stosy w skrzyniach przedmiotów, amunicji, materiałów i ozdób (od 1 do 9999) oraz w torbach na przedmioty i amunicję (do limitu noszenia). Rangi, ekwipunek i reszta są w Drzewie. Najpierw zamknij grę i poczekaj, aż Steam Cloud skończy synchronizację, inaczej może przywrócić własną kopię. Inni gracze widzą twojego łowcę online, więc używaj wartości, które gra mogłaby dać.
 
 # 7 Days to Die
-<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
-= <id>.ttp z %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player (na serwerze w jego folderze Saves). Poziom gracza, niewydane punkty umiejętności i pięć atrybutów (od 1 do 10), odczytane z bloku postępów; sprawdzone na plikach gracza z wersji od 1.0 do 2.x (wersje pliku 55 i 57). Atuty, książki, ekwipunek i reszta są w Drzewie. Najpierw zamknij grę lub zatrzymaj serwer; na serwerach z EasyAntiCheat zmieniaj tylko własne światy.
-
-Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x
-= Ekran gry: poziom gracza, niewydane punkty umiejętności i pięć atrybutów z pliku gracza .ttp (odczytywany i zmieniany na miejscu jest tylko blok postępów, więc reszta pliku zostaje bez zmian). Sprawdzone na publicznych plikach gracza z wersji od 1.0 do 2.x
-
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = Podnosi każdy materiał rzemieślniczy w skrzyni do 9 999, największej liczby jednego przedmiotu. Zwiększane są tylko materiały, które już tam są. Przedmioty zużywalne, amunicja, towary na sprzedaż i przedmioty z kolaboracji pozostają bez zmian.
@@ -42046,9 +42203,6 @@ Larian save package: its game data is unpacked here and packed again, with the p
 Unreal save with a length in front: unpacked for you and packed again on save.
 = Zapis Unreal z długością na początku: rozpakowany za ciebie i pakowany z powrotem przy zapisie.
 
-Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.
-= Zapis Astroneer: rozpakowany za ciebie i pakowany z powrotem przy zapisie. Użyj wyszukiwania wartości, aby znaleźć znaną ci liczbę (np. twoje Bajty), a potem ją zmień.
-
 Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.
 = Zapis Remnant 2: rozpakowany za ciebie; jego CRC-32 jest liczone od nowa i jest pakowany z powrotem przy zapisie. Użyj wyszukiwania wartości, aby znaleźć znaną ci liczbę (np. złom), a potem ją zmień.
 
@@ -42141,9 +42295,6 @@ This looks like a Borderlands 4 save, but no account found from its folder opens
 
 This is an encrypted Monster Hunter Rise save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\1446780\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
 = To zaszyfrowany zapis Monster Hunter Rise, ale żadne z kont Steam na tym komputerze go nie otwiera. Otwórz go z jego własnego folderu (Steam\userdata\<account>\1446780\remote\win64_save), aby konto zostało znalezione, albo wpisz swój identyfikator Steam (17 cyfr) w Narzędzia › Odszyfruj za pomocą hasła.
-
-This truck simulator save is in the game's binary format. In the game's config.cfg set g_save_format to 2 (text), load and save once, then open the new file.
-= Ten zapis symulatora ciężarówek jest w binarnym formacie gry. W config.cfg gry ustaw g_save_format na 2 (tekst), wczytaj i zapisz raz, a potem otwórz nowy plik.
 
 Red Dead Redemption save: decrypted, and encrypted again with its CRC-32 when you save.
 = Zapis Red Dead Redemption: odszyfrowany i szyfrowany z powrotem z jego CRC-32 przy zapisie.
@@ -43076,6 +43227,126 @@ Magic and abilities
 
 Learn all magic
 = Naucz całej magii
+
+Art manuals
+= Podręczniki technik
+
+Arts
+= Techniki
+
+Region affinity
+= Więź z regionami
+
+Affinity coins
+= Monety więzi
+
+Reserve experience
+= Doświadczenie w zapasie
+
+Noponstones
+= Kamienie noponów
+
+A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
+= Zapis głównej historii ze Switcha, z emulatora lub zrzutu (bfsgame00.sav).
+
+Sets every material you carry to 99, the most the game holds.
+= Ustawia każdy posiadany materiał na 99, maksimum w grze.
+
+Learn all arts
+= Naucz wszystkich technik
+
+Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
+= Uczy postacie w drużynie wszystkich technik i podnosi je do najwyższego poziomu. Brakujące techniki Monado przychodzą z fabułą.
+
+Learns every skill in the branches your characters have opened.
+= Uczy wszystkich umiejętności z gałęzi otwartych przez twoje postacie.
+
+Arts at 0 aren't learned yet. The books a higher level needs count as read.
+= Techniki na poziomie 0 nie są jeszcze wyuczone. Książki potrzebne do wyższych poziomów liczą się jako przeczytane.
+
+How many skills of each branch are learned, up to 5. The fourth and fifth branches show once their quest is done.
+= Ile umiejętności każdej gałęzi jest wyuczonych, najwyżej 5. Czwarta i piąta gałąź pojawiają się po ukończeniu ich zadania.
+
+Game screen: money, Noponstones, every character's level, AP, Affinity Coins, arts and skills, affinity, and materials, collectables, art manuals, weapons and armor by name, with Max crafting materials (99 each)
+= Ekran gry: pieniądze, kamienie noponów, poziom, PA, monety więzi, techniki i umiejętności każdej postaci, powinowactwo oraz materiały, przedmioty kolekcjonerskie, podręczniki technik, broń i pancerze według nazw, z maksimum materiałów rzemieślniczych (po 99)
+
+bfsgame00.sav (title id 0100FF500E34A000)
+= bfsgame00.sav (title id 0100FF500E34A000)
+
+Pictos
+= Pikto
+
+Hairstyles
+= Fryzury
+
+Get all pictos
+= Zdobądź wszystkie pikto
+
+Adds every picto you don't have, at level 1.
+= Dodaje na poziomie 1 każde pikto, którego nie masz.
+
+Learn all pictos you have
+= Naucz wszystkich posiadanych pikto
+
+Marks the Lumina of each picto you have as learned.
+= Oznacza Luminę każdego posiadanego pikto jako wyuczoną.
+
+Pick a level for a picto you don't have to add it. A learned picto can be used as a Lumina by everyone.
+= Wybierz poziom pikto, którego nie masz, aby je dodać. Wyuczonego pikto każdy może używać jako Luminy.
+
+Adds every weapon in the open tab that you don't have, at level 1.
+= Dodaje na poziomie 1 każdą broń z otwartej karty, której nie masz.
+
+Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
+= Wybierz poziom broni, której nie masz, aby ją dodać. Broń ma najwyżej poziom {0}.
+
+Only the ones you don't have yet are listed.
+= Lista zawiera tylko te, których jeszcze nie masz.
+
+Get all outfits
+= Zdobądź wszystkie stroje
+
+Get all hairstyles
+= Zdobądź wszystkie fryzury
+
+Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
+= Pieniądze, CP, przedmioty, broń i wyposażenie Kiryu i Majimy, części Pocket Circuit, materiały rzemieślnicze, hostessy, wpływy z interesów i poziom trudności.
+
+How many are in the item box, which you can open at a phone booth. Set a number for something you don't have to add it.
+= Tyle sztuk jest w skrzynce na przedmioty, którą otwierasz w budce telefonicznej. Wpisz liczbę przy czymś, czego nie masz, aby to dodać.
+
+What you add goes into the item box. The ones you already have can't be taken away here.
+= To, co dodasz, trafi do skrzynki na przedmioty. Tego, co już masz, nie można tu usunąć.
+
+Majima's materials for the weapon workshop.
+= Materiały Majimy do warsztatu z bronią.
+
+Experience of the hostesses at Majima's cabaret club. The platinum hostesses reach level 40 at 1,800,000, the others level 30 at 800,000. Only the ones you have hired are listed.
+= Doświadczenie hostess w klubie kabaretowym Majimy. Platynowe osiągają poziom 40 przy 1 800 000, pozostałe poziom 30 przy 800 000. Na liście są tylko te, które masz zatrudnione.
+
+Raises every material for the weapon workshop to 999, the most Majima keeps of each, and adds the ones he doesn't have.
+= Zwiększa każdy materiał do warsztatu z bronią do 999, czyli do maksimum, jakie Majima może mieć, i dodaje brakujące.
+
+Get all weapons
+= Zdobądź całą broń
+
+Get all gear
+= Zdobądź całe wyposażenie
+
+Get all rods and darts
+= Zdobądź wszystkie wędki i rzutki
+
+Get all parts
+= Zdobądź wszystkie części
+
+Fishing rods and darts
+= Wędki i rzutki
+
+Pocket circuit
+= Pocket Circuit
+
+Hostesses
+= Hostessy
 
 Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
 = Gil, przedmioty, rekordy drużyny oraz poziom, doświadczenie, HP/MP, statystyki bazowe i zdolności każdej postaci, dla każdej zapisanej gry w pliku. Ekran wczytywania trzyma własne podsumowanie, które aktualizuje się przy następnym zapisie w grze.
@@ -44944,8 +45215,8 @@ Close the game first. The save's two checksums are written again when you save. 
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = Zmiany trafiają do nowszej z dwóch kopii przechowywanych przez grę, a sumy kontrolne są poprawiane automatycznie. Zmiana poziomu Pokémona ustawia też jego doświadczenie i statystyki. Przed zapisem zamknij grę w emulatorze i nie wczytuj potem stanu gry (nadpisałby zmianę).
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `driver_player`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Zapis z Euro Truck Simulator 2 / American Truck Simulator. Pieniądze są w `bank`, a doświadczenie i umiejętności w `driver_player`. Ułamki zapisane jako `&3f000000` są pokazane jako liczby. Jeśli plik był spakowany, zostaje zapisany ponownie w spakowanym formacie gry. Najpierw wyłącz Steam Cloud, inaczej może wrócić stary zapis.
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
+= Zapis z Euro Truck Simulator 2 / American Truck Simulator. Pieniądze są w `bank`, a doświadczenie i umiejętności w `economy`. Ułamki zapisane jako `&3f000000` są pokazane jako liczby. Jeśli plik był spakowany, zostaje zapisany ponownie w spakowanym formacie gry. Najpierw wyłącz Steam Cloud, inaczej może wrócić stary zapis.
 
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = Wszystkie zapisy w game.sav (od najnowszego): PD, rąbane srebro i zasoby, ekwipunek każdego z nich i ekwipunek do dodania na poziomie podstawowym. Wybierz zapis po tytule i dacie; numer slotu może różnić się od listy w grze.
@@ -45764,6 +46035,15 @@ Raises the sticks, clay, boards, metal ingots, plates and nails, coal, flax, clo
 
 Raises the crafting materials in the backpack (metals, cloth, wood, plants, jellies and machine parts) to one full stack, which is 5 or 10 depending on the item. Potions, artifacts, notes, gear and New Game+ materials are left alone.
 = Uzupełnia materiały rzemieślnicze w plecaku (metale, tkaniny, drewno, rośliny, galarety i części maszyn) do pełnego stosu, czyli 5 lub 10 zależnie od przedmiotu. Mikstury, artefakty, notatki, wyposażenie i materiały z Nowej gry+ pozostają bez zmian.
+
+The save is written back in the form it came in: packed, binary or text.
+= Zapis jest zapisywany w tej samej postaci, w jakiej był: spakowanej, binarnej lub tekstowej.
+
+Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
+= Stan gry, ustawienia, czasy wyzwań i trofea są tu podane z nazwy. Przedmioty mają tylko identyfikatory: porównaj ilość z grą, aby sprawdzić, który to przedmiot. Tekstu nie można zmienić.
+
+License plate
+= Tablica rejestracyjna
 
 Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
 = Sumy kontrolne i podpis są tworzone na nowo automatycznie. Zmiana poziomu Pokémona zmienia też jego doświadczenie i statystyki. Użyj pliku wyeksportowanego z konsoli (Checkpoint, JKSM, JKSV) lub z emulatora.

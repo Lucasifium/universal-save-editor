@@ -747,6 +747,187 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/astroneer.rs
+
+Full stacks
+= 가득 찬 묶음
+
+Astroneer
+= Astroneer
+
+Astroneer save: unpacked for you and packed again on save.
+= Astroneer 세이브: 자동으로 압축을 풀고 저장할 때 다시 압축합니다.
+
+Everything lying in the world, in storage and in canisters.
+= 월드, 보관함, 캐니스터에 있는 모든 자원입니다.
+
+Fills every part-used pack of tethers, extenders, oxygen filters, power cells and glowsticks.
+= 쓰다 남은 테더, 연장선, 산소 필터, 전력 셀, 야광봉 묶음을 모두 채웁니다.
+
+Fills every part-used resource you carry or left in the world, and every canister that already holds one. Empty canisters stay empty.
+= 가지고 있거나 월드에 둔 쓰다 남은 자원과 이미 내용물이 있는 캐니스터를 모두 채웁니다. 빈 캐니스터는 그대로 둡니다.
+
+Game screen: research bytes, the resources, canisters and packs in your backpack, and every part-used stack and big canister in the world. Max crafting materials fills the resources, and another button refills tethers, filters, extenders and power cells
+= 게임 화면: 연구 바이트, 배낭의 자원, 캐니스터, 묶음, 월드에 있는 쓰다 남은 묶음과 대형 캐니스터. 자원을 채우는 버튼과 테더, 필터, 연장선, 전력 셀을 채우는 버튼
+
+Holds
+= 내용물
+
+Part-used resources and packs, and every big canister that holds something.
+= 쓰다 남은 자원과 묶음, 그리고 내용물이 있는 모든 대형 캐니스터입니다.
+
+Refill tethers and packs
+= 테더와 묶음 채우기
+
+Research bytes
+= 연구 바이트
+
+Schematics unlocked
+= 해제한 설계도
+
+# src/game_ui/seven_days.rs
+
+7 Days to Die
+= 7 Days to Die
+
+Already done.
+= 이미 완료되었습니다.
+
+Crafting skills
+= 제작 기술
+
+Game screen: level and skill points, health, stamina, food and water, attributes, perks, crafting skills and every book, plus the toolbelt and backpack: stack amounts, gear quality and repairs, adding materials, food, medicine and ammo by name, and a Max crafting materials button
+= 게임 화면: 레벨과 기술 점수, 체력, 지구력, 음식과 물, 능력치, 특전, 제작 기술, 모든 책. 도구 벨트와 배낭에서는 수량, 장비 품질과 수리, 재료·음식·약품·탄약을 이름으로 추가, 제작 재료 최대 버튼
+
+In the game a perk only works as far as its attribute allows, so raise the attribute too.
+= 게임에서 특전은 해당 능력치가 허용하는 만큼만 작동하므로 능력치도 올리세요.
+
+Materials, food, medicine and ammo can be added. Gear, mods, schematics and building blocks can't.
+= 재료, 음식, 약품, 탄약은 추가할 수 있습니다. 장비, 개조 부품, 설계도, 건축 블록은 추가할 수 없습니다.
+
+Max every crafting skill
+= 모든 제작 기술 최대로
+
+Raises the iron, wood, stone, cloth, parts and other crafting materials you carry to a full stack each. Food, medicine, ammo, coins and gear are left alone.
+= 가지고 있는 철, 나무, 돌, 천, 부품 등 제작 재료를 각각 한 묶음 가득 채웁니다. 음식, 약품, 탄약, 동전, 장비는 그대로 둡니다.
+
+Read every book
+= 모든 책 읽기
+
+Sets every crafting skill to its highest level, as if you had read all its magazines.
+= 모든 제작 기술을 해당 잡지를 전부 읽은 것처럼 최고 레벨로 설정합니다.
+
+Sets every weapon, tool and armour piece in your toolbelt and backpack to full durability.
+= 도구 벨트와 배낭에 있는 모든 무기, 도구, 방어구의 내구도를 최대로 합니다.
+
+Sets health, stamina, food and water to the most they can be right now.
+= 체력, 지구력, 음식, 물을 현재 가능한 최대치로 설정합니다.
+
+The highest level is {0}.
+= 최고 레벨은 {0}입니다.
+
+The number beside a weapon, tool or armour piece is its quality.
+= 무기, 도구, 방어구 옆의 숫자는 품질입니다.
+
+The numbers are the volumes you have read. A series' bonus comes with all seven.
+= 숫자는 읽은 권입니다. 일곱 권을 모두 읽으면 시리즈 보너스를 받습니다.
+
+These go up by 1 for each magazine you read.
+= 잡지를 한 권 읽을 때마다 1씩 오릅니다.
+
+Ticks every volume of every book series, which also gives each series' bonus.
+= 모든 책 시리즈의 전권을 선택하며, 각 시리즈의 보너스도 함께 적용됩니다.
+
+To edit what you carry, open the file from its own Player folder. The names come from itemmappings.nim in the folder above it. Works with versions 1.0 to 2.6.
+= 소지품을 편집하려면 원래 Player 폴더에서 파일을 여세요. 이름은 상위 폴더의 itemmappings.nim에서 가져옵니다. 버전 1.0~2.6에서 작동합니다.
+
+Toolbelt
+= 도구 벨트
+
+# src/game_ui/dyson_sphere.rs
+
+Depot {0}
+= 창고 {0}
+
+Depots
+= 창고
+
+Depots are in the order they were built, planet by planet. Empty depots and logistics stations aren't listed.
+= 창고는 행성별로 지은 순서대로 나옵니다. 빈 창고와 물류 스테이션은 나오지 않습니다.
+
+Depots in use
+= 사용 중인 창고
+
+Dyson Sphere Program
+= Dyson Sphere Program
+
+Raises the ores, ingots and components already in your inventory and in every depot to a full stack each, 100 or 200 for most. Buildings, fuel rods, ammo, matrices and Dark Fog drops are left alone.
+= 소지품과 모든 창고에 이미 있는 광석, 주괴, 부품을 각각 한 묶음 가득(대부분 100 또는 200) 채웁니다. 건물, 연료봉, 탄약, 매트릭스, 다크 포그 전리품은 그대로 둡니다.
+
+Soil pile
+= 토사
+
+Game screen: the soil pile and the amount of every stack in the inventory and in every depot. Any item can be added to a free inventory slot by name, and Max crafting materials fills the ores, ingots and components
+= 게임 화면: 토사와 소지품 및 모든 창고의 묶음 수량. 빈 칸에 원하는 아이템을 이름으로 추가할 수 있고, 광석, 주괴, 부품을 최대로 채우는 버튼도 있습니다
+
+# src/game_ui/enshrouded.rs
+
+Add a full stack
+= 한 묶음 가득 추가
+
+Added
+= 추가됨
+
+All gear has every upgrade.
+= 모든 장비의 강화가 끝났습니다.
+
+Each upgrade raises the item's level by 1.
+= 강화할 때마다 아이템 레벨이 1 오릅니다.
+
+Enshrouded
+= Enshrouded
+
+Experience counts from the start of the current level.
+= 경험치는 현재 레벨이 시작된 뒤부터 셉니다.
+
+Full durability
+= 최대 내구도
+
+Full water
+= 최대 물 양
+
+Most upgrades
+= 최대 강화 횟수
+
+Game screen: the character's level, every weapon's and armour piece's upgrades and durability, and the amount of every stack carried. Materials, food, potions, spells and ammo can be added to the bag by name, with a Max crafting materials button
+= 게임 화면: 캐릭터 레벨, 모든 무기와 방어구의 강화와 내구도, 가지고 있는 모든 묶음의 수량. 재료, 음식, 물약, 주문, 탄약을 이름으로 가방에 추가할 수 있고 제작 재료를 최대로 채우는 버튼도 있습니다
+
+Gives every weapon, tool and armour piece you wear or carry all its upgrades.
+= 착용하거나 가지고 있는 모든 무기, 도구, 방어구를 끝까지 강화합니다.
+
+Materials, food, potions, spells and ammo can be added. Gear and key items can't.
+= 재료, 음식, 물약, 주문, 탄약을 추가할 수 있습니다. 장비와 핵심 아이템은 추가할 수 없습니다.
+
+Raises the ores, bars, wood, stone, plants, fabrics and other crafting materials you carry to a full stack each: 250 for most, 1,000 for stone and soil. Keys, trophies, food, potions and gear are left alone.
+= 가지고 있는 광석, 주괴, 나무, 돌, 식물, 천 등 제작 재료를 각각 한 묶음 가득 채웁니다. 대부분 250개, 돌과 흙은 1,000개입니다. 열쇠, 트로피, 음식, 물약, 장비는 그대로 둡니다.
+
+Repair all gear
+= 모든 장비 수리
+
+Sets every weapon, tool and shield you carry to full durability.
+= 가지고 있는 모든 무기, 도구, 방패의 내구도를 최대로 채웁니다.
+
+Skills ({0})
+= 스킬 ({0})
+
+Skills can be reset at a Flame Altar in the game.
+= 스킬은 게임 안의 불꽃 제단에서 초기화할 수 있습니다.
+
+This character hasn't been played yet, so it has no inventory.
+= 아직 플레이하지 않은 캐릭터라 소지품이 없습니다.
+
+{0} free slots
+= 빈 칸 {0}개
 # data/games, indies 5
 
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.
@@ -9185,9 +9366,6 @@ Counters the game keeps for this player (captures, dungeons, effigies). Level an
 Country
 = 국가
 
-Counts only; weapons and picto sit in the list at their owned count.
-= 개수만 표시합니다. 무기와 picto는 보유 개수와 함께 목록에 있습니다.
-
 Courage
 = 용기
 
@@ -9759,9 +9937,6 @@ Each stack of these the colony has on the map, with its position. A stack can't 
 
 Each upgrade level is its own entry.
 = 각 업그레이드 레벨은 별도의 항목입니다.
-
-Each weapon you own and the level it has been upgraded to.
-= 보유한 각 무기와 업그레이드된 레벨입니다.
 
 Earned in all
 = 총 획득량
@@ -12653,9 +12828,6 @@ PP limit
 Packages
 = 패키지
 
-Packed saves are opened and packed again for you. In the game's config.cfg, g_save_format 2 makes it write plain text saves.
-= 압축된 세이브는 자동으로 열고 다시 압축합니다. 게임의 config.cfg에서 g_save_format 2로 설정하면 일반 텍스트 세이브로 기록합니다.
-
 Pain Threshold
 = 고통 임계점
 
@@ -12793,9 +12965,6 @@ Plasma
 
 Plasma beam
 = Plasma beam
-
-Plate
-= 접시
 
 Platform
 = 플랫폼
@@ -15636,9 +15805,6 @@ Weaken minions
 
 Weapon elements (fusion materials you own)
 = 무기 원소 (보유한 융합 재료)
-
-Weapon levels
-= 무기 레벨
 
 Weapon parts
 = 무기 부품
@@ -33044,9 +33210,6 @@ Some abilities grow stronger with these totals, such as Frog Drop with frogs cau
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = Gil, 어빌리티 포인트, 메달, 정산 대기 중인 각 캐릭터의 경험치(휴식으로 소비), 아이템 수량입니다. 레벨, HP, 능력치는 표시되며 게임이 경험치로 계산합니다.
 
-Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
-= Kiryu와 Majima의 돈과 CP, 부동산 및 캬바레 사업에서 기다리고 있는 수익, 난이도입니다.
-
 Kiryu's money and the experience he hasn't spent yet.
 = Kiryu의 돈과 아직 쓰지 않은 경험치입니다.
 
@@ -36433,12 +36596,6 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 = Steam\userdata\<account>\582010\remote의 SAVEDATA1000 (아이스본 이전 세이브; 복호화한 뒤 저장할 때 다시 암호화하고 서명). 아이스본 이후에 저장된 세이브는 아직 지원하지 않습니다. 각 헌터의 제니와 조사 포인트, 아이템·탄약·소재·장식주 상자의 개수 (1~9,999)와 아이템·탄약 파우치의 개수 (소지 한도까지). 랭크, 장비 등은 트리에 있습니다. 먼저 게임을 닫고 Steam 클라우드 동기화가 끝나길 기다리세요. 그렇지 않으면 자체 사본으로 되돌릴 수 있습니다. 온라인에서 다른 플레이어가 헌터를 보므로 게임에서 얻을 수 있는 값을 쓰세요.
 
 # 7 Days to Die
-<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
-= %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player의 <id>.ttp (서버에서는 그 Saves 폴더). 플레이어 레벨, 쓰지 않은 스킬 포인트, 다섯 가지 능력치(1~10)를 진행 블록에서 읽습니다. 버전 1.0~2.x의 플레이어 파일(파일 버전 55와 57)로 확인했습니다. 퍽, 책, 인벤토리 등은 트리에 있습니다. 먼저 게임을 닫거나 서버를 멈추세요. EasyAntiCheat를 쓰는 서버에서는 자신의 월드만 바꾸세요.
-
-Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x
-= 게임 화면: 플레이어 .ttp 파일의 플레이어 레벨, 쓰지 않은 스킬 포인트, 다섯 가지 능력치 (진행 블록만 읽고 그 자리에서 고치므로 파일의 나머지는 그대로입니다). 버전 1.0~2.x의 공개 플레이어 파일로 확인했습니다
-
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = 아이템 상자의 모든 생산 소재를 한 종류의 최대치인 9,999개로 올립니다. 이미 상자에 있는 소재만 늘어납니다. 소모품, 탄, 환금 아이템, 콜라보 아이템은 그대로입니다.
@@ -42046,9 +42203,6 @@ Larian save package: its game data is unpacked here and packed again, with the p
 Unreal save with a length in front: unpacked for you and packed again on save.
 = 앞에 길이가 붙은 Unreal 세이브: 자동으로 압축을 풀고 저장할 때 다시 압축합니다.
 
-Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.
-= Astroneer 세이브: 자동으로 압축을 풀고 저장할 때 다시 압축합니다. 값 검색으로 알고 있는 숫자(예: Bytes)를 찾아 바꾸세요.
-
 Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.
 = Remnant 2 세이브: 자동으로 압축을 풉니다. CRC-32를 다시 계산하고 저장할 때 다시 압축합니다. 값 검색으로 알고 있는 숫자(예: 고철)를 찾아 바꾸세요.
 
@@ -42141,9 +42295,6 @@ This looks like a Borderlands 4 save, but no account found from its folder opens
 
 This is an encrypted Monster Hunter Rise save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\1446780\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
 = 암호화된 몬스터 헌터 라이즈 세이브지만 이 컴퓨터의 어떤 Steam 계정으로도 열리지 않습니다. 계정을 찾을 수 있도록 원래 폴더(Steam\userdata\<account>\1446780\remote\win64_save)에서 열거나 Steam ID(17자리)를 도구 › 비밀번호로 복호화에 입력하세요.
-
-This truck simulator save is in the game's binary format. In the game's config.cfg set g_save_format to 2 (text), load and save once, then open the new file.
-= 이 트럭 시뮬레이터 세이브는 게임의 바이너리 형식입니다. 게임의 config.cfg에서 g_save_format을 2(텍스트)로 설정하고 한 번 불러와 저장한 다음 새 파일을 여세요.
 
 Red Dead Redemption save: decrypted, and encrypted again with its CRC-32 when you save.
 = 레드 데드 리뎀션 세이브: 복호화했으며, 저장할 때 CRC-32와 함께 다시 암호화합니다.
@@ -43078,6 +43229,126 @@ Magic and abilities
 
 Learn all magic
 = 모든 마법 습득
+
+Art manuals
+= 아츠 교본
+
+Arts
+= 아츠
+
+Region affinity
+= 지역 인연
+
+Affinity coins
+= 인연 코인
+
+Reserve experience
+= 비축 경험치
+
+Noponstones
+= 노폰 스톤
+
+A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
+= 에뮬레이터나 덤프에서 가져온 Switch 본편 세이브(bfsgame00.sav)입니다.
+
+Sets every material you carry to 99, the most the game holds.
+= 가진 재료를 모두 게임 최대치인 99개로 맞춥니다.
+
+Learn all arts
+= 모든 아츠 습득
+
+Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
+= 파티에 있는 캐릭터의 아츠를 모두 습득하고 최고 레벨로 올립니다. 아직 없는 모나드 아츠는 이야기에서 얻습니다.
+
+Learns every skill in the branches your characters have opened.
+= 캐릭터가 연 계통의 스킬을 모두 습득합니다.
+
+Arts at 0 aren't learned yet. The books a higher level needs count as read.
+= 0인 아츠는 아직 습득하지 않은 것입니다. 높은 레벨에 필요한 교본은 읽은 것으로 처리됩니다.
+
+How many skills of each branch are learned, up to 5. The fourth and fifth branches show once their quest is done.
+= 계통마다 습득한 스킬 수이며 최대 5입니다. 네 번째와 다섯 번째 계통은 해당 퀘스트를 마치면 나타납니다.
+
+Game screen: money, Noponstones, every character's level, AP, Affinity Coins, arts and skills, affinity, and materials, collectables, art manuals, weapons and armor by name, with Max crafting materials (99 each)
+= 게임 화면: 돈, 노폰 스톤, 캐릭터별 레벨·AP·인연 코인·아츠·스킬, 친화도, 재료·수집품·아츠 교본·무기·방어구(이름 표시), 제작 재료 최대(각 99개)
+
+bfsgame00.sav (title id 0100FF500E34A000)
+= bfsgame00.sav (title id 0100FF500E34A000)
+
+Pictos
+= 픽토스
+
+Hairstyles
+= 헤어스타일
+
+Get all pictos
+= 모든 픽토스 획득
+
+Adds every picto you don't have, at level 1.
+= 없는 픽토스를 모두 1레벨로 추가합니다.
+
+Learn all pictos you have
+= 보유한 픽토스 모두 습득
+
+Marks the Lumina of each picto you have as learned.
+= 보유한 각 픽토스의 루미나를 습득한 것으로 표시합니다.
+
+Pick a level for a picto you don't have to add it. A learned picto can be used as a Lumina by everyone.
+= 없는 픽토스는 레벨을 고르면 추가됩니다. 습득한 픽토스는 모두가 루미나로 쓸 수 있습니다.
+
+Adds every weapon in the open tab that you don't have, at level 1.
+= 열린 탭에서 없는 무기를 모두 1레벨로 추가합니다.
+
+Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
+= 없는 무기는 레벨을 고르면 추가됩니다. 무기는 {0}레벨까지 올릴 수 있습니다.
+
+Only the ones you don't have yet are listed.
+= 아직 없는 것만 표시됩니다.
+
+Get all outfits
+= 모든 의상 획득
+
+Get all hairstyles
+= 모든 헤어스타일 획득
+
+Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
+= 키류와 마지마의 돈, CP, 아이템, 무기, 장비, 포켓 서킷 부품, 제작 재료, 호스티스, 사업 수입, 난이도입니다.
+
+How many are in the item box, which you can open at a phone booth. Set a number for something you don't have to add it.
+= 공중전화 부스에서 열 수 있는 아이템 박스에 든 개수입니다. 없는 물건에 숫자를 넣으면 추가됩니다.
+
+What you add goes into the item box. The ones you already have can't be taken away here.
+= 추가한 것은 아이템 박스에 들어갑니다. 이미 가진 것은 여기서 없앨 수 없습니다.
+
+Majima's materials for the weapon workshop.
+= 무기 공방에서 쓰는 마지마의 재료입니다.
+
+Experience of the hostesses at Majima's cabaret club. The platinum hostesses reach level 40 at 1,800,000, the others level 30 at 800,000. Only the ones you have hired are listed.
+= 마지마의 캬바레 클럽 호스티스들의 경험치입니다. 플래티넘 호스티스는 1,800,000에서 레벨 40, 나머지는 800,000에서 레벨 30이 됩니다. 고용한 호스티스만 표시됩니다.
+
+Raises every material for the weapon workshop to 999, the most Majima keeps of each, and adds the ones he doesn't have.
+= 무기 공방의 모든 재료를 마지마가 가질 수 있는 최대치인 999개로 올리고, 없는 재료도 추가합니다.
+
+Get all weapons
+= 모든 무기 획득
+
+Get all gear
+= 모든 장비 획득
+
+Get all rods and darts
+= 모든 낚싯대와 다트 획득
+
+Get all parts
+= 모든 부품 획득
+
+Fishing rods and darts
+= 낚싯대와 다트
+
+Pocket circuit
+= 포켓 서킷
+
+Hostesses
+= 호스티스
 
 Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
 = 파일에 저장된 모든 게임의 Gil, 아이템, 파티 기록, 각 캐릭터의 레벨, 경험치, HP/MP, 기본 능력치, 어빌리티입니다. 불러오기 화면은 자체 요약을 보관하며, 게임에서 다음에 저장할 때 갱신됩니다.
@@ -44946,8 +45217,8 @@ Close the game first. The save's two checksums are written again when you save. 
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = 편집 내용은 게임이 보관하는 두 사본 중 최신 사본에 적용되며 체크섬은 자동으로 수정됩니다. 포켓몬의 레벨을 바꾸면 경험치와 능력치도 함께 설정됩니다. 저장하기 전에 에뮬레이터에서 게임을 종료하고, 이후에 스테이트 세이브를 불러오지 마세요(편집 내용을 덮어씁니다).
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `driver_player`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Euro Truck Simulator 2 / American Truck Simulator 세이브입니다. 돈은 `bank`에, 경험치와 기술은 `driver_player`에 있습니다. `&3f000000` 형식으로 기록된 소수는 숫자로 표시됩니다. 압축되어 있던 파일은 게임의 압축 형식으로 다시 저장합니다. 먼저 Steam Cloud를 끄지 않으면 이전 세이브가 되돌아올 수 있습니다.
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
+= Euro Truck Simulator 2 / American Truck Simulator 세이브입니다. 돈은 `bank`에, 경험치와 기술은 `economy`에 있습니다. `&3f000000` 형식으로 기록된 소수는 숫자로 표시됩니다. 압축되어 있던 파일은 게임의 압축 형식으로 다시 저장합니다. 먼저 Steam Cloud를 끄지 않으면 이전 세이브가 되돌아올 수 있습니다.
 
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = game.sav의 모든 저장 게임(최신 순): XP, 핵실버와 자원, 각 세이브가 가진 장비, 기본 레벨로 추가할 수 있는 장비. 제목과 날짜로 세이브를 고르세요. 슬롯 번호는 게임의 목록과 다를 수 있습니다.
@@ -45922,6 +46193,15 @@ Raises the sticks, clay, boards, metal ingots, plates and nails, coal, flax, clo
 
 Raises the crafting materials in the backpack (metals, cloth, wood, plants, jellies and machine parts) to one full stack, which is 5 or 10 depending on the item. Potions, artifacts, notes, gear and New Game+ materials are left alone.
 = 배낭에 있는 제작 재료(금속, 천, 목재, 식물, 젤리, 기계 부품)를 아이템에 따라 5 또는 10인 한 묶음의 최대치까지 올립니다. 물약, 유물, 쪽지, 장비, 새 게임+ 재료는 그대로 둡니다.
+
+The save is written back in the form it came in: packed, binary or text.
+= 세이브는 원래와 같은 형식(압축, 바이너리 또는 텍스트)으로 다시 저장됩니다.
+
+Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
+= 플레이 상태, 설정, 도전 기록, 트로피가 이름과 함께 표시됩니다. 아이템에는 ID만 있으니 수량을 게임과 비교해 어떤 것인지 확인하세요. 텍스트는 바꿀 수 없습니다.
+
+License plate
+= 번호판
 
 Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
 = 체크섬과 서명은 자동으로 다시 만들어집니다. 포켓몬의 레벨을 바꾸면 경험치와 능력치도 함께 바뀝니다. 본체에서 내보낸 파일(Checkpoint, JKSM, JKSV)이나 에뮬레이터의 파일을 사용하세요.
