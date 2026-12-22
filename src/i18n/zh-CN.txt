@@ -31483,9 +31483,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = 游戏界面：金币、Dojo 的库存 EXP、共享技能点和库存武器熟练度，以及城堡的木材、矿物和布料；使用你的 Steam 账号解密，并在保存时重新加密
 
-Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts
-= 游戏界面：金币、票券、锤子、零食、SP 和 spirit board 物品数量
-
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day
 = 游戏界面：金币、木材、铁、石头、法力水晶、贷款和天数
 
@@ -39823,9 +39820,6 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 
 # Castlevania: Aria of Sorrow
 
-Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview)
-= 游戏界面：每个已用存档位的等级、经验、金币、HP、MP 和四项属性(等级和金币同时写入预览)
-
 # Advance Wars
 COs
 = 指挥官
@@ -39879,9 +39873,6 @@ Sturm
 = Sturm
 
 
-Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups
-= 游戏界面：最新存档的硬币和点数、已解锁的指挥官和战斗地图组
-
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = 力量／魔力
@@ -39889,9 +39880,6 @@ Strength / Magic
 
 
 
-
-Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance
-= 游戏界面：每个已用存档位的资金，以及每个单位的等级、经验、最大 HP、力量／魔力、技巧、速度、幸运、防御和魔防
 
 # Kingdom Hearts Chain of Memories
 Riku 1
@@ -40248,9 +40236,6 @@ Bloodtinge
 
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = 请先关闭游戏。这是已解密的存档:PS4文件必须先解密，否则应使用shadPS4存档。修改真实的PlayStation Network档案并联网游玩可能导致账号被封禁。
-
-Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Editing a save on a PlayStation Network profile you play online with can get the account banned
-= 游戏界面:血之回响、感悟、等级、六项属性，以及背包和仓库中消耗品与素材的数量(生命值和耐力仅显示)。可打开已解密的PS4存档或shadPS4存档；文件没有校验和。在你用来在线游玩的PlayStation Network档案上编辑存档可能导致账号被封禁
 
 Insight
 = 感悟

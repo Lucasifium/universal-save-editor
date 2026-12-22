@@ -31479,9 +31479,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = Ekran gry: złoto, zgromadzone EXP Dojo, wspólne punkty umiejętności i zgromadzone mistrzostwo broni oraz drewno, minerały i tkaniny zamku; odszyfrowane numerem Twojego konta Steam i szyfrowane ponownie przy zapisie
 
-Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts
-= Ekran gry: złoto, bilety, młoty, przekąski, SP i ilości przedmiotów z planszy duchów
-
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day
 = Ekran gry: złoto, drewno, żelazo, kamień, kryształy many, pożyczka i dzień
 
@@ -39832,9 +39829,6 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 
 # Castlevania: Aria of Sorrow
 
-Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview)
-= Ekran gry: dla każdego używanego slotu poziom, doświadczenie, złoto, HP, MP i cztery statystyki (poziom i złoto także w podglądzie zapisu)
-
 # Advance Wars
 COs
 = Dowódcy
@@ -39888,9 +39882,6 @@ Sturm
 = Sturm
 
 
-Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups
-= Ekran gry: monety i punkty najnowszego zapisu, odblokowani dowódcy i grupy map bitewnych
-
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = Siła / Magia
@@ -39898,9 +39889,6 @@ Strength / Magic
 
 
 
-
-Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance
-= Ekran gry: dla każdego używanego slotu fundusze oraz poziom, doświadczenie, maksymalne HP, siła / magia, umiejętność, szybkość, szczęście, obrona i odporność każdej jednostki
 
 # Kingdom Hearts Chain of Memories
 Riku 1
@@ -40257,9 +40245,6 @@ Bloodtinge
 
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = Najpierw zamknij grę. To odszyfrowany zapis: plik PS4 trzeba najpierw odszyfrować albo jest to zapis shadPS4. Zmiana prawdziwego profilu PlayStation Network i granie online może skutkować banem konta.
-
-Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Editing a save on a PlayStation Network profile you play online with can get the account banned
-= Ekran gry: echa krwi, wgląd, poziom, sześć atrybutów oraz liczba przedmiotów jednorazowych i materiałów w ekwipunku i schowku (zdrowie i wytrzymałość są tylko wyświetlane). Otwiera odszyfrowany zapis PS4 lub zapis shadPS4; plik nie ma sumy kontrolnej. Edycja zapisu w profilu PlayStation Network, z którym grasz online, może skutkować banem konta
 
 Insight
 = Wgląd

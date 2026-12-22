@@ -968,15 +968,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Genesis</strong> (1)</summary>
-
-| Game | Screen |
-|---|---|
-| Shining Force | Gold, who has joined and who is in the squad, every character's level, HP, MP and stats, and the four items and four spells each one carries, for all three slots. |
-
-</details>
-
-<details>
 <summary><strong>N64</strong> (16)</summary>
 
 | Game | Screen |
@@ -1107,5 +1098,14 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mario Kart 7 | *Player*: coins, StreetPass count, online wins and losses and VR points, from a decrypted 3DS `system0.dat`. |
 | Super Kirby Clash | *Resources*: apple gems and the red, blue, yellow and rare shards, from a decrypted 3DS `savedata.dat`. |
 | Team Kirby Clash Deluxe | *Resources*: apple gems, the four kinds of shards and the profile's counters, from a decrypted 3DS `savedata.dat`. |
+
+</details>
+
+<details>
+<summary><strong>Sega Genesis</strong> (1)</summary>
+
+| Game | Screen |
+|---|---|
+| Shining Force | Gold, who has joined and who is in the squad, every character's level, HP, MP and stats, and the four items and four spells each one carries, for all three slots. |
 
 </details>

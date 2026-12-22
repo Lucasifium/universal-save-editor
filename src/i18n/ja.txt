@@ -31477,9 +31477,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = ゲーム画面: ゴールド、道場のストック EXP、共有スキルポイント、ストックされた武器熟練度、城の木材、鉱物、布。Steam アカウント番号で復号して開き、保存時に再び暗号化します
 
-Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts
-= ゲーム画面: ゴールド、チケット、ハンマー、おやつ、SP、スピリットボードのアイテム数
-
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day
 = ゲーム画面: ゴールド、木材、鉄、石、マナクリスタル、借金、日数
 
@@ -39777,9 +39774,6 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 
 # Castlevania: Aria of Sorrow
 
-Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview)
-= ゲーム画面：使用中のスロットごとに、レベル、経験値、ゴールド、HP、MP、4つの能力値(レベルとゴールドはプレビューにも反映)
-
 # Advance Wars
 COs
 = CO
@@ -39833,9 +39827,6 @@ Sturm
 = Sturm
 
 
-Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups
-= ゲーム画面：最新のセーブのコインとポイント、解放済みのCOとバトルマップのグループ。セクターのチェックサムは計算し直されます
-
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = 力／魔力
@@ -39843,9 +39834,6 @@ Strength / Magic
 
 
 
-
-Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance
-= ゲーム画面：使用中のスロットごとに、資金と各ユニットのレベル、経験値、最大HP、力／魔力、技、速さ、幸運、守備、魔防。スロットのチェックサムは計算し直されます
 
 # Kingdom Hearts Chain of Memories
 Riku 1
@@ -40427,9 +40415,6 @@ Bloodtinge
 
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = 先にゲームを閉じてください。これは復号済みのセーブです。PS4のファイルは先に復号するか、shadPS4のセーブを使ってください。実際のPlayStation Networkのプロフィールを変更してオンラインで遊ぶと、アカウントがBANされることがあります。
-
-Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Editing a save on a PlayStation Network profile you play online with can get the account banned
-= ゲーム画面:血の遺志、啓蒙、レベル、6つの能力値、所持品と倉庫の消耗品と素材の個数(体力とスタミナは表示のみ)。復号済みのPS4セーブまたはshadPS4セーブを開きます。ファイルにチェックサムはありません。オンラインで遊ぶPlayStation Networkのプロフィール上のセーブを編集すると、アカウントがBANされることがあります
 
 Insight
 = 啓蒙

@@ -31479,9 +31479,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = Oyun ekranı: altın, Dojo'nun stok EXP'si, ortak yetenek puanları ve stok silah ustalığı ile kalenin keresteleri, mineralleri ve kumaşları; Steam hesap numaranızla şifresi çözülür ve kaydederken yeniden şifrelenir
 
-Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts
-= Oyun ekranı: altın, biletler, çekiçler, atıştırmalıklar, SP ve ruh tahtası eşya sayıları
-
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day
 = Oyun ekranı: altın, odun, demir, taş, mana kristalleri, borç ve gün
 
@@ -39829,9 +39826,6 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 
 # Castlevania: Aria of Sorrow
 
-Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview)
-= Oyun ekranı: kullanılan her slot için seviye, deneyim, altın, HP, MP ve dört nitelik (seviye ve altın önizlemede de)
-
 # Advance Wars
 COs
 = KO'lar
@@ -39885,9 +39879,6 @@ Sturm
 = Sturm
 
 
-Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups
-= Oyun ekranı: en yeni kaydın paraları ve puanları, açılmış KO'lar ve savaş haritası grupları
-
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = Güç / Büyü
@@ -39895,9 +39886,6 @@ Strength / Magic
 
 
 
-
-Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance
-= Oyun ekranı: kullanılan her slot için fonlar ile her birimin seviyesi, deneyimi, azami HP'si, gücü / büyüsü, becerisi, hızı, şansı, savunması ve direnci
 
 # Kingdom Hearts Chain of Memories
 Riku 1
@@ -40254,9 +40242,6 @@ Bloodtinge
 
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = Önce oyunu kapatın. Bu şifresi çözülmüş bir kayıttır: PS4 dosyasının önce şifresi çözülmelidir ya da bu bir shadPS4 kaydıdır. Gerçek bir PlayStation Network profilini değiştirip çevrimiçi oynamak hesabın yasaklanmasına yol açabilir.
-
-Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Editing a save on a PlayStation Network profile you play online with can get the account banned
-= Oyun ekranı: kan yankıları, içgörü, seviye, altı nitelik ve envanter ile depodaki sarf malzemeleri ve malzemelerin sayısı (sağlık ve dayanıklılık yalnızca gösterilir). Şifresi çözülmüş bir PS4 kaydını veya shadPS4 kaydını açar; dosyada sağlama toplamı yoktur. Çevrimiçi oynadığınız bir PlayStation Network profilindeki kaydı düzenlemek hesabın yasaklanmasına yol açabilir
 
 Insight
 = İçgörü

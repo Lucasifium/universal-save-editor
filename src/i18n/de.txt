@@ -31485,9 +31485,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = Spielansicht: Gold, Stock-EXP des Dojos, gemeinsame Skillpunkte und Stock-Waffenmeisterschaft sowie Holz, Mineral und Stoff der Burg; mit Ihrer Steam-Kontonummer entschlüsselt und beim Speichern wieder verschlüsselt
 
-Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts
-= Spielansicht: Gold, Tickets, Hämmer, Snacks, SP und die Gegenstandsanzahlen des Geisterbretts
-
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day
 = Spielansicht: Gold, Holz, Eisen, Stein, Manakristalle, Darlehen und der Tag
 
@@ -39831,9 +39828,6 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 
 # Castlevania: Aria of Sorrow
 
-Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview)
-= Spielbildschirm: pro benutztem Spielstand Stufe, Erfahrung, Gold, HP, MP und die vier Werte (Stufe und Gold auch in der Spielstandvorschau)
-
 # Advance Wars
 COs
 = Kommandeure
@@ -39887,9 +39881,6 @@ Sturm
 = Sturm
 
 
-Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups
-= Spielbildschirm: Münzen und Punkte des neuesten Spielstands, freigeschaltete Kommandeure und Gefechtskarten-Gruppen
-
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = Stärke / Magie
@@ -39897,9 +39888,6 @@ Strength / Magic
 
 
 
-
-Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance
-= Spielbildschirm: pro benutztem Spielstand die Mittel und Stufe, Erfahrung, maximale HP, Stärke / Magie, Geschick, Tempo, Glück, Verteidigung und Resistenz jeder Einheit
 
 # Kingdom Hearts Chain of Memories
 Riku 1
@@ -40256,9 +40244,6 @@ Bloodtinge
 
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = Spiel zuerst schließen. Das ist ein entschlüsselter Spielstand: Die PS4-Datei muss zuerst entschlüsselt werden, oder es ist ein shadPS4-Spielstand. Ein echtes PlayStation-Network-Profil zu ändern und online zu gehen, kann zur Sperrung des Kontos führen.
-
-Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Editing a save on a PlayStation Network profile you play online with can get the account banned
-= Spielansicht: Blutechos, Einsicht, Level, die sechs Attribute und die Anzahl der Verbrauchsgegenstände und Materialien in Inventar und Lager (Gesundheit und Ausdauer werden nur angezeigt). Öffnet einen entschlüsselten PS4-Spielstand oder einen shadPS4-Spielstand; die Datei hat keine Prüfsumme. Das Bearbeiten eines Spielstands auf einem PlayStation-Network-Profil, mit dem du online spielst, kann zur Sperrung des Kontos führen
 
 Insight
 = Einsicht
