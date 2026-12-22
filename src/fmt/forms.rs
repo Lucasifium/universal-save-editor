@@ -121,8 +121,8 @@ fn goo_write(v: &Value) -> Option<Vec<u8>> {
         put(name);
         match value {
             Value::Object(p) => {
-                let levels = p["Levels"].as_array()?;
-                let mut parts = vec![plain(&p["Name"])?, plain(&p["Flags"])?, plain(&p["Seconds played"])?, levels.len().to_string()];
+                let levels = p.get("Levels")?.as_array()?;
+                let mut parts = vec![plain(p.get("Name")?)?, plain(p.get("Flags")?)?, plain(p.get("Seconds played")?)?, levels.len().to_string()];
                 for level in levels {
                     for key in LEVEL {
                         parts.push(plain(&level[key])?);
@@ -131,7 +131,7 @@ fn goo_write(v: &Value) -> Option<Vec<u8>> {
                 if parts.iter().any(|p| p.contains(',')) {
                     return None;
                 }
-                parts.push(plain(&p["Rest"])?);
+                parts.push(plain(p.get("Rest")?)?);
                 put(&parts.join(","));
             }
             other => put(&plain(other)?),
@@ -324,6 +324,12 @@ mod tests {
         assert!(out.contains(&format!("{},GOO,", player.len() + 2)) && out.contains("HangLow,120,4"));
         v["Values"]["profile_0"]["Name"] = "a,b".into();
         assert!(pack(form, &serde_json::to_vec(&v).unwrap()).is_err());
+    }
+
+    #[test]
+    fn a_player_with_a_part_missing_is_refused() {
+        assert!(goo_write(&json!({"Values": {"profile_0": {}}, "End": ",0."})).is_none());
+        assert!(goo_write(&json!({"Values": {"profile_0": {"Name": "GOO", "Flags": 1, "Seconds played": 1, "Levels": [1], "Rest": ""}}, "End": ",0."})).is_none());
     }
 
     #[test]
