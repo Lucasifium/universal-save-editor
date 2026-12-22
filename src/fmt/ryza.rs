@@ -445,4 +445,10 @@ mod tests {
         assert!(!looks(&g));
         assert!(!looks(b"{\"a\": 1}"));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("file", &file(false, 5, 9), 30);
+    }
 }
