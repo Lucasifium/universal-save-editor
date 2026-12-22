@@ -553,7 +553,7 @@ impl Backend for NbtBackend {
                     if self.rows()[*i].enchantments_fixed() {
                         now.enchantments.clear();
                     }
-                    if slots::item(&now.item).is_some() {
+                    if slots.edition.known(&now.item) {
                         let suits = slots.edition.suitable(&now.item);
                         now.enchantments.retain(|(n, _)| n.contains(':') && !suits.is_empty() || suits.iter().any(|e| e.id == n));
                     }
@@ -1287,9 +1287,14 @@ pub(crate) mod tests {
         assert_eq!(at(&doc, "Inventory/6/Item"), "minecraft:diamond");
         put(&mut doc, "Inventory/0/Enchantments", "sharpness 5, unbreaking 3").unwrap();
         put(&mut doc, "Inventory/4/Item", "").unwrap();
-        let again = saved(&doc);
+        let mut again = saved(&doc);
         assert_eq!(again.view.pointer("/Inventory/0/tag/ench/1/id").unwrap(), 34);
         assert_eq!(at(&again, "Inventory/4/Item"), "");
+        // An item only the old versions name starts plain too.
+        put(&mut again, "Inventory/0/Item", "minecraft:dye").unwrap();
+        let again = saved(&again);
+        assert_eq!(at(&again, "Inventory/0/Enchantments"), "");
+        assert!(again.view.pointer("/Inventory/0/tag").is_none());
     }
 
     /// The item's own tags and its row in the slots are one value.

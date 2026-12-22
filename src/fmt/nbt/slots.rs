@@ -190,6 +190,10 @@ impl Edition {
         let v = if let (Edition::Java(v), false) = (self, self.flat()) { v } else { i64::MIN };
         legacy_items().iter().filter(move |i| i.since <= v && v < i.until)
     }
+    /// Is it an item of the game itself, not of a mod?
+    pub fn known(self, id: &str) -> bool {
+        item(id).is_some() || id.strip_prefix("minecraft:").is_some_and(|short| self.legacy().any(|i| i.id == short))
+    }
     /// The kind of `id` that `damage` stands for before 1.13.
     pub fn legacy_kind(self, id: &str, damage: i64) -> Option<&'static LegacyItem> {
         let short = id.strip_prefix("minecraft:")?;
@@ -556,7 +560,7 @@ impl Edition {
         if want.item != was.item {
             // Between two tools (or to an item of a mod) the item keeps what else it had, such as
             // its name; anything else starts as a plain new item.
-            if !(wears(&was.item) && wears(&want.item)) && item(&want.item).is_some() {
+            if !(wears(&was.item) && wears(&want.item)) && self.known(&want.item) {
                 remove(it, "tag");
                 remove(it, "components");
             } else {
