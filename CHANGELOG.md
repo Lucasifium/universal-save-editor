@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Starbound: add any item to your bags by name, learn techs and recipes, and pick which techs to use.
+- Kenshi: change faction relations, learn research, set weapon and armour grades, and put items into backpacks.
+- Oxygen Not Included: the map now opens for colonies where it said it couldn't be read.
+- Oxygen Not Included: give duplicants the traits, interests and skills you want, fill their health and food, clear their stress, and set how much every geyser gives.
+- Don't Starve and Don't Starve Together: add, swap and remove items in the inventory, backpack and chests, repair gear, freshen food, fill every stack of crafting materials and learn recipes. The season can be changed too.
+- Raft: add items to storage boxes by name, and learn the research table's recipes.
+- Project Zomboid: add or remove traits by name, heal wounds, cure the zombie infection, raise any skill, and bring dead characters back.
+- Core Keeper: click a slot to add, swap or remove any item by name. Skill levels, talents, worn gear, and buttons to repair everything and max your materials.
+- ARK: Survival Evolved: new screen for worlds and characters. Set stat levels, tamed creatures' levels and imprint, item stacks in every box, add items by name, and learn engrams.
 - FANTASIAN Neo Dimension: new screen for money, experience, skill points and items, with adding items you don't have.
 - Stranger of Paradise: Final Fantasy Origin: new screen for materials, job crests, job experience and points, and the Rift Labyrinth's money and items.
 - Dragon Quest Builders 2: items are shown by name, new ones can be added, and materials can be set to never run out. Mini medals now work in saves from the first game version.

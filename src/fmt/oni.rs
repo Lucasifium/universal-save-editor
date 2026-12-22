@@ -4,10 +4,11 @@
 //! type templates: for every serialised class its fields and properties with their types.
 //! The body (zlib when compressed) is "world", the world root and settings by template,
 //! simulation data, "KSAV" and the version, then game objects in groups by prefab, each
-//! group and each behaviour of an object carrying its length. Only duplicants (prefab
-//! `Minion`) are read here: every behaviour's template data, with its numbers editable in
-//! place; everything else is skipped by length and kept byte for byte. Layout as documented
-//! by RoboPhred's oni-save-parser (MIT).
+//! group and each behaviour of an object carrying its length. Duplicants (prefabs `Minion` and
+//! `BionicMinion`) are read whole: every behaviour's template data, with its numbers editable
+//! in place and its lists of traits, skills and interests as a whole. Geysers give what was
+//! rolled for them, and everything else is skipped by length and kept byte for byte. Layout as
+//! documented by RoboPhred's oni-save-parser (MIT).
 
 use super::oni_map::{self, OniMap, Poi, World};
 use crate::tree::{esc, unique_key, Backend, TreeDoc};
@@ -120,6 +121,13 @@ struct Leaf {
 /// Leaf codes beyond the save's own type codes.
 const TEXT: u8 = 250;
 const MAP_EDITS: u8 = 251;
+/// Whole lists: traits (names), skills (name: learned) and interests (group hash: strength).
+const TRAITS: u8 = 252;
+const SKILLS: u8 = 253;
+const INTERESTS: u8 = 254;
+
+/// The lists of a duplicant that entries can be added to and taken from.
+const LISTS: [(&str, u8); 3] = [("Klei.AI.Traits/TraitIds", TRAITS), ("MinionResume/MasteryBySkillID", SKILLS), ("MinionResume/AptitudeBySkillGroup", INTERESTS)];
 
 fn size_of(code: u8) -> usize {
     match code {
@@ -140,11 +148,13 @@ struct Reader<'a> {
     strs: Vec<(String, usize)>,
     /// Every byte array read: pointer, where its bytes start and how many.
     blobs: Vec<(String, usize, usize)>,
+    /// Every list and dictionary read: pointer, where its size is and where it ends.
+    lists: Vec<(String, usize, usize)>,
 }
 
 impl<'a> Reader<'a> {
     fn new(d: &'a [u8], pos: usize, t: &'a HashMap<String, Template>) -> Self {
-        Reader { r: R { d, pos, depth: 0 }, t, leaves: vec![], editable: HashMap::new(), strs: vec![], blobs: vec![] }
+        Reader { r: R { d, pos, depth: 0 }, t, leaves: vec![], editable: HashMap::new(), strs: vec![], blobs: vec![], lists: vec![] }
     }
 
     fn number(&mut self, code: u8, ptr: &str) -> Result<Value, String> {
@@ -206,6 +216,15 @@ impl<'a> Reader<'a> {
     }
 
     fn one_value(&mut self, ty: &TypeInfo, ptr: &str) -> Result<Value, String> {
+        let from = self.r.pos;
+        let v = self.any_value(ty, ptr)?;
+        if matches!(ty.code, 19 | 20) && !v.is_null() {
+            self.lists.push((ptr.to_string(), from, self.r.pos));
+        }
+        Ok(v)
+    }
+
+    fn any_value(&mut self, ty: &TypeInfo, ptr: &str) -> Result<Value, String> {
         match ty.code {
             1..=11 | 13 => self.number(ty.code, ptr),
             12 => {
@@ -302,6 +321,53 @@ impl<'a> Reader<'a> {
     }
 }
 
+impl Reader<'_> {
+    /// Lets the lists of the behaviour just read be changed as a whole.
+    fn whole_lists(&mut self, base: &str, lens: [usize; 2]) {
+        for (p, from, end) in std::mem::take(&mut self.lists) {
+            let Some((_, code)) = LISTS.iter().find(|(l, _)| p.strip_prefix(base).and_then(|p| p.strip_prefix('/')) == Some(l)) else { continue };
+            let size = i32::from_le_bytes(self.r.d[from..from + 4].try_into().unwrap());
+            if i64::from(size) + 8 == (end - from) as i64 {
+                let inner = format!("{p}/");
+                self.editable.retain(|e, _| !e.starts_with(&inner));
+                self.editable.insert(p, self.leaves.len());
+                self.leaves.push(Leaf { at: from, code: *code, lens });
+            }
+        }
+    }
+
+    /// Health, calories, stress and the rest: after a duplicant's modifiers, each with its
+    /// name, its length and a number.
+    fn amounts(&mut self, ptr: &str, end: usize) -> Option<Value> {
+        let v = self.read_amounts(ptr, end);
+        if v.is_none() {
+            let inner = format!("{ptr}/");
+            self.editable.retain(|e, _| !e.starts_with(&inner));
+        }
+        v
+    }
+
+    fn read_amounts(&mut self, ptr: &str, end: usize) -> Option<Value> {
+        let mut m = Map::new();
+        for _ in 0..self.count().ok()?? {
+            let name = self.r.name().ok()?;
+            if self.r.i32().ok()? != 4 || self.r.pos + 4 > end || m.contains_key(&name) {
+                return None;
+            }
+            let v = self.number(10, &format!("{ptr}/{}", esc(&name))).ok()?;
+            m.insert(name, v);
+        }
+        (!m.is_empty()).then_some(Value::Object(m))
+    }
+}
+
+fn is_duplicant(prefab: &str) -> bool {
+    matches!(prefab, "Minion" | "BionicMinion")
+}
+
+/// What was rolled for a geyser when the world was made, each from 0 to 1.
+pub(crate) const GEYSER_ROLLS: [&str; 5] = ["rateRoll", "iterationLengthRoll", "iterationPercentRoll", "yearLengthRoll", "yearPercentRoll"];
+
 pub fn looks(d: &[u8]) -> bool {
     d.len() > 32 && d.get(16..18) == Some(b"{\"") && d[16..d.len().min(4096)].windows(18).any(|w| w == b"numberOfDuplicants")
 }
@@ -350,9 +416,48 @@ impl OniBackend {
                 b
             }
             MAP_EDITS => return Err("map edits are applied separately".into()),
+            TRAITS | SKILLS | INTERESTS => list_bytes(leaf.code, v)?,
             _ => v.as_f64().filter(|f| f.is_finite()).ok_or("expected a number")?.to_le_bytes().to_vec(),
         })
     }
+}
+
+/// A list as the save keeps it: the size of its entries, their count, then the entries. A
+/// dictionary has all its values first, then its keys.
+fn list_bytes(code: u8, v: &Value) -> Result<Vec<u8>, String> {
+    let text = |out: &mut Vec<u8>, s: &str| {
+        out.extend_from_slice(&(s.len() as i32).to_le_bytes());
+        out.extend_from_slice(s.as_bytes());
+    };
+    let mut out = vec![];
+    let n = if code == TRAITS {
+        let list = v.as_array().ok_or("expected a list")?;
+        for t in list {
+            text(&mut out, t.as_str().ok_or("expected text")?);
+        }
+        list.len()
+    } else {
+        let m = v.as_object().ok_or("expected a list")?;
+        for x in m.values() {
+            match code {
+                SKILLS => out.push(u8::from(x.as_bool().ok_or("tick or untick it")?)),
+                _ => out.extend_from_slice(&(x.as_f64().filter(|f| f.is_finite()).ok_or("expected a number")? as f32).to_le_bytes()),
+            }
+        }
+        for k in m.keys() {
+            if code == SKILLS {
+                text(&mut out, k);
+            } else {
+                out.extend_from_slice(&4i32.to_le_bytes());
+                out.extend_from_slice(&k.parse::<i32>().map_err(|_| "expected a number")?.to_le_bytes());
+            }
+        }
+        m.len()
+    };
+    let mut all = (out.len() as i32).to_le_bytes().to_vec();
+    all.extend_from_slice(&(n as i32).to_le_bytes());
+    all.append(&mut out);
+    Ok(all)
 }
 
 impl Backend for OniBackend {
@@ -371,7 +476,7 @@ impl Backend for OniBackend {
                         map.apply_to_body(&mut body, &ops)?;
                     }
                 }
-                TEXT => texts.push((leaf, Self::encode(leaf, v)?)),
+                TEXT | TRAITS | SKILLS | INTERESTS => texts.push((leaf, Self::encode(leaf, v)?)),
                 _ => {
                     let b = Self::encode(leaf, v)?;
                     body[leaf.at..leaf.at + b.len()].copy_from_slice(&b);
@@ -382,7 +487,9 @@ impl Backend for OniBackend {
         // the behaviour and group lengths before each grow or shrink with it.
         texts.sort_by_key(|(leaf, _)| std::cmp::Reverse(leaf.at));
         for (leaf, b) in texts {
-            let old = i32::from_le_bytes(body[leaf.at..leaf.at + 4].try_into().unwrap()).max(0) as usize;
+            // A list's size leaves out the count that follows it.
+            let count = if leaf.code == TEXT { 0 } else { 4 };
+            let old = i32::from_le_bytes(body[leaf.at..leaf.at + 4].try_into().unwrap()).max(0) as usize + count;
             body.splice(leaf.at..leaf.at + 4 + old, b.iter().copied());
             let delta = b.len() as i64 - (4 + old) as i64;
             for &at in &leaf.lens {
@@ -405,6 +512,10 @@ impl Backend for OniBackend {
         match self.leaves[leaf].code {
             10 => crate::tree::round_f32(v),
             TEXT => v.as_str().map_or(v.clone(), |s| Value::from(s.trim())),
+            INTERESTS => match v {
+                Value::Object(m) => Value::Object(m.into_iter().map(|(k, x)| (k, crate::tree::round_f32(x))).collect()),
+                v => v,
+            },
             _ => v,
         }
     }
@@ -418,7 +529,11 @@ impl Backend for OniBackend {
     }
 
     fn reshapes(&self, leaf: usize) -> bool {
-        matches!(self.leaves[leaf].code, TEXT | MAP_EDITS)
+        matches!(self.leaves[leaf].code, TEXT | MAP_EDITS | TRAITS | SKILLS | INTERESTS)
+    }
+
+    fn offers(&self, leaf: usize) -> bool {
+        matches!(self.leaves[leaf].code, TRAITS | SKILLS | INTERESTS)
     }
 
     fn attachment(&self) -> Option<Arc<dyn std::any::Any + Send + Sync>> {
@@ -484,6 +599,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.take(8)?;
 
     let mut dupes = Map::new();
+    let mut geysers = Map::new();
     let mut worlds_v = Map::new();
     let mut rockets_v = Map::new();
     let mut worlds: Vec<World> = vec![];
@@ -525,11 +641,31 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 tiles.push((cx, cy));
             }
             if let Some((kind, name)) = &poi {
-                if prefab != "Minion" {
+                if !is_duplicant(&prefab) {
                     pois.push(Poi { kind: *kind, name: name.clone(), x: cx, y: cy });
                 }
             }
-            if prefab == "Minion" {
+            if let Some((_, at, blen)) = raw.iter().find(|b| b.0 == "Geyser").filter(|_| prefab.starts_with("GeyserGeneric_")) {
+                rd.r.pos = *at;
+                let tmp = format!("\u{4}{}", geysers.len());
+                if let Ok(v) = rd.template("Geyser", &tmp) {
+                    let c = &v["configuration"];
+                    let rolls: Vec<(&str, usize)> = GEYSER_ROLLS.iter().filter_map(|k| Some((*k, *rd.editable.get(&format!("{tmp}/configuration/{k}"))?))).collect();
+                    if rd.r.pos <= at + blen && rolls.len() == GEYSER_ROLLS.len() {
+                        let key = unique_key(&geysers, &poi.as_ref().map_or(prefab.clone(), |p| p.1.clone()));
+                        let mut m = Map::new();
+                        m.insert("Type".into(), Value::from(prefab.trim_start_matches("GeyserGeneric_")));
+                        m.insert("Position".into(), Value::from(vec![cx, cy]));
+                        for (k, l) in rolls {
+                            moved.insert(format!("/Geysers/{}/{k}", esc(&key)), l);
+                            m.insert(k.into(), c[k].clone());
+                        }
+                        geysers.insert(key, Value::Object(m));
+                    }
+                }
+                rd.editable.retain(|p, _| !p.starts_with(&tmp));
+            }
+            if is_duplicant(&prefab) {
                 let name = raw
                     .iter()
                     .find(|b| b.0 == "MinionIdentity")
@@ -547,14 +683,22 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                         continue;
                     }
                     rd.r.pos = *at;
+                    rd.lists.clear();
                     let bkey = unique_key(&m, bname);
                     match rd.template(bname, &format!("{base}/{}", esc(&bkey))) {
                         Ok(v) if rd.r.pos <= at + blen => {
                             m.insert(bkey, v);
+                            rd.whole_lists(&base, [at - 4, group_len_at]);
+                            if bname == "MinionModifiers" {
+                                if let Some(a) = rd.amounts(&format!("{base}/Amounts"), at + blen) {
+                                    m.insert("Amounts".into(), a);
+                                }
+                            }
                         }
                         _ => {}
                     }
                 }
+                m.insert("Bionic".into(), Value::Bool(prefab == "BionicMinion"));
                 dupes.insert(key, Value::Object(m));
             } else if raw.iter().any(|b| b.0 == "WorldContainer" || b.0 == "Clustercraft") {
                 // Worlds (asteroids, rocket interiors) and rockets: their name is the
@@ -645,7 +789,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     let mut colony = Map::new();
-    for (k, label) in [("baseName", "Colony"), ("numberOfCycles", "Cycles"), ("numberOfDuplicants", "Duplicants"), ("clusterId", "Cluster")] {
+    for (k, label) in [("dlcId", "Expansion"), ("dlcIds", "Content"), ("baseName", "Colony"), ("numberOfCycles", "Cycles"), ("numberOfDuplicants", "Duplicants"), ("clusterId", "Cluster")] {
         if let Some(v) = info.get(k) {
             colony.insert(label.into(), v.clone());
         }
@@ -675,6 +819,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut root = Map::new();
     root.insert("Colony".into(), Value::Object(colony));
     root.insert("Duplicants".into(), Value::Object(dupes));
+    if !geysers.is_empty() {
+        root.insert("Geysers".into(), Value::Object(geysers));
+    }
     if !worlds_v.is_empty() {
         root.insert("Worlds".into(), Value::Object(worlds_v));
     }
@@ -690,12 +837,171 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let backend = OniBackend { prefix: Arc::new(prefix), body: Arc::new(body), compressed, original: Arc::new(d.to_vec()), leaves, map };
     Ok(TreeDoc::new(Value::Object(root), editable, "Oxygen Not Included save", Box::new(backend))
-        .with_note(crate::i18n::tx("Duplicants, the map of every asteroid and rocket interior, world settings and rocket names can be changed; the rest of the colony is kept as it is.")))
+        .with_note(crate::i18n::tx("Duplicants, geysers, the map of every asteroid and rocket interior, world settings and rocket names can be changed. The rest of the colony is kept as it is.")))
 }
 
 #[cfg(test)]
-mod tests {
+pub(crate) mod tests {
     use super::*;
+
+    fn text(out: &mut Vec<u8>, s: &str) {
+        out.extend((s.len() as i32).to_le_bytes());
+        out.extend(s.as_bytes());
+    }
+
+    fn sized(out: &mut Vec<u8>, inner: &[u8]) {
+        out.extend((inner.len() as i32).to_le_bytes());
+        out.extend(inner);
+    }
+
+    /// A list or dictionary: the size of its entries, how many, then the entries.
+    fn list(out: &mut Vec<u8>, n: i32, entries: &[u8]) {
+        out.extend((entries.len() as i32).to_le_bytes());
+        out.extend(n.to_le_bytes());
+        out.extend(entries);
+    }
+
+    /// A made-up colony with two duplicants, one of them bionic, and two geysers.
+    pub(crate) fn sample() -> Vec<u8> {
+        let info = r#"{"numberOfCycles":120,"numberOfDuplicants":2,"baseName":"Test Colony","isAutoSave":false,"dlcId":"EXPANSION1_ID","dlcIds":["EXPANSION1_ID","DLC3_ID"]}"#;
+        let mut out = vec![];
+        for n in [642_695, info.len() as i32, 1, 0] {
+            out.extend(n.to_le_bytes());
+        }
+        out.extend(info.as_bytes());
+        // Each type: a name, then its fields with the bytes that say what they hold.
+        let class = |name: &str, code: u8| {
+            let mut b = vec![code];
+            text(&mut b, name);
+            b
+        };
+        let of = |code: u8, sub: &[Vec<u8>]| {
+            let mut b = vec![code | 128, sub.len() as u8];
+            b.extend(sub.concat());
+            b
+        };
+        let (int, float, flag, string) = (vec![6], vec![10], vec![3], vec![12]);
+        type Fields<'a> = Vec<(&'a str, Vec<u8>)>;
+        let types: Vec<(&str, Fields)> = vec![
+            ("Root", vec![("WidthInCells", int.clone()), ("HeightInCells", int.clone())]),
+            ("Settings", vec![]),
+            ("MinionIdentity", vec![("name", string.clone())]),
+            ("MinionModifiers", vec![]),
+            ("Klei.AI.Traits", vec![("TraitIds", of(20, &[string.clone()]))]),
+            ("Level", vec![("attributeId", string.clone()), ("experience", float.clone()), ("level", int.clone())]),
+            ("Klei.AI.AttributeLevels", vec![("saveLoadLevels", [vec![17], class("Level", 64)].concat())]),
+            ("HashedString", vec![("hash", int.clone())]),
+            (
+                "MinionResume",
+                vec![
+                    ("MasteryBySkillID", of(19, &[string.clone(), flag])),
+                    ("AptitudeBySkillGroup", of(19, &[class("HashedString", 0), float.clone()])),
+                    ("totalExperienceGained", float.clone()),
+                ],
+            ),
+            ("Rolls", GEYSER_ROLLS.iter().map(|r| (*r, float.clone())).collect()),
+            ("Geyser", vec![("configuration", class("Rolls", 0))]),
+        ];
+        out.extend((types.len() as i32).to_le_bytes());
+        for (name, fields) in &types {
+            text(&mut out, name);
+            out.extend((fields.len() as i32).to_le_bytes());
+            out.extend(0i32.to_le_bytes());
+            for (f, ty) in fields {
+                text(&mut out, f);
+                out.extend(ty);
+            }
+        }
+        for s in ["world", "Root"] {
+            text(&mut out, s);
+        }
+        out.extend([64i32, 64].map(i32::to_le_bytes).concat());
+        text(&mut out, "Settings");
+        out.extend(0i32.to_le_bytes());
+        out.extend(b"KSAV");
+        out.extend([7i32, 35].map(i32::to_le_bytes).concat());
+
+        let object = |parts: &[(&str, Vec<u8>)]| {
+            let mut b: Vec<u8> = [12.5f32, 20.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 1.0, 1.0].map(f32::to_le_bytes).concat();
+            b.push(0);
+            b.extend((parts.len() as i32).to_le_bytes());
+            for (name, data) in parts {
+                text(&mut b, name);
+                sized(&mut b, data);
+            }
+            b
+        };
+        let duplicant = |name: &str, amounts: &[(&str, f32)], traits: &[&str], skills: &[&str], interests: &[&str]| {
+            let (mut who, mut needs, mut ids, mut known, mut levels) = (vec![], vec![], vec![], vec![1u8; skills.len()], vec![]);
+            text(&mut who, name);
+            needs.extend((amounts.len() as i32).to_le_bytes());
+            for (id, v) in amounts {
+                text(&mut needs, id);
+                sized(&mut needs, &v.to_le_bytes());
+            }
+            traits.iter().for_each(|t| text(&mut ids, t));
+            skills.iter().for_each(|s| text(&mut known, s));
+            for (id, xp, level) in [("Strength", 120.5f32, 4i32), ("Digging", 30.0, 7), ("Machinery", 0.0, 0)] {
+                text(&mut levels, id);
+                levels.extend(xp.to_le_bytes());
+                levels.extend(level.to_le_bytes());
+            }
+            let mut liked: Vec<u8> = interests.iter().flat_map(|_| 1f32.to_le_bytes()).collect();
+            for g in interests {
+                sized(&mut liked, &oni_map::hash(g).to_le_bytes());
+            }
+            let (mut trait_ids, mut resume, mut attributes) = (vec![], vec![], vec![]);
+            list(&mut trait_ids, traits.len() as i32, &ids);
+            list(&mut resume, skills.len() as i32, &known);
+            list(&mut resume, interests.len() as i32, &liked);
+            resume.extend(20_000f32.to_le_bytes());
+            list(&mut attributes, 3, &levels);
+            object(&[("MinionIdentity", who), ("MinionModifiers", needs), ("Klei.AI.Traits", trait_ids), ("Klei.AI.AttributeLevels", attributes), ("MinionResume", resume)])
+        };
+        let geyser = |roll: f32| {
+            let mut b = vec![];
+            sized(&mut b, &[roll; 5].map(f32::to_le_bytes).concat());
+            object(&[("Geyser", b)])
+        };
+        let common = [("HitPoints", 85.0), ("Stamina", 40.0), ("Stress", 35.5), ("Bladder", 60.0), ("RadiationBalance", 120.0)];
+        let groups = [
+            ("Minion", duplicant("Ada", &[&common[..], &[("Calories", 1_500_000.0)]].concat(), &["NightOwl", "Anemic", "UglyCrier", "BalloonArtist"], &["Mining1", "Hauling1"], &["Mining"])),
+            ("BionicMinion", duplicant("Bo", &[&common[..], &[("BionicOil", 20.0), ("BionicInternalBattery", 90_000.0)]].concat(), &["StressShocker", "RoboDancer"], &["BionicsA1"], &[])),
+            ("GeyserGeneric_steam", geyser(0.5)),
+            ("GeyserGeneric_molten_gold", geyser(0.9)),
+        ];
+        out.extend((groups.len() as i32).to_le_bytes());
+        for (prefab, data) in groups {
+            text(&mut out, prefab);
+            out.extend(1i32.to_le_bytes());
+            sized(&mut out, &data);
+        }
+        out
+    }
+
+    #[test]
+    fn traits_skills_and_interests_can_grow_and_shrink() {
+        let d = sample();
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        let art = (oni_map::hash("Art") as i32).to_string();
+        let edits = [
+            ("/Duplicants/Ada/Klei.AI.Traits/TraitIds", serde_json::json!(["Twinkletoes", "UglyCrier", "BalloonArtist", "EarlyBird", "FastLearner"])),
+            ("/Duplicants/Ada/MinionResume/MasteryBySkillID", serde_json::json!({"Mining1": true})),
+            ("/Duplicants/Ada/MinionResume/AptitudeBySkillGroup", serde_json::json!({ art: 1.0 })),
+            ("/Duplicants/Ada/Amounts/Stress", Value::from(0.0)),
+            ("/Duplicants/Bo/MinionResume/MasteryBySkillID", serde_json::json!({"BionicsA1": true, "BionicsA2": true})),
+            ("/Geysers/Cool Steam Vent/rateRoll", Value::from(1.0)),
+        ];
+        for (p, v) in &edits {
+            doc.set(p, v.clone()).unwrap();
+        }
+        let back = parse(&doc.to_bytes().unwrap()).unwrap();
+        for (p, v) in &edits {
+            assert_eq!(back.view.pointer(p), Some(v), "{p}");
+        }
+        assert_eq!(back.view, doc.view);
+    }
 
     /// Research aid: parses ONI_SAVE and prints the duplicants' behaviours.
     #[test]

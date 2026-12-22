@@ -1,10 +1,11 @@
 //! Starbound characters (`.player`): pixels and other currencies, the item bags with
-//! each stack's count, vitals, ship upgrades and the record. Items are shown by the
-//! game's item name (or the name a generated weapon carries in the save).
+//! each stack's count, new items for empty slots, vitals, ship upgrades, techs, recipes and
+//! the record. Items are shown by name (generated weapons carry theirs in the save).
 //! Values are found by name and left out when a save doesn't have them.
 
-use crate::i18n::{tr, trf};
+use crate::i18n::{tr, trf, tr_any};
 use super::{columns, fact, fmt_num, hero, panel, tabs, words, GameCtx};
+use crate::fmt::starbound::extras::{self, NEW_ITEMS, RECIPES, RECIPE_GROUPS, TECHS, TECH_LIST, WEARING};
 use crate::json_view::pointer_escape;
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
@@ -48,7 +49,7 @@ fn stack_base(cx: &GameCtx, slot: &str) -> Option<String> {
     }
 }
 
-/// An item's name: the one a generated item carries, else the game's item id.
+/// An item's name: the one a generated item carries, else the game's name for it, else its id.
 fn item_name(cx: &GameCtx, base: &str) -> String {
     let id = cx.text(&join(base, "name")).unwrap_or_default();
     for params in ["parameters", "data"] {
@@ -56,7 +57,7 @@ fn item_name(cx: &GameCtx, base: &str) -> String {
             return format!("{} ({id})", strip_markup(&s));
         }
     }
-    id
+    extras::item(&id).map_or(id, |i| i.name.to_string())
 }
 
 /// Drops Starbound's colour codes ("^orange;Name^reset;").
@@ -103,11 +104,13 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         cx.tile(ui, "Deaths", "/log/deathCount", accent);
     });
 
-    let names: Vec<String> = ["Inventory", "Character & ship", "Currencies", "Techs & progress"].map(String::from).to_vec();
-    match super::pages(ui, "sb_tab", &names) {
+    let names: Vec<String> = ["Inventory", "Character & ship", "Currencies", "Techs & progress", "Recipes"].map(String::from).to_vec();
+    let names = if cx.get(&format!("/{RECIPES}")).is_some() { &names[..] } else { &names[..4] };
+    match super::pages(ui, "sb_tab", names) {
         0 => inventory(ui, cx),
         1 => character(ui, cx),
         2 => currencies(ui, cx),
+        4 => recipes(ui, cx),
         _ => progress(ui, cx),
     }
 }
@@ -158,8 +161,13 @@ fn inventory(ui: &mut Ui, cx: &mut GameCtx) {
         })
         .collect();
     let bag = bags[tabs(ui, "sb_bag", &labels)].clone();
+    let key = bag.rsplit('/').next().unwrap_or_default();
+    let new = join(&format!("/{NEW_ITEMS}"), key);
+    if cx.get(&new).is_some() {
+        panel(ui, "Add items", |ui| super::add_to_slots_of(ui, cx, &format!("sb_add_{key}"), &new));
+    }
     panel(ui, "Items", |ui| {
-        let q = filter(ui);
+        let q = filter(ui, "sb_filter");
         let n = match cx.get(&bag) {
             Some(Value::Array(a)) => a.len(),
             _ => 0,
@@ -195,8 +203,69 @@ fn inventory(ui: &mut Ui, cx: &mut GameCtx) {
     });
 }
 
-fn filter(ui: &mut Ui) -> String {
-    let sid = egui::Id::new("sb_filter");
+fn techs(ui: &mut Ui, cx: &mut GameCtx) {
+    let path = |name: &str| join(&format!("/{TECHS}"), name);
+    let left: Vec<String> = TECH_LIST.iter().map(|t| path(t.2)).filter(|p| cx.can_edit(p) && !cx.flag(p)).collect();
+    if super::quick_action(ui, tr("Learn all techs"), tr("Unlocks every tech at the tech console. No tech cards are used."), !left.is_empty(), tr("Already done.")) {
+        left.iter().for_each(|p| cx.set(p, true.into()));
+    }
+    panel(ui, "Techs", |ui| {
+        ui.weak(tr("Tick a tech to learn it, then choose which one to use."));
+        for place in ["Head", "Body", "Legs"] {
+            ui.add_space(6.0);
+            ui.horizontal_wrapped(|ui| {
+                ui.label(RichText::new(tr_any(place)).strong());
+                cx.editor_named(ui, &join(&format!("/{WEARING}"), place), 180.0, tr_any(place));
+            });
+            let here: Vec<&str> = TECH_LIST.iter().filter(|t| t.1 == place).map(|t| t.2).collect();
+            columns(ui, 180.0, here.len(), |ui, i| {
+                let p = path(here[i]);
+                let mut on = cx.flag(&p);
+                if ui.add_enabled(cx.can_edit(&p), egui::Checkbox::new(&mut on, tr_any(here[i]))).changed() {
+                    cx.set(&p, on.into());
+                }
+            });
+        }
+    });
+}
+
+fn recipes(ui: &mut Ui, cx: &mut GameCtx) {
+    let labels: Vec<String> = RECIPE_GROUPS
+        .iter()
+        .map(|(_, g)| {
+            let rows = cx.get(&format!("/{RECIPES}/{g}")).and_then(Value::as_object);
+            let known = rows.map_or(0, |m| m.values().filter(|v| **v == true).count());
+            format!("{} ({known}/{})", tr_any(g), rows.map_or(0, |m| m.len()))
+        })
+        .collect();
+    let group = RECIPE_GROUPS[tabs(ui, "sb_recipes", &labels)].1;
+    let base = format!("/{RECIPES}/{group}");
+    let mut all = keys(cx, &base);
+    let left: Vec<String> = all.iter().map(|n| join(&base, n)).filter(|p| cx.can_edit(p) && !cx.flag(p)).collect();
+    panel(ui, group, |ui| {
+        ui.weak(tr("Tick the ones to learn. No materials are used up."));
+        ui.horizontal_wrapped(|ui| {
+            if ui.add_enabled(!left.is_empty(), egui::Button::new(tr("Learn all in this list"))).clicked() {
+                left.iter().for_each(|p| cx.set(p, true.into()));
+            }
+        });
+        let q = filter(ui, "sb_recipe_filter");
+        all.retain(|n| q.is_empty() || n.to_lowercase().contains(&q) || tr_any(n).to_lowercase().contains(&q));
+        if all.is_empty() {
+            ui.weak(tr("No item matches."));
+        }
+        columns(ui, 260.0, all.len(), |ui, i| {
+            let p = join(&base, &all[i]);
+            let mut on = cx.flag(&p);
+            if ui.add_enabled(cx.can_edit(&p), egui::Checkbox::new(&mut on, tr_any(&all[i]))).changed() {
+                cx.set(&p, on.into());
+            }
+        });
+    });
+}
+
+fn filter(ui: &mut Ui, id: &str) -> String {
+    let sid = egui::Id::new(id);
     let mut q = ui.data(|d| d.get_temp::<String>(sid)).unwrap_or_default();
     ui.horizontal(|ui| {
         ui.label(tr("Filter:"));
@@ -280,14 +349,18 @@ fn currencies(ui: &mut Ui, cx: &mut GameCtx) {
 }
 
 fn progress(ui: &mut Ui, cx: &mut GameCtx) {
+    let ours = cx.get(&format!("/{TECHS}")).is_some();
+    if ours {
+        techs(ui, cx);
+    }
     let list = |cx: &GameCtx, p: &str| -> Vec<String> {
         match cx.get(p) {
             Some(Value::Array(a)) => a.iter().filter_map(Value::as_str).map(str::to_string).collect(),
             _ => vec![],
         }
     };
-    columns(ui, 340.0, 2, |ui, col| {
-        if col == 0 {
+    columns(ui, 340.0, if ours { 1 } else { 2 }, |ui, col| {
+        if col == 0 && !ours {
             panel(ui, "Techs", |ui| {
                 let avail = list(cx, "/techs/availableTechs");
                 let enabled = list(cx, "/techs/enabledTechs");

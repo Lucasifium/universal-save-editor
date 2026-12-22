@@ -140,7 +140,6 @@ pub static SPECS: &[Spec] = &[
     RDR1,
     RDR2,
     WORLDBOX,
-    COREKEEPER,
     HOLOCURE,
     POTION_CRAFT,
     WWZ,

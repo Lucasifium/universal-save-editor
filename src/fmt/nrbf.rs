@@ -9,6 +9,8 @@ use crate::tree::{child, int_in, num, unique_key, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::{HashMap, HashSet};
 
+mod raft;
+
 #[derive(Clone, Copy, Debug, PartialEq)]
 enum Prim {
     Bool,
@@ -75,6 +77,10 @@ struct P<'a> {
     backs: Vec<(usize, i32)>,
     /// The leaf where each string object is written out.
     own: HashMap<i32, usize>,
+    /// Where each one-dimensional array of objects or plain numbers keeps its length, and where it ends.
+    arrays: HashMap<i32, (usize, usize)>,
+    /// The first record of each class: where it starts and where its values do.
+    heads: HashMap<String, (usize, usize)>,
 }
 
 /// Records nested deeper than this are a damaged file (the formatter writes most objects flat).
@@ -312,6 +318,7 @@ impl P<'_> {
                 if t == 5 {
                     self.i32()?;
                 }
+                self.heads.entry(name.clone()).or_insert((at, self.pos));
                 self.class_record(id, ClassMeta { name, names, types: Some(types) })?
             }
             6 => {
@@ -326,6 +333,7 @@ impl P<'_> {
                 let id = self.id()?;
                 let kind = self.u8()?;
                 let rank = self.count()?;
+                let len_at = self.pos;
                 let lens: Vec<usize> = (0..rank).map(|_| self.count()).collect::<Result<_, _>>()?;
                 if matches!(kind, 3..=5) {
                     self.take(4 * rank)?;
@@ -337,6 +345,9 @@ impl P<'_> {
                     self.room(n)?;
                 }
                 let items = if bt == 0 { (0..n).map(|_| self.prim(extra)).collect::<Result<_, _>>()? } else { self.elements(n)? };
+                if rank == 1 && bt != 0 {
+                    self.arrays.insert(id, (len_at, self.pos));
+                }
                 self.objects.insert(id, Obj::Array(items));
                 Rec::Val(Val::Ref(id))
             }
@@ -355,10 +366,12 @@ impl P<'_> {
             14 => Rec::Nulls(self.count()?),
             15 => {
                 let id = self.id()?;
+                let len_at = self.pos;
                 let n = self.count()?;
                 let pt = self.u8()?;
                 self.room(n)?;
                 let items = (0..n).map(|_| self.prim(pt)).collect::<Result<_, _>>()?;
+                self.arrays.insert(id, (len_at, self.pos));
                 self.objects.insert(id, Obj::Array(items));
                 Rec::Val(Val::Ref(id))
             }
@@ -524,6 +537,34 @@ struct NrbfBackend {
 }
 
 impl NrbfBackend {
+    /// The changed values as pieces of the file to replace.
+    fn patches(&self, changes: &[(usize, Value)]) -> Result<Patches, String> {
+        let mut p = Patches::default();
+        let changed: HashSet<usize> = changes.iter().map(|(id, _)| self.leaves[*id].start).collect();
+        let mut top = self.top_id;
+        for (leaf, v) in changes {
+            let l = &self.leaves[*leaf];
+            let Prim::StrObj { id, own } = l.prim else {
+                p.add(l.start, l.end, encode(l.prim, v)?);
+                continue;
+            };
+            let text = v.as_str().ok_or("must be text")?;
+            let heir = if own { self.others(l, id).find(|at| !changed.contains(at)) } else { None };
+            if own && heir.is_none() {
+                p.add(l.start, l.end, string_record(id, text));
+                continue;
+            }
+            // The changed place gets a string object of its own. If it held the text for
+            // others, the first of those now writes it out.
+            top = top.checked_add(1).ok_or("the file has no object numbers left")?;
+            p.add(l.start, l.end, string_record(top, text));
+            if let Some(at) = heir {
+                p.add(at, at + 5, self.raw[l.start..l.end].to_vec());
+            }
+        }
+        Ok(p)
+    }
+
     /// The other references to the string written out by `own`, in file order. Object numbers
     /// start again with each message, so only those in the same message count.
     fn others(&self, own: &Leaf, id: i32) -> impl Iterator<Item = usize> + '_ {
@@ -581,30 +622,7 @@ fn encode(p: Prim, v: &Value) -> Result<Vec<u8>, String> {
 
 impl Backend for NrbfBackend {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
-        let mut p = Patches::default();
-        let changed: HashSet<usize> = changes.iter().map(|(id, _)| self.leaves[*id].start).collect();
-        let mut top = self.top_id;
-        for (leaf, v) in changes {
-            let l = &self.leaves[*leaf];
-            let Prim::StrObj { id, own } = l.prim else {
-                p.add(l.start, l.end, encode(l.prim, v)?);
-                continue;
-            };
-            let text = v.as_str().ok_or("must be text")?;
-            let heir = if own { self.others(l, id).find(|at| !changed.contains(at)) } else { None };
-            if own && heir.is_none() {
-                p.add(l.start, l.end, string_record(id, text));
-                continue;
-            }
-            // The changed place gets a string object of its own. If it held the text for
-            // others, the first of those now writes it out.
-            top = top.checked_add(1).ok_or("the file has no object numbers left")?;
-            p.add(l.start, l.end, string_record(top, text));
-            if let Some(at) = heir {
-                p.add(at, at + 5, self.raw[l.start..l.end].to_vec());
-            }
-        }
-        p.apply(&self.raw)
+        self.patches(changes)?.apply(&self.raw)
     }
 
     fn normalize(&self, leaf: usize, v: Value) -> Value {
@@ -630,7 +648,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let mut p = P { d, pos: 0, leaves: vec![], objects: HashMap::new(), metas: HashMap::new(), root: 0, top_id: 0, depth: 0, entries: 0, backs: vec![], own: HashMap::new() };
+    let mut p = P { d, pos: 0, leaves: vec![], objects: HashMap::new(), metas: HashMap::new(), root: 0, top_id: 0, depth: 0, entries: 0, backs: vec![], own: HashMap::new(), arrays: HashMap::new(), heads: HashMap::new() };
     let (mut starts, mut backs) = (vec![], vec![]);
     // One message, or (Green Hell) several written one after another, then zero padding.
     let mut messages: Vec<(String, Value)> = vec![];
@@ -639,6 +657,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         p.objects.clear();
         p.metas.clear();
         p.own.clear();
+        p.arrays.clear();
+        p.heads.clear();
         starts.push(p.pos);
         loop {
             if let Rec::End = p.record()? {
@@ -663,11 +683,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             return Err(format!("extra data after the message at {}", p.pos));
         }
     }
+    let boxes = messages.first().filter(|_| messages.len() == 1).and_then(|(_, view)| raft::boxes(&p, view));
     let backend = NrbfBackend { raw: d.to_vec(), leaves: p.leaves, top_id: p.top_id, backs, messages: starts };
     if messages.len() == 1 {
         let (class, view) = messages.pop().unwrap();
         let editable: HashMap<String, usize> = editable.into_iter().map(|(k, l)| (k["/0".len()..].to_string(), l)).collect();
         let name = if class.is_empty() { ".NET BinaryFormatter".to_string() } else { format!(".NET BinaryFormatter ({class})") };
+        if let Some(boxes) = boxes {
+            return Ok(raft::doc(view, editable, name, backend, boxes));
+        }
         return Ok(TreeDoc::new(view, editable, name, Box::new(backend)));
     }
     let view = Value::Array(messages.into_iter().map(|(_, v)| v).collect());
@@ -679,7 +703,7 @@ mod tests {
     use super::*;
 
     /// Header, then a class "Save" with untyped members, whose values are `body`.
-    fn save(members: &[&str], body: &[u8]) -> Vec<u8> {
+    pub(super) fn save(members: &[&str], body: &[u8]) -> Vec<u8> {
         let mut d = vec![0];
         for n in [1i32, -1, 1, 0] {
             d.extend(n.to_le_bytes());
@@ -694,7 +718,7 @@ mod tests {
         d
     }
 
-    fn back(id: i32) -> Vec<u8> {
+    pub(super) fn back(id: i32) -> Vec<u8> {
         [&[9][..], &id.to_le_bytes()].concat()
     }
 
