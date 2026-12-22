@@ -190,7 +190,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         ui.add_space(8.0);
         ui.label(RichText::new(tr("Skills")).strong());
         row_columns(ui, 220.0, SKILLS.len(), |ui, range, col| {
-            egui::Grid::new(("hld_skills", col)).num_columns(2).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+            egui::Grid::new(("hld_skills", col)).num_columns(2).min_col_width(0.0).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
                 for (id, name) in &SKILLS[range] {
                     tick(ui, cx, "/skill", *id, name, &[]);
                     ui.label(*name); // i18n-ok: a name of the game

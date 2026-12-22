@@ -2664,6 +2664,7 @@ fn p5s_personas(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
         panel(ui, "Personas you carry", |ui| carried(ui, cx));
     }
     panel(ui, "Level and skills", |ui| {
+        let skills = skill_widths(ui, cx, held.iter().map(|(_, p)| p.as_str()));
         egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("p5s_personas_s").show_locked(ui, |ui| {
             egui::Grid::new("p5s_personas").striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                 ui.strong(tr("Persona"));
@@ -2678,7 +2679,7 @@ fn p5s_personas(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
                     cx.compact(ui, &join(p, "Level"), 44.0);
                     cx.compact(ui, &join(p, "Experience"), 90.0);
                     for i in 1..=8 {
-                        cx.compact(ui, &join(p, &format!("Skill {i}")), 130.0);
+                        cx.compact(ui, &join(p, &format!("Skill {i}")), skills[i - 1]);
                     }
                     ui.end_row();
                 }
@@ -2970,8 +2971,17 @@ fn persona_numbers(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, Str
     });
 }
 
+/// How wide each of the eight skill columns is, so that its drop-downs line up.
+fn skill_widths<'p>(ui: &Ui, cx: &GameCtx, bases: impl Iterator<Item = &'p str> + Clone) -> [f32; 8] {
+    std::array::from_fn(|i| {
+        let paths: Vec<String> = bases.clone().map(|b| join(b, &format!("Skill {}", i + 1))).collect();
+        cx.choice_width(ui, paths.iter().map(String::as_str)).unwrap_or(0.0).max(90.0)
+    })
+}
+
 /// Who each Persona is, its trait (Persona 5 Royal) and its eight skills.
 fn persona_names(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, String)], traits: bool) {
+    let skills = skill_widths(ui, cx, rows.iter().map(|(_, p)| p.as_str()));
     egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt((id, "s")).show_locked(ui, |ui| {
         egui::Grid::new(id).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
             ui.label("");
@@ -2991,7 +3001,7 @@ fn persona_names(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, Strin
                         cx.compact(ui, &join(base, "Trait"), 150.0);
                     }
                     for i in 1..=8 {
-                        cx.compact(ui, &join(base, &format!("Skill {i}")), 130.0);
+                        cx.compact(ui, &join(base, &format!("Skill {i}")), skills[i - 1]);
                     }
                 }
                 ui.end_row();

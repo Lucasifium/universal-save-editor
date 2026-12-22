@@ -307,6 +307,7 @@ fn long_list(ui: &mut Ui, id: egui::Id, n: usize, mut row: impl FnMut(&mut Ui, u
 
 thread_local! {
     static COMPACT: std::cell::Cell<bool> = const { std::cell::Cell::new(false) };
+    static NO_STEPS: std::cell::Cell<bool> = const { std::cell::Cell::new(false) };
 }
 
 thread_local! {
@@ -344,7 +345,16 @@ pub fn steps(n: &Value) -> bool {
 
 const STEP_MAX: u64 = 5000;
 
-/// Runs `f` with number boxes drawn without their −/+ buttons (for tight tables).
+/// Runs `f` with number boxes drawn without their −/+ buttons, but with the most they take
+/// (for a table column where only some values are small enough for them).
+pub fn without_steps<R>(f: impl FnOnce() -> R) -> R {
+    NO_STEPS.with(|c| c.set(true));
+    let r = f();
+    NO_STEPS.with(|c| c.set(false));
+    r
+}
+
+/// Runs `f` with number boxes drawn without −/+ buttons or limits (for tight tables).
 pub fn compact<R>(f: impl FnOnce() -> R) -> R {
     COMPACT.with(|c| c.set(true));
     let r = f();
@@ -690,7 +700,7 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
                 }
             }
             // On a phone-width screen the −/+ would be pushed off its edge: type the number instead.
-            if integer && !COMPACT.with(|c| c.get()) && (ui.ctx().screen_rect().width() >= 520.0 || STEPPERS.with(|c| c.get())) {
+            if integer && !COMPACT.with(|c| c.get()) && !NO_STEPS.with(|c| c.get()) && (ui.ctx().screen_rect().width() >= 520.0 || STEPPERS.with(|c| c.get())) {
                 // Big values (experience, gold) are typed, not stepped.
                 if let Some(i) = n.as_i64().filter(|i| i.unsigned_abs() <= STEP_MAX) {
                     let step = ui.input(|inp| if inp.modifiers.ctrl || inp.modifiers.command { 100 } else if inp.modifiers.shift { 10 } else { 1 });
@@ -984,6 +994,30 @@ pub fn header_row<S: AsRef<str>>(ui: &mut Ui, key: &str, heads: impl IntoIterato
     ui.data_mut(|d| d.insert_temp(egui::Id::new(("sticky_head", key)), seen));
 }
 
+/// [`header_row`] for headings that wrap: each comes with the width it may take.
+pub fn header_row_wrapped<'a>(ui: &mut Ui, key: &str, heads: impl IntoIterator<Item = (&'a str, f32)>) {
+    let heads: Vec<_> = heads
+        .into_iter()
+        .map(|(h, width)| {
+            let text = egui::WidgetText::from(RichText::new(h).strong()).into_galley(ui, Some(egui::TextWrapMode::Wrap), width, egui::TextStyle::Body);
+            (h, text)
+        })
+        .collect();
+    // Every heading takes the height of the tallest, so a short one beside a wrapped one stays level with it.
+    let height = heads.iter().map(|(_, g)| g.size().y).fold(0.0, f32::max);
+    let mut seen: Vec<(egui::Rect, String)> = vec![];
+    for (h, text) in heads {
+        let size = text.size();
+        let r = ui.allocate_ui_with_layout(egui::vec2(size.x, height), egui::Layout::top_down(egui::Align::Min), |ui| {
+            ui.set_min_height(height);
+            ui.label(text).rect
+        });
+        seen.push((r.inner, h.to_string()));
+    }
+    ui.end_row();
+    ui.data_mut(|d| d.insert_temp(egui::Id::new(("sticky_head", key)), seen));
+}
+
 /// Paints the headings recorded by [`header_row`] over the top of the scroll area they belong to
 /// (call it right after the area, with the area's `inner_rect`).
 pub fn sticky_headers(ui: &mut Ui, key: &str, area: egui::Rect) {
@@ -993,13 +1027,16 @@ pub fn sticky_headers(ui: &mut Ui, key: &str, area: egui::Rect) {
     if first.0.top() >= area.top() - 0.5 || first.0.top() > area.bottom() {
         return;
     }
-    let band = egui::Rect::from_min_max(area.left_top(), egui::pos2(area.right(), area.top() + first.0.height() + 6.0));
+    let tall = seen.iter().map(|(r, _)| r.height()).fold(first.0.height(), f32::max);
+    let band = egui::Rect::from_min_max(area.left_top(), egui::pos2(area.right(), area.top() + tall + 6.0));
     let painter = ui.painter_at(band);
     painter.rect_filled(band, 0.0, ui.visuals().faint_bg_color);
     painter.line_segment([band.left_bottom(), band.right_bottom()], egui::Stroke::new(1.0_f32, ui.visuals().widgets.noninteractive.bg_stroke.color));
     let color = ui.visuals().strong_text_color();
     for (r, text) in &seen {
-        painter.text(egui::pos2(r.left(), band.top() + 3.0), egui::Align2::LEFT_TOP, text, egui::TextStyle::Body.resolve(ui.style()), color);
+        // Wrapped where the heading itself was.
+        let text = painter.layout(text.clone(), egui::TextStyle::Body.resolve(ui.style()), color, if r.height() > 1.5 * ui.text_style_height(&egui::TextStyle::Body) { r.width() + 1.0 } else { f32::INFINITY });
+        painter.galley(egui::pos2(r.left(), band.top() + 3.0), text, color);
     }
 }
 

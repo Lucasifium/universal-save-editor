@@ -17,11 +17,6 @@ rows = [
     ["Blue mana", "/Hero/Blue mana"],
     ["Green mana", "/Hero/Green mana"],
     ["Weapon pieces", "/Hero/Weapon pieces"],
-]
-
-[[sections]]
-title = "Save"
-rows = [
     ["Title", "/Save/Title"],
 ]
 

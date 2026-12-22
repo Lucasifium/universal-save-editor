@@ -2,22 +2,46 @@
 
 use super::*;
 
+/// Testing aid: the tab the next picture is of.
+#[cfg(not(target_os = "android"))]
+pub(super) static SHOT_TAB: std::sync::atomic::AtomicUsize = std::sync::atomic::AtomicUsize::new(0);
+/// Testing aid: how many tabs the open game screen has.
+#[cfg(not(target_os = "android"))]
+pub(super) static SHOT_TABS: std::sync::atomic::AtomicUsize = std::sync::atomic::AtomicUsize::new(1);
+
 /// Testing aid: with SAVE_EDITOR_SHOT=<file.png> set, the window saves a picture of
 /// itself a few seconds after starting and then closes (SAVE_EDITOR_SHOT_AFTER = seconds,
 /// default 4). Works where screen capture doesn't (e.g. while the display is off).
+/// With SAVE_EDITOR_SHOT_ALL set, it goes through every tab of the game screen first and
+/// writes file.0.png, file.1.png and so on.
 #[cfg(not(target_os = "android"))]
 pub(super) fn self_shot(ctx: &egui::Context) {
     use std::sync::atomic::{AtomicBool, Ordering};
     static ASKED: AtomicBool = AtomicBool::new(false);
     let Some(out) = std::env::var_os("SAVE_EDITOR_SHOT") else { return };
+    let next = egui::Id::new("self_shot_next");
+    let ctx_time = ctx.input(|i| i.time);
     for e in ctx.input(|i| i.raw.events.clone()) {
         if let egui::Event::Screenshot { image, .. } = e {
-            let _ = std::fs::write(&out, png(&image));
-            ctx.send_viewport_cmd(egui::ViewportCommand::Close);
+            let n = SHOT_TAB.load(Ordering::SeqCst);
+            if std::env::var_os("SAVE_EDITOR_SHOT_ALL").is_none() {
+                let _ = std::fs::write(&out, png(&image));
+                ctx.send_viewport_cmd(egui::ViewportCommand::Close);
+                continue;
+            }
+            let _ = std::fs::write(Path::new(&out).with_extension(format!("{n}.png")), png(&image));
+            if n + 1 < SHOT_TABS.load(Ordering::SeqCst) {
+                SHOT_TAB.store(n + 1, Ordering::SeqCst);
+                ctx.data_mut(|d| d.insert_temp(next, ctx_time + 1.5));
+                ASKED.store(false, Ordering::SeqCst);
+            } else {
+                ctx.send_viewport_cmd(egui::ViewportCommand::Close);
+            }
         }
     }
     let after: f64 = std::env::var("SAVE_EDITOR_SHOT_AFTER").ok().and_then(|s| s.parse().ok()).unwrap_or(4.0);
-    if ctx.input(|i| i.time) > after && !ASKED.swap(true, Ordering::SeqCst) {
+    let after = ctx.data(|d| d.get_temp::<f64>(next)).unwrap_or(after);
+    if ctx_time > after && !ASKED.swap(true, Ordering::SeqCst) {
         ctx.send_viewport_cmd(egui::ViewportCommand::Screenshot);
     }
     ctx.request_repaint_after(std::time::Duration::from_millis(200));

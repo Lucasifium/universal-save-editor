@@ -61,7 +61,7 @@ pub(super) fn rows(cx: &GameCtx, l: &List) -> Option<Vec<Row>> {
         .filter(|id| !id.is_empty() && seen.insert(id.as_str()))
         .map(|id| Row {
             id: id.clone(),
-            name: name(id).unwrap_or_else(|| id.clone()),
+            name: name(id).unwrap_or_else(|| super::in_words(id)),
             owned: true,
             locked: if !growable {
                 tr("This save can't add or remove entries here.")
@@ -76,7 +76,7 @@ pub(super) fn rows(cx: &GameCtx, l: &List) -> Option<Vec<Row>> {
         .collect();
     if growable {
         for id in free.iter().filter(|id| !seen.contains(**id)) {
-            out.push(Row { id: id.to_string(), name: name(id).unwrap_or_else(|| id.to_string()), owned: false, locked: "" });
+            out.push(Row { id: id.to_string(), name: name(id).unwrap_or_else(|| super::in_words(id)), owned: false, locked: "" });
         }
     }
     let unnamed = |r: &Row| !l.names.iter().any(|(i, _)| *i == r.id);

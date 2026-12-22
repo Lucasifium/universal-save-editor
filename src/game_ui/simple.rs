@@ -5,7 +5,6 @@
 //! Values are found by pointer and simply left out when a save doesn't have them.
 
 use crate::i18n::{tr, tr_any};
-use crate::widgets::ScrollLock;
 use super::{columns, hero, panel, GameCtx};
 use eframe::egui::{self, Color32, Ui};
 use serde_json::Value;
@@ -922,6 +921,8 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         let shown = table_row_name(t, shown);
                         only_keeps(t.only, &[&raw, &shown])
                     }).map(|(r, (key, key_name))| (r, key, key_name)).collect();
+                // A row none of the columns has a value for (a truck's chassis among its guns) is left out.
+                let rows: Vec<(usize, String, String)> = rows.into_iter().filter(|(_, key, _)| t.cols.iter().any(|(_, k)| cx.get(&resolve(cx.root, &cell_path(t_path, key, k))).is_some())).collect();
                 let n = rows.len();
                 if n == 0 {
                     continue;
@@ -945,39 +946,51 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     // A column no row has a value in (a Balatro stake no deck has won at) is left out
                     // rather than shown as an empty heading that widens the table.
                     let used: Vec<usize> = (0..t.cols.len()).filter(|&ci| rows.iter().any(|(_, key, _)| cx.get(&resolve(cx.root, &cell_path(t_path, key, t.cols[ci].1))).is_some())).collect();
-                    egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt(("simple_table_scroll", i, ti)).show_locked(ui, |ui| {
-                        egui::Grid::new(("simple_table", i, ti)).num_columns(used.len() + 1).spacing([8.0, 4.0]).striped(true).show(ui, |ui| {
-                            ui.label("");
-                            // A long (often translated) heading wraps instead of widening its column, so a
-                            // table that fits in English still fits in German or Russian.
-                            for (h, _) in used.iter().map(|&ci| &t.cols[ci]) {
-                                ui.scope(|ui| {
-                                    let text = tr_text(h);
-                                    // It breaks between words only, so the column is never narrower than one word.
-                                    let font = egui::TextStyle::Body.resolve(ui.style());
-                                    let word = ui.fonts(|f| text.split_whitespace().map(|w| f.layout_no_wrap(w.into(), font.clone(), egui::Color32::WHITE).size().x.ceil()).fold(0.0, f32::max));
-                                    ui.set_max_width(HEADING_W.max(word));
-                                    ui.add(egui::Label::new(egui::RichText::new(text).strong()).wrap());
-                                });
-                            }
-                            ui.end_row();
-                            let mixed: Vec<bool> = t
-                                .cols
-                                .iter()
-                                .map(|(_, k)| {
-                                    let nums: Vec<bool> = rows.iter().filter_map(|(_, key, _)| cx.get(&resolve(cx.root, &cell_path(t_path, key, k)))).filter(|v| v.is_number()).map(|v| crate::widgets::steps(&v)).collect();
-                                    nums.iter().any(|&b| b) && nums.iter().any(|&b| !b)
-                                })
-                                .collect();
-                            // A column of drop-downs is as wide as its widest choice, so the column lines up.
-                            let widths: Vec<f32> = t
-                                .cols
-                                .iter()
-                                .map(|(_, k)| {
-                                    let paths: Vec<String> = rows.iter().map(|(_, key, _)| resolve(cx.root, &cell_path(t_path, key, k))).collect();
-                                    cx.choice_width(ui, paths.iter().map(String::as_str)).map_or(64.0, |w| w.max(64.0))
-                                })
-                                .collect();
+                    // Small numbers get −/+ and big ones don't. A column with both gets none, so its
+                    // boxes line up, and neither do its sisters with the same limit (six skills up to 20,000).
+                    let kinds: Vec<(bool, Option<String>)> = t
+                        .cols
+                        .iter()
+                        .map(|(_, k)| {
+                            let paths: Vec<String> = rows.iter().map(|(_, key, _)| resolve(cx.root, &cell_path(t_path, key, k))).collect();
+                            let nums: Vec<bool> = paths.iter().filter_map(|p| cx.get(p)).filter(|v| v.is_number() && !not_set(v)).map(crate::widgets::steps).collect();
+                            let cap = paths.first().and_then(|p| crate::widgets::cap_shown(cx.tree, p)).map(|(_, text)| text);
+                            (nums.iter().any(|&b| b) && nums.iter().any(|&b| !b), cap)
+                        })
+                        .collect();
+                    let mixed: Vec<bool> = kinds.iter().map(|(m, cap)| *m || (cap.is_some() && kinds.iter().any(|(m, c)| *m && c == cap))).collect();
+                    // A column is as wide as its widest value or choice, so its boxes line up.
+                    let widths: Vec<f32> = t
+                        .cols
+                        .iter()
+                        .map(|(_, k)| {
+                            let paths: Vec<String> = rows.iter().map(|(_, key, _)| resolve(cx.root, &cell_path(t_path, key, k))).collect();
+                            let paths = || paths.iter().map(String::as_str).filter(|p| !cx.get(p).is_some_and(not_set));
+                            cx.choice_width(ui, paths()).or_else(|| cx.number_width(ui, paths())).map_or(64.0, |w| w.max(64.0))
+                        })
+                        .collect();
+                    let table = egui::Id::new(("simple_table", i, ti, n));
+                    // A table too wide for the window gives up its −/+ and limits first, which
+                    // mostly brings the last columns into view. The width with them is measured
+                    // while they are drawn, and kept for as long as the window keeps its size.
+                    let room = ui.available_width() - 12.0;
+                    let tight = ui.data(|d| d.get_temp::<f32>(table)).is_some_and(|w| w > room);
+                    // A long (often translated) heading wraps instead of widening its column, so a
+                    // table that fits in English still fits in German or Russian. It breaks between
+                    // words only, so the column is never narrower than one word.
+                    let heads: Vec<(String, f32)> = used
+                        .iter()
+                        .map(|&ci| {
+                            let text = tr_text(t.cols[ci].0);
+                            let font = egui::TextStyle::Body.resolve(ui.style());
+                            let word = ui.fonts(|f| text.split_whitespace().map(|w| f.layout_no_wrap(w.into(), font.clone(), egui::Color32::WHITE).size().x.ceil()).fold(0.0, f32::max));
+                            (text, if tight { 84.0 } else { HEADING_W }.max(word))
+                        })
+                        .collect();
+                    let head_key = format!("simple_table/{i}/{ti}");
+                    let area = crate::widgets::ListBox::show_list(egui::ScrollArea::both(), ui, ("simple_table_scroll", i, ti), 520.0, |ui| {
+                        let grid = egui::Grid::new(("simple_table", i, ti)).num_columns(used.len() + 1).spacing([8.0, 4.0]).striped(true).show(ui, |ui| {
+                            crate::widgets::header_row_wrapped(ui, &head_key, std::iter::once(("", 0.0)).chain(heads.iter().map(|(h, w)| (h.as_str(), *w))));
                             for (r, key, key_name) in rows.iter() {
                                 let (r, raw) = (*r, row_name(cx, key, key_name));
                                 let name = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
@@ -985,7 +998,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                 // A name from the table is shown whole: "S.T.A.R.S. Badge" is no class path.
                                 let short = if t.names.iter().any(|(_, n)| *n == name) { name.clone() } else { short_item_name(&name) };
                                 // The search finds a row by the name it is shown with or by its id.
-                                if !q.is_empty() && !name.to_lowercase().contains(&q) && !raw.to_lowercase().contains(&q) {
+                                if !q.is_empty() && ![&short, &name, &raw].iter().any(|t| t.to_lowercase().contains(&q)) {
                                     continue;
                                 }
                                 if name.is_empty() {
@@ -998,12 +1011,15 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                 }
                                 for (ci, (_, k)) in used.iter().map(|&ci| (ci, &t.cols[ci])) {
                                     let p = resolve(cx.root, &cell_path(t_path, key, k));
-                                    if cx.get(&p).is_some() {
+                                    if cx.get(&p).is_some_and(not_set) && !cx.modified(&p) {
+                                        ui.label(egui::RichText::new("\u{2013}").weak());
+                                    } else if cx.get(&p).is_some() {
                                         let row = if name.is_empty() { format!("#{}", r + 1) } else { short.clone() };
                                         cx.name_value(ui, &p, &format!("{row}, {}", tr_text(t.cols[ci].0)));
-                                        // A column that mixes small and big numbers gets no −/+ at all, so its boxes line up.
-                                        if mixed[ci] {
+                                        if tight {
                                             cx.compact(ui, &p, widths[ci]);
+                                        } else if mixed[ci] {
+                                            crate::widgets::without_steps(|| cx.cell(ui, &p, widths[ci]));
                                         } else {
                                             cx.cell(ui, &p, widths[ci]);
                                         }
@@ -1014,7 +1030,11 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                 ui.end_row();
                             }
                         });
+                        if !tight {
+                            ui.data_mut(|d| d.insert_temp(table, grid.response.rect.width()));
+                        }
                     });
+                    crate::widgets::sticky_headers(ui, &head_key, area.inner_rect);
                 });
             }
         } else {
@@ -1432,8 +1452,12 @@ pub(crate) mod tests {
 
     #[test]
     fn long_class_paths_are_shortened_in_tables() {
-        assert_eq!(short_item_name("/Game/Items/Consumable/BP_Potion_Heal.BP_Potion_Heal_C"), "BP_Potion_Heal");
+        assert_eq!(short_item_name("/Game/Items/Consumable/BP_Potion_Heal.BP_Potion_Heal_C"), "Potion Heal");
+        assert_eq!(short_item_name("ELevelId::Level_0"), "Level 0");
+        assert_eq!(short_item_name("ESwordType::ForcePush"), "Force Push");
         assert_eq!(short_item_name("Potion"), "Potion");
+        assert_eq!(short_item_name("tutorial_BIS"), "Tutorial BIS");
+        assert_eq!(short_item_name("01_02"), "01_02");
         assert_eq!(short_item_name("7.62 x 51mm"), "7.62 x 51mm");
     }
 
@@ -1976,15 +2000,48 @@ pub fn texts() -> Vec<&'static str> {
     out
 }
 
-/// The last part of a long class or asset path: `/Game/x/BP_Item.BP_Item_C` becomes `BP_Item`.
+/// The lowest whole number there is, which a game writes for a score that was never set.
+fn not_set(v: &Value) -> bool {
+    v.as_i64() == Some(i64::from(i32::MIN))
+}
+
+/// The last part of a long class or asset path, in words: `/Game/x/BP_PotionHeal.BP_PotionHeal_C`
+/// becomes `Potion Heal`, and the enum value `ELevelId::Level_0` becomes `Level 0`.
 fn short_item_name(name: &str) -> String {
+    if let Some((kind, value)) = name.rsplit_once("::") {
+        if !value.is_empty() && !kind.contains(' ') {
+            return in_words(value);
+        }
+    }
     // A written name can hold a dot too, such as `7.62 x 51mm`.
     if !name.contains('/') && (!name.contains('.') || name.contains(' ')) {
-        return name.to_string();
+        // "tutorial_BIS" is a code too, only without a path in front. A numbered one ("01_02") reads best as it is.
+        if !name.contains('_') || name.contains(' ') || name.starts_with(|c: char| c.is_ascii_digit()) {
+            return name.to_string();
+        }
+        let words = in_words(name);
+        let mut letters = words.chars();
+        return letters.next().map_or_else(|| name.to_string(), |c| c.to_uppercase().chain(letters).collect());
     }
     let last = name.rsplit('/').next().unwrap_or(name);
     let last = last.split('.').next().unwrap_or(last);
-    if last.is_empty() { name.to_string() } else { last.to_string() }
+    if last.is_empty() { name.to_string() } else { in_words(last) }
+}
+
+/// A code name in words: `BP_PotionHeal` becomes `Potion Heal`.
+fn in_words(code: &str) -> String {
+    let code = code.strip_prefix("BP_").unwrap_or(code);
+    let mut out = String::new();
+    let mut before = ' ';
+    for c in code.chars() {
+        let c = if c == '_' { ' ' } else { c };
+        if c.is_uppercase() && before.is_lowercase() {
+            out.push(' ');
+        }
+        out.push(c);
+        before = c;
+    }
+    out
 }
 
 /// One `choices::Pick`: its caption and a drop-down of the game's names. A number without a name is
