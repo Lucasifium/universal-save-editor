@@ -1,0 +1,25 @@
+name = "Ski-E-O! Ski Resort Tycoon"
+tab = "Resort"
+accent = [100, 170, 210]
+kind = "Unreal Engine save (SkiResortSaveGame)"
+markers = ["/EconomyData/Balance"]
+subtitle = '''*.sav (one file per save, named after it) from %LOCALAPPDATA%\Ski-E-O\SaveGames. Money, ticket price, experience, and the wage of the people you can hire. Close the game first.'''
+tiles = [
+    ["Money", "/EconomyData/Balance"],
+    ["Experience", "/ReputationData/CurrentXP"],
+]
+
+[[sections]]
+title = "Resort"
+rows = [
+    ["Name", "/ResortName"],
+    ["Money", "/EconomyData/Balance"],
+    ["Ticket price", "/EconomyData/TicketPrice"],
+    ["Experience", "/ReputationData/CurrentXP"],
+]
+
+[[tables]]
+title = "People to hire"
+path = "/StaffData/HiringPool"
+name = ["/DisplayName"]
+cols = [["Daily wage", "/DailyWage"], ["Experience", "/XP"]]

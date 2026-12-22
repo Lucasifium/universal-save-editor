@@ -1,0 +1,22 @@
+name = "MotorM4X"
+tab = "Driver"
+accent = [150, 120, 80]
+kind = "XML"
+markers = ["/profile/@profile_stars", "/profile/carstate"]
+subtitle = '''player.xml from Documents\Motorm4x. Money, stars, and the fuel and damage of your cars. Close the game first.'''
+tiles = [
+    ["Money", "/profile/@money"],
+    ["Stars", "/profile/@profile_stars"],
+]
+
+[[sections]]
+title = "Driver"
+rows = [
+    ["Money", "/profile/@money"],
+    ["Stars", "/profile/@profile_stars"],
+]
+
+[[tables]]
+title = "Cars"
+path = "/profile/carstate"
+cols = [["Fuel in canisters", "/@fuel_in_canisters"], ["Damage", "/@current_damage_ratio"], ["Price", "/@current_price"]]
