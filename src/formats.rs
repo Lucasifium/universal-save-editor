@@ -298,6 +298,8 @@ pub enum Layer {
     FalloutShelter,
     /// Axiom Verge (Steam) saves: AES-128-CBC XML with the game's fixed key.
     AxiomVerge,
+    /// This War of Mine: a zlib stream with a CRC-32; the bytes in front of it.
+    ThisWarOfMine([u8; 12]),
     /// Split Fiction `SaveData.Split`: text flags and counters shown as booleans and numbers.
     SplitFiction(Arc<fmt::splitfiction::Layout>),
     /// Potion Craft `.pcsave`: base64 lines of XORed JSON, one JSON array.
@@ -601,6 +603,7 @@ impl Layer {
             Layer::HollowKnight => "Hollow Knight encryption".into(),
             Layer::FalloutShelter => "Fallout Shelter save encryption".into(),
             Layer::AxiomVerge => "Axiom Verge save encryption".into(),
+            Layer::ThisWarOfMine(_) => "This War of Mine save (zlib, CRC-32)".into(),
             Layer::SplitFiction(_) => "Split Fiction save (flags and counters as text)".into(),
             Layer::PotionCraft => "Potion Craft save encryption".into(),
             Layer::Wreckfest => "Wreckfest block compression".into(),
@@ -1178,6 +1181,8 @@ fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     }
     let chosen = match ctx.opts.zip_entry.as_ref().filter(|n| names.contains(n)) {
         Some(n) => n.clone(),
+        // Pillars of Eternity II has hundreds of maps beside the party's entry.
+        None if names.iter().any(|n| n == fmt::pillars2::ENTRY) && names.iter().any(|n| n == "gameglobalobjects.lvl") => fmt::pillars2::ENTRY.to_string(),
         // Star Wars: Zero Company keeps the campaign in one entry among several Unreal ones.
         None if names.iter().any(|n| n == fmt::zero_company::ENTRY) && fmt::zero_company::BESIDE.iter().all(|b| names.iter().any(|n| n == b)) => fmt::zero_company::ENTRY.to_string(),
         None => {
@@ -1656,6 +1661,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::HollowKnight => fmt::crypto::hollow_knight_encrypt(&data),
         Layer::FalloutShelter => fmt::crypto::fallout_shelter_encrypt(&data),
         Layer::AxiomVerge => fmt::crypto::axiom_verge_encrypt(&data),
+        Layer::ThisWarOfMine(head) => fmt::twom::pack(head, &data)?,
         Layer::SplitFiction(layout) => fmt::splitfiction::pack(&data, layout)?,
         Layer::PotionCraft => fmt::potion::pack(&data)?,
         Layer::Wreckfest => fmt::wreckfest::pack(&data)?,
@@ -2840,6 +2846,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(plain) = fmt::crypto::axiom_verge_decrypt(data) {
         return Some((Layer::AxiomVerge, plain));
+    }
+    if let Some((head, plain)) = fmt::twom::open(data) {
+        return Some((Layer::ThisWarOfMine(head), plain));
     }
     if let Some((password, iv, plain)) = fmt::crypto::es3_decrypt_any(data, ctx.opts.password.as_deref(), es3_plain) {
         return Some((Layer::Es3 { password, iv }, plain));
