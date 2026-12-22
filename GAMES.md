@@ -764,7 +764,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
-| Yakuza 0 | *Kiryu & Majima*: both characters' money (up to ¥10 trillion) and CP, the uncollected real estate and cabaret takings, and the difficulty. |
+| Yakuza 0 | *Kiryu & Majima*: both characters' money (up to ¥10 trillion) and CP, the uncollected real estate and cabaret takings, and the difficulty. Add items, weapons, gear, fishing rods, darts and pocket circuit parts for either of them, fill up the workshop's crafting materials, and raise your hostesses' experience. |
 | Yakuza 3 Remastered | *Kiryu*: money, the hostess club's money and his experience. |
 | Yakuza 4 Remastered | *Akiyama, Saejima, Tanimura & Kiryu*: each one's money, experience and skill orbs, plus the eco points. |
 | Yakuza 5 Remastered | *Kiryu, Saejima, Akiyama, Shinada & Haruka*: each one's money, experience and skill orbs. |

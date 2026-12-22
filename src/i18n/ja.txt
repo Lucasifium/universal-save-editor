@@ -30861,9 +30861,6 @@ Some abilities grow stronger with these totals, such as Frog Drop with frogs cau
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = ギル、アビリティポイント、メダル、各キャラクターの未精算の経験値（休憩で消費）、アイテムの数量。レベル、HP、ステータスは表示されますが、ゲームが経験値から計算します。
 
-Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
-= 龍が如くの桐生と真島のお金と CP、不動産とキャバクラ事業で待機している売上、難易度。
-
 Kiryu's money and the experience he hasn't spent yet.
 = 桐生のお金と、まだ使っていない経験値。
 
@@ -40891,6 +40888,45 @@ Magic and abilities
 
 Learn all magic
 = 魔法をすべて習得
+
+Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
+= 桐生と真島の所持金、CP、アイテム、武器、防具、ポケサーのパーツ、素材、キャスト、事業の売上、難易度。
+
+How many are in the item box, which you can open at a phone booth. Set a number for something you don't have to add it.
+= 電話ボックスで開けるアイテムボックスに入っている数です。持っていないものに数を入れると追加されます。
+
+What you add goes into the item box. The ones you already have can't be taken away here.
+= 追加したものはアイテムボックスに入ります。すでに持っているものをここで減らすことはできません。
+
+Majima's materials for the weapon workshop.
+= 真島が持つ、武器工房用の素材です。
+
+Experience of the hostesses at Majima's cabaret club. The platinum hostesses reach level 40 at 1,800,000, the others level 30 at 800,000. Only the ones you have hired are listed.
+= 真島のキャバクラのキャストの経験値です。プラチナのキャストは1,800,000でレベル40、ほかは800,000でレベル30になります。雇ったキャストだけが表示されます。
+
+Raises every material for the weapon workshop to 999, the most Majima keeps of each, and adds the ones he doesn't have.
+= 武器工房の素材をすべて、真島が持てる最大の999個にし、持っていないものも追加します。
+
+Get all weapons
+= すべての武器を入手
+
+Get all gear
+= すべての装備を入手
+
+Get all rods and darts
+= 釣り竿とダーツをすべて入手
+
+Get all parts
+= すべてのパーツを入手
+
+Fishing rods and darts
+= 釣り竿とダーツ
+
+Pocket circuit
+= ポケットサーキット
+
+Hostesses
+= キャスト
 
 Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
 = ギル、アイテム、パーティの記録、各キャラクターのレベル、経験値、HP/MP、基本ステータス、アビリティ（ファイル内のすべてのセーブゲーム分）。ロード画面は独自のサマリーを保持しており、ゲームで次に保存したときに更新されます。

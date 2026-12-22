@@ -30866,9 +30866,6 @@ Some abilities grow stronger with these totals, such as Frog Drop with frogs cau
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = Гил, очки способностей, медали, опыт каждого персонажа, ожидающий зачисления (потратьте его, отдохнув), и количество предметов. Уровни, HP и характеристики показаны; игра вычисляет их из опыта.
 
-Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
-= Деньги и CP Кирю и Мадзимы, выручка, ожидающая в недвижимости и кабаре-бизнесе, и сложность.
-
 Kiryu's money and the experience he hasn't spent yet.
 = Деньги Кирю и опыт, который он ещё не потратил.
 
@@ -40901,6 +40898,45 @@ Magic and abilities
 
 Learn all magic
 = Выучить всю магию
+
+Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
+= Деньги, CP, предметы, оружие и снаряжение Кирю и Мадзимы, детали Pocket Circuit, материалы для изготовления, хостес, выручка предприятий и сложность.
+
+How many are in the item box, which you can open at a phone booth. Set a number for something you don't have to add it.
+= Сколько штук лежит в ящике для предметов, который открывается в телефонной будке. Укажите число для того, чего у вас нет, чтобы добавить это.
+
+What you add goes into the item box. The ones you already have can't be taken away here.
+= Добавленное попадёт в ящик для предметов. То, что у вас уже есть, убрать здесь нельзя.
+
+Majima's materials for the weapon workshop.
+= Материалы Мадзимы для оружейной мастерской.
+
+Experience of the hostesses at Majima's cabaret club. The platinum hostesses reach level 40 at 1,800,000, the others level 30 at 800,000. Only the ones you have hired are listed.
+= Опыт хостес в кабаре-клубе Мадзимы. Платиновые достигают 40-го уровня при 1 800 000, остальные 30-го при 800 000. Показаны только нанятые.
+
+Raises every material for the weapon workshop to 999, the most Majima keeps of each, and adds the ones he doesn't have.
+= Поднимает каждый материал для оружейной мастерской до 999, максимума для Мадзимы, и добавляет недостающие.
+
+Get all weapons
+= Получить всё оружие
+
+Get all gear
+= Получить всё снаряжение
+
+Get all rods and darts
+= Получить все удочки и дротики
+
+Get all parts
+= Получить все детали
+
+Fishing rods and darts
+= Удочки и дротики
+
+Pocket circuit
+= Pocket Circuit
+
+Hostesses
+= Хостес
 
 Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
 = Гил, предметы, рекорды отряда, а также уровень, опыт, HP/MP, базовые характеристики и способности каждого персонажа для всех сохранённых игр в файле. Экран загрузки хранит собственную сводку, которая обновится при следующем сохранении в игре.

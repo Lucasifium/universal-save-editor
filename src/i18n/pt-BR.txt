@@ -30875,9 +30875,6 @@ Some abilities grow stronger with these totals, such as Frog Drop with frogs cau
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = Gil, pontos de habilidade, medalhas, a experiência de cada personagem esperando para ser acumulada (gaste-a descansando) e quantidades de itens. Níveis, HP e atributos são mostrados; o jogo os calcula a partir da experiência.
 
-Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
-= Dinheiro e CP de Kiryu e Majima, a féria esperando nos negócios imobiliários e de cabaré, e a dificuldade.
-
 Kiryu's money and the experience he hasn't spent yet.
 = Dinheiro de Kiryu e a experiência que ele ainda não gastou.
 
@@ -40903,6 +40900,45 @@ Magic and abilities
 
 Learn all magic
 = Aprender todas as magias
+
+Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
+= Dinheiro, CP, itens, armas e equipamento de Kiryu e Majima, peças do Pocket Circuit, materiais de criação, hostesses, ganhos dos negócios e a dificuldade.
+
+How many are in the item box, which you can open at a phone booth. Set a number for something you don't have to add it.
+= Quantos há na caixa de itens, que você abre em uma cabine telefônica. Defina um número para algo que você não tem para adicioná-lo.
+
+What you add goes into the item box. The ones you already have can't be taken away here.
+= O que você adicionar vai para a caixa de itens. O que você já tem não pode ser removido aqui.
+
+Majima's materials for the weapon workshop.
+= Os materiais de Majima para a oficina de armas.
+
+Experience of the hostesses at Majima's cabaret club. The platinum hostesses reach level 40 at 1,800,000, the others level 30 at 800,000. Only the ones you have hired are listed.
+= Experiência das hostesses do clube de cabaré de Majima. As de platina chegam ao nível 40 com 1.800.000, as outras ao nível 30 com 800.000. Só aparecem as que você contratou.
+
+Raises every material for the weapon workshop to 999, the most Majima keeps of each, and adds the ones he doesn't have.
+= Aumenta todos os materiais da oficina de armas para 999, o máximo que Majima guarda de cada um, e adiciona os que ele não tem.
+
+Get all weapons
+= Obter todas as armas
+
+Get all gear
+= Obter todo o equipamento
+
+Get all rods and darts
+= Obter todas as varas e dardos
+
+Get all parts
+= Obter todas as peças
+
+Fishing rods and darts
+= Varas de pesca e dardos
+
+Pocket circuit
+= Pocket Circuit
+
+Hostesses
+= Hostesses
 
 Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
 = Gil, itens, recordes do grupo e o nível, experiência, HP/MP, atributos base e habilidades de cada personagem, para cada jogo salvo no arquivo. A tela de carregar mantém seu próprio resumo, que é atualizado na próxima vez que você salvar no jogo.

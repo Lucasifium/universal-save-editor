@@ -479,6 +479,7 @@ pub mod lotd;
 pub mod cairn;
 pub mod rgg;
 pub mod yakuza0;
+pub mod yakuza0_items;
 pub mod kiwami;
 pub mod yakuza7_items;
 pub mod yakuza_old;
