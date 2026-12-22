@@ -262,6 +262,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("King Arthur: Knight's Tale", "strategy"),
     ("Kingdom Come: Deliverance", "rpg"),
     ("Kingdom Come: Deliverance II", "rpg"),
+    ("Kingdom Hearts Birth by Sleep Final Mix (1.5+2.5 ReMIX, PC)", "rpg"),
     ("Kingdom Hearts Final Mix (1.5+2.5 ReMIX, PC)", "rpg"),
     ("Kingdom Hearts II Final Mix (1.5+2.5 ReMIX, PC)", "rpg"),
     ("Kingdom Hearts III", "rpg"),
