@@ -155,13 +155,46 @@ fn villages(ui: &mut Ui, cx: &mut GameCtx) {
     });
 }
 
-/// What to call the creature: its name, or its kind and number.
+/// What to call the creature: its name, or its kind, with its number to tell namesakes apart.
 fn creature(c: &Value) -> String {
-    let text = |k: &str| c.get(k).and_then(Value::as_str).unwrap_or_default();
-    match text("name") {
-        "" => format!("{} ({})", words(text("asset_id").trim_start_matches("unit_")), text("id")),
-        n => n.to_string(),
+    let text = |k: &str| c.get(k).and_then(Value::as_str).filter(|t| !t.is_empty());
+    let name = text("name").map_or_else(|| words(text("asset_id").unwrap_or_default().trim_start_matches("unit_")), String::from);
+    match c.get("id") {
+        Some(Value::String(id)) => format!("{name} ({id})"),
+        Some(Value::Number(id)) => format!("{name} ({id})"),
+        _ => name,
     }
+}
+
+/// Every creature A to Z: what it is called and where it stands in the save.
+#[derive(Default)]
+struct Creatures {
+    shown: Vec<String>,
+    at: Vec<usize>,
+}
+
+impl Creatures {
+    fn new(all: &[Value]) -> Creatures {
+        let mut names: Vec<(String, usize)> = all.iter().enumerate().map(|(i, c)| (creature(c), i)).collect();
+        names.sort_by_cached_key(|n| n.0.to_lowercase());
+        let (shown, at) = names.into_iter().unzip();
+        Creatures { shown, at }
+    }
+}
+
+/// The creatures, listed again only when the save has changed: a map can hold thousands.
+fn creatures(ui: &Ui, all: &[Value]) -> std::sync::Arc<Creatures> {
+    type Kept = (u64, std::sync::Arc<Creatures>);
+    let key = egui::Id::new("wb_creatures");
+    let version: Option<u64> = ui.data(|d| d.get_temp(egui::Id::new(super::DATA_VERSION)));
+    if let Some(k) = ui.data(|d| d.get_temp::<Kept>(key)).filter(|k| Some(k.0) == version) {
+        return k.1;
+    }
+    let list = std::sync::Arc::new(Creatures::new(all));
+    if let Some(v) = version {
+        ui.data_mut(|d| d.insert_temp::<Kept>(key, (v, list.clone())));
+    }
+    list
 }
 
 fn traits(ui: &mut Ui, cx: &mut GameCtx) {
@@ -169,16 +202,14 @@ fn traits(ui: &mut Ui, cx: &mut GameCtx) {
     let known = cx.int("/saveVersion").is_some_and(|v| v <= TRAITS_UP_TO);
     let mut change = None;
     panel(ui, tr("Traits"), |ui| {
-        let mut names: Vec<(String, usize)> = all.iter().enumerate().map(|(i, c)| (creature(c), i)).collect();
-        names.sort_by(|a, b| super::simple::natural_cmp(&a.0, &b.0));
+        let names = creatures(ui, all);
         let key = ui.make_persistent_id("wb_creature");
-        let mut now = ui.data(|d| d.get_temp::<usize>(key)).filter(|&n| n < all.len()).unwrap_or(names[0].1);
-        let shown: Vec<String> = names.iter().map(|n| n.0.clone()).collect();
+        let mut now = ui.data(|d| d.get_temp::<usize>(key)).filter(|&n| n < all.len()).unwrap_or(names.at[0]);
         ui.horizontal(|ui| {
             ui.label(tr("Creature"));
-            if let Some(Value::String(pick)) = crate::widgets::choice_editor_named(ui, "wb_creature", &creature(&all[now]), &shown, 240.0, tr("Creature")) {
-                if let Some(n) = names.iter().find(|n| n.0 == pick) {
-                    now = n.1;
+            if let Some(Value::String(pick)) = crate::widgets::choice_editor_named(ui, "wb_creature", &creature(&all[now]), &names.shown, 240.0, tr("Creature")) {
+                if let Some(n) = names.shown.iter().position(|n| *n == pick) {
+                    now = names.at[n];
                     ui.data_mut(|d| d.insert_temp(key, now));
                 }
             }
@@ -214,7 +245,15 @@ fn traits(ui: &mut Ui, cx: &mut GameCtx) {
             if next.len() == had.len() && next.iter().all(|t| had.contains(t)) {
                 next = had.clone();
             }
-            change = Some(if all[now].get("traits").is_some() {
+            let before = cx.baseline.pointer(&base);
+            change = Some(if next.is_empty() && before.is_some_and(|b| b.get("traits").is_none()) {
+                // As it was: no list at all.
+                let mut c = all[now].clone();
+                if let Some(m) = c.as_object_mut() {
+                    m.shift_remove("traits");
+                }
+                (base, c)
+            } else if all[now].get("traits").is_some() {
                 (format!("{base}/traits"), json!(next))
             } else {
                 let mut c = all[now].clone();
@@ -250,8 +289,11 @@ mod tests {
     }
 
     #[test]
-    fn creatures_without_a_name_go_by_their_kind() {
-        assert_eq!(creature(&json!({"name": "Eba", "id": "u_1"})), "Eba");
+    fn creatures_can_be_told_apart() {
+        assert_eq!(creature(&json!({"name": "Eba", "id": "u_1"})), "Eba (u_1)");
+        assert_eq!(creature(&json!({"asset_id": "sheep", "id": 7})), "Sheep (7)");
+        let two = Creatures::new(&[json!({"name": "Eba", "id": "u_2"}), json!({"name": "Eba", "id": "u_1"})]);
+        assert_eq!((two.shown, two.at), (vec!["Eba (u_1)".to_string(), "Eba (u_2)".to_string()], vec![1, 0]));
         assert_eq!(creature(&json!({"asset_id": "unit_human", "id": "u_1"})), "Human (u_1)");
     }
 }

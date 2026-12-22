@@ -3150,7 +3150,7 @@ Weapon control
 World laws
 = 世界法则
 
-A map.wbox from AppData\\\\LocalLow\\\\mkarpenko\\\\WorldBox\\\\saves\\\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger, ruler stats and traits, the world laws and ages, and what every village has stored.
+A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger, ruler stats and traits, the world laws and ages, and what every village has stored.
 = AppData\LocalLow\mkarpenko\WorldBox\saves\saveN 中的 map.wbox（zlib 压缩的 JSON，解压后再压缩）。每个单位的等级、经验、生命、饥饿、统治属性和特质，世界法则和时代，以及每个村庄的储备。
 
 Game screen: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare) and traits, the world laws and ages, and every village's stored resources. The map.wbox is unpacked and packed again on save
@@ -3165,10 +3165,10 @@ Game screens: scrap, fuel, missiles, drone parts and hull, the reactor and the l
 SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 copper = 1 silver, 100 silver = 1 gold). Items are shown by their game id. Close the game first.
 = SaveFile-<日>-<月>-<年>-<时间>.save。金钱以铜币计（100 铜 = 1 银，100 银 = 1 金）。物品以游戏内编号显示。请先关闭游戏。
 
-ae_prof.sav from Documents\\\\My Games\\\\FasterThanLight: the ships and layouts you have unlocked, your lifetime statistics and the crew records. A ship's second layout (Type B) opens with two of its achievements, which are added to the profile. Close the game first.
+ae_prof.sav from Documents\\My Games\\FasterThanLight: the ships and layouts you have unlocked, your lifetime statistics and the crew records. A ship's second layout (Type B) opens with two of its achievements, which are added to the profile. Close the game first.
 = Documents\My Games\FasterThanLight 中的 ae_prof.sav：已解锁的飞船和布局、累计统计和船员记录。飞船的第二种布局（B 型）需要该船的两项成就，这些成就会加入档案。请先关闭游戏。
 
-continue.sav from Documents\\\\My Games\\\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, the reactor and systems, and each crew member's health, skills and records. A system can't go below the bars it has switched on. Close the game first.
+continue.sav from Documents\\My Games\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, the reactor and systems, and each crew member's health, skills and records. A system can't go below the bars it has switched on. Close the game first.
 = Documents\My Games\FasterThanLight 中的 continue.sav（进行中的一局）。飞船的废料、燃料、导弹、无人机零件和船体，本局的难度、星区和各项计数，反应堆和各系统，以及每名船员的生命、技能和记录。系统等级不能低于已启用的格数。请先关闭游戏。
 
 # src/game_ui/src/game_ui/space.rs, spire2.rs, workshop.rs

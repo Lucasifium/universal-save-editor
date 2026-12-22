@@ -3150,7 +3150,7 @@ Weapon control
 World laws
 = Leggi del mondo
 
-A map.wbox from AppData\\\\LocalLow\\\\mkarpenko\\\\WorldBox\\\\saves\\\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger, ruler stats and traits, the world laws and ages, and what every village has stored.
+A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger, ruler stats and traits, the world laws and ages, and what every village has stored.
 = Un map.wbox da AppData\LocalLow\mkarpenko\WorldBox\saves\saveN (JSON compresso con zlib, decompresso e ricompresso). Livello, esperienza, salute, fame, statistiche da sovrano e tratti di ogni unità, le leggi e le ere del mondo e le scorte di ogni villaggio.
 
 Game screen: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare) and traits, the world laws and ages, and every village's stored resources. The map.wbox is unpacked and packed again on save
@@ -3165,10 +3165,10 @@ Game screens: scrap, fuel, missiles, drone parts and hull, the reactor and the l
 SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 copper = 1 silver, 100 silver = 1 gold). Items are shown by their game id. Close the game first.
 = SaveFile-<giorno>-<mese>-<anno>-<ora>.save. Il denaro è contato in rame (100 rame = 1 argento, 100 argento = 1 oro). Gli oggetti sono mostrati con il loro numero nel gioco. Chiudi prima il gioco.
 
-ae_prof.sav from Documents\\\\My Games\\\\FasterThanLight: the ships and layouts you have unlocked, your lifetime statistics and the crew records. A ship's second layout (Type B) opens with two of its achievements, which are added to the profile. Close the game first.
+ae_prof.sav from Documents\\My Games\\FasterThanLight: the ships and layouts you have unlocked, your lifetime statistics and the crew records. A ship's second layout (Type B) opens with two of its achievements, which are added to the profile. Close the game first.
 = ae_prof.sav da Documenti\My Games\FasterThanLight: le navi e le varianti sbloccate, le statistiche complessive e i record dell'equipaggio. La seconda variante di una nave (Tipo B) si apre con due dei suoi obiettivi, che vengono aggiunti al profilo. Chiudi prima il gioco.
 
-continue.sav from Documents\\\\My Games\\\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, the reactor and systems, and each crew member's health, skills and records. A system can't go below the bars it has switched on. Close the game first.
+continue.sav from Documents\\My Games\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, the reactor and systems, and each crew member's health, skills and records. A system can't go below the bars it has switched on. Close the game first.
 = continue.sav da Documenti\My Games\FasterThanLight (la partita in corso). Rottami, carburante, missili, parti di drone e scafo della tua nave, difficoltà, settore e contatori della partita, il reattore e i sistemi, e salute, abilità e record di ogni membro dell'equipaggio. Un sistema non può scendere sotto le barre accese. Chiudi prima il gioco.
 
 # src/game_ui/src/game_ui/space.rs, spire2.rs, workshop.rs

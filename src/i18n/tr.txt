@@ -3150,7 +3150,7 @@ Weapon control
 World laws
 = Dünya yasaları
 
-A map.wbox from AppData\\\\LocalLow\\\\mkarpenko\\\\WorldBox\\\\saves\\\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger, ruler stats and traits, the world laws and ages, and what every village has stored.
+A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger, ruler stats and traits, the world laws and ages, and what every village has stored.
 = AppData\LocalLow\mkarpenko\WorldBox\saves\saveN içindeki map.wbox (zlib ile sıkıştırılmış JSON, açılıp yeniden sıkıştırılır). Her birimin seviyesi, deneyimi, sağlığı, açlığı, yöneticilik nitelikleri ve özellikleri, dünya yasaları ve çağları ile her köyün deposundakiler.
 
 Game screen: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare) and traits, the world laws and ages, and every village's stored resources. The map.wbox is unpacked and packed again on save
@@ -3165,10 +3165,10 @@ Game screens: scrap, fuel, missiles, drone parts and hull, the reactor and the l
 SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 copper = 1 silver, 100 silver = 1 gold). Items are shown by their game id. Close the game first.
 = SaveFile-<gün>-<ay>-<yıl>-<saat>.save. Para bakır olarak sayılır (100 bakır = 1 gümüş, 100 gümüş = 1 altın). Eşyalar oyundaki numaralarıyla gösterilir. Önce oyunu kapat.
 
-ae_prof.sav from Documents\\\\My Games\\\\FasterThanLight: the ships and layouts you have unlocked, your lifetime statistics and the crew records. A ship's second layout (Type B) opens with two of its achievements, which are added to the profile. Close the game first.
+ae_prof.sav from Documents\\My Games\\FasterThanLight: the ships and layouts you have unlocked, your lifetime statistics and the crew records. A ship's second layout (Type B) opens with two of its achievements, which are added to the profile. Close the game first.
 = Belgeler\My Games\FasterThanLight içindeki ae_prof.sav: açtığın gemiler ve düzenleri, toplam istatistiklerin ve mürettebat rekorları. Bir geminin ikinci düzeni (B Tipi) iki başarımıyla açılır ve bunlar profile eklenir. Önce oyunu kapat.
 
-continue.sav from Documents\\\\My Games\\\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, the reactor and systems, and each crew member's health, skills and records. A system can't go below the bars it has switched on. Close the game first.
+continue.sav from Documents\\My Games\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, the reactor and systems, and each crew member's health, skills and records. A system can't go below the bars it has switched on. Close the game first.
 = Belgeler\My Games\FasterThanLight içindeki continue.sav (süren tur). Geminin hurdası, yakıtı, füzeleri, drone parçaları ve gövdesi, turun zorluğu, sektörü ve sayaçları, reaktör ve sistemler ile her mürettebat üyesinin sağlığı, becerileri ve rekorları. Bir sistem, açık olan çubuk sayısının altına inemez. Önce oyunu kapat.
 
 # src/game_ui/src/game_ui/space.rs, spire2.rs, workshop.rs

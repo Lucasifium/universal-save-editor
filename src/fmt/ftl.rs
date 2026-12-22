@@ -97,13 +97,14 @@ fn power(r: &mut R) -> Option<Power> {
         r.i32()?; // hack level
         r.flag()?;
         r.skip(3)?; // limits set by events
-        if !(1..=20).contains(&level) || !(0..=level).contains(&on) || !(0..=level).contains(&broken) {
+        // A level the game doesn't sell means a mod's extra rooms have shifted the list.
+        if !(1..=most).contains(&level) || !(0..=level).contains(&on) || !(0..=level).contains(&broken) {
             return None;
         }
         if draws {
             used += (on - battery).max(0);
         }
-        found.push((name, at, (on + broken).clamp(1, level), most.max(level)));
+        found.push((name, at, (on + broken).clamp(1, level), most));
     }
     (0..=99).contains(&bars).then_some((reactor, used.min(bars), found))
 }

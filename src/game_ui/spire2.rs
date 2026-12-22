@@ -197,20 +197,35 @@ fn relics(ui: &mut Ui, cx: &mut GameCtx, me: &str) {
         ui.weak(tr("What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs."));
     });
     if let Some(l) = next {
-        // What you hold can't turn up again in chests and shops.
         for bag in [format!("{me}/relic_grab_bag/relic_id_lists"), "/shared_relic_grab_bag/relic_id_lists".to_string()] {
             let kinds: Vec<String> = cx.get(&bag).and_then(Value::as_object).map(|m| m.keys().cloned().collect()).unwrap_or_default();
             for k in kinds {
                 let p = format!("{bag}/{k}");
                 let Some(ids) = list(cx, &p) else { continue };
-                let left: Vec<Value> = ids.iter().filter(|i| !l.iter().any(|r| !owned.contains(r) && Some(id_of(r)) == i.as_str())).cloned().collect();
-                if left.len() != ids.len() {
-                    cx.set(&p, Value::Array(left));
+                let before = cx.baseline.pointer(&p).and_then(Value::as_array).cloned().unwrap_or_default();
+                let next = with_bag(&ids, &before, &owned, &l);
+                if next != ids {
+                    cx.set(&p, Value::Array(next));
                 }
             }
         }
         cx.set(&at, Value::Array(l));
     }
+}
+
+/// `bag` once the relics held went from `owned` to `held`: what was picked up can't turn up
+/// again, and what was put down goes back to where the file (`before`) had it.
+fn with_bag(bag: &[Value], before: &[Value], owned: &[Value], held: &[Value]) -> Vec<Value> {
+    let has = |l: &[Value], id: &Value| l.iter().any(|r| Some(id_of(r)) == id.as_str());
+    let mut out: Vec<Value> = bag.iter().filter(|i| has(owned, i) || !has(held, i)).cloned().collect();
+    for (n, id) in before.iter().enumerate() {
+        if has(owned, id) && !has(held, id) && !out.contains(id) {
+            // Behind the nearest one that stood before it in the file.
+            let at = before[..n].iter().rev().find_map(|p| out.iter().position(|o| o == p)).map_or(0, |p| p + 1);
+            out.insert(at, id.clone());
+        }
+    }
+    out
 }
 
 /// The potions with `id` (none: empty) in `slot`, in the order of the slots.
@@ -262,6 +277,18 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn relics_leave_the_bags_and_come_back() {
+        let ids = |l: &[&str]| l.iter().map(|i| json!(i)).collect::<Vec<_>>();
+        let held = |l: &[&str]| l.iter().map(|i| json!({"id": i})).collect::<Vec<_>>();
+        let file = ids(&["a", "b", "c"]);
+        let less = with_bag(&file, &file, &held(&["x"]), &held(&["x", "b"]));
+        assert_eq!(less, ids(&["a", "c"]));
+        assert_eq!(with_bag(&less, &file, &held(&["x", "b"]), &held(&["x"])), file);
+        // One relic for another.
+        assert_eq!(with_bag(&less, &file, &held(&["x", "b"]), &held(&["x", "a"])), ids(&["b", "c"]));
+    }
 
     #[test]
     fn upgrades_come_and_go_and_leave_the_card_as_it_was() {
