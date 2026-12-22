@@ -1,0 +1,110 @@
+name = "Tomb Raider I-III Remastered"
+tab = "Lara"
+accent = [170, 130, 70]
+kind = "Tomb Raider I-III Remastered save"
+markers = []
+subtitle = '''savegame.dat from the numbered folder in %APPDATA%\TRX. Every save is a row, named by its number and level. Guns and ammo can be changed once Lara carries a gun with ammo besides the pistols. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Tomb Raider I: supplies"
+path = "/Tomb Raider I/Supplies"
+cols = [
+    ["Small medipacks", "/Small medipacks"],
+    ["Large medipacks", "/Large medipacks"],
+    ["New Game+", "/New Game+"],
+    ["Time", "/Time"],
+    ["Kills", "/Kills"],
+]
+
+[[tables]]
+title = "Tomb Raider I: guns"
+path = "/Tomb Raider I/Guns"
+cols = [
+    ["Magnums", "/Magnums"],
+    ["Uzis", "/Uzis"],
+    ["Shotgun", "/Shotgun"],
+]
+
+[[tables]]
+title = "Tomb Raider I: ammo"
+path = "/Tomb Raider I/Ammo"
+cols = [
+    ["Magnums", "/Magnums"],
+    ["Uzis", "/Uzis"],
+    ["Shotgun", "/Shotgun"],
+]
+
+[[tables]]
+title = "Tomb Raider II: supplies"
+path = "/Tomb Raider II/Supplies"
+cols = [
+    ["Small medipacks", "/Small medipacks"],
+    ["Large medipacks", "/Large medipacks"],
+    ["Flares", "/Flares"],
+    ["New Game+", "/New Game+"],
+    ["Time", "/Time"],
+    ["Kills", "/Kills"],
+]
+
+[[tables]]
+title = "Tomb Raider II: guns"
+path = "/Tomb Raider II/Guns"
+cols = [
+    ["Automatic pistols", "/Automatic pistols"],
+    ["Uzis", "/Uzis"],
+    ["Shotgun", "/Shotgun"],
+    ["M16", "/M16"],
+    ["Grenade launcher", "/Grenade launcher"],
+    ["Harpoon gun", "/Harpoon gun"],
+]
+
+[[tables]]
+title = "Tomb Raider II: ammo"
+path = "/Tomb Raider II/Ammo"
+cols = [
+    ["Automatic pistols", "/Automatic pistols"],
+    ["Uzis", "/Uzis"],
+    ["Shotgun", "/Shotgun"],
+    ["M16", "/M16"],
+    ["Grenade launcher", "/Grenade launcher"],
+    ["Harpoon gun", "/Harpoon gun"],
+]
+
+[[tables]]
+title = "Tomb Raider III: supplies"
+path = "/Tomb Raider III/Supplies"
+cols = [
+    ["Small medipacks", "/Small medipacks"],
+    ["Large medipacks", "/Large medipacks"],
+    ["Flares", "/Flares"],
+    ["New Game+", "/New Game+"],
+    ["Time", "/Time"],
+    ["Kills", "/Kills"],
+]
+
+[[tables]]
+title = "Tomb Raider III: guns"
+path = "/Tomb Raider III/Guns"
+cols = [
+    ["Desert Eagle", "/Desert Eagle"],
+    ["Uzis", "/Uzis"],
+    ["Shotgun", "/Shotgun"],
+    ["MP5", "/MP5"],
+    ["Rocket launcher", "/Rocket launcher"],
+    ["Harpoon gun", "/Harpoon gun"],
+    ["Grenade launcher", "/Grenade launcher"],
+]
+
+[[tables]]
+title = "Tomb Raider III: ammo"
+path = "/Tomb Raider III/Ammo"
+cols = [
+    ["Desert Eagle", "/Desert Eagle"],
+    ["Uzis", "/Uzis"],
+    ["Shotgun", "/Shotgun"],
+    ["MP5", "/MP5"],
+    ["Rocket launcher", "/Rocket launcher"],
+    ["Harpoon gun", "/Harpoon gun"],
+    ["Grenade launcher", "/Grenade launcher"],
+]

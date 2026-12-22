@@ -1,0 +1,32 @@
+name = "Silverfall"
+tab = "Character"
+accent = [90, 110, 130]
+kind = "Silverfall character"
+markers = ["/Character/Attribute points to spend"]
+subtitle = '''A character's .plr file, in the save folder of the game. Gold, points to spend, attributes and experience. Close the game first.'''
+tiles = [
+    ["Level", "/Character/Level"],
+    ["Gold", "/Character/Gold"],
+    ["Skill points to spend", "/Character/Skill points to spend"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Gold", "/Character/Gold"],
+    ["Level", "/Character/Level"],
+    ["Experience", "/Character/Experience"],
+    ["Experience for the next level", "/Character/Experience for the next level"],
+    ["Power", "/Character/Power"],
+    ["Skill points to spend", "/Character/Skill points to spend"],
+    ["Attribute points to spend", "/Character/Attribute points to spend"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Character/Strength"],
+    ["Agility", "/Character/Agility"],
+    ["Constitution", "/Character/Constitution"],
+    ["Intelligence", "/Character/Intelligence"],
+]

@@ -1,0 +1,20 @@
+name = "Star Wars: Republic Commando"
+tab = "Player"
+accent = [60, 120, 140]
+kind = "Star Wars Republic Commando save"
+markers = ["/Save/Level"]
+subtitle = '''A .cts file from the Save folder. Health and ammo. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

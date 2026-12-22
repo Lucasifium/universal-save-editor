@@ -1,0 +1,28 @@
+name = "Fable Anniversary"
+tab = "Hero"
+accent = [150, 110, 60]
+kind = "Fable Anniversary save"
+markers = ["/Hero/Gold"]
+subtitle = '''AutoSave or a Manual - Save file in Documents\My Games\FableHD\Saves\<hero>. Morality runs from -2,000 (evil) to 2,000 (good), and the hero ages up to 65. Experience is what is left to spend at the Guild. Close the game first.'''
+tiles = [
+    ["Gold", "/Hero/Gold"],
+    ["Morality", "/Hero/Morality"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Gold", "/Hero/Gold"],
+    ["Morality", "/Hero/Morality"],
+    ["Renown level", "/Hero/Renown level"],
+    ["Age", "/Hero/Age"],
+]
+
+[[sections]]
+title = "Experience"
+rows = [
+    ["General experience", "/Hero/General experience"],
+    ["Strength experience", "/Hero/Strength experience"],
+    ["Skill experience", "/Hero/Skill experience"],
+    ["Will experience", "/Hero/Will experience"],
+]

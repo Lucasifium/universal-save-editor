@@ -1,0 +1,25 @@
+name = "Doom 3"
+tab = "Marine"
+accent = [140, 60, 40]
+kind = "Doom 3 save"
+markers = ["/Ammo/BFG cells"]
+subtitle = '''A .save file from the savegames folder. Armor, ammo and weapons. Close the game first.'''
+tiles = [
+    ["Map", "/Save/Map"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Armor", "/Player/Armor"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Owned", "/Owned"]]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

@@ -17,21 +17,21 @@ use std::sync::OnceLock;
 
 pub const KIND: &str = "Dead Space 2 save";
 
-const MC02: usize = 0x2834;
+pub(super) const MC02: usize = 0x2834;
 const HASHED: usize = 0x2854;
 
-fn tag(t: [u8; 4]) -> Vec<u8> {
+pub(super) fn tag(t: [u8; 4]) -> Vec<u8> {
     let mut v = vec![0u8; 16];
     v.extend(t);
     v.extend([0xff; 4]);
     v
 }
 
-fn u32le(d: &[u8], at: usize) -> Option<u32> {
+pub(super) fn u32le(d: &[u8], at: usize) -> Option<u32> {
     Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
-fn find(d: &[u8], pat: &[u8]) -> Option<usize> {
+pub(super) fn find(d: &[u8], pat: &[u8]) -> Option<usize> {
     d.windows(pat.len()).position(|w| w == pat)
 }
 
@@ -60,13 +60,13 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 /// The two MC02 chunk sizes, when they add up.
-fn chunks(d: &[u8]) -> Option<(usize, usize)> {
+pub(super) fn chunks(d: &[u8]) -> Option<(usize, usize)> {
     let (total, c0, c1) = (u32le(d, MC02 + 4)? as usize, u32le(d, MC02 + 8)? as usize, u32le(d, MC02 + 12)? as usize);
     (total == c0.checked_add(c1)?.checked_add(0x1c)? && (MC02 + 0x1c).checked_add(c0)?.checked_add(c1)? <= d.len()).then_some((c0, c1))
 }
 
 /// The checksum of the MC02 container: a CRC-like sum with the table of the CRC-32/MPEG-2 polynomial.
-fn mc02_sum(b: &[u8]) -> u32 {
+pub(super) fn mc02_sum(b: &[u8]) -> u32 {
     static T: OnceLock<[u32; 256]> = OnceLock::new();
     let t = T.get_or_init(|| {
         let mut t = [0u32; 256];

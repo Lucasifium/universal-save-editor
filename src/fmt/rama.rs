@@ -3,7 +3,7 @@
 //! name and an end but no type, so only fields whose type is known are shown.
 
 use super::fields::{Builder, Checksum, Kind};
-use super::the_ascent::{props as tagged, structs};
+use super::uprops::{props4 as tagged, structs4 as structs};
 use super::uprops::{get, int, int_at, text, text_of, u32_at};
 use crate::tree::TreeDoc;
 

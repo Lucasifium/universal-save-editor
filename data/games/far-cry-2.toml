@@ -1,0 +1,21 @@
+name = "Far Cry 2"
+tab = "Player"
+accent = [170, 110, 40]
+kind = "Far Cry 2 save"
+markers = ["/Player/Diamonds"]
+subtitle = '''A .sav file from the Saved Games folder. Diamonds, with your kills by weapon. Close the game first.'''
+tiles = [
+    ["Diamonds", "/Player/Diamonds"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Diamonds", "/Player/Diamonds"],
+    ["Character", "/Player/Character"],
+]
+
+[[lists]]
+title = "Kills"
+path = "/Kills"
+shape = "map"

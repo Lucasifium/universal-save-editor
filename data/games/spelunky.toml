@@ -1,0 +1,62 @@
+name = "Spelunky"
+tab = "Journal"
+accent = [190, 110, 60]
+kind = "Spelunky save"
+markers = ["/Characters", "/Journal"]
+subtitle = '''spelunky_save.sav in the Data folder of the game. The Tunnel Man opens one shortcut for every two deliveries. Close the game first.'''
+tiles = [
+    ["Plays", "/Totals/Plays"],
+    ["Deaths", "/Totals/Deaths"],
+    ["Best score", "/Totals/Best score"],
+]
+
+[[sections]]
+title = "Camp"
+rows = [
+    ["Tunnel Man deliveries", "/Camp/Tunnel Man deliveries"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Plays", "/Totals/Plays"],
+    ["Deaths", "/Totals/Deaths"],
+    ["Normal wins", "/Totals/Normal wins"],
+    ["Hell wins", "/Totals/Hell wins"],
+    ["Best score", "/Totals/Best score"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Unlocked", "/Unlocked"],
+]
+
+[[tables]]
+title = "Places"
+path = "/Journal/Places"
+cols = [
+    ["Found", "/Found"],
+]
+
+[[tables]]
+title = "Creatures"
+path = "/Journal/Creatures"
+cols = [
+    ["Found", "/Found"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Journal/Items"
+cols = [
+    ["Found", "/Found"],
+]
+
+[[tables]]
+title = "Traps"
+path = "/Journal/Traps"
+cols = [
+    ["Found", "/Found"],
+]

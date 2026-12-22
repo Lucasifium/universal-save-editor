@@ -1,0 +1,83 @@
+name = "Spelunky 2"
+tab = "Journal"
+accent = [200, 130, 50]
+kind = "Spelunky 2 save"
+markers = ["/Characters", "/Journal"]
+subtitle = '''savegame.sav in the game's own folder. Tick characters, journal entries and Terra Tunnel's shortcuts. Close the game first.'''
+tiles = [
+    ["Plays", "/Totals/Plays"],
+    ["Deaths", "/Totals/Deaths"],
+    ["Best score", "/Totals/Best score"],
+]
+
+[[sections]]
+title = "Camp"
+rows = [
+    ["Terra's tunnels", "/Camp/Terra's tunnels"],
+    ["Seeded runs", "/Camp/Seeded runs"],
+    ["Finished the game", "/Camp/Finished the game"],
+    ["Finished without shortcuts", "/Camp/Finished without shortcuts"],
+    ["Finished the hard ending", "/Camp/Finished the hard ending"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Plays", "/Totals/Plays"],
+    ["Deaths", "/Totals/Deaths"],
+    ["Normal wins", "/Totals/Normal wins"],
+    ["Hard wins", "/Totals/Hard wins"],
+    ["Special wins", "/Totals/Special wins"],
+    ["Best score", "/Totals/Best score"],
+    ["Hours played", "/Totals/Hours played"],
+    ["Dogs rescued", "/Totals/Dogs rescued"],
+    ["Cats rescued", "/Totals/Cats rescued"],
+    ["Hamsters rescued", "/Totals/Hamsters rescued"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Unlocked", "/Unlocked"],
+    ["Deaths", "/Deaths"],
+]
+
+[[tables]]
+title = "Places"
+path = "/Journal/Places"
+cols = [
+    ["Found", "/Found"],
+]
+
+[[tables]]
+title = "Creatures"
+path = "/Journal/Creatures"
+cols = [
+    ["Found", "/Found"],
+    ["Killed", "/Killed"],
+    ["Killed you", "/Killed you"],
+]
+
+[[tables]]
+title = "People"
+path = "/Journal/People"
+cols = [
+    ["Found", "/Found"],
+    ["Killed", "/Killed"],
+    ["Killed you", "/Killed you"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Journal/Items"
+cols = [
+    ["Found", "/Found"],
+]
+
+[[tables]]
+title = "Traps"
+path = "/Journal/Traps"
+cols = [
+    ["Found", "/Found"],
+]

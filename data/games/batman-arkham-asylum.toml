@@ -1,0 +1,21 @@
+name = "Batman: Arkham Asylum"
+tab = "Batman"
+accent = [60, 90, 110]
+kind = "Batman: Arkham Asylum save"
+markers = ["/Batman/Experience for the next level"]
+subtitle = '''Save0.sgd to Save3.sgd. Health and experience; the next upgrade comes when experience reaches the next level. Close the game first and let Steam Cloud finish.'''
+tiles = [
+    ["Level", "/Batman/Level"],
+    ["Experience", "/Batman/Experience"],
+    ["Health", "/Batman/Health"],
+]
+
+[[sections]]
+title = "Batman"
+rows = [
+    ["Health", "/Batman/Health"],
+    ["Experience", "/Batman/Experience"],
+    ["Experience for the next level", "/Batman/Experience for the next level"],
+    ["Level", "/Batman/Level"],
+    ["Minutes played", "/Batman/Minutes played"],
+]

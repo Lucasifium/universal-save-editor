@@ -1,20 +1,19 @@
-//! Might and Magic VII: For Blood and Honor saves (`.mm7`).
+//! Might and Magic VI, VII and VIII saves (`.mm6`, `.mm7`, `.dod`).
 //!
-//! The file is a "LOD" archive: `LOD\0`, the version text `MMVII`, one folder entry and the
-//! entries of the files in it (name, offset, size). `party.bin` is the party as the game keeps
-//! it in memory: 90,680 bytes, not packed and with no checksum, so numbers are changed in place.
+//! The file is a "LOD" archive: `LOD\0`, a version text (VIII writes `MMVII` too), one folder
+//! entry and the entries of the files in it (name, offset, size). `party.bin` is the party as
+//! the game keeps it in memory, not packed and with no checksum, so numbers are changed in place.
+//! Its size tells the games apart.
 //!
-//! Layout and names from OpenEnroth, read as facts (see THIRD_PARTY_NOTICES.md).
+//! Layout and names of VII from OpenEnroth, read as facts (see THIRD_PARTY_NOTICES.md).
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::{unique_key, TreeDoc};
 use serde_json::{Map, Value};
 
 pub const KIND: &str = "Might and Magic VII save";
-
-const PARTY: usize = 0x16238;
-const FIRST: usize = 0x9CC;
-const CHARACTER: usize = 0x1B3C;
+pub const KIND_VI: &str = "Might and Magic VI save";
+pub const KIND_VIII: &str = "Might and Magic VIII save";
 
 const CLASSES: [&str; 36] = [
     "Knight", "Cavalier", "Champion", "Black Knight", "Thief", "Rogue", "Spy", "Assassin", "Monk", "Initiate", "Master", "Ninja", "Paladin", "Crusader", "Hero", "Villain", "Archer",
@@ -44,18 +43,200 @@ const SPELLS: [&str; 99] = [
 
 const SCHOOLS: [&str; 9] = ["Fire", "Air", "Water", "Earth", "Spirit", "Mind", "Body", "Light", "Dark"];
 
-/// (label, offset): base values the game keeps next to their bonuses.
-const ATTRIBUTES: [(&str, usize); 7] = [("Might", 0xBC), ("Intellect", 0xC0), ("Personality", 0xC4), ("Endurance", 0xC8), ("Speed", 0xCC), ("Accuracy", 0xD0), ("Luck", 0xD4)];
+/// Eleven for each school, as in VII. VIII adds four for each of three peoples.
+const SPELLS_VI: [&str; 99] = [
+    "Torch Light", "Flame Arrow", "Protection from Fire", "Fire Bolt", "Haste", "Fireball", "Ring of Fire", "Fire Blast", "Meteor Shower", "Inferno", "Incinerate",
+    "Wizard Eye", "Static Charge", "Protection from Electricity", "Sparks", "Feather Fall", "Shield", "Lightning Bolt", "Jump", "Implosion", "Fly", "Starburst",
+    "Awaken", "Cold Beam", "Protection from Cold", "Poison Spray", "Water Walk", "Ice Bolt", "Enchant Item", "Acid Burst", "Town Portal", "Ice Blast", "Lloyd's Beacon",
+    "Stun", "Magic Arrow", "Protection from Magic", "Deadly Swarm", "Stone Skin", "Blades", "Stone to Flesh", "Rock Blast", "Turn to Stone", "Death Blossom", "Mass Distortion",
+    "Spirit Arrow", "Bless", "Healing Touch", "Lucky Day", "Remove Curse", "Guardian Angel", "Heroism", "Turn Undead", "Raise Dead", "Shared Life", "Resurrection",
+    "Meditation", "Remove Fear", "Mind Blast", "Precision", "Cure Paralysis", "Charm", "Mass Fear", "Feeblemind", "Cure Insanity", "Psychic Shock", "Telekinesis",
+    "Cure Weakness", "First Aid", "Protection from Poison", "Harm", "Cure Wounds", "Cure Poison", "Speed", "Cure Disease", "Power", "Flying Fist", "Power Cure",
+    "Create Food", "Golden Touch", "Dispel Magic", "Slow", "Destroy Undead", "Day of the Gods", "Prismatic Light", "Hour of Power", "Paralyze", "Sun Ray", "Divine Intervention",
+    "Reanimate", "Toxic Cloud", "Mass Curse", "Shrapmetal", "Shrinking Ray", "Day of Protection", "Finger of Death", "Moon Ray", "Dragon Breath", "Armageddon", "Dark Containment",
+];
 
-const RESISTANCES: [(&str, usize); 6] = [("Fire resistance", 0x1774), ("Air resistance", 0x1776), ("Water resistance", 0x1778), ("Earth resistance", 0x177A), ("Mind resistance", 0x1782), ("Body resistance", 0x1784)];
+const SPELLS_VIII: [(&str, [&str; 4]); 3] = [
+    ("Dark Elf", ["Glamour", "Traveler's Boon", "Blind", "Darkfire Bolt"]),
+    ("Vampire", ["Lifedrain", "Levitate", "Charm", "Mistform"]),
+    ("Dragon", ["Fear", "Flame Blast", "Flight", "Wing Buffet"]),
+];
+
+const CLASSES_VI: [&str; 18] = [
+    "Knight", "Cavalier", "Champion", "Cleric", "Priest", "High Priest", "Sorcerer", "Wizard", "Archmage", "Paladin", "Crusader", "Hero", "Archer", "Battle Mage", "Warrior Mage",
+    "Druid", "Great Druid", "Arch Druid",
+];
+
+const CLASSES_VIII: [&str; 16] = [
+    "Necromancer", "Lich", "Cleric", "Priest of the Sun", "Knight", "Champion", "Troll", "War Troll", "Minotaur", "Minotaur Lord", "Dark Elf", "Patriarch", "Vampire", "Nosferatu",
+    "Dragon", "Great Wyrm",
+];
+
+const SKILLS_VI: [&str; 31] = [
+    "Staff", "Sword", "Dagger", "Axe", "Spear", "Bow", "Mace", "Blaster", "Shield", "Leather", "Chain", "Plate", "Fire Magic", "Air Magic", "Water Magic", "Earth Magic", "Spirit Magic",
+    "Mind Magic", "Body Magic", "Light Magic", "Dark Magic", "Identify Item", "Merchant", "Repair Item", "Bodybuilding", "Meditation", "Perception", "Diplomacy", "", "Disarm Trap",
+    "Learning",
+];
+
+const SKILLS_VIII: [&str; 39] = [
+    "Staff", "Sword", "Dagger", "Axe", "Spear", "Bow", "Mace", "", "Shield", "Leather", "Chain", "Plate", "Fire Magic", "Air Magic", "Water Magic", "Earth Magic", "Spirit Magic",
+    "Mind Magic", "Body Magic", "Light Magic", "Dark Magic", "Dark Elf Ability", "Vampire Ability", "Dragon Ability", "Identify Item", "Merchant", "Repair Item", "Bodybuilding", "Meditation",
+    "Perception", "Regeneration", "Disarm Trap", "Dodging", "Unarmed", "Identify Monster", "Armsmaster", "", "Alchemy", "Learning",
+];
+
+/// Where a school's list differs from VII (counted from 0).
+const RENAMED_VIII: [(usize, &str); 5] = [(55, "Telepathy"), (56, "Remove Fear"), (58, "Mind Blast"), (81, "Summon Wisp"), (95, "Dark Grasp")];
+
+/// Base values the game keeps next to their bonuses, so four bytes apart.
+const ATTRIBUTES: [&str; 7] = ["Might", "Intellect", "Personality", "Endurance", "Speed", "Accuracy", "Luck"];
+
+type Row = (&'static str, usize, Kind, i64, i64);
+
+/// Where one of the games keeps things in `party.bin`, and in one character.
+struct Game {
+    kind: &'static str,
+    marker: &'static [u8],
+    size: usize,
+    party: &'static [Row],
+    alignment: Option<usize>,
+    /// First character, bytes for each, how many.
+    first: usize,
+    each: usize,
+    count: usize,
+    /// VIII keeps everybody who can join; these are the places of the five who travel along.
+    travelling: Option<usize>,
+    name: (usize, usize),
+    class: usize,
+    classes: &'static [&'static str],
+    attributes: usize,
+    row: &'static [Row],
+    skills: (usize, &'static [&'static str]),
+    spells: (usize, &'static [&'static str; 99]),
+}
+
+const GAMES: [Game; 3] = [
+    Game {
+        kind: KIND_VI,
+        marker: b"LOD\0MMVI\0",
+        size: 0xFCD0,
+        party: &[
+            ("Gold", 0xE0, Kind::U32, 0, 99_999_999),
+            ("Gold in the bank", 0xE4, Kind::U32, 0, 99_999_999),
+            ("Food", 0xBC, Kind::U32, 0, 9_999),
+            ("Bounties collected", 0xF4, Kind::U32, 0, 99_999_999),
+            ("Prison terms", 0xF0, Kind::I32, 0, 9_999),
+            ("Deaths", 0xE8, Kind::U32, 0, 9_999),
+        ],
+        alignment: None,
+        first: 0x2C4,
+        each: 0x161C,
+        count: 4,
+        travelling: None,
+        name: (1, 16),
+        class: 0x12,
+        classes: &CLASSES_VI,
+        attributes: 0x14,
+        row: &[
+            ("Level", 0x32, Kind::U16, 1, 999),
+            ("Experience", 0x1420, Kind::U64, 0, 4_000_000_000),
+            ("Skill points", 0x1410, Kind::U32, 0, 99_999),
+            ("Health", 0x1414, Kind::I32, -9_999, 9_999),
+            ("Spell points", 0x1418, Kind::I32, 0, 9_999),
+            ("Fire resistance", 0x1254, Kind::I16, 0, 999),
+            ("Cold resistance", 0x1258, Kind::I16, 0, 999),
+            ("Electricity resistance", 0x125C, Kind::I16, 0, 999),
+            ("Poison resistance", 0x1260, Kind::I16, 0, 999),
+            ("Magic resistance", 0x1264, Kind::I16, 0, 999),
+        ],
+        skills: (0x60, &SKILLS_VI),
+        spells: (0xBF, &SPELLS_VI),
+    },
+    Game {
+        kind: KIND,
+        marker: b"LOD\0MMVII\0",
+        size: 0x16238,
+        party: &[
+            ("Gold", 0x734, Kind::U32, 0, 99_999_999),
+            ("Gold in the bank", 0x738, Kind::U32, 0, 99_999_999),
+            ("Food", 0x728, Kind::U32, 0, 9_999),
+            ("Fine", 0x16228, Kind::I32, 0, 99_999_999),
+            ("Arcomage wins", 0x874, Kind::I32, 0, 99_999),
+            ("Arcomage losses", 0x878, Kind::I32, 0, 99_999),
+            ("Bounties collected", 0x748, Kind::U32, 0, 99_999_999),
+            ("Prison terms", 0x744, Kind::I32, 0, 9_999),
+            ("Deaths", 0x73C, Kind::U32, 0, 9_999),
+        ],
+        alignment: Some(0x888),
+        first: 0x9CC,
+        each: 0x1B3C,
+        count: 4,
+        travelling: None,
+        name: (0xA8, 16),
+        class: 0xB9,
+        classes: &CLASSES,
+        attributes: 0xBC,
+        row: &[
+            ("Level", 0xDA, Kind::U16, 1, 999),
+            ("Experience", 0xA0, Kind::U64, 0, 4_000_000_000),
+            ("Skill points", 0x1938, Kind::U32, 0, 99_999),
+            ("Health", 0x193C, Kind::I32, -9_999, 9_999),
+            ("Spell points", 0x1940, Kind::I32, 0, 9_999),
+            ("Fire resistance", 0x1774, Kind::I16, 0, 999),
+            ("Air resistance", 0x1776, Kind::I16, 0, 999),
+            ("Water resistance", 0x1778, Kind::I16, 0, 999),
+            ("Earth resistance", 0x177A, Kind::I16, 0, 999),
+            ("Mind resistance", 0x1782, Kind::I16, 0, 999),
+            ("Body resistance", 0x1784, Kind::I16, 0, 999),
+        ],
+        skills: (0x108, &SKILLS),
+        spells: (0x192, &SPELLS),
+    },
+    Game {
+        kind: KIND_VIII,
+        marker: b"LOD\0MMVII\0",
+        size: 0x92074,
+        party: &[
+            ("Gold", 0x744, Kind::U32, 0, 99_999_999),
+            ("Gold in the bank", 0x748, Kind::U32, 0, 99_999_999),
+            ("Food", 0x738, Kind::U32, 0, 9_999),
+            ("Bounties collected", 0x758, Kind::U32, 0, 99_999_999),
+            ("Prison terms", 0x754, Kind::I32, 0, 9_999),
+            ("Deaths", 0x74C, Kind::U32, 0, 9_999),
+        ],
+        alignment: None,
+        first: 0x9EC,
+        each: 0x1D28,
+        count: 50,
+        travelling: Some(0x5BBBC),
+        name: (0xA8, 32),
+        class: 0x352,
+        classes: &CLASSES_VIII,
+        attributes: 0x354,
+        row: &[
+            ("Level", 0x372, Kind::U16, 1, 999),
+            ("Experience", 0xA0, Kind::U64, 0, 4_000_000_000),
+            ("Skill points", 0x1BF4, Kind::U32, 0, 99_999),
+            ("Health", 0x1BF8, Kind::I32, -9_999, 9_999),
+            ("Spell points", 0x1BFC, Kind::I32, 0, 9_999),
+            ("Fire resistance", 0x1A08, Kind::I16, 0, 999),
+            ("Air resistance", 0x1A0A, Kind::I16, 0, 999),
+            ("Water resistance", 0x1A0C, Kind::I16, 0, 999),
+            ("Earth resistance", 0x1A0E, Kind::I16, 0, 999),
+            ("Mind resistance", 0x1A16, Kind::I16, 0, 999),
+            ("Body resistance", 0x1A18, Kind::I16, 0, 999),
+        ],
+        skills: (0x378, &SKILLS_VIII),
+        spells: (0x406, &SPELLS),
+    },
+];
 
 fn u32_at(d: &[u8], at: usize) -> Option<usize> {
     Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
 }
 
-/// Where `party.bin` starts.
-fn party(d: &[u8]) -> Option<usize> {
-    if !d.starts_with(b"LOD\0MMVII\0") {
+/// Which game it is, and where `party.bin` starts.
+fn party(d: &[u8]) -> Option<(&'static Game, usize)> {
+    if !d.starts_with(b"LOD\0MMVI") {
         return None;
     }
     let folder = u32_at(d, 0x110)?;
@@ -63,67 +244,79 @@ fn party(d: &[u8]) -> Option<usize> {
     let list = d.get(folder..folder.checked_add(count * 32)?)?;
     let entry = list.chunks_exact(32).find(|e| e[..10].eq_ignore_ascii_case(b"party.bin\0"))?;
     let at = folder.checked_add(u32_at(entry, 16)?)?;
-    (u32_at(entry, 20)? == PARTY && at.checked_add(PARTY)? <= d.len()).then_some(at)
+    let size = u32_at(entry, 20)?;
+    let game = GAMES.iter().find(|g| g.size == size && d.starts_with(g.marker))?;
+    (at.checked_add(size)? <= d.len()).then_some((game, at))
 }
 
 pub fn looks(d: &[u8]) -> bool {
     party(d).is_some()
 }
 
+/// The characters to show: everybody, or in VIII the ones who travel along.
+fn characters(d: &[u8], g: &Game, p: usize) -> Vec<usize> {
+    let at = |i: usize| p + g.first + i * g.each;
+    match g.travelling {
+        None => (0..g.count).map(at).collect(),
+        Some(list) => (0..5).filter_map(|i| u32_at(d, p + list + 4 * i)).filter(|&i| i < g.count).map(at).collect(),
+    }
+}
+
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
-    let p = party(d)?;
+    let (g, p) = party(d)?;
     let mut b = Builder::new(d);
-    b.ranged(&["Party", "Gold"], p + 0x734, Kind::U32, 0, 99_999_999);
-    b.ranged(&["Party", "Gold in the bank"], p + 0x738, Kind::U32, 0, 99_999_999);
-    b.ranged(&["Party", "Food"], p + 0x728, Kind::U32, 0, 9_999);
-    b.named(&["Party", "Alignment"], p + 0x888, Kind::U32, &["Path of Light", "Neutral", "Path of Dark"]);
-    b.ranged(&["Party", "Fine"], p + 0x16228, Kind::I32, 0, 99_999_999);
-    b.ranged(&["Party", "Arcomage wins"], p + 0x874, Kind::I32, 0, 99_999);
-    b.ranged(&["Party", "Arcomage losses"], p + 0x878, Kind::I32, 0, 99_999);
-    b.ranged(&["Party", "Bounties collected"], p + 0x748, Kind::U32, 0, 99_999_999);
-    b.ranged(&["Party", "Prison terms"], p + 0x744, Kind::I32, 0, 9_999);
-    b.ranged(&["Party", "Deaths"], p + 0x73C, Kind::U32, 0, 9_999);
+    for &(label, off, kind, lo, hi) in g.party {
+        b.ranged(&["Party", label], p + off, kind, lo, hi);
+    }
+    if let Some(off) = g.alignment {
+        b.named(&["Party", "Alignment"], p + off, Kind::U32, &["Path of Light", "Neutral", "Path of Dark"]);
+    }
 
     let mut names: Map<String, Value> = Map::new();
-    for c in (0..4).map(|i| p + FIRST + i * CHARACTER) {
-        let name = d[c + 0xA8..c + 0xB8].split(|&b| b == 0).next().unwrap_or(&[]);
+    for c in characters(d, g, p) {
+        let name = d[c + g.name.0..c + g.name.0 + g.name.1].split(|&b| b == 0).next().unwrap_or(&[]);
         let name = super::bethesda::legacy_text(name);
         let name = if name.trim().is_empty() { "?" } else { name.trim() };
         let who = unique_key(&names, name);
         names.insert(who.clone(), Value::Null);
         let at = ["Characters", &who];
         b.info(&[at[0], at[1], "Name"], who.as_str());
-        b.named(&[at[0], at[1], "Class"], c + 0xB9, Kind::U8, &CLASSES);
-        for (label, off, kind, lo, hi) in [
-            ("Level", 0xDA, Kind::U16, 1, 999),
-            ("Experience", 0xA0, Kind::U64, 0, 4_000_000_000),
-            ("Skill points", 0x1938, Kind::U32, 0, 99_999),
-            ("Health", 0x193C, Kind::I32, -9_999, 9_999),
-            ("Spell points", 0x1940, Kind::I32, 0, 9_999),
-        ] {
+        b.named(&[at[0], at[1], "Class"], c + g.class, Kind::U8, g.classes);
+        for &(label, off, kind, lo, hi) in g.row {
             b.ranged(&[at[0], at[1], label], c + off, kind, lo, hi);
         }
-        for (label, off) in ATTRIBUTES {
-            b.ranged(&[at[0], at[1], label], c + off, Kind::U16, 0, 999);
+        for (i, label) in ATTRIBUTES.into_iter().enumerate() {
+            b.ranged(&[at[0], at[1], label], c + g.attributes + 4 * i, Kind::U16, 0, 999);
         }
-        for (label, off) in RESISTANCES {
-            b.ranged(&[at[0], at[1], label], c + off, Kind::I16, 0, 999);
-        }
+        // VI keeps a skill in one byte and has no grandmasters.
+        let one_byte = g.kind == KIND_VI;
         let ranks: Vec<(String, u64)> = [("Normal", 0), ("Expert", 1), ("Master", 2), ("Grandmaster", 4)].map(|(n, v)| (n.to_string(), v)).to_vec();
-        for (i, skill) in SKILLS.iter().enumerate().filter(|(_, s)| !s.is_empty()) {
+        for (i, skill) in g.skills.1.iter().enumerate().filter(|(_, s)| !s.is_empty()) {
             let key = format!("{who}: {skill}");
-            let at = c + 0x108 + 2 * i;
             b.info(&["Skills", &key, "Name"], key.as_str());
-            b.bits(&["Skills", &key, "Level"], at, Kind::U16, 0, 6, 0, 0, 60);
-            b.pick_bits(&["Skills", &key, "Rank"], at, Kind::U16, 6, 3, &ranks);
+            let (at, kind, bits, ranks) = if one_byte { (c + g.skills.0 + i, Kind::U8, 2, &ranks[..3]) } else { (c + g.skills.0 + 2 * i, Kind::U16, 3, &ranks[..]) };
+            b.bits(&["Skills", &key, "Level"], at, kind, 0, 6, 0, 0, 60);
+            b.pick_bits(&["Skills", &key, "Rank"], at, kind, 6, bits, ranks);
         }
-        for (i, spell) in SPELLS.iter().enumerate() {
-            let key = format!("{who}: {} \u{2013} {spell}", SCHOOLS[i / 11]);
+        let mut spell = |school: &str, name: &str, i: usize| {
+            let key = format!("{who}: {school} \u{2013} {name}");
             b.info(&["Spells", &key, "Name"], key.as_str());
-            b.field(&["Spells", &key, "Learned"], c + 0x192 + i, Kind::B8);
+            b.field(&["Spells", &key, "Learned"], c + g.spells.0 + i, Kind::B8);
+        };
+        let eight = g.kind == KIND_VIII;
+        for (i, name) in g.spells.1.iter().enumerate() {
+            let renamed = RENAMED_VIII.iter().find(|(n, _)| eight && *n == i);
+            spell(SCHOOLS[i / 11], renamed.map_or(*name, |(_, n)| n), i);
+        }
+        if eight {
+            for (n, (people, list)) in SPELLS_VIII.iter().enumerate() {
+                for (i, name) in list.iter().enumerate() {
+                    spell(people, name, 99 + 11 * n + i);
+                }
+            }
         }
     }
-    Some(b.finish(KIND, Checksum::None))
+    Some(b.finish(g.kind, Checksum::None))
 }
 
 #[cfg(test)]
@@ -143,13 +336,13 @@ mod tests {
         };
         d.extend(entry("chapter", 288, 0, 2));
         d.extend(entry("clock.bin", 64, 4, 0));
-        d.extend(entry("party.bin", 68, PARTY as u32, 0));
+        d.extend(entry("party.bin", 68, GAMES[1].size as u32, 0));
         d.extend([1, 2, 3, 4]);
         let at = d.len();
-        d.resize(at + PARTY + 5, 0);
+        d.resize(at + GAMES[1].size + 5, 0);
         d[at + 0x734..at + 0x738].copy_from_slice(&200u32.to_le_bytes());
         for i in 0..4 {
-            let c = at + FIRST + i * CHARACTER;
+            let c = at + GAMES[1].first + i * GAMES[1].each;
             d[c + 0xA8..c + 0xAE].copy_from_slice(if i == 3 { b"Zoltan" } else { [b"Zoltan", b"Serena", b"Alexis"][i] });
             d[c + 0xDA] = 1;
             // Sword 5, expert.
@@ -174,8 +367,8 @@ mod tests {
         doc.set("/Party/Gold", 5000.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view);
-        let at = party(&d).unwrap();
-        let serena = at + FIRST + CHARACTER;
+        let at = party(&d).unwrap().1;
+        let serena = at + GAMES[1].first + GAMES[1].each;
         assert_eq!(out[serena + 0x10A..serena + 0x10C], [0x3C, 0x01]);
         assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 6);
     }
