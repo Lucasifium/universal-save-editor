@@ -928,6 +928,55 @@ This character hasn't been played yet, so it has no inventory.
 
 {0} free slots
 = 空きスロット：{0}
+# # src/game_ui/re_box.rs
+
+The item goes in a free slot of the box.
+= アイテムはボックスの空きスロットに入ります。
+
+# src/game_ui/re_box.rs
+
+Add to the item box
+= アイテムボックスに追加
+
+Pick an item
+= アイテムを選択
+
+# src/games.rs
+
+Ammonomicon
+= アモノミコン
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, the hidden Gungeoneers, every shop item and unlock flag, and the guns and items of the Ammonomicon by name. The save's XOR encryption is handled for you
+= ゲーム画面：各ガンジョニアのヘゲモニークレジット、ラン数、死亡数、撃破数、所持金、プレイ時間、突破した階層、隠しガンジョニア、すべてのショップの品とアンロックフラグ、アモノミコンの銃とアイテムを名前で編集。セーブのXOR暗号は自動で処理されます
+
+# src/game_ui/gungeon.rs
+
+Unlock every shop item
+= ショップの品をすべて解除
+
+Buys every gun and item the Breach shops sell for Hegemony credits, without spending any.
+= ブリーチの店がヘゲモニークレジットで売る銃とアイテムを、クレジットを使わずにすべて購入します。
+
+Hidden Gungeoneers
+= 隠しガンジョニア
+
+A ticked Gungeoneer can be picked in the Breach.
+= チェックを入れたガンジョニアはブリーチで選べます。
+
+Fill the Ammonomicon
+= アモノミコンを埋める
+
+Marks every gun and item as found, so its page can be read.
+= すべての銃とアイテムを発見済みにして、ページを読めるようにします。
+
+Active items
+= アクティブアイテム
+
+Passive items
+= パッシブアイテム
+
+The guns and items you have come across. Ticking one here doesn't put it in shops or chests while it is still locked.
+= これまでに出会った銃とアイテムです。ここでチェックしても、未解除のものが店や宝箱に出るようにはなりません。
 
 # src/game_ui/palworld.rs
 
@@ -3609,9 +3658,6 @@ Paste here
 
 Type to filter…
 = 入力して絞り込み…
-
-Nothing in this save matches
-= このセーブデータに一致するものはありません
 
 Copy value
 = 値をコピー
@@ -12296,8 +12342,8 @@ Slot 8
 Slot points
 = スロットポイント
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
-= SlotA.save（バージョン行に続いて、ゲーム固有の鍵でXORされたJSON。どちらも自動で処理されます）。各ガンジョニアの統計（ヘゲモニークレジットを含む）。アンロックフラグは専用のタブでチェックとして表示され、見つけた銃とアイテムはツリーにあります。
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The other tabs hold the hidden Gungeoneers, the Ammonomicon and the unlock flags.
+= SlotA.save（バージョン行に続いて、ゲーム固有の鍵でXORされたJSON。どちらも自動で処理されます）。各ガンジョニアの統計（ヘゲモニークレジットを含む）。ほかのタブには隠しガンジョニア、アモノミコン、アンロックフラグがあります。
 
 Slots destroyed
 = 破壊されたスロット
@@ -28515,9 +28561,6 @@ Exported {0} names to {1}.
 Files
 = ファイル
 
-From this save
-= このセーブデータから
-
 Has a screen of its own for this game
 = このゲーム専用の画面があります
 
@@ -29541,9 +29584,6 @@ Game screen: money (in copper), the crafting room, tavern floor and cellar upgra
 
 e.g. grape
 = 例: grape
-
-Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
-= すでに持っているアイテムだけが表示されます（各 99 個まで）。貴重品と知識は変更しません。
 
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves
 = ゲーム画面: 所持金（リーフ）、8人の旅人のレベル、EXP、JP、現在のHP/SP、装備、サポートアビリティ、習得済みのジョブアビリティ、名前ごとのアイテム所持数。その場で書き換えます。
@@ -31124,9 +31164,6 @@ GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = ゲーム画面：GMP（と FOB ウォレット）、英雄ポイントと悪魔ポイント、マザーベースの全スタッフ（ランク、スキル、部門、士気、熟練度、ステータスボーナス。全員を S++ に昇進・士気を最大にするボタン付き）、「クラフト素材を最大に」ボタン付きのリソース備蓄、マザーベースの全部門を開くボタン、マザーベースと通算統計のカウンター。セーブ内のその他の変数はすべて、ゲーム自身の変数名でツリーにあります。セーブの暗号化とチェックサムは書き込み時にやり直されます。Ground Zeroes のセーブ (Steam\\userdata\\<account>\\311340\\remote 内の mgsv_gz_save_data_gl_en0/1) は16進ビュー用に復号され、チェックサムは書き込み時にやり直されます。実際のセーブで試しました
 
-Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
-= ギル、アイテム、アクセサリ、ドレスフィア、リザルトプレート、ユウナ・リュック・パインのレベル、経験値、HP/MP、基本能力値。保存時にセーブのチェックサムを更新します。
-
 Only what you already have is listed, up to 99 of each.
 = すでに持っているものだけを表示します。各 99 まで。
 
@@ -31148,14 +31185,8 @@ e.g. ribbon
 e.g. First Steps
 = 例: First Steps
 
-Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
-= ギル、アイテム、パーティの記録、各キャラクターのレベル、経験値、HP/MP、基本ステータス（ファイル内のすべてのセーブゲーム分）。ロード画面は独自のサマリーを保持しており、ゲームで次に保存したときに更新されます。
-
 e.g. potion
 = 例: potion
-
-Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
-= すでに持っているアイテムだけが表示されます（各 99 個まで）。大切なものとカードは変更しません。
 
 Frogs caught
 = 捕まえたカエルの数
@@ -34432,8 +34463,8 @@ data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\88
 = Steam\userdata\<account>\883710\remote\win64_save の data000.bin（オートセーブ）と dataNNNslot.bin。ゲームの鍵で開き、保存時にチェックサムを作り直します。セーブは作成したアカウントに結び付いたままです。記録、ランク、プレイ時間、インベントリとアイテムボックスの個数。アイテムと武器は名前で表示されます。名前が分からないものは「Item <id>」と表示されます。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
 
 # Resident Evil 3 (2020)
-data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves. Close the game and turn Steam Cloud off for it first.
-= Steam\userdata\<account>\952060\remote\win64_save の data000.bin（オートセーブ）と dataNNNSlot.bin。ゲームの鍵で開き、保存時にチェックサムを作り直します。セーブは作成したアカウントに結び付いたままです。記録、ランク、プレイ時間、インベントリとアイテムボックスの個数。アイテムはゲーム内コード（アイテム、次に武器）で表示されます。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items and weapons are listed by name; one without a known name shows as "Item <id>". Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\952060\remote\win64_save の data000.bin（オートセーブ）と dataNNNSlot.bin。ゲームの鍵で開き、保存時にチェックサムを作り直します。セーブは作成したアカウントに結び付いたままです。記録、ランク、プレイ時間、インベントリとアイテムボックスの個数。アイテムと武器は名前で表示されます。名前が分からないものは「Item <id>」と表示されます。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
 
 Emergency dodges
 = 緊急回避
@@ -34441,8 +34472,8 @@ Emergency dodges
 Nemesis downed
 = ネメシスのダウン回数
 
-Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves
-= ゲーム画面：セーブ回数、プレイ時間、ランクとランクポイント、倒した敵、ネメシスのダウン回数、緊急回避、死亡回数などの記録、インベントリとアイテムボックスの個数（アイテムはゲーム内コードで表示）。セーブデータはゲームの鍵で復号し、保存時にチェックサムを作り直します。公開セーブデータで確認済み
+Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items and weapons by name). The save is decrypted with the game's key and its checksum made again on save
+= ゲーム画面：セーブ回数、プレイ時間、ランクとランクポイント、倒した敵、ネメシスのダウン回数、緊急回避、死亡回数などの記録、インベントリとアイテムボックスの個数（アイテムと武器は名前で表示）。セーブデータはゲームの鍵で復号し、保存時にチェックサムを作り直します
 
 # Resident Evil 7: Biohazard
 Restarts
@@ -34464,8 +34495,8 @@ Items crafted
 Game screen: lei, rank points, health, deaths, lei spent, items crafted and the stack sizes in the inventory; a second screen for data00-1.bin edits CP and the number of clears. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves
 = ゲーム画面：レイ、ランクポイント、体力、死亡回数、使ったレイ、クラフトしたアイテム数、インベントリのスタック数。data00-1.bin 用の2つ目の画面で CP とクリア回数を編集できます。セーブデータはゲームの鍵で復号し、保存時にチェックサムを作り直します。公開セーブデータで確認済み
 
-data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, by the game's item codes. Checked on public saves. Close the game and turn Steam Cloud off for it first.
-= Steam\userdata\<account>\1196590\remote\win64_save の data000.bin（オートセーブ）と dataNNNSlot.bin（CP とクリア回数は data00-1.bin にあり、専用の画面で開きます）。ゲームの鍵で開き、保存時にチェックサムを作り直します。セーブは作成したアカウントに結び付いたままです。レイ、ランクポイント、記録、インベントリのスタック数（ゲーム内のアイテムコードで表示）。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, with every item by name. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\1196590\remote\win64_save の data000.bin（オートセーブ）と dataNNNSlot.bin（CP とクリア回数は data00-1.bin にあり、専用の画面で開きます）。ゲームの鍵で開き、保存時にチェックサムを作り直します。セーブは作成したアカウントに結び付いたままです。レイ、ランクポイント、記録、インベントリのスタック数（アイテムは名前で表示）。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
 
 data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Checked on public saves. Close the game and turn Steam Cloud off for it first.
 = Steam\userdata\<account>\1196590\remote\win64_save の data00-1.bin：エクストラコンテンツショップの CP とクリア回数（全スロット共通）。ゲームの鍵で開き、保存時にチェックサムを作り直します。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
@@ -40814,9 +40845,6 @@ Difficulty beaten
 Equipped, player {0}
 = 装備中、プレイヤー{0}
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save
-= ゲーム画面：各ガンジョニアのヘゲモニークレジット、挑戦回数、死亡数、撃破数、所持金、プレイ時間、クリアした階層に加え、アンロックフラグ（倒したボス、ショップのアンロック、協力者の進行）をチェックで表示。セーブのXOR暗号は自動で処理されます。公開セーブで確認済み
-
 Helper and quest progress
 = 協力者とクエストの進行
 
@@ -41205,6 +41233,27 @@ Magic and abilities
 
 Learn all magic
 = 魔法をすべて習得
+
+Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= ギル、アイテム、パーティの記録、各キャラクターのレベル、経験値、HP/MP、基本ステータス、アビリティ（ファイル内のすべてのセーブゲーム分）。ロード画面は独自のサマリーを保持しており、ゲームで次に保存したときに更新されます。
+
+Up to 99 of each, including ones you don't have yet. Key items and cards are left alone.
+= まだ持っていないものも含め、各 99 個まで。大切なものとカードは変更しません。
+
+Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
+= 各 99 個まで。貴重品、知識、サブストーリーで求められることがある品は追加できません。
+
+AP earned toward each ability. It is learned once the number is full.
+= 各アビリティにたまったAP。必要な数に達すると習得します。
+
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities. The save's checksum is updated when you save.
+= ギル、アイテム、アクセサリ、ドレスフィア、リザルトプレート、ユウナ・リュック・パインのレベル、経験値、HP/MP、基本能力値、アビリティ。保存時にセーブのチェックサムを更新します。
+
+Add a plain one with four empty slots
+= 空きスロットが4つある基本装備を追加
+
+Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed.
+= 追加したあとに保存すると一覧に表示され、アビリティを付けられます。シーモアと召喚獣の装備は表示されません。
 
 Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
 = 持っていない装備はレベルを選ぶと追加されます。同じ種類を複数持っている場合は、一番良いものが表示されます。

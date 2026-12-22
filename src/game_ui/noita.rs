@@ -3,7 +3,7 @@
 
 use super::{hero, note_edited, panel, quick_action, row_columns, row_grid, tabs, GameCtx};
 use crate::fmt::noita_names::{Spell, KINDS, LIQUIDS, PASSIVE, POWDERS, SPELLS};
-use crate::i18n::{tr, trf};
+use crate::i18n::tr;
 use crate::widgets::{self, ListBox};
 use eframe::egui::{self, Color32, Ui};
 use serde_json::Value;

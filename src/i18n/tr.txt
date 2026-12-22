@@ -928,6 +928,55 @@ This character hasn't been played yet, so it has no inventory.
 
 {0} free slots
 = {0} boş yuva
+# # src/game_ui/re_box.rs
+
+The item goes in a free slot of the box.
+= Eşya, sandıktaki boş bir yuvaya gider.
+
+# src/game_ui/re_box.rs
+
+Add to the item box
+= Eşya sandığına ekle
+
+Pick an item
+= Bir eşya seç
+
+# src/games.rs
+
+Ammonomicon
+= Ammonomicon
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, the hidden Gungeoneers, every shop item and unlock flag, and the guns and items of the Ammonomicon by name. The save's XOR encryption is handled for you
+= Oyun ekranı: her Gungeoneer'ın Hegemony kredileri, denemeleri, ölümleri, öldürmeleri, parası, oynama süresi ve geçilen katları, gizli Gungeoneer'lar, tüm dükkân eşyaları ve açılış bayrakları, Ammonomicon'daki silah ve eşyalar adlarıyla. Kaydın XOR şifrelemesi sizin için halledilir
+
+# src/game_ui/gungeon.rs
+
+Unlock every shop item
+= Tüm dükkân eşyalarının kilidini aç
+
+Buys every gun and item the Breach shops sell for Hegemony credits, without spending any.
+= Gedik'teki dükkânların Hegemony kredisiyle sattığı tüm silah ve eşyaları hiç kredi harcamadan satın alır.
+
+Hidden Gungeoneers
+= Gizli Gungeoneer'lar
+
+A ticked Gungeoneer can be picked in the Breach.
+= İşaretli bir Gungeoneer Gedik'te seçilebilir.
+
+Fill the Ammonomicon
+= Ammonomicon'u doldur
+
+Marks every gun and item as found, so its page can be read.
+= Her silahı ve eşyayı bulunmuş olarak işaretler, böylece sayfası okunabilir.
+
+Active items
+= Aktif eşyalar
+
+Passive items
+= Pasif eşyalar
+
+The guns and items you have come across. Ticking one here doesn't put it in shops or chests while it is still locked.
+= Karşılaştığın silahlar ve eşyalar. Burada işaretlemek, kilidi açılmamış bir şeyi dükkânlara veya sandıklara koymaz.
 
 # src/game_ui/palworld.rs
 
@@ -3609,9 +3658,6 @@ Paste here
 
 Type to filter…
 = Filtrelemek için yazın…
-
-Nothing in this save matches
-= Bu kayıtta eşleşen bir şey yok
 
 Copy value
 = Değeri kopyala
@@ -12313,8 +12359,8 @@ Slot 8
 Slot points
 = Slot puanları
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
-= SlotA.save (bir sürüm satırı, ardından oyunun kendi anahtarıyla XOR'lanmış JSON; ikisi de sizin için halledilir). Her Gungeoneer'ın istatistikleri, Hegemony kredileri dahil. Açılış bayrakları kendi sekmelerinde işaret kutularıdır; bulunan silahlar ve eşyalar Ağaç'tadır.
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The other tabs hold the hidden Gungeoneers, the Ammonomicon and the unlock flags.
+= SlotA.save (bir sürüm satırı, ardından oyunun kendi anahtarıyla XOR'lanmış JSON; ikisi de sizin için halledilir). Her Gungeoneer'ın istatistikleri, Hegemony kredileri dahil. Diğer sekmelerde gizli Gungeoneer'lar, Ammonomicon ve açılış bayrakları bulunur.
 
 Slots destroyed
 = Yok edilen slotlar
@@ -28517,9 +28563,6 @@ Exported {0} names to {1}.
 Files
 = Dosyalar
 
-From this save
-= Bu kayıttan
-
 Has a screen of its own for this game
 = Bu oyun için kendi ekranı var
 
@@ -29543,9 +29586,6 @@ Game screen: money (in copper), the crafting room, tavern floor and cellar upgra
 
 e.g. grape
 = örn. grape
-
-Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
-= Yalnızca hâlihazırda taşıdığınız eşyalar listelenir, her birinden en çok 99. Değerli eşyalar ve bilgiler olduğu gibi kalır.
 
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves
 = Oyun ekranı: para (yaprak), sekiz gezginin seviyesi, EXP, JP ve mevcut HP/SP değerleri, ekipman, destek yetenekleri, öğrenilmiş meslek yetenekleri ve ada göre eşya sayıları, yerinde değiştirilir.
@@ -31129,9 +31169,6 @@ GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Oyun ekranı: GMP (ve FOB cüzdanı), kahramanlık ve iblis puanları, her Mother Base personeli (rütbe, yetenek, bölüm, moral, ustalık, istatistik bonusu; herkesi S++'a terfi ettirmek ve morali en üste çıkarmak için düğmeler), Üretim malzemelerini en üste çıkar düğmesiyle kaynak stokları, her Mother Base bölümünü açan bir düğme, Mother Base ve ömür boyu istatistik sayaçları; kayıttaki diğer her değişken Ağaç'ta oyunun kendi değişken adlarıyla bulunur. Kaydın şifrelemesi ve sağlama toplamı yazarken yeniden yapılır. Ground Zeroes kayıtları (Steam\userdata\<account>\311340\remote içinde mgsv_gz_save_data_gl_en0/1) onaltılık görünüm için çözülür, sağlama toplamı yazarken yeniden yapılır. Gerçek bir kayıtta denendi
 
-Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
-= Gil, eşyalar, aksesuarlar, dressphere'ler, giysi ızgaraları ile Yuna, Rikku ve Paine'in seviyesi, deneyimi, HP/MP ve temel değerleri. Kaydın sağlama toplamı kaydederken güncellenir.
-
 Only what you already have is listed, up to 99 of each.
 = Yalnızca zaten sahip olduklarınız listelenir; her biri en fazla 99.
 
@@ -31153,14 +31190,8 @@ e.g. ribbon
 e.g. First Steps
 = örn. First Steps
 
-Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
-= Gil, eşyalar, grup rekorları ile dosyadaki her kayıtlı oyun için her karakterin seviyesi, deneyimi, HP/MP'si ve temel istatistikleri. Yükleme ekranı kendi özetini tutar; bu özet oyunda bir sonraki kaydetmenizde güncellenir.
-
 e.g. potion
 = örn. potion
-
-Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
-= Yalnızca hâlihazırda taşıdığınız eşyalar listelenir, her birinden en çok 99. Anahtar eşyalar ve kartlar olduğu gibi kalır.
 
 Frogs caught
 = Yakalanan kurbağalar
@@ -34444,8 +34475,8 @@ data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\88
 = Steam\userdata\<account>\883710\remote\win64_save içindeki data000.bin (otomatik kayıt) ve dataNNNslot.bin. Oyunun anahtarıyla açılır ve kaydederken sağlama toplamı yeniden hesaplanır; kayıt onu oluşturan hesaba bağlı kalır. Kayıtlar, rütbe ve oynama süresi, envanter ile eşya sandığındaki miktarlar. Eşyalar ve silahlar adıyla listelenir; adı bilinmeyen biri "Item <id>" olarak görünür. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın.
 
 # Resident Evil 3 (2020)
-data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves. Close the game and turn Steam Cloud off for it first.
-= Steam\userdata\<account>\952060\remote\win64_save içindeki data000.bin (otomatik kayıt) ve dataNNNSlot.bin. Oyunun anahtarıyla açılır ve kaydederken sağlama toplamı yeniden hesaplanır; kayıt onu oluşturan hesaba bağlı kalır. Kayıtlar, rütbe ve oynama süresi, envanter ile eşya sandığındaki miktarlar. Eşyalar oyunun kodlarıyla (eşya, sonra silah) listelenir. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın.
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items and weapons are listed by name; one without a known name shows as "Item <id>". Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\952060\remote\win64_save içindeki data000.bin (otomatik kayıt) ve dataNNNSlot.bin. Oyunun anahtarıyla açılır ve kaydederken sağlama toplamı yeniden hesaplanır; kayıt onu oluşturan hesaba bağlı kalır. Kayıtlar, rütbe ve oynama süresi, envanter ile eşya sandığındaki miktarlar. Eşyalar ve silahlar adıyla listelenir; adı bilinmeyen biri "Item <id>" olarak görünür. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın.
 
 Emergency dodges
 = Acil kaçınmalar
@@ -34453,8 +34484,8 @@ Emergency dodges
 Nemesis downed
 = Nemesis yere serildi
 
-Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves
-= Oyun ekranı: kayıt sayısı, oynama süresi, rütbe ve rütbe puanı, öldürülen düşmanlar, Nemesis'in yere serilmesi, acil kaçınmalar, ölümler ve diğer kayıtlar, envanter ile eşya sandığındaki miktarlar (eşyalar oyunun kodlarıyla). Kayıt oyunun anahtarıyla çözülür ve kaydederken sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarla denetlendi
+Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items and weapons by name). The save is decrypted with the game's key and its checksum made again on save
+= Oyun ekranı: kayıt sayısı, oynama süresi, rütbe ve rütbe puanı, öldürülen düşmanlar, Nemesis'in yere serilmesi, acil kaçınmalar, ölümler ve diğer kayıtlar, envanter ile eşya sandığındaki miktarlar (eşyalar ve silahlar adıyla). Kayıt oyunun anahtarıyla çözülür ve kaydederken sağlama toplamı yeniden hesaplanır
 
 # Resident Evil 7: Biohazard
 Restarts
@@ -34476,8 +34507,8 @@ Items crafted
 Game screen: lei, rank points, health, deaths, lei spent, items crafted and the stack sizes in the inventory; a second screen for data00-1.bin edits CP and the number of clears. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves
 = Oyun ekranı: ley, rütbe puanı, sağlık, ölümler, harcanan ley, üretilen eşyalar ve envanterdeki yığın boyutları; data00-1.bin için ikinci bir ekran CP'yi ve bitirme sayısını düzenler. Kayıt oyunun anahtarıyla çözülür ve kaydederken sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarla denetlendi
 
-data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, by the game's item codes. Checked on public saves. Close the game and turn Steam Cloud off for it first.
-= Steam\userdata\<account>\1196590\remote\win64_save içindeki data000.bin (otomatik kayıt) ve dataNNNSlot.bin (CP ve bitirmeler, kendi ekranında açılan data00-1.bin içindedir). Oyunun anahtarıyla açılır ve kaydederken sağlama toplamı yeniden hesaplanır; kayıt onu oluşturan hesaba bağlı kalır. Ley, rütbe puanı, kayıtlar ve envanterdeki yığın boyutları, oyunun eşya kodlarıyla. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın.
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, with every item by name. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\1196590\remote\win64_save içindeki data000.bin (otomatik kayıt) ve dataNNNSlot.bin (CP ve bitirmeler, kendi ekranında açılan data00-1.bin içindedir). Oyunun anahtarıyla açılır ve kaydederken sağlama toplamı yeniden hesaplanır; kayıt onu oluşturan hesaba bağlı kalır. Ley, rütbe puanı, kayıtlar ve envanterdeki yığın boyutları, her eşya adıyla. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın.
 
 data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Checked on public saves. Close the game and turn Steam Cloud off for it first.
 = Steam\userdata\<account>\1196590\remote\win64_save içindeki data00-1.bin: Ekstra İçerik dükkânının CP'si ve bitirme sayısı, tüm yuvalar için ortak. Oyunun anahtarıyla açılır ve kaydederken sağlama toplamı yeniden hesaplanır. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın.
@@ -40826,9 +40857,6 @@ Difficulty beaten
 Equipped, player {0}
 = Kuşanılan, oyuncu {0}
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save
-= Oyun ekranı: her Gungeoneer'ın Hegemony kredileri, denemeleri, ölümleri, öldürmeleri, parası, oynama süresi ve tamamlanan katları ile açılış bayrakları (yenilen patronlar, mağaza açılışları, yardımcı ilerlemesi) işaret kutuları olarak. Kayıt dosyasının XOR şifrelemesi sizin için halledilir. Herkese açık bir kayıtta denendi
-
 Helper and quest progress
 = Yardımcı ve görev ilerlemesi
 
@@ -41215,6 +41243,27 @@ Magic and abilities
 
 Learn all magic
 = Tüm büyüleri öğren
+
+Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= Gil, eşyalar, grup rekorları ile dosyadaki her kayıtlı oyun için her karakterin seviyesi, deneyimi, HP/MP'si, temel istatistikleri ve yetenekleri. Yükleme ekranı kendi özetini tutar; bu özet oyunda bir sonraki kaydetmenizde güncellenir.
+
+Up to 99 of each, including ones you don't have yet. Key items and cards are left alone.
+= Henüz sahip olmadıklarınız dahil her birinden en çok 99. Anahtar eşyalar ve kartlar olduğu gibi kalır.
+
+Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
+= Her birinden en çok 99. Değerli eşyalar, bilgiler ve bir yan hikâyenin isteyebileceği şeyler eklenemez.
+
+AP earned toward each ability. It is learned once the number is full.
+= Her yetenek için kazanılan AP. Sayı dolduğunda yetenek öğrenilir.
+
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities. The save's checksum is updated when you save.
+= Gil, eşyalar, aksesuarlar, dressphere'ler, giysi ızgaraları ile Yuna, Rikku ve Paine'in seviyesi, deneyimi, HP/MP, temel değerleri ve yetenekleri. Kaydın sağlama toplamı kaydederken güncellenir.
+
+Add a plain one with four empty slots
+= Dört boş yuvalı sade bir parça ekle
+
+Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed.
+= Bir parça ekledikten sonra kaydedin; parça listeye girer ve yetenek almaya hazır olur. Seymour'un ve aeonların donanımı listelenmez.
 
 Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
 = Sizde olmayan bir parçayı eklemek için ona bir seviye seçin. Aynı türden birkaç tane varsa en iyisi gösterilir.

@@ -928,6 +928,55 @@ This character hasn't been played yet, so it has no inventory.
 
 {0} free slots
 = {0} 个空位
+# # src/game_ui/re_box.rs
+
+The item goes in a free slot of the box.
+= 物品会放入箱子的一个空位。
+
+# src/game_ui/re_box.rs
+
+Add to the item box
+= 添加到道具箱
+
+Pick an item
+= 选择物品
+
+# src/games.rs
+
+Ammonomicon
+= 枪械图鉴
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, the hidden Gungeoneers, every shop item and unlock flag, and the guns and items of the Ammonomicon by name. The save's XOR encryption is handled for you
+= 游戏界面：每位枪牢人的霸权信用点、局数、死亡、击杀、金钱、游戏时间和通过的楼层，隐藏的枪牢人，所有商店物品和解锁标记，以及按名称列出的枪械图鉴中的枪和物品。存档的 XOR 加密会自动处理
+
+# src/game_ui/gungeon.rs
+
+Unlock every shop item
+= 解锁所有商店物品
+
+Buys every gun and item the Breach shops sell for Hegemony credits, without spending any.
+= 购买裂隙商店以霸权信用点出售的所有枪械和物品，不花费任何霸权信用点。
+
+Hidden Gungeoneers
+= 隐藏的枪牢人
+
+A ticked Gungeoneer can be picked in the Breach.
+= 勾选的枪牢人可以在裂隙中选择。
+
+Fill the Ammonomicon
+= 填满枪械图鉴
+
+Marks every gun and item as found, so its page can be read.
+= 将所有枪械和物品标记为已发现，其页面即可阅读。
+
+Active items
+= 主动物品
+
+Passive items
+= 被动物品
+
+The guns and items you have come across. Ticking one here doesn't put it in shops or chests while it is still locked.
+= 你遇到过的枪械和物品。在这里勾选不会让尚未解锁的物品出现在商店或宝箱中。
 
 # src/game_ui/palworld.rs
 
@@ -3609,9 +3658,6 @@ Paste here
 
 Type to filter…
 = 输入以筛选…
-
-Nothing in this save matches
-= 此存档中没有匹配项
 
 Copy value
 = 复制数值
@@ -12298,8 +12344,8 @@ Slot 8
 Slot points
 = 槽位点数
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
-= SlotA.save（一行版本号，之后是用游戏自己的密钥做过 XOR 的 JSON；两者都会自动处理）。每位枪牢人的统计数据，包括霸权信用点。解锁标记以勾选形式显示在各自的标签页；找到的枪和物品在树状视图中。
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The other tabs hold the hidden Gungeoneers, the Ammonomicon and the unlock flags.
+= SlotA.save（一行版本号，之后是用游戏自己的密钥做过 XOR 的 JSON；两者都会自动处理）。每位枪牢人的统计数据，包括霸权信用点。其他标签页是隐藏的枪牢人、枪械图鉴和解锁标记。
 
 Slots destroyed
 = 已摧毁槽位
@@ -28521,9 +28567,6 @@ Exported {0} names to {1}.
 Files
 = 文件
 
-From this save
-= 来自此存档
-
 Has a screen of its own for this game
 = 此游戏有专属界面
 
@@ -29547,9 +29590,6 @@ Game screen: money (in copper), the crafting room, tavern floor and cellar upgra
 
 e.g. grape
 = 例如 grape
-
-Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
-= 只列出已经携带的道具，每种最多 99 个。贵重品和知识保持不变。
 
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves
 = 游戏界面：金钱（叶）、八名旅人的等级、EXP、JP 和当前 HP/SP、装备、辅助技能、已学会的职业技能，以及按名称的物品数量，直接修改。
@@ -31130,9 +31170,6 @@ GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = 游戏画面：GMP（以及 FOB 钱包）、英雄值和恶魔点数、每位 Mother Base 员工（等级、技能、部门、士气、熟练度、属性加成；有按钮可将所有人晋升为 S++ 并将士气拉满）、资源储备（带“最大制作材料”按钮）、一个开启所有 Mother Base 部门的按钮，以及 Mother Base 和生涯统计计数；存档中的其他所有变量都在“树状”中，使用游戏自己的变量名。写入时会重新完成存档的加密和校验和。Ground Zeroes 存档（Steam\\userdata\\<account>\\311340\\remote 中的 mgsv_gz_save_data_gl_en0/1）会为十六进制视图解密，写入时重做校验和。已在真实存档上试过
 
-Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
-= Gil、道具、饰品、换装球、换装盘，以及尤娜、琉库和佩茵的等级、经验、HP/MP 和基础能力值。保存时会更新存档的校验和。
-
 Only what you already have is listed, up to 99 of each.
 = 只列出你已拥有的，每种最多 99。
 
@@ -31154,14 +31191,8 @@ e.g. ribbon
 e.g. First Steps
 = 例如 First Steps
 
-Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
-= 文件中每个已保存游戏的 Gil、道具、队伍记录以及各角色的等级、经验、HP/MP 和基础属性。读取画面有自己的摘要，会在你下次于游戏中保存时更新。
-
 e.g. potion
 = 例如 potion
-
-Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
-= 只列出已经携带的道具，每种最多 99 个。重要物品和卡片保持不变。
 
 Frogs caught
 = 捕获的青蛙
@@ -34438,8 +34469,8 @@ data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\88
 = Steam\userdata\<account>\883710\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNslot.bin。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。记录、等级和游戏时间，以及物品栏和道具箱中的数量。物品和武器按名称列出；名称未知的显示为“Item <id>”。请先关闭游戏，并为它关闭 Steam 云。
 
 # Resident Evil 3 (2020)
-data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves. Close the game and turn Steam Cloud off for it first.
-= Steam\userdata\<account>\952060\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNSlot.bin。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。记录、等级和游戏时间，以及物品栏和道具箱中的数量。物品以游戏代码列出（物品，然后是武器）。请先关闭游戏，并为它关闭 Steam 云。
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items and weapons are listed by name; one without a known name shows as "Item <id>". Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\952060\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNSlot.bin。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。记录、等级和游戏时间，以及物品栏和道具箱中的数量。物品和武器按名称列出；名称未知的显示为“Item <id>”。请先关闭游戏，并为它关闭 Steam 云。
 
 Emergency dodges
 = 紧急回避
@@ -34447,8 +34478,8 @@ Emergency dodges
 Nemesis downed
 = 击倒追踪者
 
-Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves
-= 游戏界面：存档次数、游戏时间、等级与等级点数、击杀敌人数、击倒追踪者次数、紧急回避、死亡次数等记录，以及物品栏和道具箱中的数量（物品以游戏代码显示）。存档用游戏自带的密钥解密，保存时重新计算校验和。已用公开存档检查
+Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items and weapons by name). The save is decrypted with the game's key and its checksum made again on save
+= 游戏界面：存档次数、游戏时间、等级与等级点数、击杀敌人数、击倒追踪者次数、紧急回避、死亡次数等记录，以及物品栏和道具箱中的数量（物品和武器按名称显示）。存档用游戏自带的密钥解密，保存时重新计算校验和
 
 # Resident Evil 7: Biohazard
 Restarts
@@ -34470,8 +34501,8 @@ Items crafted
 Game screen: lei, rank points, health, deaths, lei spent, items crafted and the stack sizes in the inventory; a second screen for data00-1.bin edits CP and the number of clears. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves
 = 游戏界面：列伊、等级点数、体力、死亡次数、花费的列伊、制作的物品数以及物品栏中的堆叠数量；data00-1.bin 的第二个界面可编辑 CP 和通关次数。存档用游戏自带的密钥解密，保存时重新计算校验和。已用公开存档检查
 
-data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, by the game's item codes. Checked on public saves. Close the game and turn Steam Cloud off for it first.
-= Steam\userdata\<account>\1196590\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNSlot.bin（CP 和通关次数在 data00-1.bin 中，会在单独的界面打开）。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。列伊、等级点数、记录以及物品栏中的堆叠数量（以游戏的物品代码显示）。请先关闭游戏，并为它关闭 Steam 云。
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, with every item by name. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\1196590\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNSlot.bin（CP 和通关次数在 data00-1.bin 中，会在单独的界面打开）。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。列伊、等级点数、记录以及物品栏中的堆叠数量（物品按名称显示）。请先关闭游戏，并为它关闭 Steam 云。
 
 data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Checked on public saves. Close the game and turn Steam Cloud off for it first.
 = Steam\userdata\<account>\1196590\remote\win64_save 中的 data00-1.bin：额外内容商店的 CP 和通关次数，所有存档位共用。用游戏自带的密钥打开，保存时重新计算校验和。请先关闭游戏，并为它关闭 Steam 云。
@@ -40820,9 +40851,6 @@ Difficulty beaten
 Equipped, player {0}
 = 已装备，玩家 {0}
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save
-= 游戏界面：每位枪牢人的霸权信用点、尝试次数、死亡、击杀、金钱、游戏时间和已通关层数，以及解锁标记（已击败的 Boss、商店解锁、帮手进度）以勾选形式显示。存档的 XOR 加密会自动处理。已在公开存档上检查
-
 Helper and quest progress
 = 帮手和任务进度
 
@@ -41209,6 +41237,27 @@ Magic and abilities
 
 Learn all magic
 = 学会全部魔法
+
+Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= 文件中每个已保存游戏的 Gil、道具、队伍记录以及各角色的等级、经验、HP/MP、基础属性和能力。读取画面有自己的摘要，会在你下次于游戏中保存时更新。
+
+Up to 99 of each, including ones you don't have yet. Key items and cards are left alone.
+= 每种最多 99 个，包括还没有的道具。重要物品和卡片保持不变。
+
+Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
+= 每种最多 99 个。贵重品、知识以及支线故事可能需要的物品无法添加。
+
+AP earned toward each ability. It is learned once the number is full.
+= 每个能力已累积的 AP。数值满了就算学会。
+
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities. The save's checksum is updated when you save.
+= Gil、道具、饰品、换装球、换装盘，以及尤娜、琉库和佩茵的等级、经验、HP/MP、基础能力值和能力。保存时会更新存档的校验和。
+
+Add a plain one with four empty slots
+= 添加一件带四个空槽的普通装备
+
+Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed.
+= 添加后保存，该装备就会出现在列表中，可以设置能力。西摩和召唤兽的装备不会列出。
 
 Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
 = 为尚未拥有的装备选择等级即可添加。同类装备有多件时，显示最好的一件。

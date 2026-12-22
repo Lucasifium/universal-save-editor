@@ -928,6 +928,55 @@ This character hasn't been played yet, so it has no inventory.
 
 {0} free slots
 = Свободных ячеек: {0}
+# # src/game_ui/re_box.rs
+
+The item goes in a free slot of the box.
+= Предмет попадает в свободную ячейку ящика.
+
+# src/game_ui/re_box.rs
+
+Add to the item box
+= Добавить в сундук
+
+Pick an item
+= Выберите предмет
+
+# src/games.rs
+
+Ammonomicon
+= Аммономикон
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, the hidden Gungeoneers, every shop item and unlock flag, and the guns and items of the Ammonomicon by name. The save's XOR encryption is handled for you
+= Экран игры: кредиты Гегемонии, забеги, смерти, убийства, деньги, время игры и пройденные этажи каждого Ганджонера, скрытые Ганджонеры, все товары магазинов и флаги открытого, а также оружие и предметы Аммономикона по названиям. Шифрование XOR обрабатывается за вас
+
+# src/game_ui/gungeon.rs
+
+Unlock every shop item
+= Открыть все товары магазинов
+
+Buys every gun and item the Breach shops sell for Hegemony credits, without spending any.
+= Покупает всё оружие и предметы, которые магазины Бреши продают за кредиты Гегемонии, не тратя их.
+
+Hidden Gungeoneers
+= Скрытые ганджонеры
+
+A ticked Gungeoneer can be picked in the Breach.
+= Отмеченного ганджонера можно выбрать в Бреши.
+
+Fill the Ammonomicon
+= Заполнить Аммономикон
+
+Marks every gun and item as found, so its page can be read.
+= Отмечает всё оружие и предметы найденными, чтобы можно было читать их страницы.
+
+Active items
+= Активные предметы
+
+Passive items
+= Пассивные предметы
+
+The guns and items you have come across. Ticking one here doesn't put it in shops or chests while it is still locked.
+= Оружие и предметы, которые вам встречались. Отметка здесь не добавит неоткрытый предмет в магазины и сундуки.
 
 # src/game_ui/palworld.rs
 
@@ -3609,9 +3658,6 @@ Paste here
 
 Type to filter…
 = Введите для фильтра…
-
-Nothing in this save matches
-= В этом сохранении ничего не найдено
 
 Copy value
 = Копировать значение
@@ -12313,8 +12359,8 @@ Slot 8
 Slot points
 = Очки слота
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
-= SlotA.save (строка версии, затем JSON с XOR по собственному ключу игры; оба обрабатываются за вас). Статистика каждого Ганджонера, включая кредиты Гегемонии. Флаги открытого — галочки на отдельных вкладках; найденные оружие и предметы — в Дереве.
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The other tabs hold the hidden Gungeoneers, the Ammonomicon and the unlock flags.
+= SlotA.save (строка версии, затем JSON с XOR по собственному ключу игры; оба обрабатываются за вас). Статистика каждого Ганджонера, включая кредиты Гегемонии. На других вкладках — скрытые Ганджонеры, Аммономикон и флаги открытого.
 
 Slots destroyed
 = Слотов уничтожено
@@ -28517,9 +28563,6 @@ Exported {0} names to {1}.
 Files
 = Файлы
 
-From this save
-= Из этого сохранения
-
 Has a screen of its own for this game
 = Для этой игры есть отдельный экран
 
@@ -29543,9 +29586,6 @@ Game screen: money (in copper), the crafting room, tavern floor and cellar upgra
 
 e.g. grape
 = напр. grape
-
-Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
-= Показаны только предметы, которые уже есть у вас, до 99 каждого. Ценности и знания не меняются.
 
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves
 = Экран игры: деньги (листья), уровень, EXP, JP и текущие HP/SP восьми путников, снаряжение, навыки поддержки, выученные навыки профессий и количество предметов по названию, меняются на месте.
@@ -31129,9 +31169,6 @@ GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Экран игры: GMP (и кошелёк FOB), очки героизма и демона, каждый член персонала Mother Base (ранг, навык, отдел, боевой дух, квалификация, бонус к характеристике; кнопки для повышения всех до S++ и максимального боевого духа), запасы ресурсов с кнопкой «Максимум материалов для крафта», кнопка для открытия всех секций Mother Base, а также счётчики Mother Base и статистики за всё время; все остальные переменные сохранения находятся в дереве под собственными названиями переменных игры. Шифрование и контрольная сумма сохранения переделываются при записи. Сохранения Ground Zeroes (mgsv_gz_save_data_gl_en0/1 в Steam\userdata\<аккаунт>\311340\remote) расшифровываются для шестнадцатеричного просмотра, а контрольная сумма переделывается при записи. Опробовано на реальном сохранении
 
-Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
-= Гили, предметы, аксессуары, сферы костюмов, костюмные сетки, а также уровень, опыт, ОЗ/ОМ и базовые характеристики Юны, Рикку и Пейн. Контрольная сумма сохранения обновляется при записи.
-
 Only what you already have is listed, up to 99 of each.
 = Показано только то, что уже есть, до 99 штук каждого.
 
@@ -31153,14 +31190,8 @@ e.g. ribbon
 e.g. First Steps
 = напр. First Steps
 
-Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
-= Гил, предметы, рекорды отряда, а также уровень, опыт, HP/MP и базовые характеристики каждого персонажа для всех сохранённых игр в файле. Экран загрузки хранит собственную сводку, которая обновится при следующем сохранении в игре.
-
 e.g. potion
 = напр. potion
-
-Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
-= Показаны только предметы, которые уже есть у вас, до 99 каждого. Ключевые предметы и карты не меняются.
 
 Frogs caught
 = Поймано лягушек
@@ -34444,8 +34475,8 @@ data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\88
 = data000.bin (автосохранение) и dataNNNslot.bin в Steam\userdata\<account>\883710\remote\win64_save. Открывается ключом игры, контрольная сумма пересчитывается при сохранении; сохранение остаётся привязанным к создавшей его учётной записи. Рекорды, ранг и время игры, количество в инвентаре и сундуке. Предметы и оружие показаны по названию; без известного названия — как «Item <id>». Сначала закройте игру и отключите для неё Steam Cloud.
 
 # Resident Evil 3 (2020)
-data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves. Close the game and turn Steam Cloud off for it first.
-= data000.bin (автосохранение) и dataNNNSlot.bin в Steam\userdata\<account>\952060\remote\win64_save. Открывается ключом игры, контрольная сумма пересчитывается при сохранении; сохранение остаётся привязанным к создавшей его учётной записи. Рекорды, ранг и время игры, количество в инвентаре и сундуке. Предметы показаны кодами игры (предмет, затем оружие). Сначала закройте игру и отключите для неё Steam Cloud.
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items and weapons are listed by name; one without a known name shows as "Item <id>". Close the game and turn Steam Cloud off for it first.
+= data000.bin (автосохранение) и dataNNNSlot.bin в Steam\userdata\<account>\952060\remote\win64_save. Открывается ключом игры, контрольная сумма пересчитывается при сохранении; сохранение остаётся привязанным к создавшей его учётной записи. Рекорды, ранг и время игры, количество в инвентаре и сундуке. Предметы и оружие показаны по названию; без известного названия — как «Item <id>». Сначала закройте игру и отключите для неё Steam Cloud.
 
 Emergency dodges
 = Экстренные уклонения
@@ -34453,8 +34484,8 @@ Emergency dodges
 Nemesis downed
 = Немезис повержен
 
-Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves
-= Экран игры: число сохранений, время игры, ранг и очки ранга, убитые враги, сколько раз повержен Немезис, экстренные уклонения, смерти и другие рекорды, а также количество в инвентаре и сундуке (предметы по кодам игры). Сохранение расшифровывается ключом игры, его контрольная сумма пересчитывается при сохранении. Проверено на публичных сохранениях
+Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items and weapons by name). The save is decrypted with the game's key and its checksum made again on save
+= Экран игры: число сохранений, время игры, ранг и очки ранга, убитые враги, сколько раз повержен Немезис, экстренные уклонения, смерти и другие рекорды, а также количество в инвентаре и сундуке (предметы и оружие по названию). Сохранение расшифровывается ключом игры, его контрольная сумма пересчитывается при сохранении
 
 # Resident Evil 7: Biohazard
 Restarts
@@ -34476,8 +34507,8 @@ Items crafted
 Game screen: lei, rank points, health, deaths, lei spent, items crafted and the stack sizes in the inventory; a second screen for data00-1.bin edits CP and the number of clears. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves
 = Экран игры: леи, очки ранга, здоровье, смерти, потраченные леи, созданные предметы и размеры стопок в инвентаре; второй экран для data00-1.bin изменяет CP и число прохождений. Сохранение расшифровывается ключом игры, его контрольная сумма пересчитывается при сохранении. Проверено на публичных сохранениях
 
-data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, by the game's item codes. Checked on public saves. Close the game and turn Steam Cloud off for it first.
-= data000.bin (автосохранение) и dataNNNSlot.bin в Steam\userdata\<account>\1196590\remote\win64_save (CP и прохождения хранятся в data00-1.bin, который открывается на своём экране). Открывается ключом игры, контрольная сумма пересчитывается при сохранении; сохранение остаётся привязанным к создавшей его учётной записи. Леи, очки ранга, рекорды и размеры стопок в инвентаре, по кодам предметов игры. Сначала закройте игру и отключите для неё Steam Cloud.
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, with every item by name. Close the game and turn Steam Cloud off for it first.
+= data000.bin (автосохранение) и dataNNNSlot.bin в Steam\userdata\<account>\1196590\remote\win64_save (CP и прохождения хранятся в data00-1.bin, который открывается на своём экране). Открывается ключом игры, контрольная сумма пересчитывается при сохранении; сохранение остаётся привязанным к создавшей его учётной записи. Леи, очки ранга, рекорды и размеры стопок в инвентаре, каждый предмет по названию. Сначала закройте игру и отключите для неё Steam Cloud.
 
 data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Checked on public saves. Close the game and turn Steam Cloud off for it first.
 = data00-1.bin в Steam\userdata\<account>\1196590\remote\win64_save: CP для магазина дополнительного контента и число прохождений, общие для всех слотов. Открывается ключом игры, контрольная сумма пересчитывается при сохранении. Сначала закройте игру и отключите для неё Steam Cloud.
@@ -40826,9 +40857,6 @@ Difficulty beaten
 Equipped, player {0}
 = Экипировка, игрок {0}
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save
-= Экран игры: кредиты Гегемонии, забеги, смерти, убийства, деньги, время игры и пройденные этажи каждого Ганджонера, а также флаги открытого (побеждённые боссы, открытое в магазине, прогресс помощников) в виде галочек. XOR-шифрование сохранения обрабатывается за вас. Проверено на публичном сохранении
-
 Helper and quest progress
 = Прогресс помощников и заданий
 
@@ -41215,6 +41243,27 @@ Magic and abilities
 
 Learn all magic
 = Выучить всю магию
+
+Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= Гил, предметы, рекорды отряда, а также уровень, опыт, HP/MP, базовые характеристики и способности каждого персонажа для всех сохранённых игр в файле. Экран загрузки хранит собственную сводку, которая обновится при следующем сохранении в игре.
+
+Up to 99 of each, including ones you don't have yet. Key items and cards are left alone.
+= До 99 каждого, включая те, которых у вас ещё нет. Ключевые предметы и карты не меняются.
+
+Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
+= До 99 каждого. Нельзя добавить ценности, знания и вещи, которые могут понадобиться в побочной истории.
+
+AP earned toward each ability. It is learned once the number is full.
+= AP, накопленные для каждой способности. Она изучена, когда число полное.
+
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities. The save's checksum is updated when you save.
+= Гили, предметы, аксессуары, сферы костюмов, костюмные сетки, а также уровень, опыт, ОЗ/ОМ, базовые характеристики и способности Юны, Рикку и Пейн. Контрольная сумма сохранения обновляется при записи.
+
+Add a plain one with four empty slots
+= Добавить простой предмет с четырьмя пустыми ячейками
+
+Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed.
+= После добавления сохраните файл, и предмет появится в списке, готовый к способностям. Снаряжение Сеймура и эонов не показано.
 
 Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
 = Выберите уровень для предмета, которого у вас нет, чтобы добавить его. Если одинаковых несколько, показан лучший.

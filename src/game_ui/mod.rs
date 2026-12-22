@@ -18,6 +18,7 @@ mod vampire;
 mod isaac;
 mod spire;
 mod gungeon;
+mod re_box;
 mod cairn;
 mod coop;
 pub mod crafting;
