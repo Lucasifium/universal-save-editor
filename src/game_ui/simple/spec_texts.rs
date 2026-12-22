@@ -476,7 +476,6 @@ pub fn all() -> Vec<&'static str> {
         tr("Shark level"),
         tr("Story progress"),
         tr("Cabin"),
-        tr("SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy."),
         tr("Act 1 currency"),
         tr("Act 2 gold"),
         tr("Most lives"),

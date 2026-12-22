@@ -48,6 +48,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Megami Tensei Fusion Tool (how each Persona 4 Golden Persona starts out; Persona 5 Strikers Persona and skill names)](https://github.com/aqiu384/megaten-fusion-tool) | aqiu384 | Unlicense |
 | [P4G Save Tool (Persona 4 Golden field positions, item, skill and Persona names)](https://github.com/fendevel/P4G-Save-Tool) | Jack P. Fenech | MIT |
 | [save-editors by BtEtta (Final Fantasy XIII party record and item list positions, item and component names; ported)](https://github.com/BtEtta/save-editors) | BtEtta | GPL-3.0 |
+| [ff13-crystarium-save-editor (Final Fantasy XIII equipment table, ability lists, and weapon, accessory and ability names; ported)](https://github.com/Cyane1990/ff13-crystarium-save-editor) | Cyane1990 | GPL-3.0 |
+| [FFModdingWPF (Final Fantasy XIII item and ability tables)](https://github.com/Bartz24/FFModdingWPF) | Bartz24 | MIT |
 | [ffxii-save-editor (Final Fantasy XII The Zodiac Age save layout, encryption and names)](https://github.com/mercurialuke/ffxii-save-editor) | mercurialuke | MIT |
 | [ff12tza-utils (Final Fantasy XII The Zodiac Age item, gambit and license names)](https://github.com/LuminaSapphira/ff12tza-utils) | LuminaSapphira | MIT |
 | [ff9SaveLib (Final Fantasy IX save field order, used to place the item list and party records)](https://github.com/EuanFH/ff9SaveLib) | EuanFH | GPL-3.0 |
@@ -242,6 +244,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [game-tools-collection (PlayStation save layouts, ids and names: Castlevania: Symphony of the Night, Final Fantasy VIII, Final Fantasy Tactics, Chrono Cross, Resident Evil, Crash Bandicoot, Crash Team Racing, Gran Turismo (including garage car and colour names), Kingdom Hearts, Kingdom Hearts II, .hack / Infection, Mutation, Outbreak and Quarantine, Devil May Cry, Dragon Quest VIII, Grandia II, The Bouncer, Dead or Alive 2, Dragon Ball Z: Budokai Tenkaichi 2, Shin Megami Tensei: Lucifer's Call, Grandia, Kagero: Deception II, Rayman, Silent Hill, Tekken, Tekken 2, Tekken 3, Tony Hawk's Skateboarding)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [octopath-save-editor (Octopath Traveler save paths and property names)](https://github.com/AppleBoiy/octopath-save-editor) | AppleBoiy | facts only (file layouts, ids and names), credited |
 | [Darkest Dungeon 2 save editor (save files and value names)](https://github.com/Hyena68/Darkest-Dungeon-SAVE-EDITOR) | Hyena68 | facts only (file layouts, ids and names), credited |
+| [inscryption_save_editor (Inscryption card, item and sigil ids and names)](https://github.com/jlcrochet/inscryption_save_editor) | jlcrochet | facts only (file layouts, ids and names), credited |
 | [final_fantasy_pixel_remaster_save_decrypter (Pixel Remaster key derivation, cipher parameters and file layering, ported)](https://github.com/ReverseTelnet/final_fantasy_pixel_remaster_save_decrypter) | ReverseTelnet | GPL-3.0 |
 | [ffpr-save-cypher (Pixel Remaster 256-bit-block Rijndael padding and layout; facts, no code)](https://github.com/KiameV/ffpr-save-cypher) and [final-fantasy-pr-save-editor (save field names; equipment, magic and ability names, ported)](https://github.com/KiameV/final-fantasy-pr-save-editor) | KiameV | MIT |
 | [ffr-save-editor (Final Fantasy Resonance save container, field names, item, character and level data, ported)](https://github.com/jesus-seijas-sp/ffr-save-editor) and [ffr-save-tracker (the container key)](https://github.com/zabo-dev/ffr-save-tracker) | Jesús Seijas; zabo-dev | MIT |
@@ -346,6 +349,7 @@ Copyright notices of the projects above whose code or tables were used:
 - MandarinJuice (encrypted save layer, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.
 - AutostrongSharp ("Autostrong" save layer and the Devil May Cry 5 key, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.
 - ree-save-editor (RE Engine "Autostrong" keys and layout, ported): kvasszn. Licensed under GPL-3.0.
+- FFModdingWPF (Final Fantasy XIII item and ability tables): Copyright (c) 2023 Bartz24. Licensed under MIT.
 - oni-save-parser (Oxygen Not Included save layout): Copyright (c) 2018 RoboPhred. Licensed under MIT.
 - liblcf (RPG Maker 2000 and 2003 save and database chunk numbers): Copyright (c) 2014-2025 liblcf authors. Licensed under MIT.
 - Gibbed.MassEffect2 / Gibbed.MassEffect3 (Mass Effect save layout): Copyright (c) 2012, 2021 Rick (rick 'at' gibbed 'dot' us). Licensed under Zlib.

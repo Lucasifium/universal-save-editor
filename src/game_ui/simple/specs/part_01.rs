@@ -1746,7 +1746,7 @@ pub(super) const FF13: Spec = Spec {
                 cap: crate::fmt::ff13::STACK,
                 caps: &[],
                 estimate: false,
-                label: "", about: "Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.",
+                label: "", about: "Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.",
             }),
         },
     ],

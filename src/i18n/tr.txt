@@ -1103,6 +1103,88 @@ Aspects
 Newer additions
 = Daha yeni eklenenler
 
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Kaycee's Mod destesi
+
+Act 1
+= 1. Perde
+
+Act 1 deck
+= 1. Perde destesi
+
+Act 2 collection
+= 2. Perde koleksiyonu
+
+Act 2 deck
+= 2. Perde destesi
+
+Act 3
+= 3. Perde
+
+Act 3 currency
+= 3. Perde parası
+
+Act 3 deck
+= 3. Perde destesi
+
+Add a sigil
+= Mühür ekle
+
+Add an item
+= Eşya ekle
+
+Added health
+= Eklenen can
+
+Added power
+= Eklenen güç
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= Eklenen güç, can ve mühürler, bir kartın kamp ateşlerinde, kurban taşlarında ve benzeri yerlerde kazandıklarıdır.
+
+Added sigils
+= Eklenen mühürler
+
+Adds one of each card you don't have yet to the act 2 collection.
+= 2. Perde koleksiyonuna henüz sahip olmadığın her karttan bir tane ekler.
+
+Bounty
+= Başa konan ödül
+
+Cards
+= Kartlar
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= Oyun ekranı: 1., 2. ve 3. perdelerin ve Kaycee's Mod'un desteleri, her kart adıyla seçilir; bir karta eklenen güç, can ve mühürler; eşyalar, para ve canlar; 2. perdenin kart koleksiyonu
+
+Get every act 2 card
+= Tüm 2. Perde kartlarını al
+
+Pelts
+= Postlar
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= Deste 20 kartını korur. Koyduğun kart koleksiyona da eklenir.
+
+This card is in the act 2 deck.
+= Bu kart 2. Perde destesinde.
+
+{0} cards
+= {0} kart
+
 # src/game_ui/noita.rs
 
 A full flask or pouch holds 1000.
@@ -13658,9 +13740,6 @@ e.g. Smithing
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. Kayıt düzenlemek için çözülür ve kaydederken yeniden şifrelenir. Gil 9.999.999'a, eşya ve bileşenler 99'a kadar çıkar. HP, güç ve büyü, silah ve aksesuarlar hariç karakterin kendi değerleridir.
 
-Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
-= Zaten sahip olduğunuz her bileşeni ve katalizörü oyunun sınırı olan 99'a yükseltir. Eşyalar ve anahtar eşyalar olduğu gibi kalır.
-
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = Kayıt slotu klasöründeki generalprogress.bepis. Her silah varyantı sahipken 1, değilken 0'dır; seviye dosyaları (lvlNprogress.bepis) rütbeleri ve sırları tutar.
 
@@ -26061,9 +26140,6 @@ Zeni
 Cabin
 = Kabin
 
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption içindeki SaveFile.gwsave. Kaydın ham değerleri uydurma adlarla gösterilir ve olduğu gibi geri yazılır. Önce oyunu kapatın ve bir kopya saklayın.
-
 Act 1 currency
 = Perde 1 para birimi
 
@@ -28763,9 +28839,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = Oyun ekranı: hesap seviyesi ve deneyimi, rütbe, zorluk ile her sınıfın ve silahın seviyesi ve deneyimi. Oyun kaydın her baytını bir eksik yazar; bu geri alınır ve yeniden uygulanır, geri kalanı (kozmetikler, modlar, meydan okuma sayaçları) Ağaç düzenlemesi için açılır. Herkese açık bir kayıtta denetlendi
 
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= Oyun ekranı: 1. perdenin para birimi ve canları, 2. perdenin altını ve açılan paketler, oynama süresi. Kaydın ham değerleri uydurma adlarla gösterilir ve olduğu gibi geri yazılır. Herkese açık bir kayıtta denetlendi
-
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = Oyun ekranı: antimadde, sonsuzluk puanları, ebediyet puanları, gerçeklik makineleri ve arkasındaki sayaçlar (galaksiler, güçlendirmeler, replicanti, genleşme, avantaj puanları). Seçenekler > Kaydetme > Kaydı dosya olarak dışa aktar'dan metni açar (PC ve mobil biçimleri). Herkese açık örnek kayıtlarda denetlendi
 
@@ -29065,9 +29138,6 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves
 = Oyun ekranı: gil, hikâye ilerlemesi ve Triple Triad rekoru, partinin deneyimi, HP'si ve istatistik bonusları, stoktaki her büyü, Guardian Force'lar (deneyim, HP, edinilen), tüm 198 çanta slotu ve her Triple Triad kartının miktarı. Kaydın CRC'si yeniden yazılır. Herkese açık kayıtlarda denetlendi
-
-Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves
-= Oyun ekranı: gil, her grup üyesinin CP, HP, güç ve büyü değerleri, eşya ve bileşen sayıları ile üretim malzemelerini en üste çıkarma düğmesi. Kaydın şifresi çözülür, düzenlenir ve sağlama toplamı yeniden yazılarak yeniden şifrelenir. Herkese açık kayıtlarda denetlendi
 
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves
 = Oyun ekranı: altın ve jetonlar, her parti üyesinin seviyesi, deneyimi, HP'si, MP'si, SP'si, nitelikleri, ekipmanı ve durumları ile her eşya, silah, zırh, aksesuar, mana yumurtası ve değerli eşyanın stoku. Herkese açık kayıtlarda denetlendi
@@ -40910,6 +40980,15 @@ Magic and abilities
 
 Learn all magic
 = Tüm büyüleri öğren
+
+Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
+= Sizde olmayan bir parçayı eklemek için ona bir seviye seçin. Aynı türden birkaç tane varsa en iyisi gösterilir.
+
+Abilities of roles this character doesn't have yet are left out.
+= Bu karakterin henüz sahip olmadığı rollerin yetenekleri listelenmez.
+
+Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.
+= Her bileşeni ve katalizörü oyunun sınırı olan 99'a getirir ve sizde olmayanları ekler. Eşyalar ve anahtar eşyalar olduğu gibi kalır.
 
 A save slot of KHBbSFM_WW.png (PC).
 = KHBbSFM_WW.png dosyasının bir kayıt yuvası (PC).

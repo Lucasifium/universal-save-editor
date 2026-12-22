@@ -1103,6 +1103,88 @@ Aspects
 Newer additions
 = 新しめの追加分
 
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Kaycee's Modのデッキ
+
+Act 1
+= 第1幕
+
+Act 1 deck
+= 第1幕のデッキ
+
+Act 2 collection
+= 第2幕のコレクション
+
+Act 2 deck
+= 第2幕のデッキ
+
+Act 3
+= 第3幕
+
+Act 3 currency
+= 第3幕の通貨
+
+Act 3 deck
+= 第3幕のデッキ
+
+Add a sigil
+= 印を追加
+
+Add an item
+= アイテムを追加
+
+Added health
+= 追加した体力
+
+Added power
+= 追加した攻撃力
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= 追加した攻撃力、体力、印は、焚き火や生贄の石などでカードが得たものです。
+
+Added sigils
+= 追加した印
+
+Adds one of each card you don't have yet to the act 2 collection.
+= 第2幕のコレクションに、まだ持っていないカードを1枚ずつ追加します。
+
+Bounty
+= 賞金
+
+Cards
+= カード
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= ゲーム画面：第1～3幕とKaycee's Modのデッキ（カードは名前で選択）、カードに追加した攻撃力・体力・印、アイテム、通貨、ライフ、第2幕のカードコレクション
+
+Get every act 2 card
+= 第2幕のカードをすべて入手
+
+Pelts
+= 毛皮
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= デッキは20枚のままです。入れ替えたカードはコレクションにも追加されます。
+
+This card is in the act 2 deck.
+= このカードは第2幕のデッキに入っています。
+
+{0} cards
+= {0}枚
+
 # src/game_ui/noita.rs
 
 A full flask or pouch holds 1000.
@@ -13655,9 +13737,6 @@ e.g. Smithing
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat。セーブは編集のために復号され、保存時に再び暗号化されます。ギルは 9,999,999 まで、アイテムと素材は 99 まで。HP・物理・魔力は武器やアクセサリを除いたキャラクター自身の値です。
 
-Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
-= 所持している素材と触媒をすべて、ゲームの上限である 99 にします。アイテムと大切なものは変更しません。
-
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = セーブスロットフォルダ内の generalprogress.bepis。各武器バリアントは所持なら 1、未所持なら 0 です。レベルファイル（lvlNprogress.bepis）にはランクとシークレットが入っています。
 
@@ -26056,9 +26135,6 @@ Zeni
 Cabin
 = 小屋
 
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption の SaveFile.gwsave。セーブ内のキーなしの値は仮の名前で表示され、元のまま書き戻されます。先にゲームを閉じ、コピーを残してください。
-
 Act 1 currency
 = 第1幕の通貨
 
@@ -28761,9 +28837,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = ゲーム画面: アカウントのレベルと経験値、ランク、難易度、すべてのクラスと武器のレベルと経験値。ゲームはセーブの全バイトを 1 小さい値で書き込みますが、これは元に戻して再度適用されます。残り (コスメティック、Mod、チャレンジのカウンター) はツリー編集で開きます。公開セーブで確認済みですが
 
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= ゲーム画面: 第 1 幕の通貨とライフ、第 2 幕のゴールドと開封したパック数、プレイ時間。セーブの名前のない値は仮の名前で表示され、元のまま書き戻されます。公開セーブで確認済みですが
-
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = ゲーム画面: 反物質、無限ポイント、永遠ポイント、リアリティマシン、およびその背後にあるカウンター (銀河、ブースト、レプリカンティ、膨張、パークポイント)。Options > Saving > Export save as file (PC とモバイル形式) で出力されたテキストを開きます。公開サンプルのセーブで確認済みですが
 
@@ -29063,9 +29136,6 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves
 = ゲーム画面: ギル、ストーリーの進行状況と Triple Triad の記録、パーティの経験値、HP、ステータスボーナス、ストックしているすべての魔法、ガーディアンフォース (経験値、HP、入手状況)、198 個すべてのバッグスロット、各 Triple Triad カードの枚数。セーブの CRC は書き直されます。公開セーブで確認済みですが
-
-Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves
-= ゲーム画面: ギル、各メンバーの CP・HP・物理・魔力、アイテムと素材の所持数（素材を最大にするボタン付き）。セーブは復号して編集し、チェックサムを書き直して再び暗号化します。公開セーブで確認済みですが
 
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves
 = ゲーム画面: ゴールドとコイン、各パーティメンバーのレベル、経験値、HP、MP、SP、能力値、装備、状態異常、すべてのアイテム、武器、防具、アクセサリー、マナの卵、貴重品のストック。公開セーブで確認済みですが
@@ -40900,6 +40970,15 @@ Magic and abilities
 
 Learn all magic
 = 魔法をすべて習得
+
+Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
+= 持っていない装備はレベルを選ぶと追加されます。同じ種類を複数持っている場合は、一番良いものが表示されます。
+
+Abilities of roles this character doesn't have yet are left out.
+= このキャラクターがまだ持っていないロールのアビリティは表示されません。
+
+Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.
+= すべての素材と触媒をゲームの上限である 99 にし、持っていないものは追加します。アイテムと大切なものは変更しません。
 
 A save slot of KHBbSFM_WW.png (PC).
 = KHBbSFM_WW.png のセーブスロット1つ（PC）。
