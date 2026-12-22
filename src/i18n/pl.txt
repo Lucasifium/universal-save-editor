@@ -43177,6 +43177,27 @@ Magic and abilities
 Learn all magic
 = Naucz całej magii
 
+S-Tokens
+= S-Tokens
+
+G-Tokens
+= G-Tokens
+
+Sets the Onyx Steel and ingredients you carry to 99, a full stack.
+= Ustawia posiadany Onyx Steel i składniki na 99, czyli pełny stos.
+
+savedata from the folder of a save. The party, sepith and items.
+= savedata z folderu zapisu. Drużyna, sepith i przedmioty.
+
+Game screen: mira, S-Tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Ekran gry: mira, S-Tokens, sepith, poziom trudności, doświadczenie, HP, EP i CP każdej postaci oraz wszystkie przedmioty według nazw. Możesz dodawać przedmioty, których nie masz
+
+Game screen: mira, G-Tokens, casino tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Ekran gry: mira, G-Tokens, żetony kasynowe, sepith, poziom trudności, doświadczenie, HP, EP i CP każdej postaci oraz wszystkie przedmioty według nazw. Możesz dodawać przedmioty, których nie masz
+
+Game screen: mira, medals, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Ekran gry: mira, medale, sepith, poziom trudności, doświadczenie, HP, EP i CP każdej postaci oraz wszystkie przedmioty według nazw. Możesz dodawać przedmioty, których nie masz
+
 Game screen: mira, DP, medals, sepith, difficulty, bonds, each character's level, HP, EP, CP and stats, and the bag with every item by name. You can add items you don't have
 = Ekran gry: mira, DP, medale, sepith, poziom trudności, więzi, poziom, HP, EP, CP i statystyki każdej postaci oraz torba z każdym przedmiotem po nazwie. Możesz dodać przedmioty, których nie masz
 

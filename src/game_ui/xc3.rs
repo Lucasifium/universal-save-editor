@@ -113,7 +113,7 @@ pub fn birth_by_sleep(ui: &mut Ui, cx: &mut GameCtx) {
     per_character(ui, cx, "/Commands", tr("Commands"), about);
 }
 
-/// Trails through Daybreak, Trails in the Sky 1st Chapter and Trails to Azure: the bag with a tab for each kind of item.
+/// The Trails games: the bag with a tab for each kind of item.
 pub fn trails(ui: &mut Ui, cx: &mut GameCtx) {
     let bag = [
         (tr("Supplies"), "/Items/Supplies"),
@@ -131,14 +131,17 @@ pub fn trails(ui: &mut Ui, cx: &mut GameCtx) {
         (tr("Fish and bait"), "/Items/Fish and bait"),
     ];
     let bag: Vec<_> = bag.into_iter().filter(|(_, p)| cx.get(p).is_some()).map(|(n, p)| (n.to_string(), p.to_string())).collect();
-    // The limits of Trails in the Sky aren't known for certain.
+    // The limits of Trails in the Sky aren't known for certain, nor that of the U-Materials after the first Daybreak.
+    let later = ["/Party/S-Tokens", "/Party/G-Tokens"].iter().any(|p| cx.get(p).is_some());
     let tip = if cx.get("/Alignment").is_some() {
         Some(tr("Sets the U-Materials you carry to 250, and the Onyx Steel and ingredients to 99. That is the most the game holds."))
+    } else if later {
+        Some(tr("Sets the Onyx Steel and ingredients you carry to 99, a full stack."))
     } else {
         cx.get("/Bonding").is_some().then(|| tr("Sets the U-Materials, ores, cloths and ingredients you carry to 99, the most the game holds."))
     };
     if let Some(tip) = tip {
-        let rows: Vec<_> = ["/Items/Upgrade materials", "/Items/Ingredients"].iter().flat_map(|g| below(cx, g, true, i64::MAX)).collect();
+        let rows: Vec<_> = ["/Items/Upgrade materials", "/Items/Ingredients"].iter().flat_map(|g| below(cx, g, true, i64::MAX)).filter(|(_, n)| !later || *n == crate::fmt::trails::STACK).collect();
         if !rows.is_empty() && super::quick_button(ui, tr("Max crafting materials"), tip) {
             for (p, n) in rows {
                 cx.set(&p, n.into());

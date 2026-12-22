@@ -147,8 +147,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [bioshock-infinite-profile-manager (BioShock Infinite player state, infusion item ids, currency block and limits)](https://github.com/Baistus/bioshock-infinite-profile-manager) | Baistus | MIT |
 | [prey-save-editor (Prey save container: RC4 key, chunks and MD5)](https://github.com/Shere-Khan510/prey-save-editor) | Shere-Khan510 | MIT |
 | [stellar-blade-all-in-one (Stellar Blade EVAS envelope and its CRC-32)](https://github.com/birxx284/stellar-blade-all-in-one) | birxx284 | Apache-2.0 |
-| [Trails Save Editor (Trails through Daybreak and Trails in the Sky 1st Chapter save format notes)](https://github.com/Kolendi7/Trails-Save-Editor) | Kolendi | MIT |
-| [kiseki_ce (Trails through Daybreak and Trails in the Sky 1st Chapter item lists)](https://github.com/eArmada8/kiseki_ce) | eArmada8 | GPL-3.0 |
+| [Trails Save Editor (Trails through Daybreak, Trails beyond the Horizon and Trails in the Sky save format notes)](https://github.com/Kolendi7/Trails-Save-Editor) | Kolendi | MIT |
+| [kiseki_ce (Trails through Daybreak, Trails beyond the Horizon and Trails in the Sky item lists)](https://github.com/eArmada8/kiseki_ce) | eArmada8 | GPL-3.0 |
 | [TrailsintheSky1stChapter (Trails in the Sky 1st Chapter save checksum and field positions)](https://github.com/turtle-insect/TrailsintheSky1stChapter) | turtle-insect | GPL-3.0 |
 | LZARI (the compression in Action Replay Max saves, ported) | Haruhiko Okumura; memory-buffer version by Luigi Auriemma and Wesley Castro | free use, as its author states |
 | [save-decrypters (per-game test vectors used for checks only)](https://github.com/bucanero/save-decrypters) | Damian Parrino (bucanero) and contributors | GPL-3.0-or-later |

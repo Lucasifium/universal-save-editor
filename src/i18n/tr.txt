@@ -43174,6 +43174,27 @@ Magic and abilities
 Learn all magic
 = Tüm büyüleri öğren
 
+S-Tokens
+= S-Tokens
+
+G-Tokens
+= G-Tokens
+
+Sets the Onyx Steel and ingredients you carry to 99, a full stack.
+= Taşıdığınız Onyx Steel ve malzemeleri 99 yapar, yani tam bir yığın.
+
+savedata from the folder of a save. The party, sepith and items.
+= Bir kaydın klasöründeki savedata. Grup, sepith ve eşyalar.
+
+Game screen: mira, S-Tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Oyun ekranı: mira, S-Tokens, sepith, zorluk, her karakterin deneyimi, HP, EP ve CP'si ve adlarıyla tüm eşyalar. Sahip olmadığınız eşyaları ekleyebilirsiniz
+
+Game screen: mira, G-Tokens, casino tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Oyun ekranı: mira, G-Tokens, kumarhane jetonları, sepith, zorluk, her karakterin deneyimi, HP, EP ve CP'si ve adlarıyla tüm eşyalar. Sahip olmadığınız eşyaları ekleyebilirsiniz
+
+Game screen: mira, medals, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Oyun ekranı: mira, madalyalar, sepith, zorluk, her karakterin deneyimi, HP, EP ve CP'si ve adlarıyla tüm eşyalar. Sahip olmadığınız eşyaları ekleyebilirsiniz
+
 Game screen: mira, DP, medals, sepith, difficulty, bonds, each character's level, HP, EP, CP and stats, and the bag with every item by name. You can add items you don't have
 = Oyun ekranı: mira, DP, madalyalar, sepith, zorluk, bağlar, her karakterin seviyesi, HP, EP, CP ve özellikleri ile her eşyanın adıyla göründüğü çanta. Sahip olmadığınız eşyaları ekleyebilirsiniz
 

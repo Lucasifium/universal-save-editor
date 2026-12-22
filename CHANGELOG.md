@@ -85,6 +85,8 @@
 - Dragon Quest Builders 2: items are shown by name, new ones can be added, and materials can be set to never run out. Mini medals now work in saves from the first game version.
 - Trails to Azure: every item by name, with adding items you don't have, bonds, and levels above 99.
 - The Legend of Heroes: Trails through Daybreak: new screen for mira, sepith, alignment, the party and every item by name, with adding items you don't have.
+- The Legend of Heroes: Trails through Daybreak II and Trails beyond the Horizon: new screens for mira, tokens, sepith, the party and every item by name, with adding items you don't have.
+- Trails in the Sky 2nd Chapter: new screen for mira, medals, sepith, the party and every item by name, with adding items you don't have.
 - Trails in the Sky 1st Chapter: characters are shown by name, and you can set or add every item. Edited saves are now packed the way the game expects.
 - Ys VIII: saves from Ys: Memories of Celceta are no longer mistaken for Ys VIII saves.
 - Secret of Mana (2018): new screen for money, the party, healing items, and weapon and magic skills.

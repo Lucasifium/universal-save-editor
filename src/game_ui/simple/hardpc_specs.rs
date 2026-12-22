@@ -220,12 +220,41 @@ pub const DAYBREAK: Spec = Spec {
     subtitle: tx("user.dat from the folder of a save. The party, L.G.C. alignment, sepith and items."),
     tiles: &[(tx("Mira"), "/Party/Mira")],
     sections: &[
-    Section { title: tx("Difficulty"), rows: &[(tx("Command battles"), "/Party/Difficulty"), (tx("Field battles"), "/Party/Field difficulty")] },
+    TRAILS_DIFFICULTY,
     Section { title: tx("L.G.C. alignment (points)"), rows: &[(tx("Law"), "/Alignment/Law"), (tx("Gray"), "/Alignment/Gray"), (tx("Chaos"), "/Alignment/Chaos")] },
     ],
     lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
     tables: &[TRAILS_PARTY],
 };
+
+pub const DAYBREAK2: Spec = Spec {
+    name: "The Legend of Heroes: Trails through Daybreak II",
+    tab: "Party",
+    accent: (190, 70, 90),
+    kind: Some(crate::fmt::trails::DAYBREAK_2),
+    markers: &["/Party/Mira", "/Items"],
+    subtitle: tx("user.dat from the folder of a save. The party, sepith and items."),
+    tiles: &[(tx("Mira"), "/Party/Mira"), (tx("S-Tokens"), "/Party/S-Tokens")],
+    sections: &[TRAILS_DIFFICULTY],
+    lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[TRAILS_PARTY],
+};
+
+pub const HORIZON: Spec = Spec {
+    name: "The Legend of Heroes: Trails beyond the Horizon",
+    tab: "Party",
+    accent: (90, 110, 210),
+    kind: Some(crate::fmt::trails::HORIZON),
+    markers: &["/Party/Mira", "/Items"],
+    subtitle: tx("user.dat from the folder of a save. The party, sepith and items."),
+    tiles: &[(tx("Mira"), "/Party/Mira"), (tx("G-Tokens"), "/Party/G-Tokens"), (tx("Casino tokens"), "/Party/Casino tokens")],
+    sections: &[TRAILS_DIFFICULTY],
+    lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[TRAILS_PARTY],
+};
+
+const TRAILS_DIFFICULTY: Section =
+    Section { title: tx("Difficulty"), rows: &[(tx("Command battles"), "/Party/Difficulty"), (tx("Field battles"), "/Party/Field difficulty")] };
 
 const TRAILS_PARTY: Table = Table {
     title: tx("Characters"), path: "/Characters", name: &[],
@@ -242,6 +271,19 @@ pub const SKY1ST: Spec = Spec {
     markers: &["/Party/Mira", "/Items"],
     subtitle: tx("user.dat from the folder of a save. The party, sepith and items."),
     tiles: &[(tx("Mira"), "/Party/Mira")],
+    sections: &[Section { title: tx("Difficulty"), rows: &[(tx("Difficulty"), "/Party/Difficulty")] }],
+    lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[TRAILS_PARTY],
+};
+
+pub const SKY2ND: Spec = Spec {
+    name: "Trails in the Sky 2nd Chapter",
+    tab: "Bracers",
+    accent: (90, 150, 200),
+    kind: Some(crate::fmt::trails::SKY_2ND),
+    markers: &["/Party/Mira", "/Items"],
+    subtitle: tx("savedata from the folder of a save. The party, sepith and items."),
+    tiles: &[(tx("Mira"), "/Party/Mira"), (tx("Medals"), "/Party/Medals")],
     sections: &[Section { title: tx("Difficulty"), rows: &[(tx("Difficulty"), "/Party/Difficulty")] }],
     lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
     tables: &[TRAILS_PARTY],

@@ -276,7 +276,7 @@ The games with a screen of their own are listed under *Game screens* above.
 | Super Mario RPG: Legend of the Seven Stars | `.srm` / `.sav` (SNES, four slots with a byte-sum check; the sum is made again for each edited slot) | public sample |
 | Grand Theft Auto IV | `SGTA400` … `SGTA414` (32 `BLOCK` sections and a byte sum; money, health, armor, ammo and statistics patched in place, the sum moved by the change) | a public save |
 | Dragon Quest Builders 2 | `CMNDAT.BIN` (`aerC` header, zlib; numbers patched in place, new items go to free bag slots, the file keeps its size) | public saves of both layouts |
-| Trails through Daybreak, Trails in the Sky 1st Chapter | `user.dat` (one zstd frame with its length in the header, or plain; numbers patched in place, the CRC-32 at 0x08 rewritten) | public saves of both games |
+| Trails through Daybreak I and II, Trails beyond the Horizon, Trails in the Sky 1st and 2nd Chapter | `user.dat` (one zstd frame with its length in the header, or plain) or `savedata` of the 2nd Chapter (that frame with the picture and text of the slot); numbers patched in place, the CRC-32 at 0x08 rewritten | public saves of all five games |
 | Trails to Azure, Ao no Kiseki KAI | `savedata.dat` (one zstd frame, or plain) and `NNN_save.bin` (AES-128-CBC); the bag is one list of item numbers and counts, rewritten when an item is added or removed; both checksums at the end rewritten | public save of the NISA release |
 | Stranger of Paradise: Final Fantasy Origin | `SAVEDATA.BIN` (AES-128-CBC over the whole file; fixed offsets, numbers patched in place) | public save |
 | Secret of Mana (2018) | `slot_NN.sav`, `slot_auto.sav` (`MRDA`, named records without a checksum; numbers patched in place) | public saves |

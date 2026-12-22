@@ -43174,6 +43174,27 @@ Magic and abilities
 Learn all magic
 = Выучить всю магию
 
+S-Tokens
+= S-Tokens
+
+G-Tokens
+= G-Tokens
+
+Sets the Onyx Steel and ingredients you carry to 99, a full stack.
+= Ставит имеющиеся Onyx Steel и ингредиенты на 99, полную стопку.
+
+savedata from the folder of a save. The party, sepith and items.
+= savedata из папки сохранения. Отряд, Sepith и предметы.
+
+Game screen: mira, S-Tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Экран игры: Mira, S-Tokens, Sepith, сложность, опыт, HP, EP и CP каждого персонажа и все предметы по названиям. Можно добавлять предметы, которых у вас нет
+
+Game screen: mira, G-Tokens, casino tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Экран игры: Mira, G-Tokens, жетоны казино, Sepith, сложность, опыт, HP, EP и CP каждого персонажа и все предметы по названиям. Можно добавлять предметы, которых у вас нет
+
+Game screen: mira, medals, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Экран игры: Mira, медали, Sepith, сложность, опыт, HP, EP и CP каждого персонажа и все предметы по названиям. Можно добавлять предметы, которых у вас нет
+
 Game screen: mira, DP, medals, sepith, difficulty, bonds, each character's level, HP, EP, CP and stats, and the bag with every item by name. You can add items you don't have
 = Экран игры: Mira, DP, медали, Sepith, сложность, узы, уровень, HP, EP, CP и характеристики каждого персонажа, а также сумка, где каждый предмет назван. Можно добавить предметы, которых у вас нет
 

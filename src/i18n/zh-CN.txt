@@ -43168,6 +43168,27 @@ Magic and abilities
 Learn all magic
 = 学会全部魔法
 
+S-Tokens
+= S-Tokens
+
+G-Tokens
+= G-Tokens
+
+Sets the Onyx Steel and ingredients you carry to 99, a full stack.
+= 将携带的 Onyx Steel 和食材设为 99，即一组的上限。
+
+savedata from the folder of a save. The party, sepith and items.
+= 存档文件夹中的 savedata。队伍、Sepith和物品。
+
+Game screen: mira, S-Tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= 游戏界面：Mira、S-Tokens、Sepith、难度、每个角色的经验、HP、EP 和 CP，以及按名称列出的全部物品。可以添加没有的物品
+
+Game screen: mira, G-Tokens, casino tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= 游戏界面：Mira、G-Tokens、赌场代币、Sepith、难度、每个角色的经验、HP、EP 和 CP，以及按名称列出的全部物品。可以添加没有的物品
+
+Game screen: mira, medals, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= 游戏界面：Mira、奖牌、Sepith、难度、每个角色的经验、HP、EP 和 CP，以及按名称列出的全部物品。可以添加没有的物品
+
 Game screen: mira, DP, medals, sepith, difficulty, bonds, each character's level, HP, EP, CP and stats, and the bag with every item by name. You can add items you don't have
 = 游戏界面：Mira、DP、奖章、Sepith、难度、羁绊，每个角色的等级、HP、EP、CP和属性，以及按名称列出全部物品的背包。可以添加没有的物品
 

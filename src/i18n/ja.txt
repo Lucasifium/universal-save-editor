@@ -43164,6 +43164,27 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+S-Tokens
+= S-Tokens
+
+G-Tokens
+= G-Tokens
+
+Sets the Onyx Steel and ingredients you carry to 99, a full stack.
+= 所持しているOnyx Steelと食材を、1種類の上限の99にします。
+
+savedata from the folder of a save. The party, sepith and items.
+= セーブフォルダーの savedata。パーティ、セピス、アイテム。
+
+Game screen: mira, S-Tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= ゲーム画面: ミラ、S-Tokens、セピス、難易度、各キャラクターの経験値・HP・EP・CP、すべてのアイテム (名前で表示)。持っていないアイテムも追加できます
+
+Game screen: mira, G-Tokens, casino tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= ゲーム画面: ミラ、G-Tokens、カジノコイン、セピス、難易度、各キャラクターの経験値・HP・EP・CP、すべてのアイテム (名前で表示)。持っていないアイテムも追加できます
+
+Game screen: mira, medals, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= ゲーム画面: ミラ、メダル、セピス、難易度、各キャラクターの経験値・HP・EP・CP、すべてのアイテム (名前で表示)。持っていないアイテムも追加できます
+
 Game screen: mira, DP, medals, sepith, difficulty, bonds, each character's level, HP, EP, CP and stats, and the bag with every item by name. You can add items you don't have
 = ゲーム画面: ミラ、DP、メダル、セピス、難易度、絆、各キャラクターのレベル、HP、EP、CP、能力値、そしてバッグの全アイテムを名前で表示。持っていないアイテムも追加できます
 
