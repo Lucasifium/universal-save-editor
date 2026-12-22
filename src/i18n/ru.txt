@@ -28414,9 +28414,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
 = Экран игры: чётки, осколки раковин, маски, шёлк, игла, способности, гербы, инструменты и предметы; расшифровывается и снова шифруется при сохранении.
 
-Game screen: rupees, monster parts, max hearts and stamina, Korok seeds, boss counts, play time, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version. Checked on a public save
-= Экран игры: рупии, части монстров, максимум сердец и выносливости, семена корок, счётчики боссов, время игры, а также количество материалов (с кнопкой «Максимум материалов для крафта» до предела игры в 999), еда и стрелы по названию. Сохранения Wii U и Switch любой версии игры. Проверено на публичном сохранении
-
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save
 = Экран игры: счёт, жизни, уровень, здоровье, мана, четыре характеристики, очки для распределения и боезапас каждого оружия. Проверено на публичном сохранении
 
@@ -42148,3 +42145,72 @@ personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, st
 
 {0}: one slot holds {1} at most
 = {0}: в одной ячейке помещается не больше {1}
+
+Auto or Manual save files from the Switch game: money, every character's class, level, stats, equipment and skills, the convoy, items, bonds and supports.
+= Файлы сохранений Auto или Manual игры для Switch: деньги, класс, уровень, характеристики, снаряжение и навыки каждого персонажа, обоз, предметы, узы и поддержка.
+
+Bond fragments
+= Осколки уз
+
+Bond rings
+= Кольца уз
+
+Close the game or emulator first. A new class starts at its first level, as in the game, unless you set the level too. Names show in English.
+= Сначала закройте игру или эмулятор. Новый класс начинается с первого уровня, как в игре, если не задать и уровень. Названия показаны на английском.
+
+Convoy
+= Обоз
+
+Copies
+= Количество копий
+
+Emblem bonds
+= Узы с Эмблемами
+
+Forge level
+= Уровень ковки
+
+Ingots
+= Слитки
+
+Inherited skill 1
+= Унаследованный навык 1
+
+Inherited skill 2
+= Унаследованный навык 2
+
+Sets iron, steel and silver ingots to 9999, the most the game keeps.
+= Ставит железные, стальные и серебряные слитки на 9999, максимум в игре.
+
+Supports
+= Поддержка
+
+Unit
+= Боец
+
+Uses
+= Использования
+
+With
+= С кем
+
+{0}: this character already knows a stronger version
+= {0}: персонаж уже знает более сильный вариант
+
+Game screens: Bells, Nook Miles, pockets, storage, recipes, reactions, turnip prices, villager friendship, house loans and the island's fruit, flower, airport colour and hemisphere, with a Max crafting materials button. Decrypted with the header file beside the save and encrypted again
+= Игровые экраны: колокольчики, мили Нука, карманы, хранилище, рецепты, реакции, цены на репу, дружба жителей, кредиты за дом, а также фрукт, цветок, цвет аэропорта и полушарие острова, с кнопкой максимума материалов. Расшифровывается файлом заголовка рядом с сохранением и шифруется снова
+
+Game screen: rupees, max hearts and stamina, Korok seeds, weapon, bow and shield durability and bonuses, armour upgrades and dyes, horse bonds, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version
+= Игровой экран: рупии, максимум сердец и выносливости, семена короков, прочность и бонусы оружия, луков и щитов, улучшения и окраска одежды, привязанность лошадей, а также количество материалов (с кнопкой максимума материалов до предела игры 999), еды и стрел по названиям. Сохранения Wii U и Switch любой версии
+
+main.dat and Villager0\personal.dat, each with its header file beside it (title id 01006F8002326000)
+= main.dat и Villager0\personal.dat, рядом с каждым его файл заголовка (ID игры 01006F8002326000)
+
+Game screen: money, bond fragments, difficulty and mode; every character's class, level, experience, skill points, stats, inherited skills and equipment; the convoy, items, ingots (with a Max crafting materials button), Emblem bonds, supports and bond rings
+= Игровой экран: деньги, осколки уз, сложность и режим; класс, уровень, опыт, очки навыков, характеристики, унаследованные навыки и снаряжение каждого персонажа; обоз, предметы, слитки (с кнопкой максимума материалов), узы с Эмблемами, поддержка и кольца уз
+
+Auto or Manual0 (title id 0100A6301214E000)
+= Auto или Manual0 (ID игры 0100A6301214E000)
+
+Level {0} is too high for this class, which ends at level {1}
+= Уровень {0} слишком высок для этого класса: он заканчивается на уровне {1}

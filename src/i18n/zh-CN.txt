@@ -28418,9 +28418,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
 = 游戏界面：念珠、壳片、面具、丝线、骨针、能力、纹章、工具和物品；会解密，并在保存时重新加密。
 
-Game screen: rupees, monster parts, max hearts and stamina, Korok seeds, boss counts, play time, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version. Checked on a public save
-= 游戏界面：卢比、怪物部位、最大心数和耐力、Korok 种子、Boss 击败次数、游戏时间，以及按名称列出的材料数量（带有按游戏上限 999 补满的“制作材料拉满”按钮）、食物和箭矢。适用于任意游戏版本的 Wii U 和 Switch 存档。已在公开存档上检查
-
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save
 = 游戏界面：得分、生命数、等级、生命值、法力值、四项属性、可用点数以及每件武器的弹药。已在公开存档上检查
 
@@ -42142,3 +42139,72 @@ personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, st
 
 {0}: one slot holds {1} at most
 = {0}：一格最多放 {1} 个
+
+Auto or Manual save files from the Switch game: money, every character's class, level, stats, equipment and skills, the convoy, items, bonds and supports.
+= Switch 游戏的 Auto 或 Manual 存档文件：金钱，每个角色的兵种、等级、属性、装备和技能，运输队、道具、羁绊和支援。
+
+Bond fragments
+= 羁绊碎片
+
+Bond rings
+= 羁绊戒指
+
+Close the game or emulator first. A new class starts at its first level, as in the game, unless you set the level too. Names show in English.
+= 请先关闭游戏或模拟器。除非同时设置等级，否则新兵种会像游戏中一样从初始等级开始。名称以英文显示。
+
+Convoy
+= 运输队
+
+Copies
+= 持有数
+
+Emblem bonds
+= 纹章士羁绊
+
+Forge level
+= 锻造等级
+
+Ingots
+= 金属锭
+
+Inherited skill 1
+= 继承技能 1
+
+Inherited skill 2
+= 继承技能 2
+
+Sets iron, steel and silver ingots to 9999, the most the game keeps.
+= 将铁锭、钢锭和银锭设为游戏上限 9999。
+
+Supports
+= 支援
+
+Unit
+= 单位
+
+Uses
+= 使用次数
+
+With
+= 对象
+
+{0}: this character already knows a stronger version
+= {0}：该角色已掌握更强的版本
+
+Game screens: Bells, Nook Miles, pockets, storage, recipes, reactions, turnip prices, villager friendship, house loans and the island's fruit, flower, airport colour and hemisphere, with a Max crafting materials button. Decrypted with the header file beside the save and encrypted again
+= 游戏界面：铃钱、哩数、口袋、收纳、DIY 方程式、反应、大头菜价格、岛民友好度、房贷，以及岛屿的水果、花、机场颜色和半球，并有制作材料最大化按钮。使用存档旁的头文件解密并重新加密
+
+Game screen: rupees, max hearts and stamina, Korok seeds, weapon, bow and shield durability and bonuses, armour upgrades and dyes, horse bonds, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version
+= 游戏界面：卢比、心心和精力上限、克洛格果实、武器、弓和盾的耐久度与加成、防具强化与染色、马匹羁绊，以及按名称显示的材料（带一键设为游戏上限 999 的按钮）、食物和箭的数量。支持任意版本的 Wii U 和 Switch 存档
+
+main.dat and Villager0\personal.dat, each with its header file beside it (title id 01006F8002326000)
+= main.dat 和 Villager0\personal.dat，旁边各有头文件（游戏 ID 01006F8002326000）
+
+Game screen: money, bond fragments, difficulty and mode; every character's class, level, experience, skill points, stats, inherited skills and equipment; the convoy, items, ingots (with a Max crafting materials button), Emblem bonds, supports and bond rings
+= 游戏界面：金钱、羁绊碎片、难度和模式；每个角色的兵种、等级、经验、技能点、属性、继承技能和装备；运输队、道具、金属锭（带材料最大化按钮）、纹章士羁绊、支援和羁绊戒指
+
+Auto or Manual0 (title id 0100A6301214E000)
+= Auto 或 Manual0（游戏 ID 0100A6301214E000）
+
+Level {0} is too high for this class, which ends at level {1}
+= 等级 {0} 对该兵种过高，该兵种最高为等级 {1}

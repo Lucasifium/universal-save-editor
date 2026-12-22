@@ -882,11 +882,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Switch</strong> (3)</summary>
+<summary><strong>Switch</strong> (4)</summary>
 
 | Game | Screen |
 |---|---|
 | Animal Crossing: New Horizons | *Resident* (`personal.dat` in a Villager folder): Bells, Nook Miles, hotel tickets, every item in the pockets and storage, recipes and reactions, with a Max crafting materials button that fills stacks to 30. *Island* (`main.dat`): hemisphere, airport colour, native fruit and flower, turnip prices, villagers and their friendship with each resident, house levels and loans. Keep the header file beside each save. |
+| Fire Emblem Engage | *Army* (`Auto` and `Manual` files): money, bond fragments, difficulty and mode, every character's class, level, experience, skill points, stats, inherited skills and equipment, the convoy, items, ingots with a Max crafting materials button, Emblem bonds, supports and bond rings. |
 | Super Smash Bros. Ultimate | *Main*: gold, tickets, hammers, snacks, SP and the spirit board item counts, from Switch `system_data.bin`. |
 | Xenoblade Chronicles 3 | *Party*: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles by id. Switch saves from an emulator or a dump. |
 

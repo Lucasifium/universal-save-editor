@@ -78,6 +78,8 @@
 - Final Fantasy XII The Zodiac Age: new game screen. Edit gil, levels, stats, jobs, licenses, gambits and gear, and set how many of every item and piece of loot you own.
 - Animal Crossing: New Horizons: new screens for Bells, Nook Miles, items, recipes, turnip prices, villagers and house loans.
 - The Legend of Zelda: Breath of the Wild: change the durability and bonuses of weapons, bows and shields, upgrade and dye armour, and raise the bond with your horses.
+- Fire Emblem Engage: new screen for money, characters, classes, skills, equipment, the convoy, bonds, supports and bond rings.
+- Super Mario Sunshine, Luigi's Mansion and The Wind Waker: collectibles that share a description are numbered, so every blue coin, money spot and decoration can be changed.
 
 ## 0.9.15
 

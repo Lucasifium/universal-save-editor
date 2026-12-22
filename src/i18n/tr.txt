@@ -28414,9 +28414,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
 = Oyun ekranı: tespihler, kabuk parçaları, maskeler, ipek, iğne, yetenekler, armalar, aletler ve eşyalar; kaydederken şifresi çözülür ve yeniden şifrelenir.
 
-Game screen: rupees, monster parts, max hearts and stamina, Korok seeds, boss counts, play time, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version. Checked on a public save
-= Oyun ekranı: rupi, canavar parçaları, azami kalpler ve dayanıklılık, Korok tohumları, patron sayıları, oynama süresi ve malzeme miktarları (oyunun 999 sınırında Üretim malzemelerini en üste çıkar düğmesiyle), yiyecek ve oklar adıyla. Herhangi bir oyun sürümünün Wii U ve Switch kayıtları. Herkese açık bir kayıtta denetlendi
-
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save
 = Oyun ekranı: skor, canlar, seviye, can, mana, dört istatistik, harcanacak puanlar ve her silahın cephanesi. Herkese açık bir kayıtta denetlendi
 
@@ -42148,3 +42145,72 @@ personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, st
 
 {0}: one slot holds {1} at most
 = {0}: bir yuva en fazla {1} alır
+
+Auto or Manual save files from the Switch game: money, every character's class, level, stats, equipment and skills, the convoy, items, bonds and supports.
+= Switch oyununun Auto veya Manual kayıt dosyaları: para, her karakterin sınıfı, seviyesi, nitelikleri, ekipmanı ve becerileri, konvoy, eşyalar, bağlar ve destekler.
+
+Bond fragments
+= Bağ parçaları
+
+Bond rings
+= Bağ yüzükleri
+
+Close the game or emulator first. A new class starts at its first level, as in the game, unless you set the level too. Names show in English.
+= Önce oyunu veya emülatörü kapatın. Yeni sınıf, seviyeyi de değiştirmezseniz oyundaki gibi ilk seviyesinden başlar. Adlar İngilizce gösterilir.
+
+Convoy
+= Konvoy
+
+Copies
+= Kopya sayısı
+
+Emblem bonds
+= Amblem bağları
+
+Forge level
+= Dövme seviyesi
+
+Ingots
+= Külçeler
+
+Inherited skill 1
+= Devralınan beceri 1
+
+Inherited skill 2
+= Devralınan beceri 2
+
+Sets iron, steel and silver ingots to 9999, the most the game keeps.
+= Demir, çelik ve gümüş külçeleri oyunun tuttuğu en yüksek değer olan 9999 yapar.
+
+Supports
+= Destekler
+
+Unit
+= Birlik
+
+Uses
+= Kullanım
+
+With
+= Kiminle
+
+{0}: this character already knows a stronger version
+= {0}: bu karakter daha güçlü bir sürümünü zaten biliyor
+
+Game screens: Bells, Nook Miles, pockets, storage, recipes, reactions, turnip prices, villager friendship, house loans and the island's fruit, flower, airport colour and hemisphere, with a Max crafting materials button. Decrypted with the header file beside the save and encrypted again
+= Oyun ekranları: Bell, Nook Milleri, cepler, depo, tarifler, tepkiler, şalgam fiyatları, sakinlerin dostluğu, ev kredileri ve adanın meyvesi, çiçeği, havaalanı rengi ve yarım küresi, malzemeleri en üste çıkaran bir düğmeyle. Kaydın yanındaki başlık dosyasıyla çözülür ve yeniden şifrelenir
+
+Game screen: rupees, max hearts and stamina, Korok seeds, weapon, bow and shield durability and bonuses, armour upgrades and dyes, horse bonds, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version
+= Oyun ekranı: rupi, azami kalp ve dayanıklılık, Korok tohumları, silah, yay ve kalkanların sağlamlığı ve bonusları, zırh yükseltmeleri ve boyaları, at bağları ve malzeme (oyunun 999 sınırına çıkaran bir düğmeyle), yiyecek ve ok miktarları adlarıyla. Her sürümün Wii U ve Switch kayıtları
+
+main.dat and Villager0\personal.dat, each with its header file beside it (title id 01006F8002326000)
+= main.dat ve Villager0\personal.dat, her biri yanındaki başlık dosyasıyla (başlık kimliği 01006F8002326000)
+
+Game screen: money, bond fragments, difficulty and mode; every character's class, level, experience, skill points, stats, inherited skills and equipment; the convoy, items, ingots (with a Max crafting materials button), Emblem bonds, supports and bond rings
+= Oyun ekranı: para, bağ parçaları, zorluk ve mod; her karakterin sınıfı, seviyesi, deneyimi, beceri puanları, nitelikleri, devralınan becerileri ve ekipmanı; konvoy, eşyalar, külçeler (malzemeleri en üste çıkaran bir düğmeyle), Amblem bağları, destekler ve bağ yüzükleri
+
+Auto or Manual0 (title id 0100A6301214E000)
+= Auto veya Manual0 (başlık kimliği 0100A6301214E000)
+
+Level {0} is too high for this class, which ends at level {1}
+= Seviye {0} bu sınıf için çok yüksek, sınıf seviye {1} ile bitiyor

@@ -592,6 +592,7 @@ mod tests {
             let out = doc.to_bytes().unwrap();
             assert!(intact(&out));
             let again = parse(&out).unwrap();
+            assert!(doc.agrees_with(&again));
             for (p, v) in [("/Money/Bells carried", Value::from(99_999)), ("/Pockets/Slot 01/Count", 30.into()), ("/Pockets/Slot 03/Item", "iron nugget".into()), ("/Pockets/Slot 03/Count", 12.into()), ("/Recipes/flimsy axe/Known", true.into()), ("/Reactions/Joy/Known", true.into()), ("/Money/Bells in the bank", 5_000_000.into())] {
                 assert_eq!(again.view.pointer(p), Some(&v), "{p}");
             }
@@ -600,6 +601,7 @@ mod tests {
             doc.set("/Pockets/Slot 01/Item", "stone".into()).unwrap();
             doc.set("/Crafting materials/wood", 30.into()).unwrap();
             let again = parse(&doc.to_bytes().unwrap()).unwrap();
+            assert!(doc.agrees_with(&again));
             assert_eq!(again.view.pointer("/Pockets/Slot 01/Item"), Some(&Value::from("stone")));
             assert_eq!(again.view.pointer("/Pockets/Slot 01/Count"), Some(&Value::from(7)));
             // More than a slot holds is refused, whichever of the two was set first.
@@ -666,6 +668,7 @@ mod tests {
                 }
                 let out = all.to_bytes().unwrap();
                 let again = parse(&out).unwrap();
+                assert!(all.view == again.view || all.reshaped() && all.agrees_with(&again));
                 for (p, v) in &set {
                     assert_eq!(again.view.pointer(p), Some(v), "{p}");
                 }

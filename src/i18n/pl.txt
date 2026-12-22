@@ -28414,9 +28414,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
 = Ekran gry: różańce, odłamki muszli, maski, jedwab, igła, zdolności, herby, narzędzia i przedmioty; odszyfrowane i ponownie zaszyfrowane przy zapisie.
 
-Game screen: rupees, monster parts, max hearts and stamina, Korok seeds, boss counts, play time, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version. Checked on a public save
-= Ekran gry: rupie, części potworów, maksymalna liczba serc i wytrzymałość, nasiona Korok, liczba bossów, czas gry oraz ilości materiałów (z przyciskiem Maksymalna liczba materiałów do wytwarzania przy limicie gry wynoszącym 999), jedzenie i strzały według nazwy. Zapisy Wii U i Switch z dowolnej wersji gry. Sprawdzono na publicznym zapisie
-
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save
 = Ekran gry: wynik, życia, poziom, zdrowie, mana, cztery statystyki, punkty do wydania i amunicja każdej broni. Sprawdzono na publicznym zapisie
 
@@ -42151,3 +42148,72 @@ personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, st
 
 {0}: one slot holds {1} at most
 = {0}: jedno miejsce mieści najwyżej {1}
+
+Auto or Manual save files from the Switch game: money, every character's class, level, stats, equipment and skills, the convoy, items, bonds and supports.
+= Pliki zapisu Auto lub Manual z gry na Switch: pieniądze, klasa, poziom, statystyki, ekwipunek i umiejętności każdej postaci, konwój, przedmioty, więzi i wsparcia.
+
+Bond fragments
+= Fragmenty więzi
+
+Bond rings
+= Pierścienie więzi
+
+Close the game or emulator first. A new class starts at its first level, as in the game, unless you set the level too. Names show in English.
+= Najpierw zamknij grę lub emulator. Nowa klasa zaczyna od pierwszego poziomu, jak w grze, chyba że ustawisz też poziom. Nazwy są po angielsku.
+
+Convoy
+= Konwój
+
+Copies
+= Sztuki
+
+Emblem bonds
+= Więzi z Emblematami
+
+Forge level
+= Poziom kucia
+
+Ingots
+= Sztabki
+
+Inherited skill 1
+= Odziedziczona umiejętność 1
+
+Inherited skill 2
+= Odziedziczona umiejętność 2
+
+Sets iron, steel and silver ingots to 9999, the most the game keeps.
+= Ustawia żelazne, stalowe i srebrne sztabki na 9999, czyli maksimum w grze.
+
+Supports
+= Wsparcia
+
+Unit
+= Jednostka
+
+Uses
+= Użycia
+
+With
+= Z kim
+
+{0}: this character already knows a stronger version
+= {0}: ta postać zna już silniejszą wersję
+
+Game screens: Bells, Nook Miles, pockets, storage, recipes, reactions, turnip prices, villager friendship, house loans and the island's fruit, flower, airport colour and hemisphere, with a Max crafting materials button. Decrypted with the header file beside the save and encrypted again
+= Ekrany gry: dzwonki, mile Nooka, kieszenie, magazyn, przepisy, reakcje, ceny rzepy, przyjaźń mieszkańców, kredyty na dom oraz owoc, kwiat, kolor lotniska i półkula wyspy, z przyciskiem maksymalnych materiałów. Odszyfrowywany plikiem nagłówka obok zapisu i szyfrowany ponownie
+
+Game screen: rupees, max hearts and stamina, Korok seeds, weapon, bow and shield durability and bonuses, armour upgrades and dyes, horse bonds, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version
+= Ekran gry: rupie, maksimum serc i wytrzymałości, nasiona Koroków, trwałość i premie broni, łuków i tarcz, ulepszenia i barwy strojów, więź koni oraz ilości materiałów (z przyciskiem maksymalnych materiałów do limitu gry 999), jedzenia i strzał według nazw. Zapisy z Wii U i Switcha z dowolnej wersji gry
+
+main.dat and Villager0\personal.dat, each with its header file beside it (title id 01006F8002326000)
+= main.dat i Villager0\personal.dat, każdy z plikiem nagłówka obok (ID tytułu 01006F8002326000)
+
+Game screen: money, bond fragments, difficulty and mode; every character's class, level, experience, skill points, stats, inherited skills and equipment; the convoy, items, ingots (with a Max crafting materials button), Emblem bonds, supports and bond rings
+= Ekran gry: pieniądze, fragmenty więzi, poziom trudności i tryb; klasa, poziom, doświadczenie, punkty umiejętności, statystyki, odziedziczone umiejętności i ekwipunek każdej postaci; konwój, przedmioty, sztabki (z przyciskiem maksymalnych materiałów), więzi z Emblematami, wsparcia i pierścienie więzi
+
+Auto or Manual0 (title id 0100A6301214E000)
+= Auto lub Manual0 (ID tytułu 0100A6301214E000)
+
+Level {0} is too high for this class, which ends at level {1}
+= Poziom {0} jest za wysoki dla tej klasy, która kończy się na poziomie {1}

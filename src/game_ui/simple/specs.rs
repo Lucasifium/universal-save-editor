@@ -151,6 +151,7 @@ pub static SPECS: &[Spec] = &[
     XC3,
     ACNH_ISLAND,
     ACNH_RESIDENT,
+    FE_ENGAGE,
     MLDT,
     SMASH,
     MK7,

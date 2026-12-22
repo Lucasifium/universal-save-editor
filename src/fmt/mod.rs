@@ -23,6 +23,7 @@ pub mod saturn;
 pub mod keyed;
 pub mod ksp;
 pub mod acnh;
+pub mod fe_engage;
 pub mod adf;
 pub mod forest;
 pub mod forest_items;
@@ -895,6 +896,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if pkm_switch::looks(d) {
         if let Ok(t) = pkm_switch::parse(d) {
+            return Some(t);
+        }
+    }
+    if fe_engage::looks(d) {
+        if let Ok(t) = fe_engage::parse(d) {
             return Some(t);
         }
     }

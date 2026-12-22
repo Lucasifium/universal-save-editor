@@ -423,3 +423,53 @@ pub(super) const ACNH_ISLAND: Spec = Spec {
         Table { title: "Houses", path: "/Houses", name: &[], only: &[], cols: &[("Level", "/Level"), ("Loan left to pay", "/Loan left to pay")], names: &[] },
     ],
 };
+
+pub(super) const FE_ENGAGE: Spec = Spec {
+    name: "Fire Emblem Engage",
+    tab: "Army",
+    accent: (60, 110, 200),
+    kind: Some(crate::fmt::fe_engage::KIND),
+    markers: &["/Army/Bond fragments"],
+    subtitle: "Auto or Manual save files from the Switch game: money, every character's class, level, stats, equipment and skills, the convoy, items, bonds and supports.",
+    tiles: &[("Money", "/Army/Money"), ("Bond fragments", "/Army/Bond fragments")],
+    sections: &[Section { title: "Army", rows: &[("Difficulty", "/Army/Difficulty"), ("Mode", "/Army/Mode"), ("Play time (seconds)", "/Army/Play time (seconds)")] }],
+    lists: &[
+        List {
+            title: "Ingots",
+            path: "/Ingots",
+            shape: Shape::Map,
+            names: &[],
+            max: Some(Max { ids: &crate::fmt::fe_engage::INGOTS, cap: 9999, caps: &[], estimate: false, label: "", about: "Sets iron, steel and silver ingots to 9999, the most the game keeps." }),
+        },
+        List { title: "Items", path: "/Items", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[
+        Table {
+            title: "Units",
+            path: "/Units",
+            name: &["/Name"],
+            only: &[],
+            cols: &[
+                ("Class", "/Class"), ("Level", "/Level"), ("Experience", "/Experience"), ("Skill points", "/Skill points"),
+                ("Inherited skill 1", "/Inherited skill 1"), ("Inherited skill 2", "/Inherited skill 2"),
+            ],
+            names: &[],
+        },
+        Table {
+            title: "Stats",
+            path: "/Stats",
+            name: &["/Name"],
+            only: &[],
+            cols: &[
+                ("HP", "/HP"), ("Strength", "/Strength"), ("Dexterity", "/Dexterity"), ("Speed", "/Speed"), ("Luck", "/Luck"), ("Defense", "/Defense"),
+                ("Magic", "/Magic"), ("Resistance", "/Resistance"), ("Build", "/Build"),
+            ],
+            names: &[],
+        },
+        Table { title: "Equipment", path: "/Equipment", name: &["/Unit"], only: &[], cols: &[("Item", "/Item"), ("Uses", "/Uses"), ("Forge level", "/Forge level")], names: &[] },
+        Table { title: "Convoy", path: "/Convoy", name: &[], only: &[], cols: &[("Item", "/Item"), ("Uses", "/Uses"), ("Forge level", "/Forge level")], names: &[] },
+        Table { title: "Supports", path: "/Supports", name: &["/Unit"], only: &[], cols: &[("With", "/With"), ("Rank", "/Rank")], names: &[] },
+        Table { title: "Emblem bonds", path: "/Emblem bonds", name: &["/Emblem"], only: &[], cols: &[("Unit", "/Unit"), ("Level", "/Level")], names: &[] },
+        Table { title: "Bond rings", path: "/Bond rings", name: &["/Ring"], only: &[], cols: &[("Copies", "/Copies")], names: &[] },
+    ],
+};

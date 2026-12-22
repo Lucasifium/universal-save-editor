@@ -28414,9 +28414,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
 = 게임 화면: 묵주, 조개 파편, 가면, 비단, 바늘, 능력, 문장, 도구, 아이템. 복호화하고 저장할 때 다시 암호화합니다.
 
-Game screen: rupees, monster parts, max hearts and stamina, Korok seeds, boss counts, play time, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version. Checked on a public save
-= 게임 화면: 루피, 몬스터 부위, 최대 하트와 스태미나, 코로그 씨앗, 보스 처치 수, 플레이 시간, 재료 수량(제작 재료 최대로 버튼으로 게임의 한도인 999까지), 음식과 화살(이름 기준). 모든 게임 버전의 Wii U 및 Switch 세이브를 지원합니다. 공개 세이브로 확인했으며
-
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save
 = 게임 화면: 점수, 생명, 레벨, 체력, 마나, 네 가지 능력치, 사용 가능한 포인트, 모든 무기의 탄약. 공개 세이브로 확인했으며
 
@@ -42309,3 +42306,72 @@ personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, st
 
 {0}: one slot holds {1} at most
 = {0}: 한 칸에는 최대 {1}개까지 들어갑니다
+
+Auto or Manual save files from the Switch game: money, every character's class, level, stats, equipment and skills, the convoy, items, bonds and supports.
+= Switch 게임의 Auto 또는 Manual 세이브 파일: 소지금, 각 캐릭터의 병종, 레벨, 능력치, 장비, 스킬, 수송대, 아이템, 인연, 지원.
+
+Bond fragments
+= 인연의 조각
+
+Bond rings
+= 인연의 반지
+
+Close the game or emulator first. A new class starts at its first level, as in the game, unless you set the level too. Names show in English.
+= 먼저 게임이나 에뮬레이터를 종료하세요. 병종을 바꾸면 레벨을 따로 정하지 않는 한 게임에서처럼 첫 레벨부터 시작합니다. 이름은 영어로 표시됩니다.
+
+Convoy
+= 수송대
+
+Copies
+= 보유 수
+
+Emblem bonds
+= 문장사와의 인연
+
+Forge level
+= 연성 레벨
+
+Ingots
+= 주괴
+
+Inherited skill 1
+= 계승 스킬 1
+
+Inherited skill 2
+= 계승 스킬 2
+
+Sets iron, steel and silver ingots to 9999, the most the game keeps.
+= 철, 강철, 은 주괴를 게임의 최대치인 9999로 설정합니다.
+
+Supports
+= 지원
+
+Unit
+= 유닛
+
+Uses
+= 사용 횟수
+
+With
+= 상대
+
+{0}: this character already knows a stronger version
+= {0}: 이 캐릭터는 이미 더 강한 버전을 알고 있습니다
+
+Game screens: Bells, Nook Miles, pockets, storage, recipes, reactions, turnip prices, villager friendship, house loans and the island's fruit, flower, airport colour and hemisphere, with a Max crafting materials button. Decrypted with the header file beside the save and encrypted again
+= 게임 화면: 벨, 마일, 주머니, 수납, DIY 레시피, 리액션, 무 가격, 주민 친밀도, 주택 대출, 섬의 과일, 꽃, 비행장 색상, 반구. 제작 재료 최대 버튼 포함. 세이브 옆의 헤더 파일로 복호화한 뒤 다시 암호화합니다
+
+Game screen: rupees, max hearts and stamina, Korok seeds, weapon, bow and shield durability and bonuses, armour upgrades and dyes, horse bonds, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version
+= 게임 화면: 루피, 하트와 기력 최대치, 코로그 열매, 무기·활·방패의 내구도와 보너스, 방어구 강화와 염색, 말의 유대, 재료(게임 한도 999로 채우는 버튼 포함)·음식·화살 수량을 이름으로 표시. 모든 버전의 Wii U 및 Switch 세이브
+
+main.dat and Villager0\personal.dat, each with its header file beside it (title id 01006F8002326000)
+= main.dat 및 Villager0\personal.dat, 각각 옆에 헤더 파일 필요 (타이틀 ID 01006F8002326000)
+
+Game screen: money, bond fragments, difficulty and mode; every character's class, level, experience, skill points, stats, inherited skills and equipment; the convoy, items, ingots (with a Max crafting materials button), Emblem bonds, supports and bond rings
+= 게임 화면: 소지금, 인연의 조각, 난이도, 모드. 각 캐릭터의 병종, 레벨, 경험치, SP, 능력치, 계승 스킬, 장비. 수송대, 아이템, 주괴(최대 버튼 포함), 문장사와의 인연, 지원, 인연의 반지
+
+Auto or Manual0 (title id 0100A6301214E000)
+= Auto 또는 Manual0 (타이틀 ID 0100A6301214E000)
+
+Level {0} is too high for this class, which ends at level {1}
+= 이 병종은 레벨 {1}까지이므로 레벨 {0}은(는) 너무 높습니다

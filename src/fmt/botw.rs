@@ -332,6 +332,7 @@ mod tests {
             }
             let out = doc.to_bytes().unwrap();
             let again = parse(&out).unwrap();
+            assert!(doc.view == again.view || doc.reshaped() && doc.agrees_with(&again));
             for (ptr, v) in &want {
                 assert_eq!(again.view.pointer(ptr), Some(v), "{ptr}");
             }

@@ -233,7 +233,7 @@ pub fn looks(d: &[u8]) -> bool {
     d.len() > 19 && &d[4..7] == b"WSG" && u32::from_be_bytes(d[0..4].try_into().unwrap()) as usize + 4 == d.len()
 }
 
-fn crc32(d: &[u8]) -> u32 {
+pub fn crc32(d: &[u8]) -> u32 {
     let mut h = flate2::Crc::new();
     h.update(d);
     h.sum()

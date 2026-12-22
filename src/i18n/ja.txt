@@ -28412,9 +28412,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
 = ゲーム画面: ロザリオ、殻の破片、マスク、絹、針、アビリティ、紋章、道具、アイテム。復号して開き、保存時に再び暗号化します。
 
-Game screen: rupees, monster parts, max hearts and stamina, Korok seeds, boss counts, play time, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version. Checked on a public save
-= ゲーム画面: ルピー、モンスターの素材、最大ハートとスタミナ、コログの実、ボスの討伐数、プレイ時間、素材の数 (ゲームの上限 999 まで増やす「クラフト素材を最大に」ボタン付き)、料理と矢 (名前付き)。ゲームバージョンを問わず Wii U と Switch のセーブに対応。公開セーブで確認済みですが
-
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save
 = ゲーム画面: スコア、ライフ、レベル、体力、マナ、4 つのステータス、使用可能なポイント、すべての武器の弾薬。公開セーブで確認済みですが
 
@@ -42294,3 +42291,72 @@ personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, st
 
 {0}: one slot holds {1} at most
 = {0}: 1枠に入るのは{1}個までです
+
+Auto or Manual save files from the Switch game: money, every character's class, level, stats, equipment and skills, the convoy, items, bonds and supports.
+= Switch版のAutoまたはManualセーブファイル：所持金、各キャラクターの兵種、レベル、能力値、装備、スキル、輸送隊、アイテム、絆、支援。
+
+Bond fragments
+= 絆のかけら
+
+Bond rings
+= 絆の指輪
+
+Close the game or emulator first. A new class starts at its first level, as in the game, unless you set the level too. Names show in English.
+= 先にゲームまたはエミュレーターを閉じてください。兵種を変えると、レベルも指定しない限り、ゲームと同じく最初のレベルから始まります。名前は英語で表示されます。
+
+Convoy
+= 輸送隊
+
+Copies
+= 所持数
+
+Emblem bonds
+= 紋章士との絆
+
+Forge level
+= 錬成レベル
+
+Ingots
+= インゴット
+
+Inherited skill 1
+= 継承スキル1
+
+Inherited skill 2
+= 継承スキル2
+
+Sets iron, steel and silver ingots to 9999, the most the game keeps.
+= 鉄、鋼、銀のインゴットをゲームの上限である9999にします。
+
+Supports
+= 支援
+
+Unit
+= ユニット
+
+Uses
+= 使用回数
+
+With
+= 相手
+
+{0}: this character already knows a stronger version
+= {0}：このキャラクターはより強いものを習得済みです
+
+Game screens: Bells, Nook Miles, pockets, storage, recipes, reactions, turnip prices, villager friendship, house loans and the island's fruit, flower, airport colour and hemisphere, with a Max crafting materials button. Decrypted with the header file beside the save and encrypted again
+= ゲーム画面：ベル、マイル、ポケット、収納、DIYレシピ、リアクション、カブ価、住民との仲良し度、家のローン、島の果物・花・飛行場の色・半球。素材を最大にするボタン付き。セーブの横にあるヘッダーファイルで復号し、再び暗号化します
+
+Game screen: rupees, max hearts and stamina, Korok seeds, weapon, bow and shield durability and bonuses, armour upgrades and dyes, horse bonds, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version
+= ゲーム画面：ルピー、ハートとがんばりの最大値、コログのミ、武器・弓・盾の耐久度とボーナス、防具の強化と染色、馬のなつき度、素材（ゲームの上限999にするボタン付き）・料理・矢の数を名前付きで表示。Wii U版とSwitch版、全バージョンのセーブに対応
+
+main.dat and Villager0\personal.dat, each with its header file beside it (title id 01006F8002326000)
+= main.dat と Villager0\personal.dat、それぞれヘッダーファイルを横に置く（タイトルID 01006F8002326000）
+
+Game screen: money, bond fragments, difficulty and mode; every character's class, level, experience, skill points, stats, inherited skills and equipment; the convoy, items, ingots (with a Max crafting materials button), Emblem bonds, supports and bond rings
+= ゲーム画面：所持金、絆のかけら、難易度、モード。各キャラクターの兵種、レベル、経験値、SP、能力値、継承スキル、装備。輸送隊、アイテム、インゴット（最大にするボタン付き）、紋章士との絆、支援、絆の指輪
+
+Auto or Manual0 (title id 0100A6301214E000)
+= Auto または Manual0（タイトルID 0100A6301214E000）
+
+Level {0} is too high for this class, which ends at level {1}
+= この兵種はレベル{1}までなので、レベル{0}にはできません
