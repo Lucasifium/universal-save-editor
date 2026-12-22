@@ -51,6 +51,7 @@ sys-locale = "0.3"
 # Extra compression wrappers.
 zstd = "0.13"
 lz4_flex = "0.11"
+twox-hash = { version = "2.1", default-features = false, features = ["xxhash3_64"] }
 lzma-rs = "0.3"
 # The faster decoder for the raw LZMA streams of Total War saves (lzma-rs still writes them, so saves keep their exact bytes).
 lzma-rust2 = { version = "0.25", default-features = false, features = ["std"] }
@@ -68,6 +69,7 @@ pbkdf2 = { version = "0.12", default-features = false, features = ["hmac"] }
 hmac = "0.12"
 md-5 = "0.10"
 # Valheim characters end with a SHA-512 of their data.
+memchr = "2"
 sha2 = "0.10"
 # Resident Evil 4 (2023) checks each block of its save with SHA3-256.
 sha3 = "0.10"

@@ -1,0 +1,174 @@
+1000	20	o	m	Water
+1001	100	o	m	Iron Ore
+1002	100	o	m	Copper Ore
+1003	100	o	m	Silicon Ore
+1004	100	o	m	Titanium Ore
+1005	100	o	m	Stone
+1006	100	o	m	Coal
+1007	20	o	m	Crude Oil
+1011	50	o	m	Fire Ice
+1012	50	o	m	Kimberlite Ore
+1013	50	o	m	Fractal Silicon
+1014	50	o	m	Optical Grating Crystal
+1015	50	o	m	Spiniform Stalagmite Crystal
+1016	50	o	m	Unipolar Magnet
+1030	100	o	m	Log
+1031	500	o	m	Plant Fuel
+1101	100	o	m	Iron Ingot
+1102	200	o	m	Magnet
+1103	100	o	m	Steel
+1104	100	o	m	Copper Ingot
+1105	100	o	m	High-Purity Silicon
+1106	100	o	m	Titanium Ingot
+1107	100	o	m	Titanium Alloy
+1108	100	o	m	Stone Brick
+1109	100	o	m	Energetic Graphite
+1110	100	o	m	Glass
+1111	100	o	m	Prism
+1112	100	o	m	Diamond
+1113	100	o	m	Crystal Silicon
+1114	20	o	m	Refined Oil
+1115	100	o	m	Plastic
+1116	20	o	m	Sulfuric Acid
+1117	100	o	m	Organic Crystal
+1118	100	o	m	Titanium Crystal
+1119	100	o	m	Titanium Glass
+1120	20	o	m	Hydrogen
+1121	20	o	m	Deuterium
+1122	20	o	m	Antimatter
+1123	100	o	m	Graphene
+1124	100	o	m	Carbon Nanotube
+1125	100	o	m	Frame Material
+1126	100	o	m	Casimir Crystal
+1127	100	o	m	Strange Matter
+1128	100	d	m	Combustible Unit
+1129	100	d	m	Explosive Unit
+1130	100	d	m	Crystal Explosive Unit
+1131	1000	o	-	Foundation
+1141	200	o	m	Proliferator Mk.I
+1142	200	o	m	Proliferator Mk.II
+1143	200	o	m	Proliferator Mk.III
+1201	200	o	m	Gear
+1202	200	o	m	Magnetic Coil
+1203	100	o	m	Electric Motor
+1204	100	o	m	Electromagnetic Turbine
+1205	100	o	m	Super-Magnetic Ring
+1206	100	o	m	Particle Container
+1208	100	o	m	Critical Photon
+1209	100	o	m	Graviton Lens
+1210	100	o	m	Space Warper
+1211	100	n	-	Dark Fog Graviton Lens
+1301	200	o	m	Circuit Board
+1302	200	o	m	Microcrystalline Component
+1303	200	o	m	Processor
+1304	200	o	m	Plane Filter
+1305	200	o	m	Quantum Chip
+1401	200	o	m	Plasma Exciter
+1402	200	o	m	Particle Broadband
+1403	20	o	m	Annihilation Constraint Sphere
+1404	200	o	m	Photon Combiner
+1405	200	o	m	Thruster
+1406	100	o	m	Reinforced Thruster
+1407	200	d	m	Engine
+1501	200	o	-	Solar Sail
+1502	100	o	m	Dyson Sphere Component
+1503	20	o	-	Small Carrier Rocket
+1601	100	d	-	Magnum Ammo Box
+1602	100	d	-	Titanium Ammo Box
+1603	100	d	-	Superalloy Ammo Box
+1604	100	d	-	Shell Set
+1605	100	d	-	High-Explosive Shell Set
+1606	100	d	-	Crystal Shell Set
+1607	100	d	-	Plasma Capsule
+1608	100	d	-	Antimatter Capsule
+1609	100	d	-	Missile Set
+1610	100	d	-	Supersonic Missile Set
+1611	100	d	-	Gravity Missile Set
+1612	100	d	-	Jamming Capsule
+1613	100	d	-	Suppressing Capsule
+1801	30	o	-	Hydrogen Fuel Rod
+1802	30	o	-	Deuteron Fuel Rod
+1803	30	o	-	Antimatter Fuel Rod
+1804	50	d	-	Strange Annihilation Fuel Rod
+2001	300	o	-	Conveyor Belt Mk.I
+2002	300	o	-	Conveyor Belt Mk.II
+2003	300	o	-	Conveyor Belt Mk.III
+2011	200	o	-	Sorter Mk.I
+2012	200	o	-	Sorter Mk.II
+2013	200	o	-	Sorter Mk.III
+2014	200	d	-	Pile Sorter
+2020	50	o	-	Splitter
+2030	100	d	-	Traffic Monitor
+2040	50	d	-	Automatic Piler
+2101	50	o	-	Depot Mk.I
+2102	50	o	-	Depot Mk.II
+2103	10	o	-	Planetary Logistics Station
+2104	10	o	-	Interstellar Logistics Station
+2105	10	o	-	Orbital Collector
+2106	50	o	-	Storage Tank
+2107	50	d	-	Logistics Distributor
+2201	100	o	-	Tesla Tower
+2202	100	o	-	Wireless Power Tower
+2203	50	o	-	Wind Turbine
+2204	50	o	-	Thermal Power Plant
+2205	50	o	-	Solar Panel
+2206	50	o	-	Accumulator
+2207	50	o	-	Full Accumulator
+2208	30	n	-	Ray Receiver
+2209	20	o	-	Energy Exchanger
+2210	20	o	-	Artificial Star
+2211	50	o	-	Mini Fusion Power Plant
+2212	30	o	-	Satellite Substation
+2213	50	d	-	Geothermal Power Station
+2301	50	o	-	Mining Machine
+2302	50	o	-	Arc Smelter
+2303	50	o	-	Assembling Machine Mk.I
+2304	50	o	-	Assembling Machine Mk.II
+2305	50	o	-	Assembling Machine Mk.III
+2306	30	o	-	Water Pump
+2307	20	o	-	Oil Extractor
+2308	30	o	-	Oil Refinery
+2309	30	o	-	Chemical Plant
+2310	20	o	-	Miniature Particle Collider
+2311	30	o	-	EM-Rail Ejector
+2312	10	o	-	Vertical Launching Silo
+2313	50	o	-	Spray Coater
+2314	30	o	-	Fractionator
+2315	50	d	-	Plane Smelter
+2316	30	d	-	Advanced Mining Machine
+2317	30	d	-	Quantum Chemical Plant
+2318	50	d	-	Re-composing Assembler
+2319	50	d	-	Negentropy Smelter
+2401	50	n	-	Lighthouse
+2901	50	o	-	Matrix Lab
+2902	50	d	-	Self-evolution Lab
+3001	50	d	-	Gauss Turret
+3002	50	d	-	Laser Turret
+3003	50	d	-	Implosion Cannon
+3004	50	d	-	Plasma Turret
+3005	50	d	-	Missile Turret
+3006	50	d	-	Jammer Tower
+3007	20	d	-	Signal Tower
+3008	20	d	-	Planetary Shield Generator
+3009	20	d	-	Battlefield Analysis Base
+3010	20	d	-	SR Plasma Turret
+5001	200	o	-	Logistics Drone
+5002	50	o	-	Interstellar Logistics Vessel
+5003	200	d	-	Logistics Bot
+5101	100	d	-	Prototype
+5102	100	d	-	Precision Drone
+5103	100	d	-	Attack Drone
+5111	50	d	-	Corvette
+5112	50	d	-	Destroyer
+5201	1000	d	-	Dark Fog Matrix
+5202	500	d	-	Silicon-based Neuron
+5203	500	d	-	Matter Recombinator
+5204	500	d	-	Negentropy Singularity
+5205	500	d	-	Core Element
+5206	2000	d	-	Energy Shard
+6001	200	o	-	Electromagnetic Matrix
+6002	200	o	-	Energy Matrix
+6003	200	o	-	Structure Matrix
+6004	200	o	-	Information Matrix
+6005	200	o	-	Gravity Matrix
+6006	200	o	-	Universe Matrix

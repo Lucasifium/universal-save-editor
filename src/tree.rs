@@ -58,6 +58,11 @@ pub trait Backend: std::fmt::Debug + Send + Sync {
     fn offers(&self, _leaf: usize) -> bool {
         false
     }
+    /// Does writing keep this value in step with others (a total, a weapon's ammunition)? Then
+    /// the file read back may hold another one, unless the player edited it as well.
+    fn follows(&self, _leaf: usize) -> bool {
+        false
+    }
     /// After a layout-changing save: is `other` (the file read back) what `changes` should have
     /// made of it? `None` when the format leaves that to the comparison in `TreeDoc`.
     fn agrees(&self, _view: &Value, _changes: &[(usize, Value)], _other: &Value) -> Option<bool> {
@@ -129,6 +134,9 @@ impl Backend for Limited {
     fn offers(&self, leaf: usize) -> bool {
         self.inner.offers(leaf)
     }
+    fn follows(&self, leaf: usize) -> bool {
+        self.inner.follows(leaf)
+    }
     fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
         self.inner.agrees(view, changes, other)
     }
@@ -189,6 +197,9 @@ impl Backend for Follows {
     }
     fn offers(&self, leaf: usize) -> bool {
         self.inner.offers(leaf)
+    }
+    fn follows(&self, leaf: usize) -> bool {
+        self.inner.follows(leaf)
     }
     fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
         self.inner.agrees(view, changes, other)
@@ -255,6 +266,9 @@ impl Backend for Ruled {
     }
     fn offers(&self, leaf: usize) -> bool {
         self.inner.offers(leaf)
+    }
+    fn follows(&self, leaf: usize) -> bool {
+        self.inner.follows(leaf)
     }
     fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
         self.inner.agrees(view, changes, other)
@@ -724,6 +738,7 @@ impl TreeDoc {
             let all_there = changes.iter().all(|&(l, _)| !self.backend.reshapes(l) || self.backend.offers(l));
             self.editable.nodes().all(|(n, leaf)| {
                 self.backend.reshapes(leaf) && !self.backend.offers(leaf)
+                    || self.backend.follows(leaf) && self.editable.look_up(&self.view, n) == self.editable.look_up(&self.original, n)
                     || self.editable.look_up(&other.view, n).map_or(!all_there, |v| Some(v) == self.editable.look_up(&self.view, n))
             })
         })
