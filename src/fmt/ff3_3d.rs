@@ -59,7 +59,8 @@ fn slots(d: &[u8]) -> impl Iterator<Item = (usize, &[u8])> {
 }
 
 /// What a slot's check value has besides the sum of its data. Nothing in the saves seen so far, but The After Years
-/// adds a number that differs from player to player, so one that all slots share is kept.
+/// adds a number that differs from player to player, so one that all slots share is kept. With a single save there is
+/// nothing to compare it with.
 fn extra(slot: &[u8]) -> u32 {
     u32_at(slot, 0x1C).wrapping_sub(sum(slot))
 }
