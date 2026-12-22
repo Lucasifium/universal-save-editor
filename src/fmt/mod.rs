@@ -130,10 +130,11 @@ pub mod kh3;
 mod kh3_tables;
 pub mod prey;
 pub mod rf4s;
-pub mod sky1st;
 pub mod titanquest;
 pub mod torchlight1;
 pub mod torchlight2;
+pub mod trails;
+pub mod trails_items;
 pub mod dragonage;
 pub mod gff4;
 pub mod greedfall;
@@ -1732,10 +1733,8 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     if let Ok(t) = dishonored1::parse(d) {
         return Some(t);
     }
-    if sky1st::looks(d) {
-        if let Ok(t) = sky1st::parse(d) {
-            return Some(t);
-        }
+    if let Ok(t) = trails::parse(d) {
+        return Some(t);
     }
     if rf4s::looks(d) {
         if let Ok(t) = rf4s::parse(d) {

@@ -7567,15 +7567,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 150cc Star Cup
 = 150cc Yıldız Kupası
 
-1: experience
-= 1: deneyim
-
-1: max EP
-= 1: maks. EP
-
-1: max HP
-= 1: maks. HP
-
 2-strip colour filter
 = 2 şeritli renk filtresi
 
@@ -7584,15 +7575,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 
 250 points make a heart. 2500 is 10 hearts (3500 for a spouse); a romance candidate above 2000 needs the bouquet event first.
 = 250 puan bir kalp eder. 2500, 10 kalptir (eş için 3500); 2000'in üzerindeki bir romantik adayın önce buket olayına ihtiyacı vardır.
-
-2: experience
-= 2: deneyim
-
-2: max EP
-= 2: maks. EP
-
-2: max HP
-= 2: maks. HP
 
 2x Grenade Launcher
 = 2x Bomba Atar
@@ -7615,26 +7597,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 3 whistle switches
 = 3 düdük anahtarı
 
-3: experience
-= 3: deneyim
-
-3: max EP
-= 3: maks. EP
-
-3: max HP
-= 3: maks. HP
-
 45 seconds race
 = 45 saniyelik yarış
-
-4: experience
-= 4: deneyim
-
-4: max EP
-= 4: maks. EP
-
-4: max HP
-= 4: maks. HP
 
 5 Jinjos rescued
 = 5 Jinjo kurtarıldı
@@ -9035,9 +8999,6 @@ Chapters unlocked (0–10)
 
 Character: {0}
 = Karakter: {0}
-
-Characters 1 to 4
-= Karakterler 1 ile 4
 
 Charge Dash
 = Şarjlı Atılma
@@ -13913,9 +13874,6 @@ Set every stack to 99
 
 Set your treasury to 9,999,999
 = Hazineyi 9.999.999 yap
-
-Sets all eight sepith to 9,999, the most the game holds.
-= Sekiz sepith'in hepsini oyunun tutabildiği en yüksek değer olan 9.999 yapar.
 
 Sets each piece of scrap to a sell value of 200 if it is worth less.
 = Değeri 200'den az olan her hurda parçasının satış değerini 200 yapar.
@@ -32118,9 +32076,6 @@ SlotData_0.dat … SlotData_2.dat (one per slot)
 Steam\\userdata\\<account>\\1794680\\remote (older builds: %APPDATA%\\Vampire_Survivors\\saves)
 = Steam\userdata\<account>\1794680\remote (eski sürümler: %APPDATA%\Vampire_Survivors\saves)
 
-Steam\\userdata\\<account>\\3375780\\remote (the save folder isn't confirmed yet)
-= Steam\userdata\<account>\3375780\remote (kayıt klasörü henüz doğrulanmadı)
-
 Steam\\userdata\\<account>\\412020\\remote (and its game<n> folders)
 = Steam\userdata\<account>\412020\remote (ve game<n> klasörleri)
 
@@ -32327,9 +32282,6 @@ the exported save .txt
 
 the folder the game writes SAVE0.sav to (a Deltatraveler folder under LocalLow is searched; otherwise open the file with the file browser)
 = oyunun SAVE0.sav dosyasını yazdığı klasör (LocalLow altındaki bir Deltatraveler klasörü aranır; aksi halde dosyayı dosya tarayıcısıyla açın)
-
-the game's save files (zstd-packed)
-= oyunun kayıt dosyaları (zstd ile paketlenmiş)
 
 thp_player_profile_adf (also in each slots folder)
 = thp_player_profile_adf (her yuva klasöründe de)
@@ -33218,9 +33170,6 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 
 Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values. Both checksums are updated when you save.
 = Mira, DP, madalyalar, Sepith, oynama süresi, zorluk, her karakterin istatistikleri ve bağ değerleri. Her iki sağlama toplamı kaydettiğinizde güncellenir.
-
-Mira, the eight sepith and each character's experience, HP and EP. The save's checksum is written again on save.
-= Mira, sekiz sepith ve her karakterin deneyimi, HP'si ve EP'si. Kaydın sağlama toplamı kaydederken yeniden yazılır.
 
 Money, experience and skill orbs for each of the five playable characters. The save has no checksum; close the game first.
 = Oynanabilir beş karakterin her biri için para, deneyim ve yetenek küreleri. Kaydın sağlama toplamı yok; önce oyunu kapatın.
@@ -43227,6 +43176,57 @@ Magic and abilities
 
 Learn all magic
 = Tüm büyüleri öğren
+
+%USERPROFILE%\\Saved Games\\Falcom\\Trails in the Sky 1st Chapter\\savedata\\save<NNN>
+= %USERPROFILE%\Saved Games\Falcom\Trails in the Sky 1st Chapter\savedata\save<NNN>
+
+Upgrade materials
+= Yükseltme malzemeleri
+
+Food and drinks
+= Yiyecek ve içecekler
+
+Clothing
+= Giysiler
+
+Quartz
+= Kuvarslar
+
+Arts plug-ins
+= Art eklentileri
+
+Arts drivers
+= Art sürücüleri
+
+Command battles
+= Komut savaşları
+
+Field battles
+= Saha savaşları
+
+L.G.C. alignment (points)
+= L.G.C. hizalaması (puan)
+
+Gray
+= Gray
+
+user.dat from the folder of a save. The party, L.G.C. alignment, sepith and items.
+= Bir kaydın klasöründeki user.dat. Grup, L.G.C. hizalaması, sepith ve eşyalar.
+
+user.dat from the folder of a save. The party, sepith and items.
+= Bir kaydın klasöründeki user.dat. Grup, sepith ve eşyalar.
+
+Set a number for an item you don't have to add it. What a character wears isn't counted here.
+= Sahip olmadığınız bir eşyayı eklemek için sayısını girin. Karakterlerin üzerindekiler burada sayılmaz.
+
+Sets the U-Materials you carry to 250, and the Onyx Steel and ingredients to 99. That is the most the game holds.
+= Taşıdığınız U-Material'leri 250, Onyx Steel ve malzemeleri 99 yapar. Oyunun izin verdiği en yüksek değer budur.
+
+Game screen: mira, sepith, difficulty, L.G.C. alignment, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Oyun ekranı: mira, sepith, zorluk, L.G.C. hizalaması, her karakterin deneyimi, HP, EP ve CP'si ve adlarıyla tüm eşyalar. Sahip olmadığınız eşyaları ekleyebilirsiniz
+
+Game screen: mira, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Oyun ekranı: mira, sepith, zorluk, her karakterin deneyimi, HP, EP ve CP'si ve adlarıyla tüm eşyalar. Sahip olmadığınız eşyaları ekleyebilirsiniz
 
 Building blocks
 = Yapı blokları

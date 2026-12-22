@@ -7567,15 +7567,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 150cc Star Cup
 = 150cc Coupe Étoile
 
-1: experience
-= 1 : expérience
-
-1: max EP
-= 1 : EP max
-
-1: max HP
-= 1 : PV max
-
 2-strip colour filter
 = Filtre couleur 2 bandes
 
@@ -7584,15 +7575,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 
 250 points make a heart. 2500 is 10 hearts (3500 for a spouse); a romance candidate above 2000 needs the bouquet event first.
 = 250 points font un cœur. 2500 font 10 cœurs (3500 pour un conjoint) ; un prétendant au-dessus de 2000 a d'abord besoin de l'événement du bouquet.
-
-2: experience
-= 2 : expérience
-
-2: max EP
-= 2 : EP max
-
-2: max HP
-= 2 : PV max
 
 2x Grenade Launcher
 = 2x Lance-grenades
@@ -7615,26 +7597,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 3 whistle switches
 = 3 interrupteurs à sifflet
 
-3: experience
-= 3 : expérience
-
-3: max EP
-= 3 : EP max
-
-3: max HP
-= 3 : PV max
-
 45 seconds race
 = Course de 45 secondes
-
-4: experience
-= 4 : expérience
-
-4: max EP
-= 4 : EP max
-
-4: max HP
-= 4 : PV max
 
 5 Jinjos rescued
 = 5 Jinjos sauvés
@@ -9033,9 +8997,6 @@ Chapters unlocked (0–10)
 
 Character: {0}
 = Personnage : {0}
-
-Characters 1 to 4
-= Personnages 1 à 4
 
 Charge Dash
 = Charge Dash
@@ -13901,9 +13862,6 @@ Set every stack to 99
 
 Set your treasury to 9,999,999
 = Mettre votre trésor à 9 999 999
-
-Sets all eight sepith to 9,999, the most the game holds.
-= Met les huit sepith à 9 999, le maximum que le jeu peut contenir.
 
 Sets each piece of scrap to a sell value of 200 if it is worth less.
 = Fixe la valeur de revente de chaque ferraille à 200 si elle vaut moins.
@@ -32126,9 +32084,6 @@ SlotData_0.dat … SlotData_2.dat (one per slot)
 Steam\\userdata\\<account>\\1794680\\remote (older builds: %APPDATA%\\Vampire_Survivors\\saves)
 = Steam\userdata\<account>\1794680\remote (anciennes versions : %APPDATA%\Vampire_Survivors\saves)
 
-Steam\\userdata\\<account>\\3375780\\remote (the save folder isn't confirmed yet)
-= Steam\userdata\<account>\3375780\remote (le dossier de sauvegarde n'est pas encore confirmé)
-
 Steam\\userdata\\<account>\\412020\\remote (and its game<n> folders)
 = Steam\userdata\<account>\412020\remote (et ses dossiers game<n>)
 
@@ -32335,9 +32290,6 @@ the exported save .txt
 
 the folder the game writes SAVE0.sav to (a Deltatraveler folder under LocalLow is searched; otherwise open the file with the file browser)
 = le dossier où le jeu écrit SAVE0.sav (un dossier Deltatraveler sous LocalLow est recherché ; sinon, ouvrez le fichier avec l'explorateur de fichiers)
-
-the game's save files (zstd-packed)
-= les fichiers de sauvegarde du jeu (compressés en zstd)
 
 thp_player_profile_adf (also in each slots folder)
 = thp_player_profile_adf (aussi dans chaque dossier slots)
@@ -33226,9 +33178,6 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 
 Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values. Both checksums are updated when you save.
 = Mira, DP, médailles, Sepith, temps de jeu, difficulté, stats de chaque personnage et valeurs de lien. Les deux sommes de contrôle sont mises à jour à l'enregistrement.
-
-Mira, the eight sepith and each character's experience, HP and EP. The save's checksum is written again on save.
-= Mira, les huit sepith et l'expérience, les PV et les PE de chaque personnage. La somme de contrôle de la sauvegarde est réécrite à l'enregistrement.
 
 Money, experience and skill orbs for each of the five playable characters. The save has no checksum; close the game first.
 = Argent, expérience et orbes de compétence de chacun des cinq personnages jouables. La sauvegarde n'a pas de somme de contrôle ; fermez d'abord le jeu.
@@ -43228,6 +43177,57 @@ Magic and abilities
 
 Learn all magic
 = Apprendre toute la magie
+
+%USERPROFILE%\\Saved Games\\Falcom\\Trails in the Sky 1st Chapter\\savedata\\save<NNN>
+= %USERPROFILE%\Saved Games\Falcom\Trails in the Sky 1st Chapter\savedata\save<NNN>
+
+Upgrade materials
+= Matériaux d'amélioration
+
+Food and drinks
+= Nourriture et boissons
+
+Clothing
+= Vêtements
+
+Quartz
+= Quartz
+
+Arts plug-ins
+= Modules d'arts
+
+Arts drivers
+= Pilotes d'arts
+
+Command battles
+= Combats à commandes
+
+Field battles
+= Combats de terrain
+
+L.G.C. alignment (points)
+= Alignement L.G.C. (points)
+
+Gray
+= Gray
+
+user.dat from the folder of a save. The party, L.G.C. alignment, sepith and items.
+= user.dat du dossier d'une sauvegarde. Le groupe, l'alignement L.G.C., les sepith et les objets.
+
+user.dat from the folder of a save. The party, sepith and items.
+= user.dat du dossier d'une sauvegarde. Le groupe, les sepith et les objets.
+
+Set a number for an item you don't have to add it. What a character wears isn't counted here.
+= Indiquez un nombre pour un objet que vous n'avez pas afin de l'ajouter. Ce qu'un personnage porte n'est pas compté ici.
+
+Sets the U-Materials you carry to 250, and the Onyx Steel and ingredients to 99. That is the most the game holds.
+= Met à 250 les U-Material que vous portez, et à 99 l'Onyx Steel et les ingrédients. C'est le maximum du jeu.
+
+Game screen: mira, sepith, difficulty, L.G.C. alignment, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Écran de jeu : mira, sepith, difficulté, alignement L.G.C., expérience, HP, EP et CP de chaque personnage, et tous les objets par nom. Vous pouvez ajouter des objets que vous n'avez pas
+
+Game screen: mira, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Écran de jeu : mira, sepith, difficulté, expérience, HP, EP et CP de chaque personnage, et tous les objets par nom. Vous pouvez ajouter des objets que vous n'avez pas
 
 Building blocks
 = Blocs de construction

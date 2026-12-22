@@ -278,6 +278,7 @@ The games with a screen of their own are listed under *Game screens* above.
 | Super Mario RPG: Legend of the Seven Stars | `.srm` / `.sav` (SNES, four slots with a byte-sum check; the sum is made again for each edited slot) | public sample |
 | Grand Theft Auto IV | `SGTA400` … `SGTA414` (32 `BLOCK` sections and a byte sum; money, health, armor, ammo and statistics patched in place, the sum moved by the change) | a public save |
 | Dragon Quest Builders 2 | `CMNDAT.BIN` (`aerC` header, zlib; numbers patched in place, new items go to free bag slots, the file keeps its size) | public saves of both layouts |
+| Trails through Daybreak, Trails in the Sky 1st Chapter | `user.dat` (one zstd frame with its length in the header, or plain; numbers patched in place, the CRC-32 at 0x08 rewritten) | public saves of both games |
 | Stranger of Paradise: Final Fantasy Origin | `SAVEDATA.BIN` (AES-128-CBC over the whole file; fixed offsets, numbers patched in place) | public save |
 | Secret of Mana (2018) | `slot_NN.sav`, `slot_auto.sav` (`MRDA`, named records without a checksum; numbers patched in place) | public saves |
 | Final Fantasy IV: The After Years | `SAVE.BIN` (33 slots of 0x42F0 bytes; gil, character records and bag entries patched in place, new items put behind the last bag entry, each slot's word sum made again) | a public save |

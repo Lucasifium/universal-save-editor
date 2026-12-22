@@ -7565,15 +7565,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 150cc Star Cup
 = 150cc星星杯
 
-1: experience
-= 1：经验值
-
-1: max EP
-= 1：最大EP
-
-1: max HP
-= 1：最大HP
-
 2-strip colour filter
 = 双条色彩滤镜
 
@@ -7582,15 +7573,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 
 250 points make a heart. 2500 is 10 hearts (3500 for a spouse); a romance candidate above 2000 needs the bouquet event first.
 = 每250点为1颗心。2500为10颗心（配偶为3500）；可恋爱对象超过2000前需先完成花束事件。
-
-2: experience
-= 2：经验值
-
-2: max EP
-= 2：最大EP
-
-2: max HP
-= 2：最大HP
 
 2x Grenade Launcher
 = 2x 榴弹发射器
@@ -7613,26 +7595,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 3 whistle switches
 = 3个哨声开关
 
-3: experience
-= 3：经验值
-
-3: max EP
-= 3：最大EP
-
-3: max HP
-= 3：最大HP
-
 45 seconds race
 = 45秒竞速
-
-4: experience
-= 4：经验值
-
-4: max EP
-= 4：最大EP
-
-4: max HP
-= 4：最大HP
 
 5 Jinjos rescued
 = 已救出5个Jinjo
@@ -9035,9 +8999,6 @@ Chapters unlocked (0–10)
 
 Character: {0}
 = 角色：{0}
-
-Characters 1 to 4
-= 角色1至4
 
 Charge Dash
 = Charge Dash
@@ -13895,9 +13856,6 @@ Set every stack to 99
 
 Set your treasury to 9,999,999
 = 将国库设为 9,999,999
-
-Sets all eight sepith to 9,999, the most the game holds.
-= 将八种 Sepith 全部设为 9,999,即游戏可容纳的最大值。
 
 Sets each piece of scrap to a sell value of 200 if it is worth less.
 = 将每件废料的售价设为200（若低于此值）。
@@ -32122,9 +32080,6 @@ SlotData_0.dat … SlotData_2.dat (one per slot)
 Steam\\userdata\\<account>\\1794680\\remote (older builds: %APPDATA%\\Vampire_Survivors\\saves)
 = Steam\userdata\<account>\1794680\remote（旧版本：%APPDATA%\Vampire_Survivors\saves）
 
-Steam\\userdata\\<account>\\3375780\\remote (the save folder isn't confirmed yet)
-= Steam\userdata\<account>\3375780\remote（存档文件夹尚未确认）
-
 Steam\\userdata\\<account>\\412020\\remote (and its game<n> folders)
 = Steam\userdata\<account>\412020\remote（及其 game<n> 文件夹）
 
@@ -32331,9 +32286,6 @@ the exported save .txt
 
 the folder the game writes SAVE0.sav to (a Deltatraveler folder under LocalLow is searched; otherwise open the file with the file browser)
 = 游戏写入 SAVE0.sav 的文件夹（会在 LocalLow 下搜索 Deltatraveler 文件夹；否则请用文件浏览器打开文件）
-
-the game's save files (zstd-packed)
-= 游戏的存档文件（zstd 压缩）
 
 thp_player_profile_adf (also in each slots folder)
 = thp_player_profile_adf（每个 slots 文件夹中也有）
@@ -33219,9 +33171,6 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 
 Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values. Both checksums are updated when you save.
 = Mira、DP、奖牌、Sepith、游戏时间、难度、每个角色的属性和羁绊值。保存时会更新两个校验和。
-
-Mira, the eight sepith and each character's experience, HP and EP. The save's checksum is written again on save.
-= Mira、八种 sepith 以及每个角色的经验、HP 和 EP。保存时会重新写入存档的校验和。
 
 Money, experience and skill orbs for each of the five playable characters. The save has no checksum; close the game first.
 = 五位可玩角色各自的金钱、经验和技能球。存档没有校验和；请先关闭游戏。
@@ -43221,6 +43170,57 @@ Magic and abilities
 
 Learn all magic
 = 学会全部魔法
+
+%USERPROFILE%\\Saved Games\\Falcom\\Trails in the Sky 1st Chapter\\savedata\\save<NNN>
+= %USERPROFILE%\Saved Games\Falcom\Trails in the Sky 1st Chapter\savedata\save<NNN>
+
+Upgrade materials
+= 强化素材
+
+Food and drinks
+= 食物和饮料
+
+Clothing
+= 服装
+
+Quartz
+= 回路
+
+Arts plug-ins
+= 魔法插件
+
+Arts drivers
+= 魔法驱动
+
+Command battles
+= 指令战斗
+
+Field battles
+= 即时战斗
+
+L.G.C. alignment (points)
+= L.G.C. 倾向（点数）
+
+Gray
+= Gray
+
+user.dat from the folder of a save. The party, L.G.C. alignment, sepith and items.
+= 存档文件夹中的 user.dat。队伍、L.G.C. 倾向、Sepith和物品。
+
+user.dat from the folder of a save. The party, sepith and items.
+= 存档文件夹中的 user.dat。队伍、Sepith和物品。
+
+Set a number for an item you don't have to add it. What a character wears isn't counted here.
+= 为没有的物品输入数量即可添加。角色身上装备的物品不计入此处。
+
+Sets the U-Materials you carry to 250, and the Onyx Steel and ingredients to 99. That is the most the game holds.
+= 将携带的 U-Material 设为 250，Onyx Steel 和食材设为 99，即游戏的上限。
+
+Game screen: mira, sepith, difficulty, L.G.C. alignment, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= 游戏界面：Mira、Sepith、难度、L.G.C. 倾向、每个角色的经验、HP、EP 和 CP，以及按名称列出的全部物品。可以添加没有的物品
+
+Game screen: mira, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= 游戏界面：Mira、Sepith、难度、每个角色的经验、HP、EP 和 CP，以及按名称列出的全部物品。可以添加没有的物品
 
 Building blocks
 = 建筑方块

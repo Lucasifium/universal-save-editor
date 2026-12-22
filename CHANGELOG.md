@@ -84,6 +84,8 @@
 - FANTASIAN Neo Dimension: new screen for money, experience, skill points and items, with adding items you don't have.
 - Stranger of Paradise: Final Fantasy Origin: new screen for materials, job crests, job experience and points, and the Rift Labyrinth's money and items.
 - Dragon Quest Builders 2: items are shown by name, new ones can be added, and materials can be set to never run out. Mini medals now work in saves from the first game version.
+- The Legend of Heroes: Trails through Daybreak: new screen for mira, sepith, alignment, the party and every item by name, with adding items you don't have.
+- Trails in the Sky 1st Chapter: characters are shown by name, and you can set or add every item. Edited saves are now packed the way the game expects.
 - Ys VIII: saves from Ys: Memories of Celceta are no longer mistaken for Ys VIII saves.
 - Secret of Mana (2018): new screen for money, the party, healing items, and weapon and magic skills.
 - Final Fantasy IV: The After Years: new screen for gil, the party's experience, HP, MP and attributes, and every item by name.

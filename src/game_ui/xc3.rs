@@ -113,6 +113,36 @@ pub fn birth_by_sleep(ui: &mut Ui, cx: &mut GameCtx) {
     per_character(ui, cx, "/Commands", tr("Commands"), about);
 }
 
+/// Trails through Daybreak and Trails in the Sky 1st Chapter: the bag with a tab for each kind of item.
+pub fn trails(ui: &mut Ui, cx: &mut GameCtx) {
+    let bag = [
+        (tr("Supplies"), "/Items/Supplies"),
+        (tr("Upgrade materials"), "/Items/Upgrade materials"),
+        (tr("Ingredients"), "/Items/Ingredients"),
+        (tr("Food and drinks"), "/Items/Food and drinks"),
+        (tr("Weapons"), "/Items/Weapons"),
+        (tr("Weapon parts"), "/Items/Weapon parts"),
+        (tr("Clothing"), "/Items/Clothing"),
+        (tr("Shoes"), "/Items/Shoes"),
+        (tr("Accessories"), "/Items/Accessories"),
+        (tr("Quartz"), "/Items/Quartz"),
+        (tr("Arts plug-ins"), "/Items/Arts plug-ins"),
+        (tr("Arts drivers"), "/Items/Arts drivers"),
+    ];
+    let bag: Vec<_> = bag.into_iter().filter(|(_, p)| cx.get(p).is_some()).map(|(n, p)| (n.to_string(), p.to_string())).collect();
+    // Only Daybreak's limits are known for certain.
+    if cx.get("/Alignment").is_some() {
+        let rows: Vec<_> = ["/Items/Upgrade materials", "/Items/Ingredients"].iter().flat_map(|g| below(cx, g, true, i64::MAX)).collect();
+        if !rows.is_empty() && super::quick_button(ui, tr("Max crafting materials"), tr("Sets the U-Materials you carry to 250, and the Onyx Steel and ingredients to 99. That is the most the game holds.")) {
+            for (p, n) in rows {
+                cx.set(&p, n.into());
+            }
+        }
+    }
+    let about = tr("Set a number for an item you don't have to add it. What a character wears isn't counted here.");
+    grouped(ui, cx, "trails_bag", tr("Items"), about, &bag);
+}
+
 /// Dragon Quest Builders 2: the bag with a tab for each kind of item, the pockets and the materials that never run out.
 pub fn builders2(ui: &mut Ui, cx: &mut GameCtx) {
     let bag = [

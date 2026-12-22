@@ -101,7 +101,7 @@ pub fn unzstd(d: &[u8]) -> Option<Vec<u8>> {
 pub fn zstd_pack(plain: &[u8]) -> Result<Vec<u8>, String> {
     let mut p = plain.to_vec();
     fix_sums(&mut p);
-    zstd::stream::encode_all(&p[..], 3).map_err(|e| e.to_string())
+    crate::formats::zstd_frame(&p)
 }
 
 /// Opens a KAI file: (plain save in the NISA layout, the original payload).

@@ -194,6 +194,44 @@ pub const DQB2: Spec = Spec {
     tables: &[],
 };
 
+// ------------------------------------------------------------------ Trails through Daybreak
+
+pub const DAYBREAK: Spec = Spec {
+    name: "The Legend of Heroes: Trails through Daybreak",
+    tab: "Party",
+    accent: (70, 130, 200),
+    kind: Some(crate::fmt::trails::DAYBREAK),
+    markers: &["/Party/Mira", "/Items"],
+    subtitle: tx("user.dat from the folder of a save. The party, L.G.C. alignment, sepith and items."),
+    tiles: &[(tx("Mira"), "/Party/Mira")],
+    sections: &[
+    Section { title: tx("Difficulty"), rows: &[(tx("Command battles"), "/Party/Difficulty"), (tx("Field battles"), "/Party/Field difficulty")] },
+    Section { title: tx("L.G.C. alignment (points)"), rows: &[(tx("Law"), "/Alignment/Law"), (tx("Gray"), "/Alignment/Gray"), (tx("Chaos"), "/Alignment/Chaos")] },
+    ],
+    lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[TRAILS_PARTY],
+};
+
+const TRAILS_PARTY: Table = Table {
+    title: tx("Characters"), path: "/Characters", name: &[],
+    cols: &[(tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("HP"), "/HP"), (tx("EP"), "/EP"), (tx("CP"), "/CP")], only: &[], names: &[],
+};
+
+// ------------------------------------------------------------------ Trails in the Sky 1st Chapter
+
+pub const SKY1ST: Spec = Spec {
+    name: "Trails in the Sky 1st Chapter",
+    tab: "Bracers",
+    accent: (200, 150, 60),
+    kind: Some(crate::fmt::trails::SKY_1ST),
+    markers: &["/Party/Mira", "/Items"],
+    subtitle: tx("user.dat from the folder of a save. The party, sepith and items."),
+    tiles: &[(tx("Mira"), "/Party/Mira")],
+    sections: &[Section { title: tx("Difficulty"), rows: &[(tx("Difficulty"), "/Party/Difficulty")] }],
+    lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[TRAILS_PARTY],
+};
+
 // ------------------------------------------------------------------ Single Player Tarkov (SPT)
 
 pub const SPT: Spec = Spec {

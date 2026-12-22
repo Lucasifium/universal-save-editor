@@ -7567,15 +7567,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 150cc Star Cup
 = 150cc 스타 컵
 
-1: experience
-= 1: 경험치
-
-1: max EP
-= 1: 최대 EP
-
-1: max HP
-= 1: 최대 HP
-
 2-strip colour filter
 = 2색 필터
 
@@ -7584,15 +7575,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 
 250 points make a heart. 2500 is 10 hearts (3500 for a spouse); a romance candidate above 2000 needs the bouquet event first.
 = 250 포인트가 1하트입니다. 2500은 10하트(배우자는 3500)이며, 2000을 넘는 연애 후보는 먼저 꽃다발 이벤트가 필요합니다.
-
-2: experience
-= 2: 경험치
-
-2: max EP
-= 2: 최대 EP
-
-2: max HP
-= 2: 최대 HP
 
 2x Grenade Launcher
 = 2x Grenade Launcher
@@ -7615,26 +7597,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 3 whistle switches
 = 휘파람 스위치 3개
 
-3: experience
-= 3: 경험치
-
-3: max EP
-= 3: 최대 EP
-
-3: max HP
-= 3: 최대 HP
-
 45 seconds race
 = 45초 레이스
-
-4: experience
-= 4: 경험치
-
-4: max EP
-= 4: 최대 EP
-
-4: max HP
-= 4: 최대 HP
 
 5 Jinjos rescued
 = 진조 5마리 구출
@@ -9035,9 +8999,6 @@ Chapters unlocked (0–10)
 
 Character: {0}
 = 캐릭터: {0}
-
-Characters 1 to 4
-= 캐릭터 1~4
 
 Charge Dash
 = Charge Dash
@@ -13913,9 +13874,6 @@ Set every stack to 99
 
 Set your treasury to 9,999,999
 = 국고를 9,999,999로 설정
-
-Sets all eight sepith to 9,999, the most the game holds.
-= 여덟 가지 sepith를 모두 게임이 보유할 수 있는 최대치인 9,999로 설정합니다.
 
 Sets each piece of scrap to a sell value of 200 if it is worth less.
 = 각 고철의 판매 가치가 200보다 낮으면 200으로 설정합니다.
@@ -32118,9 +32076,6 @@ SlotData_0.dat … SlotData_2.dat (one per slot)
 Steam\\userdata\\<account>\\1794680\\remote (older builds: %APPDATA%\\Vampire_Survivors\\saves)
 = Steam\userdata\<account>\1794680\remote (이전 빌드: %APPDATA%\Vampire_Survivors\saves)
 
-Steam\\userdata\\<account>\\3375780\\remote (the save folder isn't confirmed yet)
-= Steam\userdata\<account>\3375780\remote (세이브 폴더는 아직 확인되지 않았습니다)
-
 Steam\\userdata\\<account>\\412020\\remote (and its game<n> folders)
 = Steam\userdata\<account>\412020\remote (및 그 안의 game<n> 폴더)
 
@@ -32327,9 +32282,6 @@ the exported save .txt
 
 the folder the game writes SAVE0.sav to (a Deltatraveler folder under LocalLow is searched; otherwise open the file with the file browser)
 = 게임이 SAVE0.sav를 쓰는 폴더 (LocalLow 아래의 Deltatraveler 폴더를 검색하며, 없으면 파일 탐색기로 파일을 여세요)
-
-the game's save files (zstd-packed)
-= 게임의 세이브 파일 (zstd로 압축)
 
 thp_player_profile_adf (also in each slots folder)
 = thp_player_profile_adf (각 slots 폴더에도 있음)
@@ -33221,9 +33173,6 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 
 Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values. Both checksums are updated when you save.
 = Mira, DP, 메달, Sepith, 플레이 시간, 난이도, 모든 캐릭터의 능력치, 유대 값입니다. 두 체크섬 모두 저장할 때 갱신됩니다.
-
-Mira, the eight sepith and each character's experience, HP and EP. The save's checksum is written again on save.
-= Mira, 여덟 종류의 sepith, 각 캐릭터의 경험치, HP, EP입니다. 세이브의 체크섬은 저장할 때 다시 기록됩니다.
 
 Money, experience and skill orbs for each of the five playable characters. The save has no checksum; close the game first.
 = 플레이 가능한 다섯 캐릭터 각각의 돈, 경험치, 스킬 오브입니다. 세이브에는 체크섬이 없습니다. 먼저 게임을 종료하세요.
@@ -43232,6 +43181,57 @@ Magic and abilities
 
 Learn all magic
 = 모든 마법 습득
+
+%USERPROFILE%\\Saved Games\\Falcom\\Trails in the Sky 1st Chapter\\savedata\\save<NNN>
+= %USERPROFILE%\Saved Games\Falcom\Trails in the Sky 1st Chapter\savedata\save<NNN>
+
+Upgrade materials
+= 강화 재료
+
+Food and drinks
+= 음식과 음료
+
+Clothing
+= 의복
+
+Quartz
+= 쿼츠
+
+Arts plug-ins
+= 아츠 플러그인
+
+Arts drivers
+= 아츠 드라이버
+
+Command battles
+= 커맨드 배틀
+
+Field battles
+= 필드 배틀
+
+L.G.C. alignment (points)
+= L.G.C. 얼라인먼트 (포인트)
+
+Gray
+= Gray
+
+user.dat from the folder of a save. The party, L.G.C. alignment, sepith and items.
+= 저장 폴더의 user.dat. 파티, L.G.C. 얼라인먼트, Sepith, 아이템.
+
+user.dat from the folder of a save. The party, sepith and items.
+= 저장 폴더의 user.dat. 파티, Sepith, 아이템.
+
+Set a number for an item you don't have to add it. What a character wears isn't counted here.
+= 없는 아이템에 개수를 넣으면 추가됩니다. 캐릭터가 착용한 것은 여기에 포함되지 않습니다.
+
+Sets the U-Materials you carry to 250, and the Onyx Steel and ingredients to 99. That is the most the game holds.
+= 가지고 있는 U-머티리얼을 250, Onyx Steel과 식재료를 99로 설정합니다. 게임의 최대치입니다.
+
+Game screen: mira, sepith, difficulty, L.G.C. alignment, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= 게임 화면: Mira, Sepith, 난이도, L.G.C. 얼라인먼트, 각 캐릭터의 경험치, HP, EP, CP와 모든 아이템(이름으로 표시). 없는 아이템도 추가할 수 있습니다
+
+Game screen: mira, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= 게임 화면: Mira, Sepith, 난이도, 각 캐릭터의 경험치, HP, EP, CP와 모든 아이템(이름으로 표시). 없는 아이템도 추가할 수 있습니다
 
 Building blocks
 = 건축 블록

@@ -1427,7 +1427,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Gzip => compress(GzEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?,
         Layer::Zlib => compress(ZlibEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?,
         Layer::Deflate => compress(flate2::write::DeflateEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?,
-        Layer::Zstd => zstd::encode_all(&data[..], 3).map_err(io)?,
+        Layer::Zstd => zstd_frame(&data)?,
         Layer::Lz4 => compress(lz4_flex::frame::FrameEncoder::new(Vec::new()), &data)?.finish().map_err(|e| e.to_string())?,
         Layer::Ac8(p) => fmt::ac8::close(p, &data)?,
         Layer::Sv6(p) => fmt::sv6::close(p, &data)?,
@@ -3920,6 +3920,17 @@ fn looks_zlib(d: &[u8]) -> bool {
 
 fn trailing_data() -> std::io::Error {
     std::io::Error::new(std::io::ErrorKind::InvalidData, "extra data after the compressed stream")
+}
+
+/// One zstd frame with the length in its header and the data in a single segment, up to 128 MB. Trails through Daybreak,
+/// Trails in the Sky 1st Chapter and Trails to Azure read no other kind.
+pub(crate) fn zstd_frame(data: &[u8]) -> Result<Vec<u8>, String> {
+    let mut z = zstd::bulk::Compressor::new(3).map_err(|e| e.to_string())?;
+    let window = data.len().max(1024).next_power_of_two().ilog2();
+    if window <= 27 {
+        z.set_parameter(zstd::zstd_safe::CParameter::WindowLog(window)).map_err(|e| e.to_string())?;
+    }
+    z.compress(data).map_err(|e| e.to_string())
 }
 
 /// Decompress gzip, but only if the stream covers the *whole* input. Extra bytes
