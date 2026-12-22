@@ -726,6 +726,12 @@ fn tr_text(s: &str) -> String {
     s.to_string()
 }
 
+/// The second places where the game of screen `i` keeps the value at `ptr`.
+pub fn copies(i: u16, ptr: &str) -> Vec<&'static str> {
+    let name = &all()[i as usize].name;
+    choices::MIRRORS.iter().filter(|(spec, from, _)| spec == name && *from == ptr).map(|(_, _, to)| *to).collect()
+}
+
 pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     let s = &all()[i as usize];
     let accent = Color32::from_rgb(s.accent.0, s.accent.1, s.accent.2);
@@ -742,15 +748,6 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             }
         }
     });
-    for (spec, from, to) in choices::MIRRORS {
-        if *spec == s.name && cx.modified(from) {
-            if let Some(v) = cx.get(from).cloned() {
-                if cx.get(to) != Some(&v) {
-                    cx.set(to, v);
-                }
-            }
-        }
-    }
     let picks: Vec<&choices::Choice> = choices::CHOICES.iter().filter(|c| c.spec == s.name && cx.get(&resolve(cx.root, c.ptr)).is_some()).collect();
     if !picks.is_empty() {
         panel(ui, &tr("Difficulty"), |ui| {
