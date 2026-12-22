@@ -7,16 +7,16 @@
 //! an "ScsC" wrapper: a 56-byte header (magic, HMAC-SHA256, IV, size), then the text
 //! (or, unless the player asked for text, the binary form in `fmt::bsii`)
 //! zlib-compressed and AES-256-CBC encrypted with a key every install shares. The text
-//! is edited in place; the wrapper is made again on save.
+//! is edited in place and written without the wrapper: the game signs its own files with a
+//! key that isn't known, but opens plain text in their place.
 //!
 //! Wrapper and key layout from SII_Decrypt (Mario Gruber's original, and its MIT C++
 //! port by liam-dong); unit and property names from public format notes (facts only).
 
+use super::trucks::{self, Entry, Place};
 use crate::tree::{child, esc, plain_decimal, round_f32, text_to_value, value_to_text, Backend, Patches, TreeDoc};
-use aes::cipher::{block_padding::Pkcs7, BlockDecryptMut, BlockEncryptMut, KeyIvInit};
-use hmac::{Hmac, Mac};
+use aes::cipher::{BlockDecryptMut, KeyIvInit};
 use serde_json::{Map, Value};
-use sha2::Sha256;
 use std::collections::HashMap;
 
 pub const KIND: &str = "SCS truck simulator save";
@@ -58,18 +58,17 @@ pub fn decrypt(d: &[u8]) -> Result<Vec<u8>, String> {
     Ok(out)
 }
 
-/// Packs text into an "ScsC" file again (zlib, AES-256-CBC, HMAC-SHA256 over IV and data).
+/// Packs text into an "ScsC" file (its signature is not the game's).
+#[cfg(test)]
 pub fn encrypt(text: &[u8], iv: [u8; 16]) -> Result<Vec<u8>, String> {
+    use aes::cipher::{block_padding::Pkcs7, BlockEncryptMut};
     use std::io::Write;
     let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::best());
     z.write_all(text).map_err(|e| e.to_string())?;
     let packed = z.finish().map_err(|e| e.to_string())?;
     let body = cbc::Encryptor::<aes::Aes256>::new(&KEY.into(), &iv.into()).encrypt_padded_vec_mut::<Pkcs7>(&packed);
-    let mut mac = <Hmac<Sha256> as Mac>::new_from_slice(&KEY).map_err(|e| e.to_string())?;
-    mac.update(&iv);
-    mac.update(&body);
     let mut out = b"ScsC".to_vec();
-    out.extend(mac.finalize().into_bytes());
+    out.extend([0; 32]);
     out.extend(iv);
     out.extend((text.len() as u32).to_le_bytes());
     out.extend(body);
@@ -100,6 +99,29 @@ struct Leaf {
 struct SiiBackend {
     raw: Vec<u8>,
     leaves: Vec<Leaf>,
+}
+
+impl SiiBackend {
+    /// A value without quotes: a number stays a number, a word stays one word.
+    fn check_plain(&self, l: &Leaf, v: &Value) -> Result<(), String> {
+        let was = text_to_value(&l.orig);
+        if was.is_number() {
+            let Some(n) = v.as_f64() else { return Err("expected a number".into()) };
+            // Only money is kept in 64 bits.
+            let line = self.raw[..l.start].iter().rposition(|&b| b == b'\n').map_or(0, |i| i + 1);
+            let money = self.raw[line..l.start].windows(5).any(|w| w == b"money");
+            let most = f64::from(u32::MAX);
+            if !money && n.abs() > most && was.as_f64().is_none_or(|w| w.abs() <= most) {
+                return Err("this number is too large".into());
+            }
+            return Ok(());
+        }
+        let word = |s: &str| !s.is_empty() && !s.contains(|c: char| c.is_whitespace() || matches!(c, '"' | '{' | '}' | ':' | '#'));
+        if word(&l.orig) && !word(&value_to_text(&l.orig, v)) {
+            return Err("this value can't be empty or hold spaces or quotes".into());
+        }
+        Ok(())
+    }
 }
 
 impl Backend for SiiBackend {
@@ -134,6 +156,9 @@ impl Backend for SiiBackend {
         }
         if l.style == Style::HexFloat && !v.as_f64().is_some_and(|f| (f as f32).is_finite()) {
             return Err("expected a number".into());
+        }
+        if l.style == Style::Plain {
+            return self.check_plain(l, v);
         }
         Ok(())
     }
@@ -305,16 +330,81 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if root.is_empty() {
         return Err("no units in this SII file".into());
     }
-    let backend = SiiBackend { raw: text.as_bytes().to_vec(), leaves };
+    let n = leaves.len();
+    let backend = Box::new(SiiBackend { raw: text.as_bytes().to_vec(), leaves });
+    let form = trucks::Form { places, number: |n| n.to_string().into_bytes(), entry };
+    let backend = trucks::wrap(&mut root, &mut editable, backend, n, text.as_bytes(), form);
     // The games before Euro Truck Simulator 2 keep their values elsewhere than the note says.
     let older = root.contains_key("game_actor") || root.get("economy").is_some_and(|e| e.get("difficulty_level").is_some());
-    let doc = TreeDoc::new(Value::Object(root), editable, KIND, Box::new(backend));
+    let doc = TreeDoc::new(Value::Object(root), editable, KIND, backend);
     Ok(if older { doc } else { doc.with_note(note()) })
+}
+
+/// Where the company's fields lie. A list is its count line, then one line per entry.
+fn places(d: &[u8]) -> Option<Vec<Place>> {
+    let text = std::str::from_utf8(d).ok()?;
+    let mut out: Vec<Place> = vec![];
+    let mut unit: Option<(String, String)> = None;
+    let mut from = 0;
+    let mut offset = 0;
+    for line in text.split_inclusive('\n') {
+        let start = offset;
+        offset += line.len();
+        let body = line.trim_end_matches(['\n', '\r']);
+        let t = body.trim();
+        if t == "}" {
+            unit = None;
+            continue;
+        }
+        let Some((ty, name)) = &unit else {
+            if let Some(h) = unit_header(t).filter(|h| trucks::FIELDS.iter().any(|f| f.0 == h.0)) {
+                unit = Some(h);
+                from = out.len();
+            }
+            continue;
+        };
+        let Some((key, val)) = body.split_once(':') else { continue };
+        let key = key.trim();
+        let at = start + body.len() - val.trim_start().len();
+        if let Some((list, i)) = key.strip_suffix(']').and_then(|k| k.split_once('[')) {
+            let last = out.len().checked_sub(1).filter(|&l| l >= from && out[l].field == list);
+            if trucks::FIELDS.iter().any(|f| f.0 == ty && f.1 == list) {
+                // The entries follow their count, in order, one to a line.
+                let p = &mut out[last?];
+                if i.parse() != Ok(p.items.len()) || p.items.last().map_or(p.first, |l| l.1) != start || !line.ends_with('\n') {
+                    return None;
+                }
+                p.items.push((start, offset));
+            }
+        } else if let Some(f) = trucks::FIELDS.iter().find(|f| f.0 == ty && f.1 == key) {
+            if !line.ends_with('\n') || val.trim().parse::<u32>().is_err() {
+                return None;
+            }
+            out.push(Place { unit: name.clone(), field: f.1, value: (at, at + val.trim().len()), first: offset, items: vec![] });
+        }
+    }
+    let whole = |p: &Place| p.field == "status" || text[p.value.0..p.value.1].parse() == Ok(p.items.len());
+    out.iter().all(whole).then_some(out)
+}
+
+/// One more line of a list, with the spacing and line end of its count.
+fn entry(p: &Place, i: usize, e: Entry, d: &[u8]) -> Option<Vec<u8>> {
+    let text = std::str::from_utf8(d).ok()?;
+    let start = text[..p.value.0].rfind('\n')? + 1;
+    let line = &text[start..p.first];
+    let indent = &line[..line.len() - line.trim_start().len()];
+    let end = &line[line.trim_end_matches(['\r', '\n']).len()..];
+    let v = match e {
+        Entry::Free => "null".to_string(),
+        Entry::City(c) => c.to_string(),
+        Entry::Visits(n) => n.to_string(),
+    };
+    Some(format!("{indent}{}[{i}]: {v}{end}", p.field).into_bytes())
 }
 
 pub fn note() -> &'static str {
         crate::i18n::tx("Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. \
-         Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.")
+         Floats written as `&3f000000` are shown as numbers. A packed save is written as plain text, which the game opens just the same. Turn off Steam Cloud first, or the old save may come back.")
 }
 
 fn start_unit(unit: &mut Option<(String, Map<String, Value>, HashMap<String, usize>)>, counts: &HashMap<String, usize>, ty: String, name: String) {

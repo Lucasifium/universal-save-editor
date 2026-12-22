@@ -2016,9 +2016,6 @@ Moon Mage
 MySaveData.save from AppData\\LocalLow\\All in! Games\\Red Wings_ American Aces. Skill stars, skills, planes and solo missions. Close the game first.
 = MySaveData.save из AppData\LocalLow\All in! Games\Red Wings_ American Aces. Звёзды, навыки, самолёты и одиночные миссии. Сначала закройте игру.
 
-Number
-= Номер
-
 Objects thrown
 = Брошено предметов
 
@@ -3471,6 +3468,136 @@ Up to 9,999 in one slot.
 
 {0}: {1} of {2} points used
 = {0}: использовано {1} из {2} очков
+
+# src/game_ui/farming.rs
+
+Farming Simulator
+= Farming Simulator
+
+Number
+= Количество
+
+Price
+= Цена
+
+farmland.xml from a savegame folder: which land your farm owns. Money is in farms.xml. Close the game first.
+= farmland.xml из папки сохранения: какая земля принадлежит вашей ферме. Деньги хранятся в farms.xml. Сначала закройте игру.
+
+placeables.xml from a savegame folder: animals, and what is stored in your buildings. Money is in farms.xml. Close the game first.
+= placeables.xml из папки сохранения: животные и то, что хранится в ваших постройках. Деньги хранятся в farms.xml. Сначала закройте игру.
+
+items.xml from a savegame folder: what is stored in your buildings, bales and pallets. Money is in farms.xml. Close the game first.
+= items.xml из папки сохранения: запасы в постройках, тюки и паллеты. Деньги хранятся в farms.xml. Сначала закройте игру.
+
+vehicles.xml from a savegame folder: wear, dirt, age and fuel of your machines. Money is in farms.xml. Close the game first.
+= vehicles.xml из папки сохранения: износ, грязь, возраст и топливо вашей техники. Деньги хранятся в farms.xml. Сначала закройте игру.
+
+Land ({0})
+= Земля ({0})
+
+Your farm has no machines yet.
+= На вашей ферме пока нет техники.
+
+Repair and repaint all
+= Починить и покрасить всё
+
+Takes the damage and paint wear off every machine you own.
+= Убирает повреждения и износ краски у всей вашей техники.
+
+Wash all
+= Помыть всё
+
+Cleans every machine you own.
+= Очищает всю вашу технику.
+
+Make all as good as new
+= Сделать всё как новое
+
+Sets the age and hours of every machine to 0, so it sells for more and needs less upkeep.
+= Обнуляет возраст и наработку всей техники: она дороже продаётся и дешевле в содержании.
+
+Machine
+= Техника
+
+{0}: fuel
+= {0}: топливо
+
+Tanks and loads
+= Баки и грузы
+
+In litres. Keep to what the tank or trailer can hold.
+= В литрах. Не превышайте вместимость бака или прицепа.
+
+In litres. Keep to what the building can hold.
+= В литрах. Не превышайте вместимость постройки.
+
+Own all land
+= Получить всю землю
+
+Gives your farm every piece of land nobody owns yet, for free.
+= Бесплатно отдаёт вашей ферме всю землю, у которой ещё нет владельца.
+
+Ticked land belongs to your farm. In a multiplayer game that is the first farm; land of the other farms is greyed out.
+= Отмеченная земля принадлежит вашей ферме. В сетевой игре это первая ферма, земля остальных показана серым.
+
+Land {0}
+= Участок {0}
+
+Nothing is stored in your buildings yet.
+= В ваших постройках пока ничего не хранится.
+
+Heal all animals
+= Вылечить всех животных
+
+Sets every animal's health to 100.
+= Устанавливает здоровье всех животных на 100.
+
+Reproduction
+= Размножение
+
+Animal
+= Животное
+
+Animals of the same kind and age share a row. Health and reproduction go from 0 to 100, and age is in months.
+= Животные одного вида и возраста занимают одну строку. Здоровье и размножение от 0 до 100, возраст в месяцах.
+
+# src/game_ui/trucks.rs
+
+{0} of {1} visited. Cities the save already lists as visited are greyed out and stay visited, so there is nothing to untick there.
+= Посещено: {0} из {1}. Города, которые в сохранении уже отмечены как посещённые, показаны серым и остаются посещёнными, снять отметку нельзя.
+
+Cities
+= Города
+
+Driver and trucks
+= Водитель и грузовики
+
+Garages
+= Гаражи
+
+Own every garage
+= Получить все гаражи
+
+Buys every garage on the map and makes each one large, for free.
+= Бесплатно покупает все гаражи на карте и делает каждый большим.
+
+A tiny garage has room for one truck and driver, a small one for three and a large one for five. A garage can only be sold or made smaller when the places it loses are empty.
+= Крошечный гараж вмещает один грузовик с водителем, маленький три, большой пять. Продать или уменьшить гараж можно, только если исчезающие места пусты.
+
+No city matches.
+= Нет подходящих городов.
+
+Visit every city
+= Посетить все города
+
+Marks every city with a company or garage as visited, as if you had driven there.
+= Отмечает каждый город с компанией или гаражом как посещённый, будто вы туда доехали.
+
+A packed save is written as plain text, which the game opens just the same.
+= Сжатое сохранение записывается обычным текстом, игра открывает его так же.
+
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. A packed save is written as plain text, which the game opens just the same. Turn off Steam Cloud first, or the old save may come back.
+= Сохранение Euro Truck Simulator 2 / American Truck Simulator. Деньги хранятся в `bank`, опыт и навыки в `economy`. Дробные числа, записанные как `&3f000000`, показаны числами. Сжатое сохранение записывается обычным текстом, игра открывает его так же. Сначала отключите Steam Cloud, иначе может вернуться старое сохранение.
 
 # src/game_ui/starbound.rs
 
@@ -6625,6 +6752,18 @@ Pick an item
 = Выберите предмет
 
 # src/games.rs
+
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, bales from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= Экран игры: деньги и кредит из farms.xml, ваша техника из vehicles.xml, земля из farmland.xml, животные и запасы из placeables.xml, тюки из items.xml, а также сложность, правила и время игры из careerSavegame.xml
+
+Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml, and your machines from vehicles.xml
+= Экран игры: деньги, кредит, сложность и итоги фермы из careerSavegame.xml, а также ваша техника из vehicles.xml
+
+Game screen: money, loan, difficulty and game rules from careerSavegame.xml, and your machines from vehicles.xml
+= Экран игры: деньги, кредит, сложность и правила игры из careerSavegame.xml, а также ваша техника из vehicles.xml
+
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, storage from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= Экран игры: деньги и кредит из farms.xml, ваша техника из vehicles.xml, земля из farmland.xml, запасы из items.xml, а также сложность, правила и время игры из careerSavegame.xml
 
 Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
 = Экран игры: предметы по названиям в каждой сумке, пиксели и другие валюты, технологии, рецепты, корабль, здоровье и еда
@@ -35091,12 +35230,6 @@ Game screen: money, level, prestige and experience, how many of each item you ow
 Game screen: money, loan limit, experience, skills and ADR classes, each vehicle's fuel, odometer and wear, with buttons to max skills, fill every tank and repair everything. Packed (ScsC) saves are unpacked and packed again with their checksum.
 = Экран игры: деньги, лимит кредита, опыт, навыки и классы ADR, топливо, одометр и износ каждого транспортного средства, с кнопками для максимума навыков, заправки всех баков и ремонта всего. Упакованные (ScsC) сохранения распаковываются и упаковываются снова с контрольной суммой.
 
-Game screen: money, loan, difficulty and game rules from careerSavegame.xml (plain XML, every value by name in the Tree)
-= Экран игры: деньги, кредит, сложность и правила игры из careerSavegame.xml (обычный XML, каждое значение по имени в Дереве)
-
-Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml (plain XML, every value by name in the Tree)
-= Экран игры: деньги, кредит, сложность и общие показатели фермы из careerSavegame.xml (обычный XML, каждое значение по имени в Дереве)
-
 Game screen: money, prestige and the truck's fuel
 = Экран игры: деньги, престиж и топливо грузовика
 
@@ -35256,12 +35389,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not
 = Экран игры: переключатель «всё разблокировано», параметры VS и звука, прогресс Гран-при каждого кубка, кубки, выигранные на всех тридцати машинах в каждом классе, время Time Attack (пять мест и лучший круг) на всех двадцати четырёх трассах и время Death Race. Сумма каждого блока пересчитывается при сохранении; сохранения эмулятора .sra и .srm открываются с переставленными словами или без перестановки
-
-Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree)
-= Экран игры: деньги и кредит фермы из farms.xml, а также сложность, правила игры и время игры из careerSavegame.xml (обычный XML, каждое значение по имени в Дереве)
-
-Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml; vehicles, fields, placeables and the environment in the Tree. Each savegame is a folder of XML files
-= Экран игры: деньги и кредит фермы из farms.xml, а также сложность, правила игры и время игры из careerSavegame.xml; транспорт, поля, размещаемые объекты и окружение — в Дереве. Каждое сохранение — это папка с XML-файлами
 
 Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet
 = Экран игры: средства из LIGLOB.DAT в папке слота сохранения (GAME_1 – GAME_10); остальные файлы .DAT пока не редактируются
@@ -48933,9 +49060,6 @@ Close the game first. Level only changes the number the game shows; the stat poi
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = Изменения вносятся в более новую из двух копий, которые хранит игра, а контрольные суммы исправляются автоматически. При смене уровня покемона задаются и его опыт и характеристики. Перед сохранением закройте игру в эмуляторе и не загружайте после этого сохранение состояния (оно перезапишет изменения).
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Сохранение Euro Truck Simulator 2 / American Truck Simulator. Деньги хранятся в `bank`, опыт и навыки в `economy`. Дробные числа, записанные как `&3f000000`, показаны числами. Если файл был упакован, он снова сохраняется в упакованном формате игры. Сначала отключите Steam Cloud, иначе может вернуться старое сохранение.
-
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = Все сохранения в game.sav (сначала новые): опыт, рубленое серебро и ресурсы, снаряжение каждого и снаряжение, которое можно добавить на базовом уровне. Выбирайте сохранение по названию и дате; номер слота может отличаться от списка в игре.
 
@@ -49732,9 +49856,6 @@ Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
 = Экран игры: уровень, опыт, очки навыков, деньги, уровни навыков и боеприпасы в сохранении каждого персонажа. Всё оружие, щиты, модификаторы гранат и классов перечислены с их уровнем предмета
-
-The save is written back in the form it came in: packed, binary or text.
-= Сохранение записывается в том же виде, в каком было: сжатом, двоичном или текстовом.
 
 Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
 = Состояние игры, настройки, время испытаний и трофеи показаны здесь по названиям. У предметов есть только идентификаторы: сравните количество с игрой, чтобы понять, что это. Текст изменить нельзя.

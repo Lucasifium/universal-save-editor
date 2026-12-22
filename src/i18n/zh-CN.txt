@@ -2016,9 +2016,6 @@ Moon Mage
 MySaveData.save from AppData\\LocalLow\\All in! Games\\Red Wings_ American Aces. Skill stars, skills, planes and solo missions. Close the game first.
 = AppData\LocalLow\All in! Games\Red Wings_ American Aces 中的 MySaveData.save。星星、技能、飞机和单人任务。请先关闭游戏。
 
-Number
-= 号码
-
 Objects thrown
 = 投掷物品次数
 
@@ -3471,6 +3468,136 @@ Up to 9,999 in one slot.
 
 {0}: {1} of {2} points used
 = {0}：已用 {1}/{2} 点
+
+# src/game_ui/farming.rs
+
+Farming Simulator
+= Farming Simulator
+
+Number
+= 数量
+
+Price
+= 价格
+
+farmland.xml from a savegame folder: which land your farm owns. Money is in farms.xml. Close the game first.
+= 存档文件夹中的 farmland.xml：你的农场拥有哪些土地。金钱在 farms.xml 中。请先关闭游戏。
+
+placeables.xml from a savegame folder: animals, and what is stored in your buildings. Money is in farms.xml. Close the game first.
+= 存档文件夹中的 placeables.xml：动物以及建筑中储存的物品。金钱在 farms.xml 中。请先关闭游戏。
+
+items.xml from a savegame folder: what is stored in your buildings, bales and pallets. Money is in farms.xml. Close the game first.
+= 存档文件夹中的 items.xml：建筑中储存的物品、草捆和托盘。金钱在 farms.xml 中。请先关闭游戏。
+
+vehicles.xml from a savegame folder: wear, dirt, age and fuel of your machines. Money is in farms.xml. Close the game first.
+= 存档文件夹中的 vehicles.xml：机械的磨损、脏污、使用年限和燃料。金钱在 farms.xml 中。请先关闭游戏。
+
+Land ({0})
+= 土地（{0}）
+
+Your farm has no machines yet.
+= 你的农场还没有机械。
+
+Repair and repaint all
+= 全部维修并重新喷漆
+
+Takes the damage and paint wear off every machine you own.
+= 消除你所有机械的损坏和油漆磨损。
+
+Wash all
+= 全部清洗
+
+Cleans every machine you own.
+= 清洁你所有的机械。
+
+Make all as good as new
+= 全部恢复如新
+
+Sets the age and hours of every machine to 0, so it sells for more and needs less upkeep.
+= 将每台机械的使用年限和工作小时数归零，这样卖价更高、维护费更低。
+
+Machine
+= 机械
+
+{0}: fuel
+= {0}：燃料
+
+Tanks and loads
+= 油箱与载货
+
+In litres. Keep to what the tank or trailer can hold.
+= 单位为升。请勿超过油箱或拖车的容量。
+
+In litres. Keep to what the building can hold.
+= 单位为升。请勿超过建筑的容量。
+
+Own all land
+= 拥有全部土地
+
+Gives your farm every piece of land nobody owns yet, for free.
+= 免费将所有无主土地归入你的农场。
+
+Ticked land belongs to your farm. In a multiplayer game that is the first farm; land of the other farms is greyed out.
+= 勾选的土地属于你的农场。多人游戏中指第一个农场，其他农场的土地显示为灰色。
+
+Land {0}
+= 土地 {0}
+
+Nothing is stored in your buildings yet.
+= 你的建筑中还没有储存任何物品。
+
+Heal all animals
+= 治愈所有动物
+
+Sets every animal's health to 100.
+= 将所有动物的健康设为 100。
+
+Reproduction
+= 繁殖
+
+Animal
+= 动物
+
+Animals of the same kind and age share a row. Health and reproduction go from 0 to 100, and age is in months.
+= 同种类、同年龄的动物共用一行。健康和繁殖为 0 到 100，年龄以月计。
+
+# src/game_ui/trucks.rs
+
+{0} of {1} visited. Cities the save already lists as visited are greyed out and stay visited, so there is nothing to untick there.
+= 已访问 {0}/{1}。存档中已标记为访问过的城市显示为灰色并保持已访问状态，因此无法取消勾选。
+
+Cities
+= 城市
+
+Driver and trucks
+= 司机与卡车
+
+Garages
+= 车库
+
+Own every garage
+= 拥有全部车库
+
+Buys every garage on the map and makes each one large, for free.
+= 免费买下地图上的每个车库，并升级为大型。
+
+A tiny garage has room for one truck and driver, a small one for three and a large one for five. A garage can only be sold or made smaller when the places it loses are empty.
+= 微型车库可容纳一辆卡车和司机，小型三组，大型五组。只有减少的车位为空时，才能出售或缩小车库。
+
+No city matches.
+= 没有匹配的城市。
+
+Visit every city
+= 访问全部城市
+
+Marks every city with a company or garage as visited, as if you had driven there.
+= 将每个有公司或车库的城市标记为已访问，如同你亲自开车去过。
+
+A packed save is written as plain text, which the game opens just the same.
+= 打包的存档会以纯文本写入，游戏同样可以打开。
+
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. A packed save is written as plain text, which the game opens just the same. Turn off Steam Cloud first, or the old save may come back.
+= Euro Truck Simulator 2 / American Truck Simulator 存档。金钱在 `bank` 中，经验和技能在 `economy` 中。写成 `&3f000000` 的小数会以数字显示。打包的存档会以纯文本写入，游戏同样可以打开。请先关闭 Steam 云，否则旧存档可能会恢复。
 
 # src/game_ui/starbound.rs
 
@@ -6625,6 +6752,18 @@ Pick an item
 = 选择物品
 
 # src/games.rs
+
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, bales from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= 游戏界面：farms.xml 中的金钱和贷款、vehicles.xml 中的机械、farmland.xml 中的土地、placeables.xml 中的动物和库存、items.xml 中的草捆，以及 careerSavegame.xml 中的难度、游戏规则和游戏时间
+
+Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml, and your machines from vehicles.xml
+= 游戏界面：careerSavegame.xml 中的金钱、贷款、难度和农场统计，以及 vehicles.xml 中的机械
+
+Game screen: money, loan, difficulty and game rules from careerSavegame.xml, and your machines from vehicles.xml
+= 游戏界面：careerSavegame.xml 中的金钱、贷款、难度和游戏规则，以及 vehicles.xml 中的机械
+
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, storage from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= 游戏界面：farms.xml 中的金钱和贷款、vehicles.xml 中的机械、farmland.xml 中的土地、items.xml 中的库存，以及 careerSavegame.xml 中的难度、游戏规则和游戏时间
 
 Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
 = 游戏界面：各背包中的物品（按名称添加）、像素和其他货币、科技、配方、飞船、生命与食物
@@ -35095,12 +35234,6 @@ Game screen: money, level, prestige and experience, how many of each item you ow
 Game screen: money, loan limit, experience, skills and ADR classes, each vehicle's fuel, odometer and wear, with buttons to max skills, fill every tank and repair everything. Packed (ScsC) saves are unpacked and packed again with their checksum.
 = 游戏界面：金钱、贷款上限、经验、技能和 ADR 等级、每辆车的燃料、里程表和磨损，并带有将技能拉满、加满所有油箱和修复一切的按钮。经打包（ScsC）的存档会被解包，并连同校验和重新打包。
 
-Game screen: money, loan, difficulty and game rules from careerSavegame.xml (plain XML, every value by name in the Tree)
-= 游戏界面：来自 careerSavegame.xml 的金钱、贷款、难度和游戏规则（纯 XML，每个数值都以名称显示在树状视图中）
-
-Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml (plain XML, every value by name in the Tree)
-= 游戏界面：来自 careerSavegame.xml 的金钱、贷款、难度和农场总计（纯 XML，每个数值都以名称显示在树状视图中）
-
 Game screen: money, prestige and the truck's fuel
 = 游戏界面：金钱、声望和卡车的燃料
 
@@ -35260,12 +35393,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not
 = 游戏界面：全部解锁开关、VS 和声音选项、每个杯赛的大奖赛进度、在每个级别中使用全部三十台机体赢得的杯赛、全部二十四条赛道的计时赛成绩（前五名和最佳圈速）以及 Death Race 时间。保存时会重新生成每个区块的校验和；模拟器的 .sra 和 .srm 存档无论字序是否交换均可打开
-
-Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree)
-= 游戏界面：来自 farms.xml 的农场金钱和贷款，以及来自 careerSavegame.xml 的难度、游戏规则和游戏时间（纯 XML，每个数值都以名称显示在树状视图中）
-
-Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml; vehicles, fields, placeables and the environment in the Tree. Each savegame is a folder of XML files
-= 游戏界面：来自 farms.xml 的农场金钱和贷款，以及来自 careerSavegame.xml 的难度、游戏规则和游戏时间；车辆、农田、可放置物和环境在树状视图中。每个存档是一个包含 XML 文件的文件夹
 
 Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet
 = 游戏界面：存档位文件夹（GAME_1 至 GAME_10）中 LIGLOB.DAT 里的资金；其他 .DAT 文件暂不支持编辑
@@ -48927,9 +49054,6 @@ Close the game first. Level only changes the number the game shows; the stat poi
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = 修改写入游戏保留的两份副本中较新的一份，校验和会自动修正。更改宝可梦的等级时，经验值和能力值也会一并设置。保存前请在模拟器中关闭游戏，之后不要读取即时存档（那会覆盖修改）。
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Euro Truck Simulator 2 / American Truck Simulator 存档。金钱在 `bank` 中，经验和技能在 `economy` 中。写成 `&3f000000` 的小数会以数字显示。原本压缩的存档会以游戏自己的压缩格式重新保存。请先关闭 Steam 云，否则旧存档可能会恢复。
-
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = game.sav 中的每个存档（最新的在前）：经验值、碎银和资源，各自拥有的装备，以及可按基础等级添加的装备。请按标题和日期选择存档；槽位编号可能与游戏中的列表不同。
 
@@ -49726,9 +49850,6 @@ Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
 = 游戏界面：每个角色存档的等级、经验、技能点、金钱、技能等级和弹药。列出每件武器、护盾、手雷模组和职业模组及其物品等级
-
-The save is written back in the form it came in: packed, binary or text.
-= 存档会以原来的形式写回：压缩、二进制或文本。
 
 Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
 = 游戏状态、设置、挑战时间和奖杯在这里都有名称。物品只有 ID：将数量与游戏中的数字对照，即可知道是哪一个。文本无法更改。

@@ -35,7 +35,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Aliens: Fireteam Elite | *Marine*: account level and experience, rank, difficulty, and the level and experience of every class and weapon, from `char.sav`. |
 | Alpha Protocol | *Agent*: money, level, experience, skill points, skill ranks, ammunition and gadget counts from a checkpoint `.sav`. |
 | American Fugitive | *Fugitive*: cash, upgrade points, health, ammunition for every kind of gun, and the level of each upgrade. |
-| American Truck Simulator | The same screen as Euro Truck Simulator 2: money, loan limit, experience, skills, and the fuel, odometer and wear of the trucks you own. |
+| American Truck Simulator | The same screen as Euro Truck Simulator 2: money, loan limit, experience, skills, the fuel, odometer and wear of the trucks you own, garages and visited cities. |
 | Amnesia: The Dark Descent | *Daniel*: health, sanity, lamp oil and tinderboxes. |
 | Ancestors: The Humankind Odyssey | *Clan*: neuronal energy, and the health, energy and stamina of every clan member. |
 | Anno 1800 | *Company*: your coins and the rest of your company's storage. The load screen's coin total changes with them. |
@@ -250,7 +250,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Escape from Duckov | Money, experience and the day. |
 | Etherlords | *Wizards*: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. |
 | Euro Truck Simulator | *Driver*: money, career level, the truck's odometer and fuel, and totals. |
-| Euro Truck Simulator 2 | *Driver*: money, loan limit, experience, the five skills and ADR classes, and the fuel, odometer and wear of the trucks you own. Buttons max the skills, fill every tank and repair everything. |
+| Euro Truck Simulator 2 | *Driver*: money, loan limit, experience, the five skills and ADR classes, and the fuel, odometer and wear of the trucks you own. *Garages*: buy, enlarge or sell the garage in any city. *Cities*: mark cities as visited. Buttons max the skills, fill every tank, repair everything, own every garage and visit every city. |
 | Europa Universalis III | *Empire*: your country's treasury, prestige, stability, manpower, inflation, war exhaustion and army and navy tradition. Every other country is in the Tree by tag. |
 | Europa Universalis IV | *Empire*: treasury, manpower, prestige, stability, monarch power and every other country value, technology levels, estate loyalty, the abilities of your ruler, heir and consort, and your generals and admirals. Ironman saves can be edited and stay ironman. Fields outside this screen show as numbers. |
 | Europa Universalis V | *Country*: gold, manpower, sailors, stability, prestige and more, estate satisfaction, societal values, and the abilities of your ruler, heir and consort. Ironman saves can be edited and stay ironman. |
@@ -276,7 +276,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | FANTASIAN Neo Dimension | *Party*: money, every party member's experience, skill points, HP and MP, and the count of every item. You can add items you don't have, and mark the enemies you have fought as analyzed. |
 | Far Cry 4 | *Ajay*: money, with the completion shown. Saves with the Ubisoft Connect header aren't supported. |
 | Farm Together | *Farm*: coins, diamonds, medals, farm level and experience, and the level of every crop, tree, animal, pond and flower, by name. |
-| Farming Simulator 15, 17, 19, 22 and 25 | The farm's money and loan, difficulty, game rules and play time from `careerSavegame.xml` and `farms.xml`. Vehicles, fields, placeables and the environment are in the Tree. Each savegame is a folder of XML files. |
+| Farming Simulator 15, 17, 19, 22 and 25 | Each savegame is a folder of XML files. `farms.xml` (or `careerSavegame.xml` in 15 and 17): money and loan. `careerSavegame.xml`: difficulty, game rules and play time. `vehicles.xml`: price, age, fuel and loads of your machines, with buttons to repair, wash and renew them all. `farmland.xml`: buy any land, or all of it. `placeables.xml`: animals and everything in storage. `items.xml`: bales, and storage in 19. |
 | Farming Simulator 2011 | *Farm*: money, cows, difficulty and the farm's totals. |
 | Farming Simulator 2013 | *Farm*: money, loan, difficulty and the farm's totals. |
 | Fast & Furious Spy Racers: Rise of SH1FT3R | *Racer*: coins, races driven and won, championships won and gadgets used. |

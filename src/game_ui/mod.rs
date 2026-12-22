@@ -52,6 +52,7 @@ mod palworld;
 mod enshrouded;
 mod seven_days;
 mod ark;
+pub mod farming;
 mod astroneer;
 mod dyson_sphere;
 mod paradox;
@@ -231,6 +232,7 @@ pub enum Game {
     Zomboid,
     DysonSphere,
     Ark,
+    Farming,
     CoreKeeper,
     Astroneer,
     OxygenNotIncluded,
@@ -374,6 +376,7 @@ impl Game {
             Game::Zomboid => "Project Zomboid",
             Game::DysonSphere => "Dyson Sphere Program",
             Game::Ark => "ARK: Survival Evolved",
+            Game::Farming => "Farming Simulator",
             Game::CoreKeeper => "Core Keeper",
             Game::Astroneer => "Astroneer",
             Game::DarkestDungeon2 => "Darkest Dungeon II",
@@ -478,6 +481,7 @@ impl Game {
             Game::PlanetCrafter => crate::i18n::tx("Terraformer"),
             Game::Satisfactory | Game::DysonSphere => crate::i18n::tx("Factory"),
             Game::Ark => crate::i18n::tx("Survivors"),
+            Game::Farming => crate::i18n::tx("Farm"),
             Game::CoreKeeper => crate::i18n::tx("Character"),
             Game::Astroneer => crate::i18n::tx("Base"),
             Game::FfResonance => crate::i18n::tx("Party"),
@@ -621,6 +625,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         _ if coop::is_phasmophobia(root) => Game::Phasmophobia,
         _ if coop::is_lethal_company(root) => Game::LethalCompany,
         _ if coop::is_repo(root) => Game::Repo,
+        "XML" if farming::is_save(root) => Game::Farming,
         _ if has("/base/m_title") && has("/player") => Game::YakuzaDe,
         // Yakuza 6 has no title in its save; its spearfishing minigame marks it.
         _ if has("/base/m_subtitle") && has("/player/point/m_point") && has("/mg_spearfishing") => Game::YakuzaDe,
@@ -1032,6 +1037,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Zomboid => zomboid::show(ui, cx),
         Game::DysonSphere => dyson_sphere::show(ui, cx),
         Game::Ark => ark::show(ui, cx),
+        Game::Farming => farming::show(ui, cx),
         Game::CoreKeeper => core_keeper::show(ui, cx),
         Game::Astroneer => astroneer::show(ui, cx),
         Game::Subnautica if cx.get("/Player").is_some() => survival::subnautica(ui, cx),

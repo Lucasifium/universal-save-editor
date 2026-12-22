@@ -2016,9 +2016,6 @@ Moon Mage
 MySaveData.save from AppData\\LocalLow\\All in! Games\\Red Wings_ American Aces. Skill stars, skills, planes and solo missions. Close the game first.
 = AppData\LocalLow\All in! Games\Red Wings_ American Aces の MySaveData.save。スター、スキル、飛行機、ソロミッション。先にゲームを終了してください。
 
-Number
-= 番号
-
 Objects thrown
 = 投げた物
 
@@ -3471,6 +3468,136 @@ Up to 9,999 in one slot.
 
 {0}: {1} of {2} points used
 = {0}: {2}ポイント中{1}使用
+
+# src/game_ui/farming.rs
+
+Farming Simulator
+= Farming Simulator
+
+Number
+= 数
+
+Price
+= 価格
+
+farmland.xml from a savegame folder: which land your farm owns. Money is in farms.xml. Close the game first.
+= セーブフォルダーの farmland.xml：農場が所有する土地。資金は farms.xml にあります。先にゲームを終了してください。
+
+placeables.xml from a savegame folder: animals, and what is stored in your buildings. Money is in farms.xml. Close the game first.
+= セーブフォルダーの placeables.xml：動物と、建物に保管されているもの。資金は farms.xml にあります。先にゲームを終了してください。
+
+items.xml from a savegame folder: what is stored in your buildings, bales and pallets. Money is in farms.xml. Close the game first.
+= セーブフォルダーの items.xml：建物の保管物、ベール、パレット。資金は farms.xml にあります。先にゲームを終了してください。
+
+vehicles.xml from a savegame folder: wear, dirt, age and fuel of your machines. Money is in farms.xml. Close the game first.
+= セーブフォルダーの vehicles.xml：機械の消耗、汚れ、使用年数、燃料。資金は farms.xml にあります。先にゲームを終了してください。
+
+Land ({0})
+= 土地（{0}）
+
+Your farm has no machines yet.
+= 農場にはまだ機械がありません。
+
+Repair and repaint all
+= すべて修理・再塗装
+
+Takes the damage and paint wear off every machine you own.
+= 所有しているすべての機械の損傷と塗装の傷みをなくします。
+
+Wash all
+= すべて洗車
+
+Cleans every machine you own.
+= 所有しているすべての機械をきれいにします。
+
+Make all as good as new
+= すべて新品同様にする
+
+Sets the age and hours of every machine to 0, so it sells for more and needs less upkeep.
+= すべての機械の使用年数と稼働時間を0にします。高く売れ、維持費も下がります。
+
+Machine
+= 機械
+
+{0}: fuel
+= {0}：燃料
+
+Tanks and loads
+= タンクと積み荷
+
+In litres. Keep to what the tank or trailer can hold.
+= 単位はリットルです。タンクやトレーラーの容量以内にしてください。
+
+In litres. Keep to what the building can hold.
+= 単位はリットルです。建物の容量以内にしてください。
+
+Own all land
+= すべての土地を所有
+
+Gives your farm every piece of land nobody owns yet, for free.
+= まだ誰も所有していない土地をすべて無料で農場のものにします。
+
+Ticked land belongs to your farm. In a multiplayer game that is the first farm; land of the other farms is greyed out.
+= チェックの入った土地が農場の所有地です。マルチプレイでは最初の農場を指し、ほかの農場の土地は灰色で表示されます。
+
+Land {0}
+= 土地 {0}
+
+Nothing is stored in your buildings yet.
+= 建物にはまだ何も保管されていません。
+
+Heal all animals
+= すべての動物を回復
+
+Sets every animal's health to 100.
+= すべての動物の健康を100にします。
+
+Reproduction
+= 繁殖
+
+Animal
+= 動物
+
+Animals of the same kind and age share a row. Health and reproduction go from 0 to 100, and age is in months.
+= 同じ種類・同じ月齢の動物は1行にまとまっています。健康と繁殖は0～100、年齢は月単位です。
+
+# src/game_ui/trucks.rs
+
+{0} of {1} visited. Cities the save already lists as visited are greyed out and stay visited, so there is nothing to untick there.
+= {1}のうち{0}を訪問済み。セーブですでに訪問済みの都市は灰色で表示され、訪問済みのままなので、チェックを外すことはできません。
+
+Cities
+= 都市
+
+Driver and trucks
+= ドライバーとトラック
+
+Garages
+= 車庫
+
+Own every garage
+= すべての車庫を所有
+
+Buys every garage on the map and makes each one large, for free.
+= マップ上のすべての車庫を無料で購入し、大型にします。
+
+A tiny garage has room for one truck and driver, a small one for three and a large one for five. A garage can only be sold or made smaller when the places it loses are empty.
+= 極小の車庫はトラックとドライバー1組、小型は3組、大型は5組まで入ります。売却や縮小は、なくなる枠が空いているときだけできます。
+
+No city matches.
+= 一致する都市がありません。
+
+Visit every city
+= すべての都市を訪問
+
+Marks every city with a company or garage as visited, as if you had driven there.
+= 会社か車庫のあるすべての都市を、実際に走って行ったときと同じように訪問済みにします。
+
+A packed save is written as plain text, which the game opens just the same.
+= 圧縮されたセーブはプレーンテキストで書き込まれます。ゲームは同じように開けます。
+
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. A packed save is written as plain text, which the game opens just the same. Turn off Steam Cloud first, or the old save may come back.
+= Euro Truck Simulator 2 / American Truck Simulator のセーブです。資金は `bank`、経験値とスキルは `economy` にあります。`&3f000000` の形式で書かれた小数は数値で表示されます。圧縮されたセーブはプレーンテキストで書き込まれます。ゲームは同じように開けます。先にSteamクラウドをオフにしないと、古いセーブが戻ることがあります。
 
 # src/game_ui/starbound.rs
 
@@ -6625,6 +6752,18 @@ Pick an item
 = アイテムを選択
 
 # src/games.rs
+
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, bales from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= ゲーム画面：farms.xml の資金と借入金、vehicles.xml の機械、farmland.xml の土地、placeables.xml の動物と保管物、items.xml のベール、careerSavegame.xml の難易度、ゲームルール、プレイ時間
+
+Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml, and your machines from vehicles.xml
+= ゲーム画面：careerSavegame.xml の資金、借入金、難易度、農場の合計と、vehicles.xml の機械
+
+Game screen: money, loan, difficulty and game rules from careerSavegame.xml, and your machines from vehicles.xml
+= ゲーム画面：careerSavegame.xml の資金、借入金、難易度、ゲームルールと、vehicles.xml の機械
+
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, storage from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= ゲーム画面：farms.xml の資金と借入金、vehicles.xml の機械、farmland.xml の土地、items.xml の保管物、careerSavegame.xml の難易度、ゲームルール、プレイ時間
 
 Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
 = ゲーム画面：各バッグのアイテム（名前で追加）、ピクセルなどの通貨、テック、レシピ、船、体力と食料
@@ -35089,12 +35228,6 @@ Game screen: money, level, prestige and experience, how many of each item you ow
 Game screen: money, loan limit, experience, skills and ADR classes, each vehicle's fuel, odometer and wear, with buttons to max skills, fill every tank and repair everything. Packed (ScsC) saves are unpacked and packed again with their checksum.
 = ゲーム画面: 所持金、ローン上限、経験値、スキルと ADR クラス、各車両の燃料、走行距離、摩耗。スキルをすべて最大にするボタン、すべてのタンクを満タンにするボタン、すべてを修理するボタン付き。圧縮 (ScsC) されたセーブは展開し、チェックサムとともに再び圧縮します。
 
-Game screen: money, loan, difficulty and game rules from careerSavegame.xml (plain XML, every value by name in the Tree)
-= ゲーム画面: careerSavegame.xml の所持金、ローン、難易度、ゲームルール (プレーンな XML で、すべての値が名前付きでツリーに表示されます)
-
-Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml (plain XML, every value by name in the Tree)
-= ゲーム画面: careerSavegame.xml の所持金、ローン、難易度、農場の合計 (プレーンな XML で、すべての値が名前付きでツリーに表示されます)
-
 Game screen: money, prestige and the truck's fuel
 = ゲーム画面: 所持金、プレステージ、トラックの燃料
 
@@ -35254,12 +35387,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not
 = ゲーム画面: 全アンロックのスイッチ、VS とサウンドのオプション、各カップのグランプリの進行状況、全クラスで 30 台すべてのマシンで獲得したカップ、全 24 コースのタイムアタックのタイム (5 位までとベストラップ)、デスレースのタイム。各ブロックの合計値は保存時に作り直されます。エミュレーターの .sra と .srm のセーブはワード入れ替えの有無にかかわらず開きます
-
-Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree)
-= ゲーム画面: farms.xml の農場の所持金とローン、および careerSavegame.xml の難易度、ゲームルール、プレイ時間 (プレーンな XML で、すべての値が名前付きでツリーに表示されます)
-
-Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml; vehicles, fields, placeables and the environment in the Tree. Each savegame is a folder of XML files
-= ゲーム画面: farms.xml の農場の所持金とローン、および careerSavegame.xml の難易度、ゲームルール、プレイ時間。車両、フィールド、設置物、環境はツリーにあります。各セーブデータは XML ファイルのフォルダーです
 
 Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet
 = ゲーム画面: セーブスロットフォルダー (GAME_1 から GAME_10) 内の LIGLOB.DAT の資金。その他の .DAT ファイルはまだ編集できません
@@ -48923,9 +49050,6 @@ Close the game first. Level only changes the number the game shows; the stat poi
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = 編集はゲームが保持する2つのコピーのうち新しい方に反映され、チェックサムは自動的に修正されます。ポケモンのレベルを変えると経験値と能力値も設定されます。保存する前にエミュレーターのゲームを終了し、その後ステートロードはしないでください（編集が上書きされます）。
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Euro Truck Simulator 2 / American Truck Simulator のセーブです。資金は `bank`、経験値とスキルは `economy` にあります。`&3f000000` の形式で書かれた小数は数値で表示されます。圧縮されていた場合はゲーム独自の圧縮形式で保存し直します。先にSteamクラウドをオフにしないと、古いセーブが戻ることがあります。
-
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = game.sav内のすべてのセーブ（新しい順）：XP、ハックシルバーと資源、それぞれが持つ装備、基本レベルで追加できる装備。タイトルと日付でセーブを選んでください。スロット番号はゲーム内の一覧と異なることがあります。
 
@@ -49878,9 +50002,6 @@ Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
 = ゲーム画面: 各キャラクターセーブのレベル、経験値、スキルポイント、所持金、スキルレベル、弾薬。すべての武器、シールド、グレネードMOD、クラスMODをアイテムレベルと一緒に一覧表示します
-
-The save is written back in the form it came in: packed, binary or text.
-= セーブは元と同じ形式 (圧縮、バイナリ、テキスト) で書き戻されます。
 
 Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
 = プレイ状況、設定、チャレンジのタイム、トロフィーは名前付きで表示されます。アイテムには ID しかないため、個数をゲームと見比べてどれかを確かめてください。テキストは変更できません。

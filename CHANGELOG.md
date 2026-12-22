@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Farming Simulator: repair, wash and renew every machine, buy land, and change animals and storage. Works on the other files of the savegame folder.
+- Euro Truck Simulator 2 and American Truck Simulator: buy, enlarge and sell garages, and mark cities as visited.
+- Euro Truck Simulator 2 and American Truck Simulator: packed saves are now written as plain text, so there is no signature for the game to turn down.
 - Stellar Blade: add Nano Suits, hairstyles, glasses, earrings, drone packs, gear and Exospines you don't have yet. Every item now shows by its name in the game.
 - Lies of P: add amulets, defense parts, clothing, consumables and upgrade materials. Every item now shows by name.
 - Resident Evil Requiem: weapons, parts, ammo and key items now show by name.

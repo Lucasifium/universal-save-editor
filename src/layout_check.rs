@@ -78,7 +78,7 @@ const HAND: &[Game] = &[
     Game::RpgMaker, Game::Onimusha, Game::Paradox, Game::RimWorld, Game::Subnautica, Game::OxygenNotIncluded, Game::GreenHell, Game::ReSlot,
     Game::Hogwarts, Game::RenPy, Game::SugarCube, Game::Tyrano, Game::Naninovel, Game::MassEffect, Game::Xcom, Game::Xcom2, Game::Civ5, Game::Civ6, Game::Civ7, Game::Diablo2, Game::Diablo2Stash, Game::Pathfinder, Game::Ff7,
     Game::Ff7Remake, Game::HogwartsDb, Game::Ff9, Game::DyingLight2, Game::DyingLight, Game::Witcher3, Game::Cyberpunk, Game::Kenshi,
-    Game::KenshiSquad, Game::Palworld, Game::PalworldWorld, Game::Enshrouded, Game::SevenDays, Game::Zomboid, Game::DysonSphere, Game::Ark, Game::CoreKeeper, Game::Astroneer, Game::P3r, Game::P4g, Game::Ffx2, Game::P5r, Game::P5s, Game::Ffx, Game::Metro, Game::Yakuza0, Game::YakuzaDe,
+    Game::KenshiSquad, Game::Palworld, Game::PalworldWorld, Game::Enshrouded, Game::SevenDays, Game::Zomboid, Game::DysonSphere, Game::Ark, Game::Farming, Game::CoreKeeper, Game::Astroneer, Game::P3r, Game::P4g, Game::Ffx2, Game::P5r, Game::P5s, Game::Ffx, Game::Metro, Game::Yakuza0, Game::YakuzaDe,
     Game::Kiwami, Game::Ffxv, Game::DeathStranding2, Game::DeathStranding1, Game::Andromeda, Game::Inquisition, Game::Gow2018, Game::GowRagnarok, Game::Cairn,
     Game::Borderlands, Game::Borderlands3, Game::Wonderlands, Game::TruckSim, Game::X4, Game::Mgsv, Game::TotalWar, Game::GrimDawn,
     Game::TitanQuest, Game::Torchlight1, Game::Torchlight2, Game::Fallout12, Game::DeusEx, Game::Kotor, Game::Nwn, Game::Infinity, Game::DragonAge,
@@ -97,7 +97,7 @@ fn listed(g: Game) -> bool {
         EldenRing | DarkSouls3 | DarkSouls2 | DarkSouls1 | Sekiro | Terraria | TerrariaWorld | Pokemon | InfiniteFusion | Essentials | Bethesda | Hades | Stardew
         | Minecraft | MinecraftBedrock | Balatro | BalatroMeta | HollowKnight | SlayTheSpire | Isaac | RpgMaker | Onimusha | Paradox | RimWorld | Subnautica | OxygenNotIncluded | GreenHell
         | ReSlot | Hogwarts | RenPy | SugarCube | Tyrano | Naninovel | MassEffect | Xcom | Xcom2 | Civ5 | Civ6 | Civ7 | Diablo2 | Diablo2Stash | Pathfinder | Ff7 | Ff7Remake | HogwartsDb | Ff9 | DyingLight2
-        | DyingLight | Witcher3 | Cyberpunk | Kenshi | KenshiSquad | Palworld | PalworldWorld | Enshrouded | SevenDays | Zomboid | DysonSphere | Ark | CoreKeeper | Astroneer | P3r | P4g | Ffx2 | P5r | P5s | Ffx | Metro | Yakuza0 | YakuzaDe | Kiwami
+        | DyingLight | Witcher3 | Cyberpunk | Kenshi | KenshiSquad | Palworld | PalworldWorld | Enshrouded | SevenDays | Zomboid | DysonSphere | Ark | Farming | CoreKeeper | Astroneer | P3r | P4g | Ffx2 | P5r | P5s | Ffx | Metro | Yakuza0 | YakuzaDe | Kiwami
         | Ffxv | DeathStranding2 | DeathStranding1 | Andromeda | Inquisition | Gow2018 | GowRagnarok | Cairn | Borderlands | Borderlands3 | Wonderlands
         | TruckSim | X4 | Mgsv | TotalWar | GrimDawn | TitanQuest | Torchlight1 | Torchlight2 | Fallout12 | DeusEx | Kotor | Nwn | Infinity | DragonAge
         | HalfLife | HalfLife2 | Silksong | Undertale | Deltarune | VampireSurvivors | Brotato | Inscryption | Noita | DeadCells | DarkestDungeon | DarkestDungeon2 | Octopath | LastEpoch | Dos2 | Bg3
@@ -326,6 +326,7 @@ pub(crate) fn samples() -> Vec<(Vec<u8>, &'static str)> {
         (d2s::tests::sample(), "hero.d2s"),
         (d2i::tests::sample(), "SharedStashSoftCoreV2.d2i"),
         (starbound::tests::sample(), "player.player"),
+        (game_ui::farming::tests::samples()[0].1.into(), "vehicles.xml"),
         (grimdawn::tests::sample(), "player.gdc"),
         (torchlight1::tests::sample(), "1.SVT"),
         (torchlight2::tests::sample(), "hero.svt"),
@@ -566,10 +567,13 @@ fn fixtures(ctx: &egui::Context) -> Vec<Fixture> {
         }
     }
     // Panels that show only for a save that holds what they edit.
+    let farm_files = game_ui::farming::tests::samples();
     for (raw, file, name) in [
         (game_ui::dont_starve::tests::sample(), "survival_1", "Don't Starve (world)"),
         (crate::fmt::oni::tests::sample(), "Test Colony.sav", "Oxygen Not Included (made-up colony)"),
         (crate::fmt::kenshi::tests::world_sample(), "quick.save", "Kenshi (made-up faction)"),
+        (farm_files[1].1.into(), farm_files[1].0, "Farming Simulator (land)"),
+        (farm_files[2].1.into(), farm_files[2].0, "Farming Simulator (buildings)"),
     ] {
         let d = decode_with(&raw, &Options::for_path(std::path::Path::new(file)));
         if let Content::Tree(t) = &d.content {
