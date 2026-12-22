@@ -720,7 +720,7 @@ pub fn balatro(ui: &mut Ui, cx: &mut GameCtx) {
             ("Hands left", "/GAME/current_round/hands_left".into()),
             ("Discards left", "/GAME/current_round/discards_left".into()),
             ("Reroll cost", "/GAME/current_round/reroll_cost".into()),
-            ("Interest cap", join(g, "interest_cap")),
+            (tx("Interest cap"), join(g, "interest_cap")),
             ("Joker slots", "/cardAreas/jokers/config/card_limit".into()),
             ("Consumable slots", "/cardAreas/consumeables/config/card_limit".into()),
         ]);
