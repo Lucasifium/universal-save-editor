@@ -177,7 +177,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let res = walk(&mut r);
     let kind = format!("{game} save");
     let note = match res {
-        Ok(()) => crate::i18n::tx("Shepard, resources and the squad are shown; the save's checksum is updated when you save.").to_string(),
+        Ok(()) => crate::i18n::tx("Shepard, resources and the squad are shown.").to_string(),
         Err(e) => crate::i18n::trf("Only the start of this save could be read ({0}); what's shown can still be edited.", &[&e]),
     };
     Ok(b.finish(&kind, Checksum::TrailingBzip2).with_note(note))

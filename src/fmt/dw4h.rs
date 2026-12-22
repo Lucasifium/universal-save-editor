@@ -62,7 +62,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         b.pick(&["Items", item], at, Kind::U8, &options);
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. The additive checksum is written again. Weapon EXP 36,001 is a special weapon at level 10; items show their level or whether you own them.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. Weapon EXP 36,001 is a special weapon at level 10; items show their level or whether you own them.")))
 }
 
 #[cfg(test)]
