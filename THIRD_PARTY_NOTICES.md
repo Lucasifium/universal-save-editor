@@ -320,6 +320,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [core-keeper-save-editor (Core Keeper item list, talents and slots)](https://github.com/halilbahar/core-keeper-save-editor) | Halil Bahar | GPL-3.0 |
 | [Core-Keeper-Save-Editor (Core Keeper level curve and world session)](https://github.com/YuYue71/Core-Keeper-Save-Editor) | YuYue71 | MIT |
 | [astroneer-viewer (Astroneer level layout)](https://github.com/dcversus/astroneer-viewer) | dcversus | GPL-3.0 |
+| [forager-coop (Forager: the types of the values in `Data.cin`; facts, no code)](https://github.com/melogo5/forager-coop) | melogo5 | MIT |
+| [SR2-Decomp (Saints Row 2: where the save keeps cash and its checksum; facts, no code)](https://github.com/16austin16/SR2-Decomp) | 16austin16 | No licence stated; facts only |
 | [satisfactory-file-parser (Satisfactory save chunk layout, levels, object headers and property tags; facts, no code)](https://github.com/etothepii4/satisfactory-file-parser) | etothepii4 | MIT |
 | [SatisfactoryTools (Satisfactory item names, stack sizes, fluid and radioactive flags; facts from its game data, no code or images)](https://github.com/greeny/SatisfactoryTools) | greeny | MIT |
 | [civ7-save-editor (Civilization VII container; facts, no code)](https://github.com/iqqmuT/civ7-save-editor) and [civ7-save-parser (Civilization VII header chunks, markers and player slots; sample saves used for checking, not included)](https://github.com/pydt/civ7-save-parser) | Tuomas Jaakola; Mike Rosack and playyourdamnturn.com | MIT |

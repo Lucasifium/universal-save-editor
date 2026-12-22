@@ -5,6 +5,7 @@
 //!   JSON documents with byte 3 between them: a header, the player (opened) and the quests.
 //! - 10tons games (DYSMANTLE): `10tc`, the unpacked and the packed size, a zlib stream of a
 //!   `10TONS_CONTAINER`; its first segment is the XML with the player's progress.
+//! - Crimsonland: XML with every byte shifted behind a `10TONS_SECRET` header (see `tentons`).
 //! - Void Bastards: XML filled up with NUL bytes to a fixed file size.
 //! - TerraTech: several JSON documents, one to a line, opened as one JSON array.
 //! - Farm Together: JSON whose keys have no quotes.
@@ -33,6 +34,7 @@ pub enum Frame {
     LearnTrue(Arc<(Vec<u8>, Vec<u8>)>),
     /// The container's bytes in front of the XML's length field and after the XML.
     TenTons(Arc<(Vec<u8>, Vec<u8>)>),
+    TenTonsSecret,
     /// The file size.
     PaddedXml(usize),
     /// Whether the last line ends in a line break.
@@ -58,6 +60,7 @@ impl Frame {
         match self {
             Frame::LearnTrue(_) => "while True: learn() save (LZF, MD5)",
             Frame::TenTons(_) => "10tons save container (zlib)",
+            Frame::TenTonsSecret => "10tons save encoding",
             Frame::PaddedXml(_) => "XML padded to a fixed size",
             Frame::JsonLines { .. } => "One JSON document per line",
             Frame::BareKeys => "JSON with unquoted keys",
@@ -75,6 +78,7 @@ impl Frame {
 pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
     match d {
         [b'1', b'0', b't', b'c', ..] => ten_tons(d),
+        [b'1', b'0', b'T', b'O', ..] => Some((Frame::TenTonsSecret, super::tentons::open(d)?)),
         // One or two closing NULs are a terminator, not a block of a fixed size.
         [b'<', b'?', b'x', b'm', b'l', ..] if d.ends_with(&[0; 16]) => {
             let end = text_end(d);
@@ -121,6 +125,7 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
             out.extend(z);
             Ok(out)
         }
+        Frame::TenTonsSecret => super::tentons::pack(d),
         Frame::PaddedXml(size) => pad(d.to_vec(), *size),
         Frame::JsonLines { newline_at_end } => {
             let mut out = Vec::with_capacity(d.len());

@@ -1,0 +1,50 @@
+name = "This War of Mine"
+tab = "Shelter"
+accent = [150, 140, 125]
+kind = "This War of Mine save"
+markers = ["/Survivors", "/Storage"]
+subtitle = '''savedgames from Steam\userdata\<account>\282070\remote. Heal, feed and rest your survivors by setting a value to 0, and set how much of each item the shelter holds. Close the game first.'''
+
+[[tables]]
+title = "Survivors"
+path = "/Survivors"
+name = ["/Name"]
+cols = [["Hunger", "/Hunger"], ["Illness", "/Illness"], ["Wounds", "/Wounds"], ["Tiredness", "/Tiredness"]]
+
+[[lists]]
+title = "Storage"
+path = "/Storage"
+shape = "map"
+names = [
+    ["Ammo", "Ammunition"],
+    ["Book", "Books"],
+    ["CannedFood", "Canned food"],
+    ["Cigarette", "Cigarettes"],
+    ["ElectricParts", "Electrical parts"],
+    ["Filter", "Filters"],
+    ["GunPowder", "Gunpowder"],
+    ["Guitar_broken", "Broken guitar"],
+    ["HeaterFuel", "Fuel"],
+    ["Helmet_broken", "Broken helmet"],
+    ["HerbalMeds", "Herbal medicine"],
+    ["HomeGrownTobacco", "Homegrown tobacco"],
+    ["Hooch", "Moonshine"],
+    ["Joint", "Roll-ups"],
+    ["LockPick", "Lockpicks"],
+    ["Machinegun", "Assault rifle"],
+    ["Machinegun_broken", "Broken assault rifle"],
+    ["Materials", "Components"],
+    ["MedIngredients", "Medical ingredients"],
+    ["Meds", "Medication"],
+    ["Pistol_broken", "Broken pistol"],
+    ["PistolShells", "Shell casings"],
+    ["QualityJoint", "Quality roll-ups"],
+    ["RawFood", "Raw food"],
+    ["SawBlade", "Saw blades"],
+    ["Shotgun_broken", "Broken shotgun"],
+    ["StaleFood", "Stale food"],
+    ["Termostat", "Thermoregulator"],
+    ["TradingItem", "Jewelry"],
+    ["Vest_broken", "Broken vest"],
+    ["WeaponParts", "Weapon parts"],
+]

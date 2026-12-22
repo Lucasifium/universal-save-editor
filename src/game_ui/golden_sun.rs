@@ -76,6 +76,9 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             format!("{n}  Lv {}", cx.int(&format!("{p}/Level")).unwrap_or(0))
         })
         .collect();
+    if lost_age {
+        super::crafting::golden_sun_button(ui, cx, &sub("Party"));
+    }
     panel(ui, "Party", |ui| {
         let i = tabs(ui, &format!("gs_member_{t}"), &names);
         let p = join(&sub("Party"), &party[i]);

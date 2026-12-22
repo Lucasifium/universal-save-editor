@@ -72,6 +72,33 @@ impl Gen {
     }
 }
 
+// ------------------------------------------------------------------ crafting materials
+
+/// The most of one crafting material a bag holds, in Scarlet and Violet and in Legends: Arceus.
+pub const MATERIAL_CAP: i64 = 999;
+
+/// What the recipes of Legends: Arceus use up, without berries, treasures and finished items.
+pub const SATCHEL_MATERIALS: [&str; 30] = [
+    "Apricorn", "Spoiled Apricorn", "Tumblestone", "Black Tumblestone", "Sky Tumblestone", "Iron Chunk", "Red Shard", "Blue Shard",
+    "Green Shard", "Wood", "Caster Fern", "Dazzling Honey", "Hearty Grains", "Plump Beans", "Springy Mushroom", "Crunchy Salt",
+    "King\u{2019}s Leaf", "Bugwort", "Pop Pod", "Sootfoot Root", "Medicinal Leek", "Vivichoke", "Pep-Up Plant", "Swordcap",
+    "Iron Barktongue", "Doppel Bonnets", "Direshroom", "Sand Radish", "Candy Truffle", "Cake-Lure Base",
+];
+
+/// The item number of the first TM material that came with the DLC of Scarlet and Violet.
+const FIRST_DLC_MATERIAL: usize = 2438;
+/// Gimmighoul Coins sit among the TM materials but no TM uses them.
+const GIMMIGHOUL_COIN: usize = 2137;
+
+/// The TM materials of Scarlet and Violet: from the base game, and from its DLC.
+pub fn tm_materials() -> &'static [HashSet<&'static str>; 2] {
+    static M: OnceLock<[HashSet<&'static str>; 2]> = OnceLock::new();
+    M.get_or_init(|| {
+        let all = |from: usize, to: usize| names().items.iter().enumerate().take(to).skip(from).filter(|i| i.0 != GIMMIGHOUL_COIN).map(|i| i.1.as_str()).collect();
+        [all(0, FIRST_DLC_MATERIAL), all(FIRST_DLC_MATERIAL, usize::MAX)]
+    })
+}
+
 // ------------------------------------------------------------------ names and base stats
 
 pub struct Names {
