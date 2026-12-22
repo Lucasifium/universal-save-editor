@@ -1,0 +1,25 @@
+name = "Super Stunt Spectacular"
+tab = "Driver"
+accent = [210, 100, 60]
+kind = "XML"
+markers = ["/player/unspentRepPoints"]
+subtitle = '''Player<n>.xml (one file per profile) from <game folder>\Players. Points to spend, career level and best scores. Close the game first.'''
+tiles = [
+    ["Points to spend", "/player/unspentRepPoints"],
+    ["Career level", "/player/careerLevel"],
+]
+
+[[sections]]
+title = "Driver"
+rows = [
+    ["Name", "/player/playerName"],
+    ["Points to spend", "/player/unspentRepPoints"],
+    ["Reputation points", "/player/totalRepPoints"],
+    ["Career level", "/player/careerLevel"],
+]
+
+[[tables]]
+title = "Best scores"
+path = "/player/highScores/score"
+name = ["/name"]
+cols = [["Score", "/score"]]
