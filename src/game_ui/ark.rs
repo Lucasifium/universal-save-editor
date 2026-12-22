@@ -23,8 +23,17 @@ fn rows(cx: &GameCtx, base: &str) -> Vec<String> {
     (1..=n).map(|i| format!("{base}/{i}")).collect()
 }
 
-fn holders(cx: &GameCtx) -> Vec<String> {
-    ["/Survivors", "/Creatures", "/Storage"].iter().flat_map(|b| rows(cx, b)).collect()
+/// The items of everybody and everything that "Max crafting materials" is for.
+fn materials<'a>(cx: &'a GameCtx) -> impl Iterator<Item = (String, &'a Value)> + 'a {
+    let holders = ["/Survivors", "/Storage"].into_iter().flat_map(|b| cx.get(b).and_then(Value::as_object).into_iter().flatten().map(move |(n, h)| (b, n, h)));
+    let held = holders.flat_map(|(b, n, h)| h.get("Items").and_then(Value::as_object).into_iter().flatten().map(move |(k, i)| (b, n, k, i)));
+    held.filter(|(.., i)| i.get("Material").is_some()).map(|(b, n, k, i)| (format!("{b}/{n}/Items/{k}/Amount"), i))
+}
+
+/// How many material stacks aren't full; `None` with no materials at all.
+fn low_stacks(cx: &GameCtx) -> Option<usize> {
+    let low = |i: &Value| usize::from(i.get("Amount").and_then(Value::as_i64) < i.get("Stack").and_then(Value::as_i64));
+    materials(cx).filter(|(p, _)| cx.can_edit(p)).map(|(_, i)| low(i)).reduce(|a, b| a + b)
 }
 
 /// What one of them holds: name, path of the amount.
@@ -37,16 +46,11 @@ fn items(cx: &GameCtx, holder: &str) -> Vec<(String, String)> {
 
 /// The material stacks "Max crafting materials" raises.
 pub fn material_stacks(cx: &GameCtx) -> Vec<super::crafting::Stack> {
-    let one = |p: String, i: &Value| {
-        i.get("Material")?;
+    let one = |(p, i): (String, &Value)| {
         let stack = super::crafting::Stack { name: i.get("Item")?.as_str()?.to_string(), have: i.get("Amount")?.as_i64()?, cap: i.get("Stack")?.as_i64()?, paths: vec![p], create: vec![] };
         cx.can_edit(&stack.paths[0]).then_some(stack)
     };
-    let held = |h: &String| -> Vec<super::crafting::Stack> {
-        let all = cx.get(&format!("{h}/Items")).and_then(Value::as_object).into_iter().flatten();
-        all.filter_map(|(k, i)| one(format!("{h}/Items/{k}/Amount"), i)).collect()
-    };
-    holders(cx).iter().flat_map(held).collect()
+    materials(cx).filter_map(one).collect()
 }
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
@@ -61,7 +65,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             fact(ui, label, &fmt_num(n as f64), ACCENT);
         }
     });
-    super::crafting::button(super::Game::Ark, ui, cx);
+    super::crafting::button_later(super::Game::Ark, low_stacks(cx), ui, cx);
     panel(ui, "Survivors", |ui| {
         for p in &survivors {
             ui.horizontal_wrapped(|ui| {
@@ -155,7 +159,9 @@ fn points(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
 }
 
 fn creature(ui: &mut Ui, cx: &mut GameCtx, p: &str) {
-    fact(ui, "Level", &cx.int(&format!("{p}/Level")).unwrap_or(1).to_string(), ACCENT);
+    let wild = cx.get(&format!("{p}/Wild levels")).and_then(Value::as_object).into_iter().flatten().filter_map(|(_, n)| n.as_i64());
+    let level = cx.int(&format!("{p}/Other levels")).unwrap_or(1) + wild.sum::<i64>();
+    fact(ui, "Level", &level.to_string(), ACCENT);
     let imprint = format!("{p}/Imprint");
     if cx.get(&imprint).is_some() {
         // cap: 100 percent is a full imprint.

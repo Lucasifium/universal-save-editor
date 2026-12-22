@@ -431,6 +431,7 @@ Copyright notices of the projects above whose code or tables were used:
 - NHSE (Animal Crossing: New Horizons encryption, hashes, offsets and names): Copyright (c) Kurt (kwsch) and NHSE contributors. Licensed under GPL-3.0.
 - GTA DE Save Editor (GTA Trilogy save layout, offsets and mission counters): Copyright (c) 2025 GTA DE Save Editor contributors. Licensed under MIT.
 - JadeForge (Jade Empire save layout, limits and names): Copyright (c) 2026 Nils Feierabend. Licensed under MIT.
+- ark-savegame-toolkit (ARK: Survival Evolved world and character file layout): Copyright (c) 2016 Roland Firmont. Licensed under MIT.
 
 The MIT, Apache-2.0 and zlib licence texts are included below with the crates that use them.
 

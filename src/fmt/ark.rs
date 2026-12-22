@@ -27,6 +27,8 @@ const MOST_NEW: usize = 20;
 /// More objects than any world holds, and creatures and boxes listed.
 const MOST_OBJECTS: usize = 5_000_000;
 const MOST_LISTED: usize = 5_000;
+/// Items read from one world.
+const MOST_ITEMS: usize = 100_000;
 const GONE: &str = "The save changed while saving.";
 const CORE: &str = "/Game/PrimalEarth/CoreBlueprints/";
 const POINTS: &str = "NumberOfLevelUpPointsApplied";
@@ -426,15 +428,19 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let w = world(d).ok_or("This ARK world has a layout this version doesn't know.")?;
     let mut b = Builder::new(d);
-    b.info(&["World", "Map"], w.map.as_str());
+    b.info(&["World", "Map"], words(w.map.strip_suffix("_P").unwrap_or(&w.map)));
     // Who has which inventory, and what is in each.
-    let (mut held, mut holders): (HashMap<usize, Vec<Item>>, Vec<(usize, Vec<Property>)>) = Default::default();
-    let mut carried: HashMap<usize, usize> = HashMap::new();
+    let (mut held, mut holders): (HashMap<usize, Vec<Item>>, Vec<usize>) = Default::default();
+    let (mut carried, mut read): (HashMap<usize, usize>, usize) = Default::default();
+    let mut seen = HashSet::new();
     for (n, o) in w.objects.iter().enumerate() {
+        if !seen.insert(o.start) {
+            continue;
+        }
         let Some((all, _)) = w.properties(n) else { continue };
         if !o.item {
             if find(&all, "MyInventoryComponent").is_some() || find(&all, "TamedAtTime").is_some() {
-                holders.push((n, all));
+                holders.push(n);
             }
             continue;
         }
@@ -443,18 +449,22 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             continue;
         }
         *carried.entry(owner).or_default() += 1;
-        if is_set(d, &all, "bIsBlueprint") {
+        if is_set(d, &all, "bIsBlueprint") || read >= MOST_ITEMS {
             continue;
         }
         let amount = find(&all, "ItemQuantity").filter(|p| p.sort == "IntProperty");
         let item = Item { class: o.class.to_string(), amount: amount.and_then(|p| i32_at(d, p.at)).unwrap_or(1).into(), at: amount.map(|p| p.at) };
         held.entry(owner).or_default().push(item);
+        read += 1;
     }
     let (mut players, mut tames, mut boxes) = (0, 0, 0);
-    for (n, all) in &holders {
-        let class = w.objects[*n].class;
+    for n in holders {
+        let class = w.objects[n].class;
+        let Some((all, _)) = w.properties(n) else { continue };
+        let all = &all;
         let inventory = find(all, "MyInventoryComponent").and_then(|p| link(d, p));
-        let inside = inventory.and_then(|i| held.get(&i));
+        // Nobody shares an inventory.
+        let inside = inventory.and_then(|i| held.remove(&i));
         let status = find(all, "MyCharacterStatusComponent").and_then(|p| link(d, p)).and_then(|s| w.properties(s));
         let named = |k: &str| find(all, k).filter(|p| p.sort == "StrProperty").and_then(|p| text_at(d, p.at)).filter(|t| !t.is_empty());
         let level = |k: &str| status.as_ref().and_then(|s| find(&s.0, k)).and_then(|p| Some(i64::from(u16::from_le_bytes(d.get(p.at..p.at + 2)?.try_into().ok()?))));
@@ -469,7 +479,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             if let Some((s, end)) = &status {
                 levels(&mut b, &["Survivors", &slot, "Points"], s, POINTS, |_| true, *end, &[]);
             }
-            if let Some(i) = inside {
+            if let Some(i) = &inside {
                 show_items(&mut b, "Survivors", &slot, i);
             }
             // New items go to the first survivor, the one who plays.
@@ -490,15 +500,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
             b.info(&["Creatures", &slot, "Species"], sort);
             if let Some((s, end)) = &status {
-                let wild: i64 = s.iter().filter(|p| p.name == POINTS && p.size == 1).map(|p| i64::from(d[p.at])).sum();
-                b.info(&["Creatures", &slot, "Level"], 1 + wild + level("ExtraCharacterLevel").unwrap_or(0));
+                // The wild levels below come on top of these.
+                let unlisted = |p: &&Property| p.name == POINTS && p.size == 1 && !STATS.iter().any(|(n, _)| *n == p.index && creature_stat(*n));
+                let other: i64 = s.iter().filter(unlisted).map(|p| i64::from(d[p.at])).sum();
+                b.info(&["Creatures", &slot, "Other levels"], 1 + other + level("ExtraCharacterLevel").unwrap_or(0));
                 levels(&mut b, &["Creatures", &slot, "Wild levels"], s, POINTS, creature_stat, *end, &[]);
                 levels(&mut b, &["Creatures", &slot, "Tamed levels"], s, TAMED_POINTS, creature_stat, *end, &[]);
                 if let Some(p) = find(s, "DinoImprintingQuality").filter(|p| p.sort == "FloatProperty") {
                     b.ranged(&["Creatures", &slot, "Imprint"], p.at, Kind::PercentF32, 0, 100);
                 }
             }
-            if let Some(i) = inside {
+            if let Some(i) = &inside {
                 show_items(&mut b, "Creatures", &slot, i);
             }
         } else if let Some(i) = inside.filter(|_| !is_wild(class) && boxes < MOST_LISTED) {
@@ -512,7 +524,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             if let Some(name) = named("BoxName") {
                 b.info(&["Storage", &slot, "Name"], name);
             }
-            show_items(&mut b, "Storage", &slot, i);
+            show_items(&mut b, "Storage", &slot, &i);
         }
     }
     if b.is_empty() {
@@ -713,7 +725,7 @@ fn add(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
             let (class, sort) = items().iter().find(|(_, s)| can_add(s) && s.name == *name).ok_or("Pick an item from the list.")?;
             let full = format!("{class}_C");
             let n = last.entry(full.clone()).or_default();
-            *n += 1;
+            *n = n.checked_add(1).ok_or(GONE)?;
             let n = *n;
             let id = w.objects.len() + count;
             count += 1;
@@ -1070,11 +1082,14 @@ pub mod tests {
         let t = parse(&d).unwrap();
         assert_eq!(t.to_bytes().unwrap(), d);
         let v = &t.view;
-        assert_eq!((&v["World"]["Map"], &v["Survivors"]["1"]["Name"], &v["Survivors"]["1"]["Level"]), (&json!("TheIsland"), &json!("Player"), &json!(4)));
+        assert_eq!((&v["World"]["Map"], &v["Survivors"]["1"]["Name"], &v["Survivors"]["1"]["Level"]), (&json!("The Island"), &json!("Player"), &json!(4)));
         assert_eq!(v["Survivors"]["1"]["Items"], json!({ "1": { "Item": "Wood", "Amount": 40, "Stack": 100, "Material": true }, "2": { "Item": "Stone", "Amount": 1, "Stack": 100, "Material": true } }));
-        assert_eq!((&v["Creatures"]["1"]["Species"], &v["Creatures"]["1"]["Level"], &v["Creatures"]["1"]["Imprint"]), (&json!("Dodo"), &json!(13), &json!(50.0)));
+        assert_eq!((&v["Creatures"]["1"]["Species"], &v["Creatures"]["1"]["Other levels"], &v["Creatures"]["1"]["Imprint"]), (&json!("Dodo"), &json!(3), &json!(50.0)));
         assert_eq!((&v["Storage"]["1"]["Box"], &v["Storage"]["1"]["Name"]), (&json!("Large Storage Box"), &json!("Metal")));
         assert_eq!(v["New items"].as_object().unwrap().len(), MOST_NEW);
+        let mut wild = parse(&d).unwrap();
+        wild.set("/Creatures/1/Wild levels/Melee Damage", json!(99)).unwrap();
+        assert_eq!(*parse(&wild.to_bytes().unwrap()).unwrap().view, *wild.view);
         let edits = [
             ("/Survivors/1/Items/1/Amount", json!(100)),
             ("/Survivors/1/Points/Health", json!(30)),
