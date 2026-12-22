@@ -747,6 +747,7 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+<<<<<<< HEAD
 # data/games, indies 5
 
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.
@@ -2766,6 +2767,57 @@ Save slot 9
 
 Save slot 10
 = 세이브 슬롯 10
+=======
+# # src/game_ui/re_box.rs
+
+The item goes in a free slot of the box.
+= 아이템은 보관함의 빈 칸에 들어갑니다.
+
+# src/game_ui/re_box.rs
+
+Add to the item box
+= 아이템 상자에 추가
+
+Pick an item
+= 아이템 선택
+
+# src/games.rs
+
+Ammonomicon
+= 아모노미콘
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, the hidden Gungeoneers, every shop item and unlock flag, and the guns and items of the Ammonomicon by name. The save's XOR encryption is handled for you
+= 게임 화면: 각 건저니어의 헤게모니 크레딧, 플레이 횟수, 사망, 처치, 돈, 플레이 시간, 통과한 층, 숨겨진 건저니어, 모든 상점 아이템과 해금 플래그, 아모노미콘의 총과 아이템을 이름으로 편집. 세이브의 XOR 암호화는 자동으로 처리됩니다
+
+# src/game_ui/gungeon.rs
+
+Unlock every shop item
+= 상점 아이템 모두 해제
+
+Buys every gun and item the Breach shops sell for Hegemony credits, without spending any.
+= 브리치 상점에서 헤게모니 크레딧으로 파는 총과 아이템을 크레딧을 쓰지 않고 모두 구매합니다.
+
+Hidden Gungeoneers
+= 숨겨진 건저니어
+
+A ticked Gungeoneer can be picked in the Breach.
+= 체크한 건저니어는 브리치에서 선택할 수 있습니다.
+
+Fill the Ammonomicon
+= 아모노미콘 채우기
+
+Marks every gun and item as found, so its page can be read.
+= 모든 총과 아이템을 발견한 것으로 표시해 해당 페이지를 읽을 수 있게 합니다.
+
+Active items
+= 액티브 아이템
+
+Passive items
+= 패시브 아이템
+
+The guns and items you have come across. Ticking one here doesn't put it in shops or chests while it is still locked.
+= 지금까지 만난 총과 아이템입니다. 여기서 체크해도 해제되지 않은 것은 상점이나 상자에 나오지 않습니다.
+>>>>>>> origin/main
 
 # src/game_ui/palworld.rs
 
@@ -5447,9 +5499,6 @@ Paste here
 
 Type to filter…
 = 입력하여 필터링…
-
-Nothing in this save matches
-= 이 세이브에 일치하는 항목이 없습니다
 
 Copy value
 = 값 복사
@@ -14151,8 +14200,8 @@ Slot 8
 Slot points
 = 슬롯 포인트
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
-= SlotA.save (버전 줄 다음에 게임 고유 키로 XOR된 JSON. 둘 다 자동으로 처리됩니다). 각 건저니어의 통계(헤게모니 크레딧 포함). 해금 플래그는 전용 탭의 체크로 표시되고, 발견한 총과 아이템은 트리에 있습니다.
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The other tabs hold the hidden Gungeoneers, the Ammonomicon and the unlock flags.
+= SlotA.save (버전 줄 다음에 게임 고유 키로 XOR된 JSON. 둘 다 자동으로 처리됩니다). 각 건저니어의 통계(헤게모니 크레딧 포함). 다른 탭에는 숨겨진 건저니어, 아모노미콘, 해금 플래그가 있습니다.
 
 Slots destroyed
 = 파괴한 슬롯 수
@@ -30355,9 +30404,6 @@ Exported {0} names to {1}.
 Files
 = 파일
 
-From this save
-= 이 세이브에서
-
 Has a screen of its own for this game
 = 이 게임 전용 화면이 있습니다
 
@@ -31381,9 +31427,6 @@ Game screen: money (in copper), the crafting room, tavern floor and cellar upgra
 
 e.g. grape
 = 예: grape
-
-Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
-= 이미 가지고 있는 아이템만 표시되며 각각 최대 99개입니다. 귀중품과 지식은 그대로 둡니다.
 
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves
 = 게임 화면: 돈(리프), 여덟 여행자의 레벨, EXP, JP, 현재 HP/SP, 장비, 서포트 어빌리티, 배운 잡 어빌리티, 이름별 아이템 개수를 그 자리에서 바꿉니다.
@@ -32991,14 +33034,8 @@ e.g. ribbon
 e.g. First Steps
 = 예: First Steps
 
-Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
-= 파일에 저장된 모든 게임의 Gil, 아이템, 파티 기록, 각 캐릭터의 레벨, 경험치, HP/MP, 기본 능력치입니다. 불러오기 화면은 자체 요약을 보관하며, 게임에서 다음에 저장할 때 갱신됩니다.
-
 e.g. potion
 = 예: potion
-
-Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
-= 이미 가지고 있는 아이템만 표시되며 각각 최대 99개입니다. 중요한 물건과 카드는 그대로 둡니다.
 
 Frogs caught
 = 잡은 개구리
@@ -36282,8 +36319,8 @@ data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\88
 = Steam\userdata\<account>\883710\remote\win64_save의 data000.bin(자동 저장)과 dataNNNslot.bin. 게임 키로 열리고 저장할 때 체크섬이 다시 계산되며, 만든 계정에 묶인 채로 남습니다. 기록, 랭크와 플레이 시간, 인벤토리와 아이템 상자의 수량. 아이템과 무기는 이름으로 표시되며, 이름을 모르는 것은 "Item <id>"로 표시됩니다. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
 
 # Resident Evil 3 (2020)
-data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves. Close the game and turn Steam Cloud off for it first.
-= Steam\userdata\<account>\952060\remote\win64_save의 data000.bin(자동 저장)과 dataNNNSlot.bin. 게임 키로 열리고 저장할 때 체크섬이 다시 계산되며, 만든 계정에 묶인 채로 남습니다. 기록, 랭크와 플레이 시간, 인벤토리와 아이템 상자의 수량. 아이템은 게임 코드(아이템, 그다음 무기)로 표시됩니다. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items and weapons are listed by name; one without a known name shows as "Item <id>". Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\952060\remote\win64_save의 data000.bin(자동 저장)과 dataNNNSlot.bin. 게임 키로 열리고 저장할 때 체크섬이 다시 계산되며, 만든 계정에 묶인 채로 남습니다. 기록, 랭크와 플레이 시간, 인벤토리와 아이템 상자의 수량. 아이템과 무기는 이름으로 표시되며, 이름을 모르는 것은 "Item <id>"로 표시됩니다. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
 
 Emergency dodges
 = 긴급 회피
@@ -36291,8 +36328,8 @@ Emergency dodges
 Nemesis downed
 = 네메시스 다운
 
-Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves
-= 게임 화면: 저장 횟수, 플레이 시간, 랭크와 랭크 포인트, 처치한 적, 네메시스 다운, 긴급 회피, 사망 등의 기록, 인벤토리와 아이템 상자의 수량(아이템은 게임 코드로 표시). 세이브는 게임 키로 복호화되고 저장할 때 체크섬이 다시 계산됩니다. 공개 세이브로 확인했습니다
+Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items and weapons by name). The save is decrypted with the game's key and its checksum made again on save
+= 게임 화면: 저장 횟수, 플레이 시간, 랭크와 랭크 포인트, 처치한 적, 네메시스 다운, 긴급 회피, 사망 등의 기록, 인벤토리와 아이템 상자의 수량(아이템과 무기는 이름으로 표시). 세이브는 게임 키로 복호화되고 저장할 때 체크섬이 다시 계산됩니다
 
 # Resident Evil 7: Biohazard
 Restarts
@@ -36314,8 +36351,8 @@ Items crafted
 Game screen: lei, rank points, health, deaths, lei spent, items crafted and the stack sizes in the inventory; a second screen for data00-1.bin edits CP and the number of clears. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves
 = 게임 화면: 레이, 랭크 포인트, 체력, 사망, 사용한 레이, 제작한 아이템, 인벤토리의 스택 수. data00-1.bin용 두 번째 화면에서 CP와 클리어 횟수를 편집합니다. 세이브는 게임 키로 복호화되고 저장할 때 체크섬이 다시 계산됩니다. 공개 세이브로 확인했습니다
 
-data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, by the game's item codes. Checked on public saves. Close the game and turn Steam Cloud off for it first.
-= Steam\userdata\<account>\1196590\remote\win64_save의 data000.bin(자동 저장)과 dataNNNSlot.bin(CP와 클리어 횟수는 data00-1.bin에 있으며 별도 화면에서 열립니다). 게임 키로 열리고 저장할 때 체크섬이 다시 계산되며, 만든 계정에 묶인 채로 남습니다. 레이, 랭크 포인트, 기록, 인벤토리의 스택 수(게임의 아이템 코드로 표시). 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, with every item by name. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\1196590\remote\win64_save의 data000.bin(자동 저장)과 dataNNNSlot.bin(CP와 클리어 횟수는 data00-1.bin에 있으며 별도 화면에서 열립니다). 게임 키로 열리고 저장할 때 체크섬이 다시 계산되며, 만든 계정에 묶인 채로 남습니다. 레이, 랭크 포인트, 기록, 인벤토리의 스택 수(아이템은 이름으로 표시). 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
 
 data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Checked on public saves. Close the game and turn Steam Cloud off for it first.
 = Steam\userdata\<account>\1196590\remote\win64_save의 data00-1.bin: 엑스트라 콘텐츠 상점의 CP와 클리어 횟수(모든 슬롯 공용). 게임 키로 열리고 저장할 때 체크섬이 다시 계산됩니다. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
@@ -42673,9 +42710,6 @@ Difficulty beaten
 Equipped, player {0}
 = 장착 중, 플레이어 {0}
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save
-= 게임 화면: 각 건저니어의 헤게모니 크레딧, 도전 횟수, 사망, 처치 수, 돈, 플레이 시간, 클리어한 층, 그리고 해금 플래그(처치한 보스, 상점 해금, 조력자 진행)를 체크로 표시합니다. 세이브의 XOR 암호화는 자동으로 처리됩니다. 공개 세이브로 확인했습니다
-
 Helper and quest progress
 = 조력자 및 퀘스트 진행
 
@@ -43064,6 +43098,15 @@ Magic and abilities
 
 Learn all magic
 = 모든 마법 습득
+
+Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= 파일에 저장된 모든 게임의 Gil, 아이템, 파티 기록, 각 캐릭터의 레벨, 경험치, HP/MP, 기본 능력치, 어빌리티입니다. 불러오기 화면은 자체 요약을 보관하며, 게임에서 다음에 저장할 때 갱신됩니다.
+
+Up to 99 of each, including ones you don't have yet. Key items and cards are left alone.
+= 아직 없는 것도 포함해 각각 최대 99개입니다. 중요한 물건과 카드는 그대로 둡니다.
+
+Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
+= 각각 최대 99개입니다. 귀중품, 지식, 서브 스토리에서 요구할 수 있는 물건은 추가할 수 없습니다.
 
 AP earned toward each ability. It is learned once the number is full.
 = 각 어빌리티에 쌓인 AP입니다. 수치가 가득 차면 습득합니다.

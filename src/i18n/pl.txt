@@ -747,6 +747,7 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+<<<<<<< HEAD
 # data/games, indies 5
 
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.
@@ -2766,6 +2767,57 @@ Save slot 9
 
 Save slot 10
 = Slot zapisu 10
+=======
+# # src/game_ui/re_box.rs
+
+The item goes in a free slot of the box.
+= Przedmiot trafia na wolne miejsce w skrzyni.
+
+# src/game_ui/re_box.rs
+
+Add to the item box
+= Dodaj do skrzyni
+
+Pick an item
+= Wybierz przedmiot
+
+# src/games.rs
+
+Ammonomicon
+= Ammonomicon
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, the hidden Gungeoneers, every shop item and unlock flag, and the guns and items of the Ammonomicon by name. The save's XOR encryption is handled for you
+= Ekran gry: kredyty Hegemonii, podejścia, śmierci, zabójstwa, pieniądze, czas gry i ukończone piętra każdego Gungeonera, ukryci Gungeonerzy, wszystkie przedmioty ze sklepów i flagi odblokowań oraz broń i przedmioty z Ammonomiconu według nazw. Szyfrowanie XOR zapisu jest obsługiwane za ciebie
+
+# src/game_ui/gungeon.rs
+
+Unlock every shop item
+= Odblokuj wszystkie przedmioty ze sklepów
+
+Buys every gun and item the Breach shops sell for Hegemony credits, without spending any.
+= Kupuje każdą broń i przedmiot, które sklepy w Wyłomie sprzedają za kredyty Hegemonii, nie wydając ani jednego.
+
+Hidden Gungeoneers
+= Ukryci Gungeonerzy
+
+A ticked Gungeoneer can be picked in the Breach.
+= Zaznaczonego Gungeonera można wybrać w Wyłomie.
+
+Fill the Ammonomicon
+= Wypełnij Ammonomicon
+
+Marks every gun and item as found, so its page can be read.
+= Oznacza każdą broń i przedmiot jako znalezione, dzięki czemu można czytać ich strony.
+
+Active items
+= Przedmioty aktywne
+
+Passive items
+= Przedmioty pasywne
+
+The guns and items you have come across. Ticking one here doesn't put it in shops or chests while it is still locked.
+= Broń i przedmioty, na które udało się trafić. Zaznaczenie tutaj nie sprawi, że nieodblokowana rzecz pojawi się w sklepie lub skrzyni.
+>>>>>>> origin/main
 
 # src/game_ui/palworld.rs
 
@@ -5447,9 +5499,6 @@ Paste here
 
 Type to filter…
 = Wpisz, aby filtrować…
-
-Nothing in this save matches
-= Nic w tym zapisie nie pasuje
 
 Copy value
 = Kopiuj wartość
@@ -14151,8 +14200,8 @@ Slot 8
 Slot points
 = Punkty slotów
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
-= SlotA.save (wiersz wersji, potem JSON z XOR kluczem samej gry; oba są obsługiwane za ciebie). Statystyki każdego Gungeonera, w tym kredyty Hegemonii. Flagi odblokowań to pola wyboru na własnych kartach; znalezione bronie i przedmioty są w Drzewie.
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The other tabs hold the hidden Gungeoneers, the Ammonomicon and the unlock flags.
+= SlotA.save (wiersz wersji, potem JSON z XOR kluczem samej gry; oba są obsługiwane za ciebie). Statystyki każdego Gungeonera, w tym kredyty Hegemonii. Pozostałe karty zawierają ukrytych Gungeonerów, Ammonomicon i flagi odblokowań.
 
 Slots destroyed
 = Zniszczone sloty
@@ -30355,9 +30404,6 @@ Exported {0} names to {1}.
 Files
 = Pliki
 
-From this save
-= Z tego zapisu
-
 Has a screen of its own for this game
 = Ma osobny ekran dla tej gry
 
@@ -31381,9 +31427,6 @@ Game screen: money (in copper), the crafting room, tavern floor and cellar upgra
 
 e.g. grape
 = np. grape
-
-Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
-= Widoczne są tylko przedmioty, które już masz, do 99 sztuk każdego. Kosztowności i wiedza pozostają bez zmian.
 
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves
 = Ekran gry: pieniądze (liście), poziom, EXP, JP i bieżące HP/SP ośmiu podróżników, ekwipunek, umiejętności wspierające, wyuczone umiejętności profesji oraz liczby przedmiotów według nazw, zmieniane na miejscu.
@@ -32991,14 +33034,8 @@ e.g. ribbon
 e.g. First Steps
 = np. First Steps
 
-Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
-= Gil, przedmioty, rekordy drużyny oraz poziom, doświadczenie, HP/MP i statystyki bazowe każdej postaci, dla każdej zapisanej gry w pliku. Ekran wczytywania trzyma własne podsumowanie, które aktualizuje się przy następnym zapisie w grze.
-
 e.g. potion
 = np. potion
-
-Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
-= Widoczne są tylko przedmioty, które już masz, do 99 sztuk każdego. Przedmioty kluczowe i karty pozostają bez zmian.
 
 Frogs caught
 = Złapane żaby
@@ -36282,8 +36319,8 @@ data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\88
 = data000.bin (autozapis) i dataNNNslot.bin w Steam\userdata\<account>\883710\remote\win64_save. Otwiera go klucz gry, a suma kontrolna jest liczona od nowa przy zapisie; zapis pozostaje związany z kontem, które go utworzyło. Statystyki, ranga i czas gry oraz ilości w ekwipunku i skrzyni. Przedmioty i bronie są pokazane z nazwy; taki bez znanej nazwy pojawia się jako „Item <id>”. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
 
 # Resident Evil 3 (2020)
-data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves. Close the game and turn Steam Cloud off for it first.
-= data000.bin (autozapis) i dataNNNSlot.bin w Steam\userdata\<account>\952060\remote\win64_save. Otwiera go klucz gry, a suma kontrolna jest liczona od nowa przy zapisie; zapis pozostaje związany z kontem, które go utworzyło. Statystyki, ranga i czas gry oraz ilości w ekwipunku i skrzyni. Przedmioty są pokazane kodami gry (przedmiot, potem broń). Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items and weapons are listed by name; one without a known name shows as "Item <id>". Close the game and turn Steam Cloud off for it first.
+= data000.bin (autozapis) i dataNNNSlot.bin w Steam\userdata\<account>\952060\remote\win64_save. Otwiera go klucz gry, a suma kontrolna jest liczona od nowa przy zapisie; zapis pozostaje związany z kontem, które go utworzyło. Statystyki, ranga i czas gry oraz ilości w ekwipunku i skrzyni. Przedmioty i bronie są pokazane z nazwy; taki bez znanej nazwy pojawia się jako „Item <id>”. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
 
 Emergency dodges
 = Uniki awaryjne
@@ -36291,8 +36328,8 @@ Emergency dodges
 Nemesis downed
 = Powalenia Nemesis
 
-Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves
-= Ekran gry: liczba zapisów, czas gry, ranga i punkty rangi, zabici wrogowie, powalenia Nemesis, uniki awaryjne, śmierci i inne statystyki oraz ilości w ekwipunku i skrzyni (przedmioty według kodów gry). Zapis jest odszyfrowywany kluczem gry, a jego suma kontrolna liczona od nowa przy zapisie. Sprawdzone na publicznych zapisach
+Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items and weapons by name). The save is decrypted with the game's key and its checksum made again on save
+= Ekran gry: liczba zapisów, czas gry, ranga i punkty rangi, zabici wrogowie, powalenia Nemesis, uniki awaryjne, śmierci i inne statystyki oraz ilości w ekwipunku i skrzyni (przedmioty i bronie z nazwy). Zapis jest odszyfrowywany kluczem gry, a jego suma kontrolna liczona od nowa przy zapisie
 
 # Resident Evil 7: Biohazard
 Restarts
@@ -36314,8 +36351,8 @@ Items crafted
 Game screen: lei, rank points, health, deaths, lei spent, items crafted and the stack sizes in the inventory; a second screen for data00-1.bin edits CP and the number of clears. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves
 = Ekran gry: leje, punkty rangi, zdrowie, śmierci, wydane leje, wytworzone przedmioty i wielkości stosów w ekwipunku; drugi ekran dla data00-1.bin edytuje CP i liczbę ukończeń. Zapis jest odszyfrowywany kluczem gry, a jego suma kontrolna liczona od nowa przy zapisie. Sprawdzone na publicznych zapisach
 
-data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, by the game's item codes. Checked on public saves. Close the game and turn Steam Cloud off for it first.
-= data000.bin (autozapis) i dataNNNSlot.bin w Steam\userdata\<account>\1196590\remote\win64_save (CP i ukończenia są w data00-1.bin, który otwiera się na własnym ekranie). Otwiera go klucz gry, a suma kontrolna jest liczona od nowa przy zapisie; zapis pozostaje związany z kontem, które go utworzyło. Leje, punkty rangi, statystyki i wielkości stosów w ekwipunku, według kodów przedmiotów z gry. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, with every item by name. Close the game and turn Steam Cloud off for it first.
+= data000.bin (autozapis) i dataNNNSlot.bin w Steam\userdata\<account>\1196590\remote\win64_save (CP i ukończenia są w data00-1.bin, który otwiera się na własnym ekranie). Otwiera go klucz gry, a suma kontrolna jest liczona od nowa przy zapisie; zapis pozostaje związany z kontem, które go utworzyło. Leje, punkty rangi, statystyki i wielkości stosów w ekwipunku, każdy przedmiot z nazwy. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
 
 data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Checked on public saves. Close the game and turn Steam Cloud off for it first.
 = data00-1.bin w Steam\userdata\<account>\1196590\remote\win64_save: CP do sklepu z dodatkową zawartością i liczba ukończeń, wspólne dla wszystkich slotów. Otwiera go klucz gry, a suma kontrolna jest liczona od nowa przy zapisie. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
@@ -42673,9 +42710,6 @@ Difficulty beaten
 Equipped, player {0}
 = Wyposażenie, gracz {0}
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save
-= Ekran gry: kredyty Hegemonii, podejścia, zgony, zabójstwa, pieniądze, czas gry i ukończone piętra każdego Gungeonera oraz flagi odblokowań (pokonane bossy, odblokowania sklepu, postęp pomocników) jako pola wyboru. Szyfrowanie XOR zapisu jest obsługiwane za ciebie. Sprawdzone na publicznym zapisie
-
 Helper and quest progress
 = Postęp pomocników i zadań
 
@@ -43062,6 +43096,15 @@ Magic and abilities
 
 Learn all magic
 = Naucz całej magii
+
+Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= Gil, przedmioty, rekordy drużyny oraz poziom, doświadczenie, HP/MP, statystyki bazowe i zdolności każdej postaci, dla każdej zapisanej gry w pliku. Ekran wczytywania trzyma własne podsumowanie, które aktualizuje się przy następnym zapisie w grze.
+
+Up to 99 of each, including ones you don't have yet. Key items and cards are left alone.
+= Do 99 sztuk każdego, także tych, których jeszcze nie masz. Przedmioty kluczowe i karty pozostają bez zmian.
+
+Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
+= Do 99 sztuk każdego. Nie można dodać kosztowności, wiedzy ani rzeczy, o które może poprosić historia poboczna.
 
 AP earned toward each ability. It is learned once the number is full.
 = PA zebrane na każdą zdolność. Zdolność jest opanowana, gdy liczba jest pełna.

@@ -80,6 +80,8 @@
 - Ys VIII: Lacrimosa of DANA: new screen for the whole party's levels, stats and equipment, and every item by name. You can add ones you don't have yet, and Max crafting materials fills up everything used in forging.
 - Final Fantasy X: change the slots and abilities on any weapon or armor, and add new pieces with four empty slots.
 - Final Fantasy X-2: edit the AP of every ability on every dressphere, or learn them all at once.
+- Octopath Traveler and Octopath Traveler II: add items, gear and concocting ingredients you don't have yet.
+- Final Fantasy IX: add items you don't have yet, and edit the AP of each character's abilities or learn them all at once.
 - Final Fantasy XIII: add any weapon, accessory, item or component, raise gear to its top level, and teach each character the abilities of the roles they have.
 - Xenoblade Chronicles 2: new screen for gold, bonus experience, SP, ideas, weapon points, collectibles, accessories and most other items, with a Max crafting materials button.
 - Xenoblade Chronicles 3: items and characters show by name. Add collectibles and accessories, set Nopon Coins, gem levels and class ranks, and unlock classes for the whole party.
@@ -174,6 +176,9 @@
 - Brotato: a new screen to unlock characters, items, weapons and Danger levels, and to change the run in progress.
 - Vampire Survivors: characters, stages, weapons, Arcanas and relics can be unlocked by name, and golden eggs set for each character.
 - Darkest Dungeon: add and remove quirks, diseases and trinkets by name, lock quirks in, rename heroes and set their level. One click clears everyone's stress or cures every disease.
+- Enter the Gungeon: unlock the Robot, the Bullet, the Paradox and the Gunslinger, see every shop item by its real name and unlock the lot in one click, and fill in the Ammonomicon.
+- Resident Evil 2 and 3 (the remakes): add herbs, ammo, gunpowder and weapon parts to the item box. Resident Evil 3 now shows every item and weapon by name.
+- Resident Evil Village: every item in the inventory is shown by name.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.
 - Skyrim: raise the perks of all 18 skill trees, without perk points.
 - XCOM 2: move a soldier's weapon or armour to another tier.

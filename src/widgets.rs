@@ -306,27 +306,6 @@ fn long_list(ui: &mut Ui, id: egui::Id, n: usize, mut row: impl FnMut(&mut Ui, u
     });
 }
 
-/// A box for typing an id with a filterable drop-down of known ones beside it. The typed text
-/// is always accepted, so ids the list doesn't know can still be entered.
-pub fn id_picker(ui: &mut Ui, id_src: &str, text: &mut String, known: &[String], hint: &str, width: f32) {
-    ui.add(TextEdit::singleline(text).hint_text(hint).desired_width(width));
-    if known.is_empty() {
-        return;
-    }
-    let shown = text.trim().to_lowercase();
-    let list: Vec<&String> = known.iter().filter(|k| shown.is_empty() || k.to_lowercase().contains(&shown)).collect();
-    egui::ComboBox::from_id_salt(("id_picker", id_src)).selected_text(tr("From this save")).width(140.0).height(300.0).show_ui(ui, |ui| {
-        if list.is_empty() {
-            ui.weak(tr("Nothing in this save matches"));
-        }
-        long_list(ui, egui::Id::new(("id_picker_rows", id_src)), list.len(), |ui, i| {
-            if ui.selectable_label(false, list[i]).clicked() {
-                *text = list[i].clone();
-            }
-        });
-    });
-}
-
 thread_local! {
     static COMPACT: std::cell::Cell<bool> = const { std::cell::Cell::new(false) };
 }
