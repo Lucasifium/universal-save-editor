@@ -17141,8 +17141,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = Сначала закройте эмулятор. Сохранение — это расшифрованный system_data.bin.
 
-Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
-= Сначала закройте игру или эмулятор. Оружие, броня и ключевые предметы не редактируются. Названия предметов показаны на английском.
 
 Hinox defeated
 = Побеждено хайноксов
@@ -17168,8 +17166,6 @@ Raises every material you already have (fruit, mushrooms, plants, fish, insects,
 Talus defeated
 = Побеждено талусов
 
-game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows.
-= game_data.sav из игры для Wii U или Switch (любая версия). Рупии, сердца, выносливость, семена короков, счётчики боссов и количество материалов, еды и стрел.
 
 Capacity
 = Вместимость
@@ -19382,9 +19378,6 @@ solid
 Abe
 = Abe
 
-Above a cloud in the Sand Bird level
-= Над облаком на уровне Sand Bird
-
 Above a fountain
 = Над фонтаном
 
@@ -19436,9 +19429,6 @@ Armos
 Armos Knight
 = Armos Knight
 
-Around the last platform
-= Вокруг последней платформы
-
 Aryll
 = Aryll
 
@@ -19447,9 +19437,6 @@ Astral path appeared
 
 At one end of the river
 = На одном конце реки
-
-At the base of the stage
-= У основания сцены
 
 At the end of the Turbo Nozzle mini-game
 = В конце мини-игры с Turbo Nozzle
@@ -19460,17 +19447,11 @@ At the end of the amphitheater path, between two walls
 At the end of the slide mini-game
 = В конце мини-игры со скольжением
 
-At the top of a pillar in the underwater city
-= На вершине колонны в подводном городе
-
 At the top of a platform near the two clouds
 = На вершине платформы возле двух облаков
 
 At the top of a pole near the amphitheater
 = На вершине столба возле амфитеатра
-
-At the top of the gate
-= На вершине ворот
 
 At the top of the highest platform of the swinging ships
 = На вершине самой высокой платформы качающихся кораблей
@@ -19766,14 +19747,8 @@ Button moving wall pressed
 Button releasing Boos pressed
 = Кнопка освобождения Boos нажата
 
-By cleaning a Pianta after the bridge
-= Очистка Pianta после моста
-
 By cleaning a Pianta near the couple
 = Очистка Pianta рядом с парой
-
-By cleaning a Pianta near the fruit tree
-= Очистка Pianta рядом с фруктовым деревом
 
 By cleaning a Pianta near the giant tree
 = Очистка Pianta рядом с гигантским деревом
@@ -19808,9 +19783,6 @@ By defeating Bowser
 By defeating a Blooper inside the yellow cage
 = Победа над Blooper в жёлтой клетке
 
-By defeating a Klamber on a ship
-= Победа над Klamber на корабле
-
 By defeating a Pokey at the top of the windmill
 = Победа над Pokey на вершине мельницы
 
@@ -19837,9 +19809,6 @@ By eating a blue butterfly with Yoshi
 
 By eating a blue butterfly with Yoshi near the pond
 = Поедание синей бабочки с помощью Yoshi рядом с прудом
-
-By eating a blue butterfly with Yoshi near the sunflowers
-= Поедание синей бабочки с помощью Yoshi рядом с подсолнухами
 
 By eating bees with Yoshi
 = Поедание пчёл с помощью Yoshi
@@ -19889,14 +19858,8 @@ By spraying a torch in front of the hotel
 By spraying a torch in the casino
 = Опрыскивание факела в казино
 
-By spraying a vase in the ancient Noki king's tomb
-= Опрыскивание вазы в гробнице древнего короля Noki
-
 By spraying a windmill near the 3 bells
 = Опрыскивание мельницы рядом с 3 колоколами
-
-By spraying the blue bird above the amphitheater
-= Опрыскивание синей птицы над амфитеатром
 
 By spraying the blue bird at the entrance
 = Опрыскивание синей птицы у входа
@@ -19999,9 +19962,6 @@ Crab
 
 Dampa the Sailor
 = Dampa the Sailor
-
-Darknut
-= Darknut
 
 David, Jr.
 = David, Jr.
@@ -20387,12 +20347,6 @@ Garrickson
 Gillian
 = Gillian
 
-Given by a dirty Noki near the lawn chairs
-= Отдаёт грязный Noki рядом с шезлонгами
-
-Given by a dirty Noki near the left pool
-= Отдаёт грязный Noki рядом с левым бассейном
-
 Given by a dirty Pianta
 = Отдаёт грязная Pianta
 
@@ -20506,9 +20460,6 @@ Hidden in a wall near a climbable ledge above the second vase
 
 Hidden in a wall near a climbable ledge near the second vase
 = Спрятано в стене рядом с уступом для лазания рядом со второй вазой
-
-Hidden in one of the set of seven brown tiles on the left side
-= Спрятано в одной из семи коричневых плиток слева
 
 Hidden in one of the set of two alcoves on the very left side
 = Спрятано в одной из двух ниш слева с самого края
@@ -20654,9 +20605,6 @@ Inside a M on the ceiling below the village
 Inside a M on the floor near the Ricco Tower
 = Внутри M на полу рядом с Ricco Tower
 
-Inside a M on the floor near the golden mushroom
-= Внутри M на полу рядом с золотым грибом
-
 Inside a M on the floor of a ship
 = Внутри M на палубе корабля
 
@@ -20756,12 +20704,6 @@ Inside a ◯ on the side of the Ferris wheel axe
 Inside a ◯ on the towers building
 = Внутри ◯ на здании с башнями
 
-Inside a basket near the entrance
-= Внутри корзины рядом со входом
-
-Inside a basket on the beach
-= Внутри корзины на пляже
-
 Inside a blue shine outline near the cannon
 = Внутри синего светящегося контура рядом с пушкой
 
@@ -20770,9 +20712,6 @@ Inside a blue shine outline near the sunflowers
 
 Inside a blue shine outline on the wall near the Ricco Tower
 = Внутри синего светящегося контура на стене рядом с Ricco Tower
-
-Inside a book
-= Внутри книги
 
 Inside a bookshelf
 = Внутри книжного шкафа
@@ -20804,9 +20743,6 @@ Inside a crate near the Ricco Tower
 Inside a cubboard
 = Внутри шкафчика
 
-Inside a cup
-= Внутри чашки
-
 Inside a cupboard
 = Внутри шкафа
 
@@ -20818,9 +20754,6 @@ Inside a green cage near the swinging ships
 
 Inside a gutter
 = Внутри водостока
-
-Inside a jar
-= Внутри банки
 
 Inside a oven
 = Внутри духовки
@@ -20842,15 +20775,6 @@ Inside a shine drawing in the sand near the lighthouse
 
 Inside a statue
 = Внутри статуи
-
-Inside a torch
-= Внутри факела
-
-Inside a trophy
-= Внутри кубка
-
-Inside a vase
-= Внутри вазы
 
 Inside a wardrobe
 = Внутри шкафа
@@ -21488,29 +21412,17 @@ Nayru's Pearl
 Near Chu Jelly Juice Shop
 = Возле Chu Jelly Juice Shop
 
-Near the Hall of Wealth
-= Возле Hall of Wealth
-
 New Game +
 = Новая игра +
 
-Next to Sam's bench
-= Рядом со скамейкой Sam
-
 Next to a bookshelf
 = Рядом с книжным шкафом
-
-Next to a fireplace
-= Рядом с камином
 
 Next to the counter
 = Рядом со стойкой
 
 Next to the door
 = Рядом с дверью
-
-Next to the stairs
-= Рядом с лестницей
 
 Niko
 = Niko
@@ -21547,9 +21459,6 @@ On a ledge near the towers building
 
 On a platform at the top of a palm tree
 = На площадке на верхушке пальмы
-
-On a shelf
-= На полке
 
 On a table
 = На столе
@@ -23615,9 +23524,6 @@ Underwater following a school of blue fish
 Underwater following a school of red fish
 = Под водой вслед за косяком красных рыб
 
-Underwater near the island with palm trees
-= Под водой возле острова с пальмами
-
 Underwater near the wooden planks in the river
 = Под водой возле деревянных досок в реке
 
@@ -23668,9 +23574,6 @@ Windfall Island: Received from Mila
 
 Windfall's Gang of Boys, The Killer Bees
 = Windfall's Gang of Boys, The Killer Bees
-
-Wizzrobe
-= Wizzrobe
 
 Yoshi unlocked
 = Yoshi разблокирован
@@ -29464,8 +29367,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
 = Экран игры: чётки, осколки раковин, маски, шёлк, игла, способности, гербы, инструменты и предметы; расшифровывается и снова шифруется при сохранении.
 
-Game screen: rupees, monster parts, max hearts and stamina, Korok seeds, boss counts, play time, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version. Checked on a public save
-= Экран игры: рупии, части монстров, максимум сердец и выносливости, семена корок, счётчики боссов, время игры, а также количество материалов (с кнопкой «Максимум материалов для крафта» до предела игры в 999), еда и стрелы по названию. Сохранения Wii U и Switch любой версии игры. Проверено на публичном сохранении
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save
 = Экран игры: счёт, жизни, уровень, здоровье, мана, четыре характеристики, очки для распределения и боезапас каждого оружия. Проверено на публичном сохранении
@@ -43634,3 +43535,579 @@ To add an item you don't have, type its name in the filter and set how many you 
 
 Pokédex
 = Покедекс
+
+Afternoon
+= Вторая половина дня
+
+Morning
+= Утро
+
+Airport colour
+= Цвет аэропорта
+
+Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.
+= Сохранение Animal Crossing: New Horizons: расшифровано файлом заголовка рядом и снова шифруется при сохранении. Держите оба файла вместе.
+
+This Animal Crossing: New Horizons save is from a newer version of the game than the editor knows, so it isn't opened.
+= Это сохранение Animal Crossing: New Horizons из более новой версии игры, чем знает редактор, поэтому оно не открывается.
+
+This looks like an Animal Crossing: New Horizons save, but the header file that opens it is missing or belongs to another save. Open main.dat with mainHeader.dat beside it, or personal.dat with personalHeader.dat beside it.
+= Похоже на сохранение Animal Crossing: New Horizons, но файла заголовка, который его открывает, нет или он от другого сохранения. Откройте main.dat, рядом с которым лежит mainHeader.dat, или personal.dat, рядом с которым лежит personalHeader.dat.
+
+Bells carried
+= Колокольчики в кошельке
+
+Bells in the bank
+= Колокольчики в банке
+
+Nook Miles
+= Мили Нука
+
+Hotel tickets
+= Билеты отеля
+
+Bond (%)
+= Привязанность (%)
+
+Catchphrase
+= Любимая фраза
+
+Choose an item for this slot before its count
+= Сначала выберите предмет для этой ячейки, потом количество
+
+Close the game first. Keep the header file (mainHeader.dat) beside this one: the save can't be read without it. Money, pockets, storage and recipes are in each resident's personal.dat, in the Villager0 to Villager7 folders.
+= Сначала закройте игру. Держите файл заголовка (mainHeader.dat) рядом с этим: без него сохранение не прочитать. Деньги, карманы, хранилище и рецепты лежат в personal.dat каждого жителя, в папках от Villager0 до Villager7.
+
+Close the game first. Keep the header file (personalHeader.dat) beside this one: the save can't be read without it. Wrapped items are shown but not changed, and a changed item starts in its standard colour.
+= Сначала закройте игру. Держите файл заголовка (personalHeader.dat) рядом с этим: без него сохранение не прочитать. Упакованные предметы видны, но не меняются, а изменённый предмет получает обычный цвет.
+
+Close the game or emulator first. Key items and the map are not edited. Item names show in English.
+= Сначала закройте игру или эмулятор. Ключевые предметы и карта не редактируются. Названия предметов показаны на английском.
+
+Critical hit up plus
+= Критический удар + (усиленный)
+
+Daisy Mae's price
+= Цена у Дейзи Мэй
+
+Extra pockets
+= Дополнительные карманы
+
+Pockets
+= Карманы
+
+Fills the first stack you have of each crafting material to 30, the most one slot holds. Materials you have none of are left alone.
+= Доводит до 30, предела одной ячейки, первую стопку каждого имеющегося материала. Материалы, которых у вас нет, не меняются.
+
+Five-shot burst
+= Залп из пяти стрел
+
+Five-shot burst plus
+= Залп из пяти стрел (усиленный)
+
+Handed in
+= Сдано
+
+Hemisphere
+= Полушарие
+
+Houses
+= Дома
+
+Known
+= Изучено
+
+Long throw
+= Дальний бросок
+
+Long throw plus
+= Дальний бросок (усиленный)
+
+Moving out
+= Переезжает
+
+Native flower
+= Местный цветок
+
+Native fruit
+= Местный фрукт
+
+Quick shot plus
+= Быстрый выстрел (усиленный)
+
+Resident
+= Житель
+
+Shield guard up
+= Защита щита +
+
+Shield guard up plus
+= Защита щита + (усиленная)
+
+Shield surf up
+= Катание на щите +
+
+Shield surf up plus
+= Катание на щите + (усиленное)
+
+Turnip prices
+= Цены на репу
+
+Villagers
+= Соседи
+
+game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows.
+= game_data.sav из игры для Wii U или Switch (любая версия). Рупии, сердца, выносливость, оружие, луки, щиты, броня, лошади и количество материалов, еды и стрел.
+
+main.dat: the island, turnip prices, villagers and house loans. Each resident's money and items are in personal.dat in their Villager folder.
+= main.dat: остров, цены на репу, соседи и кредиты за дома. Деньги и предметы каждого жителя лежат в personal.dat в его папке Villager.
+
+personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, storage, recipes and reactions. The island itself is in main.dat.
+= personal.dat в папке Villager: колокольчики, мили Нука, карманы, хранилище, рецепты и реакции одного жителя. Сам остров в main.dat.
+
+{0}: one slot holds {1} at most
+= {0}: в одной ячейке помещается не больше {1}
+
+Auto or Manual save files from the Switch game: money, every character's class, level, stats, equipment and skills, the convoy, items, bonds and supports.
+= Файлы сохранений Auto или Manual игры для Switch: деньги, класс, уровень, характеристики, снаряжение и навыки каждого персонажа, обоз, предметы, узы и поддержка.
+
+Bond fragments
+= Осколки уз
+
+Bond rings
+= Кольца уз
+
+Close the game or emulator first. A new class starts at its first level, as in the game, unless you set the level too. Names show in English.
+= Сначала закройте игру или эмулятор. Новый класс начинается с первого уровня, как в игре, если не задать и уровень. Названия показаны на английском.
+
+Convoy
+= Обоз
+
+Copies
+= Количество копий
+
+Emblem bonds
+= Узы с Эмблемами
+
+Forge level
+= Уровень ковки
+
+Ingots
+= Слитки
+
+Inherited skill 1
+= Унаследованный навык 1
+
+Inherited skill 2
+= Унаследованный навык 2
+
+Sets iron, steel and silver ingots to 9999, the most the game keeps.
+= Ставит железные, стальные и серебряные слитки на 9999, максимум в игре.
+
+Supports
+= Поддержка
+
+Unit
+= Боец
+
+Uses
+= Использования
+
+With
+= С кем
+
+{0}: this character already knows a stronger version
+= {0}: персонаж уже знает более сильный вариант
+
+Game screens: Bells, Nook Miles, pockets, storage, recipes, reactions, turnip prices, villager friendship, house loans and the island's fruit, flower, airport colour and hemisphere, with a Max crafting materials button. Decrypted with the header file beside the save and encrypted again
+= Игровые экраны: колокольчики, мили Нука, карманы, хранилище, рецепты, реакции, цены на репу, дружба жителей, кредиты за дом, а также фрукт, цветок, цвет аэропорта и полушарие острова, с кнопкой максимума материалов. Расшифровывается файлом заголовка рядом с сохранением и шифруется снова
+
+Game screen: rupees, max hearts and stamina, Korok seeds, weapon, bow and shield durability and bonuses, armour upgrades and dyes, horse bonds, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version
+= Игровой экран: рупии, максимум сердец и выносливости, семена короков, прочность и бонусы оружия, луков и щитов, улучшения и окраска одежды, привязанность лошадей, а также количество материалов (с кнопкой максимума материалов до предела игры 999), еды и стрел по названиям. Сохранения Wii U и Switch любой версии
+
+main.dat and Villager0\personal.dat, each with its header file beside it (title id 01006F8002326000)
+= main.dat и Villager0\personal.dat, рядом с каждым его файл заголовка (ID игры 01006F8002326000)
+
+Game screen: money, bond fragments, difficulty and mode; every character's class, level, experience, skill points, stats, inherited skills and equipment; the convoy, items, ingots (with a Max crafting materials button), Emblem bonds, supports and bond rings
+= Игровой экран: деньги, осколки уз, сложность и режим; класс, уровень, опыт, очки навыков, характеристики, унаследованные навыки и снаряжение каждого персонажа; обоз, предметы, слитки (с кнопкой максимума материалов), узы с Эмблемами, поддержка и кольца уз
+
+Auto or Manual0 (title id 0100A6301214E000)
+= Auto или Manual0 (ID игры 0100A6301214E000)
+
+Level {0} is too high for this class, which ends at level {1}
+= Уровень {0} слишком высок для этого класса: он заканчивается на уровне {1}
+
+By defeating a Klamber on a ship (1)
+= Победа над Klamber на корабле (1)
+
+By defeating a Klamber on a ship (2)
+= Победа над Klamber на корабле (2)
+
+Underwater near the island with palm trees (1)
+= Под водой возле острова с пальмами (1)
+
+Underwater near the island with palm trees (2)
+= Под водой возле острова с пальмами (2)
+
+By spraying the blue bird above the amphitheater (1)
+= Опрыскивание синей птицы над амфитеатром (1)
+
+By spraying the blue bird above the amphitheater (2)
+= Опрыскивание синей птицы над амфитеатром (2)
+
+Above a cloud in the Sand Bird level (1)
+= Над облаком на уровне Sand Bird (1)
+
+Above a cloud in the Sand Bird level (2)
+= Над облаком на уровне Sand Bird (2)
+
+Above a cloud in the Sand Bird level (3)
+= Над облаком на уровне Sand Bird (3)
+
+Above a cloud in the Sand Bird level (4)
+= Над облаком на уровне Sand Bird (4)
+
+Inside a basket near the entrance (1)
+= Внутри корзины рядом со входом (1)
+
+Inside a basket near the entrance (2)
+= Внутри корзины рядом со входом (2)
+
+Inside a basket near the entrance (3)
+= Внутри корзины рядом со входом (3)
+
+Inside a basket on the beach (1)
+= Внутри корзины на пляже (1)
+
+Inside a basket on the beach (2)
+= Внутри корзины на пляже (2)
+
+Inside a basket on the beach (3)
+= Внутри корзины на пляже (3)
+
+By eating a blue butterfly with Yoshi near the sunflowers (1)
+= Поедание синей бабочки с помощью Yoshi рядом с подсолнухами (1)
+
+By eating a blue butterfly with Yoshi near the sunflowers (2)
+= Поедание синей бабочки с помощью Yoshi рядом с подсолнухами (2)
+
+Given by a dirty Noki near the left pool (1)
+= Отдаёт грязный Noki рядом с левым бассейном (1)
+
+Given by a dirty Noki near the left pool (2)
+= Отдаёт грязный Noki рядом с левым бассейном (2)
+
+Given by a dirty Noki near the lawn chairs (1)
+= Отдаёт грязный Noki рядом с шезлонгами (1)
+
+Given by a dirty Noki near the lawn chairs (2)
+= Отдаёт грязный Noki рядом с шезлонгами (2)
+
+Hidden in one of the set of seven brown tiles on the left side (1)
+= Спрятано в одной из семи коричневых плиток слева (1)
+
+Hidden in one of the set of seven brown tiles on the left side (2)
+= Спрятано в одной из семи коричневых плиток слева (2)
+
+By spraying a vase in the ancient Noki king's tomb (1)
+= Опрыскивание вазы в гробнице древнего короля Noki (1)
+
+By spraying a vase in the ancient Noki king's tomb (2)
+= Опрыскивание вазы в гробнице древнего короля Noki (2)
+
+At the top of a pillar in the underwater city (1)
+= На вершине колонны в подводном городе (1)
+
+At the top of a pillar in the underwater city (2)
+= На вершине колонны в подводном городе (2)
+
+At the top of a pillar in the underwater city (3)
+= На вершине колонны в подводном городе (3)
+
+At the top of a pillar in the underwater city (4)
+= На вершине колонны в подводном городе (4)
+
+By cleaning a Pianta after the bridge (1)
+= Очистка Pianta после моста (1)
+
+By cleaning a Pianta after the bridge (2)
+= Очистка Pianta после моста (2)
+
+By cleaning a Pianta near the fruit tree (1)
+= Очистка Pianta рядом с фруктовым деревом (1)
+
+By cleaning a Pianta near the fruit tree (2)
+= Очистка Pianta рядом с фруктовым деревом (2)
+
+Inside a M on the floor near the golden mushroom (1)
+= Внутри M на полу рядом с золотым грибом (1)
+
+Inside a M on the floor near the golden mushroom (2)
+= Внутри M на полу рядом с золотым грибом (2)
+
+Around the last platform (1)
+= Вокруг последней платформы (1)
+
+Around the last platform (2)
+= Вокруг последней платформы (2)
+
+Around the last platform (3)
+= Вокруг последней платформы (3)
+
+Around the last platform (4)
+= Вокруг последней платформы (4)
+
+Around the last platform (5)
+= Вокруг последней платформы (5)
+
+Around the last platform (6)
+= Вокруг последней платформы (6)
+
+Around the last platform (7)
+= Вокруг последней платформы (7)
+
+Around the last platform (8)
+= Вокруг последней платформы (8)
+
+Around the last platform (9)
+= Вокруг последней платформы (9)
+
+Inside a vase (1)
+= Внутри вазы (1)
+
+Inside a vase (2)
+= Внутри вазы (2)
+
+Inside a vase (3)
+= Внутри вазы (3)
+
+Inside a vase (4)
+= Внутри вазы (4)
+
+Inside a chandelier (1)
+= Внутри люстры (1)
+
+Inside a chandelier (2)
+= Внутри люстры (2)
+
+Inside a drawer (1)
+= Внутри ящика стола (1)
+
+Inside a drawer (2)
+= Внутри ящика стола (2)
+
+Inside a cup (1)
+= Внутри чашки (1)
+
+Inside a cup (2)
+= Внутри чашки (2)
+
+Inside a chest (1)
+= Внутри сундука (1)
+
+Inside a chest (2)
+= Внутри сундука (2)
+
+Inside a chest (3)
+= Внутри сундука (3)
+
+Inside a chest (4)
+= Внутри сундука (4)
+
+Inside a chest (5)
+= Внутри сундука (5)
+
+Inside a chest (6)
+= Внутри сундука (6)
+
+Inside a chest (7)
+= Внутри сундука (7)
+
+By watering a plant (1)
+= Полив растения (1)
+
+By watering a plant (2)
+= Полив растения (2)
+
+By watering a plant (3)
+= Полив растения (3)
+
+By watering a plant (4)
+= Полив растения (4)
+
+By watering a plant (5)
+= Полив растения (5)
+
+By watering a plant (6)
+= Полив растения (6)
+
+By watering a plant (7)
+= Полив растения (7)
+
+By watering a plant (8)
+= Полив растения (8)
+
+By watering a plant (9)
+= Полив растения (9)
+
+By watering a plant (10)
+= Полив растения (10)
+
+By watering a plant (11)
+= Полив растения (11)
+
+By watering a plant (12)
+= Полив растения (12)
+
+By watering a plant (13)
+= Полив растения (13)
+
+Inside a book (1)
+= Внутри книги (1)
+
+Inside a book (2)
+= Внутри книги (2)
+
+Gold Mouse captured (1)
+= Gold Mouse поймана (1)
+
+Gold Mouse captured (2)
+= Gold Mouse поймана (2)
+
+Inside a trophy (1)
+= Внутри кубка (1)
+
+Inside a trophy (2)
+= Внутри кубка (2)
+
+Inside a trophy (3)
+= Внутри кубка (3)
+
+Inside a ceiling light (1)
+= Внутри потолочной лампы (1)
+
+Inside a ceiling light (2)
+= Внутри потолочной лампы (2)
+
+Inside a jar (1)
+= Внутри банки (1)
+
+Inside a jar (2)
+= Внутри банки (2)
+
+Inside a jar (3)
+= Внутри банки (3)
+
+Inside a jar (4)
+= Внутри банки (4)
+
+Inside a jar (5)
+= Внутри банки (5)
+
+Inside a jar (6)
+= Внутри банки (6)
+
+On a shelf (1)
+= На полке (1)
+
+On a shelf (2)
+= На полке (2)
+
+On a shelf (3)
+= На полке (3)
+
+On a shelf (4)
+= На полке (4)
+
+On a shelf (5)
+= На полке (5)
+
+On a shelf (6)
+= На полке (6)
+
+Inside a torch (1)
+= Внутри факела (1)
+
+Inside a torch (2)
+= Внутри факела (2)
+
+Darknut (1)
+= Darknut (1)
+
+Darknut (2)
+= Darknut (2)
+
+Wizzrobe (1)
+= Wizzrobe (1)
+
+Wizzrobe (2)
+= Wizzrobe (2)
+
+Postbox is wriggling (1)
+= Почтовый ящик дёргается (1)
+
+Postbox is wriggling (2)
+= Почтовый ящик дёргается (2)
+
+Postbox is wriggling (3)
+= Почтовый ящик дёргается (3)
+
+At the top of the gate (1)
+= На вершине ворот (1)
+
+At the top of the gate (2)
+= На вершине ворот (2)
+
+At the top of the gate (3)
+= На вершине ворот (3)
+
+At the top of the gate (4)
+= На вершине ворот (4)
+
+At the top of the gate (5)
+= На вершине ворот (5)
+
+At the top of the gate (6)
+= На вершине ворот (6)
+
+Near the Hall of Wealth (1)
+= Возле Hall of Wealth (1)
+
+Near the Hall of Wealth (2)
+= Возле Hall of Wealth (2)
+
+Next to Sam's bench (1)
+= Рядом со скамейкой Sam (1)
+
+Next to Sam's bench (2)
+= Рядом со скамейкой Sam (2)
+
+Next to Sam's bench (3)
+= Рядом со скамейкой Sam (3)
+
+Next to the stairs (1)
+= Рядом с лестницей (1)
+
+Next to the stairs (2)
+= Рядом с лестницей (2)
+
+Next to the stairs (3)
+= Рядом с лестницей (3)
+
+Next to the stairs (4)
+= Рядом с лестницей (4)
+
+At the base of the stage (1)
+= У основания сцены (1)
+
+At the base of the stage (2)
+= У основания сцены (2)
+
+Next to a fireplace (1)
+= Рядом с камином (1)
+
+Next to a fireplace (2)
+= Рядом с камином (2)
+
+Next to a fireplace (3)
+= Рядом с камином (3)
