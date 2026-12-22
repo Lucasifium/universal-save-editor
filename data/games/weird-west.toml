@@ -1,0 +1,37 @@
+name = "Weird West"
+tab = "Hero"
+accent = [170, 80, 50]
+kind = "Weird West save"
+markers = ["/Hero/Money"]
+subtitle = '''A .sav file from the SaveGames folder. Money, relics, ammo and supplies. Close the game first.'''
+tiles = [
+    ["Money", "/Hero/Money"],
+    ["Nimp relics", "/Hero/Nimp relics"],
+    ["Golden aces of spades", "/Hero/Golden aces of spades"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Name", "/Hero/Name"],
+    ["Money", "/Hero/Money"],
+    ["Nimp relics", "/Hero/Nimp relics"],
+    ["Golden aces of spades", "/Hero/Golden aces of spades"],
+]
+
+[[sections]]
+title = "Posse"
+rows = [
+    ["First companion", "/Posse/1/Name"],
+    ["Second companion", "/Posse/2/Name"],
+]
+
+[[lists]]
+title = "Ammunition"
+path = "/Ammunition"
+shape = "map"
+
+[[lists]]
+title = "Supplies"
+path = "/Supplies"
+shape = "map"

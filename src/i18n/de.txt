@@ -8580,7 +8580,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = Eine Slot- oder Autosave-Datei im Ordner SaveGames. Schrott und Waffenteile sind der gemeinsame Vorrat der Arche; jedes Truppmitglied hat eigenes Level, eigene Gesundheit und eigene Mutationspunkte.
 
-
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = Ein entschlüsselter 3DS-Spielstand (ML4_001.sav). Münzen, Level, Erfahrung und Werte beider Brüder sowie die Anzahl von Heilgegenständen, Kampfgegenständen und Bohnen.
 
@@ -32312,7 +32311,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = Spielansicht: Gold, Stock-EXP des Dojos, gemeinsame Skillpunkte und Stock-Waffenmeisterschaft sowie Holz, Mineral und Stoff der Burg; mit Ihrer Steam-Kontonummer entschlüsselt und beim Speichern wieder verschlüsselt
 
-
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day
 = Spielansicht: Gold, Holz, Eisen, Stein, Manakristalle, Darlehen und der Tag
 
@@ -40583,8 +40581,6 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 = Spielbildschirm: pro benutztem Spielstand Münzen, Glanzsterne, Sternenteile, Marios Stufe, Sternpunkte, HP, FP, BP und Sternenkraft; beide Prüfsummen des Spielstands werden neu berechnet
 
 # Castlevania: Aria of Sorrow
-
-
 # Advance Wars
 COs
 = Kommandeure
@@ -40637,16 +40633,9 @@ Sonja
 Sturm
 = Sturm
 
-
-
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = Stärke / Magie
-
-
-
-
-
 
 # Kingdom Hearts Chain of Memories
 Riku 1
@@ -40975,7 +40964,6 @@ If the name or location shows wrong letters, pick the language Windows was set t
 = Wenn Name oder Ort falsche Zeichen zeigen, wähle die Sprache, auf die Windows beim Speichern eingestellt war. Das ändert nur die Anzeige; der Spielstand wird nicht verändert.
 
 # Bloodborne
-
 # src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
 Bonfires
 = Leuchtfeuer
@@ -41003,7 +40991,6 @@ Bloodtinge
 
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = Spiel zuerst schließen. Das ist ein entschlüsselter Spielstand: Die PS4-Datei muss zuerst entschlüsselt werden, oder es ist ein shadPS4-Spielstand. Ein echtes PlayStation-Network-Profil zu ändern und online zu gehen, kann zur Sperrung des Kontos führen.
-
 
 Insight
 = Einsicht
@@ -42101,7 +42088,6 @@ Opens camaraderie for every soldier shown as "?" in the game's Camaraderie list.
 
 e.g. fire
 = z. B. fire
-
 
 Materia
 = Materia
@@ -43953,402 +43939,6 @@ Magic and abilities
 
 Learn all magic
 = Alle Zauber lernen
-
-Convictions
-= Überzeugungen
-
-Liberty conviction
-= Überzeugung: Freiheit
-
-Utility conviction
-= Überzeugung: Nutzen
-
-Morality conviction
-= Überzeugung: Moral
-
-Game screen: money, the three convictions, the level and experience of everyone in your army, and every battle item, upgrade material, medal and accessory by name, including ones you don't have, with a Max crafting materials button
-= Spielansicht: Geld, die drei Überzeugungen, Stufe und Erfahrung aller in deiner Armee sowie jeder Kampfgegenstand, jedes Ausbaumaterial, jede Medaille und jedes Accessoire mit Namen, auch solche, die du nicht hast, mit einer Schaltfläche für maximale Herstellungsmaterialien
-
-Sets every upgrade material to 99, the most the game holds, including the ones you don't have yet.
-= Setzt jedes Ausbaumaterial auf 99, das Maximum des Spiels, auch solche, die du noch nicht hast.
-
-TRIANGLE_STRATEGY-SaveData_0.sav to SaveData_9.sav from Documents\My Games\TRIANGLE_STRATEGY\Steam, the autosave too. Money, convictions, everyone's level, and what you carry. The other stats follow a new level in the next battle. Accessories can only go up, because some of them may be worn.
-= TRIANGLE_STRATEGY-SaveData_0.sav bis SaveData_9.sav aus Documents\My Games\TRIANGLE_STRATEGY\Steam, auch der automatische Spielstand. Geld, Überzeugungen, die Stufe aller Figuren und was du bei dir hast. Die übrigen Werte passen sich im nächsten Kampf der neuen Stufe an. Accessoires lassen sich nur erhöhen, weil einige angelegt sein können.
-
-TRIANGLE_STRATEGY-SaveData_0.sav … SaveData_9.sav (AutoSaveData is the autosave)
-= TRIANGLE_STRATEGY-SaveData_0.sav … SaveData_9.sav (AutoSaveData ist der automatische Spielstand)
-
-Magic items
-= Magische Gegenstände
-
-Throwing items
-= Wurfgegenstände
-
-Class items
-= Klassengegenstände
-
-Seeds
-= Samen
-
-Game screen: Lucre, every consumable, magic item, throwing item, class item and seed by name, including ones you don't have, and each party member's level and total experience
-= Spielansicht: Lucre, alle Verbrauchsgüter, magischen Gegenstände, Wurf- und Klassengegenstände und Samen mit Namen, auch solche, die du nicht hast, sowie Stufe und gesamte Erfahrung jedes Gruppenmitglieds
-
-SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, items, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
-= SDAT<nn>.sav aus %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, Gegenstände sowie Stufe und gesamte Erfahrung jedes Gruppenmitglieds. Die anderen Werte werden nicht aus der Stufe neu berechnet. Schließ das Spiel vorher.
-
-DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
-= DataN im Ordner gsd1. Potch, Stufe, Werte und Rune jedes Kämpfers und das Lager.
-
-DataN in the gsd2 folder. Potch, every fighter's level, stats, gear and runes, the bag and the warehouse.
-= DataN im Ordner gsd2. Potch, Stufe, Werte, Ausrüstung und Runen jedes Kämpfers, die Tasche und das Lager.
-
-Game screens for both games: Potch, every fighter's level, stats and runes, and the warehouse, where you can add items. In the second game also gear, carried items and the bag. Gear and runes keep to what each fighter can wear
-= Spielansichten für beide Spiele: Potch, Stufe, Werte und Runen jedes Kämpfers und das Lager, in das du Gegenstände legen kannst. Im zweiten Spiel auch Ausrüstung, getragene Gegenstände und die Tasche. Ausrüstung und Runen richten sich danach, was der Kämpfer tragen kann
-
-Head rune
-= Rune am Kopf
-
-Right hand rune
-= Rune der rechten Hand
-
-Left hand rune
-= Rune der linken Hand
-
-Weapon rune
-= Waffenrune
-
-Headquarters
-= Hauptquartier
-
-Names
-= Namen
-
-Potch
-= Potch
-
-Rune
-= Rune
-
-savedata.dat or NNN_save.bin. The party, bonds and sepith.
-= savedata.dat oder NNN_save.bin. Gruppe, Bindungen und Sepith.
-
-Game screen: mira, DP, medals, sepith, difficulty, bonds, and the level, experience, HP, EP, CP and stats of the four in the party
-= Spielansicht: Mira, DP, Medaillen, Sepith, Schwierigkeit, Bindungen sowie Stufe, Erfahrung, HP, EP, CP und Werte der vier Gruppenmitglieder
-
-%USERPROFILE%\\Saved Games\\FALCOM\\Zero\\data<nnnn> (KAI: its own Saved Games folder)
-= %USERPROFILE%\Saved Games\FALCOM\Zero\data<nnnn> (KAI: eigener Saved-Games-Ordner)
-
-saveNNN.dat. The yen and items of the story you are playing.
-= saveNNN.dat. Yen und Gegenstände der Geschichte, die Sie gerade spielen.
-
-Game screen: yen and items by name. You can add items you don't have
-= Spielansicht: Yen und Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
-
-S-Tokens
-= S-Tokens
-
-G-Tokens
-= G-Tokens
-
-Sets the Onyx Steel and ingredients you carry to 99, a full stack.
-= Setzt Ihren Onyx Steel und Ihre Zutaten auf 99, einen vollen Stapel.
-
-savedata from the folder of a save. The party, sepith and items.
-= savedata aus dem Ordner eines Spielstands. Gruppe, Sepith und Gegenstände.
-
-Game screen: mira, S-Tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
-= Spielansicht: Mira, S-Tokens, Sepith, Schwierigkeitsgrad, Erfahrung, HP, EP und CP jeder Figur und alle Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
-
-Game screen: mira, G-Tokens, casino tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
-= Spielansicht: Mira, G-Tokens, Casino-Chips, Sepith, Schwierigkeitsgrad, Erfahrung, HP, EP und CP jeder Figur und alle Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
-
-Game screen: mira, medals, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
-= Spielansicht: Mira, Medaillen, Sepith, Schwierigkeitsgrad, Erfahrung, HP, EP und CP jeder Figur und alle Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
-
-Upgrade materials
-= Aufwertungsmaterialien
-
-Food and drinks
-= Speisen und Getränke
-
-Clothing
-= Kleidung
-
-Quartz
-= Quarze
-
-Arts plug-ins
-= Arts-Plug-ins
-
-Arts drivers
-= Arts-Treiber
-
-Command battles
-= Kommandokämpfe
-
-Field battles
-= Feldkämpfe
-
-L.G.C. alignment (points)
-= L.G.C.-Gesinnung (Punkte)
-
-Gray
-= Gray
-
-user.dat from the folder of a save. The party, L.G.C. alignment, sepith and items.
-= user.dat aus dem Ordner eines Spielstands. Gruppe, L.G.C.-Gesinnung, Sepith und Gegenstände.
-
-user.dat from the folder of a save. The party, sepith and items.
-= user.dat aus dem Ordner eines Spielstands. Gruppe, Sepith und Gegenstände.
-
-Set a number for an item you don't have to add it. What a character wears isn't counted here.
-= Geben Sie bei einem fehlenden Gegenstand eine Anzahl ein, um ihn hinzuzufügen. Was eine Figur trägt, zählt hier nicht mit.
-
-Sets the U-Materials you carry to 250, and the Onyx Steel and ingredients to 99. That is the most the game holds.
-= Setzt Ihre U-Materialien auf 250 sowie Onyx Steel und Zutaten auf 99. Mehr fasst das Spiel nicht.
-
-Game screen: mira, sepith, difficulty, L.G.C. alignment, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
-= Spielansicht: Mira, Sepith, Schwierigkeitsgrad, L.G.C.-Gesinnung, Erfahrung, HP, EP und CP jeder Figur und alle Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
-
-Game screen: mira, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
-= Spielansicht: Mira, Sepith, Schwierigkeitsgrad, Erfahrung, HP, EP und CP jeder Figur und alle Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
-
-%USERPROFILE%\\Saved Games\\Falcom\\Trails in the Sky 1st Chapter\\savedata\\save<NNN>
-= %USERPROFILE%\Saved Games\Falcom\Trails in the Sky 1st Chapter\savedata\save<NNN>
-
-savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here.
-= savegame00 und höher in Dokumente\My Games\The Last Remnant (Originalversion für PC). Gold, Kampfrang und seine Erfahrung sowie der Gegenstandsbeutel mit Namen. Eine Anzahl größer als 0 fügt einen fehlenden Gegenstand hinzu. Verbände und Ausrüstung lassen sich hier nicht bearbeiten.
-
-Game screen (original PC release): gold, Battle Rank and its experience, play time, the Mr. Diggs attempts, and the item bag by name: consumables, crafting materials, monster parts, captured monsters and recipes, including ones you don't have. A Max crafting materials button fills what you carry
-= Spielansicht (Originalversion für PC): Gold, Kampfrang und seine Erfahrung, Spielzeit, die Versuche bei Mr. Diggs und der Gegenstandsbeutel mit Namen: Verbrauchsgüter, Handwerksmaterialien, Monsterteile, gefangene Monster und Rezepte, auch solche, die Sie nicht haben. Eine Schaltfläche füllt die getragenen Handwerksmaterialien auf
-
-Sets every material and monster part you carry to 100, the most the game holds.
-= Setzt jedes Material und jedes Monsterteil, das Sie tragen, auf 100, das Maximum des Spiels.
-
-Monster parts
-= Monsterteile
-
-Captured monsters
-= Gefangene Monster
-
-Other finds
-= Andere Fundstücke
-
-SAVEDATA.BIN from Documents\\My Games\\STRANGER OF PARADISE FINAL FANTASY ORIGIN. Materials, job crests, job experience and points, and the money and items of the Rift Labyrinth. Things you haven't found yet show up once you have one.
-= SAVEDATA.BIN aus Dokumente\My Games\STRANGER OF PARADISE FINAL FANTASY ORIGIN. Materialien, Jobwappen, Joberfahrung und -punkte sowie Geld und Gegenstände des Risslabyrinths. Was Sie noch nicht gefunden haben, erscheint, sobald Sie es besitzen.
-
-Game screen: every material and job crest you have, by name, the experience of each job for all five party members, job points, and the money and items of the Rift Labyrinth
-= Spielansicht: alle vorhandenen Materialien und Jobwappen mit Namen, die Erfahrung jedes Jobs für alle fünf Gruppenmitglieder, Jobpunkte sowie Geld und Gegenstände des Risslabyrinths
-
-Dragon Treasure
-= Drachenschatz
-
-Void Treasure
-= Leerenschatz
-
-Manikin Material
-= Manikin-Material
-
-Job crests
-= Jobwappen
-
-Rift Labyrinth items
-= Gegenstände im Risslabyrinth
-
-Job experience
-= Joberfahrung
-
-Job points
-= Jobpunkte
-
-Jack EXP
-= Jack: EP
-
-Ash EXP
-= Ash: EP
-
-Jed EXP
-= Jed: EP
-
-Neon EXP
-= Neon: EP
-
-Sophia EXP
-= Sophia: EP
-
-slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills.
-= slot_01.sav und die anderen Spielstände in Dokumente\My Games\Secret of Mana. Geld, Gruppe, Gegenstände sowie Waffen- und Magiefertigkeiten.
-
-Game screen: money, each hero's experience, HP and MP, the healing items, and the weapon and magic skills
-= Spielansicht: Geld, Erfahrung, HP und MP jedes Helden, die Heilgegenstände sowie Waffen- und Magiefertigkeiten
-
-Weapon skills (100 per level)
-= Waffenfertigkeiten (100 pro Stufe)
-
-Magic (100 per level)
-= Magie (100 pro Stufe)
-
-Royal Jam
-= Königsgelee
-
-Faerie Walnut
-= Feennuss
-
-Medical Herb
-= Heilkraut
-
-Cup of Wishes
-= Kelch der Wünsche
-
-Randi
-= Randi
-
-Primm
-= Primm
-
-Popoi
-= Popoi
-
-SVDATnnn.SAV. Mira, sepith, the levels of the characters and the items.
-= SVDATnnn.SAV. Mira, Sepith, die Level der Charaktere und die Gegenstände.
-
-SVDATnnn.SAV or Auto*.sav. Mira, sepith, the levels of the characters and the items.
-= SVDATnnn.SAV oder Auto*.sav. Mira, Sepith, die Level der Charaktere und die Gegenstände.
-
-Sets the ingredients you carry to 99, the most the game holds.
-= Setzt Ihre Zutaten auf 99, das Maximum des Spiels.
-
-saveNNN.dat. The money, sepith and items of the party you are playing.
-= saveNNN.dat. Geld, Sepith und Gegenstände der Gruppe, die Sie gerade spielen.
-
-Game screen: mira, sepith and every item by name. You can add items you don't have
-= Spielansicht: Mira, Sepith und alle Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
-
-Saved Games\\FALCOM, in the game's own folder
-= Saved Games\FALCOM, im Ordner des Spiels
-
-SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items.
-= SAVE.BIN aus AppData\Local\FF4A (die 3D-Fassung für PC). Darin liegen die Spielstände aller Geschichten. Wählen Sie einen aus, um Gil, Gruppe und Gegenstände zu bearbeiten.
-
-Game screen: gil, each party member's experience, max HP, max MP and attributes, and every item by name, including ones you don't have, for each save of every tale
-= Spielansicht: Gil, Erfahrung, max. HP, max. MP und Attribute jedes Gruppenmitglieds und alle Gegenstände mit Namen, auch solche, die Sie nicht haben, für jeden Spielstand jeder Geschichte
-
-Set a number for an item you don't have to add it. Items for the story and tails for trading show once you have them.
-= Geben Sie bei einem fehlenden Gegenstand eine Anzahl ein, um ihn hinzuzufügen. Gegenstände der Geschichte und Schwänze zum Tauschen erscheinen, sobald Sie sie haben.
-
-Saves in the file
-= Spielstände in der Datei
-
-SAVE.BIN from AppData\\Local\\FF3_Win32 (the 3D version on PC). It holds the three saves and the quicksave; pick one to edit its gil, party, jobs and items.
-= SAVE.BIN aus AppData\Local\FF3_Win32 (die 3D-Fassung für PC). Darin liegen die drei Spielstände und der Schnellspeicherstand. Wählen Sie einen aus, um Gil, Gruppe, Jobs und Gegenstände zu bearbeiten.
-
-Game screen: gil, each party member's experience, HP and job levels, and every item, weapon, piece of armor and spell by name, including ones you don't have, for each save
-= Spielansicht: Gil, Erfahrung, HP und Jobstufen jedes Gruppenmitglieds sowie alle Gegenstände, Waffen, Rüstungsteile und Zauber mit Namen, auch solche, die Sie nicht haben, für jeden Spielstand
-
-Levels follow the experience after the next battle.
-= Die Stufen richten sich nach dem nächsten Kampf nach der Erfahrung.
-
-Job levels
-= Jobstufen
-
-Set a number for an item you don't have to add it.
-= Geben Sie bei einem fehlenden Gegenstand eine Anzahl ein, um ihn hinzuzufügen.
-
-Analyze every enemy met
-= Alle getroffenen Gegner analysieren
-
-Marks the enemies you have fought as analyzed, so their weaknesses show.
-= Markiert die Gegner, gegen die Sie gekämpft haben, als analysiert, sodass ihre Schwächen angezeigt werden.
-
-root.json from Documents\\My Games\\FANTASIAN Neo Dimension\\Steam. One save slot is open at a time. Close the game first.
-= root.json aus Dokumente\My Games\FANTASIAN Neo Dimension\Steam. Es ist immer ein Speicherplatz geöffnet. Schließen Sie zuerst das Spiel.
-
-Game screen: money, each party member's experience, skill points, HP and MP, the count of every item, and adding items you don't have. One save slot is open at a time and the others are left as they were
-= Spielansicht: Geld, Erfahrung, Fertigkeitspunkte, HP und MP jedes Gruppenmitglieds, die Anzahl jedes Gegenstands und das Hinzufügen fehlender Gegenstände. Es ist immer ein Speicherplatz geöffnet, die anderen bleiben unverändert
-
-Items go by the names the game uses inside. Special gear, box keys, materials and growth map items show once you have found them.
-= Gegenstände heißen hier so, wie das Spiel sie intern nennt. Besondere Ausrüstung, Truhenschlüssel, Materialien und Gegenstände für die Wachstumskarte erscheinen, sobald Sie sie gefunden haben.
-
-Building blocks
-= Bausteine
-
-Extra hit points
-= Zusätzliche Lebenspunkte
-
-Food and medicine
-= Essen und Medizin
-
-Furniture
-= Möbel
-
-Seeds and plants
-= Samen und Pflanzen
-
-Mini medals handed in
-= Abgegebene Mini-Medaillen
-
-Materials that never run out
-= Materialien, die nie ausgehen
-
-Make all of them endless
-= Alle unerschöpflich machen
-
-The game gives these for a completed island list. Materials you haven't found yet aren't listed.
-= Das Spiel vergibt sie für eine vollständige Insel-Liste. Noch nicht gefundene Materialien stehen nicht in der Liste.
-
-Sets every material in your bag to 999, a full slot. Story items are left alone.
-= Setzt jedes Material in Ihrer Tasche auf 999, einen vollen Platz. Gegenstände der Geschichte bleiben unverändert.
-
-Set a number for an item you don't have to add it to a free slot of the bag. A second slot of the same item, or the same item in another colour, has a number behind its name.
-= Geben Sie bei einem fehlenden Gegenstand eine Anzahl ein, um ihn in einen freien Platz der Tasche zu legen. Ein zweiter Platz mit demselben Gegenstand oder derselbe in anderer Farbe hat eine Nummer hinter dem Namen.
-
-CMNDAT.BIN from the folder of a save slot (B00, B01 or B02). The builder, mini medals, equipment and items. Buildings are in other files and don't open here.
-= CMNDAT.BIN aus dem Ordner eines Speicherplatzes (B00, B01 oder B02). Bauer, Mini-Medaillen, Ausrüstung und Gegenstände. Bauwerke liegen in anderen Dateien und lassen sich hier nicht öffnen.
-
-Game screen: the builder's level, experience and stats, mini medals, equipment, and the items of the bag and pockets by name. Items can be added, and materials can be set to never run out
-= Spielansicht: Stufe, Erfahrung und Werte des Bauers, Mini-Medaillen, Ausrüstung und die Gegenstände von Tasche und Schnellleiste mit Namen. Gegenstände lassen sich hinzufügen, und Materialien können unerschöpflich werden
-
-saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
-= saveNNN.dat aus Saved Games\Falcom\ed8. Mira, Sepith, Gegenstände sowie Level, Erfahrung, HP, EP, CP und Werte jedes Mitglieds.
-
-saveNNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing.
-= saveNNN.dat. Mira, Sepith, die Level der Charaktere und die Gegenstände der Gruppe, die Sie gerade spielen.
-
-saveNNN.dat or autosaveNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing.
-= saveNNN.dat oder autosaveNN.dat. Mira, Sepith, die Level der Charaktere und die Gegenstände der Gruppe, die Sie gerade spielen.
-
-Close the game first. The save has no checksum.
-= Spiel zuerst schließen. Der Spielstand hat keine Prüfsumme.
-
-Sets the U-Materials and ingredients you carry to the most the game holds. Zemurian Ore is left alone, because the story hands it out.
-= Setzt Ihre U-Materialien und Zutaten auf das Maximum des Spiels. Zemurian Ore bleibt unverändert, weil es zur Handlung gehört.
-
-Game screen: Mira, sepith, the levels of the characters and items by name. You can add items you don't have
-= Spielansicht: Mira, Sepith, die Level der Charaktere und Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
-
-Game screen: Mira, sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and items by name. You can add items you don't have
-= Spielansicht: Mira, Sepith, Level, Erfahrung, HP, EP, CP und neun Werte jedes Mitglieds der Klasse VII sowie Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
-
-saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
-= saveNNN.dat aus Saved Games\Falcom\ed8. Mira, Sepith, Gegenstände sowie Level, Erfahrung, HP, EP, CP und Werte jedes Mitglieds.
-
-savedata.dat or NNN_save.bin. The party, bonds, sepith and items.
-= savedata.dat oder NNN_save.bin. Gruppe, Bindungen, Sepith und Gegenstände.
-
-Detective points (DP)
-= Ermittlerpunkte (DP)
-
-Arts strength
-= Arts-Stärke
-
-Arts defence
-= Arts-Verteidigung
-
-Sets the U-Materials, ores, cloths and ingredients you carry to 99, the most the game holds.
-= Setzt Ihre U-Materialien, Erze, Stoffe und Zutaten auf 99. Mehr fasst das Spiel nicht.
-
-Game screen: mira, DP, medals, sepith, difficulty, bonds, each character's level, HP, EP, CP and stats, and the bag with every item by name. You can add items you don't have
-= Spielansicht: Mira, DP, Medaillen, Sepith, Schwierigkeit, Bindungen, Stufe, HP, EP, CP und Werte jeder Figur und die Tasche mit jedem Gegenstand beim Namen. Sie können Gegenstände hinzufügen, die Sie nicht haben
 
 Art manuals
 = Technik-Handbücher
@@ -47954,945 +47544,6 @@ Game screen: each player character's experience, vitality, attributes, abilities
 Close the emulator first.
 = Schließe zuerst den Emulator.
 
-Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
-= Schließe zuerst das Spiel oder den Emulator. Angehakte Monde müssen noch in die Odyssey geladen werden. Monde, die die Geschichte eines Landes voranbringen, bleiben dem Spiel überlassen. Namen erscheinen auf Englisch.
-
-File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
-= File1.bin bis File5.bin aus dem Switch-Spiel: Münzen, Monde nach Land, Outfits, Mützen, Souvenirs und Sticker.
-
-Moons collected
-= Gesammelte Monde
-
-Power Moons
-= Monde
-
-Life-Up Heart
-= Extraherz
-
-Assist Mode
-= Hilfemodus
-
-Coins collected in all
-= Insgesamt gesammelte Münzen
-
-Jump-Rope Challenge
-= Seilspringen
-
-Beach Volleyball
-= Beachvolleyball
-
-Souvenirs
-= Souvenirs
-
-there is no free slot left
-= es ist kein Platz mehr frei
-
-Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
-= Spielbildschirm: Münzen, Extraherz, Hilfemodus, zwei Minispielrekorde, jeder Mond nach Land sowie Marios Outfits, Mützen, Souvenirs und Sticker
-
-File1.bin to File5.bin (title id 0100000000010000)
-= File1.bin bis File5.bin (Titel-ID 0100000000010000)
-
-Banana Juice
-= Bananensaft
-
-Big Switch
-= Großer Schalter
-
-Blue Balloon
-= Blauer Ballon
-
-Close the game or emulator first.
-= Schließe zuerst das Spiel oder den Emulator.
-
-Close the game or emulator first. Abilities you add early can open areas out of order, so keep a copy of the save.
-= Schließe zuerst das Spiel oder den Emulator. Zu früh hinzugefügte Fähigkeiten können Gebiete in falscher Reihenfolge öffnen, also behalte eine Kopie des Spielstands.
-
-Close the game or emulator first. Hidden Waddle Dees and missions can be changed in stages you have cleared. Names show in English.
-= Schließe zuerst das Spiel oder den Emulator. Versteckte Waddle Dees und Missionen lassen sich in geschafften Levels ändern. Namen erscheinen auf Englisch.
-
-Close the game or emulator first. Names show in English.
-= Schließe zuerst das Spiel oder den Emulator. Namen erscheinen auf Englisch.
-
-Copy Abilities
-= Kopierfähigkeiten
-
-Cranky Kong Barrel
-= Cranky-Kong-Fass
-
-Crash Guard
-= Crashschutz
-
-Diddy Kong Barrel
-= Diddy-Kong-Fass
-
-Dixie Kong Barrel
-= Dixie-Kong-Fass
-
-Dream Friends
-= Traumfreunde
-
-Drifts
-= Drifts
-
-Figures
-= Figuren
-
-Flower Coins
-= Blumenmünzen
-
-Game screen: Banana Coins, balloons and the items from Funky's shop
-= Spielansicht: Bananenmünzen, Ballons und die Gegenstände aus Funkys Laden
-
-Game screen: Star Coins, Rare Stones, Waddle Dees, cleared stages, Copy Abilities and figures
-= Spielansicht: Sternmünzen, seltene Steine, Waddle Dees, geschaffte Levels, Kopierfähigkeiten und Figuren
-
-Game screen: coins, Flower Coins and the lives of all four players
-= Spielansicht: Münzen, Blumenmünzen und die Leben aller vier Spieler
-
-Game screen: energy, missiles and Power Bombs with their maximums, suits, beams, missiles and every other ability, and play time
-= Spielansicht: Energie, Raketen und Superbomben samt Höchstwerten, Anzüge, Strahlen, Raketen und alle weiteren Fähigkeiten sowie die Spielzeit
-
-Game screen: for each file the lives, Point Stars, stages with their Big Switches, and Dream Friends
-= Spielansicht: für jede Datei die Leben, Punktesterne, Levels mit ihren großen Schaltern und Traumfreunde
-
-Game screen: total coins, drifts, jump boosts and turbos
-= Spielansicht: gesammelte Münzen, Drifts, Sprungturbos und Turbos
-
-Green Balloon
-= Grüner Ballon
-
-Heart Boost
-= Extraherz
-
-Hidden Waddle Dees
-= Versteckte Waddle Dees
-
-Jump Boosts
-= Sprungturbos
-
-Maximum Power Bombs
-= Maximale Superbomben
-
-Maximum missiles
-= Maximale Raketen
-
-Mini-Turbos
-= Miniturbos
-
-Missions done
-= Erledigte Missionen
-
-Player 3
-= Spieler 3
-
-Player 4
-= Spieler 4
-
-Point Stars
-= Punktesterne
-
-Power Bombs
-= Superbomben
-
-Rare Stones
-= Seltene Steine
-
-Rare piece
-= Seltenes Teil
-
-Red Balloon
-= Roter Ballon
-
-Samus
-= Samus
-
-Squawks
-= Squawks
-
-Star Coins
-= Sternmünzen
-
-Super Mini-Turbos
-= Super-Miniturbos
-
-Ultra Mini-Turbos
-= Ultra-Miniturbos
-
-common.bmssv in a profile folder (title id 010093801237C000)
-= common.bmssv in einem Profilordner (Titel-ID 010093801237C000)
-
-common.bmssv in a profile folder: energy, missiles, Power Bombs, suits, beams and abilities.
-= common.bmssv in einem Profilordner: Energie, Raketen, Superbomben, Anzüge, Strahlen und Fähigkeiten.
-
-file0, file1 or file2 (title id 01004D300C5AE000)
-= file0, file1 oder file2 (Titel-ID 01004D300C5AE000)
-
-file0, file1 or file2 from the Switch game: Star Coins, Rare Stones, Waddle Dees, Copy Abilities and figures.
-= file0, file1 oder file2 aus dem Switch-Spiel: Sternmünzen, seltene Steine, Waddle Dees, Kopierfähigkeiten und Figuren.
-
-game_data.sav (title id 010015100B514000)
-= game_data.sav (Titel-ID 010015100B514000)
-
-game_data.sav from the Switch game: coins, Flower Coins and every player's lives.
-= game_data.sav aus dem Switch-Spiel: Münzen, Blumenmünzen und die Leben aller Spieler.
-
-save.bin (title id 0100C1F0051B6000)
-= save.bin (Titel-ID 0100C1F0051B6000)
-
-save.bin from the Switch game: Banana Coins, balloons and the items from Funky's shop.
-= save.bin aus dem Switch-Spiel: Bananenmünzen, Ballons und die Gegenstände aus Funkys Laden.
-
-savedata.dat (title id 01007E3006DDA000)
-= savedata.dat (Titel-ID 01007E3006DDA000)
-
-savedata.dat from the Switch game: lives, Point Stars, stages and Dream Friends in each of the three files.
-= savedata.dat aus dem Switch-Spiel: Leben, Punktesterne, Levels und Traumfreunde in jeder der drei Dateien.
-
-userdata.dat (title id 0100152000022000)
-= userdata.dat (Titel-ID 0100152000022000)
-
-userdata.dat from the Switch game: total coins, drifts and turbos.
-= userdata.dat aus dem Switch-Spiel: gesammelte Münzen, Drifts und Turbos.
-
-Choose the talisman's second skill before its points
-= Wähle zuerst die zweite Fertigkeit des Talismans, dann ihre Punkte
-
-Fills the first stack of each crafting material in the item box to 99, the most one slot holds, for the hunter you played last. Materials you have none of are left alone.
-= Füllt den ersten Stapel jedes Materials in der Gegenstandskiste des zuletzt gespielten Jägers auf 99, mehr fasst ein Platz nicht. Materialien, die du nicht hast, bleiben unberührt.
-
-Forte
-= Talent
-
-G Rank points
-= G-Rang-Punkte
-
-Game screen: for every hunter the Hunter Rank, zenny, Wycademy and village points, play time, the item box by name with a Max crafting materials button, talismans with only the skills and points the game can give, and Palico levels
-= Spielansicht: für jeden Jäger Jägerrang, Zenny, Forscher- und Dorfpunkte, Spielzeit, die Gegenstandskiste mit Namen und einem Knopf für maximale Materialien, Talismane mit nur den Fertigkeiten und Punkten, die das Spiel vergeben kann, und Palico-Stufen
-
-Palicoes
-= Palicos
-
-Points 1
-= Punkte 1
-
-Points 2
-= Punkte 2
-
-The two skills of a talisman must differ
-= Die beiden Fertigkeiten eines Talismans müssen verschieden sein
-
-Village points
-= Dorfpunkte
-
-Wycademy points
-= Forscherpunkte
-
-system (title id 0100770008DD8000)
-= system (Titel-ID 0100770008DD8000)
-
-system from the Switch game: zenny, Hunter Rank, points, the item box, talismans and Palicoes of every hunter.
-= system aus dem Switch-Spiel: Zenny, Jägerrang, Punkte, Gegenstandskiste, Talismane und Palicos jedes Jägers.
-
-{0} takes {1} to {2} points on this talisman
-= {0} erlaubt auf diesem Talisman {1} bis {2} Punkte
-
-A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.
-= Eine .sav-, .dsv- oder .duc-Datei. Jeder benutzte Platz hat ein eigenes Feld und eine eigene Spalte in den Listen.
-
-An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.
-= Die .sav-Datei eines Emulators. Jeder benutzte Platz hat ein eigenes Feld und eine eigene Spalte in den Listen.
-
-Abilities and warps
-= Fähigkeiten und Teleporter
-
-Arm Left
-= Linker Arm
-
-Arm Right
-= Rechter Arm
-
-Back
-= Rücken
-
-Books, relics and whips
-= Bücher, Relikte und Peitschen
-
-Bullet Soul
-= Kugelseele
-
-Cards, magic items and warps
-= Karten, magische Gegenstände und Teleporter
-
-Charlotte
-= Charlotte
-
-DSS Action
-= DSS-Aktion
-
-DSS Attribute
-= DSS-Attribut
-
-Enchant Soul
-= Verzauberungsseele
-
-Enchanted Soul
-= Verzauberte Seele
-
-Europe
-= Europa
-
-Game screen: Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, with the level, stats, gold, equipment, items, souls, cards and relics of every slot in each region
-= Spielansicht: Circle of the Moon, Harmony of Dissonance und Aria of Sorrow mit Stufe, Werten, Gold, Ausrüstung, Gegenständen, Seelen, Karten und Relikten jedes Platzes in jeder Region
-
-Game screen: Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, with the level, gold, equipment, items, souls, skills, glyphs and relics of every slot in each region
-= Spielansicht: Dawn of Sorrow, Portrait of Ruin und Order of Ecclesia mit Stufe, Gold, Ausrüstung, Gegenständen, Seelen, Fertigkeiten, Glyphen und Relikten jedes Platzes in jeder Region
-
-Game screen: the level, gold, equipment, items, abilities and unlocks of every save slot
-= Spielansicht: Stufe, Gold, Ausrüstung, Gegenstände, Fähigkeiten und Freischaltungen jedes Speicherplatzes
-
-Glyph Union
-= Glyphenvereinigung
-
-Glyphs and relics
-= Glyphen und Relikte
-
-Guardian Soul
-= Wächterseele
-
-Japan
-= Japan
-
-Jonathan
-= Jonathan
-
-Korea
-= Korea
-
-Max Hearts
-= Max. Herzen
-
-Skills and relics
-= Fertigkeiten und Relikte
-
-Sub
-= Nebenhand
-
-The PC save of the collection. Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, each with its slots for every region you have played.
-= Der PC-Spielstand der Sammlung. Circle of the Moon, Harmony of Dissonance und Aria of Sorrow, jeweils mit den Plätzen jeder gespielten Region.
-
-The PC save of the collection. Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, each with its slots for every region you have played.
-= Der PC-Spielstand der Sammlung. Dawn of Sorrow, Portrait of Ruin und Order of Ecclesia, jeweils mit den Plätzen jeder gespielten Region.
-
-The emulator's save folder: melonDS keeps <ROM name>.sav next to the ROM, DeSmuME keeps <ROM name>.dsv in its Battery folder
-= Der Speicherordner des Emulators: melonDS legt <ROM name>.sav neben der ROM ab, DeSmuME <ROM name>.dsv im Ordner Battery
-
-USA
-= USA
-
-Whip
-= Peitsche
-
-the collection's save file (about 1.6 MB)
-= die Speicherdatei der Sammlung (etwa 1,6 MB)
-
-the collection's save file (about 4.6 MB)
-= die Speicherdatei der Sammlung (etwa 4,6 MB)
-
-A .gci file from Dolphin or a memory card. Funds, bonus experience, characters, equipment and the convoy of each slot.
-= Eine .gci-Datei aus Dolphin oder von einer Memory Card. Geld, Bonuserfahrung, Charaktere, Ausrüstung und Tross jedes Speicherplatzes.
-
-An emulator's .sav file. Funds, characters, equipment and Merlinus's stock of each slot in use.
-= Die .sav-Datei eines Emulators. Geld, Charaktere, Ausrüstung und Merlinus' Vorrat jedes belegten Speicherplatzes.
-
-Merlinus's stock
-= Merlinus' Vorrat
-
-Accessory effect
-= Accessoire-Effekt
-
-Body effect
-= Rüstungseffekt
-
-Feet effect
-= Schuheffekt
-
-Weapon effect
-= Waffeneffekt
-
-Effect
-= Effekt
-
-Chocobos
-= Chocobos
-
-Color
-= Farbe
-
-Fixed level-ups
-= Feste Stufenaufstiege
-
-GP
-= GP
-
-Limit breaks
-= Limits
-
-Max speed
-= Höchstgeschwindigkeit
-
-Max sprint speed
-= Höchste Sprintgeschwindigkeit
-
-Sprint speed
-= Sprintgeschwindigkeit
-
-Stable {0}
-= Stall {0}
-
-Party equipment
-= Ausrüstung der Gruppe
-
-Party skills
-= Fertigkeiten der Gruppe
-
-Persona 3 and Persona 3 FES from a PlayStation 2 memory card. The Journey and The Answer both open.
-= Persona 3 und Persona 3 FES von einer PlayStation-2-Memory-Card. The Journey und The Answer lassen sich beide öffnen.
-
-Persona skills
-= Persona-Fertigkeiten
-
-Reversed
-= Umgekehrt
-
-Stat gains
-= Wertezuwachs
-
-This file has a suspended chapter, which keeps its own copy. Start the chapter again to see what you changed.
-= Diese Datei enthält ein unterbrochenes Kapitel mit eigener Kopie. Starte das Kapitel neu, um deine Änderungen zu sehen.
-
-Up to 99 of each. Give something a count to put it in the bag.
-= Je bis zu 99. Gib einem Gegenstand eine Anzahl, um ihn in die Tasche zu legen.
-
-Weapon experience
-= Waffenerfahrung
-
-Game screen: for each used slot the funds, bonus experience, every character's level, stat gains, weapon experience and equipment, and the convoy
-= Spielansicht: für jeden belegten Speicherplatz Geld, Bonuserfahrung, Stufe, Wertezuwachs, Waffenerfahrung und Ausrüstung jedes Charakters sowie der Tross
-
-Game screen: for each used slot the funds, every unit's level, experience, stats, weapon experience and equipment, and Merlinus's stock
-= Spielansicht: für jeden belegten Speicherplatz Geld, Stufe, Erfahrung, Werte, Waffenerfahrung und Ausrüstung jeder Einheit sowie Merlinus' Vorrat
-
-Game screen: gil, GP and play time, every character's level, stats, equipment, materia and limit breaks, items, materia and the chocobo stables
-= Spielansicht: Gil, GP und Spielzeit, Stufe, Werte, Ausrüstung, Materia und Limits jedes Charakters, Gegenstände, Materia und die Chocobo-Ställe
-
-Game screen: gil, records, every item by name, and each character's level, experience, HP, MP, stats and ability AP
-= Spielansicht: Gil, Rekorde, jeder Gegenstand mit Namen sowie Stufe, Erfahrung, HP, MP, Werte und Fähigkeits-AP jedes Charakters
-
-Game screen: yen, level, social stats, Social Links, the party, Personas with their skills, items and equipment; Persona 3 FES and The Answer too
-= Spielansicht: Yen, Stufe, soziale Werte, Social Links, die Gruppe, Personas mit ihren Fertigkeiten, Gegenstände und Ausrüstung, auch für Persona 3 FES und The Answer
-
-Weapon 1
-= Waffe 1
-
-Weapon 2
-= Waffe 2
-
-Weapon 3
-= Waffe 3
-
-Weapon 4
-= Waffe 4
-
-Weapon 1 uses
-= Waffe 1: Nutzungen
-
-Weapon 2 uses
-= Waffe 2: Nutzungen
-
-Weapon 3 uses
-= Waffe 3: Nutzungen
-
-Weapon 4 uses
-= Waffe 4: Nutzungen
-
-Item 1 uses
-= Gegenstand 1: Nutzungen
-
-Item 2 uses
-= Gegenstand 2: Nutzungen
-
-Item 3 uses
-= Gegenstand 3: Nutzungen
-
-Item 4 uses
-= Gegenstand 4: Nutzungen
-
-Item 5 uses
-= Gegenstand 5: Nutzungen
-
-Anima
-= Anima
-
-Main character
-= Hauptfigur
-
-A decrypted PS4 save, or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Close the game first, and keep an edited save off a PlayStation Network profile you play online with.
-= Ein entschlüsselter PS4-Spielstand oder ein shadPS4-Spielstand aus shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echos, Attribute, Waffenstufen, Gegenstände und Materialien. Schließe zuerst das Spiel und nutze einen bearbeiteten Spielstand nicht mit einem PlayStation-Network-Profil, mit dem du online spielst.
-
-An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.
-= Eine .sav-Datei eines Emulators. Münzen, Punkte, COs, Karten, Kampagnenränge und War-Room-Rekorde des neuesten Spielstands.
-
-Game screen: coins, points, COs, maps, campaign ranks and War Room records of the newest save
-= Spielbildschirm: Münzen, Punkte, COs, Karten, Kampagnenränge und War-Room-Rekorde des neuesten Spielstands
-
-Game screen: blood echoes, insight, level, attributes, weapon levels, and items and materials to add or change in your inventory and storage. Opens a decrypted PS4 save or a shadPS4 save. Editing a save on a PlayStation Network profile you play online with can get the account banned
-= Spielbildschirm: Blutechos, Einsicht, Level, Attribute, Waffenstufen sowie Gegenstände und Materialien, die du in Inventar und Lager hinzufügen oder ändern kannst. Öffnet einen entschlüsselten PS4-Spielstand oder einen shadPS4-Spielstand. Das Bearbeiten eines Spielstands in einem PlayStation-Network-Profil, mit dem du online spielst, kann zur Sperrung des Kontos führen
-
-Advance Campaign
-= Advance-Kampagne
-
-Advance Campaign ranks
-= Ränge der Advance-Kampagne
-
-Campaign ranks
-= Kampagnenränge
-
-CO
-= CO
-
-Maps
-= Karten
-
-War Room records
-= War-Room-Rekorde
-
-Kept in
-= Aufbewahrt in
-
-Stored items
-= Eingelagerte Gegenstände
-
-Stored materials
-= Eingelagerte Materialien
-
-A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.
-= Eine entschlüsselte system_data.bin der Switch. Kämpfer, Gold, Tickets, Hämmer, Snacks, SP und Gegenstände der Geistertafel.
-
-Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
-= Spielbildschirm: Kämpfer, Gold, Tickets, Hämmer, Snacks, SP und Gegenstände der Geistertafel
-
-A GameCube memory card save (.gci). An amount of 65535 never runs out.
-= Ein GameCube-Speicherkartenstand (.gci). Eine Menge von 65535 geht nie aus.
-
-A GameCube memory card save (.gci). An item set to 0 leaves the bag, and any other item can be added.
-= Ein GameCube-Speicherkartenstand (.gci). Ein Gegenstand mit 0 verschwindet aus dem Beutel, und jeder andere lässt sich hinzufügen.
-
-Abirik Chams given
-= Abirik-Chams gegeben
-
-Aika
-= Aika
-
-Amy
-= Amy
-
-An emulator's save file.
-= Ein Emulator-Speicherstand.
-
-An emulator's save file. Every slot in use has its own column.
-= Ein Emulator-Speicherstand. Jeder benutzte Platz hat eine eigene Spalte.
-
-An emulator's save file. Every slot in use has its own panel, and its own column in the lists.
-= Ein Emulator-Speicherstand. Jeder benutzte Platz hat ein eigenes Feld und eine eigene Spalte in den Listen.
-
-Bear Coins
-= Bärenmünzen
-
-Billy: health
-= Billy: Gesundheit
-
-Billy: outfit
-= Billy: Kleidung
-
-Bonus Coins
-= Bonusmünzen
-
-Bonus rooms
-= Bonusräume
-
-Cannon 1
-= Kanone 1
-
-Cannon 2
-= Kanone 2
-
-Cannon 3
-= Kanone 3
-
-Cannon 4
-= Kanone 4
-
-Cannon 5
-= Kanone 5
-
-Chams given
-= Gegebene Chams
-
-Chao
-= Chao
-
-Chao garden rings
-= Ringe für den Chao-Garten
-
-Chaos Angel
-= Chaos Angel
-
-Chaos Emeralds
-= Chaos Emeralds
-
-Checkpoint course
-= Kurs des Kontrollpunkts
-
-Cleared levels
-= Geschaffte Level
-
-Cupil's form
-= Cupils Form
-
-Current course
-= Aktueller Kurs
-
-Cyber Track
-= Cyber Track
-
-DK Coins
-= DK-Münzen
-
-Drachma
-= Drachma
-
-Enrique
-= Enrique
-
-Fina
-= Fina
-
-Final boss defeated
-= Endgegner besiegt
-
-Final boss seen
-= Endgegner getroffen
-
-Flagman D.D high score
-= Flagman-D.D-Highscore
-
-Game screen: DK Coins, Bear Coins and Bonus Coins for every slot
-= Spielbildschirm: DK-, Bären- und Bonusmünzen für jeden Platz
-
-Game screen: Kremkoins, bonus rooms and Hero's Coins for every slot, with the completion rate counted again
-= Spielbildschirm: Kremkoins, Bonusräume und Heldenmünzen für jeden Platz, der Fortschritt wird neu gezählt
-
-Game screen: cleared acts and medals, Chao, special keys, unlocks and versus records
-= Spielbildschirm: geschaffte Akte und Medaillen, Chao, Spezialschlüssel, Freischaltungen und Versus-Rekorde
-
-Game screen: coins, power-ups, all 100 treasures and the musical coins
-= Spielbildschirm: Münzen, Power-ups, alle 100 Schätze und die Musikmünzen
-
-Game screen: each character's zone, the Chaos Emeralds, versus records and Chao garden rings
-= Spielbildschirm: die Zone jeder Figur, die Chaos Emeralds, Versus-Rekorde und Ringe für den Chao-Garten
-
-Game screen: every door, switch and cleared level of all three slots
-= Spielbildschirm: jede Tür, jeder Schalter und jedes geschaffte Level aller drei Plätze
-
-Game screen: finished levels, bonus rooms and the place on the map for every slot and player, with the completion rate counted again
-= Spielbildschirm: geschaffte Level, Bonusräume und der Ort auf der Karte für jeden Platz und Spieler, der Fortschritt wird neu gezählt
-
-Game screen: gold, all six characters with their stats, spells, super moves and equipment, the ship, the crew, discoveries, and every item, weapon and ship part you carry
-= Spielbildschirm: Gold, alle sechs Figuren mit Werten, Zaubern, Spezialattacken und Ausrüstung, das Schiff, die Crew, Entdeckungen und jeder Gegenstand, jede Waffe und jedes Schiffsteil im Besitz
-
-Game screen: health, outfits, items and ammo of both characters, difficulty, unlocked extras, maps and files
-= Spielbildschirm: Gesundheit, Kleidung, Gegenstände und Munition beider Figuren, Schwierigkeit, freigeschaltete Extras, Karten und Akten
-
-Game screen: health, rupees, items and their levels, key items, instruments, dungeon items and photos of every save slot, in the original and DX
-= Spielbildschirm: Energie, Rubine, Gegenstände und ihre Stufen, wichtige Gegenstände, Instrumente, Dungeon-Gegenstände und Fotos jedes Platzes, im Original und in DX
-
-Game screen: lives, hearts, hats, courses and treasures of all three slots
-= Spielbildschirm: Leben, Herzen, Hüte, Kurse und Schätze aller drei Plätze
-
-Game screen: money, medals, minigame scores, difficulty, and the jewel pieces, CDs and Keyzers of both slots
-= Spielbildschirm: Geld, Medaillen, Minispielrekorde, Schwierigkeit sowie Juwelenteile, CDs und Keyzer beider Plätze
-
-Game screen: stage coins, opened and cleared levels, treasures and picture panels
-= Spielbildschirm: Levelmünzen, offene und geschaffte Level, Schätze und Bildteile
-
-Game screen: unlocked characters and modes, each character's Chaos Emeralds, versus records and Chao garden rings
-= Spielbildschirm: freigeschaltete Figuren und Modi, die Chaos Emeralds jeder Figur, Versus-Rekorde und Ringe für den Chao-Garten
-
-Gilder
-= Gilder
-
-Hero's Coins
-= Heldenmünzen
-
-Knuckles
-= Knuckles
-
-Kremkoins
-= Kremkoins
-
-Musical coins
-= Musikmünzen
-
-Newest power-up
-= Neuestes Power-up
-
-Ocean Base
-= Ocean Base
-
-Photos
-= Fotos
-
-Picture panels
-= Bildteile
-
-Power-up
-= Power-up
-
-Rebecca: health
-= Rebecca: Gesundheit
-
-Rebecca: outfit
-= Rebecca: Kleidung
-
-Recruited
-= Angeheuert
-
-Rewards
-= Belohnungen
-
-Route 99
-= Route 99
-
-Ship accessories
-= Schiffszubehör
-
-Ship items
-= Schiffsgegenstände
-
-Ship weapons
-= Schiffswaffen
-
-Slot 1: Player 2
-= Platz 1: Spieler 2
-
-Slot 2: Player 2
-= Platz 2: Spieler 2
-
-Slot 3: Player 2
-= Platz 3: Spieler 2
-
-Sonic
-= Sonic
-
-Special keys
-= Spezialschlüssel
-
-Stage coins
-= Levelmünzen
-
-Sunset Hill
-= Sunset Hill
-
-Super Hard Mode
-= Super-Schwer-Modus
-
-Super moves
-= Spezialattacken
-
-Tails
-= Tails
-
-The Wario Hop
-= The Wario Hop
-
-The emulator's save folder: Mesen keeps <ROM name>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
-= Der Speicherordner des Emulators: Mesen legt <ROM-Name>.sav in Saves\\ ab, FCEUX in sav\\, RetroArch in saves\\
-
-Thefts
-= Diebstähle
-
-Time Attack enabled
-= Time Attack freigeschaltet
-
-Total draws
-= Unentschieden gesamt
-
-Total losses
-= Niederlagen gesamt
-
-Total wins
-= Siege gesamt
-
-Toy Kingdom
-= Toy Kingdom
-
-Twinkle Snow
-= Twinkle Snow
-
-Unlocked levels
-= Offene Level
-
-VS records
-= Versus-Rekorde
-
-Value of fish caught
-= Wert der gefangenen Fische
-
-Vyse
-= Vyse
-
-Wario's Homerun Derby
-= Wario's Homerun Derby
-
-Wario's Roulette
-= Wario's Roulette
-
-Assist trophies
-= Helfertrophäen
-
-Boards
-= Spielbretter
-
-Coaster coins
-= Münzen (Achterbahn)
-
-Coaster lives
-= Leben (Achterbahn)
-
-Coin matches
-= Münzkämpfe
-
-DK
-= DK
-
-Fighters in versus matches
-= Kämpfer in Versus-Kämpfen
-
-Game screen: coins, wins on every board, Bowser Land, every mini-game and the Mini-Game Coaster
-= Spielseite: Münzen, Siege auf jedem Brett, Bowser Land, alle Minispiele und der Mini-Game Coaster
-
-Game screen: gold, the squad, every character's stats, items and spells for all three slots
-= Spielseite: Gold, die Truppe sowie Werte, Gegenstände und Zauber jeder Figur für alle drei Slots
-
-Game screen: hidden fighters and stages, 544 trophies, 699 stickers, songs, the challenge walls, coins and records
-= Spielseite: versteckte Kämpfer und Stages, 544 Trophäen, 699 Sticker, Musikstücke, die Herausforderungswände, Münzen und Rekorde
-
-Game screen: stars, coins, boards, shop items, every mini-game and Mini-Game Island
-= Spielseite: Sterne, Münzen, Spielbretter, Ladenartikel, alle Minispiele und Mini-Game Island
-
-Golden Hammers
-= Goldene Hämmer
-
-Island coins
-= Münzen (Insel)
-
-Island lives
-= Leben (Insel)
-
-Masterpieces
-= Meisterwerke
-
-Matches reset
-= Abgebrochene Kämpfe
-
-Matches watched
-= Angesehene Kämpfe
-
-Mini-Game Coaster
-= Mini-Game Coaster
-
-Mini-Game Island
-= Mini-Game Island
-
-Mini-games
-= Minispiele
-
-Modes
-= Modi
-
-Movies
-= Videos
-
-Other matches
-= Andere Kämpfe
-
-Peach
-= Peach
-
-Self-destructs
-= Selbstzerstörungen
-
-Shop items
-= Ladenartikel
-
-Stage parts
-= Stage-Teile
-
-Stars won
-= Gewonnene Sterne
-
-Stock matches
-= Leben-Kämpfe
-
-The autosv0.bin file of a Wii save, as copied off the console or out of an emulator.
-= Die Datei autosv0.bin eines Wii-Spielstands, von der Konsole oder aus einem Emulator kopiert.
-
-The battery save of the Genesis game. The squad holds up to twelve characters.
-= Der Batteriespielstand des Mega-Drive-Spiels. Die Truppe fasst bis zu zwölf Figuren.
-
-The squad has room for twelve. Send someone to the reserve first.
-= Die Truppe hat nur zwölf Plätze. Schicke zuerst jemanden in die Reserve.
-
-Time matches
-= Zeitkämpfe
-
-Times turned on
-= Einschaltungen
-
-Wario
-= Wario
-
-Yoshi
-= Yoshi
-
-Slot 1: items and magic
-= Slot 1: Gegenstände und Magie
-
-Slot 2: items and magic
-= Slot 2: Gegenstände und Magie
-
-Slot 3: items and magic
-= Slot 3: Gegenstände und Magie
-
-The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
-= Der Speicherordner des Emulators: BlastEm legt ihn in einem eigenen Ordner für das Spiel ab, Kega Fusion neben dem ROM oder in seinem Batterie-RAM-Ordner, RetroArch in saves\\
-
-This amount has to be a multiple of 10.
-= Dieser Betrag muss ein Vielfaches von 10 sein.
-
-Game screen: how many of each of the 228 cards you own, the Master Medals and the Challenge Machine
-= Spielseite: wie viele du von jeder der 228 Karten besitzt, die Meister-Orden und die Herausforderungsmaschine
-
-The save of the Game Boy Color game. Choose Continue from Diary to load the changes.
-= Der Spielstand des Game-Boy-Color-Spiels. Wähle im Spiel „Continue from Diary“, um die Änderungen zu laden.
-
-Bosses and T.T.
-= Bosse und T.T.
-
-Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
-= Spielseite: Rennen, Silbermünzen, Bosse, Pokale und Schlüssel aller drei Slots, dazu Drumstick, T.T. und Adventure Two
-
 Game screen: the hero's gold, morality, renown level, age, and the general, strength, skill and will experience left to spend
 = Spielansicht: Gold, Moral, Ruhmlevel und Alter des Helden sowie die noch nicht ausgegebene allgemeine, Stärke-, Geschicks- und Willenserfahrung
 
@@ -50446,3 +49097,1575 @@ Igor
 
 Silas
 = Silas
+
+# AMID EVIL and more
+
+A .save or .AESAVE file from the AE_Savegames folder. Health, souls and mana. Close the game first.
+= Eine .save- oder .AESAVE-Datei aus dem Ordner AE_Savegames. Gesundheit, Seelen und Mana. Spiel vorher schließen.
+Game screen: health, souls and mana
+= Spielansicht: Gesundheit, Seelen und Mana
+A .sacred2save file from the Sacred 2 folder. Gold, attributes and skills. Close the game first.
+= Eine .sacred2save-Datei aus dem Ordner Sacred 2. Gold, Attribute und Fertigkeiten. Spiel vorher schließen.
+Game screen: gold, attributes and skills
+= Spielansicht: Gold, Attribute und Fertigkeiten
+Champion
+= Champion
+Orange mana
+= Oranges Mana
+Purple mana
+= Violettes Mana
+A save from the SinglePlayer folder. Upgrade parts, health packs, grenades, mines and drones. Close the game first.
+= Ein Spielstand aus dem Ordner SinglePlayer. Upgrade-Teile, Medipacks, Granaten, Minen und Drohnen. Spiel vorher schließen.
+Game screen: upgrade parts, health packs, grenades, mines and drones
+= Spielansicht: Upgrade-Teile, Medipacks, Granaten, Minen und Drohnen
+Health packs
+= Medipacks
+Plasma grenades
+= Plasmagranaten
+Fire mines
+= Feuerminen
+Gravity mines
+= Gravitationsminen
+Stun gadgets
+= Betäubungsgeräte
+Kamikaze drones
+= Kamikaze-Drohnen
+Melee drones
+= Nahkampfdrohnen
+Ranged drones
+= Fernkampfdrohnen
+Sentries
+= Geschütztürme
+
+# Might and Magic VI and more
+
+Game screen: gold, food, skill points, attributes, resistances, skills and spells
+= Spielansicht: Gold, Nahrung, Fertigkeitspunkte, Attribute, Resistenzen, Fertigkeiten und Zauber
+A .LBA file from the SAVE folder. Kashes, zlitos, health, magic and clovers. Close the game first.
+= Eine .LBA-Datei aus dem Ordner SAVE. Kashes, Zlitos, Gesundheit, Magie und Kleeblätter. Spiel vorher schließen.
+Game screen: kashes, zlitos, health, magic and clovers
+= Spielansicht: Kashes, Zlitos, Gesundheit, Magie und Kleeblätter
+A ManualSave, AutoSave or CheckpointSave file from the SaveGames folder. Skill points, crafting resources, ammo and first aid. Close the game first.
+= Eine Datei ManualSave, AutoSave oder CheckpointSave aus dem Ordner SaveGames. Fertigkeitspunkte, Handwerksressourcen, Munition und Verbandszeug. Spiel vorher schließen.
+Game screen: skill points, crafting resources, ammo and first aid
+= Spielansicht: Fertigkeitspunkte, Handwerksressourcen, Munition und Verbandszeug
+A .sav file from the SaveGames folder. Scrip, skill points, ammo, equipment and resources. Close the game first.
+= Eine .sav-Datei aus dem Ordner SaveGames. Bezugsscheine, Fertigkeitspunkte, Munition, Ausrüstung und Ressourcen. Spiel vorher schließen.
+Game screen: scrip, skill points, ammo, equipment and resources
+= Spielansicht: Bezugsscheine, Fertigkeitspunkte, Munition, Ausrüstung und Ressourcen
+<save name>.mm6 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= <Name>.mm6 aus dem Ordner Saves des Spiels. Attribute und Resistenzen sind die Grundwerte ohne Gegenstände und Zauber. Eine Fertigkeit auf Stufe 0 ist noch nicht gelernt. Spiel vorher schließen.
+<save name>.dod from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= <Name>.dod aus dem Ordner Saves des Spiels. Attribute und Resistenzen sind die Grundwerte ohne Gegenstände und Zauber. Eine Fertigkeit auf Stufe 0 ist noch nicht gelernt. Spiel vorher schließen.
+Twinsen
+= Twinsen
+Kashes
+= Kashes
+Zlitos
+= Zlitos
+Clovers
+= Kleeblätter
+Clover boxes
+= Kleeblattkästen
+Rivers
+= Rivers
+Scrip
+= Bezugsscheine
+Free skill points
+= Freie Fertigkeitspunkte
+Reed
+= Reed
+Raises every crafting resource you have found to 20, as much as the bag holds of each before any skill.
+= Erhöht jede gefundene Handwerksressource auf 20, so viel wie die Tasche ohne Fertigkeiten von jeder fasst.
+Coil springs
+= Spiralfedern
+Casings
+= Patronenhülsen
+Gunpowder
+= Schießpulver
+Metal scrap
+= Metallschrott
+Cordite
+= Kordit
+Rags
+= Lumpen
+Pistol rounds
+= Pistolenpatronen
+Revolver rounds
+= Revolverpatronen
+Rifle rounds
+= Gewehrpatronen
+Submachine gun rounds
+= MP-Patronen
+First aid kits
+= Verbandskästen
+Antipsychotics
+= Antipsychotika
+Bricks
+= Ziegelsteine
+Small-calibre rounds
+= Kleinkaliberpatronen
+Medium-calibre rounds
+= Mittelkaliberpatronen
+Red plasma cells
+= Rote Plasmazellen
+Violet plasma cells
+= Violette Plasmazellen
+Laser-guided rockets
+= Lasergelenkte Raketen
+Heat-seeking rockets
+= Wärmesuchende Raketen
+Pipe bombs
+= Rohrbomben
+Can grenades
+= Dosengranaten
+Sticky bombs
+= Haftbomben
+Laser mines
+= Laserminen
+Sound decoys
+= Geräuschköder
+Small medkits
+= Kleine Medikits
+Large medkits
+= Große Medikits
+Adrenaline shots
+= Adrenalinspritzen
+Speed boosters
+= Tempo-Booster
+Fabric
+= Stoff
+Electrical parts
+= Elektroteile
+A save from the saves folder. Cash, skills and ammo. Close the game first.
+= Ein Spielstand aus dem Ordner saves. Geld, Fertigkeiten und Munition. Spiel vorher schließen.
+Game screen: cash, skills and ammo
+= Spielansicht: Geld, Fertigkeiten und Munition
+A save from the Save folder. Cash. Close the game first.
+= Ein Spielstand aus dem Ordner Save. Geld. Spiel vorher schließen.
+A .sav file from the game folder. Treasury, personal savings, taxes and ratings. Close the game first.
+= Eine .sav-Datei aus dem Spielordner. Stadtkasse, Privatvermögen, Steuern und Bewertungen. Spiel vorher schließen.
+Game screen: treasury, personal savings, taxes and ratings
+= Spielansicht: Stadtkasse, Privatvermögen, Steuern und Bewertungen
+Colton
+= Colton
+Quickdraw
+= Schnellziehen
+Horses lost
+= Verlorene Pferde
+Personal savings
+= Privatvermögen
+Tax rate
+= Steuersatz
+Ratings
+= Bewertungen
+Favor
+= Gunst
+Prosperity
+= Wohlstand
+Culture
+= Kultur
+Peace
+= Frieden
+City sentiment
+= Stimmung der Stadt
+City health
+= Gesundheit der Stadt
+
+# Painkiller and more
+
+Save.dat from the numbered folder of a save. Gold, health, armor and ammo. Close the game first.
+= Save.dat aus dem nummerierten Ordner eines Spielstands. Gold, Gesundheit, Rüstung und Munition. Spiel vorher schließen.
+Game screen: gold, health, armor and ammo
+= Spielansicht: Gold, Gesundheit, Rüstung und Munition
+A .sav file from the SaveGames folder. Money, relics, ammo and supplies. Close the game first.
+= Eine .sav-Datei aus dem Ordner SaveGames. Geld, Relikte, Munition und Vorräte. Spiel vorher schließen.
+Game screen: money, relics, ammo and supplies
+= Spielansicht: Geld, Relikte, Munition und Vorräte
+A .RPG file from the Characters folder. Experience, skill points, attributes and skills. Close the game first.
+= Eine .RPG-Datei aus dem Ordner Characters. Erfahrung, Fertigkeitspunkte, Attribute und Fertigkeiten. Spiel vorher schließen.
+Game screen: experience, skill points, attributes and skills
+= Spielansicht: Erfahrung, Fertigkeitspunkte, Attribute und Fertigkeiten
+A .SAV file from the Dark Sector folder. Rubles and ammo. Close the game first.
+= Eine .SAV-Datei aus dem Ordner Dark Sector. Rubel und Munition. Spiel vorher schließen.
+Game screen: rubles and ammo
+= Spielansicht: Rubel und Munition
+The file of a slot that ends in _Player.sav. Skill points, health, armor and ammo. Close the game first.
+= Die Datei eines Slots, die auf _Player.sav endet. Fertigkeitspunkte, Gesundheit, Rüstung und Munition. Spiel vorher schließen.
+Game screen: skill points, health, armor and ammo
+= Spielansicht: Fertigkeitspunkte, Gesundheit, Rüstung und Munition
+Nimp relics
+= Nimp-Relikte
+Golden aces of spades
+= Goldene Pik-Asse
+Posse
+= Trupp
+First companion
+= Erster Begleiter
+Second companion
+= Zweiter Begleiter
+Thieving
+= Diebeskunst
+Divine magic
+= Göttliche Magie
+Thought magic
+= Gedankenmagie
+Tribal magic
+= Stammesmagie
+Hayden
+= Hayden
+Rubles
+= Rubel
+Weapon upgrades to fit
+= Nicht eingebaute Waffen-Upgrades
+Weapon upgrades found
+= Gefundene Waffen-Upgrades
+Light ammo
+= Leichte Munition
+Heavy ammo
+= Schwere Munition
+Harpoons
+= Harpunen
+Stakes
+= Pflöcke
+Grenades and rockets
+= Granaten und Raketen
+Chaingun rounds
+= Kettengewehrmunition
+Shurikens
+= Wurfsterne
+
+Convictions
+= Überzeugungen
+
+Liberty conviction
+= Überzeugung: Freiheit
+
+Utility conviction
+= Überzeugung: Nutzen
+
+Morality conviction
+= Überzeugung: Moral
+
+Game screen: money, the three convictions, the level and experience of everyone in your army, and every battle item, upgrade material, medal and accessory by name, including ones you don't have, with a Max crafting materials button
+= Spielansicht: Geld, die drei Überzeugungen, Stufe und Erfahrung aller in deiner Armee sowie jeder Kampfgegenstand, jedes Ausbaumaterial, jede Medaille und jedes Accessoire mit Namen, auch solche, die du nicht hast, mit einer Schaltfläche für maximale Herstellungsmaterialien
+
+Sets every upgrade material to 99, the most the game holds, including the ones you don't have yet.
+= Setzt jedes Ausbaumaterial auf 99, das Maximum des Spiels, auch solche, die du noch nicht hast.
+
+TRIANGLE_STRATEGY-SaveData_0.sav to SaveData_9.sav from Documents\My Games\TRIANGLE_STRATEGY\Steam, the autosave too. Money, convictions, everyone's level, and what you carry. The other stats follow a new level in the next battle. Accessories can only go up, because some of them may be worn.
+= TRIANGLE_STRATEGY-SaveData_0.sav bis SaveData_9.sav aus Documents\My Games\TRIANGLE_STRATEGY\Steam, auch der automatische Spielstand. Geld, Überzeugungen, die Stufe aller Figuren und was du bei dir hast. Die übrigen Werte passen sich im nächsten Kampf der neuen Stufe an. Accessoires lassen sich nur erhöhen, weil einige angelegt sein können.
+
+TRIANGLE_STRATEGY-SaveData_0.sav … SaveData_9.sav (AutoSaveData is the autosave)
+= TRIANGLE_STRATEGY-SaveData_0.sav … SaveData_9.sav (AutoSaveData ist der automatische Spielstand)
+
+Magic items
+= Magische Gegenstände
+
+Throwing items
+= Wurfgegenstände
+
+Class items
+= Klassengegenstände
+
+Seeds
+= Samen
+
+Game screen: Lucre, every consumable, magic item, throwing item, class item and seed by name, including ones you don't have, and each party member's level and total experience
+= Spielansicht: Lucre, alle Verbrauchsgüter, magischen Gegenstände, Wurf- und Klassengegenstände und Samen mit Namen, auch solche, die du nicht hast, sowie Stufe und gesamte Erfahrung jedes Gruppenmitglieds
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, items, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= SDAT<nn>.sav aus %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, Gegenstände sowie Stufe und gesamte Erfahrung jedes Gruppenmitglieds. Die anderen Werte werden nicht aus der Stufe neu berechnet. Schließ das Spiel vorher.
+
+DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
+= DataN im Ordner gsd1. Potch, Stufe, Werte und Rune jedes Kämpfers und das Lager.
+
+DataN in the gsd2 folder. Potch, every fighter's level, stats, gear and runes, the bag and the warehouse.
+= DataN im Ordner gsd2. Potch, Stufe, Werte, Ausrüstung und Runen jedes Kämpfers, die Tasche und das Lager.
+
+Game screens for both games: Potch, every fighter's level, stats and runes, and the warehouse, where you can add items. In the second game also gear, carried items and the bag. Gear and runes keep to what each fighter can wear
+= Spielansichten für beide Spiele: Potch, Stufe, Werte und Runen jedes Kämpfers und das Lager, in das du Gegenstände legen kannst. Im zweiten Spiel auch Ausrüstung, getragene Gegenstände und die Tasche. Ausrüstung und Runen richten sich danach, was der Kämpfer tragen kann
+
+Head rune
+= Rune am Kopf
+
+Right hand rune
+= Rune der rechten Hand
+
+Left hand rune
+= Rune der linken Hand
+
+Weapon rune
+= Waffenrune
+
+Headquarters
+= Hauptquartier
+
+Names
+= Namen
+
+Potch
+= Potch
+
+Rune
+= Rune
+
+savedata.dat or NNN_save.bin. The party, bonds and sepith.
+= savedata.dat oder NNN_save.bin. Gruppe, Bindungen und Sepith.
+
+Game screen: mira, DP, medals, sepith, difficulty, bonds, and the level, experience, HP, EP, CP and stats of the four in the party
+= Spielansicht: Mira, DP, Medaillen, Sepith, Schwierigkeit, Bindungen sowie Stufe, Erfahrung, HP, EP, CP und Werte der vier Gruppenmitglieder
+
+%USERPROFILE%\\Saved Games\\FALCOM\\Zero\\data<nnnn> (KAI: its own Saved Games folder)
+= %USERPROFILE%\Saved Games\FALCOM\Zero\data<nnnn> (KAI: eigener Saved-Games-Ordner)
+
+saveNNN.dat. The yen and items of the story you are playing.
+= saveNNN.dat. Yen und Gegenstände der Geschichte, die Sie gerade spielen.
+
+Game screen: yen and items by name. You can add items you don't have
+= Spielansicht: Yen und Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
+
+S-Tokens
+= S-Tokens
+
+G-Tokens
+= G-Tokens
+
+Sets the Onyx Steel and ingredients you carry to 99, a full stack.
+= Setzt Ihren Onyx Steel und Ihre Zutaten auf 99, einen vollen Stapel.
+
+savedata from the folder of a save. The party, sepith and items.
+= savedata aus dem Ordner eines Spielstands. Gruppe, Sepith und Gegenstände.
+
+Game screen: mira, S-Tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Spielansicht: Mira, S-Tokens, Sepith, Schwierigkeitsgrad, Erfahrung, HP, EP und CP jeder Figur und alle Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
+
+Game screen: mira, G-Tokens, casino tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Spielansicht: Mira, G-Tokens, Casino-Chips, Sepith, Schwierigkeitsgrad, Erfahrung, HP, EP und CP jeder Figur und alle Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
+
+Game screen: mira, medals, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Spielansicht: Mira, Medaillen, Sepith, Schwierigkeitsgrad, Erfahrung, HP, EP und CP jeder Figur und alle Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
+
+Upgrade materials
+= Aufwertungsmaterialien
+
+Food and drinks
+= Speisen und Getränke
+
+Clothing
+= Kleidung
+
+Quartz
+= Quarze
+
+Arts plug-ins
+= Arts-Plug-ins
+
+Arts drivers
+= Arts-Treiber
+
+Command battles
+= Kommandokämpfe
+
+Field battles
+= Feldkämpfe
+
+L.G.C. alignment (points)
+= L.G.C.-Gesinnung (Punkte)
+
+Gray
+= Gray
+
+user.dat from the folder of a save. The party, L.G.C. alignment, sepith and items.
+= user.dat aus dem Ordner eines Spielstands. Gruppe, L.G.C.-Gesinnung, Sepith und Gegenstände.
+
+user.dat from the folder of a save. The party, sepith and items.
+= user.dat aus dem Ordner eines Spielstands. Gruppe, Sepith und Gegenstände.
+
+Set a number for an item you don't have to add it. What a character wears isn't counted here.
+= Geben Sie bei einem fehlenden Gegenstand eine Anzahl ein, um ihn hinzuzufügen. Was eine Figur trägt, zählt hier nicht mit.
+
+Sets the U-Materials you carry to 250, and the Onyx Steel and ingredients to 99. That is the most the game holds.
+= Setzt Ihre U-Materialien auf 250 sowie Onyx Steel und Zutaten auf 99. Mehr fasst das Spiel nicht.
+
+Game screen: mira, sepith, difficulty, L.G.C. alignment, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Spielansicht: Mira, Sepith, Schwierigkeitsgrad, L.G.C.-Gesinnung, Erfahrung, HP, EP und CP jeder Figur und alle Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
+
+Game screen: mira, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Spielansicht: Mira, Sepith, Schwierigkeitsgrad, Erfahrung, HP, EP und CP jeder Figur und alle Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
+
+%USERPROFILE%\\Saved Games\\Falcom\\Trails in the Sky 1st Chapter\\savedata\\save<NNN>
+= %USERPROFILE%\Saved Games\Falcom\Trails in the Sky 1st Chapter\savedata\save<NNN>
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here.
+= savegame00 und höher in Dokumente\My Games\The Last Remnant (Originalversion für PC). Gold, Kampfrang und seine Erfahrung sowie der Gegenstandsbeutel mit Namen. Eine Anzahl größer als 0 fügt einen fehlenden Gegenstand hinzu. Verbände und Ausrüstung lassen sich hier nicht bearbeiten.
+
+Game screen (original PC release): gold, Battle Rank and its experience, play time, the Mr. Diggs attempts, and the item bag by name: consumables, crafting materials, monster parts, captured monsters and recipes, including ones you don't have. A Max crafting materials button fills what you carry
+= Spielansicht (Originalversion für PC): Gold, Kampfrang und seine Erfahrung, Spielzeit, die Versuche bei Mr. Diggs und der Gegenstandsbeutel mit Namen: Verbrauchsgüter, Handwerksmaterialien, Monsterteile, gefangene Monster und Rezepte, auch solche, die Sie nicht haben. Eine Schaltfläche füllt die getragenen Handwerksmaterialien auf
+
+Sets every material and monster part you carry to 100, the most the game holds.
+= Setzt jedes Material und jedes Monsterteil, das Sie tragen, auf 100, das Maximum des Spiels.
+
+Monster parts
+= Monsterteile
+
+Captured monsters
+= Gefangene Monster
+
+Other finds
+= Andere Fundstücke
+
+SAVEDATA.BIN from Documents\\My Games\\STRANGER OF PARADISE FINAL FANTASY ORIGIN. Materials, job crests, job experience and points, and the money and items of the Rift Labyrinth. Things you haven't found yet show up once you have one.
+= SAVEDATA.BIN aus Dokumente\My Games\STRANGER OF PARADISE FINAL FANTASY ORIGIN. Materialien, Jobwappen, Joberfahrung und -punkte sowie Geld und Gegenstände des Risslabyrinths. Was Sie noch nicht gefunden haben, erscheint, sobald Sie es besitzen.
+
+Game screen: every material and job crest you have, by name, the experience of each job for all five party members, job points, and the money and items of the Rift Labyrinth
+= Spielansicht: alle vorhandenen Materialien und Jobwappen mit Namen, die Erfahrung jedes Jobs für alle fünf Gruppenmitglieder, Jobpunkte sowie Geld und Gegenstände des Risslabyrinths
+
+Dragon Treasure
+= Drachenschatz
+
+Void Treasure
+= Leerenschatz
+
+Manikin Material
+= Manikin-Material
+
+Job crests
+= Jobwappen
+
+Rift Labyrinth items
+= Gegenstände im Risslabyrinth
+
+Job experience
+= Joberfahrung
+
+Job points
+= Jobpunkte
+
+Jack EXP
+= Jack: EP
+
+Ash EXP
+= Ash: EP
+
+Jed EXP
+= Jed: EP
+
+Neon EXP
+= Neon: EP
+
+Sophia EXP
+= Sophia: EP
+
+slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills.
+= slot_01.sav und die anderen Spielstände in Dokumente\My Games\Secret of Mana. Geld, Gruppe, Gegenstände sowie Waffen- und Magiefertigkeiten.
+
+Game screen: money, each hero's experience, HP and MP, the healing items, and the weapon and magic skills
+= Spielansicht: Geld, Erfahrung, HP und MP jedes Helden, die Heilgegenstände sowie Waffen- und Magiefertigkeiten
+
+Weapon skills (100 per level)
+= Waffenfertigkeiten (100 pro Stufe)
+
+Magic (100 per level)
+= Magie (100 pro Stufe)
+
+Royal Jam
+= Königsgelee
+
+Faerie Walnut
+= Feennuss
+
+Medical Herb
+= Heilkraut
+
+Cup of Wishes
+= Kelch der Wünsche
+
+Randi
+= Randi
+
+Primm
+= Primm
+
+Popoi
+= Popoi
+
+SVDATnnn.SAV. Mira, sepith, the levels of the characters and the items.
+= SVDATnnn.SAV. Mira, Sepith, die Level der Charaktere und die Gegenstände.
+
+SVDATnnn.SAV or Auto*.sav. Mira, sepith, the levels of the characters and the items.
+= SVDATnnn.SAV oder Auto*.sav. Mira, Sepith, die Level der Charaktere und die Gegenstände.
+
+Sets the ingredients you carry to 99, the most the game holds.
+= Setzt Ihre Zutaten auf 99, das Maximum des Spiels.
+
+saveNNN.dat. The money, sepith and items of the party you are playing.
+= saveNNN.dat. Geld, Sepith und Gegenstände der Gruppe, die Sie gerade spielen.
+
+Game screen: mira, sepith and every item by name. You can add items you don't have
+= Spielansicht: Mira, Sepith und alle Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
+
+Saved Games\\FALCOM, in the game's own folder
+= Saved Games\FALCOM, im Ordner des Spiels
+
+SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items.
+= SAVE.BIN aus AppData\Local\FF4A (die 3D-Fassung für PC). Darin liegen die Spielstände aller Geschichten. Wählen Sie einen aus, um Gil, Gruppe und Gegenstände zu bearbeiten.
+
+Game screen: gil, each party member's experience, max HP, max MP and attributes, and every item by name, including ones you don't have, for each save of every tale
+= Spielansicht: Gil, Erfahrung, max. HP, max. MP und Attribute jedes Gruppenmitglieds und alle Gegenstände mit Namen, auch solche, die Sie nicht haben, für jeden Spielstand jeder Geschichte
+
+Set a number for an item you don't have to add it. Items for the story and tails for trading show once you have them.
+= Geben Sie bei einem fehlenden Gegenstand eine Anzahl ein, um ihn hinzuzufügen. Gegenstände der Geschichte und Schwänze zum Tauschen erscheinen, sobald Sie sie haben.
+
+Saves in the file
+= Spielstände in der Datei
+
+SAVE.BIN from AppData\\Local\\FF3_Win32 (the 3D version on PC). It holds the three saves and the quicksave; pick one to edit its gil, party, jobs and items.
+= SAVE.BIN aus AppData\Local\FF3_Win32 (die 3D-Fassung für PC). Darin liegen die drei Spielstände und der Schnellspeicherstand. Wählen Sie einen aus, um Gil, Gruppe, Jobs und Gegenstände zu bearbeiten.
+
+Game screen: gil, each party member's experience, HP and job levels, and every item, weapon, piece of armor and spell by name, including ones you don't have, for each save
+= Spielansicht: Gil, Erfahrung, HP und Jobstufen jedes Gruppenmitglieds sowie alle Gegenstände, Waffen, Rüstungsteile und Zauber mit Namen, auch solche, die Sie nicht haben, für jeden Spielstand
+
+Levels follow the experience after the next battle.
+= Die Stufen richten sich nach dem nächsten Kampf nach der Erfahrung.
+
+Job levels
+= Jobstufen
+
+Set a number for an item you don't have to add it.
+= Geben Sie bei einem fehlenden Gegenstand eine Anzahl ein, um ihn hinzuzufügen.
+
+Analyze every enemy met
+= Alle getroffenen Gegner analysieren
+
+Marks the enemies you have fought as analyzed, so their weaknesses show.
+= Markiert die Gegner, gegen die Sie gekämpft haben, als analysiert, sodass ihre Schwächen angezeigt werden.
+
+root.json from Documents\\My Games\\FANTASIAN Neo Dimension\\Steam. One save slot is open at a time. Close the game first.
+= root.json aus Dokumente\My Games\FANTASIAN Neo Dimension\Steam. Es ist immer ein Speicherplatz geöffnet. Schließen Sie zuerst das Spiel.
+
+Game screen: money, each party member's experience, skill points, HP and MP, the count of every item, and adding items you don't have. One save slot is open at a time and the others are left as they were
+= Spielansicht: Geld, Erfahrung, Fertigkeitspunkte, HP und MP jedes Gruppenmitglieds, die Anzahl jedes Gegenstands und das Hinzufügen fehlender Gegenstände. Es ist immer ein Speicherplatz geöffnet, die anderen bleiben unverändert
+
+Items go by the names the game uses inside. Special gear, box keys, materials and growth map items show once you have found them.
+= Gegenstände heißen hier so, wie das Spiel sie intern nennt. Besondere Ausrüstung, Truhenschlüssel, Materialien und Gegenstände für die Wachstumskarte erscheinen, sobald Sie sie gefunden haben.
+
+Building blocks
+= Bausteine
+
+Extra hit points
+= Zusätzliche Lebenspunkte
+
+Food and medicine
+= Essen und Medizin
+
+Furniture
+= Möbel
+
+Seeds and plants
+= Samen und Pflanzen
+
+Mini medals handed in
+= Abgegebene Mini-Medaillen
+
+Materials that never run out
+= Materialien, die nie ausgehen
+
+Make all of them endless
+= Alle unerschöpflich machen
+
+The game gives these for a completed island list. Materials you haven't found yet aren't listed.
+= Das Spiel vergibt sie für eine vollständige Insel-Liste. Noch nicht gefundene Materialien stehen nicht in der Liste.
+
+Sets every material in your bag to 999, a full slot. Story items are left alone.
+= Setzt jedes Material in Ihrer Tasche auf 999, einen vollen Platz. Gegenstände der Geschichte bleiben unverändert.
+
+Set a number for an item you don't have to add it to a free slot of the bag. A second slot of the same item, or the same item in another colour, has a number behind its name.
+= Geben Sie bei einem fehlenden Gegenstand eine Anzahl ein, um ihn in einen freien Platz der Tasche zu legen. Ein zweiter Platz mit demselben Gegenstand oder derselbe in anderer Farbe hat eine Nummer hinter dem Namen.
+
+CMNDAT.BIN from the folder of a save slot (B00, B01 or B02). The builder, mini medals, equipment and items. Buildings are in other files and don't open here.
+= CMNDAT.BIN aus dem Ordner eines Speicherplatzes (B00, B01 oder B02). Bauer, Mini-Medaillen, Ausrüstung und Gegenstände. Bauwerke liegen in anderen Dateien und lassen sich hier nicht öffnen.
+
+Game screen: the builder's level, experience and stats, mini medals, equipment, and the items of the bag and pockets by name. Items can be added, and materials can be set to never run out
+= Spielansicht: Stufe, Erfahrung und Werte des Bauers, Mini-Medaillen, Ausrüstung und die Gegenstände von Tasche und Schnellleiste mit Namen. Gegenstände lassen sich hinzufügen, und Materialien können unerschöpflich werden
+
+saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
+= saveNNN.dat aus Saved Games\Falcom\ed8. Mira, Sepith, Gegenstände sowie Level, Erfahrung, HP, EP, CP und Werte jedes Mitglieds.
+
+saveNNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing.
+= saveNNN.dat. Mira, Sepith, die Level der Charaktere und die Gegenstände der Gruppe, die Sie gerade spielen.
+
+saveNNN.dat or autosaveNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing.
+= saveNNN.dat oder autosaveNN.dat. Mira, Sepith, die Level der Charaktere und die Gegenstände der Gruppe, die Sie gerade spielen.
+
+Close the game first. The save has no checksum.
+= Spiel zuerst schließen. Der Spielstand hat keine Prüfsumme.
+
+Sets the U-Materials and ingredients you carry to the most the game holds. Zemurian Ore is left alone, because the story hands it out.
+= Setzt Ihre U-Materialien und Zutaten auf das Maximum des Spiels. Zemurian Ore bleibt unverändert, weil es zur Handlung gehört.
+
+Game screen: Mira, sepith, the levels of the characters and items by name. You can add items you don't have
+= Spielansicht: Mira, Sepith, die Level der Charaktere und Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
+
+Game screen: Mira, sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and items by name. You can add items you don't have
+= Spielansicht: Mira, Sepith, Level, Erfahrung, HP, EP, CP und neun Werte jedes Mitglieds der Klasse VII sowie Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
+
+saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
+= saveNNN.dat aus Saved Games\Falcom\ed8. Mira, Sepith, Gegenstände sowie Level, Erfahrung, HP, EP, CP und Werte jedes Mitglieds.
+
+savedata.dat or NNN_save.bin. The party, bonds, sepith and items.
+= savedata.dat oder NNN_save.bin. Gruppe, Bindungen, Sepith und Gegenstände.
+
+Detective points (DP)
+= Ermittlerpunkte (DP)
+
+Arts strength
+= Arts-Stärke
+
+Arts defence
+= Arts-Verteidigung
+
+Sets the U-Materials, ores, cloths and ingredients you carry to 99, the most the game holds.
+= Setzt Ihre U-Materialien, Erze, Stoffe und Zutaten auf 99. Mehr fasst das Spiel nicht.
+
+Game screen: mira, DP, medals, sepith, difficulty, bonds, each character's level, HP, EP, CP and stats, and the bag with every item by name. You can add items you don't have
+= Spielansicht: Mira, DP, Medaillen, Sepith, Schwierigkeit, Bindungen, Stufe, HP, EP, CP und Werte jeder Figur und die Tasche mit jedem Gegenstand beim Namen. Sie können Gegenstände hinzufügen, die Sie nicht haben
+
+Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
+= Schließe zuerst das Spiel oder den Emulator. Angehakte Monde müssen noch in die Odyssey geladen werden. Monde, die die Geschichte eines Landes voranbringen, bleiben dem Spiel überlassen. Namen erscheinen auf Englisch.
+
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+= File1.bin bis File5.bin aus dem Switch-Spiel: Münzen, Monde nach Land, Outfits, Mützen, Souvenirs und Sticker.
+
+Moons collected
+= Gesammelte Monde
+
+Power Moons
+= Monde
+
+Life-Up Heart
+= Extraherz
+
+Assist Mode
+= Hilfemodus
+
+Coins collected in all
+= Insgesamt gesammelte Münzen
+
+Jump-Rope Challenge
+= Seilspringen
+
+Beach Volleyball
+= Beachvolleyball
+
+Souvenirs
+= Souvenirs
+
+there is no free slot left
+= es ist kein Platz mehr frei
+
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+= Spielbildschirm: Münzen, Extraherz, Hilfemodus, zwei Minispielrekorde, jeder Mond nach Land sowie Marios Outfits, Mützen, Souvenirs und Sticker
+
+File1.bin to File5.bin (title id 0100000000010000)
+= File1.bin bis File5.bin (Titel-ID 0100000000010000)
+
+Banana Juice
+= Bananensaft
+
+Big Switch
+= Großer Schalter
+
+Blue Balloon
+= Blauer Ballon
+
+Close the game or emulator first.
+= Schließe zuerst das Spiel oder den Emulator.
+
+Close the game or emulator first. Abilities you add early can open areas out of order, so keep a copy of the save.
+= Schließe zuerst das Spiel oder den Emulator. Zu früh hinzugefügte Fähigkeiten können Gebiete in falscher Reihenfolge öffnen, also behalte eine Kopie des Spielstands.
+
+Close the game or emulator first. Hidden Waddle Dees and missions can be changed in stages you have cleared. Names show in English.
+= Schließe zuerst das Spiel oder den Emulator. Versteckte Waddle Dees und Missionen lassen sich in geschafften Levels ändern. Namen erscheinen auf Englisch.
+
+Close the game or emulator first. Names show in English.
+= Schließe zuerst das Spiel oder den Emulator. Namen erscheinen auf Englisch.
+
+Copy Abilities
+= Kopierfähigkeiten
+
+Cranky Kong Barrel
+= Cranky-Kong-Fass
+
+Crash Guard
+= Crashschutz
+
+Diddy Kong Barrel
+= Diddy-Kong-Fass
+
+Dixie Kong Barrel
+= Dixie-Kong-Fass
+
+Dream Friends
+= Traumfreunde
+
+Drifts
+= Drifts
+
+Figures
+= Figuren
+
+Flower Coins
+= Blumenmünzen
+
+Game screen: Banana Coins, balloons and the items from Funky's shop
+= Spielansicht: Bananenmünzen, Ballons und die Gegenstände aus Funkys Laden
+
+Game screen: Star Coins, Rare Stones, Waddle Dees, cleared stages, Copy Abilities and figures
+= Spielansicht: Sternmünzen, seltene Steine, Waddle Dees, geschaffte Levels, Kopierfähigkeiten und Figuren
+
+Game screen: coins, Flower Coins and the lives of all four players
+= Spielansicht: Münzen, Blumenmünzen und die Leben aller vier Spieler
+
+Game screen: energy, missiles and Power Bombs with their maximums, suits, beams, missiles and every other ability, and play time
+= Spielansicht: Energie, Raketen und Superbomben samt Höchstwerten, Anzüge, Strahlen, Raketen und alle weiteren Fähigkeiten sowie die Spielzeit
+
+Game screen: for each file the lives, Point Stars, stages with their Big Switches, and Dream Friends
+= Spielansicht: für jede Datei die Leben, Punktesterne, Levels mit ihren großen Schaltern und Traumfreunde
+
+Game screen: total coins, drifts, jump boosts and turbos
+= Spielansicht: gesammelte Münzen, Drifts, Sprungturbos und Turbos
+
+Green Balloon
+= Grüner Ballon
+
+Heart Boost
+= Extraherz
+
+Hidden Waddle Dees
+= Versteckte Waddle Dees
+
+Jump Boosts
+= Sprungturbos
+
+Maximum Power Bombs
+= Maximale Superbomben
+
+Maximum missiles
+= Maximale Raketen
+
+Mini-Turbos
+= Miniturbos
+
+Missions done
+= Erledigte Missionen
+
+Player 3
+= Spieler 3
+
+Player 4
+= Spieler 4
+
+Point Stars
+= Punktesterne
+
+Power Bombs
+= Superbomben
+
+Rare Stones
+= Seltene Steine
+
+Rare piece
+= Seltenes Teil
+
+Red Balloon
+= Roter Ballon
+
+Samus
+= Samus
+
+Squawks
+= Squawks
+
+Star Coins
+= Sternmünzen
+
+Super Mini-Turbos
+= Super-Miniturbos
+
+Ultra Mini-Turbos
+= Ultra-Miniturbos
+
+common.bmssv in a profile folder (title id 010093801237C000)
+= common.bmssv in einem Profilordner (Titel-ID 010093801237C000)
+
+common.bmssv in a profile folder: energy, missiles, Power Bombs, suits, beams and abilities.
+= common.bmssv in einem Profilordner: Energie, Raketen, Superbomben, Anzüge, Strahlen und Fähigkeiten.
+
+file0, file1 or file2 (title id 01004D300C5AE000)
+= file0, file1 oder file2 (Titel-ID 01004D300C5AE000)
+
+file0, file1 or file2 from the Switch game: Star Coins, Rare Stones, Waddle Dees, Copy Abilities and figures.
+= file0, file1 oder file2 aus dem Switch-Spiel: Sternmünzen, seltene Steine, Waddle Dees, Kopierfähigkeiten und Figuren.
+
+game_data.sav (title id 010015100B514000)
+= game_data.sav (Titel-ID 010015100B514000)
+
+game_data.sav from the Switch game: coins, Flower Coins and every player's lives.
+= game_data.sav aus dem Switch-Spiel: Münzen, Blumenmünzen und die Leben aller Spieler.
+
+save.bin (title id 0100C1F0051B6000)
+= save.bin (Titel-ID 0100C1F0051B6000)
+
+save.bin from the Switch game: Banana Coins, balloons and the items from Funky's shop.
+= save.bin aus dem Switch-Spiel: Bananenmünzen, Ballons und die Gegenstände aus Funkys Laden.
+
+savedata.dat (title id 01007E3006DDA000)
+= savedata.dat (Titel-ID 01007E3006DDA000)
+
+savedata.dat from the Switch game: lives, Point Stars, stages and Dream Friends in each of the three files.
+= savedata.dat aus dem Switch-Spiel: Leben, Punktesterne, Levels und Traumfreunde in jeder der drei Dateien.
+
+userdata.dat (title id 0100152000022000)
+= userdata.dat (Titel-ID 0100152000022000)
+
+userdata.dat from the Switch game: total coins, drifts and turbos.
+= userdata.dat aus dem Switch-Spiel: gesammelte Münzen, Drifts und Turbos.
+
+Choose the talisman's second skill before its points
+= Wähle zuerst die zweite Fertigkeit des Talismans, dann ihre Punkte
+
+Fills the first stack of each crafting material in the item box to 99, the most one slot holds, for the hunter you played last. Materials you have none of are left alone.
+= Füllt den ersten Stapel jedes Materials in der Gegenstandskiste des zuletzt gespielten Jägers auf 99, mehr fasst ein Platz nicht. Materialien, die du nicht hast, bleiben unberührt.
+
+Forte
+= Talent
+
+G Rank points
+= G-Rang-Punkte
+
+Game screen: for every hunter the Hunter Rank, zenny, Wycademy and village points, play time, the item box by name with a Max crafting materials button, talismans with only the skills and points the game can give, and Palico levels
+= Spielansicht: für jeden Jäger Jägerrang, Zenny, Forscher- und Dorfpunkte, Spielzeit, die Gegenstandskiste mit Namen und einem Knopf für maximale Materialien, Talismane mit nur den Fertigkeiten und Punkten, die das Spiel vergeben kann, und Palico-Stufen
+
+Palicoes
+= Palicos
+
+Points 1
+= Punkte 1
+
+Points 2
+= Punkte 2
+
+The two skills of a talisman must differ
+= Die beiden Fertigkeiten eines Talismans müssen verschieden sein
+
+Village points
+= Dorfpunkte
+
+Wycademy points
+= Forscherpunkte
+
+system (title id 0100770008DD8000)
+= system (Titel-ID 0100770008DD8000)
+
+system from the Switch game: zenny, Hunter Rank, points, the item box, talismans and Palicoes of every hunter.
+= system aus dem Switch-Spiel: Zenny, Jägerrang, Punkte, Gegenstandskiste, Talismane und Palicos jedes Jägers.
+
+{0} takes {1} to {2} points on this talisman
+= {0} erlaubt auf diesem Talisman {1} bis {2} Punkte
+
+A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.
+= Eine .sav-, .dsv- oder .duc-Datei. Jeder benutzte Platz hat ein eigenes Feld und eine eigene Spalte in den Listen.
+
+An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.
+= Die .sav-Datei eines Emulators. Jeder benutzte Platz hat ein eigenes Feld und eine eigene Spalte in den Listen.
+
+Abilities and warps
+= Fähigkeiten und Teleporter
+
+Arm Left
+= Linker Arm
+
+Arm Right
+= Rechter Arm
+
+Back
+= Rücken
+
+Books, relics and whips
+= Bücher, Relikte und Peitschen
+
+Bullet Soul
+= Kugelseele
+
+Cards, magic items and warps
+= Karten, magische Gegenstände und Teleporter
+
+Charlotte
+= Charlotte
+
+DSS Action
+= DSS-Aktion
+
+DSS Attribute
+= DSS-Attribut
+
+Enchant Soul
+= Verzauberungsseele
+
+Enchanted Soul
+= Verzauberte Seele
+
+Europe
+= Europa
+
+Game screen: Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, with the level, stats, gold, equipment, items, souls, cards and relics of every slot in each region
+= Spielansicht: Circle of the Moon, Harmony of Dissonance und Aria of Sorrow mit Stufe, Werten, Gold, Ausrüstung, Gegenständen, Seelen, Karten und Relikten jedes Platzes in jeder Region
+
+Game screen: Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, with the level, gold, equipment, items, souls, skills, glyphs and relics of every slot in each region
+= Spielansicht: Dawn of Sorrow, Portrait of Ruin und Order of Ecclesia mit Stufe, Gold, Ausrüstung, Gegenständen, Seelen, Fertigkeiten, Glyphen und Relikten jedes Platzes in jeder Region
+
+Game screen: the level, gold, equipment, items, abilities and unlocks of every save slot
+= Spielansicht: Stufe, Gold, Ausrüstung, Gegenstände, Fähigkeiten und Freischaltungen jedes Speicherplatzes
+
+Glyph Union
+= Glyphenvereinigung
+
+Glyphs and relics
+= Glyphen und Relikte
+
+Guardian Soul
+= Wächterseele
+
+Japan
+= Japan
+
+Jonathan
+= Jonathan
+
+Korea
+= Korea
+
+Max Hearts
+= Max. Herzen
+
+Skills and relics
+= Fertigkeiten und Relikte
+
+Sub
+= Nebenhand
+
+The PC save of the collection. Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, each with its slots for every region you have played.
+= Der PC-Spielstand der Sammlung. Circle of the Moon, Harmony of Dissonance und Aria of Sorrow, jeweils mit den Plätzen jeder gespielten Region.
+
+The PC save of the collection. Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, each with its slots for every region you have played.
+= Der PC-Spielstand der Sammlung. Dawn of Sorrow, Portrait of Ruin und Order of Ecclesia, jeweils mit den Plätzen jeder gespielten Region.
+
+The emulator's save folder: melonDS keeps <ROM name>.sav next to the ROM, DeSmuME keeps <ROM name>.dsv in its Battery folder
+= Der Speicherordner des Emulators: melonDS legt <ROM name>.sav neben der ROM ab, DeSmuME <ROM name>.dsv im Ordner Battery
+
+USA
+= USA
+
+Whip
+= Peitsche
+
+the collection's save file (about 1.6 MB)
+= die Speicherdatei der Sammlung (etwa 1,6 MB)
+
+the collection's save file (about 4.6 MB)
+= die Speicherdatei der Sammlung (etwa 4,6 MB)
+
+A .gci file from Dolphin or a memory card. Funds, bonus experience, characters, equipment and the convoy of each slot.
+= Eine .gci-Datei aus Dolphin oder von einer Memory Card. Geld, Bonuserfahrung, Charaktere, Ausrüstung und Tross jedes Speicherplatzes.
+
+An emulator's .sav file. Funds, characters, equipment and Merlinus's stock of each slot in use.
+= Die .sav-Datei eines Emulators. Geld, Charaktere, Ausrüstung und Merlinus' Vorrat jedes belegten Speicherplatzes.
+
+Merlinus's stock
+= Merlinus' Vorrat
+
+Accessory effect
+= Accessoire-Effekt
+
+Body effect
+= Rüstungseffekt
+
+Feet effect
+= Schuheffekt
+
+Weapon effect
+= Waffeneffekt
+
+Effect
+= Effekt
+
+Chocobos
+= Chocobos
+
+Color
+= Farbe
+
+Fixed level-ups
+= Feste Stufenaufstiege
+
+GP
+= GP
+
+Limit breaks
+= Limits
+
+Max speed
+= Höchstgeschwindigkeit
+
+Max sprint speed
+= Höchste Sprintgeschwindigkeit
+
+Sprint speed
+= Sprintgeschwindigkeit
+
+Stable {0}
+= Stall {0}
+
+Party equipment
+= Ausrüstung der Gruppe
+
+Party skills
+= Fertigkeiten der Gruppe
+
+Persona 3 and Persona 3 FES from a PlayStation 2 memory card. The Journey and The Answer both open.
+= Persona 3 und Persona 3 FES von einer PlayStation-2-Memory-Card. The Journey und The Answer lassen sich beide öffnen.
+
+Persona skills
+= Persona-Fertigkeiten
+
+Reversed
+= Umgekehrt
+
+Stat gains
+= Wertezuwachs
+
+This file has a suspended chapter, which keeps its own copy. Start the chapter again to see what you changed.
+= Diese Datei enthält ein unterbrochenes Kapitel mit eigener Kopie. Starte das Kapitel neu, um deine Änderungen zu sehen.
+
+Up to 99 of each. Give something a count to put it in the bag.
+= Je bis zu 99. Gib einem Gegenstand eine Anzahl, um ihn in die Tasche zu legen.
+
+Weapon experience
+= Waffenerfahrung
+
+Game screen: for each used slot the funds, bonus experience, every character's level, stat gains, weapon experience and equipment, and the convoy
+= Spielansicht: für jeden belegten Speicherplatz Geld, Bonuserfahrung, Stufe, Wertezuwachs, Waffenerfahrung und Ausrüstung jedes Charakters sowie der Tross
+
+Game screen: for each used slot the funds, every unit's level, experience, stats, weapon experience and equipment, and Merlinus's stock
+= Spielansicht: für jeden belegten Speicherplatz Geld, Stufe, Erfahrung, Werte, Waffenerfahrung und Ausrüstung jeder Einheit sowie Merlinus' Vorrat
+
+Game screen: gil, GP and play time, every character's level, stats, equipment, materia and limit breaks, items, materia and the chocobo stables
+= Spielansicht: Gil, GP und Spielzeit, Stufe, Werte, Ausrüstung, Materia und Limits jedes Charakters, Gegenstände, Materia und die Chocobo-Ställe
+
+Game screen: gil, records, every item by name, and each character's level, experience, HP, MP, stats and ability AP
+= Spielansicht: Gil, Rekorde, jeder Gegenstand mit Namen sowie Stufe, Erfahrung, HP, MP, Werte und Fähigkeits-AP jedes Charakters
+
+Game screen: yen, level, social stats, Social Links, the party, Personas with their skills, items and equipment; Persona 3 FES and The Answer too
+= Spielansicht: Yen, Stufe, soziale Werte, Social Links, die Gruppe, Personas mit ihren Fertigkeiten, Gegenstände und Ausrüstung, auch für Persona 3 FES und The Answer
+
+Weapon 1
+= Waffe 1
+
+Weapon 2
+= Waffe 2
+
+Weapon 3
+= Waffe 3
+
+Weapon 4
+= Waffe 4
+
+Weapon 1 uses
+= Waffe 1: Nutzungen
+
+Weapon 2 uses
+= Waffe 2: Nutzungen
+
+Weapon 3 uses
+= Waffe 3: Nutzungen
+
+Weapon 4 uses
+= Waffe 4: Nutzungen
+
+Item 1 uses
+= Gegenstand 1: Nutzungen
+
+Item 2 uses
+= Gegenstand 2: Nutzungen
+
+Item 3 uses
+= Gegenstand 3: Nutzungen
+
+Item 4 uses
+= Gegenstand 4: Nutzungen
+
+Item 5 uses
+= Gegenstand 5: Nutzungen
+
+Anima
+= Anima
+
+Main character
+= Hauptfigur
+
+A decrypted PS4 save, or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Close the game first, and keep an edited save off a PlayStation Network profile you play online with.
+= Ein entschlüsselter PS4-Spielstand oder ein shadPS4-Spielstand aus shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echos, Attribute, Waffenstufen, Gegenstände und Materialien. Schließe zuerst das Spiel und nutze einen bearbeiteten Spielstand nicht mit einem PlayStation-Network-Profil, mit dem du online spielst.
+
+An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.
+= Eine .sav-Datei eines Emulators. Münzen, Punkte, COs, Karten, Kampagnenränge und War-Room-Rekorde des neuesten Spielstands.
+
+Game screen: coins, points, COs, maps, campaign ranks and War Room records of the newest save
+= Spielbildschirm: Münzen, Punkte, COs, Karten, Kampagnenränge und War-Room-Rekorde des neuesten Spielstands
+
+Game screen: blood echoes, insight, level, attributes, weapon levels, and items and materials to add or change in your inventory and storage. Opens a decrypted PS4 save or a shadPS4 save. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= Spielbildschirm: Blutechos, Einsicht, Level, Attribute, Waffenstufen sowie Gegenstände und Materialien, die du in Inventar und Lager hinzufügen oder ändern kannst. Öffnet einen entschlüsselten PS4-Spielstand oder einen shadPS4-Spielstand. Das Bearbeiten eines Spielstands in einem PlayStation-Network-Profil, mit dem du online spielst, kann zur Sperrung des Kontos führen
+
+Advance Campaign
+= Advance-Kampagne
+
+Advance Campaign ranks
+= Ränge der Advance-Kampagne
+
+Campaign ranks
+= Kampagnenränge
+
+CO
+= CO
+
+Maps
+= Karten
+
+War Room records
+= War-Room-Rekorde
+
+Kept in
+= Aufbewahrt in
+
+Stored items
+= Eingelagerte Gegenstände
+
+Stored materials
+= Eingelagerte Materialien
+
+A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.
+= Eine entschlüsselte system_data.bin der Switch. Kämpfer, Gold, Tickets, Hämmer, Snacks, SP und Gegenstände der Geistertafel.
+
+Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
+= Spielbildschirm: Kämpfer, Gold, Tickets, Hämmer, Snacks, SP und Gegenstände der Geistertafel
+
+A GameCube memory card save (.gci). An amount of 65535 never runs out.
+= Ein GameCube-Speicherkartenstand (.gci). Eine Menge von 65535 geht nie aus.
+
+A GameCube memory card save (.gci). An item set to 0 leaves the bag, and any other item can be added.
+= Ein GameCube-Speicherkartenstand (.gci). Ein Gegenstand mit 0 verschwindet aus dem Beutel, und jeder andere lässt sich hinzufügen.
+
+Abirik Chams given
+= Abirik-Chams gegeben
+
+Aika
+= Aika
+
+Amy
+= Amy
+
+An emulator's save file.
+= Ein Emulator-Speicherstand.
+
+An emulator's save file. Every slot in use has its own column.
+= Ein Emulator-Speicherstand. Jeder benutzte Platz hat eine eigene Spalte.
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists.
+= Ein Emulator-Speicherstand. Jeder benutzte Platz hat ein eigenes Feld und eine eigene Spalte in den Listen.
+
+Bear Coins
+= Bärenmünzen
+
+Billy: health
+= Billy: Gesundheit
+
+Billy: outfit
+= Billy: Kleidung
+
+Bonus Coins
+= Bonusmünzen
+
+Bonus rooms
+= Bonusräume
+
+Cannon 1
+= Kanone 1
+
+Cannon 2
+= Kanone 2
+
+Cannon 3
+= Kanone 3
+
+Cannon 4
+= Kanone 4
+
+Cannon 5
+= Kanone 5
+
+Chams given
+= Gegebene Chams
+
+Chao
+= Chao
+
+Chao garden rings
+= Ringe für den Chao-Garten
+
+Chaos Angel
+= Chaos Angel
+
+Chaos Emeralds
+= Chaos Emeralds
+
+Checkpoint course
+= Kurs des Kontrollpunkts
+
+Cleared levels
+= Geschaffte Level
+
+Cupil's form
+= Cupils Form
+
+Current course
+= Aktueller Kurs
+
+Cyber Track
+= Cyber Track
+
+DK Coins
+= DK-Münzen
+
+Drachma
+= Drachma
+
+Enrique
+= Enrique
+
+Fina
+= Fina
+
+Final boss defeated
+= Endgegner besiegt
+
+Final boss seen
+= Endgegner getroffen
+
+Flagman D.D high score
+= Flagman-D.D-Highscore
+
+Game screen: DK Coins, Bear Coins and Bonus Coins for every slot
+= Spielbildschirm: DK-, Bären- und Bonusmünzen für jeden Platz
+
+Game screen: Kremkoins, bonus rooms and Hero's Coins for every slot, with the completion rate counted again
+= Spielbildschirm: Kremkoins, Bonusräume und Heldenmünzen für jeden Platz, der Fortschritt wird neu gezählt
+
+Game screen: cleared acts and medals, Chao, special keys, unlocks and versus records
+= Spielbildschirm: geschaffte Akte und Medaillen, Chao, Spezialschlüssel, Freischaltungen und Versus-Rekorde
+
+Game screen: coins, power-ups, all 100 treasures and the musical coins
+= Spielbildschirm: Münzen, Power-ups, alle 100 Schätze und die Musikmünzen
+
+Game screen: each character's zone, the Chaos Emeralds, versus records and Chao garden rings
+= Spielbildschirm: die Zone jeder Figur, die Chaos Emeralds, Versus-Rekorde und Ringe für den Chao-Garten
+
+Game screen: every door, switch and cleared level of all three slots
+= Spielbildschirm: jede Tür, jeder Schalter und jedes geschaffte Level aller drei Plätze
+
+Game screen: finished levels, bonus rooms and the place on the map for every slot and player, with the completion rate counted again
+= Spielbildschirm: geschaffte Level, Bonusräume und der Ort auf der Karte für jeden Platz und Spieler, der Fortschritt wird neu gezählt
+
+Game screen: gold, all six characters with their stats, spells, super moves and equipment, the ship, the crew, discoveries, and every item, weapon and ship part you carry
+= Spielbildschirm: Gold, alle sechs Figuren mit Werten, Zaubern, Spezialattacken und Ausrüstung, das Schiff, die Crew, Entdeckungen und jeder Gegenstand, jede Waffe und jedes Schiffsteil im Besitz
+
+Game screen: health, outfits, items and ammo of both characters, difficulty, unlocked extras, maps and files
+= Spielbildschirm: Gesundheit, Kleidung, Gegenstände und Munition beider Figuren, Schwierigkeit, freigeschaltete Extras, Karten und Akten
+
+Game screen: health, rupees, items and their levels, key items, instruments, dungeon items and photos of every save slot, in the original and DX
+= Spielbildschirm: Energie, Rubine, Gegenstände und ihre Stufen, wichtige Gegenstände, Instrumente, Dungeon-Gegenstände und Fotos jedes Platzes, im Original und in DX
+
+Game screen: lives, hearts, hats, courses and treasures of all three slots
+= Spielbildschirm: Leben, Herzen, Hüte, Kurse und Schätze aller drei Plätze
+
+Game screen: money, medals, minigame scores, difficulty, and the jewel pieces, CDs and Keyzers of both slots
+= Spielbildschirm: Geld, Medaillen, Minispielrekorde, Schwierigkeit sowie Juwelenteile, CDs und Keyzer beider Plätze
+
+Game screen: stage coins, opened and cleared levels, treasures and picture panels
+= Spielbildschirm: Levelmünzen, offene und geschaffte Level, Schätze und Bildteile
+
+Game screen: unlocked characters and modes, each character's Chaos Emeralds, versus records and Chao garden rings
+= Spielbildschirm: freigeschaltete Figuren und Modi, die Chaos Emeralds jeder Figur, Versus-Rekorde und Ringe für den Chao-Garten
+
+Gilder
+= Gilder
+
+Hero's Coins
+= Heldenmünzen
+
+Knuckles
+= Knuckles
+
+Kremkoins
+= Kremkoins
+
+Musical coins
+= Musikmünzen
+
+Newest power-up
+= Neuestes Power-up
+
+Ocean Base
+= Ocean Base
+
+Photos
+= Fotos
+
+Picture panels
+= Bildteile
+
+Power-up
+= Power-up
+
+Rebecca: health
+= Rebecca: Gesundheit
+
+Rebecca: outfit
+= Rebecca: Kleidung
+
+Recruited
+= Angeheuert
+
+Rewards
+= Belohnungen
+
+Route 99
+= Route 99
+
+Ship accessories
+= Schiffszubehör
+
+Ship items
+= Schiffsgegenstände
+
+Ship weapons
+= Schiffswaffen
+
+Slot 1: Player 2
+= Platz 1: Spieler 2
+
+Slot 2: Player 2
+= Platz 2: Spieler 2
+
+Slot 3: Player 2
+= Platz 3: Spieler 2
+
+Sonic
+= Sonic
+
+Special keys
+= Spezialschlüssel
+
+Stage coins
+= Levelmünzen
+
+Sunset Hill
+= Sunset Hill
+
+Super Hard Mode
+= Super-Schwer-Modus
+
+Super moves
+= Spezialattacken
+
+Tails
+= Tails
+
+The Wario Hop
+= The Wario Hop
+
+The emulator's save folder: Mesen keeps <ROM name>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
+= Der Speicherordner des Emulators: Mesen legt <ROM-Name>.sav in Saves\\ ab, FCEUX in sav\\, RetroArch in saves\\
+
+Thefts
+= Diebstähle
+
+Time Attack enabled
+= Time Attack freigeschaltet
+
+Total draws
+= Unentschieden gesamt
+
+Total losses
+= Niederlagen gesamt
+
+Total wins
+= Siege gesamt
+
+Toy Kingdom
+= Toy Kingdom
+
+Twinkle Snow
+= Twinkle Snow
+
+Unlocked levels
+= Offene Level
+
+VS records
+= Versus-Rekorde
+
+Value of fish caught
+= Wert der gefangenen Fische
+
+Vyse
+= Vyse
+
+Wario's Homerun Derby
+= Wario's Homerun Derby
+
+Wario's Roulette
+= Wario's Roulette
+
+Assist trophies
+= Helfertrophäen
+
+Boards
+= Spielbretter
+
+Coaster coins
+= Münzen (Achterbahn)
+
+Coaster lives
+= Leben (Achterbahn)
+
+Coin matches
+= Münzkämpfe
+
+DK
+= DK
+
+Fighters in versus matches
+= Kämpfer in Versus-Kämpfen
+
+Game screen: coins, wins on every board, Bowser Land, every mini-game and the Mini-Game Coaster
+= Spielseite: Münzen, Siege auf jedem Brett, Bowser Land, alle Minispiele und der Mini-Game Coaster
+
+Game screen: gold, the squad, every character's stats, items and spells for all three slots
+= Spielseite: Gold, die Truppe sowie Werte, Gegenstände und Zauber jeder Figur für alle drei Slots
+
+Game screen: hidden fighters and stages, 544 trophies, 699 stickers, songs, the challenge walls, coins and records
+= Spielseite: versteckte Kämpfer und Stages, 544 Trophäen, 699 Sticker, Musikstücke, die Herausforderungswände, Münzen und Rekorde
+
+Game screen: stars, coins, boards, shop items, every mini-game and Mini-Game Island
+= Spielseite: Sterne, Münzen, Spielbretter, Ladenartikel, alle Minispiele und Mini-Game Island
+
+Golden Hammers
+= Goldene Hämmer
+
+Island coins
+= Münzen (Insel)
+
+Island lives
+= Leben (Insel)
+
+Masterpieces
+= Meisterwerke
+
+Matches reset
+= Abgebrochene Kämpfe
+
+Matches watched
+= Angesehene Kämpfe
+
+Mini-Game Coaster
+= Mini-Game Coaster
+
+Mini-Game Island
+= Mini-Game Island
+
+Mini-games
+= Minispiele
+
+Modes
+= Modi
+
+Movies
+= Videos
+
+Other matches
+= Andere Kämpfe
+
+Peach
+= Peach
+
+Self-destructs
+= Selbstzerstörungen
+
+Shop items
+= Ladenartikel
+
+Stage parts
+= Stage-Teile
+
+Stars won
+= Gewonnene Sterne
+
+Stock matches
+= Leben-Kämpfe
+
+The autosv0.bin file of a Wii save, as copied off the console or out of an emulator.
+= Die Datei autosv0.bin eines Wii-Spielstands, von der Konsole oder aus einem Emulator kopiert.
+
+The battery save of the Genesis game. The squad holds up to twelve characters.
+= Der Batteriespielstand des Mega-Drive-Spiels. Die Truppe fasst bis zu zwölf Figuren.
+
+The squad has room for twelve. Send someone to the reserve first.
+= Die Truppe hat nur zwölf Plätze. Schicke zuerst jemanden in die Reserve.
+
+Time matches
+= Zeitkämpfe
+
+Times turned on
+= Einschaltungen
+
+Wario
+= Wario
+
+Yoshi
+= Yoshi
+
+Slot 1: items and magic
+= Slot 1: Gegenstände und Magie
+
+Slot 2: items and magic
+= Slot 2: Gegenstände und Magie
+
+Slot 3: items and magic
+= Slot 3: Gegenstände und Magie
+
+The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= Der Speicherordner des Emulators: BlastEm legt ihn in einem eigenen Ordner für das Spiel ab, Kega Fusion neben dem ROM oder in seinem Batterie-RAM-Ordner, RetroArch in saves\\
+
+This amount has to be a multiple of 10.
+= Dieser Betrag muss ein Vielfaches von 10 sein.
+
+Game screen: how many of each of the 228 cards you own, the Master Medals and the Challenge Machine
+= Spielseite: wie viele du von jeder der 228 Karten besitzt, die Meister-Orden und die Herausforderungsmaschine
+
+The save of the Game Boy Color game. Choose Continue from Diary to load the changes.
+= Der Spielstand des Game-Boy-Color-Spiels. Wähle im Spiel „Continue from Diary“, um die Änderungen zu laden.
+
+Bosses and T.T.
+= Bosse und T.T.
+
+Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
+= Spielseite: Rennen, Silbermünzen, Bosse, Pokale und Schlüssel aller drei Slots, dazu Drumstick, T.T. und Adventure Two
