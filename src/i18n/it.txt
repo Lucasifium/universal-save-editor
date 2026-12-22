@@ -30744,8 +30744,8 @@ Close the world in Terraria (go back to the title screen) before saving, or the 
 Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
 = Monete. Provato nel gioco su un salvataggio di fine missione. Fai prima il backup del salvataggio: rune, strumenti di rewire ed elisir non sono ancora localizzati.
 
-Colonists' skills and passions and every silver stack can be changed. The rest of this (very large) save is kept as it is.
-= Le abilità e le passioni dei coloni e ogni pila di silver possono essere modificate. Il resto di questo salvataggio (molto grande) viene mantenuto così com'è.
+Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
+= Le abilità e le passioni dei coloni, la ricerca e ogni pila di argento possono essere modificate. Il resto di questo salvataggio (molto grande) viene mantenuto così com'è.
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = Decifrato per te; l'MD5 del salvataggio viene ricalcolato e il salvataggio viene cifrato di nuovo al salvataggio. Modifica i valori con Ricerca valori.
@@ -40722,6 +40722,15 @@ e.g. scroll, potion
 = Altri {0} senza nome nell'elenco dell'editor.
 
 # src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+
+Project
+= Progetto
+
+Now researching: {0}
+= Ricerca in corso: {0}
+
+A project is finished when its points reach its cost, shown in the game's Research tab.
+= Un progetto è completo quando i suoi punti raggiungono il costo indicato nella scheda Ricerca del gioco.
 No traits.
 = Nessun tratto.
 

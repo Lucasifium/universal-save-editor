@@ -974,6 +974,8 @@ pub mod tests {
 
     #[test]
     fn a_layout_that_does_not_read_to_its_end_opens_read_only() {
+        // The note is translated as the save is read; other tests change the language.
+        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let mut d = synthetic_packed();
         // Claim one more item than the record holds.
         let at = d.windows(2).position(|w| w == [3, 0]).unwrap();
@@ -994,6 +996,8 @@ pub mod tests {
 
     #[test]
     fn newer_characters_open_read_only() {
+        // The note is translated as the save is read; other tests change the language.
+        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let mut d = synthetic(37);
         d[4..8].copy_from_slice(&48i32.to_le_bytes());
         rehash(&mut d);

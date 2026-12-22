@@ -10,6 +10,7 @@
 - Civilization V: a new screen with every civilization's gold, the last turn, the victory conditions and the game options.
 - Civilization VII: a new screen with every civilization's gold and influence. Saves from current versions of the game work too.
 - Stellaris: edit the progress of what you are researching and your stored research points.
+- RimWorld: edit the points of the research projects in your save, so you can finish them.
 - Europa Universalis V, Victoria 3 and Imperator: Rome: screens for the country you play, with its money, manpower, technology and rulers. Ironman saves work too.
 - Star Wars: Zero Company: new screen for credits, Intel, focus points, bonds, spare gear and zone influence.
 - Samson: A Tyndalston Story: new screen for money, debt, skill points, painkillers, health and adrenaline.

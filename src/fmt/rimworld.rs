@@ -8,6 +8,8 @@
 //!   or none, so editing one may add the element after the skill's `<def>`);
 //! - each colonist's traits (swap for one the save already uses, or remove), health conditions
 //!   (severity, or cut out whole) and needs (current level);
+//! - research: points put into each project (`researchManager/progress`, a `keys` list and a
+//!   `values` list in the same order; a project is finished once it has its full cost);
 //! - silver: every thing with `<def>Silver</def>` and its `<stackCount>`.
 
 use crate::tree::{esc, unique_key, Backend, TreeDoc};
@@ -89,6 +91,9 @@ enum Leaf {
     /// A list entry that can be cut out whole (with the whitespace before it).
     Remove { rem: (usize, usize) },
 }
+
+/// Research projects cost thousands of points; this leaves room for modded ones.
+const MAX_RESEARCH: f64 = 1_000_000.0;
 
 const KEEP: &str = "Keep";
 const REMOVE: &str = "Remove";
@@ -304,6 +309,30 @@ fn player_faction(d: &[u8]) -> Option<(String, String)> {
     None
 }
 
+/// The project being researched (empty when there's none) and each project's name, points and
+/// the span of its points. None unless the names and points pair up one to one.
+#[allow(clippy::type_complexity)]
+fn research(d: &[u8]) -> Option<(String, Vec<(String, f64, usize, usize)>)> {
+    let start = find(d, b"<researchManager>", 0)?;
+    let end = elem_end(d, start, "researchManager")?;
+    let progress = find(&d[..end], b"<progress>", start)?;
+    let stop = elem_end(d, progress, "progress").filter(|&e| e <= end)?;
+    let keys = top_items(d, find(&d[..stop], b"<keys>", progress)?, "keys");
+    let values = top_items(d, find(&d[..stop], b"<values>", progress)?, "values");
+    if keys.is_empty() || keys.len() != values.len() {
+        return None;
+    }
+    let mut out = Vec::with_capacity(keys.len());
+    for (k, v) in keys.into_iter().zip(values) {
+        let (name, _, _) = child(d, "li", k.0, k.1)?;
+        let (text, s, e) = child(d, "li", v.0, v.1)?;
+        let n = text.trim().parse::<f64>().ok().filter(|n| n.is_finite())?;
+        out.push((name.trim().to_string(), n, s, e));
+    }
+    let current = child(d, "currentProj", start, end).map(|c| c.0.trim().to_string()).filter(|c| c != "null").unwrap_or_default();
+    Some((current, out))
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut leaves = vec![];
     let mut editable = HashMap::new();
@@ -476,6 +505,19 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         done = e;
     }
 
+    if let Some((current, projects)) = research(d) {
+        let mut progress = Map::new();
+        for (def, n, start, end) in projects {
+            let key = unique_key(&progress, &def);
+            leaf(format!("/Research/Progress/{}", esc(&key)), Leaf::Float { start, end, min: 0.0, max: MAX_RESEARCH }, &mut leaves);
+            progress.insert(key, Value::from(n));
+        }
+        let mut r = Map::new();
+        r.insert("Current project".into(), Value::from(current));
+        r.insert("Progress".into(), Value::Object(progress));
+        root.insert("Research".into(), Value::Object(r));
+    }
+
     // Silver stacks.
     let mut silver = Map::new();
     let mut total: i64 = 0;
@@ -530,7 +572,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     trait_labels.push(REMOVE_TRAIT.to_string());
     let backend = RwBackend { data: Arc::new(d.to_vec()), leaves, passions: Arc::new(passions), traits: Arc::new(trait_labels) };
     Ok(TreeDoc::new(Value::Object(root), editable, "RimWorld save", Box::new(backend)).with_note(
-        crate::i18n::tx("Colonists' skills and passions and every silver stack can be changed. The rest of this (very large) save is kept as it is."),
+        crate::i18n::tx("Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is."),
     ))
 }
 
@@ -633,6 +675,24 @@ mod tests {
         assert_eq!(back.view["Colonists"]["Human1"]["Traits"].as_object().unwrap().len(), 1);
     }
 
+    #[test]
+    fn research_points() {
+        const R: &str = "<researchManager>\n<currentProj>Batteries</currentProj>\n<progress>\n<keys>\n<li>Electricity</li>\n<li>Batteries</li>\n</keys>\n<values>\n<li>1600</li>\n<li>10.5</li>\n</values>\n</progress>\n</researchManager>";
+        let d = SAMPLE.replacen("<maps>", &format!("{R}<maps>"), 1);
+        let mut doc = parse(d.as_bytes()).unwrap();
+        assert_eq!(doc.view["Research"]["Current project"], "Batteries");
+        assert_eq!(doc.view["Research"]["Progress"]["Electricity"], 1600.0);
+        assert_eq!(doc.to_bytes().unwrap(), d.as_bytes());
+        doc.set("/Research/Progress/Batteries", Value::from(400)).unwrap();
+        assert!(doc.set("/Research/Progress/Batteries", Value::from(-1)).is_err());
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(String::from_utf8(out.clone()).unwrap(), d.replace("<li>10.5</li>", "<li>400</li>"));
+        assert_eq!(parse(&out).unwrap().view["Research"]["Progress"]["Batteries"], 400.0);
+        // Names and points that don't pair up are left alone.
+        let odd = d.replace("<li>10.5</li>\n", "");
+        assert!(parse(odd.as_bytes()).unwrap().view.get("Research").is_none());
+    }
+
     /// A skill whose level or passion tag isn't closed is left out, not a crash.
     #[test]
     fn unclosed_skill_tags_are_skipped() {
@@ -659,6 +719,16 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         for (k, v) in doc.view["Colonists"].as_object().unwrap() {
             println!("{k}: traits {} needs {} health {}", v["Traits"], v["Needs"], v["Health"]);
+        }
+        // Finish the first research project, and only that.
+        if let Some(k) = doc.view["Research"]["Progress"].as_object().and_then(|m| m.keys().next().cloned()) {
+            let mut r = doc.clone();
+            r.set(&format!("/Research/Progress/{}", crate::tree::esc(&k)), Value::from(1234.5)).unwrap();
+            let out = r.to_bytes().unwrap();
+            let changed: Vec<_> = String::from_utf8_lossy(&d).lines().zip(String::from_utf8_lossy(&out).lines()).filter(|(a, b)| a != b).map(|(a, b)| format!("{} -> {}", a.trim(), b.trim())).collect();
+            println!("research {k}: {changed:?}");
+            assert_eq!(changed.len(), 1);
+            assert_eq!(parse(&out).unwrap().view, r.view);
         }
         // Edit the first colonist's first trait, need and condition, then read it back.
         let mut doc = doc;
