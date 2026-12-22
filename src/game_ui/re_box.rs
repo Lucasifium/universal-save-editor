@@ -60,7 +60,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx, s: &Spec) {
                 item = names.iter().find(|h| Some(h.1) == to.as_str()).map(|h| h.0);
             }
             ui.label(tr("Count"));
-            let r = ui.add(egui::DragValue::new(&mut n).range(1..=99));
+            let r = crate::widgets::drag(ui, egui::DragValue::new(&mut n).range(1..=99));
             r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, tr("Count")));
             if ui.add_enabled(item.is_some(), egui::Button::new(tr("Add"))).clicked() {
                 cx.set(&id, Value::from(item.unwrap_or_default()));

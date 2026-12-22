@@ -3458,14 +3458,14 @@ Gear you add early lets you into places the story opens later. Shop upgrades are
 SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first.
 = SaveGame.txt z %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (każdy znak jest zaszyfrowany, odszyfrowywany i szyfrowany ponownie). Odłamki czasu, sprzęt, czas gry, zgony i Nowa gra+ każdego zapisu. Najpierw zamknij grę.
 
-Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you
-= Ekran gry: odłamki czasu, sprzęt, czas gry, zgony i liczba Nowej gry+ każdego zapisu. Zaszyfrowany tekst jest odszyfrowywany i szyfrowany ponownie
+Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count
+= Ekran gry: odłamki czasu, sprzęt, czas gry, zgony i liczba Nowej gry+ każdego zapisu
 
 GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.
 = GameData.gd z AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, odczyt i zapis w miejscu). Klejnoty chaosu, czas gry, stroje, arkana i relikwie. Najpierw zamknij grę.
 
-Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock. .NET BinaryFormatter, read and written in place
-= Ekran gry: klejnoty chaosu, czas gry, stroje oraz wszystkie arkana, popisowe i relikwie do odblokowania. .NET BinaryFormatter, odczyt i zapis w miejscu
+Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock
+= Ekran gry: klejnoty chaosu, czas gry, stroje oraz wszystkie arkana, popisowe i relikwie do odblokowania
 
 # src/games.rs
 
@@ -7335,11 +7335,11 @@ Beastling Call
 Elegy of the Deep
 = Elegy of the Deep
 
-Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods; decrypted and encrypted again on save
-= Ekran gry: geo, maski, nacięcia, blada ruda, wszystkie amulety i zdolności, zaklęcia, mapy i pinezki, Dziennik Łowcy, stacje jeleni i Sala Bogów; odszyfrowane i ponownie zaszyfrowane przy zapisie
+Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods
+= Ekran gry: geo, maski, nacięcia, blada ruda, wszystkie amulety i zdolności, zaklęcia, mapy i pinezki, Dziennik Łowcy, stacje jeleni i Sala Bogów
 
-Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal; decrypted and encrypted again on save. Has a Max crafting materials button
-= Ekran gry: różańce, odłamki muszli, maski, jedwab, igła, zdolności, herby, wszystkie narzędzia i umiejętności jedwabiu, przedmioty, mapy, stacje i Dziennik Łowcy; odszyfrowane i ponownie zaszyfrowane przy zapisie. Z przyciskiem „Maksymalna liczba materiałów do wytwarzania”
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal. Has a Max crafting materials button
+= Ekran gry: różańce, odłamki muszli, maski, jedwab, igła, zdolności, herby, wszystkie narzędzia i umiejętności jedwabiu, przedmioty, mapy, stacje i Dziennik Łowcy. Z przyciskiem „Maksymalna liczba materiałów do wytwarzania”
 
 # src/game_ui/re_box.rs
 
@@ -35275,8 +35275,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot)
 = Ekran gry: żetony Terra, poziomy terraformacji każdej planety, Twój tlen, pragnienie i zdrowie, ustawienia gry oraz surowce w plecaku (z przyciskiem Maksymalna liczba materiałów do wytwarzania, który wypełnia wolne sloty, ponieważ każdy przedmiot zajmuje jeden slot)
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Has a Max crafting materials button
-= Ekran gry: złoto Willa, upłynięte dni, zainwestowane pieniądze bankiera oraz plecak i wyposażone przedmioty według nazwy z ich ilościami i poziomami zaklęć. Otwiera się jako JSON i jest zapisywany z powrotem tak samo. Z przyciskiem „Maksymalna liczba materiałów do wytwarzania”
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Has a Max crafting materials button
+= Ekran gry: złoto Willa, upłynięte dni, zainwestowane pieniądze bankiera oraz plecak i wyposażone przedmioty według nazwy z ich ilościami i poziomami zaklęć. Z przyciskiem „Maksymalna liczba materiałów do wytwarzania”
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree
 = Ekran gry: pieniądze i HP Yagamiego; odszyfrowane kluczem gry, a suma kontrolna pozostaje poprawna, każda inna wartość w Drzewie
@@ -35323,8 +35323,8 @@ Game screen: cash, every tool's ammunition and range, damage and size upgrades
 Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 = Ekran gry: gotówka, paliwo, amunicja, zaopatrzenie i dzień wyprawy
 
-Game screen: cash, kudos and hard mode. .NET BinaryFormatter, read and written in place
-= Ekran gry: gotówka, kudos i tryb trudny. .NET BinaryFormatter, odczytywany i zapisywany w miejscu
+Game screen: cash, kudos and hard mode
+= Ekran gry: gotówka, kudos i tryb trudny
 
 Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
 = Ekran gry: gotówka, poziom, XP oraz punkty umiejętności i perków profilu, odczytywane z własnych definicji typów pliku ADF i edytowane w miejscu
@@ -35332,8 +35332,8 @@ Game screen: cash, level, XP and the skill and perk points of the profile, read 
 Game screen: cash, level, experience, skill points and hard mode. Plain JSON
 = Ekran gry: gotówka, poziom, doświadczenie, punkty umiejętności i tryb trudny. Zwykły JSON
 
-Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt). .NET BinaryFormatter, read and written in place; the vehicle, garden and other files open for Tree editing
-= Ekran gry: gotówka, liczniki gracza oraz flagi trybu trudnego i permadeath (marguerite.txt). .NET BinaryFormatter, odczytywany i zapisywany w miejscu; pliki pojazdów, ogrodu i inne otwierają się do edycji w Drzewie
+Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt); the vehicle, garden and other files open for Tree editing
+= Ekran gry: gotówka, liczniki gracza oraz flagi trybu trudnego i permadeath (marguerite.txt)
 
 Game screen: cash
 = Ekran gry: gotówka
@@ -35452,11 +35452,8 @@ Game screen: every Mania Mode and Encore Mode slot (state, character, zone, live
 Game screen: every faction's money, influence, operations, research, boost, mission control and space resources
 = Ekran gry: pieniądze, wpływy, operacje, badania, wzmocnienie, kontrola misji i zasoby kosmiczne każdej frakcji
 
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read and round-tripped on Warhammer II and Troy campaign saves
-= Ekran gry: skarbiec każdej frakcji, Twój jako pierwszy, z przyciskiem do jego napełnienia. Kampania wewnątrz zapisu jest rozpakowywana, edytowana z ponownie wyliczonymi wszystkimi rozmiarami nad nią i pakowana ponownie (plik rośnie). Odczytano i zapisano z powrotem na zapisach kampanii Warhammer II i Troy
-
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows)
-= Ekran gry: skarbiec każdej frakcji, Twój jako pierwszy, z przyciskiem do jego napełnienia. Kampania wewnątrz zapisu jest rozpakowywana, edytowana z ponownie wyliczonymi wszystkimi rozmiarami nad nią i pakowana ponownie (plik rośnie)
+Game screen: every faction's treasury, yours first, with a button to fill it
+= Ekran gry: skarbiec każdej frakcji, Twój jako pierwszy, z przyciskiem do jego napełnienia
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = Ekran gry: każdy plik we flashu z jego monetami, poziom, doświadczenie, HP/PP, statystyki bazowe i przedmioty każdego członka drużyny oraz Djinny według żywiołu (daj jednego postaci, ustaw go lub odłóż w gotowości, albo zabierz); w Golden Sun wybory fabularne, które hasło przenosi do The Lost Age; sumy kontrolne pozostają poprawne.
@@ -35542,8 +35539,8 @@ Game screen: for every save on the Controller Pak the lives and each level's red
 Game screen: francs and Creed Points, smoke bombs, berserk darts, medicine, bullets, cherry bombs and stun grenades. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks
 = Ekran gry: franki i Creed Points, bomby dymne, strzałki szału, lekarstwa, kule, wiśniowe bomby i granaty ogłuszające. Zapis jest odszyfrowywany (klucz konta jest wyliczany z pliku), rozpakowywany i pakowany ponownie wraz z kontrolami bloków
 
-Game screen: funds, hull tier, sanity and catch counts. .NET BinaryFormatter, read and written in place
-= Ekran gry: fundusze, poziom kadłuba, poczytalność i liczby połowów. .NET BinaryFormatter, odczytywany i zapisywany w miejscu
+Game screen: funds, hull tier, sanity and catch counts
+= Ekran gry: fundusze, poziom kadłuba, poczytalność i liczby połowów
 
 Game screen: funds, months and days passed, difficulty, scientists and engineers, every soldier's rank, missions, kills and stats, and the stores of the first three bases, from an OpenXcom or OpenXcom Extended save (also plays The X-Com Files and X-Piratez). The data part of the file is rewritten on save
 = Ekran gry: fundusze, upłynięte miesiące i dni, poziom trudności, naukowcy i inżynierowie, ranga, misje, zabójstwa i statystyki każdego żołnierza oraz zapasy pierwszych trzech baz, z zapisu OpenXcom lub OpenXcom Extended (obsługuje też The X-Com Files i X-Piratez). Część danych pliku jest zapisywana ponownie przy zapisie
@@ -35689,8 +35686,8 @@ Game screen: magic crystals, ancient blood, chaos cores, the permanent upgrade l
 Game screen: meat (money), level, experience, the class and resistances, the stats, skills and perks by name, and the inventory with quantities
 = Ekran gry: mięso (pieniądze), poziom, doświadczenie, klasa i odporności, statystyki, umiejętności i perki według nazw oraz ekwipunek z ilościami
 
-Game screen: memento souls, red souls, souls, upgrade levels, health and difficulty. .NET BinaryFormatter, read and written in place
-= Ekran gry: dusze memento, czerwone dusze, dusze, poziomy ulepszeń, zdrowie i poziom trudności. .NET BinaryFormatter, odczytywany i zapisywany w miejscu
+Game screen: memento souls, red souls, souls, upgrade levels, health and difficulty
+= Ekran gry: dusze memento, czerwone dusze, dusze, poziomy ulepszeń, zdrowie i poziom trudności
 
 Game screen: metal shards, skill points and every named resource, with level and experience shown. Has a Max crafting materials button
 = Ekran gry: odłamki metalu, punkty umiejętności i każdy nazwany zasób, z pokazanymi poziomem i doświadczeniem. Z przyciskiem „Maksymalna liczba materiałów do wytwarzania”
@@ -40639,8 +40636,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
 = Ekran gry: zenny, punkty gildii i punkty rangi łowcy każdego łowcy, skrzynia przedmiotów według nazw z możliwością dodawania, ilości w torbie oraz ozdoby każdego łowcy, które też możesz dodawać. Zaszyfrowane zapisy otwierają się z twoim kontem Steam
 
-Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save
-= Ekran gry: pesety, spinele i liczba wszystkiego w walizce, według nazwy (broń, amunicja, zioła, skarby, przedmioty kluczowe i amulety). Odszyfrowywany Twoim kontem Steam i ponownie szyfrowany przy zapisie
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms)
+= Ekran gry: pesety, spinele i liczba wszystkiego w walizce, według nazwy (broń, amunicja, zioła, skarby, przedmioty kluczowe i amulety)
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
@@ -44260,8 +44257,8 @@ Dairy
 <world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
 = <świat>.vcdbs w %APPDATA%\VintagestoryData\Saves. Zdrowie i jedzenie pierwszego gracza oraz rozmiar każdego stosu na pasku szybkiego dostępu i w plecaku z torbami (gra może przyciąć stos powyżej limitu). Najpierw zamknij grę.
 
-Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Has a Max crafting materials button
-= Widok gry: zdrowie i jedzenie pierwszego gracza oraz rozmiar każdego stosu na pasku szybkiego dostępu i w plecaku z torbami (nazwy z listy przedmiotów świata), zmieniane w bazie danych świata. Z przyciskiem „Maksymalna liczba materiałów do wytwarzania”
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list). Has a Max crafting materials button
+= Widok gry: zdrowie i jedzenie pierwszego gracza oraz rozmiar każdego stosu na pasku szybkiego dostępu i w plecaku z torbami (nazwy z listy przedmiotów świata). Z przyciskiem „Maksymalna liczba materiałów do wytwarzania”
 
 # Necesse
 players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
@@ -46706,8 +46703,8 @@ Enchanting
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = Poziom każdej umiejętności, od 15 do 100. Statystyka „Skill Increases” zmienia się razem z nim; poziom postaci i punkty atutów się nie zmieniają.
 
-Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Has a Max crafting materials button
-= Ekran gry: gil, postęp fabuły i bilans Triple Triad, doświadczenie, HP i premie do statystyk drużyny, cała zgromadzona magia, Guardian Forces, torba i karty Triple Triad (także zapisy wersji PC z 2000 roku). Zapis jest rozpakowywany i pakowany ponownie, a jego CRC jest zapisywane od nowa. Z przyciskiem „Maksymalna liczba materiałów do wytwarzania”
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). Has a Max crafting materials button
+= Ekran gry: gil, postęp fabuły i bilans Triple Triad, doświadczenie, HP i premie do statystyk drużyny, cała zgromadzona magia, Guardian Forces, torba i karty Triple Triad (także zapisy wersji PC z 2000 roku). Z przyciskiem „Maksymalna liczba materiałów do wytwarzania”
 
 1 agent
 = 1 agent
