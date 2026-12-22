@@ -1,0 +1,31 @@
+name = "Mist Survival"
+tab = "Survivor"
+accent = [120, 150, 140]
+kind = "Unreal Engine save (MistSaveClass_C)"
+markers = ["/Sav_Player_StatSurvival", "/Sav_Player_Item_Inventory", "/Sav_DateAndTime"]
+subtitle = 'MST.sav from AppData\Local\Mist21\Saved\SaveGames. Health, stamina, the day, and everything in the backpack and quick slots. Close the game first.'
+tiles = [
+    ["Health", "/Sav_Player_StatSurvival/PL_Stat_HP_25_F46FF2924224F7761CA347B707EF923B"],
+    ["Stamina", "/Sav_Player_StatSurvival/PL_Stat_Stamina_26_B1118F63470A9B91A43E768AEF9570FC"],
+    ["Day", "/Sav_DateAndTime/sav_DayCount_6_7F130BB342B9A4B62D644FA88F7378D3"],
+]
+
+[[tables]]
+title = "Backpack"
+path = "/Sav_Player_Item_Inventory"
+name = ["/item_name_28_6D23A7EA4154DA0AECA36ABE7F64265F"]
+cols = [
+    ["Count", "/item_contained_29_912E874D48C3CAFB70FC14936586CD3C"],
+    ["Condition", "/item_durability_30_7EDE1CA44C1CF6CFA38FFD9E338DBCF7"],
+    ["Rounds loaded", "/Gun_Ammo_In_Magazine_50_9B26849840558AB216BC6DB412C440FE"],
+]
+
+[[tables]]
+title = "Quick slots"
+path = "/Sav_Player_Item_Hotkey"
+name = ["/item_name_28_6D23A7EA4154DA0AECA36ABE7F64265F"]
+cols = [
+    ["Count", "/item_contained_29_912E874D48C3CAFB70FC14936586CD3C"],
+    ["Condition", "/item_durability_30_7EDE1CA44C1CF6CFA38FFD9E338DBCF7"],
+    ["Rounds loaded", "/Gun_Ammo_In_Magazine_50_9B26849840558AB216BC6DB412C440FE"],
+]

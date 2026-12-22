@@ -5,7 +5,7 @@
 use crate::i18n::{tr, trf};
 use crate::widgets::{ListBox, ScrollLock};
 use super::{columns, fact, fit_rows as item_rows, fmt_num, hero, panel, tabs, GameCtx};
-use crate::fmt::larian::ATTRIBUTES;
+use crate::fmt::larian::{ATTRIBUTES, DOS1_ATTRIBUTES};
 use crate::tree::esc;
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
@@ -58,21 +58,27 @@ pub fn dos2(ui: &mut Ui, cx: &mut GameCtx) {
     columns(ui, 360.0, 2, |ui, col| {
         if col == 0 {
             panel(ui, "Attributes", |ui| {
-                if !ATTRIBUTES.iter().any(|a| cx.num(&format!("{base}/Attributes/{a}")).is_some()) {
+                let first = cx.get(&format!("{base}/Attributes/Dexterity")).is_some();
+                let names = if first { DOS1_ATTRIBUTES } else { ATTRIBUTES };
+                if !names.iter().any(|a| cx.num(&format!("{base}/Attributes/{a}")).is_some()) {
                     // Without this the panel showed only the note about base points, over nothing.
                     ui.weak(tr("This save doesn't list this character's attributes."));
                     return;
                 }
-                let rows: Vec<(&str, String)> = ATTRIBUTES.iter().map(|a| (*a, format!("{base}/Attributes/{a}"))).collect();
+                let rows: Vec<(&str, String)> = names.iter().map(|a| (*a, format!("{base}/Attributes/{a}"))).collect();
                 cx.open_attributes(ui, &rows);
-                ui.weak(tr("Base points (10 is the starting value), before items and talents."));
+                if first {
+                    ui.weak(tr("Base values before items and skills."));
+                } else {
+                    ui.weak(tr("Base points (10 is the starting value), before items and talents."));
+                }
             });
         } else {
             panel(ui, "Character", |ui| {
                 super::row_grid(ui, ("dos2_char", t), [14.0, 6.0], 120.0).show(ui, |ui| {
                     cx.grid_row(ui, "Experience", &at("Experience"), 120.0);
                     cx.grid_row(ui, "Vitality", &at("Vitality"), 100.0);
-                    for k in ["Attribute points", "Combat ability points", "Civil ability points", "Talent points"] {
+                    for k in ["Attribute points", "Ability points", "Combat ability points", "Civil ability points", "Talent points"] {
                         cx.grid_row(ui, k, &format!("{base}/Points/{k}"), 80.0);
                     }
                 });
@@ -136,21 +142,8 @@ fn abilities_and_talents(ui: &mut Ui, cx: &mut GameCtx, base: &str, t: usize) {
     if !talents.is_empty() {
         let on = talents.iter().filter(|n| cx.flag(&format!("{}/{}", group("Talents"), esc(n)))).count();
         panel(ui, &trf("Talents ({0} of {1})", &[&on, &talents.len()]), |ui| {
-            super::row_columns(ui, 200.0, talents.len(), |ui, range, _| {
-                for n in &talents[range] {
-                    let p = format!("{}/{}", group("Talents"), esc(n));
-                    let mut v = cx.flag(&p);
-                    let mut text = RichText::new(*n);
-                    if cx.modified(&p) {
-                        text = text.color(theme_fg(ui, crate::theme::MODIFIED));
-                    }
-                    let r = crate::widgets::square(ui, |ui| ui.add_enabled(cx.can_edit(&p), egui::Checkbox::new(&mut v, text)));
-                    super::find_mark(ui, r.rect, n);
-                    if r.changed() {
-                        cx.set(&p, Value::from(i64::from(v)));
-                    }
-                }
-            });
+            let rows: Vec<(String, String)> = talents.iter().map(|n| (n.to_string(), format!("{}/{}", group("Talents"), esc(n)))).collect();
+            ticks(ui, cx, &rows, |v| Value::from(i64::from(v)));
             ui.weak(tr("Tick a talent to give it, untick it to take it away; talent points aren't changed. Racial, quest and Gift Bag talents aren't listed and stay as they are."));
         });
     }
@@ -158,9 +151,74 @@ fn abilities_and_talents(ui: &mut Ui, cx: &mut GameCtx, base: &str, t: usize) {
         let names: Vec<String> = skills.iter().filter_map(|v| v.as_str().map(str::to_string)).collect();
         panel(ui, &trf("Skills learned ({0})", &[&names.len()]), |ui| {
             ui.add(egui::Label::new(names.join("  \u{00B7}  ")).wrap());
-            ui.weak(tr("The skills this character has learned, as the game names them. They are shown, not changed."));
         });
     }
+    learn_skills(ui, cx, &group("Learn skills"), t);
+}
+
+/// Check boxes in columns: (label, the value's place), with `value` making what is stored.
+fn ticks(ui: &mut Ui, cx: &mut GameCtx, rows: &[(String, String)], value: impl Fn(bool) -> Value) {
+    super::row_columns(ui, 200.0, rows.len(), |ui, range, _| {
+        for r in &rows[range] {
+            tick(ui, cx, r, &value);
+        }
+    });
+}
+
+fn tick(ui: &mut Ui, cx: &mut GameCtx, (n, p): &(String, String), value: &dyn Fn(bool) -> Value) {
+    let mut v = cx.flag(p);
+    let mut text = RichText::new(n);
+    if cx.modified(p) {
+        text = text.color(theme_fg(ui, crate::theme::MODIFIED));
+    }
+    let r = crate::widgets::square(ui, |ui| ui.add_enabled(cx.can_edit(p), egui::Checkbox::new(&mut v, text)));
+    super::find_mark(ui, r.rect, n);
+    if r.changed() {
+        cx.set(p, value(v));
+    }
+}
+
+/// The skill books' skills this character hasn't learned, by school, with boxes to tick.
+fn learn_skills(ui: &mut Ui, cx: &mut GameCtx, at: &str, t: usize) {
+    let schools: Vec<(String, Vec<(String, String)>)> = keys(cx, at)
+        .into_iter()
+        .map(|s| {
+            let p = format!("{at}/{}", esc(&s));
+            let rows = keys(cx, &p).into_iter().map(|n| (n.clone(), format!("{p}/{}", esc(&n)))).collect();
+            (s, rows)
+        })
+        .collect();
+    if schools.is_empty() {
+        return;
+    }
+    let chosen = schools.iter().flat_map(|s| &s.1).filter(|r| cx.flag(&r.1)).count();
+    panel(ui, "Learn skills", |ui| {
+        let q = super::screens2::filter_box(ui, "dos2_learn", tr("skill…"));
+        if chosen > 0 {
+            ui.label(RichText::new(trf("{0} to learn", &[&chosen])).strong());
+        }
+        egui::ScrollArea::vertical().show_list(ui, ("dos2_learn_list", t), 600.0, |ui| {
+            for (school, rows) in &schools {
+                let rows: Vec<(String, String)> = rows.iter().filter(|r| q.is_empty() || r.0.to_lowercase().contains(&q)).cloned().collect();
+                if rows.is_empty() {
+                    continue;
+                }
+                ui.label(RichText::new(crate::i18n::tr_any(school)).strong());
+                // The same number of columns for every school, so the boxes line up.
+                let n = ((ui.available_width() / 210.0) as usize).max(1);
+                egui::Grid::new(("dos2_learn_grid", t, school)).num_columns(n).min_col_width(ui.available_width() / n as f32 - 12.0).spacing([12.0, 6.0]).show(ui, |ui| {
+                    for line in rows.chunks(n) {
+                        for r in line {
+                            tick(ui, cx, r, &Value::from);
+                        }
+                        ui.end_row();
+                    }
+                });
+                ui.add_space(6.0);
+            }
+        });
+        ui.weak(tr("The skills taught by skill books that this character doesn't know. A ticked skill is learned when you save. In the game it shows up in the skill list, and can be memorised once the character has the ability levels it needs."));
+    });
 }
 
 /// "Add items": who gets them, and an amount per item kind (see `fmt::larian_add` and

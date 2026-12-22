@@ -1,0 +1,11 @@
+name = "The Dark Occult"
+tab = "House"
+accent = [100, 90, 120]
+kind = "Unreal Engine save (TCHSaveGame_BP_C)"
+markers = ["/Talisman_Count", "/VoodooDoll_Count", "/CrowEye_Count"]
+subtitle = 'gamesaveslot_01.sav (one file per slot) from AppData\Local\The_Dark_Occult\Saved\SaveGames. Talismans, voodoo dolls and crow eyes. Close the game first.'
+tiles = [
+    ["Talismans", "/Talisman_Count"],
+    ["Voodoo dolls", "/VoodooDoll_Count"],
+    ["Crow eyes", "/CrowEye_Count"],
+]

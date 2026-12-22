@@ -1,0 +1,30 @@
+name = "Miasma Chronicles"
+tab = "Squad"
+accent = [90, 170, 120]
+kind = "Unreal Engine save (ZoneSavegame)"
+markers = ["/PlayerUnits", "/Inventory/Scrap", "/ExpeditionLocation", "/MarketData", "/TimePlayedRealtime"]
+subtitle = 'Slot1.sav (one file per slot) from AppData\Local\Miasma\Saved\SaveGames\Session1. Plastic, what each trader can pay, and the level, stat points and hit points of the squad. Close the game first.'
+tiles = [
+    ["Plastic", "/Inventory/Scrap"],
+]
+
+[[tables]]
+title = "Squad"
+path = "/PlayerUnits"
+name = ["/Name"]
+only = ["Elvis", "Diggs", "Jade", "BhaMahdi"]
+cols = [
+    ["Level", "/SquadLevel"],
+    ["Stat points", "/StatPoints"],
+    ["Hit points", "/Hitpoints"],
+]
+names = [
+    ["BhaMahdi", "Bha Mahdi"],
+]
+
+[[tables]]
+title = "Traders"
+path = "/MarketData"
+cols = [
+    ["Plastic", "/MarketMoney"],
+]

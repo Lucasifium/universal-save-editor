@@ -7,6 +7,7 @@
 //! edit numbers in place; everything else is kept byte for byte.
 
 use super::fields::{Builder, Checksum, Kind};
+use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 const ME2_DIFFICULTY: [&str; 5] = ["Casual", "Normal", "Veteran", "Hardcore", "Insanity"];
@@ -96,17 +97,40 @@ impl R<'_, '_> {
             let name = self.string()?;
             let rank_at = self.pos;
             self.skip(4)?;
+            let upgrades_at = self.pos;
             if self.me3() {
                 self.skip(6 * 4)?;
             }
             let class = self.string()?;
             self.skip(4)?;
             let label = if name.is_empty() || name == "None" { class } else { name };
+            if self.me3() {
+                self.upgrades(base, &label, upgrades_at);
+            }
             let mut p: Vec<&str> = base.to_vec();
             p.push(&label);
             self.b.ranged(&p, rank_at, Kind::F32, 0, 6);
         }
         Ok(())
+    }
+
+    /// The upgrade picked at ranks 4, 5 and 6 of a Mass Effect 3 power. Each rank has two
+    /// numbers, one per upgrade; the picked one holds 1, 2 or 3 (for ranks 4, 5 and 6), the
+    /// other 0. Anything else is left alone.
+    fn upgrades(&mut self, base: &[&str], power: &str, at: usize) {
+        let mut path: Vec<&str> = base.to_vec();
+        path.pop();
+        path.extend(["Power upgrades", power, ""]);
+        for (i, rank) in ["Rank 4", "Rank 5", "Rank 6"].into_iter().enumerate() {
+            let at = at + i * 8;
+            let mark = i as u64 + 1;
+            let options = [(tx("Not picked").to_string(), 0), (tx("First upgrade").to_string(), mark), (tx("Second upgrade").to_string(), mark << 32)];
+            let now = self.b.d.get(at..at + 8).map(|b| u64::from_le_bytes(b.try_into().unwrap()));
+            if options.iter().any(|o| Some(o.1) == now) {
+                *path.last_mut().unwrap() = rank;
+                self.b.pick(&path, at, Kind::U64, &options);
+            }
+        }
     }
 
     fn loadout(&mut self) -> Result<(), String> {
@@ -305,9 +329,9 @@ fn player(r: &mut R) -> Result<(), String> {
     let first = r.string()?;
     r.b.info(&["Shepard", "First name"], first);
     r.skip(4)?; // last name (string id)
-    r.b.named(&["Shepard", "Origin"], r.pos, Kind::U8, &["None", "Spacer", "Colonist", "Earthborn"]);
+    r.b.named(&["Shepard", "Origin"], r.pos, Kind::U8, &["None", tx("Spacer"), tx("Colonist"), tx("Earthborn")]);
     r.skip(1)?;
-    r.b.named(&["Shepard", "Reputation"], r.pos, Kind::U8, &["None", "Survivor", "War Hero", "Ruthless"]);
+    r.b.named(&["Shepard", "Reputation"], r.pos, Kind::U8, &["None", "Survivor", tx("War Hero"), tx("Ruthless")]);
     r.skip(1)?;
     r.ranged(&["Shepard", "Talent points"], Kind::I32, 0, 9999)?;
     for _ in 0..3 {
@@ -447,6 +471,33 @@ fn squad_name(tag: &str) -> String {
 mod tests {
     use super::*;
     use serde_json::Value;
+
+    #[test]
+    fn power_upgrades_are_read_and_written() {
+        let mut d = 5f32.to_le_bytes().to_vec();
+        for n in [1i32, 0, 0, 2, 0, 0] {
+            d.extend(n.to_le_bytes());
+        }
+        // A pair the game never writes is left out.
+        let mut odd = d.clone();
+        odd[8..12].copy_from_slice(&1i32.to_le_bytes());
+        let read = |d: &[u8]| {
+            let mut b = Builder::new(d);
+            R { b: &mut b, pos: 0, version: 59 }.upgrades(&["Squad", "Liara", "Powers"], "Warp", 4);
+            b.finish("Test", Checksum::None)
+        };
+        let mut doc = read(&d);
+        let at = "/Squad/Liara/Power upgrades/Warp";
+        assert_eq!(doc.view.pointer(at), Some(&serde_json::json!({"Rank 4": "First upgrade", "Rank 5": "Second upgrade", "Rank 6": "Not picked"})));
+        doc.set(&format!("{at}/Rank 4"), "Second upgrade".into()).unwrap();
+        doc.set(&format!("{at}/Rank 6"), "First upgrade".into()).unwrap();
+        assert!(doc.set(&format!("{at}/Rank 6"), "Third".into()).is_err());
+        let out = doc.to_bytes().unwrap();
+        let nums: Vec<i32> = out[4..].chunks(4).map(|c| i32::from_le_bytes(c.try_into().unwrap())).collect();
+        assert_eq!(nums, [0, 1, 0, 2, 3, 0]);
+        assert_eq!(out[..4], d[..4]);
+        assert!(read(&odd).view.pointer(&format!("{at}/Rank 4")).is_none());
+    }
 
     /// Research aid: SAVE_EDITOR_ME = a .pcsav to read.
     #[test]

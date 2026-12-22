@@ -1,0 +1,20 @@
+name = "Grain Rot"
+tab = "Stash"
+accent = [190, 160, 90]
+kind = "Unreal Engine save (HeldenSaveGame)"
+markers = ["/StashMoney/Scraps", "/StashMoney/Artifacts", "/DungeonLevel"]
+subtitle = '''SaveGame_0_0.sav (the host's save) from AppData\Local\Helden\Saved\SaveGames. The scraps, gold and artifacts in the stash, the day and the dungeon record. Close the game first.'''
+tiles = [
+    ["Scraps", "/StashMoney/Scraps"],
+    ["Gold", "/StashMoney/Gold"],
+    ["Artifacts", "/StashMoney/Artifacts"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Day", "/CurrentDay"],
+    ["Dungeon level", "/DungeonLevel"],
+    ["Dungeons won", "/DungeonWins"],
+    ["Dungeons lost", "/DungeonFails"],
+]

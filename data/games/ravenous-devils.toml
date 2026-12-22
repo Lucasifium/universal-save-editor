@@ -1,0 +1,18 @@
+name = "Ravenous Devils"
+tab = "Shop"
+accent = [150, 40, 50]
+kind = "Unreal Engine save (DespicableDuo_SaveGame_C)"
+markers = ["/Money", "/IngredientsLeft", "/TargetReadyToBeKilled"]
+subtitle = 'Save_01.sav (one file per slot) from AppData\Local\Ravenous_Devils\Saved\SaveGames. Money, the day and every ingredient. Close the game first.'
+tiles = [
+    ["Money", "/Money"],
+    ["Day", "/ReportData/Day"],
+]
+
+[[lists]]
+title = "Ingredients"
+path = "/IngredientsLeft"
+shape = "map"
+names = [
+    ["GroundedMeat", "Ground meat"],
+]
