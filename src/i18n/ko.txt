@@ -3682,6 +3682,20 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2}포인트 중 {1} 사용
 
+# src/game_ui/sims.rs
+
+Teaches this household's teens and grown-ups every listed skill they don't have, at its highest level. The packs a skill belongs to must be installed.
+= 이 가구의 십대 이상 심에게 아직 없는 목록의 모든 스킬을 최고 레벨로 가르칩니다. 스킬이 속한 팩이 설치되어 있어야 합니다.
+
+Every listed skill is already learned.
+= 목록의 모든 스킬을 이미 배웠습니다.
+
+Teach a skill:
+= 스킬 가르치기:
+
+Teach only skills from packs you have.
+= 가지고 있는 팩의 스킬만 가르치세요.
+
 # src/game_ui/farming.rs
 
 Farming Simulator

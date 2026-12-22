@@ -3682,6 +3682,20 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}：已用 {1}/{2} 点
 
+# src/game_ui/sims.rs
+
+Teaches this household's teens and grown-ups every listed skill they don't have, at its highest level. The packs a skill belongs to must be installed.
+= 让这个家庭中青少年及以上的模拟市民以最高等级学会列表中尚未拥有的所有技能。技能所属的资料片必须已安装。
+
+Every listed skill is already learned.
+= 列表中的技能已全部学会。
+
+Teach a skill:
+= 教授技能：
+
+Teach only skills from packs you have.
+= 只教授你拥有的资料片中的技能。
+
 # src/game_ui/farming.rs
 
 Farming Simulator
