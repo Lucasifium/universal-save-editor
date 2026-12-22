@@ -1,0 +1,85 @@
+name = "Tomb Raider IV-VI Remastered"
+tab = "Lara"
+accent = [90, 120, 150]
+kind = "Tomb Raider IV-VI Remastered save"
+markers = []
+subtitle = '''savegame.dat from the numbered folder in %APPDATA%\TRX2. Every save is a row, named by its number and level; -1 means unlimited. Tomb Raider VI saves in the same file are kept as they are. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Tomb Raider IV: supplies"
+path = "/Tomb Raider IV/Supplies"
+cols = [
+    ["Small medipacks", "/Small medipacks"],
+    ["Large medipacks", "/Large medipacks"],
+    ["Flares", "/Flares"],
+    ["New Game+", "/New Game+"],
+    ["Time", "/Time"],
+    ["Kills", "/Kills"],
+    ["Secrets", "/Secrets"],
+]
+
+[[tables]]
+title = "Tomb Raider IV: guns"
+path = "/Tomb Raider IV/Guns"
+cols = [
+    ["Pistols", "/Pistols"],
+    ["Uzis", "/Uzis"],
+    ["Shotgun", "/Shotgun"],
+    ["Crossbow", "/Crossbow"],
+    ["Grenade gun", "/Grenade gun"],
+    ["Revolver", "/Revolver"],
+]
+
+[[tables]]
+title = "Tomb Raider IV: ammo"
+path = "/Tomb Raider IV/Ammo"
+cols = [
+    ["Uzis", "/Uzis"],
+    ["Revolver", "/Revolver"],
+    ["Shotgun, normal", "/Shotgun, normal"],
+    ["Shotgun, wideshot", "/Shotgun, wideshot"],
+    ["Grenades, normal", "/Grenades, normal"],
+    ["Grenades, super", "/Grenades, super"],
+    ["Grenades, flash", "/Grenades, flash"],
+    ["Crossbow, normal", "/Crossbow, normal"],
+    ["Crossbow, poison", "/Crossbow, poison"],
+    ["Crossbow, explosive", "/Crossbow, explosive"],
+]
+
+[[tables]]
+title = "Tomb Raider V: supplies"
+path = "/Tomb Raider V/Supplies"
+cols = [
+    ["Small medipacks", "/Small medipacks"],
+    ["Large medipacks", "/Large medipacks"],
+    ["Flares", "/Flares"],
+    ["New Game+", "/New Game+"],
+    ["Time", "/Time"],
+    ["Kills", "/Kills"],
+    ["Secrets", "/Secrets"],
+]
+
+[[tables]]
+title = "Tomb Raider V: guns"
+path = "/Tomb Raider V/Guns"
+cols = [
+    ["Pistols", "/Pistols"],
+    ["Uzis", "/Uzis"],
+    ["Shotgun", "/Shotgun"],
+    ["Grappling gun", "/Grappling gun"],
+    ["HK gun", "/HK gun"],
+    ["Revolver", "/Revolver"],
+]
+
+[[tables]]
+title = "Tomb Raider V: ammo"
+path = "/Tomb Raider V/Ammo"
+cols = [
+    ["Uzis", "/Uzis"],
+    ["Revolver", "/Revolver"],
+    ["Shotgun, normal", "/Shotgun, normal"],
+    ["Shotgun, wideshot", "/Shotgun, wideshot"],
+    ["HK gun", "/HK gun"],
+    ["Grappling gun", "/Grappling gun"],
+]

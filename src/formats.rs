@@ -109,6 +109,8 @@ pub enum Layer {
     NineKings,
     /// Content Warning: named JSON parts joined by `|` under a version line.
     ContentWarning,
+    /// Plain names and values in a small layout of their own (see `fmt::forms`).
+    Form(&'static fmt::forms::Form),
     /// JSON with every character XORed with 0x81 (The Messenger).
     CharXor { tail: Vec<u8> },
     /// JSON text followed by NUL bytes (SnowRunner's `CompleteSave.cfg` ends in one).
@@ -154,6 +156,8 @@ pub enum Layer {
     Ottd(fmt::ottd::Packed),
     /// Underrail `global.dat`: a 24-byte header kept as it is, then gzip around a .NET message.
     Underrail(fmt::underrail::Packed),
+    /// Homeworld: Deserts of Kharak: a row of LZ4 chunks around JSON text.
+    Lz4Net(fmt::lz4net::Packed),
     /// Final Fantasy VIII on PC: a length, then LZSS around the 8 KiB PlayStation-style block.
     Ff8Pc(fmt::ff8pc::Packed),
     /// GreedFall `.fsav`: a 168-byte header and a trailing preview kept, gzip around a PSSG world.
@@ -305,6 +309,8 @@ pub enum Layer {
     FalloutShelter,
     /// Axiom Verge (Steam) saves: AES-128-CBC XML with the game's fixed key.
     AxiomVerge,
+    /// This War of Mine: a zlib stream with a CRC-32; the bytes in front of it.
+    ThisWarOfMine([u8; 12]),
     /// Split Fiction `SaveData.Split`: text flags and counters shown as booleans and numbers.
     SplitFiction(Arc<fmt::splitfiction::Layout>),
     /// Potion Craft `.pcsave`: base64 lines of XORed JSON, one JSON array.
@@ -508,6 +514,7 @@ impl Layer {
             Layer::LenJson => "Length-prefixed JSON".into(),
             Layer::OldenEra { .. } => "Heroes of Might and Magic: Olden Era save".into(),
             Layer::NineKings => "JSON kept inside JSON (9 Kings)".into(),
+            Layer::Form(form) => form.name.into(),
             Layer::ContentWarning => "Named JSON parts (Content Warning)".into(),
             Layer::Framed(f) => f.label().into(),
             Layer::CharXor { .. } => "XORed JSON text".into(),
@@ -541,6 +548,7 @@ impl Layer {
             Layer::Grimrock2(_) => "Legend of Grimrock II save (GRIM header, zlib)".into(),
             Layer::Ottd(_) => "OpenTTD save compression".into(),
             Layer::Underrail(_) => "Underrail save (header and gzip)".into(),
+            Layer::Lz4Net(_) => "LZ4 chunks (lz4-net)".into(),
             Layer::Ff8Pc(_) => "Final Fantasy VIII PC save (LZSS)".into(),
             Layer::GreedFall(_) => "GreedFall save (header, gzip and preview)".into(),
             Layer::JediFo(_) => "Jedi: Fallen Order actor records (zlib)".into(),
@@ -613,6 +621,7 @@ impl Layer {
             Layer::HollowKnight => "Hollow Knight encryption".into(),
             Layer::FalloutShelter => "Fallout Shelter save encryption".into(),
             Layer::AxiomVerge => "Axiom Verge save encryption".into(),
+            Layer::ThisWarOfMine(_) => "This War of Mine save (zlib, CRC-32)".into(),
             Layer::SplitFiction(_) => "Split Fiction save (flags and counters as text)".into(),
             Layer::PotionCraft => "Potion Craft save encryption".into(),
             Layer::Wreckfest => "Wreckfest block compression".into(),
@@ -1194,6 +1203,8 @@ fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     }
     let chosen = match ctx.opts.zip_entry.as_ref().filter(|n| names.contains(n)) {
         Some(n) => n.clone(),
+        // Pillars of Eternity II has hundreds of maps beside the party's entry.
+        None if names.iter().any(|n| n == fmt::pillars2::ENTRY) && names.iter().any(|n| n == "gameglobalobjects.lvl") => fmt::pillars2::ENTRY.to_string(),
         // Star Wars: Zero Company keeps the campaign in one entry among several Unreal ones.
         None if names.iter().any(|n| n == fmt::zero_company::ENTRY) && fmt::zero_company::BESIDE.iter().all(|b| names.iter().any(|n| n == b)) => fmt::zero_company::ENTRY.to_string(),
         None => {
@@ -1412,6 +1423,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::LenJson => fmt::lenjson::pack(&data),
         Layer::OldenEra { around } => fmt::olden_era::pack(around, &data),
         Layer::NineKings => fmt::nine_kings::pack(&data)?,
+        Layer::Form(form) => fmt::forms::pack(form, &data)?,
         Layer::ContentWarning => fmt::content_warning::pack(&data)?,
         Layer::Framed(f) => fmt::framed::pack(f, &data)?,
         Layer::CharXor { tail } => fmt::charxor::pack(&data, tail)?,
@@ -1460,6 +1472,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Grimrock2(p) => fmt::grimrock2::close(p, &data)?,
         Layer::Ottd(p) => fmt::ottd::close(p, &data)?,
         Layer::Underrail(p) => fmt::underrail::close(p, &data)?,
+        Layer::Lz4Net(p) => fmt::lz4net::close(p, &data),
         Layer::Ff8Pc(p) => fmt::ff8pc::close(p, &data)?,
         Layer::GreedFall(p) => fmt::greedfall::close(p, &data)?,
         Layer::JediFo(p) => fmt::jedi::close(p, &data)?,
@@ -1674,6 +1687,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::HollowKnight => fmt::crypto::hollow_knight_encrypt(&data),
         Layer::FalloutShelter => fmt::crypto::fallout_shelter_encrypt(&data),
         Layer::AxiomVerge => fmt::crypto::axiom_verge_encrypt(&data),
+        Layer::ThisWarOfMine(head) => fmt::twom::pack(head, &data)?,
         Layer::SplitFiction(layout) => fmt::splitfiction::pack(&data, layout)?,
         Layer::PotionCraft => fmt::potion::pack(&data)?,
         Layer::Wreckfest => fmt::wreckfest::pack(&data)?,
@@ -1994,6 +2008,11 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::Underrail(p), inner));
         }
     }
+    if fmt::lz4net::maybe(data) {
+        if let Some((p, inner)) = fmt::lz4net::open(data) {
+            return Some((Layer::Lz4Net(p), inner));
+        }
+    }
     if fmt::ff8pc::maybe(data) {
         if let Some((p, inner)) = fmt::ff8pc::open(data) {
             return Some((Layer::Ff8Pc(p), inner));
@@ -2161,16 +2180,18 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         ctx.hint = Some(tx("Astroneer save: unpacked for you and packed again on save.").into());
         return Some((Layer::Astroneer, body));
     }
-    // Midnight Suns saves use the same chunks but have a screen of their own.
-    if data.len() > 400 && (ctx.opts.ext.eq_ignore_ascii_case("sav") || ctx.opts.ext.eq_ignore_ascii_case("save")) && !fmt::midnight_suns::looks(data) {
+    // These two use the same chunks but have readers of their own.
+    if data.len() > 400 && (ctx.opts.ext.eq_ignore_ascii_case("sav") || ctx.opts.ext.eq_ignore_ascii_case("save") || ctx.opts.ext.eq_ignore_ascii_case("aesave")) && !fmt::midnight_suns::looks(data) && !fmt::forgive_me_father::looks(data) {
         if let Some((info, body)) = fmt::uepack::sat_open(data) {
-            ctx.hint = Some(if info.r2 {
-                tx("Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.").into()
+            ctx.hint = if fmt::amid_evil::looks(&body) {
+                None
+            } else if info.r2 {
+                Some(tx("Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.").into())
             } else if info.header.is_empty() {
-                tx("Unreal save: unpacked for you and packed again on save.").into()
+                Some(tx("Unreal save: unpacked for you and packed again on save.").into())
             } else {
-                tx("Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.").into()
-            });
+                Some(tx("Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.").into())
+            };
             return Some((Layer::Satisfactory { info }, body));
         }
     }
@@ -2215,6 +2236,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(json) = fmt::content_warning::open(data) {
         return Some((Layer::ContentWarning, json));
+    }
+    if let Some((form, json)) = fmt::forms::open(data) {
+        return Some((Layer::Form(form), json));
     }
     if let Some((json, _)) = fmt::lenjson::open(data) {
         return Some((Layer::LenJson, json));
@@ -2883,6 +2907,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(plain) = fmt::crypto::axiom_verge_decrypt(data) {
         return Some((Layer::AxiomVerge, plain));
+    }
+    if let Some((head, plain)) = fmt::twom::open(data) {
+        return Some((Layer::ThisWarOfMine(head), plain));
     }
     if let Some((password, iv, plain)) = fmt::crypto::es3_decrypt_any(data, ctx.opts.password.as_deref(), es3_plain) {
         return Some((Layer::Es3 { password, iv }, plain));
@@ -5027,6 +5054,8 @@ pub fn companion_files(path: &std::path::Path, bytes: &[u8]) -> Vec<(std::path::
     out.extend(fmt::alien_shooter::companions(path, bytes));
     // No Man's Sky: mf_saveN.hg beside saveN.hg holds the unpacked size.
     out.extend(fmt::nms::companions(path, bytes));
+    // Fable III: *_checksumsave.bin beside the hero file holds the size of the whole save.
+    out.extend(fmt::fable3::companions(path, bytes));
     // Stardew Valley: SaveGameInfo beside the farm save is the Load menu's summary.
     out.extend(fmt::xml::info::companions(path, bytes));
     out

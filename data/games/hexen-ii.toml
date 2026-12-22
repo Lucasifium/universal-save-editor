@@ -1,0 +1,33 @@
+name = "Hexen II"
+tab = "Hero"
+accent = [120, 70, 90]
+kind = "Hexen II save"
+markers = ["/Hero/Blue mana"]
+subtitle = '''The .gip file named after the map you are on, from the folder of a save. Health, mana and artifacts. Close the game first.'''
+tiles = [
+    ["Class", "/Hero/Class"],
+    ["Level", "/Hero/Level"],
+    ["Experience", "/Hero/Experience"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Health", "/Hero/Health"],
+    ["Blue mana", "/Hero/Blue mana"],
+    ["Green mana", "/Hero/Green mana"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Hero/Strength"],
+    ["Intelligence", "/Hero/Intelligence"],
+    ["Wisdom", "/Hero/Wisdom"],
+    ["Dexterity", "/Hero/Dexterity"],
+]
+
+[[lists]]
+title = "Artifacts"
+path = "/Artifacts"
+shape = "map"

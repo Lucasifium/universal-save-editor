@@ -1,0 +1,19 @@
+name = "South Park: The Stick of Truth"
+tab = "Backpack"
+accent = [235, 150, 50]
+kind = "South Park: The Stick of Truth save"
+markers = ["/Save/Weapons"]
+subtitle = '''Save Slot and Checkpoint files from Documents\My Games\South Park - The Stick of Truth\save. The backpack holds up to 10 of each consumable. Names come from the item pictures, so a few read differently in the game. Close the game first.'''
+tiles = [
+    ["Level", "/Save/Level"],
+    ["Play time", "/Save/Play time"],
+    ["Place", "/Save/Place"],
+    ["Weapons", "/Save/Weapons"],
+    ["Costume pieces", "/Save/Costume pieces"],
+    ["Patches and strap-ons", "/Save/Patches and strap-ons"],
+]
+
+[[lists]]
+title = "Consumables"
+path = "/Consumables"
+shape = "map"

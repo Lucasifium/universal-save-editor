@@ -1,0 +1,25 @@
+name = "Penumbra: Black Plague"
+tab = "Player"
+accent = [70, 105, 90]
+kind = "Penumbra: Black Plague save"
+markers = ["/Philip/Health"]
+subtitle = '''A .sav from the save folder. Health, flashlight battery and how many of each supply you carry. Close the game first.'''
+tiles = [
+    ["Health", "/Philip/Health"],
+    ["Flashlight battery", "/Philip/Flashlight battery"],
+    ["Flare time left", "/Philip/Flare time left"],
+    ["Difficulty", "/Philip/Difficulty"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Philip/Health"],
+    ["Flashlight battery", "/Philip/Flashlight battery"],
+    ["Flare time left", "/Philip/Flare time left"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Count", "/Count"]]

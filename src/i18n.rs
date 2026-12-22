@@ -52,7 +52,6 @@ fn table(i: usize) -> Option<&'static HashMap<String, &'static str>> {
     Some(all.get(i)?.get_or_init(|| parse(LANGS[i].catalog).into_iter().collect()))
 }
 
-/// (English, translation) pairs of a catalog, in file order.
 /// A catalog key: `\\n` is a line break and `\\\\` a backslash.
 fn unescape_key(line: &str) -> String {
     let mut out = String::new();
@@ -75,6 +74,7 @@ fn unescape_key(line: &str) -> String {
     out
 }
 
+/// (English, translation) pairs of a catalog, in file order.
 pub fn parse(text: &'static str) -> Vec<(String, &'static str)> {
     let mut out = vec![];
     let mut key: Option<String> = None;
@@ -87,6 +87,8 @@ pub fn parse(text: &'static str) -> Vec<(String, &'static str)> {
         if let Some(t) = line.strip_prefix("= ") {
             if let Some(k) = key.take() {
                 if !t.trim().is_empty() {
+                    // Folder paths are often written with the doubled backslashes of the key.
+                    let t = if t.contains("\\\\") { t.replace("\\\\", "\\").leak() } else { t };
                     out.push((k, t));
                 }
             }
@@ -204,6 +206,12 @@ mod tests {
     }
 
     #[test]
+    fn doubled_backslashes_in_translations_show_once() {
+        let all = parse("From AppData\\\\Local\\\\Game\n= Aus AppData\\\\Local\\Game\n");
+        assert_eq!(all, vec![(r"From AppData\Local\Game".to_owned(), r"Aus AppData\Local\Game")]);
+    }
+
+    #[test]
     fn catalogs_match_the_program() {
         let keys = all_keys();
         let placeholders = |s: &str| {
@@ -241,8 +249,11 @@ mod tests {
     /// none of its language's own script, or a long one that another language has word for word.
     #[test]
     fn catalogues_hold_their_own_language() {
-        // A level name that reads like a sentence.
-        const NAMES: &[&str] = &["Power Star: Chompworks Galaxy - Where the Chomps are Made of Gold"];
+        // Names that read like a sentence.
+        const NAMES: &[&str] = &[
+            "Power Star: Chompworks Galaxy - Where the Chomps are Made of Gold",
+            r"Documents\Harry Potter and the Prisoner of Azkaban\Save",
+        ];
         let words = |k: &str| {
             k.split_whitespace()
                 .map(|w| w.trim_end_matches([',', '.', ';', ':']))

@@ -1,0 +1,22 @@
+name = "Fable III"
+tab = "Hero"
+accent = [150, 60, 70]
+kind = "Fable III save"
+markers = ["/Hero/Gold", "/Hero/Guild seals"]
+subtitle = '''A _herosave.bin file. Leave it in its folder: the size kept beside it is updated too. A save locked to a Games for Windows - Live account can only be viewed. Close the game first.'''
+tiles = [
+    ["Gold", "/Hero/Gold"],
+    ["Guild seals", "/Hero/Guild seals"],
+    ["Morality", "/Hero/Morality"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Gold", "/Hero/Gold"],
+    ["Royal treasury", "/Hero/Royal treasury"],
+    ["Guild seals", "/Hero/Guild seals"],
+    ["Guild seals (renown)", "/Hero/Guild seals (renown)"],
+    ["Morality", "/Hero/Morality"],
+    ["Locked to an account", "/Hero/Locked to an account"],
+]

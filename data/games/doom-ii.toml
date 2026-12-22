@@ -1,0 +1,45 @@
+name = "Doom II"
+tab = "Marine"
+accent = [150, 50, 40]
+kind = "Doom save"
+markers = ["/Marine/Health"]
+subtitle = '''A .dsg file from the game folder. Health, armor, ammo, weapons and keys. Close the game first.'''
+tiles = [
+    ["Map", "/Save/Map"],
+    ["Kills", "/Save/Kills"],
+    ["Secrets", "/Save/Secrets"],
+]
+
+[[sections]]
+title = "Marine"
+rows = [
+    ["Health", "/Marine/Health"],
+    ["Armor", "/Marine/Armor"],
+    ["Armor type", "/Marine/Armor type"],
+    ["Backpack", "/Marine/Backpack"],
+]
+
+[[sections]]
+title = "Save"
+rows = [
+    ["Title", "/Save/Title"],
+    ["Map", "/Save/Map"],
+    ["Kills", "/Save/Kills"],
+    ["Items", "/Save/Items"],
+    ["Secrets", "/Save/Secrets"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Owned", "/Owned"]]
+
+[[tables]]
+title = "Keys"
+path = "/Keys"
+cols = [["Owned", "/Owned"]]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

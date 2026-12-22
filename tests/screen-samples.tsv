@@ -81,6 +81,7 @@ Cookie Clicker	sample	public exported save text from a web-page repository
 CoreKeeper	sample	three public characters from GitHub, from an early version to the current one
 Crash Bandicoot	sample	public fixture from the game-tools-collection repository
 Crash Team Racing	sample	public fixture from the game-tools-collection repository
+Crimsonland	sample	public PC save from savegame.pro
 CrossCode	sample	public saves from savegame.pro, decrypted with the game's fixed passphrase
 Cult of the Lamb	sample	public fixtures from the Cult-of-the-Lamb-Save-Editor (JSON) and cotl-save-editor (version 1.5 slot_0.mp) repositories
 Cuphead	sample	public fixture from the savefiles repository
@@ -179,6 +180,7 @@ Final Fantasy XIII	sample	public fixture from the Game-Saves repository
 Fire Emblem: Path of Radiance	sample	public fixtures from the game-tools-collection repository (all regions)
 Food Truck Simulator	sample	public saves from a save-sharing site
 For The King	sample	public fixture from the Game-Saves repository
+Forager	sample	public PC save from savegame.pro
 Game Dev Tycoon	sample	public saves from a save-sharing site
 Game Dev Tycoon (save slot)	none	no public cloud-slot file found; synthetic only
 Gas Station Simulator	sample	public saves from a save-sharing site
@@ -227,6 +229,7 @@ ICARUS (account)	none	no public save found; tested on made-up files
 InfiniteFusion	none	no public save found
 Infinity	sample	public saves from a save-sharing site (original Baldur's Gate GAME V1.1, Baldur's Gate II: Throne of Bhaal GAME V2.1 and Icewind Dale GAME V1.1; no Enhanced Edition save found)
 Inscryption	sample	public fixture from the Game-Saves repository
+Into the Breach: run	sample	public saveData.lua files from GitHub repositories
 Into the Breach	sample	public profile from savegameworld.com (pc-into-the-breach-savegame)
 Journey to the Savage Planet	sample	public fixture from the pygvas repository
 Jurassic World Evolution	sample	public careers from savegameworld.com (pc-jurassic-world-evolution-savegame variants)
@@ -324,6 +327,8 @@ P5r	sample	public fixture from the persona-5-royal-save repository
 P5s	sample	two public PC saves from a save-sharing site, seven save slots in all
 PAYDAY 2	sample	public save from savegameworld.com (pc-payday-2-savegame)
 PC Building Simulator	sample	public saves from savegameworld.com (pc-pc-building-simulator-savegame)
+Gunfire Reborn	sample	three public saves from a save-sharing site
+Peglin	sample	public demo saves of a save-viewer repository (GPL-3.0)
 Palworld	sample	public fixture from the pygvas repository
 PalworldWorld	sample	public fixtures from the palworld-save-tools repository
 Paper Mario	sample	public fixture from the game-tools-collection repository
@@ -334,6 +339,7 @@ Persona 3 (PlayStation 2)	sample	public fixtures from the game-tools-collection 
 Phasmophobia	sample	public save from savegameworld.com (pc-phasmaphobia-savegame-180lvl; older file layout)
 Phoenix Wright: Ace Attorney Trilogy	sample	public fixture from the Game-Saves repository
 Pillars of Eternity	sample	public fixture saves from a GPL-3.0 editor repository (zipped .savegame and a Microsoft Store folder)
+Pillars of Eternity II: Deadfire	sample	public PC saves of one playthrough from savegameworld.com
 Pizza Tower	sample	public saveData1.ini from an open-source stats repository
 PlanetCrafter	none	no public save found
 Planetbase	sample	public save from savegameworld.com (pc-planetbase-savegame)
@@ -370,6 +376,7 @@ RollerCoaster Tycoon 2	sample	public .sv6 parks from the OpenRCT2 test data
 RpgMaker	sample	public fixture from the rpgmaker-save-editor repository
 Rune Factory 4 Special	none	no public save found
 S.T.A.L.K.E.R.	sample	public saves from savegameworld (Shadow of Chernobyl, Clear Sky, Call of Pripyat)
+Saints Row 2	sample	public PC save from savegame.pro
 Saints Row IV	sample	public practice/speedrun save pack
 Saints Row: The Third (and Remastered)	sample	public practice/speedrun save pack
 Salt and Sanctuary	sample	public 100% save from a save-sharing site (a level 549 character)
@@ -527,7 +534,8 @@ Warriors All-Stars	sample	public 100% save from a save-sharing site
 Warriors Orochi	sample	public save from a save-sharing site
 Warriors Orochi 3 Ultimate Definitive Edition	sample	public 100% save from a save-sharing site
 Warriors Orochi 4	sample	public save from a save-sharing site
-Wasteland 2	sample	public Director's Cut save from a save-sharing site (the pre-Director's Cut layout of the original release is not read)
+Wasteland 2	sample	public Director's Cut save from a save-sharing site
+Wasteland 2 (original release)	sample	public save from a save-sharing site
 Wasteland3	sample	public fixture from the w3se repository
 Watch Dogs 2	sample	public practice/speedrun save pack
 WEBFISHING	sample	public save from a save-sharing site
@@ -644,12 +652,27 @@ Balatro profile	sample	public profile.jkr from an open-source repository
 Nioh 3	sample	public decrypted PC save from alfizari/Nioh-3-Save-Editor (PC/decr_SAVEDATA.BIN, data part after the 0x158 header)
 Kingdom Come: Deliverance	sample	public saves from savegameworld.com (kingdom_come_deliverance_save_pack, 11 saves of one playthrough) and savegame.pro
 Trimps	sample	public exported saves from an open-source repository (MIT)
+Tropico 5	sample	public PC save from savegame.pro
 Grand Theft Auto V	sample	public PC story saves from savegameworld.com (5 downloads, most at 100%)
 Grand Theft Auto III - The Definitive Edition	sample	public test files of the GTA DE Save Editor (MIT)
 Grand Theft Auto: Vice City - The Definitive Edition	sample	public test files of the GTA DE Save Editor (MIT)
 Grand Theft Auto: San Andreas - The Definitive Edition	sample	public test files of the GTA DE Save Editor (MIT)
 Ni no Kuni II: Revenant Kingdom	sample	public PC saves from savegame.pro and savegameworld.com
 Jade Empire: Special Edition	sample	public PC saves from savegame.pro (87 saves of one playthrough)
+The Witcher: Enhanced Edition	sample	public PC saves from savegame.pro and savegameworld.com
+Freelancer	sample	public PC saves from savegame.pro and savegameworld.com
+Dead Space (2008)	sample	public PC saves from savegame.pro and savegameworld.com
+Shadowrun Returns	sample	public PC saves from savegame.pro and savegameworld.com
+Shadowrun: Dragonfall - Director's Cut	sample	public PC saves from savegame.pro and savegameworld.com
+Shadowrun: Hong Kong	sample	public PC saves from savegame.pro and savegameworld.com
+Fable Anniversary	sample	public PC saves from savegame.pro and savegameworld.com
+Solasta: Crown of the Magister	sample	public PC saves from savegame.pro and savegameworld.com
+MechWarrior 5: Mercenaries	sample	public PC saves from savegame.pro and savegameworld.com
+King's Bounty II	sample	public PC saves from savegame.pro and savegameworld.com
+Psychonauts 2	sample	public PC saves from savegame.pro and savegameworld.com
+South Park: The Stick of Truth	sample	public PC saves from savegame.pro and savegameworld.com
+Kingdoms of Amalur: Reckoning	sample	public PC saves from savegame.pro and savegameworld.com
+Kingdoms of Amalur: Re-Reckoning	sample	public PC saves from savegame.pro and savegameworld.com
 Cat Quest II	sample	public PC saves from savegame.pro and savegameworld.com
 Death's Door	sample	public PC saves from savegame.pro and savegameworld.com
 Monster Sanctuary	sample	public PC save from savegame.pro
@@ -670,6 +693,7 @@ Grain Rot	sample	public PC save from savegameworld.com
 Fishing Sim World	sample	public PC saves from savegame.pro and savegameworld.com
 This Is the Police	sample	public PC saves from savegame.pro and savegameworld.com
 This Is the Police 2	sample	public PC save from savegame.pro
+This War of Mine	sample	public PC save from savegame.pro
 Shovel Knight: Treasure Trove	sample	public PC save from savegameworld.com
 FNaF World	sample	public PC saves from savegame.pro and savegameworld.com
 Dead Age 2	sample	public PC saves from savegame.pro and savegameworld.com
@@ -754,6 +778,74 @@ Police Force 2	sample	public PC save from savegame.pro
 Car Mechanic Simulator 2015	sample	public PC save from savegame.pro
 POSTAL Redux	sample	public PC save from savegame.pro
 The Dark Occult	sample	public PC save from savegame.pro
+Darksiders III	sample	public PC saves from savegame.pro and savegameworld.com
+Remnant: From the Ashes	sample	public PC saves from savegame.pro and savegameworld.com
+Dungeon Siege	sample	public PC saves from savegame.pro and savegameworld.com
+Phoenix Point	sample	public PC saves from savegame.pro and savegameworld.com
+Arx Fatalis	sample	public PC saves from savegame.pro and savegameworld.com
+Tomb Raider I-III Remastered	sample	public PC saves from savegame.pro and savegameworld.com
+Tomb Raider IV-VI Remastered	sample	public PC saves from savegame.pro and savegameworld.com
+System Shock (1994)	sample	public PC saves from savegame.pro and savegameworld.com
+Darksiders	sample	public PC saves from savegame.pro and savegameworld.com
+Darksiders II	sample	public PC saves from savegame.pro and savegameworld.com
+Spelunky	sample	public PC saves from savegame.pro and savegameworld.com
+Spelunky 2	sample	public PC saves from savegame.pro and savegameworld.com
+Bastion	sample	public PC saves from savegame.pro and savegameworld.com
+State of Decay 2	sample	public PC saves from savegame.pro and savegameworld.com
+Pyre	sample	public PC saves from savegame.pro and savegameworld.com
+The Simpsons: Hit & Run	sample	public PC saves from savegame.pro and savegameworld.com
+Wizardry 8	sample	public PC saves from savegame.pro and savegameworld.com
+Sid Meier's Pirates!	sample	public PC saves from savegame.pro and savegameworld.com
+Penumbra: Overture	sample	public PC saves from savegame.pro and savegameworld.com
+Risen	sample	public PC saves from savegame.pro and savegameworld.com
+Risen 2: Dark Waters	sample	public PC saves from savegame.pro and savegameworld.com
+The Outer Worlds	sample	public PC saves from savegame.pro and savegameworld.com
+Fable III	sample	public PC saves from savegame.pro and savegameworld.com
+Ruined King: A League of Legends Story	sample	public PC saves from savegame.pro and savegameworld.com
+My Time at Sandrock	sample	public PC saves from savegame.pro and savegameworld.com
+Sudeki	sample	public PC saves from savegame.pro and savegameworld.com
+Batman: Arkham Asylum	sample	public PC saves from savegame.pro and savegameworld.com
+Psychonauts	sample	public PC saves from savegame.pro and savegameworld.com
+Silverfall	sample	public PC saves from savegame.pro and savegameworld.com
+Anachronox	sample	public PC saves from savegame.pro and savegameworld.com
+Far Cry 2	sample	public PC saves from savegame.pro and savegameworld.com
+Scrapland	sample	public PC saves from savegame.pro and savegameworld.com
+Shadowgrounds: Survivor	sample	public PC saves from savegame.pro and savegameworld.com
+Galaxy on Fire 2	sample	public PC saves from savegame.pro and savegameworld.com
+Aquaria	sample	public PC saves from savegame.pro and savegameworld.com
+Spaceforce: Rogue Universe	sample	public PC saves from savegame.pro and savegameworld.com
+Penumbra: Black Plague	sample	public PC saves from savegame.pro and savegameworld.com
+Penumbra: Requiem	sample	public PC saves from savegame.pro and savegameworld.com
+Doom II	sample	public PC saves from savegame.pro and savegameworld.com
+Quake	sample	public PC saves from savegame.pro and savegameworld.com
+Quake II	sample	public PC saves from savegame.pro and savegameworld.com
+Hexen	sample	public PC saves from savegame.pro and savegameworld.com
+Hexen II	sample	public PC saves from savegame.pro and savegameworld.com
+Doom 3	sample	public PC saves from savegame.pro and savegameworld.com
+Quake 4	sample	public PC saves from savegame.pro and savegameworld.com
+Prey (2006)	sample	public PC saves from savegame.pro and savegameworld.com
+Star Wars Jedi Knight II: Jedi Outcast	sample	public PC saves from savegame.pro and savegameworld.com
+Star Wars Jedi Knight: Jedi Academy	sample	public PC saves from savegame.pro and savegameworld.com
+Star Trek: Voyager Elite Force	sample	public PC saves from savegame.pro and savegameworld.com
+Return to Castle Wolfenstein	sample	public PC saves from savegame.pro and savegameworld.com
+Soldier of Fortune II: Double Helix	sample	public PC saves from savegame.pro and savegameworld.com
+Ittle Dew 2	sample	public PC saves from savegame.pro and savegameworld.com
+Dark Messiah of Might and Magic	sample	public PC saves from savegame.pro and savegameworld.com
+Theme Hospital	sample	public PC saves from savegame.pro and savegameworld.com
+True Crime: New York City	sample	public PC saves from savegame.pro and savegameworld.com
+Jagged Alliance 2	sample	public PC saves from savegame.pro and savegameworld.com
+Serious Sam	sample	public PC saves from savegame.pro and savegameworld.com
+Crysis	sample	public PC saves from savegame.pro and savegameworld.com
+Unreal	sample	public PC saves from savegame.pro and savegameworld.com
+Unreal II: The Awakening	sample	public PC saves from savegame.pro and savegameworld.com
+Rune Classic	sample	public PC saves from savegame.pro and savegameworld.com
+Postal 2	sample	public PC saves from savegame.pro and savegameworld.com
+Clive Barker's Undying	sample	public PC saves from savegame.pro and savegameworld.com
+Star Wars: Republic Commando	sample	public PC saves from savegame.pro and savegameworld.com
+Harry Potter and the Philosopher's Stone	sample	public PC saves from savegame.pro and savegameworld.com
+Harry Potter and the Prisoner of Azkaban	sample	public PC saves from savegame.pro and savegameworld.com
+Call of Juarez: Gunslinger	sample	public PC saves from savegame.pro and savegameworld.com
+Destroy All Humans! 2 - Reprobed	sample	public PC saves from savegame.pro and savegameworld.com
 Drug Dealer Simulator	sample	public PC save from savegame.pro
 Ranch Simulator	sample	public PC save from savegame.pro
 Daymare: 1998	sample	public PC save from savegame.pro
@@ -861,3 +953,52 @@ The Legend of Heroes: Trails of Cold Steel II	sample	public saves from Trails Se
 The Legend of Heroes: Trails in the Sky	sample	public save from Trails Series Cafe
 The Legend of Heroes: Trails in the Sky SC	sample	public saves from Trails Series Cafe
 Triangle Strategy	sample	public saves from the TriangleStrategySaves repository
+AMID EVIL	sample	public PC saves from savegame.pro and savegameworld.com
+Sacred 2: Fallen Angel	sample	public PC saves from savegame.pro and savegameworld.com
+Space Siege	sample	public PC saves from savegame.pro and savegameworld.com
+Might and Magic VI: The Mandate of Heaven	sample	public PC saves from savegame.pro and savegameworld.com
+Might and Magic VIII: Day of the Destroyer	sample	public PC saves from savegame.pro and savegameworld.com
+Little Big Adventure 2	sample	public PC saves from savegame.pro and savegameworld.com
+The Sinking City	sample	public PC saves from savegame.pro and savegameworld.com
+Terminator: Resistance	sample	public PC saves from savegame.pro and savegameworld.com
+Gun	sample	public PC saves from savegame.pro and savegameworld.com
+Tony Hawk's American Wasteland	sample	public PC saves from savegame.pro and savegameworld.com
+Painkiller	sample	public PC saves from savegame.pro and savegameworld.com
+Weird West	sample	public PC saves from savegame.pro and savegameworld.com
+Lionheart: Legacy of the Crusader	sample	public PC saves from savegame.pro and savegameworld.com
+Dark Sector	sample	public PC saves from savegame.pro and savegameworld.com
+Forgive Me Father	sample	public PC saves from savegame.pro and savegameworld.com
+The Banner Saga	sample	public save from a save-sharing site
+The Banner Saga 2	sample	public save from a save-sharing site
+Ash of Gods: Redemption	sample	public save from a save-sharing site
+Car For Sale Simulator 2023	sample	public save from a save-sharing site
+Streamer Daily	sample	public save from a save-sharing site
+Silent Hunter 4: Wolves of the Pacific	sample	public save from a save-sharing site
+Little Big Workshop	sample	public save from a save-sharing site
+Parisian Brasserie Simulator	sample	public save from a save-sharing site
+Warhammer 40,000: Shootas, Blood & Teef	sample	public save from a save-sharing site
+Xenon Racer	sample	public save from a save-sharing site
+Ridge Racer Unbounded	sample	public save from a save-sharing site
+World of Goo	sample	public save from a save-sharing site
+PowerWash Simulator	sample	public save from a save-sharing site
+Nova Lands	sample	public save from a save-sharing site
+Garfield Kart	sample	public save from a save-sharing site
+Starpoint Gemini 2	sample	public save from a save-sharing site
+Caesar III	sample	public save from a save-sharing site
+SimCity 4	sample	public save from a save-sharing site
+Age of Empires III	sample	public save from a save-sharing site
+Blackguards	sample	public save from a save-sharing site
+TransOcean: The Shipping Company	sample	public save from a save-sharing site
+Homeworld: Deserts of Kharak	sample	public save from a save-sharing site
+Majesty 2	sample	public save from a save-sharing site
+Gear.Club Unlimited 2	sample	public save from a save-sharing site
+Pro Fishing Simulator	sample	public save from a save-sharing site
+Empire: Total War	sample	public save from a save-sharing site
+Napoleon: Total War	sample	public save from a save-sharing site
+X2: The Threat	sample	public save from a save-sharing site
+X3: Albion Prelude	sample	public save from a save-sharing site
+X3: Reunion	sample	public save from a save-sharing site
+Disciples: Liberation	sample	public save from a save-sharing site
+UFO: Extraterrestrials	sample	public save from a save-sharing site
+Bus Simulator 16	sample	public save from a save-sharing site
+SteamWorld Heist	sample	public save from a save-sharing site

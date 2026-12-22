@@ -1,4 +1,4 @@
-//! The property lists of Unreal 5.4+ saves, read for where each value sits, so a save too large or
+//! The property lists of Unreal 5.4+ saves (and, in `props4`, those of Unreal 4), read for where each value sits, so a save too large or
 //! too nested for the full reader can still have a few values changed in place.
 
 pub fn u32_at(d: &[u8], at: usize) -> Option<usize> {
@@ -69,6 +69,46 @@ pub fn props(d: &[u8], mut at: usize) -> Option<(Props, usize)> {
     }
 }
 
+/// The property list at `at` the way Unreal 4 writes it, up to its closing "None", and where it ends.
+pub fn props4(d: &[u8], mut at: usize) -> Option<(Props, usize)> {
+    let mut out = Props::new();
+    loop {
+        let (name, next) = text(d, at)?;
+        if name == "None" {
+            return Some((out, next));
+        }
+        if name.is_empty() {
+            return None;
+        }
+        let (ty, next) = text(d, next)?;
+        let size = u32_at(d, next)?;
+        let mut from = match ty.as_str() {
+            "StructProperty" => text(d, next + 8)?.1 + 16,
+            "ArrayProperty" | "ByteProperty" | "EnumProperty" => text(d, next + 8)?.1,
+            // Unreal 4.13 does not say what these two hold.
+            "SetProperty" | "MapProperty" => match text(d, next + 8).filter(|(of, _)| of.ends_with("Property")) {
+                Some((_, after)) if ty == "MapProperty" => text(d, after)?.1,
+                Some((_, after)) => after,
+                None => next + 8,
+            },
+            "BoolProperty" => next + 9,
+            _ => next + 8,
+        };
+        from += if *d.get(from)? == 0 { 1 } else { 17 };
+        let end = from.checked_add(size).filter(|&e| e <= d.len())?;
+        out.push(Prop { name, ty, at: from, end });
+        at = end;
+    }
+}
+
+/// Where the first element of an array of structs in such a list starts, and how many there are.
+pub fn structs4(d: &[u8], p: &Prop) -> Option<(usize, usize)> {
+    let n = u32_at(d, p.at).filter(|&n| p.ty == "ArrayProperty" && n <= p.end - p.at)?;
+    let at = text(d, text(d, p.at + 4)?.1)?.1;
+    let at = text(d, at + 8)?.1 + 17;
+    (at <= p.end).then_some((n, at))
+}
+
 pub fn get<'a>(p: &'a [Prop], name: &str) -> Option<&'a Prop> {
     p.iter().find(|x| x.name == name)
 }
@@ -94,4 +134,26 @@ pub fn int_at(p: &[Prop], name: &str) -> Option<usize> {
 
 pub fn int(d: &[u8], p: &[Prop], name: &str) -> Option<i32> {
     Some(u32_at(d, int_at(p, name)?)? as u32 as i32)
+}
+
+/// An asset's name in words: "GlowingFragment_Small" gives "Glowing Fragment Small".
+pub fn spaced(id: &str) -> String {
+    let mut out = String::new();
+    let mut last = '_';
+    for c in id.chars() {
+        let start = last == '_' || last == ' ';
+        if c == '_' {
+            out.push(' ');
+        } else if start {
+            out.extend(c.to_uppercase());
+        } else {
+            if c.is_uppercase() && last.is_lowercase() {
+                out.push(' ');
+            }
+            out.push(c);
+        }
+        last = c;
+    }
+    let out = ["Of", "The", "And"].iter().fold(out, |t, w| t.replace(&format!(" {w} "), &format!(" {} ", w.to_lowercase())));
+    out.trim().to_string()
 }

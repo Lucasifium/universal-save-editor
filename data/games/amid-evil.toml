@@ -1,0 +1,27 @@
+name = "AMID EVIL"
+tab = "Champion"
+accent = [190, 70, 60]
+kind = "AMID EVIL save"
+markers = ["/Champion/Map", "/Champion/Health"]
+subtitle = '''A .save or .AESAVE file from the AE_Savegames folder. Health, souls and mana. Close the game first.'''
+tiles = [
+    ["Map", "/Champion/Map"],
+    ["Health", "/Champion/Health"],
+    ["Souls", "/Champion/Souls"],
+]
+
+[[sections]]
+title = "Champion"
+rows = [
+    ["Health", "/Champion/Health"],
+    ["Souls", "/Champion/Souls"],
+]
+
+[[sections]]
+title = "Mana"
+rows = [
+    ["Blue mana", "/Champion/Blue mana"],
+    ["Green mana", "/Champion/Green mana"],
+    ["Orange mana", "/Champion/Orange mana"],
+    ["Purple mana", "/Champion/Purple mana"],
+]

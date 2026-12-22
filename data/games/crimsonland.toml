@@ -1,0 +1,30 @@
+name = "Crimsonland"
+tab = "Statistics"
+accent = [200, 50, 40]
+kind = "XML"
+markers = ["/root/array/=?@id=WEAPONS", "/root/array/=?@id=STATS/node/=?@id=NEST_KILLS/@int"]
+subtitle = '''1.xml from AppData\Roaming\10tons\Crimsonland\profiles. Kills, shots, high scores and how often you played each mode. Quests and weapons are in the Tree. Close the game first.'''
+tiles = [
+    ["Kills", "/root/array/=?@id=STATS/node/=?@id=KILLS/@int"],
+    ["Quest high score", "/root/array/=?@id=STATS/node/=?@id=HIGHSCORE_QUESTS/@int"],
+]
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Kills", "/root/array/=?@id=STATS/node/=?@id=KILLS/@int"],
+    ["Nests destroyed", "/root/array/=?@id=STATS/node/=?@id=NEST_KILLS/@int"],
+    ["Shots fired", "/root/array/=?@id=STATS/node/=?@id=SHOTS/@int"],
+    ["Shots hit", "/root/array/=?@id=STATS/node/=?@id=HITS_CAUSED/@int"],
+    ["Hits taken", "/root/array/=?@id=STATS/node/=?@id=HITS_TAKEN/@int"],
+    ["Deaths", "/root/array/=?@id=STATS/node/=?@id=DEATHS/@int"],
+]
+
+[[sections]]
+title = "High scores"
+rows = [
+    ["Quest high score", "/root/array/=?@id=STATS/node/=?@id=HIGHSCORE_QUESTS/@int"],
+    ["Blitz high score", "/root/array/=?@id=STATS/node/=?@id=HIGHSCORE_BLITZ/@int"],
+    ["Quests played", "/root/array/=?@id=STATS/node/=?@id=PLAYS_QUESTS/@int"],
+    ["Blitz games played", "/root/array/=?@id=STATS/node/=?@id=PLAYS_BLITZ/@int"],
+]

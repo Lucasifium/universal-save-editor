@@ -41,7 +41,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Resident Evil 2 (2019) item and weapon ids (a community id list posted on the FearLess Cheat Engine forum, used for the names of `data/games/resident-evil-2-2019.toml`; facts only, checked against public saves)](https://fearlessrevolution.com/viewtopic.php?t=8539&start=45) | CJBok | facts only (ids and names), credited |
 | [RE-Editor (Resident Evil 3 (2020) item and weapon ids and English names, used for `data/games/resident-evil-3-2020.toml`; facts only)](https://github.com/Synthlight/RE-Editor) | Synthlight | facts only |
 | [RE3R_AP_World (Resident Evil 3 (2020) key item ids and names)](https://github.com/TheRealSolidusSnake/RE3R_AP_World) | TheRealSolidusSnake | MIT |
-| [MultiPresence (Resident Evil Village item ids and names)](https://github.com/Dekirai/MultiPresence) | Dekirai | MIT |
+| [MultiPresence (Resident Evil Village item ids and names, Gunfire Reborn hero ids and names)](https://github.com/Dekirai/MultiPresence) | Dekirai | MIT |
 | [Kingdom Come: Deliverance II item ids and names (the community item-id spreadsheet for the game's console commands, used for `src/fmt/kcd2_items.rs`; facts only, checked against public saves)](https://docs.google.com/spreadsheets/d/1xsfcoyXC-GfMUSIHaiDaRpRfzAvNJxG-XL4hCwj1_W4) | Toshio Riko | facts only (ids and names), credited |
 | [Resident Evil 4 (2023) item ids and English names (the game's item-name lookup table published in REEngine-Modding-Documentation, used for `data/games/resident-evil-4-2023.toml`; facts only, checked against a public save)](https://github.com/Havens-Night/REEngine-Modding-Documentation) | Havens-Night and contributors | facts only (ids and names), credited |
 | [P3R Save Lab, now Persona Save Lab (Persona 3 Reload save layout and field positions; Persona 3 Reload and Persona 5 Royal item and skill names, and how each Persona starts out; sample saves used for checks only, not included)](https://github.com/Luckyseer/p3r-save-editor) | P3R Save Lab contributors | MIT |
@@ -59,6 +59,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [ff12tza-utils (Final Fantasy XII The Zodiac Age item, gambit and license names)](https://github.com/LuminaSapphira/ff12tza-utils) | LuminaSapphira | MIT |
 | [ff9SaveLib (Final Fantasy IX save field order, used to place the item list and party records)](https://github.com/EuanFH/ff9SaveLib) | EuanFH | GPL-3.0 |
 | [y0-cli-save (Yakuza 0 item ids, names, limits and places in the save, and the hostess list)](https://github.com/apocalyptech/y0-cli-save) | CJ Kucera (apocalyptech) | BSD-3-Clause |
+| [swh_savegame (SteamWorld Heist save layout)](https://github.com/apocalyptech/swh_savegame) | CJ Kucera (apocalyptech) | BSD-3-Clause |
 | [Memoria (Final Fantasy IX item and ability names and ability costs)](https://github.com/Albeoris/Memoria) | Albeoris and contributors | MIT |
 | [game-tools-collection (Octopath Traveler and Octopath Traveler II item ids, kinds, names and the 99 stack limit; equipment slots, job and support skill names and ids)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Final Fantasy VII item and materia names; its test save used for checks only, not included)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
@@ -319,6 +320,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [core-keeper-save-editor (Core Keeper item list, talents and slots)](https://github.com/halilbahar/core-keeper-save-editor) | Halil Bahar | GPL-3.0 |
 | [Core-Keeper-Save-Editor (Core Keeper level curve and world session)](https://github.com/YuYue71/Core-Keeper-Save-Editor) | YuYue71 | MIT |
 | [astroneer-viewer (Astroneer level layout)](https://github.com/dcversus/astroneer-viewer) | dcversus | GPL-3.0 |
+| [forager-coop (Forager: the types of the values in `Data.cin`; facts, no code)](https://github.com/melogo5/forager-coop) | melogo5 | MIT |
+| [SR2-Decomp (Saints Row 2: where the save keeps cash and its checksum; facts, no code)](https://github.com/16austin16/SR2-Decomp) | 16austin16 | No licence stated; facts only |
 | [satisfactory-file-parser (Satisfactory save chunk layout, levels, object headers and property tags; facts, no code)](https://github.com/etothepii4/satisfactory-file-parser) | etothepii4 | MIT |
 | [SatisfactoryTools (Satisfactory item names, stack sizes, fluid and radioactive flags; facts from its game data, no code or images)](https://github.com/greeny/SatisfactoryTools) | greeny | MIT |
 | [civ7-save-editor (Civilization VII container; facts, no code)](https://github.com/iqqmuT/civ7-save-editor) and [civ7-save-parser (Civilization VII header chunks, markers and player slots; sample saves used for checking, not included)](https://github.com/pydt/civ7-save-parser) | Tuomas Jaakola; Mike Rosack and playyourdamnturn.com | MIT |
@@ -394,6 +397,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [OpenEnroth (Might and Magic VII save layout and the order of its classes, skills and spells, read as facts; no code ported)](https://github.com/OpenEnroth/OpenEnroth) | OpenEnroth contributors | LGPL-3.0 |
 | [JadeForge (Jade Empire save layout, value limits, item and style names)](https://github.com/mztikk/jade_empire_save_editor) | Nils Feierabend | MIT |
 | [DeathsDoor.ItemChanger (names of Death's Door items and doors)](https://github.com/dpinela/DeathsDoor.ItemChanger) | dpinela | Unlicense |
+| [MultiworldGG (names of Into the Breach weapons and squads)](https://github.com/MultiworldGG/MultiworldGG) | MultiworldGG contributors | GPL-3.0 |
+| [ITBKoreanPatch (names of Into the Breach mechs)](https://github.com/marona42/ITBKoreanPatch) | marona42 | facts only (ids and names), credited |
 | [Archipelago (names of Timespinner items)](https://github.com/ArchipelagoMW/Archipelago) | LLCoolDave, Berserker66, CaitSith2 and contributors | MIT |
 | [monster-sanctuary-data (ids and names of Monster Sanctuary items)](https://github.com/southpawgeek/monster-sanctuary-data) | southpawgeek | CC0-1.0 |
 | [monster-sanctuary-exported-data (ids and kinds of Monster Sanctuary items)](https://github.com/lmmfranco/monster-sanctuary-exported-data) | lmmfranco | facts only (ids and names), credited |
@@ -405,9 +410,26 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Spireblight (ids and names of Monster Train and Monster Train 2 cards, artifacts, clans, souls and Pyre Hearts)](https://github.com/Spireblight/Spireblight) | Anilyka Barry | MIT |
 | [monster-train-2-save-editor (how a run hides its gold and Pyre health; facts only)](https://github.com/kaenorma/monster-train-2-save-editor) | kaenorma | facts only, credited |
 | [ClarityMod (Wizard of Legend relic ids and names; facts only)](https://github.com/aBornDev/ClarityMod) | aBornDev | facts only, credited |
+| [peglin-save-explorer (ids and names of Peglin orbs and relics, and which numbers belong to which class)](https://github.com/AgentEnder/peglin-save-explorer) | Craigory Coppola and contributors | GPL-3.0 |
+| [GunfireRebornSaveEditor (the save's encryption and what its fields mean; facts only)](https://github.com/xieemengxin/GunfireRebornSaveEditor) | xieemengxin | facts only, credited |
+| [ntunlock (Nuclear Throne unlocks and starting weapons)](https://github.com/lietu/ntunlock) | Janne Enberg | MIT or BSD-3-Clause |
 | [TheMessenger.TAS (item numbers of The Messenger; facts only)](https://github.com/DemoJameson/TheMessenger.TAS) | DemoJameson | facts only, credited |
 | [ninokuni2-editor (Ni no Kuni II save records; facts only, no code)](https://github.com/Coridyn/ninokuni2-editor) | Coridyn | facts only, credited |
 | [Ni no Kuni II item ids and names (a community id list on the FearLess Cheat Engine forum; facts only, checked against public saves)](https://fearlessrevolution.com/viewtopic.php?t=6294) | FearLess Cheat Engine community | facts only (ids and names), credited |
+| [Freelancer-2D (Freelancer faction names, read as facts; no code or files copied)](https://github.com/flathack/Freelancer-2D) | flathack | MIT |
+| [Dead-Space-PC-Save-Editor (Dead Space item ids and block tags, read as facts; no code copied)](https://github.com/malkhal/Dead-Space-PC-Save-Editor) | malkhal | none stated |
+| [koar-item-editor (Kingdoms of Amalur save layout and item names)](https://github.com/mburbea/koar-item-editor) | Michael Burbea, Amir Burbea | MIT |
+| [Arx Libertatis (Arx Fatalis save layout, level and rune rules)](https://github.com/arx/ArxLibertatis) | Arx Libertatis Team, Arkane Studios | GPL-3.0-or-later |
+| [blast.c from zlib (code tables of the PKWARE implode format)](https://github.com/madler/zlib/tree/master/contrib/blast) | Mark Adler | zlib |
+| [TRR-SaveMaster (Tomb Raider I-V Remastered slot layout, read for facts)](https://github.com/JulianOzelRose/TRR-SaveMaster) | JulianOzelRose | no licence, facts only |
+| [System Shock source (save layout)](https://github.com/Interrupt/systemshock) | Night Dive Studios and contributors | GPL-3.0-or-later |
+| [Overlunky (Spelunky 2 save layout and names)](https://github.com/spelunky-fyi/overlunky) | iojon and contributors | MIT |
+| [JS Wizardry Keeper (Wizardry 8 record layout, item and spell names)](https://github.com/bitumin/jswizardry) | bitumin and contributors | GPL-3.0 |
+| [share (The Simpsons: Hit & Run save header, read for facts)](https://github.com/occanowey/share) | occanowey | no licence, facts only |
+| [SHARChecklistChecker (The Simpsons: Hit & Run level records, read for facts)](https://github.com/mja00/SHARChecklistChecker) | mja00 | no licence, facts only |
+| [pirates_savegame_editor (Sid Meier's Pirates! save tables, read for facts)](https://github.com/jlangsdo/pirates_savegame_editor) | Langsdorf | no licence, facts only |
+| [Penumbra: Overture source (limits of health and battery, read for facts)](https://github.com/FrictionalGames/PenumbraOverture) | Frictional Games | GPL-3.0 |
+| [GenomeSDK-R (Risen skill order and stack kinds, read for facts)](https://github.com/AdanosGotoman/GenomeSDK-R) | AdanosGotoman | no licence, facts only |
 
 Copyright notices of the projects above whose code or tables were used:
 
@@ -417,6 +439,7 @@ Copyright notices of the projects above whose code or tables were used:
 - Dark Souls Remastered and Sekiro save editors (item tables): alfizari. Licensed under Apache-2.0.
 - XBDE Save Editor (Xenoblade Chronicles: Definitive Edition layout, limits, ids and names): Copyright (c) 2026 Jing Haihan. Licensed under MIT.
 - y0-cli-save (Yakuza 0 item ids, names, limits and places in the save, and the hostess list): Copyright (c) 2021 CJ Kucera. Licensed under BSD-3-Clause.
+- swh_savegame (SteamWorld Heist save layout): Copyright (c) 2017 CJ Kucera. Licensed under BSD-3-Clause.
 - Nioh 2 save editor (item and effect names): alfizari. Licensed under Apache-2.0.
 - EldenRing-SaveForge (Elden Ring carry and storage limits, weapon and Ash of War data, bell bearing flags): oisis. Licensed under GPL-3.0.
 - ER-Save-Editor (Elden Ring item names): ClayAmore. Licensed under Apache-2.0.
@@ -454,7 +477,9 @@ Copyright notices of the projects above whose code or tables were used:
 - hamlet-editor (Darkest Dungeon quirk ids and kinds, resolve XP levels): Copyright (c) 2026 Alin M. Gheorghe. Licensed under MIT.
 - RE3R_AP_World (Resident Evil 3 (2020) key item ids and names): Copyright (c) 2024 Solidus Snake. Licensed under MIT.
 - Spireblight (Monster Train and Monster Train 2 card, artifact, clan, soul and Pyre Heart ids and names): Copyright (c) 2022 Anilyka Barry. Licensed under MIT.
-- MultiPresence (Resident Evil Village item ids and names): Copyright (c) 2025 Dekirai. Licensed under MIT.
+- peglin-save-explorer (ids and names of Peglin orbs and relics): Craigory Coppola and contributors. Licensed under GPL-3.0.
+- ntunlock (Nuclear Throne unlocks and starting weapons): Copyright (c) 2015 Janne Enberg. Licensed under MIT or BSD-3-Clause.
+- MultiPresence (Resident Evil Village item ids and names, Gunfire Reborn hero ids and names): Copyright (c) 2025 Dekirai. Licensed under MIT.
 - game-tools-collection (Octopath Traveler II character and job ids; Golden Sun Djinn counts and file-select totals; Final Fantasy X ability, overdrive, item, key item and Monster Arena layout and names; Super Mario 64, Mario Kart 64, GoldenEye 007, Banjo-Kazooie, Ocarina of Time, Super Smash Bros., F-Zero X, Mystical Ninja Starring Goemon, Goemon's Great Adventure, Gex 64 (with the Controller Pak reader and Gex password coding), Super Mario Sunshine, Luigi's Mansion, The Wind Waker, Super Metroid and A Link to the Past and Final Fantasy VI (SNES) and Chrono Trigger (SNES) and Secret of Mana (SNES) and Mystic Quest (SNES) and Oracle of Ages and Seasons (Game Boy Color) and Twilight Princess and Super Smash Bros. Melee (GameCube) and Super Mario Galaxy and Galaxy 2 (Wii) and Minish Cap (Game Boy Advance) save layouts and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Octopath Traveler II character and job ids; Golden Sun Djinn counts and file-select totals; Final Fantasy X ability, overdrive, item, key item and Monster Arena layout and names; Super Mario 64, Mario Kart 64, GoldenEye 007, Banjo-Kazooie, Ocarina of Time, Super Smash Bros., F-Zero X, Mystical Ninja Starring Goemon, Goemon's Great Adventure, Gex 64 (with the Controller Pak reader and Gex password coding), Super Mario Sunshine, Luigi's Mansion, The Wind Waker, Super Metroid and A Link to the Past and Final Fantasy VI (SNES) and Chrono Trigger (SNES) and Secret of Mana (SNES) and Mystic Quest (SNES) and Oracle of Ages and Seasons (Game Boy Color) save layouts and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Kingdom Hearts: Chain of Memories save layout): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.

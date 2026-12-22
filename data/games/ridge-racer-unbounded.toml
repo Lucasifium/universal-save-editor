@@ -1,0 +1,40 @@
+name = "Ridge Racer Unbounded"
+tab = "Career"
+accent = [220, 60, 40]
+kind = "XML"
+markers = ["/PropertyDatabase/PropertyTable/=?@path=SavedProperties.Save.Career/Property/=?@name=DominationPoints/Value", "/PropertyDatabase/PropertyTable/=?@path=SavedProperties.Save.PlayerStatistics"]
+subtitle = '''savepool.xml from Steam\userdata\<Steam id>\202310\local\ridge racer unbounded. Domination points, score, and the districts of Shatter Bay you may race in. Close the game first.'''
+tiles = [
+    ["Domination points", "/PropertyDatabase/PropertyTable/=?@path=SavedProperties.Save.Career/Property/=?@name=DominationPoints/Value"],
+    ["Score", "/PropertyDatabase/PropertyTable/=?@path=SavedProperties.Save.Career/Property/=?@name=Score/Value"],
+]
+
+[[sections]]
+title = "Career"
+rows = [
+    ["Domination points", "/PropertyDatabase/PropertyTable/=?@path=SavedProperties.Save.Career/Property/=?@name=DominationPoints/Value"],
+    ["Score", "/PropertyDatabase/PropertyTable/=?@path=SavedProperties.Save.Career/Property/=?@name=Score/Value"],
+    ["Score outside the career", "/PropertyDatabase/PropertyTable/=?@path=SavedProperties.Save.Career/Property/=?@name=NonCareerTotalScore/Value"],
+]
+
+[[tables]]
+title = "Districts"
+path = "/PropertyDatabase/PropertyTable"
+name = ["/@path"]
+cols = [
+    ["Locked", "/Property/=?@name=Locked/Value"],
+    ["Dominated", "/Property/=?@name=IsDominated/Value"],
+    ["Score", "/Property/=?@name=Score/Value"],
+]
+only = ["SavedProperties.Save.Career.Episode01", "SavedProperties.Save.Career.Episode02", "SavedProperties.Save.Career.Episode03", "SavedProperties.Save.Career.Episode04", "SavedProperties.Save.Career.Episode05", "SavedProperties.Save.Career.Episode06", "SavedProperties.Save.Career.Episode07", "SavedProperties.Save.Career.Episode08", "SavedProperties.Save.Career.Episode09"]
+names = [
+    ["SavedProperties.Save.Career.Episode01", "#1"],
+    ["SavedProperties.Save.Career.Episode02", "#2"],
+    ["SavedProperties.Save.Career.Episode03", "#3"],
+    ["SavedProperties.Save.Career.Episode04", "#4"],
+    ["SavedProperties.Save.Career.Episode05", "#5"],
+    ["SavedProperties.Save.Career.Episode06", "#6"],
+    ["SavedProperties.Save.Career.Episode07", "#7"],
+    ["SavedProperties.Save.Career.Episode08", "#8"],
+    ["SavedProperties.Save.Career.Episode09", "#9"],
+]
