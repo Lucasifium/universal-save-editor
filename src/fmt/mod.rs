@@ -526,6 +526,10 @@ pub mod headlander;
 pub mod storm;
 pub mod swashbucklers;
 pub mod altar;
+pub mod anno_old;
+pub mod apf;
+pub mod bash_arena;
+pub mod podracer;
 pub mod grimrock2;
 pub mod bloons;
 pub mod wo4;
@@ -1796,6 +1800,20 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         if let Ok(t) = swashbucklers::parse(d) {
             return Some(t);
         }
+    }
+    if anno_old::looks(d) {
+        if let Ok(t) = anno_old::parse(d) {
+            return Some(t);
+        }
+    }
+    if let Some(t) = bash_arena::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = podracer::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = apf::parse(d) {
+        return Some(t);
     }
     if altar::looks(d) {
         if let Ok(t) = altar::parse(d) {

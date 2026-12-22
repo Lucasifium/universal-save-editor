@@ -316,6 +316,28 @@
 - Some text files and blank files no longer open as a Kirby, Smash Bros. or Final Fantasy save.
 - Donkey Kong 64: removed the Jetpac high score, which showed a wrong number.
 - Final Fantasy VI (SNES): an inventory place can be set to empty.
+- Anno 1404: new screen for gold, honour and the goods on each of your islands, with or without Venice.
+- Anno 2070: new screen for credits, licences and the goods on each of your islands.
+- Avatar Legends: The Fighting Game: new screen for coins and the experience of every fighter in story mode.
+- Atlantis Underwater Tycoon: new screen for skill points.
+- Berkley Bass Tournament Tycoon: new screen for skill points.
+- Five Nights at Freddy's: new screen for night and stars.
+- Five Nights at Freddy's 2: new screen for night and stars.
+- Five Nights at Freddy's 3: new screen for night, stars and the good ending.
+- Five Nights at Freddy's 4: new screen for night, and which nights are beaten.
+- Five Nights at Freddy's: Sister Location: new screen for night, lives and the keycard.
+- Ultimate Custom Night: new screen for high score and best time.
+- Filthy Lucre: new screen for credits and experience.
+- Garbage Truck Simulator 2011: new screen for money of every profile, and the fuel and damage of your trucks.
+- Star Wars Episode I: Racer: new screen for Truguts, pit droids, podracer parts and unlocked podracers.
+- Hot Wheels Bash Arena: new screen for points, and which cars and arenas are open.
+- Spaceland: new screen for money, rare money, reputation, and the level and experience of your heroes.
+- MotorM4X: new screen for money, stars, and the fuel and damage of your cars.
+- John Deere: American Farmer: new screen for money and loan.
+- John Deere: Drive Green: new screen for coins and unlocked vehicles.
+- Ski-E-O! Ski Resort Tycoon: new screen for money, ticket price, experience, and the wage of the people you can hire.
+- Super Stunt Spectacular: new screen for points to spend, career level and best scores.
+- Adrenalin: Extreme Show: new screen for money.
 
 ## 0.9.16
 
@@ -452,7 +474,7 @@ For the full list of games and what each screen edits, see GAMES.md.
 - New game screens include Kingdom Come: Deliverance II, Oblivion Remastered, Satisfactory, Monster Hunter Wilds, Rise and World, Dragon's Dogma 2, Resident Evil 4, Dragon Age: The Veilguard, Marvel's Midnight Suns, Hogwarts Legacy, Tears of the Kingdom, Bloodborne, Dragon Ball Xenoverse 2, Mafia III, Far Cry 4, Watch Dogs, Grand Theft Auto IV, Madden NFL 25 and 26, and many older and console games (Game Boy Advance, GameCube, Wii, SNES and PS2 memory-card saves)
 - Elden Ring: cookbooks, whetblades and map fragments as ticks, an editable character name and New Game+ cycle
 - Cyberpunk 2077: every stackable item in V's inventory and stash, plus level, street cred, attributes and points (from patch 2.1 on; older saves are shown only)
-- Palworld: a world screen with player levels, stat points and Pal level, rank, talents, souls and passives (checked on public sample files, not yet on current Oodle-packed saves)
+- Palworld: a world screen with player levels, stat points and Pal level, rank, talents, souls and passives
 - Borderlands 2 and 3: edit gear levels, remove gear, copy and add gear codes; rarity and parts are read-only. Borderlands 3 profile: keys, Guardian Rank tokens, SDUs and bank gear
 - Stardew Valley: professions, known recipes, Community Center bundles and mail flags
 - Minecraft: player files, item components and enchantment editing

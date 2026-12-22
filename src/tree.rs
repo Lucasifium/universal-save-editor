@@ -963,11 +963,25 @@ pub fn text_to_value(s: &str) -> Value {
             }
         }
     }
+    if scientific(digits) {
+        if let Some(f) = t.parse::<f64>().ok().filter(|f| f.is_finite()) {
+            return plain_decimal(Value::from(f));
+        }
+    }
     Value::String(t.to_string())
 }
 
+/// Whether this is how older Windows games write a large number: `3.803167e+007`, always with
+/// three digits behind the sign (shorter ones could be part of an id).
+fn scientific(digits: &str) -> bool {
+    let Some((number, power)) = digits.split_once('e') else { return false };
+    let Some((whole, part)) = number.split_once('.') else { return false };
+    let all = |s: &str| !s.is_empty() && s.bytes().all(|b| b.is_ascii_digit());
+    whole.len() == 1 && all(whole) && all(part) && power.len() == 4 && power.starts_with(['+', '-']) && all(&power[1..])
+}
+
 /// A number written out in full ("300000.0", not "3e5"), the way it reads back from a text
-/// format: `text_to_value` keeps anything with an exponent as text. Other values pass through.
+/// format: `text_to_value` keeps most texts with an exponent as text. Other values pass through.
 pub fn plain_decimal(v: Value) -> Value {
     let Value::Number(n) = &v else { return v };
     if !n.to_string().contains(['e', 'E']) {
@@ -1219,6 +1233,9 @@ mod tests {
         assert_eq!(text_to_value("-7"), Value::from(-7));
         assert_eq!(text_to_value("007"), Value::from("007"), "leading zeros stay text");
         assert_eq!(text_to_value("1e5"), Value::from("1e5"));
+        assert_eq!(text_to_value("3.803167e+007"), text_to_value("38031670.0"), "large numbers of older games");
+        assert_eq!(text_to_value("1.0e+999"), Value::from("1.0e+999"));
+        assert_eq!(text_to_value("3.8e07"), Value::from("3.8e07"));
         assert!(text_to_value("2.50").is_number());
         assert_eq!(text_to_value("True"), Value::Bool(true));
         assert_eq!(value_to_text("True", &Value::Bool(false)), "False");

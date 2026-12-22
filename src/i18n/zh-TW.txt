@@ -747,6 +747,409 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# data/games, indies 15
+
+'Bullseye' Navior
+= 'Bullseye' Navior
+
+*.json from %USERPROFILE%\\AppData\\LocalLow\\Tortuga Team\\Spaceland. Money, rare money, reputation, and the level and experience of your heroes. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Tortuga Team\Spaceland 中的 *.json。金錢、稀有貨幣、聲望，以及英雄的等級和經驗。請先關閉遊戲。
+
+*.sav (one file per profile, named after it) from <game folder>\\data\\player. Truguts, pit droids, podracer parts and unlocked podracers. Close the game first.
+= <遊戲安裝資料夾>\data\player 中的 *.sav（每個玩家設定檔一個檔案，以其名稱命名）。特魯古特、維修機器人、飛梭零件和已解鎖的飛梭。請先關閉遊戲。
+
+*.sav (one file per save, named after it) from %LOCALAPPDATA%\\Ski-E-O\\SaveGames. Money, ticket price, experience, and the wage of the people you can hire. Close the game first.
+= %LOCALAPPDATA%\Ski-E-O\SaveGames 中的 *.sav（每個存檔一個檔案，以存檔名命名）。金錢、票價、經驗，以及可僱用人員的工資。請先關閉遊戲。
+
+*.xml (one file per save, named after it) from <game folder>\\Data\\Games. Money and loan. Close the game first.
+= <遊戲安裝資料夾>\Data\Games 中的 *.xml（每個存檔一個檔案，以存檔名命名）。金錢和貸款。請先關閉遊戲。
+
+Air brake
+= 空氣制動
+
+Aldar Beedo
+= Aldar Beedo
+
+Anakin Skywalker
+= Anakin Skywalker
+
+Arenas
+= 競技場
+
+Ark 'Bumpy' Roose
+= Ark 'Bumpy' Roose
+
+Ben Quadinaros
+= Ben Quadinaros
+
+Best scores
+= 最高分榜
+
+Boles Roor
+= Boles Roor
+
+Bozzie Baranta
+= Bozzie Baranta
+
+Cars destroyed
+= 摧毀的車輛
+
+Clegg Holdfast
+= Clegg Holdfast
+
+Coins found
+= 找到的金幣
+
+Cooling
+= 冷卻
+
+Daily wage
+= 日薪
+
+Dud Bolt
+= Dud Bolt
+
+Ebe Endocott
+= Ebe Endocott
+
+Elan Mak
+= Elan Mak
+
+Fud Sang
+= Fud Sang
+
+Fuel in canisters
+= 油桶中的燃油
+
+Game screen: Truguts, pit droids, podracer parts and unlocked podracers
+= 遊戲畫面：特魯古特、維修機器人、飛梭零件和已解鎖的飛梭
+
+Game screen: coins and unlocked vehicles
+= 遊戲畫面：金幣和已解鎖的車輛
+
+Game screen: money
+= 遊戲畫面：金錢
+
+Game screen: money and loan
+= 遊戲畫面：金錢和貸款
+
+Game screen: money, rare money, reputation, and the level and experience of your heroes
+= 遊戲畫面：金錢、稀有貨幣、聲望，以及英雄的等級和經驗
+
+Game screen: money, stars, and the fuel and damage of your cars
+= 遊戲畫面：金錢、星星，以及車輛的燃油和損壞程度
+
+Game screen: money, ticket price, experience, and the wage of the people you can hire
+= 遊戲畫面：金錢、票價、經驗，以及可僱用人員的工資
+
+Game screen: points to spend, career level and best scores
+= 遊戲畫面：可用點數、生涯等級和最高分
+
+Game screen: points, and which cars and arenas are open
+= 遊戲畫面：點數，以及哪些車輛和競技場已開放
+
+Gasgano
+= Gasgano
+
+Gold cups
+= 金盃
+
+Mars Guo
+= Mars Guo
+
+Mawhonic
+= Mawhonic
+
+Neva Kee
+= Neva Kee
+
+Ody Mandrell
+= Ody Mandrell
+
+People to hire
+= 可僱用人員
+
+Pit droids
+= 維修機器人
+
+Player<n>.xml (one file per profile) from <game folder>\\Players. Points to spend, career level and best scores. Close the game first.
+= <遊戲安裝資料夾>\Players 中的 Player<n>.xml（每個玩家設定檔一個檔案）。可用點數、生涯等級和最高分。請先關閉遊戲。
+
+Podracers
+= 飛梭賽車
+
+Points earned
+= 獲得的點數
+
+Profile<nn>.sav (one file per profile) from <game folder>\\Drive Green\\Profile<nn>. Coins and unlocked vehicles. Close the game first.
+= <遊戲安裝資料夾>\Drive Green\Profile<nn> 中的 Profile<nn>.sav（每個玩家設定檔一個檔案）。金幣和已解鎖的車輛。請先關閉遊戲。
+
+Rare money
+= 稀有貨幣
+
+Ratts Tyerell
+= Ratts Tyerell
+
+Resort
+= 度假村
+
+Sebulba
+= Sebulba
+
+Silver cups
+= 銀盃
+
+Slide Paramita
+= Slide Paramita
+
+Teemto Pagalies
+= Teemto Pagalies
+
+Ticket price
+= 票價
+
+Tournament
+= 錦標賽
+
+Toy Dampner
+= Toy Dampner
+
+Traction
+= 抓地力
+
+Truguts
+= 特魯古特
+
+Turning
+= 轉向
+
+Unlocked vehicles
+= 已解鎖的車輛
+
+Vehicle 1
+= 車輛 1
+
+Vehicle 10
+= 車輛 10
+
+Vehicle 11
+= 車輛 11
+
+Vehicle 12
+= 車輛 12
+
+Vehicle 13
+= 車輛 13
+
+Vehicle 14
+= 車輛 14
+
+Vehicle 15
+= 車輛 15
+
+Vehicle 16
+= 車輛 16
+
+Vehicle 17
+= 車輛 17
+
+Vehicle 18
+= 車輛 18
+
+Vehicle 19
+= 車輛 19
+
+Vehicle 2
+= 車輛 2
+
+Vehicle 20
+= 車輛 20
+
+Vehicle 3
+= 車輛 3
+
+Vehicle 4
+= 車輛 4
+
+Vehicle 5
+= 車輛 5
+
+Vehicle 6
+= 車輛 6
+
+Vehicle 7
+= 車輛 7
+
+Vehicle 8
+= 車輛 8
+
+Vehicle 9
+= 車輛 9
+
+Wan Sandage
+= Wan Sandage
+
+local_player.cfg from <game folder>\\Game. Money. Close the game first.
+= <遊戲安裝資料夾>\Game 中的 local_player.cfg。金錢。請先關閉遊戲。
+
+player.xml from Documents\\Motorm4x. Money, stars, and the fuel and damage of your cars. Close the game first.
+= Documents\Motorm4x 中的 player.xml。金錢、星星，以及車輛的燃油和損壞程度。請先關閉遊戲。
+
+tournament.cfg from <game folder>\\core\\profiles\\profile<n>. Points, and which cars and arenas are open. Close the game first.
+= <遊戲安裝資料夾>\core\profiles\profile<n> 中的 tournament.cfg。點數，以及哪些車輛和競技場已開放。請先關閉遊戲。
+
+# data/games, indies 14
+
+*.apf (one file per character, named after them) from <game folder>\\save_game. Skill points. Close the game first.
+= <遊戲安裝資料夾>\save_game 中的 *.apf（每個角色一個檔案，以角色命名）。技能點。請先關閉遊戲。
+
+*.sww (one file per save, named after it) from Documents\\ANNO 2070\\Accounts\\<id>\\Savegames. Credits, licences and the goods on each of your islands. Close the game first.
+= Documents\ANNO 2070\Accounts\<id>\Savegames 中的 *.sww（每個存檔一個檔案，以存檔名命名）。信用點、許可證和你每座島嶼上的貨物。請先關閉遊戲。
+
+*.sww (one file per save, named after it) from Documents\\Anno 1404\\Savegames or Documents\\Anno 1404 Venice\\Savegames. Gold, honour and the goods on each of your islands, with or without Venice. Close the game first.
+= Documents\Anno 1404\Savegames或Documents\Anno 1404 Venice\Savegames 中的 *.sww（每個存檔一個檔案，以存檔名命名）。金幣、榮譽和你每座島嶼上的貨物，有無威尼斯資料片均可。請先關閉遊戲。
+
+<Steam ID>.json from the game's own folder. Credits and experience. Close the game first.
+= 遊戲資料夾 中的 <Steam ID>.json。信用點和經驗值。請先關閉遊戲。
+
+Aang
+= Aang
+
+Aang (Avatar state)
+= 安昂（降世神通狀態）
+
+Azula
+= Azula
+
+Azula (super)
+= 阿祖拉（超級）
+
+First star
+= 第一顆星
+
+Fourth star
+= 第四顆星
+
+Game screen: coins and the experience of every fighter in story mode
+= 遊戲畫面：金幣和故事模式中每位鬥士的經驗值
+
+Game screen: credits, licences and the goods on each of your islands
+= 遊戲畫面：信用點、許可證和你每座島嶼上的貨物
+
+Game screen: gold, honour and the goods on each of your islands, with or without Venice
+= 遊戲畫面：金幣、榮譽和你每座島嶼上的貨物，有無威尼斯資料片均可
+
+Game screen: high score and best time
+= 遊戲畫面：最高分和最佳時間
+
+Game screen: money of every profile, and the fuel and damage of your trucks
+= 遊戲畫面：每個存檔的金錢，以及卡車的燃油和損壞
+
+Game screen: night and stars
+= 遊戲畫面：夜晚與星星
+
+Game screen: night, and which nights are beaten
+= 遊戲畫面：夜晚和已通過的夜晚
+
+Game screen: night, lives and the keycard
+= 遊戲畫面：夜晚、生命數和門禁卡
+
+Game screen: night, stars and the good ending
+= 遊戲畫面：夜晚、星星和好結局
+
+Game screen: skill points
+= 遊戲畫面：技能點
+
+Good ending
+= 好結局
+
+Honour
+= 榮譽
+
+Katara
+= Katara
+
+Keycard
+= 門禁卡
+
+Korra
+= Korra
+
+Korra (nightmare)
+= 科拉（噩夢）
+
+Kyoshi
+= Kyoshi
+
+Licences
+= 許可證
+
+Night 5 beaten
+= 已通過第5夜
+
+Night 6 beaten
+= 已通過第6夜
+
+Night 7 beaten
+= 已通過第7夜
+
+Night 8 beaten
+= 已通過第8夜
+
+Ozai
+= Ozai
+
+Profiles
+= 檔案
+
+Second star
+= 第二顆星
+
+Sokka
+= Sokka
+
+Tens of seconds
+= 秒的十位
+
+Tenths
+= 十分之一秒
+
+Third star
+= 第三顆星
+
+Toph
+= Toph
+
+Trucks of the first profile
+= 第一個存檔的卡車
+
+Zaheer
+= Zaheer
+
+cn from %APPDATA%\\MMFApplications. High score and best time. Close the game first.
+= %APPDATA%\MMFApplications 中的 cn。最高分和最佳時間。請先關閉遊戲。
+
+fn4 from %APPDATA%\\MMFApplications. Night, and which nights are beaten. Close the game first.
+= %APPDATA%\MMFApplications 中的 fn4。夜晚和已通過的夜晚。請先關閉遊戲。
+
+freddy from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= %APPDATA%\MMFApplications 中的 freddy。夜晚與星星。請先關閉遊戲。
+
+freddy2 from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= %APPDATA%\MMFApplications 中的 freddy2。夜晚與星星。請先關閉遊戲。
+
+freddy3 from %APPDATA%\\MMFApplications. Night, stars and the good ending. Close the game first.
+= %APPDATA%\MMFApplications 中的 freddy3。夜晚、星星和好結局。請先關閉遊戲。
+
+profiles.xml from Documents\\Garbage Truck Simulator 2011. Money of every profile, and the fuel and damage of your trucks. Close the game first.
+= Documents\Garbage Truck Simulator 2011 中的 profiles.xml。每個存檔的金錢，以及卡車的燃油和損壞。請先關閉遊戲。
+
+savedata.dat from the game's own folder. Coins and the experience of every fighter in story mode. Close the game first.
+= 遊戲資料夾 中的 savedata.dat。金幣和故事模式中每位鬥士的經驗值。請先關閉遊戲。
+
+sl from %APPDATA%\\MMFApplications. Night, lives and the keycard. Close the game first.
+= %APPDATA%\MMFApplications 中的 sl。夜晚、生命數和門禁卡。請先關閉遊戲。
+
 # data/games, indies 13
 
 *.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.
@@ -19012,8 +19415,8 @@ The game leaves out values that are zero, so there is nothing in the file to cha
 The game may recalculate level and stats from experience.
 = 遊戲可能會根據經驗重新計算等級和屬性。
 
-The game shows Owned = online + local (the number with the globe is the online part). Checked against the in-game vehicle, walker gear and placed-weapon screens.
-= 遊戲顯示擁有數 = 線上 + 本地（帶地球圖示的數字為線上部分）。已對照遊戲內的載具、步行機裝備和已部署武器介面核實。
+The game shows Owned = online + local (the number with the globe is the online part).
+= 遊戲顯示擁有數 = 線上 + 本地（帶地球圖示的數字為線上部分）。
 
 The game shows these counts as On Hand and In Storage. Key items (weapons, the bow) have no count.
 = 遊戲將這些數量顯示為「手頭」和「倉庫」。關鍵物品（武器、弓）沒有數量。
@@ -35062,8 +35465,8 @@ Game screen: every faction's money, influence, operations, research, boost, miss
 Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read and round-tripped on Warhammer II and Troy campaign saves
 = 遊戲畫面：每個派系的國庫（你的排在最前），並帶有一鍵補滿的按鈕。存檔中的戰役資料會被解包、編輯，並重新計算其上層的所有大小欄位後再打包（檔案會變大）。已在 Warhammer II 和 Troy 的戰役存檔上讀取並完成往返寫回測試
 
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read on public campaign saves of the game
-= 遊戲畫面：每個派系的國庫（你的排在最前），並帶有一鍵補滿的按鈕。存檔中的戰役資料會被解包、編輯，並重新計算其上層的所有大小欄位後再打包（檔案會變大）。已在該遊戲的公開戰役存檔上讀取
+Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows)
+= 遊戲畫面：每個派系的國庫（你的排在最前），並帶有一鍵補滿的按鈕。存檔中的戰役資料會被解包、編輯，並重新計算其上層的所有大小欄位後再打包（檔案會變大）
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = 遊戲畫面：快閃記憶體中的每個檔案及其硬幣、每位隊伍成員的等級、經驗、HP/PP、基礎屬性和物品，以及每種元素的 Djinn（可分配給角色、設為裝備或待命，或收回）；在 Golden Sun 中，還有密碼帶入 The Lost Age 的劇情選擇；總和檢查碼保持正確。
@@ -36787,8 +37190,8 @@ Close the game first. Weapons fill the slots from Weapon 1 with no gaps: to add 
 Close the world in Terraria (go back to the title screen) before saving, or the game will overwrite your edit. Keep a copy of the .wld until you've loaded it in the game.
 = 儲存前請關閉 Terraria 中的世界（返回標題畫面），否則遊戲會覆蓋你的修改。在遊戲中載入成功之前，請保留 .wld 的副本。
 
-Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
-= 金幣。已在遊戲中用任務結束時的存檔試過。請先備份存檔：符文、重連工具和靈藥尚未定位。
+Coins only. Back up the save first. Runes, rewire tools and elixirs can't be edited yet.
+= 僅限金幣。請先備份存檔。符文、改線工具和靈藥暫時無法編輯。
 
 Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
 = 可以更改殖民者的技能和熱情、研究以及每一堆白銀。此（非常大的）存檔的其餘部分保持原樣。
@@ -40243,8 +40646,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
 = 遊戲畫面：每位獵人的金錢（Zenny）、公會點數與獵人等級點數，依名稱列出並可加入道具的道具箱、隨身道具袋數量，以及每位獵人也可加入的裝飾品。加密的存檔用你的 Steam 帳號開啟
 
-Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file)
-= 遊戲畫面：比塞塔、尖晶石以及手提箱中所有物品的數量，依名稱顯示（武器、彈藥、草藥、寶物、關鍵道具和吊飾）。用你的 Steam 帳號解密，儲存時重新加密（已用公開測試檔逐位元組檢查）
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save
+= 遊戲畫面：比塞塔、尖晶石以及手提箱中所有物品的數量，依名稱顯示（武器、彈藥、草藥、寶物、關鍵道具和吊飾）。用你的 Steam 帳號解密，儲存時重新加密
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)

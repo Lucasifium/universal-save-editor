@@ -747,6 +747,409 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# data/games, indies 15
+
+'Bullseye' Navior
+= 'Bullseye' Navior
+
+*.json from %USERPROFILE%\\AppData\\LocalLow\\Tortuga Team\\Spaceland. Money, rare money, reputation, and the level and experience of your heroes. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Tortuga Team\Spaceland の *.json。お金、レアマネー、評判、ヒーローのレベルと経験値。先にゲームを終了してください。
+
+*.sav (one file per profile, named after it) from <game folder>\\data\\player. Truguts, pit droids, podracer parts and unlocked podracers. Close the game first.
+= <ゲームのインストールフォルダー>\data\player の *.sav（プロフィールごとに1ファイル、名前はプロフィール名）。トゥルーガット、ピットドロイド、ポッドレーサーのパーツ、解放済みのポッドレーサー。先にゲームを終了してください。
+
+*.sav (one file per save, named after it) from %LOCALAPPDATA%\\Ski-E-O\\SaveGames. Money, ticket price, experience, and the wage of the people you can hire. Close the game first.
+= %LOCALAPPDATA%\Ski-E-O\SaveGames の *.sav（セーブごとに1ファイル、名前はセーブ名と同じ）。お金、チケット価格、経験値、雇える人の賃金。先にゲームを終了してください。
+
+*.xml (one file per save, named after it) from <game folder>\\Data\\Games. Money and loan. Close the game first.
+= <ゲームのインストールフォルダー>\Data\Games の *.xml（セーブごとに1ファイル、名前はセーブ名と同じ）。お金とローン。先にゲームを終了してください。
+
+Air brake
+= エアブレーキ
+
+Aldar Beedo
+= Aldar Beedo
+
+Anakin Skywalker
+= Anakin Skywalker
+
+Arenas
+= アリーナ
+
+Ark 'Bumpy' Roose
+= Ark 'Bumpy' Roose
+
+Ben Quadinaros
+= Ben Quadinaros
+
+Best scores
+= ベストスコア
+
+Boles Roor
+= Boles Roor
+
+Bozzie Baranta
+= Bozzie Baranta
+
+Cars destroyed
+= 破壊した車
+
+Clegg Holdfast
+= Clegg Holdfast
+
+Coins found
+= 見つけたコイン
+
+Cooling
+= 冷却
+
+Daily wage
+= 日給
+
+Dud Bolt
+= Dud Bolt
+
+Ebe Endocott
+= Ebe Endocott
+
+Elan Mak
+= Elan Mak
+
+Fud Sang
+= Fud Sang
+
+Fuel in canisters
+= 携行缶の燃料
+
+Game screen: Truguts, pit droids, podracer parts and unlocked podracers
+= ゲーム画面：トゥルーガット、ピットドロイド、ポッドレーサーのパーツ、解放済みのポッドレーサー
+
+Game screen: coins and unlocked vehicles
+= ゲーム画面：コインと解放済みの車両
+
+Game screen: money
+= ゲーム画面：お金
+
+Game screen: money and loan
+= ゲーム画面：お金とローン
+
+Game screen: money, rare money, reputation, and the level and experience of your heroes
+= ゲーム画面：お金、レアマネー、評判、ヒーローのレベルと経験値
+
+Game screen: money, stars, and the fuel and damage of your cars
+= ゲーム画面：お金、スター、車の燃料と損傷
+
+Game screen: money, ticket price, experience, and the wage of the people you can hire
+= ゲーム画面：お金、チケット価格、経験値、雇える人の賃金
+
+Game screen: points to spend, career level and best scores
+= ゲーム画面：使えるポイント、キャリアレベル、ベストスコア
+
+Game screen: points, and which cars and arenas are open
+= ゲーム画面：ポイント、どの車とアリーナが使えるか
+
+Gasgano
+= Gasgano
+
+Gold cups
+= 金カップ
+
+Mars Guo
+= Mars Guo
+
+Mawhonic
+= Mawhonic
+
+Neva Kee
+= Neva Kee
+
+Ody Mandrell
+= Ody Mandrell
+
+People to hire
+= 雇える人
+
+Pit droids
+= ピットドロイド
+
+Player<n>.xml (one file per profile) from <game folder>\\Players. Points to spend, career level and best scores. Close the game first.
+= <ゲームのインストールフォルダー>\Players の Player<n>.xml（プロフィールごとに1ファイル）。使えるポイント、キャリアレベル、ベストスコア。先にゲームを終了してください。
+
+Podracers
+= ポッドレーサー
+
+Points earned
+= 獲得したポイント
+
+Profile<nn>.sav (one file per profile) from <game folder>\\Drive Green\\Profile<nn>. Coins and unlocked vehicles. Close the game first.
+= <ゲームのインストールフォルダー>\Drive Green\Profile<nn> の Profile<nn>.sav（プロフィールごとに1ファイル）。コインと解放済みの車両。先にゲームを終了してください。
+
+Rare money
+= レアマネー
+
+Ratts Tyerell
+= Ratts Tyerell
+
+Resort
+= リゾート
+
+Sebulba
+= Sebulba
+
+Silver cups
+= 銀カップ
+
+Slide Paramita
+= Slide Paramita
+
+Teemto Pagalies
+= Teemto Pagalies
+
+Ticket price
+= チケット価格
+
+Tournament
+= トーナメント
+
+Toy Dampner
+= Toy Dampner
+
+Traction
+= トラクション
+
+Truguts
+= トゥルーガット
+
+Turning
+= 旋回
+
+Unlocked vehicles
+= 解放済みの車両
+
+Vehicle 1
+= 車両 1
+
+Vehicle 10
+= 車両 10
+
+Vehicle 11
+= 車両 11
+
+Vehicle 12
+= 車両 12
+
+Vehicle 13
+= 車両 13
+
+Vehicle 14
+= 車両 14
+
+Vehicle 15
+= 車両 15
+
+Vehicle 16
+= 車両 16
+
+Vehicle 17
+= 車両 17
+
+Vehicle 18
+= 車両 18
+
+Vehicle 19
+= 車両 19
+
+Vehicle 2
+= 車両 2
+
+Vehicle 20
+= 車両 20
+
+Vehicle 3
+= 車両 3
+
+Vehicle 4
+= 車両 4
+
+Vehicle 5
+= 車両 5
+
+Vehicle 6
+= 車両 6
+
+Vehicle 7
+= 車両 7
+
+Vehicle 8
+= 車両 8
+
+Vehicle 9
+= 車両 9
+
+Wan Sandage
+= Wan Sandage
+
+local_player.cfg from <game folder>\\Game. Money. Close the game first.
+= <ゲームのインストールフォルダー>\Game の local_player.cfg。お金。先にゲームを終了してください。
+
+player.xml from Documents\\Motorm4x. Money, stars, and the fuel and damage of your cars. Close the game first.
+= Documents\Motorm4x の player.xml。お金、スター、車の燃料と損傷。先にゲームを終了してください。
+
+tournament.cfg from <game folder>\\core\\profiles\\profile<n>. Points, and which cars and arenas are open. Close the game first.
+= <ゲームのインストールフォルダー>\core\profiles\profile<n> の tournament.cfg。ポイント、どの車とアリーナが使えるか。先にゲームを終了してください。
+
+# data/games, indies 14
+
+*.apf (one file per character, named after them) from <game folder>\\save_game. Skill points. Close the game first.
+= <ゲームのインストールフォルダー>\save_game の *.apf（キャラクターごとに1ファイル、名前はキャラクター名）。スキルポイント。先にゲームを終了してください。
+
+*.sww (one file per save, named after it) from Documents\\ANNO 2070\\Accounts\\<id>\\Savegames. Credits, licences and the goods on each of your islands. Close the game first.
+= Documents\ANNO 2070\Accounts\<id>\Savegames の *.sww（セーブごとに1ファイル、名前はセーブ名と同じ）。クレジット、ライセンス、各島の物資。先にゲームを終了してください。
+
+*.sww (one file per save, named after it) from Documents\\Anno 1404\\Savegames or Documents\\Anno 1404 Venice\\Savegames. Gold, honour and the goods on each of your islands, with or without Venice. Close the game first.
+= Documents\Anno 1404\SavegamesまたはDocuments\Anno 1404 Venice\Savegames の *.sww（セーブごとに1ファイル、名前はセーブ名と同じ）。金、名誉、各島の物資（Veniceの有無を問わず）。先にゲームを終了してください。
+
+<Steam ID>.json from the game's own folder. Credits and experience. Close the game first.
+= ゲームのフォルダー の <Steam ID>.json。クレジットと経験値。先にゲームを終了してください。
+
+Aang
+= Aang
+
+Aang (Avatar state)
+= アン（アバター・ステート）
+
+Azula
+= Azula
+
+Azula (super)
+= アズーラ（スーパー）
+
+First star
+= 1つ目の星
+
+Fourth star
+= 4つ目の星
+
+Game screen: coins and the experience of every fighter in story mode
+= ゲーム画面：コインと、ストーリーモードの各ファイターの経験値
+
+Game screen: credits, licences and the goods on each of your islands
+= ゲーム画面：クレジット、ライセンス、各島の物資
+
+Game screen: gold, honour and the goods on each of your islands, with or without Venice
+= ゲーム画面：金、名誉、各島の物資（Veniceの有無を問わず）
+
+Game screen: high score and best time
+= ゲーム画面：ハイスコアとベストタイム
+
+Game screen: money of every profile, and the fuel and damage of your trucks
+= ゲーム画面：各プロフィールのお金と、トラックの燃料・損傷
+
+Game screen: night and stars
+= ゲーム画面：夜と星
+
+Game screen: night, and which nights are beaten
+= ゲーム画面：夜とクリア済みの夜
+
+Game screen: night, lives and the keycard
+= ゲーム画面：夜、ライフ、キーカード
+
+Game screen: night, stars and the good ending
+= ゲーム画面：夜、星、グッドエンド
+
+Game screen: skill points
+= ゲーム画面：スキルポイント
+
+Good ending
+= グッドエンド
+
+Honour
+= 名誉
+
+Katara
+= Katara
+
+Keycard
+= キーカード
+
+Korra
+= Korra
+
+Korra (nightmare)
+= コーラ（ナイトメア）
+
+Kyoshi
+= Kyoshi
+
+Licences
+= ライセンス
+
+Night 5 beaten
+= 5日目の夜クリア
+
+Night 6 beaten
+= 6日目の夜クリア
+
+Night 7 beaten
+= 7日目の夜クリア
+
+Night 8 beaten
+= 8日目の夜クリア
+
+Ozai
+= Ozai
+
+Profiles
+= プロフィール
+
+Second star
+= 2つ目の星
+
+Sokka
+= Sokka
+
+Tens of seconds
+= 秒の十の位
+
+Tenths
+= 0.1秒
+
+Third star
+= 3つ目の星
+
+Toph
+= Toph
+
+Trucks of the first profile
+= 1つ目のプロフィールのトラック
+
+Zaheer
+= Zaheer
+
+cn from %APPDATA%\\MMFApplications. High score and best time. Close the game first.
+= %APPDATA%\MMFApplications の cn。ハイスコアとベストタイム。先にゲームを終了してください。
+
+fn4 from %APPDATA%\\MMFApplications. Night, and which nights are beaten. Close the game first.
+= %APPDATA%\MMFApplications の fn4。夜とクリア済みの夜。先にゲームを終了してください。
+
+freddy from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= %APPDATA%\MMFApplications の freddy。夜と星。先にゲームを終了してください。
+
+freddy2 from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= %APPDATA%\MMFApplications の freddy2。夜と星。先にゲームを終了してください。
+
+freddy3 from %APPDATA%\\MMFApplications. Night, stars and the good ending. Close the game first.
+= %APPDATA%\MMFApplications の freddy3。夜、星、グッドエンド。先にゲームを終了してください。
+
+profiles.xml from Documents\\Garbage Truck Simulator 2011. Money of every profile, and the fuel and damage of your trucks. Close the game first.
+= Documents\Garbage Truck Simulator 2011 の profiles.xml。各プロフィールのお金と、トラックの燃料・損傷。先にゲームを終了してください。
+
+savedata.dat from the game's own folder. Coins and the experience of every fighter in story mode. Close the game first.
+= ゲームのフォルダー の savedata.dat。コインと、ストーリーモードの各ファイターの経験値。先にゲームを終了してください。
+
+sl from %APPDATA%\\MMFApplications. Night, lives and the keycard. Close the game first.
+= %APPDATA%\MMFApplications の sl。夜、ライフ、キーカード。先にゲームを終了してください。
+
 # data/games, indies 13
 
 *.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.
@@ -19009,8 +19412,8 @@ The game leaves out values that are zero, so there is nothing in the file to cha
 The game may recalculate level and stats from experience.
 = ゲームが経験値からレベルとステータスを再計算する場合があります。
 
-The game shows Owned = online + local (the number with the globe is the online part). Checked against the in-game vehicle, walker gear and placed-weapon screens.
-= ゲームでは所持数 = オンライン + ローカルと表示されます(地球儀付きの数字がオンライン分)。ゲーム内の車両、ウォーカーギア、設置武器の画面で確認済みです。
+The game shows Owned = online + local (the number with the globe is the online part).
+= ゲームでは所持数 = オンライン + ローカルと表示されます(地球儀付きの数字がオンライン分)。
 
 The game shows these counts as On Hand and In Storage. Key items (weapons, the bow) have no count.
 = ゲームではこれらの数を「所持」「倉庫」として表示します。キーアイテム(武器、弓)には数がありません。
@@ -35062,8 +35465,8 @@ Game screen: every faction's money, influence, operations, research, boost, miss
 Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read and round-tripped on Warhammer II and Troy campaign saves
 = ゲーム画面: すべての勢力の国庫 (自分の勢力が先頭、補充ボタン付き)。セーブ内のキャンペーンは展開し、その上位にあるすべてのサイズを再計算して編集し、再び圧縮します (ファイルは大きくなります)。Warhammer II と Troy のキャンペーンセーブで読み込みと書き戻しを確認済みです
 
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read on public campaign saves of the game
-= ゲーム画面: すべての勢力の国庫 (自分の勢力が先頭、補充ボタン付き)。セーブ内のキャンペーンは展開し、その上位にあるすべてのサイズを再計算して編集し、再び圧縮します (ファイルは大きくなります)。このゲームの公開キャンペーンセーブで読み込みを確認済みです
+Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows)
+= ゲーム画面: すべての勢力の国庫 (自分の勢力が先頭、補充ボタン付き)。セーブ内のキャンペーンは展開し、その上位にあるすべてのサイズを再計算して編集し、再び圧縮します (ファイルは大きくなります)
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = ゲーム画面: フラッシュ内のすべてのファイルとそのコイン、各パーティメンバーのレベル、経験値、HP/PP、基本ステータス、アイテム、属性ごとの Djinn (キャラクターに与える、セットする、待機させる、取り上げる)。Golden Sun ではパスワードが The Lost Age に引き継ぐストーリー上の選択。チェックサムは正しく保たれます。
@@ -36787,8 +37190,8 @@ Close the game first. Weapons fill the slots from Weapon 1 with no gaps: to add 
 Close the world in Terraria (go back to the title screen) before saving, or the game will overwrite your edit. Keep a copy of the .wld until you've loaded it in the game.
 = 保存前に Terraria のワールドを閉じて（タイトル画面に戻って）ください。そうしないとゲームが編集内容を上書きします。.wld はゲームで読み込めると確認するまでコピーを残してください。
 
-Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
-= コイン。ミッション終了時のセーブでゲーム内で試しました。先にセーブのバックアップを取ってください。ルーン、リワイヤツール、エリクサーはまだ場所が特定されていません。
+Coins only. Back up the save first. Runes, rewire tools and elixirs can't be edited yet.
+= コインのみです。先にセーブをバックアップしてください。ルーン、配線改造ツール、エリクサーはまだ編集できません。
 
 Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
 = 入植者のスキルと情熱、研究、およびすべての銀のスタックを変更できます。この（非常に大きな）セーブの残りはそのまま保持されます。
@@ -40236,8 +40639,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
 = ゲーム画面：各ハンターのゼニー、ギルドポイント、ハンターランクポイント、名前つきのアイテムボックス（アイテムの追加もできます）、ポーチの所持数、各ハンターの装飾品（追加もできます）。暗号化されたセーブはSteamアカウントで開きます
 
-Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file)
-= ゲーム画面：ペセタ、スピネル、アタッシュケース内のすべての数を名前で表示（武器、弾薬、ハーブ、財宝、キーアイテム、チャーム）。Steam アカウントで復号し、保存時に再び暗号化します（公開テストファイルで 1 バイトずつ確認済み）
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save
+= ゲーム画面：ペセタ、スピネル、アタッシュケース内のすべての数を名前で表示（武器、弾薬、ハーブ、財宝、キーアイテム、チャーム）。Steam アカウントで復号し、保存時に再び暗号化します
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)

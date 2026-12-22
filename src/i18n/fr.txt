@@ -747,6 +747,409 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+# data/games, indies 15
+
+'Bullseye' Navior
+= 'Bullseye' Navior
+
+*.json from %USERPROFILE%\\AppData\\LocalLow\\Tortuga Team\\Spaceland. Money, rare money, reputation, and the level and experience of your heroes. Close the game first.
+= *.json dans %USERPROFILE%\AppData\LocalLow\Tortuga Team\Spaceland. Argent, argent rare, réputation, ainsi que le niveau et l'expérience de vos héros. Fermez d'abord le jeu.
+
+*.sav (one file per profile, named after it) from <game folder>\\data\\player. Truguts, pit droids, podracer parts and unlocked podracers. Close the game first.
+= *.sav (un fichier par profil, à son nom) dans <dossier du jeu>\data\player. Truguts, droïdes mécaniciens, pièces du module et modules débloqués. Fermez d'abord le jeu.
+
+*.sav (one file per save, named after it) from %LOCALAPPDATA%\\Ski-E-O\\SaveGames. Money, ticket price, experience, and the wage of the people you can hire. Close the game first.
+= *.sav (un fichier par sauvegarde, qui porte son nom) dans %LOCALAPPDATA%\Ski-E-O\SaveGames. Argent, prix du forfait, expérience et salaire des personnes que vous pouvez embaucher. Fermez d'abord le jeu.
+
+*.xml (one file per save, named after it) from <game folder>\\Data\\Games. Money and loan. Close the game first.
+= *.xml (un fichier par sauvegarde, qui porte son nom) dans <dossier du jeu>\Data\Games. Argent et prêt. Fermez d'abord le jeu.
+
+Air brake
+= Aérofrein
+
+Aldar Beedo
+= Aldar Beedo
+
+Anakin Skywalker
+= Anakin Skywalker
+
+Arenas
+= Arènes
+
+Ark 'Bumpy' Roose
+= Ark 'Bumpy' Roose
+
+Ben Quadinaros
+= Ben Quadinaros
+
+Best scores
+= Meilleurs scores
+
+Boles Roor
+= Boles Roor
+
+Bozzie Baranta
+= Bozzie Baranta
+
+Cars destroyed
+= Voitures détruites
+
+Clegg Holdfast
+= Clegg Holdfast
+
+Coins found
+= Pièces trouvées
+
+Cooling
+= Refroidissement
+
+Daily wage
+= Salaire journalier
+
+Dud Bolt
+= Dud Bolt
+
+Ebe Endocott
+= Ebe Endocott
+
+Elan Mak
+= Elan Mak
+
+Fud Sang
+= Fud Sang
+
+Fuel in canisters
+= Carburant en bidons
+
+Game screen: Truguts, pit droids, podracer parts and unlocked podracers
+= Écran de jeu : truguts, droïdes mécaniciens, pièces du module et modules débloqués
+
+Game screen: coins and unlocked vehicles
+= Écran de jeu : pièces et véhicules débloqués
+
+Game screen: money
+= Écran de jeu : argent
+
+Game screen: money and loan
+= Écran de jeu : argent et prêt
+
+Game screen: money, rare money, reputation, and the level and experience of your heroes
+= Écran de jeu : argent, argent rare, réputation, ainsi que le niveau et l'expérience de vos héros
+
+Game screen: money, stars, and the fuel and damage of your cars
+= Écran de jeu : argent, étoiles, ainsi que le carburant et les dégâts de vos voitures
+
+Game screen: money, ticket price, experience, and the wage of the people you can hire
+= Écran de jeu : argent, prix du forfait, expérience et salaire des personnes que vous pouvez embaucher
+
+Game screen: points to spend, career level and best scores
+= Écran de jeu : points à dépenser, niveau de carrière et meilleurs scores
+
+Game screen: points, and which cars and arenas are open
+= Écran de jeu : points, et quelles voitures et arènes sont ouvertes
+
+Gasgano
+= Gasgano
+
+Gold cups
+= Coupes d'or
+
+Mars Guo
+= Mars Guo
+
+Mawhonic
+= Mawhonic
+
+Neva Kee
+= Neva Kee
+
+Ody Mandrell
+= Ody Mandrell
+
+People to hire
+= Personnes à embaucher
+
+Pit droids
+= Droïdes mécaniciens
+
+Player<n>.xml (one file per profile) from <game folder>\\Players. Points to spend, career level and best scores. Close the game first.
+= Player<n>.xml (un fichier par profil) dans <dossier du jeu>\Players. Points à dépenser, niveau de carrière et meilleurs scores. Fermez d'abord le jeu.
+
+Podracers
+= Modules de course
+
+Points earned
+= Points gagnés
+
+Profile<nn>.sav (one file per profile) from <game folder>\\Drive Green\\Profile<nn>. Coins and unlocked vehicles. Close the game first.
+= Profile<nn>.sav (un fichier par profil) dans <dossier du jeu>\Drive Green\Profile<nn>. Pièces et véhicules débloqués. Fermez d'abord le jeu.
+
+Rare money
+= Argent rare
+
+Ratts Tyerell
+= Ratts Tyerell
+
+Resort
+= Station
+
+Sebulba
+= Sebulba
+
+Silver cups
+= Coupes d'argent
+
+Slide Paramita
+= Slide Paramita
+
+Teemto Pagalies
+= Teemto Pagalies
+
+Ticket price
+= Prix du forfait
+
+Tournament
+= Tournoi
+
+Toy Dampner
+= Toy Dampner
+
+Traction
+= Adhérence
+
+Truguts
+= Truguts
+
+Turning
+= Direction
+
+Unlocked vehicles
+= Véhicules débloqués
+
+Vehicle 1
+= Véhicule 1
+
+Vehicle 10
+= Véhicule 10
+
+Vehicle 11
+= Véhicule 11
+
+Vehicle 12
+= Véhicule 12
+
+Vehicle 13
+= Véhicule 13
+
+Vehicle 14
+= Véhicule 14
+
+Vehicle 15
+= Véhicule 15
+
+Vehicle 16
+= Véhicule 16
+
+Vehicle 17
+= Véhicule 17
+
+Vehicle 18
+= Véhicule 18
+
+Vehicle 19
+= Véhicule 19
+
+Vehicle 2
+= Véhicule 2
+
+Vehicle 20
+= Véhicule 20
+
+Vehicle 3
+= Véhicule 3
+
+Vehicle 4
+= Véhicule 4
+
+Vehicle 5
+= Véhicule 5
+
+Vehicle 6
+= Véhicule 6
+
+Vehicle 7
+= Véhicule 7
+
+Vehicle 8
+= Véhicule 8
+
+Vehicle 9
+= Véhicule 9
+
+Wan Sandage
+= Wan Sandage
+
+local_player.cfg from <game folder>\\Game. Money. Close the game first.
+= local_player.cfg dans <dossier du jeu>\Game. Argent. Fermez d'abord le jeu.
+
+player.xml from Documents\\Motorm4x. Money, stars, and the fuel and damage of your cars. Close the game first.
+= player.xml dans Documents\Motorm4x. Argent, étoiles, ainsi que le carburant et les dégâts de vos voitures. Fermez d'abord le jeu.
+
+tournament.cfg from <game folder>\\core\\profiles\\profile<n>. Points, and which cars and arenas are open. Close the game first.
+= tournament.cfg dans <dossier du jeu>\core\profiles\profile<n>. Points, et quelles voitures et arènes sont ouvertes. Fermez d'abord le jeu.
+
+# data/games, indies 14
+
+*.apf (one file per character, named after them) from <game folder>\\save_game. Skill points. Close the game first.
+= *.apf (un fichier par personnage, à son nom) dans <dossier du jeu>\save_game. Points de compétence. Fermez d'abord le jeu.
+
+*.sww (one file per save, named after it) from Documents\\ANNO 2070\\Accounts\\<id>\\Savegames. Credits, licences and the goods on each of your islands. Close the game first.
+= *.sww (un fichier par sauvegarde, qui porte son nom) dans Documents\ANNO 2070\Accounts\<id>\Savegames. Crédits, licences et les marchandises de chacune de vos îles. Fermez d'abord le jeu.
+
+*.sww (one file per save, named after it) from Documents\\Anno 1404\\Savegames or Documents\\Anno 1404 Venice\\Savegames. Gold, honour and the goods on each of your islands, with or without Venice. Close the game first.
+= *.sww (un fichier par sauvegarde, qui porte son nom) dans Documents\Anno 1404\Savegames ou Documents\Anno 1404 Venice\Savegames. Or, honneur et les marchandises de chacune de vos îles, avec ou sans Venise. Fermez d'abord le jeu.
+
+<Steam ID>.json from the game's own folder. Credits and experience. Close the game first.
+= <Steam ID>.json dans le dossier du jeu. Crédits et expérience. Fermez d'abord le jeu.
+
+Aang
+= Aang
+
+Aang (Avatar state)
+= Aang (état d'Avatar)
+
+Azula
+= Azula
+
+Azula (super)
+= Azula (super)
+
+First star
+= Première étoile
+
+Fourth star
+= Quatrième étoile
+
+Game screen: coins and the experience of every fighter in story mode
+= Écran de jeu : pièces et l'expérience de chaque combattant en mode histoire
+
+Game screen: credits, licences and the goods on each of your islands
+= Écran de jeu : crédits, licences et les marchandises de chacune de vos îles
+
+Game screen: gold, honour and the goods on each of your islands, with or without Venice
+= Écran de jeu : or, honneur et les marchandises de chacune de vos îles, avec ou sans Venise
+
+Game screen: high score and best time
+= Écran de jeu : meilleur score et meilleur temps
+
+Game screen: money of every profile, and the fuel and damage of your trucks
+= Écran de jeu : argent de chaque profil, carburant et dégâts de vos camions
+
+Game screen: night and stars
+= Écran de jeu : nuit et étoiles
+
+Game screen: night, and which nights are beaten
+= Écran de jeu : nuit et nuits terminées
+
+Game screen: night, lives and the keycard
+= Écran de jeu : nuit, vies et la carte d'accès
+
+Game screen: night, stars and the good ending
+= Écran de jeu : nuit, étoiles et la bonne fin
+
+Game screen: skill points
+= Écran de jeu : points de compétence
+
+Good ending
+= Bonne fin
+
+Honour
+= Honneur
+
+Katara
+= Katara
+
+Keycard
+= Carte d'accès
+
+Korra
+= Korra
+
+Korra (nightmare)
+= Korra (cauchemar)
+
+Kyoshi
+= Kyoshi
+
+Licences
+= Licences
+
+Night 5 beaten
+= Nuit 5 terminée
+
+Night 6 beaten
+= Nuit 6 terminée
+
+Night 7 beaten
+= Nuit 7 terminée
+
+Night 8 beaten
+= Nuit 8 terminée
+
+Ozai
+= Ozai
+
+Profiles
+= Profils
+
+Second star
+= Deuxième étoile
+
+Sokka
+= Sokka
+
+Tens of seconds
+= Dizaines de secondes
+
+Tenths
+= Dixièmes
+
+Third star
+= Troisième étoile
+
+Toph
+= Toph
+
+Trucks of the first profile
+= Camions du premier profil
+
+Zaheer
+= Zaheer
+
+cn from %APPDATA%\\MMFApplications. High score and best time. Close the game first.
+= cn dans %APPDATA%\MMFApplications. Meilleur score et meilleur temps. Fermez d'abord le jeu.
+
+fn4 from %APPDATA%\\MMFApplications. Night, and which nights are beaten. Close the game first.
+= fn4 dans %APPDATA%\MMFApplications. Nuit et nuits terminées. Fermez d'abord le jeu.
+
+freddy from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= freddy dans %APPDATA%\MMFApplications. Nuit et étoiles. Fermez d'abord le jeu.
+
+freddy2 from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= freddy2 dans %APPDATA%\MMFApplications. Nuit et étoiles. Fermez d'abord le jeu.
+
+freddy3 from %APPDATA%\\MMFApplications. Night, stars and the good ending. Close the game first.
+= freddy3 dans %APPDATA%\MMFApplications. Nuit, étoiles et la bonne fin. Fermez d'abord le jeu.
+
+profiles.xml from Documents\\Garbage Truck Simulator 2011. Money of every profile, and the fuel and damage of your trucks. Close the game first.
+= profiles.xml dans Documents\Garbage Truck Simulator 2011. Argent de chaque profil, carburant et dégâts de vos camions. Fermez d'abord le jeu.
+
+savedata.dat from the game's own folder. Coins and the experience of every fighter in story mode. Close the game first.
+= savedata.dat dans le dossier du jeu. Pièces et l'expérience de chaque combattant en mode histoire. Fermez d'abord le jeu.
+
+sl from %APPDATA%\\MMFApplications. Night, lives and the keycard. Close the game first.
+= sl dans %APPDATA%\MMFApplications. Nuit, vies et la carte d'accès. Fermez d'abord le jeu.
+
 # data/games, indies 13
 
 *.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.
@@ -19019,8 +19422,8 @@ The game leaves out values that are zero, so there is nothing in the file to cha
 The game may recalculate level and stats from experience.
 = Le jeu peut recalculer le niveau et les stats à partir de l'expérience.
 
-The game shows Owned = online + local (the number with the globe is the online part). Checked against the in-game vehicle, walker gear and placed-weapon screens.
-= Le jeu affiche Possédé = en ligne + local (le nombre avec le globe est la part en ligne). Vérifié avec les écrans de véhicules, équipement de walker et armes placées du jeu.
+The game shows Owned = online + local (the number with the globe is the online part).
+= Le jeu affiche Possédé = en ligne + local (le nombre avec le globe est la part en ligne).
 
 The game shows these counts as On Hand and In Storage. Key items (weapons, the bow) have no count.
 = Le jeu affiche ces quantités comme En main et En stock. Les objets clés (armes, l'arc) n'ont pas de quantité.
@@ -35072,8 +35475,8 @@ Game screen: every faction's money, influence, operations, research, boost, miss
 Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read and round-tripped on Warhammer II and Troy campaign saves
 = Écran de jeu : trésorerie de chaque faction, la vôtre en premier, avec un bouton pour la remplir. La campagne contenue dans la sauvegarde est décompressée, modifiée avec toutes les tailles au-dessus recalculées, puis recompressée (le fichier grossit). Lu et réécrit à l'identique sur des sauvegardes de campagne Warhammer II et Troy
 
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read on public campaign saves of the game
-= Écran de jeu : trésorerie de chaque faction, la vôtre en premier, avec un bouton pour la remplir. La campagne contenue dans la sauvegarde est décompressée, modifiée avec toutes les tailles au-dessus recalculées, puis recompressée (le fichier grossit). Lu sur des sauvegardes de campagne publiques du jeu
+Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows)
+= Écran de jeu : trésorerie de chaque faction, la vôtre en premier, avec un bouton pour la remplir. La campagne contenue dans la sauvegarde est décompressée, modifiée avec toutes les tailles au-dessus recalculées, puis recompressée (le fichier grossit)
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = Écran de jeu : chaque fichier de la mémoire flash avec ses pièces, niveau, expérience, PV/PP, stats de base et objets de chaque membre du groupe, et les Djinn par élément (en donner un à un personnage, le définir ou le mettre en attente, ou le retirer) ; dans Golden Sun, les choix de l'histoire que le mot de passe transmet à The Lost Age ; sommes de contrôle maintenues correctes.
@@ -36800,8 +37203,8 @@ Close the game first. Weapons fill the slots from Weapon 1 with no gaps: to add 
 Close the world in Terraria (go back to the title screen) before saving, or the game will overwrite your edit. Keep a copy of the .wld until you've loaded it in the game.
 = Fermez le monde dans Terraria (revenez à l'écran-titre) avant d'enregistrer, sinon le jeu écrasera votre modification. Gardez une copie du .wld jusqu'à l'avoir chargé dans le jeu.
 
-Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
-= Pièces. Essayé dans le jeu sur une sauvegarde de fin de mission. Faites d'abord une copie de secours de la sauvegarde : les runes, outils de recâblage et élixirs ne sont pas encore localisés.
+Coins only. Back up the save first. Runes, rewire tools and elixirs can't be edited yet.
+= Pièces uniquement. Sauvegardez d’abord la partie. Les runes, les outils de recâblage et les élixirs ne sont pas encore modifiables.
 
 Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
 = Les compétences et passions des colons, la recherche et chaque pile d'argent peuvent être modifiées. Le reste de cette sauvegarde (très volumineuse) est conservé tel quel.
@@ -40249,8 +40652,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
 = Écran du jeu : zennys, points de guilde et points de rang de chasseur de chaque chasseur, le coffre d'objets par nom avec des objets à ajouter, les quantités de la sacoche et les joyaux de chaque chasseur, que tu peux aussi ajouter. Les sauvegardes chiffrées s'ouvrent avec ton compte Steam
 
-Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file)
-= Écran du jeu : les pesetas, les spinelles et les quantités de tout ce qui est dans la mallette, par nom (armes, munitions, herbes, trésors, objets clés et porte-bonheur). Déchiffré avec ton compte Steam et chiffré à nouveau à l'enregistrement (vérifié octet par octet sur un fichier de test public)
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save
+= Écran du jeu : les pesetas, les spinelles et les quantités de tout ce qui est dans la mallette, par nom (armes, munitions, herbes, trésors, objets clés et porte-bonheur). Déchiffré avec ton compte Steam et chiffré à nouveau à l'enregistrement
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)

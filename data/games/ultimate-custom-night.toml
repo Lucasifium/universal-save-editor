@@ -1,0 +1,24 @@
+name = "Ultimate Custom Night"
+tab = "Record"
+accent = [170, 70, 60]
+kind = "INI / config"
+markers = ["/CN/hs"]
+subtitle = '''cn from %APPDATA%\MMFApplications. High score and best time. Close the game first.'''
+tiles = [
+    ["High score", "/CN/hs"],
+]
+
+[[sections]]
+title = "Record"
+rows = [
+    ["High score", "/CN/hs"],
+]
+
+[[sections]]
+title = "Best time"
+rows = [
+    ["Minutes", "/CN/bestminutes"],
+    ["Tens of seconds", "/CN/besttens"],
+    ["Seconds", "/CN/bestseconds"],
+    ["Tenths", "/CN/besttenths"],
+]
