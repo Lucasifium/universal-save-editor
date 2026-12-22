@@ -747,6 +747,257 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# data/games, indies 15
+
+'Bullseye' Navior
+= 'Bullseye' Navior
+
+*.json from %USERPROFILE%\\AppData\\LocalLow\\Tortuga Team\\Spaceland. Money, rare money, reputation, and the level and experience of your heroes. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Tortuga Team\Spaceland içindeki *.json. Para, nadir para, itibar ve kahramanlarının seviyesi ile deneyimi. Önce oyunu kapat.
+
+*.sav (one file per profile, named after it) from <game folder>\\data\\player. Truguts, pit droids, podracer parts and unlocked podracers. Close the game first.
+= <oyun klasörü>\data\player içindeki *.sav (her profil için, onun adını taşıyan bir dosya). Trugut, pit droidleri, pod parçaları ve açılan podlar. Önce oyunu kapat.
+
+*.sav (one file per save, named after it) from %LOCALAPPDATA%\\Ski-E-O\\SaveGames. Money, ticket price, experience, and the wage of the people you can hire. Close the game first.
+= %LOCALAPPDATA%\Ski-E-O\SaveGames içindeki *.sav (her kayıt için, onun adını taşıyan bir dosya). Para, bilet fiyatı, deneyim ve işe alabileceğin kişilerin ücreti. Önce oyunu kapat.
+
+*.xml (one file per save, named after it) from <game folder>\\Data\\Games. Money and loan. Close the game first.
+= <oyun klasörü>\Data\Games içindeki *.xml (her kayıt için, onun adını taşıyan bir dosya). Para ve kredi. Önce oyunu kapat.
+
+Air brake
+= Hava freni
+
+Aldar Beedo
+= Aldar Beedo
+
+Anakin Skywalker
+= Anakin Skywalker
+
+Arenas
+= Arenalar
+
+Ark 'Bumpy' Roose
+= Ark 'Bumpy' Roose
+
+Ben Quadinaros
+= Ben Quadinaros
+
+Best scores
+= En iyi skorlar
+
+Boles Roor
+= Boles Roor
+
+Bozzie Baranta
+= Bozzie Baranta
+
+Cars destroyed
+= Yok edilen arabalar
+
+Clegg Holdfast
+= Clegg Holdfast
+
+Coins found
+= Bulunan jetonlar
+
+Cooling
+= Soğutma
+
+Daily wage
+= Günlük ücret
+
+Dud Bolt
+= Dud Bolt
+
+Ebe Endocott
+= Ebe Endocott
+
+Elan Mak
+= Elan Mak
+
+Fud Sang
+= Fud Sang
+
+Fuel in canisters
+= Bidonlardaki yakıt
+
+Game screen: Truguts, pit droids, podracer parts and unlocked podracers
+= Oyun ekranı: Trugut, pit droidleri, pod parçaları ve açılan podlar
+
+Game screen: coins and unlocked vehicles
+= Oyun ekranı: jetonlar ve açılan araçlar
+
+Game screen: money
+= Oyun ekranı: para
+
+Game screen: money and loan
+= Oyun ekranı: para ve kredi
+
+Game screen: money, rare money, reputation, and the level and experience of your heroes
+= Oyun ekranı: para, nadir para, itibar ve kahramanlarının seviyesi ile deneyimi
+
+Game screen: money, stars, and the fuel and damage of your cars
+= Oyun ekranı: para, yıldızlar ve arabalarının yakıtı ile hasarı
+
+Game screen: money, ticket price, experience, and the wage of the people you can hire
+= Oyun ekranı: para, bilet fiyatı, deneyim ve işe alabileceğin kişilerin ücreti
+
+Game screen: points to spend, career level and best scores
+= Oyun ekranı: harcanacak puanlar, kariyer seviyesi ve en iyi skorlar
+
+Game screen: points, and which cars and arenas are open
+= Oyun ekranı: puanlar ve hangi arabalarla arenaların açık olduğu
+
+Gasgano
+= Gasgano
+
+Gold cups
+= Altın kupalar
+
+Mars Guo
+= Mars Guo
+
+Mawhonic
+= Mawhonic
+
+Neva Kee
+= Neva Kee
+
+Ody Mandrell
+= Ody Mandrell
+
+People to hire
+= İşe alınabilecekler
+
+Pit droids
+= Pit droidleri
+
+Player<n>.xml (one file per profile) from <game folder>\\Players. Points to spend, career level and best scores. Close the game first.
+= <oyun klasörü>\Players içindeki Player<n>.xml (her profil için bir dosya). Harcanacak puanlar, kariyer seviyesi ve en iyi skorlar. Önce oyunu kapat.
+
+Podracers
+= Pod yarışçıları
+
+Points earned
+= Kazanılan puanlar
+
+Profile<nn>.sav (one file per profile) from <game folder>\\Drive Green\\Profile<nn>. Coins and unlocked vehicles. Close the game first.
+= <oyun klasörü>\Drive Green\Profile<nn> içindeki Profile<nn>.sav (her profil için bir dosya). Jetonlar ve açılan araçlar. Önce oyunu kapat.
+
+Rare money
+= Nadir para
+
+Ratts Tyerell
+= Ratts Tyerell
+
+Resort
+= Tesis
+
+Sebulba
+= Sebulba
+
+Silver cups
+= Gümüş kupalar
+
+Slide Paramita
+= Slide Paramita
+
+Teemto Pagalies
+= Teemto Pagalies
+
+Ticket price
+= Bilet fiyatı
+
+Tournament
+= Turnuva
+
+Toy Dampner
+= Toy Dampner
+
+Traction
+= Çekiş
+
+Truguts
+= Trugut
+
+Turning
+= Dönüş
+
+Unlocked vehicles
+= Açılan araçlar
+
+Vehicle 1
+= Araç 1
+
+Vehicle 10
+= Araç 10
+
+Vehicle 11
+= Araç 11
+
+Vehicle 12
+= Araç 12
+
+Vehicle 13
+= Araç 13
+
+Vehicle 14
+= Araç 14
+
+Vehicle 15
+= Araç 15
+
+Vehicle 16
+= Araç 16
+
+Vehicle 17
+= Araç 17
+
+Vehicle 18
+= Araç 18
+
+Vehicle 19
+= Araç 19
+
+Vehicle 2
+= Araç 2
+
+Vehicle 20
+= Araç 20
+
+Vehicle 3
+= Araç 3
+
+Vehicle 4
+= Araç 4
+
+Vehicle 5
+= Araç 5
+
+Vehicle 6
+= Araç 6
+
+Vehicle 7
+= Araç 7
+
+Vehicle 8
+= Araç 8
+
+Vehicle 9
+= Araç 9
+
+Wan Sandage
+= Wan Sandage
+
+local_player.cfg from <game folder>\\Game. Money. Close the game first.
+= <oyun klasörü>\Game içindeki local_player.cfg. Para. Önce oyunu kapat.
+
+player.xml from Documents\\Motorm4x. Money, stars, and the fuel and damage of your cars. Close the game first.
+= Documents\Motorm4x içindeki player.xml. Para, yıldızlar ve arabalarının yakıtı ile hasarı. Önce oyunu kapat.
+
+tournament.cfg from <game folder>\\core\\profiles\\profile<n>. Points, and which cars and arenas are open. Close the game first.
+= <oyun klasörü>\core\profiles\profile<n> içindeki tournament.cfg. Puanlar ve hangi arabalarla arenaların açık olduğu. Önce oyunu kapat.
+
 # data/games, indies 14
 
 *.apf (one file per character, named after them) from <game folder>\\save_game. Skill points. Close the game first.

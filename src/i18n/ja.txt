@@ -747,6 +747,257 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# data/games, indies 15
+
+'Bullseye' Navior
+= 'Bullseye' Navior
+
+*.json from %USERPROFILE%\\AppData\\LocalLow\\Tortuga Team\\Spaceland. Money, rare money, reputation, and the level and experience of your heroes. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Tortuga Team\Spaceland の *.json。お金、レアマネー、評判、ヒーローのレベルと経験値。先にゲームを終了してください。
+
+*.sav (one file per profile, named after it) from <game folder>\\data\\player. Truguts, pit droids, podracer parts and unlocked podracers. Close the game first.
+= <ゲームのインストールフォルダー>\data\player の *.sav（プロフィールごとに1ファイル、名前はプロフィール名）。トゥルーガット、ピットドロイド、ポッドレーサーのパーツ、解放済みのポッドレーサー。先にゲームを終了してください。
+
+*.sav (one file per save, named after it) from %LOCALAPPDATA%\\Ski-E-O\\SaveGames. Money, ticket price, experience, and the wage of the people you can hire. Close the game first.
+= %LOCALAPPDATA%\Ski-E-O\SaveGames の *.sav（セーブごとに1ファイル、名前はセーブ名と同じ）。お金、チケット価格、経験値、雇える人の賃金。先にゲームを終了してください。
+
+*.xml (one file per save, named after it) from <game folder>\\Data\\Games. Money and loan. Close the game first.
+= <ゲームのインストールフォルダー>\Data\Games の *.xml（セーブごとに1ファイル、名前はセーブ名と同じ）。お金とローン。先にゲームを終了してください。
+
+Air brake
+= エアブレーキ
+
+Aldar Beedo
+= Aldar Beedo
+
+Anakin Skywalker
+= Anakin Skywalker
+
+Arenas
+= アリーナ
+
+Ark 'Bumpy' Roose
+= Ark 'Bumpy' Roose
+
+Ben Quadinaros
+= Ben Quadinaros
+
+Best scores
+= ベストスコア
+
+Boles Roor
+= Boles Roor
+
+Bozzie Baranta
+= Bozzie Baranta
+
+Cars destroyed
+= 破壊した車
+
+Clegg Holdfast
+= Clegg Holdfast
+
+Coins found
+= 見つけたコイン
+
+Cooling
+= 冷却
+
+Daily wage
+= 日給
+
+Dud Bolt
+= Dud Bolt
+
+Ebe Endocott
+= Ebe Endocott
+
+Elan Mak
+= Elan Mak
+
+Fud Sang
+= Fud Sang
+
+Fuel in canisters
+= 携行缶の燃料
+
+Game screen: Truguts, pit droids, podracer parts and unlocked podracers
+= ゲーム画面：トゥルーガット、ピットドロイド、ポッドレーサーのパーツ、解放済みのポッドレーサー
+
+Game screen: coins and unlocked vehicles
+= ゲーム画面：コインと解放済みの車両
+
+Game screen: money
+= ゲーム画面：お金
+
+Game screen: money and loan
+= ゲーム画面：お金とローン
+
+Game screen: money, rare money, reputation, and the level and experience of your heroes
+= ゲーム画面：お金、レアマネー、評判、ヒーローのレベルと経験値
+
+Game screen: money, stars, and the fuel and damage of your cars
+= ゲーム画面：お金、スター、車の燃料と損傷
+
+Game screen: money, ticket price, experience, and the wage of the people you can hire
+= ゲーム画面：お金、チケット価格、経験値、雇える人の賃金
+
+Game screen: points to spend, career level and best scores
+= ゲーム画面：使えるポイント、キャリアレベル、ベストスコア
+
+Game screen: points, and which cars and arenas are open
+= ゲーム画面：ポイント、どの車とアリーナが使えるか
+
+Gasgano
+= Gasgano
+
+Gold cups
+= 金カップ
+
+Mars Guo
+= Mars Guo
+
+Mawhonic
+= Mawhonic
+
+Neva Kee
+= Neva Kee
+
+Ody Mandrell
+= Ody Mandrell
+
+People to hire
+= 雇える人
+
+Pit droids
+= ピットドロイド
+
+Player<n>.xml (one file per profile) from <game folder>\\Players. Points to spend, career level and best scores. Close the game first.
+= <ゲームのインストールフォルダー>\Players の Player<n>.xml（プロフィールごとに1ファイル）。使えるポイント、キャリアレベル、ベストスコア。先にゲームを終了してください。
+
+Podracers
+= ポッドレーサー
+
+Points earned
+= 獲得したポイント
+
+Profile<nn>.sav (one file per profile) from <game folder>\\Drive Green\\Profile<nn>. Coins and unlocked vehicles. Close the game first.
+= <ゲームのインストールフォルダー>\Drive Green\Profile<nn> の Profile<nn>.sav（プロフィールごとに1ファイル）。コインと解放済みの車両。先にゲームを終了してください。
+
+Rare money
+= レアマネー
+
+Ratts Tyerell
+= Ratts Tyerell
+
+Resort
+= リゾート
+
+Sebulba
+= Sebulba
+
+Silver cups
+= 銀カップ
+
+Slide Paramita
+= Slide Paramita
+
+Teemto Pagalies
+= Teemto Pagalies
+
+Ticket price
+= チケット価格
+
+Tournament
+= トーナメント
+
+Toy Dampner
+= Toy Dampner
+
+Traction
+= トラクション
+
+Truguts
+= トゥルーガット
+
+Turning
+= 旋回
+
+Unlocked vehicles
+= 解放済みの車両
+
+Vehicle 1
+= 車両 1
+
+Vehicle 10
+= 車両 10
+
+Vehicle 11
+= 車両 11
+
+Vehicle 12
+= 車両 12
+
+Vehicle 13
+= 車両 13
+
+Vehicle 14
+= 車両 14
+
+Vehicle 15
+= 車両 15
+
+Vehicle 16
+= 車両 16
+
+Vehicle 17
+= 車両 17
+
+Vehicle 18
+= 車両 18
+
+Vehicle 19
+= 車両 19
+
+Vehicle 2
+= 車両 2
+
+Vehicle 20
+= 車両 20
+
+Vehicle 3
+= 車両 3
+
+Vehicle 4
+= 車両 4
+
+Vehicle 5
+= 車両 5
+
+Vehicle 6
+= 車両 6
+
+Vehicle 7
+= 車両 7
+
+Vehicle 8
+= 車両 8
+
+Vehicle 9
+= 車両 9
+
+Wan Sandage
+= Wan Sandage
+
+local_player.cfg from <game folder>\\Game. Money. Close the game first.
+= <ゲームのインストールフォルダー>\Game の local_player.cfg。お金。先にゲームを終了してください。
+
+player.xml from Documents\\Motorm4x. Money, stars, and the fuel and damage of your cars. Close the game first.
+= Documents\Motorm4x の player.xml。お金、スター、車の燃料と損傷。先にゲームを終了してください。
+
+tournament.cfg from <game folder>\\core\\profiles\\profile<n>. Points, and which cars and arenas are open. Close the game first.
+= <ゲームのインストールフォルダー>\core\profiles\profile<n> の tournament.cfg。ポイント、どの車とアリーナが使えるか。先にゲームを終了してください。
+
 # data/games, indies 14
 
 *.apf (one file per character, named after them) from <game folder>\\save_game. Skill points. Close the game first.

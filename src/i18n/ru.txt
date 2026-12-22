@@ -747,6 +747,257 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# data/games, indies 15
+
+'Bullseye' Navior
+= 'Bullseye' Navior
+
+*.json from %USERPROFILE%\\AppData\\LocalLow\\Tortuga Team\\Spaceland. Money, rare money, reputation, and the level and experience of your heroes. Close the game first.
+= *.json из %USERPROFILE%\AppData\LocalLow\Tortuga Team\Spaceland. Деньги, редкая валюта, репутация, а также уровень и опыт героев. Сначала закройте игру.
+
+*.sav (one file per profile, named after it) from <game folder>\\data\\player. Truguts, pit droids, podracer parts and unlocked podracers. Close the game first.
+= *.sav (один файл на профиль, назван его именем) из <папка игры>\data\player. Трагуты, дроиды-механики, детали пода и открытые поды. Сначала закройте игру.
+
+*.sav (one file per save, named after it) from %LOCALAPPDATA%\\Ski-E-O\\SaveGames. Money, ticket price, experience, and the wage of the people you can hire. Close the game first.
+= *.sav (один файл на каждое сохранение с его именем) из %LOCALAPPDATA%\Ski-E-O\SaveGames. Деньги, цена билета, опыт и зарплата кандидатов на работу. Сначала закройте игру.
+
+*.xml (one file per save, named after it) from <game folder>\\Data\\Games. Money and loan. Close the game first.
+= *.xml (один файл на каждое сохранение с его именем) из <папка игры>\Data\Games. Деньги и кредит. Сначала закройте игру.
+
+Air brake
+= Воздушный тормоз
+
+Aldar Beedo
+= Aldar Beedo
+
+Anakin Skywalker
+= Anakin Skywalker
+
+Arenas
+= Арены
+
+Ark 'Bumpy' Roose
+= Ark 'Bumpy' Roose
+
+Ben Quadinaros
+= Ben Quadinaros
+
+Best scores
+= Лучшие результаты
+
+Boles Roor
+= Boles Roor
+
+Bozzie Baranta
+= Bozzie Baranta
+
+Cars destroyed
+= Уничтожено машин
+
+Clegg Holdfast
+= Clegg Holdfast
+
+Coins found
+= Найдено монет
+
+Cooling
+= Охлаждение
+
+Daily wage
+= Дневная зарплата
+
+Dud Bolt
+= Dud Bolt
+
+Ebe Endocott
+= Ebe Endocott
+
+Elan Mak
+= Elan Mak
+
+Fud Sang
+= Fud Sang
+
+Fuel in canisters
+= Топливо в канистрах
+
+Game screen: Truguts, pit droids, podracer parts and unlocked podracers
+= Экран игры: трагуты, дроиды-механики, детали пода и открытые поды
+
+Game screen: coins and unlocked vehicles
+= Экран игры: монеты и открытая техника
+
+Game screen: money
+= Экран игры: деньги
+
+Game screen: money and loan
+= Экран игры: деньги и кредит
+
+Game screen: money, rare money, reputation, and the level and experience of your heroes
+= Экран игры: деньги, редкая валюта, репутация, а также уровень и опыт героев
+
+Game screen: money, stars, and the fuel and damage of your cars
+= Экран игры: деньги, звёзды, а также топливо и повреждения машин
+
+Game screen: money, ticket price, experience, and the wage of the people you can hire
+= Экран игры: деньги, цена билета, опыт и зарплата кандидатов на работу
+
+Game screen: points to spend, career level and best scores
+= Экран игры: нераспределённые очки, уровень карьеры и лучшие результаты
+
+Game screen: points, and which cars and arenas are open
+= Экран игры: очки, а также открытые машины и арены
+
+Gasgano
+= Gasgano
+
+Gold cups
+= Золотые кубки
+
+Mars Guo
+= Mars Guo
+
+Mawhonic
+= Mawhonic
+
+Neva Kee
+= Neva Kee
+
+Ody Mandrell
+= Ody Mandrell
+
+People to hire
+= Кандидаты на работу
+
+Pit droids
+= Дроиды-механики
+
+Player<n>.xml (one file per profile) from <game folder>\\Players. Points to spend, career level and best scores. Close the game first.
+= Player<n>.xml (один файл на профиль) из <папка игры>\Players. Нераспределённые очки, уровень карьеры и лучшие результаты. Сначала закройте игру.
+
+Podracers
+= Гоночные поды
+
+Points earned
+= Заработано очков
+
+Profile<nn>.sav (one file per profile) from <game folder>\\Drive Green\\Profile<nn>. Coins and unlocked vehicles. Close the game first.
+= Profile<nn>.sav (один файл на профиль) из <папка игры>\Drive Green\Profile<nn>. Монеты и открытая техника. Сначала закройте игру.
+
+Rare money
+= Редкая валюта
+
+Ratts Tyerell
+= Ratts Tyerell
+
+Resort
+= Курорт
+
+Sebulba
+= Sebulba
+
+Silver cups
+= Серебряные кубки
+
+Slide Paramita
+= Slide Paramita
+
+Teemto Pagalies
+= Teemto Pagalies
+
+Ticket price
+= Цена билета
+
+Tournament
+= Турнир
+
+Toy Dampner
+= Toy Dampner
+
+Traction
+= Сцепление
+
+Truguts
+= Трагуты
+
+Turning
+= Поворот
+
+Unlocked vehicles
+= Открытая техника
+
+Vehicle 1
+= Техника 1
+
+Vehicle 10
+= Техника 10
+
+Vehicle 11
+= Техника 11
+
+Vehicle 12
+= Техника 12
+
+Vehicle 13
+= Техника 13
+
+Vehicle 14
+= Техника 14
+
+Vehicle 15
+= Техника 15
+
+Vehicle 16
+= Техника 16
+
+Vehicle 17
+= Техника 17
+
+Vehicle 18
+= Техника 18
+
+Vehicle 19
+= Техника 19
+
+Vehicle 2
+= Техника 2
+
+Vehicle 20
+= Техника 20
+
+Vehicle 3
+= Техника 3
+
+Vehicle 4
+= Техника 4
+
+Vehicle 5
+= Техника 5
+
+Vehicle 6
+= Техника 6
+
+Vehicle 7
+= Техника 7
+
+Vehicle 8
+= Техника 8
+
+Vehicle 9
+= Техника 9
+
+Wan Sandage
+= Wan Sandage
+
+local_player.cfg from <game folder>\\Game. Money. Close the game first.
+= local_player.cfg из <папка игры>\Game. Деньги. Сначала закройте игру.
+
+player.xml from Documents\\Motorm4x. Money, stars, and the fuel and damage of your cars. Close the game first.
+= player.xml из Documents\Motorm4x. Деньги, звёзды, а также топливо и повреждения машин. Сначала закройте игру.
+
+tournament.cfg from <game folder>\\core\\profiles\\profile<n>. Points, and which cars and arenas are open. Close the game first.
+= tournament.cfg из <папка игры>\core\profiles\profile<n>. Очки, а также открытые машины и арены. Сначала закройте игру.
+
 # data/games, indies 14
 
 *.apf (one file per character, named after them) from <game folder>\\save_game. Skill points. Close the game first.

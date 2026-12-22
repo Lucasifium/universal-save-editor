@@ -747,6 +747,257 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# data/games, indies 15
+
+'Bullseye' Navior
+= 'Bullseye' Navior
+
+*.json from %USERPROFILE%\\AppData\\LocalLow\\Tortuga Team\\Spaceland. Money, rare money, reputation, and the level and experience of your heroes. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Tortuga Team\Spaceland 中的 *.json。金錢、稀有貨幣、聲望，以及英雄的等級和經驗。請先關閉遊戲。
+
+*.sav (one file per profile, named after it) from <game folder>\\data\\player. Truguts, pit droids, podracer parts and unlocked podracers. Close the game first.
+= <遊戲安裝資料夾>\data\player 中的 *.sav（每個玩家設定檔一個檔案，以其名稱命名）。特魯古特、維修機器人、飛梭零件和已解鎖的飛梭。請先關閉遊戲。
+
+*.sav (one file per save, named after it) from %LOCALAPPDATA%\\Ski-E-O\\SaveGames. Money, ticket price, experience, and the wage of the people you can hire. Close the game first.
+= %LOCALAPPDATA%\Ski-E-O\SaveGames 中的 *.sav（每個存檔一個檔案，以存檔名命名）。金錢、票價、經驗，以及可僱用人員的工資。請先關閉遊戲。
+
+*.xml (one file per save, named after it) from <game folder>\\Data\\Games. Money and loan. Close the game first.
+= <遊戲安裝資料夾>\Data\Games 中的 *.xml（每個存檔一個檔案，以存檔名命名）。金錢和貸款。請先關閉遊戲。
+
+Air brake
+= 空氣制動
+
+Aldar Beedo
+= Aldar Beedo
+
+Anakin Skywalker
+= Anakin Skywalker
+
+Arenas
+= 競技場
+
+Ark 'Bumpy' Roose
+= Ark 'Bumpy' Roose
+
+Ben Quadinaros
+= Ben Quadinaros
+
+Best scores
+= 最高分榜
+
+Boles Roor
+= Boles Roor
+
+Bozzie Baranta
+= Bozzie Baranta
+
+Cars destroyed
+= 摧毀的車輛
+
+Clegg Holdfast
+= Clegg Holdfast
+
+Coins found
+= 找到的金幣
+
+Cooling
+= 冷卻
+
+Daily wage
+= 日薪
+
+Dud Bolt
+= Dud Bolt
+
+Ebe Endocott
+= Ebe Endocott
+
+Elan Mak
+= Elan Mak
+
+Fud Sang
+= Fud Sang
+
+Fuel in canisters
+= 油桶中的燃油
+
+Game screen: Truguts, pit droids, podracer parts and unlocked podracers
+= 遊戲畫面：特魯古特、維修機器人、飛梭零件和已解鎖的飛梭
+
+Game screen: coins and unlocked vehicles
+= 遊戲畫面：金幣和已解鎖的車輛
+
+Game screen: money
+= 遊戲畫面：金錢
+
+Game screen: money and loan
+= 遊戲畫面：金錢和貸款
+
+Game screen: money, rare money, reputation, and the level and experience of your heroes
+= 遊戲畫面：金錢、稀有貨幣、聲望，以及英雄的等級和經驗
+
+Game screen: money, stars, and the fuel and damage of your cars
+= 遊戲畫面：金錢、星星，以及車輛的燃油和損壞程度
+
+Game screen: money, ticket price, experience, and the wage of the people you can hire
+= 遊戲畫面：金錢、票價、經驗，以及可僱用人員的工資
+
+Game screen: points to spend, career level and best scores
+= 遊戲畫面：可用點數、生涯等級和最高分
+
+Game screen: points, and which cars and arenas are open
+= 遊戲畫面：點數，以及哪些車輛和競技場已開放
+
+Gasgano
+= Gasgano
+
+Gold cups
+= 金盃
+
+Mars Guo
+= Mars Guo
+
+Mawhonic
+= Mawhonic
+
+Neva Kee
+= Neva Kee
+
+Ody Mandrell
+= Ody Mandrell
+
+People to hire
+= 可僱用人員
+
+Pit droids
+= 維修機器人
+
+Player<n>.xml (one file per profile) from <game folder>\\Players. Points to spend, career level and best scores. Close the game first.
+= <遊戲安裝資料夾>\Players 中的 Player<n>.xml（每個玩家設定檔一個檔案）。可用點數、生涯等級和最高分。請先關閉遊戲。
+
+Podracers
+= 飛梭賽車
+
+Points earned
+= 獲得的點數
+
+Profile<nn>.sav (one file per profile) from <game folder>\\Drive Green\\Profile<nn>. Coins and unlocked vehicles. Close the game first.
+= <遊戲安裝資料夾>\Drive Green\Profile<nn> 中的 Profile<nn>.sav（每個玩家設定檔一個檔案）。金幣和已解鎖的車輛。請先關閉遊戲。
+
+Rare money
+= 稀有貨幣
+
+Ratts Tyerell
+= Ratts Tyerell
+
+Resort
+= 度假村
+
+Sebulba
+= Sebulba
+
+Silver cups
+= 銀盃
+
+Slide Paramita
+= Slide Paramita
+
+Teemto Pagalies
+= Teemto Pagalies
+
+Ticket price
+= 票價
+
+Tournament
+= 錦標賽
+
+Toy Dampner
+= Toy Dampner
+
+Traction
+= 抓地力
+
+Truguts
+= 特魯古特
+
+Turning
+= 轉向
+
+Unlocked vehicles
+= 已解鎖的車輛
+
+Vehicle 1
+= 車輛 1
+
+Vehicle 10
+= 車輛 10
+
+Vehicle 11
+= 車輛 11
+
+Vehicle 12
+= 車輛 12
+
+Vehicle 13
+= 車輛 13
+
+Vehicle 14
+= 車輛 14
+
+Vehicle 15
+= 車輛 15
+
+Vehicle 16
+= 車輛 16
+
+Vehicle 17
+= 車輛 17
+
+Vehicle 18
+= 車輛 18
+
+Vehicle 19
+= 車輛 19
+
+Vehicle 2
+= 車輛 2
+
+Vehicle 20
+= 車輛 20
+
+Vehicle 3
+= 車輛 3
+
+Vehicle 4
+= 車輛 4
+
+Vehicle 5
+= 車輛 5
+
+Vehicle 6
+= 車輛 6
+
+Vehicle 7
+= 車輛 7
+
+Vehicle 8
+= 車輛 8
+
+Vehicle 9
+= 車輛 9
+
+Wan Sandage
+= Wan Sandage
+
+local_player.cfg from <game folder>\\Game. Money. Close the game first.
+= <遊戲安裝資料夾>\Game 中的 local_player.cfg。金錢。請先關閉遊戲。
+
+player.xml from Documents\\Motorm4x. Money, stars, and the fuel and damage of your cars. Close the game first.
+= Documents\Motorm4x 中的 player.xml。金錢、星星，以及車輛的燃油和損壞程度。請先關閉遊戲。
+
+tournament.cfg from <game folder>\\core\\profiles\\profile<n>. Points, and which cars and arenas are open. Close the game first.
+= <遊戲安裝資料夾>\core\profiles\profile<n> 中的 tournament.cfg。點數，以及哪些車輛和競技場已開放。請先關閉遊戲。
+
 # data/games, indies 14
 
 *.apf (one file per character, named after them) from <game folder>\\save_game. Skill points. Close the game first.

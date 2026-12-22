@@ -205,6 +205,15 @@
 - Ultimate Custom Night: new screen for high score and best time.
 - Filthy Lucre: new screen for credits and experience.
 - Garbage Truck Simulator 2011: new screen for money of every profile, and the fuel and damage of your trucks.
+- Star Wars Episode I: Racer: new screen for Truguts, pit droids, podracer parts and unlocked podracers.
+- Hot Wheels Bash Arena: new screen for points, and which cars and arenas are open.
+- Spaceland: new screen for money, rare money, reputation, and the level and experience of your heroes.
+- MotorM4X: new screen for money, stars, and the fuel and damage of your cars.
+- John Deere: American Farmer: new screen for money and loan.
+- John Deere: Drive Green: new screen for coins and unlocked vehicles.
+- Ski-E-O! Ski Resort Tycoon: new screen for money, ticket price, experience, and the wage of the people you can hire.
+- Super Stunt Spectacular: new screen for points to spend, career level and best scores.
+- Adrenalin: Extreme Show: new screen for money.
 
 ## 0.9.16
 

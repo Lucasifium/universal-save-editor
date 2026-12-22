@@ -747,6 +747,257 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# data/games, indies 15
+
+'Bullseye' Navior
+= 'Bullseye' Navior
+
+*.json from %USERPROFILE%\\AppData\\LocalLow\\Tortuga Team\\Spaceland. Money, rare money, reputation, and the level and experience of your heroes. Close the game first.
+= *.json z %USERPROFILE%\AppData\LocalLow\Tortuga Team\Spaceland. Pieniądze, rzadkie pieniądze, reputacja oraz poziom i doświadczenie bohaterów. Najpierw zamknij grę.
+
+*.sav (one file per profile, named after it) from <game folder>\\data\\player. Truguts, pit droids, podracer parts and unlocked podracers. Close the game first.
+= *.sav (jeden plik na profil, o tej samej nazwie) z <folder gry>\data\player. Truguty, droidy serwisowe, części ścigacza i odblokowane ścigacze. Najpierw zamknij grę.
+
+*.sav (one file per save, named after it) from %LOCALAPPDATA%\\Ski-E-O\\SaveGames. Money, ticket price, experience, and the wage of the people you can hire. Close the game first.
+= *.sav (jeden plik na zapis, o tej samej nazwie) z %LOCALAPPDATA%\Ski-E-O\SaveGames. Pieniądze, cena biletu, doświadczenie i płaca osób do zatrudnienia. Najpierw zamknij grę.
+
+*.xml (one file per save, named after it) from <game folder>\\Data\\Games. Money and loan. Close the game first.
+= *.xml (jeden plik na zapis, o tej samej nazwie) z <folder gry>\Data\Games. Pieniądze i pożyczka. Najpierw zamknij grę.
+
+Air brake
+= Hamulec aerodynamiczny
+
+Aldar Beedo
+= Aldar Beedo
+
+Anakin Skywalker
+= Anakin Skywalker
+
+Arenas
+= Areny
+
+Ark 'Bumpy' Roose
+= Ark 'Bumpy' Roose
+
+Ben Quadinaros
+= Ben Quadinaros
+
+Best scores
+= Najlepsze wyniki
+
+Boles Roor
+= Boles Roor
+
+Bozzie Baranta
+= Bozzie Baranta
+
+Cars destroyed
+= Zniszczone samochody
+
+Clegg Holdfast
+= Clegg Holdfast
+
+Coins found
+= Znalezione monety
+
+Cooling
+= Chłodzenie
+
+Daily wage
+= Dniówka
+
+Dud Bolt
+= Dud Bolt
+
+Ebe Endocott
+= Ebe Endocott
+
+Elan Mak
+= Elan Mak
+
+Fud Sang
+= Fud Sang
+
+Fuel in canisters
+= Paliwo w kanistrach
+
+Game screen: Truguts, pit droids, podracer parts and unlocked podracers
+= Ekran gry: truguty, droidy serwisowe, części ścigacza i odblokowane ścigacze
+
+Game screen: coins and unlocked vehicles
+= Ekran gry: monety i odblokowane pojazdy
+
+Game screen: money
+= Ekran gry: pieniądze
+
+Game screen: money and loan
+= Ekran gry: pieniądze i pożyczka
+
+Game screen: money, rare money, reputation, and the level and experience of your heroes
+= Ekran gry: pieniądze, rzadkie pieniądze, reputacja oraz poziom i doświadczenie bohaterów
+
+Game screen: money, stars, and the fuel and damage of your cars
+= Ekran gry: pieniądze, gwiazdki oraz paliwo i uszkodzenia samochodów
+
+Game screen: money, ticket price, experience, and the wage of the people you can hire
+= Ekran gry: pieniądze, cena biletu, doświadczenie i płaca osób do zatrudnienia
+
+Game screen: points to spend, career level and best scores
+= Ekran gry: punkty do wydania, poziom kariery i najlepsze wyniki
+
+Game screen: points, and which cars and arenas are open
+= Ekran gry: punkty oraz które samochody i areny są otwarte
+
+Gasgano
+= Gasgano
+
+Gold cups
+= Złote puchary
+
+Mars Guo
+= Mars Guo
+
+Mawhonic
+= Mawhonic
+
+Neva Kee
+= Neva Kee
+
+Ody Mandrell
+= Ody Mandrell
+
+People to hire
+= Osoby do zatrudnienia
+
+Pit droids
+= Droidy serwisowe
+
+Player<n>.xml (one file per profile) from <game folder>\\Players. Points to spend, career level and best scores. Close the game first.
+= Player<n>.xml (jeden plik na profil) z <folder gry>\Players. Punkty do wydania, poziom kariery i najlepsze wyniki. Najpierw zamknij grę.
+
+Podracers
+= Ścigacze
+
+Points earned
+= Zdobyte punkty
+
+Profile<nn>.sav (one file per profile) from <game folder>\\Drive Green\\Profile<nn>. Coins and unlocked vehicles. Close the game first.
+= Profile<nn>.sav (jeden plik na profil) z <folder gry>\Drive Green\Profile<nn>. Monety i odblokowane pojazdy. Najpierw zamknij grę.
+
+Rare money
+= Rzadkie pieniądze
+
+Ratts Tyerell
+= Ratts Tyerell
+
+Resort
+= Ośrodek
+
+Sebulba
+= Sebulba
+
+Silver cups
+= Srebrne puchary
+
+Slide Paramita
+= Slide Paramita
+
+Teemto Pagalies
+= Teemto Pagalies
+
+Ticket price
+= Cena biletu
+
+Tournament
+= Turniej
+
+Toy Dampner
+= Toy Dampner
+
+Traction
+= Przyczepność
+
+Truguts
+= Truguty
+
+Turning
+= Skręcanie
+
+Unlocked vehicles
+= Odblokowane pojazdy
+
+Vehicle 1
+= Pojazd 1
+
+Vehicle 10
+= Pojazd 10
+
+Vehicle 11
+= Pojazd 11
+
+Vehicle 12
+= Pojazd 12
+
+Vehicle 13
+= Pojazd 13
+
+Vehicle 14
+= Pojazd 14
+
+Vehicle 15
+= Pojazd 15
+
+Vehicle 16
+= Pojazd 16
+
+Vehicle 17
+= Pojazd 17
+
+Vehicle 18
+= Pojazd 18
+
+Vehicle 19
+= Pojazd 19
+
+Vehicle 2
+= Pojazd 2
+
+Vehicle 20
+= Pojazd 20
+
+Vehicle 3
+= Pojazd 3
+
+Vehicle 4
+= Pojazd 4
+
+Vehicle 5
+= Pojazd 5
+
+Vehicle 6
+= Pojazd 6
+
+Vehicle 7
+= Pojazd 7
+
+Vehicle 8
+= Pojazd 8
+
+Vehicle 9
+= Pojazd 9
+
+Wan Sandage
+= Wan Sandage
+
+local_player.cfg from <game folder>\\Game. Money. Close the game first.
+= local_player.cfg z <folder gry>\Game. Pieniądze. Najpierw zamknij grę.
+
+player.xml from Documents\\Motorm4x. Money, stars, and the fuel and damage of your cars. Close the game first.
+= player.xml z Documents\Motorm4x. Pieniądze, gwiazdki oraz paliwo i uszkodzenia samochodów. Najpierw zamknij grę.
+
+tournament.cfg from <game folder>\\core\\profiles\\profile<n>. Points, and which cars and arenas are open. Close the game first.
+= tournament.cfg z <folder gry>\core\profiles\profile<n>. Punkty oraz które samochody i areny są otwarte. Najpierw zamknij grę.
+
 # data/games, indies 14
 
 *.apf (one file per character, named after them) from <game folder>\\save_game. Skill points. Close the game first.
