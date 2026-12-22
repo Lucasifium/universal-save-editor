@@ -74,6 +74,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [DeltatravelerSaveEditor (Deltatraveler save layout; its sample saves used for checks only, not included)](https://github.com/BenjaminUrquhart/DeltatravelerSaveEditor) | Benjamin Urquhart | GPL-3.0 |
 | [Bug-Fables-Save-Editor (Bug Fables PC save encoding, line and field order, party member ids; its sample saves used for checks only, not included)](https://github.com/aldelaro5/Bug-Fables-Save-Editor) | aldelaro5 | MIT |
 | [PlanetbaseSaveGameEditor (Planetbase save layout; its sample saves used for checks only, not included)](https://github.com/stefmde/PlanetbaseSaveGameEditor) | stefmde | MIT |
+| [HLD-Save-Editor-v2 (Hyper Light Drifter list and module numbers; facts only, no code)](https://github.com/springsylvi/HLD-Save-Editor-v2) | springsylvi | facts only |
+| [hldlib (Hyper Light Drifter field names, used to confirm the numbers above)](https://github.com/sakhezech/hldlib) | Sakhezech | MIT |
+| [tunic-randomizer (TUNIC item names and the words the save uses for them)](https://github.com/silent-destroyer/tunic-randomizer) | silentdestroyer | MIT |
 | [hm-savedit (Hotline Miami save bundle and saves.dat line layout, mask, level and weapon names)](https://github.com/thisisignitedoreo/hm-savedit) | thisisignitedoreo | WTFPL |
 | [Grandia.SGE (Grandia HD Remaster save offsets, used to confirm the PC save keeps the PlayStation layout; facts only, no code)](https://github.com/Bappsack/Grandia.SGE) | Bappsack | GPL-3.0 |
 | [PWAATeditor (Ace Attorney Trilogy systemdata positions of the episode unlocks and options; facts only, no code)](https://github.com/emiyl/PWAATeditor) | emiyl | GPL-3.0 |

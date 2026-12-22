@@ -15,6 +15,7 @@ mod classic_specs;
 pub mod cuphead_ids;
 pub mod gungeon_flags;
 pub mod crosscode_ids;
+pub mod hyper_light_ids;
 pub mod dave_ids;
 pub mod mortal_shell_2_ids;
 pub mod schedule1_ids;
@@ -1042,6 +1043,12 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.name.starts_with("Schedule I: ") {
         super::schedule1::show(ui, cx, s);
+    }
+    if s.name == hyper_light_ids::NAME {
+        super::hyper_light::show(ui, cx);
+    }
+    if s.name == "TUNIC" {
+        super::tunic::show(ui, cx);
     }
     if s.name == "CrossCode" {
         super::crosscode::show(ui, cx);

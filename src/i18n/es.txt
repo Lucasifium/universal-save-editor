@@ -747,6 +747,117 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# src/game_ui/tunic.rs
+
+Effigies
+= Efigies
+
+Hero relic
+= Reliquia del héroe
+
+Extra card slots
+= Ranuras de carta adicionales
+
+Manual pages
+= Páginas del manual
+
+Pages {0} and {1}
+= Páginas {0} y {1}
+
+Golden trophies
+= Trofeos dorados
+
+A level is what you get for an offering and money at a shrine. The hero relics come late in the story.
+= Un nivel es lo que recibes en un santuario a cambio de una ofrenda y dinero. Las reliquias del héroe llegan tarde en la historia.
+
+A .tunic file from AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. The game writes a new file at every rest, so edit the newest one. Close the game first.
+= Un archivo .tunic de AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. El juego escribe un archivo nuevo en cada descanso, así que edita el más reciente. Cierra antes el juego.
+
+Game screen: money, flasks, berries, bombs, keys and offerings, every weapon and tool, the cards and how many you can wear, upgrade levels, hero relics, golden trophies and the pages of the manual
+= Pantalla de juego: dinero, frascos, bayas, bombas, llaves y ofrendas, todas las armas y herramientas, las cartas y cuántas puedes llevar, niveles de mejora, reliquias del héroe, trofeos dorados y las páginas del manual
+
+# src/games.rs
+
+Game screen: gearbits, keys, medkits, grenades and health, the guns you own, hold and have upgraded, every cloak, sword and companion, the skills from the shops, and the modules, monoliths and warp points of each area
+= Pantalla de juego: gearbits, llaves, botiquines, granadas y salud, las armas que tienes, llevas y has mejorado, cada capa, espada y compañero, las habilidades de las tiendas y los módulos, monolitos y puntos de teletransporte de cada zona
+
+# src/game_ui/hyper_light.rs
+
+Fuchsia
+= Fucsia
+
+Blue-green
+= Verde azulado
+
+Ochre
+= Ocre
+
+North
+= Norte
+
+East
+= Este
+
+South
+= Sur
+
+West
+= Oeste
+
+Town
+= Ciudad
+
+{0}, number {1}
+= {0}, número {1}
+
+Pack
+= Mochila
+
+Gearbits to spend
+= Gearbits por gastar
+
+Medkit places bought
+= Espacios de botiquín comprados
+
+Grenade places bought
+= Espacios de granada comprados
+
+First gun
+= Primera arma
+
+Second gun
+= Segunda arma
+
+Upgraded
+= Mejorada
+
+Companion
+= Compañero
+
+Modules
+= Módulos
+
+The modules you have found in each area. They light up its pillar and open its module doors.
+= Los módulos que has encontrado en cada zona. Activan su pilar y abren sus puertas de módulos.
+
+Monoliths read
+= Monolitos leídos
+
+Warp points
+= Puntos de teletransporte
+
+Drifter
+= Drifter
+
+Medkits
+= Botiquines
+
+Gun energy (%)
+= Energía del arma (%)
+
+HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter. A save only loads on the PC that made it, and editing doesn't change that. Close the game first.
+= HyperLight_RecordOfTheDrifter_0.sav (y _1, _2, _3) de %LOCALAPPDATA%\HyperLightDrifter. Una partida solo carga en el PC que la creó, y editarla no cambia eso. Cierra antes el juego.
+
 # src/game_ui/schedule1.rs
 
 # src/game_ui/dave.rs
@@ -32494,9 +32605,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
 = Se abre como JSON: grupo, estrellas reclutadas, objetos, runas e indicadores de la historia, cada valor por nombre. El cifrado AES de la partida se quita y se vuelve a poner al guardar con la misma sal
 
-Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists). Checked on a public save
-= Se abre como JSON: la cabecera hexadecimal y la envoltura base64 se quitan y se vuelven a poner, de modo que cada valor se muestra por nombre (mejoras de salud y especiales, llaves, muertes, tiempo de juego y las listas empaquetadas de salas, jefes y objetos). Comprobado con una partida pública
-
 Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
 = Se abre como JSON: desbloqueos, progresión y estadísticas, cada valor por nombre. El cifrado AES de la partida se quita y se vuelve a poner al guardar
 
@@ -36457,9 +36565,6 @@ flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .ba
 = flags.sav de AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> (los archivos .bak de al lado son las copias de seguridad del propio juego). Tu oro, nivel, experiencia, puntos de habilidad y número de muertes; el oro, el nivel, la experiencia y los puntos de habilidad se cambian en los dos sitios donde el juego los guarda. Las marcas del juego (puertas, objetos, jefes) quedan en el Árbol. Cierra el juego antes.
 
 # TUNIC
-A .tunic file from AppData\\LocalLow\\Andrew Shouldice\\Secret Legend\\SAVES. Your money and the stacks you carry, the health and magic lost since the last rest and the bloodstain. Every flag the game keeps (chests, doors, pages) stays in the Tree. Close the game first.
-= Un archivo .tunic de AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. Tu dinero y las pilas que llevas, la salud y la magia perdidas desde el último descanso y la mancha de sangre. Todas las marcas del juego (cofres, puertas, páginas) quedan en el Árbol. Cierra el juego antes.
-
 Antidotes
 = Antídotos
 
@@ -36492,9 +36597,6 @@ Flask shards
 
 Fox
 = Zorro
-
-Game screen: money and the stacks you carry (flasks, berries, bombs, keys, offerings), the health and magic lost since the last rest and the play time from a .tunic file (plain text lines, edited in place). Checked on public saves
-= Pantalla de juego: dinero y las pilas que llevas (frascos, bayas, bombas, llaves, ofrendas), la salud y la magia perdidas desde el último descanso y el tiempo de juego de un archivo .tunic (líneas de texto simple, editadas en el sitio). Probado con partidas públicas
 
 Green hexagons
 = Hexágonos verdes

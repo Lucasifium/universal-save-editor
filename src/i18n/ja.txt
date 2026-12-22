@@ -747,6 +747,117 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/tunic.rs
+
+Effigies
+= 人形
+
+Hero relic
+= 英雄の遺物
+
+Extra card slots
+= 追加のカード枠
+
+Manual pages
+= 説明書のページ
+
+Pages {0} and {1}
+= {0}・{1}ページ
+
+Golden trophies
+= 金のトロフィー
+
+A level is what you get for an offering and money at a shrine. The hero relics come late in the story.
+= レベルは祠で供物とお金を納めると上がります。英雄の遺物は物語の終盤に手に入ります。
+
+A .tunic file from AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. The game writes a new file at every rest, so edit the newest one. Close the game first.
+= AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES の .tunic ファイルです。休むたびに新しいファイルが作られるので、最新のものを編集してください。先にゲームを閉じてください。
+
+Game screen: money, flasks, berries, bombs, keys and offerings, every weapon and tool, the cards and how many you can wear, upgrade levels, hero relics, golden trophies and the pages of the manual
+= ゲーム画面：お金、フラスコ、ベリー、爆弾、鍵、供物、すべての武器と道具、カードと装着できる枚数、強化レベル、英雄の遺物、金のトロフィー、説明書のページ
+
+# src/games.rs
+
+Game screen: gearbits, keys, medkits, grenades and health, the guns you own, hold and have upgraded, every cloak, sword and companion, the skills from the shops, and the modules, monoliths and warp points of each area
+= ゲーム画面：ギアビット、鍵、回復キット、グレネード、体力、所持・装備・強化した銃、すべてのマント・剣・お供、店のスキル、各エリアのモジュール、モノリス、ワープ地点
+
+# src/game_ui/hyper_light.rs
+
+Fuchsia
+= フクシア
+
+Blue-green
+= 青緑
+
+Ochre
+= オーカー
+
+North
+= 北
+
+East
+= 東
+
+South
+= 南
+
+West
+= 西
+
+Town
+= 町
+
+{0}, number {1}
+= {0}、{1}番
+
+Pack
+= 所持品
+
+Gearbits to spend
+= 使えるギアビット
+
+Medkit places bought
+= 購入した回復キット枠
+
+Grenade places bought
+= 購入したグレネード枠
+
+First gun
+= 1つ目の銃
+
+Second gun
+= 2つ目の銃
+
+Upgraded
+= 強化済み
+
+Companion
+= お供
+
+Modules
+= モジュール
+
+The modules you have found in each area. They light up its pillar and open its module doors.
+= 各エリアで見つけたモジュールです。柱を起動し、モジュールの扉を開きます。
+
+Monoliths read
+= 読んだモノリス
+
+Warp points
+= ワープ地点
+
+Drifter
+= 漂流者
+
+Medkits
+= 回復キット
+
+Gun energy (%)
+= 銃のエネルギー (%)
+
+HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter. A save only loads on the PC that made it, and editing doesn't change that. Close the game first.
+= %LOCALAPPDATA%\HyperLightDrifter の HyperLight_RecordOfTheDrifter_0.sav（および _1、_2、_3）。セーブは作成したPCでしか読み込めず、編集してもそれは変わりません。先にゲームを閉じてください。
+
 # src/game_ui/schedule1.rs
 
 # src/game_ui/dave.rs
@@ -32481,9 +32592,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
 = JSON として開きます: パーティ、勧誘したスター、アイテム、ルーン、ストーリーのフラグ。すべての値が名前付きで表示されます。セーブの AES 暗号化は取り除かれ、保存時に同じソルトで元に戻されます
 
-Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists). Checked on a public save
-= JSON として開きます: 16 進ヘッダーと base64 ラップは取り除かれて元に戻されるため、すべての値が名前付きで表示されます (体力とスペシャルの強化、鍵、死亡回数、プレイ時間、圧縮された部屋、ボス、アイテムのリスト)。公開セーブで確認済みですが
-
 Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
 = JSON として開きます: アンロック、進行状況、ステータス。すべての値が名前付きで表示されます。セーブの AES 暗号化は取り除かれ、保存時に元に戻されます
 
@@ -36444,9 +36552,6 @@ flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .ba
 = AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> の flags.sav（隣の .bak ファイルはゲーム自身のバックアップです）。ゴールド、レベル、経験値、スキルポイント、死亡回数を編集できます。ゴールド、レベル、経験値、スキルポイントはゲームが保持する両方の場所で変更されます。ゲームのフラグ（扉、アイテム、ボス）はツリーに残ります。先にゲームを終了してください。
 
 # TUNIC
-A .tunic file from AppData\\LocalLow\\Andrew Shouldice\\Secret Legend\\SAVES. Your money and the stacks you carry, the health and magic lost since the last rest and the bloodstain. Every flag the game keeps (chests, doors, pages) stays in the Tree. Close the game first.
-= AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES の .tunic ファイル。お金と所持しているスタック、最後の休憩以降に失った体力と魔力、血痕を編集できます。ゲームの全てのフラグ（宝箱、扉、ページ）はツリーに残ります。先にゲームを終了してください。
-
 Antidotes
 = 解毒剤
 
@@ -36479,9 +36584,6 @@ Flask shards
 
 Fox
 = キツネ
-
-Game screen: money and the stacks you carry (flasks, berries, bombs, keys, offerings), the health and magic lost since the last rest and the play time from a .tunic file (plain text lines, edited in place). Checked on public saves
-= ゲーム画面：.tunic ファイルのお金、所持しているスタック（フラスコ、ベリー、爆弾、鍵、供物）、最後の休憩以降に失った体力と魔力、プレイ時間（プレーンテキストの行をその場で編集）。公開セーブで確認済みで
 
 Green hexagons
 = 緑の六角形

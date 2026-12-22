@@ -747,6 +747,117 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Procurar de novo nos discos
 
+# src/game_ui/tunic.rs
+
+Effigies
+= Efígies
+
+Hero relic
+= Relíquia do herói
+
+Extra card slots
+= Espaços de carta extras
+
+Manual pages
+= Páginas do manual
+
+Pages {0} and {1}
+= Páginas {0} e {1}
+
+Golden trophies
+= Troféus dourados
+
+A level is what you get for an offering and money at a shrine. The hero relics come late in the story.
+= Um nível é o que você ganha em um santuário por uma oferenda e dinheiro. As relíquias do herói aparecem no fim da história.
+
+A .tunic file from AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. The game writes a new file at every rest, so edit the newest one. Close the game first.
+= Um arquivo .tunic de AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. O jogo grava um arquivo novo a cada descanso, então edite o mais recente. Feche o jogo antes.
+
+Game screen: money, flasks, berries, bombs, keys and offerings, every weapon and tool, the cards and how many you can wear, upgrade levels, hero relics, golden trophies and the pages of the manual
+= Tela do jogo: dinheiro, frascos, frutas, bombas, chaves e oferendas, todas as armas e ferramentas, as cartas e quantas você pode usar, níveis de melhoria, relíquias do herói, troféus dourados e as páginas do manual
+
+# src/games.rs
+
+Game screen: gearbits, keys, medkits, grenades and health, the guns you own, hold and have upgraded, every cloak, sword and companion, the skills from the shops, and the modules, monoliths and warp points of each area
+= Tela do jogo: gearbits, chaves, kits médicos, granadas e vida, as armas que você tem, usa e melhorou, cada capa, espada e companheiro, as habilidades das lojas e os módulos, monólitos e pontos de teletransporte de cada área
+
+# src/game_ui/hyper_light.rs
+
+Fuchsia
+= Fúcsia
+
+Blue-green
+= Verde-azulado
+
+Ochre
+= Ocre
+
+North
+= Norte
+
+East
+= Leste
+
+South
+= Sul
+
+West
+= Oeste
+
+Town
+= Cidade
+
+{0}, number {1}
+= {0}, número {1}
+
+Pack
+= Mochila
+
+Gearbits to spend
+= Gearbits para gastar
+
+Medkit places bought
+= Espaços de kit médico comprados
+
+Grenade places bought
+= Espaços de granada comprados
+
+First gun
+= Primeira arma
+
+Second gun
+= Segunda arma
+
+Upgraded
+= Melhorada
+
+Companion
+= Companheiro
+
+Modules
+= Módulos
+
+The modules you have found in each area. They light up its pillar and open its module doors.
+= Os módulos encontrados em cada área. Eles ativam o pilar e abrem as portas de módulo.
+
+Monoliths read
+= Monólitos lidos
+
+Warp points
+= Pontos de teletransporte
+
+Drifter
+= Drifter
+
+Medkits
+= Kits médicos
+
+Gun energy (%)
+= Energia da arma (%)
+
+HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter. A save only loads on the PC that made it, and editing doesn't change that. Close the game first.
+= HyperLight_RecordOfTheDrifter_0.sav (e _1, _2, _3) de %LOCALAPPDATA%\HyperLightDrifter. Um save só carrega no PC que o criou, e editá-lo não muda isso. Feche o jogo antes.
+
 # src/game_ui/schedule1.rs
 
 # src/game_ui/dave.rs
@@ -32492,9 +32603,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
 = Abre como JSON: grupo, estrelas recrutadas, itens, runas e flags da história, cada valor por nome. A criptografia AES do save é removida e recolocada ao salvar com o mesmo salt
 
-Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists). Checked on a public save
-= Abre como JSON: o cabeçalho hex e o invólucro base64 são removidos e recolocados, então cada valor é mostrado por nome (melhorias de saúde e de especial, chaves, mortes, tempo de jogo e as listas compactadas de salas, chefes e itens). Verificado em um save público
-
 Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
 = Abre como JSON: desbloqueios, progressão e estatísticas, cada valor por nome. A criptografia AES do save é removida e recolocada ao salvar
 
@@ -36458,9 +36566,6 @@ flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .ba
 = flags.sav de AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> (os arquivos .bak ao lado são os backups do próprio jogo). Seu ouro, nível, experiência, pontos de habilidade e contagem de mortes; ouro, nível, experiência e pontos de habilidade são alterados nos dois lugares em que o jogo os guarda. As marcas do jogo (portas, itens, chefes) ficam na Árvore. Feche o jogo antes.
 
 # TUNIC
-A .tunic file from AppData\\LocalLow\\Andrew Shouldice\\Secret Legend\\SAVES. Your money and the stacks you carry, the health and magic lost since the last rest and the bloodstain. Every flag the game keeps (chests, doors, pages) stays in the Tree. Close the game first.
-= Um arquivo .tunic de AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. Seu dinheiro e as pilhas que você carrega, a saúde e a magia perdidas desde o último descanso e a mancha de sangue. Todas as marcas do jogo (baús, portas, páginas) ficam na Árvore. Feche o jogo antes.
-
 Antidotes
 = Antídotos
 
@@ -36493,9 +36598,6 @@ Flask shards
 
 Fox
 = Raposa
-
-Game screen: money and the stacks you carry (flasks, berries, bombs, keys, offerings), the health and magic lost since the last rest and the play time from a .tunic file (plain text lines, edited in place). Checked on public saves
-= Tela do jogo: dinheiro e as pilhas que você carrega (frascos, frutinhas, bombas, chaves, oferendas), a saúde e a magia perdidas desde o último descanso e o tempo de jogo de um arquivo .tunic (linhas de texto simples, editadas no lugar). Verificado em saves públicos
 
 Green hexagons
 = Hexágonos verdes

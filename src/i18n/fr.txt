@@ -747,6 +747,117 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+# src/game_ui/tunic.rs
+
+Effigies
+= Effigies
+
+Hero relic
+= Relique du héros
+
+Extra card slots
+= Emplacements de carte supplémentaires
+
+Manual pages
+= Pages du manuel
+
+Pages {0} and {1}
+= Pages {0} et {1}
+
+Golden trophies
+= Trophées dorés
+
+A level is what you get for an offering and money at a shrine. The hero relics come late in the story.
+= Un niveau s'obtient à un sanctuaire contre une offrande et de l'argent. Les reliques du héros arrivent tard dans l'histoire.
+
+A .tunic file from AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. The game writes a new file at every rest, so edit the newest one. Close the game first.
+= Un fichier .tunic dans AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. Le jeu écrit un nouveau fichier à chaque repos : modifiez le plus récent. Fermez d'abord le jeu.
+
+Game screen: money, flasks, berries, bombs, keys and offerings, every weapon and tool, the cards and how many you can wear, upgrade levels, hero relics, golden trophies and the pages of the manual
+= Écran de jeu : argent, fioles, baies, bombes, clés et offrandes, toutes les armes et tous les outils, les cartes et combien vous pouvez en porter, niveaux d'amélioration, reliques du héros, trophées dorés et pages du manuel
+
+# src/games.rs
+
+Game screen: gearbits, keys, medkits, grenades and health, the guns you own, hold and have upgraded, every cloak, sword and companion, the skills from the shops, and the modules, monoliths and warp points of each area
+= Écran de jeu : gearbits, clés, medikits, grenades et santé, les armes que vous possédez, portez et avez améliorées, chaque cape, épée et compagnon, les compétences des boutiques, ainsi que les modules, monolithes et points de téléportation de chaque zone
+
+# src/game_ui/hyper_light.rs
+
+Fuchsia
+= Fuchsia
+
+Blue-green
+= Bleu-vert
+
+Ochre
+= Ocre
+
+North
+= Nord
+
+East
+= Est
+
+South
+= Sud
+
+West
+= Ouest
+
+Town
+= Ville
+
+{0}, number {1}
+= {0}, numéro {1}
+
+Pack
+= Sac
+
+Gearbits to spend
+= Gearbits à dépenser
+
+Medkit places bought
+= Emplacements de medikit achetés
+
+Grenade places bought
+= Emplacements de grenade achetés
+
+First gun
+= Première arme
+
+Second gun
+= Deuxième arme
+
+Upgraded
+= Améliorée
+
+Companion
+= Compagnon
+
+Modules
+= Modules
+
+The modules you have found in each area. They light up its pillar and open its module doors.
+= Les modules trouvés dans chaque zone. Ils activent son pilier et ouvrent ses portes à modules.
+
+Monoliths read
+= Monolithes lus
+
+Warp points
+= Points de téléportation
+
+Drifter
+= Drifter
+
+Medkits
+= Medikits
+
+Gun energy (%)
+= Énergie de l'arme (%)
+
+HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter. A save only loads on the PC that made it, and editing doesn't change that. Close the game first.
+= HyperLight_RecordOfTheDrifter_0.sav (et _1, _2, _3) dans %LOCALAPPDATA%\HyperLightDrifter. Une sauvegarde ne se charge que sur le PC qui l'a créée, et la modifier n'y change rien. Fermez d'abord le jeu.
+
 # src/game_ui/schedule1.rs
 
 # src/game_ui/dave.rs
@@ -32491,9 +32602,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
 = S'ouvre en JSON : groupe, étoiles recrutées, objets, runes et indicateurs d'histoire, chaque valeur par nom. Le chiffrement AES de la sauvegarde est retiré puis remis à l'enregistrement avec le même sel
 
-Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists). Checked on a public save
-= S'ouvre en JSON : l'en-tête hexadécimal et l'enveloppe base64 sont retirés puis remis, si bien que chaque valeur est affichée par nom (améliorations de santé et spéciales, clés, morts, temps de jeu et listes compressées des salles, des boss et des objets). Vérifié sur une sauvegarde publique
-
 Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
 = S'ouvre en JSON : déblocages, progression et stats, chaque valeur par nom. Le chiffrement AES de la sauvegarde est retiré puis remis à l'enregistrement
 
@@ -36457,9 +36565,6 @@ flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .ba
 = flags.sav dans AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> (les fichiers .bak à côté sont les sauvegardes du jeu). Votre or, niveau, expérience, points de compétence et nombre de morts ; l'or, le niveau, l'expérience et les points de compétence sont modifiés aux deux endroits où le jeu les garde. Les indicateurs du jeu (portes, objets, boss) restent dans l'Arbre. Fermez d'abord le jeu.
 
 # TUNIC
-A .tunic file from AppData\\LocalLow\\Andrew Shouldice\\Secret Legend\\SAVES. Your money and the stacks you carry, the health and magic lost since the last rest and the bloodstain. Every flag the game keeps (chests, doors, pages) stays in the Tree. Close the game first.
-= Un fichier .tunic dans AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. Votre argent et les piles que vous portez, la santé et la magie perdues depuis le dernier repos et la tache de sang. Tous les indicateurs du jeu (coffres, portes, pages) restent dans l'Arbre. Fermez d'abord le jeu.
-
 Antidotes
 = Antidotes
 
@@ -36492,9 +36597,6 @@ Flask shards
 
 Fox
 = Renard
-
-Game screen: money and the stacks you carry (flasks, berries, bombs, keys, offerings), the health and magic lost since the last rest and the play time from a .tunic file (plain text lines, edited in place). Checked on public saves
-= Écran de jeu : argent et piles que vous portez (fioles, baies, bombes, clés, offrandes), santé et magie perdues depuis le dernier repos et temps de jeu d'un fichier .tunic (lignes de texte simples, modifiées sur place). Vérifié sur des sauvegardes publiques
 
 Green hexagons
 = Hexagones verts

@@ -747,6 +747,117 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/tunic.rs
+
+Effigies
+= 조각상
+
+Hero relic
+= 영웅의 유물
+
+Extra card slots
+= 추가 카드 칸
+
+Manual pages
+= 설명서 페이지
+
+Pages {0} and {1}
+= {0}, {1}쪽
+
+Golden trophies
+= 황금 트로피
+
+A level is what you get for an offering and money at a shrine. The hero relics come late in the story.
+= 레벨은 제단에서 제물과 돈을 바치면 오릅니다. 영웅의 유물은 이야기 후반에 나옵니다.
+
+A .tunic file from AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. The game writes a new file at every rest, so edit the newest one. Close the game first.
+= AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES의 .tunic 파일입니다. 쉴 때마다 새 파일이 만들어지므로 가장 최근 파일을 편집하세요. 먼저 게임을 종료하세요.
+
+Game screen: money, flasks, berries, bombs, keys and offerings, every weapon and tool, the cards and how many you can wear, upgrade levels, hero relics, golden trophies and the pages of the manual
+= 게임 화면: 돈, 플라스크, 열매, 폭탄, 열쇠, 제물, 모든 무기와 도구, 카드와 착용 가능 개수, 강화 레벨, 영웅의 유물, 황금 트로피, 설명서 페이지
+
+# src/games.rs
+
+Game screen: gearbits, keys, medkits, grenades and health, the guns you own, hold and have upgraded, every cloak, sword and companion, the skills from the shops, and the modules, monoliths and warp points of each area
+= 게임 화면: 기어비트, 열쇠, 구급상자, 수류탄과 체력, 보유·장착·강화한 총, 모든 망토·검·동료, 상점 기술, 각 지역의 모듈·비석·순간이동 지점
+
+# src/game_ui/hyper_light.rs
+
+Fuchsia
+= 푸크시아
+
+Blue-green
+= 청록
+
+Ochre
+= 황토
+
+North
+= 북쪽
+
+East
+= 동쪽
+
+South
+= 남쪽
+
+West
+= 서쪽
+
+Town
+= 마을
+
+{0}, number {1}
+= {0}, {1}번
+
+Pack
+= 배낭
+
+Gearbits to spend
+= 쓸 수 있는 기어비트
+
+Medkit places bought
+= 구입한 구급상자 칸
+
+Grenade places bought
+= 구입한 수류탄 칸
+
+First gun
+= 첫 번째 총
+
+Second gun
+= 두 번째 총
+
+Upgraded
+= 강화됨
+
+Companion
+= 동료
+
+Modules
+= 모듈
+
+The modules you have found in each area. They light up its pillar and open its module doors.
+= 각 지역에서 찾은 모듈입니다. 그 지역의 기둥을 켜고 모듈 문을 엽니다.
+
+Monoliths read
+= 읽은 비석
+
+Warp points
+= 순간이동 지점
+
+Drifter
+= 드리프터
+
+Medkits
+= 구급상자
+
+Gun energy (%)
+= 총 에너지(%)
+
+HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter. A save only loads on the PC that made it, and editing doesn't change that. Close the game first.
+= %LOCALAPPDATA%\HyperLightDrifter의 HyperLight_RecordOfTheDrifter_0.sav(및 _1, _2, _3). 저장 파일은 만든 PC에서만 불러올 수 있으며 편집해도 달라지지 않습니다. 먼저 게임을 종료하세요.
+
 # src/game_ui/schedule1.rs
 
 # src/game_ui/dave.rs
@@ -32483,9 +32594,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
 = JSON으로 열림: 파티, 영입한 스타, 아이템, 룬, 스토리 플래그와 이름이 있는 모든 값. 세이브의 AES 암호화는 제거했다가 저장할 때 같은 솔트로 다시 적용됩니다
 
-Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists). Checked on a public save
-= JSON으로 열림: 16진수 헤더와 base64 래퍼를 제거했다가 다시 씌우므로 모든 값이 이름으로 표시됩니다(체력과 특수 업그레이드, 열쇠, 사망 횟수, 플레이 시간, 압축된 방, 보스, 아이템 목록). 공개 세이브로 확인했으며
-
 Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
 = JSON으로 열림: 해금, 진행도, 통계와 이름이 있는 모든 값. 세이브의 AES 암호화는 제거했다가 저장할 때 다시 적용됩니다
 
@@ -36459,9 +36567,6 @@ flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .ba
 = AppData\LocalLow\RedCandleGames\NineSols\saveslot<n>의 flags.sav입니다(옆의 .bak 파일은 게임 자체의 백업입니다). 골드, 레벨, 경험치, 스킬 포인트, 사망 횟수를 편집합니다. 골드, 레벨, 경험치, 스킬 포인트는 게임이 보관하는 두 곳 모두에서 바뀝니다. 게임의 플래그(문, 아이템, 보스)는 트리에 남아 있습니다. 먼저 게임을 종료하세요.
 
 # TUNIC
-A .tunic file from AppData\\LocalLow\\Andrew Shouldice\\Secret Legend\\SAVES. Your money and the stacks you carry, the health and magic lost since the last rest and the bloodstain. Every flag the game keeps (chests, doors, pages) stays in the Tree. Close the game first.
-= AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES의 .tunic 파일입니다. 돈과 소지한 묶음, 마지막 휴식 이후 잃은 체력과 마법, 핏자국을 편집합니다. 게임의 모든 플래그(상자, 문, 페이지)는 트리에 남아 있습니다. 먼저 게임을 종료하세요.
-
 Antidotes
 = 해독제
 
@@ -36494,9 +36599,6 @@ Flask shards
 
 Fox
 = 여우
-
-Game screen: money and the stacks you carry (flasks, berries, bombs, keys, offerings), the health and magic lost since the last rest and the play time from a .tunic file (plain text lines, edited in place). Checked on public saves
-= 게임 화면: .tunic 파일의 돈, 소지한 묶음(플라스크, 열매, 폭탄, 열쇠, 제물), 마지막 휴식 이후 잃은 체력과 마법, 플레이 시간(일반 텍스트 줄을 제자리에서 편집). 공개 세이브로 확인했습니다
 
 Green hexagons
 = 초록 육각형

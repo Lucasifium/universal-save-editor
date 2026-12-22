@@ -747,6 +747,117 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/tunic.rs
+
+Effigies
+= Heykelcikler
+
+Hero relic
+= Kahraman yadigârı
+
+Extra card slots
+= Ek kart yuvaları
+
+Manual pages
+= Kılavuz sayfaları
+
+Pages {0} and {1}
+= Sayfa {0} ve {1}
+
+Golden trophies
+= Altın kupalar
+
+A level is what you get for an offering and money at a shrine. The hero relics come late in the story.
+= Seviye, tapınakta bir adak ve para karşılığında alınır. Kahraman yadigârları hikâyenin sonlarında gelir.
+
+A .tunic file from AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. The game writes a new file at every rest, so edit the newest one. Close the game first.
+= AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES içindeki bir .tunic dosyası. Oyun her dinlenmede yeni bir dosya yazar, bu yüzden en yenisini düzenleyin. Önce oyunu kapatın.
+
+Game screen: money, flasks, berries, bombs, keys and offerings, every weapon and tool, the cards and how many you can wear, upgrade levels, hero relics, golden trophies and the pages of the manual
+= Oyun ekranı: para, şişeler, meyveler, bombalar, anahtarlar ve adaklar, tüm silahlar ve aletler, kartlar ve kaç tane takabileceğin, yükseltme seviyeleri, kahraman yadigârları, altın kupalar ve kılavuz sayfaları
+
+# src/games.rs
+
+Game screen: gearbits, keys, medkits, grenades and health, the guns you own, hold and have upgraded, every cloak, sword and companion, the skills from the shops, and the modules, monoliths and warp points of each area
+= Oyun ekranı: Gearbit, anahtarlar, sağlık kitleri, bombalar ve can, sahip olduğun, taşıdığın ve yükselttiğin silahlar, her pelerin, kılıç ve yoldaş, dükkânlardaki yetenekler ve her bölgenin modülleri, monolitleri ve ışınlanma noktaları
+
+# src/game_ui/hyper_light.rs
+
+Fuchsia
+= Fuşya
+
+Blue-green
+= Mavi-yeşil
+
+Ochre
+= Aşı boyası
+
+North
+= Kuzey
+
+East
+= Doğu
+
+South
+= Güney
+
+West
+= Batı
+
+Town
+= Kasaba
+
+{0}, number {1}
+= {0}, numara {1}
+
+Pack
+= Çanta
+
+Gearbits to spend
+= Harcanacak Gearbit
+
+Medkit places bought
+= Satın alınan sağlık kiti yeri
+
+Grenade places bought
+= Satın alınan bomba yeri
+
+First gun
+= İlk silah
+
+Second gun
+= İkinci silah
+
+Upgraded
+= Yükseltilmiş
+
+Companion
+= Yoldaş
+
+Modules
+= Modüller
+
+The modules you have found in each area. They light up its pillar and open its module doors.
+= Her bölgede bulduğun modüller. Bölgenin sütununu çalıştırır ve modül kapılarını açarlar.
+
+Monoliths read
+= Okunan monolitler
+
+Warp points
+= Işınlanma noktaları
+
+Drifter
+= Drifter
+
+Medkits
+= Sağlık kitleri
+
+Gun energy (%)
+= Silah enerjisi (%)
+
+HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter. A save only loads on the PC that made it, and editing doesn't change that. Close the game first.
+= %LOCALAPPDATA%\HyperLightDrifter içindeki HyperLight_RecordOfTheDrifter_0.sav (ve _1, _2, _3). Bir kayıt yalnızca oluşturulduğu bilgisayarda yüklenir, düzenlemek bunu değiştirmez. Önce oyunu kapatın.
+
 # src/game_ui/schedule1.rs
 
 # src/game_ui/dave.rs
@@ -32483,9 +32594,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
 = JSON olarak açılır: ekip, devşirilen yıldızlar, eşyalar, rünler ve hikâye bayrakları, her değer adıyla. Kaydın AES şifrelemesi çıkarılır ve kaydederken aynı tuzla geri konur
 
-Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists). Checked on a public save
-= JSON olarak açılır: onaltılık başlık ve base64 kabuğu çıkarılıp geri konur, böylece her değer adıyla gösterilir (can ve özel yükseltmeler, anahtarlar, ölümler, oynama süresi ve paketlenmiş oda, patron ve eşya listeleri). Herkese açık bir kayıtta denetlendi
-
 Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
 = JSON olarak açılır: kilitler, ilerleme ve istatistikler, her değer adıyla. Kaydın AES şifrelemesi çıkarılır ve kaydederken geri konur
 
@@ -36456,9 +36564,6 @@ flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .ba
 = AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> içindeki flags.sav (yanındaki .bak dosyaları oyunun kendi yedekleridir). Altınınız, seviyeniz, deneyiminiz, yetenek puanlarınız ve ölüm sayınız; altın, seviye, deneyim ve yetenek puanları oyunun tuttuğu iki yerde de değiştirilir. Oyunun bayrakları (kapılar, eşyalar, patronlar) Ağaç'ta kalır. Önce oyunu kapatın.
 
 # TUNIC
-A .tunic file from AppData\\LocalLow\\Andrew Shouldice\\Secret Legend\\SAVES. Your money and the stacks you carry, the health and magic lost since the last rest and the bloodstain. Every flag the game keeps (chests, doors, pages) stays in the Tree. Close the game first.
-= AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES içindeki bir .tunic dosyası. Paranız ve taşıdığınız yığınlar, son dinlenmeden beri kaybedilen sağlık ve büyü ile kan lekesi. Oyunun tüm bayrakları (sandıklar, kapılar, sayfalar) Ağaç'ta kalır. Önce oyunu kapatın.
-
 Antidotes
 = Panzehirler
 
@@ -36491,9 +36596,6 @@ Flask shards
 
 Fox
 = Tilki
-
-Game screen: money and the stacks you carry (flasks, berries, bombs, keys, offerings), the health and magic lost since the last rest and the play time from a .tunic file (plain text lines, edited in place). Checked on public saves
-= Oyun ekranı: bir .tunic dosyasından para ve taşıdığınız yığınlar (şişeler, meyveler, bombalar, anahtarlar, adaklar), son dinlenmeden beri kaybedilen sağlık ve büyü ile oynama süresi (düz metin satırları, yerinde düzenlenir). Herkese açık kayıtlarda denendi
 
 Green hexagons
 = Yeşil altıgenler

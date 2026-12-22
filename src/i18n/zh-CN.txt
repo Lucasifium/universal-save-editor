@@ -747,6 +747,117 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# src/game_ui/tunic.rs
+
+Effigies
+= 雕像
+
+Hero relic
+= 英雄遗物
+
+Extra card slots
+= 额外卡牌栏位
+
+Manual pages
+= 说明书页
+
+Pages {0} and {1}
+= 第 {0}、{1} 页
+
+Golden trophies
+= 金奖杯
+
+A level is what you get for an offering and money at a shrine. The hero relics come late in the story.
+= 等级是在神龛用供品和金钱换来的。英雄遗物在故事后期才会出现。
+
+A .tunic file from AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. The game writes a new file at every rest, so edit the newest one. Close the game first.
+= AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES 中的 .tunic 文件。每次休息时游戏都会写入新文件，请编辑最新的那个。请先关闭游戏。
+
+Game screen: money, flasks, berries, bombs, keys and offerings, every weapon and tool, the cards and how many you can wear, upgrade levels, hero relics, golden trophies and the pages of the manual
+= 游戏界面：金钱、药瓶、浆果、炸弹、钥匙和供品，所有武器和工具，卡牌及可佩戴数量，升级等级，英雄遗物，金奖杯和说明书页
+
+# src/games.rs
+
+Game screen: gearbits, keys, medkits, grenades and health, the guns you own, hold and have upgraded, every cloak, sword and companion, the skills from the shops, and the modules, monoliths and warp points of each area
+= 游戏界面：齿轮碎片、钥匙、医疗包、手雷和生命，拥有、携带和已升级的枪械，所有披风、剑和同伴，商店技能，以及每个区域的模块、石碑和传送点
+
+# src/game_ui/hyper_light.rs
+
+Fuchsia
+= 紫红
+
+Blue-green
+= 蓝绿
+
+Ochre
+= 赭色
+
+North
+= 北
+
+East
+= 东
+
+South
+= 南
+
+West
+= 西
+
+Town
+= 城镇
+
+{0}, number {1}
+= {0}，第 {1} 个
+
+Pack
+= 背包
+
+Gearbits to spend
+= 可用齿轮碎片
+
+Medkit places bought
+= 已购买的医疗包栏位
+
+Grenade places bought
+= 已购买的手雷栏位
+
+First gun
+= 第一把枪
+
+Second gun
+= 第二把枪
+
+Upgraded
+= 已升级
+
+Companion
+= 同伴
+
+Modules
+= 模块
+
+The modules you have found in each area. They light up its pillar and open its module doors.
+= 你在每个区域找到的模块。它们会启动该区域的石柱并打开模块门。
+
+Monoliths read
+= 已读的石碑
+
+Warp points
+= 传送点
+
+Drifter
+= 漂流者
+
+Medkits
+= 医疗包
+
+Gun energy (%)
+= 枪械能量（%）
+
+HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter. A save only loads on the PC that made it, and editing doesn't change that. Close the game first.
+= %LOCALAPPDATA%\HyperLightDrifter 中的 HyperLight_RecordOfTheDrifter_0.sav（以及 _1、_2、_3）。存档只能在创建它的电脑上读取，编辑不会改变这一点。请先关闭游戏。
+
 # src/game_ui/schedule1.rs
 
 # src/game_ui/dave.rs
@@ -32487,9 +32598,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
 = 以 JSON 打开：队伍、已招募的 stars、物品、符文和剧情标志，每个数值按名称列出。存档的 AES 加密会被去除，并在保存时使用相同的盐重新套上
 
-Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists). Checked on a public save
-= 以 JSON 打开：十六进制头部和 base64 外层会被去除并重新套上，因此每个数值都按名称显示（生命值和特殊升级、钥匙、死亡次数、游戏时间，以及打包的房间、Boss 和物品列表）。已在公开存档上检查
-
 Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
 = 以 JSON 打开：解锁项、进度和属性，每个数值按名称列出。存档的 AES 加密会被去除，并在保存时重新套上
 
@@ -36450,9 +36558,6 @@ flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .ba
 = AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> 中的 flags.sav（旁边的 .bak 是游戏自带的备份）。你的金币、等级、经验、技能点和死亡次数；金币、等级、经验和技能点会在游戏保存它们的两处同时修改。游戏的标记（门、物品、首领）在“树”中。请先关闭游戏。
 
 # TUNIC
-A .tunic file from AppData\\LocalLow\\Andrew Shouldice\\Secret Legend\\SAVES. Your money and the stacks you carry, the health and magic lost since the last rest and the bloodstain. Every flag the game keeps (chests, doors, pages) stays in the Tree. Close the game first.
-= AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES 中的 .tunic 文件。你的金钱和携带的物品堆叠、自上次休息以来损失的生命和魔力，以及血迹。游戏的所有标记（宝箱、门、书页）都在“树”中。请先关闭游戏。
-
 Antidotes
 = 解毒剂
 
@@ -36485,9 +36590,6 @@ Flask shards
 
 Fox
 = 狐狸
-
-Game screen: money and the stacks you carry (flasks, berries, bombs, keys, offerings), the health and magic lost since the last rest and the play time from a .tunic file (plain text lines, edited in place). Checked on public saves
-= 游戏界面：.tunic 文件中的金钱、你携带的物品堆叠（药瓶、浆果、炸弹、钥匙、供品）、自上次休息以来损失的生命和魔力，以及游戏时间（纯文本行，原地编辑）。已在公开存档上检查
 
 Green hexagons
 = 绿色六边形

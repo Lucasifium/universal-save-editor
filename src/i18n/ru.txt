@@ -747,6 +747,117 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/game_ui/tunic.rs
+
+Effigies
+= Фигурки
+
+Hero relic
+= Реликвия героя
+
+Extra card slots
+= Дополнительные ячейки для карт
+
+Manual pages
+= Страницы руководства
+
+Pages {0} and {1}
+= Страницы {0} и {1}
+
+Golden trophies
+= Золотые трофеи
+
+A level is what you get for an offering and money at a shrine. The hero relics come late in the story.
+= Уровень даётся у святилища за подношение и деньги. Реликвии героя появляются ближе к концу истории.
+
+A .tunic file from AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. The game writes a new file at every rest, so edit the newest one. Close the game first.
+= Файл .tunic из AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. Игра пишет новый файл при каждом отдыхе, поэтому правьте самый новый. Сначала закройте игру.
+
+Game screen: money, flasks, berries, bombs, keys and offerings, every weapon and tool, the cards and how many you can wear, upgrade levels, hero relics, golden trophies and the pages of the manual
+= Экран игры: деньги, фляги, ягоды, бомбы, ключи и подношения, всё оружие и инструменты, карты и сколько их можно надеть, уровни улучшений, реликвии героя, золотые трофеи и страницы руководства
+
+# src/games.rs
+
+Game screen: gearbits, keys, medkits, grenades and health, the guns you own, hold and have upgraded, every cloak, sword and companion, the skills from the shops, and the modules, monoliths and warp points of each area
+= Экран игры: гирбиты, ключи, аптечки, гранаты и здоровье, имеющееся, выбранное и улучшенное оружие, все плащи, мечи и спутники, навыки из магазинов, а также модули, монолиты и точки перемещения каждой области
+
+# src/game_ui/hyper_light.rs
+
+Fuchsia
+= Фуксия
+
+Blue-green
+= Сине-зелёный
+
+Ochre
+= Охра
+
+North
+= Север
+
+East
+= Восток
+
+South
+= Юг
+
+West
+= Запад
+
+Town
+= Город
+
+{0}, number {1}
+= {0}, номер {1}
+
+Pack
+= Сумка
+
+Gearbits to spend
+= Неизрасходованные гирбиты
+
+Medkit places bought
+= Купленные места для аптечек
+
+Grenade places bought
+= Купленные места для гранат
+
+First gun
+= Первое оружие
+
+Second gun
+= Второе оружие
+
+Upgraded
+= Улучшено
+
+Companion
+= Спутник
+
+Modules
+= Модули
+
+The modules you have found in each area. They light up its pillar and open its module doors.
+= Модули, найденные в каждой области. Они включают её столп и открывают двери с модулями.
+
+Monoliths read
+= Прочитанные монолиты
+
+Warp points
+= Точки перемещения
+
+Drifter
+= Скиталец
+
+Medkits
+= Аптечки
+
+Gun energy (%)
+= Энергия оружия (%)
+
+HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter. A save only loads on the PC that made it, and editing doesn't change that. Close the game first.
+= HyperLight_RecordOfTheDrifter_0.sav (и _1, _2, _3) из %LOCALAPPDATA%\HyperLightDrifter. Сохранение загружается только на том ПК, где создано, и правка этого не меняет. Сначала закройте игру.
+
 # src/game_ui/schedule1.rs
 
 # src/game_ui/dave.rs
@@ -32483,9 +32594,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
 = Открывается как JSON: отряд, завербованные звёзды, предметы, руны и сюжетные флаги, каждое значение по имени. Шифрование AES сохранения снимается и накладывается обратно при сохранении с той же солью
 
-Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists). Checked on a public save
-= Открывается как JSON: шестнадцатеричный заголовок и оболочка base64 снимаются и возвращаются обратно, поэтому каждое значение показано по имени (улучшения здоровья и особые улучшения, ключи, смерти, время игры и упакованные списки комнат, боссов и предметов). Проверено на публичном сохранении
-
 Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
 = Открывается как JSON: разблокировки, прогресс и статистика, каждое значение по имени. Шифрование AES сохранения снимается и накладывается обратно при сохранении
 
@@ -36456,9 +36564,6 @@ flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .ba
 = flags.sav из AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> (файлы .bak рядом — резервные копии самой игры). Ваше золото, уровень, опыт, очки навыков и число смертей; золото, уровень, опыт и очки навыков меняются в обоих местах, где игра их хранит. Флаги игры (двери, предметы, боссы) остаются в Дереве. Сначала закройте игру.
 
 # TUNIC
-A .tunic file from AppData\\LocalLow\\Andrew Shouldice\\Secret Legend\\SAVES. Your money and the stacks you carry, the health and magic lost since the last rest and the bloodstain. Every flag the game keeps (chests, doors, pages) stays in the Tree. Close the game first.
-= Файл .tunic из AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. Ваши деньги и стопки, которые вы носите, здоровье и магия, потерянные с последнего отдыха, и пятно крови. Все флаги игры (сундуки, двери, страницы) остаются в Дереве. Сначала закройте игру.
-
 Antidotes
 = Противоядия
 
@@ -36491,9 +36596,6 @@ Flask shards
 
 Fox
 = Лис
-
-Game screen: money and the stacks you carry (flasks, berries, bombs, keys, offerings), the health and magic lost since the last rest and the play time from a .tunic file (plain text lines, edited in place). Checked on public saves
-= Экран игры: деньги и стопки, которые вы носите (фляги, ягоды, бомбы, ключи, подношения), здоровье и магия, потерянные с последнего отдыха, и время игры из файла .tunic (простые текстовые строки, правятся на месте). Проверено на публичных сохранениях
 
 Green hexagons
 = Зелёные шестиугольники

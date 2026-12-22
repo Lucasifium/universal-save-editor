@@ -30,11 +30,16 @@ pub fn open(data: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
     Some((head.as_bytes().to_vec(), json))
 }
 
-/// `original` is the JSON text the file held: when the edited JSON has the same data, the text
-/// is kept as it was (spacing and number formats), not written out again.
+/// The edited values written over the text the file held, spacing and number formats kept.
+fn edited(original: &[u8], json: &[u8]) -> Option<Vec<u8>> {
+    let v = serde_json::from_slice(json).ok()?;
+    crate::json_text::rewrite(std::str::from_utf8(original).ok()?, &v).map(String::into_bytes)
+}
+
+/// `original` is the JSON text the file held. What wasn't edited keeps its bytes.
 pub fn pack(head: &[u8], original: &[u8], json: &[u8]) -> Vec<u8> {
     let same = |a: &[u8], b: &[u8]| matches!((serde_json::from_slice::<serde_json::Value>(a), serde_json::from_slice::<serde_json::Value>(b)), (Ok(x), Ok(y)) if x == y);
-    let mut body = if same(original, json) { original.to_vec() } else { json.to_vec() };
+    let mut body = if same(original, json) { original.to_vec() } else { edited(original, json).unwrap_or_else(|| json.to_vec()) };
     body.push(0);
     let mut out = head.to_vec();
     out.extend_from_slice(STANDARD.encode(&body).as_bytes());
@@ -51,8 +56,11 @@ mod tests {
         let (head, json) = open(&file).unwrap();
         assert_eq!(head, b"0123456789abcdef");
         assert_eq!(pack(&head, &json, &json), file);
-        // Edited data written compactly still opens.
-        let edited = pack(&head, &json, br#"{"sword":2.0}"#);
-        assert_eq!(open(&edited).unwrap().1, br#"{"sword":2.0}"#);
+        // An edit keeps the spacing around it.
+        let changed = pack(&head, &json, br#"{"sword":2.0}"#);
+        assert_eq!(open(&changed).unwrap().1, br#"{ "sword": 2.0 }"#);
+        // Data that can't follow the old text is written as it is, and still opens.
+        let new = pack(&head, b"", br#"{"sword":2.0}"#);
+        assert_eq!(open(&new).unwrap().1, br#"{"sword":2.0}"#);
     }
 }

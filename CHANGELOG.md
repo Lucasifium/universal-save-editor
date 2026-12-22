@@ -84,6 +84,8 @@
 - Hades: set the rank of every weapon aspect, hidden ones included, and unlock the House Contractor's work.
 - Mortal Shell II: set weapon and tarstone levels, and see weapons, shells, tarstones and treasures under their names in the game.
 - Hades II: unlock weapons, aspects, tools, familiars, incantations, Arcana cards and keepsakes, and add resources you haven't found yet.
+- TUNIC: tick weapons, tools, cards, hero relics, golden trophies and manual pages, and set upgrade levels. Saves written on Windows now open on the game screen.
+- Hyper Light Drifter: new screen for gearbits, keys, guns and their upgrades, outfits, skills, modules and warp points.
 - CrossCode: every item by name in the auto save and each save slot, and change what Lea wears.
 - Dave the Diver: ingredients and materials by name, materials you can add, Max crafting materials, and your staff's levels and skills.
 - Schedule I: edit the items and cash you carry, storage racks, product prices, relationships and your dealers' cash.

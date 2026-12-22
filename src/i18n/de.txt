@@ -747,6 +747,117 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# src/game_ui/tunic.rs
+
+Effigies
+= Bildnisse
+
+Hero relic
+= Heldenrelikt
+
+Extra card slots
+= Zusätzliche Kartenplätze
+
+Manual pages
+= Handbuchseiten
+
+Pages {0} and {1}
+= Seiten {0} und {1}
+
+Golden trophies
+= Goldene Trophäen
+
+A level is what you get for an offering and money at a shrine. The hero relics come late in the story.
+= Eine Stufe bekommst du an einem Schrein für eine Opfergabe und Geld. Die Heldenrelikte kommen spät in der Geschichte.
+
+A .tunic file from AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. The game writes a new file at every rest, so edit the newest one. Close the game first.
+= Eine .tunic-Datei aus AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. Das Spiel schreibt bei jeder Rast eine neue Datei, bearbeite also die neueste. Schließe zuerst das Spiel.
+
+Game screen: money, flasks, berries, bombs, keys and offerings, every weapon and tool, the cards and how many you can wear, upgrade levels, hero relics, golden trophies and the pages of the manual
+= Spielbildschirm: Geld, Flaschen, Beeren, Bomben, Schlüssel und Opfergaben, alle Waffen und Werkzeuge, die Karten und wie viele du tragen kannst, Verbesserungsstufen, Heldenrelikte, goldene Trophäen und die Seiten des Handbuchs
+
+# src/games.rs
+
+Game screen: gearbits, keys, medkits, grenades and health, the guns you own, hold and have upgraded, every cloak, sword and companion, the skills from the shops, and the modules, monoliths and warp points of each area
+= Spielbildschirm: Gearbits, Schlüssel, Medikits, Granaten und Gesundheit, die Waffen, die du besitzt, trägst und verbessert hast, jeder Umhang, jedes Schwert und jeder Begleiter, die Fähigkeiten aus den Läden sowie die Module, Monolithen und Teleportpunkte jedes Gebiets
+
+# src/game_ui/hyper_light.rs
+
+Fuchsia
+= Fuchsia
+
+Blue-green
+= Blaugrün
+
+Ochre
+= Ocker
+
+North
+= Norden
+
+East
+= Osten
+
+South
+= Süden
+
+West
+= Westen
+
+Town
+= Stadt
+
+{0}, number {1}
+= {0}, Nummer {1}
+
+Pack
+= Gepäck
+
+Gearbits to spend
+= Verfügbare Gearbits
+
+Medkit places bought
+= Gekaufte Medikit-Plätze
+
+Grenade places bought
+= Gekaufte Granatenplätze
+
+First gun
+= Erste Waffe
+
+Second gun
+= Zweite Waffe
+
+Upgraded
+= Verbessert
+
+Companion
+= Begleiter
+
+Modules
+= Module
+
+The modules you have found in each area. They light up its pillar and open its module doors.
+= Die Module, die du in jedem Gebiet gefunden hast. Sie aktivieren dessen Säule und öffnen die Modultüren.
+
+Monoliths read
+= Gelesene Monolithen
+
+Warp points
+= Teleportpunkte
+
+Drifter
+= Drifter
+
+Medkits
+= Medikits
+
+Gun energy (%)
+= Waffenenergie (%)
+
+HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter. A save only loads on the PC that made it, and editing doesn't change that. Close the game first.
+= HyperLight_RecordOfTheDrifter_0.sav (und _1, _2, _3) aus %LOCALAPPDATA%\HyperLightDrifter. Ein Spielstand lädt nur auf dem PC, auf dem er entstanden ist, und das Bearbeiten ändert daran nichts. Schließe zuerst das Spiel.
+
 # src/game_ui/schedule1.rs
 
 # src/game_ui/dave.rs
@@ -32489,9 +32600,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
 = Öffnet sich als JSON: Gruppe, rekrutierte Stars, Gegenstände, Runen und Story-Flags, jeder Wert nach Namen. Die AES-Verschlüsselung des Spielstands wird entfernt und beim Speichern mit demselben Salt wieder angebracht
 
-Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists). Checked on a public save
-= Öffnet sich als JSON: der Hex-Header und die base64-Hülle werden entfernt und wieder angebracht, sodass jeder Wert mit Namen angezeigt wird (Gesundheits- und Spezial-Upgrades, Schlüssel, Tode, Spielzeit und die gepackten Raum-, Boss- und Gegenstandslisten). An einem öffentlichen Spielstand geprüft
-
 Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
 = Öffnet sich als JSON: Freischaltungen, Fortschritt und Werte, jeder Wert nach Namen. Die AES-Verschlüsselung des Spielstands wird entfernt und beim Speichern wieder angebracht
 
@@ -36458,9 +36566,6 @@ flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .ba
 = flags.sav aus AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> (die .bak-Dateien daneben sind die Sicherungen des Spiels). Dein Gold, Stufe, Erfahrung, Fertigkeitspunkte und Todeszähler; Gold, Stufe, Erfahrung und Fertigkeitspunkte werden an beiden Stellen geändert, an denen das Spiel sie speichert. Die Flags des Spiels (Türen, Gegenstände, Bosse) stehen im Baum. Spiel vorher schließen.
 
 # TUNIC
-A .tunic file from AppData\\LocalLow\\Andrew Shouldice\\Secret Legend\\SAVES. Your money and the stacks you carry, the health and magic lost since the last rest and the bloodstain. Every flag the game keeps (chests, doors, pages) stays in the Tree. Close the game first.
-= Eine .tunic-Datei aus AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. Dein Geld und die Stapel, die du trägst, die seit der letzten Rast verlorene Gesundheit und Magie und der Blutfleck. Alle Flags des Spiels (Truhen, Türen, Seiten) stehen im Baum. Spiel vorher schließen.
-
 Antidotes
 = Gegengifte
 
@@ -36493,9 +36598,6 @@ Flask shards
 
 Fox
 = Fuchs
-
-Game screen: money and the stacks you carry (flasks, berries, bombs, keys, offerings), the health and magic lost since the last rest and the play time from a .tunic file (plain text lines, edited in place). Checked on public saves
-= Spielbildschirm: Geld und die Stapel, die du trägst (Flaschen, Beeren, Bomben, Schlüssel, Opfergaben), seit der letzten Rast verlorene Gesundheit und Magie sowie die Spielzeit aus einer .tunic-Datei (reine Textzeilen, direkt bearbeitet). An öffentlichen Spielständen geprüft
 
 Green hexagons
 = Grüne Sechsecke
