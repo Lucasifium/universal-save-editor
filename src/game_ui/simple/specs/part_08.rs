@@ -402,6 +402,53 @@ pub(super) const ACNH_ISLAND: Spec = Spec {
     ],
 };
 
+pub(super) const FE9: Spec = Spec {
+    name: "Fire Emblem: Path of Radiance",
+    tab: "Army",
+    accent: (70, 110, 90),
+    kind: Some(crate::fmt::fe9::KIND),
+    markers: &[],
+    subtitle: "A .gci file from Dolphin or a memory card. Funds, bonus experience, characters, equipment and the convoy of each slot.",
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[
+        Table { title: "Save slots", path: "/Slots", name: &[], only: &[], names: &[], cols: &[("Chapter", "/Chapter"), ("Difficulty", "/Difficulty"), ("Funds", "/Funds"), ("Bonus experience", "/Bonus experience"), ("Fixed level-ups", "/Fixed level-ups")] },
+        Table { title: "Characters", path: "/Characters", name: &[], only: &[], names: &[], cols: &[("Class", "/Class"), ("Status", "/Status"), ("Level", "/Level"), ("Experience", "/Experience"), ("Battles", "/Battles"), ("Wins", "/Wins")] },
+        Table { title: "Stat gains", path: "/Stat gains", name: &[], only: &[], names: &[], cols: &[("HP", "/HP"), ("Strength", "/Strength"), ("Magic", "/Magic"), ("Skill", "/Skill"), ("Speed", "/Speed"), ("Luck", "/Luck"), ("Defense", "/Defense"), ("Resistance", "/Resistance"), ("Constitution", "/Constitution"), ("Movement", "/Movement")] },
+        Table { title: "Weapon experience", path: "/Weapon experience", name: &[], only: &[], names: &[], cols: &[("Sword", "/Sword"), ("Lance", "/Lance"), ("Axe", "/Axe"), ("Bow", "/Bow"), ("Fire", "/Fire"), ("Thunder", "/Thunder"), ("Wind", "/Wind"), ("Staff", "/Staff")] },
+        Table { title: "Equipment", path: "/Equipment", name: &[], only: &[], names: &[], cols: &[("Weapon 1", "/Weapon 1"), ("Weapon 1 uses", "/Weapon 1 uses"), ("Weapon 2", "/Weapon 2"), ("Weapon 2 uses", "/Weapon 2 uses"), ("Weapon 3", "/Weapon 3"), ("Weapon 3 uses", "/Weapon 3 uses"), ("Weapon 4", "/Weapon 4"), ("Weapon 4 uses", "/Weapon 4 uses"), ("Item 1", "/Item 1"), ("Item 1 uses", "/Item 1 uses"), ("Item 2", "/Item 2"), ("Item 2 uses", "/Item 2 uses"), ("Item 3", "/Item 3"), ("Item 3 uses", "/Item 3 uses"), ("Item 4", "/Item 4"), ("Item 4 uses", "/Item 4 uses")] },
+        Table { title: "Convoy", path: "/Convoy", name: &[], only: &[], names: &[], cols: &[("Item", "/Item"), ("Uses", "/Uses")] },
+    ],
+};
+
+pub(super) const P3_PS2: Spec = Spec {
+    name: "Persona 3 (PlayStation 2)",
+    tab: "Protagonist",
+    accent: (40, 90, 170),
+    kind: Some(crate::fmt::p3ps2::KIND),
+    markers: &[],
+    subtitle: "Persona 3 and Persona 3 FES from a PlayStation 2 memory card. The Journey and The Answer both open.",
+    tiles: &[("Yen", "/Protagonist/Yen"), ("Level", "/Protagonist/Level")],
+    sections: &[
+        Section { title: "Protagonist", rows: &[("Name", "/Protagonist/Name"), ("Story", "/Protagonist/Story"), ("Difficulty", "/Protagonist/Difficulty"), ("Experience", "/Protagonist/Experience"), ("HP", "/Protagonist/HP"), ("SP", "/Protagonist/SP")] },
+        Section { title: "Social stats", rows: &[("Academics", "/Protagonist/Academics"), ("Charm", "/Protagonist/Charm"), ("Courage", "/Protagonist/Courage")] },
+    ],
+    lists: &[
+        List { title: "Items", path: "/Items", shape: Shape::Map, names: &[], max: None },
+        List { title: "Quest items", path: "/Quest items", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[
+        Table { title: "Party", path: "/Party", name: &[], only: &[], names: &[], cols: &[("Persona", "/Persona"), ("Level", "/Level"), ("Experience", "/Experience"), ("HP", "/HP"), ("SP", "/SP"), ("Strength", "/Strength"), ("Magic", "/Magic"), ("Endurance", "/Endurance"), ("Agility", "/Agility"), ("Luck", "/Luck")] },
+        Table { title: "Party skills", path: "/Party skills", name: &[], only: &[], names: &[], cols: &[("Skill 1", "/Skill 1"), ("Skill 2", "/Skill 2"), ("Skill 3", "/Skill 3"), ("Skill 4", "/Skill 4"), ("Skill 5", "/Skill 5"), ("Skill 6", "/Skill 6"), ("Skill 7", "/Skill 7"), ("Skill 8", "/Skill 8")] },
+        Table { title: "Party equipment", path: "/Party equipment", name: &[], only: &[], names: &[], cols: &[("Weapon", "/Weapon"), ("Weapon effect", "/Weapon effect"), ("Body", "/Body"), ("Body effect", "/Body effect"), ("Feet", "/Feet"), ("Feet effect", "/Feet effect"), ("Accessory", "/Accessory"), ("Accessory effect", "/Accessory effect")] },
+        Table { title: "Personas", path: "/Personas", name: &[], only: &[], names: &[], cols: &[("Persona", "/Persona"), ("Level", "/Level"), ("Experience", "/Experience"), ("Strength", "/Strength"), ("Magic", "/Magic"), ("Endurance", "/Endurance"), ("Agility", "/Agility"), ("Luck", "/Luck")] },
+        Table { title: "Persona skills", path: "/Persona skills", name: &[], only: &[], names: &[], cols: &[("Skill 1", "/Skill 1"), ("Skill 2", "/Skill 2"), ("Skill 3", "/Skill 3"), ("Skill 4", "/Skill 4"), ("Skill 5", "/Skill 5"), ("Skill 6", "/Skill 6"), ("Skill 7", "/Skill 7"), ("Skill 8", "/Skill 8")] },
+        Table { title: "Equipment", path: "/Equipment", name: &[], only: &[], names: &[], cols: &[("Item", "/Item"), ("Effect", "/Effect")] },
+        Table { title: "Social Links", path: "/Social Links", name: &[], only: &[], names: &[], cols: &[("Rank", "/Rank"), ("Reversed", "/Reversed"), ("Broken", "/Broken")] },
+    ],
+};
+
 pub(super) const FE_ENGAGE: Spec = Spec {
     name: "Fire Emblem Engage",
     tab: "Army",

@@ -39749,21 +39749,6 @@ Game screen: the newest save's coins and points, the unlocked COs and the unlock
 Strength / Magic
 = 힘 / 마력
 
-Slot 1 units
-= 슬롯 1: 유닛
-
-Slot 2 units
-= 슬롯 2: 유닛
-
-Slot 3 units
-= 슬롯 3: 유닛
-
-A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
-= GBA 에뮬레이터의 .sav 세이브입니다. 사용 중인 슬롯마다 자금과 각 유닛의 레벨, 경험치, 최대 HP, 능력치를 다룹니다. 중단 저장은 유닛의 사본을 따로 가지므로, 변경을 보려면 챕터를 다시 시작하세요.
-
-Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save
-= 게임 화면: 사용 중인 슬롯마다 자금과 각 유닛의 레벨, 경험치, 최대 HP, 힘 / 마력, 기술, 속도, 행운, 수비, 마방. 슬롯의 체크가 다시 계산됩니다. 공개 세이브로 확인했습니다
-
 # Kingdom Hearts Chain of Memories
 Riku 1
 = Riku 1
@@ -41221,9 +41206,6 @@ Opens camaraderie for every soldier shown as "?" in the game's Camaraderie list.
 
 e.g. fire
 = 예: fire
-
-Items, weapons, armor and accessories you already carry, up to 99 of each.
-= 이미 가지고 있는 아이템, 무기, 방어구, 액세서리이며 각각 최대 99개입니다.
 
 Materia
 = 마테리아
@@ -46921,3 +46903,141 @@ the collection's save file (about 1.6 MB)
 
 the collection's save file (about 4.6 MB)
 = 컬렉션의 저장 파일 (약 4.6 MB)
+
+A .gci file from Dolphin or a memory card. Funds, bonus experience, characters, equipment and the convoy of each slot.
+= Dolphin 또는 메모리 카드의 .gci 파일. 각 슬롯의 자금, 보너스 경험치, 캐릭터, 장비, 수송대.
+
+An emulator's .sav file. Funds, characters, equipment and Merlinus's stock of each slot in use.
+= 에뮬레이터의 .sav 파일. 사용 중인 각 슬롯의 자금, 캐릭터, 장비, 메를리누스의 보관품.
+
+Merlinus's stock
+= 메를리누스의 보관품
+
+Accessory effect
+= 액세서리 효과
+
+Body effect
+= 몸통 효과
+
+Feet effect
+= 발 효과
+
+Weapon effect
+= 무기 효과
+
+Effect
+= 효과
+
+Chocobos
+= 초코보
+
+Color
+= 색
+
+Fixed level-ups
+= 고정 성장
+
+GP
+= GP
+
+Limit breaks
+= 리미트 브레이크
+
+Max speed
+= 최고 속도
+
+Max sprint speed
+= 최고 질주 속도
+
+Sprint speed
+= 질주 속도
+
+Stable {0}
+= 우리 {0}
+
+Party equipment
+= 동료 장비
+
+Party skills
+= 동료 스킬
+
+Persona 3 and Persona 3 FES from a PlayStation 2 memory card. The Journey and The Answer both open.
+= PlayStation 2 메모리 카드의 페르소나 3와 페르소나 3 FES. The Journey와 The Answer 모두 열립니다.
+
+Persona skills
+= 페르소나 스킬
+
+Reversed
+= 리버스
+
+Stat gains
+= 능력치 성장
+
+This file has a suspended chapter, which keeps its own copy. Start the chapter again to see what you changed.
+= 이 파일에는 중단된 장이 있으며 별도의 사본을 보관합니다. 변경 사항을 보려면 장을 다시 시작하세요.
+
+Up to 99 of each. Give something a count to put it in the bag.
+= 각각 99개까지. 개수를 입력하면 가방에 들어갑니다.
+
+Weapon experience
+= 무기 경험치
+
+Game screen: for each used slot the funds, bonus experience, every character's level, stat gains, weapon experience and equipment, and the convoy
+= 게임 화면: 사용 중인 각 슬롯의 자금, 보너스 경험치, 각 캐릭터의 레벨, 능력치 성장, 무기 경험치, 장비, 수송대
+
+Game screen: for each used slot the funds, every unit's level, experience, stats, weapon experience and equipment, and Merlinus's stock
+= 게임 화면: 사용 중인 각 슬롯의 자금, 각 유닛의 레벨, 경험치, 능력치, 무기 경험치, 장비, 메를리누스의 보관품
+
+Game screen: gil, GP and play time, every character's level, stats, equipment, materia and limit breaks, items, materia and the chocobo stables
+= 게임 화면: 길, GP, 플레이 시간, 각 캐릭터의 레벨, 능력치, 장비, 마테리아, 리미트 브레이크, 아이템, 마테리아, 초코보 우리
+
+Game screen: gil, records, every item by name, and each character's level, experience, HP, MP, stats and ability AP
+= 게임 화면: 길, 기록, 이름이 표시된 모든 아이템, 각 캐릭터의 레벨, 경험치, HP, MP, 능력치, 어빌리티 AP
+
+Game screen: yen, level, social stats, Social Links, the party, Personas with their skills, items and equipment; Persona 3 FES and The Answer too
+= 게임 화면: 엔, 레벨, 인간 파라미터, 커뮤, 동료, 페르소나와 스킬, 아이템, 장비. 페르소나 3 FES와 The Answer도 지원
+
+Weapon 1
+= 무기 1
+
+Weapon 2
+= 무기 2
+
+Weapon 3
+= 무기 3
+
+Weapon 4
+= 무기 4
+
+Weapon 1 uses
+= 무기 1 사용 횟수
+
+Weapon 2 uses
+= 무기 2 사용 횟수
+
+Weapon 3 uses
+= 무기 3 사용 횟수
+
+Weapon 4 uses
+= 무기 4 사용 횟수
+
+Item 1 uses
+= 아이템 1 사용 횟수
+
+Item 2 uses
+= 아이템 2 사용 횟수
+
+Item 3 uses
+= 아이템 3 사용 횟수
+
+Item 4 uses
+= 아이템 4 사용 횟수
+
+Item 5 uses
+= 아이템 5 사용 횟수
+
+Anima
+= 이
+
+Main character
+= 주인공

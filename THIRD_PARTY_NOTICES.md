@@ -240,6 +240,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [MDSaveEditor (Metroid Dread save layout and ability names)](https://github.com/KhaosVoid/MDSaveEditor) | KhaosVoid | BSD-3-Clause |
 | [Kirby Forgotten Land Save Editor (Kirby and the Forgotten Land value names)](https://github.com/Yeet2121/kirby-forgotten-land-sw1-2-save-editor) | Yeet2121 | free for any use |
 | [game-tools-collection (Fire Emblem: The Blazing Blade save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (Fire Emblem: Path of Radiance save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (Final Fantasy VII and Final Fantasy IX PlayStation save layouts)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (Persona 3 and Persona 3 FES save layouts and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Advance Wars save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Castlevania: Circle of the Moon, Harmony of Dissonance, Aria of Sorrow, Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia save layouts, names and sums; the Castlevania collections)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Paper Mario: The Thousand-Year Door save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
@@ -409,6 +412,9 @@ Copyright notices of the projects above whose code or tables were used:
 - MDSaveEditor (Metroid Dread save layout and ability names): Copyright (c) 2021, Zach "KhaosVoid" Tommey. Licensed under BSD-3-Clause.
 - Kirby Forgotten Land Save Editor (Kirby and the Forgotten Land value names): Copyright (c) Yeet2121. Free for any use.
 - game-tools-collection (Fire Emblem: The Blazing Blade save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (Fire Emblem: Path of Radiance save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (Final Fantasy VII and Final Fantasy IX PlayStation save layouts): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (Persona 3 and Persona 3 FES save layouts and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Advance Wars save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Castlevania: Circle of the Moon, Harmony of Dissonance, Aria of Sorrow, Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia save layouts, names and sums; the Castlevania collections): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Paper Mario: The Thousand-Year Door save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.

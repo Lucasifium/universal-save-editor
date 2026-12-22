@@ -39694,21 +39694,6 @@ Game screen: the newest save's coins and points, the unlocked COs and the unlock
 Strength / Magic
 = 力／魔力
 
-Slot 1 units
-= スロット 1：ユニット
-
-Slot 2 units
-= スロット 2：ユニット
-
-Slot 3 units
-= スロット 3：ユニット
-
-A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
-= GBAエミュレーターの .sav セーブ。使用中のスロットごとに、資金と各ユニットのレベル、経験値、最大HP、能力値。中断セーブにはユニットの別コピーがあるため、変更を反映するにはチャプターをやり直してください。
-
-Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save
-= ゲーム画面：使用中のスロットごとに、資金と各ユニットのレベル、経験値、最大HP、力／魔力、技、速さ、幸運、守備、魔防。スロットのチェックサムは計算し直されます。公開セーブで確認済み
-
 # Kingdom Hearts Chain of Memories
 Riku 1
 = Riku 1
@@ -41206,9 +41191,6 @@ Opens camaraderie for every soldier shown as "?" in the game's Camaraderie list.
 
 e.g. fire
 = 例: fire
-
-Items, weapons, armor and accessories you already carry, up to 99 of each.
-= すでに持っているアイテム、武器、防具、アクセサリ（各 99 個まで）。
 
 Materia
 = マテリア
@@ -46906,3 +46888,141 @@ the collection's save file (about 1.6 MB)
 
 the collection's save file (about 4.6 MB)
 = コレクションのセーブファイル（約4.6 MB）
+
+A .gci file from Dolphin or a memory card. Funds, bonus experience, characters, equipment and the convoy of each slot.
+= Dolphinまたはメモリーカードの.gciファイル。各スロットの資金、ボーナス経験値、キャラクター、装備、輸送隊。
+
+An emulator's .sav file. Funds, characters, equipment and Merlinus's stock of each slot in use.
+= エミュレーターの.savファイル。使用中の各スロットの資金、キャラクター、装備、マリナスの預かり品。
+
+Merlinus's stock
+= マリナスの預かり品
+
+Accessory effect
+= アクセサリーの効果
+
+Body effect
+= 胴体の効果
+
+Feet effect
+= 足の効果
+
+Weapon effect
+= 武器の効果
+
+Effect
+= 効果
+
+Chocobos
+= チョコボ
+
+Color
+= 色
+
+Fixed level-ups
+= 成長固定
+
+GP
+= GP
+
+Limit breaks
+= リミット技
+
+Max speed
+= 最高速度
+
+Max sprint speed
+= 最高ダッシュ速度
+
+Sprint speed
+= ダッシュ速度
+
+Stable {0}
+= 小屋{0}
+
+Party equipment
+= 仲間の装備
+
+Party skills
+= 仲間のスキル
+
+Persona 3 and Persona 3 FES from a PlayStation 2 memory card. The Journey and The Answer both open.
+= PlayStation 2のメモリーカードのペルソナ3とペルソナ3フェス。Episode YourselfもEpisode Aegisも開けます。
+
+Persona skills
+= ペルソナのスキル
+
+Reversed
+= リバース
+
+Stat gains
+= 能力の成長
+
+This file has a suspended chapter, which keeps its own copy. Start the chapter again to see what you changed.
+= このファイルには中断中の章があり、その章は別の写しを持っています。変更を反映するには章を最初からやり直してください。
+
+Up to 99 of each. Give something a count to put it in the bag.
+= それぞれ99個まで。個数を入れると持ち物に加わります。
+
+Weapon experience
+= 武器経験値
+
+Game screen: for each used slot the funds, bonus experience, every character's level, stat gains, weapon experience and equipment, and the convoy
+= ゲーム画面：使用中の各スロットの資金、ボーナス経験値、各キャラクターのレベル、能力の成長、武器経験値、装備、輸送隊
+
+Game screen: for each used slot the funds, every unit's level, experience, stats, weapon experience and equipment, and Merlinus's stock
+= ゲーム画面：使用中の各スロットの資金、各ユニットのレベル、経験値、能力値、武器経験値、装備、マリナスの預かり品
+
+Game screen: gil, GP and play time, every character's level, stats, equipment, materia and limit breaks, items, materia and the chocobo stables
+= ゲーム画面：ギル、GP、プレイ時間、各キャラクターのレベル、能力値、装備、マテリア、リミット技、アイテム、マテリア、チョコボ小屋
+
+Game screen: gil, records, every item by name, and each character's level, experience, HP, MP, stats and ability AP
+= ゲーム画面：ギル、記録、名前付きの全アイテム、各キャラクターのレベル、経験値、HP、MP、能力値、アビリティのAP
+
+Game screen: yen, level, social stats, Social Links, the party, Personas with their skills, items and equipment; Persona 3 FES and The Answer too
+= ゲーム画面：所持金、レベル、人間パラメータ、コミュ、仲間、ペルソナとスキル、アイテム、装備。ペルソナ3フェスとEpisode Aegisにも対応
+
+Weapon 1
+= 武器1
+
+Weapon 2
+= 武器2
+
+Weapon 3
+= 武器3
+
+Weapon 4
+= 武器4
+
+Weapon 1 uses
+= 武器1の使用回数
+
+Weapon 2 uses
+= 武器2の使用回数
+
+Weapon 3 uses
+= 武器3の使用回数
+
+Weapon 4 uses
+= 武器4の使用回数
+
+Item 1 uses
+= アイテム1の使用回数
+
+Item 2 uses
+= アイテム2の使用回数
+
+Item 3 uses
+= アイテム3の使用回数
+
+Item 4 uses
+= アイテム4の使用回数
+
+Item 5 uses
+= アイテム5の使用回数
+
+Anima
+= 理
+
+Main character
+= 主人公

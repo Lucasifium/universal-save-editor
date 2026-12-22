@@ -39748,21 +39748,6 @@ Game screen: the newest save's coins and points, the unlocked COs and the unlock
 Strength / Magic
 = Força / Magia
 
-Slot 1 units
-= Slot 1: Unidades
-
-Slot 2 units
-= Slot 2: Unidades
-
-Slot 3 units
-= Slot 3: Unidades
-
-A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
-= Um save .sav de um emulador de GBA. Para cada slot usado: os fundos e o nível, a experiência, o HP máximo e os atributos de cada unidade. Um capítulo suspenso guarda a própria cópia das unidades: reinicie o capítulo para ver as mudanças.
-
-Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save
-= Tela do jogo: para cada slot usado, os fundos e o nível, a experiência, o HP máximo, a força / magia, a habilidade, a velocidade, a sorte, a defesa e a resistência de cada unidade; a soma de verificação do slot é recalculada. Verificado em um save público
-
 # Kingdom Hearts Chain of Memories
 Riku 1
 = Riku 1
@@ -41220,9 +41205,6 @@ Opens camaraderie for every soldier shown as "?" in the game's Camaraderie list.
 
 e.g. fire
 = ex.: fire
-
-Items, weapons, armor and accessories you already carry, up to 99 of each.
-= Itens, armas, armaduras e acessórios que você já carrega, até 99 de cada.
 
 Materia
 = Matéria
@@ -46762,3 +46744,141 @@ the collection's save file (about 1.6 MB)
 
 the collection's save file (about 4.6 MB)
 = o arquivo de save da coleção (cerca de 4,6 MB)
+
+A .gci file from Dolphin or a memory card. Funds, bonus experience, characters, equipment and the convoy of each slot.
+= Um arquivo .gci do Dolphin ou de um cartão de memória. Fundos, experiência bônus, personagens, equipamento e comboio de cada slot.
+
+An emulator's .sav file. Funds, characters, equipment and Merlinus's stock of each slot in use.
+= Um arquivo .sav de emulador. Fundos, personagens, equipamento e estoque do Merlinus de cada slot em uso.
+
+Merlinus's stock
+= Estoque do Merlinus
+
+Accessory effect
+= Efeito do acessório
+
+Body effect
+= Efeito do corpo
+
+Feet effect
+= Efeito dos pés
+
+Weapon effect
+= Efeito da arma
+
+Effect
+= Efeito
+
+Chocobos
+= Chocobos
+
+Color
+= Cor
+
+Fixed level-ups
+= Subidas de nível fixas
+
+GP
+= GP
+
+Limit breaks
+= Limites
+
+Max speed
+= Velocidade máxima
+
+Max sprint speed
+= Velocidade máxima de arrancada
+
+Sprint speed
+= Velocidade de arrancada
+
+Stable {0}
+= Estábulo {0}
+
+Party equipment
+= Equipamento do grupo
+
+Party skills
+= Habilidades do grupo
+
+Persona 3 and Persona 3 FES from a PlayStation 2 memory card. The Journey and The Answer both open.
+= Persona 3 e Persona 3 FES de um cartão de memória do PlayStation 2. The Journey e The Answer abrem.
+
+Persona skills
+= Habilidades das Personas
+
+Reversed
+= Invertido
+
+Stat gains
+= Ganhos de atributos
+
+This file has a suspended chapter, which keeps its own copy. Start the chapter again to see what you changed.
+= Este arquivo tem um capítulo suspenso, que guarda a própria cópia. Recomece o capítulo para ver o que mudou.
+
+Up to 99 of each. Give something a count to put it in the bag.
+= Até 99 de cada. Dê uma quantidade a algo para colocá-lo na bolsa.
+
+Weapon experience
+= Experiência com armas
+
+Game screen: for each used slot the funds, bonus experience, every character's level, stat gains, weapon experience and equipment, and the convoy
+= Tela do jogo: para cada slot em uso, os fundos, a experiência bônus, o nível, os ganhos de atributos, a experiência com armas e o equipamento de cada personagem, e o comboio
+
+Game screen: for each used slot the funds, every unit's level, experience, stats, weapon experience and equipment, and Merlinus's stock
+= Tela do jogo: para cada slot em uso, os fundos, o nível, a experiência, os atributos, a experiência com armas e o equipamento de cada unidade, e o estoque do Merlinus
+
+Game screen: gil, GP and play time, every character's level, stats, equipment, materia and limit breaks, items, materia and the chocobo stables
+= Tela do jogo: gil, GP e tempo de jogo, o nível, os atributos, o equipamento, as matérias e os limites de cada personagem, itens, matérias e os estábulos de chocobos
+
+Game screen: gil, records, every item by name, and each character's level, experience, HP, MP, stats and ability AP
+= Tela do jogo: gil, recordes, todos os itens pelo nome, e o nível, a experiência, o HP, o MP, os atributos e o AP de habilidades de cada personagem
+
+Game screen: yen, level, social stats, Social Links, the party, Personas with their skills, items and equipment; Persona 3 FES and The Answer too
+= Tela do jogo: ienes, nível, atributos sociais, Social Links, o grupo, as Personas com suas habilidades, itens e equipamento; Persona 3 FES e The Answer também
+
+Weapon 1
+= Arma 1
+
+Weapon 2
+= Arma 2
+
+Weapon 3
+= Arma 3
+
+Weapon 4
+= Arma 4
+
+Weapon 1 uses
+= Usos da arma 1
+
+Weapon 2 uses
+= Usos da arma 2
+
+Weapon 3 uses
+= Usos da arma 3
+
+Weapon 4 uses
+= Usos da arma 4
+
+Item 1 uses
+= Usos do item 1
+
+Item 2 uses
+= Usos do item 2
+
+Item 3 uses
+= Usos do item 3
+
+Item 4 uses
+= Usos do item 4
+
+Item 5 uses
+= Usos do item 5
+
+Anima
+= Anima
+
+Main character
+= Personagem principal

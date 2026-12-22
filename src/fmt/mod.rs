@@ -254,6 +254,7 @@ pub mod tunic;
 pub mod xenonauts;
 pub mod khcom;
 pub mod fe7;
+pub mod fe9;
 pub mod advancewars;
 pub mod castlevania;
 pub mod ttyd;
@@ -320,6 +321,7 @@ mod p5s;
 mod p5s_tables;
 pub mod ao;
 pub mod p3p;
+pub mod p3ps2;
 mod p3p_tables;
 pub mod ffx2;
 pub mod ffx2_tables;
@@ -1121,6 +1123,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if fe9::looks(d) {
+        if let Ok(t) = fe9::parse(d) {
+            return Some(t);
+        }
+    }
     if ttyd::looks(d) {
         if let Ok(t) = ttyd::parse(d) {
             return Some(t);
@@ -1767,6 +1774,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if p3ps2::looks(d) {
+        if let Ok(t) = p3ps2::parse(d) {
+            return Some(t);
+        }
+    }
     if p3p::looks(d) {
         if let Ok(t) = p3p::parse(d) {
             return Some(t);
@@ -1797,6 +1809,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if ff9::looks_ps(d) {
+        if let Ok(t) = ff9::parse_ps(d) {
+            return Some(t);
+        }
+    }
     if ff9::looks(d) {
         if let Ok(t) = ff9::parse(d) {
             return Some(t);
@@ -1807,7 +1824,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if ff7::looks(d) {
+    if ff7::looks(d) || ff7::looks_ps(d) {
         if let Ok(t) = ff7::parse(d) {
             return Some(t);
         }

@@ -39741,21 +39741,6 @@ Game screen: the newest save's coins and points, the unlocked COs and the unlock
 Strength / Magic
 = 力量／魔力
 
-Slot 1 units
-= 存檔位 1：單位
-
-Slot 2 units
-= 存檔位 2：單位
-
-Slot 3 units
-= 存檔位 3：單位
-
-A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
-= GBA 模擬器的 .sav 存檔。每個已用存檔位：資金，以及每個單位的等級、經驗、最大 HP 與屬性。中斷存檔帶有單位的獨立副本，要看到修改請重新開始該章節。
-
-Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save
-= 遊戲畫面：每個已用存檔位的資金，以及每個單位的等級、經驗、最大 HP、力量／魔力、技巧、速度、幸運、防禦與魔防；存檔位的校驗和會重新計算。已在公開存檔上檢查
-
 # Kingdom Hearts Chain of Memories
 Riku 1
 = Riku 1
@@ -41213,9 +41198,6 @@ Opens camaraderie for every soldier shown as "?" in the game's Camaraderie list.
 
 e.g. fire
 = 例如 fire
-
-Items, weapons, armor and accessories you already carry, up to 99 of each.
-= 已經攜帶的道具、武器、防具和飾品，每種最多 99 個。
 
 Materia
 = 魔石
@@ -46755,3 +46737,141 @@ the collection's save file (about 1.6 MB)
 
 the collection's save file (about 4.6 MB)
 = 合集的存檔檔案（約 4.6 MB）
+
+A .gci file from Dolphin or a memory card. Funds, bonus experience, characters, equipment and the convoy of each slot.
+= 來自 Dolphin 或記憶卡的 .gci 檔案。每個存檔位的資金、獎勵經驗、角色、裝備和運輸隊。
+
+An emulator's .sav file. Funds, characters, equipment and Merlinus's stock of each slot in use.
+= 模擬器的 .sav 檔案。每個已用存檔位的資金、角色、裝備和梅利努斯的存貨。
+
+Merlinus's stock
+= 梅利努斯的存貨
+
+Accessory effect
+= 飾品效果
+
+Body effect
+= 身體效果
+
+Feet effect
+= 腳部效果
+
+Weapon effect
+= 武器效果
+
+Effect
+= 效果
+
+Chocobos
+= 陸行鳥
+
+Color
+= 顏色
+
+Fixed level-ups
+= 固定成長
+
+GP
+= GP
+
+Limit breaks
+= 極限技
+
+Max speed
+= 最大速度
+
+Max sprint speed
+= 最大衝刺速度
+
+Sprint speed
+= 衝刺速度
+
+Stable {0}
+= 廄舍 {0}
+
+Party equipment
+= 隊伍裝備
+
+Party skills
+= 隊伍技能
+
+Persona 3 and Persona 3 FES from a PlayStation 2 memory card. The Journey and The Answer both open.
+= 來自 PlayStation 2 記憶卡的女神異聞錄3 和女神異聞錄3 FES。The Journey 和 The Answer 都能開啟。
+
+Persona skills
+= 人格面具技能
+
+Reversed
+= 逆轉
+
+Stat gains
+= 屬性成長
+
+This file has a suspended chapter, which keeps its own copy. Start the chapter again to see what you changed.
+= 此檔案有一個中斷的章節，它保留著自己的副本。重新開始該章節即可看到變更。
+
+Up to 99 of each. Give something a count to put it in the bag.
+= 每種最多 99 個。填寫數量即可放入背包。
+
+Weapon experience
+= 武器經驗
+
+Game screen: for each used slot the funds, bonus experience, every character's level, stat gains, weapon experience and equipment, and the convoy
+= 遊戲介面：每個已用存檔位的資金、獎勵經驗，每個角色的等級、屬性成長、武器經驗和裝備，以及運輸隊
+
+Game screen: for each used slot the funds, every unit's level, experience, stats, weapon experience and equipment, and Merlinus's stock
+= 遊戲介面：每個已用存檔位的資金，每個單位的等級、經驗、屬性、武器經驗和裝備，以及梅利努斯的存貨
+
+Game screen: gil, GP and play time, every character's level, stats, equipment, materia and limit breaks, items, materia and the chocobo stables
+= 遊戲介面：金幣、GP 和遊戲時間，每個角色的等級、屬性、裝備、魔晶石和極限技，物品、魔晶石和陸行鳥廄舍
+
+Game screen: gil, records, every item by name, and each character's level, experience, HP, MP, stats and ability AP
+= 遊戲介面：金幣、紀錄、按名稱列出的所有物品，以及每個角色的等級、經驗、HP、MP、屬性和能力 AP
+
+Game screen: yen, level, social stats, Social Links, the party, Personas with their skills, items and equipment; Persona 3 FES and The Answer too
+= 遊戲介面：日圓、等級、人格數值、社群、隊伍、人格面具及其技能、物品和裝備，也支援女神異聞錄3 FES 和 The Answer
+
+Weapon 1
+= 武器 1
+
+Weapon 2
+= 武器 2
+
+Weapon 3
+= 武器 3
+
+Weapon 4
+= 武器 4
+
+Weapon 1 uses
+= 武器 1 使用次數
+
+Weapon 2 uses
+= 武器 2 使用次數
+
+Weapon 3 uses
+= 武器 3 使用次數
+
+Weapon 4 uses
+= 武器 4 使用次數
+
+Item 1 uses
+= 物品 1 使用次數
+
+Item 2 uses
+= 物品 2 使用次數
+
+Item 3 uses
+= 物品 3 使用次數
+
+Item 4 uses
+= 物品 4 使用次數
+
+Item 5 uses
+= 物品 5 使用次數
+
+Anima
+= 理
+
+Main character
+= 主角

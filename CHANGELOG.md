@@ -261,6 +261,12 @@
 - Car Mechanic Simulator 2015: new screen for money, experience and totals.
 - POSTAL Redux: new screen for health and ammo.
 - The Dark Occult: new screen for talismans, voodoo dolls and crow eyes.
+- Final Fantasy VII: add items to the bag, learn limit breaks, and edit GP and your chocobos. PlayStation saves open too.
+- Final Fantasy IX: PlayStation saves from every region now open and can be edited like the Steam ones.
+- Final Fantasy X: saves from the first Japanese PlayStation 2 release open.
+- Persona 3 and Persona 3 FES (PlayStation 2): new screen for yen, levels, the party, Personas and their skills, items, equipment and Social Links.
+- Fire Emblem: Path of Radiance: new screen for funds, characters, stat gains, weapon experience, equipment and the convoy.
+- Fire Emblem: The Blazing Blade: edit weapon experience, equipment and Merlinus's stock.
 
 ## 0.9.15
 

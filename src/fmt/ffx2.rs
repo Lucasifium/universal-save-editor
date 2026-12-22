@@ -174,11 +174,25 @@ fn ffx_sum(d: &[u8]) -> u16 {
 pub fn looks_ffx(d: &[u8]) -> bool {
     (ffx::CRC_AT + 4..=ffx::LEN).contains(&d.len()) && {
         let s = u16::from_le_bytes([d[ffx::CRC_AT], d[ffx::CRC_AT + 1]]);
-        s == ffx_sum(d) && d[0x1A..0x1C] == s.to_le_bytes()
+        s == ffx_sum(d) && d[0x1A..0x1C] == s.to_le_bytes() || first_release(d)
     }
 }
 
+/// The first Japanese release leaves both sums at 0. Its load screen still repeats the gil.
+fn first_release(d: &[u8]) -> bool {
+    let zero = |at: usize, n: usize| d[at..at + n].iter().all(|&b| b == 0);
+    d.len() == ffx::CRC_AT + 4
+        && d.starts_with(&[1, 0, 0, 0])
+        && d[7..12] == [0xFF; 5]
+        && zero(ffx::CRC_AT, 4)
+        && zero(0x1A, 2)
+        && d[0x14..0x18] == d[ffx::GIL..ffx::GIL + 4]
+}
+
 fn fix_ffx(out: &mut Vec<u8>) {
+    if first_release(out) {
+        return;
+    }
     let s = ffx_sum(out).to_le_bytes();
     out[ffx::CRC_AT..ffx::CRC_AT + 2].copy_from_slice(&s);
     out[0x1A..0x1C].copy_from_slice(&s);
@@ -511,5 +525,21 @@ mod tests {
         assert_eq!(out.len(), d.len());
         d[ffx::GIL] ^= 1;
         assert!(!looks_ffx(&d), "a changed byte breaks the check");
+    }
+
+    #[test]
+    fn the_first_japanese_release_keeps_empty_sums() {
+        let mut d = vec![0u8; ffx::CRC_AT + 4];
+        d[0] = 1;
+        d[7..12].fill(0xFF);
+        for at in [0x14, ffx::GIL] {
+            d[at..at + 4].copy_from_slice(&300u32.to_le_bytes());
+        }
+        assert!(looks_ffx(&d));
+        let mut doc = parse_ffx(&d).unwrap();
+        doc.set("/Party/Gil", 99.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(looks_ffx(&out));
+        assert_eq!((&out[0x1A..0x1C], &out[ffx::CRC_AT..]), (&[0u8; 2][..], &[0u8; 4][..]));
     }
 }

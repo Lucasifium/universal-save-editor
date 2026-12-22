@@ -39746,21 +39746,6 @@ Game screen: the newest save's coins and points, the unlocked COs and the unlock
 Strength / Magic
 = Güç / Büyü
 
-Slot 1 units
-= Slot 1: Birimler
-
-Slot 2 units
-= Slot 2: Birimler
-
-Slot 3 units
-= Slot 3: Birimler
-
-A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
-= Bir GBA emülatörünün .sav kaydı. Kullanılan her slot için: fonlar ile her birimin seviyesi, deneyimi, azami HP'si ve nitelikleri. Askıya alınmış bölüm birimlerin kendi kopyasını tutar: değişiklikleri görmek için bölümü yeniden başlatın.
-
-Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save
-= Oyun ekranı: kullanılan her slot için fonlar ile her birimin seviyesi, deneyimi, azami HP'si, gücü / büyüsü, becerisi, hızı, şansı, savunması ve direnci; slotun sağlama toplamı yeniden hesaplanır. Herkese açık bir kayıtta denendi
-
 # Kingdom Hearts Chain of Memories
 Riku 1
 = Riku 1
@@ -41218,9 +41203,6 @@ Opens camaraderie for every soldier shown as "?" in the game's Camaraderie list.
 
 e.g. fire
 = örn. fire
-
-Items, weapons, armor and accessories you already carry, up to 99 of each.
-= Hâlihazırda taşıdığınız eşyalar, silahlar, zırhlar ve aksesuarlar; her birinden en çok 99.
 
 Materia
 = Materia
@@ -46760,3 +46742,141 @@ the collection's save file (about 1.6 MB)
 
 the collection's save file (about 4.6 MB)
 = koleksiyonun kayıt dosyası (yaklaşık 4,6 MB)
+
+A .gci file from Dolphin or a memory card. Funds, bonus experience, characters, equipment and the convoy of each slot.
+= Dolphin'den veya hafıza kartından bir .gci dosyası. Her yuvanın parası, bonus deneyimi, karakterleri, ekipmanı ve konvoyu.
+
+An emulator's .sav file. Funds, characters, equipment and Merlinus's stock of each slot in use.
+= Bir emülatörün .sav dosyası. Kullanılan her yuvanın parası, karakterleri, ekipmanı ve Merlinus'un deposu.
+
+Merlinus's stock
+= Merlinus'un deposu
+
+Accessory effect
+= Aksesuar etkisi
+
+Body effect
+= Gövde etkisi
+
+Feet effect
+= Ayak etkisi
+
+Weapon effect
+= Silah etkisi
+
+Effect
+= Etki
+
+Chocobos
+= Chocobolar
+
+Color
+= Renk
+
+Fixed level-ups
+= Sabit seviye artışı
+
+GP
+= GP
+
+Limit breaks
+= Limit saldırıları
+
+Max speed
+= En yüksek hız
+
+Max sprint speed
+= En yüksek depar hızı
+
+Sprint speed
+= Depar hızı
+
+Stable {0}
+= Ahır {0}
+
+Party equipment
+= Grup ekipmanı
+
+Party skills
+= Grup becerileri
+
+Persona 3 and Persona 3 FES from a PlayStation 2 memory card. The Journey and The Answer both open.
+= PlayStation 2 hafıza kartından Persona 3 ve Persona 3 FES. Hem The Journey hem The Answer açılır.
+
+Persona skills
+= Persona becerileri
+
+Reversed
+= Ters
+
+Stat gains
+= İstatistik kazançları
+
+This file has a suspended chapter, which keeps its own copy. Start the chapter again to see what you changed.
+= Bu dosyada kendi kopyasını tutan, ara verilmiş bir bölüm var. Değişiklikleri görmek için bölüme yeniden başlayın.
+
+Up to 99 of each. Give something a count to put it in the bag.
+= Her birinden en fazla 99. Bir şeyi çantaya koymak için adet girin.
+
+Weapon experience
+= Silah deneyimi
+
+Game screen: for each used slot the funds, bonus experience, every character's level, stat gains, weapon experience and equipment, and the convoy
+= Oyun ekranı: kullanılan her yuva için para, bonus deneyim, her karakterin seviyesi, istatistik kazançları, silah deneyimi ve ekipmanı, ayrıca konvoy
+
+Game screen: for each used slot the funds, every unit's level, experience, stats, weapon experience and equipment, and Merlinus's stock
+= Oyun ekranı: kullanılan her yuva için para, her birimin seviyesi, deneyimi, istatistikleri, silah deneyimi ve ekipmanı, ayrıca Merlinus'un deposu
+
+Game screen: gil, GP and play time, every character's level, stats, equipment, materia and limit breaks, items, materia and the chocobo stables
+= Oyun ekranı: gil, GP ve oynama süresi, her karakterin seviyesi, istatistikleri, ekipmanı, materia'sı ve limit saldırıları, eşyalar, materia ve chocobo ahırları
+
+Game screen: gil, records, every item by name, and each character's level, experience, HP, MP, stats and ability AP
+= Oyun ekranı: gil, rekorlar, adıyla her eşya ve her karakterin seviyesi, deneyimi, HP'si, MP'si, istatistikleri ve yetenek AP'si
+
+Game screen: yen, level, social stats, Social Links, the party, Personas with their skills, items and equipment; Persona 3 FES and The Answer too
+= Oyun ekranı: yen, seviye, sosyal istatistikler, Social Link'ler, grup, becerileriyle Persona'lar, eşyalar ve ekipman; Persona 3 FES ve The Answer da var
+
+Weapon 1
+= Silah 1
+
+Weapon 2
+= Silah 2
+
+Weapon 3
+= Silah 3
+
+Weapon 4
+= Silah 4
+
+Weapon 1 uses
+= Silah 1 kullanımı
+
+Weapon 2 uses
+= Silah 2 kullanımı
+
+Weapon 3 uses
+= Silah 3 kullanımı
+
+Weapon 4 uses
+= Silah 4 kullanımı
+
+Item 1 uses
+= Eşya 1 kullanımı
+
+Item 2 uses
+= Eşya 2 kullanımı
+
+Item 3 uses
+= Eşya 3 kullanımı
+
+Item 4 uses
+= Eşya 4 kullanımı
+
+Item 5 uses
+= Eşya 5 kullanımı
+
+Anima
+= Anima
+
+Main character
+= Ana karakter

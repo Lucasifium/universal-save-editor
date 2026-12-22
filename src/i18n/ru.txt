@@ -39746,21 +39746,6 @@ Game screen: the newest save's coins and points, the unlocked COs and the unlock
 Strength / Magic
 = Сила / Магия
 
-Slot 1 units
-= Слот 1: Единицы
-
-Slot 2 units
-= Слот 2: Единицы
-
-Slot 3 units
-= Слот 3: Единицы
-
-A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
-= Сохранение .sav эмулятора GBA. Для каждого занятого слота: средства, а также уровень, опыт, максимум HP и характеристики каждого юнита. Прерванная глава хранит собственную копию юнитов: начните главу заново, чтобы увидеть изменения.
-
-Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save
-= Экран игры: для каждого занятого слота средства, а также уровень, опыт, максимум HP, сила / магия, мастерство, скорость, удача, защита и сопротивление каждого юнита; контрольная сумма слота пересчитывается. Проверено на публичном сохранении
-
 # Kingdom Hearts Chain of Memories
 Riku 1
 = Riku 1
@@ -41218,9 +41203,6 @@ Opens camaraderie for every soldier shown as "?" in the game's Camaraderie list.
 
 e.g. fire
 = напр. fire
-
-Items, weapons, armor and accessories you already carry, up to 99 of each.
-= Предметы, оружие, броня и аксессуары, которые уже есть у вас, до 99 каждого.
 
 Materia
 = Материя
@@ -46760,3 +46742,141 @@ the collection's save file (about 1.6 MB)
 
 the collection's save file (about 4.6 MB)
 = файл сохранения сборника (около 4,6 МБ)
+
+A .gci file from Dolphin or a memory card. Funds, bonus experience, characters, equipment and the convoy of each slot.
+= Файл .gci из Dolphin или с карты памяти. Деньги, бонусный опыт, персонажи, снаряжение и обоз каждого слота.
+
+An emulator's .sav file. Funds, characters, equipment and Merlinus's stock of each slot in use.
+= Файл .sav эмулятора. Деньги, персонажи, снаряжение и запасы Мерлинуса каждого занятого слота.
+
+Merlinus's stock
+= Запасы Мерлинуса
+
+Accessory effect
+= Эффект аксессуара
+
+Body effect
+= Эффект на корпусе
+
+Feet effect
+= Эффект на ногах
+
+Weapon effect
+= Эффект оружия
+
+Effect
+= Эффект
+
+Chocobos
+= Чокобо
+
+Color
+= Цвет
+
+Fixed level-ups
+= Фиксированный рост
+
+GP
+= GP
+
+Limit breaks
+= Лимиты
+
+Max speed
+= Макс. скорость
+
+Max sprint speed
+= Макс. скорость рывка
+
+Sprint speed
+= Скорость рывка
+
+Stable {0}
+= Стойло {0}
+
+Party equipment
+= Снаряжение отряда
+
+Party skills
+= Навыки отряда
+
+Persona 3 and Persona 3 FES from a PlayStation 2 memory card. The Journey and The Answer both open.
+= Persona 3 и Persona 3 FES с карты памяти PlayStation 2. Открываются и The Journey, и The Answer.
+
+Persona skills
+= Навыки Персон
+
+Reversed
+= Перевёрнута
+
+Stat gains
+= Прирост характеристик
+
+This file has a suspended chapter, which keeps its own copy. Start the chapter again to see what you changed.
+= В файле есть прерванная глава со своей копией. Начните главу заново, чтобы увидеть изменения.
+
+Up to 99 of each. Give something a count to put it in the bag.
+= До 99 каждого. Укажите количество, чтобы положить предмет в сумку.
+
+Weapon experience
+= Опыт оружия
+
+Game screen: for each used slot the funds, bonus experience, every character's level, stat gains, weapon experience and equipment, and the convoy
+= Экран игры: для каждого занятого слота деньги, бонусный опыт, уровень, прирост характеристик, опыт оружия и снаряжение каждого персонажа, а также обоз
+
+Game screen: for each used slot the funds, every unit's level, experience, stats, weapon experience and equipment, and Merlinus's stock
+= Экран игры: для каждого занятого слота деньги, уровень, опыт, характеристики, опыт оружия и снаряжение каждого бойца, а также запасы Мерлинуса
+
+Game screen: gil, GP and play time, every character's level, stats, equipment, materia and limit breaks, items, materia and the chocobo stables
+= Экран игры: гилы, GP и время игры, уровень, характеристики, снаряжение, материя и лимиты каждого персонажа, предметы, материя и стойла чокобо
+
+Game screen: gil, records, every item by name, and each character's level, experience, HP, MP, stats and ability AP
+= Экран игры: гилы, рекорды, все предметы по названиям, а также уровень, опыт, HP, MP, характеристики и AP способностей каждого персонажа
+
+Game screen: yen, level, social stats, Social Links, the party, Personas with their skills, items and equipment; Persona 3 FES and The Answer too
+= Экран игры: иены, уровень, социальные параметры, Social Links, отряд, Персоны с навыками, предметы и снаряжение, а также Persona 3 FES и The Answer
+
+Weapon 1
+= Оружие 1
+
+Weapon 2
+= Оружие 2
+
+Weapon 3
+= Оружие 3
+
+Weapon 4
+= Оружие 4
+
+Weapon 1 uses
+= Использований оружия 1
+
+Weapon 2 uses
+= Использований оружия 2
+
+Weapon 3 uses
+= Использований оружия 3
+
+Weapon 4 uses
+= Использований оружия 4
+
+Item 1 uses
+= Использований предмета 1
+
+Item 2 uses
+= Использований предмета 2
+
+Item 3 uses
+= Использований предмета 3
+
+Item 4 uses
+= Использований предмета 4
+
+Item 5 uses
+= Использований предмета 5
+
+Anima
+= Анима
+
+Main character
+= Главный герой
