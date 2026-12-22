@@ -1016,4 +1016,6 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Heretic II", "action"),
     ("Land of the Dead: Road to Fiddler's Green", "shooter"),
     ("Miasmata", "survival"),
+    ("Descent 3", "shooter"),
+    ("Duke Nukem 3D", "shooter"),
 ];

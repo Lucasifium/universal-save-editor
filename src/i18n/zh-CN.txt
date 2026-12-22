@@ -55091,3 +55091,87 @@ Windows: the registry; Linux: ~/.config/unity3d
 
 Ironhide - Iron Marines.reg (exported for you)
 = Ironhide - Iron Marines.reg（自动导出）
+
+# Descent 3
+
+A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close the game first.
+= savegame 文件夹中的 saveg 文件。护盾、能量、武器和弹药。请先关闭游戏。
+Game screen: shields, energy, weapons and ammo
+= 游戏界面：护盾、能量、武器和弹药
+Laser
+= 激光
+Vauss Cannon
+= Vauss 机炮
+Microwave Cannon
+= 微波炮
+Plasma Cannon
+= 等离子炮
+Fusion Cannon
+= 聚变炮
+Super Laser
+= 超级激光
+Mass Driver
+= 质量加速炮
+Napalm Cannon
+= 凝固汽油炮
+EMD Gun
+= EMD 炮
+Omega Cannon
+= 欧米伽炮
+Concussion missiles
+= 震荡导弹
+Homing missiles
+= 追踪导弹
+Impact Mortars
+= 冲击迫击炮
+Smart missiles
+= 智能导弹
+Mega missiles
+= 巨型导弹
+Frag missiles
+= 破片导弹
+Guided missiles
+= 制导导弹
+Napalm rockets
+= 凝固汽油火箭
+Cyclone missiles
+= 旋风导弹
+Black Shark missiles
+= 黑鲨导弹
+
+# Duke Nukem 3D
+
+A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
+= Atomic Edition 的 GAME 文件。生命值、护甲、弹药、武器和物品。请先关闭游戏。
+Game screen: health, armor, ammo, weapons and items
+= 游戏界面：生命值、护甲、弹药、武器和物品
+Duke
+= 毁灭公爵
+Episode
+= 章节
+Chaingun Cannon
+= 链式机炮
+Pipebombs
+= 管状炸弹
+Shrinker
+= 缩小枪
+Devastator
+= 毁灭者
+Laser Tripbombs
+= 激光绊雷
+Freezethrower
+= 冷冻枪
+Expander
+= 膨胀枪
+Portable Medkit
+= 便携医疗包
+Steroids
+= 类固醇
+Holoduke
+= 全息公爵
+Night Vision Goggles
+= 夜视镜
+Scuba Gear
+= 潜水装备
+Protective Boots
+= 防护靴

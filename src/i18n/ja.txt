@@ -55241,3 +55241,87 @@ Windows: the registry; Linux: ~/.config/unity3d
 
 Ironhide - Iron Marines.reg (exported for you)
 = Ironhide - Iron Marines.reg（自動で書き出し）
+
+# Descent 3
+
+A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close the game first.
+= savegame フォルダーの saveg ファイル。シールド、エネルギー、武器、弾薬。先にゲームを閉じてください。
+Game screen: shields, energy, weapons and ammo
+= ゲーム画面: シールド、エネルギー、武器、弾薬
+Laser
+= レーザー
+Vauss Cannon
+= ヴァウスキャノン
+Microwave Cannon
+= マイクロウェーブキャノン
+Plasma Cannon
+= プラズマキャノン
+Fusion Cannon
+= フュージョンキャノン
+Super Laser
+= スーパーレーザー
+Mass Driver
+= マスドライバー
+Napalm Cannon
+= ナパームキャノン
+EMD Gun
+= EMDガン
+Omega Cannon
+= オメガキャノン
+Concussion missiles
+= コンカッションミサイル
+Homing missiles
+= ホーミングミサイル
+Impact Mortars
+= インパクトモーター
+Smart missiles
+= スマートミサイル
+Mega missiles
+= メガミサイル
+Frag missiles
+= フラグミサイル
+Guided missiles
+= 誘導ミサイル
+Napalm rockets
+= ナパームロケット
+Cyclone missiles
+= サイクロンミサイル
+Black Shark missiles
+= ブラックシャークミサイル
+
+# Duke Nukem 3D
+
+A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
+= Atomic Edition の GAME ファイル。体力、アーマー、弾薬、武器、アイテム。先にゲームを閉じてください。
+Game screen: health, armor, ammo, weapons and items
+= ゲーム画面: 体力、アーマー、弾薬、武器、アイテム
+Duke
+= デューク
+Episode
+= エピソード
+Chaingun Cannon
+= チェーンガンキャノン
+Pipebombs
+= パイプ爆弾
+Shrinker
+= シュリンカー
+Devastator
+= デバステーター
+Laser Tripbombs
+= レーザートリップボム
+Freezethrower
+= フリーズスロワー
+Expander
+= エクスパンダー
+Portable Medkit
+= 携帯メディキット
+Steroids
+= ステロイド
+Holoduke
+= ホロデューク
+Night Vision Goggles
+= 暗視ゴーグル
+Scuba Gear
+= スキューバギア
+Protective Boots
+= 防護ブーツ
