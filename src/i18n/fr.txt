@@ -747,6 +747,68 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+# src/game_ui/darkest.rs
+
+A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
+= Un bibelot ajouté ici est nouveau ; le domaine garde les siens. Certains ne peuvent être portés que par une classe.
+
+Add a disease
+= Ajouter une maladie
+
+Add a negative quirk
+= Ajouter un trait négatif
+
+Add a positive quirk
+= Ajouter un trait positif
+
+Add a trinket
+= Ajouter un bibelot
+
+Clear all stress
+= Effacer tout le stress
+
+Cure all diseases
+= Guérir toutes les maladies
+
+Diseases
+= Maladies
+
+Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
+= Écran de jeu : le domaine (or, bustes, portraits, actes, blasons, plans, éclats), les bibelots à ajouter ou retirer par nom, et les héros : nom, niveau, XP de résolution, stress, PV, rang d'arme et d'armure, traits et maladies (ajouter, retirer, verrouiller) et bibelots portés. Ouvrez persist.estate.json ou persist.roster.json ; les autres fichiers du profil s'affichent dans Valeurs
+
+Hero details
+= Détails du héros
+
+Hero {0}
+= Héros {0}
+
+Negative
+= Négatifs
+
+Positive
+= Positifs
+
+Remove all negative quirks
+= Retirer tous les traits négatifs
+
+Removes every disease from every hero, bar the Crimson Curse.
+= Retire toutes les maladies de tous les héros, sauf la Malédiction pourpre.
+
+Removes every negative quirk from every hero, locked in or not.
+= Retire tous les traits négatifs de tous les héros, verrouillés ou non.
+
+Sets the stress of every hero in the roster to 0.
+= Met à 0 le stress de tous les héros de la liste.
+
+Trinket
+= Bibelot
+
+Trinkets worn by heroes are kept with the heroes, in the roster file. Some can only be worn by one class.
+= Les bibelots portés par les héros sont avec eux, dans le fichier persist.roster.json. Certains ne peuvent être portés que par une classe.
+
+{0} in the estate's keeping
+= {0} en réserve au domaine
+
 # # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
@@ -3305,9 +3367,6 @@ None match.
 
 None of these codes name “{0}”; they may be for another file in the save folder.
 = Aucun de ces codes ne cite « {0} » ; ils concernent peut-être un autre fichier du dossier de sauvegarde.
-
-None.
-= Aucun.
 
 Note: {0}
 = Remarque : {0}
@@ -18740,9 +18799,6 @@ yes
 {0} (start)
 = {0} (départ)
 
-{0} (upgrade level)
-= {0} (niveau d'amélioration)
-
 {0} ({1} tiles)
 = {0} ({1} tuiles)
 
@@ -29482,9 +29538,6 @@ Game screen: the difficulty, each officer's playable flag, life, Musou, attack, 
 
 Game screen: the driver's health, food, water and sleep, the distance driven and the world time, from the .tlds save (a .NET BinaryFormatter file, read and written in place). Checked on a public save
 = Écran de jeu : santé, nourriture, eau et sommeil du conducteur, distance parcourue et heure du monde, depuis la sauvegarde .tlds (un fichier BinaryFormatter .NET, lu et écrit sur place). Vérifié sur une sauvegarde publique
-
-Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards) how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
-= Écran de jeu : le domaine (or, bustes, portraits, titres de propriété, blasons, plans, éclats), le nombre de chaque bibelot et objet de domaine qu'il contient, et l'effectif (XP de résolution, stress, PV, rang d'arme et d'armure, niveaux d'amélioration des compétences de chaque héros), modifiés sur place. Ouvrez persist.estate.json ou persist.roster.json ; les autres fichiers du profil apparaissent dans Valeurs
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = Écran de jeu : l'interrupteur tout-débloqué, les options VS et de son, la progression du Grand Prix de chaque coupe, les coupes remportées avec les trente machines de chaque classe, les temps du Time Attack (cinq places et le meilleur tour) des vingt-quatre circuits et le temps de la Death Race. La somme de chaque bloc est refaite à l'enregistrement ; les sauvegardes .sra et .srm de l'émulateur s'ouvrent avec leurs mots inversés ou non. Vérifié sur des sauvegardes publiques

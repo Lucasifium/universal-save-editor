@@ -126,6 +126,7 @@ pub mod gff4;
 pub mod greedfall;
 pub mod infinity;
 pub mod darkest;
+pub mod darkest_names;
 mod dos2_names;
 pub mod larian;
 pub mod larian_add;
