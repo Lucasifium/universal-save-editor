@@ -19414,8 +19414,8 @@ The game leaves out values that are zero, so there is nothing in the file to cha
 The game may recalculate level and stats from experience.
 = Oyun seviyeyi ve istatistikleri deneyimden yeniden hesaplayabilir.
 
-The game shows Owned = online + local (the number with the globe is the online part). Checked against the in-game vehicle, walker gear and placed-weapon screens.
-= Oyun Sahip olunan = çevrimiçi + yerel olarak gösterir (küre simgeli sayı çevrimiçi kısımdır). Oyundaki araç, yürüyen makine donanımı ve yerleştirilmiş silah ekranlarıyla karşılaştırılarak doğrulandı.
+The game shows Owned = online + local (the number with the globe is the online part).
+= Oyun Sahip olunan = çevrimiçi + yerel olarak gösterir (küre simgeli sayı çevrimiçi kısımdır).
 
 The game shows these counts as On Hand and In Storage. Key items (weapons, the bow) have no count.
 = Oyun bu sayıları Elde ve Depoda olarak gösterir. Anahtar eşyaların (silahlar, yay) sayısı yoktur.
@@ -35467,8 +35467,8 @@ Game screen: every faction's money, influence, operations, research, boost, miss
 Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read and round-tripped on Warhammer II and Troy campaign saves
 = Oyun ekranı: her hizbin hazinesi, sizinki ilk sırada, doldurmak için bir düğmeyle. Kaydın içindeki kampanya açılır, üstündeki her boyut yeniden hesaplanarak düzenlenir ve yeniden paketlenir (dosya büyür). Warhammer II ve Troy kampanya kayıtlarında okundu ve gidiş dönüş denendi
 
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read on public campaign saves of the game
-= Oyun ekranı: her hizbin hazinesi, sizinki ilk sırada, doldurmak için bir düğmeyle. Kaydın içindeki kampanya açılır, üstündeki her boyut yeniden hesaplanarak düzenlenir ve yeniden paketlenir (dosya büyür). Oyunun herkese açık kampanya kayıtlarında okundu
+Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows)
+= Oyun ekranı: her hizbin hazinesi, sizinki ilk sırada, doldurmak için bir düğmeyle. Kaydın içindeki kampanya açılır, üstündeki her boyut yeniden hesaplanarak düzenlenir ve yeniden paketlenir (dosya büyür)
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = Oyun ekranı: flaştaki her dosya jetonlarıyla, her parti üyesinin seviyesi, deneyimi, HP/PP'si, temel istatistikleri ve eşyaları ile element başına Djinn'ler (bir karaktere verin, ayarlayın veya beklemeye alın ya da alın); Golden Sun'da parolanın The Lost Age'e taşıdığı hikâye seçimleri; sağlama toplamları doğru tutulur.
@@ -37195,8 +37195,8 @@ Close the game first. Weapons fill the slots from Weapon 1 with no gaps: to add 
 Close the world in Terraria (go back to the title screen) before saving, or the game will overwrite your edit. Keep a copy of the .wld until you've loaded it in the game.
 = Kaydetmeden önce Terraria'daki dünyayı kapatın (başlık ekranına dönün), yoksa oyun düzenlemenizin üzerine yazar. .wld dosyasını oyunda yükleyene kadar bir kopyasını saklayın.
 
-Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
-= Madeni paralar. Bir görev sonundaki bir kayıtta oyunda denendi. Önce kaydı yedekleyin: rünler, yeniden bağlama araçları ve iksirlerin yeri henüz bulunmadı.
+Coins only. Back up the save first. Runes, rewire tools and elixirs can't be edited yet.
+= Yalnızca sikkeler. Önce kaydın yedeğini alın. Rünler, yeniden kablolama aletleri ve iksirler henüz düzenlenemiyor.
 
 Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
 = Kolonicilerin yetenekleri ve tutkuları, araştırmalar ve her gümüş yığını değiştirilebilir. Bu (çok büyük) kaydın geri kalanı olduğu gibi korunur.
@@ -40651,8 +40651,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
 = Oyun ekranı: her avcının zennysi, lonca puanı ve avcı rütbesi puanı, eşya ekleyebildiğin adlarıyla eşya sandığı, kese miktarları ve her avcının, ekleme de yapabildiğin süsleri. Şifreli kayıtlar Steam hesabınla açılır
 
-Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file)
-= Oyun ekranı: pezetalar, spineller ve çantadaki her şeyin sayısı, adına göre (silahlar, cephane, şifalı otlar, hazineler, önemli eşyalar ve tılsımlar). Steam hesabınla çözülür ve kaydederken yeniden şifrelenir (herkese açık bir test dosyasında bayt bayt denetlendi)
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save
+= Oyun ekranı: pezetalar, spineller ve çantadaki her şeyin sayısı, adına göre (silahlar, cephane, şifalı otlar, hazineler, önemli eşyalar ve tılsımlar). Steam hesabınla çözülür ve kaydederken yeniden şifrelenir
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
