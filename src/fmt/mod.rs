@@ -142,6 +142,7 @@ pub mod xanadu;
 mod xanadu_items;
 pub mod trails;
 pub mod trails_items;
+pub mod trials_of_mana;
 pub mod dragonage;
 pub mod gff4;
 pub mod greedfall;

@@ -43126,6 +43126,24 @@ Magic and abilities
 Learn all magic
 = Tüm büyüleri öğren
 
+Magic items
+= Büyülü eşyalar
+
+Throwing items
+= Fırlatılan eşyalar
+
+Class items
+= Sınıf eşyaları
+
+Seeds
+= Tohumlar
+
+Game screen: Lucre, every consumable, magic item, throwing item, class item and seed by name, including ones you don't have, and each party member's level and total experience
+= Oyun ekranı: Lucre, sende olmayanlar dahil adlarıyla tüm sarf malzemeleri, büyülü, fırlatılan ve sınıf eşyaları ve tohumlar, ayrıca her grup üyesinin seviyesi ve toplam deneyimi
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, items, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= %LOCALAPPDATA%\Mana\Saved\SaveGames içindeki SDAT<nn>.sav. Lucre, eşyalar ve her grup üyesinin seviyesi ile toplam deneyimi. Diğer özellikler seviyeye göre yeniden hesaplanmaz. Önce oyunu kapat.
+
 DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
 = gsd1 klasöründeki DataN. Potch, her savaşçının seviyesi, özellikleri ve rünü, bir de depo.
 
@@ -44347,20 +44365,11 @@ Library files
 Screen filters
 = Ekran filtreleri
 
-In the ring menu
-= Halka menüsünde
-
 savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).
 = Steam sürümünün savedata.bin dosyası. Para silah alır ve geliştirir; takas puanları bonus içerikleri alır. Satın alınan kostümler, ekran filtreleri, sınırsız cephane ve kütüphane dosyaları burada işaretlenebilir (figürler hariç).
 
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = Oyun ekranı: para, takas puanları ve satın alınan bonus içerikler (kostümler, ekran filtreleri, sınırsız cephane, kütüphane dosyaları) (Steam sürümü); kayıt çözülür ve sağlama toplamı yeniden hesaplanır. Eski Games for Windows Live kaydı desteklenmez
-
-Game screen: Lucre, item counts (by the game's item codes), and each party member's level and total experience
-= Oyun ekranı: Lucre, eşya sayıları (oyunun eşya kodlarıyla) ve her parti üyesinin seviyesi ile toplam deneyimi
-
-SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
-= %LOCALAPPDATA%\Mana\Saved\SaveGames içindeki SDAT<nn>.sav. Lucre, taşınan her eşyanın sayısı (tüketilebilirler, paralar ve kartlar, tohumlar; oyunun eşya kodlarıyla) ve her parti üyesinin seviyesi ile toplam deneyimi. Halka menüsü bir eşyadan en çok 9 tane tutar: bu sayıyı eşya sayısına eşit ya da altında tutun. Diğer değerler seviyeden yeniden hesaplanmaz. Önce oyunu kapatın.
 
 Research (0 not started, 1 done)
 = Araştırma (0 başlanmadı, 1 tamamlandı)

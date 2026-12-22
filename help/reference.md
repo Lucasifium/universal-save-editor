@@ -266,7 +266,7 @@ The games with a screen of their own are listed under *Game screens* above.
 | Dragon Ball Xenoverse 2 | `DBXV2.sav` (AES-256-CTR with a second key inside, MD5 and header sums; zeni, TP medals and custom characters patched in place) | public samples |
 | Disgaea PC | `SAVE<n>.DAT` (XOR with a per-file key, `YKCMP_V1` byte compression; characters patched, then packed again) | public samples |
 | Hyperdimension Neptunia Re;Birth1 | `dataNNNN.sav` (plain data; credits and party stats patched, the MD5 in `dataNNNN.savslot` redone) | public samples |
-| Trials of Mana | `SDAT<nn>.sav` (Unreal GVAS; Lucre, item counts, level and total experience patched) | public samples |
+| Trials of Mana | `SDAT<nn>.sav` (Unreal GVAS; Lucre, level and total experience patched; the bag has a fixed place for every item, and an added one gets its type and its ring menu number) | public samples |
 | Kingdom Hearts: Chain of Memories | `.sav` (GBA, four slots with a word-sum check; the checks are made again for each edited slot) | public sample |
 | Fire Emblem: The Blazing Blade | `.sav` (GBA, three slots with a 32-bit sum-and-xor check; the check is made again for each edited slot) | public sample |
 | Kingdom Come: Deliverance II | `.whs` (description XML, 32 KiB zlib pieces, an MD5 trailer; a tree of `[u16 id][u32 length]` records holding each soul and its inventory; the player's groschen and the counts of his item stacks patched in place; item names from the community item-id list) | public samples |

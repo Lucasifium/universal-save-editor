@@ -43116,6 +43116,24 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+Magic items
+= 魔法アイテム
+
+Throwing items
+= 投擲アイテム
+
+Class items
+= クラスチェンジアイテム
+
+Seeds
+= 種
+
+Game screen: Lucre, every consumable, magic item, throwing item, class item and seed by name, including ones you don't have, and each party member's level and total experience
+= ゲーム画面：ルク、消費・魔法・投擲・クラスチェンジアイテムと種（持っていないものも含めて名前で表示）、各メンバーのレベルと累計経験値
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, items, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。ルク、アイテム、各メンバーのレベルと累計経験値。ほかの能力値はレベルから計算し直されません。先にゲームを終了してください。
+
 DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
 = gsd1フォルダのDataN。ポッチ、全員のレベル・能力値・紋章、倉庫。
 
@@ -44337,20 +44355,11 @@ Library files
 Screen filters
 = 画面フィルター
 
-In the ring menu
-= リングメニュー内
-
 savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).
 = Steam版のsavedata.bin。お金で武器を購入・改造し、交換ポイントでボーナス特典を購入します。購入済みのコスチューム、画面フィルター、弾数無限、ライブラリーのファイルをここでオン・オフできます（フィギュアは対象外）。
 
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = ゲーム画面：お金、交換ポイント、購入済みのボーナス特典（コスチューム、画面フィルター、弾数無限、ライブラリーのファイル）（Steam版）。セーブは復号され、チェックサムは作り直されます。旧Games for Windows Live版のセーブには対応していません
-
-Game screen: Lucre, item counts (by the game's item codes), and each party member's level and total experience
-= ゲーム画面：Lucre、アイテムの所持数（ゲームのアイテムコード表記）、パーティー各メンバーのレベルと累計経験値
-
-SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
-= %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。Lucre、所持している各アイテムの数（消費アイテム、コインとカード、種。ゲームのアイテムコード表記）、パーティー各メンバーのレベルと累計経験値。リングメニューには1つのアイテムを最大9個まで入れられます。その数は所持数以下にしてください。ほかの能力値はレベルから再計算されません。先にゲームを終了してください。
 
 Research (0 not started, 1 done)
 = 研究（0 は未着手、1 は完了）

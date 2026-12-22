@@ -43128,6 +43128,24 @@ Magic and abilities
 Learn all magic
 = Alle Zauber lernen
 
+Magic items
+= Magische Gegenstände
+
+Throwing items
+= Wurfgegenstände
+
+Class items
+= Klassengegenstände
+
+Seeds
+= Samen
+
+Game screen: Lucre, every consumable, magic item, throwing item, class item and seed by name, including ones you don't have, and each party member's level and total experience
+= Spielansicht: Lucre, alle Verbrauchsgüter, magischen Gegenstände, Wurf- und Klassengegenstände und Samen mit Namen, auch solche, die du nicht hast, sowie Stufe und gesamte Erfahrung jedes Gruppenmitglieds
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, items, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= SDAT<nn>.sav aus %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, Gegenstände sowie Stufe und gesamte Erfahrung jedes Gruppenmitglieds. Die anderen Werte werden nicht aus der Stufe neu berechnet. Schließ das Spiel vorher.
+
 DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
 = DataN im Ordner gsd1. Potch, Stufe, Werte und Rune jedes Kämpfers und das Lager.
 
@@ -44349,20 +44367,11 @@ Library files
 Screen filters
 = Bildfilter
 
-In the ring menu
-= Im Ringmenü
-
 savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).
 = savedata.bin der Steam-Edition. Geld kauft und verbessert Waffen; Tauschpunkte kaufen die Bonus-Extras. Die gekauften Kostüme, Bildfilter, unendliche Munition und Bibliotheksakten lassen sich hier an- und abhaken (Figuren nicht).
 
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = Spielansicht: Geld, Tauschpunkte und die gekauften Bonus-Extras (Kostüme, Bildfilter, unendliche Munition, Bibliotheksakten) (Steam-Version); der Spielstand wird entschlüsselt und seine Prüfsumme neu berechnet. Der alte Games-for-Windows-Live-Spielstand wird nicht unterstützt
-
-Game screen: Lucre, item counts (by the game's item codes), and each party member's level and total experience
-= Spielansicht: Lucre, Gegenstandsanzahlen (nach den Gegenstandscodes des Spiels) sowie Level und Gesamterfahrung jedes Gruppenmitglieds
-
-SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
-= SDAT<nn>.sav aus %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, die Anzahl jedes mitgeführten Gegenstands (Verbrauchsgüter, Münzen und Karten, Samen; nach den Gegenstandscodes des Spiels) sowie Level und Gesamterfahrung jedes Gruppenmitglieds. Das Ringmenü fasst bis zu 9 Stück eines Gegenstands: diese Zahl nicht über der Anzahl halten. Die übrigen Werte werden nicht aus dem Level neu berechnet. Spiel vorher schließen.
 
 Research (0 not started, 1 done)
 = Forschung (0 nicht begonnen, 1 fertig)

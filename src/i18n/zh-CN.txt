@@ -43120,6 +43120,24 @@ Magic and abilities
 Learn all magic
 = 学会全部魔法
 
+Magic items
+= 魔法道具
+
+Throwing items
+= 投掷道具
+
+Class items
+= 转职道具
+
+Seeds
+= 种子
+
+Game screen: Lucre, every consumable, magic item, throwing item, class item and seed by name, including ones you don't have, and each party member's level and total experience
+= 游戏界面：卢克、按名称列出的所有消耗品、魔法道具、投掷道具、转职道具和种子（包括你还没有的），以及每名队员的等级和总经验值
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, items, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= %LOCALAPPDATA%\Mana\Saved\SaveGames 中的 SDAT<nn>.sav。卢克、物品，以及每名队员的等级和总经验值。其他属性不会根据等级重新计算。请先关闭游戏。
+
 DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
 = gsd1 文件夹中的 DataN。Potch、每名战斗成员的等级、属性和纹章，以及仓库。
 
@@ -44341,20 +44359,11 @@ Library files
 Screen filters
 = 画面滤镜
 
-In the ring menu
-= 环形菜单中
-
 savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).
 = Steam 版的 savedata.bin。金钱用于购买和强化武器，交换点数用于购买特典。已购买的服装、画面滤镜、无限弹药和资料库文件可在此勾选（人偶除外）。
 
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = 游戏界面：金钱、交换点数和已购买的特典（服装、画面滤镜、无限弹药、资料库文件）（Steam 版）；存档会被解密并重新计算校验和。不支持旧的 Games for Windows Live 存档
-
-Game screen: Lucre, item counts (by the game's item codes), and each party member's level and total experience
-= 游戏界面：Lucre、物品数量（按游戏的物品代码）以及每名队员的等级和总经验值
-
-SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
-= %LOCALAPPDATA%\Mana\Saved\SaveGames 中的 SDAT<nn>.sav。Lucre、携带的每种物品数量（消耗品、硬币和卡片、种子；按游戏的物品代码列出）以及每名队员的等级和总经验值。环形菜单中每种物品最多放 9 个：请让这个数字不超过持有数量。其他属性不会根据等级重新计算。请先关闭游戏。
 
 Research (0 not started, 1 done)
 = 研究（0 为未开始，1 为完成）

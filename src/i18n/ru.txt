@@ -43126,6 +43126,24 @@ Magic and abilities
 Learn all magic
 = Выучить всю магию
 
+Magic items
+= Магические предметы
+
+Throwing items
+= Метательные предметы
+
+Class items
+= Предметы классов
+
+Seeds
+= Семена
+
+Game screen: Lucre, every consumable, magic item, throwing item, class item and seed by name, including ones you don't have, and each party member's level and total experience
+= Экран игры: люкры, все расходники, магические, метательные и классовые предметы и семена по названиям, включая те, которых у вас нет, а также уровень и общий опыт каждого члена отряда
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, items, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= SDAT<nn>.sav из %LOCALAPPDATA%\Mana\Saved\SaveGames. Люкры, предметы, уровень и общий опыт каждого члена отряда. Остальные характеристики по уровню не пересчитываются. Сначала закройте игру.
+
 DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
 = DataN в папке gsd1. Потч, уровень, характеристики и руна каждого бойца, а также склад.
 
@@ -44347,20 +44365,11 @@ Library files
 Screen filters
 = Фильтры экрана
 
-In the ring menu
-= В кольцевом меню
-
 savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).
 = savedata.bin версии Steam. Деньги покупают и улучшают оружие; очки обмена покупают бонусы. Купленные костюмы, фильтры экрана, бесконечные патроны и файлы библиотеки можно отметить здесь (фигурки нельзя).
 
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = Экран игры: деньги, очки обмена и купленные бонусы (костюмы, фильтры экрана, бесконечные патроны, файлы библиотеки) (версия Steam); сохранение расшифровывается, а его контрольная сумма пересчитывается. Старое сохранение Games for Windows Live не поддерживается
-
-Game screen: Lucre, item counts (by the game's item codes), and each party member's level and total experience
-= Экран игры: Lucre, количество предметов (по кодам предметов игры), а также уровень и общий опыт каждого члена отряда
-
-SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
-= SDAT<nn>.sav из %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, количество каждого носимого предмета (расходники, монеты и карты, семена; по кодам предметов игры), а также уровень и общий опыт каждого члена отряда. В кольцевом меню помещается до 9 штук предмета: держите это число не больше количества. Остальные характеристики не пересчитываются по уровню. Сначала закройте игру.
 
 Research (0 not started, 1 done)
 = Исследования (0 — не начато, 1 — завершено)
