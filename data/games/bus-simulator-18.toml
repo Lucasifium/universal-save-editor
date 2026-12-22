@@ -3,30 +3,16 @@ tab = "Company"
 accent = [240, 180, 40]
 kind = "Unreal Engine properties"
 markers = ["/BalanceCent", "/BussesIdCounter"]
-subtitle = '<id>.company.sav (one file per slot) from AppData\Local\BusSimulator18\Saved\SaveGames. Money, experience, totals, employees and buses. Close the game first.'
+subtitle = '<id>.company.sav (one file per slot) from AppData\Local\BusSimulator18\Saved\SaveGames. Money, realistic driving and the trips of each bus. Close the game first.'
 tiles = [
     ["Balance in cents", "/BalanceCent"],
-    ["Experience", "/Experience"],
 ]
 
 [[sections]]
-title = "Totals"
+title = "Company"
 rows = [
-    ["Routes driven", "/Statistics/TotalRoutesDriven"],
-    ["Kilometers driven", "/Statistics/TotalKilometersDriven"],
-    ["Passengers", "/Statistics/TotalPassengersTransported"],
-    ["Accidents", "/Statistics/NumberOfAccidents"],
-    ["Speeding tickets", "/Statistics/NumberOfSpeedingTickets"],
-    ["Red lights jumped", "/Statistics/NumberOfJumpedRedLights"],
-    ["Fare dodgers caught", "/Statistics/CaughtFareDodgers"],
-]
-
-[[tables]]
-title = "Employees"
-path = "/Employees"
-name = ["/FirstName", "/LastName"]
-cols = [
-    ["Experience", "/Experience"],
+    ["Balance in cents", "/BalanceCent"],
+    ["Realistic driving", "/realisticDriveMode"],
 ]
 
 [[tables]]

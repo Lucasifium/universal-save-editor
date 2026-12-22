@@ -289,6 +289,7 @@ fn terminator_weapon(key: &str) -> &str {
     match key {
         "m4_carbine" => "M4 Carbine",
         "m249_machinegun" => "M249",
+        "r870_shotgun" => tx("Shotgun"),
         "m67_grenade" => tx("Grenades"),
         "pipebomb" => tx("Pipe bombs"),
         "rpg7_grenadelauncher_onfoot" => "RPG-7",

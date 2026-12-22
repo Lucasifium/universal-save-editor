@@ -282,4 +282,10 @@ mod tests {
         let doc = parse(&d).unwrap();
         assert!(doc.view.pointer("/Weapons").is_none() && doc.view.pointer("/Player/Health").is_none());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

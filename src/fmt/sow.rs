@@ -219,4 +219,10 @@ mod tests {
         assert_eq!(&out[..40], &plain[..40]);
         assert_eq!(parse(&out).unwrap().view.pointer("/Statistics/Kills").and_then(|v| v.as_u64()), Some(123456));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("synthetic", &synthetic(), 30);
+    }
 }

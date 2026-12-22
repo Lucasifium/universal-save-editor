@@ -12,4 +12,4 @@ tiles = [
 [[tables]]
 title = "Checkpoints"
 path = "/Checkpoints"
-cols = [["M4 Carbine", "/M4 Carbine"], ["M249", "/M249"], ["RPG-7", "/RPG-7"], ["Grenades", "/Grenades"], ["Pipe bombs", "/Pipe bombs"]]
+cols = [["M4 Carbine", "/M4 Carbine"], ["M249", "/M249"], ["Shotgun", "/Shotgun"], ["RPG-7", "/RPG-7"], ["Grenades", "/Grenades"], ["Pipe bombs", "/Pipe bombs"]]

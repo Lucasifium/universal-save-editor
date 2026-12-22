@@ -73,7 +73,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let levels_or_none = Choices::new(&[vec![("Not owned".to_string(), NOT_OWNED)], steps].concat());
     for (i, name) in SLOTS.iter().enumerate() {
         let o = HEAD + i * SLOT;
-        let used = rd(d, o + 112) > 0 || rd(d, o + 188) > 0 || rd(d, o + 100) > 0;
+        let used = rd(d, o + 76) > 0 || rd(d, o + 112) > 0 || rd(d, o + 188) > 0 || rd(d, o + 100) > 0;
         if !used {
             continue;
         }
@@ -114,6 +114,7 @@ mod tests {
         for i in 0..7 {
             let b = HEAD + i * SLOT;
             d[b..b + 4].copy_from_slice(&200u32.to_le_bytes());
+            d[b + 76..b + 80].copy_from_slice(&500u32.to_le_bytes());
             d[b + 188..b + 192].copy_from_slice(&1000u32.to_le_bytes());
             let s: u32 = d[b..b + SUM_LEN].iter().map(|&x| u32::from(x)).sum();
             d[b + SUM_AT..b + SUM_AT + 4].copy_from_slice(&s.to_le_bytes());
@@ -170,5 +171,11 @@ mod tests {
         }
         assert!(n > 0);
         println!("{n} saves");
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("synthetic", &synthetic(), 30);
     }
 }
