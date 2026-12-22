@@ -29229,9 +29229,6 @@ Game screen: money (in copper), the crafting room, tavern floor and cellar upgra
 e.g. grape
 = 例: grape
 
-Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
-= すでに持っているアイテムだけが表示されます（各 99 個まで）。貴重品と知識は変更しません。
-
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves
 = ゲーム画面: 所持金（リーフ）、8人の旅人のレベル、EXP、JP、現在のHP/SP、装備、サポートアビリティ、習得済みのジョブアビリティ、名前ごとのアイテム所持数。その場で書き換えます。
 
@@ -40900,6 +40897,9 @@ Magic and abilities
 
 Learn all magic
 = 魔法をすべて習得
+
+Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
+= 各 99 個まで。貴重品、知識、サブストーリーで求められることがある品は追加できません。
 
 AP earned toward each ability. It is learned once the number is full.
 = 各アビリティにたまったAP。必要な数に達すると習得します。

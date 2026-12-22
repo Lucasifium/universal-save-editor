@@ -29231,9 +29231,6 @@ Game screen: money (in copper), the crafting room, tavern floor and cellar upgra
 e.g. grape
 = örn. grape
 
-Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
-= Yalnızca hâlihazırda taşıdığınız eşyalar listelenir, her birinden en çok 99. Değerli eşyalar ve bilgiler olduğu gibi kalır.
-
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves
 = Oyun ekranı: para (yaprak), sekiz gezginin seviyesi, EXP, JP ve mevcut HP/SP değerleri, ekipman, destek yetenekleri, öğrenilmiş meslek yetenekleri ve ada göre eşya sayıları, yerinde değiştirilir.
 
@@ -40910,6 +40907,9 @@ Magic and abilities
 
 Learn all magic
 = Tüm büyüleri öğren
+
+Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
+= Her birinden en çok 99. Değerli eşyalar, bilgiler ve bir yan hikâyenin isteyebileceği şeyler eklenemez.
 
 AP earned toward each ability. It is learned once the number is full.
 = Her yetenek için kazanılan AP. Sayı dolduğunda yetenek öğrenilir.

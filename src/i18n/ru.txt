@@ -29231,9 +29231,6 @@ Game screen: money (in copper), the crafting room, tavern floor and cellar upgra
 e.g. grape
 = напр. grape
 
-Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
-= Показаны только предметы, которые уже есть у вас, до 99 каждого. Ценности и знания не меняются.
-
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves
 = Экран игры: деньги (листья), уровень, EXP, JP и текущие HP/SP восьми путников, снаряжение, навыки поддержки, выученные навыки профессий и количество предметов по названию, меняются на месте.
 
@@ -40910,6 +40907,9 @@ Magic and abilities
 
 Learn all magic
 = Выучить всю магию
+
+Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
+= До 99 каждого. Нельзя добавить ценности, знания и вещи, которые могут понадобиться в побочной истории.
 
 AP earned toward each ability. It is learned once the number is full.
 = AP, накопленные для каждой способности. Она изучена, когда число полное.

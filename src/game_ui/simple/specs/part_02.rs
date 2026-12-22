@@ -1257,7 +1257,7 @@ pub(super) const TYRANNY: Spec = Spec {
             ("Experience", "/Experience"), ("Attribute pts", "/AttributePoints"), ("Talent pts", "/TalentPoints"),
             ("Resolve", "/Resolve"), ("Might", "/Might"), ("Finesse", "/Finesse"), ("Quickness", "/Quickness"), ("Wits", "/Wits"), ("Vitality", "/Vitality"),
             ("Lore", "/LoreSkill"), ("Athletics", "/AthleticsSkill"), ("Stealth", "/StealthSkill"), ("Mechanics", "/MechanicsSkill"),
-            ("One-handed", "/OneHandedSkill"), ("Dual wield", "/DualWieldSkill"), ("Two-handed", "/TwoHandedSkill"), ("Staff", "/StaffSkill"),
+            ("One-handed", "/OneHandedSkill"), ("Dual wield", "/DualWieldSkill"), ("Two-handed", "/TwoHandedSkill"), ("Staves", "/StaffSkill"),
             ("Unarmed", "/UnarmedSkill"), ("Bows", "/BowsSkill"), ("Magical weapons", "/MagicalWeaponSkill"),
             ("Light armor", "/LightArmorSkill"), ("Heavy armor", "/HeavyArmorSkill"), ("Parry", "/ParrySkill"), ("Dodge", "/DodgeSkill"),
             ("Engagement", "/EngagementSkill"), ("Protection", "/ProtectionSkill"),

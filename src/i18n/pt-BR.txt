@@ -29240,9 +29240,6 @@ Game screen: money (in copper), the crafting room, tavern floor and cellar upgra
 e.g. grape
 = ex.: grape
 
-Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
-= Só aparecem os itens que você já carrega, até 99 de cada. Itens de valor e conhecimentos não são alterados.
-
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves
 = Tela do jogo: dinheiro (folhas), nível, EXP, JP e PV/PH atuais dos oito viajantes, equipamento, habilidades de suporte, habilidades de ofício aprendidas e quantidades de itens por nome, alterados no lugar.
 
@@ -40912,6 +40909,9 @@ Magic and abilities
 
 Learn all magic
 = Aprender todas as magias
+
+Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
+= Até 99 de cada. Itens de valor, conhecimentos e coisas que uma história paralela possa pedir não podem ser adicionados.
 
 AP earned toward each ability. It is learned once the number is full.
 = AP acumulados para cada habilidade. Ela é aprendida quando o número fica completo.
