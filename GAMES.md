@@ -271,7 +271,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>F</strong> (41)</summary>
+<summary><strong>F</strong> (42)</summary>
 
 | Game | Screen |
 |---|---|
@@ -307,6 +307,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Final Fantasy XVI (PC) | *Clive*: gil and Ability Points, with level and max HP shown. Every consumable and material you have picked up, with a **Max crafting materials** button (99, 999 or 9999 per material, as the game's Items menu shows them). Needs your own installed copy of the game. |
 | Fishing Sim World | *Angler*: points to spend, level, experience, and how many of each species you caught with the best weight. |
 | FNaF World | *Party*: Faz Tokens and the level of every character, by name. |
+| Fobia - St. Dinfna Hotel | *Player*: health, upgrade points, loaded rounds, and how many of each item Roberto and Christopher carry or keep in the storage box. |
 | Food Truck Simulator | *Truck*: money, prestige and the truck's fuel. |
 | For The King | *Party*: each hero's gold, level, XP, health and focus, and the party's life pool. |
 | Forager | *Forager*: coins, the bank, health, energy, skill points and how many of each item you carry, from `Data.cin`. |
@@ -404,7 +405,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>I</strong> (7)</summary>
+<summary><strong>I</strong> (8)</summary>
 
 | Game | Screen |
 |---|---|
@@ -415,6 +416,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Inscryption | *Cards*: the decks of acts 1, 2 and 3 and of Kaycee's Mod. Pick cards by name, add and remove them, and change the power, health and sigils a card has gained. Also items, currency, lives, and the act 2 collection with a button to get every card. In `SaveFile.gwsave`. |
 | Into the Breach | *Profile*: the squads and pilots you have, and the totals the game keeps, from `profile.lua`. *Run*: Power Grid, Reputation, Reactor Cores, difficulty, your pilots' levels, XP and skills, and the weapons in storage, from `saveData.lua`. |
 | Invisible, Inc. | *Agency*: experience, games played, campaigns and story wins in the profile `savegame.lua`, and each save slot's credits, day, hours used, missions played and rewinds left. |
+| Itorah | *Player*: money, life, stamina, heals, and how much life a heal gives back. |
 
 </details>
 
@@ -459,7 +461,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>L</strong> (37)</summary>
+<summary><strong>L</strong> (38)</summary>
 
 | Game | Screen |
 |---|---|
@@ -496,6 +498,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Like a Dragon Gaiden | Money on the Yakuza screen. Every other value is in the Tree. |
 | Like a Dragon: Ishin! | Food, seafood and crafting materials (to 999, with a Max crafting materials button), virtue, tokens and tickets, ammunition, style experience and training orbs. Ryo isn't editable yet. |
 | Little Big Workshop | *Factory*: money and development points. |
+| Lollipop Chainsaw RePOP | *Player*: zombie medals, platinum medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode. |
 | Lost Judgment, Infinite Wealth, Pirate Yakuza (Dragon Engine) | Values in the Tree, and the Yakuza screen where the save has the same layout. |
 | Lucius II | *Lucius*: skill points, lifelines, experience, health and mana. |
 | Luck be a Landlord | *Run*: coins, removal and reroll tokens, spins, the floor, the rent due and the run's progress, from `LBAL.save`. |
@@ -628,7 +631,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (40)</summary>
+<summary><strong>P</strong> (41)</summary>
 
 | Game | Screen |
 |---|---|
@@ -671,15 +674,17 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Project Warlock | *Warlock*: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. |
 | Project Wingman | *Conquest*: credits of the run and the ones you keep, score, alert level, thermal engines, and which aircraft are unlocked and bought. |
 | Project Zomboid | *Character*: every survivor's hours, kills and weight, hunger, thirst, tiredness and the other needs, the health and wounds of each body part, all skills with their experience, and traits to add or remove by name. Buttons heal a character fully, cure the zombie infection and raise every skill to level 10. Dead characters can be brought back. `players.db`, Build 42. |
+| Pumpkin Jack | *Player*: crow skulls you have spent, unlocked weapons and levels, and deaths. |
 | Punch Club 2: Fast Forward | *Fighter*: money, Good Person Points, the day, strength, agility and stamina, health, food, energy and mood, faction reputation, and the items in the backpack and fridge. |
 
 </details>
 
 <details>
-<summary><strong>R</strong> (42)</summary>
+<summary><strong>R</strong> (43)</summary>
 
 | Game | Screen |
 |---|---|
+| Recompile | *Player*: bits, abilities, weapons, and how many jumps and dashes you get in the air. |
 | R.E.P.O. | Level, money, lives, the charging station and total haul, each player's health and upgrades, and the items in the truck and bought in total (`<save>.es3`). |
 | Rad Rodgers | *Rad*: ammo, extra lives, gems, totals, and the gems and secrets found in every level. |
 | Raft | *World*: the day, time played, time of day, weather and radio tower flag of a world `.rgd`, the game mode (Normal, Easy, Peaceful, Hardcore), and the stacks in every storage box with a Max crafting materials button. Free slots of the storage boxes can be filled with items by name, and the recipes of the research table can be learned one at a time or all at once. A second *Player* screen opens `RGD_Users.rgd` (in the `Player` folder): health, hunger and thirst, and the hotbar and inventory by item name in every world. Its **Max crafting materials** button fills the plain materials you carry (planks, palm leaves, scrap, plastic, rope, stone and the like) to the stack size of 20, and leaves tools, food and blueprints alone. |
@@ -811,7 +816,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (95)</summary>
+<summary><strong>T</strong> (98)</summary>
 
 | Game | Screen |
 |---|---|
@@ -859,6 +864,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Messenger | *Ninja*: each save slot's Time Shards, movement gear, play time, deaths and New Game Plus count, from `SaveGame.txt`. |
 | The Persistence | *Clone*: FAB chips, stem cells, Erebus tokens, and the health, dark matter, melee and stealth levels, for the campaign, Survivalist and Campaign+. |
 | The Planet Crafter | *Terraformer*: Terra tokens, the six terraformation levels of each planet, your oxygen, thirst and health, the game settings (free crafting, everything unlocked, unlocked trading, extractors, teleporters, drones and autocrafter), and the raw materials in your backpack by name (iron, cobalt, silicon, titanium, magnesium, aluminium, iridium, super alloy, zeolite, sulfur, osmium and the rest). A **Max crafting materials** button fills the free backpack slots, since every item takes one slot and the game has no stack size. Raising a count adds items to the backpack. |
+| The Plucky Squire | *Player*: light bulbs, the moves Jot knows, and the levels of the sword, the sword throw and the spin attack. |
 | The Sims (2000), The Sims Legacy Collection | One tab per family: funds (up to 9,999,999) and family friends, and for every Sim in the family the seven skills and six personality traits (0–1000, 100 per point on the game's bars) and job performance. Townies and visitors are on the *Values* tab with Advanced on. Open `Neighborhood.iff`. Sims carry their file name (`user00012`). |
 | The Sims 2 (incl. Legacy and Ultimate Collection) | One tab per family: funds, and for every Sim the seven skills and five personality traits (0–1000, 100 per point), job performance and aspiration score. Townies and the default families are on the *Values* tab with Advanced on. Open `N001_Neighborhood.package`. Sims carry their id, not their name. |
 | The Sims 3 | One tab per household, the most-played first: funds (up to 99,999,999), and for every Sim their lifetime reward points, lifetime happiness, celebrity level and points, job and school performance, needs (with a **Fill every need** button) and skills of every age group, including toddler, child and expansion skills, each up to its own highest level (with a **Max every skill** button). The supernatural type is shown but can't be changed. Open `<world>_0x….nhd` inside the town's `.sims3` folder in `Documents\Electronic Arts\The Sims 3\Saves`. The file grows when saved. |
@@ -908,6 +914,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Tropico 5 | *Dynasty*: the Swiss bank account of your dynasty, from the `.dyn.sav` file next to a save. The treasury, population and year are shown. |
 | TUNIC | *Fox*: money, flasks, berries, bombs, keys and offerings, weapons and tools, upgrade levels and hero relics, every card and the slots for them, golden trophies and the pages of the manual. |
 | Twine games (SugarCube) | *Story*: the numbers, flags, texts and lists of the moment you saved, with a filter. Opens saves exported to disk from the game's own menu. |
+| Two Point Campus | *Campus*: money, loans, salaries, and the energy and happiness of everyone on campus. *Career* (`career.csav`): Kudosh. |
+| Two Point Hospital | *Hospital*: money, loans, and the rank, experience, salary, energy and happiness of every doctor, nurse, assistant and janitor. *Career* (`career.csav`): Kudosh. |
 | Tyranny | *Party*: money, camping supplies, and each character's experience, attribute and talent points, attributes and skills, from the `.savegame` zip. |
 | TyranoScript and TyranoBuilder games | *Story*: the numbers, flags, texts and lists of every save slot, with a filter. *Shared file (`_sf.sav`)*: gallery and ending flags one by one or all at once. |
 
@@ -949,7 +957,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>W</strong> (29)</summary>
+<summary><strong>W</strong> (30)</summary>
 
 | Game | Screen |
 |---|---|
@@ -980,6 +988,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | World of Horror | *Unlocks*: unlock every achievement, mystery ending, enemy, event and pantheon entry the way the game itself records them (a plain "yes" unlocks nothing), with the unlock counts, the last run's character, items and mystery board, and the settings in `save.ito`. |
 | World War Z (and Aftermath) | *Survivor*: currency, coins, account level and the class perk levels, from `user_progression.dat`. |
 | WorldBox - God Simulator | *World*: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare), and the first village's stored resources, from `map.wbox`. |
+| WRATH: Aeon of Ruin | *Player*: health, armor, dark armor and the ammunition of every weapon. |
 | Wreckfest | *Driver*: credits, experience and tournament fame, from `career.cres`. The garage and parts files open as hex. |
 | WWE 2K Battlegrounds | *Roster*: whether the campaign is unlocked for each wrestler the save lists, from `WWE2KBATTLEGROUNDS.sav`. Unlock lists stay in the Tree. |
 

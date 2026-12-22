@@ -52449,3 +52449,201 @@ Antidotes
 
 Island unlocked
 = Остров открыт
+
+Air jump
+= Прыжок в воздухе
+
+Bits
+= Биты
+
+Bond
+= Связь
+
+Campus
+= Кампус
+
+Can jump attack
+= Может атаковать в прыжке
+
+Can spin attack
+= Может атаковать с вращением
+
+Can throw the sword
+= Может метать меч
+
+Cannon slag
+= Шлак для пушки
+
+Chainsaw Blaster rounds
+= Заряды бластера-бензопилы
+
+Christopher's items
+= Предметы Кристофера
+
+Crow skulls spent
+= Потрачено вороньих черепов
+
+Dark armor
+= Тёмная броня
+
+Dashes in the air
+= Рывки в воздухе
+
+Heals left
+= Осталось лечений
+
+Hospital
+= Больница
+
+Jumps in the air
+= Прыжки в воздухе
+
+Kudosh
+= Kudosh
+
+Lances
+= Копья
+
+Left to pay
+= Осталось выплатить
+
+Levels unlocked
+= Открыто уровней
+
+Life restored by a heal
+= Здоровья за одно лечение
+
+Light bulbs
+= Лампочки
+
+Loaded rounds
+= Патроны в оружии
+
+Loans
+= Кредиты
+
+Lollipops
+= Леденцы
+
+Megabeam
+= Мегалуч
+
+Most heals
+= Максимум лечений
+
+Most life
+= Максимум жизни
+
+Nick tickets
+= Билеты Ника
+
+People on campus
+= Люди в кампусе
+
+Platinum medals
+= Платиновые медали
+
+Ranking mode
+= Рейтинговый режим
+
+Recompile
+= Перекомпиляция
+
+Respawn
+= Возрождение
+
+Retcher cysts
+= Цисты рвотника
+
+Revolver rounds
+= Патроны револьвера
+
+Roberto's items
+= Предметы Роберто
+
+Roberto's storage box
+= Сундук Роберто
+
+Shotgun shells
+= Патроны дробовика
+
+Slow time
+= Замедление времени
+
+Spin attack level
+= Уровень атаки с вращением
+
+Spitter fangs
+= Клыки плевателя
+
+Story mode
+= Режим истории
+
+Sword throw level
+= Уровень броска меча
+
+Weapons unlocked
+= Открыто оружия
+
+Zombie medals
+= Зомби-медали
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Money, loans, and every staff member's rank, experience, salary, energy and happiness. Close the game first.
+= <number>.sav из %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Деньги, кредиты, а также ранг, опыт, зарплата, энергия и счастье каждого сотрудника. Сначала закройте игру.
+
+Game screen: money, loans, and every staff member's rank, experience, salary, energy and happiness
+= Экран игры: деньги, кредиты, а также ранг, опыт, зарплата, энергия и счастье каждого сотрудника
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Money, loans, salaries, and the energy and happiness of everyone on campus. Close the game first.
+= <number>.sav из %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Деньги, кредиты, зарплаты, а также энергия и счастье всех в кампусе. Сначала закройте игру.
+
+Game screen: money, loans, salaries, and the energy and happiness of everyone on campus
+= Экран игры: деньги, кредиты, зарплаты, а также энергия и счастье всех в кампусе
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. The Kudosh you spend on new items. Close the game first.
+= career.csav из %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Kudosh, которые тратятся на новые предметы. Сначала закройте игру.
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. The Kudosh you spend on new items. Close the game first.
+= career.csav из %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Kudosh, которые тратятся на новые предметы. Сначала закройте игру.
+
+<map>.sav from <Steam>\steamapps\common\WRATH\kp1\data\profiles. Health, armor and the ammunition of every weapon. Close the game first.
+= <map>.sav из <Steam>\steamapps\common\WRATH\kp1\data\profiles. Здоровье, броня и патроны каждого оружия. Сначала закройте игру.
+
+Game screen: health, armor and the ammunition of every weapon
+= Экран игры: здоровье, броня и патроны каждого оружия
+
+Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, abilities, weapons, and jumps and dashes in the air. Close the game first.
+= Recompile.sav из %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Биты, способности, оружие, а также прыжки и рывки в воздухе. Сначала закройте игру.
+
+Game screen: bits, abilities, weapons, and jumps and dashes in the air
+= Экран игры: биты, способности, оружие, а также прыжки и рывки в воздухе
+
+slot1.sav from %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Money, life, stamina and heals. Close the game first.
+= slot1.sav из %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Деньги, жизнь, выносливость и лечения. Сначала закройте игру.
+
+Game screen: money, life, stamina and heals
+= Экран игры: деньги, жизнь, выносливость и лечения
+
+PlayerSlot<n>.sav from %LOCALAPPDATA%\Storybook\Saved\SaveGames. Light bulbs, moves and sword upgrades. Close the game first.
+= PlayerSlot<n>.sav из %LOCALAPPDATA%\Storybook\Saved\SaveGames. Лампочки, приёмы и улучшения меча. Сначала закройте игру.
+
+Game screen: light bulbs, moves and sword upgrades
+= Экран игры: лампочки, приёмы и улучшения меча
+
+lollipop.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode. Close the game first.
+= lollipop.sav из %LOCALAPPDATA%\<game>\Saved\SaveGames. Медали, здоровье, леденцы, заряды бластера-бензопилы и билеты Ника, в режиме истории и рейтинговом режиме. Сначала закройте игру.
+
+Game screen: medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode
+= Экран игры: медали, здоровье, леденцы, заряды бластера-бензопилы и билеты Ника, в режиме истории и рейтинговом режиме
+
+GameSave.sav from %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. The crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked. Close the game first.
+= GameSave.sav из %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. Потраченные вороньи черепа (уменьшите число, чтобы потратить их снова), открытые оружие и уровни. Сначала закройте игру.
+
+Game screen: the crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked
+= Экран игры: потраченные вороньи черепа (уменьшите число, чтобы потратить их снова), открытые оружие и уровни
+
+FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box. Close the game first.
+= FobiaSave<n>.sav из %LOCALAPPDATA%\Fobia\Saved\SaveGames. Здоровье, очки улучшений, патроны в оружии и количество каждого предмета с собой и в сундуке. Сначала закройте игру.
+
+Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
+= Экран игры: здоровье, очки улучшений, патроны в оружии и количество каждого предмета с собой и в сундуке

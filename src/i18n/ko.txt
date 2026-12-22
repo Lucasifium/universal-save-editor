@@ -52608,3 +52608,201 @@ Antidotes
 
 Island unlocked
 = 섬 해제됨
+
+Air jump
+= 공중 점프
+
+Bits
+= 비트
+
+Bond
+= 결합
+
+Campus
+= 캠퍼스
+
+Can jump attack
+= 점프 공격 가능
+
+Can spin attack
+= 회전 공격 가능
+
+Can throw the sword
+= 검 던지기 가능
+
+Cannon slag
+= 캐논 슬래그
+
+Chainsaw Blaster rounds
+= 전기톱 블래스터 탄약
+
+Christopher's items
+= 크리스토퍼의 아이템
+
+Crow skulls spent
+= 사용한 까마귀 해골
+
+Dark armor
+= 어둠의 방어구
+
+Dashes in the air
+= 공중 대시 횟수
+
+Heals left
+= 남은 회복 횟수
+
+Hospital
+= 병원
+
+Jumps in the air
+= 공중 점프 횟수
+
+Kudosh
+= Kudosh
+
+Lances
+= 랜스
+
+Left to pay
+= 남은 상환액
+
+Levels unlocked
+= 해금한 레벨
+
+Life restored by a heal
+= 회복 1회당 생명력
+
+Light bulbs
+= 전구
+
+Loaded rounds
+= 장전된 탄약
+
+Loans
+= 대출 목록
+
+Lollipops
+= 막대사탕
+
+Megabeam
+= 메가빔
+
+Most heals
+= 최대 회복 횟수
+
+Most life
+= 최대 생명력
+
+Nick tickets
+= 닉 티켓
+
+People on campus
+= 캠퍼스에 있는 사람
+
+Platinum medals
+= 플래티넘 메달
+
+Ranking mode
+= 랭킹 모드
+
+Recompile
+= 재컴파일
+
+Respawn
+= 부활
+
+Retcher cysts
+= 레처 낭포
+
+Revolver rounds
+= 리볼버 탄약
+
+Roberto's items
+= 호베르투의 아이템
+
+Roberto's storage box
+= 호베르투의 보관함
+
+Shotgun shells
+= 샷건 탄약
+
+Slow time
+= 시간 감속
+
+Spin attack level
+= 회전 공격 레벨
+
+Spitter fangs
+= 스피터 송곳니
+
+Story mode
+= 스토리 모드
+
+Sword throw level
+= 검 던지기 레벨
+
+Weapons unlocked
+= 해금한 무기
+
+Zombie medals
+= 좀비 메달
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Money, loans, and every staff member's rank, experience, salary, energy and happiness. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud의 <number>.sav. 돈, 대출, 모든 직원의 직급, 경험치, 급여, 에너지, 행복. 먼저 게임을 종료하세요.
+
+Game screen: money, loans, and every staff member's rank, experience, salary, energy and happiness
+= 게임 화면: 돈, 대출, 모든 직원의 직급, 경험치, 급여, 에너지, 행복
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Money, loans, salaries, and the energy and happiness of everyone on campus. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud의 <number>.sav. 돈, 대출, 급여, 캠퍼스에 있는 모든 사람의 에너지와 행복. 먼저 게임을 종료하세요.
+
+Game screen: money, loans, salaries, and the energy and happiness of everyone on campus
+= 게임 화면: 돈, 대출, 급여, 캠퍼스에 있는 모든 사람의 에너지와 행복
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. The Kudosh you spend on new items. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud의 career.csav. 새 아이템에 쓰는 Kudosh. 먼저 게임을 종료하세요.
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. The Kudosh you spend on new items. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud의 career.csav. 새 아이템에 쓰는 Kudosh. 먼저 게임을 종료하세요.
+
+<map>.sav from <Steam>\steamapps\common\WRATH\kp1\data\profiles. Health, armor and the ammunition of every weapon. Close the game first.
+= <Steam>\steamapps\common\WRATH\kp1\data\profiles의 <map>.sav. 체력, 방어구와 모든 무기의 탄약. 먼저 게임을 종료하세요.
+
+Game screen: health, armor and the ammunition of every weapon
+= 게임 화면: 체력, 방어구와 모든 무기의 탄약
+
+Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, abilities, weapons, and jumps and dashes in the air. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Phigames\Recompile의 Recompile.sav. 비트, 능력, 무기, 공중 점프와 대시 횟수. 먼저 게임을 종료하세요.
+
+Game screen: bits, abilities, weapons, and jumps and dashes in the air
+= 게임 화면: 비트, 능력, 무기, 공중 점프와 대시 횟수
+
+slot1.sav from %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Money, life, stamina and heals. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates의 slot1.sav. 돈, 생명력, 스태미나, 회복 횟수. 먼저 게임을 종료하세요.
+
+Game screen: money, life, stamina and heals
+= 게임 화면: 돈, 생명력, 스태미나, 회복 횟수
+
+PlayerSlot<n>.sav from %LOCALAPPDATA%\Storybook\Saved\SaveGames. Light bulbs, moves and sword upgrades. Close the game first.
+= %LOCALAPPDATA%\Storybook\Saved\SaveGames의 PlayerSlot<n>.sav. 전구, 동작, 검 강화. 먼저 게임을 종료하세요.
+
+Game screen: light bulbs, moves and sword upgrades
+= 게임 화면: 전구, 동작, 검 강화
+
+lollipop.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode. Close the game first.
+= %LOCALAPPDATA%\<game>\Saved\SaveGames의 lollipop.sav. 메달, 체력, 막대사탕, 전기톱 블래스터 탄약, 닉 티켓(스토리 모드와 랭킹 모드). 먼저 게임을 종료하세요.
+
+Game screen: medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode
+= 게임 화면: 메달, 체력, 막대사탕, 전기톱 블래스터 탄약, 닉 티켓(스토리 모드와 랭킹 모드)
+
+GameSave.sav from %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. The crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked. Close the game first.
+= %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames의 GameSave.sav. 사용한 까마귀 해골(줄이면 다시 쓸 수 있음), 해금한 무기와 레벨. 먼저 게임을 종료하세요.
+
+Game screen: the crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked
+= 게임 화면: 사용한 까마귀 해골(줄이면 다시 쓸 수 있음), 해금한 무기와 레벨
+
+FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box. Close the game first.
+= %LOCALAPPDATA%\Fobia\Saved\SaveGames의 FobiaSave<n>.sav. 체력, 강화 포인트, 장전된 탄약, 소지하거나 보관함에 둔 아이템의 개수. 먼저 게임을 종료하세요.
+
+Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
+= 게임 화면: 체력, 강화 포인트, 장전된 탄약, 소지하거나 보관함에 둔 아이템의 개수

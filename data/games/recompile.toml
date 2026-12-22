@@ -1,0 +1,38 @@
+name = "Recompile"
+tab = "Player"
+accent = [90, 200, 220]
+kind = "Recompile save"
+markers = ["/Player/Bits"]
+subtitle = '''Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, abilities, weapons, and jumps and dashes in the air. Close the game first.'''
+tiles = [["Bits", "/Player/Bits"]]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Bits", "/Player/Bits"],
+    ["Jumps in the air", "/Player/Jumps in the air"],
+    ["Dashes in the air", "/Player/Dashes in the air"],
+]
+
+[[sections]]
+title = "Abilities"
+rows = [
+    ["Air jump", "/Abilities/Air jump"],
+    ["Dash", "/Abilities/Dash"],
+    ["Glide", "/Abilities/Glide"],
+    ["Fly", "/Abilities/Fly"],
+    ["Slow time", "/Abilities/Slow time"],
+    ["Bond", "/Abilities/Bond"],
+    ["Block", "/Abilities/Block"],
+    ["Respawn", "/Abilities/Respawn"],
+    ["Recompile", "/Abilities/Recompile"],
+]
+
+[[sections]]
+title = "Weapons"
+rows = [
+    ["Rifle", "/Weapons/Rifle"],
+    ["Shotgun", "/Weapons/Shotgun"],
+    ["Grenade", "/Weapons/Grenade"],
+    ["Megabeam", "/Weapons/Megabeam"],
+]

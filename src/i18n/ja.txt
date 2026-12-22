@@ -52593,3 +52593,201 @@ Antidotes
 
 Island unlocked
 = 解放済みの島
+
+Air jump
+= 空中ジャンプ
+
+Bits
+= ビット
+
+Bond
+= ボンド
+
+Campus
+= キャンパス
+
+Can jump attack
+= ジャンプ攻撃が使える
+
+Can spin attack
+= 回転攻撃が使える
+
+Can throw the sword
+= 剣を投げられる
+
+Cannon slag
+= キャノンのスラグ
+
+Chainsaw Blaster rounds
+= チェーンソーブラスターの弾
+
+Christopher's items
+= クリストファーの持ち物
+
+Crow skulls spent
+= 使ったカラスの頭骨
+
+Dark armor
+= ダークアーマー
+
+Dashes in the air
+= 空中ダッシュの回数
+
+Heals left
+= 残りの回復回数
+
+Hospital
+= 病院
+
+Jumps in the air
+= 空中ジャンプの回数
+
+Kudosh
+= Kudosh
+
+Lances
+= ランス
+
+Left to pay
+= 残りの返済額
+
+Levels unlocked
+= 解放したレベル
+
+Life restored by a heal
+= 回復1回の回復量
+
+Light bulbs
+= 電球
+
+Loaded rounds
+= 装填済みの弾
+
+Loans
+= 借入金一覧
+
+Lollipops
+= ロリポップ
+
+Megabeam
+= メガビーム
+
+Most heals
+= 回復回数の最大値
+
+Most life
+= ライフの最大値
+
+Nick tickets
+= ニックチケット
+
+People on campus
+= キャンパスにいる人
+
+Platinum medals
+= プラチナメダル
+
+Ranking mode
+= ランキングモード
+
+Recompile
+= リコンパイル
+
+Respawn
+= リスポーン
+
+Retcher cysts
+= レッチャーの嚢胞
+
+Revolver rounds
+= リボルバーの弾
+
+Roberto's items
+= ロベルトの持ち物
+
+Roberto's storage box
+= ロベルトの収納箱
+
+Shotgun shells
+= ショットガンの弾
+
+Slow time
+= スロータイム
+
+Spin attack level
+= 回転攻撃レベル
+
+Spitter fangs
+= スピッターの牙
+
+Story mode
+= ストーリーモード
+
+Sword throw level
+= 剣投げレベル
+
+Weapons unlocked
+= 解放した武器
+
+Zombie medals
+= ゾンビメダル
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Money, loans, and every staff member's rank, experience, salary, energy and happiness. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud の <number>.sav。お金、借入金、スタッフ全員のランク・経験値・給料・エネルギー・幸福度。先にゲームを終了してください。
+
+Game screen: money, loans, and every staff member's rank, experience, salary, energy and happiness
+= ゲーム画面: お金、借入金、スタッフ全員のランク・経験値・給料・エネルギー・幸福度
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Money, loans, salaries, and the energy and happiness of everyone on campus. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud の <number>.sav。お金、借入金、給料、キャンパスにいる全員のエネルギーと幸福度。先にゲームを終了してください。
+
+Game screen: money, loans, salaries, and the energy and happiness of everyone on campus
+= ゲーム画面: お金、借入金、給料、キャンパスにいる全員のエネルギーと幸福度
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. The Kudosh you spend on new items. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud の career.csav。新しいアイテムに使う Kudosh。先にゲームを終了してください。
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. The Kudosh you spend on new items. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud の career.csav。新しいアイテムに使う Kudosh。先にゲームを終了してください。
+
+<map>.sav from <Steam>\steamapps\common\WRATH\kp1\data\profiles. Health, armor and the ammunition of every weapon. Close the game first.
+= <Steam>\steamapps\common\WRATH\kp1\data\profiles の <map>.sav。体力、アーマー、各武器の弾薬。先にゲームを終了してください。
+
+Game screen: health, armor and the ammunition of every weapon
+= ゲーム画面: 体力、アーマー、各武器の弾薬
+
+Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, abilities, weapons, and jumps and dashes in the air. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Phigames\Recompile の Recompile.sav。ビット、アビリティ、武器、空中ジャンプと空中ダッシュの回数。先にゲームを終了してください。
+
+Game screen: bits, abilities, weapons, and jumps and dashes in the air
+= ゲーム画面: ビット、アビリティ、武器、空中ジャンプと空中ダッシュの回数
+
+slot1.sav from %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Money, life, stamina and heals. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates の slot1.sav。お金、ライフ、スタミナ、回復回数。先にゲームを終了してください。
+
+Game screen: money, life, stamina and heals
+= ゲーム画面: お金、ライフ、スタミナ、回復回数
+
+PlayerSlot<n>.sav from %LOCALAPPDATA%\Storybook\Saved\SaveGames. Light bulbs, moves and sword upgrades. Close the game first.
+= %LOCALAPPDATA%\Storybook\Saved\SaveGames の PlayerSlot<n>.sav。電球、アクション、剣の強化。先にゲームを終了してください。
+
+Game screen: light bulbs, moves and sword upgrades
+= ゲーム画面: 電球、アクション、剣の強化
+
+lollipop.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode. Close the game first.
+= %LOCALAPPDATA%\<game>\Saved\SaveGames の lollipop.sav。メダル、体力、ロリポップ、チェーンソーブラスターの弾、ニックチケット（ストーリーモードとランキングモード）。先にゲームを終了してください。
+
+Game screen: medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode
+= ゲーム画面: メダル、体力、ロリポップ、チェーンソーブラスターの弾、ニックチケット（ストーリーモードとランキングモード）
+
+GameSave.sav from %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. The crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked. Close the game first.
+= %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames の GameSave.sav。使ったカラスの頭骨（減らすとまた使えます）、解放した武器とレベル。先にゲームを終了してください。
+
+Game screen: the crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked
+= ゲーム画面: 使ったカラスの頭骨（減らすとまた使えます）、解放した武器とレベル
+
+FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box. Close the game first.
+= %LOCALAPPDATA%\Fobia\Saved\SaveGames の FobiaSave<n>.sav。体力、強化ポイント、装填済みの弾、持ち物と収納箱のアイテムの数。先にゲームを終了してください。
+
+Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
+= ゲーム画面: 体力、強化ポイント、装填済みの弾、持ち物と収納箱のアイテムの数
