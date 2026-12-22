@@ -7451,7 +7451,7 @@ A PlayStation save (memory card, .mcs, .psx or .psv) of the 1997 game. Credits, 
 = 1997년 게임의 PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 크레딧, 일수, 모든 라이선스 테스트 메달, 모든 리그, 스페셜 이벤트, 스팟 레이스의 결과를 편집합니다.
 
 Close the emulator first. The licence tests and race results show the medal or place you got. The garage lists your cars; their colour and dirtiness can be changed. Tuning parts are not edited yet.
-= 먼저 에뮬레이터를 닫으세요. 라이선스 테스트와 레이스 결과에는 획득한 메달 또는 순위가 표시되며, 세이브의 체크섬이 다시 기록됩니다. 차고에 보유한 자동차가 표시되며 색상과 오염도를 바꿀 수 있습니다. 튜닝 부품은 아직 편집할 수 없습니다.
+= 먼저 에뮬레이터를 닫으세요. 라이선스 테스트와 레이스 결과에는 획득한 메달 또는 순위가 표시됩니다. 차고에 보유한 자동차가 표시되며 색상과 오염도를 바꿀 수 있습니다. 튜닝 부품은 아직 편집할 수 없습니다.
 
 Level (up to 300), free skill points and free mastery points. The rest of the character is not mapped yet.
 = 레벨(최대 300), 남은 스킬 포인트, 남은 숙련 포인트입니다. 캐릭터의 나머지 부분은 아직 분석되지 않았습니다.
@@ -7721,7 +7721,7 @@ A decrypted 3DS savedata.dat. Apple gems and the four kinds of shards.
 = 복호화된 3DS savedata.dat. 사과 보석과 네 종류의 조각을 편집합니다.
 
 A decrypted 3DS system0.dat. Coins, StreetPass count, online wins and losses, and VR points.
-= 복호화된 3DS system0.dat. 코인, StreetPass 횟수, 온라인 승리와 패배, VR 포인트를 편집하며, 세이브의 체크섬이 다시 기록됩니다.
+= 복호화된 3DS system0.dat. 코인, StreetPass 횟수, 온라인 승리와 패배, VR 포인트를 편집합니다.
 
 A done
 = A 완료
@@ -10692,10 +10692,10 @@ GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off
 = GMP는 게임에서 99,999,999로 제한됩니다. 편집하기 전에 게임을 종료하고 해당 게임의 Steam Cloud를 끄세요.
 
 GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
-= GTA3sf*.b. 돈은 두 곳에 보관됩니다. 체력, 방어구, 소지한 무기와 탄약을 바꿀 수 있으며, 세이브의 체크섬이 다시 기록됩니다.
+= GTA3sf*.b. 돈은 두 곳에 보관됩니다. 체력, 방어구, 소지한 무기와 탄약을 바꿀 수 있습니다.
 
 GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
-= GTAVCsf*.b. 돈은 두 곳에 보관됩니다. 체력, 방어구, 소지한 무기와 탄약을 바꿀 수 있으며, 세이브의 체크섬이 다시 기록됩니다.
+= GTAVCsf*.b. 돈은 두 곳에 보관됩니다. 체력, 방어구, 소지한 무기와 탄약을 바꿀 수 있습니다.
 
 Gadgets (count)
 = 가젯 (개수)
@@ -19706,7 +19706,7 @@ A PlayStation save (memory card, .mcs, .psx or .psv). The unlocked characters, t
 = PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 해금된 캐릭터, 트랙, 메뉴와 네 개의 어드벤처 슬롯 각각의 월드 문, 모든 트로피, 렐릭, CTR 토큰, 보스 열쇠, 젬, N. Oxide 챌린지를 편집합니다.
 
 Close the emulator first. Giving a Gold or Platinum relic also gives the lower relics, as the game expects.
-= 먼저 에뮬레이터를 종료하세요. 골드 또는 플래티넘 렐릭을 주면 게임이 기대하는 대로 하위 렐릭도 함께 주어지며, 세이브의 체크섬은 다시 기록됩니다.
+= 먼저 에뮬레이터를 종료하세요. 골드 또는 플래티넘 렐릭을 주면 게임이 기대하는 대로 하위 렐릭도 함께 주어집니다.
 
 World doors, slot 1
 = 월드 문, 슬롯 1
@@ -20627,7 +20627,7 @@ Free release once wasted
 = 사망 시 무료 석방
 
 GTASAsf*.b (the 2005 PC release). Money (both copies), health and armor, body stats, skills, weapons and ammunition, story line and options.
-= GTASAsf*.b(2005년 PC 버전)입니다. 돈(두 사본 모두), 체력과 방어구, 신체 능력치, 스킬, 무기와 탄약, 스토리 라인, 옵션을 편집하며, 세이브의 체크섬은 다시 기록됩니다.
+= GTASAsf*.b(2005년 PC 버전)입니다. 돈(두 사본 모두), 체력과 방어구, 신체 능력치, 스킬, 무기와 탄약, 스토리 라인, 옵션을 편집합니다.
 
 Infinite sprint
 = 무한 전력 질주
@@ -21311,7 +21311,7 @@ Items ({0})
 = 아이템 ({0})
 
 Level and HP come from experience and gear, so they are shown but not edited. Materials you have never picked up aren't in the save yet.
-= 레벨과 HP는 경험치와 장비에서 정해지므로 표시만 되고 편집되지 않습니다. 한 번도 획득하지 않은 재료는 아직 세이브에 없습니다. 게임에서 테스트했습니다.
+= 레벨과 HP는 경험치와 장비에서 정해지므로 표시만 되고 편집되지 않습니다. 한 번도 획득하지 않은 재료는 아직 세이브에 없습니다.
 
 Loot ({0})
 = 전리품 ({0})
@@ -30959,16 +30959,16 @@ Every PlayerPref by name (coins, unlocks, settings): ints, decimals and text, wr
 = 모든 PlayerPref를 이름별로 표시합니다(코인, 잠금 해제, 설정): 정수, 소수, 텍스트를 자료형 그대로 다시 기록합니다. Windows에서는 레지스트리에서 읽고 저장할 때 다시 가져옵니다. 먼저 게임을 닫으세요
 
 Every file in every save folder on the card opens on its own (Tools › Open another file in this archive) and is written back with the card's error-correction codes made again; use the value search for the numbers. .ps2 images with ECC and .bin images without
-= 카드의 모든 세이브 폴더에 있는 모든 파일이 개별적으로 열리며(도구 › 이 아카이브의 다른 파일 열기) 카드의 오류 정정 코드를 다시 계산해 기록합니다. 숫자는 값 검색을 사용하세요. ECC가 있는 .ps2 이미지와 ECC가 없는 .bin 이미지. 기준 도구인 mymc로 만든 카드에서 확인했습니다
+= 카드의 모든 세이브 폴더에 있는 모든 파일이 개별적으로 열리며(도구 › 이 아카이브의 다른 파일 열기) 카드의 오류 정정 코드를 다시 계산해 기록합니다. 숫자는 값 검색을 사용하세요. ECC가 있는 .ps2 이미지와 ECC가 없는 .bin 이미지
 
 Every save the Xbox app keeps, listed under the names the game gave them; each opens like the same game's Steam save (the game's screen if it has one) and is written back in place. Let the Xbox app finish syncing first
 = Xbox 앱이 보관하는 모든 세이브를 게임이 붙인 이름으로 표시합니다. 각각 같은 게임의 Steam 세이브와 똑같이 열리며(게임 화면이 있으면 해당 화면) 그 자리에 다시 기록됩니다. Xbox 앱의 동기화가 끝날 때까지 기다리세요
 
 Every value by name (numbers, flags, text, lists), written back with its own type; dates, byte arrays and class names are kept as they were
-= 모든 값을 이름별로 표시하며(숫자, 플래그, 텍스트, 목록) 각자의 자료형으로 다시 기록합니다. 날짜, 바이트 배열, 클래스 이름은 그대로 유지됩니다. 공개 샘플 파일 66개로 확인했으며 각각 바이트 단위로 동일하게 다시 기록되었습니다
+= 모든 값을 이름별로 표시하며(숫자, 플래그, 텍스트, 목록) 각자의 자료형으로 다시 기록합니다. 날짜, 바이트 배열, 클래스 이름은 그대로 유지됩니다
 
 Every value by name (numbers, flags, text, lists, maps), written back with its own kind; dates, bytes and shared references are kept as they were. Covers Friday Night Funkin' and its engines and mods
-= 모든 값을 이름별로 표시하며(숫자, 플래그, 텍스트, 목록, 맵) 각자의 종류로 다시 기록합니다. 날짜, 바이트, 공유 참조는 그대로 유지됩니다. Friday Night Funkin'과 그 엔진 및 모드를 지원합니다. 공개된 Friday Night Funkin' 세이브로 확인했으며 바이트 단위로 동일하게 다시 기록되었습니다
+= 모든 값을 이름별로 표시하며(숫자, 플래그, 텍스트, 목록, 맵) 각자의 종류로 다시 기록합니다. 날짜, 바이트, 공유 참조는 그대로 유지됩니다. Friday Night Funkin'과 그 엔진 및 모드를 지원합니다
 
 File A.rxdata, File B.rxdata … (backups\\ holds the game's own backups)
 = File A.rxdata, File B.rxdata … (backups\에 게임 자체 백업이 있음)
@@ -31494,7 +31494,7 @@ Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotg
 = 게임 화면: 녹색 젤, 함정 부품, 권총, 샷건, 소총, 매그넘, Agony Crossbow의 무기 업그레이드 레벨, inventory.zwei의 능력치 업그레이드(체크섬은 저장할 때 다시 기록됨)
 
 Game screen: health, armour, ammo by type (9mm, .357, buckshot, uranium and the rest) and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
-= 게임 화면: 체력, 방어구, 종류별 탄약(9mm, . 357, 산탄, 우라늄 등)과 각 무기의 탄창을 그 자리에서 변경합니다. 0이라서 게임이 생략한 값(방어구 없음, 빈 탄창)은 설정할 수 없습니다.
+= 게임 화면: 체력, 방어구, 종류별 탄약(9mm, .357, 산탄, 우라늄 등)과 각 무기의 탄창을 그 자리에서 변경합니다. 0이라서 게임이 생략한 값(방어구 없음, 빈 탄창)은 설정할 수 없습니다.
 
 Game screen: health, armour, flashlight, ammo by type and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
 = 게임 화면: 체력, 방어구, 손전등, 종류별 탄약, 각 무기의 탄창을 그 자리에서 변경합니다. 0이라서 게임이 생략한 값(방어구 없음, 빈 탄창)은 설정할 수 없습니다.
@@ -31686,7 +31686,7 @@ Game screen: munny, difficulty, magic levels, each party member's level, experie
 = 게임 화면: munny, 난이도, 마법 레벨, 각 파티원의 레벨, 경험치, HP, MP, 보너스, 모든 아이템의 보유량. KHIIFM_WW.png의 각 세이브 슬롯별로 표시됩니다(슬롯은 PlayStation 2 Final Mix 세이브이며, 이 체크섬과 이미지의 체크섬이 다시 기록됩니다)
 
 Game screen: munny, difficulty, magic levels, each party member's level, experience, HP, MP and bonuses, and the stock of every item, weapon, armor, accessory, key item and synthesis material, with a Max crafting materials button for the synthesis materials. USA, Europe, Japanese and Final Mix saves
-= 게임 화면: munny, 난이도, 마법 레벨, 각 파티원의 레벨, 경험치, HP, MP, 보너스, 모든 아이템, 무기, 방어구, 액세서리, 키 아이템, 합성 재료의 보유량. 합성 재료용 제작 재료 최대로 버튼이 있습니다. USA, Europe, Japanese, Final Mix 세이브를 지원하며,
+= 게임 화면: munny, 난이도, 마법 레벨, 각 파티원의 레벨, 경험치, HP, MP, 보너스, 모든 아이템, 무기, 방어구, 액세서리, 키 아이템, 합성 재료의 보유량. 합성 재료용 제작 재료 최대로 버튼이 있습니다. USA, Europe, Japanese, Final Mix 세이브를 지원합니다
 
 Game screen: munny, difficulty, magic levels, the ten party members' level, experience, HP, MP, AP, strength, defense and weapon, and the stock of every item, for each save slot in KHFM_WW.png (the slots are the PlayStation 2 game's own saves; the picture's checksum is written again)
 = 게임 화면: munny, 난이도, 마법 레벨, 파티원 열 명의 레벨, 경험치, HP, MP, AP, 힘, 방어력, 무기, 모든 아이템의 보유량. KHFM_WW.png의 각 세이브 슬롯별로 표시됩니다(슬롯은 PlayStation 2 게임 자체의 세이브이며, 이미지의 체크섬이 다시 기록됩니다)
@@ -31882,7 +31882,7 @@ Game screen: the player's and the station's money, popularity and station level.
 = 게임 화면: 플레이어와 스테이션의 돈, 인기도, 스테이션 레벨. 일반 Unreal GVAS입니다
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
-= 게임 화면: 플레이어의 크레딧. 세이브가 크레딧을 보관하는 세 곳(정보 줄, 플레이어 진영 계정, 통계) 모두에 기록됩니다. 그 외 모든 것은 XML 트리에 있습니다. . xml. gz를 직접 열고 다시 압축합니다.
+= 게임 화면: 플레이어의 크레딧. 세이브가 크레딧을 보관하는 세 곳(정보 줄, 플레이어 진영 계정, 통계) 모두에 기록됩니다. 그 외 모든 것은 XML 트리에 있습니다. .xml.gz를 직접 열고 다시 압축합니다.
 
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = 게임 화면: 인벤토리에 있는 모든 무기, 의상, 액세서리, 총알, 재료의 수량(아이템 이름 포함). 세이브는 AES-256으로 암호화된 블록이며(최신 버전은 끝에 HMAC 포함), 자동으로 열고 다시 봉인합니다
@@ -33392,13 +33392,13 @@ Game screen: money, guild rank, and the totals the game keeps (money earned, ene
 = 게임 화면: 돈, 길드 등급, 게임이 집계하는 합계(번 돈, 처치한 적, 클리어한 던전, 최장 콤보, 플레이 시간)
 
 Game screen: money, store level and points, the store upgrade and storage levels and the day. Easy Save 3 data
-= 게임 화면: 돈, 상점 레벨과 포인트, 상점 업그레이드와 창고 레벨, 날짜. Easy Save 3 데이터이며, 공개된 세이브로 확인했습니다
+= 게임 화면: 돈, 상점 레벨과 포인트, 상점 업그레이드와 창고 레벨, 날짜. Easy Save 3 데이터입니다
 
 Game screen: pesos. Every other inventory count and story flag is in the Tree
 = 게임 화면: 페소. 그 밖의 모든 인벤토리 수량과 스토리 플래그는 트리에 있습니다
 
 Game screen: the Covenant level you play at, the highest Covenant unlocked and the story progress. Plain JSON
-= 게임 화면: 플레이 중인 서약 레벨, 해제된 가장 높은 서약, 스토리 진행도. 일반 JSON이며, 공개된 세이브로 확인했습니다
+= 게임 화면: 플레이 중인 서약 레벨, 해제된 가장 높은 서약, 스토리 진행도. 일반 JSON입니다
 
 Guild rank
 = 길드 등급
@@ -33468,7 +33468,7 @@ metagameSave.json from AppData\\LocalLow\\Shiny Shoe\\MonsterTrain2 (plain JSON)
 
 # Escape from Duckov
 Game screen: money, experience and the day. Easy Save 3 data (the game's own quirk of writing a value without its key is read)
-= 게임 화면: 돈, 경험치, 날짜. Easy Save 3 데이터입니다 (키 없이 값을 쓰는 게임 고유의 특성도 읽어 들입니다). 공개된 세이브로 확인했습니다
+= 게임 화면: 돈, 경험치, 날짜. Easy Save 3 데이터입니다 (키 없이 값을 쓰는 게임 고유의 특성도 읽어 들입니다)
 
 Operator
 = 오퍼레이터
@@ -33478,7 +33478,7 @@ Save_<n>.sav from AppData\\LocalLow\\TeamSoda\\Duckov\\Saves (the .bac files bes
 
 # Into the Breach
 Game screen: which squads are unlocked and the totals the game keeps (games played, enemies killed, islands secured, pods, total score). The Lua profile is edited in place
-= 게임 화면: 해제된 분대와 게임이 집계하는 합계(플레이한 게임, 처치한 적, 확보한 섬, 포드, 총점). Lua 프로필은 제자리에서 편집됩니다. 공개된 프로필로 확인했습니다
+= 게임 화면: 해제된 분대와 게임이 집계하는 합계(플레이한 게임, 처치한 적, 확보한 섬, 포드, 총점). Lua 프로필은 제자리에서 편집됩니다
 
 Island unlocked
 = 섬 해제됨
@@ -34308,7 +34308,7 @@ Game screen: each party member's health and energy (current and maximum), streng
 = 게임 화면: 각 파티원의 체력과 에너지(현재 및 최대), 근력, 민첩, 활력, 의지력, 미사용 스킬 포인트, 모든 스킬의 레벨, 그리고 참고용으로 표시되는 클래스, 레벨, 경험치. GRIM 헤더와 zlib 데이터를 풀었다가 다시 패킹합니다
 
 Game screen: experience, games played and campaigns in the profile, and each save slot's credits, day, hours used, missions played and rewinds left. The Lua text from the game's serializer is edited in place
-= 게임 화면: 프로필의 경험치, 플레이한 게임 수, 캠페인, 그리고 각 세이브 슬롯의 크레딧, 날짜, 사용 시간, 플레이한 임무, 남은 되감기. 게임 직렬화기의 Lua 텍스트를 제자리에서 편집합니다. 공개된 프로필로 확인했으며
+= 게임 화면: 프로필의 경험치, 플레이한 게임 수, 캠페인, 그리고 각 세이브 슬롯의 크레딧, 날짜, 사용 시간, 플레이한 임무, 남은 되감기. 게임 직렬화기의 Lua 텍스트를 제자리에서 편집합니다
 
 Game screen: experience, level and the unspent attribute, skill, feat and specialization points of the character in global.dat. The 24-byte header and gzip layer are kept and packed again; the .NET data is edited in place
 = 게임 화면: global.dat에 있는 캐릭터의 경험치, 레벨, 미사용 능력치, 스킬, 특성, 전문화 포인트. 24바이트 헤더와 gzip 레이어는 유지한 채 다시 패킹하며, .NET 데이터는 제자리에서 편집합니다
@@ -36661,7 +36661,7 @@ data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userda
 = data000.bin(마지막 저장) 또는 data001Slot.bin(여관 저장) (위치: Steam\userdata\<account>\2054970\remote\win64_save). Steam 계정으로 열고 저장할 때 다시 암호화합니다. 골드와 림 크리스탈. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
 
 Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save
-= 게임 화면: 골드와 림 크리스탈. Steam 계정으로 복호화하고(일반 및 압축 저장) 저장할 때 다시 암호화합니다. 게임의 필드 이름으로 만들었으며
+= 게임 화면: 골드와 림 크리스탈. Steam 계정으로 복호화하고(일반 및 압축 저장) 저장할 때 다시 암호화합니다
 
 Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box by name with items you can add and a Max crafting materials button, pouch counts, armour upgrade levels, the decoration box and the charms in the equipment box, which you can also add. Encrypted saves open with your Steam account; saves from before the 2023 update open without it
 = 게임 화면: 제니, 카무라 포인트, 헌터 랭크, 마스터 랭크, 괴이 연구 레벨과 각 포인트, 이름이 표시되는 아이템 상자(아이템 추가와 제작 재료 최대 버튼), 파우치 수량, 방어구 강화 레벨, 장식주 상자, 추가도 할 수 있는 장비 상자의 호석. 암호화된 세이브는 Steam 계정으로 열리고, 2023년 업데이트 이전 세이브는 계정 없이 열립니다
@@ -39895,7 +39895,7 @@ A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs
 = GBA 에뮬레이터의 .sav 세이브입니다. 가장 최근 세이브의 코인과 포인트, 해금된 CO, 해금된 배틀 맵 그룹을 다룹니다.
 
 Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups
-= 게임 화면: 가장 최근 세이브의 코인과 포인트, 해금된 CO와 배틀 맵 그룹. 섹터의 체크섬이 다시 계산됩니다
+= 게임 화면: 가장 최근 세이브의 코인과 포인트, 해금된 CO와 배틀 맵 그룹
 
 # Fire Emblem: The Blazing Blade
 Strength / Magic

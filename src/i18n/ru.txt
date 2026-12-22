@@ -3486,10 +3486,10 @@ Game screen: characters, items and weapons unlocked by name, the highest Danger 
 = Экран игры: открытые персонажи, предметы и оружие по названиям, наибольший уровень опасности каждого персонажа, а также материалы, уровень и характеристики текущего забега
 
 Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forge, Boss Rush, outfits and statistics
-= Экран игры: руны, стволовые клетки боссов, все чертежи по названиям, Легендарная кузница, Boss Rush, костюмы и статистика. Контрольная сумма пересчитывается при сохранении
+= Экран игры: руны, стволовые клетки боссов, все чертежи по названиям, Легендарная кузница, Boss Rush, костюмы и статистика
 
 Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name.
-= Экран игры: монеты, ранги усилений, золотые яйца, а также все персонажи, уровни, оружие, арканы и реликвии по названиям. Контрольная сумма пересчитывается при сохранении.
+= Экран игры: монеты, ранги усилений, золотые яйца, а также все персонажи, уровни, оружие, арканы и реликвии по названиям.
 
 # # src/game_ui/brotato.rs
 
@@ -4199,7 +4199,7 @@ Manpower counts thousands. Stability runs from 0 to 100.
 # src/game_ui/isaac.rs, src/games.rs
 
 Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance
-= Экран игры: жетоны Эдема, серии побед, смерти и другие счётчики, все достижения, найденные предметы и испытания по названиям, а также отметки прохождения каждого персонажа; для Rebirth, Afterbirth, Afterbirth+ и Repentance. Контрольная сумма записывается заново
+= Экран игры: жетоны Эдема, серии побед, смерти и другие счётчики, все достижения, найденные предметы и испытания по названиям, а также отметки прохождения каждого персонажа; для Rebirth, Afterbirth, Afterbirth+ и Repentance
 
 # src/game_ui/isaac.rs
 
@@ -6728,16 +6728,16 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Alucard's level, experienc
 = Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Уровень, опыт, HP, MP, сердца, характеристики, золото, снаряжение, реликвии, заклинания, фамильяры и комнаты телепортации Алукарда, а также количество каждого оружия, щита, брони и зелья.
 
 A PlayStation save (memory card, .mcs, .psx or .psv). Gil, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the 198 bag slots and the Triple Triad cards.
-= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Гил, опыт, HP и бонусы к характеристикам отряда, все запасённые заклинания, Guardian Forces, 198 слотов сумки и карты Triple Triad. Контрольная сумма сохранения записывается заново.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Гил, опыт, HP и бонусы к характеристикам отряда, все запасённые заклинания, Guardian Forces, 198 слотов сумки и карты Triple Triad.
 
 A PlayStation save (memory card, .mcs, .psx or .psv). War funds, each of the 20 units' job, level, experience, Brave, Faith and equipment, and the count of every weapon, helmet, armor, accessory and item.
-= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Военные средства, профессия, уровень, опыт, Brave, Faith и снаряжение каждого из 20 юнитов, а также количество каждого оружия, шлема, брони, аксессуара и предмета. Контрольная сумма сохранения записывается заново.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Военные средства, профессия, уровень, опыт, Brave, Faith и снаряжение каждого из 20 юнитов, а также количество каждого оружия, шлема, брони, аксессуара и предмета.
 
 A PlayStation save (memory card, .mcs, .psx or .psv), Director's Cut included. Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity.
 = Сохранение PlayStation (карта памяти, .mcs, .psx или .psv), включая Director's Cut. Крис или Джилл, здоровье, яд, использованные чернильные ленты, восемь слотов инвентаря и все 48 слотов ящика для предметов с предметом и количеством.
 
 A PlayStation 2 save (memory card, .psu or .psv) of the USA, Europe, Japanese or Final Mix release. Munny, difficulty, magic levels, each party member's level, experience, HP, MP and bonuses, and the stock of every item, weapon, armor, accessory, key item and synthesis material.
-= Сохранение PlayStation 2 (карта памяти, .psu или .psv) американского, европейского, японского или Final Mix издания. Манни, сложность, уровни магии, уровень, опыт, HP, MP и бонусы каждого члена отряда, а также запас каждого предмета, оружия, брони, аксессуара, ключевого предмета и материала для синтеза. Контрольная сумма сохранения записывается заново.
+= Сохранение PlayStation 2 (карта памяти, .psu или .psv) американского, европейского, японского или Final Mix издания. Манни, сложность, уровни магии, уровень, опыт, HP, MP и бонусы каждого члена отряда, а также запас каждого предмета, оружия, брони, аксессуара, ключевого предмета и материала для синтеза.
 
 Raises every synthesis material in the stock to 99, the most the stock can hold in the save. Items, weapons, armor, accessories and key items are left alone.
 = Поднимает каждый материал для синтеза в запасе до 99 — максимума, который запас может хранить в сохранении. Предметы, оружие, броня, аксессуары и ключевые предметы остаются без изменений.
@@ -6758,13 +6758,13 @@ Close the emulator first. Levels follow experience (1000 per level for the party
 = Сначала закройте эмулятор. Уровни следуют за опытом (1000 на уровень для отряда, 500 для Guardian Forces). CRC-16 сохранения записывается заново; прогресс сюжета оставлен на ваше усмотрение, так как неверное значение может сломать сюжет.
 
 Close the emulator first. Level, experience, Brave, Faith and equipment are edited as the game stores them (experience and level are separate bytes: set both).
-= Сначала закройте эмулятор. Уровень, опыт, Brave, Faith и снаряжение редактируются так, как их хранит игра (опыт и уровень — отдельные байты: задайте оба). Контрольная сумма сохранения записывается заново.
+= Сначала закройте эмулятор. Уровень, опыт, Brave, Faith и снаряжение редактируются так, как их хранит игра (опыт и уровень — отдельные байты: задайте оба).
 
 Close the emulator first. Health is capped at 140, the game's own maximum; the quantity is the ammunition or the number of uses.
 = Сначала закройте эмулятор. Здоровье ограничено 140 — это собственный максимум игры; количество — это боезапас или число использований.
 
 Close the emulator first. USA, Europe, Japanese and Final Mix saves are read (the Final Mix only items show in Final Mix saves); the stock holds at most 99 of each item.
-= Сначала закройте эмулятор. Контрольная сумма сохранения записывается заново. Читаются сохранения версий USA, Europe, Japanese и Final Mix (предметы только для Final Mix видны лишь в сохранениях Final Mix); на складе помещается не больше 99 каждого предмета.
+= Сначала закройте эмулятор. Читаются сохранения версий USA, Europe, Japanese и Final Mix (предметы только для Final Mix видны лишь в сохранениях Final Mix); на складе помещается не больше 99 каждого предмета.
 
 Close the emulator first. The level reached is the number of the level you can play next (the game counts finished levels from it). The gem and key counts, the completion rate in the save's title and the checksum are written again.
 = Сначала закройте эмулятор. Достигнутый уровень — это номер уровня, который вы сможете пройти следующим (игра отсчитывает пройденные уровни от него). Количество самоцветов и ключей, процент прохождения в названии сохранения и контрольная сумма записываются заново.
@@ -7271,10 +7271,10 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 = save-<name>-<number>.json. Мясо — это деньги; мускулы, мистицизм, хитрость и все навыки и перки находятся в списке навыков ниже (навыки — это уровни, перки — 1 или 0). Игра хранит большинство чисел как текст, поэтому вводите только цифры.
 
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars.
-= Золото, самоцветы, материалы для построек и оружия, атака, защита и здоровье каждого офицера, а также звёзды совместимости оружия. Контрольные суммы обновляются при сохранении.
+= Золото, самоцветы, материалы для построек и оружия, атака, защита и здоровье каждого офицера, а также звёзды совместимости оружия.
 
 Each character's health, attack, defence, special bars and skill slots (a level-up may reset the stats).
-= Здоровье, атака, защита, шкалы спецприёмов и слоты навыков каждого персонажа (повышение уровня может сбросить характеристики). Контрольная сумма обновляется при сохранении.
+= Здоровье, атака, защита, шкалы спецприёмов и слоты навыков каждого персонажа (повышение уровня может сбросить характеристики).
 
 Beli and the quantity of every coin you already own (by coin id). The object checksums are updated when you save.
 = Бели и количество каждой монеты, которая у вас уже есть (по идентификатору монеты). Контрольные суммы объектов обновляются при сохранении.
@@ -7448,7 +7448,7 @@ Days
 = Дни
 
 A PlayStation save (memory card, .mcs, .psx or .psv) of the 1997 game. Credits, days, every licence test medal and the result of every league, special event and spot race.
-= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv) игры 1997 года. Кредиты, дни, все медали лицензионных тестов и результат каждой лиги, особого события и разовой гонки. Контрольная сумма сохранения записывается заново.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv) игры 1997 года. Кредиты, дни, все медали лицензионных тестов и результат каждой лиги, особого события и разовой гонки.
 
 Close the emulator first. The licence tests and race results show the medal or place you got. The garage lists your cars; their colour and dirtiness can be changed. Tuning parts are not edited yet.
 = Сначала закройте эмулятор. Для лицензионных тестов и результатов гонок показаны полученная медаль или место. В гараже показаны ваши машины; можно изменить их цвет и степень загрязнения. Детали тюнинга пока не редактируются.
@@ -19703,7 +19703,7 @@ CTR Token
 = Жетон CTR
 
 A PlayStation save (memory card, .mcs, .psx or .psv). The unlocked characters, tracks and menus, and for each of the four adventure slots the world doors and every trophy, relic, CTR token, boss key, gem and N. Oxide challenge.
-= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Открытые персонажи, трассы и меню, а для каждого из четырёх слотов приключения — двери миров и каждый трофей, реликвия, жетон CTR, ключ босса, самоцвет и испытание N. Oxide. Контрольная сумма сохранения записывается заново.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Открытые персонажи, трассы и меню, а для каждого из четырёх слотов приключения — двери миров и каждый трофей, реликвия, жетон CTR, ключ босса, самоцвет и испытание N. Oxide.
 
 Close the emulator first. Giving a Gold or Platinum relic also gives the lower relics, as the game expects.
 = Сначала закройте эмулятор. Выдача золотой или платиновой реликвии также выдаёт низшие реликвии, как того ожидает игра.
@@ -20275,7 +20275,7 @@ Slot 4: party
 = Слот 4: отряд
 
 A PlayStation save (memory card, .mcs, .psx or .psv). The options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity.
-= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Параметры и открытые концовки, а для каждого слота сохранения в файле: сложность, здоровье, число сохранений и продолжений, статистика стрельбы и весь инвентарь с предметами и количеством. Контрольные суммы записываются заново.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Параметры и открытые концовки, а для каждого слота сохранения в файле: сложность, здоровье, число сохранений и продолжений, статистика стрельбы и весь инвентарь с предметами и количеством.
 
 Close the emulator first. The checksums of the options, the slots and the save previews are written again on save.
 = Сначала закройте эмулятор. Контрольные суммы параметров, слотов и превью сохранений записываются заново при сохранении.
@@ -21311,7 +21311,7 @@ Items ({0})
 = Предметы ({0})
 
 Level and HP come from experience and gear, so they are shown but not edited. Materials you have never picked up aren't in the save yet.
-= Уровень и HP зависят от опыта и снаряжения, поэтому они показаны, но не редактируются. Материалов, которые вы ни разу не подбирали, в сохранении ещё нет. Контрольная сумма сохранения пересчитывается при сохранении.
+= Уровень и HP зависят от опыта и снаряжения, поэтому они показаны, но не редактируются. Материалов, которые вы ни разу не подбирали, в сохранении ещё нет.
 
 Loot ({0})
 = Добыча ({0})
@@ -26019,10 +26019,10 @@ Turn
 = Ход
 
 A PlayStation 2 save: one SaveData-NN file of the save folder is one slot (open the folder's other files from Tools › Open another file in this archive). Clear and save counts, character, difficulty, mission, maximum health, red, yellow and blue orbs, the Alastor and Ifrit skills, every mission rank, the secret missions, statistics and combo rankings.
-= Сохранение PlayStation 2: один файл SaveData-NN в папке сохранения соответствует одному слоту (остальные файлы папки открываются через Инструменты › Open another file in this archive). Количество прохождений и сохранений, персонаж, сложность, миссия, максимальное здоровье, красные, жёлтые и синие сферы, навыки Alastor и Ifrit, ранги всех миссий, секретные миссии, статистика и рейтинги комбо. Контрольная сумма слота записывается заново.
+= Сохранение PlayStation 2: один файл SaveData-NN в папке сохранения соответствует одному слоту (остальные файлы папки открываются через Инструменты › Open another file in this archive). Количество прохождений и сохранений, персонаж, сложность, миссия, максимальное здоровье, красные, жёлтые и синие сферы, навыки Alastor и Ifrit, ранги всех миссий, секретные миссии, статистика и рейтинги комбо.
 
 Close the emulator first. Each file of the save folder is one slot (Tools › Open another file in this archive lists them).
-= Сначала закройте эмулятор. Каждый файл папки сохранения соответствует одному слоту (их список показывает Инструменты › Open another file in this archive). Контрольная сумма слота записывается заново при сохранении.
+= Сначала закройте эмулятор. Каждый файл папки сохранения соответствует одному слоту (их список показывает Инструменты › Open another file in this archive).
 
 Absolute
 = Absolute
@@ -27429,7 +27429,7 @@ Desert Chapel
 = Desert Chapel
 
 A PlayStation 2 save: the game's save file in the save folder (.psu, .psv or a memory card). Gold coins, bank vault, casino tokens and mini medals, every warp place, the party's level, experience, HP, MP, stats and skill attributes, the bag, and the battle records.
-= Сохранение PlayStation 2: файл сохранения игры в папке сохранения (.psu, .psv или карта памяти). Золотые монеты, банковское хранилище, жетоны казино и мини-медали, все места телепортации, уровень, опыт, HP, MP, характеристики и атрибуты навыков отряда, сумка и боевые рекорды. Контрольная сумма сохранения записывается заново.
+= Сохранение PlayStation 2: файл сохранения игры в папке сохранения (.psu, .psv или карта памяти). Золотые монеты, банковское хранилище, жетоны казино и мини-медали, все места телепортации, уровень, опыт, HP, MP, характеристики и атрибуты навыков отряда, сумка и боевые рекорды.
 
 Attribute 1
 = Атрибут 1
@@ -27585,7 +27585,7 @@ Story progress
 = Купюра 1000 иен
 
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), Budokai Tenkaichi 2 or Sparking! NEO. Your zeni, every character and form you can unlock, and the count of every Z-item and Dragon Ball.
-= Сохранение PlayStation 2: файл сохранения игры в папке сохранения (.psu, .psv или карта памяти), Budokai Tenkaichi 2 или Sparking! NEO. Ваши зени, все персонажи и формы, которые можно открыть, и количество каждого Z-предмета и Dragon Ball. Контрольная сумма сохранения записывается заново.
+= Сохранение PlayStation 2: файл сохранения игры в папке сохранения (.psu, .psv или карта памяти), Budokai Tenkaichi 2 или Sparking! NEO. Ваши зени, все персонажи и формы, которые можно открыть, и количество каждого Z-предмета и Dragon Ball.
 
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA or Europe release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
 = Сохранение PlayStation 2: файл сохранения игры в папке сохранения (.psu, .psv или карта памяти), версия для США или Европы. Macca и цикл прохождения, уровень, опыт, HP, MP, характеристики и навыки героя и каждого демона, запас каждого предмета и самоцвета, а также особые предметы.
@@ -30437,13 +30437,13 @@ Format version
 = Версия формата
 
 Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav or auto.sav: supplies, flowers, Ghost Flowers, crafting materials and technique points to spend.
-= Documents\Ghost of Tsushima DIRECTOR'S CUT\<id>\manual_NNNN.sav или auto.sav: припасы, цветы, призрачные цветы, материалы для крафта и очки техник для траты. Контрольная сумма сохранения пересчитывается при сохранении.
+= Documents\Ghost of Tsushima DIRECTOR'S CUT\<id>\manual_NNNN.sav или auto.sav: припасы, цветы, призрачные цветы, материалы для крафта и очки техник для траты.
 
 Raises bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides to 500, the carry limit fan wikis give. Amounts above that are kept. Flowers and Ghost Flowers are left alone.
 = Повышает бамбук, тис, восковое дерево, железо, сталь, золото, лён, кожу, шёлк и шкуры хищников до 500 — предела переносимого по данным фанатских вики. Большие количества сохраняются. Цветы и призрачные цветы не затрагиваются.
 
 Supplies, flowers, crafting materials and technique points.
-= Припасы, цветы, материалы для крафта и очки техник. Контрольная сумма пересчитывается при сохранении.
+= Припасы, цветы, материалы для крафта и очки техник.
 
 1 difference found.
 = Найдено различий: 1.
@@ -31494,7 +31494,7 @@ Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotg
 = Экран игры: зелёный гель, детали ловушек, уровни улучшения оружия для пистолета, дробовика, винтовки, магнума и Agony Crossbow, а также улучшения характеристик из inventory.zwei (его контрольная сумма переписывается при сохранении)
 
 Game screen: health, armour, ammo by type (9mm, .357, buckshot, uranium and the rest) and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
-= Экран игры: здоровье, броня, боеприпасы по типам (9 мм, . 357, картечь, уран и прочие) и магазин каждого оружия, правится на месте. Значения, которые игра пропустила из-за нуля (нет брони, пустой магазин), задать нельзя.
+= Экран игры: здоровье, броня, боеприпасы по типам (9 мм, .357, картечь, уран и прочие) и магазин каждого оружия, правится на месте. Значения, которые игра пропустила из-за нуля (нет брони, пустой магазин), задать нельзя.
 
 Game screen: health, armour, flashlight, ammo by type and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
 = Экран игры: здоровье, броня, фонарик, боеприпасы по типам и магазин каждого оружия, правится на месте. Значения, которые игра пропустила из-за нуля (нет брони, пустой магазин), задать нельзя.
@@ -31686,7 +31686,7 @@ Game screen: munny, difficulty, magic levels, each party member's level, experie
 = Экран игры: munny, сложность, уровни магии, уровень, опыт, HP, MP и бонусы каждого члена отряда и запас каждого предмета для каждого слота сохранения в KHIIFM_WW.png (слоты — это сохранения PlayStation 2 Final Mix; их контрольная сумма и контрольная сумма картинки записываются заново)
 
 Game screen: munny, difficulty, magic levels, each party member's level, experience, HP, MP and bonuses, and the stock of every item, weapon, armor, accessory, key item and synthesis material, with a Max crafting materials button for the synthesis materials. USA, Europe, Japanese and Final Mix saves
-= Экран игры: munny, сложность, уровни магии, уровень, опыт, HP, MP и бонусы каждого члена отряда и запас каждого предмета, оружия, брони, аксессуара, ключевого предмета и материала синтеза, с кнопкой «Максимум материалов для крафта» для материалов синтеза. Контрольная сумма сохранения записывается заново. Сохранения USA, Europe, Japanese и Final Mix
+= Экран игры: munny, сложность, уровни магии, уровень, опыт, HP, MP и бонусы каждого члена отряда и запас каждого предмета, оружия, брони, аксессуара, ключевого предмета и материала синтеза, с кнопкой «Максимум материалов для крафта» для материалов синтеза. Сохранения USA, Europe, Japanese и Final Mix
 
 Game screen: munny, difficulty, magic levels, the ten party members' level, experience, HP, MP, AP, strength, defense and weapon, and the stock of every item, for each save slot in KHFM_WW.png (the slots are the PlayStation 2 game's own saves; the picture's checksum is written again)
 = Экран игры: munny, сложность, уровни магии, уровень, опыт, HP, MP, AP, сила, защита и оружие десяти членов отряда и запас каждого предмета для каждого слота сохранения в KHFM_WW.png (слоты — это собственные сохранения игры для PlayStation 2; контрольная сумма картинки записывается заново)
@@ -31792,7 +31792,7 @@ Game screen: studs (every wallet field written together) and play time; the encr
 = Экран игры: шипы (все поля кошелька записываются вместе) и время игры; шифрование обрабатывается за вас, а все остальное — в Дереве.
 
 Game screen: supplies, flowers, Ghost Flowers, bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides with a Max crafting materials button, and technique points to spend; the legend earned on Tsushima and Iki Island is shown
-= Экран игры: припасы, цветы, призрачные цветы, бамбук, тис, восковое дерево, железо, сталь, золото, лён, кожа, шёлк и шкуры хищников с кнопкой «Максимум материалов для крафта», а также очки техник для распределения; показывается легенда, заработанная на Цусиме и острове Ики. Контрольная сумма сохранения пересчитывается при сохранении
+= Экран игры: припасы, цветы, призрачные цветы, бамбук, тис, восковое дерево, железо, сталь, золото, лён, кожа, шёлк и шкуры хищников с кнопкой «Максимум материалов для крафта», а также очки техник для распределения; показывается легенда, заработанная на Цусиме и острове Ики
 
 Game screen: the Grand Prix cups (bronze to gold) of all four classes, the Time Trial records of all sixteen courses (five places and the best lap, each with its character and time) and the sound mode. The game's own sums and its best-records list are kept right
 = Экран игры: кубки Гран-при (от бронзы до золота) всех четырёх классов, рекорды заездов на время на всех шестнадцати трассах (пять мест и лучший круг, каждый с персонажем и временем) и режим звука. Собственные суммы игры и список лучших рекордов остаются корректными
@@ -31882,7 +31882,7 @@ Game screen: the player's and the station's money, popularity and station level.
 = Экран игры: деньги игрока и станции, популярность и уровень станции. Обычный Unreal GVAS
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
-= Экран игры: кредиты игрока, записываются во все три места, где их хранит сохранение (информационная строка, счёт фракции игрока, статистика); все остальное — в дереве XML. Открывает . xml. gz напрямую и упаковывает его снова.
+= Экран игры: кредиты игрока, записываются во все три места, где их хранит сохранение (информационная строка, счёт фракции игрока, статистика); все остальное — в дереве XML. Открывает .xml.gz напрямую и упаковывает его снова.
 
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = Экран игры: количество каждого оружия, костюма, аксессуара, пули и материала в инвентаре, с названиями предметов. Сохранение состоит из блоков, зашифрованных AES-256 (в новых версиях с HMAC в конце), и открывается и снова запечатывается за вас
@@ -31933,7 +31933,7 @@ Game screen: unlock every achievement, mystery ending, enemy, event and pantheon
 = Экран игры: разблокировка всех достижений, загадочных концовок, врагов, событий и записей пантеона так, как их записывает сама игра (у каждого свой код), счётчики разблокировок, персонаж, предметы и доска загадок последнего забега, а также настройки
 
 Game screen: war funds, each of the 20 units' job, level, experience, Brave, Faith and equipment, and the count of every weapon, helmet, armor, accessory and item
-= Экран игры: военные средства, профессия, уровень, опыт, Brave, Faith и снаряжение каждого из 20 юнитов, а также количество каждого оружия, шлема, брони, аксессуара и предмета. Контрольная сумма сохранения записывается заново
+= Экран игры: военные средства, профессия, уровень, опыт, Brave, Faith и снаряжение каждого из 20 юнитов, а также количество каждого оружия, шлема, брони, аксессуара и предмета
 
 Game screen: which campaign missions are marked complete
 = Экран игры: какие миссии кампании отмечены как пройденные
@@ -33022,7 +33022,7 @@ Broken
 = Сломано
 
 Chuck's level, PP, money and the five level-up stats.
-= Уровень Чака, PP, деньги и пять характеристик за повышение уровня. Контрольная сумма обновляется при сохранении.
+= Уровень Чака, PP, деньги и пять характеристик за повышение уровня.
 
 Close Cairn (or go back to its title screen) before saving: the game keeps the slot file locked while a climb is loaded. Added items go at the bottom of the bag; “Shake up bag” in the game settles them.
 = Закройте Cairn (или вернитесь на его титульный экран) перед сохранением: пока загружено восхождение, игра держит файл слота заблокированным. Добавленные предметы попадают в конец сумки; пункт «Shake up bag» в настройках игры расставит их по местам.
@@ -33067,10 +33067,10 @@ Close the game first.
 = Сначала закройте игру.
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it.
-= Сначала закройте игру. Наличные указаны в центах (500000 — это $5 000). Уровень хранится со счётом от 0, поэтому 49 — максимальный уровень. Изменение одного только уровня не меняет уважение, которое, по мнению игры, вы заработали, поэтому задайте вместе с ним общее уважение. Контрольная сумма сохранения переписывается.
+= Сначала закройте игру. Наличные указаны в центах (500000 — это $5 000). Уровень хранится со счётом от 0, поэтому 49 — максимальный уровень. Изменение одного только уровня не меняет уважение, которое, по мнению игры, вы заработали, поэтому задайте вместе с ним общее уважение.
 
 Close the game first. Cash is in cents (500000 is $5,000). Changing the respect level alone doesn't change the respect the game thinks you have earned, so set total respect with it.
-= Сначала закройте игру. Наличные указаны в центах (500000 — это $5 000). Контрольная сумма сохранения переписывается. Изменение одного только уровня уважения не меняет уважение, которое, по мнению игры, вы заработали, поэтому задайте вместе с ним общее уважение.
+= Сначала закройте игру. Наличные указаны в центах (500000 — это $5 000). Изменение одного только уровня уважения не меняет уважение, которое, по мнению игры, вы заработали, поэтому задайте вместе с ним общее уважение.
 
 Close the game first. Edit a copy of a SAVEn.GAM, then load it in the game. The treasury and research points are the values the game itself keeps.
 = Сначала закройте игру. Редактируйте копию SAVEn.GAM, а затем загрузите её в игре. Казна и очки исследований — это значения, которые хранит сама игра.
@@ -33103,7 +33103,7 @@ Close the game first. The game keeps the stud wallet in several places; all of t
 = Сначала закройте игру. Игра хранит кошелёк шипов в нескольких местах; записываются все.
 
 Close the game first. Money is kept in two places and both should match; the on-screen figure is what counts up and down.
-= Сначала закройте игру. Контрольная сумма сохранения переписывается. Деньги хранятся в двух местах, и оба значения должны совпадать; важно число на экране, которое растёт и убывает.
+= Сначала закройте игру. Деньги хранятся в двух местах, и оба значения должны совпадать; важно число на экране, которое растёт и убывает.
 
 Close the game first. The skill points already spent are stored per skill tree and are left as they are.
 = Сначала закройте игру. Уже потраченные очки навыков хранятся отдельно для каждого дерева навыков и остаются как есть.
@@ -33220,7 +33220,7 @@ Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the
 = Mira, DP, медали, Sepith, время игры, сложность, характеристики каждого персонажа и значения связей.
 
 Mira, the eight sepith and each character's experience, HP and EP.
-= Mira, восемь видов sepith и опыт, HP и EP каждого персонажа. Контрольная сумма сохранения записывается заново при сохранении.
+= Mira, восемь видов sepith и опыт, HP и EP каждого персонажа.
 
 Money, experience and skill orbs for each of the five playable characters. The save has no checksum; close the game first.
 = Деньги, опыт и сферы навыков каждого из пяти играбельных персонажей. У сохранения нет контрольной суммы; сначала закройте игру.
@@ -33607,7 +33607,7 @@ autosave1.dat, manualsave0.dat, quicksave0.dat ... (the profile file next to the
 = autosave1.dat, manualsave0.dat, quicksave0.dat ... (файл профиля рядом с ними не является сохранением)
 
 <slot>.dat in Documents\\Horizon Forbidden West Complete Edition\\<Steam ID> (autosave, manualsave, quicksave and courtesy saves). Level and experience are shown but not changed. Resources are listed by name; a resource the save does not hold yet cannot be added here.
-= <слот>.dat в Documents\Horizon Forbidden West Complete Edition\<Steam ID> (autosave, manualsave, quicksave и courtesy saves). Контрольная сумма сохранения создаётся заново при сохранении. Уровень и опыт показаны, но не изменяются. Ресурсы перечислены по названиям; ресурс, которого в сохранении ещё нет, добавить здесь нельзя.
+= <слот>.dat в Documents\Horizon Forbidden West Complete Edition\<Steam ID> (autosave, manualsave, quicksave и courtesy saves). Уровень и опыт показаны, но не изменяются. Ресурсы перечислены по названиям; ресурс, которого в сохранении ещё нет, добавить здесь нельзя.
 
 Raises common and uncommon resources to 200, rare ones to 35 and very rare ones to 15, the largest Resource Pouch capacities the Horizon wiki lists. Legendary resources, food, ammunition, outfits and key items are left alone.
 = Доводит обычные и необычные ресурсы до 200, редкие до 35, а очень редкие до 15 — наибольшей вместимости Resource Pouch, указанной в вики Horizon. Легендарные ресурсы, еда, боеприпасы, наряды и ключевые предметы не затрагиваются.
@@ -40039,10 +40039,10 @@ Game screen: money (both copies), health, armor and the ammo of each weapon held
 = Экран игры: деньги (обе копии), здоровье, броня и патроны каждого имеющегося оружия, а также основная статистика (прогресс, миссии, дни, убийства, аресты, трюковые прыжки)
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
-= SGTA4nn в Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (старые версии: папка savegames). Деньги (обе копии), здоровье, броня и патроны каждого имеющегося оружия; статистику (прогресс, миссии, дни, убийства, аресты, трюковые прыжки) можно редактировать. Контрольная сумма сохранения перезаписывается. Если Rockstar Games Launcher хранит облачные сохранения, он может вернуть свою копию.
+= SGTA4nn в Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (старые версии: папка savegames). Деньги (обе копии), здоровье, броня и патроны каждого имеющегося оружия; статистику (прогресс, миссии, дни, убийства, аресты, трюковые прыжки) можно редактировать. Если Rockstar Games Launcher хранит облачные сохранения, он может вернуть свою копию.
 
 Close the game first. Money is kept twice (the amount and the figure on screen); both are set.
-= Сначала закройте игру. Контрольная сумма сохранения перезаписывается. Деньги хранятся дважды (сумма и число на экране); меняются обе.
+= Сначала закройте игру. Деньги хранятся дважды (сумма и число на экране); меняются обе.
 
 Raises every raw material you hold in every inventory of the save (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
 = Поднимает каждое сырьё во всех инвентарях сохранения (элементы, очищенные металлы, растения) до предела, сохранённого вместе со стопкой. Сюжетные предметы, трофеи и хлам не меняются.
@@ -41805,7 +41805,7 @@ ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, lev
 = ArchiveSaveFile.<n>.sav из b1\\Saved\\SaveGames\\<Steam ID>. Воля, искры, уровень, опыт, время игры, количество предметов, а также духи, диковины, тыквы-горлянки и сосуды, которых у вас ещё нет; контрольная сумма файла записывается заново при сохранении. Сначала закройте игру и сохраните резервную копию. Повышение уровня не добавляет искры и опыт. Запас пилюли пополняет её количество, когда вы отдыхаете у святилища.
 
 Game screen: Will, Sparks, level, experience, play time, item counts with names, and spirits, curios, gourds and vessels you can add, from ArchiveSaveFile.<n>.sav
-= Экран игры: воля, искры, уровень, опыт, время игры, количество предметов с названиями, а также духи, диковины, тыквы-горлянки и сосуды, которые можно добавить, из ArchiveSaveFile.<n>.sav. Контрольная сумма файла записывается заново при сохранении
+= Экран игры: воля, искры, уровень, опыт, время игры, количество предметов с названиями, а также духи, диковины, тыквы-горлянки и сосуды, которые можно добавить, из ArchiveSaveFile.<n>.sav
 
 Raises the herbs and the weapon, armour and spirit upgrade materials you already have whose limit is 999 (Licorice, Aged Ginseng, Yarn, Silk, Stone Spirit, Yaoguai Core and the like) to 999. Pills, seeds, soaks, rare boss materials and key items are left alone.
 = Поднимает до 999 травы и материалы улучшения оружия, доспехов и духов, которые у вас уже есть и чей предел равен 999 (солодка, старый женьшень, пряжа, шёлк, каменный дух, ядро яогуая и т. п.). Пилюли, семена, настойки, редкие материалы боссов и ключевые предметы не меняются.
@@ -43361,7 +43361,7 @@ AP earned toward each ability. It is learned once the number is full.
 = AP, накопленные для каждой способности. Она изучена, когда число полное.
 
 Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities.
-= Гили, предметы, аксессуары, сферы костюмов, костюмные сетки, а также уровень, опыт, ОЗ/ОМ, базовые характеристики и способности Юны, Рикку и Пейн. Контрольная сумма сохранения обновляется при записи.
+= Гили, предметы, аксессуары, сферы костюмов, костюмные сетки, а также уровень, опыт, ОЗ/ОМ, базовые характеристики и способности Юны, Рикку и Пейн.
 
 Add a plain one with four empty slots
 = Добавить простой предмет с четырьмя пустыми ячейками
@@ -45228,13 +45228,13 @@ Fields whose names aren't known yet show as #hash. Numbers, ticks and choices ca
 = Поля, названия которых ещё не известны, показаны как #hash. Числа, флажки и варианты можно редактировать; чтобы найти знакомое значение, используйте «Инструменты › Сравнить с другим сохранением…».
 
 Frank's level, PP, money and the five level-up stats (the load screen's copy is kept in step).
-= Уровень, PP, деньги Фрэнка и пять характеристик, растущих с уровнем (копия для экрана загрузки меняется вместе с ними). Контрольные суммы обновляются при сохранении.
+= Уровень, PP, деньги Фрэнка и пять характеристик, растущих с уровнем (копия для экрана загрузки меняется вместе с ними).
 
 GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
 = GLOBALVARS.res: глобальные флаги и числа сюжета (кого вы спасли, выбор светлой или тёмной стороны, этапы заданий) под игровыми названиями. Изменение не проигрывает связанную сцену заново, а противоречащие друг другу флаги могут запутать дальнейшие диалоги.
 
 Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures.
-= Гили, предметы, ключевые предметы, HP, MP, характеристики, умения и овердрайвы всех персонажей и эонов, а также пойманные для Арены монстров. Контрольная сумма обновляется при сохранении.
+= Гили, предметы, ключевые предметы, HP, MP, характеристики, умения и овердрайвы всех персонажей и эонов, а также пойманные для Арены монстров.
 
 Gil, the inventory and materia (add, remove and change amounts), party levels, HP, MP and experience. The game may recalculate max HP and MP from level and equipment when it loads. Weapons aren't listed.
 = Гили, инвентарь и материя (добавление, удаление и изменение количества), уровни, HP, MP и опыт отряда. При загрузке игра может пересчитать максимум HP и MP по уровню и снаряжению. Оружие не показывается.

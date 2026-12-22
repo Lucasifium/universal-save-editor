@@ -30992,7 +30992,7 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 = Oyun ekranı (orijinal ve Ultimate): Mücevherler, Kristaller, Gelişim Puanları, Yetenek Küreleri (yalnızca düşürme), sahip olduğunuz silah element yığınları ve Üretim malzemelerini en üste çıkar düğmesi ile ilerleme kaydetmiş her subayın yetenek puanları; her iki AES bloğu ve tohumları işlenir
 
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save
-= Oyun ekranı (Fallen Order ile ortak): yetenek puanları (harcanmamış ve toplam), stim'ler, sağlık ve Force yükseltmeleri, sırlar ve harita ilerlemesi, ölümler. zlib ile paketlenmiş aktör kayıtları açılır ve kaydederken yeniden paketlenir. Herkese açık kayıtlarda denetlendi
+= Oyun ekranı (Fallen Order ile ortak): yetenek puanları (harcanmamış ve toplam), stim'ler, sağlık ve Force yükseltmeleri, sırlar ve harita ilerlemesi, ölümler. zlib ile paketlenmiş aktör kayıtları açılır ve kaydederken yeniden paketlenir
 
 Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save
 = Oyun ekranı (hikâye modu, PC): nakit, onur, sağlık, dayanıklılık ve Dead Eye çekirdekleri ile XP, ağırlık, kayıtlı sağlık, kamp parası, heybedeki cephane, tüketilebilirler, otlar ve erzak (altın külçeler dahil), atların bağ XP'si, kiri ve açlığı, her ateşli silahın aşınması, pası, isi ve kiri, 17 istatistik ve saat; ödül avları gösterilir. Eksik malzemeler heybeye eklenebilir (deneysel). Dokuz hikâye görevi için görev dereceleri ile rehberde incelenen, keşfedilen ve sahip olunan işaretler. Şifresi çözülür, her sağlama toplamı yeniden yazılır ve kaydederken şifrelenir
@@ -31085,7 +31085,7 @@ Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense 
 = Oyun ekranı: Gelişim Puanları, Mücevherler, her subayın sağlığı, Musou'su, saldırısı, savunması ve hızı ile sahip olduğunuz silah nitelik küreleri ve üretim malzemeleri
 
 Game screen: HoloCoins and the levels of every Holo House upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest). The save_n.dat is base64 JSON, unpacked and packed again
-= Oyun ekranı: HoloCoins ve her Holo House yükseltmesinin seviyeleri (ATK, HP, SPD, kritik, toplama menzili, hızlanma, hasar direnci, yenilenme, EXP, para kazancı, yeniden çevirmeler ve gerisi). save_n.dat base64 JSON'dur, açılır ve yeniden paketlenir. Herkese açık bir kayıtta denetlendi
+= Oyun ekranı: HoloCoins ve her Holo House yükseltmesinin seviyeleri (ATK, HP, SPD, kritik, toplama menzili, hızlanma, hasar direnci, yenilenme, EXP, para kazancı, yeniden çevirmeler ve gerisi). save_n.dat base64 JSON'dur, açılır ve yeniden paketlenir
 
 Game screen: Kiryu's money and each character's HP and heat; the MessagePack save is decrypted with the game's key and its checksum kept right, every other value in the Tree
 = Oyun ekranı: Kiryu'nun parası ile her karakterin HP'si ve heat değeri; MessagePack kaydının şifresi oyunun anahtarıyla çözülür ve sağlama toplamı doğru tutulur, diğer her değer Ağaç'ta
@@ -31106,7 +31106,7 @@ Game screen: Macca and the playthrough cycle, the protagonist's and each demon's
 = Oyun ekranı: Macca ve oyun turu döngüsü, kahramanın ve her iblisin seviyesi, deneyimi, HP'si, MP'si, istatistikleri ve yetenekleri, her eşya ve mücevherin stoku ile özel eşyalar. ABD ve Avrupa kayıtları
 
 Game screen: Mira, the eight kinds of sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and how many of every item, quartz, weapon and meal is in the bag (named)
-= Oyun ekranı: Mira, sekiz sepith türü, her VII. Sınıf üyesinin seviyesi, deneyimi, HP'si, EP'si, CP'si ve dokuz istatistiği ile çantada her eşyadan, kuvarstan, silahtan ve yemekten kaç tane olduğu (adlarıyla). Herkese açık bir kayıtta denetlendi
+= Oyun ekranı: Mira, sekiz sepith türü, her VII. Sınıf üyesinin seviyesi, deneyimi, HP'si, EP'si, CP'si ve dokuz istatistiği ile çantada her eşyadan, kuvarstan, silahtan ve yemekten kaç tane olduğu (adlarıyla)
 
 Game screen: Mira, the seven kinds of sepith, each character's level, and how many of every item, quartz, weapon and meal the party carries (named)
 = Oyun ekranı: Mira, yedi sepith türü, her karakterin seviyesi ve partinin taşıdığı her eşyadan, kuvarstan, silahtan ve yemekten kaç tane olduğu (adlarıyla)
@@ -31154,7 +31154,7 @@ Game screen: campaign tokens and race counts (each is stored in three places, al
 = Oyun ekranı: kampanya jetonları ve yarış sayıları (her biri üç yerde saklanır, hepsi gösterilir)
 
 Game screen: caps, food, power, water, Stimpaks, RadAway, Lunchboxes, Mr. Handy, pet carriers and Nuka-Cola Quantum, and every dweller's level, happiness, health, radiation and S.P.E.C.I.A.L. Decrypted and encrypted again on save
-= Oyun ekranı: kapaklar, yiyecek, enerji, su, Stimpak'ler, RadAway, Lunchbox'lar, Mr. Handy, evcil hayvan taşıyıcıları ve Nuka-Cola Quantum ile her sakinin seviyesi, mutluluğu, sağlığı, radyasyonu ve S.P.E.C.I.A.L. değerleri. Şifresi çözülür ve kaydederken yeniden şifrelenir. Herkese açık bir örnek kayıtta denetlendi
+= Oyun ekranı: kapaklar, yiyecek, enerji, su, Stimpak'ler, RadAway, Lunchbox'lar, Mr. Handy, evcil hayvan taşıyıcıları ve Nuka-Cola Quantum ile her sakinin seviyesi, mutluluğu, sağlığı, radyasyonu ve S.P.E.C.I.A.L. değerleri. Şifresi çözülür ve kaydederken yeniden şifrelenir
 
 Game screen: career money and BeamXP from playerAttributes.json; branch levels and vehicles open by name in the Tree. Written from the game's own Lua source
 = Oyun ekranı: playerAttributes.json'dan kariyer parası ve BeamXP; dal seviyeleri ve araçlar Ağaç'ta adlarıyla açılır. Oyunun kendi Lua kaynağından yazıldı
@@ -31166,7 +31166,7 @@ Game screen: cash and the crib stash (in cents), respect level and respect, stun
 = Oyun ekranı: nakit ve ev zulası (cent olarak), saygı seviyesi ve saygı, akrobasi atlayışları, barnstorm'lar ve zorluk; kaydın sağlama toplamı (CRC-32) yeniden yazılır
 
 Game screen: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition for each character save, and every piece of gear in the backpack, the lost loot machine and the bank by its kind and level, with the level to change (equipped gear in both places the save keeps it) and the item code to copy or replace. The save is unlocked with the Steam account found in its folder and packed again when you save
-= Oyun ekranı: her karakter kaydı için nakit, Eridium, seviye ve deneyim, uzmanlaşma, harcanacak yetenek puanları, oynama süresi ve cephane. Ayrıca sırt çantası, kayıp ganimet makinesi ve bankadaki her teçhizat parçası türü ve seviyesiyle; seviye değiştirilebilir (kuşanılmış teçhizat kaydın onu tuttuğu iki yerde de) ve eşya kodu kopyalanabilir ya da değiştirilebilir. Kayıt, klasöründe bulunan Steam hesabıyla açılır ve kaydettiğinizde yeniden paketlenir. Herkese açık örnek kayıtlarda denetlendi
+= Oyun ekranı: her karakter kaydı için nakit, Eridium, seviye ve deneyim, uzmanlaşma, harcanacak yetenek puanları, oynama süresi ve cephane. Ayrıca sırt çantası, kayıp ganimet makinesi ve bankadaki her teçhizat parçası türü ve seviyesiyle; seviye değiştirilebilir (kuşanılmış teçhizat kaydın onu tuttuğu iki yerde de) ve eşya kodu kopyalanabilir ya da değiştirilebilir. Kayıt, klasöründe bulunan Steam hesabıyla açılır ve kaydettiğinizde yeniden paketlenir
 
 Game screen: cash, every tool's ammunition and range, damage and size upgrades
 = Oyun ekranı: nakit, her aracın cephanesi ve menzili, hasar ve boyut yükseltmeleri
@@ -31286,7 +31286,7 @@ Game screen: each hero's experience and unlocked flag, and the gems, stars, food
 = Oyun ekranı: her kahramanın deneyimi ve kilit açma bayrağı ile devam eden bir turun mücevherleri, yıldızları, yiyeceği, ganimeti, şöhreti ve lonca deneyimi
 
 Game screen: each hero's gold, level, XP, health and focus, and the party's life pool. The gzip and UTF-16 wrapping is removed and put back on save
-= Oyun ekranı: her kahramanın altını, seviyesi, XP'si, sağlığı ve odağı ile partinin can havuzu. gzip ve UTF-16 sarmalı kaydederken kaldırılır ve geri konur. Herkese açık bir kayıtta denetlendi
+= Oyun ekranı: her kahramanın altını, seviyesi, XP'si, sağlığı ve odağı ile partinin can havuzu. gzip ve UTF-16 sarmalı kaydederken kaldırılır ve geri konur
 
 Game screen: each hero's level, adventure points (earned and to spend), life, endurance, astral energy, eight attributes and every talent, with the party slot to tell your party from the cutscene copies. The SQLite save is edited in place; items and money are in the Tree
 = Oyun ekranı: her kahramanın seviyesi, macera puanları (kazanılan ve harcanacak), canı, dayanıklılığı, astral enerjisi, sekiz niteliği ve her yeteneği, partinizi ara sahne kopyalarından ayırmak için parti slotuyla. SQLite kaydı yerinde düzenlenir; eşyalar ve para Ağaç'ta
@@ -31335,7 +31335,7 @@ Game screen: every skater's tapes in each level, the medals of the three competi
 = Oyun ekranı: her kaykaycının her seviyedeki kasetleri, üç yarışmanın madalyaları, en yüksek skorlar ve ses seviyeleri; kaset sayıları ve sağlama toplamı yeniden yazılır
 
 Game screen: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare) and the first village's stored resources. The map.wbox is unpacked and packed again on save
-= Oyun ekranı: her birimin seviyesi, deneyimi, sağlığı, açlığı ve hükümdar istatistikleri (diplomasi, zekâ, idare, savaş) ile ilk köyün depolanmış kaynakları. map.wbox kaydederken açılır ve yeniden paketlenir. Herkese açık bir kayıtta denetlendi
+= Oyun ekranı: her birimin seviyesi, deneyimi, sağlığı, açlığı ve hükümdar istatistikleri (diplomasi, zekâ, idare, savaş) ile ilk köyün depolanmış kaynakları. map.wbox kaydederken açılır ve yeniden paketlenir
 
 Game screen: experience, healing potions, play time and a table of the carried items with their quantities
 = Oyun ekranı: deneyim, iyileştirme iksirleri, oynama süresi ve taşınan eşyaların miktarlarıyla bir tablo
@@ -31494,22 +31494,22 @@ Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotg
 = Oyun ekranı: yeşil jel, tuzak parçaları, tabanca, pompalı tüfek, tüfek, magnum ve Agony Crossbow için silah yükseltme seviyeleri ile inventory.zwei'den istatistik yükseltmeleri (sağlama toplamı kaydederken yeniden yazılır)
 
 Game screen: health, armour, ammo by type (9mm, .357, buckshot, uranium and the rest) and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
-= Oyun ekranı: sağlık, zırh, türe göre cephane (9mm, . 357, saçma, uranyum ve gerisi) ve her silahın şarjörü, yerinde değiştirilir. Oyunun sıfır olduğu için dışarıda bıraktığı değerler (zırh yok, boş şarjör) ayarlanamaz.
+= Oyun ekranı: sağlık, zırh, türe göre cephane (9mm, .357, saçma, uranyum ve gerisi) ve her silahın şarjörü, yerinde değiştirilir. Oyunun sıfır olduğu için dışarıda bıraktığı değerler (zırh yok, boş şarjör) ayarlanamaz.
 
 Game screen: health, armour, flashlight, ammo by type and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
-= Oyun ekranı: sağlık, zırh, el feneri, türe göre cephane ve her silahın şarjörü, yerinde değiştirilir. Oyunun sıfır olduğu için dışarıda bıraktığı değerler (zırh yok, boş şarjör) ayarlanamaz. yıl dönümü sürümü denetlenmedi
+= Oyun ekranı: sağlık, zırh, el feneri, türe göre cephane ve her silahın şarjörü, yerinde değiştirilir. Oyunun sıfır olduğu için dışarıda bıraktığı değerler (zırh yok, boş şarjör) ayarlanamaz.
 
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
 = Oyun ekranı: sağlık, zırh, kıyafet gücü, türe göre cephane ve her silahın şarjörleri, yerinde değiştirilir. Oyunun sıfır olduğu için dışarıda bıraktığı değerler (zırh yok, boş şarjör) ayarlanamaz. yıl dönümü sürümü ve Lost Coast kayıtları denetlenmedi
 
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
-= Oyun ekranı: sağlık, zırh, kıyafet gücü, türe göre cephane ve her silahın şarjörleri, yerinde değiştirilir. Oyunun sıfır olduğu için dışarıda bıraktığı değerler (zırh yok, boş şarjör) ayarlanamaz. yıl dönümü sürümü denetlenmedi
+= Oyun ekranı: sağlık, zırh, kıyafet gücü, türe göre cephane ve her silahın şarjörleri, yerinde değiştirilir. Oyunun sıfır olduğu için dışarıda bıraktığı değerler (zırh yok, boş şarjör) ayarlanamaz.
 
 Game screen: health, food, water, sleep, the five skills and the day count
 = Oyun ekranı: sağlık, yiyecek, su, uyku, beş yetenek ve gün sayısı
 
 Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON)
-= Oyun ekranı: sağlık, açlık, akıl sağlığı, sıcaklık, hayatta kalma süresi ve gün sayısı. base64 ve zlib sarmalı kaldırılır ve geri konur, içindeki Lua metni adlarıyla düzenlenir (tüm dünya Ağaç düzenlemesi için açılır; profil JSON olarak açılır). Herkese açık bir kayıtta denetlendi
+= Oyun ekranı: sağlık, açlık, akıl sağlığı, sıcaklık, hayatta kalma süresi ve gün sayısı. base64 ve zlib sarmalı kaldırılır ve geri konur, içindeki Lua metni adlarıyla düzenlenir (tüm dünya Ağaç düzenlemesi için açılır; profil JSON olarak açılır)
 
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (needs the compression library of any installed game, the same way the game reads it)
 = Oyun ekranı: sağlık, oksijen, yiyecek ve su azami değerleriyle, oyuncu envanteri ve her dolap, araç ve depolama kabı, kayıtta yerinde değiştirilir (oyunun okuduğu gibi, kurulu herhangi bir oyunun sıkıştırma kitaplığını gerektirir)
@@ -31644,7 +31644,7 @@ Game screen: money, level, experience, unspent attribute/skill/devotion points, 
 = Oyun ekranı: para, seviye, deneyim, harcanmamış nitelik/yetenek/adanmışlık puanları, nitelikler, yetenek dereceleri, eşya yığınları ve hizip itibarı; şifresi çözülür, sonra yeni sağlama toplamlarıyla yeniden şifrelenir.
 
 Game screen: money, level, maximum health and health. The gzip wrapper is removed and put back and every other byte of the save is kept (weapons, parts and skills are not decoded yet)
-= Oyun ekranı: para, seviye, azami can ve can. gzip kabuğu çıkarılıp geri konur ve kaydın diğer tüm baytları korunur (silahlar, parçalar ve yetenekler henüz çözülmüyor). Herkese açık bir Definitive Edition kaydında denetlendi
+= Oyun ekranı: para, seviye, azami can ve can. gzip kabuğu çıkarılıp geri konur ve kaydın diğer tüm baytları korunur (silahlar, parçalar ve yetenekler henüz çözülmüyor)
 
 Game screen: money, level, maximum health and health. The gzip wrapper is removed and put back and every other byte of the save is kept. Uses the Dead Island layout, which a Definitive Edition sample matched; no Riptide save has been checked yet
 = Oyun ekranı: para, seviye, azami can ve can. gzip kabuğu çıkarılıp geri konur ve kaydın diğer tüm baytları korunur. Bir Definitive Edition örneğiyle uyuşan Dead Island düzenini kullanır; henüz hiçbir Riptide kaydı denetlenmedi
@@ -31768,7 +31768,7 @@ Game screen: silver, health, stamina, mana, hunger, thirst, sleep and the burnt 
 = Oyun ekranı: gümüş, can, dayanıklılık, mana, açlık, susuzluk, uyku ve karakterin yanmış (azaltılmış azami) yaşamsal değerleri. gzip ile sıkıştırılmış XML açılır ve yeniden paketlenir
 
 Game screen: skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save
-= Oyun ekranı: yetenek puanları (harcanmamış ve toplam), stimler, can ve Force yükseltmeleri, sırlar ve harita ilerlemesi, ölümler. zlib ile paketlenmiş aktör kayıtları açılır ve kaydederken yeniden paketlenir. Herkese açık kayıtlarda denetlendi
+= Oyun ekranı: yetenek puanları (harcanmamış ve toplam), stimler, can ve Force yükseltmeleri, sırlar ve harita ilerlemesi, ölümler. zlib ile paketlenmiş aktör kayıtları açılır ve kaydederken yeniden paketlenir
 
 Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids
 = Oyun ekranı: her karakterin yetenek puanları, deneyimi, seviyesi ve envanter miktarları, üretim kaynakları deposu ve sığınak deposu. Eşyalar oyun kimliklerinden adlandırılır
@@ -31882,7 +31882,7 @@ Game screen: the player's and the station's money, popularity and station level.
 = Oyun ekranı: oyuncunun ve istasyonun parası, popülerlik ve istasyon seviyesi. Düz Unreal GVAS
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
-= Oyun ekranı: oyuncunun kredileri, kaydın bunları tuttuğu üç yerin hepsine yazılır (bilgi satırı, oyuncu hizbi hesabı, istatistikler); geri kalan her şey XML ağacında. . xml. gz dosyasını doğrudan açar ve yeniden paketler.
+= Oyun ekranı: oyuncunun kredileri, kaydın bunları tuttuğu üç yerin hepsine yazılır (bilgi satırı, oyuncu hizbi hesabı, istatistikler); geri kalan her şey XML ağacında. .xml.gz dosyasını doğrudan açar ve yeniden paketler.
 
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = Oyun ekranı: envanterdeki her silahın, kostümün, aksesuarın, merminin ve malzemenin miktarı, eşya adlarıyla. Kayıt, AES-256 şifreli bloklardan oluşur (yeni sürümlerde sonunda bir HMAC ile), sizin için açılır ve yeniden mühürlenir

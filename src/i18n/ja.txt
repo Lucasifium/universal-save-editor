@@ -10652,10 +10652,10 @@ GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off
 = GMPはゲーム内で99,999,999が上限です。編集前にゲームを終了し、そのゲームのSteamクラウドをオフにしてください。
 
 GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
-= GTA3sf*.b。お金は2か所に保持されます。体力、アーマー、所持している武器と弾薬を変更でき、セーブのチェックサムは書き直されます。
+= GTA3sf*.b。お金は2か所に保持されます。体力、アーマー、所持している武器と弾薬を変更できます。
 
 GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.
-= GTAVCsf*.b。お金は2か所に保持されます。体力、アーマー、所持している武器と弾薬を変更でき、セーブのチェックサムは書き直されます。
+= GTAVCsf*.b。お金は2か所に保持されます。体力、アーマー、所持している武器と弾薬を変更できます。
 
 Gadgets (count)
 = ガジェット(数)
@@ -16188,10 +16188,10 @@ savegameN.sav in the Steam remote folder. The save has no checksum; close the ga
 = Steam の remote フォルダにある savegameN.sav。セーブにチェックサムはありません。先にゲームを終了してください。
 
 sr3save_NN.sr3s_pc. Cash is kept in cents.
-= sr3save_NN.sr3s_pc。現金はセント単位で保存され、セーブのチェックサムは書き直されます。
+= sr3save_NN.sr3s_pc。現金はセント単位で保存されます。
 
 sr4save_N.sr4s_pc. Cash is kept in cents.
-= sr4save_N.sr4s_pc。現金はセント単位で保存され、セーブのチェックサムは書き直されます。
+= sr4save_N.sr4s_pc。現金はセント単位で保存されます。
 
 thp_player_profile_adf in your Saves folder (each slot folder keeps its own copy). Close the game first; skill points already spent are stored per skill tree and are not shown.
 = Saves フォルダ内の thp_player_profile_adf（各スロットフォルダに個別のコピーがあります）。先にゲームを終了してください。使用済みのスキルポイントはスキルツリーごとに保存されており、表示されません。
@@ -30957,7 +30957,7 @@ Every PlayerPref by name (coins, unlocks, settings): ints, decimals and text, wr
 = すべてのPlayerPrefを名前付きで表示（コイン、解除状況、設定）：整数、小数、テキストを型を保って書き戻します。Windowsではレジストリから読み取り、保存時に取り込み直します。先にゲームを終了してください
 
 Every file in every save folder on the card opens on its own (Tools › Open another file in this archive) and is written back with the card's error-correction codes made again; use the value search for the numbers. .ps2 images with ECC and .bin images without
-= カード内のすべてのセーブフォルダーの各ファイルは個別に開き（「ツール › このアーカイブ内の別のファイルを開く」）、カードの誤り訂正符号を作り直して書き戻します。数値は「値の検索」を使ってください。ECC付きの.ps2イメージとECCなしの.binイメージに対応。基準ツールのmymcで作ったカードで確認済み
+= カード内のすべてのセーブフォルダーの各ファイルは個別に開き（「ツール › このアーカイブ内の別のファイルを開く」）、カードの誤り訂正符号を作り直して書き戻します。数値は「値の検索」を使ってください。ECC付きの.ps2イメージとECCなしの.binイメージに対応
 
 Every save the Xbox app keeps, listed under the names the game gave them; each opens like the same game's Steam save (the game's screen if it has one) and is written back in place. Let the Xbox app finish syncing first
 = Xboxアプリが保持するすべてのセーブを、ゲームが付けた名前で一覧表示します。それぞれ同じゲームのSteam版セーブと同じように開き（ゲーム画面があれば表示）、その場に書き戻します。先にXboxアプリの同期を終わらせてください
@@ -31035,7 +31035,7 @@ Game screen: CP (money) and its limit, PP, garage size and the race records
 = ゲーム画面: CP (所持金) とその上限、PP、ガレージの大きさ、レース記録
 
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json)
-= ゲーム画面: Candles of Hope (プロフィール)、Relics、トーチとインベントリ (run.json)、ヒーローの HP とストレス (actors.json)。Kingdoms アップデート前に作成されたセーブで確認済みです。Kingdoms 専用のファイルは対象外です
+= ゲーム画面: Candles of Hope (プロフィール)、Relics、トーチとインベントリ (run.json)、ヒーローの HP とストレス (actors.json)。Kingdoms 専用のファイルは対象外です
 
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too)
 = ゲーム画面: Chris または Jill、体力、毒、使用したインクリボン、8 つのインベントリスロット、アイテムボックスの全 48 スロットのアイテムと数量 (Director's Cut のセーブにも対応)
@@ -31312,10 +31312,10 @@ Game screen: every faction's money, influence, operations, research, boost, miss
 = ゲーム画面: すべての勢力の資金、影響力、作戦、研究、ブースト、ミッションコントロール、宇宙資源
 
 Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read and round-tripped on Warhammer II and Troy campaign saves
-= ゲーム画面: すべての勢力の国庫 (自分の勢力が先頭、補充ボタン付き)。セーブ内のキャンペーンは展開し、その上位にあるすべてのサイズを再計算して編集し、再び圧縮します (ファイルは大きくなります)。Warhammer II と Troy のキャンペーンセーブで読み込みと往復書き込みを確認済みですが
+= ゲーム画面: すべての勢力の国庫 (自分の勢力が先頭、補充ボタン付き)。セーブ内のキャンペーンは展開し、その上位にあるすべてのサイズを再計算して編集し、再び圧縮します (ファイルは大きくなります)。Warhammer II と Troy のキャンペーンセーブで読み込みと書き戻しを確認済みです
 
 Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read on public campaign saves of the game
-= ゲーム画面: すべての勢力の国庫 (自分の勢力が先頭、補充ボタン付き)。セーブ内のキャンペーンは展開し、その上位にあるすべてのサイズを再計算して編集し、再び圧縮します (ファイルは大きくなります)。このゲームの公開キャンペーンセーブで読み込みを確認済みですが
+= ゲーム画面: すべての勢力の国庫 (自分の勢力が先頭、補充ボタン付き)。セーブ内のキャンペーンは展開し、その上位にあるすべてのサイズを再計算して編集し、再び圧縮します (ファイルは大きくなります)。このゲームの公開キャンペーンセーブで読み込みを確認済みです
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = ゲーム画面: フラッシュ内のすべてのファイルとそのコイン、各パーティメンバーのレベル、経験値、HP/PP、基本ステータス、アイテム、属性ごとの Djinn (キャラクターに与える、セットする、待機させる、取り上げる)。Golden Sun ではパスワードが The Lost Age に引き継ぐストーリー上の選択。チェックサムは正しく保たれます。
@@ -33470,7 +33470,7 @@ Save_<n>.sav from AppData\\LocalLow\\TeamSoda\\Duckov\\Saves (the .bac files bes
 
 # Into the Breach
 Game screen: which squads are unlocked and the totals the game keeps (games played, enemies killed, islands secured, pods, total score). The Lua profile is edited in place
-= ゲーム画面：解放済みのスクワッドと、ゲームが記録する累計（プレイ回数、撃破数、確保した島、ポッド、合計スコア）。Lua プロファイルはその場で編集されます。公開プロファイルで確認済み
+= ゲーム画面：解放済みのスクワッドと、ゲームが記録する累計（プレイ回数、撃破数、確保した島、ポッド、合計スコア）。Lua プロファイルはその場で編集されます
 
 Island unlocked
 = 解放済みの島
@@ -34300,7 +34300,7 @@ Game screen: each party member's health and energy (current and maximum), streng
 = ゲーム画面: 各パーティメンバーの体力とエネルギー(現在値と最大値)、筋力、器用さ、生命力、意志力、未使用のスキルポイント、すべてのスキルのレベル。クラス、レベル、経験値は表示のみです。GRIMヘッダーとzlibデータは展開され、再び圧縮されます
 
 Game screen: experience, games played and campaigns in the profile, and each save slot's credits, day, hours used, missions played and rewinds left. The Lua text from the game's serializer is edited in place
-= ゲーム画面: プロフィールの経験値、プレイ回数、キャンペーン数、および各セーブスロットのクレジット、日数、使用時間、実施したミッション数、残りの巻き戻し回数。ゲームのシリアライザーが出力するLuaテキストをその場で編集します。公開プロフィールで確認済みで
+= ゲーム画面: プロフィールの経験値、プレイ回数、キャンペーン数、および各セーブスロットのクレジット、日数、使用時間、実施したミッション数、残りの巻き戻し回数。ゲームのシリアライザーが出力するLuaテキストをその場で編集します
 
 Game screen: experience, level and the unspent attribute, skill, feat and specialization points of the character in global.dat. The 24-byte header and gzip layer are kept and packed again; the .NET data is edited in place
 = ゲーム画面: global.datにあるキャラクターの経験値、レベル、未使用の能力値ポイント、スキルポイント、特技ポイント、専門化ポイント。24バイトのヘッダーとgzip層は維持され、再び圧縮されます。.NETデータはその場で編集します
@@ -39840,7 +39840,7 @@ A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs
 = GBAエミュレーターの .sav セーブ。最新のセーブのコインとポイント、解放済みのCO、解放済みのバトルマップのグループ。
 
 Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups
-= ゲーム画面：最新のセーブのコインとポイント、解放済みのCOとバトルマップのグループ。セクターのチェックサムは計算し直されます
+= ゲーム画面：最新のセーブのコインとポイント、解放済みのCOとバトルマップのグループ
 
 # Fire Emblem: The Blazing Blade
 Strength / Magic
@@ -39859,7 +39859,7 @@ A GBA emulator's .sav save. Per used slot: the funds and each unit's level, expe
 = GBAエミュレーターの .sav セーブ。使用中のスロットごとに、資金と各ユニットのレベル、経験値、最大HP、能力値。中断セーブにはユニットの別コピーがあるため、変更を反映するにはチャプターをやり直してください。
 
 Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance
-= ゲーム画面：使用中のスロットごとに、資金と各ユニットのレベル、経験値、最大HP、力／魔力、技、速さ、幸運、守備、魔防。スロットのチェックサムは計算し直されます
+= ゲーム画面：使用中のスロットごとに、資金と各ユニットのレベル、経験値、最大HP、力／魔力、技、速さ、幸運、守備、魔防
 
 # Kingdom Hearts Chain of Memories
 Riku 1

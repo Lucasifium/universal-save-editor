@@ -3486,10 +3486,10 @@ Game screen: characters, items and weapons unlocked by name, the highest Danger 
 = Ekran gry: odblokowane postacie, przedmioty i bronie z nazwami, najwyższy poziom zagrożenia każdej postaci oraz materiały, poziom i statystyki trwającej rozgrywki
 
 Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forge, Boss Rush, outfits and statistics
-= Ekran gry: runy, komórki macierzyste bossów, wszystkie plany z nazwami, Legendarna Kuźnia, Boss Rush, stroje i statystyki. Suma kontrolna jest obliczana ponownie przy zapisie
+= Ekran gry: runy, komórki macierzyste bossów, wszystkie plany z nazwami, Legendarna Kuźnia, Boss Rush, stroje i statystyki
 
 Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name.
-= Ekran gry: monety, rangi ulepszeń, złote jajka oraz wszystkie postacie, etapy, bronie, arkana i relikty z nazwami. Suma kontrolna jest obliczana ponownie przy zapisie.
+= Ekran gry: monety, rangi ulepszeń, złote jajka oraz wszystkie postacie, etapy, bronie, arkana i relikty z nazwami.
 
 # # src/game_ui/brotato.rs
 
@@ -4199,7 +4199,7 @@ Manpower counts thousands. Stability runs from 0 to 100.
 # src/game_ui/isaac.rs, src/games.rs
 
 Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance
-= Ekran gry: żetony Edena, serie zwycięstw, śmierci i pozostałe liczniki, wszystkie osiągnięcia, widziane przedmioty i wyzwania z nazwami oraz znaczniki ukończenia każdej postaci, dla Rebirth, Afterbirth, Afterbirth+ i Repentance. Suma kontrolna zapisu jest zapisywana ponownie
+= Ekran gry: żetony Edena, serie zwycięstw, śmierci i pozostałe liczniki, wszystkie osiągnięcia, widziane przedmioty i wyzwania z nazwami oraz znaczniki ukończenia każdej postaci, dla Rebirth, Afterbirth, Afterbirth+ i Repentance
 
 # src/game_ui/isaac.rs
 
@@ -6728,16 +6728,16 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Alucard's level, experienc
 = Zapis PlayStation (karta pamięci, .mcs, .psx lub .psv). Poziom, doświadczenie, HP, MP, serca, statystyki, złoto, wyposażenie, relikty, zaklęcia, chowańce i pokoje teleportacji Alucarda oraz liczba każdej broni, tarczy, pancerza i mikstury.
 
 A PlayStation save (memory card, .mcs, .psx or .psv). Gil, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the 198 bag slots and the Triple Triad cards.
-= Zapis PlayStation (karta pamięci, .mcs, .psx lub .psv). Gil, doświadczenie drużyny, HP i premie do statystyk, każda zgromadzona magia, Guardian Forces, 198 slotów torby i karty Triple Triad. Suma kontrolna zapisu jest zapisywana ponownie.
+= Zapis PlayStation (karta pamięci, .mcs, .psx lub .psv). Gil, doświadczenie drużyny, HP i premie do statystyk, każda zgromadzona magia, Guardian Forces, 198 slotów torby i karty Triple Triad.
 
 A PlayStation save (memory card, .mcs, .psx or .psv). War funds, each of the 20 units' job, level, experience, Brave, Faith and equipment, and the count of every weapon, helmet, armor, accessory and item.
-= Zapis PlayStation (karta pamięci, .mcs, .psx lub .psv). Fundusze wojenne, profesja, poziom, doświadczenie, Brave, Faith i wyposażenie każdej z 20 jednostek oraz liczba każdej broni, hełmu, pancerza, akcesorium i przedmiotu. Suma kontrolna zapisu jest zapisywana ponownie.
+= Zapis PlayStation (karta pamięci, .mcs, .psx lub .psv). Fundusze wojenne, profesja, poziom, doświadczenie, Brave, Faith i wyposażenie każdej z 20 jednostek oraz liczba każdej broni, hełmu, pancerza, akcesorium i przedmiotu.
 
 A PlayStation save (memory card, .mcs, .psx or .psv), Director's Cut included. Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity.
 = Zapis PlayStation (karta pamięci, .mcs, .psx lub .psv), w tym Director's Cut. Chris lub Jill, zdrowie, zatrucie, użyte taśmy atramentowe, osiem slotów ekwipunku i wszystkie 48 slotów skrzyni z przedmiotem i ilością.
 
 A PlayStation 2 save (memory card, .psu or .psv) of the USA, Europe, Japanese or Final Mix release. Munny, difficulty, magic levels, each party member's level, experience, HP, MP and bonuses, and the stock of every item, weapon, armor, accessory, key item and synthesis material.
-= Zapis PlayStation 2 (karta pamięci, .psu lub .psv) wydania amerykańskiego, europejskiego, japońskiego lub Final Mix. Munny, poziom trudności, poziomy magii, poziom, doświadczenie, HP, MP i premie każdego członka drużyny oraz zapas każdego przedmiotu, broni, pancerza, akcesorium, przedmiotu fabularnego i materiału do syntezy. Suma kontrolna zapisu jest zapisywana ponownie.
+= Zapis PlayStation 2 (karta pamięci, .psu lub .psv) wydania amerykańskiego, europejskiego, japońskiego lub Final Mix. Munny, poziom trudności, poziomy magii, poziom, doświadczenie, HP, MP i premie każdego członka drużyny oraz zapas każdego przedmiotu, broni, pancerza, akcesorium, przedmiotu fabularnego i materiału do syntezy.
 
 Raises every synthesis material in the stock to 99, the most the stock can hold in the save. Items, weapons, armor, accessories and key items are left alone.
 = Zwiększa każdy materiał do syntezy w zapasie do 99, czyli maksimum, jakie zapas może pomieścić w zapisie. Przedmioty, bronie, pancerze, akcesoria i przedmioty fabularne pozostają bez zmian.
@@ -6758,13 +6758,13 @@ Close the emulator first. Levels follow experience (1000 per level for the party
 = Najpierw zamknij emulator. Poziomy wynikają z doświadczenia (1000 na poziom dla drużyny, 500 dla guardian forces). CRC-16 zapisu jest zapisywane ponownie; postęp fabuły pozostawiony jest Tobie, ponieważ błędna wartość może zepsuć fabułę.
 
 Close the emulator first. Level, experience, Brave, Faith and equipment are edited as the game stores them (experience and level are separate bytes: set both).
-= Najpierw zamknij emulator. Poziom, doświadczenie, Brave, Faith i wyposażenie są edytowane tak, jak przechowuje je gra (doświadczenie i poziom to osobne bajty: ustaw oba). Suma kontrolna zapisu jest zapisywana ponownie.
+= Najpierw zamknij emulator. Poziom, doświadczenie, Brave, Faith i wyposażenie są edytowane tak, jak przechowuje je gra (doświadczenie i poziom to osobne bajty: ustaw oba).
 
 Close the emulator first. Health is capped at 140, the game's own maximum; the quantity is the ammunition or the number of uses.
 = Najpierw zamknij emulator. Zdrowie jest ograniczone do 140, czyli maksimum w grze; ilość to amunicja lub liczba użyć.
 
 Close the emulator first. USA, Europe, Japanese and Final Mix saves are read (the Final Mix only items show in Final Mix saves); the stock holds at most 99 of each item.
-= Najpierw zamknij emulator. Suma kontrolna zapisu jest zapisywana ponownie. Odczytywane są zapisy USA, Europa, Japonia i Final Mix (przedmioty tylko z Final Mix pojawiają się w zapisach Final Mix); zapas mieści co najwyżej 99 sztuk każdego przedmiotu.
+= Najpierw zamknij emulator. Odczytywane są zapisy USA, Europa, Japonia i Final Mix (przedmioty tylko z Final Mix pojawiają się w zapisach Final Mix); zapas mieści co najwyżej 99 sztuk każdego przedmiotu.
 
 Close the emulator first. The level reached is the number of the level you can play next (the game counts finished levels from it). The gem and key counts, the completion rate in the save's title and the checksum are written again.
 = Najpierw zamknij emulator. Osiągnięty poziom to numer poziomu, który możesz zagrać jako następny (gra liczy od niego ukończone poziomy). Liczba klejnotów i kluczy, procent ukończenia w tytule zapisu oraz suma kontrolna są zapisywane ponownie.
@@ -7271,10 +7271,10 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 = save-<name>-<number>.json. Mięso to pieniądze; mięśnie, mistycyzm, moxie oraz każda umiejętność i atut są na liście umiejętności poniżej (umiejętności to poziomy, atuty to 1 lub 0). Gra przechowuje większość liczb jako tekst, więc wpisuj tylko cyfry.
 
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars.
-= Złoto, klejnoty, materiały do obiektów i broni, atak, obrona i zdrowie każdego oficera oraz gwiazdki zgodności broni. Sumy kontrolne są aktualizowane przy zapisie.
+= Złoto, klejnoty, materiały do obiektów i broni, atak, obrona i zdrowie każdego oficera oraz gwiazdki zgodności broni.
 
 Each character's health, attack, defence, special bars and skill slots (a level-up may reset the stats).
-= Zdrowie, atak, obrona, paski specjalne i sloty umiejętności każdej postaci (awans poziomu może zresetować statystyki). Suma kontrolna jest aktualizowana przy zapisie.
+= Zdrowie, atak, obrona, paski specjalne i sloty umiejętności każdej postaci (awans poziomu może zresetować statystyki).
 
 Beli and the quantity of every coin you already own (by coin id). The object checksums are updated when you save.
 = Beli oraz ilość każdej monety, którą już posiadasz (według identyfikatora monety). Sumy kontrolne obiektów są aktualizowane przy zapisie.
@@ -7448,7 +7448,7 @@ Days
 = Dni
 
 A PlayStation save (memory card, .mcs, .psx or .psv) of the 1997 game. Credits, days, every licence test medal and the result of every league, special event and spot race.
-= Zapis PlayStation (karta pamięci, .mcs, .psx lub .psv) gry z 1997 roku. Kredyty, dni, każdy medal testów licencyjnych oraz wynik każdej ligi, wydarzenia specjalnego i wyścigu punktowego. Suma kontrolna zapisu jest zapisywana ponownie.
+= Zapis PlayStation (karta pamięci, .mcs, .psx lub .psv) gry z 1997 roku. Kredyty, dni, każdy medal testów licencyjnych oraz wynik każdej ligi, wydarzenia specjalnego i wyścigu punktowego.
 
 Close the emulator first. The licence tests and race results show the medal or place you got. The garage lists your cars; their colour and dirtiness can be changed. Tuning parts are not edited yet.
 = Najpierw zamknij emulator. Testy licencyjne i wyniki wyścigów pokazują zdobyty medal lub miejsce. Garaż wyświetla twoje samochody; można zmienić ich kolor i zabrudzenie. Części tuningowe nie są jeszcze edytowane.
@@ -19703,7 +19703,7 @@ CTR Token
 = Żeton CTR
 
 A PlayStation save (memory card, .mcs, .psx or .psv). The unlocked characters, tracks and menus, and for each of the four adventure slots the world doors and every trophy, relic, CTR token, boss key, gem and N. Oxide challenge.
-= Zapis gry PlayStation (karta pamięci, .mcs, .psx lub .psv). Odblokowane postacie, trasy i menu oraz, dla każdego z czterech slotów przygody, drzwi światów i każde trofeum, relikwia, żeton CTR, klucz bossa, klejnot i wyzwanie N. Oxide. Suma kontrolna zapisu jest zapisywana ponownie.
+= Zapis gry PlayStation (karta pamięci, .mcs, .psx lub .psv). Odblokowane postacie, trasy i menu oraz, dla każdego z czterech slotów przygody, drzwi światów i każde trofeum, relikwia, żeton CTR, klucz bossa, klejnot i wyzwanie N. Oxide.
 
 Close the emulator first. Giving a Gold or Platinum relic also gives the lower relics, as the game expects.
 = Najpierw zamknij emulator. Przyznanie złotej lub platynowej relikwii przyznaje także niższe relikwie, zgodnie z oczekiwaniami gry.
@@ -20275,7 +20275,7 @@ Slot 4: party
 = Slot 4: drużyna
 
 A PlayStation save (memory card, .mcs, .psx or .psv). The options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity.
-= Zapis PlayStation (karta pamięci, .mcs, .psx lub .psv). Opcje i odblokowane zakończenia, a dla każdego slotu zapisu w pliku: poziom trudności, zdrowie, liczby zapisów i kontynuacji, statystyki strzelania oraz cały ekwipunek z przedmiotami i ilościami. Sumy kontrolne są zapisywane ponownie.
+= Zapis PlayStation (karta pamięci, .mcs, .psx lub .psv). Opcje i odblokowane zakończenia, a dla każdego slotu zapisu w pliku: poziom trudności, zdrowie, liczby zapisów i kontynuacji, statystyki strzelania oraz cały ekwipunek z przedmiotami i ilościami.
 
 Close the emulator first. The checksums of the options, the slots and the save previews are written again on save.
 = Najpierw zamknij emulator. Sumy kontrolne opcji, slotów i podglądów zapisów są zapisywane ponownie przy zapisie.
@@ -21311,7 +21311,7 @@ Items ({0})
 = Przedmioty ({0})
 
 Level and HP come from experience and gear, so they are shown but not edited. Materials you have never picked up aren't in the save yet.
-= Poziom i HP wynikają z doświadczenia i wyposażenia, więc są pokazane, ale nie edytowane. Materiałów, których nigdy nie podniesiono, nie ma jeszcze w zapisie. Suma kontrolna zapisu jest zapisywana ponownie podczas zapisywania.
+= Poziom i HP wynikają z doświadczenia i wyposażenia, więc są pokazane, ale nie edytowane. Materiałów, których nigdy nie podniesiono, nie ma jeszcze w zapisie.
 
 Loot ({0})
 = Łupy ({0})
@@ -26019,10 +26019,10 @@ Turn
 = Tura
 
 A PlayStation 2 save: one SaveData-NN file of the save folder is one slot (open the folder's other files from Tools › Open another file in this archive). Clear and save counts, character, difficulty, mission, maximum health, red, yellow and blue orbs, the Alastor and Ifrit skills, every mission rank, the secret missions, statistics and combo rankings.
-= Zapis z PlayStation 2: jeden plik SaveData-NN z folderu zapisu to jeden slot (pozostałe pliki folderu otworzysz przez Narzędzia › Otwórz inny plik w tym archiwum). Liczba ukończeń i zapisów, postać, poziom trudności, misja, maksymalne zdrowie, czerwone, żółte i niebieskie orby, umiejętności Alastora i Ifrita, każda ranga misji, misje sekretne, statystyki i rankingi combo. Suma kontrolna slotu zostanie zapisana ponownie.
+= Zapis z PlayStation 2: jeden plik SaveData-NN z folderu zapisu to jeden slot (pozostałe pliki folderu otworzysz przez Narzędzia › Otwórz inny plik w tym archiwum). Liczba ukończeń i zapisów, postać, poziom trudności, misja, maksymalne zdrowie, czerwone, żółte i niebieskie orby, umiejętności Alastora i Ifrita, każda ranga misji, misje sekretne, statystyki i rankingi combo.
 
 Close the emulator first. Each file of the save folder is one slot (Tools › Open another file in this archive lists them).
-= Najpierw zamknij emulator. Każdy plik folderu zapisu to jeden slot (Narzędzia › Otwórz inny plik w tym archiwum wyświetla ich listę). Suma kontrolna slotu jest zapisywana ponownie przy zapisie.
+= Najpierw zamknij emulator. Każdy plik folderu zapisu to jeden slot (Narzędzia › Otwórz inny plik w tym archiwum wyświetla ich listę).
 
 Absolute
 = Absolute
@@ -26834,10 +26834,10 @@ Close the game first. All ten encrypted blocks are written again with their own 
 = Najpierw zamknij grę. Wszystkie dziesięć zaszyfrowanych bloków jest zapisywanych ponownie z ich własnymi ziarnami. Wyświetlane są tylko używane sloty; materiały są pokazane pod swoim numerem w zapisie i tylko te, które posiadasz.
 
 Close the game first. Officers are shown by their number in the save; a level-up can reset their stats.
-= Najpierw zamknij grę. Suma kontrolna addytywna jest zapisywana ponownie. Oficerowie są pokazani pod swoim numerem w zapisie; awans na wyższy poziom może zresetować ich statystyki.
+= Najpierw zamknij grę. Oficerowie są pokazani pod swoim numerem w zapisie; awans na wyższy poziom może zresetować ich statystyki.
 
 Close the game first. Only unlocked officers are listed; the stat limits are estimates, not the game's own.
-= Najpierw zamknij grę. Suma kontrolna addytywna jest zapisywana ponownie. Wyświetlani są tylko odblokowani oficerowie; limity statystyk są szacunkowe, a nie z gry.
+= Najpierw zamknij grę. Wyświetlani są tylko odblokowani oficerowie; limity statystyk są szacunkowe, a nie z gry.
 
 Close the game first. The save is decrypted with your Steam account number and encrypted again on save. Only saves made in My Castle (not in a battle) are opened.
 = Najpierw zamknij grę. Zapis jest odszyfrowywany za pomocą numeru Twojego konta Steam i ponownie szyfrowany przy zapisie. Otwierane są tylko zapisy wykonane w My Castle (nie w trakcie bitwy).
@@ -26923,7 +26923,7 @@ Character EXP
 = EXP postaci
 
 Close the game first. Weapon EXP 36,001 is a special weapon at level 10; items show their level or whether you own them.
-= Najpierw zamknij grę. Suma kontrolna addytywna jest zapisywana ponownie. EXP broni 36 001 oznacza specjalną broń na poziomie 10; przedmioty pokazują swój poziom lub informację, czy je posiadasz.
+= Najpierw zamknij grę. EXP broni 36 001 oznacza specjalną broń na poziomie 10; przedmioty pokazują swój poziom lub informację, czy je posiadasz.
 
 Items (level, or owned)
 = Przedmioty (poziom lub posiadany)
@@ -27429,7 +27429,7 @@ Desert Chapel
 = Desert Chapel
 
 A PlayStation 2 save: the game's save file in the save folder (.psu, .psv or a memory card). Gold coins, bank vault, casino tokens and mini medals, every warp place, the party's level, experience, HP, MP, stats and skill attributes, the bag, and the battle records.
-= Zapis PlayStation 2: plik zapisu gry w folderze zapisów (.psu, .psv lub karta pamięci). Złote monety, skarbiec w banku, żetony kasynowe i minimedale, wszystkie miejsca teleportacji, poziom, doświadczenie, HP, MP, statystyki i atrybuty umiejętności drużyny, torba oraz rekordy walk. Suma kontrolna zapisu zostanie zapisana ponownie.
+= Zapis PlayStation 2: plik zapisu gry w folderze zapisów (.psu, .psv lub karta pamięci). Złote monety, skarbiec w banku, żetony kasynowe i minimedale, wszystkie miejsca teleportacji, poziom, doświadczenie, HP, MP, statystyki i atrybuty umiejętności drużyny, torba oraz rekordy walk.
 
 Attribute 1
 = Atrybut 1
@@ -27585,7 +27585,7 @@ Story progress
 = Banknot 1000 jenów
 
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), Budokai Tenkaichi 2 or Sparking! NEO. Your zeni, every character and form you can unlock, and the count of every Z-item and Dragon Ball.
-= Zapis PlayStation 2: plik zapisu gry w folderze zapisów (.psu, .psv lub karta pamięci), Budokai Tenkaichi 2 lub Sparking! NEO. Twoje zeni, każda postać i forma do odblokowania oraz liczba każdego Z-itemu i Dragon Balla. Suma kontrolna zapisu zostanie zapisana ponownie.
+= Zapis PlayStation 2: plik zapisu gry w folderze zapisów (.psu, .psv lub karta pamięci), Budokai Tenkaichi 2 lub Sparking! NEO. Twoje zeni, każda postać i forma do odblokowania oraz liczba każdego Z-itemu i Dragon Balla.
 
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA or Europe release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
 = Zapis PlayStation 2: plik zapisu gry w folderze zapisów (.psu, .psv lub karta pamięci), wydanie amerykańskie lub europejskie. Macca i cykl rozgrywki, poziom, doświadczenie, HP, MP, statystyki i umiejętności protagonisty oraz każdego demona, zapas każdego przedmiotu i klejnotu oraz przedmioty specjalne.
@@ -30437,13 +30437,13 @@ Format version
 = Wersja formatu
 
 Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav or auto.sav: supplies, flowers, Ghost Flowers, crafting materials and technique points to spend.
-= Documents\Ghost of Tsushima DIRECTOR'S CUT\<id>\manual_NNNN.sav lub auto.sav: zapasy, kwiaty, kwiaty duchów, materiały do wytwarzania i punkty technik do wydania. Suma kontrolna zapisu jest tworzona ponownie przy zapisie.
+= Documents\Ghost of Tsushima DIRECTOR'S CUT\<id>\manual_NNNN.sav lub auto.sav: zapasy, kwiaty, kwiaty duchów, materiały do wytwarzania i punkty technik do wydania.
 
 Raises bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides to 500, the carry limit fan wikis give. Amounts above that are kept. Flowers and Ghost Flowers are left alone.
 = Podnosi bambus, drewno cisowe, drewno woskowe, żelazo, stal, złoto, len, skórę, jedwab i skóry drapieżników do 500, czyli limitu przenoszenia podawanego przez wiki fanów. Większe ilości są zachowywane. Kwiaty i kwiaty duchów pozostają bez zmian.
 
 Supplies, flowers, crafting materials and technique points.
-= Zapasy, kwiaty, materiały do wytwarzania i punkty technik. Suma kontrolna jest tworzona ponownie przy zapisie.
+= Zapasy, kwiaty, materiały do wytwarzania i punkty technik.
 
 1 difference found.
 = Znaleziono 1 różnicę.
@@ -31494,7 +31494,7 @@ Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotg
 = Ekran gry: zielony żel, części pułapek, poziomy ulepszeń broni dla pistoletu, strzelby, karabinu, magnum i Agony Crossbow oraz ulepszenia statystyk z inventory.zwei (jego suma kontrolna jest zapisywana ponownie przy zapisie)
 
 Game screen: health, armour, ammo by type (9mm, .357, buckshot, uranium and the rest) and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
-= Ekran gry: zdrowie, pancerz, amunicja według typu (9mm, . 357, śrut, uran i reszta) oraz magazynek każdej broni, zmieniane w miejscu. Wartości pominięte przez grę, ponieważ wynoszą zero (brak pancerza, pusty magazynek), nie mogą być ustawione.
+= Ekran gry: zdrowie, pancerz, amunicja według typu (9mm, .357, śrut, uran i reszta) oraz magazynek każdej broni, zmieniane w miejscu. Wartości pominięte przez grę, ponieważ wynoszą zero (brak pancerza, pusty magazynek), nie mogą być ustawione.
 
 Game screen: health, armour, flashlight, ammo by type and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
 = Ekran gry: zdrowie, pancerz, latarka, amunicja według typu i magazynek każdej broni, zmieniane w miejscu. Wartości pominięte przez grę, ponieważ wynoszą zero (brak pancerza, pusty magazynek), nie mogą być ustawione.
@@ -31686,7 +31686,7 @@ Game screen: munny, difficulty, magic levels, each party member's level, experie
 = Ekran gry: munny, poziom trudności, poziomy magii, poziom, doświadczenie, HP, MP i premie każdego członka drużyny oraz zapas każdego przedmiotu, dla każdego slotu zapisu w KHIIFM_WW.png (sloty to zapisy PlayStation 2 Final Mix; ich suma kontrolna i suma kontrolna obrazu są zapisywane ponownie)
 
 Game screen: munny, difficulty, magic levels, each party member's level, experience, HP, MP and bonuses, and the stock of every item, weapon, armor, accessory, key item and synthesis material, with a Max crafting materials button for the synthesis materials. USA, Europe, Japanese and Final Mix saves
-= Ekran gry: munny, poziom trudności, poziomy magii, poziom, doświadczenie, HP, MP i premie każdego członka drużyny oraz zapas każdego przedmiotu, broni, zbroi, akcesorium, przedmiotu kluczowego i materiału do syntezy, z przyciskiem Maksymalna liczba materiałów do wytwarzania dla materiałów do syntezy. Suma kontrolna zapisu jest zapisywana ponownie. Zapisy USA, Europy, japońskie i Final Mix
+= Ekran gry: munny, poziom trudności, poziomy magii, poziom, doświadczenie, HP, MP i premie każdego członka drużyny oraz zapas każdego przedmiotu, broni, zbroi, akcesorium, przedmiotu kluczowego i materiału do syntezy, z przyciskiem Maksymalna liczba materiałów do wytwarzania dla materiałów do syntezy. Zapisy USA, Europy, japońskie i Final Mix
 
 Game screen: munny, difficulty, magic levels, the ten party members' level, experience, HP, MP, AP, strength, defense and weapon, and the stock of every item, for each save slot in KHFM_WW.png (the slots are the PlayStation 2 game's own saves; the picture's checksum is written again)
 = Ekran gry: munny, poziom trudności, poziomy magii, poziom, doświadczenie, HP, MP, AP, siła, obrona i broń dziesięciu członków drużyny oraz zapas każdego przedmiotu, dla każdego slotu zapisu w KHFM_WW.png (sloty to własne zapisy gry na PlayStation 2; suma kontrolna obrazu jest zapisywana ponownie)
@@ -31792,7 +31792,7 @@ Game screen: studs (every wallet field written together) and play time; the encr
 = Ekran gry: studsy (każde pole portfela zapisywane razem) i czas gry; szyfrowanie jest obsługiwane za Ciebie, a wszystko inne jest w Drzewie.
 
 Game screen: supplies, flowers, Ghost Flowers, bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides with a Max crafting materials button, and technique points to spend; the legend earned on Tsushima and Iki Island is shown
-= Ekran gry: zapasy, kwiaty, Ghost Flowers, bambus, drewno cisowe, drewno woskowe, żelazo, stal, złoto, len, skóra, jedwab i skóry drapieżników z przyciskiem Maksymalna liczba materiałów do wytwarzania oraz punkty technik do wydania; wyświetlana jest legenda zdobyta na Tsushimie i wyspie Iki. Suma kontrolna zapisu jest tworzona ponownie przy zapisie
+= Ekran gry: zapasy, kwiaty, Ghost Flowers, bambus, drewno cisowe, drewno woskowe, żelazo, stal, złoto, len, skóra, jedwab i skóry drapieżników z przyciskiem Maksymalna liczba materiałów do wytwarzania oraz punkty technik do wydania; wyświetlana jest legenda zdobyta na Tsushimie i wyspie Iki
 
 Game screen: the Grand Prix cups (bronze to gold) of all four classes, the Time Trial records of all sixteen courses (five places and the best lap, each with its character and time) and the sound mode. The game's own sums and its best-records list are kept right
 = Ekran gry: puchary Grand Prix (od brązowego do złotego) wszystkich czterech klas, rekordy Time Trial wszystkich szesnastu tras (pięć miejsc i najlepsze okrążenie, każde z postacią i czasem) oraz tryb dźwięku. Własne sumy gry i jej lista najlepszych rekordów są utrzymywane poprawnie
@@ -31882,7 +31882,7 @@ Game screen: the player's and the station's money, popularity and station level.
 = Ekran gry: pieniądze gracza i stacji, popularność i poziom stacji. Zwykły Unreal GVAS
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
-= Ekran gry: kredyty gracza, zapisywane we wszystkich trzech miejscach, w których zapis je przechowuje (wiersz informacji, konto frakcji gracza, statystyki); wszystko inne w drzewie XML. Otwiera bezpośrednio . xml. gz i pakuje go ponownie.
+= Ekran gry: kredyty gracza, zapisywane we wszystkich trzech miejscach, w których zapis je przechowuje (wiersz informacji, konto frakcji gracza, statystyki); wszystko inne w drzewie XML. Otwiera bezpośrednio .xml.gz i pakuje go ponownie.
 
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = Ekran gry: ilość każdej broni, kostiumu, akcesorium, pocisku i materiału w ekwipunku, z nazwami przedmiotów. Zapis to bloki szyfrowane AES-256 (w nowszych wersjach z HMAC na końcu), otwierane i ponownie zapieczętowywane za Ciebie
@@ -31933,7 +31933,7 @@ Game screen: unlock every achievement, mystery ending, enemy, event and pantheon
 = Ekran gry: odblokuj każde osiągnięcie, tajemnicze zakończenie, wroga, wydarzenie i wpis panteonu tak, jak zapisuje je sama gra (każdy z własnym kodem), liczniki odblokowań, postać, przedmioty i tablicę tajemnic z ostatniego przejścia oraz ustawienia
 
 Game screen: war funds, each of the 20 units' job, level, experience, Brave, Faith and equipment, and the count of every weapon, helmet, armor, accessory and item
-= Ekran gry: fundusze wojenne, profesja, poziom, doświadczenie, Odwaga, Wiara i wyposażenie każdej z 20 jednostek oraz liczba każdej broni, hełmu, zbroi, akcesorium i przedmiotu. Suma kontrolna zapisu jest zapisywana ponownie
+= Ekran gry: fundusze wojenne, profesja, poziom, doświadczenie, Odwaga, Wiara i wyposażenie każdej z 20 jednostek oraz liczba każdej broni, hełmu, zbroi, akcesorium i przedmiotu
 
 Game screen: which campaign missions are marked complete
 = Ekran gry: które misje kampanii są oznaczone jako ukończone
@@ -33025,7 +33025,7 @@ Broken
 = Zepsute
 
 Chuck's level, PP, money and the five level-up stats.
-= Poziom, PP, pieniądze Chucka i pięć statystyk awansu. Suma kontrolna jest aktualizowana przy zapisie.
+= Poziom, PP, pieniądze Chucka i pięć statystyk awansu.
 
 Close Cairn (or go back to its title screen) before saving: the game keeps the slot file locked while a climb is loaded. Added items go at the bottom of the bag; “Shake up bag” in the game settles them.
 = Zamknij Cairn (lub wróć do jego ekranu tytułowego) przed zapisem: gra blokuje plik slotu, gdy wczytana jest wspinaczka. Dodane przedmioty trafiają na dół plecaka; „Shake up bag” w ustawieniach gry je porządkuje.
@@ -33070,10 +33070,10 @@ Close the game first.
 = Najpierw zamknij grę.
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it.
-= Najpierw zamknij grę. Gotówka jest w centach (500000 to 5 000 $). Poziom jest przechowywany od 0, więc 49 to najwyższy poziom. Sama zmiana poziomu nie zmienia szacunku, który według gry zdobyłeś, więc ustaw razem z nim łączny szacunek. Suma kontrolna zapisu jest przepisywana.
+= Najpierw zamknij grę. Gotówka jest w centach (500000 to 5 000 $). Poziom jest przechowywany od 0, więc 49 to najwyższy poziom. Sama zmiana poziomu nie zmienia szacunku, który według gry zdobyłeś, więc ustaw razem z nim łączny szacunek.
 
 Close the game first. Cash is in cents (500000 is $5,000). Changing the respect level alone doesn't change the respect the game thinks you have earned, so set total respect with it.
-= Najpierw zamknij grę. Gotówka jest w centach (500000 to 5 000 $). Suma kontrolna zapisu jest przepisywana. Sama zmiana poziomu szacunku nie zmienia szacunku, który według gry zdobyłeś, więc ustaw razem z nim łączny szacunek.
+= Najpierw zamknij grę. Gotówka jest w centach (500000 to 5 000 $). Sama zmiana poziomu szacunku nie zmienia szacunku, który według gry zdobyłeś, więc ustaw razem z nim łączny szacunek.
 
 Close the game first. Edit a copy of a SAVEn.GAM, then load it in the game. The treasury and research points are the values the game itself keeps.
 = Najpierw zamknij grę. Edytuj kopię SAVEn.GAM, a potem wczytaj ją w grze. Skarbiec i punkty badań to wartości, które trzyma sama gra.
@@ -33106,7 +33106,7 @@ Close the game first. The game keeps the stud wallet in several places; all of t
 = Najpierw zamknij grę. Gra trzyma portfel studów w kilku miejscach; wszystkie są zapisywane.
 
 Close the game first. Money is kept in two places and both should match; the on-screen figure is what counts up and down.
-= Najpierw zamknij grę. Suma kontrolna zapisu jest przepisywana. Pieniądze są trzymane w dwóch miejscach i oba powinny się zgadzać; liczy się kwota na ekranie, która rośnie i maleje.
+= Najpierw zamknij grę. Pieniądze są trzymane w dwóch miejscach i oba powinny się zgadzać; liczy się kwota na ekranie, która rośnie i maleje.
 
 Close the game first. The skill points already spent are stored per skill tree and are left as they are.
 = Najpierw zamknij grę. Już wydane punkty umiejętności są przechowywane osobno dla każdego drzewka umiejętności i pozostają bez zmian.
@@ -33223,7 +33223,7 @@ Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the
 = Mira, DP, medale, Sepith, czas gry, poziom trudności, statystyki każdej postaci i wartości więzi.
 
 Mira, the eight sepith and each character's experience, HP and EP.
-= Mira, osiem sepith oraz doświadczenie, HP i EP każdej postaci. Suma kontrolna zapisu jest zapisywana ponownie przy zapisie.
+= Mira, osiem sepith oraz doświadczenie, HP i EP każdej postaci.
 
 Money, experience and skill orbs for each of the five playable characters. The save has no checksum; close the game first.
 = Pieniądze, doświadczenie i kule umiejętności dla każdej z pięciu grywalnych postaci. Zapis nie ma sumy kontrolnej; najpierw zamknij grę.
@@ -33610,7 +33610,7 @@ autosave1.dat, manualsave0.dat, quicksave0.dat ... (the profile file next to the
 = autosave1.dat, manualsave0.dat, quicksave0.dat ... (plik profilu obok nich nie jest zapisem)
 
 <slot>.dat in Documents\\Horizon Forbidden West Complete Edition\\<Steam ID> (autosave, manualsave, quicksave and courtesy saves). Level and experience are shown but not changed. Resources are listed by name; a resource the save does not hold yet cannot be added here.
-= <slot>.dat w Documents\Horizon Forbidden West Complete Edition\<Steam ID> (zapisy automatyczne, ręczne, szybkie i grzecznościowe). Suma kontrolna zapisu jest tworzona ponownie przy zapisie. Poziom i doświadczenie są pokazywane, ale nie zmieniane. Zasoby są wymienione według nazwy; zasobu, którego zapis jeszcze nie zawiera, nie można tu dodać.
+= <slot>.dat w Documents\Horizon Forbidden West Complete Edition\<Steam ID> (zapisy automatyczne, ręczne, szybkie i grzecznościowe). Poziom i doświadczenie są pokazywane, ale nie zmieniane. Zasoby są wymienione według nazwy; zasobu, którego zapis jeszcze nie zawiera, nie można tu dodać.
 
 Raises common and uncommon resources to 200, rare ones to 35 and very rare ones to 15, the largest Resource Pouch capacities the Horizon wiki lists. Legendary resources, food, ammunition, outfits and key items are left alone.
 = Podnosi zasoby pospolite i niepospolite do 200, rzadkie do 35, a bardzo rzadkie do 15, czyli największych pojemności Resource Pouch wymienionych na wiki Horizon. Zasoby legendarne, jedzenie, amunicja, stroje i przedmioty kluczowe pozostają bez zmian.
@@ -40042,10 +40042,10 @@ Game screen: money (both copies), health, armor and the ammo of each weapon held
 = Ekran gry: pieniądze (obie kopie), zdrowie, pancerz i amunicja każdej posiadanej broni oraz główne statystyki (postęp, misje, dni, zabójstwa, aresztowania, skoki kaskaderskie)
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
-= SGTA4nn w Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (starsze wersje: folder savegames). Pieniądze (obie kopie), zdrowie, pancerz i amunicja każdej posiadanej broni; statystyki (postęp, misje, dni, zabici, aresztowania, skoki kaskaderskie) można edytować. Suma kontrolna zapisu jest zapisywana na nowo. Jeśli Rockstar Games Launcher trzyma zapisy w chmurze, może przywrócić własną kopię.
+= SGTA4nn w Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (starsze wersje: folder savegames). Pieniądze (obie kopie), zdrowie, pancerz i amunicja każdej posiadanej broni; statystyki (postęp, misje, dni, zabici, aresztowania, skoki kaskaderskie) można edytować. Jeśli Rockstar Games Launcher trzyma zapisy w chmurze, może przywrócić własną kopię.
 
 Close the game first. Money is kept twice (the amount and the figure on screen); both are set.
-= Najpierw zamknij grę. Suma kontrolna zapisu jest zapisywana na nowo. Pieniądze są zapisane dwa razy (kwota i liczba na ekranie); ustawiane są obie.
+= Najpierw zamknij grę. Pieniądze są zapisane dwa razy (kwota i liczba na ekranie); ustawiane są obie.
 
 Raises every raw material you hold in every inventory of the save (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
 = Podnosi każdy surowiec, który masz w dowolnym ekwipunku zapisu (pierwiastki, rafinowane metale, rośliny), do limitu zapisanego przy jego stosie. Przedmioty fabularne, złom i odzysk zostają bez zmian.
@@ -41808,7 +41808,7 @@ ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, lev
 = ArchiveSaveFile.<n>.sav z b1\\Saved\\SaveGames\\<identyfikator Steam>. Wola, iskry, poziom, doświadczenie, czas gry, liczby przedmiotów oraz duchy, osobliwości, tykwy i naczynia, których jeszcze nie masz; suma kontrolna pliku jest zapisywana ponownie przy zapisie. Najpierw zamknij grę i zachowaj kopię zapasową. Podniesienie poziomu nie dodaje iskier ani doświadczenia. Zapas pigułki uzupełnia jej liczbę, gdy odpoczywasz przy kapliczce.
 
 Game screen: Will, Sparks, level, experience, play time, item counts with names, and spirits, curios, gourds and vessels you can add, from ArchiveSaveFile.<n>.sav
-= Ekran gry: wola, iskry, poziom, doświadczenie, czas gry, liczby przedmiotów z nazwami oraz duchy, osobliwości, tykwy i naczynia do dodania, z ArchiveSaveFile.<n>.sav. Suma kontrolna pliku jest zapisywana ponownie przy zapisie
+= Ekran gry: wola, iskry, poziom, doświadczenie, czas gry, liczby przedmiotów z nazwami oraz duchy, osobliwości, tykwy i naczynia do dodania, z ArchiveSaveFile.<n>.sav
 
 Raises the herbs and the weapon, armour and spirit upgrade materials you already have whose limit is 999 (Licorice, Aged Ginseng, Yarn, Silk, Stone Spirit, Yaoguai Core and the like) to 999. Pills, seeds, soaks, rare boss materials and key items are left alone.
 = Podnosi do 999 zioła oraz materiały ulepszeń broni, pancerzy i duchów, które już masz i których limit wynosi 999 (lukrecja, stary żeń-szeń, przędza, jedwab, kamienny duch, rdzeń yaoguai i podobne). Pigułki, nasiona, nalewki, rzadkie materiały z bossów i przedmioty kluczowe pozostają bez zmian.
@@ -42699,7 +42699,7 @@ Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on
 = Czas liczy ticki gry: 24 000 to jeden dzień, a 0 to wschód słońca. Włączenie kodów na zawsze wyłącza osiągnięcia w tym świecie.
 
 A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first.
-= Świat Bedrock trzyma graczy i ich ekwipunek w bazie danych świata (folder db): wyeksportuj świat jako . mcworld i otwórz go, aby zmienić stosy gracza.
+= Świat Bedrock trzyma graczy i ich ekwipunek w bazie danych świata (folder db): wyeksportuj świat jako .mcworld i otwórz go, aby zmienić stosy gracza.
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)
@@ -43364,7 +43364,7 @@ AP earned toward each ability. It is learned once the number is full.
 = PA zebrane na każdą zdolność. Zdolność jest opanowana, gdy liczba jest pełna.
 
 Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities.
-= Gil, przedmioty, akcesoria, sfery strojów, siatki strojów oraz poziom, doświadczenie, PŻ/PM, bazowe statystyki i zdolności Yuny, Rikku i Paine. Suma kontrolna zapisu jest aktualizowana przy zapisie.
+= Gil, przedmioty, akcesoria, sfery strojów, siatki strojów oraz poziom, doświadczenie, PŻ/PM, bazowe statystyki i zdolności Yuny, Rikku i Paine.
 
 Add a plain one with four empty slots
 = Dodaj zwykłą sztukę z czterema pustymi miejscami
@@ -45231,13 +45231,13 @@ Fields whose names aren't known yet show as #hash. Numbers, ticks and choices ca
 = Pola o nieznanych jeszcze nazwach są pokazane jako #hash. Liczby, pola wyboru i opcje można edytować; użyj Narzędzia › Porównaj z innym zapisem…, aby znaleźć znaną ci wartość.
 
 Frank's level, PP, money and the five level-up stats (the load screen's copy is kept in step).
-= Poziom, PP i pieniądze Franka oraz pięć statystyk rosnących z poziomem (kopia dla ekranu wczytywania jest zmieniana razem z nimi). Sumy kontrolne są aktualizowane przy zapisie.
+= Poziom, PP i pieniądze Franka oraz pięć statystyk rosnących z poziomem (kopia dla ekranu wczytywania jest zmieniana razem z nimi).
 
 GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
 = GLOBALVARS.res: globalne flagi i liczby fabuły (kogo uratowano, wybory jasnej i ciemnej strony, etapy zadań) pod nazwami z gry. Zmiana nie odtwarza powiązanej sceny, a sprzeczne flagi mogą pomieszać późniejsze dialogi.
 
 Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures.
-= Gil, przedmioty, kluczowe przedmioty, PW, PM, statystyki, zdolności i overdrive'y wszystkich postaci i eonów oraz potwory schwytane dla Areny potworów. Suma kontrolna jest aktualizowana przy zapisie.
+= Gil, przedmioty, kluczowe przedmioty, PW, PM, statystyki, zdolności i overdrive'y wszystkich postaci i eonów oraz potwory schwytane dla Areny potworów.
 
 Gil, the inventory and materia (add, remove and change amounts), party levels, HP, MP and experience. The game may recalculate max HP and MP from level and equipment when it loads. Weapons aren't listed.
 = Gil, ekwipunek i materie (dodawanie, usuwanie i zmiana ilości), poziomy, PW, PM i doświadczenie drużyny. Gra może przy wczytaniu przeliczyć maksymalne PW i PM z poziomu i ekwipunku. Broń nie jest wymieniona.

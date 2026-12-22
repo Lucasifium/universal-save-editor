@@ -7271,7 +7271,7 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 = save-<name>-<number>.json. A carne é o dinheiro; músculo, misticismo, audácia e todas as habilidades e vantagens estão na lista de habilidades abaixo (habilidades são níveis, vantagens 1 ou 0). O jogo guarda a maioria dos números como texto, então digite apenas dígitos.
 
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars.
-= Ouro, gemas, materiais de instalações e de armas, o ataque, a defesa e a saúde de cada oficial e as estrelas de compatibilidade de armas. As somas de verificação são atualizadas ao salvar.
+= Ouro, gemas, materiais de instalações e de armas, o ataque, a defesa e a saúde de cada oficial e as estrelas de compatibilidade de armas.
 
 Each character's health, attack, defence, special bars and skill slots (a level-up may reset the stats).
 = Saúde, ataque, defesa, barras especiais e espaços de habilidade de cada personagem (subir de nível pode redefinir os atributos).
@@ -20281,7 +20281,7 @@ Slot 4: party
 = Slot 4: grupo
 
 A PlayStation save (memory card, .mcs, .psx or .psv). The options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity.
-= Um save de PlayStation (cartão de memória, .mcs, .psx ou .psv). As opções e os finais desbloqueados e, para cada slot de save do arquivo, a dificuldade, a saúde, os contadores de saves e continuações, as estatísticas de tiros e todo o inventário com item e quantidade. As somas de verificação são gravadas de novo.
+= Um save de PlayStation (cartão de memória, .mcs, .psx ou .psv). As opções e os finais desbloqueados e, para cada slot de save do arquivo, a dificuldade, a saúde, os contadores de saves e continuações, as estatísticas de tiros e todo o inventário com item e quantidade.
 
 Close the emulator first. The checksums of the options, the slots and the save previews are written again on save.
 = Feche o emulador primeiro. As somas de verificação das opções, dos slots e das prévias de save são gravadas de novo ao salvar.
@@ -31503,7 +31503,7 @@ Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotg
 = Tela do jogo: gel verde, peças de armadilha, níveis de melhoria de arma da pistola, escopeta, rifle, magnum e Agony Crossbow, e melhorias de atributos de inventory.zwei (seu checksum é gravado de novo ao salvar)
 
 Game screen: health, armour, ammo by type (9mm, .357, buckshot, uranium and the rest) and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
-= Tela do jogo: saúde, armadura, munição por tipo (9mm, . 357, chumbo grosso, urânio e as demais) e o carregador de cada arma, alterados no próprio arquivo. Valores que o jogo omitiu por serem zero (sem armadura, carregador vazio) não podem ser definidos.
+= Tela do jogo: saúde, armadura, munição por tipo (9mm, .357, chumbo grosso, urânio e as demais) e o carregador de cada arma, alterados no próprio arquivo. Valores que o jogo omitiu por serem zero (sem armadura, carregador vazio) não podem ser definidos.
 
 Game screen: health, armour, flashlight, ammo by type and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
 = Tela do jogo: saúde, armadura, lanterna, munição por tipo e o carregador de cada arma, alterados no próprio arquivo. Valores que o jogo omitiu por serem zero (sem armadura, carregador vazio) não podem ser definidos.
@@ -31891,7 +31891,7 @@ Game screen: the player's and the station's money, popularity and station level.
 = Tela do jogo: o dinheiro, a popularidade e o nível da estação do jogador e da estação. Unreal GVAS simples
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
-= Tela do jogo: os créditos do jogador, gravados nos três lugares em que o save os guarda (linha de informações, conta da facção do jogador, estatísticas); todo o resto na árvore XML. Abre o . xml. gz diretamente e o compacta de novo.
+= Tela do jogo: os créditos do jogador, gravados nos três lugares em que o save os guarda (linha de informações, conta da facção do jogador, estatísticas); todo o resto na árvore XML. Abre o .xml.gz diretamente e o compacta de novo.
 
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = Tela do jogo: a quantidade de cada arma, traje, acessório, bala e material no inventário, com nomes de itens. O save são blocos criptografados com AES-256 (com um HMAC no fim nas versões mais novas), abertos e selados de novo para você
@@ -45212,7 +45212,7 @@ Close the game first. The save's signature is written again when you save. Cards
 = Feche o jogo primeiro. A assinatura do save é gravada de novo ao salvar. Cartas, baralhos e desbloqueios não são editados.
 
 Close the game first. Level only changes the number the game shows; the stat points a level gives are not added.
-= Feche o jogo primeiro. As duas somas de verificação do save são gravadas de novo ao salvar. O nível só muda o número que o jogo mostra; os pontos de atributo que um nível dá não são adicionados.
+= Feche o jogo primeiro. O nível só muda o número que o jogo mostra; os pontos de atributo que um nível dá não são adicionados.
 
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = As edições vão para a mais recente das duas cópias que o jogo guarda, e as somas de verificação são corrigidas automaticamente. Mudar o nível de um Pokémon também ajusta a experiência e os atributos. Feche o jogo no emulador antes de salvar e não carregue um save state depois (ele sobrescreveria a edição).
@@ -45230,7 +45230,7 @@ Fields whose names aren't known yet show as #hash. Numbers, ticks and choices ca
 = Campos cujos nomes ainda não são conhecidos aparecem como #hash. Números, caixas e escolhas podem ser editados; use Ferramentas › Comparar com outro save para achar um valor que você conhece.
 
 Frank's level, PP, money and the five level-up stats (the load screen's copy is kept in step).
-= Nível, PP, dinheiro e os cinco atributos de subida de nível do Frank (a cópia da tela de carregamento acompanha). As somas de verificação são atualizadas ao salvar.
+= Nível, PP, dinheiro e os cinco atributos de subida de nível do Frank (a cópia da tela de carregamento acompanha).
 
 GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
 = GLOBALVARS.res: as marcações e números globais da história (quem você salvou, escolhas do lado da luz e do lado sombrio, etapas de missões), com os nomes do próprio jogo. Mudar um não repete a cena por trás dele, e marcações que se contradizem podem confundir diálogos posteriores.
