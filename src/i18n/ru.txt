@@ -9510,15 +9510,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 150cc Star Cup
 = Кубок «Звезда» 150cc
 
-1: experience
-= 1: опыт
-
-1: max EP
-= 1: макс. EP
-
-1: max HP
-= 1: макс. HP
-
 2-strip colour filter
 = Двухполосный цветной фильтр
 
@@ -9527,15 +9518,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 
 250 points make a heart. 2500 is 10 hearts (3500 for a spouse); a romance candidate above 2000 needs the bouquet event first.
 = 250 очков составляют одно сердце. 2500 — это 10 сердец (3500 для супруга); кандидату для романа выше 2000 сначала нужно событие с букетом.
-
-2: experience
-= 2: опыт
-
-2: max EP
-= 2: макс. EP
-
-2: max HP
-= 2: макс. HP
 
 2x Grenade Launcher
 = 2x Grenade Launcher
@@ -9558,26 +9540,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 3 whistle switches
 = 3 свистковых переключателя
 
-3: experience
-= 3: опыт
-
-3: max EP
-= 3: макс. EP
-
-3: max HP
-= 3: макс. HP
-
 45 seconds race
 = Гонка на 45 секунд
-
-4: experience
-= 4: опыт
-
-4: max EP
-= 4: макс. EP
-
-4: max HP
-= 4: макс. HP
 
 5 Jinjos rescued
 = Спасено 5 Джинджо
@@ -10976,9 +10940,6 @@ Chapters unlocked (0–10)
 
 Character: {0}
 = Персонаж: {0}
-
-Characters 1 to 4
-= Персонажи 1–4
 
 Charge Dash
 = Charge Dash
@@ -13474,9 +13435,6 @@ Items carried
 Items, constructions and quests are in the Values tab.
 = Предметы, постройки и задания находятся на вкладке «Значения».
 
-Items, quartz, equipment and meals
-= Предметы, кварц, снаряжение и еда
-
 Items: {0}
 = Предметы: {0}
 
@@ -15825,9 +15783,6 @@ Set every stack to 99
 Set your treasury to 9,999,999
 = Установить казну на 9 999 999
 
-Sets all eight sepith to 9,999, the most the game holds.
-= Устанавливает все восемь видов sepith на 9 999 — максимум, который вмещает игра.
-
 Sets each piece of scrap to a sell value of 200 if it is worth less.
 = Устанавливает цену продажи каждого предмета лома на 200, если она ниже.
 
@@ -18128,9 +18083,6 @@ SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gol
 SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back. The gold bars are the treasure-hunting bars you sell to fences, not Online gold.
 = SRDR3<nnnn> в Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> (сюжетный режим, ПК). Сохранение расшифровывается, его контрольные суммы записываются заново, и при сохранении оно снова шифруется. Стопки в сумке можно менять, а недостающие в сумке припасы можно добавить (Add to satchel: экспериментальный шаг, увеличивающий сохранение; сделайте резервную копию). У оружия свои заряженные боеприпасы, которые не затрагиваются. Записи компендиума, название которых пока не известно, показаны по номеру. Честь и средства лагеря также обновляют соответствующую сохранённую статистику. Сначала отключите для игры облачные сохранения Steam/Rockstar, иначе старое сохранение может вернуться. Для лошадей показаны опыт связи (2450 дают 4-й уровень связи любой лошади), грязь и голод, для каждого огнестрельного оружия — износ, ржавчина, копоть и грязь (0 как новое, 1 изношено); золотые слитки можно изменить или добавить. Золотые слитки здесь — те, что находят при поиске сокровищ и продают скупщикам, а не золото из Online.
 
-SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.
-= SVDATnnn.SAV или Auto*.sav из Saved Games\FALCOM\ED_SORA3. Мира, сепит, уровни персонажей и количество предметов.
-
 SaveData.txt from a Daggerfall Unity save folder (LocalLow\\Daggerfall Workshop\\Daggerfall Unity\\Saves\\<name>-<n>). Gold carried, level, health, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank. Attributes and skills run 0 to 100.
 = SaveData.txt из папки сохранения Daggerfall Unity (LocalLow\Daggerfall Workshop\Daggerfall Unity\Saves\<name>-<n>). Золото при себе, уровень, здоровье, восемь атрибутов, все 35 навыков, сопротивления, репутации и золото в банке каждого региона. Атрибуты и навыки — от 0 до 100.
 
@@ -18159,9 +18111,6 @@ file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Hea
 
 save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. Weapons, trinkets and slabs are stored as numbers and are not listed.
 = save.dloop в Saved Games\Arkane Studios\Deathloop\base\savegame\<Steam id>\SLOT01. Сжатые данные сохранения распаковываются и снова запаковываются библиотекой сжатия любой игры на этом ПК (подходит и собственная библиотека игры), а контрольная сумма файла вычисляется заново. Сначала закройте игру и отключите для неё Steam Cloud, иначе Steam может вернуть старое сохранение. Оружие, талисманы и плиты хранятся в виде чисел и не перечислены.
-
-saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, each member's level, experience, HP, EP, CP and stats, and the bag.
-= saveNNN.dat из Saved Games\Falcom\ed8. Мира, сепит, уровень, опыт, HP, EP, CP и характеристики каждого участника, а также сумка.
 
 savegame.xml from Documents\\Teardown (inside the game's data folder). Cash, tool ammunition and tool upgrades, and each mission's score. Upgrades beyond what the shop sells can look odd in the game.
 = savegame.xml из Documents\Teardown (внутри папки данных игры). Деньги, боеприпасы и улучшения инструментов, а также очки каждой миссии. Улучшения сверх того, что продаёт магазин, могут странно выглядеть в игре.
@@ -22045,18 +21994,9 @@ SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\KoeiTecmo\WAR
 SAVEDATA0000.dat from Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
 = SAVEDATA0000.dat из Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Золото, трактаты по стратегии и пять бонусов к характеристикам каждого офицера.
 
-SVDATnnn.SAV or Auto*.sav from Saved Games\FALCOM\ED_SORA3. Mira, sepith, character levels and the item counts.
-= SVDATnnn.SAV или Auto*.sav из Saved Games\FALCOM\ED_SORA3. Мира, сепит, уровни персонажей и количество предметов.
-
-saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, each member's level, experience, HP, EP, CP and stats, and the bag.
-= saveNNN.dat из Saved Games\Falcom\ed8. Мира, сепит, уровень, опыт, HP, EP, CP и характеристики каждого участника, а также сумка.
-
 # src/fmt (first-batch screens)
 Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten. Choosing a difficulty writes every place the game keeps it.
 = Сначала закройте игру и отключите облачные сохранения Steam. Обе контрольные суммы игры перезаписываются. Выбор сложности записывается во все места, где игра её хранит.
-
-Close the game first. Counts of items already in the bag are edited; setting a count to 0 leaves the slot in the bag. The save has no checksum.
-= Сначала закройте игру. Редактируется количество предметов, уже лежащих в сумке; если задать количество 0, слот в сумке останется. У сохранения нет контрольной суммы.
 
 Close the game first. Both encrypted blocks are written again with their own seeds. Weapon elements and officers are shown by number; only existing elements (1 or more) and progressed officers are listed.
 = Сначала закройте игру. Оба зашифрованных блока записываются заново со своими затравками. Стихии оружия и офицеры показаны по номерам; в списке только существующие стихии (1 и больше) и офицеры с прогрессом.
@@ -22078,9 +22018,6 @@ XP at death
 
 Campaign Plus wins
 = Победы в Campaign Plus
-
-Builder level, experience and stats, mini medals, equipment and the item slots of the pockets and the bag (item ids only; no name list is available). The island files are not opened.
-= Уровень, опыт и характеристики строителя, мини-медали, снаряжение, а также ячейки предметов в карманах и в сумке (только идентификаторы предметов; списка названий нет). Файлы островов не открываются.
 
 An emulator's 8 KiB .srm / .sav save. Per slot: money, each hero's level, experience, HP and MP, and the level and experience of every weapon and spirit.
 = Сохранение эмулятора .srm / .sav размером 8 КиБ. Для каждого слота: деньги, уровень, опыт, HP и MP каждого героя, а также уровень и опыт каждого оружия и духа.
@@ -23423,9 +23360,6 @@ Rank 0 is Rookie … 7 is Colonel (8 Brigadier with some classes). A stat sets t
 
 Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
 = Персонажи пронумерованы в порядке, в котором их хранит сохранение (Cloud обычно первый). Игра может пересчитать макс. HP и MP по уровню и снаряжению, поэтому для устойчивых изменений повышайте уровень и опыт вместе.
-
-Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. In Rebirth, level and AP can be changed up to the materia's top level.
-= Каждая материя указана с номером слота, так как в сохранении часто несколько одного вида. Материю, которую кто-то экипировал, удалить нельзя. В Rebirth уровень и AP можно менять до максимального уровня материи.
 
 Items and materials go up to 99. Removing frees the slot when you save. Key items, currencies, outfits, folios and trophies are shown but can't be removed. Armor and accessories someone is wearing can't be removed (in Rebirth they can't be removed at all, only changed in number).
 = Предметы и материалы — до 99. Удаление освобождает слот при сохранении. Ключевые предметы, валюты, наряды, фолио и трофеи показаны, но их нельзя удалить. Броню и аксессуары, надетые кем-то, удалить нельзя (в Rebirth их нельзя удалить вовсе, можно только менять количество).
@@ -32904,12 +32838,6 @@ Game screen: Lunar coins, coins collected, runs and play time of a profile XML. 
 Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe saves
 = Экран игры: Macca и цикл прохождения, уровень, опыт, HP, MP, характеристики и навыки протагониста и каждого демона, запас каждого предмета и самоцвета, а также особые предметы. Сохранения для США и Европы
 
-Game screen: Mira, the eight kinds of sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and how many of every item, quartz, weapon and meal is in the bag (named)
-= Экран игры: Mira, восемь видов сепита, уровень, опыт, HP, EP, CP и девять характеристик каждого члена Class VII, а также количество каждого предмета, кварца, оружия и блюда в сумке (по названиям)
-
-Game screen: Mira, the seven kinds of sepith, each character's level, and how many of every item, quartz, weapon and meal the party carries (named)
-= Экран игры: Mira, семь видов сепита, уровень каждого персонажа, а также количество каждого предмета, кварца, оружия и блюда, которое несёт отряд (по названиям)
-
 Game screen: Raw Whalebone, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…)
 = Экран игры: Raw Whalebone, руны, а также болты, пули, гранаты, пружинные бритвы и оглушающие мины (каждого до того, сколько может нести игрок), плюс карта и число изученных черт костяных талисманов для Dishonored 2. checkpoint.dat распаковывается и снова упаковывается с контрольным значением при сохранении; game.details открывается как значения (глава, уровень хаоса…)
 
@@ -33593,9 +33521,6 @@ Game screen: the best rating, best time and times completed of every mission (Le
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points
 = Экран игры: бюджет, очки ингредиентов, уровень ресторана, рейтинг, места и очки на карте города
 
-Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened
-= Экран игры: уровень, опыт, очки здоровья, атака и защита строителя, мини-медали, снаряжение, а также идентификаторы и количество предметов в карманах и сумке из CMNDAT.BIN слота (сжатые данные открываются и снова запечатываются за вас). Файлы острова не открываются
-
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses
 = Экран игры: слава каравана, припасы, боевой дух и счётчики, а также таблица рангов, убийств и бонусов к характеристикам каждого героя
 
@@ -33805,9 +33730,6 @@ Opens as JSON, every value by name. The save's XOR encryption is removed and put
 Opens as JSON, every value by name: the save's LZF layers (the slot file, its boot and global entries, and the JSON kept inside strings) are unpacked and packed again on save. Condition, hunger, thirst, fatigue, skills, inventory and the player's position are in the Tree
 = Открывается как JSON, каждое значение по имени: слои LZF сохранения (файл слота, его записи загрузки и глобальные записи, а также JSON внутри строк) распаковываются и упаковываются снова при сохранении. Состояние, голод, жажда, усталость, навыки, инвентарь и положение игрока — в Дереве
 
-Opens as JSON, one save slot at a time: money, play time, items and equipment inside each slot, every value by name. The slot is decrypted and encrypted again on save; the other slots are left as they were
-= Открывается как JSON, по одному слоту сохранения: деньги, время игры, предметы и снаряжение внутри каждого слота, каждое значение по имени. Слот расшифровывается и снова шифруется при сохранении; остальные слоты остаются как были
-
 Opens as JSON: gold nuggets, meta bonuses, achievements, characters and stats, every value by name. The save's XOR encryption is removed and put back on save
 = Открывается как JSON: золотые самородки, мета-бонусы, достижения, персонажи и статистика, каждое значение по имени. XOR-шифрование сохранения снимается и накладывается обратно при сохранении
 
@@ -33819,10 +33741,6 @@ Opens as JSON: money, level, experience, ingredients and drinks, every value by 
 
 Opens as JSON: money, the roster, stats, equipment and inventory, every value by name. The save's Triple-DES encryption is removed and put back on save
 = Открывается как JSON: деньги, состав, характеристики, снаряжение и инвентарь, каждое значение по имени. Шифрование Triple-DES сохранения снимается и накладывается обратно при сохранении
-
-Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
-= Открывается как JSON: отряд, завербованные звёзды, предметы, руны и сюжетные флаги, каждое значение по имени. Шифрование AES сохранения снимается и накладывается обратно при сохранении с той же солью
-
 
 
 Opens as an Unreal save: every property by name, numbers and text changed in place
@@ -33884,9 +33802,6 @@ SlotData_0.dat … SlotData_2.dat (one per slot)
 
 Steam\\userdata\\<account>\\1794680\\remote (older builds: %APPDATA%\\Vampire_Survivors\\saves)
 = Steam\userdata\<account>\1794680\remote (в старых сборках: %APPDATA%\Vampire_Survivors\saves)
-
-Steam\\userdata\\<account>\\3375780\\remote (the save folder isn't confirmed yet)
-= Steam\userdata\<account>\3375780\remote (папка сохранений пока не подтверждена)
 
 Steam\\userdata\\<account>\\412020\\remote (and its game<n> folders)
 = Steam\userdata\<account>\412020\remote (и его папки game<n>)
@@ -34094,9 +34009,6 @@ the exported save .txt
 
 the folder the game writes SAVE0.sav to (a Deltatraveler folder under LocalLow is searched; otherwise open the file with the file browser)
 = папка, в которую игра записывает SAVE0.sav (выполняется поиск папки Deltatraveler в LocalLow; иначе откройте файл через обзор файлов)
-
-the game's save files (zstd-packed)
-= файлы сохранений игры (упакованы zstd)
 
 thp_player_profile_adf (also in each slots folder)
 = thp_player_profile_adf (также в каждой папке slots)
@@ -34976,12 +34888,6 @@ Kiryu's money, the hostess club's money and his experience. The save has no chec
 
 Level, experience, gold, attributes, unspent points and skill points; the file's size and checksum are fixed when you save. Gold can be at most 10,000 × level on the character.
 = Уровень, опыт, золото, атрибуты, неизрасходованные очки и очки навыков; размер и контрольная сумма файла исправляются при сохранении. Золота у персонажа может быть не больше 10 000 × уровень.
-
-Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values.
-= Mira, DP, медали, Sepith, время игры, сложность, характеристики каждого персонажа и значения связей.
-
-Mira, the eight sepith and each character's experience, HP and EP.
-= Mira, восемь видов sepith и опыт, HP и EP каждого персонажа.
 
 Money, experience and skill orbs for each of the five playable characters. The save has no checksum; close the game first.
 = Деньги, опыт и сферы навыков каждого из пяти играбельных персонажей. У сохранения нет контрольной суммы; сначала закройте игру.
@@ -41398,19 +41304,7 @@ Toughness
 = Стойкость
 
 # The Legend of Heroes: Trails of Cold Steel III
-Close the game first. Counts of items already in the bag are edited by item number; the game's item names are not in the save. Setting a count to 0 leaves the slot in the bag.
-= Сначала закройте игру. Изменяется количество предметов, уже лежащих в сумке, по номеру предмета; названий предметов в сохранении нет. Количество 0 оставляет ячейку в сумке.
-
-Game screen: how many of every item is in the bag, by item number (the save does not hold the game's item names)
-= Экран игры: сколько каждого предмета лежит в сумке, по номеру предмета (названий предметов в сохранении нет)
-
-saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
-= saveNNN.dat из Saved Games\FALCOM\ed8_psv3. Количество каждого предмета, уже лежащего в сумке, по номеру предмета: названия предметов в сохранении не хранятся. Сначала закройте игру.
-
 # The Legend of Heroes: Trails of Cold Steel IV
-saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
-= saveNNN.dat из Saved Games\FALCOM\ed8_psv4 (autosave00.dat — автосохранение). Количество каждого предмета, уже лежащего в сумке, по номеру предмета: названия предметов в сохранении не хранятся. Сначала закройте игру.
-
 # Legend of Mana
 Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
 = Сначала закройте игру. Контрольная сумма сохранения записывается заново автоматически. Отключите Steam Cloud для игры, иначе копия из облака может заменить изменённое сохранение.
@@ -44926,6 +44820,429 @@ Magic and abilities
 Learn all magic
 = Выучить всю магию
 
+Transmuter chips
+= Чипы преобразователя
+
+Folios and manuscripts
+= Фолианты и рукописи
+
+Chocobo gear
+= Снаряжение чокобо
+
+Queen's Blood cards
+= Карты Queen's Blood
+
+Treasure Trove
+= Коллекция сокровищ
+
+The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
+= Игра может пересчитать макс. HP и MP по уровню и снаряжению, поэтому для устойчивых изменений повышайте уровень и опыт вместе.
+
+Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. Level and AP go up to the materia's top level. In Remake, AP counts from the last level, so it stays below what the next level takes.
+= Каждая материя указана с номером слота, так как в сохранении часто несколько одного вида. Материю, которую кто-то экипировал, удалить нельзя. Уровень и AP доходят до максимального уровня материи. В Remake AP считаются от последнего уровня и не превышают того, что нужно для следующего.
+
+Gil, the inventory and materia (add, remove and change amounts), weapons, party levels, HP, MP and experience. The game may recalculate max HP and MP from level and equipment when it loads.
+= Гили, инвентарь и материя (добавление, удаление и изменение количества), оружие, уровни, HP, MP и опыт отряда. При загрузке игра может пересчитать максимум HP и MP по уровню и снаряжению.
+
+An added weapon has no upgrades and empty materia slots, like one you just found.
+= У добавленного оружия нет улучшений, а ячейки материи пусты, как у только что найденного.
+
+Convictions
+= Убеждения
+
+Liberty conviction
+= Убеждение: свобода
+
+Utility conviction
+= Убеждение: польза
+
+Morality conviction
+= Убеждение: мораль
+
+Game screen: money, the three convictions, the level and experience of everyone in your army, and every battle item, upgrade material, medal and accessory by name, including ones you don't have, with a Max crafting materials button
+= Экран игры: деньги, три убеждения, уровень и опыт каждого в вашем отряде, а также все боевые предметы, материалы для улучшений, медали и аксессуары по названиям, включая те, которых у вас нет, с кнопкой максимума материалов
+
+Sets every upgrade material to 99, the most the game holds, including the ones you don't have yet.
+= Устанавливает все материалы для улучшений на 99, максимум в игре, включая те, которых у вас ещё нет.
+
+TRIANGLE_STRATEGY-SaveData_0.sav to SaveData_9.sav from Documents\My Games\TRIANGLE_STRATEGY\Steam, the autosave too. Money, convictions, everyone's level, and what you carry. The other stats follow a new level in the next battle. Accessories can only go up, because some of them may be worn.
+= Файлы от TRIANGLE_STRATEGY-SaveData_0.sav до SaveData_9.sav из Documents\My Games\TRIANGLE_STRATEGY\Steam, а также автосохранение. Деньги, убеждения, уровень каждого и то, что у вас с собой. Остальные характеристики подстроятся под новый уровень в следующем бою. Число аксессуаров можно только увеличивать, ведь часть может быть надета.
+
+TRIANGLE_STRATEGY-SaveData_0.sav … SaveData_9.sav (AutoSaveData is the autosave)
+= TRIANGLE_STRATEGY-SaveData_0.sav … SaveData_9.sav (AutoSaveData — автосохранение)
+
+Magic items
+= Магические предметы
+
+Throwing items
+= Метательные предметы
+
+Class items
+= Предметы классов
+
+Seeds
+= Семена
+
+Game screen: Lucre, every consumable, magic item, throwing item, class item and seed by name, including ones you don't have, and each party member's level and total experience
+= Экран игры: люкры, все расходники, магические, метательные и классовые предметы и семена по названиям, включая те, которых у вас нет, а также уровень и общий опыт каждого члена отряда
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, items, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= SDAT<nn>.sav из %LOCALAPPDATA%\Mana\Saved\SaveGames. Люкры, предметы, уровень и общий опыт каждого члена отряда. Остальные характеристики по уровню не пересчитываются. Сначала закройте игру.
+
+DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
+= DataN в папке gsd1. Потч, уровень, характеристики и руна каждого бойца, а также склад.
+
+DataN in the gsd2 folder. Potch, every fighter's level, stats, gear and runes, the bag and the warehouse.
+= DataN в папке gsd2. Потч, уровень, характеристики, снаряжение и руны каждого бойца, сумка и склад.
+
+Game screens for both games: Potch, every fighter's level, stats and runes, and the warehouse, where you can add items. In the second game also gear, carried items and the bag. Gear and runes keep to what each fighter can wear
+= Экраны для обеих игр: потч, уровень, характеристики и руны каждого бойца и склад, куда можно добавлять предметы. Во второй игре также снаряжение, носимые предметы и сумка. Снаряжение и руны ограничены тем, что боец может носить
+
+Head rune
+= Руна на голове
+
+Right hand rune
+= Руна правой руки
+
+Left hand rune
+= Руна левой руки
+
+Weapon rune
+= Руна оружия
+
+Headquarters
+= Штаб
+
+Names
+= Имена
+
+Potch
+= Потч
+
+Rune
+= Руна
+
+savedata.dat or NNN_save.bin. The party, bonds and sepith.
+= savedata.dat или NNN_save.bin. Отряд, узы и Sepith.
+
+Game screen: mira, DP, medals, sepith, difficulty, bonds, and the level, experience, HP, EP, CP and stats of the four in the party
+= Экран игры: Mira, DP, медали, Sepith, сложность, узы, а также уровень, опыт, HP, EP, CP и характеристики четвёрки из отряда
+
+%USERPROFILE%\\Saved Games\\FALCOM\\Zero\\data<nnnn> (KAI: its own Saved Games folder)
+= %USERPROFILE%\Saved Games\FALCOM\Zero\data<nnnn> (KAI: собственная папка Saved Games)
+
+saveNNN.dat. The yen and items of the story you are playing.
+= saveNNN.dat. Иены и предметы сюжета, который вы проходите.
+
+Game screen: yen and items by name. You can add items you don't have
+= Экран игры: иены и предметы по названиям. Можно добавлять предметы, которых у вас нет
+
+S-Tokens
+= S-Tokens
+
+G-Tokens
+= G-Tokens
+
+Sets the Onyx Steel and ingredients you carry to 99, a full stack.
+= Ставит имеющиеся Onyx Steel и ингредиенты на 99, полную стопку.
+
+savedata from the folder of a save. The party, sepith and items.
+= savedata из папки сохранения. Отряд, Sepith и предметы.
+
+Game screen: mira, S-Tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Экран игры: Mira, S-Tokens, Sepith, сложность, опыт, HP, EP и CP каждого персонажа и все предметы по названиям. Можно добавлять предметы, которых у вас нет
+
+Game screen: mira, G-Tokens, casino tokens, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Экран игры: Mira, G-Tokens, жетоны казино, Sepith, сложность, опыт, HP, EP и CP каждого персонажа и все предметы по названиям. Можно добавлять предметы, которых у вас нет
+
+Game screen: mira, medals, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Экран игры: Mira, медали, Sepith, сложность, опыт, HP, EP и CP каждого персонажа и все предметы по названиям. Можно добавлять предметы, которых у вас нет
+
+Upgrade materials
+= Материалы для улучшения
+
+Food and drinks
+= Еда и напитки
+
+Clothing
+= Одежда
+
+Quartz
+= Кварцы
+
+Arts plug-ins
+= Плагины искусств
+
+Arts drivers
+= Драйверы искусств
+
+Command battles
+= Командные бои
+
+Field battles
+= Полевые бои
+
+L.G.C. alignment (points)
+= Мировоззрение L.G.C. (очки)
+
+Gray
+= Gray
+
+user.dat from the folder of a save. The party, L.G.C. alignment, sepith and items.
+= user.dat из папки сохранения. Отряд, мировоззрение L.G.C., Sepith и предметы.
+
+user.dat from the folder of a save. The party, sepith and items.
+= user.dat из папки сохранения. Отряд, Sepith и предметы.
+
+Set a number for an item you don't have to add it. What a character wears isn't counted here.
+= Укажите количество для предмета, которого у вас нет, чтобы добавить его. Надетое на персонажах здесь не учитывается.
+
+Sets the U-Materials you carry to 250, and the Onyx Steel and ingredients to 99. That is the most the game holds.
+= Ставит имеющиеся U-Material на 250, а Onyx Steel и ингредиенты на 99. Больше игра не вмещает.
+
+Game screen: mira, sepith, difficulty, L.G.C. alignment, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Экран игры: Mira, Sepith, сложность, мировоззрение L.G.C., опыт, HP, EP и CP каждого персонажа и все предметы по названиям. Можно добавлять предметы, которых у вас нет
+
+Game screen: mira, sepith, difficulty, each character's experience, HP, EP and CP, and every item by name. You can add items you don't have
+= Экран игры: Mira, Sepith, сложность, опыт, HP, EP и CP каждого персонажа и все предметы по названиям. Можно добавлять предметы, которых у вас нет
+
+%USERPROFILE%\\Saved Games\\Falcom\\Trails in the Sky 1st Chapter\\savedata\\save<NNN>
+= %USERPROFILE%\Saved Games\Falcom\Trails in the Sky 1st Chapter\savedata\save<NNN>
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here.
+= savegame00 и далее в папке Документы\My Games\The Last Remnant (оригинальная версия для ПК). Золото, боевой ранг и его опыт, а также сумка с предметами по названиям. Укажите количество, чтобы добавить предмет, которого у вас нет. Союзы и снаряжение здесь не редактируются.
+
+Game screen (original PC release): gold, Battle Rank and its experience, play time, the Mr. Diggs attempts, and the item bag by name: consumables, crafting materials, monster parts, captured monsters and recipes, including ones you don't have. A Max crafting materials button fills what you carry
+= Экран игры (оригинальная версия для ПК): золото, боевой ранг и его опыт, время игры, попытки у мистера Диггса и сумка с предметами по названиям: расходники, материалы для создания, части монстров, пойманные монстры и рецепты, в том числе те, которых у вас нет. Кнопка заполняет материалы, которые вы несёте
+
+Sets every material and monster part you carry to 100, the most the game holds.
+= Устанавливает каждый имеющийся материал и часть монстра на 100, максимум в игре.
+
+Monster parts
+= Части монстров
+
+Captured monsters
+= Пойманные монстры
+
+Other finds
+= Прочие находки
+
+SAVEDATA.BIN from Documents\\My Games\\STRANGER OF PARADISE FINAL FANTASY ORIGIN. Materials, job crests, job experience and points, and the money and items of the Rift Labyrinth. Things you haven't found yet show up once you have one.
+= SAVEDATA.BIN из Документы\My Games\STRANGER OF PARADISE FINAL FANTASY ORIGIN. Материалы, гербы, опыт и очки профессий, а также деньги и предметы Лабиринта Разлома. То, что вы ещё не нашли, появится, когда у вас будет хотя бы одна штука.
+
+Game screen: every material and job crest you have, by name, the experience of each job for all five party members, job points, and the money and items of the Rift Labyrinth
+= Экран игры: все имеющиеся материалы и гербы профессий по названиям, опыт каждой профессии у всех пяти членов отряда, очки профессий, а также деньги и предметы Лабиринта Разлома
+
+Dragon Treasure
+= Сокровище дракона
+
+Void Treasure
+= Сокровище пустоты
+
+Manikin Material
+= Материал манекена
+
+Job crests
+= Гербы профессий
+
+Rift Labyrinth items
+= Предметы Лабиринта Разлома
+
+Job experience
+= Опыт профессий
+
+Job points
+= Очки профессий
+
+Jack EXP
+= Опыт: Джек
+
+Ash EXP
+= Опыт: Эш
+
+Jed EXP
+= Опыт: Джед
+
+Neon EXP
+= Опыт: Неон
+
+Sophia EXP
+= Опыт: София
+
+slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills.
+= slot_01.sav и другие сохранения в Документы\My Games\Secret of Mana. Деньги, отряд, предметы и навыки оружия и магии.
+
+Game screen: money, each hero's experience, HP and MP, the healing items, and the weapon and magic skills
+= Экран игры: деньги, опыт, ОЗ и ОМ каждого героя, лечебные предметы и навыки оружия и магии
+
+Weapon skills (100 per level)
+= Навыки оружия (100 на уровень)
+
+Magic (100 per level)
+= Магия (100 на уровень)
+
+Royal Jam
+= Маточное молочко
+
+Faerie Walnut
+= Орех феи
+
+Medical Herb
+= Целебная трава
+
+Cup of Wishes
+= Чаша желаний
+
+Randi
+= Рэнди
+
+Primm
+= Примм
+
+Popoi
+= Попои
+
+SVDATnnn.SAV. Mira, sepith, the levels of the characters and the items.
+= SVDATnnn.SAV. Mira, Sepith, уровни персонажей и предметы.
+
+SVDATnnn.SAV or Auto*.sav. Mira, sepith, the levels of the characters and the items.
+= SVDATnnn.SAV или Auto*.sav. Mira, Sepith, уровни персонажей и предметы.
+
+Sets the ingredients you carry to 99, the most the game holds.
+= Доводит ваши ингредиенты до 99, игрового максимума.
+
+saveNNN.dat. The money, sepith and items of the party you are playing.
+= saveNNN.dat. Деньги, Sepith и предметы отряда, за который вы играете.
+
+Game screen: mira, sepith and every item by name. You can add items you don't have
+= Экран игры: Mira, Sepith и все предметы по названиям. Можно добавлять предметы, которых у вас нет
+
+Saved Games\\FALCOM, in the game's own folder
+= Saved Games\FALCOM, в папке игры
+
+SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items.
+= SAVE.BIN из AppData\Local\FF4A (3D-версия для ПК). В нём сохранения всех историй. Выберите одно, чтобы изменить гилы, отряд и предметы.
+
+Game screen: gil, each party member's experience, max HP, max MP and attributes, and every item by name, including ones you don't have, for each save of every tale
+= Экран игры: гилы, опыт, макс. ОЗ, макс. ОМ и характеристики каждого члена отряда и все предметы по названиям, в том числе те, которых у вас нет, для каждого сохранения каждой истории
+
+Set a number for an item you don't have to add it. Items for the story and tails for trading show once you have them.
+= Укажите число для предмета, которого у вас нет, чтобы добавить его. Сюжетные предметы и хвосты для обмена появляются, когда они у вас есть.
+
+Saves in the file
+= Сохранения в файле
+
+SAVE.BIN from AppData\\Local\\FF3_Win32 (the 3D version on PC). It holds the three saves and the quicksave; pick one to edit its gil, party, jobs and items.
+= SAVE.BIN из AppData\Local\FF3_Win32 (3D-версия для ПК). В нём три сохранения и быстрое сохранение. Выберите одно, чтобы изменить гилы, отряд, профессии и предметы.
+
+Game screen: gil, each party member's experience, HP and job levels, and every item, weapon, piece of armor and spell by name, including ones you don't have, for each save
+= Экран игры: гилы, опыт, ОЗ и уровни профессий каждого члена отряда и все предметы, оружие, броня и заклинания по названиям, в том числе те, которых у вас нет, для каждого сохранения
+
+Levels follow the experience after the next battle.
+= Уровни подстроятся под опыт после следующего боя.
+
+Job levels
+= Уровни профессий
+
+Set a number for an item you don't have to add it.
+= Укажите число для предмета, которого у вас нет, чтобы добавить его.
+
+Analyze every enemy met
+= Изучить всех встреченных врагов
+
+Marks the enemies you have fought as analyzed, so their weaknesses show.
+= Отмечает врагов, с которыми вы сражались, как изученных, и их слабости становятся видны.
+
+root.json from Documents\\My Games\\FANTASIAN Neo Dimension\\Steam. One save slot is open at a time. Close the game first.
+= root.json из папки Документы\My Games\FANTASIAN Neo Dimension\Steam. Открыт один слот за раз. Сначала закройте игру.
+
+Game screen: money, each party member's experience, skill points, HP and MP, the count of every item, and adding items you don't have. One save slot is open at a time and the others are left as they were
+= Экран игры: деньги, опыт, очки навыков, ОЗ и ОМ каждого члена отряда, количество каждого предмета и добавление недостающих. Открыт один слот за раз, остальные не меняются
+
+Items go by the names the game uses inside. Special gear, box keys, materials and growth map items show once you have found them.
+= Предметы названы так, как их называет сама игра внутри. Особое снаряжение, ключи от сундуков, материалы и предметы карты развития появляются, когда вы их найдёте.
+
+Building blocks
+= Строительные блоки
+
+Extra hit points
+= Дополнительные очки здоровья
+
+Food and medicine
+= Еда и лекарства
+
+Furniture
+= Мебель
+
+Seeds and plants
+= Семена и растения
+
+Mini medals handed in
+= Сданные мини-медали
+
+Materials that never run out
+= Материалы, которые не кончаются
+
+Make all of them endless
+= Сделать все бесконечными
+
+The game gives these for a completed island list. Materials you haven't found yet aren't listed.
+= Игра даёт их за заполненный список острова. Ещё не найденные материалы здесь не показаны.
+
+Sets every material in your bag to 999, a full slot. Story items are left alone.
+= Ставит каждому материалу в сумке 999, полную ячейку. Сюжетные предметы не меняются.
+
+Set a number for an item you don't have to add it to a free slot of the bag. A second slot of the same item, or the same item in another colour, has a number behind its name.
+= Укажите количество для предмета, которого у вас нет, чтобы добавить его в свободную ячейку сумки. У второй ячейки с тем же предметом или у предмета другого цвета после названия стоит номер.
+
+CMNDAT.BIN from the folder of a save slot (B00, B01 or B02). The builder, mini medals, equipment and items. Buildings are in other files and don't open here.
+= CMNDAT.BIN из папки слота сохранения (B00, B01 или B02). Строитель, мини-медали, снаряжение и предметы. Постройки хранятся в других файлах и здесь не открываются.
+
+Game screen: the builder's level, experience and stats, mini medals, equipment, and the items of the bag and pockets by name. Items can be added, and materials can be set to never run out
+= Экран игры: уровень, опыт и характеристики строителя, мини-медали, снаряжение, а также предметы сумки и панели по названиям. Можно добавлять предметы и делать материалы бесконечными
+
+saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
+= saveNNN.dat из Saved Games\Falcom\ed8. Mira, Sepith, предметы, а также уровень, опыт, HP, EP, CP и характеристики каждого члена группы.
+
+saveNNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing.
+= saveNNN.dat. Mira, Sepith, уровни персонажей и предметы отряда, за который вы играете.
+
+saveNNN.dat or autosaveNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing.
+= saveNNN.dat или autosaveNN.dat. Mira, Sepith, уровни персонажей и предметы отряда, за который вы играете.
+
+Close the game first. The save has no checksum.
+= Сначала закройте игру. У сохранения нет контрольной суммы.
+
+Sets the U-Materials and ingredients you carry to the most the game holds. Zemurian Ore is left alone, because the story hands it out.
+= Доводит ваши U-Material и ингредиенты до игрового максимума. Zemurian Ore не меняется, потому что его выдают по сюжету.
+
+Game screen: Mira, sepith, the levels of the characters and items by name. You can add items you don't have
+= Экран игры: Mira, Sepith, уровни персонажей и предметы по названиям. Можно добавлять предметы, которых у вас нет
+
+Game screen: Mira, sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and items by name. You can add items you don't have
+= Экран игры: Mira, Sepith, уровень, опыт, HP, EP, CP и девять характеристик каждого ученика класса VII, а также предметы по названиям. Можно добавлять предметы, которых у вас нет
+
+saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
+= saveNNN.dat из Saved Games\Falcom\ed8. Mira, Sepith, предметы, а также уровень, опыт, HP, EP, CP и характеристики каждого члена группы.
+
+savedata.dat or NNN_save.bin. The party, bonds, sepith and items.
+= savedata.dat или NNN_save.bin. Отряд, узы, Sepith и предметы.
+
+Detective points (DP)
+= Очки детектива (DP)
+
+Arts strength
+= Сила искусств
+
+Arts defence
+= Защита от искусств
+
+Sets the U-Materials, ores, cloths and ingredients you carry to 99, the most the game holds.
+= Ставит имеющиеся U-Material, руды, ткани и ингредиенты на 99. Больше игра не вмещает.
+
+Game screen: mira, DP, medals, sepith, difficulty, bonds, each character's level, HP, EP, CP and stats, and the bag with every item by name. You can add items you don't have
+= Экран игры: Mira, DP, медали, Sepith, сложность, узы, уровень, HP, EP, CP и характеристики каждого персонажа, а также сумка, где каждый предмет назван. Можно добавить предметы, которых у вас нет
+
 Art manuals
 = Учебники приёмов
 
@@ -45793,20 +46110,11 @@ Library files
 Screen filters
 = Фильтры экрана
 
-In the ring menu
-= В кольцевом меню
-
 savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).
 = savedata.bin версии Steam. Деньги покупают и улучшают оружие; очки обмена покупают бонусы. Купленные костюмы, фильтры экрана, бесконечные патроны и файлы библиотеки можно отметить здесь (фигурки нельзя).
 
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = Экран игры: деньги, очки обмена и купленные бонусы (костюмы, фильтры экрана, бесконечные патроны, файлы библиотеки) (версия Steam); сохранение расшифровывается, а его контрольная сумма пересчитывается. Старое сохранение Games for Windows Live не поддерживается
-
-Game screen: Lucre, item counts (by the game's item codes), and each party member's level and total experience
-= Экран игры: Lucre, количество предметов (по кодам предметов игры), а также уровень и общий опыт каждого члена отряда
-
-SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
-= SDAT<nn>.sav из %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, количество каждого носимого предмета (расходники, монеты и карты, семена; по кодам предметов игры), а также уровень и общий опыт каждого члена отряда. В кольцевом меню помещается до 9 штук предмета: держите это число не больше количества. Остальные характеристики не пересчитываются по уровню. Сначала закройте игру.
 
 Research (0 not started, 1 done)
 = Исследования (0 — не начато, 1 — завершено)
@@ -46010,17 +46318,11 @@ Battle Rank experience
 Close the game first. The save's SHA-1 check value is written again for you.
 = Сначала закройте игру. Контрольное значение SHA-1 сохранения будет записано заново.
 
-Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten
-= Экран игры (оригинальная версия для ПК): золото и всего заработанное золото, боевой ранг и его опыт, время игры, побеждённые монстры и попытки у мистера Диггса; контрольное значение SHA-1 перезаписывается
-
 Most attempts allowed
 = Наибольшее число попыток
 
 Mr. Diggs
 = Мистер Диггс
-
-savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
-= savegame00 и далее в Documents\\My Games\\The Last Remnant (оригинальная версия для ПК). Золото, боевой ранг и его опыт, время игры, побеждённые монстры и попытки у мистера Диггса; контрольное значение SHA-1 перезаписывается. Союзы, предметы и снаряжение пока не редактируются.
 
 Milestone perks
 = Ключевые перки

@@ -185,7 +185,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dragon Age: Origins, Awakening | Party money, the Warden's and followers' level, experience, attributes and unspent points, approval, and backpack stack sizes. |
 | Dragon Age: The Veilguard | *Rook*: level (up to 50), experience and skill points, and the level shown in the save list. *Companions*: experience, bond and skill points of Bellara, Davrin, Emmrich, Harding, Lucanis, Neve and Taash. *Factions*: reputation and strength of all six. Currencies and crafting materials by name. From `<save>.csav`; values the save doesn't hold yet aren't shown. |
 | Dragon Ball Xenoverse 2 | *Characters*: Zeni, TP medals, and each custom character's level, experience, attribute points and six attributes, from `DBXV2.sav`. Edit offline only. |
-| Dragon Quest Builders 2 | *Builder*: level, experience, hit points, attack and defence. *Mini medals*, *Equipment*, *Pockets* and *Bag*: item ids and quantities, from `CMNDAT.BIN`. Island files don't open. |
+| Dragon Quest Builders 2 | *Builder*: level, experience, hit points, attack and defence. *Mini medals* and *Equipment*. *Bag* and *Pockets*: every item by name, add new ones. *Materials*: max button, and materials that never run out. From `CMNDAT.BIN`. Island files don't open. |
 | Dragon Quest XI S: Echoes of an Elusive Age | *Characters*: each member's level, HP, MP, attack, defence, agility, deftness, charm, magical might and mending, max HP and MP and experience. *Party*: gold, mini medals, Perfectionist's Pearls and casino tokens. *Items* and *Equipment*: every item by name, forged gear included, up to 99 each, and you can add ones you don't have yet. **Max crafting materials** fills up everything used in forging. |
 | Dragon's Dogma 2 | *Arisen*: gold and Rift Crystals, from `data000.bin` or the inn save `data001Slot.bin`. Needs the Steam account the save belongs to. |
 | Dragon's Dogma: Dark Arisen | *Arisen*: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience. The main pawn's level, experience, health, stamina, base stats and vocations. Item counts by name in the Arisen's and the main pawn's inventories and in storage. An item count changes only where the save holds that item. |
@@ -228,7 +228,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>F</strong> (32)</summary>
+<summary><strong>F</strong> (35)</summary>
 
 | Game | Screen |
 |---|---|
@@ -239,16 +239,19 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Fallout Shelter | *Vault*: caps, food, power, water, Stimpaks, RadAway, Lunchboxes, Mr. Handy, pet carriers and Nuka-Cola Quantum, plus every dweller's level, happiness, health, radiation and S.P.E.C.I.A.L. |
 | Fallout, Fallout 2 | *Pip-Boy*: level, experience, skill points, hit points, radiation, poison, S.P.E.C.I.A.L., skills, the two traits, the tagged skills, every perk's rank, kill counts, bottle caps and the count of each item carried (with loaded rounds). Mods that add items still open. |
 | Fallout: New Vegas | Bottle caps, experience, karma, S.P.E.C.I.A.L. and the points added to each skill. Every carried item by name in tabs (weapons, apparel, aid, ammo, weapon mods, misc), where plain stacks such as ammo, Stimpaks and food can be edited. Stacks with a condition are shown only. Ammo, food, chems, weapon mods and crafting parts the character lacks can be added. Perks with their ranks, and regular perks the character lacks can be added. Fame and infamy with each faction you have dealt with (NCR, Caesar's Legion, the Strip, the Brotherhood and nine more). |
+| FANTASIAN Neo Dimension | *Party*: money, every party member's experience, skill points, HP and MP, and the count of every item. You can add items you don't have, and mark the enemies you have fought as analyzed. |
 | Far Cry 4 | *Ajay*: money, with the completion shown. Saves with the Ubisoft Connect header aren't supported. |
 | Farm Together | *Farm*: coins, diamonds, medals, farm level and experience, and the level of every crop, tree, animal, pond and flower, by name. |
 | Farming Simulator 15, 17, 19, 22 and 25 | The farm's money and loan, difficulty, game rules and play time from `careerSavegame.xml` and `farms.xml`. Vehicles, fields, placeables and the environment are in the Tree. Each savegame is a folder of XML files. |
 | Fast & Furious Spy Racers: Rise of SH1FT3R | *Racer*: coins, races driven and won, championships won and gadgets used. |
+| Final Fantasy III (3D Remake) (PC) | *Party*: the three saves and the quicksave in `SAVE.BIN`. Gil, each party member's experience, HP and job levels, and how many of each item, weapon, piece of armor and spell you carry, with ones you don't have yet. |
+| Final Fantasy IV: The After Years (PC) | *Party*: the saves of every tale in `SAVE.BIN`. Gil, each party member's experience, max HP, max MP and attributes, and how many of each item you carry, with ones you don't have yet. |
 | Final Fantasy IX (Steam) | *Party*: every saved game in `SavedData_ww.dat`: gil, every item by name including ones you don't have yet, party records (frogs caught, dragons defeated, escapes, card games), and each character's level, experience, HP / MP, base stats and the AP of their abilities. |
 | Final Fantasy Pixel Remaster (I–VI, PC) | *Party*: one save slot. Gil, total gil, steps, battle and chest counters, every character's experience, HP / MP and bonus stats, and the item and key-item counts. Each character's equipment by name (one pick per slot) and learned magic and abilities by name, with how much of each spell is learned in FF VI (and a Learn all magic button) and each spell's level in FF II. In FF I, III and IV, tick a spell to learn it and untick it to forget it. |
 | Final Fantasy Resonance | *Party*: Gil and play time, and each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats, plus the equipped weapon and armor ids. Each Vision's awakening and mastery points. Item quantities with a **Max consumables** button (99 each, key items left alone), and the artifacts you hold, switched on or off. The game has no crafting. |
 | Final Fantasy VII (PC / 2013 Steam) | *Party*: each slot's gil, GP and play time. Every character's level, experience, kills, limit breaks, limit level and gauge, HP / MP with the base maximum the game builds them from, and the six stats. Each character's weapon (their own weapons only), armor, accessory and the materia set in their slots (type and AP). Any item, weapon, armor or accessory can be added to the bag or its count changed. The chocobos in the stables, and the materia you carry (type and AP, with free places to add one). |
 | Final Fantasy VII Rebirth | Gil, Moogle Medals, Gold Saucer Points and the inventory. Add or remove items, crafting materials, chocobo gear and Queen's Blood cards, and change amounts of those and of armor and accessories, with a **Max crafting materials** button (99 each). Materia can be added or removed, with each one's level and AP. The *Party* panel has each character's level, HP / max HP, MP / max MP and experience. |
-| Final Fantasy VII Remake (Intergrade) | Gil, and adding or removing items, armor, accessories and music discs or changing their amounts. Key items are shown but left alone, and worn armor stays. Materia can be added, or removed when nobody has it equipped. The *Party* panel has each character's level, HP / max HP, MP / max MP and experience. |
+| Final Fantasy VII Remake (Intergrade) | Gil, and adding or removing items, armor, accessories and music discs or changing their amounts. Key items are shown but left alone, and worn armor stays. Materia can be added, set to another level and AP, or removed when nobody has it equipped. The *Weapons* panel lists the weapons of Cloud, Barret, Tifa and Aerith and adds the ones you missed. The *Party* panel has each character's level, HP / max HP, MP / max MP and experience. |
 | Final Fantasy VIII Remastered | Gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards. Saves from the 2000 PC release open too. |
 | Final Fantasy X (HD Remaster, PC) | *Party*: gil, and every character's and aeon's HP, MP, maxima and stats (with and without equipment), AP, Sphere levels, overdrive gauge and mode. *Abilities*: every skill, special, white and black magic per character and aeon, with a learn-all button. *Overdrives*: each character's overdrives and overdrive modes. *Items*: all 112 item slots (item and count, with a set-all-to-99 button) and the key items. *Equipment*: every weapon and piece of armor of the seven party members, with its slots and abilities to pick from a list, and new pieces with four empty slots. *Monster Arena*: how many of each fiend is captured. A save inside a PS2 memory-card image opens the same way. |
 | Final Fantasy X-2 (HD Remaster, PC) | *Gullwings*: gil, item and accessory counts by name, dressphere counts and garment grids, and Yuna, Rikku and Paine's level, experience, HP / MP, stats and the abilities of every dressphere. |
@@ -627,7 +630,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (61)</summary>
+<summary><strong>S</strong> (63)</summary>
 
 | Game | Screen |
 |---|---|
@@ -644,6 +647,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Schedule I | One screen per save file: *Money* (bank balance, net worth, lifetime earnings, weekly deposits), *Inventory* (the items and cash you carry, by name, with quality and packaging; fill empty slots), *Storage* and *Property* (the same for closets and storage racks, and whether you own the place), *People* (relationships, unlocked customers, your dealers' cash), *Products* (asking prices from $1 to $999, discovered and listed products), *Rank* (rank, tier, XP), *Time* (days, time of day, play time) and *Game* (organisation name, seed, console). |
 | Scrapnaut | *Scrapnaut*: health, hunger, oxygen, and technology, alchemy, blacksmithing and management points. |
 | Sea of Stars | *Party*: the party's level, total experience, gold and deaths, from `SOS_SaveSlotN.sos`. |
+| Secret of Mana (2018) | *Party*: money, each hero's experience, HP and MP, the healing items, and weapon and magic skills, from `slot_01.sav` and the other slots. |
 | Sekiro | Sen, Attack Power, carried Spirit Emblems, skill points to spend, skill experience (points earned and total experience shown), Vitality and Posture. Items, key items and storage as grids with an item picker and quantity. A *Max upgrade materials* button sets the nine prosthetic materials to the 99 you can hold. Skills, prosthetic tools and the New Game+ cycle. |
 | Shadow Warrior 2 | *Lo Wang*: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition. Weapons and upgrades are in the Tree. |
 | Shadow Warrior 3 | *Lo Wang*: health, and the loaded and carried ammunition of every weapon. |
@@ -683,6 +687,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Stoneshard | *Character*: level, experience, ability points, unspent attribute points and the six attributes of a character's `data.sav`. Open it from its own folder. |
 | Stormworks: Build and Rescue | *Career*: money, missions completed and failed, loot found, the date and time, and the difficulty and game mode switches, from the career's `scene.xml`. Vehicles and unlocked components stay in the Tree. |
 | Stranded Deep | *Survivor*: health, food, water, sleep, the five skills and the day count. |
+| Stranger of Paradise: Final Fantasy Origin | *Materials*: every material you have, by name. *Job crests*. *Rift Labyrinth*: gil, treasure and the items in its bag. *Job experience*: the experience of every job for Jack, Ash, Jed, Neon and Sophia, and job points. |
 | Streets of Rogue | *Unlocks*: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and what it costs, from `GameUnlocks.dat`. |
 | Subnautica 2 | *Survival*: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container. Needs the compression library of any installed game. |
 | Subnautica, Below Zero | *Slot* (`gameinfo.json`): game mode (Survival / Freedom / Hardcore / Creative), play time and vehicles. *Player* (`scene-objects.bin`): health, food, water, oxygen and battery charge. In the first game also the inventory, with 41 materials and supplies to add by name, and over 100 blueprints to learn. |
@@ -696,7 +701,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (72)</summary>
+<summary><strong>T</strong> (82)</summary>
 
 | Game | Screen |
 |---|---|
@@ -720,11 +725,18 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Elder Scrolls IV: Oblivion Remastered | *Character*: level (the load screen's copy follows), gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside the `.sav`. Needs the compression library of any game on the PC. |
 | The Evil Within | *Sebastian*: green gel, trap parts, weapon upgrade levels and stat upgrades, from `inventory.zwei`. |
 | The Forest | *Survivor*: health, stamina, energy, fullness, thirst, sanity, strength, flashlight battery and chainsaw fuel, and every item the player carries with its amount and the limit the game stores for it. **Add items** puts in more than 80 tools, weapons, foods and materials by name; story items are left out. A **Max crafting materials** button raises rocks, sticks, skulls, rope, bones, skins, rabbit fur and circuit boards to those limits. Works on single-player and multiplayer saves. |
-| The Last Remnant | *Player* (original PC release, `savegame00` and up): gold, gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts. Unions, items and equipment aren't editable yet. |
-| The Legend of Heroes: Trails in the Sky the 3rd | *Party*: Mira, the seven kinds of sepith, each character's level and how many of every item, quartz, weapon and meal the party carries, by name. |
-| The Legend of Heroes: Trails of Cold Steel | *Party*: Mira, the eight kinds of sepith, each party member's level, experience, HP, EP, CP and nine stats, and how many of every item, quartz, weapon and meal is in the bag, by name. |
-| The Legend of Heroes: Trails of Cold Steel III | *Bag*: how many of every item is in the bag, by item number, from `saveNNN.dat`. The save doesn't hold the game's item names. |
-| The Legend of Heroes: Trails of Cold Steel IV | *Bag*: how many of every item is in the bag, by item number (U-Material goes to 999), from `saveNNN.dat` and `autosaveNN.dat`. The save doesn't hold the game's item names. |
+| The Last Remnant | *Player* (original PC release, `savegame00` and up): gold, gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts. *Items*: how many of each consumable, material, monster part, captured monster and recipe you carry, with ones you don't have yet, and Max crafting materials. Unions and equipment aren't editable. |
+| The Legend of Heroes: Trails beyond the Horizon | *Party*: mira, G-Tokens, casino tokens, sepith, difficulty, and each character's experience, HP, EP and CP. *Items*: every item by name, including ones you don't have yet, with a *Max crafting materials* button. From `user.dat`. |
+| The Legend of Heroes: Trails in the Sky | *Party*: mira, sepith, and each character's level. *Items*: items, weapons, clothing, shoes, accessories, quartz and ingredients by name, including ones you don't have yet, and a *Max crafting materials* button. From `SVDATnnn.SAV` of the original release. |
+| The Legend of Heroes: Trails in the Sky SC | *Party*: mira, sepith, and each character's level, HP, EP and CP. *Items*: items, weapons, clothing, shoes, accessories, quartz, fish and ingredients by name, including ones you don't have yet, and a *Max crafting materials* button. From `SVDATnnn.SAV` of the original release. |
+| The Legend of Heroes: Trails in the Sky the 3rd | *Party*: mira, sepith, and each character's level, HP, EP and CP. *Items*: items, weapons, clothing, shoes, accessories, quartz, fish and ingredients by name, including ones you don't have yet, and a *Max crafting materials* button. From `SVDATnnn.SAV` and `Auto*.sav`. |
+| The Legend of Heroes: Trails into Reverie | *Party*: mira and sepith. *Items*: every item by name for the party you are playing, including ones you don't have yet. From `saveNNN.dat`. |
+| The Legend of Heroes: Trails of Cold Steel | *Party*: mira, sepith, and each party member's level, experience, HP, EP, CP and nine stats. *Items*: items, weapons, clothing, accessories and quartz by name, including ones you don't have yet, and a *Max crafting materials* button. From `saveNNN.dat`. |
+| The Legend of Heroes: Trails of Cold Steel II | *Party*: mira, sepith, and each character's level, HP, EP and CP. *Items*: items, weapons, clothing, accessories and quartz by name, including ones you don't have yet, and a *Max crafting materials* button. From `saveNNN.dat`. |
+| The Legend of Heroes: Trails of Cold Steel III | *Party*: mira, sepith, and each character's level, HP, EP and CP. *Items*: items, weapons, clothing, accessories and quartz by name, including ones you don't have yet, and a *Max crafting materials* button. From `saveNNN.dat`. |
+| The Legend of Heroes: Trails of Cold Steel IV | *Party*: mira, sepith, and each character's level, HP, EP and CP. *Items*: items, weapons, clothing, accessories and quartz by name, including ones you don't have yet, and a *Max crafting materials* button. From `saveNNN.dat` and `autosaveNN.dat`. |
+| The Legend of Heroes: Trails through Daybreak | *Party*: mira, sepith, difficulty, L.G.C. alignment, and each character's experience, HP, EP and CP. *Items*: every item by name, including ones you don't have yet, with a *Max crafting materials* button. From `user.dat`. |
+| The Legend of Heroes: Trails through Daybreak II | *Party*: mira, S-Tokens, sepith, difficulty, and each character's experience, HP, EP and CP. *Items*: every item by name, including ones you don't have yet, with a *Max crafting materials* button. From `user.dat`. |
 | The Legend of Zelda: Breath of the Wild | *Player*: rupees, monster parts, max hearts and stamina, Korok seeds, boss counts and play time. *Weapons*, *Bows* and *Shields*: durability and bonuses. *Armour*: upgrade stars and dye colours. *Horses*: how bonded each one is. *Relics*: the ones handed in for each region. *Materials* and *Arrows*: amounts by name, food included, with a Max crafting materials button at 999. Wii U or Switch `game_data.sav`, any game version. |
 | The Legend of Zelda: Tears of the Kingdom | *Player*: rupees, max hearts, max stamina, battery size, pony points, and the amounts of materials and arrows by name, with a Max crafting materials button at the game's limits (999, or 999999 for Zonaite). For each weapon, bow and shield, its durability and bonus (kind and value, with what is fused shown), and each armour piece's dye colour and upgrade (0 to 4). Switch `progress.sav`, any game version. |
 | The Long Drive | *Driver*: health, food, water and sleep, the distance driven and the world time, from `TLDsaveData.tlds` and `TLDsaveProp.tldsp`. |
@@ -749,6 +761,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Tiny Tina's Wonderlands | *Hero*: level (to 40) and experience, skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls and ammo, the six hero stats (1 to 30), and the chaos level, up to the highest the character has unlocked. Gear is listed (slot, favourite, junk), not edited. *Profile* (`profile.sav`): Skeleton Keys, Myth Rank (never below the points spent), bank and lost loot SDUs, and unlocking every cosmetic. |
 | Titan Quest Anniversary Edition | *Character*: level, experience, money, unspent points, the masteries allowed, the price of buying skill points back, the five attributes, skill levels, kills and deaths. Stash files aren't read. |
 | Titan Quest II | *Hero*: level, level progress, the attribute points earned and spent on Might, Agility, Knowledge and Vigor, and the gold and Embers of Night carried (`<hero>_Data_Player.sav`). *Masteries*: the active, passive and mastery points still to spend (`<hero>_Data_PlayerLocal.sav`). Early Access saves. Delete `Saving.sav` after saving, or the game may load its `.bak` copy. |
+| Tokyo Xanadu eX+ | *Party*: yen. *Items*: supplies, food, ingredients, materials, clothing, shoes, accessories and elements by name for the story you are playing, including ones you don't have yet. From `saveNNN.dat`. |
 | Tokyo Xtreme Racer (2025) | *Driver*: CP (money) and its limit, PP, garage size, the day, and the battle records. |
 | Tooth and Tail | *Campaign*: which campaign missions are marked complete. |
 | Torchlight | *Character*: difficulty (Easy to Very Hard), level, experience, gold, unspent points, the four stats, health, mana, and the potions and scrolls carried. |
@@ -763,8 +776,10 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Total War: Warhammer II, Total War Saga: Troy | Every faction's treasury, yours first, with a button to fill it. The file grows when saved. |
 | Touhou Luna Nights | *Sakuya*: gold, level, experience, HP, MP, knife and clock upgrades, the seven gems, the abilities and keys, and the shop counters, from `gameN.sav`. |
 | TowerFall Ascension | *Unlocks*: Sunken City, Moonstone, TowerForge, Ascension and GunnStyle, what you finished on each Quest and Dark World tower, and totals for arrows, jumps and dodges. |
-| Trails in the Sky 1st Chapter (2025) | *Bracers*: mira, the eight sepith with a *Max crafting materials* button, and each character's experience, HP and EP. |
-| Trails to Azure / Ao no Kiseki KAI | *Party*: Mira, DP, medals, difficulty, play time, the seven Sepith, every character's level, HP, EP, CP, experience and stats, and the bonding values. Both the NISA `savedata.dat` and the KAI `NNN_save.bin` open. |
+| Trails from Zero / Zero no Kiseki KAI | *Party*: mira, DP, medals, difficulty, play time, sepith, bonds, and the level, HP, EP, CP, experience and stats of Lloyd, Elie, Tio and Randy. From `savedata.dat` or `NNN_save.bin`. |
+| Trails in the Sky 1st Chapter (2025) | *Bracers*: mira, sepith, difficulty, and each character's experience, HP, EP and CP. *Items*: every item by name, including ones you don't have yet. From `user.dat`. |
+| Trails in the Sky 2nd Chapter (2026) | *Bracers*: mira, medals, sepith, difficulty, and each character's experience, HP, EP and CP. *Items*: every item by name, including ones you don't have yet. From `savedata`. |
+| Trails to Azure / Ao no Kiseki KAI | *Party*: mira, DP, medals, difficulty, play time, sepith, bonds, and every character's level, HP, EP, CP, experience and stats. *Items*: weapons, clothing, accessories, quartz, food, ingredients and supplies by name, including ones you don't have yet, with a *Max crafting materials* button. The NISA `savedata.dat` and the KAI `NNN_save.bin` both open. |
 | Travellers Rest | *Tavern*: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. |
 | Trials of Mana | *Party*: Lucre, the count of each item carried (by the game's item codes), and each party member's level and total experience. |
 | Trimps | *Resources*: the food, wood, metal, science, gem and fragment stockpiles, helium, radon, bones and nullifium, plus tables of how many trimps work each job and each perk's level. Paste in the text from Export in the game's settings. |
@@ -856,12 +871,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Y</strong> (18)</summary>
+<summary><strong>Y</strong> (17)</summary>
 
 | Game | Screen |
 |---|---|
 | Yaga | *Ivan*: kopeks, body parts, bad luck, experience, body, mind and fate bonus, reputation, and the count of every ore, enhancement and magic item. |
-| Yakuza 0 | *Kiryu & Majima*: both characters' money (up to ¥10 trillion) and CP, the uncollected real estate and cabaret takings, and the difficulty. |
 | Yakuza 0 | *Kiryu & Majima*: both characters' money (up to ¥10 trillion) and CP, the uncollected real estate and cabaret takings, and the difficulty. Add items, weapons, gear, fishing rods, darts and pocket circuit parts for either of them, fill up the workshop's crafting materials, and raise your hostesses' experience. |
 | Yakuza 3 Remastered | *Kiryu*: money, the hostess club's money and his experience. |
 | Yakuza 4 Remastered | *Akiyama, Saejima, Tanimura & Kiryu*: each one's money, experience and skill orbs, plus the eco points. |

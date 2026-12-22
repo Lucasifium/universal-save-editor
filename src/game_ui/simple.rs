@@ -73,7 +73,8 @@ pub enum Shape {
     Array { id_key: &'static str, qty_keys: &'static [&'static str], empty: &'static [&'static str] },
     /// An object of `name: count` (the name is the id).
     Map,
-    /// An object of records keyed by id, each holding its count under `qty_key`.
+    /// An object of records keyed by id, each holding its count under `qty_key`; or an array with
+    /// a fixed place for every item, where the ids in `names` are the places.
     Records { qty_key: &'static str },
     /// An array of text ids, one per thing owned (`["RB01", "RB04"]`), shown as ticks by name
     /// (see `owned.rs`). `free` are the ids the screen may add or take out; any other owned id
@@ -491,6 +492,13 @@ fn entries(cx: &GameCtx, l: &List) -> Vec<(String, String)> {
             // of an XML entry start with "@" too, so those show when the list names them.
             .filter(|(k, v)| v.is_number() && (!k.starts_with('@') || l.names.iter().any(|(id, _)| id == k)))
             .map(|(k, _)| (k.clone(), format!("{}/{}", l_path, crate::json_view::pointer_escape(k))))
+            .collect(),
+        // A list with a fixed place for every item: the id is the place.
+        (Shape::Records { qty_key }, Value::Array(a)) => l
+            .names
+            .iter()
+            .filter(|(i, _)| i.parse::<usize>().ok().and_then(|i| a.get(i)?.get(*qty_key)).is_some_and(Value::is_number))
+            .map(|(i, _)| (i.to_string(), format!("{l_path}/{i}/{}", crate::json_view::pointer_escape(qty_key))))
             .collect(),
         (Shape::Records { qty_key }, Value::Object(m)) => m
             .iter()
@@ -992,6 +1000,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     if s.name == "Monster Hunter Rise" {
                         super::mhrise::add_item(ui, cx, l);
                     }
+                    if s.name == "FANTASIAN Neo Dimension" {
+                        super::fantasian::add_item(ui, cx);
+                    }
                     if s.name == "Sons of the Forest: inventory" {
                         super::sotf::add_item(ui, cx, l.names);
                     }
@@ -1143,6 +1154,21 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.kind == Some(crate::fmt::xc1::KIND) {
         super::xc3::xenoblade1(ui, cx);
+    }
+    if s.kind == Some(crate::fmt::lastremnant::KIND) {
+        super::xc3::last_remnant(ui, cx);
+    }
+    if s.kind.is_some_and(super::xc3::has_trails_bag) {
+        super::xc3::trails(ui, cx);
+    }
+    if s.kind == Some(crate::fmt::dqb2::KIND) {
+        super::xc3::builders2(ui, cx);
+    }
+    if s.kind == Some(crate::fmt::ff3_3d::KIND) {
+        super::xc3::ff3_remake(ui, cx);
+    }
+    if s.kind == Some(crate::fmt::ff4ay::KIND) {
+        super::xc3::after_years(ui, cx);
     }
     if s.kind == Some(crate::fmt::xc2::KIND) {
         super::xc3::weapon_points(ui, cx);
@@ -1690,7 +1716,7 @@ pub(crate) mod tests {
 #[cfg(test)]
 mod trials_of_mana_tests {
     /// TOM_SAMPLE: a real SDAT save opens on its screen, unchanged it writes back byte for byte,
-    /// and an item count and its ring menu number change and read back.
+    /// a count changes with its copy in the ring menu, and an item that wasn't there is added.
     #[test]
     #[ignore]
     fn item_counts_sample() {
@@ -1699,14 +1725,30 @@ mod trials_of_mana_tests {
         let crate::formats::Content::Tree(mut t) = crate::formats::decode(&raw).content else { panic!("not a tree") };
         assert_eq!(super::game_name(super::detect(&t.kind_name, &t.view).expect("screen")), "Trials of Mana");
         assert_eq!(t.to_bytes().unwrap(), raw);
-        let at = t.view["InventoryListInfo"]["InventoryList"].as_array().unwrap().iter().position(|e| e["ItemType"] == "EItemType::ITEM_ID_WALNUT").unwrap();
-        t.set(&format!("/InventoryListInfo/InventoryList/{at}/Num"), 42.into()).unwrap();
-        t.set(&format!("/InventoryListInfo/InventoryList/{at}/InRingCommandNum"), 7.into()).unwrap();
+        let bag = |i: usize| format!("/InventoryListInfo/InventoryList/{i}/Num");
+        t.set(&bag(3), 42.into()).unwrap();
+        t.set(&bag(9), 5.into()).unwrap();
+        t.set(&bag(23), 0.into()).unwrap();
+        assert!(t.set(&bag(3), 100.into()).is_err());
+        assert!(t.set(&bag(15), 11.into()).is_err());
+        assert!(t.set(&bag(0), 0.into()).is_err(), "it is in the ring menu");
         let out = t.to_bytes().unwrap();
+        if let Ok(o) = std::env::var("TOM_OUT") {
+            std::fs::write(o, &out).unwrap();
+        }
         let crate::formats::Content::Tree(back) = crate::formats::decode(&out).content else { panic!() };
-        let e = &back.view["InventoryListInfo"]["InventoryList"][at];
-        assert_eq!((e["Num"].as_i64(), e["InRingCommandNum"].as_i64()), (Some(42), Some(7)));
-        assert_eq!(out.len(), raw.len());
+        let list = &back.view["InventoryListInfo"]["InventoryList"];
+        let seen = |i: usize| (list[i]["ItemType"].as_str().unwrap(), list[i]["Num"].as_i64().unwrap(), list[i]["InRingCommandNum"].as_i64().unwrap());
+        assert_eq!(seen(3), ("EItemType::ITEM_ID_WALNUT", 42, 9));
+        assert_eq!(seen(9), ("EItemType::ITEM_ID_EXP_BOOST_1", 5, 5));
+        assert_eq!(seen(23), ("EItemType::ITEM_ID_NONE", 0, 0));
+        let ring = back.view["InventoryListInfo"]["InRingCommandList"].as_array().unwrap();
+        assert!(ring.iter().any(|e| e["ItemType"] == "EItemType::ITEM_ID_WALNUT" && e["Num"] == 42));
+        // Back to what it was gives the file back.
+        t.set(&bag(3), 11.into()).unwrap();
+        t.set(&bag(9), 0.into()).unwrap();
+        t.set(&bag(23), 3.into()).unwrap();
+        assert_eq!(t.to_bytes().unwrap(), raw);
     }
 }
 

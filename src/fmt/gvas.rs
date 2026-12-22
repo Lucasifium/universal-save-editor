@@ -1622,6 +1622,9 @@ fn document(mut p: P, props: Map<String, Value>, name: String, raw: Arc<Vec<u8>>
             }
             p.editable.push((ptr, id));
         }
+    } else {
+        // An added item gives its empty place a type.
+        p.editable.extend(p.names.into_iter().filter(|(ptr, _)| super::trials_of_mana::is_item_type(&name, ptr)));
     }
     let adder = rule.and_then(|r| {
         let list = p.spots.remove(r.list)??;
@@ -1792,7 +1795,11 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     }
     let raw = own.cloned().unwrap_or_else(|| Arc::new(d.to_vec()));
     let name = if short.is_empty() { "Unreal Engine save".to_string() } else { format!("Unreal Engine save ({short})") };
-    Ok(document(p, props, name, raw, rule, names))
+    let mut doc = document(p, props, name, raw, rule, names);
+    if short == super::trials_of_mana::CLASS {
+        doc.rule(Arc::new(super::trials_of_mana::Bag));
+    }
+    Ok(doc)
 }
 
 #[cfg(test)]
