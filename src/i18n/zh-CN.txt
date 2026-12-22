@@ -749,6 +749,9 @@ Search the drives again
 
 # ARK: Survival Evolved
 
+Game screen: every survivor's stat levels and inventory, tamed creatures' wild and tamed levels and imprint, and the stacks in every storage box, with items added by name and a Max crafting materials button. The character file has stat levels, engram points and every engram
+= 游戏界面：每位幸存者的属性等级和物品栏，已驯服生物的野生等级、驯服等级和印记，以及每个储物箱里的堆叠，可按名称添加物品，并有补满制作材料的按钮。角色文件可编辑属性等级、印痕点数和所有印痕
+
 ARK: Survival Evolved
 = 方舟：生存进化
 
