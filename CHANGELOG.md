@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Nuclear Throne: unlock mutants, B-skins, crowns and hard mode.
+- Gunfire Reborn: new screen for Soul Essence and hero levels.
+- Peglin: new screen to unlock classes, orbs and relics by name, and to set the Cruciball level of each class.
 - Stellar Blade: add Nano Suits, hairstyles, glasses, earrings, drone packs, gear and Exospines you don't have yet. Every item now shows by its name in the game.
 - Lies of P: add amulets, defense parts, clothing, consumables and upgrade materials. Every item now shows by name.
 - Resident Evil Requiem: weapons, parts, ammo and key items now show by name.
@@ -22,6 +25,9 @@
 - Monster Train 2: clan levels, Pyre Hearts, souls, cards and artifacts by name, and the gold, Pyre health and deck of a run.
 - The Messenger: set your Time Shards and tick the Climbing Claws, Wingsuit, Rope Dart and Lightfoot Tabi.
 - Wizard of Legend: unlock any arcana, signature or relic by name.
+- Into the Breach: change the run you are in (Power Grid, Reputation, Reactor Cores, pilot levels and skills, weapons in storage), and unlock squads and pilots by name.
+- Wasteland 2: set skill levels and item counts for each ranger, and open saves of the original release as well as the Director's Cut.
+- Evil West: change your money.
 - Megabonk: new screen for silver, shop upgrades, characters, unlocks and run totals.
 - Hyper Light Drifter: new screen for gearbits, keys, guns and their upgrades, outfits, skills, modules and warp points.
 - CrossCode: every item by name in the auto save and each save slot, and change what Lea wears.

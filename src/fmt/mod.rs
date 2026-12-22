@@ -255,6 +255,7 @@ mod marshal_graph;
 pub mod msgpack;
 pub mod nightreign;
 pub mod ninesols;
+pub mod gunfire;
 pub mod odin;
 pub mod mhw;
 pub mod sdtd;
@@ -613,6 +614,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if rainworld::looks(d) {
         if let Ok(t) = rainworld::parse(d) {
+            return Some(t);
+        }
+    }
+    if gunfire::looks(d) {
+        if let Ok(t) = gunfire::parse(d) {
             return Some(t);
         }
     }

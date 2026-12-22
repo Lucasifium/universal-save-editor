@@ -19,6 +19,10 @@ pub mod hyper_light_ids;
 pub mod messenger_ids;
 pub mod monster_train_ids;
 pub mod hellpoint_ids;
+pub mod evil_west_ids;
+pub mod nuclear_throne_ids;
+pub mod into_the_breach_ids;
+pub mod wasteland2_ids;
 pub mod minecraft_dungeons_2_ids;
 pub mod minecraft_dungeons_ids;
 pub mod momodora_ids;
@@ -585,7 +589,7 @@ fn table_row_name(t: &Table, name: String) -> String {
         return n.to_string();
     }
     if t.names.is_empty() {
-        return name;
+        return wasteland2_ids::ranger_name(&name);
     }
     let parts: Vec<&str> = name.split(' ').filter(|p| !matches!(*p, "0" | "-1")).collect();
     match parts.as_slice() {
@@ -1071,6 +1075,24 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.name == "Minecraft Dungeons II" {
         super::minecraft_dungeons_2::show(ui, cx);
+    }
+    if s.name == "Wasteland 2" {
+        super::wasteland2::show(ui, cx, &wasteland2_ids::DIRECTORS_CUT);
+    }
+    if s.name == wasteland2_ids::ORIGINAL_NAME {
+        super::wasteland2::show(ui, cx, &wasteland2_ids::ORIGINAL);
+    }
+    if s.name == "Nuclear Throne" {
+        super::nuclear_throne::show(ui, cx);
+    }
+    if s.name == "Evil West" {
+        super::evil_west::show(ui, cx);
+    }
+    if s.name == into_the_breach_ids::RUN {
+        super::into_the_breach::run(ui, cx);
+    }
+    if s.name == into_the_breach_ids::PROFILE {
+        super::into_the_breach::profile(ui, cx);
     }
     if s.name == "Hellpoint" {
         super::hellpoint::show(ui, cx);

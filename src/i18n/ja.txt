@@ -802,6 +802,219 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 選んで保存すると、ルナイスが持った状態になります。まだ持っていないものだけが並び、スペルと指輪は先にそのオーブが必要です。アイテムと装備は1個から始まります。キーカードと物語のアイテムは含まれません。
 
+# data/games/peglin.toml
+
+Classes unlocked
+= 解放済みのクラス
+
+Highest Cruciball beaten
+= クリアした最高のCruciball
+
+Custom runs
+= カスタムラン
+
+Custom runs won
+= 勝利したカスタムラン
+
+Pegs hit
+= 当てたペグ
+
+Most pegs hit in one turn
+= 1ターンに当てた最多ペグ
+
+Coins earned
+= 獲得したコイン
+
+Shots taken
+= 撃った回数
+
+Bombs thrown
+= 投げた爆弾
+
+Save_0.data from AppData\\LocalLow\\Red Nexus Games Inc\\Peglin. The classes you can play, the Cruciball level each has beaten, and the orbs and relics unlocked. Close the game first.
+= AppData\LocalLow\Red Nexus Games Inc\Peglin の Save_0.data。使えるクラス、各クラスがクリアしたCruciballのレベル、解放済みのオーブとレリック。先にゲームを終了してください。
+
+# data/games/peglin.toml (names)
+
+Balladin
+= Balladin
+
+Peglin
+= Peglin
+
+Roundrel
+= Roundrel
+
+Spinventor
+= Spinventor
+
+Game screen: the classes you can play and the Cruciball level each has beaten, every orb and relic by name to unlock or lock, and the totals of all runs
+= ゲーム画面：使えるクラスと各クラスがクリアしたCruciballのレベル、名前で解放・ロックできるすべてのオーブとレリック、全ランの合計
+
+# data/games/gunfire-reborn.toml
+
+Soul Essence
+= ソウルエッセンス
+
+Talent level
+= 才能レベル
+
+Hero levels
+= ヒーローのレベル
+
+user_1.dat from Steam\\userdata\\<your id>\\1217060\\remote. Soul Essence and the level of each hero you have unlocked. Close the game first.
+= user_1.dat · Steam\userdata\<your id>\1217060\remote. ソウルエッセンスと、解放済みの各ヒーローのレベル。先にゲームを終了してください。
+
+# data/games/gunfire-reborn.toml
+
+Game screen: Soul Essence and the level of each hero you have unlocked
+= ゲーム画面：ソウルエッセンスと、解放済みの各ヒーローのレベル
+
+Ao Bai
+= Ao Bai
+
+Cang Jue
+= Cang Jue
+
+Crown Prince
+= Crown Prince
+
+Lei Luo
+= Lei Luo
+
+Li
+= Li
+
+Lyn
+= Lyn
+
+Momo
+= Momo
+
+Nona
+= Nona
+
+Qian Sui
+= Qian Sui
+
+Qing Yan
+= Qing Yan
+
+Tao
+= Tao
+
+Xing Zhe
+= Xing Zhe
+
+Yoyo
+= Yoyo
+
+Zi Xiao
+= Zi Xiao
+
+# src/game_ui/nuclear_throne.rs
+
+Unlock all mutants
+= すべてのミュータントをアンロック
+
+Unlocks the 12 mutants and their B-skins.
+= 12体のミュータントとそのBスキンをアンロックします。
+
+Unlock all crowns
+= すべての王冠をアンロック
+
+Unlocks every crown for the 12 mutants.
+= 12体のミュータントのすべての王冠をアンロックします。
+
+Mutant
+= ミュータント
+
+B-skin
+= Bスキン
+
+The columns after B-skin are the crowns, Crown of Death to Crown of Protection.
+= Bスキンの右の列は王冠です(Crown of DeathからCrown of Protectionまで)。
+
+# src/game_ui/wasteland2.rs
+
+<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Your rangers' levels, points, attributes, skills and the items they carry. Close the game first.
+= Save Games 内のフォルダーにある <セーブ名>.xml(隣の .bin は不要)。レンジャーのレベル、ポイント、能力値、スキル、所持品です。先にゲームを終了してください。
+
+<save name>.xml in a folder under Documents\\My Games\\Wasteland2\\Save Games, from the release before the Director's Cut. Your rangers' levels, points, attributes, skills and the items they carry. Close the game first.
+= Documents\My Games\Wasteland2\Save Games 内のフォルダーにある <セーブ名>.xml。Director's Cut より前の版のセーブです。レンジャーのレベル、ポイント、能力値、スキル、所持品です。先にゲームを終了してください。
+
+Game screen: each ranger's level, experience, health, points, attributes, skill levels and item counts, for the Director's Cut and the original release. Open <save name>.xml
+= ゲーム画面: 各レンジャーのレベル、経験値、体力、ポイント、能力値、スキルレベル、アイテム数。Director's Cut とオリジナル版に対応。<セーブ名>.xml を開きます
+
+The skill points a level costs are written with it. Your unspent skill points stay as they are.
+= レベルに必要なスキルポイントも一緒に書き込みます。未使用のスキルポイントは変わりません。
+
+# src/game_ui/into_the_breach.rs
+
+Unlock all squads
+= すべての部隊を解放
+
+Unlock all pilots
+= すべてのパイロットを解放
+
+# src/game_ui/into_the_breach.rs
+
+Game screen: the squads and pilots you have and the totals the game keeps; in a run's save, the Power Grid, Reputation, Reactor Cores, difficulty, your pilots' levels and skills, and the weapons in storage
+= ゲーム画面: 所持している部隊とパイロット、ゲームが記録する合計。進行中のランのセーブでは、パワーグリッド、評判、リアクターコア、難易度、パイロットのレベルとスキル、保管庫の武器
+
+profile.lua from Documents\\My Games\\Into the Breach\\profile_<name>. The squads and pilots you have, and the totals the game keeps. The run in progress is in saveData.lua next to it. Close the game first.
+= Documents\My Games\Into the Breach\profile_<名前> の profile.lua。所持している部隊とパイロット、ゲームが記録する合計です。進行中のランは同じフォルダーの saveData.lua にあります。先にゲームを終了してください。
+
+saveData.lua from Documents\\My Games\\Into the Breach\\profile_<name>, while a run is going. The Power Grid, Reputation, Reactor Cores, pilots and stored weapons. Close the game first.
+= Documents\My Games\Into the Breach\profile_<名前> の saveData.lua(ランの進行中のみ)。パワーグリッド、評判、リアクターコア、パイロット、保管庫の武器です。先にゲームを終了してください。
+
+# src/game_ui/into_the_breach.rs
+
+Power Grid
+= パワーグリッド
+
+Reactor Cores to install
+= 未装着のリアクターコア
+
+Pilots can be changed between battles. Finish the battle first.
+= パイロットは戦闘の合間に変更できます。先に戦闘を終えてください。
+
++2 Mech HP
+= メックHP +2
+
++1 Mech Move
+= メック移動 +1
+
++3 Grid DEF
+= グリッド防御 +3
+
++1 Mech Reactor
+= メックリアクター +1
+
+Mech
+= メック
+
+First skill
+= 1つ目のスキル
+
+Second skill
+= 2つ目のスキル
+
+The first skill works from level 1 and the second from level 2. A skill shown as a number is one of the advanced ones and can only be replaced.
+= 1つ目のスキルはレベル1から、2つ目はレベル2から効果があります。数字で表示されるスキルは上級スキルで、置き換えのみできます。
+
+Weapons in storage can be given to a mech between battles.
+= 保管庫の武器は戦闘の合間にメックへ装備できます。
+
+The pilots a new run can start with.
+= 新しいランを始めるときに選べるパイロットです。
+
+Pilots
+= パイロット
+
+Squads
+= 部隊
+
 # src/game_ui/minecraft_dungeons.rs
 
 Gilded with
@@ -2268,11 +2481,11 @@ Single mission: weapons
 Single mission: cars
 = 単発ミッション：車
 
-Game screen: experience, level and perk points
-= ゲーム画面：経験値、レベル、パークポイント
+Game screen: experience, level, perk points and money
+= ゲーム画面：経験値、レベル、パークポイント、お金
 
-PlayerStateSave.sav from AppData\\Local\\HighMoon\\Saved\\SaveGames. Experience, level and perk points. Close the game first.
-= AppData\Local\HighMoon\Saved\SaveGames の PlayerStateSave.sav。経験値、レベル、パークポイント。先にゲームを終了してください。
+PlayerStateSave.sav from AppData\\Local\\HighMoon\\Saved\\SaveGames. Experience, level, perk points and money. Close the game first.
+= AppData\Local\HighMoon\Saved\SaveGames の PlayerStateSave.sav。経験値、レベル、パークポイント、お金。先にゲームを終了してください。
 
 Game screen: coins and race totals
 = ゲーム画面：コインとレースの合計
@@ -8704,9 +8917,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 
 <number>.save in the Ubisoft Connect savegames folder (games 625 and 632). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.
 = <number>.saveはUbisoft Connectのセーブデータフォルダー内（ゲーム625と632）。セーブは復号・展開され、ブロックチェックとともに再び圧縮されます。所属するアカウントは保持されます。先にゲームを閉じ、Ubisoft Connectでクラウドセーブをオフにしてください。そうしないと古いセーブが戻ることがあります。
-
-<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Character names are shown but not edited. Skills are in the Tree under each ranger's skillXps.
-= Save Games 配下のフォルダー内の <save name>.xml（隣の.binは不要です）。キャラクター名は表示されますが編集はできません。スキルはツリーの各レンジャーのskillXpsにあります。
 
 A
 = A
@@ -32183,9 +32393,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day
 = ゲーム画面：各プレイヤーの元素資源と残りマナ、各ヒーローのレベル・経験値・スキル強化、キャンペーンのポイントと日数
 
-Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml
-= ゲーム画面: 各レンジャーのレベル、経験値、体力、能力値・スキル・特性のポイント、撃破数、7 つの能力値。スキルとアイテムはツリーにあります。<save name>.xml を開いてください
-
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place
 = ゲーム画面: Mania Mode と Encore Mode のすべてのスロット (状態、キャラクター、ゾーン、ライフ、スコア、カオスエメラルド、コンティニュー、次のスペシャルステージ)。その場で変更します
 
@@ -34334,9 +34541,6 @@ Save_<n>.sav from AppData\\LocalLow\\TeamSoda\\Duckov\\Saves (the .bac files bes
 = AppData\LocalLow\TeamSoda\Duckov\Saves の Save_<n>.sav（隣の .bac はゲーム自身のバックアップ）。所持金、経験値、日数。アイテム、倉庫、クエストはツリーにあります。先にゲームを終了してください。
 
 # Into the Breach
-Game screen: which squads are unlocked and the totals the game keeps (games played, enemies killed, islands secured, pods, total score). The Lua profile is edited in place
-= ゲーム画面：解放済みのスクワッドと、ゲームが記録する累計（プレイ回数、撃破数、確保した島、ポッド、合計スコア）。Lua プロファイルはその場で編集されます
-
 Island unlocked
 = 解放済みの島
 
@@ -34346,47 +34550,8 @@ Islands secured
 Pods collected
 = 回収したポッド
 
-Squad 1
-= スクワッド 1
-
-Squad 10
-= スクワッド 10
-
-Squad 11
-= スクワッド 11
-
-Squad 2
-= スクワッド 2
-
-Squad 3
-= スクワッド 3
-
-Squad 4
-= スクワッド 4
-
-Squad 5
-= スクワッド 5
-
-Squad 6
-= スクワッド 6
-
-Squad 7
-= スクワッド 7
-
-Squad 8
-= スクワッド 8
-
-Squad 9
-= スクワッド 9
-
 Total score
 = 合計スコア
-
-Unlocked squads
-= 解放済みのスクワッド
-
-profile.lua from Documents\\My Games\\Into the Breach\\profile_<name> (one folder per profile). Which squads are unlocked, and the totals the game keeps (games played, enemies killed, islands secured, pods). Pilots, achievements and the run in progress stay in the Tree. Close the game first.
-= Documents\My Games\Into the Breach\profile_<名前>（プロファイルごとに1フォルダ）の profile.lua。解放済みのスクワッドと、ゲームが記録する累計（プレイ回数、撃破数、確保した島、ポッド）。パイロット、実績、進行中のランはツリーにあります。先にゲームを終了してください。
 
 # data/games, src/games.rs (tycoon games)
 A .career save from Saved Games\\Frontier Developments\\Jurassic World Evolution\\<id>\\Saves (the .sandbox saves hold no career money). The money the career keeps for each island, up to the 100,000,000 the game reaches. Everything else in the save is kept as it was, with the file's checksum written again. Close the game first.
@@ -37043,11 +37208,11 @@ Bricks destroyed
 = 破壊したレンガ
 
 # Nuclear Throne screen
-Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing
-= ゲーム画面：各ミュータントのラン数、勝利数、死亡数、撃破数。プレーンな JSON で、ゲーム本来の空白なしで書き戻します。編集前に Steam クラウドをオフにしてください
+Game screen: unlock mutants, B-skins, crowns and hard mode, and each mutant's runs, wins, deaths and kills. Turn Steam Cloud off before editing
+= ゲーム画面：ミュータント、Bスキン、王冠、ハードモードのアンロックと、各ミュータントのラン数、勝利数、死亡数、撃破数。編集前に Steam クラウドをオフにしてください
 
-nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Unlocks and crowns stay in the Tree. Close the game first.
-= %LOCALAPPDATA%\nuclearthrone の nuclearthrone.sav（隣にあるバックアップではありません。このゲームの Steam クラウドをオフにしないと、古いセーブに戻されることがあります）。各ミュータントのラン数、勝利数、死亡数、撃破数。アンロックと王冠はツリーにあります。先にゲームを終了してください。
+nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Close the game first.
+= %LOCALAPPDATA%\nuclearthrone の nuclearthrone.sav（隣にあるバックアップではありません。このゲームの Steam クラウドをオフにしないと、古いセーブに戻されることがあります）。各ミュータントのラン数、勝利数、死亡数、撃破数。先にゲームを終了してください。
 
 Mutants
 = ミュータント

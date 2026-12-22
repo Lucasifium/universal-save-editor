@@ -639,14 +639,14 @@ pub(super) const WASTELAND2: Spec = Spec {
     accent: (196, 120, 48),
     kind: Some(crate::fmt::wasteland2::KIND),
     markers: &["/save/pcs/pc/0/xp"],
-    subtitle: "<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Character names are shown but not edited. Skills are in the Tree under each ranger's skillXps.",
+    subtitle: "<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Your rangers' levels, points, attributes, skills and the items they carry. Close the game first.",
     tiles: &[],
     sections: &[],
     lists: &[],
     tables: &[Table {
         title: "Rangers",
         path: "/save/pcs/pc",
-        name: &["/portraitName"],
+        name: &["/displayName"],
         only: &[],
         cols: &[
             ("Level", "/level"), ("XP", "/xp"), ("Health", "/curHp"), ("Attribute points", "/availableAttributePoints"),
