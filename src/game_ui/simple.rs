@@ -976,6 +976,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     if s.name == "Monster Hunter Rise" {
                         super::mhrise::add_item(ui, cx, l);
                     }
+                    if s.name == "FANTASIAN Neo Dimension" {
+                        super::fantasian::add_item(ui, cx);
+                    }
                     if s.name == "Sons of the Forest: inventory" {
                         super::sotf::add_item(ui, cx, l.names);
                     }

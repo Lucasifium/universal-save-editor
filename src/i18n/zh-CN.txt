@@ -31872,9 +31872,6 @@ Opens as JSON, every value by name. The save's XOR encryption is removed and put
 Opens as JSON, every value by name: the save's LZF layers (the slot file, its boot and global entries, and the JSON kept inside strings) are unpacked and packed again on save. Condition, hunger, thirst, fatigue, skills, inventory and the player's position are in the Tree
 = 以 JSON 打开，每个数值按名称列出：存档的 LZF 层（存档位文件、其 boot 和 global 条目，以及字符串中包含的 JSON）会被解包，并在保存时重新打包。状态、饥饿、口渴、疲劳、技能、物品栏和玩家位置在树状视图中
 
-Opens as JSON, one save slot at a time: money, play time, items and equipment inside each slot, every value by name. The slot is decrypted and encrypted again on save; the other slots are left as they were
-= 以 JSON 打开，每次一个存档位：每个存档位内的金钱、游戏时间、物品和装备，每个数值按名称列出。该存档位会被解密，并在保存时重新加密；其他存档位保持原样
-
 Opens as JSON: gold nuggets, meta bonuses, achievements, characters and stats, every value by name. The save's XOR encryption is removed and put back on save (checked on a public sample save)
 = 以 JSON 打开：gold nuggets、meta bonuses、成就、角色和属性，每个数值按名称列出。存档的 XOR 加密会被去除，并在保存时重新套上（已在公开的样本存档上检查）
 
@@ -43067,6 +43064,21 @@ Magic and abilities
 
 Learn all magic
 = 学会全部魔法
+
+Analyze every enemy met
+= 分析所有遇到过的敌人
+
+Marks the enemies you have fought as analyzed, so their weaknesses show.
+= 将交战过的敌人标记为已分析，从而显示其弱点。
+
+Items go by the names the game uses inside. Special gear, materials and growth map items show once you have found them.
+= 物品使用游戏内部的名称。特殊装备、材料和成长地图物品在获得后才会显示。
+
+root.json from Documents\\My Games\\FANTASIAN Neo Dimension\\Steam. One save slot is open at a time. Close the game first.
+= 文档\My Games\FANTASIAN Neo Dimension\Steam 中的 root.json。每次打开一个存档位。请先关闭游戏。
+
+Game screen: money, each party member's experience, skill points, HP and MP, the count of every item, and adding items you don't have. One save slot is open at a time and the others are left as they were
+= 游戏界面：金钱、每名队员的经验、技能点、HP和MP、每种物品的数量，以及添加尚未拥有的物品。每次打开一个存档位，其他存档位保持不变
 
 Art manuals
 = 招式教本

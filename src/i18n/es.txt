@@ -31879,9 +31879,6 @@ Opens as JSON, every value by name. The save's XOR encryption is removed and put
 Opens as JSON, every value by name: the save's LZF layers (the slot file, its boot and global entries, and the JSON kept inside strings) are unpacked and packed again on save. Condition, hunger, thirst, fatigue, skills, inventory and the player's position are in the Tree
 = Se abre como JSON, cada valor por nombre: las capas LZF de la partida (el archivo de la ranura, sus entradas de arranque y globales, y el JSON guardado dentro de cadenas) se desempaquetan y se vuelven a empaquetar al guardar. El estado, hambre, sed, fatiga, habilidades, inventario y posición del jugador están en el Árbol
 
-Opens as JSON, one save slot at a time: money, play time, items and equipment inside each slot, every value by name. The slot is decrypted and encrypted again on save; the other slots are left as they were
-= Se abre como JSON, una ranura de partida a la vez: dinero, tiempo de juego, objetos y equipo dentro de cada ranura, cada valor por nombre. La ranura se descifra y se cifra de nuevo al guardar; las demás ranuras se dejan como estaban
-
 Opens as JSON: gold nuggets, meta bonuses, achievements, characters and stats, every value by name. The save's XOR encryption is removed and put back on save (checked on a public sample save)
 = Se abre como JSON: pepitas de oro, bonificaciones meta, logros, personajes y estadísticas, cada valor por nombre. El cifrado XOR de la partida se quita y se vuelve a poner al guardar (comprobado con una partida de muestra pública)
 
@@ -43074,6 +43071,21 @@ Magic and abilities
 
 Learn all magic
 = Aprender toda la magia
+
+Analyze every enemy met
+= Analizar a todos los enemigos vistos
+
+Marks the enemies you have fought as analyzed, so their weaknesses show.
+= Marca como analizados los enemigos contra los que has luchado, para que se vean sus debilidades.
+
+Items go by the names the game uses inside. Special gear, materials and growth map items show once you have found them.
+= Los objetos llevan el nombre que el juego usa internamente. El equipo especial, los materiales y los objetos del mapa de crecimiento aparecen cuando los has encontrado.
+
+root.json from Documents\\My Games\\FANTASIAN Neo Dimension\\Steam. One save slot is open at a time. Close the game first.
+= root.json de Documentos\My Games\FANTASIAN Neo Dimension\Steam. Se abre una ranura cada vez. Cierra antes el juego.
+
+Game screen: money, each party member's experience, skill points, HP and MP, the count of every item, and adding items you don't have. One save slot is open at a time and the others are left as they were
+= Pantalla del juego: dinero, experiencia, puntos de habilidad, PV y PM de cada miembro del grupo, la cantidad de cada objeto y añadir objetos que no tienes. Se abre una ranura cada vez y las demás quedan como estaban
 
 Art manuals
 = Manuales de artes

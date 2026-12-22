@@ -31868,9 +31868,6 @@ Opens as JSON, every value by name. The save's XOR encryption is removed and put
 Opens as JSON, every value by name: the save's LZF layers (the slot file, its boot and global entries, and the JSON kept inside strings) are unpacked and packed again on save. Condition, hunger, thirst, fatigue, skills, inventory and the player's position are in the Tree
 = JSON olarak açılır, her değer adıyla: kaydın LZF katmanları (yuva dosyası, önyükleme ve genel girdileri ve dizelerin içinde tutulan JSON) kaydederken açılır ve yeniden paketlenir. Durum, açlık, susuzluk, yorgunluk, yetenekler, envanter ve oyuncunun konumu Ağaç'ta
 
-Opens as JSON, one save slot at a time: money, play time, items and equipment inside each slot, every value by name. The slot is decrypted and encrypted again on save; the other slots are left as they were
-= JSON olarak açılır, her seferinde bir kayıt yuvası: her yuvanın içinde para, oynama süresi, eşyalar ve teçhizat, her değer adıyla. Yuvanın şifresi çözülür ve kaydederken yeniden şifrelenir; diğer yuvalar olduğu gibi bırakılır
-
 Opens as JSON: gold nuggets, meta bonuses, achievements, characters and stats, every value by name. The save's XOR encryption is removed and put back on save (checked on a public sample save)
 = JSON olarak açılır: altın külçeler, meta bonuslar, başarımlar, karakterler ve istatistikler, her değer adıyla. Kaydın XOR şifrelemesi çıkarılır ve kaydederken geri konur (herkese açık bir örnek kayıtta denetlendi)
 
@@ -43073,6 +43070,21 @@ Magic and abilities
 
 Learn all magic
 = Tüm büyüleri öğren
+
+Analyze every enemy met
+= Karşılaşılan tüm düşmanları analiz et
+
+Marks the enemies you have fought as analyzed, so their weaknesses show.
+= Savaştığınız düşmanları analiz edilmiş olarak işaretler, böylece zayıflıkları görünür.
+
+Items go by the names the game uses inside. Special gear, materials and growth map items show once you have found them.
+= Eşyalar oyunun içeride kullandığı adlarla görünür. Özel ekipman, malzemeler ve gelişim haritası eşyaları bulduktan sonra listelenir.
+
+root.json from Documents\\My Games\\FANTASIAN Neo Dimension\\Steam. One save slot is open at a time. Close the game first.
+= Belgeler\My Games\FANTASIAN Neo Dimension\Steam içindeki root.json. Aynı anda bir kayıt yuvası açık olur. Önce oyunu kapatın.
+
+Game screen: money, each party member's experience, skill points, HP and MP, the count of every item, and adding items you don't have. One save slot is open at a time and the others are left as they were
+= Oyun ekranı: para, her grup üyesinin deneyimi, yetenek puanları, HP ve MP'si, her eşyanın sayısı ve sizde olmayan eşyaları ekleme. Aynı anda bir yuva açık olur, diğerleri olduğu gibi kalır
 
 Art manuals
 = Sanat kitapları

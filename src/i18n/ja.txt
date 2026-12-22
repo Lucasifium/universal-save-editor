@@ -31866,9 +31866,6 @@ Opens as JSON, every value by name. The save's XOR encryption is removed and put
 Opens as JSON, every value by name: the save's LZF layers (the slot file, its boot and global entries, and the JSON kept inside strings) are unpacked and packed again on save. Condition, hunger, thirst, fatigue, skills, inventory and the player's position are in the Tree
 = JSON として開きます。すべての値が名前付きで表示されます: セーブの LZF レイヤー (スロットファイル、そのブートとグローバルのエントリー、文字列に含まれる JSON) は展開され、保存時に再び圧縮されます。コンディション、空腹、渇き、疲労、スキル、インベントリ、プレイヤーの位置はツリーにあります
 
-Opens as JSON, one save slot at a time: money, play time, items and equipment inside each slot, every value by name. The slot is decrypted and encrypted again on save; the other slots are left as they were
-= JSON として、セーブスロットを 1 つずつ開きます: 各スロット内の所持金、プレイ時間、アイテム、装備。すべての値が名前付きで表示されます。スロットは復号して開き、保存時に再び暗号化されます。他のスロットはそのまま残ります
-
 Opens as JSON: gold nuggets, meta bonuses, achievements, characters and stats, every value by name. The save's XOR encryption is removed and put back on save (checked on a public sample save)
 = JSON として開きます: ゴールドナゲット、メタボーナス、実績、キャラクターとステータス。すべての値が名前付きで表示されます。セーブの XOR 暗号化は取り除かれ、保存時に元に戻されます (公開サンプルのセーブで確認済み)
 
@@ -43063,6 +43060,21 @@ Magic and abilities
 
 Learn all magic
 = 魔法をすべて習得
+
+Analyze every enemy met
+= 遭遇した敵をすべて分析
+
+Marks the enemies you have fought as analyzed, so their weaknesses show.
+= 戦ったことのある敵を分析済みにし、弱点が表示されるようにします。
+
+Items go by the names the game uses inside. Special gear, materials and growth map items show once you have found them.
+= アイテム名はゲーム内部の名前です。特別な装備、素材、成長マップ用アイテムは、入手すると表示されます。
+
+root.json from Documents\\My Games\\FANTASIAN Neo Dimension\\Steam. One save slot is open at a time. Close the game first.
+= ドキュメント\My Games\FANTASIAN Neo Dimension\Steam の root.json。一度に開くセーブスロットは1つです。先にゲームを終了してください。
+
+Game screen: money, each party member's experience, skill points, HP and MP, the count of every item, and adding items you don't have. One save slot is open at a time and the others are left as they were
+= ゲーム画面: お金、各メンバーの経験値・スキルポイント・HP・MP、全アイテムの個数、持っていないアイテムの追加。一度に開くスロットは1つで、他のスロットはそのままです
 
 Art manuals
 = アーツ教本

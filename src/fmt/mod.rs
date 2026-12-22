@@ -121,6 +121,7 @@ pub mod ffpr;
 pub mod ffpr_magic;
 pub mod ffpr_names;
 pub mod fantasian;
+pub mod fantasian_items;
 pub mod kh3;
 mod kh3_tables;
 pub mod prey;

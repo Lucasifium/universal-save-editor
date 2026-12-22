@@ -31868,9 +31868,6 @@ Opens as JSON, every value by name. The save's XOR encryption is removed and put
 Opens as JSON, every value by name: the save's LZF layers (the slot file, its boot and global entries, and the JSON kept inside strings) are unpacked and packed again on save. Condition, hunger, thirst, fatigue, skills, inventory and the player's position are in the Tree
 = Открывается как JSON, каждое значение по имени: слои LZF сохранения (файл слота, его записи загрузки и глобальные записи, а также JSON внутри строк) распаковываются и упаковываются снова при сохранении. Состояние, голод, жажда, усталость, навыки, инвентарь и положение игрока — в Дереве
 
-Opens as JSON, one save slot at a time: money, play time, items and equipment inside each slot, every value by name. The slot is decrypted and encrypted again on save; the other slots are left as they were
-= Открывается как JSON, по одному слоту сохранения: деньги, время игры, предметы и снаряжение внутри каждого слота, каждое значение по имени. Слот расшифровывается и снова шифруется при сохранении; остальные слоты остаются как были
-
 Opens as JSON: gold nuggets, meta bonuses, achievements, characters and stats, every value by name. The save's XOR encryption is removed and put back on save (checked on a public sample save)
 = Открывается как JSON: золотые самородки, мета-бонусы, достижения, персонажи и статистика, каждое значение по имени. XOR-шифрование сохранения снимается и накладывается обратно при сохранении (проверено на публичном образце сохранения)
 
@@ -43073,6 +43070,21 @@ Magic and abilities
 
 Learn all magic
 = Выучить всю магию
+
+Analyze every enemy met
+= Изучить всех встреченных врагов
+
+Marks the enemies you have fought as analyzed, so their weaknesses show.
+= Отмечает врагов, с которыми вы сражались, как изученных, и их слабости становятся видны.
+
+Items go by the names the game uses inside. Special gear, materials and growth map items show once you have found them.
+= Предметы названы так, как их называет сама игра внутри. Особое снаряжение, материалы и предметы карты развития появляются, когда вы их найдёте.
+
+root.json from Documents\\My Games\\FANTASIAN Neo Dimension\\Steam. One save slot is open at a time. Close the game first.
+= root.json из папки Документы\My Games\FANTASIAN Neo Dimension\Steam. Открыт один слот за раз. Сначала закройте игру.
+
+Game screen: money, each party member's experience, skill points, HP and MP, the count of every item, and adding items you don't have. One save slot is open at a time and the others are left as they were
+= Экран игры: деньги, опыт, очки навыков, ОЗ и ОМ каждого члена отряда, количество каждого предмета и добавление недостающих. Открыт один слот за раз, остальные не меняются
 
 Art manuals
 = Учебники приёмов

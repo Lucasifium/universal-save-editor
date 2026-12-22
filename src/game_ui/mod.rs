@@ -56,6 +56,7 @@ mod essentials_classic;
 mod infinite_fusion;
 mod pokemon;
 mod expedition33;
+mod fantasian;
 mod ffr;
 mod fallout3nv;
 mod ff12;

@@ -1,6 +1,43 @@
 use super::super::{List, Max, Section, Shape, Spec, Table};
 use crate::i18n::tx;
 
+// ------------------------------------------------------------------ FANTASIAN Neo Dimension
+
+pub(super) const FANTASIAN: Spec = Spec {
+    name: "FANTASIAN Neo Dimension",
+    tab: "Party",
+    accent: (90, 140, 200),
+    kind: None,
+    markers: &["/GameSystemInfo/_money", "/PlayerStatus/_items", "/Inventory/itemTable/valueList"],
+    subtitle: "root.json from Documents\\My Games\\FANTASIAN Neo Dimension\\Steam. One save slot is open at a time. Close the game first.",
+    tiles: &[("Money", "/GameSystemInfo/_money")],
+    sections: &[Section {
+        title: "Records",
+        rows: &[
+            ("Play time (seconds)", "/GameSystemInfo/_playTimeSec"),
+            ("Battles", "/BattleData/systemInfo/resultCount"),
+            ("Escapes", "/BattleData/systemInfo/escapeCount"),
+        ],
+    }],
+    lists: &[List {
+        title: "Items",
+        path: "/Inventory/itemTable/valueList",
+        shape: Shape::Array { id_key: "itemId", qty_keys: &["count"], empty: crate::fmt::fantasian_items::STORY },
+        names: crate::fmt::fantasian_items::ITEMS,
+        max: None,
+    }],
+    tables: &[Table {
+        title: "Party",
+        path: "/PlayerStatus/_items",
+        name: &["/_characterId"],
+        cols: &[("Experience", "/_exp"), ("Skill points", "/_growthPoint"), ("HP", "/_hp"), ("MP", "/_mp")],
+        only: &[],
+        names: &[
+            ("PC001", "Leo"), ("PC002", "Kina"), ("PC003", "Cheryl"), ("PC004", "Zinikr"), ("PC005", "Tan"), ("PC006", "Prickle"),
+            ("PC007", "Valrika"), ("PC008", "Ez"),
+        ],
+    }],
+};
 // ------------------------------------------------------------------ Don't Starve
 
 pub(super) const DONT_STARVE: Spec = Spec {

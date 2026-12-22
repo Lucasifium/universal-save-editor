@@ -298,6 +298,7 @@ pub static SPECS: &[Spec] = &[
     SPT,
     ARKHAM_CITY,
     GRANDIA2,
+    FANTASIAN,
     DONT_STARVE,
     MON_BAZOU,
     DEAD_ISLAND,
