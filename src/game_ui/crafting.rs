@@ -90,6 +90,7 @@ pub fn about(game: Game) -> &'static str {
             "Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most \
              it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.",
         ),
+        Game::Yakuza0 => crate::i18n::tr("Raises every material for the weapon workshop to 999, the most Majima keeps of each, and adds the ones he doesn't have."),
         Game::Ffxv => {
             "Raises every treasure (the materials used for elemancy and weapon upgrades) to 99, the most one \
              item stacks to. Key items, food and recovery items are left alone."
@@ -144,6 +145,7 @@ pub fn stacks(game: Game, cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
         Game::Onimusha => Ok(onimusha(cx)),
         Game::Ff7Remake if cx.get("/Inventory/Materials").is_some() => Ok(counts_under(cx, "/Inventory/Materials", FF7_REBIRTH_CAP, |_| true)),
         Game::Ff7Remake => Err(crate::i18n::tr("Only Final Fantasy VII Rebirth has crafting materials.")),
+        Game::Yakuza0 => Ok(counts_under(cx, "/Crafting materials", crate::fmt::yakuza0::MATERIAL_CAP, |_| true)),
         Game::Witcher3 => Ok(witcher3(cx)),
         Game::YakuzaDe if super::yakuza7::is(cx.root) => Ok(super::yakuza7::material_stacks(cx)),
         _ => Err(crate::i18n::tr("This game has no crafting materials list.")),

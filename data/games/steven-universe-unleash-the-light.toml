@@ -1,0 +1,53 @@
+name = "Steven Universe: Unleash the Light"
+tab = "Gems"
+accent = [240, 110, 170]
+markers = ["/StringData/=?Key=SaveSlots", "/StringData/=?Key=LastSaveSlotsDeviceGuid"]
+subtitle = 'utl.sav from AppData\LocalLow\Grumpyface Studios\Unleash the Light. Light bits, and the level, experience and skill points of every character. Close the game first.'
+
+[[sections]]
+title = "Save slot 1"
+rows = [
+    ["Light bits", "/StringData/=?Key=PlayerData_Slot1/Value/inventory/lightBits"],
+]
+
+[[sections]]
+title = "Save slot 2"
+rows = [
+    ["Light bits", "/StringData/=?Key=PlayerData_Slot2/Value/inventory/lightBits"],
+]
+
+[[sections]]
+title = "Save slot 3"
+rows = [
+    ["Light bits", "/StringData/=?Key=PlayerData_Slot3/Value/inventory/lightBits"],
+]
+
+[[tables]]
+title = "Characters, save slot 1"
+path = "/StringData/=?Key=PlayerData_Slot1/Value/characters"
+cols = [
+    ["Level", "/level"],
+    ["Experience", "/xp"],
+    ["Skill points", "/skillPoints"],
+    ["Health", "/currentHitPoints"],
+]
+
+[[tables]]
+title = "Characters, save slot 2"
+path = "/StringData/=?Key=PlayerData_Slot2/Value/characters"
+cols = [
+    ["Level", "/level"],
+    ["Experience", "/xp"],
+    ["Skill points", "/skillPoints"],
+    ["Health", "/currentHitPoints"],
+]
+
+[[tables]]
+title = "Characters, save slot 3"
+path = "/StringData/=?Key=PlayerData_Slot3/Value/characters"
+cols = [
+    ["Level", "/level"],
+    ["Experience", "/xp"],
+    ["Skill points", "/skillPoints"],
+    ["Health", "/currentHitPoints"],
+]

@@ -221,7 +221,8 @@ pub(super) fn clone_node(
     let mut attrs: Vec<NewAttr> = vec![];
     for a in l.attrs(src) {
         let bytes = match patch(l.name(a.name)) {
-            Some(b) if b.len() == a.len => b,
+            // Text can have any length.
+            Some(b) if b.len() == a.len || a.ty == 22 => b,
             Some(_) => return Err(format!("{} has an unexpected size", l.name(a.name))),
             None => l.d[a.at..a.at + a.len].to_vec(),
         };
@@ -471,6 +472,63 @@ pub fn add(plain: &[u8], who: usize, adds: &[(String, u32)]) -> Result<Vec<u8>, 
     let w2 = world(&r).ok_or("the edited save's item tables don't read, so nothing was added")?;
     if !layout_ok(&w2) {
         return Err("the edited save's records don't agree, so nothing was added".into());
+    }
+    Ok(result)
+}
+
+/// The skill record new ones are copied from: a learned skill with nothing unusual on it, among
+/// those of the characters at `party`.
+fn skill_model(l: &Lsf, party: &[usize]) -> Option<(usize, usize)> {
+    party.iter().find_map(|&c| {
+        let m = l.child(c, "SkillManager")?;
+        let time = l.child(m, "TimeItemAddedToSkillManager")?;
+        let skill = l.children_named(m, "Skills").find(|&s| {
+            let is = |k: &str, v: i64| l.int_of(s, k) == Some(v);
+            is("IsLearned", 1) && is("ZeroMemory", 0) && l.attr(s, "IsActivated").is_some() && l.attr(s, "ActiveCooldown").is_some_and(|a| a.len == 4) && l.attr(s, "MapKey").is_some_and(|a| a.ty == 22)
+        })?;
+        (l.attr(time, "MapKey").is_some_and(|a| a.ty == 22) && l.attr(time, "MapValue").is_some_and(|a| a.len == 8)).then_some((skill, time))
+    })
+}
+
+/// Whether skills can be taught to characters of the party at `party`.
+pub fn can_teach(l: &Lsf, party: &[usize]) -> bool {
+    skill_model(l, party).is_some()
+}
+
+/// Teaches the character at node `who` the skills `ids`: each gets the record of a skill learned
+/// from a book and not memorised yet, plus the time it was learned. Returns the new unpacked file.
+pub fn teach(plain: &[u8], party: &[usize], who: usize, ids: &[&str]) -> Result<Vec<u8>, String> {
+    let l = Lsf::read(plain).ok_or("the game data no longer reads")?;
+    let bad = || "This save's skill records aren't laid out the way learning skills needs, so nothing was changed.".to_string();
+    let (skill, time) = skill_model(&l, party).ok_or_else(bad)?;
+    let manager = l.child(who, "SkillManager").ok_or_else(bad)?;
+    let known: HashSet<String> = l.children_named(manager, "Skills").filter_map(|s| l.string_of(s, "MapKey")).collect();
+    let newest = l
+        .children_named(manager, "TimeItemAddedToSkillManager")
+        .filter_map(|t| bytes(&l, t, "MapValue")?.try_into().ok())
+        .map(f64::from_le_bytes)
+        .fold(f64::NAN, f64::max);
+    let mut wr = Writer::new(plain).ok_or_else(bad)?;
+    let new: Vec<&str> = ids.iter().copied().filter(|id| !known.contains(*id)).collect();
+    let text = |id: &str| [id.as_bytes(), &[0]].concat();
+    for id in &new {
+        clone_node(&l, &mut wr, skill, manager, &[], &|name| match name {
+            "MapKey" => Some(text(id)),
+            "IsActivated" => Some(vec![0]),
+            "ActiveCooldown" => Some(vec![0; 4]),
+            _ => None,
+        })?;
+        clone_node(&l, &mut wr, time, manager, &[], &|name| match name {
+            "MapKey" => Some(text(id)),
+            "MapValue" if !newest.is_nan() => Some(newest.to_le_bytes().to_vec()),
+            _ => None,
+        })?;
+    }
+    let result = wr.finish();
+    let r = Lsf::read(&result).ok_or("the edited save no longer reads, so nothing was changed")?;
+    let now: Vec<String> = r.child(who, "SkillManager").into_iter().flat_map(|m| r.children_named(m, "Skills")).filter_map(|s| r.string_of(s, "MapKey")).collect();
+    if new.iter().any(|id| now.iter().filter(|n| n == id).count() != 1) {
+        return Err(bad());
     }
     Ok(result)
 }

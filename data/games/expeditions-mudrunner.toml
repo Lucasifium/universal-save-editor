@@ -1,0 +1,21 @@
+name = "Expeditions: A MudRunner Game"
+tab = "Base"
+accent = [200, 140, 60]
+markers = ["/CompleteSave/SslValue/persistentProfileData/money", "/CompleteSave/SslValue/gameStat/MONEY_EARNED_EXPEDITION"]
+subtitle = 'completesave.cfg (one file per slot) from Steam\userdata\<account>\2477340\remote. Money and statistics. Close the game first.'
+tiles = [
+    ["Money", "/CompleteSave/SslValue/persistentProfileData/money"],
+]
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Money earned", "/CompleteSave/SslValue/gameStat/MONEY_EARNED"],
+    ["Money from expeditions", "/CompleteSave/SslValue/gameStat/MONEY_EARNED_EXPEDITION"],
+    ["Money spent", "/CompleteSave/SslValue/gameStat/MONEY_SPENT"],
+    ["Trucks bought", "/CompleteSave/SslValue/gameStat/TRUCK_BOUGHT"],
+    ["Trucks sold", "/CompleteSave/SslValue/gameStat/TRUCK_SOLD"],
+    ["Add-ons bought", "/CompleteSave/SslValue/gameStat/ADDON_BOUGHT"],
+    ["Add-ons sold", "/CompleteSave/SslValue/gameStat/ADDON_SOLD"],
+    ["Sessions played", "/CompleteSave/SslValue/gameStat/SESSION_NUMBER"],
+]

@@ -19,6 +19,7 @@
 - Hearts of Iron IV: edit your generals', field marshals' and admirals' skills, party popularity, fuel, convoys and nuclear bombs.
 - Europa Universalis IV: edit the abilities of your ruler, heir, consort, generals and admirals, technology levels and estate loyalty. Compressed saves now open on your own country.
 - XCOM: Enemy Unknown and Enemy Within: edit scientists, engineers and each country's panic, or calm every country at once.
+- Divinity: Original Sin 2: learn skills by name, for every school and the ones crafted from two schools' books.
 - XCOM 2: set back the Avatar Project.
 - Civilization V: a new screen with every civilization's gold, the last turn, the victory conditions and the game options.
 - Civilization VII: a new screen with every civilization's gold and influence. Saves from current versions of the game work too.
@@ -49,8 +50,38 @@
 - Torment: Tides of Numenera: new screen for shins, XP, health and stat pools of the whole party, and supplies.
 - Vampyr: new screen for shillings, XP, health, blood, ammunition, serums and crafting materials.
 - Might and Magic VII: new screen for gold, food, classes, attributes, resistances, skills and spells.
+- Cat Quest II: new screen for level, experience, gold and the levels of equipped gear and spells.
+- Death's Door: new screen for soul energy, stats, life seeds and shrine shards.
+- Monster Sanctuary: new screen for gold and the level, experience and skill points of every monster.
+- Wobbly Life: new screen for money.
+- Infernax: new screen for money, experience, levels, lives, keys and morality.
+- Tails of Iron: new screen for health, ammunition and unlocked weapon types.
+- Yooka-Laylee: new screen for Pagies, quills, boosters, extenders and Play Coins.
+- Yooka-Laylee and the Impossible Lair: new screen for quills, T.W.I.T. Coins and tonic ingredients.
+- Timespinner: new screen for money, experience and the health, aura and sand upgrades.
+- Startup Company: new screen for cash, experience, research points and the components in stock.
+- Hellpoint: new screen for axions, health and energy.
+- The Tenants: new screen for money, level, skill points and unlocks.
+- Minoria: new screen for money, level, health, attack and defense.
+- Momodora: Reverie Under the Moonlight: new screen for munny and health.
+- Morbid: The Seven Acolytes: new screen for experience, skill points, potions and blessing levels.
+- The Persistence: new screen for FAB chips, stem cells, Erebus tokens and DNA upgrades.
+- Grain Rot: new screen for scraps, gold, artifacts and the dungeon record.
+- Fishing Sim World: new screen for points, level, experience and the fish log.
+- This Is the Police: new screen for money, staff limits, faction standing and every officer.
+- This Is the Police 2: new screen for money, tabs, debt and the skills of every officer.
+- Shovel Knight: Treasure Trove: new screen for gold and the health and magic upgrades of each slot.
+- FNaF World: new screen for Faz Tokens and character levels.
+- Dead Age 2: new screen for medals and the level, points and health of your survivors.
+- Ultimate Fishing Simulator: new screen for money, level, experience and skill points.
+- Mr. Prepper: new screen for the count of every item you carry or store, money included.
+- Yoku's Island Express: new screen for fruit and the collected totals.
+- Volcanoids: new screen for the difficulty settings, health and inventory.
+
 - Yakuza: Like a Dragon: change or add 269 items by name, see the party by name, and fill up your crafting materials with one button.
 - Dragon Quest XI S: new screen for gold, mini medals, casino tokens, party stats and every item and piece of equipment by name. You can add ones you don't have yet, and Max crafting materials fills up everything used in forging.
+- Clair Obscur: Expedition 33: add pictos, weapons, outfits, hairstyles and items you don't have, set picto levels and mark pictos as learned.
+- Yakuza 0: add items, weapons, gear, fishing rods, darts and pocket circuit parts, fill up crafting materials with one button, and level up hostesses.
 - NieR:Automata: add any recovery item, material or weapon, and add plug-in chips or change their level and storage cost.
 - NieR Replicant: add or upgrade any weapon, and change your seeds, crops, bait and fish.
 - Ys VIII: Lacrimosa of DANA: new screen for the whole party's levels, stats and equipment, and every item by name. You can add ones you don't have yet, and Max crafting materials fills up everything used in forging.
@@ -64,6 +95,60 @@
 - Kingdom Hearts Birth by Sleep Final Mix (PC): new screen for munny, level, commands, items and abilities.
 - Kingdom Hearts II: change the drive gauge, summon level and max HP.
 - Kingdom Hearts III: add Keyblades, staves, shields, armor, accessories and cooking ingredients, teach Sora abilities, and change the difficulty.
+- Party Hard: new screen for level scores and times and the unlocked characters.
+- River City Girls: new screen for money, level, experience and stat points of every fighter.
+- Overcooked: new screen for the score, stars and state of every level.
+- Miasma Chronicles: new screen for plastic, trader money and the squad.
+- Project Wingman: new screen for Conquest credits, alert level and aircraft.
+- TowerFall Ascension: new screen for unlocked towers and the Quest and Dark World records.
+- Freeman: Guerrilla Warfare: new screen for credits, renown, attributes, skills and soldiers.
+- Booster Pack Heroes: new screen for coins and every other currency.
+- Punch Club 2: Fast Forward: new screen for money, stats, condition, reputation and items.
+- DYSMANTLE: new screen for level, experience, skill picks and stored materials.
+- Void Bastards: new screen for health, ammunition, supplies, materials and parts.
+- while True: learn(): new screen for money, days and startup figures.
+- Farm Together: new screen for coins, diamonds, medals and crop levels.
+- TerraTech: new screen for money and corporation licenses.
+- American Fugitive: new screen for cash, upgrade points, health, ammunition and upgrades.
+- Aragami 2: new screen for money and experience of every slot.
+- Blue Fire: new screen for ore, health, stamina and spirit slots.
+- Castle on the Coast: new screen for flower points and star keys.
+- Coffin Dodgers: new screen for coins, experience and kart upgrades.
+- Devil's Hunt: new screen for souls and fury.
+- Foreclosed: new screen for upgrade points and level.
+- Fury Unleashed: new screen for hero level, skill points and skill levels.
+- Gas Guzzlers Extreme: new screen for money, sponsor level and car upgrades.
+- Hellsplit: Arena: new screen for money.
+- Home Behind 2: new screen for money, supplies, oil, materials and heroes.
+- Horizon Chase 2: new screen for credits, blue coins and car levels.
+- Mist Survival: new screen for health, stamina, the day and carried items.
+- No Straight Roads: new screen for fans and Mini-Qwasas.
+- Ravenous Devils: new screen for money, the day and ingredients.
+- Rune II: new screen for health, level, experience and items.
+- Scrapnaut: new screen for health, hunger, oxygen and points to spend.
+- Shadow Warrior 3: new screen for health and ammunition.
+- Startup Panic: new screen for cash, trait and contract points and employee skills.
+- Evil West: new screen for experience, level and perk points.
+- Fast & Furious Spy Racers: Rise of SH1FT3R: new screen for coins and race totals.
+- Jet Kave Adventure: new screen for money, slingshot ammo and upgrade levels.
+- Knights of Braveland: new screen for fame, crystals, hero gear levels and starting bonuses.
+- Lucky Tower Ultimate: new screen for coins, Hubert's gold and house upgrades.
+- Monster Outbreak: new screen for coins and totals.
+- MOTHERGUNSHIP: new screen for coins, experience and stash boxes.
+- PIGFACE: new screen for money and parts.
+- SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated: new screen for shiny objects, golden spatulas, socks and health.
+- SpongeBob SquarePants: The Cosmic Shake: new screen for jelly, gold doubloons and maximum health.
+- Battle Princess Madelyn: new screen for coins, shards, upgrade levels and Fritzy's magic.
+- The Vagrant: new screen for gold, mana, health, magic and base attack.
+- Table Top Racing: World Tour: new screen for coins, experience, level and event results.
+- Yaga: new screen for kopeks, body parts, reputation and items.
+- Mail Mole: new screen for carrots, radishes and power cells.
+- Madballs in Babo: Invasion: new screen for lives, campaign score and statistics.
+- Steven Universe: Unleash the Light: new screen for light bits and character levels.
+- Expeditions: A MudRunner Game: new screen for money and statistics.
+- Zombie Driver HD: new screen for money, missions, weapon and car upgrades.
+- Neighbours back From Hell: new screen for the results of every episode.
+- Rescue 2013: Everyday Heroes: new screen for funds and crew skills.
 - Persona 5 Royal: add Personas to Joker's empty slots and register any Persona in the compendium. Skill, weapon, gun and accessory names now match the game.
 - Persona 4 Golden: edit the party's levels, stats and skills, Social Link ranks and the compendium, and add new Personas. Setting a level sets its experience too.
 - Persona 3 Reload: edit items, difficulty, Personas and their skills, party stats and the compendium. Episode Aigis saves open too. Ken and Koromaru are no longer swapped.
@@ -155,6 +240,22 @@
 - Super Mario Sunshine, Luigi's Mansion and The Wind Waker: collectibles that share a description are numbered, so every blue coin, money spot and decoration can be changed.
 - Noita: every spell in your wands and bag shows by name. Swap it for another, make it always cast or give it unlimited uses, and change what your flasks and pouches hold.
 - Rogue Legacy 2: new screen for gold, ore, aether, the Living Safe, the heir's class, weapon, talent, spell and traits, New Game Plus and the house rules.
+- RIDE 3: new screen for credits, experience and events won.
+- RIDE 4: new screen for credits and experience.
+- MotoGP 20: new screen for credits, reputation, development points and historic mode money.
+- Monster Energy Supercross - The Official Videogame 2: new screen for credits, prestige, reputation and experience.
+- Bus Simulator 18: new screen for money, experience, totals and employees.
+- A Hat in Time: new screen for Pons, badge points and badge slots.
+- Subsistence: new screen for the day, the time and the needs of your character.
+- Hot Wheels Unleashed: new screen for coins, gears and blind boxes.
+- Supraland Six Inches Under: new screen for coins, health, sword stats and jumps.
+- Rad Rodgers: new screen for ammo, extra lives, gems and level progress.
+- Moto Racer 4: new screen for bike upgrades, riders and challenge stars.
+- DC League of Super-Pets: The Adventures of Krypto and Ace: new screen for ability points, ability levels and pet adoption.
+- Police Force 2: new screen for score, shift and approval.
+- Car Mechanic Simulator 2015: new screen for money, experience and totals.
+- POSTAL Redux: new screen for health and ammo.
+- The Dark Occult: new screen for talismans, voodoo dolls and crow eyes.
 
 ## 0.9.15
 

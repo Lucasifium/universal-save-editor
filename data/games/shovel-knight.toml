@@ -1,0 +1,109 @@
+name = "Shovel Knight: Treasure Trove"
+tab = "Slots"
+accent = [60, 130, 220]
+kind = "INI / config"
+markers = ["/uPlayerMoney_1", "/uPlayerHealthUpgrade_1", "/sBattleGems"]
+subtitle = 'savedata.bin from AppData\Roaming\Yacht Club Games\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown. Close the game first.'
+tiles = [
+    ["Showdown gems", "/sBattleGems"],
+]
+
+[[sections]]
+title = "Save slot 1"
+rows = [
+    ["Name", "/m_rPlayerName_1"],
+    ["Gold", "/uPlayerMoney_1"],
+    ["Health upgrades", "/uPlayerHealthUpgrade_1"],
+    ["Magic upgrades", "/uPlayerMagicUpgrade_1"],
+    ["Deaths", "/uDeathCount_1"],
+]
+
+[[sections]]
+title = "Save slot 2"
+rows = [
+    ["Name", "/m_rPlayerName_2"],
+    ["Gold", "/uPlayerMoney_2"],
+    ["Health upgrades", "/uPlayerHealthUpgrade_2"],
+    ["Magic upgrades", "/uPlayerMagicUpgrade_2"],
+    ["Deaths", "/uDeathCount_2"],
+]
+
+[[sections]]
+title = "Save slot 3"
+rows = [
+    ["Name", "/m_rPlayerName_3"],
+    ["Gold", "/uPlayerMoney_3"],
+    ["Health upgrades", "/uPlayerHealthUpgrade_3"],
+    ["Magic upgrades", "/uPlayerMagicUpgrade_3"],
+    ["Deaths", "/uDeathCount_3"],
+]
+
+[[sections]]
+title = "Save slot 4"
+rows = [
+    ["Name", "/m_rPlayerName_4"],
+    ["Gold", "/uPlayerMoney_4"],
+    ["Health upgrades", "/uPlayerHealthUpgrade_4"],
+    ["Magic upgrades", "/uPlayerMagicUpgrade_4"],
+    ["Deaths", "/uDeathCount_4"],
+]
+
+[[sections]]
+title = "Save slot 5"
+rows = [
+    ["Name", "/m_rPlayerName_5"],
+    ["Gold", "/uPlayerMoney_5"],
+    ["Health upgrades", "/uPlayerHealthUpgrade_5"],
+    ["Magic upgrades", "/uPlayerMagicUpgrade_5"],
+    ["Deaths", "/uDeathCount_5"],
+]
+
+[[sections]]
+title = "Save slot 6"
+rows = [
+    ["Name", "/m_rPlayerName_6"],
+    ["Gold", "/uPlayerMoney_6"],
+    ["Health upgrades", "/uPlayerHealthUpgrade_6"],
+    ["Magic upgrades", "/uPlayerMagicUpgrade_6"],
+    ["Deaths", "/uDeathCount_6"],
+]
+
+[[sections]]
+title = "Save slot 7"
+rows = [
+    ["Name", "/m_rPlayerName_7"],
+    ["Gold", "/uPlayerMoney_7"],
+    ["Health upgrades", "/uPlayerHealthUpgrade_7"],
+    ["Magic upgrades", "/uPlayerMagicUpgrade_7"],
+    ["Deaths", "/uDeathCount_7"],
+]
+
+[[sections]]
+title = "Save slot 8"
+rows = [
+    ["Name", "/m_rPlayerName_8"],
+    ["Gold", "/uPlayerMoney_8"],
+    ["Health upgrades", "/uPlayerHealthUpgrade_8"],
+    ["Magic upgrades", "/uPlayerMagicUpgrade_8"],
+    ["Deaths", "/uDeathCount_8"],
+]
+
+[[sections]]
+title = "Save slot 9"
+rows = [
+    ["Name", "/m_rPlayerName_9"],
+    ["Gold", "/uPlayerMoney_9"],
+    ["Health upgrades", "/uPlayerHealthUpgrade_9"],
+    ["Magic upgrades", "/uPlayerMagicUpgrade_9"],
+    ["Deaths", "/uDeathCount_9"],
+]
+
+[[sections]]
+title = "Save slot 10"
+rows = [
+    ["Name", "/m_rPlayerName_10"],
+    ["Gold", "/uPlayerMoney_10"],
+    ["Health upgrades", "/uPlayerHealthUpgrade_10"],
+    ["Magic upgrades", "/uPlayerMagicUpgrade_10"],
+    ["Deaths", "/uDeathCount_10"],
+]
