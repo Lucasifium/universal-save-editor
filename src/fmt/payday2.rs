@@ -193,7 +193,7 @@ fn rebuild(skel: &Node, v: &Value) -> Result<Node, String> {
         (Node::Dict(old), Value::Object(m)) => Node::Dict(
             m.iter()
                 .map(|(k, x)| match old.iter().find(|(ok, _)| key_text(ok) == *k) {
-                    Some((ok, ov)) => Ok((ok.clone(), rebuild(ov, x)?)),
+                    Some((ok, ov)) => Ok((ok.clone(), rebuild(ov, x).map_err(|e| if matches!(ov, Node::Dict(_)) { format!("{k}/{e}") } else { format!("{k}: {e}") })?)),
                     None => Ok((Node::Str { s: k.clone(), enc: false }, infer(x))),
                 })
                 .collect::<Result<_, String>>()?,
@@ -208,7 +208,18 @@ fn rebuild(skel: &Node, v: &Value) -> Result<Node, String> {
             return Err(format!("\"{s}\" has a character this save can't hold (only Latin letters and signs)"));
         }
         (Node::Str { enc, .. }, Value::String(s)) => Node::Str { s: s.clone(), enc: *enc },
-        (Node::Float(_), Value::Number(n)) => Node::Float(n.as_f64().unwrap_or(0.0) as f32),
+        // Above 16,777,216 a 32-bit float can't hold every whole number.
+        (Node::Float(old), Value::Number(n)) => {
+            let f = n.as_f64().unwrap_or(0.0) as f32;
+            if !f.is_finite() {
+                return Err(format!("{n} is too large"));
+            }
+            let shown = number(&f.to_string());
+            if shown.as_f64() != n.as_f64() && f.to_bits() != old.to_bits() {
+                return Err(format!("the save can't hold {n} exactly, the closest it can hold is {shown}"));
+            }
+            Node::Float(f)
+        }
         (Node::Byte(_), Value::Number(_)) => Node::Byte(int_in(v, 0, 255, "This number")? as u8),
         (Node::Short(_), Value::Number(_)) => Node::Short(int_in(v, -32768, 32767, "This number")? as i16),
         (Node::Bool(_), Value::Bool(b)) => Node::Bool(*b),
@@ -406,6 +417,18 @@ mod tests {
     }
 
     #[test]
+    fn a_number_a_float_cannot_hold_is_refused_with_the_closest() {
+        let skel = Node::Dict(vec![(Node::Str { s: "stats".into(), enc: false }, Node::Dict(vec![(Node::Str { s: "cash".into(), enc: false }, Node::Float(16.0))]))]);
+        let with = |n: Value| rebuild(&skel, &serde_json::json!({"stats": {"cash": n}}));
+        for n in [serde_json::json!(16_777_216), serde_json::json!(0.1), serde_json::json!(-5)] {
+            assert!(with(n.clone()).is_ok(), "{n}");
+        }
+        let e = with(16_777_217.into()).unwrap_err();
+        assert!(e.starts_with("stats/cash: ") && e.contains("16777216"), "{e}");
+        assert!(with(serde_json::json!(1e300)).is_err());
+    }
+
+    #[test]
     fn a_number_too_big_for_its_place_is_refused() {
         let save = sample();
         let (plain, json) = open(&save).unwrap();
@@ -414,5 +437,11 @@ mod tests {
             v["version"] = n.into();
             assert_eq!(pack(&plain, v.to_string().as_bytes()).is_ok(), ok, "{n}");
         }
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
     }
 }

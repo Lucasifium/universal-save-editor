@@ -733,4 +733,10 @@ mod tests {
         assert_eq!(a.chunks(4).zip(b.chunks(4)).filter(|(x, y)| x != y).count(), 1, "one word changed");
         assert_eq!(back.view, doc.view, "nothing else moved");
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

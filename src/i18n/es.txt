@@ -2201,8 +2201,8 @@ w1.json (one file per world) from AppData\\LocalLow\\PattezGames\\How They Built
 0SGP.save from Documents\\Alawar\\WallWorld\\Saves. Dust and keys. Close the game first.
 = 0SGP.save de Documents\Alawar\WallWorld\Saves. Polvo y llaves. Cierra primero el juego.
 
-<name>.sav (one file per slot) from Documents\\Fort Zombie Saved Games. Survivor stats and health, supplies and generators. Close the game first.
-= <name>.sav (un archivo por ranura) de Documents\Fort Zombie Saved Games. Atributos y salud de los supervivientes, provisiones y generadores. Cierra primero el juego.
+<name>.sav (one file per slot) from Documents\\Fort Zombie Saved Games. Survivor stats and health, supplies and generators. Stats, health, food, fuel and medicine are in thousandths. Close the game first.
+= <name>.sav (un archivo por ranura) de Documents\Fort Zombie Saved Games. Atributos y salud de los supervivientes, provisiones y generadores. Los atributos, la salud, la comida, el combustible y las medicinas están en milésimas. Cierra primero el juego.
 
 Bank account
 = Cuenta bancaria
@@ -5097,11 +5097,9 @@ This character hasn't been played yet, so it has no inventory.
 = {0} espacios libres
 # data/games, indies 5
 
-<id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.
-= <id>.company.sav (un archivo por ranura) de AppData\Local\BusSimulator18\Saved\SaveGames. Dinero, experiencia, totales, empleados y autobuses. Cierra primero el juego.
+<id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, realistic driving and the trips of each bus. Close the game first.
+= <id>.company.sav (un archivo por ranura) de AppData\Local\BusSimulator18\Saved\SaveGames. Dinero, conducción realista y los viajes de cada autobús. Cierra primero el juego.
 
-Accidents
-= Accidentes
 
 Adoption experience
 = Experiencia de adopción
@@ -5163,8 +5161,6 @@ DustysMemories.sav from AppData\\Local\\Rad\\Saved\\SaveGames. Ammo, extra lives
 Events won
 = Eventos ganados
 
-Fare dodgers caught
-= Pasajeros sin billete descubiertos
 
 Finished
 = Terminado
@@ -5202,8 +5198,8 @@ Game screen: health and the ammo of every weapon
 Game screen: money, experience and totals
 = Pantalla del juego: dinero, experiencia y totales
 
-Game screen: money, experience, totals, employees and buses
-= Pantalla del juego: dinero, experiencia, totales, empleados y autobuses
+Game screen: money, realistic driving and the trips of each bus
+= Pantalla del juego: dinero, conducción realista y los viajes de cada autobús
 
 Game screen: score, shift and approval of every profile
 = Pantalla del juego: puntuación, turno y aprobación de cada perfil
@@ -5238,8 +5234,6 @@ Jobs completed
 Jumps in a row
 = Saltos seguidos
 
-Kilometers driven
-= Kilómetros recorridos
 
 Main abilities
 = Habilidades principales
@@ -5250,8 +5244,6 @@ Parts removed
 Parts repaired
 = Piezas reparadas
 
-Passengers
-= Pasajeros
 
 Pets waiting for a home
 = Mascotas que esperan un hogar
@@ -5298,14 +5290,10 @@ Quads
 Races completed
 = Carreras completadas
 
-Red lights jumped
-= Semáforos en rojo saltados
 
 Riders
 = Pilotos
 
-Routes driven
-= Rutas recorridas
 
 Secret areas
 = Zonas secretas
@@ -5316,8 +5304,6 @@ Shift
 SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps, abilities and totals. Close the game first.
 = SixInchesSave1.sav (un archivo por ranura) de AppData\Local\SupralandSIU\Saved\SaveGames. Monedas, salud, valores de la espada, saltos, habilidades y totales. Cierra primero el juego.
 
-Speeding tickets
-= Multas por exceso de velocidad
 
 Street bikes
 = Motos de carretera
@@ -6626,8 +6612,8 @@ Game screen: gold and the health and magic upgrades of the first ten save slots,
 Game screen: health, ammunition and the unlocked weapon types
 = Pantalla del juego: salud, munición y los tipos de arma desbloqueados
 
-Game screen: level, experience, gold, New Game+ and the levels of the gear and spells both heroes have on
-= Pantalla del juego: nivel, experiencia, oro, New Game+ y los niveles del equipo y los hechizos que llevan ambos héroes
+Game screen: level, experience, gold and the levels of the gear and spells both heroes have on
+= Pantalla del juego: nivel, experiencia, oro y los niveles del equipo y los hechizos que llevan ambos héroes
 
 Game screen: money for each player of the save
 = Pantalla del juego: dinero de cada jugador de la partida
@@ -6662,8 +6648,8 @@ Game screen: scraps, gold and artifacts in the stash, the day and the dungeon re
 Game screen: the day, the workbench level and the count of every item in the backpack and boxes
 = Pantalla del juego: el día, el nivel del banco de trabajo y la cantidad de cada objeto de la mochila y las cajas
 
-Game screen: the medals, and the level, experience, points, health and stamina of everyone in the camp
-= Pantalla del juego: las medallas, y el nivel, la experiencia, los puntos, la salud y el aguante de todos los del campamento
+Game screen: the medals, the level, experience, points, health and stamina of everyone in the camp, and the ammo, crafting parts and consumables in storage
+= Pantalla del juego: las medallas, y el nivel, la experiencia, los puntos, la salud y el aguante de todos los del campamento, además de la munición, las piezas y los consumibles del almacén
 
 Game screen: the world's difficulty settings and the first player's health and inventory
 = Pantalla del juego: los ajustes de dificultad del mundo y la salud y el inventario del primer jugador
@@ -6875,8 +6861,8 @@ Save.xml from AppData\\LocalLow\\Weappy\\This Is The Police 2. The last finished
 Save.xml from AppData\\LocalLow\\Weappy\\This Is The Police. The last finished day, which is the one Continue loads: money, salary, staff limit, the standing with City Hall and the mafia, and every officer and detective. Close the game first.
 = Save.xml de AppData\LocalLow\Weappy\This Is The Police. Se edita el último día terminado, el que carga Continuar. Dinero, sueldo, límite de personal, relación con el ayuntamiento y la mafia, y todos los agentes y detectives. Cierra primero el juego.
 
-Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. Level, experience, talent and attribute points, health and stamina of the party and the people in your camp, and the medals kept between runs. Close the game first.
-= Save1.json (un archivo por ranura) de AppData\LocalLow\SilentDreams\DeadAge2. Las medallas, y el nivel, la experiencia, los puntos, la salud y el aguante de todos los del campamento. Cierra primero el juego.
+Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. Level, experience, talent and attribute points, health and stamina of the party and the people in your camp, the ammo, crafting parts and consumables in storage, and the medals kept between runs. Close the game first.
+= Save1.json (un archivo por ranura) de AppData\LocalLow\SilentDreams\DeadAge2. Las medallas, y el nivel, la experiencia, los puntos, la salud y el aguante de todos los del campamento, además de la munición, las piezas y los consumibles del almacén. Cierra primero el juego.
 
 SaveGame_0_0.sav (the host's save) from AppData\\Local\\Helden\\Saved\\SaveGames. The scraps, gold and artifacts in the stash, the day and the dungeon record. Close the game first.
 = SaveGame_0_0.sav (la partida del anfitrión) de AppData\Local\Helden\Saved\SaveGames. Chatarras, oro y artefactos del alijo, el día y el historial de mazmorras. Cierra primero el juego.
@@ -7022,8 +7008,8 @@ save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The 
 save0.sav (one file per slot) from AppData\\LocalLow\\BOMBSERVICE\\Minoria\\saves. Money, level, experience, maximum health and the attack and defense figures. Items are kept as numbers and stay in the Tree. Close the game first.
 = save0.sav (un archivo por ranura) de AppData\LocalLow\BOMBSERVICE\Minoria\saves. Dinero, nivel, experiencia, salud máxima y los valores de ataque y defensa. Los objetos se guardan como números y se quedan en el Árbol. Cierra primero el juego.
 
-save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experience, gold, New Game+ and the levels of the gear and spells both heroes have on. Close the game first.
-= save_file1.dat (un archivo por ranura) de Documents\Cat Quest II. Nivel, experiencia, oro, New Game+ y los niveles del equipo y los hechizos que llevan ambos héroes. Cierra primero el juego.
+save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experience, gold and the levels of the gear and spells both heroes have on. Close the game first.
+= save_file1.dat (un archivo por ranura) de Documents\Cat Quest II. Nivel, experiencia, oro y los niveles del equipo y los hechizos que llevan ambos héroes. Cierra primero el juego.
 
 savedata.bin from AppData\\Roaming\\Yacht Club Games\\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown. Close the game first.
 = savedata.bin de AppData\Roaming\Yacht Club Games\Shovel Knight. Oro y las mejoras de salud y magia de las diez primeras ranuras, y las gemas de Showdown. Cierra primero el juego.
@@ -17673,9 +17659,6 @@ Replicanti galaxies
 
 Reputation
 = Reputación
-
-Reputation (x10)
-= Reputación (x10)
 
 Reputation points
 = Puntos de reputación
@@ -51994,6 +51977,8 @@ Medium young fish
 
 Large young fish
 = Pececillos grandes
+Realistic driving
+= Conducción realista
 
 Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone.
 = Sube cada material que tengas a un montón completo: 250 de Ridge-Wood, 100 de Wire y Sparker, 50 de Chillwater, Metalburn y Metal Vessel, 25 de cada raíz (Root) y de Processed Metal Block, y 5 de corazones (Heart) y lentes (Lens) de máquina, huesos (Bone) y pieles (Skin) de animal. No cambia Blaze, Echo Shell, la munición, las cajas de tesoro, los artículos de comercio ni los coleccionables.

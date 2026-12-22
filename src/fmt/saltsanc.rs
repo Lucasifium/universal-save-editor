@@ -171,4 +171,10 @@ mod tests {
         d[at..at + 4].copy_from_slice(&550i32.to_le_bytes());
         assert!(!looks(&d));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

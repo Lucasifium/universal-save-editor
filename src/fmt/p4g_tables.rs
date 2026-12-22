@@ -826,7 +826,6 @@ pub const ITEMS: &[(u16, &str, &str)] = &[
     (1511, "Materials", "Sacrifice Orb"),
     (1512, "Materials", "Oppression Shard"),
     (1513, "Materials", "Service Myrrh"),
-    (1513, "Materials", "Service Myrrh"),
     (1515, "Materials", "Heavy Chains"),
     (1516, "Materials", "Strength Claw"),
     (1517, "Materials", "Golden Chains"),

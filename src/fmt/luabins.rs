@@ -536,4 +536,12 @@ pub mod tests {
             assert_eq!(again.1, state);
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("hades2_state", &hades2_state(), 30);
+        crate::edit_fuzz::edits_hold("hades2_sample", &hades2_sample(), 30);
+        crate::edit_fuzz::edits_hold("small_hades", &small_hades(), 30);
+    }
 }

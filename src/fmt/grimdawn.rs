@@ -979,4 +979,10 @@ pub(crate) mod tests {
         assert_eq!(record_name(r"Records\Skills\Storm\IceShard.dbr"), "Storm: Ice shard");
         assert_eq!(record_name("x.dbr"), "X");
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

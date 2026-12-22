@@ -226,4 +226,10 @@ mod tests {
         let (a, b) = (split(&d).unwrap(), split(&out).unwrap());
         assert_eq!(a.db[a.sizes[0]..], b.db[b.sizes[0]..]);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("made", &made(1000), 30);
+    }
 }

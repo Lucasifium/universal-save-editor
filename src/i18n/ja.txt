@@ -2201,8 +2201,8 @@ w1.json (one file per world) from AppData\\LocalLow\\PattezGames\\How They Built
 0SGP.save from Documents\\Alawar\\WallWorld\\Saves. Dust and keys. Close the game first.
 = Documents\Alawar\WallWorld\Saves の 0SGP.save。ダストと鍵。先にゲームを終了してください。
 
-<name>.sav (one file per slot) from Documents\\Fort Zombie Saved Games. Survivor stats and health, supplies and generators. Close the game first.
-= Documents\Fort Zombie Saved Games の <name>.sav（スロットごとに1ファイル）。生存者の能力値と体力、備蓄品、発電機。先にゲームを終了してください。
+<name>.sav (one file per slot) from Documents\\Fort Zombie Saved Games. Survivor stats and health, supplies and generators. Stats, health, food, fuel and medicine are in thousandths. Close the game first.
+= Documents\Fort Zombie Saved Games の <name>.sav（スロットごとに1ファイル）。生存者の能力値と体力、備蓄品、発電機。能力値、体力、食料、燃料、薬は1000分の1単位です。先にゲームを終了してください。
 
 Bank account
 = 銀行口座
@@ -5097,11 +5097,9 @@ This character hasn't been played yet, so it has no inventory.
 = 空きスロット：{0}
 # data/games, indies 5
 
-<id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.
-= AppData\Local\BusSimulator18\Saved\SaveGames の <id>.company.sav（スロットごとに1ファイル）。お金、経験値、合計、従業員、バス。先にゲームを終了してください。
+<id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, realistic driving and the trips of each bus. Close the game first.
+= AppData\Local\BusSimulator18\Saved\SaveGames の <id>.company.sav（スロットごとに1ファイル）。お金、リアルな運転、各バスの運行回数。先にゲームを終了してください。
 
-Accidents
-= 事故
 
 Adoption experience
 = 里親探し経験値
@@ -5163,8 +5161,6 @@ DustysMemories.sav from AppData\\Local\\Rad\\Saved\\SaveGames. Ammo, extra lives
 Events won
 = 勝利イベント数
 
-Fare dodgers caught
-= 見つけた無賃乗車
 
 Finished
 = クリア済み
@@ -5202,8 +5198,8 @@ Game screen: health and the ammo of every weapon
 Game screen: money, experience and totals
 = ゲーム画面：お金、経験値、合計
 
-Game screen: money, experience, totals, employees and buses
-= ゲーム画面：お金、経験値、合計、従業員、バス
+Game screen: money, realistic driving and the trips of each bus
+= ゲーム画面：お金、リアルな運転、各バスの運行回数
 
 Game screen: score, shift and approval of every profile
 = ゲーム画面：各プロフィールのスコア、シフト、支持率
@@ -5238,8 +5234,6 @@ Jobs completed
 Jumps in a row
 = 連続ジャンプ回数
 
-Kilometers driven
-= 走行キロ数
 
 Main abilities
 = メインアビリティ
@@ -5250,8 +5244,6 @@ Parts removed
 Parts repaired
 = 修理した部品
 
-Passengers
-= 乗客
 
 Pets waiting for a home
 = 里親を待つペット
@@ -5298,14 +5290,10 @@ Quads
 Races completed
 = 完走したレース
 
-Red lights jumped
-= 信号無視
 
 Riders
 = ライダー
 
-Routes driven
-= 運転した路線
 
 Secret areas
 = 隠しエリア
@@ -5316,8 +5304,6 @@ Shift
 SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps, abilities and totals. Close the game first.
 = AppData\Local\SupralandSIU\Saved\SaveGames の SixInchesSave1.sav（スロットごとに1ファイル）。コイン、体力、剣の性能、ジャンプ、能力、合計。先にゲームを終了してください。
 
-Speeding tickets
-= スピード違反
 
 Street bikes
 = ロードバイク
@@ -6626,8 +6612,8 @@ Game screen: gold and the health and magic upgrades of the first ten save slots,
 Game screen: health, ammunition and the unlocked weapon types
 = ゲーム画面：体力、弾薬、解放済みの武器種
 
-Game screen: level, experience, gold, New Game+ and the levels of the gear and spells both heroes have on
-= ゲーム画面：レベル、経験値、ゴールド、New Game+、2人の主人公が装備中の装備と魔法のレベル
+Game screen: level, experience, gold and the levels of the gear and spells both heroes have on
+= ゲーム画面：レベル、経験値、ゴールド、2人の主人公が装備中の装備と魔法のレベル
 
 Game screen: money for each player of the save
 = ゲーム画面：セーブ内の各プレイヤーの所持金
@@ -6662,8 +6648,8 @@ Game screen: scraps, gold and artifacts in the stash, the day and the dungeon re
 Game screen: the day, the workbench level and the count of every item in the backpack and boxes
 = ゲーム画面：日数、作業台のレベル、バックパックと箱にある全アイテムの数
 
-Game screen: the medals, and the level, experience, points, health and stamina of everyone in the camp
-= ゲーム画面：メダルと、キャンプ全員のレベル・経験値・ポイント・体力・スタミナ
+Game screen: the medals, the level, experience, points, health and stamina of everyone in the camp, and the ammo, crafting parts and consumables in storage
+= ゲーム画面：メダルと、キャンプ全員のレベル・経験値・ポイント・体力・スタミナ、倉庫の弾薬・部品・消耗品
 
 Game screen: the world's difficulty settings and the first player's health and inventory
 = ゲーム画面：ワールドの難易度設定と、1人目のプレイヤーの体力と持ち物
@@ -6875,8 +6861,8 @@ Save.xml from AppData\\LocalLow\\Weappy\\This Is The Police 2. The last finished
 Save.xml from AppData\\LocalLow\\Weappy\\This Is The Police. The last finished day, which is the one Continue loads: money, salary, staff limit, the standing with City Hall and the mafia, and every officer and detective. Close the game first.
 = AppData\LocalLow\Weappy\This Is The Police の Save.xml。対象は最後に終えた日で、「コンティニュー」で読み込まれます。所持金、給与、人員の上限、市役所とマフィアとの関係、すべての警官と刑事。先にゲームを終了してください。
 
-Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. Level, experience, talent and attribute points, health and stamina of the party and the people in your camp, and the medals kept between runs. Close the game first.
-= AppData\LocalLow\SilentDreams\DeadAge2 の Save1.json（スロットごとに1ファイル）。メダルと、キャンプ全員のレベル・経験値・ポイント・体力・スタミナ。先にゲームを終了してください。
+Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. Level, experience, talent and attribute points, health and stamina of the party and the people in your camp, the ammo, crafting parts and consumables in storage, and the medals kept between runs. Close the game first.
+= AppData\LocalLow\SilentDreams\DeadAge2 の Save1.json（スロットごとに1ファイル）。メダルと、キャンプ全員のレベル・経験値・ポイント・体力・スタミナ、倉庫の弾薬・部品・消耗品。先にゲームを終了してください。
 
 SaveGame_0_0.sav (the host's save) from AppData\\Local\\Helden\\Saved\\SaveGames. The scraps, gold and artifacts in the stash, the day and the dungeon record. Close the game first.
 = AppData\Local\Helden\Saved\SaveGames の SaveGame_0_0.sav（ホストのセーブ）。保管中のスクラップ・ゴールド・アーティファクト、日数、ダンジョンの戦績。先にゲームを終了してください。
@@ -7022,8 +7008,8 @@ save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The 
 save0.sav (one file per slot) from AppData\\LocalLow\\BOMBSERVICE\\Minoria\\saves. Money, level, experience, maximum health and the attack and defense figures. Items are kept as numbers and stay in the Tree. Close the game first.
 = AppData\LocalLow\BOMBSERVICE\Minoria\saves の save0.sav（スロットごとに1ファイル）。所持金、レベル、経験値、最大体力、攻撃と防御の値。アイテムは番号で保存されているため、「ツリー」に残ります。先にゲームを終了してください。
 
-save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experience, gold, New Game+ and the levels of the gear and spells both heroes have on. Close the game first.
-= Documents\Cat Quest II の save_file1.dat（スロットごとに1ファイル）。レベル、経験値、ゴールド、New Game+、2人の主人公が装備中の装備と魔法のレベル。先にゲームを終了してください。
+save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experience, gold and the levels of the gear and spells both heroes have on. Close the game first.
+= Documents\Cat Quest II の save_file1.dat（スロットごとに1ファイル）。レベル、経験値、ゴールド、2人の主人公が装備中の装備と魔法のレベル。先にゲームを終了してください。
 
 savedata.bin from AppData\\Roaming\\Yacht Club Games\\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown. Close the game first.
 = AppData\Roaming\Yacht Club Games\Shovel Knight の savedata.bin。最初の10個のセーブスロットのゴールドと体力・魔法の強化、Showdown のジェム。先にゲームを終了してください。
@@ -17661,9 +17647,6 @@ Replicanti galaxies
 
 Reputation
 = 評判
-
-Reputation (x10)
-= 評判 (x10)
 
 Reputation points
 = 評判ポイント
@@ -51983,6 +51966,8 @@ Medium young fish
 
 Large young fish
 = 稚魚（大）
+Realistic driving
+= リアルな運転
 
 Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone.
 = 持っている素材をそれぞれ1スタックの上限まで増やします。Ridge-Woodは250、WireとSparkerは100、Chillwater、Metalburn、Metal Vesselは50、各種の根（Root）とProcessed Metal Blockは25、機械のハート（Heart）とレンズ（Lens）、動物の骨（Bone）と皮（Skin）は5です。Blaze、Echo Shell、弾薬、宝箱、交易品、収集品は変更しません。

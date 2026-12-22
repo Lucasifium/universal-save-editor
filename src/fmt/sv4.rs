@@ -158,4 +158,10 @@ mod tests {
         println!("{}", doc.view);
         assert_eq!(close(&pk, &doc.to_bytes().unwrap()).unwrap(), f);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("park", &park(), 30);
+    }
 }

@@ -247,8 +247,10 @@ impl Backend for RaftBackend {
         self.place(leaf).map(|_| names().clone())
     }
 
-    fn reshapes(&self, leaf: usize) -> bool {
-        leaf >= self.inner.leaves.len()
+    /// Any edit: what a box holds and which recipes are known decide what is on offer, and
+    /// `agrees` compares everything else.
+    fn reshapes(&self, _leaf: usize) -> bool {
+        true
     }
 
     /// Everything as edited, with the added items at the end of their boxes and the new recipes at
@@ -339,6 +341,17 @@ mod tests {
         assert_eq!(out.view["ResearchTableWorld"]["LearnedItems"], json!([32, id]));
     }
 
+    /// The slot an item left is on offer once the file is read back, and the one it took isn't.
+    #[test]
+    fn an_item_moved_to_another_slot_is_kept() {
+        let mut t = super::super::parse(&world(14)).unwrap();
+        t.set("/Behaviours/0/Slots/0/SlotIndex", json!(4)).unwrap();
+        let mut out = super::super::parse(&t.to_bytes().unwrap()).unwrap();
+        assert!(out.view != t.view && t.agrees_with(&out));
+        out.set_plain("/Behaviours/0/Slots/0/ItemAmount", json!(6));
+        assert!(!t.agrees_with(&out));
+    }
+
     #[test]
     fn boxes_that_share_their_slots_are_left_alone() {
         let t = super::super::parse(&world(13)).unwrap();
@@ -378,5 +391,11 @@ mod tests {
                 std::fs::write(std::path::Path::new(&o).join(f.file_name()), out).unwrap();
             }
         }
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("world", &world(2), 30);
     }
 }

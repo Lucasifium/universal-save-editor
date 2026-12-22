@@ -828,6 +828,9 @@ fn directory(p: &[u8], frames: &[(usize, usize)]) -> Option<Vec<(Option<usize>, 
 /// Moves blocks of the first frame to the end of its data with new contents (block numbers,
 /// the old bytes and every other chunk stay as they are), then fixes the sizes that change.
 fn replace_blocks(p: &[u8], new: &[(usize, Vec<u8>)]) -> Option<Vec<u8>> {
+    // Values edited in the same save leave old checksums behind, so refresh those first: the
+    // comparison at the end covers them.
+    let p = &unpack_2(&pack_2(p).ok()?)?;
     let r = regions(p)?;
     let dir = directory(p, &r)?;
     let (fb, fc) = r[0];
@@ -1403,6 +1406,51 @@ mod tests {
         assert!(doc.set("/Supplies/Snake Oil", serde_json::json!(100)).is_err());
     }
 
+    /// A save of two chunks, each one frame with a single block of 16 bytes.
+    fn rdr2_two_chunks() -> Vec<u8> {
+        fn part(tag: &[u8], body: &[u8]) -> Vec<u8> {
+            let mut v = tag.to_vec();
+            v.extend_from_slice(&(body.len() as u32 + 8).to_be_bytes());
+            v.extend_from_slice(body);
+            v
+        }
+        let mut d = vec![0u8; HEAD_2];
+        d[..4].copy_from_slice(&4u32.to_be_bytes());
+        d.extend_from_slice(b"RSAV");
+        for v in [3u32, 48, 96, 1, 0, 0, 176, 96, 0, 0, 0] {
+            d.extend_from_slice(&v.to_le_bytes());
+        }
+        for (open, close) in [(b"CODE", b"ENDC"), (b"S000", b"ENDS")] {
+            d.extend_from_slice(open);
+            d.extend_from_slice(&[0; 12]);
+            d.extend(part(b"PSIN", &[7; 16]));
+            let map: Vec<u8> = [0u32, 1 << 16, 12, 8, 0, 16].iter().flat_map(|v| v.to_be_bytes()).collect();
+            d.extend(part(b"PMAP", &map));
+            d.extend(part(b"PSCH", &[0; 4]));
+            d.extend(part(b"PSIG", &[]));
+            let check: Vec<u8> = [96u32, 0, 0].iter().flat_map(|v| v.to_be_bytes()).collect();
+            d.extend_from_slice(b"CHKS\0\0\0\x14");
+            d.extend(check);
+            d.extend_from_slice(close);
+            d.extend_from_slice(&[0; 12]);
+        }
+        unpack_2(&pack_2(&d).unwrap()).unwrap()
+    }
+
+    /// A value edited in another chunk doesn't stop the first one from growing.
+    #[test]
+    fn rdr2_grows_after_an_edit_elsewhere() {
+        let mut p = rdr2_two_chunks();
+        let grown = replace_blocks(&p, &[(1, vec![9; 32])]).unwrap();
+        let other = p.len() - 100;
+        assert_eq!(p[other], 7);
+        p[other] = 8;
+        let both = replace_blocks(&p, &[(1, vec![9; 32])]).unwrap();
+        assert_eq!(both.len(), grown.len());
+        assert_eq!(both[both.len() - 100], 8);
+        assert!(checks_ok(&both));
+    }
+
     #[test]
     fn rdr2_checksum_matches_known_value() {
         // The frame check is plain Jenkins one-at-a-time over signed bytes with Rockstar's seed.
@@ -1464,6 +1512,8 @@ mod tests {
         if let Some(a) = &animal {
             doc.set(&format!("/Compendium/Animals/{a}/Studied"), json!(true)).unwrap();
         }
+        // A value kept in another part of the save than the satchel.
+        doc.set("/Arthur/Health core", json!(37.5)).unwrap();
         let adds: Vec<String> = view.pointer("/Add to satchel").and_then(Value::as_object).map(|o| o.keys().cloned().collect()).unwrap_or_default();
         let pick: Vec<&String> = adds.iter().filter(|k| ["Herb Yarrow", "Arrow Fire", "Medicine", "Coffee", "Gold Bar"].contains(&k.as_str())).collect();
         for k in &pick {
@@ -1495,6 +1545,9 @@ mod tests {
             assert!(again.view.pointer(&format!("/Add to satchel/{k}")).is_none(), "{name}: {k} no longer offered");
         }
         // Everything else reads the same.
+        assert_eq!(again.view.pointer("/Arthur/Health core"), Some(&json!(37.5)), "{name}");
+        let mut view = view;
+        view["Arthur"]["Health core"] = json!(37.5);
         for p in ["/Arthur", "/Camp", "/Statistics", "/World", "/Horses", "/Weapons", "/Compendium/Plants", "/Bounties"] {
             assert_eq!(again.view.pointer(p), view.pointer(p), "{name} {p}");
         }

@@ -194,4 +194,10 @@ mod tests {
         assert_eq!(v2["Cookie Clicker"]["buildings"]["Farm"]["bought"], v["Cookie Clicker"]["buildings"]["Farm"]["bought"]);
         assert_eq!(v2["Cookie Clicker"]["cookiesEarned"], v["Cookie Clicker"]["cookiesEarned"]);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

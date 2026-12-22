@@ -559,6 +559,10 @@ impl Backend for NbtBackend {
         matches!(self.leaves[leaf], Leaf::Item(_) | Leaf::Count(_, false) | Leaf::Damage(_, false) | Leaf::Enchantments(_) | Leaf::Place(_))
     }
 
+    fn sums_up(&self) -> bool {
+        true
+    }
+
     fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
         // The file read back must show exactly what the changed tags show.
         Some(self.changed(view, changes).is_ok_and(|n| tree(n).0 == *other))
@@ -1373,5 +1377,12 @@ pub(crate) mod tests {
             assert_eq!(again.view.pointer("/Data/Pos/1").unwrap().as_f64(), Some(80.0));
             assert_eq!(again.view.pointer("/Data/Inv/2").unwrap(), 7);
         }
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(false, false), 30);
+        crate::edit_fuzz::edits_hold("player", &player(3463), 30);
     }
 }

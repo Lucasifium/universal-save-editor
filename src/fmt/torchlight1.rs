@@ -302,4 +302,10 @@ pub(crate) mod tests {
     fn real_saves() {
         crate::fmt::grimdawn::tests::research("SAVE_EDITOR_TL1", |n| n.to_lowercase().ends_with(".svt"), "Torchlight character", &["/Progress/Gold", "/Stats/Strength", "/Health and mana/Mana", "/Points/Skill points"]);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

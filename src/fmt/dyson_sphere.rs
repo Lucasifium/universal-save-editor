@@ -400,4 +400,10 @@ pub mod tests {
         let edits: Vec<(&str, Value)> = edits.iter().map(|(p, v)| (p.as_str(), v.clone())).collect();
         std::fs::write(std::env::var("DYSON_OUT").expect("DYSON_OUT"), edited(&d, &edits)).unwrap();
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }
