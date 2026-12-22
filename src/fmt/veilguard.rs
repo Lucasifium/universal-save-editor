@@ -605,4 +605,10 @@ pub(crate) mod tests {
         assert!(parse(&d).is_err(), "a wrong checksum is refused");
         assert!(!looks(b"<!--DASC not a save at all, just some text that is long enough to pass the length check"));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

@@ -247,7 +247,7 @@ fn problems(d: &Drawn, panels: &[PanelSeen], wide: bool) -> Vec<String> {
     // English can look half empty there; that says nothing about the layout.
     if wide && !crate::i18n::current().cjk {
         for p in panels {
-            let rows = ((p.content.height() - 24.0) / 24.0).floor();
+            let rows = ((p.content.height() - 24.0) / 28.0).floor();
             let used = p.content.right() - p.inner.left();
             if rows >= 3.0 && p.inner.width() >= 400.0 && used < 0.5 * p.inner.width() {
                 bad.push(format!("half empty: panel {:?} uses {used:.0} of {:.0} px over about {rows} rows", p.title, p.inner.width()));

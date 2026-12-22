@@ -121,4 +121,10 @@ mod tests {
         assert!(used(&out, 3));
         assert_eq!(u16::from_le_bytes([out[0x28], out[0x29]]), words(&out, 0, 0x50, 0x28));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

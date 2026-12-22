@@ -330,6 +330,13 @@ mod tests {
         assert_eq!(doc.view_and_editable().0.pointer("/Health and Force/Stims carried").cloned(), Some(Value::from(12)));
         assert_eq!(doc.view_and_editable().0.pointer("/Progress/Deaths").cloned(), Some(Value::from(49)));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("inner", &inner(), 30);
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }
 
 #[cfg(test)]

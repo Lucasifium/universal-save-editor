@@ -327,4 +327,10 @@ mod tests {
         }
         println!("{} saves, the last {}", found.len(), parse(&std::fs::read(found.last().unwrap()).unwrap()).unwrap().view);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("small", &small(), 30);
+    }
 }

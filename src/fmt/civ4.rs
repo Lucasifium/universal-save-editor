@@ -638,5 +638,11 @@ mod tests {
         buf.extend(MAGIC);
         assert_eq!(rollup(&d, &l, &z).unwrap(), hex(&md5::Md5::digest(&buf)));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("made", &made(100), 30);
+    }
 }
 

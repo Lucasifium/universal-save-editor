@@ -46,7 +46,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         let n = format!("Officer {:03}", i + 1);
         for (k, (stat, hi)) in [("Health", 999), ("Musou", 999), ("Attack", 999), ("Defense", 999), ("Speed", 200)].into_iter().enumerate() {
-            b.ranged(&["Officers", &n, stat], at + 2 * k, Kind::U16, 0, hi);
+            // An officer with no health is one not in the save, so Health stops at 1.
+            b.ranged(&["Officers", &n, stat], at + 2 * k, Kind::U16, i64::from(k == 0), hi);
         }
     }
     for i in 0..ORB_COUNT {
@@ -96,10 +97,17 @@ mod tests {
         doc.set("/Officers/Officer 001/Attack", 999.into()).unwrap();
         doc.set("/Weapon attribute orbs/Orb 04", 99.into()).unwrap();
         doc.set("/Crafting materials/Material 051", 99.into()).unwrap();
+        assert!(doc.set("/Officers/Officer 001/Health", 0.into()).is_err());
         assert!(doc.set("/Weapon attribute orbs/Orb 04", 100.into()).is_err());
         let out = doc.to_bytes().unwrap();
         assert_eq!(out[ORBS + 3], 99);
         assert_eq!(out[MATERIALS[3].0 + 2], 99);
         assert!(looks(&out));
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("blank", &blank(), 30);
     }
 }

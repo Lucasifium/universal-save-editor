@@ -839,4 +839,11 @@ mod tests {
         assert!(n > 0);
     }
 
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+        crate::edit_fuzz::edits_hold("sample_fw", &sample_fw(), 30);
+    }
 }

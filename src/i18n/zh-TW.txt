@@ -2201,8 +2201,8 @@ w1.json (one file per world) from AppData\\LocalLow\\PattezGames\\How They Built
 0SGP.save from Documents\\Alawar\\WallWorld\\Saves. Dust and keys. Close the game first.
 = Documents\Alawar\WallWorld\Saves 中的 0SGP.save。塵埃和鑰匙。請先關閉遊戲。
 
-<name>.sav (one file per slot) from Documents\\Fort Zombie Saved Games. Survivor stats and health, supplies and generators. Close the game first.
-= Documents\Fort Zombie Saved Games 中的 <name>.sav（每個存檔位一個檔案）。倖存者的屬性和生命、儲備物資和發電機。請先關閉遊戲。
+<name>.sav (one file per slot) from Documents\\Fort Zombie Saved Games. Survivor stats and health, supplies and generators. Stats, health, food, fuel and medicine are in thousandths. Close the game first.
+= Documents\Fort Zombie Saved Games 中的 <name>.sav（每個存檔位一個檔案）。倖存者的屬性和生命、儲備物資和發電機。屬性、生命值、食物、燃料和藥品以千分之一為單位。請先關閉遊戲。
 
 Bank account
 = 銀行帳戶
@@ -4789,11 +4789,9 @@ This character hasn't been played yet, so it has no inventory.
 = {0} 個空位
 # data/games, indies 5
 
-<id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.
-= AppData\Local\BusSimulator18\Saved\SaveGames 中的 <id>.company.sav（每個存檔位一個檔案）。資金、經驗、統計、員工和巴士。請先關閉遊戲。
+<id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, realistic driving and the trips of each bus. Close the game first.
+= AppData\Local\BusSimulator18\Saved\SaveGames 中的 <id>.company.sav（每個存檔位一個檔案）。資金、擬真駕駛和每輛巴士的出車次數。請先關閉遊戲。
 
-Accidents
-= 事故
 
 Adoption experience
 = 領養經驗
@@ -4855,8 +4853,6 @@ DustysMemories.sav from AppData\\Local\\Rad\\Saved\\SaveGames. Ammo, extra lives
 Events won
 = 獲勝賽事
 
-Fare dodgers caught
-= 抓到的逃票者
 
 Finished
 = 已完成
@@ -4894,8 +4890,8 @@ Game screen: health and the ammo of every weapon
 Game screen: money, experience and totals
 = 遊戲畫面：資金、經驗和統計
 
-Game screen: money, experience, totals, employees and buses
-= 遊戲畫面：資金、經驗、統計、員工和巴士
+Game screen: money, realistic driving and the trips of each bus
+= 遊戲畫面：資金、擬真駕駛和每輛巴士的出車次數
 
 Game screen: score, shift and approval of every profile
 = 遊戲畫面：每個檔案的分數、班次和支持度
@@ -4930,8 +4926,6 @@ Jobs completed
 Jumps in a row
 = 連續跳躍次數
 
-Kilometers driven
-= 行駛公里數
 
 Main abilities
 = 主要能力
@@ -4942,8 +4936,6 @@ Parts removed
 Parts repaired
 = 修好的零件
 
-Passengers
-= 乘客
 
 Pets waiting for a home
 = 等待領養的寵物
@@ -4990,14 +4982,10 @@ Quads
 Races completed
 = 完成的比賽
 
-Red lights jumped
-= 闖紅燈次數
 
 Riders
 = 車手
 
-Routes driven
-= 駕駛的路線
 
 Secret areas
 = 祕密區域
@@ -5008,8 +4996,6 @@ Shift
 SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps, abilities and totals. Close the game first.
 = AppData\Local\SupralandSIU\Saved\SaveGames 中的 SixInchesSave1.sav（每個存檔位一個檔案）。金幣、生命值、劍屬性、跳躍、能力和統計。請先關閉遊戲。
 
-Speeding tickets
-= 超速罰單
 
 Street bikes
 = 公路機車
@@ -6321,8 +6307,8 @@ Game screen: gold and the health and magic upgrades of the first ten save slots,
 Game screen: health, ammunition and the unlocked weapon types
 = 遊戲畫面：生命值、彈藥和已解鎖的武器類型
 
-Game screen: level, experience, gold, New Game+ and the levels of the gear and spells both heroes have on
-= 遊戲畫面：等級、經驗、金幣、New Game+，以及兩位主角所裝備的裝備和法術的等級
+Game screen: level, experience, gold and the levels of the gear and spells both heroes have on
+= 遊戲畫面：等級、經驗、金幣，以及兩位主角所裝備的裝備和法術的等級
 
 Game screen: money for each player of the save
 = 遊戲畫面：存檔中每位玩家的金錢
@@ -6357,8 +6343,8 @@ Game screen: scraps, gold and artifacts in the stash, the day and the dungeon re
 Game screen: the day, the workbench level and the count of every item in the backpack and boxes
 = 遊戲畫面：天數、工作台等級，以及背包和箱子中每件物品的數量
 
-Game screen: the medals, and the level, experience, points, health and stamina of everyone in the camp
-= 遊戲畫面：獎章，以及營地中每個人的等級、經驗、點數、生命值和耐力
+Game screen: the medals, the level, experience, points, health and stamina of everyone in the camp, and the ammo, crafting parts and consumables in storage
+= 遊戲畫面：獎章，以及營地中每個人的等級、經驗、點數、生命值和耐力，以及倉庫中的彈藥、零件和消耗品
 
 Game screen: the world's difficulty settings and the first player's health and inventory
 = 遊戲畫面：世界的難度設定，以及第一位玩家的生命值和物品欄
@@ -6570,8 +6556,8 @@ Save.xml from AppData\\LocalLow\\Weappy\\This Is The Police 2. The last finished
 Save.xml from AppData\\LocalLow\\Weappy\\This Is The Police. The last finished day, which is the one Continue loads: money, salary, staff limit, the standing with City Hall and the mafia, and every officer and detective. Close the game first.
 = AppData\LocalLow\Weappy\This Is The Police 中的 Save.xml。編輯的是最後完成的一天，也就是「繼續」所載入的那一天。金錢、薪水、人員上限、與市政廳和黑手黨的關係，以及每位警員和偵探。請先關閉遊戲。
 
-Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. Level, experience, talent and attribute points, health and stamina of the party and the people in your camp, and the medals kept between runs. Close the game first.
-= AppData\LocalLow\SilentDreams\DeadAge2 中的 Save1.json（每個存檔位一個檔案）。獎章，以及營地中每個人的等級、經驗、點數、生命值和耐力。請先關閉遊戲。
+Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. Level, experience, talent and attribute points, health and stamina of the party and the people in your camp, the ammo, crafting parts and consumables in storage, and the medals kept between runs. Close the game first.
+= AppData\LocalLow\SilentDreams\DeadAge2 中的 Save1.json（每個存檔位一個檔案）。獎章，以及營地中每個人的等級、經驗、點數、生命值和耐力，以及倉庫中的彈藥、零件和消耗品。請先關閉遊戲。
 
 SaveGame_0_0.sav (the host's save) from AppData\\Local\\Helden\\Saved\\SaveGames. The scraps, gold and artifacts in the stash, the day and the dungeon record. Close the game first.
 = AppData\Local\Helden\Saved\SaveGames 中的 SaveGame_0_0.sav（房主的存檔）。倉庫中的廢料、金幣和神器，天數以及地城戰績。請先關閉遊戲。
@@ -6717,8 +6703,8 @@ save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The 
 save0.sav (one file per slot) from AppData\\LocalLow\\BOMBSERVICE\\Minoria\\saves. Money, level, experience, maximum health and the attack and defense figures. Items are kept as numbers and stay in the Tree. Close the game first.
 = AppData\LocalLow\BOMBSERVICE\Minoria\saves 中的 save0.sav（每個存檔位一個檔案）。金錢、等級、經驗、最大生命值以及攻擊和防禦數值。物品以編號儲存，留在「樹狀」中。請先關閉遊戲。
 
-save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experience, gold, New Game+ and the levels of the gear and spells both heroes have on. Close the game first.
-= Documents\Cat Quest II 中的 save_file1.dat（每個存檔位一個檔案）。等級、經驗、金幣、New Game+，以及兩位主角所裝備的裝備和法術的等級。請先關閉遊戲。
+save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experience, gold and the levels of the gear and spells both heroes have on. Close the game first.
+= Documents\Cat Quest II 中的 save_file1.dat（每個存檔位一個檔案）。等級、經驗、金幣，以及兩位主角所裝備的裝備和法術的等級。請先關閉遊戲。
 
 savedata.bin from AppData\\Roaming\\Yacht Club Games\\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown. Close the game first.
 = AppData\Roaming\Yacht Club Games\Shovel Knight 中的 savedata.bin。前十個存檔位的金幣、生命和魔力升級，以及 Showdown 寶石。請先關閉遊戲。
@@ -17378,9 +17364,6 @@ Replicanti galaxies
 
 Reputation
 = 聲望
-
-Reputation (x10)
-= 聲望 (x10)
 
 Reputation points
 = 聲望點數
@@ -51730,6 +51713,8 @@ Medium young fish
 
 Large young fish
 = 大型幼魚
+Realistic driving
+= 擬真駕駛
 
 Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone.
 = 將你擁有的每種材料補到一整組：Ridge-Wood 250，Wire 和 Sparker 100，Chillwater、Metalburn 和 Metal Vessel 50，各種根莖（Root）和 Processed Metal Block 25，機械心臟（Heart）、鏡片（Lens）以及動物骨頭（Bone）和毛皮（Skin）5。Blaze、Echo Shell、彈藥、寶箱、交易品和收藏品保持不變。

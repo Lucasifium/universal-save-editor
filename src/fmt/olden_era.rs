@@ -99,4 +99,10 @@ mod tests {
         assert!(open(&d[..d.len() - 1]).is_none());
         assert!(open(b"").is_none());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("synthetic", &synthetic(100), 30);
+    }
 }

@@ -181,4 +181,10 @@ mod tests {
             assert_eq!(doc.to_bytes().unwrap(), d);
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

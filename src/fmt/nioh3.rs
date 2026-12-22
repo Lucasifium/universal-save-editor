@@ -305,4 +305,10 @@ mod tests {
         assert_eq!(u32at(&out, SUM_AT), data_sum(&out));
         assert_eq!(parse(&out).unwrap().view.pointer(&first).unwrap(), 3);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("made", &made(), 30);
+    }
 }

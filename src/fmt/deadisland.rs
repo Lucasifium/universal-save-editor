@@ -61,6 +61,9 @@ pub fn pack(original: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
     let mut out = original.to_vec();
     for (key, at) in [("Level", s.level), ("Maximum health", s.max_health), ("Health", s.health), ("Money", s.money)] {
         let n = v.get(key).and_then(Value::as_u64).filter(|n| *n <= u32::MAX as u64).ok_or(format!("{key} must be a whole number"))?;
+        if key == "Level" && !(1..=200).contains(&n) {
+            return Err("Level must be between 1 and 200".into());
+        }
         out[at..at + 4].copy_from_slice(&(n as u32).to_le_bytes());
     }
     Ok(out)
@@ -102,5 +105,11 @@ mod tests {
         let v2: Value = serde_json::from_slice(&open(&out).unwrap()).unwrap();
         assert_eq!(v2["Money"], 99);
         assert_eq!(v2["Level"], 101);
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
     }
 }

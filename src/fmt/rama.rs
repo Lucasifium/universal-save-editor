@@ -535,4 +535,12 @@ mod tests {
             }
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("dealer_save", &dealer_save(), 30);
+        crate::edit_fuzz::edits_hold("ranch_save", &ranch_save(), 30);
+        crate::edit_fuzz::edits_hold("daymare_save", &daymare_save(), 30);
+    }
 }

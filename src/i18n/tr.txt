@@ -2201,8 +2201,8 @@ w1.json (one file per world) from AppData\\LocalLow\\PattezGames\\How They Built
 0SGP.save from Documents\\Alawar\\WallWorld\\Saves. Dust and keys. Close the game first.
 = Documents\Alawar\WallWorld\Saves içindeki 0SGP.save. Toz ve anahtarlar. Önce oyunu kapat.
 
-<name>.sav (one file per slot) from Documents\\Fort Zombie Saved Games. Survivor stats and health, supplies and generators. Close the game first.
-= Documents\Fort Zombie Saved Games içindeki <name>.sav (slot başına bir dosya). Hayatta kalanların özellikleri ve sağlığı, erzak ve jeneratörler. Önce oyunu kapat.
+<name>.sav (one file per slot) from Documents\\Fort Zombie Saved Games. Survivor stats and health, supplies and generators. Stats, health, food, fuel and medicine are in thousandths. Close the game first.
+= Documents\Fort Zombie Saved Games içindeki <name>.sav (slot başına bir dosya). Hayatta kalanların özellikleri ve sağlığı, erzak ve jeneratörler. Nitelikler, sağlık, yiyecek, yakıt ve ilaçlar binde bir cinsindendir. Önce oyunu kapat.
 
 Bank account
 = Banka hesabı
@@ -4789,11 +4789,9 @@ This character hasn't been played yet, so it has no inventory.
 = {0} boş yuva
 # data/games, indies 5
 
-<id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.
-= AppData\Local\BusSimulator18\Saved\SaveGames içindeki <id>.company.sav (slot başına bir dosya). Para, deneyim, toplamlar, çalışanlar ve otobüsler. Önce oyunu kapat.
+<id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, realistic driving and the trips of each bus. Close the game first.
+= AppData\Local\BusSimulator18\Saved\SaveGames içindeki <id>.company.sav (slot başına bir dosya). Para, gerçekçi sürüş ve her otobüsün seferleri. Önce oyunu kapat.
 
-Accidents
-= Kazalar
 
 Adoption experience
 = Sahiplendirme deneyimi
@@ -4855,8 +4853,6 @@ DustysMemories.sav from AppData\\Local\\Rad\\Saved\\SaveGames. Ammo, extra lives
 Events won
 = Kazanılan etkinlikler
 
-Fare dodgers caught
-= Yakalanan kaçak yolcular
 
 Finished
 = Bitti
@@ -4894,8 +4890,8 @@ Game screen: health and the ammo of every weapon
 Game screen: money, experience and totals
 = Oyun ekranı: para, deneyim ve toplamlar
 
-Game screen: money, experience, totals, employees and buses
-= Oyun ekranı: para, deneyim, toplamlar, çalışanlar ve otobüsler
+Game screen: money, realistic driving and the trips of each bus
+= Oyun ekranı: para, gerçekçi sürüş ve her otobüsün seferleri
 
 Game screen: score, shift and approval of every profile
 = Oyun ekranı: her profilin puanı, vardiyası ve onayı
@@ -4930,8 +4926,6 @@ Jobs completed
 Jumps in a row
 = Art arda zıplama
 
-Kilometers driven
-= Gidilen kilometre
 
 Main abilities
 = Ana yetenekler
@@ -4942,8 +4936,6 @@ Parts removed
 Parts repaired
 = Onarılan parçalar
 
-Passengers
-= Yolcular
 
 Pets waiting for a home
 = Yuva bekleyen hayvanlar
@@ -4990,14 +4982,10 @@ Quads
 Races completed
 = Tamamlanan yarışlar
 
-Red lights jumped
-= Geçilen kırmızı ışıklar
 
 Riders
 = Sürücüler
 
-Routes driven
-= Sürülen hatlar
 
 Secret areas
 = Gizli alanlar
@@ -5008,8 +4996,6 @@ Shift
 SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps, abilities and totals. Close the game first.
 = AppData\Local\SupralandSIU\Saved\SaveGames içindeki SixInchesSave1.sav (slot başına bir dosya). Para, can, kılıç değerleri, zıplamalar, yetenekler ve toplamlar. Önce oyunu kapat.
 
-Speeding tickets
-= Hız cezaları
 
 Street bikes
 = Yol motosikletleri
@@ -6321,8 +6307,8 @@ Game screen: gold and the health and magic upgrades of the first ten save slots,
 Game screen: health, ammunition and the unlocked weapon types
 = Oyun ekranı: can, cephane ve açılmış silah türleri
 
-Game screen: level, experience, gold, New Game+ and the levels of the gear and spells both heroes have on
-= Oyun ekranı: seviye, deneyim, altın, New Game+ ve iki kahramanın üzerindeki ekipman ile büyülerin seviyeleri
+Game screen: level, experience, gold and the levels of the gear and spells both heroes have on
+= Oyun ekranı: seviye, deneyim, altın ve iki kahramanın üzerindeki ekipman ile büyülerin seviyeleri
 
 Game screen: money for each player of the save
 = Oyun ekranı: kayıttaki her oyuncunun parası
@@ -6357,8 +6343,8 @@ Game screen: scraps, gold and artifacts in the stash, the day and the dungeon re
 Game screen: the day, the workbench level and the count of every item in the backpack and boxes
 = Oyun ekranı: gün, tezgâh seviyesi ve sırt çantası ile kutulardaki her eşyanın sayısı
 
-Game screen: the medals, and the level, experience, points, health and stamina of everyone in the camp
-= Oyun ekranı: madalyalar ve kamptaki herkesin seviyesi, deneyimi, puanları, canı ve dayanıklılığı
+Game screen: the medals, the level, experience, points, health and stamina of everyone in the camp, and the ammo, crafting parts and consumables in storage
+= Oyun ekranı: madalyalar ve kamptaki herkesin seviyesi, deneyimi, puanları, canı ve dayanıklılığı ile depodaki mermiler, parçalar ve sarf malzemeleri
 
 Game screen: the world's difficulty settings and the first player's health and inventory
 = Oyun ekranı: dünyanın zorluk ayarları ile ilk oyuncunun canı ve envanteri
@@ -6570,8 +6556,8 @@ Save.xml from AppData\\LocalLow\\Weappy\\This Is The Police 2. The last finished
 Save.xml from AppData\\LocalLow\\Weappy\\This Is The Police. The last finished day, which is the one Continue loads: money, salary, staff limit, the standing with City Hall and the mafia, and every officer and detective. Close the game first.
 = AppData\LocalLow\Weappy\This Is The Police içindeki Save.xml. Devam Et'in yüklediği son tamamlanan gün düzenlenir. Para, maaş, personel sınırı, belediye ve mafya ile ilişki, tüm memurlar ve dedektifler. Önce oyunu kapat.
 
-Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. Level, experience, talent and attribute points, health and stamina of the party and the people in your camp, and the medals kept between runs. Close the game first.
-= AppData\LocalLow\SilentDreams\DeadAge2 içindeki Save1.json (slot başına bir dosya). Madalyalar ve kamptaki herkesin seviyesi, deneyimi, puanları, canı ve dayanıklılığı. Önce oyunu kapat.
+Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. Level, experience, talent and attribute points, health and stamina of the party and the people in your camp, the ammo, crafting parts and consumables in storage, and the medals kept between runs. Close the game first.
+= AppData\LocalLow\SilentDreams\DeadAge2 içindeki Save1.json (slot başına bir dosya). Madalyalar ve kamptaki herkesin seviyesi, deneyimi, puanları, canı ve dayanıklılığı ile depodaki mermiler, parçalar ve sarf malzemeleri. Önce oyunu kapat.
 
 SaveGame_0_0.sav (the host's save) from AppData\\Local\\Helden\\Saved\\SaveGames. The scraps, gold and artifacts in the stash, the day and the dungeon record. Close the game first.
 = AppData\Local\Helden\Saved\SaveGames içindeki SaveGame_0_0.sav (ev sahibinin kaydı). Zuladaki hurda, altın ve eserler, gün ve zindan karnesi. Önce oyunu kapat.
@@ -6717,8 +6703,8 @@ save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The 
 save0.sav (one file per slot) from AppData\\LocalLow\\BOMBSERVICE\\Minoria\\saves. Money, level, experience, maximum health and the attack and defense figures. Items are kept as numbers and stay in the Tree. Close the game first.
 = AppData\LocalLow\BOMBSERVICE\Minoria\saves içindeki save0.sav (slot başına bir dosya). Para, seviye, deneyim, azami can ile saldırı ve savunma değerleri. Eşyalar numara olarak saklanır ve Ağaç sekmesinde kalır. Önce oyunu kapat.
 
-save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experience, gold, New Game+ and the levels of the gear and spells both heroes have on. Close the game first.
-= Documents\Cat Quest II içindeki save_file1.dat (slot başına bir dosya). Seviye, deneyim, altın, New Game+ ve iki kahramanın üzerindeki ekipman ile büyülerin seviyeleri. Önce oyunu kapat.
+save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experience, gold and the levels of the gear and spells both heroes have on. Close the game first.
+= Documents\Cat Quest II içindeki save_file1.dat (slot başına bir dosya). Seviye, deneyim, altın ve iki kahramanın üzerindeki ekipman ile büyülerin seviyeleri. Önce oyunu kapat.
 
 savedata.bin from AppData\\Roaming\\Yacht Club Games\\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown. Close the game first.
 = AppData\Roaming\Yacht Club Games\Shovel Knight içindeki savedata.bin. Ilk on slotun altını, can ve büyü yükseltmeleri ve Showdown mücevherleri. Önce oyunu kapat.
@@ -17396,9 +17382,6 @@ Replicanti galaxies
 
 Reputation
 = İtibar
-
-Reputation (x10)
-= İtibar (x10)
 
 Reputation points
 = İtibar puanları
@@ -51735,6 +51718,8 @@ Medium young fish
 
 Large young fish
 = Büyük yavru balık
+Realistic driving
+= Gerçekçi sürüş
 
 Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone.
 = Sahip olduğun her malzemeyi tam bir yığına çıkarır: 250 Ridge-Wood, 100'er Wire ve Sparker, 50'şer Chillwater, Metalburn ve Metal Vessel, her kökten (Root) ve Processed Metal Block'tan 25, makine kalbi (Heart) ve merceği (Lens), hayvan kemiği (Bone) ve derisinden (Skin) 5. Blaze, Echo Shell, mühimmat, hazine kutuları, takas malları ve koleksiyon eşyaları değişmez.

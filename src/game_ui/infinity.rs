@@ -41,7 +41,6 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     hero(ui, accent, &leader, &sub.join("  \u{00B7}  "), |ui| {
         cx.tile(ui, "Party gold", "/Party/Gold", accent);
         cx.tile(ui, "Reputation", "/Party/Reputation", accent);
-        cx.tile(ui, "Reputation (x10)", "/Party/Reputation (x10)", accent);
         fact(ui, "Party members", &members.len().to_string(), accent);
     });
     if members.is_empty() {
