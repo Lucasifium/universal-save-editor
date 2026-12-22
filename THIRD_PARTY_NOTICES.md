@@ -218,6 +218,10 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [game-tools-collection (Castlevania: Aria of Sorrow save layout)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Paper Mario: The Thousand-Year Door save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Super Mario RPG save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [DQ11_NS (Dragon Quest XI S save key and field positions)](https://github.com/turtle-insect/DQ11_NS) | turtle-insect | GPL-3.0 |
+| [Yggdrasil modding resource (Dragon Quest XI S item ids and names, used for `src/fmt/dq11_items.rs`)](https://sites.google.com/view/dqxi-commands) | Yggdrasil contributors | facts only (ids and names), credited |
+| [XC2SaveNETThingy (Xenoblade Chronicles 2 save layout: gold, drivers, item box)](https://github.com/damysteryman/XC2SaveNETThingy) | damysteryman | facts only (offsets), credited |
+| [Xenoblade Data (Xenoblade Chronicles 2 item names, limits and idea levels)](https://xenobladedata.github.io/) | xenobladedata contributors | facts only (names and numbers), credited |
 | [Xenoblade Data (Xenoblade Chronicles 3 item, gem, class and character names, class points)](https://xenobladedata.github.io/) | xenobladedata contributors | facts only (names and numbers), credited |
 | [recordkeeper (Xenoblade Chronicles 3 save layout: play time, gold, characters, classes, gem levels and item slots)](https://github.com/roccodev/recordkeeper) | RoccoDev | LGPL-3.0 (library); combined here under GPL-3.0 |
 | [MLDT_SE (Mario & Luigi: Dream Team save offsets and item names)](https://github.com/Cefo14/MLDT_SE) | Cefo14 | MIT |
@@ -244,7 +248,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [cotl-api (Cult of the Lamb 1.5 save fields by position, and item, trait, card, relic, weapon, fleece, outfit, form and doctrine names)](https://github.com/CotL-tools/api) | Roman Chursanov | MIT |
 | [CultOfTheLamb-SaveEditor (Cult of the Lamb: what each doctrine unlocks)](https://github.com/Gu-BRA/CultOfTheLamb-SaveEditor) | Fabio Barcelona, Gu-BRA | MIT |
 | [lamb-mp-decoder (Cult of the Lamb `.mp` envelope: key, IV, AES and LZ4 blocks; facts, no code)](https://github.com/matthewmmorrow/lamb-mp-decoder) | Matthew Morrow | MIT |
-| [SavePrism (Slime Rancher record framing; facts, no code)](https://github.com/huseyincancalti/saveprism) | Hüseyin Can Çaltı | MIT |
+| [SavePrism (Slime Rancher record framing; GameMaker, KiriKiri, WOLF RPG Editor and Godot resource layouts; facts, no code)](https://github.com/huseyincancalti/saveprism) | Hüseyin Can Çaltı | MIT |
+| [WolfSave (WOLF RPG Editor save sections, scrambling and checksum; facts, no code)](https://github.com/Sinflower/WolfSave) | Sinflower | MIT |
+| [Godot Engine (Variant, resource and compressed file layouts; facts, no code)](https://github.com/godotengine/godot) | Godot Engine contributors | MIT |
 | [SRML (Slime Rancher: the order of the player record's last lists; facts, no code)](https://github.com/SlimeRancherModding/SRML) | SlimeRancherModding | GPL-3.0 |
 | [SR2SE (Slime Rancher 2 save layout, item names, upgrade and plot numbers; facts, no code)](https://github.com/Microb4ek/SlimeRancher2-save-editor-SR2SE) | Microb4ek and SR2SE contributors | MIT |
 | [FileDBReader (Anno FileDB / BBDom layout; facts, no code)](https://github.com/anno-mods/FileDBReader) | anno-mods | facts only (no licence file; no code used) |

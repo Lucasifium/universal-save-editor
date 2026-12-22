@@ -1008,7 +1008,10 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         super::panel(ui, tr("Abilities"), |ui| super::ff12::ticks(ui, cx, "/Abilities", tr("Learn all abilities")));
     }
     if s.kind == Some(crate::fmt::xc3::KIND) {
-        super::xc3::show(ui, cx);
+        super::xc3::class_ranks(ui, cx);
+    }
+    if s.kind == Some(crate::fmt::xc2::KIND) {
+        super::xc3::weapon_points(ui, cx);
     }
 }
 
