@@ -616,7 +616,7 @@ pub fn add_to_slots(ui: &mut Ui, cx: &mut GameCtx, id: &str) {
     if let Some(first) = open.first().or(used.first()) {
         let names = cx.tree.and_then(|t| t.choices(first)).unwrap_or_default();
         let key = ui.id().with(id);
-        let picked = ui.data(|d| d.get_temp::<String>(key)).or_else(|| names.iter().find(|n| n.starts_with("Iron")).or(names.get(1)).cloned()).unwrap_or_default();
+        let picked = ui.data(|d| d.get_temp::<String>(key)).filter(|p| names.contains(p)).or_else(|| names.iter().find(|n| n.starts_with("Iron")).or(names.get(1)).cloned()).unwrap_or_default();
         ui.horizontal_wrapped(|ui| {
             if let Some(Value::String(v)) = crate::widgets::choice_editor_named(ui, id, &picked, names.get(1..).unwrap_or_default(), 240.0, tr("Item")) {
                 ui.data_mut(|d| d.insert_temp(key, v));

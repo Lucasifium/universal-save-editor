@@ -436,7 +436,7 @@ fn parse_with(d: &[u8], numbers: Option<HashMap<u32, String>>) -> Result<TreeDoc
             }
             // The eighth of each series is the bonus for reading the other seven.
             _ if n.name == "8" => {}
-            _ if level <= 1 => drop(b.field(&["Books", n.group, n.name], at, Kind::B8)),
+            _ if level <= 1 => b.choose_at(&["Books", n.group, n.name], level == 1, format!("{BOOK}{}", s.name)),
             _ => b.info(&["Books", n.group, n.name], level),
         }
     }
@@ -486,27 +486,31 @@ fn show(b: &mut Builder, w: &World, slot: &str, s: &Slot, place: &str) {
     }
 }
 
-/// Puts full stacks in the slots chosen for them, and keeps each series' bonus in step with its
-/// seven books.
+/// Marks a changed book's tag from a slot's.
+const BOOK: &str = "book ";
+
+/// Writes the books ticked or unticked, each with its series' bonus, and puts full stacks in the
+/// slots chosen for them.
 fn finish(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     const MOVED: &str = "The save changed while saving.";
     let p = find(out).pop().ok_or(MOVED)?;
-    let mut series: HashMap<&str, ([bool; 7], Option<usize>)> = HashMap::new();
-    for s in &p.skills {
-        let Some(n) = named().get(s.name.as_str()).filter(|n| n.sort == b'b') else { continue };
-        let row = series.entry(n.group).or_default();
-        match n.name.parse::<usize>() {
-            Ok(k @ 1..=7) => row.0[k - 1] = s.level > 0,
-            _ => row.1 = Some(s.level_at),
-        }
+    let mut series: Vec<&str> = vec![];
+    for (tag, read) in chosen {
+        let Some(key) = tag.strip_prefix(BOOK) else { continue };
+        let s = p.skills.iter().find(|s| s.name == key).ok_or(MOVED)?;
+        out[s.level_at] = (read == "true") as u8;
+        series.extend(named().get(key).map(|n| n.group));
     }
-    for (read, bonus) in series.into_values() {
-        if let Some(at) = bonus.filter(|at| out[*at] <= 1) {
-            out[at] = read.iter().all(|r| *r) as u8;
-        }
+    series.sort_unstable();
+    series.dedup();
+    for group in series {
+        let books = p.skills.iter().filter_map(|s| Some((named().get(s.name.as_str()).filter(|n| n.sort == b'b' && n.group == group)?.name, s.level_at)));
+        let (bonus, volumes): (Vec<_>, Vec<_>) = books.partition(|b| b.0 == "8");
+        let all = volumes.len() == 7 && volumes.iter().all(|b| out[b.1] > 0);
+        bonus.iter().for_each(|b| out[b.1] = all as u8);
     }
     let mut add: Vec<(usize, Vec<u8>)> = vec![];
-    for (tag, name) in chosen.iter().filter(|(_, n)| n != EMPTY) {
+    for (tag, name) in chosen.iter().filter(|(t, n)| !t.starts_with(BOOK) && n != EMPTY) {
         let (at, ids) = tag.split_once(' ').ok_or(MOVED)?;
         let at: usize = at.parse().map_err(|_| MOVED)?;
         let i = items().iter().find(|i| i.name == name && matches!(i.sort, b'm' | b'a')).ok_or("Pick an item from the list.")?;
@@ -716,6 +720,24 @@ pub mod tests {
             let p = find(&out).remove(0);
             assert!(p.skills.iter().filter(|s| s.name.starts_with("perkpistolpete")).all(|s| s.level == 1));
         }
+    }
+
+    #[test]
+    fn a_series_bonus_follows_its_books() {
+        let levels = |d: &[u8]| -> Vec<u8> { find(d)[0].skills.iter().filter(|s| s.name.starts_with("perkpistolpete")).map(|s| s.level).collect() };
+        let d = sample();
+        let (all, back) = edited(&d, &[("/Books/Pistol Pete/7", json!(true))]);
+        assert_eq!(all.len(), d.len());
+        assert!(levels(&all).iter().all(|l| *l == 1));
+        assert_eq!(back.view["Books"]["Pistol Pete"]["7"], true);
+        let (one_less, _) = edited(&all, &[("/Books/Pistol Pete/7", json!(false))]);
+        assert_eq!(one_less, d);
+        // Anything else leaves the books alone, even a bonus without all seven.
+        let mut odd = d.clone();
+        let bonus = find(&d)[0].skills.iter().find(|s| named().get(s.name.as_str()).is_some_and(|n| n.name == "8")).unwrap().level_at;
+        odd[bonus] = 1;
+        let (out, _) = edited(&odd, &[("/New items/12", json!("Iron"))]);
+        assert_eq!(levels(&out), levels(&odd));
     }
 
     #[test]

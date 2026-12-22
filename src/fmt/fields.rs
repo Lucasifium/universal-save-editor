@@ -541,11 +541,16 @@ impl<'a> Builder<'a> {
     /// A box to tick for something the file doesn't hold yet (a spell to learn), now unticked:
     /// when it's ticked, `tag` and "true" go to the `Post` step.
     pub fn choose(&mut self, path: &[&str], tag: String) {
+        self.choose_at(path, false, tag);
+    }
+
+    /// As `choose`, for a box that is `now` ticked or not.
+    pub fn choose_at(&mut self, path: &[&str], now: bool, tag: String) {
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
         self.leaves.push(Leaf { at: 0, kind: Kind::B8, big_endian: false, range: None, names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: Some(tag.into()), bits: None, moves: false });
         self.editable.insert(ptr, id);
-        self.info(path, false);
+        self.info(path, now);
     }
 
     fn field_with(&mut self, path: &[&str], at: usize, kind: Kind, range: Option<(i64, i64)>, names: Option<Arc<Vec<String>>>) -> Option<Value> {
