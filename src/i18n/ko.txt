@@ -30774,9 +30774,6 @@ GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = 게임 화면: GMP(와 FOB 지갑), 영웅 포인트와 악마 포인트, 모든 Mother Base 직원(등급, 스킬, 부문, 사기, 숙련도, 능력치 보너스; 모두를 S++로 승급하고 사기를 최대로 올리는 버튼), 제작 재료 최대로 버튼이 있는 자원 비축량, 모든 Mother Base 부문을 여는 버튼, Mother Base와 통산 통계 카운터를 편집합니다. 세이브의 나머지 모든 변수는 게임 자체의 변수 이름으로 트리에 있습니다. 세이브의 암호화와 체크섬은 기록할 때 다시 처리됩니다. Ground Zeroes 세이브(Steam\userdata\<계정>\311340\remote의 mgsv_gz_save_data_gl_en0/1)는 헥스 보기용으로 복호화되며 체크섬은 기록할 때 다시 처리됩니다. 실제 세이브로 시험했습니다
 
-Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
-= 길, 아이템, 액세서리, 드레스피어, 드레스 그리드, 유나·류크·페인의 레벨, 경험치, HP/MP, 기본 능력치. 저장할 때 세이브의 체크섬을 갱신합니다.
-
 Only what you already have is listed, up to 99 of each.
 = 이미 가진 것만 표시하며 각각 최대 99개입니다.
 
@@ -40865,6 +40862,12 @@ Magic and abilities
 
 Learn all magic
 = 모든 마법 습득
+
+AP earned toward each ability. It is learned once the number is full.
+= 각 어빌리티에 쌓인 AP입니다. 수치가 가득 차면 습득합니다.
+
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities. The save's checksum is updated when you save.
+= 길, 아이템, 액세서리, 드레스피어, 드레스 그리드, 유나·류크·페인의 레벨, 경험치, HP/MP, 기본 능력치, 어빌리티. 저장할 때 세이브의 체크섬을 갱신합니다.
 
 Add a plain one with four empty slots
 = 빈 슬롯이 네 개인 기본 장비 추가

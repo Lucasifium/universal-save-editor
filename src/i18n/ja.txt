@@ -30766,9 +30766,6 @@ GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = ゲーム画面：GMP（と FOB ウォレット）、英雄ポイントと悪魔ポイント、マザーベースの全スタッフ（ランク、スキル、部門、士気、熟練度、ステータスボーナス。全員を S++ に昇進・士気を最大にするボタン付き）、「クラフト素材を最大に」ボタン付きのリソース備蓄、マザーベースの全部門を開くボタン、マザーベースと通算統計のカウンター。セーブ内のその他の変数はすべて、ゲーム自身の変数名でツリーにあります。セーブの暗号化とチェックサムは書き込み時にやり直されます。Ground Zeroes のセーブ (Steam\\userdata\\<account>\\311340\\remote 内の mgsv_gz_save_data_gl_en0/1) は16進ビュー用に復号され、チェックサムは書き込み時にやり直されます。実際のセーブで試しました
 
-Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
-= ギル、アイテム、アクセサリ、ドレスフィア、リザルトプレート、ユウナ・リュック・パインのレベル、経験値、HP/MP、基本能力値。保存時にセーブのチェックサムを更新します。
-
 Only what you already have is listed, up to 99 of each.
 = すでに持っているものだけを表示します。各 99 まで。
 
@@ -40850,6 +40847,12 @@ Magic and abilities
 
 Learn all magic
 = 魔法をすべて習得
+
+AP earned toward each ability. It is learned once the number is full.
+= 各アビリティにたまったAP。必要な数に達すると習得します。
+
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities. The save's checksum is updated when you save.
+= ギル、アイテム、アクセサリ、ドレスフィア、リザルトプレート、ユウナ・リュック・パインのレベル、経験値、HP/MP、基本能力値、アビリティ。保存時にセーブのチェックサムを更新します。
 
 Add a plain one with four empty slots
 = 空きスロットが4つある基本装備を追加

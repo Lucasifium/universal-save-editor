@@ -2667,6 +2667,33 @@ pub fn ffx2(ui: &mut Ui, cx: &mut GameCtx) {
         });
         ui.weak(tr("Stats are the base values before the dressphere and accessories."));
     });
+    panel(ui, tr("Abilities"), |ui| {
+        let members: Vec<String> = ["Yuna", "Rikku", "Paine"].map(String::from).to_vec();
+        let base = join("/Abilities", &members[super::name_tabs(ui, "ffx2_ap_who", &members)]);
+        let dresses = keys_of(cx, &base);
+        if dresses.is_empty() {
+            return;
+        }
+        let all = join(&base, &dresses[super::name_tabs(ui, "ffx2_ap_dress", &dresses)]);
+        // The most a row accepts is what the ability costs.
+        let costs: Vec<(String, String, i64)> = keys_of(cx, &all)
+            .into_iter()
+            .map(|k| {
+                let p = join(&all, &k);
+                let cost = cx.tree.and_then(|t| t.range(&p)).and_then(|(_, hi)| hi.as_f64()).unwrap_or(0.0) as i64;
+                (k, p, cost)
+            })
+            .collect();
+        let left: Vec<&(String, String, i64)> = costs.iter().filter(|(_, p, cost)| cx.int(p).is_some_and(|v| v < *cost)).collect();
+        if !left.is_empty() && super::quick_button(ui, tr("Learn all abilities"), "") {
+            for (_, p, cost) in left {
+                cx.set(p, Value::from(*cost));
+            }
+        }
+        let rows: Vec<(String, String)> = costs.into_iter().map(|(k, p, _)| (k, p)).collect();
+        value_rows(ui, cx, "ffx2_ap", &rows);
+        ui.weak(tr("AP earned toward each ability. It is learned once the number is full."));
+    });
     for (group, title, id, hint) in [("/Items", tr("Items"), "ffx2_items", tr("e.g. potion")), ("/Accessories", tr("Accessories"), "ffx2_accessories", tr("e.g. ribbon"))] {
         let rows: Vec<(String, String)> = keys_of(cx, group).into_iter().map(|k| (k.clone(), join(group, &k))).collect();
         if rows.is_empty() {

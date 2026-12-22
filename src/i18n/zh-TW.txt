@@ -30766,9 +30766,6 @@ GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = 遊戲畫面：GMP（以及 FOB 錢包）、英雄值和惡魔點數、每位 Mother Base 員工（等級、技能、部門、士氣、熟練度、屬性加成；有按鈕可將所有人晉升為 S++ 並將士氣拉滿）、資源儲備（帶「最大製作材料」按鈕）、一個開啟所有 Mother Base 部門的按鈕，以及 Mother Base 和生涯統計計數；存檔中的其他所有變數都在「樹狀」中，使用遊戲自己的變數名。寫入時會重新完成存檔的加密和總和檢查碼。Ground Zeroes 存檔（Steam\\userdata\\<account>\\311340\\remote 中的 mgsv_gz_save_data_gl_en0/1）會為十六進位檢視解密，寫入時重做總和檢查碼。已在真實存檔上試過
 
-Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
-= Gil、道具、飾品、換裝球、換裝盤，以及尤娜、琉庫和佩茵的等級、經驗、HP/MP 和基礎能力值。儲存時會更新存檔的總和檢查碼。
-
 Only what you already have is listed, up to 99 of each.
 = 只列出你已擁有的，每種最多 99。
 
@@ -40855,6 +40852,12 @@ Magic and abilities
 
 Learn all magic
 = 學會全部魔法
+
+AP earned toward each ability. It is learned once the number is full.
+= 每個能力已累積的 AP。數值滿了就算學會。
+
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities. The save's checksum is updated when you save.
+= Gil、道具、飾品、換裝球、換裝盤，以及尤娜、琉庫和佩茵的等級、經驗、HP/MP、基礎能力值和能力。儲存時會更新存檔的總和檢查碼。
 
 Add a plain one with four empty slots
 = 新增一件帶四個空槽的普通裝備

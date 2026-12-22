@@ -9,8 +9,11 @@
 //! The inventory: 256 item slots of (id, 0x20) at 0x7980 with their counts at 0x7B80,
 //! 128 accessory slots of (id, 0x90) at 0x7CC0 with counts at 0x7DC0, the garment grids
 //! as 64 bits at 0x7844 and one count per dressphere from 0x784D.
+//!
+//! Each character's AP per ability is a run of u16 from 0x8D70, 0x6A0 bytes apart. A mastered
+//! ability holds exactly its AP cost.
 
-use super::ffx2_tables::{ACCESSORIES, DRESSPHERES, GARMENT_GRIDS, ITEMS};
+use super::ffx2_tables::{ABILITIES, ACCESSORIES, DRESSPHERES, GARMENT_GRIDS, ITEMS};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -19,6 +22,8 @@ const GIL: usize = 0x7818;
 const CHARS: usize = 0x8204;
 const GRIDS: usize = 0x7844;
 const DRESS: usize = 0x784D;
+const AP: usize = 0x8D70;
+const AP_LEN: usize = 0x6A0;
 /// (panel, names, first slot, marker byte of a filled slot, first count, slots)
 const BAGS: [(&str, &[&str], usize, u8, usize, usize); 2] =
     [("Items", &ITEMS, 0x7980, 0x20, 0x7B80, 256), ("Accessories", &ACCESSORIES, 0x7CC0, 0x90, 0x7DC0, 128)];
@@ -88,6 +93,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for (i, s) in ["Strength", "Defense", "Magic", "Magic defense", "Agility", "Accuracy", "Evasion", "Luck"].into_iter().enumerate() {
             f(s, 25 + i, Kind::U8, 0, 255);
         }
+        for (dress, _, list) in ABILITIES.iter().filter(|a| a.1 == 0 || usize::from(a.1) == c + 1) {
+            for (off, name, cost) in *list {
+                let at = AP + AP_LEN * c + off;
+                // A save that somehow holds more than the cost keeps what it has.
+                let held = i64::from(u16::from_le_bytes([d[at], d[at + 1]]));
+                b.ranged(&["Abilities", who, dress, name], at, Kind::U16, 0, held.max(i64::from(*cost)));
+            }
+        }
     }
     for (group, names, slots, marker, counts, n) in BAGS {
         let mut seen = std::collections::HashSet::new();
@@ -107,7 +120,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.bits(&["Garment grids", name], GRIDS + i / 8, Kind::U8, (i % 8) as u32, 1, 0, 0, 1);
     }
     Ok(b.finish("Final Fantasy X-2 save", Checksum::Custom(fix)).with_note(
-        crate::i18n::tx("Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save."),
+        crate::i18n::tx("Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities. The save's checksum is updated when you save."),
     ))
 }
 
@@ -358,6 +371,62 @@ mod tests {
         assert_eq!(out[0x7B80 + 3], 99);
         assert_eq!(out[DRESS + 28], 1);
         assert_eq!(out[GRIDS], 0b11);
+    }
+
+    #[test]
+    fn ability_points_stop_at_the_cost() {
+        let mut d = vec![0u8; CRC_AT + 0x100];
+        d[AP + AP_LEN + 0x66] = 7;
+        fix(&mut d);
+        let mut t = parse(&d).unwrap();
+        assert_eq!(t.to_bytes().unwrap(), d);
+        assert_eq!(t.view.pointer("/Abilities/Rikku/Gunner/Potshot").unwrap(), 7);
+        assert!(t.set("/Abilities/Rikku/Gunner/Potshot", 21.into()).is_err());
+        t.set("/Abilities/Rikku/Gunner/Potshot", 20.into()).unwrap();
+        let out = t.to_bytes().unwrap();
+        assert!(looks(&out));
+        assert_eq!(out[AP + AP_LEN + 0x66], 20);
+        // The special dresspheres belong to one character each, and no two abilities share a place.
+        let abilities = t.view["Abilities"].as_object().unwrap();
+        assert!(abilities["Yuna"].get("Festivalist").is_some());
+        for c in 1..4 {
+            let mut at: Vec<usize> = ABILITIES.iter().filter(|a| a.1 == 0 || a.1 == c).flat_map(|a| a.2.iter().map(|x| x.0)).collect();
+            let n = at.len();
+            at.sort_unstable();
+            at.dedup();
+            assert_eq!(at.len(), n);
+            assert!(at.iter().all(|x| x % 2 == 0 && *x < AP_LEN));
+        }
+    }
+
+    #[test]
+    #[ignore = "needs saves in USE_FFX2_SAVES"]
+    fn real_ffx2_abilities() {
+        for f in std::fs::read_dir(std::env::var("USE_FFX2_SAVES").unwrap()).unwrap() {
+            let d = std::fs::read(f.unwrap().path()).unwrap();
+            let mut t = parse(&d).unwrap();
+            assert_eq!(t.to_bytes().unwrap(), d);
+            let (mut n, mut started, mut full, mut over) = (0, 0, 0, vec![]);
+            for (c, who) in ["Yuna", "Rikku", "Paine"].into_iter().enumerate() {
+                for (dress, _, list) in ABILITIES.iter().filter(|a| a.1 == 0 || usize::from(a.1) == c + 1) {
+                    for (_, name, cost) in *list {
+                        let p = format!("/Abilities/{who}/{dress}/{}", crate::json_view::pointer_escape(name));
+                        let v = t.view.pointer(&p).unwrap().as_u64().unwrap();
+                        n += 1;
+                        started += usize::from(v > 0);
+                        full += usize::from(v == u64::from(*cost));
+                        if v > u64::from(*cost) {
+                            over.push((p.clone(), v, *cost));
+                        } else {
+                            t.set(&p, (*cost).into()).unwrap();
+                        }
+                    }
+                }
+            }
+            let out = t.to_bytes().unwrap();
+            assert_eq!(*parse(&out).unwrap().view, *t.view);
+            println!("{n} abilities, {started} started, {full} full, over the cost: {over:?}");
+        }
     }
 
     #[test]

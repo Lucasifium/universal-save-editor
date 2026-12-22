@@ -30779,9 +30779,6 @@ GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Pantalla del juego: GMP (y la cartera de la FOB), heroísmo y puntos de demonio, cada miembro del personal de Mother Base (rango, habilidad, sección, moral, aptitud, bonificación de estadísticas; botones para ascender a todos a S++ y moral máxima), reservas de recursos con un botón de materiales de fabricación al máximo, un botón para abrir todas las secciones de Mother Base y los contadores de Mother Base y de estadísticas de toda la partida; todas las demás variables de la partida están en el Árbol con los nombres de variable del propio juego. El cifrado y la suma de comprobación de la partida se rehacen al escribir. Las partidas de Ground Zeroes (mgsv_gz_save_data_gl_en0/1 en Steam\\userdata\\<account>\\311340\\remote) se descifran para la vista hexadecimal, con la suma de comprobación rehecha al escribir. Probado con una partida real
 
-Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
-= Giles, objetos, accesorios, vestisferas, mallas de vestuario y el nivel, experiencia, PV/PM y estadísticas base de Yuna, Rikku y Paine. La suma de verificación de la partida se actualiza al guardar.
-
 Only what you already have is listed, up to 99 of each.
 = Solo aparece lo que ya tienes, hasta 99 de cada uno.
 
@@ -40861,6 +40858,12 @@ Magic and abilities
 
 Learn all magic
 = Aprender toda la magia
+
+AP earned toward each ability. It is learned once the number is full.
+= AP acumulados para cada habilidad. Se aprende cuando el número está completo.
+
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities. The save's checksum is updated when you save.
+= Giles, objetos, accesorios, vestisferas, mallas de vestuario y el nivel, experiencia, PV/PM, estadísticas base y habilidades de Yuna, Rikku y Paine. La suma de verificación de la partida se actualiza al guardar.
 
 Add a plain one with four empty slots
 = Añadir una pieza sencilla con cuatro ranuras vacías

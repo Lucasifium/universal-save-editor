@@ -30771,9 +30771,6 @@ GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Экран игры: GMP (и кошелёк FOB), очки героизма и демона, каждый член персонала Mother Base (ранг, навык, отдел, боевой дух, квалификация, бонус к характеристике; кнопки для повышения всех до S++ и максимального боевого духа), запасы ресурсов с кнопкой «Максимум материалов для крафта», кнопка для открытия всех секций Mother Base, а также счётчики Mother Base и статистики за всё время; все остальные переменные сохранения находятся в дереве под собственными названиями переменных игры. Шифрование и контрольная сумма сохранения переделываются при записи. Сохранения Ground Zeroes (mgsv_gz_save_data_gl_en0/1 в Steam\userdata\<аккаунт>\311340\remote) расшифровываются для шестнадцатеричного просмотра, а контрольная сумма переделывается при записи. Опробовано на реальном сохранении
 
-Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
-= Гили, предметы, аксессуары, сферы костюмов, костюмные сетки, а также уровень, опыт, ОЗ/ОМ и базовые характеристики Юны, Рикку и Пейн. Контрольная сумма сохранения обновляется при записи.
-
 Only what you already have is listed, up to 99 of each.
 = Показано только то, что уже есть, до 99 штук каждого.
 
@@ -40860,6 +40857,12 @@ Magic and abilities
 
 Learn all magic
 = Выучить всю магию
+
+AP earned toward each ability. It is learned once the number is full.
+= AP, накопленные для каждой способности. Она изучена, когда число полное.
+
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities. The save's checksum is updated when you save.
+= Гили, предметы, аксессуары, сферы костюмов, костюмные сетки, а также уровень, опыт, ОЗ/ОМ, базовые характеристики и способности Юны, Рикку и Пейн. Контрольная сумма сохранения обновляется при записи.
 
 Add a plain one with four empty slots
 = Добавить простой предмет с четырьмя пустыми ячейками
