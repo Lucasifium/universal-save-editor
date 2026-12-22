@@ -60,6 +60,7 @@ pub fn about(game: Game) -> &'static str {
         Game::Enshrouded => super::enshrouded::ABOUT,
         Game::SevenDays => super::seven_days::ABOUT,
         Game::DysonSphere => super::dyson_sphere::ABOUT,
+        Game::Astroneer => super::astroneer::ABOUT,
         Game::Ff16 => {
             "Raises every material in the Materials list to its stack size as the game's Items menu shows it: 99 for \
              most, 999 for Desert Rose, Valley Madder, Briar Clam Shell, Clutchmine and Iron Filings, and 9999 for \
@@ -132,6 +133,7 @@ pub fn stacks(game: Game, cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
         Game::Enshrouded => Ok(super::enshrouded::material_stacks(cx)),
         Game::SevenDays => Ok(super::seven_days::material_stacks(cx)),
         Game::DysonSphere => Ok(super::dyson_sphere::material_stacks(cx)),
+        Game::Astroneer => Ok(super::astroneer::material_stacks(cx)),
         Game::EldenRing => Ok(elden_ring(cx)),
         Game::Andromeda => Ok(andromeda(cx)),
         Game::Inquisition => Ok(inquisition(cx)),

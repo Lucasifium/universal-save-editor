@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/astroneer.rs
+
+Full stacks
+= 가득 찬 묶음
+
+Astroneer
+= Astroneer
+
+Astroneer save: unpacked for you and packed again on save.
+= Astroneer 세이브: 자동으로 압축을 풀고 저장할 때 다시 압축합니다.
+
+Everything lying in the world, in storage and in canisters.
+= 월드, 보관함, 캐니스터에 있는 모든 자원입니다.
+
+Fills every part-used pack of tethers, extenders, oxygen filters, power cells and glowsticks.
+= 쓰다 남은 테더, 연장선, 산소 필터, 전력 셀, 야광봉 묶음을 모두 채웁니다.
+
+Fills every part-used resource you carry or left in the world, and every canister that already holds one. Empty canisters stay empty.
+= 가지고 있거나 월드에 둔 쓰다 남은 자원과 이미 내용물이 있는 캐니스터를 모두 채웁니다. 빈 캐니스터는 그대로 둡니다.
+
+Game screen: research bytes, the resources, canisters and packs in your backpack, and every part-used stack and big canister in the world. Max crafting materials fills the resources, and another button refills tethers, filters, extenders and power cells
+= 게임 화면: 연구 바이트, 배낭의 자원, 캐니스터, 묶음, 월드에 있는 쓰다 남은 묶음과 대형 캐니스터. 자원을 채우는 버튼과 테더, 필터, 연장선, 전력 셀을 채우는 버튼
+
+Holds
+= 내용물
+
+Part-used resources and packs, and every big canister that holds something.
+= 쓰다 남은 자원과 묶음, 그리고 내용물이 있는 모든 대형 캐니스터입니다.
+
+Refill tethers and packs
+= 테더와 묶음 채우기
+
+Research bytes
+= 연구 바이트
+
+Schematics unlocked
+= 해제한 설계도
+
 # src/game_ui/seven_days.rs
 
 7 Days to Die
@@ -40143,9 +40181,6 @@ Larian save package: its game data is unpacked here and packed again, with the p
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = 앞에 길이가 붙은 Unreal 세이브: 자동으로 압축을 풀고 저장할 때 다시 압축합니다.
-
-Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.
-= Astroneer 세이브: 자동으로 압축을 풀고 저장할 때 다시 압축합니다. 값 검색으로 알고 있는 숫자(예: Bytes)를 찾아 바꾸세요.
 
 Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.
 = Remnant 2 세이브: 자동으로 압축을 풉니다. CRC-32를 다시 계산하고 저장할 때 다시 압축합니다. 값 검색으로 알고 있는 숫자(예: 고철)를 찾아 바꾸세요.

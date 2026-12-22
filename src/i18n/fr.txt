@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+# src/game_ui/astroneer.rs
+
+Full stacks
+= Piles complètes
+
+Astroneer
+= Astroneer
+
+Astroneer save: unpacked for you and packed again on save.
+= Sauvegarde Astroneer : décompressée pour vous et recompressée à l'enregistrement.
+
+Everything lying in the world, in storage and in canisters.
+= Tout ce qui se trouve dans le monde, en stockage et dans les réservoirs.
+
+Fills every part-used pack of tethers, extenders, oxygen filters, power cells and glowsticks.
+= Remplit chaque paquet entamé d'attaches, de rallonges, de filtres à oxygène, de cellules d'énergie et de bâtons lumineux.
+
+Fills every part-used resource you carry or left in the world, and every canister that already holds one. Empty canisters stay empty.
+= Remplit chaque ressource entamée que vous portez ou avez laissée dans le monde, et chaque réservoir qui en contient déjà une. Les réservoirs vides restent vides.
+
+Game screen: research bytes, the resources, canisters and packs in your backpack, and every part-used stack and big canister in the world. Max crafting materials fills the resources, and another button refills tethers, filters, extenders and power cells
+= Écran de jeu : octets de recherche, ressources, réservoirs et paquets du sac à dos, ainsi que chaque pile entamée et grand réservoir du monde. Un bouton remplit les ressources, un autre les attaches, filtres, rallonges et cellules d'énergie
+
+Holds
+= Contient
+
+Part-used resources and packs, and every big canister that holds something.
+= Ressources et paquets entamés, et tous les grands réservoirs qui contiennent quelque chose.
+
+Refill tethers and packs
+= Remplir attaches et paquets
+
+Research bytes
+= Octets de recherche
+
+Schematics unlocked
+= Schémas débloqués
+
 # src/game_ui/seven_days.rs
 
 7 Days to Die
@@ -40141,9 +40179,6 @@ Larian save package: its game data is unpacked here and packed again, with the p
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = Sauvegarde Unreal précédée d'une longueur : décompressée pour toi et recompressée à l'enregistrement.
-
-Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.
-= Sauvegarde d'Astroneer : décompressée pour toi et recompressée à l'enregistrement. Utilise la recherche de valeur pour trouver un nombre que tu connais (par exemple tes Bytes), puis modifie-le.
 
 Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.
 = Sauvegarde de Remnant 2 : décompressée pour toi ; son CRC-32 est recalculé et elle est recompressée à l'enregistrement. Utilise la recherche de valeur pour trouver un nombre que tu connais (par exemple ta ferraille), puis modifie-le.

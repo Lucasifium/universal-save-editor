@@ -78,7 +78,7 @@ const HAND: &[Game] = &[
     Game::RpgMaker, Game::Onimusha, Game::Paradox, Game::RimWorld, Game::Subnautica, Game::OxygenNotIncluded, Game::GreenHell, Game::ReSlot,
     Game::Hogwarts, Game::RenPy, Game::SugarCube, Game::Tyrano, Game::Naninovel, Game::MassEffect, Game::Xcom, Game::Xcom2, Game::Civ5, Game::Civ6, Game::Civ7, Game::Diablo2, Game::Diablo2Stash, Game::Pathfinder, Game::Ff7,
     Game::Ff7Remake, Game::HogwartsDb, Game::Ff9, Game::DyingLight2, Game::DyingLight, Game::Witcher3, Game::Cyberpunk, Game::Kenshi,
-    Game::KenshiSquad, Game::Palworld, Game::PalworldWorld, Game::Enshrouded, Game::SevenDays, Game::DysonSphere, Game::P3r, Game::P4g, Game::Ffx2, Game::P5r, Game::P5s, Game::Ffx, Game::Metro, Game::Yakuza0, Game::YakuzaDe,
+    Game::KenshiSquad, Game::Palworld, Game::PalworldWorld, Game::Enshrouded, Game::SevenDays, Game::DysonSphere, Game::Astroneer, Game::P3r, Game::P4g, Game::Ffx2, Game::P5r, Game::P5s, Game::Ffx, Game::Metro, Game::Yakuza0, Game::YakuzaDe,
     Game::Kiwami, Game::Ffxv, Game::DeathStranding2, Game::DeathStranding1, Game::Andromeda, Game::Inquisition, Game::Gow2018, Game::GowRagnarok, Game::Cairn,
     Game::Borderlands, Game::Borderlands3, Game::Wonderlands, Game::TruckSim, Game::X4, Game::Mgsv, Game::TotalWar, Game::GrimDawn,
     Game::TitanQuest, Game::Torchlight1, Game::Torchlight2, Game::Fallout12, Game::DeusEx, Game::Kotor, Game::Nwn, Game::Infinity, Game::DragonAge,
@@ -97,7 +97,7 @@ fn listed(g: Game) -> bool {
         EldenRing | DarkSouls3 | DarkSouls2 | DarkSouls1 | Sekiro | Terraria | TerrariaWorld | Pokemon | InfiniteFusion | Essentials | Bethesda | Hades | Stardew
         | Minecraft | MinecraftBedrock | Balatro | BalatroMeta | HollowKnight | SlayTheSpire | Isaac | RpgMaker | Onimusha | Paradox | RimWorld | Subnautica | OxygenNotIncluded | GreenHell
         | ReSlot | Hogwarts | RenPy | SugarCube | Tyrano | Naninovel | MassEffect | Xcom | Xcom2 | Civ5 | Civ6 | Civ7 | Diablo2 | Diablo2Stash | Pathfinder | Ff7 | Ff7Remake | HogwartsDb | Ff9 | DyingLight2
-        | DyingLight | Witcher3 | Cyberpunk | Kenshi | KenshiSquad | Palworld | PalworldWorld | Enshrouded | SevenDays | DysonSphere | P3r | P4g | Ffx2 | P5r | P5s | Ffx | Metro | Yakuza0 | YakuzaDe | Kiwami
+        | DyingLight | Witcher3 | Cyberpunk | Kenshi | KenshiSquad | Palworld | PalworldWorld | Enshrouded | SevenDays | DysonSphere | Astroneer | P3r | P4g | Ffx2 | P5r | P5s | Ffx | Metro | Yakuza0 | YakuzaDe | Kiwami
         | Ffxv | DeathStranding2 | DeathStranding1 | Andromeda | Inquisition | Gow2018 | GowRagnarok | Cairn | Borderlands | Borderlands3 | Wonderlands
         | TruckSim | X4 | Mgsv | TotalWar | GrimDawn | TitanQuest | Torchlight1 | Torchlight2 | Fallout12 | DeusEx | Kotor | Nwn | Infinity | DragonAge
         | HalfLife | HalfLife2 | Silksong | Undertale | Deltarune | VampireSurvivors | Brotato | Inscryption | Noita | DeadCells | DarkestDungeon | DarkestDungeon2 | Octopath | LastEpoch | Dos2 | Bg3
@@ -336,6 +336,7 @@ pub(crate) fn samples() -> Vec<(Vec<u8>, &'static str)> {
         (enshrouded::tests::sample(), "character1.ksd"),
         (sdtd::tests::sample(), "player.ttp"),
         (dyson_sphere::tests::sample(), "_lastexit_.dsv"),
+        (astroneer::tests::sample(), "SAVE_1.savegame"),
         (forest::tests::whole(), "__RESUME__"),
         (valheim::tests::synthetic(37), "hero.fch"),
         (valheim::tests::synthetic_packed(), "hero.fch"),

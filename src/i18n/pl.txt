@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# src/game_ui/astroneer.rs
+
+Full stacks
+= Pełne stosy
+
+Astroneer
+= Astroneer
+
+Astroneer save: unpacked for you and packed again on save.
+= Zapis Astroneer: rozpakowany automatycznie i ponownie spakowany przy zapisie.
+
+Everything lying in the world, in storage and in canisters.
+= Wszystko, co leży w świecie, w magazynach i w kanistrach.
+
+Fills every part-used pack of tethers, extenders, oxygen filters, power cells and glowsticks.
+= Uzupełnia każdą napoczętą paczkę lin, przedłużaczy, filtrów tlenu, ogniw energii i świetlików.
+
+Fills every part-used resource you carry or left in the world, and every canister that already holds one. Empty canisters stay empty.
+= Uzupełnia każdy napoczęty surowiec, który niesiesz lub zostawiono w świecie, oraz każdy kanister, który już coś zawiera. Puste kanistry pozostają puste.
+
+Game screen: research bytes, the resources, canisters and packs in your backpack, and every part-used stack and big canister in the world. Max crafting materials fills the resources, and another button refills tethers, filters, extenders and power cells
+= Ekran gry: bajty badań, surowce, kanistry i paczki w plecaku oraz każdy napoczęty stos i duży kanister w świecie. Jeden przycisk uzupełnia surowce, drugi liny, filtry, przedłużacze i ogniwa energii
+
+Holds
+= Zawiera
+
+Part-used resources and packs, and every big canister that holds something.
+= Napoczęte surowce i paczki oraz każdy duży kanister, który coś zawiera.
+
+Refill tethers and packs
+= Uzupełnij liny i paczki
+
+Research bytes
+= Bajty badań
+
+Schematics unlocked
+= Odblokowane schematy
+
 # src/game_ui/seven_days.rs
 
 7 Days to Die
@@ -40143,9 +40181,6 @@ Larian save package: its game data is unpacked here and packed again, with the p
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = Zapis Unreal z długością na początku: rozpakowany za ciebie i pakowany z powrotem przy zapisie.
-
-Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.
-= Zapis Astroneer: rozpakowany za ciebie i pakowany z powrotem przy zapisie. Użyj wyszukiwania wartości, aby znaleźć znaną ci liczbę (np. twoje Bajty), a potem ją zmień.
 
 Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.
 = Zapis Remnant 2: rozpakowany za ciebie; jego CRC-32 jest liczone od nowa i jest pakowany z powrotem przy zapisie. Użyj wyszukiwania wartości, aby znaleźć znaną ci liczbę (np. złom), a potem ją zmień.

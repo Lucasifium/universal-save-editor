@@ -276,6 +276,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [FileDBReader (Anno FileDB / BBDom layout; facts, no code)](https://github.com/anno-mods/FileDBReader) | anno-mods | facts only (no licence file; no code used) |
 | [RDAExplorer (Anno RDA 2.2 archive layout; facts, no code)](https://github.com/lysannschlegel/RDAExplorer) | lysannschlegel | facts only (no licence file; no code used) |
 | [astroneer-save (Astroneer container: magic, sizes and the 4 KiB zlib window; facts, no code)](https://github.com/NotFabii/astroneer-save-editor) | NotFabii | MIT |
+| [astroneer-viewer (Astroneer level layout)](https://github.com/dcversus/astroneer-viewer) | dcversus | GPL-3.0 |
 | [satisfactory-file-parser (Satisfactory save chunk layout, levels, object headers and property tags; facts, no code)](https://github.com/etothepii4/satisfactory-file-parser) | etothepii4 | MIT |
 | [SatisfactoryTools (Satisfactory item names, stack sizes, fluid and radioactive flags; facts from its game data, no code or images)](https://github.com/greeny/SatisfactoryTools) | greeny | MIT |
 | [civ7-save-editor (Civilization VII container; facts, no code)](https://github.com/iqqmuT/civ7-save-editor) and [civ7-save-parser (Civilization VII header chunks, markers and player slots; sample saves used for checking, not included)](https://github.com/pydt/civ7-save-parser) | Tuomas Jaakola; Mike Rosack and playyourdamnturn.com | MIT |
@@ -405,6 +406,7 @@ Copyright notices of the projects above whose code or tables were used:
 - LSLib (Larian LSPK package, LSF resource and Osiris story layouts, ported): Copyright (c) Norbyte. Licensed under MIT.
 - enshrouded-game-editor (Enshrouded character file layout): Copyright (c) 2026 SergeiRomanovi4. Licensed under MIT.
 - Enshrouded-Save-Editor (Enshrouded item and skill names, ids and stack sizes): Copyright (c) 2026 Nicolas Ferreira. Licensed under MIT.
+- astroneer-viewer (Astroneer level layout): Copyright (c) 2026 dcversus. Licensed under GPL-3.0.
 - SaveRepair (Dyson Sphere Program save layout): Copyright (c) 2026 SaveRepair contributors. Licensed under MIT.
 - dsvfile (Dyson Sphere Program storage layout and item names): Copyright (c) 2021 phoenixx-666. Licensed under MIT.
 - valheim-fch-editor (Valheim character layout, skill ids): Copyright (c) 2021 cQuaid. Licensed under MIT.

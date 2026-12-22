@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/astroneer.rs
+
+Full stacks
+= 満タンのスタック
+
+Astroneer
+= Astroneer
+
+Astroneer save: unpacked for you and packed again on save.
+= Astroneerのセーブ：自動で展開され、保存時に再び圧縮されます。
+
+Everything lying in the world, in storage and in canisters.
+= ワールド、保管庫、キャニスターにあるものすべての合計です。
+
+Fills every part-used pack of tethers, extenders, oxygen filters, power cells and glowsticks.
+= 使いかけのテザー、延長ケーブル、酸素フィルター、パワーセル、グロースティックの束をすべて満タンにします。
+
+Fills every part-used resource you carry or left in the world, and every canister that already holds one. Empty canisters stay empty.
+= 持ち歩いている、またはワールドに置いた使いかけの資源と、すでに中身のあるキャニスターをすべて満タンにします。空のキャニスターは空のままです。
+
+Game screen: research bytes, the resources, canisters and packs in your backpack, and every part-used stack and big canister in the world. Max crafting materials fills the resources, and another button refills tethers, filters, extenders and power cells
+= ゲーム画面：研究バイト、バックパックの資源・キャニスター・束、ワールドにある使いかけのスタックと大型キャニスター。資源を満タンにするボタンと、テザー、フィルター、延長ケーブル、パワーセルを補充するボタンがあります
+
+Holds
+= 中身
+
+Part-used resources and packs, and every big canister that holds something.
+= 使いかけの資源と束、そして中身のある大型キャニスターです。
+
+Refill tethers and packs
+= テザーと束を補充
+
+Research bytes
+= 研究バイト
+
+Schematics unlocked
+= 解除した設計図
+
 # src/game_ui/seven_days.rs
 
 7 Days to Die
@@ -40128,9 +40166,6 @@ Larian save package: its game data is unpacked here and packed again, with the p
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = 先頭に長さがある Unreal のセーブ：自動で展開され、保存時に再パックされます。
-
-Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.
-= Astroneer のセーブ：自動で展開され、保存時に再パックされます。値の検索で分かっている数値（Bytes など）を探して変更してください。
 
 Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.
 = Remnant 2 のセーブ：自動で展開されます。CRC-32 は再計算され、保存時に再パックされます。値の検索で分かっている数値（スクラップなど）を探して変更してください。

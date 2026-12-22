@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Procurar de novo nos discos
 
+# src/game_ui/astroneer.rs
+
+Full stacks
+= Pilhas cheias
+
+Astroneer
+= Astroneer
+
+Astroneer save: unpacked for you and packed again on save.
+= Save de Astroneer: descompactado para você e compactado de novo ao salvar.
+
+Everything lying in the world, in storage and in canisters.
+= Tudo o que está no mundo, em armazenamento e em recipientes.
+
+Fills every part-used pack of tethers, extenders, oxygen filters, power cells and glowsticks.
+= Enche todo pacote já usado de amarras, extensores, filtros de oxigênio, células de energia e bastões luminosos.
+
+Fills every part-used resource you carry or left in the world, and every canister that already holds one. Empty canisters stay empty.
+= Enche todo recurso já usado que você carrega ou deixou no mundo, e todo recipiente que já contém um. Recipientes vazios continuam vazios.
+
+Game screen: research bytes, the resources, canisters and packs in your backpack, and every part-used stack and big canister in the world. Max crafting materials fills the resources, and another button refills tethers, filters, extenders and power cells
+= Tela do jogo: bytes de pesquisa, recursos, recipientes e pacotes da mochila, e toda pilha já usada e recipiente grande do mundo. Um botão enche os recursos e outro reabastece amarras, filtros, extensores e células de energia
+
+Holds
+= Contém
+
+Part-used resources and packs, and every big canister that holds something.
+= Recursos e pacotes já usados, e todo recipiente grande que contém algo.
+
+Refill tethers and packs
+= Reabastecer amarras e pacotes
+
+Research bytes
+= Bytes de pesquisa
+
+Schematics unlocked
+= Esquemas desbloqueados
+
 # src/game_ui/seven_days.rs
 
 7 Days to Die
@@ -40142,9 +40180,6 @@ Larian save package: its game data is unpacked here and packed again, with the p
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = Save de Unreal com um tamanho na frente: descompactado para você e compactado de novo ao salvar.
-
-Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.
-= Save de Astroneer: descompactado para você e compactado de novo ao salvar. Use a busca de valores para achar um número que você conhece (por exemplo seus Bytes) e mude-o.
 
 Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.
 = Save de Remnant 2: descompactado para você; seu CRC-32 é recalculado e ele é compactado de novo ao salvar. Use a busca de valores para achar um número que você conhece (por exemplo sua sucata) e mude-o.

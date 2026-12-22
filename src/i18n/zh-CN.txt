@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# src/game_ui/astroneer.rs
+
+Full stacks
+= 满的堆叠
+
+Astroneer
+= Astroneer
+
+Astroneer save: unpacked for you and packed again on save.
+= Astroneer 存档：已自动解包，保存时会重新打包。
+
+Everything lying in the world, in storage and in canisters.
+= 世界中、仓储里和罐子里的全部资源。
+
+Fills every part-used pack of tethers, extenders, oxygen filters, power cells and glowsticks.
+= 把用过一部分的系绳、延长线、氧气过滤器、能量电池和荧光棒都补满。
+
+Fills every part-used resource you carry or left in the world, and every canister that already holds one. Empty canisters stay empty.
+= 把你携带的和留在世界里的、用过一部分的资源全部补满，已装有资源的罐子也会装满。空罐子保持为空。
+
+Game screen: research bytes, the resources, canisters and packs in your backpack, and every part-used stack and big canister in the world. Max crafting materials fills the resources, and another button refills tethers, filters, extenders and power cells
+= 游戏界面：研究字节，背包里的资源、罐子和补给包，以及世界中每个用过一部分的堆叠和大型罐子。一个按钮补满资源，另一个补满系绳、过滤器、延长线和能量电池
+
+Holds
+= 内容物
+
+Part-used resources and packs, and every big canister that holds something.
+= 用过一部分的资源和补给包，以及所有装有东西的大型罐子。
+
+Refill tethers and packs
+= 补满系绳和补给包
+
+Research bytes
+= 研究字节
+
+Schematics unlocked
+= 已解锁图纸
+
 # src/game_ui/seven_days.rs
 
 7 Days to Die
@@ -40134,9 +40172,6 @@ Larian save package: its game data is unpacked here and packed again, with the p
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = 开头带长度的 Unreal 存档：已为你解包，保存时重新打包。
-
-Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.
-= Astroneer 存档：已为你解包，保存时重新打包。用数值搜索找到一个你知道的数字（例如 Bytes），然后修改它。
 
 Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.
 = 遗迹 2 存档：已为你解包；重新计算 CRC-32，保存时重新打包。用数值搜索找到一个你知道的数字（例如废料），然后修改它。

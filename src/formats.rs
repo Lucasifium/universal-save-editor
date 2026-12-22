@@ -2116,7 +2116,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         return Some((Layer::SizePrefixedGvas, data[4..].to_vec()));
     }
     if let Some(body) = fmt::uepack::astro_open(data) {
-        ctx.hint = Some(tx("Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.").into());
+        ctx.hint = Some(tx("Astroneer save: unpacked for you and packed again on save.").into());
         return Some((Layer::Astroneer, body));
     }
     // Midnight Suns saves use the same chunks but have a screen of their own.

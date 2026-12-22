@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/astroneer.rs
+
+Full stacks
+= Tam yığınlar
+
+Astroneer
+= Astroneer
+
+Astroneer save: unpacked for you and packed again on save.
+= Astroneer kaydı: sizin için açılır ve kaydederken yeniden paketlenir.
+
+Everything lying in the world, in storage and in canisters.
+= Dünyada, depolarda ve bidonlarda bulunan her şey.
+
+Fills every part-used pack of tethers, extenders, oxygen filters, power cells and glowsticks.
+= Kullanılmış her bağlantı, uzatma, oksijen filtresi, güç hücresi ve ışık çubuğu paketini doldurur.
+
+Fills every part-used resource you carry or left in the world, and every canister that already holds one. Empty canisters stay empty.
+= Taşıdığınız ya da dünyada bıraktığınız yarım kalmış her kaynağı ve içinde zaten kaynak olan her bidonu doldurur. Boş bidonlar boş kalır.
+
+Game screen: research bytes, the resources, canisters and packs in your backpack, and every part-used stack and big canister in the world. Max crafting materials fills the resources, and another button refills tethers, filters, extenders and power cells
+= Oyun ekranı: araştırma baytları, sırt çantasındaki kaynaklar, bidonlar ve paketler, dünyadaki yarım kalmış her yığın ve büyük bidon. Bir düğme kaynakları doldurur, bir diğeri bağlantıları, filtreleri, uzatmaları ve güç hücrelerini yeniler
+
+Holds
+= İçeriği
+
+Part-used resources and packs, and every big canister that holds something.
+= Yarım kalmış kaynaklar ve paketler ile içinde bir şey olan her büyük bidon.
+
+Refill tethers and packs
+= Bağlantıları ve paketleri doldur
+
+Research bytes
+= Araştırma baytları
+
+Schematics unlocked
+= Açılan şemalar
+
 # src/game_ui/seven_days.rs
 
 7 Days to Die
@@ -40140,9 +40178,6 @@ Larian save package: its game data is unpacked here and packed again, with the p
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = Başında uzunluk olan Unreal kaydı: sizin için açıldı ve kaydederken yeniden paketlenir.
-
-Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.
-= Astroneer kaydı: sizin için açıldı ve kaydederken yeniden paketlenir. Bildiğiniz bir sayıyı (örneğin Byte'larınızı) Değer araması ile bulun, sonra değiştirin.
 
 Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.
 = Remnant 2 kaydı: sizin için açıldı; CRC-32'si yeniden hesaplanır ve kaydederken yeniden paketlenir. Bildiğiniz bir sayıyı (örneğin hurdanızı) Değer araması ile bulun, sonra değiştirin.

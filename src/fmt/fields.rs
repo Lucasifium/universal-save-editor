@@ -47,6 +47,9 @@ pub enum Kind {
     PercentF32,
     /// The same share kept in one byte (255 is all of it).
     PercentU8,
+    /// An amount kept as whole parts in a signed 32-bit integer, this many to one, shown and
+    /// edited with at most two decimals.
+    PartsI32(u32),
 }
 
 fn from_bcd(mut n: u64) -> u64 {
@@ -167,6 +170,7 @@ pub fn read(d: &[u8], at: usize, kind: Kind, be: bool) -> Option<Value> {
         Kind::Fixed8U32 => Value::from(u(4) >> 8),
         Kind::PercentF32 => crate::tree::num((f64::from(f32::from_bits(u(4) as u32)) * 1000.0).round() / 10.0),
         Kind::PercentU8 => crate::tree::num((f64::from(b[0]) / 0.255).round() / 10.0),
+        Kind::PartsI32(one) => crate::tree::num((f64::from(u(4) as u32 as i32) / f64::from(one) * 100.0).round() / 100.0),
     })
 }
 
@@ -240,6 +244,18 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
             } else {
                 u64::from(cents as i64 as i32 as u32)
             }
+        }
+        Kind::PartsI32(one) => {
+            let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected an amount")?;
+            let most = i64::from(i32::MAX) / i64::from(one);
+            let (lo, hi) = l.range.map_or((0, most), |(a, b)| (a.max(0), b.min(most)));
+            if f < lo as f64 || f > hi as f64 {
+                return Err(format!("must be between {lo} and {hi}"));
+            }
+            if ((f * 100.0).round() / 100.0 - f).abs() > 1e-6 {
+                return Err("at most two decimal places".into());
+            }
+            u64::from((f * f64::from(one)).round() as u32)
         }
         Kind::Bcd8 | Kind::Bcd16 => {
             let top = if l.kind == Kind::Bcd8 { 99 } else { 9999 };
@@ -394,7 +410,7 @@ impl Backend for FieldsBackend {
             // Above 16,777,216 a 32-bit float can't hold every whole number.
             Kind::F32Int => v.as_i64().map_or(v, |n| Value::from(n as f32 as i64)),
             // Money is shown as a decimal number, so `500` and `500.0` are the same amount.
-            Kind::CentsF32 | Kind::CentsI32 | Kind::TenthsI32 | Kind::PercentF32 | Kind::PercentU8 => v.as_f64().map_or(v, crate::tree::num),
+            Kind::CentsF32 | Kind::CentsI32 | Kind::TenthsI32 | Kind::PercentF32 | Kind::PercentU8 | Kind::PartsI32(_) => v.as_f64().map_or(v, crate::tree::num),
             _ => v,
         }
     }
