@@ -134,4 +134,10 @@ mod tests {
         assert!(parse(&save()[..5000]).is_ok());
         assert!(parse(&save()[..400]).is_err());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("save", &save(), 30);
+    }
 }

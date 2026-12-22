@@ -128,4 +128,10 @@ mod tests {
         let view = parse(&t.to_bytes().unwrap()).unwrap().view;
         assert_eq!((&view["Ammunition"]["Light ammo"], &view["Player"]["Skill points"]), (&200.into(), &10.into()));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("save", &save(), 30);
+    }
 }
