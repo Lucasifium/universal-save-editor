@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Starbound: add any item to your bags by name, learn techs and recipes, and pick which techs to use.
 - Kenshi: change faction relations, learn research, set weapon and armour grades, and put items into backpacks
 - Oxygen Not Included: the map now opens for colonies where it said it couldn't be read.
 - Oxygen Not Included: give duplicants the traits, interests and skills you want, fill their health and food, clear their stress, and set how much every geyser gives.

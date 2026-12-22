@@ -889,6 +889,62 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2}포인트 중 {1} 사용
 
+# src/game_ui/starbound.rs
+
+Learn all in this list
+= 이 목록 모두 배우기
+
+Learn all techs
+= 모든 테크 배우기
+
+Tick a tech to learn it, then choose which one to use.
+= 테크를 체크해 배운 다음 사용할 것을 고르세요.
+
+Unlocks every tech at the tech console. No tech cards are used.
+= 테크 콘솔의 모든 테크를 잠금 해제합니다. 테크 카드는 쓰지 않습니다.
+
+Armor and clothes
+= 방어구와 옷
+
+Weapons and tools
+= 무기와 도구
+
+Materials and medicine
+= 재료와 약
+
+Blocks and platforms
+= 블록과 발판
+
+Furniture and objects
+= 가구와 물건
+
+Distortion Sphere
+= 왜곡 구체
+
+Aqua Sphere
+= 물 구체
+
+Spike Sphere
+= 가시 구체
+
+Sonic Sphere
+= 음속 구체
+
+Sprint
+= 질주
+
+Blink Dash
+= 순간 대시
+
+Pulse Jump
+= 펄스 점프
+
+Multi Jump
+= 다중 점프
+
+Rocket Jump
+= 로켓 점프
+
 # src/game_ui/kenshi.rs
 
 Game screen: cats, faction relations and research (quick.save), and each squad member's attributes, skills, health and bags (.platoon files)
@@ -1808,6 +1864,9 @@ Pick an item
 = 아이템 선택
 
 # src/games.rs
+
+Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
+= 게임 화면: 가방별 아이템(이름으로 추가), 픽셀과 기타 화폐, 테크, 제작법, 우주선, 체력과 식량
 
 Ammonomicon
 = 아모노미콘
@@ -30579,9 +30638,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled. Checked on a public save
 = 게임 화면: pg(돈), 난이도, 각 파티원의 레벨, 경험치, HP, MP, 특수 능력 포인트, 캐릭터 능력치 상승분, 가방에 있는 아이템별 개수. SAVE 헤더와 zlib 압축을 처리합니다. 공개 세이브로 확인했으며
-
-Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has. Checked on a real character save
-= 게임 화면: 픽셀과 기타 화폐, 모든 가방의 아이템 개수(제작 재료 최대로 버튼으로 광석, 주괴, 천 등 기본 게임 재료를 1000까지 채울 수 있음), 체력, 에너지, 음식, 우주선 레벨, 승무원 수, 연료 탱크, 사망 횟수, 플레이 시간. 각 값은 개별적으로 다시 기록되며 파일의 나머지는 유지됩니다. 얼리 액세스(1.0 이전) 캐릭터는 이전 구조에 있는 항목으로 열립니다. 실제 캐릭터 세이브로 확인했으며
 
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS; checked on a public save
 = 게임 화면: 플레이 시간, 근무, 조우, 각 구역의 경험치와 근무 별. 일반 Unreal GVAS이며, 공개 세이브로 확인했습니다

@@ -889,6 +889,62 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {1} de {2} pontos usados
 
+# src/game_ui/starbound.rs
+
+Learn all in this list
+= Aprender tudo desta lista
+
+Learn all techs
+= Aprender todas as técnicas
+
+Tick a tech to learn it, then choose which one to use.
+= Marque uma técnica para aprendê-la e depois escolha qual usar.
+
+Unlocks every tech at the tech console. No tech cards are used.
+= Desbloqueia todas as técnicas do console. Nenhum cartão é gasto.
+
+Armor and clothes
+= Armaduras e roupas
+
+Weapons and tools
+= Armas e ferramentas
+
+Materials and medicine
+= Materiais e remédios
+
+Blocks and platforms
+= Blocos e plataformas
+
+Furniture and objects
+= Móveis e objetos
+
+Distortion Sphere
+= Esfera de distorção
+
+Aqua Sphere
+= Esfera aquática
+
+Spike Sphere
+= Esfera de espinhos
+
+Sonic Sphere
+= Esfera sônica
+
+Sprint
+= Corrida
+
+Blink Dash
+= Arrancada piscante
+
+Pulse Jump
+= Salto de pulso
+
+Multi Jump
+= Salto múltiplo
+
+Rocket Jump
+= Salto foguete
+
 # src/game_ui/kenshi.rs
 
 Game screen: cats, faction relations and research (quick.save), and each squad member's attributes, skills, health and bags (.platoon files)
@@ -1808,6 +1864,9 @@ Pick an item
 = Escolha um item
 
 # src/games.rs
+
+Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
+= Tela do jogo: itens por nome em cada bolsa, pixels e outras moedas, técnicas, receitas, a nave, saúde e comida
 
 Ammonomicon
 = Ammonomicon
@@ -30588,9 +30647,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled. Checked on a public save
 = Tela do jogo: pg (dinheiro), a dificuldade, o nível, experiência, HP e MP de cada membro do grupo, pontos de habilidade especial e os aumentos de atributos do personagem, e quantos de cada item há na bolsa; o cabeçalho SAVE e a compactação zlib são tratados. Verificado em um save público
-
-Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has. Checked on a real character save
-= Tela do jogo: pixels e outras moedas, quantidades de itens em cada bolsa com um botão Materiais de criação no máximo (minérios, barras, tecidos e outros materiais do jogo base até 1000), saúde, energia e comida, nível da nave, tamanho da tripulação e tanque de combustível, mortes e tempo de jogo; cada valor é regravado individualmente e o resto do arquivo é mantido. Personagens do acesso antecipado (antes da 1.0) abrem com o que o layout mais antigo deles tem. Verificado em um save de personagem real
 
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS; checked on a public save
 = Tela do jogo: tempo de jogo, turnos, encontros e a experiência e as estrelas de serviço de cada distrito. Unreal GVAS simples; verificado em um save público

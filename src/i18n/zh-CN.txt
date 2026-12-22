@@ -889,6 +889,62 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}：已用 {1}/{2} 点
 
+# src/game_ui/starbound.rs
+
+Learn all in this list
+= 学会此列表中的全部
+
+Learn all techs
+= 学会全部科技
+
+Tick a tech to learn it, then choose which one to use.
+= 勾选科技即可学会，然后选择要使用的科技。
+
+Unlocks every tech at the tech console. No tech cards are used.
+= 解锁科技控制台中的全部科技，不消耗科技卡。
+
+Armor and clothes
+= 护甲与服装
+
+Weapons and tools
+= 武器与工具
+
+Materials and medicine
+= 材料与药品
+
+Blocks and platforms
+= 方块与平台
+
+Furniture and objects
+= 家具与物件
+
+Distortion Sphere
+= 扭曲球
+
+Aqua Sphere
+= 水球
+
+Spike Sphere
+= 尖刺球
+
+Sonic Sphere
+= 音速球
+
+Sprint
+= 冲刺
+
+Blink Dash
+= 闪现冲刺
+
+Pulse Jump
+= 脉冲跳
+
+Multi Jump
+= 多段跳
+
+Rocket Jump
+= 火箭跳
+
 # src/game_ui/kenshi.rs
 
 Game screen: cats, faction relations and research (quick.save), and each squad member's attributes, skills, health and bags (.platoon files)
@@ -1808,6 +1864,9 @@ Pick an item
 = 选择物品
 
 # src/games.rs
+
+Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
+= 游戏界面：各背包中的物品（按名称添加）、像素和其他货币、科技、配方、飞船、生命与食物
 
 Ammonomicon
 = 枪械图鉴
@@ -30583,9 +30642,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled. Checked on a public save
 = 游戏界面：pg（金钱）、难度、每位队伍成员的等级、经验、HP 和 MP、特殊能力点和角色属性提升，以及背包中每种物品的数量；SAVE 头部和 zlib 压缩会被处理。已在公开存档上检查
-
-Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has. Checked on a real character save
-= 游戏界面：pixels 和其他货币、每个背包中的物品数量（带有“制作材料拉满”按钮，可将矿石、金属锭、布料及其他本体游戏材料补满至 1000）、生命值、能量和食物、飞船等级、船员规模和燃料箱、死亡次数和游戏时间；每个数值都单独重写，文件的其余部分保持不变。抢先体验期（1.0 之前）的角色会按其较旧布局所含的内容打开。已在真实角色存档上检查
 
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS; checked on a public save
 = 游戏界面：游戏时间、班次、遭遇次数以及每个辖区的经验和值勤星级。纯 Unreal GVAS；已在公开存档上检查

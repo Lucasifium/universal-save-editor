@@ -889,6 +889,62 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2}ポイント中{1}使用
 
+# src/game_ui/starbound.rs
+
+Learn all in this list
+= この一覧をすべて習得
+
+Learn all techs
+= すべてのテックを習得
+
+Tick a tech to learn it, then choose which one to use.
+= テックにチェックを入れると習得します。そのあと、使うものを選んでください。
+
+Unlocks every tech at the tech console. No tech cards are used.
+= テックコンソールのすべてのテックを解放します。テックカードは消費しません。
+
+Armor and clothes
+= 防具と衣服
+
+Weapons and tools
+= 武器と道具
+
+Materials and medicine
+= 素材と薬
+
+Blocks and platforms
+= ブロックと足場
+
+Furniture and objects
+= 家具とオブジェクト
+
+Distortion Sphere
+= ディストーションスフィア
+
+Aqua Sphere
+= アクアスフィア
+
+Spike Sphere
+= スパイクスフィア
+
+Sonic Sphere
+= ソニックスフィア
+
+Sprint
+= スプリント
+
+Blink Dash
+= ブリンクダッシュ
+
+Pulse Jump
+= パルスジャンプ
+
+Multi Jump
+= マルチジャンプ
+
+Rocket Jump
+= ロケットジャンプ
+
 # src/game_ui/kenshi.rs
 
 Game screen: cats, faction relations and research (quick.save), and each squad member's attributes, skills, health and bags (.platoon files)
@@ -1808,6 +1864,9 @@ Pick an item
 = アイテムを選択
 
 # src/games.rs
+
+Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
+= ゲーム画面：各バッグのアイテム（名前で追加）、ピクセルなどの通貨、テック、レシピ、船、体力と食料
 
 Ammonomicon
 = アモノミコン
@@ -30577,9 +30636,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled. Checked on a public save
 = ゲーム画面: pg (所持金)、難易度、各パーティメンバーのレベル、経験値、HP、MP、特殊アビリティポイント、キャラクターのステータス上昇、バッグ内の各アイテムの数。SAVE ヘッダーと zlib 圧縮にも対応しています。公開セーブで確認済みですが
-
-Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has. Checked on a real character save
-= ゲーム画面: ピクセルとその他の通貨、すべてのバッグのアイテム数 (鉱石、インゴット、布など基本ゲームの素材を 1000 まで増やす「クラフト素材を最大に」ボタン付き)、体力、エネルギー、食料、船のレベル、乗組員数、燃料タンク、死亡回数、プレイ時間。各値は個別に書き換えられ、ファイルの残りはそのまま保たれます。アーリーアクセスのキャラクター (1.0 より前) は、古いレイアウトが持つ範囲で開きます。実際のキャラクターセーブで確認済みですが
 
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS; checked on a public save
 = ゲーム画面: プレイ時間、シフト、遭遇回数、各地区の経験値と任務の星。プレーンな Unreal GVAS です。公開セーブで確認済みですが

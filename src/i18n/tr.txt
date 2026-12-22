@@ -889,6 +889,62 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2} puandan {1} kullanıldı
 
+# src/game_ui/starbound.rs
+
+Learn all in this list
+= Bu listedekilerin hepsini öğren
+
+Learn all techs
+= Tüm teknikleri öğren
+
+Tick a tech to learn it, then choose which one to use.
+= Öğrenmek için bir tekniği işaretleyin, sonra hangisinin kullanılacağını seçin.
+
+Unlocks every tech at the tech console. No tech cards are used.
+= Teknik konsolundaki tüm teknikleri açar. Teknik kartı harcanmaz.
+
+Armor and clothes
+= Zırhlar ve giysiler
+
+Weapons and tools
+= Silahlar ve aletler
+
+Materials and medicine
+= Malzemeler ve ilaçlar
+
+Blocks and platforms
+= Bloklar ve platformlar
+
+Furniture and objects
+= Mobilyalar ve nesneler
+
+Distortion Sphere
+= Bozulma Küresi
+
+Aqua Sphere
+= Su Küresi
+
+Spike Sphere
+= Dikenli Küre
+
+Sonic Sphere
+= Sonik Küre
+
+Sprint
+= Depar
+
+Blink Dash
+= Işınlanma Atılımı
+
+Pulse Jump
+= Darbe Sıçraması
+
+Multi Jump
+= Çoklu Sıçrama
+
+Rocket Jump
+= Roket Sıçraması
+
 # src/game_ui/kenshi.rs
 
 Game screen: cats, faction relations and research (quick.save), and each squad member's attributes, skills, health and bags (.platoon files)
@@ -1808,6 +1864,9 @@ Pick an item
 = Bir eşya seç
 
 # src/games.rs
+
+Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
+= Oyun ekranı: her çantada adıyla eşyalar, pikseller ve diğer para birimleri, teknikler, tarifler, gemi, sağlık ve yiyecek
 
 Ammonomicon
 = Ammonomicon
@@ -30579,9 +30638,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled. Checked on a public save
 = Oyun ekranı: pg (para), zorluk, her ekip üyesinin seviyesi, deneyimi, HP'si ve MP'si, özel yetenek puanları ve karakter istatistik artışları ile çantadaki her eşyadan kaç tane olduğu; SAVE başlığı ve zlib paketleme işlenir. Herkese açık bir kayıtta denetlendi
-
-Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has. Checked on a real character save
-= Oyun ekranı: pikseller ve diğer para birimleri, her çantadaki eşya sayıları ve Üretim malzemelerini en üste çıkar düğmesi (cevherler, külçeler, kumaş ve diğer temel oyun malzemeleri 1000'e kadar), can, enerji ve yiyecek, gemi seviyesi, mürettebat sayısı ve yakıt deposu, ölümler ve oynama süresi; her değer tek başına yeniden yazılır ve dosyanın geri kalanı korunur. Erken erişim karakterleri (1.0 öncesi) eski düzenlerinin içerdikleriyle açılır. Gerçek bir karakter kaydında denetlendi
 
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS; checked on a public save
 = Oyun ekranı: oynama süresi, vardiyalar, karşılaşmalar ile her bölgenin deneyimi ve görev yıldızları. Düz Unreal GVAS; herkese açık bir kayıtta denetlendi
