@@ -287,8 +287,10 @@ fn set_style(ctx: &egui::Context, dark: bool) {
     ]
     .into();
     style.spacing.item_spacing = egui::vec2(8.0, 6.0);
-    style.spacing.button_padding = egui::vec2(10.0, 5.0);
-    style.spacing.interact_size.y = 26.0;
+    // Buttons, drop-downs and text boxes all come out one height (the typeface's lines are
+    // tall, so more padding than this made buttons and drop-downs taller than the boxes).
+    style.spacing.button_padding = egui::vec2(10.0, 3.0);
+    style.spacing.interact_size.y = 28.0;
 
     style.visuals = visuals(dark);
     let theme = if dark { egui::Theme::Dark } else { egui::Theme::Light };
@@ -322,20 +324,22 @@ pub fn visuals(dark: bool) -> egui::Visuals {
         v.selection.bg_fill = Color32::from_rgb(38, 52, 94);
         v.selection.stroke = Stroke::new(1.0_f32, ACCENT);
         for w in [&mut v.widgets.inactive, &mut v.widgets.open] {
-            w.weak_bg_fill = Color32::from_rgb(24, 35, 62);
-            w.bg_fill = Color32::from_rgb(24, 35, 62);
+            w.weak_bg_fill = Color32::from_rgb(32, 45, 80);
+            w.bg_fill = Color32::from_rgb(32, 45, 80);
         }
-        v.widgets.hovered.weak_bg_fill = Color32::from_rgb(34, 48, 86);
-        v.widgets.hovered.bg_fill = Color32::from_rgb(34, 48, 86);
-        v.widgets.active.weak_bg_fill = Color32::from_rgb(44, 60, 104);
-        v.widgets.active.bg_fill = Color32::from_rgb(44, 60, 104);
+        v.widgets.hovered.weak_bg_fill = Color32::from_rgb(42, 58, 100);
+        v.widgets.hovered.bg_fill = Color32::from_rgb(42, 58, 100);
+        v.widgets.active.weak_bg_fill = Color32::from_rgb(52, 70, 118);
+        v.widgets.active.bg_fill = Color32::from_rgb(52, 70, 118);
         v.widgets.noninteractive.bg_stroke.color = Color32::from_rgb(51, 66, 107);
         // Faint ("weak") text is half-way between the text colour and this one, as are disabled
         // controls: these two keep faint text readable.
         v.widgets.noninteractive.fg_stroke.color = Color32::from_rgb(214, 220, 236);
         // Button text, and the text in text boxes (also where it is selected, on the selection fill).
         v.widgets.inactive.fg_stroke.color = Color32::from_rgb(214, 220, 236);
-        v.widgets.noninteractive.weak_bg_fill = Color32::from_rgb(96, 108, 140);
+        // Also what disabled controls fade towards: no lighter than a button, or a disabled
+        // button would look lit.
+        v.widgets.noninteractive.weak_bg_fill = Color32::from_rgb(46, 60, 94);
     } else {
         v.panel_fill = Color32::from_rgb(230, 235, 244);
         v.window_fill = Color32::from_rgb(246, 248, 252);
@@ -506,7 +510,7 @@ pub fn focus_ring(ctx: &egui::Context) {
 pub fn card<R>(ui: &mut egui::Ui, add: impl FnOnce(&mut egui::Ui) -> R) -> R {
     // The window colour, so striped rows (drawn in the faint colour) show inside a card.
     let fill = ui.visuals().window_fill;
-    let out = egui::Frame::none().fill(fill).inner_margin(egui::Margin::same(12.0)).show(ui, |ui| {
+    let out = egui::Frame::none().fill(fill).inner_margin(egui::Margin::same(14.0)).show(ui, |ui| {
         ui.set_width(ui.available_width());
         // Not justified, even inside `ui.columns` (whose columns are): a justified label
         // spreads its wrapped lines across the width.
