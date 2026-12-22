@@ -39730,12 +39730,6 @@ Sonja
 Sturm
 = Sturm
 
-A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
-= GBA 模拟器的 .sav 存档。最新存档的硬币和点数、已解锁的指挥官以及已解锁的战斗地图组。
-
-Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves
-= 游戏界面：最新存档的硬币和点数、已解锁的指挥官和战斗地图组；扇区的校验和会重新计算。已在公开存档上检查
-
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = 力量／魔力
@@ -40067,9 +40061,6 @@ If the name or location shows wrong letters, pick the language Windows was set t
 = 如果名称或地点显示为乱码，请选择存档时 Windows 所用的语言。这只改变文字的显示方式，不会修改存档。
 
 # Bloodborne
-A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
-= 已解密的PS4存档(请先解密)或来自 shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 的shadPS4存档。可编辑血之回响、感悟、等级、六项属性，以及背包和仓库中消耗品与素材的数量；生命值和耐力仅显示。文件没有校验和。请先关闭游戏，并且不要把编辑过的存档放到你用来在线游玩的PlayStation Network档案上。
-
 # src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
 Bonfires
 = 篝火
@@ -40097,9 +40088,6 @@ Bloodtinge
 
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = 请先关闭游戏。这是已解密的存档:PS4文件必须先解密，否则应使用shadPS4存档。修改真实的PlayStation Network档案并联网游玩可能导致账号被封禁。
-
-Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves. Editing a save on a PlayStation Network profile you play online with can get the account banned
-= 游戏界面:血之回响、感悟、等级、六项属性，以及背包和仓库中消耗品与素材的数量(生命值和耐力仅显示)。可打开已解密的PS4存档或shadPS4存档；文件没有校验和。在你用来在线游玩的PlayStation Network档案上编辑存档可能导致账号被封禁
 
 Insight
 = 感悟
@@ -46874,3 +46862,42 @@ Anima
 
 Main character
 = 主角
+
+A decrypted PS4 save, or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Close the game first, and keep an edited save off a PlayStation Network profile you play online with.
+= 已解密的 PS4 存档，或 shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005 中的 shadPS4 存档。回响、属性、武器等级、物品和材料。请先关闭游戏，不要在联机用的 PlayStation Network 账号上使用编辑过的存档。
+
+An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.
+= 模拟器的 .sav 文件。最新存档的硬币、点数、指挥官、地图、战役评级和 War Room 记录。
+
+Game screen: coins, points, COs, maps, campaign ranks and War Room records of the newest save
+= 游戏界面：最新存档的硬币、点数、指挥官、地图、战役评级和 War Room 记录
+
+Game screen: blood echoes, insight, level, attributes, weapon levels, and items and materials to add or change in your inventory and storage. Opens a decrypted PS4 save or a shadPS4 save. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= 游戏界面：血之回响、灵视、等级、属性、武器等级，以及可在携带栏和仓库中添加或更改的物品和材料。可打开已解密的 PS4 存档或 shadPS4 存档。编辑联机用的 PlayStation Network 账号的存档可能导致账号被封
+
+Advance Campaign
+= Advance 战役
+
+Advance Campaign ranks
+= Advance 战役评级
+
+Campaign ranks
+= 战役评级
+
+CO
+= 指挥官
+
+Maps
+= 地图
+
+War Room records
+= War Room 记录
+
+Kept in
+= 存放位置
+
+Stored items
+= 仓库物品
+
+Stored materials
+= 仓库材料

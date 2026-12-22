@@ -39736,12 +39736,6 @@ Sonja
 Sturm
 = Sturm
 
-A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
-= Сохранение .sav эмулятора GBA. Монеты и очки самого нового сохранения, открытые КО и открытые группы карт сражений.
-
-Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves
-= Экран игры: монеты и очки самого нового сохранения, открытые КО и группы карт сражений; контрольная сумма сектора пересчитывается. Проверено на публичных сохранениях
-
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = Сила / Магия
@@ -40073,9 +40067,6 @@ If the name or location shows wrong letters, pick the language Windows was set t
 = Если в имени или локации неправильные буквы, выберите язык Windows, на котором было сделано сохранение. Это меняет только отображение текста; сохранение не изменяется.
 
 # Bloodborne
-A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
-= Расшифрованное сохранение PS4 (сначала расшифруйте его) или сохранение shadPS4 из shadPS4\user\savedata\1\<CUSA id>\SPRJ0005. Отголоски крови, озарение, уровень, шесть характеристик и количество расходников и материалов в инвентаре и хранилище; здоровье и выносливость только показываются. У файла нет контрольной суммы. Сначала закройте игру и не кладите изменённое сохранение в профиль PlayStation Network, с которым играете онлайн.
-
 # src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
 Bonfires
 = Костры
@@ -40103,9 +40094,6 @@ Bloodtinge
 
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = Сначала закройте игру. Это расшифрованное сохранение: файл PS4 нужно сначала расшифровать, либо это сохранение shadPS4. Изменение настоящего профиля PlayStation Network и игра онлайн могут привести к блокировке аккаунта.
-
-Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves. Editing a save on a PlayStation Network profile you play online with can get the account banned
-= Экран игры: отголоски крови, озарение, уровень, шесть характеристик и количество расходников и материалов в инвентаре и хранилище (здоровье и выносливость только показываются). Открывает расшифрованное сохранение PS4 или сохранение shadPS4; у файла нет контрольной суммы. Правка сохранения в профиле PlayStation Network, с которым вы играете онлайн, может привести к блокировке аккаунта
 
 Insight
 = Озарение
@@ -46880,3 +46868,42 @@ Anima
 
 Main character
 = Главный герой
+
+A decrypted PS4 save, or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Close the game first, and keep an edited save off a PlayStation Network profile you play online with.
+= Расшифрованное сохранение PS4 или сохранение shadPS4 из shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Отголоски, характеристики, уровни оружия, предметы и материалы. Сначала закройте игру и не используйте изменённое сохранение в профиле PlayStation Network, с которым играете по сети.
+
+An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.
+= Файл .sav эмулятора. Монеты, очки, командиры, карты, ранги кампании и рекорды War Room из последнего сохранения.
+
+Game screen: coins, points, COs, maps, campaign ranks and War Room records of the newest save
+= Экран игры: монеты, очки, командиры, карты, ранги кампании и рекорды War Room из последнего сохранения
+
+Game screen: blood echoes, insight, level, attributes, weapon levels, and items and materials to add or change in your inventory and storage. Opens a decrypted PS4 save or a shadPS4 save. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= Экран игры: отголоски крови, озарение, уровень, характеристики, уровни оружия, а также предметы и материалы, которые можно добавить или изменить в инвентаре и хранилище. Открывает расшифрованное сохранение PS4 или сохранение shadPS4. За правку сохранения в профиле PlayStation Network, с которым вы играете по сети, учётную запись могут заблокировать
+
+Advance Campaign
+= Кампания Advance
+
+Advance Campaign ranks
+= Ранги кампании Advance
+
+Campaign ranks
+= Ранги кампании
+
+CO
+= Командир
+
+Maps
+= Карты
+
+War Room records
+= Рекорды War Room
+
+Kept in
+= Где лежит
+
+Stored items
+= Предметы в хранилище
+
+Stored materials
+= Материалы в хранилище

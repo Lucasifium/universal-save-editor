@@ -39736,12 +39736,6 @@ Sonja
 Sturm
 = Sturm
 
-A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
-= Bir GBA emülatörünün .sav kaydı. En yeni kaydın paraları ve puanları, açılmış KO'lar ve açılmış savaş haritası grupları.
-
-Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves
-= Oyun ekranı: en yeni kaydın paraları ve puanları, açılmış KO'lar ve savaş haritası grupları; sektörün sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarda denendi
-
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = Güç / Büyü
@@ -40073,9 +40067,6 @@ If the name or location shows wrong letters, pick the language Windows was set t
 = Ad veya konum yanlış harflerle görünüyorsa, kayıt yapıldığında Windows'un ayarlı olduğu dili seçin. Bu yalnızca metnin nasıl gösterildiğini değiştirir; kayıt değiştirilmez.
 
 # Bloodborne
-A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
-= Şifresi çözülmüş bir PS4 kaydı (önce şifresini çözün) veya shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 konumundan bir shadPS4 kaydı. Kan yankıları, içgörü, seviye, altı nitelik ve envanterde ile depoda tuttuğunuz sarf malzemeleri ve malzemelerin sayısı; sağlık ve dayanıklılık yalnızca gösterilir. Dosyada sağlama toplamı yoktur. Önce oyunu kapatın ve düzenlenmiş kaydı çevrimiçi oynadığınız bir PlayStation Network profiline koymayın.
-
 # src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
 Bonfires
 = Ateşler
@@ -40103,9 +40094,6 @@ Bloodtinge
 
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = Önce oyunu kapatın. Bu şifresi çözülmüş bir kayıttır: PS4 dosyasının önce şifresi çözülmelidir ya da bu bir shadPS4 kaydıdır. Gerçek bir PlayStation Network profilini değiştirip çevrimiçi oynamak hesabın yasaklanmasına yol açabilir.
-
-Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves. Editing a save on a PlayStation Network profile you play online with can get the account banned
-= Oyun ekranı: kan yankıları, içgörü, seviye, altı nitelik ve envanter ile depodaki sarf malzemeleri ve malzemelerin sayısı (sağlık ve dayanıklılık yalnızca gösterilir). Şifresi çözülmüş bir PS4 kaydını veya shadPS4 kaydını açar; dosyada sağlama toplamı yoktur. Çevrimiçi oynadığınız bir PlayStation Network profilindeki kaydı düzenlemek hesabın yasaklanmasına yol açabilir
 
 Insight
 = İçgörü
@@ -46880,3 +46868,42 @@ Anima
 
 Main character
 = Ana karakter
+
+A decrypted PS4 save, or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Close the game first, and keep an edited save off a PlayStation Network profile you play online with.
+= Şifresi çözülmüş bir PS4 kaydı veya shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005 içindeki bir shadPS4 kaydı. Yankılar, nitelikler, silah seviyeleri, eşyalar ve malzemeler. Önce oyunu kapatın ve düzenlenmiş kaydı çevrimiçi oynadığınız PlayStation Network profilinde kullanmayın.
+
+An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.
+= Bir emülatörün .sav dosyası. En yeni kaydın paraları, puanları, komutanları, haritaları, sefer dereceleri ve War Room rekorları.
+
+Game screen: coins, points, COs, maps, campaign ranks and War Room records of the newest save
+= Oyun ekranı: en yeni kaydın paraları, puanları, komutanları, haritaları, sefer dereceleri ve War Room rekorları
+
+Game screen: blood echoes, insight, level, attributes, weapon levels, and items and materials to add or change in your inventory and storage. Opens a decrypted PS4 save or a shadPS4 save. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= Oyun ekranı: kan yankıları, içgörü, seviye, nitelikler, silah seviyeleri ve envantere veya depoya eklenebilen ya da değiştirilebilen eşyalar ve malzemeler. Şifresi çözülmüş bir PS4 kaydını veya shadPS4 kaydını açar. Çevrimiçi oynadığınız bir PlayStation Network profilindeki kaydı düzenlemek hesabın yasaklanmasına yol açabilir
+
+Advance Campaign
+= Advance seferi
+
+Advance Campaign ranks
+= Advance seferi dereceleri
+
+Campaign ranks
+= Sefer dereceleri
+
+CO
+= Komutan
+
+Maps
+= Haritalar
+
+War Room records
+= War Room rekorları
+
+Kept in
+= Bulunduğu yer
+
+Stored items
+= Depodaki eşyalar
+
+Stored materials
+= Depodaki malzemeler

@@ -39737,12 +39737,6 @@ Sonja
 Sturm
 = Sturm
 
-A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
-= Un guardado .sav de un emulador de GBA. Las monedas y los puntos del guardado más reciente, los COs desbloqueados y los grupos de mapas de batalla desbloqueados.
-
-Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves
-= Pantalla del juego: las monedas y los puntos del guardado más reciente, los COs y los grupos de mapas de batalla desbloqueados; la suma de control del sector se recalcula. Comprobado con guardados públicos
-
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = Fuerza / Magia
@@ -40074,9 +40068,6 @@ If the name or location shows wrong letters, pick the language Windows was set t
 = Si el nombre o la ubicación muestran letras erróneas, elige el idioma que tenía Windows cuando se creó la partida. Solo cambia cómo se muestra el texto; la partida no se modifica.
 
 # Bloodborne
-A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
-= Una partida descifrada de PS4 (descífrala primero) o una partida de shadPS4 de shadPS4\user\savedata\1\<CUSA id>\SPRJ0005. Ecos de sangre, perspicacia, nivel, los seis atributos y la cantidad de consumibles y materiales que llevas y tienes en el almacén; la salud y la resistencia solo se muestran. El archivo no tiene suma de comprobación. Cierra el juego antes y no pongas una partida editada en un perfil de PlayStation Network con el que juegues en línea.
-
 # src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
 Bonfires
 = Hogueras
@@ -40104,9 +40095,6 @@ Bloodtinge
 
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = Cierra el juego antes. Es una partida descifrada: el archivo de PS4 debe descifrarse primero, o es una partida de shadPS4. Cambiar un perfil real de PlayStation Network y jugar en línea puede acarrear el bloqueo de la cuenta.
-
-Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves. Editing a save on a PlayStation Network profile you play online with can get the account banned
-= Pantalla del juego: ecos de sangre, perspicacia, nivel, los seis atributos y la cantidad de consumibles y materiales del inventario y del almacén (la salud y la resistencia solo se muestran). Abre una partida descifrada de PS4 o de shadPS4; el archivo no tiene suma de comprobación. Editar una partida en un perfil de PlayStation Network con el que juegas en línea puede acarrear el bloqueo de la cuenta
 
 Insight
 = Perspicacia
@@ -47037,3 +47025,42 @@ Anima
 
 Main character
 = Personaje principal
+
+A decrypted PS4 save, or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Close the game first, and keep an edited save off a PlayStation Network profile you play online with.
+= Una partida de PS4 descifrada o una de shadPS4 en shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Ecos, atributos, niveles de armas, objetos y materiales. Cierra antes el juego y no uses una partida editada en un perfil de PlayStation Network con el que juegues en línea.
+
+An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.
+= Un archivo .sav de emulador. Monedas, puntos, comandantes, mapas, rangos de campaña y récords de War Room de la partida más reciente.
+
+Game screen: coins, points, COs, maps, campaign ranks and War Room records of the newest save
+= Pantalla de juego: monedas, puntos, comandantes, mapas, rangos de campaña y récords de War Room de la partida más reciente
+
+Game screen: blood echoes, insight, level, attributes, weapon levels, and items and materials to add or change in your inventory and storage. Opens a decrypted PS4 save or a shadPS4 save. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= Pantalla de juego: ecos de sangre, lucidez, nivel, atributos, niveles de armas y objetos y materiales que puedes añadir o cambiar en el inventario y el almacén. Abre una partida de PS4 descifrada o una de shadPS4. Editar una partida de un perfil de PlayStation Network con el que juegas en línea puede acabar en el bloqueo de la cuenta
+
+Advance Campaign
+= Campaña Advance
+
+Advance Campaign ranks
+= Rangos de la campaña Advance
+
+Campaign ranks
+= Rangos de campaña
+
+CO
+= Comandante
+
+Maps
+= Mapas
+
+War Room records
+= Récords de War Room
+
+Kept in
+= Guardada en
+
+Stored items
+= Objetos almacenados
+
+Stored materials
+= Materiales almacenados

@@ -13,6 +13,13 @@ use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Advance Wars save";
 const SECTOR: usize = 0x1000;
+/// The maps (group, byte, bit and name) and the campaign's missions (number, whose ranks they
+/// have and where, name).
+const DATA: &str = include_str!("data/advance_wars.tsv");
+const COS: [&str; 12] = ["Nell", "Andy", "Max", "Olaf", "Sami", "Grit", "Kanbei", "Sonja", "Eagle", "Drake", "Sturm (campaign)", "Sturm"];
+const RANKS: [&str; 6] = ["E", "D", "C", "B", "A", "S"];
+const WAR_ROOM: usize = 0x52;
+const NO_RANK: u8 = 0xFF;
 
 fn check(d: &[u8], at: usize) -> u16 {
     let s = d[at..at + SECTOR].iter().enumerate().fold(0xffu32, |a, (i, &b)| if i == 6 || i == 7 { a } else { a.wrapping_add(u32::from(b)) });
@@ -51,7 +58,39 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (name, bit) in [("Special maps", 2), ("Vs. maps", 3), ("Pre-deployed maps", 4), ("3-player maps", 5), ("4-player maps", 6), ("War Room maps", 7)] {
         flag(&mut b, &["Battle maps", name], at + 0x546, bit);
     }
-    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.")))
+    b.tick(&["Save", "Advance Campaign"], at + 0x567, Kind::U8, 0);
+    let rows = |kind: &'static str| DATA.lines().map(|l| l.split('\t').collect::<Vec<_>>()).filter(move |c| c[0] == kind);
+    let mut war_room = vec![];
+    for c in rows("map") {
+        let (byte, bit): (usize, u32) = (c[2].parse().unwrap_or(0), c[3].parse().unwrap_or(0));
+        b.info(&["Maps", c[4], "Group"], c[1]);
+        b.tick(&["Maps", c[4], "Unlocked"], at + byte, Kind::U8, bit);
+        if c[1] == "War Room" {
+            war_room.push(c[4]);
+        }
+    }
+    let ranks: Vec<(String, u64)> = std::iter::once((crate::i18n::tx("None").to_string(), NO_RANK.into())).chain((0..).zip(RANKS).map(|(i, r)| (r.to_string(), i))).collect();
+    for (table, first) in [("Campaign ranks", 0x422), ("Advance Campaign ranks", 0x4AA)] {
+        for c in rows("mission") {
+            let index: usize = c[1].parse().unwrap_or(0);
+            // A mission that differs from one CO to the next has a place for each.
+            for (co, place) in c[2].bytes().enumerate().filter(|(_, p)| p.is_ascii_digit()) {
+                b.pick(&[table, c[3], ["Andy", "Max", "Sami"][co]], at + first + 4 * (index + usize::from(place - b'0')) + co, Kind::U8, &ranks);
+            }
+        }
+    }
+    let cos: Vec<(String, u64)> = (0..).zip(COS).map(|(i, c)| (c.to_string(), i)).collect();
+    for (m, map) in war_room.into_iter().enumerate() {
+        for place in 0..5 {
+            let (record, row) = (at + WAR_ROOM + 40 * m + 8 * place, format!("{map}: {}", place + 1));
+            if d[record + 2..record + 4] != [0, 0] {
+                b.pick(&["War Room records", &row, "CO"], record, Kind::U16, &cos);
+                b.ranged(&["War Room records", &row, "Days"], record + 2, Kind::U16, 1, 999);
+                b.ranged(&["War Room records", &row, "Points"], record + 4, Kind::U16, 0, 999);
+            }
+        }
+    }
+    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
 }
 
 fn fix(d: &mut Vec<u8>, touched: &[usize]) {
@@ -101,5 +140,49 @@ mod tests {
         assert_eq!(out[0xf560] & 1, 1);
         assert!(valid(&out, 0xf000));
         assert_eq!(&out[..0xf000], &d[..0xf000]);
+    }
+
+    #[test]
+    fn maps_ranks_and_records_sit_in_their_places() {
+        let mut d = sample();
+        let first = 0xf000 + WAR_ROOM + 40;
+        d[first..first + 6].copy_from_slice(&[1, 0, 12, 0, 44, 1]);
+        let c = check(&d, 0xf000);
+        d[0xf006..0xf008].copy_from_slice(&c.to_le_bytes());
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/War Room records/Moji Island: 1/Days").unwrap(), 12);
+        doc.set("/War Room records/Moji Island: 1/Points", 300.into()).unwrap();
+        doc.set("/Maps/Bean Island/Unlocked", false.into()).unwrap();
+        doc.set("/Campaign ranks/Captain Drake!/Sami", "S".into()).unwrap();
+        doc.set("/Advance Campaign ranks/Rivals!/Andy", "A".into()).unwrap();
+        assert!(doc.view.pointer("/Campaign ranks/It's War!/Max").is_none());
+        let out = doc.to_bytes().unwrap();
+        assert!(valid(&out, 0xf000));
+        assert_eq!((out[0xf549], out[0xf422 + 4 * 20 + 2], out[0xf4aa + 4 * 33]), (0xFD, 5, 4));
+        assert_eq!(parse(&out).unwrap().view, doc.view);
+    }
+
+    /// `ADVANCE_WARS_SAVES=<dir> cargo test --lib advancewars -- --ignored --nocapture`
+    #[test]
+    #[ignore]
+    fn real_saves() {
+        for f in std::fs::read_dir(std::env::var("ADVANCE_WARS_SAVES").expect("ADVANCE_WARS_SAVES")).unwrap().flatten() {
+            let d = std::fs::read(f.path()).unwrap();
+            let Ok(mut doc) = parse(&d) else { println!("no: {:?}", f.file_name()); continue };
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            let fields: Vec<String> = doc.editable.iter().map(|(p, _)| p.to_string()).collect();
+            let mut n = 0;
+            for p in &fields {
+                let new = match doc.view.pointer(p).unwrap().clone() {
+                    serde_json::Value::Bool(v) => (!v).into(),
+                    serde_json::Value::String(v) => if v == "Yes" { "No".into() } else if v == "No" { "Yes".into() } else { "S".into() },
+                    v => serde_json::Value::from(v.as_i64().unwrap() + 1),
+                };
+                n += usize::from(doc.set(p, new).is_ok());
+            }
+            let out = doc.to_bytes().unwrap();
+            assert_eq!(doc.view, parse(&out).unwrap().view);
+            println!("{:?}: {n} of {} edited, {} bytes", f.file_name(), fields.len(), out.iter().zip(&d).filter(|(a, b)| a != b).count());
+        }
     }
 }

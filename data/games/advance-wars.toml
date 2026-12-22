@@ -3,7 +3,7 @@ tab = "Save"
 accent = [200, 90, 40]
 kind = "Advance Wars save"
 markers = ["/Save/Coins", "/COs"]
-subtitle = '''A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.'''
+subtitle = '''An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.'''
 tiles = [
     ["Coins", "/Save/Coins"],
     ["Points", "/Save/Points"],
@@ -15,6 +15,7 @@ rows = [
     ["Name", "/Save/Name"],
     ["Coins", "/Save/Coins"],
     ["Points", "/Save/Points"],
+    ["Advance Campaign", "/Save/Advance Campaign"],
 ]
 
 [[sections]]
@@ -42,4 +43,39 @@ rows = [
     ["3-player maps", "/Battle maps/3-player maps"],
     ["4-player maps", "/Battle maps/4-player maps"],
     ["War Room maps", "/Battle maps/War Room maps"],
+]
+
+[[tables]]
+title = "Maps"
+path = "/Maps"
+cols = [
+    ["Group", "/Group"],
+    ["Unlocked", "/Unlocked"],
+]
+
+[[tables]]
+title = "Campaign ranks"
+path = "/Campaign ranks"
+cols = [
+    ["Andy", "/Andy"],
+    ["Max", "/Max"],
+    ["Sami", "/Sami"],
+]
+
+[[tables]]
+title = "Advance Campaign ranks"
+path = "/Advance Campaign ranks"
+cols = [
+    ["Andy", "/Andy"],
+    ["Max", "/Max"],
+    ["Sami", "/Sami"],
+]
+
+[[tables]]
+title = "War Room records"
+path = "/War Room records"
+cols = [
+    ["CO", "/CO"],
+    ["Days", "/Days"],
+    ["Points", "/Points"],
 ]

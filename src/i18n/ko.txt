@@ -39739,12 +39739,6 @@ Sonja
 Sturm
 = Sturm
 
-A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
-= GBA 에뮬레이터의 .sav 세이브입니다. 가장 최근 세이브의 코인과 포인트, 해금된 CO, 해금된 배틀 맵 그룹을 다룹니다.
-
-Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves
-= 게임 화면: 가장 최근 세이브의 코인과 포인트, 해금된 CO와 배틀 맵 그룹. 섹터의 체크섬이 다시 계산됩니다. 공개 세이브로 확인했습니다
-
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = 힘 / 마력
@@ -40076,9 +40070,6 @@ If the name or location shows wrong letters, pick the language Windows was set t
 = 이름이나 위치의 글자가 깨져 보이면 저장할 때의 Windows 언어를 선택하세요. 표시만 바뀌며 세이브 파일은 변경되지 않습니다.
 
 # Bloodborne
-A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
-= 복호화된 PS4 세이브(먼저 복호화하세요) 또는 shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 의 shadPS4 세이브. 혈의 유산, 통찰, 레벨, 여섯 가지 능력치, 소지품과 보관함에 있는 소모품과 재료의 수량을 편집합니다. 체력과 스태미나는 표시만 됩니다. 파일에 체크섬이 없습니다. 먼저 게임을 닫고, 온라인으로 플레이하는 PlayStation Network 프로필에 편집한 세이브를 넣지 마세요.
-
 # src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
 Bonfires
 = 화톳불
@@ -40106,9 +40097,6 @@ Bloodtinge
 
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = 먼저 게임을 닫으세요. 복호화된 세이브입니다. PS4 파일은 먼저 복호화해야 하며, 아니면 shadPS4 세이브여야 합니다. 실제 PlayStation Network 프로필을 변경하고 온라인에 접속하면 계정이 정지될 수 있습니다.
-
-Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves. Editing a save on a PlayStation Network profile you play online with can get the account banned
-= 게임 화면: 혈의 유산, 통찰, 레벨, 여섯 가지 능력치, 소지품과 보관함의 소모품 및 재료 수량(체력과 스태미나는 표시만). 복호화된 PS4 세이브 또는 shadPS4 세이브를 엽니다. 파일에 체크섬이 없습니다. 온라인으로 플레이하는 PlayStation Network 프로필의 세이브를 편집하면 계정이 정지될 수 있습니다
 
 Insight
 = 통찰
@@ -47041,3 +47029,42 @@ Anima
 
 Main character
 = 주인공
+
+A decrypted PS4 save, or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Close the game first, and keep an edited save off a PlayStation Network profile you play online with.
+= 복호화한 PS4 세이브 또는 shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005의 shadPS4 세이브. 메아리, 능력치, 무기 레벨, 아이템, 재료. 먼저 게임을 종료하고, 편집한 세이브를 온라인으로 플레이하는 PlayStation Network 프로필에서 쓰지 마세요.
+
+An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.
+= 에뮬레이터의 .sav 파일. 최신 세이브의 코인, 포인트, 사령관, 맵, 캠페인 랭크, War Room 기록.
+
+Game screen: coins, points, COs, maps, campaign ranks and War Room records of the newest save
+= 게임 화면: 최신 세이브의 코인, 포인트, 사령관, 맵, 캠페인 랭크, War Room 기록
+
+Game screen: blood echoes, insight, level, attributes, weapon levels, and items and materials to add or change in your inventory and storage. Opens a decrypted PS4 save or a shadPS4 save. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= 게임 화면: 피의 메아리, 통찰, 레벨, 능력치, 무기 레벨, 소지품과 보관함에 추가하거나 바꿀 수 있는 아이템과 재료. 복호화한 PS4 세이브나 shadPS4 세이브를 엽니다. 온라인으로 플레이하는 PlayStation Network 프로필의 세이브를 편집하면 계정이 정지될 수 있습니다
+
+Advance Campaign
+= Advance 캠페인
+
+Advance Campaign ranks
+= Advance 캠페인 랭크
+
+Campaign ranks
+= 캠페인 랭크
+
+CO
+= 사령관
+
+Maps
+= 맵
+
+War Room records
+= War Room 기록
+
+Kept in
+= 보관 위치
+
+Stored items
+= 보관 중인 아이템
+
+Stored materials
+= 보관 중인 재료

@@ -39684,12 +39684,6 @@ Sonja
 Sturm
 = Sturm
 
-A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
-= GBAエミュレーターの .sav セーブ。最新のセーブのコインとポイント、解放済みのCO、解放済みのバトルマップのグループ。
-
-Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves
-= ゲーム画面：最新のセーブのコインとポイント、解放済みのCOとバトルマップのグループ。セクターのチェックサムは計算し直されます。公開セーブで確認済み
-
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = 力／魔力
@@ -40262,9 +40256,6 @@ Game screen (read only): the game version, scenario and mods from the save's lev
 = ゲーム画面（読み取りのみ）：セーブの level-init.dat にあるゲームのバージョン、シナリオ、Mod（Factorio 2.x）。何も編集しません。公開セーブで確認済み
 
 # Bloodborne
-A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
-= 復号済みのPS4セーブ(先に復号してください)、または shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 のshadPS4セーブ。血の遺志、啓蒙、レベル、6つの能力値、所持品と倉庫にある消耗品と素材の個数を編集できます。体力とスタミナは表示のみです。ファイルにチェックサムはありません。先にゲームを閉じ、オンラインで遊ぶPlayStation Networkのプロフィールに編集済みセーブを置かないでください。
-
 A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
 = 復号済みのPS4セーブ、または shadPS4\user\savedata\1\<CUSA ID>\SPRJ0005
 
@@ -40276,9 +40267,6 @@ Bloodtinge
 
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = 先にゲームを閉じてください。これは復号済みのセーブです。PS4のファイルは先に復号するか、shadPS4のセーブを使ってください。実際のPlayStation Networkのプロフィールを変更してオンラインで遊ぶと、アカウントがBANされることがあります。
-
-Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves. Editing a save on a PlayStation Network profile you play online with can get the account banned
-= ゲーム画面:血の遺志、啓蒙、レベル、6つの能力値、所持品と倉庫の消耗品と素材の個数(体力とスタミナは表示のみ)。復号済みのPS4セーブまたはshadPS4セーブを開きます。ファイルにチェックサムはありません。オンラインで遊ぶPlayStation Networkのプロフィール上のセーブを編集すると、アカウントがBANされることがあります
 
 Insight
 = 啓蒙
@@ -47026,3 +47014,42 @@ Anima
 
 Main character
 = 主人公
+
+A decrypted PS4 save, or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Close the game first, and keep an edited save off a PlayStation Network profile you play online with.
+= 復号したPS4のセーブ、またはshadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005にあるshadPS4のセーブ。遺志、能力値、武器の強化段階、アイテム、素材。先にゲームを終了し、編集したセーブをオンラインで遊ぶPlayStation Networkのプロフィールで使わないでください。
+
+An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.
+= エミュレーターの.savファイル。最新のセーブのコイン、ポイント、ショーグン、マップ、キャンペーンのランク、War Roomの記録。
+
+Game screen: coins, points, COs, maps, campaign ranks and War Room records of the newest save
+= ゲーム画面: 最新のセーブのコイン、ポイント、ショーグン、マップ、キャンペーンのランク、War Roomの記録
+
+Game screen: blood echoes, insight, level, attributes, weapon levels, and items and materials to add or change in your inventory and storage. Opens a decrypted PS4 save or a shadPS4 save. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= ゲーム画面: 血の遺志、啓蒙、レベル、能力値、武器の強化段階、所持品と保管箱に追加・変更できるアイテムと素材。復号したPS4のセーブ、またはshadPS4のセーブを開きます。オンラインで遊ぶPlayStation Networkのプロフィールのセーブを編集すると、アカウントが停止されることがあります
+
+Advance Campaign
+= Advanceキャンペーン
+
+Advance Campaign ranks
+= Advanceキャンペーンのランク
+
+Campaign ranks
+= キャンペーンのランク
+
+CO
+= ショーグン
+
+Maps
+= マップ
+
+War Room records
+= War Roomの記録
+
+Kept in
+= 保管場所
+
+Stored items
+= 保管中のアイテム
+
+Stored materials
+= 保管中の素材
