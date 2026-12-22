@@ -293,7 +293,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     Ok(b.finish_with(g.kind, Checksum::Custom(fix), Some(put)))
 }
 
-fn group(kind: u8) -> &'static str {
+pub fn group(kind: u8) -> &'static str {
     match kind {
         b'S' => "Supplies",
         b'M' => "Upgrade materials",

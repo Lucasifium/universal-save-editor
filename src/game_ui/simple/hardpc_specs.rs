@@ -341,6 +341,19 @@ pub const AZURE: Spec = Spec {
     ],
 };
 
+pub const REVERIE: Spec = Spec {
+    name: "The Legend of Heroes: Trails into Reverie",
+    tab: "Party",
+    accent: (150, 90, 190),
+    kind: Some(crate::fmt::reverie::KIND),
+    markers: &["/Party/Mira", "/Sepith", "/Items"],
+    subtitle: tx("saveNNN.dat. The money, sepith and items of the party you are playing."),
+    tiles: &[(tx("Mira"), "/Party/Mira")],
+    sections: &[],
+    lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[],
+};
+
 // ------------------------------------------------------------------ Single Player Tarkov (SPT)
 
 pub const SPT: Spec = Spec {

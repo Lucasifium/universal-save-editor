@@ -306,6 +306,7 @@ pub static SPECS: &[Spec] = &[
     SKY2ND,
     ZERO,
     AZURE,
+    REVERIE,
     SPT,
     ARKHAM_CITY,
     GRANDIA2,

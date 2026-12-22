@@ -43169,6 +43169,15 @@ Magic and abilities
 Learn all magic
 = 學會全部魔法
 
+saveNNN.dat. The money, sepith and items of the party you are playing.
+= saveNNN.dat。目前所用隊伍的金錢、Sepith和物品。
+
+Game screen: mira, sepith and every item by name. You can add items you don't have
+= 遊戲畫面：Mira、Sepith，以及按名稱列出的全部物品。可以添加沒有的物品
+
+Saved Games\\FALCOM, in the game's own folder
+= Saved Games\FALCOM 中的遊戲資料夾
+
 %USERPROFILE%\\Saved Games\\FALCOM\\Zero\\data<nnnn> (KAI: its own Saved Games folder)
 = %USERPROFILE%\Saved Games\FALCOM\Zero\data<nnnn>（KAI：使用其自己的 Saved Games 資料夾）
 

@@ -133,6 +133,8 @@ pub mod rf4s;
 pub mod titanquest;
 pub mod torchlight1;
 pub mod torchlight2;
+pub mod reverie;
+mod reverie_items;
 pub mod trails;
 pub mod trails_items;
 pub mod dragonage;
@@ -1362,6 +1364,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if ninokuni::looks(d) {
         if let Ok(t) = ninokuni::parse(d) {
+            return Some(t);
+        }
+    }
+    if reverie::looks(d) {
+        if let Ok(t) = reverie::parse(d) {
             return Some(t);
         }
     }

@@ -43179,6 +43179,15 @@ Magic and abilities
 Learn all magic
 = 모든 마법 습득
 
+saveNNN.dat. The money, sepith and items of the party you are playing.
+= saveNNN.dat. 지금 플레이 중인 파티의 돈, Sepith, 아이템.
+
+Game screen: mira, sepith and every item by name. You can add items you don't have
+= 게임 화면: Mira, Sepith와 모든 아이템(이름으로 표시). 없는 아이템도 추가할 수 있습니다
+
+Saved Games\\FALCOM, in the game's own folder
+= Saved Games\FALCOM 안의 게임 폴더
+
 %USERPROFILE%\\Saved Games\\FALCOM\\Zero\\data<nnnn> (KAI: its own Saved Games folder)
 = %USERPROFILE%\Saved Games\FALCOM\Zero\data<nnnn> (KAI: 자체 Saved Games 폴더)
 

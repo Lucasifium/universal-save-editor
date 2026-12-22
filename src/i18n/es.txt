@@ -43175,6 +43175,15 @@ Magic and abilities
 Learn all magic
 = Aprender toda la magia
 
+saveNNN.dat. The money, sepith and items of the party you are playing.
+= saveNNN.dat. El dinero, los sepith y los objetos del grupo con el que juegas.
+
+Game screen: mira, sepith and every item by name. You can add items you don't have
+= Pantalla del juego: mira, sepith y todos los objetos por nombre. Puedes añadir objetos que no tengas
+
+Saved Games\\FALCOM, in the game's own folder
+= Saved Games\FALCOM, en la carpeta del juego
+
 %USERPROFILE%\\Saved Games\\FALCOM\\Zero\\data<nnnn> (KAI: its own Saved Games folder)
 = %USERPROFILE%\Saved Games\FALCOM\Zero\data<nnnn> (KAI: su propia carpeta Saved Games)
 
