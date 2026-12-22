@@ -747,7 +747,6 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
-<<<<<<< HEAD
 # data/games, indies 5
 
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.
@@ -2767,7 +2766,7 @@ Save slot 9
 
 Save slot 10
 = Kayıt slotu 10
-=======
+
 # # src/game_ui/re_box.rs
 
 The item goes in a free slot of the box.
@@ -2817,7 +2816,6 @@ Passive items
 
 The guns and items you have come across. Ticking one here doesn't put it in shops or chests while it is still locked.
 = Karşılaştığın silahlar ve eşyalar. Burada işaretlemek, kilidi açılmamış bir şeyi dükkânlara veya sandıklara koymaz.
->>>>>>> origin/main
 
 # src/game_ui/palworld.rs
 
