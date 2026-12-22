@@ -30735,8 +30735,8 @@ Close the world in Terraria (go back to the title screen) before saving, or the 
 Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
 = Madeni paralar. Bir görev sonundaki bir kayıtta oyunda denendi. Önce kaydı yedekleyin: rünler, yeniden bağlama araçları ve iksirlerin yeri henüz bulunmadı.
 
-Colonists' skills and passions and every silver stack can be changed. The rest of this (very large) save is kept as it is.
-= Kolonicilerin yetenekleri ve tutkuları ile her gümüş yığını değiştirilebilir. Bu (çok büyük) kaydın geri kalanı olduğu gibi korunur.
+Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
+= Kolonicilerin yetenekleri ve tutkuları, araştırmalar ve her gümüş yığını değiştirilebilir. Bu (çok büyük) kaydın geri kalanı olduğu gibi korunur.
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = Sizin için şifresi çözüldü; kaydın MD5'i yeniden hesaplanır ve kaydederken yeniden şifrelenir. Değerleri Değer arama ile düzenleyin.
@@ -40713,6 +40713,15 @@ e.g. scroll, potion
 = Düzenleyicinin listesinde adı olmayan {0} tane daha.
 
 # src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+
+Project
+= Proje
+
+Now researching: {0}
+= Şu an araştırılan: {0}
+
+A project is finished when its points reach its cost, shown in the game's Research tab.
+= Bir proje, puanları oyunun Araştırma sekmesinde gösterilen maliyete ulaşınca tamamlanır.
 No traits.
 = Özellik yok.
 

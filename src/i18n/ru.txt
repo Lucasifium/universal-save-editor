@@ -30735,8 +30735,8 @@ Close the world in Terraria (go back to the title screen) before saving, or the 
 Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
 = Монеты. Опробовано в игре на сохранении из конца миссии. Сначала сделайте резервную копию сохранения: руны, инструменты перепрокладки и эликсиры пока не найдены.
 
-Colonists' skills and passions and every silver stack can be changed. The rest of this (very large) save is kept as it is.
-= Навыки и увлечения колонистов и все стопки серебра можно изменить. Остальная часть этого (очень большого) сохранения остаётся как есть.
+Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
+= Навыки и увлечения колонистов, исследования и все стопки серебра можно изменить. Остальная часть этого (очень большого) сохранения остаётся как есть.
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = Расшифровано для вас; MD5 сохранения вычисляется заново, а при сохранении оно снова шифруется. Редактируйте значения через поиск значений.
@@ -40713,6 +40713,15 @@ e.g. scroll, potion
 = Ещё {0} без названия в списке редактора.
 
 # src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+
+Project
+= Проект
+
+Now researching: {0}
+= Сейчас исследуется: {0}
+
+A project is finished when its points reach its cost, shown in the game's Research tab.
+= Проект завершён, когда его очки достигают стоимости, указанной во вкладке исследований в игре.
 No traits.
 = Нет черт.
 
