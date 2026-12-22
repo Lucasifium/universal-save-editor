@@ -5,6 +5,10 @@
 - Elden Ring: change equipped weapons, ammunition, armor and talismans, and hand in the Shadow of the Erdtree bell bearings. Characters last saved on an early patch can now be given weapons, armor and Ashes of War too.
 - Dark Souls: pick which bonfires you can warp to. In Dark Souls Remastered you can also change your attuned spells.
 - Dark Souls II: Scholar of the First Sin: light any bonfire, DLC included.
+- Monster Hunter Rise: add layered armour for your hunter and buddies, and change what your item sets hold.
+- Persona 5 Royal: decrypted PS4 saves open on the same screen as PC ones.
+- Persona 4 Golden: change HP and SP for everyone in the party.
+- Slime Rancher: learn any gadget blueprint.
 - The Sims 4: teach teens and grown-ups skills they don't have yet.
 - Nuclear Throne: unlock mutants, B-skins, crowns and hard mode.
 - Gunfire Reborn: new screen for Soul Essence and hero levels.

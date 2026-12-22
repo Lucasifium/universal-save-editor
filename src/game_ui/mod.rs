@@ -77,6 +77,7 @@ mod nier;
 mod nioh2;
 mod nightreign;
 mod sims;
+mod slime;
 mod sotf;
 mod screens2;
 pub mod stellaris;

@@ -51851,3 +51851,60 @@ Medium young fish
 
 Large young fish
 = Duże rybki
+
+Layered armour
+= Pancerz warstwowy
+
+Add all layered armour
+= Dodaj wszystkie pancerze warstwowe
+
+Buddy layered armour
+= Pancerz warstwowy towarzyszy
+
+Add all buddy layered armour
+= Dodaj wszystkie pancerze warstwowe towarzyszy
+
+Adds every piece the smithy can make, without spending zenny or materials.
+= Dodaje każdą część, którą może wykonać kuźnia, bez wydawania zenny i materiałów.
+
+Every piece is already there.
+= Wszystkie części już tu są.
+
+Piece to add
+= Część do dodania
+
+Adds this piece to the ones you own.
+= Dodaje tę część do posiadanych.
+
+Only pieces the smithy can make are offered, not paid extras or event rewards. Sunbreak pieces need a Master Rank.
+= Do wyboru są tylko części, które może wykonać kuźnia, bez płatnych dodatków i nagród z wydarzeń. Części z Sunbreak wymagają Rangi Mistrza.
+
+Item sets ({0})
+= Zestawy przedmiotów ({0})
+
+Item set
+= Zestaw przedmiotów
+
+What the set puts in your pouch when you pick it at the item box.
+= To, co zestaw wkłada do sakwy, gdy wybierzesz go przy skrzyni z przedmiotami.
+
+Extractors
+= Ekstraktory
+
+Utilities
+= Narzędzia użytkowe
+
+Warp tech
+= Technologia teleportacji
+
+Decorations
+= Dekoracje
+
+Learn every blueprint
+= Poznaj wszystkie schematy
+
+Ticks every gadget. The ones you know already stay as they are.
+= Zaznacza każdy gadżet. Te, które już znasz, pozostają bez zmian.
+
+A ticked gadget can be built in the Lab. It still costs its newbucks and resources.
+= Zaznaczony gadżet można zbudować w laboratorium. Nadal kosztuje newbucks i zasoby.

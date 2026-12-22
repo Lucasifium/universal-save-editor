@@ -373,6 +373,7 @@ pub mod ff13_tables;
 pub mod ffr;
 mod persona;
 pub mod p5r;
+pub mod p5r_console;
 mod p5r_forms;
 mod p5r_items;
 mod p5r_tables;

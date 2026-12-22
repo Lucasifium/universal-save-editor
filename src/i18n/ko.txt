@@ -52009,3 +52009,60 @@ Medium young fish
 
 Large young fish
 = 큰 치어
+
+Layered armour
+= 덧입는 장비
+
+Add all layered armour
+= 덧입는 장비 모두 추가
+
+Buddy layered armour
+= 동반자의 덧입는 장비
+
+Add all buddy layered armour
+= 동반자의 덧입는 장비 모두 추가
+
+Adds every piece the smithy can make, without spending zenny or materials.
+= 대장간에서 만들 수 있는 모든 부위를 제니나 소재를 쓰지 않고 추가합니다.
+
+Every piece is already there.
+= 모든 부위가 이미 있습니다.
+
+Piece to add
+= 추가할 부위
+
+Adds this piece to the ones you own.
+= 이 부위를 소지품에 추가합니다.
+
+Only pieces the smithy can make are offered, not paid extras or event rewards. Sunbreak pieces need a Master Rank.
+= 대장간에서 만들 수 있는 부위만 제공되며 유료 추가 콘텐츠나 이벤트 보상은 제외됩니다. 선브레이크 부위에는 마스터 랭크가 필요합니다.
+
+Item sets ({0})
+= 아이템 세트 ({0})
+
+Item set
+= 아이템 세트
+
+What the set puts in your pouch when you pick it at the item box.
+= 아이템 박스에서 이 세트를 고르면 파우치에 들어가는 것입니다.
+
+Extractors
+= 추출기
+
+Utilities
+= 유틸리티
+
+Warp tech
+= 워프 기술
+
+Decorations
+= 장식
+
+Learn every blueprint
+= 모든 설계도 배우기
+
+Ticks every gadget. The ones you know already stay as they are.
+= 모든 장치에 체크합니다. 이미 아는 것은 그대로 둡니다.
+
+A ticked gadget can be built in the Lab. It still costs its newbucks and resources.
+= 체크한 장치는 연구실에서 만들 수 있습니다. 뉴벅스와 자원은 그대로 듭니다.

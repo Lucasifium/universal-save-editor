@@ -52005,3 +52005,60 @@ Medium young fish
 
 Large young fish
 = Gros alevins
+
+Layered armour
+= Armure superposée
+
+Add all layered armour
+= Ajouter toutes les armures superposées
+
+Buddy layered armour
+= Armure superposée des compagnons
+
+Add all buddy layered armour
+= Ajouter toutes les armures superposées des compagnons
+
+Adds every piece the smithy can make, without spending zenny or materials.
+= Ajoute chaque pièce que la forge peut fabriquer, sans dépenser de zennies ni de matériaux.
+
+Every piece is already there.
+= Toutes les pièces sont déjà là.
+
+Piece to add
+= Pièce à ajouter
+
+Adds this piece to the ones you own.
+= Ajoute cette pièce à celles que vous possédez.
+
+Only pieces the smithy can make are offered, not paid extras or event rewards. Sunbreak pieces need a Master Rank.
+= Seules les pièces que la forge peut fabriquer sont proposées, pas les extras payants ni les récompenses d'événement. Les pièces de Sunbreak demandent un rang de maître.
+
+Item sets ({0})
+= Ensembles d'objets ({0})
+
+Item set
+= Ensemble d'objets
+
+What the set puts in your pouch when you pick it at the item box.
+= Ce que l'ensemble met dans votre sacoche quand vous le choisissez au coffre à objets.
+
+Extractors
+= Extracteurs
+
+Utilities
+= Utilitaires
+
+Warp tech
+= Technologie de téléportation
+
+Decorations
+= Décorations
+
+Learn every blueprint
+= Apprendre tous les plans
+
+Ticks every gadget. The ones you know already stay as they are.
+= Coche tous les gadgets. Ceux que vous connaissez déjà restent tels quels.
+
+A ticked gadget can be built in the Lab. It still costs its newbucks and resources.
+= Un gadget coché peut être construit au labo. Il coûte toujours des newbucks et des ressources.

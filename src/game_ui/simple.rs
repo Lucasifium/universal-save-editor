@@ -971,6 +971,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             if s.name == "Sons of the Forest: companions" {
                 super::sotf::companions(ui, cx);
             }
+            if s.name == "Slime Rancher" {
+                super::slime::blueprints(ui, cx);
+            }
             if s.name == "No Man's Sky" {
                 super::nms::show(ui, cx);
             }

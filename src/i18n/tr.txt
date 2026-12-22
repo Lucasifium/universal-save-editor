@@ -51848,3 +51848,60 @@ Medium young fish
 
 Large young fish
 = Büyük yavru balık
+
+Layered armour
+= Katmanlı zırh
+
+Add all layered armour
+= Tüm katmanlı zırhları ekle
+
+Buddy layered armour
+= Yoldaşların katmanlı zırhı
+
+Add all buddy layered armour
+= Yoldaşların tüm katmanlı zırhlarını ekle
+
+Adds every piece the smithy can make, without spending zenny or materials.
+= Demircinin yapabildiği her parçayı zenny veya malzeme harcamadan ekler.
+
+Every piece is already there.
+= Tüm parçalar zaten var.
+
+Piece to add
+= Eklenecek parça
+
+Adds this piece to the ones you own.
+= Bu parçayı sahip olduklarına ekler.
+
+Only pieces the smithy can make are offered, not paid extras or event rewards. Sunbreak pieces need a Master Rank.
+= Yalnızca demircinin yapabildiği parçalar sunulur, ücretli ekler ve etkinlik ödülleri sunulmaz. Sunbreak parçaları için Usta Rütbesi gerekir.
+
+Item sets ({0})
+= Eşya setleri ({0})
+
+Item set
+= Eşya seti
+
+What the set puts in your pouch when you pick it at the item box.
+= Eşya kutusunda bu seti seçtiğinde kesene konanlar.
+
+Extractors
+= Çıkarıcılar
+
+Utilities
+= Yardımcı araçlar
+
+Warp tech
+= Işınlanma teknolojisi
+
+Decorations
+= Süslemeler
+
+Learn every blueprint
+= Tüm şemaları öğren
+
+Ticks every gadget. The ones you know already stay as they are.
+= Her aygıtı işaretler. Zaten bildiklerin olduğu gibi kalır.
+
+A ticked gadget can be built in the Lab. It still costs its newbucks and resources.
+= İşaretli bir aygıt laboratuvarda yapılabilir. Yine de newbuck ve kaynak harcar.

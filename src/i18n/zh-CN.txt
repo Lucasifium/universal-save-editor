@@ -51842,3 +51842,60 @@ Medium young fish
 
 Large young fish
 = 大号幼鱼
+
+Layered armour
+= 外观装备
+
+Add all layered armour
+= 添加全部外观装备
+
+Buddy layered armour
+= 随从外观装备
+
+Add all buddy layered armour
+= 添加全部随从外观装备
+
+Adds every piece the smithy can make, without spending zenny or materials.
+= 添加加工屋能制作的所有部件，不消耗金钱或素材。
+
+Every piece is already there.
+= 所有部件都已拥有。
+
+Piece to add
+= 要添加的部件
+
+Adds this piece to the ones you own.
+= 将此部件加入你拥有的部件。
+
+Only pieces the smithy can make are offered, not paid extras or event rewards. Sunbreak pieces need a Master Rank.
+= 只提供加工屋能制作的部件，不包括付费内容和活动奖励。曙光的部件需要大师等级。
+
+Item sets ({0})
+= 道具组合 ({0})
+
+Item set
+= 道具组合
+
+What the set puts in your pouch when you pick it at the item box.
+= 在道具箱选择此组合时放入道具袋的物品。
+
+Extractors
+= 提取器
+
+Utilities
+= 实用装置
+
+Warp tech
+= 传送装置
+
+Decorations
+= 装饰
+
+Learn every blueprint
+= 学会全部蓝图
+
+Ticks every gadget. The ones you know already stay as they are.
+= 勾选所有装置。已经学会的保持不变。
+
+A ticked gadget can be built in the Lab. It still costs its newbucks and resources.
+= 勾选的装置可以在实验室制作，仍需花费新元和资源。

@@ -86,10 +86,10 @@ pub fn unpack(d: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
 /// The load screen's own copy of the protagonist's level (a byte at +9 and "PLV:nn" in its
 /// text), brought in line with the game data. `None` when it already is.
 fn with_level(head: &[u8], data: &[u8]) -> Option<Vec<u8>> {
-    if !looks(data) {
-        return None;
-    }
-    let level = u32_at(data, TABLE + 0x20);
+    let level = match super::p5r_console::shown_level(data) {
+        Some(shown) => shown,
+        None => looks(data).then(|| level(data))?,
+    };
     let flags = u32_at(head, 0x2C);
     let mut screen = if flags & 1 != 0 {
         let mut out = vec![];
@@ -200,7 +200,7 @@ const ITEM_LISTS: [(&str, usize, usize, u16, Items); 9] = [
     ("Outfits", 0x3230, 286, 0xA000, Items::Owned),
     ("Key items", 0x2930, 256, 0x9000, Items::Shown),
 ];
-const ITEM_COPY: usize = 0x18510;
+pub const ITEM_COPY: usize = 0x18510;
 /// The most of one item the game lets you carry.
 const MAX_ITEM: i64 = 99;
 
@@ -255,6 +255,11 @@ const NAMES: [&str; 10] = ["Joker", "Ryuji", "Morgana", "Ann", "Yusuke", "Makoto
 
 fn id(d: &[u8], c: usize) -> usize {
     u32_at(d, TABLE + REC * c + 0x10)
+}
+
+/// The protagonist's level.
+pub fn level(d: &[u8]) -> usize {
+    u32_at(d, TABLE + 0x20)
 }
 
 pub fn looks(d: &[u8]) -> bool {

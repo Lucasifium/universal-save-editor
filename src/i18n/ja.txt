@@ -51994,3 +51994,60 @@ Medium young fish
 
 Large young fish
 = 稚魚（大）
+
+Layered armour
+= 重ね着装備
+
+Add all layered armour
+= 重ね着装備をすべて追加
+
+Buddy layered armour
+= オトモの重ね着装備
+
+Add all buddy layered armour
+= オトモの重ね着装備をすべて追加
+
+Adds every piece the smithy can make, without spending zenny or materials.
+= 加工屋で作れる部位を、ゼニーや素材を使わずにすべて追加します。
+
+Every piece is already there.
+= すべての部位がそろっています。
+
+Piece to add
+= 追加する部位
+
+Adds this piece to the ones you own.
+= この部位を所持品に加えます。
+
+Only pieces the smithy can make are offered, not paid extras or event rewards. Sunbreak pieces need a Master Rank.
+= 選べるのは加工屋で作れる部位だけで、有料追加コンテンツやイベント報酬は含まれません。サンブレイクの部位にはマスターランクが必要です。
+
+Item sets ({0})
+= アイテムマイセット ({0})
+
+Item set
+= アイテムマイセット
+
+What the set puts in your pouch when you pick it at the item box.
+= アイテムボックスでこのセットを選んだときにポーチに入るものです。
+
+Extractors
+= 抽出器
+
+Utilities
+= ユーティリティ
+
+Warp tech
+= ワープ装置
+
+Decorations
+= 装飾
+
+Learn every blueprint
+= 設計図をすべて覚える
+
+Ticks every gadget. The ones you know already stay as they are.
+= すべてのガジェットにチェックを入れます。すでに覚えているものはそのままです。
+
+A ticked gadget can be built in the Lab. It still costs its newbucks and resources.
+= チェックの入ったガジェットはラボで作れます。ニューバックと資源は必要です。

@@ -51848,3 +51848,60 @@ Medium young fish
 
 Large young fish
 = Крупный малёк
+
+Layered armour
+= Многослойная броня
+
+Add all layered armour
+= Добавить всю многослойную броню
+
+Buddy layered armour
+= Многослойная броня напарников
+
+Add all buddy layered armour
+= Добавить всю многослойную броню напарников
+
+Adds every piece the smithy can make, without spending zenny or materials.
+= Добавляет все части, которые можно сделать в кузнице, не тратя зенни и материалы.
+
+Every piece is already there.
+= Все части уже есть.
+
+Piece to add
+= Добавляемая часть
+
+Adds this piece to the ones you own.
+= Добавляет эту часть к имеющимся.
+
+Only pieces the smithy can make are offered, not paid extras or event rewards. Sunbreak pieces need a Master Rank.
+= Предлагаются только части, которые можно сделать в кузнице, без платных дополнений и наград за события. Для частей из Sunbreak нужен мастер-ранг.
+
+Item sets ({0})
+= Наборы предметов ({0})
+
+Item set
+= Набор предметов
+
+What the set puts in your pouch when you pick it at the item box.
+= То, что набор кладёт в сумку, когда вы выбираете его у ящика с предметами.
+
+Extractors
+= Экстракторы
+
+Utilities
+= Полезные устройства
+
+Warp tech
+= Телепортация
+
+Decorations
+= Украшения
+
+Learn every blueprint
+= Изучить все чертежи
+
+Ticks every gadget. The ones you know already stay as they are.
+= Отмечает все устройства. Уже известные остаются как есть.
+
+A ticked gadget can be built in the Lab. It still costs its newbucks and resources.
+= Отмеченное устройство можно построить в лаборатории. Оно по-прежнему стоит ньюбаксов и ресурсов.
