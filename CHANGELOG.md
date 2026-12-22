@@ -5,6 +5,10 @@
 - Farming Simulator: repair, wash and renew every machine, buy land, and change animals and storage. Works on the other files of the savegame folder.
 - Euro Truck Simulator 2 and American Truck Simulator: buy, enlarge and sell garages, and mark cities as visited.
 - Euro Truck Simulator 2 and American Truck Simulator: packed saves are now written as plain text, so there is no signature for the game to turn down.
+- Dragon Quest Builders 2: item changes in the pockets and the bag save again.
+- Dynasty Warriors 7 and Inscryption: some edits that were refused when saving now go through.
+- Castlevania saves from the Game Boy Advance no longer open as Hitman: Blood Money.
+- Zipped saves and large saves such as King's Bounty II open faster.
 - Starbound: add any item to your bags by name, learn techs and recipes, and pick which techs to use.
 - Kenshi: change faction relations, learn research, set weapon and armour grades, and put items into backpacks.
 - Oxygen Not Included: the map now opens for colonies where it said it couldn't be read.
@@ -29,7 +33,7 @@
 - Big saves open in about half the time and use far less memory.
 - Fixed several saves that were refused when saving, text shown in the wrong language and crashes on damaged files.
 
-Many more games have new edits and fixes. [GAMES.md](https://github.com/Lucasifium/universal-save-editor/blob/main/GAMES.md) lists what each screen can change.
+Many more games have new edits and fixes. GAMES.md lists what each screen can change.
 
 ## 0.9.15
 
