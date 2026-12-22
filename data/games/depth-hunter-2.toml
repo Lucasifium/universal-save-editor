@@ -1,0 +1,19 @@
+name = "Depth Hunter 2: Deep Dive"
+tab = "Diver"
+accent = [40, 140, 200]
+kind = "Depth Hunter 2 profile"
+markers = ["/Coins", "/Gold coins"]
+subtitle = '''default (one file per slot) from Documents\DepthHunterDeepDive. Coins, gold coins and experience. Close the game first.'''
+tiles = [
+    ["Coins", "/Coins"],
+    ["Gold coins", "/Gold coins"],
+    ["Experience", "/Experience"],
+]
+
+[[sections]]
+title = "Records"
+rows = [
+    ["Fish caught", "/Fish caught"],
+    ["Dives", "/Dives"],
+    ["Treasures found", "/Treasures found"],
+]

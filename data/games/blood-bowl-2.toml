@@ -1,0 +1,35 @@
+name = "Blood Bowl 2"
+tab = "Teams"
+accent = [170, 40, 40]
+kind = "SQLite database"
+markers = ["/bb_team_listing", "/bb_player_listing", "/bb_rules_races"]
+subtitle = 'Management.db from Documents\BloodBowl2. The money, staff and players of your offline teams. Close the game first.'
+
+[[tables]]
+title = "Your teams"
+path = "/bb_team_listing/*?predefined=0"
+name = ["/name"]
+cols = [
+    ["Money", "/cash"],
+    ["Fan factor", "/popularity"],
+    ["Rerolls", "/rerolls"],
+    ["Cheerleaders", "/cheerleaders"],
+    ["Assistant coaches", "/assistantCoaches"],
+    ["Apothecary", "/apothecary"],
+    ["Stadium level", "/stadiumLevel"],
+]
+
+[[tables]]
+title = "Your players"
+path = "/bb_player_listing/*?idTeamListing=@bb_team_listing?predefined=0#ID"
+name = ["/name"]
+cols = [
+    ["Number", "/number"],
+    ["Star player points", "/experience"],
+    ["Level", "/idPlayerLevels"],
+    ["Movement", "/characsMovementAllowance"],
+    ["Strength", "/characsStrength"],
+    ["Agility", "/characsAgility"],
+    ["Armour", "/characsArmourValue"],
+    ["Matches to miss", "/matchSuspended"],
+]

@@ -1,0 +1,18 @@
+name = "The Bard's Tale"
+tab = "Bard"
+accent = [90, 140, 80]
+kind = "The Bard's Tale save"
+markers = ["/Silver"]
+subtitle = '''RU0000 (one file per slot) from %LOCALAPPDATA%\inXile entertainment\The Bard's Tale\Saved Games. Silver, experience, health and mana. Close the game first.'''
+tiles = [
+    ["Silver", "/Silver"],
+    ["Experience", "/Experience"],
+]
+
+[[sections]]
+title = "Bard"
+rows = [
+    ["Health", "/Health"],
+    ["Maximum health", "/Maximum health"],
+    ["Mana", "/Mana"],
+]

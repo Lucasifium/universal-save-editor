@@ -1,0 +1,41 @@
+name = "Gotham Knights"
+tab = "Heroes"
+accent = [70, 130, 210]
+kind = "Unreal Engine save (MHeroSaveClient)"
+markers = ["/PlayerProfiles/0/HeroProfiles/0/AbilityPoints", "/PlayerProfiles/0/SalvageTotal"]
+subtitle = '''GothamKnights.sav from %LOCALAPPDATA%\WB Games\Gotham Knights\Steam\Saved\SaveGames. Ability points and experience of all four heroes, and salvage. Close the game first.'''
+
+[[tables]]
+title = "Heroes"
+path = "/PlayerProfiles/0/HeroProfiles"
+name = ["/HeroTag/TagName"]
+cols = [["Ability points to spend", "/AbilityPoints"], ["Experience in this level", "/XpCurrentLevel"]]
+names = [
+    ["Hero.Character.Batgirl", "Batgirl"],
+    ["Hero.Character.Nightwing", "Nightwing"],
+    ["Hero.Character.RedHood", "Red Hood"],
+    ["Hero.Character.Robin", "Robin"],
+]
+
+[[tables]]
+title = "Salvage"
+path = "/PlayerProfiles/0/SalvageTotal"
+name = ["/Type/TagName"]
+cols = [["Amount", "/Amount"]]
+names = [
+    ["Armory.Salvage.A1", "Salvage A1"],
+    ["Armory.Salvage.B1", "Salvage B1"],
+    ["Armory.Salvage.B2", "Salvage B2"],
+    ["Armory.Salvage.B3", "Salvage B3"],
+    ["Armory.Salvage.B4", "Salvage B4"],
+    ["Armory.Salvage.B5", "Salvage B5"],
+    ["Armory.Salvage.C1", "Salvage C1"],
+    ["Armory.Salvage.C2", "Salvage C2"],
+    ["Armory.Salvage.C3", "Salvage C3"],
+    ["Armory.Salvage.C4", "Salvage C4"],
+    ["Armory.Salvage.C5", "Salvage C5"],
+    ["Armory.Salvage.D1", "Salvage D1"],
+    ["Armory.Salvage.D2", "Salvage D2"],
+    ["Armory.Salvage.D3", "Salvage D3"],
+    ["Armory.Salvage.E1", "Salvage E1"],
+]

@@ -97,6 +97,101 @@
 - Triangle Strategy: new screen for money, convictions, levels and every item by name, with adding items you don't have.
 - More to edit in games added in 0.9.16: worlds, race times and outfits in Mail Mole, stickers and high scores in No Straight Roads, bait in Ultimate Fishing Simulator, worlds in SpongeBob: Battle for Bikini Bottom - Rehydrated, skills, tricks and tracks in Moto Racer 4, and abilities in Supraland Six Inches Under.
 - Undo and Revert now also put back the second copy of a value that some games keep in two places, such as the money in House Flipper.
+- Drug Dealer Simulator: new screen for money, cash stacks, debt, level and skills.
+- Ranch Simulator: new screen for money, bullets and tools.
+- Daymare: 1998: new screen for the rounds in every ammo box and magazine.
+- Dark Deception: new screen for level, lives, soul shards and powers.
+- Axiom Verge 2: new screen for skill points and totals.
+- Dakar 18: new screen for career experience, fuel and vehicle damage.
+- Effie: new screen for level, experience and powers.
+- Fort Zombie: new screen for survivor stats, supplies and generators.
+- DreamWorks Dragons Dawn of New Riders: new screen for extra hearts, weapon levels and resources.
+- Ancestors: The Humankind Odyssey: new screen for neuronal energy and the health of your clan.
+- Windbound: new screen for sea shards.
+- Wall World: new screen for dust and keys.
+- Hyperdimension Neptunia Re;Birth2: new screen for credits and every character's level, experience, HP and SP.
+- Hyperdimension Neptunia Re;Birth3: new screen for credits and every character's level, experience, HP and SP.
+- Superdimension Neptune VS Sega Hard Girls: new screen for every character's level, experience, HP and SP.
+- Legend of Grimrock II: new screen for health, energy, food, stats and skills of every champion.
+- Spyro Reignited Trilogy: new screen for the lives in all three games.
+- Gas Guzzlers: Combat Carnage: new screen for money, sponsor level and car upgrades.
+- Bloons TD 5: new screen for monkey money, tokens, rank, tower experience, special agents and the monkey lab.
+- The Spell Brigade: new screen for gold, upgrades and the rank of every wizard.
+- Teeto: new screen for points, acts, costumes and the finds in every level.
+- The Smurfs 2: The Prisoner of the Green Stone: new screen for essence, green crystals and health in every slot.
+- Red Wings: American Aces: new screen for skill stars, skills, planes and solo missions.
+- Caravan: new screen for money and the main character's rank, experience, health and stats.
+- Shred a Billion: new screen for money, gold bars, level, experience and skill points.
+- Blood Bowl 2: new screen for the money, staff and players of your offline teams.
+- How They Built the Pyramids: new screen for team coins, and every player's coins, tools and experience.
+- Mafia: The Old Country: new screen for dinari, bandages, whetstones, grenades and ammo.
+- Silent Hill: Townfall: new screen for health and the counts of deaths, saves and enemies killed.
+- Retail Hell: new screen for the money and the food in stock on every day.
+- Megadimension Neptunia VII: new screen for credits and every character's level, experience, HP and SP.
+- Megadimension Neptunia VIIR: new screen for credits and every character's level, experience, HP and SP.
+- Tropico 4: new screen for the treasury and the Swiss bank account.
+- Hard Truck Apocalypse: new screen for money, fuel, and the condition and stats of the truck and its guns.
+- Battle Mages: new screen for the mage's mana, skills and experience, and the towns' stores.
+- Hotline Miami 2: new screen for the open scenes and high scores.
+- Brütal Legend: new screen for fire tributes and the difficulty.
+- The Bard's Tale: new screen for silver, experience, health and mana.
+- Overlord: new screen for gold and how many minions you can lead.
+- Overlord II: new screen for the gold in the tower.
+- Freedom Force: new screen for every hero's experience, character points and power levels.
+- Barn Finders: new screen for money, metal, wood and scraps.
+- 9 Monkeys of Shaolin: new screen for the upgrade points of both players.
+- Big Hops: new screen for coins, flowers, dark bits, health and trinkets.
+- Biped: new screen for the coins you can spend on outfits.
+- Beholder 2: new screen for money and authority.
+- Bleed: new screen for money, health and energy bars, and the turbo charger.
+- City of Brass: new screen for the experience that opens new gear and blessings.
+- Ghost of a Tale: new screen for florins, experience, health and stamina.
+- Eastshade: new screen for glowstones, inspiration, materials and teas.
+- Bright Memory: Infinite: new screen for reliquaries for upgrades, and spare rounds for every gun.
+- Lucius II: new screen for skill points, lifelines, experience, health and mana.
+- Necrosmith: new screen for the gold you spend between runs.
+- Neoverse: new screen for NEO coins, and the gold and skill points of the current run.
+- Neon White: new screen for insight with every character and the gifts you can give them.
+- Override: Mech City Brawl: new screen for the coins you spend on skins and accessories, and the campaign's research points and research ranks.
+- Kings of Lorn: The Fall of Ebris: new screen for lives, health, energy, arrows and bolts.
+- Rambo: The Video Game: new screen for skill points, rank and experience.
+- Transistor: new screen for Memory (MEM) and the slots for passive and upgrade Functions.
+- Midnight Fight Express: new screen for money, skill points and level.
+- Double Dragon Gaiden: Rise of the Dragons: new screen for tokens, and the cash and continues of each saved run.
+- Double Dragon Neon: new screen for the money you spend in the shops.
+- My Garage: new screen for money, your needs and the clock.
+- Zombie Shooter: new screen for money, experience and level-ups to spend.
+- The Adventures of Chris: new screen for health, balloons, magic and cookies.
+- Zombie Panic in Wonderland DX: new screen for lives, credits and ammo of the story run in progress.
+- Chernobylite: new screen for skill points, and the crafting materials, ammo and medicine in your backpack and base storage.
+- Black Skylands: new screen for money, health, supplies and spare ammo.
+- Depth Hunter 2: Deep Dive: new screen for coins, gold coins and experience.
+- Super Lucky's Tale: new screen for coins, lives and points.
+- River Tails: Stronger Together: new screen for the radishes you spend on outfits.
+- Gotham Knights: new screen for ability points and experience of all four heroes, and salvage.
+- NBA 2K Playgrounds 2: new screen for Baller Bucks, Golden Bucks and experience.
+- River City Girls 2: new screen for money and experience of all six fighters for each save slot, difficulty and New Game+.
+- New Super Lucky's Tale: new screen for coins, lives and points.
+- 9 Years of Shadows: new screen for money, health and magic upgrades, notes, armor and moves.
+- Styx: Master of Shadows: new screen for skill points, vials, sand, acid and throwing knives, up to 9 of each.
+- Zombotron: new screen for level, experience, stats, coins and ammo for each save slot.
+- Fight'N Rage: new screen for the coins you spend on characters, costumes and modes.
+- The Long Dark: new screen for condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack.
+- Headlander: new screen for upgrade points and experience.
+- Farming Simulator 2011: new screen for money, cows, difficulty and the farm's totals.
+- Farming Simulator 2013: new screen for money, loan, difficulty and the farm's totals.
+- Alien Shooter 2: Conscription and Vengeance: new screen for money, experience, skill points and every skill, saved at the start of each mission.
+- Euro Truck Simulator: new screen for money, career level, the truck's odometer and fuel, and totals.
+- 18 Wheels of Steel: Haulin' and American Long Haul: new screen for money, police attention and deliveries until the next hire.
+- 18 Wheels of Steel: Convoy: new screen for money, points and totals.
+- Pirates of the Caribbean: new screen for money, level, reputation, skill points, all ten skills, the ship and its cargo.
+- Age of Pirates: Caribbean Tales: new screen for money, level, skill points, all eleven skills, the ship and its cargo.
+- Age of Pirates 2: City of Abandoned Ships: new screen for money, level, reputation, health, skills, attributes, the ship, its crew and cargo.
+- Sea Dogs: To Each His Own: new screen for money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo.
+- Swashbucklers: Blue vs. Grey: new screen for money, skill points, level-ups and totals.
+- Motor Rock: new screen for money and points.
+- UFO: Aftermath: new screen for stats and experience of every soldier, and the items in storage.
+- UFO: Aftershock: new screen for resources, the items in storage and the experience of every soldier.
 - Pillars of Eternity II: Deadfire: new screen for money and your party's experience and attributes.
 - This War of Mine: new screen to heal, feed and rest your survivors and stock the shelter.
 - Forager: new screen for coins, health, energy, skill points and the items you carry.

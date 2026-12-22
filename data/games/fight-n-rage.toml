@@ -1,0 +1,11 @@
+name = "Fight'N Rage"
+tab = "Coins"
+accent = [220, 60, 60]
+kind = "XML"
+markers = ["/SaveData/@coins"]
+subtitle = '''data.sav from AppData\LocalLow\sebagamesdev\fightnrage\savedata. The coins you spend on characters, costumes and modes. Close the game first.'''
+tiles = [
+    ["Coins", "/SaveData/@coins"],
+    ["Coins earned", "/SaveData/@total_earned_coins"],
+    ["Coins spent", "/SaveData/@total_spend_coins"],
+]

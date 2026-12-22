@@ -1,0 +1,108 @@
+//! Shared by saves that keep their values as plain text inside a file with length fields: each
+//! editable value is a stretch of text (or several copies of it) that is replaced on save, and
+//! the 32-bit lengths around it are written again.
+
+use crate::tree::{Backend, TreeDoc};
+use serde_json::Value;
+use std::collections::HashMap;
+use std::ops::Range;
+use std::sync::Arc;
+
+#[derive(Clone, Copy, Debug)]
+pub enum Kind {
+    /// `0` or `1`, shown as a tick.
+    Tick,
+    /// A whole number between two limits.
+    Number(i64, i64),
+    /// One of these words.
+    Word(&'static [&'static str]),
+}
+
+#[derive(Clone, Debug)]
+pub struct Span {
+    /// Every copy of the value.
+    pub at: Vec<Range<usize>>,
+    /// Where the lengths that count these bytes are.
+    pub lengths: Vec<usize>,
+    pub kind: Kind,
+}
+
+#[derive(Clone, Debug)]
+struct Spans {
+    data: Arc<Vec<u8>>,
+    spans: Vec<Span>,
+}
+
+impl Backend for Spans {
+    fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+        let mut out = (*self.data).clone();
+        let mut todo = vec![];
+        for (i, v) in changes {
+            let span = &self.spans[*i];
+            let text = match (span.kind, v) {
+                (Kind::Tick, Value::Bool(b)) => u8::from(*b).to_string(),
+                (_, Value::String(s)) => s.clone(),
+                (_, v) => v.as_i64().ok_or("expected a whole number")?.to_string(),
+            };
+            todo.extend(span.at.iter().map(|r| (r.clone(), text.clone(), &span.lengths)));
+        }
+        // From the back, so the places in front stay where they are.
+        todo.sort_by_key(|(r, ..)| std::cmp::Reverse(r.start));
+        for (r, text, lengths) in todo {
+            let grown = text.len() as i64 - r.len() as i64;
+            out.splice(r, text.into_bytes());
+            for at in lengths {
+                let old = u32_at(&out, *at).ok_or("the save is cut off")?;
+                let len = u32::try_from(i64::from(old) + grown).map_err(|e| e.to_string())?;
+                out[*at..*at + 4].copy_from_slice(&len.to_le_bytes());
+            }
+        }
+        Ok(out)
+    }
+
+    fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        match self.spans[leaf].kind {
+            Kind::Tick if v.is_boolean() => Ok(()),
+            Kind::Tick => Err("must be true or false".into()),
+            Kind::Number(least, most) => match v.as_i64() {
+                Some(n) if (least..=most).contains(&n) => Ok(()),
+                _ => Err(format!("must be a whole number between {least} and {most}")),
+            },
+            Kind::Word(all) => match v.as_str() {
+                Some(s) if all.contains(&s) => Ok(()),
+                _ => Err(format!("must be one of {}", all.join(", "))),
+            },
+        }
+    }
+
+    fn choices(&self, leaf: usize, _view: &Value) -> Option<Arc<Vec<String>>> {
+        match self.spans[leaf].kind {
+            Kind::Word(all) => Some(Arc::new(all.iter().map(|s| s.to_string()).collect())),
+            _ => None,
+        }
+    }
+
+    fn clone_box(&self) -> Box<dyn Backend> {
+        Box::new(self.clone())
+    }
+}
+
+pub fn u32_at(d: &[u8], at: usize) -> Option<u32> {
+    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
+}
+
+/// The value in these bytes when they hold one of this kind, written the way we write it.
+pub fn read(text: &[u8], kind: Kind) -> Option<Value> {
+    let s = std::str::from_utf8(text).ok()?;
+    match kind {
+        Kind::Tick => matches!(s, "0" | "1").then(|| (s == "1").into()),
+        Kind::Number(..) => s.parse::<i64>().ok().filter(|n| n.to_string() == s).map(Value::from),
+        Kind::Word(all) => all.contains(&s).then(|| s.into()),
+    }
+}
+
+pub fn finish(d: &[u8], view: Value, spans: Vec<(String, Span)>, kind: &'static str) -> TreeDoc {
+    let editable: HashMap<String, usize> = spans.iter().enumerate().map(|(i, (p, _))| (p.clone(), i)).collect();
+    let backend = Spans { data: Arc::new(d.to_vec()), spans: spans.into_iter().map(|s| s.1).collect() };
+    TreeDoc::new(view, editable, kind, Box::new(backend)).with_note(crate::i18n::tx("Close the game first."))
+}
