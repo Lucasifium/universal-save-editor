@@ -277,7 +277,7 @@ pub fn choice_editor_named(ui: &mut Ui, id_src: &str, current: &str, list: &[Str
         ui.data_mut(|d| d.insert_temp(fid, filter));
     });
     if !name.is_empty() {
-        named(combo.response, egui::WidgetType::ComboBox, &if current.is_empty() { name.to_string() } else { format!("{name}: {current}") });
+        named(combo.response, egui::WidgetType::ComboBox, &if current.is_empty() || current == name { name.to_string() } else { format!("{name}: {current}") });
     }
     out
 }

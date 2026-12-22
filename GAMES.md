@@ -125,7 +125,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dark Souls III | *Character*: name, souls, New Game+ cycle and the nine attributes. Soul level, HP, FP and stamina follow the attributes, and the souls to the next level are shown. *Estus Flasks*: how the uses are split between the two flasks, and their level. *Attuned spells*: pick a spell you carry for each attunement slot. *Progress*: a tick for every bonfire, boss and gesture, DLC included. *Inventory*: grids with a search box for items, key items, storage, weapons (level and infusion), armor and rings, where you can change what you have or add something new. Quantities stop at what the game lets you carry. A *Max upgrade materials* button sets every titanite to 99. Saves from early 2017 patches open for Value search only. |
 | Dark Souls Remastered | *Character*: name, souls, humanity, New Game+ cycle and the eight attributes, with the soul level, HP and stamina following them. *Progress*: bosses, how far each bonfire you have lit is kindled, the Estus Flask's level, and your covenant with what you have offered to each one. *Inventory*: grids with a search box for items, key items, weapons (level and infusion), armor (level) and rings, where you can change what you have or add something new. Quantities stop at what the game lets you carry. A *Max upgrade materials* button sets every titanite to 99. |
 | Dark Souls: Prepare to Die Edition | *Character*: name, souls, humanity, New Game+ cycle and the eight attributes, with the soul level, HP and stamina following them. *Progress*: bosses, how far each bonfire you have lit is kindled, the Estus Flask's level, and your covenant with what you have offered to each one. *Inventory*: grids with a search box for items, key items, weapons (level and infusion), armor (level) and rings, where you can change what you have or add something new. Quantities stop at what the game lets you carry. A *Max upgrade materials* button sets every titanite to 99. |
-| Darkest Dungeon | *Hamlet*: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels). Open `persist.estate.json` or `persist.roster.json`. |
+| Darkest Dungeon | *Hamlet*: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Quick actions clear all stress, cure diseases and remove negative quirks. Open `persist.estate.json` or `persist.roster.json`. |
 | Darkest Dungeon II | Candles of Hope (profile), Relics, torch and inventory (`run.json`), heroes' HP and stress (`actors.json`). Files from the Kingdoms update aren't covered. |
 | Darksiders Genesis | *Horsemen*: souls, coins, keys, health potions, Strife's and War's powers, play time, and each horseman's wrath and health and wrath shards, from `SaveSlot_N.sav`. |
 | Darkwood | *Survivor*: level, experience, health, stamina and lives, karma, the day and workbench level, and every item in the backpack and hotbar by name and amount, from `sav.dat`. |
@@ -443,7 +443,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Neverwinter Nights: Enhanced Edition | *Character*: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module `.sav`, with `player.bic` kept in step) or a vault character (`.bic`). |
 | Ni no Kuni II: Revenant Kingdom | *Saved game*: guilders, kingsguilders, tokens and difficulty. *Party*: each member's experience, HP and MP. *Items*: all 554 remedies, sweets, meals, ingredients and materials by name, with a Max crafting materials button (999 each). *Statistics*. |
 | Ni no Kuni: Wrath of the White Witch Remastered | *Party*: each character's and familiar's level, HP, MP and six stats, from `savedata00` and the other slots. Turn Steam Cloud off for the game first. |
-| NieR Replicant ver.1.22474487139... | *Slots*: health, level, experience, money, recovery items and materials, with Max crafting materials (99 each), from `GAMEDATA`. |
+| NieR Replicant ver.1.22474487139... | *Slots*: health, level, experience, money, weapons and their levels, recovery items, seeds, crops, bait, fish and materials, with Max crafting materials (99 each), from `GAMEDATA`. |
 | NieR:Automata | Money, experience (with the level it gives), every recovery item and material by name (99 each), weapons and their levels (1 to 4), plug-in chips (level, storage cost, new chips) and a *Max crafting materials* button. |
 | Nine Sols | *Yi*: gold, level, experience, skill points left, total skill level and the death count. *Story*: the credits, second playthrough and ending flags, from `flags.sav`. |
 | Nioh 2 | *Samurai*: amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name, from `SAVEDATA.BIN`. Counts of consumables, smithing materials and ammunition can be set from 1 to 9,999. Tea sets and key items are listed. Weapons, armour, soul cores and accessories have an editable level, familiarity (up to the limit of their rarity) and effect values. Some effects are shown only. Edit offline only. |
@@ -531,7 +531,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Resident Evil 7: Biohazard | *Ethan*: rank points, restarts, play time and Ethan's health, plus the counts of the items Ethan and Mia carry and of the item box, by the game's item names. From `data000.bin` and `dataNNNslot.bin`. |
 | Resident Evil Requiem (and RE Engine games with the same layout) | *Slot*: health of the player and other characters, inventory counts (with the ammo or contents they hold) and save count. |
 | Resident Evil Village | *Ethan*: lei, rank points, health, deaths, lei spent, items crafted and the stack size of every inventory item, by the game's item codes (`data000.bin` and `dataNNNSlot.bin`). A second *CP* screen for `data00-1.bin` shows CP and the number of clears. |
-| RimWorld | *Colony*: every colonist's skills (level and passion, modded passions included), traits (swap or remove), needs and health conditions (heal or lower severity), and every silver stack, plus steel, plasteel, components, gold, uranium, wood, cloth, medicine, chemfuel and the other stockpiled resources stack by stack. Large saves of 100+ MB work too. |
+| RimWorld | *Colony*: every colonist's skills (level and passion, modded passions included), traits (swap or remove), needs and health conditions (heal or lower severity), research projects, and every silver stack, plus steel, plasteel, components, gold, uranium, wood, cloth, medicine, chemfuel and the other stockpiled resources stack by stack. Large saves of 100+ MB work too. |
 | Risk of Rain 2 | *Survivor*: Lunar coins, coins collected, runs played and play time of a profile `.xml`. Unlocks, discovered items and the logbook are in the Tree. |
 | Road 96 | *Road*: money, energy and karma (and their values before the current stop), from `context.sav`. |
 | Road Redemption | *Rider*: the permanent upgrade ranks (health, damage, armor, nitro, critical hits, XP and money gain, store prices, ammo, durability, jump jets), kills, wins and the XP carried over, from `N_N.save`. |
@@ -752,7 +752,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Y</strong> (12)</summary>
+<summary><strong>Y</strong> (13)</summary>
 
 | Game | Screen |
 |---|---|
@@ -762,10 +762,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Yakuza 5 Remastered | *Kiryu, Saejima, Akiyama, Shinada & Haruka*: each one's money, experience and skill orbs. |
 | Yakuza 6: The Song of Life | Money, HP and Kiryu's five experience pools. Every other value is in the Tree. |
 | Yakuza Kiwami | *Kiryu*: money and the experience he hasn't spent yet (save and autosave files). |
-| Yakuza Kiwami 2, Like a Dragon (Dragon Engine) | *Player*: money, HP, Kiwami 2's experience pools and Like a Dragon's whole party (level, experience, HP, MP). Every other value is in the Tree. |
+| Yakuza Kiwami 2 (Dragon Engine) | *Player*: money, HP and the experience pools. Every other value is in the Tree. |
 | Yakuza Kiwami 3 & Dark Ties | *Kiryu*: money, plus each character's HP and heat. Every other value is in the Tree. |
+| Yakuza: Like a Dragon | *Party*: money, and every member's level, experience, HP and MP. *Bag*: 269 items by name, up to the most the bag holds of each, including ones you don't have yet. **Max crafting materials** sets the lumber, cloth, metals and other parts you carry to 500. Every other value is in the Tree. |
 | Youtubers Life | *Youtuber*: money, house, work hours, your channel (subscribers, views, status) and every youtuber's needs, skills, levels and experience. |
-| Ys VIII: Lacrimosa of DANA | *Party*: play time, Adol's and Laxia's weapon, armour and accessories (by item id) and every item you hold with its count, up to 999. |
+| Ys VIII: Lacrimosa of DANA | *Party*: level, experience, strength, defense, weapon, armor and accessories of all six members. *Items*: crafting materials, medicine, food, ingredients, fish, armor and accessories by name, including ones you don't have yet. **Max crafting materials** sets each material to 999. Play time is under Advanced. |
 | Ys: The Oath in Felghana | *Adol*: level, maximum HP, experience, gold and the difficulty (all six levels). |
 | Yu-Gi-Oh! Legacy of the Duelist | *Duelist*: duel points and the statistics (games, wins, summons, damage, cards earned). |
 

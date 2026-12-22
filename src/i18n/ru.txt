@@ -747,6 +747,68 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/game_ui/darkest.rs
+
+A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
+= Добавленная здесь безделушка новая; в поместье всё остаётся. Некоторые может носить только один класс.
+
+Add a disease
+= Добавить болезнь
+
+Add a negative quirk
+= Добавить отрицательную причуду
+
+Add a positive quirk
+= Добавить положительную причуду
+
+Add a trinket
+= Добавить безделушку
+
+Clear all stress
+= Снять весь стресс
+
+Cure all diseases
+= Вылечить все болезни
+
+Diseases
+= Болезни
+
+Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
+= Экран игры: поместье (золото, бюсты, портреты, грамоты, гербы, чертежи, осколки), безделушки, которые добавляются и убираются по названию, и список героев: имя, уровень, опыт решимости, стресс, здоровье, ранг оружия и брони, причуды и болезни (добавить, убрать, закрепить) и надетые безделушки. Откройте persist.estate.json или persist.roster.json; остальные файлы профиля видны во вкладке «Значения»
+
+Hero details
+= Подробнее о герое
+
+Hero {0}
+= Герой {0}
+
+Negative
+= Отрицательные
+
+Positive
+= Положительные
+
+Remove all negative quirks
+= Убрать все отрицательные причуды
+
+Removes every disease from every hero, bar the Crimson Curse.
+= Убирает все болезни у всех героев, кроме Багрового проклятия.
+
+Removes every negative quirk from every hero, locked in or not.
+= Убирает все отрицательные причуды у всех героев, даже закреплённые.
+
+Sets the stress of every hero in the roster to 0.
+= Сбрасывает стресс всех героев списка до 0.
+
+Trinket
+= Безделушка
+
+Trinkets worn by heroes are kept with the heroes, in the roster file. Some can only be worn by one class.
+= Надетые безделушки хранятся вместе с героями, в файле persist.roster.json. Некоторые может носить только один класс.
+
+{0} in the estate's keeping
+= В поместье хранится: {0}
+
 # # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
@@ -3306,9 +3368,6 @@ None match.
 None of these codes name “{0}”; they may be for another file in the save folder.
 = Ни один из этих кодов не называет «{0}»; возможно, они относятся к другому файлу в папке сохранений.
 
-None.
-= Нет.
-
 Note: {0}
 = Примечание: {0}
 
@@ -3977,9 +4036,6 @@ First village: stored resources
 Food
 = Еда
 
-GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, recovery items and materials of each used slot. Slot checksums are written again on save.
-= GAMEDATA из Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account>: здоровье, уровень, опыт, деньги, восстанавливающие предметы и материалы каждого использованного слота. Контрольные суммы слотов при сохранении записываются заново.
-
 Gadgets unlocked
 = Открытые гаджеты
 
@@ -4409,20 +4465,11 @@ Item limit
 Kaine 1: materials
 = Кайн 1: материалы
 
-Kaine 1: recovery items
-= Кайн 1: восстанавливающие предметы
-
 Kaine 2: materials
 = Кайн 2: материалы
 
-Kaine 2: recovery items
-= Кайн 2: восстанавливающие предметы
-
 Kaine 3: materials
 = Кайн 3: материалы
-
-Kaine 3: recovery items
-= Кайн 3: восстанавливающие предметы
 
 Karma
 = Карма
@@ -4496,26 +4543,14 @@ Money gain
 NieR (after ending D): materials
 = NieR (после концовки D): материалы
 
-NieR (after ending D): recovery items
-= NieR (после концовки D): восстанавливающие предметы
-
 NieR 1: materials
 = NieR 1: материалы
-
-NieR 1: recovery items
-= NieR 1: восстанавливающие предметы
 
 NieR 2: materials
 = NieR 2: материалы
 
-NieR 2: recovery items
-= NieR 2: восстанавливающие предметы
-
 NieR 3: materials
 = NieR 3: материалы
-
-NieR 3: recovery items
-= NieR 3: восстанавливающие предметы
 
 Pickup range
 = Радиус подбора
@@ -4721,9 +4756,6 @@ r_stats<id>.json in the QuickSave folder: mastery and the record of every travel
 save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and every skill and perk are in the skills list below (skills are levels, perks are 1 or 0). The game stores most numbers as text, so type digits only.
 = save-<name>-<number>.json. Мясо — это деньги; мускулы, мистицизм, хитрость и все навыки и перки находятся в списке навыков ниже (навыки — это уровни, перки — 1 или 0). Игра хранит большинство чисел как текст, поэтому вводите только цифры.
 
-Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
-= Время игры, снаряжение Адола и Лаксии и все ваши предметы по идентификатору предмета (до 999 каждого). Обе контрольные суммы обновляются при сохранении.
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = Золото, самоцветы, материалы для построек и оружия, атака, защита и здоровье каждого офицера, а также звёзды совместимости оружия. Контрольные суммы обновляются при сохранении.
 
@@ -4738,9 +4770,6 @@ Each custom character's level, experience, attribute points and the six attribut
 
 RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.
 = RQProfile.sav из %LOCALAPPDATA%\RoboQuest\Saved\SaveGames. Гаечные ключи, сложность, класс и статистика.
-
-Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
-= Поднимает все материалы, которые уже есть в этом слоте (растения, руды, части животных, детали машин, лом), до 99 — максимума, который можно носить в игре.
 
 Red orbs
 = Красные сферы
@@ -15434,9 +15463,6 @@ Hyper modes
 INT
 = ИНТ
 
-Ichiban
-= Ichiban
-
 In the party
 = В группе
 
@@ -18725,9 +18751,6 @@ yes
 
 {0} (start)
 = {0} (начало)
-
-{0} (upgrade level)
-= {0} (уровень улучшения)
 
 {0} ({1} tiles)
 = {0} (плиток: {1})
@@ -29131,9 +29154,6 @@ Game screen: health, food, water, sleep, the five skills and the day count. Chec
 Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
 = Экран игры: здоровье, голод, рассудок, температура, время жизни и счётчик дней. Обёртка base64 и zlib снимается и возвращается, а текст Lua внутри правится по именам (весь мир открывается для редактирования в дереве; профиль открывается как JSON). Проверено на публичном сохранении
 
-Game screen: health, level, experience and money of each used slot, plus recovery items and materials with a Max crafting materials button (99 each). Slot checksums are written again on save. Checked on a public save
-= Экран игры: здоровье, уровень, опыт и деньги каждого занятого слота, а также восстанавливающие предметы и материалы с кнопкой «Максимум материалов для крафта» (по 99). Контрольные суммы слотов переписываются при сохранении. Проверено на публичном сохранении
-
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = Экран игры: здоровье, кислород, еда и вода с их максимумами, инвентарь игрока и каждый шкафчик, транспортное средство и контейнер хранения, правится на месте в сохранении (проверено на настоящем сохранении раннего доступа; нужна библиотека сжатия любой установленной игры, так же, как её читает игра)
 
@@ -29353,9 +29373,6 @@ Game screen: pg (money), the difficulty, each party member's level, experience, 
 Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has. Checked on a real character save
 = Экран игры: пиксели и другие валюты, количество предметов в каждой сумке с кнопкой «Максимум материалов для крафта» (руды, слитки, ткань и другие материалы базовой игры до 1000), здоровье, энергия и еда, уровень корабля, размер экипажа и топливный бак, смерти и время игры; каждое значение перезаписывается отдельно, остальная часть файла сохраняется. Персонажи раннего доступа (до 1.0) открываются с тем, что есть в их старой структуре. Проверено на реальном сохранении персонажа
 
-Game screen: play time, Adol's and Laxia's equipment and every item you hold (by item id). The two checksums are kept right. Checked on public saves
-= Экран игры: время игры, снаряжение Адола и Лаксии и все ваши предметы (по идентификатору предмета). Обе контрольные суммы остаются правильными. Проверено на публичных сохранениях
-
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS; checked on a public save
 = Экран игры: время игры, смены, столкновения, а также опыт и звёзды службы каждого района. Обычный Unreal GVAS; проверено на публичном сохранении
 
@@ -29463,9 +29480,6 @@ Game screen: the difficulty, each officer's playable flag, life, Musou, attack, 
 
 Game screen: the driver's health, food, water and sleep, the distance driven and the world time, from the .tlds save (a .NET BinaryFormatter file, read and written in place). Checked on a public save
 = Экран игры: здоровье, еда, вода и сон водителя, пройденное расстояние и мировое время из сохранения .tlds (файл .NET BinaryFormatter, чтение и запись на месте). Проверено на публичном сохранении
-
-Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards) how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
-= Экран игры: поместье (золото, бюсты, портреты, акты, гербы, чертежи, осколки), сколько в нём каждой безделушки и предмета поместья, и состав отряда (опыт стойкости, стресс, HP, ранг оружия и брони, уровни улучшения навыков каждого героя), изменяются на месте. Откройте persist.estate.json или persist.roster.json; остальные файлы профиля показываются в «Значениях»
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = Экран игры: переключатель «всё разблокировано», параметры VS и звука, прогресс Гран-при каждого кубка, кубки, выигранные на всех тридцати машинах в каждом классе, время Time Attack (пять мест и лучший круг) на всех двадцати четырёх трассах и время Death Race. Сумма каждого блока пересчитывается при сохранении; сохранения эмулятора .sra и .srm открываются с переставленными словами или без перестановки. Проверено на публичных сохранениях
@@ -30763,8 +30777,8 @@ Close the world in Terraria (go back to the title screen) before saving, or the 
 Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
 = Монеты. Опробовано в игре на сохранении из конца миссии. Сначала сделайте резервную копию сохранения: руны, инструменты перепрокладки и эликсиры пока не найдены.
 
-Colonists' skills and passions and every silver stack can be changed. The rest of this (very large) save is kept as it is.
-= Навыки и увлечения колонистов и все стопки серебра можно изменить. Остальная часть этого (очень большого) сохранения остаётся как есть.
+Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
+= Навыки и увлечения колонистов, исследования и все стопки серебра можно изменить. Остальная часть этого (очень большого) сохранения остаётся как есть.
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = Расшифровано для вас; MD5 сохранения вычисляется заново, а при сохранении оно снова шифруется. Редактируйте значения через поиск значений.
@@ -40738,6 +40752,15 @@ e.g. scroll, potion
 = Ещё {0} без названия в списке редактора.
 
 # src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+
+Project
+= Проект
+
+Now researching: {0}
+= Сейчас исследуется: {0}
+
+A project is finished when its points reach its cost, shown in the game's Research tab.
+= Проект завершён, когда его очки достигают стоимости, указанной во вкладке исследований в игре.
 No traits.
 = Нет черт.
 
@@ -40882,6 +40905,48 @@ Magic and abilities
 
 Learn all magic
 = Выучить всю магию
+
+A PC save (savedata.dat in one of the data folders).
+= Сохранение с ПК (savedata.dat в одной из папок data).
+
+Close the game first. The level, experience, strength and defense are saved apart, so change them together.
+= Сначала закройте игру. Уровень, опыт, сила и защита хранятся отдельно, поэтому меняйте их вместе.
+
+Fish and bait
+= Рыба и наживка
+
+Medicine and food
+= Лекарства и еда
+
+Raises every crafting material to 999, the most the game holds of each. Ones you don't have yet are added too.
+= Поднимает все материалы для крафта до 999, максимума в игре. Добавляются и те, которых у вас ещё нет.
+
+Game screen: level, experience, strength, defense and equipment of all six party members, and every material, medicine, ingredient, fish, armor and accessory by name, with Max crafting materials
+= Экран игры: уровень, опыт, сила, защита и снаряжение всех шести членов отряда, а также все материалы, лекарства, ингредиенты, рыба, доспехи и аксессуары по названиям, с кнопкой, поднимающей материалы до максимума
+
+Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
+= Поднимает все материалы (растения, руды, части животных, детали машин, лом) до 99, максимума в игре. Добавляются и те, которых в этом слоте ещё нет.
+
+Seeds and crops
+= Семена и урожай
+
+Bait and fish
+= Наживка и рыба
+
+Pick a level for a weapon you don't have to add it. Weapons you own can't be taken away.
+= Чтобы добавить оружие, которого у вас нет, выберите ему уровень. Имеющееся оружие убрать нельзя.
+
+Game screen: health, level, experience and money of each used slot, every weapon and its level, recovery items, seeds, crops, bait, fish and materials, with a Max crafting materials button (99 each)
+= Экран игры: здоровье, уровень, опыт и деньги каждого использованного слота, всё оружие и его уровень, восстанавливающие предметы, семена, урожай, наживка, рыба и материалы, с кнопкой, поднимающей материалы до максимума (по 99)
+
+GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot.
+= GAMEDATA из Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account>: здоровье, уровень, опыт, деньги, оружие, предметы, семена, урожай, наживка и рыба каждого использованного слота.
+
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
+= Поднимает древесину, ткань, металлы, стекло, пластик, кожу, камни, гвозди и проволоку в сумке до 500, предела для каждого материала. High-density Metal, самоцветы, слитки, насекомые и ключевые предметы не меняются.
+
+What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
+= То, что несёт отряд, до предела сумки для каждого предмета. Предметов из ящика, снаряжения и ключевых предметов в этом списке нет.
 
 A PC save (data000.sav and the other slots).
 = Сохранение с ПК (data000.sav и другие ячейки).

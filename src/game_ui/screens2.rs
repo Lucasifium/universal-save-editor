@@ -3313,6 +3313,7 @@ pub fn yakuza_de(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("The five kinds of experience you spend in the Growth menu, in the order the save keeps them."));
         });
     }
+    let like_a_dragon = super::yakuza7::is(cx.root);
     if party > 0 {
         const COLS: [(&str, &str); 6] = [
             ("Level", "exp/m_level"),
@@ -3332,7 +3333,14 @@ pub fn yakuza_de(ui: &mut Ui, cx: &mut GameCtx) {
                     ui.end_row();
                     for i in 0..party {
                         let base = format!("/party/m_chara/{i}");
-                        ui.label(if i == 0 { "Ichiban".to_string() } else { trf("Member {0}", &[&(i + 1)]) });
+                        // Yakuza: Like a Dragon has five places nobody ever takes.
+                        if like_a_dragon && cx.int(&format!("{base}/hp/m_max")).unwrap_or(0) == 0 {
+                            continue;
+                        }
+                        ui.label(match crate::fmt::yakuza7_items::PARTY.get(i) {
+                            Some(name) if like_a_dragon || i == 0 => name.to_string(),
+                            _ => trf("Member {0}", &[&(i + 1)]),
+                        });
                         for (h, k) in COLS {
                             cx.compact(ui, &format!("{base}/{k}"), if h == "Experience" { 120.0 } else { 56.0 });
                         }
@@ -3342,6 +3350,9 @@ pub fn yakuza_de(ui: &mut Ui, cx: &mut GameCtx) {
             });
             ui.weak(tr("Every party character the save knows about, in the save's order; the first is Ichiban."));
         });
+    }
+    if like_a_dragon {
+        super::yakuza7::show(ui, cx);
     }
     ui.weak(tr("The save's checksum is updated when you save."));
 }
