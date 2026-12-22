@@ -18,6 +18,7 @@ mod vampire;
 mod isaac;
 mod spire;
 mod gungeon;
+mod re_box;
 mod cairn;
 mod coop;
 pub mod crafting;
@@ -63,6 +64,7 @@ mod nier;
 mod nioh2;
 mod nightreign;
 mod sims;
+mod sotf;
 mod screens2;
 pub mod stellaris;
 pub use screens2::STORY_BACKUP_REQUEST;
@@ -547,6 +549,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         crate::fmt::larian::BG3 => Game::Bg3,
         "Wasteland 3 save" => Game::Wasteland3,
         "Valheim character" => Game::Valheim,
+        crate::fmt::subnautica::KIND => Game::Subnautica,
         crate::fmt::starbound::KIND_PLAYER => Game::Starbound,
         crate::fmt::fos::KIND => Game::Fallout3Nv,
         crate::fmt::nier::KIND => Game::Nier,
@@ -929,6 +932,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::RpgMaker => rpgmaker::show(ui, cx),
         Game::Onimusha => dashboards::onimusha(ui, cx),
         Game::RimWorld => dashboards::rimworld(ui, cx),
+        Game::Subnautica if cx.get("/Player").is_some() => survival::subnautica(ui, cx),
         Game::Subnautica => dashboards::subnautica(ui, cx),
         Game::OxygenNotIncluded => dashboards::oxygen_not_included(ui, cx),
         Game::GreenHell => screens2::green_hell(ui, cx),

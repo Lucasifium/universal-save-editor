@@ -332,6 +332,8 @@ pub(crate) fn samples() -> Vec<(Vec<u8>, &'static str)> {
         (dragonage::tests::sample(), "save.das"),
         (infinity::tests::sample(), "BALDUR.gam"),
         (xcom2::tests::sample(), "save_1"),
+        (subnautica::tests::sample(), "scene-objects.bin"),
+        (forest::tests::whole(), "__RESUME__"),
         (valheim::tests::synthetic(37), "hero.fch"),
         (valheim::tests::synthetic_packed(), "hero.fch"),
         (luabins::tests::hades2_sample(), "Profile1.sav"),
@@ -795,5 +797,5 @@ fn every_synthetic_sample_accepts_its_edits() {
 
 /// Problems that are by design: a batch of random picks that the editor rightly refuses.
 fn allowed_edit_problem(line: &str) -> bool {
-    line.contains("a Sim can't have the same trait twice")
+    ["a Sim can't have the same trait twice", "that stack or quality doesn't fit the item picked for it"].iter().any(|p| line.contains(p))
 }

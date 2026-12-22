@@ -2053,6 +2053,13 @@ pub fn ff9(ui: &mut Ui, cx: &mut GameCtx) {
         });
         ui.weak(tr("Strength, Magic, Spirit and Speed are the base values before equipment and abilities. Level 99, HP 9999 and MP 999 are the game's limits."));
     });
+    let learners = keys_of(cx, &join(&base, "Abilities"));
+    if !learners.is_empty() {
+        panel(ui, tr("Abilities"), |ui| {
+            let who = &learners[super::name_tabs(ui, "ff9_ap_who", &learners).min(learners.len() - 1)];
+            ap_rows(ui, cx, "ff9_ap", &join(&join(&base, "Abilities"), who));
+        });
+    }
     let rows = |path: &str, cx: &GameCtx| -> Vec<(String, String)> {
         match cx.get(path) {
             Some(Value::Object(m)) => m.keys().map(|k| (k.clone(), join(path, k))).collect(),
@@ -2065,7 +2072,7 @@ pub fn ff9(ui: &mut Ui, cx: &mut GameCtx) {
             let q = filter_box(ui, "ff9_items_q", tr("e.g. potion"));
             let shown: Vec<(String, String)> = items.into_iter().filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
             egui::ScrollArea::vertical().show_list(ui, ("ff9_items", t), 320.0, |ui| value_rows(ui, cx, "ff9_items_grid", &shown));
-            ui.weak(tr("Only items you already carry are listed, up to 99 of each. Key items and cards are left alone."));
+            ui.weak(tr("Up to 99 of each, including ones you don't have yet. Key items and cards are left alone."));
         });
     }
     let records: Vec<(String, String)> = [
@@ -2751,6 +2758,28 @@ fn p5s_levels(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, String)]
 
 // ------------------------------------------------------------------ Final Fantasy X-2
 
+/// The AP rows of one ability list, with a button that fills them all.
+fn ap_rows(ui: &mut Ui, cx: &mut GameCtx, id: &str, all: &str) {
+    // The most a row accepts is what the ability costs.
+    let costs: Vec<(String, String, i64)> = keys_of(cx, all)
+        .into_iter()
+        .map(|k| {
+            let p = join(all, &k);
+            let cost = cx.tree.and_then(|t| t.range(&p)).and_then(|(_, hi)| hi.as_f64()).unwrap_or(0.0) as i64;
+            (k, p, cost)
+        })
+        .collect();
+    let left: Vec<&(String, String, i64)> = costs.iter().filter(|(_, p, cost)| cx.int(p).is_some_and(|v| v < *cost)).collect();
+    if !left.is_empty() && super::quick_button(ui, tr("Learn all abilities"), "") {
+        for (_, p, cost) in left {
+            cx.set(p, Value::from(*cost));
+        }
+    }
+    let rows: Vec<(String, String)> = costs.into_iter().map(|(k, p, _)| (k, p)).collect();
+    value_rows(ui, cx, id, &rows);
+    ui.weak(tr("AP earned toward each ability. It is learned once the number is full."));
+}
+
 pub fn ffx2(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(220, 80, 140);
     hero(ui, accent, "Final Fantasy X-2", "Gullwings", |ui| {
@@ -2776,6 +2805,16 @@ pub fn ffx2(ui: &mut Ui, cx: &mut GameCtx) {
             });
         });
         ui.weak(tr("Stats are the base values before the dressphere and accessories."));
+    });
+    panel(ui, tr("Abilities"), |ui| {
+        let members: Vec<String> = ["Yuna", "Rikku", "Paine"].map(String::from).to_vec();
+        let base = join("/Abilities", &members[super::name_tabs(ui, "ffx2_ap_who", &members)]);
+        let dresses = keys_of(cx, &base);
+        if dresses.is_empty() {
+            return;
+        }
+        let all = join(&base, &dresses[super::name_tabs(ui, "ffx2_ap_dress", &dresses)]);
+        ap_rows(ui, cx, "ffx2_ap", &all);
     });
     for (group, title, id, hint) in [("/Items", tr("Items"), "ffx2_items", tr("e.g. potion")), ("/Accessories", tr("Accessories"), "ffx2_accessories", tr("e.g. ribbon"))] {
         let rows: Vec<(String, String)> = keys_of(cx, group).into_iter().map(|k| (k.clone(), join(group, &k))).collect();
@@ -3062,7 +3101,7 @@ pub fn ffx(ui: &mut Ui, cx: &mut GameCtx) {
         "Base evasion", "Base accuracy",
     ];
     const GROW: [&str; 4] = ["AP", "Sphere levels", "Overdrive gauge", "Overdrive mode"];
-    let pages = ["Party".to_string(), "Abilities".into(), "Overdrives".into(), "Items".into(), "Monster Arena".into()];
+    let pages = ["Party".to_string(), "Abilities".into(), "Overdrives".into(), "Items".into(), "Equipment".into(), "Monster Arena".into()];
     match super::pages(ui, "ffx_tab", &pages) {
         0 => {
             for group in ["Characters", "Aeons"] {
@@ -3145,6 +3184,7 @@ pub fn ffx(ui: &mut Ui, cx: &mut GameCtx) {
                 });
             }
         }
+        4 => ffx_gear(ui, cx),
         _ => {
             panel(ui, "Monster Arena", |ui| {
                 let regions = keys_of(cx, "/Monster Arena");
@@ -3167,6 +3207,63 @@ pub fn ffx(ui: &mut Ui, cx: &mut GameCtx) {
             });
         }
     }
+}
+
+/// Final Fantasy X: one party member's weapons and armor, with their slots and abilities.
+fn ffx_gear(ui: &mut Ui, cx: &mut GameCtx) {
+    let who = keys_of(cx, "/Add equipment");
+    let who = if who.is_empty() { keys_of(cx, "/Equipment") } else { who };
+    if who.is_empty() {
+        return;
+    }
+    panel(ui, "Equipment", |ui| {
+        let who = &who[super::name_tabs(ui, "ffx_gear_who", &who).min(who.len() - 1)];
+        for kind in ["Weapons", "Armor"] {
+            ui.add_space(6.0);
+            ui.strong(crate::i18n::tr_any(kind));
+            let base = format!("/Equipment/{who}/{kind}");
+            let pieces = keys_of(cx, &base);
+            egui::ScrollArea::horizontal().id_salt(("ffx_gear_s", kind)).show(ui, |ui| {
+                egui::Grid::new(("ffx_gear", who, kind)).num_columns(6).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
+                    ui.label("");
+                    ui.strong(tr("Slots"));
+                    for n in 1..5 {
+                        ui.strong(trf("Ability {0}", &[&n]));
+                    }
+                    ui.end_row();
+                    for piece in &pieces {
+                        let p = join(&base, piece);
+                        ui.horizontal(|ui| {
+                            let (slot, name) = piece.split_once(' ').unwrap_or(("", piece));
+                            ui.weak(slot); // i18n-ok: a number
+                            ui.label(name); // i18n-ok: a name or value from the save, or already translated
+                            if cx.flag(&join(&p, "Worn")) {
+                                ui.weak(tr("Equipped"));
+                            }
+                        });
+                        cx.compact(ui, &join(&p, "Slots"), 40.0);
+                        for n in 1..5 {
+                            cx.compact(ui, &join(&p, &format!("Ability {n}")), 180.0);
+                        }
+                        // A piece needs a slot for each ability it carries.
+                        let used = (1..5).filter(|n| cx.text(&join(&p, &format!("Ability {n}"))).is_some_and(|t| t != "Empty")).count();
+                        if cx.modified(&p) && cx.num(&join(&p, "Slots")).is_some_and(|s| s < used as f64) {
+                            cx.set(&join(&p, "Slots"), Value::from(used));
+                        }
+                        ui.end_row();
+                    }
+                });
+            });
+            let add = format!("/Add equipment/{who}/{}", kind.trim_end_matches('s'));
+            if cx.get(&add).is_some() {
+                ui.horizontal(|ui| {
+                    ui.label(tr("Add a plain one with four empty slots"));
+                    cx.compact(ui, &add, 130.0);
+                });
+            }
+        }
+        ui.weak(tr("Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed."));
+    });
 }
 
 /// Chips for on/off records grouped as `base/<who>/<name>` or `base/<who>/<group>/<name>`.

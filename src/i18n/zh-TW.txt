@@ -747,6 +747,224 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# # src/game_ui/re_box.rs
+
+The item goes in a free slot of the box.
+= 物品會放入箱子的一個空格。
+
+# src/game_ui/re_box.rs
+
+Add to the item box
+= 加入道具箱
+
+Pick an item
+= 選擇物品
+
+# src/games.rs
+
+Ammonomicon
+= 槍械圖鑑
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, the hidden Gungeoneers, every shop item and unlock flag, and the guns and items of the Ammonomicon by name. The save's XOR encryption is handled for you
+= 遊戲畫面：每位槍牢人的霸權信用點、局數、死亡、擊殺、金錢、遊戲時間和通過的樓層，隱藏的槍牢人，所有商店物品和解鎖標記，以及按名稱列出的槍械圖鑑中的槍和物品。存檔的 XOR 加密會自動處理
+
+# src/game_ui/gungeon.rs
+
+Unlock every shop item
+= 解鎖所有商店物品
+
+Buys every gun and item the Breach shops sell for Hegemony credits, without spending any.
+= 購買裂隙商店以霸權信用點販售的所有槍械和物品，不花費任何霸權信用點。
+
+Hidden Gungeoneers
+= 隱藏的槍牢人
+
+A ticked Gungeoneer can be picked in the Breach.
+= 勾選的槍牢人可以在裂隙中選擇。
+
+Fill the Ammonomicon
+= 填滿槍械圖鑑
+
+Marks every gun and item as found, so its page can be read.
+= 將所有槍械和物品標記為已發現，其頁面即可閱讀。
+
+Active items
+= 主動物品
+
+Passive items
+= 被動物品
+
+The guns and items you have come across. Ticking one here doesn't put it in shops or chests while it is still locked.
+= 你遇過的槍械和物品。在這裡勾選不會讓尚未解鎖的物品出現在商店或寶箱中。
+
+# src/game_ui/palworld.rs
+
+Storage {0}
+= 儲物{0}
+
+item name
+= 物品名稱
+
+The save doesn't say whose storage is whose: filter by an item you hold to find yours. Eggs, key items and gear aren't listed.
+= 存檔不會註明儲物屬於誰：按你持有的物品篩選即可找到自己的。蛋、關鍵物品和裝備不會列出。
+
+Raises the ores, ingots, wood, seeds, Pal drops and crafted parts already in this world's inventories and storage to 9,999 each, the most the game keeps in one stack. Every player and base is included. Gold, eggs, key items, food and gear are left alone.
+= 將此世界的背包和儲物中已有的礦石、金屬錠、木材、種子、帕魯掉落物和加工零件各提升到9,999，即遊戲單堆的上限。包括所有玩家和據點。金幣、蛋、關鍵物品、食物和裝備保持不變。
+
+Raises the ores, ingots and parts already in your inventory and storage containers to their stack size (100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.
+= 將背包和儲物箱中已有的礦石、金屬錠和零件提升到堆疊上限（礦石和金屬錠為100，大多數零件為200或500）。流體、放射性物品、太空電梯部件、生物殘骸、彈藥、裝備、能量蛞蝓、神器以及維度倉庫保持不變。
+
+# src/fmt/satisfactory.rs
+
+Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.
+= 世界中已存在的材料可以新增到你的物品欄或儲存箱的空欄位。
+
+Pick an item from the list.
+= 請從清單中選擇物品。
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, materials added to empty slots, Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2
+= 遊戲畫面：你的物品欄和每個儲存箱中的物品（數量可至堆疊上限、向空欄位新增材料、製作材料最大化）、次元倉庫、已解鎖的里程碑、MAM 研究、替代配方、AWESOME 商店購買項，以及已拾取的能量蛞蝓。支援 Update 6 到 1.2 的存檔
+
+# src/game_ui/sotf.rs
+
+Bring back {0}
+= 復活{0}
+
+Heal {0}
+= 治療{0}
+
+Befriend {0}
+= 與{0}成為摯友
+
+Adds one of this item. Set the count in the list afterwards.
+= 新增一個此物品。之後可在清單中設定數量。
+
+Affection to 100, with no fear or anger left.
+= 好感度設為 100，並清除恐懼和憤怒。
+
+Alive again with full health, energy and water.
+= 復活，並且生命、精力和水分全滿。
+
+Already full.
+= 已滿。
+
+Also untick the death in GameStateSaveData.json, in the same folder. The game reads both files.
+= 還要在同一資料夾的 GameStateSaveData.json 中取消死亡勾選。遊戲會讀取這兩個檔案。
+
+Anger
+= 憤怒
+
+Each goes from 0 to 100. The save leaves out the ones that are 0.
+= 每項為 0 到 100。存檔不會寫入為 0 的項目。
+
+Fear
+= 恐懼
+
+Health, energy and hydration to 100.
+= 生命、精力和水分設為 100。
+
+Kelvin
+= 凱文
+
+Virginia
+= 維吉尼亞
+
+Kelvin and Virginia aren't in this save yet.
+= 此存檔中還沒有凱文和維吉尼亞。
+
+Kelvin is dead
+= 凱文已死亡
+
+Virginia is dead
+= 維吉尼亞已死亡
+
+SaveData.json. How Kelvin and Virginia are doing.
+= SaveData.json。凱文和維吉尼亞的狀態。
+
+PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (open one file at a time)
+= PlayerStateSaveData.json、PlayerInventorySaveData.json、SaveData.json（每次開啟一個檔案）
+
+The survivor's needs and inventory are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= 顯示倖存者的狀態和物品欄；存檔其餘部分保持原樣。最大數量 -1 表示遊戲不設上限。
+
+Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name, and more to add), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. SaveData.json has Kelvin and Virginia: their health, energy and affection, and a button that brings them back if they died
+= PlayerStateSaveData.json（生命、體力、水分、休息、力量）和 PlayerInventorySaveData.json（按名稱顯示攜帶物品，並可新增更多）的畫面，帶有按鈕可將原木、樹枝、石頭、骨頭、布、電線、繩子、樹葉等材料補滿到遊戲的攜帶上限。SaveData.json 中有凱文和維吉尼亞：生命、精力和好感度，以及在他們死亡後復活的按鈕
+
+# src/game_ui/simple/specs/part_02.rs (The Forest)
+
+Fullness (%)
+= 飽腹度 (%)
+
+Thirst (%)
+= 口渴 (%)
+
+Flashlight battery
+= 手電筒電量
+
+The __RESUME__ file of a single-player or multiplayer slot. Set an amount under Add items to carry something new; story items aren't listed.
+= 單人或多人存檔位中的 __RESUME__ 檔案。在「新增物品」下設定數量即可攜帶新物品；劇情物品未列出。
+
+Game screen: health, stamina, energy, fullness, thirst, sanity and strength, every item the player carries with the game's own limit, more than 80 tools, weapons, foods and materials to add, and a Max crafting materials button
+= 遊戲介面：生命值、耐力、精力、飽腹度、口渴、理智和力量，玩家攜帶的每件物品及遊戲自身上限，可新增的 80 多種工具、武器、食物和材料，以及製作材料最大化按鈕
+
+# src/game_ui/survival.rs (Subnautica)
+
+Add one
+= 新增一個
+
+Batteries
+= 電池
+
+Charge all batteries
+= 充滿所有電池
+
+Every battery is full.
+= 所有電池都已充滿。
+
+Every blueprint is learned.
+= 所有藍圖都已學會。
+
+Fill the free cells
+= 填滿空格
+
+Fills the battery in every tool you carry.
+= 把攜帶的每件工具的電池充滿。
+
+Filter blueprints…
+= 篩選藍圖…
+
+Learn all blueprints
+= 學會所有藍圖
+
+Learns every blueprint in the list.
+= 學會清單中的所有藍圖。
+
+Items can't be added here: the size of something you carry isn't known.
+= 無法在此新增物品：你攜帶的某件物品大小未知。
+
+Materials and supplies can be changed into each other. Tools, equipment and anything tied to the story stay as they are.
+= 材料和補給可以互相更換。工具、裝備以及與劇情有關的物品保持不變。
+
+The Neptune rocket and other story blueprints aren't listed.
+= 海王星火箭和其他劇情藍圖未列出。
+
+{0} of {1} cells free
+= 空格 {0} / {1}
+
+{0} of {1} learned
+= 已學會 {0} / {1}
+
+{0} items carried
+= 攜帶 {0} 件物品
+
+Health, food, the inventory and blueprints are in scene-objects.bin next to this file.
+= 生命值、食物、物品欄和藍圖都在此檔案旁邊的 scene-objects.bin 中。
+
+Game screen: health, food, water and oxygen, battery charge, the inventory with 41 materials and supplies to add by name, over 100 blueprints and the game mode
+= 遊戲介面：生命值、食物、水和氧氣，電池電量，物品欄（可按名稱新增 41 種材料和補給），100 多個藍圖以及遊戲模式
+
+Game screen: health, food, water and oxygen, battery charge and the game mode
+= 遊戲介面：生命值、食物、水和氧氣，電池電量以及遊戲模式
 # src/game_ui/darkest.rs
 
 A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
@@ -2468,6 +2686,22 @@ Pick a Persona in the empty place to add it, or None to let the last one go. The
 Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
 = 未儲存任何內容：有其他變更保留時，取消勾選的變更無法還原。請兩項都取消勾選，或使用復原。
 
+# src/game_ui/terraria.rs
+
+Angler quests completed
+= 已完成的漁夫任務
+
+Golf score
+= 高爾夫得分
+
+# src/games.rs
+
+Game screen: gold, Qi Gems, health, energy, skills, professions, friendships and farm details. Put items in the backpack by name (version 1.6), fill crafting materials to 999, and change recipes, collections, Community Center bundles and mail flags. The load menu's summary file (SaveGameInfo) follows your edits.
+= 遊戲畫面:金幣、齊鑽、生命值、能量、技能、職業、好感度和農場資訊。可依名稱把物品放進背包(1.6 版),把製作材料補到 999,並更改配方、收藏、社區中心收集包和郵件標記。讀取選單的摘要檔(SaveGameInfo)會隨編輯同步更新。
+
+Game screen for characters saved with profile versions 33 to 47: health, stamina, skills, looks and the Forsaken power. Add, swap or remove items by name and set their stack, quality and durability up to what the game allows (gold is Coins). Buttons repair or upgrade all your gear, fill the crafting materials you carry, and unlock every recipe, material, trophy and biome. A character whose layout isn't recognised opens read-only.
+= 適用於檔案版本 33 至 47 的角色畫面:生命值、耐力、技能、外觀和遺棄者之力。可依名稱新增、更換或移除物品,並將堆疊、品質和耐久設到遊戲允許的上限(金幣即錢幣)。按鈕可修理或升級全部裝備、補滿攜帶的製作材料,並解鎖所有配方、材料、戰利品和生物群系。結構無法辨識的角色會以唯讀方式開啟。
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.
@@ -3243,9 +3477,6 @@ Paste here
 
 Type to filter…
 = 輸入以篩選…
-
-Nothing in this save matches
-= 此存檔中沒有匹配項
 
 Copy value
 = 複製數值
@@ -9026,9 +9257,6 @@ Inventory (character 6)
 Inventory and storage
 = 物品欄和倉庫
 
-Inventory, health and blueprints are in global-objects.bin next to this file, which isn't editable yet.
-= 物品欄、生命值和藍圖位於此檔案旁的 global-objects.bin 中，暫不可編輯。
-
 Invincible
 = 無敵
 
@@ -9085,9 +9313,6 @@ Item names come from the game's data; an item the editor doesn't know yet shows 
 
 Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
 = 由於遊戲的物品名稱不在存檔中，物品按 ID 列出。其餘內容都在「數值」標籤頁。
-
-Items are shown by their prefab name. Each item has its own top stack size and quality in the game; going past them may be undone when it loads.
-= 物品按預製件名稱顯示。遊戲中每種物品有自己的堆疊上限和品質；超出後載入時可能被還原。
 
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = 物品按模板名稱顯示。修改金錢、等級或經驗只會更新存檔；存檔清單中的摘要會在遊戲下次存檔時更新。
@@ -11935,8 +12160,8 @@ Slot 8
 Slot points
 = 槽位點數
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
-= SlotA.save（一行版本號，之後是用遊戲自己的金鑰做過 XOR 的 JSON；兩者都會自動處理）。每位槍牢人的統計資料，包括霸權信用點。解鎖標記以勾選形式顯示在各自的分頁；找到的槍和物品在樹狀檢視中。
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The other tabs hold the hidden Gungeoneers, the Ammonomicon and the unlock flags.
+= SlotA.save（一行版本號，之後是用遊戲自己的金鑰做過 XOR 的 JSON；兩者都會自動處理）。每位槍牢人的統計資料，包括霸權信用點。其他分頁是隱藏的槍牢人、槍械圖鑑和解鎖標記。
 
 Slots destroyed
 = 已摧毀槽位
@@ -12676,9 +12901,6 @@ The Steam version's save (a text key, then base64 of raw-deflated JSON; both han
 The Vigilante
 = The Vigilante
 
-The __RESUME__ file of a single-player or multiplayer slot. The inventory holds what the player carries; the game's own limit for each item is stored with it (Max amount, -1 for no limit).
-= 單人或多人槽位的 __RESUME__ 檔案。物品欄包含玩家攜帶的物品；每件物品的遊戲自身上限一併儲存(Max amount,-1 表示無上限)。
-
 The character's name, level and location are shown as the game recorded them; the values below can be edited.
 = 角色的名稱、等級和位置按遊戲記錄原樣顯示；下方的值可以編輯。
 
@@ -12738,9 +12960,6 @@ The game's own story counters: quest stages, who has joined or died, what was sa
 
 The gameslot file in the game's save folder. Enchantment levels run 0 to 3. Gold is Will's gold; the banker's invested money is separate.
 = 遊戲存檔資料夾中的 gameslot 檔案。附魔等級為 0 至 3。金幣為 Will 的金幣；銀行家處的投資資金另計。
-
-The inventory is empty.
-= 背包為空。
 
 The item list has no unused entries left.
 = 物品清單已沒有空閒條目。
@@ -28161,9 +28380,6 @@ Exported {0} names to {1}.
 Files
 = 檔案
 
-From this save
-= 來自此存檔
-
 Has a screen of its own for this game
 = 此遊戲有專屬介面
 
@@ -28614,9 +28830,6 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set).
 = JC Denton 的遊戲畫面：credits、技能點、生物電能量、各身體部位的生命值、彈藥、醫療包及其他物品數量、技能和增強等級（遊戲中未記錄的數值無法設定）。
 
-Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. The Unlocks panel adds every recipe, material, trophy and biome the game has to the character's lists.
-= 以個人資料版本 33 至 47（包含目前遊戲版本） 儲存的角色的遊戲畫面：生命值、耐力、技能、物品堆疊（金幣即 Coins）、品質和耐久度，會重新寫入 SHA-512，並帶有「製作材料拉滿」按鈕，可將你攜帶的木材、石頭、礦石、金屬、獸皮及其他普通材料補滿至堆疊上限，Boss 掉落物、召喚物品和鑰匙碎片則不受影響；結構無法辨識的角色以只讀方式開啟。「解鎖」面板會把遊戲中所有的配方、材料、戰利品和生物群系加入角色的清單。
-
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save
 = Chao 花園檔案的遊戲畫面：每隻 Chao 的等級和各項屬性（游泳、飛行、跑步、力量、體力、幸運、智力）的點數；花園的總和檢查碼會重新寫入。主存檔（rings、emblems）暫不支援編輯。已在公開存檔上檢查
 
@@ -28927,9 +29140,6 @@ Game screen: every faction's treasury, yours first, with a button to fill it. Th
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = 遊戲畫面：快閃記憶體中的每個檔案及其硬幣、每位隊伍成員的等級、經驗、HP/PP、基礎屬性和物品，以及每種元素的 Djinn（可分配給角色、設為裝備或待命，或收回）；在 Golden Sun 中，還有密碼帶入 The Lost Age 的劇情選擇；總和檢查碼保持正確。
 
-Game screen: every item the player carries with its amount and the game's stored limit, with a Max crafting materials button that raises the plain materials to those limits. Only the amounts change; the rest of the save stays byte for byte. Checked on public saves
-= 遊戲畫面：玩家攜帶的每件物品及其數量和遊戲中儲存的上限，並帶有「製作材料拉滿」按鈕，可將普通材料補至這些上限。只有數量會改變；存檔的其餘部分保持逐位元組不變。已在公開存檔上檢查
-
 Game screen: every party member's level, experience, attributes, skills and free points, and each inventory (rubles are the Money item). The save's gzip packing is opened and closed for you. Checked on a public save
 = 遊戲畫面：每位隊伍成員的等級、經驗、屬性、技能和未分配點數，以及每個物品欄（盧布即 Money 物品）。存檔的 gzip 壓縮會為你解開並重新壓縮。已在公開存檔上檢查
 
@@ -29058,9 +29268,6 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves
 = 遊戲畫面：金幣、Bei、廚師火焰、研究點數和信任點數，以及每種壽司食材的庫存。存檔的 XOR 加密會被去除，並在儲存時重新加上。已在公開存檔上檢查
-
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves) The Load menu's summary file (SaveGameInfo) is kept in step with the save. Fish, mineral and artifact collections can be edited too.
-= 遊戲畫面：金幣、Qi Gems、Golden Walnuts、生命值、體力、技能和農場詳情，並帶有「製作材料拉滿」按鈕，可將背包中的木材、石頭、纖維、黏土、礦石、金屬錠和怪物戰利品補滿至 999，任務物品、礦物和古物不受影響；還可以修改職業、已學會的食譜、社區中心包裹和郵件標記 載入選單的摘要檔案（SaveGameInfo）會與存檔保持同步。 魚、礦物和文物收藏也可以編輯。
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic).
 = 遊戲畫面：玩家（模組 .sav，player.bic 會同步更新）或 vault 角色（.bic）的金幣、經驗、屬性值、生命值、陣營、技能和物品堆疊數量。
@@ -29193,9 +29400,6 @@ Game screen: money (in copper), the crafting room, tavern floor and cellar upgra
 
 e.g. grape
 = 例如 grape
-
-Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
-= 只列出已經攜帶的道具，每種最多 99 個。貴重品和知識保持不變。
 
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves
 = 遊戲畫面：金錢（葉）、八名旅人的等級、EXP、JP 與目前 HP/SP、裝備、輔助技能、已學會的職業技能，以及依名稱的物品數量，直接修改。
@@ -29582,9 +29786,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again. Checked on public saves
 = 遊戲畫面：zeni、每個可解鎖的角色和形態，以及每個 Z-item 和龍珠的數量（Budokai Tenkaichi 2 和 Sparking! NEO）；已獲得標誌和存檔的總和檢查碼會重新寫入。已在公開存檔上檢查
 
-Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
-= PlayerStateSaveData.json（生命值、耐力、水分、休息、力量）和 PlayerInventorySaveData.json（按名稱列出的攜帶物品）的遊戲畫面，並帶有「製作材料拉滿」按鈕，可將原木、樹枝、石頭、骨頭、布料、電線、繩索、樹葉及其他材料補滿至遊戲自身的攜帶上限。存檔字串中包含的 JSON 會被開啟，並以字串形式寫回。已在公開的樣本存檔上檢查
-
 Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console). Checked on a public sample save
 = 存檔自身各檔案的遊戲畫面：Money.json（銀行餘額、淨資產、累計收入）、Rank.json（等級、階位、XP）、Time.json（天數、一天中的時間）和 Game.json（組織名稱、種子、主控台）。已在公開的樣本存檔上檢查
 
@@ -29698,9 +29899,6 @@ PlayerSave<N>.sav (not the QuickSave and GameConfig files)
 
 PlayerSave_N.sav (with dated backups)
 = PlayerSave_N.sav（帶有按日期命名的備份）
-
-PlayerStateSaveData.json, PlayerInventorySaveData.json (open one file at a time)
-= PlayerStateSaveData.json、PlayerInventorySaveData.json（每次開啟一個檔案）
 
 RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (the PC port's own names)
 = RDR2SAVE0.SAV、REDDEAD2HCOR0.SAV、RDR2ZOMBIESAVE0.SAV …（PC 移植版自己的命名）
@@ -29861,8 +30059,8 @@ game0.sav (game1.sav … one per slot)
 game_data.sav (one per slot folder, with caption.sav and the screenshot)
 = game_data.sav（每個存檔位資料夾一個，附帶 caption.sav 和截圖）
 
-gameinfo.json (game mode)
-= gameinfo.json（遊戲模式）
+scene-objects.bin (the player), gameinfo.json (game mode)
+= scene-objects.bin（玩家）、gameinfo.json（遊戲模式）
 
 gameplay slot files
 = 遊戲進度存檔位檔案
@@ -30782,9 +30980,6 @@ GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = 遊戲畫面：GMP（以及 FOB 錢包）、英雄值和惡魔點數、每位 Mother Base 員工（等級、技能、部門、士氣、熟練度、屬性加成；有按鈕可將所有人晉升為 S++ 並將士氣拉滿）、資源儲備（帶「最大製作材料」按鈕）、一個開啟所有 Mother Base 部門的按鈕，以及 Mother Base 和生涯統計計數；存檔中的其他所有變數都在「樹狀」中，使用遊戲自己的變數名。寫入時會重新完成存檔的加密和總和檢查碼。Ground Zeroes 存檔（Steam\\userdata\\<account>\\311340\\remote 中的 mgsv_gz_save_data_gl_en0/1）會為十六進位檢視解密，寫入時重做總和檢查碼。已在真實存檔上試過
 
-Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
-= Gil、道具、飾品、換裝球、換裝盤，以及尤娜、琉庫和佩茵的等級、經驗、HP/MP 和基礎能力值。儲存時會更新存檔的總和檢查碼。
-
 Only what you already have is listed, up to 99 of each.
 = 只列出你已擁有的，每種最多 99。
 
@@ -30806,14 +31001,8 @@ e.g. ribbon
 e.g. First Steps
 = 例如 First Steps
 
-Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
-= 檔案中每個已儲存遊戲的 Gil、道具、隊伍紀錄以及各角色的等級、經驗、HP/MP 和基礎屬性。讀取畫面有自己的摘要，會在你下次於遊戲中儲存時更新。
-
 e.g. potion
 = 例如 potion
-
-Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
-= 只列出已經攜帶的道具，每種最多 99 個。重要物品和卡片保持不變。
 
 Frogs caught
 = 捕獲的青蛙
@@ -30967,9 +31156,6 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = 將每種製作材料提升到遊戲顯示的上限 999（在已通關的存檔中許多都是 999），包括你還沒有的。
-
-Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save
-= 遊戲畫面:單位、奈米機器人和水銀，以及外骨骼服、星艦、多功能工具、貨運飛船和儲存容器的每個庫存:堆疊數量、向空格加入原材料、「最大製作材料」按鈕(每個堆疊提升到其儲存的上限)以及修復並充能科技。存檔的 LZ4 資料塊會被解壓，加擾的鍵以名稱顯示並重新壓縮，旁邊的 mf_ 檔案也會同步調整。已在公開存檔上檢查
 
 Nanites
 = 奈米機器人
@@ -34100,8 +34286,8 @@ data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\88
 = Steam\userdata\<account>\883710\remote\win64_save 中的 data000.bin（自動存檔）和 dataNNNslot.bin。以遊戲自帶的金鑰開啟，儲存時重新計算校驗和；存檔仍與建立它的帳號綁定。紀錄、等級和遊戲時間，以及物品欄和道具箱中的數量。物品和武器按名稱列出；名稱未知的顯示為「Item <id>」。請先關閉遊戲，並為它關閉 Steam 雲端。
 
 # Resident Evil 3 (2020)
-data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves. Close the game and turn Steam Cloud off for it first.
-= Steam\userdata\<account>\952060\remote\win64_save 中的 data000.bin（自動存檔）和 dataNNNSlot.bin。以遊戲自帶的金鑰開啟，儲存時重新計算校驗和；存檔仍與建立它的帳號綁定。紀錄、等級和遊戲時間，以及物品欄和道具箱中的數量。物品以遊戲代碼列出（物品，然後是武器）。請先關閉遊戲，並為它關閉 Steam 雲端。
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items and weapons are listed by name; one without a known name shows as "Item <id>". Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\952060\remote\win64_save 中的 data000.bin（自動存檔）和 dataNNNSlot.bin。以遊戲自帶的金鑰開啟，儲存時重新計算校驗和；存檔仍與建立它的帳號綁定。紀錄、等級和遊戲時間，以及物品欄和道具箱中的數量。物品和武器按名稱列出；名稱未知的顯示為「Item <id>」。請先關閉遊戲，並為它關閉 Steam 雲端。
 
 Emergency dodges
 = 緊急迴避
@@ -34109,8 +34295,8 @@ Emergency dodges
 Nemesis downed
 = 擊倒追蹤者
 
-Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves
-= 遊戲畫面：存檔次數、遊戲時間、等級與等級點數、擊殺敵人數、擊倒追蹤者次數、緊急迴避、死亡次數等紀錄，以及物品欄和道具箱中的數量（物品以遊戲代碼顯示）。存檔以遊戲自帶的金鑰解密，儲存時重新計算校驗和。已用公開存檔檢查
+Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items and weapons by name). The save is decrypted with the game's key and its checksum made again on save
+= 遊戲畫面：存檔次數、遊戲時間、等級與等級點數、擊殺敵人數、擊倒追蹤者次數、緊急迴避、死亡次數等紀錄，以及物品欄和道具箱中的數量（物品和武器按名稱顯示）。存檔以遊戲自帶的金鑰解密，儲存時重新計算校驗和
 
 # Resident Evil 7: Biohazard
 Restarts
@@ -34132,8 +34318,8 @@ Items crafted
 Game screen: lei, rank points, health, deaths, lei spent, items crafted and the stack sizes in the inventory; a second screen for data00-1.bin edits CP and the number of clears. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves
 = 遊戲畫面：列伊、等級點數、體力、死亡次數、花費的列伊、製作的物品數以及物品欄中的堆疊數量；data00-1.bin 的第二個畫面可編輯 CP 和通關次數。存檔以遊戲自帶的金鑰解密，儲存時重新計算校驗和。已用公開存檔檢查
 
-data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, by the game's item codes. Checked on public saves. Close the game and turn Steam Cloud off for it first.
-= Steam\userdata\<account>\1196590\remote\win64_save 中的 data000.bin（自動存檔）和 dataNNNSlot.bin（CP 和通關次數在 data00-1.bin 中，會在獨立的畫面開啟）。以遊戲自帶的金鑰開啟，儲存時重新計算校驗和；存檔仍與建立它的帳號綁定。列伊、等級點數、紀錄以及物品欄中的堆疊數量（以遊戲的物品代碼顯示）。請先關閉遊戲，並為它關閉 Steam 雲端。
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, with every item by name. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\1196590\remote\win64_save 中的 data000.bin（自動存檔）和 dataNNNSlot.bin（CP 和通關次數在 data00-1.bin 中，會在獨立的畫面開啟）。以遊戲自帶的金鑰開啟，儲存時重新計算校驗和；存檔仍與建立它的帳號綁定。列伊、等級點數、紀錄以及物品欄中的堆疊數量（物品按名稱顯示）。請先關閉遊戲，並為它關閉 Steam 雲端。
 
 data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Checked on public saves. Close the game and turn Steam Cloud off for it first.
 = Steam\userdata\<account>\1196590\remote\win64_save 中的 data00-1.bin：額外內容商店的 CP 和通關次數，所有存檔欄位共用。以遊戲自帶的金鑰開啟，儲存時重新計算校驗和。請先關閉遊戲，並為它關閉 Steam 雲端。
@@ -36901,6 +37087,18 @@ New Game+ cycle
 
 # src/game_ui/nms.rs
 
+Add item:
+= 新增物品：
+
+Unlock every slot
+= 解鎖所有欄位
+
+Unlocks the slots still missing from this inventory's grid.
+= 解鎖此物品欄網格中尚未開放的欄位。
+
+Game screen: units, nanites and quicksilver, the class of every starship, multi-tool and freighter, and every inventory: stack amounts, raw materials, crafted products and trade goods added to empty slots, slots unlocked, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The mf_ file beside the save is made to agree
+= 遊戲畫面：單位、奈米和水銀，每艘星艦、多功能工具和貨船的等級，以及所有物品欄：數量、向空欄位新增原材料、製成品和貿易品、解鎖欄位、製作材料最大化按鈕（每組補到其儲存的上限），以及修復並充能科技。存檔旁的 mf_ 檔案會同步更新
+
 Repair and recharge technology
 = 修復並充能科技
 
@@ -38000,6 +38198,12 @@ Game screen: the money kept in each of the four save slots of a profile (a plain
 
 # src/game_ui/stardew.rs
 
+Tool level
+= 工具等級
+
+Iridium
+= 銥星
+
 Collections
 = 收藏
 
@@ -38387,9 +38591,6 @@ Material
 
 Stack size
 = 堆疊上限
-
-Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves
-= 遊戲畫面：物品欄和每個儲物箱中的物品（數量可設到堆疊上限，支援「製作材料拉滿」）、維度倉庫、已解鎖的里程碑、MAM 研究、替代配方和 AWESOME 商店購買，以及拾取的能量蛞蝓。支援 Update 6 到 1.2 的存檔；已用公開存檔檢查
 
 # Kingdom Come: Deliverance II
 Melee weapons
@@ -40473,9 +40674,6 @@ Difficulty beaten
 Equipped, player {0}
 = 已裝備，玩家 {0}
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save
-= 遊戲介面：每位槍牢人的霸權信用點、嘗試次數、死亡、擊殺、金錢、遊戲時間和已通關層數，以及解鎖標記（已擊敗的 Boss、商店解鎖、幫手進度）以勾選形式顯示。存檔的 XOR 加密會自動處理。已在公開存檔上檢查
-
 Helper and quest progress
 = 幫手和任務進度
 
@@ -40765,9 +40963,6 @@ Set how many of each decoration the hunter owns, or add one that isn't there yet
 The item box has no free slot left.
 = 道具箱沒有空位了。
 
-Puts one of this item in the box. Set the count in the list afterwards.
-= 在箱中放入一個該道具，之後可在清單中設定數量。
-
 Sunbreak items can be added once the save has a Master Rank.
 = 存檔擁有大師等級後才能新增「破曉」的道具。
 
@@ -40865,6 +41060,27 @@ Magic and abilities
 
 Learn all magic
 = 學會全部魔法
+
+Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= 檔案中每個已儲存遊戲的 Gil、道具、隊伍紀錄以及各角色的等級、經驗、HP/MP、基礎屬性和能力。讀取畫面有自己的摘要，會在你下次於遊戲中儲存時更新。
+
+Up to 99 of each, including ones you don't have yet. Key items and cards are left alone.
+= 每種最多 99 個，包括還沒有的道具。重要物品和卡片保持不變。
+
+Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
+= 每種最多 99 個。貴重品、知識以及支線故事可能需要的物品無法新增。
+
+AP earned toward each ability. It is learned once the number is full.
+= 每個能力已累積的 AP。數值滿了就算學會。
+
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities. The save's checksum is updated when you save.
+= Gil、道具、飾品、換裝球、換裝盤，以及尤娜、琉庫和佩茵的等級、經驗、HP/MP、基礎能力值和能力。儲存時會更新存檔的總和檢查碼。
+
+Add a plain one with four empty slots
+= 新增一件帶四個空槽的普通裝備
+
+Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed.
+= 新增後儲存，該裝備就會出現在清單中，可以設定能力。西摩和召喚獸的裝備不會列出。
 
 Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
 = 為尚未擁有的裝備選擇等級即可新增。同類裝備有多件時，顯示最好的一件。
@@ -42799,6 +43015,65 @@ Genderless
 Alolan
 = 阿羅拉
 
+Blocking
+= 格擋
+
+Blood Magic
+= 血魔法
+
+Clubs
+= 棍棒
+
+Elemental Magic
+= 元素魔法
+
+Jump
+= 跳躍
+
+Knives
+= 刀具
+
+Pickaxes
+= 鎬
+
+Ride
+= 騎乘
+
+Spears
+= 長矛
+
+Wood Cutting
+= 伐木
+
+Row {0}, column {1}
+= 第 {0} 列第 {1} 欄
+
+up to {0}
+= 最多 {0}
+
+Undo this slot
+= 復原此格
+
+Upgrade all gear
+= 升級全部裝備
+
+Raises every tool, weapon, shield and armour piece in the inventory to its highest quality and repairs it.
+= 將物品欄中的每件工具、武器、盾牌和護甲提升到最高品質並修好。
+
+All gear is at its highest quality.
+= 所有裝備都已是最高品質。
+
+Sets every tool, weapon, shield and armour piece in the inventory to the full durability of its quality.
+= 將物品欄中每件工具、武器、盾牌和護甲的耐久恢復到其品質的上限。
+
+Forsaken power
+= 遺棄者之力
+
+Hair
+= 髮型
+
+Beard
+= 鬍鬚
 A number is how many copies you own. Cards you don't have yet can be added, one copy each.
 = 數字是你擁有的張數。還沒有的牌可以加入，每種一張。
 
@@ -43059,9 +43334,6 @@ Very large amounts can overflow the game's own limit and wrap around to a negati
 
 Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
 = Anno 1800 存檔：讀取金幣時會解包遊戲資料，儲存時重新打包，大型存檔需要幾秒鐘。
-
-Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
-= 只顯示物品欄數量；存檔其餘部分保持原樣。最大數量 -1 表示遊戲不設上限。
 
 Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
 = 只顯示方舟資源和機械神甫的等級；Meta.sav 其餘部分保持原樣。儲存時會更新 SaveState.sav（遊戲對此檔案的總和檢查碼）。
