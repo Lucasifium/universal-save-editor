@@ -2191,6 +2191,8 @@ mod tests {
         assert_eq!(detect("Divinity: Original Sin 2 save", &json!({})), Some(Game::Dos2));
         assert_eq!(detect("Baldur's Gate 3 save", &json!({})), Some(Game::Bg3));
         assert_eq!(detect("JSON", &json!({"player": {"Money": 1}, "party": {"m_EntityData": []}})), Some(Game::Pathfinder));
+        let trader = json!({"player": {"Money": 0, "Scrap": {"m_Value": 5}, "ProfitFactor": {"InitialValue": 10}}, "party": {"m_EntityData": []}});
+        assert!(matches!(detect("JSON", &trader), Some(Game::Simple(i)) if simple::game_name(i) == "Warhammer 40,000: Rogue Trader"));
         assert_eq!(detect("Borderlands: The Pre-Sequel character", &json!({})), Some(Game::Borderlands));
         assert_eq!(detect("Borderlands 3 character", &json!({})), Some(Game::Borderlands3));
         assert_eq!(detect("Tiny Tina's Wonderlands character", &json!({})), Some(Game::Wonderlands));
