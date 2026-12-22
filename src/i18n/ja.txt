@@ -22593,9 +22593,6 @@ Rank 0 is Rookie … 7 is Colonel (8 Brigadier with some classes). A stat sets t
 Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
 = キャラクターはセーブに保存されている順に番号が付きます（通常はクラウドが最初）。ゲームはレベルと装備から最大HP・MPを再計算することがあるため、変更を維持するにはレベルと経験値を一緒に上げてください。
 
-Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. In Rebirth, level and AP can be changed up to the materia's top level.
-= マテリアは、同じ種類が複数あることが多いため、スロット番号付きで一覧表示されます。装備中のマテリアは削除できません。リバースでは、レベルとAPをマテリアの最大レベルまで変更できます。
-
 Items and materials go up to 99. Removing frees the slot when you save. Key items, currencies, outfits, folios and trophies are shown but can't be removed. Armor and accessories someone is wearing can't be removed (in Rebirth they can't be removed at all, only changed in number).
 = アイテムと素材は 99 個まで増やせます。削除すると保存時にスロットが空きます。キーアイテム、通貨、衣装、フォリオ、トロフィーは表示されますが削除できません。誰かが装備中の防具とアクセサリーは削除できません（リバースでは一切削除できず、個数の変更のみ可能です）。
 
@@ -44092,6 +44089,33 @@ Magic and abilities
 
 Learn all magic
 = 魔法をすべて習得
+
+Transmuter chips
+= チップ
+
+Folios and manuscripts
+= スキルブックと指南書
+
+Chocobo gear
+= チョコボ装備
+
+Queen's Blood cards
+= クイーンズ・ブラッドのカード
+
+Treasure Trove
+= トレジャーコレクション
+
+The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
+= ゲームはレベルと装備から最大HP・MPを再計算することがあるため、変更を維持するにはレベルと経験値を一緒に上げてください。
+
+Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. Level and AP go up to the materia's top level. In Remake, AP counts from the last level, so it stays below what the next level takes.
+= マテリアは、同じ種類が複数あることが多いため、スロット番号付きで一覧表示されます。装備中のマテリアは削除できません。レベルとAPはマテリアの最大レベルまで上げられます。リメイクではAPは前のレベルからの値なので、次のレベルに必要な量までです。
+
+Gil, the inventory and materia (add, remove and change amounts), weapons, party levels, HP, MP and experience. The game may recalculate max HP and MP from level and equipment when it loads.
+= ギル、持ち物とマテリア（追加、削除、個数の変更）、武器、パーティのレベル、HP、MP、経験値。ゲームは読み込み時にレベルと装備から最大HP・MPを再計算することがあります。
+
+An added weapon has no upgrades and empty materia slots, like one you just found.
+= 追加した武器は、手に入れたばかりの武器と同じく、強化なし、マテリア穴は空の状態です。
 
 Convictions
 = 信念

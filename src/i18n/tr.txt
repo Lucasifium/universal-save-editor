@@ -22598,9 +22598,6 @@ Rank 0 is Rookie … 7 is Colonel (8 Brigadier with some classes). A stat sets t
 Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
 = Karakterler kaydın tuttuğu sırayla numaralandırılır (Cloud genellikle ilktir). Oyun maks. HP ve MP'yi seviye ve teçhizattan yeniden hesaplayabilir, bu yüzden kalıcı değişiklikler için seviyeyi ve deneyimi birlikte artırın.
 
-Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. In Rebirth, level and AP can be changed up to the materia's top level.
-= Bir kayıtta çoğu zaman aynı türden birkaç materia olduğundan her materia slot numarasıyla listelenir. Birinin kuşandığı materia çıkarılamaz. Rebirth'te seviye ve AP, materianın en yüksek seviyesine kadar değiştirilebilir.
-
 Items and materials go up to 99. Removing frees the slot when you save. Key items, currencies, outfits, folios and trophies are shown but can't be removed. Armor and accessories someone is wearing can't be removed (in Rebirth they can't be removed at all, only changed in number).
 = Eşyalar ve malzemeler 99'a kadar çıkar. Çıkarmak, kaydettiğinizde slotu boşaltır. Anahtar eşyalar, para birimleri, kıyafetler, folyolar ve kupalar gösterilir ama çıkarılamaz. Birinin giydiği zırhlar ve aksesuarlar çıkarılamaz (Rebirth'te hiç çıkarılamaz, yalnızca sayıları değiştirilebilir).
 
@@ -44102,6 +44099,33 @@ Magic and abilities
 
 Learn all magic
 = Tüm büyüleri öğren
+
+Transmuter chips
+= Dönüştürücü çipleri
+
+Folios and manuscripts
+= Foliolar ve el yazmaları
+
+Chocobo gear
+= Chocobo ekipmanı
+
+Queen's Blood cards
+= Queen's Blood kartları
+
+Treasure Trove
+= Hazine koleksiyonu
+
+The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
+= Oyun maks. HP ve MP'yi seviye ve teçhizattan yeniden hesaplayabilir, bu yüzden kalıcı değişiklikler için seviyeyi ve deneyimi birlikte artırın.
+
+Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. Level and AP go up to the materia's top level. In Remake, AP counts from the last level, so it stays below what the next level takes.
+= Bir kayıtta çoğu zaman aynı türden birkaç materia olduğundan her materia slot numarasıyla listelenir. Birinin kuşandığı materia çıkarılamaz. Seviye ve AP, materianın en yüksek seviyesine kadar çıkar. Remake'te AP son seviyeden itibaren sayılır, bu yüzden bir sonraki seviyenin istediğini geçmez.
+
+Gil, the inventory and materia (add, remove and change amounts), weapons, party levels, HP, MP and experience. The game may recalculate max HP and MP from level and equipment when it loads.
+= Gil, envanter ve materia (ekleme, kaldırma ve miktar değiştirme), silahlar, ekibin seviyeleri, HP, MP ve deneyimi. Oyun yüklerken azami HP ve MP’yi seviye ve ekipmandan yeniden hesaplayabilir.
+
+An added weapon has no upgrades and empty materia slots, like one you just found.
+= Eklenen silahın geliştirmesi yoktur ve materia yuvaları boştur, yeni bulduğun bir silah gibi.
 
 Convictions
 = İnançlar

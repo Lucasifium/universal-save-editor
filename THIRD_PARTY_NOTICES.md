@@ -354,6 +354,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Yurei (Phasmophobia save values: prestige and its badge)](https://github.com/AbstractUmbra/Yurei) | AbstractUmbra | facts only (value names), credited |
 | [jomini (Paradox binary save layout: lexeme ids, number encodings, the `SAV` header and Europa Universalis V's string table)](https://github.com/rakaly/jomini) | Nick Babcock | MIT |
 | [CEParser (field ids for the Europa Universalis IV, Hearts of Iron IV and Crusader Kings II values the game screens show)](https://github.com/wbudz/CEParser) | Witold Budziszewski | MIT |
+| [FF7R Save Editor (Final Fantasy VII Remake weapon records and names, materia levels and AP)](https://github.com/0x697A756B69/ff7r-save-editor) | FF7R Save Editor contributors | Apache-2.0 |
 | [Kingdom Save Editor (Final Fantasy VII Remake item names, inventory layout; Persona 5 Royal Persona, skill and trait names)](https://github.com/Xeeynamo/KingdomSaveEditor) | Luciano Ciccariello and contributors | GPL-3.0-or-later |
 | [P5RSaveEditor (Persona 5 Royal English item names, item lists, Confidant and social stat layout)](https://github.com/e7mi/P5RSaveEditor), item data from [change-of-heart](https://github.com/j0nnyDiGITAL/change-of-heart) | P5R Save Editor contributors; j0nny DiGITAL | MIT |
 | [FF7 Rebirth Save Editor (Final Fantasy VII Rebirth item IDs, names and inventory types; facts only, no code)](https://ff-7-rebirth-save-editor.vercel.app/) | its author | facts only (file layouts, ids and names), credited |
