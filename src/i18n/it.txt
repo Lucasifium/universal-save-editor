@@ -22456,9 +22456,6 @@ Rank 0 is Rookie … 7 is Colonel (8 Brigadier with some classes). A stat sets t
 Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
 = I personaggi sono numerati nell'ordine in cui il salvataggio li conserva (di solito Cloud è il primo). Il gioco può ricalcolare PV e PM max da livello ed equipaggiamento, quindi aumenta insieme livello ed esperienza per modifiche durature.
 
-Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. In Rebirth, level and AP can be changed up to the materia's top level.
-= Ogni materia è elencata con il suo numero di slot, poiché un salvataggio spesso ne ha diverse dello stesso tipo. Le materia equipaggiate da qualcuno non possono essere rimosse. In Rebirth, livello e AP si possono cambiare fino al livello massimo della materia.
-
 Items and materials go up to 99. Removing frees the slot when you save. Key items, currencies, outfits, folios and trophies are shown but can't be removed. Armor and accessories someone is wearing can't be removed (in Rebirth they can't be removed at all, only changed in number).
 = Oggetti e materiali arrivano fino a 99. La rimozione libera lo slot quando salvi. Oggetti chiave, valute, abiti, folio e trofei sono mostrati ma non si possono rimuovere. Armature e accessori indossati da qualcuno non si possono rimuovere (in Rebirth non si possono rimuovere affatto, solo cambiare nella quantità).
 
@@ -43975,6 +43972,33 @@ Magic and abilities
 
 Learn all magic
 = Impara tutte le magie
+
+Transmuter chips
+= Chip trasmutatore
+
+Folios and manuscripts
+= Fogli e manoscritti
+
+Chocobo gear
+= Equipaggiamento chocobo
+
+Queen's Blood cards
+= Carte Queen's Blood
+
+Treasure Trove
+= Collezione di tesori
+
+The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
+= Il gioco può ricalcolare PV e PM max da livello ed equipaggiamento, quindi aumenta insieme livello ed esperienza per modifiche durature.
+
+Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. Level and AP go up to the materia's top level. In Remake, AP counts from the last level, so it stays below what the next level takes.
+= Ogni materia è elencata con il suo numero di slot, poiché un salvataggio spesso ne ha diverse dello stesso tipo. Le materia equipaggiate da qualcuno non possono essere rimosse. Livello e AP arrivano fino al livello massimo della materia. In Remake gli AP si contano dall'ultimo livello, quindi non superano quelli richiesti dal successivo.
+
+Gil, the inventory and materia (add, remove and change amounts), weapons, party levels, HP, MP and experience. The game may recalculate max HP and MP from level and equipment when it loads.
+= Guil, inventario e materia (aggiungere, rimuovere e cambiare quantità), armi, livelli, PV, PM ed esperienza del gruppo. Al caricamento il gioco può ricalcolare PV e PM massimi da livello ed equipaggiamento.
+
+An added weapon has no upgrades and empty materia slots, like one you just found.
+= Un'arma aggiunta non ha potenziamenti e ha gli slot materia vuoti, come una appena trovata.
 
 Convictions
 = Convinzioni
