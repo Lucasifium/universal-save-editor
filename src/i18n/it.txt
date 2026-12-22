@@ -48914,3 +48914,41 @@ Bosses and T.T.
 
 Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
 = Schermata del gioco: gare, monete d'argento, boss, trofei e chiavi di tutti e tre gli slot, più Drumstick, T.T. e Adventure Two
+
+# Starfield
+A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.
+= Un salvataggio .sfs di Starfield: crediti, digipick e le risorse, munizioni, medicine, cibo e altri oggetti trasportati. Si possono aggiungere risorse, munizioni, medicine e cibo.
+
+How many of each item the character carries. Weapons, apparel, books, keys, quest items and items from mods are shown but can't be changed.
+= Quante unità di ogni oggetto porta il personaggio. Armi, abiti, libri, chiavi, oggetti delle missioni e oggetti delle mod sono mostrati ma non si possono cambiare.
+
+Digipicks
+= Digipick
+
+Game screen: credits, digipicks and the count of every carried resource, ammo, aid, food and junk item by name. Resources, ammo, aid and food can be added
+= Schermata del gioco: crediti, digipick e la quantità di ogni risorsa, munizione, medicina, cibo e cianfrusaglia trasportata, per nome. Si possono aggiungere risorse, munizioni, medicine e cibo
+
+# Monster Hunter Stories 3
+Monsties
+= Monstie
+
+Growth items
+= Oggetti di crescita
+
+Bronze Points
+= Punti bronzo
+
+Silver Points
+= Punti argento
+
+Gold Points
+= Punti oro
+
+data001Slot.bin from Steam\\userdata\\<account>\\2852190\\remote\\win64_save (opened with your Steam account and encrypted again on save). The rider's experience, trade points, items, and every Monstie's experience and friendship. Close the game first.
+= data001Slot.bin in Steam\\userdata\\<account>\\2852190\\remote\\win64_save (aperto con il tuo account Steam e cifrato di nuovo al salvataggio). L'esperienza del rider, i punti scambio, gli oggetti e l'esperienza e l'amicizia di ogni Monstie. Chiudi prima il gioco.
+
+Raises every material to 999, the most the game stores. Recipes, trade goods and story items are left alone.
+= Porta ogni materiale a 999, il massimo che il gioco salva. Ricette, merci di scambio e oggetti della storia restano invariati.
+
+Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
+= Schermata del gioco: esperienza del rider, punti bronzo, argento e oro, oggetti da battaglia, materiali e merci di scambio per nome, e l'esperienza e l'amicizia di ogni Monstie

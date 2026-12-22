@@ -48755,3 +48755,41 @@ Bosses and T.T.
 
 Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
 = Oyun ekranı: üç yuvanın yarışları, gümüş paraları, bossları, kupaları ve anahtarları, ayrıca Drumstick, T.T. ve Adventure Two
+
+# Starfield
+A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.
+= Bir Starfield .sfs kaydı: kredi, digipick ve taşınan kaynaklar, mühimmat, ilaçlar, yiyecekler ve diğer eşyalar. Kaynak, mühimmat, ilaç ve yiyecek eklenebilir.
+
+How many of each item the character carries. Weapons, apparel, books, keys, quest items and items from mods are shown but can't be changed.
+= Karakterin her eşyadan kaç tane taşıdığı. Silahlar, giysiler, kitaplar, anahtarlar, görev eşyaları ve modlardan gelen eşyalar gösterilir ama değiştirilemez.
+
+Digipicks
+= Digipick
+
+Game screen: credits, digipicks and the count of every carried resource, ammo, aid, food and junk item by name. Resources, ammo, aid and food can be added
+= Oyun ekranı: kredi, digipick ve taşınan her kaynağın, mühimmatın, ilacın, yiyeceğin ve hurdanın adıyla sayısı. Kaynak, mühimmat, ilaç ve yiyecek eklenebilir
+
+# Monster Hunter Stories 3
+Monsties
+= Monstie'ler
+
+Growth items
+= Gelişim eşyaları
+
+Bronze Points
+= Bronz Puan
+
+Silver Points
+= Gümüş Puan
+
+Gold Points
+= Altın Puan
+
+data001Slot.bin from Steam\\userdata\\<account>\\2852190\\remote\\win64_save (opened with your Steam account and encrypted again on save). The rider's experience, trade points, items, and every Monstie's experience and friendship. Close the game first.
+= Steam\\userdata\\<account>\\2852190\\remote\\win64_save içindeki data001Slot.bin (Steam hesabınla açılır ve kaydederken yeniden şifrelenir). Binicinin deneyimi, takas puanları, eşyalar ve her Monstie'nin deneyimi ile dostluğu. Önce oyunu kapat.
+
+Raises every material to 999, the most the game stores. Recipes, trade goods and story items are left alone.
+= Her malzemeyi oyunun kaydettiği en yüksek sayı olan 999'a çıkarır. Tarifler, takas malları ve hikâye eşyaları olduğu gibi kalır.
+
+Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
+= Oyun ekranı: binicinin deneyimi, Bronz, Gümüş ve Altın Puan, adlarıyla savaş eşyaları, malzemeler ve takas malları, her Monstie'nin deneyimi ve dostluğu

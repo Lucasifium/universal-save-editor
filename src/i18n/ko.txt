@@ -48916,3 +48916,41 @@ Bosses and T.T.
 
 Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
 = 게임 화면: 세 슬롯의 레이스, 은화, 보스, 트로피, 열쇠와 드럼스틱, T.T., 어드벤처 투
+
+# Starfield
+A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.
+= Starfield .sfs 세이브: 크레딧, 디지픽과 소지한 자원, 탄약, 치료제, 음식 및 기타 아이템. 자원, 탄약, 치료제, 음식을 추가할 수 있습니다.
+
+How many of each item the character carries. Weapons, apparel, books, keys, quest items and items from mods are shown but can't be changed.
+= 캐릭터가 가진 각 아이템의 수입니다. 무기, 의류, 책, 열쇠, 퀘스트 아이템, 모드 아이템은 표시되지만 변경할 수 없습니다.
+
+Digipicks
+= 디지픽
+
+Game screen: credits, digipicks and the count of every carried resource, ammo, aid, food and junk item by name. Resources, ammo, aid and food can be added
+= 게임 화면: 크레딧, 디지픽, 소지한 자원, 탄약, 치료제, 음식, 잡동사니의 이름별 수량. 자원, 탄약, 치료제, 음식을 추가할 수 있습니다
+
+# Monster Hunter Stories 3
+Monsties
+= 동료몬
+
+Growth items
+= 성장 아이템
+
+Bronze Points
+= 브론즈 포인트
+
+Silver Points
+= 실버 포인트
+
+Gold Points
+= 골드 포인트
+
+data001Slot.bin from Steam\\userdata\\<account>\\2852190\\remote\\win64_save (opened with your Steam account and encrypted again on save). The rider's experience, trade points, items, and every Monstie's experience and friendship. Close the game first.
+= Steam\\userdata\\<account>\\2852190\\remote\\win64_save의 data001Slot.bin(Steam 계정으로 열고 저장할 때 다시 암호화합니다). 라이더의 경험치, 교환 포인트, 아이템, 모든 동료몬의 경험치와 우정도. 먼저 게임을 종료하세요.
+
+Raises every material to 999, the most the game stores. Recipes, trade goods and story items are left alone.
+= 모든 소재를 게임이 저장하는 최대치인 999로 올립니다. 레시피, 교환품, 스토리 아이템은 그대로 둡니다.
+
+Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
+= 게임 화면: 라이더의 경험치, 브론즈·실버·골드 포인트, 이름별 전투 아이템, 소재, 교환품, 모든 동료몬의 경험치와 우정도

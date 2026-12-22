@@ -48750,3 +48750,41 @@ Bosses and T.T.
 
 Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
 = 遊戲畫面：三個存檔位的賽事、銀幣、頭目、獎盃和鑰匙，以及 Drumstick、T.T. 和 Adventure Two
+
+# Starfield
+A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.
+= Starfield 的 .sfs 存檔：信用點、數位撬鎖器，以及攜帶的資源、彈藥、藥品、食物和其他物品。可以新增資源、彈藥、藥品和食物。
+
+How many of each item the character carries. Weapons, apparel, books, keys, quest items and items from mods are shown but can't be changed.
+= 角色攜帶的每種物品的數量。武器、服裝、書籍、鑰匙、任務物品和模組物品只顯示，不能更改。
+
+Digipicks
+= 數位撬鎖器
+
+Game screen: credits, digipicks and the count of every carried resource, ammo, aid, food and junk item by name. Resources, ammo, aid and food can be added
+= 遊戲畫面：信用點、數位撬鎖器，以及按名稱列出的每種資源、彈藥、藥品、食物和雜物的數量。可以新增資源、彈藥、藥品和食物
+
+# Monster Hunter Stories 3
+Monsties
+= 隨從獸
+
+Growth items
+= 成長道具
+
+Bronze Points
+= 銅點數
+
+Silver Points
+= 銀點數
+
+Gold Points
+= 金點數
+
+data001Slot.bin from Steam\\userdata\\<account>\\2852190\\remote\\win64_save (opened with your Steam account and encrypted again on save). The rider's experience, trade points, items, and every Monstie's experience and friendship. Close the game first.
+= Steam\\userdata\\<account>\\2852190\\remote\\win64_save 中的 data001Slot.bin（用你的 Steam 帳號開啟，儲存時重新加密）。騎士的經驗值、交換點數、道具，以及每隻隨從獸的經驗值和友好度。請先關閉遊戲。
+
+Raises every material to 999, the most the game stores. Recipes, trade goods and story items are left alone.
+= 把所有素材提高到 999，即遊戲儲存的上限。配方、交換品和劇情道具保持不變。
+
+Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
+= 遊戲畫面：騎士的經驗值，銅、銀、金點數，按名稱列出的戰鬥道具、素材和交換品，以及每隻隨從獸的經驗值和友好度

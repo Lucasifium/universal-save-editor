@@ -210,6 +210,7 @@ pub static SPECS: &[Spec] = &[
     MEWGENICS,
     MORROWIND,
     OBLIVION,
+    STARFIELD,
     OBLIVION_REMASTERED,
     WOL,
     SOD_PROFILE,

@@ -12,6 +12,7 @@ use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Cave Story save";
+pub const PLUS_KIND: &str = "Cave Story+ save";
 const MAGIC: &[u8] = b"Do041220";
 const FREEWARE: usize = 0x604;
 const PLUS: usize = 0x20020;
@@ -88,7 +89,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&p("Ammo"), at + 16, Kind::U32, 0, 999);
         }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(
+    Ok(b.finish(if plus { PLUS_KIND } else { KIND }, Checksum::None).with_note(
         crate::i18n::tx("Close the game first. Weapons fill the slots from Weapon 1 with no gaps: to add one, pick its type in the first empty slot and set Level to 1."),
     ))
 }

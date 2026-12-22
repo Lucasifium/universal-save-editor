@@ -579,6 +579,7 @@ Ghostrunner	sample	public save from a save-sharing site
 Devil May Cry 5	sample	public save from savegame.pro (pc-devil-may-cry-5-savegame)
 Dragon's Dogma 2	none	no public save found (built from the game's field names)
 Monster Hunter Rise	sample	public save from savegame.pro (pc-monster-hunter-rise-savegame, an unencrypted save from before the 2023 update)
+Monster Hunter Stories 3: Twisted Reflection	sample	public saves from a player repository that gives the account id they are keyed to
 Monster Hunter Wilds	sample	the public empty-hunter template save in the ree-save-editor repository (assets/mhwilds), and a played save of the open beta from a player repository
 Resident Evil 4 (2023)	sample	LimebrellaSharp's public test save (QualityControl.xUnit/Resources)
 Xenonauts	sample	public saves from a save-sharing repository (Geoscape and ground-mission saves)
@@ -646,6 +647,7 @@ Tails of Iron	sample	public PC saves from savegame.pro and savegameworld.com
 Yooka-Laylee	sample	public PC saves from savegame.pro and savegameworld.com
 Yooka-Laylee and the Impossible Lair	sample	public PC save from savegame.pro
 Timespinner	sample	public PC save from savegame.pro
+Starfield	sample	public saves of game versions 1.7, 1.14 and 1.16 from a save-sharing site and a public save repository
 Startup Company	sample	public PC save from savegame.pro
 Hellpoint	sample	public PC save from savegame.pro
 The Tenants	sample	public PC save from savegame.pro

@@ -1297,6 +1297,31 @@ pub(super) const OBLIVION: Spec = Spec {
     tables: &[],
 };
 
+pub(super) const STARFIELD: Spec = Spec {
+    name: "Starfield",
+    tab: "Character",
+    accent: (90, 130, 190),
+    kind: Some(crate::fmt::starfield::KIND),
+    markers: &[],
+    subtitle: "A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.",
+    tiles: &[("Credits", "/Character/Credits"), ("Digipicks", "/Character/Digipicks")],
+    sections: &[Section {
+        title: "Character",
+        rows: &[
+            ("Credits", "/Character/Credits"),
+            ("Digipicks", "/Character/Digipicks"),
+            ("Name", "/Character/Name"),
+            ("Level", "/Character/Level"),
+            ("Experience", "/Character/Experience"),
+            ("Place", "/Character/Place"),
+            ("Play time", "/Character/Play time"),
+            ("Game version", "/Character/Game version"),
+        ],
+    }],
+    lists: &[],
+    tables: &[],
+};
+
 pub(super) const OBLIVION_REMASTERED: Spec = Spec {
     name: "The Elder Scrolls IV: Oblivion Remastered",
     tab: "Character",

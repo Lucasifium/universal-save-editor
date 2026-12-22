@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Starfield: new screen for credits, digipicks and the inventory. Change how many resources, ammo, aid and food items you carry, and add new ones.
+- Monster Hunter Stories 3: new screen for experience, trade points, items and every Monstie, with a Max crafting materials button.
 - Donkey Kong Country: Tropical Freeze: new screen for Banana Coins, balloons and the items from Funky's shop.
 - Kirby and the Forgotten Land: new screen for Star Coins, Rare Stones, stages, Copy Abilities and figures.
 - Kirby Star Allies: new screen for lives, Point Stars, stages and Dream Friends in all three files.

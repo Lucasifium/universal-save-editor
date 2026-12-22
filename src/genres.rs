@@ -289,6 +289,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Shovel Knight: Treasure Trove", "action"),
     ("SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated", "action"),
     ("SpongeBob SquarePants: The Cosmic Shake", "action"),
+    ("Starfield", "rpg"),
     ("Startup Company", "simulation"),
     ("Startup Panic", "simulation"),
     ("Steven Universe: Unleash the Light", "rpg"),

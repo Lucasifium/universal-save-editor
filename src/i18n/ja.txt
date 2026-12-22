@@ -48901,3 +48901,41 @@ Bosses and T.T.
 
 Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
 = ゲーム画面：3つのスロットのレース、銀コイン、ボス、トロフィー、鍵と、ドラムスティック、T.T.、アドベンチャー2
+
+# Starfield
+A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.
+= Starfield の .sfs セーブ：クレジット、デジピック、所持している資源、弾薬、医薬品、食料などのアイテム。資源、弾薬、医薬品、食料は追加できます。
+
+How many of each item the character carries. Weapons, apparel, books, keys, quest items and items from mods are shown but can't be changed.
+= キャラクターが持っている各アイテムの数。武器、衣服、本、鍵、クエストアイテム、MOD のアイテムは表示のみで変更できません。
+
+Digipicks
+= デジピック
+
+Game screen: credits, digipicks and the count of every carried resource, ammo, aid, food and junk item by name. Resources, ammo, aid and food can be added
+= ゲーム画面：クレジット、デジピック、所持している資源、弾薬、医薬品、食料、がらくたの名前ごとの数。資源、弾薬、医薬品、食料は追加できます
+
+# Monster Hunter Stories 3
+Monsties
+= オトモン
+
+Growth items
+= 育成アイテム
+
+Bronze Points
+= ブロンズポイント
+
+Silver Points
+= シルバーポイント
+
+Gold Points
+= ゴールドポイント
+
+data001Slot.bin from Steam\\userdata\\<account>\\2852190\\remote\\win64_save (opened with your Steam account and encrypted again on save). The rider's experience, trade points, items, and every Monstie's experience and friendship. Close the game first.
+= Steam\\userdata\\<account>\\2852190\\remote\\win64_save の data001Slot.bin（Steam アカウントで開き、保存時に再び暗号化します）。ライダーの経験値、交換ポイント、アイテム、各オトモンの経験値と絆を編集します。先にゲームを終了してください。
+
+Raises every material to 999, the most the game stores. Recipes, trade goods and story items are left alone.
+= すべての素材を、ゲームが保存できる上限の 999 にします。レシピ、交換品、ストーリーのアイテムは変更しません。
+
+Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
+= ゲーム画面：ライダーの経験値、ブロンズ・シルバー・ゴールドポイント、名前付きのバトルアイテム、素材、交換品、各オトモンの経験値と絆

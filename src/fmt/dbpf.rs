@@ -195,16 +195,23 @@ pub fn rebuild(original: &[u8], flat: &[u8], editable: impl Fn(&[u32; 4]) -> boo
     let old = flat_entries(flat).ok_or("the package data is damaged")?;
     let comp: std::collections::HashSet<[u32; 4]> = dir_keys(original, &idx).into_iter().collect();
     let mut changed: std::collections::HashMap<[u32; 4], &[u8]> = Default::default();
+    let mut seen: std::collections::HashMap<[u32; 4], usize> = Default::default();
     for f in &old {
         if !editable(&f.key) {
             continue;
         }
-        let e = idx.iter().find(|e| e.key == f.key).ok_or("a resource is missing")?;
+        // Two resources can share a key: pair them up in order.
+        let nth = seen.entry(f.key).or_default();
+        let e = idx.iter().filter(|e| e.key == f.key).nth(*nth).ok_or("a resource is missing")?;
+        *nth += 1;
         let cur = resource(original, e, comp.contains(&f.key)).ok_or("a resource can't be read")?;
         if cur.len() != f.body.len() {
             return Err("this save's resources can't change size".into());
         }
         if cur != f.body {
+            if idx.iter().filter(|e| e.key == f.key).count() > 1 {
+                return Err("two resources in this package have the same key".into());
+            }
             changed.insert(f.key, f.body);
         }
     }
@@ -215,8 +222,9 @@ pub fn rebuild(original: &[u8], flat: &[u8], editable: impl Fn(&[u32; 4]) -> boo
     let mut out = original[..HEAD].to_vec();
     let mut entries: Vec<([u32; 4], u32, u32)> = vec![];
     let dir_new: Vec<u8> = {
-        let Some(e) = idx.iter().find(|e| e.key[0] == DIR_TYPE) else { return Err("this package has no directory resource".into()) };
-        original[e.offset as usize..(e.offset + e.size) as usize]
+        // A package without packed resources can do without a directory.
+        let dir = idx.iter().find(|e| e.key[0] == DIR_TYPE).map_or(&[][..], |e| &original[e.offset as usize..(e.offset + e.size) as usize]);
+        dir
             .chunks_exact(4 * words + 4)
             .filter(|c| key_at(c, 0, words).is_none_or(|k| !changed.contains_key(&k)))
             .flatten()

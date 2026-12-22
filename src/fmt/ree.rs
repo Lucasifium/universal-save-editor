@@ -440,6 +440,7 @@ fn doc(d: &[u8], (view, leaves, editable, _): Parsed) -> Result<TreeDoc, String>
     );
     limit_mhrise(&mut doc);
     limit_mhwilds(&mut doc);
+    limit_mhstories3(&mut doc);
     Ok(doc)
 }
 
@@ -491,9 +492,64 @@ fn limit_mhrise(doc: &mut TreeDoc) {
     }
 }
 
+/// The same for the rider of a Monster Hunter Stories 3 save: experience up to what level 99
+/// takes, 9,999,999 trade points, 999 of an item and full friendship. The save also has a bit for
+/// every item the rider has ever had, which follows a count that is raised.
+fn limit_mhstories3(doc: &mut TreeDoc) {
+    let mut held: Vec<(Vec<String>, i64, i64)> = vec![];
+    for (outer, v) in doc.view.as_object().into_iter().flatten() {
+        for (key, rider) in v.as_object().into_iter().flatten() {
+            let (Some(items), Some(monsties)) = (rider.pointer("/_ItemParam/_ItemBox").and_then(Value::as_array), rider.pointer("/_OtomonParam/_OtomonBox").and_then(Value::as_array)) else { continue };
+            let at = format!("/{}/{}", esc(outer), esc(key));
+            let each = |n: usize, list: &str, field: &str| -> Vec<String> { (0..n).map(|i| format!("{at}{list}/{i}{field}")).collect() };
+            let mut experience = each(monsties.len(), "/_OtomonParam/_OtomonBox", "/NowExp");
+            experience.push(format!("{at}/_PlayerParam/NowExp"));
+            held.push((experience, 0, 10_400_000));
+            held.push((each(monsties.len(), "/_OtomonParam/_OtomonBox", "/FriendShip"), 0, 9999));
+            held.push((each(3, "/_ShopParam/TradeRankPoints", ""), 0, 9_999_999));
+            held.push((each(items.len(), "/_ItemParam/_ItemBox", "/Num"), 0, 999));
+        }
+    }
+    if held.is_empty() {
+        return;
+    }
+    for (pointers, lo, hi) in held {
+        doc.limit(&pointers, lo, hi);
+    }
+    doc.rule(std::sync::Arc::new(FoundItems));
+}
+
+#[derive(Debug)]
+struct FoundItems;
+
+impl crate::tree::Rules for FoundItems {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        let bit = || {
+            let (param, i) = ptr.strip_suffix("/Num")?.rsplit_once("/_ItemBox/")?;
+            let i: usize = i.parse().ok()?;
+            let word = format!("{param}/_ItemUnlock/_Value/{}", i / 32);
+            let now = view.pointer(&word)?.as_u64()?;
+            let set = now | 1 << (i % 32);
+            (view.pointer(ptr)?.as_i64()? > 0 && set != now).then(|| (word, Value::from(set)))
+        };
+        bit().into_iter().collect()
+    }
+    fn check(&self, _: &str, _: &Value, _: &Value) -> Result<(), String> {
+        Ok(())
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_new_item_is_marked_as_found() {
+        let view = |n: i64| serde_json::json!({"a": {"_ItemParam": {"_ItemBox": [{"Num": 0}, {"Num": n}], "_ItemUnlock": {"_Value": [4], "_MaxElement": 32}}}});
+        let p = "/a/_ItemParam/_ItemBox/1/Num";
+        assert_eq!(crate::tree::Rules::derived(&FoundItems, p, &view(5)), [("/a/_ItemParam/_ItemUnlock/_Value/0".to_string(), Value::from(6))]);
+        assert!(crate::tree::Rules::derived(&FoundItems, p, &view(0)).is_empty());
+    }
 
     #[test]
     fn hash_matches_reference() {
