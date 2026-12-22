@@ -915,9 +915,6 @@ vehicles.xml from a savegame folder: wear, dirt, age and fuel of your machines. 
 Land ({0})
 = Terreni ({0})
 
-Buildings ({0})
-= Edifici ({0})
-
 Your farm has no machines yet.
 = La tua fattoria non ha ancora mezzi.
 
@@ -4018,6 +4015,9 @@ Pick an item
 
 # src/games.rs
 
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, bales from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= Schermata del gioco: denaro e prestito da farms.xml, i tuoi mezzi da vehicles.xml, i terreni da farmland.xml, animali e scorte da placeables.xml, le balle da items.xml, e difficoltà, regole e tempo di gioco da careerSavegame.xml
+
 Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml, and your machines from vehicles.xml
 = Schermata del gioco: denaro, prestito, difficoltà e totali della fattoria da careerSavegame.xml, e i tuoi mezzi da vehicles.xml
 
@@ -4026,9 +4026,6 @@ Game screen: money, loan, difficulty and game rules from careerSavegame.xml, and
 
 Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, storage from items.xml, and difficulty, game rules and play time from careerSavegame.xml
 = Schermata del gioco: denaro e prestito da farms.xml, i tuoi mezzi da vehicles.xml, i terreni da farmland.xml, le scorte da items.xml, e difficoltà, regole e tempo di gioco da careerSavegame.xml
-
-Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, and difficulty, game rules and play time from careerSavegame.xml
-= Schermata del gioco: denaro e prestito da farms.xml, i tuoi mezzi da vehicles.xml, i terreni da farmland.xml, animali e scorte da placeables.xml, e difficoltà, regole e tempo di gioco da careerSavegame.xml
 
 Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
 = Schermata del gioco: oggetti per nome in ogni borsa, pixel e altre valute, tecnologie, ricette, nave, salute e cibo

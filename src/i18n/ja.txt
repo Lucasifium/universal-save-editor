@@ -915,9 +915,6 @@ vehicles.xml from a savegame folder: wear, dirt, age and fuel of your machines. 
 Land ({0})
 = 土地（{0}）
 
-Buildings ({0})
-= 建物（{0}）
-
 Your farm has no machines yet.
 = 農場にはまだ機械がありません。
 
@@ -4018,6 +4015,9 @@ Pick an item
 
 # src/games.rs
 
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, bales from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= ゲーム画面：farms.xml の資金と借入金、vehicles.xml の機械、farmland.xml の土地、placeables.xml の動物と保管物、items.xml のベール、careerSavegame.xml の難易度、ゲームルール、プレイ時間
+
 Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml, and your machines from vehicles.xml
 = ゲーム画面：careerSavegame.xml の資金、借入金、難易度、農場の合計と、vehicles.xml の機械
 
@@ -4026,9 +4026,6 @@ Game screen: money, loan, difficulty and game rules from careerSavegame.xml, and
 
 Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, storage from items.xml, and difficulty, game rules and play time from careerSavegame.xml
 = ゲーム画面：farms.xml の資金と借入金、vehicles.xml の機械、farmland.xml の土地、items.xml の保管物、careerSavegame.xml の難易度、ゲームルール、プレイ時間
-
-Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, and difficulty, game rules and play time from careerSavegame.xml
-= ゲーム画面：farms.xml の資金と借入金、vehicles.xml の機械、farmland.xml の土地、placeables.xml の動物と保管物、careerSavegame.xml の難易度、ゲームルール、プレイ時間
 
 Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
 = ゲーム画面：各バッグのアイテム（名前で追加）、ピクセルなどの通貨、テック、レシピ、船、体力と食料

@@ -915,9 +915,6 @@ vehicles.xml from a savegame folder: wear, dirt, age and fuel of your machines. 
 Land ({0})
 = 土地（{0}）
 
-Buildings ({0})
-= 建築（{0}）
-
 Your farm has no machines yet.
 = 你的農場還沒有機械。
 
@@ -4018,6 +4015,9 @@ Pick an item
 
 # src/games.rs
 
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, bales from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= 遊戲介面：farms.xml 中的金錢和貸款、vehicles.xml 中的機械、farmland.xml 中的土地、placeables.xml 中的動物和庫存、items.xml 中的草捆，以及 careerSavegame.xml 中的難度、遊戲規則和遊戲時間
+
 Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml, and your machines from vehicles.xml
 = 遊戲介面：careerSavegame.xml 中的金錢、貸款、難度和農場統計，以及 vehicles.xml 中的機械
 
@@ -4026,9 +4026,6 @@ Game screen: money, loan, difficulty and game rules from careerSavegame.xml, and
 
 Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, storage from items.xml, and difficulty, game rules and play time from careerSavegame.xml
 = 遊戲介面：farms.xml 中的金錢和貸款、vehicles.xml 中的機械、farmland.xml 中的土地、items.xml 中的庫存，以及 careerSavegame.xml 中的難度、遊戲規則和遊戲時間
-
-Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, and difficulty, game rules and play time from careerSavegame.xml
-= 遊戲介面：farms.xml 中的金錢和貸款、vehicles.xml 中的機械、farmland.xml 中的土地、placeables.xml 中的動物和庫存，以及 careerSavegame.xml 中的難度、遊戲規則和遊戲時間
 
 Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
 = 遊戲介面：各揹包中的物品（按名稱添加）、像素和其他貨幣、科技、配方、飛船、生命與食物

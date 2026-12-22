@@ -915,9 +915,6 @@ vehicles.xml from a savegame folder: wear, dirt, age and fuel of your machines. 
 Land ({0})
 = Arazi ({0})
 
-Buildings ({0})
-= Binalar ({0})
-
 Your farm has no machines yet.
 = Çiftliğinizde henüz makine yok.
 
@@ -4018,6 +4015,9 @@ Pick an item
 
 # src/games.rs
 
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, bales from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= Oyun ekranı: farms.xml içinden para ve kredi, vehicles.xml içinden makineleriniz, farmland.xml içinden araziler, placeables.xml içinden hayvanlar ve depo, items.xml içinden balyalar, careerSavegame.xml içinden zorluk, oyun kuralları ve oynama süresi
+
 Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml, and your machines from vehicles.xml
 = Oyun ekranı: careerSavegame.xml içinden para, kredi, zorluk ve çiftlik toplamları, vehicles.xml içinden makineleriniz
 
@@ -4026,9 +4026,6 @@ Game screen: money, loan, difficulty and game rules from careerSavegame.xml, and
 
 Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, storage from items.xml, and difficulty, game rules and play time from careerSavegame.xml
 = Oyun ekranı: farms.xml içinden para ve kredi, vehicles.xml içinden makineleriniz, farmland.xml içinden araziler, items.xml içinden depo, careerSavegame.xml içinden zorluk, oyun kuralları ve oynama süresi
-
-Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, and difficulty, game rules and play time from careerSavegame.xml
-= Oyun ekranı: farms.xml içinden para ve kredi, vehicles.xml içinden makineleriniz, farmland.xml içinden araziler, placeables.xml içinden hayvanlar ve depo, careerSavegame.xml içinden zorluk, oyun kuralları ve oynama süresi
 
 Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
 = Oyun ekranı: her çantada adıyla eşyalar, pikseller ve diğer para birimleri, teknikler, tarifler, gemi, sağlık ve yiyecek

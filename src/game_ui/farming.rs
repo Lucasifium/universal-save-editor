@@ -92,20 +92,19 @@ fn goods(cx: &GameCtx, p: &str) -> String {
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let Some((top, entry)) = file(cx.root) else { return };
     let all = each(cx, &format!("/{top}"), entry);
-    // Farm 0 is the map itself, 14 and 15 stand for the guided tour and hidden things. Before
-    // farms existed everything was the player's.
-    let mine: Vec<String> = all.iter().filter(|p| farm(cx, p).is_none_or(|f| !matches!(f, 0 | 14 | 15))).cloned().collect();
+    // Farm 0 is the map itself. Before farms existed everything was the player's.
+    let mine: Vec<String> = all.iter().filter(|p| farm(cx, p).is_none_or(|f| f == MINE)).cloned().collect();
     let (sub, count) = match top {
         "farmlands" => (tr("farmland.xml from a savegame folder: which land your farm owns. Money is in farms.xml. Close the game first."), trf("Land ({0})", &[&all.len()])),
-        "placeables" => (tr("placeables.xml from a savegame folder: animals, and what is stored in your buildings. Money is in farms.xml. Close the game first."), trf("Buildings ({0})", &[&mine.len()])),
-        "items" => (tr("items.xml from a savegame folder: what is stored in your buildings, bales and pallets. Money is in farms.xml. Close the game first."), trf("Items ({0})", &[&mine.len()])),
+        "placeables" => (tr("placeables.xml from a savegame folder: animals, and what is stored in your buildings. Money is in farms.xml. Close the game first."), String::new()),
+        "items" => (tr("items.xml from a savegame folder: what is stored in your buildings, bales and pallets. Money is in farms.xml. Close the game first."), String::new()),
         _ => (tr("vehicles.xml from a savegame folder: wear, dirt, age and fuel of your machines. Money is in farms.xml. Close the game first."), trf("Vehicles ({0})", &[&mine.len()])),
     };
     hero(ui, ACCENT, "Farming Simulator", sub, |_| {});
     match top {
         "farmlands" => land(ui, cx, &all, &count),
         "vehicles" | "careerVehicles" => vehicles(ui, cx, &mine, &count),
-        _ => buildings(ui, cx, &mine),
+        _ => buildings(ui, cx, &all),
     }
 }
 
@@ -253,17 +252,19 @@ fn land(ui: &mut Ui, cx: &mut GameCtx, all: &[String], title: &str) {
     });
 }
 
-/// Every element in `p` that names goods and how much there is of them.
-fn stock(cx: &GameCtx, p: &str, into: &mut Vec<String>) {
+/// Every element in `p` that names goods of the player's farm and how much there is of them. A
+/// store can belong to a farm while the building around it is the map's.
+fn stock(cx: &GameCtx, p: &str, mine: bool, into: &mut Vec<String>) {
     let Some(Value::Object(m)) = cx.get(p) else { return };
+    let mine = farm(cx, p).map_or(mine, |f| f == MINE);
     let named = m.contains_key("@fillType") || (m.contains_key("@name") && m.contains_key("@capacity"));
-    if named && m.contains_key("@fillLevel") {
+    if mine && named && m.contains_key("@fillLevel") {
         into.push(p.into());
     }
     let inside: Vec<String> = m.iter().filter(|(_, v)| v.is_object() || v.is_array()).map(|(k, _)| k.clone()).collect();
     for k in inside {
         for e in each(cx, p, &k) {
-            stock(cx, &e, into);
+            stock(cx, &e, mine, into);
         }
     }
 }
@@ -272,9 +273,11 @@ fn buildings(ui: &mut Ui, cx: &mut GameCtx, all: &[String]) {
     let mut animals = vec![];
     let mut goods_in = vec![];
     for p in all {
-        animals.extend(each(cx, &format!("{p}/husbandryAnimals/clusters"), "animal").into_iter().map(|a| (p.clone(), a)));
+        if farm(cx, p).is_none_or(|f| f == MINE) {
+            animals.extend(each(cx, &format!("{p}/husbandryAnimals/clusters"), "animal").into_iter().map(|a| (p.clone(), a)));
+        }
         let mut found = vec![];
-        stock(cx, p, &mut found);
+        stock(cx, p, true, &mut found);
         goods_in.extend(found.into_iter().map(|s| (format!("{}: {}", name(cx, p), goods(cx, &s)), format!("{s}/@fillLevel"))));
     }
     if animals.is_empty() && goods_in.is_empty() {
@@ -375,6 +378,16 @@ pub mod tests {
             </storage>
         </productionPoint>
     </placeable>
+    <placeable filename="data/placeables/silo/railSilo.xml" age="0.000000" price="1.000000" farmId="0">
+        <silo>
+            <storage index="1" farmId="1">
+                <node fillType="WHEAT" fillLevel="3274.029053"/>
+            </storage>
+            <storage index="2" farmId="2">
+                <node fillType="OAT" fillLevel="10.000000"/>
+            </storage>
+        </silo>
+    </placeable>
 </placeables>
 "#),
         ]
@@ -400,9 +413,9 @@ pub mod tests {
                     _ => {
                         let mut found = vec![];
                         for p in each(cx, "/placeables", "placeable") {
-                            stock(cx, &p, &mut found);
+                            stock(cx, &p, true, &mut found);
                         }
-                        assert_eq!(found.iter().map(|p| goods(cx, p)).collect::<Vec<_>>(), ["Drygrass windrow", "Flour", "Bread"]);
+                        assert_eq!(found.iter().map(|p| goods(cx, p)).collect::<Vec<_>>(), ["Drygrass windrow", "Flour", "Bread", "Wheat"]);
                         assert_eq!(name(cx, "/placeables/placeable/1"), "Bakery US");
                         found.iter().map(|p| format!("{p}/@fillLevel")).collect()
                     }
@@ -437,7 +450,7 @@ pub mod tests {
                 }
                 changes.extend([wear(cx, &p), dirt(cx, &p)].concat().into_iter().map(|p| (p, 0)));
                 let mut found = vec![];
-                stock(cx, &p, &mut found);
+                stock(cx, &p, true, &mut found);
                 changes.extend(found.into_iter().map(|p| (format!("{p}/@fillLevel"), 77)));
                 changes.extend(each(cx, &format!("{p}/husbandryAnimals/clusters"), "animal").into_iter().map(|p| (format!("{p}/@health"), 100)));
             }

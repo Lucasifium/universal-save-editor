@@ -915,9 +915,6 @@ vehicles.xml from a savegame folder: wear, dirt, age and fuel of your machines. 
 Land ({0})
 = Terres ({0})
 
-Buildings ({0})
-= Bâtiments ({0})
-
 Your farm has no machines yet.
 = Votre ferme n'a pas encore de machines.
 
@@ -4018,6 +4015,9 @@ Pick an item
 
 # src/games.rs
 
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, bales from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= Écran du jeu : argent et emprunt depuis farms.xml, vos machines depuis vehicles.xml, les terres depuis farmland.xml, les animaux et les stocks depuis placeables.xml, les balles depuis items.xml, et la difficulté, les règles et le temps de jeu depuis careerSavegame.xml
+
 Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml, and your machines from vehicles.xml
 = Écran du jeu : argent, emprunt, difficulté et totaux de la ferme depuis careerSavegame.xml, et vos machines depuis vehicles.xml
 
@@ -4026,9 +4026,6 @@ Game screen: money, loan, difficulty and game rules from careerSavegame.xml, and
 
 Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, storage from items.xml, and difficulty, game rules and play time from careerSavegame.xml
 = Écran du jeu : argent et emprunt depuis farms.xml, vos machines depuis vehicles.xml, les terres depuis farmland.xml, les stocks depuis items.xml, et la difficulté, les règles et le temps de jeu depuis careerSavegame.xml
-
-Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, and difficulty, game rules and play time from careerSavegame.xml
-= Écran du jeu : argent et emprunt depuis farms.xml, vos machines depuis vehicles.xml, les terres depuis farmland.xml, les animaux et les stocks depuis placeables.xml, et la difficulté, les règles et le temps de jeu depuis careerSavegame.xml
 
 Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
 = Écran du jeu : objets par nom dans chaque sac, pixels et autres monnaies, techs, recettes, vaisseau, santé et nourriture

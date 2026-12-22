@@ -915,9 +915,6 @@ vehicles.xml from a savegame folder: wear, dirt, age and fuel of your machines. 
 Land ({0})
 = Земля ({0})
 
-Buildings ({0})
-= Постройки ({0})
-
 Your farm has no machines yet.
 = На вашей ферме пока нет техники.
 
@@ -4018,6 +4015,9 @@ Pick an item
 
 # src/games.rs
 
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, bales from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= Экран игры: деньги и кредит из farms.xml, ваша техника из vehicles.xml, земля из farmland.xml, животные и запасы из placeables.xml, тюки из items.xml, а также сложность, правила и время игры из careerSavegame.xml
+
 Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml, and your machines from vehicles.xml
 = Экран игры: деньги, кредит, сложность и итоги фермы из careerSavegame.xml, а также ваша техника из vehicles.xml
 
@@ -4026,9 +4026,6 @@ Game screen: money, loan, difficulty and game rules from careerSavegame.xml, and
 
 Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, storage from items.xml, and difficulty, game rules and play time from careerSavegame.xml
 = Экран игры: деньги и кредит из farms.xml, ваша техника из vehicles.xml, земля из farmland.xml, запасы из items.xml, а также сложность, правила и время игры из careerSavegame.xml
-
-Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, and difficulty, game rules and play time from careerSavegame.xml
-= Экран игры: деньги и кредит из farms.xml, ваша техника из vehicles.xml, земля из farmland.xml, животные и запасы из placeables.xml, а также сложность, правила и время игры из careerSavegame.xml
 
 Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
 = Экран игры: предметы по названиям в каждой сумке, пиксели и другие валюты, технологии, рецепты, корабль, здоровье и еда

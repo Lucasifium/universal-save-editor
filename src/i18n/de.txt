@@ -915,9 +915,6 @@ vehicles.xml from a savegame folder: wear, dirt, age and fuel of your machines. 
 Land ({0})
 = Land ({0})
 
-Buildings ({0})
-= Gebäude ({0})
-
 Your farm has no machines yet.
 = Ihr Hof hat noch keine Maschinen.
 
@@ -4018,6 +4015,9 @@ Pick an item
 
 # src/games.rs
 
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, bales from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= Spielansicht: Geld und Kredit aus farms.xml, Ihre Maschinen aus vehicles.xml, Land aus farmland.xml, Tiere und Lagerbestände aus placeables.xml, Ballen aus items.xml sowie Schwierigkeitsgrad, Spielregeln und Spielzeit aus careerSavegame.xml
+
 Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml, and your machines from vehicles.xml
 = Spielansicht: Geld, Kredit, Schwierigkeitsgrad und die Gesamtwerte des Hofs aus careerSavegame.xml sowie Ihre Maschinen aus vehicles.xml
 
@@ -4026,9 +4026,6 @@ Game screen: money, loan, difficulty and game rules from careerSavegame.xml, and
 
 Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, storage from items.xml, and difficulty, game rules and play time from careerSavegame.xml
 = Spielansicht: Geld und Kredit aus farms.xml, Ihre Maschinen aus vehicles.xml, Land aus farmland.xml, Lagerbestände aus items.xml sowie Schwierigkeitsgrad, Spielregeln und Spielzeit aus careerSavegame.xml
-
-Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, and difficulty, game rules and play time from careerSavegame.xml
-= Spielansicht: Geld und Kredit aus farms.xml, Ihre Maschinen aus vehicles.xml, Land aus farmland.xml, Tiere und Lagerbestände aus placeables.xml sowie Schwierigkeitsgrad, Spielregeln und Spielzeit aus careerSavegame.xml
 
 Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
 = Spielbildschirm: Gegenstände mit Namen in jeder Tasche, Pixel und andere Währungen, Techs, Rezepte, das Schiff, Gesundheit und Nahrung

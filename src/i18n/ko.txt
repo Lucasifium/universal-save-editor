@@ -915,9 +915,6 @@ vehicles.xml from a savegame folder: wear, dirt, age and fuel of your machines. 
 Land ({0})
 = 땅 ({0})
 
-Buildings ({0})
-= 건물 ({0})
-
 Your farm has no machines yet.
 = 농장에 아직 기계가 없습니다.
 
@@ -4018,6 +4015,9 @@ Pick an item
 
 # src/games.rs
 
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, bales from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= 게임 화면: farms.xml의 돈과 대출, vehicles.xml의 기계, farmland.xml의 땅, placeables.xml의 동물과 저장 물품, items.xml의 베일, careerSavegame.xml의 난이도, 게임 규칙, 플레이 시간
+
 Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml, and your machines from vehicles.xml
 = 게임 화면: careerSavegame.xml의 돈, 대출, 난이도, 농장 합계와 vehicles.xml의 기계
 
@@ -4026,9 +4026,6 @@ Game screen: money, loan, difficulty and game rules from careerSavegame.xml, and
 
 Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, storage from items.xml, and difficulty, game rules and play time from careerSavegame.xml
 = 게임 화면: farms.xml의 돈과 대출, vehicles.xml의 기계, farmland.xml의 땅, items.xml의 저장 물품, careerSavegame.xml의 난이도, 게임 규칙, 플레이 시간
-
-Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, and difficulty, game rules and play time from careerSavegame.xml
-= 게임 화면: farms.xml의 돈과 대출, vehicles.xml의 기계, farmland.xml의 땅, placeables.xml의 동물과 저장 물품, careerSavegame.xml의 난이도, 게임 규칙, 플레이 시간
 
 Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
 = 게임 화면: 가방별 아이템(이름으로 추가), 픽셀과 기타 화폐, 테크, 제작법, 우주선, 체력과 식량
