@@ -1,0 +1,50 @@
+name = "MOTHERGUNSHIP"
+tab = "Joe"
+accent = [230, 70, 60]
+kind = "Unreal Engine save (TOG2PlayerProfile)"
+markers = ["/ProfileInventory/Money", "/ProfileInventory/Experience", "/ProfileStatistics"]
+subtitle = 'PlayerProfile.sav from AppData\Local\TowerOfGuns2\Saved\SaveGames. Coins, experience, stash boxes and enemies killed. Close the game first.'
+tiles = [
+    ["Coins", "/ProfileInventory/Money"],
+    ["Experience", "/ProfileInventory/Experience"],
+]
+
+[[sections]]
+title = "Stash"
+rows = [
+    ["Stash boxes bought", "/PurchasedStashBoxesCount"],
+]
+
+[[lists]]
+title = "Enemies killed"
+path = "/ProfileStatistics/EnemyKilledEntries"
+shape = "map"
+names = [
+    ["8BarrelledTurret", "8-barrelled turret"],
+    ["ATShotgun", "At shotgun"],
+    ["BasicTurret", "Basic turret"],
+    ["BombBot", "Bomb bot"],
+    ["BombBot_Baby", "Bomb bot baby"],
+    ["BombBot_Charging", "Bomb bot charging"],
+    ["DoorGuard", "Door guard"],
+    ["DrillJaw", "Drill jaw"],
+    ["ExplodingBarrel", "Exploding barrel"],
+    ["FlameTurret", "Flame turret"],
+    ["Healer", "Healer"],
+    ["Housefly", "Housefly"],
+    ["LargeBasicTurret", "Large basic turret"],
+    ["LaserDrone", "Laser drone"],
+    ["LaserDroneTall", "Laser drone tall"],
+    ["MajorGnat", "Major gnat"],
+    ["MineLayer", "Mine layer"],
+    ["PitClimber", "Pit climber"],
+    ["Pylon_DomeHealing", "Pylon dome healing"],
+    ["Pylon_DomeShield", "Pylon dome shield"],
+    ["SpiderTank", "Spider tank"],
+    ["SpinBot", "Spin bot"],
+    ["Staplehound", "Staplehound"],
+    ["Twerp", "Twerp"],
+    ["WOT_8ShotTurret", "Wot 8 shot turret"],
+    ["WallLaserTrap", "Wall laser trap"],
+    ["WallOfTurrets", "Wall of turrets"],
+]

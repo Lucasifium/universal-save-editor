@@ -1,0 +1,18 @@
+name = "Yooka-Laylee"
+tab = "Player"
+accent = [90, 190, 90]
+markers = ["/player/unspentPagies", "/player/paidTrowza"]
+subtitle = 'slot0.dat (1, 2) from AppData\LocalLow\Playtonic Ltd\Yooka-Laylee. Unspent Pagies, the quills already paid to Trowzer, and the health, energy and play coin totals. What you collected in each world stays in the Tree. Close the game first.'
+tiles = [
+    ["Unspent Pagies", "/player/unspentPagies"],
+    ["Quills paid to Trowzer", "/player/paidTrowza"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Butterfly Boosters found", "/player/healthExtenderTokenCount"],
+    ["Power Extenders found", "/player/specialExtenderTokenCount"],
+    ["Play Coins found", "/player/arcadeTokenCount"],
+    ["Casino chips spent", "/player/spentCasinoChips"],
+]

@@ -1,0 +1,22 @@
+name = "Startup Panic"
+tab = "Company"
+accent = [90, 120, 230]
+kind = ".NET BinaryFormatter (0, Culture=neutral, PublicKeyToken=null]])"
+markers = ["/0/_companyProperties/_cash", "/0/_companyProperties/contractpoint", "/0/_companyProperties/traitpoint"]
+subtitle = '<name>.gd (one file per slot) from AppData\LocalLow\Algorock\Startup Panic. Cash, trait points, contract points and the skills of every employee. Close the game first.'
+tiles = [
+    ["Cash", "/0/_companyProperties/_cash"],
+    ["Trait points", "/0/_companyProperties/traitpoint"],
+    ["Contract points", "/0/_companyProperties/contractpoint"],
+]
+
+[[tables]]
+title = "Employees"
+path = "/0/_companyProperties/_employees"
+name = ["/_customname"]
+cols = [
+    ["Tech", "/_stats/tech/_value"],
+    ["Aesthetics", "/_stats/aesthetic/_value"],
+    ["Usability", "/_stats/usability/_value"],
+    ["Marketing", "/_stats/marketing/_value"],
+]

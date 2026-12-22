@@ -1,0 +1,37 @@
+name = "Police Force 2"
+tab = "Profile"
+accent = [60, 90, 180]
+markers = ["/profile_0/approbation", "/profile_0/shift_num"]
+subtitle = 'profiles2.json from AppData\Local\Quadriga Games\Police Force 2. Score, shift and approval of every profile. Close the game first.'
+
+[[sections]]
+title = "Profile 1"
+rows = [
+    ["Score", "/profile_0/score"],
+    ["Shift", "/profile_0/shift_num"],
+    ["Approval", "/profile_0/approbation"],
+]
+
+[[sections]]
+title = "Profile 2"
+rows = [
+    ["Score", "/profile_1/score"],
+    ["Shift", "/profile_1/shift_num"],
+    ["Approval", "/profile_1/approbation"],
+]
+
+[[sections]]
+title = "Profile 3"
+rows = [
+    ["Score", "/profile_2/score"],
+    ["Shift", "/profile_2/shift_num"],
+    ["Approval", "/profile_2/approbation"],
+]
+
+[[sections]]
+title = "Profile 4"
+rows = [
+    ["Score", "/profile_3/score"],
+    ["Shift", "/profile_3/shift_num"],
+    ["Approval", "/profile_3/approbation"],
+]

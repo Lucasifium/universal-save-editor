@@ -1,0 +1,29 @@
+name = "Booster Pack Heroes"
+tab = "Hoard"
+accent = [170, 110, 230]
+markers = ["/coins", "/zenith", "/foilium", "/cosmicCoins"]
+subtitle = 'blackbox_save_v1.json from AppData\LocalLow\zup games\Booster Pack Heroes. Coins, every other currency and the day. Close the game first.'
+tiles = [
+    ["Coins", "/coins"],
+    ["Mastery", "/mastery"],
+    ["Zenith", "/zenith"],
+]
+
+[[sections]]
+title = "Currencies"
+rows = [
+    ["Skulls", "/skulls"],
+    ["Ink", "/ink"],
+    ["Cosmic coins", "/cosmicCoins"],
+    ["Fruits", "/fruits"],
+    ["Foilium", "/foilium"],
+    ["Shards", "/shards"],
+    ["Rift keys", "/riftKeys"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Day", "/dayNumber"],
+    ["Runs since the last prestige", "/prestigeTries"],
+]

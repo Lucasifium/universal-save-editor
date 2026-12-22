@@ -1,0 +1,34 @@
+name = "This Is the Police 2"
+tab = "Last day"
+accent = [80, 130, 170]
+kind = "XML"
+markers = ["/GameSave/FinishedDays/GameState/$/Jack/Tabs", "/GameSave/FinishedDays/GameState/$/Merchants"]
+subtitle = 'Save.xml from AppData\LocalLow\Weappy\This Is The Police 2. The last finished day, which is the one Continue loads: money, tabs, debt and the skills, energy and experience of every officer. Close the game first.'
+tiles = [
+    ["Money", "/GameSave/FinishedDays/GameState/$/Jack/Money"],
+    ["Tabs", "/GameSave/FinishedDays/GameState/$/Jack/Tabs"],
+    ["Day", "/GameSave/FinishedDays/GameState/$/Day"],
+]
+
+[[sections]]
+title = "Jack Boyd"
+rows = [
+    ["Debt", "/GameSave/FinishedDays/GameState/$/Jack/MoneylenderDebt"],
+    ["Salary", "/GameSave/FinishedDays/GameState/$/Jack/Salary"],
+]
+
+[[tables]]
+title = "Officers"
+path = "/GameSave/FinishedDays/GameState/$/Employees/Employees/Employee"
+name = ["/Id"]
+cols = [
+    ["Professionalism", "/Stats/Professionalism"],
+    ["Skill points", "/Stats/LevelUpPoints"],
+    ["Strength", "/Stats/Strength"],
+    ["Intelligence", "/Stats/Intelligence"],
+    ["Stealth", "/Stats/Stealth"],
+    ["Speed", "/Stats/Speed"],
+    ["Shooting", "/Stats/Shooting"],
+    ["Negotiation", "/Stats/Negotiation"],
+    ["Energy", "/Stats/Energy"],
+]
