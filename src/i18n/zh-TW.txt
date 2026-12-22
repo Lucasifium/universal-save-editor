@@ -747,6 +747,182 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# src/game_ui/schedule1.rs
+
+# src/game_ui/dave.rs
+
+Game screen: gold, Bei, chef flames, research and trust points, every sushi ingredient, ore and material by name with a Max crafting materials button, and your staff's levels and skills. The save's encryption is removed and put back on save
+= 遊戲畫面：金幣、Bei、廚師火焰、研究點數和信任點數，按名稱列出的每種壽司食材、礦石和材料（附製作材料拉滿按鈕），以及員工的等級和能力。存檔的加密會被去除，並在儲存時重新加上
+
+Ingredients ({0})
+= 食材（{0}）
+
+Ingredient
+= 食材
+
+Branch
+= 分店
+
+Materials ({0})
+= 材料（{0}）
+
+Add a material
+= 新增材料
+
+Pick one
+= 選擇
+
+Serving
+= 服務
+
+Procurement
+= 採購
+
+Appeal
+= 魅力
+
+e.g. tuna
+= 例如 tuna
+
+e.g. ore
+= 例如 ore
+
+Raises every ore, salvage and fish part you already have to 9,999, the most the game keeps. Boss parts are left alone.
+= 將已有的每種礦石、打撈物和魚類部位提升到遊戲上限 9,999。首領部位不受影響。
+
+Every material you have is at its most already.
+= 已有的每種材料都已達到上限。
+
+# src/game_ui/crosscode.rs
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). The auto save is the one the game continues from. Close the game first.
+= %LOCALAPPDATA%\CrossCode 中的 cc.save（每個存檔槽的加密會自動解除並重新加上；你不改動的存檔槽保留原有位元組）。遊戲從自動存檔繼續。請先關閉遊戲。
+
+Game screen: for the auto save and every save slot, credits, level, experience, the count of every food, trade item and piece of gear by name, and what Lea wears; skill points of the auto save. Key items are left alone, and slots you don't change keep their bytes
+= 遊戲畫面：自動存檔和每個存檔槽的信用點、等級、經驗，按名稱列出的每種食物、交換物品和裝備的數量，以及莉亞的穿戴；自動存檔的技能點。關鍵物品不受影響，你不改動的存檔槽保留原有位元組
+
+Save slot
+= 存檔槽
+
+Only what you have
+= 僅顯示已有的
+
+Trade items
+= 交換物品
+
+Add-on items
+= 擴充內容物品
+
+Nothing
+= 無
+
+e.g. sandwich
+= 例如 sandwich
+
+e.g. leaf
+= 例如 leaf
+
+e.g. visor
+= 例如 visor
+
+e.g. skates
+= 例如 skates
+
+Raises every trade item you already have to 99, in the save slot picked below.
+= 將下方所選存檔槽中已有的每種交換物品提升到 99。
+
+Every trade item you have is at 99 already.
+= 已有的每種交換物品都已是 99。
+
+# src/game_ui/schedule1.rs
+
+Packaging
+= 包裝
+
+Storage racks
+= 儲物架
+
+Not packaged
+= 未包裝
+
+Relationship
+= 關係
+
+Property
+= 房產
+
+Product
+= 產品
+
+Asking price
+= 售價
+
+Listed for sale
+= 上架出售
+
+Max relationships
+= 關係拉滿
+
+People ({0})
+= 人物（{0}）
+
+Products ({0})
+= 產品（{0}）
+
+e.g. beth
+= 例如 beth
+
+Every stack is full already.
+= 所有堆疊都已滿。
+
+Fill every stack
+= 填滿所有堆疊
+
+Raises every stack you already have to the most that fits one slot.
+= 將已有的每個堆疊提升到一格能放下的上限。
+
+Raises the ingredients, supplies and packaging you already have to a full stack.
+= 將已有的原料、用品和包裝提升到滿堆疊。
+
+Pick an item to fill an empty slot. The last slot holds the cash you carry.
+= 選擇一件物品來填充空格。最後一格是你攜帶的現金。
+
+Sets the relationship with everyone you have unlocked to 5, the highest.
+= 將與所有已解鎖人物的關係設為最高值 5。
+
+Everyone you have unlocked likes you as much as they can.
+= 與所有已解鎖人物的關係都已達到最高。
+
+Relationships go from 0 to 5. Only customers can be unlocked here; suppliers and dealers come with the story.
+= 關係範圍為 0 到 5。這裡只能解鎖顧客；供應商和經銷商隨劇情出現。
+
+Prices go from $1 to $999. Buyers still turn down a price they find too high.
+= 價格範圍為 $1 到 $999。買家仍會拒絕他們覺得過高的價格。
+
+Money.json. The cash you carry is in Inventory.json, in the player's own folder.
+= Money.json。你攜帶的現金在玩家資料夾的 Inventory.json 中。
+
+One property or business, with the storage racks standing in it
+= 一處房產或一家店鋪，以及其中的儲物架
+
+Inventory.json
+= Inventory.json
+
+WorldStorageEntities.json
+= WorldStorageEntities.json
+
+NPCs.json
+= NPCs.json
+
+Products.json
+= Products.json
+
+Game screens for the save's own files: the cash and items you carry, storage racks, bank balance, rank, product prices, relationships, dealers' cash, time of day and the organisation's name
+= 存檔自身各檔案的遊戲畫面：攜帶的現金和物品、儲物架、銀行餘額、等級、產品價格、關係、經銷商的現金、一天中的時間和組織名稱
+
+Money.json, Rank.json, Inventory.json, Products.json, NPCs.json, … (open one file at a time)
+= Money.json, Rank.json, Inventory.json, Products.json, NPCs.json, …（一次開啟一個檔案）
+
 # src/games.rs
 
 Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count, unlocked shells, weapons and seals, and weapon and tarstone levels
@@ -12668,9 +12844,6 @@ Money spent
 
 Money ÷ 10
 = 金錢 ÷ 10
-
-Money.json. Cash you carry is in the player's own files.
-= Money.json。隨身攜帶的現金位於玩家自己的檔案中。
 
 Monster Arena
 = 怪物競技場
@@ -31713,9 +31886,6 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack, and every learned skill. Western and Japanese save slots; checked on public saves
 = 遊戲畫面：金幣、每位角色的等級、經驗、HP、SP 和屬性、魔法和武器等級、裝備、每個背包中的物品以及每項已學會的技能。支援西方版和日版存檔位；已在公開存檔上檢查
 
-Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves
-= 遊戲畫面：金幣、Bei、廚師火焰、研究點數和信任點數，以及每種壽司食材的庫存。存檔的 XOR 加密會被去除，並在儲存時重新加上。已在公開存檔上檢查
-
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic).
 = 遊戲畫面：玩家（模組 .sav，player.bic 會同步更新）或 vault 角色（.bic）的金幣、經驗、屬性值、生命值、陣營、技能和物品堆疊數量。
 
@@ -32230,9 +32400,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again. Checked on public saves
 = 遊戲畫面：zeni、每個可解鎖的角色和形態，以及每個 Z-item 和龍珠的數量（Budokai Tenkaichi 2 和 Sparking! NEO）；已獲得標誌和存檔的總和檢查碼會重新寫入。已在公開存檔上檢查
 
-Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console). Checked on a public sample save
-= 存檔自身各檔案的遊戲畫面：Money.json（銀行餘額、淨資產、累計收入）、Rank.json（等級、階位、XP）、Time.json（天數、一天中的時間）和 Game.json（組織名稱、種子、主控台）。已在公開的樣本存檔上檢查
-
 GameSaveData<n>.sav (0 is the autosave)
 = GameSaveData<n>.sav（0 為自動存檔）
 
@@ -32274,9 +32441,6 @@ LIGLOB.DAT (and the other .DAT files)
 
 Meta.sav (with SaveState.sav beside it)
 = Meta.sav（旁邊還有 SaveState.sav）
-
-Money.json, Rank.json, Time.json, Game.json (open one file at a time)
-= Money.json、Rank.json、Time.json、Game.json（每次開啟一個檔案）
 
 N001_Neighborhood.package (one per neighbourhood)
 = N001_Neighborhood.package（每個鄰里一個）
@@ -36653,12 +36817,6 @@ Neutral
 
 Wave
 = 波動
-
-Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves
-= 遊戲畫面：自動存檔的信用點、等級、經驗和技能點，以及每個存檔槽的信用點、等級和經驗。儲存時會解除並重新加上每個存檔槽的口令加密；未改動的存檔槽保留原有位元組。已用公開存檔檢查
-
-cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
-= %LOCALAPPDATA%\CrossCode 中的 cc.save（每個存檔槽的加密會自動解除並重新加上；你不改動的存檔槽保留原有位元組）。遊戲繼續時所用自動存檔的信用點、等級、經驗和技能點，以及每個存檔槽的信用點、等級和經驗。請先關閉遊戲。
 
 # Rain World screen
 Current slugcat

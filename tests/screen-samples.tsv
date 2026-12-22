@@ -349,6 +349,11 @@ Schedule I: game	sample	public save folders from two GitHub repositories (game v
 Schedule I: money	sample	public save folders from two GitHub repositories (game version 0.3.x)
 Schedule I: rank	sample	public save folders from two GitHub repositories (game version 0.3.x)
 Schedule I: time	sample	public save folders from two GitHub repositories (game version 0.3.x)
+Schedule I: inventory	sample	public save folder from a GitHub repository (game version 0.4.7)
+Schedule I: people	sample	public save folder from a GitHub repository (game version 0.4.7)
+Schedule I: products	sample	public save folder from a GitHub repository (game version 0.4.7)
+Schedule I: property	sample	public save folder from a GitHub repository (game version 0.4.7)
+Schedule I: storage	sample	public save folder from a GitHub repository (game version 0.4.7)
 Sea of Stars	sample	public fixture from the Game-Saves repository
 Secret of Mana (SNES)	sample	public fixture from the game-tools-collection repository
 Sekiro	sample	public fixture from the savefiles repository

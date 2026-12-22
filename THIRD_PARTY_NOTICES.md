@@ -313,6 +313,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [hades-save-editor (Hades and Hades II names of Arcana cards, keepsakes, vows, fish, characters, weapons, familiars, incantations and resources; the limits Hades II checks on every save)](https://github.com/Dospacite/hades-save-editor) | Dospacite | MIT; its example saves used for checks only, not included |
 | [MacGamingTrainer (Hades names of weapon aspects, keepsakes and House Contractor work)](https://github.com/TeaganRicardo/MacGamingTrainer) | TeaganRicardo | MIT |
 | [mortalshell2-mods (Mortal Shell II names of tarstones, weapons, shells and treasures, and how high weapons and tarstones go)](https://github.com/KalilaViolette/mortalshell2-mods) | Kalila Violette | MIT |
+| [DiveSaveEd (Dave the Diver item numbers, kinds and limits)](https://github.com/hypery11/DaveTheDiverSaveEditor) | hypery11 | MIT |
+| [dave-editor (Dave the Diver item names)](https://github.com/AppleBoiy/dave-editor) | AppleBoiy | MIT |
 | [obababot (Golden Sun save layout; item, class and Djinn name tables)](https://github.com/Dyrati/obababot) | Dyrati | MIT |
 | [Golden Sun Password Transfer (story event flag numbers)](https://github.com/Dyrati/Golden-Sun-Password-Transfer) | Dyrati | MIT |
 | [golden_sun_save_converter and golden_sun_password_exporter (Golden Sun save blocks and checksum)](https://github.com/Hambaka/golden_sun_save_converter) | Hambaka | MIT |
@@ -427,6 +429,8 @@ Copyright notices of the projects above whose code or tables were used:
 - hades-save-editor (Hades and Hades II names and the limits Hades II checks): Copyright (c) 2024-2026 Dospacite. Licensed under MIT.
 - MacGamingTrainer (Hades names of weapon aspects, keepsakes and House Contractor work): Copyright (c) 2026 TeaganRicardo. Licensed under MIT.
 - mortalshell2-mods (Mortal Shell II names and level limits): Copyright (c) 2026 Kalila Violette. Licensed under MIT.
+- DiveSaveEd (Dave the Diver item numbers): Copyright (c) 2026 hypery11. Licensed under MIT.
+- dave-editor (Dave the Diver item names): Copyright (c) 2026 AppleBoiy. Licensed under MIT.
 - obababot (Golden Sun save layout; item, class and Djinn name tables): Copyright (c) 2020 Dyrati. Licensed under MIT.
 - Golden Sun Password Transfer (story event flag numbers): Copyright (c) 2023 Dyrati. Licensed under MIT.
 - golden_sun_save_converter and golden_sun_password_exporter (Golden Sun save blocks and checksum): Copyright (c) 2022 Hambaka. Licensed under MIT.

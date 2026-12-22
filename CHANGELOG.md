@@ -84,6 +84,10 @@
 - Hades: set the rank of every weapon aspect, hidden ones included, and unlock the House Contractor's work.
 - Mortal Shell II: set weapon and tarstone levels, and see weapons, shells, tarstones and treasures under their names in the game.
 - Hades II: unlock weapons, aspects, tools, familiars, incantations, Arcana cards and keepsakes, and add resources you haven't found yet.
+- CrossCode: every item by name in the auto save and each save slot, and change what Lea wears.
+- Dave the Diver: ingredients and materials by name, materials you can add, Max crafting materials, and your staff's levels and skills.
+- Schedule I: edit the items and cash you carry, storage racks, product prices, relationships and your dealers' cash.
+- Saves with JSON inside JSON keep the game's exact spacing around the values you change.
 - Hollow Knight: give every map and pin, complete the Hunter's Journal, unlock the Hall of Gods statues, and edit key items, unbreakable charms, mask shards and vessel fragments.
 - Hollow Knight: Silksong: add any tool or silk skill, maps, pins and stations, complete the Hunter's Journal, and see items by name.
 - Yakuza: Like a Dragon: change or add 269 items by name, see the party by name, and fill up your crafting materials with one button.

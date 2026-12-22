@@ -747,6 +747,182 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/schedule1.rs
+
+# src/game_ui/dave.rs
+
+Game screen: gold, Bei, chef flames, research and trust points, every sushi ingredient, ore and material by name with a Max crafting materials button, and your staff's levels and skills. The save's encryption is removed and put back on save
+= Oyun ekranı: altın, Bei, şef alevleri, araştırma ve güven puanları, adlarıyla her suşi malzemesi, cevher ve malzeme (üretim malzemelerini en yükseğe çıkaran düğmeyle) ile personelinin seviyeleri ve becerileri. Kaydın şifrelemesi kaldırılır ve kaydederken geri konur
+
+Ingredients ({0})
+= Malzemeler ({0})
+
+Ingredient
+= Malzeme
+
+Branch
+= Şube
+
+Materials ({0})
+= Malzemeler ({0})
+
+Add a material
+= Malzeme ekle
+
+Pick one
+= Birini seç
+
+Serving
+= Servis
+
+Procurement
+= Tedarik
+
+Appeal
+= Çekicilik
+
+e.g. tuna
+= örn. tuna
+
+e.g. ore
+= örn. ore
+
+Raises every ore, salvage and fish part you already have to 9,999, the most the game keeps. Boss parts are left alone.
+= Sahip olduğun her cevheri, hurdayı ve balık parçasını oyunun üst sınırı olan 9.999'a çıkarır. Patron parçalarına dokunulmaz.
+
+Every material you have is at its most already.
+= Sahip olduğun her malzeme zaten en yüksekte.
+
+# src/game_ui/crosscode.rs
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). The auto save is the one the game continues from. Close the game first.
+= %LOCALAPPDATA%\CrossCode içindeki cc.save (her kayıt yuvasının şifrelemesi sizin için açılır ve yeniden uygulanır; değiştirmediğiniz yuvalar baytlarını korur). Oyun otomatik kayıttan devam eder. Önce oyunu kapatın.
+
+Game screen: for the auto save and every save slot, credits, level, experience, the count of every food, trade item and piece of gear by name, and what Lea wears; skill points of the auto save. Key items are left alone, and slots you don't change keep their bytes
+= Oyun ekranı: otomatik kayıt ve her kayıt yuvası için krediler, seviye, deneyim, her yiyeceğin, takas eşyasının ve ekipmanın adıyla sayısı ve Lea'nın giydikleri; otomatik kaydın yetenek puanları. Anahtar eşyalara dokunulmaz ve değiştirmediğiniz yuvalar baytlarını korur
+
+Save slot
+= Kayıt yuvası
+
+Only what you have
+= Yalnızca sahip oldukların
+
+Trade items
+= Takas eşyaları
+
+Add-on items
+= Ek paket eşyaları
+
+Nothing
+= Hiçbir şey
+
+e.g. sandwich
+= örn. sandwich
+
+e.g. leaf
+= örn. leaf
+
+e.g. visor
+= örn. visor
+
+e.g. skates
+= örn. skates
+
+Raises every trade item you already have to 99, in the save slot picked below.
+= Aşağıda seçilen kayıt yuvasında, sahip olduğun her takas eşyasını 99'a çıkarır.
+
+Every trade item you have is at 99 already.
+= Sahip olduğun her takas eşyası zaten 99.
+
+# src/game_ui/schedule1.rs
+
+Packaging
+= Paketleme
+
+Storage racks
+= Depolama rafları
+
+Not packaged
+= Paketlenmemiş
+
+Relationship
+= İlişki
+
+Property
+= Mülk
+
+Product
+= Ürün
+
+Asking price
+= Satış fiyatı
+
+Listed for sale
+= Satışta
+
+Max relationships
+= İlişkileri en yükseğe çıkar
+
+People ({0})
+= Kişiler ({0})
+
+Products ({0})
+= Ürünler ({0})
+
+e.g. beth
+= örn. beth
+
+Every stack is full already.
+= Tüm yığınlar zaten dolu.
+
+Fill every stack
+= Tüm yığınları doldur
+
+Raises every stack you already have to the most that fits one slot.
+= Sahip olduğun her yığını bir yuvaya sığan en yüksek sayıya çıkarır.
+
+Raises the ingredients, supplies and packaging you already have to a full stack.
+= Elindeki malzemeleri, sarf malzemelerini ve paketleri tam yığına çıkarır.
+
+Pick an item to fill an empty slot. The last slot holds the cash you carry.
+= Boş bir yuvayı doldurmak için bir eşya seç. Son yuvada üzerindeki nakit bulunur.
+
+Sets the relationship with everyone you have unlocked to 5, the highest.
+= Kilidini açtığın herkesle ilişkiyi en yüksek değer olan 5 yapar.
+
+Everyone you have unlocked likes you as much as they can.
+= Kilidini açtığın herkes seni zaten olabildiğince seviyor.
+
+Relationships go from 0 to 5. Only customers can be unlocked here; suppliers and dealers come with the story.
+= İlişkiler 0 ile 5 arasındadır. Burada yalnızca müşterilerin kilidi açılabilir; tedarikçiler ve satıcılar hikâyeyle gelir.
+
+Prices go from $1 to $999. Buyers still turn down a price they find too high.
+= Fiyatlar 1 ile 999 $ arasındadır. Alıcılar çok yüksek buldukları fiyatı yine reddeder.
+
+Money.json. The cash you carry is in Inventory.json, in the player's own folder.
+= Money.json. Üzerindeki nakit, oyuncunun klasöründeki Inventory.json dosyasındadır.
+
+One property or business, with the storage racks standing in it
+= Bir mülk veya işletme ve içindeki depolama rafları
+
+Inventory.json
+= Inventory.json
+
+WorldStorageEntities.json
+= WorldStorageEntities.json
+
+NPCs.json
+= NPCs.json
+
+Products.json
+= Products.json
+
+Game screens for the save's own files: the cash and items you carry, storage racks, bank balance, rank, product prices, relationships, dealers' cash, time of day and the organisation's name
+= Kaydın kendi dosyaları için oyun ekranları: üzerindeki nakit ve eşyalar, depolama rafları, banka bakiyesi, rütbe, ürün fiyatları, ilişkiler, satıcıların nakdi, günün saati ve kuruluş adı
+
+Money.json, Rank.json, Inventory.json, Products.json, NPCs.json, … (open one file at a time)
+= Money.json, Rank.json, Inventory.json, Products.json, NPCs.json, … (her seferinde bir dosya açın)
+
 # src/games.rs
 
 Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count, unlocked shells, weapons and seals, and weapon and tarstone levels
@@ -12686,9 +12862,6 @@ Money spent
 
 Money ÷ 10
 = Para ÷ 10
-
-Money.json. Cash you carry is in the player's own files.
-= Money.json. Üzerinizde taşıdığınız nakit oyuncunun kendi dosyalarındadır.
 
 Monster Arena
 = Canavar Arenası
@@ -31715,9 +31888,6 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack, and every learned skill. Western and Japanese save slots; checked on public saves
 = Oyun ekranı: altın parçaları, her karakterin seviyesi, deneyimi, HP'si, SP'si ve nitelikleri, büyü ve silah seviyeleri, ekipman, her paketteki eşyalar ve öğrenilen her yetenek. Batı ve Japon kayıt slotları; herkese açık kayıtlarda denetlendi
 
-Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves
-= Oyun ekranı: altın, Bei, şef alevleri, araştırma ve güven puanları ile her suşi malzemesinin stoku. Kaydın XOR şifrelemesi kaldırılır ve kaydederken geri konur. Herkese açık kayıtlarda denetlendi
-
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic).
 = Oyun ekranı: oyuncunun (modül .sav'ı, player.bic uyumlu tutulur) veya bir kasa karakterinin (.bic) altını, deneyimi, yetenek skorları, can puanları, hizalaması, yetenekleri ve eşya yığın boyutları.
 
@@ -32232,9 +32402,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again. Checked on public saves
 = Oyun ekranı: zeni, açılabilen her karakter ve form ile her Z-item ve Ejderha Topu'nun sayısı (Budokai Tenkaichi 2 ve Sparking! NEO); edinildi bayrakları ve kaydın sağlama toplamı yeniden yazılır. Herkese açık kayıtlarda denetlendi
 
-Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console). Checked on a public sample save
-= Kaydın kendi dosyaları için oyun ekranları: Money.json (banka bakiyesi, net değer, ömür boyu kazançlar), Rank.json (rütbe, kademe, XP), Time.json (günler, günün saati) ve Game.json (kuruluş adı, tohum, konsol). Herkese açık bir örnek kayıtta denetlendi
-
 GameSaveData<n>.sav (0 is the autosave)
 = GameSaveData<n>.sav (0 otomatik kayıttır)
 
@@ -32276,9 +32443,6 @@ LIGLOB.DAT (and the other .DAT files)
 
 Meta.sav (with SaveState.sav beside it)
 = Meta.sav (yanında SaveState.sav ile)
-
-Money.json, Rank.json, Time.json, Game.json (open one file at a time)
-= Money.json, Rank.json, Time.json, Game.json (her seferinde bir dosya açın)
 
 N001_Neighborhood.package (one per neighbourhood)
 = N001_Neighborhood.package (mahalle başına bir tane)
@@ -36658,12 +36822,6 @@ Neutral
 
 Wave
 = Dalga
-
-Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves
-= Oyun ekranı: otomatik kaydın kredileri, seviyesi, deneyimi ve yetenek puanları ile her kayıt yuvasının kredileri, seviyesi ve deneyimi. Her yuvanın parola şifrelemesi kaydederken açılır ve yeniden uygulanır; değişmeyen yuvalar baytlarını korur. Herkese açık kayıtlarla denetlendi
-
-cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
-= %LOCALAPPDATA%\CrossCode içindeki cc.save (her kayıt yuvasının şifrelemesi sizin için açılır ve yeniden uygulanır; değiştirmediğiniz yuvalar baytlarını korur). Oyunun devam ettiği otomatik kaydın kredileri, seviyesi, deneyimi ve yetenek puanları ile her kayıt yuvasının kredileri, seviyesi ve deneyimi. Önce oyunu kapatın.
 
 # Rain World screen
 Current slugcat

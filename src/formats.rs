@@ -343,8 +343,8 @@ pub enum Layer {
     P3rSteam,
     /// Antimatter Dimensions export text (platform index, three letter version).
     Antimatter { kind: u8, version: String },
-    /// JSON held in JSON strings: the pointers of the strings opened, and whether the file is indented.
-    NestedJson { paths: Vec<String>, pretty: bool },
+    /// JSON held in JSON strings: the pointers of the strings opened, and the file as it was read.
+    NestedJson { paths: Vec<String>, original: Arc<Vec<u8>> },
     /// Capcom RE Engine "Mandarin" encryption (index into `mandarin::GAMES`, user id); the
     /// original file supplies the header and footer bytes when writing it back.
     Mandarin { original: Arc<Vec<u8>>, game: usize, user: u64 },
@@ -1679,7 +1679,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::DeadIsland { original } => fmt::deadisland::pack(original, &data)?,
         Layer::P3rSteam => fmt::p3r::steam_encrypt(&data),
         Layer::Antimatter { kind, version } => fmt::antimatter::close(*kind, version, &data)?,
-        Layer::NestedJson { paths, pretty } => fmt::nested::close(&data, paths, *pretty)?,
+        Layer::NestedJson { paths, original } => fmt::nested::close(&data, paths, original)?,
         Layer::Mandarin { original, game, user } => fmt::mandarin::encrypt(&data, original, &fmt::mandarin::GAMES[*game], *user)?,
         Layer::Lime { original, user } => fmt::lime::encrypt(&data, original, *user)?,
         Layer::Autostrong { game } => fmt::autostrong::encrypt(&data, *game)?,
@@ -2346,7 +2346,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         }
     }
     if let Some(o) = fmt::nested::open(data) {
-        return Some((Layer::NestedJson { paths: o.paths, pretty: o.pretty }, o.bytes));
+        return Some((Layer::NestedJson { paths: o.paths, original: Arc::new(data.to_vec()) }, o.bytes));
     }
     if let Some(r) = peel_arpg(data, ctx) {
         return r;

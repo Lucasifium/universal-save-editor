@@ -747,6 +747,182 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# src/game_ui/schedule1.rs
+
+# src/game_ui/dave.rs
+
+Game screen: gold, Bei, chef flames, research and trust points, every sushi ingredient, ore and material by name with a Max crafting materials button, and your staff's levels and skills. The save's encryption is removed and put back on save
+= Spielansicht: Gold, Bei, Chef-Flammen, Forschungs- und Vertrauenspunkte, jede Sushi-Zutat, jedes Erz und Material mit Namen samt Schaltfläche „Max. Herstellungsmaterialien“ sowie Stufen und Werte deines Personals. Die Verschlüsselung des Spielstands wird entfernt und beim Speichern wieder angebracht
+
+Ingredients ({0})
+= Zutaten ({0})
+
+Ingredient
+= Zutat
+
+Branch
+= Filiale
+
+Materials ({0})
+= Materialien ({0})
+
+Add a material
+= Material hinzufügen
+
+Pick one
+= Auswählen
+
+Serving
+= Bedienung
+
+Procurement
+= Beschaffung
+
+Appeal
+= Charme
+
+e.g. tuna
+= z. B. tuna
+
+e.g. ore
+= z. B. ore
+
+Raises every ore, salvage and fish part you already have to 9,999, the most the game keeps. Boss parts are left alone.
+= Erhöht jedes vorhandene Erz, Bergungsgut und Fischteil auf 9.999, das Maximum des Spiels. Bossteile bleiben unberührt.
+
+Every material you have is at its most already.
+= Alle vorhandenen Materialien sind schon am Maximum.
+
+# src/game_ui/crosscode.rs
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). The auto save is the one the game continues from. Close the game first.
+= cc.save aus %LOCALAPPDATA%\CrossCode (die Verschlüsselung jedes Speicherplatzes wird für dich entfernt und wiederhergestellt; Plätze, die du nicht änderst, behalten ihre Bytes). Das Spiel macht mit dem automatischen Spielstand weiter. Spiel vorher schließen.
+
+Game screen: for the auto save and every save slot, credits, level, experience, the count of every food, trade item and piece of gear by name, and what Lea wears; skill points of the auto save. Key items are left alone, and slots you don't change keep their bytes
+= Spielbildschirm: für den automatischen Spielstand und jeden Speicherplatz Credits, Stufe, Erfahrung, die Anzahl aller Speisen, Tauschwaren und Ausrüstungsteile mit Namen und was Lea trägt; Fertigkeitspunkte des automatischen Spielstands. Schlüsselgegenstände bleiben unberührt, und Plätze, die du nicht änderst, behalten ihre Bytes
+
+Save slot
+= Speicherplatz
+
+Only what you have
+= Nur was du hast
+
+Trade items
+= Tauschwaren
+
+Add-on items
+= Gegenstände der Erweiterung
+
+Nothing
+= Nichts
+
+e.g. sandwich
+= z. B. sandwich
+
+e.g. leaf
+= z. B. leaf
+
+e.g. visor
+= z. B. visor
+
+e.g. skates
+= z. B. skates
+
+Raises every trade item you already have to 99, in the save slot picked below.
+= Erhöht jede vorhandene Tauschware auf 99, im unten gewählten Speicherplatz.
+
+Every trade item you have is at 99 already.
+= Alle vorhandenen Tauschwaren sind schon bei 99.
+
+# src/game_ui/schedule1.rs
+
+Packaging
+= Verpackung
+
+Storage racks
+= Lagerregale
+
+Not packaged
+= Unverpackt
+
+Relationship
+= Beziehung
+
+Property
+= Immobilie
+
+Product
+= Produkt
+
+Asking price
+= Verkaufspreis
+
+Listed for sale
+= Im Angebot
+
+Max relationships
+= Max. Beziehungen
+
+People ({0})
+= Personen ({0})
+
+Products ({0})
+= Produkte ({0})
+
+e.g. beth
+= z. B. beth
+
+Every stack is full already.
+= Alle Stapel sind schon voll.
+
+Fill every stack
+= Alle Stapel füllen
+
+Raises every stack you already have to the most that fits one slot.
+= Erhöht jeden vorhandenen Stapel auf das, was in einen Platz passt.
+
+Raises the ingredients, supplies and packaging you already have to a full stack.
+= Füllt vorhandene Zutaten, Vorräte und Verpackungen zu vollen Stapeln auf.
+
+Pick an item to fill an empty slot. The last slot holds the cash you carry.
+= Wähle einen Gegenstand, um einen leeren Platz zu füllen. Der letzte Platz enthält dein Bargeld.
+
+Sets the relationship with everyone you have unlocked to 5, the highest.
+= Setzt die Beziehung zu allen freigeschalteten Personen auf 5, den höchsten Wert.
+
+Everyone you have unlocked likes you as much as they can.
+= Alle freigeschalteten Personen mögen dich bereits so sehr wie möglich.
+
+Relationships go from 0 to 5. Only customers can be unlocked here; suppliers and dealers come with the story.
+= Beziehungen reichen von 0 bis 5. Hier lassen sich nur Kunden freischalten; Lieferanten und Dealer kommen mit der Geschichte.
+
+Prices go from $1 to $999. Buyers still turn down a price they find too high.
+= Preise reichen von 1 $ bis 999 $. Zu hohe Preise lehnen Käufer weiterhin ab.
+
+Money.json. The cash you carry is in Inventory.json, in the player's own folder.
+= Money.json. Das mitgeführte Bargeld steht in Inventory.json im Ordner des Spielers.
+
+One property or business, with the storage racks standing in it
+= Eine Immobilie oder ein Geschäft mit den Lagerregalen darin
+
+Inventory.json
+= Inventory.json
+
+WorldStorageEntities.json
+= WorldStorageEntities.json
+
+NPCs.json
+= NPCs.json
+
+Products.json
+= Products.json
+
+Game screens for the save's own files: the cash and items you carry, storage racks, bank balance, rank, product prices, relationships, dealers' cash, time of day and the organisation's name
+= Spielansichten für die eigenen Dateien des Spielstands: Bargeld und Gegenstände bei dir, Lagerregale, Kontostand, Rang, Produktpreise, Beziehungen, Bargeld der Dealer, Tageszeit und Name der Organisation
+
+Money.json, Rank.json, Inventory.json, Products.json, NPCs.json, … (open one file at a time)
+= Money.json, Rank.json, Inventory.json, Products.json, NPCs.json, … (jeweils eine Datei nach der anderen öffnen)
+
 # src/games.rs
 
 Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count, unlocked shells, weapons and seals, and weapon and tarstone levels
@@ -12686,9 +12862,6 @@ Money spent
 
 Money ÷ 10
 = Geld ÷ 10
-
-Money.json. Cash you carry is in the player's own files.
-= Money.json. Das mitgeführte Bargeld steht in den eigenen Dateien des Spielers.
 
 Monster Arena
 = Monsterarena
@@ -31721,9 +31894,6 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack, and every learned skill. Western and Japanese save slots; checked on public saves
 = Spielansicht: Goldstücke, Level, Erfahrung, HP, SP und Attribute jedes Charakters, Magie- und Waffenlevel, Ausrüstung, die Gegenstände in jedem Pack und jede erlernte Fertigkeit. Westliche und japanische Spielstand-Slots; an öffentlichen Spielständen geprüft
 
-Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves
-= Spielansicht: Gold, Bei, Chef-Flammen, Forschungs- und Vertrauenspunkte sowie der Vorrat jeder Sushi-Zutat. Die XOR-Verschlüsselung des Spielstands wird entfernt und beim Speichern wieder angebracht. An öffentlichen Spielständen geprüft
-
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic).
 = Spielansicht: Gold, Erfahrung, Attributwerte, Trefferpunkte, Gesinnung, Fertigkeiten und Gegenstandsstapelgrößen des Spielers (die .sav des Moduls, wobei player.bic synchron gehalten wird) oder eines Vault-Charakters (.bic).
 
@@ -32238,9 +32408,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again. Checked on public saves
 = Spielansicht: Zeni, jeder freischaltbare Charakter und jede Form sowie die Anzahl jedes Z-Items und Dragon Balls (Budokai Tenkaichi 2 und Sparking! NEO); die Erhalten-Flags und die Prüfsumme des Spielstands werden neu geschrieben. An öffentlichen Spielständen geprüft
 
-Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console). Checked on a public sample save
-= Spielansichten für die eigenen Dateien des Spielstands: Money.json (Kontostand, Nettovermögen, Lebenseinkommen), Rank.json (Rang, Stufe, XP), Time.json (Tage, Tageszeit) und Game.json (Organisationsname, Seed, Konsole). An einem öffentlichen Beispielspielstand geprüft
-
 GameSaveData<n>.sav (0 is the autosave)
 = GameSaveData<n>.sav (0 ist der Autosave)
 
@@ -32282,9 +32449,6 @@ LIGLOB.DAT (and the other .DAT files)
 
 Meta.sav (with SaveState.sav beside it)
 = Meta.sav (mit SaveState.sav daneben)
-
-Money.json, Rank.json, Time.json, Game.json (open one file at a time)
-= Money.json, Rank.json, Time.json, Game.json (jeweils eine Datei nach der anderen öffnen)
 
 N001_Neighborhood.package (one per neighbourhood)
 = N001_Neighborhood.package (eine pro Nachbarschaft)
@@ -36660,12 +36824,6 @@ Neutral
 
 Wave
 = Welle
-
-Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves
-= Spielbildschirm: Credits, Stufe, Erfahrung und Fertigkeitspunkte des automatischen Spielstands sowie Credits, Stufe und Erfahrung jedes Speicherplatzes. Die Passphrasen-Verschlüsselung jedes Platzes wird beim Speichern entfernt und wiederhergestellt; unveränderte Plätze behalten ihre Bytes. An öffentlichen Spielständen geprüft
-
-cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
-= cc.save aus %LOCALAPPDATA%\CrossCode (die Verschlüsselung jedes Speicherplatzes wird für dich entfernt und wiederhergestellt; Plätze, die du nicht änderst, behalten ihre Bytes). Credits, Stufe, Erfahrung und Fertigkeitspunkte des automatischen Spielstands, mit dem das Spiel weitermacht, sowie Credits, Stufe und Erfahrung jedes Speicherplatzes. Spiel vorher schließen.
 
 # Rain World screen
 Current slugcat

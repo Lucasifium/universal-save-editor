@@ -747,6 +747,182 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/schedule1.rs
+
+# src/game_ui/dave.rs
+
+Game screen: gold, Bei, chef flames, research and trust points, every sushi ingredient, ore and material by name with a Max crafting materials button, and your staff's levels and skills. The save's encryption is removed and put back on save
+= ゲーム画面: ゴールド、Bei、シェフの炎、研究ポイントと信頼ポイント、名前付きのすべての寿司食材・鉱石・素材(クラフト素材を最大にするボタン付き)、スタッフのレベルと能力。セーブの暗号化は取り除かれ、保存時に元に戻されます
+
+Ingredients ({0})
+= 食材 ({0})
+
+Ingredient
+= 食材
+
+Branch
+= 支店
+
+Materials ({0})
+= 素材 ({0})
+
+Add a material
+= 素材を追加
+
+Pick one
+= 選択
+
+Serving
+= 接客
+
+Procurement
+= 調達
+
+Appeal
+= 魅力
+
+e.g. tuna
+= 例: tuna
+
+e.g. ore
+= 例: ore
+
+Raises every ore, salvage and fish part you already have to 9,999, the most the game keeps. Boss parts are left alone.
+= 持っている鉱石、回収品、魚の部位をすべてゲームの上限の9,999個にします。ボスの部位はそのままです。
+
+Every material you have is at its most already.
+= 持っている素材はすべてすでに最大です。
+
+# src/game_ui/crosscode.rs
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). The auto save is the one the game continues from. Close the game first.
+= %LOCALAPPDATA%\CrossCode の cc.save(各セーブスロットの暗号化は自動で解除して掛け直します。変更しないスロットは元のバイトのままです)。ゲームはオートセーブから再開します。先にゲームを閉じてください。
+
+Game screen: for the auto save and every save slot, credits, level, experience, the count of every food, trade item and piece of gear by name, and what Lea wears; skill points of the auto save. Key items are left alone, and slots you don't change keep their bytes
+= ゲーム画面: オートセーブと各セーブスロットのクレジット、レベル、経験値、すべての食べ物・交換アイテム・装備の数を名前で表示、レアの装備。オートセーブのスキルポイント。大切なものには触れず、変更しないスロットは元のバイトのままです
+
+Save slot
+= セーブスロット
+
+Only what you have
+= 持っているものだけ
+
+Trade items
+= 交換アイテム
+
+Add-on items
+= 追加コンテンツのアイテム
+
+Nothing
+= なし
+
+e.g. sandwich
+= 例: sandwich
+
+e.g. leaf
+= 例: leaf
+
+e.g. visor
+= 例: visor
+
+e.g. skates
+= 例: skates
+
+Raises every trade item you already have to 99, in the save slot picked below.
+= 下で選んだセーブスロットで、持っている交換アイテムをすべて99個にします。
+
+Every trade item you have is at 99 already.
+= 持っている交換アイテムはすべてすでに99個です。
+
+# src/game_ui/schedule1.rs
+
+Packaging
+= 包装
+
+Storage racks
+= 収納ラック
+
+Not packaged
+= 未包装
+
+Relationship
+= 関係
+
+Property
+= 物件
+
+Product
+= 製品
+
+Asking price
+= 販売価格
+
+Listed for sale
+= 販売中
+
+Max relationships
+= 関係を最大にする
+
+People ({0})
+= 人物 ({0})
+
+Products ({0})
+= 製品 ({0})
+
+e.g. beth
+= 例: beth
+
+Every stack is full already.
+= すべてのスタックはすでに満杯です。
+
+Fill every stack
+= すべてのスタックを満杯にする
+
+Raises every stack you already have to the most that fits one slot.
+= 持っている各スタックを、1枠に入る最大数まで増やします。
+
+Raises the ingredients, supplies and packaging you already have to a full stack.
+= 持っている材料、栽培や調合の用品、包装を満杯のスタックまで増やします。
+
+Pick an item to fill an empty slot. The last slot holds the cash you carry.
+= アイテムを選ぶと空き枠に入ります。最後の枠は持ち歩いている現金です。
+
+Sets the relationship with everyone you have unlocked to 5, the highest.
+= 解放済みの全員との関係を最大の5にします。
+
+Everyone you have unlocked likes you as much as they can.
+= 解放済みの全員との関係はすでに最大です。
+
+Relationships go from 0 to 5. Only customers can be unlocked here; suppliers and dealers come with the story.
+= 関係は0から5までです。ここで解放できるのは客だけで、仕入れ先と売人はストーリーで登場します。
+
+Prices go from $1 to $999. Buyers still turn down a price they find too high.
+= 価格は$1から$999までです。高すぎる価格は買い手に断られます。
+
+Money.json. The cash you carry is in Inventory.json, in the player's own folder.
+= Money.json。持ち歩いている現金は、プレイヤーのフォルダーにあるInventory.jsonに入っています。
+
+One property or business, with the storage racks standing in it
+= 1つの物件または事業と、そこに置かれた収納ラック
+
+Inventory.json
+= Inventory.json
+
+WorldStorageEntities.json
+= WorldStorageEntities.json
+
+NPCs.json
+= NPCs.json
+
+Products.json
+= Products.json
+
+Game screens for the save's own files: the cash and items you carry, storage racks, bank balance, rank, product prices, relationships, dealers' cash, time of day and the organisation's name
+= セーブ自身のファイルごとのゲーム画面: 持ち歩いている現金とアイテム、収納ラック、銀行残高、ランク、製品の価格、関係、売人の現金、時刻、組織名
+
+Money.json, Rank.json, Inventory.json, Products.json, NPCs.json, … (open one file at a time)
+= Money.json, Rank.json, Inventory.json, Products.json, NPCs.json, … (1ファイルずつ開いてください)
+
 # src/games.rs
 
 Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count, unlocked shells, weapons and seals, and weapon and tarstone levels
@@ -12664,9 +12840,6 @@ Money spent
 
 Money ÷ 10
 = 所持金 ÷ 10
-
-Money.json. Cash you carry is in the player's own files.
-= Money.json。所持している現金はプレイヤー自身のファイルにあります。
 
 Monster Arena
 = モンスターアリーナ
@@ -31713,9 +31886,6 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack, and every learned skill. Western and Japanese save slots; checked on public saves
 = ゲーム画面: ゴールドピース、各キャラクターのレベル、経験値、HP、SP、能力値、魔法と武器のレベル、装備、各パックの中身、習得済みのすべてのスキル。西洋版と日本版のセーブスロットに対応。公開セーブで確認済みですが
 
-Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves
-= ゲーム画面: ゴールド、Bei、シェフの炎、研究ポイントと信頼ポイント、すべての寿司食材のストック。セーブの XOR 暗号化は取り除かれ、保存時に元に戻されます。公開セーブで確認済みですが
-
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic).
 = ゲーム画面: プレイヤー (モジュールの .sav。player.bic も連動して更新) または保管庫キャラクター (.bic) のゴールド、経験値、能力値、ヒットポイント、属性、スキル、アイテムのスタック数。
 
@@ -32230,9 +32400,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again. Checked on public saves
 = ゲーム画面: ゼニー、アンロック可能なすべてのキャラクターとフォーム、すべての Z アイテムとドラゴンボールの数 (Budokai Tenkaichi 2 と Sparking! NEO)。入手済みフラグとセーブのチェックサムは書き直されます。公開セーブで確認済みですが
 
-Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console). Checked on a public sample save
-= セーブ自身のファイルごとのゲーム画面: Money.json (銀行残高、純資産、通算収益)、Rank.json (ランク、ティア、XP)、Time.json (日数、時刻)、Game.json (組織名、シード、コンソール)。公開サンプルのセーブで確認済みですが
-
 GameSaveData<n>.sav (0 is the autosave)
 = GameSaveData<n>.sav (0 はオートセーブ)
 
@@ -32274,9 +32441,6 @@ LIGLOB.DAT (and the other .DAT files)
 
 Meta.sav (with SaveState.sav beside it)
 = Meta.sav (隣に SaveState.sav があります)
-
-Money.json, Rank.json, Time.json, Game.json (open one file at a time)
-= Money.json、Rank.json、Time.json、Game.json (1 ファイルずつ開きます)
 
 N001_Neighborhood.package (one per neighbourhood)
 = N001_Neighborhood.package (ネイバーフッドごとに 1 つ)
@@ -36646,12 +36810,6 @@ Neutral
 
 Wave
 = ウェーブ
-
-Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves
-= ゲーム画面: オートセーブのクレジット、レベル、経験値、スキルポイントと、各セーブスロットのクレジット、レベル、経験値。各スロットのパスフレーズ暗号化は保存時に解除して掛け直し、変更のないスロットは元のバイトのままです。公開セーブで確認済み
-
-cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
-= %LOCALAPPDATA%\CrossCode の cc.save(各セーブスロットの暗号化は自動で解除して掛け直します。変更しないスロットは元のバイトのままです)。ゲームが続きから始めるオートセーブのクレジット、レベル、経験値、スキルポイントと、各セーブスロットのクレジット、レベル、経験値。先にゲームを閉じてください。
 
 # Rain World screen
 Current slugcat

@@ -747,6 +747,182 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# src/game_ui/schedule1.rs
+
+# src/game_ui/dave.rs
+
+Game screen: gold, Bei, chef flames, research and trust points, every sushi ingredient, ore and material by name with a Max crafting materials button, and your staff's levels and skills. The save's encryption is removed and put back on save
+= Ekran gry: złoto, Bei, płomienie szefa kuchni, punkty badań i zaufania, każdy składnik sushi, ruda i materiał z nazwy z przyciskiem maksymalnych materiałów rzemieślniczych oraz poziomy i umiejętności personelu. Szyfrowanie zapisu jest usuwane i przywracane przy zapisie
+
+Ingredients ({0})
+= Składniki ({0})
+
+Ingredient
+= Składnik
+
+Branch
+= Filia
+
+Materials ({0})
+= Materiały ({0})
+
+Add a material
+= Dodaj materiał
+
+Pick one
+= Wybierz
+
+Serving
+= Obsługa
+
+Procurement
+= Zaopatrzenie
+
+Appeal
+= Urok
+
+e.g. tuna
+= np. tuna
+
+e.g. ore
+= np. ore
+
+Raises every ore, salvage and fish part you already have to 9,999, the most the game keeps. Boss parts are left alone.
+= Podnosi każdą posiadaną rudę, złom i część ryby do 9999, maksimum gry. Części bossów pozostają bez zmian.
+
+Every material you have is at its most already.
+= Każdy posiadany materiał jest już na maksimum.
+
+# src/game_ui/crosscode.rs
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). The auto save is the one the game continues from. Close the game first.
+= cc.save z %LOCALAPPDATA%\CrossCode (szyfrowanie każdego slotu jest zdejmowane i zakładane ponownie za ciebie; sloty, których nie zmieniasz, zachowują swoje bajty). Gra kontynuuje od autozapisu. Najpierw zamknij grę.
+
+Game screen: for the auto save and every save slot, credits, level, experience, the count of every food, trade item and piece of gear by name, and what Lea wears; skill points of the auto save. Key items are left alone, and slots you don't change keep their bytes
+= Ekran gry: dla autozapisu i każdego slotu kredyty, poziom, doświadczenie, liczba każdego jedzenia, przedmiotu wymiennego i elementu wyposażenia z nazwy oraz to, co nosi Lea; punkty umiejętności autozapisu. Przedmioty kluczowe pozostają nietknięte, a sloty, których nie zmieniasz, zachowują swoje bajty
+
+Save slot
+= Slot zapisu
+
+Only what you have
+= Tylko to, co masz
+
+Trade items
+= Przedmioty wymienne
+
+Add-on items
+= Przedmioty z dodatku
+
+Nothing
+= Nic
+
+e.g. sandwich
+= np. sandwich
+
+e.g. leaf
+= np. leaf
+
+e.g. visor
+= np. visor
+
+e.g. skates
+= np. skates
+
+Raises every trade item you already have to 99, in the save slot picked below.
+= Podnosi do 99 każdy posiadany przedmiot wymienny w slocie wybranym poniżej.
+
+Every trade item you have is at 99 already.
+= Każdy posiadany przedmiot wymienny ma już 99.
+
+# src/game_ui/schedule1.rs
+
+Packaging
+= Opakowanie
+
+Storage racks
+= Regały magazynowe
+
+Not packaged
+= Bez opakowania
+
+Relationship
+= Relacja
+
+Property
+= Nieruchomość
+
+Product
+= Produkt
+
+Asking price
+= Cena sprzedaży
+
+Listed for sale
+= W sprzedaży
+
+Max relationships
+= Maks. relacje
+
+People ({0})
+= Ludzie ({0})
+
+Products ({0})
+= Produkty ({0})
+
+e.g. beth
+= np. beth
+
+Every stack is full already.
+= Wszystkie stosy są już pełne.
+
+Fill every stack
+= Napełnij wszystkie stosy
+
+Raises every stack you already have to the most that fits one slot.
+= Podnosi każdy posiadany stos do największej liczby mieszczącej się w jednym miejscu.
+
+Raises the ingredients, supplies and packaging you already have to a full stack.
+= Podnosi posiadane składniki, zapasy i opakowania do pełnego stosu.
+
+Pick an item to fill an empty slot. The last slot holds the cash you carry.
+= Wybierz przedmiot, aby zapełnić puste miejsce. Ostatnie miejsce zawiera noszoną gotówkę.
+
+Sets the relationship with everyone you have unlocked to 5, the highest.
+= Ustawia relację ze wszystkimi odblokowanymi osobami na 5, czyli najwyższą.
+
+Everyone you have unlocked likes you as much as they can.
+= Wszystkie odblokowane osoby lubią cię już najbardziej, jak mogą.
+
+Relationships go from 0 to 5. Only customers can be unlocked here; suppliers and dealers come with the story.
+= Relacje mają wartość od 0 do 5. Tutaj można odblokować tylko klientów; dostawcy i dilerzy pojawiają się wraz z fabułą.
+
+Prices go from $1 to $999. Buyers still turn down a price they find too high.
+= Ceny wynoszą od 1 $ do 999 $. Kupujący nadal odrzucą cenę, którą uznają za zbyt wysoką.
+
+Money.json. The cash you carry is in Inventory.json, in the player's own folder.
+= Money.json. Noszona gotówka jest w pliku Inventory.json, w folderze gracza.
+
+One property or business, with the storage racks standing in it
+= Jedna nieruchomość lub firma wraz ze stojącymi w niej regałami
+
+Inventory.json
+= Inventory.json
+
+WorldStorageEntities.json
+= WorldStorageEntities.json
+
+NPCs.json
+= NPCs.json
+
+Products.json
+= Products.json
+
+Game screens for the save's own files: the cash and items you carry, storage racks, bank balance, rank, product prices, relationships, dealers' cash, time of day and the organisation's name
+= Ekrany gry dla własnych plików zapisu: noszona gotówka i przedmioty, regały magazynowe, saldo bankowe, ranga, ceny produktów, relacje, gotówka dilerów, pora dnia i nazwa organizacji
+
+Money.json, Rank.json, Inventory.json, Products.json, NPCs.json, … (open one file at a time)
+= Money.json, Rank.json, Inventory.json, Products.json, NPCs.json, … (otwieraj po jednym pliku naraz)
+
 # src/games.rs
 
 Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count, unlocked shells, weapons and seals, and weapon and tarstone levels
@@ -12686,9 +12862,6 @@ Money spent
 
 Money ÷ 10
 = Pieniądze ÷ 10
-
-Money.json. Cash you carry is in the player's own files.
-= Money.json. Gotówka, którą nosisz przy sobie, jest w plikach samego gracza.
 
 Monster Arena
 = Arena potworów
@@ -31715,9 +31888,6 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack, and every learned skill. Western and Japanese save slots; checked on public saves
 = Ekran gry: sztuki złota, poziom, doświadczenie, HP, SP i atrybuty każdej postaci, poziomy magii i broni, wyposażenie, przedmioty w każdym plecaku i każda poznana umiejętność. Zachodnie i japońskie sloty zapisu; sprawdzono na publicznych zapisach
 
-Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves
-= Ekran gry: złoto, Bei, płomienie szefa kuchni, punkty badań i zaufania oraz zapas każdego składnika sushi. Szyfrowanie XOR zapisu jest usuwane i przywracane przy zapisie. Sprawdzono na publicznych zapisach
-
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic).
 = Ekran gry: złoto, doświadczenie, wartości zdolności, punkty życia, charakter, umiejętności i rozmiary stosów przedmiotów gracza (plik .sav modułu, z aktualizowanym player.bic) lub postaci z vaultu (.bic).
 
@@ -32232,9 +32402,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again. Checked on public saves
 = Ekran gry: zeni, każda postać i forma do odblokowania oraz liczba każdego Z-itemu i Smoczej Kuli (Budokai Tenkaichi 2 i Sparking! NEO); flagi zdobycia i suma kontrolna zapisu są zapisywane ponownie. Sprawdzono na publicznych zapisach
 
-Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console). Checked on a public sample save
-= Ekrany gry dla własnych plików zapisu: Money.json (saldo bankowe, wartość netto, zarobki w całym okresie), Rank.json (ranga, poziom, XP), Time.json (dni, pora dnia) i Game.json (nazwa organizacji, ziarno, konsola). Sprawdzono na publicznym przykładowym zapisie
-
 GameSaveData<n>.sav (0 is the autosave)
 = GameSaveData<n>.sav (0 to zapis automatyczny)
 
@@ -32276,9 +32443,6 @@ LIGLOB.DAT (and the other .DAT files)
 
 Meta.sav (with SaveState.sav beside it)
 = Meta.sav (z SaveState.sav obok)
-
-Money.json, Rank.json, Time.json, Game.json (open one file at a time)
-= Money.json, Rank.json, Time.json, Game.json (otwieraj po jednym pliku naraz)
 
 N001_Neighborhood.package (one per neighbourhood)
 = N001_Neighborhood.package (po jednym na dzielnicę)
@@ -36661,12 +36825,6 @@ Neutral
 
 Wave
 = Fala
-
-Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves
-= Ekran gry: kredyty, poziom, doświadczenie i punkty umiejętności autozapisu oraz kredyty, poziom i doświadczenie każdego slotu. Szyfrowanie hasłem każdego slotu jest zdejmowane i zakładane ponownie przy zapisie; niezmienione sloty zachowują swoje bajty. Sprawdzono na publicznych zapisach
-
-cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
-= cc.save z %LOCALAPPDATA%\CrossCode (szyfrowanie każdego slotu jest zdejmowane i zakładane ponownie za ciebie; sloty, których nie zmieniasz, zachowują swoje bajty). Kredyty, poziom, doświadczenie i punkty umiejętności autozapisu, od którego gra kontynuuje, oraz kredyty, poziom i doświadczenie każdego slotu. Najpierw zamknij grę.
 
 # Rain World screen
 Current slugcat

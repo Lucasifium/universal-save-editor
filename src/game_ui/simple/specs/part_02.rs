@@ -18,13 +18,7 @@ pub(super) const DAVE: Spec = Spec {
             ("Deepest dive (m)", "/PlayerInfo/m_BestReachDepth"), ("Dives", "/GameInfo/totalDivingCount"),
         ],
     }],
-    lists: &[List {
-        title: "Ingredients",
-        path: "/Ingredients",
-        shape: Shape::Records { qty_key: "count" },
-        names: &[],
-        max: None,
-    }],
+    lists: &[],
     tables: &[],
 };
 

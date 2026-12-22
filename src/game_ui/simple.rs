@@ -14,7 +14,10 @@ mod choices;
 mod classic_specs;
 pub mod cuphead_ids;
 pub mod gungeon_flags;
+pub mod crosscode_ids;
+pub mod dave_ids;
 pub mod mortal_shell_2_ids;
+pub mod schedule1_ids;
 pub mod team_cherry_ids;
 pub mod families;
 mod defs;
@@ -1036,6 +1039,15 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.name == "Enter the Gungeon" {
         super::gungeon::show(ui, cx);
+    }
+    if s.name.starts_with("Schedule I: ") {
+        super::schedule1::show(ui, cx, s);
+    }
+    if s.name == "CrossCode" {
+        super::crosscode::show(ui, cx);
+    }
+    if s.name == "Dave the Diver" {
+        super::dave::show(ui, cx);
     }
     if s.name == "Mortal Shell II" {
         super::mortal_shell_2::show(ui, cx);

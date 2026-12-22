@@ -747,6 +747,182 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/game_ui/schedule1.rs
+
+# src/game_ui/dave.rs
+
+Game screen: gold, Bei, chef flames, research and trust points, every sushi ingredient, ore and material by name with a Max crafting materials button, and your staff's levels and skills. The save's encryption is removed and put back on save
+= Экран игры: золото, Bei, огоньки шефа, очки исследований и доверия, все ингредиенты для суши, руды и материалы по названиям с кнопкой максимума материалов для создания, а также уровни и навыки персонала. Шифрование сохранения снимается и возвращается при сохранении
+
+Ingredients ({0})
+= Ингредиенты ({0})
+
+Ingredient
+= Ингредиент
+
+Branch
+= Филиал
+
+Materials ({0})
+= Материалы ({0})
+
+Add a material
+= Добавить материал
+
+Pick one
+= Выбрать
+
+Serving
+= Обслуживание
+
+Procurement
+= Снабжение
+
+Appeal
+= Обаяние
+
+e.g. tuna
+= напр. tuna
+
+e.g. ore
+= напр. ore
+
+Raises every ore, salvage and fish part you already have to 9,999, the most the game keeps. Boss parts are left alone.
+= Доводит каждую имеющуюся руду, находку и часть рыбы до 9999, предела игры. Части боссов не трогаются.
+
+Every material you have is at its most already.
+= Все имеющиеся материалы уже на максимуме.
+
+# src/game_ui/crosscode.rs
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). The auto save is the one the game continues from. Close the game first.
+= cc.save из %LOCALAPPDATA%\CrossCode (шифрование каждого слота снимается и накладывается снова за вас; слоты, которые вы не меняете, сохраняют свои байты). Игра продолжается с автосохранения. Сначала закройте игру.
+
+Game screen: for the auto save and every save slot, credits, level, experience, the count of every food, trade item and piece of gear by name, and what Lea wears; skill points of the auto save. Key items are left alone, and slots you don't change keep their bytes
+= Экран игры: для автосохранения и каждого слота кредиты, уровень, опыт, количество любой еды, предметов обмена и снаряжения по названиям и то, что надето на Лее; очки навыков автосохранения. Ключевые предметы не трогаются, а слоты, которые вы не меняете, сохраняют свои байты
+
+Save slot
+= Слот сохранения
+
+Only what you have
+= Только то, что есть
+
+Trade items
+= Предметы обмена
+
+Add-on items
+= Предметы дополнения
+
+Nothing
+= Ничего
+
+e.g. sandwich
+= напр. sandwich
+
+e.g. leaf
+= напр. leaf
+
+e.g. visor
+= напр. visor
+
+e.g. skates
+= напр. skates
+
+Raises every trade item you already have to 99, in the save slot picked below.
+= Доводит до 99 каждый имеющийся предмет обмена в слоте, выбранном ниже.
+
+Every trade item you have is at 99 already.
+= Все имеющиеся предметы обмена уже на 99.
+
+# src/game_ui/schedule1.rs
+
+Packaging
+= Упаковка
+
+Storage racks
+= Стеллажи
+
+Not packaged
+= Без упаковки
+
+Relationship
+= Отношения
+
+Property
+= Недвижимость
+
+Product
+= Товар
+
+Asking price
+= Цена продажи
+
+Listed for sale
+= В продаже
+
+Max relationships
+= Макс. отношения
+
+People ({0})
+= Люди ({0})
+
+Products ({0})
+= Товары ({0})
+
+e.g. beth
+= напр. beth
+
+Every stack is full already.
+= Все стопки уже полные.
+
+Fill every stack
+= Заполнить все стопки
+
+Raises every stack you already have to the most that fits one slot.
+= Доводит каждую имеющуюся стопку до предела одной ячейки.
+
+Raises the ingredients, supplies and packaging you already have to a full stack.
+= Доводит имеющиеся ингредиенты, расходники и упаковку до полной стопки.
+
+Pick an item to fill an empty slot. The last slot holds the cash you carry.
+= Выберите предмет, чтобы заполнить пустую ячейку. В последней ячейке лежат наличные.
+
+Sets the relationship with everyone you have unlocked to 5, the highest.
+= Ставит отношения со всеми открытыми людьми на 5, это максимум.
+
+Everyone you have unlocked likes you as much as they can.
+= Со всеми открытыми людьми отношения уже максимальные.
+
+Relationships go from 0 to 5. Only customers can be unlocked here; suppliers and dealers come with the story.
+= Отношения идут от 0 до 5. Здесь можно открыть только покупателей; поставщики и дилеры появляются по сюжету.
+
+Prices go from $1 to $999. Buyers still turn down a price they find too high.
+= Цены от 1 до 999 $. Покупатели всё равно откажутся от слишком высокой цены.
+
+Money.json. The cash you carry is in Inventory.json, in the player's own folder.
+= Money.json. Наличные лежат в файле Inventory.json в папке игрока.
+
+One property or business, with the storage racks standing in it
+= Одна недвижимость или бизнес и стоящие там стеллажи
+
+Inventory.json
+= Inventory.json
+
+WorldStorageEntities.json
+= WorldStorageEntities.json
+
+NPCs.json
+= NPCs.json
+
+Products.json
+= Products.json
+
+Game screens for the save's own files: the cash and items you carry, storage racks, bank balance, rank, product prices, relationships, dealers' cash, time of day and the organisation's name
+= Экраны игры для собственных файлов сохранения: наличные и предметы при себе, стеллажи, баланс в банке, ранг, цены товаров, отношения, наличные дилеров, время суток и название организации
+
+Money.json, Rank.json, Inventory.json, Products.json, NPCs.json, … (open one file at a time)
+= Money.json, Rank.json, Inventory.json, Products.json, NPCs.json, … (открывайте по одному файлу)
+
 # src/games.rs
 
 Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count, unlocked shells, weapons and seals, and weapon and tarstone levels
@@ -12686,9 +12862,6 @@ Money spent
 
 Money ÷ 10
 = Деньги ÷ 10
-
-Money.json. Cash you carry is in the player's own files.
-= Money.json. Наличные при себе хранятся в собственных файлах игрока.
 
 Monster Arena
 = Монстр-арена
@@ -31715,9 +31888,6 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack, and every learned skill. Western and Japanese save slots; checked on public saves
 = Экран игры: золотые монеты, а также уровень, опыт, HP, SP и атрибуты каждого персонажа, уровни магии и оружия, снаряжение, предметы в каждом мешке и каждый изученный навык. Слоты сохранений западной и японской версий; проверено на публичных сохранениях
 
-Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves
-= Экран игры: золото, Bei, огоньки шефа, очки исследований и доверия, а также запас каждого ингредиента для суши. Шифрование XOR сохранения снимается и возвращается при сохранении. Проверено на публичных сохранениях
-
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic).
 = Экран игры: золото, опыт, значения способностей, очки здоровья, мировоззрение, навыки и размеры стопок предметов игрока (.sav модуля с синхронизацией player.bic) или персонажа из хранилища (.bic).
 
@@ -32232,9 +32402,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again. Checked on public saves
 = Экран игры: дзени, каждый доступный для разблокировки персонаж и форма, а также количество каждого Z-предмета и Dragon Ball (Budokai Tenkaichi 2 и Sparking! NEO); флаги полученного и контрольная сумма сохранения записываются заново. Проверено на публичных сохранениях
 
-Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console). Checked on a public sample save
-= Экраны игры для собственных файлов сохранения: Money.json (баланс в банке, чистая стоимость, доход за всё время), Rank.json (ранг, уровень, XP), Time.json (дни, время суток) и Game.json (название организации, seed, консоль). Проверено на публичном образце сохранения
-
 GameSaveData<n>.sav (0 is the autosave)
 = GameSaveData<n>.sav (0 — автосохранение)
 
@@ -32276,9 +32443,6 @@ LIGLOB.DAT (and the other .DAT files)
 
 Meta.sav (with SaveState.sav beside it)
 = Meta.sav (рядом с ним SaveState.sav)
-
-Money.json, Rank.json, Time.json, Game.json (open one file at a time)
-= Money.json, Rank.json, Time.json, Game.json (открывайте по одному файлу)
 
 N001_Neighborhood.package (one per neighbourhood)
 = N001_Neighborhood.package (по одному на район)
@@ -36658,12 +36822,6 @@ Neutral
 
 Wave
 = Волна
-
-Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves
-= Экран игры: кредиты, уровень, опыт и очки навыков автосохранения, а также кредиты, уровень и опыт каждого слота. Шифрование каждого слота по парольной фразе снимается и накладывается снова при сохранении; неизменённые слоты сохраняют свои байты. Проверено на публичных сохранениях
-
-cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
-= cc.save из %LOCALAPPDATA%\CrossCode (шифрование каждого слота снимается и накладывается снова за вас; слоты, которые вы не меняете, сохраняют свои байты). Кредиты, уровень, опыт и очки навыков автосохранения, с которого продолжается игра, а также кредиты, уровень и опыт каждого слота. Сначала закройте игру.
 
 # Rain World screen
 Current slugcat
