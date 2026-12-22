@@ -143,7 +143,7 @@ fn number(ui: &mut Ui, cx: &mut GameCtx, label: &str, at: &str, most: i64) {
 
 /// A grid of `names` with a tick per column.
 fn ticks(ui: &mut Ui, id: &str, heads: &[&str], names: &[(i64, String)], mut row: impl FnMut(&mut Ui, i64, &str)) {
-    egui::Grid::new(id).num_columns(heads.len()).striped(true).spacing([18.0, 4.0]).show(ui, |ui| {
+    super::fit_grid(ui, id, heads.len(), [18.0, 4.0]).striped(true).show(ui, |ui| {
         for h in heads {
             ui.strong(*h); // i18n-ok: translated by the caller
         }
@@ -204,7 +204,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         let names: Vec<(i64, String)> = GUNS.iter().map(|g| (g.0, g.1.to_string())).collect();
         columns(ui, 420.0, 2, |ui, i| {
             if i == 0 {
-                egui::Grid::new("hld_held").num_columns(2).striped(true).spacing([14.0, 5.0]).show(ui, |ui| {
+                super::row_grid(ui, "hld_held", [14.0, 5.0], 200.0).striped(true).show(ui, |ui| {
                     worn(ui, cx, tr("First gun"), "/eq00", "/sc", &ids, gun);
                     worn(ui, cx, tr("Second gun"), "/eq01", "/sc", &ids, gun);
                 });
@@ -222,7 +222,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         let names: Vec<(i64, String)> = (1..OUTFITS).map(|i| (i, outfit(i))).collect();
         columns(ui, 420.0, 2, |ui, i| {
             if i == 0 {
-                egui::Grid::new("hld_worn").num_columns(2).striped(true).spacing([14.0, 5.0]).show(ui, |ui| {
+                super::row_grid(ui, "hld_worn", [14.0, 5.0], 200.0).striped(true).show(ui, |ui| {
                     worn(ui, cx, tr("Cloak"), "/cape", "/cCapes", &ids, outfit);
                     worn(ui, cx, tr("Sword"), "/sword", "/cSwords", &ids, outfit);
                     worn(ui, cx, tr("Companion"), "/compShell", "/cShells", &ids, outfit);
