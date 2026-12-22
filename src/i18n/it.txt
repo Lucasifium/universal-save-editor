@@ -54710,6 +54710,192 @@ Chaingun rounds
 Shurikens
 = Shuriken
 
+Air jump
+= Salto in aria
+
+Bond
+= Legame
+
+Campus
+= Campus
+
+Can jump attack
+= Può attaccare saltando
+
+Can spin attack
+= Può fare l'attacco rotante
+
+Can throw the sword
+= Può lanciare la spada
+
+Cannon slag
+= Scorie da cannone
+
+Chainsaw Blaster rounds
+= Colpi del blaster motosega
+
+Christopher's items
+= Oggetti di Christopher
+
+Crow skulls spent
+= Teschi di corvo spesi
+
+Dark armor
+= Armatura oscura
+
+Dashes in the air
+= Scatti in aria
+
+Heals left
+= Cure rimaste
+
+Jumps in the air
+= Salti in aria
+
+Kudosh
+= Kudosh
+
+Lances
+= Lance
+
+Left to pay
+= Da pagare
+
+Levels unlocked
+= Livelli sbloccati
+
+Life restored by a heal
+= Vita data da ogni cura
+
+Light bulbs
+= Lampadine
+
+Loaded rounds
+= Colpi caricati
+
+Loans
+= Prestiti
+
+Lollipops
+= Lecca-lecca
+
+Megabeam
+= Megaraggio
+
+Most heals
+= Cure massime
+
+Most life
+= Vita massima
+
+Nick tickets
+= Biglietti di Nick
+
+People on campus
+= Persone nel campus
+
+Platinum medals
+= Medaglie di platino
+
+Ranking mode
+= Modalità classifica
+
+Recompile
+= Ricompila
+
+Respawn
+= Rinascita
+
+Retcher cysts
+= Cisti di rigurgitatore
+
+Roberto's items
+= Oggetti di Roberto
+
+Roberto's storage box
+= Baule di Roberto
+
+Slow time
+= Rallenta il tempo
+
+Spin attack level
+= Livello dell'attacco rotante
+
+Spitter fangs
+= Zanne di sputatore
+
+Story mode
+= Modalità storia
+
+Sword throw level
+= Livello del lancio della spada
+
+Weapons unlocked
+= Armi sbloccate
+
+Zombie medals
+= Medaglie zombie
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Money, loans, and every staff member's rank, experience, salary, energy and happiness. Close the game first.
+= <number>.sav da %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Denaro, prestiti, e grado, esperienza, stipendio, energia e felicità di ogni dipendente. Chiudi prima il gioco.
+
+Game screen: money, loans, and every staff member's rank, experience, salary, energy and happiness
+= Schermata del gioco: denaro, prestiti, e grado, esperienza, stipendio, energia e felicità di ogni dipendente
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Money, loans, salaries, and the energy and happiness of everyone on campus. Close the game first.
+= <number>.sav da %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Denaro, prestiti, stipendi, ed energia e felicità di tutti nel campus. Chiudi prima il gioco.
+
+Game screen: money, loans, salaries, and the energy and happiness of everyone on campus
+= Schermata del gioco: denaro, prestiti, stipendi, ed energia e felicità di tutti nel campus
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. The Kudosh you spend on new items. Close the game first.
+= career.csav da %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. I Kudosh da spendere in nuovi oggetti. Chiudi prima il gioco.
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. The Kudosh you spend on new items. Close the game first.
+= career.csav da %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. I Kudosh da spendere in nuovi oggetti. Chiudi prima il gioco.
+
+<map>.sav from <Steam>\steamapps\common\WRATH\kp1\data\profiles. Health, armor and the ammunition of every weapon. Close the game first.
+= <map>.sav da <Steam>\steamapps\common\WRATH\kp1\data\profiles. Salute, armatura e munizioni di ogni arma. Chiudi prima il gioco.
+
+Game screen: health, armor and the ammunition of every weapon
+= Schermata del gioco: salute, armatura e munizioni di ogni arma
+
+Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, abilities, weapons, and jumps and dashes in the air. Close the game first.
+= Recompile.sav da %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bit, abilità, armi, e salti e scatti in aria. Chiudi prima il gioco.
+
+Game screen: bits, abilities, weapons, and jumps and dashes in the air
+= Schermata del gioco: bit, abilità, armi, e salti e scatti in aria
+
+slot1.sav from %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Money, life, stamina and heals. Close the game first.
+= slot1.sav da %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Denaro, vita, resistenza e cure. Chiudi prima il gioco.
+
+Game screen: money, life, stamina and heals
+= Schermata del gioco: denaro, vita, resistenza e cure
+
+PlayerSlot<n>.sav from %LOCALAPPDATA%\Storybook\Saved\SaveGames. Light bulbs, moves and sword upgrades. Close the game first.
+= PlayerSlot<n>.sav da %LOCALAPPDATA%\Storybook\Saved\SaveGames. Lampadine, mosse e potenziamenti della spada. Chiudi prima il gioco.
+
+Game screen: light bulbs, moves and sword upgrades
+= Schermata del gioco: lampadine, mosse e potenziamenti della spada
+
+lollipop.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode. Close the game first.
+= lollipop.sav da %LOCALAPPDATA%\<game>\Saved\SaveGames. Medaglie, salute, lecca-lecca, colpi del blaster motosega e biglietti di Nick, nelle modalità storia e classifica. Chiudi prima il gioco.
+
+Game screen: medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode
+= Schermata del gioco: medaglie, salute, lecca-lecca, colpi del blaster motosega e biglietti di Nick, nelle modalità storia e classifica
+
+GameSave.sav from %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. The crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked. Close the game first.
+= GameSave.sav da %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. I teschi di corvo spesi (abbassa il numero per spenderli di nuovo), e le armi e i livelli sbloccati. Chiudi prima il gioco.
+
+Game screen: the crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked
+= Schermata del gioco: i teschi di corvo spesi (abbassa il numero per spenderli di nuovo), e le armi e i livelli sbloccati
+
+FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box. Close the game first.
+= FobiaSave<n>.sav da %LOCALAPPDATA%\Fobia\Saved\SaveGames. Salute, punti potenziamento, colpi caricati e quantità di ogni oggetto che porti o tieni nel baule. Chiudi prima il gioco.
+
+Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
+= Schermata del gioco: salute, punti potenziamento, colpi caricati e quantità di ogni oggetto che porti o tieni nel baule
+
 MEOW Coupons
 = Buoni MEOW
 

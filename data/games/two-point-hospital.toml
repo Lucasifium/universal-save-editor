@@ -1,0 +1,25 @@
+name = "Two Point Hospital"
+tab = "Hospital"
+accent = [60, 170, 200]
+kind = "Two Point Hospital level"
+markers = ["/Balance", "/Staff"]
+subtitle = '''<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Money, loans, and every staff member's rank, experience, salary, energy and happiness. Close the game first.'''
+tiles = [["Money", "/Balance"]]
+
+[[sections]]
+title = "Hospital"
+rows = [
+    ["Money", "/Balance"],
+]
+
+[[tables]]
+title = "Loans"
+path = "/Loans"
+name = ["/Loan"]
+cols = [["Left to pay", "/Left to pay"]]
+
+[[tables]]
+title = "Staff"
+path = "/Staff"
+name = ["/Name"]
+cols = [["Rank", "/Rank"], ["Experience", "/XP"], ["Salary", "/Salary"], ["Energy", "/Energy"], ["Happiness", "/Happiness"]]

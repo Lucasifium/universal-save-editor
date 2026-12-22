@@ -54509,6 +54509,192 @@ Chaingun rounds
 Shurikens
 = 手里剑
 
+Air jump
+= 空中跳跃
+
+Bond
+= 连结
+
+Campus
+= 校园
+
+Can jump attack
+= 可跳跃攻击
+
+Can spin attack
+= 可旋转攻击
+
+Can throw the sword
+= 可投掷剑
+
+Cannon slag
+= 加农炮熔渣
+
+Chainsaw Blaster rounds
+= 电锯冲击炮弹药
+
+Christopher's items
+= 克里斯托弗的物品
+
+Crow skulls spent
+= 已花费的乌鸦头骨
+
+Dark armor
+= 黑暗护甲
+
+Dashes in the air
+= 空中冲刺次数
+
+Heals left
+= 剩余治疗次数
+
+Jumps in the air
+= 空中跳跃次数
+
+Kudosh
+= Kudosh
+
+Lances
+= 长矛
+
+Left to pay
+= 待还金额
+
+Levels unlocked
+= 已解锁关卡
+
+Life restored by a heal
+= 每次治疗恢复的生命
+
+Light bulbs
+= 灯泡
+
+Loaded rounds
+= 已装填弹药
+
+Loans
+= 贷款列表
+
+Lollipops
+= 棒棒糖
+
+Megabeam
+= 巨型光束
+
+Most heals
+= 治疗次数上限
+
+Most life
+= 生命上限
+
+Nick tickets
+= 尼克券
+
+People on campus
+= 校园里的人
+
+Platinum medals
+= 白金奖章
+
+Ranking mode
+= 排名模式
+
+Recompile
+= 重新编译
+
+Respawn
+= 重生
+
+Retcher cysts
+= 呕吐者囊肿
+
+Roberto's items
+= 罗伯托的物品
+
+Roberto's storage box
+= 罗伯托的储物箱
+
+Slow time
+= 减缓时间
+
+Spin attack level
+= 旋转攻击等级
+
+Spitter fangs
+= 喷吐者尖牙
+
+Story mode
+= 故事模式
+
+Sword throw level
+= 投剑等级
+
+Weapons unlocked
+= 已解锁武器
+
+Zombie medals
+= 僵尸奖章
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Money, loans, and every staff member's rank, experience, salary, energy and happiness. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud 中的 <number>.sav。金钱、贷款，以及每位员工的职级、经验、薪水、能量和幸福度。请先关闭游戏。
+
+Game screen: money, loans, and every staff member's rank, experience, salary, energy and happiness
+= 游戏界面：金钱、贷款，以及每位员工的职级、经验、薪水、能量和幸福度
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Money, loans, salaries, and the energy and happiness of everyone on campus. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud 中的 <number>.sav。金钱、贷款、薪水，以及校园里每个人的能量和幸福度。请先关闭游戏。
+
+Game screen: money, loans, salaries, and the energy and happiness of everyone on campus
+= 游戏界面：金钱、贷款、薪水，以及校园里每个人的能量和幸福度
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. The Kudosh you spend on new items. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud 中的 career.csav。用来购买新物品的 Kudosh。请先关闭游戏。
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. The Kudosh you spend on new items. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud 中的 career.csav。用来购买新物品的 Kudosh。请先关闭游戏。
+
+<map>.sav from <Steam>\steamapps\common\WRATH\kp1\data\profiles. Health, armor and the ammunition of every weapon. Close the game first.
+= <Steam>\steamapps\common\WRATH\kp1\data\profiles 中的 <map>.sav。生命值、护甲和每种武器的弹药。请先关闭游戏。
+
+Game screen: health, armor and the ammunition of every weapon
+= 游戏界面：生命值、护甲和每种武器的弹药
+
+Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, abilities, weapons, and jumps and dashes in the air. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Phigames\Recompile 中的 Recompile.sav。比特、能力、武器，以及空中跳跃和冲刺次数。请先关闭游戏。
+
+Game screen: bits, abilities, weapons, and jumps and dashes in the air
+= 游戏界面：比特、能力、武器，以及空中跳跃和冲刺次数
+
+slot1.sav from %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Money, life, stamina and heals. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates 中的 slot1.sav。金钱、生命、耐力和治疗次数。请先关闭游戏。
+
+Game screen: money, life, stamina and heals
+= 游戏界面：金钱、生命、耐力和治疗次数
+
+PlayerSlot<n>.sav from %LOCALAPPDATA%\Storybook\Saved\SaveGames. Light bulbs, moves and sword upgrades. Close the game first.
+= %LOCALAPPDATA%\Storybook\Saved\SaveGames 中的 PlayerSlot<n>.sav。灯泡、招式和剑的升级。请先关闭游戏。
+
+Game screen: light bulbs, moves and sword upgrades
+= 游戏界面：灯泡、招式和剑的升级
+
+lollipop.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode. Close the game first.
+= %LOCALAPPDATA%\<game>\Saved\SaveGames 中的 lollipop.sav。奖章、生命值、棒棒糖、电锯冲击炮弹药和尼克券，包括故事模式和排名模式。请先关闭游戏。
+
+Game screen: medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode
+= 游戏界面：奖章、生命值、棒棒糖、电锯冲击炮弹药和尼克券，包括故事模式和排名模式
+
+GameSave.sav from %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. The crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked. Close the game first.
+= %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames 中的 GameSave.sav。已花费的乌鸦头骨（调低即可再次花费），以及已解锁的武器和关卡。请先关闭游戏。
+
+Game screen: the crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked
+= 游戏界面：已花费的乌鸦头骨（调低即可再次花费），以及已解锁的武器和关卡
+
+FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box. Close the game first.
+= %LOCALAPPDATA%\Fobia\Saved\SaveGames 中的 FobiaSave<n>.sav。生命值、升级点数、已装填弹药，以及携带和储物箱中每种物品的数量。请先关闭游戏。
+
+Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
+= 游戏界面：生命值、升级点数、已装填弹药，以及携带和储物箱中每种物品的数量
+
 # Starfield
 A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.
 = Starfield 的 .sfs 存档：信用点、数字撬锁器，以及携带的资源、弹药、药品、食物和其他物品。可以添加资源、弹药、药品和食物。
