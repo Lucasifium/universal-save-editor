@@ -235,6 +235,9 @@
 - Notes on many game screens, warnings about risky values and the reasons a value is read-only now follow your language.
 - Fixed text that showed in the wrong language: folder hints and game screen descriptions in Japanese, and many location and event names in German, Spanish, French, Portuguese, Japanese and Chinese.
 - Super Mario Sunshine location names no longer show stray formatting codes.
+- Prison Architect: research marked as done saves again.
+- Dragon Quest Builders 2: mini medals show the right number in saves from the first version of the game.
+- Command line: `set` says when a value can't be edited.
 - More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
 - Final Fantasy XII The Zodiac Age: new game screen. Edit gil, levels, stats, jobs, licenses, gambits and gear, and set how many of every item and piece of loot you own.
 - Animal Crossing: New Horizons: new screens for Bells, Nook Miles, items, recipes, turnip prices, villagers and house loans.
