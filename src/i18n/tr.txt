@@ -2520,6 +2520,219 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Bir şeyi işaretleyip kaydet; artık Lunais'te olur. Yalnızca henüz sende olmayanlar listelenir; büyü veya yüzük için önce küresi gerekir. Eşyalar ve ekipman bir adetle başlar. Anahtar kartları ve hikâye eşyaları listede yoktur.
 
+# data/games/peglin.toml
+
+Classes unlocked
+= Açılan sınıflar
+
+Highest Cruciball beaten
+= Geçilen en yüksek Cruciball
+
+Custom runs
+= Özel oyunlar
+
+Custom runs won
+= Kazanılan özel oyunlar
+
+Pegs hit
+= Vurulan çiviler
+
+Most pegs hit in one turn
+= Bir turda vurulan en çok çivi
+
+Coins earned
+= Kazanılan paralar
+
+Shots taken
+= Yapılan atışlar
+
+Bombs thrown
+= Atılan bombalar
+
+Save_0.data from AppData\\LocalLow\\Red Nexus Games Inc\\Peglin. The classes you can play, the Cruciball level each has beaten, and the orbs and relics unlocked. Close the game first.
+= AppData\LocalLow\Red Nexus Games Inc\Peglin içindeki Save_0.data. Oynayabildiğin sınıflar, her birinin geçtiği Cruciball seviyesi ve açılan küreler ile kalıntılar. Önce oyunu kapat.
+
+# data/games/peglin.toml (names)
+
+Balladin
+= Balladin
+
+Peglin
+= Peglin
+
+Roundrel
+= Roundrel
+
+Spinventor
+= Spinventor
+
+Game screen: the classes you can play and the Cruciball level each has beaten, every orb and relic by name to unlock or lock, and the totals of all runs
+= Oyun ekranı: oynayabildiğin sınıflar ve her birinin geçtiği Cruciball seviyesi, açmak veya kilitlemek için adlarıyla tüm küreler ve kalıntılar ve tüm oyunların toplamları
+
+# data/games/gunfire-reborn.toml
+
+Soul Essence
+= Ruh Özü
+
+Talent level
+= Yetenek seviyesi
+
+Hero levels
+= Kahraman seviyeleri
+
+user_1.dat from Steam\\userdata\\<your id>\\1217060\\remote. Soul Essence and the level of each hero you have unlocked. Close the game first.
+= user_1.dat · Steam\userdata\<your id>\1217060\remote. Ruh Özü ve açtığınız her kahramanın seviyesi. Önce oyunu kapatın.
+
+# data/games/gunfire-reborn.toml
+
+Game screen: Soul Essence and the level of each hero you have unlocked
+= Oyun ekranı: Ruh Özü ve açtığınız her kahramanın seviyesi
+
+Ao Bai
+= Ao Bai
+
+Cang Jue
+= Cang Jue
+
+Crown Prince
+= Crown Prince
+
+Lei Luo
+= Lei Luo
+
+Li
+= Li
+
+Lyn
+= Lyn
+
+Momo
+= Momo
+
+Nona
+= Nona
+
+Qian Sui
+= Qian Sui
+
+Qing Yan
+= Qing Yan
+
+Tao
+= Tao
+
+Xing Zhe
+= Xing Zhe
+
+Yoyo
+= Yoyo
+
+Zi Xiao
+= Zi Xiao
+
+# src/game_ui/nuclear_throne.rs
+
+Unlock all mutants
+= Tüm mutantların kilidini aç
+
+Unlocks the 12 mutants and their B-skins.
+= 12 mutantın ve B görünümlerinin kilidini açar.
+
+Unlock all crowns
+= Tüm taçların kilidini aç
+
+Unlocks every crown for the 12 mutants.
+= 12 mutant için tüm taçların kilidini açar.
+
+Mutant
+= Mutant
+
+B-skin
+= B görünümü
+
+The columns after B-skin are the crowns, Crown of Death to Crown of Protection.
+= B görünümünden sonraki sütunlar taçlardır: Crown of Death'ten Crown of Protection'a kadar.
+
+# src/game_ui/wasteland2.rs
+
+<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Your rangers' levels, points, attributes, skills and the items they carry. Close the game first.
+= Save Games içindeki bir klasörde <kayıt adı>.xml (yanındaki .bin gerekmez). Korucularınızın seviyeleri, puanları, nitelikleri, becerileri ve eşyaları. Önce oyunu kapatın.
+
+<save name>.xml in a folder under Documents\\My Games\\Wasteland2\\Save Games, from the release before the Director's Cut. Your rangers' levels, points, attributes, skills and the items they carry. Close the game first.
+= Documents\My Games\Wasteland2\Save Games içindeki bir klasörde <kayıt adı>.xml; Director's Cut öncesi sürümden. Korucularınızın seviyeleri, puanları, nitelikleri, becerileri ve eşyaları. Önce oyunu kapatın.
+
+Game screen: each ranger's level, experience, health, points, attributes, skill levels and item counts, for the Director's Cut and the original release. Open <save name>.xml
+= Oyun ekranı: her korucunun seviyesi, deneyimi, sağlığı, puanları, nitelikleri, beceri seviyeleri ve eşya sayıları; Director's Cut ve ilk sürüm için. <kayıt adı>.xml dosyasını açın
+
+The skill points a level costs are written with it. Your unspent skill points stay as they are.
+= Bir seviyenin beceri puanı bedeli onunla birlikte yazılır. Harcanmamış puanlar değişmez.
+
+# src/game_ui/into_the_breach.rs
+
+Unlock all squads
+= Tüm mangaları aç
+
+Unlock all pilots
+= Tüm pilotları aç
+
+# src/game_ui/into_the_breach.rs
+
+Game screen: the squads and pilots you have and the totals the game keeps; in a run's save, the Power Grid, Reputation, Reactor Cores, difficulty, your pilots' levels and skills, and the weapons in storage
+= Oyun ekranı: sahip olduğunuz mangalar ve pilotlar ile oyunun tuttuğu toplamlar; süren oyunun kaydında Güç Şebekesi, itibar, Reaktör Çekirdekleri, zorluk, pilotların seviye ve becerileri ve depodaki silahlar
+
+profile.lua from Documents\\My Games\\Into the Breach\\profile_<name>. The squads and pilots you have, and the totals the game keeps. The run in progress is in saveData.lua next to it. Close the game first.
+= Documents\My Games\Into the Breach\profile_<ad> içindeki profile.lua. Sahip olduğunuz mangalar ve pilotlar ile oyunun tuttuğu toplamlar. Süren oyun yanındaki saveData.lua dosyasındadır. Önce oyunu kapatın.
+
+saveData.lua from Documents\\My Games\\Into the Breach\\profile_<name>, while a run is going. The Power Grid, Reputation, Reactor Cores, pilots and stored weapons. Close the game first.
+= Documents\My Games\Into the Breach\profile_<ad> içindeki saveData.lua (oyun sürerken). Güç Şebekesi, itibar, Reaktör Çekirdekleri, pilotlar ve depodaki silahlar. Önce oyunu kapatın.
+
+# src/game_ui/into_the_breach.rs
+
+Power Grid
+= Güç Şebekesi
+
+Reactor Cores to install
+= Takılacak Reaktör Çekirdekleri
+
+Pilots can be changed between battles. Finish the battle first.
+= Pilotlar savaşlar arasında değiştirilebilir. Önce savaşı bitirin.
+
++2 Mech HP
+= +2 Mech Canı
+
++1 Mech Move
+= +1 Mech Hareketi
+
++3 Grid DEF
+= +3 Şebeke Savunması
+
++1 Mech Reactor
+= +1 Mech Reaktörü
+
+Mech
+= Mech
+
+First skill
+= İlk beceri
+
+Second skill
+= İkinci beceri
+
+The first skill works from level 1 and the second from level 2. A skill shown as a number is one of the advanced ones and can only be replaced.
+= İlk beceri 1. seviyeden, ikincisi 2. seviyeden itibaren çalışır. Sayı olarak görünen beceri gelişmiş becerilerden biridir ve yalnızca değiştirilebilir.
+
+Weapons in storage can be given to a mech between battles.
+= Depodaki silahlar savaşlar arasında bir meche verilebilir.
+
+The pilots a new run can start with.
+= Yeni bir oyuna başlayabileceğiniz pilotlar.
+
+Pilots
+= Pilotlar
+
+Squads
+= Mangalar
+
 # src/game_ui/minecraft_dungeons.rs
 
 Gilded with
@@ -5038,11 +5251,11 @@ Single mission: weapons
 Single mission: cars
 = Tek görev: arabalar
 
-Game screen: experience, level and perk points
-= Oyun ekranı: deneyim, seviye ve avantaj puanları
+Game screen: experience, level, perk points and money
+= Oyun ekranı: deneyim, seviye, avantaj puanları ve para
 
-PlayerStateSave.sav from AppData\\Local\\HighMoon\\Saved\\SaveGames. Experience, level and perk points. Close the game first.
-= AppData\Local\HighMoon\Saved\SaveGames içindeki PlayerStateSave.sav. Deneyim, seviye ve avantaj puanları. Önce oyunu kapat.
+PlayerStateSave.sav from AppData\\Local\\HighMoon\\Saved\\SaveGames. Experience, level, perk points and money. Close the game first.
+= AppData\Local\HighMoon\Saved\SaveGames içindeki PlayerStateSave.sav. Deneyim, seviye, avantaj puanları ve para. Önce oyunu kapat.
 
 Game screen: coins and race totals
 = Oyun ekranı: para ve yarış toplamları
@@ -11453,9 +11666,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 
 <number>.save in the Ubisoft Connect savegames folder (games 625 and 632). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.
 = Ubisoft Connect kayıt klasöründeki <number>.save (oyunlar 625 ve 632). Kayıt çözülür, açılır ve blok denetimleriyle yeniden paketlenir; ait olduğu hesap korunur. Önce oyunu kapatın ve Ubisoft Connect'te bulut kayıtlarını kapatın, yoksa eski kayıt geri gelebilir.
-
-<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Character names are shown but not edited. Skills are in the Tree under each ranger's skillXps.
-= Save Games altındaki bir klasörde <save name>.xml (yanındaki .bin gerekmez). Karakter adları gösterilir ama düzenlenmez. Yetenekler, Ağaç'ta her korucunun skillXps'i altındadır.
 
 A
 = A
@@ -34885,9 +35095,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day
 = Oyun ekranı: her oyuncunun element kaynakları ve kalan manası, her kahramanın seviyesi, deneyimi ve beceri geliştirmeleri, kampanyanın puanı ve günü
 
-Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml
-= Oyun ekranı: her korucunun seviyesi, deneyimi, sağlığı, nitelik, yetenek ve özellik puanları, öldürmeleri ve yedi niteliği; yetenekler ve eşyalar Ağaç'ta. <kayıt adı>.xml dosyasını açın
-
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place
 = Oyun ekranı: her Mania Mode ve Encore Mode slotu (durum, karakter, bölge, canlar, skor, Chaos Emerald'lar, devam hakları, sonraki special stage), yerinde değiştirilir
 
@@ -36982,9 +37189,6 @@ Save_<n>.sav from AppData\\LocalLow\\TeamSoda\\Duckov\\Saves (the .bac files bes
 = AppData\LocalLow\TeamSoda\Duckov\Saves içinden Save_<n>.sav (yanındaki .bac dosyaları oyunun kendi yedekleridir). Paranız ve deneyiminiz ile gün. Eşyalar, depolar ve görevler Ağaç'ta kalır. Önce oyunu kapatın.
 
 # Into the Breach
-Game screen: which squads are unlocked and the totals the game keeps (games played, enemies killed, islands secured, pods, total score). The Lua profile is edited in place
-= Oyun ekranı: hangi mangaların açık olduğu ve oyunun tuttuğu toplamlar (oynanan oyunlar, öldürülen düşmanlar, güvence altına alınan adalar, kapsüller, toplam puan). Lua profili yerinde düzenlenir
-
 Island unlocked
 = Ada açıldı
 
@@ -36994,47 +37198,8 @@ Islands secured
 Pods collected
 = Toplanan kapsüller
 
-Squad 1
-= Manga 1
-
-Squad 10
-= Manga 10
-
-Squad 11
-= Manga 11
-
-Squad 2
-= Manga 2
-
-Squad 3
-= Manga 3
-
-Squad 4
-= Manga 4
-
-Squad 5
-= Manga 5
-
-Squad 6
-= Manga 6
-
-Squad 7
-= Manga 7
-
-Squad 8
-= Manga 8
-
-Squad 9
-= Manga 9
-
 Total score
 = Toplam puan
-
-Unlocked squads
-= Açılmış mangalar
-
-profile.lua from Documents\\My Games\\Into the Breach\\profile_<name> (one folder per profile). Which squads are unlocked, and the totals the game keeps (games played, enemies killed, islands secured, pods). Pilots, achievements and the run in progress stay in the Tree. Close the game first.
-= Documents\My Games\Into the Breach\profile_<name> içinden profile.lua (profil başına bir klasör). Hangi mangaların açık olduğu ve oyunun tuttuğu toplamlar (oynanan oyunlar, öldürülen düşmanlar, güvence altına alınan adalar, kapsüller). Pilotlar, başarımlar ve devam eden oyun Ağaç'ta kalır. Önce oyunu kapatın.
 
 # data/games, src/games.rs (tycoon games)
 A .career save from Saved Games\\Frontier Developments\\Jurassic World Evolution\\<id>\\Saves (the .sandbox saves hold no career money). The money the career keeps for each island, up to the 100,000,000 the game reaches. Everything else in the save is kept as it was, with the file's checksum written again. Close the game first.
@@ -39683,11 +39848,11 @@ Bricks destroyed
 = Yok edilen tuğlalar
 
 # Nuclear Throne screen
-Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing
-= Oyun ekranı: her mutantın koşuları, galibiyetleri, ölümleri ve öldürmeleri. Düz JSON; oyunun boşlukları olmadan geri yazılır; düzenlemeden önce Steam Cloud'u kapatın
+Game screen: unlock mutants, B-skins, crowns and hard mode, and each mutant's runs, wins, deaths and kills. Turn Steam Cloud off before editing
+= Oyun ekranı: mutantların, B görünümlerinin, taçların ve zor modun kilidini açma; ayrıca her mutantın koşuları, galibiyetleri, ölümleri ve öldürmeleri. Düzenlemeden önce Steam Cloud'u kapatın
 
-nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Unlocks and crowns stay in the Tree. Close the game first.
-= %LOCALAPPDATA%\nuclearthrone içinden nuclearthrone.sav (yanındaki yedek değil; oyun için Steam Cloud'u kapatın, yoksa eski kaydı geri getirebilir). Her mutantın koşuları, galibiyetleri, ölümleri ve öldürmeleri. Kilit açmalar ve taçlar Ağaç'ta kalır. Önce oyunu kapatın.
+nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Close the game first.
+= %LOCALAPPDATA%\nuclearthrone içinden nuclearthrone.sav (yanındaki yedek değil; oyun için Steam Cloud'u kapatın, yoksa eski kaydı geri getirebilir). Her mutantın koşuları, galibiyetleri, ölümleri ve öldürmeleri. Önce oyunu kapatın.
 
 Mutants
 = Mutantlar

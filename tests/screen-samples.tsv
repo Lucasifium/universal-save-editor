@@ -229,6 +229,7 @@ ICARUS (account)	none	no public save found; tested on made-up files
 InfiniteFusion	none	no public save found
 Infinity	sample	public saves from a save-sharing site (original Baldur's Gate GAME V1.1, Baldur's Gate II: Throne of Bhaal GAME V2.1 and Icewind Dale GAME V1.1; no Enhanced Edition save found)
 Inscryption	sample	public fixture from the Game-Saves repository
+Into the Breach: run	sample	public saveData.lua files from GitHub repositories
 Into the Breach	sample	public profile from savegameworld.com (pc-into-the-breach-savegame)
 Journey to the Savage Planet	sample	public fixture from the pygvas repository
 Jurassic World Evolution	sample	public careers from savegameworld.com (pc-jurassic-world-evolution-savegame variants)
@@ -326,6 +327,8 @@ P5r	sample	public fixture from the persona-5-royal-save repository
 P5s	sample	two public PC saves from a save-sharing site, seven save slots in all
 PAYDAY 2	sample	public save from savegameworld.com (pc-payday-2-savegame)
 PC Building Simulator	sample	public saves from savegameworld.com (pc-pc-building-simulator-savegame)
+Gunfire Reborn	sample	three public saves from a save-sharing site
+Peglin	sample	public demo saves of a save-viewer repository (GPL-3.0)
 Palworld	sample	public fixture from the pygvas repository
 PalworldWorld	sample	public fixtures from the palworld-save-tools repository
 Paper Mario	sample	public fixture from the game-tools-collection repository
@@ -531,7 +534,8 @@ Warriors All-Stars	sample	public 100% save from a save-sharing site
 Warriors Orochi	sample	public save from a save-sharing site
 Warriors Orochi 3 Ultimate Definitive Edition	sample	public 100% save from a save-sharing site
 Warriors Orochi 4	sample	public save from a save-sharing site
-Wasteland 2	sample	public Director's Cut save from a save-sharing site (the pre-Director's Cut layout of the original release is not read)
+Wasteland 2	sample	public Director's Cut save from a save-sharing site
+Wasteland 2 (original release)	sample	public save from a save-sharing site
 Wasteland3	sample	public fixture from the w3se repository
 Watch Dogs 2	sample	public practice/speedrun save pack
 WEBFISHING	sample	public save from a save-sharing site

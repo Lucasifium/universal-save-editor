@@ -560,6 +560,8 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Pathway", "roguelike"),
     ("PAYDAY 2", "shooter"),
     ("PC Building Simulator", "simulation"),
+    ("Gunfire Reborn", "roguelike"),
+    ("Peglin", "roguelike"),
     ("Persona 3 Portable", "rpg"),
     ("Persona 3 Reload", "rpg"),
     ("Persona 4 Golden", "rpg"),

@@ -1,0 +1,27 @@
+name = "Wasteland 2 (original release)"
+tab = "Rangers"
+accent = [196, 120, 48]
+kind = "XML"
+markers = ["/UserData/data/pcs/PcData", "/UserData/data/whichScene", "/UserData/data/trueNorth"]
+subtitle = "<save name>.xml in a folder under Documents\\My Games\\Wasteland2\\Save Games, from the release before the Director's Cut. Your rangers' levels, points, attributes, skills and the items they carry. Close the game first."
+
+[[tables]]
+title = "Rangers"
+path = "/UserData/data/pcs/PcData"
+name = ["/displayName"]
+cols = [
+    ["Level", "/level"],
+    ["XP", "/xp"],
+    ["Health", "/curHp"],
+    ["Attribute points", "/availableAttributePoints"],
+    ["Skill points", "/availableSkillPoints"],
+    ["Trait points", "/availableTraitPoints"],
+    ["Kills", "/noOfKills"],
+    ["Coordination", "/attributes2/KeyValuePairOfStringInt32/0/Value"],
+    ["Luck", "/attributes2/KeyValuePairOfStringInt32/1/Value"],
+    ["Awareness", "/attributes2/KeyValuePairOfStringInt32/2/Value"],
+    ["Strength", "/attributes2/KeyValuePairOfStringInt32/3/Value"],
+    ["Speed", "/attributes2/KeyValuePairOfStringInt32/4/Value"],
+    ["Intelligence", "/attributes2/KeyValuePairOfStringInt32/5/Value"],
+    ["Charisma", "/attributes2/KeyValuePairOfStringInt32/6/Value"],
+]

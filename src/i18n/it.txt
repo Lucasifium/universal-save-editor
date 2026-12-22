@@ -2520,6 +2520,219 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Spunta qualcosa e salva; da allora Lunais lo avrà. È elencato solo ciò che non hai ancora, e un incantesimo o un anello richiede prima la sua sfera. Oggetti ed equipaggiamento partono da uno. Tessere e oggetti della storia sono esclusi.
 
+# data/games/peglin.toml
+
+Classes unlocked
+= Classi sbloccate
+
+Highest Cruciball beaten
+= Cruciball più alto superato
+
+Custom runs
+= Partite personalizzate
+
+Custom runs won
+= Partite personalizzate vinte
+
+Pegs hit
+= Pioli colpiti
+
+Most pegs hit in one turn
+= Più pioli colpiti in un turno
+
+Coins earned
+= Monete guadagnate
+
+Shots taken
+= Tiri effettuati
+
+Bombs thrown
+= Bombe lanciate
+
+Save_0.data from AppData\\LocalLow\\Red Nexus Games Inc\\Peglin. The classes you can play, the Cruciball level each has beaten, and the orbs and relics unlocked. Close the game first.
+= Save_0.data da AppData\LocalLow\Red Nexus Games Inc\Peglin. Le classi giocabili, il livello di Cruciball superato da ognuna e le sfere e reliquie sbloccate. Chiudi prima il gioco.
+
+# data/games/peglin.toml (names)
+
+Balladin
+= Balladin
+
+Peglin
+= Peglin
+
+Roundrel
+= Roundrel
+
+Spinventor
+= Spinventor
+
+Game screen: the classes you can play and the Cruciball level each has beaten, every orb and relic by name to unlock or lock, and the totals of all runs
+= Schermata del gioco: le classi giocabili e il livello di Cruciball superato da ognuna, tutte le sfere e reliquie per nome da sbloccare o bloccare, e i totali di tutte le partite
+
+# data/games/gunfire-reborn.toml
+
+Soul Essence
+= Essenza d'anima
+
+Talent level
+= Livello talenti
+
+Hero levels
+= Livelli degli eroi
+
+user_1.dat from Steam\\userdata\\<your id>\\1217060\\remote. Soul Essence and the level of each hero you have unlocked. Close the game first.
+= user_1.dat · Steam\userdata\<your id>\1217060\remote. Essenza d'anima e il livello di ogni eroe sbloccato. Chiudi prima il gioco.
+
+# data/games/gunfire-reborn.toml
+
+Game screen: Soul Essence and the level of each hero you have unlocked
+= Schermata Gioco: essenza d'anima e il livello di ogni eroe sbloccato
+
+Ao Bai
+= Ao Bai
+
+Cang Jue
+= Cang Jue
+
+Crown Prince
+= Crown Prince
+
+Lei Luo
+= Lei Luo
+
+Li
+= Li
+
+Lyn
+= Lyn
+
+Momo
+= Momo
+
+Nona
+= Nona
+
+Qian Sui
+= Qian Sui
+
+Qing Yan
+= Qing Yan
+
+Tao
+= Tao
+
+Xing Zhe
+= Xing Zhe
+
+Yoyo
+= Yoyo
+
+Zi Xiao
+= Zi Xiao
+
+# src/game_ui/nuclear_throne.rs
+
+Unlock all mutants
+= Sblocca tutti i mutanti
+
+Unlocks the 12 mutants and their B-skins.
+= Sblocca i 12 mutanti e le loro B-skin.
+
+Unlock all crowns
+= Sblocca tutte le corone
+
+Unlocks every crown for the 12 mutants.
+= Sblocca ogni corona per i 12 mutanti.
+
+Mutant
+= Mutante
+
+B-skin
+= B-skin
+
+The columns after B-skin are the crowns, Crown of Death to Crown of Protection.
+= Le colonne dopo B-skin sono le corone, da Crown of Death a Crown of Protection.
+
+# src/game_ui/wasteland2.rs
+
+<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Your rangers' levels, points, attributes, skills and the items they carry. Close the game first.
+= <nome>.xml in una cartella di Save Games (il .bin accanto non serve). Livelli, punti, attributi, abilità e oggetti dei tuoi ranger. Chiudi prima il gioco.
+
+<save name>.xml in a folder under Documents\\My Games\\Wasteland2\\Save Games, from the release before the Director's Cut. Your rangers' levels, points, attributes, skills and the items they carry. Close the game first.
+= <nome>.xml in una cartella di Documents\My Games\Wasteland2\Save Games, della versione precedente alla Director's Cut. Livelli, punti, attributi, abilità e oggetti dei tuoi ranger. Chiudi prima il gioco.
+
+Game screen: each ranger's level, experience, health, points, attributes, skill levels and item counts, for the Director's Cut and the original release. Open <save name>.xml
+= Schermata di gioco: livello, esperienza, salute, punti, attributi, livelli delle abilità e quantità di oggetti di ogni ranger, per la Director's Cut e la versione originale. Apri <nome>.xml
+
+The skill points a level costs are written with it. Your unspent skill points stay as they are.
+= I punti abilità che costa un livello vengono scritti insieme. I punti non spesi restano come sono.
+
+# src/game_ui/into_the_breach.rs
+
+Unlock all squads
+= Sblocca tutte le squadre
+
+Unlock all pilots
+= Sblocca tutti i piloti
+
+# src/game_ui/into_the_breach.rs
+
+Game screen: the squads and pilots you have and the totals the game keeps; in a run's save, the Power Grid, Reputation, Reactor Cores, difficulty, your pilots' levels and skills, and the weapons in storage
+= Schermata di gioco: le squadre e i piloti che hai e i totali tenuti dal gioco; nella partita in corso, rete elettrica, reputazione, nuclei reattore, difficoltà, livelli e abilità dei piloti e armi in deposito
+
+profile.lua from Documents\\My Games\\Into the Breach\\profile_<name>. The squads and pilots you have, and the totals the game keeps. The run in progress is in saveData.lua next to it. Close the game first.
+= profile.lua da Documents\My Games\Into the Breach\profile_<nome>. Le squadre e i piloti che hai e i totali tenuti dal gioco. La partita in corso è in saveData.lua, nella stessa cartella. Chiudi prima il gioco.
+
+saveData.lua from Documents\\My Games\\Into the Breach\\profile_<name>, while a run is going. The Power Grid, Reputation, Reactor Cores, pilots and stored weapons. Close the game first.
+= saveData.lua da Documents\My Games\Into the Breach\profile_<nome>, mentre una partita è in corso. Rete elettrica, reputazione, nuclei reattore, piloti e armi in deposito. Chiudi prima il gioco.
+
+# src/game_ui/into_the_breach.rs
+
+Power Grid
+= Rete elettrica
+
+Reactor Cores to install
+= Nuclei reattore da installare
+
+Pilots can be changed between battles. Finish the battle first.
+= I piloti si possono modificare tra una battaglia e l'altra. Finisci prima la battaglia.
+
++2 Mech HP
+= +2 PV mech
+
++1 Mech Move
+= +1 movimento mech
+
++3 Grid DEF
+= +3 DIF rete
+
++1 Mech Reactor
+= +1 reattore mech
+
+Mech
+= Mech
+
+First skill
+= Prima abilità
+
+Second skill
+= Seconda abilità
+
+The first skill works from level 1 and the second from level 2. A skill shown as a number is one of the advanced ones and can only be replaced.
+= La prima abilità funziona dal livello 1 e la seconda dal livello 2. Un'abilità mostrata come numero è una di quelle avanzate e si può solo sostituire.
+
+Weapons in storage can be given to a mech between battles.
+= Le armi in deposito si possono dare a un mech tra una battaglia e l'altra.
+
+The pilots a new run can start with.
+= I piloti con cui può iniziare una nuova partita.
+
+Pilots
+= Piloti
+
+Squads
+= Squadre
+
 # src/game_ui/minecraft_dungeons.rs
 
 Gilded with
@@ -5038,11 +5251,11 @@ Single mission: weapons
 Single mission: cars
 = Missione singola: auto
 
-Game screen: experience, level and perk points
-= Schermata di gioco: esperienza, livello e punti vantaggio
+Game screen: experience, level, perk points and money
+= Schermata di gioco: esperienza, livello, punti vantaggio e denaro
 
-PlayerStateSave.sav from AppData\\Local\\HighMoon\\Saved\\SaveGames. Experience, level and perk points. Close the game first.
-= PlayerStateSave.sav da AppData\Local\HighMoon\Saved\SaveGames. Esperienza, livello e punti vantaggio. Chiudi prima il gioco.
+PlayerStateSave.sav from AppData\\Local\\HighMoon\\Saved\\SaveGames. Experience, level, perk points and money. Close the game first.
+= PlayerStateSave.sav da AppData\Local\HighMoon\Saved\SaveGames. Esperienza, livello, punti vantaggio e denaro. Chiudi prima il gioco.
 
 Game screen: coins and race totals
 = Schermata di gioco: monete e totali delle gare
@@ -11453,9 +11666,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 
 <number>.save in the Ubisoft Connect savegames folder (games 625 and 632). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.
 = <number>.save nella cartella dei salvataggi di Ubisoft Connect (giochi 625 e 632). Il salvataggio viene decodificato, decompresso e ricompresso con i suoi controlli di blocco; l'account a cui appartiene viene mantenuto. Chiudi prima il gioco e disattiva i salvataggi nel cloud in Ubisoft Connect, o il vecchio salvataggio potrebbe tornare.
-
-<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Character names are shown but not edited. Skills are in the Tree under each ranger's skillXps.
-= <save name>.xml in una cartella sotto Save Games (il .bin accanto non serve). I nomi dei personaggi sono mostrati ma non modificati. Le abilità sono nell'Albero sotto lo skillXps di ogni ranger.
 
 A
 = A
@@ -34885,9 +35095,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day
 = Schermata di gioco: risorse elementali e mana rimasto di ogni giocatore, livello, esperienza e miglioramenti di abilità di ogni eroe, punti e giorno della campagna
 
-Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml
-= Schermata del gioco: livello, esperienza, salute, punti attributo, abilità e tratto, uccisioni e i sette attributi di ogni ranger; abilità e oggetti sono nell'Albero. Apri <nome salvataggio>.xml
-
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place
 = Schermata del gioco: ogni slot di Mania Mode ed Encore Mode (stato, personaggio, zona, vite, punteggio, Chaos Emerald, continue, prossimo special stage), modificato sul posto
 
@@ -36985,9 +37192,6 @@ Save_<n>.sav from AppData\\LocalLow\\TeamSoda\\Duckov\\Saves (the .bac files bes
 = Save_<n>.sav da AppData\LocalLow\TeamSoda\Duckov\Saves (i file .bac accanto sono i backup del gioco stesso). Il tuo denaro ed esperienza e il giorno. Oggetti, depositi e missioni restano nell'Albero. Chiudi prima il gioco.
 
 # Into the Breach
-Game screen: which squads are unlocked and the totals the game keeps (games played, enemies killed, islands secured, pods, total score). The Lua profile is edited in place
-= Schermata Gioco: quali squadre sono sbloccate e i totali tenuti dal gioco (partite giocate, nemici uccisi, isole messe in sicurezza, capsule, punteggio totale). Il profilo Lua viene modificato sul posto
-
 Island unlocked
 = Isola sbloccata
 
@@ -36997,47 +37201,8 @@ Islands secured
 Pods collected
 = Capsule raccolte
 
-Squad 1
-= Squadra 1
-
-Squad 10
-= Squadra 10
-
-Squad 11
-= Squadra 11
-
-Squad 2
-= Squadra 2
-
-Squad 3
-= Squadra 3
-
-Squad 4
-= Squadra 4
-
-Squad 5
-= Squadra 5
-
-Squad 6
-= Squadra 6
-
-Squad 7
-= Squadra 7
-
-Squad 8
-= Squadra 8
-
-Squad 9
-= Squadra 9
-
 Total score
 = Punteggio totale
-
-Unlocked squads
-= Squadre sbloccate
-
-profile.lua from Documents\\My Games\\Into the Breach\\profile_<name> (one folder per profile). Which squads are unlocked, and the totals the game keeps (games played, enemies killed, islands secured, pods). Pilots, achievements and the run in progress stay in the Tree. Close the game first.
-= profile.lua da Documents\My Games\Into the Breach\profile_<name> (una cartella per profilo). Quali squadre sono sbloccate e i totali tenuti dal gioco (partite giocate, nemici uccisi, isole messe in sicurezza, capsule). Piloti, obiettivi e la partita in corso restano nell'Albero. Chiudi prima il gioco.
 
 # data/games, src/games.rs (tycoon games)
 A .career save from Saved Games\\Frontier Developments\\Jurassic World Evolution\\<id>\\Saves (the .sandbox saves hold no career money). The money the career keeps for each island, up to the 100,000,000 the game reaches. Everything else in the save is kept as it was, with the file's checksum written again. Close the game first.
@@ -39686,11 +39851,11 @@ Bricks destroyed
 = Mattoni distrutti
 
 # Nuclear Throne screen
-Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing
-= Schermata Gioco: partite, vittorie, morti e uccisioni di ogni mutante. JSON semplice, riscritto senza la spaziatura del gioco; disattiva Steam Cloud prima di modificare
+Game screen: unlock mutants, B-skins, crowns and hard mode, and each mutant's runs, wins, deaths and kills. Turn Steam Cloud off before editing
+= Schermata Gioco: sblocca mutanti, B-skin, corone e la modalità difficile, più le partite, vittorie, morti e uccisioni di ogni mutante. Disattiva Steam Cloud prima di modificare
 
-nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Unlocks and crowns stay in the Tree. Close the game first.
-= nuclearthrone.sav da %LOCALAPPDATA%\nuclearthrone (non il backup accanto; disattiva Steam Cloud per il gioco, altrimenti può ripristinare il vecchio salvataggio). Partite, vittorie, morti e uccisioni di ogni mutante. Sblocchi e corone restano nell'Albero. Chiudi prima il gioco.
+nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Close the game first.
+= nuclearthrone.sav da %LOCALAPPDATA%\nuclearthrone (non il backup accanto; disattiva Steam Cloud per il gioco, altrimenti può ripristinare il vecchio salvataggio). Partite, vittorie, morti e uccisioni di ogni mutante. Chiudi prima il gioco.
 
 Mutants
 = Mutanti
