@@ -1,4 +1,5 @@
 use super::super::{List, Max, Section, Shape, Spec, Table};
+use crate::i18n::tx;
 
 // ------------------------------------------------------------------ Cult of the Lamb
 
@@ -136,7 +137,7 @@ pub(super) const S1_MONEY: Spec = Spec {
     accent: S1_ACCENT,
     kind: None,
     markers: &["/OnlineBalance", "/Networth", "/LifetimeEarnings"],
-    subtitle: "Money.json. Cash you carry is in the player's own files.",
+    subtitle: "Money.json. The cash you carry is in Inventory.json, in the player's own folder.",
     tiles: &[("Bank balance", "/OnlineBalance"), ("Net worth", "/Networth")],
     sections: &[Section {
         title: "Money",
@@ -181,6 +182,72 @@ pub(super) const S1_GAME: Spec = Spec {
     subtitle: "Game.json",
     tiles: &[("Organisation", "/OrganisationName")],
     sections: &[Section { title: "Game", rows: &[("Organisation name", "/OrganisationName"), ("Seed", "/Seed"), ("Console enabled", "/Settings/ConsoleEnabled")] }],
+    lists: &[],
+    tables: &[],
+};
+
+pub(super) const S1_INVENTORY: Spec = Spec {
+    name: crate::game_ui::simple::schedule1_ids::INVENTORY,
+    tab: "Inventory",
+    accent: S1_ACCENT,
+    kind: None,
+    // Clothes lie in the same kind of file, without the cash slot.
+    markers: &["/Items/0/DataType", "/Items/0/Quantity", "/Items/8/CashBalance"],
+    subtitle: "Inventory.json",
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[],
+};
+
+pub(super) const S1_STORAGE: Spec = Spec {
+    name: crate::game_ui::simple::schedule1_ids::STORAGE,
+    tab: "Storage",
+    accent: S1_ACCENT,
+    kind: None,
+    markers: &["/Entities/0/Contents/Items"],
+    subtitle: "WorldStorageEntities.json",
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[],
+};
+
+pub(super) const S1_PROPERTY: Spec = Spec {
+    name: crate::game_ui::simple::schedule1_ids::PROPERTY,
+    tab: "Property",
+    accent: S1_ACCENT,
+    kind: None,
+    markers: &["/PropertyCode", "/IsOwned"],
+    subtitle: "One property or business, with the storage racks standing in it",
+    tiles: &[],
+    sections: &[Section { title: "Property", rows: &[("Owned", "/IsOwned")] }],
+    lists: &[],
+    tables: &[],
+};
+
+pub(super) const S1_PEOPLE: Spec = Spec {
+    name: crate::game_ui::simple::schedule1_ids::PEOPLE,
+    tab: "People",
+    accent: S1_ACCENT,
+    kind: None,
+    markers: &["/NPCs/0/AdditionalDatas"],
+    subtitle: "NPCs.json",
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[],
+};
+
+pub(super) const S1_PRODUCTS: Spec = Spec {
+    name: crate::game_ui::simple::schedule1_ids::PRODUCTS,
+    tab: "Products",
+    accent: S1_ACCENT,
+    kind: None,
+    markers: &["/DiscoveredProducts", "/ListedProducts", "/ProductPrices"],
+    subtitle: "Products.json",
+    tiles: &[],
+    sections: &[],
     lists: &[],
     tables: &[],
 };
@@ -1179,43 +1246,6 @@ pub(super) const RF4S: Spec = Spec {
     tables: &[],
 };
 
-// ------------------------------------------------------------------ Trails in the Sky 1st Chapter
-
-pub(super) const SKY1ST: Spec = Spec {
-    name: "Trails in the Sky 1st Chapter",
-    tab: "Bracers",
-    accent: (200, 150, 60),
-    kind: Some(crate::fmt::sky1st::KIND),
-    markers: &["/Party/Mira"],
-    subtitle: "",
-    tiles: &[("Mira", "/Party/Mira")],
-    sections: &[
-        Section {
-            title: "Characters 1 to 4",
-            rows: &[
-                ("1: experience", "/Characters/Character 1/Experience"), ("1: max HP", "/Characters/Character 1/Max HP"), ("1: max EP", "/Characters/Character 1/Max EP"),
-                ("2: experience", "/Characters/Character 2/Experience"), ("2: max HP", "/Characters/Character 2/Max HP"), ("2: max EP", "/Characters/Character 2/Max EP"),
-                ("3: experience", "/Characters/Character 3/Experience"), ("3: max HP", "/Characters/Character 3/Max HP"), ("3: max EP", "/Characters/Character 3/Max EP"),
-                ("4: experience", "/Characters/Character 4/Experience"), ("4: max HP", "/Characters/Character 4/Max HP"), ("4: max EP", "/Characters/Character 4/Max EP"),
-            ],
-        },
-    ],
-    lists: &[List {
-        title: "Sepith",
-        path: "/Sepith",
-        shape: Shape::Map,
-        names: &[],
-        max: Some(Max {
-            ids: &["Earth", "Water", "Fire", "Wind", "Time", "Space", "Mirage", "Mass"],
-            cap: crate::fmt::sky1st::SEPITH_CAP,
-            caps: &[],
-            estimate: false,
-            label: "", about: "Sets all eight sepith to 9,999, the most the game holds.",
-        }),
-    }],
-    tables: &[],
-};
-
 // ------------------------------------------------------------------ Kerbal Space Program
 
 pub(super) const KSP: Spec = Spec {
@@ -1276,7 +1306,7 @@ pub(super) const MCD: Spec = Spec {
     accent: (90, 170, 70),
     kind: None,
     markers: &["/currency", "/playerId", "/xp"],
-    subtitle: "A hero's save (Players\\Active\\*.dat), decrypted; items and enchantments are in the Tree",
+    subtitle: "A hero's save (Players\\Active\\*.dat). Level, emeralds, and everything you wear and carry by name with its rarity, power and enchantments, plus items to add. Close the game first.",
     tiles: &[("Experience", "/xp"), ("Total gear power", "/totalGearPower")],
     sections: &[],
     lists: &[List { title: "Currency", path: "/currency", shape: Shape::Array { id_key: "type", qty_keys: &["count"], empty: &[] }, names: &[("Emerald", "Emeralds"), ("Gold", "Gold"), ("EyeOfEnder", "Eyes of Ender")], max: None }],
@@ -1473,6 +1503,11 @@ pub(super) const SNOWRUNNER: Spec = Spec {
 
 // ------------------------------------------------------------------ Graveyard Keeper
 
+/// Stack sizes from the item pages of the Graveyard Keeper wiki, by the game's own item ids. Body
+/// parts, food, seeds, crops, church items and quest items are left out.
+const GK_MAX_IDS: &[&str] = &["ore_metal", "coal", "clay", "sand_river", "lifestone", "sulfur", "graphite", "nugget_silver", "nugget_gold", "ingot_metal", "ingot_steel", "ingot_silver", "ingot_gold", "detail_1", "detail_2", "detail_3", "nails", "stone_plate_1", "stone_plate_2", "stone_plate_3", "marble_plate_1", "marble_plate_2", "wood1", "firewood", "flitch", "stick", "wood_balk_1", "wooden_plank", "jointing", "spike_1", "glass_0", "glass_1", "glass_2", "lense", "ceramic_1", "hemp_rope", "polishing_paste", "water", "ash", "powder_graphite", "black_paint", "white_paint", "acid", "alkali", "paper_clean", "skroll_skin_pig", "pail_paper", "ink_jar_0", "cover_soft", "cover_hard", "alchemy_1_brown", "alchemy_1_d_blue", "alchemy_1_d_green", "alchemy_1_green", "alchemy_1_red", "alchemy_1_violet", "alchemy_2_brown", "alchemy_2_d_blue", "alchemy_2_d_green", "alchemy_2_d_violet", "alchemy_2_green", "alchemy_2_red", "alchemy_2_violet", "alchemy_2_yellow", "alchemy_3_brown", "alchemy_3_yellow"];
+const GK_CAPS: &[(&str, i64)] = &[("coal", 100), ("sand_river", 50), ("nugget_silver", 10), ("nugget_gold", 10), ("detail_1", 50), ("detail_2", 50), ("detail_3", 50), ("nails", 100), ("firewood", 50), ("wood_balk_1", 10), ("jointing", 10), ("spike_1", 50), ("water", 50), ("ash", 100), ("acid", 20), ("alkali", 20), ("paper_clean", 50), ("skroll_skin_pig", 50), ("pail_paper", 10), ("cover_soft", 10), ("cover_hard", 10), ("alchemy_1_brown", 50), ("alchemy_1_d_blue", 50), ("alchemy_1_d_green", 50), ("alchemy_1_green", 50), ("alchemy_1_red", 50), ("alchemy_1_violet", 50), ("alchemy_2_brown", 50), ("alchemy_2_d_blue", 50), ("alchemy_2_d_green", 50), ("alchemy_2_d_violet", 50), ("alchemy_2_green", 50), ("alchemy_2_red", 50), ("alchemy_2_violet", 50), ("alchemy_2_yellow", 50), ("alchemy_3_brown", 50), ("alchemy_3_yellow", 50)];
+
 pub(super) const GRAVEYARD_KEEPER: Spec = Spec {
     name: "Graveyard Keeper",
     tab: "Keeper",
@@ -1498,7 +1533,13 @@ pub(super) const GRAVEYARD_KEEPER: Spec = Spec {
         ],
     }],
     lists: &[
-        List { title: "Inventory", path: "/_inventory/inventory", shape: Shape::Array { id_key: "id", qty_keys: &["value"], empty: &[""] }, names: &[], max: None },
+        List { title: "Inventory", path: "/_inventory/inventory", shape: Shape::Array { id_key: "id", qty_keys: &["value"], empty: &[""] }, names: &[], max: Some(Max {
+            ids: GK_MAX_IDS,
+            cap: 30,
+            caps: GK_CAPS,
+            estimate: false,
+            label: "", about: tx("Raises the ores, ingots, metal parts, stone, wood, glass, paper, paint, alchemy powders and solutions and other crafting materials you carry to one full stack each (30 for most, 10 to 100 for the rest). Body parts, food, seeds, crops, church items and quest items are left alone."),
+        }) },
         List { title: "Tools and gear", path: "/_inventory/secondary_inventory", shape: Shape::Array { id_key: "id", qty_keys: &["value"], empty: &[""] }, names: &[], max: None },
     ],
     tables: &[],
@@ -1908,13 +1949,7 @@ pub(super) const LIES_OF_P: Spec = Spec {
         title: "Items",
         path: "/CharacterSaveData/CharacterItem/PlayerItems",
         shape: Shape::Array { id_key: "FirstCodeName", qty_keys: &["Count"], empty: &[] },
-        names: &[
-            ("Reinforce_Blade_Common_G1", "Hidden Moonstone"), ("Reinforce_Blade_Common_G2", "Crescent Moonstone"),
-            ("Reinforce_Blade_Common_G3", "Half Moonstone"), ("Reinforce_Blade_Common_G4", "Full Moonstone"),
-            ("Reinforce_Hero_G1", "Dark Moon Moonstone of the Covenant"), ("Reinforce_Hero_G2", "Full Moonstone of the Covenant"),
-            ("Reinforce_SlaveArm_G1", "Legion Caliber"), ("Exchange_GoldenFruit", "Gold Coin Fruit"),
-            ("Consume_Rechargeable_1", "Pulse Cell"), ("Helpmate_Material", "Star Fragment"),
-        ],
+        names: crate::fmt::gvas_items::LIES_OF_P,
         max: None,
     }],
     tables: &[Table {

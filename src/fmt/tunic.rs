@@ -1,7 +1,8 @@
 //! TUNIC saves (`*.tunic`): plain text, one `name|value` per line (`inventory quantity
 //! MoneySmall|777`, `playtime|33952.06`, `last spawn scene name|Waterfall`). Whole numbers
 //! and text can be edited; only the value after the bar is rewritten, so every other byte
-//! of the file stays as it was.
+//! of the file stays as it was. A thing the fox doesn't have yet has no line: it is shown as 0,
+//! and its line is put at the end once it is changed.
 
 use crate::tree::{int_in, unique_key, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
@@ -10,14 +11,16 @@ use std::collections::HashMap;
 /// Every line is `name|value` (one bar, a name, no spaces at the ends) and the save has the
 /// game's own counters, so a list of settings that happens to use bars is not taken.
 pub fn looks(text: &str) -> bool {
-    if text.len() < 64 || text.contains('\r') || !text.ends_with('\n') {
+    if text.len() < 64 || !text.ends_with('\n') {
         return false;
     }
     let mut lines = 0usize;
     let mut marker = false;
     for l in text[..text.len() - 1].split('\n') {
+        // Windows ends its lines with \r\n.
+        let l = l.strip_suffix('\r').unwrap_or(l);
         let Some((k, v)) = l.split_once('|') else { return false };
-        if k.is_empty() || v.contains('|') || k != k.trim() {
+        if l.contains('\r') || k.is_empty() || v.contains('|') || k != k.trim() {
             return false;
         }
         marker |= k.starts_with("inventory quantity ") || k == "playtime" || k.starts_with("hp_lost");
@@ -31,12 +34,23 @@ struct TunicBackend {
     raw: Vec<u8>,
     /// Per leaf: byte range of the value, and whether it was a whole number.
     spans: Vec<(usize, usize, bool)>,
+    /// The names of the leaves after `spans`, which have no line yet.
+    absent: Vec<String>,
 }
 
 impl Backend for TunicBackend {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
+        let mut added = String::new();
+        let line_end = if self.raw.ends_with(b"\r\n") { "\r\n" } else { "\n" };
         for (id, v) in changes {
+            if let Some(name) = id.checked_sub(self.spans.len()).and_then(|i| self.absent.get(i)) {
+                let n = int_in(v, i64::MIN as i128, i64::MAX as i128, "this number")?;
+                if n != 0 {
+                    added += &format!("{name}|{n}{line_end}");
+                }
+                continue;
+            }
             let (s, e, is_int) = *self.spans.get(*id).ok_or("couldn't locate an edited value")?;
             let text = if is_int {
                 int_in(v, i64::MIN as i128, i64::MAX as i128, "this number")?.to_string()
@@ -45,11 +59,18 @@ impl Backend for TunicBackend {
             };
             p.add(s, e, text.into_bytes());
         }
+        if !added.is_empty() {
+            p.add(self.raw.len(), self.raw.len(), added.into_bytes());
+        }
         p.apply(&self.raw)
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let (_, _, is_int) = *self.spans.get(leaf).ok_or("missing value")?;
+        let is_int = match self.spans.get(leaf) {
+            Some(s) => s.2,
+            None if leaf - self.spans.len() < self.absent.len() => true,
+            None => return Err("missing value".into()),
+        };
         if is_int {
             int_in(v, i64::MIN as i128, i64::MAX as i128, "this number").map(|_| ())
         } else {
@@ -77,8 +98,9 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     for l in text[..text.len() - 1].split('\n') {
         let (k, v) = l.split_once('|').unwrap_or((l, ""));
         let start = pos + k.len() + 1;
-        let end = pos + l.len();
-        pos = end + 1;
+        pos += l.len() + 1;
+        let v = v.strip_suffix('\r').unwrap_or(v);
+        let end = start + v.len();
         let key = unique_key(&view, k);
         let is_int = {
             let d = v.strip_prefix('-').unwrap_or(v);
@@ -89,7 +111,12 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
         spans.push((start, end, is_int));
         view.insert(key, val);
     }
-    let backend = TunicBackend { raw: text.as_bytes().to_vec(), spans };
+    let absent: Vec<String> = super::tunic_names::lines().filter(|n| !view.contains_key(n)).collect();
+    for (i, name) in absent.iter().enumerate() {
+        editable.insert(crate::tree::child("", name), spans.len() + i);
+        view.insert(name.clone(), Value::from(0));
+    }
+    let backend = TunicBackend { raw: text.as_bytes().to_vec(), spans, absent };
     Ok(TreeDoc::new(Value::Object(view), editable, "TUNIC save", Box::new(backend)))
 }
 
@@ -118,6 +145,23 @@ mod tests {
         assert!(out.contains("inventory quantity MoneySmall|99999\n") && out.contains("last spawn scene name|Overworld\n"));
         assert!(out.contains("playtime|33952.06\n") && out.contains("unlocked page 5|\n"));
         assert_eq!(parse(&out).unwrap().view.pointer("/inventory quantity MoneySmall").unwrap(), 99999);
+    }
+
+    /// Windows line ends, and a line for something the fox didn't have.
+    #[test]
+    fn a_new_item_gets_its_line_at_the_end() {
+        for text in [sample(), sample().replace('\n', "\r\n")] {
+            let mut doc = parse(&text).unwrap();
+            assert_eq!(doc.to_bytes().unwrap(), text.as_bytes());
+            doc.set("/inventory quantity Mask", Value::from(1)).unwrap();
+            doc.set("/inventory quantity Key", Value::from(2)).unwrap();
+            let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+            let end = if text.contains('\r') { "\r\n" } else { "\n" };
+            assert_eq!(out, text.replace("quantity Key|0", "quantity Key|2") + "inventory quantity Mask|1" + end);
+            assert_eq!(parse(&out).unwrap().view, doc.view);
+            doc.set("/inventory quantity Mask", Value::from(0)).unwrap();
+            assert!(!String::from_utf8(doc.to_bytes().unwrap()).unwrap().contains("Mask"));
+        }
     }
 
     #[test]

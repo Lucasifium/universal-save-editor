@@ -1,6 +1,7 @@
 //! Structured save formats. Each module turns bytes into an editable `TreeDoc`.
 
 pub mod adventure_creator;
+pub mod alien_shooter;
 pub mod bedrock_db;
 pub mod balatro_cards;
 pub mod brotato_names;
@@ -21,7 +22,15 @@ pub mod borderlands3;
 pub mod bsii;
 pub mod dat1;
 pub mod sii;
+pub mod trucks;
+mod timespinner;
 pub mod totalwar;
+pub mod totalwar1;
+pub mod xgames;
+pub mod ufoet;
+pub mod swheist;
+pub mod bussim16;
+pub mod disciples_liberation;
 pub mod mgsv;
 pub mod bsonf;
 pub mod civ5;
@@ -43,14 +52,19 @@ pub mod adf;
 pub mod forest;
 pub mod forest_items;
 pub mod mechanicus;
+pub mod jsondoc;
 pub mod planet_crafter;
+pub mod suikoden;
+pub mod suikoden_items;
 pub mod prison;
 pub mod dq11;
 pub mod dq11_items;
 pub mod koei;
 pub mod chronicon;
 pub mod lastremnant;
+pub mod lastremnant_items;
 pub mod dqb2;
+pub mod dqb2_items;
 pub mod gothic;
 pub mod saofb;
 pub mod torchlight;
@@ -58,7 +72,12 @@ pub mod xenoverse1;
 pub mod ys8;
 pub mod ys8_items;
 pub mod tld;
+pub mod forager;
 pub mod nfsmw;
+pub mod sr2;
+pub mod tentons;
+pub mod tropico5;
+pub mod twom;
 pub mod nfsu2;
 pub mod es2;
 pub mod re5;
@@ -99,6 +118,7 @@ pub mod wreckfest;
 pub mod deadisland;
 pub mod dontstarve;
 pub mod geometrydash;
+pub mod caesar3;
 pub mod content_warning;
 pub mod crosscode;
 pub mod rainworld;
@@ -123,14 +143,23 @@ pub mod ffpr;
 pub mod ffpr_magic;
 pub mod ffpr_names;
 pub mod fantasian;
+pub mod fantasian_items;
 pub mod kh3;
 mod kh3_tables;
 pub mod prey;
 pub mod rf4s;
-pub mod sky1st;
 pub mod titanquest;
 pub mod torchlight1;
 pub mod torchlight2;
+pub mod reverie;
+mod reverie_items;
+pub mod xanadu;
+mod xanadu_items;
+pub mod trails;
+pub mod trails_items;
+pub mod trials_of_mana;
+pub mod triangle;
+pub mod triangle_items;
 pub mod dragonage;
 pub mod gff4;
 pub mod greedfall;
@@ -205,10 +234,11 @@ pub mod ck3_traits;
 pub mod pdx;
 pub mod pdxbin;
 pub mod pdx_player;
-mod rimworld;
+pub mod rimworld;
 pub(crate) mod oni;
 pub mod oni_map;
 pub mod owlcat;
+pub mod re_requiem;
 pub(crate) mod ree;
 pub mod mhrise_names;
 pub mod mhwilds_names;
@@ -217,6 +247,8 @@ mod ree_names_more;
 pub(crate) mod er_items;
 mod sekiro_items;
 pub mod gvas;
+pub mod gvas_add;
+pub mod gvas_items;
 pub mod gvas_pal;
 pub mod satisfactory;
 pub mod gff;
@@ -240,21 +272,30 @@ pub mod nested;
 pub mod lua;
 pub mod moai;
 pub mod hades_data;
+pub mod hades_unlock_ids;
+pub mod hades_unlocks;
 pub mod luabins;
 pub mod essentials;
 pub mod essentials_classic;
 pub mod pif;
 pub mod marshal;
 mod marshal_graph;
+pub mod forms;
 pub mod msgpack;
+pub mod powerwash;
+pub mod simcity4;
+pub mod starpoint;
+pub mod stream_parts;
 pub mod nightreign;
 pub mod ninesols;
+pub mod gunfire;
 pub mod odin;
 pub mod mhw;
 pub mod sdtd;
 pub mod pbz;
 pub mod veilguard;
 pub mod tunic;
+pub mod tunic_names;
 pub mod xenonauts;
 pub mod khcom;
 pub mod fe7;
@@ -282,6 +323,8 @@ pub mod bsinfinite;
 pub mod ue3pkg;
 pub mod cbor;
 pub mod nbt;
+pub mod lz4net;
+pub mod majesty2;
 pub mod nrbf;
 pub mod fields;
 pub mod masseffect;
@@ -296,6 +339,8 @@ pub mod sn2;
 pub mod ff16;
 pub mod atomic_heart;
 pub mod deathloop;
+pub mod deaths_door;
+pub mod monster_sanctuary;
 pub mod gta5;
 mod gta5_names;
 pub mod jade;
@@ -326,6 +371,7 @@ mod p4g_tables;
 mod p5s;
 mod p5s_tables;
 pub mod ao;
+mod ao_items;
 pub mod p3p;
 pub mod p3ps2;
 mod p3p_tables;
@@ -430,6 +476,13 @@ pub mod supermetroid;
 pub mod ff6snes;
 pub mod chronotrigger;
 pub mod secretofmana;
+pub mod ff3_3d;
+pub mod ff3_3d_items;
+pub mod ff4ay;
+pub mod som2018;
+pub mod sopffo;
+pub mod sopffo_items;
+pub mod ff4ay_items;
 pub mod mysticquest;
 pub mod oracle;
 pub mod zelda_lttp;
@@ -440,7 +493,9 @@ pub mod wukong;
 pub mod zero_company;
 pub mod uprops;
 pub mod samson;
+pub mod rama;
 pub mod the_ascent;
+pub mod mafia_toc;
 pub mod olden_era;
 pub mod nine_kings;
 pub mod ysf;
@@ -448,7 +503,30 @@ pub mod gust;
 pub mod ryza;
 pub mod disgaea;
 pub mod xenoverse2;
+pub mod megadimension;
 pub mod neptunia;
+pub mod tropico4;
+pub mod spans;
+pub mod hotline2;
+pub mod brutal_legend;
+pub mod bards_tale;
+pub mod overlord;
+pub mod freedom_force;
+pub mod transistor;
+pub mod double_dragon_neon;
+pub mod chernobylite;
+pub mod depth_hunter2;
+pub mod super_luckys_tale;
+pub mod named_values;
+pub mod nine_years_of_shadows;
+pub mod zombotron;
+pub mod styx;
+pub mod headlander;
+pub mod storm;
+pub mod swashbucklers;
+pub mod altar;
+pub mod grimrock2;
+pub mod bloons;
 pub mod wo4;
 pub mod ninokuni;
 pub mod ninokuni2;
@@ -468,7 +546,9 @@ pub mod lzo1x;
 pub mod stalker;
 pub mod civ4;
 pub mod factorio;
+mod falcom_bag;
 pub mod falcom_cs;
+mod falcom_cs_items;
 pub mod sw4ii;
 pub mod aot;
 pub mod aot3;
@@ -482,12 +562,14 @@ pub mod wo1;
 pub mod sw2;
 pub mod dw4h;
 pub mod falcom;
-mod falcom_tables;
+pub mod sky;
+mod sky_items;
 pub mod mm7;
 pub mod numenera;
 pub mod vampyr;
 pub mod obsidian;
 pub mod pillars;
+pub mod pillars2;
 pub mod roadhog;
 pub mod saltsanc;
 pub mod wasteland2;
@@ -617,6 +699,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if rainworld::looks(d) {
         if let Ok(t) = rainworld::parse(d) {
+            return Some(t);
+        }
+    }
+    if gunfire::looks(d) {
+        if let Ok(t) = gunfire::parse(d) {
             return Some(t);
         }
     }
@@ -796,6 +883,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     if let Some(t) = civ7::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = pillars2::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = sr2::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = tropico5::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = twom::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = forager::parse(d) {
         return Some(t);
     }
     if let Some(t) = nfsmw::parse(d) {
@@ -1392,6 +1494,26 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    for (looks, parse) in [
+        (caesar3::looks as fn(&[u8]) -> bool, caesar3::parse as fn(&[u8]) -> Option<TreeDoc>),
+        (simcity4::looks, simcity4::parse),
+        (powerwash::looks, powerwash::parse),
+        (starpoint::looks, starpoint::parse),
+        (majesty2::looks, majesty2::parse),
+        (totalwar1::looks, totalwar1::parse),
+        (xgames::looks, xgames::parse),
+        (ufoet::looks, ufoet::parse),
+        (swheist::looks, swheist::parse),
+        (bussim16::looks, bussim16::parse),
+        (disciples_liberation::looks, disciples_liberation::parse),
+        (stream_parts::looks, stream_parts::parse),
+    ] {
+        if looks(d) {
+            if let Some(t) = parse(d) {
+                return Some(t);
+            }
+        }
+    }
     if mm7::looks(d) {
         if let Some(t) = mm7::parse(d) {
             return Some(t);
@@ -1417,18 +1539,23 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if falcom_cs::looks_cs4(d) {
-        if let Ok(t) = falcom_cs::parse_cs4(d) {
+    if reverie::looks(d) {
+        if let Ok(t) = reverie::parse(d) {
             return Some(t);
         }
     }
-    if falcom_cs::looks_cs3(d) {
-        if let Ok(t) = falcom_cs::parse_cs3(d) {
+    if xanadu::looks(d) {
+        if let Ok(t) = xanadu::parse(d) {
             return Some(t);
         }
     }
-    if falcom::looks_sky3(d) {
-        if let Ok(t) = falcom::parse_sky3(d) {
+    if falcom_cs::looks(d) {
+        if let Ok(t) = falcom_cs::parse(d) {
+            return Some(t);
+        }
+    }
+    if sky::looks(d) {
+        if let Ok(t) = sky::parse(d) {
             return Some(t);
         }
     }
@@ -1464,6 +1591,111 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if disgaea::looks(d) {
         if let Ok(t) = disgaea::parse(d) {
+            return Some(t);
+        }
+    }
+    if grimrock2::looks(d) {
+        if let Ok(t) = grimrock2::parse(d) {
+            return Some(t);
+        }
+    }
+    if hotline2::looks(d) {
+        if let Ok(t) = hotline2::parse(d) {
+            return Some(t);
+        }
+    }
+    if transistor::looks(d) {
+        if let Ok(t) = transistor::parse(d) {
+            return Some(t);
+        }
+    }
+    if double_dragon_neon::looks(d) {
+        if let Ok(t) = double_dragon_neon::parse(d) {
+            return Some(t);
+        }
+    }
+    if chernobylite::looks(d) {
+        if let Ok(t) = chernobylite::parse(d) {
+            return Some(t);
+        }
+    }
+    if depth_hunter2::looks(d) {
+        if let Ok(t) = depth_hunter2::parse(d) {
+            return Some(t);
+        }
+    }
+    if super_luckys_tale::looks(d) {
+        if let Ok(t) = super_luckys_tale::parse(d) {
+            return Some(t);
+        }
+    }
+    if nine_years_of_shadows::looks(d) {
+        if let Ok(t) = nine_years_of_shadows::parse(d) {
+            return Some(t);
+        }
+    }
+    if zombotron::looks(d) {
+        if let Ok(t) = zombotron::parse(d) {
+            return Some(t);
+        }
+    }
+    if styx::looks(d) {
+        if let Ok(t) = styx::parse(d) {
+            return Some(t);
+        }
+    }
+    if headlander::looks(d) {
+        if let Ok(t) = headlander::parse(d) {
+            return Some(t);
+        }
+    }
+    if storm::looks(d) {
+        if let Ok(t) = storm::parse(d) {
+            return Some(t);
+        }
+    }
+    if swashbucklers::looks(d) {
+        if let Ok(t) = swashbucklers::parse(d) {
+            return Some(t);
+        }
+    }
+    if altar::looks(d) {
+        if let Ok(t) = altar::parse(d) {
+            return Some(t);
+        }
+    }
+    if named_values::looks(d) {
+        if let Ok(t) = named_values::parse(d) {
+            return Some(t);
+        }
+    }
+    if brutal_legend::looks(d) {
+        if let Ok(t) = brutal_legend::parse(d) {
+            return Some(t);
+        }
+    }
+    if bards_tale::looks(d) {
+        if let Ok(t) = bards_tale::parse(d) {
+            return Some(t);
+        }
+    }
+    if overlord::looks(d) {
+        if let Ok(t) = overlord::parse(d) {
+            return Some(t);
+        }
+    }
+    if freedom_force::looks(d) {
+        if let Ok(t) = freedom_force::parse(d) {
+            return Some(t);
+        }
+    }
+    if tropico4::looks(d) {
+        if let Ok(t) = tropico4::parse(d) {
+            return Some(t);
+        }
+    }
+    if megadimension::looks(d) {
+        if let Ok(t) = megadimension::parse(d) {
             return Some(t);
         }
     }
@@ -1652,6 +1884,26 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if sopffo::looks(d) {
+        if let Ok(t) = sopffo::parse(d) {
+            return Some(t);
+        }
+    }
+    if som2018::looks(d) {
+        if let Ok(t) = som2018::parse(d) {
+            return Some(t);
+        }
+    }
+    if ff3_3d::looks(d) {
+        if let Ok(t) = ff3_3d::parse(d) {
+            return Some(t);
+        }
+    }
+    if ff4ay::looks(d) {
+        if let Ok(t) = ff4ay::parse(d) {
+            return Some(t);
+        }
+    }
     if lastremnant::looks(d) {
         if let Ok(t) = lastremnant::parse(d) {
             return Some(t);
@@ -1773,10 +2025,8 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     if let Ok(t) = dishonored1::parse(d) {
         return Some(t);
     }
-    if sky1st::looks(d) {
-        if let Ok(t) = sky1st::parse(d) {
-            return Some(t);
-        }
+    if let Ok(t) = trails::parse(d) {
+        return Some(t);
     }
     if rf4s::looks(d) {
         if let Ok(t) = rf4s::parse(d) {
@@ -2183,13 +2433,28 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if rama::looks(d) {
+        if let Ok(t) = rama::parse(d) {
+            return Some(t);
+        }
+    }
     if the_ascent::looks(d) {
         if let Ok(t) = the_ascent::parse(d) {
             return Some(t);
         }
     }
+    if mafia_toc::looks(d) {
+        if let Some(t) = mafia_toc::parse(d) {
+            return Some(t);
+        }
+    }
     if samson::looks(d) {
         if let Ok(t) = samson::parse(d) {
+            return Some(t);
+        }
+    }
+    if triangle::looks(d) {
+        if let Ok(t) = triangle::parse(d) {
             return Some(t);
         }
     }
@@ -2250,7 +2515,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if nrbf::looks(d) {
         if let Ok(t) = nrbf::parse(d) {
-            return Some(t);
+            return Some(monster_sanctuary::offer(deaths_door::offer(t)));
         }
     }
     if let Ok(t) = nbt::parse(d) {
@@ -2303,6 +2568,16 @@ pub fn parse_binary_late(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     godot::parse(d).ok().or_else(|| msgpack::parse(d).ok()).or_else(|| cbor::parse(d).ok())
+}
+
+/// Is this a JSON save that one of the readers below names and checks?
+pub fn is_json_game(text: &str) -> bool {
+    suikoden::looks(text)
+}
+
+/// A JSON save with a reader of its own. Any other JSON is shown as it is.
+pub fn parse_json_game(text: &str) -> Option<TreeDoc> {
+    suikoden::looks(text).then(|| suikoden::parse(text)).flatten()
 }
 
 /// Text formats. Ambiguous ones (YAML, TOML) are only trusted by file extension.
@@ -2402,6 +2677,11 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
     if t.starts_with('<') {
         if geometrydash::looks(t) {
             if let Ok(doc) = geometrydash::parse(text) {
+                return Some(doc);
+            }
+        }
+        if timespinner::looks(t) {
+            if let Ok(doc) = timespinner::parse(text) {
                 return Some(doc);
             }
         }

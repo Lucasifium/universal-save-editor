@@ -1,0 +1,10 @@
+name = "Overlord"
+tab = "Overlord"
+accent = [190, 90, 40]
+kind = "Overlord save"
+markers = ["/Gold"]
+subtitle = '''slot1.osg.tzf (one file per slot) from Documents\Overlord. Gold, and how many minions you can lead at once. Close the game first.'''
+tiles = [
+    ["Gold", "/Gold"],
+    ["Most minions", "/Most minions"],
+]

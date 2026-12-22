@@ -1,0 +1,19 @@
+name = "18 Wheels of Steel: Haulin' and American Long Haul"
+tab = "Driver"
+accent = [200, 60, 50]
+kind = "SCS truck simulator save"
+markers = ["/bank/money_account", "/economy/difficulty_level", "/economy/base_hq_pound"]
+subtitle = '''game.sii (one folder per slot) from Documents\18 WoS Haulin\save or Documents\18 WoS American Long Haul\save. Money, police attention and deliveries until the next hire. Close the game first.'''
+tiles = [
+    ["Money", "/bank/money_account"],
+    ["Game time", "/economy/game_time"],
+]
+
+[[sections]]
+title = "Driver"
+rows = [
+    ["Money", "/bank/money_account"],
+    ["Difficulty", "/economy/difficulty_level"],
+    ["Deliveries until the next hire", "/player/cargos_till_next_hire"],
+    ["Police attention", "/economy/police_offence_meter"],
+]

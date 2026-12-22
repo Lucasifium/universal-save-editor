@@ -1,0 +1,20 @@
+name = "Bus Simulator 16"
+tab = "Company"
+accent = [200, 150, 40]
+kind = "Bus Simulator 16 save"
+markers = ["/Company/Money", "/Company/Buses"]
+subtitle = '''<company>.save from the Saves\Games folder of the game. The company's money. Close the game first.'''
+tiles = [
+    ["Money", "/Company/Money"],
+]
+
+[[sections]]
+title = "Company"
+rows = [
+    ["Name", "/Company/Name"],
+    ["Money", "/Company/Money"],
+    ["Reputation level", "/Company/Reputation level"],
+    ["Buses", "/Company/Buses"],
+    ["Drivers", "/Company/Drivers"],
+    ["Districts", "/Company/Districts"],
+]

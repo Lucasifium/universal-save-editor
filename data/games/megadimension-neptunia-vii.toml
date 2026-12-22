@@ -1,0 +1,20 @@
+name = "Megadimension Neptunia VII"
+tab = "Party"
+accent = [150, 110, 220]
+kind = "Megadimension Neptunia VII save"
+markers = ["/Party/Credits"]
+subtitle = '''savelist0000_game.bin (one file per slot) from Steam\userdata\<account>\460120\remote. Credits, and each character's level, experience, HP and SP. Close the game first.'''
+tiles = [
+    ["Credits", "/Party/Credits"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["SP", "/SP"],
+]

@@ -6,6 +6,7 @@
 //! booleans, `-` nil). The container layer lives in `formats.rs`; this module
 //! handles the checksum/framing and edits luabins values in place.
 
+use super::hades_unlocks::{self as unlocks, Edits, Unlock};
 use crate::tree::{child, insert_unique, num, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -140,6 +141,20 @@ struct LuabinsBackend {
     spans: Vec<Span>,
     /// Whole-number limits for values the game checks (leaf number, lowest, highest).
     limits: HashMap<usize, (i64, i64)>,
+    /// Entries that can be added to the save, numbered after the values it has.
+    unlocks: Vec<Unlock>,
+    /// The unlocks that are read from a value of the save, by its leaf number.
+    shown_by: HashMap<usize, Vec<usize>>,
+}
+
+impl LuabinsBackend {
+    fn unlock(&self, leaf: usize) -> Option<&Unlock> {
+        self.unlocks.get(leaf.checked_sub(self.spans.len())?)
+    }
+
+    fn edits(&self, view: &Value, changes: &[(usize, Value)]) -> Edits {
+        Edits::new(view, changes.iter().filter_map(|(leaf, v)| Some((self.unlock(*leaf)?, v))))
+    }
 }
 
 /// Limits for the values Hades II checks every time it saves (a card above rank III, more than
@@ -166,10 +181,18 @@ fn limits_for(editable: &HashMap<String, usize>) -> HashMap<usize, (i64, i64)> {
 }
 
 impl Backend for LuabinsBackend {
-    fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+    fn write(&self, view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
+        let mut entries = Vec::new();
+        if changes.iter().any(|(leaf, _)| self.unlock(*leaf).is_some()) {
+            self.edits(view, changes).patch(&self.raw, 1, &mut entries)?;
+        }
         for (leaf, v) in changes {
-            let s = &self.spans[*leaf];
+            let Some(s) = self.spans.get(*leaf) else { continue };
+            // An unlock that replaces or takes out this value goes first.
+            if entries.iter().any(|e| e.0 <= s.start && s.end <= e.1) {
+                continue;
+            }
             let bytes = match (s.kind, v) {
                 (Kind::Num, Value::Number(n)) => [&[b'N'][..], &n.as_f64().ok_or("bad number")?.to_le_bytes()].concat(),
                 (Kind::Bool, Value::Bool(b)) => vec![if *b { b'1' } else { b'0' }],
@@ -178,11 +201,15 @@ impl Backend for LuabinsBackend {
             };
             p.add(s.start, s.end, bytes);
         }
+        for (start, end, bytes) in entries {
+            p.add(start, end, bytes);
+        }
         p.apply(&self.raw)
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        match (self.spans[leaf].kind, v) {
+        let kind = self.spans.get(leaf).map_or(if self.limits.contains_key(&leaf) { Kind::Num } else { Kind::Bool }, |s| s.kind);
+        match (kind, v) {
             (Kind::Num, Value::Number(n)) => match self.limits.get(&leaf) {
                 Some(&(lo, hi)) => {
                     let f = n.as_f64().unwrap_or(f64::NAN);
@@ -199,6 +226,30 @@ impl Backend for LuabinsBackend {
             (Kind::Bool, Value::Bool(_)) | (Kind::Str, Value::String(_)) => Ok(()),
             _ => Err("this value has to keep its type".into()),
         }
+    }
+
+    /// An unlock and the entries it stands for show the same thing, whichever is edited.
+    fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        if let Some(u) = self.unlock(leaf) {
+            return view.pointer(&u.ptr).map_or(vec![], |v| u.kept_in_step(view, v));
+        }
+        self.shown_by.get(&leaf).into_iter().flatten().map(|&u| (self.unlocks[u].ptr.clone(), self.unlocks[u].value(view))).collect()
+    }
+
+    fn reshapes(&self, leaf: usize) -> bool {
+        self.unlock(leaf).is_some()
+    }
+
+    fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
+        changes.iter().any(|(leaf, _)| self.unlock(*leaf).is_some()).then(|| {
+            let mut want = view.clone();
+            self.edits(view, changes).apply(&mut want);
+            let shown = unlocks::shown(&want, &unlocks::list(&want));
+            if let Some(m) = want.as_object_mut() {
+                m.insert(unlocks::VIEW.into(), shown);
+            }
+            want == *other
+        })
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -219,7 +270,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("unexpected data after the game state".into());
     }
     // Unwrap a single table so its fields become the top-level sections.
-    let (view, editable) = match root.into_iter().next() {
+    let (mut view, mut editable): (Value, HashMap<String, usize>) = match root.into_iter().next() {
         Some((k, Value::Object(m))) if count == 1 => {
             let prefix = child("", &k);
             let editable = p.editable.into_iter().map(|(ptr, l)| (ptr[prefix.len()..].to_string(), l)).collect();
@@ -228,7 +279,31 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         Some((k, v)) => (Value::Object(Map::from_iter([(k, v)])), p.editable),
         None => (Value::Object(Map::new()), p.editable),
     };
-    let backend = LuabinsBackend { raw: d.to_vec(), spans: p.spans, limits: limits_for(&editable) };
+    let mut limits = limits_for(&editable);
+    let unlocks = if count == 1 { unlocks::list(&view) } else { vec![] };
+    let mut shown_by: HashMap<usize, Vec<usize>> = HashMap::new();
+    if !unlocks.is_empty() && view.get(unlocks::VIEW).is_none() {
+        for (i, u) in unlocks.iter().enumerate() {
+            for leaf in u.places().iter().filter_map(|p| editable.get(p)) {
+                shown_by.entry(*leaf).or_default().push(i);
+            }
+        }
+        for (leaf, u) in (p.spans.len()..).zip(&unlocks) {
+            let now = u.value(&view);
+            match u.limits(&now) {
+                Some(l) => drop(limits.insert(leaf, l)),
+                // What is owned stays owned.
+                None if now == Value::Bool(true) => continue,
+                None => {}
+            }
+            editable.insert(u.ptr.clone(), leaf);
+        }
+        let shown = unlocks::shown(&view, &unlocks);
+        if let Some(m) = view.as_object_mut() {
+            m.insert(unlocks::VIEW.into(), shown);
+        }
+    }
+    let backend = LuabinsBackend { raw: d.to_vec(), spans: p.spans, limits, unlocks, shown_by };
     Ok(TreeDoc::new(view, editable, "Supergiant game state", Box::new(backend)).with_note(
         crate::i18n::tx("Close the game before saving. Search for a resource or upgrade by name (Ctrl+F) \u{2014} the game state is large."),
     ))
@@ -306,6 +381,117 @@ pub mod tests {
         assert_eq!(parse(&out).unwrap().view, doc.view);
     }
 
+    /// A Hades II save with next to nothing in it.
+    pub fn small_hades() -> Vec<u8> {
+        let game = table(vec![
+            ("Resources", table(vec![("MemPointsCommon", num(50.0))])),
+            ("MetaUpgradeState", table(vec![])),
+            ("WeaponsUnlocked", table(vec![])),
+            ("WorldUpgradesAdded", table(vec![])),
+        ]);
+        let mut st = vec![1u8];
+        st.extend(table(vec![("GameState", game)]));
+        let mut header = b"SGB1\0\0\0\0".to_vec();
+        header.extend_from_slice(&[18, 0, 1, 0]);
+        close(&header, &st)
+    }
+
+    /// Unlocks are entries that aren't there until they're earned: added, taken out and read back.
+    #[test]
+    fn hades_unlocks_add_and_take_out_entries() {
+        let yes = || vec![b'1'];
+        let game = table(vec![
+            ("Resources", table(vec![("MemPointsCommon", num(50.0))])),
+            ("MetaUpgradeState", table(vec![("ChanneledCast", table(vec![("Level", num(1.0))]))])),
+            ("TextLinesRecord", table(vec![])),
+            ("WeaponsUnlocked", table(vec![("WeaponAxe", yes()), ("AxeRecoveryAspect2", yes()), ("AxeRecoveryAspect3", yes())])),
+            ("WorldUpgradesAdded", table(vec![("WeaponAxe", yes()), ("AxeRecoveryAspect2", yes()), ("AxeRecoveryAspect3", yes())])),
+        ]);
+        let mut st = vec![1u8];
+        st.extend(table(vec![("GameState", game), ("Last", s("one"))]));
+        let mut doc = parse(&st).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), st);
+        let axe = "/Unlocks/Weapons/Moonstone Axe";
+        assert_eq!(doc.view.pointer(&format!("{axe}/Aspect of Melino\u{EB}")), Some(&Value::from(3)));
+        assert!(!doc.editable.contains_key(&format!("{axe}/Unlocked")), "what is owned stays owned");
+        assert!(doc.set(&format!("{axe}/Aspect of Melino\u{EB}"), Value::from(6)).is_err());
+        doc.set(&format!("{axe}/Aspect of Melino\u{EB}"), Value::from(1)).unwrap();
+        doc.set(&format!("{axe}/Aspect of Nergal"), Value::from(2)).unwrap();
+        doc.set("/Unlocks/Familiars/Toula/Unlocked", Value::from(true)).unwrap();
+        doc.set("/Unlocks/Arcana/The Sorceress", Value::from(true)).unwrap();
+        doc.set("/Unlocks/Resources/Nectar", Value::from(7)).unwrap();
+        doc.set("/GameState/Resources/MemPointsCommon", Value::from(60)).unwrap();
+        doc.set("/Last", Value::from("two")).unwrap();
+        let back = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert!(doc.agrees_with(&back));
+        let g = back.view.pointer("/GameState").unwrap();
+        let owned: Vec<&String> = g["WeaponsUnlocked"].as_object().unwrap().keys().collect();
+        assert_eq!(owned, ["WeaponAxe", "AxeRallyAspect", "AxeRallyAspect2"]);
+        assert_eq!(g["WeaponsUnlocked"], g["WorldUpgradesAdded"]);
+        assert_eq!(g["TextLinesRecord"]["CharonGrantsHiddenAspect01"], true);
+        assert_eq!(g["FamiliarsUnlocked"]["CatFamiliar"], true);
+        assert_eq!(g["MetaUpgradeState"]["ChanneledCast"]["Unlocked"], true);
+        assert_eq!((&g["Resources"]["GiftPoints"], &g["Resources"]["MemPointsCommon"], &back.view["Last"]), (&Value::from(7), &Value::from(60), &Value::from("two")));
+        doc.set("/GameState/Resources/MemPointsCommon", Value::from(61)).unwrap();
+        assert!(!doc.agrees_with(&back));
+    }
+
+    /// Editing an entry itself moves the unlock shown for it, and the other way round.
+    #[test]
+    fn hades_unlocks_follow_their_entries() {
+        let game = table(vec![
+            ("MetaUpgradeState", table(vec![("ChanneledCast", table(vec![("Unlocked", vec![b'1'])]))])),
+            ("WeaponsUnlocked", table(vec![("WeaponAxe", vec![b'1'])])),
+            ("WorldUpgradesAdded", table(vec![("WeaponAxe", vec![b'1'])])),
+        ]);
+        let mut st = vec![1u8];
+        st.extend(table(vec![("GameState", game)]));
+        let mut doc = parse(&st).unwrap();
+        doc.set("/GameState/MetaUpgradeState/ChanneledCast/Unlocked", Value::from(false)).unwrap();
+        assert_eq!(doc.view.pointer("/Unlocks/Arcana/The Sorceress"), Some(&Value::from(false)));
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
+
+        let game = table(vec![
+            ("WeaponsUnlocked", table(vec![("SwordWeapon", vec![b'1'])])),
+            ("WeaponUnlocks", table(vec![("SwordWeapon", [vec![b'T', 1, 0, 0, 0, 0, 0, 0, 0], num(1.0), num(2.0)].concat())])),
+            ("CosmeticsAdded", table(vec![])),
+        ]);
+        let mut st = vec![1u8];
+        st.extend(table(vec![("GameState", game)]));
+        let mut doc = parse(&st).unwrap();
+        let (unlock, entry) = ("/Unlocks/Weapons/Stygian Blade/Aspect of Zagreus", "/GameState/WeaponUnlocks/SwordWeapon/1");
+        for (edit, other, n) in [(unlock, entry, 3), (entry, unlock, 4), (unlock, entry, 5)] {
+            doc.set(edit, Value::from(n)).unwrap();
+            assert_eq!(doc.view.pointer(other), Some(&Value::from(n)));
+            let back = parse(&doc.to_bytes().unwrap()).unwrap();
+            assert_eq!(back.view, doc.view);
+        }
+    }
+
+    /// Hades numbers a weapon's aspects, and work comes in steps.
+    #[test]
+    fn hades_aspects_go_by_number() {
+        let game = table(vec![
+            ("WeaponsUnlocked", table(vec![("SwordWeapon", vec![b'1'])])),
+            ("WeaponUnlocks", table(vec![("SwordWeapon", [vec![b'T', 1, 0, 0, 0, 0, 0, 0, 0], num(1.0), num(2.0)].concat())])),
+            ("Cosmetics", table(vec![])),
+            ("CosmeticsAdded", table(vec![])),
+        ]);
+        let mut st = vec![1u8];
+        st.extend(table(vec![("GameState", game), ("TextLinesRecord", table(vec![]))]));
+        let mut doc = parse(&st).unwrap();
+        doc.set("/Unlocks/Weapons/Stygian Blade/Aspect of Zagreus", Value::from(5)).unwrap();
+        doc.set("/Unlocks/Weapons/Stygian Blade/Aspect of Arthur", Value::from(1)).unwrap();
+        doc.set("/Unlocks/Weapons/Twin Fists/Aspect of Talos", Value::from(3)).unwrap();
+        doc.set("/Unlocks/Contractor/Plunder 2", Value::from(true)).unwrap();
+        let back = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert!(doc.agrees_with(&back));
+        let g = back.view.pointer("/GameState").unwrap();
+        assert_eq!(g["WeaponUnlocks"], serde_json::json!({"SwordWeapon": {"1": 5, "4": 1}, "FistWeapon": {"2": 3}}));
+        assert_eq!(g["Cosmetics"], serde_json::json!({"ChallengeSwitches1": "pending", "ChallengeSwitches2": "pending"}));
+        assert_eq!(back.view["TextLinesRecord"]["NyxRevealsArthurAspect01"], true);
+    }
+
     #[test]
     fn edit_luabins_and_container() {
         let mut st = vec![1u8, b'T', 0, 0, 0, 0, 2, 0, 0, 0];
@@ -349,5 +535,13 @@ pub mod tests {
             let again = open(&close(&h, &state)).unwrap();
             assert_eq!(again.1, state);
         }
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("hades2_state", &hades2_state(), 30);
+        crate::edit_fuzz::edits_hold("hades2_sample", &hades2_sample(), 30);
+        crate::edit_fuzz::edits_hold("small_hades", &small_hades(), 30);
     }
 }

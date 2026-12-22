@@ -1,0 +1,20 @@
+name = "Tropico 5"
+tab = "Dynasty"
+accent = [40, 150, 140]
+kind = "Tropico 5 dynasty"
+markers = ["/Swiss bank account"]
+subtitle = '''The .dyn.sav file next to a save, from the Tropico 5 folder in AppData\Roaming. It holds your dynasty and its Swiss bank account. Close the game first.'''
+tiles = [
+    ["Swiss bank account", "/Swiss bank account"],
+    ["Treasury", "/Treasury"],
+    ["Year", "/Year"],
+]
+
+[[sections]]
+title = "Dynasty"
+rows = [
+    ["Swiss bank account", "/Swiss bank account"],
+    ["Treasury", "/Treasury"],
+    ["Population", "/Population"],
+    ["Year", "/Year"],
+]

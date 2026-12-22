@@ -1,0 +1,33 @@
+name = "Battle Mages"
+tab = "Mage"
+accent = [170, 70, 60]
+kind = "XML"
+markers = ["/Scene/object/=?@name=Player1/@Magic_Skill", "/Scene/relationship"]
+subtitle = '''dynscene_server.xml from <install folder>\data\profiles. The mage's mana, skills and experience, and the people and stores of the towns. Close the game first.'''
+tiles = [
+    ["Magic skill", "/Scene/object/=?@name=Player1/@Magic_Skill"],
+    ["Combat skill", "/Scene/object/=?@name=Player1/@Combat_Skill"],
+    ["Mana", "/Scene/object/=?@name=Player1/@Mana"],
+]
+
+[[sections]]
+title = "Mage"
+rows = [
+    ["Magic skill", "/Scene/object/=?@name=Player1/@Magic_Skill"],
+    ["Combat skill", "/Scene/object/=?@name=Player1/@Combat_Skill"],
+    ["School rank", "/Scene/object/=?@name=Player1/@School_Rank"],
+    ["Experience", "/Scene/object/=?@name=Player1/@Cur_Exp"],
+    ["Mana", "/Scene/object/=?@name=Player1/@Mana"],
+    ["Maximum mana", "/Scene/object/=?@name=Player1/@MaxMana"],
+    ["Mana recovery", "/Scene/object/=?@name=Player1/@mpr"],
+]
+
+[[tables]]
+title = "Towns"
+path = "/Scene/object/*?@ClassName=GTown"
+name = ["/@name"]
+cols = [
+    ["Stores", "/@Repository"],
+    ["People", "/@CurPopulation"],
+    ["Prosperity", "/@Prosperity"],
+]

@@ -1,0 +1,18 @@
+name = "Bleed"
+tab = "Wryn"
+accent = [210, 50, 90]
+kind = "XML"
+markers = ["/SaveGameData/Money", "/SaveGameData/HasTurboCharger"]
+subtitle = '''savegame.sav from Documents\SavedGames\Bleed\Bleed\AllPlayers. Money, health and energy bars, and the turbo charger. Close the game first.'''
+tiles = [
+    ["Money", "/SaveGameData/Money"],
+]
+
+[[sections]]
+title = "Wryn"
+rows = [
+    ["Health bars", "/SaveGameData/HealthBars"],
+    ["Energy bars", "/SaveGameData/EnergyBars"],
+    ["Turbo charger", "/SaveGameData/HasTurboCharger"],
+    ["Wall jump", "/SaveGameData/WallJumpEnabled"],
+]

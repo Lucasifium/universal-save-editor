@@ -1,0 +1,31 @@
+name = "Kings of Lorn: The Fall of Ebris"
+tab = "Warrior"
+accent = [120, 110, 150]
+kind = "Unreal Engine save (lorn_save_C)"
+markers = ["/Lives", "/max_energy", "/collectables"]
+subtitle = '''lornsavegame.sav from %LOCALAPPDATA%\KINGSOFLORN\Saved\SaveGames. Lives, health, energy, arrows and bolts. Close the game first.'''
+tiles = [
+    ["Lives", "/Lives"],
+    ["Health", "/health"],
+    ["Energy", "/energy"],
+]
+
+[[sections]]
+title = "Warrior"
+rows = [
+    ["Most health", "/max_health"],
+    ["Most energy", "/max_energy"],
+    ["Blue energy", "/blue_energy"],
+    ["Most blue energy", "/max_blue_energy"],
+]
+
+[[sections]]
+title = "Ammo"
+rows = [
+    ["Arrows", "/arrows"],
+    ["Most arrows", "/max_arrows"],
+    ["Bolts", "/bolts"],
+    ["Most bolts", "/max_bolts"],
+    ["Lacerite arrows", "/lacerite_arrows"],
+    ["Most lacerite arrows", "/max_lacerite_arrows"],
+]

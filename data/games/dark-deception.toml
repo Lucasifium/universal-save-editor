@@ -1,0 +1,33 @@
+name = "Dark Deception"
+tab = "Ring altar"
+accent = [130, 40, 60]
+kind = "Unreal Engine save (BP_DD_SaveGame_C)"
+markers = ["/Total Shards", "/Telepathy Upgrades"]
+subtitle = 'SaveSlot.sav from AppData\Roaming\DDeception\Saved\SaveGames. Level, lives, soul shards and powers. Close the game first.'
+tiles = [
+    ["Level", "/Player Level"],
+    ["Lives", "/Total Lives"],
+    ["Soul shards", "/Total Shards"],
+]
+
+[[sections]]
+title = "Unlocked powers"
+rows = [
+    ["Speed Boost", "/Speed Boost Unlock"],
+    ["Teleport", "/Teleport Unlock"],
+    ["Telepathy", "/Telepathy Unlock"],
+    ["Primal", "/Primal Unlock"],
+    ["Telekinesis", "/Telekinesis Unlock"],
+    ["Vanish", "/Vanish Unlock"],
+]
+
+[[sections]]
+title = "Power upgrades"
+rows = [
+    ["Speed Boost", "/Speed Boost Upgrades"],
+    ["Teleport", "/Teleport Upgrades"],
+    ["Telepathy", "/Telepathy Upgrades"],
+    ["Primal", "/Primal Upgrades"],
+    ["Telekinesis", "/Telekinesis Upgrades"],
+    ["Vanish", "/Vanish Upgrades"],
+]

@@ -1,0 +1,37 @@
+name = "Double Dragon Gaiden: Rise of the Dragons"
+tab = "Runs"
+accent = [220, 70, 50]
+kind = "Double Dragon Gaiden save"
+markers = ["/Numbers/tokens", "/Numbers/slot_cash0"]
+subtitle = '''stats from AppData\LocalLow\Secret Base\DoubleDragonGaiden_ROTD. Tokens, and the cash and continues of each saved run. Close the game first.'''
+tiles = [
+    ["Tokens", "/Numbers/tokens"],
+]
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Cash", "/Numbers/slot_cash0"],
+    ["Continues", "/Numbers/slot_continue0"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Cash", "/Numbers/slot_cash1"],
+    ["Continues", "/Numbers/slot_continue1"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Cash", "/Numbers/slot_cash2"],
+    ["Continues", "/Numbers/slot_continue2"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Cash", "/Numbers/slot_cash3"],
+    ["Continues", "/Numbers/slot_continue3"],
+]

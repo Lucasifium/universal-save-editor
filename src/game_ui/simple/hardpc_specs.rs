@@ -1,6 +1,6 @@
 //! Screens for PC games with packed or checksummed formats (see `crate::fmt`).
 
-use super::{List, Section, Shape, Spec, Table};
+use super::{List, Max, Section, Shape, Spec, Table};
 use crate::i18n::tx;
 
 pub const GTASA: Spec = Spec {
@@ -90,7 +90,7 @@ pub const LAST_REMNANT: Spec = Spec {
     accent: (150, 170, 210),
     kind: Some(crate::fmt::lastremnant::KIND),
     markers: &["/Player/Gold", "/Player/Battle Rank"],
-    subtitle: tx("savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet."),
+    subtitle: tx("savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here."),
     tiles: &[(tx("Gold"), "/Player/Gold"), (tx("Battle Rank"), "/Player/Battle Rank"), (tx("Monsters defeated"), "/Player/Monsters defeated")],
     sections: &[
     Section { title: tx("Player"), rows: &[
@@ -101,6 +101,319 @@ pub const LAST_REMNANT: Spec = Spec {
         (tx("Attempts"), "/Mr. Diggs/Attempts"), (tx("Most attempts allowed"), "/Mr. Diggs/Most attempts allowed"),
     ] },
     ],
+    lists: &[
+    List { title: tx("Consumables"), path: "/Consumables", shape: Shape::Map, names: &[], max: None },
+    List { title: tx("Materials"), path: "/Materials", shape: Shape::Map, names: &[], max: None },
+    List { title: tx("Monster parts"), path: "/Monster parts", shape: Shape::Map, names: &[], max: None },
+    List { title: tx("Captured monsters"), path: "/Captured monsters", shape: Shape::Map, names: &[], max: None },
+    List { title: tx("Recipes"), path: "/Recipes", shape: Shape::Map, names: &[], max: None },
+    List { title: tx("Other finds"), path: "/Other finds", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[],
+};
+
+// ------------------------------------------------------------------ Final Fantasy III (3D Remake)
+
+pub const FF3_3D: Spec = Spec {
+    name: "Final Fantasy III (3D Remake)",
+    tab: "Party",
+    accent: (90, 130, 220),
+    kind: Some(crate::fmt::ff3_3d::KIND),
+    markers: &["/Info/Saves in the file"],
+    subtitle: tx("SAVE.BIN from AppData\\Local\\FF3_Win32 (the 3D version on PC). It holds the three saves and the quicksave; pick one to edit its gil, party, jobs and items."),
+    tiles: &[(tx("Saves in the file"), "/Info/Saves in the file")],
+    sections: &[],
+    lists: &[],
+    tables: &[],
+};
+
+// ------------------------------------------------------------------ Final Fantasy IV: The After Years
+
+pub const FF4AY: Spec = Spec {
+    name: "Final Fantasy IV: The After Years",
+    tab: "Party",
+    accent: (150, 120, 220),
+    kind: Some(crate::fmt::ff4ay::KIND),
+    markers: &["/Info/Saves in the file"],
+    subtitle: tx("SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items."),
+    tiles: &[(tx("Saves in the file"), "/Info/Saves in the file")],
+    sections: &[],
+    lists: &[],
+    tables: &[],
+};
+
+// ------------------------------------------------------------------ Secret of Mana (2018)
+
+pub const SOM2018: Spec = Spec {
+    name: "Secret of Mana (2018)",
+    tab: "Party",
+    accent: (90, 170, 90),
+    kind: Some(crate::fmt::som2018::KIND),
+    markers: &["/Game/Money"],
+    subtitle: tx("slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills."),
+    tiles: &[(tx("Money"), "/Game/Money")],
+    sections: &[
+    Section { title: tx("Items"), rows: &[
+        (tx("Candy"), "/Items/Candy"), (tx("Chocolate"), "/Items/Chocolate"), (tx("Royal Jam"), "/Items/Royal Jam"),
+        (tx("Faerie Walnut"), "/Items/Faerie Walnut"), (tx("Medical Herb"), "/Items/Medical Herb"), (tx("Cup of Wishes"), "/Items/Cup of Wishes"),
+    ] },
+    ],
+    lists: &[],
+    tables: &[
+    Table { title: tx("Party"), path: "/Party", name: &[], cols: &[(tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("HP"), "/HP"), (tx("MP"), "/MP")], only: &[], names: &[] },
+    Table { title: tx("Weapon skills (100 per level)"), path: "/Weapons", name: &[], cols: &[(tx("Weapon level"), "/Level"), ("Randi", "/Randi"), ("Primm", "/Primm"), ("Popoi", "/Popoi")], only: &[], names: &[] },
+    Table { title: tx("Magic (100 per level)"), path: "/Magic", name: &[], cols: &[("Primm", "/Primm"), ("Popoi", "/Popoi")], only: &[], names: &[] },
+    ],
+};
+
+// ------------------------------------------------------------------ Stranger of Paradise: Final Fantasy Origin
+
+pub const SOPFFO: Spec = Spec {
+    name: "Stranger of Paradise: Final Fantasy Origin",
+    tab: "Materials",
+    accent: (200, 80, 70),
+    kind: Some(crate::fmt::sopffo::KIND),
+    markers: &["/Jobs"],
+    subtitle: tx("SAVEDATA.BIN from Documents\\My Games\\STRANGER OF PARADISE FINAL FANTASY ORIGIN. Materials, job crests, job experience and points, and the money and items of the Rift Labyrinth. Things you haven't found yet show up once you have one."),
+    tiles: &[("Gil", "/Money/Gil"), (tx("Dragon Treasure"), "/Money/Dragon Treasure"), (tx("Void Treasure"), "/Money/Void Treasure"), (tx("Manikin Material"), "/Money/Manikin Material")],
+    sections: &[],
+    lists: &[
+    List { title: tx("Materials"), path: "/Materials", shape: Shape::Map, names: &[], max: None },
+    List { title: tx("Job crests"), path: "/Crests", shape: Shape::Map, names: &[], max: None },
+    List { title: tx("Rift Labyrinth items"), path: "/Rift Labyrinth", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[
+    Table { title: tx("Job experience"), path: "/Jobs", name: &[], cols: &[(tx("Job points"), "/Job points"), (tx("Jack EXP"), "/Jack"), (tx("Ash EXP"), "/Ash"), (tx("Jed EXP"), "/Jed"), (tx("Neon EXP"), "/Neon"), (tx("Sophia EXP"), "/Sophia")], only: &[], names: &[] },
+    ],
+};
+
+// ------------------------------------------------------------------ Dragon Quest Builders 2
+
+pub const DQB2: Spec = Spec {
+    name: "Dragon Quest Builders 2",
+    tab: "Builder",
+    accent: (90, 150, 235),
+    kind: Some(crate::fmt::dqb2::KIND),
+    markers: &["/Builder/Level"],
+    subtitle: tx("CMNDAT.BIN from the folder of a save slot (B00, B01 or B02). The builder, mini medals, equipment and items. Buildings are in other files and don't open here."),
+    tiles: &[(tx("Level"), "/Builder/Level"), (tx("Experience"), "/Builder/Experience"), (tx("Mini medals"), "/Mini medals/Held"), (tx("Mini medals handed in"), "/Mini medals/Deposited")],
+    sections: &[
+    Section { title: tx("Stats"), rows: &[
+        (tx("Hit points"), "/Builder/Hit points"), (tx("Extra hit points"), "/Builder/Hit points bonus"), (tx("Attack"), "/Builder/Attack"), (tx("Defence"), "/Builder/Defence"),
+    ] },
+    Section { title: tx("Equipment"), rows: &[
+        (tx("Weapon"), "/Equipment/Weapon"), (tx("Hammer"), "/Equipment/Hammer"), (tx("Shield"), "/Equipment/Shield"), (tx("Armour"), "/Equipment/Armour"),
+    ] },
+    ],
+    lists: &[],
+    tables: &[],
+};
+
+// ------------------------------------------------------------------ Trails through Daybreak
+
+pub const DAYBREAK: Spec = Spec {
+    name: "The Legend of Heroes: Trails through Daybreak",
+    tab: "Party",
+    accent: (70, 130, 200),
+    kind: Some(crate::fmt::trails::DAYBREAK),
+    markers: &["/Party/Mira", "/Items"],
+    subtitle: tx("user.dat from the folder of a save. The party, L.G.C. alignment, sepith and items."),
+    tiles: &[(tx("Mira"), "/Party/Mira")],
+    sections: &[
+    TRAILS_DIFFICULTY,
+    Section { title: tx("L.G.C. alignment (points)"), rows: &[(tx("Law"), "/Alignment/Law"), (tx("Gray"), "/Alignment/Gray"), (tx("Chaos"), "/Alignment/Chaos")] },
+    ],
+    lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[TRAILS_PARTY],
+};
+
+pub const DAYBREAK2: Spec = Spec {
+    name: "The Legend of Heroes: Trails through Daybreak II",
+    tab: "Party",
+    accent: (190, 70, 90),
+    kind: Some(crate::fmt::trails::DAYBREAK_2),
+    markers: &["/Party/Mira", "/Items"],
+    subtitle: tx("user.dat from the folder of a save. The party, sepith and items."),
+    tiles: &[(tx("Mira"), "/Party/Mira"), (tx("S-Tokens"), "/Party/S-Tokens")],
+    sections: &[TRAILS_DIFFICULTY],
+    lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[TRAILS_PARTY],
+};
+
+pub const HORIZON: Spec = Spec {
+    name: "The Legend of Heroes: Trails beyond the Horizon",
+    tab: "Party",
+    accent: (90, 110, 210),
+    kind: Some(crate::fmt::trails::HORIZON),
+    markers: &["/Party/Mira", "/Items"],
+    subtitle: tx("user.dat from the folder of a save. The party, sepith and items."),
+    tiles: &[(tx("Mira"), "/Party/Mira"), (tx("G-Tokens"), "/Party/G-Tokens"), (tx("Casino tokens"), "/Party/Casino tokens")],
+    sections: &[TRAILS_DIFFICULTY],
+    lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[TRAILS_PARTY],
+};
+
+const TRAILS_DIFFICULTY: Section =
+    Section { title: tx("Difficulty"), rows: &[(tx("Command battles"), "/Party/Difficulty"), (tx("Field battles"), "/Party/Field difficulty")] };
+
+const TRAILS_PARTY: Table = Table {
+    title: tx("Characters"), path: "/Characters", name: &[],
+    cols: &[(tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("HP"), "/HP"), (tx("EP"), "/EP"), (tx("CP"), "/CP")], only: &[], names: &[],
+};
+
+// ------------------------------------------------------------------ Trails in the Sky 1st Chapter
+
+pub const SKY1ST: Spec = Spec {
+    name: "Trails in the Sky 1st Chapter",
+    tab: "Bracers",
+    accent: (200, 150, 60),
+    kind: Some(crate::fmt::trails::SKY_1ST),
+    markers: &["/Party/Mira", "/Items"],
+    subtitle: tx("user.dat from the folder of a save. The party, sepith and items."),
+    tiles: &[(tx("Mira"), "/Party/Mira")],
+    sections: &[Section { title: tx("Difficulty"), rows: &[(tx("Difficulty"), "/Party/Difficulty")] }],
+    lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[TRAILS_PARTY],
+};
+
+pub const SKY2ND: Spec = Spec {
+    name: "Trails in the Sky 2nd Chapter",
+    tab: "Bracers",
+    accent: (90, 150, 200),
+    kind: Some(crate::fmt::trails::SKY_2ND),
+    markers: &["/Party/Mira", "/Items"],
+    subtitle: tx("savedata from the folder of a save. The party, sepith and items."),
+    tiles: &[(tx("Mira"), "/Party/Mira"), (tx("Medals"), "/Party/Medals")],
+    sections: &[Section { title: tx("Difficulty"), rows: &[(tx("Difficulty"), "/Party/Difficulty")] }],
+    lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[TRAILS_PARTY],
+};
+
+// ------------------------------------------------------------------ Trails from Zero and to Azure
+
+pub const ZERO: Spec = Spec {
+    name: "Trails from Zero / Zero no Kiseki KAI",
+    tab: "Party",
+    accent: (80, 150, 120),
+    kind: Some(crate::fmt::ao::ZERO),
+    markers: &["/Party/Mira", "/Bonding"],
+    subtitle: tx("savedata.dat or NNN_save.bin. The party, bonds and sepith."),
+    tiles: &[(tx("Mira"), "/Party/Mira"), (tx("Medals"), "/Party/Medals")],
+    sections: &[Section { title: tx("Party"), rows: &[
+        (tx("Detective points (DP)"), "/Party/Detective points (DP)"), (tx("Difficulty"), "/Party/Difficulty"), (tx("Play time (seconds)"), "/Party/Play time (seconds)"),
+    ] }],
+    lists: &[
+    List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None },
+    List { title: tx("Bonds"), path: "/Bonding", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[
+    Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[
+        (tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("EP"), "/EP"), (tx("Max EP"), "/Max EP"), (tx("CP"), "/CP"),
+    ], only: &[], names: &[] },
+    Table { title: tx("Stats"), path: "/Characters", name: &[], cols: &[
+        (tx("Strength"), "/Strength"), (tx("Defence"), "/Defence"), (tx("Arts strength"), "/Arts strength"), (tx("Arts defence"), "/Arts defence"),
+    ], only: &[], names: &[] },
+    ],
+};
+
+pub const AZURE: Spec = Spec {
+    name: "Trails to Azure / Ao no Kiseki KAI",
+    tab: "Party",
+    accent: (60, 120, 190),
+    kind: Some(crate::fmt::ao::KIND),
+    markers: &["/Party/Mira", "/Bonding"],
+    subtitle: tx("savedata.dat or NNN_save.bin. The party, bonds, sepith and items."),
+    tiles: &[(tx("Mira"), "/Party/Mira"), (tx("Medals"), "/Party/Medals")],
+    sections: &[Section { title: tx("Party"), rows: &[
+        (tx("Detective points (DP)"), "/Party/Detective points (DP)"), (tx("Difficulty"), "/Party/Difficulty"), (tx("Play time (seconds)"), "/Party/Play time (seconds)"),
+    ] }],
+    lists: &[
+    List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None },
+    List { title: tx("Bonds"), path: "/Bonding", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[
+    Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[
+        (tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("EP"), "/EP"), (tx("Max EP"), "/Max EP"), (tx("CP"), "/CP"),
+    ], only: &[], names: &[] },
+    Table { title: tx("Stats"), path: "/Characters", name: &[], cols: &[
+        (tx("Strength"), "/Strength"), (tx("Defence"), "/Defence"), (tx("Arts strength"), "/Arts strength"), (tx("Arts defence"), "/Arts defence"),
+    ], only: &[], names: &[] },
+    ],
+};
+
+pub const REVERIE: Spec = Spec {
+    name: "The Legend of Heroes: Trails into Reverie",
+    tab: "Party",
+    accent: (150, 90, 190),
+    kind: Some(crate::fmt::reverie::KIND),
+    markers: &["/Party/Mira", "/Sepith", "/Items"],
+    subtitle: tx("saveNNN.dat. The money, sepith and items of the party you are playing."),
+    tiles: &[(tx("Mira"), "/Party/Mira")],
+    sections: &[],
+    lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[],
+};
+
+pub const CS2: Spec = Spec {
+    name: "The Legend of Heroes: Trails of Cold Steel II",
+    tab: "Party",
+    accent: (170, 60, 60),
+    kind: Some(crate::fmt::falcom_cs::KIND_CS2),
+    markers: &["/Party/Mira", "/Sepith", "/Items"],
+    subtitle: tx("saveNNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing."),
+    tiles: &[(tx("Mira"), "/Party/Mira")],
+    sections: &[],
+    lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[Table {
+        title: tx("Characters"), path: "/Characters", name: &[], only: &[],
+        cols: &[(tx("Level"), "/Level"), (tx("HP"), "/HP"), (tx("EP"), "/EP"), (tx("CP"), "/CP")],
+        names: &[],
+    }],
+};
+
+pub const CS3: Spec = Spec {
+    name: "The Legend of Heroes: Trails of Cold Steel III",
+    tab: "Party",
+    accent: (60, 100, 170),
+    kind: Some(crate::fmt::falcom_cs::KIND_CS3),
+    markers: &["/Party/Mira", "/Sepith", "/Items"],
+    subtitle: tx("saveNNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing."),
+    tiles: &[(tx("Mira"), "/Party/Mira")],
+    sections: &[],
+    lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[Table {
+        title: tx("Characters"), path: "/Characters", name: &[], only: &[],
+        cols: &[(tx("Level"), "/Level"), (tx("HP"), "/HP"), (tx("EP"), "/EP"), (tx("CP"), "/CP")],
+        names: &[],
+    }],
+};
+
+pub const CS4: Spec = Spec {
+    name: "The Legend of Heroes: Trails of Cold Steel IV",
+    tab: "Party",
+    accent: (190, 120, 50),
+    kind: Some(crate::fmt::falcom_cs::KIND_CS4),
+    markers: &["/Party/Mira", "/Sepith", "/Items"],
+    subtitle: tx("saveNNN.dat or autosaveNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing."),
+    tiles: &[(tx("Mira"), "/Party/Mira")],
+    sections: &[],
+    lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[Table {
+        title: tx("Characters"), path: "/Characters", name: &[], only: &[],
+        cols: &[(tx("Level"), "/Level"), (tx("HP"), "/HP"), (tx("EP"), "/EP"), (tx("CP"), "/CP")],
+        names: &[],
+    }],
+};
+
+pub const XANADU: Spec = Spec {
+    name: "Tokyo Xanadu eX+",
+    tab: "Party",
+    accent: (215, 60, 95),
+    kind: Some(crate::fmt::xanadu::KIND),
+    markers: &["/Party/Yen", "/Items"],
+    subtitle: tx("saveNNN.dat. The yen and items of the story you are playing."),
+    tiles: &[(tx("Yen"), "/Party/Yen")],
+    sections: &[],
     lists: &[],
     tables: &[],
 };
@@ -392,4 +705,35 @@ pub const NFSU2: Spec = Spec {
     ],
     lists: &[],
     tables: &[],
+};
+
+// ------------------------------------------------------------------ Triangle Strategy
+
+pub const TRIANGLE: Spec = Spec {
+    name: "Triangle Strategy",
+    tab: "Party",
+    accent: (170, 60, 60),
+    kind: Some(crate::fmt::triangle::KIND),
+    markers: &["/Money", "/Convictions"],
+    subtitle: tx("TRIANGLE_STRATEGY-SaveData_0.sav to SaveData_9.sav from Documents\\My Games\\TRIANGLE_STRATEGY\\Steam, the autosave too. Money, convictions, everyone's level, and what you carry. The other stats follow a new level in the next battle. Accessories can only go up, because some of them may be worn."),
+    tiles: &[(tx("Money"), "/Money"), (tx("Utility conviction"), "/Convictions/Utility"), (tx("Morality conviction"), "/Convictions/Morality"), (tx("Liberty conviction"), "/Convictions/Liberty")],
+    sections: &[
+    Section { title: tx("Convictions"), rows: &[
+        (tx("Utility conviction"), "/Convictions/Utility"), (tx("Morality conviction"), "/Convictions/Morality"), (tx("Liberty conviction"), "/Convictions/Liberty"),
+    ] },
+    ],
+    lists: &[
+    List { title: tx("Battle items"), path: "/Battle items", shape: Shape::Map, names: &[], max: None },
+    List { title: tx("Upgrade materials"), path: "/Upgrade materials", shape: Shape::Map, names: &[], max: Some(Max { ids: &[
+        "Iron", "Quality Iron", "Superior Iron", "Stone", "Quality Stone", "Superior Stone", "Timber", "Quality Timber", "Superior Timber", "Fiber",
+        "Quality Fiber", "Superior Fiber", "Silver", "Leather", "Oak", "Crystal", "Indestructible Stone", "Spider Silk", "Azure Crystal", "Obsidian",
+        "Parchment", "Meteorite Fragment", "Rare Thorn", "Curious Feather", "Lion's Heart", "Eternal Resin", "Electrum", "Sacred Bough", "Diamond",
+        "Jade", "Exotic Flower",
+    ], cap: 99, caps: &[], estimate: false, label: "", about: tx("Sets every upgrade material to 99, the most the game holds, including the ones you don't have yet.") }) },
+    List { title: tx("Medals"), path: "/Medals", shape: Shape::Map, names: &[], max: None },
+    List { title: tx("Accessories"), path: "/Accessories", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[
+    Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[(tx("Level"), "/Level"), (tx("Experience"), "/Experience")], only: &[], names: &[] },
+    ],
 };

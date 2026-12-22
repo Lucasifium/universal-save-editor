@@ -3,7 +3,7 @@ tab = "Crow"
 accent = [120, 140, 170]
 kind = ".NET BinaryFormatter (GameSave+GameSaveData)"
 markers = ["/intKeys/=?id=currency/value", "/boolKeys"]
-subtitle = 'Save_slot1.sav (2, 3) from AppData\LocalLow\Acid Nerve\DeathsDoor\SAVEDATA. Soul energy, the four stats, life seeds and shrine shards. Close the game first.'
+subtitle = 'Save_slot1.sav (2, 3) from AppData\LocalLow\Acid Nerve\DeathsDoor\SAVEDATA. Soul energy, the four stats, life seeds and shrine shards. Add weapons, spells, shiny things and doors. Close the game first.'
 tiles = [
     ["Soul energy", "/intKeys/=?id=currency/value"],
     ["Life seeds", "/intKeys/=?id=seed/value"],

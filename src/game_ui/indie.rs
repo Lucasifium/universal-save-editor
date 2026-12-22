@@ -43,7 +43,7 @@ pub fn is_silksong(root: &Value) -> bool {
     root.pointer("/playerData/silkMax").is_some() || root.pointer("/playerData/ShellShards").is_some()
 }
 
-const SS_ABILITIES: [(&str, &str); 9] = [
+const SS_ABILITIES: [(&str, &str); 11] = [
     ("Swift Step", "hasDash"),
     ("Cling Grip", "hasWalljump"),
     ("Drifter's Cloak", "hasBrolly"),
@@ -53,6 +53,8 @@ const SS_ABILITIES: [(&str, &str); 9] = [
     ("Needle Strike", "hasChargeSlash"),
     ("Silk Soar", "hasSuperJump"),
     ("Sylphsong", "HasBoundCrestUpgrader"),
+    ("Beastling Call", "UnlockedFastTravelTeleport"),
+    ("Elegy of the Deep", "hasNeedolinMemoryPowerup"),
 ];
 
 /// Crests whose name in the game differs from the save's id.
@@ -105,6 +107,7 @@ pub fn silksong(ui: &mut Ui, cx: &mut GameCtx) {
             cx.tile(ui, cap, &k(key), accent);
         }
     });
+    super::crafting::offer(super::Game::Silksong, ui, cx);
     if let (Some(h), Some(m)) = (cx.num(&k("health")), cx.num(&k("maxHealth"))) {
         meter(ui, "Masks", h, m, accent);
     }
@@ -172,53 +175,36 @@ pub fn silksong(ui: &mut Ui, cx: &mut GameCtx) {
             }
         }
     });
-    let tools = saved(cx, &k("Tools"));
-    if !tools.is_empty() {
-        panel(ui, &crate::i18n::trf("Tools ({0})", &[&tools.len()]), |ui| {
-            let q = filter(ui, "ss_tools");
-            let shown: Vec<&(usize, String)> = tools.iter().filter(|(_, n)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
-            let base = format!("{}/savedData", k("Tools"));
-            columns(ui, 300.0, shown.len(), |ui, j| {
-                let (i, name) = shown[j];
-                ui.horizontal(|ui| {
-                    cx.chip(ui, name, &format!("{base}/{i}/Data/IsUnlocked"), accent);
-                    let amount = format!("{base}/{i}/Data/AmountLeft");
-                    if cx.int(&amount).is_some_and(|n| n > 0) || cx.modified(&amount) {
-                        ui.weak("\u{00D7}");
-                        cx.compact(ui, &amount, 48.0);
-                    }
-                });
-            });
-            ui.weak(tr("Lit = you have the tool. The number is how many uses it has left (for tools that run out)."));
-        });
-    }
+    super::team_cherry::tools(ui, cx);
     let liquids = saved(cx, &k("ToolLiquids"));
     let items = saved(cx, &k("Collectables"));
     columns(ui, 340.0, 2, |ui, i| {
         if i == 0 && !liquids.is_empty() {
             panel(ui, "Refills", |ui| {
-                let list: Vec<(&str, String)> = liquids.iter().map(|(j, n)| (n.as_str(), format!("{}/savedData/{j}/Data/RefillsLeft", k("ToolLiquids")))).collect();
+                let list: Vec<(&str, String)> = liquids.iter().map(|(j, n)| (super::team_cherry::tool_name(n), format!("{}/savedData/{j}/Data/RefillsLeft", k("ToolLiquids")))).collect();
                 rows(ui, cx, "ss_liquids", &list, 90.0);
             });
             panel(ui, "Where you are", |ui| {
                 rows(ui, cx, "ss_where", &[("Bench scene", k("respawnScene"))], 140.0);
             });
         }
-        if i == 1 && !items.is_empty() {
+        if i == 1 && cx.get(&format!("{}/savedData", k("Collectables"))).is_some() {
             panel(ui, "Items", |ui| {
                 let q = filter(ui, "ss_items");
                 let names: Vec<(String, String)> = items
                     .iter()
-                    .filter(|(_, n)| q.is_empty() || n.to_lowercase().contains(&q))
-                    .map(|(j, n)| (n.replace('_', " "), format!("{}/savedData/{j}/Data/Amount", k("Collectables"))))
+                    .map(|(j, n)| (super::team_cherry::item_name(n), format!("{}/savedData/{j}/Data/Amount", k("Collectables"))))
+                    .filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q))
                     .collect();
                 egui::ScrollArea::vertical().show_list(ui, "ss_items_scroll", 320.0, |ui| {
                     let list: Vec<(&str, String)> = names.iter().map(|(n, p)| (n.as_str(), p.clone())).collect();
                     rows(ui, cx, "ss_items", &list, 90.0);
                 });
+                super::team_cherry::add_items(ui, cx);
             });
         }
     });
+    super::team_cherry::silksong(ui, cx, accent);
 }
 
 // ------------------------------------------------------------------ Undertale

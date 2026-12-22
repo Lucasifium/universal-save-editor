@@ -72,9 +72,12 @@ impl App {
         };
         // The format may have adjusted the value (e.g. rounded to a 32-bit float).
         let v = self.doc.as_ref().and_then(|d| root(&d.content)).and_then(|r| r.pointer(&ptr)).cloned().unwrap_or(v);
+        let copies = if before == v { vec![] } else { self.set_copies(&ptr, &v) };
         if before == v && derived.is_empty() {
             return Ok(false);
         }
+        let named = derived.len();
+        let derived: Vec<_> = derived.into_iter().chain(copies).collect();
         // Typing in one box is one step; two entries added to one list are two.
         let merge = !v.is_array() && matches!(&self.last_edit, Some((p, t)) if *p == ptr && now - t < 1.5);
         let mut dropped = false;
@@ -104,8 +107,8 @@ impl App {
         // With its step gone, the next edit of this value starts a step of its own: merged into
         // the step before (an earlier edit, or one from before a mass edit), undo would skip a state.
         self.last_edit = if dropped { None } else { Some((ptr, now)) };
-        if !derived.is_empty() {
-            let names: Vec<String> = derived.iter().map(|(p, _, _)| p.rsplit('/').next().unwrap_or("").replace("~1", "/").replace("~0", "~")).collect();
+        if named > 0 {
+            let names: Vec<String> = derived[..named].iter().map(|(p, _, _)| p.rsplit('/').next().unwrap_or("").replace("~1", "/").replace("~0", "~")).collect();
             self.info(trf("Also updated: {0}.", &[&names.join(", ")]));
         } else if aliases > 0 {
             self.info(if aliases == 1 {
@@ -115,6 +118,30 @@ impl App {
             });
         }
         Ok(true)
+    }
+
+    /// Some games keep a value in two places. Sets the other places of the one at `ptr`, and
+    /// returns what changed as (path, before, after). Back at the file's value, they go back too.
+    fn set_copies(&mut self, ptr: &str, v: &Value) -> Vec<(String, Value, Value)> {
+        let Some(Doc { game: Some(crate::game_ui::Game::Simple(i)), .. }) = &self.doc else { return vec![] };
+        let copies = self.doc.as_ref().and_then(|d| root(&d.content)).map_or_else(Vec::new, |r| crate::game_ui::simple::copies(*i, r, ptr));
+        let mut out = vec![];
+        for to in copies {
+            let Some(d) = &self.doc else { break };
+            let Some(old) = root(&d.content).and_then(|r| r.pointer(&to)) else { continue };
+            let saved = root(&d.baseline).filter(|b| b.pointer(ptr) == Some(v)).and_then(|b| b.pointer(&to));
+            let new = match saved {
+                Some(s) => s.clone(),
+                None if old.is_boolean() => Value::Bool(v.as_f64().is_some_and(|n| n > 0.0)),
+                None => crate::game_ui::simple::choices::same_kind(v, old),
+            };
+            if *old != new {
+                if let Ok(Some((before, _))) = self.set_value(&to, new.clone()) {
+                    out.push((to, before, new));
+                }
+            }
+        }
+        out
     }
 
     pub(super) fn apply_bytes(&mut self, off: usize, bytes: Vec<u8>) {
@@ -207,6 +234,10 @@ impl App {
                     }
                     for (p, b, a) in extra.iter() {
                         t.set_plain(p, if undo { b.clone() } else { a.clone() });
+                    }
+                } else if set.is_ok() {
+                    for (p, b, a) in extra {
+                        let _ = self.set_value(p, if undo { b.clone() } else { a.clone() });
                     }
                 }
                 let mut out: Vec<String> = extra.iter().map(|(p, _, _)| p.clone()).collect();

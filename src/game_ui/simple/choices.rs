@@ -15,6 +15,8 @@ pub const CHOICES: &[Choice] = &[
     Choice { spec: "Farming Simulator 19, 22 and 25: savegame", caption: "Difficulty", ptr: "/careerSavegame/settings/difficulty", levels: &[("Easy", 1), ("Normal", 2), ("Hard", 3)] },
     Choice { spec: "Farming Simulator 17", caption: "Difficulty", ptr: "/careerSavegame/settings/difficulty", levels: &[("Easy", 1), ("Normal", 2), ("Hard", 3)] },
     Choice { spec: "Farming Simulator 15", caption: "Difficulty", ptr: "/careerSavegame/@difficulty", levels: &[("Easy", 1), ("Normal", 2), ("Hard", 3)] },
+    Choice { spec: "Farming Simulator 2013", caption: "Difficulty", ptr: "/careerSavegame/@difficulty", levels: &[("Easy", 1), ("Normal", 2), ("Hard", 3)] },
+    Choice { spec: "Farming Simulator 2011", caption: "Difficulty", ptr: "/careerSavegame/@difficulty", levels: &[("Easy", 1), ("Normal", 2), ("Hard", 3)] },
     Choice { spec: "Kingdom Rush and Kingdom Rush Frontiers", caption: "Difficulty", ptr: "/difficulty", levels: &[("Casual", 1), ("Normal", 2), ("Veteran", 3), ("Impossible", 4)] },
     Choice { spec: "Kingdom Rush Origins", caption: "Difficulty", ptr: "/difficulty", levels: &[("Casual", 1), ("Normal", 2), ("Veteran", 3), ("Impossible", 4)] },
     Choice { spec: "Kingdom Rush 5: Alliance TD", caption: "Difficulty", ptr: "/difficulty", levels: &[("Casual", 1), ("Normal", 2), ("Veteran", 3), ("Impossible", 4)] },
@@ -35,6 +37,7 @@ pub struct Pick {
 use crate::fmt::rogue2_names as rl2;
 
 pub const PICKS: &[Pick] = &[
+    Pick { spec: "Ghostrunner", caption: "Equipped sword", ptr: "/Swords/SelectedID", none: None, names: GHOSTRUNNER_SWORDS },
     Pick { spec: "Rogue Legacy 2", caption: "Class", ptr: "/CurrentCharacter/ClassType/value__", none: None, names: rl2::CLASSES },
     Pick { spec: "Rogue Legacy 2", caption: "Weapon", ptr: "/CurrentCharacter/Weapon/value__", none: None, names: rl2::WEAPONS },
     Pick { spec: "Rogue Legacy 2", caption: "Talent", ptr: "/CurrentCharacter/Talent/value__", none: None, names: rl2::TALENTS },
@@ -43,11 +46,53 @@ pub const PICKS: &[Pick] = &[
     Pick { spec: "Rogue Legacy 2", caption: "Second trait", ptr: "/CurrentCharacter/TraitTwo/value__", none: Some("No trait"), names: rl2::TRAITS },
 ];
 
+/// Swords 15 to 21 came with updates and have no public name, so they aren't offered.
+const GHOSTRUNNER_SWORDS: &[(i64, &str)] = &[(0, "Seisouken"), (1, "TsuruGR-74"), (2, "Sentinel"), (3, "Twilight Seisouken"), (4, "Yama"), (5, "Kinteki Seisouken"), (6, "Venom TsuruGR"), (7, "Vintage Sentinel"), (8, "TsuruGR Nini-chan"), (9, "Modified Carbon Yama"), (10, "Izanami"), (11, "Void Dragon TsuruGR"), (12, "Izanami Unchained"), (13, "Dharma Street Yama"), (14, "Chrome Izanami")];
+
 /// Values the game keeps twice: `(screen, edited value, copy)`. When the first is changed the copy
-/// is set to the same number, so the two never disagree.
+/// is set to the same number, so the two never disagree. A copy that is a yes or no ("owned" beside
+/// a count) is set to whether the number is above 0, and a copy kept as text stays text.
 pub const MIRRORS: &[(&str, &str, &str)] = &[
+    ("The Banner Saga", "/caravans/=?name=rookcaravan/legend/renown", "/caravans/=?name=rookcaravan/vars/renown"),
+    ("The Banner Saga", "/caravans/=?name=hakoncaravan/legend/renown", "/caravans/=?name=hakoncaravan/vars/renown"),
+    ("The Banner Saga 2", "/caravans/=?name=hero_caravan/legend/renown", "/caravans/=?name=hero_caravan/vars/renown"),
+    ("The Banner Saga 2", "/caravans/=?name=bolverk_caravan/legend/renown", "/caravans/=?name=bolverk_caravan/vars/renown"),
+    ("The Banner Saga 2", "/caravans/=?name=iver_caravan/legend/renown", "/caravans/=?name=iver_caravan/vars/renown"),
+    ("The Banner Saga 3", "/caravans/=?name=hero_caravan/legend/renown", "/caravans/=?name=hero_caravan/vars/renown"),
+    ("The Banner Saga 3", "/caravans/=?name=iver_caravan/legend/renown", "/caravans/=?name=iver_caravan/vars/renown"),
     ("House Flipper", "/moneyProgress/Money", "/moneyProgress/_money"),
+    ("The Dark Occult", "/Talisman_Count", "/PlayerAttributes/TalismansCounter_10_5B787EE648A7B5756FFEFD93C26DEDCF"),
+    ("Ultimate Fishing Simulator", "/BAIT_MAGGOT_01_amount", "/BAIT_MAGGOT_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_RED_WORM_01_amount", "/BAIT_RED_WORM_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_WAX_WORM_01_amount", "/BAIT_WAX_WORM_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_LEECH_01_amount", "/BAIT_LEECH_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_FLY_01_amount", "/BAIT_FLY_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_DRAGONFLY_01_amount", "/BAIT_DRAGONFLY_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_GRASS_HOPPER_01_amount", "/BAIT_GRASS_HOPPER_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_BREAD_01_amount", "/BAIT_BREAD_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_CORN_01_amount", "/BAIT_CORN_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_PEA_01_amount", "/BAIT_PEA_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_CHEESE_01_amount", "/BAIT_CHEESE_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_DOUGH_BALL_01_amount", "/BAIT_DOUGH_BALL_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_SEMOLINA_BALL_01_amount", "/BAIT_SEMOLINA_BALL_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_MARSHMALLOW_01_amount", "/BAIT_MARSHMALLOW_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_ARTIFICIAL_EGG_01_amount", "/BAIT_ARTIFICIAL_EGG_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_NATURAL_EGG_01_amount", "/BAIT_NATURAL_EGG_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_CUTBAIT_01_amount", "/BAIT_CUTBAIT_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_CUTBAIT_02_amount", "/BAIT_CUTBAIT_02_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_YOUNG_FISH_S_01_amount", "/BAIT_YOUNG_FISH_S_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_YOUNG_FISH_M_01_amount", "/BAIT_YOUNG_FISH_M_01_isBought"),
+    ("Ultimate Fishing Simulator", "/BAIT_YOUNG_FISH_L_01_amount", "/BAIT_YOUNG_FISH_L_01_isBought"),
 ];
+
+/// `v` in the form `old` has: a number the save also keeps as text stays text there.
+pub fn same_kind(v: &serde_json::Value, old: &serde_json::Value) -> serde_json::Value {
+    match (v, old) {
+        (serde_json::Value::Number(n), serde_json::Value::String(_)) => n.to_string().into(),
+        (serde_json::Value::String(t), serde_json::Value::Number(_)) => t.parse::<serde_json::Number>().map_or_else(|_| old.clone(), Into::into),
+        _ => v.clone(),
+    }
+}
 
 /// Tables whose rows are named by an id that another list of the same save explains:
 /// `(screen, table path, [(list path, pointer of the id inside an entry, pointer of the name)])`.

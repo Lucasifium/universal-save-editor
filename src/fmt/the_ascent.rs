@@ -24,7 +24,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 /// The property list at `at` the way Unreal 4 writes it, up to its closing "None", and where it ends.
-fn props(d: &[u8], mut at: usize) -> Option<(Props, usize)> {
+pub(super) fn props(d: &[u8], mut at: usize) -> Option<(Props, usize)> {
     let mut out = Props::new();
     loop {
         let (name, next) = text(d, at)?;
@@ -51,7 +51,7 @@ fn props(d: &[u8], mut at: usize) -> Option<(Props, usize)> {
 }
 
 /// Where the first element of an array of structs starts, and how many there are.
-fn structs(d: &[u8], p: &Prop) -> Option<(usize, usize)> {
+pub(super) fn structs(d: &[u8], p: &Prop) -> Option<(usize, usize)> {
     let n = u32_at(d, p.at).filter(|&n| p.ty == "ArrayProperty" && n <= p.end - p.at)?;
     let at = text(d, text(d, p.at + 4)?.1)?.1;
     let at = text(d, at + 8)?.1 + 17;

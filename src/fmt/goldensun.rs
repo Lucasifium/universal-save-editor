@@ -202,6 +202,9 @@ pub fn item_name(g: Game, id: u16) -> String {
     }
 }
 
+/// What the blacksmith of The Lost Age forges.
+pub const FORGEABLE: [&str; 9] = ["Tear Stone", "Star Dust", "Sylph Feather", "Dragon Skin", "Salamander Tail", "Golem Core", "Mythril Silver", "Dark Matter", "Orihalcon"];
+
 pub fn is_stackable(g: Game, id: u16) -> bool {
     tables().stackable[gi(g)].contains(&id)
 }
@@ -667,5 +670,12 @@ mod tests {
         }
         println!("{n} saves checked");
         assert!(n > 0);
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("flash", &flash(Game::GoldenSun, 0, 3, 7), 30);
+        crate::edit_fuzz::edits_hold("flash", &flash(Game::LostAge, 0, 1, 3), 30);
     }
 }

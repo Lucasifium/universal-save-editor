@@ -10,6 +10,7 @@ pub fn all() -> Vec<&'static str> {
         tr("Talent"),
         tr("Spell"),
         tr("First trait"),
+        tr("Equipped sword"),
         tr("Second trait"),
         tr("No trait"),
         tr("Heir"),
@@ -372,7 +373,7 @@ pub fn all() -> Vec<&'static str> {
         tr("Bloodstone"),
         tr("Finished games"),
         tr("Wizard"),
-        tr("GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time and the unlocked outfits. Close the game first."),
+        tr("GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first."),
         tr("Chaos gems"),
         tr("Chaos gem limit"),
         tr("Tutorial cleared"),
@@ -423,7 +424,7 @@ pub fn all() -> Vec<&'static str> {
         tr("Battles entered"),
         tr("SOS_SaveSlotN.sos from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\Sea of Stars (JSON behind a length prefix, unpacked and packed again). The party's level and experience, gold and the number of deaths. Close the game first."),
         tr("Ninja"),
-        tr("SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's play time, deaths and New Game Plus. Close the game first."),
+        tr("SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first."),
         tr("Save slot 1"),
         tr("Save slot 2"),
         tr("Save slot 3"),
@@ -536,5 +537,6 @@ pub fn all() -> Vec<&'static str> {
         tr("None"),
         tr("Blade level"),
         tr("+99 with star"),
+        tr("Raises the sticks, clay, boards, metal ingots, plates and nails, coal, flax, cloth, leather, resin, rope and other crafting materials here to one full stack each: 64 for most, 32 for firewood, flax, cloth and nails, 16 for ingots and rope, 8 for metal plates and 128 for feathers. Food, tools, gears, blocks and ores are left alone."),
     ]
 }

@@ -2,8 +2,8 @@
 //! name, A to Z. Ticking adds the id to the end of the array and unticking takes it out, as one
 //! edit of the whole array, so Undo and Revert put the list back in one step.
 //!
-//! Only a plain JSON save can grow or shrink an array; in any other save the list is shown
-//! without ticks to change. Ids the spec does not name as free to change (story and quest items,
+//! A plain JSON save can grow or shrink any array, another save only those its format says it
+//! can; elsewhere the list is shown without ticks to change. Ids the spec does not name as free to change (story and quest items,
 //! which can break the game when owned early or lost) are shown only while owned, and an id that
 //! is also in one of the `keep` arrays (worn or equipped) can't be taken out.
 
@@ -15,17 +15,24 @@ use eframe::egui::{self, RichText, Ui};
 use serde_json::Value;
 use std::collections::HashSet;
 
-/// The ids an array holds, or `None` when it isn't an array of text ids.
+/// An id as text; a game may number its things.
+fn id_text(v: &Value) -> Option<String> {
+    v.as_str().map(str::to_string).or_else(|| v.as_i64().map(|n| n.to_string()))
+}
+
+/// The ids an array holds, or `None` when it isn't an array of ids.
 pub(super) fn ids_of(v: Option<&Value>) -> Option<Vec<String>> {
-    v?.as_array()?.iter().map(|e| e.as_str().map(str::to_string)).collect()
+    v?.as_array()?.iter().map(id_text).collect()
 }
 
 /// The array with `id` added at the end (`on`) or every copy of it taken out; other entries
 /// keep their order.
 pub(super) fn toggled(arr: &[Value], id: &str, on: bool) -> Vec<Value> {
-    let mut out: Vec<Value> = arr.iter().filter(|e| on || e.as_str() != Some(id)).cloned().collect();
-    if on && !arr.iter().any(|e| e.as_str() == Some(id)) {
-        out.push(Value::from(id));
+    let is = |e: &Value| id_text(e).as_deref() == Some(id);
+    let mut out: Vec<Value> = arr.iter().filter(|e| on || !is(e)).cloned().collect();
+    if on && !arr.iter().any(is) {
+        let number = id.parse::<i64>().ok().filter(|_| !arr.iter().any(Value::is_string));
+        out.push(number.map_or_else(|| Value::from(id), Value::from));
     }
     out
 }
@@ -43,9 +50,10 @@ pub(super) struct Row {
 /// can take them), named ones A to Z and ids without a name after them.
 pub(super) fn rows(cx: &GameCtx, l: &List) -> Option<Vec<Row>> {
     let Shape::Ids { free, keep } = &l.shape else { return None };
-    let owned = ids_of(cx.get(&resolve(cx.root, l.path)))?;
+    let path = resolve(cx.root, l.path);
+    let owned = ids_of(cx.get(&path))?;
     let worn: HashSet<String> = keep.iter().filter_map(|k| ids_of(cx.get(&resolve(cx.root, k)))).flatten().collect();
-    let growable = cx.tree.is_none();
+    let growable = cx.tree.is_none() || cx.can_edit(&path);
     let name = |id: &str| l.names.iter().find(|(i, _)| *i == id).map(|(_, n)| n.to_string());
     let mut seen = HashSet::new();
     let mut out: Vec<Row> = owned
@@ -108,7 +116,7 @@ pub(super) fn show(ui: &mut Ui, cx: &mut GameCtx, i: u16, li: usize, l: &List) {
                         if let Some(Value::Array(a)) = cx.get(&path) {
                             let next = toggled(a, &r.id, on);
                             // Back to what the save held: the save's own order too, so it reads unchanged.
-                            let held = |v: &[Value]| v.iter().filter_map(|e| e.as_str().map(str::to_string)).collect::<HashSet<String>>();
+                            let held = |v: &[Value]| v.iter().filter_map(id_text).collect::<HashSet<String>>();
                             let next = match cx.baseline.pointer(&path) {
                                 Some(Value::Array(base)) if held(base) == held(&next) && base.len() == next.len() => base.clone(),
                                 _ => next,
@@ -147,6 +155,8 @@ mod tests {
         assert_eq!(toggled(&a, "A1", true), a, "already owned: unchanged");
         assert_eq!(toggled(&a, "A1", false), vec![json!("Q1")]);
         assert_eq!(toggled(&a, "Z9", false), a, "not owned: unchanged");
+        assert_eq!(toggled(&[json!(97)], "3", true), vec![json!(97), json!(3)], "numbers stay numbers");
+        assert_eq!(toggled(&[json!(97), json!(3)], "97", false), vec![json!(3)]);
     }
 
     #[test]
@@ -166,7 +176,7 @@ mod tests {
 
     #[test]
     fn a_save_that_is_not_an_array_of_ids_shows_nothing() {
-        for v in [json!({"inv": {"own": [1, 2]}}), json!({"inv": {"own": {"A1": 1}}}), json!({"inv": {}})] {
+        for v in [json!({"inv": {"own": [1.5, 2]}}), json!({"inv": {"own": {"A1": 1}}}), json!({"inv": {}})] {
             assert!(rows(&cx(&v), &LIST).is_none());
         }
     }

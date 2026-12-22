@@ -246,7 +246,7 @@ pub fn re_slot(ui: &mut Ui, cx: &mut GameCtx) {
                         if id == 0 {
                             continue;
                         }
-                        ui.label(format!("#{id:08x}"));
+                        ui.label(crate::fmt::re_requiem::name(id as u32).map_or_else(|| format!("#{id:08x}"), str::to_string));
                         cx.cell(ui, &format!("{ip}/_Stock"), 80.0);
                         // Ammunition in a weapon, or a pouch's contents.
                         let inner = format!("{ip}/_StorageItems/0/_AmountSaveData/_Stock");
@@ -261,7 +261,7 @@ pub fn re_slot(ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
     }
-    ui.weak(tr("Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab."));
+    ui.weak(tr("Everything else is in the Values tab."));
 }
 
 // ------------------------------------------------------------------ Hogwarts Legacy
@@ -1840,9 +1840,44 @@ pub fn ff7_remake(ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
         });
-        ui.weak(tr("Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes."));
+        if game.contains("Rebirth") {
+            ui.weak(tr("Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes."));
+        } else {
+            ui.weak(tr("The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes."));
+        }
     });
+    ff7r_weapons(ui, cx);
     ff7r_inventory(ui, cx);
+}
+
+/// FF7 Remake: which weapons the party has, and the missing ones to add.
+fn ff7r_weapons(ui: &mut Ui, cx: &mut GameCtx) {
+    let all: Vec<(String, String, String)> = keys_of(cx, "/Weapons")
+        .into_iter()
+        .flat_map(|who| {
+            let p = join("/Weapons", &who);
+            keys_of(cx, &p).into_iter().map(|w| (who.clone(), join(&p, &w), w)).collect::<Vec<_>>()
+        })
+        .collect();
+    if all.is_empty() {
+        return;
+    }
+    panel(ui, "Weapons", |ui| {
+        egui::Grid::new("ff7r_weapons").num_columns(3).striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
+            crate::widgets::header_row(ui, "ff7r_weapons", ["Character", "Weapon", ""].map(crate::i18n::tr_any));
+            for (who, p, name) in &all {
+                ui.label(who); // i18n-ok: a name from the save
+                ui.label(name); // i18n-ok: a name from the save
+                if cx.text(p).as_deref() == Some("Owned") {
+                    ui.label(tr("Owned"));
+                } else {
+                    cx.compact(ui, p, 100.0);
+                }
+                ui.end_row();
+            }
+        });
+        ui.weak(tr("An added weapon has no upgrades and empty materia slots, like one you just found."));
+    });
 }
 
 /// FF7 Remake / Rebirth: owned materia (level, AP, remove) and materia to add.
@@ -1862,7 +1897,7 @@ fn ff7r_materia(ui: &mut Ui, cx: &mut GameCtx) {
                     ui.label(m.as_str());
                     cx.compact(ui, &join(&p, "Level"), 40.0);
                     cx.compact(ui, &join(&p, "AP"), 70.0);
-                    ui.label(cx.text(&join(&p, "Equipped")).unwrap_or_default());
+                    ui.label(if cx.text(&join(&p, "Equipped")).as_deref() == Some("Yes") { tr("Yes") } else { "" });
                     let rm = join("/Remove materia", m);
                     if cx.get(&rm).is_some() {
                         cx.compact(ui, &rm, 100.0);
@@ -1874,7 +1909,7 @@ fn ff7r_materia(ui: &mut Ui, cx: &mut GameCtx) {
             });
         });
         crate::widgets::sticky_headers(ui, "ff7r_materia", area.inner_rect);
-        ui.weak(tr("Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. In Rebirth, level and AP can be changed up to the materia's top level."));
+        ui.weak(tr("Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. Level and AP go up to the materia's top level. In Remake, AP counts from the last level, so it stays below what the next level takes."));
     });
     let add = "/Add materia";
     let kinds = keys_of(cx, add);
@@ -1899,6 +1934,27 @@ fn ff7r_materia(ui: &mut Ui, cx: &mut GameCtx) {
     });
 }
 
+/// The name of an inventory category in the language in use.
+fn ff7r_group(name: &str) -> &str {
+    match name {
+        "Items" => tr("Items"),
+        "Key items" => tr("Key items"),
+        "Armor" => tr("Armor"),
+        "Accessories" => tr("Accessories"),
+        "Music" => tr("Music"),
+        "Materials" => tr("Materials"),
+        "Currencies" => tr("Currencies"),
+        "Outfits" => tr("Outfits"),
+        "Transmuter chips" => tr("Transmuter chips"),
+        "Folios and manuscripts" => tr("Folios and manuscripts"),
+        "Chocobo gear" => tr("Chocobo gear"),
+        "Queen's Blood cards" => tr("Queen's Blood cards"),
+        "Treasure Trove" => tr("Treasure Trove"),
+        "Other" => tr("Other"),
+        _ => name,
+    }
+}
+
 /// FF7 Remake / Rebirth: the inventory by category (amounts, remove) and items to add.
 fn ff7r_inventory(ui: &mut Ui, cx: &mut GameCtx) {
     let groups = keys_of(cx, "/Inventory");
@@ -1906,7 +1962,7 @@ fn ff7r_inventory(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     panel(ui, "Inventory", |ui| {
-        let labels: Vec<String> = groups.iter().map(|g| format!("{g} ({})", keys_of(cx, &join("/Inventory", g)).len())).collect();
+        let labels: Vec<String> = groups.iter().map(|g| format!("{} ({})", ff7r_group(g), keys_of(cx, &join("/Inventory", g)).len())).collect();
         let t = tabs(ui, "ff7r_inv_tab", &labels);
         let g = &groups[t.min(groups.len() - 1)];
         let q = filter_box(ui, "ff7r_inv", tr("e.g. Potion, Bangle"));
@@ -1945,7 +2001,8 @@ fn ff7r_inventory(ui: &mut Ui, cx: &mut GameCtx) {
                 continue;
             }
             let chosen = rows.iter().filter(|(_, p)| cx.text(p).is_some_and(|v| v != "Don't add")).count();
-            let title = if chosen > 0 { trf("{0} ({1}, {2} to add)", &[c, &rows.len(), &chosen]) } else { format!("{c} ({})", rows.len()) };
+            let name = ff7r_group(c);
+            let title = if chosen > 0 { trf("{0} ({1}, {2} to add)", &[&name, &rows.len(), &chosen]) } else { format!("{name} ({})", rows.len()) };
             egui::CollapsingHeader::new(title).id_salt(("ff7r_add", c.as_str())).default_open(!q.is_empty()).show(ui, |ui| {
                 value_rows(ui, cx, &format!("ff7r_add_{c}"), &rows);
             });
@@ -2830,6 +2887,7 @@ fn p5r_bonds(ui: &mut Ui, cx: &mut GameCtx) {
 
 fn p5r_items(ui: &mut Ui, cx: &mut GameCtx) {
     const ORDER: [&str; 9] = ["Consumables", "Materials and treasures", "Skill cards", "Melee weapons", "Guns", "Armour", "Accessories", "Outfits", "Key items"];
+    crafting::offer(Game::P5r, ui, cx);
     persona_items(ui, cx, "", "p5r_items", &ORDER, tr("How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown, not changed. Items the name list doesn't know show by their item number."));
 }
 

@@ -807,6 +807,28 @@ fn saving_again_and_undoing_after_a_save_keep_every_version() {
     assert_eq!(backed_up(&path)[0], third);
 }
 
+/// What a save added has no place to be undone from; other steps keep their undo.
+#[test]
+fn undo_after_a_save_leaves_out_what_was_added_to_it() {
+    let _l = locks();
+    let s = Scratch::new("undo-added");
+    let ctx = window();
+    let path = s.0.join("Profile1.sav");
+    std::fs::write(&path, crate::fmt::luabins::tests::small_hades()).unwrap();
+    let mut app = App::with(&ctx, Settings::default(), false);
+    app.load(&path);
+    let (axe, shards) = ("/Unlocks/Weapons/Moonstone Axe/Unlocked", "/GameState/Resources/MemPointsCommon");
+    app.apply_edit(shards.into(), json!(60), 0.0);
+    app.apply_edit(axe.into(), json!(true), 10.0);
+    app.save_to(&path);
+    assert_eq!(value(&app, axe), Some(json!(true)));
+    app.undo_redo(true);
+    assert_eq!((value(&app, axe), value(&app, shards)), (Some(json!(true)), Some(json!(50))));
+    app.save_to(&path);
+    assert!(!app.dirty);
+    assert_eq!(value(&app, "/GameState/WeaponsUnlocked/WeaponAxe"), Some(json!(true)));
+}
+
 #[test]
 fn save_as_backs_up_the_file_it_replaces_and_a_failed_one_changes_nothing() {
     let _l = locks();
@@ -1560,4 +1582,45 @@ fn the_check_before_writing_reads_the_values_even_past_the_limit() {
     let (bytes, check) = super::saving::build_save(&d.layers, &d.content, &opts).expect("saves");
     assert_eq!(bytes, formats::encode(&d.layers, &d.content).unwrap());
     assert!(matches!(check.content, Content::Json { .. }));
+}
+
+/// A value the game keeps in two places: the copy follows in the same undo step, and goes back
+/// to what the file held when the value does.
+#[test]
+fn a_value_kept_twice_changes_undoes_and_reverts_as_one() {
+    use crate::game_ui::{simple, Game};
+    let _l = locks();
+    let s = Scratch::new("copies");
+    let ctx = window();
+    let path = s.0.join("save.json");
+    let screen = |name: &str| (0..simple::all().len() as u16).find(|i| simple::all()[*i as usize].name == name).map(Game::Simple);
+    for (name, json, from, to, new, copy) in [
+        ("House Flipper", json!({"moneyProgress": {"Money": 50, "_money": 50}}), "/moneyProgress/Money", "/moneyProgress/_money", json!(90), json!(90)),
+        ("Ultimate Fishing Simulator", json!({"BAIT_CORN_01_amount": 0, "BAIT_CORN_01_isBought": false}), "/BAIT_CORN_01_amount", "/BAIT_CORN_01_isBought", json!(5), json!(true)),
+        ("Ultimate Fishing Simulator", json!({"BAIT_CORN_01_amount": 5, "BAIT_CORN_01_isBought": true}), "/BAIT_CORN_01_amount", "/BAIT_CORN_01_isBought", json!(0), json!(false)),
+        (
+            "The Banner Saga",
+            json!({"saga_id": "saga1", "cast_info": {}, "caravans": [{"name": "other"}, {"name": "rookcaravan", "legend": {"renown": 7}, "vars": {"renown": "7"}}]}),
+            "/caravans/1/legend/renown",
+            "/caravans/1/vars/renown",
+            json!(90),
+            json!("90"),
+        ),
+    ] {
+        std::fs::write(&path, json.to_string()).unwrap();
+        let mut app = opened(&ctx, &path);
+        app.doc.as_mut().unwrap().game = screen(name);
+        let (was, was_copy) = (value(&app, from).unwrap(), value(&app, to).unwrap());
+        app.apply_edits(vec![(from.into(), new.clone())], 0.0);
+        assert_eq!((value(&app, from), value(&app, to)), (Some(new.clone()), Some(copy.clone())), "{name}");
+        assert_eq!(app.undo.len(), 1, "one step");
+        app.undo_redo(true);
+        assert_eq!((value(&app, from), value(&app, to)), (Some(was.clone()), Some(was_copy.clone())), "{name}");
+        assert!(!app.dirty && app.undo.is_empty());
+        app.undo_redo(false);
+        assert_eq!(value(&app, to), Some(copy), "{name}: redo");
+        app.apply_edits(vec![(from.into(), was)], f64::NEG_INFINITY);
+        assert_eq!(value(&app, to), Some(was_copy), "{name}: put back by hand");
+        assert!(!app.dirty);
+    }
 }

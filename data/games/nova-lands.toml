@@ -1,0 +1,22 @@
+name = "Nova Lands"
+tab = "Player"
+accent = [230, 150, 60]
+markers = ["/Players/0/PlayerSkillPoints", "/PlayerHouseLevel", "/CurrentMilestoneStorage"]
+subtitle = '''WORLD<number>.dat from %USERPROFILE%\AppData\LocalLow\BEHEMUTT\Nova Lands\Worlds. Credits, level, experience, skill points, health and oxygen. Close the game first.'''
+tiles = [
+    ["Credits", "/Credits"],
+    ["Level", "/Players/0/PlayerLevel"],
+    ["Skill points", "/Players/0/PlayerSkillPoints"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Credits", "/Credits"],
+    ["Level", "/Players/0/PlayerLevel"],
+    ["Experience", "/Players/0/PlayerXP"],
+    ["Skill points", "/Players/0/PlayerSkillPoints"],
+    ["Health", "/Players/0/CurrentHealth"],
+    ["Oxygen", "/Players/0/CurrentOxygen"],
+    ["Day", "/Time/CurrentDay"],
+]

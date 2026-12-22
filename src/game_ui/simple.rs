@@ -10,10 +10,27 @@ use super::{columns, hero, panel, GameCtx};
 use eframe::egui::{self, Color32, Ui};
 use serde_json::Value;
 
-mod choices;
+pub mod choices;
 mod classic_specs;
 pub mod cuphead_ids;
 pub mod gungeon_flags;
+pub mod crosscode_ids;
+pub mod hyper_light_ids;
+pub mod messenger_ids;
+pub mod monster_train_ids;
+pub mod hellpoint_ids;
+pub mod evil_west_ids;
+pub mod nuclear_throne_ids;
+pub mod into_the_breach_ids;
+pub mod wasteland2_ids;
+pub mod minecraft_dungeons_2_ids;
+pub mod minecraft_dungeons_ids;
+pub mod momodora_ids;
+pub mod wizard_ids;
+pub mod dave_ids;
+pub mod mortal_shell_2_ids;
+pub mod schedule1_ids;
+pub mod team_cherry_ids;
 pub mod families;
 mod defs;
 #[cfg(test)]
@@ -60,8 +77,11 @@ pub enum Shape {
     Array { id_key: &'static str, qty_keys: &'static [&'static str], empty: &'static [&'static str] },
     /// An object of `name: count` (the name is the id).
     Map,
-    /// An object of records keyed by id, each holding its count under `qty_key`.
+    /// An object of records keyed by id, each holding its count under `qty_key`; or an array with
+    /// a fixed place for every item, where the ids in `names` are the places.
     Records { qty_key: &'static str },
+    /// An object of numbered slots, each naming its item under `id_key` with the count under `qty_key`.
+    Slots { id_key: &'static str, qty_key: &'static str },
     /// An array of text ids, one per thing owned (`["RB01", "RB04"]`), shown as ticks by name
     /// (see `owned.rs`). `free` are the ids the screen may add or take out; any other owned id
     /// (a story or quest item) is shown only. `keep` are pointers of arrays (what is worn) whose
@@ -92,6 +112,9 @@ pub struct List {
     pub names: &'static [(&'static str, &'static str)],
     pub max: Option<Max>,
 }
+
+/// Max buttons of tables: `(game screen, table title, the table's rows read as a list)`.
+const TABLE_MAX: &[(&str, &str, List)] = &[("Moonlighter", "Backpack", specs::MOONLIGHTER_BACKPACK), ("Final Fantasy VIII", "Items in the bag", ps_specs::FF8_BAG)];
 
 /// An array of objects shown as a table, one row each (dwellers, party members…).
 pub struct Table {
@@ -161,6 +184,7 @@ static HASH_KEYS: [&str; 2] = ["_Hash", "Hash"];
 ///   saves, whose lists change order between saves), the entry whose hash is that number.
 /// - `=name`: the entry whose `key` (or XML `key` / `identifier` attribute, or RE Engine
 ///   `SaveGuid`) is that name or number; `=?name=value` looks at the field `name` instead.
+///   On an object `=?name=value` stays where it is, and leads nowhere when the field differs.
 /// - `$`: the last entry (a save that keeps every finished day). An XML list of one reads as
 ///   the entry itself, so on an object the step is skipped.
 /// - `+1`: the entry after the one just found (`/=?key=gold/+1` in a list that puts a name and
@@ -217,6 +241,15 @@ fn resolve_steps(root: &Value, p: &str) -> String {
             i += 2;
             continue;
         }
+        // `=?name=value` on a record rather than a list: go on only if the record holds that value.
+        if let (Some(rest), Some(v)) = (seg.strip_prefix("=?"), cur.filter(|c| c.is_object() && c.get(seg).is_none())) {
+            let (k, want) = rest.split_once('=').unwrap_or((rest, ""));
+            if !holds(v, k, want) {
+                return "/\u{0}no such entry".to_string();
+            }
+            i += 1;
+            continue;
+        }
         // `+1`: the entry after the one just found, for a list of a name and then its number.
         if seg == "+1" {
             let next = out.rsplit_once('/').and_then(|(list, at)| Some(format!("{list}/{}", at.parse::<usize>().ok()? + 1)));
@@ -242,7 +275,8 @@ fn resolve_steps(root: &Value, p: &str) -> String {
             // `=?name=value`: the entry whose `name` holds that text or number.
             (None, Some(Value::Array(a))) if seg.starts_with("=?") => {
                 let (k, want) = seg[2..].split_once('=').unwrap_or((&seg[2..], ""));
-                match a.iter().position(|e| holds(e, k, want)) {
+                let want = want.replace("~1", "/").replace("~0", "~");
+                match a.iter().position(|e| holds(e, k, &want)) {
                     Some(i) => i.to_string(),
                     None => return "/\u{0}no such entry".to_string(),
                 }
@@ -376,15 +410,25 @@ fn holds(v: &Value, key: &str, want: &str) -> bool {
 
 /// The rows of a table whose path has a `*` step: `/chests/*/items` is every item of every chest.
 /// `*!name` leaves out the entries whose key starts with `name`, and `*?key=value` keeps only
-/// those holding that value. A `/` at the end lists what each entry holds itself (`/journal/*/`).
+/// those holding that value. `*?team=@teams?own=1#id` keeps those whose `team` is the `id` of an
+/// entry of the top-level list `teams` whose `own` is 1. A `/` at the end lists what each entry
+/// holds itself (`/journal/*/`).
 /// Returns the path before the `*` and each row's pointer from there.
 fn nested_rows(root: &Value, path: &str) -> Option<(String, Vec<String>)> {
     let (base, step) = path.split_once("/*").filter(|(_, step)| !step.starts_with('*'))?;
     let (step, rest) = step.split_at(step.find('/').unwrap_or(step.len()));
     let own = rest == "/";
     let rest = rest.trim_end_matches('/');
+    // `=@list?key=value#id`: the ids of the entries of another list that hold the value.
+    let picked: Option<Vec<&Value>> = step.split_once("=@").and_then(|(_, from)| {
+        let (list, rule) = from.split_once('?')?;
+        let (k, rule) = rule.split_once('=')?;
+        let (want, id) = rule.split_once('#')?;
+        Some(root.get(list)?.as_array()?.iter().filter(|e| holds(e, k, want)).filter_map(|e| e.get(id)).collect())
+    });
     let keep = |key: &str, v: &Value| match (step.strip_prefix('!'), step.strip_prefix('?').and_then(|s| s.split_once('='))) {
         (Some(prefix), _) => !key.starts_with(prefix),
+        (_, Some((k, _))) if picked.is_some() => v.get(k).is_some_and(|x| picked.as_ref().is_some_and(|ids| ids.contains(&x))),
         (_, Some((k, want))) => holds(v, k, want),
         _ => true,
     };
@@ -479,10 +523,22 @@ fn entries(cx: &GameCtx, l: &List) -> Vec<(String, String)> {
             .filter(|(k, v)| v.is_number() && (!k.starts_with('@') || l.names.iter().any(|(id, _)| id == k)))
             .map(|(k, _)| (k.clone(), format!("{}/{}", l_path, crate::json_view::pointer_escape(k))))
             .collect(),
+        // A list with a fixed place for every item: the id is the place.
+        (Shape::Records { qty_key }, Value::Array(a)) => l
+            .names
+            .iter()
+            .filter(|(i, _)| i.parse::<usize>().ok().and_then(|i| a.get(i)?.get(*qty_key)).is_some_and(Value::is_number))
+            .map(|(i, _)| (i.to_string(), format!("{l_path}/{i}/{}", crate::json_view::pointer_escape(qty_key))))
+            .collect(),
         (Shape::Records { qty_key }, Value::Object(m)) => m
             .iter()
             .filter(|(_, v)| v.get(*qty_key).is_some_and(|n| n.is_number()))
             .map(|(k, _)| (k.clone(), format!("{}/{}/{}", l_path, crate::json_view::pointer_escape(k), crate::json_view::pointer_escape(qty_key))))
+            .collect(),
+        (Shape::Slots { id_key, qty_key }, Value::Object(m)) => m
+            .iter()
+            .filter(|(_, v)| v.get(*qty_key).is_some_and(|n| n.is_number()))
+            .filter_map(|(k, v)| Some((v.get(*id_key)?.as_str()?.to_string(), format!("{}/{}/{}", l_path, crate::json_view::pointer_escape(k), crate::json_view::pointer_escape(qty_key)))))
             .collect(),
         _ => vec![],
     }
@@ -572,7 +628,7 @@ fn table_row_name(t: &Table, name: String) -> String {
         return n.to_string();
     }
     if t.names.is_empty() {
-        return name;
+        return wasteland2_ids::ranger_name(&name);
     }
     let parts: Vec<&str> = name.split(' ').filter(|p| !matches!(*p, "0" | "-1")).collect();
     match parts.as_slice() {
@@ -650,12 +706,38 @@ fn max_gear_upgrades(ui: &Ui, cx: &mut GameCtx) {
     }
 }
 
+/// The Max button of one list, with the list's title in its label where the screen has several.
+fn max_button(ui: &Ui, cx: &mut GameCtx, l: &List, many: bool) {
+    let Some(m) = &l.max else { return };
+    let tip = format!("{}{}", crate::i18n::tr_any(m.about), if m.estimate { format!(" {}", crate::i18n::tr("The cap is an estimate from community guides.")) } else { String::new() });
+    let mut label = if m.label.is_empty() { tr("Max crafting materials") } else { crate::i18n::tr_any(m.label) }.to_string();
+    if many {
+        label = format!("{label}: {}", crate::i18n::tr_any(l.title));
+    }
+    // The number only where every material goes to it.
+    if m.cap != 0 && m.caps.is_empty() {
+        label = format!("{label} ({})", m.cap);
+    }
+    if super::quick_button(ui, label, tip) {
+        apply_max(cx, l);
+    }
+}
+
+/// The item of an entry keyed by its place too ("bag 2 slot 1: ingot-copper", Vintage Story).
+fn item_part(id: &str) -> &str {
+    match id.split_once(": ") {
+        Some((place, item)) if place.starts_with("slot ") || place.starts_with("bag ") => item,
+        _ => id,
+    }
+}
+
 /// What "Max crafting materials" does on one list; returns the stacks raised.
 pub fn apply_max(cx: &mut GameCtx, l: &List) -> usize {
     let Some(m) = &l.max else { return 0 };
     let mut n = 0;
     for (id, p) in entries(cx, l) {
-        if !m.ids.contains(&id.as_str()) {
+        let id = item_part(&id);
+        if !m.ids.contains(&id) {
             continue;
         }
         let mut cap = m.caps.iter().find(|(c, _)| *c == id).map_or(m.cap, |(_, c)| *c);
@@ -718,6 +800,12 @@ fn tr_text(s: &str) -> String {
     s.to_string()
 }
 
+/// The second places where the game of screen `i` keeps the value at `ptr`.
+pub fn copies(i: u16, root: &Value, ptr: &str) -> Vec<String> {
+    let name = &all()[i as usize].name;
+    choices::MIRRORS.iter().filter(|(spec, from, _)| spec == name && resolve(root, from) == ptr).map(|(_, _, to)| resolve(root, to)).collect()
+}
+
 pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     let s = &all()[i as usize];
     let accent = Color32::from_rgb(s.accent.0, s.accent.1, s.accent.2);
@@ -734,15 +822,6 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             }
         }
     });
-    for (spec, from, to) in choices::MIRRORS {
-        if *spec == s.name && cx.modified(from) {
-            if let Some(v) = cx.get(from).cloned() {
-                if cx.get(to) != Some(&v) {
-                    cx.set(to, v);
-                }
-            }
-        }
-    }
     let picks: Vec<&choices::Choice> = choices::CHOICES.iter().filter(|c| c.spec == s.name && cx.get(&resolve(cx.root, c.ptr)).is_some()).collect();
     if !picks.is_empty() {
         panel(ui, &tr("Difficulty"), |ui| {
@@ -846,6 +925,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     }
                     if lists_first && t.path == "/Camaraderie unlock" {
                         unlock_all_soldiers(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
+                    }
+                    for l in TABLE_MAX.iter().filter(|(spec, title, _)| *spec == s.name && *title == t.title).map(|(_, _, l)| l) {
+                        max_button(ui, cx, l, false);
                     }
                     if lists_first && t.path == "/Blades" {
                         max_gear_upgrades(ui, cx);
@@ -961,23 +1043,16 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     continue;
                 }
                 panel(ui, crate::i18n::tr_any(l.title), |ui| {
-                    if let Some(m) = &l.max {
-                        let tip = format!("{}{}", crate::i18n::tr_any(m.about), if m.estimate { format!(" {}", crate::i18n::tr("The cap is an estimate from community guides.")) } else { String::new() });
+                    if l.max.is_some() {
                         // With several lists, the label names which one the action is for.
                         let many = s.lists.iter().filter(|x| x.max.is_some()).count() > 1;
-                        let base = if m.label.is_empty() { tr("Max crafting materials") } else { crate::i18n::tr_any(m.label) };
-                        let label = match (many, m.cap) {
-                            (true, 0) => format!("{}: {}", base, crate::i18n::tr_any(l.title)),
-                            (false, 0) => base.to_string(),
-                            (true, c) => format!("{}: {} ({})", base, crate::i18n::tr_any(l.title), c),
-                            (false, c) => format!("{} ({})", base, c),
-                        };
-                        if super::quick_button(ui, label, tip) {
-                            apply_max(cx, l);
-                        }
+                        max_button(ui, cx, l, many);
                     }
                     if s.name == "Monster Hunter Rise" {
                         super::mhrise::add_item(ui, cx, l);
+                    }
+                    if s.name == "FANTASIAN Neo Dimension" {
+                        super::fantasian::add_item(ui, cx);
                     }
                     if s.name == "Sons of the Forest: inventory" {
                         super::sotf::add_item(ui, cx, l.names);
@@ -1038,6 +1113,87 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == "Enter the Gungeon" {
         super::gungeon::show(ui, cx);
     }
+    if s.name.starts_with("Schedule I: ") {
+        super::schedule1::show(ui, cx, s);
+    }
+    if s.name == hyper_light_ids::NAME {
+        super::hyper_light::show(ui, cx);
+    }
+    if [monster_train_ids::RUN, monster_train_ids::RUN_2].contains(&s.name) {
+        super::monster_train::show(ui, cx, s.name == monster_train_ids::RUN_2);
+    }
+    if s.name == "The Messenger" {
+        super::messenger::show(ui, cx);
+    }
+    if s.name == "Wizard of Legend" {
+        super::wizard_of_legend::show(ui, cx);
+    }
+    if s.name == "Momodora: Reverie Under the Moonlight" {
+        super::momodora::show(ui, cx);
+    }
+    if s.name == "Minecraft Dungeons" {
+        super::minecraft_dungeons::show(ui, cx);
+    }
+    if s.name == "Minecraft Dungeons II" {
+        super::minecraft_dungeons_2::show(ui, cx);
+    }
+    if s.name == "Wasteland 2" {
+        super::wasteland2::show(ui, cx, &wasteland2_ids::DIRECTORS_CUT);
+    }
+    if s.name == wasteland2_ids::ORIGINAL_NAME {
+        super::wasteland2::show(ui, cx, &wasteland2_ids::ORIGINAL);
+    }
+    if s.name == "Nuclear Throne" {
+        super::nuclear_throne::show(ui, cx);
+    }
+    if s.name == "Evil West" {
+        super::evil_west::show(ui, cx);
+    }
+    if s.name == into_the_breach_ids::RUN {
+        super::into_the_breach::run(ui, cx);
+    }
+    if s.name == into_the_breach_ids::PROFILE {
+        super::into_the_breach::profile(ui, cx);
+    }
+    if s.name == "Hellpoint" {
+        super::hellpoint::show(ui, cx);
+    }
+    if s.name == "TUNIC" {
+        super::tunic::show(ui, cx);
+    }
+    if s.name == "CrossCode" {
+        super::crosscode::show(ui, cx);
+    }
+    if s.name == "Dave the Diver" {
+        super::dave::show(ui, cx);
+    }
+    if s.name == "Mortal Shell II" {
+        super::mortal_shell_2::show(ui, cx);
+    }
+    if s.name == "Stellar Blade" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick an item and save; it joins Eve's inventory. Only items you don't have yet are listed. Story items and add-on content are left out."));
+    }
+    if s.name == "ENDER LILIES: Quietus of the Knights" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick a spirit, relic or ability and save; Lily has it from then on. Only ones you don't have yet are listed. A new spirit starts at level 1."));
+    }
+    if s.name == "Death's Door" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick something and save; the crow has it from then on, and it no longer lies in the world. Only what you don't have yet is listed. Story items are left out."));
+    }
+    if s.name == "Monster Sanctuary" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick an item and save; it joins your inventory. Only items you don't have yet are listed, and each starts with one. Weapons, accessories, keys and story items are left out."));
+    }
+    if s.name == "Ghostrunner" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick a sword, artifact or audio log and save; it counts as found from then on. Only ones you don't have yet are listed."));
+    }
+    if s.name == "Blue Fire" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick something and save; Umbra has it from then on. Only what you don't have yet is listed."));
+    }
+    if s.name == "Timespinner" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out."));
+    }
+    if s.name == "Lies of P" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick an item or set a count and save; it joins your bag. Only items you don't have yet are listed. Weapons, keys and story items are left out."));
+    }
     if s.name.starts_with("Resident Evil 2 (") || s.name.starts_with("Resident Evil 3 (") {
         super::re_box::show(ui, cx, s);
     }
@@ -1067,6 +1223,21 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.kind == Some(crate::fmt::xc1::KIND) {
         super::xc3::xenoblade1(ui, cx);
+    }
+    if s.kind == Some(crate::fmt::lastremnant::KIND) {
+        super::xc3::last_remnant(ui, cx);
+    }
+    if s.kind.is_some_and(super::xc3::has_trails_bag) {
+        super::xc3::trails(ui, cx);
+    }
+    if s.kind == Some(crate::fmt::dqb2::KIND) {
+        super::xc3::builders2(ui, cx);
+    }
+    if s.kind == Some(crate::fmt::ff3_3d::KIND) {
+        super::xc3::ff3_remake(ui, cx);
+    }
+    if s.kind == Some(crate::fmt::ff4ay::KIND) {
+        super::xc3::after_years(ui, cx);
     }
     if s.kind == Some(crate::fmt::xc2::KIND) {
         super::xc3::weapon_points(ui, cx);
@@ -1211,6 +1382,7 @@ pub(crate) mod tests {
                         ids.iter().map(|id| (id.to_string(), json!(if l.max.as_ref().is_some_and(|m| m.ids.contains(id)) { 0 } else { 3 }))).collect();
                     set_path(&mut root, l.path, Value::Object(o));
                 }
+                Shape::Slots { .. } => unreachable!("only tables have slots"),
                 Shape::Records { qty_key } => {
                     let o: serde_json::Map<String, Value> = ids
                         .iter()
@@ -1311,6 +1483,8 @@ pub(crate) mod tests {
         assert_eq!(rows("/bags/*!player_/items").unwrap(), ["a~1b/items/3"]);
         assert_eq!(rows("/heroes/*?side=0/army").unwrap(), ["0/army/0", "0/army/1"]);
         assert_eq!(rows("/heroes/*?side=-1").unwrap(), ["1"]);
+        let league = json!({"teams": [{"id": 5, "own": 0}, {"id": 7, "own": 1}], "players": [{"team": 5}, {"team": 7}, {"team": 9}]});
+        assert_eq!(nested_rows(&league, "/players/*?team=@teams?own=1#id").unwrap().1, ["1"]);
         assert_eq!(rows("/heroes/*").unwrap().len(), 2);
         assert_eq!(rows("/bags/player_0/*/").unwrap(), ["items/0"]);
         assert!(rows("/heroes").is_none());
@@ -1420,6 +1594,15 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn last_and_guard_steps() {
+        let root = json!({"game": "two", "history": [{"gold": 1}, {"gold": 7}], "empty": []});
+        assert_eq!(resolve(&root, "/history/$/gold"), "/history/1/gold");
+        assert!(root.pointer(&resolve(&root, "/empty/$/gold")).is_none());
+        assert_eq!(resolve(&root, "/=?game=two/history/0"), "/history/0");
+        assert!(root.pointer(&resolve(&root, "/=?game=one/history/0")).is_none());
+    }
+
+    #[test]
     fn deep_steps_find_a_field_wherever_it_sits() {
         let a = json!({"S": {"Managers": [{"_Hash": 1, "Other": 3}, {"_Hash": 2, "MoneySave": {"_Gold": 50}}]}});
         let b = json!({"S": {"MoneySave": {"_Gold": 70}, "x/y": [{"Deep": {"MoneySave": {"_Gold": 1}}}]}});
@@ -1526,6 +1709,23 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn max_reaches_table_rows_and_items_named_by_slot() {
+        let run = |root: &Value, l: &List| -> Vec<(String, i64)> {
+            let mut cx = GameCtx { root, baseline: root, tree: None, edits: vec![], archive: None, open_entry: None };
+            apply_max(&mut cx, l);
+            cx.edits.iter().map(|(p, v)| (p.clone(), v.as_i64().unwrap())).collect()
+        };
+        let slot = |name: &str, n: i64| json!({"prefabName": "ItemStack", "name": name, "quantity": n, "enchantmentLevel": 0});
+        let will = json!({"gameSlot": {"willInventory": [slot("Iron Bar", 3), slot("Hardened Steel", 1), slot("HP Potion I", 2), slot("", 0), slot("Wires", 10)]}});
+        assert_eq!(run(&will, &TABLE_MAX[0].2), vec![("/gameSlot/willInventory/0/quantity".to_string(), 10), ("/gameSlot/willInventory/1/quantity".to_string(), 5)]);
+        let bag = json!({"Inventory": {"Slot 1": {"Item": "Screw", "Quantity": 7}, "Slot 2": {"Item": "Potion", "Quantity": 3}, "Slot 3": {"Item": "Steel Pipe", "Quantity": 100}}});
+        assert_eq!(run(&bag, &TABLE_MAX[1].2), vec![("/Inventory/Slot 1/Quantity".to_string(), 100)]);
+        let vs = json!({"Backpack": {"slot 1: gearbag": 1, "bag 1 slot 2: ingot-copper": 3, "bag 1 slot 3: stick": 57, "bag 2 slot 1: bread-flax-perfect": 2}});
+        let l = all().iter().find(|s| s.name == "Vintage Story").unwrap().lists.iter().find(|l| l.title == "Backpack").unwrap();
+        assert_eq!(run(&vs, l), vec![("/Backpack/bag 1 slot 2: ingot-copper".to_string(), 16), ("/Backpack/bag 1 slot 3: stick".to_string(), 64)]);
+    }
+
+    #[test]
     fn every_spec_detects_draws_and_maxes() {
         for (i, s) in all().iter().enumerate() {
             let root = synthetic(s);
@@ -1572,6 +1772,7 @@ pub(crate) mod tests {
                             assert_eq!(v.as_i64(), Some(want), "{} {id}", s.name);
                         }
                     }
+                    Shape::Slots { .. } => unreachable!("only tables have slots"),
                     Shape::Records { qty_key } => {
                         for (id, v) in arr.as_object().unwrap() {
                             let cap = m.caps.iter().find(|(c, _)| *c == id.as_str()).map_or(m.cap, |(_, c)| *c);
@@ -1614,7 +1815,7 @@ pub(crate) mod tests {
 #[cfg(test)]
 mod trials_of_mana_tests {
     /// TOM_SAMPLE: a real SDAT save opens on its screen, unchanged it writes back byte for byte,
-    /// and an item count and its ring menu number change and read back.
+    /// a count changes with its copy in the ring menu, and an item that wasn't there is added.
     #[test]
     #[ignore]
     fn item_counts_sample() {
@@ -1623,14 +1824,30 @@ mod trials_of_mana_tests {
         let crate::formats::Content::Tree(mut t) = crate::formats::decode(&raw).content else { panic!("not a tree") };
         assert_eq!(super::game_name(super::detect(&t.kind_name, &t.view).expect("screen")), "Trials of Mana");
         assert_eq!(t.to_bytes().unwrap(), raw);
-        let at = t.view["InventoryListInfo"]["InventoryList"].as_array().unwrap().iter().position(|e| e["ItemType"] == "EItemType::ITEM_ID_WALNUT").unwrap();
-        t.set(&format!("/InventoryListInfo/InventoryList/{at}/Num"), 42.into()).unwrap();
-        t.set(&format!("/InventoryListInfo/InventoryList/{at}/InRingCommandNum"), 7.into()).unwrap();
+        let bag = |i: usize| format!("/InventoryListInfo/InventoryList/{i}/Num");
+        t.set(&bag(3), 42.into()).unwrap();
+        t.set(&bag(9), 5.into()).unwrap();
+        t.set(&bag(23), 0.into()).unwrap();
+        assert!(t.set(&bag(3), 100.into()).is_err());
+        assert!(t.set(&bag(15), 11.into()).is_err());
+        assert!(t.set(&bag(0), 0.into()).is_err(), "it is in the ring menu");
         let out = t.to_bytes().unwrap();
+        if let Ok(o) = std::env::var("TOM_OUT") {
+            std::fs::write(o, &out).unwrap();
+        }
         let crate::formats::Content::Tree(back) = crate::formats::decode(&out).content else { panic!() };
-        let e = &back.view["InventoryListInfo"]["InventoryList"][at];
-        assert_eq!((e["Num"].as_i64(), e["InRingCommandNum"].as_i64()), (Some(42), Some(7)));
-        assert_eq!(out.len(), raw.len());
+        let list = &back.view["InventoryListInfo"]["InventoryList"];
+        let seen = |i: usize| (list[i]["ItemType"].as_str().unwrap(), list[i]["Num"].as_i64().unwrap(), list[i]["InRingCommandNum"].as_i64().unwrap());
+        assert_eq!(seen(3), ("EItemType::ITEM_ID_WALNUT", 42, 9));
+        assert_eq!(seen(9), ("EItemType::ITEM_ID_EXP_BOOST_1", 5, 5));
+        assert_eq!(seen(23), ("EItemType::ITEM_ID_NONE", 0, 0));
+        let ring = back.view["InventoryListInfo"]["InRingCommandList"].as_array().unwrap();
+        assert!(ring.iter().any(|e| e["ItemType"] == "EItemType::ITEM_ID_WALNUT" && e["Num"] == 42));
+        // Back to what it was gives the file back.
+        t.set(&bag(3), 11.into()).unwrap();
+        t.set(&bag(9), 0.into()).unwrap();
+        t.set(&bag(23), 3.into()).unwrap();
+        assert_eq!(t.to_bytes().unwrap(), raw);
     }
 }
 
@@ -1737,6 +1954,7 @@ pub fn texts() -> Vec<&'static str> {
             out.extend(whole.iter().flat_map(|t| t.split(": ")).filter(|t| !t.contains(" of ") || t.contains('.')));
         }
     }
+    out.extend(TABLE_MAX.iter().filter_map(|(_, _, l)| l.max.as_ref()).map(|m| m.about));
     out.retain(|t| !t.is_empty());
     out
 }

@@ -1,0 +1,19 @@
+name = "X3: Reunion"
+tab = "Pilot"
+accent = [150, 120, 190]
+kind = "X3: Reunion save"
+markers = ["/Player/Ship", "/Player/Money"]
+subtitle = '''X<number>.sav from Documents\Egosoft\X3\save. The credits on your account. Close the game first.'''
+tiles = [
+    ["Credits", "/Player/Money"],
+]
+
+[[sections]]
+title = "Pilot"
+rows = [
+    ["Name", "/Player/Name"],
+    ["Credits", "/Player/Money"],
+    ["Ship", "/Player/Ship"],
+    ["Station", "/Player/Station"],
+    ["Sector", "/Player/Sector"],
+]
