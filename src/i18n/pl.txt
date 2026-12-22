@@ -788,6 +788,23 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = stats.json z AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Sumy ze wszystkich podejść. Odblokowania i srebro są w progression.json. Najpierw zamknij grę.
 
+# src/fmt/deaths_door.rs
+
+Game screen: soul energy, the four stats, life seeds and shrine shards, and weapons, spells, shiny things and doors to add
+= Ekran gry: energia dusz, cztery statystyki, nasiona życia i odłamki z kapliczek. Do tego broń, zaklęcia, błyskotki i drzwi do dodania
+
+Save_slot1.sav (2, 3) from AppData\\LocalLow\\Acid Nerve\\DeathsDoor\\SAVEDATA. Soul energy, the four stats, life seeds and shrine shards. Add weapons, spells, shiny things and doors. Close the game first.
+= Save_slot1.sav (2, 3) z AppData\LocalLow\Acid Nerve\DeathsDoor\SAVEDATA. Energia dusz, cztery statystyki, nasiona życia i odłamki z kapliczek. Dodaj broń, zaklęcia, błyskotki i drzwi. Najpierw zamknij grę.
+
+Shiny things
+= Błyskotki
+
+Doors
+= Drzwi
+
+Tick something and save; the crow has it from then on, and it no longer lies in the world. Only what you don't have yet is listed. Story items are left out.
+= Zaznacz coś i zapisz; odtąd kruk to ma i nie leży to już w świecie. Na liście jest tylko to, czego jeszcze nie masz. Przedmioty fabularne są pominięte.
+
 # src/game_ui/simple/specs/part_02.rs
 
 GameSlot_<n>.sav: Lily's level and blight, prayer heals, the spirit upgrade materials and every spirit's level. Add the spirits, relics and abilities you don't have yet.
@@ -3162,9 +3179,6 @@ Game screen: quills, T.W.I.T. Coins, butterflies and tonic ingredients
 Game screen: scraps, gold and artifacts in the stash, the day and the dungeon record
 = Ekran gry: złom, złoto i artefakty w skrytce, dzień i bilans lochów
 
-Game screen: soul energy, the four stats, life seeds and shrine shards
-= Ekran gry: energia dusz, cztery statystyki, nasiona życia i odłamki z kapliczek
-
 Game screen: the day, the workbench level and the count of every item in the backpack and boxes
 = Ekran gry: dzień, poziom warsztatu i liczba każdego przedmiotu w plecaku i skrzynkach
 
@@ -3386,9 +3400,6 @@ Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. L
 
 SaveGame_0_0.sav (the host's save) from AppData\\Local\\Helden\\Saved\\SaveGames. The scraps, gold and artifacts in the stash, the day and the dungeon record. Close the game first.
 = SaveGame_0_0.sav (zapis hosta) z AppData\Local\Helden\Saved\SaveGames. Złom, złoto i artefakty w skrytce, dzień i bilans lochów. Najpierw zamknij grę.
-
-Save_slot1.sav (2, 3) from AppData\\LocalLow\\Acid Nerve\\DeathsDoor\\SAVEDATA. Soul energy, the four stats, life seeds and shrine shards. Close the game first.
-= Save_slot1.sav (2, 3) z AppData\LocalLow\Acid Nerve\DeathsDoor\SAVEDATA. Energia dusz, cztery statystyki, nasiona życia i odłamki z kapliczek. Najpierw zamknij grę.
 
 Savegame1.dat (one file per slot) from Documents\\My Games\\Monster Sanctuary\\<user id>. Gold, and the level, experience and skill points of every monster in your party, storage and on the farm. Items are kept as numbers and stay in the Tree. Close the game first.
 = Savegame1.dat (jeden plik na slot) z Documents\My Games\Monster Sanctuary\<user id>. Złoto oraz poziom, doświadczenie i punkty umiejętności wszystkich twoich potworów. Przedmioty są zapisane jako numery i pozostają w Drzewie. Najpierw zamknij grę.

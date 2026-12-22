@@ -1077,6 +1077,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == "ENDER LILIES: Quietus of the Knights" {
         super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick a spirit, relic or ability and save; Lily has it from then on. Only ones you don't have yet are listed. A new spirit starts at level 1."));
     }
+    if s.name == "Death's Door" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick something and save; the crow has it from then on, and it no longer lies in the world. Only what you don't have yet is listed. Story items are left out."));
+    }
     if s.name == "Lies of P" {
         super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick an item or set a count and save; it joins your bag. Only items you don't have yet are listed. Weapons, keys and story items are left out."));
     }

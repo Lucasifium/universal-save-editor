@@ -788,6 +788,23 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = AppData\LocalLow\Ved\Megabonk\Saves\CloudDir の stats.json。全プレイの合計です。解放と銀は progression.json にあります。先にゲームを終了してください。
 
+# src/fmt/deaths_door.rs
+
+Game screen: soul energy, the four stats, life seeds and shrine shards, and weapons, spells, shiny things and doors to add
+= ゲーム画面：ソウルエネルギー、4つの能力値、命の種、祠のかけら。武器、魔法、ピカピカしたもの、扉の追加もできます
+
+Save_slot1.sav (2, 3) from AppData\\LocalLow\\Acid Nerve\\DeathsDoor\\SAVEDATA. Soul energy, the four stats, life seeds and shrine shards. Add weapons, spells, shiny things and doors. Close the game first.
+= AppData\LocalLow\Acid Nerve\DeathsDoor\SAVEDATA の Save_slot1.sav（2、3）。ソウルエネルギー、4つの能力値、命の種、祠のかけら。武器、魔法、ピカピカしたもの、扉を追加できます。先にゲームを終了してください。
+
+Shiny things
+= ピカピカしたもの
+
+Doors
+= 扉
+
+Tick something and save; the crow has it from then on, and it no longer lies in the world. Only what you don't have yet is listed. Story items are left out.
+= チェックを入れて保存すると、カラスが持っている状態になり、フィールドからはなくなります。まだ持っていないものだけが表示されます。ストーリーアイテムは含まれません。
+
 # src/game_ui/simple/specs/part_02.rs
 
 GameSlot_<n>.sav: Lily's level and blight, prayer heals, the spirit upgrade materials and every spirit's level. Add the spirits, relics and abilities you don't have yet.
@@ -3162,9 +3179,6 @@ Game screen: quills, T.W.I.T. Coins, butterflies and tonic ingredients
 Game screen: scraps, gold and artifacts in the stash, the day and the dungeon record
 = ゲーム画面：保管中のスクラップ・ゴールド・アーティファクト、日数、ダンジョンの戦績
 
-Game screen: soul energy, the four stats, life seeds and shrine shards
-= ゲーム画面：ソウルエネルギー、4つの能力値、命の種、祠のかけら
-
 Game screen: the day, the workbench level and the count of every item in the backpack and boxes
 = ゲーム画面：日数、作業台のレベル、バックパックと箱にある全アイテムの数
 
@@ -3386,9 +3400,6 @@ Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. L
 
 SaveGame_0_0.sav (the host's save) from AppData\\Local\\Helden\\Saved\\SaveGames. The scraps, gold and artifacts in the stash, the day and the dungeon record. Close the game first.
 = AppData\Local\Helden\Saved\SaveGames の SaveGame_0_0.sav（ホストのセーブ）。保管中のスクラップ・ゴールド・アーティファクト、日数、ダンジョンの戦績。先にゲームを終了してください。
-
-Save_slot1.sav (2, 3) from AppData\\LocalLow\\Acid Nerve\\DeathsDoor\\SAVEDATA. Soul energy, the four stats, life seeds and shrine shards. Close the game first.
-= AppData\LocalLow\Acid Nerve\DeathsDoor\SAVEDATA の Save_slot1.sav（2、3）。ソウルエネルギー、4つの能力値、命の種、祠のかけら。先にゲームを終了してください。
 
 Savegame1.dat (one file per slot) from Documents\\My Games\\Monster Sanctuary\\<user id>. Gold, and the level, experience and skill points of every monster in your party, storage and on the farm. Items are kept as numbers and stay in the Tree. Close the game first.
 = Documents\My Games\Monster Sanctuary\<user id> の Savegame1.dat（スロットごとに1ファイル）。ゴールドと、所持する全モンスターのレベル・経験値・スキルポイント。アイテムは番号で保存されているため、「ツリー」に残ります。先にゲームを終了してください。

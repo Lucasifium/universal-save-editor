@@ -788,6 +788,23 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = AppData\LocalLow\Ved\Megabonk\Saves\CloudDir의 stats.json. 모든 플레이의 합계입니다. 해금과 은화는 progression.json에 있습니다. 먼저 게임을 종료하세요.
 
+# src/fmt/deaths_door.rs
+
+Game screen: soul energy, the four stats, life seeds and shrine shards, and weapons, spells, shiny things and doors to add
+= 게임 화면: 영혼 에너지, 네 가지 능력치, 생명의 씨앗, 사당 조각. 무기, 주문, 반짝이는 물건, 문도 추가할 수 있습니다
+
+Save_slot1.sav (2, 3) from AppData\\LocalLow\\Acid Nerve\\DeathsDoor\\SAVEDATA. Soul energy, the four stats, life seeds and shrine shards. Add weapons, spells, shiny things and doors. Close the game first.
+= AppData\LocalLow\Acid Nerve\DeathsDoor\SAVEDATA의 Save_slot1.sav(2, 3). 영혼 에너지, 네 가지 능력치, 생명의 씨앗, 사당 조각. 무기, 주문, 반짝이는 물건, 문을 추가할 수 있습니다. 먼저 게임을 종료하세요.
+
+Shiny things
+= 반짝이는 물건
+
+Doors
+= 문
+
+Tick something and save; the crow has it from then on, and it no longer lies in the world. Only what you don't have yet is listed. Story items are left out.
+= 선택하고 저장하면 까마귀가 갖게 되고 월드에서는 사라집니다. 아직 없는 것만 표시됩니다. 스토리 아이템은 빠져 있습니다.
+
 # src/game_ui/simple/specs/part_02.rs
 
 GameSlot_<n>.sav: Lily's level and blight, prayer heals, the spirit upgrade materials and every spirit's level. Add the spirits, relics and abilities you don't have yet.
@@ -3162,9 +3179,6 @@ Game screen: quills, T.W.I.T. Coins, butterflies and tonic ingredients
 Game screen: scraps, gold and artifacts in the stash, the day and the dungeon record
 = 게임 화면: 보관함의 고철, 골드, 유물, 날짜, 던전 기록
 
-Game screen: soul energy, the four stats, life seeds and shrine shards
-= 게임 화면: 영혼 에너지, 네 가지 능력치, 생명의 씨앗, 사당 조각
-
 Game screen: the day, the workbench level and the count of every item in the backpack and boxes
 = 게임 화면: 날짜, 작업대 레벨, 배낭과 상자에 있는 모든 아이템의 개수
 
@@ -3386,9 +3400,6 @@ Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. L
 
 SaveGame_0_0.sav (the host's save) from AppData\\Local\\Helden\\Saved\\SaveGames. The scraps, gold and artifacts in the stash, the day and the dungeon record. Close the game first.
 = AppData\Local\Helden\Saved\SaveGames의 SaveGame_0_0.sav(호스트의 세이브). 보관함의 고철, 골드, 유물, 날짜, 던전 기록. 먼저 게임을 종료하세요.
-
-Save_slot1.sav (2, 3) from AppData\\LocalLow\\Acid Nerve\\DeathsDoor\\SAVEDATA. Soul energy, the four stats, life seeds and shrine shards. Close the game first.
-= AppData\LocalLow\Acid Nerve\DeathsDoor\SAVEDATA의 Save_slot1.sav(2, 3). 영혼 에너지, 네 가지 능력치, 생명의 씨앗, 사당 조각. 먼저 게임을 종료하세요.
 
 Savegame1.dat (one file per slot) from Documents\\My Games\\Monster Sanctuary\\<user id>. Gold, and the level, experience and skill points of every monster in your party, storage and on the farm. Items are kept as numbers and stay in the Tree. Close the game first.
 = Documents\My Games\Monster Sanctuary\<user id>의 Savegame1.dat(슬롯마다 파일 하나). 골드, 그리고 보유한 모든 몬스터의 레벨, 경험치, 스킬 포인트. 아이템은 번호로 저장되어 트리에 남아 있습니다. 먼저 게임을 종료하세요.

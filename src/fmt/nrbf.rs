@@ -75,6 +75,19 @@ struct P<'a> {
     backs: Vec<(usize, i32)>,
     /// The leaf where each string object is written out.
     own: HashMap<i32, usize>,
+    /// Where the lists of `append` are, when it reads the file.
+    spans: Option<HashMap<i32, Span>>,
+    /// The starts of the elements of the list being read, for `spans`.
+    starts: Vec<usize>,
+}
+
+/// One array in the file: where its length is, where each element starts (several empty places
+/// can share one record) and where the last one ends.
+#[derive(Clone, Debug)]
+struct Span {
+    len_at: usize,
+    starts: Vec<usize>,
+    end: usize,
 }
 
 /// Records nested deeper than this are a damaged file (the formatter writes most objects flat).
@@ -88,6 +101,9 @@ enum Rec {
 }
 
 impl P<'_> {
+    fn new(d: &[u8]) -> P<'_> {
+        P { d, pos: 0, leaves: vec![], objects: HashMap::new(), metas: HashMap::new(), root: 0, top_id: 0, depth: 0, entries: 0, backs: vec![], own: HashMap::new(), spans: None, starts: vec![] }
+    }
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
         let end = self.pos.checked_add(n).filter(|&e| e <= self.d.len()).ok_or("unexpected end of data")?;
         let s = &self.d[self.pos..end];
@@ -250,10 +266,29 @@ impl P<'_> {
         }
         Ok(())
     }
+    /// The elements of a one-dimensional array whose length was read just now.
+    fn list(&mut self, id: i32, n: usize) -> Result<Vec<Val>, String> {
+        self.list_at(id, n, self.pos - 4)
+    }
+    fn list_at(&mut self, id: i32, n: usize, len_at: usize) -> Result<Vec<Val>, String> {
+        let outer = std::mem::take(&mut self.starts);
+        let items = self.elements(n)?;
+        let starts = std::mem::replace(&mut self.starts, outer);
+        if let Some(spans) = &mut self.spans {
+            spans.insert(id, Span { len_at, starts, end: self.pos });
+        }
+        Ok(items)
+    }
     fn elements(&mut self, n: usize) -> Result<Vec<Val>, String> {
         let mut out = Vec::with_capacity(n.min(4096));
         while out.len() < n {
-            match self.record()? {
+            let at = self.pos;
+            let rec = self.record()?;
+            if self.spans.is_some() {
+                let places = if let Rec::Nulls(k) = rec { k.min(n) } else { 1 };
+                self.starts.extend(std::iter::repeat_n(at, places));
+            }
+            match rec {
                 Rec::Val(v) => out.push(v),
                 Rec::Nulls(k) => {
                     if k > n - out.len() {
@@ -326,6 +361,7 @@ impl P<'_> {
                 let id = self.id()?;
                 let kind = self.u8()?;
                 let rank = self.count()?;
+                let len_at = self.pos;
                 let lens: Vec<usize> = (0..rank).map(|_| self.count()).collect::<Result<_, _>>()?;
                 if matches!(kind, 3..=5) {
                     self.take(4 * rank)?;
@@ -336,7 +372,7 @@ impl P<'_> {
                 if bt == 0 {
                     self.room(n)?;
                 }
-                let items = if bt == 0 { (0..n).map(|_| self.prim(extra)).collect::<Result<_, _>>()? } else { self.elements(n)? };
+                let items = if bt == 0 { (0..n).map(|_| self.prim(extra)).collect::<Result<_, _>>()? } else if rank == 1 && kind == 0 { self.list_at(id, n, len_at)? } else { self.elements(n)? };
                 self.objects.insert(id, Obj::Array(items));
                 Rec::Val(Val::Ref(id))
             }
@@ -365,7 +401,7 @@ impl P<'_> {
             16 | 17 => {
                 let id = self.id()?;
                 let n = self.count()?;
-                let items = self.elements(n)?;
+                let items = self.list(id, n)?;
                 self.objects.insert(id, Obj::Array(items));
                 Rec::Val(Val::Ref(id))
             }
@@ -630,7 +666,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let mut p = P { d, pos: 0, leaves: vec![], objects: HashMap::new(), metas: HashMap::new(), root: 0, top_id: 0, depth: 0, entries: 0, backs: vec![], own: HashMap::new() };
+    let mut p = P::new(d);
     let (mut starts, mut backs) = (vec![], vec![]);
     // One message, or (Green Hell) several written one after another, then zero padding.
     let mut messages: Vec<(String, Value)> = vec![];
@@ -672,6 +708,103 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let view = Value::Array(messages.into_iter().map(|(_, v)| v).collect());
     Ok(TreeDoc::new(view, editable, ".NET BinaryFormatter stream", Box::new(backend)))
+}
+
+/// What `append` puts at the end of a list.
+#[derive(Clone, Debug, PartialEq)]
+pub enum New {
+    /// A text, in a list of texts.
+    Text(String),
+    /// A text and a whole number, in a list of objects that hold just those two.
+    Pair(String, i32),
+}
+
+/// The file with entries added to the ends of lists the root object holds: `lists` names each
+/// member and what it gets. The rest of the file keeps its bytes.
+pub fn append(d: &[u8], lists: &[(&str, Vec<New>)]) -> Result<Vec<u8>, String> {
+    const ODD: &str = "a list in this save isn't laid out as expected";
+    let mut p = P::new(d);
+    p.spans = Some(HashMap::new());
+    while !matches!(p.record()?, Rec::End) {}
+    let Some(Obj::Class { members: root, .. }) = p.objects.get(&p.root) else { return Err(ODD.into()) };
+    let spans = p.spans.as_ref().ok_or(ODD)?;
+    let mut top = p.top_id;
+    let mut low = p.metas.keys().chain(p.objects.keys()).copied().min().unwrap_or(0).min(0);
+    let mut out = Patches::default();
+    for (name, new) in lists.iter().filter(|l| !l.1.is_empty()) {
+        let Some(Val::Ref(list) | Val::Back(list, _)) = V::member(root, name) else { return Err(ODD.into()) };
+        let Some(Obj::Class { name: class, members }) = p.objects.get(list) else { return Err(ODD.into()) };
+        let (Some(Val::Ref(items) | Val::Back(items, _)), Some(Val::Prim(size, Some(size_leaf)))) = (V::member(members, "_items"), V::member(members, "_size")) else { return Err(ODD.into()) };
+        let (Some(span), Some(Obj::Array(have))) = (spans.get(items), p.objects.get(items)) else { return Err(ODD.into()) };
+        let size = size.as_u64().unwrap_or(0) as usize;
+        if !class.starts_with("System.Collections.Generic.List`1") || size == 0 || size > have.len() || span.starts.len() != have.len() || matches!(have[size - 1], Val::Null) {
+            return Err(ODD.into());
+        }
+        // The places the list keeps free at its end: nothing, or an object with nothing in it.
+        let free = &have[size..];
+        let blank = |v: &Val| match v {
+            Val::Ref(id) => matches!(p.objects.get(id), Some(Obj::Class { members, .. }) if members.iter().all(|m| match &m.1 {
+                Val::Null => true,
+                Val::Prim(v, _) => *v == 0,
+                _ => false,
+            })),
+            _ => false,
+        };
+        let nulls = free.iter().all(|v| matches!(v, Val::Null));
+        if !nulls && !free.iter().all(blank) {
+            return Err(ODD.into());
+        }
+        // Every new object is described like the first one in the list.
+        let first = match have.first() {
+            Some(Val::Ref(id)) => *id,
+            _ => return Err(ODD.into()),
+        };
+        let mut bytes = vec![];
+        for n in new {
+            top = top.checked_add(1).ok_or("the file has no object numbers left")?;
+            match (n, p.objects.get(&first)) {
+                (New::Text(t), Some(Obj::Str(_))) => bytes.extend(string_record(top, t)),
+                (New::Pair(t, n), Some(Obj::Class { .. })) => {
+                    // A text and an Int32 (types 1 and 0, 8).
+                    let meta = p.metas.get(&first).ok_or(ODD)?;
+                    if meta.types.as_deref().is_none_or(|t| t.len() != 2 || t[0].0 != 1 || t[1] != (0, 8)) {
+                        return Err(ODD.into());
+                    }
+                    low = low.checked_sub(1).ok_or("the file has no object numbers left")?;
+                    bytes.push(1);
+                    bytes.extend(low.to_le_bytes());
+                    bytes.extend(first.to_le_bytes());
+                    bytes.extend(string_record(top, t));
+                    bytes.extend(n.to_le_bytes());
+                }
+                _ => return Err(ODD.into()),
+            }
+        }
+        // The new entries take the free places, or make the list longer.
+        let left = free.len().saturating_sub(new.len());
+        let at = |i: usize| span.starts.get(i).copied().unwrap_or(span.end);
+        match left {
+            0 => {}
+            _ if !nulls => bytes.extend(&d[at(size + new.len())..span.end]),
+            1 => bytes.push(10),
+            2..=255 => bytes.extend([13, left as u8]),
+            _ => {
+                bytes.push(14);
+                bytes.extend((left as i32).to_le_bytes());
+            }
+        }
+        out.add(at(size), span.end, bytes);
+        let int = |n: usize| i32::try_from(n).map(|n| n.to_le_bytes().to_vec()).map_err(|_| "the list is too long".to_string());
+        if new.len() > free.len() {
+            out.add(span.len_at, span.len_at + 4, int(size + new.len())?);
+        }
+        let l = &p.leaves[*size_leaf];
+        if l.prim != Prim::I32 {
+            return Err(ODD.into());
+        }
+        out.add(l.start, l.end, int(size + new.len())?);
+    }
+    out.apply(d)
 }
 
 #[cfg(test)]

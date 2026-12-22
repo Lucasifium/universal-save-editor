@@ -80,6 +80,7 @@
 - Mr. Prepper: new screen for the count of every item you carry or store, money included.
 - Yoku's Island Express: new screen for fruit and the collected totals.
 - Volcanoids: new screen for the difficulty settings, health and inventory.
+- Death's Door: add weapons, spells, shiny things and doors.
 - ENDER LILIES: add any spirit, relic or ability, and see spirits by name.
 - Hades: set the rank of every weapon aspect, hidden ones included, and unlock the House Contractor's work.
 - Mortal Shell II: set weapon and tarstone levels, and see weapons, shells, tarstones and treasures under their names in the game.

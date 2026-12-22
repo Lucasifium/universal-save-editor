@@ -788,6 +788,23 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = AppData\LocalLow\Ved\Megabonk\Saves\CloudDir 中的 stats.json。所有对局的总计。解锁内容和银币在 progression.json 中。请先关闭游戏。
 
+# src/fmt/deaths_door.rs
+
+Game screen: soul energy, the four stats, life seeds and shrine shards, and weapons, spells, shiny things and doors to add
+= 游戏界面：灵魂能量、四项属性、生命种子和神龛碎片。还可以添加武器、法术、闪亮之物和门
+
+Save_slot1.sav (2, 3) from AppData\\LocalLow\\Acid Nerve\\DeathsDoor\\SAVEDATA. Soul energy, the four stats, life seeds and shrine shards. Add weapons, spells, shiny things and doors. Close the game first.
+= AppData\LocalLow\Acid Nerve\DeathsDoor\SAVEDATA 中的 Save_slot1.sav（2、3）。灵魂能量、四项属性、生命种子和神龛碎片。可以添加武器、法术、闪亮之物和门。请先关闭游戏。
+
+Shiny things
+= 闪亮之物
+
+Doors
+= 门
+
+Tick something and save; the crow has it from then on, and it no longer lies in the world. Only what you don't have yet is listed. Story items are left out.
+= 勾选后保存，乌鸦就会拥有它，世界里也不再出现。这里只列出尚未拥有的，不包括剧情物品。
+
 # src/game_ui/simple/specs/part_02.rs
 
 GameSlot_<n>.sav: Lily's level and blight, prayer heals, the spirit upgrade materials and every spirit's level. Add the spirits, relics and abilities you don't have yet.
@@ -3162,9 +3179,6 @@ Game screen: quills, T.W.I.T. Coins, butterflies and tonic ingredients
 Game screen: scraps, gold and artifacts in the stash, the day and the dungeon record
 = 游戏界面：仓库中的废料、金币和神器，天数以及地牢战绩
 
-Game screen: soul energy, the four stats, life seeds and shrine shards
-= 游戏界面：灵魂能量、四项属性、生命种子和神龛碎片
-
 Game screen: the day, the workbench level and the count of every item in the backpack and boxes
 = 游戏界面：天数、工作台等级，以及背包和箱子中每件物品的数量
 
@@ -3386,9 +3400,6 @@ Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. L
 
 SaveGame_0_0.sav (the host's save) from AppData\\Local\\Helden\\Saved\\SaveGames. The scraps, gold and artifacts in the stash, the day and the dungeon record. Close the game first.
 = AppData\Local\Helden\Saved\SaveGames 中的 SaveGame_0_0.sav（房主的存档）。仓库中的废料、金币和神器，天数以及地牢战绩。请先关闭游戏。
-
-Save_slot1.sav (2, 3) from AppData\\LocalLow\\Acid Nerve\\DeathsDoor\\SAVEDATA. Soul energy, the four stats, life seeds and shrine shards. Close the game first.
-= AppData\LocalLow\Acid Nerve\DeathsDoor\SAVEDATA 中的 Save_slot1.sav（2、3）。灵魂能量、四项属性、生命种子和神龛碎片。请先关闭游戏。
 
 Savegame1.dat (one file per slot) from Documents\\My Games\\Monster Sanctuary\\<user id>. Gold, and the level, experience and skill points of every monster in your party, storage and on the farm. Items are kept as numbers and stay in the Tree. Close the game first.
 = Documents\My Games\Monster Sanctuary\<user id> 中的 Savegame1.dat（每个存档位一个文件）。金币，以及你拥有的所有怪物的等级、经验和技能点。物品以编号保存，留在“树状”中。请先关闭游戏。

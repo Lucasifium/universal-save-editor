@@ -299,6 +299,7 @@ pub mod sn2;
 pub mod ff16;
 pub mod atomic_heart;
 pub mod deathloop;
+pub mod deaths_door;
 pub mod gta5;
 mod gta5_names;
 pub mod jade;
@@ -2177,7 +2178,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if nrbf::looks(d) {
         if let Ok(t) = nrbf::parse(d) {
-            return Some(t);
+            return Some(deaths_door::offer(t));
         }
     }
     if let Ok(t) = nbt::parse(d) {

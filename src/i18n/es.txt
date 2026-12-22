@@ -788,6 +788,23 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = stats.json de AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Los totales de todas las partidas. Los desbloqueos y la plata están en progression.json. Cierra antes el juego.
 
+# src/fmt/deaths_door.rs
+
+Game screen: soul energy, the four stats, life seeds and shrine shards, and weapons, spells, shiny things and doors to add
+= Pantalla del juego: energía de almas, los cuatro atributos, semillas de vida y fragmentos de santuario. Además, armas, hechizos, objetos brillantes y puertas que puedes añadir
+
+Save_slot1.sav (2, 3) from AppData\\LocalLow\\Acid Nerve\\DeathsDoor\\SAVEDATA. Soul energy, the four stats, life seeds and shrine shards. Add weapons, spells, shiny things and doors. Close the game first.
+= Save_slot1.sav (2, 3) de AppData\LocalLow\Acid Nerve\DeathsDoor\SAVEDATA. Energía de almas, los cuatro atributos, semillas de vida y fragmentos de santuario. Añade armas, hechizos, objetos brillantes y puertas. Cierra primero el juego.
+
+Shiny things
+= Objetos brillantes
+
+Doors
+= Puertas
+
+Tick something and save; the crow has it from then on, and it no longer lies in the world. Only what you don't have yet is listed. Story items are left out.
+= Marca algo y guarda; el cuervo lo tendrá desde entonces y ya no estará en el mundo. Solo aparece lo que aún no tienes. Los objetos de la historia no están.
+
 # src/game_ui/simple/specs/part_02.rs
 
 GameSlot_<n>.sav: Lily's level and blight, prayer heals, the spirit upgrade materials and every spirit's level. Add the spirits, relics and abilities you don't have yet.
@@ -3162,9 +3179,6 @@ Game screen: quills, T.W.I.T. Coins, butterflies and tonic ingredients
 Game screen: scraps, gold and artifacts in the stash, the day and the dungeon record
 = Pantalla del juego: chatarras, oro y artefactos del alijo, el día y el historial de mazmorras
 
-Game screen: soul energy, the four stats, life seeds and shrine shards
-= Pantalla del juego: energía de almas, los cuatro atributos, semillas de vida y fragmentos de santuario
-
 Game screen: the day, the workbench level and the count of every item in the backpack and boxes
 = Pantalla del juego: el día, el nivel del banco de trabajo y la cantidad de cada objeto de la mochila y las cajas
 
@@ -3386,9 +3400,6 @@ Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. L
 
 SaveGame_0_0.sav (the host's save) from AppData\\Local\\Helden\\Saved\\SaveGames. The scraps, gold and artifacts in the stash, the day and the dungeon record. Close the game first.
 = SaveGame_0_0.sav (la partida del anfitrión) de AppData\Local\Helden\Saved\SaveGames. Chatarras, oro y artefactos del alijo, el día y el historial de mazmorras. Cierra primero el juego.
-
-Save_slot1.sav (2, 3) from AppData\\LocalLow\\Acid Nerve\\DeathsDoor\\SAVEDATA. Soul energy, the four stats, life seeds and shrine shards. Close the game first.
-= Save_slot1.sav (2, 3) de AppData\LocalLow\Acid Nerve\DeathsDoor\SAVEDATA. Energía de almas, los cuatro atributos, semillas de vida y fragmentos de santuario. Cierra primero el juego.
 
 Savegame1.dat (one file per slot) from Documents\\My Games\\Monster Sanctuary\\<user id>. Gold, and the level, experience and skill points of every monster in your party, storage and on the farm. Items are kept as numbers and stay in the Tree. Close the game first.
 = Savegame1.dat (un archivo por ranura) de Documents\My Games\Monster Sanctuary\<user id>. Oro, y el nivel, la experiencia y los puntos de habilidad de todos tus monstruos. Los objetos se guardan como números y se quedan en el Árbol. Cierra primero el juego.
