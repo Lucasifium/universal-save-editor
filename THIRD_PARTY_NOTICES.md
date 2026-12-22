@@ -136,16 +136,25 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Megabonk-Save-Decryptor (Megabonk save key and IV; facts only)](https://github.com/GuardianN06/Megabonk-Save-Decryptor) | GuardianN06 | facts only (key and layout), credited |
 | [Eiyuden-Chronicle-Save-Editor (Eiyuden Chronicle save key and IV; facts only)](https://github.com/TheSparda/Eiyuden-Chronicle-Save-Editor) | TheSparda | facts only (key and layout), credited |
 | [SuikodenSaveDecrypter (Suikoden I & II HD save encryption, ported)](https://github.com/d3xMachina/SuikodenSaveDecrypter) | d3xMachina | MIT |
+| [Types-of-Mania (Trials of Mana item order, limits and effects; facts only)](https://github.com/seiyria/Types-of-Mania) and the item list of the [Mana Wiki](https://mana.fandom.com/wiki/Items_in_Trials_of_Mana) (item names) | seiyria; Mana Wiki contributors | facts only, no code copied, credited |
+| [triangle-strategy-save-editor (Triangle Strategy save layout, item and character names; facts only)](https://github.com/ShaneQi/triangle-strategy-save-editor) | ShaneQi | facts only, no code copied, credited |
+| [suisaveeditor (Suikoden I & II HD Remaster item, rune and character numbers and names)](https://github.com/faospark/suisaveeditor) | faospark | MIT (Copyright (c) 2025 faospark) |
+| [Suikoden-HD-Remaster-Save-Editor (Suikoden I & II HD Remaster item kinds, warehouse layout and limits)](https://github.com/nintendogamer15/Suikoden-HD-Remaster-Save-Editor) | nintendogamer15 and contributors | 0BSD |
+| [suikoden_ref (Suikoden I & II HD Remaster number tables; facts only)](https://github.com/asilverthorn/suikoden_ref) | asilverthorn | facts only, no code copied, credited |
 | [game-bounty-of-one-save-editor (Bounty of One XOR key)](https://github.com/n0isy/game-bounty-of-one-save-editor) | n0isy | MIT |
 | [idle-slayer-editor (Idle Slayer XOR phrase; facts only)](https://github.com/Tocdor-creator/idle-slayer-editor) | Tocdor-creator | facts only, credited |
 | [cloverpit-save-editor (CloverPit password and key derivation, ported)](https://github.com/jexxme/cloverpit-save-editor), with [Serialize-Deserialize-Save-CloverPit](https://github.com/mikhael-coder/Serialize-Deserialize-Save-CloverPit) (MIT) | jexxme; mikhael-coder | GPL-3.0; MIT |
 | [FantasianND-Save-Editor (FANTASIAN Neo Dimension save format, key and IV, ported)](https://github.com/mathcodergamer/FantasianND-Save-Editor), with [Fantasian-Save-Transfer](https://github.com/RobThePCGuy/Fantasian-Save-Transfer) | mathcodergamer; RobThePCGuy | GPL-3.0 |
+| [TLR-Save-Editor (The Last Remnant item table and item names, ported)](https://github.com/Balfik/TLR-Save-Editor) | Balfik | MIT |
 | [kh3-save-editor (Kingdom Hearts III save encryption, key, checksums, field positions and item names, ported; its test vectors used for checks)](https://github.com/thirteenth-order/kh3-save-editor) | thirteenth-order | GPL-3.0 |
 | [rf4s_pc_saveedit (Rune Factory 4 Special save layout, CRC span and value limits)](https://github.com/rikimtasu/rf4s_pc_saveedit) | rikimtasu | GPL-3.0 |
 | [ac8-save-editor (Ace Combat 8 packed data layout and checksum salt)](https://github.com/RivaTesu/ac8-save-editor) | RivaTesu | MIT |
 | [bioshock-infinite-profile-manager (BioShock Infinite player state, infusion item ids, currency block and limits)](https://github.com/Baistus/bioshock-infinite-profile-manager) | Baistus | MIT |
 | [prey-save-editor (Prey save container: RC4 key, chunks and MD5)](https://github.com/Shere-Khan510/prey-save-editor) | Shere-Khan510 | MIT |
 | [stellar-blade-all-in-one (Stellar Blade EVAS envelope and its CRC-32)](https://github.com/birxx284/stellar-blade-all-in-one) | birxx284 | Apache-2.0 |
+| [Trails Save Editor (Trails from Zero, Trails through Daybreak, Trails beyond the Horizon and Trails in the Sky save format notes)](https://github.com/Kolendi7/Trails-Save-Editor) | Kolendi | MIT |
+| [kiseki_ce (Trails into Reverie, Trails through Daybreak, Trails beyond the Horizon, Trails in the Sky and Tokyo Xanadu item lists)](https://github.com/eArmada8/kiseki_ce) | eArmada8 | GPL-3.0 |
+| [Cold-Steel-IV-Save-Editor, and its editors for Cold Steel II and III (where the bags are in the save)](https://github.com/Sqzzzzzzz/Cold-Steel-IV-Save-Editor) | CS3 Inventory Editor contributors | MIT |
 | [TrailsintheSky1stChapter (Trails in the Sky 1st Chapter save checksum and field positions)](https://github.com/turtle-insect/TrailsintheSky1stChapter) | turtle-insect | GPL-3.0 |
 | LZARI (the compression in Action Replay Max saves, ported) | Haruhiko Okumura; memory-buffer version by Luigi Auriemma and Wesley Castro | free use, as its author states |
 | [save-decrypters (per-game test vectors used for checks only)](https://github.com/bucanero/save-decrypters) | Damian Parrino (bucanero) and contributors | GPL-3.0-or-later |
@@ -355,7 +364,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [total-war-save-parser, EsfLib and RPFM (Total War ESF layout)](https://github.com/Frodo45127/rpfm) | Frodo45127 | MIT |
 | [ysf-save-tools and ysnacci (Ys: The Oath in Felghana cipher and field layout, ported)](https://github.com/geq991/ysf-save-tools) | geq991 and Luigi Auriemma | GPL-2.0-or-later |
 | [BravelyDefault2 (Bravely Default II save layout and property names)](https://github.com/turtle-insect/BravelyDefault2) | turtle-insect | GPL-3.0 |
-| [GameSaveEditor (Trails in the Sky the 3rd and Trails of Cold Steel save offsets and item names)](https://github.com/Stormwave/SaveEditor) | Andrew Cornforth, Stormwave and contributors | GPL-3.0 |
+| [GameSaveEditor (Trails in the Sky, SC, the 3rd and Trails of Cold Steel save offsets and item names)](https://github.com/Stormwave/SaveEditor) | Andrew Cornforth, Stormwave and contributors | GPL-3.0 |
 | [Universal Koei Tecmo Save Editor (Warriors Orochi 1, 3 Ultimate and 4, Samurai Warriors 2, 4-II and 5, Dynasty Warriors 7 XL and Warriors All-Stars envelopes, key derivation and field offsets, and the Atelier Sophie/Firis layouts, ported)](https://github.com/Sanrenan/Universal-Koei-Tecmo-Save-Editor) | Sanrenan | MIT |
 | [nier_replicant (save layout)](https://github.com/dskrypa/nier_replicant) | dskrypa | MIT |
 | [GenZ-Save-File-Editor (Generation Zero item hashes and names)](https://github.com/GrimChan/GenZ-Save-File-Editor) | GrimChan | MIT |
