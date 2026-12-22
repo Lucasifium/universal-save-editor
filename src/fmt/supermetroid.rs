@@ -43,7 +43,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             flag(b, path, s + off, bit);
         };
         num(&mut b, &[slot, "Energy"], 0x30, 1499);
-        num(&mut b, &[slot, "Energy tanks (max energy)"], 0x32, 1499);
+        b.ranged(&[slot, "Energy tanks (max energy)"], s + 0x32, Kind::U16, 99, 1499);
         num(&mut b, &[slot, "Reserve energy"], 0x44, 400);
         num(&mut b, &[slot, "Reserve tanks (max reserve)"], 0x42, 400);
         num(&mut b, &[slot, "Missiles"], 0x34, 230);
