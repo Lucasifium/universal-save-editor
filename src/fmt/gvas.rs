@@ -75,6 +75,9 @@ enum As {
     Raw(usize),
 }
 
+/// How deep property lists may be nested; real saves stay far below it.
+const MAX_DEPTH: usize = 64;
+
 /// The most names offered for editing: each is a value of its own, and a big save has too many.
 const MAX_NAMES: usize = 50_000;
 
@@ -136,6 +139,8 @@ struct P<'a> {
     /// it looks like fails at once instead of reading (or decoding as text) the rest of the file.
     limit: usize,
     dialect: Dialect,
+    /// Property lists being read inside one another.
+    depth: usize,
 }
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
@@ -159,7 +164,7 @@ const NATIVE: &[(&str, &str, usize)] = &[
 
 impl<'a> P<'a> {
     fn new(d: &'a [u8], pos: usize, stopped: &'a std::cell::Cell<Option<Stop>>) -> Self {
-        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]), dialect: Dialect::Plain }
+        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]), dialect: Dialect::Plain, depth: 0 }
     }
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
         if self.stopped.get().is_some() {
@@ -413,6 +418,15 @@ impl<'a> P<'a> {
     }
     /// A property list terminated by "None".
     fn props(&mut self, ptr: &str, sizes: &[usize], end: Option<usize>) -> Result<Map<String, Value>, String> {
+        if self.depth >= MAX_DEPTH {
+            return Err("nested too deep".into());
+        }
+        self.depth += 1;
+        let m = self.prop_list(ptr, sizes, end);
+        self.depth -= 1;
+        m
+    }
+    fn prop_list(&mut self, ptr: &str, sizes: &[usize], end: Option<usize>) -> Result<Map<String, Value>, String> {
         let mut m = Map::new();
         loop {
             if end.is_some_and(|e| self.pos >= e) {
@@ -746,7 +760,10 @@ impl<'a> P<'a> {
         sizes.push(at);
         let leaves = self.leaves.len();
         self.pos = at + 4;
-        let v = self.json_value(ptr, &sizes, 0).filter(|_| self.pos + 1 == after);
+        // Never past the text, whose last byte is a zero.
+        let limit = std::mem::replace(&mut self.limit, after - 1);
+        let v = self.json_value(ptr, &sizes, 0).filter(|_| self.pos == after - 1);
+        self.limit = limit;
         self.pos = after;
         if v.is_none() {
             self.forget_from(leaves);
@@ -754,7 +771,7 @@ impl<'a> P<'a> {
         v
     }
     fn json_value(&mut self, ptr: &str, sizes: &[usize], depth: usize) -> Option<Value> {
-        let byte = |p: &Self| p.d.get(p.pos).copied();
+        let byte = |p: &Self| p.d[..p.limit].get(p.pos).copied();
         match byte(self)? {
             _ if depth > 64 => None,
             open @ (b'{' | b'[') => {
@@ -788,7 +805,7 @@ impl<'a> P<'a> {
             b'"' => self.json_string().map(Value::String),
             _ => {
                 let start = self.pos;
-                let len = self.d[start..].iter().position(|b| matches!(b, b',' | b'}' | b']'))?;
+                let len = self.d[start..self.limit].iter().position(|b| matches!(b, b',' | b'}' | b']'))?;
                 let word = std::str::from_utf8(&self.d[start..start + len]).ok()?;
                 let v: Value = serde_json::from_str(word).ok()?;
                 let decimals = word.contains('.');
@@ -802,7 +819,7 @@ impl<'a> P<'a> {
         }
     }
     fn json_string(&mut self) -> Option<String> {
-        let rest = &self.d[self.pos..self.limit.min(self.d.len())];
+        let rest = self.d[..self.limit].get(self.pos..)?;
         if rest.first() != Some(&b'"') {
             return None;
         }
@@ -2135,6 +2152,24 @@ pub(crate) mod tests {
         let mut doc = again;
         assert!(doc.set("/World/0/Day", Value::from(1.5)).is_err());
         assert!(doc.set("/World/0/Rain", Value::from(1)).is_err());
+    }
+
+    /// Texts that stop in the middle of a value, and lists nested without end, are kept as they are.
+    #[test]
+    fn broken_unreal_3_lists_are_no_danger() {
+        let start = vec![1, 0, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF];
+        for text in ["{\"a\":[1,", "{\"a\":", "{\"a\":x", "{\"a", "{"] {
+            let list = [&1i32.to_le_bytes()[..], &(text.len() as i32).to_le_bytes(), text.as_bytes()].concat();
+            for after in [&b"[\""[..], &fs("None")] {
+                let raw = [&start[..], &old_prop("A", "ArrayProperty", &list), after].concat();
+                if let Ok(doc) = parse_bare(&raw) {
+                    assert_eq!(doc.to_bytes().unwrap(), raw);
+                }
+            }
+        }
+        let level = [&0i32.to_le_bytes()[..], &fs("ArrayProperty"), &4_000_000i32.to_le_bytes(), &[0; 4], &1i32.to_le_bytes()].concat();
+        let raw = [start, level.repeat(120_000)].concat();
+        assert!(parse_bare(&raw).is_err());
     }
 
     #[test]

@@ -1,4 +1,4 @@
-name = "MotoGP 20"
+name = "MotoGP 20 (career)"
 tab = "Career"
 accent = [200, 40, 60]
 kind = "Unreal Engine save (SaveCareer_BP_C)"
