@@ -1,0 +1,113 @@
+name = "Teeto"
+tab = "Progress"
+accent = [90, 170, 110]
+markers = ["/totalPoints", "/unlockedCostumes", "/levels/0/vionite"]
+subtitle = 'PlayerSaveFile_1.json (one file per slot) from AppData\LocalLow\Eat Pant Games\Teeto. Points, acts, costumes and the finds in every level. Close the game first.'
+tiles = [["Points", "/totalPoints"]]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Points", "/totalPoints"],
+    ["Act 2 open", "/Act2_Unlocked"],
+    ["Act 3 open", "/Act3_Unlocked"],
+    ["Act 4 open", "/Act4_Unlocked"],
+]
+
+[[lists]]
+title = "Costumes"
+path = "/unlockedCostumes"
+shape = "ids"
+free = ["Mummy", "Witch", "Berry", "Clown", "Keruru", "Shadow", "Cowboy", "Viking", "Muscles", "Fries", "Hotdog", "Baby", "Kiwi", "Tracksuit", "Unicorn", "Penguin", "Shark", "Skeleton", "Pizza", "Axolotl", "Worm", "Zombie", "Devil", "Robot", "Emo", "Teddy Bear", "Fairy", "Snowman", "Alien", "Superhero", "Crayon", "Luchadore", "Astronaut", "Business Suit", "Cow", "Detective", "Owl", "Scout", "Frog", "Pirate", "Sheep", "Vampire", "Bunny/Nory", "Neon"]
+names = [
+    ["Mummy", "Mummy"],
+    ["Witch", "Witch"],
+    ["Berry", "Berry"],
+    ["Clown", "Clown"],
+    ["Keruru", "Keruru"],
+    ["Shadow", "Shadow"],
+    ["Cowboy", "Cowboy"],
+    ["Viking", "Viking"],
+    ["Muscles", "Muscles"],
+    ["Fries", "Fries"],
+    ["Hotdog", "Hotdog"],
+    ["Baby", "Baby"],
+    ["Kiwi", "Kiwi"],
+    ["Tracksuit", "Tracksuit"],
+    ["Unicorn", "Unicorn"],
+    ["Penguin", "Penguin"],
+    ["Shark", "Shark"],
+    ["Skeleton", "Skeleton"],
+    ["Pizza", "Pizza"],
+    ["Axolotl", "Axolotl"],
+    ["Worm", "Worm"],
+    ["Zombie", "Zombie"],
+    ["Devil", "Devil"],
+    ["Robot", "Robot"],
+    ["Emo", "Emo"],
+    ["Teddy Bear", "Teddy Bear"],
+    ["Fairy", "Fairy"],
+    ["Snowman", "Snowman"],
+    ["Alien", "Alien"],
+    ["Superhero", "Superhero"],
+    ["Crayon", "Crayon"],
+    ["Luchadore", "Luchadore"],
+    ["Astronaut", "Astronaut"],
+    ["Business Suit", "Business Suit"],
+    ["Cow", "Cow"],
+    ["Detective", "Detective"],
+    ["Owl", "Owl"],
+    ["Scout", "Scout"],
+    ["Frog", "Frog"],
+    ["Pirate", "Pirate"],
+    ["Sheep", "Sheep"],
+    ["Vampire", "Vampire"],
+    ["Bunny/Nory", "Bunny/Nory"],
+    ["Neon", "Neon"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/levels"
+name = ["/id"]
+cols = [
+    ["Finished", "/hasCompleted"],
+    ["Michael 1", "/michaels/0"],
+    ["Michael 2", "/michaels/1"],
+    ["Michael 3", "/michaels/2"],
+    ["Michael 4", "/michaels/3"],
+    ["Michael 5", "/michaels/4"],
+    ["Vionite 1", "/vionite/0"],
+    ["Vionite 2", "/vionite/1"],
+    ["Vionite 3", "/vionite/2"],
+    ["Vionite 4", "/vionite/3"],
+    ["Vionite 5", "/vionite/4"],
+    ["Vionite 6", "/vionite/5"],
+    ["Vionite 7", "/vionite/6"],
+]
+names = [
+    ["1_1_SomethingBurrowed", "1-1 Something Burrowed"],
+    ["1_2_AshenDepths", "1-2 Ashen Depths"],
+    ["1_3_Forest", "1-3 Forest"],
+    ["1_4_Amberleaf", "1-4 Amberleaf"],
+    ["1_5_Frostwind", "1-5 Frostwind"],
+    ["1_6_FrostwindSummit", "1-6 Frostwind Summit"],
+    ["2_1_Rapids", "2-1 Rapids"],
+    ["2_2_Shores", "2-2 Shores"],
+    ["2_3_Park", "2-3 Park"],
+    ["2_4_Shop", "2-4 Shop"],
+    ["2_5_House", "2-5 House"],
+    ["2_6_Treehouse", "2-6 Treehouse"],
+    ["3_1_Backyard", "3-1 Backyard"],
+    ["3_2_Train", "3-2 Train"],
+    ["3_3_Office", "3-3 Office"],
+    ["3_4_WTST", "3-4 WTST"],
+    ["3_5_MuckAndMire", "3-5 Muck and Mire"],
+    ["3_6_Colossal", "3-6 Colossal"],
+    ["4_1_Flight", "4-1 Flight"],
+    ["4_2_Tower", "4-2 Tower"],
+    ["4_3_ShatteredEdge", "4-3 Shattered Edge"],
+    ["4_4_Lab", "4-4 Lab"],
+    ["4_5_Origin", "4-5 Origin"],
+    ["4_6_End", "4-6 End"],
+]

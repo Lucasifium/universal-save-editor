@@ -178,6 +178,10 @@ mod hyper_light;
 mod messenger;
 mod monster_train;
 mod hellpoint;
+mod evil_west;
+mod nuclear_throne;
+mod wasteland2;
+mod into_the_breach;
 mod minecraft_dungeons;
 mod minecraft_dungeons_2;
 mod momodora;
@@ -578,7 +582,8 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         crate::fmt::borderlands::KIND_BL2 | crate::fmt::borderlands::KIND_TPS => Game::Borderlands,
         crate::fmt::borderlands3::KIND | crate::fmt::borderlands3::KIND_PROFILE => Game::Borderlands3,
         crate::fmt::borderlands3::KIND_WL | crate::fmt::borderlands3::KIND_WL_PROFILE => Game::Wonderlands,
-        crate::fmt::sii::KIND => Game::TruckSim,
+        // The trucking games before Euro Truck Simulator 2 have screens of their own.
+        crate::fmt::sii::KIND if ["/economy/difficulty_level", "/game_actor/money"].iter().all(|p| root.pointer(p).is_none()) => Game::TruckSim,
         crate::fmt::totalwar::KIND => Game::TotalWar,
         "Grim Dawn character" => Game::GrimDawn,
         "Titan Quest character" => Game::TitanQuest,

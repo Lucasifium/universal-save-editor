@@ -1,0 +1,38 @@
+name = "Alien Shooter 2: Conscription and Vengeance"
+tab = "Soldier"
+accent = [90, 170, 70]
+kind = "INI / config"
+markers = ["/Character", "/CheaterSaves", "/SkillsToAdd", "/Intelligence"]
+subtitle = '''10.cfg (one file per mission; the highest number is the newest) from Documents\AlienShooter2 Conscription Saves\Saves\Profile0 or <game folder>\Saves\Profile0. Money, experience, skill points and every skill, saved at the start of each mission. Close the game first.'''
+tiles = [
+    ["Money", "/Money"],
+    ["Experience", "/Exp"],
+    ["Skill points", "/SkillsToAdd"],
+    ["Kills", "/Kills"],
+]
+
+[[sections]]
+title = "Soldier"
+rows = [
+    ["Money", "/Money"],
+    ["Experience", "/Exp"],
+    ["Skill points", "/SkillsToAdd"],
+    ["Lives", "/Lives"],
+    ["Kills", "/Kills"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Health", "/Health"],
+    ["Strength", "/Strength"],
+    ["Accuracy", "/Accuracy"],
+    ["Speed", "/Speed"],
+    ["Intelligence", "/Intelligence"],
+    ["Armor", "/S_Armor"],
+    ["Pistols", "/Pistols"],
+    ["Shotguns", "/Shotgun"],
+    ["Machine guns", "/Minuguns"],
+    ["Rocket launchers", "/Rocket"],
+    ["Energy weapons", "/Energy"],
+]

@@ -1,0 +1,20 @@
+name = "Shred a Billion"
+tab = "Progress"
+accent = [80, 160, 90]
+markers = ["/entries/economy/dollars", "/entries/prestige/goldBars", "/meta/billsTotal"]
+subtitle = 'save.json from AppData\LocalLow\LightTriadGames\SHRED A BILLION. Money, gold bars, level, experience and skill points. Close the game first.'
+tiles = [
+    ["Money", "/entries/economy/dollars"],
+    ["Gold bars", "/entries/prestige/goldBars"],
+    ["Level", "/entries/level/level"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Money", "/entries/economy/dollars"],
+    ["Gold bars", "/entries/prestige/goldBars"],
+    ["Level", "/entries/level/level"],
+    ["Experience", "/entries/level/xp"],
+    ["Skill points", "/entries/proficiency/points"],
+]

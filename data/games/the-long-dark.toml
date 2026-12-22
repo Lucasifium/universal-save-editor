@@ -1,0 +1,111 @@
+name = "The Long Dark"
+tab = "Survivor"
+accent = [110, 170, 200]
+kind = "JSON"
+markers = ["/m_Dict/global/m_Condition_Serialized", "/m_Dict/global/m_Hunger_Serialized", "/m_Dict/global/m_Inventory_Serialized/m_SerializedItems"]
+subtitle = '''sandbox1 (one file per survival run; story runs are story1 and so on) from %LOCALAPPDATA%\Hinterland\TheLongDark. Condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack. Close the game first.'''
+tiles = [
+    ["Condition", "/m_Dict/global/m_Condition_Serialized/m_CurrentHPProxy"],
+    ["Calories", "/m_Dict/global/m_Hunger_Serialized/m_CurrentReserveCaloriesProxy"],
+    ["Thirst", "/m_Dict/global/m_Thirst_Serialized/m_CurrentThirstProxy"],
+    ["Fatigue", "/m_Dict/global/m_Fatigue_Serialized/m_CurrentFatigueProxy"],
+    ["Cold", "/m_Dict/global/m_Freezing_Serialized/m_CurrentFreezingProxy"],
+]
+
+[[sections]]
+title = "Skill points"
+rows = [
+    ["Fire starting", "/m_Dict/global/m_SkillsManagerSerialized/m_Skill_FirestartingSerialized/m_Points"],
+    ["Carcass harvesting", "/m_Dict/global/m_SkillsManagerSerialized/m_Skill_CarcassHarvestingSerialized/m_Points"],
+    ["Cooking", "/m_Dict/global/m_SkillsManagerSerialized/m_Skill_CookingSerialized/m_Points"],
+    ["Ice fishing", "/m_Dict/global/m_SkillsManagerSerialized/m_Skill_IceFishingSerialized/m_Points"],
+    ["Rifle", "/m_Dict/global/m_SkillsManagerSerialized/m_Skill_RifleSerialized/m_Points"],
+    ["Archery", "/m_Dict/global/m_SkillsManagerSerialized/m_Skill_ArcherySerialized/m_Points"],
+    ["Mending", "/m_Dict/global/m_SkillsManagerSerialized/m_Skill_ClothingRepairSerialized/m_Points"],
+    ["Revolver", "/m_Dict/global/m_SkillsManagerSerialized/m_Skill_RevolverSerialized/m_Points"],
+    ["Gunsmithing", "/m_Dict/global/m_SkillsManagerSerialized/m_Skill_GunsmithingSerialized/m_Points"],
+]
+
+[[tables]]
+title = "Backpack"
+path = "/m_Dict/global/m_Inventory_Serialized/m_SerializedItems"
+name = ["/m_PrefabName"]
+cols = [["Amount", "/m_SerializedGear/m_StackableItemSerialized/m_UnitsProxy"]]
+only = ["Accelerant", "Arrows", "Arrowheads", "Arrow shafts", "Birch bark", "Fresh black bear hide", "Cured black bear hide", "Green birch sapling", "Cured birch sapling", "Antibiotics", "Painkillers", "Broken arrows", "Cash bundles", "Cattail stalks", "Cattail heads", "Charcoal", "Cloth", "Coal", "Coffee tins", "Crow feathers", "Emergency stims", "Firelogs", "Flare shells", "Herbal tea packages", "Fresh gut", "Cured gut", "Fir firewood", "Bandages", "Hooks", "Leather", "Cured leather", "Fresh deer hide", "Cured deer hide", "Line", "Green maple sapling", "Cured maple sapling", "Fresh moose hide", "Cured moose hide", "Newsprint", "Newsprint rolls", "Old man's beard wound dressings", "Old man's beard lichen", "Cardboard matches", "Stacks of papers", "Fresh rabbit pelt", "Cured rabbit pelt", "Reclaimed wood", "Reishi mushrooms", "Prepared reishi", "Revolver casings", "Revolver cartridges", "Rifle casings", "Rifle cartridges", "Rose hips", "Prepared rose hips", "Scrap metal", "Cedar firewood", "Sticks", "Stones", "Tinder plugs", "Water purification tablets", "Fresh wolf pelt", "Cured wolf pelt", "Wood matches"]
+names = [
+    ["GEAR_Accelerant", "Accelerant"],
+    ["GEAR_Arrow", "Arrows"],
+    ["GEAR_ArrowHead", "Arrowheads"],
+    ["GEAR_ArrowShaft", "Arrow shafts"],
+    ["GEAR_BarkTinder", "Birch bark"],
+    ["GEAR_BearHide", "Fresh black bear hide"],
+    ["GEAR_BearHideDried", "Cured black bear hide"],
+    ["GEAR_BirchSapling", "Green birch sapling"],
+    ["GEAR_BirchSaplingDried", "Cured birch sapling"],
+    ["GEAR_BottleAntibiotics", "Antibiotics"],
+    ["GEAR_BottlePainKillers", "Painkillers"],
+    ["GEAR_BrokenArrow", "Broken arrows"],
+    ["GEAR_CashBundle", "Cash bundles"],
+    ["GEAR_CattailStalk", "Cattail stalks"],
+    ["GEAR_CattailTinder", "Cattail heads"],
+    ["GEAR_Charcoal", "Charcoal"],
+    ["GEAR_Cloth", "Cloth"],
+    ["GEAR_Coal", "Coal"],
+    ["GEAR_CoffeeTin", "Coffee tins"],
+    ["GEAR_CrowFeather", "Crow feathers"],
+    ["GEAR_EmergencyStim", "Emergency stims"],
+    ["GEAR_Firelog", "Firelogs"],
+    ["GEAR_FlareGunAmmoSingle", "Flare shells"],
+    ["GEAR_GreenTeaPackage", "Herbal tea packages"],
+    ["GEAR_Gut", "Fresh gut"],
+    ["GEAR_GutDried", "Cured gut"],
+    ["GEAR_Hardwood", "Fir firewood"],
+    ["GEAR_HeavyBandage", "Bandages"],
+    ["GEAR_Hook", "Hooks"],
+    ["GEAR_Leather", "Leather"],
+    ["GEAR_LeatherDried", "Cured leather"],
+    ["GEAR_LeatherHide", "Fresh deer hide"],
+    ["GEAR_LeatherHideDried", "Cured deer hide"],
+    ["GEAR_Line", "Line"],
+    ["GEAR_MapleSapling", "Green maple sapling"],
+    ["GEAR_MapleSaplingDried", "Cured maple sapling"],
+    ["GEAR_MooseHide", "Fresh moose hide"],
+    ["GEAR_MooseHideDried", "Cured moose hide"],
+    ["GEAR_Newsprint", "Newsprint"],
+    ["GEAR_NewsprintRoll", "Newsprint rolls"],
+    ["GEAR_OldMansBeardDressing", "Old man's beard wound dressings"],
+    ["GEAR_OldMansBeardHarvested", "Old man's beard lichen"],
+    ["GEAR_PackMatches", "Cardboard matches"],
+    ["GEAR_PaperStack", "Stacks of papers"],
+    ["GEAR_RabbitPelt", "Fresh rabbit pelt"],
+    ["GEAR_RabbitPeltDried", "Cured rabbit pelt"],
+    ["GEAR_ReclaimedWoodB", "Reclaimed wood"],
+    ["GEAR_ReishiMushroom", "Reishi mushrooms"],
+    ["GEAR_ReishiPrepared", "Prepared reishi"],
+    ["GEAR_RevolverAmmoCasing", "Revolver casings"],
+    ["GEAR_RevolverAmmoSingle", "Revolver cartridges"],
+    ["GEAR_RifleAmmoCasing", "Rifle casings"],
+    ["GEAR_RifleAmmoSingle", "Rifle cartridges"],
+    ["GEAR_RoseHip", "Rose hips"],
+    ["GEAR_RosehipsPrepared", "Prepared rose hips"],
+    ["GEAR_ScrapMetal", "Scrap metal"],
+    ["GEAR_Softwood", "Cedar firewood"],
+    ["GEAR_Stick", "Sticks"],
+    ["GEAR_Stone", "Stones"],
+    ["GEAR_Tinder", "Tinder plugs"],
+    ["GEAR_WaterPurificationTablets", "Water purification tablets"],
+    ["GEAR_WolfPelt", "Fresh wolf pelt"],
+    ["GEAR_WolfPeltDried", "Cured wolf pelt"],
+    ["GEAR_WoodMatches", "Wood matches"],
+]
+
+[[tables]]
+title = "Water"
+path = "/m_Dict/global/m_Inventory_Serialized/m_SerializedItems"
+name = ["/m_PrefabName"]
+cols = [["Liters", "/m_SerializedGear/m_WaterSupplySerialized/m_VolumeProxy"]]
+only = ["Drinking water", "Unsafe water"]
+names = [
+    ["GEAR_WaterSupplyPotable", "Drinking water"],
+    ["GEAR_WaterSupplyNotPotable", "Unsafe water"],
+]

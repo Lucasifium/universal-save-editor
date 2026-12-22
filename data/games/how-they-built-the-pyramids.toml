@@ -1,0 +1,28 @@
+name = "How They Built the Pyramids"
+tab = "World"
+accent = [210, 170, 80]
+kind = "JSON"
+markers = ["/teamCoins", "/teamUpgrades", "/pyramidBits"]
+subtitle = 'w1.json (one file per world) from AppData\LocalLow\PattezGames\How They Built the Pyramids\Saves\Worlds. Team coins, and the coins, tools and experience of every player. Close the game first.'
+tiles = [["Team coins", "/teamCoins"]]
+
+[[sections]]
+title = "World"
+rows = [
+    ["Team coins", "/teamCoins"],
+]
+
+[[tables]]
+title = "Players"
+path = "/players"
+name = ["/name"]
+cols = [
+    ["Coins", "/coins"],
+    ["Bucket", "/bucket"],
+    ["Reach", "/reach"],
+    ["Gym", "/gym"],
+    ["Extra hands", "/extraHands"],
+    ["Hand fan", "/handFan"],
+    ["Speed experience", "/extra/=?key=stats/value/speedXp"],
+    ["Strength experience", "/extra/=?key=stats/value/strengthXp"],
+]
