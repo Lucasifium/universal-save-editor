@@ -1,0 +1,27 @@
+name = "Star Wars Jedi Knight: Dark Forces II"
+tab = "Kyle"
+accent = [70, 120, 190]
+kind = "Jedi Knight save"
+markers = ["/Supplies/Shields"]
+subtitle = '''A .jks file from the folder of a player. Shields, ammo, weapons and Force powers. Close the game first.'''
+tiles = [
+    ["Shields", "/Supplies/Shields"],
+    ["Force mana", "/Supplies/Force mana"],
+    ["Jedi rank", "/Supplies/Jedi rank"],
+    ["Level", "/Save/Level"],
+]
+
+[[lists]]
+title = "Supplies"
+path = "/Supplies"
+shape = "map"
+
+[[lists]]
+title = "Force powers"
+path = "/Powers"
+shape = "map"
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Carried", "/Carried"]]

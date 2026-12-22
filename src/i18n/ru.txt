@@ -54150,3 +54150,334 @@ Chaingun rounds
 
 Shurikens
 = Сюрикены
+
+# ATOM RPG and more
+
+A .save file from the save folder. Gold, soul cores, ingots and health. Close the game first.
+= Файл .save из папки save. Золото, ядра душ, слитки и здоровье. Сначала закройте игру.
+Game screen: gold, soul cores, ingots and health
+= Экран игры: золото, ядра душ, слитки и здоровье
+A .profile file from the Save folder. Money, upgrade points and items. Close the game first.
+= Файл .profile из папки Save. Деньги, очки улучшений и предметы. Сначала закройте игру.
+Game screen: money, upgrade points and items
+= Экран игры: деньги, очки улучшений и предметы
+Knowledge fragments
+= Фрагменты знаний
+Ingots, tier 1
+= Слитки, уровень 1
+Ingots, tier 2
+= Слитки, уровень 2
+Ingots, tier 3
+= Слитки, уровень 3
+Highest health
+= Максимальное здоровье
+Shelly
+= Шелли
+Acceleration boots
+= Ускоряющие ботинки
+Holo Bombshells
+= Голограммы Bombshell
+Power enhancers
+= Усилители мощности
+
+# Jedi Knight and more
+
+A .jks file from the folder of a player. Shields, ammo, weapons and Force powers. Close the game first.
+= Файл .jks из папки игрока. Щиты, боеприпасы, оружие и силы. Сначала закройте игру.
+Game screen: shields, ammo, weapons and Force powers
+= Экран игры: щиты, боеприпасы, оружие и силы
+SAVE0 to SAVE7 from the SAVEGAME folder. Credits, rank and upgrades. Close the game first.
+= SAVE0–SAVE7 из папки SAVEGAME. Кредиты, ранг и улучшения. Сначала закройте игру.
+Game screen: credits, rank and upgrades
+= Экран игры: кредиты, ранг и улучшения
+A .blk file from the XBlades folder. Souls and skills. Close the game first.
+= Файл .blk из папки XBlades. Души и навыки. Сначала закройте игру.
+Game screen: souls and skills
+= Экран игры: души и навыки
+A .OverdoseSave file from the Saves folder. Gold. Close the game first.
+= Файл .OverdoseSave из папки Saves. Золото. Сначала закройте игру.
+Game screen: gold
+= Экран игры: золото
+Ayumi
+= Аюми
+Belial
+= Белиал
+Jedi rank
+= Ранг джедая
+Races finished
+= Завершённые гонки
+Places finished
+= Пройденные места
+Bacta tanks
+= Баки с бактой
+Rail charges
+= Рельсовые заряды
+Force Jump
+= Прыжок Силы
+Force Speed
+= Скорость Силы
+Force Seeing
+= Зрение Силы
+Force Pull
+= Притяжение Силы
+Force Healing
+= Исцеление Силы
+Force Persuasion
+= Убеждение Силы
+Force Blinding
+= Ослепление Силы
+Force Absorb
+= Поглощение Силы
+Force Protection
+= Защита Силы
+Force Throw
+= Бросок Силы
+Force Grip
+= Хватка Силы
+Force Lightning
+= Молния Силы
+Force Destruction
+= Разрушение Силы
+Deadly Sight
+= Смертельный взгляд
+Stormtrooper rifle
+= Винтовка штурмовика
+Bowcaster
+= Боукастер
+Imperial repeater
+= Имперский повторитель
+Rail detonator
+= Рельсовый детонатор
+Concussion rifle
+= Ударная винтовка
+Lightsaber
+= Световой меч
+BlasTech pistol
+= Пистолет БласТех
+Scoped rifle
+= Винтовка с прицелом
+Tusken prod
+= Тускенский шокер
+Carbonite gun
+= Карбонитовая пушка
+Sequencer charges
+= Последовательные заряды
+Offensive
+= Атака
+Force mana
+= Мана Силы
+<Steam library>\\steamapps\\common\\Jedi Knight Mysteries of the Sith\\player
+= <Steam library>\steamapps\common\Jedi Knight Mysteries of the Sith\player
+
+# Sonic Adventure DX and Worms
+
+SonicDX01.snc from the SAVEDATA folder. Rings, lives and upgrades. Close the game first.
+= SonicDX01.snc из папки SAVEDATA. Кольца, жизни и улучшения. Сначала закройте игру.
+Game screen: rings, lives and upgrades
+= Экран игры: кольца, жизни и улучшения
+SaveGame.xom from the game's save folder. Coins and shop items. Close the game first.
+= SaveGame.xom из папки сохранений игры. Монеты и товары магазина. Сначала закройте игру.
+Game screen: coins and shop items
+= Экран игры: монеты и товары магазина
+A .usa file from the Save folder. Coins. Close the game first.
+= Файл .usa из папки Save. Монеты. Сначала закройте игру.
+Shop
+= Магазин
+Black market rings
+= Кольца для чёрного рынка
+Emblems
+= Эмблемы
+Metal Sonic emblems
+= Эмблемы Метал Соника
+Story open
+= История открыта
+Light Speed Shoes
+= Световые ботинки
+Crystal Ring
+= Хрустальное кольцо
+Ancient Light
+= Древний свет
+Jet Anklet
+= Реактивный браслет
+Rhythm Badge
+= Значок ритма
+Shovel Claw
+= Коготь-лопата
+Fighting Gloves
+= Боевые перчатки
+Warrior Feather
+= Перо воина
+Long Hammer
+= Длинный молот
+Jet Booster
+= Реактивный ускоритель
+Laser Blaster
+= Лазерный бластер
+Power Rod
+= Мощная удочка
+Items unlocked
+= Открыто предметов
+Moustaches
+= Усы
+Voices
+= Голоса
+Game styles
+= Стили игры
+
+# Classic Tomb Raider and PAYDAY: The Heist
+
+A savegame file from the game folder. Medipacks, weapons and ammo. Close the game first.
+= Файл savegame из папки игры. Аптечки, оружие и боеприпасы. Сначала закройте игру.
+Game screen: medipacks, weapons and ammo
+= Экран игры: аптечки, оружие и боеприпасы
+A savegame file from the game folder. Medipacks, flares, weapons and ammo. Close the game first.
+= Файл savegame из папки игры. Аптечки, фальшфейеры, оружие и боеприпасы. Сначала закройте игру.
+Game screen: medipacks, flares, weapons and ammo
+= Экран игры: аптечки, фальшфейеры, оружие и боеприпасы
+save099.sav from the remote folder. Levels, kills and heists. Close the game first.
+= Файл save099.sav из папки remote. Уровни, убийства и ограбления. Сначала закройте игру.
+Game screen: levels, kills and heists
+= Экран игры: уровни, убийства и ограбления
+A .sav file from the saves folder. Ammo. Close the game first.
+= Файл .sav из папки saves. Боеприпасы. Сначала закройте игру.
+Game screen: ammo
+= Экран игры: боеприпасы
+A .sav file from the saves folder. Challenges. Close the game first.
+= Файл .sav из папки saves. Испытания. Сначала закройте игру.
+Game screen: challenges
+= Экран игры: испытания
+Assault
+= Штурм
+Technician
+= Техник
+Sentry gun
+= Турель
+Trip mine
+= Растяжка
+Total earned
+= Всего заработано
+Earned towards the next level
+= Заработано до следующего уровня
+Needed for the next level
+= Нужно до следующего уровня
+Times downed
+= Падений
+Times in custody
+= Задержаний
+Started
+= Начато
+Heists
+= Ограбления
+Medium
+= Средний
+Checkpoints
+= Контрольные точки
+Checkpoints with weapons
+= Контрольные точки с оружием
+Level name
+= Название уровня
+Save number
+= Номер сохранения
+Magnum ammo
+= Патроны для «Магнумов»
+Uzi ammo
+= Патроны для «Узи»
+Automatic pistol ammo
+= Патроны для автоматических пистолетов
+M16 ammo
+= Патроны для M16
+MP5 ammo
+= Патроны для MP5
+Desert Eagle ammo
+= Патроны для Desert Eagle
+HK ammo
+= Патроны для HK
+Revolver ammo
+= Патроны для револьвера
+Revolver or Desert Eagle
+= Револьвер или Desert Eagle
+Revolver or Desert Eagle ammo
+= Патроны для револьвера или Desert Eagle
+Shotgun normal ammo
+= Обычные патроны для дробовика
+Shotgun wideshot ammo
+= Патроны широкого разброса для дробовика
+Super grenades
+= Супергранаты
+Flash grenades
+= Световые гранаты
+Crossbow normal ammo
+= Обычные болты
+Crossbow poison ammo
+= Отравленные болты
+Crossbow explosive ammo
+= Взрывные болты
+Grappling gun ammo
+= Заряды для гарпуна-кошки
+Laser sight
+= Лазерный прицел
+Binoculars
+= Бинокль
+Binoculars or headset
+= Бинокль или гарнитура
+Lara
+= Лара
+
+# NecroVision and Unreal Tournament 2004
+
+Save.dat from the numbered folder of a save. Health, armor and ammo. Close the game first.
+= Save.dat из пронумерованной папки сохранения. Здоровье, броня и боеприпасы. Сначала закройте игру.
+SP_ and your profile name, ending in .uvx, from the Saves folder. Credits and career stats. Close the game first.
+= Файл SP_ с именем профиля и окончанием .uvx из папки Saves. Кредиты и статистика карьеры. Сначала закройте игру.
+Game screen: credits and career stats
+= Экран игры: кредиты и статистика карьеры
+Goals
+= Голы
+Matches
+= Матчи
+Gewehr 98 grenades
+= Гранаты для Gewehr 98
+SMLE grenades
+= Гранаты для SMLE
+Flare gun
+= Ракетница
+Vampire gun
+= Оружие вампиров
+Vampire gun shells
+= Дробь для оружия вампиров
+Vampire gun rockets
+= Ракеты для оружия вампиров
+Vampire gun fire
+= Огонь оружия вампиров
+Bayonets
+= Штыки
+Stick grenades
+= Гранаты-колотушки
+Stick grenade bundles
+= Связки гранат
+Mills bombs
+= Гранаты Миллса
+Gas grenades
+= Газовые гранаты
+Gas lamps
+= Газовые лампы
+M4 Carbine
+= M4 Carbine
+M249
+= M249
+RPG-7
+= RPG-7
+BAR 1918
+= BAR 1918
+Gewehr 98
+= Gewehr 98
+Luger
+= Luger
+MG 08-15
+= MG 08-15
+MP 18
+= MP 18
+SMLE
+= SMLE
+Unlimited
+= Без ограничений

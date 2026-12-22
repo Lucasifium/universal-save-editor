@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- NecroVision: Lost Company, Unreal Tournament 2004 and The LEGO NINJAGO Movie Video Game: new screens.
+- The first five Tomb Raider games, PAYDAY: The Heist, Terminator Salvation and Bionic Commando: new screens.
+- Sonic Adventure DX, Shrek 2, Worms 4 Mayhem and Worms Ultimate Mayhem: new screens.
+- Star Wars Jedi Knight: Dark Forces II, Mysteries of the Sith, Carmageddon, X-Blades and Painkiller: Overdose: new screens.
+- Dark Envoy and Bombshell: new screens.
 - Painkiller, Weird West, Lionheart, Dark Sector and Forgive Me Father: new screens.
 - Might and Magic VI and VIII, Little Big Adventure 2, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.
 - AMID EVIL, Sacred 2: Fallen Angel and Space Siege: new screens.

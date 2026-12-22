@@ -38,7 +38,7 @@ const AMMO: &str = "AmmoAmount";
 /// The items beyond the first.
 const COPIES: &str = "NumCopies";
 
-const GAMES: [Game; 8] = [
+const GAMES: [Game; 10] = [
     Game {
         kind: "Unreal save",
         versions: 61..=69,
@@ -184,6 +184,30 @@ const GAMES: [Game; 8] = [
         ],
         owned: false,
     },
+    Game {
+        kind: "Shrek 2 save",
+        versions: 120..=129,
+        player: &["Shrek"],
+        values: &[],
+        carried: &[("Player", "Coins", "CoinCollection", "iNumItems", Is(999))],
+        owned: false,
+    },
+    // The profile of the single-player tournament.
+    Game {
+        kind: "Unreal Tournament 2004 save",
+        versions: 126..=128,
+        player: &["UT2K4GameProfile"],
+        values: &[
+            ("Credits", "Balance", 0, Is(999_999)),
+            (tx("Kills"), "Kills", 0, Is(99_999)),
+            (tx("Deaths"), "Deaths", 0, Is(99_999)),
+            (tx("Goals"), "Goals", 0, Is(99_999)),
+            (tx("Wins"), "Wins", 0, Is(99_999)),
+            (tx("Matches"), "Matches", 0, Is(99_999)),
+        ],
+        carried: &[],
+        owned: false,
+    },
 ];
 
 const HEADER: usize = 64;
@@ -259,7 +283,7 @@ fn show(b: &mut Builder, d: &[u8], path: &[&str], props: &[Prop], name: &str, lo
         Is(most) => most,
         In(name, or) => number(props, name).and_then(|(p, kind)| super::fields::read(d, p.at, kind, false)?.as_f64()).map_or(or, |v| v as i64),
     };
-    if !(1..=99_999).contains(&most) {
+    if !(1..=999_999).contains(&most) {
         return;
     }
     if name == COPIES {

@@ -54307,3 +54307,334 @@ Chaingun rounds
 
 Shurikens
 = Shuriken
+
+# ATOM RPG and more
+
+A .save file from the save folder. Gold, soul cores, ingots and health. Close the game first.
+= Un file .save dalla cartella save. Oro, nuclei d'anima, lingotti e salute. Chiudi prima il gioco.
+Game screen: gold, soul cores, ingots and health
+= Schermata di gioco: oro, nuclei d'anima, lingotti e salute
+A .profile file from the Save folder. Money, upgrade points and items. Close the game first.
+= Un file .profile dalla cartella Save. Denaro, punti potenziamento e oggetti. Chiudi prima il gioco.
+Game screen: money, upgrade points and items
+= Schermata di gioco: denaro, punti potenziamento e oggetti
+Knowledge fragments
+= Frammenti di conoscenza
+Ingots, tier 1
+= Lingotti, livello 1
+Ingots, tier 2
+= Lingotti, livello 2
+Ingots, tier 3
+= Lingotti, livello 3
+Highest health
+= Salute massima
+Shelly
+= Shelly
+Acceleration boots
+= Stivali acceleratori
+Holo Bombshells
+= Holo Bombshell
+Power enhancers
+= Potenziatori
+
+# Jedi Knight and more
+
+A .jks file from the folder of a player. Shields, ammo, weapons and Force powers. Close the game first.
+= Un file .jks dalla cartella di un giocatore. Scudi, munizioni, armi e poteri della Forza. Chiudi prima il gioco.
+Game screen: shields, ammo, weapons and Force powers
+= Schermata di gioco: scudi, munizioni, armi e poteri della Forza
+SAVE0 to SAVE7 from the SAVEGAME folder. Credits, rank and upgrades. Close the game first.
+= Da SAVE0 a SAVE7 dalla cartella SAVEGAME. Crediti, grado e potenziamenti. Chiudi prima il gioco.
+Game screen: credits, rank and upgrades
+= Schermata di gioco: crediti, grado e potenziamenti
+A .blk file from the XBlades folder. Souls and skills. Close the game first.
+= Un file .blk dalla cartella XBlades. Anime e abilità. Chiudi prima il gioco.
+Game screen: souls and skills
+= Schermata di gioco: anime e abilità
+A .OverdoseSave file from the Saves folder. Gold. Close the game first.
+= Un file .OverdoseSave dalla cartella Saves. Oro. Chiudi prima il gioco.
+Game screen: gold
+= Schermata di gioco: oro
+Ayumi
+= Ayumi
+Belial
+= Belial
+Jedi rank
+= Grado Jedi
+Races finished
+= Gare completate
+Places finished
+= Luoghi completati
+Bacta tanks
+= Serbatoi di bacta
+Rail charges
+= Cariche a rotaia
+Force Jump
+= Salto della Forza
+Force Speed
+= Velocità della Forza
+Force Seeing
+= Vista della Forza
+Force Pull
+= Attrazione della Forza
+Force Healing
+= Guarigione della Forza
+Force Persuasion
+= Persuasione della Forza
+Force Blinding
+= Accecamento della Forza
+Force Absorb
+= Assorbimento della Forza
+Force Protection
+= Protezione della Forza
+Force Throw
+= Lancio della Forza
+Force Grip
+= Presa della Forza
+Force Lightning
+= Fulmine della Forza
+Force Destruction
+= Distruzione della Forza
+Deadly Sight
+= Sguardo mortale
+Stormtrooper rifle
+= Fucile da assaltatore
+Bowcaster
+= Balestra laser
+Imperial repeater
+= Ripetitore imperiale
+Rail detonator
+= Detonatore a rotaia
+Concussion rifle
+= Fucile a concussione
+Lightsaber
+= Spada laser
+BlasTech pistol
+= Pistola BlasTech
+Scoped rifle
+= Fucile con mirino
+Tusken prod
+= Pungolo tusken
+Carbonite gun
+= Arma a carbonite
+Sequencer charges
+= Cariche sequenziali
+Offensive
+= Offensiva
+Force mana
+= Mana della Forza
+<Steam library>\\steamapps\\common\\Jedi Knight Mysteries of the Sith\\player
+= <Steam library>\steamapps\common\Jedi Knight Mysteries of the Sith\player
+
+# Sonic Adventure DX and Worms
+
+SonicDX01.snc from the SAVEDATA folder. Rings, lives and upgrades. Close the game first.
+= SonicDX01.snc dalla cartella SAVEDATA. Anelli, vite e potenziamenti. Chiudi prima il gioco.
+Game screen: rings, lives and upgrades
+= Schermata di gioco: anelli, vite e potenziamenti
+SaveGame.xom from the game's save folder. Coins and shop items. Close the game first.
+= SaveGame.xom dalla cartella dei salvataggi del gioco. Monete e articoli del negozio. Chiudi prima il gioco.
+Game screen: coins and shop items
+= Schermata di gioco: monete e articoli del negozio
+A .usa file from the Save folder. Coins. Close the game first.
+= Un file .usa dalla cartella Save. Monete. Chiudi prima il gioco.
+Shop
+= Negozio
+Black market rings
+= Anelli del mercato nero
+Emblems
+= Emblemi
+Metal Sonic emblems
+= Emblemi di Metal Sonic
+Story open
+= Storia aperta
+Light Speed Shoes
+= Scarpe a velocità luce
+Crystal Ring
+= Anello di cristallo
+Ancient Light
+= Luce antica
+Jet Anklet
+= Cavigliera a reazione
+Rhythm Badge
+= Distintivo del ritmo
+Shovel Claw
+= Artiglio scavatore
+Fighting Gloves
+= Guanti da combattimento
+Warrior Feather
+= Piuma del guerriero
+Long Hammer
+= Martello lungo
+Jet Booster
+= Propulsore a reazione
+Laser Blaster
+= Blaster laser
+Power Rod
+= Canna potente
+Items unlocked
+= Oggetti sbloccati
+Moustaches
+= Baffi
+Voices
+= Voci
+Game styles
+= Stili di gioco
+
+# Classic Tomb Raider and PAYDAY: The Heist
+
+A savegame file from the game folder. Medipacks, weapons and ammo. Close the game first.
+= Un file savegame dalla cartella del gioco. Medikit, armi e munizioni. Chiudi prima il gioco.
+Game screen: medipacks, weapons and ammo
+= Schermata di gioco: medikit, armi e munizioni
+A savegame file from the game folder. Medipacks, flares, weapons and ammo. Close the game first.
+= Un file savegame dalla cartella del gioco. Medikit, bengala, armi e munizioni. Chiudi prima il gioco.
+Game screen: medipacks, flares, weapons and ammo
+= Schermata di gioco: medikit, bengala, armi e munizioni
+save099.sav from the remote folder. Levels, kills and heists. Close the game first.
+= save099.sav dalla cartella remote. Livelli, uccisioni e rapine. Chiudi prima il gioco.
+Game screen: levels, kills and heists
+= Schermata di gioco: livelli, uccisioni e rapine
+A .sav file from the saves folder. Ammo. Close the game first.
+= Un file .sav dalla cartella saves. Munizioni. Chiudi prima il gioco.
+Game screen: ammo
+= Schermata di gioco: munizioni
+A .sav file from the saves folder. Challenges. Close the game first.
+= Un file .sav dalla cartella saves. Sfide. Chiudi prima il gioco.
+Game screen: challenges
+= Schermata di gioco: sfide
+Assault
+= Assalto
+Technician
+= Tecnico
+Sentry gun
+= Torretta
+Trip mine
+= Mina a filo
+Total earned
+= Totale guadagnato
+Earned towards the next level
+= Guadagnato per il prossimo livello
+Needed for the next level
+= Necessario per il prossimo livello
+Times downed
+= Volte a terra
+Times in custody
+= Volte in custodia
+Started
+= Iniziati
+Heists
+= Rapine
+Medium
+= Medio
+Checkpoints
+= Checkpoint
+Checkpoints with weapons
+= Checkpoint con armi
+Level name
+= Nome del livello
+Save number
+= Numero del salvataggio
+Magnum ammo
+= Munizioni Magnum
+Uzi ammo
+= Munizioni Uzi
+Automatic pistol ammo
+= Munizioni pistole automatiche
+M16 ammo
+= Munizioni M16
+MP5 ammo
+= Munizioni MP5
+Desert Eagle ammo
+= Munizioni Desert Eagle
+HK ammo
+= Munizioni HK
+Revolver ammo
+= Munizioni revolver
+Revolver or Desert Eagle
+= Revolver o Desert Eagle
+Revolver or Desert Eagle ammo
+= Munizioni revolver o Desert Eagle
+Shotgun normal ammo
+= Munizioni normali fucile a pompa
+Shotgun wideshot ammo
+= Munizioni ad ampia rosa fucile a pompa
+Super grenades
+= Super granate
+Flash grenades
+= Granate accecanti
+Crossbow normal ammo
+= Dardi normali
+Crossbow poison ammo
+= Dardi velenosi
+Crossbow explosive ammo
+= Dardi esplosivi
+Grappling gun ammo
+= Munizioni del rampino
+Laser sight
+= Mirino laser
+Binoculars
+= Binocolo
+Binoculars or headset
+= Binocolo o auricolare
+Lara
+= Lara
+
+# NecroVision and Unreal Tournament 2004
+
+Save.dat from the numbered folder of a save. Health, armor and ammo. Close the game first.
+= Save.dat dalla cartella numerata di un salvataggio. Salute, corazza e munizioni. Chiudi prima il gioco.
+SP_ and your profile name, ending in .uvx, from the Saves folder. Credits and career stats. Close the game first.
+= SP_ con il nome del tuo profilo, che termina con .uvx, dalla cartella Saves. Crediti e statistiche della carriera. Chiudi prima il gioco.
+Game screen: credits and career stats
+= Schermata di gioco: crediti e statistiche della carriera
+Goals
+= Gol
+Matches
+= Partite
+Gewehr 98 grenades
+= Granate Gewehr 98
+SMLE grenades
+= Granate SMLE
+Flare gun
+= Pistola lanciarazzi
+Vampire gun
+= Arma vampirica
+Vampire gun shells
+= Cartucce dell'arma vampirica
+Vampire gun rockets
+= Razzi dell'arma vampirica
+Vampire gun fire
+= Fuoco dell'arma vampirica
+Bayonets
+= Baionette
+Stick grenades
+= Granate a manico
+Stick grenade bundles
+= Fasci di granate
+Mills bombs
+= Bombe Mills
+Gas grenades
+= Granate a gas
+Gas lamps
+= Lampade a gas
+M4 Carbine
+= M4 Carbine
+M249
+= M249
+RPG-7
+= RPG-7
+BAR 1918
+= BAR 1918
+Gewehr 98
+= Gewehr 98
+Luger
+= Luger
+MG 08-15
+= MG 08-15
+MP 18
+= MP 18
+SMLE
+= SMLE
+Unlimited
+= Illimitato

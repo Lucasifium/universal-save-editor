@@ -54144,3 +54144,334 @@ Chaingun rounds
 
 Shurikens
 = 手里剑
+
+# ATOM RPG and more
+
+A .save file from the save folder. Gold, soul cores, ingots and health. Close the game first.
+= save 文件夹中的 .save 文件。金币、灵魂核心、锭和生命值。请先关闭游戏。
+Game screen: gold, soul cores, ingots and health
+= 游戏界面：金币、灵魂核心、锭和生命值
+A .profile file from the Save folder. Money, upgrade points and items. Close the game first.
+= Save 文件夹中的 .profile 文件。金钱、升级点数和物品。请先关闭游戏。
+Game screen: money, upgrade points and items
+= 游戏界面：金钱、升级点数和物品
+Knowledge fragments
+= 知识碎片
+Ingots, tier 1
+= 锭（1级）
+Ingots, tier 2
+= 锭（2级）
+Ingots, tier 3
+= 锭（3级）
+Highest health
+= 最大生命值
+Shelly
+= 谢莉
+Acceleration boots
+= 加速靴
+Holo Bombshells
+= 全息炸弹女郎
+Power enhancers
+= 力量增强器
+
+# Jedi Knight and more
+
+A .jks file from the folder of a player. Shields, ammo, weapons and Force powers. Close the game first.
+= 玩家文件夹中的 .jks 文件。护盾、弹药、武器和原力能力。请先关闭游戏。
+Game screen: shields, ammo, weapons and Force powers
+= 游戏界面：护盾、弹药、武器和原力能力
+SAVE0 to SAVE7 from the SAVEGAME folder. Credits, rank and upgrades. Close the game first.
+= SAVEGAME 文件夹中的 SAVE0 到 SAVE7。信用点、等级和升级。请先关闭游戏。
+Game screen: credits, rank and upgrades
+= 游戏界面：信用点、等级和升级
+A .blk file from the XBlades folder. Souls and skills. Close the game first.
+= XBlades 文件夹中的 .blk 文件。灵魂和技能。请先关闭游戏。
+Game screen: souls and skills
+= 游戏界面：灵魂和技能
+A .OverdoseSave file from the Saves folder. Gold. Close the game first.
+= Saves 文件夹中的 .OverdoseSave 文件。金币。请先关闭游戏。
+Game screen: gold
+= 游戏界面：金币
+Ayumi
+= 步美
+Belial
+= 彼列
+Jedi rank
+= 绝地等级
+Races finished
+= 完成的比赛
+Places finished
+= 完成的地点
+Bacta tanks
+= 巴克塔罐
+Rail charges
+= 轨道炸弹
+Force Jump
+= 原力跳跃
+Force Speed
+= 原力加速
+Force Seeing
+= 原力视觉
+Force Pull
+= 原力牵引
+Force Healing
+= 原力治疗
+Force Persuasion
+= 原力说服
+Force Blinding
+= 原力致盲
+Force Absorb
+= 原力吸收
+Force Protection
+= 原力防护
+Force Throw
+= 原力投掷
+Force Grip
+= 原力扼喉
+Force Lightning
+= 原力闪电
+Force Destruction
+= 原力毁灭
+Deadly Sight
+= 致命凝视
+Stormtrooper rifle
+= 风暴兵步枪
+Bowcaster
+= 能量弩
+Imperial repeater
+= 帝国连发枪
+Rail detonator
+= 轨道爆破枪
+Concussion rifle
+= 震荡步枪
+Lightsaber
+= 光剑
+BlasTech pistol
+= 布拉斯科手枪
+Scoped rifle
+= 带瞄准镜的步枪
+Tusken prod
+= 塔斯肯电棍
+Carbonite gun
+= 碳凝枪
+Sequencer charges
+= 定序炸药
+Offensive
+= 攻击性能
+Force mana
+= 原力值
+<Steam library>\\steamapps\\common\\Jedi Knight Mysteries of the Sith\\player
+= <Steam library>\steamapps\common\Jedi Knight Mysteries of the Sith\player
+
+# Sonic Adventure DX and Worms
+
+SonicDX01.snc from the SAVEDATA folder. Rings, lives and upgrades. Close the game first.
+= SAVEDATA 文件夹中的 SonicDX01.snc。金环、生命和升级。请先关闭游戏。
+Game screen: rings, lives and upgrades
+= 游戏界面：金环、生命和升级
+SaveGame.xom from the game's save folder. Coins and shop items. Close the game first.
+= 游戏存档文件夹中的 SaveGame.xom。金币和商店物品。请先关闭游戏。
+Game screen: coins and shop items
+= 游戏界面：金币和商店物品
+A .usa file from the Save folder. Coins. Close the game first.
+= Save 文件夹中的 .usa 文件。金币。请先关闭游戏。
+Shop
+= 商店
+Black market rings
+= 黑市金环
+Emblems
+= 徽章
+Metal Sonic emblems
+= 金属索尼克徽章
+Story open
+= 故事已开放
+Light Speed Shoes
+= 光速鞋
+Crystal Ring
+= 水晶环
+Ancient Light
+= 古代之光
+Jet Anklet
+= 喷气脚环
+Rhythm Badge
+= 节奏徽章
+Shovel Claw
+= 铲爪
+Fighting Gloves
+= 格斗手套
+Warrior Feather
+= 战士羽毛
+Long Hammer
+= 长锤
+Jet Booster
+= 喷气推进器
+Laser Blaster
+= 激光枪
+Power Rod
+= 强力钓竿
+Items unlocked
+= 已解锁物品
+Moustaches
+= 胡子
+Voices
+= 语音
+Game styles
+= 游戏风格
+
+# Classic Tomb Raider and PAYDAY: The Heist
+
+A savegame file from the game folder. Medipacks, weapons and ammo. Close the game first.
+= 游戏文件夹中的 savegame 文件。医疗包、武器和弹药。请先关闭游戏。
+Game screen: medipacks, weapons and ammo
+= 游戏界面：医疗包、武器和弹药
+A savegame file from the game folder. Medipacks, flares, weapons and ammo. Close the game first.
+= 游戏文件夹中的 savegame 文件。医疗包、照明棒、武器和弹药。请先关闭游戏。
+Game screen: medipacks, flares, weapons and ammo
+= 游戏界面：医疗包、照明棒、武器和弹药
+save099.sav from the remote folder. Levels, kills and heists. Close the game first.
+= remote 文件夹中的 save099.sav。等级、击杀数和劫案。请先关闭游戏。
+Game screen: levels, kills and heists
+= 游戏界面：等级、击杀数和劫案
+A .sav file from the saves folder. Ammo. Close the game first.
+= saves 文件夹中的 .sav 文件。弹药。请先关闭游戏。
+Game screen: ammo
+= 游戏界面：弹药
+A .sav file from the saves folder. Challenges. Close the game first.
+= saves 文件夹中的 .sav 文件。挑战。请先关闭游戏。
+Game screen: challenges
+= 游戏界面：挑战
+Assault
+= 突击
+Technician
+= 技师
+Sentry gun
+= 哨戒炮
+Trip mine
+= 绊雷
+Total earned
+= 累计获得
+Earned towards the next level
+= 距下一级已获得
+Needed for the next level
+= 下一级所需
+Times downed
+= 倒地次数
+Times in custody
+= 被拘留次数
+Started
+= 已开始
+Heists
+= 劫案
+Medium
+= 中等
+Checkpoints
+= 检查点
+Checkpoints with weapons
+= 有武器的检查点
+Level name
+= 关卡名称
+Save number
+= 存档编号
+Magnum ammo
+= 马格南弹药
+Uzi ammo
+= 乌兹弹药
+Automatic pistol ammo
+= 自动手枪弹药
+M16 ammo
+= M16 弹药
+MP5 ammo
+= MP5 弹药
+Desert Eagle ammo
+= 沙漠之鹰弹药
+HK ammo
+= HK 弹药
+Revolver ammo
+= 左轮手枪弹药
+Revolver or Desert Eagle
+= 左轮手枪或沙漠之鹰
+Revolver or Desert Eagle ammo
+= 左轮手枪或沙漠之鹰弹药
+Shotgun normal ammo
+= 霰弹枪普通弹药
+Shotgun wideshot ammo
+= 霰弹枪散射弹药
+Super grenades
+= 超级榴弹
+Flash grenades
+= 闪光弹
+Crossbow normal ammo
+= 普通弩箭
+Crossbow poison ammo
+= 毒弩箭
+Crossbow explosive ammo
+= 爆炸弩箭
+Grappling gun ammo
+= 钩爪枪弹药
+Laser sight
+= 激光瞄准器
+Binoculars
+= 双筒望远镜
+Binoculars or headset
+= 双筒望远镜或耳机
+Lara
+= 劳拉
+
+# NecroVision and Unreal Tournament 2004
+
+Save.dat from the numbered folder of a save. Health, armor and ammo. Close the game first.
+= 存档编号文件夹中的 Save.dat。生命值、护甲和弹药。请先关闭游戏。
+SP_ and your profile name, ending in .uvx, from the Saves folder. Credits and career stats. Close the game first.
+= Saves 文件夹中以 SP_ 加档案名命名的 .uvx 文件。信用点和生涯数据。请先关闭游戏。
+Game screen: credits and career stats
+= 游戏界面：信用点和生涯数据
+Goals
+= 进球数
+Matches
+= 比赛场数
+Gewehr 98 grenades
+= 98 式步枪榴弹
+SMLE grenades
+= SMLE 榴弹
+Flare gun
+= 信号枪
+Vampire gun
+= 吸血鬼枪
+Vampire gun shells
+= 吸血鬼枪霰弹
+Vampire gun rockets
+= 吸血鬼枪火箭弹
+Vampire gun fire
+= 吸血鬼枪火焰
+Bayonets
+= 刺刀
+Stick grenades
+= 木柄手榴弹
+Stick grenade bundles
+= 集束手榴弹
+Mills bombs
+= 米尔斯手榴弹
+Gas grenades
+= 毒气手榴弹
+Gas lamps
+= 煤气灯
+M4 Carbine
+= M4 Carbine
+M249
+= M249
+RPG-7
+= RPG-7
+BAR 1918
+= BAR 1918
+Gewehr 98
+= Gewehr 98
+Luger
+= Luger
+MG 08-15
+= MG 08-15
+MP 18
+= MP 18
+SMLE
+= SMLE
+Unlimited
+= 无限

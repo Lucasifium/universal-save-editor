@@ -1987,6 +1987,10 @@ impl<'a> JsonOnce<'a> {
 }
 
 fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)> {
+    // The reader unpacks the file and packs it again on its own.
+    if fmt::dark_envoy::looks(data) {
+        return None;
+    }
     if let Some((s, p)) = fmt::cotl::unseal(data) {
         return Some((Layer::CotlSeal(s), p));
     }

@@ -1,0 +1,15 @@
+name = "Terminator Salvation"
+tab = "Checkpoints"
+accent = [190, 70, 50]
+kind = "Terminator Salvation save"
+markers = ["/Progress/Checkpoints with weapons"]
+subtitle = '''A .sav file from the saves folder. Ammo. Close the game first.'''
+tiles = [
+    ["Difficulty", "/Progress/Difficulty"],
+    ["Checkpoints with weapons", "/Progress/Checkpoints with weapons"],
+]
+
+[[tables]]
+title = "Checkpoints"
+path = "/Checkpoints"
+cols = [["M4 Carbine", "/M4 Carbine"], ["M249", "/M249"], ["RPG-7", "/RPG-7"], ["Grenades", "/Grenades"], ["Pipe bombs", "/Pipe bombs"]]

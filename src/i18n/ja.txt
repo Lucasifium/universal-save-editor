@@ -54294,3 +54294,334 @@ Chaingun rounds
 
 Shurikens
 = 手裏剣
+
+# ATOM RPG and more
+
+A .save file from the save folder. Gold, soul cores, ingots and health. Close the game first.
+= save フォルダーの .save ファイル。ゴールド、ソウルコア、インゴット、体力。先にゲームを閉じてください。
+Game screen: gold, soul cores, ingots and health
+= ゲーム画面: ゴールド、ソウルコア、インゴット、体力
+A .profile file from the Save folder. Money, upgrade points and items. Close the game first.
+= Save フォルダーの .profile ファイル。お金、強化ポイント、アイテム。先にゲームを閉じてください。
+Game screen: money, upgrade points and items
+= ゲーム画面: お金、強化ポイント、アイテム
+Knowledge fragments
+= 知識の欠片
+Ingots, tier 1
+= インゴット（ティア1）
+Ingots, tier 2
+= インゴット（ティア2）
+Ingots, tier 3
+= インゴット（ティア3）
+Highest health
+= 最大体力
+Shelly
+= シェリー
+Acceleration boots
+= 加速ブーツ
+Holo Bombshells
+= ホロ・ボムシェル
+Power enhancers
+= パワーエンハンサー
+
+# Jedi Knight and more
+
+A .jks file from the folder of a player. Shields, ammo, weapons and Force powers. Close the game first.
+= プレイヤーのフォルダーの .jks ファイル。シールド、弾薬、武器、フォースパワー。先にゲームを閉じてください。
+Game screen: shields, ammo, weapons and Force powers
+= ゲーム画面: シールド、弾薬、武器、フォースパワー
+SAVE0 to SAVE7 from the SAVEGAME folder. Credits, rank and upgrades. Close the game first.
+= SAVEGAME フォルダーの SAVE0 から SAVE7。クレジット、ランク、アップグレード。先にゲームを閉じてください。
+Game screen: credits, rank and upgrades
+= ゲーム画面: クレジット、ランク、アップグレード
+A .blk file from the XBlades folder. Souls and skills. Close the game first.
+= XBlades フォルダーの .blk ファイル。ソウル、スキル。先にゲームを閉じてください。
+Game screen: souls and skills
+= ゲーム画面: ソウル、スキル
+A .OverdoseSave file from the Saves folder. Gold. Close the game first.
+= Saves フォルダーの .OverdoseSave ファイル。ゴールド。先にゲームを閉じてください。
+Game screen: gold
+= ゲーム画面: ゴールド
+Ayumi
+= アユミ
+Belial
+= ベリアル
+Jedi rank
+= ジェダイランク
+Races finished
+= 完走したレース
+Places finished
+= クリアした場所
+Bacta tanks
+= バクタ・タンク
+Rail charges
+= レールチャージ
+Force Jump
+= フォースジャンプ
+Force Speed
+= フォーススピード
+Force Seeing
+= フォースシーイング
+Force Pull
+= フォースプル
+Force Healing
+= フォースヒーリング
+Force Persuasion
+= フォースパースエイジョン
+Force Blinding
+= フォースブラインディング
+Force Absorb
+= フォースアブソーブ
+Force Protection
+= フォースプロテクション
+Force Throw
+= フォーススロー
+Force Grip
+= フォースグリップ
+Force Lightning
+= フォースライトニング
+Force Destruction
+= フォースデストラクション
+Deadly Sight
+= デッドリーサイト
+Stormtrooper rifle
+= ストームトルーパー・ライフル
+Bowcaster
+= ボウキャスター
+Imperial repeater
+= インペリアル・リピーター
+Rail detonator
+= レールデトネーター
+Concussion rifle
+= コンカッションライフル
+Lightsaber
+= ライトセーバー
+BlasTech pistol
+= ブラステック・ピストル
+Scoped rifle
+= スコープ付きライフル
+Tusken prod
+= タスケン・プロッド
+Carbonite gun
+= カーボナイト銃
+Sequencer charges
+= シーケンサーチャージ
+Offensive
+= 攻撃力
+Force mana
+= フォースマナ
+<Steam library>\\steamapps\\common\\Jedi Knight Mysteries of the Sith\\player
+= <Steam library>\steamapps\common\Jedi Knight Mysteries of the Sith\player
+
+# Sonic Adventure DX and Worms
+
+SonicDX01.snc from the SAVEDATA folder. Rings, lives and upgrades. Close the game first.
+= SAVEDATA フォルダーの SonicDX01.snc。リング、残機、アップグレード。先にゲームを閉じてください。
+Game screen: rings, lives and upgrades
+= ゲーム画面: リング、残機、アップグレード
+SaveGame.xom from the game's save folder. Coins and shop items. Close the game first.
+= ゲームのセーブフォルダーの SaveGame.xom。コイン、ショップのアイテム。先にゲームを閉じてください。
+Game screen: coins and shop items
+= ゲーム画面: コイン、ショップのアイテム
+A .usa file from the Save folder. Coins. Close the game first.
+= Save フォルダーの .usa ファイル。コイン。先にゲームを閉じてください。
+Shop
+= ショップ
+Black market rings
+= ブラックマーケットのリング
+Emblems
+= エンブレム
+Metal Sonic emblems
+= メタルソニックのエンブレム
+Story open
+= ストーリー解放
+Light Speed Shoes
+= ライトスピードシューズ
+Crystal Ring
+= クリスタルリング
+Ancient Light
+= エンシェントライト
+Jet Anklet
+= ジェットアンクレット
+Rhythm Badge
+= リズムバッジ
+Shovel Claw
+= ショベルクロー
+Fighting Gloves
+= ファイティンググローブ
+Warrior Feather
+= ウォリアーフェザー
+Long Hammer
+= ロングハンマー
+Jet Booster
+= ジェットブースター
+Laser Blaster
+= レーザーブラスター
+Power Rod
+= パワーロッド
+Items unlocked
+= 解除したアイテム
+Moustaches
+= 口ひげ
+Voices
+= ボイス
+Game styles
+= ゲームスタイル
+
+# Classic Tomb Raider and PAYDAY: The Heist
+
+A savegame file from the game folder. Medipacks, weapons and ammo. Close the game first.
+= ゲームフォルダーの savegame ファイル。メディパック、武器、弾薬。先にゲームを閉じてください。
+Game screen: medipacks, weapons and ammo
+= ゲーム画面: メディパック、武器、弾薬
+A savegame file from the game folder. Medipacks, flares, weapons and ammo. Close the game first.
+= ゲームフォルダーの savegame ファイル。メディパック、フレア、武器、弾薬。先にゲームを閉じてください。
+Game screen: medipacks, flares, weapons and ammo
+= ゲーム画面: メディパック、フレア、武器、弾薬
+save099.sav from the remote folder. Levels, kills and heists. Close the game first.
+= remote フォルダーの save099.sav。レベル、キル数、強盗回数。先にゲームを閉じてください。
+Game screen: levels, kills and heists
+= ゲーム画面: レベル、キル数、強盗回数
+A .sav file from the saves folder. Ammo. Close the game first.
+= saves フォルダーの .sav ファイル。弾薬。先にゲームを閉じてください。
+Game screen: ammo
+= ゲーム画面: 弾薬
+A .sav file from the saves folder. Challenges. Close the game first.
+= saves フォルダーの .sav ファイル。チャレンジ。先にゲームを閉じてください。
+Game screen: challenges
+= ゲーム画面: チャレンジ
+Assault
+= アサルト
+Technician
+= テクニシャン
+Sentry gun
+= セントリーガン
+Trip mine
+= トリップマイン
+Total earned
+= 獲得総額
+Earned towards the next level
+= 次のレベルへの獲得額
+Needed for the next level
+= 次のレベルに必要な額
+Times downed
+= ダウン回数
+Times in custody
+= 拘束された回数
+Started
+= 開始
+Heists
+= 強盗
+Medium
+= 普通
+Checkpoints
+= チェックポイント
+Checkpoints with weapons
+= 武器のあるチェックポイント
+Level name
+= レベル名
+Save number
+= セーブ番号
+Magnum ammo
+= マグナムの弾
+Uzi ammo
+= ウージーの弾
+Automatic pistol ammo
+= オートマチックピストルの弾
+M16 ammo
+= M16の弾
+MP5 ammo
+= MP5の弾
+Desert Eagle ammo
+= デザートイーグルの弾
+HK ammo
+= HKの弾
+Revolver ammo
+= リボルバーの弾
+Revolver or Desert Eagle
+= リボルバーまたはデザートイーグル
+Revolver or Desert Eagle ammo
+= リボルバーまたはデザートイーグルの弾
+Shotgun normal ammo
+= ショットガンの通常弾
+Shotgun wideshot ammo
+= ショットガンの拡散弾
+Super grenades
+= スーパーグレネード
+Flash grenades
+= フラッシュグレネード
+Crossbow normal ammo
+= クロスボウの通常矢
+Crossbow poison ammo
+= クロスボウの毒矢
+Crossbow explosive ammo
+= クロスボウの爆発矢
+Grappling gun ammo
+= グラップリングガンの弾
+Laser sight
+= レーザーサイト
+Binoculars
+= 双眼鏡
+Binoculars or headset
+= 双眼鏡またはヘッドセット
+Lara
+= ララ
+
+# NecroVision and Unreal Tournament 2004
+
+Save.dat from the numbered folder of a save. Health, armor and ammo. Close the game first.
+= 番号付きセーブフォルダーの Save.dat。体力、アーマー、弾薬。先にゲームを閉じてください。
+SP_ and your profile name, ending in .uvx, from the Saves folder. Credits and career stats. Close the game first.
+= Saves フォルダーにある、SP_ とプロフィール名で始まる .uvx ファイル。クレジット、通算成績。先にゲームを閉じてください。
+Game screen: credits and career stats
+= ゲーム画面: クレジット、通算成績
+Goals
+= ゴール数
+Matches
+= 試合数
+Gewehr 98 grenades
+= Gew98用グレネード
+SMLE grenades
+= SMLE用グレネード
+Flare gun
+= 信号拳銃
+Vampire gun
+= ヴァンパイアガン
+Vampire gun shells
+= ヴァンパイアガンの散弾
+Vampire gun rockets
+= ヴァンパイアガンのロケット弾
+Vampire gun fire
+= ヴァンパイアガンの炎
+Bayonets
+= 銃剣
+Stick grenades
+= 柄付き手榴弾
+Stick grenade bundles
+= 集束手榴弾
+Mills bombs
+= ミルズ型手榴弾
+Gas grenades
+= ガス手榴弾
+Gas lamps
+= ガスランプ
+M4 Carbine
+= M4 Carbine
+M249
+= M249
+RPG-7
+= RPG-7
+BAR 1918
+= BAR 1918
+Gewehr 98
+= Gewehr 98
+Luger
+= Luger
+MG 08-15
+= MG 08-15
+MP 18
+= MP 18
+SMLE
+= SMLE
+Unlimited
+= 無制限

@@ -54309,3 +54309,334 @@ Chaingun rounds
 
 Shurikens
 = 수리검
+
+# ATOM RPG and more
+
+A .save file from the save folder. Gold, soul cores, ingots and health. Close the game first.
+= save 폴더의 .save 파일. 골드, 영혼 핵, 주괴, 체력. 먼저 게임을 종료하세요.
+Game screen: gold, soul cores, ingots and health
+= 게임 화면: 골드, 영혼 핵, 주괴, 체력
+A .profile file from the Save folder. Money, upgrade points and items. Close the game first.
+= Save 폴더의 .profile 파일. 돈, 업그레이드 포인트, 아이템. 먼저 게임을 종료하세요.
+Game screen: money, upgrade points and items
+= 게임 화면: 돈, 업그레이드 포인트, 아이템
+Knowledge fragments
+= 지식 조각
+Ingots, tier 1
+= 주괴 (1단계)
+Ingots, tier 2
+= 주괴 (2단계)
+Ingots, tier 3
+= 주괴 (3단계)
+Highest health
+= 최대 체력
+Shelly
+= 셸리
+Acceleration boots
+= 가속 부츠
+Holo Bombshells
+= 홀로 밤셸
+Power enhancers
+= 강화 장치
+
+# Jedi Knight and more
+
+A .jks file from the folder of a player. Shields, ammo, weapons and Force powers. Close the game first.
+= 플레이어 폴더의 .jks 파일. 실드, 탄약, 무기, 포스 능력. 먼저 게임을 종료하세요.
+Game screen: shields, ammo, weapons and Force powers
+= 게임 화면: 실드, 탄약, 무기, 포스 능력
+SAVE0 to SAVE7 from the SAVEGAME folder. Credits, rank and upgrades. Close the game first.
+= SAVEGAME 폴더의 SAVE0부터 SAVE7. 크레딧, 등급, 업그레이드. 먼저 게임을 종료하세요.
+Game screen: credits, rank and upgrades
+= 게임 화면: 크레딧, 등급, 업그레이드
+A .blk file from the XBlades folder. Souls and skills. Close the game first.
+= XBlades 폴더의 .blk 파일. 영혼, 기술. 먼저 게임을 종료하세요.
+Game screen: souls and skills
+= 게임 화면: 영혼, 기술
+A .OverdoseSave file from the Saves folder. Gold. Close the game first.
+= Saves 폴더의 .OverdoseSave 파일. 골드. 먼저 게임을 종료하세요.
+Game screen: gold
+= 게임 화면: 골드
+Ayumi
+= 아유미
+Belial
+= 벨리알
+Jedi rank
+= 제다이 등급
+Races finished
+= 완주한 경주
+Places finished
+= 완료한 장소
+Bacta tanks
+= 박타 탱크
+Rail charges
+= 레일 충전탄
+Force Jump
+= 포스 점프
+Force Speed
+= 포스 스피드
+Force Seeing
+= 포스 시야
+Force Pull
+= 포스 풀
+Force Healing
+= 포스 치유
+Force Persuasion
+= 포스 설득
+Force Blinding
+= 포스 실명
+Force Absorb
+= 포스 흡수
+Force Protection
+= 포스 보호
+Force Throw
+= 포스 던지기
+Force Grip
+= 포스 그립
+Force Lightning
+= 포스 라이트닝
+Force Destruction
+= 포스 파괴
+Deadly Sight
+= 죽음의 시선
+Stormtrooper rifle
+= 스톰트루퍼 소총
+Bowcaster
+= 보우캐스터
+Imperial repeater
+= 제국 연발총
+Rail detonator
+= 레일 기폭기
+Concussion rifle
+= 충격 소총
+Lightsaber
+= 라이트세이버
+BlasTech pistol
+= 블라스테크 권총
+Scoped rifle
+= 조준경 소총
+Tusken prod
+= 터스켄 전기봉
+Carbonite gun
+= 카보나이트 총
+Sequencer charges
+= 시퀀서 폭약
+Offensive
+= 공격력
+Force mana
+= 포스 마나
+<Steam library>\\steamapps\\common\\Jedi Knight Mysteries of the Sith\\player
+= <Steam library>\steamapps\common\Jedi Knight Mysteries of the Sith\player
+
+# Sonic Adventure DX and Worms
+
+SonicDX01.snc from the SAVEDATA folder. Rings, lives and upgrades. Close the game first.
+= SAVEDATA 폴더의 SonicDX01.snc. 링, 목숨, 업그레이드. 먼저 게임을 종료하세요.
+Game screen: rings, lives and upgrades
+= 게임 화면: 링, 목숨, 업그레이드
+SaveGame.xom from the game's save folder. Coins and shop items. Close the game first.
+= 게임 저장 폴더의 SaveGame.xom. 코인, 상점 아이템. 먼저 게임을 종료하세요.
+Game screen: coins and shop items
+= 게임 화면: 코인, 상점 아이템
+A .usa file from the Save folder. Coins. Close the game first.
+= Save 폴더의 .usa 파일. 코인. 먼저 게임을 종료하세요.
+Shop
+= 상점
+Black market rings
+= 암시장 링
+Emblems
+= 엠블럼
+Metal Sonic emblems
+= 메탈 소닉 엠블럼
+Story open
+= 이야기 열림
+Light Speed Shoes
+= 라이트 스피드 슈즈
+Crystal Ring
+= 크리스털 링
+Ancient Light
+= 고대의 빛
+Jet Anklet
+= 제트 앵클릿
+Rhythm Badge
+= 리듬 배지
+Shovel Claw
+= 셔블 클로
+Fighting Gloves
+= 파이팅 글러브
+Warrior Feather
+= 전사의 깃털
+Long Hammer
+= 롱 해머
+Jet Booster
+= 제트 부스터
+Laser Blaster
+= 레이저 블래스터
+Power Rod
+= 파워 로드
+Items unlocked
+= 해제한 아이템
+Moustaches
+= 콧수염
+Voices
+= 음성
+Game styles
+= 게임 스타일
+
+# Classic Tomb Raider and PAYDAY: The Heist
+
+A savegame file from the game folder. Medipacks, weapons and ammo. Close the game first.
+= 게임 폴더의 savegame 파일. 메디팩, 무기, 탄약. 먼저 게임을 종료하세요.
+Game screen: medipacks, weapons and ammo
+= 게임 화면: 메디팩, 무기, 탄약
+A savegame file from the game folder. Medipacks, flares, weapons and ammo. Close the game first.
+= 게임 폴더의 savegame 파일. 메디팩, 조명탄, 무기, 탄약. 먼저 게임을 종료하세요.
+Game screen: medipacks, flares, weapons and ammo
+= 게임 화면: 메디팩, 조명탄, 무기, 탄약
+save099.sav from the remote folder. Levels, kills and heists. Close the game first.
+= remote 폴더의 save099.sav. 레벨, 처치 수, 강도 횟수. 먼저 게임을 종료하세요.
+Game screen: levels, kills and heists
+= 게임 화면: 레벨, 처치 수, 강도 횟수
+A .sav file from the saves folder. Ammo. Close the game first.
+= saves 폴더의 .sav 파일. 탄약. 먼저 게임을 종료하세요.
+Game screen: ammo
+= 게임 화면: 탄약
+A .sav file from the saves folder. Challenges. Close the game first.
+= saves 폴더의 .sav 파일. 도전 과제. 먼저 게임을 종료하세요.
+Game screen: challenges
+= 게임 화면: 도전 과제
+Assault
+= 어썰트
+Technician
+= 테크니션
+Sentry gun
+= 센트리 건
+Trip mine
+= 트립 마인
+Total earned
+= 총 획득액
+Earned towards the next level
+= 다음 레벨까지 획득액
+Needed for the next level
+= 다음 레벨에 필요한 액수
+Times downed
+= 쓰러진 횟수
+Times in custody
+= 구금된 횟수
+Started
+= 시작
+Heists
+= 강도
+Medium
+= 보통
+Checkpoints
+= 체크포인트
+Checkpoints with weapons
+= 무기가 있는 체크포인트
+Level name
+= 레벨 이름
+Save number
+= 세이브 번호
+Magnum ammo
+= 매그넘 탄약
+Uzi ammo
+= 우지 탄약
+Automatic pistol ammo
+= 자동 권총 탄약
+M16 ammo
+= M16 탄약
+MP5 ammo
+= MP5 탄약
+Desert Eagle ammo
+= 데저트 이글 탄약
+HK ammo
+= HK 탄약
+Revolver ammo
+= 리볼버 탄약
+Revolver or Desert Eagle
+= 리볼버 또는 데저트 이글
+Revolver or Desert Eagle ammo
+= 리볼버 또는 데저트 이글 탄약
+Shotgun normal ammo
+= 산탄총 일반 탄약
+Shotgun wideshot ammo
+= 산탄총 확산 탄약
+Super grenades
+= 슈퍼 수류탄
+Flash grenades
+= 섬광탄
+Crossbow normal ammo
+= 석궁 일반 화살
+Crossbow poison ammo
+= 석궁 독화살
+Crossbow explosive ammo
+= 석궁 폭발 화살
+Grappling gun ammo
+= 갈고리 총 탄약
+Laser sight
+= 레이저 조준기
+Binoculars
+= 쌍안경
+Binoculars or headset
+= 쌍안경 또는 헤드셋
+Lara
+= 라라
+
+# NecroVision and Unreal Tournament 2004
+
+Save.dat from the numbered folder of a save. Health, armor and ammo. Close the game first.
+= 번호가 붙은 세이브 폴더의 Save.dat. 체력, 방어구, 탄약. 먼저 게임을 종료하세요.
+SP_ and your profile name, ending in .uvx, from the Saves folder. Credits and career stats. Close the game first.
+= Saves 폴더에 있는 SP_와 프로필 이름의 .uvx 파일. 크레딧, 경력 기록. 먼저 게임을 종료하세요.
+Game screen: credits and career stats
+= 게임 화면: 크레딧, 경력 기록
+Goals
+= 득점
+Matches
+= 경기 수
+Gewehr 98 grenades
+= 게베어 98 유탄
+SMLE grenades
+= SMLE 유탄
+Flare gun
+= 신호탄 총
+Vampire gun
+= 뱀파이어 총
+Vampire gun shells
+= 뱀파이어 총 산탄
+Vampire gun rockets
+= 뱀파이어 총 로켓
+Vampire gun fire
+= 뱀파이어 총 화염
+Bayonets
+= 총검
+Stick grenades
+= 막대 수류탄
+Stick grenade bundles
+= 집속 수류탄
+Mills bombs
+= 밀스 수류탄
+Gas grenades
+= 가스 수류탄
+Gas lamps
+= 가스 램프
+M4 Carbine
+= M4 Carbine
+M249
+= M249
+RPG-7
+= RPG-7
+BAR 1918
+= BAR 1918
+Gewehr 98
+= Gewehr 98
+Luger
+= Luger
+MG 08-15
+= MG 08-15
+MP 18
+= MP 18
+SMLE
+= SMLE
+Unlimited
+= 무제한
