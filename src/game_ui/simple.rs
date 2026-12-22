@@ -862,6 +862,8 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                 let (r, raw) = (*r, row_name(cx, key, key_name));
                                 let name = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
                                 let name = table_row_name(t, name);
+                                // A name from the table is shown whole: "S.T.A.R.S. Badge" is no class path.
+                                let short = if t.names.iter().any(|(_, n)| *n == name) { name.clone() } else { short_item_name(&name) };
                                 // The search finds a row by the name it is shown with or by its id.
                                 if !q.is_empty() && !name.to_lowercase().contains(&q) && !raw.to_lowercase().contains(&q) {
                                     continue;
@@ -869,7 +871,6 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                 if name.is_empty() {
                                     ui.label(format!("#{}", r + 1));
                                 } else {
-                                    let short = short_item_name(&name);
                                     let resp = ui.label(short.clone());
                                     if short != name {
                                         resp.on_hover_text(name.as_str());
@@ -878,7 +879,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                 for (ci, (_, k)) in used.iter().map(|&ci| (ci, &t.cols[ci])) {
                                     let p = resolve(cx.root, &cell_path(t_path, key, k));
                                     if cx.get(&p).is_some() {
-                                        let row = if name.is_empty() { format!("#{}", r + 1) } else { short_item_name(&name) };
+                                        let row = if name.is_empty() { format!("#{}", r + 1) } else { short.clone() };
                                         cx.name_value(ui, &p, &format!("{row}, {}", tr_text(t.cols[ci].0)));
                                         // A column that mixes small and big numbers gets no −/+ at all, so its boxes line up.
                                         if mixed[ci] {
@@ -996,6 +997,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.name == "Enter the Gungeon" {
         super::gungeon::show(ui, cx);
+    }
+    if s.name.starts_with("Resident Evil 2 (") || s.name.starts_with("Resident Evil 3 (") {
+        super::re_box::show(ui, cx, s);
     }
     if s.name == "Monster Hunter Rise" {
         super::mhrise::show(ui, cx, &s.lists[0]);
@@ -1251,7 +1255,10 @@ pub(crate) mod tests {
             assert_eq!(table_row_name(t, "0 998".into()), "Item 998");
         }
         let re3 = all().iter().find(|s| s.name == "Resident Evil 3 (2020)").unwrap();
-        assert_eq!(table_row_name(&re3.tables[0], "151 -1".into()), "151 -1");
+        for t in re3.tables {
+            assert_eq!(table_row_name(t, "31 -1".into()), "Handgun Ammo");
+            assert_eq!(table_row_name(t, "0 7".into()), "Infinite MUP Handgun");
+        }
     }
 
     /// Resident Evil 2 and 3 keep every inventory and item box slot, empty ones as item 0 and
