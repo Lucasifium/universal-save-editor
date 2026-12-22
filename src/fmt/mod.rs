@@ -272,8 +272,11 @@ pub mod tunic;
 pub mod xenonauts;
 pub mod khcom;
 pub mod fe7;
+pub mod fe9;
 pub mod advancewars;
-pub mod aria;
+pub mod castlevania;
+pub mod classics;
+pub mod shiningforce;
 pub mod ttyd;
 pub mod smrpg;
 mod console_b_samples;
@@ -339,6 +342,7 @@ mod p5s_tables;
 pub mod ao;
 mod ao_items;
 pub mod p3p;
+pub mod p3ps2;
 mod p3p_tables;
 pub mod ffx2;
 pub mod ffx2_tables;
@@ -427,6 +431,14 @@ pub mod majora;
 pub mod papermario;
 pub mod zelda64;
 pub mod smash64;
+pub mod smo;
+pub mod mdread;
+pub mod kirby;
+pub mod mhgu;
+pub mod mhgu_materials;
+pub mod mk8d;
+pub mod dkctf;
+pub mod smbw;
 pub mod n64data;
 pub mod rare;
 pub mod supermetroid;
@@ -989,6 +1001,41 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if kirby::looks(d) {
+        if let Ok(t) = kirby::parse(d) {
+            return Some(t);
+        }
+    }
+    if mhgu::looks(d) {
+        if let Ok(t) = mhgu::parse(d) {
+            return Some(t);
+        }
+    }
+    if mk8d::looks(d) {
+        if let Ok(t) = mk8d::parse(d) {
+            return Some(t);
+        }
+    }
+    if dkctf::looks(d) {
+        if let Ok(t) = dkctf::parse(d) {
+            return Some(t);
+        }
+    }
+    if smbw::looks(d) {
+        if let Ok(t) = smbw::parse(d) {
+            return Some(t);
+        }
+    }
+    if mdread::looks(d) {
+        if let Ok(t) = mdread::parse(d) {
+            return Some(t);
+        }
+    }
+    if smo::looks(d) {
+        if let Ok(t) = smo::parse(d) {
+            return Some(t);
+        }
+    }
     if fe_engage::looks(d) {
         if let Ok(t) = fe_engage::parse(d) {
             return Some(t);
@@ -1119,13 +1166,29 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if fe9::looks(d) {
+        if let Ok(t) = fe9::parse(d) {
+            return Some(t);
+        }
+    }
     if ttyd::looks(d) {
         if let Ok(t) = ttyd::parse(d) {
             return Some(t);
         }
     }
-    if aria::looks(d) {
-        if let Ok(t) = aria::parse(d) {
+    if let Some(t) = shiningforce::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = classics::parse(d) {
+        return Some(t);
+    }
+    if castlevania::looks(d) {
+        if let Ok(t) = castlevania::parse(d) {
+            return Some(t);
+        }
+    }
+    if castlevania::looks_collection(d) {
+        if let Ok(t) = castlevania::parse_collection(d) {
             return Some(t);
         }
     }
@@ -1788,6 +1851,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if p3ps2::looks(d) {
+        if let Ok(t) = p3ps2::parse(d) {
+            return Some(t);
+        }
+    }
     if p3p::looks(d) {
         if let Ok(t) = p3p::parse(d) {
             return Some(t);
@@ -1818,6 +1886,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if ff9::looks_ps(d) {
+        if let Ok(t) = ff9::parse_ps(d) {
+            return Some(t);
+        }
+    }
     if ff9::looks(d) {
         if let Ok(t) = ff9::parse(d) {
             return Some(t);
@@ -1828,7 +1901,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if ff7::looks(d) {
+    if ff7::looks(d) || ff7::looks_ps(d) {
         if let Ok(t) = ff7::parse(d) {
             return Some(t);
         }

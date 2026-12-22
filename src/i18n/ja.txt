@@ -8596,8 +8596,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = SaveGamesフォルダ内のSlotまたはAutosaveファイル。スクラップと武器パーツは方舟の共有ストックで、各分隊員には個別のレベル、体力、ミューテーションポイントがあります。
 
-A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
-= Switchのsystem_data.bin（復号済み）。ゴールド、チケット、ハンマー、おやつ、SP、スピリットボードのアイテム数。
 
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = 復号済みの3DSセーブ（ML4_001.sav）。コイン、兄弟それぞれのレベル、経験値、ステータス、回復アイテム・バトルアイテム・豆の所持数。
@@ -32324,8 +32322,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = ゲーム画面: ゴールド、道場のストック EXP、共有スキルポイント、ストックされた武器熟練度、城の木材、鉱物、布。Steam アカウント番号で復号して開き、保存時に再び暗号化します
 
-Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts
-= ゲーム画面: ゴールド、チケット、ハンマー、おやつ、SP、スピリットボードのアイテム数
 
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day
 = ゲーム画面: ゴールド、木材、鉄、石、マナクリスタル、借金、日数
@@ -40566,11 +40562,7 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 = ゲーム画面：使用中のスロットごとに、コイン、シャインシンボル、スターのかけら、マリオのレベル、スターポイント、HP、FP、BP、スターパワー。スロットの2つのチェックサムは計算し直されます
 
 # Castlevania: Aria of Sorrow
-A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
-= GBAエミュレーターの .sav セーブ。使用中のスロットごとに、レベル、経験値、ゴールド、HP、MP、4つの能力値。レベルとゴールドはセーブのプレビューにも書き込まれます。
 
-Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview)
-= ゲーム画面：使用中のスロットごとに、レベル、経験値、ゴールド、HP、MP、4つの能力値(レベルとゴールドはプレビューにも反映)
 
 # Advance Wars
 COs
@@ -40624,30 +40616,16 @@ Sonja
 Sturm
 = Sturm
 
-A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
-= GBAエミュレーターの .sav セーブ。最新のセーブのコインとポイント、解放済みのCO、解放済みのバトルマップのグループ。
 
-Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups
-= ゲーム画面：最新のセーブのコインとポイント、解放済みのCOとバトルマップのグループ
 
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = 力／魔力
 
-Slot 1 units
-= スロット 1：ユニット
 
-Slot 2 units
-= スロット 2：ユニット
 
-Slot 3 units
-= スロット 3：ユニット
 
-A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
-= GBAエミュレーターの .sav セーブ。使用中のスロットごとに、資金と各ユニットのレベル、経験値、最大HP、能力値。中断セーブにはユニットの別コピーがあるため、変更を反映するにはチャプターをやり直してください。
 
-Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance
-= ゲーム画面：使用中のスロットごとに、資金と各ユニットのレベル、経験値、最大HP、力／魔力、技、速さ、幸運、守備、魔防
 
 # Kingdom Hearts Chain of Memories
 Riku 1
@@ -41205,8 +41183,6 @@ Game screen (read only): the game version, scenario and mods from the save's lev
 = ゲーム画面（読み取りのみ）：セーブの level-init.dat にあるゲームのバージョン、シナリオ、Mod（Factorio 2.x）。何も編集しません
 
 # Bloodborne
-A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
-= 復号済みのPS4セーブ(先に復号してください)、または shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 のshadPS4セーブ。血の遺志、啓蒙、レベル、6つの能力値、所持品と倉庫にある消耗品と素材の個数を編集できます。体力とスタミナは表示のみです。ファイルにチェックサムはありません。先にゲームを閉じ、オンラインで遊ぶPlayStation Networkのプロフィールに編集済みセーブを置かないでください。
 
 A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
 = 復号済みのPS4セーブ、または shadPS4\user\savedata\1\<CUSA ID>\SPRJ0005
@@ -41220,8 +41196,6 @@ Bloodtinge
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = 先にゲームを閉じてください。これは復号済みのセーブです。PS4のファイルは先に復号するか、shadPS4のセーブを使ってください。実際のPlayStation Networkのプロフィールを変更してオンラインで遊ぶと、アカウントがBANされることがあります。
 
-Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Editing a save on a PlayStation Network profile you play online with can get the account banned
-= ゲーム画面:血の遺志、啓蒙、レベル、6つの能力値、所持品と倉庫の消耗品と素材の個数(体力とスタミナは表示のみ)。復号済みのPS4セーブまたはshadPS4セーブを開きます。ファイルにチェックサムはありません。オンラインで遊ぶPlayStation Networkのプロフィール上のセーブを編集すると、アカウントがBANされることがあります
 
 Insight
 = 啓蒙
@@ -42135,8 +42109,6 @@ Opens camaraderie for every soldier shown as "?" in the game's Camaraderie list.
 e.g. fire
 = 例: fire
 
-Items, weapons, armor and accessories you already carry, up to 99 of each.
-= すでに持っているアイテム、武器、防具、アクセサリ（各 99 個まで）。
 
 Materia
 = マテリア
@@ -47990,3 +47962,942 @@ Game screen: each player character's experience, vitality, attributes, abilities
 
 Close the emulator first.
 = 先にエミュレーターを閉じてください。
+
+Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
+= 先にゲームまたはエミュレーターを終了してください。チェックしたパワームーンは、オデッセイ号に入れる作業が残ります。国のストーリーを進めるムーンはゲーム内で集めてください。名前は英語で表示されます。
+
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+= Switch版のFile1.binからFile5.bin：コイン、国ごとのパワームーン、服、帽子、おみやげ、ステッカー。
+
+Moons collected
+= 集めたパワームーン
+
+Power Moons
+= パワームーン
+
+Life-Up Heart
+= ライフアップハート
+
+Assist Mode
+= おたすけモード
+
+Coins collected in all
+= 集めたコインの合計
+
+Jump-Rope Challenge
+= なわとび
+
+Beach Volleyball
+= ビーチバレー
+
+Souvenirs
+= おみやげ
+
+there is no free slot left
+= 空いている枠がありません
+
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+= ゲーム画面：コイン、ライフアップハート、おたすけモード、ミニゲーム2種の記録、国ごとのすべてのパワームーン、マリオが持っている服・帽子・おみやげ・ステッカー
+
+File1.bin to File5.bin (title id 0100000000010000)
+= File1.binからFile5.bin（タイトルID 0100000000010000）
+
+Banana Juice
+= バナナジュース
+
+Big Switch
+= 大スイッチ
+
+Blue Balloon
+= 青い風船
+
+Close the game or emulator first.
+= 先にゲームまたはエミュレーターを終了してください。
+
+Close the game or emulator first. Abilities you add early can open areas out of order, so keep a copy of the save.
+= 先にゲームまたはエミュレーターを終了してください。早く追加したアビリティで本来より先のエリアに入れることがあるため、セーブのコピーを残してください。
+
+Close the game or emulator first. Hidden Waddle Dees and missions can be changed in stages you have cleared. Names show in English.
+= 先にゲームまたはエミュレーターを終了してください。隠れワドルディとミッションはクリア済みのステージで変更できます。名前は英語で表示されます。
+
+Close the game or emulator first. Names show in English.
+= 先にゲームまたはエミュレーターを終了してください。名前は英語で表示されます。
+
+Copy Abilities
+= コピー能力
+
+Cranky Kong Barrel
+= クランキーコングのタル
+
+Crash Guard
+= クラッシュガード
+
+Diddy Kong Barrel
+= ディディーコングのタル
+
+Dixie Kong Barrel
+= ディクシーコングのタル
+
+Dream Friends
+= ドリームフレンズ
+
+Drifts
+= ドリフト回数
+
+Figures
+= フィギュア
+
+Flower Coins
+= フラワーコイン
+
+Game screen: Banana Coins, balloons and the items from Funky's shop
+= ゲーム画面：バナナコイン、風船、ファンキーの店のアイテム
+
+Game screen: Star Coins, Rare Stones, Waddle Dees, cleared stages, Copy Abilities and figures
+= ゲーム画面：スターコイン、レアストーン、ワドルディ、クリアしたステージ、コピー能力、フィギュア
+
+Game screen: coins, Flower Coins and the lives of all four players
+= ゲーム画面：コイン、フラワーコイン、4人のプレイヤーの残り人数
+
+Game screen: energy, missiles and Power Bombs with their maximums, suits, beams, missiles and every other ability, and play time
+= ゲーム画面：エネルギー、ミサイル、パワーボムとその上限、スーツ、ビーム、ミサイル、その他すべてのアビリティ、プレイ時間
+
+Game screen: for each file the lives, Point Stars, stages with their Big Switches, and Dream Friends
+= ゲーム画面：ファイルごとの残り人数、ポイントスター、大スイッチつきのステージ、ドリームフレンズ
+
+Game screen: total coins, drifts, jump boosts and turbos
+= ゲーム画面：コインの合計、ドリフト、ジャンプアクション、ミニターボの回数
+
+Green Balloon
+= 緑の風船
+
+Heart Boost
+= ハートブースト
+
+Hidden Waddle Dees
+= 隠れワドルディ
+
+Jump Boosts
+= ジャンプアクション回数
+
+Maximum Power Bombs
+= パワーボムの上限
+
+Maximum missiles
+= ミサイルの上限
+
+Mini-Turbos
+= ミニターボ回数
+
+Missions done
+= 達成したミッション
+
+Player 3
+= プレイヤー3
+
+Player 4
+= プレイヤー4
+
+Point Stars
+= ポイントスター
+
+Power Bombs
+= パワーボム
+
+Rare Stones
+= レアストーン
+
+Rare piece
+= レアピース
+
+Red Balloon
+= 赤い風船
+
+Samus
+= サムス
+
+Squawks
+= スコークス
+
+Star Coins
+= スターコイン
+
+Super Mini-Turbos
+= スーパーミニターボ回数
+
+Ultra Mini-Turbos
+= ウルトラミニターボ回数
+
+common.bmssv in a profile folder (title id 010093801237C000)
+= プロフィールフォルダー内のcommon.bmssv（タイトルID 010093801237C000）
+
+common.bmssv in a profile folder: energy, missiles, Power Bombs, suits, beams and abilities.
+= プロフィールフォルダー内のcommon.bmssv：エネルギー、ミサイル、パワーボム、スーツ、ビーム、アビリティ。
+
+file0, file1 or file2 (title id 01004D300C5AE000)
+= file0、file1、file2のいずれか（タイトルID 01004D300C5AE000）
+
+file0, file1 or file2 from the Switch game: Star Coins, Rare Stones, Waddle Dees, Copy Abilities and figures.
+= Switch版のfile0、file1、file2：スターコイン、レアストーン、ワドルディ、コピー能力、フィギュア。
+
+game_data.sav (title id 010015100B514000)
+= game_data.sav（タイトルID 010015100B514000）
+
+game_data.sav from the Switch game: coins, Flower Coins and every player's lives.
+= Switch版のgame_data.sav：コイン、フラワーコイン、各プレイヤーの残り人数。
+
+save.bin (title id 0100C1F0051B6000)
+= save.bin（タイトルID 0100C1F0051B6000）
+
+save.bin from the Switch game: Banana Coins, balloons and the items from Funky's shop.
+= Switch版のsave.bin：バナナコイン、風船、ファンキーの店のアイテム。
+
+savedata.dat (title id 01007E3006DDA000)
+= savedata.dat（タイトルID 01007E3006DDA000）
+
+savedata.dat from the Switch game: lives, Point Stars, stages and Dream Friends in each of the three files.
+= Switch版のsavedata.dat：3つのファイルそれぞれの残り人数、ポイントスター、ステージ、ドリームフレンズ。
+
+userdata.dat (title id 0100152000022000)
+= userdata.dat（タイトルID 0100152000022000）
+
+userdata.dat from the Switch game: total coins, drifts and turbos.
+= Switch版のuserdata.dat：コインの合計、ドリフト、ターボの回数。
+
+Choose the talisman's second skill before its points
+= 先に護石の2つ目のスキルを選んでからポイントを入れてください
+
+Fills the first stack of each crafting material in the item box to 99, the most one slot holds, for the hunter you played last. Materials you have none of are left alone.
+= 最後に遊んだハンターのアイテムボックスで、各素材の最初の1枠を上限の99個にします。持っていない素材はそのままです。
+
+Forte
+= 得意分野
+
+G Rank points
+= G級ポイント
+
+Game screen: for every hunter the Hunter Rank, zenny, Wycademy and village points, play time, the item box by name with a Max crafting materials button, talismans with only the skills and points the game can give, and Palico levels
+= ゲーム画面：ハンターごとのハンターランク、ゼニー、龍歴院ポイントと村ポイント、プレイ時間、名前つきのアイテムボックスと素材を最大にするボタン、ゲームで出る範囲のスキルとポイントに限った護石、オトモのレベル
+
+Palicoes
+= オトモ
+
+Points 1
+= ポイント1
+
+Points 2
+= ポイント2
+
+The two skills of a talisman must differ
+= 護石の2つのスキルは別々のものにしてください
+
+Village points
+= 村ポイント
+
+Wycademy points
+= 龍歴院ポイント
+
+system (title id 0100770008DD8000)
+= system（タイトルID 0100770008DD8000）
+
+system from the Switch game: zenny, Hunter Rank, points, the item box, talismans and Palicoes of every hunter.
+= Switch版のsystem：ハンターごとのゼニー、ハンターランク、ポイント、アイテムボックス、護石、オトモ。
+
+{0} takes {1} to {2} points on this talisman
+= この護石の{0}は{1}から{2}ポイントまでです
+
+A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.
+= .sav、.dsv、.ducファイル。使用中のスロットごとにパネルがあり、一覧にも列があります。
+
+An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.
+= エミュレーターの.savファイル。使用中のスロットごとにパネルがあり、一覧にも列があります。
+
+Abilities and warps
+= アビリティとワープ
+
+Arm Left
+= 左腕
+
+Arm Right
+= 右腕
+
+Back
+= 背中
+
+Books, relics and whips
+= 魔導書、宝具、ムチ
+
+Bullet Soul
+= バレットソウル
+
+Cards, magic items and warps
+= カード、マジックアイテム、ワープ
+
+Charlotte
+= シャーロット
+
+DSS Action
+= DSSアクション
+
+DSS Attribute
+= DSS属性
+
+Enchant Soul
+= エンチャントソウル
+
+Enchanted Soul
+= エンチャントソウル
+
+Europe
+= ヨーロッパ
+
+Game screen: Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, with the level, stats, gold, equipment, items, souls, cards and relics of every slot in each region
+= ゲーム画面：Circle of the Moon、Harmony of Dissonance、Aria of Sorrow。各地域の全スロットのレベル、能力値、ゴールド、装備、アイテム、ソウル、カード、宝具
+
+Game screen: Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, with the level, gold, equipment, items, souls, skills, glyphs and relics of every slot in each region
+= ゲーム画面：Dawn of Sorrow、Portrait of Ruin、Order of Ecclesia。各地域の全スロットのレベル、ゴールド、装備、アイテム、ソウル、スキル、グリフ、宝具
+
+Game screen: the level, gold, equipment, items, abilities and unlocks of every save slot
+= ゲーム画面：全セーブスロットのレベル、ゴールド、装備、アイテム、アビリティ、解放要素
+
+Glyph Union
+= 合成印術
+
+Glyphs and relics
+= グリフと宝具
+
+Guardian Soul
+= ガーディアンソウル
+
+Japan
+= 日本
+
+Jonathan
+= ジョナサン
+
+Korea
+= 韓国
+
+Max Hearts
+= 最大ハート
+
+Skills and relics
+= スキルと宝具
+
+Sub
+= サブ
+
+The PC save of the collection. Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, each with its slots for every region you have played.
+= コレクションのPC版セーブ。Circle of the Moon、Harmony of Dissonance、Aria of Sorrowの、遊んだ地域ごとのスロットを表示します。
+
+The PC save of the collection. Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, each with its slots for every region you have played.
+= コレクションのPC版セーブ。Dawn of Sorrow、Portrait of Ruin、Order of Ecclesiaの、遊んだ地域ごとのスロットを表示します。
+
+The emulator's save folder: melonDS keeps <ROM name>.sav next to the ROM, DeSmuME keeps <ROM name>.dsv in its Battery folder
+= エミュレーターのセーブフォルダー：melonDSは<ROM name>.savをROMの隣に、DeSmuMEは<ROM name>.dsvをBatteryフォルダーに保存します
+
+USA
+= アメリカ
+
+Whip
+= ムチ
+
+the collection's save file (about 1.6 MB)
+= コレクションのセーブファイル（約1.6 MB）
+
+the collection's save file (about 4.6 MB)
+= コレクションのセーブファイル（約4.6 MB）
+
+A .gci file from Dolphin or a memory card. Funds, bonus experience, characters, equipment and the convoy of each slot.
+= Dolphinまたはメモリーカードの.gciファイル。各スロットの資金、ボーナス経験値、キャラクター、装備、輸送隊。
+
+An emulator's .sav file. Funds, characters, equipment and Merlinus's stock of each slot in use.
+= エミュレーターの.savファイル。使用中の各スロットの資金、キャラクター、装備、マリナスの預かり品。
+
+Merlinus's stock
+= マリナスの預かり品
+
+Accessory effect
+= アクセサリーの効果
+
+Body effect
+= 胴体の効果
+
+Feet effect
+= 足の効果
+
+Weapon effect
+= 武器の効果
+
+Effect
+= 効果
+
+Chocobos
+= チョコボ
+
+Color
+= 色
+
+Fixed level-ups
+= 成長固定
+
+GP
+= GP
+
+Limit breaks
+= リミット技
+
+Max speed
+= 最高速度
+
+Max sprint speed
+= 最高ダッシュ速度
+
+Sprint speed
+= ダッシュ速度
+
+Stable {0}
+= 小屋{0}
+
+Party equipment
+= 仲間の装備
+
+Party skills
+= 仲間のスキル
+
+Persona 3 and Persona 3 FES from a PlayStation 2 memory card. The Journey and The Answer both open.
+= PlayStation 2のメモリーカードのペルソナ3とペルソナ3フェス。Episode YourselfもEpisode Aegisも開けます。
+
+Persona skills
+= ペルソナのスキル
+
+Reversed
+= リバース
+
+Stat gains
+= 能力の成長
+
+This file has a suspended chapter, which keeps its own copy. Start the chapter again to see what you changed.
+= このファイルには中断中の章があり、その章は別の写しを持っています。変更を反映するには章を最初からやり直してください。
+
+Up to 99 of each. Give something a count to put it in the bag.
+= それぞれ99個まで。個数を入れると持ち物に加わります。
+
+Weapon experience
+= 武器経験値
+
+Game screen: for each used slot the funds, bonus experience, every character's level, stat gains, weapon experience and equipment, and the convoy
+= ゲーム画面：使用中の各スロットの資金、ボーナス経験値、各キャラクターのレベル、能力の成長、武器経験値、装備、輸送隊
+
+Game screen: for each used slot the funds, every unit's level, experience, stats, weapon experience and equipment, and Merlinus's stock
+= ゲーム画面：使用中の各スロットの資金、各ユニットのレベル、経験値、能力値、武器経験値、装備、マリナスの預かり品
+
+Game screen: gil, GP and play time, every character's level, stats, equipment, materia and limit breaks, items, materia and the chocobo stables
+= ゲーム画面：ギル、GP、プレイ時間、各キャラクターのレベル、能力値、装備、マテリア、リミット技、アイテム、マテリア、チョコボ小屋
+
+Game screen: gil, records, every item by name, and each character's level, experience, HP, MP, stats and ability AP
+= ゲーム画面：ギル、記録、名前付きの全アイテム、各キャラクターのレベル、経験値、HP、MP、能力値、アビリティのAP
+
+Game screen: yen, level, social stats, Social Links, the party, Personas with their skills, items and equipment; Persona 3 FES and The Answer too
+= ゲーム画面：所持金、レベル、人間パラメータ、コミュ、仲間、ペルソナとスキル、アイテム、装備。ペルソナ3フェスとEpisode Aegisにも対応
+
+Weapon 1
+= 武器1
+
+Weapon 2
+= 武器2
+
+Weapon 3
+= 武器3
+
+Weapon 4
+= 武器4
+
+Weapon 1 uses
+= 武器1の使用回数
+
+Weapon 2 uses
+= 武器2の使用回数
+
+Weapon 3 uses
+= 武器3の使用回数
+
+Weapon 4 uses
+= 武器4の使用回数
+
+Item 1 uses
+= アイテム1の使用回数
+
+Item 2 uses
+= アイテム2の使用回数
+
+Item 3 uses
+= アイテム3の使用回数
+
+Item 4 uses
+= アイテム4の使用回数
+
+Item 5 uses
+= アイテム5の使用回数
+
+Anima
+= 理
+
+Main character
+= 主人公
+
+A decrypted PS4 save, or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Close the game first, and keep an edited save off a PlayStation Network profile you play online with.
+= 復号したPS4のセーブ、またはshadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005にあるshadPS4のセーブ。遺志、能力値、武器の強化段階、アイテム、素材。先にゲームを終了し、編集したセーブをオンラインで遊ぶPlayStation Networkのプロフィールで使わないでください。
+
+An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.
+= エミュレーターの.savファイル。最新のセーブのコイン、ポイント、ショーグン、マップ、キャンペーンのランク、War Roomの記録。
+
+Game screen: coins, points, COs, maps, campaign ranks and War Room records of the newest save
+= ゲーム画面: 最新のセーブのコイン、ポイント、ショーグン、マップ、キャンペーンのランク、War Roomの記録
+
+Game screen: blood echoes, insight, level, attributes, weapon levels, and items and materials to add or change in your inventory and storage. Opens a decrypted PS4 save or a shadPS4 save. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= ゲーム画面: 血の遺志、啓蒙、レベル、能力値、武器の強化段階、所持品と保管箱に追加・変更できるアイテムと素材。復号したPS4のセーブ、またはshadPS4のセーブを開きます。オンラインで遊ぶPlayStation Networkのプロフィールのセーブを編集すると、アカウントが停止されることがあります
+
+Advance Campaign
+= Advanceキャンペーン
+
+Advance Campaign ranks
+= Advanceキャンペーンのランク
+
+Campaign ranks
+= キャンペーンのランク
+
+CO
+= ショーグン
+
+Maps
+= マップ
+
+War Room records
+= War Roomの記録
+
+Kept in
+= 保管場所
+
+Stored items
+= 保管中のアイテム
+
+Stored materials
+= 保管中の素材
+
+A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.
+= 復号したSwitchのsystem_data.bin。ファイター、ゴールド、チケット、ハンマー、おかし、SP、スピリッツボードのアイテム。
+
+Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
+= ゲーム画面: ファイター、ゴールド、チケット、ハンマー、おかし、SP、スピリッツボードのアイテム
+
+A GameCube memory card save (.gci). An amount of 65535 never runs out.
+= ゲームキューブのメモリーカードのセーブ (.gci)。数を65535にするとなくなりません。
+
+A GameCube memory card save (.gci). An item set to 0 leaves the bag, and any other item can be added.
+= ゲームキューブのメモリーカードのセーブ (.gci)。0にしたアイテムは袋から消え、ほかのアイテムはどれでも追加できます。
+
+Abirik Chams given
+= あげたアビリク・チャム
+
+Aika
+= アイカ
+
+Amy
+= エミー
+
+An emulator's save file.
+= エミュレーターのセーブファイルです。
+
+An emulator's save file. Every slot in use has its own column.
+= エミュレーターのセーブファイルです。使用中のスロットごとに列があります。
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists.
+= エミュレーターのセーブファイルです。使用中のスロットごとにパネルがあり、一覧には列があります。
+
+Bear Coins
+= ベアーコイン
+
+Billy: health
+= ビリー：体力
+
+Billy: outfit
+= ビリー：衣装
+
+Bonus Coins
+= ボーナスコイン
+
+Bonus rooms
+= ボーナスステージ
+
+Cannon 1
+= 主砲1
+
+Cannon 2
+= 主砲2
+
+Cannon 3
+= 主砲3
+
+Cannon 4
+= 主砲4
+
+Cannon 5
+= 主砲5
+
+Chams given
+= あげたチャム
+
+Chao
+= チャオ
+
+Chao garden rings
+= チャオガーデンのリング
+
+Chaos Angel
+= カオスエンジェル
+
+Chaos Emeralds
+= カオスエメラルド
+
+Checkpoint course
+= チェックポイントのコース
+
+Cleared levels
+= クリアしたステージ
+
+Cupil's form
+= キュピルの形
+
+Current course
+= 現在のコース
+
+Cyber Track
+= サイバートラック
+
+DK Coins
+= DKコイン
+
+Drachma
+= ドラクマ
+
+Enrique
+= エンリケ
+
+Fina
+= ファイナ
+
+Final boss defeated
+= ラスボス撃破
+
+Final boss seen
+= ラスボスに遭遇
+
+Flagman D.D high score
+= Flagman D.D ハイスコア
+
+Game screen: DK Coins, Bear Coins and Bonus Coins for every slot
+= ゲーム画面：各スロットのDKコイン、ベアーコイン、ボーナスコイン
+
+Game screen: Kremkoins, bonus rooms and Hero's Coins for every slot, with the completion rate counted again
+= ゲーム画面：各スロットのクレムコイン、ボーナスステージ、DKコイン。達成率は数え直します
+
+Game screen: cleared acts and medals, Chao, special keys, unlocks and versus records
+= ゲーム画面：クリアしたアクトとメダル、チャオ、スペシャルキー、解放、対戦記録
+
+Game screen: coins, power-ups, all 100 treasures and the musical coins
+= ゲーム画面：コイン、パワーアップ、100個のお宝、おんぷコイン
+
+Game screen: each character's zone, the Chaos Emeralds, versus records and Chao garden rings
+= ゲーム画面：各キャラクターのゾーン、カオスエメラルド、対戦記録、チャオガーデンのリング
+
+Game screen: every door, switch and cleared level of all three slots
+= ゲーム画面：3つのスロットのドア、スイッチ、クリアしたレベル
+
+Game screen: finished levels, bonus rooms and the place on the map for every slot and player, with the completion rate counted again
+= ゲーム画面：各スロットと各プレイヤーのクリアしたステージ、ボーナスステージ、マップ上の場所。達成率は数え直します
+
+Game screen: gold, all six characters with their stats, spells, super moves and equipment, the ship, the crew, discoveries, and every item, weapon and ship part you carry
+= ゲーム画面：ゴールド、6人の能力値・魔法・必殺技・装備、船、乗組員、発見物、持っているアイテム・武器・船のパーツ
+
+Game screen: health, outfits, items and ammo of both characters, difficulty, unlocked extras, maps and files
+= ゲーム画面：2人の体力、衣装、アイテム、弾薬、難易度、解放した特典、地図、ファイル
+
+Game screen: health, rupees, items and their levels, key items, instruments, dungeon items and photos of every save slot, in the original and DX
+= ゲーム画面：各スロットのハート、ルピー、アイテムとそのレベル、だいじなもの、楽器、ダンジョンアイテム、写真。初代とDXに対応
+
+Game screen: lives, hearts, hats, courses and treasures of all three slots
+= ゲーム画面：3つのスロットの残機、ハート、帽子、コース、お宝
+
+Game screen: money, medals, minigame scores, difficulty, and the jewel pieces, CDs and Keyzers of both slots
+= ゲーム画面：お金、メダル、ミニゲームのスコア、難易度、2つのスロットの宝石のかけら、CD、カギバード
+
+Game screen: stage coins, opened and cleared levels, treasures and picture panels
+= ゲーム画面：ステージのコイン、開いたステージとクリアしたステージ、お宝、絵のパネル
+
+Game screen: unlocked characters and modes, each character's Chaos Emeralds, versus records and Chao garden rings
+= ゲーム画面：解放したキャラクターとモード、各キャラクターのカオスエメラルド、対戦記録、チャオガーデンのリング
+
+Gilder
+= ギルダー
+
+Hero's Coins
+= DKコイン
+
+Knuckles
+= ナックルズ
+
+Kremkoins
+= クレムコイン
+
+Musical coins
+= おんぷコイン
+
+Newest power-up
+= 最新のパワーアップ
+
+Ocean Base
+= オーシャンベース
+
+Photos
+= 写真
+
+Picture panels
+= 絵のパネル
+
+Power-up
+= パワーアップ
+
+Rebecca: health
+= レベッカ：体力
+
+Rebecca: outfit
+= レベッカ：衣装
+
+Recruited
+= 仲間
+
+Rewards
+= 報酬
+
+Route 99
+= ルート99
+
+Ship accessories
+= 船のアクセサリー
+
+Ship items
+= 船のアイテム
+
+Ship weapons
+= 船の武器
+
+Slot 1: Player 2
+= スロット1：プレイヤー2
+
+Slot 2: Player 2
+= スロット2：プレイヤー2
+
+Slot 3: Player 2
+= スロット3：プレイヤー2
+
+Sonic
+= ソニック
+
+Special keys
+= スペシャルキー
+
+Stage coins
+= ステージのコイン
+
+Sunset Hill
+= サンセットヒル
+
+Super Hard Mode
+= スーパーハードモード
+
+Super moves
+= 必殺技
+
+Tails
+= テイルス
+
+The Wario Hop
+= ワリオホッパー
+
+The emulator's save folder: Mesen keeps <ROM name>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
+= エミュレーターのセーブフォルダー：Mesenは<ROM名>.savをSaves\\に、FCEUXはsav\\に、RetroArchはsaves\\に保存します
+
+Thefts
+= どろぼうの回数
+
+Time Attack enabled
+= タイムアタック解放
+
+Total draws
+= 引き分け数
+
+Total losses
+= 負け数
+
+Total wins
+= 勝ち数
+
+Toy Kingdom
+= トイキングダム
+
+Twinkle Snow
+= トゥインクルスノー
+
+Unlocked levels
+= 開いたステージ
+
+VS records
+= 対戦記録
+
+Value of fish caught
+= 釣った魚の価値
+
+Vyse
+= ヴァイス
+
+Wario's Homerun Derby
+= ワリオのホームラン競争
+
+Wario's Roulette
+= ワリオのルーレット
+
+Assist trophies
+= アシストフィギュア
+
+Boards
+= ボードマップ
+
+Coaster coins
+= コースターのコイン
+
+Coaster lives
+= コースターの残機
+
+Coin matches
+= コイン制の対戦
+
+DK
+= ドンキー
+
+Fighters in versus matches
+= 対戦に参加したファイター数
+
+Game screen: coins, wins on every board, Bowser Land, every mini-game and the Mini-Game Coaster
+= ゲーム画面：コイン、各ボードの勝利数、クッパランド、すべてのミニゲーム、ミニゲームコースター
+
+Game screen: gold, the squad, every character's stats, items and spells for all three slots
+= ゲーム画面：3つのスロットのゴールド、出撃メンバー、各キャラクターの能力値・アイテム・魔法
+
+Game screen: hidden fighters and stages, 544 trophies, 699 stickers, songs, the challenge walls, coins and records
+= ゲーム画面：隠しファイターとステージ、フィギュア544種、シール699種、曲、クリアゲッター、コイン、戦績
+
+Game screen: stars, coins, boards, shop items, every mini-game and Mini-Game Island
+= ゲーム画面：スター、コイン、ボードマップ、ショップの商品、すべてのミニゲーム、ミニゲームアイランド
+
+Golden Hammers
+= ゴールデンハンマー
+
+Island coins
+= アイランドのコイン
+
+Island lives
+= アイランドの残機
+
+Masterpieces
+= 名作トライアル
+
+Matches reset
+= リセットした対戦
+
+Matches watched
+= 観戦した対戦
+
+Mini-Game Coaster
+= ミニゲームコースター
+
+Mini-Game Island
+= ミニゲームアイランド
+
+Mini-games
+= ミニゲーム
+
+Modes
+= モード
+
+Movies
+= ムービー
+
+Other matches
+= その他の対戦
+
+Peach
+= ピーチ
+
+Self-destructs
+= 自滅
+
+Shop items
+= ショップの商品
+
+Stage parts
+= ステージパーツ
+
+Stars won
+= 獲得したスター
+
+Stock matches
+= ストック制の対戦
+
+The autosv0.bin file of a Wii save, as copied off the console or out of an emulator.
+= Wiiのセーブデータの autosv0.bin ファイル（本体またはエミュレーターからコピーしたもの）。
+
+The battery save of the Genesis game. The squad holds up to twelve characters.
+= メガドライブ版のバッテリーセーブ。出撃メンバーは12人までです。
+
+The squad has room for twelve. Send someone to the reserve first.
+= 出撃メンバーは12人までです。先に誰かを控えに回してください。
+
+Time matches
+= タイム制の対戦
+
+Times turned on
+= 起動回数
+
+Wario
+= ワリオ
+
+Yoshi
+= ヨッシー
+
+Slot 1: items and magic
+= スロット1：アイテムと魔法
+
+Slot 2: items and magic
+= スロット2：アイテムと魔法
+
+Slot 3: items and magic
+= スロット3：アイテムと魔法
+
+The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= エミュレーターのセーブフォルダー：BlastEmはゲームごとのフォルダー、Kega FusionはROMと同じ場所またはバッテリーRAM用のフォルダー、RetroArchは saves\\ に保存します
+
+This amount has to be a multiple of 10.
+= この値は10の倍数にしてください。
+
+Game screen: how many of each of the 228 cards you own, the Master Medals and the Challenge Machine
+= ゲーム画面：228種類のカードの所持枚数、マスターメダル、チャレンジマシーン
+
+The save of the Game Boy Color game. Choose Continue from Diary to load the changes.
+= ゲームボーイカラー版のセーブデータ。変更を読み込むには、メニューで「ダイアリーからはじめる」（Continue from Diary）を選んでください。
+
+Bosses and T.T.
+= ボスとT.T.
+
+Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
+= ゲーム画面：3つのスロットのレース、銀コイン、ボス、トロフィー、鍵と、ドラムスティック、T.T.、アドベンチャー2

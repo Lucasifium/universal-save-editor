@@ -1,20 +1,43 @@
 //! Final Fantasy VII (1998 PC / 2013 Steam re-release) `save00.ff7` … `save09.ff7`: a
 //! 9-byte header and 15 save slots of 0x10F4 bytes, each starting with a CRC-16 of the
-//! rest. Layout as documented on the Qhimm wiki ("FF7/Savemap").
+//! rest. A PlayStation save is one memory card block with the same slot behind its header.
+//! Layout as documented on the Qhimm wiki ("FF7/Savemap"); limit break and chocobo names after
+//! RyudoSynbios/game-tools-collection (MIT; see THIRD_PARTY_NOTICES.md).
 
 use super::ff7_tables::{ITEMS, MATERIA};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Choices, Kind};
+use super::ps1;
 use crate::tree::TreeDoc;
+use std::sync::Arc;
 
 pub(crate) const HEADER: usize = 9;
 pub(crate) const SLOT: usize = 0x10F4;
 pub(crate) const SLOTS: usize = 15;
+/// Where the slot starts in a PlayStation block.
+const PS_SLOT: usize = 0x200;
 const RECORD: usize = 0x84;
+/// Up to six stabled chocobos of 16 bytes, the last two kept apart from the others.
+const CHOCOBOS: [usize; 6] = [0xDC4, 0xDD4, 0xDE4, 0xDF4, 0x1084, 0x1094];
+/// The Masamune can't be given: only Sephiroth holds it.
+const MASAMUNE: u16 = 255;
 /// 320 inventory entries of 16 bits: the item id in the low 9, the count in the high 7.
 const INVENTORY: usize = 0x4FC;
 /// 200 materia of four bytes: the id, then 24 bits of AP (all ones: mastered).
 const MATERIA_AT: usize = 0x77C;
 const ROSTER: [&str; 11] = ["Cloud", "Barret", "Tifa", "Aerith", "Red XIII", "Yuffie", "Cait Sith", "Vincent", "Cid", "Young Cloud", "Sephiroth"];
+
+/// Limit breaks of the nine characters by level; each level has three bits, two at most used.
+const LIMITS: [[&[&str]; 4]; 9] = [
+    [&["Braver", "Cross-slash"], &["Blade Beam", "Climhazzard"], &["Meteorain", "Finishing Touch"], &["Omnislash"]],
+    [&["Big Shot", "Grenade Bomb"], &["Mindblow", "Hammerblow"], &["Satellite Beam", "Ungarmax"], &["Catastrophe"]],
+    [&["Beat Rush", "Somersault"], &["Waterkick", "Meteodrive"], &["Dolphin Blow", "Meteor Strike"], &["Final Heaven"]],
+    [&["Healing Wind", "Seal Evil"], &["Breath of the Earth", "Fury Brand"], &["Planet Protector", "Pulse of Life"], &["Great Gospel"]],
+    [&["Sled Fang", "Howling Moon"], &["Blood Fang", "Stardust Ray"], &["Lunatic High", "Earth Rave"], &["Cosmo Memory"]],
+    [&["Greased Lightning", "Clear Tranquil"], &["Landscaper", "Bloodfest"], &["Gauntlet", "Doom of the Living"], &["All Creation"]],
+    [&["Dice"], &["Slots"], &[], &[]],
+    [&["Galian Beast"], &["Death Gigas"], &["Hellmasker"], &["Chaos"]],
+    [&["Boost Jump", "Dragon"], &["Hyper Jump", "Dynamite"], &["Dragon Dive", "Big Brawl"], &["Highwind"]],
+];
 
 /// Empty places of the stored-materia list that are offered for adding materia.
 const FREE_PLACES: usize = 8;
@@ -70,17 +93,20 @@ fn crc(b: &[u8]) -> u16 {
     (r ^ 0xFFFF) as u16
 }
 
+/// Where each slot in use starts.
+fn slots(d: &[u8]) -> Vec<usize> {
+    let used = |s: &usize| d.get(s + 4..s + SLOT).is_some_and(|x| x.iter().any(|&b| b != 0));
+    if ps1::is_save(d, 1) { vec![PS_SLOT] } else { (0..SLOTS).map(|i| HEADER + i * SLOT).filter(used).collect() }
+}
+
+fn good(d: &[u8], s: usize) -> bool {
+    u16::from_le_bytes([d[s], d[s + 1]]) == crc(&d[s + 4..s + SLOT])
+}
+
+/// An empty slot stays all zero, checksum included.
 fn fix_checksums(d: &mut Vec<u8>) {
-    for i in 0..SLOTS {
-        let s = HEADER + i * SLOT;
-        if d.len() < s + SLOT {
-            break;
-        }
-        // An empty slot stays all zero, checksum included.
-        if d[s + 4..s + SLOT].iter().all(|&b| b == 0) {
-            continue;
-        }
-        let c = crc(&d[s + 4..s + 4 + 0x10F0]);
+    for s in slots(d) {
+        let c = crc(&d[s + 4..s + SLOT]);
         d[s..s + 2].copy_from_slice(&c.to_le_bytes());
     }
 }
@@ -91,42 +117,53 @@ pub(crate) fn text(b: &[u8]) -> String {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    if d.len() != HEADER + SLOTS * SLOT {
-        return false;
-    }
     // At least one slot in use, and every used slot's checksum right.
-    let mut used = 0;
-    for i in 0..SLOTS {
-        let s = HEADER + i * SLOT;
-        let sl = &d[s..s + SLOT];
-        if sl[4..].iter().all(|&b| b == 0) {
+    let used = if d.len() == HEADER + SLOTS * SLOT { slots(d) } else { vec![] };
+    !used.is_empty() && used.iter().all(|&s| good(d, s))
+}
+
+pub fn looks_ps(d: &[u8]) -> bool {
+    ps1::is_save(d, 1) && ps1::title(d).starts_with("FF7") && good(d, PS_SLOT)
+}
+
+/// Puts items the slot had none of into free places.
+fn change_lists(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
+    for (tag, count) in chosen {
+        if let Some(at) = tag.strip_prefix("materia:") {
+            let at: usize = at.parse().map_err(|_| "not materia")?;
+            let kind = materia_options().into_iter().find(|(name, _)| name == count).ok_or("not materia")?;
+            d[at] = kind.1 as u8;
             continue;
         }
-        if u16::from_le_bytes([sl[0], sl[1]]) != crc(&sl[4..4 + 0x10F0]) {
-            return false;
+        let (slot, id) = tag.split_once(':').and_then(|(s, i)| Some((s.parse::<usize>().ok()?, i.parse::<u16>().ok()?))).ok_or("not an item")?;
+        let count: u16 = count.parse().map_err(|_| "this must be a whole number")?;
+        if count == 0 {
+            continue;
         }
-        used += 1;
+        let free = (0..320).map(|k| slot + INVENTORY + 2 * k).find(|&at| d[at] == 0xFF && d[at + 1] == 0xFF).ok_or("The bag is full.")?;
+        d[free..free + 2].copy_from_slice(&(id | count.min(99) << 9).to_le_bytes());
     }
-    used > 0
+    fix_checksums(d);
+    Ok(())
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    if !looks(d) {
+    let card = looks_ps(d);
+    if !card && !looks(d) {
         return Err("not a Final Fantasy VII save".into());
     }
     let mut b = Builder::new(d);
-    for i in 0..SLOTS {
-        let s = HEADER + i * SLOT;
-        if d[s + 4..s + SLOT].iter().all(|&x| x == 0) {
-            continue;
-        }
-        let slot = format!("Slot {}", i + 1);
+    for s in slots(d) {
+        let slot = format!("Slot {}", if card { 1 } else { (s - HEADER) / SLOT + 1 });
         let sl = slot.as_str();
-        b.info(&[sl, "Location"], text(&d[s + 0x28..s + 0x48]));
+        // The Japanese game has an alphabet of its own, so its names are told by their number.
+        let latin = (0..9).any(|c| (0..9).contains(&d[s + 0x54 + c * RECORD]) && ROSTER.contains(&text(&d[s + 0x64 + c * RECORD..s + 0x70 + c * RECORD]).as_str()));
+        b.info(&[sl, "Location"], if latin || !card { text(&d[s + 0x28..s + 0x48]) } else { String::new() });
         b.ranged(&[sl, "Gil"], s + 0xB7C, Kind::U32, 0, 99_999_999);
         b.mirror(&[sl, "Gil"], s + 0x20);
         b.ranged(&[sl, "Play time (seconds)"], s + 0xB80, Kind::U32, 0, 359_999);
         b.mirror(&[sl, "Play time (seconds)"], s + 0x24);
+        b.ranged(&[sl, "GP"], s + 0xCEE, Kind::U16, 0, 10_000);
         let mut seen = std::collections::HashMap::new();
         // A name met again in the same list gets its number: "Fire (2)".
         let mut label = |list: u8, name: &str| {
@@ -134,6 +171,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             *n += 1;
             if *n > 1 { format!("{name} ({n})") } else { name.to_string() }
         };
+        let mut held = std::collections::HashSet::new();
         for k in 0..320 {
             let at = s + INVENTORY + 2 * k;
             let raw = u16::from_le_bytes([d[at], d[at + 1]]);
@@ -142,9 +180,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             if count == 0 || count > 99 {
                 continue;
             }
+            held.insert(id);
             b.bits(&[sl, "Items", &label(0, ITEMS[i].1)], at, Kind::U16, 9, 7, 0, 1, 99);
         }
-        let types = materia_options();
+        for (id, name) in ITEMS.iter().filter(|(id, _)| *id != MASAMUNE && !held.contains(id)) {
+            b.count(&[sl, "Items", &label(0, name)], 0, 0, 99, format!("{s}:{id}"));
+        }
+        let types = Choices::new(&materia_options());
         let mut empty = 0;
         for k in 0..200 {
             let at = s + MATERIA_AT + 4 * k;
@@ -157,7 +199,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 }
             }
             let row = format!("{:03}", k + 1);
-            if b.pick(&[sl, "Materia", &row, "Type"], at, Kind::U8, &types).is_none() {
+            if !materia(&mut b, &[sl, "Materia", &row, "Type"], at, &types) {
                 continue;
             }
             b.bits(&[sl, "Materia", &row, "AP"], at, Kind::U32, 8, 24, 0, 0, 0xFF_FFFF);
@@ -166,7 +208,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let r = s + 0x54 + c * RECORD;
             let id = d[r] as usize;
             let mut name = text(&d[r + 0x10..r + 0x1C]);
-            if name.is_empty() {
+            if name.is_empty() || card && !latin {
                 name = ROSTER.get(id).copied().unwrap_or("Character").to_string();
             }
             let role = ROSTER.get(id).copied().unwrap_or("?");
@@ -203,6 +245,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             f!("Max HP", 0x38, Kind::U16, 1, 9999);
             f!("Max MP", 0x3A, Kind::U16, 0, 999);
             f!("Experience", 0x3C, Kind::U32, 0, 99_999_999);
+            let limits = LIMITS.get(id).into_iter().flatten().enumerate();
+            for (n, limit) in limits.flat_map(|(level, l)| l.iter().enumerate().map(move |(i, n)| (3 * level + i, n))) {
+                b.tick(&[sl, "Party", who.as_str(), "Limit breaks", limit], r + 0x22, Kind::U16, n as u32);
+            }
             let q = |k: &str| [sl, "Party", who.as_str(), k].map(|x| x.to_string());
             let (lo, hi) = weapon_range(id as u8);
             let mut weapons = equipment(lo..=hi, 128, false);
@@ -222,15 +268,41 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                     let at = r + base + 4 * n;
                     let row = format!("Slot {}", n + 1);
                     let path = [sl, "Party", who.as_str(), list, row.as_str(), "Type"];
-                    if d[at] != 0xFF && b.pick(&path, at, Kind::U8, &types).is_some() {
+                    if d[at] != 0xFF && materia(&mut b, &path, at, &types) {
                         b.bits(&[sl, "Party", who.as_str(), list, row.as_str(), "AP"], at, Kind::U32, 8, 24, 0, 0, 0xFF_FFFF);
                     }
                 }
             }
         }
+        for (i, at) in CHOCOBOS.iter().enumerate().filter(|(i, _)| d[s + 0xCFF] >> i & 1 == 1) {
+            chocobo(&mut b, &[sl, "Chocobos", &format!("Stable {}", i + 1)], s + at, s + 0xE3E + i, s + 0xEE8 + 2 * i);
+        }
     }
-    Ok(b.finish("Final Fantasy VII save", Checksum::Custom(fix_checksums))
+    Ok(b.finish_with("Final Fantasy VII save", Checksum::Custom(fix_checksums), Some(change_lists))
         .with_note(crate::i18n::tx("Each slot's checksum is updated when you save. Max HP/MP are recalculated by the game from level and equipment when needed.")))
+}
+
+/// What sits in one materia place. The `Post` step writes it, as places come and go on the
+/// screen when they are emptied or filled.
+fn materia(b: &mut Builder, path: &[&str], at: usize, types: &Choices) -> bool {
+    let now = materia_options().into_iter().find(|(_, id)| *id == u64::from(b.d[at]));
+    if let Some((name, _)) = &now {
+        b.option_from(path, types, name, format!("materia:{at}"));
+    }
+    now.is_some()
+}
+
+fn chocobo(b: &mut Builder, path: &[&str; 3], at: usize, rating: usize, stamina: usize) {
+    let list = |names: &[&str], from: u64| names.iter().zip(from..).map(|(n, v)| (n.to_string(), v)).collect::<Vec<_>>();
+    let to = |k: &'static str| [path[0], path[1], path[2], k];
+    b.pick(&to("Color"), at + 15, Kind::U8, &list(&["Yellow", "Green", "Blue", "Black", "Gold"], 0));
+    b.pick(&to("Gender"), at + 14, Kind::U8, &list(&["Male", "Female"], 0));
+    b.pick(&to("Rating"), rating, Kind::U8, &list(&["Wonderful", "Great", "Good", "So-so", "Pretty average", "Not bad", "Not very good", "Not recommended"], 1));
+    for (k, at) in [("Speed", at + 4), ("Max speed", at + 6), ("Sprint speed", at), ("Max sprint speed", at + 2), ("Stamina", stamina)] {
+        b.ranged(&to(k), at, Kind::U16, 0, 9999);
+    }
+    b.ranged(&to("Intelligence"), at + 10, Kind::U8, 0, 100);
+    b.ranged(&to("Races won"), at + 13, Kind::U8, 0, 255);
 }
 
 #[cfg(test)]
@@ -255,7 +327,8 @@ mod tests {
         d[s + MATERIA_AT..s + MATERIA_AT + 4].copy_from_slice(&[0x31, 100, 0, 0]);
         fix_checksums(&mut d);
         let mut doc = parse(&d).unwrap();
-        assert_eq!(doc.view.pointer("/Slot 1/Items").unwrap().as_object().unwrap().len(), 2);
+        assert_eq!(doc.view.pointer("/Slot 1/Items/Hi-Potion").unwrap(), 2);
+        assert!(doc.view.pointer("/Slot 1/Items/Masamune").is_none());
         assert_eq!(doc.view.pointer("/Slot 1/Materia/001/Type").unwrap(), "Fire");
         assert_eq!(doc.view.pointer("/Slot 1/Materia/001/AP").unwrap(), 100);
         assert!(doc.set("/Slot 1/Items/Hi-Potion", serde_json::Value::from(100)).is_err());
@@ -267,6 +340,60 @@ mod tests {
         assert_eq!(out[s + MATERIA_AT..s + MATERIA_AT + 4], [0x31, 0xB8, 0x88, 0]);
         assert_eq!(out[s + INVENTORY..s + INVENTORY + 4], d[s + INVENTORY..s + INVENTORY + 4]);
         assert!(out[HEADER + SLOT..].iter().all(|&b| b == 0), "empty slots stay untouched");
+    }
+
+    #[test]
+    fn a_playstation_save_takes_new_items_and_limit_breaks() {
+        let mut d = vec![0u8; 0x2000];
+        d[..2].copy_from_slice(b"SC");
+        d[4..10].copy_from_slice(&[0x82, 0x65, 0x82, 0x65, 0x82, 0x56]);
+        let s = PS_SLOT;
+        d[s + INVENTORY..s + INVENTORY + 640].fill(0xFF);
+        d[s + INVENTORY..s + INVENTORY + 2].copy_from_slice(&(5u16 << 9).to_le_bytes());
+        (0..9).for_each(|c| d[s + 0x54 + c * RECORD] = c as u8);
+        d[s + 0x54 + 0x22] = 1;
+        d[s + 0xCFF] = 1;
+        fix_checksums(&mut d);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Slot 1/Items/Ribbon", 3.into()).unwrap();
+        doc.set("/Slot 1/Party/Cloud/Limit breaks/Omnislash", true.into()).unwrap();
+        doc.set("/Slot 1/Chocobos/Stable 1/Color", "Gold".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(looks_ps(&out));
+        assert_eq!(out[s + INVENTORY + 2..s + INVENTORY + 4], (306u16 | 3 << 9).to_le_bytes());
+        assert_eq!((out[s + 0x54 + 0x22], out[s + 0x54 + 0x23], out[s + 0xDD3]), (1, 2, 4));
+        assert_eq!(out[..s], d[..s]);
+    }
+
+    #[test]
+    fn materia_can_be_put_in_and_taken_out() {
+        let mut d = vec![0u8; HEADER + SLOTS * SLOT];
+        let s = HEADER;
+        d[s + INVENTORY..s + INVENTORY + 640].fill(0xFF);
+        d[s + MATERIA_AT..s + MATERIA_AT + 800].fill(0xFF);
+        (0..9).for_each(|c| {
+            let r = s + 0x54 + c * RECORD;
+            d[r] = c as u8;
+            d[r + 0x10] = 0xFF;
+            d[r + 0x40..r + 0x80].fill(0xFF);
+        });
+        d[s + 0x54 + 0x40..s + 0x54 + 0x44].copy_from_slice(&[0x31, 100, 0, 0]);
+        d[s + MATERIA_AT..s + MATERIA_AT + 4].copy_from_slice(&[0x31, 100, 0, 0]);
+        fix_checksums(&mut d);
+        for (path, to, at, byte) in [
+            ("/Slot 1/Materia/002/Type", "Fire", MATERIA_AT + 4, 0x31),
+            ("/Slot 1/Materia/001/Type", "Empty", MATERIA_AT, 0xFF),
+            ("/Slot 1/Party/Cloud/Weapon materia/Slot 1/Type", "Empty", 0x94, 0xFF),
+        ] {
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            doc.set(path, to.into()).unwrap();
+            let out = doc.to_bytes().unwrap();
+            assert!(looks(&out));
+            assert_eq!(out[s + at], byte, "{path}");
+            assert!(doc.reshaped() && doc.agrees_with(&parse(&out).unwrap()), "{path}");
+        }
     }
 
     #[test]

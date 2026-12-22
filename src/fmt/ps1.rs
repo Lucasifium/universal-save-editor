@@ -76,7 +76,25 @@ mod samples {
                         continue;
                     }
                     assert_eq!(doc.to_bytes().unwrap(), d, "{:?} {}", e.path(), s.name);
-                    println!("{:?} {}: {} ok", e.file_name(), s.name, doc.kind_name);
+                    let mut doc = doc;
+                    let fields: Vec<String> = doc.editable.iter().map(|(p, _)| p.to_string()).collect();
+                    let mut set = 0;
+                    for p in &fields {
+                        let new = match doc.view.pointer(p).unwrap().clone() {
+                            serde_json::Value::Bool(v) => (!v).into(),
+                            serde_json::Value::Number(v) if v.is_i64() => serde_json::Value::from(v.as_i64().unwrap() + 1),
+                            _ => continue,
+                        };
+                        set += usize::from(doc.set(p, new).is_ok());
+                    }
+                    if let Ok(out) = doc.to_bytes() {
+                        let again = crate::fmt::parse_binary(&out).unwrap();
+                        assert!(doc.view == again.view || doc.reshaped() && doc.agrees_with(&again), "{} {}", s.name, doc.kind_name);
+                        if let Ok(to) = std::env::var("SAVE_OUT") {
+                            std::fs::write(std::path::Path::new(&to).join(format!("{n}-{}", doc.kind_name)), out).unwrap();
+                        }
+                    }
+                    println!("{:?} {}: {} ok, {set} of {} edited", e.file_name(), s.name, doc.kind_name, fields.len());
                     n += 1;
                 }
             }
@@ -101,9 +119,11 @@ mod ps2samples {
             let Ok(d) = std::fs::read(&p) else { continue };
             if let Some((kind, files)) = crate::fmt::pssave::open(&d, &ext) {
                 let big = files.iter().max_by_key(|f| f.data.len()).unwrap();
-                if let Some(doc) = crate::fmt::parse_binary(&big.data) {
-                    assert_eq!(doc.to_bytes().unwrap(), big.data, "{p:?}");
-                    println!("{:?}: {} round-trips", p.file_name().unwrap(), doc.kind_name);
+                for f in &files {
+                    if let Some(doc) = crate::fmt::parse_binary(&f.data) {
+                        assert_eq!(doc.to_bytes().unwrap(), f.data, "{p:?}");
+                        println!("{:?}: {} round-trips", p.file_name().unwrap(), doc.kind_name);
+                    }
                 }
                 println!("{:?} {:?}: {:?} biggest {} {} bytes, head {:02x?}", p.file_name().unwrap(), kind, files.iter().map(|f| (f.name.clone(), f.data.len())).collect::<Vec<_>>(), big.name, big.data.len(), &big.data[..16]);
             }
