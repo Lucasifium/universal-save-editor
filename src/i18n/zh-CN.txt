@@ -29360,9 +29360,6 @@ Game screen: money (in copper), the crafting room, tavern floor and cellar upgra
 e.g. grape
 = 例如 grape
 
-Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
-= 只列出已经携带的道具，每种最多 99 个。贵重品和知识保持不变。
-
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves
 = 游戏界面：金钱（叶）、八名旅人的等级、EXP、JP 和当前 HP/SP、装备、辅助技能、已学会的职业技能，以及按名称的物品数量，直接修改。
 
@@ -30960,14 +30957,8 @@ e.g. ribbon
 e.g. First Steps
 = 例如 First Steps
 
-Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
-= 文件中每个已保存游戏的 Gil、道具、队伍记录以及各角色的等级、经验、HP/MP 和基础属性。读取画面有自己的摘要，会在你下次于游戏中保存时更新。
-
 e.g. potion
 = 例如 potion
-
-Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
-= 只列出已经携带的道具，每种最多 99 个。重要物品和卡片保持不变。
 
 Frogs caught
 = 捕获的青蛙
@@ -41021,6 +41012,15 @@ Magic and abilities
 
 Learn all magic
 = 学会全部魔法
+
+Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= 文件中每个已保存游戏的 Gil、道具、队伍记录以及各角色的等级、经验、HP/MP、基础属性和能力。读取画面有自己的摘要，会在你下次于游戏中保存时更新。
+
+Up to 99 of each, including ones you don't have yet. Key items and cards are left alone.
+= 每种最多 99 个，包括还没有的道具。重要物品和卡片保持不变。
+
+Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
+= 每种最多 99 个。贵重品、知识以及支线故事可能需要的物品无法添加。
 
 AP earned toward each ability. It is learned once the number is full.
 = 每个能力已累积的 AP。数值满了就算学会。

@@ -29356,9 +29356,6 @@ Game screen: money (in copper), the crafting room, tavern floor and cellar upgra
 e.g. grape
 = es. grape
 
-Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
-= Sono elencati solo gli oggetti che hai già con te, fino a 99 ciascuno. Preziosi e conoscenze restano invariati.
-
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves
 = Schermata del gioco: denaro (foglie), livello, EXP, JP e PS/PA attuali degli otto viaggiatori, equipaggiamento, abilità di supporto, abilità del mestiere imparate e quantità di oggetti per nome, modificati sul posto.
 
@@ -30962,14 +30959,8 @@ e.g. ribbon
 e.g. First Steps
 = es. First Steps
 
-Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
-= Gil, oggetti, record del gruppo e livello, esperienza, HP/MP e statistiche base di ogni personaggio, per ogni partita salvata nel file. La schermata di caricamento tiene un proprio riepilogo, che si aggiorna al prossimo salvataggio nel gioco.
-
 e.g. potion
 = es. potion
-
-Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
-= Sono elencati solo gli oggetti che hai già con te, fino a 99 ciascuno. Oggetti chiave e carte restano invariati.
 
 Frogs caught
 = Rane catturate
@@ -41030,6 +41021,15 @@ Magic and abilities
 
 Learn all magic
 = Impara tutte le magie
+
+Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= Gil, oggetti, record del gruppo e livello, esperienza, HP/MP, statistiche base e abilità di ogni personaggio, per ogni partita salvata nel file. La schermata di caricamento tiene un proprio riepilogo, che si aggiorna al prossimo salvataggio nel gioco.
+
+Up to 99 of each, including ones you don't have yet. Key items and cards are left alone.
+= Fino a 99 ciascuno, compresi quelli che non hai ancora. Oggetti chiave e carte restano invariati.
+
+Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
+= Fino a 99 ciascuno. Non si possono aggiungere preziosi, conoscenze e oggetti che una storia secondaria potrebbe richiedere.
 
 AP earned toward each ability. It is learned once the number is full.
 = PA accumulati per ogni abilità. Si impara quando il numero è completo.
