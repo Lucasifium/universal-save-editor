@@ -30,6 +30,7 @@ pub const GAMES: &[(&str, &str)] = &[
     ("ssbb", BRAWL),
     ("mp1", PARTY1),
     ("mp2", PARTY2),
+    ("ptcg", PTCG),
 ];
 pub const LINKS_AWAKENING: &str = "The Legend of Zelda: Link's Awakening save";
 pub const DKC: &str = "Donkey Kong Country save";
@@ -48,6 +49,7 @@ pub const WARIO1: &str = "Wario Land: Super Mario Land 3 save";
 pub const BRAWL: &str = "Super Smash Bros. Brawl save";
 pub const PARTY1: &str = "Mario Party save";
 pub const PARTY2: &str = "Mario Party 2 save";
+pub const PTCG: &str = "Pokémon Trading Card Game save";
 
 struct Row {
     group: &'static str,
@@ -199,6 +201,7 @@ fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
         "soa" => one((has(d, 0, b"GEA") && has(d, 4, b"8P") && d.len() == 0x6040).then_some(0)),
         "re0" => one([(b"GBZP08", 0), (b"GBZE08", 4), (b"GBZJ08", 0x204)].into_iter().find(|r| has(d, 0, r.0) && d.len() == 0x12040).map(|r| 0usize.wrapping_sub(r.1))),
         "ssbb" => one((d.len() == 0xC680 && has(d, 4, &[0, 0, 0xC6, 0x60]) && has(d, 0xC67C, &super::borderlands::crc32(&d[..0xC67C]).to_be_bytes())).then_some(0)),
+        "ptcg" => one((d.len() == 0x8000 && has(d, 0, &[4, 0x21, 5]) && has(d, 0x5800, &[8, 0, 0xB3, 0]) && u16_at(d, 0x5804) == byte_sum(d, 0x5808, 0x58BB)).then_some(0)),
         "mp1" | "mp2" => {
             let version = if key == "mp1" { 0x12 } else { 5 };
             // Alone (512 or 2048 bytes), or at the start of an emulator's file for all of a cartridge's memory.
@@ -355,6 +358,16 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
                 d[t] = d[t] & 0x7F | u8::from(owned) << 7;
             }
             seal(d, "ssbb", &[0]);
+        }),
+        "ptcg" => Checksum::Touched(|d, at| {
+            // The highest bit is for a card that was never owned; the others make the album's count.
+            for &t in at.iter().filter(|t| (0x4101..0x41E5).contains(*t)) {
+                let never = d[t] == 0x80;
+                flag(d, t, 7, never);
+            }
+            d[0x58FE] = d[0x4101..0x41E5].iter().filter(|n| **n < 0x80).count() as u8;
+            d[0x5808] = d[0x587B].count_ones() as u8;
+            seal(d, "ptcg", &[0]);
         }),
         "mp1" => Checksum::Touched(|d, at| {
             for board in (0..8).filter(|b| at.contains(&(0x28 + b * 4))) {
@@ -538,6 +551,10 @@ fn seal(d: &mut [u8], key: &str, bases: &[usize]) {
                 let sum = super::borderlands::crc32(&d[..0xC67C]);
                 put(d, 0xC67C, &sum.to_be_bytes());
             }
+            "ptcg" => {
+                let sum = byte_sum(d, 0x5808, 0x58BB).to_le_bytes();
+                put(d, 0x5804, &sum);
+            }
             "mp1" | "mp2" => {
                 let sum = byte_sum(d, 8, 0x1F8).to_be_bytes();
                 put(d, 0x1F8, &sum);
@@ -631,6 +648,13 @@ mod tests {
                 put(&mut d, 4, &[0, 0, 0xC6, 0x60]);
                 let sum = crate::fmt::borderlands::crc32(&d[..0xC67C]);
                 put(&mut d, 0xC67C, &sum.to_be_bytes());
+            }
+            "ptcg" => {
+                d.resize(0x8000, 0x80);
+                d[0x2000..0x5808].fill(0x80);
+                put(&mut d, 0, &[4, 0x21, 5]);
+                d[0x5808..0x58BB].fill(0);
+                put(&mut d, 0x5800, &[8, 0, 0xB3, 0, 0, 0]);
             }
             "mp1" | "mp2" => {
                 d.resize(0x800, 0);

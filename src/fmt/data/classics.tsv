@@ -31,6 +31,7 @@
 =ssbb.challenge	0:Hidden	1:Shown	2:Cleared
 =mp1.boardStatus	1:Unlocked
 =mp2.booleanUnlocked	1:Unlocked
+=ptcg.booleanUnlocked	1:Unlocked
 ll	Status	Deaths	45c	385	c16	0	999	
 ll	Status	Thefts	473	385	u8	0	255	
 ll	Status	Hearts	460	385	u8	1	14	
@@ -3846,3 +3847,240 @@ mp2	Mini-Game Coaster	World 8-3	1ce	0	b7	0	0
 mp2	Mini-Game Coaster	World 8-4	1cf	0	b0	0	0	
 mp2	Mini-Game Coaster	World 8-5	1cf	0	b1	0	0	
 mp2	Mini-Game Coaster	World 8-6	1cf	0	b2	0	0	
+ptcg	Medals	Grass Medal	587b	0	b7	0	0	
+ptcg	Medals	Science Medal	587b	0	b6	0	0	
+ptcg	Medals	Fire Medal	587b	0	b5	0	0	
+ptcg	Medals	Water Medal	587b	0	b4	0	0	
+ptcg	Medals	Lightning Medal	587b	0	b3	0	0	
+ptcg	Medals	Psychic Medal	587b	0	b2	0	0	
+ptcg	Medals	Rock Medal	587b	0	b1	0	0	
+ptcg	Medals	Fighting Medal	587b	0	b0	0	0	
+ptcg	Unlocks	Challenge Machine	5881	0	b1	0	0	ptcg.booleanUnlocked
+ptcg	Cards	Grass: Bulbasaur Lv13	4108	0	n0.7	0	99	
+ptcg	Cards	Grass: Ivysaur Lv20	4109	0	n0.7	0	99	
+ptcg	Cards	Grass: Venusaur Lv64	410a	0	n0.7	0	99	
+ptcg	Cards	Grass: Venusaur Lv67	410b	0	n0.7	0	99	
+ptcg	Cards	Grass: Caterpie Lv13	410c	0	n0.7	0	99	
+ptcg	Cards	Grass: Metapod Lv21	410d	0	n0.7	0	99	
+ptcg	Cards	Grass: Butterfree Lv28	410e	0	n0.7	0	99	
+ptcg	Cards	Grass: Weedle Lv12	410f	0	n0.7	0	99	
+ptcg	Cards	Grass: Kakuna Lv23	4110	0	n0.7	0	99	
+ptcg	Cards	Grass: Beedrill Lv32	4111	0	n0.7	0	99	
+ptcg	Cards	Grass: Ekans Lv10	4112	0	n0.7	0	99	
+ptcg	Cards	Grass: Arbok Lv27	4113	0	n0.7	0	99	
+ptcg	Cards	Grass: Nidoran♀ Lv13	4114	0	n0.7	0	99	
+ptcg	Cards	Grass: Nidorina Lv24	4115	0	n0.7	0	99	
+ptcg	Cards	Grass: Nidoqueen Lv43	4116	0	n0.7	0	99	
+ptcg	Cards	Grass: Nidoran♂ Lv20	4117	0	n0.7	0	99	
+ptcg	Cards	Grass: Nidorino Lv25	4118	0	n0.7	0	99	
+ptcg	Cards	Grass: Nidoking Lv48	4119	0	n0.7	0	99	
+ptcg	Cards	Grass: Zubat Lv10	411a	0	n0.7	0	99	
+ptcg	Cards	Grass: Golbat Lv29	411b	0	n0.7	0	99	
+ptcg	Cards	Grass: Oddish Lv8	411c	0	n0.7	0	99	
+ptcg	Cards	Grass: Gloom Lv22	411d	0	n0.7	0	99	
+ptcg	Cards	Grass: Vileplume Lv35	411e	0	n0.7	0	99	
+ptcg	Cards	Grass: Paras Lv8	411f	0	n0.7	0	99	
+ptcg	Cards	Grass: Parasect Lv28	4120	0	n0.7	0	99	
+ptcg	Cards	Grass: Venonat Lv12	4121	0	n0.7	0	99	
+ptcg	Cards	Grass: Venomoth Lv28	4122	0	n0.7	0	99	
+ptcg	Cards	Grass: Bellsprout Lv11	4123	0	n0.7	0	99	
+ptcg	Cards	Grass: Weepinbell Lv28	4124	0	n0.7	0	99	
+ptcg	Cards	Grass: Victreebel Lv42	4125	0	n0.7	0	99	
+ptcg	Cards	Grass: Grimer Lv17	4126	0	n0.7	0	99	
+ptcg	Cards	Grass: Muk Lv34	4127	0	n0.7	0	99	
+ptcg	Cards	Grass: Exeggcute Lv14	4128	0	n0.7	0	99	
+ptcg	Cards	Grass: Exeggutor Lv35	4129	0	n0.7	0	99	
+ptcg	Cards	Grass: Koffing Lv13	412a	0	n0.7	0	99	
+ptcg	Cards	Grass: Weezing Lv27	412b	0	n0.7	0	99	
+ptcg	Cards	Grass: Tangela Lv8	412c	0	n0.7	0	99	
+ptcg	Cards	Grass: Tangela Lv12	412d	0	n0.7	0	99	
+ptcg	Cards	Grass: Scyther Lv25	412e	0	n0.7	0	99	
+ptcg	Cards	Grass: Pinsir Lv24	412f	0	n0.7	0	99	
+ptcg	Cards	Fire: Charmander Lv10	4130	0	n0.7	0	99	
+ptcg	Cards	Fire: Charmeleon Lv32	4131	0	n0.7	0	99	
+ptcg	Cards	Fire: Charizard Lv76	4132	0	n0.7	0	99	
+ptcg	Cards	Fire: Vulpix Lv11	4133	0	n0.7	0	99	
+ptcg	Cards	Fire: Ninetails Lv32	4134	0	n0.7	0	99	
+ptcg	Cards	Fire: Ninetails Lv35	4135	0	n0.7	0	99	
+ptcg	Cards	Fire: Growlithe Lv18	4136	0	n0.7	0	99	
+ptcg	Cards	Fire: Arcanine Lv34	4137	0	n0.7	0	99	
+ptcg	Cards	Fire: Arcanine Lv45	4138	0	n0.7	0	99	
+ptcg	Cards	Fire: Ponyta Lv10	4139	0	n0.7	0	99	
+ptcg	Cards	Fire: Rapidash Lv33	413a	0	n0.7	0	99	
+ptcg	Cards	Fire: Magmar Lv24	413b	0	n0.7	0	99	
+ptcg	Cards	Fire: Magmar Lv31	413c	0	n0.7	0	99	
+ptcg	Cards	Fire: Flareon Lv22	413d	0	n0.7	0	99	
+ptcg	Cards	Fire: Flareon Lv28	413e	0	n0.7	0	99	
+ptcg	Cards	Fire: Moltres Lv35	413f	0	n0.7	0	99	
+ptcg	Cards	Fire: Moltres Lv37	4140	0	n0.7	0	99	
+ptcg	Cards	Water: Squirtle Lv8	4141	0	n0.7	0	99	
+ptcg	Cards	Water: Wartortle Lv22	4142	0	n0.7	0	99	
+ptcg	Cards	Water: Blastoise Lv52	4143	0	n0.7	0	99	
+ptcg	Cards	Water: Psyduck Lv15	4144	0	n0.7	0	99	
+ptcg	Cards	Water: Golduck Lv27	4145	0	n0.7	0	99	
+ptcg	Cards	Water: Poliwag Lv13	4146	0	n0.7	0	99	
+ptcg	Cards	Water: Poliwhirl Lv28	4147	0	n0.7	0	99	
+ptcg	Cards	Water: Poliwrath Lv48	4148	0	n0.7	0	99	
+ptcg	Cards	Water: Tentacool Lv10	4149	0	n0.7	0	99	
+ptcg	Cards	Water: Tentacruel Lv21	414a	0	n0.7	0	99	
+ptcg	Cards	Water: Seel Lv12	414b	0	n0.7	0	99	
+ptcg	Cards	Water: Dewgong Lv42	414c	0	n0.7	0	99	
+ptcg	Cards	Water: Shellder Lv8	414d	0	n0.7	0	99	
+ptcg	Cards	Water: Cloyster Lv25	414e	0	n0.7	0	99	
+ptcg	Cards	Water: Krabby Lv20	414f	0	n0.7	0	99	
+ptcg	Cards	Water: Kingler Lv27	4150	0	n0.7	0	99	
+ptcg	Cards	Water: Horsea Lv19	4151	0	n0.7	0	99	
+ptcg	Cards	Water: Seadra Lv23	4152	0	n0.7	0	99	
+ptcg	Cards	Water: Goldeen Lv12	4153	0	n0.7	0	99	
+ptcg	Cards	Water: Seaking Lv28	4154	0	n0.7	0	99	
+ptcg	Cards	Water: Staryu Lv15	4155	0	n0.7	0	99	
+ptcg	Cards	Water: Starmie Lv28	4156	0	n0.7	0	99	
+ptcg	Cards	Water: Magikarp Lv8	4157	0	n0.7	0	99	
+ptcg	Cards	Water: Gyarados Lv41	4158	0	n0.7	0	99	
+ptcg	Cards	Water: Lapras Lv31	4159	0	n0.7	0	99	
+ptcg	Cards	Water: Vaporeon Lv29	415a	0	n0.7	0	99	
+ptcg	Cards	Water: Vaporeon Lv42	415b	0	n0.7	0	99	
+ptcg	Cards	Water: Omanyte Lv19	415c	0	n0.7	0	99	
+ptcg	Cards	Water: Omastar Lv32	415d	0	n0.7	0	99	
+ptcg	Cards	Water: Articuno Lv35	415e	0	n0.7	0	99	
+ptcg	Cards	Water: Articuno Lv37	415f	0	n0.7	0	99	
+ptcg	Cards	Lightning: Pikachu Lv12	4160	0	n0.7	0	99	
+ptcg	Cards	Lightning: Pikachu Lv14	4161	0	n0.7	0	99	
+ptcg	Cards	Lightning: Pikachu Lv16 (P04)	4162	0	n0.7	0	99	
+ptcg	Cards	Lightning: Pikachu Lv16 (P05)	4163	0	n0.7	0	99	
+ptcg	Cards	Lightning: Flying Pikachu Lv12	4164	0	n0.7	0	99	
+ptcg	Cards	Lightning: Surfing Pikachu Lv13 (P07)	4165	0	n0.7	0	99	
+ptcg	Cards	Lightning: Surfing Pikachu Lv13 (P08)	4166	0	n0.7	0	99	
+ptcg	Cards	Lightning: Raichu Lv40	4167	0	n0.7	0	99	
+ptcg	Cards	Lightning: Raichu Lv45	4168	0	n0.7	0	99	
+ptcg	Cards	Lightning: Magnemite Lv13	4169	0	n0.7	0	99	
+ptcg	Cards	Lightning: Magnemite Lv15	416a	0	n0.7	0	99	
+ptcg	Cards	Lightning: Magneton Lv28	416b	0	n0.7	0	99	
+ptcg	Cards	Lightning: Magneton Lv35	416c	0	n0.7	0	99	
+ptcg	Cards	Lightning: Voltorb Lv10	416d	0	n0.7	0	99	
+ptcg	Cards	Lightning: Electrode Lv35	416e	0	n0.7	0	99	
+ptcg	Cards	Lightning: Electrode Lv42	416f	0	n0.7	0	99	
+ptcg	Cards	Lightning: Electabuzz Lv20	4170	0	n0.7	0	99	
+ptcg	Cards	Lightning: Electabuzz Lv35	4171	0	n0.7	0	99	
+ptcg	Cards	Lightning: Jolteon Lv24	4172	0	n0.7	0	99	
+ptcg	Cards	Lightning: Jolteon Lv29	4173	0	n0.7	0	99	
+ptcg	Cards	Lightning: Zapdos Lv40	4174	0	n0.7	0	99	
+ptcg	Cards	Lightning: Zapdos Lv64	4175	0	n0.7	0	99	
+ptcg	Cards	Lightning: Zapdos Lv68	4176	0	n0.7	0	99	
+ptcg	Cards	Fighting: Sandshrew Lv12	4177	0	n0.7	0	99	
+ptcg	Cards	Fighting: Sandslash Lv33	4178	0	n0.7	0	99	
+ptcg	Cards	Fighting: Diglett Lv8	4179	0	n0.7	0	99	
+ptcg	Cards	Fighting: Dugtrio Lv36	417a	0	n0.7	0	99	
+ptcg	Cards	Fighting: Mankey Lv7	417b	0	n0.7	0	99	
+ptcg	Cards	Fighting: Primeape Lv35	417c	0	n0.7	0	99	
+ptcg	Cards	Fighting: Machop Lv20	417d	0	n0.7	0	99	
+ptcg	Cards	Fighting: Machoke Lv40	417e	0	n0.7	0	99	
+ptcg	Cards	Fighting: Machamp Lv67	417f	0	n0.7	0	99	
+ptcg	Cards	Fighting: Geodude Lv16	4180	0	n0.7	0	99	
+ptcg	Cards	Fighting: Graveler Lv29	4181	0	n0.7	0	99	
+ptcg	Cards	Fighting: Golem Lv36	4182	0	n0.7	0	99	
+ptcg	Cards	Fighting: Onix Lv12	4183	0	n0.7	0	99	
+ptcg	Cards	Fighting: Cubone Lv13	4184	0	n0.7	0	99	
+ptcg	Cards	Fighting: Marowak Lv26	4185	0	n0.7	0	99	
+ptcg	Cards	Fighting: Marowak Lv32	4186	0	n0.7	0	99	
+ptcg	Cards	Fighting: Hitmonlee Lv30	4187	0	n0.7	0	99	
+ptcg	Cards	Fighting: Hitmonchan Lv33	4188	0	n0.7	0	99	
+ptcg	Cards	Fighting: Rhyhorn Lv18	4189	0	n0.7	0	99	
+ptcg	Cards	Fighting: Rhydon Lv48	418a	0	n0.7	0	99	
+ptcg	Cards	Fighting: Kabuto Lv9	418b	0	n0.7	0	99	
+ptcg	Cards	Fighting: Kabutops Lv30	418c	0	n0.7	0	99	
+ptcg	Cards	Fighting: Aerodactyl Lv28	418d	0	n0.7	0	99	
+ptcg	Cards	Psychic: Abra Lv10	418e	0	n0.7	0	99	
+ptcg	Cards	Psychic: Kadabra Lv38	418f	0	n0.7	0	99	
+ptcg	Cards	Psychic: Alakazam Lv42	4190	0	n0.7	0	99	
+ptcg	Cards	Psychic: Slowpoke Lv9	4191	0	n0.7	0	99	
+ptcg	Cards	Psychic: Slowpoke Lv18	4192	0	n0.7	0	99	
+ptcg	Cards	Psychic: Slowbro Lv26	4193	0	n0.7	0	99	
+ptcg	Cards	Psychic: Gastly Lv8	4194	0	n0.7	0	99	
+ptcg	Cards	Psychic: Gastly Lv17	4195	0	n0.7	0	99	
+ptcg	Cards	Psychic: Haunter Lv17	4196	0	n0.7	0	99	
+ptcg	Cards	Psychic: Haunter Lv22	4197	0	n0.7	0	99	
+ptcg	Cards	Psychic: Gengar Lv38	4198	0	n0.7	0	99	
+ptcg	Cards	Psychic: Drowzee Lv12	4199	0	n0.7	0	99	
+ptcg	Cards	Psychic: Hypno Lv36	419a	0	n0.7	0	99	
+ptcg	Cards	Psychic: Mr. Mime Lv28	419b	0	n0.7	0	99	
+ptcg	Cards	Psychic: Jynx Lv23	419c	0	n0.7	0	99	
+ptcg	Cards	Psychic: Mewtwo Lv53	419d	0	n0.7	0	99	
+ptcg	Cards	Psychic: Mewtwo Lv60 (P12)	419e	0	n0.7	0	99	
+ptcg	Cards	Psychic: Mewtwo Lv60 (P13)	419f	0	n0.7	0	99	
+ptcg	Cards	Psychic: Mew Lv8	41a0	0	n0.7	0	99	
+ptcg	Cards	Psychic: Mew Lv15	41a1	0	n0.7	0	99	
+ptcg	Cards	Psychic: Mew Lv23	41a2	0	n0.7	0	99	
+ptcg	Cards	Colorless: Pidgey Lv8	41a3	0	n0.7	0	99	
+ptcg	Cards	Colorless: Pidgeotto Lv36	41a4	0	n0.7	0	99	
+ptcg	Cards	Colorless: Pidgeot Lv38	41a5	0	n0.7	0	99	
+ptcg	Cards	Colorless: Pidgeot Lv40	41a6	0	n0.7	0	99	
+ptcg	Cards	Colorless: Rattata Lv9	41a7	0	n0.7	0	99	
+ptcg	Cards	Colorless: Raticate Lv41	41a8	0	n0.7	0	99	
+ptcg	Cards	Colorless: Spearow Lv13	41a9	0	n0.7	0	99	
+ptcg	Cards	Colorless: Fearow Lv27	41aa	0	n0.7	0	99	
+ptcg	Cards	Colorless: Clefairy Lv14	41ab	0	n0.7	0	99	
+ptcg	Cards	Colorless: Clefable Lv34	41ac	0	n0.7	0	99	
+ptcg	Cards	Colorless: Jigglypuff Lv12	41ad	0	n0.7	0	99	
+ptcg	Cards	Colorless: Jigglypuff Lv13	41ae	0	n0.7	0	99	
+ptcg	Cards	Colorless: Jigglypuff Lv14	41af	0	n0.7	0	99	
+ptcg	Cards	Colorless: Wigglytuff Lv36	41b0	0	n0.7	0	99	
+ptcg	Cards	Colorless: Meowth Lv14	41b1	0	n0.7	0	99	
+ptcg	Cards	Colorless: Meowth Lv15	41b2	0	n0.7	0	99	
+ptcg	Cards	Colorless: Persian Lv25	41b3	0	n0.7	0	99	
+ptcg	Cards	Colorless: Farfetch'd Lv20	41b4	0	n0.7	0	99	
+ptcg	Cards	Colorless: Doduo Lv10	41b5	0	n0.7	0	99	
+ptcg	Cards	Colorless: Dodrio Lv28	41b6	0	n0.7	0	99	
+ptcg	Cards	Colorless: Lickitung Lv26	41b7	0	n0.7	0	99	
+ptcg	Cards	Colorless: Chansey Lv55	41b8	0	n0.7	0	99	
+ptcg	Cards	Colorless: Kangaskhan Lv40	41b9	0	n0.7	0	99	
+ptcg	Cards	Colorless: Tauros Lv32	41ba	0	n0.7	0	99	
+ptcg	Cards	Colorless: Ditto Lv19	41bb	0	n0.7	0	99	
+ptcg	Cards	Colorless: Eevee Lv12	41bc	0	n0.7	0	99	
+ptcg	Cards	Colorless: Porygon Lv12	41bd	0	n0.7	0	99	
+ptcg	Cards	Colorless: Snorlax Lv20	41be	0	n0.7	0	99	
+ptcg	Cards	Colorless: Dratini Lv10	41bf	0	n0.7	0	99	
+ptcg	Cards	Colorless: Dragonair Lv33	41c0	0	n0.7	0	99	
+ptcg	Cards	Colorless: Dragonite Lv41	41c1	0	n0.7	0	99	
+ptcg	Cards	Colorless: Dragonite Lv45	41c2	0	n0.7	0	99	
+ptcg	Cards	Trainer: Professor Oak	41c3	0	n0.7	0	99	
+ptcg	Cards	Trainer: Imposter Professor Oak	41c4	0	n0.7	0	99	
+ptcg	Cards	Trainer: Bill	41c5	0	n0.7	0	99	
+ptcg	Cards	Trainer: Mr.Fuji	41c6	0	n0.7	0	99	
+ptcg	Cards	Trainer: Lass	41c7	0	n0.7	0	99	
+ptcg	Cards	Trainer: Imakuni?	41c8	0	n0.7	0	99	
+ptcg	Cards	Trainer: Pokémon Trader	41c9	0	n0.7	0	99	
+ptcg	Cards	Trainer: Pokémon Breeder	41ca	0	n0.7	0	99	
+ptcg	Cards	Trainer: Clefairy Doll	41cb	0	n0.7	0	99	
+ptcg	Cards	Trainer: Mysterious Fossil	41cc	0	n0.7	0	99	
+ptcg	Cards	Trainer: Energy Retrieval	41cd	0	n0.7	0	99	
+ptcg	Cards	Trainer: Super Energy Retrieval	41ce	0	n0.7	0	99	
+ptcg	Cards	Trainer: Energy Search	41cf	0	n0.7	0	99	
+ptcg	Cards	Trainer: Energy Removal	41d0	0	n0.7	0	99	
+ptcg	Cards	Trainer: Super Energy Removal	41d1	0	n0.7	0	99	
+ptcg	Cards	Trainer: Switch	41d2	0	n0.7	0	99	
+ptcg	Cards	Trainer: Pokémon Center	41d3	0	n0.7	0	99	
+ptcg	Cards	Trainer: Poké Ball	41d4	0	n0.7	0	99	
+ptcg	Cards	Trainer: Scoop Up	41d5	0	n0.7	0	99	
+ptcg	Cards	Trainer: Computer Search	41d6	0	n0.7	0	99	
+ptcg	Cards	Trainer: Pokédex	41d7	0	n0.7	0	99	
+ptcg	Cards	Trainer: Pluspower	41d8	0	n0.7	0	99	
+ptcg	Cards	Trainer: Defender	41d9	0	n0.7	0	99	
+ptcg	Cards	Trainer: Item Finder	41da	0	n0.7	0	99	
+ptcg	Cards	Trainer: Gust of Wind	41db	0	n0.7	0	99	
+ptcg	Cards	Trainer: Devolution Spray	41dc	0	n0.7	0	99	
+ptcg	Cards	Trainer: Potion	41dd	0	n0.7	0	99	
+ptcg	Cards	Trainer: Super Potion	41de	0	n0.7	0	99	
+ptcg	Cards	Trainer: Full Heal	41df	0	n0.7	0	99	
+ptcg	Cards	Trainer: Revive	41e0	0	n0.7	0	99	
+ptcg	Cards	Trainer: Maintenance	41e1	0	n0.7	0	99	
+ptcg	Cards	Trainer: Pokémon Flute	41e2	0	n0.7	0	99	
+ptcg	Cards	Trainer: Gambler	41e3	0	n0.7	0	99	
+ptcg	Cards	Trainer: Recycle	41e4	0	n0.7	0	99	
+ptcg	Cards	Grass Energy	4101	0	n0.7	0	99	
+ptcg	Cards	Fire Energy	4102	0	n0.7	0	99	
+ptcg	Cards	Water Energy	4103	0	n0.7	0	99	
+ptcg	Cards	Lightning Energy	4104	0	n0.7	0	99	
+ptcg	Cards	Fighting Energy	4105	0	n0.7	0	99	
+ptcg	Cards	Psychic Energy	4106	0	n0.7	0	99	
+ptcg	Cards	Double Colorless Energy	4107	0	n0.7	0	99	

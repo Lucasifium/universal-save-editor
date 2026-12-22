@@ -187,6 +187,7 @@ pub static SPECS: &[Spec] = &[
     BRAWL,
     PARTY1,
     PARTY2,
+    PTCG,
     COTM,
     HOD,
     AOS,

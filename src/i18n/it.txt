@@ -47743,3 +47743,9 @@ The emulator's save folder: BlastEm keeps it in its own folder for the game, Keg
 
 This amount has to be a multiple of 10.
 = Questo importo deve essere un multiplo di 10.
+
+Game screen: how many of each of the 228 cards you own, the Master Medals and the Challenge Machine
+= Schermata del gioco: quante copie possiedi di ognuna delle 228 carte, le Medaglie Maestro e la macchina delle sfide
+
+The save of the Game Boy Color game. Choose Continue from Diary to load the changes.
+= Il salvataggio del gioco per Game Boy Color. Scegli "Continue from Diary" per caricare le modifiche.

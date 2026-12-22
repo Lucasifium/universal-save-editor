@@ -258,7 +258,7 @@
 - Resident Evil Zero: new screen for health, items, ammo, outfits, unlocked extras, maps and files.
 - The Legend of Zelda: Link's Awakening: new screen for items, instruments, dungeons and photos, in the original and DX.
 - New screens for Donkey Kong Country 1 to 3, Wario Land 1 to 4, Sonic Advance 1 to 3 and Kirby's Adventure, with their levels, treasures and unlocks.
-- New screens for Super Smash Bros. Brawl, Mario Party 1 and 2 and Shining Force.
+- New screens for Super Smash Bros. Brawl, Mario Party 1 and 2, Shining Force and the Pokémon Trading Card Game.
 - Bloodborne: set the level of each weapon, and add items and materials you don't have yet.
 - Advance Wars: unlock single maps and the Advance Campaign, and edit campaign ranks and War Room records.
 - DS saves in Action Replay `.duc` files open.

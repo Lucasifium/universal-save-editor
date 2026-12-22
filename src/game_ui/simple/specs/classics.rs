@@ -362,3 +362,21 @@ pub const PARTY2: Spec = Spec {
         Table { title: "Mini-Game Coaster", path: "/Mini-Game Coaster", name: &[], only: &[], names: &[], cols: &[("Cleared", "/Value")] },
     ],
 };
+
+pub const PTCG: Spec = Spec {
+    name: "Pokémon Trading Card Game",
+    tab: "Cards",
+    accent: (210, 170, 40),
+    kind: Some(crate::fmt::classics::PTCG),
+    markers: &[],
+    subtitle: "The save of the Game Boy Color game. Choose Continue from Diary to load the changes.",
+    tiles: &[],
+    sections: &[
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Medals", path: "/Medals", name: &[], only: &[], names: &[], cols: &[("Won", "/Value")] },
+        Table { title: "Unlocks", path: "/Unlocks", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Value")] },
+        Table { title: "Cards", path: "/Cards", name: &[], only: &[], names: &[], cols: &[("Owned", "/Value")] },
+    ],
+};

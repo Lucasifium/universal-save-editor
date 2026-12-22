@@ -47579,3 +47579,9 @@ The emulator's save folder: BlastEm keeps it in its own folder for the game, Keg
 
 This amount has to be a multiple of 10.
 = 該數值必須是 10 的倍數。
+
+Game screen: how many of each of the 228 cards you own, the Master Medals and the Challenge Machine
+= 遊戲畫面：228 種卡牌的持有數量、大師獎章和挑戰機器
+
+The save of the Game Boy Color game. Choose Continue from Diary to load the changes.
+= Game Boy Color 遊戲的存檔。請選擇「Continue from Diary」以載入修改。
