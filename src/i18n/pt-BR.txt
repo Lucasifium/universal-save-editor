@@ -43194,9 +43194,6 @@ How many potions and scrolls are in each stack, up to 20, by the name the save k
 Game screen: level, experience, gold, difficulty, unspent points, the four stats, health, mana, and the potions and scrolls carried.
 = Tela do jogo: nível, experiência, ouro, dificuldade, pontos não gastos, os quatro atributos, vida, mana e as poções e pergaminhos carregados.
 
-Torchlight
-= Torchlight
-
 # Mass Effect 3
 Power upgrades
 = Melhorias de poderes

@@ -8,11 +8,12 @@
 
 use super::fields::{Builder, Checksum, Kind};
 use super::torchlight2::Rd;
+use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
 const VERSION: i32 = 0x17;
-const DIFFICULTY: [&str; 4] = ["Easy", "Normal", "Hard", "Very Hard"];
+const DIFFICULTY: [&str; 4] = ["Easy", "Normal", "Hard", tx("Very Hard")];
 /// Potions and scrolls stack this high.
 const STACK: i64 = 20;
 /// What the items that stack do when used; the save names it in every language.

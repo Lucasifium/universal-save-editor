@@ -170,8 +170,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     for _ in 0..n {
         let (name, q) = string(d, p).ok_or_else(bad)?;
-        let name = name.rsplit('.').next().unwrap_or(&name).to_string();
-        b.ranged(&["Skills", &name, "Level"], q, Kind::U32, 0, 10);
+        let name = name.rsplit('.').next().unwrap_or(&name);
+        let name = crate::game_ui::words(name.trim_start_matches("Skill_").trim_start_matches("A_").trim_start_matches("SMG"));
+        let name = if name == "Proficiency" { "SMG proficiency".to_string() } else { name };
+        // Weapon proficiencies go up to 50.
+        let top = if name.ends_with("proficiency") { 50 } else { 10 };
+        b.ranged(&["Skills", &name, "Level"], q, Kind::U32, 0, top);
         p = q + 12;
     }
     p += 16;

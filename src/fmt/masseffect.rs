@@ -7,6 +7,7 @@
 //! edit numbers in place; everything else is kept byte for byte.
 
 use super::fields::{Builder, Checksum, Kind};
+use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 const ME2_DIFFICULTY: [&str; 5] = ["Casual", "Normal", "Veteran", "Hardcore", "Insanity"];
@@ -123,7 +124,7 @@ impl R<'_, '_> {
         for (i, rank) in ["Rank 4", "Rank 5", "Rank 6"].into_iter().enumerate() {
             let at = at + i * 8;
             let mark = i as u64 + 1;
-            let options = [("Not picked".to_string(), 0), ("First upgrade".to_string(), mark), ("Second upgrade".to_string(), mark << 32)];
+            let options = [(tx("Not picked").to_string(), 0), (tx("First upgrade").to_string(), mark), (tx("Second upgrade").to_string(), mark << 32)];
             let now = self.b.d.get(at..at + 8).map(|b| u64::from_le_bytes(b.try_into().unwrap()));
             if options.iter().any(|o| Some(o.1) == now) {
                 *path.last_mut().unwrap() = rank;
@@ -328,9 +329,9 @@ fn player(r: &mut R) -> Result<(), String> {
     let first = r.string()?;
     r.b.info(&["Shepard", "First name"], first);
     r.skip(4)?; // last name (string id)
-    r.b.named(&["Shepard", "Origin"], r.pos, Kind::U8, &["None", "Spacer", "Colonist", "Earthborn"]);
+    r.b.named(&["Shepard", "Origin"], r.pos, Kind::U8, &["None", tx("Spacer"), tx("Colonist"), tx("Earthborn")]);
     r.skip(1)?;
-    r.b.named(&["Shepard", "Reputation"], r.pos, Kind::U8, &["None", "Survivor", "War Hero", "Ruthless"]);
+    r.b.named(&["Shepard", "Reputation"], r.pos, Kind::U8, &["None", "Survivor", tx("War Hero"), tx("Ruthless")]);
     r.skip(1)?;
     r.ranged(&["Shepard", "Talent points"], Kind::I32, 0, 9999)?;
     for _ in 0..3 {
