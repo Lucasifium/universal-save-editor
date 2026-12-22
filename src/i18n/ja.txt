@@ -5195,7 +5195,6 @@ This character hasn't been played yet, so it has no inventory.
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, realistic driving and the trips of each bus. Close the game first.
 = AppData\Local\BusSimulator18\Saved\SaveGames の <id>.company.sav（スロットごとに1ファイル）。お金、リアルな運転、各バスの運行回数。先にゲームを終了してください。
 
-
 Adoption experience
 = 里親探し経験値
 
@@ -5255,7 +5254,6 @@ DustysMemories.sav from AppData\\Local\\Rad\\Saved\\SaveGames. Ammo, extra lives
 
 Events won
 = 勝利イベント数
-
 
 Finished
 = クリア済み
@@ -5329,7 +5327,6 @@ Jobs completed
 Jumps in a row
 = 連続ジャンプ回数
 
-
 Main abilities
 = メインアビリティ
 
@@ -5338,7 +5335,6 @@ Parts removed
 
 Parts repaired
 = 修理した部品
-
 
 Pets waiting for a home
 = 里親を待つペット
@@ -5385,10 +5381,8 @@ Quads
 Races completed
 = 完走したレース
 
-
 Riders
 = ライダー
-
 
 Secret areas
 = 隠しエリア
@@ -5398,7 +5392,6 @@ Shift
 
 SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps, abilities and totals. Close the game first.
 = AppData\Local\SupralandSIU\Saved\SaveGames の SixInchesSave1.sav（スロットごとに1ファイル）。コイン、体力、剣の性能、ジャンプ、能力、合計。先にゲームを終了してください。
-
 
 Street bikes
 = ロードバイク
@@ -55377,3 +55370,151 @@ Night Vision
 = 暗視装置
 Caltrops
 = 撒菱
+
+# Shadow Warrior (1997)
+
+ADAM
+= アダム
+EVE
+= イブ
+First Aid Kits
+= 救急キット
+EVE Hypos
+= イブ注射器
+Pistol Rounds
+= ピストル弾
+Armor-Piercing Pistol Rounds
+= 徹甲ピストル弾
+Antipersonnel Pistol Rounds
+= 対人ピストル弾
+Auto Rounds
+= マシンガン弾
+Armor-Piercing Auto Rounds
+= 徹甲マシンガン弾
+Antipersonnel Auto Rounds
+= 対人マシンガン弾
+00 Buck
+= 00バック
+Electric Buck
+= エレクトリックバック
+Exploding Buck
+= エクスプロードバック
+Phosphorus Buck
+= リンバック
+Solid Slugs
+= スラッグ弾
+Frag Grenades
+= 破片グレネード
+Proximity Mines
+= 近接地雷
+Heat-Seeking RPGs
+= 熱追尾RPG
+Heat-Seeking Rockets
+= 熱追尾ロケット
+Liquid Nitrogen
+= 液体窒素
+Electric Gel
+= 電気ゲル
+Steel-Tip Bolts
+= スチールボルト
+Incendiary Bolts
+= 焼夷ボルト
+Trap Bolts
+= トラップボルト
+Film
+= フィルム
+Automatic Hack Tools
+= 自動ハッキングツール
+Brass Tube
+= 真鍮チューブ
+Chlorophyll Solution
+= 葉緑素溶液
+Distilled Water
+= 蒸留水
+Empty Hypo
+= 空の注射器
+Enzyme Sample
+= 酵素サンプル
+Glue
+= 接着剤
+Kerosene
+= 灯油
+Rubber Hose
+= ゴムホース
+Shell Casing
+= 薬莢
+Screw
+= ネジ
+Drill Fuel
+= ドリル燃料
+Rivets
+= リベット
+Heavy Rivets
+= ヘビーリベット
+Trap Rivets
+= トラップリベット
+.50 Caliber Rounds
+= .50口径弾
+Armor-Piercing .50 Caliber Rounds
+= .50口径徹甲弾
+Antipersonnel .50 Caliber Rounds
+= .50口径対人弾
+Trap Spears
+= トラップスピア
+Rocket Spears
+= ロケットスピア
+Remote Hack Darts
+= リモートハックダーツ
+Auto-Hack Darts
+= オートハックダーツ
+Mini-Turrets
+= ミニタレット
+Laser Cells
+= レーザーセル
+Thermal Cells
+= サーマルセル
+Burst Cells
+= バーストセル
+Money, ADAM, health, EVE, ammo and supplies in the level you saved in. Close the game first.
+= セーブしたレベルでの所持金、アダム、体力、イブ、弾薬、補給品。先にゲームを終了してください。
+Game screen: money, ADAM, EVE, health, ammo, supplies and the invention components
+= ゲーム画面：所持金、アダム、イブ、体力、弾薬、補給品、発明用の部品
+
+# Dino Crisis 2
+
+A SAVE file from the game folder. Health, extinction points, ammo and items. Close the game first.
+= ゲームフォルダーの SAVE ファイル。体力、絶滅ポイント、弾薬、アイテム。先にゲームを閉じてください。
+Game screen: health, extinction points, ammo and items
+= ゲーム画面: 体力、絶滅ポイント、弾薬、アイテム
+Extinction points
+= 絶滅ポイント
+Regina's health
+= レジーナの体力
+Dylan's health
+= ディランの体力
+Rocket Launcher
+= ロケットランチャー
+Solid Cannon
+= ソリッドキャノン
+Flame Launcher
+= 火炎放射器
+Submachine Gun
+= サブマシンガン
+Needle Gun
+= ニードルガン
+Aqua Grenade
+= アクアグレネード
+Shockwave
+= ショックウェーブ
+Chainmine
+= チェーンマイン
+Hemostat
+= 止血剤
+Small Med Pak
+= 回復薬（小）
+Medium Med Pak
+= 回復薬（中）
+Large Med Pak
+= 回復薬（大）
+Resuscitation Pak
+= 蘇生薬

@@ -81,7 +81,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (44)</summary>
+<summary><strong>B</strong> (45)</summary>
 
 | Game | Screen |
 |---|---|
@@ -104,6 +104,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Binary Domain | *Dan*: credits |
 | Bionic Commando | *Spencer*: progress on every challenge, with your upgrades shown. For the 2009 game |
 | BioShock Infinite | *Booker*: Silver Eagles (up to 99,999), salts, lockpicks and the Health, Shield and Salts infusion levels (0 to 10). An infusion you never picked has no entry yet. |
+| BioShock Remastered / BioShock 2 Remastered | *Rapture*: money, ADAM, EVE, health, ammo and supplies, each up to what the game lets you carry, and the invention components of the first game with a Max button (50). |
 | Biped | *Coins*: the coins you can spend on outfits. |
 | Bitburner | *Player*: money, BitNode, karma, HP, the skill levels and the experience behind them. Opens an exported save. |
 | Black Mesa | *Player*: health and armour, spare ammo by type (9mm, .357, buckshot, uranium, hornets and the rest), and each carried weapon's magazine, with the weapon in hand marked. |
@@ -182,7 +183,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (85)</summary>
+<summary><strong>D</strong> (86)</summary>
 
 | Game | Screen |
 |---|---|
@@ -234,6 +235,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Devil May Cry HD Collection (Devil May Cry 1) | *Slots*: red, yellow and blue orbs and play time of each used slot of the Devil May Cry 1 save `dmc1.sav`. Devil May Cry 2 and 3 saves open as hex. |
 | Devil's Hunt | *Desmond*: souls, fury, and whether fury is unlocked. |
 | Diablo II, Diablo II: Resurrected | *Character*: level, experience, gold and stash gold, the four attributes, stat and skill points, life, mana and stamina (base values), and points in every skill. *Items*: everything worn, carried, in the stash, the Horadric Cube and the belt, the mercenary's and the corpse's, with names and properties, and item level, stack size and empty sockets to change. *Quests*: every quest in Normal, Nightmare and Hell marked done or not, with Nightmare and Hell unlocking. *Waypoints*: every waypoint in each difficulty, with an open-all button. *Shared stash* (Resurrected, `SharedStash*.d2i`): the shared gold and every tab's items. Works on saves up to version 105 (Reign of the Warlock). |
+| Dino Crisis 2 | *Regina and Dylan*: health, extinction points, ammo and items, with the play time shown |
 | Disciples: Liberation | *Party*: Avyanna's level and skill points, gold, and every unit's level and experience. |
 | Disco Elysium | *Detective*: money, level, experience, skill points to spend, health and morale, the four attributes and all 24 skills, from a `.ntwtf.zip` save. |
 | Disgaea PC | *Characters*: each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. |

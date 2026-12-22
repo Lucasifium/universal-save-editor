@@ -5195,7 +5195,6 @@ This character hasn't been played yet, so it has no inventory.
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, realistic driving and the trips of each bus. Close the game first.
 = <id>.company.sav (по файлу на слот) из AppData\Local\BusSimulator18\Saved\SaveGames. Деньги, реалистичное вождение и рейсы каждого автобуса. Сначала закройте игру.
 
-
 Adoption experience
 = Опыт пристройства
 
@@ -5255,7 +5254,6 @@ DustysMemories.sav from AppData\\Local\\Rad\\Saved\\SaveGames. Ammo, extra lives
 
 Events won
 = Выиграно событий
-
 
 Finished
 = Пройдено
@@ -5329,7 +5327,6 @@ Jobs completed
 Jumps in a row
 = Прыжков подряд
 
-
 Main abilities
 = Основные способности
 
@@ -5338,7 +5335,6 @@ Parts removed
 
 Parts repaired
 = Отремонтировано деталей
-
 
 Pets waiting for a home
 = Питомцы, ждущие дом
@@ -5385,10 +5381,8 @@ Quads
 Races completed
 = Завершено гонок
 
-
 Riders
 = Гонщики
-
 
 Secret areas
 = Секретные места
@@ -5398,7 +5392,6 @@ Shift
 
 SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps, abilities and totals. Close the game first.
 = SixInchesSave1.sav (по файлу на слот) из AppData\Local\SupralandSIU\Saved\SaveGames. Монеты, здоровье, характеристики меча, прыжки, способности и итоги. Сначала закройте игру.
-
 
 Street bikes
 = Дорожные мотоциклы
@@ -55233,3 +55226,151 @@ Night Vision
 = Ночное видение
 Caltrops
 = Чеснок
+
+# Shadow Warrior (1997)
+
+ADAM
+= АДАМ
+EVE
+= ЕВА
+First Aid Kits
+= Аптечки
+EVE Hypos
+= Шприцы с ЕВОЙ
+Pistol Rounds
+= Пистолетные патроны
+Armor-Piercing Pistol Rounds
+= Бронебойные пистолетные патроны
+Antipersonnel Pistol Rounds
+= Противопехотные пистолетные патроны
+Auto Rounds
+= Автоматные патроны
+Armor-Piercing Auto Rounds
+= Бронебойные автоматные патроны
+Antipersonnel Auto Rounds
+= Противопехотные автоматные патроны
+00 Buck
+= Картечь 00
+Electric Buck
+= Электрическая картечь
+Exploding Buck
+= Взрывная картечь
+Phosphorus Buck
+= Фосфорная картечь
+Solid Slugs
+= Пулевые патроны
+Frag Grenades
+= Осколочные гранаты
+Proximity Mines
+= Мины с датчиком движения
+Heat-Seeking RPGs
+= Самонаводящиеся РПГ
+Heat-Seeking Rockets
+= Самонаводящиеся ракеты
+Liquid Nitrogen
+= Жидкий азот
+Electric Gel
+= Электрогель
+Steel-Tip Bolts
+= Болты со стальным наконечником
+Incendiary Bolts
+= Зажигательные болты
+Trap Bolts
+= Болты-ловушки
+Film
+= Плёнка
+Automatic Hack Tools
+= Автовзломщики
+Brass Tube
+= Латунная трубка
+Chlorophyll Solution
+= Раствор хлорофилла
+Distilled Water
+= Дистиллированная вода
+Empty Hypo
+= Пустой шприц
+Enzyme Sample
+= Образец фермента
+Glue
+= Клей
+Kerosene
+= Керосин
+Rubber Hose
+= Резиновый шланг
+Shell Casing
+= Гильза
+Screw
+= Винт
+Drill Fuel
+= Топливо для бура
+Rivets
+= Заклёпки
+Heavy Rivets
+= Тяжёлые заклёпки
+Trap Rivets
+= Заклёпки-ловушки
+.50 Caliber Rounds
+= Патроны калибра .50
+Armor-Piercing .50 Caliber Rounds
+= Бронебойные патроны калибра .50
+Antipersonnel .50 Caliber Rounds
+= Противопехотные патроны калибра .50
+Trap Spears
+= Гарпуны-ловушки
+Rocket Spears
+= Реактивные гарпуны
+Remote Hack Darts
+= Дротики удалённого взлома
+Auto-Hack Darts
+= Дротики автовзлома
+Mini-Turrets
+= Мини-турели
+Laser Cells
+= Лазерные батареи
+Thermal Cells
+= Тепловые батареи
+Burst Cells
+= Импульсные батареи
+Money, ADAM, health, EVE, ammo and supplies in the level you saved in. Close the game first.
+= Деньги, АДАМ, здоровье, ЕВА, боеприпасы и припасы на уровне, где вы сохранились. Сначала закройте игру.
+Game screen: money, ADAM, EVE, health, ammo, supplies and the invention components
+= Экран игры: деньги, АДАМ, ЕВА, здоровье, боеприпасы, припасы и компоненты для изобретений
+
+# Dino Crisis 2
+
+A SAVE file from the game folder. Health, extinction points, ammo and items. Close the game first.
+= Файл SAVE из папки игры. Здоровье, очки вымирания, боеприпасы и предметы. Сначала закройте игру.
+Game screen: health, extinction points, ammo and items
+= Экран игры: здоровье, очки вымирания, боеприпасы и предметы
+Extinction points
+= Очки вымирания
+Regina's health
+= Здоровье Регины
+Dylan's health
+= Здоровье Дилана
+Rocket Launcher
+= Ракетница
+Solid Cannon
+= Импульсная пушка
+Flame Launcher
+= Огнемёт
+Submachine Gun
+= Пистолет-пулемёт
+Needle Gun
+= Игломёт
+Aqua Grenade
+= Подводная граната
+Shockwave
+= Ударная волна
+Chainmine
+= Цепная мина
+Hemostat
+= Кровоостанавливающее
+Small Med Pak
+= Малая аптечка
+Medium Med Pak
+= Средняя аптечка
+Large Med Pak
+= Большая аптечка
+Resuscitation Pak
+= Реанимационный набор

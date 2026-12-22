@@ -5195,7 +5195,6 @@ This character hasn't been played yet, so it has no inventory.
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, realistic driving and the trips of each bus. Close the game first.
 = AppData\Local\BusSimulator18\Saved\SaveGames içindeki <id>.company.sav (slot başına bir dosya). Para, gerçekçi sürüş ve her otobüsün seferleri. Önce oyunu kapat.
 
-
 Adoption experience
 = Sahiplendirme deneyimi
 
@@ -5255,7 +5254,6 @@ DustysMemories.sav from AppData\\Local\\Rad\\Saved\\SaveGames. Ammo, extra lives
 
 Events won
 = Kazanılan etkinlikler
-
 
 Finished
 = Bitti
@@ -5329,7 +5327,6 @@ Jobs completed
 Jumps in a row
 = Art arda zıplama
 
-
 Main abilities
 = Ana yetenekler
 
@@ -5338,7 +5335,6 @@ Parts removed
 
 Parts repaired
 = Onarılan parçalar
-
 
 Pets waiting for a home
 = Yuva bekleyen hayvanlar
@@ -5385,10 +5381,8 @@ Quads
 Races completed
 = Tamamlanan yarışlar
 
-
 Riders
 = Sürücüler
-
 
 Secret areas
 = Gizli alanlar
@@ -5398,7 +5392,6 @@ Shift
 
 SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps, abilities and totals. Close the game first.
 = AppData\Local\SupralandSIU\Saved\SaveGames içindeki SixInchesSave1.sav (slot başına bir dosya). Para, can, kılıç değerleri, zıplamalar, yetenekler ve toplamlar. Önce oyunu kapat.
-
 
 Street bikes
 = Yol motosikletleri
@@ -55233,3 +55226,151 @@ Night Vision
 = Gece Görüşü
 Caltrops
 = Kaltroplar
+
+# Shadow Warrior (1997)
+
+ADAM
+= ADAM
+EVE
+= EVE
+First Aid Kits
+= İlk Yardım Çantaları
+EVE Hypos
+= EVE Şırıngaları
+Pistol Rounds
+= Tabanca Mermileri
+Armor-Piercing Pistol Rounds
+= Zırh Delici Tabanca Mermileri
+Antipersonnel Pistol Rounds
+= Anti-Personel Tabanca Mermileri
+Auto Rounds
+= Makineli Tüfek Mermileri
+Armor-Piercing Auto Rounds
+= Zırh Delici Makineli Tüfek Mermileri
+Antipersonnel Auto Rounds
+= Anti-Personel Makineli Tüfek Mermileri
+00 Buck
+= 00 Saçma
+Electric Buck
+= Elektrikli Saçma
+Exploding Buck
+= Patlayıcı Saçma
+Phosphorus Buck
+= Fosforlu Saçma
+Solid Slugs
+= Tek Kurşunlar
+Frag Grenades
+= Parça Tesirli Bombalar
+Proximity Mines
+= Yakınlık Mayınları
+Heat-Seeking RPGs
+= Isı Güdümlü RPG'ler
+Heat-Seeking Rockets
+= Isı Güdümlü Roketler
+Liquid Nitrogen
+= Sıvı Azot
+Electric Gel
+= Elektrikli Jel
+Steel-Tip Bolts
+= Çelik Uçlu Oklar
+Incendiary Bolts
+= Yangın Okları
+Trap Bolts
+= Tuzak Okları
+Film
+= Film
+Automatic Hack Tools
+= Otomatik Hack Araçları
+Brass Tube
+= Pirinç Boru
+Chlorophyll Solution
+= Klorofil Çözeltisi
+Distilled Water
+= Damıtılmış Su
+Empty Hypo
+= Boş Şırınga
+Enzyme Sample
+= Enzim Örneği
+Glue
+= Yapıştırıcı
+Kerosene
+= Gazyağı
+Rubber Hose
+= Lastik Hortum
+Shell Casing
+= Boş Kovan
+Screw
+= Vida
+Drill Fuel
+= Matkap Yakıtı
+Rivets
+= Perçinler
+Heavy Rivets
+= Ağır Perçinler
+Trap Rivets
+= Tuzak Perçinler
+.50 Caliber Rounds
+= .50 Kalibre Mermiler
+Armor-Piercing .50 Caliber Rounds
+= .50 Kalibre Zırh Delici Mermiler
+Antipersonnel .50 Caliber Rounds
+= .50 Kalibre Anti-Personel Mermiler
+Trap Spears
+= Tuzak Mızraklar
+Rocket Spears
+= Roketli Mızraklar
+Remote Hack Darts
+= Uzaktan Hack Okları
+Auto-Hack Darts
+= Otomatik Hack Okları
+Mini-Turrets
+= Mini Taretler
+Laser Cells
+= Lazer Hücreleri
+Thermal Cells
+= Termal Hücreler
+Burst Cells
+= Patlama Hücreleri
+Money, ADAM, health, EVE, ammo and supplies in the level you saved in. Close the game first.
+= Kaydettiğin bölümdeki para, ADAM, sağlık, EVE, cephane ve malzemeler. Önce oyunu kapat.
+Game screen: money, ADAM, EVE, health, ammo, supplies and the invention components
+= Oyun ekranı: para, ADAM, EVE, sağlık, cephane, malzemeler ve icat bileşenleri
+
+# Dino Crisis 2
+
+A SAVE file from the game folder. Health, extinction points, ammo and items. Close the game first.
+= Oyun klasöründeki bir SAVE dosyası. Sağlık, yok oluş puanları, mühimmat ve eşyalar. Önce oyunu kapat.
+Game screen: health, extinction points, ammo and items
+= Oyun ekranı: sağlık, yok oluş puanları, mühimmat ve eşyalar
+Extinction points
+= Yok oluş puanları
+Regina's health
+= Regina'nın sağlığı
+Dylan's health
+= Dylan'ın sağlığı
+Rocket Launcher
+= Roketatar
+Solid Cannon
+= Katı Top
+Flame Launcher
+= Alev Makinesi
+Submachine Gun
+= Hafif Makineli Tüfek
+Needle Gun
+= İğne Tüfeği
+Aqua Grenade
+= Su Altı Bombası
+Shockwave
+= Şok Dalgası
+Chainmine
+= Zincir Mayın
+Hemostat
+= Kan Durdurucu
+Small Med Pak
+= Küçük Sağlık Paketi
+Medium Med Pak
+= Orta Sağlık Paketi
+Large Med Pak
+= Büyük Sağlık Paketi
+Resuscitation Pak
+= Canlandırma Paketi

@@ -5195,7 +5195,6 @@ This character hasn't been played yet, so it has no inventory.
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, realistic driving and the trips of each bus. Close the game first.
 = <id>.company.sav (un fichier par emplacement) dans AppData\Local\BusSimulator18\Saved\SaveGames. Argent, conduite réaliste et trajets de chaque bus. Fermez d'abord le jeu.
 
-
 Adoption experience
 = Expérience d'adoption
 
@@ -5255,7 +5254,6 @@ DustysMemories.sav from AppData\\Local\\Rad\\Saved\\SaveGames. Ammo, extra lives
 
 Events won
 = Épreuves gagnées
-
 
 Finished
 = Terminé
@@ -5329,7 +5327,6 @@ Jobs completed
 Jumps in a row
 = Sauts d'affilée
 
-
 Main abilities
 = Capacités principales
 
@@ -5338,7 +5335,6 @@ Parts removed
 
 Parts repaired
 = Pièces réparées
-
 
 Pets waiting for a home
 = Animaux en attente d'un foyer
@@ -5385,10 +5381,8 @@ Quads
 Races completed
 = Courses terminées
 
-
 Riders
 = Pilotes
-
 
 Secret areas
 = Zones secrètes
@@ -5398,7 +5392,6 @@ Shift
 
 SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps, abilities and totals. Close the game first.
 = SixInchesSave1.sav (un fichier par emplacement) dans AppData\Local\SupralandSIU\Saved\SaveGames. Pièces, santé, valeurs de l'épée, sauts, capacités et totaux. Fermez d'abord le jeu.
-
 
 Street bikes
 = Motos de route
@@ -55388,3 +55381,151 @@ Night Vision
 = Vision nocturne
 Caltrops
 = Chausse-trappes
+
+# Shadow Warrior (1997)
+
+ADAM
+= ADAM
+EVE
+= EVE
+First Aid Kits
+= Trousses de soins
+EVE Hypos
+= Seringues d'EVE
+Pistol Rounds
+= Balles de pistolet
+Armor-Piercing Pistol Rounds
+= Balles de pistolet perforantes
+Antipersonnel Pistol Rounds
+= Balles de pistolet antipersonnel
+Auto Rounds
+= Balles de mitrailleuse
+Armor-Piercing Auto Rounds
+= Balles de mitrailleuse perforantes
+Antipersonnel Auto Rounds
+= Balles de mitrailleuse antipersonnel
+00 Buck
+= Chevrotine 00
+Electric Buck
+= Chevrotine électrique
+Exploding Buck
+= Chevrotine explosive
+Phosphorus Buck
+= Chevrotine au phosphore
+Solid Slugs
+= Balles pleines
+Frag Grenades
+= Grenades à fragmentation
+Proximity Mines
+= Mines de proximité
+Heat-Seeking RPGs
+= Roquettes RPG thermoguidées
+Heat-Seeking Rockets
+= Roquettes thermoguidées
+Liquid Nitrogen
+= Azote liquide
+Electric Gel
+= Gel électrique
+Steel-Tip Bolts
+= Carreaux à pointe d'acier
+Incendiary Bolts
+= Carreaux incendiaires
+Trap Bolts
+= Carreaux pièges
+Film
+= Pellicule
+Automatic Hack Tools
+= Outils de piratage automatique
+Brass Tube
+= Tube en laiton
+Chlorophyll Solution
+= Solution de chlorophylle
+Distilled Water
+= Eau distillée
+Empty Hypo
+= Seringue vide
+Enzyme Sample
+= Échantillon d'enzyme
+Glue
+= Colle
+Kerosene
+= Kérosène
+Rubber Hose
+= Tuyau en caoutchouc
+Shell Casing
+= Douille
+Screw
+= Vis
+Drill Fuel
+= Carburant de foreuse
+Rivets
+= Rivets
+Heavy Rivets
+= Rivets lourds
+Trap Rivets
+= Rivets pièges
+.50 Caliber Rounds
+= Balles de calibre .50
+Armor-Piercing .50 Caliber Rounds
+= Balles perforantes de calibre .50
+Antipersonnel .50 Caliber Rounds
+= Balles antipersonnel de calibre .50
+Trap Spears
+= Harpons pièges
+Rocket Spears
+= Harpons-roquettes
+Remote Hack Darts
+= Fléchettes de piratage à distance
+Auto-Hack Darts
+= Fléchettes de piratage automatique
+Mini-Turrets
+= Minitourelles
+Laser Cells
+= Cellules laser
+Thermal Cells
+= Cellules thermiques
+Burst Cells
+= Cellules à rafales
+Money, ADAM, health, EVE, ammo and supplies in the level you saved in. Close the game first.
+= Argent, ADAM, santé, EVE, munitions et fournitures du niveau où vous avez sauvegardé. Fermez d'abord le jeu.
+Game screen: money, ADAM, EVE, health, ammo, supplies and the invention components
+= Écran de jeu : argent, ADAM, EVE, santé, munitions, fournitures et composants d'invention
+
+# Dino Crisis 2
+
+A SAVE file from the game folder. Health, extinction points, ammo and items. Close the game first.
+= Un fichier SAVE du dossier du jeu. Santé, points d'extinction, munitions et objets. Fermez d'abord le jeu.
+Game screen: health, extinction points, ammo and items
+= Écran de jeu : santé, points d'extinction, munitions et objets
+Extinction points
+= Points d'extinction
+Regina's health
+= Santé de Regina
+Dylan's health
+= Santé de Dylan
+Rocket Launcher
+= Lance-roquettes
+Solid Cannon
+= Canon solide
+Flame Launcher
+= Lance-flammes
+Submachine Gun
+= Mitraillette
+Needle Gun
+= Fusil à aiguilles
+Aqua Grenade
+= Grenade aquatique
+Shockwave
+= Onde de choc
+Chainmine
+= Mine à chaîne
+Hemostat
+= Hémostatique
+Small Med Pak
+= Petit medikit
+Medium Med Pak
+= Medikit moyen
+Large Med Pak
+= Grand medikit
+Resuscitation Pak
+= Kit de réanimation

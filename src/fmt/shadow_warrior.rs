@@ -80,8 +80,12 @@ fn put(file: &[u8], new: &[u8]) -> Vec<u8> {
     if player != s.player {
         let mut before = 0;
         let steps: Vec<u8> = player.iter().map(|b| b.wrapping_sub(std::mem::replace(&mut before, *b))).collect();
-        changed.push((PLAYER, steps[..SIZES[PLAYER]].to_vec()));
-        changed.push((PLAYER + 1, steps[SIZES[PLAYER]..].to_vec()));
+        let (first, second) = steps.split_at(SIZES[PLAYER]);
+        if player[..first.len()] != s.player[..first.len()] {
+            changed.push((PLAYER, first.to_vec()));
+        }
+        // The first step of the second half starts from the end of the first.
+        changed.push((PLAYER + 1, second.to_vec()));
     }
     if let Some((i, _)) = s.actor.filter(|a| a.1 != actor) {
         changed.push((i, actor.to_vec()));

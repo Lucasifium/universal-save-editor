@@ -5195,7 +5195,6 @@ This character hasn't been played yet, so it has no inventory.
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, realistic driving and the trips of each bus. Close the game first.
 = AppData\Local\BusSimulator18\Saved\SaveGames 中的 <id>.company.sav（每个存档位一个文件）。资金、拟真驾驶和每辆巴士的出车次数。请先关闭游戏。
 
-
 Adoption experience
 = 领养经验
 
@@ -5255,7 +5254,6 @@ DustysMemories.sav from AppData\\Local\\Rad\\Saved\\SaveGames. Ammo, extra lives
 
 Events won
 = 获胜赛事
-
 
 Finished
 = 已完成
@@ -5329,7 +5327,6 @@ Jobs completed
 Jumps in a row
 = 连续跳跃次数
 
-
 Main abilities
 = 主要能力
 
@@ -5338,7 +5335,6 @@ Parts removed
 
 Parts repaired
 = 修好的零件
-
 
 Pets waiting for a home
 = 等待领养的宠物
@@ -5385,10 +5381,8 @@ Quads
 Races completed
 = 完成的比赛
 
-
 Riders
 = 车手
-
 
 Secret areas
 = 秘密区域
@@ -5398,7 +5392,6 @@ Shift
 
 SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps, abilities and totals. Close the game first.
 = AppData\Local\SupralandSIU\Saved\SaveGames 中的 SixInchesSave1.sav（每个存档位一个文件）。金币、生命值、剑属性、跳跃、能力和统计。请先关闭游戏。
-
 
 Street bikes
 = 公路摩托
@@ -55227,3 +55220,151 @@ Night Vision
 = 夜视仪
 Caltrops
 = 铁蒺藜
+
+# Shadow Warrior (1997)
+
+ADAM
+= ADAM
+EVE
+= EVE
+First Aid Kits
+= 急救包
+EVE Hypos
+= EVE 注射器
+Pistol Rounds
+= 手枪子弹
+Armor-Piercing Pistol Rounds
+= 手枪穿甲弹
+Antipersonnel Pistol Rounds
+= 手枪杀伤弹
+Auto Rounds
+= 机枪子弹
+Armor-Piercing Auto Rounds
+= 机枪穿甲弹
+Antipersonnel Auto Rounds
+= 机枪杀伤弹
+00 Buck
+= 00 号鹿弹
+Electric Buck
+= 电击鹿弹
+Exploding Buck
+= 爆炸鹿弹
+Phosphorus Buck
+= 白磷鹿弹
+Solid Slugs
+= 独头弹
+Frag Grenades
+= 破片榴弹
+Proximity Mines
+= 感应地雷
+Heat-Seeking RPGs
+= 热追踪火箭弹
+Heat-Seeking Rockets
+= 热追踪火箭
+Liquid Nitrogen
+= 液氮
+Electric Gel
+= 电击凝胶
+Steel-Tip Bolts
+= 钢头弩箭
+Incendiary Bolts
+= 燃烧弩箭
+Trap Bolts
+= 陷阱弩箭
+Film
+= 胶卷
+Automatic Hack Tools
+= 自动破解工具
+Brass Tube
+= 黄铜管
+Chlorophyll Solution
+= 叶绿素溶液
+Distilled Water
+= 蒸馏水
+Empty Hypo
+= 空注射器
+Enzyme Sample
+= 酶样本
+Glue
+= 胶水
+Kerosene
+= 煤油
+Rubber Hose
+= 橡胶软管
+Shell Casing
+= 弹壳
+Screw
+= 螺丝
+Drill Fuel
+= 钻头燃料
+Rivets
+= 铆钉
+Heavy Rivets
+= 重型铆钉
+Trap Rivets
+= 陷阱铆钉
+.50 Caliber Rounds
+= .50 口径子弹
+Armor-Piercing .50 Caliber Rounds
+= .50 口径穿甲弹
+Antipersonnel .50 Caliber Rounds
+= .50 口径杀伤弹
+Trap Spears
+= 陷阱鱼叉
+Rocket Spears
+= 火箭鱼叉
+Remote Hack Darts
+= 远程破解飞镖
+Auto-Hack Darts
+= 自动破解飞镖
+Mini-Turrets
+= 迷你炮塔
+Laser Cells
+= 激光电池
+Thermal Cells
+= 热能电池
+Burst Cells
+= 爆发电池
+Money, ADAM, health, EVE, ammo and supplies in the level you saved in. Close the game first.
+= 你存档所在关卡中的金钱、ADAM、生命值、EVE、弹药和补给。请先关闭游戏。
+Game screen: money, ADAM, EVE, health, ammo, supplies and the invention components
+= 游戏界面：金钱、ADAM、EVE、生命值、弹药、补给和发明组件
+
+# Dino Crisis 2
+
+A SAVE file from the game folder. Health, extinction points, ammo and items. Close the game first.
+= 游戏文件夹中的 SAVE 文件。生命值、灭绝点数、弹药和物品。请先关闭游戏。
+Game screen: health, extinction points, ammo and items
+= 游戏界面：生命值、灭绝点数、弹药和物品
+Extinction points
+= 灭绝点数
+Regina's health
+= 雷吉娜的生命值
+Dylan's health
+= 迪伦的生命值
+Rocket Launcher
+= 火箭筒
+Solid Cannon
+= 固体加农炮
+Flame Launcher
+= 火焰喷射器
+Submachine Gun
+= 冲锋枪
+Needle Gun
+= 针刺枪
+Aqua Grenade
+= 水下榴弹
+Shockwave
+= 冲击波
+Chainmine
+= 连锁地雷
+Hemostat
+= 止血剂
+Small Med Pak
+= 小型医疗包
+Medium Med Pak
+= 中型医疗包
+Large Med Pak
+= 大型医疗包
+Resuscitation Pak
+= 复苏包
