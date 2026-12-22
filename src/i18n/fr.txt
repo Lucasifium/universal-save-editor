@@ -2666,9 +2666,6 @@ Bring it back from Value search
 Watches the file and refines with the test chosen in Value search as soon as the game writes it again
 = Surveille le fichier et affine avec le test choisi dans la Recherche de valeur dès que le jeu l'écrit à nouveau
 
-No luck? Try another number type, or
-= Pas de chance ? Essayez un autre type de nombre, ou
-
 The game saved, but you have unsaved changes here, so refining stopped. Revert or save them, then refine.
 = Le jeu a enregistré, mais vous avez des modifications non enregistrées ici, donc l'affinage s'est arrêté. Annulez-les ou enregistrez-les, puis affinez.
 
@@ -30136,9 +30133,6 @@ type a name for the backup
 {0} other files (routes, tutorials, run info) are in the pack too: Tools › Open another file in this archive.
 = {0} autres fichiers (itinéraires, tutoriels, infos de partie) sont aussi dans le paquet : Outils › Ouvrir un autre fichier de cette archive.
 
-{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left.
-= {0} emplacements contiennent ce nombre. Modifiez-le dans le jeu (dépensez ou gagnez-en), enregistrez, saisissez le nouveau nombre et appuyez sur Affiner. Recommencez jusqu'à ce qu'il en reste peu.
-
 {0} s. Big saves take a moment.
 = {0} s. Les grosses sauvegardes prennent un moment.
 
@@ -42858,6 +42852,96 @@ These are the game's own variable names; values inside characters or other objec
 Ren'Py persistent data
 = Données communes de Ren'Py
 
+All differences
+= Toutes les différences
+
+Another save of this game has {0} named values, but it isn't the same size, so they may sit elsewhere in this one.
+= Une autre sauvegarde de ce jeu a {0} valeurs nommées, mais sa taille est différente : elles peuvent se trouver ailleurs dans celle-ci.
+
+Any number
+= N'importe quel nombre
+
+Check against which save?
+= Vérifier avec quelle sauvegarde ?
+
+Checked against {0}: {1} › {2} possible locations.
+= Vérifié avec {0} : {1} › {2} emplacements possibles.
+
+Don't know the name? Tools › Compare with another save lists what changed between an older save and this one.
+= Vous ne connaissez pas le nom ? Outils › Comparer avec une autre sauvegarde montre ce qui a changé entre une sauvegarde plus ancienne et celle-ci.
+
+Don't use them here
+= Ne pas les utiliser ici
+
+Every place in the file is still possible. Change the value in the game, save, then refine with Increased, Decreased or Changed.
+= Tous les emplacements du fichier sont encore possibles. Changez la valeur dans le jeu, enregistrez, puis affinez avec Augmenté, Diminué ou Modifié.
+
+Higher in the other save
+= Plus élevé dans l'autre sauvegarde
+
+Looks for the number in every size and as a decimal number, so you don't have to know how the game stores it
+= Cherche le nombre dans toutes les tailles et comme nombre décimal ; inutile de savoir comment le jeu l'enregistre
+
+Lower in the other save
+= Plus bas dans l'autre sauvegarde
+
+No luck? Untick Aligned or try Big-endian. A game can also keep its number multiplied or hidden: start with Unknown starting value instead, or
+= Pas de chance ? Décochez Aligné ou essayez Big-endian. Un jeu peut aussi multiplier ou masquer son nombre : commencez alors par Valeur de départ inconnue, ou
+
+Nothing holds that number. Untick Aligned, try Big-endian below, or start with Unknown starting value. Some games keep a number multiplied (12.50 as 1250) or as text.
+= Aucun emplacement ne contient ce nombre. Décochez Aligné, essayez Big-endian ci-dessous ou commencez par Valeur de départ inconnue. Certains jeux enregistrent un nombre multiplié (12,50 devient 1250) ou sous forme de texte.
+
+Part of a name or a value. For numbers: =250 finds exactly 250, >100 and <5 more or less, 10..20 a range. Put a name in front to look only there: gold >100
+= Partie d'un nom ou d'une valeur. Pour les nombres : =250 trouve exactement 250, >100 et <5 plus ou moins, 10..20 un intervalle. Mettez un nom devant pour ne chercher que là : gold >100
+
+Pick an older or newer save of the same game. The test above is applied to that save, and only the places that pass it are kept; this save stays open.
+= Choisissez une sauvegarde plus ancienne ou plus récente du même jeu. Le critère ci-dessus lui est appliqué et seuls les emplacements qui y répondent sont gardés ; cette sauvegarde reste ouverte.
+
+Refine with another save…
+= Affiner avec une autre sauvegarde…
+
+The editor doesn't know this format, so the names are places in the file and the numbers are its best guess. Click a place to see it in the grid and name it.
+= L'éditeur ne connaît pas ce format : les noms sont des emplacements du fichier et les nombres sont estimés. Cliquez sur un emplacement pour le voir dans la grille et le nommer.
+
+The packed data in this file can be read, but not changed: the file has a checksum or layout of its own that the editor can't write to match, so the game would refuse it.
+= Les données compressées de ce fichier peuvent être lues, mais pas modifiées : le fichier a une somme de contrôle ou une structure propre que l'éditeur ne peut pas reproduire, et le jeu le refuserait.
+
+The two saves differ in size, so a value may sit in another place in each.
+= Les deux sauvegardes n'ont pas la même taille : une valeur peut se trouver à un autre emplacement dans chacune.
+
+These names come from another save of this game. Check that the numbers look right before you change one: some games move their data around.
+= Ces noms viennent d'une autre sauvegarde de ce jeu. Vérifiez que les nombres semblent justes avant d'en changer un : certains jeux déplacent leurs données.
+
+This is a picture ({0}), not a save. Games often keep one next to the save it was taken for: look for a file with a similar name.
+= C'est une image ({0}), pas une sauvegarde. Les jeux la placent souvent à côté de la sauvegarde correspondante : cherchez un fichier au nom semblable.
+
+This is a program or one of its libraries, not a save.
+= C'est un programme ou une de ses bibliothèques, pas une sauvegarde.
+
+This is a {0} archive. Unpack it first, then open the files inside.
+= C'est une archive {0}. Décompressez-la d'abord, puis ouvrez les fichiers qu'elle contient.
+
+This save is plain text. Find a number or a name you know, change it here and save; leave the lines and punctuation around it as they are.
+= Cette sauvegarde est du texte brut. Cherchez un nombre ou un nom que vous connaissez, changez-le ici et enregistrez ; laissez les lignes et la ponctuation autour telles quelles.
+
+Try them here
+= Les essayer ici
+
+there is more data after this part and nothing the editor knows says where it starts, so a changed file wouldn't load
+= d'autres données suivent cette partie et l'éditeur ne sait pas où leur position est notée ; un fichier modifié ne se chargerait pas
+
+this file has a checksum or signature the editor can't work out, so the game would refuse a changed file
+= ce fichier a une somme de contrôle ou une signature que l'éditeur ne peut pas calculer ; le jeu refuserait un fichier modifié
+
+{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= {0} emplacements contiennent ce nombre. Modifiez-le dans le jeu (dépensez ou gagnez-en), enregistrez, saisissez le nouveau nombre et appuyez sur Affiner. Recommencez jusqu'à ce qu'il en reste peu. Vous avez une sauvegarde plus ancienne avec un autre nombre ? Saisissez ce nombre et appuyez sur Affiner avec une autre sauvegarde.
+
+{0} possible locations
+= {0} emplacements possibles
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= Le début de ce fichier contient un nombre que l'éditeur ne connaît pas. Si le jeu refuse la sauvegarde modifiée, il s'agit sans doute d'une somme de contrôle : restaurez la copie de secours.
+
 Minor
 = Mineure
 
@@ -42911,4 +42995,3 @@ Naninovel
 
 Twine
 = Twine
-
