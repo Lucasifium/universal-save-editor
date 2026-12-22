@@ -80,7 +80,8 @@ fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     }
     let mut empty = vec![0; RECORD];
     empty[..2].copy_from_slice(&END.to_le_bytes());
-    held.resize(held.len().max(was), empty);
+    // A 9999 after the last item ends the list.
+    held.resize((held.len() + 1).max(was), empty);
     for (to, r) in d[BAG].chunks_exact_mut(RECORD).zip(held) {
         to.copy_from_slice(&r);
     }
@@ -127,6 +128,8 @@ mod tests {
             d[at + 2] = 0xAB;
             d[at + 4..at + 8].copy_from_slice(&n.to_le_bytes());
         }
+        // Left from an earlier, longer list.
+        d[BAG.start + (items.len() + 1) * RECORD..][..2].copy_from_slice(&[7, 0]);
         fix(&mut d);
         d
     }
