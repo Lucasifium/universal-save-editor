@@ -37,6 +37,20 @@
 - Voidtrain: new screen for research points, ammo and the backpack.
 - Content Warning: new screen for money, the day and the quota.
 - The Ascent: new screen for credits, skill points, components and skills.
+- Bus Simulator 16: new screen for money.
+- UFO: Extraterrestrials: new screen for money, staff, soldiers' attributes and stores.
+- Disciples: Liberation: new screen for levels, experience, skill points and gold.
+- X3: Reunion: new screen for credits.
+- X3: Albion Prelude: new screen for credits.
+- X2: The Threat: new screen for credits.
+- Napoleon: Total War: new screen for treasuries, unit strength, experience and research points.
+- Empire: Total War: new screen for treasuries, unit strength, experience and research points.
+- Pro Fishing Simulator: new screen for name, money and stars.
+- Gear.Club Unlimited 2: new screen for money, gold, tickets and rewinds.
+- Majesty 2: new screen for a mission's gold and the lords' levels, experience and health.
+- Homeworld: Deserts of Kharak: new screen for construction and resource units.
+- TransOcean: The Shipping Company: new screen for money, reputation and every ship's fuel and condition.
+- Blackguards: new screen for money, supplies, adventure points, skills and spells.
 - Age of Empires III: new screen for home city name, level, experience and shipment points.
 - SimCity 4: new screen for the city's funds.
 - Caesar III: new screen for the treasury, taxes, wages, ratings, gods and savings.

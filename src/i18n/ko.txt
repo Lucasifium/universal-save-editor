@@ -47245,3 +47245,219 @@ Game screen: which career championships are locked, and the races played and won
 
 Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
 = Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+
+Plates
+= 접시
+
+<name>.sav from %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards\\<number>\\save. Money, and each hero's adventure points, weapon skills, talents and spells. Close the game first.
+= <name>.sav: %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards\\<number>\\save. 돈과 각 영웅의 모험 점수, 무기 기술, 재능, 주문. 먼저 게임을 종료하세요.
+
+<name>.sav from Documents\\TransOcean\\Savegames. The company's money and reputation, and every ship's fuel and condition. Close the game first.
+= <name>.sav: Documents\\TransOcean\\Savegames. 회사의 자금과 평판, 각 선박의 연료와 상태. 먼저 게임을 종료하세요.
+
+A .sbsave mission save, or M<number>.sbfleet with the fleet a mission starts with, from Steam\\steamapps\\common\\Deserts of Kharak\\Win64\\out\\cloud. The resources to build and research with. Close the game first.
+= 임무 저장 파일(.sbsave) 또는 임무 시작 시의 함대가 담긴 M<number>.sbfleet: Steam\\steamapps\\common\\Deserts of Kharak\\Win64\\out\\cloud. 건설과 연구에 쓰는 자원. 먼저 게임을 종료하세요.
+
+mission.sav from Documents\\majesty2\\profiles\\<number>\\saves\\campaigns\\<save> for the gold in the treasury, or <number>.profile for the lords of the campaign. Close the game first.
+= 국고의 금은 mission.sav: Documents\\majesty2\\profiles\\<number>\\saves\\campaigns\\<save>, 캠페인의 영주는 <number>.profile. 먼저 게임을 종료하세요.
+
+savegame.json from %USERPROFILE%\\AppData\\LocalLow\\Eden Games\\GCU2. Money, gold, tickets and rewinds. Close the game first.
+= savegame.json: %USERPROFILE%\\AppData\\LocalLow\\Eden Games\\GCU2. 돈, 금, 티켓, 되감기. 먼저 게임을 종료하세요.
+
+player<number>.yaml from %USERPROFILE%\\AppData\\LocalLow\\Bigben Interactive\\Pro Fishing Simulator\\Save\\save. The money for rods, boats and trips, and the stars. Close the game first.
+= player<number>.yaml: %USERPROFILE%\\AppData\\LocalLow\\Bigben Interactive\\Pro Fishing Simulator\\Save\\save. 낚싯대, 보트, 출조에 쓰는 돈과 별. 먼저 게임을 종료하세요.
+
+Game screen: money, supplies and each hero's adventure points, weapon skills, talents and spells
+= 게임 화면: 돈, 보급품, 각 영웅의 모험 점수, 무기 기술, 재능, 주문
+
+Game screen: the company's money and reputation, and every ship's fuel and condition
+= 게임 화면: 회사의 자금과 평판, 각 선박의 연료와 상태
+
+Game screen: the construction and resource units of a mission or of the fleet carried into it
+= 게임 화면: 임무 또는 그 임무로 이어지는 함대의 건설 유닛과 자원 유닛
+
+Game screen: the gold of a mission, and the level, experience, health and gold of the campaign's lords
+= 게임 화면: 임무의 금과 캠페인 영주들의 레벨, 경험치, 체력, 금
+
+Game screen: money, gold, tickets and rewinds
+= 게임 화면: 돈, 금, 티켓, 되감기
+
+Game screen: name, money and stars
+= 게임 화면: 이름, 돈, 별
+
+Ducats
+= 두카트
+
+Farthings
+= 파딩
+
+Unspent adventure points
+= 남은 모험 점수
+
+Fencing weapons
+= 펜싱 무기
+
+Blunt weapons
+= 둔기
+
+Two-handed blunt weapons
+= 양손 둔기
+
+Body control
+= 신체 제어
+
+Treat wounds
+= 상처 치료
+
+Traps
+= 함정
+
+Animal lore
+= 동물 지식
+
+Eagle eye
+= 독수리의 눈
+
+Lightning Find You
+= 번개여 너를 찾으라
+
+Sure footing
+= 굳건한 발
+
+Witch's bile
+= 마녀의 담즙
+
+Witch's spit
+= 마녀의 침
+
+Wrath of the elements
+= 원소의 분노
+
+Company name
+= 회사 이름
+
+Contracts completed
+= 완료한 계약
+
+Ships
+= 선박
+
+Condition (0 to 1)
+= 상태 (0~1)
+
+Fleet
+= 함대
+
+Construction units
+= 건설 유닛
+
+Resource units
+= 자원 유닛
+
+Carrier health
+= 모함 체력
+
+Carrier health when repaired
+= 수리 시 모함 체력
+
+Lords
+= 영주
+
+Rewinds
+= 되감기
+
+Armatrutz
+= Armatrutz
+
+Axxeleratus
+= Axxeleratus
+
+Balsam
+= Balsam
+
+Clarum Purum
+= Clarum Purum
+
+Corpofesso
+= Corpofesso
+
+Corpofrigo
+= Corpofrigo
+
+Ecliptifactus
+= Ecliptifactus
+
+Fortifex
+= Fortifex
+
+Ignifaxius
+= Ignifaxius
+
+Ignisphaero
+= Ignisphaero
+
+Karnifilo
+= Karnifilo
+
+<name>.empire_save from %APPDATA%\\The Creative Assembly\\Empire\\save_games. The treasury, the men and experience of your units, and the points put into each technology you can study. Close the game first.
+= %APPDATA%\\The Creative Assembly\\Empire\\save_games의 <name>.empire_save. 국고, 부대의 병력과 경험, 연구할 수 있는 각 기술에 들어간 점수입니다. 먼저 게임을 종료하세요.
+
+<name>.save from %APPDATA%\\The Creative Assembly\\Napoleon\\save_games. The treasury, the men and experience of your units, and the points put into each technology you can study. Close the game first.
+= %APPDATA%\\The Creative Assembly\\Napoleon\\save_games의 <name>.save. 국고, 부대의 병력과 경험, 연구할 수 있는 각 기술에 들어간 점수입니다. 먼저 게임을 종료하세요.
+
+X<number>.sav from Steam\\steamapps\\common\\x2 the threat\\save. The credits on your account. Close the game first.
+= Steam\\steamapps\\common\\x2 the threat\\save의 X<number>.sav. 계좌의 크레딧입니다. 먼저 게임을 종료하세요.
+
+X<number>.sav from Documents\\Egosoft\\X3AP\\save. The credits on your account. Close the game first.
+= Documents\\Egosoft\\X3AP\\save의 X<number>.sav. 계좌의 크레딧입니다. 먼저 게임을 종료하세요.
+
+X<number>.sav from Documents\\Egosoft\\X3\\save. The credits on your account. Close the game first.
+= Documents\\Egosoft\\X3\\save의 X<number>.sav. 계좌의 크레딧입니다. 먼저 게임을 종료하세요.
+
+Game screen: every nation's treasury, the men and experience of your units, and your research points
+= 게임 화면: 모든 국가의 국고, 부대의 병력과 경험, 연구 점수
+
+Game screen: the credits on your account
+= 게임 화면: 계좌의 크레딧
+
+Nation
+= 국가
+
+Men
+= 병력
+
+Technologies
+= 기술
+
+All nations
+= 모든 국가
+
+ManualSave__slotData_<number>.d4s from %APPDATA%\\Kalypso Media\\Disciples Liberation\\Saves\\<Steam ID>. Avyanna's level and skill points, the gold, and the level of every unit you own. Close the game first.
+= %APPDATA%\\Kalypso Media\\Disciples Liberation\\Saves\\<Steam ID>의 ManualSave__slotData_<number>.d4s. 아비아나의 레벨과 기술 점수, 골드, 보유한 모든 부대의 레벨입니다. 먼저 게임을 종료하세요.
+
+game.sav from Steam\\steamapps\\common\\UFO Extraterrestrials Gold\\data\\saves\\<slot>. The money, your scientists and technicians, every soldier's attributes and what each base has in store. Close the game first.
+= Steam\\steamapps\\common\\UFO Extraterrestrials Gold\\data\\saves\\<slot>의 game.sav. 자금, 과학자와 기술자, 모든 병사의 능력치, 각 기지의 재고입니다. 먼저 게임을 종료하세요.
+
+<company>.save from the Saves\\Games folder of the game. The company's money. Close the game first.
+= 게임의 Saves\\Games 폴더에 있는 <company>.save. 회사의 자금입니다. 먼저 게임을 종료하세요.
+
+Game screen: Avyanna's level and skill points, gold, and every unit's level and experience
+= 게임 화면: 아비아나의 레벨과 기술 점수, 골드, 모든 부대의 레벨과 경험치
+
+Game screen: money, staff, soldiers' attributes and the stores of each base
+= 게임 화면: 자금, 직원, 병사의 능력치, 각 기지의 재고
+
+Game screen: the company's money
+= 게임 화면: 회사의 자금
+
+Avyanna
+= 아비아나
+
+Technicians
+= 기술자
+
+Stores
+= 재고
+
+Reputation level
+= 평판 레벨

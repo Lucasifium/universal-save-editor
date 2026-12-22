@@ -47088,3 +47088,219 @@ Game screen: which career championships are locked, and the races played and won
 
 Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
 = Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+
+Plates
+= Pratos
+
+<name>.sav from %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards\\<number>\\save. Money, and each hero's adventure points, weapon skills, talents and spells. Close the game first.
+= <name>.sav de %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards\\<number>\\save. O dinheiro e os pontos de aventura, perícias com armas, talentos e feitiços de cada herói. Feche o jogo antes.
+
+<name>.sav from Documents\\TransOcean\\Savegames. The company's money and reputation, and every ship's fuel and condition. Close the game first.
+= <name>.sav de Documents\\TransOcean\\Savegames. O dinheiro e a reputação da empresa, e o combustível e a condição de cada navio. Feche o jogo antes.
+
+A .sbsave mission save, or M<number>.sbfleet with the fleet a mission starts with, from Steam\\steamapps\\common\\Deserts of Kharak\\Win64\\out\\cloud. The resources to build and research with. Close the game first.
+= Um save de missão .sbsave, ou M<number>.sbfleet com a frota que começa uma missão, de Steam\\steamapps\\common\\Deserts of Kharak\\Win64\\out\\cloud. Os recursos para construir e pesquisar. Feche o jogo antes.
+
+mission.sav from Documents\\majesty2\\profiles\\<number>\\saves\\campaigns\\<save> for the gold in the treasury, or <number>.profile for the lords of the campaign. Close the game first.
+= mission.sav de Documents\\majesty2\\profiles\\<number>\\saves\\campaigns\\<save> para o ouro do tesouro, ou <number>.profile para os lordes da campanha. Feche o jogo antes.
+
+savegame.json from %USERPROFILE%\\AppData\\LocalLow\\Eden Games\\GCU2. Money, gold, tickets and rewinds. Close the game first.
+= savegame.json de %USERPROFILE%\\AppData\\LocalLow\\Eden Games\\GCU2. Dinheiro, ouro, bilhetes e retrocessos. Feche o jogo antes.
+
+player<number>.yaml from %USERPROFILE%\\AppData\\LocalLow\\Bigben Interactive\\Pro Fishing Simulator\\Save\\save. The money for rods, boats and trips, and the stars. Close the game first.
+= player<number>.yaml de %USERPROFILE%\\AppData\\LocalLow\\Bigben Interactive\\Pro Fishing Simulator\\Save\\save. O dinheiro para varas, barcos e viagens, e as estrelas. Feche o jogo antes.
+
+Game screen: money, supplies and each hero's adventure points, weapon skills, talents and spells
+= Tela do jogo: dinheiro, suprimentos e os pontos de aventura, perícias com armas, talentos e feitiços de cada herói
+
+Game screen: the company's money and reputation, and every ship's fuel and condition
+= Tela do jogo: o dinheiro e a reputação da empresa, e o combustível e a condição de cada navio
+
+Game screen: the construction and resource units of a mission or of the fleet carried into it
+= Tela do jogo: as unidades de construção e de recursos de uma missão ou da frota levada para ela
+
+Game screen: the gold of a mission, and the level, experience, health and gold of the campaign's lords
+= Tela do jogo: o ouro de uma missão, e o nível, a experiência, a vida e o ouro dos lordes da campanha
+
+Game screen: money, gold, tickets and rewinds
+= Tela do jogo: dinheiro, ouro, bilhetes e retrocessos
+
+Game screen: name, money and stars
+= Tela do jogo: nome, dinheiro e estrelas
+
+Ducats
+= Ducados
+
+Farthings
+= Centavos
+
+Unspent adventure points
+= Pontos de aventura não gastos
+
+Fencing weapons
+= Armas de esgrima
+
+Blunt weapons
+= Armas de contusão
+
+Two-handed blunt weapons
+= Armas de contusão de duas mãos
+
+Body control
+= Controle corporal
+
+Treat wounds
+= Tratar ferimentos
+
+Traps
+= Armadilhas
+
+Animal lore
+= Conhecimento de animais
+
+Eagle eye
+= Olho de águia
+
+Lightning Find You
+= Relâmpago, encontre-o
+
+Sure footing
+= Passo firme
+
+Witch's bile
+= Bile de bruxa
+
+Witch's spit
+= Saliva de bruxa
+
+Wrath of the elements
+= Fúria dos elementos
+
+Company name
+= Nome da empresa
+
+Contracts completed
+= Contratos cumpridos
+
+Ships
+= Navios
+
+Condition (0 to 1)
+= Condição (0 a 1)
+
+Fleet
+= Frota
+
+Construction units
+= Unidades de construção
+
+Resource units
+= Unidades de recursos
+
+Carrier health
+= Vida do porta-aviões
+
+Carrier health when repaired
+= Vida do porta-aviões reparado
+
+Lords
+= Lordes
+
+Rewinds
+= Retrocessos
+
+Armatrutz
+= Armatrutz
+
+Axxeleratus
+= Axxeleratus
+
+Balsam
+= Balsam
+
+Clarum Purum
+= Clarum Purum
+
+Corpofesso
+= Corpofesso
+
+Corpofrigo
+= Corpofrigo
+
+Ecliptifactus
+= Ecliptifactus
+
+Fortifex
+= Fortifex
+
+Ignifaxius
+= Ignifaxius
+
+Ignisphaero
+= Ignisphaero
+
+Karnifilo
+= Karnifilo
+
+<name>.empire_save from %APPDATA%\\The Creative Assembly\\Empire\\save_games. The treasury, the men and experience of your units, and the points put into each technology you can study. Close the game first.
+= <name>.empire_save de %APPDATA%\\The Creative Assembly\\Empire\\save_games. O tesouro, os homens e a experiência das suas unidades e os pontos investidos em cada tecnologia que você pode estudar. Feche o jogo antes.
+
+<name>.save from %APPDATA%\\The Creative Assembly\\Napoleon\\save_games. The treasury, the men and experience of your units, and the points put into each technology you can study. Close the game first.
+= <name>.save de %APPDATA%\\The Creative Assembly\\Napoleon\\save_games. O tesouro, os homens e a experiência das suas unidades e os pontos investidos em cada tecnologia que você pode estudar. Feche o jogo antes.
+
+X<number>.sav from Steam\\steamapps\\common\\x2 the threat\\save. The credits on your account. Close the game first.
+= X<number>.sav de Steam\\steamapps\\common\\x2 the threat\\save. Os créditos da sua conta. Feche o jogo antes.
+
+X<number>.sav from Documents\\Egosoft\\X3AP\\save. The credits on your account. Close the game first.
+= X<number>.sav de Documents\\Egosoft\\X3AP\\save. Os créditos da sua conta. Feche o jogo antes.
+
+X<number>.sav from Documents\\Egosoft\\X3\\save. The credits on your account. Close the game first.
+= X<number>.sav de Documents\\Egosoft\\X3\\save. Os créditos da sua conta. Feche o jogo antes.
+
+Game screen: every nation's treasury, the men and experience of your units, and your research points
+= Tela do jogo: o tesouro de cada nação, os homens e a experiência das suas unidades e seus pontos de pesquisa
+
+Game screen: the credits on your account
+= Tela do jogo: os créditos da sua conta
+
+Nation
+= Nação
+
+Men
+= Homens
+
+Technologies
+= Tecnologias
+
+All nations
+= Todas as nações
+
+ManualSave__slotData_<number>.d4s from %APPDATA%\\Kalypso Media\\Disciples Liberation\\Saves\\<Steam ID>. Avyanna's level and skill points, the gold, and the level of every unit you own. Close the game first.
+= ManualSave__slotData_<number>.d4s de %APPDATA%\\Kalypso Media\\Disciples Liberation\\Saves\\<Steam ID>. O nível e os pontos de habilidade de Avyanna, o ouro e o nível de todas as suas unidades. Feche o jogo antes.
+
+game.sav from Steam\\steamapps\\common\\UFO Extraterrestrials Gold\\data\\saves\\<slot>. The money, your scientists and technicians, every soldier's attributes and what each base has in store. Close the game first.
+= game.sav de Steam\\steamapps\\common\\UFO Extraterrestrials Gold\\data\\saves\\<slot>. O dinheiro, seus cientistas e técnicos, os atributos de cada soldado e o estoque de cada base. Feche o jogo antes.
+
+<company>.save from the Saves\\Games folder of the game. The company's money. Close the game first.
+= <company>.save da pasta Saves\\Games do jogo. O dinheiro da empresa. Feche o jogo antes.
+
+Game screen: Avyanna's level and skill points, gold, and every unit's level and experience
+= Tela do jogo: o nível e os pontos de habilidade de Avyanna, o ouro, e o nível e a experiência de cada unidade
+
+Game screen: money, staff, soldiers' attributes and the stores of each base
+= Tela do jogo: dinheiro, equipe, atributos dos soldados e o estoque de cada base
+
+Game screen: the company's money
+= Tela do jogo: o dinheiro da empresa
+
+Avyanna
+= Avyanna
+
+Technicians
+= Técnicos
+
+Stores
+= Estoque
+
+Reputation level
+= Nível de reputação

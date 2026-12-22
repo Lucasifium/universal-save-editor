@@ -22,6 +22,11 @@ pub mod bsii;
 pub mod dat1;
 pub mod sii;
 pub mod totalwar;
+pub mod totalwar1;
+pub mod xgames;
+pub mod ufoet;
+pub mod bussim16;
+pub mod disciples_liberation;
 pub mod mgsv;
 pub mod bsonf;
 pub mod civ5;
@@ -252,6 +257,7 @@ pub mod msgpack;
 pub mod powerwash;
 pub mod simcity4;
 pub mod starpoint;
+pub mod stream_parts;
 pub mod nightreign;
 pub mod ninesols;
 pub mod odin;
@@ -284,6 +290,8 @@ pub mod bsinfinite;
 pub mod ue3pkg;
 pub mod cbor;
 pub mod nbt;
+pub mod lz4net;
+pub mod majesty2;
 pub mod nrbf;
 pub mod fields;
 pub mod masseffect;
@@ -1338,6 +1346,13 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         (simcity4::looks, simcity4::parse),
         (powerwash::looks, powerwash::parse),
         (starpoint::looks, starpoint::parse),
+        (majesty2::looks, majesty2::parse),
+        (totalwar1::looks, totalwar1::parse),
+        (xgames::looks, xgames::parse),
+        (ufoet::looks, ufoet::parse),
+        (bussim16::looks, bussim16::parse),
+        (disciples_liberation::looks, disciples_liberation::parse),
+        (stream_parts::looks, stream_parts::parse),
     ] {
         if looks(d) {
             if let Some(t) = parse(d) {

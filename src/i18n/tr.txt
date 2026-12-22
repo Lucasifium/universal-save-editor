@@ -47086,3 +47086,219 @@ Game screen: which career championships are locked, and the races played and won
 
 Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
 = Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+
+Plates
+= Tabaklar
+
+<name>.sav from %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards\\<number>\\save. Money, and each hero's adventure points, weapon skills, talents and spells. Close the game first.
+= <name>.sav, %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards\\<number>\\save. Para ve her kahramanın macera puanları, silah becerileri, yetenekleri ve büyüleri. Önce oyunu kapatın.
+
+<name>.sav from Documents\\TransOcean\\Savegames. The company's money and reputation, and every ship's fuel and condition. Close the game first.
+= <name>.sav, Documents\\TransOcean\\Savegames. Şirketin parası ve itibarı, her geminin yakıtı ve durumu. Önce oyunu kapatın.
+
+A .sbsave mission save, or M<number>.sbfleet with the fleet a mission starts with, from Steam\\steamapps\\common\\Deserts of Kharak\\Win64\\out\\cloud. The resources to build and research with. Close the game first.
+= Bir .sbsave görev kaydı ya da görevin başladığı filoyu tutan M<number>.sbfleet, Steam\\steamapps\\common\\Deserts of Kharak\\Win64\\out\\cloud. İnşaat ve araştırma için kaynaklar. Önce oyunu kapatın.
+
+mission.sav from Documents\\majesty2\\profiles\\<number>\\saves\\campaigns\\<save> for the gold in the treasury, or <number>.profile for the lords of the campaign. Close the game first.
+= Hazinedeki altın için mission.sav, Documents\\majesty2\\profiles\\<number>\\saves\\campaigns\\<save>; seferin lordları için <number>.profile. Önce oyunu kapatın.
+
+savegame.json from %USERPROFILE%\\AppData\\LocalLow\\Eden Games\\GCU2. Money, gold, tickets and rewinds. Close the game first.
+= savegame.json, %USERPROFILE%\\AppData\\LocalLow\\Eden Games\\GCU2. Para, altın, biletler ve geri sarmalar. Önce oyunu kapatın.
+
+player<number>.yaml from %USERPROFILE%\\AppData\\LocalLow\\Bigben Interactive\\Pro Fishing Simulator\\Save\\save. The money for rods, boats and trips, and the stars. Close the game first.
+= player<number>.yaml, %USERPROFILE%\\AppData\\LocalLow\\Bigben Interactive\\Pro Fishing Simulator\\Save\\save. Oltalar, tekneler ve geziler için para ile yıldızlar. Önce oyunu kapatın.
+
+Game screen: money, supplies and each hero's adventure points, weapon skills, talents and spells
+= Oyun ekranı: para, erzak ve her kahramanın macera puanları, silah becerileri, yetenekleri ve büyüleri
+
+Game screen: the company's money and reputation, and every ship's fuel and condition
+= Oyun ekranı: şirketin parası ve itibarı, her geminin yakıtı ve durumu
+
+Game screen: the construction and resource units of a mission or of the fleet carried into it
+= Oyun ekranı: bir görevin ya da o göreve taşınan filonun inşaat ve kaynak birimleri
+
+Game screen: the gold of a mission, and the level, experience, health and gold of the campaign's lords
+= Oyun ekranı: bir görevin altını ile seferdeki lordların seviyesi, deneyimi, sağlığı ve altını
+
+Game screen: money, gold, tickets and rewinds
+= Oyun ekranı: para, altın, biletler ve geri sarmalar
+
+Game screen: name, money and stars
+= Oyun ekranı: ad, para ve yıldızlar
+
+Ducats
+= Duka
+
+Farthings
+= Metelik
+
+Unspent adventure points
+= Harcanmamış macera puanı
+
+Fencing weapons
+= Eskrim silahları
+
+Blunt weapons
+= Künt silahlar
+
+Two-handed blunt weapons
+= Çift elli künt silahlar
+
+Body control
+= Beden kontrolü
+
+Treat wounds
+= Yara tedavisi
+
+Traps
+= Tuzaklar
+
+Animal lore
+= Hayvan bilgisi
+
+Eagle eye
+= Kartal gözü
+
+Lightning Find You
+= Şimşek seni bulsun
+
+Sure footing
+= Sağlam adım
+
+Witch's bile
+= Cadı safrası
+
+Witch's spit
+= Cadı tükürüğü
+
+Wrath of the elements
+= Elementlerin gazabı
+
+Company name
+= Şirket adı
+
+Contracts completed
+= Tamamlanan sözleşmeler
+
+Ships
+= Gemiler
+
+Condition (0 to 1)
+= Durum (0-1)
+
+Fleet
+= Filo
+
+Construction units
+= İnşaat birimleri
+
+Resource units
+= Kaynak birimleri
+
+Carrier health
+= Taşıyıcı sağlığı
+
+Carrier health when repaired
+= Onarılmış taşıyıcı sağlığı
+
+Lords
+= Lordlar
+
+Rewinds
+= Geri sarmalar
+
+Armatrutz
+= Armatrutz
+
+Axxeleratus
+= Axxeleratus
+
+Balsam
+= Balsam
+
+Clarum Purum
+= Clarum Purum
+
+Corpofesso
+= Corpofesso
+
+Corpofrigo
+= Corpofrigo
+
+Ecliptifactus
+= Ecliptifactus
+
+Fortifex
+= Fortifex
+
+Ignifaxius
+= Ignifaxius
+
+Ignisphaero
+= Ignisphaero
+
+Karnifilo
+= Karnifilo
+
+<name>.empire_save from %APPDATA%\\The Creative Assembly\\Empire\\save_games. The treasury, the men and experience of your units, and the points put into each technology you can study. Close the game first.
+= <name>.empire_save, %APPDATA%\\The Creative Assembly\\Empire\\save_games. Hazine, birliklerinizin asker sayısı ve deneyimi ile araştırabileceğiniz her teknolojiye verilen puanlar. Önce oyunu kapatın.
+
+<name>.save from %APPDATA%\\The Creative Assembly\\Napoleon\\save_games. The treasury, the men and experience of your units, and the points put into each technology you can study. Close the game first.
+= <name>.save, %APPDATA%\\The Creative Assembly\\Napoleon\\save_games. Hazine, birliklerinizin asker sayısı ve deneyimi ile araştırabileceğiniz her teknolojiye verilen puanlar. Önce oyunu kapatın.
+
+X<number>.sav from Steam\\steamapps\\common\\x2 the threat\\save. The credits on your account. Close the game first.
+= X<number>.sav, Steam\\steamapps\\common\\x2 the threat\\save. Hesabınızdaki krediler. Önce oyunu kapatın.
+
+X<number>.sav from Documents\\Egosoft\\X3AP\\save. The credits on your account. Close the game first.
+= X<number>.sav, Documents\\Egosoft\\X3AP\\save. Hesabınızdaki krediler. Önce oyunu kapatın.
+
+X<number>.sav from Documents\\Egosoft\\X3\\save. The credits on your account. Close the game first.
+= X<number>.sav, Documents\\Egosoft\\X3\\save. Hesabınızdaki krediler. Önce oyunu kapatın.
+
+Game screen: every nation's treasury, the men and experience of your units, and your research points
+= Oyun ekranı: her ülkenin hazinesi, birliklerinizin asker sayısı ve deneyimi ile araştırma puanlarınız
+
+Game screen: the credits on your account
+= Oyun ekranı: hesabınızdaki krediler
+
+Nation
+= Ülke
+
+Men
+= Askerler
+
+Technologies
+= Teknolojiler
+
+All nations
+= Tüm ülkeler
+
+ManualSave__slotData_<number>.d4s from %APPDATA%\\Kalypso Media\\Disciples Liberation\\Saves\\<Steam ID>. Avyanna's level and skill points, the gold, and the level of every unit you own. Close the game first.
+= ManualSave__slotData_<number>.d4s, %APPDATA%\\Kalypso Media\\Disciples Liberation\\Saves\\<Steam ID>. Avyanna'nın seviyesi ve yetenek puanları, altın ve sahip olduğunuz her birliğin seviyesi. Önce oyunu kapatın.
+
+game.sav from Steam\\steamapps\\common\\UFO Extraterrestrials Gold\\data\\saves\\<slot>. The money, your scientists and technicians, every soldier's attributes and what each base has in store. Close the game first.
+= game.sav, Steam\\steamapps\\common\\UFO Extraterrestrials Gold\\data\\saves\\<slot>. Para, bilim insanlarınız ve teknisyenleriniz, her askerin nitelikleri ve her üssün deposu. Önce oyunu kapatın.
+
+<company>.save from the Saves\\Games folder of the game. The company's money. Close the game first.
+= <company>.save, oyunun Saves\\Games klasöründe. Şirketin parası. Önce oyunu kapatın.
+
+Game screen: Avyanna's level and skill points, gold, and every unit's level and experience
+= Oyun ekranı: Avyanna'nın seviyesi ve yetenek puanları, altın, her birliğin seviyesi ve deneyimi
+
+Game screen: money, staff, soldiers' attributes and the stores of each base
+= Oyun ekranı: para, personel, askerlerin nitelikleri ve her üssün deposu
+
+Game screen: the company's money
+= Oyun ekranı: şirketin parası
+
+Avyanna
+= Avyanna
+
+Technicians
+= Teknisyenler
+
+Stores
+= Depolar
+
+Reputation level
+= İtibar seviyesi

@@ -48,7 +48,7 @@ cols = [
     ["Bread basket", "/mIngredients/EIngredients::EIG_BreadBasket"],
     ["Bread", "/mIngredients/EIngredients::EIG_Bread"],
     ["Coffee", "/mIngredients/EIngredients::EIG_Coffee"],
-    ["Plate", "/mIngredients/EIngredients::EIG_Plate"],
+    ["Plates", "/mIngredients/EIngredients::EIG_Plate"],
     ["Potato", "/mIngredients/EIngredients::EIG_Potato"],
     ["Pepper", "/mIngredients/EIngredients::EIG_Pepper"],
     ["Salt", "/mIngredients/EIngredients::EIG_Salt"],

@@ -521,15 +521,22 @@ fn kind_name(root_type: &str, view: &Value) -> &'static str {
         (Some("GameInstance"), Some("BigAmbitions")) => "Big Ambitions save",
         (Some("SaveGame"), Some("Assembly-CSharp")) if view.get("_currency").is_some() => "Spiritfarer save",
         (Some("MetaSaveData"), Some("Assembly-CSharp")) if view.get("NumResources").is_some() => "BALL x PIT save",
+        (Some("DataCentral"), Some("Assembly-CSharp")) if view.pointer("/Player/UnspentSkillPoints").is_some() => super::disciples_liberation::KIND,
         _ => "Odin Serializer data",
     }
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    if !looks(d) {
+    parse_after(d, 0)
+}
+
+/// Reads a save with a header of `head` bytes in front.
+pub fn parse_after(d: &[u8], head: usize) -> Result<TreeDoc, String> {
+    if !d.get(head..).is_some_and(looks) {
         return Err("not an Odin Serializer save".into());
     }
     let mut w = Walk::new(d);
+    w.pos = head;
     // Usually one node; a game that writes its values one by one has several, each with a name.
     let mut roots = vec![];
     while w.pos < d.len() && !(w.pos + 1 == d.len() && d[w.pos] == 0x31) {

@@ -47241,3 +47241,219 @@ Game screen: which career championships are locked, and the races played and won
 
 Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
 = Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+
+Plates
+= Assiettes
+
+<name>.sav from %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards\\<number>\\save. Money, and each hero's adventure points, weapon skills, talents and spells. Close the game first.
+= <name>.sav dans %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards\\<number>\\save. L'argent, ainsi que les points d'aventure, compétences d'armes, talents et sorts de chaque héros. Fermez d'abord le jeu.
+
+<name>.sav from Documents\\TransOcean\\Savegames. The company's money and reputation, and every ship's fuel and condition. Close the game first.
+= <name>.sav dans Documents\\TransOcean\\Savegames. L'argent et la réputation de l'entreprise, ainsi que le carburant et l'état de chaque navire. Fermez d'abord le jeu.
+
+A .sbsave mission save, or M<number>.sbfleet with the fleet a mission starts with, from Steam\\steamapps\\common\\Deserts of Kharak\\Win64\\out\\cloud. The resources to build and research with. Close the game first.
+= Une sauvegarde de mission .sbsave, ou M<number>.sbfleet avec la flotte au départ d'une mission, dans Steam\\steamapps\\common\\Deserts of Kharak\\Win64\\out\\cloud. Les ressources pour construire et rechercher. Fermez d'abord le jeu.
+
+mission.sav from Documents\\majesty2\\profiles\\<number>\\saves\\campaigns\\<save> for the gold in the treasury, or <number>.profile for the lords of the campaign. Close the game first.
+= mission.sav dans Documents\\majesty2\\profiles\\<number>\\saves\\campaigns\\<save> pour l'or du trésor, ou <number>.profile pour les seigneurs de la campagne. Fermez d'abord le jeu.
+
+savegame.json from %USERPROFILE%\\AppData\\LocalLow\\Eden Games\\GCU2. Money, gold, tickets and rewinds. Close the game first.
+= savegame.json dans %USERPROFILE%\\AppData\\LocalLow\\Eden Games\\GCU2. Argent, or, tickets et retours en arrière. Fermez d'abord le jeu.
+
+player<number>.yaml from %USERPROFILE%\\AppData\\LocalLow\\Bigben Interactive\\Pro Fishing Simulator\\Save\\save. The money for rods, boats and trips, and the stars. Close the game first.
+= player<number>.yaml dans %USERPROFILE%\\AppData\\LocalLow\\Bigben Interactive\\Pro Fishing Simulator\\Save\\save. L'argent pour les cannes, les bateaux et les sorties, ainsi que les étoiles. Fermez d'abord le jeu.
+
+Game screen: money, supplies and each hero's adventure points, weapon skills, talents and spells
+= Écran de jeu : l'argent, les provisions et les points d'aventure, compétences d'armes, talents et sorts de chaque héros
+
+Game screen: the company's money and reputation, and every ship's fuel and condition
+= Écran de jeu : l'argent et la réputation de l'entreprise, ainsi que le carburant et l'état de chaque navire
+
+Game screen: the construction and resource units of a mission or of the fleet carried into it
+= Écran de jeu : les unités de construction et de ressources d'une mission ou de la flotte qui y arrive
+
+Game screen: the gold of a mission, and the level, experience, health and gold of the campaign's lords
+= Écran de jeu : l'or d'une mission, ainsi que le niveau, l'expérience, la santé et l'or des seigneurs de la campagne
+
+Game screen: money, gold, tickets and rewinds
+= Écran de jeu : argent, or, tickets et retours en arrière
+
+Game screen: name, money and stars
+= Écran de jeu : nom, argent et étoiles
+
+Ducats
+= Ducats
+
+Farthings
+= Liards
+
+Unspent adventure points
+= Points d'aventure non dépensés
+
+Fencing weapons
+= Armes d'escrime
+
+Blunt weapons
+= Armes contondantes
+
+Two-handed blunt weapons
+= Armes contondantes à deux mains
+
+Body control
+= Maîtrise du corps
+
+Treat wounds
+= Soigner les blessures
+
+Traps
+= Pièges
+
+Animal lore
+= Connaissance des animaux
+
+Eagle eye
+= Œil d'aigle
+
+Lightning Find You
+= Que l'éclair te trouve
+
+Sure footing
+= Pied sûr
+
+Witch's bile
+= Bile de sorcière
+
+Witch's spit
+= Salive de sorcière
+
+Wrath of the elements
+= Colère des éléments
+
+Company name
+= Nom de l'entreprise
+
+Contracts completed
+= Contrats remplis
+
+Ships
+= Navires
+
+Condition (0 to 1)
+= État (0 à 1)
+
+Fleet
+= Flotte
+
+Construction units
+= Unités de construction
+
+Resource units
+= Unités de ressources
+
+Carrier health
+= Santé du porte-véhicules
+
+Carrier health when repaired
+= Santé du porte-véhicules réparé
+
+Lords
+= Seigneurs
+
+Rewinds
+= Retours en arrière
+
+Armatrutz
+= Armatrutz
+
+Axxeleratus
+= Axxeleratus
+
+Balsam
+= Balsam
+
+Clarum Purum
+= Clarum Purum
+
+Corpofesso
+= Corpofesso
+
+Corpofrigo
+= Corpofrigo
+
+Ecliptifactus
+= Ecliptifactus
+
+Fortifex
+= Fortifex
+
+Ignifaxius
+= Ignifaxius
+
+Ignisphaero
+= Ignisphaero
+
+Karnifilo
+= Karnifilo
+
+<name>.empire_save from %APPDATA%\\The Creative Assembly\\Empire\\save_games. The treasury, the men and experience of your units, and the points put into each technology you can study. Close the game first.
+= <name>.empire_save dans %APPDATA%\\The Creative Assembly\\Empire\\save_games. Le trésor, les hommes et l'expérience de vos unités, et les points investis dans chaque technologie que vous pouvez étudier. Fermez d'abord le jeu.
+
+<name>.save from %APPDATA%\\The Creative Assembly\\Napoleon\\save_games. The treasury, the men and experience of your units, and the points put into each technology you can study. Close the game first.
+= <name>.save dans %APPDATA%\\The Creative Assembly\\Napoleon\\save_games. Le trésor, les hommes et l'expérience de vos unités, et les points investis dans chaque technologie que vous pouvez étudier. Fermez d'abord le jeu.
+
+X<number>.sav from Steam\\steamapps\\common\\x2 the threat\\save. The credits on your account. Close the game first.
+= X<number>.sav dans Steam\\steamapps\\common\\x2 the threat\\save. Les crédits de votre compte. Fermez d'abord le jeu.
+
+X<number>.sav from Documents\\Egosoft\\X3AP\\save. The credits on your account. Close the game first.
+= X<number>.sav dans Documents\\Egosoft\\X3AP\\save. Les crédits de votre compte. Fermez d'abord le jeu.
+
+X<number>.sav from Documents\\Egosoft\\X3\\save. The credits on your account. Close the game first.
+= X<number>.sav dans Documents\\Egosoft\\X3\\save. Les crédits de votre compte. Fermez d'abord le jeu.
+
+Game screen: every nation's treasury, the men and experience of your units, and your research points
+= Écran de jeu : le trésor de chaque nation, les hommes et l'expérience de vos unités, et vos points de recherche
+
+Game screen: the credits on your account
+= Écran de jeu : les crédits de votre compte
+
+Nation
+= Nation
+
+Men
+= Hommes
+
+Technologies
+= Technologies
+
+All nations
+= Toutes les nations
+
+ManualSave__slotData_<number>.d4s from %APPDATA%\\Kalypso Media\\Disciples Liberation\\Saves\\<Steam ID>. Avyanna's level and skill points, the gold, and the level of every unit you own. Close the game first.
+= ManualSave__slotData_<number>.d4s dans %APPDATA%\\Kalypso Media\\Disciples Liberation\\Saves\\<Steam ID>. Le niveau et les points de compétence d'Avyanna, l'or et le niveau de toutes vos unités. Fermez d'abord le jeu.
+
+game.sav from Steam\\steamapps\\common\\UFO Extraterrestrials Gold\\data\\saves\\<slot>. The money, your scientists and technicians, every soldier's attributes and what each base has in store. Close the game first.
+= game.sav dans Steam\\steamapps\\common\\UFO Extraterrestrials Gold\\data\\saves\\<slot>. L'argent, vos scientifiques et techniciens, les attributs de chaque soldat et les réserves de chaque base. Fermez d'abord le jeu.
+
+<company>.save from the Saves\\Games folder of the game. The company's money. Close the game first.
+= <company>.save dans le dossier Saves\\Games du jeu. L'argent de l'entreprise. Fermez d'abord le jeu.
+
+Game screen: Avyanna's level and skill points, gold, and every unit's level and experience
+= Écran de jeu : le niveau et les points de compétence d'Avyanna, l'or, ainsi que le niveau et l'expérience de chaque unité
+
+Game screen: money, staff, soldiers' attributes and the stores of each base
+= Écran de jeu : argent, personnel, attributs des soldats et réserves de chaque base
+
+Game screen: the company's money
+= Écran de jeu : l'argent de l'entreprise
+
+Avyanna
+= Avyanna
+
+Technicians
+= Techniciens
+
+Stores
+= Réserves
+
+Reputation level
+= Niveau de réputation

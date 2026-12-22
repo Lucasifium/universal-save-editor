@@ -47230,3 +47230,219 @@ Game screen: which career championships are locked, and the races played and won
 
 Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
 = Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+
+Plates
+= 皿
+
+<name>.sav from %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards\\<number>\\save. Money, and each hero's adventure points, weapon skills, talents and spells. Close the game first.
+= <name>.sav： %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards\\<number>\\save。お金と、各ヒーローの冒険ポイント、武器スキル、才能、呪文。先にゲームを終了してください。
+
+<name>.sav from Documents\\TransOcean\\Savegames. The company's money and reputation, and every ship's fuel and condition. Close the game first.
+= <name>.sav： Documents\\TransOcean\\Savegames。会社の資金と評判、各船の燃料と状態。先にゲームを終了してください。
+
+A .sbsave mission save, or M<number>.sbfleet with the fleet a mission starts with, from Steam\\steamapps\\common\\Deserts of Kharak\\Win64\\out\\cloud. The resources to build and research with. Close the game first.
+= ミッションのセーブ（.sbsave）、またはミッション開始時の艦隊が入った M<number>.sbfleet： Steam\\steamapps\\common\\Deserts of Kharak\\Win64\\out\\cloud。建造と研究に使う資源。先にゲームを終了してください。
+
+mission.sav from Documents\\majesty2\\profiles\\<number>\\saves\\campaigns\\<save> for the gold in the treasury, or <number>.profile for the lords of the campaign. Close the game first.
+= 国庫のゴールドは mission.sav： Documents\\majesty2\\profiles\\<number>\\saves\\campaigns\\<save>、キャンペーンのロードは <number>.profile。先にゲームを終了してください。
+
+savegame.json from %USERPROFILE%\\AppData\\LocalLow\\Eden Games\\GCU2. Money, gold, tickets and rewinds. Close the game first.
+= savegame.json： %USERPROFILE%\\AppData\\LocalLow\\Eden Games\\GCU2。お金、ゴールド、チケット、巻き戻し。先にゲームを終了してください。
+
+player<number>.yaml from %USERPROFILE%\\AppData\\LocalLow\\Bigben Interactive\\Pro Fishing Simulator\\Save\\save. The money for rods, boats and trips, and the stars. Close the game first.
+= player<number>.yaml： %USERPROFILE%\\AppData\\LocalLow\\Bigben Interactive\\Pro Fishing Simulator\\Save\\save。釣り竿、ボート、釣行に使うお金と、スターの数。先にゲームを終了してください。
+
+Game screen: money, supplies and each hero's adventure points, weapon skills, talents and spells
+= ゲーム画面: お金、補給品、各ヒーローの冒険ポイント、武器スキル、才能、呪文
+
+Game screen: the company's money and reputation, and every ship's fuel and condition
+= ゲーム画面: 会社の資金と評判、各船の燃料と状態
+
+Game screen: the construction and resource units of a mission or of the fleet carried into it
+= ゲーム画面: ミッション、またはそこへ引き継ぐ艦隊の建設ユニットと資源ユニット
+
+Game screen: the gold of a mission, and the level, experience, health and gold of the campaign's lords
+= ゲーム画面: ミッションのゴールドと、キャンペーンのロードのレベル、経験値、体力、ゴールド
+
+Game screen: money, gold, tickets and rewinds
+= ゲーム画面: お金、ゴールド、チケット、巻き戻し
+
+Game screen: name, money and stars
+= ゲーム画面: 名前、お金、スターの数
+
+Ducats
+= ダカット
+
+Farthings
+= ファージング
+
+Unspent adventure points
+= 未使用の冒険ポイント
+
+Fencing weapons
+= 剣術武器
+
+Blunt weapons
+= 鈍器
+
+Two-handed blunt weapons
+= 両手鈍器
+
+Body control
+= 身体制御
+
+Treat wounds
+= 傷の手当て
+
+Traps
+= 罠
+
+Animal lore
+= 動物の知識
+
+Eagle eye
+= 鷹の目
+
+Lightning Find You
+= 稲妻の探知
+
+Sure footing
+= 確かな足取り
+
+Witch's bile
+= 魔女の胆汁
+
+Witch's spit
+= 魔女の唾
+
+Wrath of the elements
+= 精霊の怒り
+
+Company name
+= 会社名
+
+Contracts completed
+= 完了した契約
+
+Ships
+= 船
+
+Condition (0 to 1)
+= 状態（0～1）
+
+Fleet
+= 艦隊
+
+Construction units
+= 建設ユニット
+
+Resource units
+= 資源ユニット
+
+Carrier health
+= 空母の耐久力
+
+Carrier health when repaired
+= 修理後の空母の耐久力
+
+Lords
+= ロード
+
+Rewinds
+= 巻き戻し
+
+Armatrutz
+= Armatrutz
+
+Axxeleratus
+= Axxeleratus
+
+Balsam
+= Balsam
+
+Clarum Purum
+= Clarum Purum
+
+Corpofesso
+= Corpofesso
+
+Corpofrigo
+= Corpofrigo
+
+Ecliptifactus
+= Ecliptifactus
+
+Fortifex
+= Fortifex
+
+Ignifaxius
+= Ignifaxius
+
+Ignisphaero
+= Ignisphaero
+
+Karnifilo
+= Karnifilo
+
+<name>.empire_save from %APPDATA%\\The Creative Assembly\\Empire\\save_games. The treasury, the men and experience of your units, and the points put into each technology you can study. Close the game first.
+= %APPDATA%\\The Creative Assembly\\Empire\\save_games の <name>.empire_save。国庫、部隊の兵数と経験、研究できる各技術に入れたポイント。先にゲームを終了してください。
+
+<name>.save from %APPDATA%\\The Creative Assembly\\Napoleon\\save_games. The treasury, the men and experience of your units, and the points put into each technology you can study. Close the game first.
+= %APPDATA%\\The Creative Assembly\\Napoleon\\save_games の <name>.save。国庫、部隊の兵数と経験、研究できる各技術に入れたポイント。先にゲームを終了してください。
+
+X<number>.sav from Steam\\steamapps\\common\\x2 the threat\\save. The credits on your account. Close the game first.
+= Steam\\steamapps\\common\\x2 the threat\\save の X<number>.sav。口座のクレジット。先にゲームを終了してください。
+
+X<number>.sav from Documents\\Egosoft\\X3AP\\save. The credits on your account. Close the game first.
+= Documents\\Egosoft\\X3AP\\save の X<number>.sav。口座のクレジット。先にゲームを終了してください。
+
+X<number>.sav from Documents\\Egosoft\\X3\\save. The credits on your account. Close the game first.
+= Documents\\Egosoft\\X3\\save の X<number>.sav。口座のクレジット。先にゲームを終了してください。
+
+Game screen: every nation's treasury, the men and experience of your units, and your research points
+= ゲーム画面: 各国の国庫、部隊の兵数と経験、研究ポイント
+
+Game screen: the credits on your account
+= ゲーム画面: 口座のクレジット
+
+Nation
+= 国家
+
+Men
+= 兵数
+
+Technologies
+= 技術
+
+All nations
+= すべての国家
+
+ManualSave__slotData_<number>.d4s from %APPDATA%\\Kalypso Media\\Disciples Liberation\\Saves\\<Steam ID>. Avyanna's level and skill points, the gold, and the level of every unit you own. Close the game first.
+= %APPDATA%\\Kalypso Media\\Disciples Liberation\\Saves\\<Steam ID> の ManualSave__slotData_<number>.d4s。アヴィアンナのレベルとスキルポイント、ゴールド、所有する全ユニットのレベル。先にゲームを終了してください。
+
+game.sav from Steam\\steamapps\\common\\UFO Extraterrestrials Gold\\data\\saves\\<slot>. The money, your scientists and technicians, every soldier's attributes and what each base has in store. Close the game first.
+= Steam\\steamapps\\common\\UFO Extraterrestrials Gold\\data\\saves\\<slot> の game.sav。資金、科学者と技術者、各兵士の能力値、各基地の在庫。先にゲームを終了してください。
+
+<company>.save from the Saves\\Games folder of the game. The company's money. Close the game first.
+= ゲームの Saves\\Games フォルダーにある <company>.save。会社の資金。先にゲームを終了してください。
+
+Game screen: Avyanna's level and skill points, gold, and every unit's level and experience
+= ゲーム画面: アヴィアンナのレベルとスキルポイント、ゴールド、全ユニットのレベルと経験値
+
+Game screen: money, staff, soldiers' attributes and the stores of each base
+= ゲーム画面: 資金、スタッフ、兵士の能力値、各基地の在庫
+
+Game screen: the company's money
+= ゲーム画面: 会社の資金
+
+Avyanna
+= アヴィアンナ
+
+Technicians
+= 技術者
+
+Stores
+= 在庫
+
+Reputation level
+= 評判レベル

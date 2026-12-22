@@ -47081,3 +47081,219 @@ Game screen: which career championships are locked, and the races played and won
 
 Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
 = Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+
+Plates
+= 盤子
+
+<name>.sav from %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards\\<number>\\save. Money, and each hero's adventure points, weapon skills, talents and spells. Close the game first.
+= <name>.sav，位於 %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards\\<number>\\save。金錢，以及每位英雄的冒險點數、武器技能、天賦和法術。請先關閉遊戲。
+
+<name>.sav from Documents\\TransOcean\\Savegames. The company's money and reputation, and every ship's fuel and condition. Close the game first.
+= <name>.sav，位於 Documents\\TransOcean\\Savegames。公司的資金和聲望，以及每艘船的燃料和狀況。請先關閉遊戲。
+
+A .sbsave mission save, or M<number>.sbfleet with the fleet a mission starts with, from Steam\\steamapps\\common\\Deserts of Kharak\\Win64\\out\\cloud. The resources to build and research with. Close the game first.
+= 任務存檔 .sbsave，或儲存任務開始時艦隊的 M<number>.sbfleet，位於 Steam\\steamapps\\common\\Deserts of Kharak\\Win64\\out\\cloud。用於建造和研究的資源。請先關閉遊戲。
+
+mission.sav from Documents\\majesty2\\profiles\\<number>\\saves\\campaigns\\<save> for the gold in the treasury, or <number>.profile for the lords of the campaign. Close the game first.
+= 國庫的黃金見 mission.sav，位於 Documents\\majesty2\\profiles\\<number>\\saves\\campaigns\\<save>；戰役中的領主見 <number>.profile。請先關閉遊戲。
+
+savegame.json from %USERPROFILE%\\AppData\\LocalLow\\Eden Games\\GCU2. Money, gold, tickets and rewinds. Close the game first.
+= savegame.json，位於 %USERPROFILE%\\AppData\\LocalLow\\Eden Games\\GCU2。金錢、黃金、票券和倒帶次數。請先關閉遊戲。
+
+player<number>.yaml from %USERPROFILE%\\AppData\\LocalLow\\Bigben Interactive\\Pro Fishing Simulator\\Save\\save. The money for rods, boats and trips, and the stars. Close the game first.
+= player<number>.yaml，位於 %USERPROFILE%\\AppData\\LocalLow\\Bigben Interactive\\Pro Fishing Simulator\\Save\\save。用於購買魚竿、船隻和出行的金錢，以及星星。請先關閉遊戲。
+
+Game screen: money, supplies and each hero's adventure points, weapon skills, talents and spells
+= 遊戲介面：金錢、補給，以及每位英雄的冒險點數、武器技能、天賦和法術
+
+Game screen: the company's money and reputation, and every ship's fuel and condition
+= 遊戲介面：公司的資金和聲望，以及每艘船的燃料和狀況
+
+Game screen: the construction and resource units of a mission or of the fleet carried into it
+= 遊戲介面：任務或帶入任務的艦隊的建造單位和資源單位
+
+Game screen: the gold of a mission, and the level, experience, health and gold of the campaign's lords
+= 遊戲介面：任務中的黃金，以及戰役領主的等級、經驗、生命值和黃金
+
+Game screen: money, gold, tickets and rewinds
+= 遊戲介面：金錢、黃金、票券和倒帶次數
+
+Game screen: name, money and stars
+= 遊戲介面：名字、金錢和星星
+
+Ducats
+= 杜卡特
+
+Farthings
+= 法尋
+
+Unspent adventure points
+= 未使用的冒險點數
+
+Fencing weapons
+= 擊劍武器
+
+Blunt weapons
+= 鈍器
+
+Two-handed blunt weapons
+= 雙手鈍器
+
+Body control
+= 身體控制
+
+Treat wounds
+= 治療傷口
+
+Traps
+= 陷阱
+
+Animal lore
+= 動物知識
+
+Eagle eye
+= 鷹眼
+
+Lightning Find You
+= 閃電尋蹤
+
+Sure footing
+= 穩固步伐
+
+Witch's bile
+= 女巫膽汁
+
+Witch's spit
+= 女巫唾液
+
+Wrath of the elements
+= 元素之怒
+
+Company name
+= 公司名稱
+
+Contracts completed
+= 已完成的合同
+
+Ships
+= 船隻
+
+Condition (0 to 1)
+= 狀況（0 到 1）
+
+Fleet
+= 艦隊
+
+Construction units
+= 建造單位
+
+Resource units
+= 資源單位
+
+Carrier health
+= 母艦生命值
+
+Carrier health when repaired
+= 修復後的母艦生命值
+
+Lords
+= 領主
+
+Rewinds
+= 倒帶次數
+
+Armatrutz
+= Armatrutz
+
+Axxeleratus
+= Axxeleratus
+
+Balsam
+= Balsam
+
+Clarum Purum
+= Clarum Purum
+
+Corpofesso
+= Corpofesso
+
+Corpofrigo
+= Corpofrigo
+
+Ecliptifactus
+= Ecliptifactus
+
+Fortifex
+= Fortifex
+
+Ignifaxius
+= Ignifaxius
+
+Ignisphaero
+= Ignisphaero
+
+Karnifilo
+= Karnifilo
+
+<name>.empire_save from %APPDATA%\\The Creative Assembly\\Empire\\save_games. The treasury, the men and experience of your units, and the points put into each technology you can study. Close the game first.
+= <name>.empire_save，位於 %APPDATA%\\The Creative Assembly\\Empire\\save_games。國庫、部隊的人數和經驗，以及投入每項可研究科技的點數。請先關閉遊戲。
+
+<name>.save from %APPDATA%\\The Creative Assembly\\Napoleon\\save_games. The treasury, the men and experience of your units, and the points put into each technology you can study. Close the game first.
+= <name>.save，位於 %APPDATA%\\The Creative Assembly\\Napoleon\\save_games。國庫、部隊的人數和經驗，以及投入每項可研究科技的點數。請先關閉遊戲。
+
+X<number>.sav from Steam\\steamapps\\common\\x2 the threat\\save. The credits on your account. Close the game first.
+= X<number>.sav，位於 Steam\\steamapps\\common\\x2 the threat\\save。賬戶裡的信用點。請先關閉遊戲。
+
+X<number>.sav from Documents\\Egosoft\\X3AP\\save. The credits on your account. Close the game first.
+= X<number>.sav，位於 Documents\\Egosoft\\X3AP\\save。賬戶裡的信用點。請先關閉遊戲。
+
+X<number>.sav from Documents\\Egosoft\\X3\\save. The credits on your account. Close the game first.
+= X<number>.sav，位於 Documents\\Egosoft\\X3\\save。賬戶裡的信用點。請先關閉遊戲。
+
+Game screen: every nation's treasury, the men and experience of your units, and your research points
+= 遊戲介面：每個國家的國庫、部隊的人數和經驗，以及研究點數
+
+Game screen: the credits on your account
+= 遊戲介面：賬戶裡的信用點
+
+Nation
+= 國家
+
+Men
+= 人數
+
+Technologies
+= 科技
+
+All nations
+= 所有國家
+
+ManualSave__slotData_<number>.d4s from %APPDATA%\\Kalypso Media\\Disciples Liberation\\Saves\\<Steam ID>. Avyanna's level and skill points, the gold, and the level of every unit you own. Close the game first.
+= ManualSave__slotData_<number>.d4s，位於 %APPDATA%\\Kalypso Media\\Disciples Liberation\\Saves\\<Steam ID>。阿維安娜的等級和技能點、金幣，以及你擁有的每個單位的等級。請先關閉遊戲。
+
+game.sav from Steam\\steamapps\\common\\UFO Extraterrestrials Gold\\data\\saves\\<slot>. The money, your scientists and technicians, every soldier's attributes and what each base has in store. Close the game first.
+= game.sav，位於 Steam\\steamapps\\common\\UFO Extraterrestrials Gold\\data\\saves\\<slot>。金錢、科學家和技術人員、每名士兵的屬性，以及每個基地的庫存。請先關閉遊戲。
+
+<company>.save from the Saves\\Games folder of the game. The company's money. Close the game first.
+= <company>.save，位於遊戲的 Saves\\Games 資料夾。公司的資金。請先關閉遊戲。
+
+Game screen: Avyanna's level and skill points, gold, and every unit's level and experience
+= 遊戲介面：阿維安娜的等級和技能點、金幣，以及每個單位的等級和經驗
+
+Game screen: money, staff, soldiers' attributes and the stores of each base
+= 遊戲介面：金錢、人員、士兵屬性和每個基地的庫存
+
+Game screen: the company's money
+= 遊戲介面：公司的資金
+
+Avyanna
+= 阿維安娜
+
+Technicians
+= 技術人員
+
+Stores
+= 庫存
+
+Reputation level
+= 聲望等級

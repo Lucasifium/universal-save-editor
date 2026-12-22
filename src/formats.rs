@@ -150,6 +150,8 @@ pub enum Layer {
     Ottd(fmt::ottd::Packed),
     /// Underrail `global.dat`: a 24-byte header kept as it is, then gzip around a .NET message.
     Underrail(fmt::underrail::Packed),
+    /// Homeworld: Deserts of Kharak: a row of LZ4 chunks around JSON text.
+    Lz4Net(fmt::lz4net::Packed),
     /// Final Fantasy VIII on PC: a length, then LZSS around the 8 KiB PlayStation-style block.
     Ff8Pc(fmt::ff8pc::Packed),
     /// GreedFall `.fsav`: a 168-byte header and a trailing preview kept, gzip around a PSSG world.
@@ -532,6 +534,7 @@ impl Layer {
             Layer::Grimrock(_) => "Legend of Grimrock save (GRIM header, zlib)".into(),
             Layer::Ottd(_) => "OpenTTD save compression".into(),
             Layer::Underrail(_) => "Underrail save (header and gzip)".into(),
+            Layer::Lz4Net(_) => "LZ4 chunks (lz4-net)".into(),
             Layer::Ff8Pc(_) => "Final Fantasy VIII PC save (LZSS)".into(),
             Layer::GreedFall(_) => "GreedFall save (header, gzip and preview)".into(),
             Layer::JediFo(_) => "Jedi: Fallen Order actor records (zlib)".into(),
@@ -1439,6 +1442,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Grimrock(p) => fmt::grimrock::close(p, &data)?,
         Layer::Ottd(p) => fmt::ottd::close(p, &data)?,
         Layer::Underrail(p) => fmt::underrail::close(p, &data)?,
+        Layer::Lz4Net(p) => fmt::lz4net::close(p, &data),
         Layer::Ff8Pc(p) => fmt::ff8pc::close(p, &data)?,
         Layer::GreedFall(p) => fmt::greedfall::close(p, &data)?,
         Layer::JediFo(p) => fmt::jedi::close(p, &data)?,
@@ -1977,6 +1981,11 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if fmt::underrail::maybe(data) {
         if let Some((p, inner)) = fmt::underrail::open(data) {
             return Some((Layer::Underrail(p), inner));
+        }
+    }
+    if fmt::lz4net::maybe(data) {
+        if let Some((p, inner)) = fmt::lz4net::open(data) {
+            return Some((Layer::Lz4Net(p), inner));
         }
     }
     if fmt::ff8pc::maybe(data) {
