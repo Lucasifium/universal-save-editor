@@ -1,0 +1,43 @@
+name = "John Deere: Drive Green"
+tab = "Driver"
+accent = [80, 150, 70]
+kind = "INI / config"
+markers = ["/Profile/remainCoins", "/Profile/dinoBonesFound"]
+subtitle = '''Profile<nn>.sav (one file per profile) from <game folder>\Drive Green\Profile<nn>. Coins and unlocked vehicles. Close the game first.'''
+tiles = [
+    ["Coins", "/Profile/remainCoins"],
+    ["Coins found", "/Profile/totalCoins"],
+]
+
+[[sections]]
+title = "Driver"
+rows = [
+    ["Name", "/Profile/name"],
+    ["Coins", "/Profile/remainCoins"],
+    ["Coins found", "/Profile/totalCoins"],
+]
+
+[[sections]]
+title = "Unlocked vehicles"
+rows = [
+    ["Vehicle 1", "/Profile/veh00.unlocked"],
+    ["Vehicle 2", "/Profile/veh01.unlocked"],
+    ["Vehicle 3", "/Profile/veh02.unlocked"],
+    ["Vehicle 4", "/Profile/veh03.unlocked"],
+    ["Vehicle 5", "/Profile/veh04.unlocked"],
+    ["Vehicle 6", "/Profile/veh05.unlocked"],
+    ["Vehicle 7", "/Profile/veh06.unlocked"],
+    ["Vehicle 8", "/Profile/veh07.unlocked"],
+    ["Vehicle 9", "/Profile/veh08.unlocked"],
+    ["Vehicle 10", "/Profile/veh09.unlocked"],
+    ["Vehicle 11", "/Profile/veh10.unlocked"],
+    ["Vehicle 12", "/Profile/veh11.unlocked"],
+    ["Vehicle 13", "/Profile/veh12.unlocked"],
+    ["Vehicle 14", "/Profile/veh13.unlocked"],
+    ["Vehicle 15", "/Profile/veh14.unlocked"],
+    ["Vehicle 16", "/Profile/veh15.unlocked"],
+    ["Vehicle 17", "/Profile/veh16.unlocked"],
+    ["Vehicle 18", "/Profile/veh17.unlocked"],
+    ["Vehicle 19", "/Profile/veh18.unlocked"],
+    ["Vehicle 20", "/Profile/veh19.unlocked"],
+]

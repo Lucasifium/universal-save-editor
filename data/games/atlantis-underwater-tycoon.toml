@@ -1,0 +1,19 @@
+name = "Atlantis Underwater Tycoon"
+tab = "Character"
+accent = [40, 130, 170]
+kind = "Atlantis Underwater Tycoon character"
+markers = ["/Skill points"]
+subtitle = '''*.apf (one file per character, named after them) from <game folder>\save_game. Skill points. Close the game first.'''
+tiles = [["Skill points", "/Skill points"]]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Name", "/Name"],
+    ["Skill points", "/Skill points"],
+    ["Charm", "/Charm"],
+    ["Compassion", "/Compassion"],
+    ["Leadership", "/Leadership"],
+    ["Smarts", "/Smarts"],
+    ["Strength", "/Strength"],
+]

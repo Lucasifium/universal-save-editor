@@ -1,0 +1,23 @@
+name = "Anno 1404"
+tab = "Company"
+accent = [170, 120, 60]
+kind = "Anno 1404 save"
+markers = ["/Money/Gold"]
+subtitle = '''*.sww (one file per save, named after it) from Documents\Anno 1404\Savegames or Documents\Anno 1404 Venice\Savegames. Gold, honour and the goods on each of your islands, with or without Venice. Close the game first.'''
+tiles = [
+    ["Gold", "/Money/Gold"],
+    ["Honour", "/Money/Honour"],
+]
+
+[[sections]]
+title = "Money"
+rows = [
+    ["Gold", "/Money/Gold"],
+    ["Honour", "/Money/Honour"],
+]
+
+[[tables]]
+title = "Goods"
+path = "/Goods"
+name = ["/Good"]
+cols = [["Island", "/Island"], ["Amount", "/Amount"], ["Room", "/Room"]]

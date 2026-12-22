@@ -1,0 +1,70 @@
+name = "Star Wars Episode I: Racer"
+tab = "Pilot"
+accent = [200, 140, 70]
+kind = "Star Wars Episode I: Racer profile"
+markers = ["/Truguts"]
+subtitle = '''*.sav (one file per profile, named after it) from <game folder>\data\player. Truguts, pit droids, podracer parts and unlocked podracers. Close the game first.'''
+tiles = [
+    ["Truguts", "/Truguts"],
+    ["Pit droids", "/Pit droids"],
+]
+
+[[sections]]
+title = "Pilot"
+rows = [
+    ["Name", "/Name"],
+    ["Truguts", "/Truguts"],
+    ["Pit droids", "/Pit droids"],
+]
+
+[[sections]]
+title = "Parts"
+rows = [
+    ["Traction", "/Parts/Traction"],
+    ["Turning", "/Parts/Turning"],
+    ["Acceleration", "/Parts/Acceleration"],
+    ["Top speed", "/Parts/Top speed"],
+    ["Air brake", "/Parts/Air brake"],
+    ["Cooling", "/Parts/Cooling"],
+    ["Repair", "/Parts/Repair"],
+]
+
+[[sections]]
+title = "Condition"
+rows = [
+    ["Traction", "/Condition/Traction"],
+    ["Turning", "/Condition/Turning"],
+    ["Acceleration", "/Condition/Acceleration"],
+    ["Top speed", "/Condition/Top speed"],
+    ["Air brake", "/Condition/Air brake"],
+    ["Cooling", "/Condition/Cooling"],
+    ["Repair", "/Condition/Repair"],
+]
+
+[[sections]]
+title = "Podracers"
+rows = [
+    ["Anakin Skywalker", "/Podracers/Anakin Skywalker"],
+    ["Teemto Pagalies", "/Podracers/Teemto Pagalies"],
+    ["Sebulba", "/Podracers/Sebulba"],
+    ["Ratts Tyerell", "/Podracers/Ratts Tyerell"],
+    ["Aldar Beedo", "/Podracers/Aldar Beedo"],
+    ["Mawhonic", "/Podracers/Mawhonic"],
+    ["Ark 'Bumpy' Roose", "/Podracers/Ark 'Bumpy' Roose"],
+    ["Wan Sandage", "/Podracers/Wan Sandage"],
+    ["Mars Guo", "/Podracers/Mars Guo"],
+    ["Ebe Endocott", "/Podracers/Ebe Endocott"],
+    ["Dud Bolt", "/Podracers/Dud Bolt"],
+    ["Gasgano", "/Podracers/Gasgano"],
+    ["Clegg Holdfast", "/Podracers/Clegg Holdfast"],
+    ["Elan Mak", "/Podracers/Elan Mak"],
+    ["Neva Kee", "/Podracers/Neva Kee"],
+    ["Bozzie Baranta", "/Podracers/Bozzie Baranta"],
+    ["Boles Roor", "/Podracers/Boles Roor"],
+    ["Ody Mandrell", "/Podracers/Ody Mandrell"],
+    ["Fud Sang", "/Podracers/Fud Sang"],
+    ["Ben Quadinaros", "/Podracers/Ben Quadinaros"],
+    ["Slide Paramita", "/Podracers/Slide Paramita"],
+    ["Toy Dampner", "/Podracers/Toy Dampner"],
+    ["'Bullseye' Navior", "/Podracers/'Bullseye' Navior"],
+]
