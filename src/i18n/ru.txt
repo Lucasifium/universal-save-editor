@@ -1103,6 +1103,88 @@ Aspects
 Newer additions
 = Более новые добавления
 
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Колода в Kaycee's Mod
+
+Act 1
+= Акт 1
+
+Act 1 deck
+= Колода акта 1
+
+Act 2 collection
+= Коллекция акта 2
+
+Act 2 deck
+= Колода акта 2
+
+Act 3
+= Акт 3
+
+Act 3 currency
+= Валюта акта 3
+
+Act 3 deck
+= Колода акта 3
+
+Add a sigil
+= Добавить печать
+
+Add an item
+= Добавить предмет
+
+Added health
+= Добавлено здоровья
+
+Added power
+= Добавлено силы
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= Добавленные сила, здоровье и печати — это то, что карта получила у костров, жертвенных камней и в подобных местах.
+
+Added sigils
+= Добавленные печати
+
+Adds one of each card you don't have yet to the act 2 collection.
+= Добавляет в коллекцию акта 2 по одной каждой карты, которой у вас ещё нет.
+
+Bounty
+= Награда за голову
+
+Cards
+= Карты
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= Экран игры: колоды актов 1, 2 и 3 и Kaycee's Mod, где каждая карта выбирается по названию; сила, здоровье и печати, добавленные карте; предметы, валюта и жизни; коллекция карт акта 2
+
+Get every act 2 card
+= Получить все карты акта 2
+
+Pelts
+= Шкуры
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= В колоде остаётся 20 карт. Новая карта добавляется и в коллекцию.
+
+This card is in the act 2 deck.
+= Эта карта в колоде акта 2.
+
+{0} cards
+= Карт: {0}
+
 # src/game_ui/noita.rs
 
 A full flask or pouch holds 1000.
@@ -26064,9 +26146,6 @@ Zeni
 Cabin
 = Хижина
 
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= SaveFile.gwsave из %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption. Необработанные значения сохранения показаны с придуманными названиями и записываются обратно в прежнем виде. Сначала закройте игру и сделайте копию.
-
 Act 1 currency
 = Валюта акта 1
 
@@ -28765,9 +28844,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = Экран игры: уровень и опыт аккаунта, ранг, сложность, а также уровень и опыт каждого класса и оружия. Игра записывает каждый байт сохранения уменьшенным на единицу; редактор учитывает это при чтении и записи, а остальное (косметика, моды, счётчики испытаний) доступно для редактирования в дереве. Проверено на публичном сохранении
-
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= Экран игры: валюта и жизни акта 1, золото и открытые паки акта 2, время игры. Голые значения сохранения показываются с придуманными именами и записываются обратно как были. Проверено на публичном сохранении
 
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = Экран игры: антиматерия, очки бесконечности, очки вечности, машины реальности и стоящие за ними счётчики (галактики, усиления, репликанти, дилатация, очки перков). Открывает текст из Options > Saving > Export save as file (форматы для ПК и мобильных). Проверено на публичных образцах сохранений

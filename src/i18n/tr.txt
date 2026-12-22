@@ -1103,6 +1103,88 @@ Aspects
 Newer additions
 = Daha yeni eklenenler
 
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Kaycee's Mod destesi
+
+Act 1
+= 1. Perde
+
+Act 1 deck
+= 1. Perde destesi
+
+Act 2 collection
+= 2. Perde koleksiyonu
+
+Act 2 deck
+= 2. Perde destesi
+
+Act 3
+= 3. Perde
+
+Act 3 currency
+= 3. Perde parası
+
+Act 3 deck
+= 3. Perde destesi
+
+Add a sigil
+= Mühür ekle
+
+Add an item
+= Eşya ekle
+
+Added health
+= Eklenen can
+
+Added power
+= Eklenen güç
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= Eklenen güç, can ve mühürler, bir kartın kamp ateşlerinde, kurban taşlarında ve benzeri yerlerde kazandıklarıdır.
+
+Added sigils
+= Eklenen mühürler
+
+Adds one of each card you don't have yet to the act 2 collection.
+= 2. Perde koleksiyonuna henüz sahip olmadığın her karttan bir tane ekler.
+
+Bounty
+= Başa konan ödül
+
+Cards
+= Kartlar
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= Oyun ekranı: 1., 2. ve 3. perdelerin ve Kaycee's Mod'un desteleri, her kart adıyla seçilir; bir karta eklenen güç, can ve mühürler; eşyalar, para ve canlar; 2. perdenin kart koleksiyonu
+
+Get every act 2 card
+= Tüm 2. Perde kartlarını al
+
+Pelts
+= Postlar
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= Deste 20 kartını korur. Koyduğun kart koleksiyona da eklenir.
+
+This card is in the act 2 deck.
+= Bu kart 2. Perde destesinde.
+
+{0} cards
+= {0} kart
+
 # src/game_ui/noita.rs
 
 A full flask or pouch holds 1000.
@@ -26064,9 +26146,6 @@ Zeni
 Cabin
 = Kabin
 
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption içindeki SaveFile.gwsave. Kaydın ham değerleri uydurma adlarla gösterilir ve olduğu gibi geri yazılır. Önce oyunu kapatın ve bir kopya saklayın.
-
 Act 1 currency
 = Perde 1 para birimi
 
@@ -28765,9 +28844,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = Oyun ekranı: hesap seviyesi ve deneyimi, rütbe, zorluk ile her sınıfın ve silahın seviyesi ve deneyimi. Oyun kaydın her baytını bir eksik yazar; bu geri alınır ve yeniden uygulanır, geri kalanı (kozmetikler, modlar, meydan okuma sayaçları) Ağaç düzenlemesi için açılır. Herkese açık bir kayıtta denetlendi
-
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= Oyun ekranı: 1. perdenin para birimi ve canları, 2. perdenin altını ve açılan paketler, oynama süresi. Kaydın ham değerleri uydurma adlarla gösterilir ve olduğu gibi geri yazılır. Herkese açık bir kayıtta denetlendi
 
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = Oyun ekranı: antimadde, sonsuzluk puanları, ebediyet puanları, gerçeklik makineleri ve arkasındaki sayaçlar (galaksiler, güçlendirmeler, replicanti, genleşme, avantaj puanları). Seçenekler > Kaydetme > Kaydı dosya olarak dışa aktar'dan metni açar (PC ve mobil biçimleri). Herkese açık örnek kayıtlarda denetlendi

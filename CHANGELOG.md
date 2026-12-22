@@ -74,6 +74,7 @@
 - Balatro: change the rank, suit, enhancement, edition and seal of any card in your deck, and the edition of your jokers. Runs played with Steamodded and big-number mods open too.
 - Slay the Spire: pick cards, relics and potions by name, upgrade the whole deck at once, and set energy, cards drawn and orb slots.
 - The Binding of Isaac: Rebirth: achievements, collectibles and challenges are listed by name, and completion marks can be set for each character. Several counters were showing the wrong number, and the first Rebirth's saves did not open. Both are fixed.
+- Inscryption: a new screen for your decks in every act and in Kaycee's Mod. Swap, add and remove cards by name, raise their power and health, add sigils, choose your items, and get every act 2 card.
 - Dead Cells: a new screen for runes, Boss Stem Cells, blueprints by name, the Legendary Forge and Boss Rush. It opens saves from 2018 up to the current version.
 - Brotato: a new screen to unlock characters, items, weapons and Danger levels, and to change the run in progress.
 - Vampire Survivors: characters, stages, weapons, Arcanas and relics can be unlocked by name, and golden eggs set for each character.

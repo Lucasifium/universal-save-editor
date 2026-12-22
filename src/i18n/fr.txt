@@ -1103,6 +1103,88 @@ Aspects
 Newer additions
 = Ajouts plus récents
 
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Deck de Kaycee's Mod
+
+Act 1
+= Acte 1
+
+Act 1 deck
+= Deck de l'acte 1
+
+Act 2 collection
+= Collection de l'acte 2
+
+Act 2 deck
+= Deck de l'acte 2
+
+Act 3
+= Acte 3
+
+Act 3 currency
+= Monnaie de l'acte 3
+
+Act 3 deck
+= Deck de l'acte 3
+
+Add a sigil
+= Ajouter un sceau
+
+Add an item
+= Ajouter un objet
+
+Added health
+= Santé ajoutée
+
+Added power
+= Puissance ajoutée
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= La puissance, la santé et les sceaux ajoutés sont ce qu'une carte a gagné aux feux de camp, aux pierres de sacrifice et autres.
+
+Added sigils
+= Sceaux ajoutés
+
+Adds one of each card you don't have yet to the act 2 collection.
+= Ajoute à la collection de l'acte 2 un exemplaire de chaque carte qui vous manque.
+
+Bounty
+= Prime
+
+Cards
+= Cartes
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= Écran de jeu : les decks des actes 1, 2 et 3 et de Kaycee's Mod, chaque carte choisie par nom ; la puissance, la santé et les sceaux ajoutés à une carte ; les objets, la monnaie et les vies ; et la collection de cartes de l'acte 2
+
+Get every act 2 card
+= Obtenir toutes les cartes de l'acte 2
+
+Pelts
+= Peaux
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= Le deck garde ses 20 cartes. Une carte échangée est aussi ajoutée à la collection.
+
+This card is in the act 2 deck.
+= Cette carte est dans le deck de l'acte 2.
+
+{0} cards
+= {0} cartes
+
 # src/game_ui/noita.rs
 
 A full flask or pouch holds 1000.
@@ -26072,9 +26154,6 @@ Zeni
 Cabin
 = Cabane
 
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= SaveFile.gwsave dans %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption. Les valeurs nues de la sauvegarde sont affichées sous des noms inventés et réécrites telles quelles. Fermez d'abord le jeu et gardez une copie.
-
 Act 1 currency
 = Monnaie de l'acte 1
 
@@ -28773,9 +28852,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = Écran de jeu : niveau de compte et expérience, rang, difficulté, ainsi que niveau et expérience de chaque classe et arme. Le jeu écrit chaque octet de la sauvegarde diminué de un ; cela est annulé puis refait, et le reste (cosmétiques, mods, compteurs de défis) s'ouvre pour modification dans l'Arbre. Vérifié sur une sauvegarde publique
-
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= Écran de jeu : monnaie et vies de l'acte 1, or et paquets ouverts de l'acte 2, temps de jeu. Les valeurs brutes de la sauvegarde sont affichées avec des noms inventés et réécrites telles quelles. Vérifié sur une sauvegarde publique
 
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = Écran de jeu : antimatière, points d'infinité, points d'éternité, machines de réalité et les compteurs associés (galaxies, boosts, replicanti, dilatation, points de perk). Ouvre le texte issu de Options > Saving > Export save as file (formats PC et mobile). Vérifié sur des exemples de sauvegardes publics
