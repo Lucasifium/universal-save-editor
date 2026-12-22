@@ -57,6 +57,10 @@ pub fn about(game: Game) -> &'static str {
         }
         Game::Satisfactory => super::satisfactory::ABOUT,
         Game::PalworldWorld => super::palworld::ABOUT,
+        Game::Enshrouded => super::enshrouded::ABOUT,
+        Game::SevenDays => super::seven_days::ABOUT,
+        Game::DysonSphere => super::dyson_sphere::ABOUT,
+        Game::Astroneer => super::astroneer::ABOUT,
         Game::Ff16 => {
             "Raises every material in the Materials list to its stack size as the game's Items menu shows it: 99 for \
              most, 999 for Desert Rose, Valley Madder, Briar Clam Shell, Clutchmine and Iron Filings, and 9999 for \
@@ -86,6 +90,7 @@ pub fn about(game: Game) -> &'static str {
             "Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most \
              it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.",
         ),
+        Game::Yakuza0 => crate::i18n::tr("Raises every material for the weapon workshop to 999, the most Majima keeps of each, and adds the ones he doesn't have."),
         Game::Ffxv => {
             "Raises every treasure (the materials used for elemancy and weapon upgrades) to 99, the most one \
              item stacks to. Key items, food and recovery items are left alone."
@@ -126,6 +131,10 @@ pub fn stacks(game: Game, cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
         Game::Ff16 => Ok(ff16(cx)),
         Game::Satisfactory => Ok(super::satisfactory::material_stacks(cx)),
         Game::PalworldWorld => Ok(super::palworld::material_stacks(cx)),
+        Game::Enshrouded => Ok(super::enshrouded::material_stacks(cx)),
+        Game::SevenDays => Ok(super::seven_days::material_stacks(cx)),
+        Game::DysonSphere => Ok(super::dyson_sphere::material_stacks(cx)),
+        Game::Astroneer => Ok(super::astroneer::material_stacks(cx)),
         Game::EldenRing => Ok(elden_ring(cx)),
         Game::Andromeda => Ok(andromeda(cx)),
         Game::Inquisition => Ok(inquisition(cx)),
@@ -136,6 +145,7 @@ pub fn stacks(game: Game, cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
         Game::Onimusha => Ok(onimusha(cx)),
         Game::Ff7Remake if cx.get("/Inventory/Materials").is_some() => Ok(counts_under(cx, "/Inventory/Materials", FF7_REBIRTH_CAP, |_| true)),
         Game::Ff7Remake => Err(crate::i18n::tr("Only Final Fantasy VII Rebirth has crafting materials.")),
+        Game::Yakuza0 => Ok(counts_under(cx, "/Crafting materials", crate::fmt::yakuza0::MATERIAL_CAP, |_| true)),
         Game::Witcher3 => Ok(witcher3(cx)),
         Game::YakuzaDe if super::yakuza7::is(cx.root) => Ok(super::yakuza7::material_stacks(cx)),
         _ => Err(crate::i18n::tr("This game has no crafting materials list.")),

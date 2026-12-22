@@ -160,7 +160,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     b.info(&["Save", "Format version"], u32_at(d, 12)?);
-    let note = crate::i18n::tr("Supplies, flowers, crafting materials and technique points. The checksum is made again on save. Checked on public saves.");
+    let note = crate::i18n::tr("Supplies, flowers, crafting materials and technique points.");
     Some(b.finish(KIND, Checksum::Custom(fix)).with_note(note))
 }
 

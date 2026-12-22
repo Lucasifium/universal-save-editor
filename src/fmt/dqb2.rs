@@ -13,6 +13,8 @@ use std::io::{Read, Write};
 pub const KIND: &str = "Dragon Quest Builders 2 common data";
 const HEADER: usize = 0x2A444;
 const MAX_PLAIN: u64 = 64 << 20;
+const ITEM_FLAGS: usize = 0x22C5C0;
+const MEDALS: usize = 0x226E40;
 
 /// Opens the file: (the header, the plain data).
 pub fn unpack(d: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
@@ -42,6 +44,15 @@ pub fn looks(d: &[u8]) -> bool {
     d.len() > 0x55B9A0 && d.len() < 32 << 20 && !texty && (1..=99).contains(&d[0x6A9CF])
 }
 
+/// How much earlier than usual the mini medals are: 0xE400 in saves of the first game version.
+/// Told by the list of known recipes and materials before them, a byte of flags for every item.
+fn earlier(d: &[u8]) -> Option<usize> {
+    [0, 0xE400].into_iter().find(|n| {
+        let flags = &d[ITEM_FLAGS - n..][..4000];
+        flags.iter().all(|b| b & 0xE0 == 0) && flags.iter().filter(|b| *b & 1 != 0).count() >= 50
+    })
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not Dragon Quest Builders 2 common data".into());
@@ -53,8 +64,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Builder", "Hit points bonus"], 0x6A892, Kind::U16, 0, 999);
     b.ranged(&["Builder", "Attack"], 0x6A898, Kind::U16, 1, 9_999);
     b.ranged(&["Builder", "Defence"], 0x6A89A, Kind::U16, 1, 9_999);
-    b.ranged(&["Mini medals", "Held"], 0x226E40, Kind::U8, 0, 90);
-    b.ranged(&["Mini medals", "Deposited"], 0x226E44, Kind::U8, 0, 90);
+    if let Some(earlier) = earlier(d) {
+        b.ranged(&["Mini medals", "Held"], MEDALS - earlier, Kind::U8, 0, 90);
+        b.ranged(&["Mini medals", "Deposited"], MEDALS - earlier + 4, Kind::U8, 0, 90);
+    }
     for (name, at) in [("Weapon", 0x55B959), ("Hammer", 0x55B95D), ("Shield", 0x55B985), ("Armour", 0x55B989)] {
         b.ranged(&["Equipment", name, "Item id"], at, Kind::U16, 0, 9_999);
     }
@@ -89,6 +102,22 @@ mod tests {
         let mut binary = vec![0u8; 0x56_0000];
         binary[0x6A9CF] = 5;
         assert!(looks(&binary));
+    }
+
+    #[test]
+    fn mini_medals_are_found_in_both_versions() {
+        for n in [0, 0xE400] {
+            let mut d = vec![0u8; 0x55C000];
+            d[0x6A9CF] = 5;
+            assert!(parse(&d).unwrap().view.get("Mini medals").is_none(), "nothing tells the version");
+            d[ITEM_FLAGS - n..][..60].fill(1);
+            d[MEDALS - n] = 5;
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.view["Mini medals"]["Held"], 5);
+            doc.set("/Mini medals/Held", 90.into()).unwrap();
+            d[MEDALS - n] = 90;
+            assert_eq!(doc.to_bytes().unwrap(), d);
+        }
     }
 
     /// Only what comes out of the game's own `aerC` file is read as its data: other games'

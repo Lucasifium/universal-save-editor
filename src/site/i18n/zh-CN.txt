@@ -273,8 +273,8 @@ What else it does
 How games are checked
 = 游戏是如何检查的
 
-{0} game screens have been tried on real saves from public collections, with their values checked one by one.
-= 已有 {0} 个游戏界面用公开收集的真实存档试过，并逐个检查了数值。
+{0} game screens have been tried on real saves from public collections: opened, changed, written and read back.
+= 已有 {0} 个游戏界面用公开收集的真实存档试过：打开、修改、写入并重新读取。
 
 When you try an edit in your game, the form at the end of that game's page lets you tell us whether it worked.
 = 在游戏里试过修改后，可以用该游戏页面底部的表单告诉我们是否有效。

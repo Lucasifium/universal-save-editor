@@ -128,7 +128,7 @@ pub const FF8: Spec = Spec {
     accent: (70, 110, 170),
     kind: Some(crate::fmt::ff8::KIND),
     markers: &["/General/Gil (Squall)"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gil, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the 198 bag slots and the Triple Triad cards. The save's checksum is written again."),
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gil, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the 198 bag slots and the Triple Triad cards."),
     tiles: &[("Gil", "/General/Gil (Squall)"), (tx("Triple Triad wins"), "/General/Triple Triad wins")],
     sections: &[
         Section { title: tx("General"), rows: &[
@@ -187,7 +187,7 @@ pub const FFT: Spec = Spec {
     accent: (150, 110, 50),
     kind: Some(crate::fmt::fft::KIND),
     markers: &["/General/War funds"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). War funds, each of the 20 units' job, level, experience, Brave, Faith and equipment, and the count of every weapon, helmet, armor, accessory and item. The save's checksum is written again."),
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). War funds, each of the 20 units' job, level, experience, Brave, Faith and equipment, and the count of every weapon, helmet, armor, accessory and item."),
     tiles: &[(tx("War funds"), "/General/War funds")],
     sections: &[
         Section { title: tx("General"), rows: &[
@@ -260,7 +260,7 @@ pub const KH2: Spec = Spec {
     accent: (40, 80, 160),
     kind: Some(crate::fmt::kh2::KIND),
     markers: &["/General/Munny"],
-    subtitle: tx("A PlayStation 2 save (memory card, .psu or .psv) of the USA, Europe, Japanese or Final Mix release. Munny, difficulty, magic levels, each party member's level, experience, HP, MP and bonuses, and the stock of every item, weapon, armor, accessory, key item and synthesis material. The save's checksum is written again."),
+    subtitle: tx("A PlayStation 2 save (memory card, .psu or .psv) of the USA, Europe, Japanese or Final Mix release. Munny, difficulty, magic levels, each party member's level, experience, HP, MP and bonuses, and the stock of every item, weapon, armor, accessory, key item and synthesis material."),
     tiles: &[("Munny", "/General/Munny")],
     sections: &[
         Section { title: tx("General"), rows: &[
@@ -437,7 +437,7 @@ pub const GT1: Spec = Spec {
     accent: (190, 30, 40),
     kind: Some(crate::fmt::gt1::KIND),
     markers: &["/General/Credits"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv) of the 1997 game. Credits, days, every licence test medal and the result of every league, special event and spot race. The save's checksum is written again."),
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv) of the 1997 game. Credits, days, every licence test medal and the result of every league, special event and spot race."),
     tiles: &[(tx("Credits"), "/General/Credits")],
     sections: &[
         Section { title: tx("General"), rows: &[
@@ -719,7 +719,7 @@ pub const CTR: Spec = Spec {
     accent: (240, 130, 30),
     kind: Some(crate::fmt::ctr::KIND),
     markers: &["/Unlocked/Unlocked Menus/Scrapbook"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). The unlocked characters, tracks and menus, and for each of the four adventure slots the world doors and every trophy, relic, CTR token, boss key, gem and N. Oxide challenge. The save's checksum is written again."),
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). The unlocked characters, tracks and menus, and for each of the four adventure slots the world doors and every trophy, relic, CTR token, boss key, gem and N. Oxide challenge."),
     tiles: &[],
     sections: &[
         Section { title: tx("Unlocked Characters"), rows: &[
@@ -1435,7 +1435,7 @@ pub const SILENT_HILL: Spec = Spec {
     accent: (120, 130, 140),
     kind: Some(crate::fmt::silenthill::KIND),
     markers: &["/Slot 1/General/Health"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). The options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity. The checksums are written again."),
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). The options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity."),
     tiles: &[],
     sections: &[
         Section { title: "Options", rows: &[
@@ -1915,7 +1915,7 @@ pub const DMC_PS2: Spec = Spec {
     accent: (190, 30, 40),
     kind: Some(crate::fmt::dmcps2::KIND),
     markers: &["/Orbs/Red orbs"],
-    subtitle: tx("A PlayStation 2 save: one SaveData-NN file of the save folder is one slot (open the folder's other files from Tools › Open another file in this archive). Clear and save counts, character, difficulty, mission, maximum health, red, yellow and blue orbs, the Alastor and Ifrit skills, every mission rank, the secret missions, statistics and combo rankings. The slot's checksum is written again."),
+    subtitle: tx("A PlayStation 2 save: one SaveData-NN file of the save folder is one slot (open the folder's other files from Tools › Open another file in this archive). Clear and save counts, character, difficulty, mission, maximum health, red, yellow and blue orbs, the Alastor and Ifrit skills, every mission rank, the secret missions, statistics and combo rankings."),
     tiles: &[("Red orbs", "/Orbs/Red orbs"), ("Yellow orbs", "/Orbs/Yellow orbs")],
     sections: &[
         Section { title: "General", rows: &[
@@ -2332,7 +2332,7 @@ pub const DQ8: Spec = Spec {
     accent: (190, 140, 40),
     kind: Some(crate::fmt::dq8::KIND),
     markers: &["/General/Gold coins"],
-    subtitle: tx("A PlayStation 2 save: the game's save file in the save folder (.psu, .psv or a memory card). Gold coins, bank vault, casino tokens and mini medals, every warp place, the party's level, experience, HP, MP, stats and skill attributes, the bag, and the battle records. The save's checksum is written again."),
+    subtitle: tx("A PlayStation 2 save: the game's save file in the save folder (.psu, .psv or a memory card). Gold coins, bank vault, casino tokens and mini medals, every warp place, the party's level, experience, HP, MP, stats and skill attributes, the bag, and the battle records."),
     tiles: &[("Gold coins", "/General/Gold coins")],
     sections: &[
         Section { title: "General", rows: &[

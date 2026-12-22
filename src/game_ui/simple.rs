@@ -1062,6 +1062,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.kind == Some(crate::fmt::xc3::KIND) {
         super::xc3::class_ranks(ui, cx);
     }
+    if s.kind == Some(crate::fmt::xc1::KIND) {
+        super::xc3::xenoblade1(ui, cx);
+    }
     if s.kind == Some(crate::fmt::xc2::KIND) {
         super::xc3::weapon_points(ui, cx);
     }

@@ -2,7 +2,7 @@ name = "Slay the Spire unlock progress"
 tab = "Unlocks"
 accent = [200, 90, 60]
 markers = ["/IRONCLADProgress"]
-subtitle = '''STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Built from the game's documented keys. Close the game first.'''
+subtitle = '''STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Close the game first.'''
 tiles = [
     ["Ironclad unlock level", "/IRONCLADUnlockLevel"],
     ["The Silent unlock level", "/THE_SILENTUnlockLevel"],

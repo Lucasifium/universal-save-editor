@@ -44,6 +44,10 @@ mod nwn;
 mod lego;
 mod octopath;
 mod palworld;
+mod enshrouded;
+mod seven_days;
+mod astroneer;
+mod dyson_sphere;
 mod paradox;
 mod oni_map;
 mod pathfinder;
@@ -199,6 +203,10 @@ pub enum Game {
     Paradox,
     RimWorld,
     Subnautica,
+    Enshrouded,
+    SevenDays,
+    DysonSphere,
+    Astroneer,
     OxygenNotIncluded,
     GreenHell,
     ReSlot,
@@ -335,6 +343,10 @@ impl Game {
             Game::Inscryption => "Inscryption",
             Game::Noita => "Noita",
             Game::Subnautica => "Subnautica",
+            Game::Enshrouded => "Enshrouded",
+            Game::SevenDays => "7 Days to Die",
+            Game::DysonSphere => "Dyson Sphere Program",
+            Game::Astroneer => "Astroneer",
             Game::DarkestDungeon2 => "Darkest Dungeon II",
             Game::GreenHell => "Green Hell",
             Game::X4 => "X4: Foundations",
@@ -358,7 +370,7 @@ impl Game {
             Game::RpgMaker => crate::i18n::tx("Party"),
             Game::Paradox => crate::i18n::tx("Empire"),
             Game::Civ5 | Game::Civ6 | Game::Civ7 => crate::i18n::tx("Civilizations"),
-            Game::Diablo2 => crate::i18n::tx("Character"),
+            Game::Diablo2 | Game::Enshrouded | Game::SevenDays => crate::i18n::tx("Character"),
             Game::Diablo2Stash => crate::i18n::tx("Stash"),
             Game::Pathfinder => crate::i18n::tx("Party"),
             Game::RimWorld | Game::OxygenNotIncluded => crate::i18n::tx("Colony"),
@@ -435,7 +447,8 @@ impl Game {
             Game::DeadRising | Game::DeadRising2 => crate::i18n::tx("Survivor"),
             Game::LegoBatman => crate::i18n::tx("Studs"),
             Game::PlanetCrafter => crate::i18n::tx("Terraformer"),
-            Game::Satisfactory => crate::i18n::tx("Factory"),
+            Game::Satisfactory | Game::DysonSphere => crate::i18n::tx("Factory"),
+            Game::Astroneer => crate::i18n::tx("Base"),
             Game::FfResonance => crate::i18n::tx("Party"),
             Game::Ff16 => crate::i18n::tx("Clive"),
             Game::Simple(i) => simple::tab_label(i),
@@ -550,6 +563,10 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Wasteland 3 save" => Game::Wasteland3,
         "Valheim character" => Game::Valheim,
         crate::fmt::subnautica::KIND => Game::Subnautica,
+        crate::fmt::enshrouded::KIND => Game::Enshrouded,
+        crate::fmt::sdtd::KIND => Game::SevenDays,
+        crate::fmt::dyson_sphere::KIND => Game::DysonSphere,
+        crate::fmt::astroneer::KIND => Game::Astroneer,
         crate::fmt::starbound::KIND_PLAYER => Game::Starbound,
         crate::fmt::fos::KIND => Game::Fallout3Nv,
         crate::fmt::nier::KIND => Game::Nier,
@@ -604,6 +621,37 @@ const QA_CLICK: &str = "quick_actions_click";
 /// where to look once. Returns true on the frame the player clicked it.
 pub fn quick_button(ui: &Ui, label: impl AsRef<str>, tip: impl AsRef<str>) -> bool {
     quick_action(ui, label.as_ref(), tip.as_ref(), true, "")
+}
+
+/// "3 free slots", then a picker that puts a full stack of an item in the first free one, and
+/// what was added so far. The save lists its free slots under `/New items` by number, each a
+/// choice of item with "Empty" first.
+pub fn add_to_slots(ui: &mut Ui, cx: &mut GameCtx, id: &str) {
+    let number = |p: &String| p.rsplit('/').next().and_then(|n| n.parse::<u32>().ok());
+    let slots: Vec<String> = cx.get("/New items").and_then(Value::as_object).map(|m| m.keys().map(|k| format!("/New items/{k}")).collect()).unwrap_or_default();
+    let (used, mut open): (Vec<String>, Vec<String>) = slots.into_iter().partition(|p| cx.text(p).is_some_and(|t| t != "Empty"));
+    open.sort_by_key(number);
+    ui.label(trf("{0} free slots", &[&open.len()]));
+    if let Some(first) = open.first().or(used.first()) {
+        let names = cx.tree.and_then(|t| t.choices(first)).unwrap_or_default();
+        let key = ui.id().with(id);
+        let picked = ui.data(|d| d.get_temp::<String>(key)).filter(|p| names.contains(p)).or_else(|| names.iter().find(|n| n.starts_with("Iron")).or(names.get(1)).cloned()).unwrap_or_default();
+        ui.horizontal_wrapped(|ui| {
+            if let Some(Value::String(v)) = crate::widgets::choice_editor_named(ui, id, &picked, names.get(1..).unwrap_or_default(), 240.0, tr("Item")) {
+                ui.data_mut(|d| d.insert_temp(key, v));
+            }
+            ui.add_enabled_ui(!open.is_empty(), |ui| {
+                if ui.button(tr("Add a full stack")).clicked() {
+                    cx.set(&open[0], picked.clone().into());
+                }
+            });
+        });
+    }
+    if !used.is_empty() {
+        ui.add_space(4.0);
+        ui.label(RichText::new(tr("Added")).strong());
+        columns(ui, 280.0, used.len(), |ui, i| cx.editor_named(ui, &used[i], 240.0, tr("Item")));
+    }
 }
 
 /// Like [`quick_button`], greyed out (with `why_off` as the hover text) when `enabled` is false.
@@ -932,6 +980,10 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::RpgMaker => rpgmaker::show(ui, cx),
         Game::Onimusha => dashboards::onimusha(ui, cx),
         Game::RimWorld => dashboards::rimworld(ui, cx),
+        Game::Enshrouded => enshrouded::show(ui, cx),
+        Game::SevenDays => seven_days::show(ui, cx),
+        Game::DysonSphere => dyson_sphere::show(ui, cx),
+        Game::Astroneer => astroneer::show(ui, cx),
         Game::Subnautica if cx.get("/Player").is_some() => survival::subnautica(ui, cx),
         Game::Subnautica => dashboards::subnautica(ui, cx),
         Game::OxygenNotIncluded => dashboards::oxygen_not_included(ui, cx),

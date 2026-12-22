@@ -177,12 +177,10 @@ pub fn add(b: &mut Builder, l: &Lsf, plain: &[u8], base: usize, story: &osiris::
     let names = names(story);
     let mut n = 0;
     let mut seen = HashSet::new();
-    let mut unnamed = 0u64;
-    for (g, at) in flag_map(l, plain) {
-        let Some(full) = names.get(&g) else {
-            unnamed += 1;
-            continue;
-        };
+    let flags = flag_map(l, plain);
+    let all = flags.len();
+    for (g, at) in flags {
+        let Some(full) = names.get(&g) else { continue };
         let name = osiris::strip_guid(full).to_string();
         let key = if seen.insert(name.clone()) { name.clone() } else { format!("{name} ({})", &g[..8]) };
         if b.bits(&["Story flags", &section(&name), &key], base + at, Kind::U8, 0, 1, 0, 0, 1).is_some() {
@@ -190,7 +188,8 @@ pub fn add(b: &mut Builder, l: &Lsf, plain: &[u8], base: usize, story: &osiris::
         }
     }
     if n > 0 {
-        b.info(&["Story flags unnamed"], unnamed);
+        // With the unnamed ones: a flag that loses its name by being cleared stays counted.
+        b.info(&["Story flags in all"], all);
     }
     n
 }
