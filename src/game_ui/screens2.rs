@@ -246,7 +246,7 @@ pub fn re_slot(ui: &mut Ui, cx: &mut GameCtx) {
                         if id == 0 {
                             continue;
                         }
-                        ui.label(format!("#{id:08x}"));
+                        ui.label(crate::fmt::re_requiem::name(id as u32).map_or_else(|| format!("#{id:08x}"), str::to_string));
                         cx.cell(ui, &format!("{ip}/_Stock"), 80.0);
                         // Ammunition in a weapon, or a pouch's contents.
                         let inner = format!("{ip}/_StorageItems/0/_AmountSaveData/_Stock");
@@ -261,7 +261,7 @@ pub fn re_slot(ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
     }
-    ui.weak(tr("Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab."));
+    ui.weak(tr("Everything else is in the Values tab."));
 }
 
 // ------------------------------------------------------------------ Hogwarts Legacy
