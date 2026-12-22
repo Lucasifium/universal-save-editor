@@ -430,6 +430,15 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [pirates_savegame_editor (Sid Meier's Pirates! save tables, read for facts)](https://github.com/jlangsdo/pirates_savegame_editor) | Langsdorf | no licence, facts only |
 | [Penumbra: Overture source (limits of health and battery, read for facts)](https://github.com/FrictionalGames/PenumbraOverture) | Frictional Games | GPL-3.0 |
 | [GenomeSDK-R (Risen skill order and stack kinds, read for facts)](https://github.com/AdanosGotoman/GenomeSDK-R) | AdanosGotoman | no licence, facts only |
+| [ScummVM Xeen engine (Might and Magic: World of Xeen save layout and item names)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
+| [ReMoM (Master of Magic save layout, retort and spell names)](https://github.com/jbalcomb/ReMoM) | jbalcomb | GPL-3.0 |
+| [TIE Fighter Pilot Editor (Star Wars: TIE Fighter pilot layout and craft names)](https://github.com/j-mathes/TIE-Fighter-Pilot-Editor) | j-mathes | GPL-3.0 |
+| [imp (Imperialism II save layout)](https://github.com/chriswilding/imp) | Chris Wilding | Apache-2.0 |
+| [Drydock (Escape Velocity Nova pilot layout and encryption)](https://github.com/geuis/drydock) | geuis | MIT |
+| [OpenSC2K (SimCity 2000 city layout)](https://github.com/OpenSC2K/OpenSC2K) | Nicholas Ochoa | MIT |
+| [SC2k-docs (SimCity 2000 MISC part, read for facts)](https://github.com/OpenCity2k/SC2k-docs) | OpenCity2k contributors | no licence, facts only |
+| [smcol_saves_utility (Sid Meier's Colonization save layout, read for facts)](https://github.com/pavelbel/smcol_saves_utility) | pavelbel | no licence, facts only |
+| [EndlessNovaTC (Escape Velocity Nova outfit and ship numbers and names, read for facts)](https://github.com/iswitz/EndlessNovaTC) | iswitz | facts only |
 
 Copyright notices of the projects above whose code or tables were used:
 
@@ -532,6 +541,8 @@ Copyright notices of the projects above whose code or tables were used:
 - JadeForge (Jade Empire save layout, limits and names): Copyright (c) 2026 Nils Feierabend. Licensed under MIT.
 - ark-savegame-toolkit (ARK: Survival Evolved world and character file layout): Copyright (c) 2016 Roland Firmont. Licensed under MIT.
 - Core-Keeper-Save-Editor (Core Keeper level curve and world session): Copyright (c) 2026 YuYueSama. Licensed under MIT.
+- Drydock (Escape Velocity Nova pilot layout and encryption): Copyright (c) 2026 geuis. Licensed under MIT.
+- OpenSC2K (SimCity 2000 city layout): Copyright (c) 2026 Nicholas Ochoa. Licensed under MIT.
 
 The MIT, Apache-2.0 and zlib licence texts are included below with the crates that use them.
 

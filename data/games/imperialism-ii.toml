@@ -1,0 +1,60 @@
+name = "Imperialism II"
+tab = "Nation"
+accent = [140, 100, 70]
+kind = "Imperialism II save"
+markers = ["/Nation/Money", "/Warehouse/Wool"]
+subtitle = '''A slot0.imp file from the game's folder. Your treasury and warehouse, and the money of the other great powers. Close the game first.'''
+tiles = [
+    ["Money", "/Nation/Money"],
+    ["Nation", "/Nation/Name"],
+]
+
+[[sections]]
+title = "Nation"
+rows = [
+    ["Nation", "/Nation/Name"],
+    ["Money", "/Nation/Money"],
+]
+
+[[lists]]
+title = "Warehouse"
+path = "/Warehouse"
+shape = "map"
+names = [
+    ["Wool", "Wool"],
+    ["Timber", "Timber"],
+    ["Tin", "Tin"],
+    ["Copper", "Copper"],
+    ["Iron ore", "Iron ore"],
+    ["Coal", "Coal"],
+    ["Cotton", "Cotton"],
+    ["Sugar cane", "Sugar cane"],
+    ["Tobacco", "Tobacco"],
+    ["Fur", "Fur"],
+    ["Horses", "Horses"],
+    ["Fabric", "Fabric"],
+    ["Lumber", "Lumber"],
+    ["Paper", "Paper"],
+    ["Bronze", "Bronze"],
+    ["Cast iron", "Cast iron"],
+    ["Steel", "Steel"],
+    ["Refined sugar", "Refined sugar"],
+    ["Cigars", "Cigars"],
+    ["Hats", "Hats"],
+    ["Grain", "Grain"],
+    ["Fish", "Fish"],
+    ["Livestock", "Livestock"],
+]
+
+[[lists]]
+title = "Money of the other powers"
+path = "/Rivals"
+shape = "map"
+names = [
+    ["France", "France"],
+    ["England", "England"],
+    ["Sweden", "Sweden"],
+    ["Holland", "Holland"],
+    ["Portugal", "Portugal"],
+    ["Spain", "Spain"],
+]

@@ -54682,3 +54682,275 @@ Chaingun rounds
 
 Shurikens
 = 手裏剣
+
+# Classic PC games
+
+A .SC2 file from the CITIES folder. Money, taxes, demand, department funding and ordinances. Close the game first.
+= CITIESフォルダーの.SC2ファイル。お金、税金、需要、部門の予算、条例。先にゲームを閉じてください。
+
+A .TFR pilot file from the game's folder. Rank, secret order, score, battles, simulator missions and kills. Close the game first.
+= ゲームフォルダーにある.TFRパイロットファイル。階級、秘密結社、スコア、戦役、シミュレーターのミッション、撃墜数。先にゲームを閉じてください。
+
+A .plt pilot file from the Pilots folder (Windows version). Credits, combat rating, upgrades, licenses and ammunition. Plug-ins can give outfits other names. Close the game first.
+= Pilotsフォルダーの.pltパイロットファイル（Windows版）。クレジット、戦闘評価、アップグレード、ライセンス、弾薬。プラグインによって装備の名前が変わることがあります。先にゲームを閉じてください。
+
+A COLONY00.SAV to COLONY09.SAV file from the game's folder. Gold, the tax rate, the king's army, boycotts, and the goods and buildings of your colonies. Close the game first.
+= ゲームフォルダーにあるCOLONY00.SAVからCOLONY09.SAVのファイル。ゴールド、税率、国王の軍隊、ボイコット、植民地の品物と建物。先にゲームを閉じてください。
+
+A DARK or XEEN .SAV file from the game's folder, from Clouds of Xeen, Darkside of Xeen or both as World of Xeen. Gold, gems, food, and each character's level, attributes and things. Close the game first.
+= ゲームフォルダーにあるDARKまたはXEENの.SAVファイル。Clouds of Xeen、Darkside of Xeen、または両方を合わせたWorld of Xeenのもの。ゴールド、宝石、食料、各キャラクターのレベル、能力値、持ち物。先にゲームを閉じてください。
+
+A SAVE1.GAM to SAVE9.GAM file from the game's folder. Your wizard's gold, mana, fame, retorts and spells, and the people of your cities. Close the game first.
+= ゲームフォルダーにあるSAVE1.GAMからSAVE9.GAMのファイル。ウィザードのゴールド、マナ、名声、特殊能力、呪文と、都市の人口。先にゲームを閉じてください。
+
+A slot0.imp file from the game's folder. Your treasury and warehouse, and the money of the other great powers. Close the game first.
+= ゲームフォルダーにあるslot0.impファイル。国庫と倉庫、他の列強の資金。先にゲームを閉じてください。
+
+Arcane spells
+= アルカナ系呪文
+
+Armory
+= 武器庫
+
+Artillery
+= 砲兵
+
+Boycotted
+= ボイコット中
+
+Boycotts
+= ボイコット
+
+Bridges
+= 橋
+
+Captures
+= 捕獲数
+
+Casting skill points
+= 詠唱技能ポイント
+
+Cavalry
+= 騎兵
+
+Chaos spells
+= カオス系呪文
+
+Church
+= 教会
+
+Cigars
+= 葉巻
+
+Coats
+= コート
+
+Colleges
+= 大学
+
+Combat rating
+= 戦闘評価
+
+Combat simulator
+= 戦闘シミュレーター
+
+Commercial
+= 商業
+
+Conditions
+= 状態異常
+
+Craft lost
+= 失った機体
+
+Crosses
+= 十字架
+
+Crosses for the next immigrant
+= 次の移民に必要な十字架
+
+Cursed
+= 呪われている
+
+Custom House
+= 税関
+
+Death spells
+= 死の呪文
+
+Demand
+= 需要
+
+Devices
+= 魔法道具
+
+Diseased
+= 病気
+
+Docks
+= 港
+
+Eradicated
+= 消滅
+
+Finished goods
+= 加工品
+
+Flight record
+= 飛行記録
+
+Funding (%)
+= 予算配分 (%)
+
+Furs
+= 毛皮
+
+Game screen: credits, combat rating, ship upgrades, licenses and ammunition
+= ゲーム画面: クレジット、戦闘評価、船のアップグレード、ライセンス、弾薬
+
+Game screen: gold, gems, food, the bank, and each character's level, experience, attributes, conditions and items
+= ゲーム画面: ゴールド、宝石、食料、銀行、各キャラクターのレベル、経験値、能力値、状態異常、アイテム
+
+Game screen: gold, mana, fame, casting skill, retorts, every spell by name and the population of your cities
+= ゲーム画面: ゴールド、マナ、名声、詠唱技能、特殊能力、すべての呪文（名前付き）、都市の人口
+
+Game screen: gold, tax rate, the king's army, boycotts, and the goods and buildings of every colony
+= ゲーム画面: ゴールド、税率、国王の軍隊、ボイコット、各植民地の品物と建物
+
+Game screen: money, every good in the warehouse and the money of the other great powers
+= ゲーム画面: お金、倉庫のすべての品物、他の列強の資金
+
+Game screen: money, tax rates, demand, department funding, ordinances and difficulty
+= ゲーム画面: お金、税率、需要、部門の予算、条例、難易度
+
+Game screen: rank, secret order, status, score, battle progress, combat simulator missions and kills
+= ゲーム画面: 階級、秘密結社、状態、スコア、戦役の進行、戦闘シミュレーターのミッション、撃墜数
+
+Gems in the bank
+= 銀行の宝石
+
+Highways
+= 高速道路
+
+In force
+= 施行中
+
+Insane
+= 狂気
+
+Kills by craft
+= 機種別撃墜数
+
+King's army
+= 国王の軍隊
+
+Lasers fired
+= レーザー発射数
+
+Lasers hit
+= レーザー命中数
+
+Life spells
+= 生命の呪文
+
+Lumber
+= 木材
+
+Men-O-War
+= 軍艦
+
+Missions flown
+= 出撃回数
+
+Money of the other powers
+= 他の列強の資金
+
+Muskets
+= マスケット銃
+
+Nature spells
+= 自然の呪文
+
+No disasters
+= 災害なし
+
+Ordinances
+= 条例
+
+Paralyzed
+= 麻痺
+
+Picked
+= 選択済み
+
+Poisoned
+= 毒
+
+Police
+= 警察
+
+Rail
+= 鉄道
+
+Raw goods
+= 原料
+
+Regulars
+= 正規兵
+
+Residential
+= 住宅
+
+Retorts
+= 特殊能力
+
+Roads
+= 道路
+
+Schools
+= 学校
+
+Secret Order
+= 秘密結社
+
+Sex
+= 性別
+
+Sorcery spells
+= ソーサリー系呪文
+
+Stables
+= 厩舎
+
+Stoned
+= 石化
+
+Subway
+= 地下鉄
+
+Tax per citizen
+= 市民1人あたりの税
+
+Tax rates
+= 税率
+
+Tour of duty
+= 軍務
+
+Town buildings
+= 町の建物
+
+Tunnels
+= トンネル
+
+Unconscious
+= 意識不明
+
+Warheads fired
+= 弾頭発射数
+
+Warheads hit
+= 弾頭命中数
+
+Workshops
+= 工房

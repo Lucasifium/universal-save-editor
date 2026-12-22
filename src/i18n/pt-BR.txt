@@ -54540,3 +54540,275 @@ Chaingun rounds
 
 Shurikens
 = Shurikens
+
+# Classic PC games
+
+A .SC2 file from the CITIES folder. Money, taxes, demand, department funding and ordinances. Close the game first.
+= Um arquivo .SC2 da pasta CITIES. Dinheiro, impostos, demanda, financiamento dos departamentos e decretos. Feche o jogo primeiro.
+
+A .TFR pilot file from the game's folder. Rank, secret order, score, battles, simulator missions and kills. Close the game first.
+= Um arquivo de piloto .TFR da pasta do jogo. Patente, ordem secreta, pontuação, batalhas, missões do simulador e abates. Feche o jogo primeiro.
+
+A .plt pilot file from the Pilots folder (Windows version). Credits, combat rating, upgrades, licenses and ammunition. Plug-ins can give outfits other names. Close the game first.
+= Um arquivo de piloto .plt da pasta Pilots (versão Windows). Créditos, classificação de combate, melhorias, licenças e munição. Plug-ins podem dar outros nomes aos equipamentos. Feche o jogo primeiro.
+
+A COLONY00.SAV to COLONY09.SAV file from the game's folder. Gold, the tax rate, the king's army, boycotts, and the goods and buildings of your colonies. Close the game first.
+= Um arquivo de COLONY00.SAV a COLONY09.SAV da pasta do jogo. Ouro, alíquota de imposto, exército do rei, boicotes, e os bens e construções das suas colônias. Feche o jogo primeiro.
+
+A DARK or XEEN .SAV file from the game's folder, from Clouds of Xeen, Darkside of Xeen or both as World of Xeen. Gold, gems, food, and each character's level, attributes and things. Close the game first.
+= Um arquivo .SAV DARK ou XEEN da pasta do jogo, de Clouds of Xeen, Darkside of Xeen ou ambos como World of Xeen. Ouro, gemas, comida, e o nível, os atributos e os itens de cada personagem. Feche o jogo primeiro.
+
+A SAVE1.GAM to SAVE9.GAM file from the game's folder. Your wizard's gold, mana, fame, retorts and spells, and the people of your cities. Close the game first.
+= Um arquivo de SAVE1.GAM a SAVE9.GAM da pasta do jogo. O ouro, a mana, a fama, as aptidões e as magias do seu mago, e a população das suas cidades. Feche o jogo primeiro.
+
+A slot0.imp file from the game's folder. Your treasury and warehouse, and the money of the other great powers. Close the game first.
+= Um arquivo slot0.imp da pasta do jogo. Seu tesouro e armazém, e o dinheiro das outras grandes potências. Feche o jogo primeiro.
+
+Arcane spells
+= Magias arcanas
+
+Armory
+= Arsenal
+
+Artillery
+= Artilharia
+
+Boycotted
+= Boicotado
+
+Boycotts
+= Boicotes
+
+Bridges
+= Pontes
+
+Captures
+= Capturas
+
+Casting skill points
+= Pontos de habilidade mágica
+
+Cavalry
+= Cavalaria
+
+Chaos spells
+= Magias do caos
+
+Church
+= Igreja
+
+Cigars
+= Charutos
+
+Coats
+= Casacos
+
+Colleges
+= Faculdades
+
+Combat rating
+= Classificação de combate
+
+Combat simulator
+= Simulador de combate
+
+Commercial
+= Comercial
+
+Conditions
+= Condições
+
+Craft lost
+= Naves perdidas
+
+Crosses
+= Cruzes
+
+Crosses for the next immigrant
+= Cruzes para o próximo imigrante
+
+Cursed
+= Amaldiçoado
+
+Custom House
+= Alfândega
+
+Death spells
+= Magias da morte
+
+Demand
+= Demanda
+
+Devices
+= Dispositivos
+
+Diseased
+= Doente
+
+Docks
+= Docas
+
+Eradicated
+= Erradicado
+
+Finished goods
+= Produtos acabados
+
+Flight record
+= Registro de voo
+
+Funding (%)
+= Financiamento (%)
+
+Furs
+= Peles
+
+Game screen: credits, combat rating, ship upgrades, licenses and ammunition
+= Tela do jogo: créditos, classificação de combate, melhorias da nave, licenças e munição
+
+Game screen: gold, gems, food, the bank, and each character's level, experience, attributes, conditions and items
+= Tela do jogo: ouro, gemas, comida, o banco, e o nível, a experiência, os atributos, as condições e os itens de cada personagem
+
+Game screen: gold, mana, fame, casting skill, retorts, every spell by name and the population of your cities
+= Tela do jogo: ouro, mana, fama, habilidade mágica, aptidões, todas as magias pelo nome e a população das suas cidades
+
+Game screen: gold, tax rate, the king's army, boycotts, and the goods and buildings of every colony
+= Tela do jogo: ouro, alíquota de imposto, exército do rei, boicotes, e os bens e construções de cada colônia
+
+Game screen: money, every good in the warehouse and the money of the other great powers
+= Tela do jogo: dinheiro, todos os bens do armazém e o dinheiro das outras grandes potências
+
+Game screen: money, tax rates, demand, department funding, ordinances and difficulty
+= Tela do jogo: dinheiro, alíquotas de impostos, demanda, financiamento dos departamentos, decretos e dificuldade
+
+Game screen: rank, secret order, status, score, battle progress, combat simulator missions and kills
+= Tela do jogo: patente, ordem secreta, status, pontuação, progresso das batalhas, missões do simulador de combate e abates
+
+Gems in the bank
+= Gemas no banco
+
+Highways
+= Rodovias
+
+In force
+= Em vigor
+
+Insane
+= Insano
+
+Kills by craft
+= Abates por tipo de nave
+
+King's army
+= Exército do rei
+
+Lasers fired
+= Lasers disparados
+
+Lasers hit
+= Lasers acertados
+
+Life spells
+= Magias da vida
+
+Lumber
+= Madeira
+
+Men-O-War
+= Navios de guerra
+
+Missions flown
+= Missões voadas
+
+Money of the other powers
+= Dinheiro das outras potências
+
+Muskets
+= Mosquetes
+
+Nature spells
+= Magias da natureza
+
+No disasters
+= Sem desastres
+
+Ordinances
+= Decretos
+
+Paralyzed
+= Paralisado
+
+Picked
+= Escolhido
+
+Poisoned
+= Envenenado
+
+Police
+= Polícia
+
+Rail
+= Ferrovias
+
+Raw goods
+= Matérias-primas
+
+Regulars
+= Infantaria regular
+
+Residential
+= Residencial
+
+Retorts
+= Aptidões
+
+Roads
+= Estradas
+
+Schools
+= Escolas
+
+Secret Order
+= Ordem Secreta
+
+Sex
+= Sexo
+
+Sorcery spells
+= Magias de feitiçaria
+
+Stables
+= Estábulos
+
+Stoned
+= Petrificado
+
+Subway
+= Metrô
+
+Tax per citizen
+= Imposto por cidadão
+
+Tax rates
+= Alíquotas de impostos
+
+Tour of duty
+= Período de serviço
+
+Town buildings
+= Construções da cidade
+
+Tunnels
+= Túneis
+
+Unconscious
+= Inconsciente
+
+Warheads fired
+= Ogivas disparadas
+
+Warheads hit
+= Ogivas acertadas
+
+Workshops
+= Oficinas

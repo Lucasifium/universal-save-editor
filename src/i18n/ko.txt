@@ -54697,3 +54697,275 @@ Chaingun rounds
 
 Shurikens
 = 수리검
+
+# Classic PC games
+
+A .SC2 file from the CITIES folder. Money, taxes, demand, department funding and ordinances. Close the game first.
+= CITIES 폴더의 .SC2 파일입니다. 돈, 세금, 수요, 부서 예산, 조례. 먼저 게임을 종료하세요.
+
+A .TFR pilot file from the game's folder. Rank, secret order, score, battles, simulator missions and kills. Close the game first.
+= 게임 폴더의 .TFR 파일럿 파일입니다. 계급, 비밀 결사, 점수, 전투, 시뮬레이터 임무, 격추 수. 먼저 게임을 종료하세요.
+
+A .plt pilot file from the Pilots folder (Windows version). Credits, combat rating, upgrades, licenses and ammunition. Plug-ins can give outfits other names. Close the game first.
+= Pilots 폴더의 .plt 파일럿 파일입니다(Windows 버전). 크레딧, 전투 등급, 업그레이드, 면허, 탄약. 플러그인에 따라 장비 이름이 다를 수 있습니다. 먼저 게임을 종료하세요.
+
+A COLONY00.SAV to COLONY09.SAV file from the game's folder. Gold, the tax rate, the king's army, boycotts, and the goods and buildings of your colonies. Close the game first.
+= 게임 폴더의 COLONY00.SAV~COLONY09.SAV 파일입니다. 골드, 세율, 왕의 군대, 불매 운동, 식민지의 물품과 건물. 먼저 게임을 종료하세요.
+
+A DARK or XEEN .SAV file from the game's folder, from Clouds of Xeen, Darkside of Xeen or both as World of Xeen. Gold, gems, food, and each character's level, attributes and things. Close the game first.
+= 게임 폴더의 DARK 또는 XEEN .SAV 파일입니다. Clouds of Xeen, Darkside of Xeen 또는 둘을 합친 World of Xeen. 골드, 보석, 식량, 각 캐릭터의 레벨, 능력치, 소지품. 먼저 게임을 종료하세요.
+
+A SAVE1.GAM to SAVE9.GAM file from the game's folder. Your wizard's gold, mana, fame, retorts and spells, and the people of your cities. Close the game first.
+= 게임 폴더의 SAVE1.GAM~SAVE9.GAM 파일입니다. 마법사의 골드, 마나, 명성, 특성, 주문과 도시의 인구. 먼저 게임을 종료하세요.
+
+A slot0.imp file from the game's folder. Your treasury and warehouse, and the money of the other great powers. Close the game first.
+= 게임 폴더의 slot0.imp 파일입니다. 국고와 창고, 다른 열강의 돈. 먼저 게임을 종료하세요.
+
+Arcane spells
+= 비전 주문
+
+Armory
+= 병기고
+
+Artillery
+= 포병
+
+Boycotted
+= 불매 중
+
+Boycotts
+= 불매 운동
+
+Bridges
+= 다리
+
+Captures
+= 나포
+
+Casting skill points
+= 시전 기술 점수
+
+Cavalry
+= 기병
+
+Chaos spells
+= 혼돈 주문
+
+Church
+= 교회
+
+Cigars
+= 시가
+
+Coats
+= 외투
+
+Colleges
+= 대학
+
+Combat rating
+= 전투 등급
+
+Combat simulator
+= 전투 시뮬레이터
+
+Commercial
+= 상업
+
+Conditions
+= 상태
+
+Craft lost
+= 잃은 기체
+
+Crosses
+= 십자가
+
+Crosses for the next immigrant
+= 다음 이민자에 필요한 십자가
+
+Cursed
+= 저주받음
+
+Custom House
+= 세관
+
+Death spells
+= 죽음 주문
+
+Demand
+= 수요
+
+Devices
+= 장치
+
+Diseased
+= 질병
+
+Docks
+= 부두
+
+Eradicated
+= 소멸
+
+Finished goods
+= 완제품
+
+Flight record
+= 비행 기록
+
+Funding (%)
+= 예산 (%)
+
+Furs
+= 모피
+
+Game screen: credits, combat rating, ship upgrades, licenses and ammunition
+= 게임 화면: 크레딧, 전투 등급, 함선 업그레이드, 면허, 탄약
+
+Game screen: gold, gems, food, the bank, and each character's level, experience, attributes, conditions and items
+= 게임 화면: 골드, 보석, 식량, 은행, 각 캐릭터의 레벨, 경험치, 능력치, 상태, 아이템
+
+Game screen: gold, mana, fame, casting skill, retorts, every spell by name and the population of your cities
+= 게임 화면: 골드, 마나, 명성, 시전 기술, 특성, 이름이 표시된 모든 주문, 도시의 인구
+
+Game screen: gold, tax rate, the king's army, boycotts, and the goods and buildings of every colony
+= 게임 화면: 골드, 세율, 왕의 군대, 불매 운동, 모든 식민지의 물품과 건물
+
+Game screen: money, every good in the warehouse and the money of the other great powers
+= 게임 화면: 돈, 창고의 모든 물품, 다른 열강의 돈
+
+Game screen: money, tax rates, demand, department funding, ordinances and difficulty
+= 게임 화면: 돈, 세율, 수요, 부서 예산, 조례, 난이도
+
+Game screen: rank, secret order, status, score, battle progress, combat simulator missions and kills
+= 게임 화면: 계급, 비밀 결사, 상태, 점수, 전투 진행, 전투 시뮬레이터 임무, 격추 수
+
+Gems in the bank
+= 은행의 보석
+
+Highways
+= 고속도로
+
+In force
+= 시행 중
+
+Insane
+= 광기
+
+Kills by craft
+= 기종별 격추 수
+
+King's army
+= 왕의 군대
+
+Lasers fired
+= 발사한 레이저
+
+Lasers hit
+= 명중한 레이저
+
+Life spells
+= 생명 주문
+
+Lumber
+= 목재
+
+Men-O-War
+= 전함
+
+Missions flown
+= 출격한 임무
+
+Money of the other powers
+= 다른 열강의 돈
+
+Muskets
+= 머스킷
+
+Nature spells
+= 자연 주문
+
+No disasters
+= 재해 없음
+
+Ordinances
+= 조례
+
+Paralyzed
+= 마비
+
+Picked
+= 선택됨
+
+Poisoned
+= 중독
+
+Police
+= 경찰
+
+Rail
+= 철도
+
+Raw goods
+= 원자재
+
+Regulars
+= 정규군
+
+Residential
+= 주거
+
+Retorts
+= 특성
+
+Roads
+= 도로
+
+Schools
+= 학교
+
+Secret Order
+= 비밀 결사
+
+Sex
+= 성별
+
+Sorcery spells
+= 마술 주문
+
+Stables
+= 마구간
+
+Stoned
+= 석화
+
+Subway
+= 지하철
+
+Tax per citizen
+= 시민당 세금
+
+Tax rates
+= 세율
+
+Tour of duty
+= 복무
+
+Town buildings
+= 마을 건물
+
+Tunnels
+= 터널
+
+Unconscious
+= 의식 불명
+
+Warheads fired
+= 발사한 탄두
+
+Warheads hit
+= 명중한 탄두
+
+Workshops
+= 작업장

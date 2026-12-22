@@ -54693,3 +54693,275 @@ Chaingun rounds
 
 Shurikens
 = Shuriken
+
+# Classic PC games
+
+A .SC2 file from the CITIES folder. Money, taxes, demand, department funding and ordinances. Close the game first.
+= Un archivo .SC2 de la carpeta CITIES. Dinero, impuestos, demanda, financiación de los departamentos y ordenanzas. Cierra primero el juego.
+
+A .TFR pilot file from the game's folder. Rank, secret order, score, battles, simulator missions and kills. Close the game first.
+= Un archivo de piloto .TFR de la carpeta del juego. Rango, orden secreta, puntuación, batallas, misiones del simulador y bajas. Cierra primero el juego.
+
+A .plt pilot file from the Pilots folder (Windows version). Credits, combat rating, upgrades, licenses and ammunition. Plug-ins can give outfits other names. Close the game first.
+= Un archivo de piloto .plt de la carpeta Pilots (versión de Windows). Créditos, rango de combate, mejoras, licencias y munición. Los complementos pueden dar otros nombres al equipo. Cierra primero el juego.
+
+A COLONY00.SAV to COLONY09.SAV file from the game's folder. Gold, the tax rate, the king's army, boycotts, and the goods and buildings of your colonies. Close the game first.
+= Un archivo de COLONY00.SAV a COLONY09.SAV de la carpeta del juego. Oro, tasa de impuestos, ejército del rey, boicots, y los bienes y edificios de tus colonias. Cierra primero el juego.
+
+A DARK or XEEN .SAV file from the game's folder, from Clouds of Xeen, Darkside of Xeen or both as World of Xeen. Gold, gems, food, and each character's level, attributes and things. Close the game first.
+= Un archivo .SAV DARK o XEEN de la carpeta del juego, de Clouds of Xeen, Darkside of Xeen o ambos como World of Xeen. Oro, gemas, comida, y el nivel, los atributos y los objetos de cada personaje. Cierra primero el juego.
+
+A SAVE1.GAM to SAVE9.GAM file from the game's folder. Your wizard's gold, mana, fame, retorts and spells, and the people of your cities. Close the game first.
+= Un archivo de SAVE1.GAM a SAVE9.GAM de la carpeta del juego. El oro, el maná, la fama, las aptitudes y los hechizos de tu mago, y la población de tus ciudades. Cierra primero el juego.
+
+A slot0.imp file from the game's folder. Your treasury and warehouse, and the money of the other great powers. Close the game first.
+= Un archivo slot0.imp de la carpeta del juego. Tu tesoro y tu almacén, y el dinero de las otras grandes potencias. Cierra primero el juego.
+
+Arcane spells
+= Hechizos arcanos
+
+Armory
+= Armería
+
+Artillery
+= Artillería
+
+Boycotted
+= Boicoteado
+
+Boycotts
+= Boicots
+
+Bridges
+= Puentes
+
+Captures
+= Capturas
+
+Casting skill points
+= Puntos de habilidad mágica
+
+Cavalry
+= Caballería
+
+Chaos spells
+= Hechizos del caos
+
+Church
+= Iglesia
+
+Cigars
+= Puros
+
+Coats
+= Abrigos
+
+Colleges
+= Universidades
+
+Combat rating
+= Rango de combate
+
+Combat simulator
+= Simulador de combate
+
+Commercial
+= Comercial
+
+Conditions
+= Estados
+
+Craft lost
+= Naves perdidas
+
+Crosses
+= Cruces
+
+Crosses for the next immigrant
+= Cruces para el próximo inmigrante
+
+Cursed
+= Maldito
+
+Custom House
+= Aduana
+
+Death spells
+= Hechizos de muerte
+
+Demand
+= Demanda
+
+Devices
+= Dispositivos
+
+Diseased
+= Enfermo
+
+Docks
+= Muelles
+
+Eradicated
+= Erradicado
+
+Finished goods
+= Productos elaborados
+
+Flight record
+= Registro de vuelo
+
+Funding (%)
+= Financiación (%)
+
+Furs
+= Pieles
+
+Game screen: credits, combat rating, ship upgrades, licenses and ammunition
+= Pantalla del juego: créditos, rango de combate, mejoras de la nave, licencias y munición
+
+Game screen: gold, gems, food, the bank, and each character's level, experience, attributes, conditions and items
+= Pantalla del juego: oro, gemas, comida, el banco, y el nivel, la experiencia, los atributos, los estados y los objetos de cada personaje
+
+Game screen: gold, mana, fame, casting skill, retorts, every spell by name and the population of your cities
+= Pantalla del juego: oro, maná, fama, habilidad mágica, aptitudes, todos los hechizos por su nombre y la población de tus ciudades
+
+Game screen: gold, tax rate, the king's army, boycotts, and the goods and buildings of every colony
+= Pantalla del juego: oro, tasa de impuestos, ejército del rey, boicots, y los bienes y edificios de cada colonia
+
+Game screen: money, every good in the warehouse and the money of the other great powers
+= Pantalla del juego: dinero, todos los bienes del almacén y el dinero de las otras grandes potencias
+
+Game screen: money, tax rates, demand, department funding, ordinances and difficulty
+= Pantalla del juego: dinero, tipos impositivos, demanda, financiación de los departamentos, ordenanzas y dificultad
+
+Game screen: rank, secret order, status, score, battle progress, combat simulator missions and kills
+= Pantalla del juego: rango, orden secreta, estado, puntuación, progreso de las batallas, misiones del simulador de combate y bajas
+
+Gems in the bank
+= Gemas en el banco
+
+Highways
+= Autopistas
+
+In force
+= En vigor
+
+Insane
+= Demente
+
+Kills by craft
+= Bajas por tipo de nave
+
+King's army
+= Ejército del rey
+
+Lasers fired
+= Láseres disparados
+
+Lasers hit
+= Láseres acertados
+
+Life spells
+= Hechizos de vida
+
+Lumber
+= Madera
+
+Men-O-War
+= Navíos de guerra
+
+Missions flown
+= Misiones voladas
+
+Money of the other powers
+= Dinero de las otras potencias
+
+Muskets
+= Mosquetes
+
+Nature spells
+= Hechizos de la naturaleza
+
+No disasters
+= Sin desastres
+
+Ordinances
+= Ordenanzas
+
+Paralyzed
+= Paralizado
+
+Picked
+= Elegido
+
+Poisoned
+= Envenenado
+
+Police
+= Policía
+
+Rail
+= Ferrocarril
+
+Raw goods
+= Materias primas
+
+Regulars
+= Infantería regular
+
+Residential
+= Residencial
+
+Retorts
+= Aptitudes
+
+Roads
+= Carreteras
+
+Schools
+= Escuelas
+
+Secret Order
+= Orden Secreta
+
+Sex
+= Sexo
+
+Sorcery spells
+= Hechizos de hechicería
+
+Stables
+= Establos
+
+Stoned
+= Petrificado
+
+Subway
+= Metro
+
+Tax per citizen
+= Impuesto por ciudadano
+
+Tax rates
+= Tipos impositivos
+
+Tour of duty
+= Periodo de servicio
+
+Town buildings
+= Edificios de la ciudad
+
+Tunnels
+= Túneles
+
+Unconscious
+= Inconsciente
+
+Warheads fired
+= Ojivas disparadas
+
+Warheads hit
+= Ojivas acertadas
+
+Workshops
+= Talleres

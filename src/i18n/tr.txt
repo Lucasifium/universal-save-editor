@@ -54538,3 +54538,275 @@ Chaingun rounds
 
 Shurikens
 = Şurikenler
+
+# Classic PC games
+
+A .SC2 file from the CITIES folder. Money, taxes, demand, department funding and ordinances. Close the game first.
+= CITIES klasöründeki bir .SC2 dosyası. Para, vergiler, talep, birim ödenekleri ve yönetmelikler. Önce oyunu kapatın.
+
+A .TFR pilot file from the game's folder. Rank, secret order, score, battles, simulator missions and kills. Close the game first.
+= Oyun klasöründeki bir .TFR pilot dosyası. Rütbe, gizli tarikat, puan, muharebeler, simülatör görevleri ve vuruşlar. Önce oyunu kapatın.
+
+A .plt pilot file from the Pilots folder (Windows version). Credits, combat rating, upgrades, licenses and ammunition. Plug-ins can give outfits other names. Close the game first.
+= Pilots klasöründeki bir .plt pilot dosyası (Windows sürümü). Kredi, savaş derecesi, yükseltmeler, lisanslar ve cephane. Eklentiler donanımlara başka adlar verebilir. Önce oyunu kapatın.
+
+A COLONY00.SAV to COLONY09.SAV file from the game's folder. Gold, the tax rate, the king's army, boycotts, and the goods and buildings of your colonies. Close the game first.
+= Oyun klasöründeki COLONY00.SAV ile COLONY09.SAV arasındaki bir dosya. Altın, vergi oranı, kralın ordusu, boykotlar ve kolonilerinizin malları ile binaları. Önce oyunu kapatın.
+
+A DARK or XEEN .SAV file from the game's folder, from Clouds of Xeen, Darkside of Xeen or both as World of Xeen. Gold, gems, food, and each character's level, attributes and things. Close the game first.
+= Oyun klasöründeki bir DARK veya XEEN .SAV dosyası; Clouds of Xeen, Darkside of Xeen veya ikisi birlikte World of Xeen. Altın, mücevher, yiyecek ve her karakterin seviyesi, nitelikleri ve eşyaları. Önce oyunu kapatın.
+
+A SAVE1.GAM to SAVE9.GAM file from the game's folder. Your wizard's gold, mana, fame, retorts and spells, and the people of your cities. Close the game first.
+= Oyun klasöründeki SAVE1.GAM ile SAVE9.GAM arasındaki bir dosya. Büyücünüzün altını, manası, şöhreti, yetenekleri ve büyüleri ile şehirlerinizin nüfusu. Önce oyunu kapatın.
+
+A slot0.imp file from the game's folder. Your treasury and warehouse, and the money of the other great powers. Close the game first.
+= Oyun klasöründeki bir slot0.imp dosyası. Hazineniz ve deponuz ile diğer büyük güçlerin parası. Önce oyunu kapatın.
+
+Arcane spells
+= Gizem büyüleri
+
+Armory
+= Silahhane
+
+Artillery
+= Topçu
+
+Boycotted
+= Boykotlu
+
+Boycotts
+= Boykotlar
+
+Bridges
+= Köprüler
+
+Captures
+= Ele geçirmeler
+
+Casting skill points
+= Büyü yapma becerisi puanı
+
+Cavalry
+= Süvari
+
+Chaos spells
+= Kaos büyüleri
+
+Church
+= Kilise
+
+Cigars
+= Purolar
+
+Coats
+= Paltolar
+
+Colleges
+= Üniversiteler
+
+Combat rating
+= Savaş derecesi
+
+Combat simulator
+= Savaş simülatörü
+
+Commercial
+= Ticari
+
+Conditions
+= Durumlar
+
+Craft lost
+= Kaybedilen gemiler
+
+Crosses
+= Haçlar
+
+Crosses for the next immigrant
+= Sonraki göçmen için haçlar
+
+Cursed
+= Lanetli
+
+Custom House
+= Gümrük
+
+Death spells
+= Ölüm büyüleri
+
+Demand
+= Talep
+
+Devices
+= Aygıtlar
+
+Diseased
+= Hasta
+
+Docks
+= Rıhtım
+
+Eradicated
+= Yok edildi
+
+Finished goods
+= Mamul mallar
+
+Flight record
+= Uçuş kaydı
+
+Funding (%)
+= Ödenek (%)
+
+Furs
+= Kürkler
+
+Game screen: credits, combat rating, ship upgrades, licenses and ammunition
+= Oyun ekranı: kredi, savaş derecesi, gemi yükseltmeleri, lisanslar ve cephane
+
+Game screen: gold, gems, food, the bank, and each character's level, experience, attributes, conditions and items
+= Oyun ekranı: altın, mücevher, yiyecek, banka ve her karakterin seviyesi, deneyimi, nitelikleri, durumları ve eşyaları
+
+Game screen: gold, mana, fame, casting skill, retorts, every spell by name and the population of your cities
+= Oyun ekranı: altın, mana, şöhret, büyü yapma becerisi, yetenekler, adıyla her büyü ve şehirlerinizin nüfusu
+
+Game screen: gold, tax rate, the king's army, boycotts, and the goods and buildings of every colony
+= Oyun ekranı: altın, vergi oranı, kralın ordusu, boykotlar ve her koloninin malları ile binaları
+
+Game screen: money, every good in the warehouse and the money of the other great powers
+= Oyun ekranı: para, depodaki tüm mallar ve diğer büyük güçlerin parası
+
+Game screen: money, tax rates, demand, department funding, ordinances and difficulty
+= Oyun ekranı: para, vergi oranları, talep, birim ödenekleri, yönetmelikler ve zorluk
+
+Game screen: rank, secret order, status, score, battle progress, combat simulator missions and kills
+= Oyun ekranı: rütbe, gizli tarikat, durum, puan, muharebe ilerlemesi, savaş simülatörü görevleri ve vuruşlar
+
+Gems in the bank
+= Bankadaki mücevherler
+
+Highways
+= Otoyollar
+
+In force
+= Yürürlükte
+
+Insane
+= Deli
+
+Kills by craft
+= Gemi türüne göre vuruşlar
+
+King's army
+= Kralın ordusu
+
+Lasers fired
+= Ateşlenen lazerler
+
+Lasers hit
+= İsabet eden lazerler
+
+Life spells
+= Yaşam büyüleri
+
+Lumber
+= Kereste
+
+Men-O-War
+= Savaş gemileri
+
+Missions flown
+= Uçulan görevler
+
+Money of the other powers
+= Diğer güçlerin parası
+
+Muskets
+= Tüfekler
+
+Nature spells
+= Doğa büyüleri
+
+No disasters
+= Felaket yok
+
+Ordinances
+= Yönetmelikler
+
+Paralyzed
+= Felçli
+
+Picked
+= Seçildi
+
+Poisoned
+= Zehirli
+
+Police
+= Polis
+
+Rail
+= Demiryolu
+
+Raw goods
+= Ham maddeler
+
+Regulars
+= Düzenli birlikler
+
+Residential
+= Konut
+
+Retorts
+= Yetenekler
+
+Roads
+= Yollar
+
+Schools
+= Okullar
+
+Secret Order
+= Gizli Tarikat
+
+Sex
+= Cinsiyet
+
+Sorcery spells
+= Sihir büyüleri
+
+Stables
+= Ahırlar
+
+Stoned
+= Taşlaşmış
+
+Subway
+= Metro
+
+Tax per citizen
+= Vatandaş başına vergi
+
+Tax rates
+= Vergi oranları
+
+Tour of duty
+= Görev dönemi
+
+Town buildings
+= Şehir binaları
+
+Tunnels
+= Tüneller
+
+Unconscious
+= Baygın
+
+Warheads fired
+= Ateşlenen savaş başlıkları
+
+Warheads hit
+= İsabet eden savaş başlıkları
+
+Workshops
+= Atölyeler

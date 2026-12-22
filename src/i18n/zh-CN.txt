@@ -54532,3 +54532,275 @@ Chaingun rounds
 
 Shurikens
 = 手里剑
+
+# Classic PC games
+
+A .SC2 file from the CITIES folder. Money, taxes, demand, department funding and ordinances. Close the game first.
+= CITIES 文件夹中的 .SC2 文件。金钱、税收、需求、部门拨款和法令。请先关闭游戏。
+
+A .TFR pilot file from the game's folder. Rank, secret order, score, battles, simulator missions and kills. Close the game first.
+= 游戏文件夹中的 .TFR 飞行员文件。军衔、秘密教团、得分、战役、模拟器任务和击落数。请先关闭游戏。
+
+A .plt pilot file from the Pilots folder (Windows version). Credits, combat rating, upgrades, licenses and ammunition. Plug-ins can give outfits other names. Close the game first.
+= Pilots 文件夹中的 .plt 飞行员文件（Windows 版）。信用点、战斗评级、升级、许可证和弹药。插件可能会给装备换用其他名称。请先关闭游戏。
+
+A COLONY00.SAV to COLONY09.SAV file from the game's folder. Gold, the tax rate, the king's army, boycotts, and the goods and buildings of your colonies. Close the game first.
+= 游戏文件夹中的 COLONY00.SAV 至 COLONY09.SAV 文件。金币、税率、国王的军队、抵制，以及各殖民地的货物和建筑。请先关闭游戏。
+
+A DARK or XEEN .SAV file from the game's folder, from Clouds of Xeen, Darkside of Xeen or both as World of Xeen. Gold, gems, food, and each character's level, attributes and things. Close the game first.
+= 游戏文件夹中的 DARK 或 XEEN .SAV 文件，来自 Clouds of Xeen、Darkside of Xeen 或两者合并的 World of Xeen。金币、宝石、食物，以及每个角色的等级、属性和物品。请先关闭游戏。
+
+A SAVE1.GAM to SAVE9.GAM file from the game's folder. Your wizard's gold, mana, fame, retorts and spells, and the people of your cities. Close the game first.
+= 游戏文件夹中的 SAVE1.GAM 至 SAVE9.GAM 文件。巫师的金币、法力、名望、专长和法术，以及城市的人口。请先关闭游戏。
+
+A slot0.imp file from the game's folder. Your treasury and warehouse, and the money of the other great powers. Close the game first.
+= 游戏文件夹中的 slot0.imp 文件。你的国库和仓库，以及其他列强的资金。请先关闭游戏。
+
+Arcane spells
+= 奥术法术
+
+Armory
+= 军械库
+
+Artillery
+= 炮兵
+
+Boycotted
+= 已抵制
+
+Boycotts
+= 抵制
+
+Bridges
+= 桥梁
+
+Captures
+= 俘获数
+
+Casting skill points
+= 施法技能点数
+
+Cavalry
+= 骑兵
+
+Chaos spells
+= 混沌法术
+
+Church
+= 教堂
+
+Cigars
+= 雪茄
+
+Coats
+= 大衣
+
+Colleges
+= 大学
+
+Combat rating
+= 战斗评级
+
+Combat simulator
+= 战斗模拟器
+
+Commercial
+= 商业
+
+Conditions
+= 状态
+
+Craft lost
+= 损失战机
+
+Crosses
+= 十字架
+
+Crosses for the next immigrant
+= 下一位移民所需十字架
+
+Cursed
+= 被诅咒
+
+Custom House
+= 海关
+
+Death spells
+= 死亡法术
+
+Demand
+= 需求
+
+Devices
+= 装置
+
+Diseased
+= 患病
+
+Docks
+= 码头
+
+Eradicated
+= 湮灭
+
+Finished goods
+= 制成品
+
+Flight record
+= 飞行记录
+
+Funding (%)
+= 拨款 (%)
+
+Furs
+= 毛皮
+
+Game screen: credits, combat rating, ship upgrades, licenses and ammunition
+= 游戏界面：信用点、战斗评级、飞船升级、许可证和弹药
+
+Game screen: gold, gems, food, the bank, and each character's level, experience, attributes, conditions and items
+= 游戏界面：金币、宝石、食物、银行，以及每个角色的等级、经验、属性、状态和物品
+
+Game screen: gold, mana, fame, casting skill, retorts, every spell by name and the population of your cities
+= 游戏界面：金币、法力、名望、施法技能、专长、所有带名称的法术和城市人口
+
+Game screen: gold, tax rate, the king's army, boycotts, and the goods and buildings of every colony
+= 游戏界面：金币、税率、国王的军队、抵制，以及每个殖民地的货物和建筑
+
+Game screen: money, every good in the warehouse and the money of the other great powers
+= 游戏界面：金钱、仓库中的所有货物和其他列强的资金
+
+Game screen: money, tax rates, demand, department funding, ordinances and difficulty
+= 游戏界面：金钱、税率、需求、部门拨款、法令和难度
+
+Game screen: rank, secret order, status, score, battle progress, combat simulator missions and kills
+= 游戏界面：军衔、秘密教团、状态、得分、战役进度、战斗模拟器任务和击落数
+
+Gems in the bank
+= 银行中的宝石
+
+Highways
+= 高速公路
+
+In force
+= 生效中
+
+Insane
+= 疯狂
+
+Kills by craft
+= 各机型击落数
+
+King's army
+= 国王的军队
+
+Lasers fired
+= 激光发射数
+
+Lasers hit
+= 激光命中数
+
+Life spells
+= 生命法术
+
+Lumber
+= 木材
+
+Men-O-War
+= 战舰
+
+Missions flown
+= 已飞任务
+
+Money of the other powers
+= 其他列强的资金
+
+Muskets
+= 火枪
+
+Nature spells
+= 自然法术
+
+No disasters
+= 无灾害
+
+Ordinances
+= 法令
+
+Paralyzed
+= 麻痹
+
+Picked
+= 已选
+
+Poisoned
+= 中毒
+
+Police
+= 警察
+
+Rail
+= 铁路
+
+Raw goods
+= 原料
+
+Regulars
+= 正规军
+
+Residential
+= 住宅
+
+Retorts
+= 专长
+
+Roads
+= 道路
+
+Schools
+= 学校
+
+Secret Order
+= 秘密教团
+
+Sex
+= 性别
+
+Sorcery spells
+= 巫术法术
+
+Stables
+= 马厩
+
+Stoned
+= 石化
+
+Subway
+= 地铁
+
+Tax per citizen
+= 每位市民税额
+
+Tax rates
+= 税率
+
+Tour of duty
+= 服役战役
+
+Town buildings
+= 城镇建筑
+
+Tunnels
+= 隧道
+
+Unconscious
+= 昏迷
+
+Warheads fired
+= 弹头发射数
+
+Warheads hit
+= 弹头命中数
+
+Workshops
+= 作坊
