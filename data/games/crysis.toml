@@ -1,0 +1,23 @@
+name = "Crysis"
+tab = "Player"
+accent = [60, 120, 90]
+kind = "Crysis save"
+markers = ["/Save/Level"]
+subtitle = '''A .CRYSISJMSF or .CRYSISPSF file from the SaveGames folder. Health, suit energy and ammo. Close the game first.'''
+tiles = [
+    ["Map", "/Save/Level"],
+    ["Health", "/Player/Health"],
+    ["Suit energy", "/Player/Suit energy"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Suit energy", "/Player/Suit energy"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

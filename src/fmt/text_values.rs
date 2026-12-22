@@ -1,6 +1,7 @@
 //! Saves that keep their values as plain text. A reader points at the numbers it knows and only
 //! the text of a changed one is rewritten, so the rest of the file stays byte for byte the same.
 
+use super::fields::Wrap;
 use crate::tree::{child, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -33,6 +34,8 @@ struct Leaf {
 struct Text {
     raw: Vec<u8>,
     leaves: Vec<Leaf>,
+    /// The file the text was taken from, and what puts it back in there.
+    outer: Option<(Vec<u8>, Wrap)>,
 }
 
 impl Backend for Text {
@@ -69,7 +72,12 @@ impl Backend for Text {
         for (at, all, places) in bits {
             p.add(at.start, at.end, format!("{:.places$}", f64::from(all)).into_bytes());
         }
-        p.apply(&self.raw)
+        let text = p.apply(&self.raw)?;
+        Ok(match &self.outer {
+            Some((file, _)) if text == self.raw => file.clone(),
+            Some((file, put)) => put(file, &text),
+            None => text,
+        })
     }
     fn normalize(&self, leaf: usize, v: Value) -> Value {
         match (self.leaves[leaf].kind, v.as_f64()) {
@@ -103,6 +111,7 @@ pub struct TextValues<'a> {
     view: Map<String, Value>,
     leaves: Vec<Leaf>,
     editable: HashMap<String, usize>,
+    outer: Option<(Vec<u8>, Wrap)>,
 }
 
 /// The text between `before` and `after`, looking from `from` on. A line's `\r` is not part of it.
@@ -126,7 +135,7 @@ pub fn quoted(d: &[u8], tag: &Range<usize>, name: &str) -> Option<Range<usize>> 
 
 impl<'a> TextValues<'a> {
     pub fn new(raw: &'a [u8]) -> Self {
-        Self { raw, view: Map::new(), leaves: vec![], editable: HashMap::new() }
+        Self { raw, view: Map::new(), leaves: vec![], editable: HashMap::new(), outer: None }
     }
 
     fn put(&mut self, path: &[&str], v: Value) -> String {
@@ -212,8 +221,13 @@ impl<'a> TextValues<'a> {
         }
     }
 
+    /// The text was packed inside `file`, and `put` writes the changed text back into it.
+    pub fn inside(&mut self, file: &[u8], put: Wrap) {
+        self.outer = Some((file.to_vec(), put));
+    }
+
     pub fn finish(self, kind: &'static str) -> TreeDoc {
-        TreeDoc::new(self.view.into(), self.editable, kind, Box::new(Text { raw: self.raw.to_vec(), leaves: self.leaves }))
+        TreeDoc::new(self.view.into(), self.editable, kind, Box::new(Text { raw: self.raw.to_vec(), leaves: self.leaves, outer: self.outer }))
     }
 }
 

@@ -65,7 +65,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let line_end = if d[..block.end].ends_with(b"\r\n") { "\r\n" } else { "\n" };
     let mut t = TextValues::new(d);
     // Something the player has none of is not in the file, so it gets a line of its own.
-    let mut set = |t: &mut TextValues, path: &[&str], name: &str, most: i64| match get(name) {
+    let set = |t: &mut TextValues, path: &[&str], name: &str, most: i64| match get(name) {
         Some(at) => t.padded(path, Some(at), 0, most, PLACES),
         None => t.missing(path, block.end, (format!("\"{name}\" \""), format!("\"{line_end}")), 0, most, PLACES),
     };

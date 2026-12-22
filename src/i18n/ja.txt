@@ -47734,3 +47734,287 @@ game.ssv in the folder of each save
 = 各セーブのフォルダー内の <マップ>.gip
 <Steam library>\\steamapps\\common\\Ittle Dew 2 (the Saves folder inside it)
 = <Steam library>\steamapps\common\Ittle Dew 2（中の Saves フォルダー）
+
+# Theme Hospital and True Crime: New York City
+
+A .h1 to .h8 file from the SAVE folder. The money of your hospital. Close the game first.
+= SAVE フォルダーの .h1～.h8 ファイル。病院の資金。先にゲームを閉じてください。
+Game screen: the money of your hospital
+= ゲーム画面: 病院の資金
+A file such as slot00 from Documents\TCNYC\Saved Games. The money you carry. Close the game first.
+= Documents\TCNYC\Saved Games にある slot00 などのファイル。所持金。先にゲームを閉じてください。
+Game screen: the money you carry
+= ゲーム画面: 所持金
+Hospital
+= 病院
+
+# Jagged Alliance 2
+
+A .sav file from the SavedGames folder. The money in your account. Close the game first.
+= SavedGames フォルダーの .sav ファイル。口座の資金。先にゲームを閉じてください。
+Game screen: the money in your account
+= ゲーム画面: 口座の資金
+Mercenaries
+= 傭兵
+
+# Unreal, Crysis, Serious Sam and more
+
+A .sav file from the SaveGame\Player0 folder. Health, armor, ammo and weapons. Close the game first.
+= SaveGame\Player0 フォルダーの .sav ファイル。体力、アーマー、弾薬、武器。先にゲームを閉じてください。
+Game screen: health, suit energy and ammo
+= ゲーム画面: 体力、スーツのエネルギー、弾薬
+A .usa file from the Save folder. Health, ammo and items. Close the game first.
+= Save フォルダーの .usa ファイル。体力、弾薬、アイテム。先にゲームを閉じてください。
+Game screen: health, ammo and items
+= ゲーム画面: 体力、弾薬、アイテム
+A .usa file from the Save folder. Health, shield and ammo. Close the game first.
+= Save フォルダーの .usa ファイル。体力、シールド、弾薬。先にゲームを閉じてください。
+Game screen: health, shield and ammo
+= ゲーム画面: 体力、シールド、弾薬
+A .usa file from the Save folder. Health and rune power. Close the game first.
+= Save フォルダーの .usa ファイル。体力、ルーンパワー。先にゲームを閉じてください。
+Game screen: health and rune power
+= ゲーム画面: 体力、ルーンパワー
+A .usa file from the Save folder. Health, armor, money, items and ammo. Close the game first.
+= Save フォルダーの .usa ファイル。体力、アーマー、お金、アイテム、弾薬。先にゲームを閉じてください。
+Game screen: health, armor, money, items and ammo
+= ゲーム画面: 体力、アーマー、お金、アイテム、弾薬
+The Current.sav file from the folder of a save. Health, mana, ammo and items. Close the game first.
+= セーブフォルダーの Current.sav ファイル。体力、マナ、弾薬、アイテム。先にゲームを閉じてください。
+Game screen: health, mana, ammo and items
+= ゲーム画面: 体力、マナ、弾薬、アイテム
+A .cts file from the Save folder. Health and ammo. Close the game first.
+= Save フォルダーの .cts ファイル。体力、弾薬。先にゲームを閉じてください。
+Game screen: health and ammo
+= ゲーム画面: 体力、弾薬
+A .usa file from the Save folder. Beans and house points. Close the game first.
+= Save フォルダーの .usa ファイル。ビーンズ、寮の得点。先にゲームを閉じてください。
+Game screen: beans and house points
+= ゲーム画面: ビーンズ、寮の得点
+A .usa file from the Save folder. Beans and sweets. Close the game first.
+= Save フォルダーの .usa ファイル。ビーンズ、お菓子。先にゲームを閉じてください。
+Game screen: beans and sweets
+= ゲーム画面: ビーンズ、お菓子
+Current.sav in the folder of each save
+= 各セーブのフォルダー内の Current.sav
+Suit energy
+= スーツのエネルギー
+Rune power
+= ルーンパワー
+House points
+= 寮の得点
+A .CRYSISJMSF or .CRYSISPSF file from the SaveGames folder. Health, suit energy and ammo. Close the game first.
+= SaveGames フォルダーの .CRYSISJMSF または .CRYSISPSF ファイル。体力、スーツのエネルギー、弾薬。先にゲームを閉じてください。
+Amplifiers
+= 増幅器
+AY69 ammo
+= AY69 の弾薬
+FY71 ammo
+= FY71 の弾薬
+SCAR ammo
+= SCAR の弾薬
+Minigun ammo
+= ミニガンの弾薬
+Gauss rifle ammo
+= ガウスライフルの弾薬
+Precision rifle ammo
+= 精密ライフルの弾薬
+Tactical ammo
+= 戦術弾
+Incendiary ammo
+= 焼夷弾
+Tagging rounds
+= マーキング弾
+TAC launcher rounds
+= TAC ランチャーの弾
+Rubber bullets
+= ゴム弾
+Silver bullets
+= 銀の弾丸
+Sniper bullets
+= スナイパー弾
+Shotgun shells
+= ショットガンの弾
+Phosphorus shells
+= リン弾
+Cannonballs
+= 砲弾
+Molotov cocktails
+= 火炎瓶
+Napalm
+= ナパーム
+Napalm launcher
+= ナパームランチャー
+Gasoline
+= ガソリン
+C4 charges
+= C4 爆薬
+Claymores
+= クレイモア
+Anti-vehicle mines
+= 対車両地雷
+Frag grenades
+= フラググレネード
+Fragmentation grenades
+= 破片グレネード
+Incendiary grenades
+= 焼夷グレネード
+EMP grenades
+= EMP グレネード
+Concussion grenades
+= コンカッショングレネード
+Smoke grenades
+= スモークグレネード
+Toxic grenades
+= 毒グレネード
+Launcher grenades
+= ランチャー用グレネード
+FGL40 frag grenades
+= FGL40 フラググレネード
+FGL40 EMP grenades
+= FGL40 EMP グレネード
+Flashbangs
+= フラッシュバン
+Flash bangs
+= フラッシュバン
+Thermal detonators
+= サーマル・デトネーター
+Sonic detonators
+= ソニック・デトネーター
+EC detonators
+= EC デトネーター
+Trandoshan shotgun
+= トランドーシャンのショットガン
+Trandoshan submachine gun
+= トランドーシャンのサブマシンガン
+DC-17m blaster
+= DC-17m ブラスター
+DC-17m sniper
+= DC-17m スナイパー
+DC-17m anti-armor
+= DC-17m 対装甲
+Dispersion Pistol
+= ディスパージョンピストル
+Automag and minigun
+= オートマグとミニガン
+Stinger
+= スティンガー
+Eightball Gun
+= エイトボールガン
+Flak Cannon
+= フラックキャノン
+Razorjack
+= レイザージャック
+GES Bio Rifle
+= GES バイオライフル
+Nali seeds
+= ナリの種
+Magnum pistol
+= マグナムピストル
+Energy rifle
+= エネルギーライフル
+Laser rifle
+= レーザーライフル
+Laser gun
+= レーザーガン
+Leech gun
+= リーチガン
+Flamethrower
+= 火炎放射器
+Hunting rifle
+= 狩猟用ライフル
+Chainsaw
+= チェーンソー
+Knife
+= ナイフ
+Scissors
+= はさみ
+Minigun
+= ミニガン
+Tommy gun
+= トミーガン
+Double Colts
+= 二丁コルト
+Single-barrel shotgun
+= シングルバレル・ショットガン
+Double-barrel shotgun
+= ダブルバレル・ショットガン
+Health pipes
+= ヘルスパイプ
+Health vials
+= 回復の小瓶
+Dog treats
+= 犬用おやつ
+Fast food
+= ファストフード
+Pizza
+= ピザ
+Donuts
+= ドーナツ
+Catnip
+= キャットニップ
+Phoenix eggs
+= 不死鳥の卵
+Ether traps
+= エーテルの罠
+Bertie Bott's Beans
+= バーティー・ボッツのビーンズ
+Pumpkin Pasties
+= かぼちゃパイ
+Cauldron Cakes
+= 大鍋ケーキ
+Points Harry earned
+= ハリーが得た点数
+Documents\\Harry Potter and the Prisoner of Azkaban\\Save
+= Documents\Harry Potter and the Prisoner of Azkaban\Save
+
+# Chernobylite and more
+
+A .sav file from the SaveGames folder. Skill points, crafting materials and supplies. Close the game first.
+= SaveGames フォルダーの .sav ファイル。スキルポイント、クラフト素材、補給品。先にゲームを閉じてください。
+Game screen: skill points, crafting materials and supplies
+= ゲーム画面: スキルポイント、クラフト素材、補給品
+An autosave.sav or plussave.sav file from the save folder. Experience and ammo. Close the game first.
+= save フォルダーの autosave.sav または plussave.sav ファイル。経験値、弾薬。先にゲームを閉じてください。
+Game screen: experience and ammo
+= ゲーム画面: 経験値、弾薬
+A .sav file from the SaveGames folder. DNA and FuroTech Cells. Close the game first.
+= SaveGames フォルダーの .sav ファイル。DNA、フューロテックセル。先にゲームを閉じてください。
+Game screen: DNA and FuroTech Cells
+= ゲーム画面: DNA、フューロテックセル
+FuroTech Cells
+= フューロテックセル
+Next level at
+= 次のレベルまでの経験値
+Stacks carried
+= 所持スタック数
+Electronic parts
+= 電子部品
+Mechanical parts
+= 機械部品
+Flammable materials
+= 可燃物
+Alcohol
+= アルコール
+Blaster ammo
+= ブラスターの弾薬
+Anti-radiation medicine
+= 放射線対策薬
+Ceramic plates
+= セラミックプレート
+Food rations
+= 食料
+Gas mask filters
+= ガスマスクのフィルター
+Weak psychotropics
+= 弱い向精神薬
+Ammo (type 3)
+= 弾薬（タイプ3）
+Ammo (type 5)
+= 弾薬（タイプ5）
+Raises every stack of chemicals, electronic parts, mechanical parts and flammable materials you carry to a full stack of 30.
+= 所持している化学薬品、電子部品、機械部品、可燃物の各スタックを上限の30まで増やします。
+Igor
+= イゴール
+Silas
+= サイラス

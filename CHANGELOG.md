@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Chernobylite, Call of Juarez: Gunslinger and Destroy All Humans! 2 - Reprobed: new screens.
+- Serious Sam: The First Encounter and The Second Encounter, Crysis and Crysis Warhead: new screens for health, energy, armor, weapons and ammo.
+- Unreal Gold, Unreal II, Rune Classic, Postal 2, Clive Barker's Undying and Star Wars: Republic Commando: new screens for health, ammo and what you carry.
+- Harry Potter and the Philosopher's Stone and The Prisoner of Azkaban: new screens for beans, sweets and house points.
+- Jagged Alliance 2: new screen for money, also for Wildfire saves.
+- Theme Hospital: new screen for your hospital's money.
+- True Crime: New York City: new screen for money.
 - Dark Messiah of Might and Magic: new screen for skill points, health, stamina and arrows.
 - Return to Castle Wolfenstein: new screen for health, armor, ammo and weapons.
 - Soldier of Fortune II: Double Helix: new screen for health, armor, ammo and grenades.

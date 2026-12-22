@@ -241,8 +241,11 @@ mod tests {
     /// none of its language's own script, or a long one that another language has word for word.
     #[test]
     fn catalogues_hold_their_own_language() {
-        // A level name that reads like a sentence.
-        const NAMES: &[&str] = &["Power Star: Chompworks Galaxy - Where the Chomps are Made of Gold"];
+        // Names that read like a sentence.
+        const NAMES: &[&str] = &[
+            "Power Star: Chompworks Galaxy - Where the Chomps are Made of Gold",
+            r"Documents\Harry Potter and the Prisoner of Azkaban\Save",
+        ];
         let words = |k: &str| {
             k.split_whitespace()
                 .map(|w| w.trim_end_matches([',', '.', ';', ':']))

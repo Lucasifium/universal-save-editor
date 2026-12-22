@@ -2,7 +2,7 @@
 //! whole map as XML in the Russian Windows code page. The player is an object like any other, with
 //! the money on it and the truck inside.
 
-use super::text_values::{between, quoted, TextValues};
+use super::text_values::{quoted, TextValues};
 use crate::tree::TreeDoc;
 use std::ops::Range;
 

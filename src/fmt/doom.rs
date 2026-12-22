@@ -103,7 +103,7 @@ mod tests {
         d.resize(d.len().next_multiple_of(4), 0);
         let at = d.len();
         d.resize(at + PLAYER + 40, 0);
-        let mut put = |d: &mut Vec<u8>, at: usize, v: i32| d[at..at + 4].copy_from_slice(&v.to_le_bytes());
+        let put = |d: &mut Vec<u8>, at: usize, v: i32| d[at..at + 4].copy_from_slice(&v.to_le_bytes());
         for (o, v) in [(HEALTH, 44), (ARMOR_POINTS, 80), (ARMOR_KIND, 1), (OWNED, 1), (OWNED + 4, 1), (HAS_AMMO, 150), (HAS_AMMO + 4, 5)] {
             put(&mut d, at + o, v);
         }

@@ -1,0 +1,17 @@
+name = "Destroy All Humans! 2 - Reprobed"
+tab = "Crypto"
+accent = [150, 90, 200]
+kind = "Unreal Engine save (BFGSaveGame)"
+markers = ["/m_playerData/m_stateData/m_iDNA", "/m_playerData/m_stateData/m_iFuronTechCellsAmount"]
+subtitle = '''A .sav file from the SaveGames folder. DNA and FuroTech Cells. Close the game first.'''
+tiles = [
+    ["DNA", "/m_playerData/m_stateData/m_iDNA"],
+    ["FuroTech Cells", "/m_playerData/m_stateData/m_iFuronTechCellsAmount"],
+]
+
+[[sections]]
+title = "Crypto"
+rows = [
+    ["DNA", "/m_playerData/m_stateData/m_iDNA"],
+    ["FuroTech Cells", "/m_playerData/m_stateData/m_iFuronTechCellsAmount"],
+]

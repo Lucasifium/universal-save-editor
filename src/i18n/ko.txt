@@ -47749,3 +47749,287 @@ game.ssv in the folder of each save
 = 각 세이브 폴더의 <맵>.gip
 <Steam library>\\steamapps\\common\\Ittle Dew 2 (the Saves folder inside it)
 = <Steam library>\steamapps\common\Ittle Dew 2(안의 Saves 폴더)
+
+# Theme Hospital and True Crime: New York City
+
+A .h1 to .h8 file from the SAVE folder. The money of your hospital. Close the game first.
+= SAVE 폴더의 .h1~.h8 파일. 병원의 자금. 먼저 게임을 종료하세요.
+Game screen: the money of your hospital
+= 게임 화면: 병원의 자금
+A file such as slot00 from Documents\TCNYC\Saved Games. The money you carry. Close the game first.
+= Documents\TCNYC\Saved Games의 slot00 같은 파일. 가진 돈. 먼저 게임을 종료하세요.
+Game screen: the money you carry
+= 게임 화면: 가진 돈
+Hospital
+= 병원
+
+# Jagged Alliance 2
+
+A .sav file from the SavedGames folder. The money in your account. Close the game first.
+= SavedGames 폴더의 .sav 파일. 계좌의 돈. 먼저 게임을 종료하세요.
+Game screen: the money in your account
+= 게임 화면: 계좌의 돈
+Mercenaries
+= 용병
+
+# Unreal, Crysis, Serious Sam and more
+
+A .sav file from the SaveGame\Player0 folder. Health, armor, ammo and weapons. Close the game first.
+= SaveGame\Player0 폴더의 .sav 파일. 체력, 방어구, 탄약, 무기. 먼저 게임을 종료하세요.
+Game screen: health, suit energy and ammo
+= 게임 화면: 체력, 슈트 에너지, 탄약
+A .usa file from the Save folder. Health, ammo and items. Close the game first.
+= Save 폴더의 .usa 파일. 체력, 탄약, 아이템. 먼저 게임을 종료하세요.
+Game screen: health, ammo and items
+= 게임 화면: 체력, 탄약, 아이템
+A .usa file from the Save folder. Health, shield and ammo. Close the game first.
+= Save 폴더의 .usa 파일. 체력, 실드, 탄약. 먼저 게임을 종료하세요.
+Game screen: health, shield and ammo
+= 게임 화면: 체력, 실드, 탄약
+A .usa file from the Save folder. Health and rune power. Close the game first.
+= Save 폴더의 .usa 파일. 체력, 룬의 힘. 먼저 게임을 종료하세요.
+Game screen: health and rune power
+= 게임 화면: 체력, 룬의 힘
+A .usa file from the Save folder. Health, armor, money, items and ammo. Close the game first.
+= Save 폴더의 .usa 파일. 체력, 방어구, 돈, 아이템, 탄약. 먼저 게임을 종료하세요.
+Game screen: health, armor, money, items and ammo
+= 게임 화면: 체력, 방어구, 돈, 아이템, 탄약
+The Current.sav file from the folder of a save. Health, mana, ammo and items. Close the game first.
+= 세이브 폴더의 Current.sav 파일. 체력, 마나, 탄약, 아이템. 먼저 게임을 종료하세요.
+Game screen: health, mana, ammo and items
+= 게임 화면: 체력, 마나, 탄약, 아이템
+A .cts file from the Save folder. Health and ammo. Close the game first.
+= Save 폴더의 .cts 파일. 체력, 탄약. 먼저 게임을 종료하세요.
+Game screen: health and ammo
+= 게임 화면: 체력, 탄약
+A .usa file from the Save folder. Beans and house points. Close the game first.
+= Save 폴더의 .usa 파일. 강낭콩 젤리, 기숙사 점수. 먼저 게임을 종료하세요.
+Game screen: beans and house points
+= 게임 화면: 강낭콩 젤리, 기숙사 점수
+A .usa file from the Save folder. Beans and sweets. Close the game first.
+= Save 폴더의 .usa 파일. 강낭콩 젤리, 간식. 먼저 게임을 종료하세요.
+Game screen: beans and sweets
+= 게임 화면: 강낭콩 젤리, 간식
+Current.sav in the folder of each save
+= 각 세이브 폴더의 Current.sav
+Suit energy
+= 슈트 에너지
+Rune power
+= 룬의 힘
+House points
+= 기숙사 점수
+A .CRYSISJMSF or .CRYSISPSF file from the SaveGames folder. Health, suit energy and ammo. Close the game first.
+= SaveGames 폴더의 .CRYSISJMSF 또는 .CRYSISPSF 파일. 체력, 슈트 에너지, 탄약. 먼저 게임을 종료하세요.
+Amplifiers
+= 증폭기
+AY69 ammo
+= AY69 탄약
+FY71 ammo
+= FY71 탄약
+SCAR ammo
+= SCAR 탄약
+Minigun ammo
+= 미니건 탄약
+Gauss rifle ammo
+= 가우스 소총 탄약
+Precision rifle ammo
+= 정밀 소총 탄약
+Tactical ammo
+= 전술 탄약
+Incendiary ammo
+= 소이 탄약
+Tagging rounds
+= 추적 표시탄
+TAC launcher rounds
+= TAC 발사기 탄
+Rubber bullets
+= 고무탄
+Silver bullets
+= 은탄환
+Sniper bullets
+= 저격 탄환
+Shotgun shells
+= 산탄총 탄약
+Phosphorus shells
+= 인광탄
+Cannonballs
+= 대포알
+Molotov cocktails
+= 화염병
+Napalm
+= 네이팜
+Napalm launcher
+= 네이팜 발사기
+Gasoline
+= 휘발유
+C4 charges
+= C4 폭약
+Claymores
+= 클레이모어
+Anti-vehicle mines
+= 대차량 지뢰
+Frag grenades
+= 파편 수류탄
+Fragmentation grenades
+= 파편 유탄
+Incendiary grenades
+= 소이탄
+EMP grenades
+= EMP 수류탄
+Concussion grenades
+= 충격 수류탄
+Smoke grenades
+= 연막탄
+Toxic grenades
+= 독성 수류탄
+Launcher grenades
+= 발사기용 유탄
+FGL40 frag grenades
+= FGL40 파편 유탄
+FGL40 EMP grenades
+= FGL40 EMP 유탄
+Flashbangs
+= 섬광탄
+Flash bangs
+= 섬광탄
+Thermal detonators
+= 열 폭탄
+Sonic detonators
+= 음파 폭탄
+EC detonators
+= EC 폭탄
+Trandoshan shotgun
+= 트랜도샨 산탄총
+Trandoshan submachine gun
+= 트랜도샨 기관단총
+DC-17m blaster
+= DC-17m 블래스터
+DC-17m sniper
+= DC-17m 저격총
+DC-17m anti-armor
+= DC-17m 대장갑
+Dispersion Pistol
+= 디스퍼전 피스톨
+Automag and minigun
+= 오토맥과 미니건
+Stinger
+= 스팅어
+Eightball Gun
+= 에이트볼 건
+Flak Cannon
+= 플랙 캐논
+Razorjack
+= 레이저잭
+GES Bio Rifle
+= GES 바이오 라이플
+Nali seeds
+= 날리 씨앗
+Magnum pistol
+= 매그넘 권총
+Energy rifle
+= 에너지 소총
+Laser rifle
+= 레이저 소총
+Laser gun
+= 레이저 총
+Leech gun
+= 거머리 총
+Flamethrower
+= 화염방사기
+Hunting rifle
+= 사냥용 소총
+Chainsaw
+= 전기톱
+Knife
+= 칼
+Scissors
+= 가위
+Minigun
+= 미니건
+Tommy gun
+= 토미 건
+Double Colts
+= 쌍권총 콜트
+Single-barrel shotgun
+= 단신 산탄총
+Double-barrel shotgun
+= 쌍신 산탄총
+Health pipes
+= 체력 파이프
+Health vials
+= 체력 약병
+Dog treats
+= 개 간식
+Fast food
+= 패스트푸드
+Pizza
+= 피자
+Donuts
+= 도넛
+Catnip
+= 캣닢
+Phoenix eggs
+= 불사조 알
+Ether traps
+= 에테르 함정
+Bertie Bott's Beans
+= 버티 보트의 젤리
+Pumpkin Pasties
+= 호박 파이
+Cauldron Cakes
+= 가마솥 케이크
+Points Harry earned
+= 해리가 얻은 점수
+Documents\\Harry Potter and the Prisoner of Azkaban\\Save
+= Documents\Harry Potter and the Prisoner of Azkaban\Save
+
+# Chernobylite and more
+
+A .sav file from the SaveGames folder. Skill points, crafting materials and supplies. Close the game first.
+= SaveGames 폴더의 .sav 파일. 스킬 포인트, 제작 재료, 보급품. 먼저 게임을 종료하세요.
+Game screen: skill points, crafting materials and supplies
+= 게임 화면: 스킬 포인트, 제작 재료, 보급품
+An autosave.sav or plussave.sav file from the save folder. Experience and ammo. Close the game first.
+= save 폴더의 autosave.sav 또는 plussave.sav 파일. 경험치, 탄약. 먼저 게임을 종료하세요.
+Game screen: experience and ammo
+= 게임 화면: 경험치, 탄약
+A .sav file from the SaveGames folder. DNA and FuroTech Cells. Close the game first.
+= SaveGames 폴더의 .sav 파일. DNA, 퓨로테크 셀. 먼저 게임을 종료하세요.
+Game screen: DNA and FuroTech Cells
+= 게임 화면: DNA, 퓨로테크 셀
+FuroTech Cells
+= 퓨로테크 셀
+Next level at
+= 다음 레벨 필요치
+Stacks carried
+= 소지한 묶음
+Electronic parts
+= 전자 부품
+Mechanical parts
+= 기계 부품
+Flammable materials
+= 가연성 물질
+Alcohol
+= 술
+Blaster ammo
+= 블래스터 탄약
+Anti-radiation medicine
+= 방사능 치료제
+Ceramic plates
+= 세라믹 판
+Food rations
+= 식량
+Gas mask filters
+= 방독면 필터
+Weak psychotropics
+= 약한 향정신성 약
+Ammo (type 3)
+= 탄약(3형)
+Ammo (type 5)
+= 탄약(5형)
+Raises every stack of chemicals, electronic parts, mechanical parts and flammable materials you carry to a full stack of 30.
+= 가지고 있는 화학 물질, 전자 부품, 기계 부품, 가연성 물질의 각 묶음을 최대치인 30개로 채웁니다.
+Igor
+= 이고르
+Silas
+= 사일러스

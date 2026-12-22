@@ -47583,3 +47583,287 @@ game.ssv in the folder of each save
 = 每個存檔資料夾中的 <地圖>.gip
 <Steam library>\\steamapps\\common\\Ittle Dew 2 (the Saves folder inside it)
 = <Steam library>\steamapps\common\Ittle Dew 2（其中的 Saves 資料夾）
+
+# Theme Hospital and True Crime: New York City
+
+A .h1 to .h8 file from the SAVE folder. The money of your hospital. Close the game first.
+= SAVE 資料夾中的 .h1 至 .h8 檔案。醫院的資金。請先關閉遊戲。
+Game screen: the money of your hospital
+= 遊戲畫面：醫院的資金
+A file such as slot00 from Documents\TCNYC\Saved Games. The money you carry. Close the game first.
+= Documents\TCNYC\Saved Games 中的 slot00 等檔案。攜帶的金錢。請先關閉遊戲。
+Game screen: the money you carry
+= 遊戲畫面：攜帶的金錢
+Hospital
+= 醫院
+
+# Jagged Alliance 2
+
+A .sav file from the SavedGames folder. The money in your account. Close the game first.
+= SavedGames 資料夾中的 .sav 檔案。帳戶中的資金。請先關閉遊戲。
+Game screen: the money in your account
+= 遊戲畫面：帳戶中的資金
+Mercenaries
+= 傭兵
+
+# Unreal, Crysis, Serious Sam and more
+
+A .sav file from the SaveGame\Player0 folder. Health, armor, ammo and weapons. Close the game first.
+= SaveGame\Player0 資料夾中的 .sav 檔案。生命值、護甲、彈藥和武器。請先關閉遊戲。
+Game screen: health, suit energy and ammo
+= 遊戲畫面：生命值、戰衣能量和彈藥
+A .usa file from the Save folder. Health, ammo and items. Close the game first.
+= Save 資料夾中的 .usa 檔案。生命值、彈藥和物品。請先關閉遊戲。
+Game screen: health, ammo and items
+= 遊戲畫面：生命值、彈藥和物品
+A .usa file from the Save folder. Health, shield and ammo. Close the game first.
+= Save 資料夾中的 .usa 檔案。生命值、護盾和彈藥。請先關閉遊戲。
+Game screen: health, shield and ammo
+= 遊戲畫面：生命值、護盾和彈藥
+A .usa file from the Save folder. Health and rune power. Close the game first.
+= Save 資料夾中的 .usa 檔案。生命值和符文能量。請先關閉遊戲。
+Game screen: health and rune power
+= 遊戲畫面：生命值和符文能量
+A .usa file from the Save folder. Health, armor, money, items and ammo. Close the game first.
+= Save 資料夾中的 .usa 檔案。生命值、護甲、金錢、物品和彈藥。請先關閉遊戲。
+Game screen: health, armor, money, items and ammo
+= 遊戲畫面：生命值、護甲、金錢、物品和彈藥
+The Current.sav file from the folder of a save. Health, mana, ammo and items. Close the game first.
+= 存檔資料夾中的 Current.sav 檔案。生命值、法力、彈藥和物品。請先關閉遊戲。
+Game screen: health, mana, ammo and items
+= 遊戲畫面：生命值、法力、彈藥和物品
+A .cts file from the Save folder. Health and ammo. Close the game first.
+= Save 資料夾中的 .cts 檔案。生命值和彈藥。請先關閉遊戲。
+Game screen: health and ammo
+= 遊戲畫面：生命值和彈藥
+A .usa file from the Save folder. Beans and house points. Close the game first.
+= Save 資料夾中的 .usa 檔案。柏蒂全口味豆和學院分數。請先關閉遊戲。
+Game screen: beans and house points
+= 遊戲畫面：柏蒂全口味豆和學院分數
+A .usa file from the Save folder. Beans and sweets. Close the game first.
+= Save 資料夾中的 .usa 檔案。柏蒂全口味豆和糖果。請先關閉遊戲。
+Game screen: beans and sweets
+= 遊戲畫面：柏蒂全口味豆和糖果
+Current.sav in the folder of each save
+= 每個存檔資料夾中的 Current.sav
+Suit energy
+= 戰衣能量
+Rune power
+= 符文能量
+House points
+= 學院分數
+A .CRYSISJMSF or .CRYSISPSF file from the SaveGames folder. Health, suit energy and ammo. Close the game first.
+= SaveGames 資料夾中的 .CRYSISJMSF 或 .CRYSISPSF 檔案。生命值、戰衣能量和彈藥。請先關閉遊戲。
+Amplifiers
+= 增幅器
+AY69 ammo
+= AY69 彈藥
+FY71 ammo
+= FY71 彈藥
+SCAR ammo
+= SCAR 彈藥
+Minigun ammo
+= 轉輪機槍彈藥
+Gauss rifle ammo
+= 高斯步槍彈藥
+Precision rifle ammo
+= 精確步槍彈藥
+Tactical ammo
+= 戰術彈藥
+Incendiary ammo
+= 燃燒彈藥
+Tagging rounds
+= 標記彈
+TAC launcher rounds
+= TAC 發射器砲彈
+Rubber bullets
+= 橡皮子彈
+Silver bullets
+= 銀彈
+Sniper bullets
+= 狙擊子彈
+Shotgun shells
+= 霰彈
+Phosphorus shells
+= 磷彈
+Cannonballs
+= 砲彈
+Molotov cocktails
+= 燃燒瓶
+Napalm
+= 凝固汽油
+Napalm launcher
+= 凝固汽油彈發射器
+Gasoline
+= 汽油
+C4 charges
+= C4 炸藥
+Claymores
+= 闊劍地雷
+Anti-vehicle mines
+= 反載具地雷
+Frag grenades
+= 破片手榴彈
+Fragmentation grenades
+= 破片榴彈
+Incendiary grenades
+= 燃燒榴彈
+EMP grenades
+= EMP 手榴彈
+Concussion grenades
+= 震盪榴彈
+Smoke grenades
+= 煙霧彈
+Toxic grenades
+= 毒氣榴彈
+Launcher grenades
+= 槍榴彈
+FGL40 frag grenades
+= FGL40 破片榴彈
+FGL40 EMP grenades
+= FGL40 EMP 榴彈
+Flashbangs
+= 閃光彈
+Flash bangs
+= 閃光彈
+Thermal detonators
+= 熱能雷管
+Sonic detonators
+= 音波雷管
+EC detonators
+= EC 雷管
+Trandoshan shotgun
+= 特蘭多沙霰彈槍
+Trandoshan submachine gun
+= 特蘭多沙衝鋒槍
+DC-17m blaster
+= DC-17m 爆能槍
+DC-17m sniper
+= DC-17m 狙擊槍
+DC-17m anti-armor
+= DC-17m 反裝甲
+Dispersion Pistol
+= 散射手槍
+Automag and minigun
+= 自動手槍和轉輪機槍
+Stinger
+= 毒刺槍
+Eightball Gun
+= 八聯火箭砲
+Flak Cannon
+= 高射砲
+Razorjack
+= 飛刃槍
+GES Bio Rifle
+= GES 生化步槍
+Nali seeds
+= 納利種子
+Magnum pistol
+= 麥格農手槍
+Energy rifle
+= 能量步槍
+Laser rifle
+= 雷射步槍
+Laser gun
+= 雷射槍
+Leech gun
+= 水蛭槍
+Flamethrower
+= 火焰噴射器
+Hunting rifle
+= 獵槍
+Chainsaw
+= 電鋸
+Knife
+= 刀
+Scissors
+= 剪刀
+Minigun
+= 轉輪機槍
+Tommy gun
+= 湯普森衝鋒槍
+Double Colts
+= 雙持柯爾特
+Single-barrel shotgun
+= 單管霰彈槍
+Double-barrel shotgun
+= 雙管霰彈槍
+Health pipes
+= 生命菸斗
+Health vials
+= 生命藥瓶
+Dog treats
+= 狗零食
+Fast food
+= 速食
+Pizza
+= 披薩
+Donuts
+= 甜甜圈
+Catnip
+= 貓薄荷
+Phoenix eggs
+= 鳳凰蛋
+Ether traps
+= 乙太陷阱
+Bertie Bott's Beans
+= 柏蒂全口味豆
+Pumpkin Pasties
+= 南瓜餡餅
+Cauldron Cakes
+= 大釜蛋糕
+Points Harry earned
+= 哈利獲得的分數
+Documents\\Harry Potter and the Prisoner of Azkaban\\Save
+= Documents\Harry Potter and the Prisoner of Azkaban\Save
+
+# Chernobylite and more
+
+A .sav file from the SaveGames folder. Skill points, crafting materials and supplies. Close the game first.
+= SaveGames 資料夾中的 .sav 檔案。技能點、製作材料和補給。請先關閉遊戲。
+Game screen: skill points, crafting materials and supplies
+= 遊戲畫面：技能點、製作材料和補給
+An autosave.sav or plussave.sav file from the save folder. Experience and ammo. Close the game first.
+= save 資料夾中的 autosave.sav 或 plussave.sav 檔案。經驗和彈藥。請先關閉遊戲。
+Game screen: experience and ammo
+= 遊戲畫面：經驗和彈藥
+A .sav file from the SaveGames folder. DNA and FuroTech Cells. Close the game first.
+= SaveGames 資料夾中的 .sav 檔案。DNA和FuroTech 電池。請先關閉遊戲。
+Game screen: DNA and FuroTech Cells
+= 遊戲畫面：DNA和FuroTech 電池
+FuroTech Cells
+= FuroTech 電池
+Next level at
+= 下一級所需
+Stacks carried
+= 攜帶的堆疊數
+Electronic parts
+= 電子零件
+Mechanical parts
+= 機械零件
+Flammable materials
+= 易燃材料
+Alcohol
+= 酒精
+Blaster ammo
+= 爆能槍彈藥
+Anti-radiation medicine
+= 抗輻射藥
+Ceramic plates
+= 陶瓷板
+Food rations
+= 口糧
+Gas mask filters
+= 防毒面具濾芯
+Weak psychotropics
+= 弱效精神藥物
+Ammo (type 3)
+= 彈藥（3型）
+Ammo (type 5)
+= 彈藥（5型）
+Raises every stack of chemicals, electronic parts, mechanical parts and flammable materials you carry to a full stack of 30.
+= 將你攜帶的每堆化學品、電子零件、機械零件和易燃材料補滿至 30 個。
+Igor
+= 伊戈爾
+Silas
+= 塞拉斯

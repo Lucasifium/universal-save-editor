@@ -47590,3 +47590,287 @@ game.ssv in the folder of each save
 = <mapa>.gip na pasta de cada save
 <Steam library>\\steamapps\\common\\Ittle Dew 2 (the Saves folder inside it)
 = <Steam library>\steamapps\common\Ittle Dew 2 (a pasta Saves dentro dela)
+
+# Theme Hospital and True Crime: New York City
+
+A .h1 to .h8 file from the SAVE folder. The money of your hospital. Close the game first.
+= Um arquivo .h1 a .h8 da pasta SAVE. O dinheiro do seu hospital. Feche o jogo antes.
+Game screen: the money of your hospital
+= Tela do jogo: o dinheiro do seu hospital
+A file such as slot00 from Documents\TCNYC\Saved Games. The money you carry. Close the game first.
+= Um arquivo como slot00 de Documents\TCNYC\Saved Games. O dinheiro que você carrega. Feche o jogo antes.
+Game screen: the money you carry
+= Tela do jogo: o dinheiro que você carrega
+Hospital
+= Hospital
+
+# Jagged Alliance 2
+
+A .sav file from the SavedGames folder. The money in your account. Close the game first.
+= Um arquivo .sav da pasta SavedGames. O dinheiro da sua conta. Feche o jogo antes.
+Game screen: the money in your account
+= Tela do jogo: o dinheiro da sua conta
+Mercenaries
+= Mercenários
+
+# Unreal, Crysis, Serious Sam and more
+
+A .sav file from the SaveGame\Player0 folder. Health, armor, ammo and weapons. Close the game first.
+= Um arquivo .sav da pasta SaveGame\Player0. Vida, armadura, munição e armas. Feche o jogo antes.
+Game screen: health, suit energy and ammo
+= Tela do jogo: vida, energia do traje e munição
+A .usa file from the Save folder. Health, ammo and items. Close the game first.
+= Um arquivo .usa da pasta Save. Vida, munição e itens. Feche o jogo antes.
+Game screen: health, ammo and items
+= Tela do jogo: vida, munição e itens
+A .usa file from the Save folder. Health, shield and ammo. Close the game first.
+= Um arquivo .usa da pasta Save. Vida, escudo e munição. Feche o jogo antes.
+Game screen: health, shield and ammo
+= Tela do jogo: vida, escudo e munição
+A .usa file from the Save folder. Health and rune power. Close the game first.
+= Um arquivo .usa da pasta Save. Vida e poder rúnico. Feche o jogo antes.
+Game screen: health and rune power
+= Tela do jogo: vida e poder rúnico
+A .usa file from the Save folder. Health, armor, money, items and ammo. Close the game first.
+= Um arquivo .usa da pasta Save. Vida, armadura, dinheiro, itens e munição. Feche o jogo antes.
+Game screen: health, armor, money, items and ammo
+= Tela do jogo: vida, armadura, dinheiro, itens e munição
+The Current.sav file from the folder of a save. Health, mana, ammo and items. Close the game first.
+= O arquivo Current.sav da pasta de um save. Vida, mana, munição e itens. Feche o jogo antes.
+Game screen: health, mana, ammo and items
+= Tela do jogo: vida, mana, munição e itens
+A .cts file from the Save folder. Health and ammo. Close the game first.
+= Um arquivo .cts da pasta Save. Vida e munição. Feche o jogo antes.
+Game screen: health and ammo
+= Tela do jogo: vida e munição
+A .usa file from the Save folder. Beans and house points. Close the game first.
+= Um arquivo .usa da pasta Save. Feijõezinhos e pontos das casas. Feche o jogo antes.
+Game screen: beans and house points
+= Tela do jogo: feijõezinhos e pontos das casas
+A .usa file from the Save folder. Beans and sweets. Close the game first.
+= Um arquivo .usa da pasta Save. Feijõezinhos e doces. Feche o jogo antes.
+Game screen: beans and sweets
+= Tela do jogo: feijõezinhos e doces
+Current.sav in the folder of each save
+= Current.sav na pasta de cada save
+Suit energy
+= Energia do traje
+Rune power
+= Poder rúnico
+House points
+= Pontos das casas
+A .CRYSISJMSF or .CRYSISPSF file from the SaveGames folder. Health, suit energy and ammo. Close the game first.
+= Um arquivo .CRYSISJMSF ou .CRYSISPSF da pasta SaveGames. Vida, energia do traje e munição. Feche o jogo antes.
+Amplifiers
+= Amplificadores
+AY69 ammo
+= Munição de AY69
+FY71 ammo
+= Munição de FY71
+SCAR ammo
+= Munição de SCAR
+Minigun ammo
+= Munição de minigun
+Gauss rifle ammo
+= Munição de rifle Gauss
+Precision rifle ammo
+= Munição de rifle de precisão
+Tactical ammo
+= Munição tática
+Incendiary ammo
+= Munição incendiária
+Tagging rounds
+= Balas de marcação
+TAC launcher rounds
+= Projéteis do lançador TAC
+Rubber bullets
+= Balas de borracha
+Silver bullets
+= Balas de prata
+Sniper bullets
+= Balas de sniper
+Shotgun shells
+= Cartuchos de escopeta
+Phosphorus shells
+= Cartuchos de fósforo
+Cannonballs
+= Balas de canhão
+Molotov cocktails
+= Coquetéis molotov
+Napalm
+= Napalm
+Napalm launcher
+= Lançador de napalm
+Gasoline
+= Gasolina
+C4 charges
+= Cargas de C4
+Claymores
+= Minas claymore
+Anti-vehicle mines
+= Minas antiveículo
+Frag grenades
+= Granadas de fragmentação
+Fragmentation grenades
+= Granadas de fragmentação
+Incendiary grenades
+= Granadas incendiárias
+EMP grenades
+= Granadas de PEM
+Concussion grenades
+= Granadas de concussão
+Smoke grenades
+= Granadas de fumaça
+Toxic grenades
+= Granadas tóxicas
+Launcher grenades
+= Granadas de lançador
+FGL40 frag grenades
+= Granadas de fragmentação FGL40
+FGL40 EMP grenades
+= Granadas de PEM FGL40
+Flashbangs
+= Granadas de luz
+Flash bangs
+= Granadas de luz
+Thermal detonators
+= Detonadores térmicos
+Sonic detonators
+= Detonadores sônicos
+EC detonators
+= Detonadores EC
+Trandoshan shotgun
+= Escopeta trandoshana
+Trandoshan submachine gun
+= Submetralhadora trandoshana
+DC-17m blaster
+= Blaster DC-17m
+DC-17m sniper
+= DC-17m de sniper
+DC-17m anti-armor
+= DC-17m antiblindagem
+Dispersion Pistol
+= Pistola de dispersão
+Automag and minigun
+= Automag e minigun
+Stinger
+= Stinger
+Eightball Gun
+= Canhão Eightball
+Flak Cannon
+= Canhão Flak
+Razorjack
+= Lança-lâminas Razorjack
+GES Bio Rifle
+= Rifle biológico GES
+Nali seeds
+= Sementes nali
+Magnum pistol
+= Pistola magnum
+Energy rifle
+= Rifle de energia
+Laser rifle
+= Rifle laser
+Laser gun
+= Arma laser
+Leech gun
+= Arma sanguessuga
+Flamethrower
+= Lança-chamas
+Hunting rifle
+= Rifle de caça
+Chainsaw
+= Motosserra
+Knife
+= Faca
+Scissors
+= Tesouras
+Minigun
+= Minigun
+Tommy gun
+= Metralhadora Thompson
+Double Colts
+= Dois Colts
+Single-barrel shotgun
+= Escopeta de um cano
+Double-barrel shotgun
+= Escopeta de dois canos
+Health pipes
+= Cachimbos de saúde
+Health vials
+= Frascos de saúde
+Dog treats
+= Petiscos para cães
+Fast food
+= Lanches de fast food
+Pizza
+= Pizza
+Donuts
+= Rosquinhas
+Catnip
+= Erva-dos-gatos
+Phoenix eggs
+= Ovos de fênix
+Ether traps
+= Armadilhas de éter
+Bertie Bott's Beans
+= Feijõezinhos do Beto Botts
+Pumpkin Pasties
+= Tortinhas de abóbora
+Cauldron Cakes
+= Bolos de caldeirão
+Points Harry earned
+= Pontos ganhos por Harry
+Documents\\Harry Potter and the Prisoner of Azkaban\\Save
+= Documents\Harry Potter and the Prisoner of Azkaban\Save
+
+# Chernobylite and more
+
+A .sav file from the SaveGames folder. Skill points, crafting materials and supplies. Close the game first.
+= Um arquivo .sav da pasta SaveGames. Pontos de habilidade, materiais de criação e suprimentos. Feche o jogo antes.
+Game screen: skill points, crafting materials and supplies
+= Tela do jogo: pontos de habilidade, materiais de criação e suprimentos
+An autosave.sav or plussave.sav file from the save folder. Experience and ammo. Close the game first.
+= Um arquivo autosave.sav ou plussave.sav da pasta save. Experiência e munição. Feche o jogo antes.
+Game screen: experience and ammo
+= Tela do jogo: experiência e munição
+A .sav file from the SaveGames folder. DNA and FuroTech Cells. Close the game first.
+= Um arquivo .sav da pasta SaveGames. DNA e células FuroTech. Feche o jogo antes.
+Game screen: DNA and FuroTech Cells
+= Tela do jogo: DNA e células FuroTech
+FuroTech Cells
+= Células FuroTech
+Next level at
+= Próximo nível com
+Stacks carried
+= Pilhas carregadas
+Electronic parts
+= Peças eletrônicas
+Mechanical parts
+= Peças mecânicas
+Flammable materials
+= Materiais inflamáveis
+Alcohol
+= Álcool
+Blaster ammo
+= Munição de blaster
+Anti-radiation medicine
+= Remédio antirradiação
+Ceramic plates
+= Placas de cerâmica
+Food rations
+= Rações de comida
+Gas mask filters
+= Filtros de máscara de gás
+Weak psychotropics
+= Psicotrópicos fracos
+Ammo (type 3)
+= Munição (tipo 3)
+Ammo (type 5)
+= Munição (tipo 5)
+Raises every stack of chemicals, electronic parts, mechanical parts and flammable materials you carry to a full stack of 30.
+= Aumenta para 30, a pilha cheia, cada pilha de produtos químicos, peças eletrônicas, peças mecânicas e materiais inflamáveis que você carrega.
+Igor
+= Igor
+Silas
+= Silas
