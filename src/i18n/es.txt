@@ -4759,9 +4759,6 @@ r_stats<id>.json in the QuickSave folder: mastery and the record of every travel
 save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and every skill and perk are in the skills list below (skills are levels, perks are 1 or 0). The game stores most numbers as text, so type digits only.
 = save-<name>-<number>.json. La carne es el dinero; músculo, misticismo, descaro y todas las habilidades y ventajas están en la lista de habilidades de abajo (las habilidades son niveles, las ventajas 1 o 0). El juego guarda la mayoría de los números como texto, así que escribe solo dígitos.
 
-Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
-= Tiempo de juego, el equipo de Adol y Laxia y todos los objetos que tienes, por id de objeto (hasta 999 cada uno). Ambas sumas de comprobación se actualizan al guardar.
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = Oro, gemas, materiales de instalaciones y de armas, el ataque, defensa y salud de cada oficial y las estrellas de compatibilidad de armas. Las sumas de comprobación se actualizan al guardar.
 
@@ -29398,9 +29395,6 @@ Game screen: pg (money), the difficulty, each party member's level, experience, 
 Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has. Checked on a real character save
 = Pantalla del juego: píxeles y otras monedas, cantidades de objetos de cada bolsa con un botón «Materiales de fabricación al máximo» (minerales, barras, tela y otros materiales del juego base hasta 1000), salud, energía y comida, nivel de la nave, tamaño de la tripulación y depósito de combustible, muertes y tiempo de juego; cada valor se reescribe por separado y se conserva el resto del archivo. Los personajes de acceso anticipado (anteriores a la 1.0) se abren con lo que admite su estructura más antigua. Comprobado con una partida real de personaje
 
-Game screen: play time, Adol's and Laxia's equipment and every item you hold (by item id). The two checksums are kept right. Checked on public saves
-= Pantalla del juego: tiempo de juego, el equipo de Adol y de Laxia y cada objeto que posee (por id de objeto). Se mantienen correctas las dos sumas de verificación. Comprobado con partidas públicas
-
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS; checked on a public save
 = Pantalla del juego: tiempo de juego, turnos, encuentros y la experiencia y las estrellas de servicio de cada distrito. Unreal GVAS simple; comprobado con una partida pública
 
@@ -40926,6 +40920,24 @@ Magic and abilities
 
 Learn all magic
 = Aprender toda la magia
+
+A PC save (savedata.dat in one of the data folders).
+= Una partida de PC (savedata.dat en una de las carpetas data).
+
+Close the game first. The level, experience, strength and defense are saved apart, so change them together.
+= Cierra primero el juego. El nivel, la experiencia, la fuerza y la defensa se guardan por separado, así que cámbialos a la vez.
+
+Fish and bait
+= Peces y cebos
+
+Medicine and food
+= Medicinas y comida
+
+Raises every crafting material to 999, the most the game holds of each. Ones you don't have yet are added too.
+= Sube a 999, el máximo del juego, todos los materiales de fabricación. También añade los que aún no tienes.
+
+Game screen: level, experience, strength, defense and equipment of all six party members, and every material, medicine, ingredient, fish, armor and accessory by name, with Max crafting materials
+= Pantalla del juego: nivel, experiencia, fuerza, defensa y equipo de los seis miembros del grupo, y todos los materiales, medicinas, ingredientes, peces, armaduras y accesorios por su nombre, con un botón para llevar los materiales al máximo
 
 Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
 = Sube a 99, el máximo del juego, todos los materiales (plantas, minerales, partes de animales, piezas de máquinas, restos). También añade los que esta ranura aún no tiene.

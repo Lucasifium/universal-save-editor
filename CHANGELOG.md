@@ -38,6 +38,7 @@
 - Dragon Quest XI S: new screen for gold, mini medals, casino tokens, party stats and every item and piece of equipment by name. You can add ones you don't have yet, and Max crafting materials fills up everything used in forging.
 - NieR:Automata: add any recovery item, material or weapon, and add plug-in chips or change their level and storage cost.
 - NieR Replicant: add or upgrade any weapon, and change your seeds, crops, bait and fish.
+- Ys VIII: Lacrimosa of DANA: new screen for the whole party's levels, stats and equipment, and every item by name. You can add ones you don't have yet, and Max crafting materials fills up everything used in forging.
 - Xenoblade Chronicles 2: new screen for gold, bonus experience, SP, ideas, weapon points, collectibles, accessories and most other items, with a Max crafting materials button.
 - Xenoblade Chronicles 3: items and characters show by name. Add collectibles and accessories, set Nopon Coins, gem levels and class ranks, and unlock classes for the whole party.
 - Kingdom Hearts III: add Keyblades, staves, shields, armor, accessories and cooking ingredients, teach Sora abilities, and change the difficulty.

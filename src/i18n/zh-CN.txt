@@ -4759,9 +4759,6 @@ r_stats<id>.json in the QuickSave folder: mastery and the record of every travel
 save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and every skill and perk are in the skills list below (skills are levels, perks are 1 or 0). The game stores most numbers as text, so type digits only.
 = save-<name>-<number>.json。肉就是金钱；肌肉、神秘、胆量以及所有技能和特长都在下方的技能列表中（技能是等级，特长是 1 或 0）。游戏把大多数数字存成文本，所以只能输入数字。
 
-Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
-= 游戏时间、阿道和拉克西的装备以及你持有的所有物品（按物品 ID，每种最多 999）。保存时会更新两个校验和。
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = 金币、宝石、设施和武器材料，每位武将的攻击、防御和生命，以及武器适性星级。保存时会更新校验和。
 
@@ -29391,9 +29388,6 @@ Game screen: pg (money), the difficulty, each party member's level, experience, 
 Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has. Checked on a real character save
 = 游戏界面：pixels 和其他货币、每个背包中的物品数量（带有“制作材料拉满”按钮，可将矿石、金属锭、布料及其他本体游戏材料补满至 1000）、生命值、能量和食物、飞船等级、船员规模和燃料箱、死亡次数和游戏时间；每个数值都单独重写，文件的其余部分保持不变。抢先体验期（1.0 之前）的角色会按其较旧布局所含的内容打开。已在真实角色存档上检查
 
-Game screen: play time, Adol's and Laxia's equipment and every item you hold (by item id). The two checksums are kept right. Checked on public saves
-= 游戏界面：游戏时间、Adol 和 Laxia 的装备以及你持有的每件物品（按物品 ID）。两个校验和都会保持正确。已在公开存档上检查
-
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS; checked on a public save
 = 游戏界面：游戏时间、班次、遭遇次数以及每个辖区的经验和值勤星级。纯 Unreal GVAS；已在公开存档上检查
 
@@ -40919,6 +40913,24 @@ Magic and abilities
 
 Learn all magic
 = 学会全部魔法
+
+A PC save (savedata.dat in one of the data folders).
+= PC 存档（某个 data 文件夹中的 savedata.dat）。
+
+Close the game first. The level, experience, strength and defense are saved apart, so change them together.
+= 请先关闭游戏。等级、经验、力量和防御是分开保存的，请一起修改。
+
+Fish and bait
+= 鱼和鱼饵
+
+Medicine and food
+= 药品和食物
+
+Raises every crafting material to 999, the most the game holds of each. Ones you don't have yet are added too.
+= 将所有制作素材提高到 999，即游戏的上限。你还没有的素材也会添加。
+
+Game screen: level, experience, strength, defense and equipment of all six party members, and every material, medicine, ingredient, fish, armor and accessory by name, with Max crafting materials
+= 游戏界面：六名队员的等级、经验、力量、防御和装备，以及按名称列出的所有素材、药品、食材、鱼、防具和饰品，并有将素材提升到上限的按钮
 
 Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
 = 将所有素材（植物、矿石、动物部位、机械零件、废料）提高到 99，即游戏的上限。此存档位尚未拥有的素材也会添加。

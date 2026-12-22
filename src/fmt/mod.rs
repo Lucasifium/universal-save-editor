@@ -50,6 +50,7 @@ pub mod saofb;
 pub mod torchlight;
 pub mod xenoverse1;
 pub mod ys8;
+pub mod ys8_items;
 pub mod tld;
 pub mod nfsmw;
 pub mod nfsu2;
