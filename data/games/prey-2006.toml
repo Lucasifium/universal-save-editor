@@ -1,0 +1,14 @@
+name = "Prey (2006)"
+tab = "Player"
+accent = [90, 120, 80]
+kind = "Prey (2006) save"
+markers = ["/Ammo/Spirit power"]
+subtitle = '''A .save file from the savegames folder. Ammo and spirit power. Close the game first.'''
+tiles = [
+    ["Map", "/Save/Map"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

@@ -2,6 +2,70 @@
 
 ## Unreleased
 
+- Painkiller, Weird West, Lionheart, Dark Sector and Forgive Me Father: new screens.
+- Might and Magic VI and VIII, Little Big Adventure 2, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.
+- AMID EVIL, Sacred 2: Fallen Angel and Space Siege: new screens.
+- Serious Sam: The First Encounter and The Second Encounter, Crysis and Crysis Warhead: new screens for health, energy, armor, weapons and ammo.
+- Unreal Gold, Unreal II, Rune Classic, Postal 2, Clive Barker's Undying and Star Wars: Republic Commando: new screens for health, ammo and what you carry.
+- Harry Potter and the Philosopher's Stone and The Prisoner of Azkaban: new screens for beans, sweets and house points.
+- Jagged Alliance 2: new screen for money, also for Wildfire saves.
+- Theme Hospital: new screen for your hospital's money.
+- True Crime: New York City: new screen for money.
+- Dark Messiah of Might and Magic: new screen for skill points, health, stamina and arrows.
+- Return to Castle Wolfenstein: new screen for health, armor, ammo and weapons.
+- Soldier of Fortune II: Double Helix: new screen for health, armor, ammo and grenades.
+- Ittle Dew 2: new screen for health and item levels.
+- Classic shooters: new screens for Doom II, Quake, Quake II, Quake 4, Doom 3, Hexen, Hexen II and Prey (2006).
+- Star Wars Jedi Knight II: Jedi Outcast and Jedi Academy: new screens for ammo, items, weapons and Force powers.
+- Star Trek: Voyager Elite Force: new screen for health, armor and ammo.
+- Scrapland: new screen for money and lives.
+- Shadowgrounds: Survivor: new screen for weapons, ammo, medikits and upgrade parts.
+- Galaxy on Fire 2: new screen for credits.
+- Aquaria: new screen for maximum health and ingredients.
+- Spaceforce: Rogue Universe: new screen for money.
+- Penumbra: Black Plague and Requiem: new screens for health, battery and supplies.
+- Far Cry 2: new screen for diamonds.
+- Anachronox: new screen for money and healing supplies.
+- Silverfall: new screen for a character's gold, points to spend, attributes and experience.
+- Psychonauts: new screen for Raz's health, ammo, arrowheads, PSI Cards and cores.
+- Batman: Arkham Asylum: new screen for health and experience.
+- Sudeki: new screen for money and the party's HP and SP.
+- My Time at Sandrock: new screen for gols and the items in the bag.
+- Ruined King: new screen for gold, shadow coins and item counts.
+- Fable III: new screen for gold, the treasury, guild seals and morality.
+- The Outer Worlds: new screen for Bits, skill points, item counts and reputations.
+- Risen 2: Dark Waters: new screen for gold, glory and talents.
+- A Hat in Time: Rift tokens can be changed, and the hats and decorations you own are listed.
+- Risen: new screen for gold, attributes, skills and items.
+- Sid Meier's Pirates!: new screen for gold, ranks, specialists and your fleet.
+- Penumbra: Overture: new screen for health, battery and supplies.
+- Wizardry 8: new screen for gold, attributes, skills and spells.
+- The Simpsons: Hit & Run: new screen for coins, collector cards and outfits.
+- Pyre: new screen for Sol and each exile's enlightenment and mastery points.
+- State of Decay 2: new screen for resources, survivors, storage and vehicles, and for the Legacy Pool.
+- Bastion: new screen for fragments and weapon upgrade items.
+- Spelunky and Spelunky 2: new screens for characters, journal entries and shortcuts.
+- Darksiders II: new screen for gilt, boatman coins, potions and skill points spent on each skill.
+- Darksiders and Darksiders Warmastered Edition: new screen for souls, health, wrath, weapon levels and Wrath powers.
+- System Shock (1994): new screen for health, energy, difficulty, ammo, patches and explosives.
+- Tomb Raider I-III and IV-VI Remastered: new screens for medipacks, flares, guns and ammo of every save in the file.
+- Arx Fatalis: new screen for attributes, skills, runes, gold and what you carry, for the original game and Arx Libertatis.
+- Phoenix Point: new screen for resources, faction standing and soldiers.
+- Dungeon Siege: new screen for gold and every hero's skills.
+- Darksiders III: new screen for souls, attributes, weapon levels and items.
+- Remnant: From the Ashes: new screen for traits, materials, consumables and gear levels of every character.
+- Kingdoms of Amalur: Reckoning and Re-Reckoning: new screens for backpack slots, skills, gear, potions, reagents and components.
+- South Park: The Stick of Truth: new screen for the consumables in your backpack.
+- Psychonauts 2: new screen for Psitanium, upgrade points, PSI Cards, keys, Dream Fluffs and pins.
+- MechWarrior 5: Mercenaries: new screen for C-Bills, pilot experience and skill limits, stored weapons and equipment, and faction standing.
+- King's Bounty II: new screen for gold, mana, talent points, scrolls, gear and reserve units.
+- Solasta: Crown of the Magister: new screen for the party's money, experience, hit points, ability scores and ingredients, with a Max crafting materials button.
+- Fable Anniversary: new screen for gold, morality, renown, age and experience.
+- Fable: The Lost Chapters: added the experience left to spend. Edits now go to the hero in the current region; before, a save that had visited more than one region could change an older copy instead.
+- The Witcher: Enhanced Edition: new screen for orens, experience, talents, toxicity, ingredients and food, with a Max crafting materials button.
+- Freelancer: new screen for credits, level, missions and your standing with every faction.
+- Dead Space (2008): new screen for credits, power nodes, health, air, stasis and ammunition.
+- Shadowrun Returns, Dragonfall and Hong Kong: new screens for nuyen and attributes, at every point a save can go back to.
 - SteamWorld Heist: new screen for water, inventory size and experience.
 - Bus Simulator 16: new screen for money.
 - UFO: Extraterrestrials: new screen for money, staff, soldiers' attributes and stores.

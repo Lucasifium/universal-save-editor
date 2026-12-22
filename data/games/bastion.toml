@@ -1,0 +1,26 @@
+name = "Bastion"
+tab = "The Kid"
+accent = [210, 120, 60]
+kind = "Bastion save"
+markers = ["/The Kid/Fragments"]
+subtitle = '''Profile1.sav from Documents\Saved Games\Bastion or Steam's own save folder. The Forge takes one upgrade item for each weapon upgrade. Close the game first.'''
+tiles = [
+    ["Fragments", "/The Kid/Fragments"],
+    ["Level", "/The Kid/Level"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Fragments", "/The Kid/Fragments"],
+    ["Fragments spent", "/The Kid/Fragments spent"],
+    ["Level", "/The Kid/Level"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [
+    ["Upgrade items", "/Upgrade items"],
+    ["Upgrades", "/Upgrades"],
+]

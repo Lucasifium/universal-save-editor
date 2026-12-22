@@ -1,0 +1,16 @@
+name = "True Crime: New York City"
+tab = "Player"
+accent = [60, 80, 120]
+kind = "True Crime New York City save"
+markers = ["/Marcus/Money"]
+subtitle = '''A file such as slot00 from Documents\TCNYC\Saved Games. The money you carry. Close the game first.'''
+tiles = [
+    ["Money", "/Marcus/Money"],
+    ["Money earned", "/Marcus/Money earned"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Money", "/Marcus/Money"],
+]

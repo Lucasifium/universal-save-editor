@@ -1,0 +1,61 @@
+name = "State of Decay 2"
+tab = "Community"
+accent = [190, 90, 50]
+kind = "State of Decay 2 save"
+markers = ["/Overview/Survivors"]
+subtitle = '''SaveGameN.sav (a community) or SaveUser.sav (the Legacy Pool and prestige) from %LOCALAPPDATA%\StateOfDecay2\Saved\SaveGames. Fatigue, sickness, trauma and injury can only go down. Close the game first.'''
+tiles = [
+    ["Map", "/Overview/Map"],
+    ["Survivors", "/Overview/Survivors"],
+    ["Days survived", "/Overview/Days survived"],
+    ["Play time", "/Overview/Play time"],
+]
+
+[[sections]]
+title = "Resources"
+rows = [
+    ["Influence", "/Resources/Influence"],
+    ["Prestige", "/Resources/Prestige"],
+    ["Food", "/Resources/Food"],
+    ["Medicine", "/Resources/Medicine"],
+    ["Ammo", "/Resources/Ammo"],
+    ["Materials", "/Resources/Materials"],
+    ["Fuel", "/Resources/Fuel"],
+    ["Parts", "/Resources/Parts"],
+]
+
+[[tables]]
+title = "Survivors"
+path = "/Survivors"
+cols = [
+    ["Standing", "/Standing"],
+    ["Cardio", "/Cardio"],
+    ["Wits", "/Wits"],
+    ["Fighting", "/Fighting"],
+    ["Shooting", "/Shooting"],
+    ["Fatigue", "/Fatigue"],
+    ["Sickness", "/Sickness"],
+    ["Trauma", "/Trauma"],
+    ["Injury", "/Injury"],
+    ["Zombies killed", "/Zombies killed"],
+]
+
+[[lists]]
+title = "Specializations"
+path = "/Specializations"
+shape = "map"
+
+[[lists]]
+title = "Storage"
+path = "/Storage"
+shape = "map"
+
+[[tables]]
+title = "Vehicles"
+path = "/Vehicles"
+cols = [
+    ["Fuel", "/Fuel"],
+    ["Engine", "/Engine"],
+    ["Bodywork", "/Bodywork"],
+    ["Fuel tank", "/Fuel tank"],
+]

@@ -1,0 +1,33 @@
+name = "Terminator: Resistance"
+tab = "Rivers"
+accent = [200, 60, 50]
+kind = "Terminator: Resistance save"
+markers = ["/Rivers/Scrip"]
+subtitle = '''A .sav file from the SaveGames folder. Scrip, skill points, ammo, equipment and resources. Close the game first.'''
+tiles = [
+    ["Scrip", "/Rivers/Scrip"],
+    ["Free skill points", "/Rivers/Free skill points"],
+    ["Level", "/Rivers/Level"],
+]
+
+[[sections]]
+title = "Rivers"
+rows = [
+    ["Scrip", "/Rivers/Scrip"],
+    ["Free skill points", "/Rivers/Free skill points"],
+]
+
+[[lists]]
+title = "Resources"
+path = "/Resources"
+shape = "map"
+
+[[lists]]
+title = "Equipment"
+path = "/Equipment"
+shape = "map"
+
+[[lists]]
+title = "Ammunition"
+path = "/Ammunition"
+shape = "map"

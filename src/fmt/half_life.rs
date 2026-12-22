@@ -448,6 +448,32 @@ fn parse_alyx(d: &[u8], c: &Container, map: &str, lv: &Level, pf: &[(String, Rec
     ))
 }
 
+pub const KIND_DARK_MESSIAH: &str = "Dark Messiah save";
+
+/// Dark Messiah of Might and Magic, on an early Source engine: health and the rest are kept as
+/// fractions, arrows in a field of their own, and skill points are spent in the game's own menu.
+fn dark_messiah(d: &[u8], map: &str, pf: &[(String, Rec)]) -> TreeDoc {
+    let float = |name: &str| get(pf, name).filter(|r| r.len == 4).map(|r| (r.at, f32::from_le_bytes(d[r.at..r.at + 4].try_into().unwrap())));
+    let mut b = Builder::new(d);
+    b.info(&["Save", "Map"], map.to_string());
+    for (label, field, most) in [("Health", "m_fHealth", "m_fMaxHealth"), ("Stamina", "m_fStamina", "m_fMaxStamina")] {
+        if let (Some((at, _)), Some((_, most))) = (float(field), float(most)) {
+            b.ranged(&["Sareth", label], at, Kind::F32, 1, most as i64);
+        }
+    }
+    for (label, field) in [("Skill points", "m_iSkillPoints"), ("Arrows", "m_iAmmoArrow")] {
+        match get(pf, field).filter(|r| r.len == 4) {
+            Some(r) => _ = b.ranged(&["Sareth", label], r.at, Kind::I32, 0, 99),
+            // The game leaves a value of zero out of the save.
+            None => b.info(&["Sareth", label], 0),
+        }
+    }
+    for (label, field) in [("Maximum health", "m_fMaxHealth"), ("Mana", "m_fMana"), ("Adrenaline", "m_fAdrenaline")] {
+        b.info(&["Sareth", label], float(field).map_or(0, |(_, n)| n.round() as i64));
+    }
+    b.finish(KIND_DARK_MESSIAH, Checksum::None)
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let c = container(d).ok_or("not a Half-Life save container")?;
     let engine = c.engine().ok_or("unknown save version")?;
@@ -459,6 +485,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let pf = lv.fields(d, &lv.ents[pi]);
     if engine == Engine::Source2 {
         return parse_alyx(d, &c, &map, &lv, &pf);
+    }
+    if engine == Engine::Source && get(&pf, "m_fMaxStamina").is_some() {
+        return Ok(dark_messiah(d, &map, &pf));
     }
     let gs = engine == Engine::GoldSrc;
 
@@ -806,7 +835,31 @@ pub(crate) mod tests {
         rec(&mut smg, &mut t, "m_iSecondaryAmmoType", &ints(&[9]));
         rec(&mut smg, &mut t, "m_iClip1", &ints(&[45]));
         rec(&mut smg, &mut t, "m_iClip2", &ints(&[-1]));
-        let (table, data) = ents(&mut t, &[("worldspawn", vec![]), ("player", pl), ("weapon_smg1", smg)]);
+        source_file(t, "d1_canals_05", &[("worldspawn", vec![]), ("player", pl), ("weapon_smg1", smg)])
+    }
+
+    #[test]
+    fn dark_messiah_has_its_own_values() {
+        let mut t = Toks(vec![String::new()]);
+        let mut pl = vec![];
+        for (name, v) in [("m_fMaxHealth", 80f32), ("m_fHealth", 22.5), ("m_fMana", 120.0), ("m_fStamina", 5.25), ("m_fMaxStamina", 12.0)] {
+            rec(&mut pl, &mut t, name, &v.to_le_bytes());
+        }
+        rec(&mut pl, &mut t, "m_iSkillPoints", &ints(&[7]));
+        let d = source_file(t, "l04_b", &[("worldspawn", vec![]), ("player", pl)]);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!((doc.kind_name.as_str(), doc.to_bytes().unwrap()), (KIND_DARK_MESSIAH, d.clone()));
+        assert_eq!(doc.view.pointer("/Sareth/Arrows").unwrap(), 0);
+        assert!(doc.set("/Sareth/Health", 81.into()).is_err() && doc.set("/Sareth/Skill points", 100.into()).is_err());
+        doc.set("/Sareth/Health", 80.into()).unwrap();
+        doc.set("/Sareth/Skill points", 99.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), d.len());
+        assert_eq!(parse(&out).unwrap().view.pointer("/Sareth/Skill points").unwrap(), 99);
+    }
+
+    fn source_file(mut t: Toks, map: &str, list: &[(&str, Vec<u8>)]) -> Vec<u8> {
+        let (table, data) = ents(&mut t, list);
         let mut hdr = vec![0u8; 12]; // block headers come first
         hdr.extend(table);
         let mut body = vec![];
@@ -830,7 +883,7 @@ pub(crate) mod tests {
         hl1.extend(tb);
         hl1.extend(fixed);
         hl1.extend(body);
-        jsav(0x73, "d1_canals_05", hl1, true)
+        jsav(0x73, map, hl1, true)
     }
 
     /// Half-Life: Alyx: an `S2SV` container whose header names the map's spawn group, and a

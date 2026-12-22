@@ -1,0 +1,20 @@
+name = "Sudeki"
+tab = "Party"
+accent = [70, 110, 190]
+kind = "Sudeki save"
+markers = ["/Party/Money"]
+subtitle = '''sudeki.fish from a SAVESLOT folder. Money, and each character's HP and SP. Close the game first.'''
+tiles = [
+    ["Money", "/Party/Money"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Money", "/Party/Money"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["SP", "/SP"], ["Max SP", "/Max SP"], ["Power", "/Power"], ["Essence", "/Essence"], ["Experience", "/Experience"]]

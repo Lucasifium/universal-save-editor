@@ -1,0 +1,78 @@
+name = "Sid Meier's Pirates!"
+tab = "Captain"
+accent = [200, 150, 70]
+kind = "Sid Meier's Pirates! save"
+markers = ["/Captain/Gold"]
+subtitle = '''A .pirates_savegame file. Gold, ranks, specialists and the ships of your fleet. Close the game first.'''
+tiles = [
+    ["Gold", "/Captain/Gold"],
+    ["Crew", "/Captain/Crew"],
+    ["Months at sea", "/Captain/Months at sea"],
+    ["Date", "/Captain/Date"],
+]
+
+[[sections]]
+title = "Captain"
+rows = [
+    ["Gold", "/Captain/Gold"],
+    ["Months at sea", "/Captain/Months at sea"],
+    ["Difficulty", "/Captain/Difficulty"],
+    ["Place", "/Captain/Place"],
+    ["Relatives found", "/Captain/Relatives found"],
+    ["Lost cities found", "/Captain/Lost cities found"],
+]
+
+[[sections]]
+title = "Cargo"
+rows = [
+    ["Food", "/Cargo/Food"],
+    ["Luxuries", "/Cargo/Luxuries"],
+    ["Goods", "/Cargo/Goods"],
+    ["Spice", "/Cargo/Spice"],
+    ["Sugar", "/Cargo/Sugar"],
+    ["Cannon", "/Cargo/Cannon"],
+]
+
+[[tables]]
+title = "Nations"
+path = "/Nations"
+cols = [["Rank", "/Rank"]]
+
+[[tables]]
+title = "Specialists"
+path = "/Specialists"
+cols = [["On board", "/On board"]]
+
+[[tables]]
+title = "Fleet"
+path = "/Fleet"
+cols = [
+    ["Hull damage", "/Hull damage"],
+    ["Sail damage", "/Sail damage"],
+    ["Crew", "/Crew"],
+    ["Cannon", "/Cannon"],
+]
+
+[[tables]]
+title = "Ship upgrades"
+path = "/Upgrades"
+cols = [
+    ["Copper plating", "/Copper plating"],
+    ["Cotton sails", "/Cotton sails"],
+    ["Triple hammocks", "/Triple hammocks"],
+    ["Iron scantlings", "/Iron scantlings"],
+    ["Chain shot", "/Chain shot"],
+    ["Grape shot", "/Grape shot"],
+    ["Fine grain powder", "/Fine grain powder"],
+    ["Bronze cannon", "/Bronze cannon"],
+]
+
+[[tables]]
+title = "Cities"
+path = "/Cities"
+cols = [
+    ["Nation", "/Nation"],
+    ["Population", "/Population"],
+    ["Soldiers", "/Soldiers"],
+    ["Wealth", "/Wealth"],
+]

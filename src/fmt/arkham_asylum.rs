@@ -1,0 +1,227 @@
+//! Batman: Arkham Asylum (PC) saves (`Save0.sgd`): two big-endian sizes, then two parts packed
+//! with LZO1X in runs of 128 KiB. The first part holds the challenge scores. The second is the story:
+//! the loaded maps, thousands of flags by name, then the player. Only the runs that change are packed
+//! again.
+
+use super::fields::{Builder, Checksum, Kind};
+use crate::tree::TreeDoc;
+
+pub const KIND: &str = "Batman: Arkham Asylum save";
+const TAG: [u8; 4] = [0x9e, 0x2a, 0x83, 0xc1];
+const BLOCK: usize = 0x20000;
+/// A run's header: the tag, the block size, and its packed and unpacked size twice.
+const HEAD: usize = 24;
+/// Health, upgrades bought, seconds played, experience, the experience this level started at,
+/// the experience of the next one, and the level.
+const PLAYER: usize = 28;
+
+fn be(d: &[u8], at: usize) -> Option<usize> {
+    Some(u32::from_be_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
+}
+
+/// One packed run of up to 128 KiB: its bytes in the file and its unpacked size.
+type Run = (std::ops::Range<usize>, usize);
+
+/// The runs from `at` to `end`, each behind its own header.
+fn runs(d: &[u8], mut at: usize, end: usize) -> Option<Vec<Run>> {
+    let mut out = vec![];
+    while at < end {
+        let (packed, size) = (be(d, at + 8)?, be(d, at + 12)?);
+        let start = at + HEAD;
+        let known = d.get(at..at + 4) == Some(&TAG[..]) && be(d, at + 4)? == BLOCK;
+        // One block in each run, listed again right after the header.
+        if !known || size == 0 || size > BLOCK || (be(d, at + 16)?, be(d, at + 20)?) != (packed, size) {
+            return None;
+        }
+        at = start.checked_add(packed).filter(|&e| e <= end)?;
+        // Only the last run is smaller than a full block.
+        if at < end && size != BLOCK || out.len() == 64 {
+            return None;
+        }
+        out.push((start..at, size));
+    }
+    (!out.is_empty()).then_some(out)
+}
+
+/// The runs of the story, and where it ends.
+fn story(d: &[u8]) -> Option<(Vec<Run>, usize)> {
+    let start = be(d, 0)?.checked_add(8)?;
+    let end = start.checked_add(be(d, 4)?).filter(|&e| e <= d.len())?;
+    runs(d, 8, start)?;
+    // Some copies are filled up to a fixed size with zeros.
+    let runs = runs(d, start, end)?;
+    d[end..].iter().all(|&b| b == 0).then_some((runs, end))
+}
+
+fn unpack(d: &[u8], runs: &[Run]) -> Option<Vec<u8>> {
+    let mut out = vec![];
+    for (range, size) in runs {
+        out.extend(super::lzo1x::decompress(&d[range.clone()], *size)?);
+    }
+    Some(out)
+}
+
+/// Steps over an Unreal string: a signed length (negative for UTF-16), then the characters.
+fn text(d: &[u8], at: usize) -> Option<usize> {
+    let n = be(d, at)? as u32 as i32;
+    let size = n.unsigned_abs() as usize * if n < 0 { 2 } else { 1 };
+    (at + 4).checked_add(size).filter(|&e| e <= d.len())
+}
+
+fn texts(d: &[u8], at: usize) -> Option<usize> {
+    (0..be(d, at)?).try_fold(at + 4, |at, _| text(d, at))
+}
+
+/// Where the player's numbers stand in the story.
+fn player(s: &[u8]) -> Option<usize> {
+    // The position, then the maps that are loaded and shown, and the one to load next.
+    let maps = texts(s, texts(s, 28)?)?;
+    let flags = texts(s, text(s, maps)?)?;
+    // The chapter's name, the mission and its steps.
+    let mission = text(s, text(s, flags + 9)?)?;
+    let at = texts(s, texts(s, mission)?)?;
+    let f = |i: usize| s.get(at + i..at + i + 4).map(|b| f32::from_be_bytes(b.try_into().unwrap()));
+    let (xp, from, next, level) = (f(12)?, f(16)?, f(20)?, f(24)?);
+    ((1..=200).contains(&be(s, at)?) && from <= xp && from < next && (0.0..100.0).contains(&level) && xp.fract() == 0.0).then_some(at)
+}
+
+pub fn looks(d: &[u8]) -> bool {
+    story(d).is_some_and(|(s, _)| unpack(d, &s).is_some_and(|s| player(&s).is_some()))
+}
+
+fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
+    repack(outer, inner).unwrap_or_else(|| outer.to_vec())
+}
+
+fn repack(outer: &[u8], inner: &[u8]) -> Option<Vec<u8>> {
+    let (runs, end) = story(outer)?;
+    let old = unpack(outer, &runs)?;
+    let at = player(&old)?;
+    let mut new = old.clone();
+    new[at..at + PLAYER].copy_from_slice(inner);
+    let start = runs[0].0.start - HEAD;
+    let mut out = outer[..start].to_vec();
+    for ((range, _), (a, b)) in runs.iter().zip(old.chunks(BLOCK).zip(new.chunks(BLOCK))) {
+        if a == b {
+            out.extend(&outer[range.start - HEAD..range.end]);
+            continue;
+        }
+        let packed = lzokay_native::compress(b).ok()?;
+        let sizes = [(packed.len() as u32).to_be_bytes(), (b.len() as u32).to_be_bytes()].concat();
+        out.extend([&outer[range.start - HEAD..range.start - HEAD + 8], &sizes, &sizes, &packed].concat());
+    }
+    let size = (out.len() - start) as u32;
+    out[4..8].copy_from_slice(&size.to_be_bytes());
+    if outer.len() > end {
+        out.resize(outer.len().max(out.len()), 0);
+    }
+    Some(out)
+}
+
+pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    let bad = "This Batman: Arkham Asylum save is laid out in a way this editor does not know.";
+    let (runs, _) = story(d).ok_or(bad)?;
+    let story = unpack(d, &runs).ok_or(bad)?;
+    let at = player(&story).ok_or(bad)?;
+    let inner = &story[at..at + PLAYER];
+    let whole = |i: usize| f32::from_be_bytes(inner[i..i + 4].try_into().unwrap()) as i64;
+    let mut b = Builder::new(inner);
+    b.big_endian = true;
+    b.inside(d, put);
+    b.ranged(&["Batman", "Health"], 0, Kind::U32, 1, 200);
+    // Never below what the level already took.
+    b.ranged(&["Batman", "Experience"], 12, Kind::F32Int, whole(16), 99_999);
+    b.info(&["Batman", "Experience for the next level"], whole(20));
+    b.info(&["Batman", "Level"], whole(24));
+    b.info(&["Batman", "Minutes played"], whole(8) / 60);
+    Ok(b.finish(KIND, Checksum::None))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn num(n: u32) -> [u8; 4] {
+        n.to_be_bytes()
+    }
+
+    fn string(s: &str) -> Vec<u8> {
+        [&num(s.len() as u32 + 1)[..], s.as_bytes(), b"\0"].concat()
+    }
+
+    fn pack(data: &[u8]) -> Vec<u8> {
+        let mut out = vec![];
+        for block in data.chunks(BLOCK) {
+            let packed = lzokay_native::compress(block).unwrap();
+            let sizes = [num(packed.len() as u32), num(block.len() as u32)].concat();
+            out.extend([&TAG[..], &num(BLOCK as u32), &sizes, &sizes, &packed].concat());
+        }
+        out
+    }
+
+    fn sample() -> Vec<u8> {
+        let mut s = vec![0; 28];
+        s.extend([&num(2)[..], &string("Cell"), &string("Cell_B2"), &num(1), &string("Cell_B2"), &num(0)].concat());
+        s.extend(num(6000));
+        (0..6000).for_each(|i| s.extend(string(&format!("Global.Room_{i}_Visited_Flag"))));
+        s.extend([&num(1)[..], &num(1), &[0], &num(-3i32 as u32), &[0; 6], &num(0), &num(0), &num(1), &string("None")].concat());
+        s.extend([num(162), num(2)].concat());
+        [3461.25f32, 4695.0, 4000.0, 6500.0, 2.0].iter().for_each(|v| s.extend(v.to_be_bytes()));
+        s.extend([7; 900]);
+        let (scores, story) = (pack(&[5; 1880]), pack(&s));
+        [&num(scores.len() as u32)[..], &num(story.len() as u32), &scores, &story].concat()
+    }
+
+    #[test]
+    fn health_and_experience() {
+        let d = sample();
+        assert!(looks(&d));
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert_eq!(doc.view.pointer("/Batman/Level").unwrap(), 2);
+        doc.set("/Batman/Health", 200.into()).unwrap();
+        doc.set("/Batman/Experience", 6400.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(looks(&out));
+        assert_eq!(parse(&out).unwrap().view, doc.view);
+        // The first block was not touched, so its bytes are the same.
+        let (a, b) = (story(&d).unwrap().0, story(&out).unwrap().0);
+        assert_eq!(d[a[0].0.clone()], out[b[0].0.clone()]);
+        // A copy filled up to a fixed size keeps that size.
+        let padded = [&d[..], &[0; 500]].concat();
+        let mut doc = parse(&padded).unwrap();
+        doc.set("/Batman/Health", 5.into()).unwrap();
+        assert_eq!(doc.to_bytes().unwrap().len(), padded.len());
+    }
+
+    #[test]
+    fn damaged_saves_never_crash() {
+        let d = sample();
+        for at in (0..d.len()).step_by(97).chain(0..60) {
+            let mut bad = d.clone();
+            bad[at] ^= 0xFF;
+            let _ = (parse(&bad), parse(&d[..at]));
+        }
+    }
+
+    /// Checks real saves: `ARKHAM_ASYLUM_SAVES` is a list of files, one per line.
+    #[test]
+    #[ignore]
+    fn real_saves() {
+        let Ok(list) = std::env::var("ARKHAM_ASYLUM_SAVES") else { return };
+        for path in list.lines() {
+            let d = std::fs::read(path).unwrap();
+            assert!(looks(&d));
+            let mut doc = parse(&d).unwrap();
+            println!("{}", doc.view);
+            assert_eq!(doc.to_bytes().unwrap(), d, "{path}");
+            doc.set("/Batman/Experience", 98_765.into()).unwrap();
+            let out = doc.to_bytes().unwrap();
+            let (a, b) = (story(&d).unwrap().0, story(&out).unwrap().0);
+            let (mut a, b) = (unpack(&d, &a).unwrap(), unpack(&out, &b).unwrap());
+            let at = player(&a).unwrap() + 12;
+            a[at..at + 4].copy_from_slice(&98_765f32.to_be_bytes());
+            assert!(a == b, "only the experience changed");
+        }
+    }
+}

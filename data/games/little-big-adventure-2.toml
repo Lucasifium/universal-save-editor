@@ -1,0 +1,23 @@
+name = "Little Big Adventure 2"
+tab = "Twinsen"
+accent = [70, 130, 190]
+kind = "Little Big Adventure 2 save"
+markers = ["/Twinsen/Kashes", "/Twinsen/Clovers"]
+subtitle = '''A .LBA file from the SAVE folder. Kashes, zlitos, health, magic and clovers. Close the game first.'''
+tiles = [
+    ["Kashes", "/Twinsen/Kashes"],
+    ["Zlitos", "/Twinsen/Zlitos"],
+    ["Health", "/Twinsen/Health"],
+    ["Magic level", "/Twinsen/Magic level"],
+]
+
+[[sections]]
+title = "Twinsen"
+rows = [
+    ["Kashes", "/Twinsen/Kashes"],
+    ["Zlitos", "/Twinsen/Zlitos"],
+    ["Health", "/Twinsen/Health"],
+    ["Magic", "/Twinsen/Magic"],
+    ["Clovers", "/Twinsen/Clovers"],
+    ["Clover boxes", "/Twinsen/Clover boxes"],
+]

@@ -1,0 +1,16 @@
+name = "Tony Hawk's American Wasteland"
+tab = "Career"
+accent = [190, 140, 40]
+kind = "Tony Hawk's American Wasteland save"
+markers = ["/Career/Cash"]
+subtitle = '''A save from the Save folder. Cash. Close the game first.'''
+tiles = [
+    ["Cash", "/Career/Cash"],
+    ["Days passed", "/Career/Days passed"],
+]
+
+[[sections]]
+title = "Career"
+rows = [
+    ["Cash", "/Career/Cash"],
+]
