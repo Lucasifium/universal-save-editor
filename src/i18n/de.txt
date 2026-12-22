@@ -824,6 +824,71 @@ engram name
 {0} learned
 = {0} gelernt
 
+# Core Keeper
+
+Bag and lantern
+= Tasche und Laterne
+
+Character type
+= Charaktertyp
+
+Click a slot to put an item in it or change it. The first ten are the hotbar. Leave the world before you edit, or the game writes over it.
+= Klicke auf einen Platz, um einen Gegenstand hineinzulegen oder ihn zu ändern. Die ersten zehn sind die Schnellleiste. Verlasse vor dem Bearbeiten die Welt, sonst überschreibt das Spiel die Änderungen.
+
+Core Keeper
+= Core Keeper
+
+Every skill is at level 100.
+= Jede Fertigkeit ist auf Stufe 100.
+
+Every skill to level 100
+= Alle Fertigkeiten auf Stufe 100
+
+Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save.
+= Erfahrung in jeder Fertigkeit. Bei Stufe 100 ist Schluss. Eine Fertigkeit, die du noch nicht benutzt hast, steht nicht im Spielstand.
+
+Game screen: click a slot to add, swap or remove any item by name, in the backpack and in all three equipment sets. Skill levels and talents, Ancient Coins, the character type, a Repair everything button and a Max crafting materials button
+= Spielansicht: Klicke auf einen Platz, um Gegenstände nach Namen hinzuzufügen, zu tauschen oder zu entfernen, im Rucksack und in allen drei Ausrüstungssets. Dazu Fertigkeitsstufen und Talente, Antike Münzen, der Charaktertyp, eine Schaltfläche zum Reparieren und eine für maximale Handwerksmaterialien
+
+New: {0}. Reinforced: up to {1}.
+= Neu: {0}. Verstärkt: bis {1}.
+
+Pet: {0}
+= Haustier: {0}
+
+Raises all skills to the top level. Each one then has 25 talent points.
+= Bringt alle Fertigkeiten auf die höchste Stufe. Jede hat dann 25 Talentpunkte.
+
+Raises every stack of ore, bars, wood, gemstones and other plain materials you carry to 9,999, the most one slot holds. Boss drops and key items are left alone.
+= Füllt jeden Stapel Erz, Barren, Holz, Edelsteine und andere einfache Materialien, die du trägst, auf 9.999 auf, mehr passt nicht in einen Platz. Beute von Bossen und Schlüsselgegenstände bleiben, wie sie sind.
+
+Repair everything
+= Alles reparieren
+
+Set {0}
+= Set {0}
+
+Sets the durability of everything you carry or wear back to full.
+= Setzt die Haltbarkeit von allem, was du trägst, wieder auf voll.
+
+Souls collected
+= Gesammelte Seelen
+
+Standard
+= Standard
+
+Summoning
+= Beschwörung
+
+Up to 5 points in each talent. With more points than the skill's level gives, the game takes them all back.
+= Bis zu 5 Punkte pro Talent. Sind es mehr Punkte, als die Fertigkeitsstufe hergibt, nimmt das Spiel alle zurück.
+
+Up to 9,999 in one slot.
+= Bis zu 9.999 pro Platz.
+
+{0}: {1} of {2} points used
+= {0}: {1} von {2} Punkten vergeben
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -4208,8 +4273,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Eine .pcsave aus AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (in zwei Teilen angezeigt: Name und Tag des Spielstands, dann der Spielzustand). Spiel vor dem Bearbeiten schließen.
 
-A character .json from AppData\\LocalLow\\Pugstorm\\Core Keeper\\Steam\\<id>\\saves. Skill experience, coins, health and inventory counts. Close the game before editing.
-= Eine Charakter-.json aus AppData\LocalLow\Pugstorm\Core Keeper\Steam\<id>\saves. Fertigkeitserfahrung, Münzen, Gesundheit und Inventarmengen. Spiel vor dem Bearbeiten schließen.
 
 A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources.
 = Eine map.wbox aus AppData\LocalLow\mkarpenko\WorldBox\saves\saveN (zlib-komprimiertes JSON, wird entpackt und wieder gepackt). Stufe, Erfahrung, Gesundheit, Hunger und Herrscherwerte jeder Einheit sowie die gelagerten Ressourcen des ersten Dorfes.
@@ -29904,9 +29967,6 @@ Game screen: the builder's level, experience, hit points, attack and defence, th
 
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = Spielansicht: Ansehen, Vorräte, Moral und Anzahlen der Karawane sowie eine Tabelle mit Rang, Kills und Wertebonus jedes Helden. An einem öffentlichen Spielstand geprüft
-
-Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save
-= Spielansicht: Fertigkeitserfahrung, antike Münzen, maximale Gesundheit des Charakters und die Inventaranzahlen (Gegenstände benannt, soweit das öffentliche Beispiel sie zeigt). Reines JSON; an einem öffentlichen Spielstand geprüft
 
 Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing. The player screen was checked on a real save
 = Spielansicht: Tag, Spielzeit, Tageszeit, Wetter und das Funkturm-Flag einer Welt (.rgd). Spielmodus, die Menge jedes Stapels in jeder Lagerkiste (mit Max. Handwerksmaterial) sowie die gelernten und erforschten Gegenstände. .NET BinaryFormatter, direkt gelesen und geschrieben; jeder andere Wert der Welt öffnet sich zur Bearbeitung im Baum. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet Ein zweiter Bildschirm für die Spielerdatei (RGD_Users.rgd im Ordner Player): Gesundheit, Hunger und Durst sowie Schnellleiste und Inventar nach Gegenstandsnamen in jeder Welt, mit „Max crafting materials“. Der Spielerbildschirm wurde an einem echten Spielstand geprüft.

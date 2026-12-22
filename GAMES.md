@@ -106,7 +106,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Clicker Heroes | *Clicker*: gold, rubies, hero souls, ancient souls, primal souls, the highest zones, multipliers, and every hero's and outsider's level, from the Steam version's save. |
 | Content Warning | *Crew*: money, the day, the day of the current quota and the views counted towards it, from `Save0.bin`, `Save1.bin` or `Save2.bin`. |
 | Cookie Clicker | *Bakery*: cookies in the bank and baked, counters, ascensions and the number of every building. Paste in the text from Options > Export save. |
-| Core Keeper | *Character*: skill experience (mining, running, melee, vitality, crafting, ranged, gardening, fishing, cooking, magic, summoning), ancient coins, maximum health and the inventory counts. |
+| Core Keeper | *Character*: click a slot to add, swap or remove an item by name, in the backpack and in all three equipment sets. Skill levels, talents, Ancient Coins and the character type. Repair everything and Max crafting materials buttons. |
 | CrossCode | *Lea*: credits, level, experience and the five elements' skill points of the auto save, plus credits, level and experience of every save slot, from `cc.save`. Slots you don't change stay as they were. |
 | Crusader Kings II | *Empire*: the ruler's wealth, prestige, piety and attributes. Ironman saves can be edited too, dates included. |
 | Crusader Kings III | *Ruler*, *Traits* and *Family*: gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman. |

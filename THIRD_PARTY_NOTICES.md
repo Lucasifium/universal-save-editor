@@ -281,6 +281,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [RDAExplorer (Anno RDA 2.2 archive layout; facts, no code)](https://github.com/lysannschlegel/RDAExplorer) | lysannschlegel | facts only (no licence file; no code used) |
 | [astroneer-save (Astroneer container: magic, sizes and the 4 KiB zlib window; facts, no code)](https://github.com/NotFabii/astroneer-save-editor) | NotFabii | MIT |
 | [ark-savegame-toolkit (ARK: Survival Evolved world and character file layout)](https://github.com/Qowyn/ark-savegame-toolkit) | Roland Firmont | MIT |
+| [core-keeper-save-editor (Core Keeper item list, talents and slots)](https://github.com/halilbahar/core-keeper-save-editor) | Halil Bahar | GPL-3.0 |
+| [Core-Keeper-Save-Editor (Core Keeper level curve and world session)](https://github.com/YuYue71/Core-Keeper-Save-Editor) | YuYue71 | MIT |
 | [astroneer-viewer (Astroneer level layout)](https://github.com/dcversus/astroneer-viewer) | dcversus | GPL-3.0 |
 | [satisfactory-file-parser (Satisfactory save chunk layout, levels, object headers and property tags; facts, no code)](https://github.com/etothepii4/satisfactory-file-parser) | etothepii4 | MIT |
 | [SatisfactoryTools (Satisfactory item names, stack sizes, fluid and radioactive flags; facts from its game data, no code or images)](https://github.com/greeny/SatisfactoryTools) | greeny | MIT |
@@ -432,6 +434,7 @@ Copyright notices of the projects above whose code or tables were used:
 - GTA DE Save Editor (GTA Trilogy save layout, offsets and mission counters): Copyright (c) 2025 GTA DE Save Editor contributors. Licensed under MIT.
 - JadeForge (Jade Empire save layout, limits and names): Copyright (c) 2026 Nils Feierabend. Licensed under MIT.
 - ark-savegame-toolkit (ARK: Survival Evolved world and character file layout): Copyright (c) 2016 Roland Firmont. Licensed under MIT.
+- Core-Keeper-Save-Editor (Core Keeper level curve and world session): Copyright (c) 2026 YuYueSama. Licensed under MIT.
 
 The MIT, Apache-2.0 and zlib licence texts are included below with the crates that use them.
 

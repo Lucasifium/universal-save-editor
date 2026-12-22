@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Core Keeper: click a slot to add, swap or remove any item by name. Skill levels, talents, worn gear, and buttons to repair everything and max your materials.
 - ARK: Survival Evolved: new screen for worlds and characters. Set stat levels, tamed creatures' levels and imprint, item stacks in every box, add items by name, and learn engrams.
 - Astroneer: new screen for research bytes, your backpack and the canisters in your base, with buttons to fill resources and refill tethers, filters and power cells.
 - 7 Days to Die: set needs, perks, crafting skills and books, and edit the toolbelt and backpack. Items can be added by name, with a Max crafting materials button.

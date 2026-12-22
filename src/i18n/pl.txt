@@ -824,6 +824,71 @@ engram name
 {0} learned
 = Poznane: {0}
 
+# Core Keeper
+
+Bag and lantern
+= Torba i latarnia
+
+Character type
+= Typ postaci
+
+Click a slot to put an item in it or change it. The first ten are the hotbar. Leave the world before you edit, or the game writes over it.
+= Kliknij miejsce, aby włożyć przedmiot lub go zmienić. Pierwsze dziesięć to pasek szybkiego dostępu. Przed edycją wyjdź ze świata, inaczej gra nadpisze zmiany.
+
+Core Keeper
+= Core Keeper
+
+Every skill is at level 100.
+= Każda umiejętność ma poziom 100.
+
+Every skill to level 100
+= Wszystkie umiejętności na poziom 100
+
+Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save.
+= Doświadczenie w każdej umiejętności. Kończy się na poziomie 100. Umiejętności, której jeszcze nie użyto, nie ma w zapisie.
+
+Game screen: click a slot to add, swap or remove any item by name, in the backpack and in all three equipment sets. Skill levels and talents, Ancient Coins, the character type, a Repair everything button and a Max crafting materials button
+= Ekran gry: kliknij miejsce, aby dodać, zamienić lub usunąć dowolny przedmiot po nazwie, w plecaku i we wszystkich trzech zestawach ekwipunku. Poziomy umiejętności i talenty, starożytne monety, typ postaci, przycisk naprawy wszystkiego i przycisk maksymalnych materiałów
+
+New: {0}. Reinforced: up to {1}.
+= Nowy: {0}. Wzmocniony: do {1}.
+
+Pet: {0}
+= Zwierzak: {0}
+
+Raises all skills to the top level. Each one then has 25 talent points.
+= Podnosi wszystkie umiejętności na najwyższy poziom. Każda ma wtedy 25 punktów talentu.
+
+Raises every stack of ore, bars, wood, gemstones and other plain materials you carry to 9,999, the most one slot holds. Boss drops and key items are left alone.
+= Podnosi każdy stos rudy, sztabek, drewna, klejnotów i innych zwykłych materiałów, które niesiesz, do 9999, czyli tyle, ile mieści jedno miejsce. Łupy z bossów i kluczowe przedmioty zostają bez zmian.
+
+Repair everything
+= Napraw wszystko
+
+Set {0}
+= Zestaw {0}
+
+Sets the durability of everything you carry or wear back to full.
+= Przywraca pełną wytrzymałość wszystkiemu, co niesiesz lub masz na sobie.
+
+Souls collected
+= Zebrane dusze
+
+Standard
+= Standardowa
+
+Summoning
+= Przywoływanie
+
+Up to 5 points in each talent. With more points than the skill's level gives, the game takes them all back.
+= Do 5 punktów na talent. Jeśli punktów jest więcej, niż daje poziom umiejętności, gra zabiera wszystkie.
+
+Up to 9,999 in one slot.
+= Do 9999 w jednym miejscu.
+
+{0}: {1} of {2} points used
+= {0}: użyto {1} z {2} punktów
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -4208,8 +4273,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Plik .pcsave z AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (pokazany w dwóch częściach: nazwa i dzień zapisu, potem stan gry). Zamknij grę przed edycją.
 
-A character .json from AppData\\LocalLow\\Pugstorm\\Core Keeper\\Steam\\<id>\\saves. Skill experience, coins, health and inventory counts. Close the game before editing.
-= Plik .json postaci z AppData\LocalLow\Pugstorm\Core Keeper\Steam\<id>\saves. Doświadczenie umiejętności, monety, zdrowie i liczby przedmiotów w ekwipunku. Zamknij grę przed edycją.
 
 A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources.
 = Plik map.wbox z AppData\LocalLow\mkarpenko\WorldBox\saves\saveN (JSON skompresowany zlib, rozpakowywany i pakowany ponownie). Poziom, doświadczenie, zdrowie, głód i statystyki władcy każdej jednostki oraz zgromadzone zasoby pierwszej wioski.
@@ -29898,9 +29961,6 @@ Game screen: the builder's level, experience, hit points, attack and defence, th
 
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = Ekran gry: sława karawany, zapasy, morale i liczniki oraz tabela rangi, zabójstw i premii do statystyk każdego bohatera. Sprawdzono na publicznym zapisie
-
-Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save
-= Ekran gry: doświadczenie umiejętności postaci, starożytne monety, maksymalne zdrowie i ilości w ekwipunku (przedmioty nazwane w stopniu, w jakim pokazuje je publiczna próbka). Zwykły JSON; sprawdzono na publicznym zapisie
 
 Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing. The player screen was checked on a real save
 = Ekran gry: dzień, czas gry, pora dnia, pogoda i flaga wieży radiowej świata (.rgd), tryb gry, ilość w każdym stosie w każdej skrzyni magazynowej (z opcją Maksymalna liczba materiałów do wytwarzania) oraz poznane i zbadane przedmioty. Drugi ekran dla pliku gracza (RGD_Users.rgd, w folderze Player): zdrowie, głód i pragnienie oraz pasek szybkiego dostępu i ekwipunek według nazwy przedmiotu w każdym świecie, z opcją Maksymalna liczba materiałów do wytwarzania. .NET BinaryFormatter, odczytywany i zapisywany w miejscu; każda inna wartość otwiera się do edycji w Drzewie. Ekran gracza sprawdzono na prawdziwym zapisie

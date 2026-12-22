@@ -824,6 +824,71 @@ engram name
 {0} learned
 = Изучено: {0}
 
+# Core Keeper
+
+Bag and lantern
+= Сумка и фонарь
+
+Character type
+= Тип персонажа
+
+Click a slot to put an item in it or change it. The first ten are the hotbar. Leave the world before you edit, or the game writes over it.
+= Нажмите на ячейку, чтобы положить предмет или заменить его. Первые десять ячеек — панель быстрого доступа. Перед правкой выйдите из мира, иначе игра перезапишет изменения.
+
+Core Keeper
+= Core Keeper
+
+Every skill is at level 100.
+= Все навыки уже 100 уровня.
+
+Every skill to level 100
+= Все навыки до 100 уровня
+
+Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save.
+= Опыт каждого навыка. Он останавливается на 100 уровне. Навыка, которым вы ещё не пользовались, в сохранении нет.
+
+Game screen: click a slot to add, swap or remove any item by name, in the backpack and in all three equipment sets. Skill levels and talents, Ancient Coins, the character type, a Repair everything button and a Max crafting materials button
+= Экран игры: нажмите на ячейку, чтобы добавить, заменить или убрать предмет по названию, в рюкзаке и во всех трёх наборах снаряжения. Уровни навыков и таланты, древние монеты, тип персонажа, кнопка починки всего и кнопка максимума материалов
+
+New: {0}. Reinforced: up to {1}.
+= Новый: {0}. Укреплённый: до {1}.
+
+Pet: {0}
+= Питомец: {0}
+
+Raises all skills to the top level. Each one then has 25 talent points.
+= Поднимает все навыки до высшего уровня. У каждого будет 25 очков талантов.
+
+Raises every stack of ore, bars, wood, gemstones and other plain materials you carry to 9,999, the most one slot holds. Boss drops and key items are left alone.
+= Поднимает каждую стопку руды, слитков, дерева, самоцветов и других простых материалов, которые вы несёте, до 9999, больше в ячейку не помещается. Добыча с боссов и ключевые предметы не меняются.
+
+Repair everything
+= Починить всё
+
+Set {0}
+= Набор {0}
+
+Sets the durability of everything you carry or wear back to full.
+= Полностью восстанавливает прочность всего, что вы несёте или носите.
+
+Souls collected
+= Собрано душ
+
+Standard
+= Обычный
+
+Summoning
+= Призыв
+
+Up to 5 points in each talent. With more points than the skill's level gives, the game takes them all back.
+= До 5 очков в каждом таланте. Если очков больше, чем даёт уровень навыка, игра забирает их все.
+
+Up to 9,999 in one slot.
+= До 9999 в одной ячейке.
+
+{0}: {1} of {2} points used
+= {0}: использовано {1} из {2} очков
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -4208,8 +4273,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Файл .pcsave из AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (отображается из двух частей: имя и день сохранения, затем состояние игры). Закройте игру перед редактированием.
 
-A character .json from AppData\\LocalLow\\Pugstorm\\Core Keeper\\Steam\\<id>\\saves. Skill experience, coins, health and inventory counts. Close the game before editing.
-= Файл персонажа .json из AppData\LocalLow\Pugstorm\Core Keeper\Steam\<id>\saves. Опыт навыков, монеты, здоровье и количество предметов в инвентаре. Закройте игру перед редактированием.
 
 A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources.
 = Файл map.wbox из AppData\LocalLow\mkarpenko\WorldBox\saves\saveN (JSON, сжатый zlib; распаковывается и упаковывается обратно). Уровень, опыт, здоровье, голод и показатели правителя каждого юнита, а также запасы ресурсов первой деревни.
@@ -29898,9 +29961,6 @@ Game screen: the builder's level, experience, hit points, attack and defence, th
 
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = Экран игры: слава каравана, припасы, боевой дух и счётчики, а также таблица рангов, убийств и бонусов к характеристикам каждого героя. Проверено на публичном сохранении
-
-Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save
-= Экран игры: опыт навыков персонажа, древние монеты, максимальное здоровье и количество предметов в инвентаре (предметы названы в той мере, в какой их показывает публичный образец). Обычный JSON; проверено на публичном сохранении
 
 Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing. The player screen was checked on a real save
 = Экран игры: день, время игры, время суток, погода и флаг радиовышки мира (.rgd), режим игры, количество в каждой стопке в каждом ящике хранилища (с «Максимум материалов для крафта») и изученные и исследованные предметы. Второй экран для файла игрока (RGD_Users.rgd, в папке Player): здоровье, голод и жажда, а также панель быстрого доступа и инвентарь по названиям предметов во всех мирах, с «Максимум материалов для крафта». .NET BinaryFormatter, чтение и запись на месте; все остальные значения открываются для редактирования в Дереве. Экран игрока проверен на реальном сохранении

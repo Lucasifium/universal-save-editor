@@ -68,7 +68,7 @@ Civ7	sample	public fixtures from the civ7-save-parser and Civ7Saves repositories
 Clicker Heroes	sample	public fixture from the clicker-heroes-save-decoder repository
 Content Warning	sample	public save from a save-sharing site
 Cookie Clicker	sample	public exported save text from a web-page repository
-Core Keeper	sample	public fixture from the core-keeper-save-editor repository
+CoreKeeper	sample	three public characters from GitHub, from an early version to the current one
 Crash Bandicoot	sample	public fixture from the game-tools-collection repository
 Crash Team Racing	sample	public fixture from the game-tools-collection repository
 CrossCode	sample	public saves from savegame.pro, decrypted with the game's fixed passphrase

@@ -824,6 +824,71 @@ engram name
 {0} learned
 = {0} öğrenildi
 
+# Core Keeper
+
+Bag and lantern
+= Çanta ve fener
+
+Character type
+= Karakter türü
+
+Click a slot to put an item in it or change it. The first ten are the hotbar. Leave the world before you edit, or the game writes over it.
+= Bir yuvaya eşya koymak veya değiştirmek için tıkla. İlk on yuva hızlı çubuktur. Düzenlemeden önce dünyadan çık, yoksa oyun değişikliklerin üzerine yazar.
+
+Core Keeper
+= Core Keeper
+
+Every skill is at level 100.
+= Tüm beceriler 100. seviyede.
+
+Every skill to level 100
+= Tüm becerileri 100. seviye yap
+
+Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save.
+= Her becerinin deneyimi. 100. seviyede durur. Henüz kullanmadığın bir beceri kayıtta yoktur.
+
+Game screen: click a slot to add, swap or remove any item by name, in the backpack and in all three equipment sets. Skill levels and talents, Ancient Coins, the character type, a Repair everything button and a Max crafting materials button
+= Oyun ekranı: sırt çantasında ve üç ekipman setinde adıyla eşya eklemek, değiştirmek veya kaldırmak için bir yuvaya tıkla. Beceri seviyeleri ve yetenekler, antik paralar, karakter türü, her şeyi onarma düğmesi ve üretim malzemelerini en üste çıkarma düğmesi
+
+New: {0}. Reinforced: up to {1}.
+= Yeni: {0}. Güçlendirilmiş: en çok {1}.
+
+Pet: {0}
+= Evcil hayvan: {0}
+
+Raises all skills to the top level. Each one then has 25 talent points.
+= Tüm becerileri en yüksek seviyeye çıkarır. Her birinin 25 yetenek puanı olur.
+
+Raises every stack of ore, bars, wood, gemstones and other plain materials you carry to 9,999, the most one slot holds. Boss drops and key items are left alone.
+= Taşıdığın cevher, külçe, odun, değerli taş ve diğer sıradan malzemelerin her yığınını bir yuvanın aldığı en yüksek sayı olan 9.999'a çıkarır. Boss ganimetleri ve anahtar eşyalar değişmez.
+
+Repair everything
+= Her şeyi onar
+
+Set {0}
+= Set {0}
+
+Sets the durability of everything you carry or wear back to full.
+= Taşıdığın veya giydiğin her şeyin dayanıklılığını tamamen doldurur.
+
+Souls collected
+= Toplanan ruhlar
+
+Standard
+= Standart
+
+Summoning
+= Çağırma
+
+Up to 5 points in each talent. With more points than the skill's level gives, the game takes them all back.
+= Her yetenekte en çok 5 puan. Becerinin seviyesinin verdiğinden fazla puan olursa oyun hepsini geri alır.
+
+Up to 9,999 in one slot.
+= Bir yuvada en çok 9.999.
+
+{0}: {1} of {2} points used
+= {0}: {2} puandan {1} kullanıldı
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -4208,8 +4273,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = AppData\LocalLow\niceplay games\Potion Craft\SavesSteam içinden bir .pcsave dosyası (iki parça olarak gösterilir: kaydın adı ve günü, ardından oyun durumu). Düzenlemeden önce oyunu kapatın.
 
-A character .json from AppData\\LocalLow\\Pugstorm\\Core Keeper\\Steam\\<id>\\saves. Skill experience, coins, health and inventory counts. Close the game before editing.
-= AppData\LocalLow\Pugstorm\Core Keeper\Steam\<id>\saves içinden bir karakter .json dosyası. Yetenek deneyimi, paralar, sağlık ve envanter sayıları. Düzenlemeden önce oyunu kapatın.
 
 A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources.
 = AppData\LocalLow\mkarpenko\WorldBox\saves\saveN içinden bir map.wbox (zlib ile sıkıştırılmış JSON, açılıp yeniden paketlenir). Her birimin seviyesi, deneyimi, sağlığı, açlığı ve hükümdar istatistikleri ile ilk köyün depolanan kaynakları.
@@ -29898,9 +29961,6 @@ Game screen: the builder's level, experience, hit points, attack and defence, th
 
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = Oyun ekranı: kervanın şöhreti, erzakı, morali ve sayıları ile her kahramanın derecesi, öldürmeleri ve istatistik bonuslarından oluşan bir tablo. Herkese açık bir kayıtta denetlendi
-
-Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save
-= Oyun ekranı: karakterin yetenek deneyimi, kadim paralar, azami can ve envanter sayıları (eşyalar, herkese açık örneğin gösterdiği kadarıyla adlandırılır). Düz JSON; herkese açık bir kayıtta denetlendi
 
 Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing. The player screen was checked on a real save
 = Oyun ekranı: bir dünyanın (.rgd) günü, oynama süresi, günün saati, havası ve radyo kulesi bayrağı, oyun modu, her depo kutusundaki her yığının miktarı (Üretim malzemelerini en üste çıkar ile) ve öğrenilen ve araştırılan eşyalar. Oyuncu dosyası için ikinci bir ekran (RGD_Users.rgd, Player klasöründe): can, açlık ve susuzluk, ayrıca her dünyadaki hızlı erişim çubuğu ve envanter eşya adıyla, Üretim malzemelerini en üste çıkar ile. .NET BinaryFormatter, yerinde okunur ve yazılır; diğer tüm değerler Ağaç'ta düzenlemek için açılır. Oyuncu ekranı gerçek bir kayıtta denetlendi

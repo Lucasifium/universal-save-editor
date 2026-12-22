@@ -824,6 +824,71 @@ engram name
 {0} learned
 = {0}個習得済み
 
+# Core Keeper
+
+Bag and lantern
+= バッグとランタン
+
+Character type
+= キャラクターの種類
+
+Click a slot to put an item in it or change it. The first ten are the hotbar. Leave the world before you edit, or the game writes over it.
+= 枠をクリックするとアイテムを入れたり変えたりできます。最初の10枠はホットバーです。編集の前にワールドから出てください。出ないとゲームに上書きされます。
+
+Core Keeper
+= Core Keeper
+
+Every skill is at level 100.
+= すべてのスキルがレベル100です。
+
+Every skill to level 100
+= 全スキルをレベル100に
+
+Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save.
+= 各スキルの経験値です。レベル100で止まります。まだ使っていないスキルはセーブにありません。
+
+Game screen: click a slot to add, swap or remove any item by name, in the backpack and in all three equipment sets. Skill levels and talents, Ancient Coins, the character type, a Repair everything button and a Max crafting materials button
+= ゲーム画面: 枠をクリックして、バックパックと3つの装備セットのアイテムを名前で追加、交換、削除できます。スキルのレベルとタレント、古代のコイン、キャラクターの種類、すべて修理するボタンと素材を最大にするボタンもあります
+
+New: {0}. Reinforced: up to {1}.
+= 新品: {0}。強化済み: 最大{1}。
+
+Pet: {0}
+= ペット: {0}
+
+Raises all skills to the top level. Each one then has 25 talent points.
+= すべてのスキルを最高レベルにします。それぞれタレントポイントが25になります。
+
+Raises every stack of ore, bars, wood, gemstones and other plain materials you carry to 9,999, the most one slot holds. Boss drops and key items are left alone.
+= 持っている鉱石、インゴット、木材、宝石などの普通の素材を、1枠の上限の9,999にします。ボスの戦利品とキーアイテムは変えません。
+
+Repair everything
+= すべて修理
+
+Set {0}
+= セット{0}
+
+Sets the durability of everything you carry or wear back to full.
+= 持ち物と装備の耐久度をすべて満タンに戻します。
+
+Souls collected
+= 集めた魂
+
+Standard
+= スタンダード
+
+Summoning
+= 召喚
+
+Up to 5 points in each talent. With more points than the skill's level gives, the game takes them all back.
+= タレントごとに5ポイントまでです。スキルのレベルで得られるより多いと、ゲームがすべて取り消します。
+
+Up to 9,999 in one slot.
+= 1枠に9,999個までです。
+
+{0}: {1} of {2} points used
+= {0}: {2}ポイント中{1}使用
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -4313,8 +4378,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = AppData\LocalLow\niceplay games\Potion Craft\SavesSteam の .pcsave（セーブ名と日数、ゲーム状態の2つに分けて表示）。編集前にゲームを終了してください。
 
-A character .json from AppData\\LocalLow\\Pugstorm\\Core Keeper\\Steam\\<id>\\saves. Skill experience, coins, health and inventory counts. Close the game before editing.
-= AppData\LocalLow\Pugstorm\Core Keeper\Steam\<id>\saves のキャラクター .json。スキル経験値、コイン、体力、インベントリの数量。編集前にゲームを終了してください。
 
 A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources.
 = AppData\LocalLow\mkarpenko\WorldBox\saves\saveN の map.wbox（zlib圧縮JSON。展開して再圧縮します）。各ユニットのレベル、経験値、体力、空腹、統治者ステータスと、最初の村の貯蔵資源。
@@ -29896,9 +29959,6 @@ Game screen: the builder's level, experience, hit points, attack and defence, th
 
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = ゲーム画面: キャラバンの名声、物資、士気、人数、および各ヒーローのランク、撃破数、ステータスボーナスの表。公開セーブで確認済みですが
-
-Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save
-= ゲーム画面: キャラクターのスキル経験値、古代コイン、最大体力、インベントリの数 (アイテム名は公開サンプルで判明している範囲で表示)。プレーンな JSON です。公開セーブで確認済みですが
 
 Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing. The player screen was checked on a real save
 = ゲーム画面: ワールド (.rgd) の日数、プレイ時間、時刻、天気、ラジオ塔のフラグ。ゲームモード、各ストレージの全スタックの数量(クラフト素材を最大にするボタン付き)、習得済みと研究済みのアイテム。.NET BinaryFormatter で、その場で読み書きします。ワールドのその他すべての値はツリー編集で開きます。公開セーブで確認済みですが、ゲームではまだ試していません プレイヤーファイル(Player フォルダの RGD_Users.rgd)用の2つ目の画面で、各ワールドの体力・空腹・喉の渇き、ホットバーとインベントリをアイテム名で表示し、「Max crafting materials」ボタンもあります。プレイヤー画面は実際のセーブで確認済みです。

@@ -824,6 +824,71 @@ engram name
 {0} learned
 = {0}개 배움
 
+# Core Keeper
+
+Bag and lantern
+= 가방과 랜턴
+
+Character type
+= 캐릭터 유형
+
+Click a slot to put an item in it or change it. The first ten are the hotbar. Leave the world before you edit, or the game writes over it.
+= 칸을 클릭하면 아이템을 넣거나 바꿀 수 있습니다. 처음 10칸은 단축 바입니다. 편집하기 전에 월드에서 나가지 않으면 게임이 덮어씁니다.
+
+Core Keeper
+= Core Keeper
+
+Every skill is at level 100.
+= 모든 스킬이 레벨 100입니다.
+
+Every skill to level 100
+= 모든 스킬을 레벨 100으로
+
+Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save.
+= 각 스킬의 경험치입니다. 레벨 100에서 멈춥니다. 아직 쓰지 않은 스킬은 세이브에 없습니다.
+
+Game screen: click a slot to add, swap or remove any item by name, in the backpack and in all three equipment sets. Skill levels and talents, Ancient Coins, the character type, a Repair everything button and a Max crafting materials button
+= 게임 화면: 칸을 클릭해 배낭과 세 장비 세트의 아이템을 이름으로 추가, 교체, 제거합니다. 스킬 레벨과 재능, 고대 동전, 캐릭터 유형, 모두 수리 버튼과 제작 재료 최대 버튼도 있습니다
+
+New: {0}. Reinforced: up to {1}.
+= 새것: {0}. 강화: 최대 {1}.
+
+Pet: {0}
+= 펫: {0}
+
+Raises all skills to the top level. Each one then has 25 talent points.
+= 모든 스킬을 최고 레벨로 올립니다. 각 스킬의 재능 포인트가 25가 됩니다.
+
+Raises every stack of ore, bars, wood, gemstones and other plain materials you carry to 9,999, the most one slot holds. Boss drops and key items are left alone.
+= 가지고 있는 광석, 주괴, 목재, 보석 등 일반 재료를 한 칸의 최대치인 9,999로 올립니다. 보스 전리품과 열쇠 아이템은 그대로 둡니다.
+
+Repair everything
+= 모두 수리
+
+Set {0}
+= 세트 {0}
+
+Sets the durability of everything you carry or wear back to full.
+= 가지고 있거나 착용한 모든 것의 내구도를 가득 채웁니다.
+
+Souls collected
+= 모은 영혼
+
+Standard
+= 표준
+
+Summoning
+= 소환
+
+Up to 5 points in each talent. With more points than the skill's level gives, the game takes them all back.
+= 재능마다 최대 5포인트입니다. 스킬 레벨이 주는 것보다 많으면 게임이 모두 회수합니다.
+
+Up to 9,999 in one slot.
+= 한 칸에 최대 9,999개입니다.
+
+{0}: {1} of {2} points used
+= {0}: {2}포인트 중 {1} 사용
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -4208,8 +4273,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = AppData\LocalLow\niceplay games\Potion Craft\SavesSteam의 .pcsave 파일입니다 (세이브 이름과 날짜, 게임 상태의 두 부분으로 표시됩니다). 편집하기 전에 게임을 종료하세요.
 
-A character .json from AppData\\LocalLow\\Pugstorm\\Core Keeper\\Steam\\<id>\\saves. Skill experience, coins, health and inventory counts. Close the game before editing.
-= AppData\LocalLow\Pugstorm\Core Keeper\Steam\<id>\saves의 캐릭터 .json 파일입니다. 스킬 경험치, 코인, 체력, 인벤토리 수량을 편집합니다. 편집하기 전에 게임을 종료하세요.
 
 A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources.
 = AppData\LocalLow\mkarpenko\WorldBox\saves\saveN의 map.wbox 파일입니다 (zlib으로 압축된 JSON이며, 풀었다가 다시 압축합니다). 모든 유닛의 레벨, 경험치, 체력, 허기, 통치자 능력치와 첫 번째 마을의 저장된 자원을 편집합니다.
@@ -29898,9 +29961,6 @@ Game screen: the builder's level, experience, hit points, attack and defence, th
 
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = 게임 화면: 캐러밴의 명성, 보급품, 사기, 개수 및 각 영웅의 랭크, 처치 수, 능력치 보너스 표. 공개 세이브로 확인했으며
-
-Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save
-= 게임 화면: 캐릭터의 스킬 경험치, 고대 주화, 최대 체력, 인벤토리 개수(아이템 이름은 공개 샘플에 나타나는 범위까지 표시). 일반 JSON이며, 공개 세이브로 확인했습니다
 
 Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing. The player screen was checked on a real save
 = 게임 화면: 월드(.rgd)의 날짜, 플레이 시간, 시간대, 날씨, 라디오 타워 플래그, 게임 모드, 모든 보관함의 모든 스택 수량(제작 재료 최대로 포함), 배우거나 연구한 아이템. 플레이어 파일(RGD_Users.rgd, Player 폴더)용 두 번째 화면: 체력, 허기, 갈증, 모든 월드의 핫바와 인벤토리(아이템 이름 기준, 제작 재료 최대로 포함). .NET BinaryFormatter를 제자리에서 읽고 씁니다. 그 외 모든 값은 트리 편집용으로 열립니다. 플레이어 화면은 실제 세이브로 확인했으며

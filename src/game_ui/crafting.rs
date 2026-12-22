@@ -61,6 +61,7 @@ pub fn about(game: Game) -> &'static str {
         Game::SevenDays => super::seven_days::ABOUT,
         Game::DysonSphere => super::dyson_sphere::ABOUT,
         Game::Ark => super::ark::ABOUT,
+        Game::CoreKeeper => super::core_keeper::ABOUT,
         Game::Astroneer => super::astroneer::ABOUT,
         Game::Ff16 => {
             "Raises every material in the Materials list to its stack size as the game's Items menu shows it: 99 for \
@@ -135,6 +136,7 @@ pub fn stacks(game: Game, cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
         Game::SevenDays => Ok(super::seven_days::material_stacks(cx)),
         Game::DysonSphere => Ok(super::dyson_sphere::material_stacks(cx)),
         Game::Ark => Ok(super::ark::material_stacks(cx)),
+        Game::CoreKeeper => Ok(super::core_keeper::material_stacks(cx)),
         Game::Astroneer => Ok(super::astroneer::material_stacks(cx)),
         Game::EldenRing => Ok(elden_ring(cx)),
         Game::Andromeda => Ok(andromeda(cx)),

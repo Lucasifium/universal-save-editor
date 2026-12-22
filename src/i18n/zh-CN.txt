@@ -824,6 +824,71 @@ engram name
 {0} learned
 = 已学会 {0} 个
 
+# Core Keeper
+
+Bag and lantern
+= 背包和灯笼
+
+Character type
+= 角色类型
+
+Click a slot to put an item in it or change it. The first ten are the hotbar. Leave the world before you edit, or the game writes over it.
+= 点击格子可以放入或更换物品。前十格是快捷栏。编辑前请先退出世界，否则游戏会覆盖修改。
+
+Core Keeper
+= Core Keeper
+
+Every skill is at level 100.
+= 所有技能都已达到 100 级。
+
+Every skill to level 100
+= 所有技能升到 100 级
+
+Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save.
+= 每项技能的经验，到 100 级为止。还没用过的技能不在存档里。
+
+Game screen: click a slot to add, swap or remove any item by name, in the backpack and in all three equipment sets. Skill levels and talents, Ancient Coins, the character type, a Repair everything button and a Max crafting materials button
+= 游戏界面：点击格子，按名称添加、更换或移除背包和三套装备里的任何物品。还有技能等级和天赋、远古硬币、角色类型、全部修理按钮和制作材料全满按钮
+
+New: {0}. Reinforced: up to {1}.
+= 全新：{0}。强化后：最多 {1}。
+
+Pet: {0}
+= 宠物：{0}
+
+Raises all skills to the top level. Each one then has 25 talent points.
+= 把所有技能提升到最高级，每项技能会有 25 点天赋。
+
+Raises every stack of ore, bars, wood, gemstones and other plain materials you carry to 9,999, the most one slot holds. Boss drops and key items are left alone.
+= 把携带的每堆矿石、锭、木材、宝石和其他普通材料加到 9,999，也就是一格的上限。首领掉落物和关键物品不变。
+
+Repair everything
+= 全部修理
+
+Set {0}
+= 套装 {0}
+
+Sets the durability of everything you carry or wear back to full.
+= 把携带和穿戴的所有物品的耐久恢复到满。
+
+Souls collected
+= 已收集的灵魂
+
+Standard
+= 标准
+
+Summoning
+= 召唤
+
+Up to 5 points in each talent. With more points than the skill's level gives, the game takes them all back.
+= 每个天赋最多 5 点。如果点数超过技能等级给的数量，游戏会全部收回。
+
+Up to 9,999 in one slot.
+= 每格最多 9,999 个。
+
+{0}: {1} of {2} points used
+= {0}：已用 {1}/{2} 点
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -4208,8 +4273,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = 来自 AppData\LocalLow\niceplay games\Potion Craft\SavesSteam 的 .pcsave（分为两部分显示：存档名称与天数，以及游戏状态）。编辑前请关闭游戏。
 
-A character .json from AppData\\LocalLow\\Pugstorm\\Core Keeper\\Steam\\<id>\\saves. Skill experience, coins, health and inventory counts. Close the game before editing.
-= 来自 AppData\LocalLow\Pugstorm\Core Keeper\Steam\<id>\saves 的角色 .json。技能经验、金币、生命值和物品数量。编辑前请关闭游戏。
 
 A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources.
 = 来自 AppData\LocalLow\mkarpenko\WorldBox\saves\saveN 的 map.wbox（zlib 压缩的 JSON，会解压并重新压缩）。每个单位的等级、经验、生命值、饥饿和统治者属性，以及第一个村庄的库存资源。
@@ -29902,9 +29965,6 @@ Game screen: the builder's level, experience, hit points, attack and defence, th
 
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = 游戏界面：商队的声望、补给、士气和数量，以及每位英雄的等级、击杀数和属性加成的表格。已在公开存档上检查
-
-Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save
-= 游戏界面：角色的技能经验、古代硬币、最大生命值和物品栏数量（物品名称以公开样本所能显示的为限）。纯 JSON；已在公开存档上检查
 
 Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing. The player screen was checked on a real save
 = 游戏界面：某个世界（.rgd）的天数、游玩时间、一天中的时间、天气和无线电塔标志。游戏模式、每个储物箱中每个堆叠的数量(带“最大制作材料”按钮),以及已学习和已研究的物品。.NET BinaryFormatter，就地读写；该世界的其他所有数值可在树状视图中编辑。已在公开存档上检查，尚未在游戏中测试 另有一个玩家文件界面(Player 文件夹中的 RGD_Users.rgd):每个世界中的生命、饥饿和口渴，以及按物品名称显示的快捷栏和背包，并带有“Max crafting materials”按钮。玩家界面已在真实存档上检查。
