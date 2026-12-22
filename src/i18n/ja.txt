@@ -802,6 +802,31 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 選んで保存すると、ルナイスが持った状態になります。まだ持っていないものだけが並び、スペルと指輪は先にそのオーブが必要です。アイテムと装備は1個から始まります。キーカードと物語のアイテムは含まれません。
 
+# src/game_ui/momodora.rs
+
+Find an item
+= アイテムを探す
+
+# src/game_ui/momodora.rs
+
+Game screen: munny, health, and the active and passive items by name
+= ゲーム画面: マニー、体力、名前付きのアクティブ・パッシブアイテム
+
+slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health, and the items Kaho carries and wears. Close the game first.
+= AppData\Local\MomodoraRUtM の slot1.sav（スロットごとに1ファイル）。マニー、体力、カホの所持品と装備品を編集できます。先にゲームを終了してください。
+
+Active item
+= アクティブアイテム
+
+Passive item
+= パッシブアイテム
+
+Only items you have are listed. What you take off goes back to your items.
+= 持っているアイテムだけが並びます。外したものは所持品に戻ります。
+
+Key items are left out. An equipped item can't be unticked here.
+= 重要アイテムは含まれません。装備中のアイテムはここでは外せません。
+
 # src/games.rs
 
 Game screen: money, experience, upgrades, items and gear, and orbs, spells, rings, relics and familiars to add
@@ -3183,9 +3208,6 @@ Game screen: money, salary, the staff limit, the standing with City Hall and the
 Game screen: money, tabs, debt and the skills of every officer
 = ゲーム画面：所持金、Tabs、借金、全警官の能力
 
-Game screen: munny, health and maximum health
-= ゲーム画面：マニー、体力、最大体力
-
 Game screen: points, level, experience and the fish you caught
 = ゲーム画面：ポイント、レベル、経験値、釣った魚
 
@@ -3578,9 +3600,6 @@ slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and 
 
 slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pagies, the quills already paid to Trowzer, and the health, energy and play coin totals. What you collected in each world stays in the Tree. Close the game first.
 = AppData\LocalLow\Playtonic Ltd\Yooka-Laylee の slot0.dat（1、2）。未使用の Pagie、Trowzer に払った羽ペン、Booster・Extender・Play Coin の合計。各ワールドで集めたものは「ツリー」に残ります。先にゲームを終了してください。
-
-slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health and maximum health. Items are kept as numbers and stay in the Tree. Close the game first.
-= AppData\Local\MomodoraRUtM の slot1.sav（スロットごとに1ファイル）。マニー、体力、最大体力。アイテムは番号で保存されているため、「ツリー」に残ります。先にゲームを終了してください。
 
 Save slot 4
 = セーブスロット4

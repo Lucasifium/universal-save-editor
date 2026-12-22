@@ -66,7 +66,7 @@
 - Hellpoint: new screen for axions, health and energy.
 - The Tenants: new screen for money, level, skill points and unlocks.
 - Minoria: new screen for money, level, health, attack and defense.
-- Momodora: Reverie Under the Moonlight: new screen for munny and health.
+- Momodora: Reverie Under the Moonlight: new screen for munny, health, equipped items, and every active and passive item with a tick.
 - Morbid: The Seven Acolytes: new screen for experience, skill points, potions and blessing levels.
 - The Persistence: new screen for FAB chips, stem cells, Erebus tokens and DNA upgrades.
 - Grain Rot: new screen for scraps, gold, artifacts and the dungeon record.

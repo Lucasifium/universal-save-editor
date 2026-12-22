@@ -802,6 +802,31 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Cochez un élément et enregistrez ; Lunais l'aura dès lors. Seul ce qui vous manque encore est listé, et un sort ou un anneau exige d'abord son orbe. Objets et équipement commencent à un exemplaire. Les cartes d'accès et les objets d'histoire ne sont pas proposés.
 
+# src/game_ui/momodora.rs
+
+Find an item
+= Chercher un objet
+
+# src/game_ui/momodora.rs
+
+Game screen: munny, health, and the active and passive items by name
+= Écran de jeu : munny, santé et objets actifs et passifs par nom
+
+slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health, and the items Kaho carries and wears. Close the game first.
+= slot1.sav (un fichier par emplacement) dans AppData\Local\MomodoraRUtM. Munny, santé et objets que Kaho porte et a équipés. Fermez d'abord le jeu.
+
+Active item
+= Objet actif
+
+Passive item
+= Objet passif
+
+Only items you have are listed. What you take off goes back to your items.
+= Seuls les objets que vous possédez sont listés. Ce que vous retirez retourne dans vos objets.
+
+Key items are left out. An equipped item can't be unticked here.
+= Les objets clés ne sont pas listés. Un objet équipé ne peut pas être décoché ici.
+
 # src/games.rs
 
 Game screen: money, experience, upgrades, items and gear, and orbs, spells, rings, relics and familiars to add
@@ -3183,9 +3208,6 @@ Game screen: money, salary, the staff limit, the standing with City Hall and the
 Game screen: money, tabs, debt and the skills of every officer
 = Écran de jeu : argent, Tabs, dette et compétences de tous les agents
 
-Game screen: munny, health and maximum health
-= Écran de jeu : munny, santé et santé maximale
-
 Game screen: points, level, experience and the fish you caught
 = Écran de jeu : points, niveau, expérience et poissons pêchés
 
@@ -3578,9 +3600,6 @@ slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and 
 
 slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pagies, the quills already paid to Trowzer, and the health, energy and play coin totals. What you collected in each world stays in the Tree. Close the game first.
 = slot0.dat (1, 2) dans AppData\LocalLow\Playtonic Ltd\Yooka-Laylee. Pagies non dépensées, plumes payées à Trowzer et totaux des Boosters, Extenders et Play Coins. Ce que vous avez ramassé dans chaque monde reste dans l'Arbre. Fermez d'abord le jeu.
-
-slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health and maximum health. Items are kept as numbers and stay in the Tree. Close the game first.
-= slot1.sav (un fichier par emplacement) dans AppData\Local\MomodoraRUtM. Munny, santé et santé maximale. Les objets sont enregistrés sous forme de numéros et restent dans l'Arbre. Fermez d'abord le jeu.
 
 Save slot 4
 = Emplacement de sauvegarde 4

@@ -802,6 +802,31 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 勾选后保存，露娜伊斯便会拥有它。只列出你还没有的东西，法术和戒指需要先有对应的法球。物品和装备从一件开始。门禁卡和剧情物品不在此列。
 
+# src/game_ui/momodora.rs
+
+Find an item
+= 查找物品
+
+# src/game_ui/momodora.rs
+
+Game screen: munny, health, and the active and passive items by name
+= 游戏界面：金钱、生命，以及按名称列出的主动和被动物品
+
+slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health, and the items Kaho carries and wears. Close the game first.
+= AppData\Local\MomodoraRUtM 中的 slot1.sav（每个存档位一个文件）。金钱、生命，以及卡霍携带和装备的物品。请先关闭游戏。
+
+Active item
+= 主动物品
+
+Passive item
+= 被动物品
+
+Only items you have are listed. What you take off goes back to your items.
+= 只列出你拥有的物品。卸下的物品会回到你的物品中。
+
+Key items are left out. An equipped item can't be unticked here.
+= 关键物品不在此列。已装备的物品无法在这里取消勾选。
+
 # src/games.rs
 
 Game screen: money, experience, upgrades, items and gear, and orbs, spells, rings, relics and familiars to add
@@ -3183,9 +3208,6 @@ Game screen: money, salary, the staff limit, the standing with City Hall and the
 Game screen: money, tabs, debt and the skills of every officer
 = 游戏界面：金钱、Tabs、债务和每位警员的技能
 
-Game screen: munny, health and maximum health
-= 游戏界面：munny、生命值和最大生命值
-
 Game screen: points, level, experience and the fish you caught
 = 游戏界面：点数、等级、经验和捕获的鱼
 
@@ -3578,9 +3600,6 @@ slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and 
 
 slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pagies, the quills already paid to Trowzer, and the health, energy and play coin totals. What you collected in each world stays in the Tree. Close the game first.
 = AppData\LocalLow\Playtonic Ltd\Yooka-Laylee 中的 slot0.dat（1、2）。未使用的 Pagie、付给 Trowzer 的羽毛笔，以及 Booster、Extender 和 Play Coin 的总数。在每个世界收集的物品留在“树状”中。请先关闭游戏。
-
-slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health and maximum health. Items are kept as numbers and stay in the Tree. Close the game first.
-= AppData\Local\MomodoraRUtM 中的 slot1.sav（每个存档位一个文件）。Munny、生命值和最大生命值。物品以编号保存，留在“树状”中。请先关闭游戏。
 
 Save slot 4
 = 存档位 4

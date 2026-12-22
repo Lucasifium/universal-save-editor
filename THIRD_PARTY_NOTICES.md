@@ -363,6 +363,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [JadeForge (Jade Empire save layout, value limits, item and style names)](https://github.com/mztikk/jade_empire_save_editor) | Nils Feierabend | MIT |
 | [DeathsDoor.ItemChanger (names of Death's Door items and doors)](https://github.com/dpinela/DeathsDoor.ItemChanger) | dpinela | Unlicense |
 | [Archipelago (names of Timespinner items)](https://github.com/ArchipelagoMW/Archipelago) | LLCoolDave, Berserker66, CaitSith2 and contributors | MIT |
+| [MomodoraRandomizer (item numbers of Momodora: Reverie Under the Moonlight)](https://github.com/axelkarlsson/MomodoraRandomizer) | axelkarlsson | facts only (ids and names), credited |
 | [EnderLilies.Randomizer (ids and names of ENDER LILIES spirits, relics and abilities)](https://github.com/Trexounay/EnderLilies.Randomizer) | Trexounay | GPL-3.0 |
 | [Spireblight (ids and names of Monster Train and Monster Train 2 cards, artifacts, clans, souls and Pyre Hearts)](https://github.com/Spireblight/Spireblight) | Anilyka Barry | MIT |
 | [monster-train-2-save-editor (how a run hides its gold and Pyre health; facts only)](https://github.com/kaenorma/monster-train-2-save-editor) | kaenorma | facts only, credited |

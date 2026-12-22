@@ -18,6 +18,7 @@ pub mod crosscode_ids;
 pub mod hyper_light_ids;
 pub mod messenger_ids;
 pub mod monster_train_ids;
+pub mod momodora_ids;
 pub mod wizard_ids;
 pub mod dave_ids;
 pub mod mortal_shell_2_ids;
@@ -1058,6 +1059,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.name == "Wizard of Legend" {
         super::wizard_of_legend::show(ui, cx);
+    }
+    if s.name == "Momodora: Reverie Under the Moonlight" {
+        super::momodora::show(ui, cx);
     }
     if s.name == "TUNIC" {
         super::tunic::show(ui, cx);

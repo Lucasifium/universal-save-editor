@@ -802,6 +802,31 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Bir şeyi işaretleyip kaydet; artık Lunais'te olur. Yalnızca henüz sende olmayanlar listelenir; büyü veya yüzük için önce küresi gerekir. Eşyalar ve ekipman bir adetle başlar. Anahtar kartları ve hikâye eşyaları listede yoktur.
 
+# src/game_ui/momodora.rs
+
+Find an item
+= Eşya bul
+
+# src/game_ui/momodora.rs
+
+Game screen: munny, health, and the active and passive items by name
+= Oyun ekranı: munny, can ve adlarıyla etkin ve pasif eşyalar
+
+slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health, and the items Kaho carries and wears. Close the game first.
+= AppData\Local\MomodoraRUtM içindeki slot1.sav (her yuva için bir dosya). Munny, can ve Kaho'nun taşıdığı ve kuşandığı eşyalar. Önce oyunu kapat.
+
+Active item
+= Etkin eşya
+
+Passive item
+= Pasif eşya
+
+Only items you have are listed. What you take off goes back to your items.
+= Yalnızca sahip olduğun eşyalar listelenir. Çıkardığın eşya eşyalarına geri döner.
+
+Key items are left out. An equipped item can't be unticked here.
+= Anahtar eşyalar listede yoktur. Kuşanılmış bir eşyanın işareti buradan kaldırılamaz.
+
 # src/games.rs
 
 Game screen: money, experience, upgrades, items and gear, and orbs, spells, rings, relics and familiars to add
@@ -3183,9 +3208,6 @@ Game screen: money, salary, the staff limit, the standing with City Hall and the
 Game screen: money, tabs, debt and the skills of every officer
 = Oyun ekranı: para, Tabs, borç ve tüm memurların yetenekleri
 
-Game screen: munny, health and maximum health
-= Oyun ekranı: munny, can ve azami can
-
 Game screen: points, level, experience and the fish you caught
 = Oyun ekranı: puanlar, seviye, deneyim ve yakaladığın balıklar
 
@@ -3578,9 +3600,6 @@ slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and 
 
 slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pagies, the quills already paid to Trowzer, and the health, energy and play coin totals. What you collected in each world stays in the Tree. Close the game first.
 = AppData\LocalLow\Playtonic Ltd\Yooka-Laylee içindeki slot0.dat (1, 2). Harcanmamış Pagies, Trowzer'a ödenen tüyler ve Booster, Extender, Play Coin toplamları. Her dünyada topladıkların Ağaç sekmesinde kalır. Önce oyunu kapat.
-
-slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health and maximum health. Items are kept as numbers and stay in the Tree. Close the game first.
-= AppData\Local\MomodoraRUtM içindeki slot1.sav (slot başına bir dosya). Munny, can ve azami can. Eşyalar numara olarak saklanır ve Ağaç sekmesinde kalır. Önce oyunu kapat.
 
 Save slot 4
 = Kayıt slotu 4
