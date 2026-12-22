@@ -1,0 +1,26 @@
+name = "Anachronox"
+tab = "Party"
+accent = [70, 80, 150]
+kind = "Anachronox save"
+markers = ["/Party/Money"]
+subtitle = '''An anoxsave file from the save folder. Money and healing supplies. Close the game first.'''
+tiles = [
+    ["Money", "/Party/Money"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Money", "/Party/Money"],
+    ["Members", "/Party/Members"],
+]
+
+[[lists]]
+title = "Supplies"
+path = "/Supplies"
+shape = "map"
+
+[[lists]]
+title = "Other items"
+path = "/Other items"
+shape = "map"

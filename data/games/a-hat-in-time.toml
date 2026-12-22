@@ -1,18 +1,33 @@
 name = "A Hat in Time"
-tab = "Hat Kid"
-accent = [130, 80, 190]
-kind = "Unreal Engine 3 save"
-markers = ["/MyEnergyBits", "/MyBadgePoints"]
-subtitle = '''slot1.hat (one file per slot) from the game's install folder\HatinTimeGame\SaveData. Pons, badge points and badge slots. Close the game first.'''
+tab = "Player"
+accent = [150, 90, 190]
+kind = "A Hat in Time save"
+markers = ["/Progress/Time pieces and tasks"]
+subtitle = '''A .hat from the SaveData folder. Pons, yarn, Rift tokens and extra badge pins. Close the game first.'''
 tiles = [
-    ["Pons", "/MyEnergyBits"],
-    ["Badge points", "/MyBadgePoints"],
-    ["Badge slots", "/MyBadgeSlots"],
+    ["Pons", "/Progress/Pons"],
+    ["Yarn", "/Progress/Yarn"],
+    ["Rift tokens", "/Progress/Rift tokens"],
+    ["Extra badge pins", "/Progress/Extra badge pins"],
 ]
 
 [[sections]]
-title = "Totals"
+title = "Player"
 rows = [
-    ["Badge points collected", "/MyLifeTimeBadgePoints"],
-    ["Reloads", "/NumReloads"],
+    ["Pons", "/Progress/Pons"],
+    ["Yarn", "/Progress/Yarn"],
+    ["Yarn found in all", "/Progress/Yarn found in all"],
+    ["Rift tokens", "/Progress/Rift tokens"],
+    ["Extra badge pins", "/Progress/Extra badge pins"],
+    ["Time pieces and tasks", "/Progress/Time pieces and tasks"],
 ]
+
+[[tables]]
+title = "Hats"
+path = "/Hats"
+cols = [["Owned", "/Owned"]]
+
+[[tables]]
+title = "Decorations"
+path = "/Decorations"
+cols = [["Count", "/Count"]]

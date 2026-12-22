@@ -1,0 +1,26 @@
+name = "Unreal"
+tab = "Player"
+accent = [70, 100, 160]
+kind = "Unreal save"
+markers = ["/Save/Level"]
+subtitle = '''A .usa file from the Save folder. Health, ammo and items. Close the game first.'''
+tiles = [
+    ["Map", "/Save/Level"],
+    ["Health", "/Player/Health"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

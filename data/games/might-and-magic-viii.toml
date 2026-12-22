@@ -1,0 +1,85 @@
+name = "Might and Magic VIII: Day of the Destroyer"
+tab = "Party"
+accent = [150, 60, 60]
+kind = "Might and Magic VIII save"
+markers = ["/Party/Gold", "/Characters"]
+subtitle = '''<save name>.dod from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.'''
+tiles = [
+    ["Gold", "/Party/Gold"],
+    ["Food", "/Party/Food"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Gold", "/Party/Gold"],
+    ["Gold in the bank", "/Party/Gold in the bank"],
+    ["Food", "/Party/Food"],
+    ["Prison terms", "/Party/Prison terms"],
+    ["Bounties collected", "/Party/Bounties collected"],
+    ["Deaths", "/Party/Deaths"],
+]
+
+[[tables]]
+title = "Party members"
+path = "/Characters"
+name = ["/Name"]
+cols = [
+    ["Class", "/Class"],
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Skill points", "/Skill points"],
+]
+
+[[tables]]
+title = "Health"
+path = "/Characters"
+name = ["/Name"]
+cols = [
+    ["Health", "/Health"],
+    ["Spell points", "/Spell points"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Characters"
+name = ["/Name"]
+cols = [
+    ["Might", "/Might"],
+    ["Intellect", "/Intellect"],
+    ["Personality", "/Personality"],
+    ["Endurance", "/Endurance"],
+    ["Speed", "/Speed"],
+    ["Accuracy", "/Accuracy"],
+    ["Luck", "/Luck"],
+]
+
+[[tables]]
+title = "Resistances"
+path = "/Characters"
+name = ["/Name"]
+cols = [
+    ["Fire", "/Fire resistance"],
+    ["Air", "/Air resistance"],
+    ["Water", "/Water resistance"],
+    ["Earth", "/Earth resistance"],
+    ["Mind", "/Mind resistance"],
+    ["Body", "/Body resistance"],
+]
+
+[[tables]]
+title = "Skills"
+path = "/Skills"
+name = ["/Name"]
+cols = [
+    ["Level", "/Level"],
+    ["Rank", "/Rank"],
+]
+
+[[tables]]
+title = "Spells"
+path = "/Spells"
+name = ["/Name"]
+cols = [
+    ["Learned", "/Learned"],
+]

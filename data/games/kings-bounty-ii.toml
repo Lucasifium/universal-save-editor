@@ -1,0 +1,41 @@
+name = "King's Bounty II"
+tab = "Hero"
+accent = [70, 120, 180]
+kind = "King's Bounty II save"
+markers = ["/Hero/Gold", "/Hero/Mana"]
+subtitle = '''SaveSlot, AutosaveSlot or QuicksaveSlot files from %LOCALAPPDATA%\KingsBounty2\Saved\SaveGames. Unused talent points, scrolls, gear and the units in reserve can be changed; the army in the field is shown. Item and unit names come from the game's files and can differ a little from the ones on screen. Close the game first.'''
+tiles = [
+    ["Gold", "/Hero/Gold"],
+    ["Mana", "/Hero/Mana"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Level", "/Hero/Level"],
+    ["Experience", "/Hero/Experience"],
+    ["Gold", "/Hero/Gold"],
+    ["Mana", "/Hero/Mana"],
+    ["Talent points", "/Hero/Talent points"],
+    ["Talent points earned", "/Hero/Talent points earned"],
+]
+
+[[lists]]
+title = "Reserve"
+path = "/Reserve"
+shape = "map"
+
+[[lists]]
+title = "Army"
+path = "/Army"
+shape = "map"
+
+[[lists]]
+title = "Scrolls"
+path = "/Scrolls"
+shape = "map"
+
+[[lists]]
+title = "Gear"
+path = "/Gear"
+shape = "map"
