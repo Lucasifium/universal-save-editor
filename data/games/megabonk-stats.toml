@@ -1,0 +1,27 @@
+name = "Megabonk: stats"
+tab = "Statistics"
+accent = [120, 190, 70]
+markers = ["/stats/silverEarned/value", "/enemyLogs", "/times"]
+subtitle = '''stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.'''
+tiles = [
+    ["Runs", "/stats/runs/value"],
+    ["Kills", "/stats/kills/value"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Runs", "/stats/runs/value"],
+    ["Kills", "/stats/kills/value"],
+    ["Elites killed", "/stats/eliteKills/value"],
+    ["Minibosses killed", "/stats/minibossKills/value"],
+    ["Bosses killed", "/stats/bossKills/value"],
+    ["Final bosses killed", "/stats/finalBossKills/value"],
+    ["Chests opened", "/stats/chestsOpened/value"],
+    ["Items picked up", "/stats/itemsPickedUp/value"],
+    ["Gold earned", "/stats/goldEarned/value"],
+    ["Gold spent", "/stats/goldSpent/value"],
+    ["Silver earned", "/stats/silverEarned/value"],
+    ["Quests completed", "/stats/questsCompleted/value"],
+    ["Challenges completed", "/stats/challengesCompleted/value"],
+]

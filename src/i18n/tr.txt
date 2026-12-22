@@ -747,6 +747,52 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# data/games/megabonk.toml
+
+Refresh
+= Yenileme
+
+Tome slots
+= Cilt yuvaları
+
+Boombox
+= Boombox
+
+Toggler
+= Değiştirici
+
+Shop upgrades
+= Mağaza yükseltmeleri
+
+Elites killed
+= Öldürülen seçkinler
+
+Minibosses killed
+= Öldürülen mini boss'lar
+
+Final bosses killed
+= Öldürülen son boss'lar
+
+Items picked up
+= Toplanan eşyalar
+
+Silver earned
+= Kazanılan gümüş
+
+Challenges completed
+= Tamamlanan meydan okumalar
+
+progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop upgrades, characters, and the characters, weapons, items and skins you have unlocked. Close the game first.
+= AppData\LocalLow\Ved\Megabonk\Saves\CloudDir içindeki progression.json. Gümüş, mağaza yükseltmeleri, karakterler ve açtığın karakterler, silahlar, eşyalar ve görünümler. Önce oyunu kapat.
+
+stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
+= AppData\LocalLow\Ved\Megabonk\Saves\CloudDir içindeki stats.json. Tüm oyunların toplamları. Açılanlar ve gümüş progression.json içindedir. Önce oyunu kapat.
+
+# src/games.rs
+
+Game screen: silver, gold, shop upgrades, every character's XP and runs, and unlocks for characters, weapons, tomes, items and skins, plus the totals in stats.json. Saves up to version 1.0.17
+= Oyun ekranı: gümüş, altın, mağaza yükseltmeleri, her karakterin XP'si ve oyun sayısı, karakter, silah, cilt, eşya ve görünüm açma, ayrıca stats.json toplamları. 1.0.17 sürümüne kadarki kayıtlar
+
 # src/game_ui/tunic.rs
 
 Effigies
@@ -32593,9 +32639,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 
 Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
 = JSON olarak açılır: ekip, devşirilen yıldızlar, eşyalar, rünler ve hikâye bayrakları, her değer adıyla. Kaydın AES şifrelemesi çıkarılır ve kaydederken aynı tuzla geri konur
-
-Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
-= JSON olarak açılır: kilitler, ilerleme ve istatistikler, her değer adıyla. Kaydın AES şifrelemesi çıkarılır ve kaydederken geri konur
 
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = Unreal kaydı olarak açılır: her özellik adıyla, sayılar ve metin yerinde değiştirilir

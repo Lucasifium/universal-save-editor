@@ -533,6 +533,8 @@ The Witcher 2: Assassins of Kings	sample	public save-sharing pack (Enhanced Edit
 Stormworks: Build and Rescue	sample	public scene.xml from a save-sharing repository (survival career)
 Nine Sols	sample	public save from a save-sharing repository (one slot)
 TUNIC	sample	public saves from two save repositories (Windows and Unix line ends)
+Megabonk	sample	public progression.json from a GitHub repository
+Megabonk: stats	sample	public stats.json from the same repository
 Stacklands	sample	public save from a save-archive repository (one run)
 Ghostrunner	sample	public save from a save-sharing site
 Devil May Cry 5	sample	public save from savegame.pro (pc-devil-may-cry-5-savegame)

@@ -747,6 +747,52 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# data/games/megabonk.toml
+
+Refresh
+= 刷新
+
+Tome slots
+= 典籍栏位
+
+Boombox
+= 手提音响
+
+Toggler
+= 切换器
+
+Shop upgrades
+= 商店升级
+
+Elites killed
+= 击杀精英数
+
+Minibosses killed
+= 击杀小头目数
+
+Final bosses killed
+= 击杀最终头目数
+
+Items picked up
+= 拾取物品数
+
+Silver earned
+= 获得的银币
+
+Challenges completed
+= 完成的挑战
+
+progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop upgrades, characters, and the characters, weapons, items and skins you have unlocked. Close the game first.
+= AppData\LocalLow\Ved\Megabonk\Saves\CloudDir 中的 progression.json。可编辑银币、商店升级、角色，以及已解锁的角色、武器、物品和皮肤。请先关闭游戏。
+
+stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
+= AppData\LocalLow\Ved\Megabonk\Saves\CloudDir 中的 stats.json。所有对局的总计。解锁内容和银币在 progression.json 中。请先关闭游戏。
+
+# src/games.rs
+
+Game screen: silver, gold, shop upgrades, every character's XP and runs, and unlocks for characters, weapons, tomes, items and skins, plus the totals in stats.json. Saves up to version 1.0.17
+= 游戏界面：银币、金币、商店升级、每个角色的经验和局数，解锁角色、武器、典籍、物品和皮肤，以及 stats.json 中的总计。支持 1.0.17 及更早版本的存档
+
 # src/game_ui/tunic.rs
 
 Effigies
@@ -32597,9 +32643,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 
 Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
 = 以 JSON 打开：队伍、已招募的 stars、物品、符文和剧情标志，每个数值按名称列出。存档的 AES 加密会被去除，并在保存时使用相同的盐重新套上
-
-Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
-= 以 JSON 打开：解锁项、进度和属性，每个数值按名称列出。存档的 AES 加密会被去除，并在保存时重新套上
 
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = 以 Unreal 存档打开：每个属性按名称列出，数字和文本就地修改

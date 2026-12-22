@@ -747,6 +747,52 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Cerca di nuovo nei dischi
 
+# data/games/megabonk.toml
+
+Refresh
+= Aggiorna
+
+Tome slots
+= Spazi per i tomi
+
+Boombox
+= Stereo portatile
+
+Toggler
+= Interruttore
+
+Shop upgrades
+= Potenziamenti del negozio
+
+Elites killed
+= Élite uccisi
+
+Minibosses killed
+= Miniboss uccisi
+
+Final bosses killed
+= Boss finali uccisi
+
+Items picked up
+= Oggetti raccolti
+
+Silver earned
+= Argento guadagnato
+
+Challenges completed
+= Sfide completate
+
+progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop upgrades, characters, and the characters, weapons, items and skins you have unlocked. Close the game first.
+= progression.json da AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Argento, potenziamenti del negozio, personaggi, e i personaggi, le armi, gli oggetti e gli aspetti sbloccati. Chiudi prima il gioco.
+
+stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
+= stats.json da AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. I totali di tutte le partite. Sblocchi e argento sono in progression.json. Chiudi prima il gioco.
+
+# src/games.rs
+
+Game screen: silver, gold, shop upgrades, every character's XP and runs, and unlocks for characters, weapons, tomes, items and skins, plus the totals in stats.json. Saves up to version 1.0.17
+= Schermata del gioco: argento, oro, potenziamenti del negozio, PE e partite di ogni personaggio, e sblocchi per personaggi, armi, tomi, oggetti e aspetti, più i totali di stats.json. Salvataggi fino alla versione 1.0.17
+
 # src/game_ui/tunic.rs
 
 Effigies
@@ -32593,9 +32639,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 
 Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
 = Si apre come JSON: gruppo, stelle reclutate, oggetti, rune e flag della storia, ogni valore per nome. La cifratura AES del salvataggio viene rimossa e rimessa al salvataggio con lo stesso salt
-
-Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
-= Si apre come JSON: sblocchi, progressione e statistiche, ogni valore per nome. La cifratura AES del salvataggio viene rimossa e rimessa al salvataggio
 
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = Si apre come salvataggio Unreal: ogni proprietà per nome, numeri e testo modificati sul posto

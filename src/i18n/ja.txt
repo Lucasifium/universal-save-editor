@@ -747,6 +747,52 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# data/games/megabonk.toml
+
+Refresh
+= 引き直し
+
+Tome slots
+= 魔導書スロット
+
+Boombox
+= ラジカセ
+
+Toggler
+= トグラー
+
+Shop upgrades
+= ショップの強化
+
+Elites killed
+= 倒したエリート
+
+Minibosses killed
+= 倒した中ボス
+
+Final bosses killed
+= 倒したラスボス
+
+Items picked up
+= 拾ったアイテム
+
+Silver earned
+= 獲得した銀
+
+Challenges completed
+= 達成したチャレンジ
+
+progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop upgrades, characters, and the characters, weapons, items and skins you have unlocked. Close the game first.
+= AppData\LocalLow\Ved\Megabonk\Saves\CloudDir の progression.json。銀、ショップの強化、キャラクター、解放したキャラクター・武器・アイテム・スキンを編集できます。先にゲームを終了してください。
+
+stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
+= AppData\LocalLow\Ved\Megabonk\Saves\CloudDir の stats.json。全プレイの合計です。解放と銀は progression.json にあります。先にゲームを終了してください。
+
+# src/games.rs
+
+Game screen: silver, gold, shop upgrades, every character's XP and runs, and unlocks for characters, weapons, tomes, items and skins, plus the totals in stats.json. Saves up to version 1.0.17
+= ゲーム画面：銀、ゴールド、ショップの強化、各キャラクターのXPとプレイ回数、キャラクター・武器・魔導書・アイテム・スキンの解放、stats.json の合計。バージョン1.0.17までのセーブに対応
+
 # src/game_ui/tunic.rs
 
 Effigies
@@ -32591,9 +32637,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 
 Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
 = JSON として開きます: パーティ、勧誘したスター、アイテム、ルーン、ストーリーのフラグ。すべての値が名前付きで表示されます。セーブの AES 暗号化は取り除かれ、保存時に同じソルトで元に戻されます
-
-Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
-= JSON として開きます: アンロック、進行状況、ステータス。すべての値が名前付きで表示されます。セーブの AES 暗号化は取り除かれ、保存時に元に戻されます
 
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = Unreal のセーブとして開きます: すべてのプロパティが名前付きで表示され、数値とテキストをその場で変更します

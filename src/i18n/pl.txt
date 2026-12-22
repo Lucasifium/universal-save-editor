@@ -747,6 +747,52 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# data/games/megabonk.toml
+
+Refresh
+= Odświeżenie
+
+Tome slots
+= Miejsca na księgi
+
+Boombox
+= Boombox
+
+Toggler
+= Przełącznik
+
+Shop upgrades
+= Ulepszenia ze sklepu
+
+Elites killed
+= Zabite elity
+
+Minibosses killed
+= Zabici minibossowie
+
+Final bosses killed
+= Zabici ostateczni bossowie
+
+Items picked up
+= Zebrane przedmioty
+
+Silver earned
+= Zdobyte srebro
+
+Challenges completed
+= Ukończone wyzwania
+
+progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop upgrades, characters, and the characters, weapons, items and skins you have unlocked. Close the game first.
+= progression.json z AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Srebro, ulepszenia ze sklepu, postacie oraz odblokowane postacie, bronie, przedmioty i skórki. Najpierw zamknij grę.
+
+stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
+= stats.json z AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Sumy ze wszystkich podejść. Odblokowania i srebro są w progression.json. Najpierw zamknij grę.
+
+# src/games.rs
+
+Game screen: silver, gold, shop upgrades, every character's XP and runs, and unlocks for characters, weapons, tomes, items and skins, plus the totals in stats.json. Saves up to version 1.0.17
+= Ekran gry: srebro, złoto, ulepszenia ze sklepu, PD i podejścia każdej postaci oraz odblokowania postaci, broni, ksiąg, przedmiotów i skórek, a także sumy ze stats.json. Zapisy do wersji 1.0.17
+
 # src/game_ui/tunic.rs
 
 Effigies
@@ -32593,9 +32639,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 
 Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
 = Otwiera się jako JSON: drużyna, zrekrutowane gwiazdy, przedmioty, runy i flagi fabuły, każda wartość według nazwy. Szyfrowanie AES zapisu jest zdejmowane i zakładane z powrotem przy zapisie z tą samą solą
-
-Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
-= Otwiera się jako JSON: odblokowania, progresja i statystyki, każda wartość według nazwy. Szyfrowanie AES zapisu jest zdejmowane i zakładane z powrotem przy zapisie
 
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = Otwiera się jako zapis Unreal: każda właściwość według nazwy, liczby i tekst zmieniane w miejscu

@@ -747,6 +747,52 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# data/games/megabonk.toml
+
+Refresh
+= Auffrischen
+
+Tome slots
+= Foliantenplätze
+
+Boombox
+= Gettoblaster
+
+Toggler
+= Umschalter
+
+Shop upgrades
+= Ladenverbesserungen
+
+Elites killed
+= Getötete Elitegegner
+
+Minibosses killed
+= Getötete Minibosse
+
+Final bosses killed
+= Getötete Endbosse
+
+Items picked up
+= Aufgehobene Gegenstände
+
+Silver earned
+= Verdientes Silber
+
+Challenges completed
+= Abgeschlossene Herausforderungen
+
+progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop upgrades, characters, and the characters, weapons, items and skins you have unlocked. Close the game first.
+= progression.json aus AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silber, Ladenverbesserungen, Charaktere sowie die freigeschalteten Charaktere, Waffen, Gegenstände und Skins. Schließe zuerst das Spiel.
+
+stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
+= stats.json aus AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Die Summen aller Durchläufe. Freischaltungen und Silber stehen in progression.json. Schließe zuerst das Spiel.
+
+# src/games.rs
+
+Game screen: silver, gold, shop upgrades, every character's XP and runs, and unlocks for characters, weapons, tomes, items and skins, plus the totals in stats.json. Saves up to version 1.0.17
+= Spielbildschirm: Silber, Gold, Ladenverbesserungen, EP und Durchläufe jedes Charakters, Freischaltungen für Charaktere, Waffen, Folianten, Gegenstände und Skins sowie die Summen in stats.json. Spielstände bis Version 1.0.17
+
 # src/game_ui/tunic.rs
 
 Effigies
@@ -32599,9 +32645,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 
 Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
 = Öffnet sich als JSON: Gruppe, rekrutierte Stars, Gegenstände, Runen und Story-Flags, jeder Wert nach Namen. Die AES-Verschlüsselung des Spielstands wird entfernt und beim Speichern mit demselben Salt wieder angebracht
-
-Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
-= Öffnet sich als JSON: Freischaltungen, Fortschritt und Werte, jeder Wert nach Namen. Die AES-Verschlüsselung des Spielstands wird entfernt und beim Speichern wieder angebracht
 
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = Öffnet sich als Unreal-Spielstand: jede Eigenschaft nach Namen, Zahlen und Text direkt geändert

@@ -747,6 +747,52 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# data/games/megabonk.toml
+
+Refresh
+= 새로고침
+
+Tome slots
+= 고서 칸
+
+Boombox
+= 붐박스
+
+Toggler
+= 토글러
+
+Shop upgrades
+= 상점 업그레이드
+
+Elites killed
+= 처치한 정예
+
+Minibosses killed
+= 처치한 미니 보스
+
+Final bosses killed
+= 처치한 최종 보스
+
+Items picked up
+= 주운 아이템
+
+Silver earned
+= 획득한 은화
+
+Challenges completed
+= 완료한 도전
+
+progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop upgrades, characters, and the characters, weapons, items and skins you have unlocked. Close the game first.
+= AppData\LocalLow\Ved\Megabonk\Saves\CloudDir의 progression.json. 은화, 상점 업그레이드, 캐릭터, 해금한 캐릭터·무기·아이템·스킨을 편집합니다. 먼저 게임을 종료하세요.
+
+stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
+= AppData\LocalLow\Ved\Megabonk\Saves\CloudDir의 stats.json. 모든 플레이의 합계입니다. 해금과 은화는 progression.json에 있습니다. 먼저 게임을 종료하세요.
+
+# src/games.rs
+
+Game screen: silver, gold, shop upgrades, every character's XP and runs, and unlocks for characters, weapons, tomes, items and skins, plus the totals in stats.json. Saves up to version 1.0.17
+= 게임 화면: 은화, 골드, 상점 업그레이드, 각 캐릭터의 XP와 플레이 횟수, 캐릭터·무기·고서·아이템·스킨 해금, stats.json의 합계. 버전 1.0.17까지의 세이브
+
 # src/game_ui/tunic.rs
 
 Effigies
@@ -32593,9 +32639,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 
 Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
 = JSON으로 열림: 파티, 영입한 스타, 아이템, 룬, 스토리 플래그와 이름이 있는 모든 값. 세이브의 AES 암호화는 제거했다가 저장할 때 같은 솔트로 다시 적용됩니다
-
-Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
-= JSON으로 열림: 해금, 진행도, 통계와 이름이 있는 모든 값. 세이브의 AES 암호화는 제거했다가 저장할 때 다시 적용됩니다
 
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = Unreal 세이브로 열림: 이름이 있는 모든 속성이 표시되며, 숫자와 텍스트는 제자리에서 변경됩니다
