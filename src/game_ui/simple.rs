@@ -1121,6 +1121,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                             choices.unwrap_or_else(|| cx.box_width(ui, paths.iter().map(String::as_str))).max(64.0)
                         })
                         .collect();
+                    // Days of the week and the like. A list of items is only partly in the catalog, so it
+                    // keeps the names the game uses rather than mixing two languages.
+                    let translated = !t.names.is_empty() && t.names.iter().all(|(_, n)| tr_any(n) != *n);
                     let mut longest = 0;
                     let shown: Vec<TableRow> = rows
                         .iter()
@@ -1131,11 +1134,11 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                             // A name from the table is shown whole: "S.T.A.R.S. Badge" is no class path.
                             let short = if t.names.iter().any(|(_, n)| *n == name) { name.clone() } else { short_item_name(&name) };
                             longest = longest.max(short.chars().count());
+                            let label = if name.is_empty() { format!("#{}", r + 1) } else if translated { tr_any(&short).to_string() } else { short };
                             // The search finds a row by the name it is shown with or by its id.
-                            if !q.is_empty() && !name.to_lowercase().contains(&q) && !raw.to_lowercase().contains(&q) {
+                            if !q.is_empty() && !label.to_lowercase().contains(&q) && !name.to_lowercase().contains(&q) && !raw.to_lowercase().contains(&q) {
                                 return None;
                             }
-                            let label = if name.is_empty() { format!("#{}", r + 1) } else { short };
                             Some(TableRow { key: key.clone(), label, name })
                         })
                         .collect();

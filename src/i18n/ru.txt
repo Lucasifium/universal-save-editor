@@ -54475,3 +54475,87 @@ No
 
 None trained.
 = Нет изученных навыков.
+
+Apples
+= Яблоки
+
+Oranges
+= Апельсины
+
+Pears
+= Груши
+
+Peaches
+= Персики
+
+Cherries
+= Вишни
+
+Northern
+= Северное
+
+Southern
+= Южное
+
+Windflowers
+= Анемоны
+
+Hyacinths
+= Гиацинты
+
+Tulips
+= Тюльпаны
+
+Roses
+= Розы
+
+Cosmos
+= Космеи
+
+Lilies
+= Лилии
+
+Mums
+= Хризантемы
+
+Pansies
+= Виолы
+
+Monday
+= Понедельник
+
+Tuesday
+= Вторник
+
+Wednesday
+= Среда
+
+Thursday
+= Четверг
+
+Friday
+= Пятница
+
+Saturday
+= Суббота
+
+Interest cap
+= Предел процентов
+
+Bus drivers
+= Водители автобусов
+
+Shirt number
+= Номер на форме
+
+Ship's captain
+= Капитан корабля
+
+Charm skill
+= Обаяние
+
+Movement Speed
+= Скорость передвижения
+
+Crafting Skill
+= Навык ремесла

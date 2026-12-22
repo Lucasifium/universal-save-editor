@@ -1,5 +1,5 @@
 name = "Expeditions: A MudRunner Game"
-tab = "Base"
+tab = "Money"
 accent = [200, 140, 60]
 markers = ["/CompleteSave/SslValue/persistentProfileData/money", "/CompleteSave/SslValue/gameStat/MONEY_EARNED_EXPEDITION"]
 subtitle = 'completesave.cfg (one file per slot) from Steam\userdata\<account>\2477340\remote. Money and statistics. Close the game first.'

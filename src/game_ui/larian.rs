@@ -355,7 +355,7 @@ fn bg3_carried(ui: &mut Ui, cx: &mut GameCtx, gold: Color32) {
     if !things.is_empty() {
         panel(ui, &trf("Stacked items ({0})", &[&things.len()]), |ui| {
             let q = super::screens2::filter_box(ui, &format!("bg3_items{t}"), tr("potion, arrow, scroll…"));
-            let shown: Vec<&String> = things.iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).collect();
+            let shown: Vec<&String> = things.iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q) || item_label(k).to_lowercase().contains(&q)).collect();
             let rows: Vec<(String, String)> = shown.iter().map(|k| (item_label(k), format!("{base}/Items/{}", esc(k)))).collect();
             egui::ScrollArea::vertical().show_list(ui, ("bg3_inv", t), 360.0, |ui| {
                 item_rows(ui, cx, ("bg3_inv_rows", t), &rows, 60.0, 84.0);

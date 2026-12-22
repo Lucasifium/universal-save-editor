@@ -54619,3 +54619,87 @@ No
 
 None trained.
 = 習得したスキルはありません。
+
+Apples
+= リンゴ
+
+Oranges
+= オレンジ
+
+Pears
+= ナシ
+
+Peaches
+= モモ
+
+Cherries
+= サクランボ
+
+Northern
+= 北半球
+
+Southern
+= 南半球
+
+Windflowers
+= アネモネ
+
+Hyacinths
+= ヒヤシンス
+
+Tulips
+= チューリップ
+
+Roses
+= バラ
+
+Cosmos
+= コスモス
+
+Lilies
+= ユリ
+
+Mums
+= キク
+
+Pansies
+= パンジー
+
+Monday
+= 月曜日
+
+Tuesday
+= 火曜日
+
+Wednesday
+= 水曜日
+
+Thursday
+= 木曜日
+
+Friday
+= 金曜日
+
+Saturday
+= 土曜日
+
+Interest cap
+= 利子の上限
+
+Bus drivers
+= バス運転手
+
+Shirt number
+= 背番号
+
+Ship's captain
+= 船長
+
+Charm skill
+= 魅力
+
+Movement Speed
+= 移動速度
+
+Crafting Skill
+= クラフトスキル

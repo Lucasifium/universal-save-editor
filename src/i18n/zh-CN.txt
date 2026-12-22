@@ -54469,3 +54469,87 @@ No
 
 None trained.
 = 没有已训练的技能。
+
+Apples
+= 苹果
+
+Oranges
+= 橙子
+
+Pears
+= 梨
+
+Peaches
+= 桃子
+
+Cherries
+= 樱桃
+
+Northern
+= 北半球
+
+Southern
+= 南半球
+
+Windflowers
+= 银莲花
+
+Hyacinths
+= 风信子
+
+Tulips
+= 郁金香
+
+Roses
+= 玫瑰
+
+Cosmos
+= 秋英
+
+Lilies
+= 百合
+
+Mums
+= 菊花
+
+Pansies
+= 三色堇
+
+Monday
+= 星期一
+
+Tuesday
+= 星期二
+
+Wednesday
+= 星期三
+
+Thursday
+= 星期四
+
+Friday
+= 星期五
+
+Saturday
+= 星期六
+
+Interest cap
+= 利息上限
+
+Bus drivers
+= 公交司机
+
+Shirt number
+= 球衣号码
+
+Ship's captain
+= 船长
+
+Charm skill
+= 魅力
+
+Movement Speed
+= 移动速度
+
+Crafting Skill
+= 制作技能

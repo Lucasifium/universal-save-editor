@@ -1961,14 +1961,15 @@ pub fn row_columns(ui: &mut Ui, min_w: f32, n: usize, mut add: impl FnMut(&mut U
 }
 
 pub fn fmt_num(n: f64) -> String {
+    let loc = crate::number_input::locale();
     if n.fract().abs() > 1e-9 {
-        return format!("{n:.1}");
+        return format!("{n:.1}").replace('.', &loc.decimal.to_string());
     }
     let s = (n.abs() as u64).to_string();
     let mut out = String::new();
     for (i, c) in s.chars().enumerate() {
         if i > 0 && (s.len() - i) % 3 == 0 {
-            out.push(',');
+            out.push(loc.group);
         }
         out.push(c);
     }

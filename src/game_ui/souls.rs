@@ -142,14 +142,17 @@ fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
         egui::ScrollArea::vertical().show_list(ui, ("souls_progress", l.key), 320.0, |ui| {
-            for (k, v) in &m {
-                let p = format!("{base}/{}", pointer_escape(k));
-                let mut b = v.as_bool().unwrap_or(false);
-                let text = if cx.modified(&p) { RichText::new(k).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(k) };
-                if crate::widgets::checkbox(ui, &mut b, text).changed() {
-                    cx.set(&p, Value::Bool(b));
+            let rows: Vec<(&String, &Value)> = m.iter().collect();
+            super::row_columns(ui, 300.0, rows.len(), |ui, range, _| {
+                for (k, v) in &rows[range] {
+                    let p = format!("{base}/{}", pointer_escape(k));
+                    let mut b = v.as_bool().unwrap_or(false);
+                    let text = if cx.modified(&p) { RichText::new(k.as_str()).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(k.as_str()) };
+                    if crate::widgets::checkbox(ui, &mut b, text).changed() {
+                        cx.set(&p, Value::Bool(b));
+                    }
                 }
-            }
+            });
         });
         ui.weak(l.note);
     });

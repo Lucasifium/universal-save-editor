@@ -1,5 +1,5 @@
 name = "Factorio"
-tab = "Save"
+tab = "Saved game"
 accent = [200, 130, 50]
 kind = "Factorio save"
 markers = ["/Save/Game version", "/Save/Base mod"]
@@ -9,7 +9,7 @@ tiles = [
 ]
 
 [[sections]]
-title = "Save"
+title = "Saved game"
 rows = [
     ["Game version", "/Save/Game version"],
     ["Loaded from", "/Save/Loaded from"],

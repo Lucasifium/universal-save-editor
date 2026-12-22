@@ -1670,7 +1670,7 @@ pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
     let names: Vec<String> = slots
         .iter()
         .map(|s| match cx.text(&format!("{}/Location", join("", s))) {
-            Some(l) if !l.is_empty() => format!("{s} \u{2014} {l}"),
+            Some(l) if !l.is_empty() => format!("{s}: {l}"),
             _ => s.clone(),
         })
         .collect();
