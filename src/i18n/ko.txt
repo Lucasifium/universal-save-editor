@@ -54859,3 +54859,9 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = 게임 화면: 체력, 강화 포인트, 장전된 탄약, 소지하거나 보관함에 둔 아이템의 개수
+
+Trash Grabber
+= 쓰레기 집게
+
+Watering Can
+= 물뿌리개

@@ -54856,3 +54856,9 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = Spielansicht: Gesundheit, Verbesserungspunkte, geladene Munition und die Anzahl jedes Gegenstands, den du trägst oder in der Lagerkiste hast
+
+Trash Grabber
+= Müllgreifer
+
+Watering Can
+= Gießkanne
