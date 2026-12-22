@@ -38,8 +38,11 @@
 - Dragon Quest XI S: new screen for gold, mini medals, casino tokens, party stats and every item and piece of equipment by name. You can add ones you don't have yet, and Max crafting materials fills up everything used in forging.
 - NieR:Automata: add any recovery item, material or weapon, and add plug-in chips or change their level and storage cost.
 - NieR Replicant: add or upgrade any weapon, and change your seeds, crops, bait and fish.
+- Ys VIII: Lacrimosa of DANA: new screen for the whole party's levels, stats and equipment, and every item by name. You can add ones you don't have yet, and Max crafting materials fills up everything used in forging.
 - Xenoblade Chronicles 2: new screen for gold, bonus experience, SP, ideas, weapon points, collectibles, accessories and most other items, with a Max crafting materials button.
 - Xenoblade Chronicles 3: items and characters show by name. Add collectibles and accessories, set Nopon Coins, gem levels and class ranks, and unlock classes for the whole party.
+- Kingdom Hearts Birth by Sleep Final Mix (PC): new screen for munny, level, commands, items and abilities.
+- Kingdom Hearts II: change the drive gauge, summon level and max HP.
 - Kingdom Hearts III: add Keyblades, staves, shields, armor, accessories and cooking ingredients, teach Sora abilities, and change the difficulty.
 - Persona 5 Royal: add Personas to Joker's empty slots and register any Persona in the compendium. Skill, weapon, gun and accessory names now match the game.
 - Persona 4 Golden: edit the party's levels, stats and skills, Social Link ranks and the compendium, and add new Personas. Setting a level sets its experience too.
@@ -68,6 +71,7 @@
 - Dead Cells: a new screen for runes, Boss Stem Cells, blueprints by name, the Legendary Forge and Boss Rush. It opens saves from 2018 up to the current version.
 - Brotato: a new screen to unlock characters, items, weapons and Danger levels, and to change the run in progress.
 - Vampire Survivors: characters, stages, weapons, Arcanas and relics can be unlocked by name, and golden eggs set for each character.
+- Darkest Dungeon: add and remove quirks, diseases and trinkets by name, lock quirks in, rename heroes and set their level. One click clears everyone's stress or cures every disease.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.
 - Skyrim: raise the perks of all 18 skill trees, without perk points.
 - XCOM 2: move a soldier's weapon or armour to another tier.
