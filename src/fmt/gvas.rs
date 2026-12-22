@@ -1291,10 +1291,13 @@ impl Backend for GvasBackend {
         let l = &self.leaves[leaf];
         match l.kind {
             Kind::F32 => crate::tree::round_f32(v),
-            // The value as it will be written, or as the file has it when it's the same one.
+            // As it will be written, and so read again. The save's own number stays as it is.
             Kind::JsonNumber(true) => {
-                let had = serde_json::from_slice(&self.raw[l.start..l.end]).ok().filter(|h: &Value| h.as_f64() == v.as_f64());
-                had.or_else(|| serde_json::from_slice(&encode(l.kind, &v).ok()?).ok()).unwrap_or(v)
+                let number = |b: &[u8]| serde_json::from_slice::<Value>(b).ok();
+                if number(&self.raw[l.start..l.end]).as_ref() == Some(&v) {
+                    return v;
+                }
+                encode(l.kind, &v).ok().and_then(|b| number(&b)).unwrap_or(v)
             }
             _ => v,
         }
@@ -2271,11 +2274,20 @@ pub(crate) mod tests {
         let text = String::from_utf8_lossy(&again.to_bytes().unwrap()).into_owned();
         assert!(text.contains("\"Day\":1000,\"Time\":7.2515,\"Rain\":false"));
         let mut doc = again;
-        // Decimals are kept with the four places the game writes, and shown that way.
-        doc.set("/World/0/Time", Value::from(0.123_45)).unwrap();
+        // Shown as it is written, so the new file reads back the same.
+        doc.set("/World/0/Time", Value::from(255)).unwrap();
+        assert_eq!(doc.view["World"][0]["Time"].to_string(), "255.0000");
         assert_eq!(parse_bare(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
-        doc.set("/World/0/Time", Value::from(7.2515)).unwrap();
-        assert_eq!(doc.view, edited(parse_bare, &raw, &edits).view);
+        // Undo brings back a number written another way.
+        let at = raw.windows(7).position(|w| w == b"10.2499").unwrap();
+        let mut raw = raw;
+        raw[at..at + 7].copy_from_slice(b"1.23456");
+        let mut doc = parse_bare(&raw).unwrap();
+        let was = doc.view["World"][0]["Time"].clone();
+        for v in [Value::from(3), was] {
+            doc.set("/World/0/Time", v).unwrap();
+        }
+        assert_eq!(doc.to_bytes().unwrap(), raw);
         assert!(doc.set("/World/0/Day", Value::from(1.5)).is_err());
         assert!(doc.set("/World/0/Rain", Value::from(1)).is_err());
     }

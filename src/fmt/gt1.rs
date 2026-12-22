@@ -64,7 +64,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     garage(&mut b, d);
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. The licence tests and race results show the medal or place you got; the save's checksum is written again. The garage lists your cars; their colour and dirtiness can be changed. Tuning parts are not edited yet.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. The licence tests and race results show the medal or place you got. The garage lists your cars; their colour and dirtiness can be changed. Tuning parts are not edited yet.")))
 }
 
 const CARS: &str = include_str!("data/gt1_cars.tsv");

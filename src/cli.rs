@@ -491,6 +491,9 @@ fn go(cmd: &str, args: &[String]) -> Result<(), String> {
                 };
                 match &mut d.content {
                     Content::Tree(t) => {
+                        if !t.editable.contains_key(ptr) {
+                            return Err(format!("{ptr}: can't be edited"));
+                        }
                         t.set(ptr, v.clone()).map_err(|e| format!("{ptr}: {e}"))?.ok_or_else(|| format!("{ptr}: can't be edited"))?;
                     }
                     Content::Json { value, .. } => *value.pointer_mut(ptr).unwrap() = v.clone(),

@@ -96,6 +96,8 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     }
     let game = tag(b"<game ").ok_or_else(bad)?;
     let mut game_v = Map::new();
+    // The game screen tells an X4 save from an X Rebirth one by this.
+    game_v.insert("@id".into(), Value::from("X4"));
     game_v.insert("@build".into(), Value::from(text_at(attr(b, game, "build").ok_or_else(bad)?)));
     if let Some(a) = attr(b, game, "version") {
         game_v.insert("@version".into(), Value::from(text_at(a)));
@@ -138,6 +140,7 @@ mod tests {
     fn credits_are_read_and_written_in_place() {
         assert!(looks(SAVE));
         let mut doc = parse(SAVE).unwrap();
+        assert_eq!(crate::game_ui::detect("XML", &doc.view), Some(crate::game_ui::Game::X4));
         assert_eq!(doc.to_bytes().unwrap(), SAVE.as_bytes());
         assert_eq!(doc.view.pointer("/savegame/universe/factions/faction/account/@amount").unwrap(), 1000);
         assert_eq!(doc.view.pointer("/savegame/info/player/@name").unwrap(), "Pilot");

@@ -46,7 +46,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Officers", name, stat], at + 4 * k, Kind::U32, 0, 999);
         }
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. The additive checksum is written again. Only unlocked officers are listed; the stat limits are estimates, not the game's own.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. Only unlocked officers are listed; the stat limits are estimates, not the game's own.")))
 }
 
 #[cfg(test)]

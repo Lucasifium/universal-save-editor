@@ -282,7 +282,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 b.pick(&["Officers", &name, &format!("{m} compatibility")], 0x7fdb + at + k, Kind::U8, &stars);
             }
         }
-        return Ok(b.finish(KIND_DW8, Checksum::None).with_note(crate::i18n::tr("Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.")));
+        return Ok(b.finish(KIND_DW8, Checksum::None).with_note(crate::i18n::tr("Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars.")));
     }
     if d.len() == PW3_SIZE - 4 {
         b.info(&["Beli (read only)"], Value::from(u32_at(d, 0xc5d4)));
@@ -295,7 +295,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Characters", &name, "Special bars"], 0x65a + at, Kind::U8, 1, 4);
             b.ranged(&["Characters", &name, "Skill slots"], 0x65c + at, Kind::U8, 1, 6);
         }
-        return Ok(b.finish(KIND_PW3, Checksum::None).with_note(crate::i18n::tr("Each character's health, attack, defence, special bars and skill slots (a level-up may reset the stats). The checksum is updated when you save.")));
+        return Ok(b.finish(KIND_PW3, Checksum::None).with_note(crate::i18n::tr("Each character's health, attack, defence, special bars and skill slots (a level-up may reset the stats).")));
     }
     if d.len() == PW4_SIZE - 4 {
         b.ranged(&["Beli"], PW4_PROFILE.0 + 0x80 + 4, Kind::U32, 0, 999_999_999);

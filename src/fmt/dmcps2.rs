@@ -56,7 +56,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (n, at) in [("Dull", 0x4d8), ("Cool", 0x4dc), ("Bravo", 0x4e0), ("Absolute", 0x4e4), ("Stylish", 0x4e8)] {
         b.ranged(&["Combo rankings", n], at, Kind::U32, 0, 99_999);
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. Each file of the save folder is one slot (Tools › Open another file in this archive lists them). The slot's checksum is written again on save.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. Each file of the save folder is one slot (Tools › Open another file in this archive lists them).")))
 }
 
 fn fix(d: &mut Vec<u8>) {
