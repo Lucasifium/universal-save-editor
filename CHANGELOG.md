@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Farming Simulator: repair, wash and renew every machine, buy land, and change animals and storage. Works on the other files of the savegame folder.
 - Euro Truck Simulator 2 and American Truck Simulator: buy, enlarge and sell garages, and mark cities as visited.
 - Euro Truck Simulator 2 and American Truck Simulator: packed saves are now written as plain text, so there is no signature for the game to turn down.
 - Starbound: add any item to your bags by name, learn techs and recipes, and pick which techs to use.

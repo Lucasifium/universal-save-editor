@@ -889,6 +889,101 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2} puandan {1} kullanıldı
 
+# src/game_ui/farming.rs
+
+Farming Simulator
+= Farming Simulator
+
+Number
+= Sayı
+
+Price
+= Fiyat
+
+farmland.xml from a savegame folder: which land your farm owns. Money is in farms.xml. Close the game first.
+= Kayıt klasöründeki farmland.xml: çiftliğinizin sahip olduğu araziler. Para farms.xml içindedir. Önce oyunu kapatın.
+
+placeables.xml from a savegame folder: animals, and what is stored in your buildings. Money is in farms.xml. Close the game first.
+= Kayıt klasöründeki placeables.xml: hayvanlar ve binalarınızda depolananlar. Para farms.xml içindedir. Önce oyunu kapatın.
+
+items.xml from a savegame folder: what is stored in your buildings, bales and pallets. Money is in farms.xml. Close the game first.
+= Kayıt klasöründeki items.xml: binalarınızda depolananlar, balyalar ve paletler. Para farms.xml içindedir. Önce oyunu kapatın.
+
+vehicles.xml from a savegame folder: wear, dirt, age and fuel of your machines. Money is in farms.xml. Close the game first.
+= Kayıt klasöründeki vehicles.xml: makinelerinizin aşınması, kiri, yaşı ve yakıtı. Para farms.xml içindedir. Önce oyunu kapatın.
+
+Land ({0})
+= Arazi ({0})
+
+Buildings ({0})
+= Binalar ({0})
+
+Your farm has no machines yet.
+= Çiftliğinizde henüz makine yok.
+
+Repair and repaint all
+= Hepsini onar ve boya
+
+Takes the damage and paint wear off every machine you own.
+= Sahip olduğunuz tüm makinelerin hasarını ve boya aşınmasını giderir.
+
+Wash all
+= Hepsini yıka
+
+Cleans every machine you own.
+= Sahip olduğunuz tüm makineleri temizler.
+
+Make all as good as new
+= Hepsini yeni gibi yap
+
+Sets the age and hours of every machine to 0, so it sells for more and needs less upkeep.
+= Her makinenin yaşını ve çalışma saatini 0 yapar; böylece daha pahalıya satılır ve bakımı ucuzlar.
+
+Machine
+= Makine
+
+{0}: fuel
+= {0}: yakıt
+
+Tanks and loads
+= Depolar ve yükler
+
+In litres. Keep to what the tank or trailer can hold.
+= Litre olarak. Deponun veya römorkun alabileceğini aşmayın.
+
+In litres. Keep to what the building can hold.
+= Litre olarak. Binanın alabileceğini aşmayın.
+
+Own all land
+= Tüm araziye sahip ol
+
+Gives your farm every piece of land nobody owns yet, for free.
+= Henüz sahibi olmayan tüm arazileri ücretsiz olarak çiftliğinize verir.
+
+Ticked land belongs to your farm. In a multiplayer game that is the first farm; land of the other farms is greyed out.
+= İşaretli araziler çiftliğinize aittir. Çok oyunculu oyunda bu ilk çiftliktir; diğer çiftliklerin arazileri gri görünür.
+
+Land {0}
+= Arazi {0}
+
+Nothing is stored in your buildings yet.
+= Binalarınızda henüz bir şey depolanmıyor.
+
+Heal all animals
+= Tüm hayvanları iyileştir
+
+Sets every animal's health to 100.
+= Tüm hayvanların sağlığını 100 yapar.
+
+Reproduction
+= Üreme
+
+Animal
+= Hayvan
+
+Animals of the same kind and age share a row. Health and reproduction go from 0 to 100, and age is in months.
+= Aynı tür ve yaştaki hayvanlar bir satırı paylaşır. Sağlık ve üreme 0 ile 100 arasındadır, yaş ay cinsindendir.
+
 # src/game_ui/trucks.rs
 
 {0} of {1} visited. Cities the save already lists as visited are greyed out and stay visited, so there is nothing to untick there.
@@ -3922,6 +4017,18 @@ Pick an item
 = Bir eşya seç
 
 # src/games.rs
+
+Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml, and your machines from vehicles.xml
+= Oyun ekranı: careerSavegame.xml içinden para, kredi, zorluk ve çiftlik toplamları, vehicles.xml içinden makineleriniz
+
+Game screen: money, loan, difficulty and game rules from careerSavegame.xml, and your machines from vehicles.xml
+= Oyun ekranı: careerSavegame.xml içinden para, kredi, zorluk ve oyun kuralları, vehicles.xml içinden makineleriniz
+
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, storage from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= Oyun ekranı: farms.xml içinden para ve kredi, vehicles.xml içinden makineleriniz, farmland.xml içinden araziler, items.xml içinden depo, careerSavegame.xml içinden zorluk, oyun kuralları ve oynama süresi
+
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, and difficulty, game rules and play time from careerSavegame.xml
+= Oyun ekranı: farms.xml içinden para ve kredi, vehicles.xml içinden makineleriniz, farmland.xml içinden araziler, placeables.xml içinden hayvanlar ve depo, careerSavegame.xml içinden zorluk, oyun kuralları ve oynama süresi
 
 Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
 = Oyun ekranı: her çantada adıyla eşyalar, pikseller ve diğer para birimleri, teknikler, tarifler, gemi, sağlık ve yiyecek
@@ -32604,12 +32711,6 @@ Game screen: money, level, prestige and experience, how many of each item you ow
 Game screen: money, loan limit, experience, skills and ADR classes, each vehicle's fuel, odometer and wear, with buttons to max skills, fill every tank and repair everything. Packed (ScsC) saves are unpacked and packed again with their checksum.
 = Oyun ekranı: para, kredi sınırı, deneyim, yetenekler ve ADR sınıfları, her aracın yakıtı, kilometre sayacı ve aşınması; yetenekleri azamiye çıkarmak, her depoyu doldurmak ve her şeyi onarmak için düğmelerle. Paketlenmiş (ScsC) kayıtlar açılır ve sağlama toplamıyla yeniden paketlenir.
 
-Game screen: money, loan, difficulty and game rules from careerSavegame.xml (plain XML, every value by name in the Tree)
-= Oyun ekranı: para, kredi, zorluk ve careerSavegame.xml içindeki oyun kuralları (düz XML, her değer Ağaç'ta adıyla)
-
-Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml (plain XML, every value by name in the Tree)
-= Oyun ekranı: para, kredi, zorluk ve careerSavegame.xml içindeki çiftliğin toplamları (düz XML, her değer Ağaç'ta adıyla)
-
 Game screen: money, prestige and the truck's fuel
 = Oyun ekranı: para, prestij ve kamyonun yakıtı
 
@@ -32775,12 +32876,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not
 = Oyun ekranı: her şeyin kilidi açık anahtarı, VS ve ses seçenekleri, her kupanın Grand Prix ilerlemesi, her sınıfta otuz makinenin tümüyle kazanılan kupalar, yirmi dört pistin tamamının Time Attack süreleri (beş sıra ve en iyi tur) ve Death Race süresi. Her bloğun toplamı kaydederken yeniden oluşturulur; emülatörün .sra ve .srm kayıtları kelimeleri değiştirilmiş ya da değiştirilmemiş olarak açılır
-
-Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree)
-= Oyun ekranı: farms.xml içindeki çiftliğin parası ve kredisi ile careerSavegame.xml içindeki zorluk, oyun kuralları ve oynama süresi (düz XML, her değer Ağaç'ta adıyla)
-
-Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml; vehicles, fields, placeables and the environment in the Tree. Each savegame is a folder of XML files
-= Oyun ekranı: farms.xml içindeki çiftliğin parası ve kredisi ile careerSavegame.xml içindeki zorluk, oyun kuralları ve oynama süresi; araçlar, tarlalar, yerleştirilebilir nesneler ve çevre Ağaç'ta. Her kayıt, XML dosyalarından oluşan bir klasördür
 
 Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet
 = Oyun ekranı: bir kayıt yuvası klasöründeki (GAME_1 ile GAME_10 arası) LIGLOB.DAT dosyasından para; diğer .DAT dosyaları henüz düzenlenmiyor

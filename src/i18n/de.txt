@@ -889,6 +889,101 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {1} von {2} Punkten vergeben
 
+# src/game_ui/farming.rs
+
+Farming Simulator
+= Farming Simulator
+
+Number
+= Anzahl
+
+Price
+= Preis
+
+farmland.xml from a savegame folder: which land your farm owns. Money is in farms.xml. Close the game first.
+= farmland.xml aus einem Spielstandordner: welches Land Ihrem Hof gehört. Das Geld steht in farms.xml. Schließen Sie zuerst das Spiel.
+
+placeables.xml from a savegame folder: animals, and what is stored in your buildings. Money is in farms.xml. Close the game first.
+= placeables.xml aus einem Spielstandordner: Tiere und was in Ihren Gebäuden lagert. Das Geld steht in farms.xml. Schließen Sie zuerst das Spiel.
+
+items.xml from a savegame folder: what is stored in your buildings, bales and pallets. Money is in farms.xml. Close the game first.
+= items.xml aus einem Spielstandordner: was in Ihren Gebäuden lagert, Ballen und Paletten. Das Geld steht in farms.xml. Schließen Sie zuerst das Spiel.
+
+vehicles.xml from a savegame folder: wear, dirt, age and fuel of your machines. Money is in farms.xml. Close the game first.
+= vehicles.xml aus einem Spielstandordner: Verschleiß, Schmutz, Alter und Kraftstoff Ihrer Maschinen. Das Geld steht in farms.xml. Schließen Sie zuerst das Spiel.
+
+Land ({0})
+= Land ({0})
+
+Buildings ({0})
+= Gebäude ({0})
+
+Your farm has no machines yet.
+= Ihr Hof hat noch keine Maschinen.
+
+Repair and repaint all
+= Alles reparieren und lackieren
+
+Takes the damage and paint wear off every machine you own.
+= Entfernt Schäden und Lackverschleiß an allen Ihren Maschinen.
+
+Wash all
+= Alles waschen
+
+Cleans every machine you own.
+= Reinigt alle Ihre Maschinen.
+
+Make all as good as new
+= Alles wie neu machen
+
+Sets the age and hours of every machine to 0, so it sells for more and needs less upkeep.
+= Setzt Alter und Betriebsstunden aller Maschinen auf 0, damit sie mehr einbringen und weniger Unterhalt kosten.
+
+Machine
+= Maschine
+
+{0}: fuel
+= {0}: Kraftstoff
+
+Tanks and loads
+= Tanks und Ladungen
+
+In litres. Keep to what the tank or trailer can hold.
+= In Litern. Bleiben Sie bei dem, was der Tank oder Anhänger fasst.
+
+In litres. Keep to what the building can hold.
+= In Litern. Bleiben Sie bei dem, was das Gebäude fasst.
+
+Own all land
+= Alles Land besitzen
+
+Gives your farm every piece of land nobody owns yet, for free.
+= Gibt Ihrem Hof kostenlos alles Land, das noch niemandem gehört.
+
+Ticked land belongs to your farm. In a multiplayer game that is the first farm; land of the other farms is greyed out.
+= Angehaktes Land gehört Ihrem Hof. Im Mehrspieler ist das der erste Hof, Land der anderen Höfe ist ausgegraut.
+
+Land {0}
+= Land {0}
+
+Nothing is stored in your buildings yet.
+= In Ihren Gebäuden lagert noch nichts.
+
+Heal all animals
+= Alle Tiere heilen
+
+Sets every animal's health to 100.
+= Setzt die Gesundheit aller Tiere auf 100.
+
+Reproduction
+= Fortpflanzung
+
+Animal
+= Tier
+
+Animals of the same kind and age share a row. Health and reproduction go from 0 to 100, and age is in months.
+= Tiere gleicher Art und gleichen Alters teilen sich eine Zeile. Gesundheit und Fortpflanzung reichen von 0 bis 100, das Alter ist in Monaten.
+
 # src/game_ui/trucks.rs
 
 {0} of {1} visited. Cities the save already lists as visited are greyed out and stay visited, so there is nothing to untick there.
@@ -3922,6 +4017,18 @@ Pick an item
 = Gegenstand wählen
 
 # src/games.rs
+
+Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml, and your machines from vehicles.xml
+= Spielansicht: Geld, Kredit, Schwierigkeitsgrad und die Gesamtwerte des Hofs aus careerSavegame.xml sowie Ihre Maschinen aus vehicles.xml
+
+Game screen: money, loan, difficulty and game rules from careerSavegame.xml, and your machines from vehicles.xml
+= Spielansicht: Geld, Kredit, Schwierigkeitsgrad und Spielregeln aus careerSavegame.xml sowie Ihre Maschinen aus vehicles.xml
+
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, storage from items.xml, and difficulty, game rules and play time from careerSavegame.xml
+= Spielansicht: Geld und Kredit aus farms.xml, Ihre Maschinen aus vehicles.xml, Land aus farmland.xml, Lagerbestände aus items.xml sowie Schwierigkeitsgrad, Spielregeln und Spielzeit aus careerSavegame.xml
+
+Game screen: money and loan from farms.xml, your machines from vehicles.xml, land from farmland.xml, animals and storage from placeables.xml, and difficulty, game rules and play time from careerSavegame.xml
+= Spielansicht: Geld und Kredit aus farms.xml, Ihre Maschinen aus vehicles.xml, Land aus farmland.xml, Tiere und Lagerbestände aus placeables.xml sowie Schwierigkeitsgrad, Spielregeln und Spielzeit aus careerSavegame.xml
 
 Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
 = Spielbildschirm: Gegenstände mit Namen in jeder Tasche, Pixel und andere Währungen, Techs, Rezepte, das Schiff, Gesundheit und Nahrung
@@ -32610,12 +32717,6 @@ Game screen: money, level, prestige and experience, how many of each item you ow
 Game screen: money, loan limit, experience, skills and ADR classes, each vehicle's fuel, odometer and wear, with buttons to max skills, fill every tank and repair everything. Packed (ScsC) saves are unpacked and packed again with their checksum.
 = Spielansicht: Geld, Kreditlimit, Erfahrung, Fertigkeiten und ADR-Klassen, Kraftstoff, Kilometerstand und Verschleiß jedes Fahrzeugs, mit Schaltflächen, um Fertigkeiten zu maximieren, alle Tanks zu füllen und alles zu reparieren. Gepackte (ScsC-)Spielstände werden entpackt und mit ihrer Prüfsumme wieder gepackt.
 
-Game screen: money, loan, difficulty and game rules from careerSavegame.xml (plain XML, every value by name in the Tree)
-= Spielansicht: Geld, Kredit, Schwierigkeitsgrad und Spielregeln aus careerSavegame.xml (reines XML, jeder Wert nach Namen im Baum)
-
-Game screen: money, loan, difficulty and the farm's totals from careerSavegame.xml (plain XML, every value by name in the Tree)
-= Spielansicht: Geld, Kredit, Schwierigkeitsgrad und die Hofsummen aus careerSavegame.xml (reines XML, jeder Wert nach Namen im Baum)
-
 Game screen: money, prestige and the truck's fuel
 = Spielansicht: Geld, Prestige und der Kraftstoff des Trucks
 
@@ -32781,12 +32882,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not
 = Spielansicht: der Alles-freigeschaltet-Schalter, die VS- und Sound-Optionen, der Grand-Prix-Fortschritt jedes Pokals, die mit allen dreißig Maschinen in jeder Klasse gewonnenen Pokale, die Time-Attack-Zeiten (fünf Plätze und die beste Runde) aller vierundzwanzig Strecken und die Death-Race-Zeit. Die Summe jedes Blocks wird beim Speichern neu berechnet; die .sra- und .srm-Spielstände des Emulators öffnen sich mit oder ohne vertauschte Wörter
-
-Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree)
-= Spielansicht: Geld und Kredit des Hofs aus farms.xml sowie Schwierigkeitsgrad, Spielregeln und Spielzeit aus careerSavegame.xml (reines XML, jeder Wert nach Namen im Baum)
-
-Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml; vehicles, fields, placeables and the environment in the Tree. Each savegame is a folder of XML files
-= Spielansicht: Geld und Kredit des Hofs aus farms.xml sowie Schwierigkeitsgrad, Spielregeln und Spielzeit aus careerSavegame.xml; Fahrzeuge, Felder, platzierbare Objekte und die Umgebung im Baum. Jeder Spielstand ist ein Ordner mit XML-Dateien
 
 Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet
 = Spielansicht: die Finanzen aus LIGLOB.DAT in einem Spielstand-Ordner (GAME_1 bis GAME_10); die übrigen .DAT-Dateien werden noch nicht bearbeitet

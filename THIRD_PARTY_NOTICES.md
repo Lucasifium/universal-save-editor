@@ -131,6 +131,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [balatro-workshop (Balatro card, enhancement and edition values; facts only)](https://github.com/nostrus-dominion/balatro-workshop) | nostrus-dominion | MPL-2.0; facts only, no code copied, credited |
 | [TS SE Tool (garage states and sizes of Euro Truck Simulator 2 and American Truck Simulator; facts only)](https://github.com/LIPtoH/TS-SE-Tool) | LIPtoH | Apache-2.0 |
 | [truck-save-editor docs (plain-text truck simulator saves; facts only)](https://github.com/leonlarsson/truck-save-editor) | leonlarsson | MIT |
+| [fs-25-save-editor (meaning of fields in Farming Simulator 25's XML files; facts only)](https://github.com/raphael-gauthier/fs-25-save-editor) | Raphael Gauthier | MIT |
 | [ets-vibes game.sii notes (unit and property names of Euro Truck Simulator 2 saves; facts only)](https://github.com/CarlosEduJs/ets-vibes) | CarlosEduJs | facts only (file layouts and names), credited |
 | [total-war-save-parser (Total War ESF save layout: records, blocks, value types and the compressed campaign block; layout read, new implementation)](https://github.com/IMRZ/total-war-save-parser), after the PackFileManager EsfLib | IMRZ and MrSoul42 | MIT |
 | [tpp-mod (Metal Gear Solid V staff, resource and variable bit layouts, and skill and section names; ported)](https://github.com/alicealys/tpp-mod) | alicealys and contributors | GPL-3.0 |
