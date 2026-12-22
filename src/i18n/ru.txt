@@ -3682,6 +3682,20 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: использовано {1} из {2} очков
 
+# src/game_ui/sims.rs
+
+Teaches this household's teens and grown-ups every listed skill they don't have, at its highest level. The packs a skill belongs to must be installed.
+= Обучает подростков и взрослых этой семьи всем навыкам из списка, которых у них нет, на максимальном уровне. Дополнения, к которым относятся навыки, должны быть установлены.
+
+Every listed skill is already learned.
+= Все навыки из списка уже изучены.
+
+Teach a skill:
+= Обучить навыку:
+
+Teach only skills from packs you have.
+= Обучайте только навыкам из дополнений, которые у вас есть.
+
 # src/game_ui/farming.rs
 
 Farming Simulator
@@ -50725,6 +50739,78 @@ Game screen: each player character's experience, vitality, attributes, abilities
 Close the emulator first.
 = Сначала закройте эмулятор.
 
+1.xml from AppData\\Roaming\\10tons\\Crimsonland\\profiles. Kills, shots, high scores and how often you played each mode. Quests and weapons are in the Tree. Close the game first.
+= 1.xml из AppData\\Roaming\\10tons\\Crimsonland\\profiles. Убийства, выстрелы, рекорды и число игр в каждом режиме. Задания и оружие находятся в Дереве. Сначала закройте игру.
+
+Quest high score
+= Рекорд в заданиях
+
+Nests destroyed
+= Уничтожено гнёзд
+
+Shots hit
+= Попадания
+
+Hits taken
+= Получено попаданий
+
+Blitz high score
+= Рекорд в режиме Blitz
+
+Quests played
+= Сыграно заданий
+
+Blitz games played
+= Сыграно партий Blitz
+
+Data.cin from AppData\\Local\\Forager\\saveData<n>. Coins, the bank, health, energy, skill points and the items you carry. Close the game first.
+= Data.cin из AppData\\Local\\Forager\\saveData<n>. Монеты, банк, здоровье, энергия, очки навыков и предметы, которые вы носите. Сначала закройте игру.
+
+Feats done
+= Выполнено подвигов
+
+A .savegame from Saved Games\\Pillars of Eternity II (a zip; its crosssceneobjects.lvl is edited and the rest is kept). Money, and the experience and attributes of everyone in your party. Levels go up in the game once the experience is there. Close the game first.
+= Файл .savegame из Saved Games\\Pillars of Eternity II (zip-архив; редактируется его crosssceneobjects.lvl, остальное сохраняется). Деньги, а также опыт и атрибуты всех в вашем отряде. Уровни повышаются в игре, когда накоплено достаточно опыта. Сначала закройте игру.
+
+A .bbsave file from AppData\\Local\\THQ\\Saints Row 2. Your cash, in dollars. Keep the file name as it is, the game reads it for the list of saves. Close the game first.
+= Файл .bbsave из AppData\\Local\\THQ\\Saints Row 2. Ваши наличные в долларах. Не меняйте имя файла, игра читает его для списка сохранений. Сначала закройте игру.
+
+Boss
+= Босс
+
+Completed (%)
+= Пройдено (%)
+
+savedgames from Steam\\userdata\\<account>\\282070\\remote. Heal, feed and rest your survivors by setting a value to 0, and set how much of each item the shelter holds. Close the game first.
+= savedgames из Steam\\userdata\\<account>\\282070\\remote. Поставьте 0, чтобы выжившие выздоровели, наелись или отдохнули, и задайте, сколько каждого предмета есть в убежище. Сначала закройте игру.
+
+Tiredness
+= Усталость
+
+The .dyn.sav file next to a save, from the Tropico 5 folder in AppData\\Roaming. It holds your dynasty and its Swiss bank account. Close the game first.
+= Файл .dyn.sav рядом с сохранением, из папки Tropico 5 в AppData\\Roaming. В нём ваша династия и её счёт в швейцарском банке. Сначала закройте игру.
+
+Dynasty
+= Династия
+
+Swiss bank account
+= Счёт в швейцарском банке
+
+Game screen: kills, shots, high scores and how often you played each mode. Quests and weapons open in the Tree
+= Экран игры: убийства, выстрелы, рекорды и число игр в каждом режиме. Задания и оружие открываются в Дереве
+
+Game screen: coins, the bank, health, energy, skill points and how many of each item you carry
+= Экран игры: монеты, банк, здоровье, энергия, очки навыков и количество каждого предмета с собой
+
+Game screen: money, and the experience and attributes of everyone in your party
+= Экран игры: деньги, а также опыт и атрибуты всех в вашем отряде
+
+Game screen: each survivor's hunger, illness, wounds and tiredness, and how much of each item the shelter holds
+= Экран игры: голод, болезнь, ранения и усталость каждого выжившего и количество каждого предмета в убежище
+
+Game screen: the dynasty's Swiss bank account, with the treasury, population and year shown
+= Экран игры: счёт династии в швейцарском банке; также показаны казна, население и год
+
 Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
 = Сначала закройте игру или эмулятор. Отмеченные луны ещё нужно загрузить в «Одиссею». Те, что двигают сюжет царства, остаются за игрой. Названия на английском.
 
@@ -51663,6 +51749,9 @@ Bosses and T.T.
 
 Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
 = Экран игры: гонки, серебряные монеты, боссы, кубки и ключи всех трёх слотов, а также Drumstick, T.T. и Adventure Two
+
+Skills learned
+= Изученные навыки
 
 Worlds
 = Миры
