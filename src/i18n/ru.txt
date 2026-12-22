@@ -55383,3 +55383,15 @@ Game screen: gold, lumber and oil
 = Экран игры: золото, древесина и нефть
 Lumber
 = Древесина
+
+# The Godfather: The Game
+
+A save file from the folder of the same name. Its name is the date and time. Money. Close the game first.
+= Файл сохранения из папки с тем же именем. Имя — это дата и время. Деньги. Сначала закройте игру.
+<date and time>
+= <дата и время>
+
+# Need for Speed: Underground
+
+A .ugd file from the NFS Underground folder. Money. Close the game first.
+= Файл .ugd из папки NFS Underground. Деньги. Сначала закройте игру.

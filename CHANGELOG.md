@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Need for Speed: Underground: new screen for money.
+- The Godfather: The Game: new screen for money.
 - Warcraft II: Tides of Darkness (DOS): new screen for gold, lumber and oil.
 - Dino Crisis 2: new screen for health, extinction points, ammo and items.
 - BioShock Remastered and BioShock 2 Remastered: new screen for money, ADAM, EVE, health, ammo, supplies and invention components.

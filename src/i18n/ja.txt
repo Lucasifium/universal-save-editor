@@ -55527,3 +55527,15 @@ Game screen: gold, lumber and oil
 = ゲーム画面: ゴールド、木材、石油
 Lumber
 = 木材
+
+# The Godfather: The Game
+
+A save file from the folder of the same name. Its name is the date and time. Money. Close the game first.
+= 同じ名前のフォルダーにあるセーブファイル。名前は日付と時刻です。お金。先にゲームを閉じてください。
+<date and time>
+= <日付と時刻>
+
+# Need for Speed: Underground
+
+A .ugd file from the NFS Underground folder. Money. Close the game first.
+= NFS Underground フォルダーの .ugd ファイル。お金。先にゲームを閉じてください。

@@ -1022,4 +1022,6 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Shadow Warrior (1997)", "shooter"),
     ("Dino Crisis 2", "action"),
     ("Warcraft II: Tides of Darkness", "strategy"),
+    ("The Godfather: The Game", "action"),
+    ("Need for Speed: Underground", "simulation"),
 ];

@@ -55539,3 +55539,15 @@ Game screen: gold, lumber and oil
 = Spielansicht: Gold, Holz und Öl
 Lumber
 = Holz
+
+# The Godfather: The Game
+
+A save file from the folder of the same name. Its name is the date and time. Money. Close the game first.
+= Eine Speicherdatei aus dem gleichnamigen Ordner. Ihr Name ist Datum und Uhrzeit. Geld. Spiel vorher schließen.
+<date and time>
+= <Datum und Uhrzeit>
+
+# Need for Speed: Underground
+
+A .ugd file from the NFS Underground folder. Money. Close the game first.
+= Eine .ugd-Datei aus dem Ordner NFS Underground. Geld. Spiel vorher schließen.

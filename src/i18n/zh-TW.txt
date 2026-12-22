@@ -55378,3 +55378,15 @@ Game screen: gold, lumber and oil
 = 遊戲畫面：金幣、木材和石油
 Lumber
 = 木材
+
+# The Godfather: The Game
+
+A save file from the folder of the same name. Its name is the date and time. Money. Close the game first.
+= 同名資料夾中的存檔檔案，檔名是日期和時間。金錢。請先關閉遊戲。
+<date and time>
+= <日期和時間>
+
+# Need for Speed: Underground
+
+A .ugd file from the NFS Underground folder. Money. Close the game first.
+= NFS Underground 資料夾中的 .ugd 檔案。金錢。請先關閉遊戲。
