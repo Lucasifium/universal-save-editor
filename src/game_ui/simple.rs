@@ -553,11 +553,11 @@ fn entries(cx: &GameCtx, l: &List) -> Vec<(String, String)> {
 fn name_of(l: &List, id: &str) -> String {
     // A map keyed by names (a binary save read by name) needs no table of names.
     if l.names.is_empty() && (matches!(l.shape, Shape::Map) || id.parse::<f64>().is_err()) {
-        return id.to_string();
+        return if id.starts_with('/') { short_item_name(id) } else { id.to_string() };
     }
-    // Text ids (a game's own item names) read fine as they are; numeric ids get "Item <id>".
+    // Text ids (a game's own item names) read well in words; numeric ids get "Item <id>".
     l.names.iter().find(|(i, _)| *i == id).map_or_else(
-        || if id.parse::<f64>().is_ok() { format!("Item {id}") } else { id.to_string() },
+        || if id.parse::<f64>().is_ok() { format!("Item {id}") } else { short_item_name(id) },
         |(_, n)| n.to_string(),
     )
 }
@@ -2034,7 +2034,7 @@ fn short_item_name(name: &str) -> String {
 
 /// A code name in words: `BP_PotionHeal` becomes `Potion Heal`.
 fn in_words(code: &str) -> String {
-    let code = code.strip_prefix("BP_").unwrap_or(code);
+    let code = code.strip_prefix("BP_").or_else(|| code.strip_prefix("ID_")).unwrap_or(code);
     let mut out = String::new();
     let mut before = ' ';
     for c in code.chars() {

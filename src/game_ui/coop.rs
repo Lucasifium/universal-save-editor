@@ -30,6 +30,15 @@ pub fn is_phasmophobia(root: &Value) -> bool {
     root.pointer("/PlayersMoney/value").is_some() && (root.pointer("/NewLevel/value").is_some() || root.pointer("/Experience/value").is_some() || root.pointer("/myTotalExp/value").is_some())
 }
 
+/// An item's key in words, its abbreviations in capitals: `EMFReader` is "EMF reader".
+fn gear_name(key: &str) -> String {
+    let short = ["DSLR", "EMF", "EVP", "IR", "UV"].iter().find_map(|a| {
+        let (head, rest) = key.split_at_checked(a.len())?;
+        (head.eq_ignore_ascii_case(a) && rest.starts_with(|c: char| c.is_ascii_uppercase())).then(|| format!("{a} {}", words(rest).to_lowercase()))
+    });
+    short.unwrap_or_else(|| words(key))
+}
+
 pub fn phasmophobia(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(120, 190, 150);
     let mut sub = vec!["Phasmophobia".to_string()];
@@ -49,23 +58,23 @@ pub fn phasmophobia(ui: &mut Ui, cx: &mut GameCtx) {
         }
     }
     let names = ["Equipment", "Tiers", "Unlocks", "Statistics"];
-    let t = tabs(ui, "phasmo_tabs", &names.iter().map(|s| s.to_string()).collect::<Vec<_>>());
+    let t = super::pages(ui, "phasmo_tabs", &names.iter().map(|s| s.to_string()).collect::<Vec<_>>());
     panel(ui, names[t], |ui| {
         let q = filter_box(ui, "phasmo_filter", "name");
         ui.add_space(4.0);
         match t {
             0 => {
-                let rows = entries(cx, |k, v| (v.is_number() && !k.starts_with("committed")).then(|| k.strip_suffix("Inventory").map(words)).flatten());
+                let rows = entries(cx, |k, v| (v.is_number() && !k.starts_with("committed")).then(|| k.strip_suffix("Inventory").map(gear_name)).flatten());
                 value_rows(ui, cx, "phasmo_eq", &filtered(rows, &q));
                 ui.weak(tr("How many of each item you own. The shop sells them one at a time; the save itself takes any number."));
             }
             1 => {
-                let rows = entries(cx, |k, v| v.is_number().then(|| k.strip_suffix("Tier").map(words)).flatten());
+                let rows = entries(cx, |k, v| v.is_number().then(|| k.strip_suffix("Tier").map(gear_name)).flatten());
                 value_rows(ui, cx, "phasmo_tier", &filtered(rows, &q));
                 ui.weak(tr("The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab)."));
             }
             2 => {
-                let rows = entries(cx, |k, v| v.is_boolean().then(|| k.strip_suffix("UnlockOwned").map(words)).flatten());
+                let rows = entries(cx, |k, v| v.is_boolean().then(|| k.strip_suffix("UnlockOwned").map(gear_name)).flatten());
                 let rows = filtered(rows, &q);
                 ui.horizontal_wrapped(|ui| {
                     for (label, p) in &rows {
@@ -256,4 +265,17 @@ pub fn repo(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     ui.weak(tr("Only the host's save counts in a multiplayer game."));
+}
+
+#[cfg(test)]
+mod tests {
+    use super::gear_name;
+
+    #[test]
+    fn gear_abbreviations_stay_capitals() {
+        assert_eq!(gear_name("EMFReader"), "EMF reader");
+        assert_eq!(gear_name("IRLightSensor"), "IR light sensor");
+        assert_eq!(gear_name("GhostWritingBook"), "Ghost writing book");
+        assert_eq!(gear_name("UV"), "Uv");
+    }
 }

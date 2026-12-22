@@ -267,7 +267,7 @@ pub(super) const MYZ: Spec = Spec {
             ("Level", "/Level"), ("XP", "/Experience"), ("Max health", "/MaxHitpoints"), ("Health", "/Hitpoints"),
             ("Max sanity", "/MaxSanity"), ("Sanity", "/Sanity"), ("Mutation points", "/MutationPoints"),
         ],
-        names: &[],
+        names: &[("bormin", "Bormin"), ("dux", "Dux"), ("selma", "Selma"), ("farrow", "Farrow"), ("magnus", "Magnus")],
     }],
 };
 

@@ -2982,6 +2982,10 @@ fn skill_widths<'p>(ui: &Ui, cx: &GameCtx, bases: impl Iterator<Item = &'p str> 
 /// Who each Persona is, its trait (Persona 5 Royal) and its eight skills.
 fn persona_names(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, String)], traits: bool) {
     let skills = skill_widths(ui, cx, rows.iter().map(|(_, p)| p.as_str()));
+    let [persona_w, trait_w] = ["Persona", "Trait"].map(|k| {
+        let paths: Vec<String> = rows.iter().map(|(_, p)| join(p, k)).collect();
+        cx.choice_width(ui, paths.iter().map(String::as_str)).unwrap_or(0.0).max(150.0)
+    });
     egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt((id, "s")).show_locked(ui, |ui| {
         egui::Grid::new(id).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
             ui.label("");
@@ -2995,10 +2999,10 @@ fn persona_names(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, Strin
             ui.end_row();
             for (label, base) in rows {
                 ui.label(label); // i18n-ok: a name or value from the save, or already translated
-                cx.compact(ui, &join(base, "Persona"), 150.0);
+                cx.compact(ui, &join(base, "Persona"), persona_w);
                 if !persona_empty(cx, base) {
                     if traits {
-                        cx.compact(ui, &join(base, "Trait"), 150.0);
+                        cx.compact(ui, &join(base, "Trait"), trait_w);
                     }
                     for i in 1..=8 {
                         cx.compact(ui, &join(base, &format!("Skill {i}")), skills[i - 1]);
