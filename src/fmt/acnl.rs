@@ -15,7 +15,7 @@ use std::sync::{Arc, OnceLock};
 
 pub const KIND: &str = "Animal Crossing: New Leaf save";
 
-const MONEY: Scramble = Scramble { add: 0x8F18_7432, turn: 4, check: 0xBA };
+const MONEY: Scramble = Scramble { add: 0x70E7_8BCE, turn: 4, check: 0xBA };
 const EMPTY: u16 = 0x7FFE;
 const EMPTY_NAME: &str = "Empty";
 /// Free slots listed after the used ones in dressers and lockers.
@@ -478,6 +478,18 @@ mod tests {
             assert_eq!(doc.view.pointer("/Pockets/1-001/Count"), Some(&1.into()));
             assert!(doc.agrees_with(&parse(&doc.to_bytes().unwrap()).unwrap()));
         }
+    }
+
+    #[test]
+    fn money_reads_as_the_game_writes_it() {
+        // 1,234 with the numbers 0x1234 and 5 the game mixes in.
+        let raw = [0x1E, 0x71, 0x16, 0x31, 0x34, 0x12, 0x05, 0x90];
+        assert_eq!(MONEY.read(&raw, 0), Some(1234));
+        let mut d = raw;
+        MONEY.write(&mut d, 0, 99_999);
+        assert_eq!(MONEY.read(&d, 0), Some(99_999));
+        MONEY.write(&mut d, 0, 1234);
+        assert_eq!(d, raw);
     }
 
     #[test]
