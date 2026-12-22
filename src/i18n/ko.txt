@@ -19037,8 +19037,8 @@ The game leaves out values that are zero, so there is nothing in the file to cha
 The game may recalculate level and stats from experience.
 = 게임이 경험치로 레벨과 능력치를 다시 계산할 수 있습니다.
 
-The game shows Owned = online + local (the number with the globe is the online part). Checked against the in-game vehicle, walker gear and placed-weapon screens.
-= 게임은 Owned = 온라인 + 로컬로 표시합니다 (지구본이 있는 숫자가 온라인 분). 게임 내 차량, 워커 기어, 배치 무기 화면과 대조하여 확인했습니다.
+The game shows Owned = online + local (the number with the globe is the online part).
+= 게임은 Owned = 온라인 + 로컬로 표시합니다 (지구본이 있는 숫자가 온라인 분).
 
 The game shows these counts as On Hand and In Storage. Key items (weapons, the bow) have no count.
 = 게임은 이 수량을 On Hand와 In Storage로 표시합니다. 핵심 아이템(무기, 활)에는 수량이 없습니다.
@@ -35104,8 +35104,8 @@ Game screen: every faction's money, influence, operations, research, boost, miss
 Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read and round-tripped on Warhammer II and Troy campaign saves
 = 게임 화면: 모든 진영의 국고(내 진영이 먼저)와 채우기 버튼. 세이브 안의 캠페인은 압축 해제 후 편집하며 그 위쪽의 모든 크기를 다시 계산하고 다시 압축합니다(파일이 커짐). Warhammer II와 Troy 캠페인 세이브에서 읽고 왕복 변환했습니다
 
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read on public campaign saves of the game
-= 게임 화면: 모든 진영의 국고(내 진영이 먼저)와 채우기 버튼. 세이브 안의 캠페인은 압축 해제 후 편집하며 그 위쪽의 모든 크기를 다시 계산하고 다시 압축합니다(파일이 커짐). 이 게임의 공개 캠페인 세이브에서 읽었습니다
+Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows)
+= 게임 화면: 모든 진영의 국고(내 진영이 먼저)와 채우기 버튼. 세이브 안의 캠페인은 압축 해제 후 편집하며 그 위쪽의 모든 크기를 다시 계산하고 다시 압축합니다(파일이 커짐)
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = 게임 화면: 플래시 메모리의 모든 파일과 그 코인, 각 파티원의 레벨, 경험치, HP/PP, 기본 능력치, 아이템, 속성별 Djinn(캐릭터에게 주기, 설정하거나 대기 상태로 두기, 또는 빼앗기). Golden Sun에서는 비밀번호가 The Lost Age로 이어 주는 스토리 선택. 체크섬은 올바르게 유지됩니다.
@@ -36848,8 +36848,8 @@ Close the game first. Weapons fill the slots from Weapon 1 with no gaps: to add 
 Close the world in Terraria (go back to the title screen) before saving, or the game will overwrite your edit. Keep a copy of the .wld until you've loaded it in the game.
 = 저장하기 전에 Terraria에서 월드를 닫으세요(타이틀 화면으로 돌아가세요). 그렇지 않으면 게임이 편집 내용을 덮어씁니다. 게임에서 불러와 확인할 때까지 .wld의 사본을 보관하세요.
 
-Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
-= 코인입니다. 미션 종료 시점의 세이브로 게임에서 시험했습니다. 먼저 세이브를 백업하세요. 룬, 재배선 도구, 엘릭서는 아직 위치를 찾지 못했습니다.
+Coins only. Back up the save first. Runes, rewire tools and elixirs can't be edited yet.
+= 코인만 편집할 수 있습니다. 먼저 세이브를 백업하세요. 룬, 배선 도구, 엘릭서는 아직 편집할 수 없습니다.
 
 Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
 = 정착민의 스킬과 열정, 연구, 모든 은화 더미를 변경할 수 있습니다. 이 (매우 큰) 세이브의 나머지는 그대로 유지됩니다.
@@ -40310,8 +40310,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
 = 게임 화면: 각 헌터의 제니, 길드 포인트, 헌터 랭크 포인트, 이름이 표시되고 아이템을 추가할 수 있는 아이템 상자, 파우치 수량, 추가도 할 수 있는 각 헌터의 장식주. 암호화된 세이브는 Steam 계정으로 열립니다
 
-Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file)
-= 게임 화면: 페세타, 스피넬, 서류 가방 안 모든 물건의 개수를 이름으로 표시(무기, 탄약, 허브, 보물, 중요 아이템, 참). Steam 계정으로 복호화하고 저장할 때 다시 암호화합니다(공개 테스트 파일로 바이트 단위 확인)
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save
+= 게임 화면: 페세타, 스피넬, 서류 가방 안 모든 물건의 개수를 이름으로 표시(무기, 탄약, 허브, 보물, 중요 아이템, 참). Steam 계정으로 복호화하고 저장할 때 다시 암호화합니다
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
