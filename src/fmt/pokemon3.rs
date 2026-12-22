@@ -7,6 +7,7 @@
 //! money / bag quantities are XORed with a per-save security key. All of that is
 //! redone on save, so the game accepts the file.
 
+use super::pkm_dex::STATES;
 use crate::tree::{int_in, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -268,6 +269,29 @@ impl Layout {
             d[self.at(addr + i)] = *b;
         }
     }
+    /// Address of a place in the game data that runs through sections 1 to 4.
+    fn large(off: usize) -> usize {
+        (1 + off / DATA) * SECTION + off % DATA
+    }
+    /// The caught list, then the three copies of the seen list: PKHeX (GPL-3.0), SAV3.
+    fn dex_byte(&self, list: usize, species: usize) -> usize {
+        let [a, b] = match self.game {
+            Game::RubySapphire => [0x938, 0x3A8C],
+            Game::Emerald => [0x988, 0x3B24],
+            Game::FireRedLeafGreen => [0x5F8, 0x3A18],
+        };
+        let byte = (species - 1) / 8;
+        match list {
+            0 => 0x28 + byte,
+            1 => 0x5C + byte,
+            2 => Self::large(a + byte),
+            _ => Self::large(b + byte),
+        }
+    }
+    fn dex_state(&self, d: &[u8], species: usize) -> usize {
+        let on = |list| self.u(d, self.dex_byte(list, species), 1) >> ((species - 1) % 8) & 1 == 1;
+        if on(0) { 2 } else { usize::from(on(1)) }
+    }
     fn u(&self, d: &[u8], addr: usize, size: usize) -> u32 {
         self.read(d, addr, size).iter().rev().fold(0, |a, &b| (a << 8) | b as u32)
     }
@@ -350,6 +374,8 @@ enum Field {
     Mon { mon: usize, part: MonPart },
     /// One bit: an event flag (badges).
     Bit { addr: usize, bit: u8 },
+    /// How far a species is in the Pokédex.
+    Dex { species: usize },
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -361,6 +387,10 @@ enum MonPart {
     Friendship,
     Move(usize),
     Pp(usize),
+    PpUps(usize),
+    /// Both come from the personality value.
+    Nature,
+    Shiny,
     Ev(usize),
     Iv(usize),
     Ability,
@@ -443,6 +473,35 @@ impl MonData {
     fn species(&self) -> usize {
         self.get(G, 0, 2) as usize
     }
+    fn nature(&self) -> usize {
+        (self.pid() % 25) as usize
+    }
+    fn shines(&self, pid: u32) -> bool {
+        let t = rd32(&self.head, 4);
+        (t >> 16 ^ t & 0xFFFF ^ pid >> 16 ^ pid & 0xFFFF) < 8
+    }
+    /// Gives the Pokémon another personality value; the order of its data depends on it.
+    fn set_pid(&mut self, pid: u32) {
+        let old = (self.pid(), self.data);
+        self.head[..4].copy_from_slice(&pid.to_le_bytes());
+        for sub in 0..4 {
+            let (from, to) = (sub_offset(old.0, sub), sub_offset(pid, sub));
+            self.data[to..to + 12].copy_from_slice(&old.1[from..from + 12]);
+        }
+    }
+    /// A personality value with this nature that is shiny or not. Its low byte, which has the
+    /// gender and the ability, stays, and so does an Unown's letter.
+    fn find_pid(&self, nature: usize, shiny: bool) -> Option<u32> {
+        let (pid, t) = (self.pid(), rd32(&self.head, 4));
+        let letter = |p: u32| (p >> 24 & 3) << 6 | (p >> 16 & 3) << 4 | (p >> 8 & 3) << 2 | p & 3;
+        let unown = self.species() == 201;
+        let fits = |p: &u32| (p % 25) as usize == nature && self.shines(*p) == shiny && (!unown || letter(*p) % 28 == letter(pid) % 28);
+        if !shiny {
+            return (0..=0xFF_FFFF).map(|n: u32| pid.wrapping_add(n << 8)).find(fits);
+        }
+        let low = (0..256u32).map(|mid| pid & 0xFFFF ^ mid << 8);
+        low.flat_map(|lo| (0..8).map(move |k| (lo ^ t >> 16 ^ t & 0xFFFF ^ k) << 16 | lo)).find(fits)
+    }
     fn ivs(&self) -> [u32; 6] {
         let w = self.get(M, 4, 4);
         std::array::from_fn(|i| (w >> (5 * i)) & 31)
@@ -499,6 +558,7 @@ impl Backend for Gen3Backend {
             return Ok(out);
         }
         let mut mons: HashMap<usize, MonData> = HashMap::new();
+        let mut new_pid = std::collections::HashSet::new();
         for (leaf, v) in changes {
             match &self.fields[*leaf] {
                 Field::Int { addr, size, max, xor } => {
@@ -517,6 +577,15 @@ impl Backend for Gen3Backend {
                     let on = v.as_bool().ok_or("expected true or false")?;
                     let cur = l.read(&out, *addr, 1)[0];
                     l.write(&mut out, *addr, &[if on { cur | 1 << bit } else { cur & !(1 << bit) }]);
+                }
+                Field::Dex { species } => {
+                    let state = STATES.iter().position(|s| v == s).ok_or("unknown state")?;
+                    for list in 0..4 {
+                        let (addr, bit) = (l.dex_byte(list, *species), (species - 1) % 8);
+                        let cur = l.read(&out, addr, 1)[0];
+                        let on = if list == 0 { state == 2 } else { state > 0 };
+                        l.write(&mut out, addr, &[cur & !(1 << bit) | u8::from(on) << bit]);
+                    }
                 }
                 Field::Item { addr } => {
                     let id = index_of(&t.items, as_str(v)?).ok_or("unknown item")? as u16;
@@ -545,6 +614,13 @@ impl Backend for Gen3Backend {
                         MonPart::Friendship => md.set(G, 9, 1, int(255)?),
                         MonPart::Move(i) => md.set(A, i * 2, 2, index_of(&t.moves, as_str(v)?).ok_or("unknown move")? as u32),
                         MonPart::Pp(i) => md.set(A, 8 + i, 1, int(255)?),
+                        MonPart::PpUps(i) => {
+                            let w = md.get(G, 8, 1) & !(3 << (2 * i));
+                            md.set(G, 8, 1, w | int(3)? << (2 * i));
+                        }
+                        MonPart::Nature | MonPart::Shiny => {
+                            new_pid.insert(*mon);
+                        }
                         MonPart::Ev(i) => md.set(E, i, 1, int(255)?),
                         MonPart::Iv(i) => {
                             let w = md.get(M, 4, 4) & !(31 << (5 * i));
@@ -572,6 +648,15 @@ impl Backend for Gen3Backend {
             }
         }
         for (mon, mut md) in mons {
+            if new_pid.contains(&mon) {
+                let nature = view.pointer(&self.mon_ptr(mon, "Nature")).and_then(Value::as_str).and_then(|n| NATURES.iter().position(|x| *x == n));
+                let shiny = view.pointer(&self.mon_ptr(mon, "Shiny")).and_then(Value::as_bool).unwrap_or(false);
+                let nature = nature.unwrap_or(md.nature());
+                if nature != md.nature() || shiny != md.shines(md.pid()) {
+                    let pid = md.find_pid(nature, shiny).ok_or("this Pokémon can't be shiny with that nature")?;
+                    md.set_pid(pid);
+                }
+            }
             md.seal();
             l.write(&mut out, self.mons[mon].addr, &md.head);
         }
@@ -595,6 +680,7 @@ impl Backend for Gen3Backend {
             Field::Gender { .. } => matches!(as_str(v)?, "Boy" | "Girl").then_some(()).ok_or_else(|| "choose Boy or Girl".into()),
             Field::Bit { .. } => v.as_bool().map(|_| ()).ok_or_else(|| "expected true or false".into()),
             Field::Item { .. } => known(&t.items, "item"),
+            Field::Dex { .. } => STATES.iter().any(|s| v == s).then_some(()).ok_or_else(|| "unknown state".into()),
             Field::Mon { part, .. } => match part {
                 MonPart::Species => match index_of(&t.species, as_str(v)?) {
                     Some(0) | None => Err(format!("there's no Pokémon called \u{201C}{}\u{201D}", as_str(v)?)),
@@ -604,6 +690,9 @@ impl Backend for Gen3Backend {
                 MonPart::HeldItem => known(&t.items, "item"),
                 MonPart::Move(_) => known(&t.moves, "move"),
                 MonPart::Ability | MonPart::Ball => Ok(()),
+                MonPart::Nature => NATURES.contains(&as_str(v)?).then_some(()).ok_or_else(|| "unknown nature".into()),
+                MonPart::Shiny => v.as_bool().map(|_| ()).ok_or_else(|| "expected true or false".into()),
+                MonPart::PpUps(_) => int_in(v, 0, 3, "PP Ups").map(|_| ()),
                 MonPart::Iv(_) => int_in(v, 0, 31, "IVs").map(|_| ()),
                 MonPart::Level => int_in(v, 1, 100, "Level").map(|_| ()),
                 MonPart::Experience => int_in(v, 0, 2_000_000, "Experience").map(|_| ()),
@@ -628,7 +717,7 @@ impl Backend for Gen3Backend {
                 level = level_for(growth, num_at(view, &p("Experience")));
                 out.push((p("Level"), Value::from(level)));
             }
-            MonPart::Iv(_) | MonPart::Ev(_) => {}
+            MonPart::Iv(_) | MonPart::Ev(_) | MonPart::Nature => {}
             _ => return vec![],
         }
         if part == MonPart::Species {
@@ -660,10 +749,12 @@ impl Backend for Gen3Backend {
         match &self.fields[leaf] {
             Field::Gender { .. } => Some(Arc::new(vec!["Boy".into(), "Girl".into()])),
             Field::Item { .. } => Some(t.items_list.clone()),
+            Field::Dex { .. } => Some(Arc::new(STATES.map(String::from).to_vec())),
             Field::Mon { mon, part } => match part {
                 MonPart::Species => Some(t.species_list.clone()),
                 MonPart::HeldItem => Some(t.items_list.clone()),
                 MonPart::Move(_) => Some(t.moves_list.clone()),
+                MonPart::Nature => Some(Arc::new(NATURES.map(String::from).to_vec())),
                 MonPart::Ball => Some(Arc::new(BALLS[1..].iter().map(|s| s.to_string()).collect())),
                 MonPart::Ability => {
                     let [a, b] = abilities_of(self.species_in_view(*mon, view));
@@ -725,11 +816,8 @@ fn mon_view(b: &mut Builder, l: &Layout, d: &[u8], addr: usize, party: bool, ptr
     let level = if party { md.head[84] as u32 } else { base.map_or(1, |b| level_for(b[6], exp)) };
     b.add(&mut m, ptr, "Level", Value::from(level), mf(MonPart::Level));
     b.add(&mut m, ptr, "Experience", Value::from(exp), mf(MonPart::Experience));
-    let nature = (md.pid() % 25) as usize;
-    m.insert("Nature".into(), Value::from(NATURES[nature]));
-    let tid = rd32(&md.head, 4);
-    let shiny = ((tid >> 16) ^ (tid & 0xFFFF) ^ (md.pid() >> 16) ^ (md.pid() & 0xFFFF)) < 8;
-    m.insert("Shiny".into(), Value::Bool(shiny));
+    b.add(&mut m, ptr, "Nature", Value::from(NATURES[md.nature()]), mf(MonPart::Nature));
+    b.add(&mut m, ptr, "Shiny", Value::Bool(md.shines(md.pid())), mf(MonPart::Shiny));
     if egg {
         m.insert("Egg".into(), Value::Bool(true));
     }
@@ -746,6 +834,7 @@ fn mon_view(b: &mut Builder, l: &Layout, d: &[u8], addr: usize, party: bool, ptr
     for i in 0..4 {
         b.add(&mut moves, &mptr, &format!("Move {}", i + 1), Value::from(name_of(&t.moves, md.get(A, i * 2, 2) as usize)), mf(MonPart::Move(i)));
         b.add(&mut moves, &mptr, &format!("PP {}", i + 1), Value::from(md.get(A, 8 + i, 1)), mf(MonPart::Pp(i)));
+        b.add(&mut moves, &mptr, &format!("PP Ups {}", i + 1), Value::from(md.get(G, 8, 1) >> (2 * i) & 3), mf(MonPart::PpUps(i)));
     }
     m.insert("Moves".into(), Value::Object(moves));
     for (title, vals, part) in [("IVs", md.ivs(), MonPart::Iv as fn(usize) -> MonPart), ("EVs", md.evs(), MonPart::Ev as fn(usize) -> MonPart)] {
@@ -815,9 +904,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut badges = Map::new();
     for (i, n) in names.iter().enumerate() {
         let flag = first + i;
-        let large = flags + flag / 8;
-        // The game data after the trainer section runs through sections 1 to 4.
-        let addr = (1 + large / DATA) * SECTION + large % DATA;
+        let addr = Layout::large(flags + flag / 8);
         let bit = (flag % 8) as u8;
         b.add(&mut badges, "/Badges", &format!("{n} Badge"), Value::Bool(l.u(d, addr, 1) >> bit & 1 == 1), Some(Field::Bit { addr, bit }));
     }
@@ -888,6 +975,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         boxes.insert(key, Value::Object(bm));
     }
     root.insert("PC boxes".into(), Value::Object(boxes));
+
+    let mut dex = Map::new();
+    for (species, name) in super::pkm::names().species.iter().enumerate().take(387).skip(1) {
+        b.add(&mut dex, "/Pokédex", name, Value::from(STATES[l.dex_state(d, species)]), Some(Field::Dex { species }));
+    }
+    root.insert("Pokédex".into(), Value::Object(dex));
 
     let backend = Gen3Backend { raw: d.to_vec(), layout: l.clone(), fields: b.fields, mons: b.mons };
     let doc = TreeDoc::new(Value::Object(root), b.editable, l.game.name(), Box::new(backend));
@@ -989,6 +1082,11 @@ pub(crate) mod tests {
         let derived = doc.take_derived();
         assert!(derived.iter().any(|(k, _, _)| k.ends_with("/Experience")));
         doc.set(&format!("{p}/Moves/Move 2"), Value::from("Surf")).unwrap();
+        doc.set(&format!("{p}/Moves/PP Ups 2"), Value::from(3)).unwrap();
+        doc.set(&format!("{p}/Nature"), Value::from("Adamant")).unwrap();
+        doc.set(&format!("{p}/Shiny"), Value::Bool(true)).unwrap();
+        doc.set("/Pokédex/Mudkip", Value::from("Caught")).unwrap();
+        doc.set("/Pokédex/Deoxys", Value::from("Seen")).unwrap();
         assert!(doc.set(&format!("{p}/Moves/Move 3"), Value::from("Not a move")).is_err());
         let out = doc.to_bytes().unwrap();
         let again = parse(&out).unwrap();
@@ -1002,6 +1100,9 @@ pub(crate) mod tests {
         assert_eq!(out[l.sec[2] + 0x2F0 + 0x10D], 0x40);
         assert_eq!(again.view.pointer(&format!("{p}/Experience")).unwrap(), exp_for(3, 50));
         assert_eq!(again.view.pointer(&format!("{p}/Moves/Move 2")).unwrap(), "Surf");
+        let md = MonData::read(&l, &out, SECTION + 0x238, true);
+        assert_eq!((md.pid() & 0xFF, NATURES[md.nature()], md.shines(md.pid()), md.species()), (7, "Adamant", true, 283));
+        assert_eq!((l.dex_state(&out, 258), l.dex_state(&out, 386), l.dex_state(&out, 1)), (2, 1, 0));
         // Every section in the edited copy still has a valid checksum.
         assert!(block(&out, BLOCK).is_some());
         // The other (older) copy is untouched.
@@ -1040,6 +1141,24 @@ pub(crate) mod tests {
             }
             let out = doc.to_bytes().unwrap();
             assert_eq!(out, d, "unchanged save must be written back identically");
+            let count = |s: &str| doc.view["Pokédex"].as_object().unwrap().values().filter(|v| *v == s).count();
+            println!("  Pokédex: {} caught, {} seen", count("Caught"), count("Seen"));
+            for species in 1..=386 {
+                let on = |list| l.u(&d, l.dex_byte(list, species), 1) >> ((species - 1) % 8) & 1;
+                assert!(on(1) == on(2) && on(2) == on(3), "the seen lists agree on {species}");
+            }
+            let mut doc = doc;
+            let mons: Vec<String> = doc.editable.keys().filter_map(|k| k.strip_suffix("/Shiny").map(String::from)).collect();
+            for (i, m) in mons.iter().enumerate() {
+                let kept = ["Species", "Ability", "Moves", "IVs", "EVs", "Held item"].map(|k| doc.view.pointer(&format!("{m}/{k}")).cloned());
+                doc.set(&format!("{m}/Nature"), Value::from(NATURES[i % 25])).unwrap();
+                doc.set(&format!("{m}/Shiny"), Value::Bool(i % 3 != 0)).unwrap();
+                assert_eq!(kept, ["Species", "Ability", "Moves", "IVs", "EVs", "Held item"].map(|k| doc.view.pointer(&format!("{m}/{k}")).cloned()));
+            }
+            doc.set("/Pokédex/Unown", Value::from("Caught")).unwrap();
+            let out = doc.to_bytes().unwrap();
+            assert_eq!(parse(&out).unwrap().view, doc.view);
+            println!("  {} Pokémon given a nature", mons.len());
         }
     }
 }

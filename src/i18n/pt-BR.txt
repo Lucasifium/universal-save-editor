@@ -42865,8 +42865,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = Save binário (ironman): os valores são alterados no lugar e o arquivo continua sendo um save binário. É provável que o jogo note a edição e pare de conceder conquistas nesta campanha.
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= As somas de verificação dos blocos são corrigidas automaticamente. Mudar o nível de um Pokémon também ajusta a experiência e os atributos. Funciona com saves extraídos do seu console (Checkpoint, JKSM) ou de emuladores da família Citra; saves de Sun/Moon e Ultra Sun/Moon gravados de volta em um 3DS real podem também precisar refazer o bloco de assinatura, o que só é necessário no console.
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = Personagens acima do nível máximo do jogo, ou com XP impossível, podem não carregar ou ser rejeitados no cooperativo online.
@@ -42961,8 +42959,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = O inventário podia ser lido de mais de uma forma, então as quantidades são mostradas, mas não podem ser alteradas.
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= O selo do save é refeito automaticamente. Mudar o nível de um Pokémon também ajusta a experiência e os atributos. Use o arquivo `main` do seu console (JKSV, Checkpoint) ou de um emulador. Só os itens que você já tem aparecem na bolsa de Scarlet / Violet.
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = A semente do mundo só importa para o terreno que o jogo ainda não criou. Mudá-la não refaz áreas exploradas, então as novas podem não se encaixar.
@@ -43292,3 +43288,72 @@ Play state, settings, challenge times and trophies are in here by name. Items on
 
 License plate
 = Placa do veículo
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= As somas de verificação e a assinatura são refeitas automaticamente. Mudar o nível de um Pokémon também ajusta a experiência e os atributos dele. Use o arquivo exportado do console (Checkpoint, JKSM, JKSV) ou de um emulador.
+
+Not seen
+= Não visto
+
+Effort levels
+= Níveis de esforço
+
+Dynamax Level
+= Nível Dynamax
+
+Gigantamax
+= Gigantamax
+
+Tera Type
+= Tipo Tera
+
+Alpha
+= Alfa
+
+Hyper Training
+= Treinamento Extremo
+
+Satchel
+= Sacola
+
+Picnic ingredients
+= Ingredientes de piquenique
+
+All badges
+= Todas as insígnias
+
+Gives you every gym badge you don't have yet.
+= Dá todas as insígnias de ginásio que faltam.
+
+Heal the party
+= Curar a equipe
+
+Restores the HP of every Pokémon in the party.
+= Restaura os PS de todos os Pokémon da equipe.
+
+Raises every IV of the Pokémon in the party to its limit.
+= Aumenta todos os IVs dos Pokémon da equipe até o limite.
+
+Pokédex: see all
+= Pokédex: ver todos
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= Marca como vistos todos os Pokémon da Pokédex que você ainda não encontrou.
+
+Pokédex: catch all
+= Pokédex: capturar todos
+
+Marks every Pokémon in the Pokédex as caught.
+= Marca como capturados todos os Pokémon da Pokédex.
+
+{0} of {2} seen, {1} caught
+= {0} de {2} vistos, {1} capturados
+
+You have caught them all.
+= Você capturou todos.
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= Para adicionar um item que você não tem, digite o nome dele no filtro e defina a quantidade.
+
+Pokédex
+= Pokédex

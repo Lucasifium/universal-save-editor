@@ -42857,8 +42857,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = 二进制（铁人）存档：数值在原位置修改，文件仍是二进制存档。游戏很可能察觉到修改，并停止为该战役解锁成就。
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= 数据块校验和会自动修正。更改宝可梦的等级时，经验值和能力值也会一并设置。支持从主机导出的存档（Checkpoint、JKSM）或 Citra 系模拟器的存档；把太阳/月亮和究极之日/月的存档写回真实 3DS 时，可能还需要重做签名块，只有实机才需要。
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = 超过游戏等级上限或经验值不可能的角色，可能无法读取，或在联机合作中被拒绝。
@@ -42953,8 +42951,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = 物品栏存在多种读法，因此数量只显示，不能修改。
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= 存档的封印会自动重建。更改宝可梦的等级时，经验值和能力值也会一并设置。请使用主机（JKSV、Checkpoint）或模拟器中的 `main` 文件。朱/紫的背包只列出你已经拥有的道具。
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = 世界种子只影响游戏尚未生成的地形。修改它不会重做已探索区域，因此新区域可能与之衔接不上。
@@ -43284,3 +43280,72 @@ Play state, settings, challenge times and trophies are in here by name. Items on
 
 License plate
 = 车牌
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= 校验和与签名会自动重做。修改宝可梦的等级时，经验值和能力值也会随之调整。请使用从主机导出的文件（Checkpoint、JKSM、JKSV）或模拟器中的文件。
+
+Not seen
+= 未见过
+
+Effort levels
+= 努力等级
+
+Dynamax Level
+= 极巨化等级
+
+Gigantamax
+= 超极巨化
+
+Tera Type
+= 太晶属性
+
+Alpha
+= 头目
+
+Hyper Training
+= 极限特训
+
+Satchel
+= 随身包
+
+Picnic ingredients
+= 野餐食材
+
+All badges
+= 全部徽章
+
+Gives you every gym badge you don't have yet.
+= 获得所有尚未拥有的道馆徽章。
+
+Heal the party
+= 治疗同行队伍
+
+Restores the HP of every Pokémon in the party.
+= 恢复同行队伍中所有宝可梦的 HP。
+
+Raises every IV of the Pokémon in the party to its limit.
+= 将同行队伍中宝可梦的个体值全部提升到上限。
+
+Pokédex: see all
+= 图鉴：全部见过
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= 将图鉴中尚未遇到的宝可梦全部标记为见过。
+
+Pokédex: catch all
+= 图鉴：全部捕捉
+
+Marks every Pokémon in the Pokédex as caught.
+= 将图鉴中的宝可梦全部标记为已捕捉。
+
+{0} of {2} seen, {1} caught
+= 共 {2} 种，见过 {0} 种，已捕捉 {1} 种
+
+You have caught them all.
+= 你已经全部捕捉了。
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= 要添加没有的道具，请在筛选框中输入名称并设置数量。
+
+Pokédex
+= 宝可梦图鉴

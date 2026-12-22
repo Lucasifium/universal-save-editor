@@ -91,11 +91,6 @@ pub fn move_list() -> Arc<Vec<String>> {
 
 // ------------------------------------------------------------------ stats
 
-/// Friendship is kept once for the first trainer and once for whoever has the Pokémon now.
-pub fn friendship_at(pk: &Pk) -> usize {
-    if pk.u8(0x93) == 0 { 0xCA } else { 0xA2 }
-}
-
 /// IVs with the ones raised by Hyper Training at 31, which leaves the real ones as they are.
 fn trained(pk: &Pk, mut ivs: [u32; 6]) -> [u32; 6] {
     let bits = pk.u8(0xDE);
@@ -335,7 +330,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let edit = id == 0 || !is_key(id);
             let mut s = Map::new();
             b.add(&mut s, &at, "Item", Value::from(name_of(&names().items, id)), edit.then_some(Field::ItemId { off, slot: Slot::Swsh }));
-            b.add(&mut s, &at, "Quantity", Value::from(qty), edit.then_some(Field::ItemQty { off, slot: Slot::Swsh, max: 999 }));
+            b.add(&mut s, &at, "Quantity", Value::from(qty), edit.then_some(Field::ItemQty { off, slot: Slot::Swsh, max: 999, id: 0 }));
             slots.insert(key, Value::Object(s));
         }
         bag.insert(p.title.into(), Value::Object(slots));
