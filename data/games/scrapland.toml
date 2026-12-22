@@ -1,0 +1,21 @@
+name = "Scrapland"
+tab = "D-Tritus"
+accent = [150, 90, 60]
+kind = "Scrapland save"
+markers = ["/D-Tritus/Money"]
+subtitle = '''A Save file from the Save folder. Money and lives. Close the game first.'''
+tiles = [
+    ["Money", "/D-Tritus/Money"],
+    ["Lives", "/D-Tritus/Lives"],
+    ["Location", "/D-Tritus/Location"],
+    ["Time played", "/D-Tritus/Time played"],
+]
+
+[[sections]]
+title = "D-Tritus"
+rows = [
+    ["Money", "/D-Tritus/Money"],
+    ["Lives", "/D-Tritus/Lives"],
+    ["Location", "/D-Tritus/Location"],
+    ["Time played", "/D-Tritus/Time played"],
+]

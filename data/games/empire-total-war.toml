@@ -1,0 +1,41 @@
+name = "Empire: Total War"
+tab = "Nation"
+accent = [170, 120, 50]
+kind = "Empire: Total War campaign"
+markers = ["/Player/Treasury"]
+subtitle = '''<name>.empire_save from %APPDATA%\The Creative Assembly\Empire\save_games. The treasury, the men and experience of your units, and the points put into each technology you can study. Close the game first.'''
+tiles = [
+    ["Treasury", "/Player/Treasury"],
+]
+
+[[sections]]
+title = "Nation"
+rows = [
+    ["Nation", "/Player/Faction"],
+    ["Treasury", "/Player/Treasury"],
+]
+
+[[tables]]
+title = "Units"
+path = "/Units"
+name = ["/Unit"]
+cols = [
+    ["Men", "/Men"],
+    ["Experience", "/Experience"],
+]
+
+[[tables]]
+title = "Technologies"
+path = "/Technologies"
+name = ["/Technology"]
+cols = [
+    ["Research points", "/Points"],
+]
+
+[[tables]]
+title = "All nations"
+path = "/Factions"
+name = ["/Faction"]
+cols = [
+    ["Treasury", "/Treasury"],
+]

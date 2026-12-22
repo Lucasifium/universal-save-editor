@@ -1,0 +1,42 @@
+name = "Streamer Daily"
+tab = "Streamer"
+accent = [150, 90, 200]
+kind = "XML"
+markers = ["/KarakterS/Para", "/KarakterS/BitCoin", "/KarakterS/YetenekPuani"]
+subtitle = '''Karakter.xml from Documents\Streamer Daily\Saves\<save>. Money, Bitcoin, followers, level, skill points, needs and the loan. Needs run from 0 to 1. Close the game first.'''
+tiles = [
+    ["Money", "/KarakterS/Para"],
+    ["Bitcoin", "/KarakterS/BitCoin"],
+    ["Followers", "/KarakterS/ToplamTakipci"],
+]
+
+[[sections]]
+title = "Streamer"
+rows = [
+    ["Channel name", "/KarakterS/KanalAdi"],
+    ["Name", "/KarakterS/OyuncuAdi"],
+    ["Level", "/KarakterS/Seviye"],
+    ["Experience", "/KarakterS/Tecrube"],
+    ["Skill points", "/KarakterS/YetenekPuani"],
+    ["Followers", "/KarakterS/ToplamTakipci"],
+    ["Subscribers", "/KarakterS/ToplamAbone"],
+    ["Day", "/KarakterS/SuAnkiGun"],
+]
+
+[[sections]]
+title = "Money"
+rows = [
+    ["Money", "/KarakterS/Para"],
+    ["Bitcoin", "/KarakterS/BitCoin"],
+    ["Loan left to pay", "/KarakterS/KalanKrediBorcu"],
+    ["Loan payment", "/KarakterS/KrediGideri"],
+]
+
+[[sections]]
+title = "Needs (0 to 1)"
+rows = [
+    ["Health", "/KarakterS/Saglik"],
+    ["Energy", "/KarakterS/EnerjiIht"],
+    ["Happiness", "/KarakterS/MutlulukIht"],
+    ["Physical needs", "/KarakterS/IhtiyacIht"],
+]

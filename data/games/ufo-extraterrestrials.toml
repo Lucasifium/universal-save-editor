@@ -1,0 +1,41 @@
+name = "UFO: Extraterrestrials"
+tab = "Campaign"
+accent = [70, 130, 110]
+kind = "UFO: Extraterrestrials save"
+markers = ["/Campaign/Money"]
+subtitle = '''game.sav from Steam\steamapps\common\UFO Extraterrestrials Gold\data\saves\<slot>. The money, your scientists and technicians, every soldier's attributes and what each base has in store. Close the game first.'''
+tiles = [
+    ["Money", "/Campaign/Money"],
+]
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["Money", "/Campaign/Money"],
+    ["Scientists", "/Campaign/Scientists"],
+    ["Technicians", "/Campaign/Technicians"],
+]
+
+[[tables]]
+title = "Soldiers"
+path = "/Soldiers"
+name = ["/Name"]
+cols = [
+    ["Rank", "/Rank"],
+    ["Shooting", "/Shooting"],
+    ["Throwing", "/Throwing"],
+    ["Strength", "/Strength"],
+    ["Agility", "/Agility"],
+    ["Perception", "/Perception"],
+    ["Bravery", "/Bravery"],
+    ["Vitality", "/Vitality"],
+]
+
+[[tables]]
+title = "Stores"
+path = "/Stores"
+name = ["/Item"]
+cols = [
+    ["Base", "/Base"],
+    ["Count", "/Count"],
+]

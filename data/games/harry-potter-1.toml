@@ -1,0 +1,27 @@
+name = "Harry Potter and the Philosopher's Stone"
+tab = "Player"
+accent = [140, 50, 50]
+kind = "Harry Potter and the Philosopher's Stone save"
+markers = ["/Save/Level"]
+subtitle = '''A .usa file from the Save folder. Beans and house points. Close the game first.'''
+tiles = [
+    ["Map", "/Save/Level"],
+    ["Bertie Bott's Beans", "/Player/Bertie Bott's Beans"],
+    ["Points Harry earned", "/Player/Points Harry earned"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Bertie Bott's Beans", "/Player/Bertie Bott's Beans"],
+]
+
+[[sections]]
+title = "House points"
+rows = [
+    ["Points Harry earned", "/Player/Points Harry earned"],
+    ["Gryffindor", "/Player/Gryffindor"],
+    ["Slytherin", "/Player/Slytherin"],
+    ["Hufflepuff", "/Player/Hufflepuff"],
+    ["Ravenclaw", "/Player/Ravenclaw"],
+]

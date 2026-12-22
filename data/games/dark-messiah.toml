@@ -1,0 +1,21 @@
+name = "Dark Messiah of Might and Magic"
+tab = "Player"
+accent = [130, 50, 50]
+kind = "Dark Messiah save"
+markers = ["/Sareth/Skill points"]
+subtitle = '''A .sav file from the mm\SAVE folder. Skill points, health, stamina and arrows. Close the game first.'''
+tiles = [
+    ["Map", "/Save/Map"],
+    ["Maximum health", "/Sareth/Maximum health"],
+    ["Mana", "/Sareth/Mana"],
+    ["Adrenaline", "/Sareth/Adrenaline"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Skill points", "/Sareth/Skill points"],
+    ["Health", "/Sareth/Health"],
+    ["Stamina", "/Sareth/Stamina"],
+    ["Arrows", "/Sareth/Arrows"],
+]

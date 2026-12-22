@@ -1,0 +1,30 @@
+name = "Silent Hunter 4: Wolves of the Pacific"
+tab = "Career"
+accent = [60, 120, 140]
+kind = "INI / config"
+markers = ["/CareerTrack 1.CareerStatusLast/PlayerCurrentRenown", "/CareerTrack 1.CareerStatusLast/PlayerTonnageSunk"]
+subtitle = '''CareerTrack.upc from Documents\SH4\data\cfg\SaveGames\<number>. The captain's renown, rating, finished patrols and sunk tonnage. The game shows at most 99,999 renown. Close the game first.'''
+tiles = [
+    ["Renown", "/CareerTrack 1.CareerStatusLast/PlayerCurrentRenown"],
+    ["Tonnage sunk", "/CareerTrack 1.CareerStatusLast/PlayerTonnageSunk"],
+]
+
+[[sections]]
+title = "Captain"
+rows = [
+    ["Name", "/CareerTrack 1.CareerStatusHeader/UserPlayerNameDisplayable"],
+    ["Renown", "/CareerTrack 1.CareerStatusLast/PlayerCurrentRenown"],
+    ["Rating", "/CareerTrack 1.CareerStatusLast/PlayerCurrentRating"],
+    ["Best rating", "/CareerTrack 1.CareerStatusLast/PlayerHighestRating"],
+]
+
+[[sections]]
+title = "Record"
+rows = [
+    ["Patrols completed", "/CareerTrack 1.CareerStatusLast/PlayerPatrolsCompleted"],
+    ["Ships sunk", "/CareerTrack 1.CareerStatusLast/PlayerShipsSunk"],
+    ["Tonnage sunk", "/CareerTrack 1.CareerStatusLast/PlayerTonnageSunk"],
+    ["Warship tonnage", "/CareerTrack 1.CareerStatusLast/PlayerWarshipsTonnageSunk"],
+    ["Merchant tonnage", "/CareerTrack 1.CareerStatusLast/PlayerMerchantsTonnageSunk"],
+    ["Crew promotions to give", "/CareerTrack 1.CareerStatusLast/CrewMembersCurrentPromotionsRepository"],
+]

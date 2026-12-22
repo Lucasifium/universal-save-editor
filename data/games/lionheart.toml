@@ -1,0 +1,58 @@
+name = "Lionheart: Legacy of the Crusader"
+tab = "Character"
+accent = [180, 140, 60]
+kind = "Lionheart character"
+markers = ["/Character/Level"]
+subtitle = '''A .RPG file from the Characters folder. Experience, skill points, attributes and skills. Close the game first.'''
+tiles = [
+    ["Level", "/Character/Level"],
+    ["Experience", "/Character/Experience"],
+    ["Unspent skill points", "/Character/Unspent skill points"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Name", "/Character/Name"],
+    ["Race", "/Character/Race"],
+    ["Spirit", "/Character/Spirit"],
+    ["Experience", "/Character/Experience"],
+    ["Unspent skill points", "/Character/Unspent skill points"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Attributes/Strength"],
+    ["Perception", "/Attributes/Perception"],
+    ["Endurance", "/Attributes/Endurance"],
+    ["Charisma", "/Attributes/Charisma"],
+    ["Intelligence", "/Attributes/Intelligence"],
+    ["Agility", "/Attributes/Agility"],
+    ["Luck", "/Attributes/Luck"],
+]
+
+[[lists]]
+title = "Fighting"
+path = "/Skills/Fighting"
+shape = "map"
+
+[[lists]]
+title = "Thieving"
+path = "/Skills/Thieving"
+shape = "map"
+
+[[lists]]
+title = "Divine magic"
+path = "/Skills/Divine magic"
+shape = "map"
+
+[[lists]]
+title = "Thought magic"
+path = "/Skills/Thought magic"
+shape = "map"
+
+[[lists]]
+title = "Tribal magic"
+path = "/Skills/Tribal magic"
+shape = "map"

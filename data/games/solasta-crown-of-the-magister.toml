@@ -1,0 +1,53 @@
+name = "Solasta: Crown of the Magister"
+tab = "Party"
+accent = [170, 120, 60]
+kind = "Solasta save"
+markers = ["/Party/Gold", "/Heroes"]
+subtitle = '''<number>.sav, QuickSave or AutoSave from %USERPROFILE%\AppData\LocalLow\Tactical Adventures\Solasta\Saves. Ability scores are the ones before race, class and equipment bonuses, and go up to 20. A stack goes up to the most the game puts in one slot. Close the game first.'''
+tiles = [
+    ["Gold", "/Party/Gold"],
+    ["Silver", "/Party/Silver"],
+]
+
+[[sections]]
+title = "Money"
+rows = [
+    ["Platinum", "/Party/Platinum"],
+    ["Gold", "/Party/Gold"],
+    ["Electrum", "/Party/Electrum"],
+    ["Silver", "/Party/Silver"],
+    ["Copper", "/Party/Copper"],
+]
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Hit points", "/Hit points"],
+    ["Most hit points", "/Most hit points"],
+    ["Strength", "/Strength"],
+    ["Dexterity", "/Dexterity"],
+    ["Constitution", "/Constitution"],
+    ["Intelligence", "/Intelligence"],
+    ["Wisdom", "/Wisdom"],
+    ["Charisma", "/Charisma"],
+]
+
+[[lists]]
+title = "Ingredients"
+path = "/Ingredients"
+shape = "records"
+qty_key = "Count"
+
+[lists.max]
+ids = ["*"]
+cap = 0
+about = "Raises every crafting ingredient the party carries to a full stack: 20 for most, 6 or 10 for a few. The save holds the limit of each one."
+
+[[lists]]
+title = "Other stacks"
+path = "/Other stacks"
+shape = "records"
+qty_key = "Count"

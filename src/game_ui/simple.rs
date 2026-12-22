@@ -10,7 +10,7 @@ use super::{columns, hero, panel, GameCtx};
 use eframe::egui::{self, Color32, Ui};
 use serde_json::Value;
 
-mod choices;
+pub mod choices;
 mod classic_specs;
 pub mod cuphead_ids;
 pub mod gungeon_flags;
@@ -91,7 +91,8 @@ pub enum Shape {
 
 /// The "Max crafting materials" button of a list.
 pub struct Max {
-    /// Ids (or names, for a map) of the plain crafting materials the button may raise.
+    /// Ids (or names, for a map) of the plain crafting materials the button may raise;
+    /// "*" when the reader puts nothing else in the list.
     pub ids: &'static [&'static str],
     pub cap: i64,
     /// Caps of single ids that differ from `cap`.
@@ -102,6 +103,12 @@ pub struct Max {
     pub label: &'static str,
     /// What the button does, for its hover text.
     pub about: &'static str,
+}
+
+impl Max {
+    fn takes(&self, id: &str) -> bool {
+        self.ids.contains(&"*") || self.ids.contains(&id)
+    }
 }
 
 pub struct List {
@@ -184,6 +191,7 @@ static HASH_KEYS: [&str; 2] = ["_Hash", "Hash"];
 ///   saves, whose lists change order between saves), the entry whose hash is that number.
 /// - `=name`: the entry whose `key` (or XML `key` / `identifier` attribute, or RE Engine
 ///   `SaveGuid`) is that name or number; `=?name=value` looks at the field `name` instead.
+///   On an object `=?name=value` stays where it is, and leads nowhere when the field differs.
 /// - `$`: the last entry (a save that keeps every finished day). An XML list of one reads as
 ///   the entry itself, so on an object the step is skipped.
 /// - `+1`: the entry after the one just found (`/=?key=gold/+1` in a list that puts a name and
@@ -238,6 +246,15 @@ fn resolve_steps(root: &Value, p: &str) -> String {
             out.push_str(&format!("/{values}/{at}"));
             cur = cur.and_then(|c| c.get(*values)).and_then(|a| a.get(at));
             i += 2;
+            continue;
+        }
+        // `=?name=value` on a record rather than a list: go on only if the record holds that value.
+        if let (Some(rest), Some(v)) = (seg.strip_prefix("=?"), cur.filter(|c| c.is_object() && c.get(seg).is_none())) {
+            let (k, want) = rest.split_once('=').unwrap_or((rest, ""));
+            if !holds(v, k, want) {
+                return "/\u{0}no such entry".to_string();
+            }
+            i += 1;
             continue;
         }
         // `+1`: the entry after the one just found, for a list of a name and then its number.
@@ -727,7 +744,7 @@ pub fn apply_max(cx: &mut GameCtx, l: &List) -> usize {
     let mut n = 0;
     for (id, p) in entries(cx, l) {
         let id = item_part(&id);
-        if !m.ids.contains(&id) {
+        if !m.takes(id) {
             continue;
         }
         let mut cap = m.caps.iter().find(|(c, _)| *c == id).map_or(m.cap, |(_, c)| *c);
@@ -791,9 +808,9 @@ fn tr_text(s: &str) -> String {
 }
 
 /// The second places where the game of screen `i` keeps the value at `ptr`.
-pub fn copies(i: u16, ptr: &str) -> Vec<&'static str> {
+pub fn copies(i: u16, root: &Value, ptr: &str) -> Vec<String> {
     let name = &all()[i as usize].name;
-    choices::MIRRORS.iter().filter(|(spec, from, _)| spec == name && *from == ptr).map(|(_, _, to)| *to).collect()
+    choices::MIRRORS.iter().filter(|(spec, from, _)| spec == name && resolve(root, from) == ptr).map(|(_, _, to)| resolve(root, to)).collect()
 }
 
 pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
@@ -1353,7 +1370,7 @@ pub(crate) mod tests {
                         .map(|id| {
                             let mut o = serde_json::Map::new();
                             put_field(&mut o, id_key, id.parse::<i64>().map_or_else(|_| json!(id), |n| json!(n)));
-                            let low = l.max.as_ref().is_some_and(|m| m.ids.contains(id));
+                            let low = l.max.as_ref().is_some_and(|m| m.takes(id));
                             for k in *qty_keys {
                                 put_field(&mut o, k, json!(if low { 0 } else { 3 }));
                             }
@@ -1369,14 +1386,14 @@ pub(crate) mod tests {
                 }
                 Shape::Map => {
                     let o: serde_json::Map<String, Value> =
-                        ids.iter().map(|id| (id.to_string(), json!(if l.max.as_ref().is_some_and(|m| m.ids.contains(id)) { 0 } else { 3 }))).collect();
+                        ids.iter().map(|id| (id.to_string(), json!(if l.max.as_ref().is_some_and(|m| m.takes(id)) { 0 } else { 3 }))).collect();
                     set_path(&mut root, l.path, Value::Object(o));
                 }
                 Shape::Slots { .. } => unreachable!("only tables have slots"),
                 Shape::Records { qty_key } => {
                     let o: serde_json::Map<String, Value> = ids
                         .iter()
-                        .map(|id| (id.to_string(), json!({ *qty_key: if l.max.as_ref().is_some_and(|m| m.ids.contains(id)) { 0 } else { 3 } })))
+                        .map(|id| (id.to_string(), json!({ *qty_key: if l.max.as_ref().is_some_and(|m| m.takes(id)) { 0 } else { 3 }, "MaxAmount": 9999 })))
                         .collect();
                     set_path(&mut root, l.path, Value::Object(o));
                 }
@@ -1492,6 +1509,13 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn an_entry_is_found_by_a_text_with_slashes() {
+        let root = json!({"bag": [{"item": "/Game/Hat", "n": 1}, {"item": "/Game/Money", "n": 7}]});
+        assert_eq!(resolve(&root, "/bag/=?item=~1Game~1Money/n"), "/bag/1/n");
+        assert!(root.pointer(&resolve(&root, "/bag/=?item=~1Game~1Rope/n")).is_none());
+    }
+
+    #[test]
     fn a_dollar_step_is_the_last_entry() {
         let many = json!({"days": [{"cash": 1}, {"cash": 2}]});
         let one = json!({"days": {"cash": 1}});
@@ -1581,6 +1605,15 @@ pub(crate) mod tests {
             assert_eq!(root.pointer(&resolve(root, "/m/@5/x")).and_then(Value::as_i64), Some(1));
         }
         assert!(a.pointer(&resolve(&a, "/m/@7/x")).is_none());
+    }
+
+    #[test]
+    fn last_and_guard_steps() {
+        let root = json!({"game": "two", "history": [{"gold": 1}, {"gold": 7}], "empty": []});
+        assert_eq!(resolve(&root, "/history/$/gold"), "/history/1/gold");
+        assert!(root.pointer(&resolve(&root, "/empty/$/gold")).is_none());
+        assert_eq!(resolve(&root, "/=?game=two/history/0"), "/history/0");
+        assert!(root.pointer(&resolve(&root, "/=?game=one/history/0")).is_none());
     }
 
     #[test]
@@ -1728,7 +1761,9 @@ pub(crate) mod tests {
                 let Some(m) = &l.max else { continue };
                 let mut cx = GameCtx { root: &root, baseline: &root, tree: None, edits: vec![], archive: None, open_entry: None };
                 let n = apply_max(&mut cx, l);
-                assert_eq!(n, m.ids.len(), "{}: {}", s.name, l.title);
+                // "*" also takes the row that stands for other items.
+                let want = m.ids.len() + usize::from(m.ids.contains(&"*"));
+                assert_eq!(n, want, "{}: {}", s.name, l.title);
                 let mut after = root.clone();
                 for (p, v) in &cx.edits {
                     *after.pointer_mut(p).unwrap() = v.clone();
@@ -1740,7 +1775,7 @@ pub(crate) mod tests {
                             let id = match field(e, id_key).unwrap() { Value::String(s) => s.clone(), n => n.to_string() };
                             let cap = m.caps.iter().find(|(c, _)| *c == id).map_or(m.cap, |(_, c)| *c);
                             let cap = if cap == 0 { 9999 } else { cap };
-                            let want = if m.ids.contains(&id.as_str()) { cap } else { 3 };
+                            let want = if m.takes(&id) { cap } else { 3 };
                             for k in *qty_keys {
                                 assert_eq!(field(e, k).unwrap().as_i64(), Some(want), "{} {id} {k}", s.name);
                             }
@@ -1749,7 +1784,7 @@ pub(crate) mod tests {
                     Shape::Map => {
                         for (id, v) in arr.as_object().unwrap() {
                             let cap = m.caps.iter().find(|(c, _)| *c == id.as_str()).map_or(m.cap, |(_, c)| *c);
-                            let want = if m.ids.contains(&id.as_str()) { cap } else { 3 };
+                            let want = if m.takes(id) { cap } else { 3 };
                             assert_eq!(v.as_i64(), Some(want), "{} {id}", s.name);
                         }
                     }
@@ -1757,7 +1792,8 @@ pub(crate) mod tests {
                     Shape::Records { qty_key } => {
                         for (id, v) in arr.as_object().unwrap() {
                             let cap = m.caps.iter().find(|(c, _)| *c == id.as_str()).map_or(m.cap, |(_, c)| *c);
-                            let want = if m.ids.contains(&id.as_str()) { cap } else { 3 };
+                            let cap = if cap == 0 { 9999 } else { cap };
+                            let want = if m.takes(id) { cap } else { 3 };
                             assert_eq!(v[*qty_key].as_i64(), Some(want), "{} {id}", s.name);
                         }
                     }
