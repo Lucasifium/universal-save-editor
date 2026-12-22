@@ -314,7 +314,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | ICARUS | *Characters*: each character's experience, experience debt and dead or abandoned flags, from `Characters.json`. *Account* (listed apart as ICARUS (account)): credits, exotics, refund tokens and licences, from `Profile.json`. The game is online first, so edit only offline or solo saves. |
 | Icewind Dale: Enhanced Edition | Party gold and reputation, and each party member's experience, hit points, levels, abilities, alignment and item stacks or charges (`BALDUR.gam`). Every global variable by name (quest stages, who has joined). Saves of the original Icewind Dale (`ICEWIND.gam`) open on the same screen. |
 | Imperator: Rome | *Country*: gold, manpower, political influence, stability, tyranny and more, the four technology levels, and the ruler's attributes, popularity and health. Ironman saves can be edited and stay ironman. |
-| Inscryption | *Cabin*: act 1 currency and lives, act 2 gold and packs opened, and play time, in `SaveFile.gwsave`. |
+| Inscryption | *Cards*: the decks of acts 1, 2 and 3 and of Kaycee's Mod. Pick cards by name, add and remove them, and change the power, health and sigils a card has gained. Also items, currency, lives, and the act 2 collection with a button to get every card. In `SaveFile.gwsave`. |
 | Into the Breach | Which squads are unlocked and the totals the game keeps (games played, enemies killed, islands secured, pods, total score). |
 | Invisible, Inc. | *Agency*: experience, games played, campaigns and story wins in the profile `savegame.lua`, and each save slot's credits, day, hours used, missions played and rewinds left. |
 
@@ -642,7 +642,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Legend of Heroes: Trails of Cold Steel | *Party*: Mira, the eight kinds of sepith, each party member's level, experience, HP, EP, CP and nine stats, and how many of every item, quartz, weapon and meal is in the bag, by name. |
 | The Legend of Heroes: Trails of Cold Steel III | *Bag*: how many of every item is in the bag, by item number, from `saveNNN.dat`. The save doesn't hold the game's item names. |
 | The Legend of Heroes: Trails of Cold Steel IV | *Bag*: how many of every item is in the bag, by item number (U-Material goes to 999), from `saveNNN.dat` and `autosaveNN.dat`. The save doesn't hold the game's item names. |
-| The Legend of Zelda: Breath of the Wild | *Player*: rupees, monster parts, max hearts and stamina, Korok seeds, Hinox, Talus and Molduga counts, play time, and the amounts of materials (with a Max crafting materials button at 999), food and arrows by name. Wii U or Switch `game_data.sav`, any game version. |
+| The Legend of Zelda: Breath of the Wild | *Player*: rupees, monster parts, max hearts and stamina, Korok seeds, boss counts and play time. *Weapons*, *Bows* and *Shields*: durability and bonuses. *Armour*: upgrade stars and dye colours. *Horses*: how bonded each one is. *Relics*: the ones handed in for each region. *Materials* and *Arrows*: amounts by name, food included, with a Max crafting materials button at 999. Wii U or Switch `game_data.sav`, any game version. |
 | The Legend of Zelda: Tears of the Kingdom | *Player*: rupees, max hearts, max stamina, battery size, pony points, and the amounts of materials and arrows by name, with a Max crafting materials button at the game's limits (999, or 999999 for Zonaite). For each weapon, bow and shield, its durability and bonus (kind and value, with what is fused shown), and each armour piece's dye colour and upgrade (0 to 4). Switch `progress.sav`, any game version. |
 | The Long Drive | *Driver*: health, food, water and sleep, the distance driven and the world time, from `TLDsaveData.tlds` and `TLDsaveProp.tldsp`. |
 | The Messenger | *Ninja*: each save slot's play time, deaths and New Game Plus count, from `SaveGame.txt`. |
@@ -896,10 +896,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Switch</strong> (3)</summary>
+<summary><strong>Switch</strong> (5)</summary>
 
 | Game | Screen |
 |---|---|
+| Animal Crossing: New Horizons | *Resident* (`personal.dat` in a Villager folder): Bells, Nook Miles, hotel tickets, every item in the pockets and storage, recipes and reactions, with a Max crafting materials button that fills stacks to 30. *Island* (`main.dat`): hemisphere, airport colour, native fruit and flower, turnip prices, villagers and their friendship with each resident, house levels and loans. Keep the header file beside each save. |
+| Fire Emblem Engage | *Army* (`Auto` and `Manual` files): money, bond fragments, difficulty and mode, every character's class, level, experience, skill points, stats, inherited skills and equipment, the convoy, items, ingots with a Max crafting materials button, Emblem bonds, supports and bond rings. |
 | Super Smash Bros. Ultimate | *Main*: gold, tickets, hammers, snacks, SP and the spirit board item counts, from Switch `system_data.bin`. |
 | Xenoblade Chronicles 2 | Gold, every driver's bonus experience, SP, ideas and weapon points, and items by name: collectibles, core crystals, core chips, accessories, aux cores, pouch items, boosters and treasure, with Max crafting materials (99 each). Switch saves from an emulator or a dump. |
 | Xenoblade Chronicles 3 | Gold, Nopon Coins, ether cylinders, play time, every character's level and experience, class ranks and unlocks for the six main characters, gem levels, and all collectibles and accessories by name, with Max crafting materials (99 each). Switch saves from an emulator or a dump. |

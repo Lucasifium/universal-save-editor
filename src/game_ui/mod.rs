@@ -11,6 +11,7 @@ mod cult;
 mod cuphead;
 mod balatro;
 mod brotato;
+mod inscryption;
 mod noita;
 mod unlocks;
 mod vampire;
@@ -262,6 +263,7 @@ pub enum Game {
     Deltarune,
     VampireSurvivors,
     Brotato,
+    Inscryption,
     Noita,
     DeadCells,
     DarkestDungeon,
@@ -323,6 +325,7 @@ impl Game {
             Game::LethalCompany => "Lethal Company",
             Game::Repo => "R.E.P.O.",
             Game::Brotato => "Brotato",
+            Game::Inscryption => "Inscryption",
             Game::Noita => "Noita",
             Game::Subnautica => "Subnautica",
             Game::DarkestDungeon2 => "Darkest Dungeon II",
@@ -399,6 +402,7 @@ impl Game {
             Game::Deltarune => crate::i18n::tx("Party"),
             Game::VampireSurvivors => crate::i18n::tx("Collection"),
             Game::Brotato => crate::i18n::tx("Run"),
+            Game::Inscryption => crate::i18n::tx("Cards"),
             Game::Noita => crate::i18n::tx("Player"),
             Game::DeadCells => crate::i18n::tx("Progress"),
             Game::DarkestDungeon => crate::i18n::tx("Hamlet"),
@@ -455,6 +459,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         _ if has("/Data/Player/Inventory") || minecraft::is_player_file(root) || minecraft::is_world_only(root) || minecraft::is_game_rules(root) => Game::Minecraft,
         _ if minecraft::is_bedrock_world(root) || minecraft::is_bedrock_player(root) => Game::MinecraftBedrock,
         _ if brotato::looks(root) => Game::Brotato,
+        _ if inscryption::looks(root) => Game::Inscryption,
         _ if noita::looks(root) => Game::Noita,
         _ if has("/GAME/dollars") && has("/cardAreas") => Game::Balatro,
         "Lua table" if has("/unlocked") && has("/discovered") && has("/alerted") => Game::BalatroMeta,
@@ -1013,6 +1018,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Deltarune => indie::deltarune(ui, cx),
         Game::VampireSurvivors => indie::vampire_survivors(ui, cx),
         Game::Brotato => brotato::show(ui, cx),
+        Game::Inscryption => inscryption::show(ui, cx),
         Game::Noita => noita::show(ui, cx),
         Game::DeadCells => dead_cells::show(ui, cx),
         Game::Ff7 => screens2::ff7(ui, cx),

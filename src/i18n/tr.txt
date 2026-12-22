@@ -1103,6 +1103,88 @@ Aspects
 Newer additions
 = Daha yeni eklenenler
 
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Kaycee's Mod destesi
+
+Act 1
+= 1. Perde
+
+Act 1 deck
+= 1. Perde destesi
+
+Act 2 collection
+= 2. Perde koleksiyonu
+
+Act 2 deck
+= 2. Perde destesi
+
+Act 3
+= 3. Perde
+
+Act 3 currency
+= 3. Perde parası
+
+Act 3 deck
+= 3. Perde destesi
+
+Add a sigil
+= Mühür ekle
+
+Add an item
+= Eşya ekle
+
+Added health
+= Eklenen can
+
+Added power
+= Eklenen güç
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= Eklenen güç, can ve mühürler, bir kartın kamp ateşlerinde, kurban taşlarında ve benzeri yerlerde kazandıklarıdır.
+
+Added sigils
+= Eklenen mühürler
+
+Adds one of each card you don't have yet to the act 2 collection.
+= 2. Perde koleksiyonuna henüz sahip olmadığın her karttan bir tane ekler.
+
+Bounty
+= Başa konan ödül
+
+Cards
+= Kartlar
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= Oyun ekranı: 1., 2. ve 3. perdelerin ve Kaycee's Mod'un desteleri, her kart adıyla seçilir; bir karta eklenen güç, can ve mühürler; eşyalar, para ve canlar; 2. perdenin kart koleksiyonu
+
+Get every act 2 card
+= Tüm 2. Perde kartlarını al
+
+Pelts
+= Postlar
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= Deste 20 kartını korur. Koyduğun kart koleksiyona da eklenir.
+
+This card is in the act 2 deck.
+= Bu kart 2. Perde destesinde.
+
+{0} cards
+= {0} kart
+
 # src/game_ui/noita.rs
 
 A full flask or pouch holds 1000.
@@ -17065,8 +17147,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = Önce emülatörü kapatın. Kayıt, şifresi çözülmüş system_data.bin dosyasıdır.
 
-Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
-= Önce oyunu veya emülatörü kapatın. Silahlar, zırhlar ve anahtar eşyalar düzenlenmez. Eşya adları İngilizce gösterilir.
 
 Hinox defeated
 = Yenilen Hinox sayısı
@@ -17092,8 +17172,6 @@ Raises every material you already have (fruit, mushrooms, plants, fish, insects,
 Talus defeated
 = Yenilen Talus sayısı
 
-game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows.
-= Wii U veya Switch oyunundan game_data.sav (herhangi bir sürüm). Rupi, kalp, dayanıklılık, Korok tohumları, boss sayaçları ve malzeme, yiyecek ve ok miktarları.
 
 Capacity
 = Kapasite
@@ -19306,9 +19384,6 @@ solid
 Abe
 = Abe
 
-Above a cloud in the Sand Bird level
-= Sand Bird seviyesinde bir bulutun üstünde
-
 Above a fountain
 = Bir çeşmenin üstünde
 
@@ -19360,9 +19435,6 @@ Armos
 Armos Knight
 = Armos Knight
 
-Around the last platform
-= Son platformun çevresinde
-
 Aryll
 = Aryll
 
@@ -19371,9 +19443,6 @@ Astral path appeared
 
 At one end of the river
 = Nehrin bir ucunda
-
-At the base of the stage
-= Sahnenin tabanında
 
 At the end of the Turbo Nozzle mini-game
 = Turbo Nozul mini oyununun sonunda
@@ -19384,17 +19453,11 @@ At the end of the amphitheater path, between two walls
 At the end of the slide mini-game
 = Kaydırak mini oyununun sonunda
 
-At the top of a pillar in the underwater city
-= Su altı şehrindeki bir sütunun tepesinde
-
 At the top of a platform near the two clouds
 = İki bulutun yanındaki bir platformun tepesinde
 
 At the top of a pole near the amphitheater
 = Amfitiyatronun yanındaki bir direğin tepesinde
-
-At the top of the gate
-= Kapının tepesinde
 
 At the top of the highest platform of the swinging ships
 = Sallanan gemilerin en yüksek platformunun tepesinde
@@ -19690,14 +19753,8 @@ Button moving wall pressed
 Button releasing Boos pressed
 = Boos'u serbest bırakan düğmeye basıldı
 
-By cleaning a Pianta after the bridge
-= Köprüden sonraki bir Pianta'yı temizleyerek
-
 By cleaning a Pianta near the couple
 = Çiftin yanındaki bir Pianta'yı temizleyerek
-
-By cleaning a Pianta near the fruit tree
-= Meyve ağacının yanındaki bir Pianta'yı temizleyerek
 
 By cleaning a Pianta near the giant tree
 = Dev ağacın yanındaki bir Pianta'yı temizleyerek
@@ -19732,9 +19789,6 @@ By defeating Bowser
 By defeating a Blooper inside the yellow cage
 = Sarı kafesin içindeki bir Blooper'ı yenerek
 
-By defeating a Klamber on a ship
-= Bir gemideki Klamber'ı yenerek
-
 By defeating a Pokey at the top of the windmill
 = Yel değirmeninin tepesindeki bir Pokey'i yenerek
 
@@ -19761,9 +19815,6 @@ By eating a blue butterfly with Yoshi
 
 By eating a blue butterfly with Yoshi near the pond
 = Yoshi ile gölet yakınındaki mavi bir kelebeği yiyerek
-
-By eating a blue butterfly with Yoshi near the sunflowers
-= Yoshi ile ayçiçeklerinin yakınındaki mavi bir kelebeği yiyerek
 
 By eating bees with Yoshi
 = Yoshi ile arıları yiyerek
@@ -19813,14 +19864,8 @@ By spraying a torch in front of the hotel
 By spraying a torch in the casino
 = Kumarhanedeki bir meşaleyi püskürterek
 
-By spraying a vase in the ancient Noki king's tomb
-= Antik Noki kralının mezarındaki bir vazoyu püskürterek
-
 By spraying a windmill near the 3 bells
 = 3 çanın yanındaki bir yel değirmenini püskürterek
-
-By spraying the blue bird above the amphitheater
-= Amfitiyatronun üstündeki mavi kuşu püskürterek
 
 By spraying the blue bird at the entrance
 = Girişteki mavi kuşu püskürterek
@@ -19923,9 +19968,6 @@ Crab
 
 Dampa the Sailor
 = Denizci Dampa
-
-Darknut
-= Darknut
 
 David, Jr.
 = David Jr.
@@ -20311,12 +20353,6 @@ Garrickson
 Gillian
 = Gillian
 
-Given by a dirty Noki near the lawn chairs
-= Şezlongların yanındaki kirli bir Noki tarafından verilir
-
-Given by a dirty Noki near the left pool
-= Sol havuzun yanındaki kirli bir Noki tarafından verilir
-
 Given by a dirty Pianta
 = Kirli bir Pianta tarafından verilir
 
@@ -20430,9 +20466,6 @@ Hidden in a wall near a climbable ledge above the second vase
 
 Hidden in a wall near a climbable ledge near the second vase
 = İkinci vazonun yanındaki tırmanılabilir çıkıntının yanındaki bir duvarda gizli
-
-Hidden in one of the set of seven brown tiles on the left side
-= Sol taraftaki yedi kahverengi karo takımından birinde gizli
 
 Hidden in one of the set of two alcoves on the very left side
 = En soldaki iki girinti takımından birinde gizli
@@ -20578,9 +20611,6 @@ Inside a M on the ceiling below the village
 Inside a M on the floor near the Ricco Tower
 = Ricco Kulesi yakınındaki zemindeki M içinde
 
-Inside a M on the floor near the golden mushroom
-= Altın mantarın yanındaki zemindeki M içinde
-
 Inside a M on the floor of a ship
 = Bir geminin güvertesindeki M içinde
 
@@ -20680,12 +20710,6 @@ Inside a ◯ on the side of the Ferris wheel axe
 Inside a ◯ on the towers building
 = Kuleler binasındaki ◯ içinde
 
-Inside a basket near the entrance
-= Girişin yanındaki bir sepetin içinde
-
-Inside a basket on the beach
-= Sahildeki bir sepetin içinde
-
 Inside a blue shine outline near the cannon
 = Topun yanındaki mavi parlak bir konturun içinde
 
@@ -20694,9 +20718,6 @@ Inside a blue shine outline near the sunflowers
 
 Inside a blue shine outline on the wall near the Ricco Tower
 = Ricco Kulesi yakınındaki duvardaki mavi parlak bir konturun içinde
-
-Inside a book
-= Bir kitabın içinde
 
 Inside a bookshelf
 = Bir kitaplığın içinde
@@ -20728,9 +20749,6 @@ Inside a crate near the Ricco Tower
 Inside a cubboard
 = Bir dolabın içinde
 
-Inside a cup
-= Bir fincanın içinde
-
 Inside a cupboard
 = Bir büfenin içinde
 
@@ -20742,9 +20760,6 @@ Inside a green cage near the swinging ships
 
 Inside a gutter
 = Bir oluğun içinde
-
-Inside a jar
-= Bir kavanozun içinde
 
 Inside a oven
 = Bir fırının içinde
@@ -20766,15 +20781,6 @@ Inside a shine drawing in the sand near the lighthouse
 
 Inside a statue
 = Bir heykelin içinde
-
-Inside a torch
-= Bir meşalenin içinde
-
-Inside a trophy
-= Bir kupanın içinde
-
-Inside a vase
-= Bir vazonun içinde
 
 Inside a wardrobe
 = Bir gardırobun içinde
@@ -21412,29 +21418,17 @@ Nayru's Pearl
 Near Chu Jelly Juice Shop
 = Chu Jelly Juice Shop yakınında
 
-Near the Hall of Wealth
-= Hall of Wealth yakınında
-
 New Game +
 = Yeni Oyun +
 
-Next to Sam's bench
-= Sam'in sırasının yanında
-
 Next to a bookshelf
 = Bir kitaplığın yanında
-
-Next to a fireplace
-= Bir şöminenin yanında
 
 Next to the counter
 = Tezgâhın yanında
 
 Next to the door
 = Kapının yanında
-
-Next to the stairs
-= Merdivenlerin yanında
 
 Niko
 = Niko
@@ -21471,9 +21465,6 @@ On a ledge near the towers building
 
 On a platform at the top of a palm tree
 = Bir palmiye ağacının tepesindeki platformun üstünde
-
-On a shelf
-= Bir rafın üstünde
 
 On a table
 = Bir masanın üstünde
@@ -23539,9 +23530,6 @@ Underwater following a school of blue fish
 Underwater following a school of red fish
 = Su altında, bir kırmızı balık sürüsünü takip ederek
 
-Underwater near the island with palm trees
-= Su altında, palmiyeli adanın yakınında
-
 Underwater near the wooden planks in the river
 = Su altında, nehirdeki tahta kalasların yakınında
 
@@ -23592,9 +23580,6 @@ Windfall Island: Received from Mila
 
 Windfall's Gang of Boys, The Killer Bees
 = Windfall'ın erkek çete üyeleri, Killer Bees
-
-Wizzrobe
-= Wizzrobe
 
 Yoshi unlocked
 = Yoshi açıldı
@@ -26063,9 +26048,6 @@ Zeni
 
 Cabin
 = Kabin
-
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption içindeki SaveFile.gwsave. Kaydın ham değerleri uydurma adlarla gösterilir ve olduğu gibi geri yazılır. Önce oyunu kapatın ve bir kopya saklayın.
 
 Act 1 currency
 = Perde 1 para birimi
@@ -28766,9 +28748,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = Oyun ekranı: hesap seviyesi ve deneyimi, rütbe, zorluk ile her sınıfın ve silahın seviyesi ve deneyimi. Oyun kaydın her baytını bir eksik yazar; bu geri alınır ve yeniden uygulanır, geri kalanı (kozmetikler, modlar, meydan okuma sayaçları) Ağaç düzenlemesi için açılır. Herkese açık bir kayıtta denetlendi
 
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= Oyun ekranı: 1. perdenin para birimi ve canları, 2. perdenin altını ve açılan paketler, oynama süresi. Kaydın ham değerleri uydurma adlarla gösterilir ve olduğu gibi geri yazılır. Herkese açık bir kayıtta denetlendi
-
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = Oyun ekranı: antimadde, sonsuzluk puanları, ebediyet puanları, gerçeklik makineleri ve arkasındaki sayaçlar (galaksiler, güçlendirmeler, replicanti, genleşme, avantaj puanları). Seçenekler > Kaydetme > Kaydı dosya olarak dışa aktar'dan metni açar (PC ve mobil biçimleri). Herkese açık örnek kayıtlarda denetlendi
 
@@ -29399,8 +29378,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
 = Oyun ekranı: tespihler, kabuk parçaları, maskeler, ipek, iğne, yetenekler, armalar, aletler ve eşyalar; kaydederken şifresi çözülür ve yeniden şifrelenir.
 
-Game screen: rupees, monster parts, max hearts and stamina, Korok seeds, boss counts, play time, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version. Checked on a public save
-= Oyun ekranı: rupi, canavar parçaları, azami kalpler ve dayanıklılık, Korok tohumları, patron sayıları, oynama süresi ve malzeme miktarları (oyunun 999 sınırında Üretim malzemelerini en üste çıkar düğmesiyle), yiyecek ve oklar adıyla. Herhangi bir oyun sürümünün Wii U ve Switch kayıtları. Herkese açık bir kayıtta denetlendi
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save
 = Oyun ekranı: skor, canlar, seviye, can, mana, dört istatistik, harcanacak puanlar ve her silahın cephanesi. Herkese açık bir kayıtta denetlendi
@@ -43379,3 +43356,579 @@ To add an item you don't have, type its name in the filter and set how many you 
 
 Pokédex
 = Pokédex
+
+Afternoon
+= Öğleden sonra
+
+Morning
+= Sabah
+
+Airport colour
+= Havaalanı rengi
+
+Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.
+= Animal Crossing: New Horizons kaydı: yanındaki başlık dosyasıyla çözüldü, kaydedilirken yeniden şifrelenir. İki dosyayı bir arada tutun.
+
+This Animal Crossing: New Horizons save is from a newer version of the game than the editor knows, so it isn't opened.
+= Bu Animal Crossing: New Horizons kaydı, düzenleyicinin bildiğinden daha yeni bir oyun sürümünden, bu yüzden açılmıyor.
+
+This looks like an Animal Crossing: New Horizons save, but the header file that opens it is missing or belongs to another save. Open main.dat with mainHeader.dat beside it, or personal.dat with personalHeader.dat beside it.
+= Bu bir Animal Crossing: New Horizons kaydına benziyor ama onu açan başlık dosyası eksik ya da başka bir kayda ait. main.dat dosyasını yanında mainHeader.dat ile, personal.dat dosyasını yanında personalHeader.dat ile açın.
+
+Bells carried
+= Taşınan Bells
+
+Bells in the bank
+= Bankadaki Bells
+
+Nook Miles
+= Nook Mili
+
+Hotel tickets
+= Otel biletleri
+
+Bond (%)
+= Bağ (%)
+
+Catchphrase
+= Slogan
+
+Choose an item for this slot before its count
+= Sayıdan önce bu yuva için bir eşya seçin
+
+Close the game first. Keep the header file (mainHeader.dat) beside this one: the save can't be read without it. Money, pockets, storage and recipes are in each resident's personal.dat, in the Villager0 to Villager7 folders.
+= Önce oyunu kapatın. Başlık dosyasını (mainHeader.dat) bunun yanında tutun: onsuz kayıt okunamaz. Para, cepler, depo ve tarifler, Villager0 ile Villager7 arasındaki klasörlerde her sakinin personal.dat dosyasındadır.
+
+Close the game first. Keep the header file (personalHeader.dat) beside this one: the save can't be read without it. Wrapped items are shown but not changed, and a changed item starts in its standard colour.
+= Önce oyunu kapatın. Başlık dosyasını (personalHeader.dat) bunun yanında tutun: onsuz kayıt okunamaz. Paketli eşyalar gösterilir ama değiştirilmez, değiştirilen bir eşya da standart rengiyle başlar.
+
+Close the game or emulator first. Key items and the map are not edited. Item names show in English.
+= Önce oyunu veya emülatörü kapatın. Anahtar eşyalar ve harita düzenlenmez. Eşya adları İngilizce görünür.
+
+Critical hit up plus
+= Kritik vuruş + (güçlü)
+
+Daisy Mae's price
+= Daisy Mae'in fiyatı
+
+Extra pockets
+= Ek cepler
+
+Pockets
+= Cepler
+
+Fills the first stack you have of each crafting material to 30, the most one slot holds. Materials you have none of are left alone.
+= Sahip olduğunuz her üretim malzemesinin ilk yığınını bir yuvanın üst sınırı olan 30'a tamamlar. Sizde olmayan malzemelere dokunulmaz.
+
+Five-shot burst
+= Beşli atış
+
+Five-shot burst plus
+= Beşli atış (güçlü)
+
+Handed in
+= Teslim edilen
+
+Hemisphere
+= Yarım küre
+
+Houses
+= Evler
+
+Known
+= Biliniyor
+
+Long throw
+= Uzun atış
+
+Long throw plus
+= Uzun atış (güçlü)
+
+Moving out
+= Taşınıyor
+
+Native flower
+= Yerli çiçek
+
+Native fruit
+= Yerli meyve
+
+Quick shot plus
+= Hızlı atış (güçlü)
+
+Resident
+= Sakin
+
+Shield guard up
+= Kalkan savunması +
+
+Shield guard up plus
+= Kalkan savunması + (güçlü)
+
+Shield surf up
+= Kalkan sörfü +
+
+Shield surf up plus
+= Kalkan sörfü + (güçlü)
+
+Turnip prices
+= Şalgam fiyatları
+
+Villagers
+= Köylüler
+
+game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows.
+= Wii U veya Switch oyunundan game_data.sav (her sürüm). Rupiler, kalpler, dayanıklılık, silahlar, yaylar, kalkanlar, zırhlar, atlar ve malzeme, yemek ve ok miktarları.
+
+main.dat: the island, turnip prices, villagers and house loans. Each resident's money and items are in personal.dat in their Villager folder.
+= main.dat: ada, şalgam fiyatları, köylüler ve ev kredileri. Her sakinin parası ve eşyaları kendi Villager klasöründeki personal.dat dosyasındadır.
+
+personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, storage, recipes and reactions. The island itself is in main.dat.
+= Bir Villager klasöründeki personal.dat: bir sakinin Bells'i, Nook Mili, cepleri, deposu, tarifleri ve tepkileri. Adanın kendisi main.dat dosyasındadır.
+
+{0}: one slot holds {1} at most
+= {0}: bir yuva en fazla {1} alır
+
+Auto or Manual save files from the Switch game: money, every character's class, level, stats, equipment and skills, the convoy, items, bonds and supports.
+= Switch oyununun Auto veya Manual kayıt dosyaları: para, her karakterin sınıfı, seviyesi, nitelikleri, ekipmanı ve becerileri, konvoy, eşyalar, bağlar ve destekler.
+
+Bond fragments
+= Bağ parçaları
+
+Bond rings
+= Bağ yüzükleri
+
+Close the game or emulator first. A new class starts at its first level, as in the game, unless you set the level too. Names show in English.
+= Önce oyunu veya emülatörü kapatın. Yeni sınıf, seviyeyi de değiştirmezseniz oyundaki gibi ilk seviyesinden başlar. Adlar İngilizce gösterilir.
+
+Convoy
+= Konvoy
+
+Copies
+= Kopya sayısı
+
+Emblem bonds
+= Amblem bağları
+
+Forge level
+= Dövme seviyesi
+
+Ingots
+= Külçeler
+
+Inherited skill 1
+= Devralınan beceri 1
+
+Inherited skill 2
+= Devralınan beceri 2
+
+Sets iron, steel and silver ingots to 9999, the most the game keeps.
+= Demir, çelik ve gümüş külçeleri oyunun tuttuğu en yüksek değer olan 9999 yapar.
+
+Supports
+= Destekler
+
+Unit
+= Birlik
+
+Uses
+= Kullanım
+
+With
+= Kiminle
+
+{0}: this character already knows a stronger version
+= {0}: bu karakter daha güçlü bir sürümünü zaten biliyor
+
+Game screens: Bells, Nook Miles, pockets, storage, recipes, reactions, turnip prices, villager friendship, house loans and the island's fruit, flower, airport colour and hemisphere, with a Max crafting materials button. Decrypted with the header file beside the save and encrypted again
+= Oyun ekranları: Bell, Nook Milleri, cepler, depo, tarifler, tepkiler, şalgam fiyatları, sakinlerin dostluğu, ev kredileri ve adanın meyvesi, çiçeği, havaalanı rengi ve yarım küresi, malzemeleri en üste çıkaran bir düğmeyle. Kaydın yanındaki başlık dosyasıyla çözülür ve yeniden şifrelenir
+
+Game screen: rupees, max hearts and stamina, Korok seeds, weapon, bow and shield durability and bonuses, armour upgrades and dyes, horse bonds, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version
+= Oyun ekranı: rupi, azami kalp ve dayanıklılık, Korok tohumları, silah, yay ve kalkanların sağlamlığı ve bonusları, zırh yükseltmeleri ve boyaları, at bağları ve malzeme (oyunun 999 sınırına çıkaran bir düğmeyle), yiyecek ve ok miktarları adlarıyla. Her sürümün Wii U ve Switch kayıtları
+
+main.dat and Villager0\personal.dat, each with its header file beside it (title id 01006F8002326000)
+= main.dat ve Villager0\personal.dat, her biri yanındaki başlık dosyasıyla (başlık kimliği 01006F8002326000)
+
+Game screen: money, bond fragments, difficulty and mode; every character's class, level, experience, skill points, stats, inherited skills and equipment; the convoy, items, ingots (with a Max crafting materials button), Emblem bonds, supports and bond rings
+= Oyun ekranı: para, bağ parçaları, zorluk ve mod; her karakterin sınıfı, seviyesi, deneyimi, beceri puanları, nitelikleri, devralınan becerileri ve ekipmanı; konvoy, eşyalar, külçeler (malzemeleri en üste çıkaran bir düğmeyle), Amblem bağları, destekler ve bağ yüzükleri
+
+Auto or Manual0 (title id 0100A6301214E000)
+= Auto veya Manual0 (başlık kimliği 0100A6301214E000)
+
+Level {0} is too high for this class, which ends at level {1}
+= Seviye {0} bu sınıf için çok yüksek, sınıf seviye {1} ile bitiyor
+
+By defeating a Klamber on a ship (1)
+= Bir gemideki Klamber'ı yenerek (1)
+
+By defeating a Klamber on a ship (2)
+= Bir gemideki Klamber'ı yenerek (2)
+
+Underwater near the island with palm trees (1)
+= Su altında, palmiyeli adanın yakınında (1)
+
+Underwater near the island with palm trees (2)
+= Su altında, palmiyeli adanın yakınında (2)
+
+By spraying the blue bird above the amphitheater (1)
+= Amfitiyatronun üstündeki mavi kuşu püskürterek (1)
+
+By spraying the blue bird above the amphitheater (2)
+= Amfitiyatronun üstündeki mavi kuşu püskürterek (2)
+
+Above a cloud in the Sand Bird level (1)
+= Sand Bird seviyesinde bir bulutun üstünde (1)
+
+Above a cloud in the Sand Bird level (2)
+= Sand Bird seviyesinde bir bulutun üstünde (2)
+
+Above a cloud in the Sand Bird level (3)
+= Sand Bird seviyesinde bir bulutun üstünde (3)
+
+Above a cloud in the Sand Bird level (4)
+= Sand Bird seviyesinde bir bulutun üstünde (4)
+
+Inside a basket near the entrance (1)
+= Girişin yanındaki bir sepetin içinde (1)
+
+Inside a basket near the entrance (2)
+= Girişin yanındaki bir sepetin içinde (2)
+
+Inside a basket near the entrance (3)
+= Girişin yanındaki bir sepetin içinde (3)
+
+Inside a basket on the beach (1)
+= Sahildeki bir sepetin içinde (1)
+
+Inside a basket on the beach (2)
+= Sahildeki bir sepetin içinde (2)
+
+Inside a basket on the beach (3)
+= Sahildeki bir sepetin içinde (3)
+
+By eating a blue butterfly with Yoshi near the sunflowers (1)
+= Yoshi ile ayçiçeklerinin yakınındaki mavi bir kelebeği yiyerek (1)
+
+By eating a blue butterfly with Yoshi near the sunflowers (2)
+= Yoshi ile ayçiçeklerinin yakınındaki mavi bir kelebeği yiyerek (2)
+
+Given by a dirty Noki near the left pool (1)
+= Sol havuzun yanındaki kirli bir Noki tarafından verilir (1)
+
+Given by a dirty Noki near the left pool (2)
+= Sol havuzun yanındaki kirli bir Noki tarafından verilir (2)
+
+Given by a dirty Noki near the lawn chairs (1)
+= Şezlongların yanındaki kirli bir Noki tarafından verilir (1)
+
+Given by a dirty Noki near the lawn chairs (2)
+= Şezlongların yanındaki kirli bir Noki tarafından verilir (2)
+
+Hidden in one of the set of seven brown tiles on the left side (1)
+= Sol taraftaki yedi kahverengi karo takımından birinde gizli (1)
+
+Hidden in one of the set of seven brown tiles on the left side (2)
+= Sol taraftaki yedi kahverengi karo takımından birinde gizli (2)
+
+By spraying a vase in the ancient Noki king's tomb (1)
+= Antik Noki kralının mezarındaki bir vazoyu püskürterek (1)
+
+By spraying a vase in the ancient Noki king's tomb (2)
+= Antik Noki kralının mezarındaki bir vazoyu püskürterek (2)
+
+At the top of a pillar in the underwater city (1)
+= Su altı şehrindeki bir sütunun tepesinde (1)
+
+At the top of a pillar in the underwater city (2)
+= Su altı şehrindeki bir sütunun tepesinde (2)
+
+At the top of a pillar in the underwater city (3)
+= Su altı şehrindeki bir sütunun tepesinde (3)
+
+At the top of a pillar in the underwater city (4)
+= Su altı şehrindeki bir sütunun tepesinde (4)
+
+By cleaning a Pianta after the bridge (1)
+= Köprüden sonraki bir Pianta'yı temizleyerek (1)
+
+By cleaning a Pianta after the bridge (2)
+= Köprüden sonraki bir Pianta'yı temizleyerek (2)
+
+By cleaning a Pianta near the fruit tree (1)
+= Meyve ağacının yanındaki bir Pianta'yı temizleyerek (1)
+
+By cleaning a Pianta near the fruit tree (2)
+= Meyve ağacının yanındaki bir Pianta'yı temizleyerek (2)
+
+Inside a M on the floor near the golden mushroom (1)
+= Altın mantarın yanındaki zemindeki M içinde (1)
+
+Inside a M on the floor near the golden mushroom (2)
+= Altın mantarın yanındaki zemindeki M içinde (2)
+
+Around the last platform (1)
+= Son platformun çevresinde (1)
+
+Around the last platform (2)
+= Son platformun çevresinde (2)
+
+Around the last platform (3)
+= Son platformun çevresinde (3)
+
+Around the last platform (4)
+= Son platformun çevresinde (4)
+
+Around the last platform (5)
+= Son platformun çevresinde (5)
+
+Around the last platform (6)
+= Son platformun çevresinde (6)
+
+Around the last platform (7)
+= Son platformun çevresinde (7)
+
+Around the last platform (8)
+= Son platformun çevresinde (8)
+
+Around the last platform (9)
+= Son platformun çevresinde (9)
+
+Inside a vase (1)
+= Bir vazonun içinde (1)
+
+Inside a vase (2)
+= Bir vazonun içinde (2)
+
+Inside a vase (3)
+= Bir vazonun içinde (3)
+
+Inside a vase (4)
+= Bir vazonun içinde (4)
+
+Inside a chandelier (1)
+= Bir avizenin içinde (1)
+
+Inside a chandelier (2)
+= Bir avizenin içinde (2)
+
+Inside a drawer (1)
+= Bir çekmecenin içinde (1)
+
+Inside a drawer (2)
+= Bir çekmecenin içinde (2)
+
+Inside a cup (1)
+= Bir fincanın içinde (1)
+
+Inside a cup (2)
+= Bir fincanın içinde (2)
+
+Inside a chest (1)
+= Bir sandığın içinde (1)
+
+Inside a chest (2)
+= Bir sandığın içinde (2)
+
+Inside a chest (3)
+= Bir sandığın içinde (3)
+
+Inside a chest (4)
+= Bir sandığın içinde (4)
+
+Inside a chest (5)
+= Bir sandığın içinde (5)
+
+Inside a chest (6)
+= Bir sandığın içinde (6)
+
+Inside a chest (7)
+= Bir sandığın içinde (7)
+
+By watering a plant (1)
+= Bir bitkiyi sulayarak (1)
+
+By watering a plant (2)
+= Bir bitkiyi sulayarak (2)
+
+By watering a plant (3)
+= Bir bitkiyi sulayarak (3)
+
+By watering a plant (4)
+= Bir bitkiyi sulayarak (4)
+
+By watering a plant (5)
+= Bir bitkiyi sulayarak (5)
+
+By watering a plant (6)
+= Bir bitkiyi sulayarak (6)
+
+By watering a plant (7)
+= Bir bitkiyi sulayarak (7)
+
+By watering a plant (8)
+= Bir bitkiyi sulayarak (8)
+
+By watering a plant (9)
+= Bir bitkiyi sulayarak (9)
+
+By watering a plant (10)
+= Bir bitkiyi sulayarak (10)
+
+By watering a plant (11)
+= Bir bitkiyi sulayarak (11)
+
+By watering a plant (12)
+= Bir bitkiyi sulayarak (12)
+
+By watering a plant (13)
+= Bir bitkiyi sulayarak (13)
+
+Inside a book (1)
+= Bir kitabın içinde (1)
+
+Inside a book (2)
+= Bir kitabın içinde (2)
+
+Gold Mouse captured (1)
+= Altın Fare yakalandı (1)
+
+Gold Mouse captured (2)
+= Altın Fare yakalandı (2)
+
+Inside a trophy (1)
+= Bir kupanın içinde (1)
+
+Inside a trophy (2)
+= Bir kupanın içinde (2)
+
+Inside a trophy (3)
+= Bir kupanın içinde (3)
+
+Inside a ceiling light (1)
+= Bir tavan lambasının içinde (1)
+
+Inside a ceiling light (2)
+= Bir tavan lambasının içinde (2)
+
+Inside a jar (1)
+= Bir kavanozun içinde (1)
+
+Inside a jar (2)
+= Bir kavanozun içinde (2)
+
+Inside a jar (3)
+= Bir kavanozun içinde (3)
+
+Inside a jar (4)
+= Bir kavanozun içinde (4)
+
+Inside a jar (5)
+= Bir kavanozun içinde (5)
+
+Inside a jar (6)
+= Bir kavanozun içinde (6)
+
+On a shelf (1)
+= Bir rafın üstünde (1)
+
+On a shelf (2)
+= Bir rafın üstünde (2)
+
+On a shelf (3)
+= Bir rafın üstünde (3)
+
+On a shelf (4)
+= Bir rafın üstünde (4)
+
+On a shelf (5)
+= Bir rafın üstünde (5)
+
+On a shelf (6)
+= Bir rafın üstünde (6)
+
+Inside a torch (1)
+= Bir meşalenin içinde (1)
+
+Inside a torch (2)
+= Bir meşalenin içinde (2)
+
+Darknut (1)
+= Darknut (1)
+
+Darknut (2)
+= Darknut (2)
+
+Wizzrobe (1)
+= Wizzrobe (1)
+
+Wizzrobe (2)
+= Wizzrobe (2)
+
+Postbox is wriggling (1)
+= Posta kutusu kıpırdıyor (1)
+
+Postbox is wriggling (2)
+= Posta kutusu kıpırdıyor (2)
+
+Postbox is wriggling (3)
+= Posta kutusu kıpırdıyor (3)
+
+At the top of the gate (1)
+= Kapının tepesinde (1)
+
+At the top of the gate (2)
+= Kapının tepesinde (2)
+
+At the top of the gate (3)
+= Kapının tepesinde (3)
+
+At the top of the gate (4)
+= Kapının tepesinde (4)
+
+At the top of the gate (5)
+= Kapının tepesinde (5)
+
+At the top of the gate (6)
+= Kapının tepesinde (6)
+
+Near the Hall of Wealth (1)
+= Hall of Wealth yakınında (1)
+
+Near the Hall of Wealth (2)
+= Hall of Wealth yakınında (2)
+
+Next to Sam's bench (1)
+= Sam'in sırasının yanında (1)
+
+Next to Sam's bench (2)
+= Sam'in sırasının yanında (2)
+
+Next to Sam's bench (3)
+= Sam'in sırasının yanında (3)
+
+Next to the stairs (1)
+= Merdivenlerin yanında (1)
+
+Next to the stairs (2)
+= Merdivenlerin yanında (2)
+
+Next to the stairs (3)
+= Merdivenlerin yanında (3)
+
+Next to the stairs (4)
+= Merdivenlerin yanında (4)
+
+At the base of the stage (1)
+= Sahnenin tabanında (1)
+
+At the base of the stage (2)
+= Sahnenin tabanında (2)
+
+Next to a fireplace (1)
+= Bir şöminenin yanında (1)
+
+Next to a fireplace (2)
+= Bir şöminenin yanında (2)
+
+Next to a fireplace (3)
+= Bir şöminenin yanında (3)
