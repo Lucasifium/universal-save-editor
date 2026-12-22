@@ -505,7 +505,7 @@ pub fn focus_ring(ctx: &egui::Context) {
 /// A "window" container for grouping related controls: a panel with a double-line edge.
 pub fn card<R>(ui: &mut egui::Ui, add: impl FnOnce(&mut egui::Ui) -> R) -> R {
     let fill = ui.visuals().faint_bg_color;
-    let out = egui::Frame::none().fill(fill).inner_margin(egui::Margin::same(14.0)).show(ui, |ui| {
+    let out = egui::Frame::none().fill(fill).inner_margin(egui::Margin::same(12.0)).show(ui, |ui| {
         ui.set_width(ui.available_width());
         // Not justified, even inside `ui.columns` (whose columns are): a justified label
         // spreads its wrapped lines across the width.
@@ -525,23 +525,14 @@ pub fn double_edge(ui: &egui::Ui, rect: egui::Rect, color: Color32) {
     p.rect_stroke(rect.shrink(3.5), Rounding::ZERO, Stroke::new(1.0_f32, ui.visuals().widgets.noninteractive.bg_stroke.color));
 }
 
-/// A card heading: small capitals in the accent colour.
+/// A card heading, in the accent colour.
 pub fn heading(ui: &egui::Ui, text: &str) -> egui::RichText {
-    egui::RichText::new(upper(text)).family(semibold_family()).size(size::CAPTION).extra_letter_spacing(1.2).color(fg(ui, ACCENT))
+    egui::RichText::new(text).family(semibold_family()).size(size::BODY).extra_letter_spacing(0.6).color(fg(ui, ACCENT))
 }
 
-/// `text` in capitals. Turkish keeps its dotted and dotless i apart.
-pub fn upper(text: &str) -> String {
-    if crate::i18n::current().code == "tr" {
-        return text.replace('i', "\u{0130}").replace('\u{0131}', "I").to_uppercase();
-    }
-    text.to_uppercase()
-}
-
-/// The small diamond drawn before a card heading.
-pub fn diamond(ui: &mut egui::Ui) {
-    let (rect, _) = ui.allocate_exact_size(egui::vec2(8.0, size::CAPTION), egui::Sense::hover());
-    let (c, r) = (rect.center(), 3.5);
+/// The small diamond drawn before a card heading, centred on `c` (in the card's margin).
+pub fn diamond(ui: &egui::Ui, c: egui::Pos2) {
+    let r = 2.5;
     let points = vec![egui::pos2(c.x, c.y - r), egui::pos2(c.x + r, c.y), egui::pos2(c.x, c.y + r), egui::pos2(c.x - r, c.y)];
     ui.painter().add(egui::Shape::convex_polygon(points, fg(ui, ACCENT), Stroke::NONE));
 }

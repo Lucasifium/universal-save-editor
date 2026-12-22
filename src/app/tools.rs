@@ -337,7 +337,7 @@ impl App {
         let mut open_file = false;
         let mut ask_delete: Option<usize> = None;
         modal(ctx, tr("Apply a preset"), |ui| {
-            ui.set_max_width(fit(ctx, 460.0));
+            ui.set_max_width(fit(ctx, 540.0));
             if pa.list.is_empty() && pa.opened.is_none() {
                 ui.label(tr("No presets yet."));
                 ui.weak(tr("Make some changes, then use Save changes as a preset (in the Changes panel or Tools \u{203A} Presets). Presets shared by others open with Open a preset file."));
