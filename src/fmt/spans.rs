@@ -16,6 +16,9 @@ pub enum Kind {
     Truth,
     /// A whole number between two limits.
     Number(i64, i64),
+    /// The same, written with a point behind it (`600.`). A fraction is dropped only when the
+    /// value is changed.
+    Dotted(i64, i64),
     /// One of these words.
     Word(&'static [&'static str]),
 }
@@ -45,6 +48,7 @@ impl Backend for Spans {
                 (Kind::Tick, Value::Bool(b)) => u8::from(*b).to_string(),
                 (Kind::Truth, Value::Bool(b)) => b.to_string(),
                 (_, Value::String(s)) => s.clone(),
+                (Kind::Dotted(..), v) => format!("{}.", v.as_i64().ok_or("expected a whole number")?),
                 (_, v) => v.as_i64().ok_or("expected a whole number")?.to_string(),
             };
             todo.extend(span.at.iter().map(|r| (r.clone(), text.clone(), &span.lengths)));
@@ -67,7 +71,7 @@ impl Backend for Spans {
         match self.spans[leaf].kind {
             Kind::Tick | Kind::Truth if v.is_boolean() => Ok(()),
             Kind::Tick | Kind::Truth => Err("must be true or false".into()),
-            Kind::Number(least, most) => match v.as_i64() {
+            Kind::Number(least, most) | Kind::Dotted(least, most) => match v.as_i64() {
                 Some(n) if (least..=most).contains(&n) => Ok(()),
                 _ => Err(format!("must be a whole number between {least} and {most}")),
             },
@@ -101,6 +105,10 @@ pub fn read(text: &[u8], kind: Kind) -> Option<Value> {
         Kind::Tick => matches!(s, "0" | "1").then(|| (s == "1").into()),
         Kind::Truth => matches!(s, "true" | "false").then(|| (s == "true").into()),
         Kind::Number(..) => s.parse::<i64>().ok().filter(|n| n.to_string() == s).map(Value::from),
+        Kind::Dotted(..) => {
+            let digits = !s.is_empty() && s.bytes().all(|b| b.is_ascii_digit() || b == b'.');
+            digits.then(|| s.split_once('.')?.0.parse::<i64>().ok().map(Value::from)).flatten()
+        }
         Kind::Word(all) => all.contains(&s).then(|| s.into()),
     }
 }

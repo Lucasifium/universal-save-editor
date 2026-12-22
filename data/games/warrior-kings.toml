@@ -1,0 +1,14 @@
+name = "Warrior Kings"
+tab = "Players"
+accent = [170, 120, 70]
+kind = "Warrior Kings save"
+markers = ["/Players/0/Player", "/Players/0/You"]
+subtitle = '''*.sav (one file per save, named after it) from <game folder>\saved. Food, wood and gold of every player on the map. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Players"
+path = "/Players"
+name = ["/Player"]
+cols = [["Food", "/Food"], ["Wood", "/Wood"], ["Gold", "/Gold"], ["Population", "/Population"], ["Enemies killed", "/Enemies killed"]]

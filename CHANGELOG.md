@@ -335,6 +335,29 @@
 - Ski-E-O! Ski Resort Tycoon: new screen for money, ticket price, experience, and the wage of the people you can hire.
 - Super Stunt Spectacular: new screen for points to spend, career level and best scores.
 - Adrenalin: Extreme Show: new screen for money.
+- Warrior Kings: new screen for food, wood and gold of every player on the map.
+- Gravity Circuit: new screen for money, rescue tokens, health and burst.
+- Afterimage: new screen for coins, health, mana, attack, defence, potions, ingredients, food and trade goods.
+- Yuppie Psycho: new screen for credits, and how many of each item you carry.
+- Shenmue III: new screen for money and training experience.
+- Alwa's Awakening: new screen for health, keys, orbs and magic.
+- Football Referee Simulator: new screen for money, level, points, followers, and what you own from the shop.
+- ANTONBLAST: new screen for points to spend, extra health, accessories, and the stages you have cleared.
+- Bendy and the Dark Revival: new screen for slugs, parts, batteries and other supplies, and upgrades.
+- Five Nights at Freddy's: Security Breach: new screen for security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores.
+- Resident Evil 6: new screen for skill points.
+- Castlevania: Lords of Shadow - Mirror of Fate HD: new screen for experience points, health, magic and ammo.
+- Castlevania: Lords of Shadow 2: new screen for experience points, potions and dodo eggs of both saves.
+- Chris Sawyer's Locomotion: new screen for money and loan of every company.
+- Divinity: Dragon Commander: new screen for gold and research points of every commander.
+- Tropico 3: new screen for the treasury, and the Swiss bank account once it holds money.
+- République: new screen for the money Hope can spend.
+- Warcraft II: Battle.net Edition: new screen for gold, lumber and oil of every player.
+- Command & Conquer: new screen for credits of every side.
+- Command & Conquer: Red Alert: new screen for credits of every side.
+- Command & Conquer: Yuri's Revenge: new screen for credits of every side.
+- Command & Conquer: Generals Zero Hour: new screen for money and general's points of every player.
+- StarCraft: new screen for minerals and gas of every player, in StarCraft and Brood War.
 
 ## 0.9.16
 

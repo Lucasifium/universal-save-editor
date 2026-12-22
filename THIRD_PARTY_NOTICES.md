@@ -68,6 +68,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Nickeno's Oblivion Converter (Oblivion Remastered `.sav` container layout and the stored-block packing; format notes only, no code copied)](https://github.com/nickeno/oblivion-converter) | nickeno | GPL-3.0 |
 | [ORSE (Oblivion Remastered `.sav` container layout; format notes only, no code copied)](https://github.com/Microb4ek/OblivionRemastered-save-editor-ORSE) | ORSE contributors | MIT |
 | [OpenRCT2 (RollerCoaster Tycoon 2 .SV6 chunk coding, the scrambled cash and the park field positions; the packing is reimplemented, not copied)](https://github.com/OpenRCT2/OpenRCT2) | OpenRCT2 developers | GPL-3.0 |
+| [bitser 1.2 (tags of the LÖVE serialiser's data; no code copied)](https://github.com/gvx/bitser) | Jasmijn Wellner | ISC |
+| [Command & Conquer source code (saved game layouts of Tiberian Dawn, Red Alert and Generals Zero Hour, and Red Alert's public key; no other code copied)](https://github.com/electronicarts) | Electronic Arts | GPL-3.0 |
+| [OpenLoco (Locomotion saved game layout: date, companies and text places; no code copied)](https://github.com/OpenLoco/OpenLoco) | OpenLoco developers | MIT |
 | [OpenXcom (save layout: funds, soldiers, base stores)](https://github.com/OpenXcom/OpenXcom) and [openxcom-save-editor (field names, checked on its sample)](https://github.com/aaronjacobs-chelt/openxcom-save-editor) | OpenXcom developers; OpenXCom Save Editor contributors | GPL-3.0; MIT |
 | [xcom2edi (X-COM saved game file layouts, funds in LIGLOB.DAT)](https://github.com/bovine/xcom2edi) | Jeff Lawson | BSD-3-Clause |
 | [Dragon-Age-Inquisition-Save-Format (Dragon Age: Inquisition save layout: file blocks, section order and the inventory, party and plot records, ported)](https://github.com/Jappi88/Dragon-Age-Inquisition-Save-Format) | Jappi88 | GPL-3.0 |

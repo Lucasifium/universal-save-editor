@@ -983,7 +983,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                 let name = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
                                 let name = table_row_name(t, name);
                                 // A name from the table is shown whole: "S.T.A.R.S. Badge" is no class path.
-                                let short = if t.names.iter().any(|(_, n)| *n == name) { name.clone() } else { short_item_name(&name) };
+                                let listed = t.names.iter().find(|(_, n)| *n == name).map(|(_, n)| crate::i18n::tr(n));
+                                let name = listed.map_or(name, str::to_string);
+                                let short = if listed.is_some() { name.clone() } else { short_item_name(&name) };
                                 // The search finds a row by the name it is shown with or by its id.
                                 if !q.is_empty() && !name.to_lowercase().contains(&q) && !raw.to_lowercase().contains(&q) {
                                     continue;
