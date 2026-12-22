@@ -2,7 +2,20 @@
 
 ## Unreleased
 
-- Horizon Zero Dawn, RimWorld, Core Keeper, Graveyard Keeper, Don't Starve Together, Vintage Story, Moonlighter, Persona 5 Royal, Final Fantasy VIII, Golden Sun: The Lost Age, Hollow Knight: Silksong and Pokémon Scarlet, Violet and Legends: Arceus have a Max crafting materials button. It fills your materials up to the most the game lets you hold.
+- Dragon Quest Builders 2: item changes in the pockets and the bag save again.
+- Dynasty Warriors 7 and Inscryption: some edits that were refused when saving now go through.
+- Castlevania saves from the Game Boy Advance no longer open as Hitman: Blood Money.
+- Zipped saves and large saves such as King's Bounty II open faster.
+- Starbound: add any item to your bags by name, learn techs and recipes, and pick which techs to use.
+- Kenshi: change faction relations, learn research, set weapon and armour grades, and put items into backpacks.
+- Oxygen Not Included: the map now opens for colonies where it said it couldn't be read.
+- Oxygen Not Included: give duplicants the traits, interests and skills you want, fill their health and food, clear their stress, and set how much every geyser gives.
+- Don't Starve and Don't Starve Together: add, swap and remove items in the inventory, backpack and chests, repair gear, freshen food, fill every stack of crafting materials and learn recipes. The season can be changed too.
+- Raft: add items to storage boxes by name, and learn the research table's recipes.
+- Project Zomboid: add or remove traits by name, heal wounds, cure the zombie infection, raise any skill, and bring dead characters back.
+- Core Keeper: click a slot to add, swap or remove any item by name. Skill levels, talents, worn gear, and buttons to repair everything and max your materials.
+- ARK: Survival Evolved: new screen for worlds and characters. Set stat levels, tamed creatures' levels and imprint, item stacks in every box, add items by name, and learn engrams.
+- Horizon Zero Dawn, RimWorld, Graveyard Keeper, Vintage Story, Moonlighter, Persona 5 Royal, Final Fantasy VIII, Golden Sun: The Lost Age, Hollow Knight: Silksong and Pokémon Scarlet, Violet and Legends: Arceus have a Max crafting materials button. It fills your materials up to the most the game lets you hold.
 - RimWorld: stacks of devilstrand, smokeleaf leaves and psychoid leaves now show under Other resources.
 
 ## 0.9.16

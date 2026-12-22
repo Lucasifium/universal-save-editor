@@ -420,37 +420,6 @@ pub(super) const WORLDBOX: Spec = Spec {
     }],
 };
 
-// ------------------------------------------------------------------ Core Keeper
-
-pub(super) const CK_SKILLS: &[(&str, &str)] = &[("0", "Mining"), ("1", "Running"), ("2", "Melee"), ("3", "Vitality"), ("4", "Crafting"), ("5", "Range"), ("6", "Gardening"), ("7", "Fishing"), ("8", "Cooking"), ("9", "Magic"), ("10", "Summoning")];
-
-pub(super) const CK_ITEMS: &[(&str, &str)] = &[("37", "Galaxite Mining Pick"), ("38", "Galaxite Shovel"), ("52", "Iron Fishing Rod"), ("55", "Galaxite Fishing Rod"), ("65", "Galaxite Sledge"), ("110", "Torch"), ("210", "Locked Copper Chest"), ("212", "Copper Key"), ("300", "Wall Dirt Block"), ("327", "Wall Limestone Block"), ("1246", "Pet Prince Slime Blob"), ("1500", "Copper Ore"), ("1522", "Octarine Ore"), ("1610", "Wood"), ("1640", "Fiber"), ("1648", "Scrap Part"), ("3510", "Jelly Fish"), ("5041", "Rusty Spoon"), ("5042", "Green Kelp"), ("5044", "Amber Fish Egg"), ("6581", "Speeder Boat"), ("7900", "Milk"), ("8301", "Orb Lantern"), ("8322", "Octarine Shield"), ("8340", "Swift Feather"), ("8341", "Azeos Swift Feather"), ("8384", "Bait Octopus Boss"), ("8404", "Octarine Backpack"), ("8504", "Iron Helm"), ("8514", "Octarine Helm"), ("8523", "Galaxite Helm"), ("8614", "Octarine Breast Armor"), ("8623", "Galaxite Breast Armor"), ("8652", "Alien Tech Breast Armor"), ("8704", "Iron Pants Armor"), ("8708", "Octarine Pants Armor"), ("8717", "Galaxite Pants Armor"), ("8727", "Tamer Pants Armor"), ("8808", "Remedaisy Necklace"), ("8839", "Fang Necklace"), ("8850", "Clot Ring"), ("8855", "Ring Of Rock"), ("8859", "Sky Ring"), ("8861", "Petal Ring"), ("8862", "Mold Ring"), ("8907", "Slippery Slime Sword"), ("8908", "Galaxite Sword"), ("9002", "Small Bomb"), ("9112", "Blowpipe"), ("9114", "Octarine Bow"), ("9119", "Bubble Gun"), ("9400", "Healing Potion"), ("9404", "Greater Healing Potion"), ("9500", "Cooked Soup"), ("9502", "Cooked Salad"), ("9503", "Cooked Wrap"), ("9504", "Cooked Steak"), ("9509", "Cooked Fillet"), ("9513", "Cooked Pan Curry"), ("1001", "Copper Bar"), ("1002", "Iron Bar"), ("1003", "Gold Bar"), ("1004", "Scarlet Bar"), ("1005", "Tin Bar"), ("1006", "Octarine Bar"), ("1007", "Galaxite Bar"), ("1008", "Solarite Bar"), ("1009", "Pandorium Bar"), ("1010", "Relucite Bar"), ("1025", "Glass Piece"), ("1030", "Plank"), ("1031", "Coral Wood Plank"), ("1032", "Gleam Wood Plank"), ("1505", "Tin Ore"), ("1510", "Iron Ore"), ("1520", "Gold Ore"), ("1521", "Scarlet Ore"), ("1523", "Galaxite Ore"), ("1524", "Solarite Ore"), ("1525", "Pandorium Ore"), ("1526", "Relucite Ore"), ("1600", "Ancient Gemstone"), ("1601", "Jungle Emerald"), ("1602", "Ocean Sapphire"), ("1603", "Desert Ruby"), ("1612", "Coral Wood"), ("1613", "Gleam Wood"), ("1630", "Slime"), ("1631", "Poison Slime"), ("1632", "Slippery Slime"), ("1633", "Magma Slime"), ("1641", "Wool"), ("1642", "Strolly Poly Plate"), ("1647", "Mechanical Part"), ("1649", "Cytoplasm"), ("1650", "Calcified Shell"), ("1651", "Blasting Dung"), ("1653", "Corrupted Alloy"), ("5616", "Ancient Feather"), ("5837", "Sea Shell"), ("5878", "Scarab Wingcover")];
-
-/// The ores, bars, woods, slimes and other plain materials, which all stack to 9999.
-const CK_MATERIALS: &[&str] = &["1001", "1002", "1003", "1004", "1005", "1006", "1007", "1008", "1009", "1010", "1025", "1030", "1031", "1032", "1500", "1505", "1510", "1520", "1521", "1522", "1523", "1524", "1525", "1526", "1600", "1601", "1602", "1603", "1610", "1612", "1613", "1630", "1631", "1632", "1633", "1640", "1641", "1642", "1647", "1648", "1649", "1650", "1651", "1653", "5616", "5837", "5878"];
-
-pub(super) const COREKEEPER: Spec = Spec {
-    name: "Core Keeper",
-    tab: "Character",
-    accent: (200, 140, 70),
-    kind: None,
-    markers: &["/characterGuid", "/skills", "/inventory"],
-    subtitle: "A character .json from AppData\\LocalLow\\Pugstorm\\Core Keeper\\Steam\\<id>\\saves. Skill experience, coins, health and inventory counts. Close the game before editing.",
-    tiles: &[("Ancient coins", "/coinAmount"), ("Max health", "/maxHealth")],
-    sections: &[],
-    lists: &[
-        List { title: "Skill experience", path: "/skills", shape: Shape::Array { id_key: "skillID", qty_keys: &["value"], empty: &[] }, names: CK_SKILLS, max: None },
-        List { title: "Inventory", path: "/inventory", shape: Shape::Array { id_key: "objectID", qty_keys: &["amount"], empty: &[] }, names: CK_ITEMS, max: Some(Max {
-            ids: CK_MATERIALS,
-            cap: 9999,
-            caps: &[],
-            estimate: false,
-            label: "", about: tx("Raises the ores, bars, gemstones, wood, planks, fiber, slime and other plain crafting materials you carry to 9999, the game's stack size. Boss and unique materials, equipment, food and keys are left alone."),
-        }) },
-    ],
-    tables: &[],
-};
-
 // ------------------------------------------------------------------ HoloCure
 
 pub(super) const HOLOCURE: Spec = Spec {

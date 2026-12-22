@@ -59,7 +59,10 @@ pub fn about(game: Game) -> &'static str {
         Game::PalworldWorld => super::palworld::ABOUT,
         Game::Enshrouded => super::enshrouded::ABOUT,
         Game::SevenDays => super::seven_days::ABOUT,
+        Game::KenshiSquad => super::kenshi::ABOUT,
         Game::DysonSphere => super::dyson_sphere::ABOUT,
+        Game::Ark => super::ark::ABOUT,
+        Game::CoreKeeper => super::core_keeper::ABOUT,
         Game::Astroneer => super::astroneer::ABOUT,
         Game::Ff16 => {
             "Raises every material in the Materials list to its stack size as the game's Items menu shows it: 99 for \
@@ -157,7 +160,10 @@ pub fn stacks(game: Game, cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
         Game::PalworldWorld => Ok(super::palworld::material_stacks(cx)),
         Game::Enshrouded => Ok(super::enshrouded::material_stacks(cx)),
         Game::SevenDays => Ok(super::seven_days::material_stacks(cx)),
+        Game::KenshiSquad => Ok(super::kenshi::material_stacks(cx)),
         Game::DysonSphere => Ok(super::dyson_sphere::material_stacks(cx)),
+        Game::Ark => Ok(super::ark::material_stacks(cx)),
+        Game::CoreKeeper => Ok(super::core_keeper::material_stacks(cx)),
         Game::Astroneer => Ok(super::astroneer::material_stacks(cx)),
         Game::EldenRing => Ok(elden_ring(cx)),
         Game::Andromeda => Ok(andromeda(cx)),
@@ -613,16 +619,7 @@ fn ffxv(cx: &GameCtx) -> Vec<Stack> {
 
 // ------------------------------------------------------------------ Starbound
 
-/// Item ids of the base game's crafting materials (ores, bars, cloth and parts). Most items
-/// stack to 1000 (the game's default stack size).
-const STARBOUND: [&str; 40] = [
-    "coalore", "copperore", "ironore", "silverore", "goldore", "platinumore", "titaniumore", "durasteelore", "tungstenore",
-    "uraniumore", "plutoniumore", "solariumore", "corefragmentore", "aegisaltore", "ferozoniumore", "violiumore",
-    "diamond", "copperbar", "ironbar", "silverbar", "goldbar", "platinumbar", "titaniumbar", "durasteelbar",
-    "tungstenbar", "solariumstar", "refinedaegisalt", "refinedferozium", "refinedviolium", "fabric", "leather", "silk",
-    "plantfibre", "wire", "glass", "bone", "cottonwool", "siliconboard", "volatilepowder", "phasematter",
-];
-
+/// Ores, bars, cloth and parts of the base game, each to its own largest stack.
 fn starbound(cx: &GameCtx) -> Vec<Stack> {
     let mut bags: Vec<String> = object_keys(cx, "/inventory/itemBags").into_iter().map(|k| format!("/inventory/itemBags/{}", pointer_escape(&k))).collect();
     if bags.is_empty() {
@@ -636,8 +633,8 @@ fn starbound(cx: &GameCtx) -> Vec<Stack> {
             // 1.0 and later wrap the stack in `content`.
             let base = if cx.get(&format!("{slot}/content/name")).is_some() { format!("{slot}/content") } else { slot };
             let name = cx.text(&format!("{base}/name")).unwrap_or_default();
-            if STARBOUND.contains(&name.as_str()) {
-                if let Some(s) = single(cx, format!("{base}/count"), name, 1000).filter(|s| s.have > 0) {
+            if let Some(it) = crate::fmt::starbound::extras::item(&name).filter(|i| i.material) {
+                if let Some(s) = single(cx, format!("{base}/count"), it.name.into(), it.stack).filter(|s| s.have > 0) {
                     out.push(s);
                 }
             }
@@ -1314,9 +1311,7 @@ mod tests {
 
     #[test]
     fn lists_have_no_duplicates() {
-        for list in [&ELDEN_RING[..], &STARBOUND[..]] {
-            assert_eq!(list.iter().collect::<HashSet<_>>().len(), list.len());
-        }
+        assert_eq!(ELDEN_RING.iter().collect::<HashSet<_>>().len(), ELDEN_RING.len());
         let er: HashSet<&str> = crate::fmt::er_items::GOODS.iter().map(|(_, n)| *n).collect();
         for n in ELDEN_RING {
             assert!(er.contains(n), "{n}");

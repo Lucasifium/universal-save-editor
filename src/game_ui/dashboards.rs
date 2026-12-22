@@ -1554,68 +1554,6 @@ pub fn subnautica(ui: &mut Ui, cx: &mut GameCtx) {
     });
 }
 
-pub fn oxygen_not_included(ui: &mut Ui, cx: &mut GameCtx) {
-    let accent = Color32::from_rgb(110, 180, 90);
-    let colony = cx.text("/Colony/Colony").unwrap_or_else(|| "Colony".into());
-    let cycles = cx.int("/Colony/Cycles").unwrap_or(0);
-    let n = cx.int("/Colony/Duplicants").unwrap_or(0);
-    hero(ui, accent, &colony, &trf("Cycle {0}  \u{00B7}  {1} duplicants  \u{00B7}  Oxygen Not Included", &[&cycles, &n]), |_| {});
-    if cx.get("/Worlds").is_some() {
-        let pages: Vec<String> = ["Duplicants", "Map", "Worlds & rockets"].iter().map(|s| s.to_string()).collect();
-        match super::pages(ui, "oni_tab", &pages) {
-            1 => return super::oni_map::map_tab(ui, cx),
-            2 => return super::oni_map::worlds_tab(ui, cx, accent),
-            _ => {}
-        }
-    }
-    let names = keys(cx, "/Duplicants");
-    panel(ui, "Duplicants", |ui| {
-        if names.is_empty() {
-            ui.weak(tr("No duplicants found in this save."));
-            return;
-        }
-        let t = tabs(ui, "oni_dupe", &names);
-        let base = join("/Duplicants", &names[t]);
-        let levels = format!("{base}/Klei.AI.AttributeLevels/saveLoadLevels");
-        let count = cx.get(&levels).and_then(Value::as_array).map_or(0, Vec::len);
-        ui.label(RichText::new(tr("Attributes")).strong());
-        egui::Grid::new(("oni_attr", t)).num_columns(3).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
-            ui.strong(tr("Attribute"));
-            ui.strong(tr("Level"));
-            ui.strong(tr("Experience"));
-            ui.end_row();
-            for i in 0..count {
-                let p = format!("{levels}/{i}");
-                ui.label(words(&cx.text(&format!("{p}/attributeId")).unwrap_or_default()));
-                cx.cell(ui, &format!("{p}/level"), 70.0);
-                cx.cell(ui, &format!("{p}/experience"), 110.0);
-                ui.end_row();
-            }
-        });
-        let resume = format!("{base}/MinionResume");
-        ui.add_space(6.0);
-        ui.horizontal(|ui| {
-            ui.label(tr("Total experience (skill points come from this):"));
-            cx.editor(ui, &format!("{resume}/totalExperienceGained"), 130.0);
-        });
-        let skills = keys(cx, &format!("{resume}/MasteryBySkillID"));
-        if !skills.is_empty() {
-            ui.add_space(6.0);
-            ui.label(RichText::new(tr("Skills learned")).strong());
-            ui.horizontal_wrapped(|ui| {
-                for s in &skills {
-                    let p = join(&format!("{resume}/MasteryBySkillID"), s);
-                    let mut on = cx.flag(&p);
-                    if crate::widgets::checkbox(ui, &mut on, words(s)).changed() {
-                        cx.set(&p, Value::Bool(on));
-                    }
-                }
-            });
-        }
-        ui.weak(tr("Attribute levels top out at 20 without mods. Everything else about a duplicant is in the Values tab."));
-    });
-}
-
 #[cfg(test)]
 mod hades_name_tests {
     #[test]
