@@ -65,6 +65,9 @@
 - Balatro: change the rank, suit, enhancement, edition and seal of any card in your deck, and the edition of your jokers. Runs played with Steamodded and big-number mods open too.
 - Slay the Spire: pick cards, relics and potions by name, upgrade the whole deck at once, and set energy, cards drawn and orb slots.
 - The Binding of Isaac: Rebirth: achievements, collectibles and challenges are listed by name, and completion marks can be set for each character. Several counters were showing the wrong number, and the first Rebirth's saves did not open. Both are fixed.
+- Dead Cells: a new screen for runes, Boss Stem Cells, blueprints by name, the Legendary Forge and Boss Rush. It opens saves from 2018 up to the current version.
+- Brotato: a new screen to unlock characters, items, weapons and Danger levels, and to change the run in progress.
+- Vampire Survivors: characters, stages, weapons, Arcanas and relics can be unlocked by name, and golden eggs set for each character.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.
 - Skyrim: raise the perks of all 18 skill trees, without perk points.
 - XCOM 2: move a soldier's weapon or armour to another tier.
@@ -81,6 +84,11 @@
 - Fallout 3 and New Vegas: add ammo, food, chems and crafting parts the character doesn't carry.
 - Morrowind: items and spells are listed by name and new ones can be added. Faction rank and reputation can be edited.
 - Oblivion: add base-game items and learn spells. Names in saves from a Russian Windows show in the right letters.
+- More saves of games without a screen open with their values readable: compressed data behind a game's own header, JSON hidden by a simple XOR key, Valve settings files and loosely written JSON. CRC-32, MD5 and SHA checksums are found and updated by themselves.
+- Value search can look for any type of number at once, and a second save can narrow the results. Names you give to values show up in the game's other saves too.
+- Compare with another save shows numbers for saves in the hex view, and can list only what is higher or lower.
+- The Values search box takes `=250`, `>100`, `<5` and `10..20`, and text saves have a find box.
+- A picture, archive or program opened by mistake is named as one.
 - Big saves open in about half the time and use far less memory, so more late-game X4: Foundations saves open in full. The browser version says when a file is too big for it.
 - RPG Maker: MZ, VX, VX Ace, 2000 and 2003 games get a full screen like MV and XP. Equipment, skills, items, variables and switches show by name when the game's folder is found, and skills, gear and party members can be added or removed.
 - Ren'Py: the shared `persistent` file has its own screen, with a button that unlocks the gallery and endings. Lists such as inventories show on the main screen, and saves from Ren'Py 7 open there too.
@@ -100,6 +108,8 @@
 - Super Mario Sunshine location names no longer show stray formatting codes.
 - More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
 - Final Fantasy XII The Zodiac Age: new game screen. Edit gil, levels, stats, jobs, licenses, gambits and gear, and set how many of every item and piece of loot you own.
+- Noita: every spell in your wands and bag shows by name. Swap it for another, make it always cast or give it unlimited uses, and change what your flasks and pouches hold.
+- Rogue Legacy 2: new screen for gold, ore, aether, the Living Safe, the heir's class, weapon, talent, spell and traits, New Game Plus and the house rules.
 
 ## 0.9.15
 

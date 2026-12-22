@@ -3,7 +3,7 @@ use crate::widgets::{ListBox, ScrollLock};
 use crate::i18n::{tr, trf};
 use crate::formats::{self, Content, Layer};
 use crate::platform;
-use crate::hex_view::{self, HexState, NumType, OffsetLabel};
+use crate::hex_view::{self, HexState, NamesFrom, NumType, OffsetLabel};
 use crate::json_view::{self, TreeCtx};
 use crate::names::{self, Names};
 use crate::settings::{self, Settings};
@@ -12,7 +12,7 @@ use crate::values_view::{self, Disp, Model, ViewCtx};
 use crate::widgets;
 use eframe::egui::{self, Color32, RichText, ScrollArea, TextEdit};
 use serde_json::{json, Value};
-use std::collections::{HashMap, HashSet};
+use std::collections::{BTreeMap, HashMap, HashSet};
 use std::path::{Path, PathBuf};
 
 mod help;
@@ -51,6 +51,7 @@ mod structured;
 mod side_panels;
 mod welcome;
 mod frame;
+mod text_view;
 mod modal;
 mod game_picker;
 #[cfg(not(target_os = "android"))]
@@ -87,6 +88,8 @@ enum Ask {
     SaveAs,
     Export,
     Compare,
+    /// A second save to test the places of a value search against.
+    RefineWith,
     BackupDir,
     Import,
     Patch,
@@ -299,6 +302,7 @@ pub struct App {
     game_find: String,
     game_find_idx: usize,
     focus_game_find: bool,
+    text_find: text_view::TextFind,
     /// Tree search: pointers kept for (search, model_gen, edit_gen).
     tree_visible: Option<(HashSet<String>, (String, u64, u64))>,
     /// "Show in Tree": the value to reveal and when that began.
@@ -489,6 +493,7 @@ impl App {
             game_find: String::new(),
             game_find_idx: 0,
             focus_game_find: false,
+            text_find: text_view::TextFind::default(),
             tree_visible: None,
             tree_reveal: None,
             raw_text: String::new(),
@@ -574,6 +579,7 @@ impl App {
             Ask::SaveAs => (tr("Save a copy as"), file_browser::Mode::SaveFile),
             Ask::Export => (tr("Export decoded data as"), file_browser::Mode::SaveFile),
             Ask::Compare => (tr("Compare with which save?"), file_browser::Mode::OpenFile),
+            Ask::RefineWith => (tr("Check against which save?"), file_browser::Mode::OpenFile),
             Ask::BackupDir => (tr("Keep backups in which folder?"), file_browser::Mode::Folder),
             Ask::Import => (tr("Import which edited data?"), file_browser::Mode::OpenFile),
             Ask::Patch => (tr("Open which patch file (.savepatch)?"), file_browser::Mode::OpenFile),
@@ -632,6 +638,7 @@ impl App {
             }
             Ask::Export => self.export_to(&p),
             Ask::Compare => self.compare_with(p),
+            Ask::RefineWith => self.refine_with(&p),
             Ask::Import => self.import_from(&p),
             Ask::Patch => self.load_patch_file(&p),
             Ask::PresetFile => self.open_preset_file(&p),

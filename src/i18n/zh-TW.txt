@@ -747,6 +747,421 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
+
+Unlock every blueprint found
+= 解鎖所有已找到的藍圖
+
+Pays off the blueprints already handed to the Collector, and adds no others.
+= 付清已交給收藏家的藍圖，不會加入其他藍圖。
+
+Unlock every blueprint
+= 解鎖所有藍圖
+
+Every weapon, skill, mutation, aspect, outfit, head and upgrade. Those from an expansion need that expansion installed.
+= 所有武器、技能、突變、面相、服裝、頭部和升級。來自擴充內容的項目需要安裝該擴充內容。
+
+Handed in. Cells put in so far: {0}
+= 已上交。目前投入的細胞：{0}
+
+A ticked blueprint is paid off, so the item turns up in runs. Outfits and heads can be worn at the Tailor.
+= 勾選的藍圖已付清，對應物品會在流程中出現。服裝和頭部可在裁縫處更換。
+
+Finish the Legendary Forge
+= 完成傳奇熔爐
+
+Puts in the cells for all three qualities: 500, 3,000 and 10,000.
+= 投入全部三種品質所需的細胞：500、3,000 和 10,000。
+
+Legendary Forge
+= 傳奇熔爐
+
+Cells for quality {0}
+= 品質 {0} 的細胞
+
+Each quality has to be full before the next one can be raised.
+= 每種品質填滿後才能提升下一種。
+
+Unlock all of Boss Rush
+= 解鎖全部 Boss Rush
+
+Opens every Boss Rush stage and every part of its statue.
+= 開放 Boss Rush 的所有階段和雕像的所有部件。
+
+Boss Rush
+= Boss Rush
+
+Stages unlocked: {0} of {1}
+= 已解鎖階段：{0}/{1}
+
+Statue parts unlocked: {0} of {1}
+= 已解鎖雕像部件：{0}/{1}
+
+Stage {0}
+= 階段 {0}
+
+Gold for the next run
+= 下一局的金幣
+
+Boss Stem Cells active
+= 已啟用的 Boss 幹細胞
+
+Runs won
+= 通關次數
+
+Next run
+= 下一局
+
+Runs won in a row
+= 連續通關次數
+
+Outfit
+= 服裝
+
+Gold is what the Gold Reserves upgrade carried over from the last run. Boss Stem Cells set the difficulty, so activate only as many as you own.
+= 金幣是 Gold Reserves 升級從上一局保留下來的數量。Boss 幹細胞決定難度，啟用數量不要超過擁有的數量。
+
+Runes and Boss Stem Cells
+= 符文和 Boss 幹細胞
+
+Boss Stem Cells
+= Boss 幹細胞
+
+Runes open new paths between biomes. Each Boss Stem Cell makes one more difficulty available.
+= 符文會打開生態群系之間的新路線。每個 Boss 幹細胞會多開放一個難度。
+
+Get every rune
+= 取得所有符文
+
+All the runes and the Training Room key. Boss Stem Cells are left as they are.
+= 所有符文和訓練室鑰匙。Boss 幹細胞保持不變。
+
+Most gold in a run
+= 單局最多金幣
+
+Most cells in a run
+= 單局最多細胞
+
+Cells earned
+= 獲得的細胞
+
+Cells spent
+= 花費的細胞
+
+Cells lost
+= 失去的細胞
+
+Flasks used
+= 使用的藥瓶
+
+Curses survived
+= 熬過的詛咒
+
+Teleports used
+= 使用傳送次數
+
+Cursed chests opened
+= 打開的詛咒寶箱
+
+Daily runs won
+= 每日挑戰通關次數
+
+Timed doors reached
+= 及時抵達的限時門
+
+No-hit doors reached
+= 抵達的無傷門
+
+HP Regeneration
+= 生命再生
+
+Life Steal
+= 生命竊取
+
+Melee Damage
+= 近戰傷害
+
+Ranged Damage
+= 遠程傷害
+
+Elemental Damage
+= 元素傷害
+
+Attack Speed
+= 攻擊速度
+
+Crit Chance
+= 暴擊率
+
+Engineering
+= 工程學
+
+Range
+= 範圍
+
+Bagged materials
+= 袋中的材料
+
+These are the stats before the bonuses a weapon class or an item works out during a wave.
+= 這是未計入武器類別或物品在波次中產生的加成的屬性。
+
+Danger levels
+= 危險等級
+
+Unlock Danger 5 for every character
+= 為所有角色解鎖危險 5
+
+Every character in the save can be played on any Danger level, on every map listed for them.
+= 存檔中的每個角色都能在其列出的所有地圖上以任意危險等級遊玩。
+
+The highest Danger level each character can be started on. The game goes up to Danger 5.
+= 每個角色可以選擇的最高危險等級。遊戲最高為危險 5。
+
+Covers the base game and every expansion this save already has something from.
+= 包括基礎遊戲，以及此存檔中已有內容的每個擴充內容。
+
+A ticked character can be picked for a run.
+= 勾選的角色可在開局時選擇。
+
+Unlock every character
+= 解鎖所有角色
+
+A ticked item can turn up in the shop and in crates.
+= 勾選的物品會出現在商店和箱子中。
+
+Unlock every item
+= 解鎖所有物品
+
+A ticked weapon can turn up in the shop.
+= 勾選的武器會出現在商店中。
+
+Unlock every weapon
+= 解鎖所有武器
+
+Enemies killed from afar
+= 遠距離擊殺的敵人
+
+Materials collected
+= 收集的材料
+
+Trees killed
+= 摧毀的樹
+
+Steps taken
+= 走過的步數
+
+Runs started
+= 開始的局數
+
+Dig sites dug up
+= 挖開的挖掘點
+
+{0}: {1} golden eggs
+= {0}：{1} 個金蛋
+
+Each number is how many eggs went into that stat. The character's total and the save's total follow.
+= 每個數字表示該屬性用了多少個蛋。角色總數和存檔總數會一起更新。
+
+A ticked character can be played. Characters from an expansion need that expansion installed.
+= 勾選的角色可以使用。擴充內容中的角色需要安裝該擴充內容。
+
+Stages
+= 關卡
+
+Stages from an expansion need that expansion installed.
+= 擴充內容中的關卡需要安裝該擴充內容。
+
+Unlock every stage
+= 解鎖所有關卡
+
+Hyper mode can be turned on for a ticked stage.
+= 勾選的關卡可以開啟超級模式。
+
+Unlock every Hyper mode
+= 解鎖所有超級模式
+
+Weapons and passive items
+= 武器和被動道具
+
+A ticked one can be offered when you level up. Evolutions need no unlocking, so they aren't listed.
+= 勾選的內容會在升級時出現。進化武器無需解鎖，因此未列出。
+
+Arcanas also need the Randomazzo relic, and Darkanas the Darkasso.
+= 秘法卡還需要遺物 Randomazzo，Darkana 還需要 Darkasso。
+
+Unlock every Arcana
+= 解鎖所有秘法卡
+
+Relics open up parts of the game such as Arcanas, Limit Break and new stages, so tick only what you want to skip ahead to.
+= 遺物會開放秘法卡、Limit Break 和新關卡等內容，只勾選你想提前開放的。
+
+Every save starts with this one.
+= 每個存檔一開始就有。
+
+Dead Cells save: its checksum and compression are handled for you. A run in progress is kept as it is, so change things between runs.
+= Dead Cells 存檔：校驗和與壓縮會自動處理。進行中的一局保持原樣，請在兩局之間修改。
+
+Game screen: characters, items and weapons unlocked by name, the highest Danger level of every character, and the materials, level and stats of the run in progress
+= 遊戲介面：按名稱解鎖角色、物品和武器，每個角色的最高危險等級，以及目前一局的材料、等級和屬性
+
+Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forge, Boss Rush, outfits and statistics. The checksum is worked out again on save
+= 遊戲介面：符文、Boss 幹細胞、按名稱列出的所有藍圖、傳奇熔爐、Boss Rush、服裝和統計。儲存時重新計算校驗和
+
+Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name. The checksum is worked out again on save.
+= 遊戲介面：金幣、強化等級、金蛋，以及按名稱列出的所有角色、關卡、武器、秘法卡和遺物。儲存時重新計算校驗和。
+
+# # src/game_ui/brotato.rs
+
+Brotato
+= Brotato
+
+Dead Cells
+= Dead Cells
+
+Crash Zone
+= Crash Zone
+
+The Abyss
+= The Abyss
+
+The Jungle
+= The Jungle
+
+# # src/game_ui/dead_cells.rs
+
+Weapons and skills
+= 武器和技能
+
+Mutations
+= 突變
+
+Aspects
+= 面相
+
+Newer additions
+= 較新的內容
+
+# src/game_ui/noita.rs
+
+A full flask or pouch holds 1000.
+= 裝滿的藥瓶或粉末袋容量為 1000。
+
+Always cast
+= 始終施放
+
+Container
+= 容器
+
+Every spell already has unlimited uses.
+= 所有法術已是無限次數。
+
+Every spell in your wands and your bag can be cast without running out.
+= 法杖和背包中的所有法術都可以無限次施放。
+
+Flasks and pouches
+= 藥瓶與粉末袋
+
+Heal fully
+= 完全治療
+
+Health and gold
+= 生命值與金幣
+
+Health is already full.
+= 生命值已滿。
+
+Keep the capacity at least as high as the last slot in use. A spell set to always cast goes off with every shot.
+= 容量至少要等於最後一個已用欄位的編號。設為「始終施放」的法術會隨每次射擊觸發。
+
+Noita
+= Noita
+
+Powder pouch
+= 粉末袋
+
+Sets health to the maximum.
+= 將生命值設為最大值。
+
+Spells in the bag
+= 背包中的法術
+
+The game shows health as 25 times the number stored here.
+= 遊戲顯示的生命值是此處數值的 25 倍。
+
+This wand has no spells.
+= 這根法杖沒有法術。
+
+Unlimited uses for every spell
+= 所有法術無限次數
+
+Uses left
+= 剩餘次數
+
+player.xml from the save00 folder. Close the game first.
+= save00 資料夾中的 player.xml。請先關閉遊戲。
+
+Game screen: gold and health, each wand's statistics, every spell in your wands and bag by name (swap it for another, set its uses or make it always cast), and what the flasks and powder pouches hold (player.xml)
+= 遊戲畫面：金幣和生命值，每根法杖的屬性，法杖和背包中的所有法術（按名稱顯示，可換成其他法術、設定次數或始終施放），以及藥瓶和粉末袋的內容（player.xml）
+
+# src/game_ui/simple: Rogue Legacy 2
+
+Aether
+= 乙太
+
+Burdens needed (1 = normal)
+= 所需負擔（1 = 正常）
+
+Enemy damage (1 = normal)
+= 敵人傷害（1 = 正常）
+
+Enemy health (1 = normal)
+= 敵人生命值（1 = 正常）
+
+First trait
+= 第一個特質
+
+Second trait
+= 第二個特質
+
+Game screen: gold, ore, aether and the Living Safe, the heir's name, class, weapon, talent, spell and traits, New Game Plus and the house rules (Player.rc2dat). The other files open as .NET data with every value by name
+= 遊戲畫面：金幣、礦石、乙太和活體保險箱，繼承人的名字、職業、武器、天賦、法術和特質，New Game Plus 以及自訂規則（Player.rc2dat）。其他檔案以 .NET 資料開啟，每個值都有名稱
+
+Gold given to Charon
+= 交給卡戎的金幣
+
+Gold in the Living Safe
+= 活體保險箱中的金幣
+
+Heir's name
+= 繼承人的名字
+
+Highest New Game Plus beaten
+= 已通關的最高 New Game Plus
+
+House rules
+= 自訂規則
+
+House rules on
+= 啟用自訂規則
+
+No contact damage
+= 無接觸傷害
+
+No trait
+= 無特質
+
+No traits
+= 關閉特質
+
+Speed while aiming (1 = normal)
+= 瞄準時的速度（1 = 正常）
+
+Talent
+= 天賦
+
+Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules. Close the game first.
+= Player.rc2dat，位於 AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves （.NET BinaryFormatter，原位修改）。金幣、礦石和乙太，目前的繼承人以及自訂規則。請先關閉遊戲。
+
 # src/formats.rs
 
 Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
@@ -2666,9 +3081,6 @@ Bring it back from Value search
 Watches the file and refines with the test chosen in Value search as soon as the game writes it again
 = 監視檔案，遊戲一再次寫入就立即按「數值搜尋」中選定的條件篩選
 
-No luck? Try another number type, or
-= 沒找到？試試其他數字型別，或者
-
 The game saved, but you have unsaved changes here, so refining stopped. Revert or save them, then refine.
 = 遊戲已儲存，但這裡有未儲存的更改，因此篩選已停止。請還原或儲存更改，然後再篩選。
 
@@ -3162,7 +3574,6 @@ Progress to next level
 
 A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
 = Morrowind 的 .ess 存檔：等級、金幣、八項屬性、全部 27 項技能、生命、疲勞和魔法、派系階級、攜帶的物品和法術。可以新增物品和法術。
-
 
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = 來自 AppData\LocalLow\niceplay games\Potion Craft\SavesSteam 的 .pcsave（分為兩部分顯示：存檔名稱與天數，以及遊戲狀態）。編輯前請關閉遊戲。
@@ -4523,7 +4934,6 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 # game screens (translation audit)
 An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
 = Oblivion 的 .ess 存檔：等級、金幣、八項屬性、全部 21 項技能、基礎生命、攜帶的物品和法術。可以新增物品和法術。
-
 
 (empty slot)
 = （空槽位）
@@ -8070,9 +8480,6 @@ Health (Endurance pool)
 
 Health (maximum)
 = 生命值(上限)
-
-Health (shown value = stored x 25)
-= 生命值(顯示值 = 儲存值 x 25)
 
 Health (stored)
 = 生命值(儲存值)
@@ -12212,9 +12619,6 @@ The large key
 The level follows from experience; points not yet spent can be spent in the game. Vitality is the current value.
 = 等級由經驗決定；未使用的點數可在遊戲中使用。活力為目前值。
 
-The lists themselves are in the Tree tab.
-= 清單本身在「樹」標籤頁中。
-
 The load menu shows the name, LV and time from undertale.ini in the same folder; the game itself loads file0.
 = 讀取選單顯示同資料夾中 undertale.ini 的名稱、LV 和時間；遊戲本身載入 file0。
 
@@ -14135,12 +14539,6 @@ Chapter 1
 Character & ship
 = 角色與船
 
-Characters bought
-= 已購買角色
-
-Characters unlocked
-= 已解鎖角色
-
 Charm notches
 = 護符槽
 
@@ -15069,9 +15467,6 @@ Item
 
 Item upgrades
 = 物品升級
-
-Items found
-= 已找到的物品
 
 JSON
 = JSON
@@ -16159,9 +16554,6 @@ Stagecoach armour
 Stagecoach wheels
 = 馬車車輪
 
-Stages unlocked
-= 已解鎖關卡
-
 Stalwart Shell
 = Stalwart Shell
 
@@ -16506,12 +16898,6 @@ Weapon AT
 
 Weapon Modding
 = 武器改裝
-
-Weapons found
-= 已發現武器
-
-Weapons unlocked
-= 已解鎖武器
 
 Weaversong
 = Weaversong
@@ -28403,9 +28789,6 @@ Game screen: coins, each brother's level, experience, HP, BP, Power, Defense, Sp
 Game screen: coins, extra prestige, landing permissions, and the health, food, water, oxygen, sleep and morale of every colonist and the condition of every bot. Checked on public saves
 = 遊戲畫面：硬幣、額外聲望、著陸許可，以及每位殖民者的生命值、食物、水、氧氣、睡眠和士氣，還有每個機器人的狀況。已在公開存檔上檢查
 
-Game screen: coins, power-up ranks and what's unlocked; the checksum is worked out again on save.
-= 遊戲畫面：硬幣、強化道具等級和已解鎖內容；儲存時會重新計算總和檢查碼。
-
 Game screen: coins, removal and reroll tokens, spins, the floor, the rent due and the run's progress. The save's JSON lines are opened as one object keyed by each node's path and written back line by line. Checked on a public save
 = 遊戲畫面：硬幣、移除和重擲代幣、旋轉次數、樓層、應付租金和本次遊玩的進度。存檔中的 JSON 行會作為一個以各節點路徑為鍵的物件開啟，並逐行寫回。已在公開存檔上檢查
 
@@ -28666,9 +29049,6 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save
 = 遊戲畫面：金幣、寶石、設施和武器材料，以及每位武將的攻擊、防禦、生命和武器適性星級。加密的存檔會被開啟，並保持兩個總和檢查碼正確。已在公開存檔上檢查
-
-Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save
-= 遊戲畫面:player.xml 中的金幣、生命值、每根法杖的屬性(法力、容量、充能、施放延遲、散射)及其法術的剩餘使用次數。已在公開存檔上檢查
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save
 = 遊戲畫面：金幣、鐵、鋼、血、jotunjarn、礦石和 bloodstone、已發現的秘密以及已完成的遊玩次數。純 JSON；已在公開存檔上檢查
@@ -29252,9 +29632,6 @@ Neighborhood.iff (one per neighbourhood: UserData, UserData2 …)
 OKAMI (all 30 save slots in one file)
 = OKAMI（全部 30 個存檔位都在一個檔案中）
 
-Opens as .NET data: gold (GoldCollected), ore (EquipmentOreCollected) and aether (RuneOreCollected) in Player.rc2dat, with every other value by name. Values are changed in place; there is no checksum
-= 以 .NET 資料開啟：Player.rc2dat 中的金幣（GoldCollected）、礦石（EquipmentOreCollected）和以太（RuneOreCollected），其他所有數值按名稱列出。數值就地修改；沒有總和檢查碼
-
 Opens as JSON (with its byte-order mark kept): the session in each slot, every value by name. Most numbers are stored as text ("4355"), so keep them in quotes
 = 以 JSON 開啟（保留其位元組序標記）：每個存檔位中的會話，每個數值按名稱列出。大多數數字以文字形式儲存（"4355"），因此請保留引號
 
@@ -29287,9 +29664,6 @@ Opens as JSON: party, recruited stars, items, runes and story flags, every value
 
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists). Checked on a public save
 = 以 JSON 開啟：十六進位標頭和 base64 外層會被移除並重新套上，因此每個數值都依名稱顯示（生命值和特殊升級、鑰匙、死亡次數、遊戲時間，以及打包的房間、Boss 和物品清單）。已在公開存檔上檢查
-
-Opens as JSON: the run in progress and the progress file, every value by name
-= 以 JSON 開啟：進行中的遊玩和進度檔案，每個數值按名稱列出
 
 Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
 = 以 JSON 開啟：解鎖項、進度和屬性，每個數值按名稱列出。存檔的 AES 加密會被去除，並在儲存時重新套上
@@ -29395,9 +29769,6 @@ The emulator's save folder: Snes9x keeps <ROM name>.srm in Saves\\, bsnes and hi
 
 The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next to the ROM (or in the save folder set in their options)
 = 模擬器的存檔資料夾：mGBA 和 VisualBoyAdvance-M 將 <ROM name>.sav 儲存在 ROM 旁邊（或其選項中設定的存檔資料夾內）
-
-The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept
-= 存檔的 SHA-1 總和檢查碼與 zlib 壓縮都會被處理，因此解包後的資料可在十六進位檢視中修改，或透過數值搜尋查詢（cells、金幣），並儲存回去讓遊戲接受。
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 會解包以供數值搜尋（查詢一個你知道的數字，然後修改它）；儲存時重新打包
@@ -30089,9 +30460,6 @@ type a name for the backup
 {0} other files (routes, tutorials, run info) are in the pack too: Tools › Open another file in this archive.
 = 包中還有 {0} 個其他檔案（路線、教程、流程資訊）：工具 › 開啟此壓縮包中的其他檔案。
 
-{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left.
-= 有 {0} 個位置存有這個數字。在遊戲中改變它（花掉或賺取一些），儲存後輸入新數字並點選「篩選」。重複直到只剩幾個。
-
 {0} s. Big saves take a moment.
 = {0} 秒。較大的存檔需要一點時間。
 
@@ -30244,7 +30612,6 @@ YoRHa
 # src/fmt/*.rs file notes, Bonus stat, Broken
 Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
 = Oblivion .ess 存檔的等級、金幣、屬性、技能、基礎生命、攜帶的物品和法術。可以新增物品和法術。
-
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = 這是角色檔案。在存檔資料夾中，遊戲會改為從 .sav 載入玩家：請開啟那個檔案（player.bic 會隨之更新）。
@@ -37455,7 +37822,6 @@ Tick a spell to learn it, as if the character had read its spell tome. Known spe
 The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
 = 角色自身的數值，不含裝備和技能加成。生命值、法力和耐力從 100 開始，每升一級其中一項增加 10。每次選擇耐力，遊戲會把負重增加 5。
 
-
 Text encoding
 = 文字編碼
 
@@ -39528,9 +39894,6 @@ This looks like an encrypted Kingdom Hearts III save, but the Steam account that
 FANTASIAN Neo Dimension save: one save slot is open, decrypted (Tools › Open another file in this archive lists the others). It is encrypted again on save and the other slots are left as they were.
 = FANTASIAN Neo Dimension 存檔：已解密並開啟一個存檔位（工具 › 開啟此壓縮包中的其他檔案 可列出其他存檔位）。儲存時重新加密，其他存檔位保持不變。
 
-Dead Cells save: its checksum and compression are handled for you. The values inside are hxbit binary data, so use the value search to find gold or cells.
-= 死亡細胞存檔：校驗和與壓縮會自動處理。其中的值是 hxbit 二進位制資料，請用數值搜尋查詢金幣或細胞。
-
 DOOM Eternal save: decrypted with your Steam account and encrypted again on save. game.details carries a checksum the editor doesn't work out, so change values in profile.bin. Close the game first and turn Steam Cloud off for it.
 = 毀滅戰士：永恆存檔：已用你的 Steam 帳戶解密，儲存時重新加密。game.details 帶有編輯器不計算的校驗和，所以請在 profile.bin 中修改數值。請先關閉遊戲併為它關閉 Steam 雲。
 
@@ -39651,7 +40014,6 @@ Carry weight
 
 Dragon souls
 = 龍魂
-
 
 Arrows and bolts
 = 箭矢和弩箭
@@ -40825,33 +41187,6 @@ Shuffle
 
 Uses left (-1: unlimited)
 = 剩餘使用次數(-1:無限)
-
-player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
-= save00 資料夾中的 player.xml(請先關閉遊戲)。金幣與生命值(遊戲顯示的是儲存值的 25 倍)、每根法杖的屬性以及每個法術的剩餘使用次數。此處不能新增或移除法杖的法術(依其在攜帶物品中的欄位;放藥瓶的欄位為空),且其容量不得小於法術數量。天賦是檔案內的實體,位於樹中。
-
-Slot 1 spells
-= 欄位 1 的法術
-
-Slot 2 spells
-= 欄位 2 的法術
-
-Slot 3 spells
-= 欄位 3 的法術
-
-Slot 4 spells
-= 欄位 4 的法術
-
-Slot 5 spells
-= 欄位 5 的法術
-
-Slot 6 spells
-= 欄位 6 的法術
-
-Slot 7 spells
-= 欄位 7 的法術
-
-Slot 8 spells
-= 欄位 8 的法術
 
 # src/game_ui/last_epoch.rs
 
@@ -42699,6 +43034,114 @@ These are the game's own variable names; values inside characters or other objec
 
 Ren'Py persistent data
 = Ren'Py 共用資料
+
+All differences
+= 所有差異
+
+Another save of this game has {0} named values, but it isn't the same size, so they may sit elsewhere in this one.
+= 此遊戲的另一個存檔有 {0} 個已命名的值，但大小不同，它們在這個存檔裡可能位於別處。
+
+Any number
+= 任意數字
+
+Check against which save?
+= 用哪個存檔核對？
+
+Checked against {0}: {1} › {2} possible locations.
+= 已用 {0} 核對：{1} › {2} 個可能的位置。
+
+Don't know the name? Tools › Compare with another save lists what changed between an older save and this one.
+= 不知道名稱？「工具 › 與另一個存檔比較」會列出較早的存檔與此存檔之間的變化。
+
+Don't use them here
+= 不在此使用
+
+Every place in the file is still possible. Change the value in the game, save, then refine with Increased, Decreased or Changed.
+= 檔案中的每個位置都還有可能。在遊戲中改變這個值，儲存，然後用「增加」「減少」或「已變化」篩選。
+
+Higher in the other save
+= 在另一個存檔中較高
+
+Looks for the number in every size and as a decimal number, so you don't have to know how the game stores it
+= 以各種大小的整數和小數尋找這個數字，不需要知道遊戲的儲存方式
+
+Lower in the other save
+= 在另一個存檔中較低
+
+No luck? Untick Aligned or try Big-endian. A game can also keep its number multiplied or hidden: start with Unknown starting value instead, or
+= 沒找到？取消「對齊」或試試「大端序」。遊戲也可能把數字乘以倍數或隱藏起來：改用「未知初始值」開始，或者
+
+Nothing holds that number. Untick Aligned, try Big-endian below, or start with Unknown starting value. Some games keep a number multiplied (12.50 as 1250) or as text.
+= 沒有位置存有這個數字。取消「對齊」，試試下面的「大端序」，或用「未知初始值」開始。有些遊戲會把數字乘以倍數（12.50 存為 1250）或存為文字。
+
+Part of a name or a value. For numbers: =250 finds exactly 250, >100 and <5 more or less, 10..20 a range. Put a name in front to look only there: gold >100
+= 名稱或值的一部分。對於數字：=250 尋找正好 250，>100 和 <5 尋找更大或更小，10..20 尋找範圍。在前面加上名稱則只在其中尋找：gold >100
+
+Pick an older or newer save of the same game. The test above is applied to that save, and only the places that pass it are kept; this save stays open.
+= 選擇同一遊戲較早或較新的存檔。上面的條件會用於該存檔，只保留符合的位置；目前的存檔保持開啟。
+
+Refine with another save…
+= 用另一個存檔篩選…
+
+The editor doesn't know this format, so the names are places in the file and the numbers are its best guess. Click a place to see it in the grid and name it.
+= 編輯器不認識這種格式，因此名稱是檔案中的位置，數字是推測的。點選某個位置可在網格中檢視並命名。
+
+The packed data in this file can be read, but not changed: the file has a checksum or layout of its own that the editor can't write to match, so the game would refuse it.
+= 此檔案中的壓縮資料可以讀取，但不能修改：檔案帶有編輯器無法重新產生的總和檢查碼或結構，遊戲會拒絕它。
+
+The two saves differ in size, so a value may sit in another place in each.
+= 兩個存檔大小不同，同一個值在兩邊可能位於不同位置。
+
+These names come from another save of this game. Check that the numbers look right before you change one: some games move their data around.
+= 這些名稱來自此遊戲的另一個存檔。修改前請確認數字看起來正確：有些遊戲會移動資料的位置。
+
+This is a picture ({0}), not a save. Games often keep one next to the save it was taken for: look for a file with a similar name.
+= 這是圖片（{0}），不是存檔。遊戲常把它放在對應存檔旁邊：請找名稱相近的檔案。
+
+This is a program or one of its libraries, not a save.
+= 這是程式或程式庫，不是存檔。
+
+This is a {0} archive. Unpack it first, then open the files inside.
+= 這是 {0} 壓縮檔。請先解壓縮，再開啟裡面的檔案。
+
+This save is plain text. Find a number or a name you know, change it here and save; leave the lines and punctuation around it as they are.
+= 此存檔是純文字。找到你知道的數字或名稱，在這裡修改並儲存；前後的行和標點保持原樣。
+
+Try them here
+= 在此試用
+
+there is more data after this part and nothing the editor knows says where it starts, so a changed file wouldn't load
+= 這部分後面還有資料，而編輯器不知道其起始位置記錄在哪裡，修改後的檔案將無法載入
+
+this file has a checksum or signature the editor can't work out, so the game would refuse a changed file
+= 此檔案帶有編輯器無法計算的總和檢查碼或簽章，遊戲會拒絕修改後的檔案
+
+{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= 有 {0} 個位置存有這個數字。在遊戲中改變它（花掉或賺取一些），儲存後輸入新數字並點選「篩選」。重複直到只剩幾個。有數字不同的較早存檔嗎？輸入那個數字並點選「用另一個存檔篩選」。
+
+{0} possible locations
+= {0} 個可能的位置
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= 此檔案開頭有一個編輯器不認識的數字。如果遊戲拒絕修改後的存檔，它很可能是總和檢查碼：請還原備份。
+
+Minor
+= 小
+
+Left arm
+= 左臂
+
+Right arm
+= 右臂
+
+Left leg
+= 左腿
+
+Right leg
+= 右腿
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= 此地圖檔案只儲存著 JC Denton 上次離開該地圖時的副本；遊戲會從您存檔時所在的地圖載入他（地圖名稱在同一資料夾的 SaveInfo.dxs 中）。要編輯他，請開啟那張地圖的 .dxs 檔案；此副本為唯讀。
 
 # RPG Maker and Ren'Py
 

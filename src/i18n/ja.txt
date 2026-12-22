@@ -747,6 +747,421 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
+
+Unlock every blueprint found
+= 見つけた設計図をすべて解放
+
+Pays off the blueprints already handed to the Collector, and adds no others.
+= コレクターに渡し済みの設計図の支払いを終えます。ほかの設計図は追加しません。
+
+Unlock every blueprint
+= すべての設計図を解放
+
+Every weapon, skill, mutation, aspect, outfit, head and upgrade. Those from an expansion need that expansion installed.
+= すべての武器、スキル、変異、アスペクト、衣装、頭部、アップグレード。拡張のものは、その拡張のインストールが必要です。
+
+Handed in. Cells put in so far: {0}
+= 渡し済み。これまでに入れたセル: {0}
+
+A ticked blueprint is paid off, so the item turns up in runs. Outfits and heads can be worn at the Tailor.
+= チェックした設計図は支払い済みになり、そのアイテムがランに出現します。衣装と頭部は仕立て屋で着替えられます。
+
+Finish the Legendary Forge
+= 伝説の鍛冶場を完成させる
+
+Puts in the cells for all three qualities: 500, 3,000 and 10,000.
+= 3つの品質すべてにセルを入れます: 500、3,000、10,000。
+
+Legendary Forge
+= 伝説の鍛冶場
+
+Cells for quality {0}
+= 品質{0}のセル
+
+Each quality has to be full before the next one can be raised.
+= 次の品質を上げるには、前の品質を満たす必要があります。
+
+Unlock all of Boss Rush
+= ボスラッシュをすべて解放
+
+Opens every Boss Rush stage and every part of its statue.
+= ボスラッシュの全ステージと像の全パーツを解放します。
+
+Boss Rush
+= ボスラッシュ
+
+Stages unlocked: {0} of {1}
+= 解放済みステージ: {0}/{1}
+
+Statue parts unlocked: {0} of {1}
+= 解放済みの像パーツ: {0}/{1}
+
+Stage {0}
+= ステージ{0}
+
+Gold for the next run
+= 次のランのゴールド
+
+Boss Stem Cells active
+= 有効なボスの幹細胞
+
+Runs won
+= クリアしたラン
+
+Next run
+= 次のラン
+
+Runs won in a row
+= 連続クリア数
+
+Outfit
+= 衣装
+
+Gold is what the Gold Reserves upgrade carried over from the last run. Boss Stem Cells set the difficulty, so activate only as many as you own.
+= ゴールドは「Gold Reserves」で前回のランから持ち越した分です。ボスの幹細胞は難易度を決めるので、所持数までにしてください。
+
+Runes and Boss Stem Cells
+= ルーンとボスの幹細胞
+
+Boss Stem Cells
+= ボスの幹細胞
+
+Runes open new paths between biomes. Each Boss Stem Cell makes one more difficulty available.
+= ルーンはバイオーム間の新しい道を開きます。ボスの幹細胞1つごとに難易度が1つ増えます。
+
+Get every rune
+= すべてのルーンを入手
+
+All the runes and the Training Room key. Boss Stem Cells are left as they are.
+= すべてのルーンとトレーニングルームの鍵。ボスの幹細胞は変わりません。
+
+Most gold in a run
+= 1回のランの最多ゴールド
+
+Most cells in a run
+= 1回のランの最多セル
+
+Cells earned
+= 獲得したセル
+
+Cells spent
+= 使ったセル
+
+Cells lost
+= 失ったセル
+
+Flasks used
+= 使ったフラスコ
+
+Curses survived
+= 乗り切った呪い
+
+Teleports used
+= テレポート使用回数
+
+Cursed chests opened
+= 開けた呪いの宝箱
+
+Daily runs won
+= クリアしたデイリーラン
+
+Timed doors reached
+= 間に合ったタイムドア
+
+No-hit doors reached
+= ノーダメージドア到達
+
+HP Regeneration
+= HP再生
+
+Life Steal
+= ライフスティール
+
+Melee Damage
+= 近接ダメージ
+
+Ranged Damage
+= 遠距離ダメージ
+
+Elemental Damage
+= 属性ダメージ
+
+Attack Speed
+= 攻撃速度
+
+Crit Chance
+= クリティカル率
+
+Engineering
+= エンジニアリング
+
+Range
+= 射程
+
+Bagged materials
+= 袋の中の素材
+
+These are the stats before the bonuses a weapon class or an item works out during a wave.
+= 武器クラスやアイテムがウェーブ中に加えるボーナスを除いた値です。
+
+Danger levels
+= 危険度
+
+Unlock Danger 5 for every character
+= 全キャラクターの危険度5を解放
+
+Every character in the save can be played on any Danger level, on every map listed for them.
+= セーブ内の全キャラクターが、表示されている全マップでどの危険度でも遊べるようになります。
+
+The highest Danger level each character can be started on. The game goes up to Danger 5.
+= 各キャラクターで開始できる最高の危険度です。ゲームの上限は危険度5です。
+
+Covers the base game and every expansion this save already has something from.
+= 基本ゲームと、このセーブにすでに何かがある拡張が対象です。
+
+A ticked character can be picked for a run.
+= チェックしたキャラクターはランで選べます。
+
+Unlock every character
+= すべてのキャラクターを解放
+
+A ticked item can turn up in the shop and in crates.
+= チェックしたアイテムはショップや木箱に出現します。
+
+Unlock every item
+= すべてのアイテムを解放
+
+A ticked weapon can turn up in the shop.
+= チェックした武器はショップに出現します。
+
+Unlock every weapon
+= すべての武器を解放
+
+Enemies killed from afar
+= 遠くから倒した敵
+
+Materials collected
+= 集めた素材
+
+Trees killed
+= 倒した木
+
+Steps taken
+= 歩数
+
+Runs started
+= 開始したラン
+
+Dig sites dug up
+= 掘り起こした発掘地点
+
+{0}: {1} golden eggs
+= {0}: 金のたまご{1}個
+
+Each number is how many eggs went into that stat. The character's total and the save's total follow.
+= 各数値は、その能力に使われたたまごの数です。キャラクターとセーブ全体の合計も更新されます。
+
+A ticked character can be played. Characters from an expansion need that expansion installed.
+= チェックしたキャラクターは使用できます。拡張のキャラクターは、その拡張のインストールが必要です。
+
+Stages
+= ステージ
+
+Stages from an expansion need that expansion installed.
+= 拡張のステージは、その拡張のインストールが必要です。
+
+Unlock every stage
+= すべてのステージを解放
+
+Hyper mode can be turned on for a ticked stage.
+= チェックしたステージではハイパーモードを有効にできます。
+
+Unlock every Hyper mode
+= すべてのハイパーモードを解放
+
+Weapons and passive items
+= 武器とパッシブアイテム
+
+A ticked one can be offered when you level up. Evolutions need no unlocking, so they aren't listed.
+= チェックしたものはレベルアップ時に候補に出ます。進化は解放不要なので表示していません。
+
+Arcanas also need the Randomazzo relic, and Darkanas the Darkasso.
+= アルカナにはレリック「Randomazzo」、ダルカナには「Darkasso」も必要です。
+
+Unlock every Arcana
+= すべてのアルカナを解放
+
+Relics open up parts of the game such as Arcanas, Limit Break and new stages, so tick only what you want to skip ahead to.
+= レリックはアルカナ、リミットブレイク、新ステージなどを開放します。先に進めたいものだけチェックしてください。
+
+Every save starts with this one.
+= どのセーブにも最初からあります。
+
+Dead Cells save: its checksum and compression are handled for you. A run in progress is kept as it is, so change things between runs.
+= Dead Cellsのセーブ: チェックサムと圧縮は自動で処理されます。進行中のランはそのまま残るので、変更はランの合間に行ってください。
+
+Game screen: characters, items and weapons unlocked by name, the highest Danger level of every character, and the materials, level and stats of the run in progress
+= ゲーム画面: 解放済みのキャラクター、アイテム、武器を名前で表示。各キャラクターの最高危険度と、進行中のランの素材、レベル、ステータス
+
+Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forge, Boss Rush, outfits and statistics. The checksum is worked out again on save
+= ゲーム画面: ルーン、ボスの幹細胞、名前付きの全設計図、伝説の鍛冶場、ボスラッシュ、衣装、統計。保存時にチェックサムを再計算します
+
+Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name. The checksum is worked out again on save.
+= ゲーム画面: コイン、パワーアップのランク、金のたまご、名前付きの全キャラクター、ステージ、武器、アルカナ、レリック。保存時にチェックサムを再計算します。
+
+# # src/game_ui/brotato.rs
+
+Brotato
+= Brotato
+
+Dead Cells
+= Dead Cells
+
+Crash Zone
+= Crash Zone
+
+The Abyss
+= The Abyss
+
+The Jungle
+= The Jungle
+
+# # src/game_ui/dead_cells.rs
+
+Weapons and skills
+= 武器とスキル
+
+Mutations
+= 変異
+
+Aspects
+= アスペクト
+
+Newer additions
+= 新しめの追加分
+
+# src/game_ui/noita.rs
+
+A full flask or pouch holds 1000.
+= フラスコや袋は満杯で 1000 です。
+
+Always cast
+= 常時発動
+
+Container
+= 容器
+
+Every spell already has unlimited uses.
+= すべての呪文はすでに回数無制限です。
+
+Every spell in your wands and your bag can be cast without running out.
+= 杖とバッグのすべての呪文を、使い切ることなく唱えられます。
+
+Flasks and pouches
+= フラスコと袋
+
+Heal fully
+= 全回復
+
+Health and gold
+= 体力とゴールド
+
+Health is already full.
+= 体力はすでに満タンです。
+
+Keep the capacity at least as high as the last slot in use. A spell set to always cast goes off with every shot.
+= 容量は使用中の最後のスロット番号以上にしてください。「常時発動」の呪文は撃つたびに発動します。
+
+Noita
+= Noita
+
+Powder pouch
+= 粉袋
+
+Sets health to the maximum.
+= 体力を最大値にします。
+
+Spells in the bag
+= バッグの中の呪文
+
+The game shows health as 25 times the number stored here.
+= ゲームでは、ここに保存された数の 25 倍が体力として表示されます。
+
+This wand has no spells.
+= この杖には呪文がありません。
+
+Unlimited uses for every spell
+= すべての呪文を回数無制限に
+
+Uses left
+= 残り回数
+
+player.xml from the save00 folder. Close the game first.
+= save00 フォルダーの player.xml。先にゲームを終了してください。
+
+Game screen: gold and health, each wand's statistics, every spell in your wands and bag by name (swap it for another, set its uses or make it always cast), and what the flasks and powder pouches hold (player.xml)
+= ゲーム画面: ゴールドと体力、各杖の性能、杖とバッグのすべての呪文 (名前で表示、別の呪文への変更、回数の設定、常時発動)、フラスコと粉袋の中身 (player.xml)
+
+# src/game_ui/simple: Rogue Legacy 2
+
+Aether
+= エーテル
+
+Burdens needed (1 = normal)
+= 必要な重荷 (1 = 通常)
+
+Enemy damage (1 = normal)
+= 敵の攻撃力 (1 = 通常)
+
+Enemy health (1 = normal)
+= 敵の体力 (1 = 通常)
+
+First trait
+= 1つ目の特性
+
+Second trait
+= 2つ目の特性
+
+Game screen: gold, ore, aether and the Living Safe, the heir's name, class, weapon, talent, spell and traits, New Game Plus and the house rules (Player.rc2dat). The other files open as .NET data with every value by name
+= ゲーム画面: ゴールド、鉱石、エーテル、生きた金庫、後継者の名前・クラス・武器・タレント・呪文・特性、New Game Plus、ハウスルール (Player.rc2dat)。ほかのファイルは .NET データとして開き、すべての値が名前付きで表示されます
+
+Gold given to Charon
+= カロンに渡したゴールド
+
+Gold in the Living Safe
+= 生きた金庫のゴールド
+
+Heir's name
+= 後継者の名前
+
+Highest New Game Plus beaten
+= クリアした最高の New Game Plus
+
+House rules
+= ハウスルール
+
+House rules on
+= ハウスルールを使う
+
+No contact damage
+= 接触ダメージなし
+
+No trait
+= 特性なし
+
+No traits
+= 特性を無効にする
+
+Speed while aiming (1 = normal)
+= 照準中の速度 (1 = 通常)
+
+Talent
+= タレント
+
+Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules. Close the game first.
+= Player.rc2dat： AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter、その場で変更)。ゴールド、鉱石、エーテル、現在の後継者、ハウスルール。先にゲームを終了してください。
+
 # src/formats.rs
 
 Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
@@ -2665,9 +3080,6 @@ Bring it back from Value search
 
 Watches the file and refines with the test chosen in Value search as soon as the game writes it again
 = ファイルを監視し、ゲームが再び書き込んだらすぐに「値の検索」で選んだテストで絞り込みます
-
-No luck? Try another number type, or
-= うまくいかない場合は、別の数値型を試すか、
 
 The game saved, but you have unsaved changes here, so refining stopped. Revert or save them, then refine.
 = ゲームは保存されましたが、こちらに未保存の変更があるため、絞り込みを停止しました。変更を破棄または保存してから絞り込んでください。
@@ -8067,9 +8479,6 @@ Health (Endurance pool)
 Health (maximum)
 = 体力(最大)
 
-Health (shown value = stored x 25)
-= 体力(表示値=保存値 x 25)
-
 Health (stored)
 = 体力(保存値)
 
@@ -12207,9 +12616,6 @@ The large key
 The level follows from experience; points not yet spent can be spent in the game. Vitality is the current value.
 = レベルは経験値から決まります。未使用のポイントはゲーム内で使えます。体力は現在値です。
 
-The lists themselves are in the Tree tab.
-= リスト自体は「ツリー」タブにあります。
-
 The load menu shows the name, LV and time from undertale.ini in the same folder; the game itself loads file0.
 = ロード画面には同じフォルダのundertale.iniの名前、LV、時間が表示されます。ゲーム自体はfile0を読み込みます。
 
@@ -14133,12 +14539,6 @@ Chapter 1
 Character & ship
 = キャラクターと船
 
-Characters bought
-= 購入したキャラクター
-
-Characters unlocked
-= 解放したキャラクター
-
 Charm notches
 = チャームスロット
 
@@ -15059,9 +15459,6 @@ Item
 
 Item upgrades
 = アイテム強化
-
-Items found
-= 発見したアイテム
 
 JSON
 = JSON
@@ -16157,9 +16554,6 @@ Stagecoach armour
 Stagecoach wheels
 = 馬車の車輪
 
-Stages unlocked
-= 解放済みステージ
-
 Stalwart Shell
 = Stalwart Shell
 
@@ -16504,12 +16898,6 @@ Weapon AT
 
 Weapon Modding
 = 武器改造
-
-Weapons found
-= 発見した武器
-
-Weapons unlocked
-= 解放済みの武器
 
 Weaversong
 = Weaversong
@@ -28401,9 +28789,6 @@ Game screen: coins, each brother's level, experience, HP, BP, Power, Defense, Sp
 Game screen: coins, extra prestige, landing permissions, and the health, food, water, oxygen, sleep and morale of every colonist and the condition of every bot. Checked on public saves
 = ゲーム画面: コイン、追加のプレステージ、着陸許可、すべての入植者の体力、食料、水、酸素、睡眠、士気、およびすべてのボットの状態。公開セーブで確認済みですが
 
-Game screen: coins, power-up ranks and what's unlocked; the checksum is worked out again on save.
-= ゲーム画面: コイン、パワーアップのランク、アンロック状況。チェックサムは保存時に計算し直されます。
-
 Game screen: coins, removal and reroll tokens, spins, the floor, the rent due and the run's progress. The save's JSON lines are opened as one object keyed by each node's path and written back line by line. Checked on a public save
 = ゲーム画面: コイン、除去トークンとリロールトークン、スピン、階層、支払期限の家賃、ランの進行状況。セーブの JSON Lines は各ノードのパスをキーとする 1 つのオブジェクトとして開き、1 行ずつ書き戻します。公開セーブで確認済みですが
 
@@ -28664,9 +29049,6 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save
 = ゲーム画面: ゴールド、ジェム、施設と武器の素材、各武将の攻撃、防御、体力、武器適性の星。暗号化されたセーブを開き、2 つのチェックサムを正しく保ちます。公開セーブで確認済みですが
-
-Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save
-= ゲーム画面: player.xml のゴールド、体力、各ワンドのステータス(マナ、容量、リチャージ、詠唱ディレイ、拡散)、スペルの残り使用回数。公開セーブで確認済みですが
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save
 = ゲーム画面: ゴールド、鉄、鋼、血、jotunjarn、鉱石と bloodstone、発見したシークレット、完了したラン。プレーンな JSON です。公開セーブで確認済みですが
@@ -29250,9 +29632,6 @@ Neighborhood.iff (one per neighbourhood: UserData, UserData2 …)
 OKAMI (all 30 save slots in one file)
 = OKAMI (30 個のセーブスロットすべてが 1 ファイルに入っています)
 
-Opens as .NET data: gold (GoldCollected), ore (EquipmentOreCollected) and aether (RuneOreCollected) in Player.rc2dat, with every other value by name. Values are changed in place; there is no checksum
-= .NET データとして開きます: Player.rc2dat 内のゴールド (GoldCollected)、鉱石 (EquipmentOreCollected)、エーテル (RuneOreCollected) と、その他すべての値が名前付きで表示されます。値はその場で変更され、チェックサムはありません
-
 Opens as JSON (with its byte-order mark kept): the session in each slot, every value by name. Most numbers are stored as text ("4355"), so keep them in quotes
 = JSON として開きます (バイトオーダーマークは保持): 各スロットのセッション、すべての値が名前付きで表示されます。ほとんどの数値はテキスト ("4355") として保存されているため、引用符を付けたままにしてください
 
@@ -29285,9 +29664,6 @@ Opens as JSON: party, recruited stars, items, runes and story flags, every value
 
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists). Checked on a public save
 = JSON として開きます: 16 進ヘッダーと base64 ラップは取り除かれて元に戻されるため、すべての値が名前付きで表示されます (体力とスペシャルの強化、鍵、死亡回数、プレイ時間、圧縮された部屋、ボス、アイテムのリスト)。公開セーブで確認済みですが
-
-Opens as JSON: the run in progress and the progress file, every value by name
-= JSON として開きます: 進行中のランと進行状況ファイル。すべての値が名前付きで表示されます
 
 Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
 = JSON として開きます: アンロック、進行状況、ステータス。すべての値が名前付きで表示されます。セーブの AES 暗号化は取り除かれ、保存時に元に戻されます
@@ -29393,9 +29769,6 @@ The emulator's save folder: Snes9x keeps <ROM name>.srm in Saves\\, bsnes and hi
 
 The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next to the ROM (or in the save folder set in their options)
 = エミュレーターのセーブフォルダー: mGBA と VisualBoyAdvance-M は <ROM name>.sav を ROM の隣 (またはオプションで設定したセーブフォルダー) に保存します
-
-The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept
-= セーブの SHA-1 チェックサムと zlib 圧縮に対応しているため、展開したデータを 16進ビューで変更したり、値の検索 (セル、ゴールド) で見つけたりして、ゲームが受け付ける形で保存し直せます。
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 値の検索用に展開します (知っている数値を探してから変更します)。保存時に再び圧縮します
@@ -30086,9 +30459,6 @@ type a name for the backup
 
 {0} other files (routes, tutorials, run info) are in the pack too: Tools › Open another file in this archive.
 = パックには他に {0} 個のファイル（ルート、チュートリアル、プレイ情報）も入っています：ツール › このアーカイブ内の別のファイルを開く
-
-{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left.
-= その数値を持つ位置が {0} か所あります。ゲーム内で数値を変えて（使うか稼ぐかして）保存し、新しい数値を入力して「絞り込み」を押してください。数か所になるまで繰り返します。
 
 {0} s. Big saves take a moment.
 = {0} 秒。大きなセーブデータは少し時間がかかります。
@@ -39517,9 +39887,6 @@ This looks like an encrypted Kingdom Hearts III save, but the Steam account that
 FANTASIAN Neo Dimension save: one save slot is open, decrypted (Tools › Open another file in this archive lists the others). It is encrypted again on save and the other slots are left as they were.
 = FANTASIAN Neo Dimension のセーブ：スロットを1つ復号して開いています（ツール › このアーカイブ内の別のファイルを開く で他のスロットが一覧できます）。保存時に再び暗号化され、他のスロットはそのまま残ります。
 
-Dead Cells save: its checksum and compression are handled for you. The values inside are hxbit binary data, so use the value search to find gold or cells.
-= Dead Cells のセーブ：チェックサムと圧縮は自動で処理されます。中の値は hxbit のバイナリデータなので、ゴールドやセルは値の検索で探してください。
-
 DOOM Eternal save: decrypted with your Steam account and encrypted again on save. game.details carries a checksum the editor doesn't work out, so change values in profile.bin. Close the game first and turn Steam Cloud off for it.
 = DOOM Eternal のセーブ：Steam アカウントで復号され、保存時に再び暗号化されます。game.details にはエディターが計算しないチェックサムがあるため、値は profile.bin で変更してください。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
 
@@ -40815,33 +41182,6 @@ Shuffle
 
 Uses left (-1: unlimited)
 = 残り使用回数(-1: 無制限)
-
-player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
-= save00 フォルダーの player.xml(先にゲームを閉じてください)。ゴールドと体力(ゲームは保存値の25倍を表示します)、各ワンドのステータス、各スペルの残り使用回数。ここではワンドのスペル(所持品内のスロット順。フラスコのスロットは空のまま)の追加や削除はできず、容量はスペル数以上に保つ必要があります。パークはファイル内のエンティティで、ツリーにあります。
-
-Slot 1 spells
-= スロット1のスペル
-
-Slot 2 spells
-= スロット2のスペル
-
-Slot 3 spells
-= スロット3のスペル
-
-Slot 4 spells
-= スロット4のスペル
-
-Slot 5 spells
-= スロット5のスペル
-
-Slot 6 spells
-= スロット6のスペル
-
-Slot 7 spells
-= スロット7のスペル
-
-Slot 8 spells
-= スロット8のスペル
 
 # src/game_ui/last_epoch.rs
 
@@ -42849,6 +43189,114 @@ These are the game's own variable names; values inside characters or other objec
 
 Ren'Py persistent data
 = Ren'Pyの共有データ
+
+All differences
+= すべての違い
+
+Another save of this game has {0} named values, but it isn't the same size, so they may sit elsewhere in this one.
+= このゲームの別のセーブデータに名前付きの値が {0} 個ありますが、サイズが違うため、このデータでは別の位置にある可能性があります。
+
+Any number
+= すべての数値型
+
+Check against which save?
+= どのセーブデータで確認しますか？
+
+Checked against {0}: {1} › {2} possible locations.
+= {0} で確認しました: 候補 {1} › {2} か所。
+
+Don't know the name? Tools › Compare with another save lists what changed between an older save and this one.
+= 名前が分からない場合は、ツール › 別のセーブデータと比較 で、以前のセーブデータとこのデータの違いを一覧できます。
+
+Don't use them here
+= ここでは使わない
+
+Every place in the file is still possible. Change the value in the game, save, then refine with Increased, Decreased or Changed.
+= まだファイル内のすべての位置が候補です。ゲーム内で値を変えて保存し、「増加」「減少」「変化」で絞り込んでください。
+
+Higher in the other save
+= もう一方のほうが大きい
+
+Looks for the number in every size and as a decimal number, so you don't have to know how the game stores it
+= あらゆるサイズの整数と小数で数値を探します。ゲームでの保存形式を知らなくても使えます
+
+Lower in the other save
+= もう一方のほうが小さい
+
+No luck? Untick Aligned or try Big-endian. A game can also keep its number multiplied or hidden: start with Unknown starting value instead, or
+= うまくいかない場合は、「アラインあり」を外すか「ビッグエンディアン」を試してください。数値が何倍かにされていたり、隠されていたりすることもあります。その場合は「不明な開始値」から始めるか、
+
+Nothing holds that number. Untick Aligned, try Big-endian below, or start with Unknown starting value. Some games keep a number multiplied (12.50 as 1250) or as text.
+= その数値は見つかりません。「アラインあり」を外すか、下の「ビッグエンディアン」を試すか、「不明な開始値」から始めてください。数値を何倍かにして（12.50 を 1250 として）、または文字として保存するゲームもあります。
+
+Part of a name or a value. For numbers: =250 finds exactly 250, >100 and <5 more or less, 10..20 a range. Put a name in front to look only there: gold >100
+= 名前または値の一部。数値の場合、=250 はちょうど 250、>100 と <5 はより大きい・より小さい、10..20 は範囲を探します。前に名前を付けるとそこだけを探します: gold >100
+
+Pick an older or newer save of the same game. The test above is applied to that save, and only the places that pass it are kept; this save stays open.
+= 同じゲームの以前または以後のセーブデータを選んでください。上の条件をそのデータに当てはめ、合う位置だけを残します。このセーブデータは開いたままです。
+
+Refine with another save…
+= 別のセーブデータで絞り込む…
+
+The editor doesn't know this format, so the names are places in the file and the numbers are its best guess. Click a place to see it in the grid and name it.
+= この形式には対応していないため、名前はファイル内の位置、数値は推定です。位置をクリックすると、グリッドで確認して名前を付けられます。
+
+The packed data in this file can be read, but not changed: the file has a checksum or layout of its own that the editor can't write to match, so the game would refuse it.
+= このファイルの圧縮データは読めますが、変更はできません。独自のチェックサムか構造があり、エディターでは合わせて書き込めないため、ゲームに拒否されます。
+
+The two saves differ in size, so a value may sit in another place in each.
+= 2 つのセーブデータはサイズが違うため、値の位置がそれぞれ違う可能性があります。
+
+These names come from another save of this game. Check that the numbers look right before you change one: some games move their data around.
+= これらの名前は、このゲームの別のセーブデータのものです。データの位置が変わるゲームもあるので、変更する前に数値が正しいか確認してください。
+
+This is a picture ({0}), not a save. Games often keep one next to the save it was taken for: look for a file with a similar name.
+= これは画像（{0}）で、セーブデータではありません。対応するセーブデータの隣に置かれていることが多いので、似た名前のファイルを探してください。
+
+This is a program or one of its libraries, not a save.
+= これはプログラムかそのライブラリで、セーブデータではありません。
+
+This is a {0} archive. Unpack it first, then open the files inside.
+= これは {0} アーカイブです。先に展開してから、中のファイルを開いてください。
+
+This save is plain text. Find a number or a name you know, change it here and save; leave the lines and punctuation around it as they are.
+= このセーブデータはテキスト形式です。知っている数値や名前を探し、ここで変更して保存してください。前後の行や記号はそのままにしてください。
+
+Try them here
+= ここで試す
+
+there is more data after this part and nothing the editor knows says where it starts, so a changed file wouldn't load
+= この部分の後にもデータがあり、その開始位置がどこに記録されているか分からないため、変更したファイルは読み込めなくなります
+
+this file has a checksum or signature the editor can't work out, so the game would refuse a changed file
+= このファイルにはエディターで計算できないチェックサムか署名があるため、変更したファイルはゲームに拒否されます
+
+{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= その数値を持つ位置が {0} か所あります。ゲーム内で数値を変えて（使うか稼ぐかして）保存し、新しい数値を入力して「絞り込み」を押してください。数か所になるまで繰り返します。数値が違う以前のセーブデータがあれば、その数値を入力して「別のセーブデータで絞り込む」を押してください。
+
+{0} possible locations
+= 候補 {0} か所
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= このファイルの先頭に、エディターの知らない数値があります。変更したセーブデータをゲームが受け付けない場合、それはおそらくチェックサムです。バックアップを復元してください。
+
+Minor
+= 小
+
+Left arm
+= 左腕
+
+Right arm
+= 右腕
+
+Left leg
+= 左脚
+
+Right leg
+= 右脚
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= このマップファイルには、JC Dentonが最後にこのマップを離れた時点のコピーしかありません。ゲームは、セーブした時にいたマップから読み込みます（マップ名は同じフォルダーのSaveInfo.dxsにあります）。編集するにはそのマップの.dxsファイルを開いてください。このコピーは読み取り専用です。
 
 # RPG Maker and Ren'Py
 

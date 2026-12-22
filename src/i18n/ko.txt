@@ -747,6 +747,421 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
+
+Unlock every blueprint found
+= 찾은 설계도 모두 해금
+
+Pays off the blueprints already handed to the Collector, and adds no others.
+= 수집가에게 이미 넘긴 설계도의 비용을 모두 지불합니다. 다른 설계도는 추가하지 않습니다.
+
+Unlock every blueprint
+= 모든 설계도 해금
+
+Every weapon, skill, mutation, aspect, outfit, head and upgrade. Those from an expansion need that expansion installed.
+= 모든 무기, 스킬, 변이, 특성, 의상, 머리, 업그레이드. 확장팩 항목은 해당 확장팩이 설치되어 있어야 합니다.
+
+Handed in. Cells put in so far: {0}
+= 제출됨. 지금까지 넣은 세포: {0}
+
+A ticked blueprint is paid off, so the item turns up in runs. Outfits and heads can be worn at the Tailor.
+= 체크한 설계도는 비용이 모두 지불되어 해당 아이템이 게임에 등장합니다. 의상과 머리는 재단사에게서 착용할 수 있습니다.
+
+Finish the Legendary Forge
+= 전설의 대장간 완성
+
+Puts in the cells for all three qualities: 500, 3,000 and 10,000.
+= 세 가지 품질에 필요한 세포를 모두 넣습니다: 500, 3,000, 10,000.
+
+Legendary Forge
+= 전설의 대장간
+
+Cells for quality {0}
+= 품질 {0}용 세포
+
+Each quality has to be full before the next one can be raised.
+= 앞 품질을 모두 채워야 다음 품질을 올릴 수 있습니다.
+
+Unlock all of Boss Rush
+= 보스 러시 모두 해금
+
+Opens every Boss Rush stage and every part of its statue.
+= 보스 러시의 모든 단계와 조각상의 모든 부품을 엽니다.
+
+Boss Rush
+= 보스 러시
+
+Stages unlocked: {0} of {1}
+= 해금한 단계: {0}/{1}
+
+Statue parts unlocked: {0} of {1}
+= 해금한 조각상 부품: {0}/{1}
+
+Stage {0}
+= {0}단계
+
+Gold for the next run
+= 다음 게임의 골드
+
+Boss Stem Cells active
+= 활성화된 보스 줄기세포
+
+Runs won
+= 승리한 게임
+
+Next run
+= 다음 게임
+
+Runs won in a row
+= 연속 승리
+
+Outfit
+= 의상
+
+Gold is what the Gold Reserves upgrade carried over from the last run. Boss Stem Cells set the difficulty, so activate only as many as you own.
+= 골드는 Gold Reserves 업그레이드로 지난 게임에서 넘어온 양입니다. 보스 줄기세포는 난이도를 정하므로 가진 만큼만 활성화하세요.
+
+Runes and Boss Stem Cells
+= 룬과 보스 줄기세포
+
+Boss Stem Cells
+= 보스 줄기세포
+
+Runes open new paths between biomes. Each Boss Stem Cell makes one more difficulty available.
+= 룬은 생물군계 사이의 새 길을 엽니다. 보스 줄기세포 하나마다 난이도가 하나씩 열립니다.
+
+Get every rune
+= 모든 룬 얻기
+
+All the runes and the Training Room key. Boss Stem Cells are left as they are.
+= 모든 룬과 훈련실 열쇠. 보스 줄기세포는 그대로 둡니다.
+
+Most gold in a run
+= 한 게임 최다 골드
+
+Most cells in a run
+= 한 게임 최다 세포
+
+Cells earned
+= 얻은 세포
+
+Cells spent
+= 쓴 세포
+
+Cells lost
+= 잃은 세포
+
+Flasks used
+= 사용한 물약
+
+Curses survived
+= 버텨 낸 저주
+
+Teleports used
+= 순간이동 횟수
+
+Cursed chests opened
+= 연 저주받은 상자
+
+Daily runs won
+= 승리한 일일 도전
+
+Timed doors reached
+= 제시간에 연 시간 문
+
+No-hit doors reached
+= 무피격 문 도달
+
+HP Regeneration
+= 체력 재생
+
+Life Steal
+= 생명력 흡수
+
+Melee Damage
+= 근접 피해
+
+Ranged Damage
+= 원거리 피해
+
+Elemental Damage
+= 원소 피해
+
+Attack Speed
+= 공격 속도
+
+Crit Chance
+= 치명타 확률
+
+Engineering
+= 공학
+
+Range
+= 사거리
+
+Bagged materials
+= 자루에 담긴 재료
+
+These are the stats before the bonuses a weapon class or an item works out during a wave.
+= 무기 종류나 아이템이 웨이브 중에 더하는 보너스를 뺀 능력치입니다.
+
+Danger levels
+= 위험 단계
+
+Unlock Danger 5 for every character
+= 모든 캐릭터의 위험 5 해금
+
+Every character in the save can be played on any Danger level, on every map listed for them.
+= 세이브의 모든 캐릭터를 목록에 있는 모든 맵에서 어떤 위험 단계로든 플레이할 수 있습니다.
+
+The highest Danger level each character can be started on. The game goes up to Danger 5.
+= 각 캐릭터로 시작할 수 있는 가장 높은 위험 단계입니다. 게임의 최고 단계는 위험 5입니다.
+
+Covers the base game and every expansion this save already has something from.
+= 기본 게임과 이 세이브에 이미 항목이 있는 확장팩을 포함합니다.
+
+A ticked character can be picked for a run.
+= 체크한 캐릭터는 게임에서 고를 수 있습니다.
+
+Unlock every character
+= 모든 캐릭터 해금
+
+A ticked item can turn up in the shop and in crates.
+= 체크한 아이템은 상점과 상자에서 나올 수 있습니다.
+
+Unlock every item
+= 모든 아이템 해금
+
+A ticked weapon can turn up in the shop.
+= 체크한 무기는 상점에 나올 수 있습니다.
+
+Unlock every weapon
+= 모든 무기 해금
+
+Enemies killed from afar
+= 멀리서 처치한 적
+
+Materials collected
+= 모은 재료
+
+Trees killed
+= 쓰러뜨린 나무
+
+Steps taken
+= 걸음 수
+
+Runs started
+= 시작한 게임
+
+Dig sites dug up
+= 파낸 발굴지
+
+{0}: {1} golden eggs
+= {0}: 황금 달걀 {1}개
+
+Each number is how many eggs went into that stat. The character's total and the save's total follow.
+= 각 숫자는 그 능력치에 들어간 달걀 수입니다. 캐릭터 합계와 세이브 전체 합계도 함께 바뀝니다.
+
+A ticked character can be played. Characters from an expansion need that expansion installed.
+= 체크한 캐릭터는 플레이할 수 있습니다. 확장팩 캐릭터는 해당 확장팩이 설치되어 있어야 합니다.
+
+Stages
+= 스테이지
+
+Stages from an expansion need that expansion installed.
+= 확장팩 스테이지는 해당 확장팩이 설치되어 있어야 합니다.
+
+Unlock every stage
+= 모든 스테이지 해금
+
+Hyper mode can be turned on for a ticked stage.
+= 체크한 스테이지에서는 하이퍼 모드를 켤 수 있습니다.
+
+Unlock every Hyper mode
+= 모든 하이퍼 모드 해금
+
+Weapons and passive items
+= 무기와 패시브 아이템
+
+A ticked one can be offered when you level up. Evolutions need no unlocking, so they aren't listed.
+= 체크한 항목은 레벨이 오를 때 선택지로 나올 수 있습니다. 진화 무기는 해금이 필요 없어 목록에 없습니다.
+
+Arcanas also need the Randomazzo relic, and Darkanas the Darkasso.
+= 아르카나에는 Randomazzo 유물이, 다르카나에는 Darkasso가 추가로 필요합니다.
+
+Unlock every Arcana
+= 모든 아르카나 해금
+
+Relics open up parts of the game such as Arcanas, Limit Break and new stages, so tick only what you want to skip ahead to.
+= 유물은 아르카나, 리미트 브레이크, 새 스테이지 같은 요소를 엽니다. 미리 열고 싶은 것만 체크하세요.
+
+Every save starts with this one.
+= 모든 세이브가 처음부터 가지고 있습니다.
+
+Dead Cells save: its checksum and compression are handled for you. A run in progress is kept as it is, so change things between runs.
+= Dead Cells 세이브: 체크섬과 압축은 자동으로 처리됩니다. 진행 중인 게임은 그대로 유지되므로 게임 사이에 변경하세요.
+
+Game screen: characters, items and weapons unlocked by name, the highest Danger level of every character, and the materials, level and stats of the run in progress
+= 게임 화면: 해금한 캐릭터, 아이템, 무기를 이름으로 표시하고, 캐릭터별 최고 위험 단계와 진행 중인 게임의 재료, 레벨, 능력치를 편집
+
+Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forge, Boss Rush, outfits and statistics. The checksum is worked out again on save
+= 게임 화면: 룬, 보스 줄기세포, 이름으로 표시된 모든 설계도, 전설의 대장간, 보스 러시, 의상, 통계. 저장할 때 체크섬을 다시 계산합니다
+
+Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name. The checksum is worked out again on save.
+= 게임 화면: 코인, 파워업 등급, 황금 달걀, 그리고 모든 캐릭터, 스테이지, 무기, 아르카나, 유물을 이름으로 표시. 저장할 때 체크섬을 다시 계산합니다.
+
+# # src/game_ui/brotato.rs
+
+Brotato
+= Brotato
+
+Dead Cells
+= Dead Cells
+
+Crash Zone
+= Crash Zone
+
+The Abyss
+= The Abyss
+
+The Jungle
+= The Jungle
+
+# # src/game_ui/dead_cells.rs
+
+Weapons and skills
+= 무기와 스킬
+
+Mutations
+= 변이
+
+Aspects
+= 특성
+
+Newer additions
+= 최근 추가된 항목
+
+# src/game_ui/noita.rs
+
+A full flask or pouch holds 1000.
+= 플라스크나 주머니는 가득 차면 1000입니다.
+
+Always cast
+= 항상 시전
+
+Container
+= 용기
+
+Every spell already has unlimited uses.
+= 모든 주문이 이미 무제한입니다.
+
+Every spell in your wands and your bag can be cast without running out.
+= 지팡이와 가방의 모든 주문을 횟수 제한 없이 시전할 수 있습니다.
+
+Flasks and pouches
+= 플라스크와 주머니
+
+Heal fully
+= 완전 회복
+
+Health and gold
+= 체력과 골드
+
+Health is already full.
+= 체력이 이미 가득합니다.
+
+Keep the capacity at least as high as the last slot in use. A spell set to always cast goes off with every shot.
+= 용량은 사용 중인 마지막 슬롯 번호 이상이어야 합니다. "항상 시전"으로 설정한 주문은 쏠 때마다 발동합니다.
+
+Noita
+= Noita
+
+Powder pouch
+= 가루 주머니
+
+Sets health to the maximum.
+= 체력을 최대로 설정합니다.
+
+Spells in the bag
+= 가방 속 주문
+
+The game shows health as 25 times the number stored here.
+= 게임에서는 여기 저장된 수의 25배로 체력이 표시됩니다.
+
+This wand has no spells.
+= 이 지팡이에는 주문이 없습니다.
+
+Unlimited uses for every spell
+= 모든 주문 무제한 사용
+
+Uses left
+= 남은 횟수
+
+player.xml from the save00 folder. Close the game first.
+= save00 폴더의 player.xml. 먼저 게임을 종료하세요.
+
+Game screen: gold and health, each wand's statistics, every spell in your wands and bag by name (swap it for another, set its uses or make it always cast), and what the flasks and powder pouches hold (player.xml)
+= 게임 화면: 골드와 체력, 각 지팡이의 능력치, 지팡이와 가방의 모든 주문(이름으로 표시, 다른 주문으로 교체, 횟수 설정, 항상 시전), 플라스크와 가루 주머니의 내용물(player.xml)
+
+# src/game_ui/simple: Rogue Legacy 2
+
+Aether
+= 에테르
+
+Burdens needed (1 = normal)
+= 필요한 짐 (1 = 보통)
+
+Enemy damage (1 = normal)
+= 적 피해량 (1 = 보통)
+
+Enemy health (1 = normal)
+= 적 체력 (1 = 보통)
+
+First trait
+= 첫 번째 특성
+
+Second trait
+= 두 번째 특성
+
+Game screen: gold, ore, aether and the Living Safe, the heir's name, class, weapon, talent, spell and traits, New Game Plus and the house rules (Player.rc2dat). The other files open as .NET data with every value by name
+= 게임 화면: 골드, 광석, 에테르, 살아있는 금고, 후계자의 이름, 직업, 무기, 재능, 주문, 특성, New Game Plus와 하우스 룰(Player.rc2dat). 다른 파일은 모든 값이 이름으로 표시되는 .NET 데이터로 열립니다
+
+Gold given to Charon
+= 카론에게 준 골드
+
+Gold in the Living Safe
+= 살아있는 금고의 골드
+
+Heir's name
+= 후계자의 이름
+
+Highest New Game Plus beaten
+= 클리어한 최고 New Game Plus
+
+House rules
+= 하우스 룰
+
+House rules on
+= 하우스 룰 사용
+
+No contact damage
+= 접촉 피해 없음
+
+No trait
+= 특성 없음
+
+No traits
+= 특성 끄기
+
+Speed while aiming (1 = normal)
+= 조준 중 속도 (1 = 보통)
+
+Talent
+= 재능
+
+Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules. Close the game first.
+= Player.rc2dat: AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, 제자리에서 변경). 골드, 광석, 에테르, 현재 후계자와 하우스 룰. 먼저 게임을 종료하세요.
+
 # src/formats.rs
 
 Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
@@ -2666,9 +3081,6 @@ Bring it back from Value search
 Watches the file and refines with the test chosen in Value search as soon as the game writes it again
 = 파일을 감시하다가 게임이 다시 쓰는 즉시 값 검색에서 선택한 조건으로 좁힙니다
 
-No luck? Try another number type, or
-= 잘 안 되나요? 다른 숫자 형식을 시도하거나,
-
 The game saved, but you have unsaved changes here, so refining stopped. Revert or save them, then refine.
 = 게임이 저장되었지만 여기에 저장하지 않은 변경 사항이 있어 좁히기를 중단했습니다. 되돌리거나 저장한 다음 좁히세요.
 
@@ -3162,7 +3574,6 @@ Progress to next level
 
 A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
 = Morrowind .ess 세이브: 레벨, 골드, 여덟 가지 능력치, 27개 기술 전부, 체력, 피로, 매지카, 세력 계급, 소지품과 주문. 아이템과 주문을 추가할 수 있습니다.
-
 
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = AppData\LocalLow\niceplay games\Potion Craft\SavesSteam의 .pcsave 파일입니다 (세이브 이름과 날짜, 게임 상태의 두 부분으로 표시됩니다). 편집하기 전에 게임을 종료하세요.
@@ -4555,7 +4966,6 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 # src/game_ui/simple/specs.rs (console screens)
 An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
 = Oblivion .ess 세이브: 레벨, 골드, 여덟 가지 능력치, 21개 기술 전부, 기본 체력, 소지품과 주문. 아이템과 주문을 추가할 수 있습니다.
-
 
 100 coins
 = 100 코인
@@ -8108,9 +8518,6 @@ Health (Endurance pool)
 
 Health (maximum)
 = 체력 (최대)
-
-Health (shown value = stored x 25)
-= 체력 (표시 값 = 저장 값 x 25)
 
 Health (stored)
 = 체력 (저장 값)
@@ -12214,9 +12621,6 @@ The large key
 The level follows from experience; points not yet spent can be spent in the game. Vitality is the current value.
 = 레벨은 경험치에 따라 정해지며, 아직 쓰지 않은 포인트는 게임에서 쓸 수 있습니다. Vitality는 현재 값입니다.
 
-The lists themselves are in the Tree tab.
-= 목록 자체는 트리 탭에 있습니다.
-
 The load menu shows the name, LV and time from undertale.ini in the same folder; the game itself loads file0.
 = 불러오기 메뉴에는 같은 폴더의 undertale.ini에 있는 이름, LV, 시간이 표시되며, 게임 자체는 file0을 불러옵니다.
 
@@ -14137,12 +14541,6 @@ Chapter 1
 Character & ship
 = 캐릭터 및 함선
 
-Characters bought
-= 구매한 캐릭터
-
-Characters unlocked
-= 잠금 해제된 캐릭터
-
 Charm notches
 = 부적 칸
 
@@ -15071,9 +15469,6 @@ Item
 
 Item upgrades
 = 아이템 업그레이드
-
-Items found
-= 발견한 아이템
 
 JSON
 = JSON
@@ -16158,9 +16553,6 @@ Stagecoach armour
 Stagecoach wheels
 = 역마차 바퀴
 
-Stages unlocked
-= 해금된 스테이지
-
 Stalwart Shell
 = Stalwart Shell
 
@@ -16505,12 +16897,6 @@ Weapon AT
 
 Weapon Modding
 = 무기 개조
-
-Weapons found
-= 발견한 무기
-
-Weapons unlocked
-= 해금된 무기
 
 Weaversong
 = Weaversong
@@ -28405,9 +28791,6 @@ Game screen: coins, each brother's level, experience, HP, BP, Power, Defense, Sp
 Game screen: coins, extra prestige, landing permissions, and the health, food, water, oxygen, sleep and morale of every colonist and the condition of every bot. Checked on public saves
 = 게임 화면: 코인, 추가 프레스티지, 착륙 허가, 모든 개척민의 체력, 음식, 물, 산소, 수면, 사기와 모든 봇의 상태. 공개 세이브로 확인했습니다
 
-Game screen: coins, power-up ranks and what's unlocked; the checksum is worked out again on save.
-= 게임 화면: 코인, 파워업 등급, 해금된 항목. 체크섬은 저장할 때 다시 계산됩니다.
-
 Game screen: coins, removal and reroll tokens, spins, the floor, the rent due and the run's progress. The save's JSON lines are opened as one object keyed by each node's path and written back line by line. Checked on a public save
 = 게임 화면: 코인, 제거 및 리롤 토큰, 스핀, 층, 내야 할 집세, 런의 진행 상황. 세이브의 JSON 줄은 각 노드의 경로를 키로 하는 하나의 오브젝트로 열리며 줄 단위로 다시 기록됩니다. 공개 세이브로 확인했습니다
 
@@ -28668,9 +29051,6 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save
 = 게임 화면: 골드, 보석, 시설 및 무기 재료, 각 장수의 공격, 방어, 체력, 무기 호환 별. 암호화된 세이브를 열고 두 체크섬은 올바르게 유지합니다. 공개 세이브로 확인했습니다
-
-Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save
-= 게임 화면: player.xml의 골드, 체력, 각 완드의 능력치(마나, 용량, 재충전, 시전 지연, 퍼짐)와 주문의 남은 사용 횟수. 공개 세이브로 확인했습니다
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save
 = 게임 화면: 골드, 철, 강철, 피, jotunjarn, 광석과 bloodstone, 발견한 비밀, 완료한 런. 일반 JSON이며 공개 세이브로 확인했습니다
@@ -29254,9 +29634,6 @@ Neighborhood.iff (one per neighbourhood: UserData, UserData2 …)
 OKAMI (all 30 save slots in one file)
 = OKAMI (30개의 세이브 슬롯 전체가 한 파일에 있음)
 
-Opens as .NET data: gold (GoldCollected), ore (EquipmentOreCollected) and aether (RuneOreCollected) in Player.rc2dat, with every other value by name. Values are changed in place; there is no checksum
-= .NET 데이터로 열림: Player.rc2dat의 골드(GoldCollected), 광석(EquipmentOreCollected), 에테르(RuneOreCollected)와 이름이 있는 다른 모든 값. 값은 제자리에서 변경되며 체크섬은 없습니다
-
 Opens as JSON (with its byte-order mark kept): the session in each slot, every value by name. Most numbers are stored as text ("4355"), so keep them in quotes
 = JSON으로 열림(바이트 순서 표시 유지): 각 슬롯의 세션과 이름이 있는 모든 값. 대부분의 숫자는 텍스트("4355")로 저장되어 있으므로 따옴표를 유지하세요
 
@@ -29289,9 +29666,6 @@ Opens as JSON: party, recruited stars, items, runes and story flags, every value
 
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists). Checked on a public save
 = JSON으로 열림: 16진수 헤더와 base64 래퍼를 제거했다가 다시 씌우므로 모든 값이 이름으로 표시됩니다(체력과 특수 업그레이드, 열쇠, 사망 횟수, 플레이 시간, 압축된 방, 보스, 아이템 목록). 공개 세이브로 확인했으며
-
-Opens as JSON: the run in progress and the progress file, every value by name
-= JSON으로 열림: 진행 중인 플레이와 진행도 파일, 이름이 있는 모든 값
 
 Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
 = JSON으로 열림: 해금, 진행도, 통계와 이름이 있는 모든 값. 세이브의 AES 암호화는 제거했다가 저장할 때 다시 적용됩니다
@@ -29397,9 +29771,6 @@ The emulator's save folder: Snes9x keeps <ROM name>.srm in Saves\\, bsnes and hi
 
 The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next to the ROM (or in the save folder set in their options)
 = 에뮬레이터의 세이브 폴더: mGBA와 VisualBoyAdvance-M은 <ROM name>.sav를 ROM 옆(또는 옵션에서 지정한 세이브 폴더)에 보관합니다
-
-The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept
-= 세이브의 SHA-1 체크섬과 zlib 압축을 처리하므로, 압축을 푼 데이터를 Hex 보기에서 변경하거나 값 검색으로 찾아(세포, 골드) 게임이 받아들이도록 다시 저장할 수 있습니다.
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 값 검색을 위해 압축을 풉니다(아는 숫자를 찾은 다음 변경하세요). 저장할 때 다시 압축합니다
@@ -30091,9 +30462,6 @@ type a name for the backup
 {0} other files (routes, tutorials, run info) are in the pack too: Tools › Open another file in this archive.
 = 팩에는 다른 파일 {0}개(루트, 튜토리얼, 런 정보)도 들어 있습니다: 도구 › 이 아카이브의 다른 파일 열기.
 
-{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left.
-= 그 숫자는 {0}곳에 있습니다. 게임에서 값을 바꾸고(조금 쓰거나 벌기), 저장한 다음 새 숫자를 입력하고 좁히기를 누르세요. 몇 개가 남을 때까지 반복하세요.
-
 {0} s. Big saves take a moment.
 = {0}초. 큰 세이브는 시간이 걸립니다.
 
@@ -30249,7 +30617,6 @@ YoRHa
 # src/fmt/*.rs file notes, Bonus stat, Broken
 Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
 = Oblivion .ess 세이브의 레벨, 골드, 능력치, 기술, 기본 체력, 소지품과 주문입니다. 아이템과 주문을 추가할 수 있습니다.
-
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = 캐릭터 파일입니다. 세이브 폴더에서는 게임이 .sav에서 플레이어를 불러오므로 그 파일을 여세요 (player.bic도 함께 갱신됩니다).
@@ -33116,7 +33483,7 @@ Survival and crafting
 = 생존 및 제작
 
 The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
-= 각 게임 옆의 배지는 편집 범위를 나타냅니다: Screen(전용 화면), Values(모든 값을 이름으로), Hex(아는 숫자를 찾아 변경).
+= 각 게임 옆의 배지는 편집 범위를 나타냅니다: 화면(전용 화면), 값(모든 값을 이름으로), Hex(아는 숫자를 찾아 변경).
 
 The most this field takes. Click to set it to {0}.
 = 이 필드에 입력할 수 있는 최댓값입니다. 클릭하면 {0}(으)로 설정됩니다.
@@ -37463,7 +37830,6 @@ Tick a spell to learn it, as if the character had read its spell tome. Known spe
 The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
 = 장비와 퍽을 제외한 캐릭터 자체의 값입니다. 체력, 매지카, 스태미나는 100에서 시작하고 레벨이 오를 때마다 그중 하나가 10 늘어납니다. 스태미나를 고를 때마다 게임이 최대 소지 무게를 5 늘립니다.
 
-
 Text encoding
 = 텍스트 인코딩
 
@@ -39536,9 +39902,6 @@ This looks like an encrypted Kingdom Hearts III save, but the Steam account that
 FANTASIAN Neo Dimension save: one save slot is open, decrypted (Tools › Open another file in this archive lists the others). It is encrypted again on save and the other slots are left as they were.
 = FANTASIAN Neo Dimension 세이브: 슬롯 하나를 복호화해 열었습니다(도구 › 이 아카이브의 다른 파일 열기에서 나머지를 볼 수 있음). 저장할 때 다시 암호화하며 다른 슬롯은 그대로 둡니다.
 
-Dead Cells save: its checksum and compression are handled for you. The values inside are hxbit binary data, so use the value search to find gold or cells.
-= Dead Cells 세이브: 체크섬과 압축은 자동으로 처리됩니다. 안의 값은 hxbit 바이너리 데이터이므로 골드나 세포는 값 검색으로 찾으세요.
-
 DOOM Eternal save: decrypted with your Steam account and encrypted again on save. game.details carries a checksum the editor doesn't work out, so change values in profile.bin. Close the game first and turn Steam Cloud off for it.
 = DOOM Eternal 세이브: Steam 계정으로 복호화하고 저장할 때 다시 암호화합니다. game.details에는 편집기가 계산하지 않는 체크섬이 있으므로 값은 profile.bin에서 바꾸세요. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
 
@@ -39659,7 +40022,6 @@ Carry weight
 
 Dragon souls
 = 드래곤 영혼
-
 
 Arrows and bolts
 = 화살과 볼트
@@ -40835,33 +41197,6 @@ Shuffle
 
 Uses left (-1: unlimited)
 = 남은 사용 횟수(-1: 무제한)
-
-player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
-= save00 폴더의 player.xml(먼저 게임을 닫으세요). 골드와 체력(게임은 저장된 값의 25배를 표시합니다), 각 완드의 능력치, 각 주문의 남은 사용 횟수. 여기서는 완드의 주문(소지품 안의 슬롯 기준, 플라스크가 있는 슬롯은 비어 있음)을 추가하거나 제거할 수 없으며, 용량은 주문 수 이상으로 유지해야 합니다. 퍽은 파일 안의 엔티티이며 트리에 있습니다.
-
-Slot 1 spells
-= 슬롯 1 주문
-
-Slot 2 spells
-= 슬롯 2 주문
-
-Slot 3 spells
-= 슬롯 3 주문
-
-Slot 4 spells
-= 슬롯 4 주문
-
-Slot 5 spells
-= 슬롯 5 주문
-
-Slot 6 spells
-= 슬롯 6 주문
-
-Slot 7 spells
-= 슬롯 7 주문
-
-Slot 8 spells
-= 슬롯 8 주문
 
 # src/game_ui/last_epoch.rs
 
@@ -42869,6 +43204,114 @@ These are the game's own variable names; values inside characters or other objec
 
 Ren'Py persistent data
 = Ren'Py 공유 데이터
+
+All differences
+= 모든 차이
+
+Another save of this game has {0} named values, but it isn't the same size, so they may sit elsewhere in this one.
+= 이 게임의 다른 세이브에 이름 붙인 값이 {0}개 있지만 크기가 달라서 이 세이브에서는 다른 위치에 있을 수 있습니다.
+
+Any number
+= 모든 숫자 형식
+
+Check against which save?
+= 어떤 세이브와 대조할까요?
+
+Checked against {0}: {1} › {2} possible locations.
+= {0}(으)로 확인함: 가능한 위치 {1} › {2}곳.
+
+Don't know the name? Tools › Compare with another save lists what changed between an older save and this one.
+= 이름을 모르나요? 도구 › 다른 세이브와 비교에서 이전 세이브와 이 세이브 사이에 바뀐 값을 볼 수 있습니다.
+
+Don't use them here
+= 여기서는 사용 안 함
+
+Every place in the file is still possible. Change the value in the game, save, then refine with Increased, Decreased or Changed.
+= 아직 파일의 모든 위치가 후보입니다. 게임에서 값을 바꾸고 저장한 다음 증가함, 감소함, 변경됨으로 좁히세요.
+
+Higher in the other save
+= 다른 세이브에서 더 큼
+
+Looks for the number in every size and as a decimal number, so you don't have to know how the game stores it
+= 모든 크기의 정수와 소수로 숫자를 찾으므로 게임이 저장하는 방식을 몰라도 됩니다
+
+Lower in the other save
+= 다른 세이브에서 더 작음
+
+No luck? Untick Aligned or try Big-endian. A game can also keep its number multiplied or hidden: start with Unknown starting value instead, or
+= 잘 안 되나요? 정렬됨을 끄거나 빅 엔디언을 시도하세요. 게임이 숫자를 곱하거나 숨겨서 저장하기도 합니다. 그럴 때는 알 수 없는 시작 값으로 시작하거나,
+
+Nothing holds that number. Untick Aligned, try Big-endian below, or start with Unknown starting value. Some games keep a number multiplied (12.50 as 1250) or as text.
+= 그 숫자가 있는 위치가 없습니다. 정렬됨을 끄거나 아래의 빅 엔디언을 시도하거나 알 수 없는 시작 값으로 시작하세요. 숫자를 곱해서(12.50을 1250으로) 또는 텍스트로 저장하는 게임도 있습니다.
+
+Part of a name or a value. For numbers: =250 finds exactly 250, >100 and <5 more or less, 10..20 a range. Put a name in front to look only there: gold >100
+= 이름이나 값의 일부. 숫자의 경우 =250은 정확히 250, >100과 <5는 초과와 미만, 10..20은 범위를 찾습니다. 앞에 이름을 붙이면 그곳에서만 찾습니다: gold >100
+
+Pick an older or newer save of the same game. The test above is applied to that save, and only the places that pass it are kept; this save stays open.
+= 같은 게임의 이전 또는 이후 세이브를 고르세요. 위의 조건을 그 세이브에 적용해 맞는 위치만 남깁니다. 이 세이브는 열린 채로 있습니다.
+
+Refine with another save…
+= 다른 세이브로 좁히기…
+
+The editor doesn't know this format, so the names are places in the file and the numbers are its best guess. Click a place to see it in the grid and name it.
+= 편집기가 모르는 형식이라 이름은 파일 안의 위치이고 숫자는 추정값입니다. 위치를 클릭하면 표에서 보고 이름을 붙일 수 있습니다.
+
+The packed data in this file can be read, but not changed: the file has a checksum or layout of its own that the editor can't write to match, so the game would refuse it.
+= 이 파일의 압축된 데이터는 읽을 수 있지만 바꿀 수는 없습니다. 파일에 편집기가 맞춰 쓸 수 없는 자체 체크섬이나 구조가 있어 게임이 거부합니다.
+
+The two saves differ in size, so a value may sit in another place in each.
+= 두 세이브의 크기가 달라서 값의 위치가 서로 다를 수 있습니다.
+
+These names come from another save of this game. Check that the numbers look right before you change one: some games move their data around.
+= 이 이름은 이 게임의 다른 세이브에서 가져왔습니다. 데이터 위치가 바뀌는 게임도 있으니 값을 바꾸기 전에 숫자가 맞는지 확인하세요.
+
+This is a picture ({0}), not a save. Games often keep one next to the save it was taken for: look for a file with a similar name.
+= 이 파일은 세이브가 아니라 그림({0})입니다. 게임은 보통 해당 세이브 옆에 그림을 둡니다. 비슷한 이름의 파일을 찾아보세요.
+
+This is a program or one of its libraries, not a save.
+= 이 파일은 세이브가 아니라 프로그램 또는 라이브러리입니다.
+
+This is a {0} archive. Unpack it first, then open the files inside.
+= {0} 압축 파일입니다. 먼저 압축을 푼 다음 안에 있는 파일을 여세요.
+
+This save is plain text. Find a number or a name you know, change it here and save; leave the lines and punctuation around it as they are.
+= 이 세이브는 일반 텍스트입니다. 아는 숫자나 이름을 찾아 여기서 바꾸고 저장하세요. 주변의 줄과 문장 부호는 그대로 두세요.
+
+Try them here
+= 여기서 써 보기
+
+there is more data after this part and nothing the editor knows says where it starts, so a changed file wouldn't load
+= 이 부분 뒤에 데이터가 더 있고 그 시작 위치가 어디에 적혀 있는지 알 수 없어, 바꾼 파일은 불러올 수 없습니다
+
+this file has a checksum or signature the editor can't work out, so the game would refuse a changed file
+= 이 파일에는 편집기가 계산할 수 없는 체크섬이나 서명이 있어, 바꾼 파일은 게임이 거부합니다
+
+{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= 그 숫자는 {0}곳에 있습니다. 게임에서 값을 바꾸고(조금 쓰거나 벌기), 저장한 다음 새 숫자를 입력하고 좁히기를 누르세요. 몇 개가 남을 때까지 반복하세요. 숫자가 다른 이전 세이브가 있나요? 그 숫자를 입력하고 다른 세이브로 좁히기를 누르세요.
+
+{0} possible locations
+= 가능한 위치 {0}곳
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= 이 파일의 시작 부분에 편집기가 모르는 숫자가 있습니다. 바꾼 세이브를 게임이 거부하면 그 숫자는 체크섬일 가능성이 큽니다. 백업을 복원하세요.
+
+Minor
+= 마이너
+
+Left arm
+= 왼팔
+
+Right arm
+= 오른팔
+
+Left leg
+= 왼다리
+
+Right leg
+= 오른다리
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= 이 맵 파일에는 JC Denton이 이 맵을 마지막으로 떠났을 때의 사본만 있습니다. 게임은 저장할 때 있던 맵에서 불러옵니다(이름은 같은 폴더의 SaveInfo.dxs에 있습니다). 편집하려면 그 맵의 .dxs 파일을 여세요. 이 사본은 읽기 전용입니다.
 
 # RPG Maker and Ren'Py
 

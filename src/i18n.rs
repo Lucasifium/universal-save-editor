@@ -304,7 +304,20 @@ mod tests {
                 }
                 let text = std::fs::read_to_string(&p).unwrap();
                 let text = text.split("#[cfg(test)]").next().unwrap_or("");
+                // A call whose text starts on a later line is read as one line.
+                let mut lines: Vec<(usize, String)> = vec![];
                 for (n, line) in text.lines().enumerate() {
+                    match lines.last_mut() {
+                        Some((_, open)) if !open.trim_start().starts_with("//") && (open.ends_with('(') || open.ends_with("(ui,")) => {
+                            if open.ends_with(',') {
+                                open.push(' ');
+                            }
+                            open.push_str(line.trim_start());
+                        }
+                        _ => lines.push((n, line.to_string())),
+                    }
+                }
+                for (n, line) in &lines {
                     let t = line.trim_start();
                     if t.starts_with("//") || line.contains("i18n-ok") {
                         continue;
