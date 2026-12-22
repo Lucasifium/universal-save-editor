@@ -80,10 +80,10 @@ pub fn show(ui: &mut Ui, c: &Catalog) -> Option<(usize, i64)> {
                             out = Some((i, now));
                         }
                     } else {
-                        let resp = ui.push_id(("a", i), |ui| ui.add(egui::Button::new(tr("Add")).min_size(size.into()))).inner;
-                        resp.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::Button, true, format!("{} {}", tr("Add"), r.name)));
+                        let resp = ui.push_id(("a", i), |ui| ui.add_enabled(r.most > 0, egui::Button::new(tr("Add")).min_size(size.into()))).inner;
+                        resp.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::Button, r.most > 0, format!("{} {}", tr("Add"), r.name)));
                         if resp.clicked() {
-                            out = Some((i, r.was.max(1)));
+                            out = Some((i, r.was.clamp(1, r.most.max(1))));
                         }
                     }
                     ui.end_row();

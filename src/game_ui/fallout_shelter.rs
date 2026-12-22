@@ -174,6 +174,24 @@ fn boxes(ui: &mut Ui, cx: &mut GameCtx) {
     });
 }
 
+fn wearable(i: &Item, sex: &str) -> bool {
+    (i.free || i.id == "Fist") && (i.sex.is_empty() || i.sex == sex)
+}
+
+/// Names of the weapons and the outfits, each for a man and for a woman.
+fn choices() -> &'static [[Vec<String>; 2]; 2] {
+    static ALL: std::sync::OnceLock<[[Vec<String>; 2]; 2]> = std::sync::OnceLock::new();
+    ALL.get_or_init(|| {
+        ["Weapon", "Outfit"].map(|kind| {
+            ["m", "f"].map(|sex| {
+                let mut names: Vec<String> = items().iter().filter(|i| i.kind == kind && wearable(i, sex)).map(|i| i.name.to_string()).collect();
+                names.sort_unstable();
+                names
+            })
+        })
+    })
+}
+
 fn gear(ui: &mut Ui, cx: &mut GameCtx) {
     let n = cx.get(PEOPLE).and_then(Value::as_array).map_or(0, Vec::len);
     let names: Vec<String> = (0..n).map(|i| ["name", "lastName"].iter().filter_map(|k| cx.text(&format!("{PEOPLE}/{i}/{k}"))).collect::<Vec<_>>().join(" ")).collect();
@@ -181,7 +199,7 @@ fn gear(ui: &mut Ui, cx: &mut GameCtx) {
     if dressed.is_empty() {
         return;
     }
-    let of = |kind: &str, sex: &str| -> Vec<&'static Item> { items().iter().filter(|i| i.kind == kind && (i.free || i.id == "Fist") && (i.sex.is_empty() || i.sex == sex)).collect() };
+    let of = |kind: &str, sex: &str| &choices()[usize::from(kind == "Outfit")][usize::from(sex == "f")];
     panel(ui, tr("Dwellers' weapons and outfits"), |ui| {
         let q = super::simple::filter(ui, "fos_gear", dressed.len());
         let shown: Vec<usize> = dressed.into_iter().filter(|&i| q.is_empty() || names[i].to_lowercase().contains(&q)).collect();
@@ -199,11 +217,9 @@ fn gear(ui: &mut Ui, cx: &mut GameCtx) {
                         let p = format!("{PEOPLE}/{i}/{slot}/id");
                         let id = cx.text(&p).unwrap_or_default();
                         let now = items().iter().find(|k| k.kind == kind && k.id == id).map_or(id.as_str(), |k| k.name);
-                        let list = of(kind, sex);
-                        let mut choices: Vec<String> = list.iter().map(|k| k.name.to_string()).collect();
-                        choices.sort_unstable();
-                        if let Some(Value::String(pick)) = choice_editor_named(ui, &p, now, &choices, 230.0, &names[i]) {
-                            if let Some(k) = list.iter().find(|k| k.name == pick) {
+                        let choices = of(kind, sex);
+                        if let Some(Value::String(pick)) = choice_editor_named(ui, &p, now, choices, 230.0, &names[i]) {
+                            if let Some(k) = items().iter().find(|k| k.kind == kind && k.name == pick && wearable(k, sex)) {
                                 cx.set(&p, k.id.into());
                                 note_in_guide(cx, k);
                             }

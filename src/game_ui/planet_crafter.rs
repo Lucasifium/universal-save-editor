@@ -1,7 +1,7 @@
 //! The Planet Crafter: Terra tokens, terraformation levels, your gauges, the game's
 //! settings, the blueprints and what is in the backpack.
 
-use crate::i18n::{tr};
+use crate::i18n::tr;
 use super::{fact, hero, panel, GameCtx};
 use super::catalog::{self, Catalog, Row};
 use crate::fmt::planet_crafter::{free_slots, items, GROUPS, MATERIALS};
@@ -79,7 +79,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                 let p = format!("/Backpack/{name}");
                 let count = cx.int(&p).unwrap_or(0);
                 let was = cx.baseline.pointer(&p).and_then(Value::as_i64).unwrap_or(0);
-                Row { name: (*name).into(), group: *group, count, was, free: free > 0, most: count + free.max(0) }
+                Row { name: (*name).into(), group: *group, count, was, free: true, most: count + free.max(0) }
             })
             .collect();
         if let Some((i, n)) = catalog::show(ui, &Catalog { id: "pc_pack", groups: &GROUPS, rows: &rows, note: "" }) {

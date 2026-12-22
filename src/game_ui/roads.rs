@@ -109,7 +109,7 @@ pub fn snowrunner(ui: &mut Ui, cx: &mut GameCtx) {
                     ui.label(names()[m.region][1]); // i18n-ok: the game's own name
                     ui.label(&m.name); // i18n-ok: the game's own name
                     let p = garage(&m.level);
-                    let state = [tr("Closed"), tr("Open")];
+                    let state = [tr("Closed"), tr("Unlocked")];
                     match cx.int(&p) {
                         Some(n @ (1 | 2)) => {
                             let choices: Vec<String> = state.iter().map(|s| (*s).to_string()).collect();
