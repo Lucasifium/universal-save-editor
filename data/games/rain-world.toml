@@ -3,7 +3,7 @@ tab = "Campaigns"
 accent = [120, 170, 150]
 kind = "Rain World save"
 markers = ["/Campaigns/0/Slugcat"]
-subtitle = '''sav from %USERPROFILE%\AppData\LocalLow\Videocult\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.'''
+subtitle = '''sav from %USERPROFILE%\AppData\LocalLow\Videocult\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.'''
 tiles = [
     ["Current slugcat", "/Current slugcat"],
 ]

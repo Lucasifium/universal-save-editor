@@ -273,8 +273,8 @@ What else it does
 How games are checked
 = Wie die Spiele geprüft werden
 
-{0} game screens have been tried on real saves from public collections, with their values checked one by one.
-= {0} Spiel-Oberflächen wurden mit echten Spielständen aus öffentlichen Sammlungen ausprobiert und ihre Werte einzeln geprüft.
+{0} game screens have been tried on real saves from public collections: opened, changed, written and read back.
+= {0} Spiel-Oberflächen wurden mit echten Spielständen aus öffentlichen Sammlungen ausprobiert: geöffnet, geändert, gespeichert und wieder eingelesen.
 
 When you try an edit in your game, the form at the end of that game's page lets you tell us whether it worked.
 = Wenn du eine Änderung in deinem Spiel ausprobierst, kannst du uns mit dem Formular am Ende der Seite des Spiels sagen, ob sie funktioniert hat.

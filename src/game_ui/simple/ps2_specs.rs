@@ -169,7 +169,7 @@ pub const DBZ_BT2: Spec = Spec {
     accent: (230, 130, 30),
     kind: Some(crate::fmt::dbz::KIND),
     markers: &["/General/Zeni"],
-    subtitle: tx("A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), Budokai Tenkaichi 2 or Sparking! NEO. Your zeni, every character and form you can unlock, and the count of every Z-item and Dragon Ball. The save's checksum is written again."),
+    subtitle: tx("A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), Budokai Tenkaichi 2 or Sparking! NEO. Your zeni, every character and form you can unlock, and the count of every Z-item and Dragon Ball."),
     tiles: &[("Zeni", "/General/Zeni")],
     sections: &[
         Section { title: "General", rows: &[

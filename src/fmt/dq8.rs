@@ -62,7 +62,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (n, at) in rec {
         b.ranged(&["Battle records", n], at, Kind::U32, 0, 99_999_999);
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. The save's checksum is written again when you save.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
 }
 
 const WARPS: &[(&str, usize, u32)] = &[("Farebury", 0x290, 0), ("Alexandria", 0x290, 1), ("Port Prospect", 0x290, 2), ("Peregrin Quay", 0x290, 3), ("Maella Abbey", 0x290, 4), ("Simpleton", 0x290, 5), ("Ruined Abbey", 0x290, 6), ("Riverside Chapel", 0x290, 7), ("Ascantha", 0x291, 0), ("Monster Arena", 0x291, 1), ("Pickham", 0x291, 2), ("Swordsman's Labyrinth", 0x291, 3), ("Hilltop Hut", 0x291, 4), ("Trodain", 0x291, 5), ("Princess Minnie's Castle", 0x291, 6), ("Neos", 0x291, 7), ("Savella Cathedral", 0x292, 0), ("Seaview Church", 0x292, 1), ("Baccarat", 0x292, 2), ("Chateau Felix", 0x292, 3), ("Mystical Spring", 0x292, 4), ("Argonia", 0x292, 5), ("Royal Hunting Ground", 0x292, 6), ("Dark Ruins", 0x292, 7), ("Desert Chapel", 0x293, 0), ("Arcadia", 0x293, 1), ("Rydon's Tower", 0x293, 2), ("Marta's Cottage", 0x293, 3), ("Orkutsk", 0x293, 4), ("Herb Grotto", 0x293, 5), ("Pirate's Cove", 0x293, 6), ("Empycchu", 0x293, 7), ("Tryan Gully", 0x294, 0), ("Dragovian Sanctuary", 0x294, 1)];
