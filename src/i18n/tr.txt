@@ -50688,6 +50688,78 @@ Game screen: each player character's experience, vitality, attributes, abilities
 Close the emulator first.
 = Önce emülatörü kapatın.
 
+1.xml from AppData\\Roaming\\10tons\\Crimsonland\\profiles. Kills, shots, high scores and how often you played each mode. Quests and weapons are in the Tree. Close the game first.
+= AppData\\Roaming\\10tons\\Crimsonland\\profiles içindeki 1.xml. Öldürmeler, atışlar, yüksek skorlar ve her modu kaç kez oynadığın. Görevler ve silahlar Ağaç'ta. Önce oyunu kapat.
+
+Quest high score
+= Görev yüksek skoru
+
+Nests destroyed
+= Yok edilen yuvalar
+
+Shots hit
+= İsabetli atışlar
+
+Hits taken
+= Alınan isabetler
+
+Blitz high score
+= Blitz yüksek skoru
+
+Quests played
+= Oynanan görevler
+
+Blitz games played
+= Oynanan Blitz oyunları
+
+Data.cin from AppData\\Local\\Forager\\saveData<n>. Coins, the bank, health, energy, skill points and the items you carry. Close the game first.
+= AppData\\Local\\Forager\\saveData<n> içindeki Data.cin. Paralar, banka, sağlık, enerji, yetenek puanları ve taşıdığın eşyalar. Önce oyunu kapat.
+
+Feats done
+= Tamamlanan başarılar
+
+A .savegame from Saved Games\\Pillars of Eternity II (a zip; its crosssceneobjects.lvl is edited and the rest is kept). Money, and the experience and attributes of everyone in your party. Levels go up in the game once the experience is there. Close the game first.
+= Saved Games\\Pillars of Eternity II içindeki bir .savegame (bir zip; içindeki crosssceneobjects.lvl düzenlenir, geri kalanı korunur). Para ile takımındaki herkesin deneyimi ve nitelikleri. Deneyim yetince seviyeler oyunda yükselir. Önce oyunu kapat.
+
+A .bbsave file from AppData\\Local\\THQ\\Saints Row 2. Your cash, in dollars. Keep the file name as it is, the game reads it for the list of saves. Close the game first.
+= AppData\\Local\\THQ\\Saints Row 2 içindeki bir .bbsave dosyası. Dolar cinsinden nakit paran. Dosya adını değiştirme, oyun kayıt listesi için onu okur. Önce oyunu kapat.
+
+Boss
+= Patron
+
+Completed (%)
+= Tamamlanan (%)
+
+savedgames from Steam\\userdata\\<account>\\282070\\remote. Heal, feed and rest your survivors by setting a value to 0, and set how much of each item the shelter holds. Close the game first.
+= Steam\\userdata\\<account>\\282070\\remote içindeki savedgames. Bir değeri 0 yaparak hayatta kalanları iyileştir, doyur veya dinlendir ve sığınakta her eşyadan kaç tane olduğunu belirle. Önce oyunu kapat.
+
+Tiredness
+= Yorgunluk
+
+The .dyn.sav file next to a save, from the Tropico 5 folder in AppData\\Roaming. It holds your dynasty and its Swiss bank account. Close the game first.
+= AppData\\Roaming içindeki Tropico 5 klasöründe, bir kaydın yanındaki .dyn.sav dosyası. Hanedanını ve İsviçre banka hesabını tutar. Önce oyunu kapat.
+
+Dynasty
+= Hanedan
+
+Swiss bank account
+= İsviçre banka hesabı
+
+Game screen: kills, shots, high scores and how often you played each mode. Quests and weapons open in the Tree
+= Oyun ekranı: öldürmeler, atışlar, yüksek skorlar ve her modu kaç kez oynadığın. Görevler ve silahlar Ağaç'ta açılır
+
+Game screen: coins, the bank, health, energy, skill points and how many of each item you carry
+= Oyun ekranı: paralar, banka, sağlık, enerji, yetenek puanları ve her eşyadan kaç tane taşıdığın
+
+Game screen: money, and the experience and attributes of everyone in your party
+= Oyun ekranı: para ile takımındaki herkesin deneyimi ve nitelikleri
+
+Game screen: each survivor's hunger, illness, wounds and tiredness, and how much of each item the shelter holds
+= Oyun ekranı: hayatta kalan herkesin açlığı, hastalığı, yaraları ve yorgunluğu ile sığınakta her eşyadan kaç tane olduğu
+
+Game screen: the dynasty's Swiss bank account, with the treasury, population and year shown
+= Oyun ekranı: hanedanın İsviçre banka hesabı; hazine, nüfus ve yıl da gösterilir
+
 Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
 = Önce oyunu veya emülatörü kapat. İşaretlediğin ayların yine de Odyssey'ye konması gerekir. Bir krallığın hikâyesini ilerletenler oyuna bırakılır. Adlar İngilizce görünür.
 
@@ -51626,6 +51698,9 @@ Bosses and T.T.
 
 Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
 = Oyun ekranı: üç yuvanın yarışları, gümüş paraları, bossları, kupaları ve anahtarları, ayrıca Drumstick, T.T. ve Adventure Two
+
+Skills learned
+= Öğrenilen yetenekler
 
 Worlds
 = Dünyalar
