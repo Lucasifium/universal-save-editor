@@ -1,0 +1,27 @@
+name = "Hot Wheels Bash Arena"
+tab = "Tournament"
+accent = [220, 90, 50]
+kind = "Hot Wheels Bash Arena tournament"
+markers = ["/Points"]
+subtitle = '''tournament.cfg from <game folder>\core\profiles\profile<n>. Points, and which cars and arenas are open. Close the game first.'''
+tiles = [
+    ["Points", "/Points"],
+]
+
+[[sections]]
+title = "Tournament"
+rows = [
+    ["Points", "/Points"],
+]
+
+[[tables]]
+title = "Cars"
+path = "/Cars"
+name = ["/Car"]
+cols = [["Locked", "/Locked"], ["Points earned", "/Points earned"], ["Cars destroyed", "/Cars destroyed"], ["Times played", "/Times played"]]
+
+[[tables]]
+title = "Arenas"
+path = "/Arenas"
+name = ["/Arena"]
+cols = [["Locked", "/Locked"], ["Completed", "/Completed"], ["Gold cups", "/Gold cups"], ["Silver cups", "/Silver cups"], ["Best score", "/Best score"]]

@@ -12,6 +12,8 @@ use std::sync::Arc;
 pub enum Kind {
     /// `0` or `1`, shown as a tick.
     Tick,
+    /// `true` or `false`, shown as a tick.
+    Truth,
     /// A whole number between two limits.
     Number(i64, i64),
     /// A number with a decimal point, between two limits.
@@ -43,6 +45,7 @@ impl Backend for Spans {
             let span = &self.spans[*i];
             let text = match (span.kind, v) {
                 (Kind::Tick, Value::Bool(b)) => u8::from(*b).to_string(),
+                (Kind::Truth, Value::Bool(b)) => b.to_string(),
                 (_, Value::String(s)) => s.clone(),
                 (Kind::Real(..), v) => Value::from(v.as_f64().ok_or("expected a number")?).to_string(),
                 (_, v) => v.as_i64().ok_or("expected a whole number")?.to_string(),
@@ -65,8 +68,8 @@ impl Backend for Spans {
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match self.spans[leaf].kind {
-            Kind::Tick if v.is_boolean() => Ok(()),
-            Kind::Tick => Err("must be true or false".into()),
+            Kind::Tick | Kind::Truth if v.is_boolean() => Ok(()),
+            Kind::Tick | Kind::Truth => Err("must be true or false".into()),
             Kind::Number(least, most) => match v.as_i64() {
                 Some(n) if (least..=most).contains(&n) => Ok(()),
                 _ => Err(format!("must be a whole number between {least} and {most}")),
@@ -103,6 +106,7 @@ pub fn read(text: &[u8], kind: Kind) -> Option<Value> {
     let s = std::str::from_utf8(text).ok()?;
     match kind {
         Kind::Tick => matches!(s, "0" | "1").then(|| (s == "1").into()),
+        Kind::Truth => matches!(s, "true" | "false").then(|| (s == "true").into()),
         Kind::Number(..) => s.parse::<i64>().ok().filter(|n| n.to_string() == s).map(Value::from),
         Kind::Real(..) => s.parse::<f64>().ok().map(Value::from).filter(|n| n.to_string() == s),
         Kind::Word(all) => all.contains(&s).then(|| s.into()),
