@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Palworld: edit gold, materials, food and ammo in every inventory and storage of a world, with a Max crafting materials button.
+- Satisfactory: add materials to empty slots of your inventory and storage containers.
+- No Man's Sky: item names, stacks of crafted products and trade goods added to any inventory, ship, multi-tool and freighter classes, and an Unlock every slot button.
+- Sons of the Forest: heal, befriend or bring back Kelvin and Virginia, and add items to the inventory.
+- The Forest: set health, thirst, sanity, strength and the other needs, and add tools, weapons, food and materials by name.
+- Subnautica: open scene-objects.bin to set health, food, water and oxygen, charge your batteries, add materials and supplies to the inventory and learn blueprints.
+- Stardew Valley: click a backpack slot to add, swap or remove an item by name (version 1.6).
+- Terraria characters: set the finished angler quests and the golf score.
+- Valheim: click a slot to add, swap or remove an item by name. Repair or upgrade all your gear at once, choose the Forsaken power, hair, beard and body, and set skills you haven't used yet.
 - Crusader Kings III: a full screen for your ruler. Edit gold, prestige, piety, skills, health and stress, swap personality, education and inherited traits by name, and do the same for your spouses and children.
 - Hearts of Iron IV: edit your generals', field marshals' and admirals' skills, party popularity, fuel, convoys and nuclear bombs.
 - Europa Universalis IV: edit the abilities of your ruler, heir, consort, generals and admirals, technology levels and estate loyalty. Compressed saves now open on your own country.
@@ -29,6 +38,8 @@
 - Grand Theft Auto V: new screen for story mode saves on PC, with cash, skills, weapons, businesses, collectibles and the 100% checklist.
 - Grand Theft Auto III, Vice City and San Andreas - The Definitive Edition: new screens for money, statistics and collectibles, plus weapons, side jobs, skills and story progress where the game saves them.
 - Ni no Kuni II: new screen for money, the party and every item by name, with a Max crafting materials button.
+- Dragon Age: Inquisition: new screen for gold, power, influence, the party's experience and ability points, and crafting materials, including ones you haven't found yet.
+- Dragon Age: The Veilguard: the experience box now shows and changes Rook's real experience. Also new are each companion's experience and bond, and every faction's reputation and strength.
 - Jade Empire: new screen for silver, attributes, alignment, health, chi, focus and follower levels.
 - Mount & Blade: With Fire & Sword: new screen for gold, attributes, skills, companions, troops, prisoners and inventory.
 - Torment: Tides of Numenera: new screen for shins, XP, health and stat pools of the whole party, and supplies.
@@ -39,6 +50,10 @@
 - NieR:Automata: add any recovery item, material or weapon, and add plug-in chips or change their level and storage cost.
 - NieR Replicant: add or upgrade any weapon, and change your seeds, crops, bait and fish.
 - Ys VIII: Lacrimosa of DANA: new screen for the whole party's levels, stats and equipment, and every item by name. You can add ones you don't have yet, and Max crafting materials fills up everything used in forging.
+- Final Fantasy X: change the slots and abilities on any weapon or armor, and add new pieces with four empty slots.
+- Final Fantasy X-2: edit the AP of every ability on every dressphere, or learn them all at once.
+- Octopath Traveler and Octopath Traveler II: add items, gear and concocting ingredients you don't have yet.
+- Final Fantasy IX: add items you don't have yet, and edit the AP of each character's abilities or learn them all at once.
 - Final Fantasy XIII: add any weapon, accessory, item or component, raise gear to its top level, and teach each character the abilities of the roles they have.
 - Xenoblade Chronicles 2: new screen for gold, bonus experience, SP, ideas, weapon points, collectibles, accessories and most other items, with a Max crafting materials button.
 - Xenoblade Chronicles 3: items and characters show by name. Add collectibles and accessories, set Nopon Coins, gem levels and class ranks, and unlock classes for the whole party.
@@ -65,6 +80,8 @@
 - Elden Ring: set flask charges and level, the Wondrous Physick's tears, the equipped Great Rune and Talisman Pouches. Fit Ashes of War on weapons, and tick the bell bearings the Twin Maiden Husks have.
 - Graveyard Keeper: edit technology points, energy and the counts of the items you carry.
 - Cult of the Lamb: opens the saves of version 1.5 and later. Add items, edit followers and their traits, swap doctrines, and unlock tarot cards, relics, weapons, fleeces and more.
+- Borderlands: The Pre-Sequel: change the level of your gear, remove items, and copy or add gear with BLOZ codes.
+- The Witcher 3: change item counts, repair weapons and armour, add ingredients, runes, dyes and food by name, and add missing Gwent cards. Crowns stop at 65,535, the most the save can hold.
 - Slime Rancher 2: a new screen for newbucks, upgrades, the refinery, the vacpack, silos and ranch plots.
 - Slime Rancher: pick items by name, set the refinery's counts, and bring plort prices back to full.
 - Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
@@ -85,7 +102,13 @@
 - The Sims 4: set a Sim's job level.
 - Blasphemous: add or take out prayers and relics.
 - Final Fantasy I, III and IV Pixel Remaster: characters can learn and forget spells.
-- Titan Quest: change the kill and death counters.
+- Titan Quest: change the kill and death counters, how many masteries a character may pick, and what buying skill points back costs. The masteries show by name.
+- Torchlight: new screen for level, experience, gold, difficulty, unspent points, the four stats, health, mana, and the potions and scrolls you carry.
+- Mass Effect 3: pick the upgrades of every power at ranks 4, 5 and 6, for Shepard and the squad.
+- Divinity: Original Sin Enhanced Edition: edit the six attributes and the unspent attribute, ability and talent points.
+- Mass Effect 2 and 3: change Shepard's origin and reputation.
+- Borderlands (2009): change the item level of every weapon, shield, grenade mod and class mod.
+- Grim Dawn: factions, classes and masteries show by name.
 - Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 - Minecraft Java and Bedrock: fill empty slots, swap or remove items, and add or remove enchantments in the inventory, armour slots and ender chest. The player's position, the game rules and a Repair all items button are new too.
 - Skyrim: set health, magicka, stamina, carry weight and dragon souls, and learn spells from a list sorted by school.

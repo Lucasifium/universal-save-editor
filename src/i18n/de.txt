@@ -747,6 +747,174 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# src/game_ui/palworld.rs
+
+Storage {0}
+= Lager {0}
+
+item name
+= Gegenstandsname
+
+The save doesn't say whose storage is whose: filter by an item you hold to find yours. Eggs, key items and gear aren't listed.
+= Der Spielstand verrät nicht, wem welches Lager gehört: Filtere nach einem Gegenstand, den du bei dir hast, um deines zu finden. Eier, Schlüsselgegenstände und Ausrüstung sind nicht aufgeführt.
+
+Raises the ores, ingots, wood, seeds, Pal drops and crafted parts already in this world's inventories and storage to 9,999 each, the most the game keeps in one stack. Every player and base is included. Gold, eggs, key items, food and gear are left alone.
+= Erhöht die Erze, Barren, das Holz, die Samen, die Pal-Beute und die gefertigten Teile, die schon in den Inventaren und Lagern dieser Welt liegen, auf je 9.999, so viel wie das Spiel in einem Stapel hält. Alle Spieler und Basen sind einbezogen. Gold, Eier, Schlüsselgegenstände, Nahrung und Ausrüstung bleiben unverändert.
+
+Raises the ores, ingots and parts already in your inventory and storage containers to their stack size (100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.
+= Erhöht die Erze, Barren und Teile, die schon in deinem Inventar und deinen Lagercontainern liegen, auf ihre Stapelgröße (100 bei Erzen und Barren, 200 oder 500 bei den meisten Teilen). Flüssigkeiten, radioaktive Gegenstände, Weltraumlift-Teile, Überreste von Kreaturen, Munition, Ausrüstung, Energieschnecken und Artefakte bleiben unverändert, ebenso das Dimensionsdepot.
+
+# src/fmt/satisfactory.rs
+
+Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.
+= Materialien, die es in deiner Welt schon irgendwo gibt, lassen sich in einen leeren Platz deines Inventars oder eines Lagercontainers legen.
+
+Pick an item from the list.
+= Wähle einen Gegenstand aus der Liste.
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, materials added to empty slots, Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2
+= Spielansicht: die Gegenstände in deinem Inventar und jedem Lagercontainer (Mengen bis zur Stapelgröße, Materialien in leere Plätze legen, maximale Herstellungsmaterialien), das Dimensionsdepot, freigeschaltete Meilensteine, MAM-Forschung, alternative Rezepte und Käufe im AWESOME-Shop sowie gesammelte Energieschnecken. Spielstände von Update 6 bis 1.2
+
+# src/game_ui/sotf.rs
+
+Bring back {0}
+= {0} zurückholen
+
+Heal {0}
+= {0} heilen
+
+Befriend {0}
+= Mit {0} anfreunden
+
+Adds one of this item. Set the count in the list afterwards.
+= Fügt ein Stück dieses Gegenstands hinzu. Die Anzahl danach in der Liste einstellen.
+
+Affection to 100, with no fear or anger left.
+= Zuneigung auf 100, ohne Angst oder Wut.
+
+Alive again with full health, energy and water.
+= Wieder am Leben, mit voller Gesundheit, Energie und vollem Wasserhaushalt.
+
+Already full.
+= Bereits voll.
+
+Also untick the death in GameStateSaveData.json, in the same folder. The game reads both files.
+= Entferne auch das Häkchen für den Tod in GameStateSaveData.json im selben Ordner. Das Spiel liest beide Dateien.
+
+Anger
+= Wut
+
+Each goes from 0 to 100. The save leaves out the ones that are 0.
+= Jeder Wert reicht von 0 bis 100. Werte, die 0 sind, fehlen im Spielstand.
+
+Fear
+= Angst
+
+Health, energy and hydration to 100.
+= Gesundheit, Energie und Wasserhaushalt auf 100.
+
+Kelvin
+= Kelvin
+
+Virginia
+= Virginia
+
+Kelvin and Virginia aren't in this save yet.
+= Kelvin und Virginia sind noch nicht in diesem Spielstand.
+
+Kelvin is dead
+= Kelvin ist tot
+
+Virginia is dead
+= Virginia ist tot
+
+SaveData.json. How Kelvin and Virginia are doing.
+= SaveData.json. Wie es Kelvin und Virginia geht.
+
+PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (open one file at a time)
+= PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (jeweils eine Datei öffnen)
+
+The survivor's needs and inventory are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= Gezeigt werden die Bedürfnisse und das Inventar des Überlebenden; der Rest des Spielstands bleibt genau, wie er war. Höchstmenge -1 bedeutet, dass das Spiel kein Limit setzt.
+
+Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name, and more to add), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. SaveData.json has Kelvin and Virginia: their health, energy and affection, and a button that brings them back if they died
+= Spielansichten für PlayerStateSaveData.json (Gesundheit, Ausdauer, Wasserhaushalt, Ruhe, Stärke) und PlayerInventorySaveData.json (getragene Gegenstände mit Namen und weitere zum Hinzufügen), mit einer Schaltfläche, die Stämme, Stöcke, Steine, Knochen, Stoff, Draht, Seil, Blätter und andere Materialien auf die Traglimits des Spiels auffüllt. SaveData.json enthält Kelvin und Virginia: Gesundheit, Energie und Zuneigung sowie eine Schaltfläche, die sie nach dem Tod zurückholt
+
+# src/game_ui/simple/specs/part_02.rs (The Forest)
+
+Fullness (%)
+= Sättigung (%)
+
+Thirst (%)
+= Durst (%)
+
+Flashlight battery
+= Taschenlampenbatterie
+
+The __RESUME__ file of a single-player or multiplayer slot. Set an amount under Add items to carry something new; story items aren't listed.
+= Die Datei __RESUME__ eines Einzelspieler- oder Mehrspieler-Spielstands. Eine Menge unter „Gegenstände hinzufügen“ legt etwas Neues ins Inventar; Gegenstände der Geschichte stehen nicht in der Liste.
+
+Game screen: health, stamina, energy, fullness, thirst, sanity and strength, every item the player carries with the game's own limit, more than 80 tools, weapons, foods and materials to add, and a Max crafting materials button
+= Spielansicht: Gesundheit, Ausdauer, Energie, Sättigung, Durst, geistige Gesundheit und Stärke, jeder mitgeführte Gegenstand mit dem Limit des Spiels, über 80 Werkzeuge, Waffen, Lebensmittel und Materialien zum Hinzufügen und eine Schaltfläche für maximale Handwerksmaterialien
+
+# src/game_ui/survival.rs (Subnautica)
+
+Add one
+= Eins hinzufügen
+
+Batteries
+= Batterien
+
+Charge all batteries
+= Alle Batterien aufladen
+
+Every battery is full.
+= Alle Batterien sind voll.
+
+Every blueprint is learned.
+= Alle Baupläne sind bekannt.
+
+Fill the free cells
+= Freie Felder füllen
+
+Fills the battery in every tool you carry.
+= Lädt die Batterie in jedem mitgeführten Werkzeug voll auf.
+
+Filter blueprints…
+= Baupläne filtern…
+
+Learn all blueprints
+= Alle Baupläne lernen
+
+Learns every blueprint in the list.
+= Lernt jeden Bauplan in der Liste.
+
+Items can't be added here: the size of something you carry isn't known.
+= Hier können keine Gegenstände hinzugefügt werden: Die Größe eines mitgeführten Gegenstands ist nicht bekannt.
+
+Materials and supplies can be changed into each other. Tools, equipment and anything tied to the story stay as they are.
+= Materialien und Vorräte lassen sich gegeneinander tauschen. Werkzeuge, Ausrüstung und alles, was zur Geschichte gehört, bleiben unverändert.
+
+The Neptune rocket and other story blueprints aren't listed.
+= Die Neptun-Rakete und andere Baupläne der Geschichte sind nicht aufgeführt.
+
+{0} of {1} cells free
+= {0} von {1} Feldern frei
+
+{0} of {1} learned
+= {0} von {1} gelernt
+
+{0} items carried
+= {0} Gegenstände dabei
+
+Health, food, the inventory and blueprints are in scene-objects.bin next to this file.
+= Gesundheit, Nahrung, Inventar und Baupläne stehen in scene-objects.bin neben dieser Datei.
+
+Game screen: health, food, water and oxygen, battery charge, the inventory with 41 materials and supplies to add by name, over 100 blueprints and the game mode
+= Spielansicht: Gesundheit, Nahrung, Wasser und Sauerstoff, Batterieladung, das Inventar mit 41 Materialien und Vorräten zum Hinzufügen nach Namen, über 100 Baupläne und der Spielmodus
+
+Game screen: health, food, water and oxygen, battery charge and the game mode
+= Spielansicht: Gesundheit, Nahrung, Wasser und Sauerstoff, Batterieladung und der Spielmodus
 # src/game_ui/darkest.rs
 
 A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
@@ -2468,6 +2636,22 @@ Pick a Persona in the empty place to add it, or None to let the last one go. The
 Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
 = Es wurde nichts gespeichert: Eine abgewählte Änderung lässt sich nicht zurücknehmen, solange eine andere bleibt. Wähle beide ab oder nutze Rückgängig.
 
+# src/game_ui/terraria.rs
+
+Angler quests completed
+= Erledigte Anglerquests
+
+Golf score
+= Golfpunktzahl
+
+# src/games.rs
+
+Game screen: gold, Qi Gems, health, energy, skills, professions, friendships and farm details. Put items in the backpack by name (version 1.6), fill crafting materials to 999, and change recipes, collections, Community Center bundles and mail flags. The load menu's summary file (SaveGameInfo) follows your edits.
+= Spielansicht: Gold, Qi-Edelsteine, Gesundheit, Energie, Fertigkeiten, Berufe, Freundschaften und Farmdetails. Lege Gegenstände nach Namen in den Rucksack (Version 1.6), fülle Herstellungsmaterialien auf 999 auf und ändere Rezepte, Sammlungen, Bündel des Gemeinschaftszentrums und Post-Flags. Die Übersichtsdatei des Lademenüs (SaveGameInfo) folgt deinen Änderungen.
+
+Game screen for characters saved with profile versions 33 to 47: health, stamina, skills, looks and the Forsaken power. Add, swap or remove items by name and set their stack, quality and durability up to what the game allows (gold is Coins). Buttons repair or upgrade all your gear, fill the crafting materials you carry, and unlock every recipe, material, trophy and biome. A character whose layout isn't recognised opens read-only.
+= Spielansicht für Charaktere der Profilversionen 33 bis 47: Gesundheit, Ausdauer, Fertigkeiten, Aussehen und die Kraft der Verstoßenen. Füge Gegenstände nach Namen hinzu, tausche oder entferne sie und setze Stapel, Qualität und Haltbarkeit bis zur Grenze des Spiels (Gold sind Münzen). Schaltflächen reparieren oder verbessern die ganze Ausrüstung, füllen die mitgeführten Herstellungsmaterialien auf und schalten alle Rezepte, Materialien, Trophäen und Biome frei. Ein Charakter mit unbekanntem Aufbau wird schreibgeschützt geöffnet.
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.
@@ -4025,9 +4209,6 @@ Class perks
 Clip capacity
 = Magazingröße
 
-Close the game first. Items and weapons are left as they are.
-= Zuerst das Spiel schließen. Gegenstände und Waffen bleiben unverändert.
-
 Close the game first. Items are listed by their game id; quality is shown as Q1 to Q6. Only the amounts are edited.
 = Zuerst das Spiel schließen. Gegenstände werden mit ihrer Spiel-ID aufgeführt; die Qualität erscheint als Q1 bis Q6. Nur die Mengen werden bearbeitet.
 
@@ -4885,9 +5066,6 @@ SPD
 
 Safehouse storage
 = Unterschlupf-Lager
-
-Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Items and weapons are left as they are.
-= Save0001.sav und die anderen aus Documents\My Games\Borderlands\SaveData (die Enhanced-Edition legt sie unter Borderlands GOTY Enhanced\WillowGame\SaveData ab): Stufe, Erfahrung, Fertigkeitspunkte, Geld, Fertigkeitsstufen und Munition. Gegenstände und Waffen bleiben unverändert.
 
 Sebastian
 = Sebastian
@@ -9050,9 +9228,6 @@ Inventory (character 6)
 Inventory and storage
 = Inventar und Lager
 
-Inventory, health and blueprints are in global-objects.bin next to this file, which isn't editable yet.
-= Inventar, Gesundheit und Baupläne befinden sich in global-objects.bin neben dieser Datei und sind noch nicht bearbeitbar.
-
 Invincible
 = Unverwundbar
 
@@ -9109,9 +9284,6 @@ Item names come from the game's data; an item the editor doesn't know yet shows 
 
 Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
 = Gegenstände sind nach ID aufgelistet, da die Gegenstandsnamen des Spiels nicht im Spielstand stehen. Alles andere finden Sie im Reiter Werte.
-
-Items are shown by their prefab name. Each item has its own top stack size and quality in the game; going past them may be undone when it loads.
-= Gegenstände werden nach Prefab-Namen angezeigt. Im Spiel hat jeder Gegenstand eigene maximale Stapelgröße und Qualität; Überschreitungen werden beim Laden evtl. rückgängig gemacht.
 
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = Gegenstände werden nach Vorlagenname angezeigt. Änderungen an Geld, Stufen oder XP aktualisieren nur den Spielstand; die Zusammenfassung in der Spielstandliste wird beim nächsten Speichern des Spiels aktualisiert.
@@ -11056,8 +11228,8 @@ Reputation (x10)
 Reputation points
 = Rufpunkte
 
-Reputation runs from -25000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
-= Der Ruf reicht von -25000 (Erzfeind) bis 25000 (verehrt, das Maximum). „Faction N“ sind Fraktionen, für die der Editor keinen Namen kennt.
+Reputation runs from -20000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
+= Der Ruf reicht von -20000 (Erzfeind) bis 25000 (verehrt, das Maximum). „Faction N“ sind Fraktionen, für die der Editor keinen Namen kennt.
 
 Requiem of Spirit
 = Requiem of Spirit
@@ -12687,9 +12859,6 @@ The Steam version's save (a text key, then base64 of raw-deflated JSON; both han
 The Vigilante
 = The Vigilante
 
-The __RESUME__ file of a single-player or multiplayer slot. The inventory holds what the player carries; the game's own limit for each item is stored with it (Max amount, -1 for no limit).
-= Die __RESUME__-Datei eines Einzel- oder Mehrspieler-Slots. Das Inventar enthält, was der Spieler trägt; das spieleigene Limit für jedes Item wird mitgespeichert (Max amount, -1 für unbegrenzt).
-
 The character's name, level and location are shown as the game recorded them; the values below can be edited.
 = Name, Level und Ort des Charakters werden so angezeigt, wie das Spiel sie aufgezeichnet hat; die Werte darunter können bearbeitet werden.
 
@@ -12749,9 +12918,6 @@ The game's own story counters: quest stages, who has joined or died, what was sa
 
 The gameslot file in the game's save folder. Enchantment levels run 0 to 3. Gold is Will's gold; the banker's invested money is separate.
 = Die gameslot-Datei im Spielstandordner des Spiels. Verzauberungsstufen reichen von 0 bis 3. Gold ist Wills Gold; das investierte Geld beim Bankier ist getrennt.
-
-The inventory is empty.
-= Das Inventar ist leer.
 
 The item list has no unused entries left.
 = In der Gegenstandsliste sind keine freien Einträge mehr übrig.
@@ -28628,9 +28794,6 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set).
 = Spielansicht für JC Denton: Credits, Skillpunkte, bioelektrische Energie, Gesundheit pro Körperteil, Munition, Medkits und andere Gegenstandsanzahlen, Skill- und Augmentierungsstufen (vom Spiel ausgelassene Werte lassen sich nicht setzen).
 
-Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. The Unlocks panel adds every recipe, material, trophy and biome the game has to the character's lists.
-= Spielansicht für Charaktere, die mit Profilversion 33 bis 47 (auch die aktuellen Spielversionen) gespeichert wurden: Gesundheit, Ausdauer, Fertigkeiten, Gegenstandsstapel (Gold sind Coins), Qualität und Haltbarkeit, mit neu geschriebenem SHA-512, und eine Schaltfläche Max. Herstellungsmaterialien, die Holz, Stein, Erze, Metalle, Felle und andere einfache Materialien, die Sie tragen, auf ihre Stapelgröße füllt und Bossbeute, Beschwörungsgegenstände und Schlüsselfragmente unangetastet lässt; ein Charakter mit unbekanntem Aufbau öffnet sich schreibgeschützt. Das Panel „Freischalten“ trägt alle Rezepte, Materialien, Trophäen und Biome des Spiels in die Listen des Charakters ein.
-
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save
 = Spielansicht für die Chao-Garten-Datei: Level und Punkte jedes Werts (Schwimmen, Fliegen, Laufen, Kraft, Ausdauer, Glück, Intelligenz) jedes Chao; die Prüfsumme des Gartens wird neu geschrieben. Der Hauptspielstand (Ringe, Embleme) wird noch nicht bearbeitet. An einem öffentlichen Spielstand geprüft
 
@@ -28916,8 +29079,6 @@ Game screen: each household's funds and every Sim's lifetime reward points, life
 Game screen: each of the four playable characters' money, experience and skill orbs, and the eco points. The save has no checksum. Checked on a public save
 = Spielansicht: Geld, Erfahrung und Skill-Orbs jedes der vier spielbaren Charaktere sowie die Öko-Punkte. Der Spielstand hat keine Prüfsumme. An einem öffentlichen Spielstand geprüft
 
-Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
-= Spielansicht: Erfahrung, Vitalität, Gold und Gegenstandsstapelgrößen jedes Gruppenmitglieds, auf demselben Bildschirm wie Original Sin 2; das Spielstandpaket wird entpackt und wieder gepackt. An einem öffentlichen Spielstand geprüft
 
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = Spielansicht: Erfahrung, Vitalität, Attribute, Fertigkeiten, Talente, gelernte Fertigkeiten, nicht vergebene Punkte und Gold jedes Spielercharakters sowie die Stapelgröße jedes getragenen Gegenstands, und das Hinzufügen von Gegenständen zur Tasche eines Charakters (jede Art, die in einem Inventar des Spielstands vorkommt); wird beim Speichern mit der Paketprüfsumme wieder gepackt.
@@ -28945,9 +29106,6 @@ Game screen: every faction's treasury, yours first, with a button to fill it. Th
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = Spielansicht: jede Datei im Flash mit ihren Münzen, Level, Erfahrung, HP/PP, Basiswerte und Gegenstände jedes Gruppenmitglieds sowie die Djinn pro Element (einem Charakter geben, setzen oder auf Standby stellen oder wegnehmen); in Golden Sun die Story-Entscheidungen, die das Passwort in The Lost Age mitnimmt; Prüfsummen bleiben korrekt.
-
-Game screen: every item the player carries with its amount and the game's stored limit, with a Max crafting materials button that raises the plain materials to those limits. Only the amounts change; the rest of the save stays byte for byte. Checked on public saves
-= Spielansicht: jeder Gegenstand, den der Spieler trägt, mit seiner Menge und dem im Spiel gespeicherten Limit, mit einer Schaltfläche Max. Herstellungsmaterialien, die die einfachen Materialien auf diese Limits anhebt. Nur die Mengen ändern sich; der Rest des Spielstands bleibt Byte für Byte erhalten. An öffentlichen Spielständen geprüft
 
 Game screen: every party member's level, experience, attributes, skills and free points, and each inventory (rubles are the Money item). The save's gzip packing is opened and closed for you. Checked on a public save
 = Spielansicht: Level, Erfahrung, Attribute, Fertigkeiten und freie Punkte jedes Gruppenmitglieds sowie jedes Inventar (Rubel sind der Gegenstand Money). Die gzip-Packung des Spielstands wird für Sie geöffnet und geschlossen. An einem öffentlichen Spielstand geprüft
@@ -29078,9 +29236,6 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves
 = Spielansicht: Gold, Bei, Chef-Flammen, Forschungs- und Vertrauenspunkte sowie der Vorrat jeder Sushi-Zutat. Die XOR-Verschlüsselung des Spielstands wird entfernt und beim Speichern wieder angebracht. An öffentlichen Spielständen geprüft
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves) The Load menu's summary file (SaveGameInfo) is kept in step with the save. Fish, mineral and artifact collections can be edited too.
-= Spielansicht: Gold, Qi Gems, Golden Walnuts, Gesundheit, Energie, Fertigkeiten und Hofdetails, mit einer Schaltfläche Max. Herstellungsmaterialien, die Holz, Stein, Fasern, Ton, Erze, Barren und Monsterbeute im Rucksack auf 999 füllt und Questgegenstände, Mineralien und Artefakte unberührt lässt; Berufe, bekannte Rezepte, Gemeinschaftszentrum-Bündel und Post-Flags lassen sich ebenfalls ändern Die Zusammenfassung im Lade-Menü (SaveGameInfo) wird mit dem Spielstand abgeglichen. Sammlungen von Fischen, Mineralien und Artefakten lassen sich ebenfalls bearbeiten.
-
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic).
 = Spielansicht: Gold, Erfahrung, Attributwerte, Trefferpunkte, Gesinnung, Fertigkeiten und Gegenstandsstapelgrößen des Spielers (die .sav des Moduls, wobei player.bic synchron gehalten wird) oder eines Vault-Charakters (.bic).
 
@@ -29174,9 +29329,6 @@ Game screen: level, experience, fame, gold, unspent points, the four stats, heal
 Game screen: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition; weapons and upgrades are in the Tree. Each .bin is a zip whose text is opened and packed again for you. Checked on a public save
 = Spielansicht: Level, Erfahrung, Geld, Kristallpunkte, Perk-Punkte, Gesundheit, Mana, Wut und jede Munitionsart; Waffen und Upgrades stehen im Baum. Jede .bin ist ein Zip, dessen Text für Sie geöffnet und wieder gepackt wird. An einem öffentlichen Spielstand geprüft
 
-Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
-= Spielansicht: Level, Erfahrung, Skillpunkte, Geld, Fertigkeitsstufen und Munition jedes Charakter-Spielstands. Gegenstände und Waffen bleiben unverändert. An öffentlichen Spielständen geprüft
-
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = Spielansicht: Level, Trefferpunkte, Skillpunkte und Schwierigkeitsgrad sowie Level und Menge jedes getragenen Gegenstands, Verbrauchsguts und Haustiergegenstands. Der Unreal-Spielstand enthält den Charakter als JSON-Text, der geöffnet und als diese Zeichenkette zurückgeschrieben wird. An einem öffentlichen Spielstand geprüft
 
@@ -29215,9 +29367,6 @@ Game screen: money (in copper), the crafting room, tavern floor and cellar upgra
 
 e.g. grape
 = z. B. grape
-
-Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
-= Nur Gegenstände, die du schon bei dir hast, werden aufgeführt, bis zu 99 je Sorte. Wertsachen und Wissen bleiben unberührt.
 
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves
 = Spielansicht: Geld (Blätter), Level, EXP, JP und aktuelle HP/SP der acht Reisenden, Ausrüstung, Unterstützungsfähigkeiten, gelernte Jobfähigkeiten sowie Gegenstandsmengen nach Namen, direkt geändert.
@@ -29604,9 +29753,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again. Checked on public saves
 = Spielansicht: Zeni, jeder freischaltbare Charakter und jede Form sowie die Anzahl jedes Z-Items und Dragon Balls (Budokai Tenkaichi 2 und Sparking! NEO); die Erhalten-Flags und die Prüfsumme des Spielstands werden neu geschrieben. An öffentlichen Spielständen geprüft
 
-Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
-= Spielansichten für PlayerStateSaveData.json (Gesundheit, Ausdauer, Flüssigkeit, Ruhe, Stärke) und PlayerInventorySaveData.json (getragene Gegenstände nach Namen), mit einer Schaltfläche Max. Herstellungsmaterialien, die Baumstämme, Stöcke, Steine, Knochen, Stoff, Draht, Seil, Blätter und andere Materialien auf die eigenen Traglimits des Spiels füllt. Das JSON in den Zeichenketten des Spielstands wird geöffnet und als Zeichenketten zurückgeschrieben. An einem öffentlichen Beispielspielstand geprüft
-
 Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console). Checked on a public sample save
 = Spielansichten für die eigenen Dateien des Spielstands: Money.json (Kontostand, Nettovermögen, Lebenseinkommen), Rank.json (Rang, Stufe, XP), Time.json (Tage, Tageszeit) und Game.json (Organisationsname, Seed, Konsole). An einem öffentlichen Beispielspielstand geprüft
 
@@ -29720,9 +29866,6 @@ PlayerSave<N>.sav (not the QuickSave and GameConfig files)
 
 PlayerSave_N.sav (with dated backups)
 = PlayerSave_N.sav (mit datierten Sicherungen)
-
-PlayerStateSaveData.json, PlayerInventorySaveData.json (open one file at a time)
-= PlayerStateSaveData.json, PlayerInventorySaveData.json (jeweils eine Datei nach der anderen öffnen)
 
 RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (the PC port's own names)
 = RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (die eigenen Namen der PC-Version)
@@ -29883,8 +30026,8 @@ game0.sav (game1.sav … one per slot)
 game_data.sav (one per slot folder, with caption.sav and the screenshot)
 = game_data.sav (eine pro Slot-Ordner, mit caption.sav und dem Screenshot)
 
-gameinfo.json (game mode)
-= gameinfo.json (Spielmodus)
+scene-objects.bin (the player), gameinfo.json (game mode)
+= scene-objects.bin (Spieler), gameinfo.json (Spielmodus)
 
 gameplay slot files
 = Spielstand-Slot-Dateien
@@ -30810,9 +30953,6 @@ GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Spielbildschirm: GMP (und die FOB-Geldbörse), Heldentum und Dämonenpunkte, jedes Mother-Base-Personalmitglied (Rang, Fertigkeit, Abteilung, Moral, Kompetenz, Wertebonus; Schaltflächen, um alle zu S++ zu befördern und die Moral auf Maximum zu setzen), Ressourcenvorräte mit einer Schaltfläche Max crafting materials, eine Schaltfläche, um jede Mother-Base-Abteilung zu öffnen, sowie die Zähler der Mother Base und der Lebenszeitstatistiken; jede andere Variable im Spielstand steht im Baum unter den eigenen Variablennamen des Spiels. Verschlüsselung und Prüfsumme des Spielstands werden beim Schreiben neu erstellt. Ground-Zeroes-Spielstände (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) werden für die Hex-Ansicht entschlüsselt, die Prüfsumme wird beim Schreiben neu erstellt. An einem echten Spielstand getestet
 
-Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
-= Gil, Gegenstände, Accessoires, Dressphären, Kostümpaletten sowie Stufe, Erfahrung, HP/MP und Basiswerte von Yuna, Rikku und Paine. Die Prüfsumme des Spielstands wird beim Speichern aktualisiert.
-
 Only what you already have is listed, up to 99 of each.
 = Aufgeführt ist nur, was du schon hast, jeweils bis 99.
 
@@ -30834,14 +30974,8 @@ e.g. ribbon
 e.g. First Steps
 = z. B. First Steps
 
-Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
-= Gil, Gegenstände, Gruppenrekorde sowie Stufe, Erfahrung, HP/MP und Basiswerte jedes Charakters, für jedes gespeicherte Spiel in der Datei. Der Ladebildschirm führt seine eigene Zusammenfassung, die beim nächsten Speichern im Spiel aktualisiert wird.
-
 e.g. potion
 = z. B. potion
-
-Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
-= Nur Gegenstände, die du schon bei dir hast, werden aufgeführt, bis zu 99 je Sorte. Schlüsselgegenstände und Karten bleiben unberührt.
 
 Frogs caught
 = Gefangene Frösche
@@ -30995,9 +31129,6 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = Setzt jedes Herstellungsmaterial auf 999, die Grenze, die das Spiel anzeigt (viele stehen in einem abgeschlossenen Spielstand auf 999), auch solche, die du noch nicht besitzt.
-
-Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save
-= Spielbildschirm: Einheiten, Nanite und Quicksilber sowie jedes Inventar von Exoanzug, Raumschiffen, Multiwerkzeugen, Frachter und Lagerbehältern: Stapelmengen, Rohstoffe in freie Plätze legen, eine Schaltfläche Max. Herstellungsmaterialien (jeder Stapel bis zu dem mit ihm gespeicherten Limit) sowie Technologie reparieren und aufladen. Die LZ4-Blöcke des Spielstands werden entpackt, die verschlüsselten Schlüssel mit Namen angezeigt und wieder gepackt; die mf_-Datei daneben wird angepasst. An einem öffentlichen Spielstand geprüft
 
 Nanites
 = Nanite
@@ -36790,9 +36921,6 @@ V's level, street cred, attributes, skill levels and unspent points, perk levels
 = Vs Level, Street Cred, Attribute, Fertigkeitsstufen und nicht vergebene Punkte, gekaufte Perk-Stufen (nur angezeigt), Eurodollar und jeder stapelbare Gegenstand (Herstellungskomponenten, Munition, Verbrauchsgüter und der Rest) in Vs Inventar und im Lager. Andere Werte: Wertsuche mit einer bekannten Zahl verwenden.
 
 # Dragon Age: The Veilguard
-<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
-= <Spielstand>.csav aus Documents\BioWare\Dragon Age The Veilguard\save games. Rooks Stufe, Erfahrung und Fertigkeitspunkte und die Fertigkeitspunkte der Gefährten, soweit der Spielstand sie schon enthält, die Währungen und Handwerksmaterialien, die Rook hat, und die in der Spielstandliste angezeigte Stufe (mit der Stufe ändern). Zahlen und Schalter werden direkt bearbeitet; Texte und IDs bleiben schreibgeschützt, alles andere steht im Baum. Cloud-Spielstände (EA-App, Steam) können die alte Datei zurückbringen. Spiel vorher schließen.
-
 Bellara
 = Bellara
 
@@ -36807,9 +36935,6 @@ Davrin
 
 Emmrich
 = Emmrich
-
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level
-= Spielbildschirm: Rooks Stufe, Erfahrung und Fertigkeitspunkte und die Fertigkeitspunkte der Gefährten, soweit der Spielstand sie enthält, die Währungen und Handwerksmaterialien sowie die in der Spielstandliste angezeigte Stufe. Der gepackte Spielstand wird geöffnet, direkt bearbeitet und seine Prüfsummen neu geschrieben. An öffentlichen Spielständen vom Spielbeginn geprüft
 
 Harding
 = Harding
@@ -36927,6 +37052,18 @@ New Game+ cycle
 = New-Game+-Durchgang
 
 # src/game_ui/nms.rs
+
+Add item:
+= Gegenstand hinzufügen:
+
+Unlock every slot
+= Alle Plätze freischalten
+
+Unlocks the slots still missing from this inventory's grid.
+= Schaltet die Plätze frei, die im Raster dieses Inventars noch fehlen.
+
+Game screen: units, nanites and quicksilver, the class of every starship, multi-tool and freighter, and every inventory: stack amounts, raw materials, crafted products and trade goods added to empty slots, slots unlocked, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The mf_ file beside the save is made to agree
+= Spielansicht: Units, Naniten und Quecksilber, die Klasse jedes Raumschiffs, Multitools und Frachters sowie jedes Inventar: Stapelmengen, Rohstoffe, Produkte und Handelswaren in freie Plätze legen, Plätze freischalten, eine Schaltfläche für maximale Herstellungsmaterialien (jeder Stapel bis zu seinem gespeicherten Limit) und Technologie reparieren und aufladen. Die mf_-Datei neben dem Spielstand wird angeglichen
 
 Repair and recharge technology
 = Technologie reparieren und aufladen
@@ -38027,6 +38164,12 @@ Game screen: the money kept in each of the four save slots of a profile (a plain
 
 # src/game_ui/stardew.rs
 
+Tool level
+= Werkzeugstufe
+
+Iridium
+= Iridium
+
 Collections
 = Sammlungen
 
@@ -38256,11 +38399,11 @@ Game screen: level and experience, skill points, money, Eridium, ammo and SDU le
 Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save.
 = Spielansicht: Level, Erfahrung, Fertigkeitspunkte, Geld, Eridium, Seraphkristalle und Torgue-Marken, Munition und Munitions-SDUs, Rucksack- und Bank-SDUs (mit dem Platz, den sie geben), Waffenplätze und abgeschlossene Durchgänge (die den Wahren und den Ultimativen Kammerjäger-Modus freischalten); Ausrüstung in Rucksack und Bank: Level jedes Gegenstands ändern, nicht ausgerüstete Ausrüstung entfernen, BL2(…)-Ausrüstungscodes kopieren und Ausrüstung aus Codes hinzufügen. Packen und Prüfsummen werden beim Speichern neu erstellt.
 
-Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save.
-= Spielansicht: Level, Erfahrung, Fertigkeitspunkte, Geld, Mondstein, Munition und Munitions-SDUs, Rucksack- und Bank-SDUs (mit dem Platz, den sie geben), Waffenplätze und abgeschlossene Durchgänge; Ausrüstung wird aufgelistet (Level, Platz), nicht bearbeitet. Packen und Prüfsummen werden beim Speichern neu erstellt.
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BLOZ(…) gear codes and add gear from codes. Packing and checksums are redone on save.
+= Spielansicht: Level, Erfahrung, Fertigkeitspunkte, Geld, Mondstein, Munition und Munitions-SDUs, Rucksack- und Bank-SDUs (mit dem Platz, den sie geben), Waffenplätze und abgeschlossene Durchgänge; Ausrüstung in Rucksack und Bank: Level jedes Gegenstands ändern, nicht ausgerüstete Ausrüstung entfernen, BLOZ(…)-Ausrüstungscodes kopieren und Ausrüstung aus Codes hinzufügen. Packen und Prüfsummen werden beim Speichern neu erstellt.
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
-= Die Ausrüstung wird aus der Seriennummer jedes Gegenstands gelesen (Level und deren Prüfung); Namen brauchen die Teiletabellen des Spiels und werden daher nicht angezeigt, und Pre-Sequel-Ausrüstung wird nicht bearbeitet.
+Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's {1}(…) code on the clipboard.
+= Die Ausrüstung wird aus der Seriennummer jedes Gegenstands gelesen; Namen und Teile stehen nur in den Tabellen des Spiels und werden daher weder angezeigt noch geändert. Das Level geht von 1 bis {0} und ändert die Werte des Gegenstands mit. Angelegte Ausrüstung lässt sich nicht entfernen; Kopieren legt den {1}(…)-Code des Gegenstands in die Zwischenablage.
 
 Golden keys
 = Goldschlüssel
@@ -38289,14 +38432,17 @@ Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they a
 Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
 = Level, Erfahrung, Fertigkeitspunkte, Geld, Eridium, Munition, Munitions-SDU-Stufen und das Level jedes Ausrüstungsteils können geändert werden, Ausrüstung kann aus Codes hinzugefügt oder entfernt werden; die Charakterdaten werden neu kodiert und ihre Prüfsummen (CRC-32 und SHA-1) beim Speichern geschrieben. Schalte zuerst Steam Cloud für das Spiel aus, sonst kann es den alten Spielstand zurückspielen.
 
-Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
-= Level, Erfahrung, Fertigkeitspunkte, Geld, Mondstein, Munition und Munitions-SDU-Stufen können geändert werden; die Charakterdaten werden neu kodiert und ihre Prüfsummen (CRC-32 und SHA-1) beim Speichern geschrieben. Waffen und Gegenstände werden angezeigt, nicht bearbeitet. Schalte zuerst Steam Cloud für das Spiel aus, sonst kann es den alten Spielstand zurückspielen.
+Level, experience, skill points, money, Moonstone, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= Level, Erfahrung, Fertigkeitspunkte, Geld, Mondstein, Munition, Munitions-SDU-Stufen und das Level jedes Ausrüstungsteils können geändert werden, Ausrüstung kann aus Codes hinzugefügt oder entfernt werden; die Charakterdaten werden neu kodiert und ihre Prüfsummen (CRC-32 und SHA-1) beim Speichern geschrieben. Schalte zuerst Steam Cloud für das Spiel aus, sonst kann es den alten Spielstand zurückspielen.
 
 Manufacturer
 = Hersteller
 
 Paste one or more codes, such as BL2(BwAAAAD…)
 = Füge einen oder mehrere Codes ein, etwa BL2(BwAAAAD…)
+
+Paste one or more codes, such as BLOZ(CgAAAAB…)
+= Füge einen oder mehrere Codes ein, etwa BLOZ(CgAAAAB…)
 
 Paste one or more codes, such as BL3(AwAAAAB…)
 = Füge einen oder mehrere Codes ein, etwa BL3(AwAAAAB…)
@@ -38411,9 +38557,6 @@ Material
 
 Stack size
 = Stapelgröße
-
-Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves
-= Spielbildschirm: die Gegenstände in deinem Inventar und in jedem Lagercontainer (Anzahlen bis zur Stapelgröße, mit Max. Herstellungsmaterialien), das Dimensionsdepot, freigeschaltete Meilensteine, MAM-Forschung, alternative Rezepte und Käufe im AWESOME-Shop sowie die aufgesammelten Energie-Schnecken. Spielstände von Update 6 bis 1.2; an öffentlichen Spielständen geprüft
 
 # Kingdom Come: Deliverance II
 Melee weapons
@@ -40792,9 +40935,6 @@ Set how many of each decoration the hunter owns, or add one that isn't there yet
 The item box has no free slot left.
 = Die Itemkiste hat keinen freien Platz mehr.
 
-Puts one of this item in the box. Set the count in the list afterwards.
-= Legt eines dieser Items in die Kiste. Stelle die Anzahl danach in der Liste ein.
-
 Sunbreak items can be added once the save has a Master Rank.
 = Sunbreak-Items lassen sich hinzufügen, sobald der Spielstand einen Meisterrang hat.
 
@@ -40892,6 +41032,27 @@ Magic and abilities
 
 Learn all magic
 = Alle Zauber lernen
+
+Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= Gil, Gegenstände, Gruppenrekorde sowie Stufe, Erfahrung, HP/MP, Basiswerte und Fähigkeiten jedes Charakters, für jedes gespeicherte Spiel in der Datei. Der Ladebildschirm führt seine eigene Zusammenfassung, die beim nächsten Speichern im Spiel aktualisiert wird.
+
+Up to 99 of each, including ones you don't have yet. Key items and cards are left alone.
+= Bis zu 99 je Sorte, auch solche, die du noch nicht hast. Schlüsselgegenstände und Karten bleiben unberührt.
+
+Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
+= Bis zu 99 je Sorte. Wertsachen, Wissen und Dinge, nach denen eine Nebengeschichte fragen könnte, lassen sich nicht hinzufügen.
+
+AP earned toward each ability. It is learned once the number is full.
+= Gesammelte AP für jede Fähigkeit. Sie ist erlernt, sobald die Zahl voll ist.
+
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities. The save's checksum is updated when you save.
+= Gil, Gegenstände, Accessoires, Dressphären, Kostümpaletten sowie Stufe, Erfahrung, HP/MP, Basiswerte und Fähigkeiten von Yuna, Rikku und Paine. Die Prüfsumme des Spielstands wird beim Speichern aktualisiert.
+
+Add a plain one with four empty slots
+= Ein einfaches Stück mit vier leeren Slots hinzufügen
+
+Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed.
+= Speichere nach dem Hinzufügen, dann erscheint das Stück in der Liste und kann Fähigkeiten bekommen. Die Ausrüstung von Seymour und den Bestia wird nicht aufgeführt.
 
 Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
 = Wähle für ein Stück, das du nicht hast, eine Stufe, um es hinzuzufügen. Hast du mehrere der gleichen Art, wird das beste angezeigt.
@@ -42757,9 +42918,6 @@ Frank's level, PP, money and the five level-up stats (the load screen's copy is 
 GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
 = GLOBALVARS.res: die globalen Flags und Zahlen der Geschichte (wen du gerettet hast, Entscheidungen für die helle oder dunkle Seite, Questschritte), unter den Namen des Spiels. Eine Änderung spielt die zugehörige Szene nicht neu ab, und widersprüchliche Flags können spätere Dialoge durcheinanderbringen.
 
-Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's BL2(…) code on the clipboard.
-= Die Ausrüstung wird aus der Seriennummer jedes Gegenstands gelesen; Namen und Teile benötigen die Tabellen des Spiels und werden daher weder angezeigt noch geändert. Die Stufe reicht von 1 bis {0} und ändert die Werte des Gegenstands mit. Ausgerüstetes lässt sich nicht entfernen; Kopieren legt den BL2(…)-Code des Gegenstands in die Zwischenablage.
-
 Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. The checksum is updated when you save.
 = Gil, Gegenstände, Schlüsselgegenstände, TP, MP, Werte, Fähigkeiten und Ekstasen jeder Figur und jeder Bestia sowie die Fänge der Monsterarena. Die Prüfsumme wird beim Speichern aktualisiert.
 
@@ -42828,6 +42986,167 @@ Genderless
 
 Alolan
 = Alola
+
+Blocking
+= Blocken
+
+Blood Magic
+= Blutmagie
+
+Clubs
+= Keulen
+
+Elemental Magic
+= Elementarmagie
+
+Jump
+= Springen
+
+Knives
+= Messer
+
+Pickaxes
+= Spitzhacken
+
+Ride
+= Reiten
+
+Spears
+= Speere
+
+Wood Cutting
+= Holzfällen
+
+Row {0}, column {1}
+= Reihe {0}, Spalte {1}
+
+up to {0}
+= bis {0}
+
+Undo this slot
+= Diesen Platz zurücksetzen
+
+Upgrade all gear
+= Gesamte Ausrüstung verbessern
+
+Raises every tool, weapon, shield and armour piece in the inventory to its highest quality and repairs it.
+= Hebt jedes Werkzeug, jede Waffe, jeden Schild und jedes Rüstungsteil im Inventar auf die höchste Qualität und repariert es.
+
+All gear is at its highest quality.
+= Die gesamte Ausrüstung hat die höchste Qualität.
+
+Sets every tool, weapon, shield and armour piece in the inventory to the full durability of its quality.
+= Setzt jedes Werkzeug, jede Waffe, jeden Schild und jedes Rüstungsteil im Inventar auf die volle Haltbarkeit seiner Qualität.
+
+Forsaken power
+= Kraft der Verstoßenen
+
+Hair
+= Haare
+
+Beard
+= Bart
+A number is how many copies you own. Cards you don't have yet can be added, one copy each.
+= Die Zahl ist die Anzahl deiner Exemplare. Karten, die dir fehlen, lassen sich hinzufügen, je ein Exemplar.
+
+Add missing Gwent cards
+= Fehlende Gwint-Karten hinzufügen
+
+Adds one copy of every card and leader you don't own yet.
+= Fügt je ein Exemplar aller Karten und Anführer hinzu, die dir noch fehlen.
+
+Counts stop at the most one stack holds. Quest items and things that don't stack are shown only.
+= Die Anzahl geht bis zur größten Stapelgröße. Questgegenstände und nicht stapelbare Dinge werden nur angezeigt.
+
+Each piece's condition, up to 100. A ✓ marks what Geralt has equipped.
+= Der Zustand jedes Teils, bis 100. Ein ✓ steht bei dem, was Geralt angelegt hat.
+
+Gwent cards
+= Gwint-Karten
+
+No card is missing.
+= Es fehlt keine Karte.
+
+Sets every weapon and armour piece Geralt carries to full condition.
+= Setzt alle Waffen und Rüstungsteile, die Geralt trägt, auf vollen Zustand.
+
+Things Geralt isn't carrying. Set how many to put in his bag when you save.
+= Dinge, die Geralt nicht bei sich hat. Lege fest, wie viele beim Speichern in seine Tasche kommen.
+
+Raises the crafting materials and alchemy ingredients Geralt carries to 100, the most one stack holds. Quest items are left alone.
+= Erhöht die Handwerksmaterialien und Alchemiezutaten, die Geralt trägt, auf 100, die größte Stapelgröße. Questgegenstände bleiben unverändert.
+
+Alchemy ingredients
+= Alchemiezutaten
+
+Books and letters
+= Bücher und Briefe
+
+Diagrams and recipes
+= Schemata und Rezepte
+
+Food and drink
+= Essen und Trinken
+
+Horse gear and trophies
+= Pferdeausrüstung und Trophäen
+
+Potions, bombs and oils
+= Tränke, Bomben und Öle
+
+Runes and glyphs
+= Runen und Glyphen
+
+Monsters
+= Monster
+
+Nilfgaardian Empire
+= Kaiserreich Nilfgaard
+
+Northern Realms
+= Nördliche Königreiche
+
+Scoia'tael
+= Scoia'tael
+
+Skellige
+= Skellige
+
+Ability points are the ones not spent yet.
+= Fähigkeitspunkte sind die noch nicht ausgegebenen.
+
+Add materials
+= Materialien hinzufügen
+
+Cloth
+= Stoff
+
+Gold, power, influence, each party member's experience and ability points, and the crafting materials, research items and valuables in the inventory. Gear and schematics stay as they are.
+= Gold, Macht, Einfluss, Erfahrung und Fähigkeitspunkte jedes Gruppenmitglieds sowie Handwerksmaterialien, Forschungsgegenstände und Wertsachen im Inventar. Ausrüstung und Baupläne bleiben, wie sie sind.
+
+Influence sets the Inquisition's rank. Perk points come with each rank, so add them here if you raise influence yourself.
+= Der Einfluss bestimmt den Rang der Inquisition. Talentpunkte gibt es mit jedem Rang, also hier ergänzen, wenn du den Einfluss selbst erhöhst.
+
+Inquisition
+= Inquisition
+
+Inquisitor
+= Inquisitor
+
+Masterwork materials
+= Meisterwerk-Materialien
+
+Materials you aren't carrying. Set how many to put in the inventory when you save.
+= Materialien, die du nicht dabeihast. Lege fest, wie viele beim Speichern ins Inventar kommen.
+
+Raises every crafting material in the inventory to 99, the most one stack holds. Research items and valuables are left alone.
+= Erhöht jedes Handwerksmaterial im Inventar auf 99, das Maximum eines Stapels. Forschungsgegenstände und Wertsachen bleiben unverändert.
+
+Research and requisition items
+= Forschungs- und Beschaffungsgegenstände
+
+Rune and tonic ingredients
+= Zutaten für Runen und Tonika
 
 # file notes, value warnings, read-only reasons
 A level above what the game expects can crash it or lock content. The allowed range shown is what the save file can hold, not what the game accepts.
@@ -43144,9 +43463,6 @@ Very large amounts can overflow the game's own limit and wrap around to a negati
 Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
 = Anno-1800-Spielstand: Die Spieldaten werden entpackt, um deine Münzen zu lesen, und beim Speichern wieder gepackt, was bei großen Spielständen einige Sekunden dauert.
 
-Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
-= Nur die Mengen im Inventar werden angezeigt; der Rest des Spielstands bleibt genau wie er war. Höchstmenge -1 heißt, dass das Spiel keine Grenze setzt.
-
 Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
 = Nur die Ressourcen der Arche und die Stufen der Techpriester werden angezeigt; der Rest von Meta.sav bleibt genau wie er war. SaveState.sav (die Prüfsumme des Spiels für diese Datei) wird beim Speichern aktualisiert.
 
@@ -43280,6 +43596,115 @@ These are the game's own variable names; values inside characters or other objec
 
 Ren'Py persistent data
 = Gemeinsame Ren'Py-Daten
+
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level goes up to 50. When you change it, change the level shown in the save list too, and set the experience that level starts at: 12,600 for level 10, 36,100 for 20, 69,600 for 30, 113,480 for 40 and 196,080 for 50. The companions' experience follows the same steps. Values the save doesn't hold yet aren't shown. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= <Spielstand>.csav aus Documents\BioWare\Dragon Age The Veilguard\save games. Rooks Stufe geht bis 50. Wenn du sie änderst, ändere auch die Stufe in der Spielstandliste und setze die Erfahrung, bei der diese Stufe beginnt: 12.600 für Stufe 10, 36.100 für 20, 69.600 für 30, 113.480 für 40 und 196.080 für 50. Die Erfahrung der Gefährten folgt denselben Schritten. Werte, die der Spielstand noch nicht enthält, werden nicht angezeigt. Cloud-Spielstände (EA-App, Steam) können die alte Datei zurückbringen. Spiel vorher schließen.
+
+Game screen: Rook's level, experience and skill points; the companions' experience, bonds and skill points; each faction's reputation and strength; currencies and crafting materials
+= Spielansicht: Rooks Stufe, Erfahrung und Fertigkeitspunkte; Erfahrung, Bindung und Fertigkeitspunkte der Gefährten; Ruf und Stärke jeder Fraktion; Währungen und Handwerksmaterialien
+
+Companion experience
+= Erfahrung der Gefährten
+
+Companion bonds
+= Bindung der Gefährten
+
+Faction reputation
+= Ruf bei den Fraktionen
+
+Faction strength
+= Stärke der Fraktionen
+
+Antivan Crows
+= Antivan Crows
+
+Grey Wardens
+= Grey Wardens
+
+Lords of Fortune
+= Lords of Fortune
+
+Mourn Watch
+= Mourn Watch
+
+Shadow Dragons
+= Shadow Dragons
+
+Veil Jumpers
+= Veil Jumpers
+
+# Dragon Age: Inquisition
+Dragon Age: Inquisition
+= Dragon Age: Inquisition
+
+Game screen: gold, power, influence, perk points and shards, each party member's experience and ability points, and the stack sizes of the crafting materials, research items and valuables in the inventory. Materials you don't have can be added.
+= Spielansicht: Gold, Macht, Einfluss, Talentpunkte und Scherben, Erfahrung und Fähigkeitspunkte jedes Gruppenmitglieds sowie die Stapelgrößen der Handwerksmaterialien, Forschungsgegenstände und Wertsachen im Inventar. Fehlende Materialien lassen sich hinzufügen.
+
+# Titan Quest
+Masteries allowed
+= Erlaubte Meisterschaften
+
+Skill points bought back
+= Zurückgekaufte Fertigkeitspunkte
+
+The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start.
+= Das Spiel erlaubt zwei Meisterschaften, die zweite ab Stufe 8. Jeder zurückgekaufte Fertigkeitspunkt macht den nächsten teurer, mit 0 gilt wieder der Anfangspreis.
+
+# Torchlight
+Torchlight character
+= Torchlight-Charakter
+
+Very Hard
+= Sehr schwer
+
+Level, experience, gold, unspent points, the four stats, health, mana, and the potions and scrolls carried. This file has no checksum; values are changed in place.
+= Stufe, Erfahrung, Gold, nicht ausgegebene Punkte, die vier Werte, Gesundheit, Mana sowie die getragenen Tränke und Schriftrollen. Diese Datei hat keine Prüfsumme, die Werte werden an Ort und Stelle geändert.
+
+How many potions and scrolls are in each stack, up to 20, by the name the save keeps for them.
+= Wie viele Tränke und Schriftrollen in jedem Stapel sind, höchstens 20, mit dem Namen aus dem Spielstand.
+
+Game screen: level, experience, gold, difficulty, unspent points, the four stats, health, mana, and the potions and scrolls carried.
+= Spielansicht: Stufe, Erfahrung, Gold, Schwierigkeit, nicht ausgegebene Punkte, die vier Werte, Gesundheit, Mana sowie die getragenen Tränke und Schriftrollen.
+
+# Mass Effect 3
+Power upgrades
+= Kraft-Upgrades
+
+Rank {0}
+= Rang {0}
+
+Not picked
+= Nicht gewählt
+
+First upgrade
+= Erstes Upgrade
+
+Second upgrade
+= Zweites Upgrade
+
+A power gains one of two upgrades at ranks 4, 5 and 6. Pick one for every rank it has reached. The save only numbers them, so look at the power in the game to see which is which.
+= Eine Kraft erhält auf Rang 4, 5 und 6 jeweils eines von zwei Upgrades. Wähle für jeden erreichten Rang eines aus. Der Spielstand nummeriert sie nur; sieh dir die Kraft im Spiel an, um zu erkennen, welches welches ist.
+
+# Mass Effect 3
+Spacer
+= Weltraumkind
+
+Colonist
+= Kolonist
+
+Earthborn
+= Erdgeboren
+
+War Hero
+= Kriegsheld
+
+Ruthless
+= Skrupellos
+
+# Divinity: Original Sin
+Game screen: each party member's attributes, unspent points, experience, vitality, gold and item stack sizes; the save package is unpacked and packed again
+= Spielansicht: Attribute, freie Punkte, Erfahrung, Vitalität, Gold und Gegenstandsstapelgrößen jedes Gruppenmitglieds; das Spielstandpaket wird entpackt und wieder gepackt
 
 All differences
 = Alle Unterschiede
@@ -43424,6 +43849,12 @@ Naninovel
 
 Twine
 = Twine
+# Borderlands (2009)
+Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Every weapon, shield, grenade mod and class mod is listed with its item level.
+= Save0001.sav und die anderen aus Documents\My Games\Borderlands\SaveData (die Enhanced-Edition legt sie unter Borderlands GOTY Enhanced\WillowGame\SaveData ab): Stufe, Erfahrung, Fertigkeitspunkte, Geld, Fertigkeitsstufen und Munition. Jede Waffe, jeder Schild, Granatenmod und Klassenmod wird mit seiner Gegenstandsstufe aufgelistet.
+
+Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
+= Spielansicht: Level, Erfahrung, Skillpunkte, Geld, Fertigkeitsstufen und Munition jedes Charakter-Spielstands. Jede Waffe, jeder Schild, Granatenmod und Klassenmod wird mit seiner Gegenstandsstufe aufgelistet
 
 Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
 = Prüfsummen und Signatur werden automatisch neu berechnet. Wird das Level eines Pokémon geändert, passen sich auch Erfahrung und Statuswerte an. Nimm die Datei, die du von der Konsole (Checkpoint, JKSM, JKSV) oder aus einem Emulator exportierst.
