@@ -1353,7 +1353,11 @@ impl GameCtx<'_> {
 
     /// "Label [editor]" with the label cut to `label_w`, so columns of them line up.
     pub fn row_fixed(&mut self, ui: &mut Ui, label: &str, p: &str, label_w: f32, width: f32) {
-        let label = tr_any(label);
+        self.row_fixed_as_is(ui, tr_any(label), p, label_w, width);
+    }
+
+    /// `row_fixed` for a name that is never translated.
+    fn row_fixed_as_is(&mut self, ui: &mut Ui, label: &str, p: &str, label_w: f32, width: f32) {
         if self.get(p).is_none() {
             return;
         }
@@ -2488,7 +2492,9 @@ pub(super) fn sort_by_name(rows: &mut [(String, String)]) {
     // starts with a digit ("10mm pistol") sorts with the other names.
     let numbered = |k: &str| k.starts_with(|c: char| c.is_ascii_digit()) && k.chars().all(|c| c.is_ascii_hexdigit());
     // By the name as shown, which may be translated (Fallout's item names are).
-    rows.sort_by(|(a, _), (b, _)| numbered(a).cmp(&numbered(b)).then_with(|| simple::natural_cmp(tr_any(a), tr_any(b))));
+    let translated = crate::i18n::mostly_known(rows.iter().map(|(n, _)| n.as_str()));
+    let shown = |n: &str| if translated { tr_any(n).to_string() } else { n.to_string() };
+    rows.sort_by(|(a, _), (b, _)| numbered(a).cmp(&numbered(b)).then_with(|| simple::natural_cmp(&shown(a), &shown(b))));
 }
 
 /// The levels of a selector as this save keeps them. A game may move from numbers to the level's
@@ -2513,13 +2519,14 @@ fn levels_as_saved<'a>(cur: &Value, levels: &[(&'a str, Value)]) -> Vec<(&'a str
 /// Only when even one column is too narrow (a phone) is a name shortened, and its full text shows
 /// on hover.
 pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash + Copy, rows: &[(String, String)], width: f32, extra: f32) {
-    let rows: Vec<&(String, String)> = rows.iter().filter(|(_, p)| cx.get(p).is_some()).collect();
+    let translated = crate::i18n::mostly_known(rows.iter().map(|(l, _)| l.as_str()));
+    let rows: Vec<(&str, &str)> = rows.iter().filter(|(_, p)| cx.get(p).is_some()).map(|(l, p)| (if translated { tr_any(l) } else { l.as_str() }, p.as_str())).collect();
     if rows.is_empty() {
         return;
     }
     let font = egui::TextStyle::Body.resolve(ui.style());
     let color = ui.visuals().text_color();
-    let widest = rows.iter().map(|(l, _)| ui.fonts(|f| f.layout_no_wrap(tr_any(l).to_string(), font.clone(), color).size().x)).fold(0.0_f32, f32::max);
+    let widest = rows.iter().map(|(l, _)| ui.fonts(|f| f.layout_no_wrap(l.to_string(), font.clone(), color).size().x)).fold(0.0_f32, f32::max);
     let gap = ui.spacing().item_spacing.x;
     let label_w = widest.ceil() + 4.0;
     // The faint limit after a box ("/ 99") takes room too, or it runs into the next column's names.
@@ -2529,7 +2536,7 @@ pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash +
         .map(|(_, t)| ui.fonts(|f| f.layout_no_wrap(format!("/ {t}"), font.clone(), color).size().x) + gap + 8.0)
         .fold(0.0_f32, f32::max);
     // Drop-downs are as wide as the widest choice in them, so they line up.
-    let width = cx.choice_width(ui, rows.iter().map(|(_, p)| p.as_str())).map_or(width, |w| w.max(width));
+    let width = cx.choice_width(ui, rows.iter().map(|(_, p)| *p)).map_or(width, |w| w.max(width));
     let need = label_w + width + extra + cap_w + gap * 2.0 + 16.0;
     let avail = ui.available_width();
     let cols = ((avail / need).floor() as usize).clamp(1, rows.len().min(3));
@@ -2539,7 +2546,7 @@ pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash +
             let ui = &mut cs[c];
             ui.push_id((id, c), |ui| {
                 for (label, p) in chunk {
-                    cx.row_fixed(ui, label, p, label_w, width);
+                    cx.row_fixed_as_is(ui, label, p, label_w, width);
                 }
             });
         }

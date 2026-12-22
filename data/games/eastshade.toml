@@ -14,10 +14,10 @@ title = "Materials"
 rows = [
     ["Feathers", "/ItemAmounts/=?Key=Feather/Value"],
     ["Sticks", "/ItemAmounts/=?Key=Stick/Value"],
-    ["Boards", "/ItemAmounts/=?Key=Boards/Value"],
+    ["Wooden boards", "/ItemAmounts/=?Key=Boards/Value"],
     ["Fabric", "/ItemAmounts/=?Key=Fabric/Value"],
     ["Canvases", "/ItemAmounts/=?Key=Canvas/Value"],
-    ["Twine", "/ItemAmounts/=?Key=Twine/Value"],
+    ["Twine cord", "/ItemAmounts/=?Key=Twine/Value"],
     ["Rope", "/ItemAmounts/=?Key=Rope/Value"],
     ["Sealant", "/ItemAmounts/=?Key=Sealant/Value"],
     ["Wax", "/ItemAmounts/=?Key=Wax/Value"],

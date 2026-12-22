@@ -1123,7 +1123,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         .collect();
                     // Days of the week and the like. A list of items is only partly in the catalog, so it
                     // keeps the names the game uses rather than mixing two languages.
-                    let translated = !t.names.is_empty() && t.names.iter().all(|(_, n)| tr_any(n) != *n);
+                    let translated = crate::i18n::mostly_known(t.names.iter().map(|(_, n)| *n));
                     let mut longest = 0;
                     let shown: Vec<TableRow> = rows
                         .iter()
@@ -1205,6 +1205,10 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     // own ("Item 302") after the named ones. Each list keeps its rows in place
                     // while it is edited, as names don't change.
                     let unnamed: std::collections::HashSet<&str> = list.iter().filter(|(id, _)| (ffpr.is_some() || !l.names.is_empty()) && id.parse::<f64>().is_ok() && named(id).is_none() && !l.names.iter().any(|(i, _)| i == id)).map(|(_, p)| p.as_str()).collect();
+                    // Names the game gives its own items are left as they are rather than translating
+                    // the few that match a word of the editor.
+                    let translated = ffpr.is_none()
+                        && if l.names.is_empty() { crate::i18n::mostly_known(list.iter().map(|(id, _)| id.as_str())) } else { crate::i18n::mostly_known(l.names.iter().map(|(_, n)| *n)) };
                     shown.sort_by(|a, b| unnamed.contains(a.1.as_str()).cmp(&unnamed.contains(b.1.as_str())).then_with(|| natural_cmp(&a.0, &b.0)));
                     // In columns where the window is wide, so a long list doesn't leave most of the panel empty;
                     // a long one scrolls in a box of steady size, as the other screens' lists do.
@@ -1214,12 +1218,10 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         let grid = egui::Grid::new(("simple_list", i, li, col)).num_columns(2).spacing([14.0, 4.0]).max_col_width((ui.available_width() - 110.0 - 14.0 - 84.0).max(90.0));
                         grid.show(ui, |ui| {
                             for (name, p) in &shown[range] {
-                                // Long tables of names are the game's own item names: left as they are
-                                // rather than translating the few that match a word of the editor.
-                                if l.names.len() > 100 || ffpr.is_some() {
-                                    cx.label_as_is(ui, name, p);
-                                } else {
+                                if translated {
                                     cx.label(ui, name, p);
+                                } else {
+                                    cx.label_as_is(ui, name, p);
                                 }
                                 let n = cx.edits.len();
                                 ui.horizontal(|ui| cx.editor(ui, p, 110.0));
@@ -2123,8 +2125,8 @@ pub fn texts() -> Vec<&'static str> {
 
 /// The last part of a long class or asset path: `/Game/x/BP_Item.BP_Item_C` becomes `BP_Item`.
 fn short_item_name(name: &str) -> String {
-    // A written name can hold a dot too, such as `7.62 x 51mm`.
-    if !name.contains('/') && (!name.contains('.') || name.contains(' ')) {
+    // A written name can hold a dot too, such as `7.62 x 51mm` or `T.T.`.
+    if !name.contains('/') && (!name.contains('.') || name.contains(' ') || name.ends_with('.')) {
         return name.to_string();
     }
     let last = name.rsplit('/').next().unwrap_or(name);
