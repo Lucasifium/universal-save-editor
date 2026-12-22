@@ -47303,3 +47303,6 @@ Slot 3: items and magic
 
 The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
 = Папка сохранений эмулятора: BlastEm хранит его в отдельной папке игры, Kega Fusion рядом с ROM или в своей папке памяти с батареей, RetroArch в saves\\
+
+This amount has to be a multiple of 10.
+= Это число должно быть кратно 10.

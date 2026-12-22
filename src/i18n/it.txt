@@ -47462,3 +47462,6 @@ Slot 3: items and magic
 
 The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
 = La cartella dei salvataggi dell'emulatore: BlastEm lo tiene in una cartella dedicata al gioco, Kega Fusion accanto alla ROM o nella sua cartella della RAM a batteria, RetroArch in saves\\
+
+This amount has to be a multiple of 10.
+= Questo importo deve essere un multiplo di 10.

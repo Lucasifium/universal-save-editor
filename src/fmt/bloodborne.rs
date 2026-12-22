@@ -145,14 +145,14 @@ fn weapon(id: u32) -> Option<(&'static str, [u32; 3])> {
 fn add_item(out: &mut [u8], name: usize, place: usize, id: u32, count: u32) -> Result<(), String> {
     let (counter, last) = (name + BOXES[place].0, name + BOXES[place].1);
     let first = counter + 4;
-    let order = word(out, last) + 1;
+    let order = word(out, last).saturating_add(1);
     let sort = addable().find(|a| a.id == id).ok_or("This item can't be added.")?.sort;
     let at = (0..SLOTS).map(|i| first + i * 16).find(|&at| word(out, at) == 0 && word(out, at + 4) == u32::MAX);
     let Some(at) = at.filter(|_| order < 0x1000) else { return Err("There's no room for another item.".into()) };
     for (i, v) in [0xB000_0000 | id, 0x4000_0000 | id, count, sort << 12 | order].into_iter().enumerate() {
         put(out, at + 4 * i, v);
     }
-    let held = word(out, counter) + 1;
+    let held = word(out, counter).saturating_add(1);
     put(out, counter, held);
     put(out, last, order);
     Ok(())

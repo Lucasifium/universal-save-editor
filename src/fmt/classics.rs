@@ -187,7 +187,7 @@ fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
         "ll" => {
             // The Game Boy Color version keeps 40 more bytes in each slot.
             let step = [0x385, 0x3AD].into_iter().find(|s| {
-                small && [&[1u8, 3, 5, 7, 9][..], &[1, 2, 3, 4, 5]].iter().any(|m| (0..3).all(|i| has(d, 0x100 + s * i, m)))
+                small && d.len() > 0x460 + 2 * s && [&[1u8, 3, 5, 7, 9][..], &[1, 2, 3, 4, 5]].iter().any(|m| (0..3).all(|i| has(d, 0x100 + s * i, m)))
             });
             step.map_or(vec![], |step| (0..3).filter(|s| d[0x45F + s * step] != 0 && d[0x460 + s * step] <= 20).map(|s| (name(s), s * step)).collect())
         }
@@ -350,7 +350,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         }),
         "ssbb" => Checksum::Touched(|d, at| {
             // The highest bit of a trophy's or sticker's count says that it was ever owned.
-            for &t in at.iter().filter(|t| (0x84A..0x12D6).contains(*t)) {
+            for &t in at.iter().filter(|t| (0x84A..0x12D8).contains(*t)) {
                 let owned = u16::from_be_bytes([d[t], d[t + 1]]) & 0x3FF != 0;
                 d[t] = d[t] & 0x7F | u8::from(owned) << 7;
             }
@@ -375,12 +375,12 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
                 put(d, 0x36 + board * 8, &wins.to_be_bytes());
                 flag(d, 0x80 + (board + 5) / 8, (board + 5) % 8, wins > 0);
             }
-            let bought = (0x2D..0x34).filter(|t| at.contains(t)).collect::<Vec<_>>();
+            let bought = (0x2D..0x34).chain([0x35]).filter(|t| at.contains(t)).collect::<Vec<_>>();
             for &t in &bought {
                 d[t - 9] |= d[t];
             }
             if !bought.is_empty() {
-                // Two flags say that 50 of them are owned.
+                // Two flags say that the 50 of the first seven bytes are all owned.
                 let many = ones(d, 0x2D, 7) >= 50;
                 flag(d, 0x2B, 0, many);
                 flag(d, 0x34, 0, many);
@@ -418,7 +418,13 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
                 }
             }
             "c" => put(d, at, &(value.parse::<u32>().map_err(|_| "this must be a whole number")? * 10).to_be_bytes()),
-            "t" => put(d, at, &(value.parse::<u32>().map_err(|_| "this must be a whole number")? / 10).to_le_bytes()),
+            "t" => {
+                let n: u32 = value.parse().map_err(|_| "this must be a whole number")?;
+                if n % 10 != 0 {
+                    return Err(crate::i18n::tr("This amount has to be a multiple of 10.").into());
+                }
+                put(d, at, &(n / 10).to_le_bytes());
+            }
             _ => {
                 let bits = match value.as_str() {
                     "Donkey Kong" => 1,
@@ -707,6 +713,24 @@ mod tests {
             let d = sample(key);
             assert_eq!(game(&d).map(|g| g.1), Some(*kind), "{key}");
             edits(&d, key);
+        }
+    }
+
+    /// A file that ends right after the marks of a game's slots.
+    #[test]
+    fn cut_off_files_dont_crash() {
+        for &(key, _) in GAMES {
+            let d = sample(key);
+            for n in (0..d.len().min(0x2000)).step_by(0x3B) {
+                parse(&d[..n]);
+            }
+        }
+        for step in [0x385, 0x3AD] {
+            let mut d = vec![0; 0x103 + 2 * step + 8];
+            for s in 0..3 {
+                put(&mut d, 0x100 + s * step, &[1, 3, 5, 7, 9]);
+            }
+            assert!(parse(&d).is_none());
         }
     }
 
