@@ -1,0 +1,366 @@
+H	1	Prologue: Mercenaries
+H	2	Ch.1: The Battle Begins
+H	3	Ch.2: Rescue
+H	4	Ch.3: Pirates Aground
+H	5	Ch.4: Roadside Battle
+H	6	Ch.5: Flight!
+H	7	Ch.6: A Brief Diversion
+H	8	Ch.7: Shades of Evil
+H	9	Ch.8: Despair and Hope
+H	10	Ch.9: Gallia
+H	11	Ch.10: Prisoner Release
+H	12	Ch.11: Blood Runs Red
+H	13	Ch.12: A Strange Land
+H	14	Ch.13: A Guiding Wind
+H	15	Ch.14: Training
+H	16	Ch.15: The Feral Frontier
+H	17	Ch.16: The Atonement
+H	18	Ch.17: Day Breaks
+H	19	Ch.18: Crimea Marches
+H	20	Ch.19: Entrusted
+H	21	Ch.20: Defending Talrega
+H	22	Ch.21: Without a King
+H	23	Ch.22: Solo
+H	24	Ch.23: The Great Bridge
+H	25	Ch.24: Battle Reunion
+H	26	Ch.25: Strange Lands
+H	27	Ch.26: Clash!
+H	28	Ch.27: Moment of Fate
+H	29	Ch.27-2: Moment of Fate
+H	30	Ch.28: Twisted Tower
+H	31	Endgame: Repatriation
+H	32	Epilogue
+C	1	Ike
+C	2	Titania
+C	3	Soren
+C	4	Mist
+C	7	Oscar
+C	8	Boyd
+C	10	Rolf
+C	11	Shinon
+C	12	Gatrie
+C	14	Elincia
+C	15	Geoffrey
+C	16	Bastian
+C	17	Kieran
+C	18	Rhys
+C	19	Lucia
+C	20	Zihark
+C	21	Devdan
+C	27	Tanith
+C	28	Marcia
+C	29	Makalov
+C	30	Tormod
+C	31	Muarim
+C	32	Stefan
+C	33	Ilyana
+C	34	Calill
+C	35	Largo
+C	36	Astrid
+C	37	Volke
+C	38	Sothe
+C	39	Mia
+C	49	Ena
+C	50	Haar
+C	51	Jill
+C	52	Tauroneo
+C	53	Nephenee
+C	54	Brom
+C	58	Nasir
+C	60	Giffca
+C	61	Lethe
+C	62	Mordecai
+C	63	Ranulf
+C	64	Tibarn
+C	65	Ulki
+C	66	Janaff
+C	67	Naesala
+C	69	Reyson
+K	1	Ranger
+K	2	Lord
+K	3	Hero
+K	4	Myrmidon (Male)
+K	5	Myrmidon (Female)
+K	6	Swordmaster (Male)
+K	7	Swordmaster (Female)
+K	8	Soldier (Male)
+K	9	Soldier (Female)
+K	10	Halberdier (Male)
+K	11	Halberdier (Female)
+K	12	Fighter
+K	13	Warrior
+K	14	Archer
+K	15	Sniper
+K	16	Knight
+K	17	General
+K	18	Sword Knight (Male)
+K	19	Lance Knight (Male)
+K	20	Axe Knight (Male)
+K	21	Bow Knight (Male)
+K	22	Sword Knight (Female)
+K	23	Lance Knight (Female)
+K	24	Axe Knight (Female)
+K	25	Bow Knight (Female)
+K	26	Paladin (Sword, Male)
+K	27	Paladin (Lance, Male)
+K	28	Paladin (Axe, Male)
+K	29	Paladin (Bow, Male)
+K	30	Paladin (Sword, Female)
+K	31	Paladin (Lance, Female)
+K	32	Paladin (Axe, Female)
+K	33	Paladin (Bow, Female)
+K	34	Paladin (Titania)
+K	35	Paladin (Unused)
+K	36	Pegasus Knight
+K	37	Falcon Knight
+K	38	Princess
+K	39	Wyvern Rider (Male)
+K	40	Wyvern Rider (Female)
+K	41	Wyvern Lord (Male)
+K	42	Wyvern Lord (Female)
+K	43	King of Daein
+K	44	Mage (Fire)
+K	45	Mage (Wind)
+K	46	Mage (Thunder)
+K	47	Mage (Dark)
+K	48	Mage (Fire, Female)
+K	49	Mage (Wind, Female)
+K	50	Mage (Thunder, Female)
+K	51	Mage (Dark, Female)
+K	52	Sage (Fire)
+K	53	Sage (Wind)
+K	54	Sage (Thunder)
+K	55	Sage (Dark)
+K	56	Sage (Fire, Female)
+K	57	Sage (Wind, Female)
+K	58	Sage (Thunder, Female)
+K	59	Sage (Dark, Female)
+K	60	Sage (Fire)
+K	61	Sage (Wind)
+K	62	Sage (Thunder)
+K	63	Sage (Dark)
+K	64	Sage (Sword, Wind)
+K	65	Sage (Sword, Thunder)
+K	66	Priest
+K	67	Bishop (Male)
+K	68	Bishop (Female)
+K	69	Cleric
+K	70	Valkyrie
+K	71	Thief
+K	72	Assassin (Male)
+K	73	Assassin (Female)
+K	74	Bandit
+K	75	Berserker
+K	76	Beast Tribe (Lion)
+K	77	Beast Tribe (Tiger)
+K	78	Beast Tribe (Cat, Male)
+K	79	Beast Tribe (Cat, Female)
+K	80	Dragon Tribe (Black)
+K	81	Dragon Tribe (White)
+K	82	Dragon Tribe (Red, Male)
+K	83	Dragon Tribe (Red, Female)
+K	84	Bird Tribe (Hawk)
+K	85	Bird Tribe (Raven)
+K	86	Bird Tribe (Heron)
+K	87	Bird Tribe (White, Male)
+K	88	Bird Tribe (White, Female)
+K	89	Lion
+K	90	Tiger
+K	91	Cat (Male)
+K	92	Cat (Female)
+K	93	JID_BLACKDRAGON
+K	94	White Dragon
+K	95	Red Dragon (Male)
+K	96	Red Dragon (Female)
+K	97	Hawk
+K	98	Raven
+K	99	Heron
+K	100	Heron (White, Male)
+K	101	Heron (White, Female)
+K	102	Citizen (Male)
+K	103	Citizen (Female)
+K	104	Child (Male)
+K	105	Child (Female)
+K	106	Sage (???, Male)
+K	107	Sage (Sword, Male)
+K	108	Dummy
+K	109	Sage (???, Female)
+K	110	Sage (Sword, Female)
+K	111	Bird Tribe (Tibarn)
+K	112	Hawk (Tibarn)
+K	113	Bird Tribe (Naesala)
+K	114	Raven (Naesala)
+K	115	General (Black Knight)
+I	1	Iron Sword	0
+I	2	Trainer	0
+I	3	Slim Sword	0
+I	4	Steel Sword	0
+I	5	Silver Sword	0
+I	6	Iron Blade	0
+I	7	Silver Blade	0
+I	8	Venin Edge	0
+I	9	Regal Sword	0
+I	10	Brave Sword	0
+I	11	Vague Katti	0
+I	12	Killing Edge	0
+I	13	Armorslayer	0
+I	14	Laguzslayer	0
+I	15	Longsword	0
+I	17	Runesword	0
+I	18	Alondite	0
+I	19	Ragnell	0
+I	20	Gurgurant	0
+I	59	Knife	0
+I	60	Dagger	0
+I	61	Stiletto	0
+I	67	Amiti	0
+I	73	Steel Blade	0
+I	176	Sonic Sword	0
+I	21	Iron Lance	1
+I	22	Slim Lance	1
+I	23	Steel Lance	1
+I	24	Silver Lance	1
+I	25	Venin Lance	1
+I	26	Brave Lance	1
+I	27	Killer Lance	1
+I	28	Knight Killer	1
+I	29	Javelin	1
+I	30	Spear	1
+I	31	Flame Lance	1
+I	32	Laguz Lance	1
+I	33	Short Spear	1
+I	68	Wishblade	1
+I	184	Heavy Spear	1
+I	34	Iron Axe	2
+I	35	Practice Axe	2
+I	36	Steel Axe	2
+I	37	Silver Axe	2
+I	38	Venin Axe	2
+I	39	Brave Axe	2
+I	40	Killer Axe	2
+I	41	Poleax	2
+I	42	Hammer	2
+I	43	Devil Axe	2
+I	44	Hand Axe	2
+I	45	Tomahawk	2
+I	46	Bolt Axe	2
+I	47	Short Axe	2
+I	48	Laguz Axe	2
+I	49	Urvan	2
+I	16	Double Bow	3
+I	50	Iron Bow	3
+I	51	Steel Bow	3
+I	52	Silver Bow	3
+I	53	Venin Bow	3
+I	54	Killer Bow	3
+I	55	Brave Bow	3
+I	56	Laguz Bow	3
+I	57	Longbow	3
+I	58	Rolf's Bow	3
+I	75	Ballista	3
+I	76	Iron Ballista	3
+I	77	Killer Ballista	3
+I	78	Onager	3
+I	177	Bright Bow	3
+I	79	Fire	4
+I	80	Elfire	4
+I	81	Bolganone	4
+I	82	Rexflame	4
+I	83	Meteor	4
+I	90	Thunder	5
+I	91	Elthunder	5
+I	92	Thoron	5
+I	93	Rexbolt	5
+I	94	Bolting	5
+I	84	Wind	6
+I	86	Elwind	6
+I	87	Tornado	6
+I	88	Rexcalibur	6
+I	89	Blizzard	6
+I	95	Light	7
+I	96	Shine	7
+I	97	Nosferatu	7
+I	98	Rexaura	7
+I	99	Purge	7
+I	100	Ashera Staff	8
+I	101	Heal	8
+I	102	Mend	8
+I	103	Recover	8
+I	104	Physic	8
+I	105	Fortify	8
+I	106	Restore	8
+I	107	Silence	8
+I	108	Sleep	8
+I	111	Rescue	8
+I	112	Torch (staff)	8
+I	113	Hammerne	8
+I	115	Ward	8
+I	62	Claw (Lion)	9
+I	64	Claw (Tiger)	9
+I	66	Claw (Cat)	9
+I	69	Breath (White)	9
+I	70	Breath (Red)	9
+I	72	Beak (Hawk)	9
+I	74	Beak (Raven)	9
+I	85	Vortex	9
+I	71	Knight Ring	10
+I	116	Laguzguard	10
+I	117	Beorcguard	10
+I	118	Full Guard	10
+I	119	Sword Band	10
+I	120	Soldier Band	10
+I	121	Fighter Band	10
+I	122	Archer Band	10
+I	123	Knight Band	10
+I	124	Paladin Band	10
+I	125	Pegasus Band	10
+I	126	Wyvern Band	10
+I	127	Mage Band	10
+I	128	Priest Band	10
+I	129	Thief Band	10
+I	143	Knight Ward	10
+I	185	Demi Band	10
+I	186	Laguz Band	10
+I	63	Laguz Stone (2 uses)	11
+I	65	Laguz Stone (1 use)	11
+I	130	Seraph Robe	11
+I	131	Energy Drop	11
+I	132	Spirit Dust	11
+I	133	Secret Book	11
+I	134	Speedwing	11
+I	135	Ashera Icon	11
+I	136	Dracoshield	11
+I	137	Talisman	11
+I	138	Boots	11
+I	139	Statue Fragment	11
+I	140	Master Seal	11
+I	141	Chest Key	11
+I	142	Door Key	11
+I	144	Vulnerary	11
+I	145	Elixir	11
+I	146	Pure Water	11
+I	147	Antitoxin	11
+I	148	Torch	11
+I	149	Arms Scroll	11
+I	150	Silver Card	11
+I	151	White Gem	11
+I	152	Blue Gem	11
+I	153	Red Gem	11
+I	156	Occult	11
+I	157	Resolve	11
+I	161	Savior	11
+I	162	Vantage	11
+I	163	Nihil	11
+I	164	Wrath	11
+I	165	Corrosion	11
+I	166	Miracle	11
+I	167	Counter	11
+I	169	Provoke	11
+I	170	Shade	11
+I	171	Gamble	11
+I	172	Parity	11
+I	173	Smite	11
+I	175	Guard	11
+I	178	Adept	11
+I	183	Renewal	11
+I	187	Coin	11

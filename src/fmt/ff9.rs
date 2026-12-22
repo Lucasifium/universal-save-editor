@@ -4,9 +4,13 @@
 //!
 //! The encryption facts and the slot layout were checked against the game's own files;
 //! field positions inside a slot were matched value by value against a decoded slot.
+//!
+//! The PlayStation save is one memory card block with a CRC-16; its layout is after
+//! RyudoSynbios/game-tools-collection (MIT; see THIRD_PARTY_NOTICES.md).
 
 use super::fields::{Builder, Checksum, Kind};
 use super::ff9_tables::{ABILITIES, ITEMS};
+use super::ps1;
 use std::sync::Arc;
 use crate::tree::TreeDoc;
 use aes::cipher::{block_padding::Pkcs7, BlockDecryptMut, BlockEncryptMut, KeyIvInit};
@@ -176,6 +180,94 @@ pub fn parse(plain: &[u8]) -> Result<TreeDoc, String> {
     ))
 }
 
+const PS_SUM: usize = 0x13FE;
+const PS_ITEMS: usize = 0xF20;
+const PS_PARTY: usize = 0x9D0;
+const PS_MEMBER: usize = 0x90;
+const PS_ROSTER: [&str; 12] = ["Zidane", "Vivi", "Garnet", "Steiner", "Freya", "Quina", "Eiko", "Amarant", "Cinna", "Marcus", "Blank", "Beatrix"];
+const PS_RECORDS: [(usize, &str); 6] =
+    [(0xEEC, "Frogs caught"), (0xEEE, "Successful steals"), (0xEF0, "Dragons defeated"), (0x1178, "Card games won"), (0x117A, "Card games lost"), (0x117C, "Card games drawn")];
+
+fn ps_sum(d: &[u8]) -> u16 {
+    d[..PS_SUM].iter().fold(0xFFFF, |c, b| (0..8).fold(c ^ u16::from(*b), |c, _| if c & 1 == 1 { c >> 1 ^ 0x8408 } else { c >> 1 }))
+}
+
+fn ps_seal(d: &mut Vec<u8>) {
+    let sum = ps_sum(d);
+    d[PS_SUM..PS_SUM + 2].copy_from_slice(&sum.to_le_bytes());
+}
+
+pub fn looks_ps(d: &[u8]) -> bool {
+    ps1::is_save(d, 1) && ps1::title(d).starts_with("FF9") && d[PS_SUM..PS_SUM + 2] == ps_sum(d).to_le_bytes()
+}
+
+/// A name in the game's alphabet, if it is all Latin letters.
+fn ps_name(b: &[u8]) -> Option<String> {
+    let letters = b.iter().take_while(|&&c| c != 0xFF).map(|&c| match c {
+        0x0F => Some(' '),
+        0x10..=0x29 => Some((b'A' + c - 0x10) as char),
+        0x30..=0x49 => Some((b'a' + c - 0x30) as char),
+        _ => None,
+    });
+    let name = letters.collect::<Option<String>>()?;
+    Some(name.trim_end().to_string()).filter(|n| !n.is_empty())
+}
+
+pub fn parse_ps(d: &[u8]) -> Result<TreeDoc, String> {
+    if !looks_ps(d) {
+        return Err("not a Final Fantasy IX save".into());
+    }
+    let mut b = Builder::new(d);
+    let sl = "Slot 1";
+    b.ranged(&[sl, "Gil"], 0xEE8, Kind::U32, 0, 9_999_999);
+    b.mirror(&[sl, "Gil"], 0x130);
+    for (at, label) in PS_RECORDS {
+        b.ranged(&[sl, "Records", label], at, Kind::I16, 0, 9999);
+    }
+    let mut seen = std::collections::HashSet::new();
+    for k in 0..256 {
+        let at = PS_ITEMS + 2 * k;
+        let (id, count) = (d[at] as usize, d[at + 1]);
+        if count == 0 || id >= ITEMS.len() {
+            continue;
+        }
+        let name = if seen.insert(id) { ITEMS[id].to_string() } else { format!("{} ({})", ITEMS[id], k + 1) };
+        b.ranged(&[sl, "Items", &name], at + 1, Kind::U8, 1, 99);
+    }
+    for id in (0..ITEMS.len()).filter(|id| !seen.contains(id) && !HIDDEN.contains(id)) {
+        b.count(&[sl, "Items", ITEMS[id]], 0, 0, 99, id.to_string());
+    }
+    let mut names = std::collections::HashSet::new();
+    for (m, r) in (0..9).map(|m| (m, PS_PARTY + m * PS_MEMBER)) {
+        let id = usize::from(d[r + 0x34] & 15);
+        let own = ps_name(&d[r..r + 7]).unwrap_or_else(|| PS_ROSTER.get(id).copied().unwrap_or("Character").to_string());
+        let who = if names.insert(own.clone()) { own } else { format!("{own} ({})", m + 1) };
+        let stats = [("Level", 0x0B, Kind::U8, 1, 99), ("Experience", 0x0C, Kind::U32, 0, 9_999_999), ("HP", 0x10, Kind::U16, 0, 9999), ("Max HP", 0x18, Kind::U16, 1, 9999)];
+        let more = [("MP", 0x12, Kind::U16, 0, 999), ("Max MP", 0x1A, Kind::U16, 0, 999), ("Speed", 0x30, Kind::U8, 1, 50), ("Strength", 0x31, Kind::U8, 1, 99), ("Magic", 0x32, Kind::U8, 1, 99), ("Spirit", 0x33, Kind::U8, 1, 50)];
+        for (k, at, kind, lo, hi) in stats.into_iter().chain(more) {
+            b.ranged(&[sl, "Party", &who, k], r + at, kind, lo, hi);
+        }
+        for (i, (cost, name)) in ABILITIES.get(id).copied().unwrap_or(&[]).iter().enumerate() {
+            let at = r + 0x58 + i;
+            b.ranged(&[sl, "Abilities", &who, name], at, Kind::U8, 0, i64::from(d[at].max(*cost)));
+        }
+    }
+    Ok(b.finish_with("Final Fantasy IX save", Checksum::Custom(ps_seal), Some(add_ps_items)).with_note(crate::i18n::tx("Close the emulator first.")))
+}
+
+fn add_ps_items(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
+    for (id, value) in chosen {
+        let id: u8 = id.parse().map_err(|_| "unknown item")?;
+        let n: u8 = value.parse().map_err(|_| "not a number")?;
+        if n > 0 {
+            let at = (0..256).map(|k| PS_ITEMS + 2 * k).find(|at| d[at + 1] == 0).ok_or("The inventory is full.")?;
+            d[at..at + 2].copy_from_slice(&[id, n]);
+        }
+    }
+    ps_seal(d);
+    Ok(())
+}
+
 /// Puts each new item in the first empty place of its saved game's inventory.
 fn add_items(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     for (tag, value) in chosen {
@@ -232,6 +324,33 @@ mod tests {
         assert_eq!(u32::from_le_bytes(out[s + GIL..s + GIL + 4].try_into().unwrap()), 99999);
         assert_eq!(out[s + INVENTORY..s + INVENTORY + 4], [50, 237, 3, 255]);
         assert_eq!(i16::from_le_bytes([out[s + 5233], out[s + 5234]]), 99);
+    }
+
+    #[test]
+    fn a_playstation_save_is_edited_and_sealed() {
+        let mut d = vec![0u8; 0x2000];
+        d[..2].copy_from_slice(b"SC");
+        d[4..10].copy_from_slice(&[0x82, 0x65, 0x82, 0x65, 0x82, 0x58]);
+        d[PS_ITEMS..PS_ITEMS + 2].copy_from_slice(&[236, 7]);
+        for m in 0..9 {
+            let r = PS_PARTY + m * PS_MEMBER;
+            d[r] = 0xFF;
+            d[r + 0x34] = m as u8;
+        }
+        d[PS_PARTY + PS_MEMBER..PS_PARTY + PS_MEMBER + 4].copy_from_slice(&[0x13, 0x30, 0x36, 0xFF]);
+        ps_seal(&mut d);
+        assert!(looks_ps(&d));
+        let mut doc = parse_ps(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Slot 1/Items/Ribbon", 2.into()).unwrap();
+        doc.set("/Slot 1/Party/Dag/Level", 99.into()).unwrap();
+        doc.set("/Slot 1/Abilities/Zidane/Flee", 40.into()).unwrap();
+        doc.set("/Slot 1/Gil", 9000.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(looks_ps(&out));
+        assert_eq!(out[PS_ITEMS..PS_ITEMS + 4], [236, 7, 221, 2]);
+        assert_eq!((out[PS_PARTY + PS_MEMBER + 0x0B], out[PS_PARTY + 0x58]), (99, 40));
+        assert_eq!(out[0x130..0x134], out[0xEE8..0xEEC]);
     }
 
     /// Research aid: SAVE_EDITOR_FF9 = a SavedData_ww.dat.

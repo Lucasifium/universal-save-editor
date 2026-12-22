@@ -70,6 +70,7 @@ fn search_name(name: &str) -> String {
     match n {
         "Terraria" if name.contains("worlds") => "Terraria world".into(),
         "Terraria" => "Terraria character".into(),
+        "Final Fantasy VII" | "Final Fantasy IX" if name.contains("PlayStation") => format!("{n} PlayStation"),
         // A second entry for the same game's other save folder gets a page name of its own.
         _ if name.ends_with(" (account)") || name.ends_with(" (skills)") => format!("{n} {}", name.rsplit('(').next().unwrap_or("").trim_end_matches(')')),
         _ => n.to_string(),

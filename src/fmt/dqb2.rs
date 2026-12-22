@@ -26,7 +26,8 @@ pub fn unpack(d: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
     looks(&plain).then(|| (d[..HEADER].to_vec(), plain))
 }
 
-/// Closes the plain data again: compresses it and records the new file length in the header.
+/// Closes the plain data again: compresses it, records the length so far in the header and fills
+/// the file with zeros up to the length the game always gives it.
 pub fn pack(plain: &[u8], header: &[u8]) -> Result<Vec<u8>, String> {
     let mut z = ZlibEncoder::new(Vec::new(), Compression::default());
     z.write_all(plain).map_err(|e| e.to_string())?;
@@ -35,6 +36,7 @@ pub fn pack(plain: &[u8], header: &[u8]) -> Result<Vec<u8>, String> {
     out.extend_from_slice(&body);
     let n = out.len() as u32;
     out[0x10..0x14].copy_from_slice(&n.to_le_bytes());
+    out.resize(out.len().max(HEADER + plain.len()), 0);
     Ok(out)
 }
 
@@ -76,8 +78,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if id == 0 {
             return;
         }
-        let label = format!("Slot {} (item {id})", i + 1);
-        b.ranged(&[group, &label, "Item id"], at, Kind::U16, 0, 9_999);
+        let label = format!("Slot {}", i + 1);
+        // An empty slot (id 0) isn't listed.
+        b.ranged(&[group, &label, "Item id"], at, Kind::U16, 1, 9_999);
         b.ranged(&[group, &label, "Quantity"], at + 2, Kind::U16, 0, 999);
     };
     for i in 0..15 {
@@ -102,6 +105,22 @@ mod tests {
         let mut binary = vec![0u8; 0x56_0000];
         binary[0x6A9CF] = 5;
         assert!(looks(&binary));
+    }
+
+    #[test]
+    fn a_changed_item_keeps_its_place_and_the_file_its_length() {
+        let mut d = vec![0u8; 0x55DD3A];
+        d[0x6A9CF] = 5;
+        d[0x55B28D..0x55B291].copy_from_slice(&[7, 0, 3, 0]);
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Pockets/Slot 1/Item id", 900.into()).unwrap();
+        let file = pack(&doc.to_bytes().unwrap(), &vec![0; HEADER]).unwrap();
+        assert_eq!(file.len(), 5_800_318);
+        let used = u32::from_le_bytes(file[0x10..0x14].try_into().unwrap()) as usize;
+        assert!(file[used..].iter().all(|b| *b == 0) && used < file.len());
+        let mut whole = file;
+        whole[..4].copy_from_slice(b"aerC");
+        assert_eq!(parse(&unpack(&whole).unwrap().1).unwrap().view, doc.view);
     }
 
     #[test]
@@ -145,7 +164,8 @@ mod tests {
         let mut file = b"aerC".to_vec();
         file.resize(HEADER, 0);
         let packed = pack(&plain, &file).unwrap();
-        assert_eq!(u32::from_le_bytes(packed[0x10..0x14].try_into().unwrap()) as usize, packed.len());
+        let used = u32::from_le_bytes(packed[0x10..0x14].try_into().unwrap()) as usize;
+        assert!(unpack(&packed[..used]).is_some() && unpack(&packed[..used - 8]).is_none());
         let (h, p) = unpack(&packed).unwrap();
         assert_eq!(p, plain);
         assert_eq!(pack(&p, &h).unwrap(), packed);

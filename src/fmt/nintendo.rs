@@ -19,6 +19,19 @@ const SMASH_SIZE: usize = 5_982_968;
 const MK7_SIZE: usize = 20_692;
 const SKC_SIZE: usize = 54_344;
 
+/// The fighters to unlock by their place in the save's list (from 0x53ff40, 8 bytes each: unlocked, and which
+/// challenger it was). The eight fighters every save starts with are left out, as are the added ones (72 on).
+const FIGHTERS: &[(usize, &str)] = &[
+    (4, "Dark Samus"), (9, "Luigi"), (10, "Ness"), (11, "Captain Falcon"), (12, "Jigglypuff"), (13, "Peach"), (14, "Daisy"), (15, "Bowser"),
+    (16, "Ice Climbers"), (17, "Sheik"), (18, "Zelda"), (19, "Dr. Mario"), (20, "Pichu"), (21, "Falco"), (22, "Marth"), (23, "Lucina"),
+    (24, "Young Link"), (25, "Ganondorf"), (26, "Mewtwo"), (27, "Roy"), (28, "Chrom"), (29, "Mr. Game & Watch"), (30, "Meta Knight"), (31, "Pit"),
+    (32, "Dark Pit"), (33, "Zero Suit Samus"), (34, "Wario"), (35, "Snake"), (36, "Ike"), (37, "Pokémon Trainer"), (38, "Diddy Kong"), (39, "Lucas"),
+    (40, "Sonic"), (41, "King Dedede"), (42, "Olimar"), (43, "Lucario"), (44, "R.O.B."), (45, "Toon Link"), (46, "Wolf"), (47, "Villager"),
+    (48, "Mega Man"), (49, "Wii Fit Trainer"), (50, "Rosalina & Luma"), (51, "Little Mac"), (52, "Greninja"), (53, "Palutena"), (54, "PAC-MAN"),
+    (55, "Robin"), (56, "Shulk"), (57, "Bowser Jr."), (58, "Duck Hunt"), (59, "Ryu"), (60, "Ken"), (61, "Cloud"), (62, "Corrin"), (63, "Bayonetta"),
+    (65, "Inkling"), (66, "Ridley"), (67, "Simon"), (68, "Richter"), (69, "King K. Rool"), (70, "Isabelle"), (71, "Incineroar"),
+];
+
 pub fn smash_looks(d: &[u8]) -> bool {
     d.len() == SMASH_SIZE
 }
@@ -59,6 +72,9 @@ pub fn parse_smash(d: &[u8]) -> Result<TreeDoc, String> {
     ];
     for (name, at) in items {
         b.ranged(&["Spirit board items", name], at, Kind::U8, 0, 99);
+    }
+    for &(i, name) in FIGHTERS {
+        b.tick(&["Fighters", name, "Unlocked"], 0x53_ff40 + 8 * i, Kind::U8, 0);
     }
     Ok(b.finish(SMASH_KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first. The save is the decrypted system_data.bin.")))
 }
@@ -234,6 +250,15 @@ mod tests {
         doc.set("/Main/Hammers", 9.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(u32::from_le_bytes([out[0x5506dc], out[0x5506dd], out[0x5506de], out[0x5506df]]), 999_999);
+        // Ness is the first challenger; the place after Bayonetta belongs to nobody.
+        for (name, at) in [("Ness", 0x53_ff90), ("Bayonetta", 0x54_0138), ("Inkling", 0x54_0148), ("Incineroar", 0x54_0178)] {
+            let mut doc = parse_smash(&d).unwrap();
+            assert_eq!(doc.view["Fighters"][name]["Unlocked"], false);
+            doc.set(&format!("/Fighters/{name}/Unlocked"), true.into()).unwrap();
+            let mut want = d.clone();
+            want[at] = 1;
+            assert!(doc.to_bytes().unwrap() == want, "{name}");
+        }
         let d = vec![0u8; SKC_SIZE];
         let mut doc = parse_skc(&d).unwrap();
         doc.set("/Resources/Red shards", 9999.into()).unwrap();

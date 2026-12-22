@@ -1,0 +1,1342 @@
+skill	1			Agi	
+skill	2			Agilao	
+skill	3			Agidyne	
+skill	4			Maragi	
+skill	5			Maragion	
+skill	6			Maragidyne	
+skill	7	1		Maralagidyne	
+skill	9			Ragnarok	
+skill	10			Garu	
+skill	11			Garula	
+skill	12			Garudyne	
+skill	13			Magaru	
+skill	14			Magarula	
+skill	15			Magarudyne	
+skill	18			Panta Rhei	
+skill	19			Bufu	
+skill	20			Bufula	
+skill	21			Bufudyne	
+skill	22			Mabufu	
+skill	23			Mabufula	
+skill	24			Mabufudyne	
+skill	27			Niflheim	
+skill	28			Zio	
+skill	29			Zionga	
+skill	30			Ziodyne	
+skill	31			Mazio	
+skill	32			Mazionga	
+skill	33			Maziodyne	
+skill	36			Thunder Reign	
+skill	37			Megido	
+skill	38			Megidola	
+skill	39			Megidolaon	
+skill	43			Black Viper	
+skill	44			Morning Star	
+skill	45			Hama	
+skill	46			Mahama	
+skill	47			Hamaon	
+skill	48			Mahamaon	
+skill	50			Samsara	
+skill	51			Mudo	
+skill	52			Mamudo	
+skill	53			Mudoon	
+skill	54			Mamudoon	
+skill	56			Die for Me!	
+skill	57			Marin Karin	
+skill	58			Sexy Dance	
+skill	59			Bewilder	
+skill	60			Eerie Sound	
+skill	61			Pulinpa	
+skill	62			Tentarafoo	
+skill	63			Evil Touch	
+skill	64			Evil Smile	
+skill	65			Ghastly Wail	
+skill	66			Provoke	
+skill	67			Infuriate	
+skill	68			Poisma	
+skill	69			Poison Mist	
+skill	70			Virus Breath	
+skill	73			Foul Breath	
+skill	74			Stagnant Air	
+skill	75			Life Drain	
+skill	76			Spirit Drain	
+skill	112			Bash	
+skill	113			Assault Dive	
+skill	114			Kill Rush	
+skill	115			Swift Strike	
+skill	116			Sonic Punch	
+skill	117			Heat Wave	
+skill	118			Gigantic Fist	
+skill	119			Akasha Arts	
+skill	120			God's Hand	
+skill	121			Cleave	
+skill	122			Fatal End	
+skill	123			Getsu-ei	
+skill	124			Zan-ei	
+skill	125			Mighty Swing	
+skill	126			Double Fangs	
+skill	127			Blade of Fury	
+skill	128			Deathbound	
+skill	129			Tempest Slash	
+skill	130			Heaven's Blade	
+skill	131			Pralaya	
+skill	132	1		Power Slash	
+skill	133	1		Gale Slash	
+skill	134	1		Brave Blade	
+skill	135	1		Herculean Strike	
+skill	136	1		Vicious Strike	
+skill	137	1		Single Shot	
+skill	138			Twin Shot	
+skill	139			Holy Arrow	
+skill	140			Torrent Shot	
+skill	141			Arrow Rain	
+skill	142			Myriad Arrows	
+skill	143			Primal Force	
+skill	144			Vorpal Blade	
+skill	145			Weary Thrust	
+skill	146			Cruel Attack	
+skill	147			Vile Assault	
+skill	148	1		Poison Arrow	
+skill	192			Dia	
+skill	193			Diarama	
+skill	194			Diarahan	
+skill	195			Media	
+skill	196			Mediarama	
+skill	197			Mediarahan	
+skill	198			Salvation	
+skill	199			Patra	
+skill	200			Me Patra	
+skill	201			Re Patra	
+skill	202			Posumudi	
+skill	203			Amrita	
+skill	204			Recarm	
+skill	205			Samarecarm	
+skill	206			Tarunda	
+skill	207			Matarunda	
+skill	208			Sukunda	
+skill	209			Masukunda	
+skill	210			Rakunda	
+skill	211			Marakunda	
+skill	212			Dekunda	
+skill	214			Tarukaja	
+skill	215			Matarukaja	
+skill	216			Sukukaja	
+skill	217			Masukukaja	
+skill	218			Rakukaja	
+skill	219			Marakukaja	
+skill	220			Power Charge	
+skill	221			Mind Charge	
+skill	223			Dekaja	
+skill	224			Tetrakarn	
+skill	225			Makarakarn	
+skill	226			Rebellion	
+skill	227			Revolution	
+skill	229			Fire Break	
+skill	230			Ice Break	
+skill	231			Wind Break	
+skill	232			Elec Break	
+skill	234			Trafuri	
+skill	236			Recarmdra	
+skill	237			Charmdi	
+skill	238			Enradi	
+skill	325			Oracle	
+skill	326			Full Analysis	
+skill	335			Support Scan	
+skill	336			Third Eye	
+skill	339			Escape Route	
+skill	340			Healing Wave	
+skill	464			Resist Slash	
+skill	465			Null Slash	
+skill	466			Repel Slash	
+skill	467			Absorb Slash	
+skill	468			Resist Strike	
+skill	469			Null Strike	
+skill	470			Repel Strike	
+skill	471			Absorb Strike	
+skill	472			Resist Pierce	
+skill	473			Null Pierce	
+skill	474			Repel Pierce	
+skill	475			Absorb Pierce	
+skill	476			Resist Fire	
+skill	477			Null Fire	
+skill	478			Repel Fire	
+skill	479			Absorb Fire	
+skill	480			Resist Ice	
+skill	481			Null Ice	
+skill	482			Repel Ice	
+skill	483			Absorb Ice	
+skill	484			Resist Elec	
+skill	485			Null Elec	
+skill	486			Repel Elec	
+skill	487			Absorb Elec	
+skill	488			Resist Wind	
+skill	489			Null Wind	
+skill	490			Repel Wind	
+skill	491			Absorb Wind	
+skill	492			Resist Light	
+skill	493			Null Light	
+skill	494			Repel Light	
+skill	495			Resist Dark	
+skill	496			Null Dark	
+skill	497			Repel Dark	
+skill	498			Null Charm	
+skill	499			Null Distress	
+skill	500			Null Panic	
+skill	501			Null Fear	
+skill	502			Null Rage	
+skill	503			Null Freeze	
+skill	504			Null Shock	
+skill	505			Null Poison	
+skill	506			Unshaken Will	
+skill	508			Dodge Slash	
+skill	509			Evade Slash	
+skill	510			Dodge Strike	
+skill	511			Evade Strike	
+skill	512			Dodge Pierce	
+skill	513			Evade Pierce	
+skill	514			Dodge Fire	
+skill	515			Evade Fire	
+skill	516			Dodge Ice	
+skill	517			Evade Ice	
+skill	518			Dodge Wind	
+skill	519			Evade Wind	
+skill	520			Dodge Elec	
+skill	521			Evade Elec	
+skill	528			Fire Boost	
+skill	529			Fire Amp	
+skill	530			Ice Boost	
+skill	531			Ice Amp	
+skill	532			Elec Boost	
+skill	533			Elec Amp	
+skill	534			Wind Boost	
+skill	535			Wind Amp	
+skill	536			Fast Retreat	
+skill	543			Raging Tiger	
+skill	544			Counter	
+skill	545			Counterstrike	
+skill	546			High Counter	
+skill	547			Regenerate 1	
+skill	548			Regenerate 2	
+skill	549			Regenerate 3	
+skill	550			Invigorate 1	
+skill	551			Invigorate 2	
+skill	552			Invigorate 3	
+skill	553			Growth 1	
+skill	554			Growth 2	
+skill	555			Growth 3	
+skill	557			Auto-Tarukaja	
+skill	558			Auto-Rakukaja	
+skill	559			Auto-Sukukaja	
+skill	560			Alertness	
+skill	561			Sharp Student	
+skill	562			Apt Pupil	
+skill	565			Spell Master	
+skill	566			Arms Master	
+skill	570			Divine Grace	
+skill	571			Endure	
+skill	572			Enduring Soul	
+skill	573			Heavy Master	
+skill	582			Spear Master	
+skill	583			Bow Master	
+skill	584			1hSwd Master	
+skill	585			2hSwd Master	
+skill	586			Fist Master	
+skill	587			Survive Light	
+skill	588			Survive Dark	
+skill	589			Auto-Maraku	
+skill	590			Auto-Mataru	
+skill	591			Auto-Masuku	
+skill	592			Charm Boost	
+skill	593			Poison Boost	
+skill	594			Distress Boost	
+skill	595			Panic Boost	
+skill	596			Fear Boost	
+skill	597			Rage Boost	
+skill	598			Ailment Boost	
+skill	599			Hama Boost	
+skill	600			Mudo Boost	
+skill	601			Endure Light	
+skill	602			Endure Dark	
+skill	605			Cool Breeze	
+skill	606			Victory Cry	
+skill	607			Spring of Life	
+persona	1		0,0	Orpheus	
+persona	2		0,0	Susano-o	
+persona	3		5,5	Flauros	
+persona	4		0,0	Loki	
+persona	5		1,1	Nekomata	
+persona	6		1,1	Pyro Jack	
+persona	7		1,1	Jack Frost	
+persona	8		2,2	Scathach	
+persona	9		1,1	Rangda	
+persona	10		7,7	Nata Taishi	
+persona	11		16,16	Cu Chulainn	
+persona	12		0,0	Ose	
+persona	13		10,10	Kusi Mitama	
+persona	14		2,2	Apsaras	
+persona	15		3,3	Laksmi	
+persona	16		2,2	Parvati	
+persona	17		2,2	Kikuri-Hime	
+persona	18		1,1	Sati	
+persona	19		2,2	Sarasvati	
+persona	20		2,2	Unicorn	
+persona	21		6,6	Cybele	
+persona	22		3,3	Skadi	
+persona	23		3,3	Hariti	
+persona	24		11,11	Kali	
+persona	25		2,2	Ganga	
+persona	26		9,9	Taraka	
+persona	27		9,9	Lamia	
+persona	28		4,4	Odin	
+persona	29		4,4	King Frost	
+persona	30		14,14	Okuninushi	
+persona	31		4,4	Kingu	
+persona	32		4,4	Raja Naga	
+persona	33		4,4	Forneus	
+persona	34		5,5	Kohryu	
+persona	35		14,14	Mithra	
+persona	36		5,5	Daisoujou	
+persona	37		5,21	Ananta	
+persona	38		5,5	Omoikane	
+persona	39		8,8	Principality	
+persona	40		6,6	Raphael	
+persona	41		6,6	Titania	
+persona	42		4,4	Oberon	
+persona	43		6,6	Narcissus	
+persona	44		6,6	Queen Mab	
+persona	45		3,3	Leanan Sidhe	
+persona	46		6,6	Pixie	
+persona	47		16,21	Uriel	
+persona	48		1,1	Surt	
+persona	49		8,8	Throne	
+persona	50		7,7	Ares	
+persona	51		11,11	Titan	
+persona	52		7,7	Chimera	
+persona	53		7,7	Ara Mitama	
+persona	54		11,11	Valkyrie	
+persona	55		8,8	Melchizedek	
+persona	56		8,8	Dominion	
+persona	57		11,11	Siegfried	
+persona	58		8,8	Virtue	
+persona	59		8,8	Power	
+persona	60		8,8	Archangel	
+persona	61		8,8	Angel	
+persona	62		3,3	Alilat	
+persona	63		9,9	Arahabaki	
+persona	64		9,9	Nebiros	
+persona	65		0,0	Decarabia	
+persona	66		9,9	Kurama Tengu	
+persona	67		9,9	Yomotsu Shikome	
+persona	68		9,9	Naga	
+persona	69		10,10	Norn	
+persona	70		10,10	Atropos	
+persona	71		1,1	Orobas	
+persona	72		10,10	Lachesis	
+persona	73		6,6	Saki Mitama	
+persona	74		16,16	Eligor	
+persona	75		10,10	Clotho	
+persona	76		10,10	Fortuna	
+persona	77		7,7	Thor	
+persona	78		16,16	Bishamonten	
+persona	79		4,4	Take-Mikazuchi	
+persona	80		11,11	Jikokuten	
+persona	81		11,11	Hanuman	
+persona	82		7,7	Koumokuten	
+persona	83		7,7	Zouchouten	
+persona	84		12,12	Attis	
+persona	85		12,12	Vasuki	
+persona	86		12,12	Orthrus	
+persona	87		12,12	Take-Minakata	
+persona	88		12,12	Ubelluris	
+persona	89		12,12	Inugami	
+persona	90		13,13	Thanatos	
+persona	91		13,13	Alice	
+persona	92		18,18	Seth	
+persona	93		13,13	Mot	
+persona	94		13,13	Samael	
+persona	95		15,15	Vetala	
+persona	96		13,13	Loa	
+persona	97		13,13	Pale Rider	
+persona	98		20,20	Michael	
+persona	99		14,14	Byakko	
+persona	100		14,14	Suzaku	
+persona	101		14,14	Seiryu	
+persona	102		14,14	Nigi Mitama	
+persona	103		14,14	Genbu	
+persona	104		15,15	Beelzebub	
+persona	105		3,3	Mother Harlot	
+persona	106		15,15	Abaddon	
+persona	107		15,15	Lilith	
+persona	108		15,15	Incubus	
+persona	109		15,15	Succubus	
+persona	110		15,15	Lilim	
+persona	111		16,16	Chi You	
+persona	112		16,16	Shiva	
+persona	113		16,16	Masakado	
+persona	114		16,16	Seiten Taisei	
+persona	115		18,18	Yamatano-orochi	
+persona	116		7,7	Oumitsunu	
+persona	117		17,17	Lucifer	Helel
+persona	118		18,18	Sandalphon	
+persona	119		0,0	Black Frost	
+persona	120		17,17	Garuda	
+persona	121		17,17	Kaiwan	
+persona	122		17,17	Ganesha	
+persona	123		17,17	Nandi	
+persona	124		18,18	Chernobog	
+persona	125		18,18	Dionysus	
+persona	126		11,11	Narasimha	
+persona	127		18,18	Girimehkala	
+persona	128		18,18	Gurr	
+persona	129		0,0	Legion	
+persona	130		5,5	Berith	
+persona	131		17,17	Saturnus	
+persona	132		19,19	Vishnu	
+persona	133		4,4	Barong	
+persona	134		19,19	Jatayu	
+persona	135		19,19	Horus	
+persona	136		19,19	Quetzalcoatl	
+persona	137		19,19	Yatagarasu	
+persona	138		20,20	Messiah	
+persona	139		19,19	Asura	
+persona	140		19,21	Metatron	
+persona	141		20,20	Satan	
+persona	142		3,3	Gabriel	
+persona	143		5,5	Hokuto Seikun	
+persona	144		20,20	Trumpeter	
+persona	145		20,20	Anubis	
+persona	146	1	0	Slime	
+persona	147	1	1	Hua Po	
+persona	148	1	2	High Pixie	
+persona	149	1	3	Yaksini	
+persona	150	1	5	Shiisaa	
+persona	151	1	5	Thoth	
+persona	152	1	6	Alp	
+persona	153	1	9	Mothman	
+persona	154	1	9	Kumbhanda	
+persona	155	1	10	Empusa	
+persona	156	1	11	Rakshasa	
+persona	157	1	12	Hecatoncheires	
+persona	158	1	12	Hell Biker	
+persona	159	1	13	Ghoul	
+persona	160	1	14	Yurlungur	
+persona	161	1	15	Pazuzu	
+persona	162	1	16	Mara	
+persona	163	1	17	Kartikeya	
+persona	164	1	18	Baal Zebul	
+persona	165	1	19	Suparna	
+persona	166	1	20	Lucifer (2)	
+persona	167	1	21	Nidhoggr	
+persona	168	1	21	Atavaka	
+persona	169	1	0	Orpheus Telos	
+persona	192		6,6	Io	
+persona	193		6,6	Isis	
+persona	194		7,7	Palladion	
+persona	195		7,7	Athena	
+persona	196		3,3	Penthesilea	
+persona	197		3,3	Artemisia	
+persona	198		1,1	Hermes	
+persona	199		1,1	Trismegistus	
+persona	200		2,2	Lucia	
+persona	201		2,2	Juno	
+persona	202		4,4	Polydeuces	
+persona	203		4,4	Caesar	
+persona	204		8,8	Nemesis	
+persona	205		8,8	Kala-Nemi	
+persona	206		5,5	Castor	
+persona	207		11,11	Cerberus	
+persona	208		10,10	Hypnos	
+persona	209		9,9	Moros	
+persona	210		12,12	Medea	
+persona	211	1	5	Psyche	
+item	1		0	Medicine	
+item	2		0	Medical Powder	
+item	3		0	Bead	
+item	4		0	Snuff Soul	
+item	5		0	Chewing Soul	
+item	6		0	Precious Egg	
+item	7		0	Soma	
+item	8		0	Dis-Poison	
+item	9		0	Revival Bead	
+item	10		0	Balm of Life	
+item	11		0	Me Patra Gem	
+item	12		0	Muscle Drink	
+item	13		0	Odd Morsel	
+item	14		0	Rancid Gravy	
+item	15		9	Powerful Drug	
+item	16	1	0	Umugi Water	
+item	17	1	0	Amrita Water	
+item	18	1	4	Nihil Longsword	
+item	19		0	Dis-Rage	
+item	20		0	Dis-Charm	
+item	21	1	9	Treasure Box Cash	
+item	22	1	3	Purifying Rice	
+item	23	1	3	Curse Paper	
+item	24	1	3	Fierce Sutra	
+item	25	1	3	Agility Sutra	
+item	26	1	3	Protection Sutra	
+item	27	1	3	Flame Magatama	
+item	28	1	3	Gale Magatama	
+item	29	1	3	Frigid Magatama	
+item	30	1	3	Shock Magatama	
+item	32		0	Patra Gem	
+item	33		9	Traesto Gem	
+item	34		0	Bead Chain	
+item	35		3	Magic Mirror	
+item	36		3	Attack Mirror	
+item	37		3	Dekaja Gem	
+item	38		3	Dekunda Gem	
+item	39		3	Homunculus	
+item	40		0	Plume of Dusk	
+item	41		3	Agilao Gem	
+item	42		3	Maragi Gem	
+item	43		3	Bufula Gem	
+item	44		3	Mabufu Gem	
+item	45		3	Garula Gem	
+item	46		3	Magaru Gem	
+item	47		3	Zionga Gem	
+item	48		3	Mazio Gem	
+item	49		3	Megido Gem	
+item	50	1	3	Trafuri Gem	
+item	52		2	Sword of Page	
+item	53		2	Sword of Knight	
+item	54		2	Sword of Queen	
+item	55		2	Sword of King	
+item	56		2	Cup of Page	
+item	57		2	Cup of Knight	
+item	58		2	Cup of Queen	
+item	59		2	Cup of King	
+item	60		2	Wand of Page	
+item	61		2	Wand of Knight	
+item	62		2	Wand of Queen	
+item	63		2	Wand of King	
+item	64		2	Coin of Page	
+item	65		2	Coin of Knight	
+item	66		2	Coin of Queen	
+item	67		2	Coin of King	
+item	69	1	4	Nihil Sword	
+item	70	1	4	Nihil Gloves	
+item	71	1	4	Nihil Spear	
+item	72	1	4	Nihil Bow	
+item	73	1	4	Nihil Axe	
+item	74	1	4	Nihil Knife	
+item	75	1	4	Nihil Gun	
+item	80		6	Rose Bouquet	
+item	81		6	Red Pine Bonsai	
+item	82		6	Mini Cactus	
+item	83		6	Glass Vase	
+item	84		6	Perfume	
+item	85		6	Brand Purse	
+item	86		6	Brand Watch	
+item	87		6	Brand Bag	
+item	88		6	Teddy Bear	
+item	89		6	Japanese Doll	
+item	90		6	Kaleidoscope	
+item	91		6	Goggle-eyed Idol	
+item	92		6	Jack Frost Doll	
+item	93		6	Book Cover	
+item	94		6	Lucky Charm	
+item	95		6	Ganesha Bank	
+item	96		5	Amethyst	
+item	97		5	Aquamarine	
+item	98		5	Emerald	
+item	99		5	Onyx	
+item	100		5	Opal	
+item	101		5	Garnet	
+item	102		5	Sapphire	
+item	103		5	Diamond	
+item	104		5	Turquoise	
+item	105		5	Topaz	
+item	106		5	Pearl	
+item	107		5	Ruby	
+item	108		1	Weird Takoyaki	
+item	109		1	Wild Burger	
+item	110		1	Instant Ramen	
+item	111		1	Side Dish	
+item	112		1	Dr. Salt	
+item	113		1	Mad Bull	
+item	114		1	SoBay	
+item	115		1	Moonkist	
+item	116		1	Cielo Mist	
+item	117		1	Nastea	
+item	118		1	BauerBar	
+item	119		1	Cylon Tea	
+item	120		1	1UP	
+item	121		1	Starvicks	
+item	122		1	Aguafeena	
+item	123		1	Durian Soda	
+item	124		1	Fountain Dew	
+item	125		1	Jumbo Juice	
+item	126		1	V6	
+item	127		0	Special Drink	
+item	128		8	Beetle Shell	
+item	129		8	Old Lantern	
+item	130		1	Yakisoba Bread	
+item	131		1	Apple Strudel	
+item	132		1	Cutlet Sandwich	
+item	133		1	Melon Bread	
+item	134		1	Crab Bread	
+item	135		1	Fried Bread	
+item	136		1	Coffee Jelly	
+item	137		1	Chocolate Cake	
+item	138		1	Fuuka's Cookie	
+item	139		1	Champagne	
+item	140		0	Medicated Patch	
+item	141		3	Handmade Keychain	
+item	144		7	Wealth Coin	
+item	145		7	Treasure Coin	
+item	146		7	Supreme Coin	
+item	147		7	Opulent Coin	
+item	148		7	Luxury Coin	
+item	149		7	Glorious Coin	
+item	150		3	Megidolaon Gem	
+item	151	1	8	Oden Juice	
+item	152	1	9	Super Cat Food	
+item	153	1	7	Red Quillon	
+item	154	1	7	White Quillon	
+item	155	1	7	Black Quillon	
+item	158		8	Lead Medal	
+item	159		8	Steel Medal	
+item	160		8	Bronze Medal	
+item	161		8	Silver Medal	
+item	162		8	Gold Medal	
+item	163		8	Anatomical Model	
+item	164		8	Gekkoukan Boogie	
+item	165		8	Queen Elizabeth	
+item	166		8	Mahjong Tile	
+item	167		8	Inari Sushi	
+item	168		8	Platinum Medal	
+item	169		8	Bronze Figurine	
+item	170		8	Snake Scale	
+item	171		8	Relic Fragment	
+item	172		8	Greasy Gear	
+item	173		8	Tiara's Hair	
+item	174		8	Knight's Reins	
+item	175		8	Empress's Mirror	
+item	176		8	Gold Handguard	
+item	177		8	Gold Ring	
+item	178		8	Red Armor Plate	
+item	179		8	Pink Feather	
+item	180		8	Moon Tablet	
+item	181		8	Sand of Time	
+item	182		8	Rainbow Hair	
+item	183		8	Bloody Button	
+item	184		7	Shadow Shard	
+item	185		7	Shadow Crystal	
+item	186		7	Empress's Mask	
+item	187		7	Vibrant Cloth	
+item	188		7	Beetle Horn	
+item	189		7	Golden Beard	
+item	190		7	Massive Wheel	
+item	191		7	Dense Rock	
+item	192		7	Broken Heart	
+item	193		7	Fine Statuette	
+item	194		1	Nama-yatsuhashi	
+item	195		1	Pickled Turnip	
+item	196		1	Konpeito	
+item	197		1	Mibu Cracker	
+item	198		1	Diet Food	
+item	199		1	Super Diet Food	
+item	200		1	Veggie Supplement	
+item	201		1	Health Supplement	
+item	202		1	Mega Protein	
+item	203		1	Sappy Jelly	
+item	204		1	Mind Supplement	
+item	205	1	7	Copper Doorknob	
+item	206	1	7	Silver Glasses	
+item	207	1	7	Golden Pacifier	
+item	208	1	7	Platinum Noseplug	
+item	209	1	7	Diamond Pickler	
+item	210	1	7	Steel Right Arm	
+item	211	1	7	Broken Wheel	
+item	212	1	7	Shining Beard	
+item	213	1	7	Ebon Heart	
+item	214	1	7	Fire Element	
+item	215	1	7	Thunder Element	
+item	216	1	7	Ice Element	
+item	217	1	7	Throne of Ruin	
+item	218	1	7	Burning Grail	
+item	219	1	7	Scarlet Choker	
+item	220	1	7	Infernal Armor	
+item	221	1	7	Bloody Horse	
+item	222	1	7	All-Seeing Eye	
+gear	1		0,1,38,38,90	Imitation Katana	
+gear	2		0,1,213,213,91	Outenta Mitsuyo	
+gear	3		0,1,182,182,91	Mikazuki Munechika	
+gear	4		0,1,400,400,99	Myohou Muramasa	
+gear	5		0,1,121,121,91	Onimaru Kunitsuna	
+gear	6		0,1,42,42,91	Juzumaru	
+gear	7		0,1,40,40,90	Kishido Blade	
+gear	8		0,1,116,116,90	Two-handed Sword	
+gear	9		0,1,204,204,90	Claymore	
+gear	10		0,1,246,246,90	Deathbringer	
+gear	11		0,1,295,295,90	Apocalypse	
+gear	12	1	0,1,310,310,93	Balmung	
+gear	13		0,1,57,57,90	Bastard Sword	
+gear	16		0,1,141,141,90	Dark Slayer	
+gear	17		0,1,351,351,90	Galahad's Sword	
+gear	18		0,1,284,284,90	Zweihander	
+gear	19	1	0,256,35,35,90	Basic Katana	
+gear	20	1	0,256,35,35,90	Basic Sword	
+gear	21	1	0,256,35,35,90	Basic Longsword	
+gear	22		0,1,100,100,99	Spiked Bat	
+gear	23	1	0,1,340,340,83	Laevateinn	
+gear	24	1	0,1,450,450,100	Masakado's Katana	
+gear	25		0,1,58,58,90	All-purpose Katana	
+gear	27		0,1,174,174,90	Tsubaki-maru	
+gear	28		0,1,86,86,90	Raikou	
+gear	29		0,1,309,309,90	Tobi-botaru	
+gear	32		0,2,37,37,92	Rapier	
+gear	33		0,2,85,85,92	Elegant Fleuret	
+gear	34		0,2,167,167,92	Skrep	
+gear	35		0,2,295,295,92	Damascus Rapier	
+gear	36		0,2,235,235,90	Main Gauche	
+gear	37		0,2,57,57,93	Night Falcon	
+gear	38		0,2,55,55,92	Saber	
+gear	39		0,2,136,136,92	Tizona	
+gear	40		0,2,111,111,92	Silver Saber	
+gear	41		0,2,246,246,93	Sol Blade	
+gear	43		0,2,271,271,92	Ascalon	
+gear	44		0,2,35,35,92	Shortsword	
+gear	45		0,2,335,335,92	Gimlet	
+gear	46		0,2,39,39,92	Gladius	
+gear	47		0,2,195,195,92	Sin Blade	
+gear	48		0,2,141,141,93	Aroundight	
+gear	49		0,2,400,400,99	Excalibur	
+gear	50	1	0,512,35,35,92	Mother Rapier	
+gear	51	1	0,512,35,35,92	Mother Saber	
+gear	52	1	0,512,35,35,92	Mother Epee	
+gear	53		0,2,100,100,99	Steel Pipe	
+gear	54	1	0,2,450,450,94	Deus Xiphos	
+gear	55	1	0,2,450,450,100	Lucifer's Blade	
+gear	65		0,32,77,77,97	Sonic Fist	
+gear	66		0,32,153,153,97	Fists of Fury	
+gear	67		0,32,268,268,97	Supreme Gloves	
+gear	68		0,32,224,224,98	Pugilist's Fists	
+gear	69		0,32,318,318,98	Golden Gloves	
+gear	70		0,32,85,85,97	Champion Gloves	
+gear	71		0,32,124,124,97	Kaiser Knuckles	
+gear	72		0,32,246,246,97	Crusher Fist	
+gear	73		0,32,51,51,97	Brass Knuckles	
+gear	74		0,32,186,186,98	Blood Baghnakh	
+gear	75		0,32,214,214,97	Titanic Knuckles	
+gear	76		0,32,304,304,97	Wings of Vanth	
+gear	77		0,32,102,102,97	Beast Fangs	
+gear	78		0,32,178,178,97	Wicked Cestus	
+gear	79		0,32,80,80,98	Bladefist	
+gear	80		0,32,400,400,99	Double Ziggurat	
+gear	81		0,32,274,274,97	Dragon Fangs	
+gear	82	1	0,8192,35,35,97	Root Gloves	
+gear	83	1	0,8192,35,35,97	Root Knuckles	
+gear	84	1	0,8192,35,35,97	Root Cestus	
+gear	85		0,32,100,100,99	Jack's Gloves	
+gear	86	1	0,32,340,340,85	Sabazios	
+gear	87	1	0,32,450,450,99	Evil Gloves	
+gear	96		0,16,189,189,88	Staff of Guts	
+gear	98		0,16,213,213,88	Megaton Rod	
+gear	100		0,16,190,190,89	Night Stalker	
+gear	101		0,16,335,335,89	Staff of Wrath	
+gear	103	1	0,16,35,35,88	Cross Rod	
+gear	104		0,16,257,257,88	Guillotine Axe	
+gear	105		0,16,147,147,88	Heavy Axe	
+gear	106		0,16,269,269,89	Executioner's Axe	
+gear	107		0,16,368,368,88	Celtis	
+gear	109		0,16,182,182,88	Ogre Hammer	
+gear	110		0,16,319,319,88	Gaea's Grace	
+gear	111		0,16,302,302,89	Charun's Hammer	
+gear	112		0,16,297,297,88	Colossus	
+gear	113		0,16,400,400,99	Golden Crusher	
+gear	114	1	0,4096,35,35,88	Origin Club	
+gear	115	1	0,4096,35,35,88	Origin Axe	
+gear	116	1	0,4096,35,35,88	Origin Hammer	
+gear	117		0,16,100,100,99	Bus Stop Sign	
+gear	118	1	0,16,450,450,100	Corpse Rod	
+gear	119	1	0,16,340,340,80	Mjolnir	
+gear	120	1	0,1,45,45,88	Crescent Rod	
+gear	128		0,8,134,134,95	Omega Spear	
+gear	129		0,8,224,224,95	Ranseur	
+gear	130		0,8,186,186,95	Lance of Death	
+gear	131		0,8,35,35,96	Friuli Spear	
+gear	132		0,8,167,167,96	Rhongowennan	
+gear	133	1	0,8,260,260,85	Gae Bolg	
+gear	134	1	0,8,35,35,95	Glaive	
+gear	135	1	0,8,35,35,95	Treason Couse	
+gear	136		0,8,160,160,95	Sexy Lance	
+gear	137		0,8,281,281,95	Voulge	
+gear	138		0,8,285,285,95	Poison Glaive	
+gear	139		0,8,319,319,95	Yanyue Dao	
+gear	140		0,8,129,129,95	Cross Spear	
+gear	141	1	0,8,35,35,95	Shiden	
+gear	142		0,8,259,259,95	Ouka Jumonji	
+gear	143		0,8,269,269,96	Ote-gine	
+gear	144		0,8,330,330,96	Nihon-gou	
+gear	145		0,8,400,400,99	Tonbo-kiri	
+gear	146	1	0,2048,35,35,95	Foundation Spear	
+gear	147	1	0,2048,35,35,95	Foundation Glaive	
+gear	148	1	0,2048,35,35,95	Foundation Pike	
+gear	149		0,8,100,100,99	Scrub Brush	
+gear	150	1	0,8,310,310,97	Gungnir	
+gear	151	1	0,8,450,450,100	Pinaka	
+gear	160		0,4,38,38,88	Short Bow	
+gear	161		0,4,111,111,88	Uta	
+gear	162		0,4,190,190,88	Composite Bow	
+gear	163		0,4,86,86,89	Bow of Affection	
+gear	166		0,4,55,55,88	Siren's Song	
+gear	167		0,4,135,135,88	Kamatha	
+gear	168		0,4,245,245,88	Great Bow	
+gear	169		0,4,116,116,89	Pleiades	
+gear	170		0,4,281,281,88	Lightning Bow	
+gear	172		0,4,36,36,88	Practice Bow	
+gear	173		0,4,83,83,88	Shigetou-yumi	
+gear	174		0,4,167,167,88	Higo-yumi	
+gear	175		0,4,269,269,88	Hero's Bow	
+gear	176		0,4,400,400,99	Mary's Resolve	
+gear	177		0,4,318,318,88	Yoichi's Bow	
+gear	178	1	0,1024,35,35,88	Source Bow	
+gear	179	1	0,1024,35,35,88	Source Longbow	
+gear	180	1	0,1024,35,35,88	Source Yumi	
+gear	181		0,4,100,100,99	Toy Bow	
+gear	182	1	0,4,400,400,90	Sarnga	
+gear	183	1	0,4,450,450,100	Quintessence Bow	
+gear	194		0,64,174,174,92	Orgone Rifle	
+gear	195		0,64,309,309,92	Maxima Sniper	
+gear	196		0,64,260,260,92	Kiss of Athena	
+gear	197		0,64,331,331,92	Pandemonium	
+gear	199		0,64,116,116,92	Albireo	
+gear	200		0,64,204,204,92	Medusa	
+gear	201		0,64,147,147,93	Six-shot	
+gear	202	1	0,64,35,35,92	Megadeath	
+gear	203	1	0,64,85,85,92	Orgilabeus	
+gear	205		0,64,141,141,92	Grenade Launcher	
+gear	206		0,64,246,246,92	Railgun	
+gear	208		0,64,400,400,99	Antimatter Cannon	
+gear	209		0,64,315,315,93	Brighid's Flame	
+gear	210	1	0,16384,35,35,92	Nucleus Rifle	
+gear	211	1	0,16384,35,35,92	Nucleus SMG	
+gear	212	1	0,16384,35,35,92	Nucleus Cannon	
+gear	213		0,64,100,100,99	Rocket Punch	
+gear	214	1	0,64,450,450,94	Metatronius	
+gear	215	1	0,1,35,35,1	Phalanx B2	
+gear	216	1	0,1,35,35,1	Gamma Storm	
+gear	217	1	0,1,35,35,1	Axion IG	
+gear	218	1	0,1,35,35,1	Missile Launcher	
+gear	219	1	0,1,35,35,1	Fermion Cannon	
+gear	220	1	0,1,35,35,1	Assault Rifle	
+gear	225		0,128,230,230,95	Raven Claw	
+gear	226	1	0,128,35,35,95	Kunai	
+gear	227		0,128,160,160,95	Kunai (2)	Blitz Kunai
+gear	228	1	0,128,77,77,95	Gale Kodachi	
+gear	229	1	0,128,35,35,95	Kunai of Carnage	
+gear	231		0,128,195,195,96	Karasu-maru	
+gear	232		0,128,272,272,95	Shadowrend	
+gear	236		0,128,224,224,95	Sword Breaker	
+gear	237		0,128,186,186,95	Silver Moon	
+gear	238		0,128,129,129,95	Sylph Blade	
+gear	239		0,128,258,258,95	Pesh Kabz	
+gear	240		0,128,304,304,95	Athame	
+gear	241		0,128,400,400,99	Grand Slasher	
+gear	242	1	0,32768,35,35,95	Elementary Kunai	
+gear	243	1	0,32768,35,35,95	Elementary Knife	
+gear	244		0,128,100,100,99	Bone	
+gear	245	1	0,128,450,450,100	Vajra	
+gear	246	1	0,32768,35,35,95	Elementary Mask	
+gear	254		0,1,1,1,1	Bare Hand	
+gear	1001		1,0,30,30,0	Plain Shirt	
+gear	1002		1,0,26,26,0	Knit Cardigan	
+gear	1003		1,0,28,28,0	Ruffled Blouse	
+gear	1004		1,0,28,28,0	Dress Shirt	
+gear	1005		1,0,30,30,0	Red Vest	
+gear	1006		1,0,24,24,0	Zip Hoodie	
+gear	1007		1,0,32,32,0	Long Pea Coat	
+gear	1008		1,0,50,50,0	All-purpose Apron	
+gear	1009		1,0,77,77,0	Emergency Vest	
+gear	1010		1,0,40,40,0	Rash Guard	
+gear	1011		1,0,44,44,0	Camo Shirt	
+gear	1012		1,0,48,48,0	Bulletproof Shirt	
+gear	1013		1,0,50,50,0	Metal Protector	
+gear	1014		1,0,46,46,0	Amenity Suit	
+gear	1019		1,0,58,58,0	Master's Garment	
+gear	1020		1,0,64,64,0	Amigo Poncho	
+gear	1021		1,0,66,66,0	Bulletproof Vest	
+gear	1022		1,0,74,74,0	Tetra Jammer	
+gear	1023		1,0,76,76,0	Robe of Salvation	
+gear	1024		1,0,82,82,0	Mantle of Wind	
+gear	1025		1,0,84,84,0	Robe of Warding	
+gear	1026		1,0,92,92,0	Defender Cloak	
+gear	1027		1,0,94,94,0	Gigantic Armor	
+gear	1028		1,0,106,106,0	Kukai's Vestment	
+gear	1029		1,0,108,108,0	Kaiser Armor	
+gear	1030		1,0,118,118,0	Final Armor	
+gear	1031		1,0,120,120,0	Demon's Mail	
+gear	1032		1,0,86,86,0	Rangda Robe	
+gear	1033		1,0,128,128,0	Papal Robe	
+gear	1034		1,0,170,170,0	Armor of Light	
+gear	1036		1,0,124,124,0	Silver Plate	
+gear	1037		1,0,110,110,0	Carbon Jacket	
+gear	1038		1,0,46,46,0	Shirt of Chivalry	
+gear	1039		1,0,106,106,0	Sid's Jacket	
+gear	1042		1,0,60,60,0	Tigerhide Belt	
+gear	1043		1,0,78,78,0	Hero's Knickers	
+gear	1045		1,0,96,96,0	Stealth Shirt	
+gear	1046		1,0,122,122,0	Powered Suit	
+gear	1050		1,0,162,162,0	Hallowed Plate	
+gear	1051		1,0,112,112,0	Phantom Robe	
+gear	1054		1,0,52,52,0	High-cut Armor	
+gear	1057		1,0,106,106,0	Battle Leotard	
+gear	1058		1,0,110,110,0	Spiked Bra	
+gear	1060		1,0,156,156,0	Eternal Plate	
+gear	1061		1,0,60,74,0	Dog Suit	
+gear	1062		1,0,100,100,0	Cross Dog Suit	
+gear	1063		1,0,92,92,0	Titanium Dog Suit	
+gear	1064		1,0,90,90,0	Light Dog Suit	
+gear	1065		1,0,76,76,0	Leather Dog Suit	
+gear	1066		1,0,82,82,0	Metal Dog Suit	
+gear	1067		1,0,122,122,0	Dark Dog Suit	
+gear	1068		1,0,112,112,0	Powered Dog Suit	
+gear	1069		1,0,130,130,0	Lunar Dog Suit	
+gear	1070		1,0,160,160,0	Aura Dog Suit	
+gear	1071	1	1,0,56,56,0	Aramid Vest	
+gear	1072		1,0,114,60,0	Aigis Armor v.6	Aramid Harness
+gear	1073		1,0,70,70,0	Aigis Armor v.1	Aramid Semi-Shell1
+gear	1074		1,0,74,74,0	Aigis Armor v.2	Aramid Full-Shell2
+gear	1075		1,0,88,88,0	Aigis Armor v.3	Aramid Plate
+gear	1076		1,0,98,98,0	Aigis Armor v.4	Aramid Compound
+gear	1077		1,0,110,110,0	Aigis Armor v.5	Ergo Scale
+gear	1078		1,0,122,122,0	Aigis Armor v.7	Ergo Armor
+gear	1079		1,0,132,132,0	Aigis Armor v.8	Fifth Number
+gear	1080		1,0,164,132,0	Aigis Armor v.0	Papillon Method
+gear	1081	1	1,0,80,80,0	Blue Shorts	
+gear	1082	1	1,0,80,80,0	Pink Bikini	
+gear	1083	1	1,0,80,80,0	Blue Swimwear	
+gear	1084	1	1,0,80,80,0	Elegant Bikini	
+gear	1085	1	1,0,80,80,0	Sky Sundress	
+gear	1086	1	1,0,80,80,0	Baseball Jersey	
+gear	1087		1,0,6,6,0	Turtleneck	
+gear	1088	1	1,0,80,80,0	Red Shorts	
+gear	1090	1	1,0,56,56,0	Enamel Torso	
+gear	1091	1	1,0,60,60,0	Velour Torso	
+gear	1092	1	1,0,70,70,0	Nacre Torso	
+gear	1093	1	1,0,74,74,0	Bisque Torso	
+gear	1094	1	1,0,88,88,0	Bulletproof Torso	
+gear	1095	1	1,0,98,98,0	Chevalier Torso	
+gear	1096	1	1,0,110,110,0	Zircon Torso	
+gear	1097	1	1,0,114,114,0	Jacquedrose	
+gear	1098	1	1,0,122,122,0	Vermelies	
+gear	1099	1	1,0,132,132,0	Oceanus Scale	
+gear	1100	1	1,0,160,160,0	Soul of Athena	
+gear	1101	1	1,0,160,160,0	Joruri Tengu	
+gear	1102	1	1,0,150,150,0	Aigis Armor v.100	
+gear	1103	1	1,0,150,150,0	Meseauzer	
+gear	1105	1	1,0,60,60,0	Hard Dog Suit	
+gear	1106	1	1,0,95,95,0	S.Outfit Main	
+gear	1107	1	1,0,100,100,0	W.Outfit Main	
+gear	1108	1	1,0,85,85,0	S.Outfit Junpei	
+gear	1109	1	1,0,100,100,0	W.Outfit Junpei	
+gear	1110	1	1,0,85,85,0	S.Outfit Akihiko	
+gear	1111	1	1,0,100,100,0	W.Outfit Akihiko	
+gear	1112	1	1,0,85,85,0	S.Outfit Yukari	
+gear	1113	1	1,0,100,100,0	W.Outfit Yukari	
+gear	1114	1	1,0,85,85,0	S.Outfit Mitsuru	
+gear	1115	1	1,0,100,100,0	W.Outfit Mitsuru	
+gear	1116	1	1,0,100,100,0	W.Outfit Ken	
+gear	1117	1	1,0,90,90,0	Maid Outfit (Y)	
+gear	1118	1	1,0,90,90,0	Maid Outfit (M)	
+gear	1119	1	1,0,50,50,0	S.Uniform Main	
+gear	1120	1	1,0,50,50,0	S.Uniform Junpei	
+gear	1121	1	1,0,50,50,0	S.Uniform Akihiko	
+gear	1122	1	1,0,50,50,0	S.Uniform Yukari	
+gear	1123	1	1,0,50,50,0	S.Uniform Mitsuru	
+gear	1124	1	1,0,100,100,0	W.Uniform Aigis	
+gear	1125	1	1,0,50,50,0	S.Uniform Ken	
+gear	1126	1	1,0,90,90,0	Maid Outfit (A)	
+gear	1127	1	1,0,66,66,0	Rock Dog Suit	
+gear	2001		2,0,4,4,0	Engineer Boots	
+gear	2002		2,0,4,4,0	Brown Loafers	
+gear	2003		2,0,4,4,0	Knee-high Boots	
+gear	2004		2,0,4,4,0	Straight Tip	
+gear	2005		2,0,4,4,0	Inverse Shoes	
+gear	2006		2,0,4,4,0	Soccer Shoes	
+gear	2007		2,0,4,4,0	Western Boots	
+gear	2008		2,0,24,24,0	Health Sandals	
+gear	2009		2,0,38,38,0	Max Safety Shoes	
+gear	2010		2,0,10,10,0	Rubber Sole	
+gear	2011		2,0,12,12,0	High-tech Sandals	
+gear	2012		2,0,20,20,0	Leather Boots	
+gear	2013		2,0,22,22,0	Inline Skates	
+gear	2014		2,0,28,28,0	Mechanical Geta	
+gear	2015		2,0,30,30,0	Combat Boots	
+gear	2016		2,0,36,36,0	Crimson Greaves	
+gear	2017		2,0,38,38,0	Magic Sandals	
+gear	2018		2,0,46,46,0	Cyber Shoes	
+gear	2019		2,0,48,48,0	Silent Sandals	
+gear	2020		2,0,56,56,0	Needle Shoes	
+gear	2021		2,0,58,58,0	Jet Boots	
+gear	2022		2,0,64,64,0	Greaves of Dawn	
+gear	2023		2,0,66,66,0	Assassin's Shoes	
+gear	2024		2,0,80,80,0	Mirage Sandals	
+gear	2027		2,0,140,140,0	Shoes of Light	
+gear	2028		2,0,82,82,0	Shoes of Bane	
+gear	2029		2,0,88,88,0	Idaten's Sandals	
+gear	2030		2,0,90,90,0	War God's Boots	
+gear	2031		2,0,96,96,0	Holy Shoes	
+gear	2032		2,0,92,92,0	Goddess Boots	
+gear	2033		2,0,98,98,0	Hanzo's Sandals	
+gear	2036		2,0,50,50,0	Dragon Boots	
+gear	2037		2,0,68,68,0	R/C Geta	
+gear	2039		2,0,14,14,0	Rugged Geta	
+gear	2040		2,0,72,72,0	Killer Cleats	
+gear	2042		2,0,74,74,0	Lion Sandals	
+gear	2043		2,0,40,40,0	Warrior's Boots	
+gear	2046		2,0,60,60,0	Vernal Sandals	
+gear	2050		2,0,130,130,0	Hallowed Boots	
+gear	2052		2,0,32,32,0	Beast Leggings	
+gear	2054		2,0,68,68,0	Quick Pumps	
+gear	2056		2,0,84,84,0	Sexy Heels	
+gear	2060		2,0,130,130,0	Eternal Shoes	
+gear	2061		2,0,125,125,0	Bare Paws	
+gear	2071	1	2,0,2,2,0	Civilized Legs	
+gear	2072		2,0,84,31,0	Aigis Legs v.6	Fiber Legs
+gear	2073		2,0,40,34,0	Aigis Legs v.1	Pearlite Legs
+gear	2074		2,0,54,43,0	Aigis Legs v.2	Fullerene Legs
+gear	2075		2,0,60,52,0	Aigis Legs v.3	Ceramic Legs
+gear	2076		2,0,68,62,0	Aigis Legs v.4	Cobalt Legs
+gear	2077		2,0,76,70,0	Aigis Legs v.5	Titanium Legs
+gear	2078		2,0,92,80,0	Aigis Legs v.7	Cermet Legs
+gear	2079		2,0,100,88,0	Aigis Legs v.8	Ergo Legs
+gear	2080		2,0,140,95,0	Aigis Legs v.0	Kugelbein
+gear	2081		2,0,6,6,0	Black Loafers	
+gear	2083	1	2,0,6,6,0	Enamel Pied	
+gear	2084	1	2,0,84,84,0	Suede Pied	
+gear	2085	1	2,0,34,34,0	Solid Pied	
+gear	2086	1	2,0,43,43,0	Bisque Pied	
+gear	2087	1	2,0,52,52,0	Alumina Pied	
+gear	2088	1	2,0,62,62,0	Titanium Pied	
+gear	2089	1	2,0,70,70,0	Zircon Pied	
+gear	2090	1	2,0,80,80,0	Baskins	
+gear	2091	1	2,0,88,88,0	Leprechaun Toe	
+gear	2092	1	2,0,95,95,0	Blood Aries	
+gear	2093	1	2,0,100,100,0	Swan Legs	
+gear	2094	1	2,0,100,100,0	Ella's Slippers	
+gear	2095	1	2,0,130,130,0	Aigis Legs v.100	
+gear	2096	1	2,0,130,130,0	Centurion	
+gear	3000		3,0,0,0,0	Dummy!	
+gear	3001		3,0,0,0,0	Power Band	
+gear	3002		3,0,0,0,0	Mega Power Band	
+gear	3003		3,0,0,0,0	Giga Power Band	
+gear	3004		3,0,0,0,0	Tera Power Band	
+gear	3005		3,0,0,0,0	Magic Band	
+gear	3006		3,0,0,0,0	Mega Magic Band	
+gear	3007		3,0,0,0,0	Giga Magic Band	
+gear	3008		3,0,0,0,0	Tera Magic Band	
+gear	3009		3,0,0,0,0	Guard Band	
+gear	3010		3,0,0,0,0	Mega Guard Band	
+gear	3011		3,0,0,0,0	Giga Guard Band	
+gear	3012		3,0,0,0,0	Tera Guard Band	
+gear	3013		3,0,0,0,0	Speed Band	
+gear	3014		3,0,0,0,0	Mega Speed Band	
+gear	3015		3,0,0,0,0	Giga Speed Band	
+gear	3016		3,0,0,0,0	Tera Speed Band	
+gear	3017		3,0,0,0,0	Luck Band	
+gear	3018		3,0,0,0,0	Mega Luck Band	
+gear	3019		3,0,0,0,0	Giga Luck Band	
+gear	3020		3,0,0,0,0	Tera Luck Band	
+gear	3022		3,0,0,0,0	Black God's Rock	
+gear	3026		3,0,0,0,0	Kohryu's Scale	
+gear	3030		3,0,0,0,0	Mystic Rock	
+gear	3034		3,0,0,0,0	Blazing Flame	
+gear	3038		3,0,0,0,0	Frozen Stone	
+gear	3042		3,0,0,0,0	Lightning Gloves	
+gear	3046		3,0,0,0,0	Storm Ring	
+gear	3049		3,0,0,0,0	White Feather	
+gear	3050		3,0,0,0,0	Radiant Halo	
+gear	3052		3,0,0,0,0	Black Feather	
+gear	3053		3,0,0,0,0	Ring of Darkness	
+gear	3055		3,0,0,0,0	Narcissus Flower	
+gear	3056		3,0,0,0,0	Staunch Anklets	
+gear	3057		3,0,0,0,0	Unbreakable Cage	
+gear	3058		3,0,0,0,0	Serpent's Eye	
+gear	3059		3,0,0,0,0	Ring of Serenity	
+gear	3060		3,0,0,0,0	Frost Cap	
+gear	3061		3,0,0,0,0	Lightning Armlet	
+gear	3062		3,0,0,0,0	Alicorn	
+gear	3063		3,0,0,0,0	Tome of the Void	
+gear	3064		3,0,0,0,0	Omnipotent Orb	
+gear	3065		3,0,0,0,0	Slash Ward	
+gear	3066		3,0,0,0,0	Slash Repeller	
+gear	3067		3,0,0,0,0	Strike Ward	
+gear	3068		3,0,0,0,0	Strike Repeller	
+gear	3069		3,0,0,0,0	Pierce Ward	
+gear	3070		3,0,0,0,0	Pierce Repeller	
+gear	3071		3,0,0,0,0	Flame Charm	
+gear	3072		3,0,0,0,0	Eye of Flame	
+gear	3073		3,0,0,0,0	Ice Charm	
+gear	3074		3,0,0,0,0	Eye of Ice	
+gear	3075		3,0,0,0,0	Wind Charm	
+gear	3076		3,0,0,0,0	Eye of Wind	
+gear	3077		3,0,0,0,0	Thunder Charm	
+gear	3078		3,0,0,0,0	Eye of Thunder	
+gear	3079		3,0,0,0,0	Masakado's Hair	
+gear	3080		3,0,0,0,0	Book of Enoch	
+gear	3081		3,0,0,0,0	Fire Bracers	
+gear	3082		3,0,0,0,0	Agni Bracers	
+gear	3083		3,0,0,0,0	Ice Bracers	
+gear	3084		3,0,0,0,0	Varuna Bracers	
+gear	3085		3,0,0,0,0	Thunder Bracers	
+gear	3086		3,0,0,0,0	Indra Bracers	
+gear	3087		3,0,0,0,0	Wind Bracers	
+gear	3088		3,0,0,0,0	Vayu Bracers	
+gear	3089		3,0,0,0,0	Indigo Cape	
+gear	3090		3,0,0,0,0	Rosary	
+gear	3091		3,0,0,0,0	Prayer Beads	
+gear	3095		3,0,0,0,0	Frenzy Beads	
+gear	3096		3,0,0,0,0	Warrior's Seal	
+gear	3097		3,0,0,0,0	War God's Seal	
+gear	3098		3,0,0,0,0	Berserker's Seal	
+gear	3099		3,0,0,0,0	Land Badge	
+gear	3100		3,0,0,0,0	Earth Badge	
+gear	3101		3,0,0,0,0	Space Badge	
+gear	3102		3,0,0,0,0	Mage's Mark	
+gear	3103		3,0,0,0,0	Sorcerer's Mark	
+gear	3104		3,0,0,0,0	Wizard's Mark	
+gear	3109		3,0,0,0,0	Power Enhancer	
+gear	3110		3,0,0,0,0	Guard Enhancer	
+gear	3111		3,0,0,0,0	Speed Enhancer	
+gear	3112		3,0,0,0,0	Shadow Sensor	
+gear	3113		3,0,0,0,0	Sigma Drive	
+gear	3114		3,0,0,0,0	Omega Drive	
+gear	3115		3,0,0,0,0	Barbaric Bracers	
+gear	3116		3,0,0,0,0	Divine Pillar	
+gear	3117		3,0,0,0,0	Chakra Ring	
+gear	3118		3,0,0,0,0	Rudra Ring	
+gear	3122		3,0,0,0,0	Draupnir	
+gear	3123		3,0,0,0,0	Spirit Bracers	
+gear	3124		3,0,0,0,0	Sacrificial Idol	
+gear	3128		3,0,0,0,0	Portable Player	
+gear	3129		3,0,0,0,0	Silver Necklace	
+gear	3130		3,0,0,0,0	Heart Choker	
+gear	3131		3,0,0,0,0	Leather Gloves	
+gear	3132		3,0,0,0,0	Red Ribbon	
+gear	3133		3,0,0,0,0	Koromaru Wings	
+gear	3134		3,0,0,0,0	Fancy Nails	
+gear	3135		3,0,0,0,0	Wristband	
+gear	3136		3,0,0,0,0	Beanie	
+gear	3137	1	3,0,0,0,0	Silver Ring	
+gear	3139		3,0,0,0,0	Platinum Watch	
+gear	3143		3,0,0,0,0	Bead Necklace	
+gear	3144	1	3,0,0,0,0	Life Ring	
+gear	3145	1	3,0,0,0,0	Energy Ring	
+gear	3146	1	3,0,0,0,0	Vitality Ring	
+gear	3147	1	3,0,0,0,0	Spirit Ring	
+gear	3148	1	3,0,0,0,0	Spell Ring	
+gear	3149	1	3,0,0,0,0	Magic Ring	
+effect	1			+1 Strength	
+effect	2			+2 Strength	
+effect	3			+3 Strength	
+effect	4			+4 Strength	
+effect	5			+5 Strength	
+effect	6			+1 Endurance	
+effect	7			+2 Endurance	
+effect	8			+3 Endurance	
+effect	9			+4 Endurance	
+effect	10			+5 Endurance	
+effect	11			+1 Magic	
+effect	12			+2 Magic	
+effect	13			+3 Magic	
+effect	14			+4 Magic	
+effect	15			+5 Magic	
+effect	16			+1 Agility	
+effect	17			+2 Agility	
+effect	18			+3 Agility	
+effect	19			+4 Agility	
+effect	20			+5 Agility	
+effect	21			+1 Luck	
+effect	22			+2 Luck	
+effect	23			+3 Luck	
+effect	24			+4 Luck	
+effect	25			+5 Luck	
+effect	26			+10 HP	
+effect	27			+20 HP	
+effect	28			+30 HP	
+effect	29			+40 HP	
+effect	30			+50 HP	
+effect	31			+10 SP	
+effect	32			+20 SP	
+effect	33			+30 SP	
+effect	34			+40 SP	
+effect	35			+50 SP	
+effect	36			+Strong vs Magician	
+effect	37			+Strong vs Priestess	
+effect	38			+Strong vs Empress	
+effect	39			+Strong vs Emperor	
+effect	40			+Strong vs Hierophant	
+effect	41			+Strong vs Lovers	
+effect	42			+Strong vs Chariot	
+effect	43			+Strong vs Justice	
+effect	44			+Strong vs Hermit	
+effect	45			+Strong vs Fortune	
+effect	46			+Strong vs Strength	
+effect	47			+Strong vs Hanged Man	
+effect	48			+Strong vs Death	
+effect	49			+Charm (low odds)	
+effect	50			+Charm (med odds)	
+effect	51			+Charm (high odds)	
+effect	52			+Distress (low odds)	
+effect	53			+Distress (med odds)	
+effect	54			+Distress (high odds)	
+effect	55			+Panic (low odds)	
+effect	56			+Panic (med odds)	
+effect	57			+Panic (high odds)	
+effect	58			+Fear (low odds)	
+effect	59			+Fear (med odds)	
+effect	60			+Fear (high odds)	
+effect	61			+Rage (low odds)	
+effect	62			+Rage (med odds)	
+effect	63			+Rage (high odds)	
+effect	64			+Poison (low odds)	
+effect	65			+Poison (med odds)	
+effect	66			+Poison (high odds)	
+effect	67			+Crit rate up (low)	
+effect	68			+Crit rate up (med)	
+effect	69			+Crit rate up (high)	
+effect	73			+Resist Strike (low)	
+effect	74			+Resist Strike (med)	
+effect	75			+Resist Strike (high)	
+effect	76			+Resist Slash (low)	
+effect	77			+Resist Slash (med)	
+effect	78			+Resist Slash (high)	
+effect	79			+Resist Pierce (low)	
+effect	80			+Resist Pierce (med)	
+effect	81			+Resist Pierce (high)	
+effect	82			+Resist Phys (low)	
+effect	83			+Resist Phys (med)	
+effect	84			+Resist Phys (high)	
+effect	85			+Resist Fire (low)	
+effect	86			+Resist Fire (med)	
+effect	87			+Resist Fire (high)	
+effect	88			+Resist Ice (low)	
+effect	89			+Resist Ice (med)	
+effect	90			+Resist Ice (high)	
+effect	91			+Resist Wind (low)	
+effect	92			+Resist Wind (med)	
+effect	93			+Resist Wind (high)	
+effect	94			+Resist Elec (low)	
+effect	95			+Resist Elec (med)	
+effect	96			+Resist Elec (high)	
+effect	97			+Resist Magic (low)	
+effect	98			+Resist Magic (med)	
+effect	99			+Resist Magic (high)	
+effect	100			+Reduce Stumble (low)	
+effect	101			+Reduce Stumble (high)	
+effect	102			+Prevent Stumble	
+effect	103			+Evade Strike (low)	
+effect	104			+Evade Strike (med)	
+effect	105			+Evade Strike (high)	
+effect	106			+Evade Slash (low)	
+effect	107			+Evade Slash (med)	
+effect	108			+Evade Slash (high)	
+effect	109			+Evade Pierce (low)	
+effect	110			+Evade Pierce (med)	
+effect	111			+Evade Pierce (high)	
+effect	112			+Evade Phys (low)	
+effect	113			+Evade Phys (med)	
+effect	114			+Evade Phys (high)	
+effect	115			+Evade Fire (low)	
+effect	116			+Evade Fire (med)	
+effect	117			+Evade Fire (high)	
+effect	118			+Evade Ice (low)	
+effect	119			+Evade Ice (med)	
+effect	120			+Evade Ice (high)	
+effect	121			+Evade Wind (low)	
+effect	122			+Evade Wind (med)	
+effect	123			+Evade Wind (high)	
+effect	124			+Evade Elec (low)	
+effect	125			+Evade Elec (med)	
+effect	126			+Evade Elec (high)	
+effect	127			+Evade Magic (low)	
+effect	128			+Evade Magic (med)	
+effect	129			+Evade Magic (high)	
+effect	130			+unknown effect	
+effect	131			+10 Strength	
+effect	132			+10 Endurance	
+effect	133			+10 Magic	
+effect	134			+10 Agility	
+effect	135			+10 Luck	
+effect	136			+1 to all stats	
+effect	137			+2 to all stats	
+effect	138			+3 to all stats	
+effect	139			+4 to all stats	
+effect	140			+5 to all stats	
+effect	141			+10 to all stats	
+effect	142			+100 HP	
+effect	143			+100 SP	
+effect	144			+Effective vs Magician	
+effect	145			+Deadly vs Magician	
+effect	146			+Effective vs Priestess	
+effect	147			+Deadly vs Priestess	
+effect	148			+Effective vs Empress	
+effect	149			+Deadly vs Empress	
+effect	150			+Effective vs Emperor	
+effect	151			+Deadly vs Emperor	
+effect	152			+Effective vs Hierophant	
+effect	153			+Deadly vs Hierophant	
+effect	154			+Effective vs Lovers	
+effect	155			+Deadly vs Lovers	
+effect	156			+Effective vs Chariot	
+effect	157			+Deadly vs Chariot	
+effect	158			+Effective vs Justice	
+effect	159			+Deadly vs Justice	
+effect	160			+Effective vs Hermit	
+effect	161			+Deadly vs Hermit	
+effect	162			+Effective vs Fortune	
+effect	163			+Deadly vs Fortune	
+effect	164			+Effective vs Strength	
+effect	165			+Deadly vs Strength	
+effect	166			+Effective vs Hanged	
+effect	167			+Deadly vs Hanged Man	
+effect	168			+Effective vs Death	
+effect	169			+Deadly vs Death	
+effect	170			+All ailments (low)	
+effect	171			+All ailments (med)	
+effect	172			+All ailments (high)	
+effect	173	1		Strengthens Fire attacks	
+effect	174	1		Strengthens Ice attacks	
+effect	175	1		Strengthens Elec attacks	
+effect	176	1		Strengthens Wind attacks	
+effect	177	1		Counter phys (low odds)	
+effect	178	1		Counter phys (med odds)	
+effect	179	1		Counter phys (high odds)	
+effect	180	1		+Auto-Tarukaja	
+effect	181	1		Auto-Rakukaja	
+effect	182	1		Auto-Sukukaja	
+effect	183	1		+Charm Resist	
+effect	184	1		+Distress Resist	
+effect	185	1		+Panic Resist	
+effect	186	1		+Fear Resist	
+effect	187	1		+Rage Resist	
+effect	188	1		+Poison Resist	
+link	0			Fool	
+link	1			Magician	
+link	4			Emperor	
+link	5			Hierophant	
+link	6			Lovers	
+link	7			Priestess	
+link	8			Empress	
+link	9	1		Aeon	
+link	10			Strength	
+link	11			Justice	
+link	12			Chariot (Track Team)	
+link	13			Chariot (Kendo Team)	
+link	14			Chariot (Swim Team)	
+link	16			Hermit	
+link	17			Fortune (Photography Club)	
+link	18			Fortune (Art Club)	
+link	19			Fortune (Music Club)	
+link	21			Hanged Man	
+link	22			Death	
+link	23			Temperance	
+link	24			Devil	
+link	25			Tower	
+link	26			Star	
+link	27			Moon	
+link	28			Sun	
+link	29			Judgment	

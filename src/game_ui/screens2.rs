@@ -1636,7 +1636,7 @@ pub fn diablo2_stash(ui: &mut Ui, cx: &mut GameCtx) {
     ui.weak(tr("The shared gold is kept on the first tab; the game allows at most 2,500,000."));
 }
 
-// ------------------------------------------------------------------ Final Fantasy VII (PC)
+// ------------------------------------------------------------------ Final Fantasy VII (PC and PlayStation)
 
 pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(60, 110, 180);
@@ -1660,6 +1660,7 @@ pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
     let loc = cx.text(&format!("{base}/Location")).unwrap_or_default();
     hero(ui, accent, "Final Fantasy VII", &format!("{loc}  \u{00B7}  {}", trf("{0} played", &[&format!("{}:{:02}", secs / 3600, secs / 60 % 60)])), |ui| {
         cx.tile(ui, "Gil", &format!("{base}/Gil"), accent);
+        cx.tile(ui, "GP", &format!("{base}/GP"), accent);
         cx.tile(ui, "Play time (seconds)", &format!("{base}/Play time (seconds)"), accent);
     });
     let party = format!("{base}/Party");
@@ -1713,6 +1714,23 @@ pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
             });
             ui.weak(tr("Each character can hold only their own weapons."));
         }
+        let limits: Vec<String> = match cx.get(&at("Limit breaks")) {
+            Some(Value::Object(m)) => m.keys().cloned().collect(),
+            _ => vec![],
+        };
+        if !limits.is_empty() {
+            ui.add_space(6.0);
+            ui.label(RichText::new(tr("Limit breaks")).strong());
+            super::fit_grid(ui, ("ff7_limits", t, c), 4, [14.0, 4.0]).show(ui, |ui| {
+                for pair in limits.chunks(2) {
+                    for n in pair {
+                        ui.label(n.as_str());
+                        cx.cell(ui, &join(&at("Limit breaks"), n), 56.0);
+                    }
+                    ui.end_row();
+                }
+            });
+        }
         for list in [crate::i18n::tx("Weapon materia"), crate::i18n::tx("Armor materia")] {
             let slots: Vec<String> = match cx.get(&at(list)) {
                 Some(Value::Object(m)) => m.keys().cloned().collect(),
@@ -1746,7 +1764,20 @@ pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
             let q = filter_box(ui, "ff7_items_q", tr("e.g. potion"));
             let shown: Vec<(String, String)> = items.into_iter().filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
             egui::ScrollArea::vertical().show_list(ui, ("ff7_items", t), 320.0, |ui| value_rows(ui, cx, "ff7_items_grid", &shown));
-            ui.weak(tr("Items, weapons, armor and accessories you already carry, up to 99 of each."));
+            ui.weak(tr("Up to 99 of each. Give something a count to put it in the bag."));
+        });
+    }
+    let chocobos = rows(cx, &format!("{base}/Chocobos"));
+    if !chocobos.is_empty() {
+        panel(ui, "Chocobos", |ui| {
+            let names: Vec<String> = chocobos.iter().map(|(n, _)| trf("Stable {0}", &[&n.rsplit(' ').next().unwrap_or(n)])).collect();
+            let c = tabs(ui, &format!("ff7_chocobo{t}"), &names);
+            let Some((_, p)) = chocobos.get(c) else { return };
+            super::row_grid(ui, ("ff7_chocobos", t, c), [14.0, 4.0], 100.0).show(ui, |ui| {
+                for k in ["Color", "Gender", "Rating", "Speed", "Max speed", "Sprint speed", "Max sprint speed", "Stamina", "Intelligence", "Races won"] {
+                    cx.grid_row(ui, k, &join(p, k), 130.0);
+                }
+            });
         });
     }
     let list = rows(cx, &format!("{base}/Materia"));

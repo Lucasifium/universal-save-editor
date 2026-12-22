@@ -431,6 +431,8 @@ pub enum Layer {
     Kh3 { account: String },
     /// DeSmuME `.dsv`: the footer after the raw DS save, kept as it is.
     Dsv { footer: Arc<Vec<u8>> },
+    /// Action Replay Max DS `.duc`: 500 bytes of its own before the raw DS save, kept as they are.
+    Duc { header: Arc<Vec<u8>> },
     /// Civilization V `.Civ5Save`: an uncompressed header, then the game as one zlib stream
     /// cut into chunks of up to 64 KiB, each after its u32 length (`chunked`; very old saves
     /// may hold one plain stream), then (older builds) a trailer kept as it is.
@@ -664,6 +666,7 @@ impl Layer {
             Layer::Fantasian { record, .. } => format!("FANTASIAN Neo Dimension save ({})", record.name),
             Layer::Kh3 { .. } => "Kingdom Hearts III save encryption".into(),
             Layer::Dsv { .. } => "DeSmuME save (.dsv footer)".into(),
+            Layer::Duc { .. } => "Action Replay save (.duc header)".into(),
             Layer::Ps1Card { blocks, .. } => format!("PlayStation memory card (save in block {})", blocks[0]),
             Layer::Civ5 { .. } => "Civilization V save (compressed game data)".into(),
             Layer::Cdpr { sizes, .. } => format!("CD Projekt RED save ({} LZ4 chunks)", sizes.len()),
@@ -1047,7 +1050,7 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
     };
     if let (Content::Binary(b), None) = (&content, &ctx.hint) {
         let battery = [512, 8192, 32768, 65536, 131072].iter().any(|&n| (n..=n + 48).contains(&b.len()))
-            && matches!(opts.ext.as_str(), "sav" | "srm" | "sa1" | "sa2" | "fla" | "eep" | "dsv");
+            && matches!(opts.ext.as_str(), "sav" | "srm" | "sa1" | "sa2" | "fla" | "eep" | "dsv" | "duc");
         if battery && layers.is_empty() {
             ctx.hint = Some(tx("This looks like a Game Boy / GBA battery save. Use Value search to find a number you know (money, a stat), then edit it. Pokémon Red/Blue/Yellow, Gold/Silver/Crystal and Ruby/Sapphire/Emerald/FireRed/LeafGreen saves get a full editor automatically.").into());
         } else if matches!(layers.last(), Some(Layer::Bnd4 { .. })) {
@@ -1181,27 +1184,26 @@ fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         // Star Wars: Zero Company keeps the campaign in one entry among several Unreal ones.
         None if names.iter().any(|n| n == fmt::zero_company::ENTRY) && fmt::zero_company::BESIDE.iter().all(|b| names.iter().any(|n| n == b)) => fmt::zero_company::ENTRY.to_string(),
         None => {
-            let mut best: Option<(String, (u8, usize))> = None;
-            let mut fallback: Option<(String, usize)> = None;
-            for n in &names {
-                let Some(bytes) = read(&mut zip, n) else { continue };
-                let len = bytes.len();
+            // The likeliest first (by name, then by size), so that only entries up to the first
+            // one that can be edited are decoded.
+            let mut order: Vec<(&String, (u8, u64))> = names.iter().filter_map(|n| Some((n, (save_like(n), zip.by_name(n).ok()?.size())))).collect();
+            order.sort_by_key(|e| std::cmp::Reverse(e.1));
+            let mut editable = |n: &str| {
+                let Some(bytes) = read(&mut zip, n) else { return false };
                 // Decoding a big entry just to rank it is slow (Stellaris' gamestate is tens
                 // of MB): text-looking big entries count as editable without it.
-                let editable = if len > 1 << 20 {
-                    !bytes[..len.min(4096)].contains(&0) || fmt::pdxbin::looks(&bytes) || fmt::pillars::looks(&bytes) || fmt::numenera::packed(&bytes)
+                if bytes.len() > 1 << 20 {
+                    !bytes[..4096].contains(&0) || fmt::pdxbin::looks(&bytes) || fmt::pillars::looks(&bytes) || fmt::numenera::packed(&bytes)
                 } else {
                     !matches!(decode(&bytes).content, Content::Binary(_))
-                };
-                let score = (save_like(n), len);
-                if editable && best.as_ref().is_none_or(|b| score > b.1) {
-                    best = Some((n.clone(), score));
                 }
-                if fallback.as_ref().is_none_or(|b| len > b.1) {
-                    fallback = Some((n.clone(), len));
-                }
-            }
-            best.map(|b| b.0).or(fallback.map(|f| f.0))?
+            };
+            let best = order.iter().map(|e| e.0).find(|n| editable(n)).cloned();
+            // Nothing to edit in any: the largest one that can be read.
+            best.or_else(|| {
+                order.sort_by_key(|e| std::cmp::Reverse(e.1.1));
+                order.iter().map(|e| e.0).find(|n| read(&mut zip, n).is_some()).cloned()
+            })?
         }
     };
     let bytes = read(&mut zip, &chosen)?;
@@ -1738,6 +1740,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             out
         }
         Layer::Dsv { footer } => [&data[..], footer].concat(),
+        Layer::Duc { header } => [header, &data[..]].concat(),
         Layer::Kh3 { account } => fmt::kh3::close(account, &data)?,
         Layer::Fantasian { original, record } => fmt::fantasian::close(original, record, &data)?,
         Layer::Saturn { kind, original, .. } => fmt::saturn::save(*kind, original, &data)?,
@@ -2215,6 +2218,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(at) = fmt::memcard::dsv_split(data) {
         return Some((Layer::Dsv { footer: Arc::new(data[at..].to_vec()) }, data[..at].to_vec()));
+    }
+    if data.len() > 500 && data.starts_with(b"ARDS000000000001") {
+        return Some((Layer::Duc { header: Arc::new(data[..500].to_vec()) }, data[500..].to_vec()));
     }
     if let Some(json) = fmt::aot3::open(data) {
         ctx.hint = Some(tx("Attack on Titan 3 save: decrypted for you and encrypted again on save. Close the game first.").into());
@@ -3582,6 +3588,11 @@ fn peel_xor(data: &[u8], json: &JsonOnce) -> Option<(u8, Vec<u8>)> {
     for target in [b'{', b'[', b'<'] {
         let k = data[0] ^ target;
         if k == 0 {
+            continue;
+        }
+        // The start tells for most files, without going through all of a big one.
+        let start: Vec<u8> = data.iter().take(4096).map(|b| b ^ k).collect();
+        if std::str::from_utf8(&start).is_err_and(|e| e.error_len().is_some()) {
             continue;
         }
         let plain: Vec<u8> = data.iter().map(|b| b ^ k).collect();
