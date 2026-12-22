@@ -19415,8 +19415,8 @@ The game leaves out values that are zero, so there is nothing in the file to cha
 The game may recalculate level and stats from experience.
 = 遊戲可能會根據經驗重新計算等級和屬性。
 
-The game shows Owned = online + local (the number with the globe is the online part). Checked against the in-game vehicle, walker gear and placed-weapon screens.
-= 遊戲顯示擁有數 = 線上 + 本地（帶地球圖示的數字為線上部分）。已對照遊戲內的載具、步行機裝備和已部署武器介面核實。
+The game shows Owned = online + local (the number with the globe is the online part).
+= 遊戲顯示擁有數 = 線上 + 本地（帶地球圖示的數字為線上部分）。
 
 The game shows these counts as On Hand and In Storage. Key items (weapons, the bow) have no count.
 = 遊戲將這些數量顯示為「手頭」和「倉庫」。關鍵物品（武器、弓）沒有數量。
@@ -34303,9 +34303,6 @@ Homing Ammo
 Jetpac
 = Jetpac
 
-Jetpac high score
-= Jetpac 最高分
-
 Jungle Boss
 = 叢林首領
 
@@ -35468,8 +35465,8 @@ Game screen: every faction's money, influence, operations, research, boost, miss
 Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read and round-tripped on Warhammer II and Troy campaign saves
 = 遊戲畫面：每個派系的國庫（你的排在最前），並帶有一鍵補滿的按鈕。存檔中的戰役資料會被解包、編輯，並重新計算其上層的所有大小欄位後再打包（檔案會變大）。已在 Warhammer II 和 Troy 的戰役存檔上讀取並完成往返寫回測試
 
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read on public campaign saves of the game
-= 遊戲畫面：每個派系的國庫（你的排在最前），並帶有一鍵補滿的按鈕。存檔中的戰役資料會被解包、編輯，並重新計算其上層的所有大小欄位後再打包（檔案會變大）。已在該遊戲的公開戰役存檔上讀取
+Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows)
+= 遊戲畫面：每個派系的國庫（你的排在最前），並帶有一鍵補滿的按鈕。存檔中的戰役資料會被解包、編輯，並重新計算其上層的所有大小欄位後再打包（檔案會變大）
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = 遊戲畫面：快閃記憶體中的每個檔案及其硬幣、每位隊伍成員的等級、經驗、HP/PP、基礎屬性和物品，以及每種元素的 Djinn（可分配給角色、設為裝備或待命，或收回）；在 Golden Sun 中，還有密碼帶入 The Lost Age 的劇情選擇；總和檢查碼保持正確。
@@ -37193,8 +37190,8 @@ Close the game first. Weapons fill the slots from Weapon 1 with no gaps: to add 
 Close the world in Terraria (go back to the title screen) before saving, or the game will overwrite your edit. Keep a copy of the .wld until you've loaded it in the game.
 = 儲存前請關閉 Terraria 中的世界（返回標題畫面），否則遊戲會覆蓋你的修改。在遊戲中載入成功之前，請保留 .wld 的副本。
 
-Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
-= 金幣。已在遊戲中用任務結束時的存檔試過。請先備份存檔：符文、重連工具和靈藥尚未定位。
+Coins only. Back up the save first. Runes, rewire tools and elixirs can't be edited yet.
+= 僅限金幣。請先備份存檔。符文、改線工具和靈藥暫時無法編輯。
 
 Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
 = 可以更改殖民者的技能和熱情、研究以及每一堆白銀。此（非常大的）存檔的其餘部分保持原樣。
@@ -40649,8 +40646,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
 = 遊戲畫面：每位獵人的金錢（Zenny）、公會點數與獵人等級點數，依名稱列出並可加入道具的道具箱、隨身道具袋數量，以及每位獵人也可加入的裝飾品。加密的存檔用你的 Steam 帳號開啟
 
-Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file)
-= 遊戲畫面：比塞塔、尖晶石以及手提箱中所有物品的數量，依名稱顯示（武器、彈藥、草藥、寶物、關鍵道具和吊飾）。用你的 Steam 帳號解密，儲存時重新加密（已用公開測試檔逐位元組檢查）
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save
+= 遊戲畫面：比塞塔、尖晶石以及手提箱中所有物品的數量，依名稱顯示（武器、彈藥、草藥、寶物、關鍵道具和吊飾）。用你的 Steam 帳號解密，儲存時重新加密
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)

@@ -19412,8 +19412,8 @@ The game leaves out values that are zero, so there is nothing in the file to cha
 The game may recalculate level and stats from experience.
 = ゲームが経験値からレベルとステータスを再計算する場合があります。
 
-The game shows Owned = online + local (the number with the globe is the online part). Checked against the in-game vehicle, walker gear and placed-weapon screens.
-= ゲームでは所持数 = オンライン + ローカルと表示されます(地球儀付きの数字がオンライン分)。ゲーム内の車両、ウォーカーギア、設置武器の画面で確認済みです。
+The game shows Owned = online + local (the number with the globe is the online part).
+= ゲームでは所持数 = オンライン + ローカルと表示されます(地球儀付きの数字がオンライン分)。
 
 The game shows these counts as On Hand and In Storage. Key items (weapons, the bow) have no count.
 = ゲームではこれらの数を「所持」「倉庫」として表示します。キーアイテム(武器、弓)には数がありません。
@@ -34303,9 +34303,6 @@ Homing Ammo
 Jetpac
 = ジェットパック
 
-Jetpac high score
-= ジェットパックのハイスコア
-
 Jungle Boss
 = ジャングルのボス
 
@@ -35468,8 +35465,8 @@ Game screen: every faction's money, influence, operations, research, boost, miss
 Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read and round-tripped on Warhammer II and Troy campaign saves
 = ゲーム画面: すべての勢力の国庫 (自分の勢力が先頭、補充ボタン付き)。セーブ内のキャンペーンは展開し、その上位にあるすべてのサイズを再計算して編集し、再び圧縮します (ファイルは大きくなります)。Warhammer II と Troy のキャンペーンセーブで読み込みと書き戻しを確認済みです
 
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read on public campaign saves of the game
-= ゲーム画面: すべての勢力の国庫 (自分の勢力が先頭、補充ボタン付き)。セーブ内のキャンペーンは展開し、その上位にあるすべてのサイズを再計算して編集し、再び圧縮します (ファイルは大きくなります)。このゲームの公開キャンペーンセーブで読み込みを確認済みです
+Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows)
+= ゲーム画面: すべての勢力の国庫 (自分の勢力が先頭、補充ボタン付き)。セーブ内のキャンペーンは展開し、その上位にあるすべてのサイズを再計算して編集し、再び圧縮します (ファイルは大きくなります)
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = ゲーム画面: フラッシュ内のすべてのファイルとそのコイン、各パーティメンバーのレベル、経験値、HP/PP、基本ステータス、アイテム、属性ごとの Djinn (キャラクターに与える、セットする、待機させる、取り上げる)。Golden Sun ではパスワードが The Lost Age に引き継ぐストーリー上の選択。チェックサムは正しく保たれます。
@@ -37193,8 +37190,8 @@ Close the game first. Weapons fill the slots from Weapon 1 with no gaps: to add 
 Close the world in Terraria (go back to the title screen) before saving, or the game will overwrite your edit. Keep a copy of the .wld until you've loaded it in the game.
 = 保存前に Terraria のワールドを閉じて（タイトル画面に戻って）ください。そうしないとゲームが編集内容を上書きします。.wld はゲームで読み込めると確認するまでコピーを残してください。
 
-Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
-= コイン。ミッション終了時のセーブでゲーム内で試しました。先にセーブのバックアップを取ってください。ルーン、リワイヤツール、エリクサーはまだ場所が特定されていません。
+Coins only. Back up the save first. Runes, rewire tools and elixirs can't be edited yet.
+= コインのみです。先にセーブをバックアップしてください。ルーン、配線改造ツール、エリクサーはまだ編集できません。
 
 Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
 = 入植者のスキルと情熱、研究、およびすべての銀のスタックを変更できます。この（非常に大きな）セーブの残りはそのまま保持されます。
@@ -40642,8 +40639,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
 = ゲーム画面：各ハンターのゼニー、ギルドポイント、ハンターランクポイント、名前つきのアイテムボックス（アイテムの追加もできます）、ポーチの所持数、各ハンターの装飾品（追加もできます）。暗号化されたセーブはSteamアカウントで開きます
 
-Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file)
-= ゲーム画面：ペセタ、スピネル、アタッシュケース内のすべての数を名前で表示（武器、弾薬、ハーブ、財宝、キーアイテム、チャーム）。Steam アカウントで復号し、保存時に再び暗号化します（公開テストファイルで 1 バイトずつ確認済み）
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save
+= ゲーム画面：ペセタ、スピネル、アタッシュケース内のすべての数を名前で表示（武器、弾薬、ハーブ、財宝、キーアイテム、チャーム）。Steam アカウントで復号し、保存時に再び暗号化します
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)

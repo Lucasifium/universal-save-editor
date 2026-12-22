@@ -128,7 +128,7 @@ fn resources(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             });
         });
-        ui.weak(tr("The game shows Owned = online + local (the number with the globe is the online part). Checked against the in-game vehicle, walker gear and placed-weapon screens."));
+        ui.weak(tr("The game shows Owned = online + local (the number with the globe is the online part)."));
     });
 }
 
