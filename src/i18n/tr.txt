@@ -54547,3 +54547,189 @@ Wooden boards
 
 Twine cord
 = Sicim
+
+Air jump
+= Havada zıplama
+
+Bond
+= Bağ
+
+Campus
+= Kampüs
+
+Can jump attack
+= Zıplayarak saldırabilir
+
+Can spin attack
+= Dönerek saldırabilir
+
+Can throw the sword
+= Kılıcı fırlatabilir
+
+Cannon slag
+= Top cürufu
+
+Chainsaw Blaster rounds
+= Testere silahı mermisi
+
+Christopher's items
+= Christopher'ın eşyaları
+
+Crow skulls spent
+= Harcanan karga kafatasları
+
+Dark armor
+= Karanlık zırh
+
+Dashes in the air
+= Havada atılma sayısı
+
+Heals left
+= Kalan iyileştirme
+
+Jumps in the air
+= Havada zıplama sayısı
+
+Kudosh
+= Kudosh
+
+Lances
+= Mızraklar
+
+Left to pay
+= Kalan borç
+
+Levels unlocked
+= Açılan bölümler
+
+Life restored by a heal
+= İyileştirme başına can
+
+Light bulbs
+= Ampuller
+
+Loaded rounds
+= Doldurulmuş mermi
+
+Loans
+= Krediler
+
+Lollipops
+= Lolipoplar
+
+Megabeam
+= Mega ışın
+
+Most heals
+= En fazla iyileştirme
+
+Most life
+= En fazla can
+
+Nick tickets
+= Nick biletleri
+
+People on campus
+= Kampüsteki kişiler
+
+Platinum medals
+= Platin madalyalar
+
+Ranking mode
+= Sıralama modu
+
+Recompile
+= Yeniden derle
+
+Respawn
+= Yeniden doğma
+
+Retcher cysts
+= Kusmuk kistleri
+
+Roberto's items
+= Roberto'nun eşyaları
+
+Roberto's storage box
+= Roberto'nun sandığı
+
+Slow time
+= Zamanı yavaşlatma
+
+Spin attack level
+= Dönme saldırısı seviyesi
+
+Spitter fangs
+= Tükürücü dişleri
+
+Story mode
+= Hikâye modu
+
+Sword throw level
+= Kılıç fırlatma seviyesi
+
+Weapons unlocked
+= Açılan silahlar
+
+Zombie medals
+= Zombi madalyaları
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Money, loans, and every staff member's rank, experience, salary, energy and happiness. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud içindeki <number>.sav. Para, krediler ve her çalışanın rütbesi, deneyimi, maaşı, enerjisi ve mutluluğu. Önce oyunu kapat.
+
+Game screen: money, loans, and every staff member's rank, experience, salary, energy and happiness
+= Oyun ekranı: para, krediler ve her çalışanın rütbesi, deneyimi, maaşı, enerjisi ve mutluluğu
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Money, loans, salaries, and the energy and happiness of everyone on campus. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud içindeki <number>.sav. Para, krediler, maaşlar ve kampüsteki herkesin enerjisi ile mutluluğu. Önce oyunu kapat.
+
+Game screen: money, loans, salaries, and the energy and happiness of everyone on campus
+= Oyun ekranı: para, krediler, maaşlar ve kampüsteki herkesin enerjisi ile mutluluğu
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. The Kudosh you spend on new items. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud içindeki career.csav. Yeni eşyalara harcadığın Kudosh. Önce oyunu kapat.
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. The Kudosh you spend on new items. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud içindeki career.csav. Yeni eşyalara harcadığın Kudosh. Önce oyunu kapat.
+
+<map>.sav from <Steam>\steamapps\common\WRATH\kp1\data\profiles. Health, armor and the ammunition of every weapon. Close the game first.
+= <Steam>\steamapps\common\WRATH\kp1\data\profiles içindeki <map>.sav. Can, zırh ve her silahın cephanesi. Önce oyunu kapat.
+
+Game screen: health, armor and the ammunition of every weapon
+= Oyun ekranı: can, zırh ve her silahın cephanesi
+
+Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, abilities, weapons, and jumps and dashes in the air. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Phigames\Recompile içindeki Recompile.sav. Bitler, yetenekler, silahlar ve havada zıplama ile atılma sayısı. Önce oyunu kapat.
+
+Game screen: bits, abilities, weapons, and jumps and dashes in the air
+= Oyun ekranı: bitler, yetenekler, silahlar ve havada zıplama ile atılma sayısı
+
+slot1.sav from %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Money, life, stamina and heals. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates içindeki slot1.sav. Para, can, dayanıklılık ve iyileştirmeler. Önce oyunu kapat.
+
+Game screen: money, life, stamina and heals
+= Oyun ekranı: para, can, dayanıklılık ve iyileştirmeler
+
+PlayerSlot<n>.sav from %LOCALAPPDATA%\Storybook\Saved\SaveGames. Light bulbs, moves and sword upgrades. Close the game first.
+= %LOCALAPPDATA%\Storybook\Saved\SaveGames içindeki PlayerSlot<n>.sav. Ampuller, hareketler ve kılıç geliştirmeleri. Önce oyunu kapat.
+
+Game screen: light bulbs, moves and sword upgrades
+= Oyun ekranı: ampuller, hareketler ve kılıç geliştirmeleri
+
+lollipop.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode. Close the game first.
+= %LOCALAPPDATA%\<game>\Saved\SaveGames içindeki lollipop.sav. Madalyalar, can, lolipoplar, testere silahı mermisi ve Nick biletleri, hikâye ve sıralama modunda. Önce oyunu kapat.
+
+Game screen: medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode
+= Oyun ekranı: madalyalar, can, lolipoplar, testere silahı mermisi ve Nick biletleri, hikâye ve sıralama modunda
+
+GameSave.sav from %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. The crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked. Close the game first.
+= %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames içindeki GameSave.sav. Harcanan karga kafatasları (yeniden harcamak için sayıyı düşür) ile açılan silahlar ve bölümler. Önce oyunu kapat.
+
+Game screen: the crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked
+= Oyun ekranı: harcanan karga kafatasları (yeniden harcamak için sayıyı düşür) ile açılan silahlar ve bölümler
+
+FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box. Close the game first.
+= %LOCALAPPDATA%\Fobia\Saved\SaveGames içindeki FobiaSave<n>.sav. Can, geliştirme puanı, doldurulmuş mermi ve taşıdığın ya da sandıkta tuttuğun her eşyanın sayısı. Önce oyunu kapat.
+
+Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
+= Oyun ekranı: can, geliştirme puanı, doldurulmuş mermi ve taşıdığın ya da sandıkta tuttuğun her eşyanın sayısı

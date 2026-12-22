@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Fobia - St. Dinfna Hotel: new screen for health, upgrade points, loaded rounds and items.
+- Pumpkin Jack: new screen for crow skulls, weapons and levels.
+- Lollipop Chainsaw RePOP: new screen for medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets.
+- The Plucky Squire: new screen for light bulbs, moves and sword upgrades.
+- Itorah: new screen for money, life, stamina and heals.
+- Recompile: new screen for bits, abilities, weapons, and jumps and dashes in the air.
+- WRATH: Aeon of Ruin: new screen for health, armor and ammunition.
+- Two Point Campus: new screen for money, loans, salaries, energy and happiness, and for Kudosh.
+- Two Point Hospital: new screen for money, loans, staff ranks, experience, salaries, energy and happiness, and for Kudosh.
 - New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
 - Game screens are easier to read: long lists use the full width of the window, long decimals are rounded (hover to see them in full), and the Balatro collection is sorted by kind.
 - Final Fantasy Pixel Remaster: items and key items are listed by name.
