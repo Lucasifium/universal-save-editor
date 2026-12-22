@@ -1,6 +1,7 @@
 //! Tools › Compare with another save: lists every value that differs from a second file.
 
 use super::*;
+use crate::widgets::ComboNamed as _;
 
 /// One row of the list: (pointer, this save's value, the other save's value).
 pub(super) type Diff = (String, Option<Value>, Option<Value>);
@@ -11,6 +12,81 @@ pub(super) struct Compare {
     pub diffs: Vec<Diff>,
     /// Text typed in the filter box.
     filter: String,
+    /// Which way the number went.
+    moved: Moved,
+    /// Places in unknown data that were read as numbers, and how.
+    kinds: std::sync::Arc<HashMap<String, NumType>>,
+    /// The byte order those numbers were read in.
+    big_endian: bool,
+}
+
+impl Compare {
+    /// The rows are places in the bytes shown, so they mean nothing in another file.
+    pub fn by_place(&self) -> bool {
+        self.diffs.iter().any(|d| d.0.starts_with("0x"))
+    }
+}
+
+/// Which differences to list, by how the other save's number compares.
+#[derive(Clone, Copy, PartialEq)]
+enum Moved {
+    Any,
+    Higher,
+    Lower,
+}
+
+impl Moved {
+    fn name(self) -> &'static str {
+        match self {
+            Moved::Any => tr("All differences"),
+            Moved::Higher => tr("Higher in the other save"),
+            Moved::Lower => tr("Lower in the other save"),
+        }
+    }
+
+    fn keeps(self, mine: &Option<Value>, theirs: &Option<Value>) -> bool {
+        self == Moved::Any || delta(mine, theirs).is_some_and(|d| d.starts_with('-') == (self == Moved::Lower))
+    }
+}
+
+/// The longest run of changed bytes shown as numbers; anything longer is a block of data.
+const NUMBER_RUN: usize = 64;
+
+/// Changed bytes of unknown data, as numbers where they look like it.
+fn diff_bytes(a: &[u8], b: &[u8], be: bool) -> (Vec<Diff>, HashMap<String, NumType>) {
+    let (mut out, mut kinds) = (vec![], HashMap::new());
+    let number = |ty, d: &[u8], at| hex_view::read_value(ty, d, at, be).and_then(|t| serde_json::from_str::<Value>(&t).ok()).filter(Value::is_number);
+    for (s, e) in byte_ranges(a, b) {
+        if out.len() >= 5000 {
+            break;
+        }
+        let mut at = s;
+        while e - s <= NUMBER_RUN && at < e {
+            let end = e.min((at & !3) + 4);
+            // Only the bytes that differ say where the number is.
+            let (Some(first), Some(last)) = ((at..end).find(|&i| a[i] != b[i]), (at..end).rfind(|&i| a[i] != b[i])) else {
+                at = end;
+                continue;
+            };
+            let found = hex_view::changed_number(a, b, first, last + 1, be);
+            match found.and_then(|(o, ty)| Some((o, ty, number(ty, a, o)?, number(ty, b, o)?))) {
+                Some((o, ty, x, y)) => {
+                    let p = format!("0x{o:X}");
+                    kinds.insert(p.clone(), ty);
+                    out.push((p, Some(x), Some(y)));
+                }
+                None => out.push((format!("0x{first:X}"), Some(hex16(&a[first..=last])), Some(hex16(&b[first..=last])))),
+            }
+            at = end;
+        }
+        if e - s > NUMBER_RUN {
+            out.push((format!("0x{s:X}"), Some(hex16(&a[s..e])), Some(hex16(&b[s..e]))));
+        }
+    }
+    if a.len() != b.len() {
+        out.push(("(file size)".into(), Some(Value::from(a.len())), Some(Value::from(b.len()))));
+    }
+    (out, kinds)
 }
 
 /// How a changed number moved, as `+120` or `-3.5`; `None` when either side isn't a number.
@@ -49,17 +125,7 @@ fn hex16(x: &[u8]) -> Value {
 /// The differences between two decoded saves, by value pointer or (for unknown formats) byte range.
 pub(super) fn diff_contents(a: &Content, b: &Content) -> Option<Vec<Diff>> {
     Some(match (a, b) {
-        (Content::Binary(a), Content::Binary(b)) => {
-            let mut out: Vec<Diff> = byte_ranges(a, b)
-                .into_iter()
-                .take(5000)
-                .map(|(s, e)| (format!("0x{s:X}"), Some(hex16(&a[s..e])), b.get(s..e.min(b.len())).map(hex16)))
-                .collect();
-            if a.len() != b.len() {
-                out.push(("(file size)".into(), Some(Value::from(a.len())), Some(Value::from(b.len()))));
-            }
-            out
-        }
+        (Content::Binary(a), Content::Binary(b)) => diff_bytes(a, b, false).0,
         (c, t) => {
             let (mine, other_root) = (root(c)?, root(t)?);
             let (mut x, mut y) = (Vec::new(), Vec::new());
@@ -97,11 +163,18 @@ impl App {
         let mut opts = formats::Options::for_path(&other);
         opts.password = d.opts.password.clone();
         let theirs = formats::decode_with(&raw, &opts);
-        let Some(diffs) = diff_contents(&d.content, &theirs.content) else {
+        let (found, kinds) = match (&d.content, &theirs.content) {
+            (Content::Binary(a), Content::Binary(b)) => {
+                let (d, k) = diff_bytes(a, b, self.hex.big_endian);
+                (Some(d), k)
+            }
+            (a, b) => (diff_contents(a, b), HashMap::new()),
+        };
+        let Some(diffs) = found else {
             return self.fail(tr("Those two files aren't the same kind of save, so they can't be compared."));
         };
         let n = diffs.len();
-        self.compare = Some(Compare { other, diffs, filter: String::new() });
+        self.compare = Some(Compare { other, diffs, filter: String::new(), moved: Moved::Any, kinds: kinds.into(), big_endian: self.hex.big_endian });
         self.info(if n == 1 { tr("1 difference found.").to_string() } else { trf("{0} differences found.", &[&n]) });
     }
 
@@ -128,24 +201,34 @@ impl App {
 
     pub(super) fn compare_window(&mut self, ctx: &egui::Context, now: f64) {
         let Some(cmp) = &self.compare else { return };
-        let binary = matches!(self.doc.as_ref().map(|d| &d.content), Some(Content::Binary(_)));
+        let bytes = match self.doc.as_ref().map(|d| &d.content) {
+            Some(Content::Binary(b)) => Some(b),
+            _ => None,
+        };
+        let binary = bytes.is_some();
+        let kinds = cmp.kinds.clone();
+        let big_endian = cmp.big_endian;
+        let place = |p: &str| p.strip_prefix("0x").and_then(|h| usize::from_str_radix(h, 16).ok());
         let show = |v: &Option<Value>| v.as_ref().map(widgets::display_shown).unwrap_or_else(|| tr("(missing)").into());
         // This save's *current* value, so rows update after edits.
         let mine_of = |p: &str, original: &Option<Value>| -> Option<Value> {
-            if binary {
-                original.clone()
+            if let Some(b) = bytes {
+                let now = kinds.get(p).and_then(|&ty| hex_view::read_value(ty, b, place(p)?, big_endian));
+                now.and_then(|t| serde_json::from_str(&t).ok()).or_else(|| original.clone())
             } else {
                 self.doc.as_ref().and_then(|d| root(&d.content)).and_then(|r| r.pointer(p)).cloned()
             }
         };
         let filter = cmp.filter.clone();
         // With no filter typed every row is listed and only the visible ones are worked out.
-        let rows: Vec<usize> = if filter.trim().is_empty() {
+        let moved = cmp.moved;
+        let rows: Vec<usize> = if filter.trim().is_empty() && moved == Moved::Any {
             (0..cmp.diffs.len()).collect()
         } else {
             cmp.diffs
                 .iter()
                 .enumerate()
+                .filter(|(_, (_, original, theirs))| moved.keeps(original, theirs))
                 .filter(|(_, (p, original, theirs))| matches(&filter, &self.compare_name(p), &show(&mine_of(p, original)), &show(theirs)))
                 .map(|(i, _)| i)
                 .collect()
@@ -157,13 +240,23 @@ impl App {
         let mut take: Option<(String, Value)> = None;
         let mut new_filter = filter.clone();
         let mut copy = false;
+        let mut new_moved = moved;
+        let mut take_bytes: Option<(usize, NumType, Value)> = None;
         egui::Window::new(trf("Compare with {0}", &[&other_name]))
             .open(&mut open)
             .default_size([fit(ctx, 620.0), 460.0])
             .max_width(fit(ctx, 1400.0))
             .show(ctx, |ui| {
                 ui.weak(tr("Values that differ between this save and the other one. \u{201C}Use theirs\u{201D} copies the other save's value into this one."));
-                ui.horizontal(|ui| {
+                if binary {
+                    ui.weak(tr("The editor doesn't know this format, so the names are places in the file and the numbers are its best guess. Click a place to see it in the grid and name it."));
+                }
+                ui.horizontal_wrapped(|ui| {
+                    egui::ComboBox::from_id_salt("compare_moved").selected_text(new_moved.name()).width(170.0).show_named(ui, tr("Show"), |ui| {
+                        for m in [Moved::Any, Moved::Higher, Moved::Lower] {
+                            ui.selectable_value(&mut new_moved, m, m.name());
+                        }
+                    });
                     ui.add(TextEdit::singleline(&mut new_filter).hint_text(tr("Filter by name or value")).desired_width(220.0));
                     ui.label(if rows.len() == total {
                         trf("{0} differences", &[&total])
@@ -205,6 +298,11 @@ impl App {
                             if let Some(d) = delta(mine, theirs) {
                                 ui.label(RichText::new(d).weak());
                             }
+                            if let (Some(&ty), Some(at), Some(t)) = (kinds.get(p), place(p), theirs) {
+                                if crate::widgets::small_button(ui, tr("Use theirs")).clicked() {
+                                    take_bytes = Some((at, ty, t.clone()));
+                                }
+                            }
                             let editable = self.model.by_ptr.get(p.as_str()).is_some_and(|&i| self.model.rows[i].editable);
                             let scalar = theirs.as_ref().is_some_and(|t| t.is_number() || t.is_string() || t.is_boolean());
                             if let (true, false, true, Some(t), Some(_)) = (editable, binary, scalar, theirs, mine) {
@@ -227,8 +325,11 @@ impl App {
             ctx.copy_text(text.join("\n"));
             self.info(tr("Copied the differences."));
         }
+        // Where the row clicked is, and how it was read.
+        let picked = jump.as_deref().and_then(|p| Some((place(p)?, kinds.get(p).copied())));
         if let Some(c) = &mut self.compare {
             c.filter = new_filter;
+            c.moved = new_moved;
         }
         if !open {
             self.compare = None;
@@ -236,11 +337,20 @@ impl App {
         if let Some((p, v)) = take {
             self.apply_edit(p, v, now);
         }
+        if let Some((at, ty, v)) = take_bytes {
+            match hex_view::encode_value(ty, &v.to_string(), big_endian) {
+                Ok(b) => self.apply_bytes(at, b),
+                Err(e) => self.fail(e),
+            }
+        }
         if let Some(p) = jump {
             if let Some(&i) = self.model.by_ptr.get(p.as_str()) {
                 self.jump_to_row(i);
-            } else if let Some(off) = p.strip_prefix("0x").and_then(|h| usize::from_str_radix(h, 16).ok()) {
+            } else if let Some((off, ty)) = picked {
                 self.hex.jump(off);
+                if let Some(ty) = ty {
+                    self.hex.edit_type = ty;
+                }
             }
         }
     }
@@ -285,13 +395,26 @@ mod tests {
     }
 
     #[test]
+    fn numbers_in_unknown_formats() {
+        let words = |v: [i32; 5]| v.iter().flat_map(|n| n.to_le_bytes()).collect::<Vec<u8>>();
+        let (d, kinds) = diff_bytes(&words([500, 7, 3, 0, 40]), &words([1200, 8, 3, 0, 12]), false);
+        let row = |i: usize| (d[i].0.as_str(), d[i].1.clone().unwrap(), d[i].2.clone().unwrap());
+        assert_eq!([row(0), row(1), row(2)], [("0x0", json!(500), json!(1200)), ("0x4", json!(7), json!(8)), ("0x10", json!(40), json!(12))]);
+        assert_eq!(kinds.len(), 3);
+        assert!(Moved::Higher.keeps(&d[0].1, &d[0].2) && !Moved::Lower.keeps(&d[0].1, &d[0].2) && Moved::Lower.keeps(&d[2].1, &d[2].2));
+        // A block of changed data is one row of bytes.
+        let (d, kinds) = diff_bytes(&[1; 200], &[2; 200], false);
+        assert_eq!((d.len(), kinds.len()), (1, 0));
+    }
+
+    #[test]
     fn unknown_formats_list_byte_ranges_and_size() {
         let a = Content::Binary(vec![0u8; 40]);
         let mut y = vec![0u8; 40];
         y[3] = 7;
         y[30] = 1;
         let d = diff_contents(&a, &Content::Binary(y)).unwrap();
-        assert_eq!(d.iter().map(|x| x.0.as_str()).collect::<Vec<_>>(), ["0x3", "0x1E"]);
+        assert_eq!(d.iter().map(|x| x.0.as_str()).collect::<Vec<_>>(), ["0x3", "0x1C"]);
         let d = diff_contents(&a, &Content::Binary(vec![0u8; 41])).unwrap();
         assert_eq!(d.last().unwrap().0, "(file size)");
         assert!(diff_contents(&a, &j(json!({}))).is_none());

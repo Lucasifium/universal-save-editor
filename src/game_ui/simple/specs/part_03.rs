@@ -587,6 +587,120 @@ pub(super) const LONGDRIVE_PROP: Spec = Spec {
     tables: &[],
 };
 
+// ------------------------------------------------------------------ Xenoblade Chronicles 2
+
+/// An item list of Xenoblade Chronicles 2.
+const fn xc2_items(title: &'static str, path: &'static str, max: Option<Max>) -> List {
+    List { title, path, shape: Shape::Map, names: &[], max }
+}
+
+pub(super) const XC2: Spec = Spec {
+    name: "Xenoblade Chronicles 2",
+    tab: "Party",
+    accent: (70, 190, 130),
+    kind: Some(crate::fmt::xc2::KIND),
+    markers: &["/Party/Gold"],
+    subtitle: "A Switch save from an emulator or a dump (bf2savefile.sav).",
+    tiles: &[("Gold", "/Party/Gold"), ("Ether crystals", "/Party/Ether crystals"), ("Play time", "/Party/Play time")],
+    sections: &[],
+    lists: &[
+        xc2_items(
+            "Collectibles",
+            "/Collectibles",
+            Some(Max {
+                ids: &crate::fmt::xc2_tables::REFINING,
+                cap: crate::fmt::xc2::STACK,
+                caps: &[],
+                estimate: false,
+                label: "",
+                about: "Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.",
+            }),
+        ),
+        xc2_items("Core crystals", "/Core crystals", None),
+        xc2_items("Core chips", "/Core chips", None),
+        xc2_items("Accessories", "/Accessories", None),
+        xc2_items("Aux cores", "/Aux cores", None),
+        xc2_items("Unrefined aux cores", "/Unrefined aux cores", None),
+        xc2_items("Pouch items", "/Pouch items", None),
+        xc2_items("Boosters", "/Boosters", None),
+        xc2_items("Treasure", "/Treasure", None),
+        xc2_items("Salvage cylinders", "/Salvage cylinders", None),
+    ],
+    tables: &[Table {
+        title: "Drivers",
+        path: "/Drivers",
+        name: &[],
+        cols: &[
+            ("Level", "/Level"),
+            ("Bonus experience", "/Bonus experience"),
+            ("SP", "/SP"),
+            ("Bravery", "/Bravery"),
+            ("Truth", "/Truth"),
+            ("Compassion", "/Compassion"),
+            ("Justice", "/Justice"),
+        ],
+        only: &[],
+        names: &[],
+    }],
+};
+
+// ------------------------------------------------------------------ Dragon Quest XI S
+
+pub(super) const DQ11: Spec = Spec {
+    name: "Dragon Quest XI S",
+    tab: "Party",
+    accent: (90, 150, 235),
+    kind: Some(crate::fmt::dq11::KIND),
+    markers: &["/Characters"],
+    subtitle: "A PC save (data000.sav and the other slots).",
+    tiles: &[
+        ("Gold", "/Party/Gold"),
+        ("Mini medals", "/Party/Mini medals"),
+        ("Perfectionist pearls", "/Party/Perfectionist pearls"),
+        ("Casino tokens", "/Party/Casino tokens"),
+    ],
+    sections: &[],
+    lists: &[
+        List {
+            title: "Items",
+            path: "/Items",
+            shape: Shape::Map,
+            names: &[],
+            max: Some(Max {
+                ids: &crate::fmt::dq11_items::MATERIALS,
+                cap: crate::fmt::dq11::STACK,
+                caps: &[],
+                estimate: false,
+                label: "",
+                about: "Sets everything used in forging to 99, the most the bag holds. Key items are left alone.",
+            }),
+        },
+        List { title: "Equipment", path: "/Equipment", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[Table {
+        title: "Characters",
+        path: "/Characters",
+        name: &[],
+        cols: &[
+            ("Level", "/Level"),
+            ("Experience", "/Experience"),
+            ("HP", "/HP"),
+            ("Max HP", "/Max HP"),
+            ("MP", "/MP"),
+            ("Max MP", "/Max MP"),
+            ("Attack", "/Attack"),
+            ("Defence", "/Defence"),
+            ("Agility", "/Agility"),
+            ("Deftness", "/Deftness"),
+            ("Charm", "/Charm"),
+            ("Magical might", "/Magical might"),
+            ("Magical mending", "/Magical mending"),
+        ],
+        only: &[],
+        names: &[],
+    }],
+};
+
 // ------------------------------------------------------------------ Xenoblade Chronicles 3
 
 pub(super) const XC3: Spec = Spec {
@@ -1981,117 +2095,3 @@ pub(super) const BLASPHEMOUS: Spec = Spec {
     tables: &[],
 };
 
-// ------------------------------------------------------------------ Noita
-pub(super) const NOITA: Spec = Spec {
-    name: "Noita",
-    tab: "Player",
-    accent: (180, 60, 200),
-    kind: Some("XML"),
-    markers: &["/Entity/WalletComponent/@money", "/Entity/DamageModelComponent/@hp"],
-    subtitle: "player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.",
-    tiles: &[("Gold", "/Entity/WalletComponent/@money"), ("Health (stored)", "/Entity/DamageModelComponent/@hp"), ("Max health (stored)", "/Entity/DamageModelComponent/@max_hp")],
-    sections: &[
-        Section {
-            title: "Wallet",
-            rows: &[
-                ("Gold", "/Entity/WalletComponent/@money"),
-                ("Gold spent", "/Entity/WalletComponent/@money_spent"),
-                ("Gold shown by the HUD", "/Entity/InventoryGuiComponent/@wallet_money_target"),
-            ],
-        },
-        Section {
-            title: "Health (shown value = stored x 25)",
-            rows: &[
-                ("Health", "/Entity/DamageModelComponent/@hp"),
-                ("Max health", "/Entity/DamageModelComponent/@max_hp"),
-                ("Max health cap", "/Entity/DamageModelComponent/@max_hp_cap"),
-            ],
-        },
-    ],
-    lists: &[],
-    tables: &[
-        Table {
-            title: "Wands",
-            path: "/Entity/Entity/2/Entity",
-            name: &["/AbilityComponent/@ui_name"],
-            cols: &[
-                ("Mana max", "/AbilityComponent/@mana_max"),
-                ("Mana", "/AbilityComponent/@mana"),
-                ("Mana charge speed", "/AbilityComponent/@mana_charge_speed"),
-                ("Capacity (spell slots)", "/AbilityComponent/gun_config/@deck_capacity"),
-                ("Spells per cast", "/AbilityComponent/gun_config/@actions_per_round"),
-                ("Recharge time (frames)", "/AbilityComponent/gun_config/@reload_time"),
-                ("Cast delay (frames)", "/AbilityComponent/gunaction_config/@fire_rate_wait"),
-                ("Spread (degrees)", "/AbilityComponent/gunaction_config/@spread_degrees"),
-                ("Shuffle", "/AbilityComponent/gun_config/@shuffle_deck_when_empty"),
-            ],
-            // Flasks, powder pouches and runestones share the quick slots; they have no spell slots.
-            only: &["!$*"],
-            names: &[],
-        },
-        Table {
-            title: "Slot 1 spells",
-            path: "/Entity/Entity/2/Entity/0/Entity",
-            name: &["/ItemActionComponent/@action_id"],
-            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
-            only: &[],
-            names: &[],
-        },
-        Table {
-            title: "Slot 2 spells",
-            path: "/Entity/Entity/2/Entity/1/Entity",
-            name: &["/ItemActionComponent/@action_id"],
-            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
-            only: &[],
-            names: &[],
-        },
-        Table {
-            title: "Slot 3 spells",
-            path: "/Entity/Entity/2/Entity/2/Entity",
-            name: &["/ItemActionComponent/@action_id"],
-            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
-            only: &[],
-            names: &[],
-        },
-        Table {
-            title: "Slot 4 spells",
-            path: "/Entity/Entity/2/Entity/3/Entity",
-            name: &["/ItemActionComponent/@action_id"],
-            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
-            only: &[],
-            names: &[],
-        },
-        Table {
-            title: "Slot 5 spells",
-            path: "/Entity/Entity/2/Entity/4/Entity",
-            name: &["/ItemActionComponent/@action_id"],
-            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
-            only: &[],
-            names: &[],
-        },
-        Table {
-            title: "Slot 6 spells",
-            path: "/Entity/Entity/2/Entity/5/Entity",
-            name: &["/ItemActionComponent/@action_id"],
-            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
-            only: &[],
-            names: &[],
-        },
-        Table {
-            title: "Slot 7 spells",
-            path: "/Entity/Entity/2/Entity/6/Entity",
-            name: &["/ItemActionComponent/@action_id"],
-            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
-            only: &[],
-            names: &[],
-        },
-        Table {
-            title: "Slot 8 spells",
-            path: "/Entity/Entity/2/Entity/7/Entity",
-            name: &["/ItemActionComponent/@action_id"],
-            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
-            only: &[],
-            names: &[],
-        },
-    ],
-};

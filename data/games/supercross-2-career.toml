@@ -1,0 +1,10 @@
+name = "Monster Energy Supercross - The Official Videogame 2"
+tab = "Career"
+accent = [90, 190, 70]
+kind = "Unreal Engine save (CareerSaveGame)"
+markers = ["/CareerManager/Reputation", "/CareerManager/Experience"]
+subtitle = ""
+tiles = [
+    ["Reputation", "/CareerManager/Reputation"],
+    ["Experience", "/CareerManager/Experience"],
+]

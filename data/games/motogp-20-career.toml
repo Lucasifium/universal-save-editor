@@ -1,0 +1,26 @@
+name = "MotoGP 20"
+tab = "Career"
+accent = [200, 40, 60]
+kind = "Unreal Engine save (SaveCareer_BP_C)"
+markers = ["/MCareer/EconomicDepartment/CurrentCredits", "/MCareer/PlayerTeam/ResearchDepartment"]
+subtitle = ""
+tiles = [
+    ["Credits", "/MCareer/EconomicDepartment/CurrentCredits"],
+    ["Reputation", "/MCareer/PlayerTeam/Riders/0/Statistics/Reputation"],
+]
+
+[[sections]]
+title = "Development points"
+rows = [
+    ["Chassis", "/MCareer/PlayerTeam/ResearchDepartment/DevelopmentPoints/Chassis"],
+    ["Engine", "/MCareer/PlayerTeam/ResearchDepartment/DevelopmentPoints/Engine"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Races", "/MCareer/PlayerTeam/Riders/0/Statistics/Races"],
+    ["Victories", "/MCareer/PlayerTeam/Riders/0/Statistics/Victories"],
+    ["Podiums", "/MCareer/PlayerTeam/Riders/0/Statistics/Podiums"],
+    ["Pole positions", "/MCareer/PlayerTeam/Riders/0/Statistics/Poles"],
+]

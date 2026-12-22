@@ -1,6 +1,6 @@
 # Universal Save Editor
 
-A free save editor and save manager for 760+ PC games, with no ads or tracking. Download it and it works offline, or use the browser version. It is written in Rust, and nothing you open is uploaded.
+A free save editor and save manager for 770+ PC games, with no ads or tracking. Download it and it works offline, or use the browser version. It is written in Rust, and nothing you open is uploaded.
 
 [![Latest release](https://img.shields.io/github/v/release/Lucasifium/universal-save-editor)](../../releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Lucasifium/universal-save-editor/total)](../../releases)
@@ -31,6 +31,7 @@ The builds are not code-signed yet, so Windows SmartScreen may warn about a new 
 - Lists every change in words before it writes, so you can untick anything you don't want.
 - Checks that the new file reads back exactly before it touches your save, and tells you if the game changed the file in the meantime.
 - Compares a save with another one, which helps when you are looking for a value.
+- Searches saves it doesn't know for a number of any type, and narrows the results with a second save.
 - Opens several saves in tabs, and copies values from one to another.
 - Runs from the command line for scripts and batch edits.
 - Comes in 13 languages: English, German, Spanish, French, Italian, Polish, Turkish, Russian, Brazilian Portuguese, Japanese, Korean and Chinese (simplified and traditional).

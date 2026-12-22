@@ -60,7 +60,12 @@
 - Mr. Prepper: new screen for the count of every item you carry or store, money included.
 - Yoku's Island Express: new screen for fruit and the collected totals.
 - Volcanoids: new screen for the difficulty settings, health and inventory.
+
+- Yakuza: Like a Dragon: change or add 269 items by name, see the party by name, and fill up your crafting materials with one button.
+- Dragon Quest XI S: new screen for gold, mini medals, casino tokens, party stats and every item and piece of equipment by name. You can add ones you don't have yet, and Max crafting materials fills up everything used in forging.
 - NieR:Automata: add any recovery item, material or weapon, and add plug-in chips or change their level and storage cost.
+- NieR Replicant: add or upgrade any weapon, and change your seeds, crops, bait and fish.
+- Xenoblade Chronicles 2: new screen for gold, bonus experience, SP, ideas, weapon points, collectibles, accessories and most other items, with a Max crafting materials button.
 - Xenoblade Chronicles 3: items and characters show by name. Add collectibles and accessories, set Nopon Coins, gem levels and class ranks, and unlock classes for the whole party.
 - Kingdom Hearts III: add Keyblades, staves, shields, armor, accessories and cooking ingredients, teach Sora abilities, and change the difficulty.
 - Party Hard: new screen for level scores and times and the unlocked characters.
@@ -141,6 +146,9 @@
 - Balatro: change the rank, suit, enhancement, edition and seal of any card in your deck, and the edition of your jokers. Runs played with Steamodded and big-number mods open too.
 - Slay the Spire: pick cards, relics and potions by name, upgrade the whole deck at once, and set energy, cards drawn and orb slots.
 - The Binding of Isaac: Rebirth: achievements, collectibles and challenges are listed by name, and completion marks can be set for each character. Several counters were showing the wrong number, and the first Rebirth's saves did not open. Both are fixed.
+- Dead Cells: a new screen for runes, Boss Stem Cells, blueprints by name, the Legendary Forge and Boss Rush. It opens saves from 2018 up to the current version.
+- Brotato: a new screen to unlock characters, items, weapons and Danger levels, and to change the run in progress.
+- Vampire Survivors: characters, stages, weapons, Arcanas and relics can be unlocked by name, and golden eggs set for each character.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.
 - Skyrim: raise the perks of all 18 skill trees, without perk points.
 - XCOM 2: move a soldier's weapon or armour to another tier.
@@ -157,9 +165,19 @@
 - Fallout 3 and New Vegas: add ammo, food, chems and crafting parts the character doesn't carry.
 - Morrowind: items and spells are listed by name and new ones can be added. Faction rank and reputation can be edited.
 - Oblivion: add base-game items and learn spells. Names in saves from a Russian Windows show in the right letters.
+- More saves of games without a screen open with their values readable: compressed data behind a game's own header, JSON hidden by a simple XOR key, Valve settings files and loosely written JSON. CRC-32, MD5 and SHA checksums are found and updated by themselves.
+- Value search can look for any type of number at once, and a second save can narrow the results. Names you give to values show up in the game's other saves too.
+- Compare with another save shows numbers for saves in the hex view, and can list only what is higher or lower.
+- The Values search box takes `=250`, `>100`, `<5` and `10..20`, and text saves have a find box.
+- A picture, archive or program opened by mistake is named as one.
 - Big saves open in about half the time and use far less memory, so more late-game X4: Foundations saves open in full. The browser version says when a file is too big for it.
 - RPG Maker: MZ, VX, VX Ace, 2000 and 2003 games get a full screen like MV and XP. Equipment, skills, items, variables and switches show by name when the game's folder is found, and skills, gear and party members can be added or removed.
 - Ren'Py: the shared `persistent` file has its own screen, with a button that unlocks the gallery and endings. Lists such as inventories show on the main screen, and saves from Ren'Py 7 open there too.
+- More engines open as named values: Godot 3 saves, resource files and compressed files, GameMaker's saved maps and lists, and KiriKiri and WOLF RPG Editor saves.
+- Unreal Engine: inventories and other lists that only showed as bytes now open by name. Text the player typed, item names and choices can be edited in games without a screen of their own.
+- Twine, TyranoScript and Naninovel games: a Story screen for the game's variables, with money and the like up front and a filter. In TyranoScript and Naninovel, the file all saves share has a button that unlocks the gallery and endings.
+- Adventure Creator games open with each variable on its own line, and more Unity saves made with Odin open.
+- Text saves written in Japanese, Chinese, Korean, Russian and Western European code pages open as named values.
 - JSON saves keep the layout the game gave them. Only the values you change are rewritten.
 - A save marked read-only is left as it is, with a message saying how to turn that off.
 - If the game writes the save while the editor is still preparing its own copy, the game's file is kept.
@@ -171,6 +189,15 @@
 - Super Mario Sunshine location names no longer show stray formatting codes.
 - More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
 - Final Fantasy XII The Zodiac Age: new game screen. Edit gil, levels, stats, jobs, licenses, gambits and gear, and set how many of every item and piece of loot you own.
+- Noita: every spell in your wands and bag shows by name. Swap it for another, make it always cast or give it unlimited uses, and change what your flasks and pouches hold.
+- Rogue Legacy 2: new screen for gold, ore, aether, the Living Safe, the heir's class, weapon, talent, spell and traits, New Game Plus and the house rules.
+- RIDE 3: new screen for credits, experience and events won.
+- RIDE 4: new screen for credits and experience.
+- MotoGP 20: new screen for credits, reputation, development points and historic mode money.
+- Monster Energy Supercross - The Official Videogame 2: new screen for credits, prestige, reputation and experience.
+- Bus Simulator 18: new screen for money, experience, totals and employees.
+- A Hat in Time: new screen for Pons, badge points and badge slots.
+- Subsistence: new screen for the day, the time and the needs of your character.
 
 ## 0.9.15
 

@@ -1,0 +1,10 @@
+name = "Monster Energy Supercross - The Official Videogame 2"
+tab = "Rider"
+accent = [90, 190, 70]
+kind = "Unreal Engine save (PlayerProfileSaveGame)"
+markers = ["/PlayerProfile/Credits", "/PlayerProfile/Prestige"]
+subtitle = 'PlayerProfile.sav from AppData\Local\supercross2\Saved\SaveGames. Credits, prestige, and career reputation and experience. Close the game first.'
+tiles = [
+    ["Credits", "/PlayerProfile/Credits"],
+    ["Prestige", "/PlayerProfile/Prestige"],
+]

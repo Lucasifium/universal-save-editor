@@ -1,0 +1,15 @@
+name = "MotoGP 20"
+tab = "Rider"
+accent = [200, 40, 60]
+kind = "Unreal Engine save (SavePlayerProfile_BP_C)"
+markers = ["/PlayerProfile/PlayerProgress/HistoricalChallengesData/Money"]
+subtitle = 'CAREER.sav from AppData\Local\motogp20\Saved\SaveGames. Credits, reputation, development points and historic mode money. Close the game first.'
+tiles = [
+    ["Historic mode money", "/PlayerProfile/PlayerProgress/HistoricalChallengesData/Money"],
+]
+
+[[sections]]
+title = "Historic mode"
+rows = [
+    ["Races won", "/PlayerProfile/PlayerProgress/GameStatistics/Historical_WonRacesCount"],
+]
