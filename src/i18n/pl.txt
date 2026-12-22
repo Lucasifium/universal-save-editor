@@ -40909,6 +40909,51 @@ Magic and abilities
 Learn all magic
 = Naucz całej magii
 
+A save slot of KHBbSFM_WW.png (PC).
+= Slot z pliku KHBbSFM_WW.png (PC).
+
+Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.
+= Wybierz poziom komendy, której nie masz, aby dodać ją do listy komend; stamtąd trafi do talii. Komendy ze zdolnością nie da się tu podnieść, bo zdolności uczy dopiero osiągnięcie najwyższego poziomu w grze. Jeśli masz kilka takich samych, widać najlepszą.
+
+KHBbSFM_WW.png (every slot in one file)
+= KHBbSFM_WW.png (wszystkie sloty w jednym pliku)
+
+Played as
+= Grana postać
+
+Arena level
+= Poziom areny
+
+Arena medals
+= Medale areny
+
+Attack commands
+= Komendy ataku
+
+Magic commands
+= Komendy magii
+
+Movement commands
+= Komendy ruchu
+
+Defense and reprisal commands
+= Komendy obrony i kontrataku
+
+Shotlocks
+= Shotlocki
+
+Drive gauge bars
+= Paski wskaźnika Drive
+
+Summon level
+= Poziom przywołań
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PC): jeden slot pliku. Najpierw zamknij grę; inny slot wybierz z listy archiwum.
+
+Close the game first. Strength, magic and defense follow the level.
+= Najpierw zamknij grę. Siła, magia i obrona zależą od poziomu.
+
 A PC save (savedata.dat in one of the data folders).
 = Zapis z PC (savedata.dat w jednym z folderów data).
 
@@ -42915,8 +42960,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = Binarny zapis (ironman): wartości są zmieniane w miejscu, a plik pozostaje binarny. Gra prawdopodobnie zauważy zmianę i przestanie przyznawać osiągnięcia w tej kampanii.
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= Sumy kontrolne bloków są poprawiane automatycznie. Zmiana poziomu Pokémona ustawia też jego doświadczenie i statystyki. Działa z zapisami wyciągniętymi z konsoli (Checkpoint, JKSM) lub z emulatorów rodziny Citra; zapisy Sun/Moon i Ultra Sun/Moon wgrane z powrotem na prawdziwego 3DS-a mogą też wymagać odtworzenia bloku podpisu, co jest potrzebne tylko na konsoli.
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = Postacie powyżej limitu poziomu gry lub z niemożliwym PD mogą się nie wczytać albo zostać odrzucone w kooperacji online.
@@ -43011,8 +43054,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = Ekwipunek dało się odczytać na więcej niż jeden sposób, więc liczby są pokazane, ale nie można ich zmienić.
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= Pieczęć zapisu jest odtwarzana automatycznie. Zmiana poziomu Pokémona ustawia też jego doświadczenie i statystyki. Użyj pliku `main` z konsoli (JKSV, Checkpoint) lub z emulatora. W torbie Scarlet / Violet widać tylko przedmioty, które już masz.
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = Ziarno świata ma znaczenie tylko dla terenu, którego gra jeszcze nie stworzyła. Jego zmiana nie przebuduje zbadanych obszarów, więc nowe mogą do nich nie pasować.
@@ -43448,3 +43489,72 @@ Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
 = Ekran gry: poziom, doświadczenie, punkty umiejętności, pieniądze, poziomy umiejętności i amunicja każdego zapisu postaci. Każda broń, tarcza, mod granatu i mod klasy jest na liście wraz z poziomem przedmiotu
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= Sumy kontrolne i podpis są tworzone na nowo automatycznie. Zmiana poziomu Pokémona zmienia też jego doświadczenie i statystyki. Użyj pliku wyeksportowanego z konsoli (Checkpoint, JKSM, JKSV) lub z emulatora.
+
+Not seen
+= Niewidziany
+
+Effort levels
+= Poziomy wysiłku
+
+Dynamax Level
+= Poziom Dynamax
+
+Gigantamax
+= Gigantamax
+
+Tera Type
+= Typ Tera
+
+Alpha
+= Alfa
+
+Hyper Training
+= Hipertrening
+
+Satchel
+= Torba
+
+Picnic ingredients
+= Składniki piknikowe
+
+All badges
+= Wszystkie odznaki
+
+Gives you every gym badge you don't have yet.
+= Daje wszystkie odznaki z sal, których jeszcze nie masz.
+
+Heal the party
+= Ulecz drużynę
+
+Restores the HP of every Pokémon in the party.
+= Przywraca HP wszystkim Pokémonom w drużynie.
+
+Raises every IV of the Pokémon in the party to its limit.
+= Podnosi wszystkie IV Pokémonów w drużynie do maksimum.
+
+Pokédex: see all
+= Pokédex: zobacz wszystkie
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= Oznacza jako widziane wszystkie Pokémony z Pokédexu, których nie udało ci się spotkać.
+
+Pokédex: catch all
+= Pokédex: złap wszystkie
+
+Marks every Pokémon in the Pokédex as caught.
+= Oznacza wszystkie Pokémony z Pokédexu jako złapane.
+
+{0} of {2} seen, {1} caught
+= Widziane: {0} z {2}, złapane: {1}
+
+You have caught them all.
+= Masz już wszystkie.
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= Aby dodać przedmiot, którego nie masz, wpisz jego nazwę w filtrze i ustaw liczbę sztuk.
+
+Pokédex
+= Pokédex
