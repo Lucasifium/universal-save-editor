@@ -747,6 +747,928 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# ARK: Survival Evolved
+
+Game screen: every survivor's stat levels and inventory, tamed creatures' wild and tamed levels and imprint, and the stacks in every storage box, with items added by name and a Max crafting materials button. The character file has stat levels, engram points and every engram
+= Oyun ekranı: her hayatta kalanın özellik seviyeleri ve envanteri, evcil yaratıkların yabani ve evcil seviyeleri ile bağlanması, her depodaki yığınlar; adıyla eşya ekleme ve üretim malzemelerini en üste çıkarma düğmesi. Karakter dosyasında özellik seviyeleri, engram puanı ve bütün engramlar var
+
+ARK: Survival Evolved
+= ARK: Survival Evolved
+
+Base game
+= Ana oyun
+
+Creatures
+= Yaratıklar
+
+Engram points
+= Engram puanı
+
+Engrams
+= Engramlar
+
+Every engram is learned.
+= Bütün engramlar öğrenildi.
+
+Imprint (%)
+= Bağlanma (%)
+
+Learn every engram
+= Bütün engramları öğren
+
+Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
+= Puanla alınan bütün engramları, tüm haritalar için öğrenir. Tek engramları yine boss'lardan gelir.
+
+Level {0}, {1} points
+= Seviye {0}, {1} puan
+
+Levels put into each stat. Your level stays the same. LocalPlayer.arkprofile keeps its own copy, used when you respawn.
+= Her özelliğe verilen seviyeler. Kendi seviyen aynı kalır. LocalPlayer.arkprofile kendi kopyasını tutar, yeniden doğunca o kullanılır.
+
+Levels put into each stat. Your level stays the same. The world file has its own copy for as long as you're alive there.
+= Her özelliğe verilen seviyeler. Kendi seviyen aynı kalır. Orada hayatta olduğun sürece dünya dosyasında ayrı bir kopya bulunur.
+
+New items go to {0}.
+= Yeni eşyalar şu kişiye gider: {0}.
+
+Nothing matches the filter.
+= Filtreye uyan bir şey yok.
+
+Raises every stack of wood, thatch, metal, hide and other plain materials to the game's stack size, in your inventory and in storage. Single pieces, Element and boss tributes are left alone.
+= Envanterindeki ve depolardaki her odun, saz, metal, post ve diğer sıradan malzeme yığınını oyunun yığın sınırına çıkarır. Tek parçalara, Element'e ve boss adaklarına dokunulmaz.
+
+Survivors
+= Hayatta kalanlar
+
+Tamed creatures
+= Evcil yaratıklar
+
+Tamed levels
+= Evcilleştirme sonrası seviyeler
+
+Tick the ones to learn. They cost no points.
+= Öğrenmek istediklerini işaretle. Puan harcanmaz.
+
+Wild levels
+= Yabani seviyeler
+
+box or item name
+= kutu veya eşya adı
+
+creature name
+= yaratık adı
+
+engram name
+= engram adı
+
+{0} learned
+= {0} öğrenildi
+
+# Core Keeper
+
+Bag and lantern
+= Çanta ve fener
+
+Character type
+= Karakter türü
+
+Click a slot to put an item in it or change it. The first ten are the hotbar. Leave the world before you edit, or the game writes over it.
+= Bir yuvaya eşya koymak veya değiştirmek için tıkla. İlk on yuva hızlı çubuktur. Düzenlemeden önce dünyadan çık, yoksa oyun değişikliklerin üzerine yazar.
+
+Core Keeper
+= Core Keeper
+
+Every skill is at level 100.
+= Tüm beceriler 100. seviyede.
+
+Every skill to level 100
+= Tüm becerileri 100. seviye yap
+
+Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save.
+= Her becerinin deneyimi. 100. seviyede durur. Henüz kullanmadığın bir beceri kayıtta yoktur.
+
+Game screen: click a slot to add, swap or remove any item by name, in the backpack and in all three equipment sets. Skill levels and talents, Ancient Coins, the character type, a Repair everything button and a Max crafting materials button
+= Oyun ekranı: sırt çantasında ve üç ekipman setinde adıyla eşya eklemek, değiştirmek veya kaldırmak için bir yuvaya tıkla. Beceri seviyeleri ve yetenekler, antik paralar, karakter türü, her şeyi onarma düğmesi ve üretim malzemelerini en üste çıkarma düğmesi
+
+New: {0}. Reinforced: up to {1}.
+= Yeni: {0}. Güçlendirilmiş: en çok {1}.
+
+Pet: {0}
+= Evcil hayvan: {0}
+
+Raises all skills to the top level. Each one then has 25 talent points.
+= Tüm becerileri en yüksek seviyeye çıkarır. Her birinin 25 yetenek puanı olur.
+
+Raises every stack of ore, bars, wood, gemstones and other plain materials you carry to 9,999, the most one slot holds. Boss drops and key items are left alone.
+= Taşıdığın cevher, külçe, odun, değerli taş ve diğer sıradan malzemelerin her yığınını bir yuvanın aldığı en yüksek sayı olan 9.999'a çıkarır. Boss ganimetleri ve anahtar eşyalar değişmez.
+
+Repair everything
+= Her şeyi onar
+
+Set {0}
+= Set {0}
+
+Sets the durability of everything you carry or wear back to full.
+= Taşıdığın veya giydiğin her şeyin dayanıklılığını tamamen doldurur.
+
+Souls collected
+= Toplanan ruhlar
+
+Standard
+= Standart
+
+Summoning
+= Çağırma
+
+Up to 5 points in each talent. With more points than the skill's level gives, the game takes them all back.
+= Her yetenekte en çok 5 puan. Becerinin seviyesinin verdiğinden fazla puan olursa oyun hepsini geri alır.
+
+Up to 9,999 in one slot.
+= Bir yuvada en çok 9.999.
+
+{0}: {1} of {2} points used
+= {0}: {2} puandan {1} kullanıldı
+
+# src/game_ui/starbound.rs
+
+Learn all in this list
+= Bu listedekilerin hepsini öğren
+
+Learn all techs
+= Tüm teknikleri öğren
+
+Tick a tech to learn it, then choose which one to use.
+= Öğrenmek için bir tekniği işaretleyin, sonra hangisinin kullanılacağını seçin.
+
+Unlocks every tech at the tech console. No tech cards are used.
+= Teknik konsolundaki tüm teknikleri açar. Teknik kartı harcanmaz.
+
+Armor and clothes
+= Zırhlar ve giysiler
+
+Weapons and tools
+= Silahlar ve aletler
+
+Materials and medicine
+= Malzemeler ve ilaçlar
+
+Blocks and platforms
+= Bloklar ve platformlar
+
+Furniture and objects
+= Mobilyalar ve nesneler
+
+Distortion Sphere
+= Bozulma Küresi
+
+Aqua Sphere
+= Su Küresi
+
+Spike Sphere
+= Dikenli Küre
+
+Sonic Sphere
+= Sonik Küre
+
+Sprint
+= Depar
+
+Blink Dash
+= Işınlanma Atılımı
+
+Pulse Jump
+= Darbe Sıçraması
+
+Multi Jump
+= Çoklu Sıçrama
+
+Rocket Jump
+= Roket Sıçraması
+
+# src/game_ui/kenshi.rs
+
+Game screen: cats, faction relations and research (quick.save), and each squad member's attributes, skills, health and bags (.platoon files)
+= Oyun ekranı: kediler, grup ilişkileri ve araştırmalar (quick.save) ile her takım üyesinin nitelikleri, becerileri, sağlığı ve çantaları (.platoon dosyaları)
+
+How each faction feels about yours, from −100 (at war) to 100 (allies).
+= Her grubun sizinkine bakışı, −100 (savaşta) ile 100 (müttefik) arası.
+
+Learn all research
+= Tüm araştırmaları öğren
+
+Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found.
+= Araştırma tezgâhının öğretebileceği her şeyi öğretir. Silah ve zırh planları yine satın alınır ya da bulunur.
+
+Make friends with everyone you've met
+= Tanıştığın herkesle dost ol
+
+Met
+= Tanışılanlar
+
+New items
+= Yeni eşyalar
+
+Not met yet
+= Henüz tanışılmayanlar
+
+Put in backpack
+= Sırt çantasına koy
+
+Raises the building materials, plates, ores, fabrics, components, crops and other crafting materials this squad carries to a full stack each. Many of them stack only in trader's, wooden and animal backpacks. Food, medicine, books and gear are left alone.
+= Bu takımın taşıdığı yapı malzemelerini, levhaları, cevherleri, kumaşları, parçaları, ürünleri ve diğer üretim malzemelerini tam yığına çıkarır. Birçoğu yalnızca tüccar, ahşap ve hayvan sırt çantalarında yığılır. Yiyecek, ilaç, kitap ve donanıma dokunulmaz.
+
+Relations
+= İlişkiler
+
+Save first, then add more.
+= Önce kaydedin, sonra daha fazlasını ekleyin.
+
+Sets the relation with every faction you have met to 100, bandits included.
+= Haydutlar dahil tanıştığınız her grupla ilişkiyi 100 yapar.
+
+Take out
+= Çıkar
+
+Tech level {0}
+= Teknoloji seviyesi {0}
+
+There is no room for it in the backpack.
+= Sırt çantasında bunun için yer yok.
+
+There is no room left for {0} in the backpack.
+= Sırt çantasında {0} için yer kalmadı.
+
+Tick what to learn. What a subject builds on is learned with it, and nothing is used up.
+= Öğrenilecekleri işaretleyin. Bir konunun dayandıkları onunla birlikte öğrenilir ve hiçbir şey harcanmaz.
+
+New gear comes in the best grade a smith can make. Put it on in the game.
+= Yeni donanım, bir demircinin yapabileceği en iyi kalitede gelir. Oyunda kuşanın.
+
+New items go into a backpack. This character isn't wearing one.
+= Yeni eşyalar sırt çantasına girer. Bu karakter çanta takmıyor.
+
+Core
+= Temel
+
+Electrics
+= Elektrik
+
+# src/game_ui/oni.rs
+
+Active (% of that time)
+= Etkin (bu sürenin %'si)
+
+Active and dormant time (cycles)
+= Etkin ve uyku süresi (döngü)
+
+Add a bad trait
+= Kötü özellik ekle
+
+Add a good trait
+= İyi özellik ekle
+
+Art
+= Sanat
+
+Basekeeping
+= Üs bakımı
+
+Battery charge
+= Pil şarjı
+
+Best geysers
+= En iyi gayzerler
+
+Best output
+= En iyi verim
+
+Born with {0}
+= Doğuştan: {0}
+
+Calories
+= Kalori
+
+Decorating
+= Dekorasyon
+
+Digging
+= Kazı
+
+Doctoring
+= Doktorluk
+
+Duplicants, geysers, the map of every asteroid and rocket interior, world settings and rocket names can be changed. The rest of the colony is kept as it is.
+= Duplicant'lar, gayzerler, her asteroidin ve roket iç mekânının haritası, dünya ayarları ve roket adları değiştirilebilir. Koloninin geri kalanı olduğu gibi kalır.
+
+Erupting (% of that time)
+= Püskürme (bu sürenin %'si)
+
+Every duplicant is healthy, fed and rested, with no stress or radiation.
+= Tüm duplicant'lar sağlıklı, tok ve dinlenmiş olur; stres ve radyasyon kalmaz.
+
+Every geyser, vent and volcano gives as much as its kind ever can, and stays active as long as it can.
+= Her gayzer, baca ve yanardağ türünün verebileceği en fazla miktarı verir ve olabildiğince uzun süre etkin kalır.
+
+Every skill raises the morale a duplicant needs. Experience goes up with them when there aren't enough skill points.
+= Her yetenek, bir duplicant'ın ihtiyaç duyduğu morali artırır. Yetenek puanı yetmezse deneyim de birlikte yükselir.
+
+Gear oil
+= Dişli yağı
+
+Geysers
+= Gayzerler
+
+Hauling
+= Taşıma
+
+Immunity
+= Bağışıklık
+
+Interests
+= İlgi alanları
+
+Learn every skill
+= Tüm yetenekleri öğren
+
+Look after everyone
+= Herkesle ilgilen
+
+One of this duplicant's traits rules it out.
+= Bu duplicant'ın özelliklerinden biri buna engel.
+
+Operating
+= Makine kullanımı
+
+Output (kg per cycle)
+= Verim (döngü başına kg)
+
+Overjoyed response
+= Sevinç tepkisi
+
+Radiation dose
+= Radyasyon dozu
+
+Raise every attribute to {0}
+= Tüm nitelikleri {0} yap
+
+Ranching
+= Hayvancılık
+
+Researching
+= Araştırma
+
+Rocketry
+= Roketçilik
+
+Stress (%)
+= Stres (%)
+
+Stress reaction
+= Stres tepkisi
+
+Suit Wearing
+= Giysi kullanımı
+
+Suits
+= Giysiler
+
+Supplying
+= İkmal
+
+Technicals
+= Teknik işler
+
+The limits are what the game can roll for that kind of geyser. The average is over a whole active time.
+= Sınırlar, oyunun o tür gayzer için belirleyebileceği değerlerdir. Ortalama, tüm etkin süreye aittir.
+
+This duplicant was born with it.
+= Bu duplicant bununla doğdu.
+
+Tidying
+= Temizlik
+
+Time between eruptions (seconds)
+= Püskürmeler arası süre (saniye)
+
+Toggle
+= Anahtarlama
+
+Traits that rule each other out, or an interest this duplicant has, aren't offered.
+= Birbiriyle ya da bu duplicant'ın bir ilgi alanıyla çelişen özellikler sunulmaz.
+
+{0} skill points earned, {1} used.
+= {0} yetenek puanı kazanıldı, {1} kullanıldı.
+
+{0} to {1}
+= {0} ile {1} arası
+
+{0}: {1} kg per cycle
+= {0}: döngü başına {1} kg
+
+# src/game_ui/dont_starve.rs
+
+Uses left: {0}
+= Kalan kullanım: {0}
+
+Armor left: {0}
+= Kalan zırh: {0}
+
+Seconds of use left: {0}
+= Kalan kullanım süresi (saniye): {0}
+
+Autumn
+= Sonbahar
+
+Winter
+= Kış
+
+Spring
+= İlkbahar
+
+Summer
+= Yaz
+
+Click a slot to add, swap or remove an item.
+= Eşya eklemek, değiştirmek veya kaldırmak için bir yuvaya tıkla.
+
+Every material here is at its maximum.
+= Buradaki tüm malzemeler azami miktarda.
+
+Fills health, hunger and sanity.
+= Sağlığı, açlığı ve akıl sağlığını doldurur.
+
+Freshen
+= Tazele
+
+Freshen all food
+= Tüm yiyecekleri tazele
+
+Goes off in {0} days
+= {0} gün içinde bozulur
+
+Learns every recipe the science and magic stations can teach. Character recipes and those from blueprints or ruins are left out.
+= Bilim ve büyü istasyonlarının öğrettiği tüm tarifleri öğrenir. Karakterlere özel tarifler ile planlardan veya harabelerden gelenler hariç tutulur.
+
+Makes the food you carry as fresh as when it was made.
+= Taşıdığın yiyecekleri ilk günkü kadar taze yapar.
+
+Makes the tools, weapons, armor and clothes you carry or wear as good as new.
+= Taşıdığın veya giydiğin alet, silah, zırh ve kıyafetleri yeni gibi yapar.
+
+Only some items fit in here, so new ones can't be added.
+= Buraya yalnızca bazı eşyalar sığar, bu yüzden yenisi eklenemez.
+
+Repair
+= Onar
+
+Up to {0} in one slot.
+= Bir yuvada en fazla {0}.
+
+The newest numbered file in a player's folder inside Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves when the player is in the caves). Health, hunger, sanity, the inventory and backpack, and the recipes learned. Stop the server or the game first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> içindeki oyuncu klasöründe bulunan en yeni numaralı dosya (oyuncu mağaralardaysa Caves). Sağlık, açlık, akıl sağlığı, envanter ve sırt çantası ile öğrenilen tarifler. Önce sunucuyu veya oyunu kapat.
+
+survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save. Health, hunger, sanity, the inventory, backpack and chests, the recipes learned, the season and the day count. Close the game first.
+= Documents\Klei\DoNotStarve\save içindeki survival_1 (2, 3). Sağlık, açlık, akıl sağlığı, envanter, sırt çantası ve sandıklar, öğrenilen tarifler, mevsim ve gün sayısı. Önce oyunu kapat.
+
+Health, hunger, sanity and temperature, the inventory, worn backpack and every chest (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials), the recipes learned, the season and the day count
+= Sağlık, açlık, akıl sağlığı ve sıcaklık, envanter, takılı sırt çantası ve tüm sandıklar (eşya ekleme, değiştirme veya kaldırma, ekipman onarma, yiyecekleri tazeleme, tam malzeme yığınları), öğrenilen tarifler, mevsim ve gün sayısı
+
+A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: days passed and the days into and left in the season
+= Oyuncunun dosyası: sağlık, açlık, akıl sağlığı, sıcaklık ve ıslaklık, envanter ve takılı sırt çantası (eşya ekleme, değiştirme veya kaldırma, ekipman onarma, yiyecekleri tazeleme, tam malzeme yığınları) ve öğrenilen tarifler. Dünya dosyası: geçen günler ile mevsimin geçen ve kalan günleri
+
+# src/game_ui/raft.rs
+
+Learn every recipe
+= Tüm tarifleri öğren
+
+Learns every recipe the research table can teach. Recipes from blueprints still have to be found.
+= Araştırma masasının öğretebildiği tüm tarifleri öğretir. Planlardan gelen tarifleri yine bulman gerekir.
+
+Recipes to learn
+= Öğrenilecek tarifler
+
+Tick the ones to learn. No materials are used up.
+= Öğrenilecekleri işaretle. Malzeme harcanmaz.
+
+Game screen: a world's day, time, weather and game mode, the items in every storage box, with more added by name, and the recipes left to learn. The player file has health, hunger, thirst, hotbar and inventory in every world. Both have a Max crafting materials button
+= Oyun ekranı: bir dünyanın günü, saati, hava durumu ve oyun modu, adıyla yenileri eklenebilen tüm depo kutularındaki eşyalar ve öğrenilecek tarifler. Oyuncu dosyasında her dünyadaki sağlık, açlık, susuzluk, hızlı erişim çubuğu ve envanter bulunur. İkisinde de üretim malzemelerini en üste çıkaran bir düğme var
+
+A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World. Day, time, weather and game mode, the items in every storage box, and the recipes learned and left to learn. Close the game first.
+= AppData\LocalLow\Redbeet Interactive\Raft\User\<id>\World içindeki bir dünya .rgd dosyası. Gün, saat, hava durumu ve oyun modu, tüm depo kutularındaki eşyalar, öğrenilmiş ve öğrenilecek tarifler. Önce oyunu kapat.
+
+Game screen: every character's hours survived, kills and weight, needs, the health and wounds of each body part, all skills, and traits to add or remove, with buttons to heal fully and raise every skill to level 10. Dead characters can be brought back. For players.db (Build 42)
+= Oyun ekranı: her karakterin hayatta kaldığı saatler, öldürmeleri ve kilosu, ihtiyaçları, her vücut bölgesinin sağlığı ve yaraları, tüm beceriler ve eklenip çıkarılabilen özellikler; tamamen iyileştiren ve her beceriyi 10. seviyeye çıkaran düğmelerle. Ölen karakterler geri getirilebilir. players.db için (Build 42)
+
+# src/game_ui/zomboid.rs
+
+Infected wound
+= Enfekte yara
+
+Tailor
+= Terzi
+
+Agriculture
+= Çiftçilik
+
+Aiming
+= Nişan Alma
+
+Animal Care
+= Hayvan Bakımı
+
+Blacksmithing
+= Demircilik
+
+Butchering
+= Kasaplık
+
+Carpentry
+= Marangozluk
+
+Carving
+= Oymacılık
+
+Glassmaking
+= Cam İşleme
+
+Knapping
+= Taş Yontma
+
+Lightfooted
+= Zariflik
+
+Long Blunt
+= Yakın Dövüş Silahları
+
+Masonry
+= Taş İşçiliği
+
+Nimble
+= Atiklik
+
+Pottery
+= Çömlekçilik
+
+Reloading
+= Şarjör Doldurma
+
+Short Blunt
+= Kısa Ezici
+
+Sneaking
+= Gizlilik
+
+Tailoring
+= Terzilik
+
+Trapping
+= Avcılık
+
+Welding
+= Metal İşleme
+
+Body temperature
+= Vücut ısısı
+
+Bullet
+= Mermi
+
+Project Zomboid
+= Project Zomboid
+
+Other skills
+= Diğer beceriler
+
+Every skill to level 10
+= Tüm beceriler 10. seviyeye
+
+Changing a level also sets the experience that level starts with.
+= Bir seviyeyi değiştirmek, tecrübeyi de o seviyenin başlangıcına ayarlar.
+
+Endurance, morale and sanity are best when full. Everything else is best at 0.
+= Dayanıklılık, moral ve akıl sağlığı doluyken en iyidir. Diğer her şey 0'da en iyidir.
+
+Heals every wound, cures the zombie infection and settles hunger, thirst, tiredness, pain and the other needs.
+= Tüm yaraları ve zombi enfeksiyonunu iyileştirir; açlık, susuzluk, yorgunluk, ağrı ve diğer ihtiyaçları giderir.
+
+Points are not counted. Skill levels that come with a trait are not added, so raise those in Skills.
+= Puanlar hesaplanmaz. Bir özellikle gelen beceri seviyeleri eklenmez, onları Beceriler bölümünde yükselt.
+
+Raises every skill to its highest level, with the experience that level needs.
+= Her beceriyi, gereken tecrübeyle birlikte en yüksek seviyeye çıkarır.
+
+To bring a dead character back, turn Dead off and use Heal fully.
+= Ölü bir karakteri geri getirmek için Ölü'yü kapat ve Tamamen iyileştir'i kullan.
+
+Untick a wound to heal it.
+= Bir yarayı iyileştirmek için işaretini kaldır.
+
+Adrenaline Junkie
+= Adrenalin Bağımlısı
+
+Agoraphobic
+= Agorafobik
+
+All Thumbs
+= Eli Ağır
+
+Short of Breath
+= Astım Hastası
+
+Ax-pert
+= Baltacı
+
+Baseball Player
+= Beyzbol Oyuncusu
+
+Blacksmith Knowledge
+= Demirci
+
+Burglar
+= Hırsız
+
+Claustrophobic
+= Klostrofobik
+
+Conspicuous
+= Dikkat Çekici
+
+Keen Cook
+= Aşçı
+
+Cowardly
+= Korkak
+
+Crafty
+= Eli Yatkın
+
+Deaf
+= Sağır
+
+Desensitized
+= Soğuk Kanlı
+
+Dextrous
+= Eli Çabuk
+
+Disorganized
+= Düzensiz
+
+Eagle Eyed
+= Kartal Görüşlü
+
+Emaciated
+= Sıska
+
+Fast Healer
+= Hızlı İyileşen
+
+Fast Learner
+= Hızlı Öğrenen
+
+Fast Reader
+= Hızlı Okuyan
+
+Weak
+= Çelimsiz
+
+First Aider
+= İlk Yardım Uzmanı
+
+Graceful
+= Zarif
+
+Gymnast
+= Jimnastikçi
+
+Handy
+= Hünerli
+
+Hard of Hearing
+= Ağır İşiten
+
+Hearty Appetite
+= Midesine Düşkün
+
+Fear of Blood
+= Hemofobik
+
+Herbalist
+= Bitki Uzmanı
+
+Hiker
+= Doğa Yürüyüşcüsü
+
+High Thirst
+= Çok Susayan
+
+Tinkerer
+= Tamirci
+
+Target Shooter
+= Nişancı
+
+Illiterate
+= Kör Cahil
+
+Inconspicuous
+= Farkedilmeyen
+
+Inventive
+= Mucit
+
+Iron Gut
+= Sağlam Mideli
+
+Restless Sleeper
+= Yorgun Kalkan
+
+Runner
+= Koşucu
+
+Keen Hearing
+= Keskin Kulaklı
+
+Light Eater
+= Az Yiyen
+
+Low Thirst
+= Az Susayan
+
+Mason
+= Taş Ustası
+
+Vehicle Knowledge
+= Araba Meraklısı
+
+Wakeful
+= Uyanık
+
+Sleepyhead
+= Uykucu
+
+Night Owl
+= Gece Kuşu
+
+Cat's Eyes
+= Kedi Gözlü
+
+Nutritionist
+= Diyetisyen
+
+Very High Weight
+= Obez
+
+Organized
+= Düzenli
+
+Outdoorsy
+= Doğa İnsanı
+
+Out of Shape
+= Formda Değil
+
+High Weight
+= Şişman
+
+Reluctant Fighter
+= Pasifist
+
+Prone to Illness
+= Hastalığa Eğilimli
+
+Resilient
+= Dirençli
+
+Former Scout
+= Eski İzci
+
+Short Sighted
+= Miyop
+
+Slow Healer
+= Yavaş İyileşen
+
+Slow Reader
+= Yavaş Okuyan
+
+Slow Learner
+= Yavaş Öğrenen
+
+Smoker
+= Tiryaki
+
+Speed Demon
+= Hız Şeytanı
+
+Stout
+= İri
+
+Strong
+= Güçlü
+
+Sunday Driver
+= Pazar Sürücüsü
+
+Thick-skinned
+= Derisi Kalın
+
+Thin-skinned
+= Derisi Narin
+
+Low Weight
+= Düşük Kilo
+
+Unfit
+= İşe Yaramaz
+
+Very Low Weight
+= Çok Zayıf
+
+Puny
+= Güçsüz
+
+Weak Stomach
+= Hassas Mideli
+
+Slow Metabolism
+= Yavaş Metabolizma
+
+Fast Metabolism
+= Hızlı Metabolizma
+
+Whittler
+= Oymacı
+
+Bushcrafter
+= Doğa Bilgisi
+
+Bite time
+= Isırık süresi
+
+Bitten
+= Isırılmış
+
+Bleeding
+= Kanama
+
+Bleeding time
+= Kanama süresi
+
+Burn
+= Yanık
+
+Can't be combined with: {0}
+= Şunlarla birlikte olmaz: {0}
+
+Cut time
+= Kesik süresi
+
+Deep wound
+= Derin yara
+
+Deep wound time
+= Derin yara süresi
+
+Fracture
+= Kırık
+
+From the job, weight or mods: {0}
+= Meslek, kilo veya modlardan: {0}
+
+Positive traits
+= Olumlu özellikler
+
+Negative traits
+= Olumsuz özellikler
+
+No wounds.
+= Yara yok.
+
+Scratch time
+= Çizik süresi
+
+Scratched
+= Çizilmiş
+
+Stitch time
+= Dikiş süresi
+
+Stitched
+= Dikilmiş
+
+This character's traits can't be changed: the save is from an older version of the game.
+= Bu karakterin özellikleri değiştirilemez: kayıt oyunun eski bir sürümünden.
+
+Wounds
+= Yaralar
+
+False infection
+= Sahte enfeksiyon
+
+Broken glass
+= Cam kırıkları
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -2962,6 +3884,9 @@ Pick an item
 = Bir eşya seç
 
 # src/games.rs
+
+Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
+= Oyun ekranı: her çantada adıyla eşyalar, pikseller ve diğer para birimleri, teknikler, tarifler, gemi, sağlık ve yiyecek
 
 Ammonomicon
 = Ammonomicon
@@ -6151,9 +7076,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = AppData\LocalLow\niceplay games\Potion Craft\SavesSteam içinden bir .pcsave dosyası (iki parça olarak gösterilir: kaydın adı ve günü, ardından oyun durumu). Düzenlemeden önce oyunu kapatın.
 
-A character .json from AppData\\LocalLow\\Pugstorm\\Core Keeper\\Steam\\<id>\\saves. Skill experience, coins, health and inventory counts. Close the game before editing.
-= AppData\LocalLow\Pugstorm\Core Keeper\Steam\<id>\saves içinden bir karakter .json dosyası. Yetenek deneyimi, paralar, sağlık ve envanter sayıları. Düzenlemeden önce oyunu kapatın.
-
 A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources.
 = AppData\LocalLow\mkarpenko\WorldBox\saves\saveN içinden bir map.wbox (zlib ile sıkıştırılmış JSON, açılıp yeniden paketlenir). Her birimin seviyesi, deneyimi, sağlığı, açlığı ve hükümdar istatistikleri ile ilk köyün depolanan kaynakları.
 
@@ -8398,8 +9320,8 @@ Attractor
 Attribute
 = Özellik
 
-Attribute levels top out at 20 without mods. Everything else about a duplicant is in the Values tab.
-= Özellik seviyeleri modsuz 20'de sınırlanır. Bir duplikantla ilgili geri kalan her şey Değerler sekmesindedir.
+Attribute levels top out at 20 without mods.
+= Özellik seviyeleri modsuz 20'de sınırlanır.
 
 Attribute points
 = Özellik puanları
@@ -14135,9 +15057,6 @@ Skill trees
 
 Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all). Experience sets the driver level; the game works it out on load.
 = Yetenekler 0 ile 6 arasındadır; ADR, altı tehlikeli madde sınıfının bit olarak gösterimidir (63 = hepsi). Deneyim sürücü seviyesini belirler; oyun bunu yüklenirken hesaplar.
-
-Skills learned
-= Öğrenilen yetenekler
 
 Skills learned: {0} of 21
 = Öğrenilen yetenekler: 21 üzerinden {0}
@@ -26538,9 +27457,6 @@ Fall
 Pride
 = Pride
 
-A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World (.NET BinaryFormatter, read and written in place). Day, time played, time of day, weather, game mode, the amounts in every storage box and the learned and researched items. Close the game first.
-= AppData\LocalLow\Redbeet Interactive\Raft\User\<id>\World içindeki bir dünya .rgd dosyası (.NET BinaryFormatter, yerinde okunur ve yazılır). Gün, oynama süresi, günün saati, hava durumu, oyun modu, her depolama sandığındaki miktarlar ile öğrenilen ve araştırılan eşyalar. Önce oyunu kapatın.
-
 Time played
 = Oynama süresi
 
@@ -27089,9 +28005,6 @@ Watcher
 
 save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four. Close the game first.
 = AppData\LocalLow altındaki oyunun kayıt klasöründe bulunan save_N.dat (kaydın her odaya ait kendi kopyasına dokunulmaz). Aletheia ve Thirty-Four'un seviyesi, tecrübesi, seviye puanları, sağlığı, enerjisi ve nitelikleri. Önce oyunu kapatın.
-
-survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save (base64 and zlib are removed and put back; the Lua text inside is edited by name). Health, hunger, sanity, temperature and the day count. Close the game first.
-= Documents\Klei\DoNotStarve\save içindeki survival_1 (2, 3) (base64 ve zlib kaldırılır ve geri konur; içindeki Lua metni adlarıyla düzenlenir). Sağlık, açlık, akıl sağlığı, sıcaklık ve gün sayısı. Önce oyunu kapatın.
 
 Phase of the day
 = Günün evresi
@@ -31490,9 +32403,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, food, water, sleep, the five skills and the day count
 = Oyun ekranı: sağlık, yiyecek, su, uyku, beş yetenek ve gün sayısı
 
-Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON)
-= Oyun ekranı: sağlık, açlık, akıl sağlığı, sıcaklık, hayatta kalma süresi ve gün sayısı. base64 ve zlib sarmalı kaldırılır ve geri konur, içindeki Lua metni adlarıyla düzenlenir (tüm dünya Ağaç düzenlemesi için açılır; profil JSON olarak açılır)
-
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (needs the compression library of any installed game, the same way the game reads it)
 = Oyun ekranı: sağlık, oksijen, yiyecek ve su azami değerleriyle, oyuncu envanteri ve her dolap, araç ve depolama kabı, kayıtta yerinde değiştirilir (oyunun okuduğu gibi, kurulu herhangi bir oyunun sıkıştırma kitaplığını gerektirir)
 
@@ -31706,9 +32616,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled
 = Oyun ekranı: pg (para), zorluk, her ekip üyesinin seviyesi, deneyimi, HP'si ve MP'si, özel yetenek puanları ve karakter istatistik artışları ile çantadaki her eşyadan kaç tane olduğu; SAVE başlığı ve zlib paketleme işlenir
 
-Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has
-= Oyun ekranı: pikseller ve diğer para birimleri, her çantadaki eşya sayıları ve Üretim malzemelerini en üste çıkar düğmesi (cevherler, külçeler, kumaş ve diğer temel oyun malzemeleri 1000'e kadar), can, enerji ve yiyecek, gemi seviyesi, mürettebat sayısı ve yakıt deposu, ölümler ve oynama süresi; her değer tek başına yeniden yazılır ve dosyanın geri kalanı korunur. Erken erişim karakterleri (1.0 öncesi) eski düzenlerinin içerdikleriyle açılır
-
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS
 = Oyun ekranı: oynama süresi, vardiyalar, karşılaşmalar ile her bölgenin deneyimi ve görev yıldızları. Düz Unreal GVAS
 
@@ -31796,12 +32703,6 @@ Game screen: the budget, ingredient points, restaurant level, rating, seats and 
 Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened
 = Oyun ekranı: inşaatçının seviyesi, deneyimi, can puanları, saldırısı ve savunması, mini madalyalar, teçhizat ile ceplerin ve çantanın eşya kimlikleri ve miktarları; yuvanın CMNDAT.BIN dosyasından (sıkıştırılmış veri sizin için açılır ve yeniden mühürlenir). Ada dosyaları açılmaz
 
-Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts. Plain JSON
-= Oyun ekranı: karakterin yetenek deneyimi, kadim paralar, azami can ve envanter sayıları. Düz JSON
-
-Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing.
-= Oyun ekranı: bir dünyanın (.rgd) günü, oynama süresi, günün saati, havası ve radyo kulesi bayrağı, oyun modu, her depo kutusundaki her yığının miktarı (Üretim malzemelerini en üste çıkar ile) ve öğrenilen ve araştırılan eşyalar. Oyuncu dosyası için ikinci bir ekran (RGD_Users.rgd, Player klasöründe): can, açlık ve susuzluk, ayrıca her dünyadaki hızlı erişim çubuğu ve envanter eşya adıyla, Üretim malzemelerini en üste çıkar ile. .NET BinaryFormatter, yerinde okunur ve yazılır; diğer tüm değerler Ağaç'ta düzenlemek için açılır
-
 Game screen: the difficulty rank points, New Game+ count and game time, every item and currency by its game code with its quantity, each weapon's level and unlock, and the perks. Items, weapons and perks use the game's codes because its text files aren't read. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = Oyun ekranı: zorluk derecesi puanları, New Game+ sayısı ve oyun süresi, her eşya ve para birimi oyun koduyla ve miktarıyla, her silahın seviyesi ve kilidi ile avantajlar. Eşyalar, silahlar ve avantajlar oyunun kodlarını kullanır çünkü oyunun metin dosyaları okunmaz. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın, yoksa Steam eski kaydı geri getirebilir
 
@@ -31813,9 +32714,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not
 = Oyun ekranı: her şeyin kilidi açık anahtarı, VS ve ses seçenekleri, her kupanın Grand Prix ilerlemesi, her sınıfta otuz makinenin tümüyle kazanılan kupalar, yirmi dört pistin tamamının Time Attack süreleri (beş sıra ve en iyi tur) ve Death Race süresi. Her bloğun toplamı kaydederken yeniden oluşturulur; emülatörün .sra ve .srm kayıtları kelimeleri değiştirilmiş ya da değiştirilmemiş olarak açılır
-
-Game screen: the faction's cats (quick.save) and, in each squad's .platoon file, every member's attributes and skills, the health of each body part, blood, hunger, bleeding, lost or robotic limbs and the dead, unconscious and coma flags, with a button to max everyone's stats
-= Oyun ekranı: hizbin kedileri (quick.save) ve her takımın .platoon dosyasında her üyenin nitelikleri ve yetenekleri, her vücut bölümünün canı, kan, açlık, kanama, kaybedilmiş veya robotik uzuvlar ile ölü, baygın ve koma bayrakları; herkesin istatistiklerini azamiye çıkaran bir düğmeyle
 
 Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree)
 = Oyun ekranı: farms.xml içindeki çiftliğin parası ve kredisi ile careerSavegame.xml içindeki zorluk, oyun kuralları ve oynama süresi (düz XML, her değer Ağaç'ta adıyla)
@@ -33104,9 +34002,6 @@ Colonists' skills and passions, research and every silver stack can be changed. 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = Sizin için şifresi çözüldü; kaydın MD5'i yeniden hesaplanır ve kaydederken yeniden şifrelenir. Değerleri Değer arama ile düzenleyin.
 
-Duplicants, the map of every asteroid and rocket interior, world settings and rocket names can be changed; the rest of the colony is kept as it is.
-= Duplicant'lar, her asteroidin ve roket iç mekânının haritası, dünya ayarları ve roket adları değiştirilebilir; kolonin geri kalanı olduğu gibi korunur.
-
 Each facility's material stocks and the likes counter; the data's MD5 is written again on save.
 = Her tesisin malzeme stokları ve beğeni sayacı; verinin MD5'i kaydederken yeniden yazılır.
 
@@ -33961,17 +34856,11 @@ Game screen: level, experience, health, stamina and lives, karma, the day and wo
 Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was
 = Oyun ekranı: kampanyanın parası, geçilen seviyeler, her grupla itibar ve işe alınan mürettebatın deneyimi, yetenek puanları, maaşı ve becerileri. .save dosyası (denizaltının ve oyun oturumunun gzip paketi) açılır ve denizaltı olduğu gibi korunarak yeniden paketlenir
 
-Body health (100 is unhurt)
-= Vücut sağlığı (100 yarasız demektir)
-
 Boredom
 = Can sıkıntısı
 
 Food sickness
 = Gıda zehirlenmesi
-
-Game screen: every character's hours survived, kills, weight and whether they are dead, hunger, thirst, tiredness and the other needs, pain, sickness and infection, the health of each body part, and every skill's level and experience, from players.db (Build 42)
-= Oyun ekranı: players.db'den (Build 42) her karakterin hayatta kalma saatleri, öldürmeleri, ağırlığı ve ölü olup olmadığı, açlık, susuzluk, yorgunluk ve diğer ihtiyaçlar, acı, hastalık ve enfeksiyon, her vücut bölümünün sağlığı ve her becerinin seviyesi ile deneyimi
 
 Groin
 = Kasık
@@ -34003,9 +34892,6 @@ Lower torso
 Neck
 = Boyun
 
-Needs (0 is best, 1 is worst; morale, sanity and endurance the other way round)
-= İhtiyaçlar (0 en iyi, 1 en kötü; moral, akıl sağlığı ve dayanıklılık tersi)
-
 Pain
 = Acı
 
@@ -34030,9 +34916,6 @@ Right upper leg
 Sickness
 = Hastalık
 
-Skills (the game needs 75, 225, 525, 1275, 2775, 5775, 10275, 16275, 23775, 32775 experience for levels 1 to 10; Strength and Fitness need more)
-= Beceriler (oyun, 1 ile 10 arası seviyeler için 75, 225, 525, 1275, 2775, 5775, 10275, 16275, 23775, 32775 deneyim ister; Güç ve Kondisyon daha fazlasını ister)
-
 Survivor kills
 = Hayatta kalan öldürmeleri
 
@@ -34056,9 +34939,6 @@ Zombie infection
 
 Zombie kills
 = Öldürülen zombiler
-
-players.db from Zomboid\\Saves\\<mode>\\<save name> (the save's folder). Every character's hours survived, kills, weight and death flag, their needs and conditions, the health of each body part, and every skill's level and experience. Close the game first. To bring a dead character back, untick Dead and raise the body parts' health.
-= Zomboid\Saves\<mode>\<save name> (kaydın klasörü) konumundaki players.db. Her karakterin hayatta kalma saatleri, öldürmeleri, ağırlığı ve ölüm işareti, ihtiyaçları ve durumları, her vücut bölümünün sağlığı ve her becerinin seviyesi ile deneyimi. Önce oyunu kapatın. Ölü bir karakteri geri getirmek için Ölü işaretini kaldırın ve vücut bölümlerinin sağlığını yükseltin.
 
 # data/games: Epic Battle Fantasy 5, Road 96
 
@@ -36401,9 +37281,6 @@ Days into the season
 
 Days left in the season
 = Mevsimde kalan günler
-
-Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place
-= Oyun ekranı (dünya oturum dosyası): geçen günler ile mevsimde geçen ve kalan günler; bir oyuncunun kendi dosyası: sağlık, açlık, akıl sağlığı, sıcaklık, ıslaklık ve taşınan her yığının adedi. Lua metni yerinde düzenlenir
 
 The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
 = Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> içindeki en yeni numaralı dosya (mağara parçası için Caves). Dünyanın geçen günleri ile mevsimde geçen ve kalan günler. Bir oyuncunun kendi dosyası (sağlık, envanter) kendi ekranında açılır ve kaydın yanındaki .meta dosyası, oyun yeniden kaydedene kadar sunucu listesi için eski günü tutar. Önce sunucuyu (veya oyunu) durdurun.
@@ -42484,9 +43361,6 @@ Unique jumps found
 
 Unique jumps in the world
 = Dünyadaki özel atlayışlar
-
-The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
-= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> içinde bir oyuncunun klasöründeki en yeni numaralı dosya (oyuncu mağaralardaysa Caves). Sağlık, açlık, akıl sağlığı, sıcaklık ve ıslaklık ile ceplerdeki ve giyilen sırt çantasındaki her yığının adedi. Metin yerinde değiştirilir ve dosyanın uzunluk alanı yeniden yazılır. Önce sunucuyu (veya oyunu) durdurun.
 
 This Terraria player was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the character in the current game and let the game save it once; it then opens on the game screen.
 = Bu Terraria oyuncusu 1.4'ten eski bir sürümle kaydedilmiş (dosya sürümü {0}), bu yüzden onaltılık olarak gösteriliyor. Karakteri güncel oyunda yükleyin ve oyunun onu bir kez kaydetmesine izin verin; ardından oyun ekranında açılır.

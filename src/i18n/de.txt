@@ -747,6 +747,928 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# ARK: Survival Evolved
+
+Game screen: every survivor's stat levels and inventory, tamed creatures' wild and tamed levels and imprint, and the stacks in every storage box, with items added by name and a Max crafting materials button. The character file has stat levels, engram points and every engram
+= Spielansicht: Wertstufen und Inventar jedes Überlebenden, wilde und gezähmte Stufen und Prägung der Kreaturen und die Stapel in jeder Lagerkiste, dazu Gegenstände nach Namen hinzufügen und ein Knopf für maximale Handwerksmaterialien. Die Charakterdatei enthält Wertstufen, Engrammpunkte und alle Engramme
+
+ARK: Survival Evolved
+= ARK: Survival Evolved
+
+Base game
+= Grundspiel
+
+Creatures
+= Kreaturen
+
+Engram points
+= Engrammpunkte
+
+Engrams
+= Engramme
+
+Every engram is learned.
+= Alle Engramme sind gelernt.
+
+Imprint (%)
+= Prägung (%)
+
+Learn every engram
+= Alle Engramme lernen
+
+Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
+= Lernt jedes Engramm, das man mit Punkten kauft, für alle Karten. Tek-Engramme gibt es weiterhin von Bossen.
+
+Level {0}, {1} points
+= Stufe {0}, {1} Punkte
+
+Levels put into each stat. Your level stays the same. LocalPlayer.arkprofile keeps its own copy, used when you respawn.
+= Stufen, die in jeden Wert geflossen sind. Deine eigene Stufe bleibt gleich. LocalPlayer.arkprofile hat eine eigene Kopie, die beim Wiederbeleben gilt.
+
+Levels put into each stat. Your level stays the same. The world file has its own copy for as long as you're alive there.
+= Stufen, die in jeden Wert geflossen sind. Deine eigene Stufe bleibt gleich. Die Weltdatei hat eine eigene Kopie, solange du dort am Leben bist.
+
+New items go to {0}.
+= Neue Gegenstände bekommt {0}.
+
+Nothing matches the filter.
+= Nichts passt zum Filter.
+
+Raises every stack of wood, thatch, metal, hide and other plain materials to the game's stack size, in your inventory and in storage. Single pieces, Element and boss tributes are left alone.
+= Füllt jeden Stapel Holz, Stroh, Metall, Haut und anderer einfacher Materialien auf die Stapelgröße des Spiels auf, im Inventar und im Lager. Einzelne Stücke, Element und Boss-Tribute bleiben unberührt.
+
+Survivors
+= Überlebende
+
+Tamed creatures
+= Gezähmte Kreaturen
+
+Tamed levels
+= Stufen nach der Zähmung
+
+Tick the ones to learn. They cost no points.
+= Hake an, was gelernt werden soll. Es kostet keine Punkte.
+
+Wild levels
+= Wilde Stufen
+
+box or item name
+= Kisten- oder Gegenstandsname
+
+creature name
+= Name der Kreatur
+
+engram name
+= Name des Engramms
+
+{0} learned
+= {0} gelernt
+
+# Core Keeper
+
+Bag and lantern
+= Tasche und Laterne
+
+Character type
+= Charaktertyp
+
+Click a slot to put an item in it or change it. The first ten are the hotbar. Leave the world before you edit, or the game writes over it.
+= Klicke auf einen Platz, um einen Gegenstand hineinzulegen oder ihn zu ändern. Die ersten zehn sind die Schnellleiste. Verlasse vor dem Bearbeiten die Welt, sonst überschreibt das Spiel die Änderungen.
+
+Core Keeper
+= Core Keeper
+
+Every skill is at level 100.
+= Jede Fertigkeit ist auf Stufe 100.
+
+Every skill to level 100
+= Alle Fertigkeiten auf Stufe 100
+
+Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save.
+= Erfahrung in jeder Fertigkeit. Bei Stufe 100 ist Schluss. Eine Fertigkeit, die du noch nicht benutzt hast, steht nicht im Spielstand.
+
+Game screen: click a slot to add, swap or remove any item by name, in the backpack and in all three equipment sets. Skill levels and talents, Ancient Coins, the character type, a Repair everything button and a Max crafting materials button
+= Spielansicht: Klicke auf einen Platz, um Gegenstände nach Namen hinzuzufügen, zu tauschen oder zu entfernen, im Rucksack und in allen drei Ausrüstungssets. Dazu Fertigkeitsstufen und Talente, Antike Münzen, der Charaktertyp, eine Schaltfläche zum Reparieren und eine für maximale Handwerksmaterialien
+
+New: {0}. Reinforced: up to {1}.
+= Neu: {0}. Verstärkt: bis {1}.
+
+Pet: {0}
+= Haustier: {0}
+
+Raises all skills to the top level. Each one then has 25 talent points.
+= Bringt alle Fertigkeiten auf die höchste Stufe. Jede hat dann 25 Talentpunkte.
+
+Raises every stack of ore, bars, wood, gemstones and other plain materials you carry to 9,999, the most one slot holds. Boss drops and key items are left alone.
+= Füllt jeden Stapel Erz, Barren, Holz, Edelsteine und andere einfache Materialien, die du trägst, auf 9.999 auf, mehr passt nicht in einen Platz. Beute von Bossen und Schlüsselgegenstände bleiben, wie sie sind.
+
+Repair everything
+= Alles reparieren
+
+Set {0}
+= Set {0}
+
+Sets the durability of everything you carry or wear back to full.
+= Setzt die Haltbarkeit von allem, was du trägst, wieder auf voll.
+
+Souls collected
+= Gesammelte Seelen
+
+Standard
+= Standard
+
+Summoning
+= Beschwörung
+
+Up to 5 points in each talent. With more points than the skill's level gives, the game takes them all back.
+= Bis zu 5 Punkte pro Talent. Sind es mehr Punkte, als die Fertigkeitsstufe hergibt, nimmt das Spiel alle zurück.
+
+Up to 9,999 in one slot.
+= Bis zu 9.999 pro Platz.
+
+{0}: {1} of {2} points used
+= {0}: {1} von {2} Punkten vergeben
+
+# src/game_ui/starbound.rs
+
+Learn all in this list
+= Alles in dieser Liste lernen
+
+Learn all techs
+= Alle Techs lernen
+
+Tick a tech to learn it, then choose which one to use.
+= Haken Sie eine Tech an, um sie zu lernen, und wählen Sie dann, welche benutzt wird.
+
+Unlocks every tech at the tech console. No tech cards are used.
+= Schaltet alle Techs an der Tech-Konsole frei. Es werden keine Tech-Karten verbraucht.
+
+Armor and clothes
+= Rüstung und Kleidung
+
+Weapons and tools
+= Waffen und Werkzeuge
+
+Materials and medicine
+= Materialien und Medizin
+
+Blocks and platforms
+= Blöcke und Plattformen
+
+Furniture and objects
+= Möbel und Objekte
+
+Distortion Sphere
+= Verzerrungskugel
+
+Aqua Sphere
+= Wasserkugel
+
+Spike Sphere
+= Stachelkugel
+
+Sonic Sphere
+= Schallkugel
+
+Sprint
+= Sprint
+
+Blink Dash
+= Blinzelsprung
+
+Pulse Jump
+= Impulssprung
+
+Multi Jump
+= Mehrfachsprung
+
+Rocket Jump
+= Raketensprung
+
+# src/game_ui/kenshi.rs
+
+Game screen: cats, faction relations and research (quick.save), and each squad member's attributes, skills, health and bags (.platoon files)
+= Spielansicht: Katzen, Fraktionsbeziehungen und Forschung (quick.save) sowie Attribute, Fertigkeiten, Gesundheit und Taschen jedes Truppmitglieds (.platoon-Dateien)
+
+How each faction feels about yours, from −100 (at war) to 100 (allies).
+= Wie jede Fraktion zu Ihrer steht, von −100 (im Krieg) bis 100 (Verbündete).
+
+Learn all research
+= Gesamte Forschung lernen
+
+Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found.
+= Lernt alles, was die Forschungsbank lehren kann. Baupläne für Waffen und Rüstungen müssen weiterhin gekauft oder gefunden werden.
+
+Make friends with everyone you've met
+= Mit allen Bekannten Freundschaft schließen
+
+Met
+= Bekannt
+
+New items
+= Neue Gegenstände
+
+Not met yet
+= Noch nicht getroffen
+
+Put in backpack
+= In den Rucksack legen
+
+Raises the building materials, plates, ores, fabrics, components, crops and other crafting materials this squad carries to a full stack each. Many of them stack only in trader's, wooden and animal backpacks. Food, medicine, books and gear are left alone.
+= Füllt Baumaterial, Platten, Erze, Stoffe, Bauteile, Feldfrüchte und andere Handwerksmaterialien, die dieser Trupp trägt, auf je einen vollen Stapel auf. Viele davon lassen sich nur in Händler-, Holz- und Tierrucksäcken stapeln. Nahrung, Medizin, Bücher und Ausrüstung bleiben unverändert.
+
+Relations
+= Beziehungen
+
+Save first, then add more.
+= Erst speichern, dann weitere hinzufügen.
+
+Sets the relation with every faction you have met to 100, bandits included.
+= Setzt die Beziehung zu jeder Fraktion, die Sie getroffen haben, auf 100, auch zu Banditen.
+
+Take out
+= Herausnehmen
+
+Tech level {0}
+= Techstufe {0}
+
+There is no room for it in the backpack.
+= Dafür ist im Rucksack kein Platz.
+
+There is no room left for {0} in the backpack.
+= Im Rucksack ist kein Platz mehr für {0}.
+
+Tick what to learn. What a subject builds on is learned with it, and nothing is used up.
+= Haken Sie an, was gelernt werden soll. Die Grundlagen eines Themas werden mitgelernt, und nichts wird verbraucht.
+
+New gear comes in the best grade a smith can make. Put it on in the game.
+= Neue Ausrüstung hat die beste Güte, die ein Schmied herstellen kann. Legen Sie sie im Spiel an.
+
+New items go into a backpack. This character isn't wearing one.
+= Neue Gegenstände kommen in einen Rucksack. Diese Figur trägt keinen.
+
+Core
+= Grundlagen
+
+Electrics
+= Elektrik
+
+# src/game_ui/oni.rs
+
+Active (% of that time)
+= Aktiv (% dieser Zeit)
+
+Active and dormant time (cycles)
+= Aktive und ruhende Zeit (Zyklen)
+
+Add a bad trait
+= Schlechte Eigenschaft hinzufügen
+
+Add a good trait
+= Gute Eigenschaft hinzufügen
+
+Art
+= Kunst
+
+Basekeeping
+= Basispflege
+
+Battery charge
+= Akkuladung
+
+Best geysers
+= Beste Geysire
+
+Best output
+= Beste Ausbeute
+
+Born with {0}
+= Angeboren: {0}
+
+Calories
+= Kalorien
+
+Decorating
+= Dekorieren
+
+Digging
+= Graben
+
+Doctoring
+= Heilen
+
+Duplicants, geysers, the map of every asteroid and rocket interior, world settings and rocket names can be changed. The rest of the colony is kept as it is.
+= Duplikanten, Geysire, die Karte jedes Asteroiden und Raketeninneren, Welteinstellungen und Raketennamen lassen sich ändern. Der Rest der Kolonie bleibt, wie er ist.
+
+Erupting (% of that time)
+= Ausbruch (% dieser Zeit)
+
+Every duplicant is healthy, fed and rested, with no stress or radiation.
+= Alle Duplikanten sind gesund, satt und ausgeruht, ohne Stress oder Strahlung.
+
+Every geyser, vent and volcano gives as much as its kind ever can, and stays active as long as it can.
+= Jeder Geysir, Schlot und Vulkan liefert so viel, wie seine Art überhaupt kann, und bleibt so lange wie möglich aktiv.
+
+Every skill raises the morale a duplicant needs. Experience goes up with them when there aren't enough skill points.
+= Jede Fähigkeit erhöht die Moral, die ein Duplikant braucht. Reichen die Fähigkeitspunkte nicht, steigt die Erfahrung mit.
+
+Gear oil
+= Getriebeöl
+
+Geysers
+= Geysire
+
+Hauling
+= Schleppen
+
+Immunity
+= Immunität
+
+Interests
+= Interessen
+
+Learn every skill
+= Alle Fähigkeiten lernen
+
+Look after everyone
+= Alle versorgen
+
+One of this duplicant's traits rules it out.
+= Eine Eigenschaft dieses Duplikanten schließt das aus.
+
+Operating
+= Bedienen
+
+Output (kg per cycle)
+= Ausbeute (kg pro Zyklus)
+
+Overjoyed response
+= Reaktion bei Überglück
+
+Radiation dose
+= Strahlendosis
+
+Raise every attribute to {0}
+= Alle Attribute auf {0} anheben
+
+Ranching
+= Viehzucht
+
+Researching
+= Forschen
+
+Rocketry
+= Raketentechnik
+
+Stress (%)
+= Stress (%)
+
+Stress reaction
+= Stressreaktion
+
+Suit Wearing
+= Anzug tragen
+
+Suits
+= Anzüge
+
+Supplying
+= Versorgen
+
+Technicals
+= Technik
+
+The limits are what the game can roll for that kind of geyser. The average is over a whole active time.
+= Die Grenzen sind das, was das Spiel für diese Art Geysir auswürfeln kann. Der Durchschnitt gilt für eine ganze aktive Zeit.
+
+This duplicant was born with it.
+= Das ist diesem Duplikanten angeboren.
+
+Tidying
+= Aufräumen
+
+Time between eruptions (seconds)
+= Zeit zwischen Ausbrüchen (Sekunden)
+
+Toggle
+= Schalten
+
+Traits that rule each other out, or an interest this duplicant has, aren't offered.
+= Eigenschaften, die sich gegenseitig oder ein Interesse dieses Duplikanten ausschließen, stehen nicht zur Wahl.
+
+{0} skill points earned, {1} used.
+= {0} Fähigkeitspunkte verdient, {1} verwendet.
+
+{0} to {1}
+= {0} bis {1}
+
+{0}: {1} kg per cycle
+= {0}: {1} kg pro Zyklus
+
+# src/game_ui/dont_starve.rs
+
+Uses left: {0}
+= Verbleibende Nutzungen: {0}
+
+Armor left: {0}
+= Verbleibende Rüstung: {0}
+
+Seconds of use left: {0}
+= Verbleibende Nutzungssekunden: {0}
+
+Autumn
+= Herbst
+
+Winter
+= Winter
+
+Spring
+= Frühling
+
+Summer
+= Sommer
+
+Click a slot to add, swap or remove an item.
+= Klicke auf einen Platz, um einen Gegenstand hinzuzufügen, zu tauschen oder zu entfernen.
+
+Every material here is at its maximum.
+= Alle Materialien hier sind am Maximum.
+
+Fills health, hunger and sanity.
+= Füllt Gesundheit, Hunger und geistige Gesundheit auf.
+
+Freshen
+= Auffrischen
+
+Freshen all food
+= Alles Essen auffrischen
+
+Goes off in {0} days
+= Verdirbt in {0} Tagen
+
+Learns every recipe the science and magic stations can teach. Character recipes and those from blueprints or ruins are left out.
+= Lernt alle Rezepte der Wissenschafts- und Magiestationen. Charakterrezepte und solche aus Bauplänen oder Ruinen bleiben außen vor.
+
+Makes the food you carry as fresh as when it was made.
+= Macht das mitgeführte Essen so frisch wie am ersten Tag.
+
+Makes the tools, weapons, armor and clothes you carry or wear as good as new.
+= Macht mitgeführte und getragene Werkzeuge, Waffen, Rüstungen und Kleidung wieder wie neu.
+
+Only some items fit in here, so new ones can't be added.
+= Hier passen nur bestimmte Gegenstände hinein, daher lassen sich keine neuen hinzufügen.
+
+Repair
+= Reparieren
+
+Up to {0} in one slot.
+= Bis zu {0} pro Platz.
+
+The newest numbered file in a player's folder inside Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves when the player is in the caves). Health, hunger, sanity, the inventory and backpack, and the recipes learned. Stop the server or the game first.
+= Die neueste nummerierte Datei im Ordner eines Spielers unter Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves, wenn der Spieler in den Höhlen ist). Gesundheit, Hunger, geistige Gesundheit, Inventar und Rucksack sowie gelernte Rezepte. Beende vorher den Server oder das Spiel.
+
+survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save. Health, hunger, sanity, the inventory, backpack and chests, the recipes learned, the season and the day count. Close the game first.
+= survival_1 (2, 3) aus Documents\Klei\DoNotStarve\save. Gesundheit, Hunger, geistige Gesundheit, Inventar, Rucksack und Truhen, gelernte Rezepte, Jahreszeit und Tageszahl. Schließe vorher das Spiel.
+
+Health, hunger, sanity and temperature, the inventory, worn backpack and every chest (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials), the recipes learned, the season and the day count
+= Gesundheit, Hunger, geistige Gesundheit und Temperatur, Inventar, getragener Rucksack und alle Truhen (Gegenstände hinzufügen, tauschen oder entfernen, Ausrüstung reparieren, Essen auffrischen, volle Stapel an Materialien), gelernte Rezepte, Jahreszeit und Tageszahl
+
+A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: days passed and the days into and left in the season
+= Datei eines Spielers: Gesundheit, Hunger, geistige Gesundheit, Temperatur und Nässe, Inventar und getragener Rucksack (Gegenstände hinzufügen, tauschen oder entfernen, Ausrüstung reparieren, Essen auffrischen, volle Stapel an Materialien) sowie gelernte Rezepte. Weltdatei: vergangene Tage sowie vergangene und verbleibende Tage der Jahreszeit
+
+# src/game_ui/raft.rs
+
+Learn every recipe
+= Alle Rezepte lernen
+
+Learns every recipe the research table can teach. Recipes from blueprints still have to be found.
+= Lernt jedes Rezept, das der Forschungstisch vermitteln kann. Rezepte aus Bauplänen müssen weiterhin gefunden werden.
+
+Recipes to learn
+= Noch zu lernende Rezepte
+
+Tick the ones to learn. No materials are used up.
+= Hake an, was gelernt werden soll. Es werden keine Materialien verbraucht.
+
+Game screen: a world's day, time, weather and game mode, the items in every storage box, with more added by name, and the recipes left to learn. The player file has health, hunger, thirst, hotbar and inventory in every world. Both have a Max crafting materials button
+= Spielbildschirm: Tag, Uhrzeit, Wetter und Spielmodus einer Welt, die Gegenstände in jeder Lagerkiste, weitere per Name hinzufügbar, und die noch fehlenden Rezepte. Die Spielerdatei enthält Gesundheit, Hunger, Durst, Schnellleiste und Inventar in jeder Welt. Beide haben einen Knopf für maximale Handwerksmaterialien
+
+A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World. Day, time, weather and game mode, the items in every storage box, and the recipes learned and left to learn. Close the game first.
+= Eine Welt-.rgd aus AppData\LocalLow\Redbeet Interactive\Raft\User\<id>\World. Tag, Uhrzeit, Wetter und Spielmodus, die Gegenstände in jeder Lagerkiste sowie gelernte und noch fehlende Rezepte. Schließe das Spiel zuerst.
+
+Game screen: every character's hours survived, kills and weight, needs, the health and wounds of each body part, all skills, and traits to add or remove, with buttons to heal fully and raise every skill to level 10. Dead characters can be brought back. For players.db (Build 42)
+= Spielbildschirm: überlebte Stunden, Kills und Gewicht jeder Figur, Bedürfnisse, Gesundheit und Wunden jedes Körperteils, alle Fertigkeiten und Eigenschaften zum Hinzufügen oder Entfernen, mit Knöpfen zum vollständigen Heilen und um jede Fertigkeit auf Stufe 10 zu setzen. Tote Figuren können zurückgeholt werden. Für players.db (Build 42)
+
+# src/game_ui/zomboid.rs
+
+Infected wound
+= Entzündete Wunde
+
+Tailor
+= Näher
+
+Agriculture
+= Landwirtschaft
+
+Aiming
+= Zielen
+
+Animal Care
+= Tierpflege
+
+Blacksmithing
+= Schmieden
+
+Butchering
+= Schlachten
+
+Carpentry
+= Tischlerei
+
+Carving
+= Schnitzen
+
+Glassmaking
+= Glasherstellung
+
+Knapping
+= Feuersteinbearbeitung
+
+Lightfooted
+= Leichtfüssig
+
+Long Blunt
+= Stumpfwaffe
+
+Masonry
+= Maurern
+
+Nimble
+= Flink
+
+Pottery
+= Töpfern
+
+Reloading
+= Nachladen
+
+Short Blunt
+= Kurze Stumpfwaffe
+
+Sneaking
+= Schleichen
+
+Tailoring
+= Schneiderei
+
+Trapping
+= Fallenstellen
+
+Welding
+= Metallbearbeitung
+
+Body temperature
+= Körpertemperatur
+
+Bullet
+= Kugel
+
+Project Zomboid
+= Project Zomboid
+
+Other skills
+= Andere Fertigkeiten
+
+Every skill to level 10
+= Alle Fertigkeiten auf Stufe 10
+
+Changing a level also sets the experience that level starts with.
+= Änderst du eine Stufe, wird auch die Erfahrung auf den Beginn dieser Stufe gesetzt.
+
+Endurance, morale and sanity are best when full. Everything else is best at 0.
+= Ausdauer, Moral und Verstand sind voll am besten. Alles andere ist bei 0 am besten.
+
+Heals every wound, cures the zombie infection and settles hunger, thirst, tiredness, pain and the other needs.
+= Heilt jede Wunde und die Zombie-Infektion und stillt Hunger, Durst, Müdigkeit, Schmerzen und die übrigen Bedürfnisse.
+
+Points are not counted. Skill levels that come with a trait are not added, so raise those in Skills.
+= Punkte werden nicht gezählt. Fertigkeitsstufen, die zu einer Eigenschaft gehören, kommen nicht dazu, die hebst du unter Fertigkeiten an.
+
+Raises every skill to its highest level, with the experience that level needs.
+= Hebt jede Fertigkeit auf die höchste Stufe, samt der nötigen Erfahrung.
+
+To bring a dead character back, turn Dead off and use Heal fully.
+= Um eine tote Figur zurückzuholen, schalte Tot aus und nutze Ganz heilen.
+
+Untick a wound to heal it.
+= Entferne das Häkchen, um eine Wunde zu heilen.
+
+Adrenaline Junkie
+= Adrenalinjunkie
+
+Agoraphobic
+= Agoraphobisch
+
+All Thumbs
+= Schusslig
+
+Short of Breath
+= Asthmatiker
+
+Ax-pert
+= Axt-Mann
+
+Baseball Player
+= Baseball-Spieler
+
+Blacksmith Knowledge
+= Schmied
+
+Burglar
+= Einbrecher
+
+Claustrophobic
+= Klaustrophobisch
+
+Conspicuous
+= Auffällig
+
+Keen Cook
+= Koch
+
+Cowardly
+= Feige
+
+Crafty
+= Raffiniert
+
+Deaf
+= Taub
+
+Desensitized
+= Desensibilisiert
+
+Dextrous
+= Gewandt
+
+Disorganized
+= Messie
+
+Eagle Eyed
+= Luchsaugen
+
+Emaciated
+= Abgemagert
+
+Fast Healer
+= Schnell-Heiler
+
+Fast Learner
+= Schnell-Lerner
+
+Fast Reader
+= Schnell-Leser
+
+Weak
+= Gebrechlich
+
+First Aider
+= Ersthelfer
+
+Graceful
+= Anmutig
+
+Gymnast
+= Turner
+
+Handy
+= Geschickt
+
+Hard of Hearing
+= Schwerhörig
+
+Hearty Appetite
+= Gesunder Appetit
+
+Fear of Blood
+= Hämatophobie
+
+Herbalist
+= Kräutersammler
+
+Hiker
+= Wanderer
+
+High Thirst
+= Durstig
+
+Tinkerer
+= Tüftler
+
+Target Shooter
+= Zielschütze
+
+Illiterate
+= Analphabet
+
+Inconspicuous
+= Unauffällig
+
+Inventive
+= Erfinderisch
+
+Iron Gut
+= Darm aus Stahl
+
+Restless Sleeper
+= Schlafgestört
+
+Runner
+= Läufer
+
+Keen Hearing
+= Gutes Hörvermögen
+
+Light Eater
+= Appetitlosigkeit
+
+Low Thirst
+= Kamel
+
+Mason
+= Maurer
+
+Vehicle Knowledge
+= Hobby-Kfz-Mechaniker
+
+Wakeful
+= Schlaflos
+
+Sleepyhead
+= Schlafmütze
+
+Night Owl
+= Nachteule
+
+Cat's Eyes
+= Katzenaugen
+
+Nutritionist
+= Ernährungswissenschaftler
+
+Very High Weight
+= Fettleibig
+
+Organized
+= Organisiert
+
+Outdoorsy
+= Naturbursche
+
+Out of Shape
+= Außer Form
+
+High Weight
+= Übergewichtig
+
+Reluctant Fighter
+= Pazifist
+
+Prone to Illness
+= Schwaches Immunsystem
+
+Resilient
+= Resistent
+
+Former Scout
+= Ehemaliger Pfadfinder
+
+Short Sighted
+= Kurzsichtig
+
+Slow Healer
+= Langsam-Heiler
+
+Slow Reader
+= Langsam-Leser
+
+Slow Learner
+= Langsam-Lerner
+
+Smoker
+= Raucher
+
+Speed Demon
+= Geschwindigkeitsdämon
+
+Stout
+= Stämmig
+
+Strong
+= Stark
+
+Sunday Driver
+= Sonntagsfahrer
+
+Thick-skinned
+= Dickhäutig
+
+Thin-skinned
+= Dünnhäutig
+
+Low Weight
+= Untergewichtig
+
+Unfit
+= Couch-Kartoffel
+
+Very Low Weight
+= Sehr Untergewichtig
+
+Puny
+= Schwach
+
+Weak Stomach
+= Magenleiden
+
+Slow Metabolism
+= Langsamer Stoffwechsel
+
+Fast Metabolism
+= Schneller Stoffwechsel
+
+Whittler
+= Schnitzer
+
+Bushcrafter
+= Wildniswissen
+
+Bite time
+= Bissdauer
+
+Bitten
+= Gebissen
+
+Bleeding
+= Blutend
+
+Bleeding time
+= Blutungsdauer
+
+Burn
+= Verbrennung
+
+Can't be combined with: {0}
+= Nicht kombinierbar mit: {0}
+
+Cut time
+= Schnittdauer
+
+Deep wound
+= Tiefe Wunde
+
+Deep wound time
+= Dauer der tiefen Wunde
+
+Fracture
+= Knochenbruch
+
+From the job, weight or mods: {0}
+= Durch Beruf, Gewicht oder Mods: {0}
+
+Positive traits
+= Positive Eigenschaften
+
+Negative traits
+= Negative Eigenschaften
+
+No wounds.
+= Keine Wunden.
+
+Scratch time
+= Kratzerdauer
+
+Scratched
+= Zerkratzt
+
+Stitch time
+= Nahtdauer
+
+Stitched
+= Genäht
+
+This character's traits can't be changed: the save is from an older version of the game.
+= Die Eigenschaften dieser Figur lassen sich nicht ändern: Der Spielstand stammt aus einer älteren Spielversion.
+
+Wounds
+= Wunden
+
+False infection
+= Falsche Infektion
+
+Broken glass
+= Glassplitter
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -2962,6 +3884,9 @@ Pick an item
 = Gegenstand wählen
 
 # src/games.rs
+
+Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
+= Spielbildschirm: Gegenstände mit Namen in jeder Tasche, Pixel und andere Währungen, Techs, Rezepte, das Schiff, Gesundheit und Nahrung
 
 Ammonomicon
 = Ammonomicon
@@ -6151,9 +7076,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Eine .pcsave aus AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (in zwei Teilen angezeigt: Name und Tag des Spielstands, dann der Spielzustand). Spiel vor dem Bearbeiten schließen.
 
-A character .json from AppData\\LocalLow\\Pugstorm\\Core Keeper\\Steam\\<id>\\saves. Skill experience, coins, health and inventory counts. Close the game before editing.
-= Eine Charakter-.json aus AppData\LocalLow\Pugstorm\Core Keeper\Steam\<id>\saves. Fertigkeitserfahrung, Münzen, Gesundheit und Inventarmengen. Spiel vor dem Bearbeiten schließen.
-
 A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources.
 = Eine map.wbox aus AppData\LocalLow\mkarpenko\WorldBox\saves\saveN (zlib-komprimiertes JSON, wird entpackt und wieder gepackt). Stufe, Erfahrung, Gesundheit, Hunger und Herrscherwerte jeder Einheit sowie die gelagerten Ressourcen des ersten Dorfes.
 
@@ -8398,8 +9320,8 @@ Attractor
 Attribute
 = Attribut
 
-Attribute levels top out at 20 without mods. Everything else about a duplicant is in the Values tab.
-= Attributsstufen sind ohne Mods auf 20 begrenzt. Alles andere zu einem Duplikanten steht im Reiter „Werte“.
+Attribute levels top out at 20 without mods.
+= Attributsstufen sind ohne Mods auf 20 begrenzt.
 
 Attribute points
 = Attributspunkte
@@ -14138,9 +15060,6 @@ Skills and personality go from 0 to 1000; every 100 is one point on the game's b
 
 Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all). Experience sets the driver level; the game works it out on load.
 = Fertigkeiten reichen von 0 bis 6; ADR sind die sechs Gefahrgutklassen als Bits (63 = alle). Erfahrung bestimmt die Fahrerstufe; das Spiel berechnet sie beim Laden.
-
-Skills learned
-= Erlernte Fertigkeiten
 
 Skills learned: {0} of 21
 = Erlernte Fertigkeiten: {0} von 21
@@ -26544,9 +27463,6 @@ Fall
 Pride
 = Pride
 
-A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World (.NET BinaryFormatter, read and written in place). Day, time played, time of day, weather, game mode, the amounts in every storage box and the learned and researched items. Close the game first.
-= Eine Welt-.rgd aus AppData\LocalLow\Redbeet Interactive\Raft\User\<id>\World (.NET BinaryFormatter, direkt gelesen und geschrieben). Tag, Spielzeit, Tageszeit, Wetter, Spielmodus, die Mengen in jeder Lagerkiste sowie die gelernten und erforschten Gegenstände. Zuerst das Spiel schließen.
-
 Time played
 = Spielzeit
 
@@ -27095,9 +28011,6 @@ Watcher
 
 save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four. Close the game first.
 = save_N.dat aus dem Speicherordner des Spiels unter AppData\\LocalLow (die eigene Kopie jedes Raums bleibt unverändert). Stufe, Erfahrung, Stufenpunkte, Gesundheit, Energie und die Attribute von Aletheia und Thirty-Four. Schließen Sie zuerst das Spiel.
-
-survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save (base64 and zlib are removed and put back; the Lua text inside is edited by name). Health, hunger, sanity, temperature and the day count. Close the game first.
-= survival_1 (2, 3) aus Documents\Klei\DoNotStarve\save (Base64 und zlib werden entfernt und wieder angewendet; der Lua-Text darin wird nach Namen bearbeitet). Gesundheit, Hunger, Verstand, Temperatur und Tageszähler. Zuerst das Spiel schließen.
 
 Phase of the day
 = Tagesphase
@@ -31496,9 +32409,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, food, water, sleep, the five skills and the day count
 = Spielansicht: Gesundheit, Nahrung, Wasser, Schlaf, die fünf Fertigkeiten und der Tageszähler
 
-Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON)
-= Spielansicht: Gesundheit, Hunger, Verstand, Temperatur, Überlebenszeit und der Tageszähler. Die base64- und zlib-Hülle wird entfernt und wieder angebracht, und der Lua-Text darin wird nach Namen bearbeitet (die ganze Welt öffnet sich zur Bearbeitung im Baum; das Profil öffnet sich als JSON)
-
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (needs the compression library of any installed game, the same way the game reads it)
 = Spielansicht: Gesundheit, Sauerstoff, Nahrung und Wasser mit ihren Maxima, das Spielerinventar und jeder Spind, jedes Fahrzeug und jeder Lagerbehälter, direkt im Spielstand geändert (benötigt die Komprimierungsbibliothek eines beliebigen installierten Spiels, so wie das Spiel sie liest)
 
@@ -31712,9 +32622,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled
 = Spielansicht: pg (Geld), der Schwierigkeitsgrad, Level, Erfahrung, HP und MP jedes Gruppenmitglieds, Spezialfähigkeitspunkte und die Charakterwerte-Steigerungen sowie wie viele von jedem Gegenstand im Beutel sind; der SAVE-Header und die zlib-Packung werden berücksichtigt
 
-Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has
-= Spielansicht: Pixel und andere Währungen, Gegenstandsanzahlen in jeder Tasche mit einer Schaltfläche Max. Herstellungsmaterialien (Erze, Barren, Stoff und andere Materialien des Basisspiels auf 1000), Gesundheit, Energie und Nahrung, Schiffslevel, Crewgröße und Tank, Tode und Spielzeit; jeder Wert wird einzeln neu geschrieben und der Rest der Datei bleibt erhalten. Early-Access-Charaktere (vor 1.0) öffnen sich mit dem, was ihr älteres Layout bietet
-
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS
 = Spielansicht: Spielzeit, Schichten, Begegnungen sowie Erfahrung und Dienststerne jedes Bezirks. Reines Unreal GVAS
 
@@ -31802,12 +32709,6 @@ Game screen: the budget, ingredient points, restaurant level, rating, seats and 
 Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened
 = Spielansicht: Level, Erfahrung, Trefferpunkte, Angriff und Verteidigung des Builders, die Mini-Medaillen, die Ausrüstung sowie die Gegenstands-IDs und Mengen der Taschen und des Beutels, aus der CMNDAT.BIN des Slots (die komprimierten Daten werden für Sie geöffnet und wieder versiegelt). Die Inseldateien werden nicht geöffnet
 
-Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts. Plain JSON
-= Spielansicht: Fertigkeitserfahrung, antike Münzen, maximale Gesundheit des Charakters und die Inventaranzahlen. Reines JSON
-
-Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing.
-= Spielansicht: Tag, Spielzeit, Tageszeit, Wetter und das Funkturm-Flag einer Welt (.rgd). Spielmodus, die Menge jedes Stapels in jeder Lagerkiste (mit Max. Handwerksmaterial) sowie die gelernten und erforschten Gegenstände. .NET BinaryFormatter, direkt gelesen und geschrieben; jeder andere Wert der Welt öffnet sich zur Bearbeitung im Baum. Ein zweiter Bildschirm für die Spielerdatei (RGD_Users.rgd im Ordner Player): Gesundheit, Hunger und Durst sowie Schnellleiste und Inventar nach Gegenstandsnamen in jeder Welt, mit „Max crafting materials“.
-
 Game screen: the difficulty rank points, New Game+ count and game time, every item and currency by its game code with its quantity, each weapon's level and unlock, and the perks. Items, weapons and perks use the game's codes because its text files aren't read. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = Spielansicht: die Schwierigkeitsrangpunkte, die New-Game+-Anzahl und die Spielzeit, jeder Gegenstand und jede Währung nach ihrem Spielcode mit ihrer Menge, Level und Freischaltung jeder Waffe sowie die Perks. Gegenstände, Waffen und Perks verwenden die Codes des Spiels, weil seine Textdateien nicht gelesen werden. Zuerst das Spiel schließen und Steam Cloud dafür ausschalten, sonst bringt Steam möglicherweise den alten Spielstand zurück
 
@@ -31819,9 +32720,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not
 = Spielansicht: der Alles-freigeschaltet-Schalter, die VS- und Sound-Optionen, der Grand-Prix-Fortschritt jedes Pokals, die mit allen dreißig Maschinen in jeder Klasse gewonnenen Pokale, die Time-Attack-Zeiten (fünf Plätze und die beste Runde) aller vierundzwanzig Strecken und die Death-Race-Zeit. Die Summe jedes Blocks wird beim Speichern neu berechnet; die .sra- und .srm-Spielstände des Emulators öffnen sich mit oder ohne vertauschte Wörter
-
-Game screen: the faction's cats (quick.save) and, in each squad's .platoon file, every member's attributes and skills, the health of each body part, blood, hunger, bleeding, lost or robotic limbs and the dead, unconscious and coma flags, with a button to max everyone's stats
-= Spielansicht: die Katzen der Fraktion (quick.save) und, in der .platoon-Datei jedes Trupps, Attribute und Fertigkeiten jedes Mitglieds, die Gesundheit jedes Körperteils, Blut, Hunger, Blutung, verlorene oder robotische Gliedmaßen sowie die Flags für tot, bewusstlos und Koma, mit einer Schaltfläche, um die Werte aller zu maximieren
 
 Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree)
 = Spielansicht: Geld und Kredit des Hofs aus farms.xml sowie Schwierigkeitsgrad, Spielregeln und Spielzeit aus careerSavegame.xml (reines XML, jeder Wert nach Namen im Baum)
@@ -33113,9 +34011,6 @@ Colonists' skills and passions, research and every silver stack can be changed. 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = Für Sie entschlüsselt; die MD5 des Spielstands wird neu berechnet und beim Speichern wieder verschlüsselt. Werte mit der Wertsuche bearbeiten.
 
-Duplicants, the map of every asteroid and rocket interior, world settings and rocket names can be changed; the rest of the colony is kept as it is.
-= Duplikanten, die Karte jedes Asteroiden und Raketeninneren, Welteinstellungen und Raketennamen lassen sich ändern; der Rest der Kolonie bleibt unverändert.
-
 Each facility's material stocks and the likes counter; the data's MD5 is written again on save.
 = Die Materialvorräte jeder Anlage und der Likes-Zähler; die MD5 der Daten wird beim Speichern neu geschrieben.
 
@@ -33970,17 +34865,11 @@ Game screen: level, experience, health, stamina and lives, karma, the day and wo
 Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was
 = Spielbildschirm: Geld der Kampagne, bestandene Level, Ruf bei jeder Fraktion sowie Erfahrung, Talentpunkte, Gehalt und Fertigkeiten der angeheuerten Crew. Die .save-Datei (ein gzip-Bündel aus U-Boot und Spielsitzung) wird geöffnet und wieder gepackt, das U-Boot bleibt dabei unverändert
 
-Body health (100 is unhurt)
-= Körpergesundheit (100 ist unverletzt)
-
 Boredom
 = Langeweile
 
 Food sickness
 = Übelkeit durch Essen
-
-Game screen: every character's hours survived, kills, weight and whether they are dead, hunger, thirst, tiredness and the other needs, pain, sickness and infection, the health of each body part, and every skill's level and experience, from players.db (Build 42)
-= Spielbildschirm: Stunden, Kills, Gewicht und Todesstatus jeder Figur, Hunger, Durst, Müdigkeit und die übrigen Bedürfnisse, Schmerz, Krankheit und Infektion, die Gesundheit jedes Körperteils sowie Stufe und Erfahrung jeder Fertigkeit, aus players.db (Build 42)
 
 Groin
 = Leiste
@@ -34012,9 +34901,6 @@ Lower torso
 Neck
 = Hals
 
-Needs (0 is best, 1 is worst; morale, sanity and endurance the other way round)
-= Bedürfnisse (0 ist am besten, 1 am schlechtesten; bei Moral, Verstand und Ausdauer umgekehrt)
-
 Pain
 = Schmerz
 
@@ -34039,9 +34925,6 @@ Right upper leg
 Sickness
 = Krankheit
 
-Skills (the game needs 75, 225, 525, 1275, 2775, 5775, 10275, 16275, 23775, 32775 experience for levels 1 to 10; Strength and Fitness need more)
-= Fertigkeiten (das Spiel braucht für Stufe 1 bis 10 jeweils 75, 225, 525, 1275, 2775, 5775, 10275, 16275, 23775, 32775 Erfahrung; Stärke und Fitness brauchen mehr)
-
 Survivor kills
 = Überlebende getötet
 
@@ -34065,9 +34948,6 @@ Zombie infection
 
 Zombie kills
 = Zombies getötet
-
-players.db from Zomboid\\Saves\\<mode>\\<save name> (the save's folder). Every character's hours survived, kills, weight and death flag, their needs and conditions, the health of each body part, and every skill's level and experience. Close the game first. To bring a dead character back, untick Dead and raise the body parts' health.
-= players.db aus Zomboid\Saves\<Modus>\<Spielstandname> (dem Ordner des Spielstands). Stunden, Kills, Gewicht und Todesstatus jeder Figur, ihre Bedürfnisse und Zustände, die Gesundheit jedes Körperteils sowie Stufe und Erfahrung jeder Fertigkeit. Schließe vorher das Spiel. Um eine tote Figur zurückzuholen, entferne das Häkchen bei „Tot“ und erhöhe die Gesundheit der Körperteile.
 
 # data/games: Epic Battle Fantasy 5, Road 96
 
@@ -36403,9 +37283,6 @@ Days into the season
 
 Days left in the season
 = Verbleibende Tage der Jahreszeit
-
-Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place
-= Spielbildschirm (Sitzungsdatei der Welt): vergangene Tage sowie die vergangenen und verbleibenden Tage der Jahreszeit; die eigene Datei eines Spielers: Gesundheit, Hunger, geistige Gesundheit, Temperatur, Nässe und die Anzahl jedes getragenen Stapels. Der reine Lua-Text wird an Ort und Stelle bearbeitet
 
 The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
 = Die neueste nummerierte Datei in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves für die Höhlen-Shard). Vergangene Tage sowie die vergangenen und verbleibenden Tage der Jahreszeit der Welt. Die eigene Datei eines Spielers (Gesundheit, Inventar) öffnet sich in einer eigenen Ansicht, und die .meta-Datei neben dem Spielstand behält den alten Tag für die Serverliste, bis das Spiel erneut speichert. Server (oder Spiel) vorher beenden.
@@ -42486,9 +43363,6 @@ Unique jumps found
 
 Unique jumps in the world
 = Stunt-Sprünge in der Welt
-
-The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
-= Die neueste nummerierte Datei im Ordner eines Spielers in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves, wenn der Spieler in den Höhlen ist). Gesundheit, Hunger, geistige Gesundheit, Temperatur und Nässe sowie die Anzahl jedes Stapels in den Taschen und in einem getragenen Rucksack. Der Text wird an Ort und Stelle geändert und das Längenfeld der Datei neu geschrieben. Server (oder Spiel) vorher beenden.
 
 This Terraria player was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the character in the current game and let the game save it once; it then opens on the game screen.
 = Dieser Terraria-Spieler wurde von einer Version vor 1.4 gespeichert (Dateiversion {0}) und wird daher als Hex angezeigt. Lade den Charakter im aktuellen Spiel und lass das Spiel ihn einmal speichern; danach öffnet er sich in der Spielansicht.

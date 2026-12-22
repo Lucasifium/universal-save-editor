@@ -182,6 +182,9 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
     if l.tag.is_some() && l.kind == Kind::B8 {
         return v.as_bool().map(|_| vec![]).ok_or_else(|| "tick or untick it".into());
     }
+    if l.tag.is_some() && l.kind == Kind::F32 {
+        return encode(&Leaf { tag: None, ..l.clone() }, v).map(|_| vec![]);
+    }
     if l.tag.is_some() && l.names.is_none() {
         let (lo, hi) = l.range.unwrap_or((0, 0));
         return int_in(v, lo.into(), hi.into(), "This value").map(|_| vec![]);
@@ -569,6 +572,18 @@ impl<'a> Builder<'a> {
         self.leaves.push(Leaf { at: 0, kind: Kind::I32, big_endian: false, range: Some((lo, hi)), names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: Some(tag.into()), bits: None, moves: false, follows: false });
         self.editable.insert(ptr, id);
         self.info(path, n);
+    }
+
+    /// A number the file doesn't hold yet, shown as 0: when it's changed, `tag` and the new number
+    /// go to the `Post` step, which adds it as a value of this `kind`.
+    pub fn missing(&mut self, path: &[&str], kind: Kind, hi: i64, tag: String) {
+        self.count(path, 0, 0, hi, tag);
+        if let Some(l) = self.leaves.last_mut() {
+            l.kind = kind;
+        }
+        if kind == Kind::F32 {
+            self.info(path, 0.0);
+        }
     }
 
     /// A box to tick for something the file doesn't hold yet (a spell to learn), now unticked:

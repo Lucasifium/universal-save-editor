@@ -68,7 +68,7 @@ Civ7	sample	public fixtures from the civ7-save-parser and Civ7Saves repositories
 Clicker Heroes	sample	public fixture from the clicker-heroes-save-decoder repository
 Content Warning	sample	public save from a save-sharing site
 Cookie Clicker	sample	public exported save text from a web-page repository
-Core Keeper	sample	public fixture from the core-keeper-save-editor repository
+CoreKeeper	sample	three public characters from GitHub, from an early version to the current one
 Crash Bandicoot	sample	public fixture from the game-tools-collection repository
 Crash Team Racing	sample	public fixture from the game-tools-collection repository
 CrossCode	sample	public saves from savegame.pro, decrypted with the game's fixed passphrase
@@ -125,6 +125,7 @@ ENDER LILIES: Quietus of the Knights	sample	public saves from a save-sharing sit
 Essentials	sample	public fixture from the pkmnz-save-editor repository
 EVERSPACE	sample	public saves from a save-sharing site
 EldenRing	sample	public fixture from the Game-Saves repository; summoning pools, colosseums and blessing levels also read on a public Shadow of the Erdtree era save (six character slots)
+Ark	sample	three public single-player worlds and characters from GitHub
 Astroneer	sample	public saves from GitHub and savegame.pro (2019, 2021, 2022 and 2026 versions)
 DysonSphere	sample	public saves from GitHub (versions 0.9.27 and 0.10.34)
 Enshrouded	sample	public characters from two open-source editors' test data (game versions before and after 1.0)
@@ -508,7 +509,7 @@ Darkwood	sample	public save pack from a save-sharing site (one PC profile)
 Big Ambitions	sample	public Early Access 0.7 save from a save-sharing repository
 Barotrauma	sample	public saves from a save-editor repository (two campaigns)
 Barotrauma (single player)	none	no public single-player save found; synthetic only
-Project Zomboid	sample	public players.db from the project-zomboid-save-editor repository (three characters)
+Zomboid	sample	public players.db from the project-zomboid-save-editor repository (three characters)
 Epic Battle Fantasy 5	sample	public save pack from a save-sharing site
 Road 96	sample	public save pack from a save-sharing site
 Amnesia: The Dark Descent	sample	public save pack from a save-sharing site
