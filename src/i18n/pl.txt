@@ -19504,9 +19504,6 @@ The save keeps the player's credits in {0} places; these are the values as the g
 The save lists 35 platform slots in order: Mother Base, then FOB 1 to 4, each Command, Combat, R&D, Base Development, Support, Intel, Medical (matches the in-game base screens). Not every FOB platform exists until built in the game.
 = Zapis zawiera 35 slotów platform w kolejności: Mother Base, potem FOB 1 do 4, każda z działami Dowodzenie, Walka, B+R, Rozwój bazy, Wsparcie, Wywiad, Medyczny (zgodnie z ekranami baz w grze). Nie wszystkie platformy FOB istnieją, dopóki nie zostaną zbudowane w grze.
 
-The save's MD5 is written again when you save.
-= Suma MD5 zapisu jest zapisywana ponownie przy zapisywaniu.
-
 The save's checksum is updated when you save.
 = Suma kontrolna zapisu jest aktualizowana przy zapisywaniu.
 
@@ -20364,9 +20361,6 @@ count
 
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt (items.txt zawiera przedmioty ze sklepu). Pieniądze są w markach. Potrzeby mieszczą się w zakresie od 0 (w porządku) do 100 (omdlenie); głód, pragnienie i resztę najlepiej ustawić nisko.
-
-drgs.dat. Plain JSON; close the game before editing.
-= drgs.dat. Zwykły JSON; zamknij grę przed edycją.
 
 e.g. Smithing
 = np. Smithing
@@ -46055,9 +46049,6 @@ A ticked entry is discovered, so it shows in the collection instead of as a ques
 A ticked entry has had its "new" badge seen, so the badge is gone.
 = Zaznaczony wpis ma już obejrzany znaczek „nowe”, więc znaczek znika.
 
-Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
-= Wpisy to własne identyfikatory gry (j_ jokery, v_ vouchery, b_ talie, c_ zużywalne, tag_ tagi). Wyświetlane są tylko wpisy, które już są w pliku; resztę gra doda przy zapisie.
-
 # Lua table kind name
 
 Lua table
@@ -54541,3 +54532,27 @@ Chaingun rounds
 
 Shurikens
 = Shurikeny
+
+Only entries already in the file are listed. The game adds the rest when it saves.
+= Na liście są tylko wpisy, które już są w pliku. Resztę gra dodaje przy zapisie.
+
+Vouchers
+= Vouchery
+
+Tags
+= Znaczniki
+
+Blinds
+= Blindy
+
+Editions
+= Edycje
+
+Enhancements
+= Ulepszenia kart
+
+Booster packs
+= Pakiety dodatkowe
+
+drgs.dat from the game's save folder. Close the game first.
+= drgs.dat z folderu zapisów gry. Najpierw zamknij grę.

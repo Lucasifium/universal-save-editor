@@ -19505,9 +19505,6 @@ The save keeps the player's credits in {0} places; these are the values as the g
 The save lists 35 platform slots in order: Mother Base, then FOB 1 to 4, each Command, Combat, R&D, Base Development, Support, Intel, Medical (matches the in-game base screens). Not every FOB platform exists until built in the game.
 = 存档按顺序列出 35 个平台栏位：母基地，然后是 FOB 1 至 4，每个都包含指挥、战斗、研发、基地开发、支援、情报、医疗（与游戏内基地界面一致）。FOB 平台需在游戏中建造后才会存在。
 
-The save's MD5 is written again when you save.
-= 存档的 MD5 会在保存时重新写入。
-
 The save's checksum is updated when you save.
 = 存档的校验和会在保存时更新。
 
@@ -20365,9 +20362,6 @@ count
 
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt（items.txt 保存商店物品）。金钱单位为马克。需求值范围 0（良好）到 100（昏厥）；饥饿、口渴等建议设得低一些。
-
-drgs.dat. Plain JSON; close the game before editing.
-= drgs.dat。纯 JSON；编辑前请关闭游戏。
 
 e.g. Smithing
 = 例如 Smithing
@@ -46046,9 +46040,6 @@ A ticked entry is discovered, so it shows in the collection instead of as a ques
 A ticked entry has had its "new" badge seen, so the badge is gone.
 = 勾选的条目已看过“新”提示，提示会消失。
 
-Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
-= 条目是游戏自己的 ID(j_ 小丑牌、v_ 优惠券、b_ 牌组、c_ 消耗牌、tag_ 标签)。只列出文件中已有的条目；其余的由游戏在保存时添加。
-
 # Lua table kind name
 
 Lua table
@@ -54532,3 +54523,27 @@ Chaingun rounds
 
 Shurikens
 = 手里剑
+
+Only entries already in the file are listed. The game adds the rest when it saves.
+= 只列出文件中已有的条目。其余条目由游戏在存档时添加。
+
+Vouchers
+= 优惠券
+
+Tags
+= 标签
+
+Blinds
+= 盲注
+
+Editions
+= 版本
+
+Enhancements
+= 增强
+
+Booster packs
+= 补充包
+
+drgs.dat from the game's save folder. Close the game first.
+= 游戏存档文件夹中的 drgs.dat。请先关闭游戏。

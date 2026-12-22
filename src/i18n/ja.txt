@@ -19499,9 +19499,6 @@ The save keeps the player's credits in {0} places; these are the values as the g
 The save lists 35 platform slots in order: Mother Base, then FOB 1 to 4, each Command, Combat, R&D, Base Development, Support, Intel, Medical (matches the in-game base screens). Not every FOB platform exists until built in the game.
 = セーブには35のプラットフォーム枠が順に並んでいます。マザーベース、次にFOB 1~4で、それぞれ指令、戦闘、研究開発、基地開発、支援、諜報、医療です(ゲーム内の基地画面に対応)。FOBの各プラットフォームはゲーム内で建設するまで存在しません。
 
-The save's MD5 is written again when you save.
-= セーブのMD5は保存時に書き直されます。
-
 The save's checksum is updated when you save.
 = セーブのチェックサムは保存時に更新されます。
 
@@ -20361,9 +20358,6 @@ count
 
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt（items.txt にショップのアイテムがあります）。お金の単位はマルクです。欲求は 0（良好）から 100（失神）までで、空腹や喉の渇きなどは低めに設定するのがおすすめです。
-
-drgs.dat. Plain JSON; close the game before editing.
-= drgs.dat。プレーンな JSON です。編集前にゲームを終了してください。
 
 e.g. Smithing
 = 例: Smithing
@@ -46040,9 +46034,6 @@ A ticked entry is discovered, so it shows in the collection instead of as a ques
 A ticked entry has had its "new" badge seen, so the badge is gone.
 = チェックした項目は「NEW」バッジを確認済みで、バッジは消えます。
 
-Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
-= 項目はゲーム自身のID(j_ ジョーカー、v_ バウチャー、b_ デッキ、c_ 消耗品、tag_ タグ)です。ファイルにすでにある項目だけが表示され、残りはゲームが保存時に追加します。
-
 # Lua table kind name
 
 Lua table
@@ -54682,3 +54673,27 @@ Chaingun rounds
 
 Shurikens
 = 手裏剣
+
+Only entries already in the file are listed. The game adds the rest when it saves.
+= ファイルにすでにある項目だけを表示しています。残りはゲームがセーブするときに追加されます。
+
+Vouchers
+= バウチャー
+
+Tags
+= タグ
+
+Blinds
+= ブラインド
+
+Editions
+= エディション
+
+Enhancements
+= 強化
+
+Booster packs
+= ブースターパック
+
+drgs.dat from the game's save folder. Close the game first.
+= ゲームのセーブフォルダーにある drgs.dat。先にゲームを閉じてください。

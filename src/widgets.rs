@@ -210,10 +210,11 @@ pub fn display(v: &Value) -> String {
 }
 
 /// [`display`] for showing to the user: whole numbers with their digits grouped and decimals
-/// with the language's mark, as the number boxes show them. Searching compares against
+/// in full with the language's mark, so that two values that differ never read the same. Searching compares against
 /// [`display`], which stays as the file has it.
 pub fn display_shown(v: &Value) -> String {
     match v {
+        Value::Number(n) if n.is_f64() => crate::number_input::edit_text(n, crate::number_input::locale()),
         Value::Number(n) => number_shown(n),
         Value::Array(a) => trf("list of {0}", &[&a.len()]),
         Value::Object(m) => trf("group of {0}", &[&m.len()]),
@@ -504,10 +505,11 @@ pub fn real_cap(opts: &EditOpts, ptr: &str) -> Option<(Value, Value)> {
 }
 
 /// The limit shown faintly after a field's box ("9,999"), with its value: none for a type's own
-/// range or an on/off field kept as 0 or 1. Screens that lay out columns of fields measure it.
+/// range, an on/off field kept as 0 or 1, or a limit so high that it only keeps the number
+/// inside its field ("999,999,999"). Screens that lay out columns of fields measure it.
 pub fn cap_shown(tree: Option<&crate::tree::TreeDoc>, ptr: &str) -> Option<(Value, String)> {
     let (lo, hi) = tree.and_then(|t| t.range(ptr)).filter(|(lo, hi)| !crate::number_input::is_type_range(lo, hi))?;
-    if !hi.as_f64().is_some_and(|h| h > 1.0) || crate::number_input::is_bit_width(&lo, &hi) {
+    if !hi.as_f64().is_some_and(|h| h > 1.0 && h < 1e8) || crate::number_input::is_bit_width(&lo, &hi) {
         return None;
     }
     let text = match &hi {
@@ -522,21 +524,39 @@ pub fn cap_shown(tree: Option<&crate::tree::TreeDoc>, ptr: &str) -> Option<(Valu
 }
 
 /// How a number reads in a box that is not being typed in: whole numbers from 10,000 up with
-/// their digits grouped by the interface language's separator. Display only.
+/// their digits grouped by the interface language's separator, decimals rounded. Display only.
 pub fn number_shown(n: &serde_json::Number) -> String {
     let plain = number_text(n);
     if n.is_i64() || n.is_u64() {
         crate::number_input::group_digits(&plain, crate::number_input::group_separator())
     } else {
         // Decimals with the language's own mark ("2,5" in German), as the box shows them while typing.
-        crate::number_input::edit_text(n, crate::number_input::locale())
+        // Long ones are rounded ("253,462.42", "57.14", "0.1469"); the box has them all when typed in.
+        let loc = crate::number_input::locale();
+        let Some(x) = n.as_f64().filter(|x| x.is_finite() && x.abs() < 1e15) else {
+            return crate::number_input::edit_text(n, loc);
+        };
+        let rounded = if x.abs() >= 1.0 { format!("{x:.2}") } else { format!("{x:.4}") };
+        let rounded = rounded.trim_end_matches('0').trim_end_matches('.');
+        // A value too small for four decimals keeps them all: it must not read as 0.
+        if x != 0.0 && matches!(rounded, "0" | "-0") {
+            return crate::number_input::edit_text(n, loc);
+        }
+        let (whole, part) = rounded.split_once('.').unwrap_or((rounded, ""));
+        let whole = crate::number_input::group_digits(whole, loc.group);
+        if part.is_empty() { whole } else { format!("{whole}{}{part}", loc.decimal) }
     }
 }
 
 /// Hover text for a value: the range the save file accepts (numbers) and a risk note.
 fn hover_extra(opts: &EditOpts, ptr: &str, v: &Value) -> Option<String> {
     let mut lines: Vec<String> = vec![];
-    if matches!(v, Value::Number(_)) {
+    if let Value::Number(n) = v {
+        // A rounded decimal in full.
+        let full = display_shown(v);
+        if n.is_f64() && full.len() > number_shown(n).len() {
+            lines.push(full);
+        }
         // Only a real limit: a storage type's range is noise ("-2147483648 to 2147483647").
         if let Some((lo, hi)) = real_cap(opts, ptr) {
             lines.push(trf("The save file accepts {0} to {1} (the game may expect less). Right-click for Max.", &[&display(&lo), &display(&hi)]));
@@ -576,7 +596,19 @@ fn name_box(resp: Response, opts: &EditOpts) -> Response {
 fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32, opts: &EditOpts) -> (Option<Value>, Option<Response>) {
     if !editable {
         let why = opts.tree.map(|t| t.read_only_reason(id_src)).filter(|w| !w.is_empty()).unwrap_or_else(|| tr("Read-only: this value can't be edited safely").into());
-        let r = ui.label(RichText::new(display(v)).weak().italics()).on_hover_text(why);
+        let (text, why) = match v {
+            Value::Number(n) if n.is_f64() => {
+                let (short, full) = (number_shown(n), display_shown(v));
+                let why = if full.len() > short.len() { format!("{full}\n{why}") } else { why };
+                (short, why)
+            }
+            _ => (display_shown(v), why),
+        };
+        // A long line goes on below instead of running out of the window; a narrow cell scrolls.
+        let room = ui.available_width();
+        let long = room >= 160.0 && ui.fonts(|f| f.layout_no_wrap(text.clone(), egui::TextStyle::Body.resolve(ui.style()), Color32::WHITE).size().x) > room;
+        let label = egui::Label::new(RichText::new(text).weak().italics());
+        let r = ui.add(if long { label.wrap() } else { label }).on_hover_text(why);
         return (None, Some(r));
     }
     match v {
@@ -744,6 +776,20 @@ mod tests {
             assert!(!shown.contains(['\n', '\r']), "one-line box must not see raw breaks");
             assert_eq!(unescape_breaks(&shown), s);
         }
+    }
+
+    #[test]
+    fn long_decimals_are_rounded_for_reading_only() {
+        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
+        let shown = |x: f64| number_shown(serde_json::json!(x).as_number().unwrap());
+        for (x, text) in [(253462.4219, "253,462.42"), (57.142857, "57.14"), (0.14691, "0.1469"), (-2.5, "-2.5"), (3.0, "3"), (0.0, "0"), (2.999999, "3")] {
+            assert_eq!(shown(x), text, "{x}");
+        }
+        // Too small for four decimals: never shown as nothing.
+        assert!(shown(0.00001).ends_with(|c: char| c != '0') && shown(-0.00001).starts_with('-'));
+        // Before and after an edit read differently however small the step.
+        assert_ne!(display_shown(&Value::from(1.00001)), display_shown(&Value::from(1.00002)));
     }
 
     #[test]

@@ -19509,9 +19509,6 @@ The save keeps the player's credits in {0} places; these are the values as the g
 The save lists 35 platform slots in order: Mother Base, then FOB 1 to 4, each Command, Combat, R&D, Base Development, Support, Intel, Medical (matches the in-game base screens). Not every FOB platform exists until built in the game.
 = La sauvegarde liste 35 emplacements de plateforme dans l'ordre : Mother Base, puis FOB 1 à 4, chacune avec Commandement, Combat, R&D, Développement de base, Soutien, Renseignement, Médical (correspond aux écrans de base du jeu). Toutes les plateformes FOB n'existent pas tant qu'elles ne sont pas construites en jeu.
 
-The save's MD5 is written again when you save.
-= Le MD5 de la sauvegarde est réécrit à l'enregistrement.
-
 The save's checksum is updated when you save.
 = La somme de contrôle de la sauvegarde est mise à jour à l'enregistrement.
 
@@ -20371,9 +20368,6 @@ count
 
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt (items.txt contient les objets de la boutique). L'argent est en marks. Les besoins vont de 0 (bien) à 100 (évanouissement) ; mieux vaut garder la faim, la soif et le reste bas.
-
-drgs.dat. Plain JSON; close the game before editing.
-= drgs.dat. JSON brut ; fermez le jeu avant de modifier.
 
 e.g. Smithing
 = p. ex. Smithing
@@ -46053,9 +46047,6 @@ A ticked entry is discovered, so it shows in the collection instead of as a ques
 A ticked entry has had its "new" badge seen, so the badge is gone.
 = Une entrée cochée a vu sa pastille « nouveau » : la pastille disparaît.
 
-Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
-= Les entrées sont les identifiants du jeu (j_ jokers, v_ bons, b_ decks, c_ consommables, tag_ tags). Seules les entrées déjà dans le fichier sont listées ; le jeu ajoute le reste en sauvegardant.
-
 # Lua table kind name
 
 Lua table
@@ -54693,3 +54684,27 @@ Chaingun rounds
 
 Shurikens
 = Shurikens
+
+Only entries already in the file are listed. The game adds the rest when it saves.
+= Seules les entrées déjà présentes dans le fichier sont listées. Le jeu ajoute les autres quand il sauvegarde.
+
+Vouchers
+= Coupons
+
+Tags
+= Badges
+
+Blinds
+= Blindes
+
+Editions
+= Éditions
+
+Enhancements
+= Améliorations
+
+Booster packs
+= Paquets Booster
+
+drgs.dat from the game's save folder. Close the game first.
+= drgs.dat, dans le dossier de sauvegarde du jeu. Fermez d'abord le jeu.

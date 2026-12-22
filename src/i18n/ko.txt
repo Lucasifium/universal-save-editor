@@ -19504,9 +19504,6 @@ The save keeps the player's credits in {0} places; these are the values as the g
 The save lists 35 platform slots in order: Mother Base, then FOB 1 to 4, each Command, Combat, R&D, Base Development, Support, Intel, Medical (matches the in-game base screens). Not every FOB platform exists until built in the game.
 = 이 세이브는 플랫폼 슬롯 35개를 순서대로 나열합니다. Mother Base, 이어서 FOB 1~4이며 각각 Command, Combat, R&D, Base Development, Support, Intel, Medical입니다 (게임 내 기지 화면과 일치). 게임에서 건설하기 전에는 모든 FOB 플랫폼이 존재하지는 않습니다.
 
-The save's MD5 is written again when you save.
-= 저장할 때 세이브의 MD5가 다시 기록됩니다.
-
 The save's checksum is updated when you save.
 = 저장할 때 세이브의 체크섬이 갱신됩니다.
 
@@ -20364,9 +20361,6 @@ count
 
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt입니다(items.txt에는 상점 아이템이 들어 있습니다). 돈은 마르크 단위입니다. 욕구는 0(양호)에서 100(기절)까지이며, 배고픔, 갈증 등은 낮게 설정하는 것이 좋습니다.
-
-drgs.dat. Plain JSON; close the game before editing.
-= drgs.dat입니다. 일반 JSON이므로 편집하기 전에 게임을 종료하세요.
 
 e.g. Smithing
 = 예: Smithing
@@ -46055,9 +46049,6 @@ A ticked entry is discovered, so it shows in the collection instead of as a ques
 A ticked entry has had its "new" badge seen, so the badge is gone.
 = 체크한 항목은 "새로움" 뱃지를 확인한 것으로 처리되어 뱃지가 사라집니다.
 
-Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
-= 항목은 게임 자체의 ID입니다(j_ 조커, v_ 바우처, b_ 덱, c_ 소모품, tag_ 태그). 파일에 이미 있는 항목만 표시되며, 나머지는 게임이 저장할 때 추가합니다.
-
 # Lua table kind name
 
 Lua table
@@ -54697,3 +54688,27 @@ Chaingun rounds
 
 Shurikens
 = 수리검
+
+Only entries already in the file are listed. The game adds the rest when it saves.
+= 파일에 이미 있는 항목만 표시됩니다. 나머지는 게임이 저장할 때 추가합니다.
+
+Vouchers
+= 바우처
+
+Tags
+= 태그
+
+Blinds
+= 블라인드
+
+Editions
+= 에디션
+
+Enhancements
+= 강화
+
+Booster packs
+= 부스터 팩
+
+drgs.dat from the game's save folder. Close the game first.
+= 게임 저장 폴더의 drgs.dat입니다. 먼저 게임을 종료하세요.

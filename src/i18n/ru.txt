@@ -19504,9 +19504,6 @@ The save keeps the player's credits in {0} places; these are the values as the g
 The save lists 35 platform slots in order: Mother Base, then FOB 1 to 4, each Command, Combat, R&D, Base Development, Support, Intel, Medical (matches the in-game base screens). Not every FOB platform exists until built in the game.
 = Сохранение перечисляет 35 слотов платформ по порядку: Mother Base, затем FOB 1–4, в каждой Command, Combat, R&D, Base Development, Support, Intel, Medical (соответствует внутриигровым экранам баз). Не каждая платформа FOB существует, пока её не построят в игре.
 
-The save's MD5 is written again when you save.
-= MD5 сохранения записывается заново при сохранении.
-
 The save's checksum is updated when you save.
 = Контрольная сумма сохранения обновляется при сохранении.
 
@@ -20364,9 +20361,6 @@ count
 
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt (items.txt содержит предметы магазина). Деньги указаны в марках. Потребности меняются от 0 (в порядке) до 100 (потеря сознания); голод, жажду и остальное лучше установить низкими.
-
-drgs.dat. Plain JSON; close the game before editing.
-= drgs.dat. Обычный JSON; закройте игру перед редактированием.
 
 e.g. Smithing
 = напр., Smithing
@@ -46052,9 +46046,6 @@ A ticked entry is discovered, so it shows in the collection instead of as a ques
 A ticked entry has had its "new" badge seen, so the badge is gone.
 = У отмеченной записи значок «новое» просмотрен, поэтому значок исчезает.
 
-Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
-= Записи — это собственные идентификаторы игры (j_ джокеры, v_ ваучеры, b_ колоды, c_ расходники, tag_ теги). Показаны только записи, уже имеющиеся в файле; остальные игра добавит при сохранении.
-
 # Lua table kind name
 
 Lua table
@@ -54538,3 +54529,27 @@ Chaingun rounds
 
 Shurikens
 = Сюрикены
+
+Only entries already in the file are listed. The game adds the rest when it saves.
+= Показаны только записи, которые уже есть в файле. Остальные игра добавляет при сохранении.
+
+Vouchers
+= Ваучеры
+
+Tags
+= Метки
+
+Blinds
+= Блайнды
+
+Editions
+= Издания
+
+Enhancements
+= Улучшения карт
+
+Booster packs
+= Бустеры
+
+drgs.dat from the game's save folder. Close the game first.
+= drgs.dat из папки сохранений игры. Сначала закройте игру.

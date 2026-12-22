@@ -1239,6 +1239,23 @@ impl GameCtx<'_> {
         Some((widest + sp.icon_width + sp.icon_spacing + 2.0 * sp.button_padding.x + 4.0).ceil())
     }
 
+    /// The width a column of number and text boxes needs so that all of them line up: that of the
+    /// longest value at `paths` that can be edited, within reason.
+    pub fn box_width<'p>(&self, ui: &Ui, paths: impl IntoIterator<Item = &'p str>) -> f32 {
+        let font = egui::TextStyle::Body.resolve(ui.style());
+        let longest = paths
+            .into_iter()
+            .filter(|p| self.can_edit(p))
+            .filter_map(|p| match self.get(p)? {
+                Value::Number(n) => Some(widgets::number_shown(n)),
+                Value::String(s) => Some(s.chars().take(40).collect()),
+                _ => None,
+            })
+            .map(|t| ui.fonts(|f| f.layout_no_wrap(t, font.clone(), Color32::WHITE).size().x))
+            .fold(0.0, f32::max);
+        (longest + 20.0).ceil().min(160.0)
+    }
+
     /// `editor`, whose controls are named `name` for a screen reader.
     pub fn editor_named(&mut self, ui: &mut Ui, p: &str, width: f32, name: &str) {
         self.editor_as(ui, p, width, name, true);
@@ -1583,9 +1600,9 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
     let facts: Vec<_> = header_facts(ui).into_iter().filter(|(c, _, _)| !(tiles_have_time && c == play_time)).collect();
     // The play time shown at the right isn't repeated in the subtitle ("5.9 hours played").
     let subtitle = if facts.iter().any(|(c, _, _)| *c == play_time) { without_hours_played(subtitle) } else { subtitle.to_string() };
-    // A short subtitle (class, difficulty) is drawn in the screen's colour; a longer one is a
-    // description of the screen, easier to read in the normal text colour.
-    let long_subtitle = subtitle.chars().count() > 120;
+    // A short subtitle (class, difficulty) is drawn in the screen's colour; a longer one or a
+    // full sentence describes the screen, easier to read in the normal text colour.
+    let long_subtitle = subtitle.chars().count() > 120 || subtitle.trim_end().ends_with(['.', '\u{3002}']);
     let fill = blend(ui.visuals().window_fill, accent, 0.08);
     let resp = egui::Frame::none().fill(fill).inner_margin(egui::Margin::symmetric(18.0, 14.0)).show(ui, |ui| {
         ui.set_width(ui.available_width());

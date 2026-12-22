@@ -19504,9 +19504,6 @@ The save keeps the player's credits in {0} places; these are the values as the g
 The save lists 35 platform slots in order: Mother Base, then FOB 1 to 4, each Command, Combat, R&D, Base Development, Support, Intel, Medical (matches the in-game base screens). Not every FOB platform exists until built in the game.
 = Kayıt, 35 platform slotunu sırayla listeler: Mother Base, sonra FOB 1 ile 4; her biri Komuta, Muharebe, Ar-Ge, Üs Geliştirme, Destek, İstihbarat, Tıp (oyundaki üs ekranlarıyla eşleşir). Her FOB platformu, oyunda inşa edilene kadar mevcut değildir.
 
-The save's MD5 is written again when you save.
-= Kaydın MD5'i kaydettiğinizde yeniden yazılır.
-
 The save's checksum is updated when you save.
 = Kaydın sağlama toplamı kaydettiğinizde güncellenir.
 
@@ -20364,9 +20361,6 @@ count
 
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt (items.txt mağaza eşyalarını içerir). Para mark cinsindendir. İhtiyaçlar 0 (iyi) ile 100 (bayılma) arasındadır; açlık, susuzluk ve diğerlerini düşük ayarlamak en iyisidir.
-
-drgs.dat. Plain JSON; close the game before editing.
-= drgs.dat. Düz JSON; düzenlemeden önce oyunu kapatın.
 
 e.g. Smithing
 = örn. Smithing
@@ -46052,9 +46046,6 @@ A ticked entry is discovered, so it shows in the collection instead of as a ques
 A ticked entry has had its "new" badge seen, so the badge is gone.
 = İşaretli bir girişin "yeni" rozeti görülmüştür; rozet kaybolur.
 
-Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
-= Girişler oyunun kendi kimlikleridir (j_ jokerler, v_ kuponlar, b_ desteler, c_ sarf malzemeleri, tag_ etiketler). Yalnızca dosyada zaten bulunan girişler listelenir; kalanını oyun kaydederken ekler.
-
 # Lua table kind name
 
 Lua table
@@ -54538,3 +54529,27 @@ Chaingun rounds
 
 Shurikens
 = Şurikenler
+
+Only entries already in the file are listed. The game adds the rest when it saves.
+= Yalnızca dosyada zaten bulunan girdiler listelenir. Oyun kalanları kaydederken ekler.
+
+Vouchers
+= Kuponlar
+
+Tags
+= Etiketler
+
+Blinds
+= Kör bahisler
+
+Editions
+= Sürümler
+
+Enhancements
+= Geliştirmeler
+
+Booster packs
+= Destek paketleri
+
+drgs.dat from the game's save folder. Close the game first.
+= Oyunun kayıt klasöründeki drgs.dat. Önce oyunu kapatın.

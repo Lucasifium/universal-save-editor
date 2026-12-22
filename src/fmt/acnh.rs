@@ -398,7 +398,15 @@ fn parse_island(d: &[u8], l: &Layout) -> TreeDoc {
     let mut b = Builder::new(d);
     b.named(&["Island", "Hemisphere"], weather, Kind::U8, &["Northern", "Southern"]);
     b.named(&["Island", "Airport colour"], airport, Kind::U8, &["Blue", "Yellow", "Orange", "Green"]);
-    let fruits: Vec<(String, u64)> = FRUITS.iter().map(|&f| (item_name(f), u64::from(f))).collect();
+    let fruits: Vec<(String, u64)> = FRUITS
+        .iter()
+        .map(|&f| {
+            let mut name = item_name(f);
+            if let Some(first) = name.get_mut(..1) {
+                first.make_ascii_uppercase();
+            }
+            (name, u64::from(f))
+        }).collect();
     b.pick(&["Island", "Native fruit"], fruit, Kind::U16, &fruits);
     b.named(&["Island", "Native flower"], flower, Kind::U8, &FLOWERS);
 

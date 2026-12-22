@@ -3509,6 +3509,8 @@ pub fn death_stranding2(ui: &mut Ui, cx: &mut GameCtx) {
     if names.is_empty() {
         return;
     }
+    let stocks: Vec<String> = names.iter().flat_map(|n| crate::fmt::ds2::MATERIALS.map(|m| join(&join("/Facilities", n), m))).collect();
+    let width = cx.box_width(ui, stocks.iter().map(String::as_str)).max(72.0);
     panel(ui, "Facility material stocks", |ui| {
         egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("ds2_s").show_locked(ui, |ui| {
             egui::Grid::new("ds2_g").striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
@@ -3523,7 +3525,7 @@ pub fn death_stranding2(ui: &mut Ui, cx: &mut GameCtx) {
                     ui.label(n); // i18n-ok: a name or value from the save, or already translated
                     cx.compact(ui, &join(&p, "Connection level"), 40.0);
                     for m in crate::fmt::ds2::MATERIALS {
-                        cx.compact(ui, &join(&p, m), 72.0);
+                        cx.compact(ui, &join(&p, m), width);
                     }
                     ui.end_row();
                 }
@@ -3532,7 +3534,6 @@ pub fn death_stranding2(ui: &mut Ui, cx: &mut GameCtx) {
         ui.weak(tr("Facilities you have found or connected, with the materials stored at each. Connection level runs 0\u{2013}5."));
         super::crafting::offer(super::Game::DeathStranding2, ui, cx);
     });
-    ui.weak(tr("The save's MD5 is written again when you save."));
 }
 
 // ------------------------------------------------------------------ Death Stranding
