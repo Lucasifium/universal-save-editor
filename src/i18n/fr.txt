@@ -797,6 +797,174 @@ Passive items
 The guns and items you have come across. Ticking one here doesn't put it in shops or chests while it is still locked.
 = Les armes et objets que vous avez croisés. En cocher un ici ne le met pas dans les boutiques ou les coffres s'il n'est pas débloqué.
 
+# src/game_ui/palworld.rs
+
+Storage {0}
+= Stockage {0}
+
+item name
+= nom de l'objet
+
+The save doesn't say whose storage is whose: filter by an item you hold to find yours. Eggs, key items and gear aren't listed.
+= La sauvegarde ne dit pas à qui appartient chaque stockage : filtrez par un objet que vous avez pour trouver le vôtre. Les œufs, les objets clés et l'équipement ne sont pas listés.
+
+Raises the ores, ingots, wood, seeds, Pal drops and crafted parts already in this world's inventories and storage to 9,999 each, the most the game keeps in one stack. Every player and base is included. Gold, eggs, key items, food and gear are left alone.
+= Porte les minerais, lingots, bois, graines, butins de Pals et pièces fabriquées déjà présents dans les inventaires et stockages de ce monde à 9 999 chacun, le maximum d'une pile dans le jeu. Tous les joueurs et toutes les bases sont inclus. L'or, les œufs, les objets clés, la nourriture et l'équipement ne changent pas.
+
+Raises the ores, ingots and parts already in your inventory and storage containers to their stack size (100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.
+= Porte les minerais, lingots et pièces déjà dans votre inventaire et vos conteneurs à leur taille de pile (100 pour les minerais et lingots, 200 ou 500 pour la plupart des pièces). Les fluides, objets radioactifs, pièces de l'ascenseur spatial, restes de créatures, munitions, équipements, limaces électriques et artefacts ne changent pas, tout comme le dépôt dimensionnel.
+
+# src/fmt/satisfactory.rs
+
+Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.
+= Les matériaux déjà présents quelque part dans votre monde peuvent être ajoutés à un emplacement vide de votre inventaire ou d'un conteneur.
+
+Pick an item from the list.
+= Choisissez un objet dans la liste.
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, materials added to empty slots, Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2
+= Écran de jeu : les objets de votre inventaire et de chaque conteneur (quantités jusqu'à la taille de pile, matériaux ajoutés aux emplacements vides, matériaux au maximum), le dépôt dimensionnel, les jalons débloqués, les recherches MAM, les recettes alternatives, les achats de la boutique AWESOME et les limaces ramassées. Sauvegardes de l'Update 6 à la 1.2
+
+# src/game_ui/sotf.rs
+
+Bring back {0}
+= Ramener {0} à la vie
+
+Heal {0}
+= Soigner {0}
+
+Befriend {0}
+= Gagner l'amitié de {0}
+
+Adds one of this item. Set the count in the list afterwards.
+= Ajoute un exemplaire de cet objet. Réglez ensuite la quantité dans la liste.
+
+Affection to 100, with no fear or anger left.
+= Affection à 100, sans peur ni colère.
+
+Alive again with full health, energy and water.
+= De nouveau en vie, avec santé, énergie et hydratation au maximum.
+
+Already full.
+= Déjà au maximum.
+
+Also untick the death in GameStateSaveData.json, in the same folder. The game reads both files.
+= Décochez aussi la mort dans GameStateSaveData.json, dans le même dossier. Le jeu lit les deux fichiers.
+
+Anger
+= Colère
+
+Each goes from 0 to 100. The save leaves out the ones that are 0.
+= Chaque valeur va de 0 à 100. La sauvegarde omet celles qui sont à 0.
+
+Fear
+= Peur
+
+Health, energy and hydration to 100.
+= Santé, énergie et hydratation à 100.
+
+Kelvin
+= Kelvin
+
+Virginia
+= Virginia
+
+Kelvin and Virginia aren't in this save yet.
+= Kelvin et Virginia ne sont pas encore dans cette sauvegarde.
+
+Kelvin is dead
+= Kelvin est mort
+
+Virginia is dead
+= Virginia est morte
+
+SaveData.json. How Kelvin and Virginia are doing.
+= SaveData.json. Comment vont Kelvin et Virginia.
+
+PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (open one file at a time)
+= PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (ouvrez un fichier à la fois)
+
+The survivor's needs and inventory are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= Les besoins et l'inventaire du survivant sont affichés ; le reste de la sauvegarde reste tel quel. Une quantité maximale de -1 signifie que le jeu ne fixe pas de limite.
+
+Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name, and more to add), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. SaveData.json has Kelvin and Virginia: their health, energy and affection, and a button that brings them back if they died
+= Écrans pour PlayerStateSaveData.json (santé, endurance, hydratation, repos, force) et PlayerInventorySaveData.json (objets transportés par nom, et d'autres à ajouter), avec un bouton qui remplit rondins, bâtons, pierres, os, tissu, fil, corde, feuilles et autres matériaux jusqu'aux limites de transport du jeu. SaveData.json contient Kelvin et Virginia : leur santé, leur énergie et leur affection, et un bouton qui les ramène à la vie s'ils sont morts
+
+# src/game_ui/simple/specs/part_02.rs (The Forest)
+
+Fullness (%)
+= Satiété (%)
+
+Thirst (%)
+= Soif (%)
+
+Flashlight battery
+= Batterie de la lampe torche
+
+The __RESUME__ file of a single-player or multiplayer slot. Set an amount under Add items to carry something new; story items aren't listed.
+= Le fichier __RESUME__ d'un emplacement solo ou multijoueur. Indiquez une quantité sous Ajouter des objets pour porter quelque chose de nouveau ; les objets de l'histoire ne sont pas listés.
+
+Game screen: health, stamina, energy, fullness, thirst, sanity and strength, every item the player carries with the game's own limit, more than 80 tools, weapons, foods and materials to add, and a Max crafting materials button
+= Écran du jeu : santé, endurance, énergie, satiété, soif, santé mentale et force, chaque objet porté avec la limite du jeu, plus de 80 outils, armes, aliments et matériaux à ajouter, et un bouton pour mettre les matériaux d'artisanat au maximum
+
+# src/game_ui/survival.rs (Subnautica)
+
+Add one
+= Ajouter un
+
+Batteries
+= Batteries
+
+Charge all batteries
+= Recharger toutes les batteries
+
+Every battery is full.
+= Toutes les batteries sont pleines.
+
+Every blueprint is learned.
+= Tous les plans sont appris.
+
+Fill the free cells
+= Remplir les cases libres
+
+Fills the battery in every tool you carry.
+= Remplit la batterie de chaque outil que vous portez.
+
+Filter blueprints…
+= Filtrer les plans…
+
+Learn all blueprints
+= Apprendre tous les plans
+
+Learns every blueprint in the list.
+= Apprend tous les plans de la liste.
+
+Items can't be added here: the size of something you carry isn't known.
+= Impossible d'ajouter des objets ici : la taille d'un objet que vous portez est inconnue.
+
+Materials and supplies can be changed into each other. Tools, equipment and anything tied to the story stay as they are.
+= Les matériaux et les provisions peuvent être échangés entre eux. Les outils, l'équipement et tout ce qui touche à l'histoire restent tels quels.
+
+The Neptune rocket and other story blueprints aren't listed.
+= La fusée Neptune et les autres plans liés à l'histoire ne figurent pas dans la liste.
+
+{0} of {1} cells free
+= {0} cases libres sur {1}
+
+{0} of {1} learned
+= {0} appris sur {1}
+
+{0} items carried
+= {0} objets portés
+
+Health, food, the inventory and blueprints are in scene-objects.bin next to this file.
+= La santé, la nourriture, l'inventaire et les plans se trouvent dans scene-objects.bin, à côté de ce fichier.
+
+Game screen: health, food, water and oxygen, battery charge, the inventory with 41 materials and supplies to add by name, over 100 blueprints and the game mode
+= Écran du jeu : santé, nourriture, eau et oxygène, charge des batteries, l'inventaire avec 41 matériaux et provisions à ajouter par leur nom, plus de 100 plans et le mode de jeu
+
+Game screen: health, food, water and oxygen, battery charge and the game mode
+= Écran du jeu : santé, nourriture, eau et oxygène, charge des batteries et le mode de jeu
 # src/game_ui/darkest.rs
 
 A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
@@ -2518,6 +2686,22 @@ Pick a Persona in the empty place to add it, or None to let the last one go. The
 Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
 = Rien n'a été enregistré : une modification décochée ne peut pas être annulée tant qu'une autre reste. Décochez les deux ou utilisez Annuler.
 
+# src/game_ui/terraria.rs
+
+Angler quests completed
+= Quêtes du pêcheur terminées
+
+Golf score
+= Score de golf
+
+# src/games.rs
+
+Game screen: gold, Qi Gems, health, energy, skills, professions, friendships and farm details. Put items in the backpack by name (version 1.6), fill crafting materials to 999, and change recipes, collections, Community Center bundles and mail flags. The load menu's summary file (SaveGameInfo) follows your edits.
+= Écran de jeu : or, gemmes Qi, santé, énergie, compétences, métiers, amitiés et détails de la ferme. Mettez des objets dans le sac par leur nom (version 1.6), remplissez les matériaux de fabrication jusqu'à 999 et modifiez les recettes, les collections, les paquets du centre communautaire et les marques de courrier. Le fichier de résumé du menu de chargement (SaveGameInfo) suit vos modifications.
+
+Game screen for characters saved with profile versions 33 to 47: health, stamina, skills, looks and the Forsaken power. Add, swap or remove items by name and set their stack, quality and durability up to what the game allows (gold is Coins). Buttons repair or upgrade all your gear, fill the crafting materials you carry, and unlock every recipe, material, trophy and biome. A character whose layout isn't recognised opens read-only.
+= Écran pour les personnages aux versions de profil 33 à 47 : santé, endurance, compétences, apparence et pouvoir des Abandonnés. Ajoutez, changez ou retirez des objets par leur nom et réglez leur pile, leur qualité et leur durabilité jusqu'à la limite du jeu (l'or, ce sont les pièces). Des boutons réparent ou améliorent tout l'équipement, remplissent les matériaux de fabrication portés et débloquent toutes les recettes, tous les matériaux, trophées et biomes. Un personnage dont la structure n'est pas reconnue s'ouvre en lecture seule.
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.
@@ -4072,9 +4256,6 @@ Class perks
 Clip capacity
 = Capacité du chargeur
 
-Close the game first. Items and weapons are left as they are.
-= Fermez d'abord le jeu. Les objets et les armes restent tels quels.
-
 Close the game first. Items are listed by their game id; quality is shown as Q1 to Q6. Only the amounts are edited.
 = Fermez d'abord le jeu. Les objets sont listés par leur identifiant de jeu ; la qualité apparaît de Q1 à Q6. Seules les quantités sont modifiées.
 
@@ -4932,9 +5113,6 @@ SPD
 
 Safehouse storage
 = Réserve de la planque
-
-Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Items and weapons are left as they are.
-= Save0001.sav et les autres de Documents\My Games\Borderlands\SaveData (l'édition Enhanced les range dans Borderlands GOTY Enhanced\WillowGame\SaveData) : niveau, expérience, points de compétence, argent, niveaux de compétence et munitions. Les objets et les armes restent tels quels.
 
 Sebastian
 = Sebastian
@@ -9085,9 +9263,6 @@ Inventory (character 6)
 Inventory and storage
 = Inventaire et stockage
 
-Inventory, health and blueprints are in global-objects.bin next to this file, which isn't editable yet.
-= L'inventaire, la santé et les plans sont dans global-objects.bin à côté de ce fichier, qui n'est pas encore modifiable.
-
 Invincible
 = Invincible
 
@@ -9144,9 +9319,6 @@ Item names come from the game's data; an item the editor doesn't know yet shows 
 
 Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
 = Les objets sont listés par ID car les noms d'objets du jeu ne figurent pas dans la sauvegarde. Tout le reste est dans l'onglet Valeurs.
-
-Items are shown by their prefab name. Each item has its own top stack size and quality in the game; going past them may be undone when it loads.
-= Les objets sont affichés par nom de prefab. Dans le jeu, chaque objet a sa propre taille de pile maximale et sa qualité ; les dépasser peut être annulé au chargement.
 
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = Les objets sont affichés par nom de modèle. Modifier l'argent, les niveaux ou l'XP ne met à jour que la sauvegarde ; le résumé de la liste se met à jour à la prochaine sauvegarde du jeu.
@@ -11091,8 +11263,8 @@ Reputation (x10)
 Reputation points
 = Points de réputation
 
-Reputation runs from -25000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
-= La réputation va de -25000 (ennemi juré) à 25000 (vénéré, le maximum). « Faction N » désigne les factions dont l'éditeur ignore le nom.
+Reputation runs from -20000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
+= La réputation va de -20000 (ennemi juré) à 25000 (vénéré, le maximum). « Faction N » désigne les factions dont l'éditeur ignore le nom.
 
 Requiem of Spirit
 = Requiem of Spirit
@@ -12736,9 +12908,6 @@ The Steam version's save (a text key, then base64 of raw-deflated JSON; both han
 The Vigilante
 = The Vigilante
 
-The __RESUME__ file of a single-player or multiplayer slot. The inventory holds what the player carries; the game's own limit for each item is stored with it (Max amount, -1 for no limit).
-= Le fichier __RESUME__ d'un emplacement solo ou multijoueur. L'inventaire contient ce que le joueur porte ; la limite propre au jeu pour chaque objet y est stockée (Max amount, -1 pour aucune limite).
-
 The character's name, level and location are shown as the game recorded them; the values below can be edited.
 = Le nom, le niveau et le lieu du personnage s'affichent tels que le jeu les a enregistrés ; les valeurs ci-dessous sont modifiables.
 
@@ -12798,9 +12967,6 @@ The game's own story counters: quest stages, who has joined or died, what was sa
 
 The gameslot file in the game's save folder. Enchantment levels run 0 to 3. Gold is Will's gold; the banker's invested money is separate.
 = Le fichier gameslot du dossier de sauvegarde du jeu. Les niveaux d'enchantement vont de 0 à 3. L'or est celui de Will ; l'argent investi chez le banquier est séparé.
-
-The inventory is empty.
-= L'inventaire est vide.
 
 The item list has no unused entries left.
 = La liste d'objets n'a plus d'entrée libre.
@@ -17205,8 +17371,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = Fermez d'abord l'émulateur. La sauvegarde est le system_data.bin déchiffré.
 
-Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
-= Fermez d'abord le jeu ou l'émulateur. Les armes, armures et objets clés ne sont pas modifiés. Les noms d'objets s'affichent en anglais.
 
 Hinox defeated
 = Hinox vaincus
@@ -17232,8 +17396,6 @@ Raises every material you already have (fruit, mushrooms, plants, fish, insects,
 Talus defeated
 = Talus vaincus
 
-game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows.
-= game_data.sav du jeu Wii U ou Switch (toute version). Rubis, cœurs, endurance, graines korogus, compteurs de boss et quantités de matériaux, nourriture et flèches.
 
 Capacity
 = Capacité
@@ -19443,9 +19605,6 @@ solid
 Abe
 = Abe
 
-Above a cloud in the Sand Bird level
-= Au-dessus d'un nuage dans le niveau de l'oiseau de sable
-
 Above a fountain
 = Au-dessus d'une fontaine
 
@@ -19497,9 +19656,6 @@ Armos
 Armos Knight
 = Armos Knight
 
-Around the last platform
-= Autour de la dernière plateforme
-
 Aryll
 = Aryll
 
@@ -19508,9 +19664,6 @@ Astral path appeared
 
 At one end of the river
 = À une extrémité de la rivière
-
-At the base of the stage
-= Au pied de la scène
 
 At the end of the Turbo Nozzle mini-game
 = À la fin du mini-jeu de la turbobuse
@@ -19521,17 +19674,11 @@ At the end of the amphitheater path, between two walls
 At the end of the slide mini-game
 = À la fin du mini-jeu du toboggan
 
-At the top of a pillar in the underwater city
-= Au sommet d'un pilier dans la cité engloutie
-
 At the top of a platform near the two clouds
 = Au sommet d'une plateforme près des deux nuages
 
 At the top of a pole near the amphitheater
 = Au sommet d'un poteau près de l'amphithéâtre
-
-At the top of the gate
-= Au sommet du portail
 
 At the top of the highest platform of the swinging ships
 = Au sommet de la plus haute plateforme des bateaux balançoires
@@ -19827,14 +19974,8 @@ Button moving wall pressed
 Button releasing Boos pressed
 = Bouton libérant les Boos enfoncé
 
-By cleaning a Pianta after the bridge
-= En nettoyant un Pianta après le pont
-
 By cleaning a Pianta near the couple
 = En nettoyant un Pianta près du couple
-
-By cleaning a Pianta near the fruit tree
-= En nettoyant un Pianta près de l'arbre fruitier
 
 By cleaning a Pianta near the giant tree
 = En nettoyant un Pianta près de l'arbre géant
@@ -19869,9 +20010,6 @@ By defeating Bowser
 By defeating a Blooper inside the yellow cage
 = En battant un Blooper dans la cage jaune
 
-By defeating a Klamber on a ship
-= En battant un Klamber sur un bateau
-
 By defeating a Pokey at the top of the windmill
 = En battant un Pokey au sommet du moulin
 
@@ -19898,9 +20036,6 @@ By eating a blue butterfly with Yoshi
 
 By eating a blue butterfly with Yoshi near the pond
 = En mangeant un papillon bleu avec Yoshi près de l'étang
-
-By eating a blue butterfly with Yoshi near the sunflowers
-= En mangeant un papillon bleu avec Yoshi près des tournesols
 
 By eating bees with Yoshi
 = En mangeant des abeilles avec Yoshi
@@ -19950,14 +20085,8 @@ By spraying a torch in front of the hotel
 By spraying a torch in the casino
 = En arrosant une torche dans le casino
 
-By spraying a vase in the ancient Noki king's tomb
-= En arrosant un vase dans le tombeau de l'ancien roi Noki
-
 By spraying a windmill near the 3 bells
 = En arrosant un moulin près des 3 cloches
-
-By spraying the blue bird above the amphitheater
-= En arrosant l'oiseau bleu au-dessus de l'amphithéâtre
 
 By spraying the blue bird at the entrance
 = En arrosant l'oiseau bleu à l'entrée
@@ -20060,9 +20189,6 @@ Crab
 
 Dampa the Sailor
 = Dampa the Sailor
-
-Darknut
-= Darknut
 
 David, Jr.
 = David, Jr.
@@ -20448,12 +20574,6 @@ Garrickson
 Gillian
 = Gillian
 
-Given by a dirty Noki near the lawn chairs
-= Donné par un Noki sale près des transats
-
-Given by a dirty Noki near the left pool
-= Donné par un Noki sale près du bassin de gauche
-
 Given by a dirty Pianta
 = Donné par un Pianta sale
 
@@ -20567,9 +20687,6 @@ Hidden in a wall near a climbable ledge above the second vase
 
 Hidden in a wall near a climbable ledge near the second vase
 = Caché dans un mur près d'un rebord à escalader près du deuxième vase
-
-Hidden in one of the set of seven brown tiles on the left side
-= Caché dans l'une des sept dalles brunes à gauche
 
 Hidden in one of the set of two alcoves on the very left side
 = Caché dans l'une des deux alcôves tout à gauche
@@ -20715,9 +20832,6 @@ Inside a M on the ceiling below the village
 Inside a M on the floor near the Ricco Tower
 = Dans un M au sol près de la Ricco Tower
 
-Inside a M on the floor near the golden mushroom
-= Dans un M au sol près du champignon doré
-
 Inside a M on the floor of a ship
 = Dans un M sur le pont d'un bateau
 
@@ -20817,12 +20931,6 @@ Inside a ◯ on the side of the Ferris wheel axe
 Inside a ◯ on the towers building
 = Dans un ◯ sur le bâtiment aux tours
 
-Inside a basket near the entrance
-= Dans un panier près de l'entrée
-
-Inside a basket on the beach
-= Dans un panier sur la plage
-
 Inside a blue shine outline near the cannon
 = Dans un contour de soleil bleu près du canon
 
@@ -20831,9 +20939,6 @@ Inside a blue shine outline near the sunflowers
 
 Inside a blue shine outline on the wall near the Ricco Tower
 = Dans un contour de soleil bleu sur le mur près de la Ricco Tower
-
-Inside a book
-= Dans un livre
 
 Inside a bookshelf
 = Dans une bibliothèque
@@ -20865,9 +20970,6 @@ Inside a crate near the Ricco Tower
 Inside a cubboard
 = Dans un placard
 
-Inside a cup
-= Dans une tasse
-
 Inside a cupboard
 = Dans un placard
 
@@ -20879,9 +20981,6 @@ Inside a green cage near the swinging ships
 
 Inside a gutter
 = Dans une gouttière
-
-Inside a jar
-= Dans une jarre
 
 Inside a oven
 = Dans un four
@@ -20903,15 +21002,6 @@ Inside a shine drawing in the sand near the lighthouse
 
 Inside a statue
 = Dans une statue
-
-Inside a torch
-= Dans une torche
-
-Inside a trophy
-= Dans un trophée
-
-Inside a vase
-= Dans un vase
 
 Inside a wardrobe
 = Dans une armoire
@@ -21549,29 +21639,17 @@ Nayru's Pearl
 Near Chu Jelly Juice Shop
 = Near Chu Jelly Juice Shop
 
-Near the Hall of Wealth
-= Près de la salle des richesses
-
 New Game +
 = New Game +
 
-Next to Sam's bench
-= À côté du banc de Sam
-
 Next to a bookshelf
 = À côté d'une bibliothèque
-
-Next to a fireplace
-= À côté d'une cheminée
 
 Next to the counter
 = À côté du comptoir
 
 Next to the door
 = À côté de la porte
-
-Next to the stairs
-= À côté de l'escalier
 
 Niko
 = Niko
@@ -21608,9 +21686,6 @@ On a ledge near the towers building
 
 On a platform at the top of a palm tree
 = Sur une plateforme au sommet d'un palmier
-
-On a shelf
-= Sur une étagère
 
 On a table
 = Sur une table
@@ -23676,9 +23751,6 @@ Underwater following a school of blue fish
 Underwater following a school of red fish
 = Sous l'eau, en suivant un banc de poissons rouges
 
-Underwater near the island with palm trees
-= Sous l'eau près de l'île aux palmiers
-
 Underwater near the wooden planks in the river
 = Sous l'eau près des planches de bois dans la rivière
 
@@ -23729,9 +23801,6 @@ Windfall Island: Received from Mila
 
 Windfall's Gang of Boys, The Killer Bees
 = Windfall's Gang of Boys, The Killer Bees
-
-Wizzrobe
-= Wizzrobe
 
 Yoshi unlocked
 = Yoshi débloqué
@@ -28771,9 +28840,6 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set).
 = Écran de jeu pour JC Denton : crédits, points de compétence, énergie bioélectrique, santé par partie du corps, munitions, nombre de trousses de soin et d'autres objets, niveaux de compétences et d'augmentations (les valeurs que le jeu a omises ne peuvent pas être définies).
 
-Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. The Unlocks panel adds every recipe, material, trophy and biome the game has to the character's lists.
-= Écran de jeu pour les personnages sauvegardés avec les versions de profil 33 à 47 (versions actuelles du jeu comprises) : santé, endurance, compétences, piles d'objets (l'or est Coins), qualité et durabilité, avec le SHA-512 réécrit, et un bouton **Matériaux d'artisanat au maximum** qui remplit au maximum de leur pile le bois, la pierre, les minerais, les métaux, les peaux et les autres matériaux ordinaires que vous portez, en laissant intacts les butins de boss, les objets d'invocation et les fragments de clé ; un personnage dont la structure n'est pas reconnue s'ouvre en lecture seule. Le panneau « Débloquer » ajoute aux listes du personnage toutes les recettes, tous les matériaux, trophées et biomes du jeu.
-
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save
 = Écran de jeu pour le fichier du jardin des Chao : le niveau et les points de chaque stat (nage, vol, course, force, endurance, chance, intelligence) de chaque Chao ; la somme de contrôle du jardin est réécrite. La sauvegarde principale (anneaux, emblèmes) n'est pas encore modifiable. Vérifié sur une sauvegarde publique
 
@@ -29059,8 +29125,6 @@ Game screen: each household's funds and every Sim's lifetime reward points, life
 Game screen: each of the four playable characters' money, experience and skill orbs, and the eco points. The save has no checksum. Checked on a public save
 = Écran de jeu : argent, expérience et orbes de compétence de chacun des quatre personnages jouables, et points écologiques. La sauvegarde n'a pas de somme de contrôle. Vérifié sur une sauvegarde publique
 
-Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
-= Écran de jeu : expérience, vitalité, or et tailles de piles d'objets de chaque membre du groupe, sur le même écran qu'Original Sin 2 ; le paquet de sauvegarde est décompressé et recompressé. Vérifié sur une sauvegarde publique
 
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = Écran de jeu : expérience, vitalité, attributs, compétences, talents, sorts appris, points non dépensés et or de chaque personnage joueur, taille de pile de chaque objet porté, et ajout d'objets au sac d'un personnage (tout type présent dans un inventaire de la sauvegarde) ; recompressée avec la somme de contrôle du paquet à l'enregistrement.
@@ -29088,9 +29152,6 @@ Game screen: every faction's treasury, yours first, with a button to fill it. Th
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = Écran de jeu : chaque fichier de la mémoire flash avec ses pièces, niveau, expérience, PV/PP, stats de base et objets de chaque membre du groupe, et les Djinn par élément (en donner un à un personnage, le définir ou le mettre en attente, ou le retirer) ; dans Golden Sun, les choix de l'histoire que le mot de passe transmet à The Lost Age ; sommes de contrôle maintenues correctes.
-
-Game screen: every item the player carries with its amount and the game's stored limit, with a Max crafting materials button that raises the plain materials to those limits. Only the amounts change; the rest of the save stays byte for byte. Checked on public saves
-= Écran de jeu : chaque objet que porte le joueur avec sa quantité et la limite enregistrée par le jeu, avec un bouton Matériaux d'artisanat au maximum qui porte les matériaux ordinaires à ces limites. Seules les quantités changent ; le reste de la sauvegarde reste identique octet par octet. Vérifié sur des sauvegardes publiques
 
 Game screen: every party member's level, experience, attributes, skills and free points, and each inventory (rubles are the Money item). The save's gzip packing is opened and closed for you. Checked on a public save
 = Écran de jeu : niveau, expérience, attributs, compétences et points libres de chaque membre du groupe, et chaque inventaire (les roubles sont l'objet Money). La compression gzip de la sauvegarde est ouverte et refermée pour vous. Vérifié sur une sauvegarde publique
@@ -29221,9 +29282,6 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves
 = Écran de jeu : or, Bei, flammes du chef, points de recherche et de confiance, et stock de chaque ingrédient de sushi. Le chiffrement XOR de la sauvegarde est retiré puis remis à l'enregistrement. Vérifié sur des sauvegardes publiques
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves) The Load menu's summary file (SaveGameInfo) is kept in step with the save. Fish, mineral and artifact collections can be edited too.
-= Écran de jeu : or, Qi Gems, Golden Walnuts, santé, énergie, compétences et détails de la ferme, avec un bouton Matériaux d'artisanat au maximum qui remplit à 999 le bois, la pierre, la fibre, l'argile, les minerais, les lingots et le butin de monstres du sac à dos, en laissant intacts les objets de quête, les minéraux et les artefacts; les métiers, les recettes connues, les paquets du centre communautaire et les indicateurs de courrier sont aussi modifiables Le résumé du menu de chargement (SaveGameInfo) reste synchronisé avec la sauvegarde. Les collections de poissons, de minéraux et d'artefacts sont aussi modifiables.
-
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic).
 = Écran de jeu : or, expérience, scores de caractéristiques, points de vie, alignement, compétences et tailles de piles d'objets du joueur (le .sav du module, avec player.bic tenu à jour) ou d'un personnage de coffre-fort (.bic).
 
@@ -29317,9 +29375,6 @@ Game screen: level, experience, fame, gold, unspent points, the four stats, heal
 Game screen: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition; weapons and upgrades are in the Tree. Each .bin is a zip whose text is opened and packed again for you. Checked on a public save
 = Écran de jeu : niveau, expérience, argent, points de cristal, points d'avantage, santé, mana, rage et chaque type de munitions ; les armes et améliorations sont dans l'Arbre. Chaque .bin est un zip dont le texte est ouvert et recompressé pour vous. Vérifié sur une sauvegarde publique
 
-Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
-= Écran de jeu : niveau, expérience, points de compétence, argent, niveaux de compétences et munitions de chaque sauvegarde de personnage. Les objets et les armes restent tels quels. Vérifié sur des sauvegardes publiques
-
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = Écran de jeu : niveau, points de vie, points de compétence et difficulté, et niveau et quantité de chaque objet porté, consommable et objet de familier. La sauvegarde Unreal contient le personnage sous forme de texte JSON, qui est ouvert et réécrit comme cette chaîne. Vérifié sur une sauvegarde publique
 
@@ -29358,9 +29413,6 @@ Game screen: money (in copper), the crafting room, tavern floor and cellar upgra
 
 e.g. grape
 = p. ex. grape
-
-Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
-= Seuls les objets que vous portez déjà sont listés, jusqu'à 99 de chaque. Les objets précieux et les connaissances ne sont pas touchés.
 
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves
 = Écran du jeu : argent (feuilles), niveau, EXP, JP et PV/PM actuels des huit voyageurs, équipement, compétences de soutien, compétences de métier apprises et quantités d'objets par nom, modifiés sur place.
@@ -29527,8 +29579,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
 = Écran de jeu : chapelets, éclats de coquille, masques, soie, aiguille, capacités, blasons, outils et objets ; déchiffrée et rechiffrée à l'enregistrement.
 
-Game screen: rupees, monster parts, max hearts and stamina, Korok seeds, boss counts, play time, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version. Checked on a public save
-= Écran de jeu : rubis, parties de monstres, cœurs et endurance max, graines Korok, nombre de boss, temps de jeu, et quantités de matériaux (avec un bouton Matériaux d'artisanat au maximum à la limite de 999 du jeu), nourriture et flèches par nom. Sauvegardes Wii U et Switch de toute version du jeu. Vérifié sur une sauvegarde publique
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save
 = Écran de jeu : score, vies, niveau, santé, mana, les quatre stats, points à dépenser et munitions de chaque arme. Vérifié sur une sauvegarde publique
@@ -29749,9 +29799,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again. Checked on public saves
 = Écran de jeu : zénis, chaque personnage et forme débloquables, et nombre de chaque Z-item et Dragon Ball (Budokai Tenkaichi 2 et Sparking! NEO) ; les indicateurs d'obtention et la somme de contrôle de la sauvegarde sont réécrits. Vérifié sur des sauvegardes publiques
 
-Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
-= Écrans de jeu pour PlayerStateSaveData.json (santé, endurance, hydratation, repos, force) et PlayerInventorySaveData.json (objets portés par nom), avec un bouton Matériaux d'artisanat au maximum qui remplit les bûches, bâtons, pierres, os, tissu, fil, corde, feuilles et autres matériaux jusqu'aux limites de transport propres au jeu. Le JSON contenu dans les chaînes de la sauvegarde est ouvert et réécrit sous forme de chaînes. Vérifié sur un exemple de sauvegarde public
-
 Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console). Checked on a public sample save
 = Écrans de jeu pour les fichiers propres à la sauvegarde : Money.json (solde bancaire, valeur nette, gains cumulés), Rank.json (rang, palier, XP), Time.json (jours, heure du jour) et Game.json (nom de l'organisation, graine, console). Vérifié sur un exemple de sauvegarde public
 
@@ -29865,9 +29912,6 @@ PlayerSave<N>.sav (not the QuickSave and GameConfig files)
 
 PlayerSave_N.sav (with dated backups)
 = PlayerSave_N.sav (avec des copies de secours datées)
-
-PlayerStateSaveData.json, PlayerInventorySaveData.json (open one file at a time)
-= PlayerStateSaveData.json, PlayerInventorySaveData.json (ouvrez un fichier à la fois)
 
 RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (the PC port's own names)
 = RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (les noms propres au portage PC)
@@ -30028,8 +30072,8 @@ game0.sav (game1.sav … one per slot)
 game_data.sav (one per slot folder, with caption.sav and the screenshot)
 = game_data.sav (un par dossier d'emplacement, avec caption.sav et la capture d'écran)
 
-gameinfo.json (game mode)
-= gameinfo.json (mode de jeu)
+scene-objects.bin (the player), gameinfo.json (game mode)
+= scene-objects.bin (le joueur), gameinfo.json (mode de jeu)
 
 gameplay slot files
 = fichiers d'emplacement de la partie
@@ -30952,9 +30996,6 @@ GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Écran de jeu : GMP (et le portefeuille FOB), points d'héroïsme et de démon, chaque membre du personnel de Mother Base (rang, compétence, section, moral, maîtrise, bonus de stat ; boutons pour promouvoir tout le monde en S++ et moral max), stocks de ressources avec un bouton Max crafting materials, un bouton pour ouvrir toutes les sections de Mother Base, et les compteurs de Mother Base et de statistiques cumulées ; toutes les autres variables de la sauvegarde sont dans l'Arbre sous les noms de variables propres au jeu. Le chiffrement et la somme de contrôle de la sauvegarde sont refaits à l'écriture. Les sauvegardes de Ground Zeroes (mgsv_gz_save_data_gl_en0/1 dans Steam\\userdata\\<account>\\311340\\remote) sont déchiffrées pour la vue hexadécimale, avec la somme de contrôle refaite à l'écriture. Essayé sur une vraie sauvegarde
 
-Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
-= Gils, objets, accessoires, vêtisphères, grilles et le niveau, l'expérience, les PV/PM et les stats de base de Yuna, Rikku et Paine. La somme de contrôle de la sauvegarde est mise à jour à l'enregistrement.
-
 Only what you already have is listed, up to 99 of each.
 = Seul ce que vous possédez déjà est listé, jusqu'à 99 de chaque.
 
@@ -30976,14 +31017,8 @@ e.g. ribbon
 e.g. First Steps
 = p. ex. First Steps
 
-Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
-= Gils, objets, records de l'équipe, et niveau, expérience, PV/PM et stats de base de chaque personnage, pour chaque partie enregistrée du fichier. L'écran de chargement garde son propre résumé, qui se met à jour au prochain enregistrement dans le jeu.
-
 e.g. potion
 = p. ex. potion
-
-Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
-= Seuls les objets que vous portez déjà sont listés, jusqu'à 99 de chaque. Les objets clés et les cartes ne sont pas touchés.
 
 Frogs caught
 = Grenouilles attrapées
@@ -31137,9 +31172,6 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = Porte à 999 chaque matériau d'artisanat, la limite affichée par le jeu (beaucoup sont à 999 dans une sauvegarde terminée), y compris ceux que vous ne possédez pas encore.
-
-Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save
-= Écran de jeu : unités, nanites et vif-argent, et chaque inventaire de l'exocombinaison, des vaisseaux, des multi-outils, du cargo et des conteneurs de stockage : quantités des piles, matières premières ajoutées dans les emplacements libres, un bouton Max. matériaux d'artisanat (chaque pile jusqu'à la limite enregistrée avec elle) et technologie réparée et rechargée. Les blocs LZ4 de la sauvegarde sont décompressés avec les clés brouillées affichées par nom puis recompressés, et le fichier mf_ voisin est mis en accord. Vérifié sur une sauvegarde publique
 
 Nanites
 = Nanites
@@ -36932,9 +36964,6 @@ V's level, street cred, attributes, skill levels and unspent points, perk levels
 = Niveau, Street Cred, attributs, niveaux de compétence et points non dépensés de V, niveaux d'atouts achetés (affichés seulement), eurodollars et chaque objet empilable (composants de fabrication, munitions, consommables et le reste) de l'inventaire de V et de la planque. Autres valeurs : utilisez la recherche de valeur avec un nombre connu.
 
 # Dragon Age: The Veilguard
-<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
-= <sauvegarde>.csav dans Documents\BioWare\Dragon Age The Veilguard\save games. Le niveau, l'expérience et les points de compétence de Rook et les points de compétence des compagnons quand la sauvegarde les contient déjà, les monnaies et matériaux d'artisanat de Rook, et le niveau affiché dans la liste des sauvegardes (changez-le avec le niveau). Les nombres et interrupteurs sont modifiés sur place ; les textes et les ids restent en lecture seule, et tout le reste est dans l'Arbre. Les sauvegardes cloud (application EA, Steam) peuvent ramener l'ancien fichier. Fermez d'abord le jeu.
-
 Bellara
 = Bellara
 
@@ -36949,9 +36978,6 @@ Davrin
 
 Emmrich
 = Emmrich
-
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level
-= Écran du jeu : le niveau, l'expérience et les points de compétence de Rook et ceux des compagnons quand la sauvegarde les contient, les monnaies et matériaux d'artisanat, et le niveau affiché dans la liste des sauvegardes. La sauvegarde compressée est ouverte, modifiée sur place et ses sommes de contrôle réécrites. Vérifié sur des sauvegardes publiques du début du jeu
 
 Harding
 = Harding
@@ -37069,6 +37095,18 @@ New Game+ cycle
 = Cycle de Nouvelle partie+
 
 # src/game_ui/nms.rs
+
+Add item:
+= Ajouter un objet :
+
+Unlock every slot
+= Débloquer tous les emplacements
+
+Unlocks the slots still missing from this inventory's grid.
+= Débloque les emplacements qui manquent encore dans la grille de cet inventaire.
+
+Game screen: units, nanites and quicksilver, the class of every starship, multi-tool and freighter, and every inventory: stack amounts, raw materials, crafted products and trade goods added to empty slots, slots unlocked, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The mf_ file beside the save is made to agree
+= Écran de jeu : unités, nanites et mercure, la classe de chaque vaisseau, multi-outil et cargo, et tous les inventaires : quantités, matières premières, produits et marchandises ajoutés aux emplacements libres, emplacements débloqués, un bouton de matériaux au maximum (chaque pile jusqu'à sa limite enregistrée) et technologies réparées et rechargées. Le fichier mf_ à côté de la sauvegarde est mis en accord
 
 Repair and recharge technology
 = Réparer et recharger la technologie
@@ -38169,6 +38207,12 @@ Game screen: the money kept in each of the four save slots of a profile (a plain
 
 # src/game_ui/stardew.rs
 
+Tool level
+= Niveau de l'outil
+
+Iridium
+= Iridium
+
 Collections
 = Collections
 
@@ -38398,11 +38442,11 @@ Game screen: level and experience, skill points, money, Eridium, ammo and SDU le
 Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save.
 = Écran du jeu : niveau, expérience, points de compétence, argent, éridium, cristaux séraphins et jetons Torgue, munitions et SDU de munitions, SDU de sac à dos et de banque (avec la place qu'elles donnent), emplacements d'arme et parties terminées (qui ouvrent les modes Vrai et Ultime Chasseur de l'Arche) ; équipement du sac à dos et de la banque : changer le niveau de chaque objet, retirer l'équipement non équipé, copier les codes d'équipement BL2(…) et ajouter de l'équipement depuis des codes. L'empaquetage et les sommes de contrôle sont refaits à l'enregistrement.
 
-Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save.
-= Écran du jeu : niveau, expérience, points de compétence, argent, pierre de lune, munitions et SDU de munitions, SDU de sac à dos et de banque (avec la place qu'elles donnent), emplacements d'arme et parties terminées ; l'équipement est listé (niveau, emplacement), pas modifié. L'empaquetage et les sommes de contrôle sont refaits à l'enregistrement.
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BLOZ(…) gear codes and add gear from codes. Packing and checksums are redone on save.
+= Écran du jeu : niveau, expérience, points de compétence, argent, pierre de lune, munitions et SDU de munitions, SDU de sac à dos et de banque (avec la place qu'elles donnent), emplacements d'arme et parties terminées ; équipement du sac à dos et de la banque : changer le niveau de chaque objet, retirer l'équipement non équipé, copier les codes d'équipement BLOZ(…) et ajouter de l'équipement depuis des codes. L'empaquetage et les sommes de contrôle sont refaits à l'enregistrement.
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
-= L'équipement est lu dans le numéro de série de chaque objet (niveau et son contrôle) ; les noms demandent les tables de pièces du jeu, ils ne sont donc pas affichés, et l'équipement de The Pre-Sequel n'est pas modifié.
+Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's {1}(…) code on the clipboard.
+= L'équipement est lu dans le numéro de série de chaque objet ; les noms et les pièces demandent les tables du jeu, ils ne sont donc ni affichés ni modifiés. Le niveau va de 1 à {0} et change aussi les valeurs de l'objet. L'équipement porté ne peut pas être retiré ; Copier met le code {1}(…) de l'objet dans le presse-papiers.
 
 Golden keys
 = Clés dorées
@@ -38431,14 +38475,17 @@ Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they a
 Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
 = Le niveau, l'expérience, les points de compétence, l'argent, l'éridium, les munitions, les niveaux de SDU de munitions et le niveau de chaque pièce d'équipement peuvent être changés, et de l'équipement peut être ajouté depuis des codes ou retiré ; les données du personnage sont recodées et leurs sommes de contrôle (CRC-32 et SHA-1) écrites à l'enregistrement. Désactivez d'abord Steam Cloud pour le jeu, sinon il peut remettre l'ancienne sauvegarde.
 
-Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
-= Le niveau, l'expérience, les points de compétence, l'argent, la pierre de lune, les munitions et les niveaux de SDU de munitions peuvent être changés ; les données du personnage sont recodées et leurs sommes de contrôle (CRC-32 et SHA-1) écrites à l'enregistrement. Les armes et objets sont affichés, pas modifiés. Désactivez d'abord Steam Cloud pour le jeu, sinon il peut remettre l'ancienne sauvegarde.
+Level, experience, skill points, money, Moonstone, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= Le niveau, l'expérience, les points de compétence, l'argent, la pierre de lune, les munitions, les niveaux de SDU de munitions et le niveau de chaque pièce d'équipement peuvent être changés, et de l'équipement peut être ajouté depuis des codes ou retiré ; les données du personnage sont recodées et leurs sommes de contrôle (CRC-32 et SHA-1) écrites à l'enregistrement. Désactivez d'abord Steam Cloud pour le jeu, sinon il peut remettre l'ancienne sauvegarde.
 
 Manufacturer
 = Fabricant
 
 Paste one or more codes, such as BL2(BwAAAAD…)
 = Collez un ou plusieurs codes, comme BL2(BwAAAAD…)
+
+Paste one or more codes, such as BLOZ(CgAAAAB…)
+= Collez un ou plusieurs codes, comme BLOZ(CgAAAAB…)
 
 Paste one or more codes, such as BL3(AwAAAAB…)
 = Collez un ou plusieurs codes, comme BL3(AwAAAAB…)
@@ -38553,9 +38600,6 @@ Material
 
 Stack size
 = Taille de pile
-
-Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves
-= Écran du jeu : les objets de votre inventaire et de chaque conteneur de stockage (quantités jusqu'à la taille de pile, avec Matériaux d'artisanat au maximum), le dépôt dimensionnel, les jalons débloqués, les recherches du MAM, les recettes alternatives et les achats de la boutique AWESOME, et les limaces d'énergie ramassées. Sauvegardes de l'Update 6 à la 1.2 ; vérifié sur des sauvegardes publiques
 
 # Kingdom Come: Deliverance II
 Melee weapons
@@ -40931,9 +40975,6 @@ Set how many of each decoration the hunter owns, or add one that isn't there yet
 The item box has no free slot left.
 = Le coffre d'objets n'a plus de place libre.
 
-Puts one of this item in the box. Set the count in the list afterwards.
-= Place un exemplaire de cet objet dans le coffre. Règle ensuite la quantité dans la liste.
-
 Sunbreak items can be added once the save has a Master Rank.
 = Les objets de Sunbreak peuvent être ajoutés dès que la sauvegarde a un rang maître.
 
@@ -41031,6 +41072,27 @@ Magic and abilities
 
 Learn all magic
 = Apprendre toute la magie
+
+Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= Gils, objets, records de l'équipe, et niveau, expérience, PV/PM, stats de base et capacités de chaque personnage, pour chaque partie enregistrée du fichier. L'écran de chargement garde son propre résumé, qui se met à jour au prochain enregistrement dans le jeu.
+
+Up to 99 of each, including ones you don't have yet. Key items and cards are left alone.
+= Jusqu'à 99 de chaque, y compris ceux que vous n'avez pas encore. Les objets clés et les cartes ne sont pas touchés.
+
+Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
+= Jusqu'à 99 de chaque. Les objets précieux, les connaissances et ce qu'une histoire annexe peut demander ne peuvent pas être ajoutés.
+
+AP earned toward each ability. It is learned once the number is full.
+= PA gagnés pour chaque capacité. Elle est apprise une fois le nombre atteint.
+
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities. The save's checksum is updated when you save.
+= Gils, objets, accessoires, vêtisphères, grilles et le niveau, l'expérience, les PV/PM, les stats de base et les capacités de Yuna, Rikku et Paine. La somme de contrôle de la sauvegarde est mise à jour à l'enregistrement.
+
+Add a plain one with four empty slots
+= Ajouter une pièce simple avec quatre emplacements vides
+
+Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed.
+= Enregistrez après l'ajout et la pièce rejoint la liste, prête à recevoir des capacités. L'équipement de Seymour et des chimères n'est pas affiché.
 
 Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
 = Choisissez un niveau pour une pièce que vous n'avez pas afin de l'ajouter. Si vous en avez plusieurs identiques, la meilleure est affichée.
@@ -42896,9 +42958,6 @@ Frank's level, PP, money and the five level-up stats (the load screen's copy is 
 GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
 = GLOBALVARS.res : les drapeaux et nombres globaux de l'histoire (qui vous avez sauvé, choix du côté lumineux ou obscur, étapes de quêtes), sous les noms du jeu. En modifier un ne rejoue pas la scène correspondante, et des drapeaux contradictoires peuvent troubler les dialogues suivants.
 
-Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's BL2(…) code on the clipboard.
-= L'équipement est lu à partir du numéro de série de chaque objet ; les noms et les pièces nécessitent les tables du jeu, ils ne sont donc ni affichés ni modifiés. Le niveau va de 1 à {0} et modifie les statistiques de l'objet. L'équipement porté ne peut pas être retiré ; Copier place le code BL2(…) de l'objet dans le presse-papiers.
-
 Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. The checksum is updated when you save.
 = Gils, objets, objets clés, PV, PM, statistiques, capacités et Overdrives de chaque personnage et chimère, et les captures de l'Arène des monstres. La somme de contrôle est mise à jour à l'enregistrement.
 
@@ -42967,6 +43026,167 @@ Genderless
 
 Alolan
 = Alola
+
+Blocking
+= Blocage
+
+Blood Magic
+= Magie de sang
+
+Clubs
+= Massues
+
+Elemental Magic
+= Magie élémentaire
+
+Jump
+= Saut
+
+Knives
+= Couteaux
+
+Pickaxes
+= Pioches
+
+Ride
+= Monte
+
+Spears
+= Lances
+
+Wood Cutting
+= Bûcheronnage
+
+Row {0}, column {1}
+= Ligne {0}, colonne {1}
+
+up to {0}
+= jusqu’à {0}
+
+Undo this slot
+= Annuler cette case
+
+Upgrade all gear
+= Améliorer tout l’équipement
+
+Raises every tool, weapon, shield and armour piece in the inventory to its highest quality and repairs it.
+= Porte chaque outil, arme, bouclier et pièce d’armure de l’inventaire à sa qualité maximale et le répare.
+
+All gear is at its highest quality.
+= Tout l’équipement est à sa qualité maximale.
+
+Sets every tool, weapon, shield and armour piece in the inventory to the full durability of its quality.
+= Rend à chaque outil, arme, bouclier et pièce d’armure de l’inventaire toute la durabilité de sa qualité.
+
+Forsaken power
+= Pouvoir des Abandonnés
+
+Hair
+= Cheveux
+
+Beard
+= Barbe
+A number is how many copies you own. Cards you don't have yet can be added, one copy each.
+= Le nombre indique combien d'exemplaires vous possédez. Les cartes manquantes peuvent être ajoutées, un exemplaire de chaque.
+
+Add missing Gwent cards
+= Ajouter les cartes de gwent manquantes
+
+Adds one copy of every card and leader you don't own yet.
+= Ajoute un exemplaire de chaque carte et chef que vous n'avez pas encore.
+
+Counts stop at the most one stack holds. Quest items and things that don't stack are shown only.
+= Les quantités s'arrêtent au maximum d'une pile. Les objets de quête et ceux qui ne s'empilent pas sont seulement affichés.
+
+Each piece's condition, up to 100. A ✓ marks what Geralt has equipped.
+= L'état de chaque pièce, jusqu'à 100. Un ✓ indique ce que Geralt a équipé.
+
+Gwent cards
+= Cartes de gwent
+
+No card is missing.
+= Il ne manque aucune carte.
+
+Sets every weapon and armour piece Geralt carries to full condition.
+= Remet en parfait état toutes les armes et pièces d'armure que porte Geralt.
+
+Things Geralt isn't carrying. Set how many to put in his bag when you save.
+= Ce que Geralt n'a pas sur lui. Indiquez combien en mettre dans son sac à l'enregistrement.
+
+Raises the crafting materials and alchemy ingredients Geralt carries to 100, the most one stack holds. Quest items are left alone.
+= Porte à 100, le maximum d'une pile, les matériaux d'artisanat et les ingrédients d'alchimie que Geralt a sur lui. Les objets de quête ne changent pas.
+
+Alchemy ingredients
+= Ingrédients d'alchimie
+
+Books and letters
+= Livres et lettres
+
+Diagrams and recipes
+= Schémas et recettes
+
+Food and drink
+= Nourriture et boissons
+
+Horse gear and trophies
+= Équipement de monture et trophées
+
+Potions, bombs and oils
+= Potions, bombes et huiles
+
+Runes and glyphs
+= Runes et glyphes
+
+Monsters
+= Monstres
+
+Nilfgaardian Empire
+= Empire de Nilfgaard
+
+Northern Realms
+= Royaumes du Nord
+
+Scoia'tael
+= Scoia'tael
+
+Skellige
+= Skellige
+
+Ability points are the ones not spent yet.
+= Les points de compétence sont ceux qui n'ont pas encore été dépensés.
+
+Add materials
+= Ajouter des matériaux
+
+Cloth
+= Tissu
+
+Gold, power, influence, each party member's experience and ability points, and the crafting materials, research items and valuables in the inventory. Gear and schematics stay as they are.
+= Or, pouvoir, influence, expérience et points de compétence de chaque membre du groupe, ainsi que les matériaux, objets de recherche et objets de valeur de l'inventaire. L'équipement et les schémas restent tels quels.
+
+Influence sets the Inquisition's rank. Perk points come with each rank, so add them here if you raise influence yourself.
+= L'influence fixe le rang de l'Inquisition. Chaque rang donne des points d'avantage : ajoutez-les ici si vous augmentez l'influence vous-même.
+
+Inquisition
+= Inquisition
+
+Inquisitor
+= Inquisiteur
+
+Masterwork materials
+= Matériaux de chef-d'œuvre
+
+Materials you aren't carrying. Set how many to put in the inventory when you save.
+= Matériaux que vous n'avez pas sur vous. Indiquez combien en mettre dans l'inventaire à l'enregistrement.
+
+Raises every crafting material in the inventory to 99, the most one stack holds. Research items and valuables are left alone.
+= Porte chaque matériau de l'inventaire à 99, le maximum d'une pile. Les objets de recherche et de valeur ne changent pas.
+
+Research and requisition items
+= Objets de recherche et de réquisition
+
+Rune and tonic ingredients
+= Ingrédients de runes et de toniques
 
 # file notes, value warnings, read-only reasons
 A level above what the game expects can crash it or lock content. The allowed range shown is what the save file can hold, not what the game accepts.
@@ -43283,9 +43503,6 @@ Very large amounts can overflow the game's own limit and wrap around to a negati
 Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
 = Sauvegarde Anno 1800 : les données du jeu sont décompressées pour lire vos pièces puis recompressées à l'enregistrement, ce qui prend quelques secondes sur une grosse sauvegarde.
 
-Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
-= Seules les quantités de l'inventaire sont affichées ; le reste de la sauvegarde est conservé tel quel. Une quantité maximale de -1 signifie que le jeu ne fixe pas de limite.
-
 Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
 = Seules les ressources de l'Arche et les niveaux des Techno-prêtres sont affichés ; le reste de Meta.sav est conservé tel quel. SaveState.sav (la somme de contrôle de ce fichier) est mis à jour à l'enregistrement.
 
@@ -43419,6 +43636,115 @@ These are the game's own variable names; values inside characters or other objec
 
 Ren'Py persistent data
 = Données communes de Ren'Py
+
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level goes up to 50. When you change it, change the level shown in the save list too, and set the experience that level starts at: 12,600 for level 10, 36,100 for 20, 69,600 for 30, 113,480 for 40 and 196,080 for 50. The companions' experience follows the same steps. Values the save doesn't hold yet aren't shown. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= <sauvegarde>.csav dans Documents\BioWare\Dragon Age The Veilguard\save games. Le niveau de Rook va jusqu'à 50. Si vous le changez, changez aussi le niveau affiché dans la liste des sauvegardes et mettez l'expérience à laquelle ce niveau commence : 12 600 pour le niveau 10, 36 100 pour le 20, 69 600 pour le 30, 113 480 pour le 40 et 196 080 pour le 50. L'expérience des compagnons suit les mêmes paliers. Les valeurs que la sauvegarde ne contient pas encore ne sont pas affichées. Les sauvegardes cloud (application EA, Steam) peuvent ramener l'ancien fichier. Fermez d'abord le jeu.
+
+Game screen: Rook's level, experience and skill points; the companions' experience, bonds and skill points; each faction's reputation and strength; currencies and crafting materials
+= Écran du jeu : niveau, expérience et points de compétence de Rook ; expérience, lien et points de compétence des compagnons ; réputation et force de chaque faction ; monnaies et matériaux d'artisanat
+
+Companion experience
+= Expérience des compagnons
+
+Companion bonds
+= Lien avec les compagnons
+
+Faction reputation
+= Réputation auprès des factions
+
+Faction strength
+= Force des factions
+
+Antivan Crows
+= Antivan Crows
+
+Grey Wardens
+= Grey Wardens
+
+Lords of Fortune
+= Lords of Fortune
+
+Mourn Watch
+= Mourn Watch
+
+Shadow Dragons
+= Shadow Dragons
+
+Veil Jumpers
+= Veil Jumpers
+
+# Dragon Age: Inquisition
+Dragon Age: Inquisition
+= Dragon Age: Inquisition
+
+Game screen: gold, power, influence, perk points and shards, each party member's experience and ability points, and the stack sizes of the crafting materials, research items and valuables in the inventory. Materials you don't have can be added.
+= Écran du jeu : or, pouvoir, influence, points d'atout et éclats, expérience et points de capacité de chaque membre du groupe, et quantités des matériaux d'artisanat, objets de recherche et objets de valeur de l'inventaire. Les matériaux que vous n'avez pas peuvent être ajoutés.
+
+# Titan Quest
+Masteries allowed
+= Maîtrises autorisées
+
+Skill points bought back
+= Points de compétence rachetés
+
+The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start.
+= Le jeu autorise deux maîtrises, la seconde à partir du niveau 8. Chaque point de compétence racheté rend le suivant plus cher : à 0, le prix revient à celui du départ.
+
+# Torchlight
+Torchlight character
+= Personnage de Torchlight
+
+Very Hard
+= Très difficile
+
+Level, experience, gold, unspent points, the four stats, health, mana, and the potions and scrolls carried. This file has no checksum; values are changed in place.
+= Niveau, expérience, or, points non dépensés, les quatre caractéristiques, santé, mana, et les potions et parchemins transportés. Ce fichier n'a pas de somme de contrôle ; les valeurs sont modifiées sur place.
+
+How many potions and scrolls are in each stack, up to 20, by the name the save keeps for them.
+= Nombre de potions et de parchemins dans chaque pile, 20 au plus, avec le nom inscrit dans la sauvegarde.
+
+Game screen: level, experience, gold, difficulty, unspent points, the four stats, health, mana, and the potions and scrolls carried.
+= Écran de jeu : niveau, expérience, or, difficulté, points non dépensés, les quatre caractéristiques, santé, mana, et les potions et parchemins transportés.
+
+# Mass Effect 3
+Power upgrades
+= Améliorations des pouvoirs
+
+Rank {0}
+= Rang {0}
+
+Not picked
+= Non choisie
+
+First upgrade
+= Première amélioration
+
+Second upgrade
+= Deuxième amélioration
+
+A power gains one of two upgrades at ranks 4, 5 and 6. Pick one for every rank it has reached. The save only numbers them, so look at the power in the game to see which is which.
+= Un pouvoir reçoit l'une de deux améliorations aux rangs 4, 5 et 6. Choisissez-en une pour chaque rang atteint. La sauvegarde ne fait que les numéroter : regardez le pouvoir dans le jeu pour savoir laquelle est laquelle.
+
+# Mass Effect 3
+Spacer
+= Spatial
+
+Colonist
+= Colon
+
+Earthborn
+= Terrien
+
+War Hero
+= Héros de guerre
+
+Ruthless
+= Impitoyable
+
+# Divinity: Original Sin
+Game screen: each party member's attributes, unspent points, experience, vitality, gold and item stack sizes; the save package is unpacked and packed again
+= Écran de jeu : attributs, points non dépensés, expérience, vitalité, or et tailles de piles d'objets de chaque membre du groupe ; le paquet de sauvegarde est décompressé et recompressé
 
 All differences
 = Toutes les différences
@@ -43563,6 +43889,12 @@ Naninovel
 
 Twine
 = Twine
+# Borderlands (2009)
+Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Every weapon, shield, grenade mod and class mod is listed with its item level.
+= Save0001.sav et les autres de Documents\My Games\Borderlands\SaveData (l'édition Enhanced les range dans Borderlands GOTY Enhanced\WillowGame\SaveData) : niveau, expérience, points de compétence, argent, niveaux de compétence et munitions. Chaque arme, bouclier, mod de grenade et mod de classe est listé avec son niveau d'objet.
+
+Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
+= Écran de jeu : niveau, expérience, points de compétence, argent, niveaux de compétences et munitions de chaque sauvegarde de personnage. Chaque arme, bouclier, mod de grenade et mod de classe est listé avec son niveau d'objet
 
 Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
 = Les sommes de contrôle et la signature sont refaites automatiquement. Changer le niveau d'un Pokémon ajuste aussi son expérience et ses stats. Utilisez le fichier exporté de votre console (Checkpoint, JKSM, JKSV) ou d'un émulateur.
@@ -43632,3 +43964,579 @@ To add an item you don't have, type its name in the filter and set how many you 
 
 Pokédex
 = Pokédex
+
+Afternoon
+= Après-midi
+
+Morning
+= Matin
+
+Airport colour
+= Couleur de l'aéroport
+
+Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.
+= Sauvegarde d'Animal Crossing: New Horizons : déchiffrée avec le fichier d'en-tête à côté et rechiffrée à l'enregistrement. Gardez les deux fichiers ensemble.
+
+This Animal Crossing: New Horizons save is from a newer version of the game than the editor knows, so it isn't opened.
+= Cette sauvegarde d'Animal Crossing: New Horizons vient d'une version du jeu plus récente que celles que l'éditeur connaît, elle n'est donc pas ouverte.
+
+This looks like an Animal Crossing: New Horizons save, but the header file that opens it is missing or belongs to another save. Open main.dat with mainHeader.dat beside it, or personal.dat with personalHeader.dat beside it.
+= On dirait une sauvegarde d'Animal Crossing: New Horizons, mais le fichier d'en-tête qui l'ouvre manque ou vient d'une autre sauvegarde. Ouvrez main.dat avec mainHeader.dat à côté, ou personal.dat avec personalHeader.dat à côté.
+
+Bells carried
+= Clochettes en poche
+
+Bells in the bank
+= Clochettes à la banque
+
+Nook Miles
+= Miles Nook
+
+Hotel tickets
+= Tickets d'hôtel
+
+Bond (%)
+= Lien (%)
+
+Catchphrase
+= Expression fétiche
+
+Choose an item for this slot before its count
+= Choisissez un objet pour cet emplacement avant sa quantité
+
+Close the game first. Keep the header file (mainHeader.dat) beside this one: the save can't be read without it. Money, pockets, storage and recipes are in each resident's personal.dat, in the Villager0 to Villager7 folders.
+= Fermez d'abord le jeu. Gardez le fichier d'en-tête (mainHeader.dat) à côté de celui-ci : sans lui, la sauvegarde est illisible. L'argent, les poches, le stockage et les plans sont dans le personal.dat de chaque habitant, dans les dossiers Villager0 à Villager7.
+
+Close the game first. Keep the header file (personalHeader.dat) beside this one: the save can't be read without it. Wrapped items are shown but not changed, and a changed item starts in its standard colour.
+= Fermez d'abord le jeu. Gardez le fichier d'en-tête (personalHeader.dat) à côté de celui-ci : sans lui, la sauvegarde est illisible. Les objets emballés sont affichés mais pas modifiés, et un objet changé prend d'abord sa couleur de base.
+
+Close the game or emulator first. Key items and the map are not edited. Item names show in English.
+= Fermez d'abord le jeu ou l'émulateur. Les objets clés et la carte ne sont pas modifiés. Les noms d'objets s'affichent en anglais.
+
+Critical hit up plus
+= Coup critique + (renforcé)
+
+Daisy Mae's price
+= Prix de Porcella
+
+Extra pockets
+= Poches supplémentaires
+
+Pockets
+= Poches
+
+Fills the first stack you have of each crafting material to 30, the most one slot holds. Materials you have none of are left alone.
+= Remplit à 30, le maximum d'un emplacement, la première pile de chaque matériau que vous avez. Les matériaux que vous n'avez pas ne changent pas.
+
+Five-shot burst
+= Salve de cinq flèches
+
+Five-shot burst plus
+= Salve de cinq flèches (renforcée)
+
+Handed in
+= Remis
+
+Hemisphere
+= Hémisphère
+
+Houses
+= Maisons
+
+Known
+= Connu
+
+Long throw
+= Lancer long
+
+Long throw plus
+= Lancer long (renforcé)
+
+Moving out
+= Déménage
+
+Native flower
+= Fleur locale
+
+Native fruit
+= Fruit local
+
+Quick shot plus
+= Tir rapide (renforcé)
+
+Resident
+= Habitant
+
+Shield guard up
+= Garde du bouclier +
+
+Shield guard up plus
+= Garde du bouclier + (renforcée)
+
+Shield surf up
+= Surf sur bouclier +
+
+Shield surf up plus
+= Surf sur bouclier + (renforcé)
+
+Turnip prices
+= Prix des navets
+
+Villagers
+= Villageois
+
+game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows.
+= game_data.sav du jeu Wii U ou Switch (toutes versions). Rubis, cœurs, endurance, armes, arcs, boucliers, armures, chevaux et quantités de matériaux, de nourriture et de flèches.
+
+main.dat: the island, turnip prices, villagers and house loans. Each resident's money and items are in personal.dat in their Villager folder.
+= main.dat : l'île, les prix des navets, les villageois et les prêts des maisons. L'argent et les objets de chaque habitant sont dans personal.dat, dans son dossier Villager.
+
+personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, storage, recipes and reactions. The island itself is in main.dat.
+= personal.dat dans un dossier Villager : clochettes, miles Nook, poches, stockage, plans et réactions d'un habitant. L'île elle-même est dans main.dat.
+
+{0}: one slot holds {1} at most
+= {0} : un emplacement contient {1} au maximum
+
+Auto or Manual save files from the Switch game: money, every character's class, level, stats, equipment and skills, the convoy, items, bonds and supports.
+= Fichiers de sauvegarde Auto ou Manual du jeu Switch : argent, classe, niveau, statistiques, équipement et compétences de chaque personnage, convoi, objets, liens et soutiens.
+
+Bond fragments
+= Fragments de lien
+
+Bond rings
+= Anneaux de lien
+
+Close the game or emulator first. A new class starts at its first level, as in the game, unless you set the level too. Names show in English.
+= Fermez d'abord le jeu ou l'émulateur. Une nouvelle classe commence à son premier niveau, comme dans le jeu, sauf si vous changez aussi le niveau. Les noms sont en anglais.
+
+Convoy
+= Convoi
+
+Copies
+= Exemplaires
+
+Emblem bonds
+= Liens avec les Emblèmes
+
+Forge level
+= Niveau de forge
+
+Ingots
+= Lingots
+
+Inherited skill 1
+= Compétence héritée 1
+
+Inherited skill 2
+= Compétence héritée 2
+
+Sets iron, steel and silver ingots to 9999, the most the game keeps.
+= Met les lingots de fer, d'acier et d'argent à 9999, le maximum gardé par le jeu.
+
+Supports
+= Soutiens
+
+Unit
+= Unité
+
+Uses
+= Utilisations
+
+With
+= Avec
+
+{0}: this character already knows a stronger version
+= {0} : ce personnage connaît déjà une version plus forte
+
+Game screens: Bells, Nook Miles, pockets, storage, recipes, reactions, turnip prices, villager friendship, house loans and the island's fruit, flower, airport colour and hemisphere, with a Max crafting materials button. Decrypted with the header file beside the save and encrypted again
+= Écrans de jeu : clochettes, miles Nook, poches, stockage, plans de bricolage, réactions, prix des navets, amitié des habitants, prêts de la maison, ainsi que le fruit, la fleur, la couleur de l'aéroport et l'hémisphère de l'île, avec un bouton de matériaux au maximum. Déchiffré avec le fichier d'en-tête à côté de la sauvegarde puis chiffré à nouveau
+
+Game screen: rupees, max hearts and stamina, Korok seeds, weapon, bow and shield durability and bonuses, armour upgrades and dyes, horse bonds, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version
+= Écran de jeu : rubis, maximum de cœurs et d'endurance, noix korogu, durabilité et bonus des armes, arcs et boucliers, améliorations et teintures des tenues, lien des chevaux, et quantités de matériaux (avec un bouton de matériaux au maximum, à la limite de 999 du jeu), nourriture et flèches par nom. Sauvegardes Wii U et Switch de toute version du jeu
+
+main.dat and Villager0\personal.dat, each with its header file beside it (title id 01006F8002326000)
+= main.dat et Villager0\personal.dat, chacun avec son fichier d'en-tête à côté (ID de titre 01006F8002326000)
+
+Game screen: money, bond fragments, difficulty and mode; every character's class, level, experience, skill points, stats, inherited skills and equipment; the convoy, items, ingots (with a Max crafting materials button), Emblem bonds, supports and bond rings
+= Écran de jeu : argent, fragments de lien, difficulté et mode ; classe, niveau, expérience, points de compétence, statistiques, compétences héritées et équipement de chaque personnage ; convoi, objets, lingots (avec un bouton de matériaux au maximum), liens avec les Emblèmes, soutiens et anneaux de lien
+
+Auto or Manual0 (title id 0100A6301214E000)
+= Auto ou Manual0 (ID de titre 0100A6301214E000)
+
+Level {0} is too high for this class, which ends at level {1}
+= Le niveau {0} est trop élevé pour cette classe, qui s'arrête au niveau {1}
+
+By defeating a Klamber on a ship (1)
+= En battant un Klamber sur un bateau (1)
+
+By defeating a Klamber on a ship (2)
+= En battant un Klamber sur un bateau (2)
+
+Underwater near the island with palm trees (1)
+= Sous l'eau près de l'île aux palmiers (1)
+
+Underwater near the island with palm trees (2)
+= Sous l'eau près de l'île aux palmiers (2)
+
+By spraying the blue bird above the amphitheater (1)
+= En arrosant l'oiseau bleu au-dessus de l'amphithéâtre (1)
+
+By spraying the blue bird above the amphitheater (2)
+= En arrosant l'oiseau bleu au-dessus de l'amphithéâtre (2)
+
+Above a cloud in the Sand Bird level (1)
+= Au-dessus d'un nuage dans le niveau de l'oiseau de sable (1)
+
+Above a cloud in the Sand Bird level (2)
+= Au-dessus d'un nuage dans le niveau de l'oiseau de sable (2)
+
+Above a cloud in the Sand Bird level (3)
+= Au-dessus d'un nuage dans le niveau de l'oiseau de sable (3)
+
+Above a cloud in the Sand Bird level (4)
+= Au-dessus d'un nuage dans le niveau de l'oiseau de sable (4)
+
+Inside a basket near the entrance (1)
+= Dans un panier près de l'entrée (1)
+
+Inside a basket near the entrance (2)
+= Dans un panier près de l'entrée (2)
+
+Inside a basket near the entrance (3)
+= Dans un panier près de l'entrée (3)
+
+Inside a basket on the beach (1)
+= Dans un panier sur la plage (1)
+
+Inside a basket on the beach (2)
+= Dans un panier sur la plage (2)
+
+Inside a basket on the beach (3)
+= Dans un panier sur la plage (3)
+
+By eating a blue butterfly with Yoshi near the sunflowers (1)
+= En mangeant un papillon bleu avec Yoshi près des tournesols (1)
+
+By eating a blue butterfly with Yoshi near the sunflowers (2)
+= En mangeant un papillon bleu avec Yoshi près des tournesols (2)
+
+Given by a dirty Noki near the left pool (1)
+= Donné par un Noki sale près du bassin de gauche (1)
+
+Given by a dirty Noki near the left pool (2)
+= Donné par un Noki sale près du bassin de gauche (2)
+
+Given by a dirty Noki near the lawn chairs (1)
+= Donné par un Noki sale près des transats (1)
+
+Given by a dirty Noki near the lawn chairs (2)
+= Donné par un Noki sale près des transats (2)
+
+Hidden in one of the set of seven brown tiles on the left side (1)
+= Caché dans l'une des sept dalles brunes à gauche (1)
+
+Hidden in one of the set of seven brown tiles on the left side (2)
+= Caché dans l'une des sept dalles brunes à gauche (2)
+
+By spraying a vase in the ancient Noki king's tomb (1)
+= En arrosant un vase dans le tombeau de l'ancien roi Noki (1)
+
+By spraying a vase in the ancient Noki king's tomb (2)
+= En arrosant un vase dans le tombeau de l'ancien roi Noki (2)
+
+At the top of a pillar in the underwater city (1)
+= Au sommet d'un pilier dans la cité engloutie (1)
+
+At the top of a pillar in the underwater city (2)
+= Au sommet d'un pilier dans la cité engloutie (2)
+
+At the top of a pillar in the underwater city (3)
+= Au sommet d'un pilier dans la cité engloutie (3)
+
+At the top of a pillar in the underwater city (4)
+= Au sommet d'un pilier dans la cité engloutie (4)
+
+By cleaning a Pianta after the bridge (1)
+= En nettoyant un Pianta après le pont (1)
+
+By cleaning a Pianta after the bridge (2)
+= En nettoyant un Pianta après le pont (2)
+
+By cleaning a Pianta near the fruit tree (1)
+= En nettoyant un Pianta près de l'arbre fruitier (1)
+
+By cleaning a Pianta near the fruit tree (2)
+= En nettoyant un Pianta près de l'arbre fruitier (2)
+
+Inside a M on the floor near the golden mushroom (1)
+= Dans un M au sol près du champignon doré (1)
+
+Inside a M on the floor near the golden mushroom (2)
+= Dans un M au sol près du champignon doré (2)
+
+Around the last platform (1)
+= Autour de la dernière plateforme (1)
+
+Around the last platform (2)
+= Autour de la dernière plateforme (2)
+
+Around the last platform (3)
+= Autour de la dernière plateforme (3)
+
+Around the last platform (4)
+= Autour de la dernière plateforme (4)
+
+Around the last platform (5)
+= Autour de la dernière plateforme (5)
+
+Around the last platform (6)
+= Autour de la dernière plateforme (6)
+
+Around the last platform (7)
+= Autour de la dernière plateforme (7)
+
+Around the last platform (8)
+= Autour de la dernière plateforme (8)
+
+Around the last platform (9)
+= Autour de la dernière plateforme (9)
+
+Inside a vase (1)
+= Dans un vase (1)
+
+Inside a vase (2)
+= Dans un vase (2)
+
+Inside a vase (3)
+= Dans un vase (3)
+
+Inside a vase (4)
+= Dans un vase (4)
+
+Inside a chandelier (1)
+= Dans un lustre (1)
+
+Inside a chandelier (2)
+= Dans un lustre (2)
+
+Inside a drawer (1)
+= Dans un tiroir (1)
+
+Inside a drawer (2)
+= Dans un tiroir (2)
+
+Inside a cup (1)
+= Dans une tasse (1)
+
+Inside a cup (2)
+= Dans une tasse (2)
+
+Inside a chest (1)
+= Dans un coffre (1)
+
+Inside a chest (2)
+= Dans un coffre (2)
+
+Inside a chest (3)
+= Dans un coffre (3)
+
+Inside a chest (4)
+= Dans un coffre (4)
+
+Inside a chest (5)
+= Dans un coffre (5)
+
+Inside a chest (6)
+= Dans un coffre (6)
+
+Inside a chest (7)
+= Dans un coffre (7)
+
+By watering a plant (1)
+= En arrosant une plante (1)
+
+By watering a plant (2)
+= En arrosant une plante (2)
+
+By watering a plant (3)
+= En arrosant une plante (3)
+
+By watering a plant (4)
+= En arrosant une plante (4)
+
+By watering a plant (5)
+= En arrosant une plante (5)
+
+By watering a plant (6)
+= En arrosant une plante (6)
+
+By watering a plant (7)
+= En arrosant une plante (7)
+
+By watering a plant (8)
+= En arrosant une plante (8)
+
+By watering a plant (9)
+= En arrosant une plante (9)
+
+By watering a plant (10)
+= En arrosant une plante (10)
+
+By watering a plant (11)
+= En arrosant une plante (11)
+
+By watering a plant (12)
+= En arrosant une plante (12)
+
+By watering a plant (13)
+= En arrosant une plante (13)
+
+Inside a book (1)
+= Dans un livre (1)
+
+Inside a book (2)
+= Dans un livre (2)
+
+Gold Mouse captured (1)
+= Souris dorée capturée (1)
+
+Gold Mouse captured (2)
+= Souris dorée capturée (2)
+
+Inside a trophy (1)
+= Dans un trophée (1)
+
+Inside a trophy (2)
+= Dans un trophée (2)
+
+Inside a trophy (3)
+= Dans un trophée (3)
+
+Inside a ceiling light (1)
+= Dans un plafonnier (1)
+
+Inside a ceiling light (2)
+= Dans un plafonnier (2)
+
+Inside a jar (1)
+= Dans une jarre (1)
+
+Inside a jar (2)
+= Dans une jarre (2)
+
+Inside a jar (3)
+= Dans une jarre (3)
+
+Inside a jar (4)
+= Dans une jarre (4)
+
+Inside a jar (5)
+= Dans une jarre (5)
+
+Inside a jar (6)
+= Dans une jarre (6)
+
+On a shelf (1)
+= Sur une étagère (1)
+
+On a shelf (2)
+= Sur une étagère (2)
+
+On a shelf (3)
+= Sur une étagère (3)
+
+On a shelf (4)
+= Sur une étagère (4)
+
+On a shelf (5)
+= Sur une étagère (5)
+
+On a shelf (6)
+= Sur une étagère (6)
+
+Inside a torch (1)
+= Dans une torche (1)
+
+Inside a torch (2)
+= Dans une torche (2)
+
+Darknut (1)
+= Darknut (1)
+
+Darknut (2)
+= Darknut (2)
+
+Wizzrobe (1)
+= Wizzrobe (1)
+
+Wizzrobe (2)
+= Wizzrobe (2)
+
+Postbox is wriggling (1)
+= La boîte aux lettres gigote (1)
+
+Postbox is wriggling (2)
+= La boîte aux lettres gigote (2)
+
+Postbox is wriggling (3)
+= La boîte aux lettres gigote (3)
+
+At the top of the gate (1)
+= Au sommet du portail (1)
+
+At the top of the gate (2)
+= Au sommet du portail (2)
+
+At the top of the gate (3)
+= Au sommet du portail (3)
+
+At the top of the gate (4)
+= Au sommet du portail (4)
+
+At the top of the gate (5)
+= Au sommet du portail (5)
+
+At the top of the gate (6)
+= Au sommet du portail (6)
+
+Near the Hall of Wealth (1)
+= Près de la salle des richesses (1)
+
+Near the Hall of Wealth (2)
+= Près de la salle des richesses (2)
+
+Next to Sam's bench (1)
+= À côté du banc de Sam (1)
+
+Next to Sam's bench (2)
+= À côté du banc de Sam (2)
+
+Next to Sam's bench (3)
+= À côté du banc de Sam (3)
+
+Next to the stairs (1)
+= À côté de l'escalier (1)
+
+Next to the stairs (2)
+= À côté de l'escalier (2)
+
+Next to the stairs (3)
+= À côté de l'escalier (3)
+
+Next to the stairs (4)
+= À côté de l'escalier (4)
+
+At the base of the stage (1)
+= Au pied de la scène (1)
+
+At the base of the stage (2)
+= Au pied de la scène (2)
+
+Next to a fireplace (1)
+= À côté d'une cheminée (1)
+
+Next to a fireplace (2)
+= À côté d'une cheminée (2)
+
+Next to a fireplace (3)
+= À côté d'une cheminée (3)

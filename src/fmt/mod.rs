@@ -35,6 +35,8 @@ pub mod saturn;
 pub mod keyed;
 pub mod kirikiri;
 pub mod ksp;
+pub mod acnh;
+pub mod fe_engage;
 pub mod adf;
 pub mod forest;
 pub mod forest_items;
@@ -123,6 +125,7 @@ pub mod prey;
 pub mod rf4s;
 pub mod sky1st;
 pub mod titanquest;
+pub mod torchlight1;
 pub mod torchlight2;
 pub mod dragonage;
 pub mod gff4;
@@ -515,6 +518,7 @@ pub mod sims4;
 pub mod sims3;
 pub mod ds2;
 pub mod ds1;
+pub mod dai;
 pub mod mea;
 pub mod gow;
 pub mod plistf;
@@ -533,6 +537,7 @@ pub mod sqlite;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod gdt;
 pub mod starbound;
+pub mod subnautica;
 pub mod terraria;
 pub mod terraria_world;
 pub mod tomlf;
@@ -942,6 +947,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if fe_engage::looks(d) {
+        if let Ok(t) = fe_engage::parse(d) {
+            return Some(t);
+        }
+    }
+    if acnh::looks(d) {
+        if let Ok(t) = acnh::parse(d) {
+            return Some(t);
+        }
+    }
     if pkm_bdsp::looks(d) {
         if let Ok(t) = pkm_bdsp::parse(d) {
             return Some(t);
@@ -974,6 +989,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if gow::looks_ragnarok(d) {
         if let Ok(t) = gow::parse_ragnarok(d) {
+            return Some(t);
+        }
+    }
+    if dai::looks(d) {
+        if let Ok(t) = dai::parse(d) {
             return Some(t);
         }
     }
@@ -1753,6 +1773,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if torchlight1::looks(d) {
+        if let Ok(t) = torchlight1::parse(d) {
+            return Some(t);
+        }
+    }
     if torchlight2::looks(d) {
         if let Ok(t) = torchlight2::parse(d) {
             return Some(t);
@@ -1970,6 +1995,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if wasteland3::looks(d) {
         if let Ok(t) = wasteland3::parse(d) {
+            return Some(t);
+        }
+    }
+    if subnautica::looks(d) {
+        if let Ok(t) = subnautica::parse(d) {
             return Some(t);
         }
     }

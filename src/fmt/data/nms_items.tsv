@@ -1,0 +1,2572 @@
+# No Man's Sky items: id, English name, and the stack size of the ones that can be added.
+A1S6_STARMAP	Planetary Chart
+ABAND_LOCATOR	Emergency Signal Scanner
+ABAND_LOCATOR_X	Emergency Signal Scanner (active)
+ACCESS1	Atlaspass V1
+ACCESS2	Atlaspass V2
+ACCESS3	Atlaspass V3
+ACCESS4	Atlaspass V4
+ALBUMENPEARL	Albumen Pearl
+ALIEN_INV_TOKEN	Spawning Sac
+ALIEN_TECHBOX	Psychonic Egg
+ALLOY1	Aronium	1
+ALLOY2	Dirty Bronze	1
+ALLOY3	Herox	1
+ALLOY4	Lemmium	1
+ALLOY5	Magno-gold	1
+ALLOY6	Grantine	1
+ALLOY7	Geodesite	1
+ALLOY8	Iridesite	1
+AMMO	Projectile Ammunition	1000
+AM_HOUSING	Antimatter Housing	2
+AM_SHIPTREE	Ship Research Station
+AM_SUITTREE	Exosuit Research Station
+AM_WEAPONTREE	Multi-tool Research Station
+ANTIMATTER	Antimatter	2
+ANY_BONE	Any Edible Bone
+ANY_FISH	Any Seafood
+ANY_FISH_COOKED	Any Cooked Seafood
+ANY_FISH_RAW	Any Raw Seafood
+ANY_MILK	Milk
+AP_HYPER1	Singularity Cortex Node
+AP_HYPER2	Singularity Cortex Node
+AP_HYPER3	Singularity Cortex Node
+AP_HYPER4	Singularity Cortex Node
+AP_LAUNCH1	Neural Assembly Node
+AP_LAUNCH2	Neural Assembly Node
+AP_LAUNCH3	Neural Assembly Node
+AP_LAUNCH4	Neural Assembly Node
+AP_PULSE1	Pulsing Heart Node
+AP_PULSE2	Pulsing Heart Node
+AP_PULSE3	Pulsing Heart Node
+AP_PULSE4	Pulsing Heart Node
+AP_SHIPGUN1	Spewing Vent Node
+AP_SHIPGUN2	Spewing Vent Node
+AP_SHIPGUN3	Spewing Vent Node
+AP_SHIPGUN4	Spewing Vent Node
+AP_SHIPLAS1	Grafted Eye Node
+AP_SHIPLAS2	Grafted Eye Node
+AP_SHIPLAS3	Grafted Eye Node
+AP_SHIPLAS4	Grafted Eye Node
+AP_SHIPSHIELD1	Scream Suppressor Node
+AP_SHIPSHIELD2	Scream Suppressor Node
+AP_SHIPSHIELD3	Scream Suppressor Node
+AP_SHIPSHIELD4	Scream Suppressor Node
+ARTIFACT_KEY	Ancient Key
+ASTEROID_CRYST	Condensed Stellar Ice
+ATLASSUIT	Remembrance
+ATLAS_LASER	Runic Lens
+ATLAS_SEED_1	Captured Nanode
+ATLAS_SEED_10	Heart of the Sun
+ATLAS_SEED_2	Englobed Shade
+ATLAS_SEED_3	Noospheric Orb
+ATLAS_SEED_4	Dark Matter
+ATLAS_SEED_5	Dawn's End
+ATLAS_SEED_6	Photic Jade
+ATLAS_SEED_7	State Phasure
+ATLAS_SEED_8	Novae Reclaiment
+ATLAS_SEED_9	Modified Quanta
+ATLAS_STONE	Atlas Stone
+BAIT_BASIC	Creature Pellets
+BAIT_MEAT_1	Synthetic Worms
+BAIT_MEAT_2	Ground Meat
+BAIT_MEAT_3	Pheromone Sac
+BAIT_MEAT_4	Bloody Organ
+BAIT_VEG_1	Scented Herbs
+BAIT_VEG_2	Enzyme Fluid
+BAIT_VEG_3	Fermented Fruit
+BAIT_VEG_4	Sweetened Compost
+BANNER_AF	Atlas Foundation Banner
+BANNER_AGT	Alliance of Galactic Travellers Banner
+BANNER_AMINO	Amino Hub Banner
+BANNER_BLOB	Banner of the Blob
+BANNER_CAFE	Café 42 Banner
+BANNER_CHEF	Fine and Tasty Banner
+BANNER_CHU	Curious Fauna Banner
+BANNER_EXP	Korvax Emblem Banner
+BANNER_HUB	Galactic Hub Banner
+BANNER_NADA	Priest Entity Nada Banner
+BANNER_NMSCORD	Nmscord Banner
+BANNER_NMS_FR	No Man's Sky France Banner
+BANNER_OOGC	Oogc Banner
+BANNER_PEEP	Peeping Fauna Banner
+BANNER_POLO	Specialist Polo Banner
+BANNER_QIT	Qitanian Empire Banner
+BANNER_RSS	Royal Space Society Banner
+BANNER_SLIMY	Tentacled Banner
+BANNER_SPOOKY	Appalling Banner
+BANNER_TRA	Gek Emblem Banner
+BANNER_UFT	United Federation of Travelers Banner
+BANNER_UN42	United Nations 42 Banner
+BANNER_WAR	Vy'keen Emblem Banner
+BARRENPLANT	Echinocactus
+BASE_FLAG	Base Computer
+BIGGS_POI_LOC	Debris Rangefinder
+BIO	Amino Chamber	2
+BIOSHIP_COMP1	Consciousness Bridge
+BIOSHIP_COMP2	Pulsating Core
+BIOSHIP_COMP3	Impossible Membrane
+BIOSHIP_COMP4	Seeds of Glass
+BIOSHIP_COMP5	Archived Soul
+BIOSHIP_EGG1	Active Void Egg
+BIOSHIP_EGG2	Stirring Void Egg
+BIOSHIP_EGG3	Awakened Void Egg
+BIOSHIP_EGG4	Cracking Void Egg
+BIOSHIP_EGG5	Cracking Void Egg
+BIOSHIP_GROWTH1	Mature Neural Stem
+BIOSHIP_GROWTH2	Mature Heart Node
+BIOSHIP_GROWTH3	Hardened Shell
+BIOSHIP_GROWTH4	Singularity Core
+BIOSHIP_STEM1	Fragile Neural Stem
+BIOSHIP_STEM2	Fragile Heart
+BIOSHIP_STEM3	Fragile Shell
+BIOSHIP_STEM4	Growing Singularity
+BOBBLE_APOLLO	Apollo Figurine
+BOBBLE_ART	Artemis Figurine
+BOBBLE_ASTRO	Astronaut Figurine
+BOBBLE_ATLAS	Atlas Figurine
+BOBBLE_NADA	Nada Figurine
+BOBBLE_NULL	-null- Figurine
+BOBBLE_OCTO	TENTACLED FIGURINE
+BOBBLE_POLO	Polo Figurine
+BOLT	Boltcaster
+BOLT_SM	Boltcaster Sm
+BOSS_JUICE	Elixir of Water
+BP_ANALYSER	Construction Research Unit
+BP_SALVAGE	Salvaged Data
+BUGMECH_ARML	Liquidator Left Arm
+BUGMECH_ARMR	Liquidator Right Arm
+BUGMECH_HEAD	Liquidator Body
+BUGMECH_LEGS	Liquidator Legs
+BUILDANTIMATTER	Antimatter Reactor
+BUILDBEACON	Save Beacon
+BUILDGASHARVEST	Atmosphere Harvester
+BUILDHARVESTER	Autonomous Mining Unit
+BUILDSEAHARVEST	Automated Trap
+BUILDSIGNAL	Signal Booster
+BUILDTERMINAL	Galactic Trade Terminal
+BUILD_REFINER1	Portable Refiner
+BUILD_REFINER2	Medium Refiner
+BUILD_REFINER3	Large Refiner
+BUI_ARMOUR_1	CONSTRUCT ARMOUR
+BUI_ARMOUR_2	WANDERER'S CLOAK
+BUI_ARMOUR_3	RETURNER'S DRAPE
+BUI_ARMOUR_4	ELABORATE WRAP
+BUI_CLOTH_1	Autophage Hood
+BUI_CLOTH_2	Autophage Face Mask
+BUI_CLOTH_3	Autophage Headscarf
+BUI_HEAD_1	SALVAGED FACIAL UNIT
+BUI_HEAD_10	STARBOUND CASING
+BUI_HEAD_11	ARMOURED FACIAL UNIT
+BUI_HEAD_12	PRE-BUILT FACIAL REPLICA
+BUI_HEAD_13	SYNTHETIC GEK UNIT
+BUI_HEAD_14	ADVANCED FACIAL UNIT
+BUI_HEAD_15	COMBAT FACIAL UNIT
+BUI_HEAD_2	REPURPOSED CASING
+BUI_HEAD_3	SUMMONER'S HEADGEAR
+BUI_HEAD_4	ADAPTIVE VISION UNIT
+BUI_HEAD_5	DE-INDUSTRIALISED CASING
+BUI_HEAD_6	RECYCLED FACIAL UNIT
+BUI_HEAD_7	CASING OF THE HUNT
+BUI_HEAD_8	AERODYNAMIC FACIAL UNIT
+BUI_HEAD_9	FIRST-AMONG-CASINGS
+BUI_STANDING_DN	AUTOPHAGE
+BUI_STANDING_UP	AUTOPHAGE
+BYTEBEAT	Bytebeat Device
+BYTEBEATSWITCH	Bytebeat Switch
+CANNON	Neutron Cannon
+CAPE_BIOFRIG	Cosmic Megafauna Cape
+CAPE_JELLY	Tentacled Cape
+CAPE_SEED	Geometric Cape
+CAPE_WORM	Titan Worm Cape
+CARBON_SEAL	Hermetic Seal	2
+CARGOSHIELD	Cargo Scan Deflector
+CARGO_S_ALIEN	Neural Shielding
+CASING	Metal Plating	2
+CATAPROD3	Destablised Sodium	1
+CATA_CRAFT	Sodium Diode	1
+CAVECUBE	Vortex Cube
+CAVEPROD3	Tetracobalt	1
+CAVE_CRAFT	Cobalt Mirror	1
+CHARGER_ALIEN	Chloroplast Membrane
+CHART_BUI_SETTL	Autophage Settlement Chart
+CHART_EMPTY	Planetary Chart (empty)
+CHART_HIVE	Sentinel Boundary Map
+CHART_HULK	Salvage Claim
+CHART_PB_CHALL	Challenger's Invitation
+CHART_PB_CHAMP	Champion's Invitation
+CHART_ROBOT	Echo Locator
+CHART_SPACEBASE	Habitable Asteroid Chart
+CHART_TREASURE	Artifact Chart
+CHEST	Storage Container
+CLAMPEARL	Living Pearl
+COMPOUND1	Organic Catalyst	1
+COMPOUND2	Semiconductor	1
+COMPOUND3	Hot Ice	1
+COMPOUND4	Fusion Accelerant	1
+COMPOUND5	Superconductor	1
+COMPOUND6	Cryo-pump	1
+COMPUTER	Quantum Computer	2
+CONTAINER0	Storage Container
+CONTAINER1	Storage Container
+CONTAINER2	Storage Container
+CONTAINER3	Storage Container
+CONTAINER4	Storage Container
+CONTAINER5	Storage Container
+CONTAINER6	Storage Container
+CONTAINER7	Storage Container
+CONTAINER8	Storage Container
+CONTAINER9	Storage Container
+COOKER	Nutrient Processor
+CREATUREPLANT	Mordite Root
+CREATURE_FARM	Livestock Unit
+CREATURE_FEED	Automated Feeder
+CV_FIT1	Flight Control Systems C-Class Upgrade
+CV_FIT2	Flight Control Systems B-Class Upgrade
+CV_FIT3	Flight Control Systems A-Class Upgrade
+CV_FIT4	Flight Control Systems S-Class Upgrade
+CV_HYP2	Warp Core B-Class Upgrade
+CV_HYP3	Warp Core A-Class Upgrade
+CV_INV1	Cargo Systems C-Class Upgrade
+CV_INV2	Cargo Systems B-Class Upgrade
+CV_INV3	Cargo Systems A-Class Upgrade
+CV_INV4	Cargo Systems S-Class Upgrade
+CV_LAUN2	Launch Systems B-Class Upgrade
+CV_LAUN3	Launch Systems A-Class Upgrade
+CV_PULSE2	Main Engines B-Class Upgrade
+CV_PULSE3	Main Engines A-Class Upgrade
+CV_SBLOB3	Cyclotron defence array A-Class Upgrade
+CV_SCI1	Navigation Systems C-Class Upgrade
+CV_SCI2	Navigation Systems B-Class Upgrade
+CV_SCI3	Navigation Systems A-Class Upgrade
+CV_SCI4	Navigation Systems S-Class Upgrade
+CV_SGUN3	Photon Cannon array A-Class Upgrade
+CV_SLASR3	Laser Defence Array A-Class Upgrade
+CV_SMINI3	Infra-Knife Accelerator array A-Class Upgrade
+CV_SROC3	Rocket Batteries A-Class Upgrade
+CV_SSHOT3	Positron Ejector array A-Class Upgrade
+CV_S_SHL2	Shielding System B-Class Upgrade
+CV_S_SHL3	Shielding System A-Class Upgrade
+CV_TRA1	Defensive Systems C-Class Upgrade
+CV_TRA2	Defensive Systems B-Class Upgrade
+CV_TRA3	Defensive Systems A-Class Upgrade
+CV_TRA4	Defensive Systems S-Class Upgrade
+CV_TRACT1	Tractor Beam A-Class Upgrade
+DEEPSEA_PROD	Sea Glass
+DENYSUIT	Mark of the Denier
+DRONE_BROKEN	Undamaged Drone Shell
+DRONE_FRIEND	Sentinel Flare (off)
+DRONE_FRIEND_X	Sentinel Flare
+DRONE_PART_E2	Nanite Filament
+DRONE_PART_E3	Portal Phylactery
+DRONE_PART_P	Beads of Glass
+DRONE_SALVAGE	Inverted Mirror
+DRONE_SHARD	Radiant Shard
+DUMMY_SCAN	Starship Scanner
+EGG1	Companion Egg
+EGG10	Companion Egg
+EGG11	Companion Egg
+EGG12	Companion Egg
+EGG13	Companion Egg
+EGG14	Companion Egg
+EGG15	Companion Egg
+EGG16	Companion Egg
+EGG17	Companion Egg
+EGG18	Companion Egg
+EGG2	Companion Egg
+EGG3	Companion Egg
+EGG4	Companion Egg
+EGG5	Companion Egg
+EGG6	Companion Egg
+EGG7	Companion Egg
+EGG8	Companion Egg
+EGG9	Companion Egg
+EGUILD_STAND_DN	EXPLORERS
+EGUILD_STAND_UP	EXPLORERS
+ENERGY	Life Support
+EXOPOD_TECH1	Faulty Hologram
+EXOPOD_TECH2	Damaged Electrode
+EXOPOD_TECH3	Shattered Power Core
+EXOTIC_BIOPROD	Living Water	30
+EXO_PLOUGH	Excavation Blade
+EXO_PROT_COLD	Megawatt Heater
+EXO_PROT_HOT	Thermal Buffer
+EXO_PROT_RAD	Neutron Shielding
+EXO_PROT_TOX	Air Filtration Unit
+EXO_RECHARGE	Icarus Fuel System
+EXO_REFINER	Mineral Processing Rig
+EXPD_ATLASHELM	Atlas Headshield
+EXPD_ATLASPACK	Atlas Flightpack
+EXPD_ATLASSTAFF	Atlas Sceptre
+EXPD_BACKPACK01	Streamlined Jetpack Unit
+EXPD_BACKPACK05	Exotic Wingpack
+EXPD_BANNER01	Pioneers Expedition Banner
+EXPD_BANNER02	Beachhead Expedition Banner
+EXPD_BANNER03	Cartographers Expedition Banner
+EXPD_BANNER04	Emergence Expedition Banner
+EXPD_BANNER05	Exobiology Expedition Banner
+EXPD_BANNER06	Blighted Expedition Banner
+EXPD_BANNER07	Leviathan Expedition Banner
+EXPD_BANNER08	Polestar Expedition Banner
+EXPD_BANNER09	Utopia Expedition Banner
+EXPD_BANNER10	Singularity Banner
+EXPD_BANNER11	Voyagers Banner
+EXPD_BANNER12	Omega Banner
+EXPD_BANNER13	Adrift Banner
+EXPD_BANNER14	Liquidator Banner
+EXPD_BANNER15	Aquarius Banner
+EXPD_BANNER16	Cursed Banner
+EXPD_BANNER17	Titan Banner
+EXPD_BANNER18	Relics Banner
+EXPD_BANNER19	Corvette Banner
+EXPD_BANNER20	Breach Banner
+EXPD_BANNER21	Remnant Banner
+EXPD_BANNER22	Swarm Banner
+EXPD_BANNER23	Our Journey Continues Banner
+EXPD_BIOFRIG	Organic Frigate
+EXPD_CAPE06	Outlaw Cape
+EXPD_CAPE07	Whalestalker Cloak
+EXPD_CAPE08	Fleet Commander's Cape
+EXPD_CAPE17	Surveyor's Cape
+EXPD_EGG_03	Whispering Companion Egg
+EXPD_EGG_04	Sandworm Egg
+EXPD_EGG_05	Quad Egg
+EXPD_EGG_08	Helios Egg
+EXPD_EGG_09	Robo-warden Egg
+EXPD_EGG_11	Construct 'Egg'
+EXPD_EGG_13	Appalling Egg
+EXPD_EGG_14	Grub Cocoon
+EXPD_EGG_16	Glowing Egg
+EXPD_EGG_18	Fossilised Egg
+EXPD_EGG_19	Mecha-mouse Egg
+EXPD_EGG_23	Diplo Egg
+EXPD_FIREPACK01	Atlas Firework Pack
+EXPD_FIREPACK04	Flesh Launcher Pack
+EXPD_FISH_PACK	Aquarius Flight Pack
+EXPD_GHOSTFRIG	Ship of the Damned
+EXPD_GUN23	Starbound V0.27
+EXPD_HELMET01	Golden First Spawn Battle Mask
+EXPD_ODD_EGG	Void Egg
+EXPD_PETCUST05	Exotic Armour
+EXPD_PETCUST11	Mechanical Paw
+EXPD_S15_ARMOUR	Deep-sea Armour
+EXPD_S15_BOOTS	Deep-sea Flippers
+EXPD_S15_HAT	Deep-sea Helmet
+EXPD_S15_LASER	Lost Angler's Rig
+EXPD_S15_LEGS	Deep-sea Leggings
+EXPD_S16_HAT	Boundary Horror Mandibles
+EXPD_SPEC02	Ssv Normandy Sr1
+EXPD_STAFF_17	Pillar of Titan
+EXPD_STAFF_18	Basilisk Crown
+EXPD_STONE_PACK	Living Stone Hardpack
+EXPD_TITLE01	Title: 'Pioneer'
+EXPD_TITLE02A	Title: 'Renegade'
+EXPD_TITLE02B	Title: 'Paragon'
+EXPD_TITLE03	Title: 'Globemaster'
+EXPD_TITLE04	Title: 'worm Lord'
+EXPD_TITLE05	Title: 'Exobiologist'
+EXPD_TITLE06	Title: 'hunter of the Blight'
+EXPD_TITLE07	Title: 'Looper'
+EXPD_TITLE08	Title: 'the Seeker'
+EXPD_TITLE09	Title: 'utopia Dignitary'
+EXPD_TITLE10	Title: 'the Construct'
+EXPD_TITLE11	Title: 'the Intrepid'
+EXPD_TITLE12	Title: 'Starborn'
+EXPD_TITLE13	Title: 'Drifter'
+EXPD_TITLE14	Title: 'Broodling'
+EXPD_TITLE15	Title: 'the Fisher'
+EXPD_TITLE16	Title: 'the Haunted'
+EXPD_TITLE17	Title: 'surveyor of Worlds'
+EXPD_TITLE18	Title: 'Excavator'
+EXPD_TITLE19	Title: 'Shipwright'
+EXPD_TITLE20	Title: 'the Celestial'
+EXPD_TITLE21	Title: 'mag-field Expert'
+EXPD_TITLE22	Title: 'the Fragmented'
+EXPD_TITLE23	Title: 'time Traveller'
+EXPD_WORMHAT	Feasting Casque
+EXPED_BUG_ARMOR	Chitin Exoskeleton
+EXPED_BUG_BOOTS	Chitin Spurs
+EXPED_BUG_GLOVE	Chitin Gauntlets
+EXPED_BUG_HAT	Chitin Mandibles
+EXPED_BUG_PACK	Chitin Flight Pack
+EXP_CURIO1	Korvax Casing
+EXP_CURIO2	Convergence Cube
+EXP_CURIO3	Divergence Cube
+EXP_STANDING_DN	KORVAX
+EXP_STANDING_UP	KORVAX
+EYEBALL	Hypnotic Eye
+FACT_TOKEN	Factory Override Unit
+FARMPROD1	Acid	1
+FARMPROD2	Lubricant	4
+FARMPROD3	Glass	5
+FARMPROD4	Heat Capacitor	1
+FARMPROD5	Poly Fibre	1
+FARMPROD6	Unstable Gel	1
+FARMPROD7	Liquid Explosive	1
+FARMPROD8	Living Glass	1
+FARMPROD9	Circuit Board	1
+FIENDCORE	Larval Core
+FISHBAIT_1	Mealworms
+FISHBAIT_2	Spicy Chum
+FISHBAIT_3	Bionic Lure
+FISHBAIT_DAY	Dangling Orb
+FISHBAIT_NIGHT	Shadow Lure
+FISHBAIT_STORM	Magpulse Lure
+FISHCORE	Hadal Core
+FISHLASER	Fishing Rig
+FISH_SKIFF	Exo-skiff
+FLAME	Incinerator
+FOOD_B_APPLE	'Apple' Roll
+FOOD_B_BUG	Chewy Biscuit
+FOOD_B_BURN	Well-smoked Biscuit
+FOOD_B_CACTUS	Tooth Pickers
+FOOD_B_CARAMEL	Sticky Finger
+FOOD_B_CAT	Cough Biscuits
+FOOD_B_CHEESE	Curdy Cracker
+FOOD_B_CHOCO	Cocoa Creams
+FOOD_B_CREAM	Cream Fingers
+FOOD_B_DOUGH	Sugar Dough
+FOOD_B_FIEND	Haunted Wafer
+FOOD_B_FISH	Fish Biscuit
+FOOD_B_FLOWER	Floral Wafer
+FOOD_B_HERB	Herbal Crunchie
+FOOD_B_HONEY	Honey Waffle
+FOOD_B_HOT	Burning Surprise
+FOOD_B_JAM	Jammy Rounds
+FOOD_B_MEAT	Questionable Biscuit
+FOOD_B_MILK	Enriched Biscuit
+FOOD_B_MUSHROOM	Spore Dunkers
+FOOD_B_PLAIN	Simple Biscuit
+FOOD_B_SALT	Salty Cruncher
+FOOD_B_VEG	Healthy Wheatblock
+FOOD_B_WEIRD	Baked Anomaly
+FOOD_B_WORM	Wriggling Tack
+FOOD_CB_APPLE	Gooey Fruit Surprise
+FOOD_CB_BUGJAM	Nourishing Oozer
+FOOD_CB_CACTUS	Honied Throat-sticker
+FOOD_CB_CARM	Gooey Caramel Cake
+FOOD_CB_CHOC	Gooey Chocolate Cake
+FOOD_CB_CREAM	Sweet Cream Dreams
+FOOD_CB_CUST	Gooey Custard Fancy
+FOOD_CB_FCUST	Salt-laced Honey Cake
+FOOD_CB_HONEY	Honey-soaked Fancy
+FOOD_CB_JAM	Jam Oozers
+FOOD_CB_JGLITCH	Perpetual Honeycake
+FOOD_CB_JHOT	Gooey Mouthburner
+FOOD_CB_SCUST	Starbirth Delight
+FOOD_CG_APPLE	'Apple' Curiosity
+FOOD_CG_BLOB	Most Curious Cake
+FOOD_CG_BUGJAM	Mucal Curiosity
+FOOD_CG_CACTUS	Prickly Curiosity
+FOOD_CG_CARM	Caramel Curiosity
+FOOD_CG_CHOC	Chocolate Curiosity
+FOOD_CG_CREAM	Cream Curiosity
+FOOD_CG_CUST	Custard Curiosity
+FOOD_CG_FCUST	Salty Surprise
+FOOD_CG_HONEY	Honied Proto-cake
+FOOD_CG_JAM	Jam Curiosity
+FOOD_CG_JGLITCH	Unsolvable Jam Turnover
+FOOD_CG_JHOT	Startling Fancy
+FOOD_CG_PCAT	Nectar Sponge Cake
+FOOD_CG_SCUST	Interstellar Curiosity
+FOOD_CK_APPLE	Spiced 'Apple' Cake
+FOOD_CK_BLOBBUT	Questionably Sweet Cake
+FOOD_CK_BUGJAM	Gelatinous Sponge
+FOOD_CK_CACTUS	Esophageal Surprise
+FOOD_CK_CARM	Caramel-encrusted Cake
+FOOD_CK_CHOC	Chocolate Cake
+FOOD_CK_CREAM	Cream Buns
+FOOD_CK_CUST	Custard Fancy
+FOOD_CK_FCUST	Briney Delight
+FOOD_CK_HONEY	Glittering Honey Cake
+FOOD_CK_JAM	Traditional Cake
+FOOD_CK_JGLITCH	Perpetual Cake
+FOOD_CK_JHOT	Ever-boiling Cake
+FOOD_CK_MCUST	Horrifying, Gooey Delight
+FOOD_CK_PCATBUT	Syrup-drenched Delight
+FOOD_CK_SCUST	Interstellar Fancy
+FOOD_CM_APPLE	'Apple' Cake of Lost Souls
+FOOD_CM_BLOBBUT	Gooey Screamer
+FOOD_CM_BUGJAM	Primordial Sponge
+FOOD_CM_CACTUS	Choking Monstrosity Cake
+FOOD_CM_CARM	Wailing Caramel Cake
+FOOD_CM_CHOC	Haunted Chocolate Dreams
+FOOD_CM_CREAM	Doomed Cream Cake
+FOOD_CM_HONEY	Monstrous Honey Cake
+FOOD_CM_JAM	Appalling Jam Sponge
+FOOD_CM_JGLITCH	Cake of Glass
+FOOD_CM_JHOT	Cake of Burning Dread
+FOOD_CM_PCATBUT	Cake of Eternal Sleep
+FOOD_CP_APPLE	Candied 'Apples'
+FOOD_CP_BUGJAM	Splicer's Delight
+FOOD_CP_CACTUS	Hybrid Cake
+FOOD_CP_CARM	Syrupy Caramel Slice
+FOOD_CP_CHOC	Chocolate Oozer
+FOOD_CP_CREAM	Creamy Clouds of Nectar
+FOOD_CP_CUST	Sponge of Ambrosia
+FOOD_CP_FCUST	Sweet and Salty Puff
+FOOD_CP_HONEY	Ambrosial Wonder
+FOOD_CP_JAM	Jammy Burster
+FOOD_CP_JGLITCH	Xeno-sponge
+FOOD_CP_JHOT	Syrupy Tingler
+FOOD_CP_SCUST	Starpollen Surprise
+FOOD_DNUT_AJAM	Anomalous Doughnut
+FOOD_DNUT_BJAM	Mucal Doughnut
+FOOD_DNUT_BLOB	Gooey Protodoughnut
+FOOD_DNUT_CARM	Caramel Doughnut
+FOOD_DNUT_CHOC	Cocoa Doughnut
+FOOD_DNUT_CJAM	Wriggling Doughnut
+FOOD_DNUT_CUST	Custard Doughnut
+FOOD_DNUT_FCUST	Salty Doughnut
+FOOD_DNUT_HON	Honey Doughnut
+FOOD_DNUT_HONB	Honeybutter Doughnut
+FOOD_DNUT_JAM	Jam Doughnut
+FOOD_DNUT_MCUST	Monstrous Doughnut
+FOOD_DNUT_MEAT	Proteinous Doughnut
+FOOD_DNUT_PCAT	Pollen Puffball
+FOOD_DNUT_SCUST	The Stellarator
+FOOD_EGGPIE	Omelette
+FOOD_EGGPIE_B	Scrambled Marrow
+FOOD_EGGPIE_BUG	Bugs-in-a-blanket
+FOOD_EGGPIE_G	Proto-omelette
+FOOD_EGGPIE_GM	Parasitic Omelette
+FOOD_EGGPIE_M	Whispering Omelette
+FOOD_EGGPIE_MU	Fungal Omelette
+FOOD_F_CHIPS	Starched Fish
+FOOD_F_CLAM	Mollusc Flesh
+FOOD_F_CRAB	Peeled Claws
+FOOD_F_EEL	Fleshy Cylinder
+FOOD_F_EGGS	Assorted Roe
+FOOD_F_JEELS	Jellied Eel
+FOOD_F_JELLY	Jellymeat
+FOOD_F_LARGE1	Marine Steak
+FOOD_F_LARGE2	Brined Flesh
+FOOD_F_LARGE3	Seared Fillet
+FOOD_F_MED1	Edible Chum
+FOOD_F_MED2	Grilled Fillet
+FOOD_F_MED3	Smoked Fish
+FOOD_F_MIX	Salty Platter
+FOOD_F_OCTOPUS	Grilled Tentacle
+FOOD_F_PIE	Marine Pie
+FOOD_F_PRAWN	Shell Puree
+FOOD_F_RICE	Fish and Rice
+FOOD_F_S15	Haunted Fillet
+FOOD_F_SMALL1	Fish Fry
+FOOD_F_SMALL2	Whitebait
+FOOD_F_SMALL3	Pickled Fish
+FOOD_F_SNAIL	Snail Fillet
+FOOD_F_SQUID	Steamed Rubber
+FOOD_F_STARFISH	Delicate Legs
+FOOD_F_STEW	Seafood Stew
+FOOD_F_STEW2	Sea's Bounty
+FOOD_F_TURTLE	Boiled Flipper
+FOOD_F_WORM	Poached Worms
+FOOD_F_XL1	Fishy Slab
+FOOD_F_XL2	Whole Roast Fish
+FOOD_F_XL3	Seafood 'Feast'
+FOOD_ICE	Ice Cream
+FOOD_ICE_APPLE	'Apple' Ice Cream
+FOOD_ICE_BONE	Icey Marrow
+FOOD_ICE_BUG	Slime Pop
+FOOD_ICE_CARM	Caramel Ice Cream
+FOOD_ICE_CHOC	Chocolate Ice Cream
+FOOD_ICE_FIEND	Deathly-cold Ice Cream
+FOOD_ICE_FISH	Briney Rime
+FOOD_ICE_FRUIT	Fruity Ice Cream
+FOOD_ICE_GLITCH	Perpetual Ice Cream
+FOOD_ICE_GRAH	Vy'ice Cream
+FOOD_ICE_HONEY	Honey Ice Cream
+FOOD_ICE_HOT	Spiced Ice
+FOOD_ICE_STAR	Stellar Ice Cream
+FOOD_JAM_BUG	Sweetened Mucous
+FOOD_JAM_CAT	Furball Jelly
+FOOD_JAM_CRAB	Wriggling Jam
+FOOD_JAM_DUST	Cactus Jelly
+FOOD_JAM_GLITCH	Anomalous Jam
+FOOD_JAM_HOT	Ever-burning Jam
+FOOD_JAM_RAD	Grahj'am
+FOOD_J_ALL3	Root Juice
+FOOD_J_DUST	Refreshing Drink
+FOOD_J_HOT	Fire Water
+FOOD_J_LUSH	Pilgrim's Tonic
+FOOD_J_SALT	Salty Juice
+FOOD_MC_APPLE	Angelic Fruitcake
+FOOD_MC_BLOB	Gooey Honey Puff
+FOOD_MC_BUGJAM	Frosted Mire
+FOOD_MC_CACTUS	Soft and Spiky Surprise
+FOOD_MC_CARM	Fluffy Caramel Delight
+FOOD_MC_CHOC	Chocolate Dream
+FOOD_MC_CREAM	Extra-fluffy Cream Cake
+FOOD_MC_CUST	Soft Custard Fancy
+FOOD_MC_HONEY	Honied Angel Cake
+FOOD_MC_JAM	Jam Fluffer
+FOOD_MC_JGLITCH	Perpetual Jam Fluffer
+FOOD_MC_JHOT	Burning Jam Fluffer
+FOOD_MC_PCAT	Nectar Islands
+FOOD_MEAT_STEW	Mystery Meat Stew
+FOOD_MM_APPLE	Cake of Sin
+FOOD_MM_BLOB	Itching, Creeping Honey Sponge
+FOOD_MM_BUGJAM	Squirming Fancy
+FOOD_MM_CACTUS	Fluffy Throatripper
+FOOD_MM_CARM	Caramelised Nightmare
+FOOD_MM_CHOC	Volatile Chocolate Fancy
+FOOD_MM_CREAM	Unbound Cream Horn
+FOOD_MM_CUST	Cake of the Lost
+FOOD_MM_HONEY	Tortured Honey Cake
+FOOD_MM_JAM	Writhing Jam Puff
+FOOD_MM_JGLITCH	Unbound Monstrosity
+FOOD_MM_JHOT	Burning Jam Surprise
+FOOD_MM_PCAT	Ambrosial Curse
+FOOD_M_BALL	Lumpy Brainstem
+FOOD_M_BEETLE	Crunchy Wings
+FOOD_M_BLOB	Offal Sac
+FOOD_M_BONE	Crystal Flesh
+FOOD_M_BUG	Juicy Thorax
+FOOD_M_CAT	Feline Liver
+FOOD_M_COW	Raw Steak
+FOOD_M_CRAB	Leg Meat
+FOOD_M_DIGGER	Dirty Meat
+FOOD_M_DIPLO	Diplo Chunks
+FOOD_M_DRILL	Latticed Sinew
+FOOD_M_FIEND	Fiendish Roe
+FOOD_M_FISH	Salty Chunks
+FOOD_M_FLYER	Meaty Wings
+FOOD_M_GEK	Protosausage
+FOOD_M_GRUB	Juicy Grub
+FOOD_M_HORROR	Rancid Flesh
+FOOD_M_MEAT	Meaty Chunks
+FOOD_M_MOLE	Scooped Innards
+FOOD_M_REX	Scaly Meat
+FOOD_M_STRIDER	Strider Sausage
+FOOD_ORGAN_STEW	Stewed Organs
+FOOD_PIE_BALL	Gritty Meat Pie
+FOOD_PIE_BEET	Leathery Tart
+FOOD_PIE_BERRY	Fruity Pudding
+FOOD_PIE_BMEAT	Seeping Pie
+FOOD_PIE_BONE	The Toothbreaker
+FOOD_PIE_BUGJAM	Muculent Tart
+FOOD_PIE_CACTUS	Spikey Tart
+FOOD_PIE_CARM	Caramel Tart
+FOOD_PIE_CAT	Jellied Fur Tart
+FOOD_PIE_CHEESE	Baked Cheese Tart
+FOOD_PIE_CHOC	Cocoa Tart
+FOOD_PIE_CRAB	'Legs-in-pastry'
+FOOD_PIE_CRABJ	Wriggling Tart
+FOOD_PIE_CREAM	Creamy Treat
+FOOD_PIE_CUST	Custard Tart
+FOOD_PIE_DIG	The Pie of Knowledge
+FOOD_PIE_DRILL	Gristle Pie
+FOOD_PIE_FIEND	Haunted Pie
+FOOD_PIE_FISH	Fish Pie
+FOOD_PIE_GEK	Proto-sausage Pie
+FOOD_PIE_GLOW	Glowing Pie
+FOOD_PIE_GREASE	Solidified Grease Pie
+FOOD_PIE_HONEY	Honey Tart
+FOOD_PIE_JAM	Jam Tart
+FOOD_PIE_MCUST	The Spawning Tart
+FOOD_PIE_MEAT	Mystery Meat Pie
+FOOD_PIE_MOLE	Earthy Pie
+FOOD_PIE_MUSH	Fungal Tart
+FOOD_PIE_ORGAN	Chewy Organ Pie
+FOOD_PIE_ROOTS	Mushed Root Pie
+FOOD_PIE_SCUST	Stellar Custard Tart
+FOOD_PIE_SMEAT	Smokey Meat Pie
+FOOD_PIE_VCHEE	Cheesy Vegetable Pie
+FOOD_PIE_VEG	High-fibre Pie
+FOOD_PIE_WEIRD	Anomalous Tart
+FOOD_P_ALL1	Heptaploid Wheat
+FOOD_P_ALL2	Sweetroot
+FOOD_P_ALL3	Pulpy Roots
+FOOD_P_CAVE	Marrow Flesh
+FOOD_P_COLDFARM	Glass Grains
+FOOD_P_COLDWILD	Frozen Tubers
+FOOD_P_DEATH	Meat Flakes
+FOOD_P_DUSTFARM	Cactus Nectar
+FOOD_P_DUSTWILD	Aloe Flesh
+FOOD_P_GLITCH	Hexaberry
+FOOD_P_HOTFARM	Solartillo
+FOOD_P_HOTWILD	Fireberry
+FOOD_P_LUSHFARM	Pilgrimberry
+FOOD_P_LUSHWILD	Impulse Beans
+FOOD_P_POOP	Wild Yeast
+FOOD_P_RADFARM	Sievert Beans
+FOOD_P_RADWILD	Grahberry
+FOOD_P_STELLAR	Silicon Egg
+FOOD_P_TOXFARM	Non-toxic Mushroom
+FOOD_P_TOXWILD	Jade Peas
+FOOD_P_WATER	Kelp Rice
+FOOD_R_BBUTTER	Bone Butter
+FOOD_R_BCAKEMIX	Thick, Sweet Batter
+FOOD_R_BCHEESE	Bone Cheese
+FOOD_R_BCREAM	Bone Cream
+FOOD_R_BCUSTARD	Very Thick Custard
+FOOD_R_BLOBBUT	Gooey Butter
+FOOD_R_BLOBGEK	Gooey Protobutter
+FOOD_R_BONEMILK	Bone Milk
+FOOD_R_BREAD	Bread
+FOOD_R_BUTTER	Churned Butter
+FOOD_R_CAKEMIX	Cake Batter
+FOOD_R_CARAMEL	Crunchy Caramel
+FOOD_R_CHEESE	Tangy Cheese
+FOOD_R_CHOC	Bittersweet Cocoa
+FOOD_R_CREAM	Cream
+FOOD_R_CUSTARD	Viscous Custard
+FOOD_R_DONUT	Lumpen Doughnut
+FOOD_R_DOUGH	Dough
+FOOD_R_EGGS	Baked Eggs
+FOOD_R_EYEBALLS	Horrifying Mush
+FOOD_R_EYEICE	Iced Screams
+FOOD_R_EYESTEW	Abyssal Stew
+FOOD_R_FCUSTARD	Salty Custard
+FOOD_R_FLOUR	Refined Flour
+FOOD_R_FOSSIL	Softened Marrow
+FOOD_R_GBUTTER	Proto-butter
+FOOD_R_GCAKEMIX	Proto-batter
+FOOD_R_GCHEESE	Protocheese
+FOOD_R_GCREAM	Proto-cream
+FOOD_R_GOIL	Proto-oil
+FOOD_R_GONUT	Proto-beignet
+FOOD_R_HONEY	Synthetic Honey
+FOOD_R_HONEYBUT	Honey Butter
+FOOD_R_HONEYGEK	Honied Proto-butter
+FOOD_R_HORROR	Purged Ribs
+FOOD_R_MCAKEMIX	Wailing Batter
+FOOD_R_MCUSTARD	Monstrous Custard
+FOOD_R_MEAT	Processed Meat
+FOOD_R_MERINGUE	Delicate Meringue
+FOOD_R_MERMIX	Extra-fluffy Batter
+FOOD_R_MMERMIX	Writhing, Roiling Batter
+FOOD_R_OIL	Clarified Oil
+FOOD_R_PASTRY	Pastry
+FOOD_R_PCAKEMIX	Syrupy Batter
+FOOD_R_PCATBUT	Butter Syrup
+FOOD_R_PCATGEK	Syrupy Proto-butter
+FOOD_R_PIECASE	Pie Case
+FOOD_R_SCUSTARD	Stellar Custard
+FOOD_R_SMOKED	Smoked Meat
+FOOD_R_SUGAR	Processed Sugar
+FOOD_R_SWEETBUT	Sweetened Butter
+FOOD_R_SWEETGEK	Sweetened Proto-butter
+FOOD_R_VEG	Steamed Vegetables
+FOOD_STEW_BALL	Chewy 'Dumpling' Stew
+FOOD_STEW_BEET	Gelatinous Goop
+FOOD_STEW_BONE	Crystalline Soup
+FOOD_STEW_BUG	Popping Stew
+FOOD_STEW_DIG	Soiled Soup
+FOOD_STEW_DRILL	Well-stirred Stew
+FOOD_STEW_EVIL	The Worst Stew
+FOOD_STEW_FOSS	Bone Broth
+FOOD_STEW_M_CH	Cheese-and-flesh Stew
+FOOD_STEW_M_CR	Thick Meat Stew
+FOOD_STEW_M_HOT	Spicy Fleshballs
+FOOD_STEW_M_VEG	Herb-encrusted Flesh
+FOOD_STEW_O_CH	Tangy Organ Surprise
+FOOD_STEW_O_CR	Creamed Organ Soup
+FOOD_STEW_O_HOT	Devilled Organs
+FOOD_STEW_O_VEG	Flavoursome Organs
+FOOD_STEW_V_CH	Tangy Vegetable Stew
+FOOD_STEW_V_CR	Cream of Vegetable Soup
+FOOD_STEW_V_HOT	Fiery Vegetable Stew
+FOOD_STEW_V_VEG	Delicious Vegetable Stew
+FOOD_S_CHEESE	Partially-liquid Cheese
+FOOD_S_CREAM	Creamy Sauce
+FOOD_S_HOT	Scorching Sauce
+FOOD_S_VEG	Flavoursome Sauce
+FOOD_UNIT	Nutrient Ingestor
+FOOD_VEG_STEW	Fibrous Stew
+FOOD_V_BLOB	Sticky 'Honey'
+FOOD_V_BONE	Bone Nuggets
+FOOD_V_BUG	Nourishing Slime
+FOOD_V_CAT	Leopard-fruit
+FOOD_V_COW	Fresh Milk
+FOOD_V_CRAB	Crab 'Apple'
+FOOD_V_DIPLO	Giant Egg
+FOOD_V_EGG	Creature Egg
+FOOD_V_FLYER	Craw Milk
+FOOD_V_GEK	Warm Proto-milk
+FOOD_V_MILK	Wild Milk
+FOOD_V_MOLE	Foraged Mushrooms
+FOOD_V_PCAT	Syrupy Nectar
+FOOD_V_REX	Regis Grease
+FOOD_V_ROBOT	Chewy Wires
+FOOD_V_STRIDER	Tall Eggs
+FOOD_W_CASE	Gelatinous Membrane
+FOOD_W_MEAT	Nightmare Sausage
+FOOD_W_SWEETM	Syrupy Viscera
+FOS_BI_BODY_AA	Lengthy Plated Ribcage
+FOS_BI_BODY_AB	Gargantuan Ribcage
+FOS_BI_BODY_AC	Mighty Ribcage
+FOS_BI_BODY_AD	Lengthy Flared Ribcage
+FOS_BI_BODY_AE	Lengthy Finned Ribcage
+FOS_BI_BODY_AN	Lengthy Ribcage
+FOS_BI_BODY_BA	Plated Ribcage
+FOS_BI_BODY_BB	Spiked Ribcage
+FOS_BI_BODY_BC	Armoured Ribcage
+FOS_BI_BODY_BD	Flared Ribcage
+FOS_BI_BODY_BE	Finned Ribcage
+FOS_BI_BODY_BN	Ancient Ribcage
+FOS_BI_TAIL_AA	Fearsome Lashbone
+FOS_BI_TAIL_AN	Ancient Tailbone
+FOS_BI_TAIL_BA	Flailing Tailbone
+FOS_BI_TAIL_BN	Mace-like Tailbone
+FOS_BI_TAIL_CA	Plated Tailbone
+FOS_BI_TAIL_CN	Lengthy Tailbone
+FOS_BI_TAIL_DA	Slashing Springtail
+FOS_BI_TAIL_DN	Coiled Tailbone
+FOS_BI_TAIL_E	Upturned Tailfan
+FOS_BI_TAIL_F	Downturned Tailfan
+FOS_BI_TAIL_G	Stubtail
+FOS_HEAD_AA	Mono-horn Predator Skull
+FOS_HEAD_AB	Horned Predator Skull
+FOS_HEAD_AC	Diabolic Skull
+FOS_HEAD_AD	Vicious Predator Skull
+FOS_HEAD_AN	Predator Skull
+FOS_HEAD_BA	Forest Warrior Skull
+FOS_HEAD_BB	Skull of the Cursed Doe
+FOS_HEAD_BC	Pachyovine Skull
+FOS_HEAD_BD	Armoured Ovine Skull
+FOS_HEAD_BE	Ovine Skull
+FOS_HEAD_BF	Skull of the Golden Hart
+FOS_HEAD_BG	Crown of Bones
+FOS_HEAD_BH	Longhorn Skull
+FOS_HEAD_BI	Grazer Skull
+FOS_HEAD_BJ	Skull of the Watcher
+FOS_HEAD_BN	Herbivore Skull
+FOS_HEAD_CA	Spiked Rodent Skull
+FOS_HEAD_CB	Gnarled Rodent Skull
+FOS_HEAD_CC	Flared Rodent Skull
+FOS_HEAD_CD	Armoured Rodent Skull
+FOS_HEAD_CE	Magnificent Rodent Skull
+FOS_HEAD_CF	Statuesque Rodent Skull
+FOS_HEAD_CG	Midnight Nibbler Skull
+FOS_HEAD_CH	Skull of the Forest King
+FOS_HEAD_CI	Longhorn Rodent Skull
+FOS_HEAD_CJ	Glorious Rodent Skull
+FOS_HEAD_CN	Rodent Skull
+FOS_HEAD_DA	Wattlehog Skull
+FOS_HEAD_DB	Saddleback Skull
+FOS_HEAD_DC	Bullhog Skull
+FOS_HEAD_DD	Warthog Skull
+FOS_HEAD_DE	Swinehorn Skull
+FOS_HEAD_DF	Hornboare Skull
+FOS_HEAD_DG	Hammerhead Skull
+FOS_HEAD_DH	Charger Skull
+FOS_HEAD_DI	Flathead Skull
+FOS_HEAD_DJ	Moustachioed Skull
+FOS_HEAD_DN	Boar Skull
+FOS_HEAD_EA	Warhound Skull
+FOS_HEAD_EB	Fearsome Canine Skull
+FOS_HEAD_EC	Armoured Canine Skull
+FOS_HEAD_ED	Scavenger Skull
+FOS_HEAD_EE	Skull of the Bone Thief
+FOS_HEAD_EF	Carbuncle Skull
+FOS_HEAD_EG	Infernal Skull
+FOS_HEAD_EH	Malevolent Skull
+FOS_HEAD_EI	Skull of the Wild Hunter
+FOS_HEAD_EJ	Haunted Skull
+FOS_HEAD_EN	Canine Skull
+FOS_HEAD_FA	Skull of the Goring Wall
+FOS_HEAD_FB	Colossal Skull
+FOS_HEAD_FC	Mammoth Skull
+FOS_HEAD_FD	Behemoth Skull
+FOS_HEAD_FE	Styrax Skull
+FOS_HEAD_FF	"dragon" Skull
+FOS_HEAD_FG	Monstrous Skull
+FOS_HEAD_FH	Oceanid Skull
+FOS_HEAD_FI	Vy'keen Spirit Skull
+FOS_HEAD_FJ	Giganto-skull
+FOS_HEAD_FK	Elephantine Skull
+FOS_HEAD_FL	Cyclopean Skull
+FOS_HEAD_FM	Gargantuan Skull
+FOS_HEAD_FN	Megafauna Skull
+FOS_HEAD_GA	Masked Skull
+FOS_HEAD_GB	Warrior Skull
+FOS_HEAD_GC	Bonehair Skull
+FOS_HEAD_GD	Unnameable Skull
+FOS_HEAD_GE	Nightmare Skull
+FOS_HEAD_GF	Skull of the Midnight Visitor
+FOS_HEAD_GN	Protoform Skull
+FOS_HEAD_HA	Leviathan Skull
+FOS_HEAD_HB	Worm Lord Skull
+FOS_HEAD_HC	Titanworm Skull
+FOS_HEAD_HD	Skull of the Consumer
+FOS_HEAD_HE	Feasting Skull
+FOS_HEAD_HF	Cetenid Skull
+FOS_HEAD_HG	Skull of the Master
+FOS_HEAD_HN	Skull of the Ocean King
+FOS_HEAD_IA	Fleshripper Skull
+FOS_HEAD_IB	Avian Skull
+FOS_HEAD_IC	Divewing Skull
+FOS_HEAD_ID	Pterosaur Skull
+FOS_HEAD_IE	Hookbeak Skull
+FOS_HEAD_IF	Proto-parrot Skull
+FOS_HEAD_IG	Snapbeak Skull
+FOS_HEAD_IN	Blunted Skull
+FOS_HEAD_JA	Swamp Dweller Skull
+FOS_HEAD_JB	Mega-newt Skull
+FOS_HEAD_JC	Pond Beast Skull
+FOS_HEAD_JD	Bogsnapper Skull
+FOS_HEAD_JE	Marshdipper Skull
+FOS_HEAD_JF	Mudskipper Skull
+FOS_HEAD_JG	Sarco-skull
+FOS_HEAD_JH	Sawtooth Skull
+FOS_HEAD_JI	Reptile Skull
+FOS_HEAD_JJ	Skull of the Legsnapper
+FOS_HEAD_JN	Crocodilian Skull
+FOS_HEAD_KA	Pincer Skull
+FOS_HEAD_KB	Monoceros Skull
+FOS_HEAD_KC	Direhorn Skull
+FOS_HEAD_KD	Broadbore Skull
+FOS_HEAD_KE	Skull of the Plains Menace
+FOS_HEAD_KF	Skull of the Untameable
+FOS_HEAD_KG	Skull of the Unbroken
+FOS_HEAD_KH	Gnawing Skull
+FOS_HEAD_KI	Pegasus Skull
+FOS_HEAD_KJ	Longtooth Skull
+FOS_HEAD_KK	Horned Bounder Skull
+FOS_HEAD_KL	Drayflare Skull
+FOS_HEAD_KN	Equuleus Skull
+FOS_LIMBS_A	Hunter's Forearms
+FOS_LIMBS_B	Ungulate Fossil
+FOS_LIMBS_C	Dangling Forearms
+FOS_LIMBS_D	Grasping Forearms
+FOS_LIMBS_E	Stalking Leg Bones
+FOS_LIMBS_F	Fossilised Biped Legs
+FOS_LIMBS_G	Swift Leg Bones
+FOS_LIMBS_H	Fossilised Flippers
+FOS_LIMBS_I	Fossilised Fins
+FOS_LIMBS_J	Fossilised Wing Stubs
+FREIGHT_BLACK	BLACK
+FREIGHT_BLUE	BLUE
+FREIGHT_CYAN	TURQUOISE
+FREIGHT_GREEN	GREEN
+FREIGHT_ORANGE	ORANGE
+FREIGHT_PAINT	Freighter Recolouring
+FREIGHT_PINK	PINK
+FREIGHT_PURPLE	PURPLE
+FREIGHT_RED	RED
+FREIGHT_WHITE	WHITE
+FREIGHT_YELLOW	YELLOW
+FREI_INV_TOKEN	Cargo Bulkhead
+FREI_TRAIL_GRAV	High-gravity Freighter Trail
+FREI_TRAIL_GRE	Emeril Freighter Trail
+FREI_TRAIL_PUR	Antimatter Freighter Trail
+FREI_TRAIL_RED	Crimson Freighter Trail
+FREI_TRAIL_TUR	Hadal Freighter Trail
+FREI_TRAIL_YEL	Golden Freighter Trail
+FRE_ROOM_TELEPO	Teleport Chamber
+FRIGATE_FUEL_1	Frigate Fuel (50 Tonnes)	1
+FRIGATE_FUEL_2	Frigate Fuel (100 Tonnes)	1
+FRIGATE_FUEL_3	Frigate Fuel (200 Tonnes)	1
+FRIG_BOOST_COM	Explosive Drones
+FRIG_BOOST_EXP	Holographic Analyser
+FRIG_BOOST_MIN	Mineral Compressor
+FRIG_BOOST_SPD	Fuel Oxidiser
+FRIG_BOOST_TRA	Mind Control Device
+FRIG_TOKEN	Salvaged Frigate Module
+FUELPROD3	Carbon Crystal	1
+F_ALL_COM_L1	Greenscale Bloater
+F_ALL_COM_M1	Reef Eel
+F_ALL_COM_M2	Rockfin
+F_ALL_COM_S1	Tiny Scuttlefish
+F_ALL_COM_S2	Mud Crab
+F_ALL_COM_S3	Pondskipper
+F_ALL_COM_XL	Stonescale Shark
+F_ALL_EPIC_L1	Colossal Shrimp
+F_ALL_EPIC_M1	Moon Turtle
+F_ALL_EPIC_S1	Shrieking Oyster
+F_ALL_EPIC_XL	Thunderfin
+F_ALL_LEG_L1	Dragonfish
+F_ALL_LEG_M1	Golden Jellyfish
+F_ALL_LEG_S1	Singing Sea-snail
+F_ALL_LEG_XL	The Lunker
+F_ALL_RARE_L1	Whispering Bonefish
+F_ALL_RARE_M1	Hypnotic Octopus
+F_ALL_RARE_M2	Longjaw Snapper
+F_ALL_RARE_S1	Needlefish
+F_ALL_RARE_S2	Spiny Starfish
+F_ALL_RARE_XL	Giant Ray
+F_BOSS_JELLY	Spawn of Arcadia
+F_BOTTLE	Message in a Bottle
+F_COLD_COM_L1	Glacier Carp
+F_COLD_COM_M1	Midnight Eel
+F_COLD_COM_M2	Thawed Diamondfin
+F_COLD_COM_S1	Ice Darter
+F_COLD_COM_S2	Frozen Whelk
+F_COLD_COM_S3	Frostscale Trout
+F_COLD_COM_XL	Giant Hairy Crab
+F_COLD_EPIC_L1	Frostbite Ray
+F_COLD_EPIC_M1	Iceshell Turtle
+F_COLD_EPIC_S1	Rimescale Snapper
+F_COLD_EPIC_XL	Black-eyed Shark
+F_COLD_LEG_L1	Iceblood Gulper
+F_COLD_LEG_M1	Ghostfin
+F_COLD_LEG_S1	Crystal Jelly
+F_COLD_LEG_XL	Nautilia
+F_COLD_RARE_L1	Frozen Knifejaw
+F_COLD_RARE_M1	Brineskipper
+F_COLD_RARE_M2	Pale Snowtail
+F_COLD_RARE_S1	Frostshell Clam
+F_COLD_RARE_S2	Frozen Isopod
+F_COLD_RARE_XL	Giant Icefin
+F_DEEP_COM_L1	Wandering Shellback
+F_DEEP_COM_M1	Silent Angler
+F_DEEP_COM_M2	Whispering Jelly
+F_DEEP_COM_S1	De-pressurised Blob
+F_DEEP_COM_S2	Deepwater Minnow
+F_DEEP_COM_S3	Sac-fish
+F_DEEP_COM_XL	Bleached Octopus
+F_DEEP_EPIC_L1	Ocean's Star
+F_DEEP_EPIC_M1	Abyssal Crab
+F_DEEP_EPIC_S1	Ghost Skipper
+F_DEEP_EPIC_XL	Colossal Jawfish
+F_DEEP_LEG_L1	The Hunter Below
+F_DEEP_LEG_M1	Brain Eel
+F_DEEP_LEG_S1	Sentient Crab
+F_DEEP_LEG_XL	Leviathan Spawn
+F_DEEP_RARE_L1	Shrieking Flatfish
+F_DEEP_RARE_M1	Bloated Eel
+F_DEEP_RARE_M2	Luminescent Coral
+F_DEEP_RARE_S1	Spratfin
+F_DEEP_RARE_S2	Marine Glowworm
+F_DEEP_RARE_XL	Colossal Squid
+F_DUST_COM_L1	Twilight Cavefish
+F_DUST_COM_M1	Chalkscale Nibbler
+F_DUST_COM_M2	Sweeperfish
+F_DUST_COM_S1	Fool's Goldfish
+F_DUST_COM_S2	Lesser Dustfin
+F_DUST_COM_S3	Briny Worm
+F_DUST_COM_XL	Greater Rocktooth
+F_DUST_EPIC_L1	Ferrite Bowfin
+F_DUST_EPIC_M1	Bewitching Candlefish
+F_DUST_EPIC_S1	Golden Urchin
+F_DUST_EPIC_XL	Cave Prowler
+F_DUST_LEG_L1	Ossified Deinosuchus
+F_DUST_LEG_M1	Titanworm Larva
+F_DUST_LEG_S1	Fragile Icthyoscale
+F_DUST_LEG_XL	Megalodon
+F_DUST_RARE_L1	Mantis Ray
+F_DUST_RARE_M1	Electric Eel
+F_DUST_RARE_M2	Silicate Crab
+F_DUST_RARE_S1	Bladdersac
+F_DUST_RARE_S2	Shalebound Starfish
+F_DUST_RARE_XL	Saltscale Bloater
+F_GAS_COM_L1	Plasmatic Squid
+F_GAS_COM_M1	Jelly Prawn
+F_GAS_COM_M2	Encrusted Worm
+F_GAS_COM_S1	Gas-worm
+F_GAS_COM_S2	Pressurised Clam
+F_GAS_COM_S3	Inert Whelk
+F_GAS_COM_XL	Cyclonic Eel
+F_GAS_EPIC_L1	Tendrilla
+F_GAS_EPIC_M1	Quartzshell Crab
+F_GAS_EPIC_S1	Evaporating Snail
+F_GAS_EPIC_XL	Wrackjaw
+F_GAS_LEG_L1	Hyper-cockle
+F_GAS_LEG_M1	Mother-of-quicksilver
+F_GAS_LEG_S1	Mandelbrot Worm
+F_GAS_LEG_XL	The Maw of Titan
+F_GAS_RARE_L1	Vapourfin
+F_GAS_RARE_M1	Metallic Shrimp
+F_GAS_RARE_M2	Mineralised Jellyfish
+F_GAS_RARE_S1	Ionised Oyster
+F_GAS_RARE_S2	Pulp Urchin
+F_GAS_RARE_XL	Crystalfin Shark
+F_HACCESS1	Amplified Warp Shielding
+F_HACCESS2	Chromatic Warp Shielding
+F_HACCESS3	Temporal Warp Computer
+F_HACCESS4	Resonance Matrix
+F_HDRIVEBOOST1	Warp Core Resonator
+F_HDRIVEBOOST2	Plasmatic Warp Injector
+F_HDRIVEBOOST3	Reality De-threader
+F_HOT_COM_L1	Sulphurfish
+F_HOT_COM_M1	Boiled Snapper
+F_HOT_COM_M2	Lavascale Trout
+F_HOT_COM_S1	Oilfin
+F_HOT_COM_S2	Common Sunfish
+F_HOT_COM_S3	Ash Snail
+F_HOT_COM_XL	Basalt-tooth Bloater
+F_HOT_EPIC_L1	Magma Shark
+F_HOT_EPIC_M1	Candelabra Octopus
+F_HOT_EPIC_S1	Cadmium Pearlcase
+F_HOT_EPIC_XL	Hellion Bass
+F_HOT_LEG_L1	Jelly of the Veil
+F_HOT_LEG_M1	Mirrorscale Skipper
+F_HOT_LEG_S1	Starshell Crab
+F_HOT_LEG_XL	Ancient Irontail
+F_HOT_RARE_L1	Fumarole Gulper
+F_HOT_RARE_M1	Flashfire Eel
+F_HOT_RARE_M2	Solar Roach
+F_HOT_RARE_S1	Lamptip Ray
+F_HOT_RARE_S2	Pyrefin
+F_HOT_RARE_XL	Colossal Meltfin
+F_HYPERDRIVE	Freighter Hyperdrive
+F_JELLYCHILD	Child of Aquarius
+F_LIFESUPP	Atmospheric Control Unit
+F_LUSH_COM_L1	Flourishing Shalefish
+F_LUSH_COM_M1	Wandering Kelpfin
+F_LUSH_COM_M2	Clearwater Skipper
+F_LUSH_COM_S1	Shadowfin
+F_LUSH_COM_S2	Warty Frogfish
+F_LUSH_COM_S3	Common Shimmertail
+F_LUSH_COM_XL	Warden Eel
+F_LUSH_EPIC_L1	Sunspine Basker
+F_LUSH_EPIC_M1	Deepwater Angler
+F_LUSH_EPIC_S1	Wispscale Darter
+F_LUSH_EPIC_XL	Colossal Mossback
+F_LUSH_LEG_L1	Reef Guardian
+F_LUSH_LEG_M1	Mist Serpent
+F_LUSH_LEG_S1	Glass Angel
+F_LUSH_LEG_XL	Blind Titancore
+F_LUSH_RARE_L1	Marrow Shark
+F_LUSH_RARE_M1	Blue Ribbontail
+F_LUSH_RARE_M2	Jungle Redfin
+F_LUSH_RARE_S1	Sweetwater Minnow
+F_LUSH_RARE_S2	Mellifluous Jellyfish
+F_LUSH_RARE_XL	Giant Sunray
+F_MEGAWARP	Singularity Engine
+F_ODD_COM_L1	Shimmering Lashtail
+F_ODD_COM_M1	Murmurfish
+F_ODD_COM_M2	Inverted Brainfish
+F_ODD_COM_S1	Vectorfin
+F_ODD_COM_S2	Hexscale Minnow
+F_ODD_COM_S3	Aurora Jellyfish
+F_ODD_COM_XL	Breach Crawler
+F_ODD_EPIC_L1	Giant Witchfin
+F_ODD_EPIC_M1	Screaming Crab
+F_ODD_EPIC_S1	All-seeing Worm
+F_ODD_EPIC_XL	Void Squid
+F_ODD_LEG_L1	Child of Helios
+F_ODD_LEG_M1	Atlantidian Crab
+F_ODD_LEG_S1	Abyssal Horror Egg
+F_ODD_LEG_XL	Many-mouthed Lunker
+F_ODD_RARE_L1	Non-euclidean Flatfish
+F_ODD_RARE_M1	Writhing Brainworm
+F_ODD_RARE_M2	Stargazer
+F_ODD_RARE_S1	Anemone Anomaly
+F_ODD_RARE_S2	Erased Clam
+F_ODD_RARE_XL	Sunspot Eel
+F_RAD_COM_L1	Glowing Catfish
+F_RAD_COM_M1	Forktailed Splicer
+F_RAD_COM_M2	Inverted Snapper
+F_RAD_COM_S1	Bulging Snapper
+F_RAD_COM_S2	Spotted Protofin
+F_RAD_COM_S3	Field's Dartfish
+F_RAD_COM_XL	Polyscale Bloater
+F_RAD_EPIC_L1	Cyclopic Eel
+F_RAD_EPIC_M1	Immortal Flatfish
+F_RAD_EPIC_S1	Geno-prawn
+F_RAD_EPIC_XL	Alpha Squid
+F_RAD_LEG_L1	Gamma Squid
+F_RAD_LEG_M1	Aberrant Duskfin
+F_RAD_LEG_S1	Many-eyed Jellyfish
+F_RAD_LEG_XL	Helix Sawfish
+F_RAD_RARE_L1	Radiant Sunfish
+F_RAD_RARE_M1	Twisted Gulper
+F_RAD_RARE_M2	Depleted Razorjaw
+F_RAD_RARE_S1	Ionised Clam
+F_RAD_RARE_S2	Nucleic Skipper
+F_RAD_RARE_XL	Boiling Shark
+F_SCANNER	Interstellar Scanner
+F_TELEPORT	Matter Beam
+F_TOX_COM_L1	Green-ring Octopus
+F_TOX_COM_M1	Blistering Eel
+F_TOX_COM_M2	Toxic Jelly
+F_TOX_COM_S1	Bileworm
+F_TOX_COM_S2	Venomous Triggerfin
+F_TOX_COM_S3	Sea Cucumber
+F_TOX_COM_XL	Giant Whiskerfish
+F_TOX_EPIC_L1	Shrieking Venttail
+F_TOX_EPIC_M1	Scorpionfish
+F_TOX_EPIC_S1	Waspfish
+F_TOX_EPIC_XL	Viper Eel
+F_TOX_LEG_L1	Bleached Bonefish
+F_TOX_LEG_M1	Vampire Squid
+F_TOX_LEG_S1	Emeril Sunstar
+F_TOX_LEG_XL	Translucent Gulper
+F_TOX_RARE_L1	Venomtooth Wriggler
+F_TOX_RARE_M1	Acidic Pufferfish
+F_TOX_RARE_M2	Toxic Stonefish
+F_TOX_RARE_S1	Caustic Urchin
+F_TOX_RARE_S2	Weltscale Clam
+F_TOX_RARE_XL	Bitterscale Ray
+F_TRASH_1	Kelp Strand
+F_TRASH_2	Tangleweed
+F_TRASH_3	Sea Sponge
+F_TRASH_4	Bleached Coral
+F_TRASH_5	Expired Braincoral
+F_TRASH_6	Ossified Coral
+F_TRASH_7	Old Boot
+F_TRASH_8	Rusted Technology
+GARAGE_MECH	Minotaur Geobay
+GAS_BRAIN_LOC	Deep-space Lure
+GEODE_ASTEROID	Gold Nugget
+GEODE_CAVE	Geode
+GEODE_CRYSTAL	Crystal Fragment
+GEODE_LAND	Geode
+GEODE_RARE	Glowing Mineral
+GEODE_SPACE	Tritium Hypercluster
+GRAVBALL	Gravitino Ball
+GRAVITYGUN	Gravitino Coil
+GRAVPLANT	Gravitino Host
+GRENADE	Plasma Launcher
+GRENFUEL1	Unstable Plasma	4
+GROUND_SHIELD	Personal Forcefield
+GRUB_HAT	Larva Tank
+HDRIVEBOOST1	Cadmium Drive
+HDRIVEBOOST2	Emeril Drive
+HDRIVEBOOST3	Indium Drive
+HDRIVEBOOST4	Atlantid Drive
+HEALTHSTATION	Health Station
+HEXCORE	Hex Core
+HOLO_DISCO_0	Wonder Projector
+HOOD_GEK	Spawning Cowl
+HULK_AUX	Auxiliary Core
+HULK_BLACKBOX	Data Packet
+HULK_CANISTER	Compressed Plasma
+HULK_COMMON	Industrial Salvage
+HULK_CORE	Reactor Core
+HULK_DATACORE	Cpu Harness
+HULK_LOCKBOX	Stasis Locker
+HULK_REACTOR	Fuel Rod
+HULK_SMUGGLE	Suspicious Cargo
+HYDRALIC	Hydraulic Wiring	2
+HYPERDRIVE	Hyperdrive
+HYPERDRIVE_ROBO	Crimson Core
+HYPERDRIVE_SPEC	Frameshift Catapult
+HYPERFUEL1	Warp Cell	2
+HYPERFUEL2	Warp Hypercore	2
+ILLEGAL_PROD1	Blood Salt
+ILLEGAL_PROD2	Stolen Dna Samples
+ILLEGAL_PROD3	Moon Ether
+ILLEGAL_PROD4	Prismatic Feathers
+ILLEGAL_PROD5	Grahgrah
+ILLEGAL_PROD6	Counterfeit Circuits
+ILLEGAL_PROD7	Banned Weapons
+ILLEGAL_PROD8	First Spawn Relics
+INVBOX	Memory Fragment (inventory)
+JELLY	Di-hydrogen Jelly	2
+JET1	Jetpack
+JETS_BLUE	Blue Jetpack Trail
+JETS_BUBBLE	Jetpack Bubble Trail
+JETS_CONFETTI	Festive Jetpack Trail
+JETS_CORRUPT	Discordant Trail
+JETS_DARK	Antimatter Jetpack Trail
+JETS_ELECTRIC	Electric Jetpack Trail
+JETS_FIRE	Scorching Jetpack Trail
+JETS_FIREWORK	Pyrotechnic Jetpack Trail
+JETS_FUSION	Fusion Jetpack Trail
+JETS_GREEN	Green Jetpack Trail
+JETS_PLASMA	Plasma Jetpack Trail
+JETS_RAINBOW	Rainbow Jetpack Trail
+JETS_RED	Red Jetpack Trail
+JETS_RUIN	Vigilant Trail
+JETS_SENT	Reality Glitch Trail
+JETS_SQUID	Ink-stained Trail
+JETS_WORM	Ghastly Trail
+LANDPROD3	Rare Metal Element	1
+LASER	Mining Beam
+LASER_XO	Plasma Resonator
+LAUNCHER	Launch Thruster
+LAUNCHER_ALIEN	Neural Assembly
+LAUNCHER_ROBO	Anti-gravity Well
+LAUNCHER_SPEC	Advanced Launch System
+LAUNCHFUEL	Starship Launch Fuel	4
+LIFESUP_ROBO	Pilot Interface
+LOG_KEY	Log Encryption Key
+LUSHPLANT	Star Bramble
+MAGNET	Magnetic Resonator	2
+MAINT_ARTIFACT	Ancient Lock
+MAINT_BAIT	Bait Box
+MAINT_BURNER	Furnace Tank
+MAINT_COOKER	Finished Dish
+MAINT_FISHTRAP	AUTO-TRAP
+MAINT_FOOD	Ingestor Empty
+MAINT_FRIG1	Tiny Motor
+MAINT_FRIG10	Transmission Box
+MAINT_FRIG2	Cooling System
+MAINT_FRIG3	Thermoregulator
+MAINT_FRIG4	Servo Arm
+MAINT_FRIG5	Solenoid
+MAINT_FRIG6	Pressure Chamber
+MAINT_FRIG7	Master Circuit
+MAINT_FRIG8	Power Distributor
+MAINT_FRIG9	Photovoltaic Panel
+MAINT_FUEL1	Fuel Inverter
+MAINT_FUEL2	Membrane Battery
+MAINT_FUEL3	Power Condenser
+MAINT_FUEL4	Generator Coupling
+MAINT_FUEL5	Kinetic Dynamo
+MAINT_HOOVER	Extractor Unit
+MAINT_MONONUB1	GLYPH ONE
+MAINT_MONONUB2	GLYPH TWO
+MAINT_MONONUB3	GLYPH THREE
+MAINT_PORTAL1	GLYPH ONE
+MAINT_PORTAL10	GLYPH TEN
+MAINT_PORTAL11	GLYPH ELEVEN
+MAINT_PORTAL12	GLYPH TWELVE
+MAINT_PORTAL13	GLYPH THIRTEEN
+MAINT_PORTAL14	GLYPH FOURTEEN
+MAINT_PORTAL15	GLYPH FIFTEEN
+MAINT_PORTAL16	GLYPH SIXTEEN
+MAINT_PORTAL2	GLYPH TWO
+MAINT_PORTAL3	GLYPH THREE
+MAINT_PORTAL4	GLYPH FOUR
+MAINT_PORTAL5	GLYPH FIVE
+MAINT_PORTAL6	GLYPH SIX
+MAINT_PORTAL7	GLYPH SEVEN
+MAINT_PORTAL8	GLYPH EIGHT
+MAINT_PORTAL9	GLYPH NINE
+MAINT_REFINER	Refinery Output
+MAINT_ROBO1	Phalanged Node
+MAINT_ROBO10	Power Cells
+MAINT_ROBO2	Pressure Seal
+MAINT_ROBO3	Coupling Hinge
+MAINT_ROBO4	Cable Weave
+MAINT_ROBO5	Coil Link
+MAINT_ROBO6	Spark Relay
+MAINT_ROBO7	Visual Sensors
+MAINT_ROBO8	Neural Ignitor
+MAINT_ROBO9	Timing Gears
+MAINT_S13	Portal Repository
+MAINT_S22_PART1	Frayed Synaptic Fibre
+MAINT_S22_PART2	Shattered Cortex
+MAINT_S22_PART3	Flickering Holo-bank
+MAINT_SEALOCK1	Pearl Offering
+MAINT_SEALOCK2	Trident Key
+MAINT_TECH1	Locking Mechanism
+MAINT_TECH10	Tamper Prevention Device
+MAINT_TECH11	Security Alarm
+MAINT_TECH12	Spring Casing
+MAINT_TECH13	Thermoregulator
+MAINT_TECH14	Fuel Pump
+MAINT_TECH15	Servo Arm
+MAINT_TECH16	Solenoid
+MAINT_TECH17	Pressure Chamber
+MAINT_TECH18	Master Circuit
+MAINT_TECH19	Power Distributor
+MAINT_TECH2	Magnetic Lock
+MAINT_TECH20	Load Balancer
+MAINT_TECH21	Network Interface
+MAINT_TECH22	Safety Panel
+MAINT_TECH23	Alternator
+MAINT_TECH24	Photovoltaic Panel
+MAINT_TECH25	Transmission Box
+MAINT_TECH3	Superconductive Lock
+MAINT_TECH4	Input Terminal
+MAINT_TECH5	Bio-input Sensor
+MAINT_TECH6	Boiler Unit
+MAINT_TECH7	Tiny Motor
+MAINT_TECH8	Cooling System
+MAINT_TECH9	Output Screen
+MECH_ARMY_HEAD	Liquidator Body
+MECH_ARMY_LEGS	Liquidator Legs
+MECH_ARMY_L_ARM	Liquidator Left Arm
+MECH_ARMY_R_ARM	Liquidator Right Arm
+MECH_BOOST	Ariadne's Flame
+MECH_ENGINE	Daedalus Engine
+MECH_FUEL	Self-greasing Servos
+MECH_GUN	Minotaur Cannon
+MECH_LASER	Minotaur Laser
+MECH_LASER1	Precision Minotaur Laser
+MECH_MINER	Minotaur Bore
+MECH_PILOT	Minotaur Ai Pilot
+MECH_PROD	Hardframe Engine
+MECH_PROT	Environment Control Unit
+MECH_SCAN	Minotaur Radar Array
+MECH_SENT_HEAD	Hardframe Body
+MECH_SENT_LEGS	Hardframe Legs
+MECH_SENT_L_ARM	Hardframe Left Arm
+MECH_SENT_R_ARM	Hardframe Right Arm
+MEGAPROD1	Portable Reactor
+MEGAPROD2	Quantum Processor
+MEGAPROD3	Cryogenic Chamber
+MESSAGE	Communications Station
+MESSAGEMODULE	Message Module
+MESSAGE_JUICE	Elixir of Bloodpr_10
+MESSAGE_JUICE1	Elixir of Bloodpr_4
+MESSAGE_JUICE2	Elixir of Bloodpr_9
+MESSAGE_JUICE3	Elixir of Bloodpr_11
+MESSAGE_JUICE4	Elixir of Bloodpr_0
+MICROCHIP	Microprocessor	2
+MIND_ARC	Mind Ark
+MIRROR	Solar Mirror	2
+MP_REP_PART1	Encrypted Navigation Computer
+MP_REP_PART1B	Encrypted Navigation Computer
+MP_REP_PART1C	Navigation Computer
+MP_REP_PART2	Encrypted Communicator Control Unit
+MP_REP_PART2B	Encrypted Communicator Control Unit
+MP_REP_PART2C	Communicator Control Unit
+MP_REP_PART3	Encrypted User Authenticator
+MP_REP_PART3B	Encrypted User Authenticator
+MP_REP_PART3C	User Authenticator
+NANOTUBES	Carbon Nanotubes	2
+NAV_DATA	Navigation Data
+NAV_DATA_DROP	Exosuit Upgrade Chart
+NEW_BACKPACK	Exosuit Backpack
+NEW_PERK	Feature
+NIPNIPBUDS	Nipnip Buds
+NIPPLANT	Nipnip
+NOISEBOX	Noise Box
+NPCBUILDERTERM	Construction Terminal
+NPCFARMTERM	Agricultural Terminal
+NPCSCIENCETERM	Science Terminal
+NPCWEAPONTERM	Weapons Terminal
+O2_HARVESTER	Oxygen Harvester
+OBSOLETE	Obsolete Technology
+ODD_EGG	Void Egg
+OXYPROD3	Superoxide Crystal	1
+OXY_CRAFT	Oxygen Filter	1
+PEARLPLANT	Albumen Pearl Orb
+PET_LEVEL	Gene Edit
+PET_XP	Mutated!
+PHOTONIX_CORE	Photonix Core
+PIRATE_BEACON	Rendezvous Beacon
+PIRATE_INVITE	Ticket to Freedom
+PIRATE_MAPPROD0	Pirate Map Fragment 1 of 3
+PIRATE_MAPPROD1	Pirate Map Fragment 2 of 3
+PIRATE_MAPPROD2	Pirate Map Fragment 3 of 3
+PIRATE_MAPWHOLE	Pirate Map
+PIRATE_PROD	Pirate Transponder
+PIR_STAND_DN	Outlaws
+PIR_STAND_UP	Outlaws
+POI_LOCATOR	Anomaly Detector
+POLICE_TOKEN	Defence Chit
+POOPPLANT	Gutrot Flower
+PORTAL_JUICE	Elixir of Quicksilver
+POWERCELL	Ion Battery	20
+POWERCELL2	Advanced Ion Battery	20
+POWERGLOVE	Haz-mat Gauntlet
+POWERLINE_HIDER	Electrical Cloaking Unit
+PRESSURE_SUIT	Pressure Membrane
+PRODFUEL1	Oxygen Capsule	20
+PRODFUEL2	Life Support Gel	20
+PROTECT	Hazard Protection
+PURPM_GAS_KEY	Reality Anchor
+PURPM_LUSH_KEY	Reality Anchor
+PURPM_MIRROR	Anomalous Scaffold
+PURPM_PACKET	Memories of Atlantid
+PURPM_WATER_KEY	Reality Anchor
+QUAD_PROD	Quad Servo
+QUEEN_PROD	Vile Cortex
+QUICKSILVER	Quicksilver
+RACE_BOOSTER	Race Force Amplifier
+RACE_RAMP	Race Obstacle
+RACE_START	Race Initiator
+RACE_START_SHIP	Starship Race Initiator
+RADIOPLANT	Gamma Weed
+RAILGUN	Blaze Javelin
+REACTION1	Thermic Condensate	1
+REACTION2	Enriched Carbon	1
+REACTION3	Nitrogen Salt	1
+REPAIRKIT	Repair Kit	2
+REP_TOKEN	Forged Passport
+ROBOT1	Pugneum
+ROGUE_BEACON	Whalesong Flute
+ROGUE_CARBOX	Memory Fragment (exocraft)
+ROGUE_CLASSBOX	Memory Fragment (class)
+ROGUE_CRAFTBOX	Memory Fragment
+ROGUE_FINDER	Memory Resonator
+ROGUE_GUNBOX	Memory Fragment (personal Weapon)
+ROGUE_G_STONE1	MEMORY IMPRINT I
+ROGUE_G_STONE2	MEMORY IMPRINT II
+ROGUE_G_STONE3	MEMORY IMPRINT III
+ROGUE_G_STONE4	MEMORY IMPRINT IV
+ROGUE_G_STONE5	MEMORY IMPRINT V
+ROGUE_HAZBOX	Memory Fragment (exosuit)
+ROGUE_INVBOX	Memory Fragment (inventory)
+ROGUE_KEY	A Dreadful Wailing
+ROGUE_SGUNBOX	Memory Fragment (starship Weapon)
+ROGUE_SMARTBOX	Memory Fragment (armament)
+ROGUE_STARTBOX	Memory Fragment (exosuit)
+ROGUE_TECHBOX	Memory Fragment
+S10_ATLAS_SEED1	Seed of Dreams
+S10_ATLAS_SEED2	Seed of Power
+S10_ATLAS_SEED3	Seed of Will
+S10_ATLAS_SEED4	Seed of Life
+S10_ATLAS_SEED5	Seed of Hope
+S10_FRAGMENT	Echo Collective
+S10_PART1A	Construct Head: Atlantid
+S10_PART1B	Construct Head: Crimson
+S10_PART2	Construct Hands
+S10_PART3	Construct Chest
+S10_PART4	Construct Feet
+S10_PART5	Construct Legs
+S10_ROBO_ARMS	Construct Limbs
+S10_ROBO_BODY	Construct Shell
+S10_ROBO_CORE	Atlantid Reactor
+S10_ROBO_HEAD	Construct Head
+S10_ROBO_LEGS	Construct Legs
+S10_SOUL	Echo Seed
+S12_POI_SEED1	Memory of Ocean
+S12_POI_SEED2	Memory of Conquest
+S12_POI_SEED3	Memory of Bones
+S12_POI_SEED4	Memory of the Void
+S15_BOT_1	Message in a Bottle
+S15_BOT_2	Message in a Bottle
+S15_BOT_3	Message in a Bottle
+S15_BOT_4	Message in a Bottle
+S15_FISH	The Angler
+S15_FISHLASER	Lost Angler's Rig
+S15_MESSAGE0	The Angler's Diary
+S15_MESSAGE1	The Angler's Diary
+S15_MESSAGE2	The Angler's Diary
+S15_MESSAGE3	The Angler's Diary
+S15_MESSAGE4	The Angler's Diary
+S19_TP	Orbital Uplink
+S20_LOG1	Log of the Fireship Arcadia
+S20_LOG2	Log of the Fireship Arcadia
+S20_LOG3	Log of the Fireship Arcadia
+S20_LOG4	Log of the Fireship Arcadia
+S20_LOG5	Log of the Fireship Arcadia
+S22_ECHO	Pilot Echo
+S22_FRAG_B	Weaver Echo
+S22_FRAG_G	Sage Echo
+S22_FRAG_R	Royal Echo
+S22_LINK	Living Lens
+S22_SIGNATURE	Pilot Signature
+S23_ODD_EGG	Void Egg
+S23_PRISMS_EGG	Companion Egg
+S23_PROD	Like-seed
+S8_BEACON	Homeworld Repeater
+S9_BUILDERTREE	Utopia Build Station
+S9_MAP1	Settlement Coordinates Beta
+S9_MAP2	Settlement Coordinates Gamma
+S9_MAP3	Settlement Coordinates Delta
+S9_MAP4	Settlement Coordinates Epsilon
+S9_MYSTERY_ITEM	Construction History
+S9_PACK1	Utopia Supply Drop Beta
+S9_PACK2	Utopia Supply Drop Gamma
+S9_PACK3	Utopia Supply Drop Delta
+S9_PACK4	Utopia Supply Drop Epsilon
+S9_SHIPTREE	Utopia Ship Station
+S9_SUITTREE	Utopia Exosuit Station
+S9_WEAPONTREE	Utopia Multi-tool Station
+SACVENOM	Sac Venom
+SACVENOMPLANT	Venom Urchin
+SALVAGE_TECH1	Once-useful Springs
+SALVAGE_TECH10	Starship Ai Valves
+SALVAGE_TECH2	Handful of Cogs
+SALVAGE_TECH3	Reinforced Piping
+SALVAGE_TECH4	Thermal Panels
+SALVAGE_TECH5	Tank of Coolant
+SALVAGE_TECH6	Spool of Nano-cables
+SALVAGE_TECH7	Recycled Circuitry
+SALVAGE_TECH8	Subatomic Regulators
+SALVAGE_TECH9	Compressed Indium Scraps
+SALVAGE_TECHMT1	Once-useful Springs
+SALVAGE_TECHMT2	Handful of Cogs
+SALVAGE_TECHMT3	Reinforced Piping
+SALVAGE_TECHMT4	Thermal Panels
+SALVAGE_TECHMT5	Alloy Scraps
+SCAN1	Scanner
+SCANBINOC1	Analysis Visor
+SCOPE	Combat Scope
+SCORCHEDPLANT	Solar Vine
+SCRAP_EXP	Potentially Explosive
+SCRAP_GOODS	Suspicious Packet (goods)
+SCRAP_RAD	Radioactive Hazard
+SCRAP_TECH	Suspicious Packet (tech)
+SCRAP_TOX	Toxic Containment
+SCRAP_WEAP	Suspicious Packet (arms)
+SENTFREI_PROD	Carrier Ai Fragment
+SENTINEL_LOOT	Salvaged Glass
+SENT_LASER	Hijacked Laser
+SET_COST_NEG	Maintenance Cost
+SET_COST_POS	Maintenance Cost
+SET_DEBT_NEG	Debt
+SET_DEBT_POS	Debt
+SET_MOOD_NEG	Happiness
+SET_MOOD_POS	Happiness
+SET_POP_NEG	Population
+SET_POP_POS	Population
+SET_PROD_NEG	Productivity
+SET_PROD_POS	Productivity
+SET_SENT_NEG	Sentinel Alert Level
+SET_SENT_POS	Sentinel Alert Level
+SHIELDSTATION	Hazard Protection Unit
+SHIELD_ALIEN	Scream Suppressor
+SHIPBRAIN	Hyaline Brain
+SHIPBRAIN_CLEAN	Harmonic Brain
+SHIPCHARGE	Starshield Battery	10
+SHIPEASY_DMG1	Hull Fracture
+SHIPEASY_DMG2	Rusted Circuits
+SHIPEASY_DMG3	Hydraulics Damage
+SHIPEASY_DMG4	Corroded Tanks
+SHIPGUN1	Photon Cannon
+SHIPGUN_ALIEN	Spewing Vents
+SHIPGUN_ROBO	Sentinel Cannon
+SHIPJUMP1	Pulse Engine
+SHIPJUMP_ALIEN	Pulsing Heart
+SHIPJUMP_ROBO	Luminance Engine
+SHIPJUMP_SPEC	Waveform Engine
+SHIPLAS1	Phase Beam
+SHIPLAS_ALIEN	Grafted Eyes
+SHIPMINIGUN	Infra-knife Accelerator
+SHIPPLASMA	Cyclotron Ballista
+SHIPROCKETS	Rocket Launcher
+SHIPSCAN_ALIEN	Wormhole Brain
+SHIPSCAN_COMBAT	Conflict Scanner
+SHIPSCAN_ECON	Economy Scanner
+SHIPSHIELD	Deflector Shield
+SHIPSHIELD_ROBO	Aeron Shield
+SHIPSHOTGUN	Positron Ejector
+SHIPSLOT_DMG1	Hull Fracture
+SHIPSLOT_DMG10	Burnt-out Compressor
+SHIPSLOT_DMG11	Scorched Plating
+SHIPSLOT_DMG12	Melted Fuel Cell
+SHIPSLOT_DMG2	Rusted Circuits
+SHIPSLOT_DMG3	Shattered Bulwark
+SHIPSLOT_DMG4	Radiation Leak
+SHIPSLOT_DMG5	Containment Failure
+SHIPSLOT_DMG6	Damaged Gears
+SHIPSLOT_DMG7	Hydraulics Damage
+SHIPSLOT_DMG8	Exploded Panel
+SHIPSLOT_DMG9	Corroded Tanks
+SHIP_ATLAS	Aeron Starship Trail
+SHIP_CORE_A	A-class Reactor
+SHIP_CORE_B	B-class Reactor
+SHIP_CORE_C	C-class Reactor
+SHIP_CORE_S	S-class Reactor
+SHIP_DARK	Stealth Starship Trail
+SHIP_GOLD	Golden Starship Trail
+SHIP_GREEN	Emeril Starship Trail
+SHIP_INV_TOKEN	Storage Augmentation
+SHIP_LIFESUP	Pressurisation Capsule
+SHIP_PIRATE	Sputtering Starship Trail
+SHIP_PLASMA	Plasma Starship Trail
+SHIP_RAINBOW	Chromatic Starship Trail
+SHIP_RED	Cadmium Starship Trail
+SHIP_ROGUE	Temporal Starship Trail
+SHIP_TELEPORT	Teleport Receiver
+SHOTGUN	Scatter Blaster
+SIGNALCHARGE	Surge Battery
+SLIME_BLOB	Viral Heart
+SLIME_STAR	Pathogen Sac
+SMG	Pulse Spitter
+SNOWPLANT	Frostwort
+SOLAR_SAIL	Vesper Sail
+SOUL_ENGINE	Soul Engine
+SOUL_LASER	Animus Beam
+SPAWNER_BALL	Sphere Creator
+SPEC_BUCKETHELM	Fearsome Visor
+SPEC_BUG_HAT1	Broodling Skull
+SPEC_BUG_HAT2	The Hunter's Jaws
+SPEC_BUG_HAT3	Bioluminescent Headpiece
+SPEC_BUG_HAT4	Brood Mother's Maw
+SPEC_DIVEHELMET	Lost Bathysphere
+SPEC_EMOTE01	MIND BLOWN
+SPEC_EMOTE02	CELEBRATE!
+SPEC_EMOTE03	HA!
+SPEC_EMOTE04	WONDER
+SPEC_EMOTE05	NO PROBLEM
+SPEC_EMOTE08	DISTANT GAZE
+SPEC_EMOTE09	HEROIC POSE
+SPEC_EMOTE10	DISBELIEF
+SPEC_EMOTE11	HOLOGRAM: BLOB
+SPEC_EMOTE12	HOLOGRAM: FRIGATE
+SPEC_EMOTE13	HOLOGRAM: STARSHIP
+SPEC_EMOTE14	HOLOGRAM: MULTI-TOOL
+SPEC_EMOTE15	HOLOGRAM: SYSTEM
+SPEC_EMOTE16	TOOT TOOT!
+SPEC_EXOTIC1	Iteration: Ariadne Visage
+SPEC_EXOTIC10	Iteration: Ares Visage
+SPEC_EXOTIC11	Iteration: Hesperus Visage
+SPEC_EXOTIC12	Iteration: Eos Visage
+SPEC_EXOTIC2	Iteration: Gemini Visage
+SPEC_EXOTIC3	Iteration: Mercury Visage
+SPEC_EXOTIC4	Iteration: Cronus Visage
+SPEC_EXOTIC5	Iteration: Selene Visage
+SPEC_EXOTIC6	Iteration: Helios Visage
+SPEC_EXOTIC7	Iteration: Hyperion Visage
+SPEC_EXOTIC8	Iteration: Tethys Visage
+SPEC_EXOTIC9	Iteration: Perses Visage
+SPEC_FISH_BOB1	Grub Float
+SPEC_FISH_BOB2	Exotic Plumage Float
+SPEC_FISH_BOB3	Bobber-gek
+SPEC_FISH_BOB4	Vile Egg Float
+SPEC_FISH_BOB5	Octopus Float
+SPEC_FISH_BOB6	Salvaged Hand Float
+SPEC_FISH_HAT1	Sailfin Tank
+SPEC_FISH_HAT2	Deepwater Hunter Tank
+SPEC_FISH_HAT3	Shrimp Tank
+SPEC_FISH_HAT4	Jellyfish Tank
+SPEC_FISH_HAT5	Squid Tank
+SPEC_FISH_HAT6	Floating Boot Helmet
+SPEC_HELMET01	Sparse Horizon Helmet
+SPEC_HELMET02	Blazing Orbit Helmet
+SPEC_HELMET03	Eye of the Korvax Helmet
+SPEC_HELMET05	First Spawn Battle Mask
+SPEC_HOOD01	Shroud of Freedom
+SPEC_PB_EGG01	Aeron Crab Egg
+SPEC_PB_EGG02	Wandering Shrimp Tank Egg
+SPEC_PB_EGG03	Boundary Horror Egg
+SPEC_PB_EGG04	Corrupted Quad Egg
+SPEC_PB_EGG05	Geno-prawn Egg
+SPEC_PETCUST1	Rounded Laser
+SPEC_PETCUST2	Movement Tracker
+SPEC_PETCUST3	Energy Coil
+SPEC_ROCKETHAT	Wayfarer's Helm
+SPEC_SENTPACK	Aeron Turbojet
+SPEC_SPOOKYHEAD	Horrific Flesh-helmet
+SPEC_TITLE1	Title: 'citizen Scientist'
+SPEC_TITLE10	Title: 'the First'
+SPEC_TITLE11	Title: 'the Last'
+SPEC_TITLE12	Title: 'the Notorious'
+SPEC_TITLE13	Title: 'solo Traveller'
+SPEC_TITLE14	Title: 'friend of Polo'
+SPEC_TITLE15	Title: 'friend of Nada'
+SPEC_TITLE16	Title: 'friend of Ariadne'
+SPEC_TITLE17	Title: 'friend of Gemini'
+SPEC_TITLE18	Title: 'friend of Mercury'
+SPEC_TITLE19	Title: 'friend of Tethys'
+SPEC_TITLE2	Title: 'Dreamer'
+SPEC_TITLE20	Title: 'friend of Hesperus'
+SPEC_TITLE21	Title: 'Simulated'
+SPEC_TITLE22	Title: 'Unknown'
+SPEC_TITLE23	Title: 'no Man's'
+SPEC_TITLE24	Title: 'Interloper'
+SPEC_TITLE25	Title: 'Exotic'
+SPEC_TITLE26	Title: 'Volcanic'
+SPEC_TITLE27	Title: 'Swamp-dweller'
+SPEC_TITLE28	Title: 'Sixteenth'
+SPEC_TITLE29	Title: 'Encoded'
+SPEC_TITLE3	Title: 'Anomaly'
+SPEC_TITLE30	Title: 'Photographer'
+SPEC_TITLE4	Title: 'Traveller-friend'
+SPEC_TITLE5	Title: 'Friend-entity'
+SPEC_TITLE6	Title: 'Kindred'
+SPEC_TITLE7	Title: 'Like-traveller'
+SPEC_TITLE8	Title: 'Lonely'
+SPEC_TITLE9	Title: 'every One Procedural'
+SPEC_VYK_ARMOUR	Armoured Shoulderpads
+SPEC_VYK_BOOTS	Armoured Boots
+SPEC_VYK_GLOVES	Armoured Exogloves
+SPEC_VYK_LEGS	Armoured Leggings
+SPEC_VYK_TORSO	Armoured Chestpiece
+SPEC_XOHELMET	X.o. Suit
+SPIDER_PROD	Crystallised Heart
+SPOOK_JUICE	Elixir of Glass
+SPOOK_PACK	Anomaly Suppressor
+SPOOK_PACKAGE1	Preserved Brain
+SPOOK_PACKAGE2	Preserved Grub
+SPOOK_PACKAGE3	Preserved Sample
+SPOOK_PACKAGE4	Preserved Eyeball
+SPOOK_PACKAGE5	Preserved Egg
+SPOOK_PACKAGE6	Preserved Horror
+STAFF_CORE1	Salvaged Battery
+STAFF_CORE2	Havoc Core
+STAFF_CORE3	Staff Core 3
+STAFF_CORE4	Reclaimed Grip
+STAFF_CORE5	Radiant Chamber
+STAFF_CORE6	Runic Core
+STAFF_HEAD1	Salvaged Aerator
+STAFF_HEAD2	Havoc Coil
+STAFF_HEAD3	Staff Head 3
+STAFF_HEAD4A	Reclaimed Claw
+STAFF_HEAD4B	Reclaimed Head
+STAFF_HEAD5	Radiant Heart
+STAFF_HEAD6	Runic Focus
+STAFF_PART_A	Fibreglass Grip
+STAFF_PART_B	Atlantideum Chamber
+STAFF_PART_C	Concentric Transducer
+STAFF_POLE1	Salvaged Shaft
+STAFF_POLE2	Havoc Lance
+STAFF_POLE3	Staff Pole 3
+STAFF_POLE4	Recycled Pole
+STAFF_POLE5	Radiant Bore
+STAFF_POLE6	Runic Beam
+STARCHART_A	Planetary Chart
+STARCHART_B	Planetary Chart
+STARCHART_C	Planetary Chart
+STARCHART_D	Planetary Chart
+STARSUIT	Star Seed
+STATION_KEY	Station Override
+STEALTH	Cloaking Device
+STONE_ARMOUR	Living Stone Armour
+STONE_BOOTS	Living Stone Boots
+STONE_EYE_PROD	Vigilant Stone
+STONE_GLOVES	Living Stone Gloves
+STONE_HAT	Living Stone Helmet
+STONE_LEGS	Living Stone Legplates
+STONE_TORSO	Living Stone Chestpiece
+STORM_CRYSTAL	Storm Crystal
+STORY_TRANSLATE	Artemis' Translator
+STRONGLASER	Advanced Mining Laser
+STUN_GREN	Paralysis Mortar
+SUBFUEL	Hydrothermal Fuel Cell
+SUB_BINOCS	High-power Sonar
+SUB_ENGINE	Humboldt Drive
+SUB_GUN	Nautilon Cannon
+SUB_LASER	Tethys Beam
+SUB_MINER	Dredging Laser
+SUB_RECHARGE	Osmotic Generator
+SUIT_INV_TOKEN	Exosuit Expansion Unit
+SUIT_REFINER	Personal Refiner
+SUIT_REFINER2	Personal Refiner Mk 2
+SUIT_ROCKET	Trade Rocket
+SUMMON_SUIT	Exocraft Summoning Unit
+SUN_LASER	Solar Ray
+SWARM_ARMOUR	Direwasp Plating
+SWARM_BOOTS	Direwasp Boots
+SWARM_GLOVES	Direwasp Gloves
+SWARM_GUN	Direwasp Disintegrator
+SWARM_HAT	Direwasp Helm
+SWARM_LEGS	Direwasp Cuisses
+SWARM_PACK	Direwasp Flightpack
+SWARM_TORSO	Direwasp Chestpiece
+SWITCH_GUN01	Infinite Neon Mark Xxii
+TEAM_BLUE	WEAVERS
+TEAM_GREEN	SAGES
+TEAM_RED	ROYALS
+TECHBOX	Memory Fragment
+TECHFRAG	Nanite Cluster
+TECHFRAG_R	Nanites
+TECH_COMP	Wiring Loom	4
+TELEPORTER	Base Teleport Module
+TELEPORTER_F	Base Teleport Module
+TELEPORT_ALIEN	Grasping Tendrils
+TERRAINEDITOR	Terrain Manipulator
+TERRAIN_GREN	Geology Cannon
+TGUILD_STAND_DN	MERCHANTS
+TGUILD_STAND_UP	MERCHANTS
+TITLE_SPOOKY1	Title: 'pillar of Light'
+TITLE_SPOOKY2	Title: 'the Doomed'
+TITLE_UNLOCK	Title
+TOXICPLANT	Fungal Cluster
+TRA_ALLOY1	Nanotube Crate	5
+TRA_ALLOY2	Self-repairing Heridium	5
+TRA_ALLOY3	Optical Solvent	5
+TRA_ALLOY4	5d Torus	5
+TRA_ALLOY5	Superconducting Fibre	5
+TRA_COMMODITY1	Decrypted User Data	5
+TRA_COMMODITY2	Star Silk	5
+TRA_COMMODITY3	Comet Droplets	5
+TRA_COMMODITY4	Ion Sphere	5
+TRA_COMMODITY5	Teleport Coordinators	5
+TRA_COMPONENT1	Enormous Metal Cog	5
+TRA_COMPONENT2	Non-stick Piston	5
+TRA_COMPONENT3	Mesh Decouplers	5
+TRA_COMPONENT4	Holographic Crankshaft	5
+TRA_COMPONENT5	Vector Compressors	5
+TRA_CURIO1	Gek Relic
+TRA_CURIO2	Geknip
+TRA_ENERGY1	Spark Canister	5
+TRA_ENERGY2	Industrial-grade Battery	5
+TRA_ENERGY3	Ohmic Gel	5
+TRA_ENERGY4	Experimental Power Fluid	5
+TRA_ENERGY5	Fusion Core	5
+TRA_EXOTICS1	De-scented Bottles	5
+TRA_EXOTICS2	Neutron Microscope	5
+TRA_EXOTICS3	Instability Injector	5
+TRA_EXOTICS4	Organic Piping	5
+TRA_EXOTICS5	Neural Duct	5
+TRA_MINERALS1	Dirt	5
+TRA_MINERALS2	Unrefined Pyrite Grease	5
+TRA_MINERALS3	Bromide Salt	5
+TRA_MINERALS4	Polychromatic Zirconium	5
+TRA_MINERALS5	Re-latticed Arc Crystal	5
+TRA_STANDING_DN	GEK
+TRA_STANDING_UP	GEK
+TRA_TECH1	Decommissioned Circuits	5
+TRA_TECH2	Welding Soap	5
+TRA_TECH3	Ion Capacitor	5
+TRA_TECH4	Autonomous Positioning Unit	5
+TRA_TECH5	Quantum Accelerator	5
+TREAT_FREELEVEL	Retroviral Pellet
+TRIDENT_KEY	Trident Key
+TRUCK_BODY02	Flatbed Chassis Module
+TRUCK_BODY03	Furnace Chassis Module
+TRUCK_CAB02	Widescreen Cabin
+TRUCK_CAB03	Asymmetrical Cabin
+TRUCK_PAINT02	Weathered Finish
+TRUCK_PAINT03	Camouflage Finish
+TRUCK_WHEELS02	Off-road Wheels
+TRUCK_WHEELS03	Tracked Treads
+TRUCK_WHEELS06	Caterpillar Track
+TRUCK_WHEELS07	Superelastic Wheels
+TRUCK_WHEELS08	Mechanical Legs
+TUT_STARMAP	Planetary Chart
+TWITCH_FIREW01A	Rgb Firework Pack
+TWITCH_FIREW01B	Rgb Firework Pack
+TWITCH_FIREW01C	Rgb Firework Pack
+TWITCH_FIREW01D	Rgb Firework Pack
+TWITCH_FIREW01E	Rgb Firework Pack
+TWITCH_FIREW02A	Rgb Firework Pack
+TWITCH_FIREW02B	Rgb Firework Pack
+TWITCH_FIREW02C	Rgb Firework Pack
+TWITCH_FIREW02D	Rgb Firework Pack
+TWITCH_FIREW02E	Rgb Firework Pack
+TWITCH_FIREW03A	Deluxe Firework Pack
+TWITCH_FIREW03B	Deluxe Firework Pack
+TWITCH_FIREW03C	Deluxe Firework Pack
+TWITCH_FIREW03D	Deluxe Firework Pack
+TWITCH_FIREW03E	Deluxe Firework Pack
+TWITCH_FIREW04A	Atlas Firework Pack
+TWITCH_FIREW04B	Atlas Firework Pack
+TWITCH_FIREW04C	Atlas Firework Pack
+TWITCH_FIREW04D	Atlas Firework Pack
+TWITCH_FIREW04E	Atlas Firework Pack
+TWITCH_FIREW05A	Assorted Firework Pack
+TWITCH_FIREW05B	Assorted Firework Pack
+TWITCH_FIREW05C	Assorted Firework Pack
+TWITCH_FIREW05D	Assorted Firework Pack
+TWITCH_FIREW05E	Assorted Firework Pack
+TWITCH_FIREW06A	Remixed Firework Pack
+TWITCH_FIREW06B	Remixed Firework Pack
+TWITCH_FIREW06C	Remixed Firework Pack
+TWITCH_FIREW06D	Remixed Firework Pack
+TWITCH_FIREW06E	Remixed Firework Pack
+TWITCH_FIREW07A	Celebratory Firework Pack
+TWITCH_FIREW07B	Celebratory Firework Pack
+TWITCH_FIREW07C	Celebratory Firework Pack
+TWITCH_FIREW07D	Celebratory Firework Pack
+TWITCH_FIREW07E	Celebratory Firework Pack
+TWITCH_FIREW08A	Titan Firework Pack
+TWITCH_FIREW08B	Titan Firework Pack
+TWITCH_FIREW08C	Titan Firework Pack
+TWITCH_FIREW08D	Titan Firework Pack
+TWITCH_FIREW08E	Titan Firework Pack
+TWITCH_FIREW09A	Slithering Firework Pack
+TWITCH_FIREW09B	Slithering Firework Pack
+TWITCH_FIREW09C	Slithering Firework Pack
+TWITCH_FIREW09D	Slithering Firework Pack
+TWITCH_FIREW09E	Slithering Firework Pack
+TWITCH_FIREW10A	Ribbon Firework Pack
+TWITCH_FIREW10B	Ribbon Firework Pack
+TWITCH_FIREW10C	Ribbon Firework Pack
+TWITCH_FIREW10D	Ribbon Firework Pack
+TWITCH_FIREW10E	Ribbon Firework Pack
+TWITCH_FIREW11A	Atlas Firework Pack
+TWITCH_FIREW11B	Atlas Firework Pack
+TWITCH_FIREW11C	Atlas Firework Pack
+TWITCH_FIREW11D	Atlas Firework Pack
+TWITCH_FIREW11E	Atlas Firework Pack
+TWITCH_FIREW12A	Deluxe Firework Pack
+TWITCH_FIREW12B	Deluxe Firework Pack
+TWITCH_FIREW12C	Deluxe Firework Pack
+TWITCH_FIREW12D	Deluxe Firework Pack
+TWITCH_FIREW12E	Deluxe Firework Pack
+TWITCH_FIREW13A	Atlas Firework Pack
+TWITCH_FIREW13B	Atlas Firework Pack
+TWITCH_FIREW13C	Atlas Firework Pack
+TWITCH_FIREW13D	Atlas Firework Pack
+TWITCH_FIREW13E	Atlas Firework Pack
+TWITCH_GUN01	Quantum Harmoniser Mark Iv
+TWITCH_GUN02	Loop Scoop Mark Iv
+TWITCH_GUN03	Arc Capacitor W/17l-15p
+TWITCH_GUN04	Hunevar's Dream Charger
+TWITCH_GUN05	Imperfect Loop Reflector
+TWITCH_GUN06	Memories of the Abyss Z80-10l-n
+TWITCH_GUN07	Isotope Tuner Mark Xvii
+TWITCH_GUN08	Ozone Auditor Mark Xi
+TWITCH_GUN09	Yauza's Quantum Tuner
+TWITCH_GUN10	Whispers of the Abyss 4-f33-qp4
+TWITCH_GUN11	Hand-made Light Capacitor
+TWITCH_GUN12	Touch of Silence 8-t
+TWITCH_GUN13	Obedience of the Dance
+TWITCH_GUN14	Loop of Lachinos-xvi
+TWITCH_GUN15	Destroyer of the Horizon 45p/98t
+TWITCH_GUN16	Inertial Focuser Nl4-0/9
+TWITCH_GUN17	Defiance of the Horizon Y-74b-o
+TWITCH_GUN18	Kiss of Clarity
+TWITCH_GUN19	Pillar of the Dance
+TWITCH_GUN20	Harbinger of the Stars
+TWITCH_GUN21	Darny's Oxide Entangler
+TWITCH_GUN22	Legacy of Thought
+TWITCH_GUN23	Art of Storms
+TWITCH_GUN24	Improvised Volodov Clarifier
+TWITCH_GUN25	Kalimskyv's Raycast Analyser
+TWITCH_GUN26	Negative Ion Puncher
+TWITCH_GUN27	Gleaming Light Injector
+TWITCH_GUN28	Art of Esenyov-xvi
+TWITCH_GUN29	Obedience of Solemnity
+TWITCH_GUN30	Conceptual Vatezh Beam
+TWITCH_GUN31	Memories of the Ancients
+TWITCH_GUN32	Improvised Ion Generator
+TWITCH_GUN33	Silent Shock Injector
+TWITCH_GUNUP01A	Multi-tool Upgrade Pack
+TWITCH_GUNUP01B	Multi-tool Upgrade Pack
+TWITCH_GUNUP01C	Multi-tool Upgrade Pack
+TWITCH_GUNUP01D	Multi-tool Upgrade Pack
+TWITCH_GUNUP01E	Multi-tool Upgrade Pack
+TWITCH_PET01	P. Sheptefalae Egg
+TWITCH_PET02	J. Croconakeum Egg
+TWITCH_PET03	G. Oestridinzeus Egg
+TWITCH_PET04	V. Pentaamqum Egg
+TWITCH_PET05	Z. Falynascria Egg
+TWITCH_PET06	O. Tigeraeumis Egg
+TWITCH_PET07	W. Fregaeiosus Egg
+TWITCH_PET08	J. Xenoaryii Egg
+TWITCH_PET09	Z. Petalpoemeum Egg
+TWITCH_PET10	D. Gentalium Egg
+TWITCH_PET11	H. Skipwhae Egg
+TWITCH_PET12	H. Oakarboe Egg
+TWITCH_PET13	Z. Speltwireum Egg
+TWITCH_PET14	O. Crabubireus Egg
+TWITCH_PET15	E. Pantheibea Egg
+TWITCH_PET16	I. Bearicatea Egg
+TWITCH_PET17	X. Larvadoagera Egg
+TWITCH_PET18	I. Protoubnea Egg
+TWITCH_PET19	F. Graspaeeum Egg
+TWITCH_PET20	V. Slashuzaneus Egg
+TWITCH_PET21	E. Leoloxostii Egg
+TWITCH_PET22	R. Somnadadum Egg
+TWITCH_PET23	G. Lyconatae Egg
+TWITCH_PET24	A. Chilinjosa Egg
+TWITCH_PET25	H. Coldvaum Egg
+TWITCH_PET26	X. Spellristreus Egg
+TWITCH_PET27	N. Heydroadrus Egg
+T_SHIP_ATLAS	Aeron Starship Trail
+T_SHIP_DARK	Stealth Starship Trail
+T_SHIP_GOLD	Golden Starship Trail
+T_SHIP_GREEN	Emeril Starship Trail
+T_SHIP_PIRATE	Sputtering Starship Trail
+T_SHIP_PLASMA	Plasma Starship Trail
+T_SHIP_RAINBOW	Chromatic Starship Trail
+T_SHIP_RED	Cadmium Starship Trail
+T_SHIP_ROGUE	Temporal Starship Trail
+UA_HYP1	Singularity Cortex
+UA_HYP2	Singularity Cortex
+UA_HYP3	Singularity Cortex
+UA_HYP4	Singularity Cortex
+UA_LAUN1	Neural Assembly
+UA_LAUN2	Neural Assembly
+UA_LAUN3	Neural Assembly
+UA_LAUN4	Neural Assembly
+UA_PULSE1	Pulsing Heart
+UA_PULSE2	Pulsing Heart
+UA_PULSE3	Pulsing Heart
+UA_PULSE4	Pulsing Heart
+UA_SGUN1	Spewing Vents
+UA_SGUN2	Spewing Vents
+UA_SGUN3	Spewing Vents
+UA_SGUN4	Spewing Vents
+UA_SLASR1	Grafted Eyes
+UA_SLASR2	Grafted Eyes
+UA_SLASR3	Grafted Eyes
+UA_SLASR4	Grafted Eyes
+UA_S_SHL1	Scream Suppressor
+UA_S_SHL2	Scream Suppressor
+UA_S_SHL3	Scream Suppressor
+UA_S_SHL4	Scream Suppressor
+ULTRAPROD1	Fusion Ignitor	1
+ULTRAPROD2	Stasis Device	1
+UNITS	Units
+UP_BOLT0	Boltcaster SeaTrash Upgrade
+UP_BOLT1	Boltcaster C-Class Upgrade
+UP_BOLT2	Boltcaster B-Class Upgrade
+UP_BOLT3	Boltcaster A-Class Upgrade
+UP_BOLT4	Boltcaster S-Class Upgrade
+UP_BOLTX	Boltcaster Illegal Upgrade
+UP_BOOST1	Exocraft Boosters C-Class Upgrade
+UP_BOOST2	Exocraft Boosters B-Class Upgrade
+UP_BOOST3	Exocraft Boosters A-Class Upgrade
+UP_BOOST4	Exocraft Boosters S-Class Upgrade
+UP_CANN1	Neutron Cannon C-Class Upgrade
+UP_CANN2	Neutron Cannon B-Class Upgrade
+UP_CANN3	Neutron Cannon A-Class Upgrade
+UP_CANN4	Neutron Cannon S-Class Upgrade
+UP_CANNX	Neutron Cannon Illegal Upgrade
+UP_COLD1	Thermal Protection B-Class Upgrade
+UP_COLD2	Thermal Protection A-Class Upgrade
+UP_COLD3	Thermal Protection S-Class Upgrade
+UP_ENGY0	Life Support SeaTrash Upgrade
+UP_ENGY1	Life Support B-Class Upgrade
+UP_ENGY2	Life Support A-Class Upgrade
+UP_ENGY3	Life Support S-Class Upgrade
+UP_ENGYX	Life Support Illegal Upgrade
+UP_EXENG1	Fusion Engine C-Class Upgrade
+UP_EXENG2	Fusion Engine B-Class Upgrade
+UP_EXENG3	Fusion Engine A-Class Upgrade
+UP_EXENG4	Fusion Engine S-Class Upgrade
+UP_EXGUN1	Mounted Cannon C-Class Upgrade
+UP_EXGUN2	Mounted Cannon B-Class Upgrade
+UP_EXGUN3	Mounted Cannon A-Class Upgrade
+UP_EXGUN4	Mounted Cannon S-Class Upgrade
+UP_EXLAS1	Exocraft Mining Laser C-Class Upgrade
+UP_EXLAS2	Exocraft Mining Laser B-Class Upgrade
+UP_EXLAS3	Exocraft Mining Laser A-Class Upgrade
+UP_EXLAS4	Exocraft Mining Laser S-Class Upgrade
+UP_EXSUB1	Humboldt Drive C-Class Upgrade
+UP_EXSUB2	Humboldt Drive B-Class Upgrade
+UP_EXSUB3	Humboldt Drive A-Class Upgrade
+UP_EXSUB4	Humboldt Drive S-Class Upgrade
+UP_FRCOM1	Expedition Defences Control C-Class Upgrade
+UP_FRCOM2	Expedition Defences Control B-Class Upgrade
+UP_FRCOM3	Expedition Defences Control A-Class Upgrade
+UP_FRCOM4	Expedition Defences Control S-Class Upgrade
+UP_FREXP1	Expedition Scientific Control C-Class Upgrade
+UP_FREXP2	Expedition Scientific Control B-Class Upgrade
+UP_FREXP3	Expedition Scientific Control A-Class Upgrade
+UP_FREXP4	Expedition Scientific Control S-Class Upgrade
+UP_FRFUE1	Expedition Efficiency Control C-Class Upgrade
+UP_FRFUE2	Expedition Efficiency Control B-Class Upgrade
+UP_FRFUE3	Expedition Efficiency Control A-Class Upgrade
+UP_FRFUE4	Expedition Efficiency Control S-Class Upgrade
+UP_FRHYP1	Freighter Hyperdrive C-Class Upgrade
+UP_FRHYP2	Freighter Hyperdrive B-Class Upgrade
+UP_FRHYP3	Freighter Hyperdrive A-Class Upgrade
+UP_FRHYP4	Freighter Hyperdrive S-Class Upgrade
+UP_FRMIN1	Expedition Mining Control C-Class Upgrade
+UP_FRMIN2	Expedition Mining Control B-Class Upgrade
+UP_FRMIN3	Expedition Mining Control A-Class Upgrade
+UP_FRMIN4	Expedition Mining Control S-Class Upgrade
+UP_FRSPE1	Expedition Speed Control C-Class Upgrade
+UP_FRSPE2	Expedition Speed Control B-Class Upgrade
+UP_FRSPE3	Expedition Speed Control A-Class Upgrade
+UP_FRSPE4	Expedition Speed Control S-Class Upgrade
+UP_FRTRA1	Expedition Trade Control C-Class Upgrade
+UP_FRTRA2	Expedition Trade Control B-Class Upgrade
+UP_FRTRA3	Expedition Trade Control A-Class Upgrade
+UP_FRTRA4	Expedition Trade Control S-Class Upgrade
+UP_GREN1	Plasma Launcher C-Class Upgrade
+UP_GREN2	Plasma Launcher B-Class Upgrade
+UP_GREN3	Plasma Launcher A-Class Upgrade
+UP_GREN4	Plasma Launcher S-Class Upgrade
+UP_GRENX	Plasma Launcher Illegal Upgrade
+UP_HAZ0	Hazard Protection SeaTrash Upgrade
+UP_HAZX	Hazard Protection Illegal Upgrade
+UP_HOT1	Thermal Protection B-Class Upgrade
+UP_HOT2	Thermal Protection A-Class Upgrade
+UP_HOT3	Thermal Protection S-Class Upgrade
+UP_HYP0	Hyperdrive SeaTrash Upgrade
+UP_HYP1	Hyperdrive C-Class Upgrade
+UP_HYP2	Hyperdrive B-Class Upgrade
+UP_HYP3	Hyperdrive A-Class Upgrade
+UP_HYP4	Hyperdrive S-Class Upgrade
+UP_HYPX	Hyperdrive Illegal Upgrade
+UP_JET0	Movement System SeaTrash Upgrade
+UP_JET1	Movement System C-Class Upgrade
+UP_JET2	Movement System B-Class Upgrade
+UP_JET3	Movement System A-Class Upgrade
+UP_JET4	Movement System S-Class Upgrade
+UP_JETX	Movement System Illegal Upgrade
+UP_LASER0	Mining Beam SeaTrash Upgrade
+UP_LASER1	Mining Beam C-Class Upgrade
+UP_LASER2	Mining Beam B-Class Upgrade
+UP_LASER3	Mining Beam A-Class Upgrade
+UP_LASER4	Mining Beam S-Class Upgrade
+UP_LASERX	Mining Beam Illegal Upgrade
+UP_LAUN0	Launch Thruster SeaTrash Upgrade
+UP_LAUN1	Launch Thruster C-Class Upgrade
+UP_LAUN2	Launch Thruster B-Class Upgrade
+UP_LAUN3	Launch Thruster A-Class Upgrade
+UP_LAUN4	Launch Thruster S-Class Upgrade
+UP_LAUNX	Launch Thruster Illegal Upgrade
+UP_MCENG2	Daedalus Engine B-Class Upgrade
+UP_MCENG3	Daedalus Engine A-Class Upgrade
+UP_MCENG4	Daedalus Engine S-Class Upgrade
+UP_MCGUN2	Minotaur Cannon B-Class Upgrade
+UP_MCGUN3	Minotaur Cannon A-Class Upgrade
+UP_MCGUN4	Minotaur Cannon S-Class Upgrade
+UP_MCLAS2	Minotaur Laser B-Class Upgrade
+UP_MCLAS3	Minotaur Laser A-Class Upgrade
+UP_MCLAS4	Minotaur Laser S-Class Upgrade
+UP_MFIRE2	Minotaur Flamethrower B-Class Upgrade
+UP_MFIRE3	Minotaur Flamethrower A-Class Upgrade
+UP_MFIRE4	Minotaur Flamethrower S-Class Upgrade
+UP_PULSE0	Pulse Engine SeaTrash Upgrade
+UP_PULSE1	Pulse Engine C-Class Upgrade
+UP_PULSE2	Pulse Engine B-Class Upgrade
+UP_PULSE3	Pulse Engine A-Class Upgrade
+UP_PULSE4	Pulse Engine S-Class Upgrade
+UP_PULSEX	Pulse Engine Illegal Upgrade
+UP_RAD1	Radiation Protection B-Class Upgrade
+UP_RAD2	Radiation Protection A-Class Upgrade
+UP_RAD3	Radiation Protection S-Class Upgrade
+UP_RAIL1	Blaze Javelin C-Class Upgrade
+UP_RAIL2	Blaze Javelin B-Class Upgrade
+UP_RAIL3	Blaze Javelin A-Class Upgrade
+UP_RAIL4	Blaze Javelin S-Class Upgrade
+UP_RAILX	Blaze Javelin Illegal Upgrade
+UP_RBSUIT	Exosuit
+UP_SBLOB1	Cyclotron Ballista C-Class Upgrade
+UP_SBLOB2	Cyclotron Ballista B-Class Upgrade
+UP_SBLOB3	Cyclotron Ballista A-Class Upgrade
+UP_SBLOB4	Cyclotron Ballista S-Class Upgrade
+UP_SBLOBX	Cyclotron Ballista Illegal Upgrade
+UP_SCAN0	Analysis Visor SeaTrash Upgrade
+UP_SCAN1	Analysis Visor C-Class Upgrade
+UP_SCAN2	Analysis Visor B-Class Upgrade
+UP_SCAN3	Analysis Visor A-Class Upgrade
+UP_SCAN4	Analysis Visor S-Class Upgrade
+UP_SCANX	Analysis Visor Illegal Upgrade
+UP_SENGUN	Multi-Tool
+UP_SGUN0	Photon Cannon SeaTrash Upgrade
+UP_SGUN1	Photon Cannon C-Class Upgrade
+UP_SGUN2	Photon Cannon B-Class Upgrade
+UP_SGUN3	Photon Cannon A-Class Upgrade
+UP_SGUN4	Photon Cannon S-Class Upgrade
+UP_SGUNX	Photon Cannon Illegal Upgrade
+UP_SHLD0	Defence Systems SeaTrash Upgrade
+UP_SHLD1	Defence Systems C-Class Upgrade
+UP_SHLD2	Defence Systems B-Class Upgrade
+UP_SHLD3	Defence Systems A-Class Upgrade
+UP_SHLD4	Defence Systems S-Class Upgrade
+UP_SHLDX	Defence Systems Illegal Upgrade
+UP_SHOT1	Scatter Blaster C-Class Upgrade
+UP_SHOT2	Scatter Blaster B-Class Upgrade
+UP_SHOT3	Scatter Blaster A-Class Upgrade
+UP_SHOT4	Scatter Blaster S-Class Upgrade
+UP_SHOTX	Scatter Blaster Illegal Upgrade
+UP_SLASR1	Phase Beam C-Class Upgrade
+UP_SLASR2	Phase Beam B-Class Upgrade
+UP_SLASR3	Phase Beam A-Class Upgrade
+UP_SLASR4	Phase Beam S-Class Upgrade
+UP_SLASRX	Phase Beam Illegal Upgrade
+UP_SMG1	Pulse Spitter C-Class Upgrade
+UP_SMG2	Pulse Spitter B-Class Upgrade
+UP_SMG3	Pulse Spitter A-Class Upgrade
+UP_SMG4	Pulse Spitter S-Class Upgrade
+UP_SMGX	Pulse Spitter Illegal Upgrade
+UP_SMINI1	Infra-Knife Accelerator C-Class Upgrade
+UP_SMINI2	Infra-Knife Accelerator B-Class Upgrade
+UP_SMINI3	Infra-Knife Accelerator A-Class Upgrade
+UP_SMINI4	Infra-Knife Accelerator S-Class Upgrade
+UP_SMINIX	Infra-Knife Accelerator Illegal Upgrade
+UP_SNSUIT	Exosuit
+UP_SSHOT1	Positron Ejector C-Class Upgrade
+UP_SSHOT2	Positron Ejector B-Class Upgrade
+UP_SSHOT3	Positron Ejector A-Class Upgrade
+UP_SSHOT4	Positron Ejector S-Class Upgrade
+UP_SSHOTX	Positron Ejector Illegal Upgrade
+UP_SUGUN1	Nautilon Cannon C-Class Upgrade
+UP_SUGUN2	Nautilon Cannon B-Class Upgrade
+UP_SUGUN3	Nautilon Cannon A-Class Upgrade
+UP_SUGUN4	Nautilon Cannon S-Class Upgrade
+UP_S_SHL0	Deflector Shield SeaTrash Upgrade
+UP_S_SHL1	Deflector Shield C-Class Upgrade
+UP_S_SHL2	Deflector Shield B-Class Upgrade
+UP_S_SHL3	Deflector Shield A-Class Upgrade
+UP_S_SHL4	Deflector Shield S-Class Upgrade
+UP_S_SHLX	Deflector Shield Illegal Upgrade
+UP_TGREN1	Geology Cannon C-Class Upgrade
+UP_TGREN2	Geology Cannon B-Class Upgrade
+UP_TGREN3	Geology Cannon A-Class Upgrade
+UP_TGREN4	Geology Cannon S-Class Upgrade
+UP_TGRENX	Geology Cannon Illegal Upgrade
+UP_TOX1	Toxic Protection B-Class Upgrade
+UP_TOX2	Toxic Protection A-Class Upgrade
+UP_TOX3	Toxic Protection S-Class Upgrade
+UP_UNW1	Aeration Membrane B-Class Upgrade
+UP_UNW2	Aeration Membrane A-Class Upgrade
+UP_UNW3	Aeration Membrane S-Class Upgrade
+UT_BOLT	Barrel Ioniser
+UT_BOLTBOUNCE	Boltcaster Ricochet Module
+UT_BUI_SCAN	Scan Harmoniser
+UT_BUI_SCAN2	Polyphonic Core
+UT_CANNON	P-field Compressor
+UT_COLD	Thermic Layer
+UT_ENERGY	Oxygen Recycler
+UT_HOT	Coolant Network
+UT_JET	Neural Stimulator
+UT_JUMP	Rocket Boots
+UT_LAUNCHCHARGE	Launch Auto-charger
+UT_LAUNCHER	Efficient Thrusters
+UT_MIDAIR	Airburst Engine
+UT_MINER	Optical Drill
+UT_PROTECT	Shield Lattice
+UT_PULSEFUEL	Instability Drive
+UT_PULSESPEED	Sub-light Amplifier
+UT_QUICKWARP	Emergency Warp Unit
+UT_RAD	Radiation Deflector
+UT_RAIL	Mass Accelerator
+UT_RAIL_STUN	Waveform Oscillator
+UT_ROCKETS	Large Rocket Tubes
+UT_S10_SCAN	Resonance Amplifier
+UT_SCAN	Waveform Recycler
+UT_SHIPBLOB	Dyson Pump
+UT_SHIPDRIFT	Flight Assist Override
+UT_SHIPGUN	Nonlinear Optics
+UT_SHIPLAS	Fourier De-limiter
+UT_SHIPMINI	Q-resonator
+UT_SHIPSHIELD	Ablative Armour
+UT_SHIPSHOT	Fragment Supercharger
+UT_SHOT	Shell Greaser
+UT_SMG	Amplified Cartridges
+UT_SMGBOUNCE	Pulse Spitter Ricochet Module
+UT_SMG_DOT	Impact Igniter
+UT_STUNDMG	Voltaic Amplifier
+UT_SURVEY	Survey Device
+UT_TOX	Toxin Suppressor
+UT_TRANSLATE1	Simple Translator
+UT_TRANSLATE2	Superior Translator
+UT_TRANSLATE3	Advanced Translator
+UT_WATER	Aeration Membrane
+UT_WATERENERGY	Oxygen Rerouter
+UT_WATERJET	Efficient Water Jets
+U_BATTERY_S	Battery
+U_BIOGENERATOR	Biofuel Reactor
+U_BOLT1	Boltcaster Module
+U_BOLT2	Boltcaster Module
+U_BOLT3	Boltcaster Module
+U_BOLT4	Boltcaster Module
+U_BOLTX	Suspicious Boltcaster Module
+U_BYTEBEATLINE	Bytebeat Cable
+U_CANNON1	Neutron Cannon Module
+U_CANNON2	Neutron Cannon Module
+U_CANNON3	Neutron Cannon Module
+U_CANNON4	Neutron Cannon Module
+U_CANNONX	Suspicious Neutron Cannon Module
+U_COLDPROT1	Thermal Protection Module
+U_COLDPROT2	Thermal Protection Module
+U_COLDPROT3	Thermal Protection Module
+U_ENERGY1	Life Support Module
+U_ENERGY2	Life Support Module
+U_ENERGY3	Life Support Module
+U_ENERGYX	Suspicious Life Support Module
+U_EXOBOOST1	Exocraft Boost Module
+U_EXOBOOST2	Exocraft Boost Module
+U_EXOBOOST3	Exocraft Boost Module
+U_EXOBOOST4	Exocraft Boost Module
+U_EXOGUN1	Exocraft Cannon Module
+U_EXOGUN2	Exocraft Cannon Module
+U_EXOGUN3	Exocraft Cannon Module
+U_EXOGUN4	Exocraft Cannon Module
+U_EXOLAS1	Exocraft Laser Module
+U_EXOLAS2	Exocraft Laser Module
+U_EXOLAS3	Exocraft Laser Module
+U_EXOLAS4	Exocraft Laser Module
+U_EXO_ENG1	Exocraft Engine Module
+U_EXO_ENG2	Exocraft Engine Module
+U_EXO_ENG3	Exocraft Engine Module
+U_EXO_ENG4	Exocraft Engine Module
+U_EXO_SUB1	Humboldt Drive Module
+U_EXO_SUB2	Humboldt Drive Module
+U_EXO_SUB3	Humboldt Drive Module
+U_EXO_SUB4	Humboldt Drive Module
+U_EXO_SUBGUN1	Nautilon Cannon Module
+U_EXO_SUBGUN2	Nautilon Cannon Module
+U_EXO_SUBGUN3	Nautilon Cannon Module
+U_EXO_SUBGUN4	Nautilon Cannon Module
+U_EXTRACTOR_S	Mineral Extractor
+U_FR_COM1	Salvaged Fleet Combat Unit
+U_FR_COM2	Salvaged Fleet Combat Unit
+U_FR_COM3	Salvaged Fleet Combat Unit
+U_FR_COM4	Salvaged Fleet Combat Unit
+U_FR_EXP1	Salvaged Fleet Exploration Unit
+U_FR_EXP2	Salvaged Fleet Exploration Unit
+U_FR_EXP3	Salvaged Fleet Exploration Unit
+U_FR_EXP4	Salvaged Fleet Exploration Unit
+U_FR_FUEL1	Salvaged Fleet Fuel Unit
+U_FR_FUEL2	Salvaged Fleet Fuel Unit
+U_FR_FUEL3	Salvaged Fleet Fuel Unit
+U_FR_FUEL4	Salvaged Fleet Fuel Unit
+U_FR_HYP1	Salvaged Hyperdrive Upgrade
+U_FR_HYP2	Salvaged Hyperdrive Upgrade
+U_FR_HYP3	Salvaged Hyperdrive Upgrade
+U_FR_HYP4	Salvaged Hyperdrive Upgrade
+U_FR_MINE1	Salvaged Fleet Mining Unit
+U_FR_MINE2	Salvaged Fleet Mining Unit
+U_FR_MINE3	Salvaged Fleet Mining Unit
+U_FR_MINE4	Salvaged Fleet Mining Unit
+U_FR_SPE1	Salvaged Fleet Beacon
+U_FR_SPE2	Salvaged Fleet Beacon
+U_FR_SPE3	Salvaged Fleet Beacon
+U_FR_SPE4	Salvaged Fleet Beacon
+U_FR_TRA1	Salvaged Fleet Trade Unit
+U_FR_TRA2	Salvaged Fleet Trade Unit
+U_FR_TRA3	Salvaged Fleet Trade Unit
+U_FR_TRA4	Salvaged Fleet Trade Unit
+U_GASEXTRACTOR	Gas Extractor
+U_GENERATOR_S	Electromagnetic Generator
+U_GRENADE1	Plasma Launcher Module
+U_GRENADE2	Plasma Launcher Module
+U_GRENADE3	Plasma Launcher Module
+U_GRENADE4	Plasma Launcher Module
+U_GRENADEX	Suspicious Plasma Launcher Module
+U_HAZARDX	Suspicious Hazard Protection Module
+U_HOTPROT1	Thermal Protection Module
+U_HOTPROT2	Thermal Protection Module
+U_HOTPROT3	Thermal Protection Module
+U_HYPER1	Hyperdrive Module
+U_HYPER2	Hyperdrive Module
+U_HYPER3	Hyperdrive Module
+U_HYPER4	Hyperdrive Module
+U_HYPERX	Suspicious Hyperdrive Module
+U_JETBOOST1	Movement Module
+U_JETBOOST2	Movement Module
+U_JETBOOST3	Movement Module
+U_JETBOOST4	Movement Module
+U_JETBOOSTX	Suspicious Movement Module
+U_LASER1	Mining Beam Module
+U_LASER2	Mining Beam Module
+U_LASER3	Mining Beam Module
+U_LASER4	Mining Beam Module
+U_LASERX	Suspicious Mining Beam Module
+U_LAUNCH1	Launch Thrusters Module
+U_LAUNCH2	Launch Thrusters Module
+U_LAUNCH3	Launch Thrusters Module
+U_LAUNCH4	Launch Thrusters Module
+U_LAUNCHX	Suspicious Launch Thrusters Module
+U_MECHFLAME2	Minotaur Flamethrower Module
+U_MECHFLAME3	Minotaur Flamethrower Module
+U_MECHFLAME4	Minotaur Flamethrower Module
+U_MECHGUN2	Minotaur Cannon Module
+U_MECHGUN3	Minotaur Cannon Module
+U_MECHGUN4	Minotaur Cannon Module
+U_MECHLAS2	Minotaur Laser Module
+U_MECHLAS3	Minotaur Laser Module
+U_MECHLAS4	Minotaur Laser Module
+U_MECH_ENG2	Minotaur Engine Module
+U_MECH_ENG3	Minotaur Engine Module
+U_MECH_ENG4	Minotaur Engine Module
+U_MINIPORTAL	Short-range Teleporter
+U_MINIPORTAL_CV	Short-range Teleporter
+U_PIPELINE	Supply Pipe
+U_PORTALLINE	Teleport Cable
+U_POWERLINE	Electrical Wiring
+U_PULSE1	Pulse Engine Module
+U_PULSE2	Pulse Engine Module
+U_PULSE3	Pulse Engine Module
+U_PULSE4	Pulse Engine Module
+U_PULSEX	Suspicious Pulse Engine Module
+U_RAD1	Radiation Protection Module
+U_RAD2	Radiation Protection Module
+U_RAD3	Radiation Protection Module
+U_RAIL1	Blaze Javelin Module
+U_RAIL2	Blaze Javelin Module
+U_RAIL3	Blaze Javelin Module
+U_RAIL4	Blaze Javelin Module
+U_RAILX	Suspicious Blaze Javelin Module
+U_ROBOSUIT	Rebuilt Exosuit Module
+U_SCANNER1	Scanner Module
+U_SCANNER2	Scanner Module
+U_SCANNER3	Scanner Module
+U_SCANNER4	Scanner Module
+U_SCANNERX	Suspicious Scanner Module
+U_SENTGUN	Sentinel Weapons Shard
+U_SENTSUIT	Sentinel Exosuit Fragment
+U_SHIELDBOOST1	Shield Module
+U_SHIELDBOOST2	Shield Module
+U_SHIELDBOOST3	Shield Module
+U_SHIELDBOOST4	Shield Module
+U_SHIELDBOOSTX	Suspicious Shield Module
+U_SHIPBLOB1	Cyclotron Module
+U_SHIPBLOB2	Cyclotron Module
+U_SHIPBLOB3	Cyclotron Module
+U_SHIPBLOB4	Cyclotron Module
+U_SHIPBLOBX	Suspicious Cyclotron Module
+U_SHIPGUN1	Photon Cannon Module
+U_SHIPGUN2	Photon Cannon Module
+U_SHIPGUN3	Photon Cannon Module
+U_SHIPGUN4	Photon Cannon Module
+U_SHIPGUNX	Suspicious Photon Cannon Module
+U_SHIPLAS1	Phase Beam Module
+U_SHIPLAS2	Phase Beam Module
+U_SHIPLAS3	Phase Beam Module
+U_SHIPLAS4	Phase Beam Module
+U_SHIPLASX	Suspicious Phase Beam Module
+U_SHIPMINI1	Infra-knife Module
+U_SHIPMINI2	Infra-knife Module
+U_SHIPMINI3	Infra-knife Module
+U_SHIPMINI4	Infra-knife Module
+U_SHIPMINIX	Suspicious Infra-knife Module
+U_SHIPSHIELD1	Starship Shield Module
+U_SHIPSHIELD2	Starship Shield Module
+U_SHIPSHIELD3	Starship Shield Module
+U_SHIPSHIELD4	Starship Shield Module
+U_SHIPSHIELDX	Suspicious Starship Shield Module
+U_SHIPSHOT1	Positron Module
+U_SHIPSHOT2	Positron Module
+U_SHIPSHOT3	Positron Module
+U_SHIPSHOT4	Positron Module
+U_SHIPSHOTX	Suspicious Positron Module
+U_SHOTGUN1	Scatter Blaster Module
+U_SHOTGUN2	Scatter Blaster Module
+U_SHOTGUN3	Scatter Blaster Module
+U_SHOTGUN4	Scatter Blaster Module
+U_SHOTGUNX	Suspicious Scatter Blaster Module
+U_SILO_S	Supply Depot
+U_SMG1	Pulse Spitter Module
+U_SMG2	Pulse Spitter Module
+U_SMG3	Pulse Spitter Module
+U_SMG4	Pulse Spitter Module
+U_SMGX	Suspicious Pulse Spitter Module
+U_SOLAR_S	Solar Panel
+U_SWITCHBUTTON	Button
+U_SWITCHPRESS	Floor Switch
+U_SWITCHPROX	Proximity Switch
+U_SWITCHWALL	WALL SWITCH
+U_TGRENADE1	Geology Cannon Module
+U_TGRENADE2	Geology Cannon Module
+U_TGRENADE3	Geology Cannon Module
+U_TGRENADE4	Geology Cannon Module
+U_TGRENADEX	Suspicious Geology Cannon Module
+U_TOX1	Toxic Protection Module
+U_TOX2	Toxic Protection Module
+U_TOX3	Toxic Protection Module
+U_TRANSISTOR1	Power Inverter
+U_TRANSISTOR2	Auto Switch
+U_UNW1	Underwater Protection Module
+U_UNW2	Underwater Protection Module
+U_UNW3	Underwater Protection Module
+VAULT_ARMOUR	Heirloom Breastplate
+VAULT_BOOTS	Heirloom Boots
+VAULT_GLOVES	Heirloom Gloves
+VAULT_LEGS	Heirloom Leggings
+VAULT_TORSO	Heirloom Suit
+VEHICLE_BOOST	Exocraft Boost Module
+VEHICLE_ENGINE	Fusion Engine
+VEHICLE_FLAME	Mounted Flamethrower
+VEHICLE_GRIP1	Drift Suspension
+VEHICLE_GRIP2	Grip Boost Suspension
+VEHICLE_GRIP3	Hi-slide Suspension
+VEHICLE_GUN	Mounted Cannon
+VEHICLE_LASER	Exocraft Mining Laser
+VEHICLE_LASER1	Advanced Exocraft Laser
+VEHICLE_SCAN	Exocraft Radar
+VEHICLE_SCAN1	Radar Amplifier
+VEHICLE_SCAN2	Radar Power Resonator
+VEHICLE_SCOPE	Cyclops Scope
+VENTGEM	Crystal Sulphide
+WALKER_PROD	Walker Brain
+WALKER_PROD_2	Pristine Brain
+WALKER_PROD_3	Hacked Brain
+WALKER_PROD_4	Radiant Brain
+WARP_ALIEN	Singularity Cortex
+WAR_CURIO1	Vy'keen Effigy
+WAR_CURIO2	Vy'keen Dagger
+WAR_CURIO3	Vy'keen Tablet
+WAR_STANDING_DN	VY'KEEN
+WAR_STANDING_UP	VY'KEEN
+WATERBUBBLE	Marine Shelter
+WATERLAND_ALIEN	Saline Carapace
+WATERPROD3	Chloride Lattice	1
+WATER_CRAFT	Salt Refractor	1
+WATER_LANDER	Aqua-jets
+WEAPEASY_DMG1	Corrupt Module
+WEAPEASY_DMG2	Loom Damage
+WEAPEASY_DMG3	Burnt-out Terminal
+WEAPEASY_DMG4	Failed Resistor
+WEAPSENT_DMG1	Sentience Resistor
+WEAPSENT_DMG2	Discordant Prism
+WEAPSENT_DMG3	Corrupted Lens
+WEAPSENT_DMG4	Drained Power Core
+WEAPSLOT_DMG1	Short Circuit
+WEAPSLOT_DMG10	Shattered Lens
+WEAPSLOT_DMG11	Leaking Membrane
+WEAPSLOT_DMG12	Failed Resistor
+WEAPSLOT_DMG2	Blown Transistor
+WEAPSLOT_DMG3	Damaged Wiring
+WEAPSLOT_DMG4	Rusted Power Core
+WEAPSLOT_DMG5	Corrupt Module
+WEAPSLOT_DMG6	Loom Damage
+WEAPSLOT_DMG7	Corroded Actuator
+WEAPSLOT_DMG8	Burnt-out Terminal
+WEAPSLOT_DMG9	Melted Servos
+WEAP_INV_TOKEN	Multi-tool Expansion Slot
+WGUILD_STAND_DN	MERCENARIES
+WGUILD_STAND_UP	MERCENARIES
+WHALE_BEACON	Dream Aerial
+WORMBOOK	Writhing Manuscript
+WORMCORE	Flesh Rope
+WORMPROD	Vile Spawn
+WORMREADER	Archive Bypass Implant
+WORMSCROLL1	Wormskin Folio: 1
+WORMSCROLL2	Wormskin Folio: 2
+WORMSCROLL3	Wormskin Folio: 3
+WORMSCROLL4	Wormskin Folio: 4
+WORMSCROLL5	Wormskin Folio: 5
+WORMTECH	Visceral Synthesiser

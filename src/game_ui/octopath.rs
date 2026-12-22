@@ -79,8 +79,19 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         });
     }
     let held = ot::held(root, &kind);
-    if !held.is_empty() {
+    let free = ot::free_place(root).filter(|(id, n)| cx.can_edit(id) && cx.can_edit(n));
+    if !held.is_empty() || free.is_some() {
         panel(ui, "Items", |ui| {
+            if let Some((at, count)) = free {
+                let more = ot::addable(root, &kind);
+                let names: Vec<String> = more.iter().map(|m| m.1.to_string()).collect();
+                if let Some(Value::String(pick)) = choice_editor_named(ui, "ot_add_item", tr("Add an item\u{2026}"), &names, 240.0, "") {
+                    if let Some((id, _)) = more.iter().find(|m| m.1 == pick) {
+                        cx.set(&at, Value::from(*id));
+                        cx.set(&count, Value::from(1));
+                    }
+                }
+            }
             let q = filter_box(ui, "ot_items_q", tr("e.g. grape"));
             let mut seen = std::collections::HashMap::new();
             let rows: Vec<(String, String)> = held
@@ -95,7 +106,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                 .filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q))
                 .collect();
             egui::ScrollArea::vertical().show_list(ui, "ot_items", 320.0, |ui| value_rows(ui, cx, "ot_items_grid", &rows));
-            ui.weak(tr("Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone."));
+            ui.weak(tr("Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added."));
         });
     }
 }

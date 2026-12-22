@@ -116,7 +116,7 @@ fn find<'a>(e: Elem<'a>, path: &[&str]) -> Option<Elem<'a>> {
     path.iter().try_fold(e, |e, n| e.child(n))
 }
 
-fn text_of(e: Elem) -> Option<String> {
+pub(super) fn text_of(e: Elem) -> Option<String> {
     let mut texts = e.texts();
     match (texts.next(), texts.next()) {
         (Some(t), None) => t.value.map(|t| t.trim().to_string()),
@@ -136,7 +136,7 @@ fn key_of(kind: Kind, e: Elem) -> Option<String> {
 }
 
 /// The whitespace at the start of the line that `at` is on, when only whitespace precedes it.
-fn line_indent(raw: &[u8], at: usize) -> Option<String> {
+pub(super) fn line_indent(raw: &[u8], at: usize) -> Option<String> {
     let mut from = at;
     while from > 0 && matches!(raw[from - 1], b' ' | b'\t') {
         from -= 1;

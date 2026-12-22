@@ -1,4 +1,4 @@
-//! Action RPG character screens: Grim Dawn, Titan Quest and Torchlight II.
+//! Action RPG character screens: Grim Dawn, Titan Quest, Torchlight and Torchlight II.
 //!
 //! Skills and items in Grim Dawn and Titan Quest are shown by the game's internal record
 //! names (made readable by the reader); their real names live in the game's own database.
@@ -72,7 +72,7 @@ fn subtitle(parts: Vec<String>) -> String {
 pub fn grim_dawn(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(201, 124, 44);
     let name = cx.text("/Character/Name").filter(|n| !n.is_empty()).unwrap_or_else(|| "Character".into());
-    let mut sub = vec![cx.text("/Character/Class tag").unwrap_or_default()];
+    let mut sub = vec![cx.text("/Character/Class").unwrap_or_default()];
     if cx.flag("/Character/Hardcore") {
         sub.push(crate::i18n::tr("Hardcore").into());
     }
@@ -141,16 +141,22 @@ pub fn grim_dawn(ui: &mut Ui, cx: &mut GameCtx) {
         _ => vec![],
     };
     if !factions.is_empty() {
+        // The unnamed ones last.
+        let (unnamed, mut factions): (Vec<_>, Vec<_>) = factions.into_iter().partition(|f| f.starts_with("Faction "));
+        factions.extend(unnamed);
         panel(ui, "Factions", |ui| {
-            for f in &factions {
-                let base = join("/Factions", f);
+            columns(ui, 360.0, factions.len(), |ui, i| {
+                let base = join("/Factions", &factions[i]);
                 ui.horizontal(|ui| {
-                    ui.add_sized([150.0, 18.0], egui::Label::new(f));
+                    ui.allocate_ui_with_layout(egui::vec2(150.0, 18.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
+                        ui.set_min_width(150.0);
+                        ui.label(&factions[i]);
+                    });
                     cx.compact(ui, &join(&base, "Reputation"), 90.0);
                     cx.compact(ui, &join(&base, "Unlocked"), 70.0);
                 });
-            }
-            ui.weak(tr("Reputation runs from -25000 (nemesis) to 25000 (revered, the most). \"Faction N\" are factions the editor has no name for."));
+            });
+            ui.weak(tr("Reputation runs from -20000 (nemesis) to 25000 (revered, the most). \"Faction N\" are factions the editor has no name for."));
         });
     }
 }
@@ -160,7 +166,7 @@ pub fn grim_dawn(ui: &mut Ui, cx: &mut GameCtx) {
 pub fn titan_quest(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(64, 128, 196);
     let name = cx.text("/Character/Name").filter(|n| !n.is_empty()).unwrap_or_else(|| "Hero".into());
-    let sub = vec![cx.text("/Character/Class").unwrap_or_default(), cx.text("/Character/Class tag").unwrap_or_default()];
+    let sub = vec![cx.text("/Character/Masteries").unwrap_or_default()];
     hero(ui, accent, &name, &subtitle(sub), |ui| {
         for (label, p) in [("Level", "/Character/Level"), ("Experience", "/Character/Experience"), ("Gold", "/Character/Money")] {
             cx.tile(ui, label, p, accent);
@@ -176,7 +182,13 @@ pub fn titan_quest(ui: &mut Ui, cx: &mut GameCtx) {
             });
         } else {
             panel(ui, "Unspent points", |ui| {
-                cx.open_attributes(ui, &[("Attribute points", "/Points/Attribute points"), ("Skill points", "/Points/Skill points")]);
+                cx.open_attributes(ui, &[
+                    ("Attribute points", "/Points/Attribute points"),
+                    ("Skill points", "/Points/Skill points"),
+                    ("Masteries allowed", "/Points/Masteries allowed"),
+                    ("Skill points bought back", "/Points/Skill points bought back"),
+                ]);
+                ui.weak(tr("The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start."));
             });
             panel(ui, "Record", |ui| {
                 cx.open_attributes(ui, &[("Kills", "/Statistics/Kills"), ("Deaths", "/Statistics/Deaths")]);
@@ -195,9 +207,11 @@ pub fn titan_quest(ui: &mut Ui, cx: &mut GameCtx) {
     }
 }
 
-// ------------------------------------------------------------------ Torchlight II
+// ------------------------------------------------------------------ Torchlight, Torchlight II
 
-pub fn torchlight2(ui: &mut Ui, cx: &mut GameCtx) {
+pub fn torchlight(ui: &mut Ui, cx: &mut GameCtx) {
+    // The first game has other stats.
+    let first = cx.get("/Stats/Magic").is_some();
     let accent = Color32::from_rgb(46, 160, 150);
     let name = cx.text("/Hero/Name").filter(|n| !n.is_empty()).unwrap_or_else(|| "Hero".into());
     let mut sub = vec![cx.text("/Hero/Class").unwrap_or_default(), cx.text("/Hero/Difficulty").unwrap_or_default()];
@@ -211,14 +225,25 @@ pub fn torchlight2(ui: &mut Ui, cx: &mut GameCtx) {
         sub.push(crate::i18n::trf("{0} hours", &[&format!("{:.1}", s / 3600.0)]));
     }
     hero(ui, accent, &name, &subtitle(sub), |ui| {
-        for (label, p) in [("Level", "/Progress/Level"), ("Experience", "/Progress/Experience"), ("Gold", "/Progress/Gold"), ("Fame level", "/Progress/Fame level"), ("Fame", "/Progress/Fame"), ("Difficulty", "/Hero/Difficulty")] {
+        for (label, p) in [("Level", "/Progress/Level"), ("Experience", "/Progress/Experience"), ("Gold", "/Progress/Gold")] {
             cx.tile(ui, label, p, accent);
         }
+        // Read-only in the first game.
+        for (label, p) in [("Fame level", "/Progress/Fame level"), ("Fame", "/Progress/Fame")] {
+            if first {
+                if let Some(n) = cx.int(p) {
+                    fact(ui, label, &fmt_num(n as f64), accent);
+                }
+            } else {
+                cx.tile(ui, label, p, accent);
+            }
+        }
+        cx.tile(ui, "Difficulty", "/Hero/Difficulty", accent);
     });
     columns(ui, 360.0, 2, |ui, i| {
         if i == 0 {
             panel(ui, "Stats", |ui| {
-                let names = ["Strength", "Dexterity", "Vitality", "Focus"];
+                let names = if first { ["Strength", "Dexterity", "Magic", "Defense"] } else { ["Strength", "Dexterity", "Vitality", "Focus"] };
                 let rows: Vec<(&str, String)> = names.into_iter().map(|k| (k, join("/Stats", k))).collect();
                 cx.open_attributes(ui, &rows);
             });
@@ -237,5 +262,10 @@ pub fn torchlight2(ui: &mut Ui, cx: &mut GameCtx) {
             });
         }
     });
-    stacks(ui, cx, "tl2_items", &["Items".to_string()].into_iter().filter(|g| cx.get(&join("", g)).is_some()).collect::<Vec<_>>(), crate::i18n::tr("How many are in each stack: equipped, carried and stashed items, by the name the save keeps for them (items that don't stack are 1)."));
+    let note = if first {
+        tr("How many potions and scrolls are in each stack, up to 20, by the name the save keeps for them.")
+    } else {
+        tr("How many are in each stack: equipped, carried and stashed items, by the name the save keeps for them (items that don't stack are 1).")
+    };
+    stacks(ui, cx, "tl2_items", &["Items".to_string()].into_iter().filter(|g| cx.get(&join("", g)).is_some()).collect::<Vec<_>>(), note);
 }
