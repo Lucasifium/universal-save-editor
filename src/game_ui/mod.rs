@@ -1483,7 +1483,20 @@ impl GameCtx<'_> {
         let group = ui.id();
         ui.horizontal(|ui| {
             let c = if self.modified(p) { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().strong_text_color() };
-            let box_w = if n.fract().abs() > 1e-9 { 84.0 } else { 52.0 };
+            // The widest box so far, so the boxes of a column line up and so do the bars after them.
+            let font = egui::TextStyle::Body.resolve(ui.style());
+            let own = self.get(p).map(|v| match v {
+                Value::Number(n) => widgets::number_shown(n),
+                other => widgets::display(other),
+            });
+            let own = own.map_or(0.0, |t| ui.fonts(|f| f.layout_no_wrap(t, font, Color32::WHITE).size().x) + 20.0);
+            let own = own.clamp(if n.fract().abs() > 1e-9 { 84.0 } else { 52.0 }, 130.0).ceil();
+            let key = egui::Id::new(("attribute_box", group));
+            let (frame, now, before) = ui.data(|d| d.get_temp::<(u64, f32, f32)>(key)).unwrap_or((0, 0.0, 0.0));
+            let this = ui.ctx().cumulative_pass_nr();
+            let (now, before) = if frame == this { (now, before) } else { (0.0, now) };
+            ui.data_mut(|d| d.insert_temp(key, (this, now.max(own), before)));
+            let box_w = own.max(before);
             // A bar takes at least 38 px after the box, so the name leaves room for it too.
             let label_w = attribute_label_width(ui, group, name, box_w + if cap.is_some() { 38.0 } else { 0.0 });
             ui.allocate_ui_with_layout(egui::vec2(label_w, 24.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {

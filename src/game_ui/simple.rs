@@ -850,15 +850,17 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         });
     }
     let rows_of = |sec: &Section| -> Vec<(&'static str, String)> { sec.rows.iter().map(|(l, p)| (tr(l), resolve(cx.root, p))).collect() };
+    // A list or a group (upgrades nobody bought yet) is no single value to show.
+    let single = |p: &String| cx.get(p).is_some_and(|v| !v.is_object() && !v.is_array());
     let visible: Vec<(&Section, Vec<(&str, String)>)> =
-        s.sections.iter().map(|sec| (sec, rows_of(sec))).filter(|(_, rows)| rows.iter().any(|(_, p)| cx.get(p).is_some())).collect();
+        s.sections.iter().map(|sec| (sec, rows_of(sec))).filter(|(_, rows)| rows.iter().any(|(_, p)| single(p))).collect();
     columns(ui, 360.0, visible.len(), |ui, k| {
         let (sec, rows) = &visible[k];
         // `panel` translates the title itself; only a "Name: rest" title needs help here. (Twice
         // turned the German for "Attributes" into the German for "Attribute".)
         let known = crate::i18n::tr_any(sec.title) != sec.title;
         panel(ui, if known { sec.title.to_string() } else { tr_text(sec.title) }.as_str(), |ui| {
-            let shown: Vec<&(&str, String)> = rows.iter().filter(|(_, p)| cx.get(p).is_some()).collect();
+            let shown: Vec<&(&str, String)> = rows.iter().filter(|(_, p)| cx.get(p).is_some_and(|v| !v.is_object() && !v.is_array())).collect();
             // In columns where the window is wide, so a long panel doesn't leave most of it empty.
             super::row_columns(ui, 380.0, shown.len(), |ui, range, col| {
                 // A long label ("Max health (sixteenths of a heart)", longer still translated) pushed its
