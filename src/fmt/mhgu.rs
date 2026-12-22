@@ -2,7 +2,7 @@
 //! No checksum. The layout, Hunter Rank steps and charm tables are ported from MHGU Save Editor
 //! (GPL-3.0); item and skill names are from MHGU Database (MIT), see THIRD_PARTY_NOTICES.md.
 
-use super::fields::{Builder, Checksum, Choices};
+use super::fields::{Builder, Checksum, Choices, Kind};
 use crate::i18n::{trf, tx};
 use crate::tree::TreeDoc;
 use std::collections::{HashMap, HashSet};
@@ -268,16 +268,20 @@ fn read_hunter(b: &mut Builder, d: &[u8], number: usize, at: usize, materials: b
     } else {
         b.info(&["Hunters", &key, "Hunter Rank"], hr);
     }
-    let value = |o: usize| i64::from(u32_at(d, at + o));
-    count(b, path("Zenny"), value(ZENNY), 0, MAX_MONEY, format!("z{at}"));
-    count(b, path("Wycademy points"), value(ACADEMY), 0, MAX_MONEY, format!("v{}", at + ACADEMY));
-    count(b, path("Play time (seconds)"), value(PLAY_TIME), 0, MAX_TIME, format!("p{at}"));
+    // A number the game keeps in one or more places.
+    let number_at = |b: &mut Builder, p: &[&str], at: usize, hi: i64, copies: &[usize]| {
+        b.ranged(p, at, Kind::U32, 0, hi.max(u32_at(d, at).into()));
+        copies.iter().for_each(|&c| b.mirror(p, c));
+    };
+    number_at(b, &["Hunters", &key, "Zenny"], at + ZENNY, MAX_MONEY, &[at + ZENNY_COPY]);
+    number_at(b, &["Hunters", &key, "Wycademy points"], at + ACADEMY, MAX_MONEY, &[]);
+    number_at(b, &["Hunters", &key, "Play time (seconds)"], at + PLAY_TIME, MAX_TIME, &TIME_COPIES.map(|c| at + c));
     for (i, village) in VILLAGES.iter().enumerate() {
         let row = format!("{}-{}", number + 1, i + 1);
         b.info(&["Village points", &row, "Village"], *village);
         b.info(&["Village points", &row, "Hunter"], name.as_str());
         for (column, o) in [("Points", VILLAGE), ("G Rank points", VILLAGE_G)] {
-            count(b, ["Village points".into(), row.clone(), column.into()], value(o + 4 * i), 0, MAX_VILLAGE, format!("v{}", at + o + 4 * i));
+            number_at(b, &["Village points", &row, column], at + o + 4 * i, MAX_VILLAGE, &[]);
         }
     }
     let mut free = 0;
@@ -300,7 +304,7 @@ fn read_hunter(b: &mut Builder, d: &[u8], number: usize, at: usize, materials: b
         }
         b.info(&["Item box", &row, "Hunter"], name.as_str());
         if materials && MATERIALS.contains(&shown.as_str()) && seen.insert(id) {
-            b.count(&["Crafting materials", &shown], n.into(), 1, STACK.max(n.into()), format!("c{at}:{i}:{id}"));
+            b.alias(&["Item box", &row, "Count"], &["Crafting materials", &shown]);
         }
     }
     for i in 0..PIECES {
@@ -345,7 +349,7 @@ fn read_hunter(b: &mut Builder, d: &[u8], number: usize, at: usize, materials: b
         b.info(&["Palicoes", &row, "Hunter"], name.as_str());
         b.info(&["Palicoes", &row, "Forte"], *FORTES.get(usize::from(d[p + 0x25])).unwrap_or(&"?"));
         // Skills are limited by level, so it's only raised.
-        b.count(&["Palicoes", &row, "Level"], level, level, level.max(99), format!("l{p}"));
+        b.bits(&["Palicoes", &row, "Level"], p + 0x24, Kind::U8, 0, 8, 1, level, level.max(99));
     }
 }
 
@@ -373,9 +377,6 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
         let number = || value.parse::<i64>().map_err(|_| "this must be a whole number");
         let at = part(tag, 0);
         match kind {
-            b'v' => put32(d, at, number()? as u32),
-            b'z' => [ZENNY, ZENNY_COPY].iter().try_for_each(|o| Ok::<(), &str>(put32(d, at + o, number()? as u32)))?,
-            b'p' => [PLAY_TIME, TIME_COPIES[0], TIME_COPIES[1]].iter().try_for_each(|o| Ok::<(), &str>(put32(d, at + o, number()? as u32)))?,
             b'h' => {
                 let n = number()?.clamp(13, MAX_RANK.into()) as u32;
                 put32(d, at + HR_POINTS, rank_points(n));
@@ -383,14 +384,9 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
                     d[at + o..at + o + 2].copy_from_slice(&(n as u16).to_le_bytes());
                 }
             }
-            b'l' => d[at + 0x24] = (number()?.clamp(1, 99) - 1) as u8,
-            b'n' | b'c' => {
+            b'n' => {
                 let slot = part(tag, 1);
                 let id = stack(d, at, slot).0;
-                // A material's own row counts only while the material is still in that slot.
-                if kind == b'c' && usize::from(id) != part(tag, 2) {
-                    continue;
-                }
                 let n = number()?.clamp(0, STACK) as u8;
                 if id == 0 && n > 0 {
                     return Err(tx("Choose an item for this slot before its count").to_string());
