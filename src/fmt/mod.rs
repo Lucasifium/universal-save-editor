@@ -321,6 +321,7 @@ pub mod dead_rising;
 pub mod ff12;
 mod ff12_tables;
 pub mod ff13;
+mod ff13_gear;
 pub mod ff13_tables;
 pub mod ffr;
 mod persona;

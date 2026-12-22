@@ -13686,9 +13686,6 @@ e.g. Smithing
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. La partida se descifra para editarla y se vuelve a cifrar al guardar. Los gil llegan hasta 9.999.999; los objetos y componentes, hasta 99. Los PV, la fuerza y la magia son los valores propios del personaje, sin armas ni accesorios.
 
-Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
-= Sube a 99, el máximo del juego, cada componente y catalizador que ya tengas. Los objetos y los objetos clave no se tocan.
-
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = generalprogress.bepis en la carpeta de la ranura de partida. Cada variante de arma es 1 si se tiene y 0 si no; los archivos de nivel (lvlNprogress.bepis) guardan rangos y secretos.
 
@@ -29083,9 +29080,6 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves
 = Pantalla del juego: gil, progreso de la historia y récord de Triple Triad, la experiencia, HP y bonificaciones de estadísticas del grupo, cada magia almacenada, las Guardian Forces (experiencia, HP, obtenida), las 198 ranuras de la bolsa y la cantidad de cada carta de Triple Triad. Se reescribe el CRC de la partida. Comprobado con partidas públicas
 
-Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves
-= Pantalla del juego: gil, PC, PV, fuerza y magia de cada miembro del grupo, y cantidades de objetos y componentes con un botón para maximizar los materiales de fabricación. La partida se descifra, se edita y se cifra de nuevo, con su suma de verificación reescrita. Comprobado con partidas públicas
-
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves
 = Pantalla del juego: oro y monedas, el nivel, experiencia, HP, MP, SP, atributos, equipo y estados de cada miembro del grupo, y las existencias de cada objeto, arma, armadura, accesorio, huevo de maná y objeto de valor. Comprobado con partidas públicas
 
@@ -40920,6 +40914,15 @@ Magic and abilities
 
 Learn all magic
 = Aprender toda la magia
+
+Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
+= Elige un nivel para una pieza que no tengas y se añadirá. Si tienes varias iguales, se muestra la mejor.
+
+Abilities of roles this character doesn't have yet are left out.
+= No aparecen las habilidades de los roles que este personaje aún no tiene.
+
+Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.
+= Pone en 99, el máximo del juego, cada componente y catalizador, y añade los que no tengas. Los objetos y los objetos clave no se tocan.
 
 A save slot of KHBbSFM_WW.png (PC).
 = Una ranura de KHBbSFM_WW.png (PC).
