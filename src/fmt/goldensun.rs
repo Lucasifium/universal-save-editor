@@ -14,6 +14,7 @@
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
+use serde_json::Value;
 use std::sync::OnceLock;
 
 pub const KIND_GS1: &str = "Golden Sun save";
@@ -257,6 +258,21 @@ fn fix(out: &mut [u8], touched: &[usize], size: usize) {
     }
 }
 
+/// A Djinni that isn't owned can't be set.
+#[derive(Debug)]
+struct Djinn;
+
+impl crate::tree::Rules for Djinn {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        let Some(djinni) = ptr.strip_suffix("/Owned").or_else(|| ptr.strip_suffix("/Set")).filter(|p| p.contains("/Djinn/")) else { return vec![] };
+        let on = |k: &str| view.pointer(&format!("{djinni}/{k}")).and_then(Value::as_u64) == Some(1);
+        if on("Set") && !on("Owned") { vec![(format!("{djinni}/Set"), 0.into())] } else { vec![] }
+    }
+    fn check(&self, _ptr: &str, _v: &Value, _view: &Value) -> Result<(), String> {
+        Ok(())
+    }
+}
+
 /// After a Djinn edit: the counts the game keeps beside the bits (owned and set, per member
 /// and element) and the totals on the file-select screen are made to match. Only files whose
 /// Djinn words were written are touched. Layout from game-tools-collection (RyudoSynbios, MIT).
@@ -425,7 +441,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         Game::GoldenSun => fix_gs1,
         Game::LostAge => fix_gs2,
     };
-    Ok(b.finish(g.kind(), Checksum::Touched(fixer)).with_note(
+    let mut doc = b.finish(g.kind(), Checksum::Touched(fixer));
+    doc.rule(std::sync::Arc::new(Djinn));
+    Ok(doc.with_note(
         crate::i18n::tx("Each file is the copy the game loads (the one saved most often). Base stats are what the game builds a character's stats from; class, Djinn and equipment are applied on top."),
     ))
 }
@@ -433,7 +451,6 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use serde_json::Value;
 
     /// A synthetic flash: one file in the given game, with one party member.
     fn flash(g: Game, file: u8, block_index: usize, count: u16) -> Vec<u8> {

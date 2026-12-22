@@ -82,7 +82,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let at = EXPERIENCE + (hero * JOB_SLOTS + job) * 8;
             let held = i64::from(u32_at(d, at));
             // Only jobs that have been used.
-            if held == 0 {
+            if held == 0 && !(hero == 0 && u32_at(d, JOB_POINTS + job * 4) > 0) {
                 continue;
             }
             b.ranged(&["Jobs", name, who], at, Kind::U32, 0, held.max(99_999_999));

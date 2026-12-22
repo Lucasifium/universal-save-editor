@@ -775,7 +775,7 @@ pub fn verified(check: &Content, edited: &Content) -> bool {
 pub fn same_data(a: &Content, b: &Content) -> bool {
     match (a, b) {
         (Content::Json { value: x, .. }, Content::Json { value: y, .. }) => x == y || same_json(x, y),
-        (Content::Tree(x), Content::Tree(y)) => x.view == y.view,
+        (Content::Tree(x), Content::Tree(y)) => x.view == y.view || same_json(&x.view, &y.view),
         (Content::Text(x), Content::Text(y)) => x == y,
         (Content::Binary(x), Content::Binary(y)) => x == y,
         // Relaxed JSON is read as plain JSON once an edit took away what made it relaxed.
