@@ -201,7 +201,7 @@ pub fn parse_dr2(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     stats(&mut b, "Chuck", l.stats);
     Ok(b.finish(KIND_DR2, Checksum::Custom(fix_dr2)).with_note(
-        crate::i18n::tx("Chuck's level, PP, money and the five level-up stats. The checksum is updated when you save."),
+        crate::i18n::tx("Chuck's level, PP, money and the five level-up stats."),
     ))
 }
 
@@ -217,8 +217,7 @@ pub fn parse_otr(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     Ok(b.finish(KIND_OTR, Checksum::Custom(fix_otr)).with_note(
-        crate::i18n::tx("Frank's level, PP, money and the five level-up stats (the load screen's copy is kept in step). The \
-         checksums are updated when you save."),
+        crate::i18n::tx("Frank's level, PP, money and the five level-up stats (the load screen's copy is kept in step)."),
     ))
 }
 

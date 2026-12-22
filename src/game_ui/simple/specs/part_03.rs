@@ -8,7 +8,7 @@ pub(super) const GHOST_OF_TSUSHIMA: Spec = Spec {
     accent: (190, 40, 40),
     kind: Some(crate::fmt::ghost_tsushima::KIND),
     markers: &["/Resources/Bamboo"],
-    subtitle: "Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav or auto.sav: supplies, flowers, Ghost Flowers, crafting materials and technique points to spend. The save's checksum is made again on save.",
+    subtitle: "Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav or auto.sav: supplies, flowers, Ghost Flowers, crafting materials and technique points to spend.",
     tiles: &[("Supplies", "/Resources/Supplies"), ("Technique points to spend", "/Progress/Technique points to spend")],
     sections: &[Section {
         title: "Progress",
@@ -914,7 +914,7 @@ pub(super) const MK7: Spec = Spec {
     accent: (230, 120, 30),
     kind: Some(crate::fmt::nintendo::MK7_KIND),
     markers: &["/Player/Coins"],
-    subtitle: "A decrypted 3DS system0.dat. Coins, StreetPass count, online wins and losses, and VR points; the save's checksum is rewritten.",
+    subtitle: "A decrypted 3DS system0.dat. Coins, StreetPass count, online wins and losses, and VR points.",
     tiles: &[("Coins", "/Player/Coins"), ("VR points", "/Player/VR points")],
     sections: &[
         Section {

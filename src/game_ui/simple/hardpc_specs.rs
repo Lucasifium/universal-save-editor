@@ -9,7 +9,7 @@ pub const GTASA: Spec = Spec {
     accent: (220, 140, 50),
     kind: Some(crate::fmt::gtasa::KIND),
     markers: &["/Player/Money", "/Statistics/Days passed"],
-    subtitle: tx("GTASAsf*.b (the 2005 PC release). Money (both copies), health and armor, body stats, skills, weapons and ammunition, story line and options; the save's checksum is rewritten."),
+    subtitle: tx("GTASAsf*.b (the 2005 PC release). Money (both copies), health and armor, body stats, skills, weapons and ammunition, story line and options."),
     tiles: &[(tx("Money"), "/Player/Money"), (tx("Respect"), "/Player/Respect"), (tx("Days passed"), "/Statistics/Days passed")],
     sections: &[
     Section { title: tx("Player"), rows: &[
@@ -64,7 +64,7 @@ pub const GTA4: Spec = Spec {
     accent: (200, 160, 70),
     kind: Some(crate::fmt::gta4::KIND),
     markers: &["/Player/Money", "/Player/Health"],
-    subtitle: tx("SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back."),
+    subtitle: tx("SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back."),
     tiles: &[(tx("Money"), "/Player/Money"), (tx("Progress"), "/Statistics/Progress"), (tx("Days passed"), "/Statistics/Days passed")],
     sections: &[
     Section { title: tx("Player"), rows: &[
