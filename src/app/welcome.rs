@@ -29,7 +29,7 @@ impl App {
                 ui.add_space(14.0);
                 if self.saves_found.is_some() {
                     // Finding the saves for you comes first; picking the file yourself is the other way in.
-                    let find = egui::Button::new(RichText::new(tr("Find my game's saves")).color(Color32::WHITE)).fill(theme::ACCENT).min_size(egui::vec2(220.0, 40.0));
+                    let find = egui::Button::new(RichText::new(tr("Find my game's saves")).color(theme::ON_ACCENT)).fill(theme::ACCENT).min_size(egui::vec2(220.0, 40.0));
                     let file = egui::Button::new(widgets::icon_text(ui, self.has_icons, icon::OPEN, tr("Open a file\u{2026}"))).min_size(egui::vec2(160.0, 40.0));
                     let w = 220.0 + 160.0 + ui.spacing().item_spacing.x;
                     let side_by_side = ui.available_width() >= w + 16.0;
@@ -55,7 +55,7 @@ impl App {
                         browse = Some(None);
                     }
                 } else {
-                    let btn = egui::Button::new(widgets::icon_text_colored(ui, self.has_icons, icon::OPEN, tr("Open a save file"), Color32::WHITE))
+                    let btn = egui::Button::new(widgets::icon_text_colored(ui, self.has_icons, icon::OPEN, tr("Open a save file"), theme::ON_ACCENT))
                         .fill(theme::ACCENT)
                         .min_size(egui::vec2(220.0, 40.0));
                     if ui.add(btn).clicked() {

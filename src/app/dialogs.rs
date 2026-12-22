@@ -78,7 +78,7 @@ impl App {
             }
             ui.add_space(6.0);
             ui.horizontal(|ui| {
-                if ui.add_enabled(ready, egui::Button::new(RichText::new(tr("Back up and start a new game")).color(Color32::WHITE)).fill(theme::ACCENT)).clicked() {
+                if ui.add_enabled(ready, egui::Button::new(RichText::new(tr("Back up and start a new game")).color(theme::ON_ACCENT)).fill(theme::ACCENT)).clicked() {
                     choice = Some(true);
                 }
                 if ui.button(tr("Cancel")).clicked() {
@@ -113,7 +113,7 @@ impl App {
             }
             ui.add_space(6.0);
             ui.horizontal(|ui| {
-                if ui.add(egui::Button::new(RichText::new(tr("Back up")).color(Color32::WHITE)).fill(theme::ACCENT)).clicked() {
+                if ui.add(egui::Button::new(RichText::new(tr("Back up")).color(theme::ON_ACCENT)).fill(theme::ACCENT)).clicked() {
                     choice = Some(true);
                 }
                 if ui.button(tr("Cancel")).clicked() {
@@ -348,7 +348,7 @@ impl App {
             ui.add_space(6.0);
             ui.horizontal(|ui| {
                 let ok = crate::steamid::parse(&text).is_some();
-                if ui.add_enabled(ok, egui::Button::new(RichText::new(tr("Change")).color(Color32::WHITE)).fill(theme::ACCENT)).clicked() {
+                if ui.add_enabled(ok, egui::Button::new(RichText::new(tr("Change")).color(theme::ON_ACCENT)).fill(theme::ACCENT)).clicked() {
                     choice = Some(true);
                 }
                 if ui.button(tr("Cancel")).clicked() {
@@ -472,7 +472,7 @@ impl App {
             }
             ui.add_space(6.0);
             ui.horizontal(|ui| {
-                if ui.add(egui::Button::new(RichText::new(tr("Decrypt")).color(Color32::WHITE)).fill(theme::ACCENT)).clicked() {
+                if ui.add(egui::Button::new(RichText::new(tr("Decrypt")).color(theme::ON_ACCENT)).fill(theme::ACCENT)).clicked() {
                     choice = Some(true);
                 }
                 if ui.button(tr("Cancel")).clicked() {
