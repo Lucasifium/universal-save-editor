@@ -472,7 +472,9 @@ pub mod lzo1x;
 pub mod stalker;
 pub mod civ4;
 pub mod factorio;
+mod falcom_bag;
 pub mod falcom_cs;
+mod falcom_cs_items;
 pub mod sw4ii;
 pub mod aot;
 pub mod aot3;
@@ -1379,13 +1381,8 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if falcom_cs::looks_cs4(d) {
-        if let Ok(t) = falcom_cs::parse_cs4(d) {
-            return Some(t);
-        }
-    }
-    if falcom_cs::looks_cs3(d) {
-        if let Ok(t) = falcom_cs::parse_cs3(d) {
+    if falcom_cs::looks(d) {
+        if let Ok(t) = falcom_cs::parse(d) {
             return Some(t);
         }
     }

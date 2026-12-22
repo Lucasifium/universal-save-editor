@@ -16289,9 +16289,6 @@ file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Hea
 save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. Weapons, trinkets and slabs are stored as numbers and are not listed.
 = Saved Games\Arkane Studios\Deathloop\base\savegame\<Steam id>\SLOT01의 save.dloop입니다. 세이브의 압축 데이터는 이 PC에 있는 아무 게임의 압축 라이브러리(게임 자체 라이브러리도 가능)로 풀고 다시 압축하며, 파일의 체크섬도 다시 계산됩니다. 먼저 게임을 종료하고 해당 게임의 Steam 클라우드를 끄세요. 그렇지 않으면 Steam이 이전 세이브를 다시 가져올 수 있습니다. 무기, 장신구, 슬랩은 숫자로 저장되어 있어 나열되지 않습니다.
 
-saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, each member's level, experience, HP, EP, CP and stats, and the bag.
-= Saved Games\Falcom\ed8의 saveNNN.dat입니다. 미라, 세피스, 각 멤버의 레벨, 경험치, HP, EP, CP, 스탯, 가방이 들어 있습니다.
-
 savegame.xml from Documents\\Teardown (inside the game's data folder). Cash, tool ammunition and tool upgrades, and each mission's score. Upgrades beyond what the shop sells can look odd in the game.
 = Documents\Teardown(게임 데이터 폴더 안)의 savegame.xml입니다. 현금, 도구 탄약과 도구 강화, 각 미션의 점수가 들어 있습니다. 상점에서 파는 범위를 넘는 강화는 게임에서 이상하게 보일 수 있습니다.
 
@@ -20182,9 +20179,6 @@ SAVEDATA0000.dat from Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Gold, 
 
 SVDATnnn.SAV or Auto*.sav from Saved Games\FALCOM\ED_SORA3. Mira, sepith, character levels and the item counts.
 = Saved Games\FALCOM\ED_SORA3의 SVDATnnn.SAV 또는 Auto*.sav입니다. 미라, 세피스, 캐릭터 레벨, 아이템 개수를 편집합니다.
-
-saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, each member's level, experience, HP, EP, CP and stats, and the bag.
-= Saved Games\Falcom\ed8의 saveNNN.dat입니다. 미라, 세피스, 각 멤버의 레벨, 경험치, HP, EP, CP, 능력치와 가방을 편집합니다.
 
 # src/fmt (first-batch screens)
 Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten. Choosing a difficulty writes every place the game keeps it.
@@ -31066,9 +31060,6 @@ Game screen: Lunar coins, coins collected, runs and play time of a profile XML. 
 Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe saves; checked on public saves
 = 게임 화면: Macca와 회차, 주인공과 각 악마의 레벨, 경험치, HP, MP, 능력치, 스킬, 모든 아이템과 보석의 재고, 특수 아이템. 미국 및 유럽 세이브이며 공개 세이브로 확인했습니다
 
-Game screen: Mira, the eight kinds of sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and how many of every item, quartz, weapon and meal is in the bag (named). Checked on a public save
-= 게임 화면: Mira, 세피스 8종, 각 VII반 멤버의 레벨, 경험치, HP, EP, CP, 능력치 9종, 가방에 든 모든 아이템, 쿼츠, 무기, 요리의 개수(이름별). 공개 세이브로 확인했습니다
-
 Game screen: Mira, the seven kinds of sepith, each character's level, and how many of every item, quartz, weapon and meal the party carries (named). Checked on public saves
 = 게임 화면: Mira, 세피스 7종, 각 캐릭터의 레벨, 파티가 가진 모든 아이템, 쿼츠, 무기, 요리의 개수(이름별). 공개 세이브로 확인했습니다
 
@@ -39621,20 +39612,6 @@ Trick
 Toughness
 = 강인함
 
-# The Legend of Heroes: Trails of Cold Steel III
-Close the game first. Counts of items already in the bag are edited by item number; the game's item names are not in the save. Setting a count to 0 leaves the slot in the bag.
-= 먼저 게임을 종료하세요. 이미 가방에 있는 아이템의 개수를 아이템 번호별로 편집합니다. 아이템 이름은 저장 파일에 들어 있지 않습니다. 개수를 0으로 해도 칸은 가방에 남습니다.
-
-Game screen: how many of every item is in the bag, by item number (the save does not hold the game's item names). Checked on a public save
-= 게임 화면: 가방에 든 각 아이템의 개수를 아이템 번호별로 표시합니다(저장 파일에는 아이템 이름이 없습니다). 공개된 저장 파일로 확인했습니다
-
-saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
-= Saved Games\FALCOM\ed8_psv3의 saveNNN.dat. 이미 가방에 있는 각 아이템의 개수를 아이템 번호별로 편집합니다. 아이템 이름은 저장 파일에 저장되어 있지 않습니다. 먼저 게임을 종료하세요.
-
-# The Legend of Heroes: Trails of Cold Steel IV
-saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
-= Saved Games\FALCOM\ed8_psv4의 saveNNN.dat(autosave00.dat는 자동 저장). 이미 가방에 있는 각 아이템의 개수를 아이템 번호별로 편집합니다. 아이템 이름은 저장 파일에 저장되어 있지 않습니다. 먼저 게임을 종료하세요.
-
 # Legend of Mana
 Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
 = 먼저 게임을 종료하세요. 저장 파일의 체크섬은 자동으로 다시 기록됩니다. 이 게임의 Steam 클라우드를 끄지 않으면 클라우드 사본이 편집한 저장 파일을 덮어쓸 수 있습니다.
@@ -43178,6 +43155,30 @@ Magic and abilities
 
 Learn all magic
 = 모든 마법 습득
+
+saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
+= Saved Games\Falcom\ed8의 saveNNN.dat. Mira, Sepith, 아이템과 각 멤버의 레벨, 경험치, HP, EP, CP, 능력치.
+
+saveNNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing.
+= saveNNN.dat. Mira, Sepith, 캐릭터의 레벨과 지금 플레이 중인 파티의 아이템.
+
+saveNNN.dat or autosaveNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing.
+= saveNNN.dat 또는 autosaveNN.dat. Mira, Sepith, 캐릭터의 레벨과 지금 플레이 중인 파티의 아이템.
+
+Close the game first. The save has no checksum.
+= 먼저 게임을 종료하세요. 세이브에 체크섬이 없습니다.
+
+Sets the U-Materials and ingredients you carry to the most the game holds. Zemurian Ore is left alone, because the story hands it out.
+= 가지고 있는 U-Material과 재료를 게임의 최대치로 맞춥니다. Zemurian Ore는 스토리에서 주어지므로 그대로 둡니다.
+
+Game screen: Mira, sepith, the levels of the characters and items by name. You can add items you don't have
+= 게임 화면: Mira, Sepith, 캐릭터 레벨과 아이템(이름으로 표시). 없는 아이템도 추가할 수 있습니다
+
+Game screen: Mira, sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and items by name. You can add items you don't have
+= 게임 화면: Mira, Sepith, VII반 각 멤버의 레벨, 경험치, HP, EP, CP와 능력치 9종, 아이템(이름으로 표시). 없는 아이템도 추가할 수 있습니다
+
+saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
+= Saved Games\Falcom\ed8의 saveNNN.dat. Mira, Sepith, 아이템과 각 멤버의 레벨, 경험치, HP, EP, CP, 능력치.
 
 saveNNN.dat. The yen and items of the story you are playing.
 = saveNNN.dat. 지금 플레이 중인 이야기의 엔과 아이템.

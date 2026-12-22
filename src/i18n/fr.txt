@@ -16299,9 +16299,6 @@ file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Hea
 save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. Weapons, trinkets and slabs are stored as numbers and are not listed.
 = save.dloop dans Saved Games\Arkane Studios\Deathloop\base\savegame\<Steam id>\SLOT01. Les données compressées de la sauvegarde sont décompressées puis recompressées avec la bibliothèque de compression de n'importe quel jeu de ce PC (celle du jeu convient), et la somme de contrôle du fichier est recalculée. Fermez d'abord le jeu et désactivez-y Steam Cloud, sinon Steam risque de ramener l'ancienne sauvegarde. Les armes, bibelots et dalles sont stockés sous forme de nombres et ne sont pas listés.
 
-saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, each member's level, experience, HP, EP, CP and stats, and the bag.
-= saveNNN.dat de Saved Games\Falcom\ed8. Mira, sepith, niveau, expérience, PV, PE, PC et stats de chaque membre, et le sac.
-
 savegame.xml from Documents\\Teardown (inside the game's data folder). Cash, tool ammunition and tool upgrades, and each mission's score. Upgrades beyond what the shop sells can look odd in the game.
 = savegame.xml de Documents\Teardown (dans le dossier de données du jeu). Argent, munitions et améliorations des outils, et score de chaque mission. Les améliorations au-delà de ce que vend la boutique peuvent paraître étranges dans le jeu.
 
@@ -20190,9 +20187,6 @@ SAVEDATA0000.dat from Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Gold, 
 
 SVDATnnn.SAV or Auto*.sav from Saved Games\FALCOM\ED_SORA3. Mira, sepith, character levels and the item counts.
 = SVDATnnn.SAV ou Auto*.sav de Saved Games\FALCOM\ED_SORA3. Mira, sepith, niveaux des personnages et quantités d'objets.
-
-saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, each member's level, experience, HP, EP, CP and stats, and the bag.
-= saveNNN.dat de Saved Games\Falcom\ed8. Mira, sepith, niveau, expérience, PV, PE, PC et stats de chaque membre, et le sac.
 
 # src/fmt (first-batch screens)
 Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten. Choosing a difficulty writes every place the game keeps it.
@@ -31074,9 +31068,6 @@ Game screen: Lunar coins, coins collected, runs and play time of a profile XML. 
 Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe saves; checked on public saves
 = Écran de jeu : Macca et cycle de partie, niveau, expérience, PV, PM, stats et compétences du protagoniste et de chaque démon, le stock de chaque objet et gemme, et les objets spéciaux. Sauvegardes USA et Europe ; vérifié sur des sauvegardes publiques
 
-Game screen: Mira, the eight kinds of sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and how many of every item, quartz, weapon and meal is in the bag (named). Checked on a public save
-= Écran de jeu : Mira, les huit sortes de sepith, niveau, expérience, PV, EP, CP et neuf stats de chaque membre de la Classe VII, et le nombre de chaque objet, quartz, arme et repas dans le sac (nommés). Vérifié sur une sauvegarde publique
-
 Game screen: Mira, the seven kinds of sepith, each character's level, and how many of every item, quartz, weapon and meal the party carries (named). Checked on public saves
 = Écran de jeu : Mira, les sept sortes de sepith, niveau de chaque personnage, et le nombre de chaque objet, quartz, arme et repas que porte le groupe (nommés). Vérifié sur des sauvegardes publiques
 
@@ -39619,20 +39610,6 @@ Trick
 Toughness
 = Robustesse
 
-# The Legend of Heroes: Trails of Cold Steel III
-Close the game first. Counts of items already in the bag are edited by item number; the game's item names are not in the save. Setting a count to 0 leaves the slot in the bag.
-= Fermez d'abord le jeu. Les quantités des objets déjà dans le sac sont modifiées par numéro d'objet ; les noms des objets ne sont pas dans la sauvegarde. Mettre une quantité à 0 laisse l'emplacement dans le sac.
-
-Game screen: how many of every item is in the bag, by item number (the save does not hold the game's item names). Checked on a public save
-= Écran de jeu : combien de chaque objet se trouve dans le sac, par numéro d'objet (la sauvegarde ne contient pas les noms des objets). Vérifié sur une sauvegarde publique
-
-saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
-= saveNNN.dat de Saved Games\FALCOM\ed8_psv3. La quantité de chaque objet déjà dans le sac, par numéro d'objet : les noms des objets ne sont pas stockés dans la sauvegarde. Fermez d'abord le jeu.
-
-# The Legend of Heroes: Trails of Cold Steel IV
-saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
-= saveNNN.dat de Saved Games\FALCOM\ed8_psv4 (autosave00.dat est la sauvegarde automatique). La quantité de chaque objet déjà dans le sac, par numéro d'objet : les noms des objets ne sont pas stockés dans la sauvegarde. Fermez d'abord le jeu.
-
 # Legend of Mana
 Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
 = Fermez d'abord le jeu. La somme de contrôle de la sauvegarde est réécrite pour vous. Désactivez Steam Cloud pour le jeu, sinon la copie du cloud peut remplacer une sauvegarde modifiée.
@@ -43174,6 +43151,30 @@ Magic and abilities
 
 Learn all magic
 = Apprendre toute la magie
+
+saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
+= saveNNN.dat de Saved Games\Falcom\ed8. Mira, sepith, objets, et le niveau, l'expérience, les HP, EP, CP et les stats de chaque membre.
+
+saveNNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing.
+= saveNNN.dat. Mira, sepith, les niveaux des personnages et les objets du groupe que vous jouez.
+
+saveNNN.dat or autosaveNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing.
+= saveNNN.dat ou autosaveNN.dat. Mira, sepith, les niveaux des personnages et les objets du groupe que vous jouez.
+
+Close the game first. The save has no checksum.
+= Fermez d'abord le jeu. La sauvegarde n'a pas de somme de contrôle.
+
+Sets the U-Materials and ingredients you carry to the most the game holds. Zemurian Ore is left alone, because the story hands it out.
+= Met vos U-Material et ingrédients au maximum du jeu. Le Zemurian Ore n'est pas modifié, car c'est l'histoire qui le donne.
+
+Game screen: Mira, sepith, the levels of the characters and items by name. You can add items you don't have
+= Écran de jeu : mira, sepith, niveaux des personnages et objets par nom. Vous pouvez ajouter des objets que vous n'avez pas
+
+Game screen: Mira, sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and items by name. You can add items you don't have
+= Écran de jeu : mira, sepith, niveau, expérience, HP, EP, CP et neuf stats de chaque membre de la Classe VII, et objets par nom. Vous pouvez ajouter des objets que vous n'avez pas
+
+saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
+= saveNNN.dat de Saved Games\Falcom\ed8. Mira, sepith, objets, et le niveau, l'expérience, les HP, EP, CP et les stats de chaque membre.
 
 saveNNN.dat. The yen and items of the story you are playing.
 = saveNNN.dat. Les yens et les objets de l'histoire que vous jouez.

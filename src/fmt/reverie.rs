@@ -1,12 +1,12 @@
 //! Trails into Reverie (PC): `saveNNN.dat`, 1,720,032 bytes, plain or as one zstd frame.
 //!
 //! The header and its CRC-32 are those of Cold Steel IV (see `falcom_cs`). The save has five bags, one after the
-//! other; the first is the one in use and the others belong to the routes that are waiting. A bag has 16-byte
-//! records: the item number (2 bytes, then 2 bytes left from memory), the count and zeros. The number 9999 ends it.
+//! other; the first is the one in use and the others belong to the routes that are waiting (see `falcom_bag`).
 //! The sepith and mira of each bag follow the bags.
 //!
 //! Item numbers and names follow kiseki_ce (eArmada8, GPL-3.0).
 
+use super::falcom_bag::Records;
 use super::falcom_cs::checksum;
 use super::fields::{Builder, Checksum, Kind};
 use super::reverie_items::ITEMS;
@@ -17,8 +17,6 @@ use std::sync::Arc;
 pub const KIND: &str = "Trails into Reverie save";
 const SIZE: usize = 0x1A_3EE0;
 const BAG: Range<usize> = 0x3_8E84..0x4_6E84;
-const RECORD: usize = 16;
-const END: u16 = 9999;
 const SEPITH: usize = 0x8_0B68;
 const MIRA: usize = 0x8_0C08;
 /// Where every public save stops, for U-Material, sepith and mira.
@@ -32,18 +30,8 @@ fn u32_at(d: &[u8], at: usize) -> u32 {
     u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
 }
 
-fn number(record: &[u8]) -> u16 {
-    u16::from_le_bytes([record[0], record[1]])
-}
-
-/// The records of a bag, or None when it isn't one. Tokyo Xanadu's is the same.
-pub(super) fn bag(area: &[u8]) -> Option<Vec<&[u8]>> {
-    let held: Vec<_> = area.chunks_exact(RECORD).take_while(|r| number(r) != END).collect();
-    (held.len() < area.len() / RECORD && held.iter().all(|r| r[8..].iter().all(|b| *b == 0))).then_some(held)
-}
-
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE && [u32_at(d, 0), u32_at(d, 4), u32_at(d, 8)] == [8, 3, SIZE as u32] && u32_at(d, 12) == checksum(d) && bag(&d[BAG]).is_some()
+    d.len() == SIZE && [u32_at(d, 0), u32_at(d, 4), u32_at(d, 8)] == [8, 3, SIZE as u32] && u32_at(d, 12) == checksum(d) && Records::Short.held(&d[BAG]).is_some()
 }
 
 fn fix(d: &mut Vec<u8>) {
@@ -54,53 +42,7 @@ fn fix(d: &mut Vec<u8>) {
 }
 
 fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
-    refill(&mut d[BAG], chosen)
-}
-
-/// Writes the changed counts: an item set to 0 leaves the bag and a new one goes to its end.
-pub(super) fn refill(area: &mut [u8], chosen: &[(Arc<str>, String)]) -> Result<(), String> {
-    let mut held: Vec<Vec<u8>> = bag(area).ok_or("This value is out of range")?.into_iter().map(<[u8]>::to_vec).collect();
-    let was = held.len();
-    for (id, n) in chosen {
-        let (Ok(id), Ok(n)) = (id.parse::<u16>(), n.parse::<u32>()) else { return Err("This value is out of range".into()) };
-        match held.iter().position(|r| number(r) == id) {
-            Some(i) if n == 0 => {
-                held.remove(i);
-            }
-            Some(i) => held[i][4..8].copy_from_slice(&n.to_le_bytes()),
-            None if n == 0 => {}
-            None => {
-                let mut r = vec![0; RECORD];
-                r[..2].copy_from_slice(&id.to_le_bytes());
-                r[4..8].copy_from_slice(&n.to_le_bytes());
-                held.push(r);
-            }
-        }
-    }
-    if held.len() >= area.len() / RECORD {
-        return Err("There is no room left in the bag".into());
-    }
-    let mut empty = vec![0; RECORD];
-    empty[..2].copy_from_slice(&END.to_le_bytes());
-    // A 9999 after the last item ends the list.
-    held.resize((held.len() + 1).max(was), empty);
-    for (to, r) in area.chunks_exact_mut(RECORD).zip(held) {
-        to.copy_from_slice(&r);
-    }
-    Ok(())
-}
-
-/// Every item with its count. Kinds with a small letter are shown only when they are in the bag.
-pub(super) fn offer(b: &mut Builder, held: &[&[u8]], items: &[(u16, u8, &str)], most: impl Fn(u16, u8) -> i64) {
-    for &(id, kind, name) in items {
-        let mut here = held.iter().filter(|r| number(r) == id);
-        let n = here.next().map_or(0, |r| i64::from(u32_at(r, 4)));
-        if here.next().is_some() || (n == 0 && kind.is_ascii_lowercase()) {
-            continue;
-        }
-        let kind = kind.to_ascii_uppercase();
-        b.count(&["Items", super::trails::group(kind), name], n, 0, most(id, kind).max(n), id.to_string());
-    }
+    Records::Short.refill(&mut d[BAG], chosen)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -112,13 +54,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, s) in ["Earth", "Water", "Fire", "Wind", "Time", "Space", "Mirage", "Mass"].into_iter().enumerate() {
         b.ranged(&["Sepith", s], SEPITH + i * 4, Kind::U32, 0, SEPITH_CAP);
     }
-    offer(&mut b, &bag(&d[BAG]).unwrap_or_default(), ITEMS, |id, _| if id == U_MATERIAL.0 { U_MATERIAL.1 } else { STACK });
+    Records::Short.offer(&mut b, &d[BAG], ITEMS, |id, _| if id == U_MATERIAL.0 { U_MATERIAL.1 } else { STACK });
     Ok(b.finish_with(KIND, Checksum::Custom(fix), Some(put)))
 }
 
 #[cfg(test)]
 mod tests {
+    use super::super::falcom_bag::number;
     use super::*;
+
+    const RECORD: usize = 16;
+    const END: u16 = 9999;
 
     fn made(items: &[(u16, u32)]) -> Vec<u8> {
         let mut d = vec![0u8; SIZE];
@@ -141,7 +87,7 @@ mod tests {
     }
 
     fn numbers(d: &[u8]) -> Vec<(u16, u32)> {
-        bag(&d[BAG]).unwrap().iter().map(|r| (number(r), u32_at(r, 4))).collect()
+        Records::Short.held(&d[BAG]).unwrap().iter().map(|r| (number(r), u32_at(r, 4))).collect()
     }
 
     #[test]

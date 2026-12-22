@@ -354,6 +354,57 @@ pub const REVERIE: Spec = Spec {
     tables: &[],
 };
 
+pub const CS2: Spec = Spec {
+    name: "The Legend of Heroes: Trails of Cold Steel II",
+    tab: "Party",
+    accent: (170, 60, 60),
+    kind: Some(crate::fmt::falcom_cs::KIND_CS2),
+    markers: &["/Party/Mira", "/Sepith", "/Items"],
+    subtitle: tx("saveNNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing."),
+    tiles: &[(tx("Mira"), "/Party/Mira")],
+    sections: &[],
+    lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[Table {
+        title: tx("Characters"), path: "/Characters", name: &[], only: &[],
+        cols: &[(tx("Level"), "/Level"), (tx("HP"), "/HP"), (tx("EP"), "/EP"), (tx("CP"), "/CP")],
+        names: &[],
+    }],
+};
+
+pub const CS3: Spec = Spec {
+    name: "The Legend of Heroes: Trails of Cold Steel III",
+    tab: "Party",
+    accent: (60, 100, 170),
+    kind: Some(crate::fmt::falcom_cs::KIND_CS3),
+    markers: &["/Party/Mira", "/Sepith", "/Items"],
+    subtitle: tx("saveNNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing."),
+    tiles: &[(tx("Mira"), "/Party/Mira")],
+    sections: &[],
+    lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[Table {
+        title: tx("Characters"), path: "/Characters", name: &[], only: &[],
+        cols: &[(tx("Level"), "/Level"), (tx("HP"), "/HP"), (tx("EP"), "/EP"), (tx("CP"), "/CP")],
+        names: &[],
+    }],
+};
+
+pub const CS4: Spec = Spec {
+    name: "The Legend of Heroes: Trails of Cold Steel IV",
+    tab: "Party",
+    accent: (190, 120, 50),
+    kind: Some(crate::fmt::falcom_cs::KIND_CS4),
+    markers: &["/Party/Mira", "/Sepith", "/Items"],
+    subtitle: tx("saveNNN.dat or autosaveNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing."),
+    tiles: &[(tx("Mira"), "/Party/Mira")],
+    sections: &[],
+    lists: &[List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[Table {
+        title: tx("Characters"), path: "/Characters", name: &[], only: &[],
+        cols: &[(tx("Level"), "/Level"), (tx("HP"), "/HP"), (tx("EP"), "/EP"), (tx("CP"), "/CP")],
+        names: &[],
+    }],
+};
+
 pub const XANADU: Spec = Spec {
     name: "Tokyo Xanadu eX+",
     tab: "Party",

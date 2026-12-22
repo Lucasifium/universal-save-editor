@@ -16287,9 +16287,6 @@ file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Hea
 save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. Weapons, trinkets and slabs are stored as numbers and are not listed.
 = Saved Games\Arkane Studios\Deathloop\base\savegame\<Steam id>\SLOT01 中的 save.dloop。存檔的 壓縮資料會被解包，並用本機任意遊戲的 壓縮庫（遊戲自帶的即可）重新打包，同時重新生成檔案總和檢查碼。請先關閉遊戲併為其關閉 Steam 雲，否則 Steam 可能會恢復舊存檔。武器、飾品和石板以數字形式儲存，不會列出。
 
-saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, each member's level, experience, HP, EP, CP and stats, and the bag.
-= Saved Games\Falcom\ed8 中的 saveNNN.dat。米拉、塞皮斯、每位成員的等級、經驗、HP、EP、CP 和屬性，以及背包。
-
 savegame.xml from Documents\\Teardown (inside the game's data folder). Cash, tool ammunition and tool upgrades, and each mission's score. Upgrades beyond what the shop sells can look odd in the game.
 = Documents\Teardown（遊戲資料資料夾內）中的 savegame.xml。現金、工具彈藥和升級，以及每個任務的分數。超出商店出售範圍的升級在遊戲中可能顯得異常。
 
@@ -20180,9 +20177,6 @@ SAVEDATA0000.dat from Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Gold, 
 
 SVDATnnn.SAV or Auto*.sav from Saved Games\FALCOM\ED_SORA3. Mira, sepith, character levels and the item counts.
 = Saved Games\FALCOM\ED_SORA3 中的 SVDATnnn.SAV 或 Auto*.sav。可修改 Mira、Sepith、角色等級和物品數量。
-
-saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, each member's level, experience, HP, EP, CP and stats, and the bag.
-= Saved Games\Falcom\ed8 中的 saveNNN.dat。可修改 Mira、Sepith、每名成員的等級、經驗、HP、EP、CP 和屬性，以及背包。
 
 # src/fmt (first-batch screens)
 Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten. Choosing a difficulty writes every place the game keeps it.
@@ -31064,9 +31058,6 @@ Game screen: Lunar coins, coins collected, runs and play time of a profile XML. 
 Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe saves; checked on public saves
 = 遊戲畫面：Macca 和周目數，主角及每隻惡魔的等級、經驗、HP、MP、屬性和技能，每種物品和寶石的庫存，以及特殊物品。適用於美版和歐版存檔；已在公開存檔上檢查
 
-Game screen: Mira, the eight kinds of sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and how many of every item, quartz, weapon and meal is in the bag (named). Checked on a public save
-= 遊戲畫面：Mira、八種 sepith、每位 Class VII 成員的等級、經驗、HP、EP、CP 和九項屬性，以及背包中每種物品、quartz、武器和料理的數量（帶名稱）。已在公開存檔上檢查
-
 Game screen: Mira, the seven kinds of sepith, each character's level, and how many of every item, quartz, weapon and meal the party carries (named). Checked on public saves
 = 遊戲畫面：Mira、七種 sepith、每位角色的等級，以及隊伍攜帶的每種物品、quartz、武器和料理的數量（帶名稱）。已在公開存檔上檢查
 
@@ -39613,20 +39604,6 @@ Trick
 Toughness
 = 韌性
 
-# The Legend of Heroes: Trails of Cold Steel III
-Close the game first. Counts of items already in the bag are edited by item number; the game's item names are not in the save. Setting a count to 0 leaves the slot in the bag.
-= 請先關閉遊戲。可編輯背包中已有物品的數量，依物品編號顯示；物品名稱不在存檔中。將數量設為 0 時，該格仍保留在背包中。
-
-Game screen: how many of every item is in the bag, by item number (the save does not hold the game's item names). Checked on a public save
-= 遊戲畫面：背包中每種物品的數量，依物品編號顯示（存檔中不含物品名稱）。已在公開存檔上檢查
-
-saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
-= 位於 Saved Games\FALCOM\ed8_psv3 的 saveNNN.dat。可編輯背包中已有每種物品的數量，依物品編號顯示；物品名稱不儲存在存檔中。請先關閉遊戲。
-
-# The Legend of Heroes: Trails of Cold Steel IV
-saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
-= 位於 Saved Games\FALCOM\ed8_psv4 的 saveNNN.dat（autosave00.dat 為自動存檔）。可編輯背包中已有每種物品的數量，依物品編號顯示；物品名稱不儲存在存檔中。請先關閉遊戲。
-
 # Legend of Mana
 Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
 = 請先關閉遊戲。存檔的檢查碼會自動重新寫入。請關閉該遊戲的 Steam 雲端同步，否則雲端副本可能會覆蓋已編輯的存檔。
@@ -43168,6 +43145,30 @@ Magic and abilities
 
 Learn all magic
 = 學會全部魔法
+
+saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
+= Saved Games\Falcom\ed8 中的 saveNNN.dat。Mira、Sepith、物品，以及每名成員的等級、經驗、HP、EP、CP和屬性。
+
+saveNNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing.
+= saveNNN.dat。Mira、Sepith、角色等級，以及目前所用隊伍的物品。
+
+saveNNN.dat or autosaveNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing.
+= saveNNN.dat 或 autosaveNN.dat。Mira、Sepith、角色等級，以及目前所用隊伍的物品。
+
+Close the game first. The save has no checksum.
+= 請先關閉遊戲。存檔沒有校驗和。
+
+Sets the U-Materials and ingredients you carry to the most the game holds. Zemurian Ore is left alone, because the story hands it out.
+= 把攜帶的U-Material和食材設為遊戲上限。Zemurian Ore由劇情給予，因此不改動。
+
+Game screen: Mira, sepith, the levels of the characters and items by name. You can add items you don't have
+= 遊戲畫面：Mira、Sepith、角色等級，以及按名稱列出的物品。可以添加沒有的物品
+
+Game screen: Mira, sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and items by name. You can add items you don't have
+= 遊戲畫面：Mira、Sepith、VII班每名成員的等級、經驗、HP、EP、CP和九項屬性，以及按名稱列出的物品。可以添加沒有的物品
+
+saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
+= Saved Games\Falcom\ed8 中的 saveNNN.dat。Mira、Sepith、物品，以及每名成員的等級、經驗、HP、EP、CP和屬性。
 
 saveNNN.dat. The yen and items of the story you are playing.
 = saveNNN.dat。目前所玩劇情的日圓和物品。

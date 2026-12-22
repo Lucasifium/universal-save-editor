@@ -462,7 +462,7 @@ pub(super) const CS1: Spec = Spec {
     accent: (150, 40, 50),
     kind: Some(crate::fmt::falcom::KIND_CS1),
     markers: &["/Party/Mira"],
-    subtitle: "saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, each member's level, experience, HP, EP, CP and stats, and the bag.",
+    subtitle: "saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.",
     tiles: &[("Mira", "/Party/Mira")],
     sections: &[Section {
         title: "Sepith",
@@ -477,7 +477,7 @@ pub(super) const CS1: Spec = Spec {
             ("Mass", "/Sepith/Mass"),
         ],
     }],
-    lists: &[List { title: "Items, quartz, equipment and meals", path: "/Items", shape: Shape::Map, names: &[], max: None }],
+    lists: &[],
     tables: &[Table {
         title: "Characters",
         path: "/Characters",

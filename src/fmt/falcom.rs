@@ -3,16 +3,22 @@
 //! Offsets and item tables follow the GameSaveEditor by Andrew Cornforth and contributors
 //! (GPL-3.0); the character fields were checked against public saves.
 
-use super::falcom_tables::{CS1_ITEMS, SKY3_ITEMS};
+use super::falcom_bag::Records;
+use super::falcom_cs_items::CS1;
+use super::falcom_tables::SKY3_ITEMS;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::HashSet;
+use std::ops::Range;
+use std::sync::Arc;
 
 pub const KIND_SKY3: &str = "Trails in the Sky the 3rd save";
 pub const KIND_CS1: &str = "Trails of Cold Steel save";
 
 const SKY3_SIZE: usize = 184_176;
 const CS1_SIZE: usize = 460_992;
+const BAG: Records = Records::Long(36);
+const CS1_BAG: Range<usize> = 0x4_0C24..0x5_2C24;
 
 fn u16at(d: &[u8], at: usize) -> u16 {
     u16::from_le_bytes([d[at], d[at + 1]])
@@ -34,7 +40,7 @@ pub fn looks_sky3(d: &[u8]) -> bool {
 }
 
 pub fn looks_cs1(d: &[u8]) -> bool {
-    d.len() == CS1_SIZE && u32at(d, 0) as usize == CS1_SIZE && u32at(d, 4) == 8 && u32at(d, 0x65814) <= 99_999_999
+    d.len() == CS1_SIZE && u32at(d, 0) as usize == CS1_SIZE && u32at(d, 4) == 8 && u32at(d, 0x65814) <= 99_999_999 && BAG.held(&d[CS1_BAG]).is_some()
 }
 
 /// A name that is not used yet in this group.
@@ -113,22 +119,12 @@ pub fn parse_cs1(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Characters", name, stat], at + 16 + 2 * k, Kind::U16, 0, 9999);
         }
     }
-    let mut seen = HashSet::new();
-    let mut at = 0x40C24;
-    for _ in 0..4000 {
-        if at + 4 > d.len() {
-            break;
-        }
-        let id = u16at(d, at);
-        if id == 9999 {
-            break;
-        }
-        let name = CS1_ITEMS.iter().find(|r| r.0 == id).map_or_else(|| format!("Item {id}"), |r| r.1.to_string());
-        let n = unique(&mut seen, name, id);
-        b.ranged(&["Items", &n], at + 2, Kind::U16, 0, 99);
-        at += 0x24;
-    }
-    Ok(b.finish(KIND_CS1, Checksum::None).with_note(crate::i18n::tx("Close the game first. Counts of items already in the bag are edited; setting a count to 0 leaves the slot in the bag. The save has no checksum.")))
+    BAG.offer(&mut b, &d[CS1_BAG], CS1, |_, _| 99);
+    Ok(b.finish_with(KIND_CS1, Checksum::None, Some(put_cs1)).with_note(crate::i18n::tx("Close the game first. The save has no checksum.")))
+}
+
+fn put_cs1(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
+    BAG.refill(&mut d[CS1_BAG], chosen)
 }
 
 #[cfg(test)]
@@ -177,6 +173,6 @@ mod tests {
         d[0x40C24 + 0x24..0x40C24 + 0x24 + 4].copy_from_slice(&[0x0F, 0x27, 0, 0]);
         let doc = parse_cs1(&d).unwrap();
         assert_eq!(doc.view.pointer("/Party/Mira").unwrap(), 29685);
-        assert_eq!(doc.view.pointer("/Items/Tear Balm").unwrap(), 30);
+        assert_eq!(doc.view.pointer("/Items/Supplies/Tear Balm").unwrap(), 30);
     }
 }

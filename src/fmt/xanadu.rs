@@ -1,14 +1,14 @@
 //! Tokyo Xanadu eX+ (PC): `saveNNN.dat`, 1,408,880 bytes, no checksum.
 //!
 //! The size and the number 8 are followed by two copies of the game (0xABDF8 bytes each): the first is the save,
-//! the second the state a little before it. The file ends with the date. A copy has three bags with the records of
-//! Trails into Reverie (see `reverie`). The first bag is the one in use and the next belongs to the story that is
+//! the second the state a little before it. The file ends with the date. A copy has three bags with short records
+//! (see `falcom_bag`). The first bag is the one in use and the next belongs to the story that is
 //! waiting. The yen of each follow.
 //!
 //! Item numbers and names follow kiseki_ce (eArmada8, GPL-3.0).
 
+use super::falcom_bag::Records;
 use super::fields::{Builder, Checksum, Kind};
-use super::reverie::{bag, offer, refill};
 use super::xanadu_items::ITEMS;
 use crate::tree::TreeDoc;
 use std::ops::Range;
@@ -30,11 +30,11 @@ pub fn looks(d: &[u8]) -> bool {
         && d[4..8] == [8, 0, 0, 0]
         && (2015..2100).contains(&half(DATE))
         && (1..13).contains(&half(DATE + 2))
-        && bag(&d[BAG]).is_some()
+        && Records::Short.held(&d[BAG]).is_some()
 }
 
 fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
-    refill(&mut d[BAG], chosen)
+    Records::Short.refill(&mut d[BAG], chosen)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -43,7 +43,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     b.ranged(&["Party", "Yen"], YEN, Kind::U32, 0, YEN_CAP);
-    offer(&mut b, &bag(&d[BAG]).unwrap_or_default(), ITEMS, |_, kind| if kind == b'M' { MATERIAL } else { STACK });
+    Records::Short.offer(&mut b, &d[BAG], ITEMS, |_, kind| if kind == b'M' { MATERIAL } else { STACK });
     Ok(b.finish_with(KIND, Checksum::None, Some(put)))
 }
 

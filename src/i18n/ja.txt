@@ -16289,9 +16289,6 @@ file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Hea
 save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. Weapons, trinkets and slabs are stored as numbers and are not listed.
 = Saved Games\Arkane Studios\Deathloop\base\savegame\<Steam id>\SLOT01 の save.dloop。セーブの 圧縮データは展開され、このPCにある任意のゲームの 圧縮ライブラリ（ゲーム自体のもので可）で再圧縮され、ファイルのチェックサムも再作成されます。先にゲームを終了し、そのゲームの Steam クラウドをオフにしてください。そうしないと Steam が古いセーブを戻すことがあります。武器、トリンケット、スラブは数値で保存されるため一覧には表示されません。
 
-saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, each member's level, experience, HP, EP, CP and stats, and the bag.
-= Saved Games\Falcom\ed8 の saveNNN.dat。ミラ、セピス、各メンバーのレベル、経験値、HP、EP、CP、能力値、およびバッグ。
-
 savegame.xml from Documents\\Teardown (inside the game's data folder). Cash, tool ammunition and tool upgrades, and each mission's score. Upgrades beyond what the shop sells can look odd in the game.
 = Documents\Teardown（ゲームのデータフォルダ内）の savegame.xml。現金、ツールの弾薬と強化、各ミッションのスコア。ショップで売られている以上の強化は、ゲーム内で不自然に見えることがあります。
 
@@ -20180,9 +20177,6 @@ SAVEDATA0000.dat from Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Gold, 
 
 SVDATnnn.SAV or Auto*.sav from Saved Games\FALCOM\ED_SORA3. Mira, sepith, character levels and the item counts.
 = Saved Games\FALCOM\ED_SORA3 の SVDATnnn.SAV または Auto*.sav。ミラ、セピス、キャラクターのレベル、アイテム数を編集します。
-
-saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, each member's level, experience, HP, EP, CP and stats, and the bag.
-= Saved Games\Falcom\ed8 の saveNNN.dat。ミラ、セピス、各メンバーのレベル、経験値、HP、EP、CP、能力値、バッグを編集します。
 
 # src/fmt (first-batch screens)
 Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten. Choosing a difficulty writes every place the game keeps it.
@@ -31064,9 +31058,6 @@ Game screen: Lunar coins, coins collected, runs and play time of a profile XML. 
 Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe saves; checked on public saves
 = ゲーム画面: Macca と周回数、主人公と各悪魔のレベル、経験値、HP、MP、ステータス、スキル、すべてのアイテムと宝石のストック、特殊アイテム。米国版と欧州版のセーブに対応。公開セーブで確認済みですが
 
-Game screen: Mira, the eight kinds of sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and how many of every item, quartz, weapon and meal is in the bag (named). Checked on a public save
-= ゲーム画面: Mira、8 種類のセピス、Class VII の各メンバーのレベル、経験値、HP、EP、CP、9 つのステータス、バッグ内のすべてのアイテム、クォーツ、武器、料理の数 (名前付き)。公開セーブで確認済みですが
-
 Game screen: Mira, the seven kinds of sepith, each character's level, and how many of every item, quartz, weapon and meal the party carries (named). Checked on public saves
 = ゲーム画面: Mira、7 種類のセピス、各キャラクターのレベル、パーティが所持しているすべてのアイテム、クォーツ、武器、料理の数 (名前付き)。公開セーブで確認済みですが
 
@@ -39964,20 +39955,6 @@ Trick
 Toughness
 = タフネス
 
-# The Legend of Heroes: Trails of Cold Steel III
-Close the game first. Counts of items already in the bag are edited by item number; the game's item names are not in the save. Setting a count to 0 leaves the slot in the bag.
-= 先にゲームを閉じてください。すでにバッグに入っているアイテムの個数をアイテム番号ごとに編集します。アイテム名はセーブデータに含まれていません。個数を 0 にしてもスロットはバッグに残ります。
-
-Game screen: how many of every item is in the bag, by item number (the save does not hold the game's item names). Checked on a public save
-= ゲーム画面: バッグ内の各アイテムの個数をアイテム番号ごとに表示（アイテム名はセーブデータに含まれません）。公開されているセーブデータで確認済み
-
-saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
-= Saved Games\FALCOM\ed8_psv3 の saveNNN.dat。すでにバッグにある各アイテムの個数をアイテム番号ごとに編集します。アイテム名はセーブデータに保存されていません。先にゲームを閉じてください。
-
-# The Legend of Heroes: Trails of Cold Steel IV
-saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
-= Saved Games\FALCOM\ed8_psv4 の saveNNN.dat（autosave00.dat はオートセーブ）。すでにバッグにある各アイテムの個数をアイテム番号ごとに編集します。アイテム名はセーブデータに保存されていません。先にゲームを閉じてください。
-
 # Legend of Mana
 Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
 = 先にゲームを閉じてください。セーブデータのチェックサムは自動で書き直されます。このゲームの Steam クラウドをオフにしないと、編集したセーブがクラウド上のコピーで置き換えられることがあります。
@@ -43163,6 +43140,30 @@ Magic and abilities
 
 Learn all magic
 = 魔法をすべて習得
+
+saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
+= Saved Games\Falcom\ed8 の saveNNN.dat。ミラ、セピス、アイテムと、各メンバーのレベル、経験値、HP、EP、CP、能力値。
+
+saveNNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing.
+= saveNNN.dat。ミラ、セピス、キャラクターのレベルと、プレイ中のパーティのアイテム。
+
+saveNNN.dat or autosaveNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing.
+= saveNNN.dat または autosaveNN.dat。ミラ、セピス、キャラクターのレベルと、プレイ中のパーティのアイテム。
+
+Close the game first. The save has no checksum.
+= 先にゲームを終了してください。セーブにチェックサムはありません。
+
+Sets the U-Materials and ingredients you carry to the most the game holds. Zemurian Ore is left alone, because the story hands it out.
+= 所持しているU-マテリアルと食材をゲームの上限にします。Zemurian Ore はストーリーで手に入るため変更しません。
+
+Game screen: Mira, sepith, the levels of the characters and items by name. You can add items you don't have
+= ゲーム画面: ミラ、セピス、キャラクターのレベル、アイテム (名前で表示)。持っていないアイテムも追加できます
+
+Game screen: Mira, sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and items by name. You can add items you don't have
+= ゲーム画面: ミラ、セピス、VII組の各メンバーのレベル、経験値、HP、EP、CP、9つの能力値、アイテム (名前で表示)。持っていないアイテムも追加できます
+
+saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
+= Saved Games\Falcom\ed8 の saveNNN.dat。ミラ、セピス、アイテムと、各メンバーのレベル、経験値、HP、EP、CP、能力値。
 
 saveNNN.dat. The yen and items of the story you are playing.
 = saveNNN.dat。プレイ中のストーリーの所持金とアイテム。

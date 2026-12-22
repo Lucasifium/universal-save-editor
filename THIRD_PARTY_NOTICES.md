@@ -149,6 +149,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [stellar-blade-all-in-one (Stellar Blade EVAS envelope and its CRC-32)](https://github.com/birxx284/stellar-blade-all-in-one) | birxx284 | Apache-2.0 |
 | [Trails Save Editor (Trails from Zero, Trails through Daybreak, Trails beyond the Horizon and Trails in the Sky save format notes)](https://github.com/Kolendi7/Trails-Save-Editor) | Kolendi | MIT |
 | [kiseki_ce (Trails into Reverie, Trails through Daybreak, Trails beyond the Horizon, Trails in the Sky and Tokyo Xanadu item lists)](https://github.com/eArmada8/kiseki_ce) | eArmada8 | GPL-3.0 |
+| [Cold-Steel-IV-Save-Editor, and its editors for Cold Steel II and III (where the bags are in the save)](https://github.com/Sqzzzzzzz/Cold-Steel-IV-Save-Editor) | CS3 Inventory Editor contributors | MIT |
 | [TrailsintheSky1stChapter (Trails in the Sky 1st Chapter save checksum and field positions)](https://github.com/turtle-insect/TrailsintheSky1stChapter) | turtle-insect | GPL-3.0 |
 | LZARI (the compression in Action Replay Max saves, ported) | Haruhiko Okumura; memory-buffer version by Luigi Auriemma and Wesley Castro | free use, as its author states |
 | [save-decrypters (per-game test vectors used for checks only)](https://github.com/bucanero/save-decrypters) | Damian Parrino (bucanero) and contributors | GPL-3.0-or-later |
