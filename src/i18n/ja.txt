@@ -28758,8 +28758,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save
 = ゲーム画面: Terra トークン、各惑星のテラフォーミングレベル、酸素、渇き、体力、ゲーム設定、バックパック内の原材料 (すべてのアイテムが 1 スロットを使うため、空きスロットを埋める クラフト素材を最大に ボタン付き)。終盤の実際のセーブで確認済みですが
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save
-= ゲーム画面: Will のゴールド、経過日数、銀行家への投資額、バックパックと装備中のアイテム (名前付き。数と付呪レベル付き)。JSON として開き、同じ形式で書き戻します。公開セーブで確認済みですが
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save. Has a Max crafting materials button
+= ゲーム画面: Will のゴールド、経過日数、銀行家への投資額、バックパックと装備中のアイテム (名前付き。数と付呪レベル付き)。JSON として開き、同じ形式で書き戻します。公開セーブで確認済みです。「クラフト素材を最大に」ボタン付き
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves
 = ゲーム画面: Yagami の所持金と HP。ゲームのキーで復号し、チェックサムを正しく保ちます。その他の値はすべてツリーに表示されます。公開セーブ 40 件で確認済みですが
@@ -29214,8 +29214,8 @@ Game screen: meat (money), level, experience, the class and resistances, the sta
 Game screen: memento souls, red souls, souls, upgrade levels, health and difficulty. .NET BinaryFormatter, read and written in place; checked on a public save
 = ゲーム画面: メメントソウル、赤いソウル、ソウル、アップグレードレベル、体力、難易度。.NET BinaryFormatter で、その場で読み書きします。公開セーブで確認済みですが
 
-Game screen: metal shards, skill points and every named resource, with level and experience shown. The save's MD5 is made again on save. Checked on public saves of the PC Complete Edition
-= ゲーム画面: 金属の破片、スキルポイント、名前付きの各リソース。レベルと経験値も表示されます。セーブの MD5 は保存時に作り直されます。PC Complete Edition の公開セーブで確認済みですが
+Game screen: metal shards, skill points and every named resource, with level and experience shown. The save's MD5 is made again on save. Checked on public saves of the PC Complete Edition. Has a Max crafting materials button
+= ゲーム画面: 金属の破片、スキルポイント、名前付きの各リソース。レベルと経験値も表示されます。セーブの MD5 は保存時に作り直されます。PC Complete Edition の公開セーブで確認済みです。「クラフト素材を最大に」ボタン付き
 
 Game screen: money (both copies kept equal), unused perk points of each skill and statistics. Plain JSON; checked on a public save
 = ゲーム画面: 所持金 (2 つのコピーを同じ値に保ちます)、各スキルの未使用パークポイント、統計。プレーンな JSON です。公開セーブで確認済みですが
@@ -29475,8 +29475,8 @@ Game screen: the builder's level, experience, hit points, attack and defence, th
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = ゲーム画面: キャラバンの名声、物資、士気、人数、および各ヒーローのランク、撃破数、ステータスボーナスの表。公開セーブで確認済みですが
 
-Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save
-= ゲーム画面: キャラクターのスキル経験値、古代コイン、最大体力、インベントリの数 (アイテム名は公開サンプルで判明している範囲で表示)。プレーンな JSON です。公開セーブで確認済みですが
+Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save. Has a Max crafting materials button
+= ゲーム画面: キャラクターのスキル経験値、古代コイン、最大体力、インベントリの数 (アイテム名は公開サンプルで判明している範囲で表示)。プレーンな JSON です。公開セーブで確認済みです。「クラフト素材を最大に」ボタン付き
 
 Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing. The player screen was checked on a real save
 = ゲーム画面: ワールド (.rgd) の日数、プレイ時間、時刻、天気、ラジオ塔のフラグ。ゲームモード、各ストレージの全スタックの数量(クラフト素材を最大にするボタン付き)、習得済みと研究済みのアイテム。.NET BinaryFormatter で、その場で読み書きします。ワールドのその他すべての値はツリー編集で開きます。公開セーブで確認済みですが、ゲームではまだ試していません プレイヤーファイル(Player フォルダの RGD_Users.rgd)用の2つ目の画面で、各ワールドの体力・空腹・喉の渇き、ホットバーとインベントリをアイテム名で表示し、「Max crafting materials」ボタンもあります。プレイヤー画面は実際のセーブで確認済みです。
@@ -34095,8 +34095,8 @@ Days into the season
 Days left in the season
 = 季節の残り日数
 
-Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves
-= ゲーム画面(ワールドのセッションファイル): 経過日数と、季節の経過日数・残り日数。プレイヤー自身のファイル：体力、空腹、正気度、体温、濡れ具合、持っている各スタックの数。Lua テキストはその場で編集します。公開セーブで確認済み
+Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves. Has a Max crafting materials button
+= ゲーム画面(ワールドのセッションファイル): 経過日数と、季節の経過日数・残り日数。プレイヤー自身のファイル：体力、空腹、正気度、体温、濡れ具合、持っている各スタックの数。Lua テキストはその場で編集します。公開セーブで確認済み。「クラフト素材を最大に」ボタン付き
 
 The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
 = Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 内の番号が最も新しいファイル(洞窟のシャードは Caves)。ワールドの経過日数と、季節の経過日数・残り日数。プレイヤー自身のファイル(体力、インベントリ)は専用の画面で開きます。セーブ横の .meta ファイルは、ゲームが再び保存するまでサーバー一覧用に古い日数を保持します。先にサーバー(またはゲーム)を止めてください。
@@ -38180,8 +38180,8 @@ Dairy
 <world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
 = %APPDATA%\VintagestoryData\Saves の <ワールド名>.vcdbs。最初のプレイヤーの体力と食事、ホットバーとバックパック（バッグ含む）の各スタックの数。上限を超えたスタックはゲームが減らす場合があります。先にゲームを終了してください。
 
-Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world
-= ゲーム画面：最初のプレイヤーの体力と食事、ホットバーとバックパック（バッグ含む）の各スタックの数（名前はワールド自身のアイテム一覧から）を、ワールドのデータベース内で直接変更します。公開ワールドで確認済み
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world. Has a Max crafting materials button
+= ゲーム画面：最初のプレイヤーの体力と食事、ホットバーとバックパック（バッグ含む）の各スタックの数（名前はワールド自身のアイテム一覧から）を、ワールドのデータベース内で直接変更します。公開ワールドで確認済み。「クラフト素材を最大に」ボタン付き
 
 # Necesse
 players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
@@ -43395,3 +43395,24 @@ Naninovel
 
 Twine
 = Twine
+
+Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone.
+= 持っている素材をそれぞれ1スタックの上限まで増やします。Ridge-Woodは250、WireとSparkerは100、Chillwater、Metalburn、Metal Vesselは50、各種の根（Root）とProcessed Metal Blockは25、機械のハート（Heart）とレンズ（Lens）、動物の骨（Bone）と皮（Skin）は5です。Blaze、Echo Shell、弾薬、宝箱、交易品、収集品は変更しません。
+
+Raises the ores, ingots, metal parts, stone, wood, glass, paper, paint, alchemy powders and solutions and other crafting materials you carry to one full stack each (30 for most, 10 to 100 for the rest). Body parts, food, seeds, crops, church items and quest items are left alone.
+= 持っている鉱石、インゴット、金属部品、石材、木材、ガラス、紙、塗料、錬金術の粉末と溶液などのクラフト素材を、それぞれ1スタックの上限まで増やします（多くは30、ほかは10～100）。体の部位、食べ物、種、作物、教会の品、クエストアイテムは変更しません。
+
+Raises the ores, bars, gemstones, wood, planks, fiber, slime and other plain crafting materials you carry to 9999, the game's stack size. Boss and unique materials, equipment, food and keys are left alone.
+= 持っている鉱石、延べ棒、宝石、木材、板、繊維、スライムなどの通常のクラフト素材を、ゲームのスタック上限である9999まで増やします。ボス素材や固有の素材、装備、食べ物、鍵は変更しません。
+
+Raises every stack of steel, plasteel, uranium, jade, gold, wood, cloth, components, chemfuel, neutroamine, smokeleaf and psychoid leaves lying on the map to a full stack in the unmodded game (75 for most, 50 components, 150 chemfuel and neutroamine, 500 gold). Medicine, drugs, silver and goods without a place on the map are left alone. More goods raise the colony's wealth, and a richer colony draws bigger raids.
+= マップ上にある鋼鉄、プラスチール、ウラン、翡翠、金、木材、布、コンポーネント、化学燃料、ニュートロアミン、スモークリーフとサイコイドの葉の各スタックを、MODなしのゲームの上限まで増やします（多くは75、コンポーネントは50、化学燃料とニュートロアミンは150、金は500）。医薬品、薬物、銀、マップ上に位置のない品は変更しません。物資が増えるとコロニーの富が上がり、豊かなコロニーほど大きな襲撃を招きます。
+
+Raises the grass, twigs, wood, stone, gold, gems, monster parts and other crafting materials you carry to one full stack each (40 for most, 20 or 10 for bulkier ones). Food, seeds, turf, tools and boss drops are left alone.
+= 持っている草、小枝、木材、石、金、宝石、モンスターの部位などのクラフト素材を、それぞれ1スタックの上限まで増やします（多くは40、かさばるものは20か10）。食べ物、種、芝、道具、ボスのドロップ品は変更しません。
+
+Raises the sticks, clay, boards, metal ingots, plates and nails, coal, flax, cloth, leather, resin, rope and other crafting materials here to one full stack each: 64 for most, 32 for firewood, flax, cloth and nails, 16 for ingots and rope, 8 for metal plates and 128 for feathers. Food, tools, gears, blocks and ores are left alone.
+= ここにある棒、粘土、板、金属のインゴット、プレート、釘、石炭、亜麻、布、革、樹脂、ロープなどのクラフト素材を、それぞれ1スタックの上限まで増やします。多くは64、薪、亜麻、布、釘は32、インゴットとロープは16、金属プレートは8、羽根は128です。食べ物、道具、歯車、ブロック、鉱石は変更しません。
+
+Raises the crafting materials in the backpack (metals, cloth, wood, plants, jellies and machine parts) to one full stack, which is 5 or 10 depending on the item. Potions, artifacts, notes, gear and New Game+ materials are left alone.
+= バックパックのクラフト素材（金属、布、木材、植物、ゼリー、機械部品）を、アイテムに応じて5または10の1スタック上限まで増やします。ポーション、遺物、メモ、装備、ニューゲーム+の素材は変更しません。

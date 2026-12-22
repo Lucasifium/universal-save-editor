@@ -1476,6 +1476,7 @@ pub fn rimworld(ui: &mut Ui, cx: &mut GameCtx) {
     let kinds = keys(cx, "/Resources");
     if !kinds.is_empty() {
         panel(ui, "Other resources", |ui| {
+            super::crafting::offer(super::Game::RimWorld, ui, cx);
             for kind in &kinds {
                 let base = join("/Resources", kind);
                 let stacks = keys(cx, &base);

@@ -195,7 +195,7 @@ pub mod ck3_traits;
 pub mod pdx;
 pub mod pdxbin;
 pub mod pdx_player;
-mod rimworld;
+pub mod rimworld;
 mod oni;
 pub mod oni_map;
 pub mod owlcat;

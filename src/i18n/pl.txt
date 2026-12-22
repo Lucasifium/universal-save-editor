@@ -28760,8 +28760,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save
 = Ekran gry: żetony Terra, poziomy terraformacji każdej planety, Twój tlen, pragnienie i zdrowie, ustawienia gry oraz surowce w plecaku (z przyciskiem Maksymalna liczba materiałów do wytwarzania, który wypełnia wolne sloty, ponieważ każdy przedmiot zajmuje jeden slot). Sprawdzono na prawdziwym zapisie z późnej fazy gry
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save
-= Ekran gry: złoto Willa, upłynięte dni, zainwestowane pieniądze bankiera oraz plecak i wyposażone przedmioty według nazwy z ich ilościami i poziomami zaklęć. Otwiera się jako JSON i jest zapisywany z powrotem tak samo. Sprawdzono na publicznym zapisie
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save. Has a Max crafting materials button
+= Ekran gry: złoto Willa, upłynięte dni, zainwestowane pieniądze bankiera oraz plecak i wyposażone przedmioty według nazwy z ich ilościami i poziomami zaklęć. Otwiera się jako JSON i jest zapisywany z powrotem tak samo. Sprawdzono na publicznym zapisie. Z przyciskiem „Maksymalna liczba materiałów do wytwarzania”
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves
 = Ekran gry: pieniądze i HP Yagamiego; odszyfrowane kluczem gry, a suma kontrolna pozostaje poprawna, każda inna wartość w Drzewie. Sprawdzono na 40 publicznych zapisach
@@ -29216,8 +29216,8 @@ Game screen: meat (money), level, experience, the class and resistances, the sta
 Game screen: memento souls, red souls, souls, upgrade levels, health and difficulty. .NET BinaryFormatter, read and written in place; checked on a public save
 = Ekran gry: dusze memento, czerwone dusze, dusze, poziomy ulepszeń, zdrowie i poziom trudności. .NET BinaryFormatter, odczytywany i zapisywany w miejscu; sprawdzono na publicznym zapisie
 
-Game screen: metal shards, skill points and every named resource, with level and experience shown. The save's MD5 is made again on save. Checked on public saves of the PC Complete Edition
-= Ekran gry: odłamki metalu, punkty umiejętności i każdy nazwany zasób, z pokazanymi poziomem i doświadczeniem. MD5 zapisu jest wyliczane ponownie przy zapisie. Sprawdzono na publicznych zapisach Complete Edition na PC
+Game screen: metal shards, skill points and every named resource, with level and experience shown. The save's MD5 is made again on save. Checked on public saves of the PC Complete Edition. Has a Max crafting materials button
+= Ekran gry: odłamki metalu, punkty umiejętności i każdy nazwany zasób, z pokazanymi poziomem i doświadczeniem. MD5 zapisu jest wyliczane ponownie przy zapisie. Sprawdzono na publicznych zapisach Complete Edition na PC. Z przyciskiem „Maksymalna liczba materiałów do wytwarzania”
 
 Game screen: money (both copies kept equal), unused perk points of each skill and statistics. Plain JSON; checked on a public save
 = Ekran gry: pieniądze (obie kopie utrzymywane jednakowe), niewykorzystane punkty perków każdej umiejętności i statystyki. Zwykły JSON; sprawdzono na publicznym zapisie
@@ -29477,8 +29477,8 @@ Game screen: the builder's level, experience, hit points, attack and defence, th
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = Ekran gry: sława karawany, zapasy, morale i liczniki oraz tabela rangi, zabójstw i premii do statystyk każdego bohatera. Sprawdzono na publicznym zapisie
 
-Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save
-= Ekran gry: doświadczenie umiejętności postaci, starożytne monety, maksymalne zdrowie i ilości w ekwipunku (przedmioty nazwane w stopniu, w jakim pokazuje je publiczna próbka). Zwykły JSON; sprawdzono na publicznym zapisie
+Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save. Has a Max crafting materials button
+= Ekran gry: doświadczenie umiejętności postaci, starożytne monety, maksymalne zdrowie i ilości w ekwipunku (przedmioty nazwane w stopniu, w jakim pokazuje je publiczna próbka). Zwykły JSON; sprawdzono na publicznym zapisie. Z przyciskiem „Maksymalna liczba materiałów do wytwarzania”
 
 Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing. The player screen was checked on a real save
 = Ekran gry: dzień, czas gry, pora dnia, pogoda i flaga wieży radiowej świata (.rgd), tryb gry, ilość w każdym stosie w każdej skrzyni magazynowej (z opcją Maksymalna liczba materiałów do wytwarzania) oraz poznane i zbadane przedmioty. Drugi ekran dla pliku gracza (RGD_Users.rgd, w folderze Player): zdrowie, głód i pragnienie oraz pasek szybkiego dostępu i ekwipunek według nazwy przedmiotu w każdym świecie, z opcją Maksymalna liczba materiałów do wytwarzania. .NET BinaryFormatter, odczytywany i zapisywany w miejscu; każda inna wartość otwiera się do edycji w Drzewie. Ekran gracza sprawdzono na prawdziwym zapisie
@@ -34110,8 +34110,8 @@ Days into the season
 Days left in the season
 = Dni do końca pory roku
 
-Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves
-= Ekran gry (plik sesji świata): minione dni oraz dni za tobą i do końca pory roku; własny plik gracza: zdrowie, głód, poczytalność, temperatura, przemoczenie i liczba każdego noszonego stosu. Tekst Lua jest edytowany w miejscu. Sprawdzono na publicznych zapisach
+Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves. Has a Max crafting materials button
+= Ekran gry (plik sesji świata): minione dni oraz dni za tobą i do końca pory roku; własny plik gracza: zdrowie, głód, poczytalność, temperatura, przemoczenie i liczba każdego noszonego stosu. Tekst Lua jest edytowany w miejscu. Sprawdzono na publicznych zapisach. Z przyciskiem „Maksymalna liczba materiałów do wytwarzania”
 
 The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
 = Najnowszy numerowany plik w Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves dla sharda jaskiń). Minione dni świata oraz dni za tobą i do końca pory roku. Własny plik gracza (zdrowie, ekwipunek) otwiera się na osobnym ekranie, a plik .meta obok zapisu zachowuje stary dzień na liście serwerów, dopóki gra znów nie zapisze. Najpierw zatrzymaj serwer (lub grę).
@@ -38016,8 +38016,8 @@ Dairy
 <world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
 = <świat>.vcdbs w %APPDATA%\VintagestoryData\Saves. Zdrowie i jedzenie pierwszego gracza oraz rozmiar każdego stosu na pasku szybkiego dostępu i w plecaku z torbami (gra może przyciąć stos powyżej limitu). Najpierw zamknij grę.
 
-Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world
-= Widok gry: zdrowie i jedzenie pierwszego gracza oraz rozmiar każdego stosu na pasku szybkiego dostępu i w plecaku z torbami (nazwy z listy przedmiotów świata), zmieniane w bazie danych świata. Sprawdzono na publicznym świecie
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world. Has a Max crafting materials button
+= Widok gry: zdrowie i jedzenie pierwszego gracza oraz rozmiar każdego stosu na pasku szybkiego dostępu i w plecaku z torbami (nazwy z listy przedmiotów świata), zmieniane w bazie danych świata. Sprawdzono na publicznym świecie. Z przyciskiem „Maksymalna liczba materiałów do wytwarzania”
 
 # Necesse
 players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
@@ -43248,3 +43248,24 @@ Naninovel
 
 Twine
 = Twine
+
+Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone.
+= Uzupełnia każdy posiadany materiał do pełnego stosu: 250 Ridge-Wood, po 100 Wire i Sparker, po 50 Chillwater, Metalburn i Metal Vessel, po 25 każdego korzenia (Root) i Processed Metal Block oraz po 5 serc (Heart) i soczewek (Lens) maszyn, kości (Bone) i skór (Skin) zwierząt. Blaze, Echo Shell, amunicja, skrzynki ze skarbami, towary handlowe i przedmioty kolekcjonerskie pozostają bez zmian.
+
+Raises the ores, ingots, metal parts, stone, wood, glass, paper, paint, alchemy powders and solutions and other crafting materials you carry to one full stack each (30 for most, 10 to 100 for the rest). Body parts, food, seeds, crops, church items and quest items are left alone.
+= Uzupełnia rudy, sztabki, części metalowe, kamień, drewno, szkło, papier, farby, proszki i roztwory alchemiczne oraz inne niesione materiały rzemieślnicze do pełnego stosu (zwykle 30, w pozostałych przypadkach od 10 do 100). Części ciał, jedzenie, nasiona, plony, przedmioty kościelne i zadaniowe pozostają bez zmian.
+
+Raises the ores, bars, gemstones, wood, planks, fiber, slime and other plain crafting materials you carry to 9999, the game's stack size. Boss and unique materials, equipment, food and keys are left alone.
+= Uzupełnia rudy, sztabki, klejnoty, drewno, deski, włókna, śluz i inne zwykłe materiały rzemieślnicze, które niesiesz, do 9999, czyli rozmiaru stosu w grze. Materiały z bossów i unikatowe, wyposażenie, jedzenie i klucze pozostają bez zmian.
+
+Raises every stack of steel, plasteel, uranium, jade, gold, wood, cloth, components, chemfuel, neutroamine, smokeleaf and psychoid leaves lying on the map to a full stack in the unmodded game (75 for most, 50 components, 150 chemfuel and neutroamine, 500 gold). Medicine, drugs, silver and goods without a place on the map are left alone. More goods raise the colony's wealth, and a richer colony draws bigger raids.
+= Uzupełnia każdy leżący na mapie stos stali, plastali, uranu, jadeitu, złota, drewna, tkaniny, komponentów, chemopaliwa, neutroaminy oraz liści dymoliścia i psychoidu do pełnego stosu z gry bez modów (zwykle 75, 50 komponentów, 150 chemopaliwa i neutroaminy, 500 złota). Leki, narkotyki, srebro i towary bez miejsca na mapie pozostają bez zmian. Więcej towarów podnosi bogactwo kolonii, a bogatsza kolonia przyciąga większe najazdy.
+
+Raises the grass, twigs, wood, stone, gold, gems, monster parts and other crafting materials you carry to one full stack each (40 for most, 20 or 10 for bulkier ones). Food, seeds, turf, tools and boss drops are left alone.
+= Uzupełnia trawę, gałązki, drewno, kamień, złoto, klejnoty, części potworów i inne niesione materiały rzemieślnicze do pełnego stosu (zwykle 40, a 20 lub 10 dla większych). Jedzenie, nasiona, darń, narzędzia i łupy z bossów pozostają bez zmian.
+
+Raises the sticks, clay, boards, metal ingots, plates and nails, coal, flax, cloth, leather, resin, rope and other crafting materials here to one full stack each: 64 for most, 32 for firewood, flax, cloth and nails, 16 for ingots and rope, 8 for metal plates and 128 for feathers. Food, tools, gears, blocks and ores are left alone.
+= Uzupełnia patyki, glinę, deski, metalowe sztabki, płyty i gwoździe, węgiel, len, tkaniny, skórę, żywicę, linę i inne materiały rzemieślnicze w tym miejscu do pełnego stosu: zwykle 64, 32 dla drewna opałowego, lnu, tkanin i gwoździ, 16 dla sztabek i liny, 8 dla płyt metalowych i 128 dla piór. Jedzenie, narzędzia, koła zębate, bloki i rudy pozostają bez zmian.
+
+Raises the crafting materials in the backpack (metals, cloth, wood, plants, jellies and machine parts) to one full stack, which is 5 or 10 depending on the item. Potions, artifacts, notes, gear and New Game+ materials are left alone.
+= Uzupełnia materiały rzemieślnicze w plecaku (metale, tkaniny, drewno, rośliny, galarety i części maszyn) do pełnego stosu, czyli 5 lub 10 zależnie od przedmiotu. Mikstury, artefakty, notatki, wyposażenie i materiały z Nowej gry+ pozostają bez zmian.

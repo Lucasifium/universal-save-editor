@@ -333,6 +333,14 @@ fn research(d: &[u8]) -> Option<(String, Vec<(String, f64, usize, usize)>)> {
     Some((current, out))
 }
 
+/// Stack limits of the unmodded game, from the item pages of the RimWorld wiki: `(limit, item defs)`.
+pub const MATERIALS: [(i64, &[&str]); 4] = [
+    (75, &["Steel", "Plasteel", "Uranium", "Jade", "WoodLog", "Cloth", "Hyperweave", "Synthread", "DevilstrandCloth", "SmokeleafLeaves", "PsychoidLeaves"]),
+    (50, &["ComponentIndustrial", "ComponentSpacer"]),
+    (150, &["Chemfuel", "Neutroamine"]),
+    (500, &["Gold"]),
+];
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut leaves = vec![];
     let mut editable = HashMap::new();
@@ -536,7 +544,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     // The other stockpiled resources: every stack of each, by map position.
     let mut resources = Map::new();
-    for def in ["Steel", "Plasteel", "ComponentIndustrial", "ComponentSpacer", "Gold", "Uranium", "Jade", "Chemfuel", "WoodLog", "Cloth", "Hyperweave", "Synthread", "Devilstrand", "MedicineHerbal", "MedicineIndustrial", "MedicineUltratech", "Neutroamine", "Penoxycyline", "Luciferium", "Beer", "Smokeleaf", "Psychite"] {
+    for def in ["Steel", "Plasteel", "ComponentIndustrial", "ComponentSpacer", "Gold", "Uranium", "Jade", "Chemfuel", "WoodLog", "Cloth", "Hyperweave", "Synthread", "DevilstrandCloth", "MedicineHerbal", "MedicineIndustrial", "MedicineUltratech", "Neutroamine", "Penoxycyline", "Luciferium", "Beer", "SmokeleafLeaves", "PsychoidLeaves"] {
         let pat = format!("<def>{def}</def>");
         let mut stacks = Map::new();
         let mut at = 0;

@@ -28760,8 +28760,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save
 = Oyun ekranı: Terra jetonları, her gezegenin terraformasyon seviyeleri, oksijeniniz, susuzluğunuz ve sağlığınız, oyun ayarları ve sırt çantanızdaki ham maddeler (her eşya bir slot kapladığı için boş slotları dolduran bir Üretim malzemelerini en üste çıkar düğmesiyle). Gerçek bir oyun sonu kaydında denetlendi
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save
-= Oyun ekranı: Will'in altını, geçen günler, bankacının yatırılmış parası ile sırt çantası ve kuşanılan eşyalar, adlarıyla, sayıları ve büyü seviyeleriyle. JSON olarak açılır, aynı şekilde geri yazılır. Herkese açık bir kayıtta denetlendi
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save. Has a Max crafting materials button
+= Oyun ekranı: Will'in altını, geçen günler, bankacının yatırılmış parası ile sırt çantası ve kuşanılan eşyalar, adlarıyla, sayıları ve büyü seviyeleriyle. JSON olarak açılır, aynı şekilde geri yazılır. Herkese açık bir kayıtta denetlendi. "Üretim malzemelerini en üste çıkar" düğmesiyle
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves
 = Oyun ekranı: Yagami'nin parası ve HP'si; oyunun anahtarıyla şifresi çözülür ve sağlama toplamı doğru tutulur, diğer her değer Ağaç'ta. 40 herkese açık kayıtta denetlendi
@@ -29216,8 +29216,8 @@ Game screen: meat (money), level, experience, the class and resistances, the sta
 Game screen: memento souls, red souls, souls, upgrade levels, health and difficulty. .NET BinaryFormatter, read and written in place; checked on a public save
 = Oyun ekranı: hatıra ruhları, kırmızı ruhlar, ruhlar, yükseltme seviyeleri, sağlık ve zorluk. .NET BinaryFormatter, yerinde okunur ve yazılır; herkese açık bir kayıtta denetlendi
 
-Game screen: metal shards, skill points and every named resource, with level and experience shown. The save's MD5 is made again on save. Checked on public saves of the PC Complete Edition
-= Oyun ekranı: metal kırıkları, yetenek puanları ve adı olan her kaynak, seviye ve deneyim gösterilerek. Kaydın MD5 değeri kaydederken yeniden üretilir. PC Complete Edition'ın herkese açık kayıtlarında denetlendi
+Game screen: metal shards, skill points and every named resource, with level and experience shown. The save's MD5 is made again on save. Checked on public saves of the PC Complete Edition. Has a Max crafting materials button
+= Oyun ekranı: metal kırıkları, yetenek puanları ve adı olan her kaynak, seviye ve deneyim gösterilerek. Kaydın MD5 değeri kaydederken yeniden üretilir. PC Complete Edition'ın herkese açık kayıtlarında denetlendi. "Üretim malzemelerini en üste çıkar" düğmesiyle
 
 Game screen: money (both copies kept equal), unused perk points of each skill and statistics. Plain JSON; checked on a public save
 = Oyun ekranı: para (her iki kopya eşit tutulur), her yeteneğin kullanılmamış avantaj puanları ve istatistikler. Düz JSON; herkese açık bir kayıtta denetlendi
@@ -29477,8 +29477,8 @@ Game screen: the builder's level, experience, hit points, attack and defence, th
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = Oyun ekranı: kervanın şöhreti, erzakı, morali ve sayıları ile her kahramanın derecesi, öldürmeleri ve istatistik bonuslarından oluşan bir tablo. Herkese açık bir kayıtta denetlendi
 
-Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save
-= Oyun ekranı: karakterin yetenek deneyimi, kadim paralar, azami can ve envanter sayıları (eşyalar, herkese açık örneğin gösterdiği kadarıyla adlandırılır). Düz JSON; herkese açık bir kayıtta denetlendi
+Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save. Has a Max crafting materials button
+= Oyun ekranı: karakterin yetenek deneyimi, kadim paralar, azami can ve envanter sayıları (eşyalar, herkese açık örneğin gösterdiği kadarıyla adlandırılır). Düz JSON; herkese açık bir kayıtta denetlendi. "Üretim malzemelerini en üste çıkar" düğmesiyle
 
 Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing. The player screen was checked on a real save
 = Oyun ekranı: bir dünyanın (.rgd) günü, oynama süresi, günün saati, havası ve radyo kulesi bayrağı, oyun modu, her depo kutusundaki her yığının miktarı (Üretim malzemelerini en üste çıkar ile) ve öğrenilen ve araştırılan eşyalar. Oyuncu dosyası için ikinci bir ekran (RGD_Users.rgd, Player klasöründe): can, açlık ve susuzluk, ayrıca her dünyadaki hızlı erişim çubuğu ve envanter eşya adıyla, Üretim malzemelerini en üste çıkar ile. .NET BinaryFormatter, yerinde okunur ve yazılır; diğer tüm değerler Ağaç'ta düzenlemek için açılır. Oyuncu ekranı gerçek bir kayıtta denetlendi
@@ -34107,8 +34107,8 @@ Days into the season
 Days left in the season
 = Mevsimde kalan günler
 
-Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves
-= Oyun ekranı (dünya oturum dosyası): geçen günler ile mevsimde geçen ve kalan günler; bir oyuncunun kendi dosyası: sağlık, açlık, akıl sağlığı, sıcaklık, ıslaklık ve taşınan her yığının adedi. Lua metni yerinde düzenlenir. Herkese açık kayıtlarla denetlendi
+Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves. Has a Max crafting materials button
+= Oyun ekranı (dünya oturum dosyası): geçen günler ile mevsimde geçen ve kalan günler; bir oyuncunun kendi dosyası: sağlık, açlık, akıl sağlığı, sıcaklık, ıslaklık ve taşınan her yığının adedi. Lua metni yerinde düzenlenir. Herkese açık kayıtlarla denetlendi. "Üretim malzemelerini en üste çıkar" düğmesiyle
 
 The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
 = Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> içindeki en yeni numaralı dosya (mağara parçası için Caves). Dünyanın geçen günleri ile mevsimde geçen ve kalan günler. Bir oyuncunun kendi dosyası (sağlık, envanter) kendi ekranında açılır ve kaydın yanındaki .meta dosyası, oyun yeniden kaydedene kadar sunucu listesi için eski günü tutar. Önce sunucuyu (veya oyunu) durdurun.
@@ -38013,8 +38013,8 @@ Dairy
 <world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
 = %APPDATA%\VintagestoryData\Saves içindeki <dünya>.vcdbs. İlk oyuncunun sağlığı ve yiyeceği ile hızlı çubuktaki ve çantalarıyla sırt çantasındaki her yığının boyutu (oyun, sınırı aşan bir yığını kırpabilir). Önce oyunu kapatın.
 
-Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world
-= Oyun ekranı: ilk oyuncunun sağlığı ve yiyeceği ile hızlı çubuktaki ve çantalarıyla sırt çantasındaki her yığının boyutu (adlar dünyanın kendi eşya listesinden), dünyanın veritabanında yerinde değiştirilir. Herkese açık bir dünyada denendi
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world. Has a Max crafting materials button
+= Oyun ekranı: ilk oyuncunun sağlığı ve yiyeceği ile hızlı çubuktaki ve çantalarıyla sırt çantasındaki her yığının boyutu (adlar dünyanın kendi eşya listesinden), dünyanın veritabanında yerinde değiştirilir. Herkese açık bir dünyada denendi. "Üretim malzemelerini en üste çıkar" düğmesiyle
 
 # Necesse
 players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
@@ -43245,3 +43245,24 @@ Naninovel
 
 Twine
 = Twine
+
+Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone.
+= Sahip olduğun her malzemeyi tam bir yığına çıkarır: 250 Ridge-Wood, 100'er Wire ve Sparker, 50'şer Chillwater, Metalburn ve Metal Vessel, her kökten (Root) ve Processed Metal Block'tan 25, makine kalbi (Heart) ve merceği (Lens), hayvan kemiği (Bone) ve derisinden (Skin) 5. Blaze, Echo Shell, mühimmat, hazine kutuları, takas malları ve koleksiyon eşyaları değişmez.
+
+Raises the ores, ingots, metal parts, stone, wood, glass, paper, paint, alchemy powders and solutions and other crafting materials you carry to one full stack each (30 for most, 10 to 100 for the rest). Body parts, food, seeds, crops, church items and quest items are left alone.
+= Taşıdığın cevherleri, külçeleri, metal parçaları, taş, odun, cam, kâğıt, boya, simya tozları ve çözeltileri ile diğer üretim malzemelerini birer tam yığına çıkarır (çoğu için 30, kalanlar için 10 ile 100 arası). Vücut parçaları, yiyecekler, tohumlar, ekinler, kilise ve görev eşyaları değişmez.
+
+Raises the ores, bars, gemstones, wood, planks, fiber, slime and other plain crafting materials you carry to 9999, the game's stack size. Boss and unique materials, equipment, food and keys are left alone.
+= Taşıdığın cevherleri, külçeleri, değerli taşları, odun, tahta, lif, balçık ve diğer sıradan üretim malzemelerini oyunun yığın boyutu olan 9999'a çıkarır. Boss malzemeleri ve eşsiz malzemeler, ekipman, yiyecek ve anahtarlar değişmez.
+
+Raises every stack of steel, plasteel, uranium, jade, gold, wood, cloth, components, chemfuel, neutroamine, smokeleaf and psychoid leaves lying on the map to a full stack in the unmodded game (75 for most, 50 components, 150 chemfuel and neutroamine, 500 gold). Medicine, drugs, silver and goods without a place on the map are left alone. More goods raise the colony's wealth, and a richer colony draws bigger raids.
+= Haritada duran her çelik, plastçelik, uranyum, yeşim, altın, odun, kumaş, bileşen, kimyasal yakıt, nötroamin, dumanyaprağı ve psikoid yaprağı yığınını modsuz oyundaki tam yığına çıkarır (çoğu için 75, bileşen 50, kimyasal yakıt ve nötroamin 150, altın 500). İlaçlar, uyuşturucular, gümüş ve haritada yeri olmayan mallar değişmez. Daha çok mal koloninin zenginliğini artırır, daha zengin koloni de daha büyük baskınlar çeker.
+
+Raises the grass, twigs, wood, stone, gold, gems, monster parts and other crafting materials you carry to one full stack each (40 for most, 20 or 10 for bulkier ones). Food, seeds, turf, tools and boss drops are left alone.
+= Taşıdığın ot, dal, odun, taş, altın, değerli taş, canavar parçaları ve diğer üretim malzemelerini birer tam yığına çıkarır (çoğu için 40, daha hacimliler için 20 veya 10). Yiyecekler, tohumlar, çim, aletler ve boss ganimetleri değişmez.
+
+Raises the sticks, clay, boards, metal ingots, plates and nails, coal, flax, cloth, leather, resin, rope and other crafting materials here to one full stack each: 64 for most, 32 for firewood, flax, cloth and nails, 16 for ingots and rope, 8 for metal plates and 128 for feathers. Food, tools, gears, blocks and ores are left alone.
+= Buradaki çubukları, kili, tahtaları, metal külçe, levha ve çivileri, kömürü, keteni, kumaşı, deriyi, reçineyi, ipi ve diğer üretim malzemelerini birer tam yığına çıkarır: çoğu için 64, yakacak odun, keten, kumaş ve çivi için 32, külçe ve ip için 16, metal levha için 8, tüy için 128. Yiyecekler, aletler, dişliler, bloklar ve cevherler değişmez.
+
+Raises the crafting materials in the backpack (metals, cloth, wood, plants, jellies and machine parts) to one full stack, which is 5 or 10 depending on the item. Potions, artifacts, notes, gear and New Game+ materials are left alone.
+= Sırt çantasındaki üretim malzemelerini (metal, kumaş, odun, bitki, jöle ve makine parçaları) eşyaya göre 5 veya 10 olan tam yığına çıkarır. İksirler, eserler, notlar, ekipman ve Yeni Oyun+ malzemeleri değişmez.

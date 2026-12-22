@@ -28764,8 +28764,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save
 = 游戏界面：Terra 代币、每颗星球的地球化改造等级、你的氧气、口渴度和生命值、游戏设置，以及背包中的原材料（带有“制作材料拉满”按钮，会填满空闲栏位，因为每件物品占一个栏位）。已在真实的游戏后期存档上检查
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save
-= 游戏界面：Will 的金币、已过天数、银行家的投资金额，以及按名称列出的背包和已装备物品及其数量和附魔等级。以 JSON 形式打开，并以同样方式写回。已在公开存档上检查
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save. Has a Max crafting materials button
+= 游戏界面：Will 的金币、已过天数、银行家的投资金额，以及按名称列出的背包和已装备物品及其数量和附魔等级。以 JSON 形式打开，并以同样方式写回。已在公开存档上检查。带有“制作材料拉满”按钮
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves
 = 游戏界面：Yagami 的金钱和 HP；会用游戏的密钥解密并保持校验和正确，其他所有数值都在树状视图中。已在 40 个公开存档上检查
@@ -29220,8 +29220,8 @@ Game screen: meat (money), level, experience, the class and resistances, the sta
 Game screen: memento souls, red souls, souls, upgrade levels, health and difficulty. .NET BinaryFormatter, read and written in place; checked on a public save
 = 游戏界面：memento souls、red souls、souls、升级等级、生命值和难度。.NET BinaryFormatter，就地读写；已在公开存档上检查
 
-Game screen: metal shards, skill points and every named resource, with level and experience shown. The save's MD5 is made again on save. Checked on public saves of the PC Complete Edition
-= 游戏界面：metal shards、技能点和每种有名称的资源，并显示等级和经验。保存时会重新生成存档的 MD5。已在 PC Complete Edition 的公开存档上检查
+Game screen: metal shards, skill points and every named resource, with level and experience shown. The save's MD5 is made again on save. Checked on public saves of the PC Complete Edition. Has a Max crafting materials button
+= 游戏界面：metal shards、技能点和每种有名称的资源，并显示等级和经验。保存时会重新生成存档的 MD5。已在 PC Complete Edition 的公开存档上检查。带有“制作材料拉满”按钮
 
 Game screen: money (both copies kept equal), unused perk points of each skill and statistics. Plain JSON; checked on a public save
 = 游戏界面：金钱（两份副本保持一致）、每项技能未使用的特技点和统计数据。纯 JSON；已在公开存档上检查
@@ -29481,8 +29481,8 @@ Game screen: the builder's level, experience, hit points, attack and defence, th
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = 游戏界面：商队的声望、补给、士气和数量，以及每位英雄的等级、击杀数和属性加成的表格。已在公开存档上检查
 
-Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save
-= 游戏界面：角色的技能经验、古代硬币、最大生命值和物品栏数量（物品名称以公开样本所能显示的为限）。纯 JSON；已在公开存档上检查
+Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts (items named as far as the public sample shows them). Plain JSON; checked on a public save. Has a Max crafting materials button
+= 游戏界面：角色的技能经验、古代硬币、最大生命值和物品栏数量（物品名称以公开样本所能显示的为限）。纯 JSON；已在公开存档上检查。带有“制作材料拉满”按钮
 
 Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing. The player screen was checked on a real save
 = 游戏界面：某个世界（.rgd）的天数、游玩时间、一天中的时间、天气和无线电塔标志。游戏模式、每个储物箱中每个堆叠的数量(带“最大制作材料”按钮),以及已学习和已研究的物品。.NET BinaryFormatter，就地读写；该世界的其他所有数值可在树状视图中编辑。已在公开存档上检查，尚未在游戏中测试 另有一个玩家文件界面(Player 文件夹中的 RGD_Users.rgd):每个世界中的生命、饥饿和口渴，以及按物品名称显示的快捷栏和背包，并带有“Max crafting materials”按钮。玩家界面已在真实存档上检查。
@@ -34101,8 +34101,8 @@ Days into the season
 Days left in the season
 = 本季剩余天数
 
-Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves
-= 游戏界面（世界会话文件）：已过天数，以及本季已过和剩余天数；玩家自己的文件：生命值、饥饿、理智、体温、潮湿度以及携带的每一堆的数量。Lua 文本就地编辑。已用公开存档检查
+Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves. Has a Max crafting materials button
+= 游戏界面（世界会话文件）：已过天数，以及本季已过和剩余天数；玩家自己的文件：生命值、饥饿、理智、体温、潮湿度以及携带的每一堆的数量。Lua 文本就地编辑。已用公开存档检查。带有“制作材料拉满”按钮
 
 The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
 = Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中编号最新的文件（洞穴分片为 Caves）。世界的已过天数，以及本季已过和剩余天数。玩家自己的文件（生命值、物品栏）会在单独的界面中打开，存档旁的 .meta 文件会在游戏再次保存前为服务器列表保留旧的天数。请先停止服务器（或游戏）。
@@ -38007,8 +38007,8 @@ Dairy
 <world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
 = %APPDATA%\VintagestoryData\Saves 中的 <世界>.vcdbs。第一位玩家的生命值和食物，以及快捷栏和背包（含包袋）中每个堆叠的数量（超过上限的堆叠可能被游戏削减）。请先关闭游戏。
 
-Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world
-= 游戏界面：第一位玩家的生命值和食物，以及快捷栏和背包（含包袋）中每个堆叠的数量（名称来自世界自带的物品列表），直接在世界数据库中修改。已在公开世界上检查
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world. Has a Max crafting materials button
+= 游戏界面：第一位玩家的生命值和食物，以及快捷栏和背包（含包袋）中每个堆叠的数量（名称来自世界自带的物品列表），直接在世界数据库中修改。已在公开世界上检查。带有“制作材料拉满”按钮
 
 # Necesse
 players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
@@ -43239,3 +43239,24 @@ Naninovel
 
 Twine
 = Twine
+
+Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone.
+= 将你拥有的每种材料补到一整组：Ridge-Wood 250，Wire 和 Sparker 100，Chillwater、Metalburn 和 Metal Vessel 50，各种根茎（Root）和 Processed Metal Block 25，机械心脏（Heart）、镜片（Lens）以及动物骨头（Bone）和毛皮（Skin）5。Blaze、Echo Shell、弹药、宝箱、交易品和收藏品保持不变。
+
+Raises the ores, ingots, metal parts, stone, wood, glass, paper, paint, alchemy powders and solutions and other crafting materials you carry to one full stack each (30 for most, 10 to 100 for the rest). Body parts, food, seeds, crops, church items and quest items are left alone.
+= 将你携带的矿石、金属锭、金属零件、石料、木材、玻璃、纸张、颜料、炼金粉末和溶液等制作材料各补到一整组（多数为 30，其余为 10 到 100）。身体部位、食物、种子、作物、教堂用品和任务物品保持不变。
+
+Raises the ores, bars, gemstones, wood, planks, fiber, slime and other plain crafting materials you carry to 9999, the game's stack size. Boss and unique materials, equipment, food and keys are left alone.
+= 将你携带的矿石、金属锭、宝石、木材、木板、纤维、黏液等普通制作材料补到 9999，即游戏的堆叠上限。首领材料和独特材料、装备、食物和钥匙保持不变。
+
+Raises every stack of steel, plasteel, uranium, jade, gold, wood, cloth, components, chemfuel, neutroamine, smokeleaf and psychoid leaves lying on the map to a full stack in the unmodded game (75 for most, 50 components, 150 chemfuel and neutroamine, 500 gold). Medicine, drugs, silver and goods without a place on the map are left alone. More goods raise the colony's wealth, and a richer colony draws bigger raids.
+= 将地图上每一堆钢铁、玻璃钢、铀、翡翠、黄金、木材、布料、零部件、化合燃料、中性胺、烟叶和精神叶补到无模组游戏的一整组（多数为 75，零部件 50，化合燃料和中性胺 150，黄金 500）。药品、成瘾品、白银以及不在地图上的物品保持不变。物资越多，殖民地财富越高，而越富有的殖民地会招来越大的袭击。
+
+Raises the grass, twigs, wood, stone, gold, gems, monster parts and other crafting materials you carry to one full stack each (40 for most, 20 or 10 for bulkier ones). Food, seeds, turf, tools and boss drops are left alone.
+= 将你携带的草、树枝、木头、石头、黄金、宝石、怪物部位等制作材料各补到一整组（多数为 40，较大件的为 20 或 10）。食物、种子、草皮、工具和首领掉落物保持不变。
+
+Raises the sticks, clay, boards, metal ingots, plates and nails, coal, flax, cloth, leather, resin, rope and other crafting materials here to one full stack each: 64 for most, 32 for firewood, flax, cloth and nails, 16 for ingots and rope, 8 for metal plates and 128 for feathers. Food, tools, gears, blocks and ores are left alone.
+= 将此处的木棍、黏土、木板、金属锭、金属板和钉子、煤、亚麻、布料、皮革、树脂、绳索等制作材料各补到一整组：多数为 64，柴火、亚麻、布料和钉子为 32，金属锭和绳索为 16，金属板为 8，羽毛为 128。食物、工具、齿轮、方块和矿石保持不变。
+
+Raises the crafting materials in the backpack (metals, cloth, wood, plants, jellies and machine parts) to one full stack, which is 5 or 10 depending on the item. Potions, artifacts, notes, gear and New Game+ materials are left alone.
+= 将背包中的制作材料（金属、布料、木材、植物、凝胶和机械零件）补到一整组，根据物品为 5 或 10。药水、文物、笔记、装备和新游戏+材料保持不变。

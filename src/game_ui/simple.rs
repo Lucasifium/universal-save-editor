@@ -93,6 +93,9 @@ pub struct List {
     pub max: Option<Max>,
 }
 
+/// Max buttons of tables: `(game screen, table title, the table's rows read as a list)`.
+const TABLE_MAX: &[(&str, &str, List)] = &[("Moonlighter", "Backpack", specs::MOONLIGHTER_BACKPACK)];
+
 /// An array of objects shown as a table, one row each (dwellers, party members…).
 pub struct Table {
     pub title: &'static str,
@@ -623,12 +626,38 @@ fn max_gear_upgrades(ui: &Ui, cx: &mut GameCtx) {
     }
 }
 
+/// The Max button of one list, with the list's title in its label where the screen has several.
+fn max_button(ui: &Ui, cx: &mut GameCtx, l: &List, many: bool) {
+    let Some(m) = &l.max else { return };
+    let tip = format!("{}{}", crate::i18n::tr_any(m.about), if m.estimate { format!(" {}", crate::i18n::tr("The cap is an estimate from community guides.")) } else { String::new() });
+    let mut label = if m.label.is_empty() { tr("Max crafting materials") } else { crate::i18n::tr_any(m.label) }.to_string();
+    if many {
+        label = format!("{label}: {}", crate::i18n::tr_any(l.title));
+    }
+    // The number only where every material goes to it.
+    if m.cap != 0 && m.caps.is_empty() {
+        label = format!("{label} ({})", m.cap);
+    }
+    if super::quick_button(ui, label, tip) {
+        apply_max(cx, l);
+    }
+}
+
+/// The item of an entry keyed by its place too ("bag 2 slot 1: ingot-copper", Vintage Story).
+fn item_part(id: &str) -> &str {
+    match id.split_once(": ") {
+        Some((place, item)) if place.starts_with("slot ") || place.starts_with("bag ") => item,
+        _ => id,
+    }
+}
+
 /// What "Max crafting materials" does on one list; returns the stacks raised.
 pub fn apply_max(cx: &mut GameCtx, l: &List) -> usize {
     let Some(m) = &l.max else { return 0 };
     let mut n = 0;
     for (id, p) in entries(cx, l) {
-        if !m.ids.contains(&id.as_str()) {
+        let id = item_part(&id);
+        if !m.ids.contains(&id) {
             continue;
         }
         let mut cap = m.caps.iter().find(|(c, _)| *c == id).map_or(m.cap, |(_, c)| *c);
@@ -820,6 +849,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     if lists_first && t.path == "/Camaraderie unlock" {
                         unlock_all_soldiers(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
                     }
+                    for l in TABLE_MAX.iter().filter(|(spec, title, _)| *spec == s.name && *title == t.title).map(|(_, _, l)| l) {
+                        max_button(ui, cx, l, false);
+                    }
                     if lists_first && t.path == "/Blades" {
                         max_gear_upgrades(ui, cx);
                     }
@@ -923,20 +955,10 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     continue;
                 }
                 panel(ui, crate::i18n::tr_any(l.title), |ui| {
-                    if let Some(m) = &l.max {
-                        let tip = format!("{}{}", crate::i18n::tr_any(m.about), if m.estimate { format!(" {}", crate::i18n::tr("The cap is an estimate from community guides.")) } else { String::new() });
+                    if l.max.is_some() {
                         // With several lists, the label names which one the action is for.
                         let many = s.lists.iter().filter(|x| x.max.is_some()).count() > 1;
-                        let base = if m.label.is_empty() { tr("Max crafting materials") } else { crate::i18n::tr_any(m.label) };
-                        let label = match (many, m.cap) {
-                            (true, 0) => format!("{}: {}", base, crate::i18n::tr_any(l.title)),
-                            (false, 0) => base.to_string(),
-                            (true, c) => format!("{}: {} ({})", base, crate::i18n::tr_any(l.title), c),
-                            (false, c) => format!("{} ({})", base, c),
-                        };
-                        if super::quick_button(ui, label, tip) {
-                            apply_max(cx, l);
-                        }
+                        max_button(ui, cx, l, many);
                     }
                     if s.name == "Monster Hunter Rise" {
                         super::mhrise::add_item(ui, cx, l);
@@ -1417,6 +1439,21 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn max_reaches_table_rows_and_items_named_by_slot() {
+        let run = |root: &Value, l: &List| -> Vec<(String, i64)> {
+            let mut cx = GameCtx { root, baseline: root, tree: None, edits: vec![], archive: None, open_entry: None };
+            apply_max(&mut cx, l);
+            cx.edits.iter().map(|(p, v)| (p.clone(), v.as_i64().unwrap())).collect()
+        };
+        let slot = |name: &str, n: i64| json!({"prefabName": "ItemStack", "name": name, "quantity": n, "enchantmentLevel": 0});
+        let will = json!({"gameSlot": {"willInventory": [slot("Iron Bar", 3), slot("Hardened Steel", 1), slot("HP Potion I", 2), slot("", 0), slot("Wires", 10)]}});
+        assert_eq!(run(&will, &TABLE_MAX[0].2), vec![("/gameSlot/willInventory/0/quantity".to_string(), 10), ("/gameSlot/willInventory/1/quantity".to_string(), 5)]);
+        let vs = json!({"Backpack": {"slot 1: gearbag": 1, "bag 1 slot 2: ingot-copper": 3, "bag 1 slot 3: stick": 57, "bag 2 slot 1: bread-flax-perfect": 2}});
+        let l = all().iter().find(|s| s.name == "Vintage Story").unwrap().lists.iter().find(|l| l.title == "Backpack").unwrap();
+        assert_eq!(run(&vs, l), vec![("/Backpack/bag 1 slot 2: ingot-copper".to_string(), 16), ("/Backpack/bag 1 slot 3: stick".to_string(), 64)]);
+    }
+
+    #[test]
     fn every_spec_detects_draws_and_maxes() {
         for (i, s) in all().iter().enumerate() {
             let root = synthetic(s);
@@ -1622,6 +1659,7 @@ pub fn texts() -> Vec<&'static str> {
             out.extend(t.cols.iter().map(|(h, _)| *h));
         }
     }
+    out.extend(TABLE_MAX.iter().filter_map(|(_, _, l)| l.max.as_ref()).map(|m| m.about));
     out.retain(|t| !t.is_empty());
     out
 }

@@ -105,6 +105,12 @@ pub fn about(game: Game) -> &'static str {
              rest the Item Transmuter uses) to 99, the most one slot holds. Key items, folios and Treasure Trove \
              trophies are separate lists and are left alone."
         }
+        Game::RimWorld => crate::i18n::tr(
+            "Raises every stack of steel, plasteel, uranium, jade, gold, wood, cloth, components, chemfuel, neutroamine, \
+             smokeleaf and psychoid leaves lying on the map to a full stack in the unmodded game (75 for most, 50 \
+             components, 150 chemfuel and neutroamine, 500 gold). Medicine, drugs, silver and goods without a place on \
+             the map are left alone. More goods raise the colony's wealth, and a richer colony draws bigger raids.",
+        ),
         _ => "",
     }
 }
@@ -131,6 +137,7 @@ pub fn stacks(game: Game, cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
         Game::Onimusha => Ok(onimusha(cx)),
         Game::Ff7Remake if cx.get("/Inventory/Materials").is_some() => Ok(counts_under(cx, "/Inventory/Materials", FF7_REBIRTH_CAP, |_| true)),
         Game::Ff7Remake => Err(crate::i18n::tr("Only Final Fantasy VII Rebirth has crafting materials.")),
+        Game::RimWorld if cx.get("/Resources").is_some() => Ok(rimworld(cx)),
         Game::YakuzaDe if super::yakuza7::is(cx.root) => Ok(super::yakuza7::material_stacks(cx)),
         _ => Err(crate::i18n::tr("This game has no crafting materials list.")),
     }
@@ -204,6 +211,23 @@ fn object_keys(cx: &GameCtx, p: &str) -> Vec<String> {
         Some(Value::Object(m)) => m.keys().cloned().collect(),
         _ => vec![],
     }
+}
+
+// ------------------------------------------------------------------ RimWorld
+
+/// Only stacks on the map: one without a position is carried by someone or part of a trader's stock.
+fn rimworld(cx: &GameCtx) -> Vec<Stack> {
+    let mut out = vec![];
+    for (cap, def) in crate::fmt::rimworld::MATERIALS.iter().flat_map(|(cap, defs)| defs.iter().map(move |d| (*cap, *d))) {
+        let base = format!("/Resources/{def}");
+        for k in object_keys(cx, &base).into_iter().filter(|k| k.starts_with("Stack at ") && !k.contains("-1000")) {
+            let p = format!("{base}/{}", pointer_escape(&k));
+            if let Some(have) = cx.int(&p) {
+                out.push(Stack { paths: vec![p], name: def.to_string(), have, cap, create: vec![] });
+            }
+        }
+    }
+    out
 }
 
 // ------------------------------------------------------------------ Terraria
@@ -802,6 +826,20 @@ mod tests {
         for m in super::ELDEN_RING {
             assert_eq!(crate::fmt::er_inv::most_carried(m), Some(999), "{m}");
         }
+    }
+
+    #[test]
+    fn rimworld_raises_stacks_on_the_map() {
+        let root = json!({"Resources": {
+            "Steel": {"Stack at (3, 0, 3)": 40, "Stack at (4, 0, 3)": 75, "Stack 3": 10},
+            "Chemfuel": {"Stack at (5, 0, 3)": 20},
+            "MedicineHerbal": {"Stack at (6, 0, 3)": 5}
+        }});
+        let mut cx = ctx(&root);
+        assert_eq!(apply(Game::RimWorld, &mut cx), 2);
+        let e = edits(&cx);
+        assert_eq!(e["/Resources/Steel/Stack at (3, 0, 3)"], 75);
+        assert_eq!(e["/Resources/Chemfuel/Stack at (5, 0, 3)"], 150);
     }
 
     #[test]

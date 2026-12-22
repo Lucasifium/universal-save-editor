@@ -114,6 +114,8 @@
 - Final Fantasy XII The Zodiac Age: new game screen. Edit gil, levels, stats, jobs, licenses, gambits and gear, and set how many of every item and piece of loot you own.
 - Noita: every spell in your wands and bag shows by name. Swap it for another, make it always cast or give it unlimited uses, and change what your flasks and pouches hold.
 - Rogue Legacy 2: new screen for gold, ore, aether, the Living Safe, the heir's class, weapon, talent, spell and traits, New Game Plus and the house rules.
+- Horizon Zero Dawn, RimWorld, Core Keeper, Graveyard Keeper, Don't Starve Together, Vintage Story and Moonlighter have a Max crafting materials button. It fills the materials you already own to a full stack in that game.
+- RimWorld: stacks of devilstrand, smokeleaf leaves and psychoid leaves now show under Other resources.
 
 ## 0.9.15
 
