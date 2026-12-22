@@ -22457,9 +22457,6 @@ Rank 0 is Rookie … 7 is Colonel (8 Brigadier with some classes). A stat sets t
 Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
 = 角色按存档保存的顺序编号（通常克劳德排第一）。游戏可能根据等级和装备重新计算最大 HP 和 MP，因此请同时提升等级和经验，才能让修改保持。
 
-Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. In Rebirth, level and AP can be changed up to the materia's top level.
-= 每颗魔晶石都会列出其槽位编号，因为存档里常有多颗同类魔晶石。已被装备的魔晶石无法移除。在《重生》中，等级和 AP 最高可改到该魔晶石的最高等级。
-
 Items and materials go up to 99. Removing frees the slot when you save. Key items, currencies, outfits, folios and trophies are shown but can't be removed. Armor and accessories someone is wearing can't be removed (in Rebirth they can't be removed at all, only changed in number).
 = 物品和材料最多 99 个。移除后，保存时会释放该栏位。关键物品、货币、服装、图鉴册和奖杯会显示，但无法移除。有人正在穿戴的护甲和饰品无法移除（在《重生》中完全无法移除，只能修改数量）。
 
@@ -43966,6 +43963,33 @@ Magic and abilities
 
 Learn all magic
 = 学会全部魔法
+
+Transmuter chips
+= 炼成芯片
+
+Folios and manuscripts
+= 技能书和秘籍
+
+Chocobo gear
+= 陆行鸟装备
+
+Queen's Blood cards
+= 女王之血卡牌
+
+Treasure Trove
+= 珍宝收藏
+
+The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
+= 游戏可能根据等级和装备重新计算最大 HP 和 MP，因此请同时提升等级和经验，才能让修改保持。
+
+Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. Level and AP go up to the materia's top level. In Remake, AP counts from the last level, so it stays below what the next level takes.
+= 每颗魔晶石都会列出其槽位编号，因为存档里常有多颗同类魔晶石。已被装备的魔晶石无法移除。等级和 AP 最高可到该魔晶石的最高等级。在《重制版》中，AP 从上一级开始计算，因此不会超过下一级所需的数值。
+
+Gil, the inventory and materia (add, remove and change amounts), weapons, party levels, HP, MP and experience. The game may recalculate max HP and MP from level and equipment when it loads.
+= 金钱（Gil）、物品栏和魔晶石（添加、删除和更改数量），武器，队伍的等级、HP、MP 和经验值。读档时游戏可能根据等级和装备重新计算最大 HP 和 MP。
+
+An added weapon has no upgrades and empty materia slots, like one you just found.
+= 添加的武器没有强化，魔晶石槽为空，就像刚获得的一样。
 
 Convictions
 = 信念
