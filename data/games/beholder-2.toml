@@ -1,0 +1,9 @@
+name = "Beholder 2"
+tab = "Evan"
+accent = [150, 60, 60]
+markers = ["/**/MONEY/_value", "/**/STATEPOINTS/_value"]
+subtitle = '''<name>.data (one file per slot) from Documents\Warm Lamp Games\Beholder 2\Saves. Money and authority. Close the game first.'''
+tiles = [
+    ["Money", "/**/MONEY/_value"],
+    ["Authority", "/**/STATEPOINTS/_value"],
+]

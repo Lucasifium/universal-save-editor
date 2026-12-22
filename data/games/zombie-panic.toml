@@ -1,0 +1,18 @@
+name = "Zombie Panic in Wonderland DX"
+tab = "Story run"
+accent = [230, 110, 160]
+kind = ".NET BinaryFormatter (DataToSave)"
+markers = ["/m_matchGameSaveData_/m_lives", "/m_characterSuitsState_"]
+subtitle = '''ZPIW_SavedData.dat from AppData\LocalLow\Akaoni Studio\Zombie Panic in Wonderland DX\SaveData. Lives, credits and ammo of the story run in progress. Close the game first.'''
+tiles = [
+    ["Lives", "/m_matchGameSaveData_/m_lives"],
+    ["Credits", "/m_matchGameSaveData_/m_credits"],
+]
+
+[[sections]]
+title = "Ammo"
+rows = [
+    ["Grenades", "/m_matchGameSaveData_/m_grenadeAmmo"],
+    ["Heavy machine gun", "/m_matchGameSaveData_/m_heavyMachinegunAmmo"],
+    ["Flamethrower", "/m_matchGameSaveData_/m_flamethrowerAmmo"],
+]

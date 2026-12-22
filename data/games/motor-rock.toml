@@ -1,0 +1,17 @@
+name = "Motor Rock"
+tab = "Driver"
+accent = [210, 100, 40]
+kind = "XML"
+markers = ["/profile/humans/human0/money", "/profile/planet0/pass"]
+subtitle = '''profile1.xml from <game folder>\Profile. Money and points. Close the game first.'''
+tiles = [
+    ["Money", "/profile/humans/human0/money"],
+    ["Points", "/profile/humans/human0/points"],
+]
+
+[[sections]]
+title = "Driver"
+rows = [
+    ["Money", "/profile/humans/human0/money"],
+    ["Points", "/profile/humans/human0/points"],
+]

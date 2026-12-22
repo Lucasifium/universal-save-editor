@@ -1,0 +1,20 @@
+name = "UFO: Aftermath"
+tab = "Soldiers"
+accent = [90, 150, 90]
+kind = "UFO: Aftermath save"
+markers = ["/Soldiers"]
+subtitle = '''*.vfs (one file per save, named after it) from <game folder>\Profiles\<profile>\Saves. Stats and experience of every soldier, and the items in storage. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Soldiers"
+path = "/Soldiers"
+name = ["/Name"]
+cols = [["Experience", "/Experience"], ["Strength", "/Strength"], ["Agility", "/Agility"], ["Dexterity", "/Dexterity"], ["Willpower", "/Willpower"], ["Intelligence", "/Intelligence"], ["Perception", "/Perception"]]
+
+[[lists]]
+title = "Storage"
+path = "/Storage"
+shape = "array"
+id_key = "Item"
+qty_keys = ["Amount"]

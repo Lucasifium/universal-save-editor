@@ -1,0 +1,121 @@
+name = "Sea Dogs: To Each His Own"
+tab = "Captain"
+accent = [170, 70, 60]
+kind = "Sea Dogs: To Each His Own save"
+markers = ["/Captain/Money"]
+subtitle = '''<save> (one file per save, named after it) from <game folder>\SAVE. Money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo. Close the game first.'''
+tiles = [
+    ["Money", "/Captain/Money"],
+    ["Level", "/Captain/Level"],
+    ["Health", "/Captain/Health"],
+]
+
+[[sections]]
+title = "Captain"
+rows = [
+    ["Money", "/Captain/Money"],
+    ["Doubloons", "/Captain/Doubloons"],
+    ["Level", "/Captain/Level"],
+    ["Experience", "/Captain/Experience"],
+    ["Reputation", "/Captain/Reputation"],
+    ["Health", "/Captain/Health"],
+    ["Skill points", "/Captain/Skill points"],
+    ["Attribute points", "/Captain/Attribute points"],
+    ["Personal ability points", "/Captain/Personal ability points"],
+    ["Ship ability points", "/Captain/Ship ability points"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Light weapons", "/Skills/Light weapons"],
+    ["Medium weapons", "/Skills/Medium weapons"],
+    ["Heavy weapons", "/Skills/Heavy weapons"],
+    ["Pistols", "/Skills/Pistols"],
+    ["Luck", "/Skills/Luck"],
+    ["Leadership", "/Skills/Leadership"],
+    ["Commerce", "/Skills/Commerce"],
+    ["Accuracy", "/Skills/Accuracy"],
+    ["Cannons", "/Skills/Cannons"],
+    ["Sailing", "/Skills/Sailing"],
+    ["Repair", "/Skills/Repair"],
+    ["Grappling", "/Skills/Grappling"],
+    ["Defense", "/Skills/Defense"],
+    ["Stealth", "/Skills/Stealth"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Attributes/Strength"],
+    ["Perception", "/Attributes/Perception"],
+    ["Endurance", "/Attributes/Endurance"],
+    ["Charisma", "/Attributes/Charisma"],
+    ["Intellect", "/Attributes/Intellect"],
+    ["Agility", "/Attributes/Agility"],
+    ["Luck", "/Attributes/Luck"],
+]
+
+[[sections]]
+title = "Ship"
+rows = [
+    ["Hull", "/Ship/Hull"],
+    ["Sails", "/Ship/Sails"],
+    ["Crew", "/Ship/Crew"],
+    ["Crew morale", "/Ship/Crew morale"],
+    ["Sailors' experience", "/Ship/Sailors' experience"],
+    ["Cannoneers' experience", "/Ship/Cannoneers' experience"],
+    ["Soldiers' experience", "/Ship/Soldiers' experience"],
+]
+
+[[sections]]
+title = "Cargo"
+rows = [
+    ["Cannonballs", "/Cargo/Cannonballs"],
+    ["Grapeshot", "/Cargo/Grapeshot"],
+    ["Chain shot", "/Cargo/Chain shot"],
+    ["Bombs", "/Cargo/Bombs"],
+    ["Gunpowder", "/Cargo/Gunpowder"],
+    ["Weapons", "/Cargo/Weapons"],
+    ["Food", "/Cargo/Food"],
+    ["Medicine", "/Cargo/Medicine"],
+    ["Sailcloth", "/Cargo/Sailcloth"],
+    ["Planks", "/Cargo/Planks"],
+    ["Bricks", "/Cargo/Bricks"],
+    ["Ropes", "/Cargo/Ropes"],
+    ["Ship silk", "/Cargo/Ship silk"],
+    ["Chocolate", "/Cargo/Chocolate"],
+    ["Coffee", "/Cargo/Coffee"],
+    ["Tobacco", "/Cargo/Tobacco"],
+    ["Sugar", "/Cargo/Sugar"],
+    ["Wheat", "/Cargo/Wheat"],
+    ["Wine", "/Cargo/Wine"],
+    ["Rum", "/Cargo/Rum"],
+    ["Ale", "/Cargo/Ale"],
+    ["Cotton", "/Cargo/Cotton"],
+    ["Linen", "/Cargo/Linen"],
+    ["Leather", "/Cargo/Leather"],
+    ["Silk", "/Cargo/Silk"],
+    ["Clothes", "/Cargo/Clothes"],
+    ["Ebony", "/Cargo/Ebony"],
+    ["Mahogany", "/Cargo/Mahogany"],
+    ["Sandalwood", "/Cargo/Sandalwood"],
+    ["Cinnamon", "/Cargo/Cinnamon"],
+    ["Copra", "/Cargo/Copra"],
+    ["Paprika", "/Cargo/Paprika"],
+    ["Fruit", "/Cargo/Fruit"],
+    ["Gold", "/Cargo/Gold"],
+    ["Silver", "/Cargo/Silver"],
+]
+
+[[sections]]
+title = "Items"
+rows = [
+    ["Healing potions", "/Items/Healing potions"],
+    ["Elixirs", "/Items/Elixirs"],
+    ["Antidotes", "/Items/Antidotes"],
+    ["Mixtures", "/Items/Mixtures"],
+    ["Bottles of rum", "/Items/Bottles of rum"],
+    ["Bullets", "/Items/Bullets"],
+    ["Gunpowder", "/Items/Gunpowder"],
+]

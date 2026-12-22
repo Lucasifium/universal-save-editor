@@ -13,7 +13,7 @@ enum Kind {
     Bool,
     /// The amount inside a `to_big({[1] = 25, },1)`, as Balatro's big-number mods write one.
     Big,
-    /// A whole table that may gain or lose entries (a Balatro card).
+    /// A whole table that may gain or lose entries (a Balatro card, an Into the Breach store).
     Table,
 }
 
@@ -32,9 +32,13 @@ struct Entry {
     value: (usize, usize),
 }
 
-/// Where a table's entries go: just past its opening brace, and every entry by its key.
+/// Where a table's entries go: just past its opening brace, its closing brace, and every entry
+/// by its key.
 struct Place {
     open: usize,
+    close: usize,
+    /// No entry has its key written out: `{"a", "b"}`.
+    list: bool,
     entries: HashMap<String, Entry>,
 }
 
@@ -48,6 +52,14 @@ struct P<'a> {
     places: Option<HashMap<String, Place>>,
     /// Where the amount of the `to_big(...)` just read lies.
     amount: Option<(usize, usize)>,
+    /// Whether a value may be a call, `Point( 1, 2 )`.
+    calls: bool,
+}
+
+impl<'a> P<'a> {
+    fn new(s: &'a [u8], i: usize) -> Self {
+        P { s, i, spans: vec![], editable: HashMap::new(), depth: 0, places: None, amount: None, calls: false }
+    }
 }
 
 impl P<'_> {
@@ -160,6 +172,7 @@ impl P<'_> {
                     self.code()?;
                     (Value::Null, None)
                 }
+                Some(name) if self.calls && self.s.get(self.i) == Some(&b'(') => return self.call(ptr, name),
                 _ => return Err("unsupported value".into()),
             },
         };
@@ -232,20 +245,66 @@ impl P<'_> {
         }
     }
 
+    /// `Point( 1, 2 )` as `{ Point: { 1: 1, 2: 2 } }`.
+    fn call(&mut self, ptr: &str, name: &str) -> Result<Value, String> {
+        let start = self.i;
+        let args = self.entries(&child(ptr, name), b')')?;
+        if let Some(places) = &mut self.places {
+            let entry = Entry { start, end: self.i, value: (start, self.i) };
+            places.insert(ptr.to_string(), Place { open: start, close: self.i, list: false, entries: HashMap::from([(name.to_string(), entry)]) });
+        }
+        Ok(Value::Object(Map::from_iter([(name.to_string(), args)])))
+    }
+
     fn table(&mut self, ptr: &str) -> Result<Value, String> {
+        self.entries(ptr, b'}')
+    }
+
+    /// Several assignments in a row, `GameData = { ... } RegionData = { ... }` (an Into the
+    /// Breach run): one table of them all.
+    fn globals(&mut self) -> Result<Value, String> {
+        self.calls = true;
+        let mut root = Map::new();
+        if let Some(places) = &mut self.places {
+            places.insert(String::new(), Place { open: self.i, close: self.i, list: false, entries: HashMap::new() });
+        }
+        loop {
+            self.ws();
+            let start = self.i;
+            if start == self.s.len() {
+                return Ok(Value::Object(root));
+            }
+            let name = self.ident().ok_or("expected a name")?;
+            if !self.eat(b'=') || !self.eat(b'{') || root.contains_key(&name) {
+                return Err("expected a table".into());
+            }
+            self.i -= 1;
+            let from = self.i;
+            let v = self.table(&child("", &name))?;
+            let entry = Entry { start, end: self.i, value: (from, self.i) };
+            if let Some(place) = self.places.as_mut().and_then(|p| p.get_mut("")) {
+                place.entries.insert(name.clone(), entry);
+            }
+            root.insert(name, v);
+        }
+    }
+
+    /// What stands between a brace or bracket and `close`.
+    fn entries(&mut self, ptr: &str, close: u8) -> Result<Value, String> {
         self.depth += 1;
         if self.depth > 200 {
             return Err("tables nested too deeply".into());
         }
-        self.i += 1; // {
+        self.i += 1; // { or (
         let mut map = Map::new();
         if let Some(places) = &mut self.places {
-            places.insert(ptr.to_string(), Place { open: self.i, entries: HashMap::new() });
+            places.insert(ptr.to_string(), Place { open: self.i, close: self.i, list: true, entries: HashMap::new() });
         }
         let mut pos = 1;
+        let mut list = true;
         loop {
             self.ws();
-            if self.eat(b'}') {
+            if self.eat(close) {
                 break;
             }
             let save = self.i;
@@ -271,6 +330,7 @@ impl P<'_> {
                     }
                 }
             };
+            list &= key.is_none();
             let key = key.unwrap_or_else(|| {
                 pos += 1;
                 (pos - 1).to_string()
@@ -290,11 +350,15 @@ impl P<'_> {
             }
             if !more {
                 self.ws();
-                if !self.eat(b'}') {
+                if !self.eat(close) {
                     return Err("expected , or }".into());
                 }
                 break;
             }
+        }
+        if let Some(place) = self.places.as_mut().and_then(|p| p.get_mut(ptr)) {
+            place.close = self.i - 1;
+            place.list = list;
         }
         self.depth -= 1;
         Ok(Value::Object(map))
@@ -358,6 +422,17 @@ fn lua_key(k: &str) -> String {
 /// Patches that turn the table at `ptr` from `old` into `new`, touching only what differs.
 fn table_patches(places: &HashMap<String, Place>, ptr: &str, old: &Map<String, Value>, new: &Map<String, Value>, p: &mut Patches) -> Result<(), String> {
     let place = places.get(ptr).ok_or("a table moved")?;
+    // A plain list that grew or shrank is written out as one again.
+    let numbered = (1..=new.len()).all(|n| new.contains_key(&n.to_string()));
+    if place.list && numbered && old.len() != new.len() {
+        let mut text = String::new();
+        for n in 1..=new.len() {
+            text.push_str(&lua_text(&new[&n.to_string()])?);
+            text.push_str(", ");
+        }
+        p.add(place.open, place.close, text.into_bytes());
+        return Ok(());
+    }
     let mut added = String::new();
     for (k, v) in new {
         match old.get(k) {
@@ -398,6 +473,8 @@ fn table_patches(places: &HashMap<String, Place>, ptr: &str, old: &Map<String, V
 struct LuaBackend {
     raw: String,
     spans: Vec<Span>,
+    /// The file is several assignments in a row.
+    globals: bool,
 }
 
 impl LuaBackend {
@@ -411,9 +488,11 @@ impl Backend for LuaBackend {
         let mut p = Patches::default();
         if self.table_changed(changes) {
             let (start, _) = head(&self.raw).ok_or("not a Lua table")?;
-            let mut r = P { s: self.raw.as_bytes(), i: start, spans: vec![], editable: HashMap::new(), depth: 0, places: Some(HashMap::new()), amount: None };
+            let mut r = P::new(self.raw.as_bytes(), if self.globals { 0 } else { start });
+            r.places = Some(HashMap::new());
             r.ws();
-            let (Value::Object(old), Value::Object(new)) = (r.table("")?, view) else { return Err("not a Lua table".into()) };
+            let old = if self.globals { r.globals()? } else { r.table("")? };
+            let (Value::Object(old), Value::Object(new)) = (old, view) else { return Err("not a Lua table".into()) };
             table_patches(&r.places.unwrap_or_default(), "", &old, new, &mut p)?;
             return p.apply(self.raw.as_bytes());
         }
@@ -540,10 +619,16 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
         return Err("not a Lua table".into());
     };
     let s = text.as_bytes();
-    let mut p = P { s, i: start, spans: vec![], editable: HashMap::new(), depth: 0, places: None, amount: None };
+    let mut p = P::new(s, start);
     p.ws();
-    let root = p.table("")?;
+    let mut root = p.table("")?;
     p.ws();
+    let assigned = !text.trim_start().starts_with("return");
+    let globals = name.is_none() && assigned && s.get(p.i).is_some_and(u8::is_ascii_alphabetic);
+    if globals {
+        p = P::new(s, 0);
+        root = p.globals()?;
+    }
     if let Some(name) = name {
         // `return <name>` closes the `local` form.
         let rest = &text[p.i..];
@@ -557,8 +642,15 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
         return Err("unexpected text after the table".into());
     }
     balatro_cards(&root, &mut p.spans, &mut p.editable);
+    for ptr in ["/SquadData", "/pilots"] {
+        // Into the Breach: what the squad holds, and the pilots found so far.
+        if root.pointer(ptr).is_some_and(Value::is_object) && (globals || root.get("stat_tracker").is_some()) {
+            p.editable.insert(ptr.to_string(), p.spans.len());
+            p.spans.push(Span { start: 0, end: 0, kind: Kind::Table });
+        }
+    }
     dont_starve_tables(&root, "/playerinfo/data", &mut p.spans, &mut p.editable);
-    let backend = LuaBackend { raw: text.to_string(), spans: p.spans };
+    let backend = LuaBackend { raw: text.to_string(), spans: p.spans, globals };
     Ok(TreeDoc::new(root, p.editable, "Lua table", Box::new(backend)))
 }
 
@@ -609,7 +701,7 @@ pub fn parse_dst_session(text: &str) -> Result<TreeDoc, String> {
         return Err("not a Don't Starve Together session".into());
     }
     let s = text.as_bytes();
-    let mut p = P { s, i: 0, spans: vec![], editable: HashMap::new(), depth: 0, places: None, amount: None };
+    let mut p = P::new(s, 0);
     let mut root = Map::new();
     let mut pending: HashMap<String, (Value, HashMap<String, usize>)> = HashMap::new();
     loop {
@@ -694,7 +786,7 @@ pub fn parse_dst_session(text: &str) -> Result<TreeDoc, String> {
             _ => return Err(format!("unexpected statement {name}")),
         }
     }
-    let backend = LuaBackend { raw: text.to_string(), spans: p.spans };
+    let backend = LuaBackend { raw: text.to_string(), spans: p.spans, globals: false };
     Ok(TreeDoc::new(Value::Object(root), p.editable, "Don't Starve Together session", Box::new(backend)))
 }
 
@@ -772,7 +864,7 @@ pub fn parse_dst_player(d: &[u8]) -> Result<TreeDoc, String> {
     let (text, tail) = dst_player_text(d).ok_or("not a Don't Starve Together player file")?;
     let mut doc_parts = {
         let s = text.as_bytes();
-        let mut p = P { s, i: 6, spans: vec![], editable: HashMap::new(), depth: 0, places: None, amount: None };
+        let mut p = P::new(s, 6);
         p.ws();
         let root = p.table("")?;
         p.ws();
@@ -783,13 +875,46 @@ pub fn parse_dst_player(d: &[u8]) -> Result<TreeDoc, String> {
     };
     dont_starve_tables(&doc_parts.0, "/data", &mut doc_parts.2, &mut doc_parts.1);
     let counts = doc_parts.1.iter().filter(|(p, _)| p.ends_with("/data/stackable/stack")).map(|(_, l)| *l).collect();
-    let backend = DstPlayerBackend { lua: LuaBackend { raw: text.to_string(), spans: doc_parts.2 }, tail: tail.to_vec(), counts };
+    let backend = DstPlayerBackend { lua: LuaBackend { raw: text.to_string(), spans: doc_parts.2, globals: false }, tail: tail.to_vec(), counts };
     Ok(TreeDoc::new(doc_parts.0, doc_parts.1, DST_PLAYER, Box::new(backend)))
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn several_tables_with_calls() {
+        let t = "GameData = {[\"network\"] = 5, [\"seed\"] = 7, \n}\n\n";
+        let t = format!("{t}GAME = {{ [\"at\"] = Point( 0, 2 ), }}\n\nSquadData = {{\n[\"money\"] = 1, [\"reward\"] = {{CreateEffect({{weapon = \"Prime_Shift\",money = -2,}}), }},\n[\"storage_size\"] = 4, [\"storage_3\"] = {{}},\n}}\n \n\n");
+        let mut doc = parse(&t).unwrap();
+        assert_eq!(doc.view.pointer("/GAME/at/Point/2"), Some(&Value::from(2)));
+        assert_eq!(doc.view.pointer("/SquadData/reward/1/CreateEffect/1/weapon"), Some(&Value::from("Prime_Shift")));
+        assert_eq!(doc.to_bytes().unwrap(), t.as_bytes());
+        doc.set("/GameData/network", Value::from(7)).unwrap();
+        doc.set("/SquadData/money", Value::from(9)).unwrap();
+        let mut squad = doc.view["SquadData"].clone();
+        squad["storage_3"] = serde_json::json!({ "weapon": "Prime_Spear" });
+        squad["storage_4"] = serde_json::json!({});
+        squad["storage_size"] = Value::from(5);
+        doc.set("/SquadData", squad).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert!(out.contains("[\"network\"] = 7, [\"seed\"] = 7") && out.contains("[\"money\"] = 9, [\"reward\"] = {CreateEffect({weapon = \"Prime_Shift\",money = -2,}), }"));
+        assert!(out.contains("[\"storage_size\"] = 5, [\"storage_3\"] = {[\"weapon\"]=\"Prime_Spear\",}"));
+        assert_eq!(parse(&out).unwrap().view, doc.view);
+        assert!(parse("A = { x = Point(1) } B").is_err() && parse("A = { x = Point(1) }").is_err());
+    }
+
+    #[test]
+    fn a_plain_list_stays_one() {
+        let t = "Profile = {\n[\"pilots\"] = {\"Pilot_Original\", \"Pilot_Miner\", },\n[\"stat_tracker\"] = {[\"games\"] = 7, }, }\n";
+        let mut doc = parse(t).unwrap();
+        doc.set("/pilots", serde_json::json!({ "1": "Pilot_Original", "2": "Pilot_Miner", "3": "Pilot_Rock" })).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(out, t.replace("Miner\", ", "Miner\", \"Pilot_Rock\", "));
+        doc.set("/pilots", serde_json::json!({ "1": "Pilot_Original" })).unwrap();
+        assert!(String::from_utf8(doc.to_bytes().unwrap()).unwrap().contains("= {\"Pilot_Original\", },"));
+    }
 
     #[test]
     fn dst_session() {

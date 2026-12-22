@@ -747,6 +747,1724 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+# data/games, indies 13
+
+*.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.
+= *.vfs (un fichier par sauvegarde, qui porte son nom) dans <dossier du jeu>\Profiles\<profil>\Saves. Ressources, objets en réserve et expérience de chaque soldat. Fermez d'abord le jeu.
+
+*.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Stats and experience of every soldier, and the items in storage. Close the game first.
+= *.vfs (un fichier par sauvegarde, qui porte son nom) dans <dossier du jeu>\Profiles\<profil>\Saves. Caractéristiques et expérience de chaque soldat, et les objets en réserve. Fermez d'abord le jeu.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo. Close the game first.
+= <sauvegarde> (un fichier par sauvegarde, qui porte son nom) dans <dossier du jeu>\SAVE. Argent, doublons, réputation, santé, compétences, attributs, le navire, son équipage et sa cargaison. Fermez d'abord le jeu.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, reputation, health, skills, attributes, the ship, its crew and cargo. Close the game first.
+= <sauvegarde> (un fichier par sauvegarde, qui porte son nom) dans <dossier du jeu>\SAVE. Argent, niveau, réputation, santé, compétences, attributs, le navire, son équipage et sa cargaison. Fermez d'abord le jeu.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, reputation, skill points, all ten skills, the ship and its cargo. Close the game first.
+= <sauvegarde> (un fichier par sauvegarde, qui porte son nom) dans <dossier du jeu>\SAVE. Argent, niveau, réputation, points de compétence, les dix compétences, le navire et sa cargaison. Fermez d'abord le jeu.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, skill points, all eleven skills, the ship and its cargo. Close the game first.
+= <sauvegarde> (un fichier par sauvegarde, qui porte son nom) dans <dossier du jeu>\SAVE. Argent, niveau, points de compétence, les onze compétences, le navire et sa cargaison. Fermez d'abord le jeu.
+
+Ale
+= Ale
+
+Bottles of rum
+= Bouteilles de rhum
+
+Bricks
+= Briques
+
+Cannonballs
+= Boulets de canon
+
+Cannoneers' experience
+= Expérience des canonniers
+
+Cannons
+= Canons
+
+Chain shot
+= Boulets ramés
+
+Cinnamon
+= Cannelle
+
+Clothes
+= Vêtements
+
+Commerce
+= Commerce
+
+Copra
+= Coprah
+
+Cotton
+= Coton
+
+Crew morale
+= Moral de l'équipage
+
+Ebony
+= Ébène
+
+Elixirs
+= Élixirs
+
+Fencing
+= Escrime
+
+Game screen: money and points
+= Écran de jeu : argent et points
+
+Game screen: money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo
+= Écran de jeu : argent, doublons, réputation, santé, compétences, attributs, le navire, son équipage et sa cargaison
+
+Game screen: money, level, reputation, health, skills, attributes, the ship, its crew and cargo
+= Écran de jeu : argent, niveau, réputation, santé, compétences, attributs, le navire, son équipage et sa cargaison
+
+Game screen: money, level, reputation, skill points, all ten skills, the ship and its cargo
+= Écran de jeu : argent, niveau, réputation, points de compétence, les dix compétences, le navire et sa cargaison
+
+Game screen: money, level, skill points, all eleven skills, the ship and its cargo
+= Écran de jeu : argent, niveau, points de compétence, les onze compétences, le navire et sa cargaison
+
+Game screen: money, skill points, level-ups and totals
+= Écran de jeu : argent, points de compétence, montées de niveau et totaux
+
+Game screen: resources, the items in storage and the experience of every soldier
+= Écran de jeu : ressources, objets en réserve et expérience de chaque soldat
+
+Game screen: stats and experience of every soldier, and the items in storage
+= Écran de jeu : caractéristiques et expérience de chaque soldat, et les objets en réserve
+
+Grapeshot
+= Mitraille
+
+Grappling
+= Abordage
+
+Gunpowder
+= Poudre à canon
+
+Level-ups
+= Montées de niveau
+
+Mahogany
+= Acajou
+
+Medium weapons
+= Armes moyennes
+
+Mixtures
+= Mixtures
+
+Paprika
+= Paprika
+
+Personal ability points
+= Points de capacité personnels
+
+Planks
+= Planches
+
+Resources (cyborgs)
+= Ressources (cyborgs)
+
+Resources (humans)
+= Ressources (humains)
+
+Resources (psionics)
+= Ressources (psioniques)
+
+Ropes
+= Cordages
+
+Rum
+= Rhum
+
+Sailcloth
+= Toile à voile
+
+Sailing
+= Navigation
+
+Sailors' experience
+= Expérience des matelots
+
+Sails
+= Voiles
+
+Sandalwood
+= Bois de santal
+
+Ship ability points
+= Points de capacité du navire
+
+Ship silk
+= Soie de marine
+
+Ships boarded
+= Navires abordés
+
+Soldiers' experience
+= Expérience des soldats
+
+Story stage
+= Étape de l'histoire
+
+Sugar
+= Sucre
+
+Tobacco
+= Tabac
+
+Wheat
+= Blé
+
+Wine
+= Vin
+
+profile1.xml from <game folder>\\Profile. Money and points. Close the game first.
+= profile1.xml dans <dossier du jeu>\Profile. Argent et points. Fermez d'abord le jeu.
+
+save0000 (one folder per slot) from <game folder>\\Save. Money, skill points, level-ups and totals. Close the game first.
+= save0000 (un dossier par emplacement) dans <dossier du jeu>\Save. Argent, points de compétence, montées de niveau et totaux. Fermez d'abord le jeu.
+
+# data/games, indies 12
+
+Game screen: condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack
+= Écran de jeu : état, faim, soif, fatigue et froid, points de compétence, et quantités de matériaux, munitions et médicaments du sac à dos
+
+10.cfg (one file per mission; the highest number is the newest) from Documents\\AlienShooter2 Conscription Saves\\Saves\\Profile0 or <game folder>\\Saves\\Profile0. Money, experience, skill points and every skill, saved at the start of each mission. Close the game first.
+= 10.cfg (un fichier par mission ; le numéro le plus élevé est le plus récent) dans Documents\AlienShooter2 Conscription Saves\Saves\Profile0 ou <dossier du jeu>\Saves\Profile0. Argent, expérience, points de compétence et toutes les compétences, sauvegardés au début de chaque mission. Fermez d'abord le jeu.
+
+Ability points to spend
+= Points de capacité à dépenser
+
+Acid
+= Acide
+
+Amber vials
+= Fioles d'ambre
+
+Armor pieces
+= Pièces d'armure
+
+AutoSave.sav from Documents\\My Games\\Styx\\Save. Skill points, vials, sand, acid and throwing knives, up to 9 of each. Close the game first.
+= AutoSave.sav dans Documents\My Games\Styx\Save. Points de compétence, fioles, sable, acide et couteaux de lancer, jusqu'à 9 de chaque. Fermez d'abord le jeu.
+
+Backpack, save slot 2
+= Sac à dos, emplacement 2
+
+Backpack, save slot 3
+= Sac à dos, emplacement 3
+
+Baller Bucks
+= Baller Bucks
+
+Blue notes
+= Notes bleues
+
+Carcass harvesting
+= Dépeçage
+
+Career level
+= Niveau de carrière
+
+Charged attack
+= Attaque chargée
+
+Coins earned
+= Pièces gagnées
+
+Coins spent
+= Pièces dépensées
+
+Crashes with other cars
+= Collisions avec d'autres voitures
+
+Default.sav from AppData\\LocalLow\\WayForward Technologies\\River City Girls 2\\_savedata. Money and experience of all six fighters for each save slot, difficulty and New Game+. Close the game first.
+= Default.sav dans AppData\LocalLow\WayForward Technologies\River City Girls 2\_savedata. Argent et expérience des six combattants pour chaque emplacement, difficulté et Nouvelle partie+. Fermez d'abord le jeu.
+
+Deliveries
+= Livraisons
+
+Deliveries until the next hire
+= Livraisons avant la prochaine embauche
+
+Deliveries without damage in a row
+= Livraisons sans dégâts d'affilée
+
+Distance in a convoy
+= Distance en convoi
+
+Distance with cargo
+= Distance avec chargement
+
+Dive kick
+= Coup de pied plongeant
+
+Double jump
+= Double saut
+
+Earth armor
+= Armure de terre
+
+Earth armor upgraded
+= Armure de terre améliorée
+
+Electric armor
+= Armure électrique
+
+Electric armor upgraded
+= Armure électrique améliorée
+
+Emergency calls
+= Appels d'urgence
+
+Energy weapons
+= Armes à énergie
+
+Experience in this level
+= Expérience dans ce niveau
+
+Fifth fighter
+= Cinquième combattant
+
+Fifth fighter, save slot 2
+= Cinquième combattant, emplacement 2
+
+Fifth fighter, save slot 3
+= Cinquième combattant, emplacement 3
+
+Fines paid
+= Amendes payées
+
+Fire armor
+= Armure de feu
+
+Fire armor upgraded
+= Armure de feu améliorée
+
+Fire starting
+= Allumage de feu
+
+Friendly fire
+= Tir allié
+
+Fuel used (liters)
+= Carburant consommé (litres)
+
+Game screen: Baller Bucks, Golden Bucks and experience
+= Écran de jeu : Baller Bucks, Golden Bucks et expérience
+
+Game screen: ability points and experience of all four heroes, and salvage
+= Écran de jeu : points de capacité et expérience des quatre héros, et récupération
+
+Game screen: level, experience, stats, coins and ammo for each save slot
+= Écran de jeu : niveau, expérience, caractéristiques, pièces et munitions de chaque emplacement
+
+Game screen: money and experience of all six fighters for each save slot, difficulty and New Game+
+= Écran de jeu : argent et expérience des six combattants pour chaque emplacement, difficulté et Nouvelle partie+
+
+Game screen: money, career level, the truck's odometer and fuel, and totals
+= Écran de jeu : argent, niveau de carrière, kilométrage et carburant du camion, et totaux
+
+Game screen: money, cows, difficulty and the farm's totals
+= Écran de jeu : argent, vaches, difficulté et totaux de la ferme
+
+Game screen: money, experience, skill points and every skill, saved at the start of each mission
+= Écran de jeu : argent, expérience, points de compétence et toutes les compétences, sauvegardés au début de chaque mission
+
+Game screen: money, health and magic upgrades, notes, armor and moves
+= Écran de jeu : argent, améliorations de santé et de magie, notes, armures et mouvements
+
+Game screen: money, loan, difficulty and the farm's totals
+= Écran de jeu : argent, prêt, difficulté et totaux de la ferme
+
+Game screen: money, points and totals
+= Écran de jeu : argent, points et totaux
+
+Game screen: money, police attention and deliveries until the next hire
+= Écran de jeu : argent, attention de la police et livraisons avant la prochaine embauche
+
+Game screen: skill points, vials, sand, acid and throwing knives, up to 9 of each
+= Écran de jeu : points de compétence, fioles, sable, acide et couteaux de lancer, jusqu'à 9 de chaque
+
+Game screen: the coins you spend on characters, costumes and modes
+= Écran de jeu : les pièces à dépenser en personnages, costumes et modes
+
+Game screen: upgrade points and experience
+= Écran de jeu : points d'amélioration et expérience
+
+Gas station visits
+= Passages à la station-service
+
+Golden Bucks
+= Golden Bucks
+
+GothamKnights.sav from %LOCALAPPDATA%\\WB Games\\Gotham Knights\\Steam\\Saved\\SaveGames. Ability points and experience of all four heroes, and salvage. Close the game first.
+= GothamKnights.sav dans %LOCALAPPDATA%\WB Games\Gotham Knights\Steam\Saved\SaveGames. Points de capacité et expérience des quatre héros, et récupération. Fermez d'abord le jeu.
+
+Gunsmithing
+= Armurerie
+
+Health vials
+= Fioles de santé
+
+Hired drivers
+= Chauffeurs embauchés
+
+Ice fishing
+= Pêche sur glace
+
+Income from deliveries
+= Revenus des livraisons
+
+Light armor upgraded
+= Armure de lumière améliorée
+
+Light pieces
+= Fragments de lumière
+
+Liters
+= Litres
+
+Machine guns
+= Mitrailleuses
+
+Mending
+= Raccommodage
+
+Money spent on fuel
+= Argent dépensé en carburant
+
+NBA2KPlaygrounds2.sav from %LOCALAPPDATA%\\NBAPlaygrounds2\\Saved\\SaveGames. Baller Bucks, Golden Bucks and experience. Close the game first.
+= NBA2KPlaygrounds2.sav dans %LOCALAPPDATA%\NBAPlaygrounds2\Saved\SaveGames. Baller Bucks, Golden Bucks et expérience. Fermez d'abord le jeu.
+
+NineYearsSaveLog1.sf (one file per slot) from AppData\\LocalLow\\Halberd Studios\\9 Years of Shadows\\SaveData. Money, health and magic upgrades, notes, armor and moves. Close the game first.
+= NineYearsSaveLog1.sf (un fichier par emplacement) dans AppData\LocalLow\Halberd Studios\9 Years of Shadows\SaveData. Argent, améliorations de santé et de magie, notes, armures et mouvements. Fermez d'abord le jeu.
+
+Odometer
+= Compteur kilométrique
+
+Police attention
+= Attention de la police
+
+Quick heal
+= Soin rapide
+
+Red light fines
+= Amendes pour feu rouge
+
+Red notes
+= Notes rouges
+
+Revolver
+= Revolver
+
+Rocket launchers
+= Lance-roquettes
+
+Salvage
+= Récupération
+
+Sand
+= Sable
+
+SaveData.zsav from AppData\\LocalLow\\AntKarlovGames\\Zombotron\\Saves. Level, experience, stats, coins and ammo for each save slot. Close the game first.
+= SaveData.zsav dans AppData\LocalLow\AntKarlovGames\Zombotron\Saves. Niveau, expérience, caractéristiques, pièces et munitions de chaque emplacement. Fermez d'abord le jeu.
+
+SaveFile from <game folder>\\nslt_Data\\SavesDir. Coins, lives and points. Close the game first.
+= SaveFile dans <dossier du jeu>\nslt_Data\SavesDir. Pièces, vies et points. Fermez d'abord le jeu.
+
+Service visits
+= Passages à l'atelier
+
+Sixth fighter
+= Sixième combattant
+
+Sixth fighter, save slot 2
+= Sixième combattant, emplacement 2
+
+Sixth fighter, save slot 3
+= Sixième combattant, emplacement 3
+
+Throwing knives
+= Couteaux de lancer
+
+Total distance
+= Distance totale
+
+Upgraded shot
+= Tir amélioré
+
+Uppercut
+= Uppercut
+
+Water armor
+= Armure d'eau
+
+Water armor upgraded
+= Armure d'eau améliorée
+
+careerSavegame.xml (one folder per slot) from Documents\\My Games\\FarmingSimulator2011. Money, cows, difficulty and the farm's totals. Close the game first.
+= careerSavegame.xml (un dossier par emplacement) dans Documents\My Games\FarmingSimulator2011. Argent, vaches, difficulté et totaux de la ferme. Fermez d'abord le jeu.
+
+careerSavegame.xml (one folder per slot) from Documents\\My Games\\FarmingSimulator2013. Money, loan, difficulty and the farm's totals. Close the game first.
+= careerSavegame.xml (un dossier par emplacement) dans Documents\My Games\FarmingSimulator2013. Argent, prêt, difficulté et totaux de la ferme. Fermez d'abord le jeu.
+
+data.sav from AppData\\LocalLow\\sebagamesdev\\fightnrage\\savedata. The coins you spend on characters, costumes and modes. Close the game first.
+= data.sav dans AppData\LocalLow\sebagamesdev\fightnrage\savedata. Les pièces à dépenser en personnages, costumes et modes. Fermez d'abord le jeu.
+
+game.sii (one folder per slot) from Documents\\18 WoS Haulin\\save or Documents\\18 WoS American Long Haul\\save. Money, police attention and deliveries until the next hire. Close the game first.
+= game.sii (un dossier par emplacement) dans Documents\18 WoS Haulin\save ou Documents\18 WoS American Long Haul\save. Argent, attention de la police et livraisons avant la prochaine embauche. Fermez d'abord le jeu.
+
+game.sii (one folder per slot) from Documents\\Euro Truck Simulator\\save. Money, career level, the truck's odometer and fuel, and totals. Close the game first.
+= game.sii (un dossier par emplacement) dans Documents\Euro Truck Simulator\save. Argent, niveau de carrière, kilométrage et carburant du camion, et totaux. Fermez d'abord le jeu.
+
+progress.sav from %APPDATA%\\Doublefine\\Headlander. Upgrade points and experience. Close the game first.
+= progress.sav dans %APPDATA%\Doublefine\Headlander. Points d'amélioration et expérience. Fermez d'abord le jeu.
+
+sandbox1 (one file per survival run; story runs are story1 and so on) from %LOCALAPPDATA%\\Hinterland\\TheLongDark. Condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack. Close the game first.
+= sandbox1 (un fichier par partie de survie ; celles de l'histoire sont story1 et ainsi de suite) dans %LOCALAPPDATA%\Hinterland\TheLongDark. État, faim, soif, fatigue et froid, points de compétence, et quantités de matériaux, munitions et médicaments du sac à dos. Fermez d'abord le jeu.
+
+save1.sii (one file per slot) from Documents\\18 WoS Convoy\\save. Money, points and totals. Close the game first.
+= save1.sii (un fichier par emplacement) dans Documents\18 WoS Convoy\save. Argent, points et totaux. Fermez d'abord le jeu.
+
+# data/games, indies 11
+
+Assault rifles
+= Fusils d'assaut
+
+Balloons
+= Ballons
+
+Coins ever found
+= Pièces trouvées au total
+
+Fights completed
+= Combats terminés
+
+Fills every stack of plain crafting materials here.
+= Remplit ici chaque pile de matériaux de fabrication simples.
+
+Flamethrower
+= Lance-flammes
+
+Game screen: Memory (MEM) and the slots for passive and upgrade Functions
+= Écran de jeu : mémoire (MEM) et emplacements de Fonctions passives et d'amélioration
+
+Game screen: coins, gold coins and experience
+= Écran de jeu : pièces, pièces d'or et expérience
+
+Game screen: coins, lives and points
+= Écran de jeu : pièces, vies et points
+
+Game screen: health, balloons, magic and cookies
+= Écran de jeu : santé, ballons, magie et cookies
+
+Game screen: lives, credits and ammo of the story run in progress
+= Écran de jeu : vies, crédits et munitions de la partie d'histoire en cours
+
+Game screen: money, experience and level-ups to spend
+= Écran de jeu : argent, expérience et montées de niveau à dépenser
+
+Game screen: money, health, supplies and spare ammo
+= Écran de jeu : argent, santé, provisions et munitions de réserve
+
+Game screen: money, skill points and level
+= Écran de jeu : argent, points de compétence et niveau
+
+Game screen: money, your needs and the clock
+= Écran de jeu : argent, vos besoins et l'horloge
+
+Game screen: skill points, and the crafting materials, ammo and medicine in your backpack and base storage
+= Écran de jeu : points de compétence, et matériaux, munitions et médicaments du sac à dos et de la réserve de la base
+
+Game screen: the money you spend in the shops
+= Écran de jeu : l'argent que vous dépensez dans les boutiques
+
+Game screen: the radishes you spend on outfits
+= Écran de jeu : les radis que vous dépensez en tenues
+
+Game screen: tokens, and the cash and continues of each saved run
+= Écran de jeu : jetons, et l'argent et les continues de chaque partie enregistrée
+
+Heavy machine gun
+= Mitrailleuse lourde
+
+Level-ups to spend
+= Montées de niveau à dépenser
+
+Luma energy
+= Énergie Luma
+
+MFEGameSaveData.dat from Steam\\userdata\\<your id>\\1390410\\remote. Money, skill points and level. Close the game first.
+= MFEGameSaveData.dat dans Steam\userdata\<your id>\1390410\remote. Argent, points de compétence et niveau. Fermez d'abord le jeu.
+
+Maximum balloons
+= Ballons maximum
+
+Maximums
+= Maximums
+
+Memory (MEM)
+= Mémoire (MEM)
+
+Passive slots
+= Emplacements passifs
+
+Pistols
+= Pistolets
+
+Profile1.sav (one file per slot) from Documents\\Saved Games\\Transistor. Memory (MEM) and the slots for passive and upgrade Functions. Close the game first.
+= Profile1.sav (un fichier par emplacement) dans Documents\Saved Games\Transistor. Mémoire (MEM) et emplacements de Fonctions passives et d'amélioration. Fermez d'abord le jeu.
+
+Rifles
+= Fusils
+
+RiverTails_save.sav from AppData\\LocalLow\\Kid Onion Studio\\River Tails - Stronger Together. The radishes you spend on outfits. Close the game first.
+= RiverTails_save.sav dans AppData\LocalLow\Kid Onion Studio\River Tails - Stronger Together. Les radis que vous dépensez en tenues. Fermez d'abord le jeu.
+
+SaveFile from <game folder>\\SLT_Data\\SavesDir. Coins, lives and points. Close the game first.
+= SaveFile dans <dossier du jeu>\SLT_Data\SavesDir. Pièces, vies et points. Fermez d'abord le jeu.
+
+SaveGameFile.sav (the last day; earlier days are Day1.sav and so on) from %LOCALAPPDATA%\\ChernobylGame\\Saved\\SaveGames. Skill points, and the crafting materials, ammo and medicine in your backpack and base storage. Close the game first.
+= SaveGameFile.sav (le dernier jour ; les précédents sont Day1.sav et ainsi de suite) dans %LOCALAPPDATA%\ChernobylGame\Saved\SaveGames. Points de compétence, et matériaux, munitions et médicaments du sac à dos et de la réserve de la base. Fermez d'abord le jeu.
+
+Ship energy
+= Énergie du vaisseau
+
+Shotguns
+= Fusils à pompe
+
+Sniper rifles
+= Fusils de précision
+
+Spare ammo
+= Munitions de réserve
+
+Special weapons
+= Armes spéciales
+
+Submachine guns
+= Pistolets-mitrailleurs
+
+Tiredness
+= Fatigue
+
+Treasures found
+= Trésors trouvés
+
+Upgrade slots per Function
+= Emplacements d'amélioration par Fonction
+
+ZPIW_SavedData.dat from AppData\\LocalLow\\Akaoni Studio\\Zombie Panic in Wonderland DX\\SaveData. Lives, credits and ammo of the story run in progress. Close the game first.
+= ZPIW_SavedData.dat dans AppData\LocalLow\Akaoni Studio\Zombie Panic in Wonderland DX\SaveData. Vies, crédits et munitions de la partie d'histoire en cours. Fermez d'abord le jeu.
+
+default (one file per slot) from Documents\\DepthHunterDeepDive. Coins, gold coins and experience. Close the game first.
+= default (un fichier par emplacement) dans Documents\DepthHunterDeepDive. Pièces, pièces d'or et expérience. Fermez d'abord le jeu.
+
+save.dat (one folder per slot) from AppData\\LocalLow\\Viking\\My Garage. Money, your needs and the clock. Close the game first.
+= save.dat (un dossier par emplacement) dans AppData\LocalLow\Viking\My Garage. Argent, vos besoins et l'horloge. Fermez d'abord le jeu.
+
+save.dat from AppData\\LocalLow\\HungryCouch\\BlackSkylands\\Saves. Money, health, supplies and spare ammo. Close the game first.
+= save.dat dans AppData\LocalLow\HungryCouch\BlackSkylands\Saves. Argent, santé, provisions et munitions de réserve. Fermez d'abord le jeu.
+
+save0.sav from %APPDATA%\\Wayforward Technologies\\DoubleDragon. The money you spend in the shops. Close the game first.
+= save0.sav dans %APPDATA%\Wayforward Technologies\DoubleDragon. L'argent que vous dépensez dans les boutiques. Fermez d'abord le jeu.
+
+save1v2.aoc (one file per slot) from AppData\\LocalLow\\Guin Entertainment LLC\\Adventures of Chris. Health, balloons, magic and cookies. Close the game first.
+= save1v2.aoc (un fichier par emplacement) dans AppData\LocalLow\Guin Entertainment LLC\Adventures of Chris. Santé, ballons, magie et cookies. Fermez d'abord le jeu.
+
+stats from AppData\\LocalLow\\Secret Base\\DoubleDragonGaiden_ROTD. Tokens, and the cash and continues of each saved run. Close the game first.
+= stats dans AppData\LocalLow\Secret Base\DoubleDragonGaiden_ROTD. Jetons, et l'argent et les continues de chaque partie enregistrée. Fermez d'abord le jeu.
+
+user001_14.dat (one file per level) from Documents\\ZombieShooter Saves or <game folder>\\userdata. Money, experience and level-ups to spend. Close the game first.
+= user001_14.dat (un fichier par niveau) dans Documents\ZombieShooter Saves ou <dossier du jeu>\userdata. Argent, expérience et montées de niveau à dépenser. Fermez d'abord le jeu.
+
+# data/games, indies 10
+
+0 (one file per slot) from %USERPROFILE%\\Saved Games\\Reef Entertainment\\Rambo The Video Game. Skill points, rank and experience. Close the game first.
+= 0 (un fichier par emplacement) dans %USERPROFILE%\Saved Games\Reef Entertainment\Rambo The Video Game. Points de compétence, grade et expérience. Fermez d'abord le jeu.
+
+0.save (one file per slot) from Documents\\Alawar\\Necrosmith\\Saves. The gold you spend between runs. Close the game first.
+= 0.save (un fichier par emplacement) dans Documents\Alawar\Necrosmith\Saves. L'or que vous dépensez entre les parties. Fermez d'abord le jeu.
+
+<name>.data (one file per slot) from Documents\\Warm Lamp Games\\Beholder 2\\Saves. Money and authority. Close the game first.
+= <name>.data (un fichier par emplacement) dans Documents\Warm Lamp Games\Beholder 2\Saves. Argent et autorité. Fermez d'abord le jeu.
+
+<name>.sav (one file per slot) from AppData\\LocalLow\\Shiver Games\\Lucius II. Skill points, lifelines, experience, health and mana. Close the game first.
+= <name>.sav (un fichier par emplacement) dans AppData\LocalLow\Shiver Games\Lucius II. Points de compétence, vies de secours, expérience, santé et mana. Fermez d'abord le jeu.
+
+BMI_Save.sav from %LOCALAPPDATA%\\BrightMemoryInfinite\\Saved\\SaveGames. Reliquaries for upgrades, and spare rounds for every gun. Close the game first.
+= BMI_Save.sav dans %LOCALAPPDATA%\BrightMemoryInfinite\Saved\SaveGames. Reliquaires pour les améliorations et balles de réserve pour chaque arme. Fermez d'abord le jeu.
+
+Bad weed
+= Mauvaise herbe
+
+Black thistle
+= Chardon noir
+
+Bloomsac tea
+= Thé de bloomsac
+
+Blue dream tea
+= Thé bleu des rêves
+
+Blue energy
+= Énergie bleue
+
+COBProfile.sav from %LOCALAPPDATA%\\COB\\Saved\\SaveGames. The experience that opens new gear and blessings. Close the game first.
+= COBProfile.sav dans %LOCALAPPDATA%\COB\Saved\SaveGames. L'expérience qui débloque équipement et bénédictions. Fermez d'abord le jeu.
+
+Canvases
+= Toiles
+
+Dark bits
+= Fragments sombres
+
+Earthroot tea
+= Thé de terracine
+
+Energy bars
+= Barres d'énergie
+
+Experience this level
+= Expérience de ce niveau
+
+Fabric
+= Tissu
+
+First player
+= Premier joueur
+
+Fooxitar eggs
+= Œufs de fooxitar
+
+Game screen: NEO coins, and the gold and skill points of the current run
+= Écran de jeu : pièces NEO, et l'or et les points de compétence de la partie en cours
+
+Game screen: coins, flowers, dark bits, health and trinkets
+= Écran de jeu : pièces, fleurs, fragments sombres, santé et babioles
+
+Game screen: florins, experience, health and stamina
+= Écran de jeu : florins, expérience, santé et endurance
+
+Game screen: glowstones, inspiration, materials and teas
+= Écran de jeu : pierres luisantes, inspiration, matériaux et thés
+
+Game screen: insight with every character and the gifts you can give them
+= Écran de jeu : affinité avec chaque personnage et cadeaux à lui offrir
+
+Game screen: lives, health, energy, arrows and bolts
+= Écran de jeu : vies, santé, énergie, flèches et carreaux
+
+Game screen: money and authority
+= Écran de jeu : argent et autorité
+
+Game screen: money, health and energy bars, and the turbo charger
+= Écran de jeu : argent, barres de vie et d'énergie, et le turbocompresseur
+
+Game screen: money, metal, wood and scraps
+= Écran de jeu : argent, métal, bois et ferraille
+
+Game screen: reliquaries for upgrades, and spare rounds for every gun
+= Écran de jeu : reliquaires pour les améliorations et balles de réserve pour chaque arme
+
+Game screen: skill points, lifelines, experience, health and mana
+= Écran de jeu : points de compétence, vies de secours, expérience, santé et mana
+
+Game screen: skill points, rank and experience
+= Écran de jeu : points de compétence, grade et expérience
+
+Game screen: the coins you can spend on outfits
+= Écran de jeu : les pièces à dépenser en tenues
+
+Game screen: the coins you spend on skins and accessories, and the campaign's research points and research ranks
+= Écran de jeu : les pièces pour les skins et accessoires, et les points et rangs de recherche de la campagne
+
+Game screen: the experience that opens new gear and blessings
+= Écran de jeu : l'expérience qui débloque équipement et bénédictions
+
+Game screen: the gold you spend between runs
+= Écran de jeu : l'or que vous dépensez entre les parties
+
+Game screen: the upgrade points of both players
+= Écran de jeu : les points d'amélioration des deux joueurs
+
+Gifts to give
+= Cadeaux à offrir
+
+Glowstones
+= Pierres luisantes
+
+Health bars
+= Barres de vie
+
+Heavy reeds
+= Roseaux lourds
+
+Hop
+= Hop
+
+Hydrathistle
+= Hydrachardon
+
+Inky caps
+= Coprins noirs
+
+Inspiration
+= Inspiration
+
+Lacerite arrows
+= Flèches de lacérite
+
+Lifelines
+= Vies de secours
+
+Lucius
+= Lucius
+
+Manualsave.BIN (one file per slot) from AppData\\LocalLow\\Eastshade Studios\\Eastshade. Glowstones, inspiration, materials and teas. Close the game first.
+= Manualsave.BIN (un fichier par emplacement) dans AppData\LocalLow\Eastshade Studios\Eastshade. Pierres luisantes, inspiration, matériaux et thés. Fermez d'abord le jeu.
+
+Most arrows
+= Flèches maximum
+
+Most blue energy
+= Énergie bleue maximum
+
+Most bolts
+= Carreaux maximum
+
+Most candles
+= Bougies maximum
+
+Most energy
+= Énergie maximum
+
+Most lacerite arrows
+= Flèches de lacérite maximum
+
+Most stamina
+= Endurance maximum
+
+Mountainwort
+= Herbe des montagnes
+
+Mountainwort tea
+= Thé d'herbe des montagnes
+
+NEO coins
+= Pièces NEO
+
+Netherleaf tea
+= Thé de feuille du néant
+
+Player0.sav from %LOCALAPPDATA%\\BarnFinders\\Saved\\SaveGames. Money, metal, wood and scraps. Close the game first.
+= Player0.sav dans %LOCALAPPDATA%\BarnFinders\Saved\SaveGames. Argent, métal, bois et ferraille. Fermez d'abord le jeu.
+
+Red dream tea
+= Thé rouge des rêves
+
+Reliquaries
+= Reliquaires
+
+Roots
+= Racines
+
+Rope
+= Corde
+
+Save 003.save (one file per slot) from Documents\\My Games\\Ghost of a Tale. Florins, experience, health and stamina. Close the game first.
+= Save 003.save (un fichier par emplacement) dans Documents\My Games\Ghost of a Tale. Florins, expérience, santé et endurance. Fermez d'abord le jeu.
+
+SavedGame_202004100318.json from AppData\\LocalLow\\NExTStudios\\Biped. The coins you can spend on outfits. Close the game first.
+= SavedGame_202004100318.json dans AppData\LocalLow\NExTStudios\Biped. Les pièces à dépenser en tenues. Fermez d'abord le jeu.
+
+Scrag tea
+= Thé de scrag
+
+Sealant
+= Mastic
+
+Second player
+= Deuxième joueur
+
+Sesha tea
+= Thé de sesha
+
+Silver dream tea
+= Thé argenté des rêves
+
+Sticks
+= Bâtons
+
+Teas
+= Thés
+
+Thunder trout
+= Truite tonnerre
+
+Tilo
+= Tilo
+
+Trinket slots
+= Emplacements de babioles
+
+Trinkets to collect
+= Babioles à récupérer
+
+Turbo charger
+= Turbocompresseur
+
+Ultramarine minnows
+= Vairons outremer
+
+UpgradeTreeSaveFile.sav from %LOCALAPPDATA%\\9MonkeysOfShaolin\\Saved\\SaveGames. The upgrade points of both players. Close the game first.
+= UpgradeTreeSaveFile.sav dans %LOCALAPPDATA%\9MonkeysOfShaolin\Saved\SaveGames. Les points d'amélioration des deux joueurs. Fermez d'abord le jeu.
+
+Wall jump
+= Saut mural
+
+Wax
+= Cire
+
+Weapon 1, spare rounds
+= Arme 1, balles de réserve
+
+Weapon 2, spare rounds
+= Arme 2, balles de réserve
+
+Weapon 3, spare rounds
+= Arme 3, balles de réserve
+
+Weapon 4, spare rounds
+= Arme 4, balles de réserve
+
+White bloomsacs
+= Bloomsacs blancs
+
+Wryn
+= Wryn
+
+hopsave_slot0_v0.hop (one file per slot) from AppData\\LocalLow\\Luckshot Games\\Big Hops. Coins, flowers, dark bits, health and trinkets. Close the game first.
+= hopsave_slot0_v0.hop (un fichier par emplacement) dans AppData\LocalLow\Luckshot Games\Big Hops. Pièces, fleurs, fragments sombres, santé et babioles. Fermez d'abord le jeu.
+
+lornsavegame.sav from %LOCALAPPDATA%\\KINGSOFLORN\\Saved\\SaveGames. Lives, health, energy, arrows and bolts. Close the game first.
+= lornsavegame.sav dans %LOCALAPPDATA%\KINGSOFLORN\Saved\SaveGames. Vies, santé, énergie, flèches et carreaux. Fermez d'abord le jeu.
+
+neoverse_data from Steam\\userdata\\<account>\\994220\\remote. NEO coins, and the gold and skill points of the current run. Close the game first.
+= neoverse_data dans Steam\userdata\<account>\994220\remote. Pièces NEO, et l'or et les points de compétence de la partie en cours. Fermez d'abord le jeu.
+
+player.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. The coins you spend on skins and accessories. Close the game first.
+= player.sav dans %LOCALAPPDATA%\Override\Saved\SaveGames. Les pièces à dépenser en skins et accessoires. Fermez d'abord le jeu.
+
+savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character and the gifts you can give them. Close the game first.
+= savedata.dat dans AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id>. Affinité avec chaque personnage et cadeaux à lui offrir. Fermez d'abord le jeu.
+
+savegame.sav from Documents\\SavedGames\\Bleed\\Bleed\\AllPlayers. Money, health and energy bars, and the turbo charger. Close the game first.
+= savegame.sav dans Documents\SavedGames\Bleed\Bleed\AllPlayers. Argent, barres de vie et d'énergie, et le turbocompresseur. Fermez d'abord le jeu.
+
+story.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. Research points and the rank of each finished research. Close the game first.
+= story.sav dans %LOCALAPPDATA%\Override\Saved\SaveGames. Points de recherche et rang de chaque recherche terminée. Fermez d'abord le jeu.
+
+# data/games, indies 9
+
+<name>.dat (one file per slot) from <install folder>\\Data\\SaveGames. Each hero's experience, character points and power levels. Close the game first.
+= <name>.dat (un fichier par emplacement) dans <dossier du jeu>\Data\SaveGames. Expérience, points de personnage et niveaux de pouvoir de chaque héros. Fermez d'abord le jeu.
+
+<name>.sav (one file per slot) from %APPDATA%\\Tropico 4\\users. The treasury and the Swiss bank account. Close the game first.
+= <name>.sav (un fichier par emplacement) dans %APPDATA%\Tropico 4\users. Le trésor et le compte en Suisse. Fermez d'abord le jeu.
+
+Bard
+= Barde
+
+Best condition
+= Meilleur état
+
+Character points
+= Points de personnage
+
+Combat skill
+= Talent de combat
+
+Fire tributes
+= Tributs de feu
+
+Game screen: each hero's experience, character points and power levels
+= Écran de jeu : expérience, points de personnage et niveaux de pouvoir de chaque héros
+
+Game screen: fire tributes and the difficulty
+= Écran de jeu : tributs de feu et difficulté
+
+Game screen: gold, and how many minions you can lead at once
+= Écran de jeu : or, et nombre de larbins que tu peux mener à la fois
+
+Game screen: money, and the condition, fuel and stats of the truck and its guns
+= Écran de jeu : argent, et état, carburant et caractéristiques du camion et de ses armes
+
+Game screen: silver, experience, health and mana
+= Écran de jeu : argent, expérience, santé et mana
+
+Game screen: the gold in the tower
+= Écran de jeu : l'or de la tour
+
+Game screen: the mage's mana, skills and experience, and the people and stores of the towns
+= Écran de jeu : mana, talents et expérience du mage, et habitants et réserves des villes
+
+Game screen: the scenes you can play, on normal and on hard, and your high scores
+= Écran de jeu : les scènes jouables, en normal et en difficile, et tes meilleurs scores
+
+Game screen: the treasury and the Swiss bank account
+= Écran de jeu : le trésor et le compte en Suisse
+
+Handling
+= Maniabilité
+
+High score on hard
+= Meilleur score en difficile
+
+Magic skill
+= Talent magique
+
+Most minions
+= Maximum de larbins
+
+Prosperity
+= Prospérité
+
+RU0000 (one file per slot) from %LOCALAPPDATA%\\inXile entertainment\\The Bard's Tale\\Saved Games. Silver, experience, health and mana. Close the game first.
+= RU0000 (un fichier par emplacement) dans %LOCALAPPDATA%\inXile entertainment\The Bard's Tale\Saved Games. Argent, expérience, santé et mana. Fermez d'abord le jeu.
+
+Rate of fire
+= Cadence de tir
+
+Scenes
+= Scènes
+
+School rank
+= Rang dans l'école
+
+Swiss bank account
+= Compte en Suisse
+
+Torque
+= Couple
+
+Towns
+= Villes
+
+Truck parts and guns
+= Pièces et armes du camion
+
+Unlocked on hard
+= Débloqué en difficile
+
+auto.sav.sav from %APPDATA%\\Doublefine\\BrutalLegend\\<account>. The fire tributes to spend at the Motor Forge, and the difficulty. Close the game first.
+= auto.sav.sav dans %APPDATA%\Doublefine\BrutalLegend\<account>. Les tributs de feu à dépenser à la Motor Forge, et la difficulté. Fermez d'abord le jeu.
+
+currentmap.xml from <install folder>\\data\\profiles. Money, and the condition, fuel and stats of the truck and its guns. Close the game first.
+= currentmap.xml dans <dossier du jeu>\data\profiles. Argent, et état, carburant et caractéristiques du camion et de ses armes. Fermez d'abord le jeu.
+
+dynscene_server.xml from <install folder>\\data\\profiles. The mage's mana, skills and experience, and the people and stores of the towns. Close the game first.
+= dynscene_server.xml dans <dossier du jeu>\data\profiles. Mana, talents et expérience du mage, et habitants et réserves des villes. Fermez d'abord le jeu.
+
+savedata.vfs from Documents\\My Games\\HotlineMiami2. The scenes you can play, on normal and on hard, and your high scores. Close the game first.
+= savedata.vfs dans Documents\My Games\HotlineMiami2. Les scènes jouables, en normal et en difficile, et tes meilleurs scores. Fermez d'abord le jeu.
+
+savelist0000_game.bin (one file per slot) from Steam\\userdata\\<account>\\460120\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= savelist0000_game.bin (un fichier par emplacement) dans Steam\userdata\<account>\460120\remote. Crédits, et niveau, expérience, PV et PC de chaque personnage. Fermez d'abord le jeu.
+
+savelist0000_game.bin (one file per slot) from Steam\\userdata\\<account>\\774511\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= savelist0000_game.bin (un fichier par emplacement) dans Steam\userdata\<account>\774511\remote. Crédits, et niveau, expérience, PV et PC de chaque personnage. Fermez d'abord le jeu.
+
+slot1.osg (one file per slot) from Documents\\My Games\\Overlord II. The gold in the tower. Close the game first.
+= slot1.osg (un fichier par emplacement) dans Documents\My Games\Overlord II. L'or de la tour. Fermez d'abord le jeu.
+
+slot1.osg.tzf (one file per slot) from Documents\\Overlord. Gold, and how many minions you can lead at once. Close the game first.
+= slot1.osg.tzf (un fichier par emplacement) dans Documents\Overlord. Or, et nombre de larbins que tu peux mener à la fois. Fermez d'abord le jeu.
+
+# data/games, indies 8
+
+*.profile (one file per profile) from Documents\\Gamepires\\GasGuzzlersCombatCarnage\\Profiles. Money, sponsor level and the upgrades of every car. Close the game first.
+= *.profile (un fichier par profil) dans Documents\Gamepires\GasGuzzlersCombatCarnage\Profiles. Argent, niveau de sponsor et améliorations de chaque voiture. Fermez d'abord le jeu.
+
+Act 2 open
+= Acte 2 ouvert
+
+Act 3 open
+= Acte 3 ouvert
+
+Act 4 open
+= Acte 4 ouvert
+
+American missions
+= Missions américaines
+
+Apothecary
+= Apothicaire
+
+Assistant coaches
+= Entraîneurs adjoints
+
+Bandages
+= Bandages
+
+Bans
+= Bannissements
+
+Bell Mage
+= Bell Mage
+
+Bird Mage
+= Bird Mage
+
+Bucket
+= Seau
+
+Campanelli
+= Campanelli
+
+Cannula refills
+= Canules rechargées
+
+Cheerleaders
+= Pom-pom girls
+
+Co-op
+= Coop
+
+Coins to throw
+= Pièces à lancer
+
+Collectibles.sav, StoryProgression.sav from AppData\\Local\\Hangar 13 Games\\Mafia The Old Country\\SaveGames\\<account>. Dinari, and the bandages, grenades and ammo you carry. Close the game first.
+= Collectibles.sav, StoryProgression.sav dans AppData\Local\Hangar 13 Games\Mafia The Old Country\SaveGames\<account>. Dinari, et les bandages, grenades et munitions que tu portes. Fermez d'abord le jeu.
+
+Concentration
+= Concentration
+
+Dinari
+= Dinari
+
+Explore mode
+= Mode exploration
+
+Extra hands
+= Mains supplémentaires
+
+FalconSave.106.sav from AppData\\Local\\Falcon\\Saved\\SaveGames or Steam\\userdata\\<account>\\996580\\remote\\Falcon\\Saved\\SaveGames. The lives in each of the three games. Close the game first.
+= FalconSave.106.sav dans AppData\Local\Falcon\Saved\SaveGames ou Steam\userdata\<account>\996580\remote\Falcon\Saved\SaveGames. Les vies dans chacun des trois jeux. Fermez d'abord le jeu.
+
+Fan factor
+= Facteur de popularité
+
+Flare gun shots
+= Tirs de pistolet de détresse
+
+Flute Mage
+= Flute Mage
+
+Game screen: credits, and each character's level, experience, HP and SP
+= Écran de jeu : crédits, et niveau, expérience, PV et PC de chaque personnage
+
+Game screen: dinari, and the bandages, grenades and ammo you carry
+= Écran de jeu : dinari, et les bandages, grenades et munitions que tu portes
+
+Game screen: each champion's health, energy, food, stats and skills
+= Écran de jeu : santé, énergie, nourriture, caractéristiques et compétences de chaque champion
+
+Game screen: each character's level, experience, HP and SP
+= Écran de jeu : niveau, expérience, PV et PC de chaque personnage
+
+Game screen: essence, green crystals and health in every slot
+= Écran de jeu : essence, cristaux verts et santé de chaque emplacement
+
+Game screen: gold, upgrades and the rank of every wizard
+= Écran de jeu : or, améliorations et rang de chaque sorcier
+
+Game screen: health, and the counters behind the results and achievements
+= Écran de jeu : la santé et les compteurs des résultats et des succès
+
+Game screen: money and the main character's rank, experience, health and stats
+= Écran de jeu : argent, et rang, expérience, santé et caractéristiques du personnage principal
+
+Game screen: money, gold bars, level, experience and skill points
+= Écran de jeu : argent, lingots d'or, niveau, expérience et points de compétence
+
+Game screen: money, sponsor level and the upgrades of every car
+= Écran de jeu : argent, niveau de sponsor et améliorations de chaque voiture
+
+Game screen: monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab
+= Écran de jeu : argent singe, jetons, rang, expérience des tours, agents spéciaux, bâtiments spécialisés et labo des singes
+
+Game screen: points, acts, costumes and the finds in every level
+= Écran de jeu : points, actes, costumes et trouvailles de chaque niveau
+
+Game screen: skill stars, skills, planes and solo missions
+= Écran de jeu : étoiles, compétences, avions et missions solo
+
+Game screen: team coins, and the coins, tools and experience of every player
+= Écran de jeu : pièces de l'équipe, et pièces, outils et expérience de chaque joueur
+
+Game screen: the lives in each of the three games
+= Écran de jeu : les vies dans chacun des trois jeux
+
+Game screen: the money and the food in stock on every day
+= Écran de jeu : l'argent et la nourriture en stock de chaque jour
+
+Game screen: the money, staff and players of your offline teams
+= Écran de jeu : l'argent, le personnel et les joueurs de tes équipes hors ligne
+
+Gold gain
+= Gain d'or
+
+Grapples escaped
+= Prises esquivées
+
+Green crystals
+= Cristaux verts
+
+Guile
+= Ruse
+
+Gym
+= Salle de sport
+
+HP without equipment
+= PV sans équipement
+
+Hand fan
+= Éventail
+
+Hatty
+= Hatty
+
+Health regeneration
+= Régénération de santé
+
+Heavy weapons
+= Armes lourdes
+
+In use
+= Utilisé
+
+Key Mage
+= Key Mage
+
+Knife
+= Couteau
+
+Light weapons
+= Armes légères
+
+Lives (slot 1)
+= Vies (emplacement 1)
+
+Lives (slot 2)
+= Vies (emplacement 2)
+
+Lives (slot 3)
+= Vies (emplacement 3)
+
+Local battle, solo
+= Combat local, en solo
+
+Local battle, two players
+= Combat local, à deux
+
+Long weapon
+= Arme longue
+
+Ludwig
+= Ludwig
+
+Man of Honor
+= Man of Honor
+
+Management.db from Documents\\BloodBowl2. The money, staff and players of your offline teams. Close the game first.
+= Management.db dans Documents\BloodBowl2. L'argent, le personnel et les joueurs de tes équipes hors ligne. Fermez d'abord le jeu.
+
+Matches to miss
+= Matchs à manquer
+
+Michael 1
+= Michael 1
+
+Michael 2
+= Michael 2
+
+Michael 3
+= Michael 3
+
+Michael 4
+= Michael 4
+
+Michael 5
+= Michael 5
+
+Monkey money
+= Argent singe
+
+Moon Mage
+= Moon Mage
+
+MySaveData.save from AppData\\LocalLow\\All in! Games\\Red Wings_ American Aces. Skill stars, skills, planes and solo missions. Close the game first.
+= MySaveData.save dans AppData\LocalLow\All in! Games\Red Wings_ American Aces. Étoiles, compétences, avions et missions solo. Fermez d'abord le jeu.
+
+Objects thrown
+= Objets lancés
+
+Pickup radius
+= Rayon de ramassage
+
+Pistol shots
+= Tirs de pistolet
+
+Planes
+= Avions
+
+Plant Mage
+= Plant Mage
+
+PlayerProfile00.sav from AppData\\Local\\Daedalic Entertainment GmbH\\Caravan. Money and the main character's rank, experience, health and stats. Close the game first.
+= PlayerProfile00.sav dans AppData\Local\Daedalic Entertainment GmbH\Caravan. Argent, et rang, expérience, santé et caractéristiques du personnage principal. Fermez d'abord le jeu.
+
+PlayerSaveFile_1.json (one file per slot) from AppData\\LocalLow\\Eat Pant Games\\Teeto. Points, acts, costumes and the finds in every level. Close the game first.
+= PlayerSaveFile_1.json (un fichier par emplacement) dans AppData\LocalLow\Eat Pant Games\Teeto. Points, actes, costumes et trouvailles de chaque niveau. Fermez d'abord le jeu.
+
+Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab. Close the game first.
+= Profile.save dans Steam\userdata\<account>\306020\local\Data\Docs. Argent singe, jetons, rang, expérience des tours, agents spéciaux, bâtiments spécialisés et labo des singes. Fermez d'abord le jeu.
+
+Rank experience
+= Expérience de rang
+
+Reach
+= Portée
+
+Reginald
+= Reginald
+
+Retail_*.sav (one file per run) from AppData\\Local\\RetailHell\\Saved\\SaveGames\\Runs. The money and the food in stock on every day. Close the game first.
+= Retail_*.sav (un fichier par partie) dans AppData\Local\RetailHell\Saved\SaveGames\Runs. L'argent et la nourriture en stock de chaque jour. Fermez d'abord le jeu.
+
+Revive speed
+= Vitesse de réanimation
+
+Revive zone size
+= Taille de la zone de réanimation
+
+Revives
+= Réanimations
+
+Sausages
+= Saucisses
+
+SaveFile.es3 from AppData\\LocalLow\\BoltBlasterGames\\TheSpellBrigade. Gold, upgrades and the rank of every wizard. Close the game first.
+= SaveFile.es3 dans AppData\LocalLow\BoltBlasterGames\TheSpellBrigade. Or, améliorations et rang de chaque sorcier. Fermez d'abord le jeu.
+
+SaveGame.sav from AppData\\Local\\Townfall\\Saved\\SaveGames. Health, and the counters behind the results and achievements. Close the game first.
+= SaveGame.sav dans AppData\Local\Townfall\Saved\SaveGames. La santé et les compteurs des résultats et des succès. Fermez d'abord le jeu.
+
+Set by the chapter
+= Fixé par le chapitre
+
+Shotgun shots
+= Tirs de fusil à pompe
+
+Skills (co-op)
+= Compétences (coop)
+
+Skills (solo)
+= Compétences (solo)
+
+Special agents
+= Agents spéciaux
+
+Specialty buildings
+= Bâtiments spécialisés
+
+Speed experience
+= Expérience de vitesse
+
+Spyro 2: Ripto's Rage!
+= Spyro 2: Ripto's Rage!
+
+Spyro the Dragon
+= Spyro the Dragon
+
+Spyro: Year of the Dragon
+= Spyro: Year of the Dragon
+
+Stadium level
+= Niveau du stade
+
+Star Mage
+= Star Mage
+
+Star player points
+= Points de star
+
+Stars to spend
+= Étoiles à dépenser
+
+Sun Mage
+= Sun Mage
+
+Team coins
+= Pièces de l'équipe
+
+This playthrough
+= Cette partie
+
+Times spotted
+= Fois repéré
+
+Tower experience
+= Expérience des tours
+
+Triple Alliance missions
+= Missions de la Triple-Alliance
+
+Triple Entente missions
+= Missions de la Triple-Entente
+
+Vampire Mage
+= Vampire Mage
+
+Vionite 1
+= Vionite 1
+
+Vionite 2
+= Vionite 2
+
+Vionite 3
+= Vionite 3
+
+Vionite 4
+= Vionite 4
+
+Vionite 5
+= Vionite 5
+
+Vionite 6
+= Vionite 6
+
+Vionite 7
+= Vionite 7
+
+Water magic
+= Magie de l'eau
+
+Whetstones
+= Pierres à aiguiser
+
+Window damage
+= Dégâts de la vitre
+
+Wizard King
+= Wizard King
+
+Your players
+= Tes joueurs
+
+Your teams
+= Tes équipes
+
+data0000.sav (one file per slot) from Steam\\userdata\\<account>\\351710\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= data0000.sav (un fichier par emplacement) dans Steam\userdata\<account>\351710\remote. Crédits, et niveau, expérience, PV et PC de chaque personnage. Fermez d'abord le jeu.
+
+data0000.sav (one file per slot) from Steam\\userdata\\<account>\\353270\\remote. Credits, and each character's level, experience, HP and SP. Close the game first.
+= data0000.sav (un fichier par emplacement) dans Steam\userdata\<account>\353270\remote. Crédits, et niveau, expérience, PV et PC de chaque personnage. Fermez d'abord le jeu.
+
+data0000.sav (one file per slot) from Steam\\userdata\\<account>\\571530\\remote. Each character's level, experience, HP and SP. Close the game first.
+= data0000.sav (un fichier par emplacement) dans Steam\userdata\<account>\571530\remote. Niveau, expérience, PV et PC de chaque personnage. Fermez d'abord le jeu.
+
+flow.sav from AppData\\Local\\SM2\\Saved\\SaveGames. Essence, green crystals and health in every slot. Close the game first.
+= flow.sav dans AppData\Local\SM2\Saved\SaveGames. Essence, cristaux verts et santé de chaque emplacement. Fermez d'abord le jeu.
+
+save.json from AppData\\LocalLow\\LightTriadGames\\SHRED A BILLION. Money, gold bars, level, experience and skill points. Close the game first.
+= save.json dans AppData\LocalLow\LightTriadGames\SHRED A BILLION. Argent, lingots d'or, niveau, expérience et points de compétence. Fermez d'abord le jeu.
+
+savegame01.sav (one file per slot) from Documents\\Almost Human\\Legend of Grimrock 2. Each champion's health, energy, food, stats and skills. Close the game first.
+= savegame01.sav (un fichier par emplacement) dans Documents\Almost Human\Legend of Grimrock 2. Santé, énergie, nourriture, caractéristiques et compétences de chaque champion. Fermez d'abord le jeu.
+
+w1.json (one file per world) from AppData\\LocalLow\\PattezGames\\How They Built the Pyramids\\Saves\\Worlds. Team coins, and the coins, tools and experience of every player. Close the game first.
+= w1.json (un fichier par monde) dans AppData\LocalLow\PattezGames\How They Built the Pyramids\Saves\Worlds. Pièces de l'équipe, et pièces, outils et expérience de chaque joueur. Fermez d'abord le jeu.
+
+# data/games, indies 7
+
+0SGP.save from Documents\\Alawar\\WallWorld\\Saves. Dust and keys. Close the game first.
+= 0SGP.save dans Documents\Alawar\WallWorld\Saves. Poussière et clés. Fermez d'abord le jeu.
+
+<name>.sav (one file per slot) from Documents\\Fort Zombie Saved Games. Survivor stats and health, supplies and generators. Close the game first.
+= <name>.sav (un fichier par emplacement) dans Documents\Fort Zombie Saved Games. Caractéristiques et santé des survivants, provisions et générateurs. Fermez d'abord le jeu.
+
+Bank account
+= Compte bancaire
+
+Boars
+= Verrats
+
+Bulls
+= Taureaux
+
+Calves
+= Veaux
+
+Careers
+= Carrières
+
+Chicks
+= Poussins
+
+Clan members
+= Membres du clan
+
+Clutch
+= Embrayage
+
+Cows
+= Vaches
+
+Crashes
+= Collisions
+
+Crowbar
+= Pied-de-biche
+
+Cryptocurrency
+= Cryptomonnaie
+
+DakarSaveSlot.sav from AppData\\Local\\Dakar18Game\\Saved\\SaveGames. Career experience, fuel, vehicle damage and totals. Close the game first.
+= DakarSaveSlot.sav dans AppData\Local\Dakar18Game\Saved\SaveGames. Expérience de carrière, carburant, dégâts du véhicule et totaux. Fermez d'abord le jeu.
+
+Debt to Eddie
+= Dette envers Eddie
+
+EffieGame.sav from AppData\\Local\\Effie\\Saved\\SaveGames. Level, experience and powers. Close the game first.
+= EffieGame.sav dans AppData\Local\Effie\Saved\SaveGames. Niveau, expérience et pouvoirs. Fermez d'abord le jeu.
+
+Exposure
+= Exposition
+
+Fuel a day
+= Carburant par jour
+
+Game screen: career experience, fuel, vehicle damage and totals
+= Écran de jeu : expérience de carrière, carburant, dégâts du véhicule et totaux
+
+Game screen: dust and keys
+= Écran de jeu : poussière et clés
+
+Game screen: extra hearts, weapon levels and resources
+= Écran de jeu : cœurs supplémentaires, niveaux d'armes et ressources
+
+Game screen: level, experience and powers
+= Écran de jeu : niveau, expérience et pouvoirs
+
+Game screen: level, lives, soul shards and powers
+= Écran de jeu : niveau, vies, fragments d'âme et pouvoirs
+
+Game screen: money, bullets and tools
+= Écran de jeu : argent, balles et outils
+
+Game screen: money, cash stacks, debt, level and skills
+= Écran de jeu : argent, liasses, dette, niveau et compétences
+
+Game screen: neuronal energy and the health of your clan
+= Écran de jeu : énergie neuronale et santé de votre clan
+
+Game screen: sea shards
+= Écran de jeu : éclats marins
+
+Game screen: skill points and totals
+= Écran de jeu : points de compétence et totaux
+
+Game screen: survivor stats and health, supplies and generators
+= Écran de jeu : caractéristiques et santé des survivants, provisions et générateurs
+
+Game screen: the rounds in every ammo box and magazine
+= Écran de jeu : les cartouches de chaque boîte de munitions et chargeur
+
+Gang satisfaction
+= Satisfaction du gang
+
+Gearbox
+= Boîte de vitesses
+
+Generators
+= Générateurs
+
+Heavy charged attack
+= Attaque lourde chargée
+
+Hens
+= Poules
+
+Highest output
+= Production maximale
+
+Illusionist
+= Illusionniste
+
+Liev
+= Liev
+
+Light charged attack
+= Attaque légère chargée
+
+Money being laundered
+= Argent en cours de blanchiment
+
+Neuronal energy
+= Énergie neuronale
+
+Output
+= Production
+
+Overall rank
+= Classement général
+
+Paint brush
+= Pinceau
+
+People
+= Personnes
+
+Piglets
+= Porcelets
+
+Power upgrades
+= Améliorations des pouvoirs
+
+Primal
+= Primal
+
+Profile.json from AppData\\LocalLow\\5 Lives Studios\\Windbound\\Saves. Sea shards. Close the game first.
+= Profile.json dans AppData\LocalLow\5 Lives Studios\Windbound\Saves. Éclats marins. Fermez d'abord le jeu.
+
+Quick learner
+= Apprentissage rapide
+
+Radiator
+= Radiateur
+
+Raven
+= Raven
+
+Raven's storage
+= Réserve de Raven
+
+Risk
+= Risque
+
+Rooms visited
+= Salles visitées
+
+Roosters
+= Coqs
+
+SUV
+= SUV
+
+Salesman
+= Vendeur
+
+Samuel
+= Samuel
+
+Samuel's storage
+= Réserve de Samuel
+
+Save0.sav (one file per slot) from Documents\\SavedGames\\AxiomVerge2\\Saves\\Player1. Skill points and totals. Close the game first.
+= Save0.sav (un fichier par emplacement) dans Documents\SavedGames\AxiomVerge2\Saves\Player1. Points de compétence et totaux. Fermez d'abord le jeu.
+
+SaveSlot.sav from AppData\\Roaming\\DDeception\\Saved\\SaveGames. Level, lives, soul shards and powers. Close the game first.
+= SaveSlot.sav dans AppData\Roaming\DDeception\Saved\SaveGames. Niveau, vies, fragments d'âme et pouvoirs. Fermez d'abord le jeu.
+
+Savegame0.sav (one file per slot) from AppData\\Local\\Ancestors\\Saved\\SaveGames. Neuronal energy and the health of your clan. Close the game first.
+= Savegame0.sav (un fichier par emplacement) dans AppData\Local\Ancestors\Saved\SaveGames. Énergie neuronale et santé de votre clan. Fermez d'abord le jeu.
+
+Sea shards
+= Éclats marins
+
+Slot0InventoryObjects.sav (one file per slot) from AppData\\Local\\Daymare_MASTER\\Saved. The rounds in every ammo box and magazine. Close the game first.
+= Slot0InventoryObjects.sav (un fichier par emplacement) dans AppData\Local\Daymare_MASTER\Saved. Les cartouches de chaque boîte de munitions et chargeur. Fermez d'abord le jeu.
+
+Smarts
+= Jugeote
+
+Sows
+= Truies
+
+Speed Boost
+= Accélération
+
+Stacks of cash
+= Liasses de billets
+
+Stages finished
+= Étapes terminées
+
+Stages won
+= Étapes gagnées
+
+Stores
+= Provisions
+
+Suspension
+= Suspension
+
+Telekinesis
+= Télékinésie
+
+Telepathy
+= Télépathie
+
+Teleport
+= Téléportation
+
+Transmission
+= Transmission
+
+UTV
+= UTV
+
+Unreal save: unpacked for you and packed again on save.
+= Sauvegarde Unreal : décompressée pour vous et recompressée à l'enregistrement.
+
+Vanish
+= Disparition
+
+Waypoints passed
+= Points de passage franchis
+
+Weeds cut
+= Herbes coupées
+
+Your character
+= Votre personnage
+
+ranchsave_1.sav (one file per slot) from AppData\\Local\\Ranch_Simulator\\Saved\\SaveGames. Money, bullets and tools. Close the game first.
+= ranchsave_1.sav (un fichier par emplacement) dans AppData\Local\Ranch_Simulator\Saved\SaveGames. Argent, balles et outils. Fermez d'abord le jeu.
+
+saveSlot-0.save (one file per slot) from AppData\\Local\\DrugDealerSimulator\\Saved\\Serialized. Money, cash stacks, debt, level and skills. Close the game first.
+= saveSlot-0.save (un fichier par emplacement) dans AppData\Local\DrugDealerSimulator\Saved\Serialized. Argent, liasses, dette, niveau et compétences. Fermez d'abord le jeu.
+
+Unlocked powers
+= Pouvoirs débloqués
+
+storageslot0.dat (one file per slot) from AppData\\LocalLow\\Outright Games Ltd\\Dragons Dawn Of New Riders. Extra hearts, weapon levels and resources. Close the game first.
+= storageslot0.dat (un fichier par emplacement) dans AppData\LocalLow\Outright Games Ltd\Dragons Dawn Of New Riders. Cœurs supplémentaires, niveaux d'armes et ressources. Fermez d'abord le jeu.
+
+Extra hearts
+= Cœurs supplémentaires
+
 # data/games/megabonk.toml
 
 Refresh
@@ -801,6 +2519,219 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Cochez un élément et enregistrez ; Lunais l'aura dès lors. Seul ce qui vous manque encore est listé, et un sort ou un anneau exige d'abord son orbe. Objets et équipement commencent à un exemplaire. Les cartes d'accès et les objets d'histoire ne sont pas proposés.
+
+# data/games/peglin.toml
+
+Classes unlocked
+= Classes débloquées
+
+Highest Cruciball beaten
+= Cruciball le plus haut réussi
+
+Custom runs
+= Parties personnalisées
+
+Custom runs won
+= Parties personnalisées gagnées
+
+Pegs hit
+= Picots touchés
+
+Most pegs hit in one turn
+= Plus de picots touchés en un tour
+
+Coins earned
+= Pièces gagnées
+
+Shots taken
+= Tirs effectués
+
+Bombs thrown
+= Bombes lancées
+
+Save_0.data from AppData\\LocalLow\\Red Nexus Games Inc\\Peglin. The classes you can play, the Cruciball level each has beaten, and the orbs and relics unlocked. Close the game first.
+= Save_0.data dans AppData\LocalLow\Red Nexus Games Inc\Peglin. Les classes jouables, le niveau de Cruciball réussi par chacune, et les orbes et reliques débloqués. Fermez d'abord le jeu.
+
+# data/games/peglin.toml (names)
+
+Balladin
+= Balladin
+
+Peglin
+= Peglin
+
+Roundrel
+= Roundrel
+
+Spinventor
+= Spinventor
+
+Game screen: the classes you can play and the Cruciball level each has beaten, every orb and relic by name to unlock or lock, and the totals of all runs
+= Écran du jeu : les classes jouables et le niveau de Cruciball réussi par chacune, tous les orbes et reliques par leur nom à débloquer ou verrouiller, et les totaux de toutes les parties
+
+# data/games/gunfire-reborn.toml
+
+Soul Essence
+= Essence d'âme
+
+Talent level
+= Niveau de talents
+
+Hero levels
+= Niveaux des héros
+
+user_1.dat from Steam\\userdata\\<your id>\\1217060\\remote. Soul Essence and the level of each hero you have unlocked. Close the game first.
+= user_1.dat · Steam\userdata\<your id>\1217060\remote. Essence d'âme et niveau de chaque héros débloqué. Fermez d'abord le jeu.
+
+# data/games/gunfire-reborn.toml
+
+Game screen: Soul Essence and the level of each hero you have unlocked
+= Écran de jeu : essence d'âme et niveau de chaque héros débloqué
+
+Ao Bai
+= Ao Bai
+
+Cang Jue
+= Cang Jue
+
+Crown Prince
+= Crown Prince
+
+Lei Luo
+= Lei Luo
+
+Li
+= Li
+
+Lyn
+= Lyn
+
+Momo
+= Momo
+
+Nona
+= Nona
+
+Qian Sui
+= Qian Sui
+
+Qing Yan
+= Qing Yan
+
+Tao
+= Tao
+
+Xing Zhe
+= Xing Zhe
+
+Yoyo
+= Yoyo
+
+Zi Xiao
+= Zi Xiao
+
+# src/game_ui/nuclear_throne.rs
+
+Unlock all mutants
+= Débloquer tous les mutants
+
+Unlocks the 12 mutants and their B-skins.
+= Débloque les 12 mutants et leurs B-skins.
+
+Unlock all crowns
+= Débloquer toutes les couronnes
+
+Unlocks every crown for the 12 mutants.
+= Débloque toutes les couronnes pour les 12 mutants.
+
+Mutant
+= Mutant
+
+B-skin
+= B-skin
+
+The columns after B-skin are the crowns, Crown of Death to Crown of Protection.
+= Les colonnes après B-skin sont les couronnes, de Crown of Death à Crown of Protection.
+
+# src/game_ui/wasteland2.rs
+
+<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Your rangers' levels, points, attributes, skills and the items they carry. Close the game first.
+= <nom>.xml dans un dossier de Save Games (le .bin à côté n’est pas nécessaire). Niveaux, points, attributs, compétences et objets de vos rangers. Fermez d’abord le jeu.
+
+<save name>.xml in a folder under Documents\\My Games\\Wasteland2\\Save Games, from the release before the Director's Cut. Your rangers' levels, points, attributes, skills and the items they carry. Close the game first.
+= <nom>.xml dans un dossier de Documents\My Games\Wasteland2\Save Games, de la version d’avant le Director's Cut. Niveaux, points, attributs, compétences et objets de vos rangers. Fermez d’abord le jeu.
+
+Game screen: each ranger's level, experience, health, points, attributes, skill levels and item counts, for the Director's Cut and the original release. Open <save name>.xml
+= Écran de jeu : niveau, expérience, santé, points, attributs, niveaux de compétence et quantités d’objets de chaque ranger, pour le Director's Cut et la version d’origine. Ouvrez <nom>.xml
+
+The skill points a level costs are written with it. Your unspent skill points stay as they are.
+= Les points de compétence que coûte un niveau sont écrits avec lui. Les points non dépensés ne changent pas.
+
+# src/game_ui/into_the_breach.rs
+
+Unlock all squads
+= Débloquer toutes les escouades
+
+Unlock all pilots
+= Débloquer tous les pilotes
+
+# src/game_ui/into_the_breach.rs
+
+Game screen: the squads and pilots you have and the totals the game keeps; in a run's save, the Power Grid, Reputation, Reactor Cores, difficulty, your pilots' levels and skills, and the weapons in storage
+= Écran de jeu : vos escouades et pilotes et les totaux du jeu ; dans la partie en cours, le réseau électrique, la réputation, les cœurs de réacteur, la difficulté, les niveaux et compétences des pilotes et les armes en réserve
+
+profile.lua from Documents\\My Games\\Into the Breach\\profile_<name>. The squads and pilots you have, and the totals the game keeps. The run in progress is in saveData.lua next to it. Close the game first.
+= profile.lua de Documents\My Games\Into the Breach\profile_<nom>. Vos escouades et pilotes et les totaux du jeu. La partie en cours est dans saveData.lua, juste à côté. Fermez d’abord le jeu.
+
+saveData.lua from Documents\\My Games\\Into the Breach\\profile_<name>, while a run is going. The Power Grid, Reputation, Reactor Cores, pilots and stored weapons. Close the game first.
+= saveData.lua de Documents\My Games\Into the Breach\profile_<nom>, pendant une partie. Réseau électrique, réputation, cœurs de réacteur, pilotes et armes en réserve. Fermez d’abord le jeu.
+
+# src/game_ui/into_the_breach.rs
+
+Power Grid
+= Réseau électrique
+
+Reactor Cores to install
+= Cœurs de réacteur à installer
+
+Pilots can be changed between battles. Finish the battle first.
+= Les pilotes se modifient entre les combats. Terminez d’abord le combat.
+
++2 Mech HP
+= +2 PV du méca
+
++1 Mech Move
+= +1 déplacement du méca
+
++3 Grid DEF
+= +3 DÉF du réseau
+
++1 Mech Reactor
+= +1 réacteur du méca
+
+Mech
+= Méca
+
+First skill
+= Première compétence
+
+Second skill
+= Deuxième compétence
+
+The first skill works from level 1 and the second from level 2. A skill shown as a number is one of the advanced ones and can only be replaced.
+= La première compétence agit dès le niveau 1, la deuxième dès le niveau 2. Une compétence affichée par un numéro fait partie des avancées et ne peut qu’être remplacée.
+
+Weapons in storage can be given to a mech between battles.
+= Les armes en réserve peuvent être données à un méca entre les combats.
+
+The pilots a new run can start with.
+= Les pilotes avec lesquels une nouvelle partie peut commencer.
+
+Pilots
+= Pilotes
+
+Squads
+= Escouades
 
 # src/game_ui/minecraft_dungeons.rs
 
@@ -3334,11 +5265,11 @@ Single mission: weapons
 Single mission: cars
 = Mission simple : voitures
 
-Game screen: experience, level and perk points
-= Écran de jeu : expérience, niveau et points d'avantage
+Game screen: experience, level, perk points and money
+= Écran de jeu : expérience, niveau, points d'avantage et argent
 
-PlayerStateSave.sav from AppData\\Local\\HighMoon\\Saved\\SaveGames. Experience, level and perk points. Close the game first.
-= PlayerStateSave.sav dans AppData\Local\HighMoon\Saved\SaveGames. Expérience, niveau et points d'avantage. Fermez d'abord le jeu.
+PlayerStateSave.sav from AppData\\Local\\HighMoon\\Saved\\SaveGames. Experience, level, perk points and money. Close the game first.
+= PlayerStateSave.sav dans AppData\Local\HighMoon\Saved\SaveGames. Expérience, niveau, points d'avantage et argent. Fermez d'abord le jeu.
 
 Game screen: coins and race totals
 = Écran de jeu : pièces et totaux de courses
@@ -9749,9 +11680,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 
 <number>.save in the Ubisoft Connect savegames folder (games 625 and 632). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.
 = <number>.save dans le dossier de sauvegardes d'Ubisoft Connect (jeux 625 et 632). La sauvegarde est déchiffrée, décompressée puis recompressée avec ses contrôles de bloc ; le compte auquel elle appartient est conservé. Fermez d'abord le jeu et désactivez les sauvegardes cloud dans Ubisoft Connect, sinon l'ancienne sauvegarde risque de revenir.
-
-<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Character names are shown but not edited. Skills are in the Tree under each ranger's skillXps.
-= <save name>.xml dans un dossier sous Save Games (le .bin à côté n'est pas nécessaire). Les noms des personnages sont affichés mais non modifiés. Les compétences sont dans l'Arbre, sous le skillXps de chaque ranger.
 
 A
 = A
@@ -33189,9 +35117,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day
 = Écran de jeu : ressources élémentaires et mana restant de chaque joueur, niveau, expérience et améliorations de compétences de chaque héros, points et jour de la campagne
 
-Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml
-= Écran de jeu : niveau, expérience, santé, points d'attribut, de compétence et de trait, victimes et sept attributs de chaque ranger ; les compétences et objets sont dans l'Arbre. Ouvrez <save name>.xml
-
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place
 = Écran de jeu : chaque emplacement du mode Mania et du mode Encore (état, personnage, zone, vies, score, Chaos Emeralds, continues, prochain niveau spécial), modifié sur place
 
@@ -33878,9 +35803,6 @@ Opens as JSON, every value by name
 
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = S'ouvre en JSON, chaque valeur par nom. Le chiffrement XOR de la sauvegarde est retiré puis remis à l'enregistrement
-
-Opens as JSON, every value by name: the save's LZF layers (the slot file, its boot and global entries, and the JSON kept inside strings) are unpacked and packed again on save. Condition, hunger, thirst, fatigue, skills, inventory and the player's position are in the Tree
-= S'ouvre en JSON, chaque valeur par nom : les couches LZF de la sauvegarde (le fichier d'emplacement, ses entrées boot et globales, et le JSON conservé dans les chaînes) sont décompressées et recompressées à l'enregistrement. État, faim, soif, fatigue, compétences, inventaire et position du joueur sont dans l'Arbre
 
 Opens as JSON: gold nuggets, meta bonuses, achievements, characters and stats, every value by name. The save's XOR encryption is removed and put back on save
 = S'ouvre en JSON : pépites d'or, bonus méta, succès, personnages et stats, chaque valeur par nom. Le chiffrement XOR de la sauvegarde est retiré puis remis à l'enregistrement
@@ -35289,9 +37211,6 @@ Save_<n>.sav from AppData\\LocalLow\\TeamSoda\\Duckov\\Saves (the .bac files bes
 = Save_<n>.sav de AppData\LocalLow\TeamSoda\Duckov\Saves (les .bac à côté sont les sauvegardes de secours du jeu). Votre argent, expérience et le jour. Objets, coffres et quêtes sont dans l’Arbre. Fermez d’abord le jeu.
 
 # Into the Breach
-Game screen: which squads are unlocked and the totals the game keeps (games played, enemies killed, islands secured, pods, total score). The Lua profile is edited in place
-= Écran de jeu : quelles escouades sont débloquées et les totaux tenus par le jeu (parties, ennemis tués, îles sécurisées, capsules, score total). Le profil Lua est modifié sur place
-
 Island unlocked
 = Île débloquée
 
@@ -35301,47 +37220,8 @@ Islands secured
 Pods collected
 = Capsules récupérées
 
-Squad 1
-= Escouade 1
-
-Squad 10
-= Escouade 10
-
-Squad 11
-= Escouade 11
-
-Squad 2
-= Escouade 2
-
-Squad 3
-= Escouade 3
-
-Squad 4
-= Escouade 4
-
-Squad 5
-= Escouade 5
-
-Squad 6
-= Escouade 6
-
-Squad 7
-= Escouade 7
-
-Squad 8
-= Escouade 8
-
-Squad 9
-= Escouade 9
-
 Total score
 = Score total
-
-Unlocked squads
-= Escouades débloquées
-
-profile.lua from Documents\\My Games\\Into the Breach\\profile_<name> (one folder per profile). Which squads are unlocked, and the totals the game keeps (games played, enemies killed, islands secured, pods). Pilots, achievements and the run in progress stay in the Tree. Close the game first.
-= profile.lua de Documents\My Games\Into the Breach\profile_<nom> (un dossier par profil). Quelles escouades sont débloquées et les totaux du jeu (parties, ennemis tués, îles sécurisées, capsules). Pilotes, succès et la partie en cours sont dans l’Arbre. Fermez d’abord le jeu.
 
 # data/games, src/games.rs (tycoon games)
 A .career save from Saved Games\\Frontier Developments\\Jurassic World Evolution\\<id>\\Saves (the .sandbox saves hold no career money). The money the career keeps for each island, up to the 100,000,000 the game reaches. Everything else in the save is kept as it was, with the file's checksum written again. Close the game first.
@@ -37983,11 +39863,11 @@ Bricks destroyed
 = Briques détruites
 
 # Nuclear Throne screen
-Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing
-= Écran de jeu : parties, victoires, morts et éliminations de chaque mutant. JSON simple, réécrit sans la mise en forme du jeu ; désactivez Steam Cloud avant de modifier
+Game screen: unlock mutants, B-skins, crowns and hard mode, and each mutant's runs, wins, deaths and kills. Turn Steam Cloud off before editing
+= Écran de jeu : déblocage des mutants, B-skins, couronnes et du mode difficile, plus les parties, victoires, morts et éliminations de chaque mutant. Désactivez Steam Cloud avant de modifier
 
-nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Unlocks and crowns stay in the Tree. Close the game first.
-= nuclearthrone.sav de %LOCALAPPDATA%\nuclearthrone (pas la sauvegarde de secours à côté ; désactivez Steam Cloud pour le jeu, sinon il peut remettre l’ancienne sauvegarde). Parties, victoires, morts et éliminations de chaque mutant. Déblocages et couronnes sont dans l’Arbre. Fermez d’abord le jeu.
+nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Close the game first.
+= nuclearthrone.sav de %LOCALAPPDATA%\nuclearthrone (pas la sauvegarde de secours à côté ; désactivez Steam Cloud pour le jeu, sinon il peut remettre l’ancienne sauvegarde). Parties, victoires, morts et éliminations de chaque mutant. Fermez d’abord le jeu.
 
 Mutants
 = Mutants

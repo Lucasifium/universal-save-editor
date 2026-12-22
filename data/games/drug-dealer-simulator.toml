@@ -1,0 +1,51 @@
+name = "Drug Dealer Simulator"
+tab = "Dealer"
+accent = [90, 170, 110]
+kind = "Drug Dealer Simulator save"
+markers = ["/Player/Level", "/Skills/Salesman"]
+subtitle = 'saveSlot-0.save (one file per slot) from AppData\Local\DrugDealerSimulator\Saved\Serialized. Money, cash stacks, debt, level and skills. Close the game first.'
+tiles = [
+    ["Bank account", "/Money/Bank account"],
+    ["Level", "/Player/Level"],
+    ["Skill points", "/Player/Skill points"],
+]
+
+[[sections]]
+title = "Money"
+rows = [
+    ["Cryptocurrency", "/Money/Cryptocurrency"],
+    ["Debt to Eddie", "/Money/Debt to Eddie"],
+    ["Money being laundered", "/Money/Money being laundered"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Experience", "/Player/Experience"],
+    ["Reputation", "/Player/Reputation"],
+    ["Exposure", "/Player/Exposure"],
+    ["Risk", "/Player/Risk"],
+    ["Gang satisfaction", "/Player/Gang satisfaction"],
+    ["Day", "/Player/Day"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Lockpicking", "/Skills/Lockpicking"],
+    ["Pockets", "/Skills/Pockets"],
+    ["Stamina", "/Skills/Stamina"],
+    ["Runner", "/Skills/Runner"],
+    ["Stealth", "/Skills/Stealth"],
+    ["Illusionist", "/Skills/Illusionist"],
+    ["Salesman", "/Skills/Salesman"],
+    ["Quick learner", "/Skills/Quick learner"],
+]
+
+[[tables]]
+title = "Stacks of cash"
+path = "/Cash"
+name = ["/Place"]
+cols = [
+    ["Amount", "/Amount"],
+]

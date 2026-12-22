@@ -1,0 +1,11 @@
+name = "Rambo: The Video Game"
+tab = "Rambo"
+accent = [110, 130, 70]
+kind = "INI / config"
+markers = ["/FREE_SKILL_POINTS", "/CAMPAIGN_PROGRESS", "/EXP"]
+subtitle = '''0 (one file per slot) from %USERPROFILE%\Saved Games\Reef Entertainment\Rambo The Video Game. Skill points, rank and experience. Close the game first.'''
+tiles = [
+    ["Skill points", "/FREE_SKILL_POINTS"],
+    ["Rank", "/RANK"],
+    ["Experience", "/EXP"],
+]
