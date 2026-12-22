@@ -66,7 +66,7 @@ cols = [["Level", "/Level"]]        # editable columns: [heading, pointer inside
 Pointers are JSON pointers into the decoded save (`/a/b/0/c`). Two extra steps help with
 shapes that change order between saves: `/@123` selects the array entry whose `_Hash` is 123
 (RE Engine saves), and `/=name` selects the entry whose `key` is `name`
-(`/=?id=9` the one whose `id` is 9). `/$` is the last entry of an array. `/+1` after
+(`/=?id=9` the one whose `id` is 9; write a `/` in the value as `~1`). `/$` is the last entry of an array. `/+1` after
 any of these is the entry behind the one found, for lists that put a name and its number in two
 entries (`/=?value~1#text=Gold/+1/value`). `/**/name` finds the
 first object at any depth (depth first, in file order) that holds `name` and steps into it, for

@@ -747,6 +747,296 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# data/games, indies 10
+
+0 (one file per slot) from %USERPROFILE%\\Saved Games\\Reef Entertainment\\Rambo The Video Game. Skill points, rank and experience. Close the game first.
+= %USERPROFILE%\Saved Games\Reef Entertainment\Rambo The Video Game の 0（スロットごとに1ファイル）。スキルポイント、ランク、経験値。先にゲームを終了してください。
+
+0.save (one file per slot) from Documents\\Alawar\\Necrosmith\\Saves. The gold you spend between runs. Close the game first.
+= Documents\Alawar\Necrosmith\Saves の 0.save（スロットごとに1ファイル）。ラン以外で使うゴールド。先にゲームを終了してください。
+
+<name>.data (one file per slot) from Documents\\Warm Lamp Games\\Beholder 2\\Saves. Money and authority. Close the game first.
+= Documents\Warm Lamp Games\Beholder 2\Saves の <name>.data（スロットごとに1ファイル）。所持金と権威。先にゲームを終了してください。
+
+<name>.sav (one file per slot) from AppData\\LocalLow\\Shiver Games\\Lucius II. Skill points, lifelines, experience, health and mana. Close the game first.
+= AppData\LocalLow\Shiver Games\Lucius II の <name>.sav（スロットごとに1ファイル）。スキルポイント、ライフライン、経験値、体力、マナ。先にゲームを終了してください。
+
+BMI_Save.sav from %LOCALAPPDATA%\\BrightMemoryInfinite\\Saved\\SaveGames. Reliquaries for upgrades, and spare rounds for every gun. Close the game first.
+= %LOCALAPPDATA%\BrightMemoryInfinite\Saved\SaveGames の BMI_Save.sav。強化に使う聖遺物箱と全武器の予備弾。先にゲームを終了してください。
+
+Bad weed
+= 悪い草
+
+Black thistle
+= 黒アザミ
+
+Bloomsac tea
+= ブルームサック茶
+
+Blue dream tea
+= 青い夢のお茶
+
+Blue energy
+= 青エネルギー
+
+Boards
+= 板
+
+COBProfile.sav from %LOCALAPPDATA%\\COB\\Saved\\SaveGames. The experience that opens new gear and blessings. Close the game first.
+= %LOCALAPPDATA%\COB\Saved\SaveGames の COBProfile.sav。新しい装備と祝福を解放する経験値。先にゲームを終了してください。
+
+Canvases
+= キャンバス
+
+Dark bits
+= 闇のかけら
+
+Earthroot tea
+= アースルート茶
+
+Energy bars
+= エネルギーバー
+
+Experience this level
+= このレベルの経験値
+
+Fabric
+= 布
+
+First player
+= 1人目のプレイヤー
+
+Fooxitar eggs
+= フークシターの卵
+
+Game screen: NEO coins, and the gold and skill points of the current run
+= ゲーム画面：NEOコインと、現在のランのゴールドとスキルポイント
+
+Game screen: coins, flowers, dark bits, health and trinkets
+= ゲーム画面：コイン、花、闇のかけら、体力、トリンケット
+
+Game screen: florins, experience, health and stamina
+= ゲーム画面：フロリン、経験値、体力、スタミナ
+
+Game screen: glowstones, inspiration, materials and teas
+= ゲーム画面：グロウストーン、インスピレーション、素材、お茶
+
+Game screen: insight with every character and the gifts you can give them
+= ゲーム画面：各キャラクターとのインサイトと渡せる贈り物
+
+Game screen: lives, health, energy, arrows and bolts
+= ゲーム画面：残機、体力、エネルギー、矢、ボルト
+
+Game screen: money and authority
+= ゲーム画面：所持金と権威
+
+Game screen: money, health and energy bars, and the turbo charger
+= ゲーム画面：所持金、体力とエネルギーのバー、ターボチャージャー
+
+Game screen: money, metal, wood and scraps
+= ゲーム画面：所持金、金属、木材、スクラップ
+
+Game screen: reliquaries for upgrades, and spare rounds for every gun
+= ゲーム画面：強化に使う聖遺物箱と全武器の予備弾
+
+Game screen: skill points, lifelines, experience, health and mana
+= ゲーム画面：スキルポイント、ライフライン、経験値、体力、マナ
+
+Game screen: skill points, rank and experience
+= ゲーム画面：スキルポイント、ランク、経験値
+
+Game screen: the coins you can spend on outfits
+= ゲーム画面：衣装に使えるコイン
+
+Game screen: the coins you spend on skins and accessories, and the campaign's research points and research ranks
+= ゲーム画面：スキンとアクセサリーに使うコイン、キャンペーンの研究ポイントと研究ランク
+
+Game screen: the experience that opens new gear and blessings
+= ゲーム画面：新しい装備と祝福を解放する経験値
+
+Game screen: the gold you spend between runs
+= ゲーム画面：ラン以外で使うゴールド
+
+Game screen: the upgrade points of both players
+= ゲーム画面：両プレイヤーの強化ポイント
+
+Gifts to give
+= 渡せる贈り物
+
+Glowstones
+= グロウストーン
+
+Health bars
+= 体力バー
+
+Heavy reeds
+= 重いアシ
+
+Hop
+= Hop
+
+Hydrathistle
+= ハイドラシスル
+
+Inky caps
+= ヒトヨタケ
+
+Inspiration
+= インスピレーション
+
+Lacerite arrows
+= ラセライトの矢
+
+Lifelines
+= ライフライン
+
+Lucius
+= Lucius
+
+Manualsave.BIN (one file per slot) from AppData\\LocalLow\\Eastshade Studios\\Eastshade. Glowstones, inspiration, materials and teas. Close the game first.
+= AppData\LocalLow\Eastshade Studios\Eastshade の Manualsave.BIN（スロットごとに1ファイル）。グロウストーン、インスピレーション、素材、お茶。先にゲームを終了してください。
+
+Most arrows
+= 矢の最大数
+
+Most blue energy
+= 青エネルギーの最大値
+
+Most bolts
+= ボルトの最大数
+
+Most candles
+= ろうそくの最大数
+
+Most energy
+= エネルギーの最大値
+
+Most lacerite arrows
+= ラセライトの矢の最大数
+
+Most stamina
+= スタミナの最大値
+
+Mountainwort
+= マウンテンワート
+
+Mountainwort tea
+= マウンテンワート茶
+
+NEO coins
+= NEOコイン
+
+Netherleaf tea
+= ネザーリーフ茶
+
+Player0.sav from %LOCALAPPDATA%\\BarnFinders\\Saved\\SaveGames. Money, metal, wood and scraps. Close the game first.
+= %LOCALAPPDATA%\BarnFinders\Saved\SaveGames の Player0.sav。所持金、金属、木材、スクラップ。先にゲームを終了してください。
+
+Red dream tea
+= 赤い夢のお茶
+
+Reliquaries
+= 聖遺物箱
+
+Roots
+= 根
+
+Rope
+= ロープ
+
+Save 003.save (one file per slot) from Documents\\My Games\\Ghost of a Tale. Florins, experience, health and stamina. Close the game first.
+= Documents\My Games\Ghost of a Tale の Save 003.save（スロットごとに1ファイル）。フロリン、経験値、体力、スタミナ。先にゲームを終了してください。
+
+SavedGame_202004100318.json from AppData\\LocalLow\\NExTStudios\\Biped. The coins you can spend on outfits. Close the game first.
+= AppData\LocalLow\NExTStudios\Biped の SavedGame_202004100318.json。衣装に使えるコイン。先にゲームを終了してください。
+
+Scrag tea
+= スクラッグ茶
+
+Sealant
+= シーラント
+
+Second player
+= 2人目のプレイヤー
+
+Sesha tea
+= セシャ茶
+
+Silver dream tea
+= 銀の夢のお茶
+
+Sticks
+= 棒
+
+Teas
+= お茶
+
+Thunder trout
+= サンダートラウト
+
+Tilo
+= Tilo
+
+Trinket slots
+= トリンケット枠
+
+Trinkets to collect
+= 受け取れるトリンケット
+
+Turbo charger
+= ターボチャージャー
+
+Ultramarine minnows
+= 群青の小魚
+
+UpgradeTreeSaveFile.sav from %LOCALAPPDATA%\\9MonkeysOfShaolin\\Saved\\SaveGames. The upgrade points of both players. Close the game first.
+= %LOCALAPPDATA%\9MonkeysOfShaolin\Saved\SaveGames の UpgradeTreeSaveFile.sav。両プレイヤーの強化ポイント。先にゲームを終了してください。
+
+Wall jump
+= 壁ジャンプ
+
+Wax
+= ワックス
+
+Weapon 1, spare rounds
+= 武器1の予備弾
+
+Weapon 2, spare rounds
+= 武器2の予備弾
+
+Weapon 3, spare rounds
+= 武器3の予備弾
+
+Weapon 4, spare rounds
+= 武器4の予備弾
+
+White bloomsacs
+= 白いブルームサック
+
+Wryn
+= Wryn
+
+hopsave_slot0_v0.hop (one file per slot) from AppData\\LocalLow\\Luckshot Games\\Big Hops. Coins, flowers, dark bits, health and trinkets. Close the game first.
+= AppData\LocalLow\Luckshot Games\Big Hops の hopsave_slot0_v0.hop（スロットごとに1ファイル）。コイン、花、闇のかけら、体力、トリンケット。先にゲームを終了してください。
+
+lornsavegame.sav from %LOCALAPPDATA%\\KINGSOFLORN\\Saved\\SaveGames. Lives, health, energy, arrows and bolts. Close the game first.
+= %LOCALAPPDATA%\KINGSOFLORN\Saved\SaveGames の lornsavegame.sav。残機、体力、エネルギー、矢、ボルト。先にゲームを終了してください。
+
+neoverse_data from Steam\\userdata\\<account>\\994220\\remote. NEO coins, and the gold and skill points of the current run. Close the game first.
+= Steam\userdata\<account>\994220\remote の neoverse_data。NEOコインと、現在のランのゴールドとスキルポイント。先にゲームを終了してください。
+
+player.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. The coins you spend on skins and accessories. Close the game first.
+= %LOCALAPPDATA%\Override\Saved\SaveGames の player.sav。スキンとアクセサリーに使うコイン。先にゲームを終了してください。
+
+savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character and the gifts you can give them. Close the game first.
+= AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id> の savedata.dat。各キャラクターとのインサイトと渡せる贈り物。先にゲームを終了してください。
+
+savegame.sav from Documents\\SavedGames\\Bleed\\Bleed\\AllPlayers. Money, health and energy bars, and the turbo charger. Close the game first.
+= Documents\SavedGames\Bleed\Bleed\AllPlayers の savegame.sav。所持金、体力とエネルギーのバー、ターボチャージャー。先にゲームを終了してください。
+
+story.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. Research points and the rank of each finished research. Close the game first.
+= %LOCALAPPDATA%\Override\Saved\SaveGames の story.sav。研究ポイントと、完了した研究のランク。先にゲームを終了してください。
+
 # data/games, indies 9
 
 <name>.dat (one file per slot) from <install folder>\\Data\\SaveGames. Each hero's experience, character points and power levels. Close the game first.

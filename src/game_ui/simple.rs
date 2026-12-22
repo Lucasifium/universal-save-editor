@@ -242,7 +242,8 @@ fn resolve_steps(root: &Value, p: &str) -> String {
             // `=?name=value`: the entry whose `name` holds that text or number.
             (None, Some(Value::Array(a))) if seg.starts_with("=?") => {
                 let (k, want) = seg[2..].split_once('=').unwrap_or((&seg[2..], ""));
-                match a.iter().position(|e| holds(e, k, want)) {
+                let want = want.replace("~1", "/").replace("~0", "~");
+                match a.iter().position(|e| holds(e, k, &want)) {
                     Some(i) => i.to_string(),
                     None => return "/\u{0}no such entry".to_string(),
                 }

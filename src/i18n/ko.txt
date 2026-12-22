@@ -747,6 +747,296 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# data/games, indies 10
+
+0 (one file per slot) from %USERPROFILE%\\Saved Games\\Reef Entertainment\\Rambo The Video Game. Skill points, rank and experience. Close the game first.
+= %USERPROFILE%\Saved Games\Reef Entertainment\Rambo The Video Game의 0(슬롯마다 파일 하나). 기술 점수, 계급, 경험치. 먼저 게임을 종료하세요.
+
+0.save (one file per slot) from Documents\\Alawar\\Necrosmith\\Saves. The gold you spend between runs. Close the game first.
+= Documents\Alawar\Necrosmith\Saves의 0.save(슬롯마다 파일 하나). 게임 사이에 쓰는 골드. 먼저 게임을 종료하세요.
+
+<name>.data (one file per slot) from Documents\\Warm Lamp Games\\Beholder 2\\Saves. Money and authority. Close the game first.
+= Documents\Warm Lamp Games\Beholder 2\Saves의 <name>.data(슬롯마다 파일 하나). 돈과 권위. 먼저 게임을 종료하세요.
+
+<name>.sav (one file per slot) from AppData\\LocalLow\\Shiver Games\\Lucius II. Skill points, lifelines, experience, health and mana. Close the game first.
+= AppData\LocalLow\Shiver Games\Lucius II의 <name>.sav(슬롯마다 파일 하나). 기술 점수, 라이프라인, 경험치, 체력, 마나. 먼저 게임을 종료하세요.
+
+BMI_Save.sav from %LOCALAPPDATA%\\BrightMemoryInfinite\\Saved\\SaveGames. Reliquaries for upgrades, and spare rounds for every gun. Close the game first.
+= %LOCALAPPDATA%\BrightMemoryInfinite\Saved\SaveGames의 BMI_Save.sav. 강화에 쓰는 성유물함과 모든 총의 예비 탄약. 먼저 게임을 종료하세요.
+
+Bad weed
+= 나쁜 풀
+
+Black thistle
+= 검은 엉겅퀴
+
+Bloomsac tea
+= 블룸색 차
+
+Blue dream tea
+= 푸른 꿈의 차
+
+Blue energy
+= 푸른 에너지
+
+Boards
+= 널빤지
+
+COBProfile.sav from %LOCALAPPDATA%\\COB\\Saved\\SaveGames. The experience that opens new gear and blessings. Close the game first.
+= %LOCALAPPDATA%\COB\Saved\SaveGames의 COBProfile.sav. 새 장비와 축복을 여는 경험치. 먼저 게임을 종료하세요.
+
+Canvases
+= 캔버스
+
+Dark bits
+= 어둠 조각
+
+Earthroot tea
+= 땅뿌리 차
+
+Energy bars
+= 에너지 칸
+
+Experience this level
+= 이번 레벨 경험치
+
+Fabric
+= 천
+
+First player
+= 첫 번째 플레이어
+
+Fooxitar eggs
+= 푹시타 알
+
+Game screen: NEO coins, and the gold and skill points of the current run
+= 게임 화면: NEO 코인, 현재 게임의 골드와 기술 점수
+
+Game screen: coins, flowers, dark bits, health and trinkets
+= 게임 화면: 코인, 꽃, 어둠 조각, 체력, 장신구
+
+Game screen: florins, experience, health and stamina
+= 게임 화면: 플로린, 경험치, 체력, 스태미나
+
+Game screen: glowstones, inspiration, materials and teas
+= 게임 화면: 발광석, 영감, 재료, 차
+
+Game screen: insight with every character and the gifts you can give them
+= 게임 화면: 각 캐릭터의 인사이트와 줄 수 있는 선물
+
+Game screen: lives, health, energy, arrows and bolts
+= 게임 화면: 목숨, 체력, 에너지, 화살, 볼트
+
+Game screen: money and authority
+= 게임 화면: 돈과 권위
+
+Game screen: money, health and energy bars, and the turbo charger
+= 게임 화면: 돈, 체력과 에너지 칸, 터보차저
+
+Game screen: money, metal, wood and scraps
+= 게임 화면: 돈, 금속, 나무, 고철
+
+Game screen: reliquaries for upgrades, and spare rounds for every gun
+= 게임 화면: 강화에 쓰는 성유물함과 모든 총의 예비 탄약
+
+Game screen: skill points, lifelines, experience, health and mana
+= 게임 화면: 기술 점수, 라이프라인, 경험치, 체력, 마나
+
+Game screen: skill points, rank and experience
+= 게임 화면: 기술 점수, 계급, 경험치
+
+Game screen: the coins you can spend on outfits
+= 게임 화면: 의상에 쓸 수 있는 코인
+
+Game screen: the coins you spend on skins and accessories, and the campaign's research points and research ranks
+= 게임 화면: 스킨과 액세서리에 쓰는 코인, 캠페인의 연구 점수와 연구 등급
+
+Game screen: the experience that opens new gear and blessings
+= 게임 화면: 새 장비와 축복을 여는 경험치
+
+Game screen: the gold you spend between runs
+= 게임 화면: 게임 사이에 쓰는 골드
+
+Game screen: the upgrade points of both players
+= 게임 화면: 두 플레이어의 강화 점수
+
+Gifts to give
+= 줄 수 있는 선물
+
+Glowstones
+= 발광석
+
+Health bars
+= 체력 칸
+
+Heavy reeds
+= 무거운 갈대
+
+Hop
+= Hop
+
+Hydrathistle
+= 하이드라시슬
+
+Inky caps
+= 먹물버섯
+
+Inspiration
+= 영감
+
+Lacerite arrows
+= 라세라이트 화살
+
+Lifelines
+= 라이프라인
+
+Lucius
+= Lucius
+
+Manualsave.BIN (one file per slot) from AppData\\LocalLow\\Eastshade Studios\\Eastshade. Glowstones, inspiration, materials and teas. Close the game first.
+= AppData\LocalLow\Eastshade Studios\Eastshade의 Manualsave.BIN(슬롯마다 파일 하나). 발광석, 영감, 재료, 차. 먼저 게임을 종료하세요.
+
+Most arrows
+= 최대 화살
+
+Most blue energy
+= 최대 푸른 에너지
+
+Most bolts
+= 최대 볼트
+
+Most candles
+= 최대 양초
+
+Most energy
+= 최대 에너지
+
+Most lacerite arrows
+= 최대 라세라이트 화살
+
+Most stamina
+= 최대 스태미나
+
+Mountainwort
+= 산풀
+
+Mountainwort tea
+= 산풀 차
+
+NEO coins
+= NEO 코인
+
+Netherleaf tea
+= 네더리프 차
+
+Player0.sav from %LOCALAPPDATA%\\BarnFinders\\Saved\\SaveGames. Money, metal, wood and scraps. Close the game first.
+= %LOCALAPPDATA%\BarnFinders\Saved\SaveGames의 Player0.sav. 돈, 금속, 나무, 고철. 먼저 게임을 종료하세요.
+
+Red dream tea
+= 붉은 꿈의 차
+
+Reliquaries
+= 성유물함
+
+Roots
+= 뿌리
+
+Rope
+= 밧줄
+
+Save 003.save (one file per slot) from Documents\\My Games\\Ghost of a Tale. Florins, experience, health and stamina. Close the game first.
+= Documents\My Games\Ghost of a Tale의 Save 003.save(슬롯마다 파일 하나). 플로린, 경험치, 체력, 스태미나. 먼저 게임을 종료하세요.
+
+SavedGame_202004100318.json from AppData\\LocalLow\\NExTStudios\\Biped. The coins you can spend on outfits. Close the game first.
+= AppData\LocalLow\NExTStudios\Biped의 SavedGame_202004100318.json. 의상에 쓸 수 있는 코인. 먼저 게임을 종료하세요.
+
+Scrag tea
+= 스크래그 차
+
+Sealant
+= 밀폐제
+
+Second player
+= 두 번째 플레이어
+
+Sesha tea
+= 세샤 차
+
+Silver dream tea
+= 은빛 꿈의 차
+
+Sticks
+= 막대기
+
+Teas
+= 차
+
+Thunder trout
+= 천둥 송어
+
+Tilo
+= Tilo
+
+Trinket slots
+= 장신구 칸
+
+Trinkets to collect
+= 받을 장신구
+
+Turbo charger
+= 터보차저
+
+Ultramarine minnows
+= 군청색 피라미
+
+UpgradeTreeSaveFile.sav from %LOCALAPPDATA%\\9MonkeysOfShaolin\\Saved\\SaveGames. The upgrade points of both players. Close the game first.
+= %LOCALAPPDATA%\9MonkeysOfShaolin\Saved\SaveGames의 UpgradeTreeSaveFile.sav. 두 플레이어의 강화 점수. 먼저 게임을 종료하세요.
+
+Wall jump
+= 벽 점프
+
+Wax
+= 밀랍
+
+Weapon 1, spare rounds
+= 무기 1 예비 탄약
+
+Weapon 2, spare rounds
+= 무기 2 예비 탄약
+
+Weapon 3, spare rounds
+= 무기 3 예비 탄약
+
+Weapon 4, spare rounds
+= 무기 4 예비 탄약
+
+White bloomsacs
+= 하얀 블룸색
+
+Wryn
+= Wryn
+
+hopsave_slot0_v0.hop (one file per slot) from AppData\\LocalLow\\Luckshot Games\\Big Hops. Coins, flowers, dark bits, health and trinkets. Close the game first.
+= AppData\LocalLow\Luckshot Games\Big Hops의 hopsave_slot0_v0.hop(슬롯마다 파일 하나). 코인, 꽃, 어둠 조각, 체력, 장신구. 먼저 게임을 종료하세요.
+
+lornsavegame.sav from %LOCALAPPDATA%\\KINGSOFLORN\\Saved\\SaveGames. Lives, health, energy, arrows and bolts. Close the game first.
+= %LOCALAPPDATA%\KINGSOFLORN\Saved\SaveGames의 lornsavegame.sav. 목숨, 체력, 에너지, 화살, 볼트. 먼저 게임을 종료하세요.
+
+neoverse_data from Steam\\userdata\\<account>\\994220\\remote. NEO coins, and the gold and skill points of the current run. Close the game first.
+= Steam\userdata\<account>\994220\remote의 neoverse_data. NEO 코인, 현재 게임의 골드와 기술 점수. 먼저 게임을 종료하세요.
+
+player.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. The coins you spend on skins and accessories. Close the game first.
+= %LOCALAPPDATA%\Override\Saved\SaveGames의 player.sav. 스킨과 액세서리에 쓰는 코인. 먼저 게임을 종료하세요.
+
+savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character and the gifts you can give them. Close the game first.
+= AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id>의 savedata.dat. 각 캐릭터의 인사이트와 줄 수 있는 선물. 먼저 게임을 종료하세요.
+
+savegame.sav from Documents\\SavedGames\\Bleed\\Bleed\\AllPlayers. Money, health and energy bars, and the turbo charger. Close the game first.
+= Documents\SavedGames\Bleed\Bleed\AllPlayers의 savegame.sav. 돈, 체력과 에너지 칸, 터보차저. 먼저 게임을 종료하세요.
+
+story.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. Research points and the rank of each finished research. Close the game first.
+= %LOCALAPPDATA%\Override\Saved\SaveGames의 story.sav. 연구 점수와 완료한 연구의 등급. 먼저 게임을 종료하세요.
+
 # data/games, indies 9
 
 <name>.dat (one file per slot) from <install folder>\\Data\\SaveGames. Each hero's experience, character points and power levels. Close the game first.

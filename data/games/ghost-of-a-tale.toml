@@ -1,0 +1,27 @@
+name = "Ghost of a Tale"
+tab = "Tilo"
+accent = [170, 130, 80]
+kind = "XML"
+markers = ["/GameTrackableHolder/trackeds/TrackedGameObject", "/GameTrackableHolder/saveSlotPlaytime"]
+subtitle = '''Save 003.save (one file per slot) from Documents\My Games\Ghost of a Tale. Florins, experience, health and stamina. Close the game first.'''
+tiles = [
+    ["Florins", "/GameTrackableHolder/trackeds/TrackedGameObject/=?objectPath=Player_prefab/customData/TrackedField/=?fieldName=moneyAmount/value/#text"],
+    ["Level", "/GameTrackableHolder/trackeds/TrackedGameObject/=?objectPath=XPManager/customData/TrackedField/=?fieldName=playerCurrentLevel/value/#text"],
+]
+
+[[sections]]
+title = "Tilo"
+rows = [
+    ["Health", "/GameTrackableHolder/trackeds/TrackedGameObject/=?objectPath=Player_prefab/customData/TrackedField/=?fieldName=currentHealth/value/#text"],
+    ["Most health", "/GameTrackableHolder/trackeds/TrackedGameObject/=?objectPath=Player_prefab/customData/TrackedField/=?fieldName=healthMax/value/#text"],
+    ["Stamina", "/GameTrackableHolder/trackeds/TrackedGameObject/=?objectPath=Player_prefab/customData/TrackedField/=?fieldName=currentStamina/value/#text"],
+    ["Most stamina", "/GameTrackableHolder/trackeds/TrackedGameObject/=?objectPath=Player_prefab/customData/TrackedField/=?fieldName=staminaMax/value/#text"],
+    ["Most candles", "/GameTrackableHolder/trackeds/TrackedGameObject/=?objectPath=Player_prefab/customData/TrackedField/=?fieldName=maxNumberOfCandles/value/#text"],
+]
+
+[[sections]]
+title = "Experience"
+rows = [
+    ["Total experience", "/GameTrackableHolder/trackeds/TrackedGameObject/=?objectPath=XPManager/customData/TrackedField/=?fieldName=totalXP/value/#text"],
+    ["Experience this level", "/GameTrackableHolder/trackeds/TrackedGameObject/=?objectPath=XPManager/customData/TrackedField/=?fieldName=currentLevelXP/value/#text"],
+]

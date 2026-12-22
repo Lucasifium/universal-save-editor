@@ -747,6 +747,296 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# data/games, indies 10
+
+0 (one file per slot) from %USERPROFILE%\\Saved Games\\Reef Entertainment\\Rambo The Video Game. Skill points, rank and experience. Close the game first.
+= 0 (jeden plik na slot) z %USERPROFILE%\Saved Games\Reef Entertainment\Rambo The Video Game. Punkty umiejętności, stopień i doświadczenie. Najpierw zamknij grę.
+
+0.save (one file per slot) from Documents\\Alawar\\Necrosmith\\Saves. The gold you spend between runs. Close the game first.
+= 0.save (jeden plik na slot) z Documents\Alawar\Necrosmith\Saves. Złoto wydawane między podejściami. Najpierw zamknij grę.
+
+<name>.data (one file per slot) from Documents\\Warm Lamp Games\\Beholder 2\\Saves. Money and authority. Close the game first.
+= <name>.data (jeden plik na slot) z Documents\Warm Lamp Games\Beholder 2\Saves. Pieniądze i autorytet. Najpierw zamknij grę.
+
+<name>.sav (one file per slot) from AppData\\LocalLow\\Shiver Games\\Lucius II. Skill points, lifelines, experience, health and mana. Close the game first.
+= <name>.sav (jeden plik na slot) z AppData\LocalLow\Shiver Games\Lucius II. Punkty umiejętności, koła ratunkowe, doświadczenie, zdrowie i mana. Najpierw zamknij grę.
+
+BMI_Save.sav from %LOCALAPPDATA%\\BrightMemoryInfinite\\Saved\\SaveGames. Reliquaries for upgrades, and spare rounds for every gun. Close the game first.
+= BMI_Save.sav z %LOCALAPPDATA%\BrightMemoryInfinite\Saved\SaveGames. Relikwiarze na ulepszenia i zapas naboi do każdej broni. Najpierw zamknij grę.
+
+Bad weed
+= Złe ziele
+
+Black thistle
+= Czarny oset
+
+Bloomsac tea
+= Herbata z bloomsaca
+
+Blue dream tea
+= Niebieska herbata snów
+
+Blue energy
+= Niebieska energia
+
+Boards
+= Deski
+
+COBProfile.sav from %LOCALAPPDATA%\\COB\\Saved\\SaveGames. The experience that opens new gear and blessings. Close the game first.
+= COBProfile.sav z %LOCALAPPDATA%\COB\Saved\SaveGames. Doświadczenie, które odblokowuje sprzęt i błogosławieństwa. Najpierw zamknij grę.
+
+Canvases
+= Płótna
+
+Dark bits
+= Mroczne odłamki
+
+Earthroot tea
+= Herbata z ziemnego korzenia
+
+Energy bars
+= Paski energii
+
+Experience this level
+= Doświadczenie na tym poziomie
+
+Fabric
+= Tkanina
+
+First player
+= Pierwszy gracz
+
+Fooxitar eggs
+= Jaja fooxitara
+
+Game screen: NEO coins, and the gold and skill points of the current run
+= Ekran gry: monety NEO oraz złoto i punkty umiejętności bieżącego podejścia
+
+Game screen: coins, flowers, dark bits, health and trinkets
+= Ekran gry: monety, kwiaty, mroczne odłamki, zdrowie i błyskotki
+
+Game screen: florins, experience, health and stamina
+= Ekran gry: floreny, doświadczenie, zdrowie i wytrzymałość
+
+Game screen: glowstones, inspiration, materials and teas
+= Ekran gry: świecące kamienie, inspiracja, materiały i herbaty
+
+Game screen: insight with every character and the gifts you can give them
+= Ekran gry: więź z każdą postacią i prezenty, które możesz jej dać
+
+Game screen: lives, health, energy, arrows and bolts
+= Ekran gry: życia, zdrowie, energia, strzały i bełty
+
+Game screen: money and authority
+= Ekran gry: pieniądze i autorytet
+
+Game screen: money, health and energy bars, and the turbo charger
+= Ekran gry: pieniądze, paski zdrowia i energii oraz turbosprężarka
+
+Game screen: money, metal, wood and scraps
+= Ekran gry: pieniądze, metal, drewno i złom
+
+Game screen: reliquaries for upgrades, and spare rounds for every gun
+= Ekran gry: relikwiarze na ulepszenia i zapas naboi do każdej broni
+
+Game screen: skill points, lifelines, experience, health and mana
+= Ekran gry: punkty umiejętności, koła ratunkowe, doświadczenie, zdrowie i mana
+
+Game screen: skill points, rank and experience
+= Ekran gry: punkty umiejętności, stopień i doświadczenie
+
+Game screen: the coins you can spend on outfits
+= Ekran gry: monety, które możesz wydać na stroje
+
+Game screen: the coins you spend on skins and accessories, and the campaign's research points and research ranks
+= Ekran gry: monety na skórki i akcesoria oraz punkty i rangi badań kampanii
+
+Game screen: the experience that opens new gear and blessings
+= Ekran gry: doświadczenie, które odblokowuje sprzęt i błogosławieństwa
+
+Game screen: the gold you spend between runs
+= Ekran gry: złoto wydawane między podejściami
+
+Game screen: the upgrade points of both players
+= Ekran gry: punkty ulepszeń obu graczy
+
+Gifts to give
+= Prezenty do wręczenia
+
+Glowstones
+= Świecące kamienie
+
+Health bars
+= Paski zdrowia
+
+Heavy reeds
+= Ciężkie trzciny
+
+Hop
+= Hop
+
+Hydrathistle
+= Hydroset
+
+Inky caps
+= Czernidłaki
+
+Inspiration
+= Inspiracja
+
+Lacerite arrows
+= Strzały z laceritu
+
+Lifelines
+= Koła ratunkowe
+
+Lucius
+= Lucius
+
+Manualsave.BIN (one file per slot) from AppData\\LocalLow\\Eastshade Studios\\Eastshade. Glowstones, inspiration, materials and teas. Close the game first.
+= Manualsave.BIN (jeden plik na slot) z AppData\LocalLow\Eastshade Studios\Eastshade. Świecące kamienie, inspiracja, materiały i herbaty. Najpierw zamknij grę.
+
+Most arrows
+= Maks. strzał
+
+Most blue energy
+= Maks. niebieskiej energii
+
+Most bolts
+= Maks. bełtów
+
+Most candles
+= Maks. świec
+
+Most energy
+= Maks. energii
+
+Most lacerite arrows
+= Maks. strzał z laceritu
+
+Most stamina
+= Maks. wytrzymałości
+
+Mountainwort
+= Ziele górskie
+
+Mountainwort tea
+= Herbata z ziela górskiego
+
+NEO coins
+= Monety NEO
+
+Netherleaf tea
+= Herbata z liścia otchłani
+
+Player0.sav from %LOCALAPPDATA%\\BarnFinders\\Saved\\SaveGames. Money, metal, wood and scraps. Close the game first.
+= Player0.sav z %LOCALAPPDATA%\BarnFinders\Saved\SaveGames. Pieniądze, metal, drewno i złom. Najpierw zamknij grę.
+
+Red dream tea
+= Czerwona herbata snów
+
+Reliquaries
+= Relikwiarze
+
+Roots
+= Korzenie
+
+Rope
+= Lina
+
+Save 003.save (one file per slot) from Documents\\My Games\\Ghost of a Tale. Florins, experience, health and stamina. Close the game first.
+= Save 003.save (jeden plik na slot) z Documents\My Games\Ghost of a Tale. Floreny, doświadczenie, zdrowie i wytrzymałość. Najpierw zamknij grę.
+
+SavedGame_202004100318.json from AppData\\LocalLow\\NExTStudios\\Biped. The coins you can spend on outfits. Close the game first.
+= SavedGame_202004100318.json z AppData\LocalLow\NExTStudios\Biped. Monety, które możesz wydać na stroje. Najpierw zamknij grę.
+
+Scrag tea
+= Herbata scrag
+
+Sealant
+= Uszczelniacz
+
+Second player
+= Drugi gracz
+
+Sesha tea
+= Herbata sesha
+
+Silver dream tea
+= Srebrna herbata snów
+
+Sticks
+= Patyki
+
+Teas
+= Herbaty
+
+Thunder trout
+= Pstrąg grzmotu
+
+Tilo
+= Tilo
+
+Trinket slots
+= Miejsca na błyskotki
+
+Trinkets to collect
+= Błyskotki do odebrania
+
+Turbo charger
+= Turbosprężarka
+
+Ultramarine minnows
+= Ultramarynowe strzeble
+
+UpgradeTreeSaveFile.sav from %LOCALAPPDATA%\\9MonkeysOfShaolin\\Saved\\SaveGames. The upgrade points of both players. Close the game first.
+= UpgradeTreeSaveFile.sav z %LOCALAPPDATA%\9MonkeysOfShaolin\Saved\SaveGames. Punkty ulepszeń obu graczy. Najpierw zamknij grę.
+
+Wall jump
+= Skok od ściany
+
+Wax
+= Wosk
+
+Weapon 1, spare rounds
+= Broń 1, zapas naboi
+
+Weapon 2, spare rounds
+= Broń 2, zapas naboi
+
+Weapon 3, spare rounds
+= Broń 3, zapas naboi
+
+Weapon 4, spare rounds
+= Broń 4, zapas naboi
+
+White bloomsacs
+= Białe bloomsaki
+
+Wryn
+= Wryn
+
+hopsave_slot0_v0.hop (one file per slot) from AppData\\LocalLow\\Luckshot Games\\Big Hops. Coins, flowers, dark bits, health and trinkets. Close the game first.
+= hopsave_slot0_v0.hop (jeden plik na slot) z AppData\LocalLow\Luckshot Games\Big Hops. Monety, kwiaty, mroczne odłamki, zdrowie i błyskotki. Najpierw zamknij grę.
+
+lornsavegame.sav from %LOCALAPPDATA%\\KINGSOFLORN\\Saved\\SaveGames. Lives, health, energy, arrows and bolts. Close the game first.
+= lornsavegame.sav z %LOCALAPPDATA%\KINGSOFLORN\Saved\SaveGames. Życia, zdrowie, energia, strzały i bełty. Najpierw zamknij grę.
+
+neoverse_data from Steam\\userdata\\<account>\\994220\\remote. NEO coins, and the gold and skill points of the current run. Close the game first.
+= neoverse_data z Steam\userdata\<account>\994220\remote. Monety NEO oraz złoto i punkty umiejętności bieżącego podejścia. Najpierw zamknij grę.
+
+player.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. The coins you spend on skins and accessories. Close the game first.
+= player.sav z %LOCALAPPDATA%\Override\Saved\SaveGames. Monety wydawane na skórki i akcesoria. Najpierw zamknij grę.
+
+savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character and the gifts you can give them. Close the game first.
+= savedata.dat z AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id>. Więź z każdą postacią i prezenty, które możesz jej dać. Najpierw zamknij grę.
+
+savegame.sav from Documents\\SavedGames\\Bleed\\Bleed\\AllPlayers. Money, health and energy bars, and the turbo charger. Close the game first.
+= savegame.sav z Documents\SavedGames\Bleed\Bleed\AllPlayers. Pieniądze, paski zdrowia i energii oraz turbosprężarka. Najpierw zamknij grę.
+
+story.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. Research points and the rank of each finished research. Close the game first.
+= story.sav z %LOCALAPPDATA%\Override\Saved\SaveGames. Punkty badań i ranga każdego ukończonego badania. Najpierw zamknij grę.
+
 # data/games, indies 9
 
 <name>.dat (one file per slot) from <install folder>\\Data\\SaveGames. Each hero's experience, character points and power levels. Close the game first.

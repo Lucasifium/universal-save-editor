@@ -747,6 +747,296 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# data/games, indies 10
+
+0 (one file per slot) from %USERPROFILE%\\Saved Games\\Reef Entertainment\\Rambo The Video Game. Skill points, rank and experience. Close the game first.
+= 0 (eine Datei pro Spielstand) aus %USERPROFILE%\Saved Games\Reef Entertainment\Rambo The Video Game. Fertigkeitspunkte, Rang und Erfahrung. Schließe zuerst das Spiel.
+
+0.save (one file per slot) from Documents\\Alawar\\Necrosmith\\Saves. The gold you spend between runs. Close the game first.
+= 0.save (eine Datei pro Spielstand) aus Documents\Alawar\Necrosmith\Saves. Das Gold, das du zwischen den Runden ausgibst. Schließe zuerst das Spiel.
+
+<name>.data (one file per slot) from Documents\\Warm Lamp Games\\Beholder 2\\Saves. Money and authority. Close the game first.
+= <name>.data (eine Datei pro Spielstand) aus Documents\Warm Lamp Games\Beholder 2\Saves. Geld und Autorität. Schließe zuerst das Spiel.
+
+<name>.sav (one file per slot) from AppData\\LocalLow\\Shiver Games\\Lucius II. Skill points, lifelines, experience, health and mana. Close the game first.
+= <name>.sav (eine Datei pro Spielstand) aus AppData\LocalLow\Shiver Games\Lucius II. Fertigkeitspunkte, Rettungsleinen, Erfahrung, Gesundheit und Mana. Schließe zuerst das Spiel.
+
+BMI_Save.sav from %LOCALAPPDATA%\\BrightMemoryInfinite\\Saved\\SaveGames. Reliquaries for upgrades, and spare rounds for every gun. Close the game first.
+= BMI_Save.sav aus %LOCALAPPDATA%\BrightMemoryInfinite\Saved\SaveGames. Reliquiare für Verbesserungen und Reservemunition für jede Waffe. Schließe zuerst das Spiel.
+
+Bad weed
+= Übelkraut
+
+Black thistle
+= Schwarze Distel
+
+Bloomsac tea
+= Bloomsac-Tee
+
+Blue dream tea
+= Blauer Traumtee
+
+Blue energy
+= Blaue Energie
+
+Boards
+= Bretter
+
+COBProfile.sav from %LOCALAPPDATA%\\COB\\Saved\\SaveGames. The experience that opens new gear and blessings. Close the game first.
+= COBProfile.sav aus %LOCALAPPDATA%\COB\Saved\SaveGames. Die Erfahrung, die neue Ausrüstung und Segen freischaltet. Schließe zuerst das Spiel.
+
+Canvases
+= Leinwände
+
+Dark bits
+= Dunkle Splitter
+
+Earthroot tea
+= Erdwurzeltee
+
+Energy bars
+= Energiebalken
+
+Experience this level
+= Erfahrung auf dieser Stufe
+
+Fabric
+= Stoff
+
+First player
+= Erster Spieler
+
+Fooxitar eggs
+= Fooxitar-Eier
+
+Game screen: NEO coins, and the gold and skill points of the current run
+= Spielansicht: NEO-Münzen sowie Gold und Fertigkeitspunkte des laufenden Durchgangs
+
+Game screen: coins, flowers, dark bits, health and trinkets
+= Spielansicht: Münzen, Blumen, dunkle Splitter, Gesundheit und Anhänger
+
+Game screen: florins, experience, health and stamina
+= Spielansicht: Florine, Erfahrung, Gesundheit und Ausdauer
+
+Game screen: glowstones, inspiration, materials and teas
+= Spielansicht: Leuchtsteine, Inspiration, Materialien und Tees
+
+Game screen: insight with every character and the gifts you can give them
+= Spielansicht: Verbundenheit mit jeder Figur und die Geschenke, die du ihr geben kannst
+
+Game screen: lives, health, energy, arrows and bolts
+= Spielansicht: Leben, Gesundheit, Energie, Pfeile und Bolzen
+
+Game screen: money and authority
+= Spielansicht: Geld und Autorität
+
+Game screen: money, health and energy bars, and the turbo charger
+= Spielansicht: Geld, Lebens- und Energiebalken und der Turbolader
+
+Game screen: money, metal, wood and scraps
+= Spielansicht: Geld, Metall, Holz und Schrott
+
+Game screen: reliquaries for upgrades, and spare rounds for every gun
+= Spielansicht: Reliquiare für Verbesserungen und Reservemunition für jede Waffe
+
+Game screen: skill points, lifelines, experience, health and mana
+= Spielansicht: Fertigkeitspunkte, Rettungsleinen, Erfahrung, Gesundheit und Mana
+
+Game screen: skill points, rank and experience
+= Spielansicht: Fertigkeitspunkte, Rang und Erfahrung
+
+Game screen: the coins you can spend on outfits
+= Spielansicht: die Münzen, die du für Outfits ausgeben kannst
+
+Game screen: the coins you spend on skins and accessories, and the campaign's research points and research ranks
+= Spielansicht: die Münzen für Skins und Zubehör sowie Forschungspunkte und Forschungsränge der Kampagne
+
+Game screen: the experience that opens new gear and blessings
+= Spielansicht: die Erfahrung, die neue Ausrüstung und Segen freischaltet
+
+Game screen: the gold you spend between runs
+= Spielansicht: das Gold, das du zwischen den Runden ausgibst
+
+Game screen: the upgrade points of both players
+= Spielansicht: die Verbesserungspunkte beider Spieler
+
+Gifts to give
+= Geschenke zum Verschenken
+
+Glowstones
+= Leuchtsteine
+
+Health bars
+= Lebensbalken
+
+Heavy reeds
+= Schweres Schilf
+
+Hop
+= Hop
+
+Hydrathistle
+= Hydradistel
+
+Inky caps
+= Tintlinge
+
+Inspiration
+= Inspiration
+
+Lacerite arrows
+= Laceritpfeile
+
+Lifelines
+= Rettungsleinen
+
+Lucius
+= Lucius
+
+Manualsave.BIN (one file per slot) from AppData\\LocalLow\\Eastshade Studios\\Eastshade. Glowstones, inspiration, materials and teas. Close the game first.
+= Manualsave.BIN (eine Datei pro Spielstand) aus AppData\LocalLow\Eastshade Studios\Eastshade. Leuchtsteine, Inspiration, Materialien und Tees. Schließe zuerst das Spiel.
+
+Most arrows
+= Pfeile höchstens
+
+Most blue energy
+= Blaue Energie höchstens
+
+Most bolts
+= Bolzen höchstens
+
+Most candles
+= Kerzen höchstens
+
+Most energy
+= Energie höchstens
+
+Most lacerite arrows
+= Laceritpfeile höchstens
+
+Most stamina
+= Ausdauer höchstens
+
+Mountainwort
+= Bergkraut
+
+Mountainwort tea
+= Bergkrauttee
+
+NEO coins
+= NEO-Münzen
+
+Netherleaf tea
+= Netherblatttee
+
+Player0.sav from %LOCALAPPDATA%\\BarnFinders\\Saved\\SaveGames. Money, metal, wood and scraps. Close the game first.
+= Player0.sav aus %LOCALAPPDATA%\BarnFinders\Saved\SaveGames. Geld, Metall, Holz und Schrott. Schließe zuerst das Spiel.
+
+Red dream tea
+= Roter Traumtee
+
+Reliquaries
+= Reliquiare
+
+Roots
+= Wurzeln
+
+Rope
+= Seil
+
+Save 003.save (one file per slot) from Documents\\My Games\\Ghost of a Tale. Florins, experience, health and stamina. Close the game first.
+= Save 003.save (eine Datei pro Spielstand) aus Documents\My Games\Ghost of a Tale. Florine, Erfahrung, Gesundheit und Ausdauer. Schließe zuerst das Spiel.
+
+SavedGame_202004100318.json from AppData\\LocalLow\\NExTStudios\\Biped. The coins you can spend on outfits. Close the game first.
+= SavedGame_202004100318.json aus AppData\LocalLow\NExTStudios\Biped. Die Münzen, die du für Outfits ausgeben kannst. Schließe zuerst das Spiel.
+
+Scrag tea
+= Scrag-Tee
+
+Sealant
+= Dichtmittel
+
+Second player
+= Zweiter Spieler
+
+Sesha tea
+= Sesha-Tee
+
+Silver dream tea
+= Silberner Traumtee
+
+Sticks
+= Stöcke
+
+Teas
+= Tees
+
+Thunder trout
+= Donnerforelle
+
+Tilo
+= Tilo
+
+Trinket slots
+= Plätze für Anhänger
+
+Trinkets to collect
+= Abzuholende Anhänger
+
+Turbo charger
+= Turbolader
+
+Ultramarine minnows
+= Ultramarin-Elritzen
+
+UpgradeTreeSaveFile.sav from %LOCALAPPDATA%\\9MonkeysOfShaolin\\Saved\\SaveGames. The upgrade points of both players. Close the game first.
+= UpgradeTreeSaveFile.sav aus %LOCALAPPDATA%\9MonkeysOfShaolin\Saved\SaveGames. Die Verbesserungspunkte beider Spieler. Schließe zuerst das Spiel.
+
+Wall jump
+= Wandsprung
+
+Wax
+= Wachs
+
+Weapon 1, spare rounds
+= Waffe 1, Reservemunition
+
+Weapon 2, spare rounds
+= Waffe 2, Reservemunition
+
+Weapon 3, spare rounds
+= Waffe 3, Reservemunition
+
+Weapon 4, spare rounds
+= Waffe 4, Reservemunition
+
+White bloomsacs
+= Weiße Bloomsacs
+
+Wryn
+= Wryn
+
+hopsave_slot0_v0.hop (one file per slot) from AppData\\LocalLow\\Luckshot Games\\Big Hops. Coins, flowers, dark bits, health and trinkets. Close the game first.
+= hopsave_slot0_v0.hop (eine Datei pro Spielstand) aus AppData\LocalLow\Luckshot Games\Big Hops. Münzen, Blumen, dunkle Splitter, Gesundheit und Anhänger. Schließe zuerst das Spiel.
+
+lornsavegame.sav from %LOCALAPPDATA%\\KINGSOFLORN\\Saved\\SaveGames. Lives, health, energy, arrows and bolts. Close the game first.
+= lornsavegame.sav aus %LOCALAPPDATA%\KINGSOFLORN\Saved\SaveGames. Leben, Gesundheit, Energie, Pfeile und Bolzen. Schließe zuerst das Spiel.
+
+neoverse_data from Steam\\userdata\\<account>\\994220\\remote. NEO coins, and the gold and skill points of the current run. Close the game first.
+= neoverse_data aus Steam\userdata\<account>\994220\remote. NEO-Münzen sowie Gold und Fertigkeitspunkte des laufenden Durchgangs. Schließe zuerst das Spiel.
+
+player.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. The coins you spend on skins and accessories. Close the game first.
+= player.sav aus %LOCALAPPDATA%\Override\Saved\SaveGames. Die Münzen, die du für Skins und Zubehör ausgibst. Schließe zuerst das Spiel.
+
+savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character and the gifts you can give them. Close the game first.
+= savedata.dat aus AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id>. Verbundenheit mit jeder Figur und die Geschenke, die du ihr geben kannst. Schließe zuerst das Spiel.
+
+savegame.sav from Documents\\SavedGames\\Bleed\\Bleed\\AllPlayers. Money, health and energy bars, and the turbo charger. Close the game first.
+= savegame.sav aus Documents\SavedGames\Bleed\Bleed\AllPlayers. Geld, Lebens- und Energiebalken und der Turbolader. Schließe zuerst das Spiel.
+
+story.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. Research points and the rank of each finished research. Close the game first.
+= story.sav aus %LOCALAPPDATA%\Override\Saved\SaveGames. Forschungspunkte und der Rang jeder abgeschlossenen Forschung. Schließe zuerst das Spiel.
+
 # data/games, indies 9
 
 <name>.dat (one file per slot) from <install folder>\\Data\\SaveGames. Each hero's experience, character points and power levels. Close the game first.

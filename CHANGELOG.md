@@ -301,6 +301,23 @@
 - Overlord: new screen for gold and how many minions you can lead.
 - Overlord II: new screen for the gold in the tower.
 - Freedom Force: new screen for every hero's experience, character points and power levels.
+- Barn Finders: new screen for money, metal, wood and scraps.
+- 9 Monkeys of Shaolin: new screen for the upgrade points of both players.
+- Big Hops: new screen for coins, flowers, dark bits, health and trinkets.
+- Biped: new screen for the coins you can spend on outfits.
+- Beholder 2: new screen for money and authority.
+- Bleed: new screen for money, health and energy bars, and the turbo charger.
+- City of Brass: new screen for the experience that opens new gear and blessings.
+- Ghost of a Tale: new screen for florins, experience, health and stamina.
+- Eastshade: new screen for glowstones, inspiration, materials and teas.
+- Bright Memory: Infinite: new screen for reliquaries for upgrades, and spare rounds for every gun.
+- Lucius II: new screen for skill points, lifelines, experience, health and mana.
+- Necrosmith: new screen for the gold you spend between runs.
+- Neoverse: new screen for NEO coins, and the gold and skill points of the current run.
+- Neon White: new screen for insight with every character and the gifts you can give them.
+- Override: Mech City Brawl: new screen for the coins you spend on skins and accessories, and the campaign's research points and research ranks.
+- Kings of Lorn: The Fall of Ebris: new screen for lives, health, energy, arrows and bolts.
+- Rambo: The Video Game: new screen for skill points, rank and experience.
 
 ## 0.9.15
 

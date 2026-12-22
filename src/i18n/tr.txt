@@ -747,6 +747,296 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# data/games, indies 10
+
+0 (one file per slot) from %USERPROFILE%\\Saved Games\\Reef Entertainment\\Rambo The Video Game. Skill points, rank and experience. Close the game first.
+= %USERPROFILE%\Saved Games\Reef Entertainment\Rambo The Video Game içindeki 0 (slot başına bir dosya). Yetenek puanları, rütbe ve deneyim. Önce oyunu kapat.
+
+0.save (one file per slot) from Documents\\Alawar\\Necrosmith\\Saves. The gold you spend between runs. Close the game first.
+= Documents\Alawar\Necrosmith\Saves içindeki 0.save (slot başına bir dosya). Turlar arasında harcadığın altın. Önce oyunu kapat.
+
+<name>.data (one file per slot) from Documents\\Warm Lamp Games\\Beholder 2\\Saves. Money and authority. Close the game first.
+= Documents\Warm Lamp Games\Beholder 2\Saves içindeki <name>.data (slot başına bir dosya). Para ve otorite. Önce oyunu kapat.
+
+<name>.sav (one file per slot) from AppData\\LocalLow\\Shiver Games\\Lucius II. Skill points, lifelines, experience, health and mana. Close the game first.
+= AppData\LocalLow\Shiver Games\Lucius II içindeki <name>.sav (slot başına bir dosya). Yetenek puanları, can simitleri, deneyim, sağlık ve mana. Önce oyunu kapat.
+
+BMI_Save.sav from %LOCALAPPDATA%\\BrightMemoryInfinite\\Saved\\SaveGames. Reliquaries for upgrades, and spare rounds for every gun. Close the game first.
+= %LOCALAPPDATA%\BrightMemoryInfinite\Saved\SaveGames içindeki BMI_Save.sav. Yükseltmeler için kutsal emanetler ve her silahın yedek mermisi. Önce oyunu kapat.
+
+Bad weed
+= Kötü ot
+
+Black thistle
+= Kara devedikeni
+
+Bloomsac tea
+= Bloomsac çayı
+
+Blue dream tea
+= Mavi rüya çayı
+
+Blue energy
+= Mavi enerji
+
+Boards
+= Tahtalar
+
+COBProfile.sav from %LOCALAPPDATA%\\COB\\Saved\\SaveGames. The experience that opens new gear and blessings. Close the game first.
+= %LOCALAPPDATA%\COB\Saved\SaveGames içindeki COBProfile.sav. Yeni ekipman ve kutsamaları açan deneyim. Önce oyunu kapat.
+
+Canvases
+= Tuvaller
+
+Dark bits
+= Karanlık parçalar
+
+Earthroot tea
+= Toprak kökü çayı
+
+Energy bars
+= Enerji çubukları
+
+Experience this level
+= Bu seviyedeki deneyim
+
+Fabric
+= Kumaş
+
+First player
+= Birinci oyuncu
+
+Fooxitar eggs
+= Fooxitar yumurtaları
+
+Game screen: NEO coins, and the gold and skill points of the current run
+= Oyun ekranı: NEO jetonları, geçerli turun altını ve yetenek puanları
+
+Game screen: coins, flowers, dark bits, health and trinkets
+= Oyun ekranı: jetonlar, çiçekler, karanlık parçalar, sağlık ve süsler
+
+Game screen: florins, experience, health and stamina
+= Oyun ekranı: florinler, deneyim, sağlık ve dayanıklılık
+
+Game screen: glowstones, inspiration, materials and teas
+= Oyun ekranı: parlayan taşlar, ilham, malzemeler ve çaylar
+
+Game screen: insight with every character and the gifts you can give them
+= Oyun ekranı: her karakterle yakınlık ve verebileceğin hediyeler
+
+Game screen: lives, health, energy, arrows and bolts
+= Oyun ekranı: canlar, sağlık, enerji, oklar ve cıvata okları
+
+Game screen: money and authority
+= Oyun ekranı: para ve otorite
+
+Game screen: money, health and energy bars, and the turbo charger
+= Oyun ekranı: para, can ve enerji çubukları ve turbo şarj
+
+Game screen: money, metal, wood and scraps
+= Oyun ekranı: para, metal, odun ve hurda
+
+Game screen: reliquaries for upgrades, and spare rounds for every gun
+= Oyun ekranı: yükseltmeler için kutsal emanetler ve her silahın yedek mermisi
+
+Game screen: skill points, lifelines, experience, health and mana
+= Oyun ekranı: yetenek puanları, can simitleri, deneyim, sağlık ve mana
+
+Game screen: skill points, rank and experience
+= Oyun ekranı: yetenek puanları, rütbe ve deneyim
+
+Game screen: the coins you can spend on outfits
+= Oyun ekranı: kıyafetlere harcayabileceğin jetonlar
+
+Game screen: the coins you spend on skins and accessories, and the campaign's research points and research ranks
+= Oyun ekranı: görünüm ve aksesuarlara harcanan jetonlar, seferin araştırma puanları ve seviyeleri
+
+Game screen: the experience that opens new gear and blessings
+= Oyun ekranı: yeni ekipman ve kutsamaları açan deneyim
+
+Game screen: the gold you spend between runs
+= Oyun ekranı: turlar arasında harcadığın altın
+
+Game screen: the upgrade points of both players
+= Oyun ekranı: iki oyuncunun yükseltme puanları
+
+Gifts to give
+= Verilecek hediyeler
+
+Glowstones
+= Parlayan taşlar
+
+Health bars
+= Can çubukları
+
+Heavy reeds
+= Ağır sazlar
+
+Hop
+= Hop
+
+Hydrathistle
+= Hidra dikeni
+
+Inky caps
+= Mürekkep mantarları
+
+Inspiration
+= İlham
+
+Lacerite arrows
+= Laserit okları
+
+Lifelines
+= Can simitleri
+
+Lucius
+= Lucius
+
+Manualsave.BIN (one file per slot) from AppData\\LocalLow\\Eastshade Studios\\Eastshade. Glowstones, inspiration, materials and teas. Close the game first.
+= AppData\LocalLow\Eastshade Studios\Eastshade içindeki Manualsave.BIN (slot başına bir dosya). Parlayan taşlar, ilham, malzemeler ve çaylar. Önce oyunu kapat.
+
+Most arrows
+= En fazla ok
+
+Most blue energy
+= En fazla mavi enerji
+
+Most bolts
+= En fazla cıvata oku
+
+Most candles
+= En fazla mum
+
+Most energy
+= En fazla enerji
+
+Most lacerite arrows
+= En fazla laserit oku
+
+Most stamina
+= En fazla dayanıklılık
+
+Mountainwort
+= Dağ otu
+
+Mountainwort tea
+= Dağ otu çayı
+
+NEO coins
+= NEO jetonları
+
+Netherleaf tea
+= Derin yaprak çayı
+
+Player0.sav from %LOCALAPPDATA%\\BarnFinders\\Saved\\SaveGames. Money, metal, wood and scraps. Close the game first.
+= %LOCALAPPDATA%\BarnFinders\Saved\SaveGames içindeki Player0.sav. Para, metal, odun ve hurda. Önce oyunu kapat.
+
+Red dream tea
+= Kırmızı rüya çayı
+
+Reliquaries
+= Kutsal emanetler
+
+Roots
+= Kökler
+
+Rope
+= Halat
+
+Save 003.save (one file per slot) from Documents\\My Games\\Ghost of a Tale. Florins, experience, health and stamina. Close the game first.
+= Documents\My Games\Ghost of a Tale içindeki Save 003.save (slot başına bir dosya). Florinler, deneyim, sağlık ve dayanıklılık. Önce oyunu kapat.
+
+SavedGame_202004100318.json from AppData\\LocalLow\\NExTStudios\\Biped. The coins you can spend on outfits. Close the game first.
+= AppData\LocalLow\NExTStudios\Biped içindeki SavedGame_202004100318.json. Kıyafetlere harcayabileceğin jetonlar. Önce oyunu kapat.
+
+Scrag tea
+= Scrag çayı
+
+Sealant
+= Sızdırmazlık macunu
+
+Second player
+= İkinci oyuncu
+
+Sesha tea
+= Sesha çayı
+
+Silver dream tea
+= Gümüş rüya çayı
+
+Sticks
+= Çubuklar
+
+Teas
+= Çaylar
+
+Thunder trout
+= Gök gürültüsü alabalığı
+
+Tilo
+= Tilo
+
+Trinket slots
+= Süs yuvaları
+
+Trinkets to collect
+= Alınacak süsler
+
+Turbo charger
+= Turbo şarj
+
+Ultramarine minnows
+= Lacivert golyanlar
+
+UpgradeTreeSaveFile.sav from %LOCALAPPDATA%\\9MonkeysOfShaolin\\Saved\\SaveGames. The upgrade points of both players. Close the game first.
+= %LOCALAPPDATA%\9MonkeysOfShaolin\Saved\SaveGames içindeki UpgradeTreeSaveFile.sav. Iki oyuncunun yükseltme puanları. Önce oyunu kapat.
+
+Wall jump
+= Duvar zıplaması
+
+Wax
+= Balmumu
+
+Weapon 1, spare rounds
+= Silah 1, yedek mermi
+
+Weapon 2, spare rounds
+= Silah 2, yedek mermi
+
+Weapon 3, spare rounds
+= Silah 3, yedek mermi
+
+Weapon 4, spare rounds
+= Silah 4, yedek mermi
+
+White bloomsacs
+= Beyaz bloomsaclar
+
+Wryn
+= Wryn
+
+hopsave_slot0_v0.hop (one file per slot) from AppData\\LocalLow\\Luckshot Games\\Big Hops. Coins, flowers, dark bits, health and trinkets. Close the game first.
+= AppData\LocalLow\Luckshot Games\Big Hops içindeki hopsave_slot0_v0.hop (slot başına bir dosya). Jetonlar, çiçekler, karanlık parçalar, sağlık ve süsler. Önce oyunu kapat.
+
+lornsavegame.sav from %LOCALAPPDATA%\\KINGSOFLORN\\Saved\\SaveGames. Lives, health, energy, arrows and bolts. Close the game first.
+= %LOCALAPPDATA%\KINGSOFLORN\Saved\SaveGames içindeki lornsavegame.sav. Canlar, sağlık, enerji, oklar ve cıvata okları. Önce oyunu kapat.
+
+neoverse_data from Steam\\userdata\\<account>\\994220\\remote. NEO coins, and the gold and skill points of the current run. Close the game first.
+= Steam\userdata\<account>\994220\remote içindeki neoverse_data. NEO jetonları, geçerli turun altını ve yetenek puanları. Önce oyunu kapat.
+
+player.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. The coins you spend on skins and accessories. Close the game first.
+= %LOCALAPPDATA%\Override\Saved\SaveGames içindeki player.sav. Görünüm ve aksesuarlara harcadığın jetonlar. Önce oyunu kapat.
+
+savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character and the gifts you can give them. Close the game first.
+= AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id> içindeki savedata.dat. Her karakterle yakınlık ve verebileceğin hediyeler. Önce oyunu kapat.
+
+savegame.sav from Documents\\SavedGames\\Bleed\\Bleed\\AllPlayers. Money, health and energy bars, and the turbo charger. Close the game first.
+= Documents\SavedGames\Bleed\Bleed\AllPlayers içindeki savegame.sav. Para, can ve enerji çubukları ve turbo şarj. Önce oyunu kapat.
+
+story.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. Research points and the rank of each finished research. Close the game first.
+= %LOCALAPPDATA%\Override\Saved\SaveGames içindeki story.sav. Araştırma puanları ve biten her araştırmanın seviyesi. Önce oyunu kapat.
+
 # data/games, indies 9
 
 <name>.dat (one file per slot) from <install folder>\\Data\\SaveGames. Each hero's experience, character points and power levels. Close the game first.

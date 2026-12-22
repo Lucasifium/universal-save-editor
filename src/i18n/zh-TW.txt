@@ -747,6 +747,296 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# data/games, indies 10
+
+0 (one file per slot) from %USERPROFILE%\\Saved Games\\Reef Entertainment\\Rambo The Video Game. Skill points, rank and experience. Close the game first.
+= %USERPROFILE%\Saved Games\Reef Entertainment\Rambo The Video Game 中的 0（每個存檔位一個檔案）。技能點、軍銜和經驗。請先關閉遊戲。
+
+0.save (one file per slot) from Documents\\Alawar\\Necrosmith\\Saves. The gold you spend between runs. Close the game first.
+= Documents\Alawar\Necrosmith\Saves 中的 0.save（每個存檔位一個檔案）。兩局之間花費的金幣。請先關閉遊戲。
+
+<name>.data (one file per slot) from Documents\\Warm Lamp Games\\Beholder 2\\Saves. Money and authority. Close the game first.
+= Documents\Warm Lamp Games\Beholder 2\Saves 中的 <name>.data（每個存檔位一個檔案）。金錢和權威。請先關閉遊戲。
+
+<name>.sav (one file per slot) from AppData\\LocalLow\\Shiver Games\\Lucius II. Skill points, lifelines, experience, health and mana. Close the game first.
+= AppData\LocalLow\Shiver Games\Lucius II 中的 <name>.sav（每個存檔位一個檔案）。技能點、救命機會、經驗、生命和法力。請先關閉遊戲。
+
+BMI_Save.sav from %LOCALAPPDATA%\\BrightMemoryInfinite\\Saved\\SaveGames. Reliquaries for upgrades, and spare rounds for every gun. Close the game first.
+= %LOCALAPPDATA%\BrightMemoryInfinite\Saved\SaveGames 中的 BMI_Save.sav。用於升級的聖物匣，以及每把槍的備用彈藥。請先關閉遊戲。
+
+Bad weed
+= 壞草
+
+Black thistle
+= 黑薊
+
+Bloomsac tea
+= 花囊茶
+
+Blue dream tea
+= 藍色夢境茶
+
+Blue energy
+= 藍色能量
+
+Boards
+= 木板
+
+COBProfile.sav from %LOCALAPPDATA%\\COB\\Saved\\SaveGames. The experience that opens new gear and blessings. Close the game first.
+= %LOCALAPPDATA%\COB\Saved\SaveGames 中的 COBProfile.sav。解鎖新裝備和祝福的經驗。請先關閉遊戲。
+
+Canvases
+= 畫布
+
+Dark bits
+= 黑暗碎片
+
+Earthroot tea
+= 地根茶
+
+Energy bars
+= 能量條
+
+Experience this level
+= 本級經驗
+
+Fabric
+= 布料
+
+First player
+= 第一位玩家
+
+Fooxitar eggs
+= 福克西塔蛋
+
+Game screen: NEO coins, and the gold and skill points of the current run
+= 遊戲畫面：NEO幣，以及目前一局的金幣和技能點
+
+Game screen: coins, flowers, dark bits, health and trinkets
+= 遊戲畫面：硬幣、花、黑暗碎片、生命和飾品
+
+Game screen: florins, experience, health and stamina
+= 遊戲畫面：弗羅林、經驗、生命和耐力
+
+Game screen: glowstones, inspiration, materials and teas
+= 遊戲畫面：發光石、靈感、材料和茶
+
+Game screen: insight with every character and the gifts you can give them
+= 遊戲畫面：與每個角色的洞悉值，以及可以送出的禮物
+
+Game screen: lives, health, energy, arrows and bolts
+= 遊戲畫面：命數、生命、能量、箭矢和弩箭
+
+Game screen: money and authority
+= 遊戲畫面：金錢和權威
+
+Game screen: money, health and energy bars, and the turbo charger
+= 遊戲畫面：金錢、生命條和能量條，以及渦輪增壓
+
+Game screen: money, metal, wood and scraps
+= 遊戲畫面：金錢、金屬、木材和廢料
+
+Game screen: reliquaries for upgrades, and spare rounds for every gun
+= 遊戲畫面：用於升級的聖物匣，以及每把槍的備用彈藥
+
+Game screen: skill points, lifelines, experience, health and mana
+= 遊戲畫面：技能點、救命機會、經驗、生命和法力
+
+Game screen: skill points, rank and experience
+= 遊戲畫面：技能點、軍銜和經驗
+
+Game screen: the coins you can spend on outfits
+= 遊戲畫面：可用來購買服裝的硬幣
+
+Game screen: the coins you spend on skins and accessories, and the campaign's research points and research ranks
+= 遊戲畫面：用於造型和配件的硬幣，以及戰役的研究點數和研究等級
+
+Game screen: the experience that opens new gear and blessings
+= 遊戲畫面：解鎖新裝備和祝福的經驗
+
+Game screen: the gold you spend between runs
+= 遊戲畫面：兩局之間花費的金幣
+
+Game screen: the upgrade points of both players
+= 遊戲畫面：兩位玩家的升級點數
+
+Gifts to give
+= 可送的禮物
+
+Glowstones
+= 發光石
+
+Health bars
+= 生命條
+
+Heavy reeds
+= 重蘆葦
+
+Hop
+= Hop
+
+Hydrathistle
+= 水薊
+
+Inky caps
+= 墨汁鬼傘
+
+Inspiration
+= 靈感
+
+Lacerite arrows
+= 裂石箭
+
+Lifelines
+= 救命機會
+
+Lucius
+= Lucius
+
+Manualsave.BIN (one file per slot) from AppData\\LocalLow\\Eastshade Studios\\Eastshade. Glowstones, inspiration, materials and teas. Close the game first.
+= AppData\LocalLow\Eastshade Studios\Eastshade 中的 Manualsave.BIN（每個存檔位一個檔案）。發光石、靈感、材料和茶。請先關閉遊戲。
+
+Most arrows
+= 箭矢上限
+
+Most blue energy
+= 藍色能量上限
+
+Most bolts
+= 弩箭上限
+
+Most candles
+= 蠟燭上限
+
+Most energy
+= 能量上限
+
+Most lacerite arrows
+= 裂石箭上限
+
+Most stamina
+= 耐力上限
+
+Mountainwort
+= 山草
+
+Mountainwort tea
+= 山草茶
+
+NEO coins
+= NEO幣
+
+Netherleaf tea
+= 幽葉茶
+
+Player0.sav from %LOCALAPPDATA%\\BarnFinders\\Saved\\SaveGames. Money, metal, wood and scraps. Close the game first.
+= %LOCALAPPDATA%\BarnFinders\Saved\SaveGames 中的 Player0.sav。金錢、金屬、木材和廢料。請先關閉遊戲。
+
+Red dream tea
+= 紅色夢境茶
+
+Reliquaries
+= 聖物匣
+
+Roots
+= 根莖
+
+Rope
+= 繩索
+
+Save 003.save (one file per slot) from Documents\\My Games\\Ghost of a Tale. Florins, experience, health and stamina. Close the game first.
+= Documents\My Games\Ghost of a Tale 中的 Save 003.save（每個存檔位一個檔案）。弗羅林、經驗、生命和耐力。請先關閉遊戲。
+
+SavedGame_202004100318.json from AppData\\LocalLow\\NExTStudios\\Biped. The coins you can spend on outfits. Close the game first.
+= AppData\LocalLow\NExTStudios\Biped 中的 SavedGame_202004100318.json。可用來購買服裝的硬幣。請先關閉遊戲。
+
+Scrag tea
+= 斯克拉格茶
+
+Sealant
+= 密封劑
+
+Second player
+= 第二位玩家
+
+Sesha tea
+= 塞莎茶
+
+Silver dream tea
+= 銀色夢境茶
+
+Sticks
+= 木棍
+
+Teas
+= 茶
+
+Thunder trout
+= 雷鱒
+
+Tilo
+= Tilo
+
+Trinket slots
+= 飾品欄位
+
+Trinkets to collect
+= 待領取的飾品
+
+Turbo charger
+= 渦輪增壓
+
+Ultramarine minnows
+= 群青小魚
+
+UpgradeTreeSaveFile.sav from %LOCALAPPDATA%\\9MonkeysOfShaolin\\Saved\\SaveGames. The upgrade points of both players. Close the game first.
+= %LOCALAPPDATA%\9MonkeysOfShaolin\Saved\SaveGames 中的 UpgradeTreeSaveFile.sav。兩位玩家的升級點數。請先關閉遊戲。
+
+Wall jump
+= 蹬牆跳
+
+Wax
+= 蠟
+
+Weapon 1, spare rounds
+= 武器1備用彈藥
+
+Weapon 2, spare rounds
+= 武器2備用彈藥
+
+Weapon 3, spare rounds
+= 武器3備用彈藥
+
+Weapon 4, spare rounds
+= 武器4備用彈藥
+
+White bloomsacs
+= 白花囊
+
+Wryn
+= Wryn
+
+hopsave_slot0_v0.hop (one file per slot) from AppData\\LocalLow\\Luckshot Games\\Big Hops. Coins, flowers, dark bits, health and trinkets. Close the game first.
+= AppData\LocalLow\Luckshot Games\Big Hops 中的 hopsave_slot0_v0.hop（每個存檔位一個檔案）。硬幣、花、黑暗碎片、生命和飾品。請先關閉遊戲。
+
+lornsavegame.sav from %LOCALAPPDATA%\\KINGSOFLORN\\Saved\\SaveGames. Lives, health, energy, arrows and bolts. Close the game first.
+= %LOCALAPPDATA%\KINGSOFLORN\Saved\SaveGames 中的 lornsavegame.sav。命數、生命、能量、箭矢和弩箭。請先關閉遊戲。
+
+neoverse_data from Steam\\userdata\\<account>\\994220\\remote. NEO coins, and the gold and skill points of the current run. Close the game first.
+= Steam\userdata\<account>\994220\remote 中的 neoverse_data。NEO幣，以及目前一局的金幣和技能點。請先關閉遊戲。
+
+player.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. The coins you spend on skins and accessories. Close the game first.
+= %LOCALAPPDATA%\Override\Saved\SaveGames 中的 player.sav。用於購買造型和配件的硬幣。請先關閉遊戲。
+
+savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character and the gifts you can give them. Close the game first.
+= AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id> 中的 savedata.dat。與每個角色的洞悉值，以及可以送出的禮物。請先關閉遊戲。
+
+savegame.sav from Documents\\SavedGames\\Bleed\\Bleed\\AllPlayers. Money, health and energy bars, and the turbo charger. Close the game first.
+= Documents\SavedGames\Bleed\Bleed\AllPlayers 中的 savegame.sav。金錢、生命條和能量條，以及渦輪增壓。請先關閉遊戲。
+
+story.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. Research points and the rank of each finished research. Close the game first.
+= %LOCALAPPDATA%\Override\Saved\SaveGames 中的 story.sav。研究點數，以及每項已完成研究的等級。請先關閉遊戲。
+
 # data/games, indies 9
 
 <name>.dat (one file per slot) from <install folder>\\Data\\SaveGames. Each hero's experience, character points and power levels. Close the game first.

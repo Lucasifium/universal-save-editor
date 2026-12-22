@@ -747,6 +747,296 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# data/games, indies 10
+
+0 (one file per slot) from %USERPROFILE%\\Saved Games\\Reef Entertainment\\Rambo The Video Game. Skill points, rank and experience. Close the game first.
+= 0 (по файлу на слот) из %USERPROFILE%\Saved Games\Reef Entertainment\Rambo The Video Game. Очки навыков, звание и опыт. Сначала закройте игру.
+
+0.save (one file per slot) from Documents\\Alawar\\Necrosmith\\Saves. The gold you spend between runs. Close the game first.
+= 0.save (по файлу на слот) из Documents\Alawar\Necrosmith\Saves. Золото, которое тратится между забегами. Сначала закройте игру.
+
+<name>.data (one file per slot) from Documents\\Warm Lamp Games\\Beholder 2\\Saves. Money and authority. Close the game first.
+= <name>.data (по файлу на слот) из Documents\Warm Lamp Games\Beholder 2\Saves. Деньги и авторитет. Сначала закройте игру.
+
+<name>.sav (one file per slot) from AppData\\LocalLow\\Shiver Games\\Lucius II. Skill points, lifelines, experience, health and mana. Close the game first.
+= <name>.sav (по файлу на слот) из AppData\LocalLow\Shiver Games\Lucius II. Очки навыков, спасательные жизни, опыт, здоровье и мана. Сначала закройте игру.
+
+BMI_Save.sav from %LOCALAPPDATA%\\BrightMemoryInfinite\\Saved\\SaveGames. Reliquaries for upgrades, and spare rounds for every gun. Close the game first.
+= BMI_Save.sav из %LOCALAPPDATA%\BrightMemoryInfinite\Saved\SaveGames. Реликварии для улучшений и запас патронов для каждого оружия. Сначала закройте игру.
+
+Bad weed
+= Дурная трава
+
+Black thistle
+= Чёрный чертополох
+
+Bloomsac tea
+= Чай из блумсака
+
+Blue dream tea
+= Синий чай снов
+
+Blue energy
+= Синяя энергия
+
+Boards
+= Доски
+
+COBProfile.sav from %LOCALAPPDATA%\\COB\\Saved\\SaveGames. The experience that opens new gear and blessings. Close the game first.
+= COBProfile.sav из %LOCALAPPDATA%\COB\Saved\SaveGames. Опыт, открывающий снаряжение и благословения. Сначала закройте игру.
+
+Canvases
+= Холсты
+
+Dark bits
+= Тёмные частицы
+
+Earthroot tea
+= Чай из земляного корня
+
+Energy bars
+= Полоски энергии
+
+Experience this level
+= Опыт на этом уровне
+
+Fabric
+= Ткань
+
+First player
+= Первый игрок
+
+Fooxitar eggs
+= Яйца фуксита
+
+Game screen: NEO coins, and the gold and skill points of the current run
+= Экран игры: монеты NEO, а также золото и очки навыков текущего забега
+
+Game screen: coins, flowers, dark bits, health and trinkets
+= Экран игры: монеты, цветы, тёмные частицы, здоровье и безделушки
+
+Game screen: florins, experience, health and stamina
+= Экран игры: флорины, опыт, здоровье и выносливость
+
+Game screen: glowstones, inspiration, materials and teas
+= Экран игры: светящиеся камни, вдохновение, материалы и чаи
+
+Game screen: insight with every character and the gifts you can give them
+= Экран игры: близость с каждым персонажем и подарки для него
+
+Game screen: lives, health, energy, arrows and bolts
+= Экран игры: жизни, здоровье, энергия, стрелы и болты
+
+Game screen: money and authority
+= Экран игры: деньги и авторитет
+
+Game screen: money, health and energy bars, and the turbo charger
+= Экран игры: деньги, полоски здоровья и энергии и турбонаддув
+
+Game screen: money, metal, wood and scraps
+= Экран игры: деньги, металл, дерево и лом
+
+Game screen: reliquaries for upgrades, and spare rounds for every gun
+= Экран игры: реликварии для улучшений и запас патронов для каждого оружия
+
+Game screen: skill points, lifelines, experience, health and mana
+= Экран игры: очки навыков, спасательные жизни, опыт, здоровье и мана
+
+Game screen: skill points, rank and experience
+= Экран игры: очки навыков, звание и опыт
+
+Game screen: the coins you can spend on outfits
+= Экран игры: монеты, которые можно потратить на наряды
+
+Game screen: the coins you spend on skins and accessories, and the campaign's research points and research ranks
+= Экран игры: монеты на облики и аксессуары, а также очки и ранги исследований кампании
+
+Game screen: the experience that opens new gear and blessings
+= Экран игры: опыт, открывающий снаряжение и благословения
+
+Game screen: the gold you spend between runs
+= Экран игры: золото, которое тратится между забегами
+
+Game screen: the upgrade points of both players
+= Экран игры: очки улучшений обоих игроков
+
+Gifts to give
+= Подарки для вручения
+
+Glowstones
+= Светящиеся камни
+
+Health bars
+= Полоски здоровья
+
+Heavy reeds
+= Тяжёлый тростник
+
+Hop
+= Hop
+
+Hydrathistle
+= Гидрочертополох
+
+Inky caps
+= Навозники
+
+Inspiration
+= Вдохновение
+
+Lacerite arrows
+= Лацеритовые стрелы
+
+Lifelines
+= Спасательные жизни
+
+Lucius
+= Lucius
+
+Manualsave.BIN (one file per slot) from AppData\\LocalLow\\Eastshade Studios\\Eastshade. Glowstones, inspiration, materials and teas. Close the game first.
+= Manualsave.BIN (по файлу на слот) из AppData\LocalLow\Eastshade Studios\Eastshade. Светящиеся камни, вдохновение, материалы и чаи. Сначала закройте игру.
+
+Most arrows
+= Максимум стрел
+
+Most blue energy
+= Максимум синей энергии
+
+Most bolts
+= Максимум болтов
+
+Most candles
+= Максимум свечей
+
+Most energy
+= Максимум энергии
+
+Most lacerite arrows
+= Максимум лацеритовых стрел
+
+Most stamina
+= Максимум выносливости
+
+Mountainwort
+= Горная трава
+
+Mountainwort tea
+= Чай из горной травы
+
+NEO coins
+= Монеты NEO
+
+Netherleaf tea
+= Чай из листа бездны
+
+Player0.sav from %LOCALAPPDATA%\\BarnFinders\\Saved\\SaveGames. Money, metal, wood and scraps. Close the game first.
+= Player0.sav из %LOCALAPPDATA%\BarnFinders\Saved\SaveGames. Деньги, металл, дерево и лом. Сначала закройте игру.
+
+Red dream tea
+= Красный чай снов
+
+Reliquaries
+= Реликварии
+
+Roots
+= Корни
+
+Rope
+= Верёвка
+
+Save 003.save (one file per slot) from Documents\\My Games\\Ghost of a Tale. Florins, experience, health and stamina. Close the game first.
+= Save 003.save (по файлу на слот) из Documents\My Games\Ghost of a Tale. Флорины, опыт, здоровье и выносливость. Сначала закройте игру.
+
+SavedGame_202004100318.json from AppData\\LocalLow\\NExTStudios\\Biped. The coins you can spend on outfits. Close the game first.
+= SavedGame_202004100318.json из AppData\LocalLow\NExTStudios\Biped. Монеты, которые можно потратить на наряды. Сначала закройте игру.
+
+Scrag tea
+= Чай скрэг
+
+Sealant
+= Герметик
+
+Second player
+= Второй игрок
+
+Sesha tea
+= Чай сеша
+
+Silver dream tea
+= Серебряный чай снов
+
+Sticks
+= Палки
+
+Teas
+= Чаи
+
+Thunder trout
+= Громовая форель
+
+Tilo
+= Tilo
+
+Trinket slots
+= Ячейки для безделушек
+
+Trinkets to collect
+= Безделушки к получению
+
+Turbo charger
+= Турбонаддув
+
+Ultramarine minnows
+= Ультрамариновые гольяны
+
+UpgradeTreeSaveFile.sav from %LOCALAPPDATA%\\9MonkeysOfShaolin\\Saved\\SaveGames. The upgrade points of both players. Close the game first.
+= UpgradeTreeSaveFile.sav из %LOCALAPPDATA%\9MonkeysOfShaolin\Saved\SaveGames. Очки улучшений обоих игроков. Сначала закройте игру.
+
+Wall jump
+= Прыжок от стены
+
+Wax
+= Воск
+
+Weapon 1, spare rounds
+= Оружие 1, запас патронов
+
+Weapon 2, spare rounds
+= Оружие 2, запас патронов
+
+Weapon 3, spare rounds
+= Оружие 3, запас патронов
+
+Weapon 4, spare rounds
+= Оружие 4, запас патронов
+
+White bloomsacs
+= Белые блумсаки
+
+Wryn
+= Wryn
+
+hopsave_slot0_v0.hop (one file per slot) from AppData\\LocalLow\\Luckshot Games\\Big Hops. Coins, flowers, dark bits, health and trinkets. Close the game first.
+= hopsave_slot0_v0.hop (по файлу на слот) из AppData\LocalLow\Luckshot Games\Big Hops. Монеты, цветы, тёмные частицы, здоровье и безделушки. Сначала закройте игру.
+
+lornsavegame.sav from %LOCALAPPDATA%\\KINGSOFLORN\\Saved\\SaveGames. Lives, health, energy, arrows and bolts. Close the game first.
+= lornsavegame.sav из %LOCALAPPDATA%\KINGSOFLORN\Saved\SaveGames. Жизни, здоровье, энергия, стрелы и болты. Сначала закройте игру.
+
+neoverse_data from Steam\\userdata\\<account>\\994220\\remote. NEO coins, and the gold and skill points of the current run. Close the game first.
+= neoverse_data из Steam\userdata\<account>\994220\remote. Монеты NEO, а также золото и очки навыков текущего забега. Сначала закройте игру.
+
+player.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. The coins you spend on skins and accessories. Close the game first.
+= player.sav из %LOCALAPPDATA%\Override\Saved\SaveGames. Монеты, которые тратятся на облики и аксессуары. Сначала закройте игру.
+
+savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character and the gifts you can give them. Close the game first.
+= savedata.dat из AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id>. Близость с каждым персонажем и подарки для него. Сначала закройте игру.
+
+savegame.sav from Documents\\SavedGames\\Bleed\\Bleed\\AllPlayers. Money, health and energy bars, and the turbo charger. Close the game first.
+= savegame.sav из Documents\SavedGames\Bleed\Bleed\AllPlayers. Деньги, полоски здоровья и энергии и турбонаддув. Сначала закройте игру.
+
+story.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. Research points and the rank of each finished research. Close the game first.
+= story.sav из %LOCALAPPDATA%\Override\Saved\SaveGames. Очки исследований и ранг каждого завершённого исследования. Сначала закройте игру.
+
 # data/games, indies 9
 
 <name>.dat (one file per slot) from <install folder>\\Data\\SaveGames. Each hero's experience, character points and power levels. Close the game first.
