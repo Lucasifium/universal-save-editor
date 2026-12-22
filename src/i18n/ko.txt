@@ -3011,6 +3011,200 @@ Save slot 10
 The item goes in a free slot of the box.
 = 아이템은 보관함의 빈 칸에 들어갑니다.
 
+# src/game_ui/team_cherry.rs
+
+A map shows the rooms you have walked through; the rest fills in at a bench once you have the quill.
+= 지도에는 지나간 방이 표시됩니다. 깃펜이 있으면 나머지는 벤치에서 채워집니다.
+
+A ticked tool is yours. The number is how many uses it has left; a bench refills it.
+= 선택된 도구는 보유 중입니다. 숫자는 남은 사용 횟수이며 벤치에서 채워집니다.
+
+Add one of:
+= 하나 추가:
+
+Ascended
+= 승천
+
+Attuned
+= 조율
+
+Radiant
+= 광휘
+
+Beaten
+= 처치함
+
+Bellway stations
+= Bellway 역
+
+Bellways
+= Bellways
+
+Benches
+= 벤치
+
+Black Egg Temple
+= Black Egg Temple
+
+Blue tools
+= 파란색 도구
+
+Red tools
+= 빨간색 도구
+
+Yellow tools
+= 노란색 도구
+
+Silk skills
+= 비단 기술
+
+Complete the journal
+= 일지 완성
+
+Delicate Flower
+= Delicate Flower
+
+Dreamers
+= 꿈꾸는 자
+
+Elegant Key
+= Elegant Key
+
+Every boss can be fought in the Hall of Gods. Your wins there stay as they are.
+= 신들의 전당에서 모든 보스와 싸울 수 있습니다. 그곳의 승리 기록은 그대로입니다.
+
+Give all of these
+= 모두 주기
+
+Give every map and pin
+= 모든 지도와 핀 주기
+
+Gives every creature the kills its notes need. Higher counts stay.
+= 각 생물의 처치 수를 기록에 필요한 만큼 채웁니다. 더 높은 수는 유지됩니다.
+
+Gleaming markers
+= 반짝이는 표식
+
+Scarab markers
+= 풍뎅이 표식
+
+Shell markers
+= 껍질 표식
+
+Token markers
+= 토큰 표식
+
+Godtuner
+= Godtuner
+
+Grubs (Collector's Map)
+= 애벌레 (수집가의 지도)
+
+Hall of Gods
+= 신들의 전당
+
+Hot springs
+= 온천
+
+Hunter's Journal ({0} of {1} complete)
+= 사냥꾼의 일지 ({0}/{1} 완성)
+
+Hunter's Journal ({0} of {1})
+= 사냥꾼의 일지 ({0}/{1})
+
+Kills left
+= 남은 처치 수
+
+Kills left counts down to 0, when the hunter's notes on a creature appear.
+= 남은 처치 수가 0이 되면 사냥꾼의 기록이 나타납니다.
+
+Lifeblood cocoons
+= 생명혈 고치
+
+Maps
+= 지도
+
+Maps and pins
+= 지도와 핀
+
+Maps and travel
+= 지도와 이동
+
+Markers
+= 표식
+
+Marks every creature as beaten, with its hunter's notes. The Hunter's Mark and the void idols are left to the game.
+= 모든 생물을 처치한 것으로 표시하고 사냥꾼의 기록도 채웁니다. 사냥꾼의 표식과 공허의 우상은 게임에 맡깁니다.
+
+Needed
+= 필요
+
+Open every station
+= 모든 역 열기
+
+Pins
+= 핀
+
+Pins and markers
+= 핀과 표식
+
+Shopkeeper's Key
+= Shopkeeper's Key
+
+Stag stations
+= 수사슴 정거장
+
+Statue
+= 동상
+
+Tools ({0} of {1})
+= 도구 ({0}/{1})
+
+Trams
+= 트램
+
+Unbreakable Greed
+= Unbreakable Greed
+
+Unbreakable Heart
+= Unbreakable Heart
+
+Unbreakable Strength
+= Unbreakable Strength
+
+Unlock every statue
+= 모든 동상 해금
+
+Vendors
+= 상인
+
+Ventrica stations
+= Ventrica 역
+
+Ventricas
+= Ventricas
+
+Warriors' graves
+= 전사의 무덤
+
+Whispering roots
+= 속삭이는 뿌리
+
+not met
+= 만나지 않음
+
+Beastling Call
+= Beastling Call
+
+Elegy of the Deep
+= Elegy of the Deep
+
+Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods; decrypted and encrypted again on save
+= 게임 화면: 지오, 가면, 홈, 창백한 광석, 모든 부적과 능력, 주문, 지도와 핀, 사냥꾼의 일지, 수사슴 정거장, 신들의 전당. 복호화한 뒤 저장할 때 다시 암호화합니다
+
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal; decrypted and encrypted again on save
+= 게임 화면: 묵주, 껍질 조각, 가면, 비단, 바늘, 능력, 문장, 모든 도구와 비단 기술, 아이템, 지도, 역, 사냥꾼의 일지. 복호화한 뒤 저장할 때 다시 암호화합니다
+
 # src/game_ui/re_box.rs
 
 Add to the item box
@@ -11851,9 +12045,6 @@ Lily
 
 Liquid:
 = 액체:
-
-Lit = you have the tool. The number is how many uses it has left (for tools that run out).
-= 켜짐 = 해당 도구를 가지고 있음. 숫자는 남은 사용 횟수입니다(소모되는 도구에 한함).
 
 Lives
 = 생명
@@ -21205,9 +21396,6 @@ The game's own record of how you played: kills per area decide the Genocide and 
 
 These are the flags the game checks (progress, NPCs moving in, the Bestiary and achievements aren't changed).
 = 게임이 확인하는 플래그입니다(진행도, NPC 입주, 도감, 업적은 변경되지 않습니다).
-
-Tools ({0})
-= 도구 ({0})
 
 Turning a seed on after the world was made changes some behaviour, not the terrain that was generated.
 = 월드를 만든 뒤에 시드를 켜면 일부 동작이 바뀌지만, 이미 생성된 지형은 바뀌지 않습니다.
@@ -31796,9 +31984,6 @@ Game screen: reales, the Jackdaw's wood, metal and cloth (with a Max crafting ma
 
 Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max crafting materials button that fills the hold to 2,500), tobacco, and ammunition (smoke bombs, rope darts, bullets, mortar shots, heavy shot, burning oil…). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves
 = 게임 화면: 레알, 모리건(Morrigan)의 나무, 금속, 천, 돌(제작 재료 최대로 버튼으로 화물칸을 2,500까지 채움), 담배, 탄약(연막탄, 로프 다트, 총알, 박격포탄, 중포탄, 불타는 기름…). 세이브는 스크램블이 해제되고(계정 키는 파일에서 계산합니다) 압축이 풀렸다가 블록 검사값과 함께 다시 압축됩니다. 공개 세이브로 확인했으며
-
-Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
-= 게임 화면: 묵주, 조개 파편, 가면, 비단, 바늘, 능력, 문장, 도구, 아이템. 복호화하고 저장할 때 다시 암호화합니다.
 
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save

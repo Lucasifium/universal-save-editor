@@ -3011,6 +3011,200 @@ Save slot 10
 The item goes in a free slot of the box.
 = Przedmiot trafia na wolne miejsce w skrzyni.
 
+# src/game_ui/team_cherry.rs
+
+A map shows the rooms you have walked through; the rest fills in at a bench once you have the quill.
+= Mapa pokazuje pomieszczenia, przez które przeszedłeś; reszta uzupełnia się na ławce, gdy masz pióro.
+
+A ticked tool is yours. The number is how many uses it has left; a bench refills it.
+= Zaznaczone narzędzie należy do ciebie. Liczba to pozostałe użycia; uzupełnia je ławka.
+
+Add one of:
+= Dodaj jeden:
+
+Ascended
+= Wzniesiony
+
+Attuned
+= Dostrojony
+
+Radiant
+= Promienny
+
+Beaten
+= Pokonany
+
+Bellway stations
+= Stacje Bellway
+
+Bellways
+= Bellways
+
+Benches
+= Ławki
+
+Black Egg Temple
+= Black Egg Temple
+
+Blue tools
+= Niebieskie narzędzia
+
+Red tools
+= Czerwone narzędzia
+
+Yellow tools
+= Żółte narzędzia
+
+Silk skills
+= Umiejętności jedwabiu
+
+Complete the journal
+= Uzupełnij dziennik
+
+Delicate Flower
+= Delicate Flower
+
+Dreamers
+= Śniący
+
+Elegant Key
+= Elegant Key
+
+Every boss can be fought in the Hall of Gods. Your wins there stay as they are.
+= W Sali Bogów można walczyć z każdym bossem. Twoje zwycięstwa pozostają bez zmian.
+
+Give all of these
+= Daj wszystkie z tych
+
+Give every map and pin
+= Daj wszystkie mapy i pinezki
+
+Gives every creature the kills its notes need. Higher counts stay.
+= Daje każdemu stworzeniu tyle zabójstw, ile wymagają notatki. Wyższe liczby zostają.
+
+Gleaming markers
+= Lśniące znaczniki
+
+Scarab markers
+= Znaczniki skarabeusza
+
+Shell markers
+= Znaczniki muszli
+
+Token markers
+= Znaczniki żetonu
+
+Godtuner
+= Godtuner
+
+Grubs (Collector's Map)
+= Larwy (mapa Kolekcjonera)
+
+Hall of Gods
+= Sala Bogów
+
+Hot springs
+= Gorące źródła
+
+Hunter's Journal ({0} of {1} complete)
+= Dziennik Łowcy (ukończone {0} z {1})
+
+Hunter's Journal ({0} of {1})
+= Dziennik Łowcy ({0} z {1})
+
+Kills left
+= Pozostałe zabójstwa
+
+Kills left counts down to 0, when the hunter's notes on a creature appear.
+= Pozostałe zabójstwa maleją do 0, a wtedy pojawiają się notatki łowcy o stworzeniu.
+
+Lifeblood cocoons
+= Kokony życiokrwi
+
+Maps
+= Mapy
+
+Maps and pins
+= Mapy i pinezki
+
+Maps and travel
+= Mapy i podróże
+
+Markers
+= Znaczniki
+
+Marks every creature as beaten, with its hunter's notes. The Hunter's Mark and the void idols are left to the game.
+= Oznacza każde stworzenie jako pokonane, z notatkami łowcy. Znak Łowcy i idole pustki pozostają bez zmian.
+
+Needed
+= Wymagane
+
+Open every station
+= Otwórz wszystkie stacje
+
+Pins
+= Pinezki
+
+Pins and markers
+= Pinezki i znaczniki
+
+Shopkeeper's Key
+= Shopkeeper's Key
+
+Stag stations
+= Stacje jeleni
+
+Statue
+= Posąg
+
+Tools ({0} of {1})
+= Narzędzia ({0} z {1})
+
+Trams
+= Tramwaje
+
+Unbreakable Greed
+= Unbreakable Greed
+
+Unbreakable Heart
+= Unbreakable Heart
+
+Unbreakable Strength
+= Unbreakable Strength
+
+Unlock every statue
+= Odblokuj wszystkie posągi
+
+Vendors
+= Handlarze
+
+Ventrica stations
+= Stacje Ventrica
+
+Ventricas
+= Ventricas
+
+Warriors' graves
+= Groby wojowników
+
+Whispering roots
+= Szepczące korzenie
+
+not met
+= niespotkane
+
+Beastling Call
+= Beastling Call
+
+Elegy of the Deep
+= Elegy of the Deep
+
+Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods; decrypted and encrypted again on save
+= Ekran gry: geo, maski, nacięcia, blada ruda, wszystkie amulety i zdolności, zaklęcia, mapy i pinezki, Dziennik Łowcy, stacje jeleni i Sala Bogów; odszyfrowane i ponownie zaszyfrowane przy zapisie
+
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal; decrypted and encrypted again on save
+= Ekran gry: różańce, odłamki muszli, maski, jedwab, igła, zdolności, herby, wszystkie narzędzia i umiejętności jedwabiu, przedmioty, mapy, stacje i Dziennik Łowcy; odszyfrowane i ponownie zaszyfrowane przy zapisie
+
 # src/game_ui/re_box.rs
 
 Add to the item box
@@ -11851,9 +12045,6 @@ Lily
 
 Liquid:
 = Płyn:
-
-Lit = you have the tool. The number is how many uses it has left (for tools that run out).
-= Zapalone = masz narzędzie. Liczba to pozostała liczba użyć (dla narzędzi, które się wyczerpują).
 
 Lives
 = Życia
@@ -21205,9 +21396,6 @@ The game's own record of how you played: kills per area decide the Genocide and 
 
 These are the flags the game checks (progress, NPCs moving in, the Bestiary and achievements aren't changed).
 = To są flagi sprawdzane przez grę (postęp, wprowadzanie się NPC, bestiariusz i osiągnięcia nie są zmieniane).
-
-Tools ({0})
-= Narzędzia ({0})
 
 Turning a seed on after the world was made changes some behaviour, not the terrain that was generated.
 = Włączenie ziarna po utworzeniu świata zmienia część zachowań, ale nie wygenerowany już teren.
@@ -31796,9 +31984,6 @@ Game screen: reales, the Jackdaw's wood, metal and cloth (with a Max crafting ma
 
 Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max crafting materials button that fills the hold to 2,500), tobacco, and ammunition (smoke bombs, rope darts, bullets, mortar shots, heavy shot, burning oil…). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves
 = Ekran gry: reale, drewno, metal, tkanina i kamień Morrigana (z przyciskiem Maksymalna liczba materiałów do wytwarzania, który napełnia ładownię do 2 500), tytoń oraz amunicja (bomby dymne, rzutki z liną, kule, pociski moździerzowe, ciężkie pociski, płonący olej…). Zapis jest odszyfrowywany (klucz konta jest wyliczany z pliku), rozpakowywany i pakowany ponownie z kontrolami bloków. Sprawdzono na publicznych zapisach
-
-Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
-= Ekran gry: różańce, odłamki muszli, maski, jedwab, igła, zdolności, herby, narzędzia i przedmioty; odszyfrowane i ponownie zaszyfrowane przy zapisie.
 
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save

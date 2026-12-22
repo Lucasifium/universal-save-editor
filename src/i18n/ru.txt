@@ -3011,6 +3011,200 @@ Save slot 10
 The item goes in a free slot of the box.
 = Предмет попадает в свободную ячейку ящика.
 
+# src/game_ui/team_cherry.rs
+
+A map shows the rooms you have walked through; the rest fills in at a bench once you have the quill.
+= На карте видны комнаты, через которые вы прошли; остальное дополняется на скамье, если у вас есть перо.
+
+A ticked tool is yours. The number is how many uses it has left; a bench refills it.
+= Отмеченный инструмент у вас есть. Число показывает оставшиеся применения; скамья их восполняет.
+
+Add one of:
+= Добавить один:
+
+Ascended
+= Вознесение
+
+Attuned
+= Настройка
+
+Radiant
+= Сияние
+
+Beaten
+= Побеждён
+
+Bellway stations
+= Станции Bellway
+
+Bellways
+= Bellways
+
+Benches
+= Скамьи
+
+Black Egg Temple
+= Black Egg Temple
+
+Blue tools
+= Синие инструменты
+
+Red tools
+= Красные инструменты
+
+Yellow tools
+= Жёлтые инструменты
+
+Silk skills
+= Навыки шёлка
+
+Complete the journal
+= Заполнить дневник
+
+Delicate Flower
+= Delicate Flower
+
+Dreamers
+= Грезящие
+
+Elegant Key
+= Elegant Key
+
+Every boss can be fought in the Hall of Gods. Your wins there stay as they are.
+= В Зале Богов можно сразиться с любым боссом. Ваши победы там не меняются.
+
+Give all of these
+= Выдать все эти
+
+Give every map and pin
+= Выдать все карты и булавки
+
+Gives every creature the kills its notes need. Higher counts stay.
+= Даёт каждому существу столько побед, сколько нужно для заметок. Большие числа остаются.
+
+Gleaming markers
+= Сияющие метки
+
+Scarab markers
+= Метки-скарабеи
+
+Shell markers
+= Метки-панцири
+
+Token markers
+= Метки-жетоны
+
+Godtuner
+= Godtuner
+
+Grubs (Collector's Map)
+= Личинки (карта Коллекционера)
+
+Hall of Gods
+= Зал Богов
+
+Hot springs
+= Горячие источники
+
+Hunter's Journal ({0} of {1} complete)
+= Дневник Охотника (заполнено {0} из {1})
+
+Hunter's Journal ({0} of {1})
+= Дневник Охотника ({0} из {1})
+
+Kills left
+= Осталось победить
+
+Kills left counts down to 0, when the hunter's notes on a creature appear.
+= Счётчик убывает до 0, после чего появляются заметки охотника о существе.
+
+Lifeblood cocoons
+= Коконы живой крови
+
+Maps
+= Карты
+
+Maps and pins
+= Карты и булавки
+
+Maps and travel
+= Карты и перемещение
+
+Markers
+= Метки
+
+Marks every creature as beaten, with its hunter's notes. The Hunter's Mark and the void idols are left to the game.
+= Отмечает всех существ побеждёнными, с заметками охотника. Метка Охотника и идолы пустоты не меняются.
+
+Needed
+= Нужно
+
+Open every station
+= Открыть все станции
+
+Pins
+= Булавки
+
+Pins and markers
+= Булавки и метки
+
+Shopkeeper's Key
+= Shopkeeper's Key
+
+Stag stations
+= Станции оленей
+
+Statue
+= Статуя
+
+Tools ({0} of {1})
+= Инструменты ({0} из {1})
+
+Trams
+= Трамваи
+
+Unbreakable Greed
+= Unbreakable Greed
+
+Unbreakable Heart
+= Unbreakable Heart
+
+Unbreakable Strength
+= Unbreakable Strength
+
+Unlock every statue
+= Открыть все статуи
+
+Vendors
+= Торговцы
+
+Ventrica stations
+= Станции Ventrica
+
+Ventricas
+= Ventricas
+
+Warriors' graves
+= Могилы воинов
+
+Whispering roots
+= Шепчущие корни
+
+not met
+= не встречен
+
+Beastling Call
+= Beastling Call
+
+Elegy of the Deep
+= Elegy of the Deep
+
+Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods; decrypted and encrypted again on save
+= Экран игры: гео, маски, ячейки, бледная руда, все амулеты и способности, заклинания, карты и булавки, Дневник Охотника, станции оленей и Зал Богов; расшифровывается и снова шифруется при сохранении
+
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal; decrypted and encrypted again on save
+= Экран игры: чётки, осколки панциря, маски, шёлк, игла, способности, гербы, все инструменты и навыки шёлка, предметы, карты, станции и Дневник Охотника; расшифровывается и снова шифруется при сохранении
+
 # src/game_ui/re_box.rs
 
 Add to the item box
@@ -11851,9 +12045,6 @@ Lily
 
 Liquid:
 = Жидкость:
-
-Lit = you have the tool. The number is how many uses it has left (for tools that run out).
-= Горит = инструмент у вас есть. Число показывает, сколько использований осталось (для инструментов, которые расходуются).
 
 Lives
 = Жизни
@@ -21205,9 +21396,6 @@ The game's own record of how you played: kills per area decide the Genocide and 
 
 These are the flags the game checks (progress, NPCs moving in, the Bestiary and achievements aren't changed).
 = Это флаги, которые проверяет игра (прогресс, заселение NPC, бестиарий и достижения не меняются).
-
-Tools ({0})
-= Инструменты ({0})
 
 Turning a seed on after the world was made changes some behaviour, not the terrain that was generated.
 = Включение сида после создания мира меняет часть поведения, но не созданный ландшафт.
@@ -31796,9 +31984,6 @@ Game screen: reales, the Jackdaw's wood, metal and cloth (with a Max crafting ma
 
 Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max crafting materials button that fills the hold to 2,500), tobacco, and ammunition (smoke bombs, rope darts, bullets, mortar shots, heavy shot, burning oil…). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves
 = Экран игры: реалы, дерево, металл, ткань и камень «Морриган» (с кнопкой «Максимум материалов для крафта», заполняющей трюм до 2 500), табак и боеприпасы (дымовые бомбы, верёвочные дротики, пули, мортирные снаряды, тяжёлые снаряды, горящее масло…). Сохранение расшифровывается (ключ аккаунта вычисляется из файла), распаковывается и упаковывается снова с проверками блоков. Проверено на публичных сохранениях
-
-Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
-= Экран игры: чётки, осколки раковин, маски, шёлк, игла, способности, гербы, инструменты и предметы; расшифровывается и снова шифруется при сохранении.
 
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save

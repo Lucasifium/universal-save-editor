@@ -3011,6 +3011,200 @@ Save slot 10
 The item goes in a free slot of the box.
 = Eşya, sandıktaki boş bir yuvaya gider.
 
+# src/game_ui/team_cherry.rs
+
+A map shows the rooms you have walked through; the rest fills in at a bench once you have the quill.
+= Harita, içinden geçtiğiniz odaları gösterir; tüy kaleminiz varsa gerisi bir bankta tamamlanır.
+
+A ticked tool is yours. The number is how many uses it has left; a bench refills it.
+= İşaretli araç sizindir. Sayı, kalan kullanımı gösterir; bank onu doldurur.
+
+Add one of:
+= Birini ekle:
+
+Ascended
+= Yükselmiş
+
+Attuned
+= Uyumlu
+
+Radiant
+= Işıltılı
+
+Beaten
+= Yenildi
+
+Bellway stations
+= Bellway istasyonları
+
+Bellways
+= Bellways
+
+Benches
+= Banklar
+
+Black Egg Temple
+= Black Egg Temple
+
+Blue tools
+= Mavi araçlar
+
+Red tools
+= Kırmızı araçlar
+
+Yellow tools
+= Sarı araçlar
+
+Silk skills
+= İpek becerileri
+
+Complete the journal
+= Günlüğü tamamla
+
+Delicate Flower
+= Delicate Flower
+
+Dreamers
+= Düş Görenler
+
+Elegant Key
+= Elegant Key
+
+Every boss can be fought in the Hall of Gods. Your wins there stay as they are.
+= Tanrılar Salonu'nda her boss ile dövüşülebilir. Oradaki galibiyetleriniz olduğu gibi kalır.
+
+Give all of these
+= Bunların hepsini ver
+
+Give every map and pin
+= Tüm harita ve iğneleri ver
+
+Gives every creature the kills its notes need. Higher counts stay.
+= Her yaratığa notlarının gerektirdiği öldürme sayısını verir. Daha yüksek sayılar kalır.
+
+Gleaming markers
+= Parıltılı işaretler
+
+Scarab markers
+= Bokböceği işaretleri
+
+Shell markers
+= Kabuk işaretleri
+
+Token markers
+= Jeton işaretleri
+
+Godtuner
+= Godtuner
+
+Grubs (Collector's Map)
+= Kurtçuklar (Koleksiyoncu'nun haritası)
+
+Hall of Gods
+= Tanrılar Salonu
+
+Hot springs
+= Kaplıcalar
+
+Hunter's Journal ({0} of {1} complete)
+= Avcının Günlüğü ({0}/{1} tamamlandı)
+
+Hunter's Journal ({0} of {1})
+= Avcının Günlüğü ({0}/{1})
+
+Kills left
+= Kalan öldürme
+
+Kills left counts down to 0, when the hunter's notes on a creature appear.
+= Kalan öldürme 0'a iner; o zaman avcının yaratık hakkındaki notları görünür.
+
+Lifeblood cocoons
+= Yaşamkanı kozaları
+
+Maps
+= Haritalar
+
+Maps and pins
+= Haritalar ve iğneler
+
+Maps and travel
+= Haritalar ve yolculuk
+
+Markers
+= İşaretler
+
+Marks every creature as beaten, with its hunter's notes. The Hunter's Mark and the void idols are left to the game.
+= Her yaratığı, avcının notlarıyla birlikte yenilmiş olarak işaretler. Avcının Nişanı ve boşluk putları oyuna bırakılır.
+
+Needed
+= Gerekli
+
+Open every station
+= Tüm istasyonları aç
+
+Pins
+= İğneler
+
+Pins and markers
+= İğneler ve işaretler
+
+Shopkeeper's Key
+= Shopkeeper's Key
+
+Stag stations
+= Geyik istasyonları
+
+Statue
+= Heykel
+
+Tools ({0} of {1})
+= Araçlar ({0}/{1})
+
+Trams
+= Tramvaylar
+
+Unbreakable Greed
+= Unbreakable Greed
+
+Unbreakable Heart
+= Unbreakable Heart
+
+Unbreakable Strength
+= Unbreakable Strength
+
+Unlock every statue
+= Tüm heykelleri aç
+
+Vendors
+= Satıcılar
+
+Ventrica stations
+= Ventrica istasyonları
+
+Ventricas
+= Ventricas
+
+Warriors' graves
+= Savaşçı mezarları
+
+Whispering roots
+= Fısıldayan kökler
+
+not met
+= karşılaşılmadı
+
+Beastling Call
+= Beastling Call
+
+Elegy of the Deep
+= Elegy of the Deep
+
+Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods; decrypted and encrypted again on save
+= Oyun ekranı: geo, maskeler, çentikler, solgun cevher, tüm tılsımlar ve yetenekler, büyüler, haritalar ve iğneler, Avcının Günlüğü, geyik istasyonları ve Tanrılar Salonu; şifresi çözülür ve kaydederken yeniden şifrelenir
+
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal; decrypted and encrypted again on save
+= Oyun ekranı: tespihler, kabuk parçaları, maskeler, ipek, iğne, yetenekler, armalar, tüm araçlar ve ipek becerileri, eşyalar, haritalar, istasyonlar ve Avcının Günlüğü; şifresi çözülür ve kaydederken yeniden şifrelenir
+
 # src/game_ui/re_box.rs
 
 Add to the item box
@@ -11851,9 +12045,6 @@ Lily
 
 Liquid:
 = Sıvı:
-
-Lit = you have the tool. The number is how many uses it has left (for tools that run out).
-= Yanık = aracınız var. Sayı, kalan kullanım sayısıdır (tükenen araçlar için).
 
 Lives
 = Canlar
@@ -21205,9 +21396,6 @@ The game's own record of how you played: kills per area decide the Genocide and 
 
 These are the flags the game checks (progress, NPCs moving in, the Bestiary and achievements aren't changed).
 = Bunlar oyunun denetlediği bayraklardır (ilerleme, NPC'lerin taşınması, Bestiary ve başarımlar değiştirilmez).
-
-Tools ({0})
-= Aletler ({0})
 
 Turning a seed on after the world was made changes some behaviour, not the terrain that was generated.
 = Dünya oluşturulduktan sonra bir tohumu açmak bazı davranışları değiştirir, oluşturulmuş araziyi değiştirmez.
@@ -31796,9 +31984,6 @@ Game screen: reales, the Jackdaw's wood, metal and cloth (with a Max crafting ma
 
 Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max crafting materials button that fills the hold to 2,500), tobacco, and ammunition (smoke bombs, rope darts, bullets, mortar shots, heavy shot, burning oil…). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves
 = Oyun ekranı: reales, Morrigan'ın odunu, metali, kumaşı ve taşı (ambarı 2.500'e kadar dolduran bir Üretim malzemelerini en üste çıkar düğmesiyle), tütün ve cephane (sis bombaları, ipli oklar, mermiler, havan topu mermileri, ağır mermiler, yanan yağ…). Kaydın karıştırması çözülür (hesabın anahtarı dosyadan hesaplanır), açılır ve blok denetimleriyle yeniden paketlenir. Herkese açık kayıtlarda denetlendi
-
-Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
-= Oyun ekranı: tespihler, kabuk parçaları, maskeler, ipek, iğne, yetenekler, armalar, aletler ve eşyalar; kaydederken şifresi çözülür ve yeniden şifrelenir.
 
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save

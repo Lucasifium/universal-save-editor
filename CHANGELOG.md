@@ -81,6 +81,8 @@
 - Yoku's Island Express: new screen for fruit and the collected totals.
 - Volcanoids: new screen for the difficulty settings, health and inventory.
 
+- Hollow Knight: give every map and pin, complete the Hunter's Journal, unlock the Hall of Gods statues, and edit key items, unbreakable charms, mask shards and vessel fragments.
+- Hollow Knight: Silksong: add any tool or silk skill, maps, pins and stations, complete the Hunter's Journal, and see items by name.
 - Yakuza: Like a Dragon: change or add 269 items by name, see the party by name, and fill up your crafting materials with one button.
 - Dragon Quest XI S: new screen for gold, mini medals, casino tokens, party stats and every item and piece of equipment by name. You can add ones you don't have yet, and Max crafting materials fills up everything used in forging.
 - Xenoblade Chronicles: Definitive Edition (Switch): new screen for money, levels, AP, arts, skills, affinity, items, weapons and armor.

@@ -785,7 +785,7 @@ pub fn hollow_knight(ui: &mut Ui, cx: &mut GameCtx) {
         }
     }
     panel(ui, "Nail & soul", |ui| {
-        grid(ui, cx, "hk_nail", &[("Nail upgrades", join(p, "nailSmithUpgrades")), ("Nail damage", join(p, "nailDamage")), ("Max soul", join(p, "maxMP")), ("Soul vessels", join(p, "MPReserveMax")), ("Health", join(p, "health")), ("Max health", join(p, "maxHealth"))]);
+        grid(ui, cx, "hk_nail", &[("Nail upgrades", join(p, "nailSmithUpgrades")), ("Nail damage", join(p, "nailDamage")), ("Max soul", join(p, "maxMP")), ("Soul vessels", join(p, "MPReserveMax")), ("Health", join(p, "health")), ("Max health", join(p, "maxHealth")), ("Mask shards", join(p, "heartPieces")), ("Vessel fragments", join(p, "vesselFragments")), ("Geo in the bank", join(p, "bankerBalance"))]);
     });
     panel(ui, "Abilities", |ui| {
         ui.horizontal_wrapped(|ui| {
@@ -802,6 +802,13 @@ pub fn hollow_knight(ui: &mut Ui, cx: &mut GameCtx) {
                 ("City Crest", "hasCityKey"),
                 ("Tram Pass", "hasTramPass"),
                 ("Love Key", "hasLoveKey"),
+                ("Shopkeeper's Key", "hasSlykey"),
+                ("Elegant Key", "hasWhiteKey"),
+                ("Delicate Flower", "hasXunFlower"),
+                ("Godtuner", "hasGodfinder"),
+                ("Unbreakable Heart", "fragileHealth_unbreakable"),
+                ("Unbreakable Greed", "fragileGreed_unbreakable"),
+                ("Unbreakable Strength", "fragileStrength_unbreakable"),
             ] {
                 cx.chip(ui, label, &join(p, k), accent);
             }
@@ -866,6 +873,7 @@ pub fn hollow_knight(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, "Relics", |ui| {
         grid(ui, cx, "hk_relics", &[("Wanderer's Journals", join(p, "trinket1")), ("Hallownest Seals", join(p, "trinket2")), ("King's Idols", join(p, "trinket3")), ("Arcane Eggs", join(p, "trinket4"))]);
     });
+    super::team_cherry::hollow_knight(ui, cx, accent);
 }
 
 /// Balatro's `meta.jkr`: which jokers, vouchers, decks, tags and the rest are unlocked, discovered

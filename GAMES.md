@@ -317,8 +317,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | High on Life | Pesos. Every other inventory count and story flag is in the Tree. |
 | Hitman: Blood Money | *Agent*: the money kept in each of the four save slots of a profile's `Profile.pro`. |
 | Hogwarts Legacy | *Character*: gold, experience, talent points, first and last name and house (the save list keeps its own copy), every resource in the bag and talent levels. If the save's database can't be opened, the load-screen name, house and level still show. |
-| Hollow Knight | Geo, masks, notches, abilities and charms, spell levels, nail arts, Steel Soul mode, Kingsoul state and stag stations (those this save lists), and relics (Wanderer's Journals, Hallownest Seals, King's Idols, Arcane Eggs). A *Max upgrade materials* button sets all 6 Pale Ore. |
-| Hollow Knight: Silksong | Rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items. |
+| Hollow Knight | Geo, masks, notches, abilities and charms, spell levels, nail arts, Steel Soul mode, Kingsoul state and stag stations (those this save lists), relics (Wanderer's Journals, Hallownest Seals, King's Idols, Arcane Eggs), key items, unbreakable charms, maps and pins, the Hunter's Journal, and the statues of the Hall of Gods. A *Max upgrade materials* button sets all 6 Pale Ore. |
+| Hollow Knight: Silksong | Rosaries, shell shards, masks, silk, needle, abilities, crests, items by name, maps and pins, Bellway and Ventrica stations, and the Hunter's Journal. Any tool or silk skill can be added, and so can rosary strings, shard bundles, Silkeaters, Craftmetal and Memory Lockets. |
 | HoloCure - Save the Fans! | *Fans*: HoloCoins and the level of every upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest), from `save_n.dat`. |
 | Home Behind 2 | *Convoy*: money, supplies, oil, wood, stone, metal, electronics and reputation, and the level, experience, stars, attribute points and health of every hero. |
 | Horizon Chase 2 | *Garage*: credits, blue coins, and the level, skill points and experience of every car. |

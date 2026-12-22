@@ -3011,6 +3011,200 @@ Save slot 10
 The item goes in a free slot of the box.
 = Der Gegenstand kommt in ein freies Fach der Kiste.
 
+# src/game_ui/team_cherry.rs
+
+A map shows the rooms you have walked through; the rest fills in at a bench once you have the quill.
+= Eine Karte zeigt die Räume, durch die Sie gegangen sind; der Rest wird an einer Bank ergänzt, sobald Sie die Feder haben.
+
+A ticked tool is yours. The number is how many uses it has left; a bench refills it.
+= Ein angehaktes Werkzeug gehört Ihnen. Die Zahl zeigt die übrigen Einsätze; an einer Bank wird es aufgefüllt.
+
+Add one of:
+= Eines hinzufügen:
+
+Ascended
+= Aufgestiegen
+
+Attuned
+= Eingestimmt
+
+Radiant
+= Strahlend
+
+Beaten
+= Besiegt
+
+Bellway stations
+= Bellway-Stationen
+
+Bellways
+= Bellways
+
+Benches
+= Bänke
+
+Black Egg Temple
+= Black Egg Temple
+
+Blue tools
+= Blaue Werkzeuge
+
+Red tools
+= Rote Werkzeuge
+
+Yellow tools
+= Gelbe Werkzeuge
+
+Silk skills
+= Seidenfertigkeiten
+
+Complete the journal
+= Tagebuch vervollständigen
+
+Delicate Flower
+= Delicate Flower
+
+Dreamers
+= Träumer
+
+Elegant Key
+= Elegant Key
+
+Every boss can be fought in the Hall of Gods. Your wins there stay as they are.
+= In der Halle der Götter kann jeder Boss bekämpft werden. Ihre Siege dort bleiben, wie sie sind.
+
+Give all of these
+= Alle davon geben
+
+Give every map and pin
+= Alle Karten und Nadeln geben
+
+Gives every creature the kills its notes need. Higher counts stay.
+= Gibt jeder Kreatur die Abschüsse, die ihre Notizen brauchen. Höhere Zahlen bleiben.
+
+Gleaming markers
+= Glänzende Marker
+
+Scarab markers
+= Skarabäus-Marker
+
+Shell markers
+= Muschel-Marker
+
+Token markers
+= Münz-Marker
+
+Godtuner
+= Godtuner
+
+Grubs (Collector's Map)
+= Maden (Karte des Sammlers)
+
+Hall of Gods
+= Halle der Götter
+
+Hot springs
+= Heiße Quellen
+
+Hunter's Journal ({0} of {1} complete)
+= Jägertagebuch ({0} von {1} vollständig)
+
+Hunter's Journal ({0} of {1})
+= Jägertagebuch ({0} von {1})
+
+Kills left
+= Übrige Abschüsse
+
+Kills left counts down to 0, when the hunter's notes on a creature appear.
+= Die übrigen Abschüsse zählen bis 0 herunter; dann erscheinen die Notizen des Jägers zur Kreatur.
+
+Lifeblood cocoons
+= Lebensblut-Kokons
+
+Maps
+= Karten
+
+Maps and pins
+= Karten und Nadeln
+
+Maps and travel
+= Karten und Reisen
+
+Markers
+= Marker
+
+Marks every creature as beaten, with its hunter's notes. The Hunter's Mark and the void idols are left to the game.
+= Markiert jede Kreatur als besiegt, mit den Notizen des Jägers. Das Mal des Jägers und die Leerenidole bleiben dem Spiel überlassen.
+
+Needed
+= Benötigt
+
+Open every station
+= Alle Stationen öffnen
+
+Pins
+= Nadeln
+
+Pins and markers
+= Nadeln und Marker
+
+Shopkeeper's Key
+= Shopkeeper's Key
+
+Stag stations
+= Hirschstationen
+
+Statue
+= Statue
+
+Tools ({0} of {1})
+= Werkzeuge ({0} von {1})
+
+Trams
+= Straßenbahnen
+
+Unbreakable Greed
+= Unbreakable Greed
+
+Unbreakable Heart
+= Unbreakable Heart
+
+Unbreakable Strength
+= Unbreakable Strength
+
+Unlock every statue
+= Alle Statuen freischalten
+
+Vendors
+= Händler
+
+Ventrica stations
+= Ventrica-Stationen
+
+Ventricas
+= Ventricas
+
+Warriors' graves
+= Kriegergräber
+
+Whispering roots
+= Flüsternde Wurzeln
+
+not met
+= nicht getroffen
+
+Beastling Call
+= Beastling Call
+
+Elegy of the Deep
+= Elegy of the Deep
+
+Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods; decrypted and encrypted again on save
+= Spielbildschirm: Geo, Masken, Kerben, blasses Erz, alle Amulette und Fähigkeiten, Zauber, Karten und Nadeln, das Jägertagebuch, Hirschstationen und die Halle der Götter; wird entschlüsselt und beim Speichern wieder verschlüsselt
+
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal; decrypted and encrypted again on save
+= Spielbildschirm: Rosenkränze, Panzersplitter, Masken, Seide, Nadel, Fähigkeiten, Wappen, alle Werkzeuge und Seidenfertigkeiten, Gegenstände, Karten, Stationen und das Jägertagebuch; wird entschlüsselt und beim Speichern wieder verschlüsselt
+
 # src/game_ui/re_box.rs
 
 Add to the item box
@@ -11851,9 +12045,6 @@ Lily
 
 Liquid:
 = Flüssigkeit:
-
-Lit = you have the tool. The number is how many uses it has left (for tools that run out).
-= Leuchtet = Sie besitzen das Werkzeug. Die Zahl gibt die verbleibenden Verwendungen an (bei Werkzeugen, die sich aufbrauchen).
 
 Lives
 = Leben
@@ -21211,9 +21402,6 @@ The game's own record of how you played: kills per area decide the Genocide and 
 
 These are the flags the game checks (progress, NPCs moving in, the Bestiary and achievements aren't changed).
 = Das sind die Flags, die das Spiel prüft (Fortschritt, einziehende NPCs, das Bestiarium und Erfolge werden nicht geändert).
-
-Tools ({0})
-= Werkzeuge ({0})
 
 Turning a seed on after the world was made changes some behaviour, not the terrain that was generated.
 = Wird ein Seed nach der Weltenerstellung aktiviert, ändert sich nur einiges Verhalten, nicht das bereits generierte Gelände.
@@ -31802,9 +31990,6 @@ Game screen: reales, the Jackdaw's wood, metal and cloth (with a Max crafting ma
 
 Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max crafting materials button that fills the hold to 2,500), tobacco, and ammunition (smoke bombs, rope darts, bullets, mortar shots, heavy shot, burning oil…). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves
 = Spielansicht: Reales, Holz, Metall, Stoff und Stein der Morrigan (mit einer Schaltfläche Max. Herstellungsmaterialien, die den Laderaum auf 2.500 füllt), Tabak und Munition (Rauchbomben, Seildarts, Kugeln, Mörserschüsse, schwere Geschosse, brennendes Öl …). Der Spielstand wird entwürfelt (der Schlüssel des Kontos wird aus der Datei berechnet), entpackt und mit seinen Blockprüfungen wieder gepackt. An öffentlichen Spielständen geprüft
-
-Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
-= Spielansicht: Rosenkränze, Muschelsplitter, Masken, Seide, Nadel, Fähigkeiten, Wappen, Werkzeuge und Gegenstände; beim Speichern entschlüsselt und wieder verschlüsselt.
 
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save

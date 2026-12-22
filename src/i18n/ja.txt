@@ -3011,6 +3011,200 @@ Save slot 10
 The item goes in a free slot of the box.
 = アイテムはボックスの空きスロットに入ります。
 
+# src/game_ui/team_cherry.rs
+
+A map shows the rooms you have walked through; the rest fills in at a bench once you have the quill.
+= マップには歩いた部屋が表示されます。羽根ペンがあれば、残りはベンチで書き込まれます。
+
+A ticked tool is yours. The number is how many uses it has left; a bench refills it.
+= チェックの付いた道具は所持済みです。数字は残り使用回数で、ベンチで補充されます。
+
+Add one of:
+= 1つ追加：
+
+Ascended
+= 上級
+
+Attuned
+= 調和
+
+Radiant
+= 輝き
+
+Beaten
+= 撃破済み
+
+Bellway stations
+= Bellwayの駅
+
+Bellways
+= Bellways
+
+Benches
+= ベンチ
+
+Black Egg Temple
+= Black Egg Temple
+
+Blue tools
+= 青の道具
+
+Red tools
+= 赤の道具
+
+Yellow tools
+= 黄の道具
+
+Silk skills
+= 絹の技
+
+Complete the journal
+= 図鑑を完成させる
+
+Delicate Flower
+= Delicate Flower
+
+Dreamers
+= 夢見る者
+
+Elegant Key
+= Elegant Key
+
+Every boss can be fought in the Hall of Gods. Your wins there stay as they are.
+= 神の間ですべてのボスと戦えるようになります。そこでの勝利記録はそのままです。
+
+Give all of these
+= これらをすべて入手
+
+Give every map and pin
+= すべてのマップとピンを入手
+
+Gives every creature the kills its notes need. Higher counts stay.
+= 各クリーチャーの撃破数をメモに必要な数にします。それより多い数はそのままです。
+
+Gleaming markers
+= 輝くマーカー
+
+Scarab markers
+= スカラベのマーカー
+
+Shell markers
+= 殻のマーカー
+
+Token markers
+= トークンのマーカー
+
+Godtuner
+= Godtuner
+
+Grubs (Collector's Map)
+= イモムシ (コレクターの地図)
+
+Hall of Gods
+= 神の間
+
+Hot springs
+= 温泉
+
+Hunter's Journal ({0} of {1} complete)
+= 狩猟者の日誌 ({0}/{1} 完成)
+
+Hunter's Journal ({0} of {1})
+= 狩猟者の日誌 ({0}/{1})
+
+Kills left
+= 残り撃破数
+
+Kills left counts down to 0, when the hunter's notes on a creature appear.
+= 残り撃破数が 0 になると、狩猟者のメモが表示されます。
+
+Lifeblood cocoons
+= ライフブラッドの繭
+
+Maps
+= マップ
+
+Maps and pins
+= マップとピン
+
+Maps and travel
+= マップと移動
+
+Markers
+= マーカー
+
+Marks every creature as beaten, with its hunter's notes. The Hunter's Mark and the void idols are left to the game.
+= すべてのクリーチャーを撃破済みにし、狩猟者のメモも表示します。狩猟者の印と虚無の像は変更しません。
+
+Needed
+= 必要数
+
+Open every station
+= すべての駅を開く
+
+Pins
+= ピン
+
+Pins and markers
+= ピンとマーカー
+
+Shopkeeper's Key
+= Shopkeeper's Key
+
+Stag stations
+= 牡鹿の駅
+
+Statue
+= 像
+
+Tools ({0} of {1})
+= 道具 ({0}/{1})
+
+Trams
+= トラム
+
+Unbreakable Greed
+= Unbreakable Greed
+
+Unbreakable Heart
+= Unbreakable Heart
+
+Unbreakable Strength
+= Unbreakable Strength
+
+Unlock every statue
+= すべての像を解放
+
+Vendors
+= 商人
+
+Ventrica stations
+= Ventricaの駅
+
+Ventricas
+= Ventricas
+
+Warriors' graves
+= 戦士の墓
+
+Whispering roots
+= ささやきの根
+
+not met
+= 未遭遇
+
+Beastling Call
+= Beastling Call
+
+Elegy of the Deep
+= Elegy of the Deep
+
+Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods; decrypted and encrypted again on save
+= ゲーム画面：ジオ、仮面、ノッチ、青白い鉱石、すべてのお守りと能力、呪文、マップとピン、狩猟者の日誌、牡鹿の駅、神の間。復号し、保存時に再び暗号化します
+
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal; decrypted and encrypted again on save
+= ゲーム画面：ロザリオ、殻の欠片、仮面、絹、針、能力、紋章、すべての道具と絹の技、アイテム、マップ、駅、狩猟者の日誌。復号し、保存時に再び暗号化します
+
 # src/game_ui/re_box.rs
 
 Add to the item box
@@ -11831,9 +12025,6 @@ Lily
 
 Liquid:
 = 液体:
-
-Lit = you have the tool. The number is how many uses it has left (for tools that run out).
-= 点灯=そのツールを所持。数字は残り使用回数です(使い切りのツールのみ)。
 
 Lives
 = 残機
@@ -21203,9 +21394,6 @@ The game's own record of how you played: kills per area decide the Genocide and 
 
 These are the flags the game checks (progress, NPCs moving in, the Bestiary and achievements aren't changed).
 = ゲームが確認するフラグです（進行状況、NPCの入居、ビースティアリー、実績は変更されません）。
-
-Tools ({0})
-= ツール ({0})
 
 Turning a seed on after the world was made changes some behaviour, not the terrain that was generated.
 = ワールド作成後にシードをオンにすると一部の挙動が変わりますが、生成済みの地形は変わりません。
@@ -31794,9 +31982,6 @@ Game screen: reales, the Jackdaw's wood, metal and cloth (with a Max crafting ma
 
 Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max crafting materials button that fills the hold to 2,500), tobacco, and ammunition (smoke bombs, rope darts, bullets, mortar shots, heavy shot, burning oil…). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves
 = ゲーム画面: レアル、Morrigan の木材、金属、布、石 (船倉を 2,500 まで満たす「クラフト素材を最大に」ボタン付き)、タバコ、弾薬 (煙幕弾、ロープダーツ、弾丸、迫撃砲弾、重砲弾、燃える油など)。セーブのスクランブルを解除し (アカウントのキーはファイルから算出)、展開して、ブロックチェックとともに再び圧縮します。公開セーブで確認済みですが
-
-Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
-= ゲーム画面: ロザリオ、殻の破片、マスク、絹、針、アビリティ、紋章、道具、アイテム。復号して開き、保存時に再び暗号化します。
 
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save

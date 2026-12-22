@@ -147,6 +147,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [prey-save-editor (Prey save container: RC4 key, chunks and MD5)](https://github.com/Shere-Khan510/prey-save-editor) | Shere-Khan510 | MIT |
 | [stellar-blade-all-in-one (Stellar Blade EVAS envelope and its CRC-32)](https://github.com/birxx284/stellar-blade-all-in-one) | birxx284 | Apache-2.0 |
 | [sblade-explorer (Stellar Blade item names)](https://github.com/perillaroc/sblade-explorer) | perillaroc | Apache-2.0 |
+| [silksong-webweaver (Hollow Knight: Silksong tool, journal, map and station names by id)](https://github.com/alleriaJY/silksong-webweaver) | alleriaJY | GPL-3.0 |
 | [TrailsintheSky1stChapter (Trails in the Sky 1st Chapter save checksum and field positions)](https://github.com/turtle-insect/TrailsintheSky1stChapter) | turtle-insect | GPL-3.0 |
 | LZARI (the compression in Action Replay Max saves, ported) | Haruhiko Okumura; memory-buffer version by Luigi Auriemma and Wesley Castro | free use, as its author states |
 | [save-decrypters (per-game test vectors used for checks only)](https://github.com/bucanero/save-decrypters) | Damian Parrino (bucanero) and contributors | GPL-3.0-or-later |

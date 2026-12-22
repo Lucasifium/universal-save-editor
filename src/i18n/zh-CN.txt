@@ -3011,6 +3011,200 @@ Save slot 10
 The item goes in a free slot of the box.
 = 物品会放入箱子的一个空位。
 
+# src/game_ui/team_cherry.rs
+
+A map shows the rooms you have walked through; the rest fills in at a bench once you have the quill.
+= 地图会显示你走过的房间；有了羽毛笔后，其余部分会在长椅处补全。
+
+A ticked tool is yours. The number is how many uses it has left; a bench refills it.
+= 勾选的工具已归你所有。数字是剩余使用次数，在长椅处会补满。
+
+Add one of:
+= 添加一个：
+
+Ascended
+= 升华
+
+Attuned
+= 调谐
+
+Radiant
+= 辐光
+
+Beaten
+= 已击败
+
+Bellway stations
+= Bellway 车站
+
+Bellways
+= Bellways
+
+Benches
+= 长椅
+
+Black Egg Temple
+= Black Egg Temple
+
+Blue tools
+= 蓝色工具
+
+Red tools
+= 红色工具
+
+Yellow tools
+= 黄色工具
+
+Silk skills
+= 丝之技能
+
+Complete the journal
+= 完成日志
+
+Delicate Flower
+= Delicate Flower
+
+Dreamers
+= 守梦人
+
+Elegant Key
+= Elegant Key
+
+Every boss can be fought in the Hall of Gods. Your wins there stay as they are.
+= 诸神堂中的所有头目都可以挑战。你在那里的胜绩保持不变。
+
+Give all of these
+= 给予全部
+
+Give every map and pin
+= 给予所有地图和图钉
+
+Gives every creature the kills its notes need. Higher counts stay.
+= 把每种生物的击杀数补到笔记所需的数量，更高的数字保持不变。
+
+Gleaming markers
+= 闪光标记
+
+Scarab markers
+= 圣甲虫标记
+
+Shell markers
+= 外壳标记
+
+Token markers
+= 代币标记
+
+Godtuner
+= Godtuner
+
+Grubs (Collector's Map)
+= 幼虫（收藏家的地图）
+
+Hall of Gods
+= 诸神堂
+
+Hot springs
+= 温泉
+
+Hunter's Journal ({0} of {1} complete)
+= 猎人日志（{0}/{1} 已完成）
+
+Hunter's Journal ({0} of {1})
+= 猎人日志（{0}/{1}）
+
+Kills left
+= 剩余击杀
+
+Kills left counts down to 0, when the hunter's notes on a creature appear.
+= 剩余击杀数减到 0 时，猎人对该生物的笔记就会出现。
+
+Lifeblood cocoons
+= 生命血茧
+
+Maps
+= 地图
+
+Maps and pins
+= 地图和图钉
+
+Maps and travel
+= 地图和旅行
+
+Markers
+= 标记
+
+Marks every creature as beaten, with its hunter's notes. The Hunter's Mark and the void idols are left to the game.
+= 把所有生物标记为已击败，并显示猎人的笔记。猎人印记和虚空塑像留给游戏处理。
+
+Needed
+= 所需
+
+Open every station
+= 开启所有车站
+
+Pins
+= 图钉
+
+Pins and markers
+= 图钉和标记
+
+Shopkeeper's Key
+= Shopkeeper's Key
+
+Stag stations
+= 牡鹿站
+
+Statue
+= 雕像
+
+Tools ({0} of {1})
+= 工具（{0}/{1}）
+
+Trams
+= 电车
+
+Unbreakable Greed
+= Unbreakable Greed
+
+Unbreakable Heart
+= Unbreakable Heart
+
+Unbreakable Strength
+= Unbreakable Strength
+
+Unlock every statue
+= 解锁所有雕像
+
+Vendors
+= 商人
+
+Ventrica stations
+= Ventrica 车站
+
+Ventricas
+= Ventricas
+
+Warriors' graves
+= 战士之墓
+
+Whispering roots
+= 低语之根
+
+not met
+= 未遇到
+
+Beastling Call
+= Beastling Call
+
+Elegy of the Deep
+= Elegy of the Deep
+
+Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods; decrypted and encrypted again on save
+= 游戏界面：吉欧、面具、护符槽、苍白矿石、所有护符和能力、法术、地图和图钉、猎人日志、牡鹿站和诸神堂；解密后保存时重新加密
+
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal; decrypted and encrypted again on save
+= 游戏界面：念珠、甲壳碎片、面具、丝、针、能力、纹章、所有工具和丝之技能、物品、地图、车站和猎人日志；解密后保存时重新加密
+
 # src/game_ui/re_box.rs
 
 Add to the item box
@@ -11833,9 +12027,6 @@ Lily
 
 Liquid:
 = 液体:
-
-Lit = you have the tool. The number is how many uses it has left (for tools that run out).
-= 亮起 = 已拥有该工具。数字为剩余使用次数(仅限会用完的工具)。
 
 Lives
 = 生命数
@@ -21209,9 +21400,6 @@ The game's own record of how you played: kills per area decide the Genocide and 
 
 These are the flags the game checks (progress, NPCs moving in, the Bestiary and achievements aren't changed).
 = 这些是游戏检查的标记（进度、NPC 入住、怪物图鉴和成就不会被更改）。
-
-Tools ({0})
-= 工具 ({0})
 
 Turning a seed on after the world was made changes some behaviour, not the terrain that was generated.
 = 在世界创建后开启种子只会改变部分行为，不会改变已生成的地形。
@@ -31800,9 +31988,6 @@ Game screen: reales, the Jackdaw's wood, metal and cloth (with a Max crafting ma
 
 Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max crafting materials button that fills the hold to 2,500), tobacco, and ammunition (smoke bombs, rope darts, bullets, mortar shots, heavy shot, burning oil…). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves
 = 游戏界面：reales、Morrigan 的木材、金属、布料和石头（带有“制作材料拉满”按钮，可将货舱补满至 2,500）、烟草，以及弹药（烟雾弹、绳镖、子弹、迫击炮弹、重型炮弹、燃烧油…）。存档会被解除混淆（账户密钥从文件中推算得出）、解包，并在保存时连同区块校验重新打包。已在公开存档上检查
-
-Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
-= 游戏界面：念珠、壳片、面具、丝线、骨针、能力、纹章、工具和物品；会解密，并在保存时重新加密。
 
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save

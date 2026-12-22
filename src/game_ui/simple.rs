@@ -14,6 +14,7 @@ mod choices;
 mod classic_specs;
 pub mod cuphead_ids;
 pub mod gungeon_flags;
+pub mod team_cherry_ids;
 pub mod families;
 mod defs;
 #[cfg(test)]

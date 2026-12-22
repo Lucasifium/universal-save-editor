@@ -3011,6 +3011,200 @@ Save slot 10
 The item goes in a free slot of the box.
 = L'oggetto va in uno spazio libero della cassa.
 
+# src/game_ui/team_cherry.rs
+
+A map shows the rooms you have walked through; the rest fills in at a bench once you have the quill.
+= Una mappa mostra le stanze che hai attraversato; il resto si completa a una panchina quando hai la penna.
+
+A ticked tool is yours. The number is how many uses it has left; a bench refills it.
+= Uno strumento spuntato è tuo. Il numero indica gli usi rimasti; si ricarica a una panchina.
+
+Add one of:
+= Aggiungine uno:
+
+Ascended
+= Asceso
+
+Attuned
+= Sintonizzato
+
+Radiant
+= Radioso
+
+Beaten
+= Sconfitto
+
+Bellway stations
+= Stazioni Bellway
+
+Bellways
+= Bellways
+
+Benches
+= Panchine
+
+Black Egg Temple
+= Black Egg Temple
+
+Blue tools
+= Strumenti blu
+
+Red tools
+= Strumenti rossi
+
+Yellow tools
+= Strumenti gialli
+
+Silk skills
+= Abilità della seta
+
+Complete the journal
+= Completa il diario
+
+Delicate Flower
+= Delicate Flower
+
+Dreamers
+= Sognatori
+
+Elegant Key
+= Elegant Key
+
+Every boss can be fought in the Hall of Gods. Your wins there stay as they are.
+= Ogni boss si può affrontare nella Sala degli Dei. Le tue vittorie lì restano come sono.
+
+Give all of these
+= Dai tutti questi
+
+Give every map and pin
+= Dai tutte le mappe e i segnalini
+
+Gives every creature the kills its notes need. Higher counts stay.
+= Dà a ogni creatura le uccisioni richieste dalle sue note. I numeri più alti restano.
+
+Gleaming markers
+= Segnalini scintillanti
+
+Scarab markers
+= Segnalini scarabeo
+
+Shell markers
+= Segnalini guscio
+
+Token markers
+= Segnalini gettone
+
+Godtuner
+= Godtuner
+
+Grubs (Collector's Map)
+= Larve (mappa del Collezionista)
+
+Hall of Gods
+= Sala degli Dei
+
+Hot springs
+= Sorgenti termali
+
+Hunter's Journal ({0} of {1} complete)
+= Diario del Cacciatore ({0} di {1} complete)
+
+Hunter's Journal ({0} of {1})
+= Diario del Cacciatore ({0} di {1})
+
+Kills left
+= Uccisioni rimaste
+
+Kills left counts down to 0, when the hunter's notes on a creature appear.
+= Le uccisioni rimaste scendono fino a 0, quando compaiono le note del cacciatore sulla creatura.
+
+Lifeblood cocoons
+= Bozzoli di linfa vitale
+
+Maps
+= Mappe
+
+Maps and pins
+= Mappe e segnalini
+
+Maps and travel
+= Mappe e viaggi
+
+Markers
+= Segnalini
+
+Marks every creature as beaten, with its hunter's notes. The Hunter's Mark and the void idols are left to the game.
+= Segna ogni creatura come sconfitta, con le note del cacciatore. Il Marchio del Cacciatore e gli idoli del vuoto restano al gioco.
+
+Needed
+= Necessarie
+
+Open every station
+= Apri tutte le stazioni
+
+Pins
+= Segnaposto
+
+Pins and markers
+= Segnaposto e segnalini
+
+Shopkeeper's Key
+= Shopkeeper's Key
+
+Stag stations
+= Stazioni dei cervi
+
+Statue
+= Statua
+
+Tools ({0} of {1})
+= Strumenti ({0} di {1})
+
+Trams
+= Tram
+
+Unbreakable Greed
+= Unbreakable Greed
+
+Unbreakable Heart
+= Unbreakable Heart
+
+Unbreakable Strength
+= Unbreakable Strength
+
+Unlock every statue
+= Sblocca tutte le statue
+
+Vendors
+= Venditori
+
+Ventrica stations
+= Stazioni Ventrica
+
+Ventricas
+= Ventricas
+
+Warriors' graves
+= Tombe dei guerrieri
+
+Whispering roots
+= Radici sussurranti
+
+not met
+= non incontrata
+
+Beastling Call
+= Beastling Call
+
+Elegy of the Deep
+= Elegy of the Deep
+
+Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods; decrypted and encrypted again on save
+= Schermata di gioco: geo, maschere, tacche, minerale pallido, tutti gli amuleti e le abilità, incantesimi, mappe e segnalini, il Diario del Cacciatore, le stazioni dei cervi e la Sala degli Dei; decifrato e cifrato di nuovo al salvataggio
+
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal; decrypted and encrypted again on save
+= Schermata di gioco: rosari, frammenti di guscio, maschere, seta, ago, abilità, stemmi, tutti gli strumenti e le abilità della seta, oggetti, mappe, stazioni e il Diario del Cacciatore; decifrato e cifrato di nuovo al salvataggio
+
 # src/game_ui/re_box.rs
 
 Add to the item box
@@ -11851,9 +12045,6 @@ Lily
 
 Liquid:
 = Liquido:
-
-Lit = you have the tool. The number is how many uses it has left (for tools that run out).
-= Acceso = hai lo strumento. Il numero indica gli usi rimasti (per gli strumenti che si esauriscono).
 
 Lives
 = Vite
@@ -21205,9 +21396,6 @@ The game's own record of how you played: kills per area decide the Genocide and 
 
 These are the flags the game checks (progress, NPCs moving in, the Bestiary and achievements aren't changed).
 = Questi sono i flag controllati dal gioco (progressi, PNG che si trasferiscono, bestiario e obiettivi non vengono modificati).
-
-Tools ({0})
-= Strumenti ({0})
 
 Turning a seed on after the world was made changes some behaviour, not the terrain that was generated.
 = Attivare un seed dopo la creazione del mondo modifica alcuni comportamenti, non il terreno già generato.
@@ -31796,9 +31984,6 @@ Game screen: reales, the Jackdaw's wood, metal and cloth (with a Max crafting ma
 
 Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max crafting materials button that fills the hold to 2,500), tobacco, and ammunition (smoke bombs, rope darts, bullets, mortar shots, heavy shot, burning oil…). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves
 = Schermata del gioco: reales, legno, metallo, stoffa e pietra del Morrigan (con un pulsante Materiali di creazione al massimo che riempie la stiva fino a 2.500), tabacco e munizioni (bombe fumogene, dardi con corda, proiettili, colpi di mortaio, palle pesanti, olio incendiario…). Il salvataggio viene decifrato (la chiave dell'account è ricavata dal file), decompresso e compresso di nuovo con i suoi controlli di blocco. Verificato su salvataggi pubblici
-
-Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
-= Schermata del gioco: rosari, frammenti di conchiglia, maschere, seta, ago, abilità, stemmi, strumenti e oggetti; decifrato e cifrato di nuovo al salvataggio.
 
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save

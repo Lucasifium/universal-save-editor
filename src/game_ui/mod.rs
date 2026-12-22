@@ -18,6 +18,7 @@ mod vampire;
 mod isaac;
 mod spire;
 mod gungeon;
+mod team_cherry;
 mod re_box;
 mod cairn;
 mod coop;
