@@ -19,7 +19,7 @@ use super::lsf::{self, Lsf};
 use super::lspk;
 use crate::tree::TreeDoc;
 use serde_json::{json, Value};
-use std::collections::HashMap;
+use std::collections::{BTreeMap, HashMap};
 
 pub const DOS2: &str = "Divinity: Original Sin 2 save";
 /// Divinity: Original Sin (Enhanced Edition): the same layout in an older (version 10) package.
@@ -262,8 +262,23 @@ fn add_items(b: &mut Builder, l: &Lsf, plain: &[u8]) {
     }
 }
 
-/// Saves the items chosen under "Add items" into the chosen character's inventory.
+/// Saves the skills ticked under "Learn skills", then the items chosen under "Add items" into the
+/// chosen character's inventory.
 fn add_post(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
+    let mut learn: BTreeMap<usize, Vec<&str>> = BTreeMap::new();
+    for (t, _) in chosen.iter().filter(|(_, c)| c == "true") {
+        if let Some((who, id)) = t.strip_prefix('L').and_then(|t| t.split_once(' ')) {
+            learn.entry(who.parse().map_err(|_| "that character isn't in the save")?).or_default().push(id);
+        }
+    }
+    for (who, ids) in learn {
+        let new = {
+            let l = Lsf::read(out).ok_or("the game data no longer reads")?;
+            let party: Vec<usize> = dos2_party(&l).into_iter().map(|p| p.1).collect();
+            super::larian_add::teach(out, &party, *party.get(who).ok_or("that character isn't in the save")?, &ids)?
+        };
+        *out = new;
+    }
     let adds: Vec<(String, u32)> = chosen.iter().filter_map(|(t, c)| Some((t.strip_prefix('I')?.to_string(), c.strip_prefix("Add ")?.parse().ok()?))).collect();
     if adds.is_empty() {
         return Ok(());
@@ -307,7 +322,9 @@ fn dos2(plain: &[u8], archive: &[u8], pkg: &lspk::Package) -> Option<TreeDoc> {
     // The first game writes LSF version 2 (its package may be an older version too); Original Sin 2 writes 3 or later.
     let dos1 = pkg.version == 10 || lsf::version(plain) == Some(2);
     let mut members = 0;
-    for (key, c) in dos2_party(&l) {
+    let party: Vec<usize> = dos2_party(&l).into_iter().map(|p| p.1).collect();
+    let teach = !dos1 && super::larian_add::can_teach(&l, &party);
+    for (who, (key, c)) in dos2_party(&l).into_iter().enumerate() {
         let Some(stats) = l.child(c, "Stats") else { continue };
         let custom = l.child(c, "PlayerData").and_then(|p| l.child(p, "PlayerCustomData"));
         let text = |k: &str| custom.and_then(|p| l.string_of(p, k)).filter(|s| !s.is_empty());
@@ -353,7 +370,15 @@ fn dos2(plain: &[u8], archive: &[u8], pkg: &lspk::Package) -> Option<TreeDoc> {
             }
         }
         if !dos1 {
-            // Skills the character has learned, by name (read only).
+            // Skills the character has learned, by name, and the ones still to learn from books.
+            if let Some(m) = l.child(c, "SkillManager").filter(|_| teach) {
+                let known: Vec<String> = l.children_named(m, "Skills").filter_map(|s| l.string_of(s, "MapKey")).collect();
+                for (school, ids) in super::dos2_names::LEARNABLE {
+                    for id in ids.iter().filter(|id| !known.iter().any(|k| k == *id)) {
+                        b.choose(&cat(&base, &["Learn skills", school, &skill_name(id)]), format!("L{who} {id}"));
+                    }
+                }
+            }
             let learned: Vec<String> = l
                 .child(c, "SkillManager")
                 .into_iter()
@@ -791,9 +816,12 @@ pub(crate) mod tests {
         }
         let skills = nodes.len() as i32;
         nodes.push(("SkillManager", 3, vec![]));
-        nodes.push(("Skills", skills, vec![("MapKey", 22, s("Target_Enrage")), ("IsLearned", 19, vec![1])]));
+        let enrage = nodes.len() as i32;
+        nodes.push(("Skills", skills, vec![("MapKey", 22, s("Target_Enrage")), ("IsLearned", 19, vec![1]), ("IsActivated", 19, vec![1]), ("ZeroMemory", 19, vec![0]), ("ActiveCooldown", 6, 6f32.to_le_bytes().to_vec())]));
+        nodes.push(("SourceConditions", enrage, vec![]));
         nodes.push(("Skills", skills, vec![("MapKey", 22, s("Shout_NotInTheList")), ("IsLearned", 19, vec![1])]));
         nodes.push(("Skills", skills, vec![("MapKey", 22, s("Target_Forgotten")), ("IsLearned", 19, vec![0])]));
+        nodes.push(("TimeItemAddedToSkillManager", skills, vec![("MapKey", 22, s("Target_Enrage")), ("MapValue", 7, 30.5f64.to_le_bytes().to_vec())]));
         let npc = nodes.len() as i32;
         nodes.push(("Character", 2, vec![("Vitality", 4, i32v(9))]));
         nodes.push(("Stats", npc, vec![("Experience", 4, i32v(0)), ("IsPlayer", 19, vec![0])]));
@@ -820,6 +848,34 @@ pub(crate) mod tests {
             assert_eq!(crate::game_ui::detect(&t.kind_name, &t.view), Some(crate::game_ui::Game::Dos2));
             assert_eq!(t.view.pointer("/Party/Testa/Experience"), Some(&json!(3350)));
         }
+    }
+
+    #[test]
+    fn dos2_skills_are_learned_by_name() {
+        use crate::formats::{decode, encode, Content};
+        let mut d = decode(&dos2_save());
+        let Content::Tree(t) = &mut d.content else { panic!("not read") };
+        assert!(t.view.pointer("/Party/Testa/Learn skills/Warfare/Enrage").is_none(), "already known");
+        t.set("/Party/Testa/Learn skills/Pyrokinetic/Fireball", json!(true)).unwrap();
+        t.set("/Party/Testa/Learn skills/Aerotheurge/Tornado", json!(true)).unwrap();
+        t.set("/Party/Testa/Combat abilities/Warfare", json!(4)).unwrap();
+        let out = encode(&d.layers, &d.content).unwrap();
+        let again = decode(&out);
+        let Content::Tree(t) = &again.content else { panic!("re-read failed") };
+        assert_eq!(t.view.pointer("/Party/Testa/Skills"), Some(&json!(["Enrage", "Fireball", "Not In The List", "Tornado"])));
+        assert_eq!(t.view.pointer("/Party/Testa/Combat abilities/Warfare"), Some(&json!(4)));
+        assert!(t.view.pointer("/Party/Testa/Learn skills/Pyrokinetic/Fireball").is_none());
+        let pkg = lspk::read(&out).unwrap();
+        let globals = pkg.file(&out, pkg.find("globals.lsf").unwrap()).unwrap();
+        let l = Lsf::read(&globals).unwrap();
+        let m = l.at_path(&["Characters", "CharacterFactory", "Characters", "Character", "SkillManager"])[0];
+        let new = l.children_named(m, "Skills").find(|&s| l.string_of(s, "MapKey").as_deref() == Some("Tornado_Air")).unwrap();
+        assert_eq!((l.int_of(new, "IsLearned"), l.int_of(new, "IsActivated")), (Some(1), Some(0)), "learned, not memorised");
+        assert!(l.child(new, "SourceConditions").is_some());
+        assert_eq!(l.children_named(m, "TimeItemAddedToSkillManager").count(), 3);
+        // Every skill offered has a name of its own.
+        let names: std::collections::HashSet<String> = crate::fmt::dos2_names::LEARNABLE.iter().flat_map(|s| s.1).map(|id| skill_name(id)).collect();
+        assert_eq!(names.len(), crate::fmt::dos2_names::LEARNABLE.iter().map(|s| s.1.len()).sum::<usize>());
     }
 
     #[test]

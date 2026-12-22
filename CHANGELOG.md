@@ -6,6 +6,7 @@
 - Hearts of Iron IV: edit your generals', field marshals' and admirals' skills, party popularity, fuel, convoys and nuclear bombs.
 - Europa Universalis IV: edit the abilities of your ruler, heir, consort, generals and admirals, technology levels and estate loyalty. Compressed saves now open on your own country.
 - XCOM: Enemy Unknown and Enemy Within: edit scientists, engineers and each country's panic, or calm every country at once.
+- Divinity: Original Sin 2: learn skills by name, for every school and the ones crafted from two schools' books.
 - XCOM 2: set back the Avatar Project.
 - Civilization V: a new screen with every civilization's gold, the last turn, the victory conditions and the game options.
 - Civilization VII: a new screen with every civilization's gold and influence. Saves from current versions of the game work too.

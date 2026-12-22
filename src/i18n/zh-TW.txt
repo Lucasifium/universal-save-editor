@@ -28903,9 +28903,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 = 遊戲畫面：四位可玩角色各自的金錢、經驗和技能寶珠，以及生態點數。該存檔沒有總和檢查碼。已在公開存檔上檢查
 
 
-Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
-= 遊戲畫面：每個玩家角色的經驗、體力、屬性、技能、天賦、已學技能、未分配點數和金幣，以及每件攜帶物品的堆疊數量，並可向角色背包中新增物品（存檔中任一物品欄裡出現過的種類均可）；儲存時連同存檔包總和檢查碼重新打包。
-
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save
 = 遊戲介面：每位玩家的元素資源和剩餘法力，每位英雄的等級、經驗和技能升級，以及戰役的點數和天數。已在公開存檔上檢查
 
@@ -40104,9 +40101,6 @@ Tick a talent to give it, untick it to take it away; talent points aren't change
 Skills learned ({0})
 = 已學技能（{0}）
 
-The skills this character has learned, as the game names them. They are shown, not changed.
-= 此角色已學會的技能，使用遊戲中的名稱。僅顯示，不會修改。
-
 # src/fmt/gtasa.rs
 
 Garage cars
@@ -44106,3 +44100,22 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = 壁爐旁 (3)
+
+# Divinity: Original Sin 2
+Learn skills
+= 學習技能
+
+{0} to learn
+= 待學習：{0}
+
+skill…
+= 技能…
+
+Two schools
+= 雙系
+
+The skills taught by skill books that this character doesn't know. A ticked skill is learned when you save. In the game it shows up in the skill list, and can be memorised once the character has the ability levels it needs.
+= 技能書能教、而該角色尚未掌握的技能。勾選的技能會在儲存時學會。在遊戲中它會出現在技能清單裡，角色達到所需的能力等級後即可記憶。
+
+Game screen: each player character's experience, vitality, attributes, abilities, talents, unspent points, gold and item stack sizes. Skills can be learned by name, and any kind of item found in an inventory in the save can be added to a character's bag
+= 遊戲畫面：每個玩家角色的經驗、生命力、屬性、能力、天賦、未用點數、金幣和物品堆疊數量。可以按名稱學習技能，也可以把存檔物品欄中出現的任何種類物品加入角色的背包

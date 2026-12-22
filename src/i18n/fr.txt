@@ -28913,9 +28913,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 = Écran de jeu : argent, expérience et orbes de compétence de chacun des quatre personnages jouables, et points écologiques. La sauvegarde n'a pas de somme de contrôle. Vérifié sur une sauvegarde publique
 
 
-Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
-= Écran de jeu : expérience, vitalité, attributs, compétences, talents, sorts appris, points non dépensés et or de chaque personnage joueur, taille de pile de chaque objet porté, et ajout d'objets au sac d'un personnage (tout type présent dans un inventaire de la sauvegarde) ; recompressée avec la somme de contrôle du paquet à l'enregistrement.
-
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save
 = Écran de jeu : ressources élémentaires et mana restant de chaque joueur, niveau, expérience et améliorations de compétences de chaque héros, points et jour de la campagne. Vérifié sur une sauvegarde publique
 
@@ -40108,10 +40105,7 @@ Tick a talent to give it, untick it to take it away; talent points aren't change
 = Coche un talent pour le donner, décoche-le pour le retirer ; les points de talent ne changent pas. Les talents raciaux, de quête et du Gift Bag ne sont pas listés et restent tels quels.
 
 Skills learned ({0})
-= Sorts appris ({0})
-
-The skills this character has learned, as the game names them. They are shown, not changed.
-= Les sorts que ce personnage a appris, tels que le jeu les nomme. Ils sont affichés, pas modifiés.
+= Compétences apprises ({0})
 
 # src/fmt/gtasa.rs
 
@@ -44268,3 +44262,22 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = À côté d'une cheminée (3)
+
+# Divinity: Original Sin 2
+Learn skills
+= Apprendre des compétences
+
+{0} to learn
+= {0} à apprendre
+
+skill…
+= compétence…
+
+Two schools
+= Deux écoles
+
+The skills taught by skill books that this character doesn't know. A ticked skill is learned when you save. In the game it shows up in the skill list, and can be memorised once the character has the ability levels it needs.
+= Les compétences enseignées par les livres que ce personnage ne connaît pas. Une compétence cochée est apprise à l'enregistrement. Dans le jeu, elle apparaît dans la liste des compétences et peut être mémorisée dès que le personnage a les niveaux requis.
+
+Game screen: each player character's experience, vitality, attributes, abilities, talents, unspent points, gold and item stack sizes. Skills can be learned by name, and any kind of item found in an inventory in the save can be added to a character's bag
+= Écran du jeu : expérience, vitalité, attributs, capacités, talents, points non dépensés, or et quantités d'objets de chaque personnage joueur. Les compétences s'apprennent par leur nom, et tout type d'objet présent dans un inventaire de la sauvegarde peut être ajouté au sac d'un personnage
