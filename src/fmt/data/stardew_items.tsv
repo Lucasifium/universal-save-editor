@@ -1,0 +1,879 @@
+O	16	Wild Horseradish	Basic	-81	50	5	16
+O	18	Daffodil	Basic	-81	30	0	18
+O	20	Leek	Basic	-81	60	16	20
+O	22	Dandelion	Basic	-81	40	10	22
+O	24	Parsnip	Basic	-75	35	10	24
+O	60	Emerald	Minerals	-2	250	-300	60
+O	62	Aquamarine	Minerals	-2	180	-300	62
+O	64	Ruby	Minerals	-2	250	-300	64
+O	66	Amethyst	Minerals	-2	100	-300	66
+O	68	Topaz	Minerals	-2	80	-300	68
+O	69	Banana Sapling	Basic	-74	850	-300	69
+O	70	Jade	Minerals	-2	200	-300	70
+O	72	Diamond	Minerals	-2	750	-300	72
+O	74	Prismatic Shard	Minerals	-2	2000	-300	74
+O	78	Cave Carrot	Basic	-81	25	12	78
+O	80	Quartz	Minerals	-2	25	-300	80
+O	82	Fire Quartz	Minerals	-2	100	-300	82
+O	84	Frozen Tear	Minerals	-2	75	-300	84
+O	86	Earth Crystal	Minerals	-2	50	-300	86
+O	88	Coconut	Basic	-79	100	-300	88
+O	90	Cactus Fruit	Basic	-79	75	30	90
+O	91	Banana	Basic	-79	150	30	91
+O	92	Sap	Basic	-81	2	-1	92
+O	93	Torch	Crafting	0	5	-300	93
+O	94	Spirit Torch	Crafting	0	5	-300	94
+O	96	Dwarf Scroll I	Arch	0	1	-300	96
+O	97	Dwarf Scroll II	Arch	0	1	-300	97
+O	98	Dwarf Scroll III	Arch	0	1	-300	98
+O	99	Dwarf Scroll IV	Arch	0	1	-300	99
+O	100	Chipped Amphora	Arch	0	40	-300	100
+O	101	Arrowhead	Arch	0	40	-300	101
+O	103	Ancient Doll	Arch	0	60	-300	103
+O	104	Elvish Jewelry	Arch	0	200	-300	104
+O	105	Chewing Stick	Arch	0	50	-300	105
+O	106	Ornamental Fan	Arch	0	300	-300	106
+O	107	Dinosaur Egg	Arch	0	350	-300	107
+O	108	Rare Disc	Arch	0	300	-300	108
+O	109	Ancient Sword	Arch	0	100	-300	109
+O	110	Rusty Spoon	Arch	0	25	-300	110
+O	111	Rusty Spur	Arch	0	25	-300	111
+O	112	Rusty Cog	Arch	0	25	-300	112
+O	113	Chicken Statue (113)	Arch	0	50	-300	113
+O	114	Ancient Seed	Arch	0	5	-300	114
+O	115	Prehistoric Tool	Arch	0	50	-300	115
+O	116	Dried Starfish	Arch	0	40	-300	116
+O	117	Anchor	Arch	0	100	-300	117
+O	118	Glass Shards	Arch	0	20	-300	118
+O	119	Bone Flute	Arch	0	100	-300	119
+O	120	Prehistoric Handaxe	Arch	0	50	-300	120
+O	121	Dwarvish Helm	Arch	0	100	-300	121
+O	122	Dwarf Gadget	Arch	0	200	-300	122
+O	123	Ancient Drum	Arch	0	100	-300	123
+O	124	Golden Mask	Arch	0	500	-300	124
+O	125	Golden Relic	Arch	0	250	-300	125
+O	126	Strange Doll (126)	Arch	0	1000	-300	126
+O	127	Strange Doll (127)	Arch	0	1000	-300	127
+O	128	Pufferfish	Fish	-4	200	-40	128
+O	129	Anchovy	Fish	-4	30	5	129
+O	130	Tuna	Fish	-4	100	15	130
+O	131	Sardine	Fish	-4	40	5	131
+O	132	Bream	Fish	-4	45	5	132
+O	136	Largemouth Bass	Fish	-4	100	15	136
+O	137	Smallmouth Bass	Fish	-4	50	10	137
+O	138	Rainbow Trout	Fish	-4	65	10	138
+O	139	Salmon	Fish	-4	75	15	139
+O	140	Walleye	Fish	-4	105	12	140
+O	141	Perch	Fish	-4	55	10	141
+O	142	Carp	Fish	-4	30	5	142
+O	143	Catfish	Fish	-4	200	20	143
+O	144	Pike	Fish	-4	100	15	144
+O	145	Sunfish	Fish	-4	30	5	145
+O	146	Red Mullet	Fish	-4	75	10	146
+O	147	Herring	Fish	-4	30	5	147
+O	148	Eel	Fish	-4	85	12	148
+O	149	Octopus	Fish	-4	150	-300	149
+O	150	Red Snapper	Fish	-4	50	10	150
+O	151	Squid	Fish	-4	80	10	151
+O	152	Seaweed	Fish	0	20	5	152
+O	153	Green Algae	Fish	0	15	5	153
+O	154	Sea Cucumber	Fish	-4	75	-10	154
+O	155	Super Cucumber	Fish	-4	250	50	155
+O	156	Ghostfish	Fish	-4	45	15	156
+O	157	White Algae	Fish	0	25	8	157
+O	158	Stonefish	Fish	-4	300	-300	158
+O	159	Crimsonfish	Fish	-4	1500	15	159
+O	160	Angler	Fish	-4	900	10	160
+O	161	Ice Pip	Fish	-4	500	15	161
+O	162	Lava Eel	Fish	-4	700	20	162
+O	163	Legend	Fish	-4	5000	200	163
+O	164	Sandfish	Fish	-4	75	5	164
+O	165	Scorpion Carp	Fish	-4	150	-50	165
+O	166	Treasure Chest	Basic	0	5000	-300	166
+O	167	Joja Cola	Fish	-20	25	5	167
+O	168	Trash	Fish	-20	0	-300	168
+O	169	Driftwood	Fish	-20	0	-300	169
+O	170	Broken Glasses	Fish	-20	0	-300	170
+O	171	Broken CD	Fish	-20	0	-300	171
+O	172	Soggy Newspaper	Fish	-20	0	-300	172
+O	174	Large Egg (174)	Basic	-5	95	15	174
+O	176	Egg (176)	Basic	-5	50	10	176
+O	178	Hay	Basic	0	0	-300	178
+O	180	Egg (180)	Basic	-5	50	10	180
+O	182	Large Egg (182)	Basic	-5	95	15	182
+O	184	Milk	Basic	-6	125	15	184
+O	186	Large Milk	Basic	-6	190	20	186
+O	188	Green Bean	Basic	-75	40	10	188
+O	190	Cauliflower	Basic	-75	175	30	190
+O	192	Potato	Basic	-75	80	10	192
+O	194	Fried Egg	Cooking	-7	35	20	194
+O	195	Omelet	Cooking	-7	125	40	195
+O	196	Salad	Cooking	-7	110	45	196
+O	197	Cheese Cauliflower	Cooking	-7	300	55	197
+O	198	Baked Fish	Cooking	-7	100	30	198
+O	199	Parsnip Soup	Cooking	-7	120	34	199
+O	200	Vegetable Medley	Cooking	-7	120	66	200
+O	201	Complete Breakfast	Cooking	-7	350	80	201
+O	202	Fried Calamari	Cooking	-7	150	32	202
+O	203	Strange Bun	Cooking	-7	225	40	203
+O	204	Lucky Lunch	Cooking	-7	250	40	204
+O	205	Fried Mushroom	Cooking	-7	200	54	205
+O	206	Pizza	Cooking	-7	300	60	206
+O	207	Bean Hotpot	Cooking	-7	100	50	207
+O	208	Glazed Yams	Cooking	-7	200	80	208
+O	209	Carp Surprise	Cooking	-7	150	36	209
+O	210	Hashbrowns	Cooking	-7	120	36	210
+O	211	Pancakes	Cooking	-7	80	36	211
+O	212	Salmon Dinner	Cooking	-7	300	50	212
+O	213	Fish Taco	Cooking	-7	500	66	213
+O	214	Crispy Bass	Cooking	-7	150	36	214
+O	215	Pepper Poppers	Cooking	-7	200	52	215
+O	216	Bread	Cooking	-7	60	20	216
+O	218	Tom Kha Soup	Cooking	-7	250	70	218
+O	219	Trout Soup	Cooking	-7	100	40	219
+O	220	Chocolate Cake	Cooking	-7	200	60	220
+O	221	Pink Cake	Cooking	-7	480	100	221
+O	222	Rhubarb Pie	Cooking	-7	400	86	222
+O	223	Cookie	Cooking	-7	140	36	223
+O	224	Spaghetti	Cooking	-7	120	30	224
+O	225	Fried Eel	Cooking	-7	120	30	225
+O	226	Spicy Eel	Cooking	-7	175	46	226
+O	227	Sashimi	Cooking	-7	75	30	227
+O	228	Maki Roll	Cooking	-7	220	40	228
+O	229	Tortilla	Cooking	-7	50	20	229
+O	230	Red Plate	Cooking	-7	400	96	230
+O	231	Eggplant Parmesan	Cooking	-7	200	70	231
+O	232	Rice Pudding	Cooking	-7	260	46	232
+O	233	Ice Cream	Cooking	-7	120	40	233
+O	234	Blueberry Tart	Cooking	-7	150	50	234
+O	235	Autumn's Bounty	Cooking	-7	350	88	235
+O	236	Pumpkin Soup	Cooking	-7	300	80	236
+O	237	Super Meal	Cooking	-7	220	64	237
+O	238	Cranberry Sauce	Cooking	-7	120	50	238
+O	239	Stuffing	Cooking	-7	165	68	239
+O	240	Farmer's Lunch	Cooking	-7	150	80	240
+O	241	Survival Burger	Cooking	-7	180	50	241
+O	242	Dish O' The Sea	Cooking	-7	220	60	242
+O	243	Miner's Treat	Cooking	-7	200	50	243
+O	244	Roots Platter	Cooking	-7	100	50	244
+O	245	Sugar	Basic	0	50	10	245
+O	246	Wheat Flour	Basic	0	50	5	246
+O	247	Oil	Basic	0	100	5	247
+O	248	Garlic	Basic	-75	60	8	248
+O	250	Kale	Basic	-75	110	20	250
+O	251	Tea Sapling	Basic	-74	250	-300	251
+O	252	Rhubarb	Basic	-79	220	-300	252
+O	253	Triple Shot Espresso	Cooking	-7	450	3	253
+O	254	Melon	Basic	-79	250	45	254
+O	256	Tomato	Basic	-75	60	8	256
+O	257	Morel	Basic	-81	150	8	257
+O	258	Blueberry	Basic	-79	50	10	258
+O	259	Fiddlehead Fern	Basic	-75	90	10	259
+O	260	Hot Pepper	Basic	-79	40	5	260
+O	261	Warp Totem: Desert	Crafting	0	20	-300	261
+O	262	Wheat	Basic	-75	25	-300	262
+O	264	Radish	Basic	-75	90	18	264
+O	265	Seafoam Pudding	Cooking	-7	300	70	265
+O	266	Red Cabbage	Basic	-75	260	30	266
+O	267	Flounder	Fish	-4	100	15	267
+O	268	Starfruit	Basic	-79	750	50	268
+O	269	Midnight Carp	Fish	-4	150	20	269
+O	270	Corn	Basic	-75	50	10	270
+O	271	Unmilled Rice	Basic	-75	30	1	271
+O	272	Eggplant	Basic	-75	60	8	272
+O	273	Rice Shoot	Seeds	-74	20	-300	273
+O	274	Artichoke	Basic	-75	160	12	274
+O	275	Artifact Trove	Basic	0	0	-300	275
+O	276	Pumpkin	Basic	-75	320	-300	276
+O	277	Wilted Bouquet	Basic	0	100	-300	277
+O	278	Bok Choy	Basic	-75	80	10	278
+O	279	Magic Rock Candy	Cooking	-7	5000	200	279
+O	280	Yam	Basic	-75	160	18	280
+O	281	Chanterelle	Basic	-81	160	30	281
+O	282	Cranberries	Basic	-79	75	15	282
+O	283	Holly	Basic	-81	80	-15	283
+O	284	Beet	Basic	-75	100	12	284
+O	286	Cherry Bomb	Crafting	-8	50	-300	286
+O	287	Bomb	Crafting	-8	50	-300	287
+O	288	Mega Bomb	Crafting	-8	50	-300	288
+O	289	Ostrich Egg	Basic	-5	600	15	289
+O	292	Mahogany Seed	Crafting	-74	100	-300	292
+O	293	Brick Floor	Crafting	-24	1	-300	293
+O	296	Salmonberry	Basic	-79	5	10	296
+O	297	Grass Starter	Crafting	0	50	-300	297
+O	298	Hardwood Fence	Crafting	-8	10	-300	298
+O	299	Amaranth Seeds	Seeds	-74	35	-300	299
+O	300	Amaranth	Basic	-75	150	20	300
+O	301	Grape Starter	Seeds	-74	30	-300	301
+O	302	Hops Starter	Seeds	-74	30	-300	302
+O	303	Pale Ale	Basic	-26	300	20	303
+O	304	Hops	Basic	-75	25	18	304
+O	305	Void Egg	Basic	-5	65	-15	305
+O	306	Mayonnaise	Basic	-26	190	20	306
+O	307	Duck Mayonnaise	Basic	-26	375	30	307
+O	308	Void Mayonnaise	Basic	-26	275	-30	308
+O	309	Acorn	Crafting	-74	20	-300	309
+O	310	Maple Seed	Crafting	-74	5	-300	310
+O	311	Pine Cone	Crafting	-74	5	-300	311
+O	322	Wood Fence	Crafting	-8	1	-300	322
+O	323	Stone Fence	Crafting	-8	2	-300	323
+O	324	Iron Fence	Crafting	-8	6	-300	324
+O	325	Gate	Crafting	-8	4	-300	325
+O	328	Wood Floor	Crafting	-24	1	-300	328
+O	329	Stone Floor	Crafting	-24	1	-300	329
+O	330	Clay	Basic	-16	20	-300	330
+O	331	Weathered Floor	Crafting	-24	1	-300	331
+O	333	Crystal Floor	Crafting	-24	1	-300	333
+O	334	Copper Bar	Basic	-15	60	-300	334
+O	335	Iron Bar	Basic	-15	120	-300	335
+O	336	Gold Bar	Basic	-15	250	-300	336
+O	337	Iridium Bar	Basic	-15	1000	-300	337
+O	338	Refined Quartz	Basic	-15	50	-300	338
+O	340	Honey	Basic	-26	100	-300	340
+O	341	Tea Set	Basic	-24	200	-300	341
+O	342	Pickles	Basic	-26	100	-300	128
+O	346	Beer	Basic	-26	200	20	346
+O	347	Rare Seed	Seeds	-74	200	-300	347
+O	348	Wine	Basic	-26	400	20	123
+O	349	Energy Tonic	Crafting	0	500	200	349
+O	351	Muscle Remedy	Crafting	0	500	20	351
+O	368	Basic Fertilizer	Basic	-19	2	-300	368
+O	369	Quality Fertilizer	Basic	-19	10	-300	369
+O	370	Basic Retaining Soil	Basic	-19	4	-300	370
+O	371	Quality Retaining Soil	Basic	-19	5	-300	371
+O	372	Clam	Fish	-4	50	-300	372
+O	373	Golden Pumpkin	Basic	0	2500	-300	373
+O	378	Copper Ore	Basic	-15	5	-300	378
+O	380	Iron Ore	Basic	-15	10	-300	380
+O	382	Coal	Basic	-15	15	-300	382
+O	384	Gold Ore	Basic	-15	25	-300	384
+O	386	Iridium Ore	Basic	-15	100	-300	386
+O	388	Wood	Basic	-16	2	-300	388
+O	390	Stone	Basic	-16	2	-300	390
+O	392	Nautilus Shell	Basic	-23	120	-300	392
+O	393	Coral	Basic	-23	80	-300	393
+O	394	Rainbow Shell	Basic	-23	300	-300	394
+O	395	Coffee	Crafting	0	150	1	395
+O	396	Spice Berry	Basic	-79	80	10	396
+O	397	Sea Urchin	Basic	-23	160	-300	397
+O	398	Grape	Basic	-79	80	15	398
+O	399	Spring Onion	Basic	-81	8	5	399
+O	400	Strawberry	Basic	-79	120	20	400
+O	401	Straw Floor	Crafting	-24	1	-300	401
+O	403	Field Snack	Crafting	0	20	18	403
+O	404	Common Mushroom	Basic	-81	40	15	404
+O	405	Wood Path	Crafting	-24	1	-300	405
+O	406	Wild Plum	Basic	-79	80	10	406
+O	407	Gravel Path	Crafting	-24	1	-300	407
+O	408	Hazelnut	Basic	-81	90	12	408
+O	409	Crystal Path	Crafting	-24	1	-300	409
+O	410	Blackberry	Basic	-79	20	10	410
+O	411	Cobblestone Path	Crafting	-24	1	-300	411
+O	412	Winter Root	Basic	-81	70	10	412
+O	413	Blue Slime Egg	Basic	0	1750	-300	413
+O	414	Crystal Fruit	Basic	-79	150	25	414
+O	415	Stepping Stone Path	Crafting	-24	1	-300	415
+O	416	Snow Yam	Basic	-81	100	12	416
+O	417	Sweet Gem Berry	Basic	-17	3000	-300	417
+O	419	Vinegar	Basic	0	100	5	419
+O	420	Red Mushroom	Basic	-81	75	-20	420
+O	422	Purple Mushroom	Basic	-81	250	50	422
+O	423	Rice	Basic	0	100	5	423
+O	424	Cheese	Basic	-26	230	50	424
+O	425	Fairy Seeds	Seeds	-74	100	-300	425
+O	426	Goat Cheese	Basic	-26	400	50	426
+O	427	Tulip Bulb	Seeds	-74	10	-300	427
+O	428	Cloth	Basic	-26	470	-300	428
+O	429	Jazz Seeds	Seeds	-74	15	-300	429
+O	430	Truffle	Basic	-17	625	5	430
+O	431	Sunflower Seeds	Seeds	-74	20	-300	431
+O	432	Truffle Oil	Basic	-26	1065	15	432
+O	433	Coffee Bean	Seeds	-74	15	-300	433
+O	436	Goat Milk	Basic	-6	225	25	436
+O	437	Red Slime Egg	Basic	0	2500	-300	437
+O	438	L. Goat Milk	Basic	-6	345	35	438
+O	439	Purple Slime Egg	Basic	0	5000	-300	439
+O	440	Wool	Basic	-18	340	-300	440
+O	441	Explosive Ammo	Basic	0	20	-300	441
+O	442	Duck Egg	Basic	-5	95	15	442
+O	444	Duck Feather	Basic	-18	250	-300	444
+O	445	Caviar	Basic	-26	500	70	445
+O	446	Rabbit's Foot	Basic	-18	565	-300	446
+O	447	Aged Roe	Basic	-26	100	40	447
+O	453	Poppy Seeds	Seeds	-74	50	-300	453
+O	454	Ancient Fruit	Basic	-79	550	-300	454
+O	455	Spangle Seeds	Seeds	-74	25	-300	455
+O	456	Algae Soup	Cooking	-7	100	30	456
+O	457	Pale Broth	Cooking	-7	150	50	457
+O	458	Bouquet	Basic	0	100	-300	458
+O	459	Mead	Basic	-26	300	30	459
+O	461	Decorative Pot	Crafting	0	200	-300	461
+O	463	Drum Block	Crafting	0	100	-300	463
+O	464	Flute Block	Crafting	0	100	-300	464
+O	465	Speed-Gro	Basic	-19	20	-300	465
+O	466	Deluxe Speed-Gro	Basic	-19	40	-300	466
+O	472	Parsnip Seeds	Seeds	-74	10	-300	472
+O	473	Bean Starter	Seeds	-74	30	-300	473
+O	474	Cauliflower Seeds	Seeds	-74	40	-300	474
+O	475	Potato Seeds	Seeds	-74	25	-300	475
+O	476	Garlic Seeds	Seeds	-74	20	-300	476
+O	477	Kale Seeds	Seeds	-74	35	-300	477
+O	478	Rhubarb Seeds	Seeds	-74	50	-300	478
+O	479	Melon Seeds	Seeds	-74	40	-300	479
+O	480	Tomato Seeds	Seeds	-74	25	-300	480
+O	481	Blueberry Seeds	Seeds	-74	40	-300	481
+O	482	Pepper Seeds	Seeds	-74	20	-300	482
+O	483	Wheat Seeds	Seeds	-74	5	-300	483
+O	484	Radish Seeds	Seeds	-74	20	-300	484
+O	485	Red Cabbage Seeds	Seeds	-74	50	-300	485
+O	486	Starfruit Seeds	Seeds	-74	200	-300	486
+O	487	Corn Seeds	Seeds	-74	75	-300	487
+O	488	Eggplant Seeds	Seeds	-74	10	-300	488
+O	489	Artichoke Seeds	Seeds	-74	15	-300	489
+O	490	Pumpkin Seeds	Seeds	-74	50	-300	490
+O	491	Bok Choy Seeds	Seeds	-74	25	-300	491
+O	492	Yam Seeds	Seeds	-74	30	-300	492
+O	493	Cranberry Seeds	Seeds	-74	120	-300	493
+O	494	Beet Seeds	Seeds	-74	10	-300	494
+O	495	Spring Seeds	Seeds	-74	35	-300	495
+O	496	Summer Seeds	Seeds	-74	55	-300	496
+O	497	Fall Seeds	Seeds	-74	45	-300	497
+O	498	Winter Seeds	Seeds	-74	30	-300	498
+O	499	Ancient Seeds	Seeds	-74	30	-300	499
+R	516	Small Glow Ring	Ring	-96	100	-300	516
+R	517	Glow Ring	Ring	-96	200	-300	517
+R	518	Small Magnet Ring	Ring	-96	100	-300	518
+R	519	Magnet Ring	Ring	-96	200	-300	519
+R	520	Slime Charmer Ring	Ring	-96	700	-300	520
+R	521	Warrior Ring	Ring	-96	1500	-300	521
+R	522	Vampire Ring	Ring	-96	1500	-300	522
+R	523	Savage Ring	Ring	-96	1500	-300	523
+R	524	Ring of Yoba	Ring	-96	1500	-300	524
+R	525	Sturdy Ring	Ring	-96	1500	-300	525
+R	526	Burglar's Ring	Ring	-96	1500	-300	526
+R	527	Iridium Band	Ring	-96	2000	-300	527
+R	528	Jukebox Ring	Ring	-96	200	-300	528
+R	529	Amethyst Ring	Ring	-96	200	-300	529
+R	530	Topaz Ring	Ring	-96	200	-300	530
+R	531	Aquamarine Ring	Ring	-96	400	-300	531
+R	532	Jade Ring	Ring	-96	400	-300	532
+R	533	Emerald Ring	Ring	-96	600	-300	533
+R	534	Ruby Ring	Ring	-96	600	-300	534
+O	535	Geode	Basic	0	50	-300	535
+O	536	Frozen Geode	Basic	0	100	-300	536
+O	537	Magma Geode	Basic	0	150	-300	537
+O	538	Alamite	Minerals	-12	150	-300	538
+O	539	Bixite	Minerals	-12	300	-300	539
+O	540	Baryte	Minerals	-12	50	-300	540
+O	541	Aerinite	Minerals	-12	125	-300	541
+O	542	Calcite	Minerals	-12	75	-300	542
+O	543	Dolomite	Minerals	-12	300	-300	543
+O	544	Esperite	Minerals	-12	100	-300	544
+O	545	Fluorapatite	Minerals	-12	200	-300	545
+O	546	Geminite	Minerals	-12	150	-300	546
+O	547	Helvite	Minerals	-12	450	-300	547
+O	548	Jamborite	Minerals	-12	150	-300	548
+O	549	Jagoite	Minerals	-12	115	-300	549
+O	550	Kyanite	Minerals	-12	250	-300	550
+O	551	Lunarite	Minerals	-12	200	-300	551
+O	552	Malachite	Minerals	-12	100	-300	552
+O	553	Neptunite	Minerals	-12	400	-300	553
+O	554	Lemon Stone	Minerals	-12	200	-300	554
+O	555	Nekoite	Minerals	-12	80	-300	555
+O	556	Orpiment	Minerals	-12	80	-300	556
+O	557	Petrified Slime	Minerals	-12	120	-300	557
+O	558	Thunder Egg	Minerals	-12	100	-300	558
+O	559	Pyrite	Minerals	-12	120	-300	559
+O	560	Ocean Stone	Minerals	-12	220	-300	560
+O	561	Ghost Crystal	Minerals	-12	200	-300	561
+O	562	Tigerseye	Minerals	-12	275	-300	562
+O	563	Jasper	Minerals	-12	150	-300	563
+O	564	Opal	Minerals	-12	150	-300	564
+O	565	Fire Opal	Minerals	-12	350	-300	565
+O	566	Celestine	Minerals	-12	125	-300	566
+O	567	Marble	Minerals	-12	110	-300	567
+O	568	Sandstone	Minerals	-12	60	-300	568
+O	569	Granite	Minerals	-12	75	-300	569
+O	570	Basalt	Minerals	-12	175	-300	570
+O	571	Limestone	Minerals	-12	15	-300	571
+O	572	Soapstone	Minerals	-12	120	-300	572
+O	573	Hematite	Minerals	-12	150	-300	573
+O	574	Mudstone	Minerals	-12	25	-300	574
+O	575	Obsidian	Minerals	-12	200	-300	575
+O	576	Slate	Minerals	-12	85	-300	576
+O	577	Fairy Stone	Minerals	-12	250	-300	577
+O	578	Star Shards	Minerals	-12	500	-300	578
+O	579	Prehistoric Scapula	Arch	0	100	-300	579
+O	580	Prehistoric Tibia	Arch	0	100	-300	580
+O	581	Prehistoric Skull	Arch	0	100	-300	581
+O	582	Skeletal Hand	Arch	0	100	-300	582
+O	583	Prehistoric Rib	Arch	0	100	-300	583
+O	584	Prehistoric Vertebra	Arch	0	100	-300	584
+O	585	Skeletal Tail	Arch	0	100	-300	585
+O	586	Nautilus Fossil	Arch	0	80	-300	586
+O	587	Amphibian Fossil	Arch	0	150	-300	587
+O	588	Palm Fossil	Arch	0	100	-300	588
+O	589	Trilobite	Arch	0	50	-300	589
+O	599	Sprinkler	Crafting	-8	100	-300	599
+O	604	Plum Pudding	Cooking	-7	260	70	604
+O	605	Artichoke Dip	Cooking	-7	210	40	605
+O	606	Stir Fry	Cooking	-7	335	80	606
+O	607	Roasted Hazelnuts	Cooking	-7	270	70	607
+O	608	Pumpkin Pie	Cooking	-7	385	90	608
+O	609	Radish Salad	Cooking	-7	300	80	609
+O	610	Fruit Salad	Cooking	-7	450	105	610
+O	611	Blackberry Cobbler	Cooking	-7	260	70	611
+O	612	Cranberry Candy	Cooking	-7	175	50	612
+O	613	Apple	Basic	-79	100	15	613
+O	614	Green Tea	Basic	-26	100	5	614
+O	618	Bruschetta	Cooking	-7	210	45	618
+O	621	Quality Sprinkler	Crafting	-8	450	-300	621
+O	628	Cherry Sapling	Basic	-74	850	-300	628
+O	629	Apricot Sapling	Basic	-74	500	-300	629
+O	630	Orange Sapling	Basic	-74	1000	-300	630
+O	631	Peach Sapling	Basic	-74	1500	-300	631
+O	632	Pomegranate Sapling	Basic	-74	1500	-300	632
+O	633	Apple Sapling	Basic	-74	1000	-300	633
+O	634	Apricot	Basic	-79	50	15	634
+O	635	Orange	Basic	-79	100	15	635
+O	636	Peach	Basic	-79	140	15	636
+O	637	Pomegranate	Basic	-79	140	15	637
+O	638	Cherry	Basic	-79	80	15	638
+O	645	Iridium Sprinkler	Crafting	-8	1000	-300	645
+O	648	Coleslaw	Cooking	-7	345	85	648
+O	649	Fiddlehead Risotto	Cooking	-7	350	90	649
+O	651	Poppyseed Muffin	Cooking	-7	250	60	651
+O	680	Green Slime Egg	Basic	0	1000	-300	680
+O	681	Rain Totem	Crafting	0	20	-300	681
+O	682	Mutant Carp	Fish	-4	1000	10	682
+O	684	Bug Meat	Basic	-28	8	-300	684
+O	685	Bait	Basic	-21	1	-300	685
+O	686	Spinner	Basic	-22	250	-300	686
+O	687	Dressed Spinner	Basic	-22	500	-300	687
+O	688	Warp Totem: Farm	Crafting	0	20	-300	688
+O	689	Warp Totem: Mountains	Crafting	0	20	-300	689
+O	690	Warp Totem: Beach	Crafting	0	20	-300	690
+O	691	Barbed Hook	Basic	-22	500	-300	691
+O	692	Lead Bobber	Basic	-22	150	-300	692
+O	693	Treasure Hunter	Basic	-22	250	-300	693
+O	694	Trap Bobber	Basic	-22	200	-300	694
+O	695	Cork Bobber	Basic	-22	250	-300	695
+O	698	Sturgeon	Fish	-4	200	10	698
+O	699	Tiger Trout	Fish	-4	150	10	699
+O	700	Bullhead	Fish	-4	75	10	700
+O	701	Tilapia	Fish	-4	75	10	701
+O	702	Chub	Fish	-4	50	10	702
+O	703	Magnet	Basic	-21	15	-300	703
+O	704	Dorado	Fish	-4	100	10	704
+O	705	Albacore	Fish	-4	75	10	705
+O	706	Shad	Fish	-4	60	10	706
+O	707	Lingcod	Fish	-4	120	10	707
+O	708	Halibut	Fish	-4	80	10	708
+O	709	Hardwood	Basic	-16	15	-300	709
+O	710	Crab Pot	Crafting	0	50	-300	710
+O	715	Lobster	Fish	-4	120	-300	715
+O	716	Crayfish	Fish	-4	75	-300	716
+O	717	Crab	Fish	-4	100	-300	717
+O	718	Cockle	Fish	-4	50	-300	718
+O	719	Mussel	Fish	-4	30	-300	719
+O	720	Shrimp	Fish	-4	60	-300	720
+O	721	Snail	Fish	-4	65	-300	721
+O	722	Periwinkle	Fish	-4	20	-300	722
+O	723	Oyster	Fish	-4	40	-300	723
+O	724	Maple Syrup	Basic	-27	200	20	724
+O	725	Oak Resin	Basic	-27	150	-300	725
+O	726	Pine Tar	Basic	-27	100	-300	726
+O	727	Chowder	Cooking	-7	135	90	727
+O	728	Fish Stew	Cooking	-7	175	90	728
+O	729	Escargot	Cooking	-7	125	90	729
+O	730	Lobster Bisque	Cooking	-7	205	90	730
+O	731	Maple Bar	Cooking	-7	300	90	731
+O	732	Crab Cakes	Cooking	-7	275	90	732
+O	733	Shrimp Cocktail	Cooking	-7	160	90	733
+O	734	Woodskip	Fish	-4	75	10	734
+O	745	Strawberry Seeds	Seeds	-74	0	-300	745
+O	746	Jack-O-Lantern	Crafting	-8	0	-300	746
+O	747	Rotten Plant (747)	Basic	-20	0	-300	747
+O	748	Rotten Plant (748)	Basic	-20	0	-300	748
+O	749	Omni Geode	Basic	0	0	-300	749
+O	766	Slime	Basic	-28	5	-300	766
+O	767	Bat Wing	Basic	-28	15	-300	767
+O	768	Solar Essence	Basic	-28	40	-300	768
+O	769	Void Essence	Basic	-28	50	-300	769
+O	770	Mixed Seeds	Seeds	-74	0	-300	770
+O	771	Fiber	Basic	-16	1	-300	771
+O	772	Oil of Garlic	Cooking	-7	1000	80	772
+O	773	Life Elixir	Cooking	-7	250	80	773
+O	774	Wild Bait	Basic	-21	15	-300	774
+O	775	Glacierfish	Fish	-4	1000	10	775
+O	787	Battery Pack	Basic	-16	500	-300	787
+O	795	Void Salmon	Fish	-4	150	25	795
+O	796	Slimejack	Fish	-4	100	15	796
+O	797	Pearl	Basic	0	2500	-300	797
+O	798	Midnight Squid	Fish	-4	100	15	798
+O	799	Spook Fish	Fish	-4	220	15	799
+O	800	Blobfish	Fish	-4	500	15	800
+O	802	Cactus Seeds	Seeds	-74	0	-300	802
+O	803	Iridium Milk	Basic	0	0	-2	803
+O	805	Tree Fertilizer	Basic	-19	10	-300	805
+O	807	Dinosaur Mayonnaise	Basic	-26	800	50	807
+O	809	Movie Ticket	Basic	0	500	-300	809
+R	810	Crabshell Ring	Ring	-96	2000	-300	810
+R	811	Napalm Ring	Ring	-96	2000	-300	811
+O	812	Roe	Basic	-23	30	20	812
+O	814	Squid Ink	Basic	-23	110	-300	814
+O	815	Tea Leaves	Basic	-75	50	-300	815
+O	829	Ginger	Basic	-81	60	10	829
+O	830	Taro Root	Basic	-75	100	15	830
+O	831	Taro Tuber	Seeds	-74	20	-300	831
+O	832	Pineapple	Basic	-79	300	55	832
+O	833	Pineapple Seeds	Seeds	-74	240	-300	833
+O	834	Mango	Basic	-79	130	40	834
+O	835	Mango Sapling	Basic	-74	850	-300	835
+O	836	Stingray	Fish	-4	180	15	836
+O	837	Lionfish	Fish	-4	100	15	837
+O	838	Blue Discus	Fish	-4	120	15	838
+R	839	Thorns Ring	Ring	-96	200	-300	839
+O	840	Rustic Plank Floor	Crafting	-24	1	-300	840
+O	841	Stone Walkway Floor	Crafting	-24	1	-300	841
+O	848	Cinder Shard	Basic	-15	50	-300	848
+O	851	Magma Cap	Basic	-81	400	70	851
+O	852	Dragon Tooth	Basic	0	500	-300	852
+O	856	Curiosity Lure	Basic	-22	500	-300	856
+O	857	Tiger Slime Egg	Basic	0	8000	-300	857
+R	859	Lucky Ring	Ring	-96	200	-300	859
+R	860	Hot Java Ring	Ring	-96	200	-300	860
+R	861	Protection Ring	Ring	-96	200	-300	861
+R	862	Soul Sapper Ring	Ring	-96	200	-300	862
+R	863	Phoenix Ring	Ring	-96	200	-300	863
+O	872	Fairy Dust	Basic	0	300	-300	872
+O	873	Piña Colada	Cooking	-7	300	30	873
+O	874	Bug Steak	Crafting	0	50	18	874
+O	877	Quality Bobber	Basic	-22	300	-300	877
+O	879	Monster Musk	Crafting	0	50	-300	879
+O	881	Bone Fragment	Basic	-15	12	-300	881
+O	885	Fiber Seeds	Seeds	-74	5	-300	885
+O	886	Warp Totem: Island	Crafting	0	20	-300	886
+R	887	Immunity Band	Ring	-96	500	-300	887
+R	888	Glowstone Ring	Ring	-96	200	-300	888
+O	889	Qi Fruit	Basic	-79	1	1	889
+O	890	Qi Bean	Seeds	-74	1	-300	890
+O	891	Mushroom Tree Seed	Crafting	-74	100	-300	891
+O	892	Warp Totem: Qi's Arena	Crafting	0	20	-300	892
+O	893	Fireworks (Red)	Crafting	-8	50	-300	893
+O	894	Fireworks (Purple)	Crafting	-8	50	-300	894
+O	895	Fireworks (Green)	Crafting	-8	50	-300	895
+O	896	Galaxy Soul	Crafting	0	5000	-300	896
+O	898	Son of Crimsonfish	Fish	-4	1500	15	898
+O	899	Ms. Angler	Fish	-4	900	10	899
+O	900	Legend II	Fish	-4	5000	200	900
+O	901	Radioactive Carp	Fish	-4	1000	10	901
+O	902	Glacierfish Jr.	Fish	-4	1000	10	902
+O	903	Ginger Ale	Cooking	-7	200	25	903
+O	904	Banana Pudding	Cooking	-7	260	50	904
+O	905	Mango Sticky Rice	Cooking	-7	250	45	905
+O	906	Poi	Cooking	-7	400	30	906
+O	907	Tropical Curry	Cooking	-7	500	60	907
+O	908	Magic Bait	Basic	-21	1	-300	908
+O	909	Radioactive Ore	Basic	-15	300	-300	909
+O	910	Radioactive Bar	Basic	-15	3000	-300	910
+O	911	Horse Flute	Crafting	0	3000	-300	911
+O	913	Enricher	Basic	0	200	-300	913
+O	915	Pressure Nozzle	Basic	0	200	-300	915
+O	917	Qi Seasoning	Basic	0	200	-300	917
+O	918	Hyper Speed-Gro	Basic	-19	70	-300	918
+O	919	Deluxe Fertilizer	Basic	-19	70	-300	919
+O	920	Deluxe Retaining Soil	Basic	-19	30	-300	920
+O	921	Squid Ink Ravioli	Cooking	-7	150	50	921
+O	925	Slime Crate	Crafting	0	3000	-300	925
+O	926	Cookout Kit	Crafting	0	80	-300	926
+O	927	Camping Stove	Crafting	0	1	-300	927
+O	928	Golden Egg	Basic	-5	500	10	928
+O	929	Hedge	Crafting	-8	10	-300	929
+O	FarAwayStone	Far Away Stone	Basic	0	500	-300	0
+O	CalicoEgg	Calico Egg	Basic	0	0	-300	7
+O	MixedFlowerSeeds	Mixed Flower Seeds	Seeds	-74	0	-300	8
+O	MysteryBox	Mystery Box	Basic	0	0	-300	37
+O	DeluxeBait	Deluxe Bait	Basic	-21	1	-300	14
+O	Moss	Moss	Basic	-16	5	-300	38
+O	MossySeed	Mossy Seed	Crafting	-74	100	-300	39
+O	SonarBobber	Sonar Bobber	Basic	-22	250	-300	56
+O	TentKit	Tent Kit	Crafting	0	200	-300	59
+O	MysticTreeSeed	Mystic Tree Seed	Crafting	-74	100	-300	61
+O	MysticSyrup	Mystic Syrup	Basic	-27	1000	200	62
+O	Raisins	Raisins	Basic	-26	600	50	63
+O	StardropTea	Stardrop Tea	Basic	0	77	-300	68
+O	PrizeTicket	Prize Ticket	Basic	0	1	-300	69
+O	TreasureTotem	Treasure Totem	Crafting	0	20	-300	71
+O	ChallengeBait	Challenge Bait	Basic	-21	1	-300	72
+O	CarrotSeeds	Carrot Seeds	Seeds	-74	15	-300	84
+O	Carrot	Carrot	Basic	-75	35	30	80
+O	SummerSquashSeeds	Summer Squash Seeds	Seeds	-74	20	-300	85
+O	SummerSquash	Summer Squash	Basic	-75	45	25	81
+O	BroccoliSeeds	Broccoli Seeds	Seeds	-74	40	-300	86
+O	Broccoli	Broccoli	Basic	-75	70	25	82
+O	PowdermelonSeeds	Powdermelon Seeds	Seeds	-74	20	-300	87
+O	Powdermelon	Powdermelon	Basic	-79	60	25	83
+O	PurpleBook	Book Of Stars	asdf	-103	2500	-300	89
+O	SkillBook_0	Stardew Valley Almanac	asdf	-103	500	-300	90
+O	SkillBook_2	Woodcutter's Weekly	asdf	-103	500	-300	91
+O	SkillBook_1	Bait And Bobber	asdf	-103	500	-300	92
+O	SkillBook_3	Mining Monthly	asdf	-103	500	-300	93
+O	SkillBook_4	Combat Quarterly	asdf	-103	500	-300	94
+O	Book_Trash	The Alleyway Buffet	asdf	-102	3000	-300	102
+O	Book_Crabbing	The Art O' Crabbing	asdf	-102	1000	-300	103
+O	Book_Bombs	Dwarvish Safety Manual	asdf	-102	1000	-300	104
+O	Book_Roe	Jewels Of The Sea	asdf	-102	800	-300	105
+O	Book_WildSeeds	Ways Of The Wild	asdf	-102	1000	-300	106
+O	Book_Woodcutting	Woody's Secret	asdf	-102	500	-300	107
+O	Book_Defense	Jack Be Nimble, Jack Be Thick	asdf	-102	500	-300	108
+O	Book_Friendship	Friendship 101	asdf	-102	3000	-300	109
+O	Book_Void	Monster Compendium	asdf	-102	2000	-300	110
+O	Book_Speed	Way Of The Wind pt. 1	asdf	-102	5000	-300	111
+O	Book_Marlon	Mapping Cave Systems	asdf	-102	4000	-300	112
+O	Book_PriceCatalogue	Price Catalogue	asdf	-102	1000	-300	114
+O	Book_QueenOfSauce	Queen Of Sauce Cookbook	asdf	-102	10000	-300	115
+O	Book_Diamonds	The Diamond Hunter	asdf	-102	1000	-300	116
+O	Book_Mystery	Book of Mysteries	asdf	-102	3000	-300	117
+O	Book_AnimalCatalogue	Animal Catalogue	asdf	-102	2000	-300	118
+O	Book_Speed2	Way Of The Wind pt. 2	asdf	-102	10000	-300	119
+O	GoldenAnimalCracker	Golden Animal Cracker	asdf	0	1000	-300	121
+O	GoldenMysteryBox	Golden Mystery Box	Basic	0	0	-300	122
+O	SeaJelly	Sea Jelly	Fish	0	200	35	134
+O	CaveJelly	Cave Jelly	Fish	0	180	30	133
+O	RiverJelly	River Jelly	Fish	0	125	30	132
+O	Goby	Goby	Fish	-4	150	-25	135
+O	Book_Artifact	Treasure Appraisal Guide	asdf	-102	500	-300	140
+O	Book_Horse	Horse: The Book	asdf	-102	1000	-300	141
+O	ButterflyPowder	Butterfly Powder	Basic	0	0	-300	142
+O	BlueGrassStarter	Blue Grass Starter	Crafting	0	50	-300	143
+O	MossSoup	Moss Soup	Cooking	-7	80	28	144
+O	Book_Grass	Ol' Slitherlegs	asdf	-102	1000	-300	145
+B	0	House Plant (0)	Crafting	-9	50	-300	0	true	true	false
+B	1	House Plant (1)	Crafting	-9	50	-300	1	true	true	false
+B	2	House Plant (2)	Crafting	-9	50	-300	2	true	true	false
+B	3	House Plant (3)	Crafting	-9	50	-300	3	true	true	false
+B	4	House Plant (4)	Crafting	-9	50	-300	4	true	true	false
+B	5	House Plant (5)	Crafting	-9	50	-300	5	true	true	false
+B	6	House Plant (6)	Crafting	-9	50	-300	6	true	true	false
+B	7	House Plant (7)	Crafting	-9	50	-300	7	true	true	false
+B	8	Scarecrow	Crafting	-9	50	-300	8	true	true	false
+B	9	Lightning Rod	Crafting	-9	50	-300	9	true	true	false
+B	10	Bee House	Crafting	-9	50	-300	10	true	true	false
+B	12	Keg	Crafting	-9	50	-300	12	true	true	false
+B	13	Furnace	Crafting	-9	50	-300	13	true	true	false
+B	15	Preserves Jar	Crafting	-9	50	-300	15	true	true	false
+B	16	Cheese Press	Crafting	-9	50	-300	16	true	true	false
+B	17	Loom	Crafting	-9	50	-300	17	true	true	false
+B	19	Oil Maker	Crafting	-9	50	-300	19	true	true	false
+B	20	Recycling Machine	Crafting	-9	50	-300	20	true	true	false
+B	21	Crystalarium	Crafting	-9	50	-300	21	true	true	false
+B	22	Table Piece L	Crafting	-9	50	-300	22	true	true	false
+B	23	Table Piece R	Crafting	-9	50	-300	23	true	true	false
+B	24	Mayonnaise Machine	Crafting	-9	50	-300	24	true	true	false
+B	25	Seed Maker	Crafting	-9	50	-300	25	true	true	false
+B	26	Wood Chair (26)	Crafting	-9	50	-300	26	true	true	false
+B	27	Wood Chair (27)	Crafting	-9	50	-300	27	true	true	false
+B	28	Skeleton Model	Crafting	-9	50	-300	28	true	true	false
+B	29	Obelisk	Crafting	-9	50	-300	29	false	true	false
+B	31	Chicken Statue (31)	Crafting	-9	50	-300	31	true	true	false
+B	32	Stone Cairn	Crafting	-9	50	-300	32	true	true	false
+B	33	Suit Of Armor	Crafting	-9	50	-300	33	true	true	false
+B	34	Sign Of The Vessel	Crafting	-9	50	-300	34	true	true	false
+B	35	Basic Log	Crafting	-9	125	-300	35	true	true	false
+B	36	Lawn Flamingo	Crafting	-9	50	-300	36	true	true	false
+B	37	Wood Sign	Crafting	-9	5	-300	37	true	true	false
+B	38	Stone Sign	Crafting	-9	5	-300	38	true	true	false
+B	39	Dark Sign	Crafting	-9	5	-300	39	true	true	false
+B	40	Big Green Cane	Crafting	-9	50	-300	40	true	true	false
+B	41	Green Canes	Crafting	-9	50	-300	41	true	true	false
+B	42	Mixed Cane	Crafting	-9	50	-300	42	true	true	false
+B	43	Red Canes	Crafting	-9	50	-300	43	true	true	false
+B	44	Big Red Cane	Crafting	-9	50	-300	44	true	true	false
+B	45	Ornamental Hay Bale	Crafting	-9	50	-300	45	true	true	false
+B	46	Log Section	Crafting	-9	175	-300	46	true	true	false
+B	47	Grave Stone	Crafting	-9	50	-300	47	true	true	false
+B	48	Seasonal Decor	Crafting	-9	50	-300	48	true	true	false
+B	52	Stone Frog	Crafting	-9	50	-300	52	true	true	false
+B	53	Stone Parrot	Crafting	-9	50	-300	53	true	true	false
+B	54	Stone Owl (54)	Crafting	-9	50	-300	54	true	true	false
+B	55	Stone Junimo	Crafting	-9	50	-300	55	true	true	false
+B	62	Garden Pot	Crafting	-9	1000	-300	62	true	false	false
+B	64	Bookcase	Crafting	-9	50	-300	64	true	false	false
+B	65	Fancy Table	Crafting	-9	50	-300	65	true	false	false
+B	66	Ancient Table	Crafting	-9	50	-300	66	true	false	false
+B	67	Ancient Stool	Crafting	-9	50	-300	67	true	false	false
+B	68	Grandfather Clock	Crafting	-9	50	-300	68	true	false	false
+B	69	Teddy Timer	Crafting	-9	50	-300	69	true	false	false
+B	70	Dead Tree	Crafting	-9	0	-300	70	true	false	false
+B	71	Staircase	Crafting	-9	0	-300	71	true	false	false
+B	72	Tall Torch	Crafting	-9	0	-300	72	true	false	false
+B	73	Ritual Mask	Crafting	-9	0	-300	73	true	false	false
+B	74	Bonfire	Crafting	-9	0	-300	74	true	false	false
+B	75	Bongo	Crafting	-9	0	-300	75	true	false	false
+B	76	Decorative Spears	Crafting	-9	0	-300	76	true	false	false
+B	78	Boulder	Crafting	-9	0	-300	78	true	false	false
+B	83	Wicked Statue (83)	Crafting	-9	0	-300	83	true	false	false
+B	84	Wicked Statue (84)	Crafting	-9	0	-300	84	true	false	false
+B	85	Sloth Skeleton L	Crafting	-9	0	-300	85	true	false	false
+B	86	Sloth Skeleton M	Crafting	-9	0	-300	86	true	false	false
+B	87	Sloth Skeleton R	Crafting	-9	0	-300	87	true	false	false
+B	88	Standing Geode	Crafting	-9	0	-300	88	true	false	false
+B	89	Obsidian Vase	Crafting	-9	0	-300	89	true	false	false
+B	90	Bone Mill	Crafting	-9	0	-300	90	true	true	false
+B	94	Singing Stone	Crafting	-9	0	-300	94	true	false	false
+B	95	Stone Owl (95)	Crafting	-9	0	-300	95	true	false	false
+B	96	Strange Capsule	Crafting	-9	0	-300	96	true	false	false
+B	98	Empty Capsule	Crafting	-9	0	-300	98	true	false	false
+B	99	Feed Hopper	Crafting	-9	0	-300	99	true	false	false
+B	101	Incubator	Crafting	-9	0	-300	101	true	false	false
+B	104	Heater	Crafting	-9	0	-300	104	true	false	false
+B	105	Tapper	Crafting	-9	0	-300	105	true	false	false
+B	106	Camera	Crafting	-9	0	-300	106	true	false	false
+B	107	Plush Bunny	Crafting	-9	0	-300	107	false	true	false
+B	108	Tub o' Flowers	Crafting	-9	0	-300	108	true	true	false
+B	110	Rarecrow (110)	Crafting	-9	0	-300	110	true	true	false
+B	111	Decorative Pitcher	Crafting	-9	0	-300	111	true	true	false
+B	112	Dried Sunflowers	Crafting	-9	0	-300	112	true	true	false
+B	113	Rarecrow (113)	Crafting	-9	0	-300	113	true	true	false
+B	114	Charcoal Kiln	Crafting	-9	0	-300	114	true	true	false
+B	116	Stardew Hero Trophy	Crafting	-9	0	-300	116	true	true	false
+B	117	Soda Machine	Crafting	-9	0	-300	117	true	true	false
+B	126	Rarecrow (126)	Crafting	-9	0	-300	126	true	true	false
+B	127	Statue Of Endless Fortune	Crafting	-9	0	-300	127	true	true	false
+B	128	Mushroom Box	Crafting	-9	0	-300	128	true	true	false
+B	130	Chest	Crafting	-9	0	-300	130	true	true	false
+B	136	Rarecrow (136)	Crafting	-9	0	-300	136	true	true	false
+B	137	Rarecrow (137)	Crafting	-9	0	-300	137	true	true	false
+B	138	Rarecrow (138)	Crafting	-9	0	-300	138	true	true	false
+B	139	Rarecrow (139)	Crafting	-9	0	-300	139	true	true	false
+B	140	Rarecrow (140)	Crafting	-9	0	-300	140	true	true	false
+B	141	Prairie King Arcade System	Crafting	-9	0	-300	141	true	true	false
+B	143	Wooden Brazier	Crafting	-9	25	-300	143	true	true	false
+B	144	Stone Brazier	Crafting	-9	40	-300	144	true	true	false
+B	145	Gold Brazier	Crafting	-9	100	-300	145	true	true	false
+B	146	Campfire (146)	Crafting	-9	0	-300	146	true	true	false
+B	147	Stump Brazier	Crafting	-9	80	-300	147	true	true	false
+B	148	Carved Brazier	Crafting	-9	200	-300	148	true	true	false
+B	149	Skull Brazier	Crafting	-9	300	-300	149	true	true	false
+B	150	Barrel Brazier	Crafting	-9	80	-300	150	true	true	false
+B	151	Marble Brazier	Crafting	-9	500	-300	151	true	true	false
+B	152	Wood Lamp-post	Crafting	-9	50	-300	152	true	true	true
+B	153	Iron Lamp-post	Crafting	-9	100	-300	153	true	true	true
+B	154	Worm Bin	Crafting	-9	0	-300	154	true	true	false
+B	155	??HMTGF??	Crafting	-9	0	-300	155	true	true	false
+B	156	Slime Incubator	Crafting	-9	0	-300	156	true	false	false
+B	158	Slime Egg-Press	Crafting	-9	0	-300	158	true	false	false
+B	159	Junimo Kart Arcade System	Crafting	-9	0	-300	159	true	true	false
+B	160	Statue Of Perfection	Crafting	-9	0	-300	160	true	true	false
+B	161	??Pinky Lemon??	Crafting	-9	0	-300	161	true	true	false
+B	162	??Foroguemon??	Crafting	-9	0	-300	162	true	true	false
+B	163	Cask	Crafting	-9	0	-300	163	true	true	false
+B	164	Solid Gold Lewis	Crafting	-9	0	-300	164	true	true	false
+B	165	Auto-Grabber	Crafting	-9	0	-300	165	true	true	false
+B	167	Deluxe Scarecrow	Crafting	-9	50	-300	167	true	true	false
+B	182	Geode Crusher	Crafting	-9	0	-300	182	true	true	false
+B	184	Seasonal Plant (184)	Crafting	-9	50	-300	184	true	true	false
+B	188	Seasonal Plant (188)	Crafting	-9	50	-300	188	true	true	false
+B	192	Seasonal Plant (192)	Crafting	-9	50	-300	192	true	true	false
+B	196	Seasonal Plant (196)	Crafting	-9	50	-300	196	true	true	false
+B	200	Seasonal Plant (200)	Crafting	-9	200	-300	200	true	true	false
+B	204	Seasonal Plant (204)	Crafting	-9	50	-300	204	true	true	false
+B	208	Workbench	Crafting	-9	1000	-300	208	true	true	false
+B	209	Mini-Jukebox	Crafting	-9	1500	-300	209	true	true	false
+B	211	Wood Chipper	Crafting	-9	500	-300	211	true	true	false
+B	214	Telephone	Crafting	-9	1000	-300	214	true	true	false
+B	216	Mini-Fridge	Crafting	-9	1500	-300	216	true	true	false
+B	219	Cursed P.K. Arcade System	Crafting	-9	0	-300	219	true	true	false
+B	231	Solar Panel	Crafting	-9	0	-300	231	true	true	false
+B	232	Stone Chest	Crafting	-9	0	-300	232	true	true	false
+B	238	Mini-Obelisk	Crafting	-9	0	-300	238	true	true	false
+B	239	Farm Computer	Crafting	-9	0	-300	239	true	true	false
+B	246	Coffee Maker	Crafting	-9	0	-300	246	true	true	false
+B	247	Sewing Machine	Crafting	-9	0	-300	247	true	true	false
+B	248	Mini-Shipping Bin	Crafting	-9	0	-300	248	true	true	false
+B	254	Ostrich Incubator	Crafting	-9	0	-300	254	true	true	false
+B	256	Junimo Chest	Crafting	-9	0	-300	256	true	true	false
+B	264	Heavy Tapper	Crafting	-9	0	-300	264	true	false	false
+B	265	Deconstructor	Crafting	-9	0	-300	265	true	true	false
+B	272	Auto-Petter	Crafting	-9	0	-300	272	true	true	false
+B	275	Hopper	Crafting	-9	0	-300	275	true	true	false
+B	278	Campfire (278)	Crafting	-9	0	-300	278	true	true	false
+B	280	Statue Of True Perfection	Crafting	-9	0	-300	280	true	true	false
+B	TextSign	Text Sign	Crafting	-9	50	-300	281	true	true	false
+B	MushroomLog	Mushroom Log	Crafting	-9	50	-300	283	true	true	false
+B	BaitMaker	Bait Maker	Crafting	-9	50	-300	285	true	true	false
+B	Dehydrator	Dehydrator	Crafting	-9	50	-300	286	true	true	false
+B	HeavyFurnace	Heavy Furnace	Crafting	-9	50	-300	288	true	true	false
+B	StatueOfBlessings	Statue Of Blessings	Crafting	-9	50	-300	290	true	true	false
+B	StatueOfTheDwarfKing	Statue Of The Dwarf King	Crafting	-9	50	-300	292	true	true	false
+B	Anvil	Anvil	Crafting	-9	50	-300	293	true	true	false
+B	MiniForge	Mini-Forge	Crafting	-9	50	-300	294	true	true	false
+B	FishSmoker	Fish Smoker	Crafting	-9	1000	-300	296	true	true	false
+B	DeluxeWormBin	Deluxe Worm Bin	Crafting	-9	0	-300	298	true	true	false
+B	BigChest	Big Chest	Crafting	-9	0	-300	304	true	true	false
+B	BigStoneChest	Big Stone Chest	Crafting	-9	0	-300	328	true	true	false
+W	0	Rusty Sword	3	-98	2	5	0	0	0	0	1	0.02	3
+W	1	Silver Saber	0	-98	8	15	0	1	1	0	1	0.02	3
+W	2	Dark Sword	0	-98	30	45	-10	0	0	2	1.5	0.04	3
+W	3	Holy Blade	0	-98	20	27	8	0	2	0	1	0.02	3
+W	4	Galaxy Sword	0	-98	60	80	8	0	0	0	1	0.02	3
+W	5	Bone Sword	0	-98	20	30	8	5	0	0	0.8	0.02	3
+W	6	Iron Edge	3	-98	12	25	-4	0	1	0	1.2	0.02	3
+W	7	Templar's Blade	3	-98	22	29	0	10	1	0	1	0	3
+W	8	Obsidian Edge	0	-98	30	45	-2	0	0	0	1	0.02	3.2
+W	9	Lava Katana	0	-98	55	64	0	0	3	2	1.2	0.015	3.5
+W	10	Claymore	3	-98	20	32	-8	0	2	0	1.3	0.02	3
+W	11	Steel Smallsword	0	-98	4	8	4	0	0	0	1	0.02	3
+W	12	Wooden Blade	0	-98	3	7	0	0	0	0	1	0.02	3
+W	13	Insect Head	0	-98	20	30	4	9	0	0	1	0.04	3
+W	14	Neptune's Glaive	3	-98	18	35	-2	6	2	0	1.4	0.02	3
+W	15	Forest Sword	0	-98	8	18	4	5	1	0	1	0.02	3
+W	16	Carving Knife	1	-98	1	3	0	0	0	0	0.5	0.04	3
+W	17	Iron Dirk	1	-98	2	4	0	0	0	0	0.5	0.03	3
+W	18	Burglar's Shank	1	-98	7	12	0	5	0	0	0.5	0.04	3.5
+W	19	Shadow Dagger	1	-98	10	20	0	0	0	0	0.5	0.04	3
+W	20	Elf Blade	1	-98	3	5	0	5	0	0	0.5	0.04	3
+W	21	Crystal Dagger	1	-98	4	10	0	10	0	0	1	0.03	4
+W	22	Wind Spire	1	-98	1	5	0	0	0	0	1	0.02	3.2
+W	23	Galaxy Dagger	1	-98	30	40	3	0	0	0	1	0.02	3
+W	24	Wood Club	2	-98	9	16	-8	0	0	0	1.5	0.02	3
+W	25	Alex's Bat	2	-98	40	55	-12	0	0	2	1.5	0.02	3
+W	26	Lead Rod	2	-98	18	27	-16	0	0	1	1.5	0.02	3
+W	27	Wood Mallet	2	-98	15	24	-4	1	0	0	1.3	0.02	3
+W	28	The Slammer	2	-98	40	55	-12	0	0	2	1.5	0.02	3
+W	29	Galaxy Hammer	2	-98	70	90	-4	0	0	0	1	0.02	3
+W	30	Sam's Old Guitar	2	-98	40	55	-12	0	0	2	1.5	0.02	3
+W	31	Femur	2	-98	6	11	-4	0	0	0	1.5	0.02	3
+W	35	Elliott's Pencil	1	-98	24	30	0	8	0	2	0.5	0.06	3
+W	36	Maru's Wrench	2	-98	40	55	-12	0	0	2	1.5	0.02	3
+W	37	Harvey's Mallet	2	-98	40	55	-12	0	0	2	1.5	0.02	3
+W	38	Penny's Fryer	2	-98	40	55	-12	0	0	2	1.5	0.02	3
+W	39	Leah's Whittler	0	-98	30	45	-2	0	0	0	1	0.02	3.2
+W	40	Abby's Planchette	1	-98	24	30	0	8	0	2	0.5	0.06	3
+W	41	Seb's Lost Mace	2	-98	40	55	-12	0	0	2	1.5	0.02	3
+W	42	Haley's Iron	0	-98	30	45	-2	0	0	0	1	0.02	3.2
+W	43	Pirate's Sword	3	-98	8	14	4	0	0	0	1	0.02	3
+W	44	Cutlass	0	-98	9	17	4	0	0	0	1	0.02	3
+W	45	Wicked Kris	1	-98	24	30	0	8	0	2	0.5	0.06	3
+W	46	Kudgel	2	-98	27	40	-10	0	0	0	1.6	0.02	4
+W	47	Scythe	0	-99	1	3	0	0	0	0	1	0.02	3
+W	48	Yeti Tooth	0	-98	26	42	0	0	4	0	1	0.02	3.2
+W	49	Rapier	0	-98	15	25	4	0	0	2	1	0.02	3
+W	50	Steel Falchion	0	-98	28	46	8	5	0	0	1	0.02	3.4
+W	51	Broken Trident	1	-98	15	26	0	8	0	2	0.5	0.02	3
+W	52	Tempered Broadsword	0	-98	29	44	-6	0	3	1	1.2	0.02	3
+W	53	Golden Scythe	0	-99	13	13	0	0	0	2	1	0.02	4
+W	54	Dwarf Sword	0	-98	65	75	4	0	4	0	1	0.02	3
+W	55	Dwarf Hammer	2	-98	75	85	-8	0	2	0	1	0.02	3
+W	56	Dwarf Dagger	1	-98	32	38	3	0	6	0	1	0.03	3
+W	57	Dragontooth Cutlass	0	-98	75	90	0	0	0	0	1	0.02	4
+W	58	Dragontooth Club	2	-98	80	100	-8	0	0	0	1.3	0.02	4
+W	59	Dragontooth Shiv	1	-98	40	50	0	0	0	0	1	0.05	5
+W	60	Ossified Blade	0	-98	26	42	-4	0	1	0	1.1	0.02	3
+W	61	Iridium Needle	1	-98	20	35	0	0	0	0	0.5	0.1	7
+W	62	Infinity Blade	0	-98	80	100	8	0	2	0	1	0.02	3
+W	63	Infinity Gavel	2	-98	100	120	-4	0	1	0	1	0.02	3
+W	64	Infinity Dagger	1	-98	50	70	3	0	3	0	1	0.06	3
+W	65	Meowmere	0	-98	20	20	8	5	0	0	0.8	0.02	3
+W	66	Iridium Scythe	0	-99	20	20	0	0	0	3	1	0.02	4

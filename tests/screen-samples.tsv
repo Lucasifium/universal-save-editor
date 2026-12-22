@@ -368,6 +368,7 @@ Slime Rancher 2	sample	public early access save from a save-parser repository; t
 SnowRunner	sample	public CompleteSave.cfg files from three open-source repositories
 Sonic Adventure 2	sample	public save files from a save-sharing site
 Sonic Mania	sample	public fixture from the sonic-mania-save-editor repository
+Sons of the Forest: companions	sample	public save folders from two GitHub repositories
 Sons of the Forest: game clock	sample	public fixture from the ZTest repository
 Sons of the Forest: inventory	sample	public fixture from the ZTest repository
 Sons of the Forest: player	sample	public fixture from the ZTest repository
@@ -383,7 +384,7 @@ Stellar Blade	sample	public fixture from the StellarBlade-save-converter reposit
 Stoneshard	none	no public save found
 Stranded Deep	sample	public save from a save-sharing site
 Streets of Rogue	sample	public fixture from the Rogue_Save_Editor_UnlockTool repository
-Subnautica	sample	public 100% save from a save-sharing site (only gameinfo.json is edited)
+Subnautica	sample	public 100% save from a save-sharing site (gameinfo.json, scene-objects.bin)
 Subnautica 2	none	no public save found
 SugarCube	sample	public test fixtures of the SavePrism project
 SULFUR	sample	public save from a save-sharing site

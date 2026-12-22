@@ -747,6 +747,174 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/palworld.rs
+
+Storage {0}
+= 보관함 {0}
+
+item name
+= 아이템 이름
+
+The save doesn't say whose storage is whose: filter by an item you hold to find yours. Eggs, key items and gear aren't listed.
+= 세이브에는 보관함의 주인이 적혀 있지 않습니다. 가지고 있는 아이템으로 필터링하면 내 보관함을 찾을 수 있습니다. 알, 중요 아이템, 장비는 표시되지 않습니다.
+
+Raises the ores, ingots, wood, seeds, Pal drops and crafted parts already in this world's inventories and storage to 9,999 each, the most the game keeps in one stack. Every player and base is included. Gold, eggs, key items, food and gear are left alone.
+= 이 월드의 인벤토리와 보관함에 이미 있는 광석, 주괴, 목재, 씨앗, 팰 전리품, 가공 부품을 게임이 한 묶음에 담는 최대치인 9,999개로 올립니다. 모든 플레이어와 거점이 포함됩니다. 금화, 알, 중요 아이템, 음식, 장비는 그대로 둡니다.
+
+Raises the ores, ingots and parts already in your inventory and storage containers to their stack size (100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.
+= 인벤토리와 보관함에 이미 있는 광석, 주괴, 부품을 묶음 크기까지 올립니다(광석과 주괴는 100, 대부분의 부품은 200 또는 500). 액체, 방사성 아이템, 우주 엘리베이터 부품, 생물 잔해, 탄약, 장비, 파워 슬러그, 유물, 차원 저장소는 그대로 둡니다.
+
+# src/fmt/satisfactory.rs
+
+Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.
+= 월드 어딘가에 이미 있는 재료를 인벤토리나 보관함의 빈 칸에 추가할 수 있습니다.
+
+Pick an item from the list.
+= 목록에서 아이템을 선택하세요.
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, materials added to empty slots, Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2
+= 게임 화면: 인벤토리와 모든 보관함의 아이템(묶음 한도까지 수량, 빈 칸에 재료 추가, 제작 재료 최대), 차원 창고, 해금한 마일스톤, MAM 연구, 대체 제작법, AWESOME 상점 구매, 주운 파워 슬러그. 업데이트 6부터 1.2까지의 세이브
+
+# src/game_ui/sotf.rs
+
+Bring back {0}
+= {0} 되살리기
+
+Heal {0}
+= {0} 회복시키기
+
+Befriend {0}
+= {0}와(과) 친해지기
+
+Adds one of this item. Set the count in the list afterwards.
+= 이 아이템을 1개 추가합니다. 개수는 이후 목록에서 설정하세요.
+
+Affection to 100, with no fear or anger left.
+= 호감도를 100으로 올리고 두려움과 분노를 없앱니다.
+
+Alive again with full health, energy and water.
+= 체력, 에너지, 수분이 가득 찬 상태로 되살아납니다.
+
+Already full.
+= 이미 가득 찼습니다.
+
+Also untick the death in GameStateSaveData.json, in the same folder. The game reads both files.
+= 같은 폴더의 GameStateSaveData.json에서도 사망 표시를 해제하세요. 게임은 두 파일을 모두 읽습니다.
+
+Anger
+= 분노
+
+Each goes from 0 to 100. The save leaves out the ones that are 0.
+= 각 값은 0부터 100까지입니다. 0인 값은 세이브에 기록되지 않습니다.
+
+Fear
+= 두려움
+
+Health, energy and hydration to 100.
+= 체력, 에너지, 수분을 100으로 올립니다.
+
+Kelvin
+= 켈빈
+
+Virginia
+= 버지니아
+
+Kelvin and Virginia aren't in this save yet.
+= 이 세이브에는 아직 켈빈과 버지니아가 없습니다.
+
+Kelvin is dead
+= 켈빈 사망
+
+Virginia is dead
+= 버지니아 사망
+
+SaveData.json. How Kelvin and Virginia are doing.
+= SaveData.json. 켈빈과 버지니아의 상태입니다.
+
+PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (open one file at a time)
+= PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (한 번에 하나씩 여세요)
+
+The survivor's needs and inventory are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= 생존자의 상태와 소지품을 표시하며, 세이브의 나머지는 그대로 유지됩니다. 최대 수량 -1은 게임에 제한이 없다는 뜻입니다.
+
+Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name, and more to add), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. SaveData.json has Kelvin and Virginia: their health, energy and affection, and a button that brings them back if they died
+= PlayerStateSaveData.json(체력, 기력, 수분, 휴식, 근력)과 PlayerInventorySaveData.json(소지 아이템 이름 표시 및 추가) 화면. 통나무, 막대기, 돌, 뼈, 천, 전선, 밧줄, 잎 등 재료를 게임의 소지 한도까지 채우는 버튼이 있습니다. SaveData.json에는 켈빈과 버지니아의 체력, 에너지, 호감도와 죽었을 때 되살리는 버튼이 있습니다
+
+# src/game_ui/simple/specs/part_02.rs (The Forest)
+
+Fullness (%)
+= 포만감 (%)
+
+Thirst (%)
+= 갈증 (%)
+
+Flashlight battery
+= 손전등 배터리
+
+The __RESUME__ file of a single-player or multiplayer slot. Set an amount under Add items to carry something new; story items aren't listed.
+= 싱글플레이 또는 멀티플레이 슬롯의 __RESUME__ 파일입니다. 아이템 추가에서 수량을 정하면 새 물건을 가지게 됩니다. 스토리 아이템은 목록에 없습니다.
+
+Game screen: health, stamina, energy, fullness, thirst, sanity and strength, every item the player carries with the game's own limit, more than 80 tools, weapons, foods and materials to add, and a Max crafting materials button
+= 게임 화면: 체력, 지구력, 에너지, 포만감, 갈증, 정신력, 힘, 게임 자체 한도가 표시된 모든 소지품, 추가할 수 있는 80개가 넘는 도구, 무기, 음식, 재료, 제작 재료 최대 버튼
+
+# src/game_ui/survival.rs (Subnautica)
+
+Add one
+= 하나 추가
+
+Batteries
+= 배터리
+
+Charge all batteries
+= 모든 배터리 충전
+
+Every battery is full.
+= 모든 배터리가 가득 찼습니다.
+
+Every blueprint is learned.
+= 모든 설계도를 배웠습니다.
+
+Fill the free cells
+= 빈 칸 채우기
+
+Fills the battery in every tool you carry.
+= 가지고 있는 모든 도구의 배터리를 가득 채웁니다.
+
+Filter blueprints…
+= 설계도 필터…
+
+Learn all blueprints
+= 모든 설계도 배우기
+
+Learns every blueprint in the list.
+= 목록의 모든 설계도를 배웁니다.
+
+Items can't be added here: the size of something you carry isn't known.
+= 여기에는 아이템을 추가할 수 없습니다. 가지고 있는 물건 중 크기를 알 수 없는 것이 있습니다.
+
+Materials and supplies can be changed into each other. Tools, equipment and anything tied to the story stay as they are.
+= 재료와 보급품은 서로 바꿀 수 있습니다. 도구, 장비, 스토리와 관련된 것은 그대로 둡니다.
+
+The Neptune rocket and other story blueprints aren't listed.
+= 넵튠 로켓과 다른 스토리 설계도는 목록에 없습니다.
+
+{0} of {1} cells free
+= 빈 칸 {0} / {1}
+
+{0} of {1} learned
+= 배움 {0} / {1}
+
+{0} items carried
+= 소지품 {0}개
+
+Health, food, the inventory and blueprints are in scene-objects.bin next to this file.
+= 체력, 음식, 소지품, 설계도는 이 파일 옆의 scene-objects.bin에 있습니다.
+
+Game screen: health, food, water and oxygen, battery charge, the inventory with 41 materials and supplies to add by name, over 100 blueprints and the game mode
+= 게임 화면: 체력, 음식, 물, 산소, 배터리 충전량, 이름으로 추가할 수 있는 재료와 보급품 41종이 있는 소지품, 100개가 넘는 설계도, 게임 모드
+
+Game screen: health, food, water and oxygen, battery charge and the game mode
+= 게임 화면: 체력, 음식, 물, 산소, 배터리 충전량, 게임 모드
 # src/game_ui/darkest.rs
 
 A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
@@ -2467,6 +2635,22 @@ Pick a Persona in the empty place to add it, or None to let the last one go. The
 
 Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
 = 저장하지 않았습니다. 선택 해제한 변경은 다른 변경이 남아 있으면 되돌릴 수 없습니다. 둘 다 선택 해제하거나 실행 취소를 사용하세요.
+
+# src/game_ui/terraria.rs
+
+Angler quests completed
+= 완료한 낚시꾼 퀘스트
+
+Golf score
+= 골프 점수
+
+# src/games.rs
+
+Game screen: gold, Qi Gems, health, energy, skills, professions, friendships and farm details. Put items in the backpack by name (version 1.6), fill crafting materials to 999, and change recipes, collections, Community Center bundles and mail flags. The load menu's summary file (SaveGameInfo) follows your edits.
+= 게임 화면: 골드, 치 보석, 체력, 에너지, 스킬, 직업, 우정, 농장 정보. 배낭에 아이템을 이름으로 넣고(버전 1.6), 제작 재료를 999개까지 채우고, 제작법, 수집품, 마을 회관 꾸러미, 우편 플래그를 바꿀 수 있습니다. 불러오기 메뉴의 요약 파일(SaveGameInfo)도 편집에 맞춰 바뀝니다.
+
+Game screen for characters saved with profile versions 33 to 47: health, stamina, skills, looks and the Forsaken power. Add, swap or remove items by name and set their stack, quality and durability up to what the game allows (gold is Coins). Buttons repair or upgrade all your gear, fill the crafting materials you carry, and unlock every recipe, material, trophy and biome. A character whose layout isn't recognised opens read-only.
+= 프로필 버전 33~47 캐릭터용 화면: 체력, 스태미나, 스킬, 외형, 버림받은 자의 힘. 아이템을 이름으로 추가, 교체, 제거하고 수량, 품질, 내구도를 게임이 허용하는 한도까지 설정할 수 있습니다(골드는 동전입니다). 버튼으로 모든 장비를 수리하거나 강화하고, 가지고 있는 제작 재료를 채우고, 모든 제작법, 재료, 트로피, 생물 군계를 해제할 수 있습니다. 구조를 알 수 없는 캐릭터는 읽기 전용으로 열립니다.
 
 # src/game_ui/ffpr.rs, src/formats.rs
 
@@ -9044,9 +9228,6 @@ Inventory (character 6)
 Inventory and storage
 = 인벤토리와 보관함
 
-Inventory, health and blueprints are in global-objects.bin next to this file, which isn't editable yet.
-= 인벤토리, 체력, 설계도는 이 파일 옆의 global-objects.bin에 있으며, 아직 편집할 수 없습니다.
-
 Invincible
 = 무적
 
@@ -9103,9 +9284,6 @@ Item names come from the game's data; an item the editor doesn't know yet shows 
 
 Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
 = 게임의 아이템 이름이 세이브에 없으므로 아이템은 ID로 표시됩니다. 나머지는 모두 값 탭에 있습니다.
-
-Items are shown by their prefab name. Each item has its own top stack size and quality in the game; going past them may be undone when it loads.
-= 아이템은 프리팹 이름으로 표시됩니다. 게임에서 각 아이템에는 고유한 최대 스택 크기와 품질이 있으며, 이를 넘기면 불러올 때 되돌려질 수 있습니다.
 
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = 아이템은 템플릿 이름으로 표시됩니다. 돈, 레벨, XP를 변경하면 세이브만 갱신되며, 세이브 목록의 요약은 게임이 다음에 저장할 때 갱신됩니다.
@@ -12672,9 +12850,6 @@ The Steam version's save (a text key, then base64 of raw-deflated JSON; both han
 The Vigilante
 = The Vigilante
 
-The __RESUME__ file of a single-player or multiplayer slot. The inventory holds what the player carries; the game's own limit for each item is stored with it (Max amount, -1 for no limit).
-= 싱글 플레이어 또는 멀티플레이어 슬롯의 __RESUME__ 파일입니다. 인벤토리에는 플레이어가 소지한 것이 들어 있으며, 각 아이템에 대한 게임 자체의 한도가 함께 저장됩니다 (Max amount, -1은 무제한).
-
 The character's name, level and location are shown as the game recorded them; the values below can be edited.
 = 캐릭터의 이름, 레벨, 위치는 게임이 기록한 그대로 표시됩니다. 아래의 값은 편집할 수 있습니다.
 
@@ -12734,9 +12909,6 @@ The game's own story counters: quest stages, who has joined or died, what was sa
 
 The gameslot file in the game's save folder. Enchantment levels run 0 to 3. Gold is Will's gold; the banker's invested money is separate.
 = 게임 세이브 폴더의 gameslot 파일입니다. 인챈트 레벨은 0에서 3까지입니다. 골드는 Will의 골드이며, 은행가가 투자한 돈은 별도입니다.
-
-The inventory is empty.
-= 인벤토리가 비어 있습니다.
 
 The item list has no unused entries left.
 = 아이템 목록에 사용하지 않은 항목이 남아 있지 않습니다.
@@ -28610,9 +28782,6 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set).
 = JC Denton용 게임 화면: 크레딧, 스킬 포인트, 생체전기 에너지, 신체 부위별 체력, 탄약, 의료 키트 및 기타 아이템 수, 스킬과 증강 레벨(게임이 생략한 값은 설정할 수 없음).
 
-Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. The Unlocks panel adds every recipe, material, trophy and biome the game has to the character's lists.
-= 프로필 버전 33~47(현재 게임 버전 포함)로 저장된 캐릭터용 게임 화면: 체력, 스태미나, 스킬, 아이템 스택(골드는 Coins), 품질과 내구도. SHA-512를 다시 기록하며, 제작 재료 최대로 버튼은 보유한 나무, 돌, 광석, 금속, 가죽 및 기타 일반 재료를 스택 크기까지 채우고 보스 드랍, 소환 아이템, 열쇠 조각은 건드리지 않습니다. 구조를 알 수 없는 캐릭터는 읽기 전용으로 열립니다. 「해금」 패널은 게임의 모든 레시피, 재료, 트로피, 바이옴을 캐릭터 목록에 추가합니다.
-
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save
 = Chao 가든 파일용 게임 화면: 각 Chao의 레벨과 모든 능력치(수영, 비행, 달리기, 파워, 스태미나, 운, 지능)의 포인트. 가든의 체크섬은 다시 기록됩니다. 메인 세이브(링, 엠블럼)는 아직 편집하지 않습니다. 공개 세이브로 확인했습니다
 
@@ -28926,9 +29095,6 @@ Game screen: every faction's treasury, yours first, with a button to fill it. Th
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = 게임 화면: 플래시 메모리의 모든 파일과 그 코인, 각 파티원의 레벨, 경험치, HP/PP, 기본 능력치, 아이템, 속성별 Djinn(캐릭터에게 주기, 설정하거나 대기 상태로 두기, 또는 빼앗기). Golden Sun에서는 비밀번호가 The Lost Age로 이어 주는 스토리 선택. 체크섬은 올바르게 유지됩니다.
 
-Game screen: every item the player carries with its amount and the game's stored limit, with a Max crafting materials button that raises the plain materials to those limits. Only the amounts change; the rest of the save stays byte for byte. Checked on public saves
-= 게임 화면: 플레이어가 소지한 모든 아이템의 수량과 게임에 저장된 한도, 그리고 일반 재료를 그 한도까지 올리는 제작 재료 최대로 버튼. 수량만 바뀌며 나머지 세이브는 바이트 단위로 그대로입니다. 공개 세이브로 확인했습니다
-
 Game screen: every party member's level, experience, attributes, skills and free points, and each inventory (rubles are the Money item). The save's gzip packing is opened and closed for you. Checked on a public save
 = 게임 화면: 모든 파티원의 레벨, 경험치, 속성, 스킬, 남은 포인트와 각 인벤토리(루블은 Money 아이템). 세이브의 gzip 압축은 자동으로 열고 닫습니다. 공개 세이브로 확인했습니다
 
@@ -29057,9 +29223,6 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves
 = 게임 화면: 골드, Bei, 셰프 불꽃, 연구 및 신뢰 포인트, 모든 스시 재료의 재고. 세이브의 XOR 암호화는 제거했다가 저장할 때 다시 적용합니다. 공개 세이브로 확인했습니다
-
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves) The Load menu's summary file (SaveGameInfo) is kept in step with the save. Fish, mineral and artifact collections can be edited too.
-= 게임 화면: 골드, Qi Gems, Golden Walnuts, 체력, 에너지, 스킬, 농장 정보. 제작 재료 최대로 버튼은 배낭의 나무, 돌, 섬유, 점토, 광석, 주괴, 몬스터 전리품을 999까지 채우며 퀘스트 아이템, 광물, 유물은 건드리지 않습니다 불러오기 메뉴의 요약 파일(SaveGameInfo)이 세이브와 함께 갱신됩니다. 물고기, 광물, 유물 컬렉션도 편집할 수 있습니다.
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic).
 = 게임 화면: 플레이어(모듈 .sav, player.bic도 함께 맞춤) 또는 보관소 캐릭터(.bic)의 골드, 경험치, 능력치, 체력, 성향, 스킬, 아이템 스택 크기.
@@ -29581,9 +29744,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again. Checked on public saves
 = 게임 화면: 제니, 해금 가능한 모든 캐릭터와 폼, 모든 Z 아이템과 드래곤볼의 개수(Budokai Tenkaichi 2 및 Sparking! NEO). 획득 플래그와 세이브의 체크섬이 다시 기록됩니다. 공개 세이브로 확인했으며
 
-Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
-= PlayerStateSaveData.json(체력, 스태미나, 수분, 휴식, 힘)과 PlayerInventorySaveData.json(소지한 아이템, 이름 기준)용 게임 화면. 제작 재료 최대로 버튼은 통나무, 막대기, 돌, 뼈, 천, 철사, 밧줄, 나뭇잎 등 재료를 게임 자체의 소지 한도까지 채웁니다. 세이브의 문자열 안에 들어 있는 JSON은 열었다가 문자열로 다시 기록합니다. 공개 샘플 세이브로 확인했으며
-
 Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console). Checked on a public sample save
 = 세이브 자체 파일용 게임 화면: Money.json(은행 잔액, 순자산, 누적 수입), Rank.json(랭크, 티어, XP), Time.json(일수, 시간대), Game.json(조직 이름, 시드, 콘솔). 공개 샘플 세이브로 확인했으며
 
@@ -29697,9 +29857,6 @@ PlayerSave<N>.sav (not the QuickSave and GameConfig files)
 
 PlayerSave_N.sav (with dated backups)
 = PlayerSave_N.sav (날짜가 붙은 백업 포함)
-
-PlayerStateSaveData.json, PlayerInventorySaveData.json (open one file at a time)
-= PlayerStateSaveData.json, PlayerInventorySaveData.json (한 번에 파일 하나씩 여세요)
 
 RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (the PC port's own names)
 = RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (PC 버전 고유의 이름)
@@ -29860,8 +30017,8 @@ game0.sav (game1.sav … one per slot)
 game_data.sav (one per slot folder, with caption.sav and the screenshot)
 = game_data.sav (슬롯 폴더당 하나, caption.sav와 스크린샷 포함)
 
-gameinfo.json (game mode)
-= gameinfo.json (게임 모드)
+scene-objects.bin (the player), gameinfo.json (game mode)
+= scene-objects.bin (플레이어), gameinfo.json (게임 모드)
 
 gameplay slot files
 = 게임플레이 슬롯 파일
@@ -30787,9 +30944,6 @@ GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = 게임 화면: GMP(와 FOB 지갑), 영웅 포인트와 악마 포인트, 모든 Mother Base 직원(등급, 스킬, 부문, 사기, 숙련도, 능력치 보너스; 모두를 S++로 승급하고 사기를 최대로 올리는 버튼), 제작 재료 최대로 버튼이 있는 자원 비축량, 모든 Mother Base 부문을 여는 버튼, Mother Base와 통산 통계 카운터를 편집합니다. 세이브의 나머지 모든 변수는 게임 자체의 변수 이름으로 트리에 있습니다. 세이브의 암호화와 체크섬은 기록할 때 다시 처리됩니다. Ground Zeroes 세이브(Steam\userdata\<계정>\311340\remote의 mgsv_gz_save_data_gl_en0/1)는 헥스 보기용으로 복호화되며 체크섬은 기록할 때 다시 처리됩니다. 실제 세이브로 시험했습니다
 
-Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
-= 길, 아이템, 액세서리, 드레스피어, 드레스 그리드, 유나·류크·페인의 레벨, 경험치, HP/MP, 기본 능력치. 저장할 때 세이브의 체크섬을 갱신합니다.
-
 Only what you already have is listed, up to 99 of each.
 = 이미 가진 것만 표시하며 각각 최대 99개입니다.
 
@@ -30972,9 +31126,6 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = 모든 제작 재료를 게임이 표시하는 한도인 999로 올립니다 (완료된 세이브에서는 많은 재료가 999입니다). 아직 갖고 있지 않은 것도 포함됩니다.
-
-Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save
-= 게임 화면: 유닛, 나나이트, 퀵실버, 그리고 엑소슈트, 우주선, 멀티툴, 화물선, 보관 컨테이너의 모든 인벤토리: 더미 수량, 빈칸에 원자재 추가, 제작 재료 최대로 버튼 (각 더미는 함께 저장된 한도까지), 기술 수리 및 충전. 세이브의 LZ4 청크는 이름으로 표시되는 스크램블된 키로 풀리고 다시 압축되며, 옆의 mf_ 파일도 이에 맞춰집니다. 공개된 세이브로 확인했습니다
 
 Nanites
 = 나나이트
@@ -36906,6 +37057,18 @@ New Game+ cycle
 
 # src/game_ui/nms.rs
 
+Add item:
+= 아이템 추가:
+
+Unlock every slot
+= 모든 칸 해제
+
+Unlocks the slots still missing from this inventory's grid.
+= 이 인벤토리 격자에서 아직 잠긴 칸을 해제합니다.
+
+Game screen: units, nanites and quicksilver, the class of every starship, multi-tool and freighter, and every inventory: stack amounts, raw materials, crafted products and trade goods added to empty slots, slots unlocked, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The mf_ file beside the save is made to agree
+= 게임 화면: 유닛, 나나이트, 수은, 모든 우주선·멀티툴·화물선의 등급, 모든 인벤토리의 수량, 빈 칸에 원자재·제작품·교역품 추가, 칸 해제, 제작 재료 최대 버튼(각 묶음에 저장된 한도까지), 기술 수리와 충전. 세이브 옆의 mf_ 파일도 맞춰 갱신됩니다
+
 Repair and recharge technology
 = 기술 수리 및 충전
 
@@ -38005,6 +38168,12 @@ Game screen: the money kept in each of the four save slots of a profile (a plain
 
 # src/game_ui/stardew.rs
 
+Tool level
+= 도구 레벨
+
+Iridium
+= 이리듐
+
 Collections
 = 컬렉션
 
@@ -38392,9 +38561,6 @@ Material
 
 Stack size
 = 스택 크기
-
-Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves
-= 게임 화면: 인벤토리와 모든 보관함의 아이템(수량은 스택 크기까지, 제작 재료 최대 포함), 차원 저장소, 해금된 마일스톤, MAM 연구, 대체 레시피와 AWESOME 상점 구매, 주운 파워 슬러그. Update 6부터 1.2까지의 세이브; 공개 세이브로 확인했습니다
 
 # Kingdom Come: Deliverance II
 Melee weapons
@@ -40772,9 +40938,6 @@ Set how many of each decoration the hunter owns, or add one that isn't there yet
 The item box has no free slot left.
 = 아이템 상자에 빈 칸이 없습니다.
 
-Puts one of this item in the box. Set the count in the list afterwards.
-= 이 아이템을 상자에 1개 넣습니다. 개수는 그다음 목록에서 정하세요.
-
 Sunbreak items can be added once the save has a Master Rank.
 = 선브레이크 아이템은 세이브에 마스터 랭크가 있으면 추가할 수 있습니다.
 
@@ -40872,6 +41035,18 @@ Magic and abilities
 
 Learn all magic
 = 모든 마법 습득
+
+AP earned toward each ability. It is learned once the number is full.
+= 각 어빌리티에 쌓인 AP입니다. 수치가 가득 차면 습득합니다.
+
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities. The save's checksum is updated when you save.
+= 길, 아이템, 액세서리, 드레스피어, 드레스 그리드, 유나·류크·페인의 레벨, 경험치, HP/MP, 기본 능력치, 어빌리티. 저장할 때 세이브의 체크섬을 갱신합니다.
+
+Add a plain one with four empty slots
+= 빈 슬롯이 네 개인 기본 장비 추가
+
+Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed.
+= 추가한 뒤 저장하면 목록에 나타나 어빌리티를 붙일 수 있습니다. 시모어와 소환수의 장비는 표시되지 않습니다.
 
 Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
 = 없는 장비는 레벨을 고르면 추가됩니다. 같은 종류가 여러 개 있으면 가장 좋은 것이 표시됩니다.
@@ -42806,6 +42981,65 @@ Genderless
 Alolan
 = 알로라
 
+Blocking
+= 막기
+
+Blood Magic
+= 피의 마법
+
+Clubs
+= 둔기
+
+Elemental Magic
+= 원소 마법
+
+Jump
+= 점프
+
+Knives
+= 단검
+
+Pickaxes
+= 곡괭이
+
+Ride
+= 타기
+
+Spears
+= 창
+
+Wood Cutting
+= 벌목
+
+Row {0}, column {1}
+= {0}행 {1}열
+
+up to {0}
+= 최대 {0}
+
+Undo this slot
+= 이 칸 되돌리기
+
+Upgrade all gear
+= 모든 장비 강화
+
+Raises every tool, weapon, shield and armour piece in the inventory to its highest quality and repairs it.
+= 인벤토리의 모든 도구, 무기, 방패, 방어구를 최고 품질로 올리고 수리합니다.
+
+All gear is at its highest quality.
+= 모든 장비가 최고 품질입니다.
+
+Sets every tool, weapon, shield and armour piece in the inventory to the full durability of its quality.
+= 인벤토리의 모든 도구, 무기, 방패, 방어구의 내구도를 해당 품질의 최대치로 채웁니다.
+
+Forsaken power
+= 버림받은 자의 힘
+
+Hair
+= 머리
+
+Beard
+= 수염
 A number is how many copies you own. Cards you don't have yet can be added, one copy each.
 = 숫자는 가지고 있는 장수입니다. 아직 없는 카드는 한 장씩 추가할 수 있습니다.
 
@@ -43222,9 +43456,6 @@ Very large amounts can overflow the game's own limit and wrap around to a negati
 
 Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
 = Anno 1800 세이브: 코인을 읽기 위해 게임 데이터의 압축을 풀고 저장할 때 다시 압축합니다. 큰 세이브는 몇 초 걸립니다.
-
-Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
-= 인벤토리 수량만 표시하며 세이브의 나머지는 그대로 유지합니다. 최대 수량 -1은 게임에 제한이 없다는 뜻입니다.
 
 Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
 = 아크의 자원과 테크프리스트의 레벨만 표시하며 Meta.sav의 나머지는 그대로 유지합니다. SaveState.sav(이 파일에 대한 게임의 체크섬)는 저장할 때 갱신됩니다.
