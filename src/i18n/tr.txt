@@ -44112,3 +44112,45 @@ userdata.dat (title id 0100152000022000)
 
 userdata.dat from the Switch game: total coins, drifts and turbos.
 = Switch oyunundan userdata.dat: toplam altın, driftler ve turbolar.
+
+Choose the talisman's second skill before its points
+= Önce tılsımın ikinci becerisini, sonra puanını seç
+
+Fills the first stack of each crafting material in the item box to 99, the most one slot holds, for the hunter you played last. Materials you have none of are left alone.
+= Son oynadığın avcının eşya sandığındaki her malzemenin ilk yığınını, bir gözün sınırı olan 99'a çıkarır. Sahip olmadığın malzemelere dokunulmaz.
+
+Forte
+= Uzmanlık
+
+G Rank points
+= G Rütbesi puanı
+
+Game screen: for every hunter the Hunter Rank, zenny, Wycademy and village points, play time, the item box by name with a Max crafting materials button, talismans with only the skills and points the game can give, and Palico levels
+= Oyun ekranı: her avcı için avcı rütbesi, zenny, akademi ve köy puanları, oynama süresi, malzemeleri doldurma düğmesiyle adlarına göre eşya sandığı, yalnızca oyunun verebileceği beceri ve puanlarla tılsımlar ve Palico seviyeleri
+
+Palicoes
+= Palicolar
+
+Points 1
+= Puan 1
+
+Points 2
+= Puan 2
+
+The two skills of a talisman must differ
+= Bir tılsımın iki becerisi farklı olmalı
+
+Village points
+= Köy puanları
+
+Wycademy points
+= Akademi puanı
+
+system (title id 0100770008DD8000)
+= system (başlık kimliği 0100770008DD8000)
+
+system from the Switch game: zenny, Hunter Rank, points, the item box, talismans and Palicoes of every hunter.
+= Switch oyunundan system: her avcının zenny'si, avcı rütbesi, puanları, eşya sandığı, tılsımları ve Palicoları.
+
+{0} takes {1} to {2} points on this talisman
+= {0} bu tılsımda {1} ile {2} arası puan alır

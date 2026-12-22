@@ -159,6 +159,7 @@ pub static SPECS: &[Spec] = &[
     SMO,
     MDREAD,
     SMBW,
+    MHGU,
     MK8D,
     DKCTF,
     KIRBY_LAND,

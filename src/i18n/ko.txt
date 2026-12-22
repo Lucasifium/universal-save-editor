@@ -44273,3 +44273,45 @@ userdata.dat (title id 0100152000022000)
 
 userdata.dat from the Switch game: total coins, drifts and turbos.
 = Switch 게임의 userdata.dat: 총 코인, 드리프트, 터보 횟수.
+
+Choose the talisman's second skill before its points
+= 호석의 두 번째 스킬을 먼저 고른 뒤 포인트를 입력하세요
+
+Fills the first stack of each crafting material in the item box to 99, the most one slot holds, for the hunter you played last. Materials you have none of are left alone.
+= 마지막으로 플레이한 헌터의 아이템 박스에서 각 소재의 첫 칸을 한 칸 최대치인 99개로 채웁니다. 없는 소재는 그대로 둡니다.
+
+Forte
+= 특기
+
+G Rank points
+= G급 포인트
+
+Game screen: for every hunter the Hunter Rank, zenny, Wycademy and village points, play time, the item box by name with a Max crafting materials button, talismans with only the skills and points the game can give, and Palico levels
+= 게임 화면: 헌터별 헌터 랭크, 제니, 용력원 포인트와 마을 포인트, 플레이 시간, 이름으로 보는 아이템 박스와 소재 최대 버튼, 게임에서 나올 수 있는 스킬과 포인트만 쓰는 호석, 동반자 레벨
+
+Palicoes
+= 동반자
+
+Points 1
+= 포인트 1
+
+Points 2
+= 포인트 2
+
+The two skills of a talisman must differ
+= 호석의 두 스킬은 서로 달라야 합니다
+
+Village points
+= 마을 포인트
+
+Wycademy points
+= 용력원 포인트
+
+system (title id 0100770008DD8000)
+= system (타이틀 ID 0100770008DD8000)
+
+system from the Switch game: zenny, Hunter Rank, points, the item box, talismans and Palicoes of every hunter.
+= Switch 게임의 system: 헌터별 제니, 헌터 랭크, 포인트, 아이템 박스, 호석, 동반자.
+
+{0} takes {1} to {2} points on this talisman
+= 이 호석에서 {0}은(는) {1}~{2}포인트까지 가능합니다

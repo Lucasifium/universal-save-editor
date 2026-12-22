@@ -44112,3 +44112,45 @@ userdata.dat (title id 0100152000022000)
 
 userdata.dat from the Switch game: total coins, drifts and turbos.
 = userdata.dat из игры для Switch: всего монет, дрифты и турбо.
+
+Choose the talisman's second skill before its points
+= Сначала выберите второй навык талисмана, затем его очки
+
+Fills the first stack of each crafting material in the item box to 99, the most one slot holds, for the hunter you played last. Materials you have none of are left alone.
+= Доводит до 99, предела одной ячейки, первую стопку каждого материала в ящике охотника, за которого вы играли последним. Материалы, которых у вас нет, не меняются.
+
+Forte
+= Специализация
+
+G Rank points
+= Очки ранга G
+
+Game screen: for every hunter the Hunter Rank, zenny, Wycademy and village points, play time, the item box by name with a Max crafting materials button, talismans with only the skills and points the game can give, and Palico levels
+= Экран игры: для каждого охотника ранг, зенни, очки академии и деревень, время игры, ящик с названиями предметов и кнопкой заполнения материалов, талисманы только с теми навыками и очками, какие может дать игра, и уровни палико
+
+Palicoes
+= Палико
+
+Points 1
+= Очки 1
+
+Points 2
+= Очки 2
+
+The two skills of a talisman must differ
+= Два навыка талисмана должны различаться
+
+Village points
+= Очки деревень
+
+Wycademy points
+= Очки академии
+
+system (title id 0100770008DD8000)
+= system (ID игры 0100770008DD8000)
+
+system from the Switch game: zenny, Hunter Rank, points, the item box, talismans and Palicoes of every hunter.
+= system из игры для Switch: зенни, ранг охотника, очки, ящик предметов, талисманы и палико каждого охотника.
+
+{0} takes {1} to {2} points on this talisman
+= {0} на этом талисмане принимает от {1} до {2} очков

@@ -596,3 +596,62 @@ pub(super) const DKCTF: Spec = Spec {
     lists: &[],
     tables: &[],
 };
+
+pub(super) const MHGU: Spec = Spec {
+    name: "Monster Hunter Generations Ultimate",
+    tab: "Hunters",
+    accent: (190, 140, 60),
+    kind: Some(crate::fmt::mhgu::KIND),
+    markers: &["/Hunters"],
+    subtitle: "system from the Switch game: zenny, Hunter Rank, points, the item box, talismans and Palicoes of every hunter.",
+    tiles: &[],
+    sections: &[],
+    lists: &[List {
+        title: "Crafting materials",
+        path: "/Crafting materials",
+        shape: Shape::Map,
+        names: &[],
+        max: Some(Max {
+            ids: &crate::fmt::mhgu::MATERIALS,
+            cap: 99,
+            caps: &[],
+            estimate: false,
+            label: "",
+            about: "Fills the first stack of each crafting material in the item box to 99, the most one slot holds, for the hunter you played last. Materials you have none of are left alone.",
+        }),
+    }],
+    tables: &[
+        Table {
+            title: "Hunters",
+            path: "/Hunters",
+            name: &["/Name"],
+            only: &[],
+            cols: &[
+                ("Hunter Rank", "/Hunter Rank"), ("Zenny", "/Zenny"), ("Wycademy points", "/Wycademy points"),
+                ("Play time (seconds)", "/Play time (seconds)"),
+            ],
+            names: &[],
+        },
+        Table {
+            title: "Village points",
+            path: "/Village points",
+            name: &["/Village"],
+            only: &[],
+            cols: &[("Hunter", "/Hunter"), ("Points", "/Points"), ("G Rank points", "/G Rank points")],
+            names: &[],
+        },
+        Table { title: "Item box", path: "/Item box", name: &[], only: &[], cols: &[("Item", "/Item"), ("Count", "/Count"), ("Hunter", "/Hunter")], names: &[] },
+        Table {
+            title: "Talismans",
+            path: "/Talismans",
+            name: &["/Talisman"],
+            only: &[],
+            cols: &[
+                ("Skill 1", "/Skill 1"), ("Points 1", "/Points 1"), ("Skill 2", "/Skill 2"), ("Points 2", "/Points 2"), ("Slots", "/Slots"),
+                ("Hunter", "/Hunter"),
+            ],
+            names: &[],
+        },
+        Table { title: "Palicoes", path: "/Palicoes", name: &["/Name"], only: &[], cols: &[("Level", "/Level"), ("Forte", "/Forte"), ("Hunter", "/Hunter")], names: &[] },
+    ],
+};

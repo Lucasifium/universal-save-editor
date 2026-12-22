@@ -197,7 +197,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
         for name in [PLAY_TIME, "TotalCummulativePlayTime"] {
             let Some(v) = s.get(name) else { continue };
             // The second one also counts what was played and not saved.
-            let n = if name == PLAY_TIME { n } else { n + s.number(name) - old };
+            let n = if name == PLAY_TIME { n } else { n.saturating_add(s.number(name).saturating_sub(old)) };
             d[v.at.clone()].copy_from_slice(&(n.max(0) as f32).to_le_bytes());
         }
         if let Some(Named { held: Held::Text(line), at, .. }) = s.get("Description") {

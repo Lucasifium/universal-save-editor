@@ -407,6 +407,8 @@ pub mod smash64;
 pub mod smo;
 pub mod mdread;
 pub mod kirby;
+pub mod mhgu;
+pub mod mhgu_materials;
 pub mod mk8d;
 pub mod dkctf;
 pub mod smbw;
@@ -952,6 +954,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if kirby::looks(d) {
         if let Ok(t) = kirby::parse(d) {
+            return Some(t);
+        }
+    }
+    if mhgu::looks(d) {
+        if let Ok(t) = mhgu::parse(d) {
             return Some(t);
         }
     }

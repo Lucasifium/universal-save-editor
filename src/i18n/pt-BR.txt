@@ -44114,3 +44114,45 @@ userdata.dat (title id 0100152000022000)
 
 userdata.dat from the Switch game: total coins, drifts and turbos.
 = userdata.dat do jogo de Switch: total de moedas, derrapagens e turbos.
+
+Choose the talisman's second skill before its points
+= Escolha a segunda habilidade do talismã antes dos pontos
+
+Fills the first stack of each crafting material in the item box to 99, the most one slot holds, for the hunter you played last. Materials you have none of are left alone.
+= Completa até 99, o máximo por espaço, a primeira pilha de cada material no baú do último caçador usado. Materiais que você não tem ficam como estão.
+
+Forte
+= Especialidade
+
+G Rank points
+= Pontos de rank G
+
+Game screen: for every hunter the Hunter Rank, zenny, Wycademy and village points, play time, the item box by name with a Max crafting materials button, talismans with only the skills and points the game can give, and Palico levels
+= Tela do jogo: de cada caçador, o rank, zenny, pontos do instituto e das vilas, tempo de jogo, o baú de itens por nome com um botão para completar os materiais, talismãs só com as habilidades e pontos que o jogo pode dar, e níveis dos Palicos
+
+Palicoes
+= Palicos
+
+Points 1
+= Pontos 1
+
+Points 2
+= Pontos 2
+
+The two skills of a talisman must differ
+= As duas habilidades de um talismã devem ser diferentes
+
+Village points
+= Pontos de vila
+
+Wycademy points
+= Pontos do instituto
+
+system (title id 0100770008DD8000)
+= system (ID do título 0100770008DD8000)
+
+system from the Switch game: zenny, Hunter Rank, points, the item box, talismans and Palicoes of every hunter.
+= system do jogo de Switch: zenny, rank de caçador, pontos, baú de itens, talismãs e Palicos de cada caçador.
+
+{0} takes {1} to {2} points on this talisman
+= {0} aceita de {1} a {2} pontos neste talismã

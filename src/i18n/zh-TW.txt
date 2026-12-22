@@ -44107,3 +44107,45 @@ userdata.dat (title id 0100152000022000)
 
 userdata.dat from the Switch game: total coins, drifts and turbos.
 = Switch 版的 userdata.dat：金幣總數、甩尾和渦輪次數。
+
+Choose the talisman's second skill before its points
+= 請先選擇護石的第二個技能，再設定點數
+
+Fills the first stack of each crafting material in the item box to 99, the most one slot holds, for the hunter you played last. Materials you have none of are left alone.
+= 將上次遊玩的獵人道具箱中每種素材的第一組補滿到 99，即每格上限。沒有的素材保持不變。
+
+Forte
+= 專長
+
+G Rank points
+= G 級點數
+
+Game screen: for every hunter the Hunter Rank, zenny, Wycademy and village points, play time, the item box by name with a Max crafting materials button, talismans with only the skills and points the game can give, and Palico levels
+= 遊戲畫面：每位獵人的獵人等級、金錢、龍歷院點數和村莊點數、遊戲時間、按名稱顯示並可一鍵補滿素材的道具箱、僅限遊戲能產出的技能與點數的護石，以及隨從等級
+
+Palicoes
+= 隨從貓
+
+Points 1
+= 點數 1
+
+Points 2
+= 點數 2
+
+The two skills of a talisman must differ
+= 護石的兩個技能不能相同
+
+Village points
+= 村莊點數
+
+Wycademy points
+= 龍歷院點數
+
+system (title id 0100770008DD8000)
+= system（遊戲 ID 0100770008DD8000）
+
+system from the Switch game: zenny, Hunter Rank, points, the item box, talismans and Palicoes of every hunter.
+= Switch 版的 system：每位獵人的金錢、獵人等級、點數、道具箱、護石和隨從貓。
+
+{0} takes {1} to {2} points on this talisman
+= 該護石上的 {0} 點數範圍為 {1} 至 {2}

@@ -132,6 +132,7 @@
 - Metroid Dread: new screen for energy, missiles, Power Bombs, suits, beams and abilities.
 - Super Mario Bros. Wonder: new screen for coins, Flower Coins and lives.
 - Super Mario Odyssey: new screen for coins, Power Moons, outfits, caps, souvenirs and stickers.
+- Monster Hunter Generations Ultimate: new screen for hunters, the item box, talismans and Palicoes, with a Max crafting materials button.
 
 ## 0.9.15
 

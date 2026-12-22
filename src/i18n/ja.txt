@@ -44258,3 +44258,45 @@ userdata.dat (title id 0100152000022000)
 
 userdata.dat from the Switch game: total coins, drifts and turbos.
 = Switch版のuserdata.dat：コインの合計、ドリフト、ターボの回数。
+
+Choose the talisman's second skill before its points
+= 先に護石の2つ目のスキルを選んでからポイントを入れてください
+
+Fills the first stack of each crafting material in the item box to 99, the most one slot holds, for the hunter you played last. Materials you have none of are left alone.
+= 最後に遊んだハンターのアイテムボックスで、各素材の最初の1枠を上限の99個にします。持っていない素材はそのままです。
+
+Forte
+= 得意分野
+
+G Rank points
+= G級ポイント
+
+Game screen: for every hunter the Hunter Rank, zenny, Wycademy and village points, play time, the item box by name with a Max crafting materials button, talismans with only the skills and points the game can give, and Palico levels
+= ゲーム画面：ハンターごとのハンターランク、ゼニー、龍歴院ポイントと村ポイント、プレイ時間、名前つきのアイテムボックスと素材を最大にするボタン、ゲームで出る範囲のスキルとポイントに限った護石、オトモのレベル
+
+Palicoes
+= オトモ
+
+Points 1
+= ポイント1
+
+Points 2
+= ポイント2
+
+The two skills of a talisman must differ
+= 護石の2つのスキルは別々のものにしてください
+
+Village points
+= 村ポイント
+
+Wycademy points
+= 龍歴院ポイント
+
+system (title id 0100770008DD8000)
+= system（タイトルID 0100770008DD8000）
+
+system from the Switch game: zenny, Hunter Rank, points, the item box, talismans and Palicoes of every hunter.
+= Switch版のsystem：ハンターごとのゼニー、ハンターランク、ポイント、アイテムボックス、護石、オトモ。
+
+{0} takes {1} to {2} points on this talisman
+= この護石の{0}は{1}から{2}ポイントまでです
