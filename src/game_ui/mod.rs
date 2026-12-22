@@ -139,7 +139,10 @@ pub mod simple;
 /// Texts of the table-driven screens, for the translation check.
 #[allow(dead_code)] // only the tests call it (the i18n scan stops at the first cfg(test))
 pub fn spec_texts() -> Vec<&'static str> {
-    simple::texts()
+    let mut out = simple::texts();
+    out.extend(crate::fmt::witcher3::group_names());
+    out.extend(crate::fmt::dai::labels());
+    out
 }
 mod starbound;
 mod survival;
@@ -237,6 +240,7 @@ pub enum Game {
     DeathStranding2,
     DeathStranding1,
     Andromeda,
+    Inquisition,
     Gow2018,
     GowRagnarok,
     Cairn,
@@ -249,6 +253,7 @@ pub enum Game {
     TotalWar,
     GrimDawn,
     TitanQuest,
+    Torchlight1,
     Torchlight2,
     Fallout12,
     DeusEx,
@@ -382,6 +387,7 @@ impl Game {
             Game::DeathStranding2 => crate::i18n::tx("Facilities"),
             Game::DeathStranding1 => crate::i18n::tx("Facilities"),
             Game::Andromeda => crate::i18n::tx("Pathfinder"),
+            Game::Inquisition => crate::i18n::tx("Inquisitor"),
             Game::Gow2018 => crate::i18n::tx("Kratos"),
             Game::GowRagnarok => crate::i18n::tx("Kratos"),
             Game::Cairn => crate::i18n::tx("Climber"),
@@ -391,7 +397,7 @@ impl Game {
             Game::X4 => crate::i18n::tx("Pilot"),
             Game::Mgsv => crate::i18n::tx("Commander"),
             Game::TotalWar => crate::i18n::tx("Campaign"),
-            Game::GrimDawn | Game::TitanQuest | Game::Torchlight2 => crate::i18n::tx("Character"),
+            Game::GrimDawn | Game::TitanQuest | Game::Torchlight1 | Game::Torchlight2 => crate::i18n::tx("Character"),
             Game::Fallout12 => crate::i18n::tx("Pip-Boy"),
             Game::DeusEx => crate::i18n::tx("JC Denton"),
             Game::Kotor => crate::i18n::tx("Party"),
@@ -513,6 +519,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         crate::fmt::ds2::KIND => Game::DeathStranding2,
         crate::fmt::ds1::KIND => Game::DeathStranding1,
         crate::fmt::mea::KIND => Game::Andromeda,
+        crate::fmt::dai::KIND => Game::Inquisition,
         "God of War save" => Game::Gow2018,
         "God of War Ragnarök save" => Game::GowRagnarok,
         "Cairn save" => Game::Cairn,
@@ -523,6 +530,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         crate::fmt::totalwar::KIND => Game::TotalWar,
         "Grim Dawn character" => Game::GrimDawn,
         "Titan Quest character" => Game::TitanQuest,
+        "Torchlight character" => Game::Torchlight1,
         "Torchlight II character" => Game::Torchlight2,
         k if k.starts_with("Star Wars: KOTOR") => Game::Kotor,
         k if k.starts_with("Neverwinter Nights") => Game::Nwn,
@@ -950,6 +958,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::DeathStranding2 => screens2::death_stranding2(ui, cx),
         Game::DeathStranding1 => screens2::death_stranding1(ui, cx),
         Game::Andromeda => screens2::andromeda(ui, cx),
+        Game::Inquisition => screens2::inquisition(ui, cx),
         Game::Gow2018 => screens2::gow2018(ui, cx),
         Game::GowRagnarok => screens2::gow_ragnarok(ui, cx),
         Game::Cairn => cairn::show(ui, cx),
@@ -962,7 +971,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::TotalWar => totalwar::show(ui, cx),
         Game::GrimDawn => arpg::grim_dawn(ui, cx),
         Game::TitanQuest => arpg::titan_quest(ui, cx),
-        Game::Torchlight2 => arpg::torchlight2(ui, cx),
+        Game::Torchlight1 | Game::Torchlight2 => arpg::torchlight(ui, cx),
         Game::Fallout12 => fallout12::show(ui, cx),
         Game::DeusEx => deus_ex::show(ui, cx),
         Game::Kotor => kotor::show(ui, cx),
@@ -2154,6 +2163,7 @@ mod tests {
         assert_eq!(detect("Ren'Py save", &json!({"Variables": {"money": 5}})), Some(Game::RenPy));
         assert_eq!(detect("Grim Dawn character", &json!({})), Some(Game::GrimDawn));
         assert_eq!(detect("Titan Quest character", &json!({})), Some(Game::TitanQuest));
+        assert_eq!(detect("Torchlight character", &json!({})), Some(Game::Torchlight1));
         assert_eq!(detect("Torchlight II character", &json!({})), Some(Game::Torchlight2));
         assert_eq!(detect("Star Wars: KOTOR II party table", &json!({})), Some(Game::Kotor));
         assert_eq!(detect("Neverwinter Nights character", &json!({})), Some(Game::Nwn));

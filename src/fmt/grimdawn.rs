@@ -24,6 +24,29 @@ use std::collections::HashMap;
 
 const SEED_MASK: u32 = 0x5555_5555;
 const MAGIC: u32 = u32::from_le_bytes(*b"GDCX");
+/// The masteries by the number in their record folder ("playerclass01") and class tag.
+const MASTERY: [&str; 10] = ["Soldier", "Demolitionist", "Occultist", "Nightblade", "Arcanist", "Shaman", "Inquisitor", "Necromancer", "Oathkeeper", "Berserker"];
+/// The factions whose place in the list is known.
+const FACTION: [(usize, &str); 16] = [
+    (1, "Devil's Crossing"),
+    (2, "Aetherials"),
+    (3, "Chthonians"),
+    (4, "Cronley's Gang"),
+    (6, "Rovers"),
+    (8, "Homestead"),
+    (10, "The Outcast"),
+    (11, "Order of Death's Vigil"),
+    (13, "The Black Legion"),
+    (14, "Kymon's Chosen"),
+    (15, "Coven of Ugdenbog"),
+    (16, "Barrowholm"),
+    (17, "Malmouth Resistance"),
+    (19, "Cult of Bysmiel"),
+    (20, "Cult of Dreeg"),
+    (21, "Cult of Solael"),
+];
+/// The lowest and highest standing the game gives.
+const REPUTATION: (i64, i64) = (-20_000, 25_000);
 const DIFFICULTY: [&str; 3] = ["Normal", "Elite", "Ultimate"];
 
 /// How a run of the plain data is encrypted.
@@ -245,6 +268,27 @@ pub(crate) fn record_name(path: &str) -> String {
     }
 }
 
+/// The mastery a two-digit number stands for.
+fn mastery(n: &str) -> Option<&'static str> {
+    MASTERY.get(n.parse::<usize>().ok()?.checked_sub(1)?).copied()
+}
+
+/// "tagSkillClassName0306" → "Occultist, Shaman". Empty before the first mastery is picked.
+fn class_name(tag: &str) -> String {
+    let n = tag.strip_prefix("tagSkillClassName").filter(|n| n.len() % 2 == 0 && n.bytes().all(|b| b.is_ascii_digit())).unwrap_or_default();
+    (0..n.len() / 2).filter_map(|i| mastery(&n[2 * i..2 * i + 2])).collect::<Vec<_>>().join(", ")
+}
+
+/// [`record_name`] with the mastery's own name: "Soldier: Blitz1".
+fn skill_name(path: &str) -> String {
+    let name = record_name(path);
+    match name.strip_prefix("Playerclass").and_then(|r| r.split_once(": ")).and_then(|(n, skill)| Some((mastery(n)?, skill))) {
+        Some((m, skill)) if skill.starts_with("Classtraining") => format!("{m}: Mastery level"),
+        Some((m, skill)) => format!("{m}: {skill}"),
+        None => name,
+    }
+}
+
 /// One item: its record path and where its stack count is.
 fn item(c: &mut Cur, v2: bool) -> R<(String, usize)> {
     let base = c.str()?;
@@ -395,7 +439,7 @@ fn block(c: &mut Cur, id: u32, end: usize, header_level: usize) -> R<()> {
                 let at = c.at();
                 c.u32()?;
                 let group = if name.to_ascii_lowercase().contains("/devotion/") { "Devotions" } else { "Skills" };
-                let label = unique(&mut seen, record_name(&name));
+                let label = unique(&mut seen, skill_name(&name));
                 c.recs.push(Rec::Field(p(&[group, &label]), at, Kind::U32, 0, 100));
                 c.byte()?;
                 if v2 {
@@ -439,13 +483,7 @@ fn block(c: &mut Cur, id: u32, end: usize, header_level: usize) -> R<()> {
         13 => {
             c.u32()?;
             for i in 0..c.count(14)? {
-                let name = match i {
-                    1 => "Devil's Crossing".to_string(),
-                    2 => "Aetherials".to_string(),
-                    3 => "Chthonians".to_string(),
-                    4 => "Cronley's Gang".to_string(),
-                    _ => format!("Faction {i}"),
-                };
+                let name = FACTION.iter().find(|f| f.0 == i).map_or_else(|| format!("Faction {i}"), |f| f.1.to_string());
                 for (k, label) in ["Changed", "Unlocked"].into_iter().enumerate() {
                     let at = c.at();
                     c.byte()?;
@@ -456,7 +494,7 @@ fn block(c: &mut Cur, id: u32, end: usize, header_level: usize) -> R<()> {
                 }
                 let at = c.at();
                 c.u32()?;
-                c.recs.push(Rec::Field(p(&["Factions", &name, "Reputation"]), at, Kind::F32Int, -25_000, 25_000));
+                c.recs.push(Rec::Field(p(&["Factions", &name, "Reputation"]), at, Kind::F32Int, REPUTATION.0, REPUTATION.1));
                 c.skip_words(2)?;
             }
         }
@@ -554,6 +592,7 @@ fn walk(c: &mut Cur) -> R<()> {
     let sex = c.byte()?;
     c.info(&["Character", "Sex"], if sex == 1 { "Male" } else { "Female" });
     let class = c.str()?;
+    c.info(&["Character", "Class"], class_name(&class));
     c.info(&["Character", "Class tag"], class);
     let header_level = c.at();
     c.u32()?;
@@ -839,11 +878,11 @@ pub(crate) mod tests {
         assert_eq!(v.pointer("/Attributes/Physique"), Some(&90.0.into()));
         assert_eq!(v.pointer("/Inventory/Materia: Compa scrapmetal"), Some(&40.into()));
         assert_eq!(v.pointer("/Stash 1/Potions: Potion healtha01"), Some(&9.into()));
-        assert_eq!(v.pointer("/Skills/Playerclass01: Blitz1"), Some(&5.into()));
+        assert_eq!(v.pointer("/Skills/Soldier: Blitz1"), Some(&5.into()));
         doc.set("/Character/Money", 5001.into()).unwrap();
         doc.set("/Character/Level", 13.into()).unwrap();
         doc.set("/Attributes/Cunning", 75.0.into()).unwrap();
-        doc.set("/Skills/Playerclass01: Blitz1", 6.into()).unwrap();
+        doc.set("/Skills/Soldier: Blitz1", 6.into()).unwrap();
         let edited = doc.to_bytes().unwrap();
         let out = encrypt(seed, &plan, &edited).unwrap();
         assert_eq!(out.len(), file.len());
@@ -853,7 +892,7 @@ pub(crate) mod tests {
         assert_eq!(again.view.pointer("/Character/Money"), Some(&5001.into()));
         assert_eq!(again.view.pointer("/Character/Level"), Some(&13.into()));
         assert_eq!(again.view.pointer("/Attributes/Cunning"), Some(&75.0.into()));
-        assert_eq!(again.view.pointer("/Skills/Playerclass01: Blitz1"), Some(&6.into()));
+        assert_eq!(again.view.pointer("/Skills/Soldier: Blitz1"), Some(&6.into()));
         assert_eq!(again.view.pointer("/Inventory"), doc.view.pointer("/Inventory"));
         // The header's level follows.
         let lvl_at = plain.windows(19).position(|w| w == b"tagSkillClassName01").unwrap() + 19;
@@ -931,6 +970,12 @@ pub(crate) mod tests {
     #[test]
     fn readable_record_names() {
         assert_eq!(record_name("records/skills/playerclass01/blitz1.dbr"), "Playerclass01: Blitz1");
+        assert_eq!(skill_name("records/skills/playerclass01/blitz1.dbr"), "Soldier: Blitz1");
+        assert_eq!(skill_name("records/skills/playerclass09/_classtraining_class09.dbr"), "Oathkeeper: Mastery level");
+        assert_eq!(skill_name("records/skills/playerclass42/x.dbr"), "Playerclass42: X");
+        assert_eq!(class_name("tagSkillClassName0306"), "Occultist, Shaman");
+        assert_eq!(class_name("tagSkillClassName01"), "Soldier");
+        assert_eq!(class_name(""), "");
         assert_eq!(record_name(r"Records\Skills\Storm\IceShard.dbr"), "Storm: Ice shard");
         assert_eq!(record_name("x.dbr"), "X");
     }
