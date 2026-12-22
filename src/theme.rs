@@ -318,7 +318,7 @@ pub fn visuals(dark: bool) -> egui::Visuals {
         v.panel_fill = Color32::from_rgb(11, 18, 32);
         v.window_fill = Color32::from_rgb(18, 27, 48);
         v.extreme_bg_color = Color32::from_rgb(7, 12, 23);
-        v.faint_bg_color = Color32::from_rgb(18, 27, 48);
+        v.faint_bg_color = Color32::from_rgb(25, 36, 62);
         v.selection.bg_fill = Color32::from_rgb(38, 52, 94);
         v.selection.stroke = Stroke::new(1.0_f32, ACCENT);
         for w in [&mut v.widgets.inactive, &mut v.widgets.open] {
@@ -340,7 +340,7 @@ pub fn visuals(dark: bool) -> egui::Visuals {
         v.panel_fill = Color32::from_rgb(230, 235, 244);
         v.window_fill = Color32::from_rgb(246, 248, 252);
         v.extreme_bg_color = Color32::WHITE;
-        v.faint_bg_color = Color32::from_rgb(246, 248, 252);
+        v.faint_bg_color = Color32::from_rgb(236, 240, 248);
         v.selection.bg_fill = Color32::from_rgb(200, 211, 240);
         v.selection.stroke = Stroke::new(1.0_f32, Color32::from_rgb(24, 34, 60));
         for w in [&mut v.widgets.inactive, &mut v.widgets.open] {
@@ -504,7 +504,8 @@ pub fn focus_ring(ctx: &egui::Context) {
 
 /// A "window" container for grouping related controls: a panel with a double-line edge.
 pub fn card<R>(ui: &mut egui::Ui, add: impl FnOnce(&mut egui::Ui) -> R) -> R {
-    let fill = ui.visuals().faint_bg_color;
+    // The window colour, so striped rows (drawn in the faint colour) show inside a card.
+    let fill = ui.visuals().window_fill;
     let out = egui::Frame::none().fill(fill).inner_margin(egui::Margin::same(12.0)).show(ui, |ui| {
         ui.set_width(ui.available_width());
         // Not justified, even inside `ui.columns` (whose columns are): a justified label

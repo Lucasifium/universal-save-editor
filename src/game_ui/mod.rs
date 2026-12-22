@@ -1586,7 +1586,7 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
     // A short subtitle (class, difficulty) is drawn in the screen's colour; a longer one is a
     // description of the screen, easier to read in the normal text colour.
     let long_subtitle = subtitle.chars().count() > 120;
-    let fill = blend(ui.visuals().faint_bg_color, accent, 0.08);
+    let fill = blend(ui.visuals().window_fill, accent, 0.08);
     let resp = egui::Frame::none().fill(fill).inner_margin(egui::Margin::symmetric(18.0, 14.0)).show(ui, |ui| {
         ui.set_width(ui.available_width());
         // On a wide window the facts about the file (when it was saved, play time) sit at the
