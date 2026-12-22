@@ -35995,9 +35995,6 @@ Game screen: the player's credits, written to all three places the save keeps th
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = 게임 화면: 인벤토리에 있는 모든 무기, 의상, 액세서리, 총알, 재료의 수량(아이템 이름 포함). 세이브는 AES-256으로 암호화된 블록이며(최신 버전은 끝에 HMAC 포함), 자동으로 열고 다시 봉인합니다
 
-Game screen: the script variables of the save (chapter, quest and story flags) and the dialogue flags, edited in place; character attributes and items are in WORLD.SAV and are not covered
-= 게임 화면: 세이브의 스크립트 변수(챕터, 퀘스트, 스토리 플래그)와 대화 플래그. 제자리에서 변경됩니다. 캐릭터 능력치와 아이템은 WORLD.SAV에 있으며 지원하지 않습니다
-
 Game screen: the squad's experience, each trooper's experience, kills, injuries and mission results, the doctrine points and the stars used
 = 게임 화면: 분대의 경험치, 각 대원의 경험치, 처치 수, 부상, 임무 결과, 교리 포인트, 사용한 별
 
@@ -55106,3 +55103,156 @@ Wiggentree bark
 = 위젠트리 껍질
 Flobberworm mucus
 = 플로버웜 점액
+
+# Omikron, Binary Domain and Iron Marines
+
+The GAMES file from the IAM folder. Seteks, magic rings and character attributes. Close the game first.
+= IAM 폴더의 GAMES 파일. 세텍, 마법 반지, 캐릭터 능력치. 먼저 게임을 종료하세요.
+Game screen: seteks, magic rings and character attributes
+= 게임 화면: 세텍, 마법 반지, 캐릭터 능력치
+A playdata file from the savedata folder. Credits. Close the game first.
+= savedata 폴더의 playdata 파일. 크레딧. 먼저 게임을 종료하세요.
+Game screen: credits
+= 게임 화면: 크레딧
+The registry values of Iron Marines. Tech points and credits. Close the game first.
+= Iron Marines의 레지스트리 값. 기술 포인트, 크레딧. 먼저 게임을 종료하세요.
+Game screen: tech points and credits
+= 게임 화면: 기술 포인트, 크레딧
+Seteks
+= 세텍
+Magic rings
+= 마법 반지
+Body resistance
+= 신체 저항력
+Fight experience
+= 격투 경험
+Saved games
+= 저장된 게임
+Newest save
+= 최신 저장
+Dan
+= 댄
+
+# Enslaved, Men of Valor and more
+
+The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Close the game first.
+= 세이브 폴더의 game.ssv 파일. 현금, 탄약, 방어구, 무기. 먼저 게임을 종료하세요.
+Game screen: cash, ammo, armor and weapons
+= 게임 화면: 현금, 탄약, 방어구, 무기
+The game.ssv file from the folder of a save. Mana, ammo, weapons and spells. Close the game first.
+= 세이브 폴더의 game.ssv 파일. 마나, 탄약, 무기, 주문. 먼저 게임을 종료하세요.
+Game screen: mana, ammo, weapons and spells
+= 게임 화면: 마나, 탄약, 무기, 주문
+The Save.usa file from a folder in Saves. Ammo. Close the game first.
+= Saves 안 폴더의 Save.usa 파일. 탄약. 먼저 게임을 종료하세요.
+Save.usa in the folder of each save
+= 각 세이브 폴더의 Save.usa
+Pipe
+= 파이프
+Bazooka
+= 바주카
+Gas
+= 가스
+.308 rounds
+= .308 탄환
+Jacket
+= 재킷
+Leg armor
+= 다리 방어구
+Heavy helmet
+= 중형 헬멧
+Heavy jacket
+= 중형 재킷
+Heavy leg armor
+= 중형 다리 방어구
+Mana and ammo
+= 마나와 탄약
+Offensive mana
+= 공격 마나
+Defensive mana
+= 방어 마나
+Storm Bow arrows
+= 폭풍 활 화살
+Phoenix Bow arrows
+= 불사조 활 화살
+Hellstaff ammo
+= 지옥 지팡이 탄약
+Flying Fist
+= 나는 주먹
+Hellstaff
+= 지옥 지팡이
+Magic missiles
+= 마법 미사일
+Storm Bow
+= 폭풍 활
+Phoenix Bow
+= 불사조 활
+Firewall
+= 불의 벽
+Sphere of Annihilation
+= 절멸의 구체
+Iron Doom
+= 강철의 파멸
+Tome of Power
+= 힘의 서
+Ring of Repulsion
+= 반발의 반지
+Lightning Shield
+= 번개 방패
+Morph Ovum
+= 변신의 알
+Meteor Swarm
+= 유성우
+Glock
+= 글록
+
+# Gothic
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= 세이브 폴더에서 지금 있는 월드의 파일(예: WORLD.SAV). 능력치, 학습 포인트, 아이템. 먼저 게임을 종료하세요.
+Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
+= 게임 화면: 월드 파일의 능력치, 경험치, 학습 포인트, 아이템과 SAVEDAT.SAV의 스크립트 변수
+the world file and SAVEDAT.SAV in the folder of each save
+= 각 세이브 폴더의 월드 파일과 SAVEDAT.SAV
+Torches
+= 횃불
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= 세이브 폴더에서 지금 있는 월드의 파일(예: NEWWORLD.SAV). 능력치, 학습 포인트, 아이템. 먼저 게임을 종료하세요.
+
+# Miasmata
+
+The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.
+= saves.dat 파일. 욕구, 약, 각 세이브의 수통. 먼저 게임을 종료하세요.
+Game screen: needs, medicine and the canteen in every save
+= 게임 화면: 욕구, 약, 각 세이브의 수통
+Saved at
+= 저장 시점
+Canteen
+= 수통
+Basic Medicine
+= 기본 약
+Extra Strength Medicine
+= 강력한 약
+Mental Stimulant
+= 정신 자극제
+Adrenaline Stimulant
+= 아드레날린 자극제
+Clarity Tonic
+= 명료함의 강장제
+Herculean Tonic
+= 헤라클레스 강장제
+Agent X
+= 작용제 X
+Agent Y
+= 작용제 Y
+Agent Z
+= 작용제 Z
+
+C:\\Program Files (x86)\\Groove Games\\Land of the Dead\\Saves
+= C:\Program Files (x86)\Groove Games\Land of the Dead\Saves
+
+Windows: the registry; Linux: ~/.config/unity3d
+= Windows: 레지스트리, Linux: ~/.config/unity3d
+
+Ironhide - Iron Marines.reg (exported for you)
+= Ironhide - Iron Marines.reg (자동으로 내보냄)

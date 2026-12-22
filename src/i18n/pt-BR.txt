@@ -36004,9 +36004,6 @@ Game screen: the player's credits, written to all three places the save keeps th
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = Tela do jogo: a quantidade de cada arma, traje, acessório, bala e material no inventário, com nomes de itens. O save são blocos criptografados com AES-256 (com um HMAC no fim nas versões mais novas), abertos e selados de novo para você
 
-Game screen: the script variables of the save (chapter, quest and story flags) and the dialogue flags, edited in place; character attributes and items are in WORLD.SAV and are not covered
-= Tela do jogo: as variáveis de script do save (flags de capítulo, missões e história) e as flags de diálogo, editadas no próprio arquivo; atributos e itens dos personagens estão em WORLD.SAV e não são cobertos
-
 Game screen: the squad's experience, each trooper's experience, kills, injuries and mission results, the doctrine points and the stars used
 = Tela do jogo: a experiência do esquadrão, a experiência, abates, ferimentos e resultados de missões de cada soldado, os pontos de doutrina e as estrelas usadas
 
@@ -54949,3 +54946,156 @@ Wiggentree bark
 = Casca de Wiggentree
 Flobberworm mucus
 = Muco de verme-cego
+
+# Omikron, Binary Domain and Iron Marines
+
+The GAMES file from the IAM folder. Seteks, magic rings and character attributes. Close the game first.
+= O arquivo GAMES da pasta IAM. Seteks, anéis mágicos e atributos do personagem. Feche o jogo antes.
+Game screen: seteks, magic rings and character attributes
+= Tela do jogo: seteks, anéis mágicos e atributos do personagem
+A playdata file from the savedata folder. Credits. Close the game first.
+= Um arquivo playdata da pasta savedata. Créditos. Feche o jogo antes.
+Game screen: credits
+= Tela do jogo: créditos
+The registry values of Iron Marines. Tech points and credits. Close the game first.
+= Os valores do registro do Iron Marines. Pontos de tecnologia e créditos. Feche o jogo antes.
+Game screen: tech points and credits
+= Tela do jogo: pontos de tecnologia e créditos
+Seteks
+= Seteks
+Magic rings
+= Anéis mágicos
+Body resistance
+= Resistência corporal
+Fight experience
+= Experiência de luta
+Saved games
+= Jogos salvos
+Newest save
+= Save mais recente
+Dan
+= Dan
+
+# Enslaved, Men of Valor and more
+
+The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Close the game first.
+= O arquivo game.ssv da pasta de um save. Dinheiro, munição, armadura e armas. Feche o jogo antes.
+Game screen: cash, ammo, armor and weapons
+= Tela do jogo: dinheiro, munição, armadura e armas
+The game.ssv file from the folder of a save. Mana, ammo, weapons and spells. Close the game first.
+= O arquivo game.ssv da pasta de um save. Mana, munição, armas e feitiços. Feche o jogo antes.
+Game screen: mana, ammo, weapons and spells
+= Tela do jogo: mana, munição, armas e feitiços
+The Save.usa file from a folder in Saves. Ammo. Close the game first.
+= O arquivo Save.usa de uma pasta em Saves. Munição. Feche o jogo antes.
+Save.usa in the folder of each save
+= Save.usa na pasta de cada save
+Pipe
+= Cano
+Bazooka
+= Bazuca
+Gas
+= Gás
+.308 rounds
+= Balas .308
+Jacket
+= Jaqueta
+Leg armor
+= Proteção de pernas
+Heavy helmet
+= Capacete pesado
+Heavy jacket
+= Jaqueta pesada
+Heavy leg armor
+= Proteção de pernas pesada
+Mana and ammo
+= Mana e munição
+Offensive mana
+= Mana ofensiva
+Defensive mana
+= Mana defensiva
+Storm Bow arrows
+= Flechas do Arco da Tempestade
+Phoenix Bow arrows
+= Flechas do Arco da Fênix
+Hellstaff ammo
+= Munição do Cajado Infernal
+Flying Fist
+= Punho Voador
+Hellstaff
+= Cajado Infernal
+Magic missiles
+= Mísseis mágicos
+Storm Bow
+= Arco da Tempestade
+Phoenix Bow
+= Arco da Fênix
+Firewall
+= Parede de Fogo
+Sphere of Annihilation
+= Esfera da Aniquilação
+Iron Doom
+= Perdição de Ferro
+Tome of Power
+= Tomo do Poder
+Ring of Repulsion
+= Anel de Repulsão
+Lightning Shield
+= Escudo de Relâmpagos
+Morph Ovum
+= Ovo da Metamorfose
+Meteor Swarm
+= Chuva de Meteoros
+Glock
+= Glock
+
+# Gothic
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= O arquivo do mundo em que você está, como WORLD.SAV, da pasta de um save. Atributos, pontos de aprendizado e itens. Feche o jogo primeiro.
+Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
+= Tela do jogo: atributos, experiência, pontos de aprendizado e itens do arquivo do mundo; as variáveis de script do SAVEDAT.SAV
+the world file and SAVEDAT.SAV in the folder of each save
+= o arquivo do mundo e SAVEDAT.SAV na pasta de cada save
+Torches
+= Tochas
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= O arquivo do mundo em que você está, como NEWWORLD.SAV, da pasta de um save. Atributos, pontos de aprendizado e itens. Feche o jogo primeiro.
+
+# Miasmata
+
+The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.
+= O arquivo saves.dat. Necessidades, remédios e o cantil de cada save. Feche o jogo antes.
+Game screen: needs, medicine and the canteen in every save
+= Tela do jogo: necessidades, remédios e o cantil de cada save
+Saved at
+= Salvo em
+Canteen
+= Cantil
+Basic Medicine
+= Remédio básico
+Extra Strength Medicine
+= Remédio extraforte
+Mental Stimulant
+= Estimulante mental
+Adrenaline Stimulant
+= Estimulante de adrenalina
+Clarity Tonic
+= Tônico da clareza
+Herculean Tonic
+= Tônico hercúleo
+Agent X
+= Agente X
+Agent Y
+= Agente Y
+Agent Z
+= Agente Z
+
+C:\\Program Files (x86)\\Groove Games\\Land of the Dead\\Saves
+= C:\Program Files (x86)\Groove Games\Land of the Dead\Saves
+
+Windows: the registry; Linux: ~/.config/unity3d
+= Windows: o Registro; Linux: ~/.config/unity3d
+
+Ironhide - Iron Marines.reg (exported for you)
+= Ironhide - Iron Marines.reg (exportado para você)

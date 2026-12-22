@@ -35993,9 +35993,6 @@ Game screen: the player's credits, written to all three places the save keeps th
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = ゲーム画面: インベントリ内のすべての武器、コスチューム、アクセサリー、弾丸、素材の数量 (アイテム名付き)。セーブは AES-256 で暗号化されたブロックで (新しいバージョンでは末尾に HMAC あり)、自動で開き、再び封じられます
 
-Game screen: the script variables of the save (chapter, quest and story flags) and the dialogue flags, edited in place; character attributes and items are in WORLD.SAV and are not covered
-= ゲーム画面: セーブのスクリプト変数 (チャプター、クエスト、ストーリーのフラグ) とダイアログのフラグをその場で編集します。キャラクターの能力値とアイテムは WORLD.SAV にあり、対象外です
-
 Game screen: the squad's experience, each trooper's experience, kills, injuries and mission results, the doctrine points and the stars used
 = ゲーム画面: 分隊の経験値、各隊員の経験値、撃破数、負傷、ミッション結果、教義ポイント、使用した星
 
@@ -55091,3 +55088,156 @@ Wiggentree bark
 = ウィゲンの木の皮
 Flobberworm mucus
 = レタス食い虫の粘液
+
+# Omikron, Binary Domain and Iron Marines
+
+The GAMES file from the IAM folder. Seteks, magic rings and character attributes. Close the game first.
+= IAM フォルダーの GAMES ファイル。セテク、マジックリング、キャラクターの能力値。先にゲームを閉じてください。
+Game screen: seteks, magic rings and character attributes
+= ゲーム画面: セテク、マジックリング、キャラクターの能力値
+A playdata file from the savedata folder. Credits. Close the game first.
+= savedata フォルダーの playdata ファイル。クレジット。先にゲームを閉じてください。
+Game screen: credits
+= ゲーム画面: クレジット
+The registry values of Iron Marines. Tech points and credits. Close the game first.
+= Iron Marines のレジストリ値。テックポイント、クレジット。先にゲームを閉じてください。
+Game screen: tech points and credits
+= ゲーム画面: テックポイント、クレジット
+Seteks
+= セテク
+Magic rings
+= マジックリング
+Body resistance
+= 肉体の耐久力
+Fight experience
+= 格闘経験
+Saved games
+= セーブの数
+Newest save
+= 最新のセーブ
+Dan
+= ダン
+
+# Enslaved, Men of Valor and more
+
+The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Close the game first.
+= セーブフォルダーの game.ssv ファイル。現金、弾薬、アーマー、武器。先にゲームを閉じてください。
+Game screen: cash, ammo, armor and weapons
+= ゲーム画面: 現金、弾薬、アーマー、武器
+The game.ssv file from the folder of a save. Mana, ammo, weapons and spells. Close the game first.
+= セーブフォルダーの game.ssv ファイル。マナ、弾薬、武器、呪文。先にゲームを閉じてください。
+Game screen: mana, ammo, weapons and spells
+= ゲーム画面: マナ、弾薬、武器、呪文
+The Save.usa file from a folder in Saves. Ammo. Close the game first.
+= Saves の中のフォルダーにある Save.usa ファイル。弾薬。先にゲームを閉じてください。
+Save.usa in the folder of each save
+= 各セーブフォルダーの Save.usa
+Pipe
+= 鉄パイプ
+Bazooka
+= バズーカ
+Gas
+= ガス
+.308 rounds
+= .308 弾
+Jacket
+= ジャケット
+Leg armor
+= レッグアーマー
+Heavy helmet
+= ヘビーヘルメット
+Heavy jacket
+= ヘビージャケット
+Heavy leg armor
+= ヘビーレッグアーマー
+Mana and ammo
+= マナと弾薬
+Offensive mana
+= 攻撃マナ
+Defensive mana
+= 防御マナ
+Storm Bow arrows
+= ストームボウの矢
+Phoenix Bow arrows
+= フェニックスボウの矢
+Hellstaff ammo
+= ヘルスタッフの弾薬
+Flying Fist
+= フライングフィスト
+Hellstaff
+= ヘルスタッフ
+Magic missiles
+= マジックミサイル
+Storm Bow
+= ストームボウ
+Phoenix Bow
+= フェニックスボウ
+Firewall
+= ファイアウォール
+Sphere of Annihilation
+= 消滅の球体
+Iron Doom
+= アイアンドゥーム
+Tome of Power
+= 力の書
+Ring of Repulsion
+= 斥力のリング
+Lightning Shield
+= ライトニングシールド
+Morph Ovum
+= 変身の卵
+Meteor Swarm
+= メテオスウォーム
+Glock
+= グロック
+
+# Gothic
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= セーブフォルダーにある、今いるワールドのファイル (WORLD.SAV など)。能力値、学習ポイント、アイテム。先にゲームを終了してください。
+Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
+= ゲーム画面: ワールドファイルの能力値、経験値、学習ポイント、アイテム。SAVEDAT.SAV のスクリプト変数
+the world file and SAVEDAT.SAV in the folder of each save
+= 各セーブフォルダーのワールドファイルと SAVEDAT.SAV
+Torches
+= たいまつ
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= セーブフォルダーにある、今いるワールドのファイル (NEWWORLD.SAV など)。能力値、学習ポイント、アイテム。先にゲームを終了してください。
+
+# Miasmata
+
+The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.
+= saves.dat ファイル。欲求、薬、各セーブの水筒。先にゲームを閉じてください。
+Game screen: needs, medicine and the canteen in every save
+= ゲーム画面: 欲求、薬、各セーブの水筒
+Saved at
+= 保存時点
+Canteen
+= 水筒
+Basic Medicine
+= 基本の薬
+Extra Strength Medicine
+= 強力な薬
+Mental Stimulant
+= 精神刺激薬
+Adrenaline Stimulant
+= アドレナリン刺激薬
+Clarity Tonic
+= 明晰のトニック
+Herculean Tonic
+= ヘラクレスのトニック
+Agent X
+= エージェント X
+Agent Y
+= エージェント Y
+Agent Z
+= エージェント Z
+
+C:\\Program Files (x86)\\Groove Games\\Land of the Dead\\Saves
+= C:\Program Files (x86)\Groove Games\Land of the Dead\Saves
+
+Windows: the registry; Linux: ~/.config/unity3d
+= Windows: レジストリ、Linux: ~/.config/unity3d
+
+Ironhide - Iron Marines.reg (exported for you)
+= Ironhide - Iron Marines.reg（自動で書き出し）

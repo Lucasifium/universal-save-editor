@@ -38,7 +38,24 @@ const AMMO: &str = "AmmoAmount";
 /// The items beyond the first.
 const COPIES: &str = "NumCopies";
 
-const GAMES: [Game; 12] = [
+const GAMES: [Game; 13] = [
+    Game {
+        kind: "Land of the Dead: Road to Fiddler's Green save",
+        versions: 126..=126,
+        player: &["JackSlade"],
+        values: &[],
+        carried: &[
+            ("Ammo", tx("Glock"), "GlockAmmunition", AMMO, Is(36)),
+            ("Ammo", "Revolver", "RevolverAmmunition", AMMO, Is(30)),
+            ("Ammo", "Shotgun", "ShotGunAmmunition", AMMO, Is(30)),
+            ("Ammo", "Hunting rifle", "RifleAmmunition", AMMO, Is(60)),
+            ("Ammo", "Sniper rifle", "SniperAmmunition", AMMO, Is(100)),
+            ("Ammo", "M16", "M16Ammunition", AMMO, Is(77)),
+            ("Ammo", "Grenades", "GrenadeAmmunition", AMMO, Is(4)),
+            ("Ammo", "Molotov cocktails", "MolotovAmmunition", AMMO, Is(10)),
+        ],
+        owned: true,
+    },
     Game {
         kind: "Unreal save",
         versions: 61..=69,

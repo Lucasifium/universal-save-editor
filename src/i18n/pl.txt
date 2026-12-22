@@ -35995,9 +35995,6 @@ Game screen: the player's credits, written to all three places the save keeps th
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = Ekran gry: ilość każdej broni, kostiumu, akcesorium, pocisku i materiału w ekwipunku, z nazwami przedmiotów. Zapis to bloki szyfrowane AES-256 (w nowszych wersjach z HMAC na końcu), otwierane i ponownie zapieczętowywane za Ciebie
 
-Game screen: the script variables of the save (chapter, quest and story flags) and the dialogue flags, edited in place; character attributes and items are in WORLD.SAV and are not covered
-= Ekran gry: zmienne skryptu zapisu (flagi rozdziałów, zadań i fabuły) oraz flagi dialogów, zmieniane w miejscu; atrybuty postaci i przedmioty są w WORLD.SAV i nie są obsługiwane
-
 Game screen: the squad's experience, each trooper's experience, kills, injuries and mission results, the doctrine points and the stars used
 = Ekran gry: doświadczenie oddziału, doświadczenie, zabójstwa, rany i wyniki misji każdego żołnierza, punkty doktryny i wykorzystane gwiazdki
 
@@ -54950,3 +54947,156 @@ Wiggentree bark
 = Kora z drzewa Wiggen
 Flobberworm mucus
 = Śluz gumochłona
+
+# Omikron, Binary Domain and Iron Marines
+
+The GAMES file from the IAM folder. Seteks, magic rings and character attributes. Close the game first.
+= Plik GAMES z folderu IAM. Seteki, magiczne pierścienie i atrybuty postaci. Najpierw zamknij grę.
+Game screen: seteks, magic rings and character attributes
+= Ekran gry: seteki, magiczne pierścienie i atrybuty postaci
+A playdata file from the savedata folder. Credits. Close the game first.
+= Plik playdata z folderu savedata. Kredyty. Najpierw zamknij grę.
+Game screen: credits
+= Ekran gry: kredyty
+The registry values of Iron Marines. Tech points and credits. Close the game first.
+= Wartości rejestru gry Iron Marines. Punkty technologii i kredyty. Najpierw zamknij grę.
+Game screen: tech points and credits
+= Ekran gry: punkty technologii i kredyty
+Seteks
+= Seteki
+Magic rings
+= Magiczne pierścienie
+Body resistance
+= Odporność ciała
+Fight experience
+= Doświadczenie w walce
+Saved games
+= Zapisane gry
+Newest save
+= Najnowszy zapis
+Dan
+= Dan
+
+# Enslaved, Men of Valor and more
+
+The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Close the game first.
+= Plik game.ssv z folderu zapisu. Gotówka, amunicja, pancerz i broń. Najpierw zamknij grę.
+Game screen: cash, ammo, armor and weapons
+= Ekran gry: gotówka, amunicja, pancerz i broń
+The game.ssv file from the folder of a save. Mana, ammo, weapons and spells. Close the game first.
+= Plik game.ssv z folderu zapisu. Mana, amunicja, broń i zaklęcia. Najpierw zamknij grę.
+Game screen: mana, ammo, weapons and spells
+= Ekran gry: mana, amunicja, broń i zaklęcia
+The Save.usa file from a folder in Saves. Ammo. Close the game first.
+= Plik Save.usa z folderu w Saves. Amunicja. Najpierw zamknij grę.
+Save.usa in the folder of each save
+= Save.usa w folderze każdego zapisu
+Pipe
+= Rura
+Bazooka
+= Bazooka
+Gas
+= Gaz
+.308 rounds
+= Naboje .308
+Jacket
+= Kurtka
+Leg armor
+= Ochrona nóg
+Heavy helmet
+= Ciężki hełm
+Heavy jacket
+= Ciężka kurtka
+Heavy leg armor
+= Ciężka ochrona nóg
+Mana and ammo
+= Mana i amunicja
+Offensive mana
+= Mana ofensywna
+Defensive mana
+= Mana defensywna
+Storm Bow arrows
+= Strzały do Łuku Burzy
+Phoenix Bow arrows
+= Strzały do Łuku Feniksa
+Hellstaff ammo
+= Amunicja do Piekielnego Kostura
+Flying Fist
+= Latająca Pięść
+Hellstaff
+= Piekielny Kostur
+Magic missiles
+= Magiczne pociski
+Storm Bow
+= Łuk Burzy
+Phoenix Bow
+= Łuk Feniksa
+Firewall
+= Ściana Ognia
+Sphere of Annihilation
+= Sfera Zagłady
+Iron Doom
+= Żelazna Zagłada
+Tome of Power
+= Księga Mocy
+Ring of Repulsion
+= Pierścień Odpychania
+Lightning Shield
+= Tarcza Błyskawic
+Morph Ovum
+= Jajo Przemiany
+Meteor Swarm
+= Rój Meteorów
+Glock
+= Glock
+
+# Gothic
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= Plik świata, w którym jesteś, np. WORLD.SAV, z folderu zapisu. Atrybuty, punkty nauki i przedmioty. Najpierw zamknij grę.
+Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
+= Ekran gry: atrybuty, doświadczenie, punkty nauki i przedmioty z pliku świata; zmienne skryptów z SAVEDAT.SAV
+the world file and SAVEDAT.SAV in the folder of each save
+= plik świata i SAVEDAT.SAV w folderze każdego zapisu
+Torches
+= Pochodnie
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= Plik świata, w którym jesteś, np. NEWWORLD.SAV, z folderu zapisu. Atrybuty, punkty nauki i przedmioty. Najpierw zamknij grę.
+
+# Miasmata
+
+The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.
+= Plik saves.dat. Potrzeby, leki i manierka w każdym zapisie. Najpierw zamknij grę.
+Game screen: needs, medicine and the canteen in every save
+= Ekran gry: potrzeby, leki i manierka w każdym zapisie
+Saved at
+= Zapisano
+Canteen
+= Manierka
+Basic Medicine
+= Podstawowy lek
+Extra Strength Medicine
+= Mocny lek
+Mental Stimulant
+= Stymulant umysłu
+Adrenaline Stimulant
+= Stymulant adrenaliny
+Clarity Tonic
+= Tonik jasności
+Herculean Tonic
+= Tonik Herkulesa
+Agent X
+= Czynnik X
+Agent Y
+= Czynnik Y
+Agent Z
+= Czynnik Z
+
+C:\\Program Files (x86)\\Groove Games\\Land of the Dead\\Saves
+= C:\Program Files (x86)\Groove Games\Land of the Dead\Saves
+
+Windows: the registry; Linux: ~/.config/unity3d
+= Windows: rejestr; Linux: ~/.config/unity3d
+
+Ironhide - Iron Marines.reg (exported for you)
+= Ironhide - Iron Marines.reg (eksportowany za ciebie)

@@ -35995,9 +35995,6 @@ Game screen: the player's credits, written to all three places the save keeps th
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = Oyun ekranı: envanterdeki her silahın, kostümün, aksesuarın, merminin ve malzemenin miktarı, eşya adlarıyla. Kayıt, AES-256 şifreli bloklardan oluşur (yeni sürümlerde sonunda bir HMAC ile), sizin için açılır ve yeniden mühürlenir
 
-Game screen: the script variables of the save (chapter, quest and story flags) and the dialogue flags, edited in place; character attributes and items are in WORLD.SAV and are not covered
-= Oyun ekranı: kaydın betik değişkenleri (bölüm, görev ve hikâye bayrakları) ile diyalog bayrakları, yerinde düzenlenir; karakter nitelikleri ve eşyalar WORLD.SAV içindedir ve kapsanmaz
-
 Game screen: the squad's experience, each trooper's experience, kills, injuries and mission results, the doctrine points and the stars used
 = Oyun ekranı: takımın deneyimi, her askerin deneyimi, öldürmeleri, yaralanmaları ve görev sonuçları, doktrin puanları ve kullanılan yıldızlar
 
@@ -54947,3 +54944,156 @@ Wiggentree bark
 = Wiggentree kabuğu
 Flobberworm mucus
 = Flobberworm sümüğü
+
+# Omikron, Binary Domain and Iron Marines
+
+The GAMES file from the IAM folder. Seteks, magic rings and character attributes. Close the game first.
+= IAM klasöründeki GAMES dosyası. Setek, sihirli yüzükler ve karakter özellikleri. Önce oyunu kapat.
+Game screen: seteks, magic rings and character attributes
+= Oyun ekranı: setek, sihirli yüzükler ve karakter özellikleri
+A playdata file from the savedata folder. Credits. Close the game first.
+= savedata klasöründeki bir playdata dosyası. Krediler. Önce oyunu kapat.
+Game screen: credits
+= Oyun ekranı: krediler
+The registry values of Iron Marines. Tech points and credits. Close the game first.
+= Iron Marines'in kayıt defteri değerleri. Teknoloji puanları ve krediler. Önce oyunu kapat.
+Game screen: tech points and credits
+= Oyun ekranı: teknoloji puanları ve krediler
+Seteks
+= Setek
+Magic rings
+= Sihirli yüzükler
+Body resistance
+= Beden direnci
+Fight experience
+= Dövüş deneyimi
+Saved games
+= Kayıtlı oyunlar
+Newest save
+= En yeni kayıt
+Dan
+= Dan
+
+# Enslaved, Men of Valor and more
+
+The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Close the game first.
+= Bir kaydın klasöründeki game.ssv dosyası. Nakit, cephane, zırh ve silahlar. Önce oyunu kapat.
+Game screen: cash, ammo, armor and weapons
+= Oyun ekranı: nakit, cephane, zırh ve silahlar
+The game.ssv file from the folder of a save. Mana, ammo, weapons and spells. Close the game first.
+= Bir kaydın klasöründeki game.ssv dosyası. Mana, cephane, silahlar ve büyüler. Önce oyunu kapat.
+Game screen: mana, ammo, weapons and spells
+= Oyun ekranı: mana, cephane, silahlar ve büyüler
+The Save.usa file from a folder in Saves. Ammo. Close the game first.
+= Saves içindeki bir klasörün Save.usa dosyası. Cephane. Önce oyunu kapat.
+Save.usa in the folder of each save
+= Her kaydın klasöründeki Save.usa
+Pipe
+= Boru
+Bazooka
+= Bazuka
+Gas
+= Gaz
+.308 rounds
+= .308 mermileri
+Jacket
+= Ceket
+Leg armor
+= Bacak zırhı
+Heavy helmet
+= Ağır kask
+Heavy jacket
+= Ağır ceket
+Heavy leg armor
+= Ağır bacak zırhı
+Mana and ammo
+= Mana ve mermi
+Offensive mana
+= Saldırı manası
+Defensive mana
+= Savunma manası
+Storm Bow arrows
+= Fırtına Yayı okları
+Phoenix Bow arrows
+= Anka Yayı okları
+Hellstaff ammo
+= Cehennem Asası mermisi
+Flying Fist
+= Uçan Yumruk
+Hellstaff
+= Cehennem Asası
+Magic missiles
+= Büyülü füzeler
+Storm Bow
+= Fırtına Yayı
+Phoenix Bow
+= Anka Yayı
+Firewall
+= Ateş Duvarı
+Sphere of Annihilation
+= Yok Oluş Küresi
+Iron Doom
+= Demir Kıyamet
+Tome of Power
+= Güç Kitabı
+Ring of Repulsion
+= İtme Yüzüğü
+Lightning Shield
+= Yıldırım Kalkanı
+Morph Ovum
+= Dönüşüm Yumurtası
+Meteor Swarm
+= Meteor Sürüsü
+Glock
+= Glock
+
+# Gothic
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= Bir kaydın klasöründen, bulunduğun dünyanın dosyası (örneğin WORLD.SAV). Nitelikler, öğrenme puanları ve eşyalar. Önce oyunu kapat.
+Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
+= Oyun ekranı: dünya dosyasındaki nitelikler, deneyim, öğrenme puanları ve eşyalar; SAVEDAT.SAV içindeki betik değişkenleri
+the world file and SAVEDAT.SAV in the folder of each save
+= her kaydın klasöründeki dünya dosyası ve SAVEDAT.SAV
+Torches
+= Meşaleler
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= Bir kaydın klasöründen, bulunduğun dünyanın dosyası (örneğin NEWWORLD.SAV). Nitelikler, öğrenme puanları ve eşyalar. Önce oyunu kapat.
+
+# Miasmata
+
+The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.
+= saves.dat dosyası. Ihtiyaçlar, ilaçlar ve her kayıttaki matara. Önce oyunu kapat.
+Game screen: needs, medicine and the canteen in every save
+= Oyun ekranı: ihtiyaçlar, ilaçlar ve her kayıttaki matara
+Saved at
+= Kayıt anı
+Canteen
+= Matara
+Basic Medicine
+= Temel İlaç
+Extra Strength Medicine
+= Ekstra Güçlü İlaç
+Mental Stimulant
+= Zihin Uyarıcı
+Adrenaline Stimulant
+= Adrenalin Uyarıcı
+Clarity Tonic
+= Berraklık Toniği
+Herculean Tonic
+= Herkül Toniği
+Agent X
+= Ajan X
+Agent Y
+= Ajan Y
+Agent Z
+= Ajan Z
+
+C:\\Program Files (x86)\\Groove Games\\Land of the Dead\\Saves
+= C:\Program Files (x86)\Groove Games\Land of the Dead\Saves
+
+Windows: the registry; Linux: ~/.config/unity3d
+= Windows: kayıt defteri; Linux: ~/.config/unity3d
+
+Ironhide - Iron Marines.reg (exported for you)
+= Ironhide - Iron Marines.reg (sizin için dışa aktarılır)

@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Miasmata: new screen for needs, medicine and the canteen.
+- Gothic and Gothic II: attributes, experience, learning points and item counts can now be edited in the world file of a save.
+- Kingpin: Life of Crime, Heretic II and Land of the Dead: Road to Fiddler's Green: new screens for ammo and what you carry.
+- Omikron: The Nomad Soul, Binary Domain and Iron Marines: new screens.
 - Harry Potter and the Chamber of Secrets: new screen for health, beans, potions and house points.
 - Enslaved: Odyssey to the West, Men of Valor, Unreal Tournament 2003, Steel Rats and Epistory: new screens.
 - NecroVision: Lost Company, Unreal Tournament 2004 and The LEGO NINJAGO Movie Video Game: new screens.

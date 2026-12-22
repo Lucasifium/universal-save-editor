@@ -35999,9 +35999,6 @@ Game screen: the player's credits, written to all three places the save keeps th
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = 游戏界面：物品栏中每件武器、服装、饰品、子弹和材料的数量，并带物品名称。存档为 AES-256 加密区块（较新版本末尾带有 HMAC），会为你打开并重新封装
 
-Game screen: the script variables of the save (chapter, quest and story flags) and the dialogue flags, edited in place; character attributes and items are in WORLD.SAV and are not covered
-= 游戏界面：存档的脚本变量（章节、任务和剧情标志）以及对话标志，就地编辑；角色属性和物品位于 WORLD.SAV 中，不在涵盖范围内
-
 Game screen: the squad's experience, each trooper's experience, kills, injuries and mission results, the doctrine points and the stars used
 = 游戏界面：小队的经验、每名士兵的经验、击杀数、受伤情况和任务结果、教义点数以及已使用的星级
 
@@ -54941,3 +54938,156 @@ Wiggentree bark
 = 威根树皮
 Flobberworm mucus
 = 弗洛伯毛虫黏液
+
+# Omikron, Binary Domain and Iron Marines
+
+The GAMES file from the IAM folder. Seteks, magic rings and character attributes. Close the game first.
+= IAM 文件夹中的 GAMES 文件。塞特克、魔法戒指和角色属性。请先关闭游戏。
+Game screen: seteks, magic rings and character attributes
+= 游戏界面：塞特克、魔法戒指和角色属性
+A playdata file from the savedata folder. Credits. Close the game first.
+= savedata 文件夹中的 playdata 文件。信用点。请先关闭游戏。
+Game screen: credits
+= 游戏界面：信用点
+The registry values of Iron Marines. Tech points and credits. Close the game first.
+= Iron Marines 的注册表值。科技点和信用点。请先关闭游戏。
+Game screen: tech points and credits
+= 游戏界面：科技点和信用点
+Seteks
+= 塞特克
+Magic rings
+= 魔法戒指
+Body resistance
+= 身体抗性
+Fight experience
+= 格斗经验
+Saved games
+= 存档数
+Newest save
+= 最新存档
+Dan
+= 丹
+
+# Enslaved, Men of Valor and more
+
+The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Close the game first.
+= 存档文件夹中的 game.ssv 文件。现金、弹药、护甲和武器。请先关闭游戏。
+Game screen: cash, ammo, armor and weapons
+= 游戏界面：现金、弹药、护甲和武器
+The game.ssv file from the folder of a save. Mana, ammo, weapons and spells. Close the game first.
+= 存档文件夹中的 game.ssv 文件。法力、弹药、武器和法术。请先关闭游戏。
+Game screen: mana, ammo, weapons and spells
+= 游戏界面：法力、弹药、武器和法术
+The Save.usa file from a folder in Saves. Ammo. Close the game first.
+= Saves 中某个文件夹里的 Save.usa 文件。弹药。请先关闭游戏。
+Save.usa in the folder of each save
+= 每个存档文件夹中的 Save.usa
+Pipe
+= 铁管
+Bazooka
+= 火箭筒
+Gas
+= 燃气
+.308 rounds
+= .308 子弹
+Jacket
+= 护甲夹克
+Leg armor
+= 腿部护甲
+Heavy helmet
+= 重型头盔
+Heavy jacket
+= 重型护甲夹克
+Heavy leg armor
+= 重型腿部护甲
+Mana and ammo
+= 法力与弹药
+Offensive mana
+= 攻击法力
+Defensive mana
+= 防御法力
+Storm Bow arrows
+= 风暴弓箭矢
+Phoenix Bow arrows
+= 凤凰弓箭矢
+Hellstaff ammo
+= 地狱法杖弹药
+Flying Fist
+= 飞拳
+Hellstaff
+= 地狱法杖
+Magic missiles
+= 魔法飞弹
+Storm Bow
+= 风暴弓
+Phoenix Bow
+= 凤凰弓
+Firewall
+= 火墙
+Sphere of Annihilation
+= 湮灭之球
+Iron Doom
+= 钢铁末日
+Tome of Power
+= 力量之书
+Ring of Repulsion
+= 斥力之环
+Lightning Shield
+= 闪电护盾
+Morph Ovum
+= 变形之卵
+Meteor Swarm
+= 流星群
+Glock
+= 格洛克手枪
+
+# Gothic
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= 存档文件夹中你所在世界的文件，例如 WORLD.SAV。属性、学习点和物品。请先关闭游戏。
+Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
+= 游戏界面：世界文件中的属性、经验、学习点和物品；SAVEDAT.SAV 中的脚本变量
+the world file and SAVEDAT.SAV in the folder of each save
+= 每个存档文件夹中的世界文件和 SAVEDAT.SAV
+Torches
+= 火把
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= 存档文件夹中你所在世界的文件，例如 NEWWORLD.SAV。属性、学习点和物品。请先关闭游戏。
+
+# Miasmata
+
+The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.
+= saves.dat 文件。需求、药品和每个存档中的水壶。请先关闭游戏。
+Game screen: needs, medicine and the canteen in every save
+= 游戏界面：需求、药品和每个存档中的水壶
+Saved at
+= 保存于
+Canteen
+= 水壶
+Basic Medicine
+= 基础药品
+Extra Strength Medicine
+= 强效药品
+Mental Stimulant
+= 精神兴奋剂
+Adrenaline Stimulant
+= 肾上腺素兴奋剂
+Clarity Tonic
+= 清明药剂
+Herculean Tonic
+= 大力神药剂
+Agent X
+= 药剂 X
+Agent Y
+= 药剂 Y
+Agent Z
+= 药剂 Z
+
+C:\\Program Files (x86)\\Groove Games\\Land of the Dead\\Saves
+= C:\Program Files (x86)\Groove Games\Land of the Dead\Saves
+
+Windows: the registry; Linux: ~/.config/unity3d
+= Windows：注册表；Linux：~/.config/unity3d
+
+Ironhide - Iron Marines.reg (exported for you)
+= Ironhide - Iron Marines.reg（自动导出）

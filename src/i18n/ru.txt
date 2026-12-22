@@ -35995,9 +35995,6 @@ Game screen: the player's credits, written to all three places the save keeps th
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = Экран игры: количество каждого оружия, костюма, аксессуара, пули и материала в инвентаре, с названиями предметов. Сохранение состоит из блоков, зашифрованных AES-256 (в новых версиях с HMAC в конце), и открывается и снова запечатывается за вас
 
-Game screen: the script variables of the save (chapter, quest and story flags) and the dialogue flags, edited in place; character attributes and items are in WORLD.SAV and are not covered
-= Экран игры: переменные скриптов сохранения (флаги глав, заданий и сюжета) и флаги диалогов, изменяются на месте; атрибуты и предметы персонажей находятся в WORLD.SAV и не охвачены
-
 Game screen: the squad's experience, each trooper's experience, kills, injuries and mission results, the doctrine points and the stars used
 = Экран игры: опыт отряда, опыт, убийства, ранения и результаты миссий каждого бойца, очки доктрины и использованные звёзды
 
@@ -54947,3 +54944,156 @@ Wiggentree bark
 = Кора рябины «Вигген»
 Flobberworm mucus
 = Слизь флоббер-червя
+
+# Omikron, Binary Domain and Iron Marines
+
+The GAMES file from the IAM folder. Seteks, magic rings and character attributes. Close the game first.
+= Файл GAMES из папки IAM. Сетеки, магические кольца и характеристики персонажа. Сначала закройте игру.
+Game screen: seteks, magic rings and character attributes
+= Экран игры: сетеки, магические кольца и характеристики персонажа
+A playdata file from the savedata folder. Credits. Close the game first.
+= Файл playdata из папки savedata. Кредиты. Сначала закройте игру.
+Game screen: credits
+= Экран игры: кредиты
+The registry values of Iron Marines. Tech points and credits. Close the game first.
+= Значения реестра Iron Marines. Очки технологий и кредиты. Сначала закройте игру.
+Game screen: tech points and credits
+= Экран игры: очки технологий и кредиты
+Seteks
+= Сетеки
+Magic rings
+= Магические кольца
+Body resistance
+= Стойкость тела
+Fight experience
+= Опыт рукопашного боя
+Saved games
+= Сохранённые игры
+Newest save
+= Последнее сохранение
+Dan
+= Дэн
+
+# Enslaved, Men of Valor and more
+
+The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Close the game first.
+= Файл game.ssv из папки сохранения. Деньги, боеприпасы, броня и оружие. Сначала закройте игру.
+Game screen: cash, ammo, armor and weapons
+= Экран игры: деньги, боеприпасы, броня и оружие
+The game.ssv file from the folder of a save. Mana, ammo, weapons and spells. Close the game first.
+= Файл game.ssv из папки сохранения. Мана, боеприпасы, оружие и заклинания. Сначала закройте игру.
+Game screen: mana, ammo, weapons and spells
+= Экран игры: мана, боеприпасы, оружие и заклинания
+The Save.usa file from a folder in Saves. Ammo. Close the game first.
+= Файл Save.usa из папки внутри Saves. Боеприпасы. Сначала закройте игру.
+Save.usa in the folder of each save
+= Save.usa в папке каждого сохранения
+Pipe
+= Труба
+Bazooka
+= Базука
+Gas
+= Газ
+.308 rounds
+= Патроны .308
+Jacket
+= Куртка
+Leg armor
+= Защита ног
+Heavy helmet
+= Тяжёлый шлем
+Heavy jacket
+= Тяжёлая куртка
+Heavy leg armor
+= Тяжёлая защита ног
+Mana and ammo
+= Мана и боеприпасы
+Offensive mana
+= Атакующая мана
+Defensive mana
+= Защитная мана
+Storm Bow arrows
+= Стрелы для Штормового лука
+Phoenix Bow arrows
+= Стрелы для Лука феникса
+Hellstaff ammo
+= Заряды Адского посоха
+Flying Fist
+= Летящий кулак
+Hellstaff
+= Адский посох
+Magic missiles
+= Магические снаряды
+Storm Bow
+= Штормовой лук
+Phoenix Bow
+= Лук феникса
+Firewall
+= Огненная стена
+Sphere of Annihilation
+= Сфера уничтожения
+Iron Doom
+= Железный рок
+Tome of Power
+= Том силы
+Ring of Repulsion
+= Кольцо отталкивания
+Lightning Shield
+= Щит молний
+Morph Ovum
+= Яйцо превращения
+Meteor Swarm
+= Метеоритный рой
+Glock
+= Глок
+
+# Gothic
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= Файл мира, в котором вы находитесь, например WORLD.SAV, из папки сохранения. Характеристики, очки обучения и предметы. Сначала закройте игру.
+Game screen: attributes, experience, learning points and items from the world file; the script variables of SAVEDAT.SAV
+= Экран игры: характеристики, опыт, очки обучения и предметы из файла мира; переменные скриптов из SAVEDAT.SAV
+the world file and SAVEDAT.SAV in the folder of each save
+= файл мира и SAVEDAT.SAV в папке каждого сохранения
+Torches
+= Факелы
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
+= Файл мира, в котором вы находитесь, например NEWWORLD.SAV, из папки сохранения. Характеристики, очки обучения и предметы. Сначала закройте игру.
+
+# Miasmata
+
+The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.
+= Файл saves.dat. Потребности, лекарства и фляга в каждом сохранении. Сначала закройте игру.
+Game screen: needs, medicine and the canteen in every save
+= Экран игры: потребности, лекарства и фляга в каждом сохранении
+Saved at
+= Сохранено
+Canteen
+= Фляга
+Basic Medicine
+= Простое лекарство
+Extra Strength Medicine
+= Сильное лекарство
+Mental Stimulant
+= Ментальный стимулятор
+Adrenaline Stimulant
+= Адреналиновый стимулятор
+Clarity Tonic
+= Тоник ясности
+Herculean Tonic
+= Геркулесов тоник
+Agent X
+= Агент X
+Agent Y
+= Агент Y
+Agent Z
+= Агент Z
+
+C:\\Program Files (x86)\\Groove Games\\Land of the Dead\\Saves
+= C:\Program Files (x86)\Groove Games\Land of the Dead\Saves
+
+Windows: the registry; Linux: ~/.config/unity3d
+= Windows: реестр; Linux: ~/.config/unity3d
+
+Ironhide - Iron Marines.reg (exported for you)
+= Ironhide - Iron Marines.reg (экспортируется за вас)

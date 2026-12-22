@@ -1009,4 +1009,11 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Steel Rats", "action"),
     ("Epistory - Typing Chronicles", "action"),
     ("Harry Potter and the Chamber of Secrets", "action"),
+    ("Omikron: The Nomad Soul", "action"),
+    ("Binary Domain", "shooter"),
+    ("Iron Marines", "strategy"),
+    ("Kingpin: Life of Crime", "shooter"),
+    ("Heretic II", "action"),
+    ("Land of the Dead: Road to Fiddler's Green", "shooter"),
+    ("Miasmata", "survival"),
 ];
