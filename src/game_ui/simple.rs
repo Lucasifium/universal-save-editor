@@ -1502,6 +1502,13 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn an_entry_is_found_by_a_text_with_slashes() {
+        let root = json!({"bag": [{"item": "/Game/Hat", "n": 1}, {"item": "/Game/Money", "n": 7}]});
+        assert_eq!(resolve(&root, "/bag/=?item=~1Game~1Money/n"), "/bag/1/n");
+        assert!(root.pointer(&resolve(&root, "/bag/=?item=~1Game~1Rope/n")).is_none());
+    }
+
+    #[test]
     fn a_dollar_step_is_the_last_entry() {
         let many = json!({"days": [{"cash": 1}, {"cash": 2}]});
         let one = json!({"days": {"cash": 1}});
