@@ -500,7 +500,7 @@ fn in_step(p: &mut Vec<u8>, touched: &[usize]) {
         let goals = checklist(&s).unwrap_or_default();
         tally |= goals.iter().any(|g| touched.contains(&g.done));
         let mut goal = |label: &str, met: bool| {
-            if let Some(g) = goals.iter().find(|g| g.label == label).filter(|g| (s.int(g.done) != 0) != met) {
+            if let Some(g) = goals.iter().find(|g| g.label == label).filter(|g| (s.int(g.done) != 0) != met && !touched.contains(&g.done)) {
                 puts.push((g.done, met.into()));
                 tally = true;
             }
@@ -690,6 +690,9 @@ pub fn parse(p: &[u8]) -> Option<TreeDoc> {
                 _ => continue,
             };
             b.tick(&["Checklist", group, name, "Done"], g.done, Kind::U32, 0);
+            // The completion is worked out from these, and finding all of a collectible ticks its entry.
+            b.moves(&["Checklist", group, name, "Done"]);
+            b.follows(&["Checklist", group, name, "Done"]);
         }
     }
     for (label, name) in STATISTICS {

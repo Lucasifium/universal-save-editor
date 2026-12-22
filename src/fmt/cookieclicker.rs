@@ -121,12 +121,6 @@ pub fn pack(wrap: &Wrap, plain: &[u8], json: &[u8]) -> Vec<u8> {
             *t = patch(t, Some(n));
         }
     }
-    // keep "baked this run" at least what is in the bank
-    if let (Ok(c), Ok(e)) = (stats[0].parse::<f64>(), stats[1].parse::<f64>()) {
-        if c > e {
-            stats[1] = stats[0].clone();
-        }
-    }
     parts[4] = stats.join(";");
     let mut ents: Vec<String> = parts[5].split(';').map(|x| x.to_string()).collect();
     for (name, e) in BUILDINGS.iter().zip(ents.iter_mut()) {
@@ -141,12 +135,7 @@ pub fn pack(wrap: &Wrap, plain: &[u8], json: &[u8]) -> Vec<u8> {
         t[0] = patch(&t[0], owned);
         t[1] = patch(&t[1], bought);
         t[3] = patch(&t[3], level);
-        // the game's counters of bought and highest owned never trail the amount owned
-        if let (Ok(a), Ok(bt)) = (t[0].parse::<f64>(), t[1].parse::<f64>()) {
-            if bt < a {
-                t[1] = t[0].clone();
-            }
-        }
+        // the game's counter of the highest amount owned, which isn't shown, never trails it
         if t.len() > 6 {
             if let (Ok(a), Ok(h)) = (t[0].parse::<f64>(), t[6].parse::<f64>()) {
                 if h < a {
@@ -201,6 +190,8 @@ mod tests {
         assert_eq!(v2["Cookie Clicker"]["cookies"], json!(1e30));
         assert_eq!(v2["Cookie Clicker"]["buildings"]["Farm"]["owned"], json!(500));
         assert!(String::from_utf8_lossy(&plain2).contains("1e+30"));
-        assert_eq!(v2["Cookie Clicker"]["buildings"]["Farm"]["bought"], json!(500));
+        // Only what was asked for: the bank may hold more than was ever baked.
+        assert_eq!(v2["Cookie Clicker"]["buildings"]["Farm"]["bought"], v["Cookie Clicker"]["buildings"]["Farm"]["bought"]);
+        assert_eq!(v2["Cookie Clicker"]["cookiesEarned"], v["Cookie Clicker"]["cookiesEarned"]);
     }
 }

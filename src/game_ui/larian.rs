@@ -392,7 +392,7 @@ fn bg3_story(ui: &mut Ui, cx: &mut GameCtx, _accent: Color32) {
     let total: usize = flags.iter().map(|f| f.1.len()).sum();
     let on: usize = flags.iter().map(|(s, ks)| ks.iter().filter(|k| cx.flag(&path(s, k))).count()).sum();
     let changed: usize = flags.iter().map(|(s, ks)| ks.iter().filter(|k| cx.modified(&path(s, k))).count()).sum();
-    let unnamed = cx.int("/Story flags unnamed").unwrap_or(0);
+    let unnamed = cx.int("/Story flags in all").map_or(0, |n| n.saturating_sub(total as i64));
     let warn = theme_fg(ui, crate::theme::WARN);
     panel(ui, &trf("Story flags ({0})", &[&total]), |ui| super::screens2::story_guard(ui, |ui| {
         ui.label(trf("{0} named flags, {1} of them on.", &[&total, &on]));
