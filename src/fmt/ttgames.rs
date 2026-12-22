@@ -71,7 +71,14 @@ pub fn find_all(root: &serde_json::Value, name: &str) -> Vec<String> {
 
 /// A GVAS save that keeps the studs wallet is this game's.
 pub fn is_lego(root: &serde_json::Value) -> bool {
-    !find_all(root, "StudsCollected").is_empty()
+    match root {
+        serde_json::Value::Object(m) => m.iter().any(|(k, v)| {
+            let studs = k.strip_prefix("StudsCollected").is_some_and(|rest| rest.is_empty() || rest.starts_with(" (") && rest.ends_with(')'));
+            studs && !v.is_object() && !v.is_array() || is_lego(v)
+        }),
+        serde_json::Value::Array(a) => a.iter().any(is_lego),
+        _ => false,
+    }
 }
 
 pub fn close(data: &[u8]) -> Vec<u8> {

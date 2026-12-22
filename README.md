@@ -43,7 +43,7 @@ More detail is in the [reference](help/reference.md).
 - **Cairn:** add items and infusions, and edit the backpack, piton belt and chalk pouch.
 - **Terraria:** a character editor and a world map editor. Paint blocks, walls and liquids on the map.
 - **Stellaris:** a galaxy map you can click and zoom. Change planets, add or cut hyperlanes, and edit resources and leaders.
-- **Oxygen Not Included:** paint elements, temperature and mass on the map, and edit duplicants and rockets.
+- **Oxygen Not Included:** paint elements, temperature and mass on the map, change duplicants' traits, skills and needs, and get the best out of every geyser.
 - **RimWorld:** colonists' skills, traits and health, and every resource stack.
 - **Stardew Valley:** skills, friendships, backpack, recipes, collections and Community Center bundles.
 - **Onimusha: Way of the Sword:** slots, red souls, items, charms, and unlocks for sword looks and outfits.

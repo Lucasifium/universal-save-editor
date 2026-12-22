@@ -747,6 +747,928 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# ARK: Survival Evolved
+
+Game screen: every survivor's stat levels and inventory, tamed creatures' wild and tamed levels and imprint, and the stacks in every storage box, with items added by name and a Max crafting materials button. The character file has stat levels, engram points and every engram
+= 게임 화면: 모든 생존자의 능력치 레벨과 인벤토리, 길들인 생물의 야생 및 길들인 뒤 레벨과 각인, 모든 보관함의 묶음. 이름으로 아이템을 추가하고 제작 재료를 최대로 채우는 버튼이 있습니다. 캐릭터 파일에서는 능력치 레벨, 엔그램 포인트, 모든 엔그램을 편집합니다
+
+ARK: Survival Evolved
+= ARK: Survival Evolved
+
+Base game
+= 기본 게임
+
+Creatures
+= 생물
+
+Engram points
+= 엔그램 포인트
+
+Engrams
+= 엔그램
+
+Every engram is learned.
+= 모든 엔그램을 배웠습니다.
+
+Imprint (%)
+= 각인 (%)
+
+Learn every engram
+= 모든 엔그램 배우기
+
+Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
+= 포인트로 배우는 모든 맵의 엔그램을 전부 배웁니다. 테크 엔그램은 여전히 보스에게서 얻습니다.
+
+Level {0}, {1} points
+= 레벨 {0}, {1}포인트
+
+Levels put into each stat. Your level stays the same. LocalPlayer.arkprofile keeps its own copy, used when you respawn.
+= 각 능력치에 넣은 레벨입니다. 내 레벨은 그대로입니다. LocalPlayer.arkprofile에는 따로 사본이 있으며, 부활할 때 쓰입니다.
+
+Levels put into each stat. Your level stays the same. The world file has its own copy for as long as you're alive there.
+= 각 능력치에 넣은 레벨입니다. 내 레벨은 그대로입니다. 그 월드에서 살아 있는 동안에는 월드 파일에도 따로 사본이 있습니다.
+
+New items go to {0}.
+= 새 아이템은 {0}에게 들어갑니다.
+
+Nothing matches the filter.
+= 필터에 맞는 항목이 없습니다.
+
+Raises every stack of wood, thatch, metal, hide and other plain materials to the game's stack size, in your inventory and in storage. Single pieces, Element and boss tributes are left alone.
+= 나무, 짚, 금속, 가죽 등 일반 재료 묶음을 인벤토리와 보관함 모두에서 게임의 최대 묶음 수까지 채웁니다. 낱개, 엘리먼트, 보스 공물은 그대로 둡니다.
+
+Survivors
+= 생존자
+
+Tamed creatures
+= 길들인 생물
+
+Tamed levels
+= 길들인 뒤 레벨
+
+Tick the ones to learn. They cost no points.
+= 배울 엔그램을 체크하세요. 포인트는 들지 않습니다.
+
+Wild levels
+= 야생 레벨
+
+box or item name
+= 상자 또는 아이템 이름
+
+creature name
+= 생물 이름
+
+engram name
+= 엔그램 이름
+
+{0} learned
+= {0}개 배움
+
+# Core Keeper
+
+Bag and lantern
+= 가방과 랜턴
+
+Character type
+= 캐릭터 유형
+
+Click a slot to put an item in it or change it. The first ten are the hotbar. Leave the world before you edit, or the game writes over it.
+= 칸을 클릭하면 아이템을 넣거나 바꿀 수 있습니다. 처음 10칸은 단축 바입니다. 편집하기 전에 월드에서 나가지 않으면 게임이 덮어씁니다.
+
+Core Keeper
+= Core Keeper
+
+Every skill is at level 100.
+= 모든 스킬이 레벨 100입니다.
+
+Every skill to level 100
+= 모든 스킬을 레벨 100으로
+
+Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save.
+= 각 스킬의 경험치입니다. 레벨 100에서 멈춥니다. 아직 쓰지 않은 스킬은 세이브에 없습니다.
+
+Game screen: click a slot to add, swap or remove any item by name, in the backpack and in all three equipment sets. Skill levels and talents, Ancient Coins, the character type, a Repair everything button and a Max crafting materials button
+= 게임 화면: 칸을 클릭해 배낭과 세 장비 세트의 아이템을 이름으로 추가, 교체, 제거합니다. 스킬 레벨과 재능, 고대 동전, 캐릭터 유형, 모두 수리 버튼과 제작 재료 최대 버튼도 있습니다
+
+New: {0}. Reinforced: up to {1}.
+= 새것: {0}. 강화: 최대 {1}.
+
+Pet: {0}
+= 펫: {0}
+
+Raises all skills to the top level. Each one then has 25 talent points.
+= 모든 스킬을 최고 레벨로 올립니다. 각 스킬의 재능 포인트가 25가 됩니다.
+
+Raises every stack of ore, bars, wood, gemstones and other plain materials you carry to 9,999, the most one slot holds. Boss drops and key items are left alone.
+= 가지고 있는 광석, 주괴, 목재, 보석 등 일반 재료를 한 칸의 최대치인 9,999로 올립니다. 보스 전리품과 열쇠 아이템은 그대로 둡니다.
+
+Repair everything
+= 모두 수리
+
+Set {0}
+= 세트 {0}
+
+Sets the durability of everything you carry or wear back to full.
+= 가지고 있거나 착용한 모든 것의 내구도를 가득 채웁니다.
+
+Souls collected
+= 모은 영혼
+
+Standard
+= 표준
+
+Summoning
+= 소환
+
+Up to 5 points in each talent. With more points than the skill's level gives, the game takes them all back.
+= 재능마다 최대 5포인트입니다. 스킬 레벨이 주는 것보다 많으면 게임이 모두 회수합니다.
+
+Up to 9,999 in one slot.
+= 한 칸에 최대 9,999개입니다.
+
+{0}: {1} of {2} points used
+= {0}: {2}포인트 중 {1} 사용
+
+# src/game_ui/starbound.rs
+
+Learn all in this list
+= 이 목록 모두 배우기
+
+Learn all techs
+= 모든 테크 배우기
+
+Tick a tech to learn it, then choose which one to use.
+= 테크를 체크해 배운 다음 사용할 것을 고르세요.
+
+Unlocks every tech at the tech console. No tech cards are used.
+= 테크 콘솔의 모든 테크를 잠금 해제합니다. 테크 카드는 쓰지 않습니다.
+
+Armor and clothes
+= 방어구와 옷
+
+Weapons and tools
+= 무기와 도구
+
+Materials and medicine
+= 재료와 약
+
+Blocks and platforms
+= 블록과 발판
+
+Furniture and objects
+= 가구와 물건
+
+Distortion Sphere
+= 왜곡 구체
+
+Aqua Sphere
+= 물 구체
+
+Spike Sphere
+= 가시 구체
+
+Sonic Sphere
+= 음속 구체
+
+Sprint
+= 질주
+
+Blink Dash
+= 순간 대시
+
+Pulse Jump
+= 펄스 점프
+
+Multi Jump
+= 다중 점프
+
+Rocket Jump
+= 로켓 점프
+
+# src/game_ui/kenshi.rs
+
+Game screen: cats, faction relations and research (quick.save), and each squad member's attributes, skills, health and bags (.platoon files)
+= 게임 화면: 고양이, 세력 관계, 연구(quick.save)와 부대원별 능력치, 기술, 체력, 소지품(.platoon 파일)
+
+How each faction feels about yours, from −100 (at war) to 100 (allies).
+= 각 세력이 당신의 세력을 어떻게 생각하는지 나타냅니다. −100(전쟁)부터 100(동맹)까지입니다.
+
+Learn all research
+= 모든 연구 배우기
+
+Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found.
+= 연구대에서 배울 수 있는 것을 모두 배웁니다. 무기와 방어구 설계도는 여전히 사거나 찾아야 합니다.
+
+Make friends with everyone you've met
+= 만난 모든 세력과 친해지기
+
+Met
+= 만난 세력
+
+New items
+= 새 아이템
+
+Not met yet
+= 아직 만나지 못한 세력
+
+Put in backpack
+= 배낭에 넣기
+
+Raises the building materials, plates, ores, fabrics, components, crops and other crafting materials this squad carries to a full stack each. Many of them stack only in trader's, wooden and animal backpacks. Food, medicine, books and gear are left alone.
+= 이 부대가 지닌 건축 자재, 판, 광석, 직물, 부품, 작물 등 제작 재료를 각각 최대 묶음까지 채웁니다. 상당수는 상인용, 나무, 동물 배낭에서만 겹쳐집니다. 음식, 의약품, 책, 장비는 그대로 둡니다.
+
+Relations
+= 관계
+
+Save first, then add more.
+= 먼저 저장한 다음 더 추가하세요.
+
+Sets the relation with every faction you have met to 100, bandits included.
+= 도적을 포함해 만난 모든 세력과의 관계를 100으로 설정합니다.
+
+Take out
+= 꺼내기
+
+Tech level {0}
+= 기술 레벨 {0}
+
+There is no room for it in the backpack.
+= 배낭에 넣을 자리가 없습니다.
+
+There is no room left for {0} in the backpack.
+= 배낭에 {0}을(를) 넣을 자리가 남아 있지 않습니다.
+
+Tick what to learn. What a subject builds on is learned with it, and nothing is used up.
+= 배울 항목에 체크하세요. 선행 연구도 함께 배우며 아무것도 소모되지 않습니다.
+
+New gear comes in the best grade a smith can make. Put it on in the game.
+= 새 장비는 대장장이가 만들 수 있는 최고 등급입니다. 게임에서 착용하세요.
+
+New items go into a backpack. This character isn't wearing one.
+= 새 아이템은 배낭에 들어갑니다. 이 캐릭터는 배낭을 메고 있지 않습니다.
+
+Core
+= 기본
+
+Electrics
+= 전기
+
+# src/game_ui/oni.rs
+
+Active (% of that time)
+= 활동(해당 시간의 %)
+
+Active and dormant time (cycles)
+= 활동 및 휴면 시간(주기)
+
+Add a bad trait
+= 나쁜 특성 추가
+
+Add a good trait
+= 좋은 특성 추가
+
+Art
+= 예술
+
+Basekeeping
+= 기지 관리
+
+Battery charge
+= 배터리 충전량
+
+Best geysers
+= 최고의 간헐천
+
+Best output
+= 최대 분출량
+
+Born with {0}
+= 타고남: {0}
+
+Calories
+= 칼로리
+
+Decorating
+= 장식
+
+Digging
+= 굴착
+
+Doctoring
+= 의료
+
+Duplicants, geysers, the map of every asteroid and rocket interior, world settings and rocket names can be changed. The rest of the colony is kept as it is.
+= 듀플리컨트, 간헐천, 모든 소행성과 로켓 내부의 지도, 월드 설정, 로켓 이름을 변경할 수 있습니다. 콜로니의 나머지는 그대로 유지됩니다.
+
+Erupting (% of that time)
+= 분출 중(해당 시간의 %)
+
+Every duplicant is healthy, fed and rested, with no stress or radiation.
+= 모든 듀플리컨트가 건강하고 배부르고 충분히 쉰 상태가 되며, 스트레스와 방사선이 없어집니다.
+
+Every geyser, vent and volcano gives as much as its kind ever can, and stays active as long as it can.
+= 모든 간헐천, 분출구, 화산이 해당 종류에서 가능한 최대량을 내고 최대한 오래 활동합니다.
+
+Every skill raises the morale a duplicant needs. Experience goes up with them when there aren't enough skill points.
+= 스킬을 배울 때마다 듀플리컨트에게 필요한 사기가 올라갑니다. 스킬 포인트가 부족하면 경험치도 함께 올라갑니다.
+
+Gear oil
+= 기어 오일
+
+Geysers
+= 간헐천
+
+Hauling
+= 운반
+
+Immunity
+= 면역력
+
+Interests
+= 관심사
+
+Learn every skill
+= 모든 스킬 배우기
+
+Look after everyone
+= 모두 돌보기
+
+One of this duplicant's traits rules it out.
+= 이 듀플리컨트의 특성 때문에 선택할 수 없습니다.
+
+Operating
+= 조작
+
+Output (kg per cycle)
+= 분출량(주기당 kg)
+
+Overjoyed response
+= 기쁨 반응
+
+Radiation dose
+= 방사선 피폭량
+
+Raise every attribute to {0}
+= 모든 능력치를 {0}(으)로 올리기
+
+Ranching
+= 목축
+
+Researching
+= 연구
+
+Rocketry
+= 로켓 공학
+
+Stress (%)
+= 스트레스(%)
+
+Stress reaction
+= 스트레스 반응
+
+Suit Wearing
+= 슈트 착용
+
+Suits
+= 슈트
+
+Supplying
+= 보급
+
+Technicals
+= 기술
+
+The limits are what the game can roll for that kind of geyser. The average is over a whole active time.
+= 범위는 해당 종류의 간헐천에서 게임이 정할 수 있는 값입니다. 평균은 활동 시간 전체 기준입니다.
+
+This duplicant was born with it.
+= 이 듀플리컨트가 타고난 스킬입니다.
+
+Tidying
+= 정리
+
+Time between eruptions (seconds)
+= 분출 간격(초)
+
+Toggle
+= 전환
+
+Traits that rule each other out, or an interest this duplicant has, aren't offered.
+= 서로 양립할 수 없거나 이 듀플리컨트의 관심사와 맞지 않는 특성은 표시되지 않습니다.
+
+{0} skill points earned, {1} used.
+= 스킬 포인트 {0} 획득, {1} 사용.
+
+{0} to {1}
+= {0}~{1}
+
+{0}: {1} kg per cycle
+= {0}: 주기당 {1} kg
+
+# src/game_ui/dont_starve.rs
+
+Uses left: {0}
+= 남은 사용 횟수: {0}
+
+Armor left: {0}
+= 남은 방어구 내구도: {0}
+
+Seconds of use left: {0}
+= 남은 사용 시간(초): {0}
+
+Autumn
+= 가을
+
+Winter
+= 겨울
+
+Spring
+= 봄
+
+Summer
+= 여름
+
+Click a slot to add, swap or remove an item.
+= 칸을 클릭하면 아이템을 추가하거나 바꾸거나 제거할 수 있습니다.
+
+Every material here is at its maximum.
+= 모든 재료가 이미 최대치입니다.
+
+Fills health, hunger and sanity.
+= 체력, 허기, 정신력을 가득 채웁니다.
+
+Freshen
+= 신선하게
+
+Freshen all food
+= 모든 음식 신선하게
+
+Goes off in {0} days
+= {0}일 후 상함
+
+Learns every recipe the science and magic stations can teach. Character recipes and those from blueprints or ruins are left out.
+= 과학 및 마법 제작소에서 배울 수 있는 제작법을 모두 배웁니다. 캐릭터 전용 제작법과 설계도나 유적의 제작법은 제외됩니다.
+
+Makes the food you carry as fresh as when it was made.
+= 가지고 있는 음식을 갓 만든 것처럼 신선하게 만듭니다.
+
+Makes the tools, weapons, armor and clothes you carry or wear as good as new.
+= 가지고 있거나 착용한 도구, 무기, 방어구, 옷을 새것처럼 만듭니다.
+
+Only some items fit in here, so new ones can't be added.
+= 여기에는 일부 아이템만 들어가므로 새로 추가할 수 없습니다.
+
+Repair
+= 수리
+
+Up to {0} in one slot.
+= 한 칸에 최대 {0}개.
+
+The newest numbered file in a player's folder inside Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves when the player is in the caves). Health, hunger, sanity, the inventory and backpack, and the recipes learned. Stop the server or the game first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 안의 플레이어 폴더에서 번호가 가장 최신인 파일입니다(플레이어가 동굴에 있으면 Caves). 체력, 허기, 정신력, 인벤토리와 배낭, 배운 제작법. 먼저 서버나 게임을 종료하세요.
+
+survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save. Health, hunger, sanity, the inventory, backpack and chests, the recipes learned, the season and the day count. Close the game first.
+= Documents\Klei\DoNotStarve\save의 survival_1(2, 3). 체력, 허기, 정신력, 인벤토리, 배낭과 상자, 배운 제작법, 계절, 일수. 먼저 게임을 종료하세요.
+
+Health, hunger, sanity and temperature, the inventory, worn backpack and every chest (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials), the recipes learned, the season and the day count
+= 체력, 허기, 정신력, 체온, 인벤토리와 착용한 배낭, 모든 상자(아이템 추가·교체·제거, 장비 수리, 음식 신선도 회복, 재료 묶음 최대치), 배운 제작법, 계절, 일수
+
+A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: days passed and the days into and left in the season
+= 플레이어 파일: 체력, 허기, 정신력, 체온과 젖음, 인벤토리와 착용한 배낭(아이템 추가·교체·제거, 장비 수리, 음식 신선도 회복, 재료 묶음 최대치), 배운 제작법. 월드 파일: 지난 일수, 계절의 경과 일수와 남은 일수
+
+# src/game_ui/raft.rs
+
+Learn every recipe
+= 모든 제작법 배우기
+
+Learns every recipe the research table can teach. Recipes from blueprints still have to be found.
+= 연구대에서 배울 수 있는 제작법을 모두 배웁니다. 설계도로 얻는 제작법은 직접 찾아야 합니다.
+
+Recipes to learn
+= 배울 제작법
+
+Tick the ones to learn. No materials are used up.
+= 배울 항목을 선택하세요. 재료는 소모되지 않습니다.
+
+Game screen: a world's day, time, weather and game mode, the items in every storage box, with more added by name, and the recipes left to learn. The player file has health, hunger, thirst, hotbar and inventory in every world. Both have a Max crafting materials button
+= 게임 화면: 월드의 날짜, 시간, 날씨, 게임 모드, 모든 보관함의 아이템(이름으로 추가 가능), 아직 배우지 않은 제작법. 플레이어 파일에는 각 월드의 체력, 허기, 갈증, 단축 바, 인벤토리가 있습니다. 둘 다 제작 재료 최대 버튼이 있습니다
+
+A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World. Day, time, weather and game mode, the items in every storage box, and the recipes learned and left to learn. Close the game first.
+= AppData\LocalLow\Redbeet Interactive\Raft\User\<id>\World의 월드 .rgd 파일입니다. 날짜, 시간, 날씨, 게임 모드, 모든 보관함의 아이템, 배운 제작법과 배울 제작법. 먼저 게임을 종료하세요.
+
+Game screen: every character's hours survived, kills and weight, needs, the health and wounds of each body part, all skills, and traits to add or remove, with buttons to heal fully and raise every skill to level 10. Dead characters can be brought back. For players.db (Build 42)
+= 게임 화면: 각 캐릭터의 생존 시간, 처치 수, 체중, 욕구, 신체 부위별 체력과 상처, 모든 스킬, 추가하거나 제거할 수 있는 특성. 완전 치료 버튼과 모든 스킬을 레벨 10으로 올리는 버튼이 있습니다. 죽은 캐릭터를 되살릴 수 있습니다. players.db(Build 42)용
+
+# src/game_ui/zomboid.rs
+
+Infected wound
+= 감염된 상처
+
+Tailor
+= 재단사
+
+Agriculture
+= 농사
+
+Aiming
+= 조준
+
+Animal Care
+= 사육
+
+Blacksmithing
+= 금속세공
+
+Butchering
+= 도축
+
+Carpentry
+= 목공
+
+Carving
+= 조각
+
+Glassmaking
+= 유리 세공
+
+Knapping
+= 석기 제작
+
+Lightfooted
+= 조용한 발걸음
+
+Long Blunt
+= 긴 둔기
+
+Masonry
+= 석공
+
+Nimble
+= 조준시 발걸음
+
+Pottery
+= 도기 제작
+
+Reloading
+= 재장전
+
+Short Blunt
+= 짧은 둔기
+
+Sneaking
+= 은밀한 움직임
+
+Tailoring
+= 재단술
+
+Trapping
+= 함정
+
+Welding
+= 금속용접
+
+Body temperature
+= 체온
+
+Bullet
+= 총알
+
+Project Zomboid
+= Project Zomboid
+
+Other skills
+= 기타 스킬
+
+Every skill to level 10
+= 모든 스킬 10레벨로
+
+Changing a level also sets the experience that level starts with.
+= 레벨을 바꾸면 경험치도 그 레벨의 시작 값으로 맞춰집니다.
+
+Endurance, morale and sanity are best when full. Everything else is best at 0.
+= 지구력, 사기, 정신력은 가득 찰수록 좋고 나머지는 0일 때 가장 좋습니다.
+
+Heals every wound, cures the zombie infection and settles hunger, thirst, tiredness, pain and the other needs.
+= 모든 상처와 좀비 감염을 치료하고 배고픔, 갈증, 피로, 통증 등 모든 욕구를 해소합니다.
+
+Points are not counted. Skill levels that come with a trait are not added, so raise those in Skills.
+= 포인트는 계산하지 않습니다. 특성에 딸린 기술 레벨은 추가되지 않으니 스킬 탭에서 올리세요.
+
+Raises every skill to its highest level, with the experience that level needs.
+= 모든 기술을 최고 레벨로 올리고 필요한 경험치도 채웁니다.
+
+To bring a dead character back, turn Dead off and use Heal fully.
+= 죽은 캐릭터를 되살리려면 사망을 끄고 완전 회복을 사용하세요.
+
+Untick a wound to heal it.
+= 체크를 해제하면 상처가 치료됩니다.
+
+Adrenaline Junkie
+= 아드레날린 중독
+
+Agoraphobic
+= 광장 공포증
+
+All Thumbs
+= 서투른
+
+Short of Breath
+= 천식 환자
+
+Ax-pert
+= 도끼 전문
+
+Baseball Player
+= 야구 선수
+
+Blacksmith Knowledge
+= 단조 지식
+
+Burglar
+= 좀도둑
+
+Claustrophobic
+= 밀실 공포증
+
+Conspicuous
+= 넘치는 존재감
+
+Keen Cook
+= 열정적인 요리사
+
+Cowardly
+= 겁쟁이
+
+Crafty
+= 손재주꾼
+
+Deaf
+= 청각 장애
+
+Desensitized
+= 둔감한
+
+Dextrous
+= 민첩한
+
+Disorganized
+= 비체계적
+
+Eagle Eyed
+= 매의 눈
+
+Emaciated
+= 수척한
+
+Fast Healer
+= 빠른 회복
+
+Fast Learner
+= 현자
+
+Fast Reader
+= 속독
+
+Weak
+= 연약함
+
+First Aider
+= 응급처치
+
+Graceful
+= 우아함
+
+Gymnast
+= 체조선수
+
+Handy
+= 능숙함
+
+Hard of Hearing
+= 어두운 귀
+
+Hearty Appetite
+= 대식가
+
+Fear of Blood
+= 피 공포증
+
+Herbalist
+= 약초꾼
+
+Hiker
+= 도보 여행자
+
+High Thirst
+= 높은 갈증
+
+Tinkerer
+= 땜장이
+
+Target Shooter
+= 표적 사격
+
+Illiterate
+= 문맹
+
+Inconspicuous
+= 부족한 존재감
+
+Inventive
+= 발명가
+
+Iron Gut
+= 강철 위장
+
+Restless Sleeper
+= 수면장애
+
+Runner
+= 조깅 취미
+
+Keen Hearing
+= 예민한 청력
+
+Light Eater
+= 소식가
+
+Low Thirst
+= 낮은 갈증
+
+Mason
+= 석공
+
+Vehicle Knowledge
+= 차량 지식
+
+Wakeful
+= 잠이 적음
+
+Sleepyhead
+= 잠꾸러기
+
+Night Owl
+= 야행성
+
+Cat's Eyes
+= 고양이의 눈
+
+Nutritionist
+= 영양사
+
+Very High Weight
+= 비만
+
+Organized
+= 정리쟁이
+
+Outdoorsy
+= 등산 애호가
+
+Out of Shape
+= 건강 이상
+
+High Weight
+= 과체중
+
+Reluctant Fighter
+= 평화주의자
+
+Prone to Illness
+= 질병에 취약함
+
+Resilient
+= 강한 저항력
+
+Former Scout
+= 전직 청소년단
+
+Short Sighted
+= 짧은 시야
+
+Slow Healer
+= 느린 치유
+
+Slow Reader
+= 정독
+
+Slow Learner
+= 느린 학습
+
+Smoker
+= 골초
+
+Speed Demon
+= 속도광
+
+Stout
+= 통통함
+
+Strong
+= 튼튼함
+
+Sunday Driver
+= 초보 운전
+
+Thick-skinned
+= 두꺼운 피부
+
+Thin-skinned
+= 얇은 피부
+
+Low Weight
+= 저체중
+
+Unfit
+= 비실함
+
+Very Low Weight
+= 심한 저체중
+
+Puny
+= 약함
+
+Weak Stomach
+= 소화불량
+
+Slow Metabolism
+= 느린 신진대사
+
+Fast Metabolism
+= 빠른 신진대사
+
+Whittler
+= 조각가
+
+Bushcrafter
+= 야생 생존 취미
+
+Bite time
+= 물린 상처 시간
+
+Bitten
+= 물림
+
+Bleeding
+= 출혈
+
+Bleeding time
+= 출혈 시간
+
+Burn
+= 화상
+
+Can't be combined with: {0}
+= 함께 가질 수 없음: {0}
+
+Cut time
+= 베인 상처 시간
+
+Deep wound
+= 깊은 상처
+
+Deep wound time
+= 깊은 상처 시간
+
+Fracture
+= 골절
+
+From the job, weight or mods: {0}
+= 직업, 체중 또는 모드로 얻은 특성: {0}
+
+Positive traits
+= 긍정적 특성
+
+Negative traits
+= 부정적 특성
+
+No wounds.
+= 상처가 없습니다.
+
+Scratch time
+= 긁힌 상처 시간
+
+Scratched
+= 긁힘
+
+Stitch time
+= 봉합 시간
+
+Stitched
+= 봉합됨
+
+This character's traits can't be changed: the save is from an older version of the game.
+= 이 캐릭터의 특성은 바꿀 수 없습니다. 이전 버전 게임의 세이브입니다.
+
+Wounds
+= 상처
+
+False infection
+= 가짜 감염
+
+Broken glass
+= 유리 조각
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -2944,6 +3866,9 @@ Pick an item
 = 아이템 선택
 
 # src/games.rs
+
+Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
+= 게임 화면: 가방별 아이템(이름으로 추가), 픽셀과 기타 화폐, 테크, 제작법, 우주선, 체력과 식량
 
 Ammonomicon
 = 아모노미콘
@@ -6133,8 +7058,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = AppData\LocalLow\niceplay games\Potion Craft\SavesSteam의 .pcsave 파일입니다 (세이브 이름과 날짜, 게임 상태의 두 부분으로 표시됩니다). 편집하기 전에 게임을 종료하세요.
 
-A character .json from AppData\\LocalLow\\Pugstorm\\Core Keeper\\Steam\\<id>\\saves. Skill experience, coins, health and inventory counts. Close the game before editing.
-= AppData\LocalLow\Pugstorm\Core Keeper\Steam\<id>\saves의 캐릭터 .json 파일입니다. 스킬 경험치, 코인, 체력, 인벤토리 수량을 편집합니다. 편집하기 전에 게임을 종료하세요.
 
 A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources.
 = AppData\LocalLow\mkarpenko\WorldBox\saves\saveN의 map.wbox 파일입니다 (zlib으로 압축된 JSON이며, 풀었다가 다시 압축합니다). 모든 유닛의 레벨, 경험치, 체력, 허기, 통치자 능력치와 첫 번째 마을의 저장된 자원을 편집합니다.
@@ -8380,8 +9303,8 @@ Attractor
 Attribute
 = 능력치
 
-Attribute levels top out at 20 without mods. Everything else about a duplicant is in the Values tab.
-= 능력치 레벨은 모드 없이는 최대 20입니다. 듀플리컨트의 나머지 항목은 값 탭에 있습니다.
+Attribute levels top out at 20 without mods.
+= 능력치 레벨은 모드 없이는 최대 20입니다.
 
 Attribute points
 = 능력치 포인트
@@ -14117,9 +15040,6 @@ Skill trees
 
 Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all). Experience sets the driver level; the game works it out on load.
 = 스킬은 0에서 6까지이며, ADR은 위험물 6개 등급을 비트로 나타낸 값입니다(63 = 전부). 경험치가 운전자 레벨을 결정하며, 게임이 불러올 때 계산합니다.
-
-Skills learned
-= 습득한 스킬
 
 Skills learned: {0} of 21
 = 습득한 스킬: 21개 중 {0}개
@@ -26537,9 +27457,6 @@ Fall
 Pride
 = Pride
 
-A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World (.NET BinaryFormatter, read and written in place). Day, time played, time of day, weather, game mode, the amounts in every storage box and the learned and researched items. Close the game first.
-= AppData\LocalLow\Redbeet Interactive\Raft\User\<id>\World의 월드 .rgd 파일입니다(.NET BinaryFormatter, 제자리에서 읽고 씀). 날짜, 플레이 시간, 하루 중 시간, 날씨, 게임 모드, 모든 보관 상자의 수량, 배운 아이템과 연구한 아이템을 편집합니다. 먼저 게임을 종료하세요.
-
 Time played
 = 플레이 시간
 
@@ -27088,9 +28005,6 @@ Watcher
 
 save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four. Close the game first.
 = AppData\LocalLow 아래 게임 세이브 폴더의 save_N.dat입니다(세이브에 있는 각 방의 자체 사본은 그대로 둠). Aletheia와 Thirty-Four의 레벨, 경험치, 레벨 포인트, 체력, 에너지, 능력치를 편집합니다. 먼저 게임을 종료하세요.
-
-survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save (base64 and zlib are removed and put back; the Lua text inside is edited by name). Health, hunger, sanity, temperature and the day count. Close the game first.
-= Documents\Klei\DoNotStarve\save의 survival_1(2, 3)입니다(base64와 zlib을 제거했다가 다시 적용하며, 내부의 Lua 텍스트는 이름으로 편집함). 체력, 허기, 정신력, 온도, 일수를 편집합니다. 먼저 게임을 종료하세요.
 
 Phase of the day
 = 하루 중 단계
@@ -31490,9 +32404,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, food, water, sleep, the five skills and the day count
 = 게임 화면: 체력, 음식, 물, 수면, 다섯 가지 스킬, 일수
 
-Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON)
-= 게임 화면: 체력, 허기, 정신력, 온도, 생존 시간, 일수. base64 및 zlib 래퍼는 제거했다가 다시 씌우며 내부의 Lua 텍스트는 이름으로 편집합니다(월드 전체가 트리 편집용으로 열리며 프로필은 JSON으로 열림)
-
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (needs the compression library of any installed game, the same way the game reads it)
 = 게임 화면: 최대치가 있는 체력, 산소, 음식, 물, 플레이어 인벤토리와 모든 사물함, 차량, 보관 컨테이너를 세이브에서 그 자리에서 변경합니다(게임이 읽는 방식과 같이 설치된 아무 게임의 압축 라이브러리가 필요함)
 
@@ -31706,9 +32617,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled
 = 게임 화면: pg(돈), 난이도, 각 파티원의 레벨, 경험치, HP, MP, 특수 능력 포인트, 캐릭터 능력치 상승분, 가방에 있는 아이템별 개수. SAVE 헤더와 zlib 압축을 처리합니다
 
-Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has
-= 게임 화면: 픽셀과 기타 화폐, 모든 가방의 아이템 개수(제작 재료 최대로 버튼으로 광석, 주괴, 천 등 기본 게임 재료를 1000까지 채울 수 있음), 체력, 에너지, 음식, 우주선 레벨, 승무원 수, 연료 탱크, 사망 횟수, 플레이 시간. 각 값은 개별적으로 다시 기록되며 파일의 나머지는 유지됩니다. 얼리 액세스(1.0 이전) 캐릭터는 이전 구조에 있는 항목으로 열립니다
-
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS
 = 게임 화면: 플레이 시간, 근무, 조우, 각 구역의 경험치와 근무 별. 일반 Unreal GVAS입니다
 
@@ -31800,12 +32708,6 @@ Game screen: the builder's level, experience, hit points, attack and defence, th
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses
 = 게임 화면: 캐러밴의 명성, 보급품, 사기, 개수 및 각 영웅의 랭크, 처치 수, 능력치 보너스 표
 
-Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts. Plain JSON
-= 게임 화면: 캐릭터의 스킬 경험치, 고대 주화, 최대 체력, 인벤토리 개수. 일반 JSON입니다
-
-Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing.
-= 게임 화면: 월드(.rgd)의 날짜, 플레이 시간, 시간대, 날씨, 라디오 타워 플래그, 게임 모드, 모든 보관함의 모든 스택 수량(제작 재료 최대로 포함), 배우거나 연구한 아이템. 플레이어 파일(RGD_Users.rgd, Player 폴더)용 두 번째 화면: 체력, 허기, 갈증, 모든 월드의 핫바와 인벤토리(아이템 이름 기준, 제작 재료 최대로 포함). .NET BinaryFormatter를 제자리에서 읽고 씁니다. 그 외 모든 값은 트리 편집용으로 열립니다
-
 Game screen: the difficulty rank points, New Game+ count and game time, every item and currency by its game code with its quantity, each weapon's level and unlock, and the perks. Items, weapons and perks use the game's codes because its text files aren't read. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = 게임 화면: 난이도 랭크 포인트, 뉴 게임+ 횟수, 게임 시간, 게임 코드 기준의 모든 아이템과 화폐 및 그 수량, 각 무기의 레벨과 해금 여부, 퍽. 게임의 텍스트 파일을 읽지 않으므로 아이템, 무기, 퍽은 게임의 코드로 표시됩니다. 먼저 게임을 종료하고 Steam 클라우드를 끄세요. 그렇지 않으면 Steam이 이전 세이브를 되돌릴 수 있습니다
 
@@ -31817,9 +32719,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not
 = 게임 화면: 모든 것 해금 스위치, VS 및 사운드 옵션, 각 컵의 그랑프리 진행도, 모든 클래스에서 서른 대의 머신 전부로 획득한 컵, 스물네 개 코스 전체의 타임 어택 기록(5위까지와 최고 랩), 데스 레이스 기록. 각 블록의 합계는 저장할 때 다시 만들어지며, 에뮬레이터의 .sra 및 .srm 세이브는 워드 순서 교환 여부와 관계없이 열립니다
-
-Game screen: the faction's cats (quick.save) and, in each squad's .platoon file, every member's attributes and skills, the health of each body part, blood, hunger, bleeding, lost or robotic limbs and the dead, unconscious and coma flags, with a button to max everyone's stats
-= 게임 화면: 진영의 고양이(quick.save)와 각 분대의 .platoon 파일에 있는 모든 대원의 능력치와 스킬, 각 신체 부위의 체력, 혈액, 허기, 출혈, 상실했거나 로봇인 팔다리, 사망, 의식 불명, 혼수 플래그. 모든 대원의 능력치를 최대로 올리는 버튼이 있습니다
 
 Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree)
 = 게임 화면: farms.xml의 농장 돈과 대출, careerSavegame.xml의 난이도, 게임 규칙, 플레이 시간(일반 XML, 모든 값은 트리에서 이름으로 표시)
@@ -31835,7 +32734,6 @@ Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10)
 
 Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten
 = 게임 화면: 골드와 보유한 재료를 아홉 개 캠페인 슬롯별로 표시. 모든 암호화된 블록과 시드가 다시 기록됩니다
-
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again
 = 게임 화면: 도달한 레벨, 모든 보석, 열쇠 두 개, 볼륨. 보석과 열쇠 개수, 완료율, 체크섬이 다시 기록됩니다
@@ -33109,9 +34007,6 @@ Colonists' skills and passions, research and every silver stack can be changed. 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = 자동으로 복호화되며, 세이브의 MD5가 다시 계산되고 저장할 때 다시 암호화됩니다. 값은 값 검색으로 편집하세요.
 
-Duplicants, the map of every asteroid and rocket interior, world settings and rocket names can be changed; the rest of the colony is kept as it is.
-= 듀플리컨트, 모든 소행성과 로켓 내부의 지도, 월드 설정, 로켓 이름을 변경할 수 있으며, 나머지 콜로니는 그대로 유지됩니다.
-
 Each facility's material stocks and the likes counter; the data's MD5 is written again on save.
 = 각 시설의 재료 비축량과 좋아요 카운터입니다. 데이터의 MD5는 저장할 때 다시 기록됩니다.
 
@@ -33966,17 +34861,11 @@ Game screen: level, experience, health, stamina and lives, karma, the day and wo
 Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was
 = 게임 화면: 캠페인의 자금, 통과한 레벨, 각 세력과의 평판, 그리고 고용한 승무원의 경험치, 재능 포인트, 급여, 스킬. .save 파일(잠수함과 게임 세션을 담은 gzip 묶음)을 열었다가 다시 패킹하며, 잠수함은 그대로 유지됩니다
 
-Body health (100 is unhurt)
-= 신체 건강 (100이면 무상)
-
 Boredom
 = 지루함
 
 Food sickness
 = 식중독
-
-Game screen: every character's hours survived, kills, weight and whether they are dead, hunger, thirst, tiredness and the other needs, pain, sickness and infection, the health of each body part, and every skill's level and experience, from players.db (Build 42)
-= 게임 화면: players.db(Build 42)에서 모든 캐릭터의 생존 시간, 처치 수, 체중, 사망 여부, 허기, 갈증, 피로 등 욕구, 통증, 질병과 감염, 각 신체 부위의 건강, 그리고 모든 스킬의 레벨과 경험치
 
 Groin
 = 사타구니
@@ -34008,9 +34897,6 @@ Lower torso
 Neck
 = 목
 
-Needs (0 is best, 1 is worst; morale, sanity and endurance the other way round)
-= 욕구 (0이 최상, 1이 최악. 사기, 정신력, 지구력은 반대)
-
 Pain
 = 통증
 
@@ -34035,9 +34921,6 @@ Right upper leg
 Sickness
 = 질병
 
-Skills (the game needs 75, 225, 525, 1275, 2775, 5775, 10275, 16275, 23775, 32775 experience for levels 1 to 10; Strength and Fitness need more)
-= 스킬 (레벨 1~10에 각각 경험치 75, 225, 525, 1275, 2775, 5775, 10275, 16275, 23775, 32775가 필요하며, 근력과 체력은 더 많이 필요함)
-
 Survivor kills
 = 생존자 처치 수
 
@@ -34061,9 +34944,6 @@ Zombie infection
 
 Zombie kills
 = 좀비 처치 수
-
-players.db from Zomboid\\Saves\\<mode>\\<save name> (the save's folder). Every character's hours survived, kills, weight and death flag, their needs and conditions, the health of each body part, and every skill's level and experience. Close the game first. To bring a dead character back, untick Dead and raise the body parts' health.
-= Zomboid\Saves\<mode>\<save name>(세이브 폴더)의 players.db. 모든 캐릭터의 생존 시간, 처치 수, 체중, 사망 여부, 욕구와 상태, 각 신체 부위의 건강, 그리고 모든 스킬의 레벨과 경험치. 먼저 게임을 종료하십시오. 사망한 캐릭터를 되살리려면 사망 체크를 해제하고 신체 부위의 건강을 높이십시오.
 
 # data/games: Epic Battle Fantasy 5, Road 96
 
@@ -36406,9 +37286,6 @@ Days into the season
 
 Days left in the season
 = 계절 남은 일수
-
-Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place
-= 게임 화면(월드 세션 파일): 지난 일수와 계절의 경과 일수 및 남은 일수; 플레이어 자신의 파일: 체력, 허기, 정신력, 체온, 젖은 정도와 지닌 각 스택의 개수. Lua 텍스트를 그 자리에서 편집합니다
 
 The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
 = Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 안의 가장 최신 번호 파일(동굴 샤드는 Caves). 월드의 지난 일수와 계절의 경과 일수 및 남은 일수. 플레이어 자신의 파일(체력, 인벤토리)은 별도 화면에서 열리며, 세이브 옆의 .meta 파일은 게임이 다시 저장할 때까지 서버 목록용으로 이전 날짜를 유지합니다. 먼저 서버(또는 게임)를 멈추세요.
@@ -42490,9 +43367,6 @@ Unique jumps found
 Unique jumps in the world
 = 월드의 유니크 점프
 
-The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
-= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 안의 플레이어 폴더에서 가장 최신 번호 파일(동굴에 있으면 Caves). 체력, 허기, 정신력, 체온, 젖은 정도와 주머니 및 착용한 배낭의 각 스택 개수. 텍스트는 그 자리에서 바뀌고 파일의 길이 필드가 다시 기록됩니다. 먼저 서버(또는 게임)를 멈추세요.
-
 This Terraria player was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the character in the current game and let the game save it once; it then opens on the game screen.
 = 이 Terraria 플레이어는 1.4 이전 버전으로 저장되어(파일 버전 {0}) 16진수로 표시됩니다. 현재 게임에서 캐릭터를 불러와 게임이 한 번 저장하게 하면 게임 화면에서 열립니다.
 
@@ -46862,9 +47736,6 @@ Nuyen
 Scene
 = 장면
 
-Runner
-= 러너
-
 Latest point
 = 최근 지점
 
@@ -47360,9 +48231,6 @@ savegame.sav in the game's own folder. Tick characters, journal entries and Terr
 Places
 = 장소
 
-Creatures
-= 생물
-
 People
 = 사람들
 
@@ -47458,9 +48326,6 @@ Vehicles
 
 Bodywork
 = 차체
-
-Survivors
-= 생존자
 
 Game screen: Sol, and every exile's enlightenment and unspent mastery points. Levels, masteries, attributes and the team's record are shown
 = 게임 화면: 솔, 추방자마다의 깨달음과 남은 숙련 포인트. 레벨, 숙련, 능력치, 팀 전적은 표시만 됩니다
@@ -47642,17 +48507,11 @@ Fireball
 Magic bullet
 = 마법탄
 
-Other skills
-= 기타 기술
-
 Prospecting
 = 채굴
 
 Open locks
 = 자물쇠 따기
-
-Sneaking
-= 은밀 이동
 
 Scribing
 = 두루마리 작성

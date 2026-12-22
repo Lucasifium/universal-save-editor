@@ -67,6 +67,22 @@
 - Dead Space (2008): new screen for credits, power nodes, health, air, stasis and ammunition.
 - Shadowrun Returns, Dragonfall and Hong Kong: new screens for nuyen and attributes, at every point a save can go back to.
 
+## Unreleased
+
+- Dragon Quest Builders 2: item changes in the pockets and the bag save again.
+- Dynasty Warriors 7 and Inscryption: some edits that were refused when saving now go through.
+- Castlevania saves from the Game Boy Advance no longer open as Hitman: Blood Money.
+- Zipped saves and large saves such as King's Bounty II open faster.
+- Starbound: add any item to your bags by name, learn techs and recipes, and pick which techs to use.
+- Kenshi: change faction relations, learn research, set weapon and armour grades, and put items into backpacks.
+- Oxygen Not Included: the map now opens for colonies where it said it couldn't be read.
+- Oxygen Not Included: give duplicants the traits, interests and skills you want, fill their health and food, clear their stress, and set how much every geyser gives.
+- Don't Starve and Don't Starve Together: add, swap and remove items in the inventory, backpack and chests, repair gear, freshen food, fill every stack of crafting materials and learn recipes. The season can be changed too.
+- Raft: add items to storage boxes by name, and learn the research table's recipes.
+- Project Zomboid: add or remove traits by name, heal wounds, cure the zombie infection, raise any skill, and bring dead characters back.
+- Core Keeper: click a slot to add, swap or remove any item by name. Skill levels, talents, worn gear, and buttons to repair everything and max your materials.
+- ARK: Survival Evolved: new screen for worlds and characters. Set stat levels, tamed creatures' levels and imprint, item stacks in every box, add items by name, and learn engrams.
+
 ## 0.9.16
 
 > Over 140 new game screens, deeper Elden Ring and Dark Souls edits, Pokémon fan games

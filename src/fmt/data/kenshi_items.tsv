@@ -1,0 +1,560 @@
+a	18018-gamedata.base	ARMOUR shek	1	1	1	1	100	6			-	
+a	1533508-Newwworld.mod	Ancient Samurai Armour	4	6	1	1	100	6	1533512-Newwworld.mod		o	
+a	1533509-Newwworld.mod	Ancient Samurai Boots	4	2	1	1	100	6	1533512-Newwworld.mod		-	
+a	1533510-Newwworld.mod	Ancient Samurai Helmet	3	3	1	1	100	6	1533512-Newwworld.mod		-	
+a	1533511-Newwworld.mod	Ancient Samurai Legplates	4	5	1	1	100	6	1533512-Newwworld.mod		o	
+a	3940-gamedata.base	Armour Beakthing	4	6	1	1	100	6	2146-gamedata.base		-	
+a	18962-gamedata.base	Armoured Face Plates	3	3	1	1	100	6	2199-gamedata.base		o	
+a	2200-gamedata.base	Armoured Hood	3	3	1	1	100	6	2199-gamedata.base		o	
+a	5346-armor_otto.mod	Armoured Rag Skirt	4	5	1	1	100	6	2311-clothes_v1.mod		o	
+a	42260-rebirth.mod	Armoured Rag Skirt (colored)	4	5	1	1	100	6	2311-clothes_v1.mod		o	
+a	2307-clothes_v1.mod	Armoured Rags	4	6	1	1	100	6	2311-clothes_v1.mod		o	
+a	42052-rebirth.mod	Armoured Rags (colored)	4	6	1	1	100	6	2311-clothes_v1.mod		o	
+a	55393-rebirth.mod	Ashland Hat	4	3	1	1	100	6	55394-rebirth.mod		-	
+a	55395-rebirth.mod	Ashlander Stormgoggles	3	1	1	1	100	6	55394-rebirth.mod		o	
+a	2154-gamedata.base	Assassin's Rags	4	6	1	1	100	6	2153-gamedata.base		o	
+a	2222-chris_r.mod	Bandana	3	3	1	1	100	6	2199-gamedata.base		o	
+a	45556-changes_otto.mod	Basket Hat	3	3	1	1	100	6	5263-lanterns_otto.mod		o	
+a	98563-rebirth.mod	Black Bandana	3	3	1	1	100	6	2199-gamedata.base	2173-gamedata.base	-	
+a	18917-gamedata.base	Black Cloth Shirt	4	2	1	1	100	6		2173-gamedata.base	o	
+a	53299-rebirth.mod	Black Plate Jacket	4	6	1	1	100	6	2181-gamedata.base	2173-gamedata.base	-	
+a	42060-rebirth.mod	Black Rag Shirt	4	6	1	1	100	6	2312-clothes_v1.mod	2173-gamedata.base	o	
+a	63234-Newwworld.mod	Black Rag Shirt copy	4	6	1	1	100	6	2312-clothes_v1.mod	2173-gamedata.base	-	
+a	1534061-Newwworld Plus.mod	Blackened Chain Hive Shirt	4	2	1	1	100	6	1534054-Newwworld Plus.mod		-	
+a	577-gamedata.base	Blackened Chain Shirt	4	2	1	1	100	6			o	
+a	2211-gamedata.base	Blackened Chainmail	4	2	1	1	100	6			o	
+a	1533852-rebirth.mod	Blackened Chainmail Tagelmust	3	3	1	1	100	6	1533853-rebirth.mod		o	
+a	2225-chris_r.mod	Bucket Zukin	3	3	1	1	100	6	2199-gamedata.base		-	
+a	2167-gamedata.base	Cap	3	3	1	1	100	6	2162-gamedata.base		o	
+a	550-gamedata.base	Cargopants	4	4	1	1	100	6	695-gamedata.base		o	
+a	50391-rebirth.mod	Cargopants (colored)	4	4	1	1	100	6	695-gamedata.base		o	
+a	1394-gamedata.base	Cargopants [padded]	4	4	1	1	100	6	695-gamedata.base		o	
+a	1393-gamedata.base	Cargopants [reinforced]	4	4	1	1	100	6	695-gamedata.base	1297-gamedata.base	o	
+a	1392-gamedata.base	Cargopants [sneaky chain]	4	4	1	1	100	6	695-gamedata.base	1290-gamedata.base	o	
+a	544-gamedata.base	Chain Shirt	4	2	1	1	100	6			o	
+a	2210-gamedata.base	Chainmail	4	2	1	1	100	6			o	
+a	1168-gamedata.base	Cloth Shirt	4	2	1	1	100	6			o	
+a	56042-rebirth.mod	Conscript Leather Armour	4	6	1	1	100	6	2147-gamedata.base		o	
+a	64892-Newwworld.mod	Crab Armour	4	6	1	1	100	6	64889-Newwworld.mod		o	
+a	64888-Newwworld.mod	Crab Helmet	3	3	1	1	100	6	64889-Newwworld.mod		o	
+a	64890-Newwworld.mod	Crab Shoes	4	2	1	1	100	6	64889-Newwworld.mod		o	
+a	64891-Newwworld.mod	Crab Trousers	4	5	1	1	100	6	64889-Newwworld.mod		o	
+a	2214-gamedata.base	Dark Leather Shirt	4	2	1	1	100	6			o	
+a	2306-clothes_v1.mod	Drifter's Boots	4	2	1	1	100	6	2310-clothes_v1.mod		o	
+a	2304-clothes_v1.mod	Drifter's Leather Jacket	4	5	1	1	100	6	2310-clothes_v1.mod		o	
+a	2305-clothes_v1.mod	Drifter's Leather Pants	4	4	1	1	100	6	2310-clothes_v1.mod		o	
+a	3061-gamedata.base	Dustcoat	4	6	1	1	100	6	3060-gamedata.base		o	
+a	51642-rebirth.mod	Dyed Rag Shirt	4	6	1	1	100	6	2312-clothes_v1.mod		o	
+a	51707-Dialogue.mod	Dyed Robes	4	6	1	1	100	6	2187-gamedata.base		o	
+a	51746-Dialogue.mod	Dyed Trousers	4	5	1	1	100	6	2187-gamedata.base		o	
+a	54582-rebirth.mod	Dyed Turban	3	3	1	1	100	6	2199-gamedata.base		o	
+a	51643-rebirth.mod	Dyed Turtleneck	4	2	1	1	100	6			o	
+a	51708-rebirth.mod	Empire Samurai Armour	4	6	1	1	100	6	14519-gamedata.base		o	
+a	5255-gamedata.base	Faulty Prisoner Shackles	4	2	1	1	100	6	5263-lanterns_otto.mod		-	
+a	2198-gamedata.base	Flared Helmet	3	3	1	1	100	6	2199-gamedata.base		o	
+a	18029-small_changes_otto.mod	Fog Mask	3	3	1	1	100	6	18030-small_changes_otto.mod		o	
+a	564-gamedata.base	Gi	4	6	1	1	100	6	2190-gamedata.base		-	
+a	2193-gamedata.base	Gi Pants	4	5	1	1	100	6	2190-gamedata.base		o	
+a	2224-chris_r.mod	Hachigane	3	3	1	1	100	6	2199-gamedata.base		o	
+a	64906-Newwworld.mod	Hack Stopper Jacket	4	6	1	1	100	6	64908-Newwworld.mod		-	
+a	64907-Newwworld.mod	Hack Stopper Pants	4	5	1	1	100	6	64908-Newwworld.mod		o	
+a	2711-clothes_v2.mod	Haircut21_attachment	1	1	1	1	100	6	2714-D-clothes_v2.mod		-	
+a	2712-clothes_v2.mod	Haircut22_attachment	1	1	1	1	100	6	2714-D-clothes_v2.mod		-	
+a	2713-clothes_v2.mod	Haircut23_attachment	1	1	1	1	100	6	2714-D-clothes_v2.mod		-	
+a	1273-gamedata.base	Halfpants (colored)	4	4	1	1	100	6	695-gamedata.base		o	
+a	64492-rebirth.mod	Halfpants (colored)	4	4	1	1	100	6	695-gamedata.base		-	
+a	551-gamedata.base	Halfpants (ragged)	4	4	1	1	100	6	695-gamedata.base		o	
+a	554-gamedata.base	Halfpants [padded]	4	4	1	1	100	6	695-gamedata.base		o	
+a	1311-gamedata.base	Halfpants [reinforced]	4	4	1	1	100	6	695-gamedata.base	1297-gamedata.base	-	
+a	1395-gamedata.base	Halfpants [sneaky chain]	4	4	1	1	100	6	695-gamedata.base	1290-gamedata.base	o	
+a	2156-gamedata.base	Heart Protector	4	4	1	1	100	6	2155-gamedata.base		o	
+a	SHACKLES-BODY	Hive Prisoner Shackles	4	3	1	1	100	6	5263-lanterns_otto.mod		-	
+a	1534053-Newwworld Plus.mod	Hiver Chain Shirt	4	2	1	1	100	6	1534054-Newwworld Plus.mod		-	
+a	2166-gamedata.base	Holy Chest Plate	4	6	1	1	100	6	2171-gamedata.base		-	
+a	42021-rebirth.mod	Holy Servant Rags	4	6	1	1	100	6	2312-clothes_v1.mod	18913-gamedata.base	o	
+a	63744-Newwworld.mod	Human Skin	4	6	1	1	100	6	63745-Newwworld.mod		o	
+a	63235-Newwworld.mod	Human Skin Suit	4	6	1	1	100	6	63236-Newwworld.mod		o	
+a	2227-chris_r.mod	Iron Hat	3	3	1	1	100	6	2199-gamedata.base		o	
+a	2228-chris_r.mod	Karuta Zukin	3	3	1	1	100	6	2199-gamedata.base		o	
+a	2229-chris_r.mod	Kusari Zukin	3	3	1	1	100	6	2199-gamedata.base		o	
+a	1534050-Newwworld.mod	Leather Hive Vest	4	2	1	1	100	6	1534060-Newwworld Plus.mod		-	
+a	1169-gamedata.base	Leather Shirt	4	2	1	1	100	6			o	
+a	2213-gamedata.base	Leather Turtleneck	4	2	1	1	100	6			o	
+a	2212-gamedata.base	Leather Vest	4	2	1	1	100	6			o	
+a	2165-gamedata.base	Longcoat	4	6	1	1	100	6	2170-gamedata.base		o	
+a	2326-gamedata.base	Martial Artist Bindings	4	2	1	1	100	6			o	
+a	18034-small_changes_otto.mod	Mask Type III	3	3	1	1	100	6	18032-small_changes_otto.mod		o	
+a	2201-gamedata.base	Masked Helmet	3	3	1	1	100	6	2199-gamedata.base		o	
+a	2283-gamedata.base	Mercenary Leather Armour	4	6	1	1	100	6	2284-gamedata.base		o	
+a	2148-gamedata.base	Mercenary Plate	4	6	1	1	100	6	2147-gamedata.base		o	
+a	2188-gamedata.base	Monk Pants	4	5	1	1	100	6	2187-gamedata.base		o	
+a	2189-gamedata.base	Monk Robe	4	6	1	1	100	6	2187-gamedata.base		-	
+a	2197-gamedata.base	Ninja Gi	4	6	1	1	100	6	2191-gamedata.base		o	
+a	2221-chris_r.mod	Ninja Mask	3	3	1	1	100	6	2199-gamedata.base		o	
+a	2194-gamedata.base	Ninja Pants	4	5	1	1	100	6	2191-gamedata.base		o	
+a	2151-gamedata.base	Ninja Rags	4	6	1	1	100	6	2152-gamedata.base		o	
+a	51663-Newwworld.mod	Noble's Robe	4	6	1	1	100	6	51661-Newwworld.mod	51664-Newwworld.mod	o	
+a	51662-Newwworld.mod	Noble's Trousers	4	5	1	1	100	6	51666-Newwworld.mod	51665-Newwworld.mod	o	
+a	1534057-Newwworld Plus.mod	Padded Leather Jacket	4	5	1	1	100	6	1534059-Newwworld Plus.mod		-	
+a	2226-chris_r.mod	Paladin's Heavy Hachigane	3	3	1	1	100	6	2199-gamedata.base		-	
+a	2182-gamedata.base	Plate Jacket	4	6	1	1	100	6	2181-gamedata.base	3984-gamedata.base	o	
+a	1532813-Newwworld.mod	Plated Drifter's Leather Pants	4	4	1	1	100	6	1532814-Newwworld.mod		-	
+a	556-gamedata.base	Plated Longboots	4	2	1	1	100	6	2155-gamedata.base		o	
+a	2180-gamedata.base	Police Helmet	3	3	1	1	100	6	2181-gamedata.base		o	
+a	SHACKLES	Prisoner Shackles	4	2	1	1	100	6	5263-lanterns_otto.mod		-	
+a	REFERENCEARMOUR	REFERENCE	4	2	1	1	100	6	2155-gamedata.base		-	
+a	2308-clothes_v1.mod	Rag Loincloth	4	4	1	1	100	6	2312-clothes_v1.mod		o	
+a	64923-rebirth.mod	Rag Loincloth (Dyed)	4	4	1	1	100	6	2312-clothes_v1.mod		o	
+a	2309-clothes_v1.mod	Rag Shirt	4	6	1	1	100	6	2312-clothes_v1.mod		o	
+a	2185-gamedata.base	Rattan Hat	3	3	1	1	100	6	2207-gamedata.base		o	
+a	98562-rebirth.mod	Red Bandana	3	3	1	1	100	6	2199-gamedata.base	98801-rebirth.mod	-	
+a	1534062-Newwworld Plus.mod	Rusted Hive Shirt	4	2	1	1	100	6	1534054-Newwworld Plus.mod		-	
+a	18018-small_changes_otto.mod	Rusty Chain Shirt	4	2	1	1	100	6			o	
+a	18019-small_changes_otto.mod	Rusty Chainmail	4	2	1	1	100	6			o	
+a	1532828-Newwworld.mod	Rusty Chainmail Tagelmust	3	3	1	1	100	6	1532829-Newwworld.mod		o	
+a	2122-gamedata.base	Samurai Armour	4	6	1	1	100	6	14519-gamedata.base		o	
+a	549-gamedata.base	Samurai Boots	4	2	1	1	100	6	2146-gamedata.base		o	
+a	2159-gamedata.base	Samurai Clothpants	4	5	1	1	100	6	14519-gamedata.base		o	
+a	2145-gamedata.base	Samurai Helmet	3	3	1	1	100	6	14519-gamedata.base		o	
+a	2150-gamedata.base	Samurai Legplates	4	5	1	1	100	6	51319-rebirth.mod		o	
+a	1534055-Newwworld Plus.mod	Sandogasa	4	3	1	1	100	6	1534056-Newwworld Plus.mod		-	
+a	2223-chris_r.mod	Side-Angle Hachigane	3	3	1	1	100	6	2199-gamedata.base		o	
+a	62795-Newwworld.mod	Skeleton Mask	3	3	1	1	100	6	62796-Newwworld.mod		o	
+a	62178-rebirth.mod	Sleeveless Dustcoat	4	6	1	1	100	6	3060-gamedata.base		o	
+a	684-gamedata.base	Sleeveless Longcoat	4	6	1	1	100	6	2170-gamedata.base		o	
+a	2203-gamedata.base	Spiked Helmet	3	3	1	1	100	6	2199-gamedata.base		o	
+a	2168-gamedata.base	Square Goggles	3	1	1	1	100	6	2162-gamedata.base		o	
+a	18911-gamedata.base	Stout Hessian	4	4	1	1	100	6	18910-gamedata.base		o	
+a	2169-gamedata.base	Stout Hessian Uniform	4	4	1	1	100	6	18885-rebirth.mod		o	
+a	575-gamedata.base	Straw Hat	3	3	1	1	100	6	2146-gamedata.base		o	
+a	18033-small_changes_otto.mod	Swamp Ninja Mask	3	3	1	1	100	6	18031-small_changes_otto.mod		o	
+a	51640-rebirth.mod	Swamp Ninja Rags	4	6	1	1	100	6	2152-gamedata.base		-	
+a	2220-chris_r.mod	Tagelmust	3	3	1	1	100	6	2199-gamedata.base		o	
+a	2149-gamedata.base	Tin Can	3	3	1	1	100	6	2147-gamedata.base		o	
+a	2163-gamedata.base	Trader's Leathers	4	5	1	1	100	6	2162-gamedata.base		o	
+a	1415-gamedata.base	Tricorn Hat	3	3	1	1	100	6	1142-gamedata.base		o	
+a	2219-chris_r.mod	Turban	3	3	1	1	100	6	2199-gamedata.base		o	
+a	543-gamedata.base	Turtleneck	4	2	1	1	100	6			o	
+a	1533849-rebirth.mod	Unholy Chest Plate	4	6	1	1	100	6	1533854-rebirth.mod		-	
+a	2202-gamedata.base	Visored Helmet	3	3	1	1	100	6	2199-gamedata.base		o	
+a	53301-rebirth.mod	White Plate Jacket	4	6	1	1	100	6	2181-gamedata.base		-	
+a	1167-gamedata.base	White Vest	4	2	1	1	100	6		1266-gamedata.base	o	
+a	557-gamedata.base	Wooden Sandals	4	2	1	1	100	6	694-gamedata.base		o	
+a	2164-gamedata.base	Wool Hat	3	3	1	1	100	6	2162-gamedata.base		o	
+a	2158-gamedata.base	Worn-out Shorts	4	4	1	1	100	6	2155-gamedata.base		o	
+c	43948-rebirth.mod	Bull Backpack	5	4	1	1	100	4	4003-gamedata.base		-	20x20x1x5
+c	4002-gamedata.base	Garru Backpack	5	4	1	1	100	4	4003-gamedata.base		-	20x20x1x6
+c	1012-gamedata.base	Large Backpack	5	4	1	1	100	4	686-gamedata.base		-	12x20x1x1
+c	635-gamedata.base	Medium Backpack	5	4	1	1	100	4	686-gamedata.base		-	10x14x1x1
+c	1286-gamedata.base	Medium backpack (colored)	5	4	1	1	100	4	686-gamedata.base		-	10x14x1x1
+c	1017-gamedata.base	Old Traders backpack large	5	4	1	1	100	4	911-gamedata.base		-	12x20x1x1
+c	1018-gamedata.base	Old Traders backpack medium	5	4	1	1	100	4	911-gamedata.base		-	10x14x1x1
+c	1019-gamedata.base	Old Traders backpack small	4	4	1	1	100	4	911-gamedata.base		-	8x8x1x1
+c	45554-changes_otto.mod	Scavenger's Basket	5	4	1	1	100	4	5263-lanterns_otto.mod		-	10x14x1x1
+c	1389-gamedata.base	Shopkeeper goods bag	5	4	1	1	100	4	911-gamedata.base		-	20x20x1x1
+c	910-gamedata.base	Shopkeepers Backpack	5	4	1	1	100	4	911-gamedata.base		-	20x20x1x1
+c	576-gamedata.base	Small Backpack	3	3	1	1	100	4	686-gamedata.base		-	8x8x1x1
+c	46037-rebirth.mod	Small Backpack (colored)	3	3	1	1	100	4	686-gamedata.base		-	8x8x1x1
+c	1288-gamedata.base	Small Thieves Backpack	4	4	1	1	100	4	686-gamedata.base	96456-rebirth.mod	-	8x8x1x1
+c	46036-rebirth.mod	Thieves Backpack	5	4	1	1	100	4	686-gamedata.base	96456-rebirth.mod	-	10x14x1x1
+c	45555-changes_otto.mod	Trader's Wooden Backpack	5	4	1	1	100	4	5263-lanterns_otto.mod		-	8x8x3x3
+c	1499-gamedata.base	Traders Backpack Large	5	4	1	1	100	4	911-gamedata.base		-	10x14x2x3
+c	1498-gamedata.base	Traders Backpack Medium	5	4	1	1	100	4	911-gamedata.base		-	8x8x2x3
+c	46042-rebirth.mod	Wooden Backpack	5	4	1	1	100	4	5263-lanterns_otto.mod		-	8x8x3x3
+i	49052-Dialogue.mod	A Holy Purpose	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	43392-changes_otto.mod	AI Core	4	4	1	1	1	0	5263-lanterns_otto.mod		o	
+i	1359-gamedata.base	Advanced First Aid Kit	3	2	1	1000	100	1	5263-lanterns_otto.mod		o	
+i	1436-gamedata.base	Advanced Splint Kit	3	3	1	100	50	2	5263-lanterns_otto.mod		o	
+i	62173-rebirth.mod	Ancient Nutri-Rations	2	2	1	250	1	3	5263-lanterns_otto.mod		o	
+i	43953-rebirth.mod	Ancient Science Book	2	2	4	1	1	0	49930-rebirth.mod		o	
+i	42313-changes_otto.mod	Animal Claw	1	2	1	1	1	0	42312-changes_otto.mod		o	
+i	42314-changes_otto.mod	Animal Horn	1	3	1	1	1	0	42312-changes_otto.mod		o	
+i	42241-rebirth.mod	Animal Skin	4	2	1	1	1	0	5263-lanterns_otto.mod		m	
+i	42315-changes_otto.mod	Animal Teeth	1	1	1	1	1	0	42312-changes_otto.mod		o	
+i	2288-gamedata.base	Armour Plating	3	3	4	1	1	0	5263-lanterns_otto.mod		m	
+i	97903-rebirth.mod	Authentic Skeleton Repair Kit	3	2	1	100	20	12	5263-lanterns_otto.mod		o	
+i	209-gamedata.base	Basic First Aid Kit	2	1	1	150	5	1	5263-lanterns_otto.mod		o	
+i	53652-Dialogue.mod	Beautiful Tengu: A Tribute	2	2	1	1	1	13	49929-rebirth.mod		-	
+i	49050-Dialogue.mod	Birth Of The Phoenix	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	43316-rebirth.mod	Bloodrum	3	3	1	1	1	8	5263-lanterns_otto.mod		o	
+i	BLUEPRINT_ITEM	Blueprints	1	1	1	1	1	11			-	
+i	BLUEPRINT_ITEM_ARMOUR	Blueprints (armour)	1	1	1	1	1	11			-	
+i	BLUEPRINT_ITEM_GEAR	Blueprints (gear)	1	1	1	1	1	11			-	
+i	2223-gamedata.base	Blueprints large	2	2	1	1	1	11			-	
+i	95872-Newwworld.mod	Bolts [Heavies]	3	2	1	20	100	16	95998-Newwworld.mod		o	
+i	96000-Newwworld.mod	Bolts [Longs]	5	1	1	10	100	16	95999-Newwworld.mod		o	
+i	95781-rebirth.mod	Bolts [Regulars]	4	1	1	30	100	16	96003-Newwworld.mod		o	
+i	96014-rebirth.mod	Bolts [Toothpicks]	3	1	1	40	100	16	96015-rebirth.mod		o	
+i	16855-nodes_otto1.mod	Book	2	2	4	1	1	0	49929-rebirth.mod		o	
+i	50383-Dialogue.mod	Book Of Grace	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	50382-Dialogue.mod	Book Of Sacrifice	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	1946-gamedata.base	Bread	3	2	1	60	1	3	1958-gamedata.base		o	
+i	580-gamedata.base	Building Material	6	3	1	1	1	0	5263-lanterns_otto.mod		m	
+i	43394-changes_otto.mod	CPU Unit	3	3	1	1	1	0	5263-lanterns_otto.mod		o	
+i	1533843-rebirth.mod	CPU of Cat-Lon	3	3	1	1	1	0	5263-lanterns_otto.mod		-	
+i	1533859-rebirth.mod	CPU of Cat-Lon	3	3	1	1	1	0	5263-lanterns_otto.mod		-	
+i	1533669-rebirth.mod	CPU of General Hat-12	3	3	1	1	1	0	5263-lanterns_otto.mod		-	
+i	1533665-rebirth.mod	CPU of General Jang	3	3	1	1	1	0	5263-lanterns_otto.mod		-	
+i	1533517-rebirth.mod	CPU of Rhinobot	3	3	1	1	1	0	5263-lanterns_otto.mod		-	
+i	1533516-rebirth.mod	CPU of the Head of Agriculture	3	3	1	1	1	0	5263-lanterns_otto.mod		-	
+i	42304-changes_otto.mod	Cactus	3	1	1	0	1	0	42305-changes_otto.mod		m	
+i	1015-gamedata.base	Cactus Rum	3	4	1	1	1	8	1955-gamedata.base		o	
+i	43393-changes_otto.mod	Capacitor	3	2	1	1	1	0	5263-lanterns_otto.mod		m	
+i	56737-Dialogue.mod	Captive's Journal I	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	56738-Dialogue.mod	Captive's Journal II	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	56739-Dialogue.mod	Captive's Journal III	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	56740-Dialogue.mod	Captive's Journal IV	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	42328-changes_otto.mod	Carbon	3	3	1	1	1	0	5263-lanterns_otto.mod		-	
+i	54546-Newwworld.mod	Cats	1	1	100	1	1	14	54545-Newwworld.mod		-	
+i	42316-changes_otto.mod	Ceramic Bowl	2	2	1	1	1	0	5263-lanterns_otto.mod		o	
+i	2289-gamedata.base	Chainmail Sheets	3	3	1	1	1	0	5263-lanterns_otto.mod		m	
+i	57222-Dialogue.mod	Chalice Of Fire	2	2	1	1	1	0	5263-lanterns_otto.mod		-	
+i	43956-rebirth.mod	Chewsticks	3	2	1	40	1	3	46042-foodstuff.mod		o	
+i	54547-Newwworld.mod	Coin	1	1	1	1	1	0	54545-Newwworld.mod		-	
+i	43955-rebirth.mod	Cooked Vegetables	3	3	1	50	1	3	46042-foodstuff.mod		o	
+i	42158-gamedata.base	Copper	3	2	1	1	1	0	5263-lanterns_otto.mod		m	
+i	42160-gamedata.base	Copper Alloy Plates	4	3	1	1	1	0	5263-lanterns_otto.mod		m	
+i	42178-rebirth.mod	Cotton	3	3	1	1	1	0	42305-changes_otto.mod		m	
+i	97089-rebirth.mod	Crossbow Parts	3	2	1	1	1	0	5263-lanterns_otto.mod		m	
+i	51312-Dialogue.mod	Cultural Groupings And Evolution I	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	51313-Dialogue.mod	Cultural Groupings And Evolution II	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	42319-changes_otto.mod	Cup	2	2	1	1	1	0	5263-lanterns_otto.mod		-	
+i	43927-rebirth.mod	Damaged Book	2	2	4	1	1	0	49931-rebirth.mod		-	
+i	65078-Dialogue.mod	Doll	2	2	1	1	1	0	5263-lanterns_otto.mod		-	
+i	50518-Newwworld.mod	Dried Fish	1	3	1	40	1	3	50516-Newwworld.mod		o	
+i	50568-rebirth.mod	Dried Gristle Flaps	2	2	1	15	1	3	5263-lanterns_otto.mod		o	
+i	42334-changes_otto.mod	Dried Meat	2	2	1	30	1	3	5263-lanterns_otto.mod		o	
+i	43961-rebirth.mod	Dustwich	3	2	1	140	1	3	46042-foodstuff.mod		o	
+i	42164-gamedata.base	Electrical Components	3	2	1	1	1	0	5263-lanterns_otto.mod		m	
+i	44429-rebirth.mod	Empty Grog Can	2	3	1	1	1	0	5263-lanterns_otto.mod		-	
+i	44428-rebirth.mod	Empty Rum Bottle	3	4	1	1	1	0	1955-gamedata.base		-	
+i	43951-rebirth.mod	Engineering Research	2	2	4	1	1	11			o	
+i	584-gamedata.base	Fabrics	3	2	1	1	1	0	5263-lanterns_otto.mod		m	
+i	54030-Newwworld.mod	Fancy Rug	8	2	1	1	1	0	54032-Newwworld.mod		-	
+i	49381-rebirth.mod	Flotsam Safehouse Note	1	1	1	1	1	13			-	
+i	42083-rebirth.mod	Fog Prince Head	4	4	1	1	1	0	1961-gamedata.base		-	
+i	43959-rebirth.mod	Foodcube	3	2	1	150	1	3	46042-foodstuff.mod		o	
+i	49058-Dialogue.mod	Forbidden Sympathy	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	50567-rebirth.mod	Foul Raw Meat	2	2	1	20	1	15	5263-lanterns_otto.mod		o	
+i	1514-gamedata.base	Fuel	3	3	1	1	1	0	1014-gamedata.base		m	
+i	42318-changes_otto.mod	Gears	3	3	1	1	1	0	5263-lanterns_otto.mod		m	
+i	42189-rebirth.mod	Generator Core	3	2	1	1	1	0	5263-lanterns_otto.mod		m	
+i	43957-rebirth.mod	Gohan	3	3	1	150	1	3	5263-lanterns_otto.mod		o	
+i	50514-Newwworld.mod	Grand Fish	2	3	1	30	1	3	50516-Newwworld.mod		o	
+i	1534121-__Fixes.mod	Great White Claw	1	2	1	1	1	0	42312-changes_otto.mod		-	
+i	98510-rebirth.mod	Great White Skin	6	3	1	1	1	0	5263-lanterns_otto.mod		-	
+i	42309-changes_otto.mod	Greenfruit	3	3	1	1	1	0	42305-changes_otto.mod		m	
+i	43863-changes_otto.mod	Grind Machine	3	2	1	1	1	0	5263-lanterns_otto.mod		-	
+i	42311-changes_otto.mod	Grog	2	3	1	1	1	8	5263-lanterns_otto.mod		o	
+i	96409-Dialogue.mod	Gurgler Head	4	4	1	1	1	0	1961-gamedata.base		-	
+i	581-gamedata.base	Hacksaw	2	4	1	1	1	9	5263-lanterns_otto.mod		o	
+i	64917-rebirth.mod	Half-Eaten Ancient Science Book	2	2	1	1	1	0	49931-rebirth.mod		-	
+i	1230-gamedata.base	Hashish	3	2	1	1	1	8	1014-gamedata.base		o	
+i	1965-gamedata.base	Hemp	4	4	1	1	1	0	2023-gamedata.base		m	
+i	43396-changes_otto.mod	Hinge	3	2	1	1	1	0	5263-lanterns_otto.mod		m	
+i	46982-Newwworld.mod	Hoe	1	1	1	1	1	0	5263-lanterns_otto.mod		-	
+i	49053-Dialogue.mod	Holy Edict	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	1533445-Dialogue.mod	Holy Seal	1	1	1	1	1	0	54545-Newwworld.mod		-	
+i	50984-rebirth.mod	Horn of the Megaraptor	2	5	1	1	1	0	42312-changes_otto.mod		-	
+i	51372-rebirth.mod	Human Teeth	1	1	1	1	1	15	42312-changes_otto.mod		-	
+i	42240-rebirth.mod	ITEM	1	1	1	1	1	0			-	
+i	47238-rebirth.mod	ITEM	1	1	1	1	1	0			-	
+i	42159-gamedata.base	Iron Plates	4	3	1	1	1	0	5263-lanterns_otto.mod		m	
+i	48293-Dialogue.mod	King Shager's Reign	2	2	4	1	1	13	5263-lanterns_otto.mod		-	
+i	48294-Dialogue.mod	Kral's Last Stand	2	2	4	1	1	13	5263-lanterns_otto.mod		-	
+i	50323-rebirth.mod	Lam's Survival Vol.1	2	2	1	1	1	13	49929-rebirth.mod		-	
+i	48787-rebirth.mod	Lam's Survival Vol.3	2	2	1	1	1	13	49929-rebirth.mod		-	
+i	5348-gamedata.base	Lantern	1	2	1	200	25	0	696-gamedata.base		o	
+i	47185-Dialogue.mod	Lantern of Radiance	1	2	1	200	20	0	696-gamedata.base		o	
+i	2292-gamedata.base	Leather	2	3	4	1	1	0	5263-lanterns_otto.mod		m	
+i	53673-Dialogue.mod	Legend of Luquin I	2	2	1	1	1	13	49929-rebirth.mod		-	
+i	53674-Dialogue.mod	Legend of Luquin II	2	2	1	1	1	13	49929-rebirth.mod		-	
+i	51296-Dialogue.mod	Legend of the Forsaken Howler	1	1	1	1	1	13			-	
+i	51298-Dialogue.mod	Legend of the Foulhound	1	1	1	1	1	13			-	
+i	51299-Dialogue.mod	Legend of the Grievewraith	1	1	1	1	1	13			-	
+i	51294-Dialogue.mod	Legend of the Headless Ancient I	1	1	1	1	1	13			-	
+i	51295-Dialogue.mod	Legend of the Headless Ancient II	1	1	1	1	1	13			-	
+i	51297-Dialogue.mod	Legend of the Mist Ghoul	1	1	1	1	1	13			-	
+i	49492-Dialogue.mod	Letter From A Freedom Fighter	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49479-Dialogue.mod	Letter From A Swamper I	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49480-Dialogue.mod	Letter From A Swamper II	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49481-Dialogue.mod	Letter From A Swamper III	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49482-Dialogue.mod	Letter From A Swamper IV	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49486-Dialogue.mod	Letter From A Swamper V	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	50384-Dialogue.mod	Letter From Bad Teeth	1	1	1	1	1	13			-	
+i	49493-Dialogue.mod	Letter Of Farewell	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	53676-Dialogue.mod	Letter Of Parting	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	53677-Dialogue.mod	Letter Of The Condemned	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49055-Dialogue.mod	Letter To A Priest	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49474-Dialogue.mod	Letter To Darkbrow	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49476-Dialogue.mod	Letter To Hash	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49477-Dialogue.mod	Letter To Hash II	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49057-Dialogue.mod	Letter To Moll	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49054-Dialogue.mod	Letter To Priest Ton	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	42338-changes_otto.mod	Leviathan Pearl	3	3	1	1	1	0	5263-lanterns_otto.mod		o	
+i	49781-Dialogue.mod	Ludin's Report I	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49782-Dialogue.mod	Ludin's Report II	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49783-Dialogue.mod	Ludin's Report III	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	585-gamedata.base	Luxury Goods	3	2	1	1	1	0	5263-lanterns_otto.mod		o	
+i	49198-Dialogue.mod	Maril's Diary I	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49199-Dialogue.mod	Maril's Diary II	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49200-Dialogue.mod	Maril's Diary III	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	51307-Dialogue.mod	Mass Extinction I	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	51304-Dialogue.mod	Mass Extinction II	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	51305-Dialogue.mod	Mass Extinction III	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	51306-Dialogue.mod	Mass Extinction IV	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	43960-rebirth.mod	Meatwrap	3	2	1	100	1	3	46042-foodstuff.mod		o	
+i	582-gamedata.base	Medical Supplies	4	3	1	1	1	0	5263-lanterns_otto.mod		m	
+i	50960-Dialogue.mod	Mega City: The Beginning I	1	1	1	1	1	13			-	
+i	50961-Dialogue.mod	Mega City: The Beginning II	1	1	1	1	1	13			-	
+i	56122-rebirth.mod	Megacrab Ganglion	3	3	1	1	1	0	5263-lanterns_otto.mod		-	
+i	59239-Dialogue.mod	Membership Pack	3	3	1	1	1	0	5263-lanterns_otto.mod		-	
+i	49478-Dialogue.mod	Memo From Big Grim	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49495-Dialogue.mod	Memo From Moll	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	65002-Dialogue.mod	Men of Dirt	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49197-Dialogue.mod	Mission Graeme: Status	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	50381-Dialogue.mod	Moll's Speech	1	1	1	1	1	13			-	
+i	179-gamedata.quack	Money	2	1	100000	1	1	0			-	
+i	53654-Dialogue.mod	Money is Freedom	2	2	1	1	1	13	49929-rebirth.mod		-	
+i	43397-changes_otto.mod	Motor	4	3	1	1	1	0	5263-lanterns_otto.mod		m	
+i	59012-Dialogue.mod	Mystery Sack	3	3	1	0	1	0	42305-changes_otto.mod		-	
+i	49488-Dialogue.mod	Note From Blue Eyes	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	1533014-Dialogue.mod	Note From Moll	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	51310-Dialogue.mod	Okranite Theories In Relation To Findings I	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	51311-Dialogue.mod	Okranite Theories In Relation To Findings II	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	1533855-rebirth.mod	Old CPU Unit	3	3	1	1	1	0	5263-lanterns_otto.mod		-	
+i	45549-changes_otto.mod	Old Map	2	2	10	1	1	0	45548-changes_otto.mod		-	
+i	16856-nodes_otto1.mod	Parchment	3	1	1	1	1	0	5263-lanterns_otto.mod		-	
+i	42330-changes_otto.mod	Pearl Cup	2	2	1	1	1	0	5263-lanterns_otto.mod		o	
+i	43391-changes_otto.mod	Pearl Sword Holder	3	2	1	1	1	0	5263-lanterns_otto.mod		-	
+i	42331-changes_otto.mod	Pearl Urn	2	2	1	1	1	0	5263-lanterns_otto.mod		o	
+i	42332-changes_otto.mod	Pearl Vase	2	3	1	1	1	0	5263-lanterns_otto.mod		o	
+i	46981-Newwworld.mod	Pickaxe	1	1	1	1	1	0	5263-lanterns_otto.mod		-	
+i	1960-gamedata.base	Potatoes	4	4	1	1	1	3	1961-gamedata.base		o	
+i	43398-changes_otto.mod	Power Core	6	2	1	1	1	0	5263-lanterns_otto.mod		m	
+i	43399-changes_otto.mod	Press	3	2	1	1	1	0	5263-lanterns_otto.mod		m	
+i	49787-Dialogue.mod	Priest Tyluig's Note	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49786-Dialogue.mod	Priest Varloo's Note	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	53675-Dialogue.mod	Puppet	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	96004-Newwworld.mod	Ranger bolt PACK	5	1	1	30	100	16	96003-Newwworld.mod		-	
+i	42337-changes_otto.mod	Ration Pack	2	2	1	250	1	3	5263-lanterns_otto.mod		o	
+i	1866-gamedata.base	Raw Iron	3	2	1	1	1	0	5263-lanterns_otto.mod		m	
+i	42243-rebirth.mod	Raw Meat	2	2	1	30	1	15	5263-lanterns_otto.mod		o	
+i	1515-gamedata.base	Raw Stone	6	4	1	1	1	0	1867-gamedata.base		m	
+i	1016-gamedata.base	Rice Bowl	3	3	1	50	1	3	5263-lanterns_otto.mod		o	
+i	42307-changes_otto.mod	Riceweed	3	2	1	1	1	0	42305-changes_otto.mod		m	
+i	48736-Newwworld.mod	RoboPiece13	1	1	1	1	1	0			-	
+i	48737-Newwworld.mod	RoboPiece14	1	1	1	1	1	0			-	
+i	48738-Newwworld.mod	RoboPiece16	1	1	1	1	1	0			-	
+i	48733-Newwworld.mod	RoboPiece4	1	1	1	1	1	0			-	
+i	48735-Newwworld.mod	RoboPiece8	1	1	1	1	1	0			-	
+i	583-gamedata.base	Robotics Components	4	2	1	1	1	0	1014-gamedata.base		m	
+i	48700-rebirth.mod	Rotten Food	2	2	1	0	0	0	46042-foodstuff.mod		-	
+i	42310-changes_otto.mod	Sake	2	3	1	1	1	8	5263-lanterns_otto.mod		o	
+i	49045-Dialogue.mod	Scripture of Radiance Vol. I	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49046-Dialogue.mod	Scripture of Radiance Vol. II	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49047-Dialogue.mod	Scripture of Radiance Vol. III	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49048-Dialogue.mod	Scripture of Radiance Vol. IV	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49049-Dialogue.mod	Scripture of Radiance Vol. V	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	108-limbs.mod	Severed Cannibal Left Arm	2	6	1	10	1	17	96009-limbs.mod		-	
+i	110-limbs.mod	Severed Cannibal Left Leg	2	7	1	10	1	17	96009-limbs.mod		-	
+i	109-limbs.mod	Severed Cannibal Right Arm	2	6	1	10	1	17	96009-limbs.mod		-	
+i	111-limbs.mod	Severed Cannibal Right Leg	2	7	1	10	1	17	96009-limbs.mod		-	
+i	112-limbs.mod	Severed Cannibal Skav Left Arm	2	6	1	10	1	17	96010-limbs.mod		-	
+i	114-limbs.mod	Severed Cannibal Skav Left Leg	2	7	1	10	1	17	96010-limbs.mod		-	
+i	113-limbs.mod	Severed Cannibal Skav Right Arm	2	6	1	10	1	17	96010-limbs.mod		-	
+i	115-limbs.mod	Severed Cannibal Skav Right Leg	2	7	1	10	1	17	96010-limbs.mod		-	
+i	96901-limbs.mod	Severed Hive Left Arm	2	6	1	10	1	17	96905-limbs.mod		-	
+i	96906-limbs.mod	Severed Hive Left Arm	2	6	1	10	1	17	96910-limbs.mod		-	
+i	96911-limbs.mod	Severed Hive Left Arm	2	6	1	10	1	17	96915-limbs.mod		-	
+i	96902-limbs.mod	Severed Hive Left Leg	2	7	1	10	1	17	96905-limbs.mod		-	
+i	96907-limbs.mod	Severed Hive Left Leg	2	7	1	10	1	17	96910-limbs.mod		-	
+i	96912-limbs.mod	Severed Hive Left Leg	2	7	1	10	1	17	96915-limbs.mod		-	
+i	96903-limbs.mod	Severed Hive Right Arm	2	6	1	10	1	17	96905-limbs.mod		-	
+i	96908-limbs.mod	Severed Hive Right Arm	2	6	1	10	1	17	96910-limbs.mod		-	
+i	96913-limbs.mod	Severed Hive Right Arm	2	6	1	10	1	17	96915-limbs.mod		-	
+i	96904-limbs.mod	Severed Hive Right Leg	2	7	1	10	1	17	96905-limbs.mod		-	
+i	96909-limbs.mod	Severed Hive Right Leg	2	7	1	10	1	17	96910-limbs.mod		-	
+i	96914-limbs.mod	Severed Hive Right Leg	2	7	1	10	1	17	96915-limbs.mod		-	
+i	100-limbs.mod	Severed Human Left Arm	2	6	1	10	1	17	120-limbs.mod		-	
+i	102-limbs.mod	Severed Human Left Leg	2	7	1	10	1	17	120-limbs.mod		-	
+i	101-limbs.mod	Severed Human Right Arm	2	6	1	10	1	17	120-limbs.mod		-	
+i	103-limbs.mod	Severed Human Right Leg	2	7	1	10	1	17	120-limbs.mod		-	
+i	104-limbs.mod	Severed Shek Left Arm	2	6	1	10	1	17	96007-limbs.mod		-	
+i	106-limbs.mod	Severed Shek Left Leg	2	7	1	10	1	17	96007-limbs.mod		-	
+i	105-limbs.mod	Severed Shek Right Arm	2	6	1	10	1	17	96007-limbs.mod		-	
+i	107-limbs.mod	Severed Shek Right Leg	2	7	1	10	1	17	96007-limbs.mod		-	
+i	48291-Dialogue.mod	Shager's Overthrow	2	2	4	1	1	13	5263-lanterns_otto.mod		-	
+i	1534063-Newwworld.mod	Simple Rug	8	2	1	1	1	0	1534064-Newwworld.mod		-	
+i	45557-changes_otto.mod	Skeleton Eye	3	2	1	1	1	0	5263-lanterns_otto.mod		o	
+i	43395-changes_otto.mod	Skeleton Muscle	5	1	1	1	1	0	5263-lanterns_otto.mod		m	
+i	18020-gamedata.base	Skeleton Repair Kit	3	2	1	500	50	12	5263-lanterns_otto.mod		o	
+i	56645-rebirth.mod	Sleeping Bag	5	3	1	1	1	0	5263-lanterns_otto.mod		o	
+i	42320-changes_otto.mod	Small Emperor Statue	2	3	1	1	1	0	5263-lanterns_otto.mod		-	
+i	1435-gamedata.base	Splint Kit	2	2	1	100	25	2	5263-lanterns_otto.mod		o	
+i	97090-rebirth.mod	Spring Steel	4	1	1	1	1	0	5263-lanterns_otto.mod		m	
+i	515-gamedata.base	Standard first aid kit	2	2	1	400	40	1	5263-lanterns_otto.mod		o	
+i	579-gamedata.base	Steel bars	6	1	1	1	1	0	5263-lanterns_otto.mod		m	
+i	1932-gamedata.base	Strawflour	5	4	1	1	1	0	1954-gamedata.base		m	
+i	54549-Newwworld.mod	String of Cats	2	1	100	1	1	14	54545-Newwworld.mod		-	
+i	49494-Dialogue.mod	Suicide Note	1	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	52283-rebirth.mod	Tech	1	1	1	1	1	0			-	
+i	52284-rebirth.mod	Tech Hunter's Notes: Leviathan Coast	2	2	1	1	1	13			-	
+i	57396-rebirth.mod	Tech Hunter's Notes: Pool of Obedience	2	2	1	1	1	13			-	
+i	95868-rebirth.mod	Tech Hunter's Notes: Shopper's Guide	2	2	1	1	1	13			-	
+i	57728-rebirth.mod	Tech Hunter's Notes: The Ashlands	2	2	1	1	1	13			-	
+i	1531906-rebirth.mod	Tech Hunter's Notes: The Ashlands pt II	2	2	1	1	1	13			-	
+i	49361-rebirth.mod	Tech Hunter's Notes: The Black Desert	2	2	1	1	1	13			-	
+i	49360-rebirth.mod	Tech Hunter's Notes: The Holy Nation	2	2	1	1	1	13			-	
+i	57395-rebirth.mod	Tech Hunter's Notes: The Shrieking Forest	2	2	1	1	1	13			-	
+i	52282-rebirth.mod	Tech Hunter's Notes: The Swamps	2	2	1	1	1	13			-	
+i	53656-Dialogue.mod	The Blessing Of Slavery	2	2	1	1	1	13	49929-rebirth.mod		-	
+i	51300-Dialogue.mod	The Cannibal Plains: De-evolution Of Man?	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	48295-Dialogue.mod	The Guiding Light I	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	48296-Dialogue.mod	The Guiding Light II	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	48297-Dialogue.mod	The Guiding Light III	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49043-Dialogue.mod	The Guiding Light IV	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49056-Dialogue.mod	The Guiding Light V	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49780-Dialogue.mod	The Guiding Light VI	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	49051-Dialogue.mod	The Holy Crusade	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	42322-changes_otto.mod	The Holy Flame	3	3	1	1	1	0	5263-lanterns_otto.mod		-	
+i	48298-Dialogue.mod	The Little Boy That Got Dismembered By Skeletons	2	2	4	1	1	13	5263-lanterns_otto.mod		-	
+i	51315-Dialogue.mod	The Lost Ancients I	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	51314-Dialogue.mod	The Lost Ancients II	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	51309-Dialogue.mod	The Mystery Of Skeletech I	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	51308-Dialogue.mod	The Mystery Of Skeletech II	3	3	1	1	1	13	5263-lanterns_otto.mod		-	
+i	64281-Dialogue.mod	The Pacifier: Guidance For A Troublemaker	1	1	1	1	1	13			-	
+i	53653-Dialogue.mod	The Red Rebellion	2	2	1	1	1	13	49929-rebirth.mod		-	
+i	53655-Dialogue.mod	The United Cities, A United Power	2	2	1	1	1	13	49929-rebirth.mod		-	
+i	50517-Newwworld.mod	Thinfish	1	3	1	20	1	3	50516-Newwworld.mod		o	
+i	43404-changes_otto.mod	Tools	3	2	1	1	1	9	5263-lanterns_otto.mod		o	
+i	96001-Newwworld.mod	Toothpick Bolt PACK	3	1	1	30	100	16	96002-Newwworld.mod		-	
+i	97851-Dialogue.mod	Unite	1	1	1	1	1	0			-	
+i	53657-Dialogue.mod	United Weekly I	3	3	1	1	1	13	49929-rebirth.mod		-	
+i	53658-Dialogue.mod	United Weekly II	3	3	1	1	1	13	49929-rebirth.mod		-	
+i	53659-Dialogue.mod	United Weekly III	3	3	1	1	1	13	49929-rebirth.mod		-	
+i	53660-Dialogue.mod	United Weekly IV	3	3	1	1	1	13	49929-rebirth.mod		-	
+i	53661-Dialogue.mod	United Weekly V	3	3	1	1	1	13	49929-rebirth.mod		-	
+i	97852-Dialogue.mod	United Weekly VI	3	3	1	1	1	13	49929-rebirth.mod		-	
+i	97853-Dialogue.mod	United Weekly VII	3	3	1	1	1	13	49929-rebirth.mod		-	
+i	1533966-Dialogue.mod	Unknown Old Book	2	2	4	1	1	13			-	
+i	49487-Dialogue.mod	WANTED: 'Four-Teeth' Milton	3	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	56682-Dialogue.mod	WANTED: Big Bo	1	1	1	1	1	13			-	
+i	56791-Dialogue.mod	WANTED: Blue Eyes	1	1	1	1	1	13			-	
+i	51391-rebirth.mod	WANTED: Bugmaster	1	1	1	1	1	13			-	
+i	56789-Dialogue.mod	WANTED: Butcher Of Black Scratch	1	1	1	1	1	13			-	
+i	64914-rebirth.mod	WANTED: Cannibal Leaders	1	1	1	1	1	13			-	
+i	44921-rebirth.mod	WANTED: Dust King	3	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	56685-Dialogue.mod	WANTED: Ells	1	1	1	1	1	13			-	
+i	64701-Dialogue.mod	WANTED: Flying Bull	1	1	1	1	1	13			-	
+i	64699-Dialogue.mod	WANTED: Ghost	1	1	1	1	1	13			-	
+i	98228-Dialogue.mod	WANTED: Giant King Gurgler	1	1	1	1	1	13			-	
+i	98632-Dialogue.mod	WANTED: Gorrillo	3	1	1	1	1	13	5263-lanterns_otto.mod		-	
+i	98227-Dialogue.mod	WANTED: Gutterhead	1	1	1	1	1	13			-	
+i	56735-Dialogue.mod	WANTED: Jaegar The Mad	1	1	1	1	1	13			-	
+i	51393-rebirth.mod	WANTED: Moll	1	1	1	1	1	13			-	
+i	56733-Dialogue.mod	WANTED: Old Grey	1	1	1	1	1	13			-	
+i	56792-Dialogue.mod	WANTED: Razor	1	1	1	1	1	13			-	
+i	96354-__Southern hive.mod	WANTED: Sand Ninja Oni	1	1	1	1	1	13			-	
+i	65254-Dialogue.mod	WANTED: Savant the Skin Eater	1	1	1	1	1	13			-	
+i	63883-Dialogue.mod	WANTED: Shade	1	1	1	1	1	13			-	
+i	65005-Dialogue.mod	WANTED: Simion	1	1	1	1	1	13			-	
+i	56787-Dialogue.mod	WANTED: The Black Dragon Duo	1	1	1	1	1	13			-	
+i	56790-Dialogue.mod	WANTED: The Canyonlands Killer	1	1	1	1	1	13			-	
+i	56788-Dialogue.mod	WANTED: The Preacher	1	1	1	1	1	13			-	
+i	56786-Dialogue.mod	WANTED: The Red Bandit	1	1	1	1	1	13			-	
+i	56736-Dialogue.mod	WANTED: Tinfist	1	1	1	1	1	13			-	
+i	98165-Dialogue.mod	WANTED: Tora The Gutless	1	1	1	1	1	13			-	
+i	95810-Dialogue.mod	WANTED: Valamon	1	1	1	1	1	13			-	
+i	98646-Dialogue.mod	WANTED: Voodoo Brothers	1	1	1	1	1	13			-	
+i	56732-Dialogue.mod	WANTED: White Eyebrow	1	1	1	1	1	13			-	
+i	1914-gamedata.base	Water	5	5	1	1	1	0	1014-gamedata.base		m	
+i	12617-nodes_otto.mod	Water Jug	2	3	1	1	1	0	5263-lanterns_otto.mod		-	
+i	48292-Dialogue.mod	Way Of The Warrior: The Book Of Kral	2	2	4	1	1	13	5263-lanterns_otto.mod		-	
+i	1913-gamedata.base	Wheatstraw	5	5	1	1	1	0	1959-gamedata.base		m	
+i	42317-changes_otto.mod	Wooden Bowl	2	2	1	1	1	0	5263-lanterns_otto.mod		-	
+i	43862-changes_otto.mod	Wrench	3	2	1	1	1	0	5263-lanterns_otto.mod		-	
+i	49380-rebirth.mod	_LETTER TEMPLATE	1	1	1	1	1	13			-	
+l	96134-Newwworld.mod	Economy Arm (left)	2	6	1	1	100	0	96138-Newwworld.mod		o	
+l	96137-Newwworld.mod	Economy Arm (right)	2	6	1	1	100	0	96138-Newwworld.mod		o	
+l	96136-Newwworld.mod	Economy Leg (left)	2	7	1	1	100	0	96138-Newwworld.mod		o	
+l	96135-Newwworld.mod	Economy Leg (right)	2	7	1	1	100	0	96138-Newwworld.mod		o	
+l	96798-Newwworld.mod	HIVE Left Arm Stump	2	6	1	1	100	0			-	
+l	96799-Newwworld.mod	HIVE Right Arm Stump	2	6	1	1	100	0			-	
+l	96796-Newwworld.mod	Hive Left Leg	2	7	1	1	100	0			-	
+l	96797-Newwworld.mod	Hive Right Leg	2	7	1	1	100	0			-	
+l	95510-Newwworld.mod	Human Left Arm Stump	2	6	1	1	100	0			-	
+l	95515-Newwworld.mod	Human Left Leg	2	7	1	1	100	0			-	
+l	95513-Newwworld.mod	Human Right Arm Stump	2	6	1	1	100	0			-	
+l	95514-Newwworld.mod	Human Right Leg	2	7	1	1	100	0			-	
+l	96022-Newwworld.mod	Industrial Lifter Arm (left)	2	6	1	1	100	0	96023-Newwworld.mod		o	
+l	96024-Newwworld.mod	Industrial Lifter Arm (right)	2	6	1	1	100	0	96023-Newwworld.mod		-	
+l	96186-Newwworld.mod	KLR Series Arm (left)	2	6	1	1	100	0	96190-Newwworld.mod		-	
+l	96187-Newwworld.mod	KLR Series Arm (right)	2	6	1	1	100	0	96190-Newwworld.mod		-	
+l	96188-Newwworld.mod	KLR Series Leg (left)	2	7	1	1	100	0	96190-Newwworld.mod		-	
+l	96189-Newwworld.mod	KLR Series Leg (right)	2	7	1	1	100	0	96190-Newwworld.mod		-	
+l	96020-Newwworld.mod	Scout Leg (left)	2	7	1	1	100	0	96019-Newwworld.mod		o	
+l	96021-Newwworld.mod	Scout Leg (right)	2	7	1	1	100	0	96019-Newwworld.mod		o	
+l	95747-Newwworld.mod	Skeleton Arm (left)	2	6	1	1	100	0	95580-Newwworld.mod		o	
+l	95748-Newwworld.mod	Skeleton Arm (right)	2	6	1	1	100	0	95580-Newwworld.mod		-	
+l	95872-rebirth.mod	Skeleton Leg (left)	2	7	1	1	100	0	96190-Newwworld.mod		-	
+l	96022-rebirth.mod	Skeleton Leg (right)	2	7	1	1	100	0	96190-Newwworld.mod		-	
+l	95871-rebirth.mod	Steady Arm (left)	2	6	1	1	100	0	96190-Newwworld.mod		o	
+l	95579-Newwworld.mod	Stealth Leg (left)	2	7	1	1	100	0	95580-Newwworld.mod		-	
+l	95742-Newwworld.mod	Stealth Leg (right)	2	7	1	1	100	0	95580-Newwworld.mod		-	
+l	95870-rebirth.mod	Thief's Arm (right)	2	6	1	1	100	0	95580-Newwworld.mod		-	
+w	56729-Dialogue.mod	Bull Horn Axe	10	2	1	1	100	5			-	
+w	52292-rebirth.mod	Combat Cleaver	8	2	1	1	100	5			o	
+w	52305-rebirth.mod	Desert Sabre	8	2	1	1	100	5			o	
+w	56728-Dialogue.mod	Exile Plank	10	2	1	1	100	5			-	
+w	FISTS	FISTS	1	1	1	1	100	5			-	
+w	53668-rebirth.mod	FISTS- robo	1	1	1	1	100	5			-	
+w	52306-rebirth.mod	Falling Sun	10	2	1	1	100	5			o	
+w	2606-gamedata.base	Flesh Cleaver	8	2	1	1	100	5			o	
+w	52304-rebirth.mod	Foreign Sabre	8	2	1	1	100	5			-	
+w	477-gamedata.base	Fragment Axe	10	2	1	1	100	5			o	
+w	923-gamedata.base	Guardless Katana	7	1	1	1	100	5			o	
+w	52290-rebirth.mod	Heavy Jitte	9	1	1	1	100	5			o	
+w	52307-rebirth.mod	Heavy Polearm	10	1	1	1	100	5			-	
+w	52287-rebirth.mod	Holed Sabre	8	2	1	1	100	5			o	
+w	475-gamedata.base	Horse Chopper	8	2	1	1	100	5			o	
+w	52295-rebirth.mod	Iron Club	7	1	1	1	100	5			o	
+w	2064-gamedata.base	Iron Stick	7	1	1	1	100	5			o	
+w	52303-rebirth.mod	Jitte	7	1	1	1	100	5			o	
+w	476-gamedata.base	Katana	7	1	1	1	100	5			o	
+w	478-gamedata.base	Long Cleaver	9	2	1	1	100	5			-	
+w	901-gamedata.base	Longsword	7	1	1	1	100	5			o	
+w	2110-gamedata.base	Mercenary Club	7	1	1	1	100	5			o	
+w	52300-rebirth.mod	Moon Cleaver	9	2	1	1	100	5			o	
+w	52308-rebirth.mod	Naginata	10	1	1	1	100	5			o	
+w	52309-rebirth.mod	Naginata Katana	9	1	1	1	100	5			-	
+w	924-gamedata.base	Ninja Blade	7	1	1	1	100	5			o	
+w	922-gamedata.base	Nodachi	10	1	1	1	100	5			o	
+w	52299-rebirth.mod	Paladin's Cross	10	2	1	1	100	5			-	
+w	902-gamedata.base	Plank	10	2	1	1	100	5			-	
+w	52301-rebirth.mod	Polearm	10	1	1	1	100	5			o	
+w	903-gamedata.base	Ringed Sabre	8	2	1	1	100	5			o	
+w	65260-rebirth.mod	Short-Cleaver	7	1	1	1	100	5			o	
+w	52297-rebirth.mod	Spiked Club	7	1	1	1	100	5			o	
+w	52302-rebirth.mod	Staff	10	1	1	1	100	5			o	
+w	474-gamedata.base	Topper	9	1	1	1	100	5			o	
+w	1020-gamedata.base	Wakizashi	6	1	1	1	100	5			o	
+w	46990-rebirth.mod	_bull type	1	1	1	1	100	5			-	
+w	46991-rebirth.mod	_bull type weak	1	1	1	1	100	5			-	
+w	3982-gamedata.base	_dog type weapon	1	1	1	1	100	5			-	
+w	43887-rebirth.mod	_duck type weapon	1	1	1	1	100	5			-	
+w	3968-gamedata.base	_elephant type	1	1	1	1	100	5			-	
+w	56124-rebirth.mod	_garru	1	1	1	1	100	5			-	
+w	3934-gamedata.base	_giraffe type	1	1	1	1	100	5			-	
+w	43897-rebirth.mod	_gorillo	1	1	1	1	100	5			-	
+w	42075-gamedata.base	_robot spider type	1	1	1	1	100	5			-	
+w	56092-rebirth.mod	_skimmer	1	1	1	1	100	5			-	
+w	43883-rebirth.mod	_spider type	1	1	1	1	100	5			-	
+w	50853-rebirth.mod	_spider type small	1	1	1	1	100	5			-	
+x	66290-Newwworld.mod	Eagle's Cross	10	2	1	1	100	0	66291-Newwworld.mod		o	
+x	95724-Dialogue.mod	Junkbow	6	2	1	1	100	0	66533-Newwworld.mod		o	
+x	65870-rebirth.mod	Oldworld Bow MkI	8	2	1	1	100	0	53644-rebirth.mod		o	
+x	53643-rebirth.mod	Oldworld Bow MkII	8	2	1	1	100	0	53644-rebirth.mod		o	
+x	66169-Newwworld.mod	Ranger	7	2	1	1	100	0	66170-Newwworld.mod		o	
+x	95764-rebirth.mod	Spring Bat	7	2	1	1	100	0	95869-Newwworld.mod		o	
+x	66534-Newwworld.mod	Tooth Pick	6	2	1	1	100	0	66533-Newwworld.mod		o	
