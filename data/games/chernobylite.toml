@@ -1,0 +1,60 @@
+name = "Chernobylite"
+tab = "Backpack"
+accent = [90, 190, 110]
+kind = "Chernobylite save"
+markers = ["/Backpack", "/Storage"]
+subtitle = '''SaveGameFile.sav (the last day; earlier days are Day1.sav and so on) from %LOCALAPPDATA%\ChernobylGame\Saved\SaveGames. Skill points, and the crafting materials, ammo and medicine in your backpack and base storage. Close the game first.'''
+tiles = [
+    ["Skill points", "/Skill points"],
+]
+
+[[lists]]
+title = "Backpack"
+path = "/Backpack"
+shape = "array"
+id_key = "Item"
+qty_keys = ["Amount"]
+names = [
+    ["Adrenaline", "Adrenaline"],
+    ["Alcohol", "Alcohol"],
+    ["Ammo3", "Ammo type 3"],
+    ["Ammo5", "Ammo type 5"],
+    ["Ammo7", "Ammo type 7"],
+    ["AmmoBlaster", "Blaster ammo"],
+    ["AntiRad", "Radiation medicine"],
+    ["CeramicPlate", "Ceramic plate"],
+    ["Chemicals", "Chemicals"],
+    ["ElectronicalParts", "Electronic parts"],
+    ["Flammable", "Flammable parts"],
+    ["Flare", "Flare"],
+    ["GasMaskFilter", "Gas mask filter"],
+    ["Herbs", "Herbs"],
+    ["Lockpick", "Lockpick"],
+    ["MechanicalParts", "Mechanical parts"],
+    ["medicine", "First aid kit"],
+    ["MetalPlate", "Metal plate"],
+    ["Mushrooms", "Mushrooms"],
+    ["WeakAntirad", "Anti-radiation ointment"],
+    ["WeakMedicine", "Healing salve"],
+    ["WeakPsycho", "Calming salts"],
+]
+
+[lists.max]
+ids = ["Chemicals", "ElectronicalParts", "Flammable", "Herbs", "MechanicalParts", "Mushrooms"]
+cap = 30
+estimate = false
+about = "Fills every stack of plain crafting materials here."
+
+[[lists]]
+title = "Storage"
+path = "/Storage"
+shape = "array"
+id_key = "Item"
+qty_keys = ["Amount"]
+names_from = "Backpack"
+
+[lists.max]
+ids = ["Chemicals", "ElectronicalParts", "Flammable", "Herbs", "MechanicalParts", "Mushrooms"]
+cap = 30
+estimate = false
+about = "Fills every stack of plain crafting materials here."

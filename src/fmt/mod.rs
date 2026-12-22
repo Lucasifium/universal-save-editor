@@ -447,6 +447,12 @@ pub mod brutal_legend;
 pub mod bards_tale;
 pub mod overlord;
 pub mod freedom_force;
+pub mod transistor;
+pub mod double_dragon_neon;
+pub mod chernobylite;
+pub mod depth_hunter2;
+pub mod super_luckys_tale;
+pub mod named_values;
 pub mod grimrock2;
 pub mod bloons;
 pub mod wo4;
@@ -1422,6 +1428,36 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if hotline2::looks(d) {
         if let Ok(t) = hotline2::parse(d) {
+            return Some(t);
+        }
+    }
+    if transistor::looks(d) {
+        if let Ok(t) = transistor::parse(d) {
+            return Some(t);
+        }
+    }
+    if double_dragon_neon::looks(d) {
+        if let Ok(t) = double_dragon_neon::parse(d) {
+            return Some(t);
+        }
+    }
+    if chernobylite::looks(d) {
+        if let Ok(t) = chernobylite::parse(d) {
+            return Some(t);
+        }
+    }
+    if depth_hunter2::looks(d) {
+        if let Ok(t) = depth_hunter2::parse(d) {
+            return Some(t);
+        }
+    }
+    if super_luckys_tale::looks(d) {
+        if let Ok(t) = super_luckys_tale::parse(d) {
+            return Some(t);
+        }
+    }
+    if named_values::looks(d) {
+        if let Ok(t) = named_values::parse(d) {
             return Some(t);
         }
     }

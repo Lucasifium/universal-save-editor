@@ -318,6 +318,19 @@
 - Override: Mech City Brawl: new screen for the coins you spend on skins and accessories, and the campaign's research points and research ranks.
 - Kings of Lorn: The Fall of Ebris: new screen for lives, health, energy, arrows and bolts.
 - Rambo: The Video Game: new screen for skill points, rank and experience.
+- Transistor: new screen for Memory (MEM) and the slots for passive and upgrade Functions.
+- Midnight Fight Express: new screen for money, skill points and level.
+- Double Dragon Gaiden: Rise of the Dragons: new screen for tokens, and the cash and continues of each saved run.
+- Double Dragon Neon: new screen for the money you spend in the shops.
+- My Garage: new screen for money, your needs and the clock.
+- Zombie Shooter: new screen for money, experience and level-ups to spend.
+- The Adventures of Chris: new screen for health, balloons, magic and cookies.
+- Zombie Panic in Wonderland DX: new screen for lives, credits and ammo of the story run in progress.
+- Chernobylite: new screen for skill points, and the crafting materials, ammo and medicine in your backpack and base storage.
+- Black Skylands: new screen for money, health, supplies and spare ammo.
+- Depth Hunter 2: Deep Dive: new screen for coins, gold coins and experience.
+- Super Lucky's Tale: new screen for coins, lives and points.
+- River Tails: Stronger Together: new screen for the radishes you spend on outfits.
 
 ## 0.9.15
 

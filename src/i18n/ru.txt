@@ -747,6 +747,161 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# data/games, indies 11
+
+Assault rifles
+= Штурмовые винтовки
+
+Balloons
+= Шарики
+
+Coins ever found
+= Всего найдено монет
+
+Fights completed
+= Завершённые бои
+
+Fills every stack of plain crafting materials here.
+= Заполняет здесь каждую стопку обычных материалов для крафта.
+
+Flamethrower
+= Огнемёт
+
+Game screen: Memory (MEM) and the slots for passive and upgrade Functions
+= Экран игры: память (MEM) и ячейки для пассивных и улучшающих функций
+
+Game screen: coins, gold coins and experience
+= Экран игры: монеты, золотые монеты и опыт
+
+Game screen: coins, lives and points
+= Экран игры: монеты, жизни и очки
+
+Game screen: health, balloons, magic and cookies
+= Экран игры: здоровье, шарики, магия и печенье
+
+Game screen: lives, credits and ammo of the story run in progress
+= Экран игры: жизни, кредиты и патроны текущего прохождения сюжета
+
+Game screen: money, experience and level-ups to spend
+= Экран игры: деньги, опыт и нераспределённые повышения уровня
+
+Game screen: money, health, supplies and spare ammo
+= Экран игры: деньги, здоровье, припасы и запасные патроны
+
+Game screen: money, skill points and level
+= Экран игры: деньги, очки навыков и уровень
+
+Game screen: money, your needs and the clock
+= Экран игры: деньги, ваши потребности и время
+
+Game screen: skill points, and the crafting materials, ammo and medicine in your backpack and base storage
+= Экран игры: очки навыков, а также материалы, патроны и лекарства в рюкзаке и на складе базы
+
+Game screen: the money you spend in the shops
+= Экран игры: деньги, которые вы тратите в магазинах
+
+Game screen: the radishes you spend on outfits
+= Экран игры: редиски, которые вы тратите на наряды
+
+Game screen: tokens, and the cash and continues of each saved run
+= Экран игры: жетоны, а также деньги и продолжения каждого сохранённого забега
+
+Heavy machine gun
+= Тяжёлый пулемёт
+
+Level-ups to spend
+= Нераспределённые повышения уровня
+
+Luma energy
+= Энергия Люмы
+
+MFEGameSaveData.dat from Steam\\userdata\\<your id>\\1390410\\remote. Money, skill points and level. Close the game first.
+= MFEGameSaveData.dat из Steam\userdata\<your id>\1390410\remote. Деньги, очки навыков и уровень. Сначала закройте игру.
+
+Maximum balloons
+= Максимум шариков
+
+Maximums
+= Максимумы
+
+Medkits
+= Аптечки
+
+Memory (MEM)
+= Память (MEM)
+
+Passive slots
+= Пассивные ячейки
+
+Pistols
+= Пистолеты
+
+Profile1.sav (one file per slot) from Documents\\Saved Games\\Transistor. Memory (MEM) and the slots for passive and upgrade Functions. Close the game first.
+= Profile1.sav (по файлу на слот) из Documents\Saved Games\Transistor. Память (MEM) и ячейки для пассивных и улучшающих функций. Сначала закройте игру.
+
+Rifles
+= Винтовки
+
+RiverTails_save.sav from AppData\\LocalLow\\Kid Onion Studio\\River Tails - Stronger Together. The radishes you spend on outfits. Close the game first.
+= RiverTails_save.sav из AppData\LocalLow\Kid Onion Studio\River Tails - Stronger Together. Редиски, которые вы тратите на наряды. Сначала закройте игру.
+
+SaveFile from <game folder>\\SLT_Data\\SavesDir. Coins, lives and points. Close the game first.
+= SaveFile из <папка игры>\SLT_Data\SavesDir. Монеты, жизни и очки. Сначала закройте игру.
+
+SaveGameFile.sav (the last day; earlier days are Day1.sav and so on) from %LOCALAPPDATA%\\ChernobylGame\\Saved\\SaveGames. Skill points, and the crafting materials, ammo and medicine in your backpack and base storage. Close the game first.
+= SaveGameFile.sav (последний день; более ранние — Day1.sav и далее) из %LOCALAPPDATA%\ChernobylGame\Saved\SaveGames. Очки навыков, а также материалы, патроны и лекарства в рюкзаке и на складе базы. Сначала закройте игру.
+
+Ship energy
+= Энергия корабля
+
+Shotguns
+= Дробовики
+
+Sniper rifles
+= Снайперские винтовки
+
+Spare ammo
+= Запасные патроны
+
+Special weapons
+= Особое оружие
+
+Submachine guns
+= Пистолеты-пулемёты
+
+Tiredness
+= Усталость
+
+Treasures found
+= Найдено сокровищ
+
+Upgrade slots per Function
+= Ячеек улучшений на функцию
+
+ZPIW_SavedData.dat from AppData\\LocalLow\\Akaoni Studio\\Zombie Panic in Wonderland DX\\SaveData. Lives, credits and ammo of the story run in progress. Close the game first.
+= ZPIW_SavedData.dat из AppData\LocalLow\Akaoni Studio\Zombie Panic in Wonderland DX\SaveData. Жизни, кредиты и патроны текущего прохождения сюжета. Сначала закройте игру.
+
+default (one file per slot) from Documents\\DepthHunterDeepDive. Coins, gold coins and experience. Close the game first.
+= default (по файлу на слот) из Documents\DepthHunterDeepDive. Монеты, золотые монеты и опыт. Сначала закройте игру.
+
+save.dat (one folder per slot) from AppData\\LocalLow\\Viking\\My Garage. Money, your needs and the clock. Close the game first.
+= save.dat (одна папка на сохранение) из AppData\LocalLow\Viking\My Garage. Деньги, ваши потребности и время. Сначала закройте игру.
+
+save.dat from AppData\\LocalLow\\HungryCouch\\BlackSkylands\\Saves. Money, health, supplies and spare ammo. Close the game first.
+= save.dat из AppData\LocalLow\HungryCouch\BlackSkylands\Saves. Деньги, здоровье, припасы и запасные патроны. Сначала закройте игру.
+
+save0.sav from %APPDATA%\\Wayforward Technologies\\DoubleDragon. The money you spend in the shops. Close the game first.
+= save0.sav из %APPDATA%\Wayforward Technologies\DoubleDragon. Деньги, которые вы тратите в магазинах. Сначала закройте игру.
+
+save1v2.aoc (one file per slot) from AppData\\LocalLow\\Guin Entertainment LLC\\Adventures of Chris. Health, balloons, magic and cookies. Close the game first.
+= save1v2.aoc (по файлу на слот) из AppData\LocalLow\Guin Entertainment LLC\Adventures of Chris. Здоровье, шарики, магия и печенье. Сначала закройте игру.
+
+stats from AppData\\LocalLow\\Secret Base\\DoubleDragonGaiden_ROTD. Tokens, and the cash and continues of each saved run. Close the game first.
+= stats из AppData\LocalLow\Secret Base\DoubleDragonGaiden_ROTD. Жетоны, а также деньги и продолжения каждого сохранённого забега. Сначала закройте игру.
+
+user001_14.dat (one file per level) from Documents\\ZombieShooter Saves or <game folder>\\userdata. Money, experience and level-ups to spend. Close the game first.
+= user001_14.dat (один файл на уровень) из Documents\ZombieShooter Saves или <папка игры>\userdata. Деньги, опыт и нераспределённые повышения уровня. Сначала закройте игру.
+
 # data/games, indies 10
 
 0 (one file per slot) from %USERPROFILE%\\Saved Games\\Reef Entertainment\\Rambo The Video Game. Skill points, rank and experience. Close the game first.

@@ -747,6 +747,161 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# data/games, indies 11
+
+Assault rifles
+= Saldırı tüfekleri
+
+Balloons
+= Balonlar
+
+Coins ever found
+= Bulunan toplam madeni para
+
+Fights completed
+= Tamamlanan dövüşler
+
+Fills every stack of plain crafting materials here.
+= Buradaki sıradan üretim malzemesi yığınlarını doldurur.
+
+Flamethrower
+= Alev makinesi
+
+Game screen: Memory (MEM) and the slots for passive and upgrade Functions
+= Oyun ekranı: bellek (MEM) ile pasif ve geliştirme İşlevleri için yuvalar
+
+Game screen: coins, gold coins and experience
+= Oyun ekranı: madeni paralar, altın paralar ve deneyim
+
+Game screen: coins, lives and points
+= Oyun ekranı: madeni paralar, canlar ve puanlar
+
+Game screen: health, balloons, magic and cookies
+= Oyun ekranı: can, balonlar, büyü ve kurabiyeler
+
+Game screen: lives, credits and ammo of the story run in progress
+= Oyun ekranı: süren hikâye oyununun canları, kredileri ve cephanesi
+
+Game screen: money, experience and level-ups to spend
+= Oyun ekranı: para, deneyim ve harcanacak seviye atlamaları
+
+Game screen: money, health, supplies and spare ammo
+= Oyun ekranı: para, can, erzak ve yedek cephane
+
+Game screen: money, skill points and level
+= Oyun ekranı: para, yetenek puanları ve seviye
+
+Game screen: money, your needs and the clock
+= Oyun ekranı: para, ihtiyaçların ve saat
+
+Game screen: skill points, and the crafting materials, ammo and medicine in your backpack and base storage
+= Oyun ekranı: yetenek puanları ile sırt çantan ve üs deposundaki üretim malzemeleri, cephane ve ilaçlar
+
+Game screen: the money you spend in the shops
+= Oyun ekranı: dükkânlarda harcadığın para
+
+Game screen: the radishes you spend on outfits
+= Oyun ekranı: kıyafetlere harcadığın turplar
+
+Game screen: tokens, and the cash and continues of each saved run
+= Oyun ekranı: jetonlar ve kayıtlı her turun parası ile devam hakları
+
+Heavy machine gun
+= Ağır makineli tüfek
+
+Level-ups to spend
+= Harcanacak seviye atlamaları
+
+Luma energy
+= Luma enerjisi
+
+MFEGameSaveData.dat from Steam\\userdata\\<your id>\\1390410\\remote. Money, skill points and level. Close the game first.
+= Steam\userdata\<your id>\1390410\remote içindeki MFEGameSaveData.dat. Para, yetenek puanları ve seviye. Önce oyunu kapat.
+
+Maximum balloons
+= En fazla balon
+
+Maximums
+= En yüksek değerler
+
+Medkits
+= İlk yardım çantaları
+
+Memory (MEM)
+= Bellek (MEM)
+
+Passive slots
+= Pasif yuvalar
+
+Pistols
+= Tabancalar
+
+Profile1.sav (one file per slot) from Documents\\Saved Games\\Transistor. Memory (MEM) and the slots for passive and upgrade Functions. Close the game first.
+= Documents\Saved Games\Transistor içindeki Profile1.sav (slot başına bir dosya). Bellek (MEM) ile pasif ve geliştirme İşlevleri için yuvalar. Önce oyunu kapat.
+
+Rifles
+= Tüfekler
+
+RiverTails_save.sav from AppData\\LocalLow\\Kid Onion Studio\\River Tails - Stronger Together. The radishes you spend on outfits. Close the game first.
+= AppData\LocalLow\Kid Onion Studio\River Tails - Stronger Together içindeki RiverTails_save.sav. Kıyafetlere harcadığın turplar. Önce oyunu kapat.
+
+SaveFile from <game folder>\\SLT_Data\\SavesDir. Coins, lives and points. Close the game first.
+= <oyun klasörü>\SLT_Data\SavesDir içindeki SaveFile. Madeni paralar, canlar ve puanlar. Önce oyunu kapat.
+
+SaveGameFile.sav (the last day; earlier days are Day1.sav and so on) from %LOCALAPPDATA%\\ChernobylGame\\Saved\\SaveGames. Skill points, and the crafting materials, ammo and medicine in your backpack and base storage. Close the game first.
+= %LOCALAPPDATA%\ChernobylGame\Saved\SaveGames içindeki SaveGameFile.sav (son gün; önceki günler Day1.sav ve devamı). Yetenek puanları ile sırt çantan ve üs deposundaki üretim malzemeleri, cephane ve ilaçlar. Önce oyunu kapat.
+
+Ship energy
+= Gemi enerjisi
+
+Shotguns
+= Av tüfekleri
+
+Sniper rifles
+= Keskin nişancı tüfekleri
+
+Spare ammo
+= Yedek cephane
+
+Special weapons
+= Özel silahlar
+
+Submachine guns
+= Hafif makineli tüfekler
+
+Tiredness
+= Yorgunluk
+
+Treasures found
+= Bulunan hazineler
+
+Upgrade slots per Function
+= İşlev başına geliştirme yuvası
+
+ZPIW_SavedData.dat from AppData\\LocalLow\\Akaoni Studio\\Zombie Panic in Wonderland DX\\SaveData. Lives, credits and ammo of the story run in progress. Close the game first.
+= AppData\LocalLow\Akaoni Studio\Zombie Panic in Wonderland DX\SaveData içindeki ZPIW_SavedData.dat. Süren hikâye oyununun canları, kredileri ve cephanesi. Önce oyunu kapat.
+
+default (one file per slot) from Documents\\DepthHunterDeepDive. Coins, gold coins and experience. Close the game first.
+= Documents\DepthHunterDeepDive içindeki default (slot başına bir dosya). Madeni paralar, altın paralar ve deneyim. Önce oyunu kapat.
+
+save.dat (one folder per slot) from AppData\\LocalLow\\Viking\\My Garage. Money, your needs and the clock. Close the game first.
+= AppData\LocalLow\Viking\My Garage içindeki save.dat (her kayıt için bir klasör). Para, ihtiyaçların ve saat. Önce oyunu kapat.
+
+save.dat from AppData\\LocalLow\\HungryCouch\\BlackSkylands\\Saves. Money, health, supplies and spare ammo. Close the game first.
+= AppData\LocalLow\HungryCouch\BlackSkylands\Saves içindeki save.dat. Para, can, erzak ve yedek cephane. Önce oyunu kapat.
+
+save0.sav from %APPDATA%\\Wayforward Technologies\\DoubleDragon. The money you spend in the shops. Close the game first.
+= %APPDATA%\Wayforward Technologies\DoubleDragon içindeki save0.sav. Dükkânlarda harcadığın para. Önce oyunu kapat.
+
+save1v2.aoc (one file per slot) from AppData\\LocalLow\\Guin Entertainment LLC\\Adventures of Chris. Health, balloons, magic and cookies. Close the game first.
+= AppData\LocalLow\Guin Entertainment LLC\Adventures of Chris içindeki save1v2.aoc (slot başına bir dosya). Can, balonlar, büyü ve kurabiyeler. Önce oyunu kapat.
+
+stats from AppData\\LocalLow\\Secret Base\\DoubleDragonGaiden_ROTD. Tokens, and the cash and continues of each saved run. Close the game first.
+= AppData\LocalLow\Secret Base\DoubleDragonGaiden_ROTD içindeki stats. Jetonlar ve kayıtlı her turun parası ile devam hakları. Önce oyunu kapat.
+
+user001_14.dat (one file per level) from Documents\\ZombieShooter Saves or <game folder>\\userdata. Money, experience and level-ups to spend. Close the game first.
+= Documents\ZombieShooter Saves ya da <oyun klasörü>\userdata içindeki user001_14.dat (her bölüm için bir dosya). Para, deneyim ve harcanacak seviye atlamaları. Önce oyunu kapat.
+
 # data/games, indies 10
 
 0 (one file per slot) from %USERPROFILE%\\Saved Games\\Reef Entertainment\\Rambo The Video Game. Skill points, rank and experience. Close the game first.

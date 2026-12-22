@@ -747,6 +747,161 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# data/games, indies 11
+
+Assault rifles
+= 돌격소총
+
+Balloons
+= 풍선
+
+Coins ever found
+= 지금까지 찾은 코인
+
+Fights completed
+= 완료한 전투
+
+Fills every stack of plain crafting materials here.
+= 여기 있는 일반 제작 재료 묶음을 모두 채웁니다.
+
+Flamethrower
+= 화염방사기
+
+Game screen: Memory (MEM) and the slots for passive and upgrade Functions
+= 게임 화면: 메모리(MEM)와 패시브 및 업그레이드 기능 칸
+
+Game screen: coins, gold coins and experience
+= 게임 화면: 동전, 금화, 경험치
+
+Game screen: coins, lives and points
+= 게임 화면: 코인, 목숨, 점수
+
+Game screen: health, balloons, magic and cookies
+= 게임 화면: 체력, 풍선, 마법, 쿠키
+
+Game screen: lives, credits and ammo of the story run in progress
+= 게임 화면: 진행 중인 스토리의 목숨, 크레딧, 탄약
+
+Game screen: money, experience and level-ups to spend
+= 게임 화면: 돈, 경험치, 쓸 수 있는 레벨 업
+
+Game screen: money, health, supplies and spare ammo
+= 게임 화면: 돈, 체력, 보급품, 예비 탄약
+
+Game screen: money, skill points and level
+= 게임 화면: 돈, 스킬 포인트, 레벨
+
+Game screen: money, your needs and the clock
+= 게임 화면: 돈, 욕구, 시간
+
+Game screen: skill points, and the crafting materials, ammo and medicine in your backpack and base storage
+= 게임 화면: 스킬 포인트, 그리고 배낭과 기지 창고의 제작 재료, 탄약, 약품
+
+Game screen: the money you spend in the shops
+= 게임 화면: 상점에서 쓰는 돈
+
+Game screen: the radishes you spend on outfits
+= 게임 화면: 의상에 쓰는 래디시
+
+Game screen: tokens, and the cash and continues of each saved run
+= 게임 화면: 토큰, 그리고 저장된 각 플레이의 돈과 컨티뉴
+
+Heavy machine gun
+= 중기관총
+
+Level-ups to spend
+= 쓸 수 있는 레벨 업
+
+Luma energy
+= 루마 에너지
+
+MFEGameSaveData.dat from Steam\\userdata\\<your id>\\1390410\\remote. Money, skill points and level. Close the game first.
+= Steam\userdata\<your id>\1390410\remote의 MFEGameSaveData.dat. 돈, 스킬 포인트, 레벨. 먼저 게임을 종료하세요.
+
+Maximum balloons
+= 최대 풍선
+
+Maximums
+= 최대치
+
+Medkits
+= 구급상자
+
+Memory (MEM)
+= 메모리(MEM)
+
+Passive slots
+= 패시브 칸
+
+Pistols
+= 권총
+
+Profile1.sav (one file per slot) from Documents\\Saved Games\\Transistor. Memory (MEM) and the slots for passive and upgrade Functions. Close the game first.
+= Documents\Saved Games\Transistor의 Profile1.sav(슬롯마다 파일 하나). 메모리(MEM)와 패시브 및 업그레이드 기능 칸. 먼저 게임을 종료하세요.
+
+Rifles
+= 소총
+
+RiverTails_save.sav from AppData\\LocalLow\\Kid Onion Studio\\River Tails - Stronger Together. The radishes you spend on outfits. Close the game first.
+= AppData\LocalLow\Kid Onion Studio\River Tails - Stronger Together의 RiverTails_save.sav. 의상에 쓰는 래디시. 먼저 게임을 종료하세요.
+
+SaveFile from <game folder>\\SLT_Data\\SavesDir. Coins, lives and points. Close the game first.
+= <게임 설치 폴더>\SLT_Data\SavesDir의 SaveFile. 코인, 목숨, 점수. 먼저 게임을 종료하세요.
+
+SaveGameFile.sav (the last day; earlier days are Day1.sav and so on) from %LOCALAPPDATA%\\ChernobylGame\\Saved\\SaveGames. Skill points, and the crafting materials, ammo and medicine in your backpack and base storage. Close the game first.
+= %LOCALAPPDATA%\ChernobylGame\Saved\SaveGames의 SaveGameFile.sav(마지막 날. 이전 날은 Day1.sav 등). 스킬 포인트, 그리고 배낭과 기지 창고의 제작 재료, 탄약, 약품. 먼저 게임을 종료하세요.
+
+Ship energy
+= 함선 에너지
+
+Shotguns
+= 산탄총
+
+Sniper rifles
+= 저격소총
+
+Spare ammo
+= 예비 탄약
+
+Special weapons
+= 특수 무기
+
+Submachine guns
+= 기관단총
+
+Tiredness
+= 피로
+
+Treasures found
+= 찾은 보물
+
+Upgrade slots per Function
+= 기능당 업그레이드 칸
+
+ZPIW_SavedData.dat from AppData\\LocalLow\\Akaoni Studio\\Zombie Panic in Wonderland DX\\SaveData. Lives, credits and ammo of the story run in progress. Close the game first.
+= AppData\LocalLow\Akaoni Studio\Zombie Panic in Wonderland DX\SaveData의 ZPIW_SavedData.dat. 진행 중인 스토리의 목숨, 크레딧, 탄약. 먼저 게임을 종료하세요.
+
+default (one file per slot) from Documents\\DepthHunterDeepDive. Coins, gold coins and experience. Close the game first.
+= Documents\DepthHunterDeepDive의 default(슬롯마다 파일 하나). 동전, 금화, 경험치. 먼저 게임을 종료하세요.
+
+save.dat (one folder per slot) from AppData\\LocalLow\\Viking\\My Garage. Money, your needs and the clock. Close the game first.
+= AppData\LocalLow\Viking\My Garage의 save.dat(슬롯마다 폴더 하나). 돈, 욕구, 시간. 먼저 게임을 종료하세요.
+
+save.dat from AppData\\LocalLow\\HungryCouch\\BlackSkylands\\Saves. Money, health, supplies and spare ammo. Close the game first.
+= AppData\LocalLow\HungryCouch\BlackSkylands\Saves의 save.dat. 돈, 체력, 보급품, 예비 탄약. 먼저 게임을 종료하세요.
+
+save0.sav from %APPDATA%\\Wayforward Technologies\\DoubleDragon. The money you spend in the shops. Close the game first.
+= %APPDATA%\Wayforward Technologies\DoubleDragon의 save0.sav. 상점에서 쓰는 돈. 먼저 게임을 종료하세요.
+
+save1v2.aoc (one file per slot) from AppData\\LocalLow\\Guin Entertainment LLC\\Adventures of Chris. Health, balloons, magic and cookies. Close the game first.
+= AppData\LocalLow\Guin Entertainment LLC\Adventures of Chris의 save1v2.aoc(슬롯마다 파일 하나). 체력, 풍선, 마법, 쿠키. 먼저 게임을 종료하세요.
+
+stats from AppData\\LocalLow\\Secret Base\\DoubleDragonGaiden_ROTD. Tokens, and the cash and continues of each saved run. Close the game first.
+= AppData\LocalLow\Secret Base\DoubleDragonGaiden_ROTD의 stats. 토큰, 그리고 저장된 각 플레이의 돈과 컨티뉴. 먼저 게임을 종료하세요.
+
+user001_14.dat (one file per level) from Documents\\ZombieShooter Saves or <game folder>\\userdata. Money, experience and level-ups to spend. Close the game first.
+= Documents\ZombieShooter Saves 또는 <게임 설치 폴더>\userdata의 user001_14.dat(레벨마다 파일 하나). 돈, 경험치, 쓸 수 있는 레벨 업. 먼저 게임을 종료하세요.
+
 # data/games, indies 10
 
 0 (one file per slot) from %USERPROFILE%\\Saved Games\\Reef Entertainment\\Rambo The Video Game. Skill points, rank and experience. Close the game first.

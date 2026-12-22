@@ -747,6 +747,161 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# data/games, indies 11
+
+Assault rifles
+= 突擊步槍
+
+Balloons
+= 氣球
+
+Coins ever found
+= 累計找到的金幣
+
+Fights completed
+= 完成的戰鬥
+
+Fills every stack of plain crafting materials here.
+= 將這裡每一組普通製作材料補滿。
+
+Flamethrower
+= 火焰噴射器
+
+Game screen: Memory (MEM) and the slots for passive and upgrade Functions
+= 遊戲畫面：記憶體（MEM）以及被動和升級功能的欄位
+
+Game screen: coins, gold coins and experience
+= 遊戲畫面：硬幣、金幣和經驗
+
+Game screen: coins, lives and points
+= 遊戲畫面：金幣、生命和分數
+
+Game screen: health, balloons, magic and cookies
+= 遊戲畫面：生命、氣球、魔力和餅乾
+
+Game screen: lives, credits and ammo of the story run in progress
+= 遊戲畫面：進行中的劇情流程的生命、接關幣和彈藥
+
+Game screen: money, experience and level-ups to spend
+= 遊戲畫面：金錢、經驗和可用的升級次數
+
+Game screen: money, health, supplies and spare ammo
+= 遊戲畫面：金錢、生命、補給和備用彈藥
+
+Game screen: money, skill points and level
+= 遊戲畫面：金錢、技能點和等級
+
+Game screen: money, your needs and the clock
+= 遊戲畫面：金錢、你的需求和時間
+
+Game screen: skill points, and the crafting materials, ammo and medicine in your backpack and base storage
+= 遊戲畫面：技能點，以及背包和基地倉庫中的製作材料、彈藥和藥品
+
+Game screen: the money you spend in the shops
+= 遊戲畫面：你在商店裡花的錢
+
+Game screen: the radishes you spend on outfits
+= 遊戲畫面：用來購買服裝的蘿蔔
+
+Game screen: tokens, and the cash and continues of each saved run
+= 遊戲畫面：代幣，以及每個已儲存流程的現金和接關次數
+
+Heavy machine gun
+= 重機槍
+
+Level-ups to spend
+= 可用的升級次數
+
+Luma energy
+= 盧瑪能量
+
+MFEGameSaveData.dat from Steam\\userdata\\<your id>\\1390410\\remote. Money, skill points and level. Close the game first.
+= Steam\userdata\<your id>\1390410\remote 中的 MFEGameSaveData.dat。金錢、技能點和等級。請先關閉遊戲。
+
+Maximum balloons
+= 氣球上限
+
+Maximums
+= 上限值
+
+Medkits
+= 醫療包
+
+Memory (MEM)
+= 記憶體（MEM）
+
+Passive slots
+= 被動欄位
+
+Pistols
+= 手槍
+
+Profile1.sav (one file per slot) from Documents\\Saved Games\\Transistor. Memory (MEM) and the slots for passive and upgrade Functions. Close the game first.
+= Documents\Saved Games\Transistor 中的 Profile1.sav（每個存檔位一個檔案）。記憶體（MEM）以及被動和升級功能的欄位。請先關閉遊戲。
+
+Rifles
+= 步槍
+
+RiverTails_save.sav from AppData\\LocalLow\\Kid Onion Studio\\River Tails - Stronger Together. The radishes you spend on outfits. Close the game first.
+= AppData\LocalLow\Kid Onion Studio\River Tails - Stronger Together 中的 RiverTails_save.sav。用來購買服裝的蘿蔔。請先關閉遊戲。
+
+SaveFile from <game folder>\\SLT_Data\\SavesDir. Coins, lives and points. Close the game first.
+= <遊戲安裝資料夾>\SLT_Data\SavesDir 中的 SaveFile。金幣、生命和分數。請先關閉遊戲。
+
+SaveGameFile.sav (the last day; earlier days are Day1.sav and so on) from %LOCALAPPDATA%\\ChernobylGame\\Saved\\SaveGames. Skill points, and the crafting materials, ammo and medicine in your backpack and base storage. Close the game first.
+= %LOCALAPPDATA%\ChernobylGame\Saved\SaveGames 中的 SaveGameFile.sav（最後一天，更早的日子是 Day1.sav 等）。技能點，以及背包和基地倉庫中的製作材料、彈藥和藥品。請先關閉遊戲。
+
+Ship energy
+= 飛船能量
+
+Shotguns
+= 霰彈槍
+
+Sniper rifles
+= 狙擊步槍
+
+Spare ammo
+= 備用彈藥
+
+Special weapons
+= 特殊武器
+
+Submachine guns
+= 衝鋒槍
+
+Tiredness
+= 疲勞
+
+Treasures found
+= 找到的寶藏
+
+Upgrade slots per Function
+= 每個功能的升級欄位
+
+ZPIW_SavedData.dat from AppData\\LocalLow\\Akaoni Studio\\Zombie Panic in Wonderland DX\\SaveData. Lives, credits and ammo of the story run in progress. Close the game first.
+= AppData\LocalLow\Akaoni Studio\Zombie Panic in Wonderland DX\SaveData 中的 ZPIW_SavedData.dat。進行中的劇情流程的生命、接關幣和彈藥。請先關閉遊戲。
+
+default (one file per slot) from Documents\\DepthHunterDeepDive. Coins, gold coins and experience. Close the game first.
+= Documents\DepthHunterDeepDive 中的 default（每個存檔位一個檔案）。硬幣、金幣和經驗。請先關閉遊戲。
+
+save.dat (one folder per slot) from AppData\\LocalLow\\Viking\\My Garage. Money, your needs and the clock. Close the game first.
+= AppData\LocalLow\Viking\My Garage 中的 save.dat（每個存檔一個資料夾）。金錢、你的需求和時間。請先關閉遊戲。
+
+save.dat from AppData\\LocalLow\\HungryCouch\\BlackSkylands\\Saves. Money, health, supplies and spare ammo. Close the game first.
+= AppData\LocalLow\HungryCouch\BlackSkylands\Saves 中的 save.dat。金錢、生命、補給和備用彈藥。請先關閉遊戲。
+
+save0.sav from %APPDATA%\\Wayforward Technologies\\DoubleDragon. The money you spend in the shops. Close the game first.
+= %APPDATA%\Wayforward Technologies\DoubleDragon 中的 save0.sav。你在商店裡花的錢。請先關閉遊戲。
+
+save1v2.aoc (one file per slot) from AppData\\LocalLow\\Guin Entertainment LLC\\Adventures of Chris. Health, balloons, magic and cookies. Close the game first.
+= AppData\LocalLow\Guin Entertainment LLC\Adventures of Chris 中的 save1v2.aoc（每個存檔位一個檔案）。生命、氣球、魔力和餅乾。請先關閉遊戲。
+
+stats from AppData\\LocalLow\\Secret Base\\DoubleDragonGaiden_ROTD. Tokens, and the cash and continues of each saved run. Close the game first.
+= AppData\LocalLow\Secret Base\DoubleDragonGaiden_ROTD 中的 stats。代幣，以及每個已儲存流程的現金和接關次數。請先關閉遊戲。
+
+user001_14.dat (one file per level) from Documents\\ZombieShooter Saves or <game folder>\\userdata. Money, experience and level-ups to spend. Close the game first.
+= Documents\ZombieShooter Saves或<遊戲安裝資料夾>\userdata 中的 user001_14.dat（每關一個檔案）。金錢、經驗和可用的升級次數。請先關閉遊戲。
+
 # data/games, indies 10
 
 0 (one file per slot) from %USERPROFILE%\\Saved Games\\Reef Entertainment\\Rambo The Video Game. Skill points, rank and experience. Close the game first.

@@ -9,6 +9,8 @@
 //! - TerraTech: several JSON documents, one to a line, opened as one JSON array.
 //! - Farm Together: JSON whose keys have no quotes.
 //! - Bus Simulator 18: an Unreal property list with its CRC-32 at the end.
+//! - Adventures of Chris: a .NET BinaryFormatter message that is one text.
+//! - Black Skylands: a .NET dictionary whose texts are JSON, opened as one JSON object.
 //! - Punch Club 2: XOR with a key text over a tree of values (see `gk`).
 
 use super::wasteland3::{lzf_compress, lzf_inflate};
@@ -34,6 +36,10 @@ pub enum Frame {
     PunchClub2,
     /// The CRC-32 of everything before it, at the end.
     CrcAtEnd,
+    /// The message's header and the text's object number.
+    NetText([u8; 22]),
+    /// The whole message, so that texts nobody changed stay as they are.
+    NetTexts(Arc<Vec<u8>>),
 }
 
 impl Frame {
@@ -46,6 +52,8 @@ impl Frame {
             Frame::BareKeys => "JSON with unquoted keys",
             Frame::PunchClub2 => "Punch Club 2 save encryption (XOR)",
             Frame::CrcAtEnd => "CRC-32 at the end (written again)",
+            Frame::NetText(_) => "Text in a .NET message",
+            Frame::NetTexts(_) => ".NET dictionary of JSON texts",
         }
     }
 }
@@ -62,6 +70,7 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
             let (body, crc) = d.split_last_chunk::<4>()?;
             (crc32(body) == *crc).then(|| (Frame::CrcAtEnd, body.to_vec()))
         }
+        [0, 1, 0, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF, ..] => net_text(d).or_else(|| net_texts(d)),
         [b'{', ..] => json_lines(d).or_else(|| bare_keys(d)),
         _ if d.len() > PC2_KEY.len() * 4 && d[4..16] == PC2_KEY[4..16] => {
             let plain = xor(d);
@@ -112,7 +121,149 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
         Frame::BareKeys => Ok(drop_key_quotes(d)),
         Frame::PunchClub2 => Ok(xor(d)),
         Frame::CrcAtEnd => Ok([d, &crc32(d)].concat()),
+        Frame::NetText(head) => {
+            let mut out = head.to_vec();
+            put_text(&mut out, d);
+            out.push(NET_END);
+            Ok(out)
+        }
+        Frame::NetTexts(old) => {
+            let edited: serde_json::Map<String, serde_json::Value> = serde_json::from_slice(d).map_err(|e| e.to_string())?;
+            let (mut out, mut from) = (vec![], 0);
+            let pairs = net_pairs(old).ok_or("the message can't be read")?;
+            if edited.len() != pairs.len() {
+                return Err("parts of the save can't be added or removed".into());
+            }
+            for (key, at) in pairs {
+                let new = edited.get(&key).ok_or("a part of the save is missing")?;
+                if serde_json::from_slice::<serde_json::Value>(&old[at.text.clone()]).ok().as_ref() == Some(new) {
+                    continue;
+                }
+                out.extend_from_slice(&old[from..at.start]);
+                put_text(&mut out, new.to_string().as_bytes());
+                from = at.text.end;
+            }
+            out.extend_from_slice(&old[from..]);
+            Ok(out)
+        }
     }
+}
+
+/// The record that closes a .NET message.
+const NET_END: u8 = 11;
+
+/// Only XML and JSON texts are opened: anything else is shown as the message it is.
+fn net_text(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
+    let (head, rest) = d.split_first_chunk::<22>()?;
+    if head[9..18] != [1, 0, 0, 0, 0, 0, 0, 0, 6] {
+        return None;
+    }
+    let (n, at) = text_len(rest)?;
+    let (text, end) = rest[at..].split_at_checked(n)?;
+    let open = text.trim_ascii_start();
+    if end != [NET_END] || !(open.starts_with(b"<") || open.starts_with(b"{")) {
+        return None;
+    }
+    let frame = Frame::NetText(*head);
+    (pack(&frame, text).ok()? == d).then(|| (frame, text.to_vec()))
+}
+
+/// A text's length, and how many bytes the length itself takes.
+fn text_len(d: &[u8]) -> Option<(usize, usize)> {
+    let mut n = 0;
+    for (i, b) in d.iter().take(5).enumerate() {
+        n |= usize::from(b & 0x7F) << (7 * i);
+        if *b < 0x80 {
+            return Some((n, i + 1));
+        }
+    }
+    None
+}
+
+fn put_text(out: &mut Vec<u8>, text: &[u8]) {
+    let mut n = text.len();
+    while n >= 0x80 {
+        out.push(n as u8 | 0x80);
+        n >>= 7;
+    }
+    out.push(n as u8);
+    out.extend_from_slice(text);
+}
+
+/// Where a text's length starts and where the text is.
+struct TextAt {
+    start: usize,
+    text: std::ops::Range<usize>,
+}
+
+/// The pairs of a `Dictionary<string, string>` whose value is a JSON object or list.
+fn net_pairs(d: &[u8]) -> Option<Vec<(String, TextAt)>> {
+    const FIRST: &[u8] = b"\x02\0\0\0\x03key\x05value\x01\x01";
+    let mut at = memchr::memmem::find(d.get(..2000.min(d.len()))?, FIRST)? + FIRST.len();
+    // A text of its own, or none when the place points to another one or is empty.
+    let text = |at: &mut usize| -> Option<Option<TextAt>> {
+        match d.get(*at)? {
+            6 => {
+                let start = *at + 5;
+                let (n, len) = text_len(d.get(start..)?)?;
+                let text = start + len..(start + len).checked_add(n)?;
+                d.get(text.clone())?;
+                *at = text.end;
+                Some(Some(TextAt { start, text }))
+            }
+            9 => {
+                *at += 5;
+                Some(None)
+            }
+            10 => {
+                *at += 1;
+                Some(None)
+            }
+            _ => None,
+        }
+    };
+    let mut out: Vec<(String, TextAt)> = vec![];
+    loop {
+        let (key, value) = (text(&mut at)?, text(&mut at)?);
+        if let (Some(key), Some(value)) = (key, value) {
+            let name = std::str::from_utf8(&d[key.text]).ok()?;
+            let json = &d[value.text.clone()];
+            if matches!(json.first(), Some(b'{' | b'[')) && serde_json::from_slice::<serde::de::IgnoredAny>(json).is_ok() {
+                if out.iter().any(|(n, _)| n == name) {
+                    return None;
+                }
+                out.push((name.to_string(), value));
+            }
+        }
+        // The game writes over an older, longer file, so more may follow the end.
+        match d.get(at)? {
+            1 => at += 9,
+            &NET_END => return Some(out),
+            _ => return None,
+        }
+    }
+}
+
+fn net_texts(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
+    if !d.get(22..)?.starts_with(b"\xE2\x01System.Collections.Generic.Dictionary`2[[System.String,") {
+        return None;
+    }
+    let pairs = net_pairs(d)?;
+    if pairs.is_empty() {
+        return None;
+    }
+    let mut out = vec![b'{'];
+    for (i, (key, at)) in pairs.iter().enumerate() {
+        if i > 0 {
+            out.push(b',');
+        }
+        out.extend(serde_json::to_vec(key).ok()?);
+        out.push(b':');
+        out.extend_from_slice(&d[at.text.clone()]);
+    }
+    out.push(b'}');
+    let frame = Frame::NetTexts(Arc::new(d.to_vec()));
+    (pack(&frame, &out).ok()? == d).then_some((frame, out))
 }
 
 fn crc32(d: &[u8]) -> [u8; 4] {
@@ -396,5 +547,49 @@ mod tests {
         let (f, inner) = round(file);
         assert_eq!(pack(&f, &inner).unwrap(), file);
         assert!(open(b"{Version:1,\"Other\":2}").is_none());
+    }
+
+    #[test]
+    fn a_text_in_a_net_message() {
+        let text = format!("<gameData cookies=\"5\">{}</gameData>", " ".repeat(300));
+        let mut head = [0; 22];
+        head[1] = 1;
+        head[5..10].copy_from_slice(&[0xFF, 0xFF, 0xFF, 0xFF, 1]);
+        head[17..19].copy_from_slice(&[6, 1]);
+        let d = pack(&Frame::NetText(head), text.as_bytes()).unwrap();
+        let (frame, opened) = open(&d).unwrap();
+        assert_eq!(opened, text.as_bytes());
+        let edited = pack(&frame, b"{\"a\":1}").unwrap();
+        assert_eq!(open(&edited).unwrap().1, b"{\"a\":1}");
+        assert!(open(&d[..d.len() - 1]).is_none());
+        assert!(open(&pack(&Frame::NetText(head), b"plain words").unwrap()).is_none());
+    }
+
+    #[test]
+    fn json_texts_in_a_net_dictionary() {
+        let mut d = vec![0, 1, 0, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF, 1, 0, 0, 0, 0, 0, 0, 0, 4, 1, 0, 0, 0, 0xE2, 1];
+        d.extend(b"System.Collections.Generic.Dictionary`2[[System.String, mscorlib]]\x02\0\0\0\x03key\x05value\x01\x01");
+        for (i, (key, value)) in [("bag", "{\"Money\":12,\"x\":1.50}"), ("map", "iVBORw0"), ("list", "[0.0, 3]")].iter().enumerate() {
+            if i > 0 {
+                d.extend([1, 9, 0, 0, 0, 8, 0, 0, 0]);
+            }
+            for text in [key, value] {
+                d.extend([6, 5, 0, 0, 0]);
+                put_text(&mut d, text.as_bytes());
+            }
+        }
+        d.extend(b"\x0Bold bytes");
+        let (frame, text) = open(&d).unwrap();
+        assert_eq!(text, br#"{"bag":{"Money":12,"x":1.50},"list":[0.0, 3]}"#);
+        assert_eq!(pack(&frame, &text).unwrap(), d);
+        let edited = String::from_utf8(text).unwrap().replace("12", "99999");
+        let new = pack(&frame, edited.as_bytes()).unwrap();
+        assert_eq!(open(&new).unwrap().1, br#"{"bag":{"Money":99999,"x":1.50},"list":[0.0, 3]}"#);
+        assert!(new.ends_with(b"[0.0, 3]\x0Bold bytes"));
+        assert!(pack(&frame, b"{}").is_err());
+        assert!(pack(&frame, br#"{"bag":{},"list":[],"new":1}"#).is_err());
+        for end in 0..d.len() - 10 {
+            assert!(open(&d[..end]).is_none());
+        }
     }
 }

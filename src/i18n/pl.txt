@@ -747,6 +747,161 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# data/games, indies 11
+
+Assault rifles
+= Karabiny szturmowe
+
+Balloons
+= Balony
+
+Coins ever found
+= Wszystkie znalezione monety
+
+Fights completed
+= Ukończone walki
+
+Fills every stack of plain crafting materials here.
+= Uzupełnia tu każdy stos zwykłych materiałów rzemieślniczych.
+
+Flamethrower
+= Miotacz ognia
+
+Game screen: Memory (MEM) and the slots for passive and upgrade Functions
+= Ekran gry: pamięć (MEM) oraz miejsca na Funkcje pasywne i ulepszające
+
+Game screen: coins, gold coins and experience
+= Ekran gry: monety, złote monety i doświadczenie
+
+Game screen: coins, lives and points
+= Ekran gry: monety, życia i punkty
+
+Game screen: health, balloons, magic and cookies
+= Ekran gry: zdrowie, balony, magia i ciastka
+
+Game screen: lives, credits and ammo of the story run in progress
+= Ekran gry: życia, kredyty i amunicja trwającej gry fabularnej
+
+Game screen: money, experience and level-ups to spend
+= Ekran gry: pieniądze, doświadczenie i awanse do wydania
+
+Game screen: money, health, supplies and spare ammo
+= Ekran gry: pieniądze, zdrowie, zapasy i amunicja w rezerwie
+
+Game screen: money, skill points and level
+= Ekran gry: pieniądze, punkty umiejętności i poziom
+
+Game screen: money, your needs and the clock
+= Ekran gry: pieniądze, twoje potrzeby i zegar
+
+Game screen: skill points, and the crafting materials, ammo and medicine in your backpack and base storage
+= Ekran gry: punkty umiejętności oraz materiały, amunicja i leki w plecaku i magazynie bazy
+
+Game screen: the money you spend in the shops
+= Ekran gry: pieniądze, które wydajesz w sklepach
+
+Game screen: the radishes you spend on outfits
+= Ekran gry: rzodkiewki, które wydajesz na stroje
+
+Game screen: tokens, and the cash and continues of each saved run
+= Ekran gry: żetony oraz gotówka i kontynuacje każdego zapisanego podejścia
+
+Heavy machine gun
+= Ciężki karabin maszynowy
+
+Level-ups to spend
+= Awanse do wydania
+
+Luma energy
+= Energia Luma
+
+MFEGameSaveData.dat from Steam\\userdata\\<your id>\\1390410\\remote. Money, skill points and level. Close the game first.
+= MFEGameSaveData.dat z Steam\userdata\<your id>\1390410\remote. Pieniądze, punkty umiejętności i poziom. Najpierw zamknij grę.
+
+Maximum balloons
+= Maks. balonów
+
+Maximums
+= Wartości maksymalne
+
+Medkits
+= Apteczki
+
+Memory (MEM)
+= Pamięć (MEM)
+
+Passive slots
+= Miejsca pasywne
+
+Pistols
+= Pistolety
+
+Profile1.sav (one file per slot) from Documents\\Saved Games\\Transistor. Memory (MEM) and the slots for passive and upgrade Functions. Close the game first.
+= Profile1.sav (jeden plik na slot) z Documents\Saved Games\Transistor. Pamięć (MEM) oraz miejsca na Funkcje pasywne i ulepszające. Najpierw zamknij grę.
+
+Rifles
+= Karabiny
+
+RiverTails_save.sav from AppData\\LocalLow\\Kid Onion Studio\\River Tails - Stronger Together. The radishes you spend on outfits. Close the game first.
+= RiverTails_save.sav z AppData\LocalLow\Kid Onion Studio\River Tails - Stronger Together. Rzodkiewki, które wydajesz na stroje. Najpierw zamknij grę.
+
+SaveFile from <game folder>\\SLT_Data\\SavesDir. Coins, lives and points. Close the game first.
+= SaveFile z <folder gry>\SLT_Data\SavesDir. Monety, życia i punkty. Najpierw zamknij grę.
+
+SaveGameFile.sav (the last day; earlier days are Day1.sav and so on) from %LOCALAPPDATA%\\ChernobylGame\\Saved\\SaveGames. Skill points, and the crafting materials, ammo and medicine in your backpack and base storage. Close the game first.
+= SaveGameFile.sav (ostatni dzień; wcześniejsze to Day1.sav i kolejne) z %LOCALAPPDATA%\ChernobylGame\Saved\SaveGames. Punkty umiejętności oraz materiały, amunicja i leki w plecaku i magazynie bazy. Najpierw zamknij grę.
+
+Ship energy
+= Energia statku
+
+Shotguns
+= Strzelby
+
+Sniper rifles
+= Karabiny snajperskie
+
+Spare ammo
+= Amunicja w rezerwie
+
+Special weapons
+= Broń specjalna
+
+Submachine guns
+= Pistolety maszynowe
+
+Tiredness
+= Zmęczenie
+
+Treasures found
+= Znalezione skarby
+
+Upgrade slots per Function
+= Miejsca na ulepszenia na Funkcję
+
+ZPIW_SavedData.dat from AppData\\LocalLow\\Akaoni Studio\\Zombie Panic in Wonderland DX\\SaveData. Lives, credits and ammo of the story run in progress. Close the game first.
+= ZPIW_SavedData.dat z AppData\LocalLow\Akaoni Studio\Zombie Panic in Wonderland DX\SaveData. Życia, kredyty i amunicja trwającej gry fabularnej. Najpierw zamknij grę.
+
+default (one file per slot) from Documents\\DepthHunterDeepDive. Coins, gold coins and experience. Close the game first.
+= default (jeden plik na slot) z Documents\DepthHunterDeepDive. Monety, złote monety i doświadczenie. Najpierw zamknij grę.
+
+save.dat (one folder per slot) from AppData\\LocalLow\\Viking\\My Garage. Money, your needs and the clock. Close the game first.
+= save.dat (jeden folder na zapis) z AppData\LocalLow\Viking\My Garage. Pieniądze, twoje potrzeby i zegar. Najpierw zamknij grę.
+
+save.dat from AppData\\LocalLow\\HungryCouch\\BlackSkylands\\Saves. Money, health, supplies and spare ammo. Close the game first.
+= save.dat z AppData\LocalLow\HungryCouch\BlackSkylands\Saves. Pieniądze, zdrowie, zapasy i amunicja w rezerwie. Najpierw zamknij grę.
+
+save0.sav from %APPDATA%\\Wayforward Technologies\\DoubleDragon. The money you spend in the shops. Close the game first.
+= save0.sav z %APPDATA%\Wayforward Technologies\DoubleDragon. Pieniądze, które wydajesz w sklepach. Najpierw zamknij grę.
+
+save1v2.aoc (one file per slot) from AppData\\LocalLow\\Guin Entertainment LLC\\Adventures of Chris. Health, balloons, magic and cookies. Close the game first.
+= save1v2.aoc (jeden plik na slot) z AppData\LocalLow\Guin Entertainment LLC\Adventures of Chris. Zdrowie, balony, magia i ciastka. Najpierw zamknij grę.
+
+stats from AppData\\LocalLow\\Secret Base\\DoubleDragonGaiden_ROTD. Tokens, and the cash and continues of each saved run. Close the game first.
+= stats z AppData\LocalLow\Secret Base\DoubleDragonGaiden_ROTD. Żetony oraz gotówka i kontynuacje każdego zapisanego podejścia. Najpierw zamknij grę.
+
+user001_14.dat (one file per level) from Documents\\ZombieShooter Saves or <game folder>\\userdata. Money, experience and level-ups to spend. Close the game first.
+= user001_14.dat (jeden plik na poziom) z Documents\ZombieShooter Saves lub <folder gry>\userdata. Pieniądze, doświadczenie i awanse do wydania. Najpierw zamknij grę.
+
 # data/games, indies 10
 
 0 (one file per slot) from %USERPROFILE%\\Saved Games\\Reef Entertainment\\Rambo The Video Game. Skill points, rank and experience. Close the game first.

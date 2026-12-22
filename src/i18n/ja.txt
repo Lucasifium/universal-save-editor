@@ -747,6 +747,161 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# data/games, indies 11
+
+Assault rifles
+= アサルトライフル
+
+Balloons
+= 風船
+
+Coins ever found
+= これまでに見つけたコイン
+
+Fights completed
+= 完了した戦闘
+
+Fills every stack of plain crafting materials here.
+= ここにある通常の製作素材のスタックをすべて満たします。
+
+Flamethrower
+= 火炎放射器
+
+Game screen: Memory (MEM) and the slots for passive and upgrade Functions
+= ゲーム画面：メモリ（MEM）と、パッシブ用・強化用ファンクションの枠
+
+Game screen: coins, gold coins and experience
+= ゲーム画面：コイン、金貨、経験値
+
+Game screen: coins, lives and points
+= ゲーム画面：コイン、残機、ポイント
+
+Game screen: health, balloons, magic and cookies
+= ゲーム画面：体力、風船、魔力、クッキー
+
+Game screen: lives, credits and ammo of the story run in progress
+= ゲーム画面：進行中のストーリーの残機、クレジット、弾薬
+
+Game screen: money, experience and level-ups to spend
+= ゲーム画面：お金、経験値、未使用のレベルアップ
+
+Game screen: money, health, supplies and spare ammo
+= ゲーム画面：お金、体力、物資、予備の弾薬
+
+Game screen: money, skill points and level
+= ゲーム画面：お金、スキルポイント、レベル
+
+Game screen: money, your needs and the clock
+= ゲーム画面：お金、欲求、時計
+
+Game screen: skill points, and the crafting materials, ammo and medicine in your backpack and base storage
+= ゲーム画面：スキルポイントと、バックパックと拠点の倉庫にある素材、弾薬、薬
+
+Game screen: the money you spend in the shops
+= ゲーム画面：店で使うお金
+
+Game screen: the radishes you spend on outfits
+= ゲーム画面：衣装に使うラディッシュ
+
+Game screen: tokens, and the cash and continues of each saved run
+= ゲーム画面：トークンと、保存されている各ランの所持金とコンティニュー
+
+Heavy machine gun
+= 重機関銃
+
+Level-ups to spend
+= 未使用のレベルアップ
+
+Luma energy
+= ルマエネルギー
+
+MFEGameSaveData.dat from Steam\\userdata\\<your id>\\1390410\\remote. Money, skill points and level. Close the game first.
+= Steam\userdata\<your id>\1390410\remote の MFEGameSaveData.dat。お金、スキルポイント、レベル。先にゲームを終了してください。
+
+Maximum balloons
+= 風船の最大数
+
+Maximums
+= 最大値
+
+Medkits
+= メディキット
+
+Memory (MEM)
+= メモリ（MEM）
+
+Passive slots
+= パッシブ枠
+
+Pistols
+= ピストル
+
+Profile1.sav (one file per slot) from Documents\\Saved Games\\Transistor. Memory (MEM) and the slots for passive and upgrade Functions. Close the game first.
+= Documents\Saved Games\Transistor の Profile1.sav（スロットごとに1ファイル）。メモリ（MEM）と、パッシブ用・強化用ファンクションの枠。先にゲームを終了してください。
+
+Rifles
+= ライフル
+
+RiverTails_save.sav from AppData\\LocalLow\\Kid Onion Studio\\River Tails - Stronger Together. The radishes you spend on outfits. Close the game first.
+= AppData\LocalLow\Kid Onion Studio\River Tails - Stronger Together の RiverTails_save.sav。衣装に使うラディッシュ。先にゲームを終了してください。
+
+SaveFile from <game folder>\\SLT_Data\\SavesDir. Coins, lives and points. Close the game first.
+= <ゲームのインストールフォルダー>\SLT_Data\SavesDir の SaveFile。コイン、残機、ポイント。先にゲームを終了してください。
+
+SaveGameFile.sav (the last day; earlier days are Day1.sav and so on) from %LOCALAPPDATA%\\ChernobylGame\\Saved\\SaveGames. Skill points, and the crafting materials, ammo and medicine in your backpack and base storage. Close the game first.
+= %LOCALAPPDATA%\ChernobylGame\Saved\SaveGames の SaveGameFile.sav（最後の日。以前の日は Day1.sav など）。スキルポイントと、バックパックと拠点の倉庫にある素材、弾薬、薬。先にゲームを終了してください。
+
+Ship energy
+= 船のエネルギー
+
+Shotguns
+= ショットガン
+
+Sniper rifles
+= スナイパーライフル
+
+Spare ammo
+= 予備の弾薬
+
+Special weapons
+= 特殊武器
+
+Submachine guns
+= サブマシンガン
+
+Tiredness
+= 疲労
+
+Treasures found
+= 見つけた宝物
+
+Upgrade slots per Function
+= ファンクションごとの強化枠
+
+ZPIW_SavedData.dat from AppData\\LocalLow\\Akaoni Studio\\Zombie Panic in Wonderland DX\\SaveData. Lives, credits and ammo of the story run in progress. Close the game first.
+= AppData\LocalLow\Akaoni Studio\Zombie Panic in Wonderland DX\SaveData の ZPIW_SavedData.dat。進行中のストーリーの残機、クレジット、弾薬。先にゲームを終了してください。
+
+default (one file per slot) from Documents\\DepthHunterDeepDive. Coins, gold coins and experience. Close the game first.
+= Documents\DepthHunterDeepDive の default（スロットごとに1ファイル）。コイン、金貨、経験値。先にゲームを終了してください。
+
+save.dat (one folder per slot) from AppData\\LocalLow\\Viking\\My Garage. Money, your needs and the clock. Close the game first.
+= AppData\LocalLow\Viking\My Garage の save.dat（スロットごとに1フォルダー）。お金、欲求、時計。先にゲームを終了してください。
+
+save.dat from AppData\\LocalLow\\HungryCouch\\BlackSkylands\\Saves. Money, health, supplies and spare ammo. Close the game first.
+= AppData\LocalLow\HungryCouch\BlackSkylands\Saves の save.dat。お金、体力、物資、予備の弾薬。先にゲームを終了してください。
+
+save0.sav from %APPDATA%\\Wayforward Technologies\\DoubleDragon. The money you spend in the shops. Close the game first.
+= %APPDATA%\Wayforward Technologies\DoubleDragon の save0.sav。店で使うお金。先にゲームを終了してください。
+
+save1v2.aoc (one file per slot) from AppData\\LocalLow\\Guin Entertainment LLC\\Adventures of Chris. Health, balloons, magic and cookies. Close the game first.
+= AppData\LocalLow\Guin Entertainment LLC\Adventures of Chris の save1v2.aoc（スロットごとに1ファイル）。体力、風船、魔力、クッキー。先にゲームを終了してください。
+
+stats from AppData\\LocalLow\\Secret Base\\DoubleDragonGaiden_ROTD. Tokens, and the cash and continues of each saved run. Close the game first.
+= AppData\LocalLow\Secret Base\DoubleDragonGaiden_ROTD の stats。トークンと、保存されている各ランの所持金とコンティニュー。先にゲームを終了してください。
+
+user001_14.dat (one file per level) from Documents\\ZombieShooter Saves or <game folder>\\userdata. Money, experience and level-ups to spend. Close the game first.
+= Documents\ZombieShooter Savesまたは<ゲームのインストールフォルダー>\userdata の user001_14.dat（レベルごとに1ファイル）。お金、経験値、未使用のレベルアップ。先にゲームを終了してください。
+
 # data/games, indies 10
 
 0 (one file per slot) from %USERPROFILE%\\Saved Games\\Reef Entertainment\\Rambo The Video Game. Skill points, rank and experience. Close the game first.
