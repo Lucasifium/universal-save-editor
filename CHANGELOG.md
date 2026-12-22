@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Starbound: add any item to your bags by name, learn techs and recipes, and pick which techs to use.
+- Kenshi: change faction relations, learn research, set weapon and armour grades, and put items into backpacks.
+- Oxygen Not Included: the map now opens for colonies where it said it couldn't be read.
+- Oxygen Not Included: give duplicants the traits, interests and skills you want, fill their health and food, clear their stress, and set how much every geyser gives.
+- Don't Starve and Don't Starve Together: add, swap and remove items in the inventory, backpack and chests, repair gear, freshen food, fill every stack of crafting materials and learn recipes. The season can be changed too.
+- Raft: add items to storage boxes by name, and learn the research table's recipes.
+- Project Zomboid: add or remove traits by name, heal wounds, cure the zombie infection, raise any skill, and bring dead characters back.
+- Core Keeper: click a slot to add, swap or remove any item by name. Skill levels, talents, worn gear, and buttons to repair everything and max your materials.
+- ARK: Survival Evolved: new screen for worlds and characters. Set stat levels, tamed creatures' levels and imprint, item stacks in every box, add items by name, and learn engrams.
 - More to edit in games added in 0.9.16: worlds, race times and outfits in Mail Mole, stickers and high scores in No Straight Roads, bait in Ultimate Fishing Simulator, worlds in SpongeBob: Battle for Bikini Bottom - Rehydrated, skills, tricks and tracks in Moto Racer 4, and abilities in Supraland Six Inches Under.
 - Undo and Revert now also put back the second copy of a value that some games keep in two places, such as the money in House Flipper.
 
