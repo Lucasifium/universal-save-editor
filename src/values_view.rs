@@ -729,7 +729,7 @@ fn pin_button(ui: &mut Ui, pinned: bool, row_hovered: bool) -> egui::Response {
         ui.visuals().weak_text_color().gamma_multiply(0.45)
     };
     if resp.hovered() {
-        ui.painter().rect_filled(rect, 4.0, ui.visuals().widgets.hovered.weak_bg_fill);
+        ui.painter().rect_filled(rect, 0.0, ui.visuals().widgets.hovered.weak_bg_fill);
     }
     let c = rect.center();
     let head = c + egui::vec2(0.0, -3.0);
@@ -764,11 +764,11 @@ fn value_row(ui: &mut Ui, model: &Model, i: usize, full_w: f32, name_w: f32, ext
     let modified = ctx.baseline.pointer(&ptr) != Some(v);
     let hovered = ui.rect_contains_pointer(row_rect);
     if hovered {
-        ui.painter().rect_filled(row_rect, 6.0, ui.visuals().faint_bg_color);
+        ui.painter().rect_filled(row_rect, 0.0, ui.visuals().faint_bg_color);
     }
     if modified {
         let bar = egui::Rect::from_min_size(row_rect.min + egui::vec2(2.0, 6.0), egui::vec2(3.0, ROW_H - 12.0));
-        ui.painter().rect_filled(bar, 2.0, theme::fg(ui, theme::MODIFIED));
+        ui.painter().rect_filled(bar, 0.0, theme::fg(ui, theme::MODIFIED));
     }
     let pinned = ctx.pins.map(|p| p.contains(&i));
     ui.allocate_ui_with_layout(egui::vec2(full_w, ROW_H), Layout::left_to_right(Align::Center), |ui| {

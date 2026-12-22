@@ -31,7 +31,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Dead or Alive 2 save".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["General", "Points"], 0x1816, Kind::U8, 0, 255);
+    b.ranged(&["General", "Points"], 0x1816, Kind::U8, 0, 254);
     b.ranged(&["General", "Total games played"], 0x1817, Kind::U8, 0, 255);
     b.ranged(&["General", "Play time (seconds)"], 0x92c, Kind::U32, 0, 359_999);
     b.ranged(&["General", "Story mode plays"], 0xaf4, Kind::U32, 0, 999_999);

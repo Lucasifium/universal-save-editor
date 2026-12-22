@@ -174,7 +174,7 @@ fn number_cell(ui: &mut Ui, cx: &mut GameCtx, p: &str, max: i64, name: &str) {
         super::note_edited(ui);
     }
     let mut v = have;
-    let r = ui.add_sized([60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(1..=max).clamp_existing_to_range(false).speed(0.1));
+    let r = crate::widgets::drag_sized(ui, [60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(1..=max).clamp_existing_to_range(false).speed(0.1));
     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name));
     if v != have {
         cx.set(p, Value::from(v));
@@ -244,7 +244,7 @@ fn armour_level(ui: &mut Ui, cx: &mut GameCtx, name: &str, p: &str, points: &[i6
         super::note_edited(ui);
     }
     let mut v = level;
-    let r = ui.add_sized([60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(1..=points.len() as i64).speed(0.05));
+    let r = crate::widgets::drag_sized(ui, [60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(1..=points.len() as i64).speed(0.05));
     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name));
     if v != level {
         if let Some(pts) = usize::try_from(v - 1).ok().and_then(|i| points.get(i)) {
@@ -533,7 +533,7 @@ fn skill_cells(ui: &mut Ui, cx: &mut GameCtx, p: &str, k: usize, names: &[String
             if cx.modified(&lv_p) {
                 super::note_edited(ui);
             }
-            let r = ui.add(egui::DragValue::new(&mut v).range(1..=i64::from(s.2)).clamp_existing_to_range(false).speed(0.05));
+            let r = crate::widgets::drag(ui, egui::DragValue::new(&mut v).range(1..=i64::from(s.2)).clamp_existing_to_range(false).speed(0.05));
             r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, trf("Skill {0} level", &[&(k + 1)])));
             if v != lv {
                 cx.set(&lv_p, Value::from(v));

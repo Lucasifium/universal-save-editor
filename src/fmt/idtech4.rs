@@ -228,4 +228,11 @@ mod tests {
         let prey = sample("Prey", &[150, 4862, 1000], &[0, 40, 6, 400, 12, 100, 6, 12, 12, 200]);
         assert_eq!(change(&prey, PREY, ("/Ammo/Rifle rounds", 151), &[("/Ammo/Rifle rounds", 150.into())]), [(32, 150)]);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample("Quake4", &[100, 7, 0, 60, 100], &[-1, -1, 75, 0, 0, 33]), 30);
+        crate::edit_fuzz::edits_hold("sample", &sample("Prey", &[150, 4862, 1000], &[0, 40, 6, 400, 12, 100, 6, 12, 12, 200]), 30);
+    }
 }
