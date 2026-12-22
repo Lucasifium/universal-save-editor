@@ -14,6 +14,10 @@
 - Freelancer: new screen for credits, level, missions and your standing with every faction.
 - Dead Space (2008): new screen for credits, power nodes, health, air, stasis and ammunition.
 - Shadowrun Returns, Dragonfall and Hong Kong: new screens for nuyen and attributes, at every point a save can go back to.
+- Astroneer: new screen for research bytes, your backpack and the canisters in your base, with buttons to fill resources and refill tethers, filters and power cells.
+- 7 Days to Die: set needs, perks, crafting skills and books, and edit the toolbelt and backpack. Items can be added by name, with a Max crafting materials button.
+- Dyson Sphere Program: new screen for the soil pile, your inventory and every depot. Any item can be added by name, with a Max crafting materials button.
+- Enshrouded: new screen for the character's level, gear upgrades and durability, and the items carried. Materials, food, potions and ammo can be added by name.
 - Palworld: edit gold, materials, food and ammo in every inventory and storage of a world, with a Max crafting materials button.
 - Satisfactory: add materials to empty slots of your inventory and storage containers.
 - No Man's Sky: item names, stacks of crafted products and trade goods added to any inventory, ship, multi-tool and freighter classes, and an Unlock every slot button.
@@ -88,6 +92,7 @@
 
 - Yakuza: Like a Dragon: change or add 269 items by name, see the party by name, and fill up your crafting materials with one button.
 - Dragon Quest XI S: new screen for gold, mini medals, casino tokens, party stats and every item and piece of equipment by name. You can add ones you don't have yet, and Max crafting materials fills up everything used in forging.
+- Xenoblade Chronicles: Definitive Edition (Switch): new screen for money, levels, AP, arts, skills, affinity, items, weapons and armor.
 - Clair Obscur: Expedition 33: add pictos, weapons, outfits, hairstyles and items you don't have, set picto levels and mark pictos as learned.
 - Yakuza 0: add items, weapons, gear, fishing rods, darts and pocket circuit parts, fill up crafting materials with one button, and level up hostesses.
 - NieR:Automata: add any recovery item, material or weapon, and add plug-in chips or change their level and storage cost.
@@ -217,6 +222,7 @@
 - Morrowind: items and spells are listed by name and new ones can be added. Faction rank and reputation can be edited.
 - Oblivion: add base-game items and learn spells. Names in saves from a Russian Windows show in the right letters.
 - More saves of games without a screen open with their values readable: compressed data behind a game's own header, JSON hidden by a simple XOR key, Valve settings files and loosely written JSON. CRC-32, MD5 and SHA checksums are found and updated by themselves.
+- Marvel's Spider-Man Remastered and Miles Morales: saves open as named values. Change New Game+, difficulty, settings, challenge times, landmarks and towers, and how many parts, tokens and gadget refills you hold.
 - Value search can look for any type of number at once, and a second save can narrow the results. Names you give to values show up in the game's other saves too.
 - Compare with another save shows numbers for saves in the hex view, and can list only what is higher or lower.
 - The Values search box takes `=250`, `>100`, `<5` and `10..20`, and text saves have a find box.
@@ -225,6 +231,7 @@
 - RPG Maker: MZ, VX, VX Ace, 2000 and 2003 games get a full screen like MV and XP. Equipment, skills, items, variables and switches show by name when the game's folder is found, and skills, gear and party members can be added or removed.
 - Ren'Py: the shared `persistent` file has its own screen, with a button that unlocks the gallery and endings. Lists such as inventories show on the main screen, and saves from Ren'Py 7 open there too.
 - More engines open as named values: Godot 3 saves, resource files and compressed files, GameMaker's saved maps and lists, and KiriKiri and WOLF RPG Editor saves.
+- Euro Truck Simulator 2 and American Truck Simulator: saves in the game's normal format open without changing its settings first. Experience and skills now show for your own driver, and the vehicle list has only the trucks you own, by model.
 - Unreal Engine: inventories and other lists that only showed as bytes now open by name. Text the player typed, item names and choices can be edited in games without a screen of their own.
 - Twine, TyranoScript and Naninovel games: a Story screen for the game's variables, with money and the like up front and a filter. In TyranoScript and Naninovel, the file all saves share has a button that unlocks the gallery and endings.
 - Adventure Creator games open with each variable on its own line, and more Unity saves made with Odin open.
@@ -236,6 +243,7 @@
 - Several kinds of damaged file that could close the program are now refused with an error.
 - Setting an item count to 0 no longer stops the save from being written in some games.
 - Borderlands 2 and The Pre-Sequel: backpack and bank upgrades save on their own again.
+- Cookie Clicker: a bank bigger than the cookies baked so far saves. Clearing a story flag in Baldur's Gate 3 saves too.
 - Screen readers now read the name of more fields, and Preferences and the Save manager start with the keyboard on their first control.
 - Notes on many game screens, warnings about risky values and the reasons a value is read-only now follow your language.
 - Fixed text that showed in the wrong language: folder hints and game screen descriptions in Japanese, and many location and event names in German, Spanish, French, Portuguese, Japanese and Chinese.

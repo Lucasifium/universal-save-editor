@@ -253,6 +253,8 @@ The games with a screen of their own are listed under *Game screens* above.
 | Monster Hunter: World | `SAVEDATA1000` last written before the Iceborne update (Blowfish with SHA-1 signature; every save written since, with or without the expansion, is not supported yet) | a public save (byte-identical re-encryption), round-trip tests |
 | Nine Sols | `flags.sav` (raw deflate over MessagePack with a JSON slot summary) | sample save, round-trip tests |
 | Gears Tactics | `geargamesavegame_slot_<n>` (old-layout Unreal GVAS) | public samples |
+| Euro Truck Simulator 2, American Truck Simulator | `game.sii`, `info.sii`, `profile.sii` (`SiiNunit` text or the binary form, plain or in the encrypted `ScsC` wrapper; edits written in place) | about 100 public saves, round-trip tests |
+| Marvel's Spider-Man Remastered, Miles Morales | `slot<n>-s.save`, `-userprefs.save` (DAT1 sections with named fields; numbers patched in place, text read-only; items by id) | public saves, round-trip tests |
 | Split Fiction | `SaveData.Split` (tab-indented text flags and counters) | public samples |
 | Marvel's Midnight Suns | `.sav` (`ADOC` header, zlib chunks inside zlib chunks, a game-state history of Unreal properties, FNV-1a checksums) | public sample, round-trip tests |
 | Axiom Verge | `Save<n>.sav` (AES-128-CBC XML, fixed key) | public sample |
@@ -280,7 +282,7 @@ The games with a screen of their own are listed under *Game screens* above.
 | Palworld (older) | `.sav` with `PlZ` header | round-trip tests (newer `PlM` saves are covered by the Palworld row) |
 
 **Data formats**: JSON, XML (span-patched, keeps formatting), INI/CFG, TOML (keeps comments),
-YAML (`.yml`/`.yaml`), Apple plist (binary and XML), MessagePack, CBOR, BSON, SQLite (real `UPDATE`s;
+YAML (`.yml`/`.yaml`), Apple plist (binary and XML), MessagePack (also in a file filled up with zeros), CBOR, BSON, SQLite (real `UPDATE`s;
 IDs and keys read-only, 0/1 check-constrained columns shown as switches), Python pickle.
 
 **Wrappers**: gzip, zlib, raw deflate, zstd, LZ4, Snappy (framed), xz, bzip2, zip (pick any entry), Base64 (plain or
