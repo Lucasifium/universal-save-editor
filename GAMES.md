@@ -622,7 +622,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (62)</summary>
+<summary><strong>S</strong> (63)</summary>
 
 | Game | Screen |
 |---|---|
@@ -679,6 +679,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Stoneshard | *Character*: level, experience, ability points, unspent attribute points and the six attributes of a character's `data.sav`. Open it from its own folder. |
 | Stormworks: Build and Rescue | *Career*: money, missions completed and failed, loot found, the date and time, and the difficulty and game mode switches, from the career's `scene.xml`. Vehicles and unlocked components stay in the Tree. |
 | Stranded Deep | *Survivor*: health, food, water, sleep, the five skills and the day count. |
+| Stranger of Paradise: Final Fantasy Origin | *Materials*: every material you have, by name. *Job crests*. *Rift Labyrinth*: gil, treasure and the items in its bag. *Job experience*: the experience of every job for Jack, Ash, Jed, Neon and Sophia, and job points. |
 | Streets of Rogue | *Unlocks*: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and what it costs, from `GameUnlocks.dat`. |
 | Subnautica 2 | *Survival*: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container. Needs the compression library of any installed game. |
 | Subnautica, Below Zero | *Slot* (`gameinfo.json`): game mode (Survival / Freedom / Hardcore / Creative), play time and vehicles. *Player* (`scene-objects.bin`): health, food, water, oxygen and battery charge. In the first game also the inventory, with 41 materials and supplies to add by name, and over 100 blueprints to learn. |

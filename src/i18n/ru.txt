@@ -43234,6 +43234,48 @@ Magic and abilities
 Learn all magic
 = Выучить всю магию
 
+Jack EXP
+= Опыт: Джек
+
+Ash EXP
+= Опыт: Эш
+
+Jed EXP
+= Опыт: Джед
+
+Neon EXP
+= Опыт: Неон
+
+Sophia EXP
+= Опыт: София
+
+SAVEDATA.BIN from Documents\\My Games\\STRANGER OF PARADISE FINAL FANTASY ORIGIN. Materials, job crests, job experience and points, and the money and items of the Rift Labyrinth. Things you haven't found yet show up once you have one.
+= SAVEDATA.BIN из Документы\My Games\STRANGER OF PARADISE FINAL FANTASY ORIGIN. Материалы, гербы, опыт и очки профессий, а также деньги и предметы Лабиринта Разлома. То, что вы ещё не нашли, появится, когда у вас будет хотя бы одна штука.
+
+Game screen: every material and job crest you have, by name, the experience of each job for all five party members, job points, and the money and items of the Rift Labyrinth
+= Экран игры: все имеющиеся материалы и гербы профессий по названиям, опыт каждой профессии у всех пяти членов отряда, очки профессий, а также деньги и предметы Лабиринта Разлома
+
+Dragon Treasure
+= Сокровище дракона
+
+Void Treasure
+= Сокровище пустоты
+
+Manikin Material
+= Материал манекена
+
+Job crests
+= Гербы профессий
+
+Rift Labyrinth items
+= Предметы Лабиринта Разлома
+
+Job experience
+= Опыт профессий
+
+Job points
+= Очки профессий
+
 Randi
 = Рэнди
 

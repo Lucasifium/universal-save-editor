@@ -43239,6 +43239,48 @@ Magic and abilities
 Learn all magic
 = 모든 마법 습득
 
+Jack EXP
+= 잭 경험치
+
+Ash EXP
+= 애쉬 경험치
+
+Jed EXP
+= 제드 경험치
+
+Neon EXP
+= 네온 경험치
+
+Sophia EXP
+= 소피아 경험치
+
+SAVEDATA.BIN from Documents\\My Games\\STRANGER OF PARADISE FINAL FANTASY ORIGIN. Materials, job crests, job experience and points, and the money and items of the Rift Labyrinth. Things you haven't found yet show up once you have one.
+= Documents\My Games\STRANGER OF PARADISE FINAL FANTASY ORIGIN의 SAVEDATA.BIN. 재료, 잡 문장, 잡 경험치와 포인트, 균열 미궁의 돈과 아이템. 아직 찾지 못한 것은 하나라도 얻으면 표시됩니다.
+
+Game screen: every material and job crest you have, by name, the experience of each job for all five party members, job points, and the money and items of the Rift Labyrinth
+= 게임 화면: 가지고 있는 모든 재료와 잡 문장(이름으로 표시), 파티원 5명의 잡별 경험치, 잡 포인트, 균열 미궁의 돈과 아이템
+
+Dragon Treasure
+= 용의 보물
+
+Void Treasure
+= 공허의 보물
+
+Manikin Material
+= 모조품 재료
+
+Job crests
+= 잡 문장
+
+Rift Labyrinth items
+= 균열 미궁 아이템
+
+Job experience
+= 잡 경험치
+
+Job points
+= 잡 포인트
+
 Randi
 = 랜디
 

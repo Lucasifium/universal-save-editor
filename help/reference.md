@@ -277,6 +277,7 @@ The games with a screen of their own are listed under *Game screens* above.
 | Paper Mario: The Thousand-Year Door | `.gci` (GameCube, four slots with a byte-sum check and its complement; both are made again for each edited slot) | public sample |
 | Super Mario RPG: Legend of the Seven Stars | `.srm` / `.sav` (SNES, four slots with a byte-sum check; the sum is made again for each edited slot) | public sample |
 | Grand Theft Auto IV | `SGTA400` … `SGTA414` (32 `BLOCK` sections and a byte sum; money, health, armor, ammo and statistics patched in place, the sum moved by the change) | a public save |
+| Stranger of Paradise: Final Fantasy Origin | `SAVEDATA.BIN` (AES-128-CBC over the whole file; fixed offsets, numbers patched in place) | public save |
 | Secret of Mana (2018) | `slot_NN.sav`, `slot_auto.sav` (`MRDA`, named records without a checksum; numbers patched in place) | public saves |
 | Final Fantasy IV: The After Years | `SAVE.BIN` (33 slots of 0x42F0 bytes; gil, character records and bag entries patched in place, new items put behind the last bag entry, each slot's word sum made again) | a public save |
 | The Last Remnant | plain `savegame00`… (1,719,936 bytes, `SAVE`; gold, Battle Rank, play time, kills and the 12-byte item records at 0x209EC patched in place, the SHA-1 at 0x0C rewritten) | a public save |

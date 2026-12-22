@@ -151,6 +151,27 @@ pub const SOM2018: Spec = Spec {
     ],
 };
 
+// ------------------------------------------------------------------ Stranger of Paradise: Final Fantasy Origin
+
+pub const SOPFFO: Spec = Spec {
+    name: "Stranger of Paradise: Final Fantasy Origin",
+    tab: "Materials",
+    accent: (200, 80, 70),
+    kind: Some(crate::fmt::sopffo::KIND),
+    markers: &["/Jobs"],
+    subtitle: tx("SAVEDATA.BIN from Documents\\My Games\\STRANGER OF PARADISE FINAL FANTASY ORIGIN. Materials, job crests, job experience and points, and the money and items of the Rift Labyrinth. Things you haven't found yet show up once you have one."),
+    tiles: &[("Gil", "/Money/Gil"), (tx("Dragon Treasure"), "/Money/Dragon Treasure"), (tx("Void Treasure"), "/Money/Void Treasure"), (tx("Manikin Material"), "/Money/Manikin Material")],
+    sections: &[],
+    lists: &[
+    List { title: tx("Materials"), path: "/Materials", shape: Shape::Map, names: &[], max: None },
+    List { title: tx("Job crests"), path: "/Crests", shape: Shape::Map, names: &[], max: None },
+    List { title: tx("Rift Labyrinth items"), path: "/Rift Labyrinth", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[
+    Table { title: tx("Job experience"), path: "/Jobs", name: &[], cols: &[(tx("Job points"), "/Job points"), (tx("Jack EXP"), "/Jack"), (tx("Ash EXP"), "/Ash"), (tx("Jed EXP"), "/Jed"), (tx("Neon EXP"), "/Neon"), (tx("Sophia EXP"), "/Sophia")], only: &[], names: &[] },
+    ],
+};
+
 // ------------------------------------------------------------------ Single Player Tarkov (SPT)
 
 pub const SPT: Spec = Spec {

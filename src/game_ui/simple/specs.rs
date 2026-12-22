@@ -297,6 +297,7 @@ pub static SPECS: &[Spec] = &[
     LAST_REMNANT,
     FF4AY,
     SOM2018,
+    SOPFFO,
     SPT,
     ARKHAM_CITY,
     GRANDIA2,

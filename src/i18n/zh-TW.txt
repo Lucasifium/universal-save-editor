@@ -43229,6 +43229,48 @@ Magic and abilities
 Learn all magic
 = 學會全部魔法
 
+Jack EXP
+= 傑克經驗
+
+Ash EXP
+= 阿什經驗
+
+Jed EXP
+= 傑德經驗
+
+Neon EXP
+= 妮翁經驗
+
+Sophia EXP
+= 索菲亞經驗
+
+SAVEDATA.BIN from Documents\\My Games\\STRANGER OF PARADISE FINAL FANTASY ORIGIN. Materials, job crests, job experience and points, and the money and items of the Rift Labyrinth. Things you haven't found yet show up once you have one.
+= Documents\My Games\STRANGER OF PARADISE FINAL FANTASY ORIGIN 中的 SAVEDATA.BIN。素材、職業紋章、職業經驗和點數，以及裂隙迷宮的金錢和物品。尚未找到的東西在獲得一個後就會顯示。
+
+Game screen: every material and job crest you have, by name, the experience of each job for all five party members, job points, and the money and items of the Rift Labyrinth
+= 遊戲畫面：按名稱列出擁有的全部素材和職業紋章、五名隊員各職業的經驗、職業點數，以及裂隙迷宮的金錢和物品
+
+Dragon Treasure
+= 龍之財寶
+
+Void Treasure
+= 虛空財寶
+
+Manikin Material
+= 仿造體素材
+
+Job crests
+= 職業紋章
+
+Rift Labyrinth items
+= 裂隙迷宮物品
+
+Job experience
+= 職業經驗
+
+Job points
+= 職業點數
+
 Randi
 = 蘭迪
 

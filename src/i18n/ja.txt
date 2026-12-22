@@ -43224,6 +43224,48 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+Jack EXP
+= ジャックの経験値
+
+Ash EXP
+= アッシュの経験値
+
+Jed EXP
+= ジェドの経験値
+
+Neon EXP
+= ネオンの経験値
+
+Sophia EXP
+= ソフィアの経験値
+
+SAVEDATA.BIN from Documents\\My Games\\STRANGER OF PARADISE FINAL FANTASY ORIGIN. Materials, job crests, job experience and points, and the money and items of the Rift Labyrinth. Things you haven't found yet show up once you have one.
+= Documents\My Games\STRANGER OF PARADISE FINAL FANTASY ORIGIN の SAVEDATA.BIN。素材、ジョブの証、ジョブの経験値とポイント、次元の迷宮のお金とアイテム。まだ見つけていないものは、1つ手に入れると表示されます。
+
+Game screen: every material and job crest you have, by name, the experience of each job for all five party members, job points, and the money and items of the Rift Labyrinth
+= ゲーム画面: 持っている素材とジョブの証 (名前で表示)、5人のメンバーの各ジョブの経験値、ジョブポイント、次元の迷宮のお金とアイテム
+
+Dragon Treasure
+= 竜の財宝
+
+Void Treasure
+= 虚無の財宝
+
+Manikin Material
+= イミテーションの素材
+
+Job crests
+= ジョブの証
+
+Rift Labyrinth items
+= 次元の迷宮のアイテム
+
+Job experience
+= ジョブの経験値
+
+Job points
+= ジョブポイント
+
 Randi
 = ランディ
 

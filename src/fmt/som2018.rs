@@ -22,12 +22,13 @@ const ITEMS: [&str; 6] = ["Candy", "Chocolate", "Royal Jam", "Faerie Walnut", "M
 const CARRY: i64 = 4;
 
 fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
+    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
 }
 
 /// The value at `at` (behind its size, version and kind).
 fn value(d: &[u8], at: usize) -> Option<Range<usize>> {
-    let end = (at + 8).checked_add(u32_at(d, at)?)?;
+    let size = u32_at(d, at)?;
+    let end = (at + 8).checked_add(size)?;
     (end <= d.len()).then_some(at + 8..end)
 }
 
@@ -103,7 +104,8 @@ fn build(d: &[u8]) -> Option<TreeDoc> {
             continue;
         }
         let who = HEROES[h];
-        b.info(&["Party", who, "Level"], int(number(c, "level")?));
+        // Kept one below the level the game shows.
+        b.info(&["Party", who, "Level"], int(number(c, "level")?) + 1);
         let (exp, next) = (number(c, "EXP")?, int(number(c, "nextEXP")?));
         // Up to the next level: the game works out one level at a time.
         b.ranged(&["Party", who, "Experience"], exp, Kind::I32, 0, next.max(int(exp)));

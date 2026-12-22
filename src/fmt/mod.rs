@@ -422,6 +422,8 @@ pub mod chronotrigger;
 pub mod secretofmana;
 pub mod ff4ay;
 pub mod som2018;
+pub mod sopffo;
+pub mod sopffo_items;
 pub mod ff4ay_items;
 pub mod mysticquest;
 pub mod oracle;
@@ -1590,6 +1592,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if saofb::looks(d) {
         if let Ok(t) = saofb::parse(d) {
+            return Some(t);
+        }
+    }
+    if sopffo::looks(d) {
+        if let Ok(t) = sopffo::parse(d) {
             return Some(t);
         }
     }
