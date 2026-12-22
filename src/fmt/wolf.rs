@@ -468,8 +468,15 @@ pub fn looks(d: &[u8]) -> bool {
     }
 }
 
-/// `path`: where the save is, to find the game's names beside it.
+/// The save's values, to look at. `path`: where the save is, to find the game's names beside it.
 pub fn parse(d: &[u8], path: Option<&Path>) -> Res<TreeDoc> {
+    let mut doc = editable(d, path)?;
+    doc.editable = HashMap::new().into();
+    Ok(doc)
+}
+
+/// The same with its values open to changes.
+fn editable(d: &[u8], path: Option<&Path>) -> Res<TreeDoc> {
     if !looks(d) {
         return Err("not a WOLF RPG Editor save".into());
     }
@@ -497,9 +504,9 @@ pub fn parse(d: &[u8], path: Option<&Path>) -> Res<TreeDoc> {
     r.part5()?;
 
     let mut leaves = vec![];
-    let mut editable = HashMap::new();
+    let mut places = HashMap::new();
     let mut leaf = |ptr: String, l: Leaf| {
-        editable.insert(ptr, leaves.len());
+        places.insert(ptr, leaves.len());
         leaves.push(l);
     };
     let int = |at: usize| Value::from(i32::from_le_bytes(plain[at..at + 4].try_into().unwrap()));
@@ -576,7 +583,7 @@ pub fn parse(d: &[u8], path: Option<&Path>) -> Res<TreeDoc> {
         return Err("data after the last part".into());
     }
     let view = Map::from_iter([("Game".to_string(), Value::String(title)), (DATABASE.into(), Value::Object(database)), (VARIABLES.into(), Value::Array(variables))]);
-    Ok(TreeDoc::new(Value::Object(view), editable, KIND, Box::new(Doc { plain, scrambled, enc, leaves })))
+    Ok(TreeDoc::new(Value::Object(view), places, KIND, Box::new(Doc { plain, scrambled, enc, leaves })))
 }
 
 #[cfg(test)]
@@ -620,7 +627,8 @@ pub(crate) mod tests {
     fn saves_edit_plain_and_scrambled() {
         for scrambled in [false, true] {
             let raw = sample(scrambled);
-            let mut doc = parse(&raw, None).unwrap();
+            assert!(parse(&raw, None).unwrap().editable.is_empty());
+            let mut doc = editable(&raw, None).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), raw);
             assert_eq!(*doc.view, json!({"Game": "Game", "Database": {"Type 0": {"Entry 0": {"Field 0": 50, "Field 1": "Mira", "Field 2": 10}, "Entry 1": {"Field 0": 70, "Field 1": "", "Field 2": 10}}}, "Variables": [1, 2, -1]}));
             doc.set("/Database/Type 0/Entry 0/Field 0", json!(9999)).unwrap();

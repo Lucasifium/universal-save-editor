@@ -3,7 +3,7 @@ tab = "Profile"
 accent = [230, 70, 90]
 kind = "Lua table"
 markers = ["/career_stats", "/high_scores", "/progress"]
-subtitle = '''profile.jkr from the game's profile folder (1, 2 or 3). Career totals, best runs, and each deck's runs and wins at every stake. Edit the numbers that are already in the file; a stake a deck never won is not in it. The game recounts its own progress totals, and the Steam achievements are earned in play: nothing here awards them. Built from the open-source Balatro editor's file description. Close the game first.'''
+subtitle = '''profile.jkr from the game's profile folder (1, 2 or 3). Career totals, best runs, and each deck's runs and wins at every stake. Edit the numbers that are already in the file; a stake a deck never won is not in it. The game recounts its own progress totals, and the Steam achievements are earned in play: nothing here awards them. Close the game first.'''
 tiles = [
     ["Wins", "/career_stats/c_wins"],
     ["Losses", "/career_stats/c_losses"],

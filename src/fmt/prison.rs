@@ -29,8 +29,12 @@ struct PaBackend {
 }
 
 impl Backend for PaBackend {
-    fn normalize(&self, _leaf: usize, v: Value) -> Value {
-        plain_decimal(v)
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        match v.as_f64() {
+            // As it is written and read again.
+            Some(f) if self.leaves[leaf].progress => format!("{f:.6}").parse().map_or(v, crate::tree::num),
+            _ => plain_decimal(v),
+        }
     }
 
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
@@ -216,7 +220,8 @@ mod tests {
         doc.set("/Research/Mental Health", serde_json::json!(1)).unwrap();
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert_eq!(out, s.replace("MentalHealth Desired false  Progress 0.0000000", "MentalHealth Desired false  Progress 1.000000"));
-        assert_eq!(parse(&out).unwrap().view.pointer("/Research/Mental Health"), Some(&serde_json::json!(1.0)));
+        assert_eq!(doc.view["Research"]["Mental Health"], serde_json::json!(1.0));
+        assert_eq!(parse(&out).unwrap().view, doc.view);
     }
 
     /// PA_SAVES = a folder of .prison saves: each opens, saves unchanged, and takes a research edit.
