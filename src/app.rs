@@ -115,6 +115,17 @@ enum Change {
     Batch(Vec<Change>),
 }
 
+impl Change {
+    /// Can the step still be undone or redone in `now`, the file read back after saving `was`?
+    fn fits(&self, was: &crate::tree::TreeDoc, now: &crate::tree::TreeDoc) -> bool {
+        match self {
+            Change::Value { ptr, .. } => now.editable.contains_key(ptr) || !was.editable.contains_key(ptr),
+            Change::Bytes { .. } => true,
+            Change::Batch(list) => list.iter().all(|c| c.fits(was, now)),
+        }
+    }
+}
+
 struct Doc {
     path: PathBuf,
     layers: Vec<Layer>,

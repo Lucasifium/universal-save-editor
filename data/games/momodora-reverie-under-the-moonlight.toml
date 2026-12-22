@@ -2,7 +2,7 @@ name = "Momodora: Reverie Under the Moonlight"
 tab = "Kaho"
 accent = [190, 60, 110]
 markers = ["/save_x", "/maxhp", "/mapdata", "/inventory_size"]
-subtitle = 'slot1.sav (one file per slot) from AppData\Local\MomodoraRUtM. Munny, health and maximum health. Items are kept as numbers and stay in the Tree. Close the game first.'
+subtitle = 'slot1.sav (one file per slot) from AppData\Local\MomodoraRUtM. Munny, health, and the items Kaho carries and wears. Close the game first.'
 tiles = [
     ["Munny", "/money"],
     ["Health", "/hp"],

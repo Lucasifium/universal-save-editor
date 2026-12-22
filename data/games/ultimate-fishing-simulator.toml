@@ -3,7 +3,7 @@ tab = "Angler"
 accent = [50, 150, 120]
 kind = "Easy Save 2 file"
 markers = ["/playersMoney", "/playersLevel", "/currentEquipment_ROD"]
-subtitle = 'PROFILE_0 (one file per profile) from AppData\LocalLow\PlayWay\UltimateFishing. Money, level, experience, score and skill points. Rods, reels and bait stay in the Tree. Close the game first.'
+subtitle = 'PROFILE_0 (one file per profile) from AppData\LocalLow\PlayWay\UltimateFishing. Money, level, experience, score, skill points and bait. Rods and reels stay in the Tree. Close the game first.'
 tiles = [
     ["Money", "/playersMoney"],
     ["Level", "/playersLevel"],
@@ -16,4 +16,30 @@ rows = [
     ["Experience", "/playersExperience"],
     ["Score", "/playersScore"],
     ["Imperial units", "/imperialUnits"],
+]
+
+[[sections]]
+title = "Bait"
+rows = [
+    ["Maggots", "/BAIT_MAGGOT_01_amount"],
+    ["Red worms", "/BAIT_RED_WORM_01_amount"],
+    ["Wax worms", "/BAIT_WAX_WORM_01_amount"],
+    ["Leeches", "/BAIT_LEECH_01_amount"],
+    ["Flies", "/BAIT_FLY_01_amount"],
+    ["Dragonflies", "/BAIT_DRAGONFLY_01_amount"],
+    ["Grasshoppers", "/BAIT_GRASS_HOPPER_01_amount"],
+    ["Bread", "/BAIT_BREAD_01_amount"],
+    ["Corn", "/BAIT_CORN_01_amount"],
+    ["Peas", "/BAIT_PEA_01_amount"],
+    ["Cheese", "/BAIT_CHEESE_01_amount"],
+    ["Dough balls", "/BAIT_DOUGH_BALL_01_amount"],
+    ["Semolina balls", "/BAIT_SEMOLINA_BALL_01_amount"],
+    ["Marshmallows", "/BAIT_MARSHMALLOW_01_amount"],
+    ["Artificial eggs", "/BAIT_ARTIFICIAL_EGG_01_amount"],
+    ["Natural eggs", "/BAIT_NATURAL_EGG_01_amount"],
+    ["Cut bait 1", "/BAIT_CUTBAIT_01_amount"],
+    ["Cut bait 2", "/BAIT_CUTBAIT_02_amount"],
+    ["Small young fish", "/BAIT_YOUNG_FISH_S_01_amount"],
+    ["Medium young fish", "/BAIT_YOUNG_FISH_M_01_amount"],
+    ["Large young fish", "/BAIT_YOUNG_FISH_L_01_amount"],
 ]

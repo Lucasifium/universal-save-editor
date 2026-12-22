@@ -3,7 +3,7 @@ tab = "Riders"
 accent = [230, 160, 40]
 kind = "Unreal Engine save (BP_DefaultProfile_C)"
 markers = ["/Riders", "/Challenges", "/Paddock"]
-subtitle = 'Game_0.sav (one file per slot) from AppData\Local\MR4\Saved\SaveGames. The bike upgrades of every rider and challenge stars. Close the game first.'
+subtitle = 'Game_0.sav (one file per slot) from AppData\Local\MR4\Saved\SaveGames. The bike upgrades of every rider, challenge stars, skills, tricks and tracks. Close the game first.'
 
 [[tables]]
 title = "Riders"
@@ -48,4 +48,71 @@ path = "/Challenges"
 name = ["/ID"]
 cols = [
     ["Stars", "/Stars"],
+]
+
+[[tables]]
+title = "Skills"
+path = "/Skills"
+name = ["/Skill"]
+cols = [
+    ["Locked", "/Locked"],
+]
+names = [
+    ["ESkill::WHEELIE", "Wheelie"],
+    ["ESkill::ASPIRATION", "Slipstream"],
+    ["ESkill::SWERVE", "Swerve"],
+    ["ESkill::RECEPTION", "Landing"],
+    ["ESkill::DRIFT", "Drift"],
+    ["ESkill::QUICKSTART", "Quick start"],
+    ["ESkill::BACKONTRACK", "Back on track"],
+    ["ESkill::SUPER_WHEELIE", "Super wheelie"],
+    ["ESkill::SUPER_RECEPTION", "Super landing"],
+    ["ESkill::SUPER_ASPIRATION", "Super slipstream"],
+]
+
+[[tables]]
+title = "Tricks"
+path = "/Tricks"
+name = ["/trick"]
+cols = [
+    ["Locked", "/Locked"],
+]
+names = [
+    ["ETrick::NO_HAND", "No hand"],
+    ["ETrick::KISS_OF_DEATH", "Kiss of death"],
+    ["ETrick::NAC_NAC", "Nac nac"],
+    ["ETrick::LAZY_BOY", "Lazy boy"],
+    ["ETrick::CORDOBA", "Cordoba"],
+    ["ETrick::DEAD_BODY", "Dead body"],
+    ["ETrick::SHAOLIN_NO_HAND", "Shaolin no hand"],
+    ["ETrick::ROCK_SOLID", "Rock solid"],
+    ["ETrick::NO_FOOT_CAN_CAN", "No foot can can"],
+]
+
+[[tables]]
+title = "Tracks"
+path = "/Tracks"
+name = ["/Track", "/Category"]
+cols = [
+    ["Locked", "/Locked"],
+]
+names = [
+    ["EGameMap::DESERT_CITY EGameCategory::GP", "Desert city, street"],
+    ["EGameMap::USA_FOREST EGameCategory::GP", "USA forest, street"],
+    ["EGameMap::USA_BAY EGameCategory::GP", "USA bay, street"],
+    ["EGameMap::DESERT_VALLEY EGameCategory::GP", "Desert valley, street"],
+    ["EGameMap::USA_GEYSER EGameCategory::CROSS", "USA geyser, dirt"],
+    ["EGameMap::USA_FOREST EGameCategory::CROSS", "USA forest, dirt"],
+    ["EGameMap::ASIA_SEA EGameCategory::CROSS", "Asia sea, dirt"],
+    ["EGameMap::DESERT_CITY EGameCategory::CROSS", "Desert city, dirt"],
+    ["EGameMap::ASIA_HIMALAYA EGameCategory::GP", "Asia Himalaya, street"],
+    ["EGameMap::ASIA_HIMALAYA EGameCategory::CROSS", "Asia Himalaya, dirt"],
+    ["EGameMap::DESERT_TEMPLE EGameCategory::GP", "Desert temple, street"],
+    ["EGameMap::DESERT_TEMPLE EGameCategory::CROSS", "Desert temple, dirt"],
+    ["EGameMap::ASIA_SEA EGameCategory::GP", "Asia sea, street"],
+    ["EGameMap::DESERT_VALLEY EGameCategory::CROSS", "Desert valley, dirt"],
+    ["EGameMap::USA_BAY EGameCategory::CROSS", "USA bay, dirt"],
+    ["EGameMap::ASIA_PARK EGameCategory::CROSS", "Asia park, dirt"],
+    ["EGameMap::ASIA_PARK EGameCategory::GP", "Asia park, street"],
+    ["EGameMap::USA_GEYSER EGameCategory::GP", "USA geyser, street"],
 ]

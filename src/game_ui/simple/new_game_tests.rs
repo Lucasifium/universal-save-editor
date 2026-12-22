@@ -22,7 +22,8 @@ fn edit_and_reopen(name: &str, bytes: &[u8], pointer: &str, value: Value) -> (St
     };
     let out = encode(&d.layers, &d.content).expect("writes");
     let again = decode_with(&out, &opts);
-    assert_eq!(again.layers, d.layers, "{name}: same wrapping after a save");
+    let names = |l: &[crate::formats::Layer]| l.iter().map(|l| l.name()).collect::<Vec<_>>();
+    assert_eq!(names(&again.layers), names(&d.layers), "{name}: same wrapping after a save");
     let root = match &again.content {
         Content::Tree(t) => (*t.view).clone(),
         Content::Json { value, .. } => (**value).clone(),

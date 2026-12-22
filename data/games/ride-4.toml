@@ -3,7 +3,7 @@ tab = "Rider"
 accent = [60, 120, 220]
 kind = "Unreal Engine save (SavePlayerProfile_BP_C)"
 markers = ["/PlayerProfile/PlayerProgress/SavedRewardData/PlayerCredits", "/PlayerProfile/PlayerProgress/SavedRewardData/PlayerExp"]
-subtitle = 'PlayerProfile.sav from AppData\Local\ride4\Saved\SaveGames. Credits and experience. Close the game first.'
+subtitle = 'PlayerProfile.sav from AppData\Local\ride4\Saved\SaveGames. Credits, experience and manufacturer affinity. Close the game first.'
 tiles = [
     ["Credits", "/PlayerProfile/PlayerProgress/SavedRewardData/PlayerCredits"],
     ["Experience", "/PlayerProfile/PlayerProgress/SavedRewardData/PlayerExp"],
@@ -13,4 +13,28 @@ tiles = [
 title = "Totals"
 rows = [
     ["Credits spent", "/PlayerProfile/PlayerProgress/SavedRewardData/SpentPlayerCredits"],
+]
+
+[[lists]]
+title = "Manufacturer affinity"
+path = "/PlayerProfile/PlayerProgress/SavedRewardData/PlayerManufacturerAffinity"
+shape = "map"
+names = [
+    ["Yamaha", "Yamaha"],
+    ["Aprilia", "Aprilia"],
+    ["BMW", "BMW"],
+    ["Ducati", "Ducati"],
+    ["Harley-Davidson", "Harley-Davidson"],
+    ["Honda", "Honda"],
+    ["Husqvarna", "Husqvarna"],
+    ["Kawasaki", "Kawasaki"],
+    ["KTM", "KTM"],
+    ["MV-Agusta", "MV Agusta"],
+    ["Paton", "Paton"],
+    ["Suter", "Suter"],
+    ["Suzuki", "Suzuki"],
+    ["Tamburini-Massimo", "Tamburini Massimo"],
+    ["TM", "TM"],
+    ["Triumph", "Triumph"],
+    ["Vyrus", "Vyrus"],
 ]

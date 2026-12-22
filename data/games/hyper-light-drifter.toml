@@ -1,0 +1,23 @@
+name = "Hyper Light Drifter"
+tab = "Drifter"
+accent = [230, 60, 130]
+markers = ["/drifterkey", "/cShells", "/compShell"]
+subtitle = '''HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter. A save only loads on the PC that made it, and editing doesn't change that. Close the game first.'''
+tiles = [
+    ["Gearbits to spend", "/gear"],
+    ["Keys", "/drifterkey"],
+    ["Deaths", "/charDeaths"],
+    ["Play time (minutes)", "/playT"],
+]
+
+[[sections]]
+title = "Drifter"
+rows = [
+    ["Name", "/gameName"],
+    ["Health", "/checkHP"],
+    ["Medkits", "/checkStash"],
+    ["Grenades", "/checkAmmo"],
+    ["Gun energy (%)", "/checkBat"],
+    ["Deaths", "/charDeaths"],
+    ["Play time (minutes)", "/playT"],
+]

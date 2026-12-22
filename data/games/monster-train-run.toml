@@ -1,0 +1,5 @@
+name = "Monster Train: run"
+tab = "Run"
+accent = [200, 80, 60]
+markers = ["/gold/_values", "/towerHP/_values", "/hellforgedSaveData"]
+subtitle = 'save-singlePlayer.json from the saves folder in AppData\LocalLow\Shiny Shoe\MonsterTrain, while a run is going. Gold, the Pyre and the deck. Close the game first.'

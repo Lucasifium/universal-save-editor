@@ -19,4 +19,6 @@ cols = [
     ["Aesthetics", "/_stats/aesthetic/_value"],
     ["Usability", "/_stats/usability/_value"],
     ["Marketing", "/_stats/marketing/_value"],
+    ["Motivation", "/_motivation/_value"],
+    ["Salary", "/_salary"],
 ]
