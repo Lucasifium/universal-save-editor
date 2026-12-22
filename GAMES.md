@@ -770,7 +770,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Yakuza Kiwami 3 & Dark Ties | *Kiryu*: money, plus each character's HP and heat. Every other value is in the Tree. |
 | Yakuza: Like a Dragon | *Party*: money, and every member's level, experience, HP and MP. *Bag*: 269 items by name, up to the most the bag holds of each, including ones you don't have yet. **Max crafting materials** sets the lumber, cloth, metals and other parts you carry to 500. Every other value is in the Tree. |
 | Youtubers Life | *Youtuber*: money, house, work hours, your channel (subscribers, views, status) and every youtuber's needs, skills, levels and experience. |
-| Ys VIII: Lacrimosa of DANA | *Party*: play time, Adol's and Laxia's weapon, armour and accessories (by item id) and every item you hold with its count, up to 999. |
+| Ys VIII: Lacrimosa of DANA | *Party*: level, experience, strength, defense, weapon, armor and accessories of all six members. *Items*: crafting materials, medicine, food, ingredients, fish, armor and accessories by name, including ones you don't have yet. **Max crafting materials** sets each material to 999. Play time is under Advanced. |
 | Ys: The Oath in Felghana | *Adol*: level, maximum HP, experience, gold and the difficulty (all six levels). |
 | Yu-Gi-Oh! Legacy of the Duelist | *Duelist*: duel points and the statistics (games, wins, summons, damage, cards earned). |
 
