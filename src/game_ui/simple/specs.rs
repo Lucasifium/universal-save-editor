@@ -9,6 +9,7 @@ use super::retro_specs::*;
 use super::n64_specs::*;
 use super::Spec;
 
+mod castlevania;
 mod part_01;
 mod part_02;
 mod part_03;
@@ -17,6 +18,7 @@ mod part_05;
 mod part_06;
 mod part_07;
 mod part_08;
+use self::castlevania::*;
 use self::part_01::*;
 use self::part_02::*;
 use self::part_03::*;
@@ -160,6 +162,14 @@ pub static SPECS: &[Spec] = &[
     MDREAD,
     SMBW,
     MHGU,
+    COTM,
+    HOD,
+    AOS,
+    DOS,
+    POR,
+    OOE,
+    ADVANCE,
+    DOMINUS,
     MK8D,
     DKCTF,
     KIRBY_LAND,

@@ -37484,11 +37484,6 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 = Экран игры: для каждого занятого слота монеты, блестящие звёздочки, Star Pieces, уровень Марио, очки звёзд, HP, FP, BP и звёздная сила; обе контрольные суммы слота пересчитываются. Проверено на публичных сохранениях
 
 # Castlevania: Aria of Sorrow
-A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
-= Сохранение .sav эмулятора GBA. Для каждого занятого слота: уровень, опыт, золото, HP, MP и четыре характеристики; уровень и золото также записываются в предпросмотр сохранения.
-
-Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves
-= Экран игры: для каждого занятого слота уровень, опыт, золото, HP, MP и четыре характеристики (уровень и золото также в предпросмотре сохранения). Проверено на публичных сохранениях
 
 # Advance Wars
 COs
@@ -44154,3 +44149,108 @@ system from the Switch game: zenny, Hunter Rank, points, the item box, talismans
 
 {0} takes {1} to {2} points on this talisman
 = {0} на этом талисмане принимает от {1} до {2} очков
+
+A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.
+= Файл .sav, .dsv или .duc. У каждой занятой ячейки своя панель и свой столбец в списках.
+
+An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.
+= Файл .sav из эмулятора. У каждой занятой ячейки своя панель и свой столбец в списках.
+
+Abilities and warps
+= Способности и телепорты
+
+Arm Left
+= Левая рука
+
+Arm Right
+= Правая рука
+
+Back
+= Спина
+
+Books, relics and whips
+= Книги, реликвии и кнуты
+
+Bullet Soul
+= Душа пули
+
+Cards, magic items and warps
+= Карты, магические предметы и телепорты
+
+Charlotte
+= Шарлотта
+
+Close the emulator first.
+= Сначала закройте эмулятор.
+
+DSS Action
+= Действие DSS
+
+DSS Attribute
+= Атрибут DSS
+
+Enchant Soul
+= Душа чар
+
+Enchanted Soul
+= Зачарованная душа
+
+Europe
+= Европа
+
+Game screen: Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, with the level, stats, gold, equipment, items, souls, cards and relics of every slot in each region
+= Экран игры: Circle of the Moon, Harmony of Dissonance и Aria of Sorrow с уровнем, характеристиками, золотом, снаряжением, предметами, душами, картами и реликвиями каждой ячейки в каждом регионе
+
+Game screen: Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, with the level, gold, equipment, items, souls, skills, glyphs and relics of every slot in each region
+= Экран игры: Dawn of Sorrow, Portrait of Ruin и Order of Ecclesia с уровнем, золотом, снаряжением, предметами, душами, навыками, глифами и реликвиями каждой ячейки в каждом регионе
+
+Game screen: the level, gold, equipment, items, abilities and unlocks of every save slot
+= Экран игры: уровень, золото, снаряжение, предметы, способности и открытое содержимое каждой ячейки
+
+Glyph Union
+= Союз глифов
+
+Glyphs and relics
+= Глифы и реликвии
+
+Guardian Soul
+= Душа стража
+
+Japan
+= Япония
+
+Jonathan
+= Джонатан
+
+Korea
+= Корея
+
+Max Hearts
+= Макс. сердец
+
+Skills and relics
+= Навыки и реликвии
+
+Sub
+= Вспомогательный
+
+The PC save of the collection. Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, each with its slots for every region you have played.
+= Сохранение сборника на ПК. Circle of the Moon, Harmony of Dissonance и Aria of Sorrow, у каждой свои ячейки для каждого региона, в который вы играли.
+
+The PC save of the collection. Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, each with its slots for every region you have played.
+= Сохранение сборника на ПК. Dawn of Sorrow, Portrait of Ruin и Order of Ecclesia, у каждой свои ячейки для каждого региона, в который вы играли.
+
+The emulator's save folder: melonDS keeps <ROM name>.sav next to the ROM, DeSmuME keeps <ROM name>.dsv in its Battery folder
+= Папка сохранений эмулятора: melonDS хранит <ROM name>.sav рядом с ROM, DeSmuME хранит <ROM name>.dsv в папке Battery
+
+USA
+= США
+
+Whip
+= Кнут
+
+the collection's save file (about 1.6 MB)
+= файл сохранения сборника (около 1,6 МБ)
+
+the collection's save file (about 4.6 MB)
+= файл сохранения сборника (около 4,6 МБ)

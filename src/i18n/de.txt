@@ -37486,11 +37486,6 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 = Spielbildschirm: pro benutztem Spielstand Münzen, Glanzsterne, Sternenteile, Marios Stufe, Sternpunkte, HP, FP, BP und Sternenkraft; beide Prüfsummen des Spielstands werden neu berechnet. An öffentlichen Spielständen geprüft
 
 # Castlevania: Aria of Sorrow
-A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
-= Eine .sav-Datei eines GBA-Emulators. Pro benutztem Spielstand: Stufe, Erfahrung, Gold, HP, MP und die vier Werte; Stufe und Gold werden auch in die Spielstandvorschau geschrieben.
-
-Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves
-= Spielbildschirm: pro benutztem Spielstand Stufe, Erfahrung, Gold, HP, MP und die vier Werte (Stufe und Gold auch in der Spielstandvorschau). An öffentlichen Spielständen geprüft
 
 # Advance Wars
 COs
@@ -44312,3 +44307,108 @@ system from the Switch game: zenny, Hunter Rank, points, the item box, talismans
 
 {0} takes {1} to {2} points on this talisman
 = {0} erlaubt auf diesem Talisman {1} bis {2} Punkte
+
+A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.
+= Eine .sav-, .dsv- oder .duc-Datei. Jeder benutzte Platz hat ein eigenes Feld und eine eigene Spalte in den Listen.
+
+An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.
+= Die .sav-Datei eines Emulators. Jeder benutzte Platz hat ein eigenes Feld und eine eigene Spalte in den Listen.
+
+Abilities and warps
+= Fähigkeiten und Teleporter
+
+Arm Left
+= Linker Arm
+
+Arm Right
+= Rechter Arm
+
+Back
+= Rücken
+
+Books, relics and whips
+= Bücher, Relikte und Peitschen
+
+Bullet Soul
+= Kugelseele
+
+Cards, magic items and warps
+= Karten, magische Gegenstände und Teleporter
+
+Charlotte
+= Charlotte
+
+Close the emulator first.
+= Schließe zuerst den Emulator.
+
+DSS Action
+= DSS-Aktion
+
+DSS Attribute
+= DSS-Attribut
+
+Enchant Soul
+= Verzauberungsseele
+
+Enchanted Soul
+= Verzauberte Seele
+
+Europe
+= Europa
+
+Game screen: Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, with the level, stats, gold, equipment, items, souls, cards and relics of every slot in each region
+= Spielansicht: Circle of the Moon, Harmony of Dissonance und Aria of Sorrow mit Stufe, Werten, Gold, Ausrüstung, Gegenständen, Seelen, Karten und Relikten jedes Platzes in jeder Region
+
+Game screen: Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, with the level, gold, equipment, items, souls, skills, glyphs and relics of every slot in each region
+= Spielansicht: Dawn of Sorrow, Portrait of Ruin und Order of Ecclesia mit Stufe, Gold, Ausrüstung, Gegenständen, Seelen, Fertigkeiten, Glyphen und Relikten jedes Platzes in jeder Region
+
+Game screen: the level, gold, equipment, items, abilities and unlocks of every save slot
+= Spielansicht: Stufe, Gold, Ausrüstung, Gegenstände, Fähigkeiten und Freischaltungen jedes Speicherplatzes
+
+Glyph Union
+= Glyphenvereinigung
+
+Glyphs and relics
+= Glyphen und Relikte
+
+Guardian Soul
+= Wächterseele
+
+Japan
+= Japan
+
+Jonathan
+= Jonathan
+
+Korea
+= Korea
+
+Max Hearts
+= Max. Herzen
+
+Skills and relics
+= Fertigkeiten und Relikte
+
+Sub
+= Nebenhand
+
+The PC save of the collection. Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, each with its slots for every region you have played.
+= Der PC-Spielstand der Sammlung. Circle of the Moon, Harmony of Dissonance und Aria of Sorrow, jeweils mit den Plätzen jeder gespielten Region.
+
+The PC save of the collection. Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, each with its slots for every region you have played.
+= Der PC-Spielstand der Sammlung. Dawn of Sorrow, Portrait of Ruin und Order of Ecclesia, jeweils mit den Plätzen jeder gespielten Region.
+
+The emulator's save folder: melonDS keeps <ROM name>.sav next to the ROM, DeSmuME keeps <ROM name>.dsv in its Battery folder
+= Der Speicherordner des Emulators: melonDS legt <ROM name>.sav neben der ROM ab, DeSmuME <ROM name>.dsv im Ordner Battery
+
+USA
+= USA
+
+Whip
+= Peitsche
+
+the collection's save file (about 1.6 MB)
+= die Speicherdatei der Sammlung (etwa 1,6 MB)
+
+the collection's save file (about 4.6 MB)
+= die Speicherdatei der Sammlung (etwa 4,6 MB)

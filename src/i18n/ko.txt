@@ -37487,11 +37487,6 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 = 게임 화면: 사용 중인 슬롯마다 코인, 샤인 스프라이트, Star Pieces, 마리오의 레벨, 스타 포인트, HP, FP, BP, 스타 파워. 슬롯의 체크섬 두 개가 다시 계산됩니다. 공개 세이브로 확인했습니다
 
 # Castlevania: Aria of Sorrow
-A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
-= GBA 에뮬레이터의 .sav 세이브입니다. 사용 중인 슬롯마다 레벨, 경험치, 골드, HP, MP, 능력치 4종을 다루며, 레벨과 골드는 세이브 미리보기에도 기록됩니다.
-
-Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves
-= 게임 화면: 사용 중인 슬롯마다 레벨, 경험치, 골드, HP, MP, 능력치 4종(레벨과 골드는 미리보기에도 반영). 공개 세이브로 확인했습니다
 
 # Advance Wars
 COs
@@ -44315,3 +44310,108 @@ system from the Switch game: zenny, Hunter Rank, points, the item box, talismans
 
 {0} takes {1} to {2} points on this talisman
 = 이 호석에서 {0}은(는) {1}~{2}포인트까지 가능합니다
+
+A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.
+= .sav, .dsv 또는 .duc 파일. 사용 중인 슬롯마다 패널이 있고 목록에도 열이 있습니다.
+
+An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.
+= 에뮬레이터의 .sav 파일. 사용 중인 슬롯마다 패널이 있고 목록에도 열이 있습니다.
+
+Abilities and warps
+= 능력과 워프
+
+Arm Left
+= 왼팔
+
+Arm Right
+= 오른팔
+
+Back
+= 등
+
+Books, relics and whips
+= 마도서, 유물, 채찍
+
+Bullet Soul
+= 불릿 소울
+
+Cards, magic items and warps
+= 카드, 매직 아이템, 워프
+
+Charlotte
+= 샬럿
+
+Close the emulator first.
+= 먼저 에뮬레이터를 종료하세요.
+
+DSS Action
+= DSS 액션
+
+DSS Attribute
+= DSS 속성
+
+Enchant Soul
+= 인챈트 소울
+
+Enchanted Soul
+= 인챈트 소울
+
+Europe
+= 유럽
+
+Game screen: Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, with the level, stats, gold, equipment, items, souls, cards and relics of every slot in each region
+= 게임 화면: Circle of the Moon, Harmony of Dissonance, Aria of Sorrow. 지역별 모든 슬롯의 레벨, 능력치, 골드, 장비, 아이템, 소울, 카드, 유물
+
+Game screen: Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, with the level, gold, equipment, items, souls, skills, glyphs and relics of every slot in each region
+= 게임 화면: Dawn of Sorrow, Portrait of Ruin, Order of Ecclesia. 지역별 모든 슬롯의 레벨, 골드, 장비, 아이템, 소울, 스킬, 글리프, 유물
+
+Game screen: the level, gold, equipment, items, abilities and unlocks of every save slot
+= 게임 화면: 모든 저장 슬롯의 레벨, 골드, 장비, 아이템, 능력, 해금 요소
+
+Glyph Union
+= 글리프 유니온
+
+Glyphs and relics
+= 글리프와 유물
+
+Guardian Soul
+= 가디언 소울
+
+Japan
+= 일본
+
+Jonathan
+= 조나단
+
+Korea
+= 한국
+
+Max Hearts
+= 최대 하트
+
+Skills and relics
+= 스킬과 유물
+
+Sub
+= 서브
+
+The PC save of the collection. Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, each with its slots for every region you have played.
+= 컬렉션의 PC 저장 파일. Circle of the Moon, Harmony of Dissonance, Aria of Sorrow의 플레이한 지역별 슬롯을 보여 줍니다.
+
+The PC save of the collection. Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, each with its slots for every region you have played.
+= 컬렉션의 PC 저장 파일. Dawn of Sorrow, Portrait of Ruin, Order of Ecclesia의 플레이한 지역별 슬롯을 보여 줍니다.
+
+The emulator's save folder: melonDS keeps <ROM name>.sav next to the ROM, DeSmuME keeps <ROM name>.dsv in its Battery folder
+= 에뮬레이터의 저장 폴더: melonDS는 <ROM name>.sav를 ROM 옆에, DeSmuME는 <ROM name>.dsv를 Battery 폴더에 둡니다
+
+USA
+= 미국
+
+Whip
+= 채찍
+
+the collection's save file (about 1.6 MB)
+= 컬렉션의 저장 파일 (약 1.6 MB)
+
+the collection's save file (about 4.6 MB)
+= 컬렉션의 저장 파일 (약 4.6 MB)

@@ -133,6 +133,9 @@
 - Super Mario Bros. Wonder: new screen for coins, Flower Coins and lives.
 - Super Mario Odyssey: new screen for coins, Power Moons, outfits, caps, souvenirs and stickers.
 - Monster Hunter Generations Ultimate: new screen for hunters, the item box, talismans and Palicoes, with a Max crafting materials button.
+- Castlevania Advance Collection and Castlevania Dominus Collection: new screens for the six GBA and DS games inside, in every region.
+- Castlevania: new screens for Circle of the Moon, Harmony of Dissonance, Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia. Aria of Sorrow gains souls, items, equipment, abilities and warp rooms.
+- DS saves in Action Replay `.duc` files open.
 
 ## 0.9.15
 

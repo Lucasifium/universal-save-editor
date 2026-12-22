@@ -37432,11 +37432,6 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 = ゲーム画面：使用中のスロットごとに、コイン、シャインシンボル、スターのかけら、マリオのレベル、スターポイント、HP、FP、BP、スターパワー。スロットの2つのチェックサムは計算し直されます。公開セーブで確認済み
 
 # Castlevania: Aria of Sorrow
-A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
-= GBAエミュレーターの .sav セーブ。使用中のスロットごとに、レベル、経験値、ゴールド、HP、MP、4つの能力値。レベルとゴールドはセーブのプレビューにも書き込まれます。
-
-Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves
-= ゲーム画面：使用中のスロットごとに、レベル、経験値、ゴールド、HP、MP、4つの能力値(レベルとゴールドはプレビューにも反映)。公開セーブで確認済み
 
 # Advance Wars
 COs
@@ -44300,3 +44295,108 @@ system from the Switch game: zenny, Hunter Rank, points, the item box, talismans
 
 {0} takes {1} to {2} points on this talisman
 = この護石の{0}は{1}から{2}ポイントまでです
+
+A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.
+= .sav、.dsv、.ducファイル。使用中のスロットごとにパネルがあり、一覧にも列があります。
+
+An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.
+= エミュレーターの.savファイル。使用中のスロットごとにパネルがあり、一覧にも列があります。
+
+Abilities and warps
+= アビリティとワープ
+
+Arm Left
+= 左腕
+
+Arm Right
+= 右腕
+
+Back
+= 背中
+
+Books, relics and whips
+= 魔導書、宝具、ムチ
+
+Bullet Soul
+= バレットソウル
+
+Cards, magic items and warps
+= カード、マジックアイテム、ワープ
+
+Charlotte
+= シャーロット
+
+Close the emulator first.
+= 先にエミュレーターを閉じてください。
+
+DSS Action
+= DSSアクション
+
+DSS Attribute
+= DSS属性
+
+Enchant Soul
+= エンチャントソウル
+
+Enchanted Soul
+= エンチャントソウル
+
+Europe
+= ヨーロッパ
+
+Game screen: Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, with the level, stats, gold, equipment, items, souls, cards and relics of every slot in each region
+= ゲーム画面：Circle of the Moon、Harmony of Dissonance、Aria of Sorrow。各地域の全スロットのレベル、能力値、ゴールド、装備、アイテム、ソウル、カード、宝具
+
+Game screen: Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, with the level, gold, equipment, items, souls, skills, glyphs and relics of every slot in each region
+= ゲーム画面：Dawn of Sorrow、Portrait of Ruin、Order of Ecclesia。各地域の全スロットのレベル、ゴールド、装備、アイテム、ソウル、スキル、グリフ、宝具
+
+Game screen: the level, gold, equipment, items, abilities and unlocks of every save slot
+= ゲーム画面：全セーブスロットのレベル、ゴールド、装備、アイテム、アビリティ、解放要素
+
+Glyph Union
+= 合成印術
+
+Glyphs and relics
+= グリフと宝具
+
+Guardian Soul
+= ガーディアンソウル
+
+Japan
+= 日本
+
+Jonathan
+= ジョナサン
+
+Korea
+= 韓国
+
+Max Hearts
+= 最大ハート
+
+Skills and relics
+= スキルと宝具
+
+Sub
+= サブ
+
+The PC save of the collection. Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, each with its slots for every region you have played.
+= コレクションのPC版セーブ。Circle of the Moon、Harmony of Dissonance、Aria of Sorrowの、遊んだ地域ごとのスロットを表示します。
+
+The PC save of the collection. Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, each with its slots for every region you have played.
+= コレクションのPC版セーブ。Dawn of Sorrow、Portrait of Ruin、Order of Ecclesiaの、遊んだ地域ごとのスロットを表示します。
+
+The emulator's save folder: melonDS keeps <ROM name>.sav next to the ROM, DeSmuME keeps <ROM name>.dsv in its Battery folder
+= エミュレーターのセーブフォルダー：melonDSは<ROM name>.savをROMの隣に、DeSmuMEは<ROM name>.dsvをBatteryフォルダーに保存します
+
+USA
+= アメリカ
+
+Whip
+= ムチ
+
+the collection's save file (about 1.6 MB)
+= コレクションのセーブファイル（約1.6 MB）
+
+the collection's save file (about 4.6 MB)
+= コレクションのセーブファイル（約4.6 MB）

@@ -253,7 +253,7 @@ pub mod xenonauts;
 pub mod khcom;
 pub mod fe7;
 pub mod advancewars;
-pub mod aria;
+pub mod castlevania;
 pub mod ttyd;
 pub mod smrpg;
 mod console_b_samples;
@@ -1117,8 +1117,13 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if aria::looks(d) {
-        if let Ok(t) = aria::parse(d) {
+    if castlevania::looks(d) {
+        if let Ok(t) = castlevania::parse(d) {
+            return Some(t);
+        }
+    }
+    if castlevania::looks_collection(d) {
+        if let Ok(t) = castlevania::parse_collection(d) {
             return Some(t);
         }
     }

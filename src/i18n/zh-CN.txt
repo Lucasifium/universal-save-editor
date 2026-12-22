@@ -37478,11 +37478,6 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 = 游戏界面：每个已用存档位的硬币、闪耀精灵、星之碎片、马里奥的等级、星星点数、HP、FP、BP 和星之力；存档位的两个校验和会重新计算。已在公开存档上检查
 
 # Castlevania: Aria of Sorrow
-A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
-= GBA 模拟器的 .sav 存档。每个已用存档位：等级、经验、金币、HP、MP 和四项属性；等级和金币也会写入存档预览。
-
-Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves
-= 游戏界面：每个已用存档位的等级、经验、金币、HP、MP 和四项属性(等级和金币同时写入预览)。已在公开存档上检查
 
 # Advance Wars
 COs
@@ -44148,3 +44143,108 @@ system from the Switch game: zenny, Hunter Rank, points, the item box, talismans
 
 {0} takes {1} to {2} points on this talisman
 = 该护石上的 {0} 点数范围为 {1} 至 {2}
+
+A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.
+= .sav、.dsv 或 .duc 文件。每个使用中的存档位都有自己的面板，在列表中也各占一列。
+
+An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.
+= 模拟器的 .sav 文件。每个使用中的存档位都有自己的面板，在列表中也各占一列。
+
+Abilities and warps
+= 能力与传送点
+
+Arm Left
+= 左臂
+
+Arm Right
+= 右臂
+
+Back
+= 背部
+
+Books, relics and whips
+= 魔法书、圣物与鞭子
+
+Bullet Soul
+= 子弹之魂
+
+Cards, magic items and warps
+= 卡片、魔法道具与传送点
+
+Charlotte
+= 夏洛特
+
+Close the emulator first.
+= 请先关闭模拟器。
+
+DSS Action
+= DSS 行动卡
+
+DSS Attribute
+= DSS 属性卡
+
+Enchant Soul
+= 附魔之魂
+
+Enchanted Soul
+= 附魔之魂
+
+Europe
+= 欧洲
+
+Game screen: Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, with the level, stats, gold, equipment, items, souls, cards and relics of every slot in each region
+= 游戏界面：Circle of the Moon、Harmony of Dissonance 与 Aria of Sorrow，各地区每个存档位的等级、属性、金币、装备、道具、灵魂、卡片和圣物
+
+Game screen: Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, with the level, gold, equipment, items, souls, skills, glyphs and relics of every slot in each region
+= 游戏界面：Dawn of Sorrow、Portrait of Ruin 与 Order of Ecclesia，各地区每个存档位的等级、金币、装备、道具、灵魂、技能、刻印和圣物
+
+Game screen: the level, gold, equipment, items, abilities and unlocks of every save slot
+= 游戏界面：每个存档位的等级、金币、装备、道具、能力与解锁内容
+
+Glyph Union
+= 刻印合成
+
+Glyphs and relics
+= 刻印与圣物
+
+Guardian Soul
+= 守护之魂
+
+Japan
+= 日本
+
+Jonathan
+= 乔纳森
+
+Korea
+= 韩国
+
+Max Hearts
+= 最大红心
+
+Skills and relics
+= 技能与圣物
+
+Sub
+= 副手
+
+The PC save of the collection. Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, each with its slots for every region you have played.
+= 合集的 PC 存档。Circle of the Moon、Harmony of Dissonance 和 Aria of Sorrow，各自显示你玩过的每个地区的存档位。
+
+The PC save of the collection. Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, each with its slots for every region you have played.
+= 合集的 PC 存档。Dawn of Sorrow、Portrait of Ruin 和 Order of Ecclesia，各自显示你玩过的每个地区的存档位。
+
+The emulator's save folder: melonDS keeps <ROM name>.sav next to the ROM, DeSmuME keeps <ROM name>.dsv in its Battery folder
+= 模拟器的存档文件夹：melonDS 把 <ROM name>.sav 放在 ROM 旁边，DeSmuME 把 <ROM name>.dsv 放在 Battery 文件夹
+
+USA
+= 美国
+
+Whip
+= 鞭子
+
+the collection's save file (about 1.6 MB)
+= 合集的存档文件（约 1.6 MB）
+
+the collection's save file (about 4.6 MB)
+= 合集的存档文件（约 4.6 MB）

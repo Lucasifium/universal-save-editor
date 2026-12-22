@@ -37484,11 +37484,6 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 = Oyun ekranı: kullanılan her slot için paralar, Parlak Yıldızlar, Yıldız Parçaları, Mario'nun seviyesi, Yıldız Puanları, HP, FP, BP ve yıldız gücü; slotun iki sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarda denendi
 
 # Castlevania: Aria of Sorrow
-A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
-= Bir GBA emülatörünün .sav kaydı. Kullanılan her slot için: seviye, deneyim, altın, HP, MP ve dört nitelik; seviye ve altın kaydın önizlemesine de yazılır.
-
-Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves
-= Oyun ekranı: kullanılan her slot için seviye, deneyim, altın, HP, MP ve dört nitelik (seviye ve altın önizlemede de). Herkese açık kayıtlarda denendi
 
 # Advance Wars
 COs
@@ -44154,3 +44149,108 @@ system from the Switch game: zenny, Hunter Rank, points, the item box, talismans
 
 {0} takes {1} to {2} points on this talisman
 = {0} bu tılsımda {1} ile {2} arası puan alır
+
+A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.
+= Bir .sav, .dsv veya .duc dosyası. Kullanılan her yuvanın kendi paneli ve listelerde kendi sütunu vardır.
+
+An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.
+= Bir emülatörün .sav dosyası. Kullanılan her yuvanın kendi paneli ve listelerde kendi sütunu vardır.
+
+Abilities and warps
+= Yetenekler ve ışınlanma
+
+Arm Left
+= Sol kol
+
+Arm Right
+= Sağ kol
+
+Back
+= Sırt
+
+Books, relics and whips
+= Kitaplar, kutsal emanetler ve kırbaçlar
+
+Bullet Soul
+= Mermi ruhu
+
+Cards, magic items and warps
+= Kartlar, büyülü eşyalar ve ışınlanma
+
+Charlotte
+= Charlotte
+
+Close the emulator first.
+= Önce emülatörü kapat.
+
+DSS Action
+= DSS eylemi
+
+DSS Attribute
+= DSS niteliği
+
+Enchant Soul
+= Büyü ruhu
+
+Enchanted Soul
+= Büyülü ruh
+
+Europe
+= Avrupa
+
+Game screen: Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, with the level, stats, gold, equipment, items, souls, cards and relics of every slot in each region
+= Oyun ekranı: Circle of the Moon, Harmony of Dissonance ve Aria of Sorrow; her bölgedeki her yuvanın seviyesi, nitelikleri, altını, donanımı, eşyaları, ruhları, kartları ve kutsal emanetleri
+
+Game screen: Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, with the level, gold, equipment, items, souls, skills, glyphs and relics of every slot in each region
+= Oyun ekranı: Dawn of Sorrow, Portrait of Ruin ve Order of Ecclesia; her bölgedeki her yuvanın seviyesi, altını, donanımı, eşyaları, ruhları, becerileri, glifleri ve kutsal emanetleri
+
+Game screen: the level, gold, equipment, items, abilities and unlocks of every save slot
+= Oyun ekranı: her kayıt yuvasının seviyesi, altını, donanımı, eşyaları, yetenekleri ve açılan içeriği
+
+Glyph Union
+= Glif birliği
+
+Glyphs and relics
+= Glifler ve kutsal emanetler
+
+Guardian Soul
+= Koruyucu ruh
+
+Japan
+= Japonya
+
+Jonathan
+= Jonathan
+
+Korea
+= Kore
+
+Max Hearts
+= En fazla kalp
+
+Skills and relics
+= Beceriler ve kutsal emanetler
+
+Sub
+= İkincil
+
+The PC save of the collection. Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, each with its slots for every region you have played.
+= Koleksiyonun PC kaydı. Circle of the Moon, Harmony of Dissonance ve Aria of Sorrow, her biri oynadığın her bölgenin yuvalarıyla.
+
+The PC save of the collection. Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, each with its slots for every region you have played.
+= Koleksiyonun PC kaydı. Dawn of Sorrow, Portrait of Ruin ve Order of Ecclesia, her biri oynadığın her bölgenin yuvalarıyla.
+
+The emulator's save folder: melonDS keeps <ROM name>.sav next to the ROM, DeSmuME keeps <ROM name>.dsv in its Battery folder
+= Emülatörün kayıt klasörü: melonDS <ROM name>.sav dosyasını ROM'un yanında, DeSmuME <ROM name>.dsv dosyasını Battery klasöründe tutar
+
+USA
+= ABD
+
+Whip
+= Kırbaç
+
+the collection's save file (about 1.6 MB)
+= koleksiyonun kayıt dosyası (yaklaşık 1,6 MB)
+
+the collection's save file (about 4.6 MB)
+= koleksiyonun kayıt dosyası (yaklaşık 4,6 MB)
