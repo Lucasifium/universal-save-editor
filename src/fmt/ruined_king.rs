@@ -245,7 +245,7 @@ mod tests {
         assert_eq!(doc.view.pointer("/Materials/Parts, tier 1 (common) 2").unwrap().as_u64().unwrap() + doc.view.pointer("/Materials/Parts, tier 1 (common)").unwrap().as_u64().unwrap(), 43);
         doc.set("/Party/Gold", 77_777.into()).unwrap();
         doc.set("/Party/Shadow coins", 900.into()).unwrap();
-        doc.set("/Consumables/Flask Mana T2 01 (uncommon)", 50.into()).unwrap();
+        doc.set("/Consumables/Flask Mana, tier 2 (uncommon)", 50.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.last().copied().unwrap(), sum(&out[..SIZE - 1]));
         assert_eq!(parse(&out).unwrap().view, doc.view);

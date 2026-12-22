@@ -1568,7 +1568,7 @@ mod tests {
         // A value kept in another part of the save than the satchel.
         doc.set("/Arthur/Health core", json!(37.5)).unwrap();
         let adds: Vec<String> = view.pointer("/Add to satchel").and_then(Value::as_object).map(|o| o.keys().cloned().collect()).unwrap_or_default();
-        let pick: Vec<&String> = adds.iter().filter(|k| ["Herb Yarrow", "Arrow Fire", "Medicine", "Coffee", "Gold Bar"].contains(&k.as_str())).collect();
+        let pick: Vec<&String> = adds.iter().filter(|k| ["Yarrow", "Arrow Fire", "Medicine", "Coffee", "Gold Bar"].contains(&k.as_str())).collect();
         for k in &pick {
             let amount = match k.as_str() {
                 "Gold Bar" => "Add 30",

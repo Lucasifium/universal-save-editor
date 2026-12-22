@@ -679,6 +679,9 @@ fn numbered_row(t: &Table, r: usize, name: String) -> String {
 /// Table columns that only ever say yes or no; one holding nothing but 0 and 1 gets switches.
 const YES_NO: &[&str] = &["Unlocked", "Locked", "Owned", "Found", "Finished", "Completed", "Dominated", "Active", "Hired", "Bought", "Discovered", "Learned", "Equipped", "Collected"];
 
+/// Those of them that also head columns of counts.
+const MAY_COUNT: &[&str] = &["Owned", "Found", "Completed", "Collected"];
+
 /// Whether a table row is shown under `only`, given its names (its id and the name it is shown
 /// with): names starting with `!` are left out (empty slots, say), and any other names, when
 /// there are some, are the only rows shown.
@@ -1009,7 +1012,13 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                             let yes_no: Vec<bool> = t
                                 .cols
                                 .iter()
-                                .map(|(h, k)| YES_NO.contains(h) && rows.iter().filter_map(|(_, key, _)| cx.get(&resolve(cx.root, &cell_path(t_path, key, k)))).all(|v| matches!(v.as_i64(), Some(0 | 1))))
+                                .map(|(h, k)| {
+                                    let cells = || rows.iter().map(|(_, key, _)| resolve(cx.root, &cell_path(t_path, key, k)));
+                                    let flags = || cells().filter_map(|p| cx.get(&p)).all(|v| matches!(v.as_i64(), Some(0 | 1)));
+                                    // "Found" may also head a count that is still 0, so the save has to allow no more than 1.
+                                    let one_at_most = || cells().all(|p| !cx.can_edit(&p) || cx.tree.and_then(|t| t.range(&p)).is_some_and(|(_, most)| most.as_i64() == Some(1)));
+                                    YES_NO.contains(h) && flags() && (!MAY_COUNT.contains(h) || one_at_most())
+                                })
                                 .collect();
                             // A column of drop-downs is as wide as its widest choice, so the column lines up.
                             let widths: Vec<f32> = t
