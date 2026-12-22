@@ -3682,6 +3682,20 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {1} de {2} pontos usados
 
+# src/game_ui/sims.rs
+
+Teaches this household's teens and grown-ups every listed skill they don't have, at its highest level. The packs a skill belongs to must be installed.
+= Ensina aos adolescentes e adultos desta família todas as habilidades da lista que eles não têm, no nível máximo. Os pacotes de cada habilidade precisam estar instalados.
+
+Every listed skill is already learned.
+= Todas as habilidades da lista já foram aprendidas.
+
+Teach a skill:
+= Ensinar uma habilidade:
+
+Teach only skills from packs you have.
+= Ensine só habilidades de pacotes que você tem.
+
 # src/game_ui/farming.rs
 
 Farming Simulator
@@ -50697,6 +50711,78 @@ Game screen: each player character's experience, vitality, attributes, abilities
 Close the emulator first.
 = Feche o emulador primeiro.
 
+1.xml from AppData\\Roaming\\10tons\\Crimsonland\\profiles. Kills, shots, high scores and how often you played each mode. Quests and weapons are in the Tree. Close the game first.
+= 1.xml de AppData\\Roaming\\10tons\\Crimsonland\\profiles. Abates, tiros, recordes e quantas vezes você jogou cada modo. Missões e armas estão na Árvore. Feche o jogo primeiro.
+
+Quest high score
+= Recorde nas missões
+
+Nests destroyed
+= Ninhos destruídos
+
+Shots hit
+= Tiros certeiros
+
+Hits taken
+= Golpes recebidos
+
+Blitz high score
+= Recorde no Blitz
+
+Quests played
+= Missões jogadas
+
+Blitz games played
+= Partidas de Blitz jogadas
+
+Data.cin from AppData\\Local\\Forager\\saveData<n>. Coins, the bank, health, energy, skill points and the items you carry. Close the game first.
+= Data.cin de AppData\\Local\\Forager\\saveData<n>. Moedas, o banco, vida, energia, pontos de habilidade e os itens que você carrega. Feche o jogo primeiro.
+
+Feats done
+= Façanhas concluídas
+
+A .savegame from Saved Games\\Pillars of Eternity II (a zip; its crosssceneobjects.lvl is edited and the rest is kept). Money, and the experience and attributes of everyone in your party. Levels go up in the game once the experience is there. Close the game first.
+= Um .savegame de Saved Games\\Pillars of Eternity II (um zip; o crosssceneobjects.lvl dele é editado e o resto é mantido). Dinheiro, e a experiência e os atributos de todos do seu grupo. Os níveis sobem no jogo quando a experiência é suficiente. Feche o jogo primeiro.
+
+A .bbsave file from AppData\\Local\\THQ\\Saints Row 2. Your cash, in dollars. Keep the file name as it is, the game reads it for the list of saves. Close the game first.
+= Um arquivo .bbsave de AppData\\Local\\THQ\\Saints Row 2. Seu dinheiro, em dólares. Mantenha o nome do arquivo, o jogo o lê para a lista de saves. Feche o jogo primeiro.
+
+Boss
+= Chefe
+
+Completed (%)
+= Concluído (%)
+
+savedgames from Steam\\userdata\\<account>\\282070\\remote. Heal, feed and rest your survivors by setting a value to 0, and set how much of each item the shelter holds. Close the game first.
+= savedgames de Steam\\userdata\\<account>\\282070\\remote. Cure, alimente e descanse seus sobreviventes colocando um valor em 0, e escolha quanto há de cada item no abrigo. Feche o jogo primeiro.
+
+Tiredness
+= Cansaço
+
+The .dyn.sav file next to a save, from the Tropico 5 folder in AppData\\Roaming. It holds your dynasty and its Swiss bank account. Close the game first.
+= O arquivo .dyn.sav ao lado de um save, na pasta Tropico 5 em AppData\\Roaming. Ele guarda sua dinastia e a conta dela no banco suíço. Feche o jogo primeiro.
+
+Dynasty
+= Dinastia
+
+Swiss bank account
+= Conta no banco suíço
+
+Game screen: kills, shots, high scores and how often you played each mode. Quests and weapons open in the Tree
+= Tela do jogo: abates, tiros, recordes e quantas vezes você jogou cada modo. Missões e armas abrem na Árvore
+
+Game screen: coins, the bank, health, energy, skill points and how many of each item you carry
+= Tela do jogo: moedas, o banco, vida, energia, pontos de habilidade e quantos de cada item você carrega
+
+Game screen: money, and the experience and attributes of everyone in your party
+= Tela do jogo: dinheiro, e a experiência e os atributos de todos do seu grupo
+
+Game screen: each survivor's hunger, illness, wounds and tiredness, and how much of each item the shelter holds
+= Tela do jogo: a fome, a doença, os ferimentos e o cansaço de cada sobrevivente, e quanto há de cada item no abrigo
+
+Game screen: the dynasty's Swiss bank account, with the treasury, population and year shown
+= Tela do jogo: a conta da dinastia no banco suíço, com o tesouro, a população e o ano exibidos
+
 Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
 = Feche antes o jogo ou emulador. As luas que você marcar ainda precisam ser colocadas na Odyssey. As que avançam a história de um reino ficam por conta do jogo. Os nomes aparecem em inglês.
 
@@ -51635,6 +51721,9 @@ Bosses and T.T.
 
 Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
 = Tela do jogo: corridas, moedas de prata, chefes, troféus e chaves dos três slots, além de Drumstick, T.T. e Adventure Two
+
+Skills learned
+= Habilidades aprendidas
 
 Worlds
 = Mundos

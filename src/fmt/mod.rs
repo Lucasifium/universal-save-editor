@@ -66,7 +66,12 @@ pub mod xenoverse1;
 pub mod ys8;
 pub mod ys8_items;
 pub mod tld;
+pub mod forager;
 pub mod nfsmw;
+pub mod sr2;
+pub mod tentons;
+pub mod tropico5;
+pub mod twom;
 pub mod nfsu2;
 pub mod es2;
 pub mod re5;
@@ -550,6 +555,7 @@ pub mod numenera;
 pub mod vampyr;
 pub mod obsidian;
 pub mod pillars;
+pub mod pillars2;
 pub mod roadhog;
 pub mod saltsanc;
 pub mod wasteland2;
@@ -863,6 +869,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     if let Some(t) = civ7::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = pillars2::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = sr2::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = tropico5::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = twom::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = forager::parse(d) {
         return Some(t);
     }
     if let Some(t) = nfsmw::parse(d) {

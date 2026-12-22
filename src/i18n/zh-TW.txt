@@ -3682,6 +3682,20 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}：已用 {1}/{2} 點
 
+# src/game_ui/sims.rs
+
+Teaches this household's teens and grown-ups every listed skill they don't have, at its highest level. The packs a skill belongs to must be installed.
+= 讓這個家庭中青少年及以上的模擬市民以最高等級學會清單中尚未擁有的所有技能。技能所屬的資料片必須已安裝。
+
+Every listed skill is already learned.
+= 清單中的技能已全部學會。
+
+Teach a skill:
+= 教授技能：
+
+Teach only skills from packs you have.
+= 只教授你擁有的資料片中的技能。
+
 # src/game_ui/farming.rs
 
 Farming Simulator
@@ -50690,6 +50704,78 @@ Game screen: each player character's experience, vitality, attributes, abilities
 Close the emulator first.
 = 請先關閉模擬器。
 
+1.xml from AppData\\Roaming\\10tons\\Crimsonland\\profiles. Kills, shots, high scores and how often you played each mode. Quests and weapons are in the Tree. Close the game first.
+= AppData\\Roaming\\10tons\\Crimsonland\\profiles 中的 1.xml。擊殺數、射擊次數、最高分以及每種模式的遊玩次數。任務和武器在樹狀檢視中。請先關閉遊戲。
+
+Quest high score
+= 任務最高分
+
+Nests destroyed
+= 摧毀的巢穴
+
+Shots hit
+= 命中次數
+
+Hits taken
+= 被擊中次數
+
+Blitz high score
+= 閃電模式最高分
+
+Quests played
+= 已玩任務數
+
+Blitz games played
+= 閃電模式遊玩次數
+
+Data.cin from AppData\\Local\\Forager\\saveData<n>. Coins, the bank, health, energy, skill points and the items you carry. Close the game first.
+= AppData\\Local\\Forager\\saveData<n> 中的 Data.cin。金幣、銀行、生命值、能量、技能點和攜帶的物品。請先關閉遊戲。
+
+Feats done
+= 已完成的壯舉
+
+A .savegame from Saved Games\\Pillars of Eternity II (a zip; its crosssceneobjects.lvl is edited and the rest is kept). Money, and the experience and attributes of everyone in your party. Levels go up in the game once the experience is there. Close the game first.
+= 來自 Saved Games\\Pillars of Eternity II 的 .savegame（一個 zip；編輯其中的 crosssceneobjects.lvl，其餘部分保持不變）。金錢，以及全隊每個人的經驗和屬性。經驗足夠後，等級在遊戲中提升。請先關閉遊戲。
+
+A .bbsave file from AppData\\Local\\THQ\\Saints Row 2. Your cash, in dollars. Keep the file name as it is, the game reads it for the list of saves. Close the game first.
+= AppData\\Local\\THQ\\Saints Row 2 中的 .bbsave 檔案。你的現金，以美元為單位。請保留原檔名，遊戲會用它顯示存檔清單。請先關閉遊戲。
+
+Boss
+= 老大
+
+Completed (%)
+= 完成度 (%)
+
+savedgames from Steam\\userdata\\<account>\\282070\\remote. Heal, feed and rest your survivors by setting a value to 0, and set how much of each item the shelter holds. Close the game first.
+= Steam\\userdata\\<account>\\282070\\remote 中的 savedgames。把數值設為 0 即可治好、餵飽倖存者或消除疲勞，還可以設定避難所中每種物品的數量。請先關閉遊戲。
+
+Tiredness
+= 疲勞
+
+The .dyn.sav file next to a save, from the Tropico 5 folder in AppData\\Roaming. It holds your dynasty and its Swiss bank account. Close the game first.
+= AppData\\Roaming 的 Tropico 5 資料夾中，存檔旁邊的 .dyn.sav 檔案。其中保存著你的王朝及其瑞士銀行帳戶。請先關閉遊戲。
+
+Dynasty
+= 王朝
+
+Swiss bank account
+= 瑞士銀行帳戶
+
+Game screen: kills, shots, high scores and how often you played each mode. Quests and weapons open in the Tree
+= 遊戲畫面：擊殺數、射擊次數、最高分以及每種模式的遊玩次數。任務和武器在樹狀檢視中開啟
+
+Game screen: coins, the bank, health, energy, skill points and how many of each item you carry
+= 遊戲畫面：金幣、銀行、生命值、能量、技能點，以及每種攜帶物品的數量
+
+Game screen: money, and the experience and attributes of everyone in your party
+= 遊戲畫面：金錢，以及全隊每個人的經驗和屬性
+
+Game screen: each survivor's hunger, illness, wounds and tiredness, and how much of each item the shelter holds
+= 遊戲畫面：每名倖存者的飢餓、疾病、傷勢和疲勞，以及避難所中每種物品的數量
+
+Game screen: the dynasty's Swiss bank account, with the treasury, population and year shown
+= 遊戲畫面：王朝的瑞士銀行帳戶，並顯示國庫、人口和年份
+
 Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
 = 請先關閉遊戲或模擬器。勾選的力量之月仍需放入奧德賽號。推進王國劇情的月亮只能在遊戲中取得。名稱以英文顯示。
 
@@ -51628,6 +51714,9 @@ Bosses and T.T.
 
 Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
 = 遊戲畫面：三個存檔位的賽事、銀幣、頭目、獎盃和鑰匙，以及 Drumstick、T.T. 和 Adventure Two
+
+Skills learned
+= 已學技能
 
 Worlds
 = 世界

@@ -3682,6 +3682,20 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2}포인트 중 {1} 사용
 
+# src/game_ui/sims.rs
+
+Teaches this household's teens and grown-ups every listed skill they don't have, at its highest level. The packs a skill belongs to must be installed.
+= 이 가구의 십대 이상 심에게 아직 없는 목록의 모든 스킬을 최고 레벨로 가르칩니다. 스킬이 속한 팩이 설치되어 있어야 합니다.
+
+Every listed skill is already learned.
+= 목록의 모든 스킬을 이미 배웠습니다.
+
+Teach a skill:
+= 스킬 가르치기:
+
+Teach only skills from packs you have.
+= 가지고 있는 팩의 스킬만 가르치세요.
+
 # src/game_ui/farming.rs
 
 Farming Simulator
@@ -50856,6 +50870,78 @@ Game screen: each player character's experience, vitality, attributes, abilities
 Close the emulator first.
 = 먼저 에뮬레이터를 종료하십시오.
 
+1.xml from AppData\\Roaming\\10tons\\Crimsonland\\profiles. Kills, shots, high scores and how often you played each mode. Quests and weapons are in the Tree. Close the game first.
+= AppData\\Roaming\\10tons\\Crimsonland\\profiles의 1.xml. 처치 수, 발사 수, 하이 스코어, 모드별 플레이 횟수. 퀘스트와 무기는 트리에 있습니다. 먼저 게임을 종료하세요.
+
+Quest high score
+= 퀘스트 하이 스코어
+
+Nests destroyed
+= 파괴한 둥지
+
+Shots hit
+= 명중한 발사 수
+
+Hits taken
+= 맞은 횟수
+
+Blitz high score
+= 블리츠 하이 스코어
+
+Quests played
+= 플레이한 퀘스트
+
+Blitz games played
+= 블리츠 플레이 횟수
+
+Data.cin from AppData\\Local\\Forager\\saveData<n>. Coins, the bank, health, energy, skill points and the items you carry. Close the game first.
+= AppData\\Local\\Forager\\saveData<n>의 Data.cin. 코인, 은행, 체력, 에너지, 스킬 포인트, 소지한 아이템. 먼저 게임을 종료하세요.
+
+Feats done
+= 달성한 위업
+
+A .savegame from Saved Games\\Pillars of Eternity II (a zip; its crosssceneobjects.lvl is edited and the rest is kept). Money, and the experience and attributes of everyone in your party. Levels go up in the game once the experience is there. Close the game first.
+= Saved Games\\Pillars of Eternity II의 .savegame(zip 파일이며, 그 안의 crosssceneobjects.lvl을 편집하고 나머지는 그대로 둡니다). 돈, 그리고 파티 전원의 경험치와 능력치. 경험치가 충족되면 레벨은 게임 안에서 올라갑니다. 먼저 게임을 종료하세요.
+
+A .bbsave file from AppData\\Local\\THQ\\Saints Row 2. Your cash, in dollars. Keep the file name as it is, the game reads it for the list of saves. Close the game first.
+= AppData\\Local\\THQ\\Saints Row 2의 .bbsave 파일. 현금(달러). 게임이 세이브 목록에 파일 이름을 사용하므로 이름을 바꾸지 마세요. 먼저 게임을 종료하세요.
+
+Boss
+= 보스
+
+Completed (%)
+= 완료 (%)
+
+savedgames from Steam\\userdata\\<account>\\282070\\remote. Heal, feed and rest your survivors by setting a value to 0, and set how much of each item the shelter holds. Close the game first.
+= Steam\\userdata\\<account>\\282070\\remote의 savedgames. 값을 0으로 바꾸면 생존자의 상처와 질병이 낫고 허기와 피로가 사라집니다. 은신처에 있는 아이템 수량도 정할 수 있습니다. 먼저 게임을 종료하세요.
+
+Tiredness
+= 피로
+
+The .dyn.sav file next to a save, from the Tropico 5 folder in AppData\\Roaming. It holds your dynasty and its Swiss bank account. Close the game first.
+= AppData\\Roaming의 Tropico 5 폴더에서 세이브 옆에 있는 .dyn.sav 파일. 왕조와 스위스 은행 계좌가 들어 있습니다. 먼저 게임을 종료하세요.
+
+Dynasty
+= 왕조
+
+Swiss bank account
+= 스위스 은행 계좌
+
+Game screen: kills, shots, high scores and how often you played each mode. Quests and weapons open in the Tree
+= 게임 화면: 처치 수, 발사 수, 하이 스코어, 모드별 플레이 횟수. 퀘스트와 무기는 트리에서 열립니다
+
+Game screen: coins, the bank, health, energy, skill points and how many of each item you carry
+= 게임 화면: 코인, 은행, 체력, 에너지, 스킬 포인트, 소지한 아이템별 수량
+
+Game screen: money, and the experience and attributes of everyone in your party
+= 게임 화면: 돈, 그리고 파티 전원의 경험치와 능력치
+
+Game screen: each survivor's hunger, illness, wounds and tiredness, and how much of each item the shelter holds
+= 게임 화면: 생존자별 허기, 질병, 상처, 피로와 은신처에 있는 아이템별 수량
+
+Game screen: the dynasty's Swiss bank account, with the treasury, population and year shown
+= 게임 화면: 왕조의 스위스 은행 계좌. 국고, 인구, 연도도 표시됩니다
+
 Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
 = 먼저 게임이나 에뮬레이터를 종료하세요. 체크한 문은 오디세이호에 넣어야 합니다. 왕국의 스토리를 진행시키는 문은 게임에서 직접 모아야 합니다. 이름은 영어로 표시됩니다.
 
@@ -51794,6 +51880,9 @@ Bosses and T.T.
 
 Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
 = 게임 화면: 세 슬롯의 레이스, 은화, 보스, 트로피, 열쇠와 드럼스틱, T.T., 어드벤처 투
+
+Skills learned
+= 습득한 스킬
 
 Worlds
 = 월드
