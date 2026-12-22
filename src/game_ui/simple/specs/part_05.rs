@@ -165,7 +165,7 @@ pub(super) const BORDERLANDS1: Spec = Spec {
     accent: (230, 180, 40),
     kind: Some(crate::fmt::borderlands1::KIND),
     markers: &[],
-    subtitle: "Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Items and weapons are left as they are.",
+    subtitle: "Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Every weapon, shield, grenade mod and class mod is listed with its item level.",
     tiles: &[("Level", "/Character/Level"), ("Money", "/Character/Money"), ("Skill points", "/Character/Skill points")],
     sections: &[Section {
         title: "Character",
@@ -174,6 +174,7 @@ pub(super) const BORDERLANDS1: Spec = Spec {
     lists: &[],
     tables: &[
         Table { title: "Skills", path: "/Skills", name: &[], only: &[], cols: &[("Level", "/Level")], names: &[] },
+        Table { title: "Gear", path: "/Gear", name: &[], only: &[], cols: &[("Item level", "/Item level"), ("Type", "/Type"), ("Maker", "/Maker")], names: &[] },
         Table { title: "Ammunition", path: "/Ammunition", name: &[], only: &[], cols: &[("Quantity", "/Quantity"), ("Upgrade level", "/Upgrade level")], names: &[] },
     ],
 };

@@ -67,6 +67,7 @@ pub fn about(game: Game) -> &'static str {
              butterflies, stones and the rest of the base game's cookbook materials) to 999, the most a slot \
              holds. Smithing stones and gloveworts have their own button; key items are left alone."
         }
+        Game::Inquisition => crate::i18n::tr("Raises every crafting material in the inventory to 99, the most one stack holds. Research items and valuables are left alone."),
         Game::Andromeda => {
             "Raises the minerals, biological materials and faction materials in Ryder's inventory to 999, \
              the resource limit in the game's settings. Research data, salvage and augmentations are left alone."
@@ -105,6 +106,7 @@ pub fn about(game: Game) -> &'static str {
              rest the Item Transmuter uses) to 99, the most one slot holds. Key items, folios and Treasure Trove \
              trophies are separate lists and are left alone."
         }
+        Game::Witcher3 => crate::i18n::tr("Raises the crafting materials and alchemy ingredients Geralt carries to 100, the most one stack holds. Quest items are left alone."),
         _ => "",
     }
 }
@@ -124,6 +126,7 @@ pub fn stacks(game: Game, cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
         Game::Satisfactory => Ok(super::satisfactory::material_stacks(cx)),
         Game::EldenRing => Ok(elden_ring(cx)),
         Game::Andromeda => Ok(andromeda(cx)),
+        Game::Inquisition => Ok(inquisition(cx)),
         Game::DeathStranding2 => Ok(death_stranding2(cx)),
         Game::Metro => Ok(metro(cx)),
         Game::Ffxv => Ok(ffxv(cx)),
@@ -131,6 +134,7 @@ pub fn stacks(game: Game, cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
         Game::Onimusha => Ok(onimusha(cx)),
         Game::Ff7Remake if cx.get("/Inventory/Materials").is_some() => Ok(counts_under(cx, "/Inventory/Materials", FF7_REBIRTH_CAP, |_| true)),
         Game::Ff7Remake => Err(crate::i18n::tr("Only Final Fantasy VII Rebirth has crafting materials.")),
+        Game::Witcher3 => Ok(witcher3(cx)),
         Game::YakuzaDe if super::yakuza7::is(cx.root) => Ok(super::yakuza7::material_stacks(cx)),
         _ => Err(crate::i18n::tr("This game has no crafting materials list.")),
     }
@@ -344,6 +348,20 @@ fn counts_under(cx: &GameCtx, base: &str, cap: i64, keep: impl Fn(&str) -> bool)
         .collect()
 }
 
+// ------------------------------------------------------------------ The Witcher 3
+
+/// The stack size of every ingredient that stacks, in the game's item definitions.
+const WITCHER3_CAP: i64 = 100;
+
+/// The carried crafting materials and alchemy ingredients. Ones the game marks as quest items
+/// are in a group of their own, and one-off ones can't be edited.
+fn witcher3(cx: &GameCtx) -> Vec<Stack> {
+    use crate::fmt::witcher3::{ALCHEMY, MATERIALS};
+    let groups = [MATERIALS, ALCHEMY].map(|g| format!("/Inventory/{}", pointer_escape(g)));
+    let stacks = groups.iter().flat_map(|g| counts_under(cx, g, WITCHER3_CAP, |_| true));
+    stacks.filter(|s| cx.can_edit(&s.paths[0])).collect()
+}
+
 // ------------------------------------------------------------------ Elden Ring
 
 /// The crafting materials (cookbook ingredients). Elden Ring lets a slot hold 999
@@ -397,6 +415,14 @@ fn andromeda(cx: &GameCtx) -> Vec<Stack> {
         .iter()
         .flat_map(|g| counts_under(cx, &format!("/Resources/{}", pointer_escape(g)), 999, |_| true))
         .collect()
+}
+
+// ------------------------------------------------------------------ Dragon Age: Inquisition
+
+/// Every stack in the save says how much it holds: 99 for all of these.
+fn inquisition(cx: &GameCtx) -> Vec<Stack> {
+    use crate::fmt::dai::{INVENTORY, MATERIALS, STACK};
+    MATERIALS.iter().flat_map(|g| counts_under(cx, &format!("/{INVENTORY}/{}", pointer_escape(g)), STACK, |_| true)).collect()
 }
 
 // ------------------------------------------------------------------ Death Stranding 2

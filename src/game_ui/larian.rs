@@ -5,7 +5,7 @@
 use crate::i18n::{tr, trf};
 use crate::widgets::{ListBox, ScrollLock};
 use super::{columns, fact, fit_rows as item_rows, fmt_num, hero, panel, tabs, GameCtx};
-use crate::fmt::larian::ATTRIBUTES;
+use crate::fmt::larian::{ATTRIBUTES, DOS1_ATTRIBUTES};
 use crate::tree::esc;
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
@@ -58,21 +58,27 @@ pub fn dos2(ui: &mut Ui, cx: &mut GameCtx) {
     columns(ui, 360.0, 2, |ui, col| {
         if col == 0 {
             panel(ui, "Attributes", |ui| {
-                if !ATTRIBUTES.iter().any(|a| cx.num(&format!("{base}/Attributes/{a}")).is_some()) {
+                let first = cx.get(&format!("{base}/Attributes/Dexterity")).is_some();
+                let names = if first { DOS1_ATTRIBUTES } else { ATTRIBUTES };
+                if !names.iter().any(|a| cx.num(&format!("{base}/Attributes/{a}")).is_some()) {
                     // Without this the panel showed only the note about base points, over nothing.
                     ui.weak(tr("This save doesn't list this character's attributes."));
                     return;
                 }
-                let rows: Vec<(&str, String)> = ATTRIBUTES.iter().map(|a| (*a, format!("{base}/Attributes/{a}"))).collect();
+                let rows: Vec<(&str, String)> = names.iter().map(|a| (*a, format!("{base}/Attributes/{a}"))).collect();
                 cx.open_attributes(ui, &rows);
-                ui.weak(tr("Base points (10 is the starting value), before items and talents."));
+                if first {
+                    ui.weak(tr("Base values before items and skills."));
+                } else {
+                    ui.weak(tr("Base points (10 is the starting value), before items and talents."));
+                }
             });
         } else {
             panel(ui, "Character", |ui| {
                 super::row_grid(ui, ("dos2_char", t), [14.0, 6.0], 120.0).show(ui, |ui| {
                     cx.grid_row(ui, "Experience", &at("Experience"), 120.0);
                     cx.grid_row(ui, "Vitality", &at("Vitality"), 100.0);
-                    for k in ["Attribute points", "Combat ability points", "Civil ability points", "Talent points"] {
+                    for k in ["Attribute points", "Ability points", "Combat ability points", "Civil ability points", "Talent points"] {
                         cx.grid_row(ui, k, &format!("{base}/Points/{k}"), 80.0);
                     }
                 });

@@ -27,6 +27,8 @@ pub const DOS1: &str = "Divinity: Original Sin Enhanced Edition save";
 pub const BG3: &str = "Baldur's Gate 3 save";
 
 pub const ATTRIBUTES: [&str; 6] = ["Strength", "Finesse", "Intelligence", "Constitution", "Memory", "Wits"];
+/// The first game's attributes, in the order its saves list them.
+pub const DOS1_ATTRIBUTES: [&str; 6] = ["Strength", "Dexterity", "Intelligence", "Constitution", "Speed", "Perception"];
 /// Original Sin 2's abilities a player can raise, as (index in `PlayerUpgrade/Abilities`, name):
 /// combat abilities go to 10 points, civil ones to 5 (the game's own enumeration order; names
 /// as the game shows them).
@@ -87,8 +89,10 @@ pub const TALENTS: [(usize, &str); 32] = [
     (108, "Ambidextrous"),
     (109, "Unstable"),
 ];
-const POINTS: [(&str, &str); 4] = [
+const POINTS: [(&str, &str); 5] = [
     ("AttributePoints", "Attribute points"),
+    // The first game has one kind of ability point.
+    ("AbilityPoints", "Ability points"),
     ("CombatAbilityPoints", "Combat ability points"),
     ("CivilAbilityPoints", "Civil ability points"),
     ("TalentPoints", "Talent points"),
@@ -318,10 +322,13 @@ fn dos2(plain: &[u8], archive: &[u8], pkg: &lspk::Package) -> Option<TreeDoc> {
         b.info(&cat(&base, &["In party"]), l.int_of(stats, "InParty") == Some(1));
         number(&mut b, &l, &cat(&base, &["Experience"]), stats, "Experience", Some((0, i64::from(i32::MAX))));
         number(&mut b, &l, &cat(&base, &["Vitality"]), c, "Vitality", None);
-        if let Some(up) = l.child(c, "PlayerUpgrade") {
+        // The first game keeps these inside `PlayerData`.
+        let upgrade = l.child(c, "PlayerUpgrade").or_else(|| l.child(c, "PlayerData").filter(|_| dos1).and_then(|p| l.child(p, "PlayerUpgrade")));
+        if let Some(up) = upgrade {
+            let names = if dos1 { DOS1_ATTRIBUTES } else { ATTRIBUTES };
             let attrs: Vec<usize> = l.children_named(up, "Attributes").collect();
-            if attrs.len() == ATTRIBUTES.len() {
-                for (n, name) in attrs.into_iter().zip(ATTRIBUTES) {
+            if attrs.len() == names.len() {
+                for (n, name) in attrs.into_iter().zip(names) {
                     number(&mut b, &l, &cat(&base, &["Attributes", name]), n, "Object", None);
                 }
             }
@@ -768,7 +775,7 @@ pub(crate) mod tests {
             ("Stats", 3, vec![("Experience", 4, i32v(3350)), ("IsPlayer", 19, vec![1]), ("InParty", 19, vec![1])]),
             ("PlayerData", 3, vec![]),
             ("PlayerCustomData", 5, vec![("Name", 22, s("Testa")), ("Race", 22, s("Elf"))]),
-            ("PlayerUpgrade", 3, vec![("AttributePoints", 4, i32v(2)), ("CombatAbilityPoints", 4, i32v(1)), ("CivilAbilityPoints", 4, i32v(0)), ("TalentPoints", 4, i32v(1))]),
+            ("PlayerUpgrade", if lsf_version == 2 { 5 } else { 3 }, vec![("AttributePoints", 4, i32v(2)), (if lsf_version == 2 { "AbilityPoints" } else { "CombatAbilityPoints" }, 4, i32v(1)), ("CivilAbilityPoints", 4, i32v(0)), ("TalentPoints", 4, i32v(1))]),
         ];
         for v in [11u32, 12, 10, 13, 10, 14] {
             nodes.push(("Attributes", 7, vec![("Object", 5, v.to_le_bytes().to_vec())]));
@@ -849,10 +856,18 @@ pub(crate) mod tests {
         let up = l.at_path(&["Characters", "CharacterFactory", "Characters", "Character", "PlayerUpgrade"])[0];
         let words: Vec<i64> = l.children_named(up, "Talents").filter_map(|w| l.int_of(w, "Object")).collect();
         assert_eq!(words, vec![0, 1 << 16, 1 << 24, 0]);
-        // The first game's saves get none of this.
-        let d1 = decode(&dos_save(2));
-        let Content::Tree(t1) = &d1.content else { panic!() };
+        // The first game's saves get attributes and points, and none of the rest.
+        let mut d1 = decode(&dos_save(2));
+        let Content::Tree(t1) = &mut d1.content else { panic!() };
         assert!(t1.view.pointer("/Party/Testa/Talents").is_none());
+        assert_eq!(t1.view.pointer("/Party/Testa/Attributes/Dexterity"), Some(&json!(12)));
+        assert_eq!(t1.view.pointer("/Party/Testa/Attributes/Perception"), Some(&json!(14)));
+        t1.set("/Party/Testa/Attributes/Speed", json!(11)).unwrap();
+        t1.set("/Party/Testa/Points/Ability points", json!(4)).unwrap();
+        let again = decode(&encode(&d1.layers, &d1.content).unwrap());
+        let Content::Tree(t1) = &again.content else { panic!() };
+        assert_eq!(t1.view.pointer("/Party/Testa/Attributes/Speed"), Some(&json!(11)));
+        assert_eq!(t1.view.pointer("/Party/Testa/Points/Ability points"), Some(&json!(4)));
     }
 
     #[test]

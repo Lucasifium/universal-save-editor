@@ -4025,9 +4025,6 @@ Class perks
 Clip capacity
 = 彈匣容量
 
-Close the game first. Items and weapons are left as they are.
-= 請先關閉遊戲。物品和武器保持不變。
-
 Close the game first. Items are listed by their game id; quality is shown as Q1 to Q6. Only the amounts are edited.
 = 請先關閉遊戲。物品按遊戲內 ID 列出，品質顯示為 Q1 至 Q6。只能編輯數量。
 
@@ -4885,9 +4882,6 @@ SPD
 
 Safehouse storage
 = 安全屋倉庫
-
-Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Items and weapons are left as they are.
-= 來自 Documents\My Games\Borderlands\SaveData 的 Save0001.sav 等檔案（Enhanced 版儲存在 Borderlands GOTY Enhanced\WillowGame\SaveData）：等級、經驗、技能點、金錢、技能等級和彈藥。物品和武器保持不變。
 
 Sebastian
 = 塞巴斯蒂安
@@ -11038,8 +11032,8 @@ Reputation (x10)
 Reputation points
 = 聲望點數
 
-Reputation runs from -25000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
-= 聲望範圍為 -25000(死敵)至 25000(崇敬，最高)。「Faction N」是編輯器不知道名稱的勢力。
+Reputation runs from -20000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
+= 聲望範圍為 -20000(死敵)至 25000(崇敬，最高)。「Faction N」是編輯器不知道名稱的勢力。
 
 Requiem of Spirit
 = Requiem of Spirit
@@ -28908,8 +28902,6 @@ Game screen: each household's funds and every Sim's lifetime reward points, life
 Game screen: each of the four playable characters' money, experience and skill orbs, and the eco points. The save has no checksum. Checked on a public save
 = 遊戲畫面：四位可玩角色各自的金錢、經驗和技能寶珠，以及生態點數。該存檔沒有總和檢查碼。已在公開存檔上檢查
 
-Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
-= 遊戲畫面：每位隊伍成員的經驗、體力、金幣和物品堆疊數量，與 Original Sin 2 使用同一介面；存檔包會被解包並重新打包。已在公開存檔上檢查
 
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = 遊戲畫面：每個玩家角色的經驗、體力、屬性、技能、天賦、已學技能、未分配點數和金幣，以及每件攜帶物品的堆疊數量，並可向角色背包中新增物品（存檔中任一物品欄裡出現過的種類均可）；儲存時連同存檔包總和檢查碼重新打包。
@@ -29165,9 +29157,6 @@ Game screen: level, experience, fame, gold, unspent points, the four stats, heal
 
 Game screen: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition; weapons and upgrades are in the Tree. Each .bin is a zip whose text is opened and packed again for you. Checked on a public save
 = 遊戲畫面：等級、經驗、金錢、水晶點數、特技點、生命值、法力值、怒氣以及每種彈藥；武器和升級在樹狀檢視中。每個 .bin 都是一個 zip，其中的文字會為你開啟並重新打包。已在公開存檔上檢查
-
-Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
-= 遊戲畫面：每個角色存檔的等級、經驗、技能點、金錢、技能等級和彈藥。物品和武器保持原樣。已在公開存檔上檢查
 
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = 遊戲畫面：等級、生命值、技能點和難度，以及每件攜帶物品、消耗品和寵物物品的等級和數量。Unreal 存檔將角色儲存為 JSON 文字，該文字會被開啟並以字串形式寫回。已在公開存檔上檢查
@@ -36780,9 +36769,6 @@ V's level, street cred, attributes, skill levels and unspent points, perk levels
 = V 的等級、街頭聲望、屬性、技能等級和未使用點數，已購買的特長等級（僅顯示），歐元，以及 V 的物品欄和儲物箱中每種可堆疊物品（製作組件、彈藥、消耗品等）。其他數值：用已知的數字進行數值搜尋。
 
 # Dragon Age: The Veilguard
-<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
-= Documents\BioWare\Dragon Age The Veilguard\save games 中的 <存檔>.csav。魯克的等級、經驗值和技能點，存檔中已有的同伴技能點，魯克擁有的貨幣和製作材料，以及存檔列表中顯示的等級（請與等級一起修改）。數字和開關原地編輯；文字和 ID 唯讀，其他內容都在「樹」中。雲端存檔（EA 應用程式、Steam）可能會恢復舊檔案。請先關閉遊戲。
-
 Bellara
 = 貝拉拉
 
@@ -36797,9 +36783,6 @@ Davrin
 
 Emmrich
 = 埃默里克
-
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level
-= 遊戲介面：魯克的等級、經驗值和技能點，存檔中有的同伴技能點，貨幣和製作材料，以及存檔列表中顯示的等級。打包的存檔會被開啟、原地編輯並重寫校驗和。已在遊戲開頭的公開存檔上檢查，但這些存檔只有存檔列表中的等級
 
 Harding
 = 哈丁
@@ -38246,11 +38229,11 @@ Game screen: level and experience, skill points, money, Eridium, ammo and SDU le
 Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save.
 = 遊戲畫面：等級、經驗、技能點、金錢、Eridium、Seraph 水晶和 Torgue 代幣、彈藥和彈藥 SDU、背包和銀行 SDU（及其提供的空間）、武器欄位和已完成的周目（解鎖 True 和 Ultimate Vault Hunter Mode）；背包和銀行中的裝備：可更改每件物品的等級、移除未裝備的裝備、複製 BL2(…) 裝備代碼以及從代碼新增裝備。儲存時會重做打包和校驗和。
 
-Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save.
-= 遊戲畫面：等級、經驗、技能點、金錢、Moonstone、彈藥和彈藥 SDU、背包和銀行 SDU（及其提供的空間）、武器欄位和已完成的周目；裝備只列出（等級、欄位），不可編輯。儲存時會重做打包和校驗和。
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BLOZ(…) gear codes and add gear from codes. Packing and checksums are redone on save.
+= 遊戲畫面：等級、經驗、技能點、金錢、Moonstone、彈藥和彈藥 SDU、背包和銀行 SDU（及其提供的空間）、武器欄位和已完成的周目；背包和銀行中的裝備：可更改每件物品的等級、移除未裝備的裝備、複製 BLOZ(…) 裝備代碼以及從代碼新增裝備。儲存時會重做打包和校驗和。
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
-= 裝備從每件物品的序號讀取（等級及其校驗）；名稱需要遊戲的部件表，因此不顯示，Pre-Sequel 的裝備不可編輯。
+Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's {1}(…) code on the clipboard.
+= 裝備資訊從每件物品的序號讀取；名稱和部件需要遊戲自己的資料表，因此不顯示也不更改。等級範圍為 1 到 {0}，物品的屬性會隨之改變。已裝備的物品不能移除；「複製」會把物品的 {1}(…) 代碼放入剪貼簿。
 
 Golden keys
 = 金色鑰匙
@@ -38279,14 +38262,17 @@ Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they a
 Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
 = 等級、經驗、技能點、金錢、Eridium、彈藥、彈藥 SDU 等級和每件裝備的等級都可以更改，裝備可以從代碼新增或移除；儲存時會重新編碼角色資料並寫入其校驗和（CRC-32 和 SHA-1）。請先關閉遊戲的 Steam 雲端，否則它可能會把舊存檔放回來。
 
-Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
-= 等級、經驗、技能點、金錢、Moonstone、彈藥和彈藥 SDU 等級可以更改；儲存時會重新編碼角色資料並寫入其校驗和（CRC-32 和 SHA-1）。武器和物品只顯示，不可編輯。請先關閉遊戲的 Steam 雲端，否則它可能會把舊存檔放回來。
+Level, experience, skill points, money, Moonstone, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= 等級、經驗、技能點、金錢、Moonstone、彈藥、彈藥 SDU 等級和每件裝備的等級都可以更改，裝備可以從代碼新增或移除；儲存時會重新編碼角色資料並寫入其校驗和（CRC-32 和 SHA-1）。請先關閉遊戲的 Steam 雲端，否則它可能會把舊存檔放回來。
 
 Manufacturer
 = 製造商
 
 Paste one or more codes, such as BL2(BwAAAAD…)
 = 貼上一個或多個代碼，例如 BL2(BwAAAAD…)
+
+Paste one or more codes, such as BLOZ(CgAAAAB…)
+= 貼上一個或多個代碼，例如 BLOZ(CgAAAAB…)
 
 Paste one or more codes, such as BL3(AwAAAAB…)
 = 貼上一個或多個代碼，例如 BL3(AwAAAAB…)
@@ -42759,9 +42745,6 @@ Frank's level, PP, money and the five level-up stats (the load screen's copy is 
 GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
 = GLOBALVARS.res：劇情的全域性標記和數值（你救了誰、光明面與黑暗面的選擇、任務進度），使用遊戲自己的名稱。修改某一項不會重演相應場景，互相矛盾的標記可能讓之後的對話混亂。
 
-Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's BL2(…) code on the clipboard.
-= 裝備從每件物品的序列號讀取；名稱和部件需要遊戲自身的資料表，因此不顯示也不修改。等級範圍為 1 到 {0}，物品屬性隨之變化。已裝備的物品無法移除；複製會把該物品的 BL2(…) 程式碼放入剪貼簿。
-
 Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. The checksum is updated when you save.
 = 金錢（Gil）、道具、重要道具，每個角色和召喚獸的 HP、MP、能力值、技能和超限技，以及怪物鬥技場的捕獲數。儲存時會更新總和檢查碼。
 
@@ -42830,6 +42813,108 @@ Genderless
 
 Alolan
 = 阿羅拉
+
+A number is how many copies you own. Cards you don't have yet can be added, one copy each.
+= 數字是你擁有的張數。還沒有的牌可以加入，每種一張。
+
+Add missing Gwent cards
+= 加入缺少的昆特牌
+
+Adds one copy of every card and leader you don't own yet.
+= 為你還沒有的每張牌和領袖各加入一張。
+
+Counts stop at the most one stack holds. Quest items and things that don't stack are shown only.
+= 數量最多為一組的上限。任務物品和不能堆疊的東西僅供檢視。
+
+Each piece's condition, up to 100. A ✓ marks what Geralt has equipped.
+= 每件裝備的耐久狀態，最高 100。✓ 表示傑洛特已裝備。
+
+Gwent cards
+= 昆特牌
+
+No card is missing.
+= 沒有缺少的牌。
+
+Sets every weapon and armour piece Geralt carries to full condition.
+= 將傑洛特攜帶的所有武器和護甲恢復到完好狀態。
+
+Things Geralt isn't carrying. Set how many to put in his bag when you save.
+= 傑洛特沒有攜帶的物品。設定儲存時放入他背包的數量。
+
+Raises the crafting materials and alchemy ingredients Geralt carries to 100, the most one stack holds. Quest items are left alone.
+= 將傑洛特攜帶的製作材料和煉金材料提升到 100，即一組的上限。任務物品不受影響。
+
+Alchemy ingredients
+= 煉金材料
+
+Books and letters
+= 書籍和信件
+
+Diagrams and recipes
+= 圖紙和配方
+
+Food and drink
+= 食物和飲料
+
+Horse gear and trophies
+= 馬具和戰利品
+
+Potions, bombs and oils
+= 藥水、炸彈和油
+
+Runes and glyphs
+= 符文和雕文
+
+Monsters
+= 怪物
+
+Nilfgaardian Empire
+= 尼夫加爾德帝國
+
+Northern Realms
+= 北方領域
+
+Scoia'tael
+= 松鼠黨
+
+Skellige
+= 史凱利傑
+
+Ability points are the ones not spent yet.
+= 技能點是尚未使用的點數。
+
+Add materials
+= 新增材料
+
+Cloth
+= 布料
+
+Gold, power, influence, each party member's experience and ability points, and the crafting materials, research items and valuables in the inventory. Gear and schematics stay as they are.
+= 金幣、力量、影響力、每名隊員的經驗和技能點，以及物品欄中的製作材料、研究物品和貴重物品。裝備和圖紙保持不變。
+
+Influence sets the Inquisition's rank. Perk points come with each rank, so add them here if you raise influence yourself.
+= 影響力決定審判庭的等級。每升一級會得到特長點，所以自行提高影響力時請在這裡補上。
+
+Inquisition
+= 審判庭
+
+Inquisitor
+= 審判官
+
+Masterwork materials
+= 傑作材料
+
+Materials you aren't carrying. Set how many to put in the inventory when you save.
+= 你沒有攜帶的材料。設定儲存時放入物品欄的數量。
+
+Raises every crafting material in the inventory to 99, the most one stack holds. Research items and valuables are left alone.
+= 將物品欄中的每種製作材料提高到99，即一疊的上限。研究物品和貴重物品不變。
+
+Research and requisition items
+= 研究與徵用物品
+
+Rune and tonic ingredients
+= 符文與藥劑材料
 
 # file notes, value warnings, read-only reasons
 A level above what the game expects can crash it or lock content. The allowed range shown is what the save file can hold, not what the game accepts.
@@ -43127,6 +43212,115 @@ These are the game's own variable names; values inside characters or other objec
 Ren'Py persistent data
 = Ren'Py 共用資料
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level goes up to 50. When you change it, change the level shown in the save list too, and set the experience that level starts at: 12,600 for level 10, 36,100 for 20, 69,600 for 30, 113,480 for 40 and 196,080 for 50. The companions' experience follows the same steps. Values the save doesn't hold yet aren't shown. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= Documents\BioWare\Dragon Age The Veilguard\save games 中的 <存檔>.csav。Rook 的等級最高為 50。更改等級時，請同時更改存檔清單中顯示的等級，並把經驗值設為該等級的起始值：10 級為 12,600，20 級為 36,100，30 級為 69,600，40 級為 113,480，50 級為 196,080。同伴的經驗值也按同樣的級距計算。存檔中尚未出現的數值不會顯示。雲端存檔（EA app、Steam）可能會還原舊檔案。請先關閉遊戲。
+
+Game screen: Rook's level, experience and skill points; the companions' experience, bonds and skill points; each faction's reputation and strength; currencies and crafting materials
+= 遊戲畫面：Rook 的等級、經驗值和技能點；同伴的經驗值、羈絆和技能點；各派系的聲望和實力；貨幣和製作材料
+
+Companion experience
+= 同伴經驗值
+
+Companion bonds
+= 同伴羈絆
+
+Faction reputation
+= 派系聲望
+
+Faction strength
+= 派系實力
+
+Antivan Crows
+= Antivan Crows
+
+Grey Wardens
+= Grey Wardens
+
+Lords of Fortune
+= Lords of Fortune
+
+Mourn Watch
+= Mourn Watch
+
+Shadow Dragons
+= Shadow Dragons
+
+Veil Jumpers
+= Veil Jumpers
+
+# Dragon Age: Inquisition
+Dragon Age: Inquisition
+= Dragon Age: Inquisition
+
+Game screen: gold, power, influence, perk points and shards, each party member's experience and ability points, and the stack sizes of the crafting materials, research items and valuables in the inventory. Materials you don't have can be added.
+= 遊戲畫面：金幣、勢力、影響力、特長點和碎片，每名隊員的經驗值和技能點，以及物品欄中製作材料、研究物品和貴重物品的數量。可以加入你沒有的材料。
+
+# Titan Quest
+Masteries allowed
+= 可選專精數
+
+Skill points bought back
+= 已贖回的技能點
+
+The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start.
+= 遊戲允許選擇兩個專精，第二個從 8 級開始。每贖回一個技能點，下一個就更貴，設為 0 可恢復最初的價格。
+
+# Torchlight
+Torchlight character
+= 火炬之光角色
+
+Very Hard
+= 非常困難
+
+Level, experience, gold, unspent points, the four stats, health, mana, and the potions and scrolls carried. This file has no checksum; values are changed in place.
+= 等級、經驗、金幣、未使用的點數、四項屬性、生命、法力，以及攜帶的藥水和卷軸。此檔案沒有校驗和，數值會原位修改。
+
+How many potions and scrolls are in each stack, up to 20, by the name the save keeps for them.
+= 每組藥水和卷軸的數量，最多 20，名稱取自存檔。
+
+Game screen: level, experience, gold, difficulty, unspent points, the four stats, health, mana, and the potions and scrolls carried.
+= 遊戲介面：等級、經驗、金幣、難度、未使用的點數、四項屬性、生命、法力，以及攜帶的藥水和卷軸。
+
+# Mass Effect 3
+Power upgrades
+= 能力升級
+
+Rank {0}
+= 等級 {0}
+
+Not picked
+= 未選擇
+
+First upgrade
+= 第一項升級
+
+Second upgrade
+= 第二項升級
+
+A power gains one of two upgrades at ranks 4, 5 and 6. Pick one for every rank it has reached. The save only numbers them, so look at the power in the game to see which is which.
+= 能力在等級 4、5、6 時會從兩項升級中獲得一項。請為已達到的每個等級選擇一項。存檔只記錄編號，請在遊戲中查看該能力以確認各項內容。
+
+# Mass Effect 3
+Spacer
+= 太空之子
+
+Colonist
+= 殖民者
+
+Earthborn
+= 地球出生
+
+War Hero
+= 戰爭英雄
+
+Ruthless
+= 冷酷無情
+
+# Divinity: Original Sin
+Game screen: each party member's attributes, unspent points, experience, vitality, gold and item stack sizes; the save package is unpacked and packed again
+= 遊戲畫面：每位隊伍成員的屬性、未使用點數、經驗、體力、金幣和物品堆疊數量；存檔包會被解包並重新打包
+
 All differences
 = 所有差異
 
@@ -43270,6 +43464,12 @@ Naninovel
 
 Twine
 = Twine
+# Borderlands (2009)
+Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Every weapon, shield, grenade mod and class mod is listed with its item level.
+= 來自 Documents\My Games\Borderlands\SaveData 的 Save0001.sav 等檔案（Enhanced 版儲存在 Borderlands GOTY Enhanced\WillowGame\SaveData）：等級、經驗、技能點、金錢、技能等級和彈藥。列出每件武器、護盾、手榴彈模組和職業模組及其物品等級。
+
+Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
+= 遊戲畫面：每個角色存檔的等級、經驗、技能點、金錢、技能等級和彈藥。列出每件武器、護盾、手榴彈模組和職業模組及其物品等級
 
 Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
 = 總和檢查碼與簽章會自動重做。修改寶可夢的等級時，經驗值和能力值也會隨之調整。請使用從主機匯出的檔案（Checkpoint、JKSM、JKSV）或模擬器中的檔案。

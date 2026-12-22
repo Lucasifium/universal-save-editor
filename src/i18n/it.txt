@@ -4025,9 +4025,6 @@ Class perks
 Clip capacity
 = Capacità del caricatore
 
-Close the game first. Items and weapons are left as they are.
-= Chiudi prima il gioco. Oggetti e armi restano invariati.
-
 Close the game first. Items are listed by their game id; quality is shown as Q1 to Q6. Only the amounts are edited.
 = Chiudi prima il gioco. Gli oggetti sono elencati con il loro id di gioco; la qualità è mostrata come da Q1 a Q6. Vengono modificate solo le quantità.
 
@@ -4885,9 +4882,6 @@ SPD
 
 Safehouse storage
 = Deposito del rifugio
-
-Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Items and weapons are left as they are.
-= Save0001.sav e gli altri da Documents\My Games\Borderlands\SaveData (l'edizione Enhanced li tiene in Borderlands GOTY Enhanced\WillowGame\SaveData): livello, esperienza, punti abilità, denaro, livelli delle abilità e munizioni. Oggetti e armi restano come sono.
 
 Sebastian
 = Sebastian
@@ -11056,8 +11050,8 @@ Reputation (x10)
 Reputation points
 = Punti reputazione
 
-Reputation runs from -25000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
-= La reputazione va da -25000 (nemesi) a 25000 (venerato, il massimo). «Faction N» sono fazioni per cui l'editor non ha un nome.
+Reputation runs from -20000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
+= La reputazione va da -20000 (nemesi) a 25000 (venerato, il massimo). «Faction N» sono fazioni per cui l'editor non ha un nome.
 
 Requiem of Spirit
 = Requiem of Spirit
@@ -28910,8 +28904,6 @@ Game screen: each household's funds and every Sim's lifetime reward points, life
 Game screen: each of the four playable characters' money, experience and skill orbs, and the eco points. The save has no checksum. Checked on a public save
 = Schermata del gioco: denaro, esperienza e sfere abilità di ciascuno dei quattro personaggi giocabili, e i punti eco. Il salvataggio non ha checksum. Verificato su un salvataggio pubblico
 
-Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
-= Schermata del gioco: esperienza, vitalità, oro e dimensioni delle pile di oggetti di ogni membro del gruppo, sulla stessa schermata di Original Sin 2; il pacchetto di salvataggio viene decompresso e compresso di nuovo. Verificato su un salvataggio pubblico
 
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = Schermata del gioco: esperienza, vitalità, attributi, abilità, talenti, abilità apprese, punti non spesi e oro di ogni personaggio giocatore e la dimensione della pila di ogni oggetto trasportato, e aggiunta di oggetti alla borsa di un personaggio (qualsiasi tipo presente in un inventario nel salvataggio); compresso di nuovo con il checksum del pacchetto al salvataggio.
@@ -29167,9 +29159,6 @@ Game screen: level, experience, fame, gold, unspent points, the four stats, heal
 
 Game screen: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition; weapons and upgrades are in the Tree. Each .bin is a zip whose text is opened and packed again for you. Checked on a public save
 = Schermata del gioco: livello, esperienza, denaro, punti cristallo, punti vantaggio, salute, mana, rabbia e ogni tipo di munizione; armi e potenziamenti sono nell'Albero. Ogni .bin è uno zip il cui testo viene aperto e compresso di nuovo per te. Verificato su un salvataggio pubblico
-
-Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
-= Schermata del gioco: livello, esperienza, punti abilità, denaro, livelli delle abilità e munizioni di ogni salvataggio di personaggio. Oggetti e armi restano invariati. Verificato su salvataggi pubblici
 
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = Schermata del gioco: livello, punti ferita, punti abilità e difficoltà, e il livello e la quantità di ogni oggetto trasportato, consumabile e oggetto per animali. Il salvataggio Unreal contiene il personaggio come testo JSON, che viene aperto e riscritto come quella stringa. Verificato su un salvataggio pubblico
@@ -36788,9 +36777,6 @@ V's level, street cred, attributes, skill levels and unspent points, perk levels
 = Livello, Street Cred, attributi, livelli delle abilità e punti non spesi di V, livelli dei vantaggi acquistati (solo mostrati), eurodollari e ogni oggetto impilabile (componenti di creazione, munizioni, consumabili e il resto) nell'inventario di V e nel deposito. Altri valori: usa la ricerca di valori con un numero che conosci.
 
 # Dragon Age: The Veilguard
-<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
-= <salvataggio>.csav da Documents\BioWare\Dragon Age The Veilguard\save games. Livello, esperienza e punti abilità di Rook e i punti abilità dei compagni quando il salvataggio li contiene già, le valute e i materiali di creazione di Rook, e il livello mostrato nell'elenco dei salvataggi (cambialo insieme al livello). Numeri e interruttori si modificano sul posto; testi e id restano in sola lettura, e tutto il resto è nell'Albero. I salvataggi cloud (app EA, Steam) possono riportare il vecchio file. Chiudi prima il gioco.
-
 Bellara
 = Bellara
 
@@ -36805,9 +36791,6 @@ Davrin
 
 Emmrich
 = Emmrich
-
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level
-= Schermata del gioco: livello, esperienza e punti abilità di Rook e quelli dei compagni quando il salvataggio li contiene, le valute e i materiali di creazione, e il livello mostrato nell'elenco dei salvataggi. Il salvataggio compresso viene aperto, modificato sul posto e i suoi checksum riscritti. Verificato su salvataggi pubblici dell'inizio del gioco, che contengono solo il livello dell'elenco dei salvataggi
 
 Harding
 = Harding
@@ -38254,11 +38237,11 @@ Game screen: level and experience, skill points, money, Eridium, ammo and SDU le
 Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save.
 = Schermata del gioco: livello, esperienza, punti abilità, soldi, eridio, cristalli serafini e gettoni Torgue, munizioni e SDU delle munizioni, SDU di zaino e banca (con lo spazio che danno), slot armi e partite completate (che aprono le modalità Vero e Ultimo Cacciatore della Cripta); equipaggiamento nello zaino e in banca: cambia il livello di ogni oggetto, rimuovi l'equipaggiamento non equipaggiato, copia i codici BL2(…) e aggiungi equipaggiamento da codici. Impacchettamento e checksum vengono rifatti al salvataggio.
 
-Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save.
-= Schermata del gioco: livello, esperienza, punti abilità, soldi, pietra lunare, munizioni e SDU delle munizioni, SDU di zaino e banca (con lo spazio che danno), slot armi e partite completate; l'equipaggiamento è elencato (livello, slot), non modificato. Impacchettamento e checksum vengono rifatti al salvataggio.
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BLOZ(…) gear codes and add gear from codes. Packing and checksums are redone on save.
+= Schermata del gioco: livello, esperienza, punti abilità, soldi, pietra lunare, munizioni e SDU delle munizioni, SDU di zaino e banca (con lo spazio che danno), slot armi e partite completate; equipaggiamento nello zaino e in banca: cambia il livello di ogni oggetto, rimuovi l'equipaggiamento non equipaggiato, copia i codici BLOZ(…) e aggiungi equipaggiamento da codici. Impacchettamento e checksum vengono rifatti al salvataggio.
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
-= L'equipaggiamento è letto dal seriale di ogni oggetto (livello e il suo controllo); i nomi richiedono le tabelle delle parti del gioco, quindi non sono mostrati, e l'equipaggiamento di The Pre-Sequel non viene modificato.
+Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's {1}(…) code on the clipboard.
+= L'equipaggiamento è letto dal numero di serie di ogni oggetto; nomi e parti richiedono le tabelle del gioco, quindi non sono mostrati né modificati. Il livello va da 1 a {0} e cambia anche i valori dell'oggetto. L'equipaggiamento indossato non si può rimuovere; Copia mette il codice {1}(…) dell'oggetto negli appunti.
 
 Golden keys
 = Chiavi d'oro
@@ -38287,14 +38270,17 @@ Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they a
 Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
 = Si possono cambiare livello, esperienza, punti abilità, soldi, eridio, munizioni, livelli SDU delle munizioni e il livello di ogni pezzo di equipaggiamento, e aggiungere equipaggiamento da codici o rimuoverlo; i dati del personaggio vengono ricodificati e i loro checksum (CRC-32 e SHA-1) scritti al salvataggio. Disattiva prima Steam Cloud per il gioco, o potrebbe rimettere il vecchio salvataggio.
 
-Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
-= Si possono cambiare livello, esperienza, punti abilità, soldi, pietra lunare, munizioni e livelli SDU delle munizioni; i dati del personaggio vengono ricodificati e i loro checksum (CRC-32 e SHA-1) scritti al salvataggio. Armi e oggetti sono mostrati, non modificati. Disattiva prima Steam Cloud per il gioco, o potrebbe rimettere il vecchio salvataggio.
+Level, experience, skill points, money, Moonstone, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= Si possono cambiare livello, esperienza, punti abilità, soldi, pietra lunare, munizioni, livelli SDU delle munizioni e il livello di ogni pezzo di equipaggiamento, e aggiungere equipaggiamento da codici o rimuoverlo; i dati del personaggio vengono ricodificati e i loro checksum (CRC-32 e SHA-1) scritti al salvataggio. Disattiva prima Steam Cloud per il gioco, o potrebbe rimettere il vecchio salvataggio.
 
 Manufacturer
 = Produttore
 
 Paste one or more codes, such as BL2(BwAAAAD…)
 = Incolla uno o più codici, come BL2(BwAAAAD…)
+
+Paste one or more codes, such as BLOZ(CgAAAAB…)
+= Incolla uno o più codici, come BLOZ(CgAAAAB…)
 
 Paste one or more codes, such as BL3(AwAAAAB…)
 = Incolla uno o più codici, come BL3(AwAAAAB…)
@@ -42767,9 +42753,6 @@ Frank's level, PP, money and the five level-up stats (the load screen's copy is 
 GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
 = GLOBALVARS.res: flag e numeri globali della storia (chi hai salvato, scelte per il lato chiaro o oscuro, passi delle missioni), con i nomi del gioco. Cambiarne uno non fa rivivere la scena collegata, e flag in contraddizione possono confondere i dialoghi successivi.
 
-Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's BL2(…) code on the clipboard.
-= L'equipaggiamento viene letto dal seriale di ogni oggetto; nomi e parti richiedono le tabelle del gioco, quindi non sono mostrati né modificati. Il livello va da 1 a {0} e cambia con sé le statistiche dell'oggetto. L'equipaggiamento indossato non si può rimuovere; Copia mette il codice BL2(…) dell'oggetto negli appunti.
-
 Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. The checksum is updated when you save.
 = Guil, oggetti, oggetti chiave, PV, PM, statistiche, abilità e turbotecniche di ogni personaggio ed eone, e le catture dell'Arena dei mostri. Il checksum viene aggiornato al salvataggio.
 
@@ -42838,6 +42821,108 @@ Genderless
 
 Alolan
 = Alola
+
+A number is how many copies you own. Cards you don't have yet can be added, one copy each.
+= Il numero indica quante copie possiedi. Le carte che ti mancano si possono aggiungere, una copia ciascuna.
+
+Add missing Gwent cards
+= Aggiungi le carte di gwent mancanti
+
+Adds one copy of every card and leader you don't own yet.
+= Aggiunge una copia di ogni carta e condottiero che non hai ancora.
+
+Counts stop at the most one stack holds. Quest items and things that don't stack are shown only.
+= Le quantità arrivano al massimo di una pila. Gli oggetti delle missioni e quelli non impilabili sono solo mostrati.
+
+Each piece's condition, up to 100. A ✓ marks what Geralt has equipped.
+= La condizione di ogni pezzo, fino a 100. Un ✓ indica ciò che Geralt ha equipaggiato.
+
+Gwent cards
+= Carte di gwent
+
+No card is missing.
+= Non manca nessuna carta.
+
+Sets every weapon and armour piece Geralt carries to full condition.
+= Riporta in perfette condizioni ogni arma e pezzo d'armatura che Geralt porta con sé.
+
+Things Geralt isn't carrying. Set how many to put in his bag when you save.
+= Oggetti che Geralt non ha con sé. Indica quanti metterne nella borsa al salvataggio.
+
+Raises the crafting materials and alchemy ingredients Geralt carries to 100, the most one stack holds. Quest items are left alone.
+= Porta a 100, il massimo di una pila, i materiali da fabbricazione e gli ingredienti alchemici che Geralt ha con sé. Gli oggetti delle missioni non cambiano.
+
+Alchemy ingredients
+= Ingredienti alchemici
+
+Books and letters
+= Libri e lettere
+
+Diagrams and recipes
+= Progetti e ricette
+
+Food and drink
+= Cibi e bevande
+
+Horse gear and trophies
+= Finimenti e trofei
+
+Potions, bombs and oils
+= Pozioni, bombe e oli
+
+Runes and glyphs
+= Rune e glifi
+
+Monsters
+= Mostri
+
+Nilfgaardian Empire
+= Impero Nilfgaardiano
+
+Northern Realms
+= Regni Settentrionali
+
+Scoia'tael
+= Scoia'tael
+
+Skellige
+= Skellige
+
+Ability points are the ones not spent yet.
+= I punti abilità sono quelli non ancora spesi.
+
+Add materials
+= Aggiungi materiali
+
+Cloth
+= Stoffa
+
+Gold, power, influence, each party member's experience and ability points, and the crafting materials, research items and valuables in the inventory. Gear and schematics stay as they are.
+= Oro, potere, influenza, esperienza e punti abilità di ogni membro del gruppo, più i materiali, gli oggetti da ricerca e gli oggetti di valore nell'inventario. Equipaggiamento e schemi restano come sono.
+
+Influence sets the Inquisition's rank. Perk points come with each rank, so add them here if you raise influence yourself.
+= L'influenza stabilisce il rango dell'Inquisizione. Ogni rango dà punti vantaggio, quindi aggiungili qui se aumenti l'influenza a mano.
+
+Inquisition
+= Inquisizione
+
+Inquisitor
+= Inquisitore
+
+Masterwork materials
+= Materiali da capolavoro
+
+Materials you aren't carrying. Set how many to put in the inventory when you save.
+= Materiali che non hai con te. Scegli quanti metterne nell'inventario al salvataggio.
+
+Raises every crafting material in the inventory to 99, the most one stack holds. Research items and valuables are left alone.
+= Porta a 99 ogni materiale nell'inventario, il massimo di una pila. Gli oggetti da ricerca e di valore restano invariati.
+
+Research and requisition items
+= Oggetti da ricerca e da requisizione
+
+Rune and tonic ingredients
+= Ingredienti per rune e tonici
 
 # file notes, value warnings, read-only reasons
 A level above what the game expects can crash it or lock content. The allowed range shown is what the save file can hold, not what the game accepts.
@@ -43291,6 +43376,115 @@ These are the game's own variable names; values inside characters or other objec
 Ren'Py persistent data
 = Dati condivisi di Ren'Py
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level goes up to 50. When you change it, change the level shown in the save list too, and set the experience that level starts at: 12,600 for level 10, 36,100 for 20, 69,600 for 30, 113,480 for 40 and 196,080 for 50. The companions' experience follows the same steps. Values the save doesn't hold yet aren't shown. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= <salvataggio>.csav da Documents\BioWare\Dragon Age The Veilguard\save games. Il livello di Rook arriva a 50. Se lo cambi, cambia anche il livello mostrato nell'elenco dei salvataggi e imposta l'esperienza con cui inizia quel livello: 12.600 per il livello 10, 36.100 per il 20, 69.600 per il 30, 113.480 per il 40 e 196.080 per il 50. L'esperienza dei compagni segue gli stessi passi. I valori che il salvataggio non contiene ancora non vengono mostrati. I salvataggi cloud (app EA, Steam) possono ripristinare il vecchio file. Chiudi prima il gioco.
+
+Game screen: Rook's level, experience and skill points; the companions' experience, bonds and skill points; each faction's reputation and strength; currencies and crafting materials
+= Schermata del gioco: livello, esperienza e punti abilità di Rook; esperienza, legame e punti abilità dei compagni; reputazione e forza di ogni fazione; valute e materiali di fabbricazione
+
+Companion experience
+= Esperienza dei compagni
+
+Companion bonds
+= Legame con i compagni
+
+Faction reputation
+= Reputazione con le fazioni
+
+Faction strength
+= Forza delle fazioni
+
+Antivan Crows
+= Antivan Crows
+
+Grey Wardens
+= Grey Wardens
+
+Lords of Fortune
+= Lords of Fortune
+
+Mourn Watch
+= Mourn Watch
+
+Shadow Dragons
+= Shadow Dragons
+
+Veil Jumpers
+= Veil Jumpers
+
+# Dragon Age: Inquisition
+Dragon Age: Inquisition
+= Dragon Age: Inquisition
+
+Game screen: gold, power, influence, perk points and shards, each party member's experience and ability points, and the stack sizes of the crafting materials, research items and valuables in the inventory. Materials you don't have can be added.
+= Schermata del gioco: oro, potere, influenza, punti vantaggio e frammenti, esperienza e punti abilità di ogni membro del gruppo, e le quantità di materiali di fabbricazione, oggetti di ricerca e oggetti di valore nell'inventario. Si possono aggiungere i materiali che non hai.
+
+# Titan Quest
+Masteries allowed
+= Maestrie consentite
+
+Skill points bought back
+= Punti abilità riscattati
+
+The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start.
+= Il gioco consente due maestrie, la seconda dal livello 8. Ogni punto abilità riscattato rende più caro il successivo, quindi con 0 il prezzo torna quello iniziale.
+
+# Torchlight
+Torchlight character
+= Personaggio di Torchlight
+
+Very Hard
+= Molto difficile
+
+Level, experience, gold, unspent points, the four stats, health, mana, and the potions and scrolls carried. This file has no checksum; values are changed in place.
+= Livello, esperienza, oro, punti non spesi, le quattro caratteristiche, salute, mana e le pozioni e pergamene trasportate. Questo file non ha checksum; i valori vengono modificati sul posto.
+
+How many potions and scrolls are in each stack, up to 20, by the name the save keeps for them.
+= Quante pozioni e pergamene ci sono in ogni pila, fino a 20, con il nome scritto nel salvataggio.
+
+Game screen: level, experience, gold, difficulty, unspent points, the four stats, health, mana, and the potions and scrolls carried.
+= Schermata del gioco: livello, esperienza, oro, difficoltà, punti non spesi, le quattro caratteristiche, salute, mana e le pozioni e pergamene trasportate.
+
+# Mass Effect 3
+Power upgrades
+= Potenziamenti dei poteri
+
+Rank {0}
+= Grado {0}
+
+Not picked
+= Non scelto
+
+First upgrade
+= Primo potenziamento
+
+Second upgrade
+= Secondo potenziamento
+
+A power gains one of two upgrades at ranks 4, 5 and 6. Pick one for every rank it has reached. The save only numbers them, so look at the power in the game to see which is which.
+= Un potere ottiene uno di due potenziamenti ai gradi 4, 5 e 6. Scegline uno per ogni grado raggiunto. Il salvataggio li numera soltanto: guarda il potere nel gioco per capire qual è quale.
+
+# Mass Effect 3
+Spacer
+= Spaziale
+
+Colonist
+= Colono
+
+Earthborn
+= Terrestre
+
+War Hero
+= Eroe di guerra
+
+Ruthless
+= Spietato
+
+# Divinity: Original Sin
+Game screen: each party member's attributes, unspent points, experience, vitality, gold and item stack sizes; the save package is unpacked and packed again
+= Schermata del gioco: attributi, punti non spesi, esperienza, vitalità, oro e dimensioni delle pile di oggetti di ogni membro del gruppo; il pacchetto di salvataggio viene decompresso e compresso di nuovo
+
 All differences
 = Tutte le differenze
 
@@ -43434,6 +43628,12 @@ Naninovel
 
 Twine
 = Twine
+# Borderlands (2009)
+Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Every weapon, shield, grenade mod and class mod is listed with its item level.
+= Save0001.sav e gli altri da Documents\My Games\Borderlands\SaveData (l'edizione Enhanced li tiene in Borderlands GOTY Enhanced\WillowGame\SaveData): livello, esperienza, punti abilità, denaro, livelli delle abilità e munizioni. Ogni arma, scudo, mod granata e mod classe è elencato con il suo livello oggetto.
+
+Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
+= Schermata del gioco: livello, esperienza, punti abilità, denaro, livelli delle abilità e munizioni di ogni salvataggio di personaggio. Ogni arma, scudo, mod granata e mod classe è elencato con il suo livello oggetto
 
 Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
 = Checksum e firma vengono rifatti automaticamente. Cambiando il livello di un Pokémon cambiano anche esperienza e statistiche. Usa il file esportato dalla console (Checkpoint, JKSM, JKSV) o da un emulatore.

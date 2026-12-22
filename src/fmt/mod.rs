@@ -125,6 +125,7 @@ pub mod prey;
 pub mod rf4s;
 pub mod sky1st;
 pub mod titanquest;
+pub mod torchlight1;
 pub mod torchlight2;
 pub mod dragonage;
 pub mod gff4;
@@ -517,6 +518,7 @@ pub mod sims4;
 pub mod sims3;
 pub mod ds2;
 pub mod ds1;
+pub mod dai;
 pub mod mea;
 pub mod gow;
 pub mod plistf;
@@ -986,6 +988,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if gow::looks_ragnarok(d) {
         if let Ok(t) = gow::parse_ragnarok(d) {
+            return Some(t);
+        }
+    }
+    if dai::looks(d) {
+        if let Ok(t) = dai::parse(d) {
             return Some(t);
         }
     }
@@ -1762,6 +1769,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if titanquest::looks(d) {
         if let Ok(t) = titanquest::parse(d) {
+            return Some(t);
+        }
+    }
+    if torchlight1::looks(d) {
+        if let Ok(t) = torchlight1::parse(d) {
             return Some(t);
         }
     }

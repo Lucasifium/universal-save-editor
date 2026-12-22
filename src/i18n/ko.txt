@@ -4025,9 +4025,6 @@ Class perks
 Clip capacity
 = 탄창 용량
 
-Close the game first. Items and weapons are left as they are.
-= 먼저 게임을 종료하세요. 아이템과 무기는 그대로 유지됩니다.
-
 Close the game first. Items are listed by their game id; quality is shown as Q1 to Q6. Only the amounts are edited.
 = 먼저 게임을 종료하세요. 아이템은 게임 내 ID로 표시되며 품질은 Q1~Q6으로 표시됩니다. 수량만 편집됩니다.
 
@@ -4885,9 +4882,6 @@ SPD
 
 Safehouse storage
 = 안전가옥 보관함
-
-Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Items and weapons are left as they are.
-= Documents\My Games\Borderlands\SaveData의 Save0001.sav 등(Enhanced 에디션은 Borderlands GOTY Enhanced\WillowGame\SaveData 아래에 보관): 레벨, 경험치, 스킬 포인트, 돈, 스킬 레벨, 탄약. 아이템과 무기는 그대로 둡니다.
 
 Sebastian
 = 세바스찬
@@ -11056,8 +11050,8 @@ Reputation (x10)
 Reputation points
 = 평판 포인트
 
-Reputation runs from -25000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
-= 평판은 -25000(숙적)에서 25000(존경받음, 최고)까지입니다. "Faction N"은 편집기에 이름이 없는 진영입니다.
+Reputation runs from -20000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
+= 평판은 -20000(숙적)에서 25000(존경받음, 최고)까지입니다. "Faction N"은 편집기에 이름이 없는 진영입니다.
 
 Requiem of Spirit
 = Requiem of Spirit
@@ -28910,8 +28904,6 @@ Game screen: each household's funds and every Sim's lifetime reward points, life
 Game screen: each of the four playable characters' money, experience and skill orbs, and the eco points. The save has no checksum. Checked on a public save
 = 게임 화면: 플레이 가능한 네 캐릭터 각각의 돈, 경험치, 스킬 오브, 그리고 에코 포인트. 세이브에 체크섬이 없습니다. 공개 세이브로 확인했습니다
 
-Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
-= 게임 화면: Original Sin 2와 같은 화면에서 각 파티원의 경험치, 활력, 골드, 아이템 스택 크기. 세이브 패키지는 압축 해제 후 다시 압축합니다. 공개 세이브로 확인했습니다
 
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = 게임 화면: 각 플레이어 캐릭터의 경험치, 활력, 속성, 능력, 재능, 배운 스킬, 미사용 포인트, 골드, 소지한 각 아이템의 스택 크기, 그리고 캐릭터의 가방에 아이템 추가(세이브의 인벤토리에서 발견되는 모든 종류). 저장할 때 패키지 체크섬과 함께 다시 압축합니다.
@@ -29167,9 +29159,6 @@ Game screen: level, experience, fame, gold, unspent points, the four stats, heal
 
 Game screen: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition; weapons and upgrades are in the Tree. Each .bin is a zip whose text is opened and packed again for you. Checked on a public save
 = 게임 화면: 레벨, 경험치, 돈, 크리스털 포인트, 퍽 포인트, 체력, 마나, 분노, 모든 종류의 탄약. 무기와 업그레이드는 트리에 있습니다. 각 .bin은 zip이며 그 안의 텍스트를 자동으로 열고 다시 압축합니다. 공개 세이브로 확인했습니다
-
-Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
-= 게임 화면: 각 캐릭터 세이브의 레벨, 경험치, 스킬 포인트, 돈, 스킬 레벨, 탄약. 아이템과 무기는 그대로 둡니다. 공개 세이브로 확인했습니다
 
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = 게임 화면: 레벨, 체력, 스킬 포인트, 난이도, 그리고 소지한 모든 아이템, 소모품, 펫 아이템의 레벨과 수량. Unreal 세이브는 캐릭터를 JSON 텍스트로 보관하며, 이를 열어 같은 문자열로 다시 기록합니다. 공개 세이브로 확인했습니다
@@ -36788,9 +36777,6 @@ V's level, street cred, attributes, skill levels and unspent points, perk levels
 = V의 레벨, 스트리트 크레드, 능력치, 스킬 레벨, 사용하지 않은 포인트, 구매한 퍽 레벨(표시만), 에디, 그리고 V의 인벤토리와 보관함에 있는 모든 겹쳐지는 아이템(제작 부품, 탄약, 소모품 등). 다른 값: 알고 있는 숫자로 값 검색을 사용하세요.
 
 # Dragon Age: The Veilguard
-<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
-= Documents\BioWare\Dragon Age The Veilguard\save games의 <세이브>.csav입니다. 루크의 레벨, 경험치, 스킬 포인트와 세이브에 이미 있는 동료의 스킬 포인트, 루크가 가진 화폐와 제작 재료, 세이브 목록에 표시되는 레벨(레벨과 함께 바꾸세요)을 편집합니다. 숫자와 스위치는 제자리에서 편집되고 텍스트와 ID는 읽기 전용이며 나머지는 트리에 있습니다. 클라우드 세이브(EA 앱, Steam)가 이전 파일을 되돌릴 수 있습니다. 먼저 게임을 종료하세요.
-
 Bellara
 = Bellara
 
@@ -36805,9 +36791,6 @@ Davrin
 
 Emmrich
 = 엠릭
-
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level
-= 게임 화면: 루크의 레벨, 경험치, 스킬 포인트와 세이브에 있는 동료의 스킬 포인트, 화폐와 제작 재료
 
 Harding
 = 하딩
@@ -38254,11 +38237,11 @@ Game screen: level and experience, skill points, money, Eridium, ammo and SDU le
 Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save.
 = 게임 화면: 레벨, 경험치, 스킬 포인트, 돈, Eridium, Seraph 크리스탈과 Torgue 토큰, 탄약과 탄약 SDU, 배낭과 은행 SDU(늘어나는 칸 수 포함), 무기 슬롯, 완료한 회차(True 및 Ultimate Vault Hunter Mode가 열림). 배낭과 은행의 장비: 각 아이템의 레벨 변경, 장착하지 않은 장비 제거, BL2(…) 장비 코드 복사, 코드로 장비 추가. 저장할 때 패킹과 체크섬을 다시 만듭니다.
 
-Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save.
-= 게임 화면: 레벨, 경험치, 스킬 포인트, 돈, Moonstone, 탄약과 탄약 SDU, 배낭과 은행 SDU(늘어나는 칸 수 포함), 무기 슬롯, 완료한 회차. 장비는 나열만 하며(레벨, 슬롯) 편집하지 않습니다. 저장할 때 패킹과 체크섬을 다시 만듭니다.
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BLOZ(…) gear codes and add gear from codes. Packing and checksums are redone on save.
+= 게임 화면: 레벨, 경험치, 스킬 포인트, 돈, Moonstone, 탄약과 탄약 SDU, 배낭과 은행 SDU(늘어나는 칸 수 포함), 무기 슬롯, 완료한 회차. 배낭과 은행의 장비: 각 아이템의 레벨 변경, 장착하지 않은 장비 제거, BLOZ(…) 장비 코드 복사, 코드로 장비 추가. 저장할 때 패킹과 체크섬을 다시 만듭니다.
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
-= 장비는 각 아이템의 시리얼(레벨과 그 검사값)에서 읽습니다. 이름은 게임의 부품 표가 필요해서 표시하지 않으며, Pre-Sequel 장비는 편집하지 않습니다.
+Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's {1}(…) code on the clipboard.
+= 장비는 각 아이템의 시리얼에서 읽습니다. 이름과 부품은 게임 자체의 표가 필요해서 표시하거나 바꾸지 않습니다. 레벨은 1부터 {0}까지이며 아이템 능력치도 함께 바뀝니다. 장착한 장비는 제거할 수 없습니다. 복사를 누르면 아이템의 {1}(…) 코드가 클립보드에 들어갑니다.
 
 Golden keys
 = 골든 열쇠
@@ -38287,14 +38270,17 @@ Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they a
 Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
 = 레벨, 경험치, 스킬 포인트, 돈, Eridium, 탄약, 탄약 SDU 레벨, 각 장비의 레벨을 바꿀 수 있고, 장비를 코드로 추가하거나 제거할 수 있습니다. 저장할 때 캐릭터 데이터를 다시 인코딩하고 체크섬(CRC-32와 SHA-1)을 기록합니다. 먼저 게임의 Steam Cloud를 끄세요. 그렇지 않으면 예전 세이브를 되돌릴 수 있습니다.
 
-Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
-= 레벨, 경험치, 스킬 포인트, 돈, Moonstone, 탄약, 탄약 SDU 레벨을 바꿀 수 있습니다. 저장할 때 캐릭터 데이터를 다시 인코딩하고 체크섬(CRC-32와 SHA-1)을 기록합니다. 무기와 아이템은 표시만 하고 편집하지 않습니다. 먼저 게임의 Steam Cloud를 끄세요. 그렇지 않으면 예전 세이브를 되돌릴 수 있습니다.
+Level, experience, skill points, money, Moonstone, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= 레벨, 경험치, 스킬 포인트, 돈, Moonstone, 탄약, 탄약 SDU 레벨, 각 장비의 레벨을 바꿀 수 있고, 장비를 코드로 추가하거나 제거할 수 있습니다. 저장할 때 캐릭터 데이터를 다시 인코딩하고 체크섬(CRC-32와 SHA-1)을 기록합니다. 먼저 게임의 Steam Cloud를 끄세요. 그렇지 않으면 예전 세이브를 되돌릴 수 있습니다.
 
 Manufacturer
 = 제조사
 
 Paste one or more codes, such as BL2(BwAAAAD…)
 = BL2(BwAAAAD…) 같은 코드를 하나 이상 붙여넣으세요
+
+Paste one or more codes, such as BLOZ(CgAAAAB…)
+= BLOZ(CgAAAAB…) 같은 코드를 하나 이상 붙여넣으세요
 
 Paste one or more codes, such as BL3(AwAAAAB…)
 = BL3(AwAAAAB…) 같은 코드를 하나 이상 붙여넣으세요
@@ -42769,9 +42755,6 @@ Frank's level, PP, money and the five level-up stats (the load screen's copy is 
 GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
 = GLOBALVARS.res: 스토리의 전역 플래그와 숫자(누구를 구했는지, 라이트 사이드와 다크 사이드 선택, 퀘스트 단계)를 게임의 이름 그대로 표시합니다. 값을 바꿔도 해당 장면은 다시 재생되지 않으며, 서로 모순되는 플래그는 이후 대화를 꼬이게 할 수 있습니다.
 
-Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's BL2(…) code on the clipboard.
-= 장비는 각 아이템의 시리얼에서 읽습니다. 이름과 부품은 게임의 데이터 표가 필요해 표시하거나 바꾸지 않습니다. 레벨은 1부터 {0}까지이며 아이템 능력치도 함께 바뀝니다. 장착 중인 장비는 삭제할 수 없습니다. 복사하면 아이템의 BL2(…) 코드가 클립보드에 담깁니다.
-
 Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. The checksum is updated when you save.
 = 길, 아이템, 중요 아이템, 모든 캐릭터와 소환수의 HP, MP, 능력치, 어빌리티, 오버드라이브, 몬스터 투기장 포획 수입니다. 체크섬은 저장할 때 갱신됩니다.
 
@@ -42840,6 +42823,108 @@ Genderless
 
 Alolan
 = 알로라
+
+A number is how many copies you own. Cards you don't have yet can be added, one copy each.
+= 숫자는 가지고 있는 장수입니다. 아직 없는 카드는 한 장씩 추가할 수 있습니다.
+
+Add missing Gwent cards
+= 없는 궨트 카드 추가
+
+Adds one copy of every card and leader you don't own yet.
+= 아직 없는 카드와 지도자를 한 장씩 추가합니다.
+
+Counts stop at the most one stack holds. Quest items and things that don't stack are shown only.
+= 개수는 한 묶음의 최대치까지입니다. 퀘스트 아이템과 겹쳐지지 않는 물건은 표시만 됩니다.
+
+Each piece's condition, up to 100. A ✓ marks what Geralt has equipped.
+= 각 장비의 상태이며 최대 100입니다. ✓는 게롤트가 착용 중인 장비입니다.
+
+Gwent cards
+= 궨트 카드
+
+No card is missing.
+= 없는 카드가 없습니다.
+
+Sets every weapon and armour piece Geralt carries to full condition.
+= 게롤트가 지닌 모든 무기와 방어구를 온전한 상태로 만듭니다.
+
+Things Geralt isn't carrying. Set how many to put in his bag when you save.
+= 게롤트가 가지고 있지 않은 물건입니다. 저장할 때 가방에 넣을 개수를 정하세요.
+
+Raises the crafting materials and alchemy ingredients Geralt carries to 100, the most one stack holds. Quest items are left alone.
+= 게롤트가 가진 제작 재료와 연금술 재료를 한 묶음의 최대치인 100개로 올립니다. 퀘스트 아이템은 그대로 둡니다.
+
+Alchemy ingredients
+= 연금술 재료
+
+Books and letters
+= 책과 편지
+
+Diagrams and recipes
+= 도면과 제조법
+
+Food and drink
+= 음식과 음료
+
+Horse gear and trophies
+= 말 장비와 전리품
+
+Potions, bombs and oils
+= 물약, 폭탄, 오일
+
+Runes and glyphs
+= 룬과 글리프
+
+Monsters
+= 괴물
+
+Nilfgaardian Empire
+= 닐프가드 제국
+
+Northern Realms
+= 북부 왕국
+
+Scoia'tael
+= 스코이아텔
+
+Skellige
+= 스켈리게
+
+Ability points are the ones not spent yet.
+= 능력 점수는 아직 쓰지 않은 점수입니다.
+
+Add materials
+= 재료 추가
+
+Cloth
+= 천
+
+Gold, power, influence, each party member's experience and ability points, and the crafting materials, research items and valuables in the inventory. Gear and schematics stay as they are.
+= 골드, 권력, 영향력, 각 파티원의 경험치와 능력 점수, 소지품의 제작 재료와 연구 물품, 귀중품입니다. 장비와 도면은 그대로 둡니다.
+
+Influence sets the Inquisition's rank. Perk points come with each rank, so add them here if you raise influence yourself.
+= 영향력은 인퀴지션의 등급을 정합니다. 퍽 포인트는 등급이 오를 때 받으므로 영향력을 직접 올렸다면 여기에서 더하세요.
+
+Inquisition
+= 인퀴지션
+
+Inquisitor
+= 인퀴지터
+
+Masterwork materials
+= 걸작 재료
+
+Materials you aren't carrying. Set how many to put in the inventory when you save.
+= 가지고 있지 않은 재료입니다. 저장할 때 소지품에 넣을 개수를 정하세요.
+
+Raises every crafting material in the inventory to 99, the most one stack holds. Research items and valuables are left alone.
+= 소지품의 모든 제작 재료를 한 묶음의 최대치인 99개로 올립니다. 연구 물품과 귀중품은 그대로 둡니다.
+
+Research and requisition items
+= 연구 및 조달 물품
+
+Rune and tonic ingredients
+= 룬과 강장제 재료
 
 # file notes, value warnings, read-only reasons
 A level above what the game expects can crash it or lock content. The allowed range shown is what the save file can hold, not what the game accepts.
@@ -43293,6 +43378,115 @@ These are the game's own variable names; values inside characters or other objec
 Ren'Py persistent data
 = Ren'Py 공유 데이터
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level goes up to 50. When you change it, change the level shown in the save list too, and set the experience that level starts at: 12,600 for level 10, 36,100 for 20, 69,600 for 30, 113,480 for 40 and 196,080 for 50. The companions' experience follows the same steps. Values the save doesn't hold yet aren't shown. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= Documents\BioWare\Dragon Age The Veilguard\save games의 <저장>.csav. 루크의 레벨은 50까지입니다. 레벨을 바꿀 때는 저장 목록에 표시되는 레벨도 바꾸고, 경험치를 그 레벨이 시작되는 값으로 맞추세요. 레벨 10은 12,600, 20은 36,100, 30은 69,600, 40은 113,480, 50은 196,080입니다. 동료의 경험치도 같은 단계를 따릅니다. 저장에 아직 없는 값은 표시되지 않습니다. 클라우드 저장(EA 앱, Steam)이 예전 파일을 되돌릴 수 있습니다. 먼저 게임을 종료하세요.
+
+Game screen: Rook's level, experience and skill points; the companions' experience, bonds and skill points; each faction's reputation and strength; currencies and crafting materials
+= 게임 화면: 루크의 레벨, 경험치, 기술 포인트, 동료의 경험치, 유대, 기술 포인트, 각 세력의 평판과 전력, 화폐와 제작 재료
+
+Companion experience
+= 동료 경험치
+
+Companion bonds
+= 동료와의 유대
+
+Faction reputation
+= 세력 평판
+
+Faction strength
+= 세력 전력
+
+Antivan Crows
+= Antivan Crows
+
+Grey Wardens
+= Grey Wardens
+
+Lords of Fortune
+= Lords of Fortune
+
+Mourn Watch
+= Mourn Watch
+
+Shadow Dragons
+= Shadow Dragons
+
+Veil Jumpers
+= Veil Jumpers
+
+# Dragon Age: Inquisition
+Dragon Age: Inquisition
+= Dragon Age: Inquisition
+
+Game screen: gold, power, influence, perk points and shards, each party member's experience and ability points, and the stack sizes of the crafting materials, research items and valuables in the inventory. Materials you don't have can be added.
+= 게임 화면: 골드, 권력, 영향력, 특전 포인트, 파편, 각 파티원의 경험치와 능력 포인트, 인벤토리의 제작 재료, 연구 아이템, 귀중품 개수. 없는 재료도 추가할 수 있습니다.
+
+# Titan Quest
+Masteries allowed
+= 허용된 마스터리 수
+
+Skill points bought back
+= 되산 기술 점수
+
+The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start.
+= 마스터리는 두 개까지 고를 수 있으며 두 번째는 레벨 8부터입니다. 기술 점수를 되살 때마다 다음 비용이 오르므로 0으로 하면 처음 가격으로 돌아갑니다.
+
+# Torchlight
+Torchlight character
+= Torchlight 캐릭터
+
+Very Hard
+= 매우 어려움
+
+Level, experience, gold, unspent points, the four stats, health, mana, and the potions and scrolls carried. This file has no checksum; values are changed in place.
+= 레벨, 경험치, 골드, 남은 포인트, 네 가지 능력치, 체력, 마나, 소지한 물약과 두루마리입니다. 이 파일에는 체크섬이 없으며 값은 그 자리에서 바뀝니다.
+
+How many potions and scrolls are in each stack, up to 20, by the name the save keeps for them.
+= 각 묶음에 든 물약과 두루마리의 수(최대 20)이며, 이름은 세이브에 적힌 그대로입니다.
+
+Game screen: level, experience, gold, difficulty, unspent points, the four stats, health, mana, and the potions and scrolls carried.
+= 게임 화면: 레벨, 경험치, 골드, 난이도, 남은 포인트, 네 가지 능력치, 체력, 마나, 소지한 물약과 두루마리.
+
+# Mass Effect 3
+Power upgrades
+= 파워 업그레이드
+
+Rank {0}
+= 랭크 {0}
+
+Not picked
+= 선택 안 함
+
+First upgrade
+= 첫 번째 업그레이드
+
+Second upgrade
+= 두 번째 업그레이드
+
+A power gains one of two upgrades at ranks 4, 5 and 6. Pick one for every rank it has reached. The save only numbers them, so look at the power in the game to see which is which.
+= 파워는 랭크 4, 5, 6에서 두 업그레이드 중 하나를 얻습니다. 도달한 랭크마다 하나를 고르세요. 세이브에는 번호만 있으므로 어느 것이 무엇인지는 게임의 파워 화면에서 확인하세요.
+
+# Mass Effect 3
+Spacer
+= 우주 출신
+
+Colonist
+= 개척지 출신
+
+Earthborn
+= 지구 출신
+
+War Hero
+= 전쟁 영웅
+
+Ruthless
+= 무자비
+
+# Divinity: Original Sin
+Game screen: each party member's attributes, unspent points, experience, vitality, gold and item stack sizes; the save package is unpacked and packed again
+= 게임 화면: 각 파티원의 능력치, 미사용 포인트, 경험치, 활력, 골드, 아이템 스택 크기. 세이브 패키지는 압축 해제 후 다시 압축합니다
+
 All differences
 = 모든 차이
 
@@ -43436,6 +43630,12 @@ Naninovel
 
 Twine
 = Twine
+# Borderlands (2009)
+Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Every weapon, shield, grenade mod and class mod is listed with its item level.
+= Documents\My Games\Borderlands\SaveData의 Save0001.sav 등(Enhanced 에디션은 Borderlands GOTY Enhanced\WillowGame\SaveData 아래에 보관): 레벨, 경험치, 스킬 포인트, 돈, 스킬 레벨, 탄약. 모든 무기, 방어막, 수류탄 모드, 클래스 모드를 아이템 레벨과 함께 표시합니다.
+
+Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
+= 게임 화면: 각 캐릭터 세이브의 레벨, 경험치, 스킬 포인트, 돈, 스킬 레벨, 탄약. 모든 무기, 방어막, 수류탄 모드, 클래스 모드를 아이템 레벨과 함께 표시합니다
 
 Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
 = 체크섬과 서명은 자동으로 다시 만들어집니다. 포켓몬의 레벨을 바꾸면 경험치와 능력치도 함께 바뀝니다. 본체에서 내보낸 파일(Checkpoint, JKSM, JKSV)이나 에뮬레이터의 파일을 사용하세요.

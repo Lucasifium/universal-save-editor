@@ -20,6 +20,10 @@ use std::io::{Read, Write};
 const MAGIC: &[u8] = b"<!--DAS";
 const HEADER: usize = 56;
 const SEED: u32 = 0xA018_471F;
+const MAX_LEVEL: i128 = 50;
+/// Where Rook's level is kept: a property, and a copy in the summary.
+const LEVEL: &str = "2062776528:Int32";
+const LEVEL_SHOWN: &str = "/Summary/projdata/level";
 
 fn crc(d: &[u8]) -> u32 {
     !super::crc32_raw(!SEED, d)
@@ -45,6 +49,8 @@ pub fn looks(d: &[u8]) -> bool {
 enum Kind {
     Bool,
     U32,
+    /// Stored in the same four bytes as `U32`; the property's name says it has a sign.
+    I32,
     U64,
     F32,
     F64,
@@ -54,7 +60,7 @@ impl Kind {
     fn width(self) -> usize {
         match self {
             Kind::Bool => 1,
-            Kind::U32 | Kind::F32 => 4,
+            Kind::U32 | Kind::I32 | Kind::F32 => 4,
             Kind::U64 | Kind::F64 => 8,
         }
     }
@@ -63,6 +69,7 @@ impl Kind {
         Ok(match self {
             Kind::Bool => vec![u8::from(v.as_bool().ok_or("must be on/off")?)],
             Kind::U32 => (int_in(v, 0, u32::MAX as i128, "this number")? as u32).to_le_bytes().to_vec(),
+            Kind::I32 => (int_in(v, i32::MIN as i128, i32::MAX as i128, "this number")? as i32).to_le_bytes().to_vec(),
             Kind::U64 => (int_in(v, 0, u64::MAX as i128, "this number")? as u64).to_le_bytes().to_vec(),
             Kind::F32 => (v.as_f64().filter(|f| f.is_finite()).ok_or("must be a number")? as f32).to_le_bytes().to_vec(),
             Kind::F64 => v.as_f64().filter(|f| f.is_finite()).ok_or("must be a number")?.to_le_bytes().to_vec(),
@@ -76,6 +83,8 @@ struct Leaf {
     part: usize,
     at: usize,
     kind: Kind,
+    /// Rook's level: 1 to 50.
+    level: bool,
 }
 
 #[derive(Clone, Debug)]
@@ -121,7 +130,11 @@ impl Backend for VgBackend {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        self.leaves.get(leaf).ok_or("missing value")?.kind.bytes(v).map(|_| ())
+        let l = self.leaves.get(leaf).ok_or("missing value")?;
+        if l.level {
+            int_in(v, 1, MAX_LEVEL, "the level")?;
+        }
+        l.kind.bytes(v).map(|_| ())
     }
 
     fn normalize(&self, leaf: usize, v: Value) -> Value {
@@ -313,11 +326,23 @@ impl Builder {
             Db::Leaf(v, at) => {
                 if let Some((at, kind)) = at {
                     self.editable.insert(ptr.to_string(), self.leaves.len());
-                    self.leaves.push(Leaf { part: self.part, at: *at, kind: *kind });
+                    self.leaves.push(Leaf { part: self.part, at: *at, kind: *kind, level: ptr == LEVEL_SHOWN });
                 }
                 v.clone()
             }
             Db::Other(v) => v.clone(),
+        }
+    }
+
+    /// A persistence property: a number named `…:Int32` can be below zero.
+    fn property(&mut self, d: &Db, ptr: &str, name: &str) -> Value {
+        match d {
+            Db::Leaf(v, Some((at, Kind::U32))) if name.ends_with(":Int32") => {
+                self.editable.insert(ptr.to_string(), self.leaves.len());
+                self.leaves.push(Leaf { part: self.part, at: *at, kind: Kind::I32, level: name.trim_start_matches(',') == LEVEL });
+                Value::from(v.as_u64().unwrap_or(0) as u32 as i32)
+            }
+            _ => self.plain(d, ptr),
         }
     }
 
@@ -361,7 +386,7 @@ impl Builder {
                                     let Db::Obj(x) = e else { continue };
                                     let (name, v) = &x[0];
                                     let pk = unique_key(&pm, name.trim_start_matches(','));
-                                    let val = self.plain(v, &child(&pp, &pk));
+                                    let val = self.property(v, &child(&pp, &pk), name);
                                     pm.insert(pk, val);
                                 }
                                 inst.insert("Properties".into(), Value::Object(pm));
@@ -496,10 +521,10 @@ pub(crate) mod tests {
         use T::*;
         let meta = enc(None, &O(vec![("version", I(30)), ("projdata", O(vec![("charname", S("Player")), ("level", I(12))])), ("playtime", I(98))]));
         let level = O(vec![(",2062776528:Int32", I(12))]);
-        let xp = O(vec![(",264381177:Int32", I(54_000))]);
+        let xp = O(vec![(",264381177:Int32", I(-7i32 as u32))]);
         let skills = O(vec![(",2271481620:Uint32", L(3))]);
         let inst = |id: u64, prop: T| O(vec![("DefinitionId", L(id)), ("Key", S("7:Registered:3237998318|0|0")), ("PropertyValueData", O(vec![("DefinitionProperties", A(vec![prop]))]))]);
-        let persistence = A(vec![inst(1576630552, level), inst(2027853126, xp), inst(1414565872, skills)]);
+        let persistence = A(vec![inst(1576630552, level), inst(1137295114, xp), inst(1414565872, skills)]);
         let server = O(vec![(
             "contributors",
             A(vec![
@@ -556,11 +581,17 @@ pub(crate) mod tests {
         doc.set("/Summary/projdata/level", Value::from(20)).unwrap();
         doc.set("/server/contributors/RPGPlayerExtent/currencies/0/value", Value::from(99_999u64)).unwrap();
         doc.set("/client/contributors/DifficultyOptions/hard", Value::Bool(true)).unwrap();
-        assert!(doc.set(lv, Value::from(-1)).is_err());
+        for bad in [-1, 0, 51] {
+            assert!(doc.set(lv, Value::from(bad)).is_err() && doc.set("/Summary/projdata/level", Value::from(bad)).is_err());
+        }
+        let xp = "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1137295114/Properties/264381177:Int32";
+        assert_eq!(doc.view.pointer(xp).unwrap(), -7, "Int32 properties have a sign");
+        doc.set(xp, Value::from(196_080)).unwrap();
         let out = doc.to_bytes().unwrap();
         let back = parse(&out).unwrap();
         assert_eq!(back.view.pointer(lv).unwrap(), 20);
         assert_eq!(back.view.pointer("/Summary/projdata/level").unwrap(), 20);
+        assert_eq!(back.view.pointer(xp).unwrap(), 196_080);
         assert_eq!(back.view.pointer("/server/contributors/RPGPlayerExtent/currencies/0/value").unwrap(), 99_999);
         assert_eq!(back.view.pointer("/client/contributors/DifficultyOptions/hard").unwrap(), true);
         assert_eq!(back.view.pointer("/server/contributors/RPGPlayerExtent/currencies/1/value").unwrap(), 20);
