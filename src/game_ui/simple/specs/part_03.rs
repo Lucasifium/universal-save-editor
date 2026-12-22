@@ -420,28 +420,6 @@ pub(super) const WORLDBOX: Spec = Spec {
     }],
 };
 
-// ------------------------------------------------------------------ Core Keeper
-
-pub(super) const CK_SKILLS: &[(&str, &str)] = &[("0", "Mining"), ("1", "Running"), ("2", "Melee"), ("3", "Vitality"), ("4", "Crafting"), ("5", "Range"), ("6", "Gardening"), ("7", "Fishing"), ("8", "Cooking"), ("9", "Magic"), ("10", "Summoning")];
-
-pub(super) const CK_ITEMS: &[(&str, &str)] = &[("37", "Galaxite Mining Pick"), ("38", "Galaxite Shovel"), ("52", "Iron Fishing Rod"), ("55", "Galaxite Fishing Rod"), ("65", "Galaxite Sledge"), ("110", "Torch"), ("210", "Locked Copper Chest"), ("212", "Copper Key"), ("300", "Wall Dirt Block"), ("327", "Wall Limestone Block"), ("1246", "Pet Prince Slime Blob"), ("1500", "Copper Ore"), ("1522", "Octarine Ore"), ("1610", "Wood"), ("1640", "Fiber"), ("1648", "Scrap Part"), ("3510", "Jelly Fish"), ("5041", "Rusty Spoon"), ("5042", "Green Kelp"), ("5044", "Amber Fish Egg"), ("6581", "Speeder Boat"), ("7900", "Milk"), ("8301", "Orb Lantern"), ("8322", "Octarine Shield"), ("8340", "Swift Feather"), ("8341", "Azeos Swift Feather"), ("8384", "Bait Octopus Boss"), ("8404", "Octarine Backpack"), ("8504", "Iron Helm"), ("8514", "Octarine Helm"), ("8523", "Galaxite Helm"), ("8614", "Octarine Breast Armor"), ("8623", "Galaxite Breast Armor"), ("8652", "Alien Tech Breast Armor"), ("8704", "Iron Pants Armor"), ("8708", "Octarine Pants Armor"), ("8717", "Galaxite Pants Armor"), ("8727", "Tamer Pants Armor"), ("8808", "Remedaisy Necklace"), ("8839", "Fang Necklace"), ("8850", "Clot Ring"), ("8855", "Ring Of Rock"), ("8859", "Sky Ring"), ("8861", "Petal Ring"), ("8862", "Mold Ring"), ("8907", "Slippery Slime Sword"), ("8908", "Galaxite Sword"), ("9002", "Small Bomb"), ("9112", "Blowpipe"), ("9114", "Octarine Bow"), ("9119", "Bubble Gun"), ("9400", "Healing Potion"), ("9404", "Greater Healing Potion"), ("9500", "Cooked Soup"), ("9502", "Cooked Salad"), ("9503", "Cooked Wrap"), ("9504", "Cooked Steak"), ("9509", "Cooked Fillet"), ("9513", "Cooked Pan Curry")];
-
-pub(super) const COREKEEPER: Spec = Spec {
-    name: "Core Keeper",
-    tab: "Character",
-    accent: (200, 140, 70),
-    kind: None,
-    markers: &["/characterGuid", "/skills", "/inventory"],
-    subtitle: "A character .json from AppData\\LocalLow\\Pugstorm\\Core Keeper\\Steam\\<id>\\saves. Skill experience, coins, health and inventory counts. Close the game before editing.",
-    tiles: &[("Ancient coins", "/coinAmount"), ("Max health", "/maxHealth")],
-    sections: &[],
-    lists: &[
-        List { title: "Skill experience", path: "/skills", shape: Shape::Array { id_key: "skillID", qty_keys: &["value"], empty: &[] }, names: CK_SKILLS, max: None },
-        List { title: "Inventory", path: "/inventory", shape: Shape::Array { id_key: "objectID", qty_keys: &["amount"], empty: &[] }, names: CK_ITEMS, max: None },
-    ],
-    tables: &[],
-};
-
 // ------------------------------------------------------------------ HoloCure
 
 pub(super) const HOLOCURE: Spec = Spec {
@@ -875,7 +853,7 @@ pub(super) const SMASH: Spec = Spec {
     accent: (230, 60, 60),
     kind: Some(crate::fmt::nintendo::SMASH_KIND),
     markers: &["/Main/Gold"],
-    subtitle: "A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.",
+    subtitle: "A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.",
     tiles: &[("Gold", "/Main/Gold"), ("SP", "/Spirits/SP")],
     sections: &[
         Section {
@@ -905,7 +883,14 @@ pub(super) const SMASH: Spec = Spec {
         },
     ],
     lists: &[],
-    tables: &[],
+    tables: &[Table {
+        title: "Fighters",
+        path: "/Fighters",
+        name: &[],
+        cols: &[("Unlocked", "/Unlocked")],
+        only: &[],
+        names: &[],
+    }],
 };
 
 pub(super) const MK7: Spec = Spec {

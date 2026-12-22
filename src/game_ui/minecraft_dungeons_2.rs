@@ -236,52 +236,55 @@ fn worn(ui: &mut Ui, cx: &mut GameCtx) {
     let level = attribute(cx, "Level").and_then(|p| cx.int(&p)).unwrap_or(1);
     let in_slot = |cx: &GameCtx, n: usize| cx.text(&format!("{BAG}/{n}/EquippedSlot")).unwrap_or_default();
     panel(ui, tr("Equipment"), |ui| {
-        egui::Grid::new("mcd2_worn").num_columns(2).striped(true).spacing([14.0, 5.0]).show(ui, |ui| {
-            for (i, (slot, kind, opens)) in SLOTS.into_iter().enumerate() {
-                let label = slot_name(i);
-                let holder = cx.get(BAG).and_then(Value::as_array).and_then(|b| b.iter().position(|e| e["EquippedSlot"] == slot));
-                let now = have.iter().find(|(n, _)| Some(*n) == holder).copied();
-                if let (Some(n), None) = (holder, now) {
-                    // An item this list doesn't know stays where it is.
-                    cx.label_as_is(ui, &label, &format!("{BAG}/{n}/EquippedSlot"));
-                    let id = cx.text(&format!("{BAG}/{n}/ItemData/TypeTag")).unwrap_or_default();
-                    ui.weak(id); // i18n-ok: an id from the save
-                    ui.end_row();
-                    continue;
-                }
-                match &now {
-                    Some((n, _)) => cx.label_as_is(ui, &label, &format!("{BAG}/{n}/EquippedSlot")),
-                    None => drop(ui.label(&label)), // i18n-ok: translated above
-                }
-                if level < opens && now.is_none() {
-                    ui.weak(trf("Opens at level {0}", &[&opens]));
-                    ui.end_row();
-                    continue;
-                }
-                let mut list = vec![(None, tr("Nothing").to_string())];
-                for (n, k) in have.iter().filter(|(n, k)| k.item.kind == kind && (now.is_some_and(|w| w.0 == *n) || in_slot(cx, *n) == "None")) {
-                    let mut name = described(cx, *n, k);
-                    let twins = list.iter().filter(|l| l.1 == name || l.1.starts_with(&format!("{name} ("))).count();
-                    if twins > 0 {
-                        name = format!("{name} ({})", twins + 1);
+        row_columns(ui, 420.0, SLOTS.len(), |ui, range, col| {
+            let wide = (ui.available_width() * 0.55).min(260.0);
+            super::row_grid(ui, ("mcd2_worn", col), [14.0, 5.0], wide).striped(true).show(ui, |ui| {
+                for (i, (slot, kind, opens)) in SLOTS.into_iter().enumerate().skip(range.start).take(range.len()) {
+                    let label = slot_name(i);
+                    let holder = cx.get(BAG).and_then(Value::as_array).and_then(|b| b.iter().position(|e| e["EquippedSlot"] == slot));
+                    let now = have.iter().find(|(n, _)| Some(*n) == holder).copied();
+                    if let (Some(n), None) = (holder, now) {
+                        // An item this list doesn't know stays where it is.
+                        cx.label_as_is(ui, &label, &format!("{BAG}/{n}/EquippedSlot"));
+                        let id = cx.text(&format!("{BAG}/{n}/ItemData/TypeTag")).unwrap_or_default();
+                        ui.weak(id); // i18n-ok: an id from the save
+                        ui.end_row();
+                        continue;
                     }
-                    list.push((Some(*n), name));
-                }
-                list[1..].sort_by(|a, b| a.1.cmp(&b.1));
-                let was = list.iter().find(|l| l.0 == now.map(|w| w.0)).map_or(String::new(), |l| l.1.clone());
-                let names: Vec<String> = list.iter().map(|l| l.1.clone()).collect();
-                if let Some(to) = choice_editor_named(ui, slot, &was, &names, 260.0, &label) {
-                    if let Some(l) = list.iter().find(|l| to == l.1.as_str() && l.1 != was) {
-                        if let Some((n, _)) = now {
-                            cx.set(&format!("{BAG}/{n}/EquippedSlot"), json!("None"));
+                    match &now {
+                        Some((n, _)) => cx.label_as_is(ui, &label, &format!("{BAG}/{n}/EquippedSlot")),
+                        None => drop(ui.label(&label)), // i18n-ok: translated above
+                    }
+                    if level < opens && now.is_none() {
+                        ui.weak(trf("Opens at level {0}", &[&opens]));
+                        ui.end_row();
+                        continue;
+                    }
+                    let mut list = vec![(None, tr("Nothing").to_string())];
+                    for (n, k) in have.iter().filter(|(n, k)| k.item.kind == kind && (now.is_some_and(|w| w.0 == *n) || in_slot(cx, *n) == "None")) {
+                        let mut name = described(cx, *n, k);
+                        let twins = list.iter().filter(|l| l.1 == name || l.1.starts_with(&format!("{name} ("))).count();
+                        if twins > 0 {
+                            name = format!("{name} ({})", twins + 1);
                         }
-                        if let Some(n) = l.0 {
-                            cx.set(&format!("{BAG}/{n}/EquippedSlot"), json!(slot));
+                        list.push((Some(*n), name));
+                    }
+                    list[1..].sort_by(|a, b| a.1.cmp(&b.1));
+                    let was = list.iter().find(|l| l.0 == now.map(|w| w.0)).map_or(String::new(), |l| l.1.clone());
+                    let names: Vec<String> = list.iter().map(|l| l.1.clone()).collect();
+                    if let Some(to) = choice_editor_named(ui, slot, &was, &names, wide, &label) {
+                        if let Some(l) = list.iter().find(|l| to == l.1.as_str() && l.1 != was) {
+                            if let Some((n, _)) = now {
+                                cx.set(&format!("{BAG}/{n}/EquippedSlot"), json!("None"));
+                            }
+                            if let Some(n) = l.0 {
+                                cx.set(&format!("{BAG}/{n}/EquippedSlot"), json!(slot));
+                            }
                         }
                     }
+                    ui.end_row();
                 }
-                ui.end_row();
-            }
+            });
         });
         ui.weak(tr("Only items you carry are listed."));
     });

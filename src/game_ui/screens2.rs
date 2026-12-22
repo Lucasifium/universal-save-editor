@@ -1636,7 +1636,7 @@ pub fn diablo2_stash(ui: &mut Ui, cx: &mut GameCtx) {
     ui.weak(tr("The shared gold is kept on the first tab; the game allows at most 2,500,000."));
 }
 
-// ------------------------------------------------------------------ Final Fantasy VII (PC)
+// ------------------------------------------------------------------ Final Fantasy VII (PC and PlayStation)
 
 pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(60, 110, 180);
@@ -1660,6 +1660,7 @@ pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
     let loc = cx.text(&format!("{base}/Location")).unwrap_or_default();
     hero(ui, accent, "Final Fantasy VII", &format!("{loc}  \u{00B7}  {}", trf("{0} played", &[&format!("{}:{:02}", secs / 3600, secs / 60 % 60)])), |ui| {
         cx.tile(ui, "Gil", &format!("{base}/Gil"), accent);
+        cx.tile(ui, "GP", &format!("{base}/GP"), accent);
         cx.tile(ui, "Play time (seconds)", &format!("{base}/Play time (seconds)"), accent);
     });
     let party = format!("{base}/Party");
@@ -1713,6 +1714,23 @@ pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
             });
             ui.weak(tr("Each character can hold only their own weapons."));
         }
+        let limits: Vec<String> = match cx.get(&at("Limit breaks")) {
+            Some(Value::Object(m)) => m.keys().cloned().collect(),
+            _ => vec![],
+        };
+        if !limits.is_empty() {
+            ui.add_space(6.0);
+            ui.label(RichText::new(tr("Limit breaks")).strong());
+            super::fit_grid(ui, ("ff7_limits", t, c), 4, [14.0, 4.0]).show(ui, |ui| {
+                for pair in limits.chunks(2) {
+                    for n in pair {
+                        ui.label(n.as_str());
+                        cx.cell(ui, &join(&at("Limit breaks"), n), 56.0);
+                    }
+                    ui.end_row();
+                }
+            });
+        }
         for list in [crate::i18n::tx("Weapon materia"), crate::i18n::tx("Armor materia")] {
             let slots: Vec<String> = match cx.get(&at(list)) {
                 Some(Value::Object(m)) => m.keys().cloned().collect(),
@@ -1746,7 +1764,20 @@ pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
             let q = filter_box(ui, "ff7_items_q", tr("e.g. potion"));
             let shown: Vec<(String, String)> = items.into_iter().filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
             egui::ScrollArea::vertical().show_list(ui, ("ff7_items", t), 320.0, |ui| value_rows(ui, cx, "ff7_items_grid", &shown));
-            ui.weak(tr("Items, weapons, armor and accessories you already carry, up to 99 of each."));
+            ui.weak(tr("Up to 99 of each. Give something a count to put it in the bag."));
+        });
+    }
+    let chocobos = rows(cx, &format!("{base}/Chocobos"));
+    if !chocobos.is_empty() {
+        panel(ui, "Chocobos", |ui| {
+            let names: Vec<String> = chocobos.iter().map(|(n, _)| trf("Stable {0}", &[&n.rsplit(' ').next().unwrap_or(n)])).collect();
+            let c = tabs(ui, &format!("ff7_chocobo{t}"), &names);
+            let Some((_, p)) = chocobos.get(c) else { return };
+            super::row_grid(ui, ("ff7_chocobos", t, c), [14.0, 4.0], 100.0).show(ui, |ui| {
+                for k in ["Color", "Gender", "Rating", "Speed", "Max speed", "Sprint speed", "Max sprint speed", "Stamina", "Intelligence", "Races won"] {
+                    cx.grid_row(ui, k, &join(p, k), 130.0);
+                }
+            });
         });
     }
     let list = rows(cx, &format!("{base}/Materia"));
@@ -1809,9 +1840,44 @@ pub fn ff7_remake(ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
         });
-        ui.weak(tr("Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes."));
+        if game.contains("Rebirth") {
+            ui.weak(tr("Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes."));
+        } else {
+            ui.weak(tr("The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes."));
+        }
     });
+    ff7r_weapons(ui, cx);
     ff7r_inventory(ui, cx);
+}
+
+/// FF7 Remake: which weapons the party has, and the missing ones to add.
+fn ff7r_weapons(ui: &mut Ui, cx: &mut GameCtx) {
+    let all: Vec<(String, String, String)> = keys_of(cx, "/Weapons")
+        .into_iter()
+        .flat_map(|who| {
+            let p = join("/Weapons", &who);
+            keys_of(cx, &p).into_iter().map(|w| (who.clone(), join(&p, &w), w)).collect::<Vec<_>>()
+        })
+        .collect();
+    if all.is_empty() {
+        return;
+    }
+    panel(ui, "Weapons", |ui| {
+        egui::Grid::new("ff7r_weapons").num_columns(3).striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
+            crate::widgets::header_row(ui, "ff7r_weapons", ["Character", "Weapon", ""].map(crate::i18n::tr_any));
+            for (who, p, name) in &all {
+                ui.label(who); // i18n-ok: a name from the save
+                ui.label(name); // i18n-ok: a name from the save
+                if cx.text(p).as_deref() == Some("Owned") {
+                    ui.label(tr("Owned"));
+                } else {
+                    cx.compact(ui, p, 100.0);
+                }
+                ui.end_row();
+            }
+        });
+        ui.weak(tr("An added weapon has no upgrades and empty materia slots, like one you just found."));
+    });
 }
 
 /// FF7 Remake / Rebirth: owned materia (level, AP, remove) and materia to add.
@@ -1831,7 +1897,7 @@ fn ff7r_materia(ui: &mut Ui, cx: &mut GameCtx) {
                     ui.label(m.as_str());
                     cx.compact(ui, &join(&p, "Level"), 40.0);
                     cx.compact(ui, &join(&p, "AP"), 70.0);
-                    ui.label(cx.text(&join(&p, "Equipped")).unwrap_or_default());
+                    ui.label(if cx.text(&join(&p, "Equipped")).as_deref() == Some("Yes") { tr("Yes") } else { "" });
                     let rm = join("/Remove materia", m);
                     if cx.get(&rm).is_some() {
                         cx.compact(ui, &rm, 100.0);
@@ -1843,7 +1909,7 @@ fn ff7r_materia(ui: &mut Ui, cx: &mut GameCtx) {
             });
         });
         crate::widgets::sticky_headers(ui, "ff7r_materia", area.inner_rect);
-        ui.weak(tr("Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. In Rebirth, level and AP can be changed up to the materia's top level."));
+        ui.weak(tr("Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. Level and AP go up to the materia's top level. In Remake, AP counts from the last level, so it stays below what the next level takes."));
     });
     let add = "/Add materia";
     let kinds = keys_of(cx, add);
@@ -1868,6 +1934,27 @@ fn ff7r_materia(ui: &mut Ui, cx: &mut GameCtx) {
     });
 }
 
+/// The name of an inventory category in the language in use.
+fn ff7r_group(name: &str) -> &str {
+    match name {
+        "Items" => tr("Items"),
+        "Key items" => tr("Key items"),
+        "Armor" => tr("Armor"),
+        "Accessories" => tr("Accessories"),
+        "Music" => tr("Music"),
+        "Materials" => tr("Materials"),
+        "Currencies" => tr("Currencies"),
+        "Outfits" => tr("Outfits"),
+        "Transmuter chips" => tr("Transmuter chips"),
+        "Folios and manuscripts" => tr("Folios and manuscripts"),
+        "Chocobo gear" => tr("Chocobo gear"),
+        "Queen's Blood cards" => tr("Queen's Blood cards"),
+        "Treasure Trove" => tr("Treasure Trove"),
+        "Other" => tr("Other"),
+        _ => name,
+    }
+}
+
 /// FF7 Remake / Rebirth: the inventory by category (amounts, remove) and items to add.
 fn ff7r_inventory(ui: &mut Ui, cx: &mut GameCtx) {
     let groups = keys_of(cx, "/Inventory");
@@ -1875,7 +1962,7 @@ fn ff7r_inventory(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     panel(ui, "Inventory", |ui| {
-        let labels: Vec<String> = groups.iter().map(|g| format!("{g} ({})", keys_of(cx, &join("/Inventory", g)).len())).collect();
+        let labels: Vec<String> = groups.iter().map(|g| format!("{} ({})", ff7r_group(g), keys_of(cx, &join("/Inventory", g)).len())).collect();
         let t = tabs(ui, "ff7r_inv_tab", &labels);
         let g = &groups[t.min(groups.len() - 1)];
         let q = filter_box(ui, "ff7r_inv", tr("e.g. Potion, Bangle"));
@@ -1914,7 +2001,8 @@ fn ff7r_inventory(ui: &mut Ui, cx: &mut GameCtx) {
                 continue;
             }
             let chosen = rows.iter().filter(|(_, p)| cx.text(p).is_some_and(|v| v != "Don't add")).count();
-            let title = if chosen > 0 { trf("{0} ({1}, {2} to add)", &[c, &rows.len(), &chosen]) } else { format!("{c} ({})", rows.len()) };
+            let name = ff7r_group(c);
+            let title = if chosen > 0 { trf("{0} ({1}, {2} to add)", &[&name, &rows.len(), &chosen]) } else { format!("{name} ({})", rows.len()) };
             egui::CollapsingHeader::new(title).id_salt(("ff7r_add", c.as_str())).default_open(!q.is_empty()).show(ui, |ui| {
                 value_rows(ui, cx, &format!("ff7r_add_{c}"), &rows);
             });
@@ -2349,145 +2437,6 @@ pub fn cyberpunk(ui: &mut Ui, cx: &mut GameCtx) {
             _ => {}
         }
         ui.weak(tr("Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out."));
-    });
-}
-
-// ------------------------------------------------------------------ Kenshi
-
-pub fn kenshi(ui: &mut Ui, cx: &mut GameCtx) {
-    let accent = Color32::from_rgb(170, 130, 80);
-    hero(ui, accent, "Kenshi", "Your faction", |ui| {
-        cx.tile(ui, "Cats", "/Player/Money (cats)", accent);
-    });
-    ui.weak(tr("Each squad's characters (attributes, skills, health) are in the save's platoon folder: open the file named after your faction, such as platoon\\Nameless_0.platoon, for its Squad screen."));
-}
-
-fn kenshi_keys(cx: &GameCtx, p: &str) -> Vec<String> {
-    match cx.get(p) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
-}
-
-/// Every attribute and skill of one member to 100 (the game's own cap).
-fn kenshi_max(cx: &mut GameCtx, base: &str) -> usize {
-    let mut n = 0;
-    for group in ["Attributes", "Skills"] {
-        let g = join(base, group);
-        for k in kenshi_keys(cx, &g) {
-            let p = join(&g, &k);
-            if cx.can_edit(&p) && cx.num(&p).is_some_and(|v| v < 100.0) {
-                cx.set(&p, Value::from(100.0));
-                n += 1;
-            }
-        }
-    }
-    n
-}
-
-pub fn kenshi_squad(ui: &mut Ui, cx: &mut GameCtx) {
-    let accent = Color32::from_rgb(170, 130, 80);
-    let members = kenshi_keys(cx, "/Members");
-    let player = cx.flag("/Squad/Player's squad");
-    let sub = if player { "Your squad" } else { "A squad of another faction" };
-    hero(ui, accent, "Kenshi", sub, |ui| {
-        fact(ui, "Members", &members.len().to_string(), accent);
-        if super::quick_button(ui, tr("Max everyone's stats"), tr("Every attribute and skill of every member in this file to 100, the most the game allows.")) {
-            for m in &members {
-                kenshi_max(cx, &join("/Members", m));
-            }
-        }
-    });
-    if members.is_empty() {
-        return;
-    }
-    let t = tabs(ui, "kenshi_squad", &members);
-    let base = join("/Members", &members[t]);
-    let mut line = vec![];
-    if cx.flag(&join(&base, "Squad leader")) {
-        line.push(tr("Squad leader"));
-    }
-    if !cx.flag(&join(&base, "Player's")) {
-        line.push(tr("Not in your faction"));
-    }
-    if !line.is_empty() {
-        ui.weak(line.join("  \u{00B7}  "));
-    }
-    let attrs = join(&base, "Attributes");
-    let skills = join(&base, "Skills");
-    columns(ui, 360.0, 2, |ui, i| {
-        if i == 0 {
-            panel(ui, "Attributes", |ui| {
-                for k in kenshi_keys(cx, &attrs) {
-                    // cap: Kenshi stats stop at 100
-                    cx.capped_attribute(ui, &k, &join(&attrs, &k), 100.0, accent);
-                }
-                if ui.button(tr("Max this character")).on_hover_text(tr("Every attribute and skill to 100.")).clicked() {
-                    kenshi_max(cx, &base);
-                }
-            });
-            kenshi_health(ui, cx, &base);
-        } else {
-            panel(ui, "Skills", |ui| {
-                for k in kenshi_keys(cx, &skills) {
-                    // cap: Kenshi stats stop at 100
-                    cx.capped_attribute(ui, &k, &join(&skills, &k), 100.0, accent);
-                }
-                ui.weak(tr("0\u{2013}100. Skills never trained sit a little below zero; the game levels them up from there."));
-            });
-        }
-    });
-}
-
-fn kenshi_health(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
-    let health = join(base, "Health");
-    let parts = kenshi_keys(cx, &health);
-    if parts.is_empty() {
-        return;
-    }
-    let limbs = join(base, "Limbs");
-    panel(ui, "Health", |ui| {
-        egui::Grid::new(("kenshi_hp", base)).num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
-            for p in &parts {
-                cx.grid_row(ui, p, &join(&health, p), 90.0);
-            }
-            let cond = join(base, "Condition");
-            for k in kenshi_keys(cx, &cond) {
-                cx.grid_row(ui, &k, &join(&cond, &k), 90.0);
-            }
-        });
-        ui.horizontal_wrapped(|ui| {
-            let status = join(base, "Status");
-            for k in kenshi_keys(cx, &status) {
-                cx.chip(ui, &k, &join(&status, &k), Color32::from_rgb(190, 70, 60));
-            }
-        });
-        // A part's most health comes from the race in the game's data, not from the save, so
-        // there is no "full health" to fill up to here: parts are typed in.
-        let tip = tr("Clears dead, unconscious, coma and incapacitated and ends bleeding. Raise any part below zero above it too, or the character falls again.");
-        if ui.button(tr("Revive")).on_hover_text(tip).clicked() {
-            let bleed = join(&join(base, "Condition"), "Bleeding");
-            if cx.num(&bleed).is_some_and(|v| v > 0.0) {
-                cx.set(&bleed, Value::from(0.0));
-            }
-            let status = join(base, "Status");
-            for k in kenshi_keys(cx, &status) {
-                if cx.flag(&join(&status, &k)) {
-                    cx.set(&join(&status, &k), Value::Bool(false));
-                }
-            }
-        }
-        ui.weak(tr("Each part's health. The game keeps the most a part can have in its race data, not in the save, so it isn't shown here; healthy humans have the same value on every part."));
-        let limb_names = kenshi_keys(cx, &limbs);
-        if !limb_names.is_empty() {
-            ui.add_space(6.0);
-            egui::Grid::new(("kenshi_limbs", base)).num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
-                for l in &limb_names {
-                    cx.grid_row(ui, l, &join(&limbs, l), 110.0);
-                }
-            });
-            ui.weak(tr("A lost limb also needs its health above zero to come back. Robotic limbs are read from very few saves."));
-        }
     });
 }
 

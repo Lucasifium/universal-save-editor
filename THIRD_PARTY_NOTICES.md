@@ -139,10 +139,16 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Megabonk-Save-Decryptor (Megabonk save key and IV; facts only)](https://github.com/GuardianN06/Megabonk-Save-Decryptor) | GuardianN06 | facts only (key and layout), credited |
 | [Eiyuden-Chronicle-Save-Editor (Eiyuden Chronicle save key and IV; facts only)](https://github.com/TheSparda/Eiyuden-Chronicle-Save-Editor) | TheSparda | facts only (key and layout), credited |
 | [SuikodenSaveDecrypter (Suikoden I & II HD save encryption, ported)](https://github.com/d3xMachina/SuikodenSaveDecrypter) | d3xMachina | MIT |
+| [Types-of-Mania (Trials of Mana item order, limits and effects; facts only)](https://github.com/seiyria/Types-of-Mania) and the item list of the [Mana Wiki](https://mana.fandom.com/wiki/Items_in_Trials_of_Mana) (item names) | seiyria; Mana Wiki contributors | facts only, no code copied, credited |
+| [triangle-strategy-save-editor (Triangle Strategy save layout, item and character names; facts only)](https://github.com/ShaneQi/triangle-strategy-save-editor) | ShaneQi | facts only, no code copied, credited |
+| [suisaveeditor (Suikoden I & II HD Remaster item, rune and character numbers and names)](https://github.com/faospark/suisaveeditor) | faospark | MIT (Copyright (c) 2025 faospark) |
+| [Suikoden-HD-Remaster-Save-Editor (Suikoden I & II HD Remaster item kinds, warehouse layout and limits)](https://github.com/nintendogamer15/Suikoden-HD-Remaster-Save-Editor) | nintendogamer15 and contributors | 0BSD |
+| [suikoden_ref (Suikoden I & II HD Remaster number tables; facts only)](https://github.com/asilverthorn/suikoden_ref) | asilverthorn | facts only, no code copied, credited |
 | [game-bounty-of-one-save-editor (Bounty of One XOR key)](https://github.com/n0isy/game-bounty-of-one-save-editor) | n0isy | MIT |
 | [idle-slayer-editor (Idle Slayer XOR phrase; facts only)](https://github.com/Tocdor-creator/idle-slayer-editor) | Tocdor-creator | facts only, credited |
 | [cloverpit-save-editor (CloverPit password and key derivation, ported)](https://github.com/jexxme/cloverpit-save-editor), with [Serialize-Deserialize-Save-CloverPit](https://github.com/mikhael-coder/Serialize-Deserialize-Save-CloverPit) (MIT) | jexxme; mikhael-coder | GPL-3.0; MIT |
 | [FantasianND-Save-Editor (FANTASIAN Neo Dimension save format, key and IV, ported)](https://github.com/mathcodergamer/FantasianND-Save-Editor), with [Fantasian-Save-Transfer](https://github.com/RobThePCGuy/Fantasian-Save-Transfer) | mathcodergamer; RobThePCGuy | GPL-3.0 |
+| [TLR-Save-Editor (The Last Remnant item table and item names, ported)](https://github.com/Balfik/TLR-Save-Editor) | Balfik | MIT |
 | [kh3-save-editor (Kingdom Hearts III save encryption, key, checksums, field positions and item names, ported; its test vectors used for checks)](https://github.com/thirteenth-order/kh3-save-editor) | thirteenth-order | GPL-3.0 |
 | [rf4s_pc_saveedit (Rune Factory 4 Special save layout, CRC span and value limits)](https://github.com/rikimtasu/rf4s_pc_saveedit) | rikimtasu | GPL-3.0 |
 | [ac8-save-editor (Ace Combat 8 packed data layout and checksum salt)](https://github.com/RivaTesu/ac8-save-editor) | RivaTesu | MIT |
@@ -151,6 +157,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [stellar-blade-all-in-one (Stellar Blade EVAS envelope and its CRC-32)](https://github.com/birxx284/stellar-blade-all-in-one) | birxx284 | Apache-2.0 |
 | [sblade-explorer (Stellar Blade item names)](https://github.com/perillaroc/sblade-explorer) | perillaroc | Apache-2.0 |
 | [silksong-webweaver (Hollow Knight: Silksong tool, journal, map and station names by id)](https://github.com/alleriaJY/silksong-webweaver) | alleriaJY | GPL-3.0 |
+| [Trails Save Editor (Trails from Zero, Trails through Daybreak, Trails beyond the Horizon and Trails in the Sky save format notes)](https://github.com/Kolendi7/Trails-Save-Editor) | Kolendi | MIT |
+| [kiseki_ce (Trails into Reverie, Trails through Daybreak, Trails beyond the Horizon, Trails in the Sky and Tokyo Xanadu item lists)](https://github.com/eArmada8/kiseki_ce) | eArmada8 | GPL-3.0 |
+| [Cold-Steel-IV-Save-Editor, and its editors for Cold Steel II and III (where the bags are in the save)](https://github.com/Sqzzzzzzz/Cold-Steel-IV-Save-Editor) | CS3 Inventory Editor contributors | MIT |
 | [TrailsintheSky1stChapter (Trails in the Sky 1st Chapter save checksum and field positions)](https://github.com/turtle-insect/TrailsintheSky1stChapter) | turtle-insect | GPL-3.0 |
 | LZARI (the compression in Action Replay Max saves, ported) | Haruhiko Okumura; memory-buffer version by Luigi Auriemma and Wesley Castro | free use, as its author states |
 | [save-decrypters (per-game test vectors used for checks only)](https://github.com/bucanero/save-decrypters) | Damian Parrino (bucanero) and contributors | GPL-3.0-or-later |
@@ -238,9 +247,21 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [game-tools-collection (Octopath Traveler II character and job ids; Golden Sun Djinn counts and file-select totals; Final Fantasy X ability, overdrive, item, key item and Monster Arena layout and names; Super Mario 64, Mario Kart 64, GoldenEye 007, Banjo-Kazooie, Ocarina of Time, Super Smash Bros., F-Zero X, Mystical Ninja Starring Goemon, Goemon's Great Adventure, Gex 64 (with the Controller Pak reader and Gex password coding), Super Mario Sunshine, Luigi's Mansion, The Wind Waker, Super Metroid and A Link to the Past and Final Fantasy VI (SNES) and Chrono Trigger (SNES) and Secret of Mana (SNES) and Mystic Quest (SNES) and Oracle of Ages and Seasons (Game Boy Color) save layouts and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Kingdom Hearts: Chain of Memories save layout)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [Fire Emblem Save Editor (Fire Emblem Engage save layout, game tables and English names, ported)](https://github.com/mjsxi/fe-save-editor) | mjsxi | GPL-3.0 |
+| [Bloodborne-save-editor (Bloodborne save layout, items and weapons)](https://github.com/Noxde/Bloodborne-save-editor) | Noxde | GPL-3.0 |
+| [MHGU Save Editor (Monster Hunter Generations Ultimate save layout, Hunter Rank steps, item groups and charm tables)](https://github.com/Scrimas/MHGU-Save-editor) | Scrimas | GPL-3.0 |
+| [MHGU Toolbox (Monster Hunter Generations Ultimate item names)](https://github.com/jvrs-0/MHGU-TOOLBOX) | Jvrs._ | GPL-3.0 |
+| [MHGen Database (Monster Hunter Generations Ultimate item and skill names)](https://github.com/gatheringhallstudios/MHGenDatabase) | DavianCorp and Gathering Hall Studios | MIT |
+| [mario-odyssey-save-editor (Super Mario Odyssey Power Moon and outfit names)](https://github.com/anorum/mario_odyssey_save_editor) | anorum | MIT |
+| [SuperMarioOdysseyArchipelago (Super Mario Odyssey Power Moon ids)](https://github.com/CraftyBoss/SuperMarioOdysseyArchipelago) | CraftyBoss | MIT |
+| [MDSaveEditor (Metroid Dread save layout and ability names)](https://github.com/KhaosVoid/MDSaveEditor) | KhaosVoid | BSD-3-Clause |
+| [Kirby Forgotten Land Save Editor (Kirby and the Forgotten Land value names)](https://github.com/Yeet2121/kirby-forgotten-land-sw1-2-save-editor) | Yeet2121 | free for any use |
 | [game-tools-collection (Fire Emblem: The Blazing Blade save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (Fire Emblem: Path of Radiance save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (Final Fantasy VII and Final Fantasy IX PlayStation save layouts)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (Persona 3 and Persona 3 FES save layouts and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Advance Wars save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
-| [game-tools-collection (Castlevania: Aria of Sorrow save layout)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (save layouts, names and sums of The Legend of Zelda: Link's Awakening, Donkey Kong Country 1 to 3, Wario Land 1 to 4, Sonic Advance 1 to 3, Kirby's Adventure, Skies of Arcadia Legends, Resident Evil Zero, Super Smash Bros. Brawl, Mario Party 1 and 2, Shining Force, Diddy Kong Racing and Pokémon Trading Card Game)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (Castlevania: Circle of the Moon, Harmony of Dissonance, Aria of Sorrow, Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia save layouts, names and sums; the Castlevania collections)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Paper Mario: The Thousand-Year Door save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Super Mario RPG save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [DQ11_NS (Dragon Quest XI S save key and field positions)](https://github.com/turtle-insect/DQ11_NS) | turtle-insect | GPL-3.0 |
@@ -290,6 +311,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [FileDBReader (Anno FileDB / BBDom layout; facts, no code)](https://github.com/anno-mods/FileDBReader) | anno-mods | facts only (no licence file; no code used) |
 | [RDAExplorer (Anno RDA 2.2 archive layout; facts, no code)](https://github.com/lysannschlegel/RDAExplorer) | lysannschlegel | facts only (no licence file; no code used) |
 | [astroneer-save (Astroneer container: magic, sizes and the 4 KiB zlib window; facts, no code)](https://github.com/NotFabii/astroneer-save-editor) | NotFabii | MIT |
+| [ark-savegame-toolkit (ARK: Survival Evolved world and character file layout)](https://github.com/Qowyn/ark-savegame-toolkit) | Roland Firmont | MIT |
+| [core-keeper-save-editor (Core Keeper item list, talents and slots)](https://github.com/halilbahar/core-keeper-save-editor) | Halil Bahar | GPL-3.0 |
+| [Core-Keeper-Save-Editor (Core Keeper level curve and world session)](https://github.com/YuYue71/Core-Keeper-Save-Editor) | YuYue71 | MIT |
 | [astroneer-viewer (Astroneer level layout)](https://github.com/dcversus/astroneer-viewer) | dcversus | GPL-3.0 |
 | [satisfactory-file-parser (Satisfactory save chunk layout, levels, object headers and property tags; facts, no code)](https://github.com/etothepii4/satisfactory-file-parser) | etothepii4 | MIT |
 | [SatisfactoryTools (Satisfactory item names, stack sizes, fluid and radioactive flags; facts from its game data, no code or images)](https://github.com/greeny/SatisfactoryTools) | greeny | MIT |
@@ -339,6 +363,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Yurei (Phasmophobia save values: prestige and its badge)](https://github.com/AbstractUmbra/Yurei) | AbstractUmbra | facts only (value names), credited |
 | [jomini (Paradox binary save layout: lexeme ids, number encodings, the `SAV` header and Europa Universalis V's string table)](https://github.com/rakaly/jomini) | Nick Babcock | MIT |
 | [CEParser (field ids for the Europa Universalis IV, Hearts of Iron IV and Crusader Kings II values the game screens show)](https://github.com/wbudz/CEParser) | Witold Budziszewski | MIT |
+| [FF7R Save Editor (Final Fantasy VII Remake weapon records and names, materia levels and AP)](https://github.com/0x697A756B69/ff7r-save-editor) | FF7R Save Editor contributors | Apache-2.0 |
 | [Kingdom Save Editor (Final Fantasy VII Remake item names, inventory layout; Persona 5 Royal Persona, skill and trait names)](https://github.com/Xeeynamo/KingdomSaveEditor) | Luciano Ciccariello and contributors | GPL-3.0-or-later |
 | [P5RSaveEditor (Persona 5 Royal English item names, item lists, Confidant and social stat layout)](https://github.com/e7mi/P5RSaveEditor), item data from [change-of-heart](https://github.com/j0nnyDiGITAL/change-of-heart) | P5R Save Editor contributors; j0nny DiGITAL | MIT |
 | [FF7 Rebirth Save Editor (Final Fantasy VII Rebirth item IDs, names and inventory types; facts only, no code)](https://ff-7-rebirth-save-editor.vercel.app/) | its author | facts only (file layouts, ids and names), credited |
@@ -350,7 +375,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [total-war-save-parser, EsfLib and RPFM (Total War ESF layout)](https://github.com/Frodo45127/rpfm) | Frodo45127 | MIT |
 | [ysf-save-tools and ysnacci (Ys: The Oath in Felghana cipher and field layout, ported)](https://github.com/geq991/ysf-save-tools) | geq991 and Luigi Auriemma | GPL-2.0-or-later |
 | [BravelyDefault2 (Bravely Default II save layout and property names)](https://github.com/turtle-insect/BravelyDefault2) | turtle-insect | GPL-3.0 |
-| [GameSaveEditor (Trails in the Sky the 3rd and Trails of Cold Steel save offsets and item names)](https://github.com/Stormwave/SaveEditor) | Andrew Cornforth, Stormwave and contributors | GPL-3.0 |
+| [GameSaveEditor (Trails in the Sky, SC, the 3rd and Trails of Cold Steel save offsets and item names)](https://github.com/Stormwave/SaveEditor) | Andrew Cornforth, Stormwave and contributors | GPL-3.0 |
 | [Universal Koei Tecmo Save Editor (Warriors Orochi 1, 3 Ultimate and 4, Samurai Warriors 2, 4-II and 5, Dynasty Warriors 7 XL and Warriors All-Stars envelopes, key derivation and field offsets, and the Atelier Sophie/Firis layouts, ported)](https://github.com/Sanrenan/Universal-Koei-Tecmo-Save-Editor) | Sanrenan | MIT |
 | [nier_replicant (save layout)](https://github.com/dskrypa/nier_replicant) | dskrypa | MIT |
 | [GenZ-Save-File-Editor (Generation Zero item hashes and names)](https://github.com/GrimChan/GenZ-Save-File-Editor) | GrimChan | MIT |
@@ -437,9 +462,21 @@ Copyright notices of the projects above whose code or tables were used:
 - game-tools-collection (Octopath Traveler II character and job ids; Golden Sun Djinn counts and file-select totals; Final Fantasy X ability, overdrive, item, key item and Monster Arena layout and names; Super Mario 64, Mario Kart 64, GoldenEye 007, Banjo-Kazooie, Ocarina of Time, Super Smash Bros., F-Zero X, Mystical Ninja Starring Goemon, Goemon's Great Adventure, Gex 64 (with the Controller Pak reader and Gex password coding), Super Mario Sunshine, Luigi's Mansion, The Wind Waker, Super Metroid and A Link to the Past and Final Fantasy VI (SNES) and Chrono Trigger (SNES) and Secret of Mana (SNES) and Mystic Quest (SNES) and Oracle of Ages and Seasons (Game Boy Color) save layouts and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Kingdom Hearts: Chain of Memories save layout): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - Fire Emblem Save Editor (Fire Emblem Engage layout, tables and names): Copyright (c) mjsxi. Licensed under GPL-3.0.
+- Bloodborne-save-editor (Bloodborne save layout, items and weapons): Copyright (c) Noxde. Licensed under GPL-3.0.
+- MHGU Save Editor (Monster Hunter Generations Ultimate save layout, Hunter Rank steps, item groups and charm tables): Copyright (c) 2026 Scrimas. Licensed under GPL-3.0.
+- MHGU Toolbox (Monster Hunter Generations Ultimate item names): Copyright (c) 2026 Jvrs._. Licensed under GPL-3.0.
+- MHGen Database (Monster Hunter Generations Ultimate item and skill names): Copyright (c) 2014 DavianCorp. Licensed under MIT.
+- mario-odyssey-save-editor (Super Mario Odyssey Power Moon and outfit names): Copyright (c) 2026 Alex Norum. Licensed under MIT.
+- SuperMarioOdysseyArchipelago (Super Mario Odyssey Power Moon ids): Copyright (c) 2022 CraftyBoss. Licensed under MIT.
+- MDSaveEditor (Metroid Dread save layout and ability names): Copyright (c) 2021, Zach "KhaosVoid" Tommey. Licensed under BSD-3-Clause.
+- Kirby Forgotten Land Save Editor (Kirby and the Forgotten Land value names): Copyright (c) Yeet2121. Free for any use.
 - game-tools-collection (Fire Emblem: The Blazing Blade save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (Fire Emblem: Path of Radiance save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (Final Fantasy VII and Final Fantasy IX PlayStation save layouts): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (Persona 3 and Persona 3 FES save layouts and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Advance Wars save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
-- game-tools-collection (Castlevania: Aria of Sorrow save layout): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (save layouts, names and sums of The Legend of Zelda: Link's Awakening, Donkey Kong Country 1 to 3, Wario Land 1 to 4, Sonic Advance 1 to 3, Kirby's Adventure, Skies of Arcadia Legends, Resident Evil Zero, Super Smash Bros. Brawl, Mario Party 1 and 2, Shining Force, Diddy Kong Racing and Pokémon Trading Card Game): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (Castlevania: Circle of the Moon, Harmony of Dissonance, Aria of Sorrow, Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia save layouts, names and sums; the Castlevania collections): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Paper Mario: The Thousand-Year Door save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Super Mario RPG save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - recordkeeper (Xenoblade Chronicles 3 save layout): Copyright (c) RoccoDev. Licensed under LGPL-3.0, used here under GPL-3.0.
@@ -471,6 +508,8 @@ Copyright notices of the projects above whose code or tables were used:
 - NHSE (Animal Crossing: New Horizons encryption, hashes, offsets and names): Copyright (c) Kurt (kwsch) and NHSE contributors. Licensed under GPL-3.0.
 - GTA DE Save Editor (GTA Trilogy save layout, offsets and mission counters): Copyright (c) 2025 GTA DE Save Editor contributors. Licensed under MIT.
 - JadeForge (Jade Empire save layout, limits and names): Copyright (c) 2026 Nils Feierabend. Licensed under MIT.
+- ark-savegame-toolkit (ARK: Survival Evolved world and character file layout): Copyright (c) 2016 Roland Firmont. Licensed under MIT.
+- Core-Keeper-Save-Editor (Core Keeper level curve and world session): Copyright (c) 2026 YuYueSama. Licensed under MIT.
 
 The MIT, Apache-2.0 and zlib licence texts are included below with the crates that use them.
 

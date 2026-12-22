@@ -255,7 +255,7 @@ pub enum Layer {
     CotlBlocks(Arc<fmt::cotl::Blocks>),
     /// Cult of the Lamb on Apple devices: `ZB` in front of a gzip stream.
     CotlZb,
-    /// Dragon Quest Builders 2 common data: an `aerC` header and one zlib stream.
+    /// Dragon Quest Builders 2 common data: an `aerC` header and one zlib stream. The whole file is kept.
     Dqb2 { header: Arc<Vec<u8>> },
     /// Death Stranding 2: XORed chunks, the game data in LZ4 pieces with an MD5.
     Ds2(Arc<fmt::ds2::Wrap>),
@@ -431,6 +431,8 @@ pub enum Layer {
     Kh3 { account: String },
     /// DeSmuME `.dsv`: the footer after the raw DS save, kept as it is.
     Dsv { footer: Arc<Vec<u8>> },
+    /// Action Replay Max DS `.duc`: 500 bytes of its own before the raw DS save, kept as they are.
+    Duc { header: Arc<Vec<u8>> },
     /// Civilization V `.Civ5Save`: an uncompressed header, then the game as one zlib stream
     /// cut into chunks of up to 64 KiB, each after its u32 length (`chunked`; very old saves
     /// may hold one plain stream), then (older builds) a trailer kept as it is.
@@ -570,7 +572,7 @@ impl Layer {
             Layer::Rgmh { blocks, .. } => format!("BioShock Remastered save ({} zlib blocks)", blocks.len()),
             Layer::RemedyCrc { .. } => "Control save (CRC-32)".into(),
             Layer::Ffxv { .. } => "Final Fantasy XV save encryption".into(),
-            Layer::Ao { kai } => if kai.is_some() { "Ao no Kiseki KAI save encryption (AES)".into() } else { "Trails to Azure save (zstd)".into() },
+            Layer::Ao { kai } => if kai.is_some() { "Zero or Ao no Kiseki KAI save encryption (AES)".into() } else { "Trails from Zero or to Azure save (zstd)".into() },
             Layer::Forspoken { .. } => "Forspoken save encryption (AES, MD5)".into(),
             Layer::Torchlight(_) => "Torchlight III save (JSON in an Unreal string)".into(),
             Layer::Chronicon(_) => "Chronicon character (hex text)".into(),
@@ -664,6 +666,7 @@ impl Layer {
             Layer::Fantasian { record, .. } => format!("FANTASIAN Neo Dimension save ({})", record.name),
             Layer::Kh3 { .. } => "Kingdom Hearts III save encryption".into(),
             Layer::Dsv { .. } => "DeSmuME save (.dsv footer)".into(),
+            Layer::Duc { .. } => "Action Replay save (.duc header)".into(),
             Layer::Ps1Card { blocks, .. } => format!("PlayStation memory card (save in block {})", blocks[0]),
             Layer::Civ5 { .. } => "Civilization V save (compressed game data)".into(),
             Layer::Cdpr { sizes, .. } => format!("CD Projekt RED save ({} LZ4 chunks)", sizes.len()),
@@ -1047,7 +1050,7 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
     };
     if let (Content::Binary(b), None) = (&content, &ctx.hint) {
         let battery = [512, 8192, 32768, 65536, 131072].iter().any(|&n| (n..=n + 48).contains(&b.len()))
-            && matches!(opts.ext.as_str(), "sav" | "srm" | "sa1" | "sa2" | "fla" | "eep" | "dsv");
+            && matches!(opts.ext.as_str(), "sav" | "srm" | "sa1" | "sa2" | "fla" | "eep" | "dsv" | "duc");
         if battery && layers.is_empty() {
             ctx.hint = Some(tx("This looks like a Game Boy / GBA battery save. Use Value search to find a number you know (money, a stat), then edit it. Pokémon Red/Blue/Yellow, Gold/Silver/Crystal and Ruby/Sapphire/Emerald/FireRed/LeafGreen saves get a full editor automatically.").into());
         } else if matches!(layers.last(), Some(Layer::Bnd4 { .. })) {
@@ -1181,27 +1184,26 @@ fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         // Star Wars: Zero Company keeps the campaign in one entry among several Unreal ones.
         None if names.iter().any(|n| n == fmt::zero_company::ENTRY) && fmt::zero_company::BESIDE.iter().all(|b| names.iter().any(|n| n == b)) => fmt::zero_company::ENTRY.to_string(),
         None => {
-            let mut best: Option<(String, (u8, usize))> = None;
-            let mut fallback: Option<(String, usize)> = None;
-            for n in &names {
-                let Some(bytes) = read(&mut zip, n) else { continue };
-                let len = bytes.len();
+            // The likeliest first (by name, then by size), so that only entries up to the first
+            // one that can be edited are decoded.
+            let mut order: Vec<(&String, (u8, u64))> = names.iter().filter_map(|n| Some((n, (save_like(n), zip.by_name(n).ok()?.size())))).collect();
+            order.sort_by_key(|e| std::cmp::Reverse(e.1));
+            let mut editable = |n: &str| {
+                let Some(bytes) = read(&mut zip, n) else { return false };
                 // Decoding a big entry just to rank it is slow (Stellaris' gamestate is tens
                 // of MB): text-looking big entries count as editable without it.
-                let editable = if len > 1 << 20 {
-                    !bytes[..len.min(4096)].contains(&0) || fmt::pdxbin::looks(&bytes) || fmt::pillars::looks(&bytes) || fmt::numenera::packed(&bytes)
+                if bytes.len() > 1 << 20 {
+                    !bytes[..4096].contains(&0) || fmt::pdxbin::looks(&bytes) || fmt::pillars::looks(&bytes) || fmt::numenera::packed(&bytes)
                 } else {
                     !matches!(decode(&bytes).content, Content::Binary(_))
-                };
-                let score = (save_like(n), len);
-                if editable && best.as_ref().is_none_or(|b| score > b.1) {
-                    best = Some((n.clone(), score));
                 }
-                if fallback.as_ref().is_none_or(|b| len > b.1) {
-                    fallback = Some((n.clone(), len));
-                }
-            }
-            best.map(|b| b.0).or(fallback.map(|f| f.0))?
+            };
+            let best = order.iter().map(|e| e.0).find(|n| editable(n)).cloned();
+            // Nothing to edit in any: the largest one that can be read.
+            best.or_else(|| {
+                order.sort_by_key(|e| std::cmp::Reverse(e.1.1));
+                order.iter().map(|e| e.0).find(|n| read(&mut zip, n).is_some()).cloned()
+            })?
         }
     };
     let bytes = read(&mut zip, &chosen)?;
@@ -1427,7 +1429,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Gzip => compress(GzEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?,
         Layer::Zlib => compress(ZlibEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?,
         Layer::Deflate => compress(flate2::write::DeflateEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?,
-        Layer::Zstd => zstd::encode_all(&data[..], 3).map_err(io)?,
+        Layer::Zstd => zstd_frame(&data)?,
         Layer::Lz4 => compress(lz4_flex::frame::FrameEncoder::new(Vec::new()), &data)?.finish().map_err(|e| e.to_string())?,
         Layer::Ac8(p) => fmt::ac8::close(p, &data)?,
         Layer::Sv6(p) => fmt::sv6::close(p, &data)?,
@@ -1738,6 +1740,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             out
         }
         Layer::Dsv { footer } => [&data[..], footer].concat(),
+        Layer::Duc { header } => [header, &data[..]].concat(),
         Layer::Kh3 { account } => fmt::kh3::close(account, &data)?,
         Layer::Fantasian { original, record } => fmt::fantasian::close(original, record, &data)?,
         Layer::Saturn { kind, original, .. } => fmt::saturn::save(*kind, original, &data)?,
@@ -2216,6 +2219,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some(at) = fmt::memcard::dsv_split(data) {
         return Some((Layer::Dsv { footer: Arc::new(data[at..].to_vec()) }, data[..at].to_vec()));
     }
+    if data.len() > 500 && data.starts_with(b"ARDS000000000001") {
+        return Some((Layer::Duc { header: Arc::new(data[..500].to_vec()) }, data[500..].to_vec()));
+    }
     if let Some(json) = fmt::aot3::open(data) {
         ctx.hint = Some(tx("Attack on Titan 3 save: decrypted for you and encrypted again on save. Close the game first.").into());
         return Some((Layer::Aot3 { original: Arc::new(data.to_vec()) }, json));
@@ -2344,6 +2350,10 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some((meta, json)) = std::str::from_utf8(data).ok().and_then(fmt::regfile::open) {
             return Some((Layer::RegFile(Arc::new(meta)), json));
         }
+    }
+    // (A game with a reader of its own keeps the JSON it holds in text as text.)
+    if std::str::from_utf8(data).is_ok_and(fmt::is_json_game) {
+        return None;
     }
     if let Some(o) = fmt::nested::open(data) {
         return Some((Layer::NestedJson { paths: o.paths, original: Arc::new(data.to_vec()) }, o.bytes));
@@ -3584,6 +3594,11 @@ fn peel_xor(data: &[u8], json: &JsonOnce) -> Option<(u8, Vec<u8>)> {
         if k == 0 {
             continue;
         }
+        // The start tells for most files, without going through all of a big one.
+        let start: Vec<u8> = data.iter().take(4096).map(|b| b ^ k).collect();
+        if std::str::from_utf8(&start).is_err_and(|e| e.error_len().is_some()) {
+            continue;
+        }
         let plain: Vec<u8> = data.iter().map(|b| b ^ k).collect();
         let Ok(text) = std::str::from_utf8(&plain) else { continue };
         let t = text.trim();
@@ -3820,7 +3835,9 @@ fn classify(data: Vec<u8>, opts: &Options, json: Option<Option<Value>>) -> Conte
     match String::from_utf8(data) {
         Ok(text) => {
             let t = text.trim();
-            if let Some(value) = json.unwrap_or_else(|| parse_json(t)) {
+            if let Some(doc) = fmt::parse_json_game(&text) {
+                Content::Tree(Box::new(doc))
+            } else if let Some(value) = json.unwrap_or_else(|| parse_json(t)) {
                 Content::Json { value: value.into(), layout: Layout::Like(text.into()) }
             } else if crate::progress::was_too_big(text.len()) {
                 // JSON with too many values: the readers of nearly-JSON text would run out too.
@@ -3920,6 +3937,17 @@ fn looks_zlib(d: &[u8]) -> bool {
 
 fn trailing_data() -> std::io::Error {
     std::io::Error::new(std::io::ErrorKind::InvalidData, "extra data after the compressed stream")
+}
+
+/// One zstd frame with the length in its header and the data in a single segment, up to 128 MB. Trails through Daybreak,
+/// Trails in the Sky 1st Chapter and Trails to Azure read no other kind.
+pub(crate) fn zstd_frame(data: &[u8]) -> Result<Vec<u8>, String> {
+    let mut z = zstd::bulk::Compressor::new(3).map_err(|e| e.to_string())?;
+    let window = data.len().max(1024).next_power_of_two().ilog2();
+    if window <= 27 {
+        z.set_parameter(zstd::zstd_safe::CParameter::WindowLog(window)).map_err(|e| e.to_string())?;
+    }
+    z.compress(data).map_err(|e| e.to_string())
 }
 
 /// Decompress gzip, but only if the stream covers the *whole* input. Extra bytes

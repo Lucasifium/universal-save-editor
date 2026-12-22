@@ -2,7 +2,7 @@
 //! A list is a text such as `1+21+`; a table is a text such as `6=-1084059&>7=-255100&>`.
 
 use super::simple::hyper_light_ids::{GEARBITS, GUNS, KEYS, MODULES, PLACES, SKILLS};
-use super::{panel, row_columns, GameCtx};
+use super::{columns, panel, row_columns, GameCtx};
 use crate::i18n::{tr, trf};
 use crate::widgets::choice_editor_named;
 use eframe::egui::{self, RichText, Ui};
@@ -143,7 +143,7 @@ fn number(ui: &mut Ui, cx: &mut GameCtx, label: &str, at: &str, most: i64) {
 
 /// A grid of `names` with a tick per column.
 fn ticks(ui: &mut Ui, id: &str, heads: &[&str], names: &[(i64, String)], mut row: impl FnMut(&mut Ui, i64, &str)) {
-    egui::Grid::new(id).num_columns(heads.len()).striped(true).spacing([18.0, 4.0]).show(ui, |ui| {
+    super::fit_grid(ui, id, heads.len(), [18.0, 4.0]).striped(true).show(ui, |ui| {
         for h in heads {
             ui.strong(*h); // i18n-ok: translated by the caller
         }
@@ -161,25 +161,27 @@ fn areas() -> [&'static str; 4] {
 }
 
 fn area_grid(ui: &mut Ui, id: &str, count: usize, mut cell: impl FnMut(&mut Ui, usize, usize, &str)) {
-    egui::Grid::new(id).num_columns(count + 1).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
-        ui.label("");
-        for n in 1..=count {
-            ui.strong(n.to_string());
-        }
-        ui.end_row();
-        for (a, area) in areas().into_iter().enumerate() {
-            ui.label(area); // i18n-ok: translated above
-            for n in 0..count {
-                cell(ui, a, n, &trf("{0}, number {1}", &[&area, &(n + 1)]));
+    egui::ScrollArea::horizontal().id_salt((id, "scroll")).show(ui, |ui| {
+        egui::Grid::new(id).num_columns(count + 1).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+            ui.label("");
+            for n in 1..=count {
+                ui.strong(n.to_string());
             }
             ui.end_row();
-        }
+            for (a, area) in areas().into_iter().enumerate() {
+                ui.label(area); // i18n-ok: translated above
+                for n in 0..count {
+                    cell(ui, a, n, &trf("{0}, number {1}", &[&area, &(n + 1)]));
+                }
+                ui.end_row();
+            }
+        });
     });
 }
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, tr("Pack"), |ui| {
-        egui::Grid::new("hld_pack").num_columns(3).striped(true).spacing([14.0, 5.0]).show(ui, |ui| {
+        super::row_grid(ui, "hld_pack", [14.0, 5.0], 70.0).num_columns(3).striped(true).show(ui, |ui| {
             number(ui, cx, tr("Gearbits to spend"), "/gear", GEARBITS);
             number(ui, cx, tr("Keys"), "/drifterkey", KEYS);
             number(ui, cx, tr("Medkit places bought"), "/healthUp", PLACES);
@@ -199,30 +201,38 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     });
     panel(ui, tr("Guns"), |ui| {
         let ids: Vec<i64> = std::iter::once(0).chain(GUNS.iter().map(|g| g.0)).collect();
-        egui::Grid::new("hld_held").num_columns(2).striped(true).spacing([14.0, 5.0]).show(ui, |ui| {
-            worn(ui, cx, tr("First gun"), "/eq00", "/sc", &ids, gun);
-            worn(ui, cx, tr("Second gun"), "/eq01", "/sc", &ids, gun);
-        });
-        ui.add_space(8.0);
         let names: Vec<(i64, String)> = GUNS.iter().map(|g| (g.0, g.1.to_string())).collect();
-        ticks(ui, "hld_guns", &[tr("Gun"), tr("Owned"), tr("Upgraded")], &names, |ui, id, name| {
-            tick(ui, cx, "/sc", id, &format!("{name}, {}", tr("Owned")), &["/eq00", "/eq01"]);
-            tick(ui, cx, "/scUp", id, &format!("{name}, {}", tr("Upgraded")), &[]);
+        columns(ui, 420.0, 2, |ui, i| {
+            if i == 0 {
+                super::row_grid(ui, "hld_held", [14.0, 5.0], 200.0).striped(true).show(ui, |ui| {
+                    worn(ui, cx, tr("First gun"), "/eq00", "/sc", &ids, gun);
+                    worn(ui, cx, tr("Second gun"), "/eq01", "/sc", &ids, gun);
+                });
+            } else {
+                ticks(ui, "hld_guns", &[tr("Gun"), tr("Owned"), tr("Upgraded")], &names, |ui, id, name| {
+                    tick(ui, cx, "/sc", id, &format!("{name}, {}", tr("Owned")), &["/eq00", "/eq01"]);
+                    tick(ui, cx, "/scUp", id, &format!("{name}, {}", tr("Upgraded")), &[]);
+                });
+            }
         });
     });
     panel(ui, tr("Outfits"), |ui| {
         let ids: Vec<i64> = (0..OUTFITS).collect();
-        egui::Grid::new("hld_worn").num_columns(2).striped(true).spacing([14.0, 5.0]).show(ui, |ui| {
-            worn(ui, cx, tr("Cloak"), "/cape", "/cCapes", &ids, outfit);
-            worn(ui, cx, tr("Sword"), "/sword", "/cSwords", &ids, outfit);
-            worn(ui, cx, tr("Companion"), "/compShell", "/cShells", &ids, outfit);
-        });
-        ui.add_space(8.0);
         // The red outfit is the one every drifter starts with.
         let names: Vec<(i64, String)> = (1..OUTFITS).map(|i| (i, outfit(i))).collect();
-        ticks(ui, "hld_outfits", &[tr("Outfit"), tr("Cloak"), tr("Sword"), tr("Companion")], &names, |ui, id, name| {
-            for (list, at, what) in [("/cCapes", "/cape", tr("Cloak")), ("/cSwords", "/sword", tr("Sword")), ("/cShells", "/compShell", tr("Companion"))] {
-                tick(ui, cx, list, id, &format!("{name}, {what}"), &[at]);
+        columns(ui, 420.0, 2, |ui, i| {
+            if i == 0 {
+                super::row_grid(ui, "hld_worn", [14.0, 5.0], 200.0).striped(true).show(ui, |ui| {
+                    worn(ui, cx, tr("Cloak"), "/cape", "/cCapes", &ids, outfit);
+                    worn(ui, cx, tr("Sword"), "/sword", "/cSwords", &ids, outfit);
+                    worn(ui, cx, tr("Companion"), "/compShell", "/cShells", &ids, outfit);
+                });
+            } else {
+                ticks(ui, "hld_outfits", &[tr("Outfit"), tr("Cloak"), tr("Sword"), tr("Companion")], &names, |ui, id, name| {
+                    for (list, at, what) in [("/cCapes", "/cape", tr("Cloak")), ("/cSwords", "/sword", tr("Sword")), ("/cShells", "/compShell", tr("Companion"))] {
+                        tick(ui, cx, list, id, &format!("{name}, {what}"), &[at]);
+                    }
+                });
             }
         });
     });

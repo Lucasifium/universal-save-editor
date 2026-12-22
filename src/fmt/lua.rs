@@ -168,6 +168,10 @@ impl P<'_> {
                 Some("false") => (Value::Bool(false), Some(Kind::Bool)),
                 Some("nil") => (Value::Null, None),
                 Some("to_big") => return self.big(ptr),
+                Some("loadstring") => {
+                    self.code()?;
+                    (Value::Null, None)
+                }
                 Some(name) if self.calls && self.s.get(self.i) == Some(&b'(') => return self.call(ptr, name),
                 _ => return Err("unsupported value".into()),
             },
@@ -177,6 +181,25 @@ impl P<'_> {
             self.spans.push(Span { start, end: self.i, kind });
         }
         Ok(v)
+    }
+
+    /// `loadstring("…")`: a packed function, which stays as it is.
+    fn code(&mut self) -> Result<(), String> {
+        if !self.eat(b'(') {
+            return Err("unsupported value".into());
+        }
+        self.ws();
+        if self.s.get(self.i) != Some(&b'"') {
+            return Err("unsupported value".into());
+        }
+        self.i += 1;
+        while let Some(&c) = self.s.get(self.i) {
+            self.i += if c == b'\\' { 2 } else { 1 };
+            if c == b'"' {
+                return if self.eat(b')') { Ok(()) } else { Err("unsupported value".into()) };
+            }
+        }
+        Err("unterminated string".into())
     }
 
     /// `to_big({[1] = 4000, [2] = 0, },1)`: a number when only its first part counts, else the
@@ -378,6 +401,16 @@ fn lua_text(v: &Value) -> Result<String, String> {
     })
 }
 
+/// Whether a table can be kept. An empty value stands for a `nil` or a packed function, which
+/// stays as it was where nothing else changed.
+fn storable(v: &Value) -> bool {
+    match v {
+        Value::Object(m) => m.values().all(storable),
+        Value::Array(_) => false,
+        _ => true,
+    }
+}
+
 fn lua_key(k: &str) -> String {
     if k.parse::<u32>().is_ok_and(|n| n.to_string() == k) {
         format!("[{k}]")
@@ -413,6 +446,16 @@ fn table_patches(places: &HashMap<String, Place>, ptr: &str, old: &Map<String, V
                 }
             }
             None => added.push_str(&format!("{}={},", lua_key(k), lua_text(v)?)),
+        }
+    }
+    // An entry with no key of its own is counted by its place, so the ones after a removed one
+    // get their number written out.
+    let unkeyed = |k: &String| place.entries.get(k).filter(|e| e.start == e.value.0).map(|e| e.start);
+    if let Some(gap) = old.keys().filter(|k| !new.contains_key(*k)).filter_map(unkeyed).min() {
+        for k in old.keys().filter(|k| new.contains_key(*k)) {
+            if let Some(at) = unkeyed(k).filter(|at| *at > gap) {
+                p.add(at, at, format!("{}=", lua_key(k)).into_bytes());
+            }
         }
     }
     // First, so it stays ahead of a removal that starts at the same place.
@@ -472,7 +515,8 @@ impl Backend for LuaBackend {
             // The sign is kept outside the amount.
             (Kind::Big, Value::Number(n)) if n.as_f64() >= Some(0.0) => Ok(()),
             (Kind::Big, Value::Number(_)) => Err("This value can't be negative".into()),
-            (Kind::Table, Value::Object(_)) => lua_text(v).map(|_| ()),
+            (Kind::Table, Value::Object(_)) if storable(v) => Ok(()),
+            (Kind::Table, Value::Object(_)) => Err("a Lua table can't hold this value".into()),
             _ => Err("this value has to keep its type".into()),
         }
     }
@@ -501,6 +545,30 @@ fn balatro_cards(root: &Value, spans: &mut Vec<Span>, editable: &mut HashMap<Str
             if card.pointer("/save_fields/center").is_some() && card.get("ability").is_some_and(Value::is_object) {
                 editable.insert(format!("/cardAreas/{}/cards/{}", crate::tree::esc(area), crate::tree::esc(n)), spans.len());
                 spans.push(Span { start: 0, end: 0, kind: Kind::Table });
+            }
+        }
+    }
+}
+
+/// Lets what a Don't Starve survivor carries, wears and has learned be changed as whole tables, and
+/// what lies in every chest of the world: an item put in a slot is a new entry.
+fn dont_starve_tables(root: &Value, survivor: &str, spans: &mut Vec<Span>, editable: &mut HashMap<String, usize>) {
+    if root.pointer(&format!("{survivor}/inventory/items")).is_none_or(|v| !v.is_object()) {
+        return;
+    }
+    let mut whole = |p: String| {
+        if root.pointer(&p).is_some_and(Value::is_object) {
+            editable.insert(p, spans.len());
+            spans.push(Span { start: 0, end: 0, kind: Kind::Table });
+        }
+    };
+    for t in ["inventory/items", "inventory/equip", "builder/recipes"] {
+        whole(format!("{survivor}/{t}"));
+    }
+    for (kind, all) in root.get("ents").and_then(Value::as_object).into_iter().flatten() {
+        for (n, one) in all.as_object().into_iter().flatten() {
+            if one.pointer("/data/container/items").is_some() {
+                whole(format!("/ents/{}/{}/data/container/items", crate::tree::esc(kind), crate::tree::esc(n)));
             }
         }
     }
@@ -581,6 +649,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
             p.spans.push(Span { start: 0, end: 0, kind: Kind::Table });
         }
     }
+    dont_starve_tables(&root, "/playerinfo/data", &mut p.spans, &mut p.editable);
     let backend = LuaBackend { raw: text.to_string(), spans: p.spans, globals };
     Ok(TreeDoc::new(root, p.editable, "Lua table", Box::new(backend)))
 }
@@ -749,8 +818,6 @@ struct DstPlayerBackend {
     tail: Vec<u8>,
     /// Leaves of the stack counts.
     counts: Vec<usize>,
-    /// Leaf of an item's prefab name → where `/Inventory` shows it, and the name's own place.
-    names: HashMap<usize, (String, String)>,
 }
 
 impl Backend for DstPlayerBackend {
@@ -779,9 +846,12 @@ impl Backend for DstPlayerBackend {
         self.lua.normalize(leaf, v)
     }
 
-    fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
-        let Some((shown, name)) = self.names.get(&leaf) else { return vec![] };
-        view.pointer(name).map(|v| vec![(shown.clone(), v.clone())]).unwrap_or_default()
+    fn reshapes(&self, leaf: usize) -> bool {
+        self.lua.reshapes(leaf)
+    }
+
+    fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
+        self.lua.agrees(view, changes, other)
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -789,9 +859,7 @@ impl Backend for DstPlayerBackend {
     }
 }
 
-/// Reads a player file. Besides the Lua table as it is, `/Inventory` lists every stack the
-/// player carries (pockets, then containers worn such as a backpack): the item's prefab name
-/// and its count, which is the same value as the stack in the table.
+/// Reads a player file: its Lua table as it is.
 pub fn parse_dst_player(d: &[u8]) -> Result<TreeDoc, String> {
     let (text, tail) = dst_player_text(d).ok_or("not a Don't Starve Together player file")?;
     let mut doc_parts = {
@@ -805,40 +873,9 @@ pub fn parse_dst_player(d: &[u8]) -> Result<TreeDoc, String> {
         }
         (root, p.editable, p.spans)
     };
-    let (root, editable, spans) = (&mut doc_parts.0, &mut doc_parts.1, doc_parts.2);
-    let mut stacks = vec![];
-    let mut counts = vec![];
-    let mut names = HashMap::new();
-    let mut from = |base: &str, root: &Value| {
-        if let Some(Value::Object(items)) = root.pointer(base) {
-            for (k, it) in items {
-                let ptr = format!("{base}/{}/data/stackable/stack", crate::json_view::pointer_escape(k));
-                let (Some(Value::String(name)), Some(&leaf)) = (it.get("prefab"), editable.get(&ptr)) else { continue };
-                stacks.push((name.clone(), ptr, leaf));
-            }
-        }
-    };
-    from("/data/inventory/items", root);
-    if let Some(Value::Object(equip)) = root.pointer("/data/inventory/equip") {
-        for slot in equip.keys() {
-            from(&format!("/data/inventory/equip/{}/data/container/items", crate::json_view::pointer_escape(slot)), root);
-        }
-    }
-    let mut list = vec![];
-    for (i, (name, ptr, leaf)) in stacks.into_iter().enumerate() {
-        let count = root.pointer(&ptr).cloned().unwrap_or(Value::Null);
-        list.push(serde_json::json!({ "Item": name, "Count": count }));
-        let prefab = ptr.replace("/data/stackable/stack", "/prefab");
-        if let Some(&l) = editable.get(&prefab) {
-            names.insert(l, (format!("/Inventory/{i}/Item"), prefab));
-        }
-        editable.insert(format!("/Inventory/{i}/Count"), leaf);
-        counts.push(leaf);
-    }
-    if let Value::Object(m) = root {
-        m.insert("Inventory".into(), Value::Array(list));
-    }
-    let backend = DstPlayerBackend { lua: LuaBackend { raw: text.to_string(), spans, globals: false }, tail: tail.to_vec(), counts, names };
+    dont_starve_tables(&doc_parts.0, "/data", &mut doc_parts.2, &mut doc_parts.1);
+    let counts = doc_parts.1.iter().filter(|(p, _)| p.ends_with("/data/stackable/stack")).map(|(_, l)| *l).collect();
+    let backend = DstPlayerBackend { lua: LuaBackend { raw: text.to_string(), spans: doc_parts.2, globals: false }, tail: tail.to_vec(), counts };
     Ok(TreeDoc::new(doc_parts.0, doc_parts.1, DST_PLAYER, Box::new(backend)))
 }
 
@@ -910,22 +947,23 @@ mod tests {
         assert!(looks_dst_player(&d));
         let mut doc = parse_dst_player(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
-        assert_eq!(doc.view.pointer("/Inventory/0/Item").unwrap(), "charcoal");
-        assert_eq!(doc.view.pointer("/Inventory/1/Item").unwrap(), "log");
-        assert_eq!(doc.view.pointer("/Inventory/2/Item").unwrap(), "twigs");
-        assert_eq!(doc.view.pointer("/Inventory").unwrap().as_array().unwrap().len(), 3, "tools have no stack");
-        doc.set("/Inventory/1/Count", Value::from(20)).unwrap();
-        assert_eq!(doc.view.pointer("/data/inventory/items/5/data/stackable/stack").unwrap(), 20);
-        assert!(doc.set("/Inventory/0/Count", Value::from(0)).is_err());
-        assert!(doc.set("/Inventory/0/Count", Value::from(2.5)).is_err());
+        doc.set("/data/inventory/items/5/data/stackable/stack", Value::from(20)).unwrap();
+        assert!(doc.set("/data/inventory/items/1/data/stackable/stack", Value::from(0)).is_err());
+        assert!(doc.set("/data/inventory/items/1/data/stackable/stack", Value::from(2.5)).is_err());
         doc.set("/data/health/health", Value::from(150)).unwrap();
-        doc.set("/data/inventory/items/5/prefab", "boards".into()).unwrap();
-        assert_eq!(doc.view.pointer("/Inventory/1/Item").unwrap(), "boards");
         let out = doc.to_bytes().unwrap();
-        assert_eq!(out[3 + text.len() + 5..], d[3 + text.len()..], "the tail is kept");
+        assert_eq!(out[3 + text.len() + 2..], d[3 + text.len()..], "the tail is kept");
         let back = parse_dst_player(&out).unwrap();
-        assert_eq!(back.view.pointer("/Inventory/1/Count").unwrap(), 20);
+        assert_eq!(back.view.pointer("/data/inventory/items/5/data/stackable/stack").unwrap(), 20);
         assert_eq!(back.view.pointer("/data/health/health").unwrap(), 150);
+        // A slot emptied and one filled: the slots after the empty one stay where they are.
+        let mut items = doc.view.pointer("/data/inventory/items").unwrap().as_object().unwrap().clone();
+        items.shift_remove("1");
+        items.insert("4".into(), serde_json::json!({ "prefab": "rope" }));
+        doc.set("/data/inventory/items", items.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(std::str::from_utf8(&out[3..out.len() - (d.len() - 3 - text.len())]).unwrap().contains("items={[4]={[\"prefab\"]=\"rope\",},[2]={data="));
+        assert!(doc.agrees_with(&parse_dst_player(&out).unwrap()));
         // Not a player file: other heads, a text that isn't a table, a cut file.
         assert!(!looks_dst_player(&d[..d.len() / 2]));
         let mut x = d.clone();

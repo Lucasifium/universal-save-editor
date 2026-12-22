@@ -1,0 +1,127 @@
+S	Level0Stage1	Point of Arrival	0	0	0
+S	Level1Stage1	Downtown Grassland	3	3	0
+S	Level1Stage2	Through the Tunnel	4	3	0
+S	Level1Stage3	Rocky Rollin' Road	4	3	0
+S	Level1Stage4	A Trip to Alivel Mall	4	3	0
+S	Level1Stage5	The Brawl at the Mall	0	4	1
+S	Level2Stage1	Abandoned Beach	3	3	0
+S	Level2Stage2	Concrete Isles	4	3	0
+S	Level2Stage3	Scale the Cement Summit	4	3	0
+S	Level2Stage4	Fast-Flowing Waterworks	5	3	0
+S	Level2Stage5	The Tropical Terror	0	4	1
+S	Level3Stage1	Welcome to Wondaria	4	3	0
+S	Level3Stage2	Circuit Speedway	4	3	0
+S	Level3Stage3	Invasion at the House of Horrors	4	3	0
+S	Level3Stage4	The Wondaria Dream Parade	5	3	0
+S	Level3Stage5	Danger under the Big Top	0	4	1
+S	Level4Stage1	Northeast Frost Street	4	3	0
+S	Level4Stage2	Metro on Ice	4	3	0
+S	Level4Stage3	Windy, Freezing Seas	5	3	0
+S	Level4Stage4	The Battle of Blizzard Bridge	5	3	0
+S	Level4Stage5	An Unexpected Beast King	0	4	1
+S	Level5Stage1	The Wastes Where Life Began	3	3	0
+S	Level5Stage2	Searching the Oasis	5	3	0
+S	Level5Stage3	Alivel Mall (Staff Side)	5	3	0
+S	Level5Stage4	Moonlight Canyon	5	3	0
+S	Level5Stage5	Collector in the Sleepless Valley	0	4	1
+S	Level6Stage1	Enter the Fiery Forbidden Lands	4	3	0
+S	Level6Stage2	Conquer the Inferno Road	5	3	0
+S	Level6Stage3	Burning, Churning Power Plant	5	3	0
+S	Level6Stage4	Gathering of the Beast Council	5	3	0
+S	Level6Stage5	The Beast Pack's Final Stand	5	3	0
+S	Level6Stage6	In the Presence of the King	0	4	1
+S	Level7Stage1	Lab Discovera	0	0	1
+B	Bomb	Bomb
+B	ChainBomb	Chain Bomb
+B	SearchBomb	Homing Bomb
+B	Crash	Crash
+B	TimeCrash	Time Crash
+B	Cutter	Cutter
+B	ChakramCutter	Chakram Cutter
+B	MetalCutter	Buzz-Saw Cutter
+B	Drill	Drill
+B	PencilDrill	Pencil Drill
+B	TwinDrill	Twin Drill
+B	Fire	Fire
+B	VolcanoFire	Volcano Fire
+B	DragonFire	Dragon Fire
+B	Hammer	Hammer
+B	ToyHammer	Toy Hammer
+B	RockHammer	Wild Hammer
+B	DededeHammer	Masked Hammer
+B	Ice	Ice
+B	FrostyIce	Frosty Ice
+B	BlizzardIce	Blizzard Ice
+B	Needle	Needle
+B	JunkNeedle	Clutter Needle
+B	CrystalNeedle	Crystal Needle
+B	Ranger	Ranger
+B	EliteRanger	Noble Ranger
+B	SpaceRanger	Space Ranger
+B	Sleep	Sleep
+B	DeepSleep	Deep Sleep
+B	Sword	Sword
+B	GigantSword	Gigant Sword
+B	MetaSword	Meta Knight Sword
+B	MorphoSword	Morpho Knight Sword
+B	Tornado	Tornado
+B	SwanTornado	Fleur Tornado
+B	StormTornado	Storm Tornado
+A	L1S1	Green Gardens
+A	L1S2	Donut Dome
+A	L1S3	Honey Hill
+A	L1S4	Fruity Forest
+A	L1S5	Clash at Castle Dedede
+A	L1S6	Extra Eclair
+A	L1S7	Dream Palace
+A	L2S1	Friendly Field
+A	L2S2	Reef Resort
+A	L2S3	Inside Islands
+A	L2S4	Echo's Edge
+A	L2S5	Nature's Navel
+A	L2S6	Duplex Dream
+A	L2S7	Sacred Square
+A	L2S8	Dream Palace
+A	L3S1	Gatehouse Road
+A	L3S2	Eastern Wall
+A	L3S3	Longview Corridor
+A	L3S4	Western Outer Wall
+A	L3S5	Inner Sanctum
+A	L3S6	Heavenly Hall
+A	L3S7	Sector A
+A	L3S8	Sector B
+A	L3S9	Sector C
+A	L3S10	Dream Palace
+A	L4S1	Planet Earthfall
+A	L4S1B	Falluna Moon
+A	L4S2	Planet Misteen
+A	L4S2B	Mareen Moon
+A	L4S3	Planet Caverna
+A	L4S3B	Grott Moon
+A	L4S4	Planet Frostak
+A	L4S4B	Blizzno Moon
+A	L4S5	Planet Towara
+A	L4S5B	Gabbel Moon
+A	L4S6	Star Lavadom
+A	L4S6B	Sizzlai Moon
+A	L4S7	Jambandra Base
+A	L4S7B	The Divine Terminus
+A	L4S8	Extra Planet α
+A	L4S9	Extra Planet β
+A	L4S10	Extra Planet γ
+A	L4S11	Extra Planet δ
+A	L4S12	Ability Planet
+A	L4S13	Dream Palace
+F	BandanaWaddledee	Bandana Waddle Dee
+F	KingDedede	King Dedede
+F	Metaknight	Meta Knight
+F	Rick	Rick & Kine & Coo
+F	Marx	Marx
+F	Gooey	Gooey
+F	Adeleine	Adeleine & Ribbon
+F	DarkMetaknight	Dark Meta Knight
+F	Daroach	Daroach
+F	Mahoroa	Magolor
+F	Taranza	Taranza
+F	Susie	Susie
+F	Executives	The Three Mage-Sisters
