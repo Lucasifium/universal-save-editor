@@ -37,7 +37,7 @@ mod defs;
 mod new_game_tests;
 mod new_specs;
 mod owned;
-mod sts2_ids;
+pub(crate) mod sts2_ids;
 mod hardpc_specs;
 mod ps_specs;
 mod ps2_specs;
@@ -1117,6 +1117,13 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         "House Flipper" => super::workshop::house_flipper(ui, cx),
         "PC Building Simulator" => super::workshop::pc_building(ui, cx),
         "Tavern Master" => super::workshop::tavern_master(ui, cx),
+        "FTL: Faster Than Light" => super::ftl::run(ui, cx),
+        "FTL: Faster Than Light profile" => super::ftl::profile(ui, cx),
+        "Slay the Spire 2 run" => super::spire2::show(ui, cx),
+        "Thief Simulator" => super::workshop::thief_simulator(ui, cx),
+        "Space Haven" => super::space::space_haven(ui, cx),
+        "WorldBox - God Simulator" => super::worldbox::show(ui, cx),
+        "Kerbal Space Program" => super::space::kerbal(ui, cx),
         _ => {}
     }
     if s.name == "Fallout Shelter" {

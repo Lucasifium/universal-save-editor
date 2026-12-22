@@ -325,6 +325,45 @@ pub fn tavern_master(ui: &mut Ui, cx: &mut GameCtx) {
     }
 }
 
+/// Thief Simulator: skills in levels, and what is known about the houses.
+pub fn thief_simulator(ui: &mut Ui, cx: &mut GameCtx) {
+    let mut skills: Vec<(String, Vec<String>)> = vec![];
+    for (i, s) in cx.get("/savedSkills").and_then(Value::as_array).into_iter().flatten().enumerate() {
+        let (Some(id), true) = (s["id"].as_str(), s["isBought"].is_boolean()) else { continue };
+        let name = super::words(id.split(" lvl").next().unwrap_or(id));
+        let p = format!("/savedSkills/{i}/isBought");
+        match skills.iter_mut().find(|s| s.0 == name) {
+            Some(s) => s.1.push(p),
+            None => skills.push((name, vec![p])),
+        }
+    }
+    let left: Vec<String> = skills.iter().flat_map(|s| &s.1).filter(|p| !cx.flag(p)).cloned().collect();
+    if super::quick_action(ui, tr("Learn every skill"), tr("Unlocks every level of every skill without spending skill points."), !left.is_empty(), tr("There is nothing left to change.")) {
+        for p in left {
+            cx.set(&p, true.into());
+        }
+    }
+    upgrades(ui, cx, tr("Skills"), skills);
+    let mut secrets = vec![];
+    for (i, h) in cx.get("/savedHouseHints").and_then(Value::as_array).into_iter().flatten().enumerate() {
+        if h["isKnown"] == Value::Bool(false) {
+            secrets.push(format!("/savedHouseHints/{i}/isKnown"));
+        }
+    }
+    for (i, h) in cx.get("/savedHouses").and_then(Value::as_array).into_iter().flatten().enumerate() {
+        for k in ["firstRoutineSectionKnown", "secondRoutineSectionKnown", "thirdRoutineSectionKnown", "fourthRoutineSectionKnown"] {
+            if h[k] == Value::Bool(false) {
+                secrets.push(format!("/savedHouses/{i}/{k}"));
+            }
+        }
+    }
+    if super::quick_action(ui, tr("Learn everything about the houses"), tr("Fills in the tips and the daily routines of every house, as if you had bought or watched them all."), !secrets.is_empty(), tr("There is nothing left to change.")) {
+        for p in secrets {
+            cx.set(&p, true.into());
+        }
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;

@@ -2520,6 +2520,385 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Marca algo y guarda; Lunais lo tendrá desde entonces. Solo aparece lo que aún no tienes, y un hechizo o anillo necesita antes su orbe. Los objetos y el equipo empiezan con uno. Las tarjetas y los objetos de la historia no aparecen.
 
+# src/game_ui/src/game_ui/worldbox.rs, ftl.rs
+
+Age of Ash
+= Era de la ceniza
+
+Age of Chaos
+= Era del caos
+
+Age of Dark
+= Era de la oscuridad
+
+Age of Despair
+= Era de la desesperación
+
+Age of Hope
+= Era de la esperanza
+
+Age of Ice
+= Era del hielo
+
+Age of Moon
+= Era de la luna
+
+Age of Sun
+= Era del sol
+
+Age of Tears
+= Era de las lágrimas
+
+Age of Wonders
+= Era de las maravillas
+
+Ages the world goes through
+= Eras por las que pasa el mundo
+
+Angry villagers
+= Aldeanos furiosos
+
+Animals have babies
+= Los animales tienen crías
+
+Animals spawn
+= Aparecen animales
+
+Artillery
+= Artillería
+
+At most 100 villagers per village
+= Como máximo 100 aldeanos por aldea
+
+Backup battery
+= Batería de reserva
+
+Biome overgrowth
+= Expansión de biomas
+
+Border stealing
+= Robo de fronteras
+
+Calendar
+= Calendario
+
+Cloaking
+= Camuflaje
+
+Clone bay
+= Sala de clonación
+
+Combat kills
+= Bajas en combate
+
+Crew member
+= Tripulante
+
+Crew records
+= Récords de la tripulación
+
+Crew teleporter
+= Teletransportador
+
+Door system
+= Sistema de puertas
+
+Drone control
+= Control de drones
+
+Engines
+= Motores
+
+Erosion
+= Erosión
+
+Gives every crew member both masteries of all six skills.
+= Da a cada tripulante los dos niveles de maestría de las seis habilidades.
+
+Grass grows
+= Crece hierba
+
+Jumps survived
+= Saltos sobrevividos
+
+Kingdom expansion
+= Expansión de los reinos
+
+Lava never cools
+= La lava nunca se enfría
+
+Medbay
+= Enfermería
+
+Mental skill points
+= Puntos de habilidad mental
+
+Mind control
+= Control mental
+
+Minerals grow
+= Crecen minerales
+
+Most beacons explored
+= Más balizas exploradas
+
+Most crew hired
+= Más tripulantes contratados
+
+Most scrap collected
+= Más chatarra recogida
+
+Most ships defeated
+= Más naves derrotadas
+
+Natural disasters
+= Desastres naturales
+
+Nature skill points
+= Puntos de habilidad natural
+
+Old age
+= Muerte por vejez
+
+Other disasters
+= Otros desastres
+
+Peaceful monsters
+= Monstruos pacíficos
+
+Physical skill points
+= Puntos de habilidad física
+
+Piloted evasions
+= Evasiones pilotadas
+
+Random seeds
+= Semillas aleatorias
+
+Reactor
+= Reactor
+
+Reactor and systems
+= Reactor y sistemas
+
+Rebellions
+= Rebeliones
+
+Repair skill
+= Habilidad de reparación
+
+Reputation progress
+= Progreso de reputación
+
+Sensors
+= Sensores
+
+Tavern name
+= Nombre de la taberna
+
+This creature has no traits.
+= Esta criatura no tiene rasgos.
+
+Total beacons explored
+= Total de balizas exploradas
+
+Total crew hired
+= Total de tripulantes contratados
+
+Total scrap collected
+= Total de chatarra recogida
+
+Total ships defeated
+= Total de naves derrotadas
+
+Tumor creep never stops
+= El tumor nunca deja de extenderse
+
+Type A
+= Tipo A
+
+Type B
+= Tipo B
+
+Type C
+= Tipo C
+
+Unlock every ship
+= Desbloquear todas las naves
+
+Unlocks every ship with all its layouts.
+= Desbloquea todas las naves con todas sus variantes.
+
+Vegetation spreads
+= La vegetación se extiende
+
+Village storage
+= Almacén de la aldea
+
+Villagers have babies
+= Los aldeanos tienen hijos
+
+Villages raise armies
+= Las aldeas forman ejércitos
+
+Weapon control
+= Control de armas
+
+World laws
+= Leyes del mundo
+
+A map.wbox from AppData\\\\LocalLow\\\\mkarpenko\\\\WorldBox\\\\saves\\\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger, ruler stats and traits, the world laws and ages, and what every village has stored.
+= Un map.wbox de AppData\LocalLow\mkarpenko\WorldBox\saves\saveN (JSON comprimido con zlib, se descomprime y se vuelve a comprimir). El nivel, la experiencia, la salud, el hambre, los atributos de gobernante y los rasgos de cada unidad, las leyes y eras del mundo y lo que guarda cada aldea.
+
+Game screen: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare) and traits, the world laws and ages, and every village's stored resources. The map.wbox is unpacked and packed again on save
+= Pantalla del juego: el nivel, la experiencia, la salud, el hambre, los atributos de gobernante (diplomacia, inteligencia, administración, guerra) y los rasgos de cada unidad, las leyes y eras del mundo y los recursos guardados de cada aldea. El map.wbox se descomprime y se vuelve a comprimir al guardar
+
+Game screen: money (in copper), your name and the tavern's, reputation, skill points, the calendar, the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes
+= Pantalla del juego: dinero (en cobre), tu nombre y el de la taberna, reputación, puntos de habilidad, el calendario, las mejoras del taller, la sala y la bodega, y el inventario y la barra de acción por número de objeto con el tamaño de cada montón
+
+Game screens: scrap, fuel, missiles, drone parts and hull, the reactor and the level of every system, the run's difficulty, sector and counters, and each crew member's health, skills and records, from continue.sav; the ships and layouts unlocked, lifetime statistics and crew records, from ae_prof.sav
+= Pantallas del juego: chatarra, combustible, misiles, piezas de dron y casco, el reactor y el nivel de cada sistema, la dificultad, el sector y los contadores de la partida, y la salud, las habilidades y los récords de cada tripulante, de continue.sav; las naves y variantes desbloqueadas, las estadísticas totales y los récords de la tripulación, de ae_prof.sav
+
+SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 copper = 1 silver, 100 silver = 1 gold). Items are shown by their game id. Close the game first.
+= SaveFile-<día>-<mes>-<año>-<hora>.save. El dinero se cuenta en cobre (100 de cobre = 1 de plata, 100 de plata = 1 de oro). Los objetos aparecen con su número en el juego. Cierra antes el juego.
+
+ae_prof.sav from Documents\\\\My Games\\\\FasterThanLight: the ships and layouts you have unlocked, your lifetime statistics and the crew records. A ship's second layout (Type B) opens with two of its achievements, which are added to the profile. Close the game first.
+= ae_prof.sav de Documentos\My Games\FasterThanLight: las naves y variantes que has desbloqueado, tus estadísticas totales y los récords de la tripulación. La segunda variante de una nave (Tipo B) se abre con dos de sus logros, que se añaden al perfil. Cierra antes el juego.
+
+continue.sav from Documents\\\\My Games\\\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, the reactor and systems, and each crew member's health, skills and records. A system can't go below the bars it has switched on. Close the game first.
+= continue.sav de Documentos\My Games\FasterThanLight (la partida en curso). Chatarra, combustible, misiles, piezas de dron y casco de tu nave, la dificultad, el sector y los contadores de la partida, el reactor y los sistemas, y la salud, las habilidades y los récords de cada tripulante. Un sistema no puede bajar de las barras que tiene encendidas. Cierra antes el juego.
+
+# src/game_ui/src/game_ui/space.rs, spire2.rs, workshop.rs
+
+A count stops at the room left in that storage: 50 in a small one, 250 in a large one.
+= La cantidad se detiene en el espacio libre del almacén: 50 en uno pequeño, 250 en uno grande.
+
+Administration building
+= Edificio de administración
+
+Astronaut complex
+= Complejo de astronautas
+
+Badass
+= Intrépido
+
+Bring back lost kerbals
+= Recuperar a los kerbals perdidos
+
+Courage (0 to 1)
+= Valentía (0 a 1)
+
+Extra experience
+= Experiencia extra
+
+Fills in the tips and the daily routines of every house, as if you had bought or watched them all.
+= Rellena las pistas y las rutinas diarias de todas las casas, como si las hubieras comprado u observado.
+
+Gives every kerbal enough experience for five stars.
+= Da a cada kerbal experiencia suficiente para cinco estrellas.
+
+Kerbals who died or went missing wait at the astronaut complex again.
+= Los kerbals muertos o desaparecidos vuelven a esperar en el complejo de astronautas.
+
+Launch pad
+= Plataforma de lanzamiento
+
+Learn everything about the houses
+= Saberlo todo de las casas
+
+Mission control
+= Control de misiones
+
+Puts back up everything that was knocked down at the Space Center.
+= Reconstruye todo lo derribado en el Centro Espacial.
+
+Raises every building to its third and last level.
+= Sube cada edificio a su tercer y último nivel.
+
+Repair every building
+= Reparar todos los edificios
+
+Runway
+= Pista
+
+Space Center
+= Centro Espacial
+
+Spaceplane hangar
+= Hangar de aviones espaciales
+
+Stars come at 2, 8, 16, 32 and 64 experience. Extra experience counts on top of what a kerbal earned in flight.
+= Las estrellas llegan con 2, 8, 16, 32 y 64 de experiencia. La experiencia extra se suma a la ganada en vuelo.
+
+Stupidity (0 to 1)
+= Estupidez (0 a 1)
+
+Times crafted
+= Veces fabricado
+
+Tracking station
+= Estación de seguimiento
+
+Train the whole crew
+= Entrenar a toda la tripulación
+
+Unlocks every level of every skill without spending skill points.
+= Desbloquea todos los niveles de todas las habilidades sin gastar puntos.
+
+Upgrade every building
+= Mejorar todos los edificios
+
+Vehicle assembly building
+= Edificio de ensamblaje de vehículos
+
+current_run.save from the game's profile folder: the run you can continue. Gold, HP, your deck, relics and potions. Close the game first.
+= current_run.save de la carpeta de perfil del juego: la partida que puedes continuar. Oro, PV, tu mazo, reliquias y pociones. Cierra antes el juego.
+
+Administration
+= Administración
+
+Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, your blueprints, and the items in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot)
+= Pantalla del juego: fichas Terra, los niveles de terraformación de cada planeta, tu oxígeno, sed y salud, los ajustes de la partida, tus planos y los objetos de la mochila (con un botón para maximizar los materiales de fabricación que llena los huecos libres, ya que cada objeto ocupa uno)
+
+Game screen: caps, food, power, water, Stimpaks, RadAway, Nuka-Cola Quantum and the boxes to open, the weapons, outfits and junk in storage, crafting recipes, and every dweller's gear, level, happiness, health, radiation and S.P.E.C.I.A.L. Decrypted and encrypted again on save
+= Pantalla del juego: chapas, comida, energía, agua, estimulantes, RadAway, Nuka-Cola Quantum y las cajas por abrir, las armas, los trajes y la chatarra del almacén, las recetas de fabricación y el equipo, nivel, felicidad, salud, radiación y S.P.E.C.I.A.L. de cada habitante. Se descifra y se vuelve a cifrar al guardar
+
+Game screen: career money, BeamXP, skills and reputation from playerAttributes.json; vehicles open by name in the Tree. Written from the game's own Lua source
+= Pantalla del juego: dinero de la carrera, BeamXP, habilidades y reputación de playerAttributes.json; los vehículos se abren por nombre en el Árbol. Escrita a partir del código Lua del propio juego
+
+Game screen: cash, kudos, rent and bills, and the condition of your parts. .NET BinaryFormatter, read and written in place
+= Pantalla del juego: dinero, kudos, alquiler y facturas, y el estado de tus piezas. .NET BinaryFormatter, leído y escrito en el sitio
+
+Game screen: money (both copies kept equal), the perks and unused points of each skill and statistics. Plain JSON
+= Pantalla del juego: dinero (las dos copias se mantienen iguales), las ventajas y puntos sin usar de cada habilidad y estadísticas. JSON sin cifrar
+
+Game screen: money, level and experience, from the profile's GlobalData.dat, and the garage and skill upgrades from upgrades.dat (.NET BinaryFormatter files, read and written in place)
+= Pantalla del juego: dinero, nivel y experiencia, del GlobalData.dat del perfil, y las mejoras del taller y de habilidades, de upgrades.dat (archivos .NET BinaryFormatter, leídos y escritos en el sitio)
+
+Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses, the skill and garage upgrades, and the condition, mileage and number plates of your cars
+= Pantalla del juego: dinero, nivel, EXP y chatarra, el nombre, tiempo de juego y dificultad del perfil, los niveles de aparcamiento, graneros y almacenes desbloqueados, las mejoras de habilidades y taller, y el estado, kilometraje y matrícula de tus coches
+
+Game screen: money, quest points, the tavern's name, the skills, mood, level and salary of staff and guards, and the barrels and crates. Plain JSON
+= Pantalla del juego: dinero, puntos de misión, el nombre de la taberna, las habilidades, el ánimo, el nivel y el sueldo del personal y los guardias, y los barriles y cajas. JSON sin cifrar
+
+Game screen: money, rank, experience, the statistics, the difficulty factors, the trucks in the warehouse, and the garages, watchtowers and hidden upgrades of every map. The save is JSON followed by a NUL byte, kept as it is
+= Pantalla del juego: dinero, rango, experiencia, las estadísticas, los factores de dificultad, los camiones del almacén, y los garajes, torres de vigilancia y mejoras ocultas de cada mapa. La partida es JSON seguido de un byte NUL, que se conserva
+
+Game screen: money, store level and points, the store upgrade and storage levels, equipment, bills, totals and the day. Easy Save 3 data
+= Pantalla del juego: dinero, nivel y puntos de la tienda, los niveles de ampliación y almacén, equipamiento, facturas, totales y el día. Datos de Easy Save 3
+
+Game screen: cash, level, experience, skill points, skills, what you know about each house and hard mode. Plain JSON
+= Pantalla del juego: dinero, nivel, experiencia, puntos de habilidad, habilidades, lo que sabes de cada casa y el modo difícil. JSON sin cifrar
+
+Game screen: credits, the day and time, the difficulty options, a table of each ship's crew (health, food, rest, comfort, mood, the four attributes and the skill levels) and the items in each ship's storage
+= Pantalla del juego: créditos, el día y la hora, las opciones de dificultad, una tabla con la tripulación de cada nave (salud, comida, descanso, comodidad, ánimo, los cuatro atributos y los niveles de habilidad) y los objetos de los almacenes de cada nave
+
+Game screen: health, food, water, sleep, the five skills, crafting recipes and the day count
+= Pantalla del juego: salud, comida, agua, sueño, las cinco habilidades, las recetas de fabricación y el número de días
+
+Game screens: the run in progress (gold, HP, deck, relics and potions, from current_run.save), and each character's Ascension, wins, losses, win streaks and play time with the compendium's cards, relics, potions and events (from progress.save)
+= Pantallas del juego: la partida en curso (oro, PV, mazo, reliquias y pociones, de current_run.save), y la Ascensión, victorias, derrotas, rachas y tiempo de juego de cada personaje con las cartas, reliquias, pociones y eventos del compendio (de progress.save)
+
 # src/game_ui/workshop.rs
 
 A save .json from AppData\\LocalLow\\Untitled Studio\\Tavern Master. Gold, quest points, the tavern's name, your staff and guards, and the barrels and crates. Close the game first.
@@ -9607,9 +9986,6 @@ Keepers of Fire and Sky
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
 = progress.save de la carpeta de perfil del juego (JSON simple). Ascensión más alta, victorias, derrotas, rachas de victorias y tiempo de juego de cada personaje, más la puntuación del perfil, y las cartas, reliquias, pociones y eventos que el compendio muestra como descubiertos (marque para añadir o quitar uno).
 
-Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, the profile's score, and the cards, relics, potions and events marked discovered in the compendium (tick to add or take out), from progress.save
-= Pantalla del juego: la Ascensión más alta y la preferida de cada personaje, victorias, derrotas, rachas de victorias y tiempo de juego, la puntuación del perfil y las cartas, reliquias, pociones y eventos marcados como descubiertos en el compendio (marque para añadir o quitar), de progress.save
-
 Discovered cards
 = Cartas descubiertas
 
@@ -10447,9 +10823,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Un .pcsave de AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (se muestra en dos partes: el nombre y el día de la partida, y luego el estado del juego). Cierra el juego antes de editar.
 
-A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources.
-= Un map.wbox de AppData\LocalLow\mkarpenko\WorldBox\saves\saveN (JSON comprimido con zlib, se descomprime y se vuelve a comprimir). Nivel, experiencia, salud, hambre y estadísticas de gobernante de cada unidad, y los recursos almacenados de la primera aldea.
-
 A save_n.dat from %LOCALAPPDATA%\\HoloCure (base64 JSON, unpacked and packed again). HoloCoins and the level of each upgrade.
 = Un save_n.dat de %LOCALAPPDATA%\HoloCure (JSON en base64, se decodifica y se vuelve a codificar). HoloCoins y el nivel de cada mejora.
 
@@ -10836,9 +11209,6 @@ Fans
 
 Fire rate
 = Cadencia de disparo
-
-First village: stored resources
-= Primera aldea: recursos almacenados
 
 Food
 = Comida
@@ -11547,9 +11917,6 @@ CurrentPlayerSave.sav: the pilot's permanent progress. DNA fragments buy perks i
 
 LBAL.save (the run in progress). The save is one JSON object per line; each node of the run is shown under its path. Symbols and items are lists of names in the Tree.
 = LBAL.save (la partida en curso). La partida es un objeto JSON por línea; cada nodo de la partida se muestra bajo su ruta. Los símbolos y objetos son listas de nombres en el árbol.
-
-SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 copper = 1 silver, 100 silver = 1 gold). Items are shown by their game id.
-= SaveFile-<day>-<month>-<year>-<time>.save. El dinero se cuenta en cobre (100 de cobre = 1 de plata, 100 de plata = 1 de oro). Los objetos se muestran con su id del juego.
 
 gameN.sav is a list of 1,000 values, one per line (stored as base64 text); the screen names the lines worked out by the Luna Nights save editor. Abilities and keys are owned when the value equals their line number (80 to 84, 90 to 94) and 0 when not.
 = gameN.sav es una lista de 1000 valores, uno por línea (guardados como texto base64); la pantalla nombra las líneas descubiertas por el editor de partidas de Luna Nights. Las habilidades y llaves se poseen cuando el valor es igual al número de su línea (80 a 84, 90 a 94) y 0 cuando no.
@@ -35173,9 +35540,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5.
 = Pantalla del juego: Silver Eagles, sales, ganzúas y los niveles de infusión de Health, Shield y Salts; se desempaqueta y se vuelve a empaquetar con el MD5 de la partida.
 
-Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot)
-= Pantalla del juego: fichas Terra, los niveles de terraformación de cada planeta, su oxígeno, sed y salud, los ajustes del juego y las materias primas de su mochila (con un botón «Materiales de fabricación al máximo» que llena las ranuras libres, ya que cada objeto ocupa una ranura)
-
 Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Has a Max crafting materials button
 = Pantalla del juego: oro de Will, días transcurridos, dinero invertido del banquero, y la mochila y los objetos equipados por nombre con sus cantidades y niveles de encantamiento. Se abre como JSON y se escribe de nuevo de la misma forma. Con el botón «Materiales de fabricación al máximo»
 
@@ -35203,12 +35567,6 @@ Game screen: both heroes' levels, experience, health, energy and core stats, plu
 Game screen: campaign tokens and race counts (each is stored in three places, all shown)
 = Pantalla del juego: fichas de campaña y cantidad de carreras (cada una se guarda en tres sitios, todos mostrados)
 
-Game screen: caps, food, power, water, Stimpaks, RadAway, Lunchboxes, Mr. Handy, pet carriers and Nuka-Cola Quantum, and every dweller's level, happiness, health, radiation and S.P.E.C.I.A.L. Decrypted and encrypted again on save
-= Pantalla del juego: chapas, comida, energía, agua, Stimpaks, RadAway, Lunchboxes, Mr. Handy, transportines de mascotas y Nuka-Cola Quantum, y el nivel, la felicidad, la salud, la radiación y el S.P.E.C.I.A.L. de cada habitante. Descifrado y cifrado de nuevo al guardar
-
-Game screen: career money and BeamXP from playerAttributes.json; branch levels and vehicles open by name in the Tree. Written from the game's own Lua source
-= Pantalla del juego: dinero de la carrera y BeamXP de playerAttributes.json; los niveles de rama y los vehículos se abren por nombre en el Árbol. Escrito a partir del código Lua del propio juego
-
 Game screen: cash (in cents), data clusters, respect level and respect; the save's checksum (CRC-32) is rewritten
 = Pantalla del juego: efectivo (en centavos), clústeres de datos, nivel de respeto y respeto; se reescribe la suma de verificación (CRC-32) de la partida
 
@@ -35224,14 +35582,8 @@ Game screen: cash, every tool's ammunition and range, damage and size upgrades
 Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 = Pantalla del juego: efectivo, combustible, munición, suministros y el día de la expedición
 
-Game screen: cash, kudos and hard mode. .NET BinaryFormatter, read and written in place
-= Pantalla del juego: efectivo, kudos y modo difícil. .NET BinaryFormatter, leído y escrito en el sitio
-
 Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
 = Pantalla del juego: efectivo, nivel, XP y puntos de habilidad y de ventaja del perfil, leídos a partir de las definiciones de tipo del propio archivo ADF y editados en el sitio
-
-Game screen: cash, level, experience, skill points and hard mode. Plain JSON
-= Pantalla del juego: efectivo, nivel, experiencia, puntos de habilidad y modo difícil. JSON simple
 
 Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt). .NET BinaryFormatter, read and written in place; the vehicle, garden and other files open for Tree editing
 = Pantalla del juego: efectivo, los medidores del jugador y los indicadores de modo difícil y de muerte permanente (marguerite.txt). .NET BinaryFormatter, leído y escrito en el sitio; los archivos del vehículo, el jardín y otros se abren para editar en el Árbol
@@ -35295,9 +35647,6 @@ Game screen: credits, level, experience and each faction's reputation experience
 
 Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP and retirements, and the minerals and brewing ingredients
 = Pantalla del juego: créditos, puntos de ventaja, maestría de vanidad y XP de forja, la XP y las jubilaciones de cada enano, y los minerales e ingredientes de elaboración
-
-Game screen: credits, the day and time, the difficulty options and a table of each ship's crew (health, food, rest, comfort, mood, the four attributes and the skill levels)
-= Pantalla del juego: créditos, el día y la hora, las opciones de dificultad y una tabla con la tripulación de cada nave (salud, comida, descanso, comodidad, ánimo, los cuatro atributos y los niveles de habilidad)
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = Pantalla del juego: créditos, la cuota de beneficios y lo que se ha pagado de ella, cuotas superadas, el plazo, la luna actual, las mejoras de la nave en almacén y las estadísticas de la partida (LCSaveFile1 a 3); su experiencia y rango (LCGeneralSaveData). Descifrado y cifrado de nuevo al guardar
@@ -35373,9 +35722,6 @@ Game screen: every save slot's difficulty (Normal, Easy, Hard), health, max heal
 
 Game screen: every skater's tapes in each level, the medals of the three competitions, the high scores and the sound levels; the tape counts and the checksum are written again
 = Pantalla del juego: las cintas de cada skater en cada nivel, las medallas de las tres competiciones, las puntuaciones más altas y los niveles de sonido; se reescriben los recuentos de cintas y la suma de verificación
-
-Game screen: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare) and the first village's stored resources. The map.wbox is unpacked and packed again on save
-= Pantalla del juego: el nivel, experiencia, salud, hambre y estadísticas de gobernante (diplomacia, inteligencia, administración, guerra) de cada unidad y los recursos almacenados de la primera aldea. El map.wbox se desempaqueta y se vuelve a empaquetar al guardar
 
 Game screen: experience, healing potions, play time and a table of the carried items with their quantities
 = Pantalla del juego: experiencia, pociones curativas, tiempo de juego y una tabla de los objetos que lleva con sus cantidades
@@ -35536,9 +35882,6 @@ Game screen: health, armour, flashlight, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
 = Pantalla del juego: salud, armadura, energía del traje, munición por tipo y los cargadores de cada arma, modificados en el sitio. Los valores que el juego omitió por ser cero (sin armadura, un cargador vacío) no se pueden establecer. º aniversario ni las partidas de Lost Coast
 
-Game screen: health, food, water, sleep, the five skills and the day count
-= Pantalla del juego: salud, comida, agua, sueño, las cinco habilidades y el recuento de días
-
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (needs the compression library of any installed game, the same way the game reads it)
 = Pantalla del juego: salud, oxígeno, comida y agua con sus máximos, el inventario del jugador y cada taquilla, vehículo y contenedor de almacenamiento, modificados en el sitio en la partida (necesita la biblioteca de compresión de cualquier juego instalado, igual que la lee el juego)
 
@@ -35593,9 +35936,6 @@ Game screen: memento souls, red souls, souls, upgrade levels, health and difficu
 Game screen: metal shards, skill points and every named resource, with level and experience shown. Has a Max crafting materials button
 = Pantalla del juego: fragmentos de metal, puntos de habilidad y cada recurso con nombre, mostrando el nivel y la experiencia. Con el botón «Materiales de fabricación al máximo»
 
-Game screen: money (both copies kept equal), unused perk points of each skill and statistics. Plain JSON
-= Pantalla del juego: dinero (ambas copias se mantienen iguales), puntos de ventaja sin usar de cada habilidad y estadísticas. JSON simple
-
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release
 = Pantalla del juego: dinero (ambas copias), salud y armadura, grasa, resistencia, músculo, respeto, habilidades de conducción, de vuelo y de armas, armas y munición, línea argumental, días transcurridos y algunas opciones; se reescribe la suma de verificación. El lanzamiento de PC de 2005
 
@@ -35604,9 +35944,6 @@ Game screen: money (both copies), health, armor, the weapons held with their amm
 
 Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills)
 = Pantalla del juego: dinero (ambas copias), salud, armadura, las armas que llevas con su munición, paquetes ocultos y las estadísticas principales (progreso, saltos acrobáticos, días, bajas)
-
-Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes
-= Pantalla del juego: dinero (en cobre), las mejoras de la sala de fabricación, del piso de la taberna y de la bodega, y el inventario y la barra de acciones por id de objeto con sus tamaños de pila
 
 e.g. grape
 = p. ej. grape
@@ -35653,12 +35990,6 @@ Game screen: money, honor, fame, the Dead Eye meter and consumables (snake oil, 
 Game screen: money, house, work hours, your channel (subscribers, views, status) and every youtuber's needs, skills, levels and experience. The SQLite save is written back as a database
 = Pantalla del juego: dinero, casa, horas de trabajo, su canal (suscriptores, visualizaciones, estado) y las necesidades, habilidades, niveles y experiencia de cada youtuber. La partida SQLite se escribe de nuevo como base de datos
 
-Game screen: money, level and experience, from the profile's GlobalData.dat (a .NET BinaryFormatter file, read and written in place)
-= Pantalla del juego: dinero, nivel y experiencia, del GlobalData.dat del perfil (un archivo .NET BinaryFormatter, leído y escrito en el sitio)
-
-Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses, and the unspent skill points
-= Pantalla del juego: dinero, nivel, XP y chatarra, el nombre, tiempo de juego y dificultad del perfil, los niveles de aparcamiento, granjas y almacenes desbloqueados, y los puntos de habilidad sin gastar
-
 Game screen: money, level, experience, skill points, skill ranks, ammunition and gadget counts from a checkpoint
 = Pantalla del juego: dinero, nivel, experiencia, puntos de habilidad, rangos de habilidad, munición y cantidades de gadgets de un punto de control
 
@@ -35685,12 +36016,6 @@ Game screen: money, loan limit, experience, skills and ADR classes, each vehicle
 
 Game screen: money, prestige and the truck's fuel
 = Pantalla del juego: dinero, prestigio y el combustible del camión
-
-Game screen: money, quest points, the tavern's name and every employee's level and salary. Plain JSON
-= Pantalla del juego: dinero, puntos de misión, el nombre de la taberna y el nivel y salario de cada empleado. JSON simple
-
-Game screen: money, rank, experience, the statistics, the difficulty factors and the trucks in the warehouse. The save is JSON followed by a NUL byte, kept as it is
-= Pantalla del juego: dinero, rango, experiencia, las estadísticas, los factores de dificultad y los camiones del almacén. La partida es JSON seguido de un byte NUL, que se conserva tal cual
 
 Game screen: money, smoke bombs, poison, rope darts, arrows, bullets and snares. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. The save ends with a 4-byte value that isn't understood yet and is kept as it is
 = Pantalla del juego: dinero, bombas de humo, veneno, dardos con cuerda, flechas, balas y lazos. La partida se desembaraja (la clave de la cuenta se calcula a partir del archivo), se desempaqueta y se vuelve a empaquetar con sus comprobaciones de bloque. La partida termina con un valor de 4 bytes que aún no se entiende y se conserva tal cual
@@ -37340,9 +37665,6 @@ Game screen: gold, level, experience towards the next level and the six force po
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played)
 = Pantalla de juego: dinero, rango de gremio y los totales que guarda el juego (dinero ganado, enemigos derrotados, mazmorras completadas, combo más largo, tiempo de juego)
 
-Game screen: money, store level and points, the store upgrade and storage levels and the day. Easy Save 3 data
-= Pantalla de juego: dinero, nivel y puntos de la tienda, niveles de mejora y de almacén y el día. Datos de Easy Save 3
-
 Game screen: pesos. Every other inventory count and story flag is in the Tree
 = Pantalla de juego: pesos. El resto de cantidades del inventario y las marcas de la historia están en el Árbol
 
@@ -37825,14 +38147,8 @@ Arisen's inventory
 Main pawn's inventory
 = Inventario del peón principal
 
-continue.sav from Documents\\My Games\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, and each crew member's health and records. Close the game first.
-= continue.sav de Documentos\My Games\FasterThanLight (la partida en curso). Chatarra, combustible, misiles, piezas de dron y casco de tu nave, la dificultad, el sector y los contadores de la partida, y la salud y los registros de cada tripulante. Cierra el juego antes.
-
 Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience for the Arisen and the main pawn, and item counts in both inventories and in storage. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies
 = Pantalla de juego: oro, cristales de grieta, nivel, experiencia, salud, aguante y estadísticas base, y el rango y la experiencia de cada vocación del Arisen y del peón principal, y la cantidad de objetos de ambos inventarios y del almacenamiento. El empaquetado de la partida (cabecera, tamaño y suma de comprobación) se abre y se vuelve a escribir, y los datos del Arisen, que la partida guarda dos veces, se escriben en ambas copias
-
-Game screen: scrap, fuel, missiles, drone parts and hull, the run's difficulty, sector and counters, and each crew member's health and records, from continue.sav (file format 11, the current version)
-= Pantalla de juego: chatarra, combustible, misiles, piezas de dron y casco, la dificultad, el sector y los contadores de la partida, y la salud y los registros de cada tripulante, desde continue.sav (formato de archivo 11, la versión actual)
 
 Mage
 = Mago

@@ -137,6 +137,7 @@ pub mod xorguess;
 pub mod shifted;
 pub mod ddda;
 pub mod ftl;
+pub mod ftl_profile;
 pub mod hld;
 pub mod payday2;
 pub mod wwz;
@@ -2052,6 +2053,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         if let Ok(t) = ftl::parse(d) {
             return Some(t);
         }
+    }
+    if let Some(t) = ftl_profile::parse(d) {
+        return Some(t);
     }
     if sow::looks(d) {
         if let Ok(t) = sow::parse(d) {

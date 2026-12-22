@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- FTL: Faster Than Light: the reactor, every system and crew skills. Your profile has a screen too, to unlock ships and their layouts.
+- WorldBox: world laws and ages, the traits of every creature, and every village's storage.
+- Travellers Rest: reputation, skill points, names and the calendar.
+- Slay the Spire 2: a screen for the run in progress, with gold, HP, deck, upgrades, relics and potions.
+- Kerbal Space Program: Space Center building levels, repairs, crew training and jobs, and bringing back lost kerbals.
+- Space Haven: the items in your ships' storage.
+- Thief Simulator: skills, and the tips and routines of every house.
+- Stranded Deep: crafting recipes.
 - Fallout Shelter: weapons, outfits and junk by name, what each dweller wears, crafting recipes, and the boxes waiting to be opened.
 - SnowRunner: a Maps tab to open garages, reveal watchtowers and collect hidden upgrades.
 - The Planet Crafter: every backpack item by name, and blueprints to unlock.

@@ -174,8 +174,10 @@ fn boxes(ui: &mut Ui, cx: &mut GameCtx) {
     });
 }
 
+static BARE_HANDS: &str = "Fist";
+
 fn wearable(i: &Item, sex: &str) -> bool {
-    (i.free || i.id == "Fist") && (i.sex.is_empty() || i.sex == sex)
+    (i.free || i.id == BARE_HANDS) && (i.sex.is_empty() || i.sex == sex)
 }
 
 /// Names of the weapons and the outfits, each for a man and for a woman.

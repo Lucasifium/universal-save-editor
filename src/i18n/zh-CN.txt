@@ -2520,6 +2520,385 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 勾选后保存，露娜伊斯便会拥有它。只列出你还没有的东西，法术和戒指需要先有对应的法球。物品和装备从一件开始。门禁卡和剧情物品不在此列。
 
+# src/game_ui/src/game_ui/worldbox.rs, ftl.rs
+
+Age of Ash
+= 灰烬时代
+
+Age of Chaos
+= 混沌时代
+
+Age of Dark
+= 黑暗时代
+
+Age of Despair
+= 绝望时代
+
+Age of Hope
+= 希望时代
+
+Age of Ice
+= 冰封时代
+
+Age of Moon
+= 月亮时代
+
+Age of Sun
+= 太阳时代
+
+Age of Tears
+= 泪水时代
+
+Age of Wonders
+= 奇迹时代
+
+Ages the world goes through
+= 世界会经历的时代
+
+Angry villagers
+= 愤怒的村民
+
+Animals have babies
+= 动物会生育
+
+Animals spawn
+= 动物会出现
+
+Artillery
+= 火炮系统
+
+At most 100 villagers per village
+= 每个村庄最多 100 名村民
+
+Backup battery
+= 备用电池
+
+Biome overgrowth
+= 生物群系扩张
+
+Border stealing
+= 蚕食边境
+
+Calendar
+= 日历
+
+Cloaking
+= 隐形系统
+
+Clone bay
+= 克隆舱
+
+Combat kills
+= 战斗击杀
+
+Crew member
+= 船员
+
+Crew records
+= 船员记录
+
+Crew teleporter
+= 船员传送器
+
+Door system
+= 舱门系统
+
+Drone control
+= 无人机控制
+
+Engines
+= 引擎
+
+Erosion
+= 侵蚀
+
+Gives every crew member both masteries of all six skills.
+= 让每名船员的六项技能都达到两级精通。
+
+Grass grows
+= 草地生长
+
+Jumps survived
+= 存活跃迁次数
+
+Kingdom expansion
+= 王国扩张
+
+Lava never cools
+= 熔岩永不冷却
+
+Medbay
+= 医疗舱
+
+Mental skill points
+= 精神技能点
+
+Mind control
+= 心灵控制
+
+Minerals grow
+= 矿物生长
+
+Most beacons explored
+= 单局最多探索信标
+
+Most crew hired
+= 单局最多雇佣船员
+
+Most scrap collected
+= 单局最多收集废料
+
+Most ships defeated
+= 单局最多击败飞船
+
+Natural disasters
+= 自然灾害
+
+Nature skill points
+= 自然技能点
+
+Old age
+= 衰老死亡
+
+Other disasters
+= 其他灾难
+
+Peaceful monsters
+= 和平的怪物
+
+Physical skill points
+= 体力技能点
+
+Piloted evasions
+= 驾驶闪避次数
+
+Random seeds
+= 随机种子
+
+Reactor
+= 反应堆
+
+Reactor and systems
+= 反应堆与系统
+
+Rebellions
+= 叛乱
+
+Repair skill
+= 维修技能
+
+Reputation progress
+= 声望进度
+
+Sensors
+= 传感器
+
+Tavern name
+= 酒馆名称
+
+This creature has no traits.
+= 该生物没有特质。
+
+Total beacons explored
+= 累计探索信标
+
+Total crew hired
+= 累计雇佣船员
+
+Total scrap collected
+= 累计收集废料
+
+Total ships defeated
+= 累计击败飞船
+
+Tumor creep never stops
+= 肿瘤蔓延永不停止
+
+Type A
+= A 型
+
+Type B
+= B 型
+
+Type C
+= C 型
+
+Unlock every ship
+= 解锁所有飞船
+
+Unlocks every ship with all its layouts.
+= 解锁所有飞船及其全部布局。
+
+Vegetation spreads
+= 植被蔓延
+
+Village storage
+= 村庄仓库
+
+Villagers have babies
+= 村民会生育
+
+Villages raise armies
+= 村庄会组建军队
+
+Weapon control
+= 武器控制
+
+World laws
+= 世界法则
+
+A map.wbox from AppData\\\\LocalLow\\\\mkarpenko\\\\WorldBox\\\\saves\\\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger, ruler stats and traits, the world laws and ages, and what every village has stored.
+= AppData\LocalLow\mkarpenko\WorldBox\saves\saveN 中的 map.wbox（zlib 压缩的 JSON，解压后再压缩）。每个单位的等级、经验、生命、饥饿、统治属性和特质，世界法则和时代，以及每个村庄的储备。
+
+Game screen: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare) and traits, the world laws and ages, and every village's stored resources. The map.wbox is unpacked and packed again on save
+= 游戏界面：每个单位的等级、经验、生命、饥饿、统治属性（外交、智力、管理、战争）和特质，世界法则和时代，以及每个村庄储存的资源。保存时 map.wbox 会解压后再压缩
+
+Game screen: money (in copper), your name and the tavern's, reputation, skill points, the calendar, the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes
+= 游戏界面：金钱（以铜币计）、你和酒馆的名字、声望、技能点、日历、制作间、大厅和酒窖的升级，以及按物品编号列出的背包和快捷栏及其堆叠数量
+
+Game screens: scrap, fuel, missiles, drone parts and hull, the reactor and the level of every system, the run's difficulty, sector and counters, and each crew member's health, skills and records, from continue.sav; the ships and layouts unlocked, lifetime statistics and crew records, from ae_prof.sav
+= 游戏界面：来自 continue.sav 的废料、燃料、导弹、无人机零件和船体，反应堆和各系统等级，本局的难度、星区和各项计数，以及每名船员的生命、技能和记录；来自 ae_prof.sav 的已解锁飞船和布局、累计统计和船员记录
+
+SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 copper = 1 silver, 100 silver = 1 gold). Items are shown by their game id. Close the game first.
+= SaveFile-<日>-<月>-<年>-<时间>.save。金钱以铜币计（100 铜 = 1 银，100 银 = 1 金）。物品以游戏内编号显示。请先关闭游戏。
+
+ae_prof.sav from Documents\\\\My Games\\\\FasterThanLight: the ships and layouts you have unlocked, your lifetime statistics and the crew records. A ship's second layout (Type B) opens with two of its achievements, which are added to the profile. Close the game first.
+= Documents\My Games\FasterThanLight 中的 ae_prof.sav：已解锁的飞船和布局、累计统计和船员记录。飞船的第二种布局（B 型）需要该船的两项成就，这些成就会加入档案。请先关闭游戏。
+
+continue.sav from Documents\\\\My Games\\\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, the reactor and systems, and each crew member's health, skills and records. A system can't go below the bars it has switched on. Close the game first.
+= Documents\My Games\FasterThanLight 中的 continue.sav（进行中的一局）。飞船的废料、燃料、导弹、无人机零件和船体，本局的难度、星区和各项计数，反应堆和各系统，以及每名船员的生命、技能和记录。系统等级不能低于已启用的格数。请先关闭游戏。
+
+# src/game_ui/src/game_ui/space.rs, spire2.rs, workshop.rs
+
+A count stops at the room left in that storage: 50 in a small one, 250 in a large one.
+= 数量以该仓库的剩余空间为限：小型 50，大型 250。
+
+Administration building
+= 行政大楼
+
+Astronaut complex
+= 航天员中心
+
+Badass
+= 硬汉
+
+Bring back lost kerbals
+= 找回失去的坎巴拉人
+
+Courage (0 to 1)
+= 勇气（0 到 1）
+
+Extra experience
+= 额外经验
+
+Fills in the tips and the daily routines of every house, as if you had bought or watched them all.
+= 补全每栋房屋的情报和作息，如同你已全部购买或观察过。
+
+Gives every kerbal enough experience for five stars.
+= 给每个坎巴拉人足够升到五星的经验。
+
+Kerbals who died or went missing wait at the astronaut complex again.
+= 死亡或失踪的坎巴拉人会重新在航天员中心待命。
+
+Launch pad
+= 发射台
+
+Learn everything about the houses
+= 掌握所有房屋情报
+
+Mission control
+= 任务控制中心
+
+Puts back up everything that was knocked down at the Space Center.
+= 重建航天中心里被撞毁的一切。
+
+Raises every building to its third and last level.
+= 将每座建筑升到第三级，也就是最高级。
+
+Repair every building
+= 修复所有建筑
+
+Runway
+= 跑道
+
+Space Center
+= 航天中心
+
+Spaceplane hangar
+= 空天飞机机库
+
+Stars come at 2, 8, 16, 32 and 64 experience. Extra experience counts on top of what a kerbal earned in flight.
+= 经验达到 2、8、16、32 和 64 时各得一星。额外经验会加在飞行所得经验之上。
+
+Stupidity (0 to 1)
+= 愚蠢（0 到 1）
+
+Times crafted
+= 制作次数
+
+Tracking station
+= 追踪站
+
+Train the whole crew
+= 训练全体船员
+
+Unlocks every level of every skill without spending skill points.
+= 无需消耗技能点，解锁每项技能的所有等级。
+
+Upgrade every building
+= 升级所有建筑
+
+Vehicle assembly building
+= 载具装配大楼
+
+current_run.save from the game's profile folder: the run you can continue. Gold, HP, your deck, relics and potions. Close the game first.
+= 游戏档案文件夹中的 current_run.save，即可以继续的那一局。金币、生命、牌组、遗物和药水。请先关闭游戏。
+
+Administration
+= 行政
+
+Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, your blueprints, and the items in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot)
+= 游戏界面：Terra 代币、每颗星球的地球化数值、氧气、口渴和生命值、游戏设置、蓝图，以及背包物品（附带制作材料最大化按钮，用来填满空格，因为每件物品占一格）
+
+Game screen: caps, food, power, water, Stimpaks, RadAway, Nuka-Cola Quantum and the boxes to open, the weapons, outfits and junk in storage, crafting recipes, and every dweller's gear, level, happiness, health, radiation and S.P.E.C.I.A.L. Decrypted and encrypted again on save
+= 游戏界面：瓶盖、食物、电力、水、治疗针、消辐宁、量子核子可乐和待开的箱子，仓库中的武器、服装和废品，制作配方，以及每位居民的装备、等级、幸福度、生命值、辐射和 S.P.E.C.I.A.L.。先解密，保存时再重新加密
+
+Game screen: career money, BeamXP, skills and reputation from playerAttributes.json; vehicles open by name in the Tree. Written from the game's own Lua source
+= 游戏界面：playerAttributes.json 中的生涯资金、BeamXP、技能和声望；载具可在树中按名称打开。根据游戏自带的 Lua 源码编写
+
+Game screen: cash, kudos, rent and bills, and the condition of your parts. .NET BinaryFormatter, read and written in place
+= 游戏界面：现金、声誉、租金和账单，以及零件的状态。.NET BinaryFormatter，原位读写
+
+Game screen: money (both copies kept equal), the perks and unused points of each skill and statistics. Plain JSON
+= 游戏界面：金钱（两处数值保持一致）、每项技能的专长和未用点数，以及统计数据。纯 JSON
+
+Game screen: money, level and experience, from the profile's GlobalData.dat, and the garage and skill upgrades from upgrades.dat (.NET BinaryFormatter files, read and written in place)
+= 游戏界面：档案 GlobalData.dat 中的金钱、等级和经验，以及 upgrades.dat 中的车库和技能升级（.NET BinaryFormatter 文件，原位读写）
+
+Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses, the skill and garage upgrades, and the condition, mileage and number plates of your cars
+= 游戏界面：金钱、等级、经验和废料，档案的名称、游戏时间和难度，已解锁的停车楼层、谷仓和仓库，技能和车库升级，以及车辆的状态、里程和车牌
+
+Game screen: money, quest points, the tavern's name, the skills, mood, level and salary of staff and guards, and the barrels and crates. Plain JSON
+= 游戏界面：金钱、任务点数、酒馆名称，员工和守卫的技能、心情、等级和工资，以及酒桶和木箱。纯 JSON
+
+Game screen: money, rank, experience, the statistics, the difficulty factors, the trucks in the warehouse, and the garages, watchtowers and hidden upgrades of every map. The save is JSON followed by a NUL byte, kept as it is
+= 游戏界面：金钱、等级、经验、统计数据、难度系数、仓库中的卡车，以及每张地图的车库、瞭望塔和隐藏升级。存档是末尾带 NUL 字节的 JSON，该字节保持原样
+
+Game screen: money, store level and points, the store upgrade and storage levels, equipment, bills, totals and the day. Easy Save 3 data
+= 游戏界面：金钱、商店等级和点数、店面扩建和仓库等级、设备、账单、总计和天数。Easy Save 3 数据
+
+Game screen: cash, level, experience, skill points, skills, what you know about each house and hard mode. Plain JSON
+= 游戏界面：现金、等级、经验、技能点、技能、你对每栋房屋的了解以及困难模式。纯 JSON
+
+Game screen: credits, the day and time, the difficulty options, a table of each ship's crew (health, food, rest, comfort, mood, the four attributes and the skill levels) and the items in each ship's storage
+= 游戏界面：信用点、日期和时间、难度选项、每艘飞船的船员表（生命、食物、休息、舒适、心情、四项属性和技能等级），以及每艘飞船仓库中的物品
+
+Game screen: health, food, water, sleep, the five skills, crafting recipes and the day count
+= 游戏界面：生命、食物、水分、睡眠、五项技能、制作配方和天数
+
+Game screens: the run in progress (gold, HP, deck, relics and potions, from current_run.save), and each character's Ascension, wins, losses, win streaks and play time with the compendium's cards, relics, potions and events (from progress.save)
+= 游戏界面：进行中的一局（来自 current_run.save 的金币、生命、牌组、遗物和药水），以及每个角色的进阶、胜负、连胜和游戏时间，还有图鉴中的卡牌、遗物、药水和事件（来自 progress.save）
+
 # src/game_ui/workshop.rs
 
 A save .json from AppData\\LocalLow\\Untitled Studio\\Tavern Master. Gold, quest points, the tavern's name, your staff and guards, and the barrels and crates. Close the game first.
@@ -9607,9 +9986,6 @@ Keepers of Fire and Sky
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
 = 游戏配置文件夹中的 progress.save（纯 JSON）。每个角色的最高进阶、胜场、败场、连胜和游戏时间，配置文件的分数，以及图鉴中显示为已发现的卡牌、遗物、药水和事件（勾选即可添加或移除）。
 
-Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, the profile's score, and the cards, relics, potions and events marked discovered in the compendium (tick to add or take out), from progress.save
-= 游戏界面：来自 progress.save 的每位角色的最高和偏好 Ascension、胜场、负场、连胜次数和游戏时间，个人资料的得分，以及图鉴中标记为已发现的卡牌、遗物、药水和事件（勾选即可添加或移除）
-
 Discovered cards
 = 已发现的卡牌
 
@@ -10447,9 +10823,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = 来自 AppData\LocalLow\niceplay games\Potion Craft\SavesSteam 的 .pcsave（分为两部分显示：存档名称与天数，以及游戏状态）。编辑前请关闭游戏。
 
-A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources.
-= 来自 AppData\LocalLow\mkarpenko\WorldBox\saves\saveN 的 map.wbox（zlib 压缩的 JSON，会解压并重新压缩）。每个单位的等级、经验、生命值、饥饿和统治者属性，以及第一个村庄的库存资源。
-
 A save_n.dat from %LOCALAPPDATA%\\HoloCure (base64 JSON, unpacked and packed again). HoloCoins and the level of each upgrade.
 = 来自 %LOCALAPPDATA%\HoloCure 的 save_n.dat（base64 JSON，会解码并重新编码）。HoloCoins 以及每项升级的等级。
 
@@ -10836,9 +11209,6 @@ Fans
 
 Fire rate
 = 射速
-
-First village: stored resources
-= 第一个村庄：库存资源
 
 Food
 = 食物
@@ -11547,9 +11917,6 @@ CurrentPlayerSave.sav: the pilot's permanent progress. DNA fragments buy perks i
 
 LBAL.save (the run in progress). The save is one JSON object per line; each node of the run is shown under its path. Symbols and items are lists of names in the Tree.
 = LBAL.save（进行中的一局）。存档每行一个 JSON 对象；这一局的每个节点都显示在其路径下。符号和物品是树中的名称列表。
-
-SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 copper = 1 silver, 100 silver = 1 gold). Items are shown by their game id.
-= SaveFile-<day>-<month>-<year>-<time>.save。金钱以铜币计算（100 铜币 = 1 银币，100 银币 = 1 金币）。物品按游戏内 ID 显示。
 
 gameN.sav is a list of 1,000 values, one per line (stored as base64 text); the screen names the lines worked out by the Luna Nights save editor. Abilities and keys are owned when the value equals their line number (80 to 84, 90 to 94) and 0 when not.
 = gameN.sav 是包含 1000 个值的列表，每行一个（以 base64 文本保存）；界面会标出 Luna Nights 存档编辑器所推断的行。当数值等于其行号（80 至 84、90 至 94）时表示拥有该能力或钥匙，否则为 0。
@@ -35166,9 +35533,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5.
 = 游戏界面：Silver Eagles、salts、撬锁器，以及 Health、Shield 和 Salts 的灌注等级；会解包，并连同存档的 MD5 重新打包。
 
-Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot)
-= 游戏界面：Terra 代币、每颗星球的地球化改造等级、你的氧气、口渴度和生命值、游戏设置，以及背包中的原材料（带有“制作材料拉满”按钮，会填满空闲栏位，因为每件物品占一个栏位）
-
 Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Has a Max crafting materials button
 = 游戏界面：Will 的金币、已过天数、银行家的投资金额，以及按名称列出的背包和已装备物品及其数量和附魔等级。以 JSON 形式打开，并以同样方式写回。带有“制作材料拉满”按钮
 
@@ -35196,12 +35560,6 @@ Game screen: both heroes' levels, experience, health, energy and core stats, plu
 Game screen: campaign tokens and race counts (each is stored in three places, all shown)
 = 游戏界面：战役代币和比赛次数（每项存储在三个位置，全部显示）
 
-Game screen: caps, food, power, water, Stimpaks, RadAway, Lunchboxes, Mr. Handy, pet carriers and Nuka-Cola Quantum, and every dweller's level, happiness, health, radiation and S.P.E.C.I.A.L. Decrypted and encrypted again on save
-= 游戏界面：瓶盖、食物、电力、水、Stimpak、RadAway、Lunchbox、Mr. Handy、宠物笼和 Nuka-Cola Quantum，以及每位居民的等级、幸福度、生命值、辐射和 S.P.E.C.I.A.L.。会解密，并在保存时重新加密
-
-Game screen: career money and BeamXP from playerAttributes.json; branch levels and vehicles open by name in the Tree. Written from the game's own Lua source
-= 游戏界面：来自 playerAttributes.json 的生涯金钱和 BeamXP；分支等级和车辆会以名称显示在树状视图中。根据游戏自带的 Lua 源码编写
-
 Game screen: cash (in cents), data clusters, respect level and respect; the save's checksum (CRC-32) is rewritten
 = 游戏界面：现金（以分为单位）、数据集群、尊重等级和尊重值；存档的校验和（CRC-32）会重新写入
 
@@ -35217,14 +35575,8 @@ Game screen: cash, every tool's ammunition and range, damage and size upgrades
 Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 = 游戏界面：现金、燃料、弹药、补给和远征的天数
 
-Game screen: cash, kudos and hard mode. .NET BinaryFormatter, read and written in place
-= 游戏界面：现金、kudos 和困难模式。.NET BinaryFormatter，就地读写
-
 Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
 = 游戏界面：个人资料的现金、等级、XP 以及技能点和特技点，读取自 ADF 文件自带的类型定义并就地编辑
-
-Game screen: cash, level, experience, skill points and hard mode. Plain JSON
-= 游戏界面：现金、等级、经验、技能点和困难模式。纯 JSON
 
 Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt). .NET BinaryFormatter, read and written in place; the vehicle, garden and other files open for Tree editing
 = 游戏界面：现金、玩家的各项计量条，以及困难模式和永久死亡标志（marguerite.txt）。.NET BinaryFormatter，就地读写；载具、花园及其他文件可在树状视图中编辑
@@ -35288,9 +35640,6 @@ Game screen: credits, level, experience and each faction's reputation experience
 
 Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP and retirements, and the minerals and brewing ingredients
 = 游戏界面：credits、特技点、vanity mastery 和锻造 XP、每位矮人的 XP 和退役次数，以及矿物和酿造原料
-
-Game screen: credits, the day and time, the difficulty options and a table of each ship's crew (health, food, rest, comfort, mood, the four attributes and the skill levels)
-= 游戏界面：credits、日期和时间、难度选项，以及每艘飞船船员的表格（生命值、食物、休息、舒适度、情绪、四项属性和技能等级）
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = 游戏界面：credits、利润配额及已缴纳金额、已完成的配额数、截止日期、当前月球、仓库中的飞船升级以及本次游玩的统计数据（LCSaveFile1 至 3）；你的经验和等级（LCGeneralSaveData）。会解密，并在保存时重新加密
@@ -35366,9 +35715,6 @@ Game screen: every save slot's difficulty (Normal, Easy, Hard), health, max heal
 
 Game screen: every skater's tapes in each level, the medals of the three competitions, the high scores and the sound levels; the tape counts and the checksum are written again
 = 游戏界面：每位滑板手在各关卡中的录像带、三项比赛的奖牌、最高分和音量；录像带数量和校验和会重新写入
-
-Game screen: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare) and the first village's stored resources. The map.wbox is unpacked and packed again on save
-= 游戏界面：每个单位的等级、经验、生命值、饥饿度和统治者属性（外交、智力、管理、战争），以及第一个村庄的库存资源。map.wbox 会被解包，并在保存时重新打包
 
 Game screen: experience, healing potions, play time and a table of the carried items with their quantities
 = 游戏界面：经验、治疗药水、游戏时间，以及携带物品及其数量的表格
@@ -35529,9 +35875,6 @@ Game screen: health, armour, flashlight, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
 = 游戏界面：生命值、护甲、防护服电量、各类弹药以及每件武器的弹匣，就地修改。游戏因数值为零而未记录的项目（无护甲、空弹匣）无法设置。
 
-Game screen: health, food, water, sleep, the five skills and the day count
-= 游戏界面：生命值、食物、水、睡眠、五项技能和天数
-
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (needs the compression library of any installed game, the same way the game reads it)
 = 游戏界面：生命值、氧气、食物和水及其上限、玩家物品栏以及每个储物柜、载具和储存容器，在存档中就地修改（需要任一已安装游戏自带的 压缩库，与游戏读取它的方式相同）
 
@@ -35586,9 +35929,6 @@ Game screen: memento souls, red souls, souls, upgrade levels, health and difficu
 Game screen: metal shards, skill points and every named resource, with level and experience shown. Has a Max crafting materials button
 = 游戏界面：metal shards、技能点和每种有名称的资源，并显示等级和经验。带有“制作材料拉满”按钮
 
-Game screen: money (both copies kept equal), unused perk points of each skill and statistics. Plain JSON
-= 游戏界面：金钱（两份副本保持一致）、每项技能未使用的特技点和统计数据。纯 JSON
-
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release
 = 游戏界面：金钱（两份副本）、生命值和护甲、脂肪、耐力、肌肉、尊重、驾驶、飞行和武器技能、武器和弹药、剧情线、已过天数和少量选项；校验和会重新写入。2005 年 PC 版
 
@@ -35597,9 +35937,6 @@ Game screen: money (both copies), health, armor, the weapons held with their amm
 
 Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills)
 = 游戏界面：金钱（两份副本）、生命值、护甲、持有的武器和弹药、隐藏包裹和主要统计数据（进度、特技跳跃、天数、击杀数）
-
-Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes
-= 游戏界面：金钱（以铜币计）、制作室、酒馆楼层和地窖的升级，以及按物品 ID 列出的物品栏和动作栏及其堆叠数量
 
 e.g. grape
 = 例如 grape
@@ -35646,12 +35983,6 @@ Game screen: money, honor, fame, the Dead Eye meter and consumables (snake oil, 
 Game screen: money, house, work hours, your channel (subscribers, views, status) and every youtuber's needs, skills, levels and experience. The SQLite save is written back as a database
 = 游戏界面：金钱、房屋、工作时长、你的频道（订阅数、观看数、状态），以及每位 YouTuber 的需求、技能、等级和经验。SQLite 存档会以数据库形式写回
 
-Game screen: money, level and experience, from the profile's GlobalData.dat (a .NET BinaryFormatter file, read and written in place)
-= 游戏界面：来自个人资料 GlobalData.dat（一个 .NET BinaryFormatter 文件，就地读写）的金钱、等级和经验
-
-Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses, and the unspent skill points
-= 游戏界面：金钱、等级、XP 和废料，个人资料的名称、游戏时间和难度，以及已解锁的停车场层、谷仓和仓库，以及未使用的技能点
-
 Game screen: money, level, experience, skill points, skill ranks, ammunition and gadget counts from a checkpoint
 = 游戏界面：来自检查点的金钱、等级、经验、技能点、技能等级、弹药和小工具数量
 
@@ -35678,12 +36009,6 @@ Game screen: money, loan limit, experience, skills and ADR classes, each vehicle
 
 Game screen: money, prestige and the truck's fuel
 = 游戏界面：金钱、声望和卡车的燃料
-
-Game screen: money, quest points, the tavern's name and every employee's level and salary. Plain JSON
-= 游戏界面：金钱、任务点数、酒馆的名称以及每位员工的等级和薪水。纯 JSON
-
-Game screen: money, rank, experience, the statistics, the difficulty factors and the trucks in the warehouse. The save is JSON followed by a NUL byte, kept as it is
-= 游戏界面：金钱、等级、经验、统计数据、难度因子以及仓库中的卡车。该存档为 JSON 后接一个 NUL 字节，会原样保留
 
 Game screen: money, smoke bombs, poison, rope darts, arrows, bullets and snares. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. The save ends with a 4-byte value that isn't understood yet and is kept as it is
 = 游戏界面：金钱、烟雾弹、毒药、绳镖、箭矢、子弹和陷阱。存档会被解除混淆（账户密钥从文件中推算得出）、解包，并在保存时连同区块校验重新打包。存档末尾有一个尚未弄清含义的 4 字节值，会原样保留
@@ -37333,9 +37658,6 @@ Game screen: gold, level, experience towards the next level and the six force po
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played)
 = 游戏界面：金钱、公会等级以及游戏记录的累计数据（累计赚取金钱、击败敌人数、通关地下城数、最长连击、游戏时间）
 
-Game screen: money, store level and points, the store upgrade and storage levels and the day. Easy Save 3 data
-= 游戏界面：金钱、商店等级和点数、升级和仓库等级以及天数。Easy Save 3 数据
-
 Game screen: pesos. Every other inventory count and story flag is in the Tree
 = 游戏界面：比索。其他物品数量和剧情标记在“树”中
 
@@ -37818,14 +38140,8 @@ Arisen's inventory
 Main pawn's inventory
 = 主随从物品栏
 
-continue.sav from Documents\\My Games\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, and each crew member's health and records. Close the game first.
-= 文档\My Games\FasterThanLight 中的 continue.sav(进行中的一局)。你飞船的废料、燃料、导弹、无人机零件和船体，本局的难度、星区和计数，以及每名船员的生命与记录。请先关闭游戏。
-
 Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience for the Arisen and the main pawn, and item counts in both inventories and in storage. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies
 = 游戏界面:金币、裂隙水晶、等级、经验、生命、耐力和基础属性，以及觉醒者和主随从每个职业的等级与经验，以及两个物品栏和仓库中的物品数量。存档的封装(文件头、大小和校验和)会被打开并重新写入，存档中保存两份的觉醒者数据会写入两份
-
-Game screen: scrap, fuel, missiles, drone parts and hull, the run's difficulty, sector and counters, and each crew member's health and records, from continue.sav (file format 11, the current version)
-= 游戏界面:废料、燃料、导弹、无人机零件和船体，本局的难度、星区和计数，以及每名船员的生命与记录，来自 continue.sav(文件格式 11,当前版本)
 
 Mage
 = 法师
