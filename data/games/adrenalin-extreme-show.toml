@@ -1,0 +1,15 @@
+name = "Adrenalin: Extreme Show"
+tab = "Driver"
+accent = [200, 170, 50]
+kind = "INI / config"
+markers = ["/game/money", "/car/model"]
+subtitle = '''local_player.cfg from <game folder>\Game. Money. Close the game first.'''
+tiles = [
+    ["Money", "/game/money"],
+]
+
+[[sections]]
+title = "Driver"
+rows = [
+    ["Money", "/game/money"],
+]
