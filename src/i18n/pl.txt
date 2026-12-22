@@ -13605,9 +13605,6 @@ e.g. Smithing
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. Zapis jest odszyfrowywany na czas edycji i szyfrowany ponownie przy zapisie. Gil sięga do 9 999 999, przedmioty i komponenty do 99. PŻ, siła i magia to własne wartości postaci, bez broni i akcesoriów.
 
-Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
-= Podnosi do 99, najwyższej wartości w grze, każdy komponent i katalizator, który już masz. Przedmioty i przedmioty kluczowe pozostają bez zmian.
-
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = generalprogress.bepis w folderze slotu zapisu. Każdy wariant broni ma wartość 1, gdy jest posiadany, i 0, gdy nie; pliki poziomów (lvlNprogress.bepis) zawierają rangi i sekrety.
 
@@ -29016,9 +29013,6 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves
 = Ekran gry: gil, postęp fabuły i rekord Triple Triad, doświadczenie, HP i premie do statystyk drużyny, każda zgromadzona magia, Guardian Forces (doświadczenie, HP, zdobyte), wszystkie 198 slotów torby i ilość każdej karty Triple Triad. CRC zapisu jest zapisywane ponownie. Sprawdzono na publicznych zapisach
 
-Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves
-= Ekran gry: gil, PK, PŻ, siła i magia każdego członka drużyny oraz liczby przedmiotów i komponentów z przyciskiem maksymalizacji materiałów do wytwarzania. Zapis jest odszyfrowywany, edytowany i szyfrowany ponownie, z ponownie zapisaną sumą kontrolną. Sprawdzono na publicznych zapisach
-
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves
 = Ekran gry: złoto i monety, poziom, doświadczenie, HP, MP, SP, atrybuty, wyposażenie i stany każdego członka drużyny oraz zapas każdego przedmiotu, broni, zbroi, akcesorium, jaja many i kosztowności. Sprawdzono na publicznych zapisach
 
@@ -40869,6 +40863,15 @@ Magic and abilities
 
 Learn all magic
 = Naucz całej magii
+
+Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
+= Wybierz poziom dla sztuki, której nie masz, aby ją dodać. Jeśli masz kilka takich samych, pokazana jest najlepsza.
+
+Abilities of roles this character doesn't have yet are left out.
+= Umiejętności ról, których ta postać jeszcze nie ma, są pominięte.
+
+Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.
+= Ustawia każdy komponent i katalizator na 99, najwyższą wartość w grze, i dodaje brakujące. Przedmioty i przedmioty kluczowe pozostają bez zmian.
 
 A save slot of KHBbSFM_WW.png (PC).
 = Slot z pliku KHBbSFM_WW.png (PC).

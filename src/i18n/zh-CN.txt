@@ -13606,9 +13606,6 @@ e.g. Smithing
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat。编辑时会解密存档，保存时重新加密。Gil 上限为 9,999,999，道具和素材上限为 99。HP、力量和魔力是角色自身的数值，不含武器和饰品。
 
-Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
-= 将你已拥有的每种素材和催化剂提升到游戏上限 99。道具和重要物品保持不变。
-
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = 存档位文件夹中的 generalprogress.bepis。每种武器变体拥有时为 1，否则为 0；关卡文件（lvlNprogress.bepis）保存评级和秘密。
 
@@ -29020,9 +29017,6 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves
 = 游戏界面：gil、剧情进度和 Triple Triad 战绩、队伍的经验、HP 和属性加成、每种库存魔法、Guardian Force（经验、HP、是否已获得）、全部 198 个背包栏位以及每张 Triple Triad 卡牌的数量。存档的 CRC 会重新写入。已在公开存档上检查
 
-Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves
-= 游戏界面：gil、每位队员的 CP、HP、力量和魔力，以及道具和素材数量（带制作材料全满按钮）。存档会被解密、编辑并重新加密，同时重新写入校验和。已在公开存档上检查
-
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves
 = 游戏界面：金币和硬币、每位队伍成员的等级、经验、HP、MP、SP、属性、装备和状态，以及每件物品、武器、护甲、饰品、mana egg 和贵重物品的库存。已在公开存档上检查
 
@@ -40860,6 +40854,15 @@ Magic and abilities
 
 Learn all magic
 = 学会全部魔法
+
+Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
+= 为尚未拥有的装备选择等级即可添加。同类装备有多件时，显示最好的一件。
+
+Abilities of roles this character doesn't have yet are left out.
+= 该角色尚未拥有的职能的能力不会列出。
+
+Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.
+= 将每种素材和催化剂设为游戏上限 99，并添加你没有的。道具和重要物品保持不变。
 
 A save slot of KHBbSFM_WW.png (PC).
 = KHBbSFM_WW.png 中的一个存档位（PC）。
