@@ -54778,3 +54778,126 @@ Athena
 
 Documents\\My Games\\Rise of the Argonauts
 = Documents\\My Games\\Rise of the Argonauts
+
+savegame<NNNN>.dat (one file per save) from C:\\Users\\Public\\Documents\\Jagged Alliance - Back in Action. Money, and the level, experience, attributes and skills of your team and of every other mercenary. Close the game first.
+= C:\Users\Public\Documents\Jagged Alliance - Back in Action 中的 savegame<NNNN>.dat（每个存档一个文件）。金钱，以及你的队伍和其他所有佣兵的等级、经验、属性和技能。请先关闭游戏。
+
+Game screen: money, and the level, experience, attributes and skills of your team and of every other mercenary
+= 游戏界面：金钱，以及你的队伍和其他所有佣兵的等级、经验、属性和技能
+
+savegame<NNNN>.dat (one file per save) from C:\\Users\\Public\\Documents\\Jagged Alliance - Crossfire. Money, and the level, experience, attributes and skills of your team and of every other mercenary. Close the game first.
+= C:\Users\Public\Documents\Jagged Alliance - Crossfire 中的 savegame<NNNN>.dat（每个存档一个文件）。金钱，以及你的队伍和其他所有佣兵的等级、经验、属性和技能。请先关闭游戏。
+
+Game screen: money, and the level, experience, attributes and skills of your team and of every other mercenary
+= 游戏界面：金钱，以及你的队伍和其他所有佣兵的等级、经验、属性和技能
+
+gamestate.xrg from the save's folder under Sbz1\\Save in the game's folder. Gold, the gold found in each mission, and what each character carries. Close the game first.
+= 游戏文件夹 Sbz1\Save 中存档文件夹里的 gamestate.xrg。金币、每个任务找到的金币，以及每个角色携带的物品。请先关闭游戏。
+
+Game screen: gold, the gold found in each mission, and what each character carries
+= 游戏界面：金币、每个任务找到的金币，以及每个角色携带的物品
+
+LEVEL <NN>.xrg (one file per level) from Sbz1\\Save in the game's folder. Health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks. Close the game first.
+= 游戏文件夹 Sbz1\Save 中的 LEVEL <NN>.xrg（每关一个文件）。生命、法力、每类武器、箭、护甲、神力、连击和特殊攻击。请先关闭游戏。
+
+Game screen: health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks
+= 游戏界面：生命、法力、每类武器、箭、护甲、神力、连击和特殊攻击
+
+<map>.dat (one file per map) from Documents\\My Games\\DisciplesIII\\Save\\Maps, also for Resurrection. Gold, stone and mana, and your units' HP and attributes, skill points, runes and other items. Close the game first.
+= Documents\My Games\DisciplesIII\Save\Maps 中的 <map>.dat（每张地图一个文件，Resurrection 也一样）。金币、石头和法力，以及你部队的生命值、属性、技能点、符文和其他物品。请先关闭游戏。
+
+Game screen: gold, stone and mana, and your units' HP and attributes, skill points, runes and other items
+= 游戏界面：金币、石头和法力，以及你部队的生命值、属性、技能点、符文和其他物品
+
+Everyone else
+= 其他所有人
+
+Attacks
+= 攻击
+
+Divine powers
+= 神力
+
+Gold found
+= 找到的金币
+
+Gold to find
+= 可找到的金币
+
+Weapon in hand
+= 手持武器
+
+Aura
+= 光环
+
+Shockwave
+= 冲击波
+
+Holy bolts
+= 光弹
+
+Special attack 1
+= 特殊攻击 1
+
+Special attack 2
+= 特殊攻击 2
+
+Special attack 3
+= 特殊攻击 3
+
+Special attack 4
+= 特殊攻击 4
+
+Combo 1
+= 连击 1
+
+Combo 2
+= 连击 2
+
+Combo 3
+= 连击 3
+
+Combo 4
+= 连击 4
+
+Combo 5
+= 连击 5
+
+Combo 6
+= 连击 6
+
+Side
+= 阵营
+
+Empire mana
+= 帝国法力
+
+Legions mana
+= 军团法力
+
+Elves mana
+= 精灵法力
+
+Undead mana
+= 亡灵法力
+
+SAVEGAME.SAV from the save's folder under Redguard\\SAVEGAME in the game's folder. Gold, potions and other supplies, and which items Cyrus carries. Close the game first.
+= 游戏文件夹中 Redguard\SAVEGAME 下存档文件夹里的 SAVEGAME.SAV。金币、药水和其他补给，以及赛勒斯携带的物品。请先关闭游戏。
+
+Game screen: gold, potions and other supplies, and which items Cyrus carries
+= 游戏界面：金币、药水和其他补给，以及赛勒斯携带的物品
+
+Healing
+= 治疗
+
+Initiative
+= 先攻
+
+DAY.SAV, QUICK.SAV or <name>.SAV from the game's folder. Money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in. Close the game first.
+= 游戏文件夹中的 DAY.SAV、QUICK.SAV 或 <名称>.SAV。金钱，每名佣兵的生命值、属性、技能、等级和日薪，以及你所在区域中的人物。请先关闭游戏。
+
+Game screen: money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in
+= 游戏界面：金钱，每名佣兵的生命值、属性、技能、等级和日薪，以及你所在区域中的人物
+
+In the sector
+= 区域内

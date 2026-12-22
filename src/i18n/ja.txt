@@ -54928,3 +54928,126 @@ Athena
 
 Documents\\My Games\\Rise of the Argonauts
 = Documents\\My Games\\Rise of the Argonauts
+
+savegame<NNNN>.dat (one file per save) from C:\\Users\\Public\\Documents\\Jagged Alliance - Back in Action. Money, and the level, experience, attributes and skills of your team and of every other mercenary. Close the game first.
+= C:\Users\Public\Documents\Jagged Alliance - Back in Action の savegame<NNNN>.dat（セーブごとに1ファイル）。所持金と、自分のチームと他のすべての傭兵のレベル、経験値、能力値、スキル。先にゲームを終了してください。
+
+Game screen: money, and the level, experience, attributes and skills of your team and of every other mercenary
+= ゲーム画面：所持金と、自分のチームと他のすべての傭兵のレベル、経験値、能力値、スキル
+
+savegame<NNNN>.dat (one file per save) from C:\\Users\\Public\\Documents\\Jagged Alliance - Crossfire. Money, and the level, experience, attributes and skills of your team and of every other mercenary. Close the game first.
+= C:\Users\Public\Documents\Jagged Alliance - Crossfire の savegame<NNNN>.dat（セーブごとに1ファイル）。所持金と、自分のチームと他のすべての傭兵のレベル、経験値、能力値、スキル。先にゲームを終了してください。
+
+Game screen: money, and the level, experience, attributes and skills of your team and of every other mercenary
+= ゲーム画面：所持金と、自分のチームと他のすべての傭兵のレベル、経験値、能力値、スキル
+
+gamestate.xrg from the save's folder under Sbz1\\Save in the game's folder. Gold, the gold found in each mission, and what each character carries. Close the game first.
+= ゲームフォルダーの Sbz1\Save にあるセーブフォルダー内の gamestate.xrg。所持ゴールド、各ミッションで見つけたゴールド、各キャラクターの持ち物。先にゲームを終了してください。
+
+Game screen: gold, the gold found in each mission, and what each character carries
+= ゲーム画面：所持ゴールド、各ミッションで見つけたゴールド、各キャラクターの持ち物
+
+LEVEL <NN>.xrg (one file per level) from Sbz1\\Save in the game's folder. Health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks. Close the game first.
+= ゲームフォルダーの Sbz1\Save にある LEVEL <NN>.xrg（レベルごとに1ファイル）。体力、マナ、種類ごとの武器、矢、防具、神の力、コンボ、特殊攻撃。先にゲームを終了してください。
+
+Game screen: health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks
+= ゲーム画面：体力、マナ、種類ごとの武器、矢、防具、神の力、コンボ、特殊攻撃
+
+<map>.dat (one file per map) from Documents\\My Games\\DisciplesIII\\Save\\Maps, also for Resurrection. Gold, stone and mana, and your units' HP and attributes, skill points, runes and other items. Close the game first.
+= Documents\My Games\DisciplesIII\Save\Maps の <map>.dat（マップごとに1ファイル、Resurrection も同じ）。ゴールド、石、マナ、ユニットのHP、能力値、スキルポイント、ルーンなどのアイテム。先にゲームを終了してください。
+
+Game screen: gold, stone and mana, and your units' HP and attributes, skill points, runes and other items
+= ゲーム画面：ゴールド、石、マナ、ユニットのHP、能力値、スキルポイント、ルーンなどのアイテム
+
+Everyone else
+= その他の全員
+
+Attacks
+= 攻撃
+
+Divine powers
+= 神の力
+
+Gold found
+= 見つけたゴールド
+
+Gold to find
+= 見つかるゴールド
+
+Weapon in hand
+= 手に持つ武器
+
+Aura
+= オーラ
+
+Shockwave
+= 衝撃波
+
+Holy bolts
+= 光弾
+
+Special attack 1
+= 特殊攻撃 1
+
+Special attack 2
+= 特殊攻撃 2
+
+Special attack 3
+= 特殊攻撃 3
+
+Special attack 4
+= 特殊攻撃 4
+
+Combo 1
+= コンボ 1
+
+Combo 2
+= コンボ 2
+
+Combo 3
+= コンボ 3
+
+Combo 4
+= コンボ 4
+
+Combo 5
+= コンボ 5
+
+Combo 6
+= コンボ 6
+
+Side
+= 陣営
+
+Empire mana
+= 帝国のマナ
+
+Legions mana
+= 軍団のマナ
+
+Elves mana
+= エルフのマナ
+
+Undead mana
+= アンデッドのマナ
+
+SAVEGAME.SAV from the save's folder under Redguard\\SAVEGAME in the game's folder. Gold, potions and other supplies, and which items Cyrus carries. Close the game first.
+= ゲームフォルダーのRedguard\SAVEGAMEにあるセーブのフォルダーのSAVEGAME.SAV。ゴールド、ポーションなどの消耗品と、サイラスの持ち物。先にゲームを終了してください。
+
+Game screen: gold, potions and other supplies, and which items Cyrus carries
+= ゲーム画面：ゴールド、ポーションなどの消耗品と、サイラスの持ち物
+
+Healing
+= 回復
+
+Initiative
+= イニシアチブ
+
+DAY.SAV, QUICK.SAV or <name>.SAV from the game's folder. Money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in. Close the game first.
+= ゲームフォルダーのDAY.SAV、QUICK.SAV、または<名前>.SAV。所持金、全傭兵の体力・能力値・スキル・レベル・日給、現在いるセクターの人物。先にゲームを終了してください。
+
+Game screen: money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in
+= ゲーム画面：所持金、全傭兵の体力・能力値・スキル・レベル・日給、現在いるセクターの人物
+
+In the sector
+= セクター内

@@ -15,6 +15,8 @@ pub enum Base {
     LocalLow,
     /// The Documents folder (wherever Windows has it).
     Documents,
+    /// The Documents folder shared by everyone on the computer.
+    PublicDocuments,
     /// %USERPROFILE%\Saved Games.
     SavedGames,
     /// The user's own folder (%USERPROFILE%), for games that keep saves right inside it.
@@ -408,6 +410,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("Diablo II (Lord of Destruction 1.10+)", FULL, r"%USERPROFILE%\Saved Games\Diablo II (1.13 and older: <install folder>\Save)", r"<name>.d2s", [(SavedGames, r"Diablo II")], ["*.d2s"], 1),
     game!("Diablo II: Resurrected", FULL, r"%USERPROFILE%\Saved Games\Diablo II Resurrected", r"<name>.d2s (SharedStash*.d2i is the shared stash)", [(SavedGames, r"Diablo II Resurrected")], ["*.d2s", "SharedStash*.d2i"], 2),
     game!("Diddy Kong Racing (N64, emulator saves)", "Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two", N64_FOLDER, r"<ROM name>.eep", [(Documents, "Project64"), (Documents, "ROMs")], ["*Diddy Kong Racing*.eep", "*Diddy Kong Racing*.srm"], 3),
+    game!("Disciples III: Renaissance", "Game screen: gold, stone and mana, and your units' HP and attributes, skill points, runes and other items", r"Documents\My Games\DisciplesIII\Save\Maps", r"<map>.dat", [(Documents, r"My Games\DisciplesIII\Save\Maps"), (Documents, r"My Games\DisciplesIII Resurrection\Save\Maps")], ["*.dat"], 1),
     game!("Disciples: Liberation", "Game screen: Avyanna's level and skill points, gold, and every unit's level and experience", r"%APPDATA%\Kalypso Media\Disciples Liberation\Saves\<Steam ID>", r"ManualSave__slotData_<number>.d4s", [(AppData, r"Kalypso Media\Disciples Liberation\Saves")], ["*slotData_*.d4s"], 2),
     game!("Disco Elysium", "Game screen: money, level, experience, skill points, the four attributes and all 24 skills, from the save's .ntwtf.zip (the zip is repacked with its other files kept)", r"%USERPROFILE%\Documents\ZAUM Studio\Disco Elysium\SaveGames", r"<name>.ntwtf.zip", [(Documents, r"ZAUM Studio\Disco Elysium\SaveGames")], ["*.ntwtf.zip"], 1),
     game!("Disgaea PC", "Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again", r"%USERPROFILE%\Documents\Disgaea PC", "SAVE<n>.DAT", [(Documents, r"Disgaea PC")], ["SAVE*.DAT"], 1),
@@ -463,6 +466,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("Elden Ring", FULL, r"%APPDATA%\EldenRing\<Steam id>", "ER0000.sl2", [(AppData, "EldenRing")], ["ER0000.sl2"], 2),
     game!("Elden Ring Nightreign", "Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit, and can take another colour of the same relic. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play", r"%APPDATA%\Nightreign\<Steam id>", "NR0000.sl2", [(AppData, "Nightreign")], ["NR0000.sl2"], 2),
     game!("Empire: Total War", "Game screen: every nation's treasury, the men and experience of your units, and your research points", r"%APPDATA%\The Creative Assembly\Empire\save_games", r"<name>.empire_save", [(AppData, r"The Creative Assembly\Empire\save_games")], ["*.empire_save"], 1),
+    game!("Enclave", "Game screen: gold, the gold found in each mission, and what each character carries", r"<install folder>\Sbz1\Save\<name>", r"gamestate.xrg", [(SteamGame("Enclave"), r"Sbz1\Save")], ["gamestate.xrg"], 2),
     game!("ENDER LILIES: Quietus of the Knights", "Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls, every spirit's level, and any spirit, relic or ability to add", r"%LOCALAPPDATA%\EnderLilies\Saved\SaveGames\<Steam id>", "GameSlot_0.sav, GameSlot_1.sav, GameSlot_2.sav", [(LocalAppData, r"EnderLilies\Saved\SaveGames")], ["GameSlot_*.sav"], 2),
     game!("Enderal: Forgotten Stories (Special Edition)", FULL, r"Documents\My Games\Enderal Special Edition\Saves", "*.ess", [(Documents, r"My Games\Enderal Special Edition\Saves"), (Documents, r"My Games\Enderal\Saves")], ["*.ess"], 1),
     game!("Enshrouded", "Game screen: the character's level, every weapon's and armour piece's upgrades and durability, and the amount of every stack carried. Materials, food, potions, spells and ammo can be added to the bag by name, with a Max crafting materials button", r"%USERPROFILE%\Saved Games\Enshrouded (Steam Cloud: Steam\userdata\<account>\1203620\remote)", "character<n>.ksd", [(SavedGames, r"Enshrouded"), (SteamUser("1203620"), "remote")], ["character*.ksd"], 1),
@@ -646,7 +650,10 @@ pub const GAMES: &[GameInfo] = &[
     game!("Invisible, Inc.", "Game screen: experience, games played and campaigns in the profile, and each save slot's credits, day, hours used, missions played and rewinds left. The Lua text from the game's serializer is edited in place", r"Documents\Klei\InvisibleInc (Steam Cloud copy: Steam\userdata\<account>\243970\remote)", "savegame.lua", [(Documents, r"Klei\InvisibleInc"), (SteamUser("243970"), "remote")], ["savegame.lua"], 1),
     game!("Ittle Dew 2", "Game screen: health and the level of every item, with shards and lockpicks shown", r"<Steam library>\steamapps\common\Ittle Dew 2 (the Saves folder inside it)", "file_<number>.id2", [(SteamGame("Ittle Dew 2"), "")], ["Saves/file_*.id2", "*/Saves/file_*.id2", "*/*/Saves/file_*.id2"], 1),
     game!("Jade Empire: Special Edition", "Game screen: silver, level, experience, attributes, conversation skills, alignment, health, chi and focus, appearance and follower levels; fighting styles, gems and carried items are shown by name", r"<Steam library>\steamapps\common\Jade Empire\save\<save name>", "save.sac", [(SteamGame("Jade Empire"), "save")], ["save.sac"], 2),
+    game!("Jagged Alliance", "Game screen: money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in", r"<install folder>", r"DAY.SAV, QUICK.SAV or <name>.SAV", [(SteamGame("Jagged Alliance Gold"), r"")], ["*.sav"], 2),
     game!("Jagged Alliance 2", "Game screen: the money in your account", r"C:\GOG Games\Jagged Alliance 2\SavedGames", "SaveGame<number>.sav", [(SteamGame("ja2_wildfire"), r"SavedGames"), (ProgramFilesX86, r"GOG Galaxy\Games\Jagged Alliance 2\SavedGames")], ["*.sav"], 1),
+    game!("Jagged Alliance: Back in Action", "Game screen: money, and the level, experience, attributes and skills of your team and of every other mercenary", r"C:\Users\Public\Documents\Jagged Alliance - Back in Action", r"savegame<NNNN>.dat", [(PublicDocuments, r"Jagged Alliance - Back in Action")], ["savegame????.dat"], 1),
+    game!("Jagged Alliance: Crossfire", "Game screen: money, and the level, experience, attributes and skills of your team and of every other mercenary", r"C:\Users\Public\Documents\Jagged Alliance - Crossfire", r"savegame<NNNN>.dat", [(PublicDocuments, r"Jagged Alliance - Crossfire")], ["savegame????.dat"], 1),
     game!("Jet Kave Adventure", "Game screen: money, slingshot ammo and every upgrade level", r"%USERPROFILE%\AppData\LocalLow\7Levels\Jet Kave Adventure\<id>", r"SaveData1", [(LocalLow, r"7Levels\Jet Kave Adventure\*")], ["SaveData", "SaveData?"], 1),
     game!("John Deere: American Farmer", "Game screen: money and loan", r"<install folder>\Data\Games", r"<save name>.xml", [(SteamGame("John Deere American Farmer Deluxe"), r"Data\Games")], ["*.xml"], 1),
     game!("John Deere: Drive Green", "Game screen: coins and unlocked vehicles", r"<install folder>\Drive Green\Profile<nn>", r"Profile<nn>.sav", [(SteamGame("John Deere Drive Green"), "Drive Green")], ["Profile*.sav"], 2),
@@ -683,6 +690,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("Kirby Star Allies (Switch)", "Game screen: for each file the lives, Point Stars, stages with their Big Switches, and Dream Friends", SWITCH_FOLDER, "savedata.dat (title id 01007E3006DDA000)", [(AppData, r"yuzu\nand\user\save\0000000000000000"), (AppData, r"Ryujinx\bis\user\save")], ["savedata.dat"], 4),
     game!("Kirby's Adventure (NES, emulator saves)", "Game screen: every door, switch and cleared level of all three slots", NES_FOLDER, r"<ROM name>.sav", [(Documents, "Mesen"), (Documents, "ROMs")], ["*Kirby's Adventure*.sav", "*Kirby*Adventure*.srm"], 3),
     game!("Knights of Braveland", "Game screen: fame, crystals, the gear levels of every hero and the starting bonuses", r"%USERPROFILE%\AppData\LocalLow\Tortuga Team\Knights", r"game_data.json", [(LocalLow, r"Tortuga Team\Knights")], ["game_data.json"], 1),
+    game!("Knights of the Temple: Infernal Crusade", "Game screen: health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks", r"<install folder>\Sbz1\Save\<id>", r"LEVEL <NN>.xrg", [(SteamGame("Knights of the Temple Infernal Crusade"), r"Sbz1\Save")], ["LEVEL *.xrg"], 2),
     game!("Koei Tecmo games (Nioh, Wo Long, Stranger of Paradise)", "Decrypted and encrypted again on save, keeping the file's own keys: Nioh, Nioh 2 and Nioh 3 (the data opens for Value search), Wo Long: Fallen Dynasty and Fatal Frame II: Crimson Butterfly Remake (the JSON opens with every value by name; both checksums are made again), Stranger of Paradise: Final Fantasy Origin (Value search)", r"Documents\KoeiTecmo\<game>\Savedata\<Steam id>\SAVEDATA00", r"SAVEDATA.BIN (one folder per slot)", [(Documents, r"KoeiTecmo\*")], ["*.BIN", "*.bin"], 5),
     game!("Kunitsu-Gami: Path of the Goddess", VALUES, r"Steam\userdata\<account>\2510710\remote\win64_save", "data*.bin", [(SteamUser("2510710"), r"remote\win64_save")], ["*.bin"], 1),
     game!("Last Epoch", "Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character.", r"%USERPROFILE%\AppData\LocalLow\Eleventh Hour Games\Last Epoch\Saves", r"1CHARACTERSLOT_BETA_<n> (and Epoch_Local_Global_Data_Beta, the stash files)", [(LocalLow, r"Eleventh Hour Games\Last Epoch\Saves")], ["1CHARACTERSLOT_BETA_?", "STASH_*", "Epoch_Local_Global_Data*"], 1),
@@ -1134,6 +1142,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("The Bouncer (PlayStation 2)", "Game screen: for each of the 16 slots the clear count, the Bouncer Points and stat levels of Sion, Volt and Kou, their skills, the unlocked stages, characters and costumes, and the survival mode records; rank, points spent and checksum are written again", PS2_FOLDER, r"<game id> save folder (the save file inside it, named like the folder)", [(Documents, r"PCSX2\memcards")], ["*.ps2", "*.psu", "*.psv", "*.bin"], 3),
     game!("The Dark Occult", "Game screen: talismans, voodoo dolls and crow eyes", r"%LOCALAPPDATA%\The_Dark_Occult\Saved\SaveGames", r"gamesaveslot_01.sav", [(LocalAppData, r"The_Dark_Occult\Saved\SaveGames")], ["gamesaveslot_*.sav"], 1),
     game!("The Disappearing of Gensokyo", "Game screen: points, each character's level and experience, and Kogasa's upgrades", r"Steam\userdata\<account>\776490\remote", r"save<N>", [(SteamUser("776490"), r"remote")], ["save*"], 1),
+    game!("The Elder Scrolls Adventures: Redguard", "Game screen: gold, potions and other supplies, and which items Cyrus carries", r"<install folder>\Redguard\SAVEGAME\SAVEGAME.<NNN>", r"SAVEGAME.SAV", [(SteamGame("The Elder Scrolls Adventures Redguard"), r"Redguard\SAVEGAME")], ["savegame.sav"], 2),
     game!("The Elder Scrolls II: Daggerfall (Daggerfall Unity)", "Game screen: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank, from SaveData.txt", r"%USERPROFILE%\AppData\LocalLow\Daggerfall Workshop\Daggerfall Unity\Saves\<name>-<n>", "SaveData.txt", [(LocalLow, r"Daggerfall Workshop\Daggerfall Unity\Saves")], ["SaveData.txt"], 2),
     game!("The Elder Scrolls III: Morrowind", "Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction rank and reputation, carried items and spells. Items and spells can be added", r"<install folder>\Saves (Steam: Steam\steamapps\common\Morrowind\Saves; GOG: <install folder>\Saves)", "Quicksave.ess, Autosave.ess, Save <n>.ess", [(SteamGame("Morrowind"), "Saves"), (SteamGame("Morrowind"), r"Data Files\Saves")], ["*.ess"], 1),
     game!("The Elder Scrolls IV: Oblivion", "Game screen: level (the load screen follows), gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added", r"Documents\My Games\Oblivion\Saves", "Save <n> - <name>....ess, quiksave.ess, autosave.ess", [(Documents, r"My Games\Oblivion\Saves"), (Documents, r"My Games\Oblivion GOTY\Saves")], ["*.ess"], 1),
@@ -1665,6 +1674,10 @@ fn wine_bases(base: Base) -> Vec<PathBuf> {
         LocalAppData => pick(&["AppData/Local", "Local Settings/Application Data"]),
         LocalLow => pick(&["AppData/LocalLow"]),
         Documents => pick(&["Documents", "My Documents"]),
+        PublicDocuments => users
+            .iter()
+            .filter_map(|u| first_existing(&u.parent()?.join("Public"), &["Documents", "My Documents"]))
+            .collect(),
         SavedGames => pick(&["Saved Games"]),
         UserProfile => users.to_vec(),
         ProgramFilesX86 => users
@@ -1713,6 +1726,7 @@ fn native_bases(base: Base) -> Vec<PathBuf> {
             v
         }
         Documents => documents_all(),
+        PublicDocuments => env("PUBLIC").map(|p| p.join("Documents")).into_iter().collect(),
         SavedGames => saved_games_all(),
         UserProfile => home.into_iter().collect(),
         SteamUser(app) => crate::platform::steam_userdata_dirs()

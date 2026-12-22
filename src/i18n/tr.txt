@@ -54784,3 +54784,126 @@ Athena
 
 Documents\\My Games\\Rise of the Argonauts
 = Documents\\My Games\\Rise of the Argonauts
+
+savegame<NNNN>.dat (one file per save) from C:\\Users\\Public\\Documents\\Jagged Alliance - Back in Action. Money, and the level, experience, attributes and skills of your team and of every other mercenary. Close the game first.
+= C:\Users\Public\Documents\Jagged Alliance - Back in Action içindeki savegame<NNNN>.dat (her kayıt için bir dosya). Para ile takımının ve diğer tüm paralı askerlerin seviyesi, deneyimi, nitelikleri ve becerileri. Önce oyunu kapat.
+
+Game screen: money, and the level, experience, attributes and skills of your team and of every other mercenary
+= Oyun ekranı: para ile takımının ve diğer tüm paralı askerlerin seviyesi, deneyimi, nitelikleri ve becerileri
+
+savegame<NNNN>.dat (one file per save) from C:\\Users\\Public\\Documents\\Jagged Alliance - Crossfire. Money, and the level, experience, attributes and skills of your team and of every other mercenary. Close the game first.
+= C:\Users\Public\Documents\Jagged Alliance - Crossfire içindeki savegame<NNNN>.dat (her kayıt için bir dosya). Para ile takımının ve diğer tüm paralı askerlerin seviyesi, deneyimi, nitelikleri ve becerileri. Önce oyunu kapat.
+
+Game screen: money, and the level, experience, attributes and skills of your team and of every other mercenary
+= Oyun ekranı: para ile takımının ve diğer tüm paralı askerlerin seviyesi, deneyimi, nitelikleri ve becerileri
+
+gamestate.xrg from the save's folder under Sbz1\\Save in the game's folder. Gold, the gold found in each mission, and what each character carries. Close the game first.
+= oyun klasöründeki Sbz1\Save içinde, kaydın klasöründeki gamestate.xrg. Altın, her görevde bulunan altın ve her karakterin taşıdıkları. Önce oyunu kapat.
+
+Game screen: gold, the gold found in each mission, and what each character carries
+= Oyun ekranı: altın, her görevde bulunan altın ve her karakterin taşıdıkları
+
+LEVEL <NN>.xrg (one file per level) from Sbz1\\Save in the game's folder. Health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks. Close the game first.
+= oyun klasöründeki Sbz1\Save içinden LEVEL <NN>.xrg (her bölüm için bir dosya). Sağlık, mana, her türden silah, oklar, zırh, ilahi güçler, kombolar ve özel saldırılar. Önce oyunu kapat.
+
+Game screen: health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks
+= Oyun ekranı: sağlık, mana, her türden silah, oklar, zırh, ilahi güçler, kombolar ve özel saldırılar
+
+<map>.dat (one file per map) from Documents\\My Games\\DisciplesIII\\Save\\Maps, also for Resurrection. Gold, stone and mana, and your units' HP and attributes, skill points, runes and other items. Close the game first.
+= Documents\My Games\DisciplesIII\Save\Maps içinden <map>.dat (her harita için bir dosya), Resurrection için de. Altın, taş ve mana ile birliklerinin CP'si, nitelikleri, beceri puanları, rünleri ve diğer eşyaları. Önce oyunu kapat.
+
+Game screen: gold, stone and mana, and your units' HP and attributes, skill points, runes and other items
+= Oyun ekranı: altın, taş ve mana ile birliklerinin CP'si, nitelikleri, beceri puanları, rünleri ve diğer eşyaları
+
+Everyone else
+= Diğer herkes
+
+Attacks
+= Saldırılar
+
+Divine powers
+= İlahi güçler
+
+Gold found
+= Bulunan altın
+
+Gold to find
+= Bulunabilecek altın
+
+Weapon in hand
+= Eldeki silah
+
+Aura
+= Aura
+
+Shockwave
+= Şok dalgası
+
+Holy bolts
+= Oklar (ilahi)
+
+Special attack 1
+= Özel saldırı 1
+
+Special attack 2
+= Özel saldırı 2
+
+Special attack 3
+= Özel saldırı 3
+
+Special attack 4
+= Özel saldırı 4
+
+Combo 1
+= Kombo 1
+
+Combo 2
+= Kombo 2
+
+Combo 3
+= Kombo 3
+
+Combo 4
+= Kombo 4
+
+Combo 5
+= Kombo 5
+
+Combo 6
+= Kombo 6
+
+Side
+= Taraf
+
+Empire mana
+= İmparatorluk manası
+
+Legions mana
+= Lejyon manası
+
+Elves mana
+= Elf manası
+
+Undead mana
+= Yaşayan ölü manası
+
+SAVEGAME.SAV from the save's folder under Redguard\\SAVEGAME in the game's folder. Gold, potions and other supplies, and which items Cyrus carries. Close the game first.
+= oyun klasöründeki Redguard\SAVEGAME içinde kaydın klasöründen SAVEGAME.SAV. Altın, iksirler ve diğer malzemeler ile Cyrus'un taşıdığı eşyalar. Önce oyunu kapat.
+
+Game screen: gold, potions and other supplies, and which items Cyrus carries
+= Oyun ekranı: altın, iksirler ve diğer malzemeler ile Cyrus'un taşıdığı eşyalar
+
+Healing
+= İyileştirme
+
+Initiative
+= İnisiyatif
+
+DAY.SAV, QUICK.SAV or <name>.SAV from the game's folder. Money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in. Close the game first.
+= oyun klasöründen DAY.SAV, QUICK.SAV veya <ad>.SAV. Para, her paralı askerin sağlığı, nitelikleri, becerileri, seviyesi ve ücreti, ayrıca bulunduğun sektördeki kişiler. Önce oyunu kapat.
+
+Game screen: money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in
+= Oyun ekranı: para, her paralı askerin sağlığı, nitelikleri, becerileri, seviyesi ve ücreti, ayrıca bulunduğun sektördeki kişiler
+
+In the sector
+= Sektörde

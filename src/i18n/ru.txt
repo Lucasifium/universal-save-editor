@@ -54784,3 +54784,126 @@ Athena
 
 Documents\\My Games\\Rise of the Argonauts
 = Documents\\My Games\\Rise of the Argonauts
+
+savegame<NNNN>.dat (one file per save) from C:\\Users\\Public\\Documents\\Jagged Alliance - Back in Action. Money, and the level, experience, attributes and skills of your team and of every other mercenary. Close the game first.
+= savegame<NNNN>.dat (по файлу на сохранение) из C:\Users\Public\Documents\Jagged Alliance - Back in Action. Деньги, а также уровень, опыт, характеристики и навыки вашего отряда и всех остальных наёмников. Сначала закройте игру.
+
+Game screen: money, and the level, experience, attributes and skills of your team and of every other mercenary
+= Экран игры: деньги, а также уровень, опыт, характеристики и навыки вашего отряда и всех остальных наёмников
+
+savegame<NNNN>.dat (one file per save) from C:\\Users\\Public\\Documents\\Jagged Alliance - Crossfire. Money, and the level, experience, attributes and skills of your team and of every other mercenary. Close the game first.
+= savegame<NNNN>.dat (по файлу на сохранение) из C:\Users\Public\Documents\Jagged Alliance - Crossfire. Деньги, а также уровень, опыт, характеристики и навыки вашего отряда и всех остальных наёмников. Сначала закройте игру.
+
+Game screen: money, and the level, experience, attributes and skills of your team and of every other mercenary
+= Экран игры: деньги, а также уровень, опыт, характеристики и навыки вашего отряда и всех остальных наёмников
+
+gamestate.xrg from the save's folder under Sbz1\\Save in the game's folder. Gold, the gold found in each mission, and what each character carries. Close the game first.
+= gamestate.xrg из папки сохранения в Sbz1\Save в папке игры. Золото, золото, найденное в каждой миссии, и вещи каждого персонажа. Сначала закройте игру.
+
+Game screen: gold, the gold found in each mission, and what each character carries
+= Экран игры: золото, золото, найденное в каждой миссии, и вещи каждого персонажа
+
+LEVEL <NN>.xrg (one file per level) from Sbz1\\Save in the game's folder. Health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks. Close the game first.
+= LEVEL <NN>.xrg (по файлу на уровень) из Sbz1\Save в папке игры. Здоровье, мана, оружие каждого вида, стрелы, броня, божественные силы, комбо и особые атаки. Сначала закройте игру.
+
+Game screen: health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks
+= Экран игры: здоровье, мана, оружие каждого вида, стрелы, броня, божественные силы, комбо и особые атаки
+
+<map>.dat (one file per map) from Documents\\My Games\\DisciplesIII\\Save\\Maps, also for Resurrection. Gold, stone and mana, and your units' HP and attributes, skill points, runes and other items. Close the game first.
+= <map>.dat (по файлу на карту) из Documents\My Games\DisciplesIII\Save\Maps, также для Resurrection. Золото, камень и мана, а также здоровье, характеристики, очки навыков, руны и другие предметы ваших отрядов. Сначала закройте игру.
+
+Game screen: gold, stone and mana, and your units' HP and attributes, skill points, runes and other items
+= Экран игры: золото, камень и мана, а также здоровье, характеристики, очки навыков, руны и другие предметы ваших отрядов
+
+Everyone else
+= Все остальные
+
+Attacks
+= Атаки
+
+Divine powers
+= Божественные силы
+
+Gold found
+= Найдено золота
+
+Gold to find
+= Всего золота
+
+Weapon in hand
+= Оружие в руке
+
+Aura
+= Аура
+
+Shockwave
+= Ударная волна
+
+Holy bolts
+= Снаряды
+
+Special attack 1
+= Особая атака 1
+
+Special attack 2
+= Особая атака 2
+
+Special attack 3
+= Особая атака 3
+
+Special attack 4
+= Особая атака 4
+
+Combo 1
+= Комбо 1
+
+Combo 2
+= Комбо 2
+
+Combo 3
+= Комбо 3
+
+Combo 4
+= Комбо 4
+
+Combo 5
+= Комбо 5
+
+Combo 6
+= Комбо 6
+
+Side
+= Сторона
+
+Empire mana
+= Мана Империи
+
+Legions mana
+= Мана Легионов
+
+Elves mana
+= Мана эльфов
+
+Undead mana
+= Мана нежити
+
+SAVEGAME.SAV from the save's folder under Redguard\\SAVEGAME in the game's folder. Gold, potions and other supplies, and which items Cyrus carries. Close the game first.
+= SAVEGAME.SAV из папки сохранения в Redguard\SAVEGAME в папке игры. Золото, зелья и другие припасы, а также предметы, которые носит Сайрус. Сначала закройте игру.
+
+Game screen: gold, potions and other supplies, and which items Cyrus carries
+= Экран игры: золото, зелья и другие припасы, а также предметы, которые носит Сайрус
+
+Healing
+= Исцеление
+
+Initiative
+= Инициатива
+
+DAY.SAV, QUICK.SAV or <name>.SAV from the game's folder. Money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in. Close the game first.
+= DAY.SAV, QUICK.SAV или <имя>.SAV из папки игры. Деньги, а также здоровье, характеристики, навыки, уровень и жалованье каждого наёмника и люди в текущем секторе. Сначала закройте игру.
+
+Game screen: money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in
+= Экран игры: деньги, а также здоровье, характеристики, навыки, уровень и жалованье каждого наёмника и люди в текущем секторе
+
+In the sector
+= В секторе

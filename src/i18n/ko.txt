@@ -54943,3 +54943,126 @@ Athena
 
 Documents\\My Games\\Rise of the Argonauts
 = Documents\\My Games\\Rise of the Argonauts
+
+savegame<NNNN>.dat (one file per save) from C:\\Users\\Public\\Documents\\Jagged Alliance - Back in Action. Money, and the level, experience, attributes and skills of your team and of every other mercenary. Close the game first.
+= C:\Users\Public\Documents\Jagged Alliance - Back in Action의 savegame<NNNN>.dat(저장마다 파일 하나). 돈, 그리고 내 팀과 다른 모든 용병의 레벨, 경험치, 능력치, 기술. 먼저 게임을 종료하세요.
+
+Game screen: money, and the level, experience, attributes and skills of your team and of every other mercenary
+= 게임 화면: 돈, 그리고 내 팀과 다른 모든 용병의 레벨, 경험치, 능력치, 기술
+
+savegame<NNNN>.dat (one file per save) from C:\\Users\\Public\\Documents\\Jagged Alliance - Crossfire. Money, and the level, experience, attributes and skills of your team and of every other mercenary. Close the game first.
+= C:\Users\Public\Documents\Jagged Alliance - Crossfire의 savegame<NNNN>.dat(저장마다 파일 하나). 돈, 그리고 내 팀과 다른 모든 용병의 레벨, 경험치, 능력치, 기술. 먼저 게임을 종료하세요.
+
+Game screen: money, and the level, experience, attributes and skills of your team and of every other mercenary
+= 게임 화면: 돈, 그리고 내 팀과 다른 모든 용병의 레벨, 경험치, 능력치, 기술
+
+gamestate.xrg from the save's folder under Sbz1\\Save in the game's folder. Gold, the gold found in each mission, and what each character carries. Close the game first.
+= 게임 폴더의 Sbz1\Save 안 저장 폴더에 있는 gamestate.xrg. 골드, 임무마다 찾은 골드, 각 캐릭터가 지닌 물건. 먼저 게임을 종료하세요.
+
+Game screen: gold, the gold found in each mission, and what each character carries
+= 게임 화면: 골드, 임무마다 찾은 골드, 각 캐릭터가 지닌 물건
+
+LEVEL <NN>.xrg (one file per level) from Sbz1\\Save in the game's folder. Health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks. Close the game first.
+= 게임 폴더의 Sbz1\Save에 있는 LEVEL <NN>.xrg(레벨마다 파일 하나). 체력, 마나, 종류별 무기, 화살, 방어구, 신성한 힘, 콤보, 특수 공격. 먼저 게임을 종료하세요.
+
+Game screen: health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks
+= 게임 화면: 체력, 마나, 종류별 무기, 화살, 방어구, 신성한 힘, 콤보, 특수 공격
+
+<map>.dat (one file per map) from Documents\\My Games\\DisciplesIII\\Save\\Maps, also for Resurrection. Gold, stone and mana, and your units' HP and attributes, skill points, runes and other items. Close the game first.
+= Documents\My Games\DisciplesIII\Save\Maps의 <map>.dat(지도마다 파일 하나, Resurrection도 같음). 골드, 돌, 마나, 그리고 유닛의 HP, 능력치, 기술 포인트, 룬과 그 밖의 아이템. 먼저 게임을 종료하세요.
+
+Game screen: gold, stone and mana, and your units' HP and attributes, skill points, runes and other items
+= 게임 화면: 골드, 돌, 마나, 그리고 유닛의 HP, 능력치, 기술 포인트, 룬과 그 밖의 아이템
+
+Everyone else
+= 그 외 모두
+
+Attacks
+= 공격
+
+Divine powers
+= 신성한 힘
+
+Gold found
+= 찾은 골드
+
+Gold to find
+= 찾을 수 있는 골드
+
+Weapon in hand
+= 손에 든 무기
+
+Aura
+= 오라
+
+Shockwave
+= 충격파
+
+Holy bolts
+= 광탄
+
+Special attack 1
+= 특수 공격 1
+
+Special attack 2
+= 특수 공격 2
+
+Special attack 3
+= 특수 공격 3
+
+Special attack 4
+= 특수 공격 4
+
+Combo 1
+= 콤보 1
+
+Combo 2
+= 콤보 2
+
+Combo 3
+= 콤보 3
+
+Combo 4
+= 콤보 4
+
+Combo 5
+= 콤보 5
+
+Combo 6
+= 콤보 6
+
+Side
+= 진영
+
+Empire mana
+= 제국 마나
+
+Legions mana
+= 군단 마나
+
+Elves mana
+= 엘프 마나
+
+Undead mana
+= 언데드 마나
+
+SAVEGAME.SAV from the save's folder under Redguard\\SAVEGAME in the game's folder. Gold, potions and other supplies, and which items Cyrus carries. Close the game first.
+= 게임 폴더의 Redguard\SAVEGAME 안 세이브 폴더에 있는 SAVEGAME.SAV. 골드, 물약과 그 밖의 소모품, 사이러스가 지닌 아이템. 먼저 게임을 종료하세요.
+
+Game screen: gold, potions and other supplies, and which items Cyrus carries
+= 게임 화면: 골드, 물약과 그 밖의 소모품, 사이러스가 지닌 아이템
+
+Healing
+= 치유
+
+Initiative
+= 선제력
+
+DAY.SAV, QUICK.SAV or <name>.SAV from the game's folder. Money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in. Close the game first.
+= 게임 폴더의 DAY.SAV, QUICK.SAV 또는 <이름>.SAV. 돈, 모든 용병의 체력, 능력치, 기술, 레벨과 일당, 그리고 현재 구역에 있는 사람들. 먼저 게임을 종료하세요.
+
+Game screen: money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in
+= 게임 화면: 돈, 모든 용병의 체력, 능력치, 기술, 레벨과 일당, 그리고 현재 구역에 있는 사람들
+
+In the sector
+= 구역 안

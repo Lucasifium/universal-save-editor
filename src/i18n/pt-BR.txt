@@ -54786,3 +54786,126 @@ Athena
 
 Documents\\My Games\\Rise of the Argonauts
 = Documents\\My Games\\Rise of the Argonauts
+
+savegame<NNNN>.dat (one file per save) from C:\\Users\\Public\\Documents\\Jagged Alliance - Back in Action. Money, and the level, experience, attributes and skills of your team and of every other mercenary. Close the game first.
+= savegame<NNNN>.dat (um arquivo por jogo salvo) de C:\Users\Public\Documents\Jagged Alliance - Back in Action. Dinheiro, e o nível, a experiência, os atributos e as habilidades da sua equipe e de todos os outros mercenários. Feche o jogo primeiro.
+
+Game screen: money, and the level, experience, attributes and skills of your team and of every other mercenary
+= Tela do jogo: dinheiro, e o nível, a experiência, os atributos e as habilidades da sua equipe e de todos os outros mercenários
+
+savegame<NNNN>.dat (one file per save) from C:\\Users\\Public\\Documents\\Jagged Alliance - Crossfire. Money, and the level, experience, attributes and skills of your team and of every other mercenary. Close the game first.
+= savegame<NNNN>.dat (um arquivo por jogo salvo) de C:\Users\Public\Documents\Jagged Alliance - Crossfire. Dinheiro, e o nível, a experiência, os atributos e as habilidades da sua equipe e de todos os outros mercenários. Feche o jogo primeiro.
+
+Game screen: money, and the level, experience, attributes and skills of your team and of every other mercenary
+= Tela do jogo: dinheiro, e o nível, a experiência, os atributos e as habilidades da sua equipe e de todos os outros mercenários
+
+gamestate.xrg from the save's folder under Sbz1\\Save in the game's folder. Gold, the gold found in each mission, and what each character carries. Close the game first.
+= gamestate.xrg da pasta do jogo salvo em Sbz1\Save, na pasta do jogo. Ouro, o ouro encontrado em cada missão e o que cada personagem carrega. Feche o jogo primeiro.
+
+Game screen: gold, the gold found in each mission, and what each character carries
+= Tela do jogo: ouro, o ouro encontrado em cada missão e o que cada personagem carrega
+
+LEVEL <NN>.xrg (one file per level) from Sbz1\\Save in the game's folder. Health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks. Close the game first.
+= LEVEL <NN>.xrg (um arquivo por fase) de Sbz1\Save na pasta do jogo. Saúde, mana, a arma de cada tipo, flechas, armadura, poderes divinos, combos e ataques especiais. Feche o jogo primeiro.
+
+Game screen: health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks
+= Tela do jogo: saúde, mana, a arma de cada tipo, flechas, armadura, poderes divinos, combos e ataques especiais
+
+<map>.dat (one file per map) from Documents\\My Games\\DisciplesIII\\Save\\Maps, also for Resurrection. Gold, stone and mana, and your units' HP and attributes, skill points, runes and other items. Close the game first.
+= <map>.dat (um arquivo por mapa) de Documents\My Games\DisciplesIII\Save\Maps, também para Resurrection. Ouro, pedra e mana, e os PV, atributos, pontos de habilidade, runas e outros itens das suas unidades. Feche o jogo primeiro.
+
+Game screen: gold, stone and mana, and your units' HP and attributes, skill points, runes and other items
+= Tela do jogo: ouro, pedra e mana, e os PV, atributos, pontos de habilidade, runas e outros itens das suas unidades
+
+Everyone else
+= Todos os outros
+
+Attacks
+= Ataques
+
+Divine powers
+= Poderes divinos
+
+Gold found
+= Ouro encontrado
+
+Gold to find
+= Ouro a encontrar
+
+Weapon in hand
+= Arma na mão
+
+Aura
+= Aura
+
+Shockwave
+= Onda de choque
+
+Holy bolts
+= Projéteis
+
+Special attack 1
+= Ataque especial 1
+
+Special attack 2
+= Ataque especial 2
+
+Special attack 3
+= Ataque especial 3
+
+Special attack 4
+= Ataque especial 4
+
+Combo 1
+= Combo 1
+
+Combo 2
+= Combo 2
+
+Combo 3
+= Combo 3
+
+Combo 4
+= Combo 4
+
+Combo 5
+= Combo 5
+
+Combo 6
+= Combo 6
+
+Side
+= Lado
+
+Empire mana
+= Mana do Império
+
+Legions mana
+= Mana das Legiões
+
+Elves mana
+= Mana dos elfos
+
+Undead mana
+= Mana dos mortos-vivos
+
+SAVEGAME.SAV from the save's folder under Redguard\\SAVEGAME in the game's folder. Gold, potions and other supplies, and which items Cyrus carries. Close the game first.
+= SAVEGAME.SAV da pasta do jogo salvo em Redguard\SAVEGAME, na pasta do jogo. Ouro, poções e outros suprimentos, e quais itens Cyrus carrega. Feche o jogo primeiro.
+
+Game screen: gold, potions and other supplies, and which items Cyrus carries
+= Tela do jogo: ouro, poções e outros suprimentos, e quais itens Cyrus carrega
+
+Healing
+= Cura
+
+Initiative
+= Iniciativa
+
+DAY.SAV, QUICK.SAV or <name>.SAV from the game's folder. Money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in. Close the game first.
+= DAY.SAV, QUICK.SAV ou <nome>.SAV da pasta do jogo. Dinheiro, e a saúde, os atributos, as habilidades, o nível e o salário de cada mercenário, além das pessoas no setor em que você está. Feche o jogo primeiro.
+
+Game screen: money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in
+= Tela do jogo: dinheiro, e a saúde, os atributos, as habilidades, o nível e o salário de cada mercenário, além das pessoas no setor em que você está
+
+In the sector
+= No setor
