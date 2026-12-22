@@ -70,6 +70,10 @@ fn search_name(name: &str) -> String {
     match n {
         "Terraria" if name.contains("worlds") => "Terraria world".into(),
         "Terraria" => "Terraria character".into(),
+        // Remakes, told apart from the older game.
+        "Secret of Mana" if name.ends_with("(2018)") => "Secret of Mana 2018".into(),
+        "Final Fantasy III" => "Final Fantasy III 3D Remake".into(),
+        "Final Fantasy VII" | "Final Fantasy IX" if name.contains("PlayStation") => format!("{n} PlayStation"),
         // A second entry for the same game's other save folder, or a game with the name of another, gets a page name of its own.
         _ if [" (account)", " (skills)", " (2006)"].iter().any(|end| name.ends_with(end)) => format!("{n} {}", name.rsplit('(').next().unwrap_or("").trim_end_matches(')')),
         _ => n.to_string(),

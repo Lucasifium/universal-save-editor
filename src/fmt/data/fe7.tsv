@@ -1,0 +1,290 @@
+H	0	Prologue: A Girl from the Plains	Prologue: A Girl from the Plains
+H	1	Ch. 1: Footsteps of Fate	Ch. 1: Footsteps of Fate
+H	2	Ch. 2: Sword of Spirits	Ch. 2: Sword of Spirits
+H	3	Ch. 3: Band of Mercenaries	Ch. 3: Band of Mercenaries
+H	4	Ch. 4: In Occupation's Shadow	Ch. 4: In Occupation's Shadow
+H	5	Ch. 5: Beyond the Borders	Ch. 5: Beyond the Borders
+H	6	Ch. 6: Blood of Pride	Ch. 6: Blood of Pride
+H	7	Ch. 7: Siblings Abroad	Ch. 7: Siblings Abroad
+H	8	Ch. 7x: The Black Shadow	Ch. 7x: The Black Shadow
+H	9	Ch. 8: Vortex of Strategy	Ch. 8: Vortex of Strategy
+H	10	Ch. 9: A Grim Reunion	Ch. 9: A Grim Reunion
+H	11	Ch. 10: The Distant Plains	Ch. 10: The Distant Plains
+H	12	Ch. 11: Taking Leave	Ch. 11: Taking Leave
+H	13	Ch. 11: Another Journey	Ch. 11: Another Journey
+H	14	Ch. 12: Birds of a Feather	Ch. 12: Birds of a Feather
+H	15	Ch. 13: In Search of Truth	Ch. 13: In Search of Truth
+H	16	Ch. 13x: The Peddler Merlinus	Ch. 13x: The Peddler Merlinus
+H	17	Ch. 14: False Friends	Ch. 14: False Friends
+H	18	Ch. 15: Talons Alight	Ch. 15: Talons Alight
+H	19	Ch. 15: Noble Lady of Caelin	Ch. 16: Noble Lady of Caelin
+H	20	Ch. 16: Whereabouts Unknown	Ch. 17: Whereabouts Unknown
+H	21	Ch. 16x: The Port of Badon	Ch. 17x: The Port of Badon
+H	22	Ch. 17: Pirate Ship	Ch. 18: Pirate Ship
+H	23	Ch. 18: The Dread Isle	Ch. 19: The Dread Isle
+H	24	Ch. 18x: Imprisoner of Magic	Ch. 19x: Prisoner of Magic
+H	25	Ch. 19x pt 2: A Glimpse in Time	Ch. 19x pt 2: A Glimpse in Time
+H	26	Ch. 19: Dragon's Gate	Ch. 20: Dragon's Gate
+H	27	Ch. 20: New Resolve	Ch. 21: New Resolve
+H	28	Ch. 21: Kinship's Bond	Ch. 22: Kinship's Bond
+H	29	Ch. 22: Living Legend	Ch. 23: Living Legend
+H	30	Ch. 22x: Genesis	Ch. 23x: Genesis
+H	31	Ch. 23: Four-Fanged Offense (Lloyd)	Ch. 24: Four-Fanged Offense
+H	32	Ch. 23: Four-Fanged Offense (Linus)	Ch. 24: Four-Fanged Offense
+H	33	Ch. 25: Crazed Beast	Ch. 25: Crazed Beast
+H	34	Ch. 24: Unfulfilled Heart	Ch. 26: Unfulfilled Heart
+H	35	Ch. 25: Pale Flower of Darkness (Kenneth)	Ch. 27: Pale Flower of Darkness
+H	36	Ch. 25: Pale Flower of Darkness (Jerme)	Ch. 27: Pale Flower of Darkness
+H	37	Ch. 26: Battle before Dawn	Ch. 28: Battle before Dawn
+H	38	Ch. 26x: Night of Farewells	Ch. 28x: Night of Farewells
+H	39	Ch. 27: Cog of Destiny	Ch. 29: Cog of Destiny
+H	40	Ch. 28: Valorous Roland	Ch. 28: Valorous Roland
+H	41	Ch. 30: The Berserker	Ch. 30: The Berserker
+H	42	Ch. 29: Sands of Time	Ch. 31: Sands of Time
+H	43	Ch. 29x: Battle Preparations	Ch. 31x: Battle Preparations
+H	44	Ch. 30: Victory or Death	Ch. 32: Victory or Death
+H	45	Ch. 32x: The Value of Life	Ch. 32x: The Value of Life
+H	46	Final Chapter: Light (part 1)	Final Chapter: Light (part 1)
+H	47	Final Chapter: Light (part 2)	Final Chapter: Light (part 2)
+K	1	Lord (Eliwood)
+K	2	Lord (Lyn)
+K	3	Lord (Hector)
+K	4	Knight Lord (Eliwood)
+K	5	Blade Lord (Lyn)
+K	6	Great Lord (Hector)
+K	7	Knight Lord (Eliwood)
+K	8	Blade Lord (Lyn)
+K	9	Great Lord (Hector)
+K	10	Mercenary (Male)
+K	11	Mercenary (Female)
+K	12	Hero (Male)
+K	13	Hero (Female)
+K	14	Myrmidon (Male)
+K	15	Myrmidon (Female)
+K	16	Swordmaster (Male)
+K	17	Swordmaster (Female)
+K	18	Fighter
+K	19	Warrior
+K	20	Knight (Male)
+K	21	Knight (Female)
+K	22	General (Male)
+K	23	General (Female)
+K	24	Archer (Male)
+K	25	Archer (Female)
+K	26	Sniper (Male)
+K	27	Sniper (Female)
+K	28	Monk
+K	29	Cleric
+K	30	Bishop (Male)
+K	31	Bishop (Female)
+K	32	Mage (Male)
+K	33	Mage (Female)
+K	34	Sage (Male)
+K	35	Sage (Female)
+K	36	Shaman (Male)
+K	37	Shaman (Female)
+K	38	Druid (Male)
+K	39	Druid (Female)
+K	40	Cavalier (Male)
+K	41	Cavalier (Female)
+K	42	Paladin (Male)
+K	43	Paladin (Female)
+K	44	Troubadour
+K	45	Valkyrie
+K	46	Nomad (Male)
+K	47	Nomad (Female)
+K	48	Nomadic Trooper (Male)
+K	49	Nomadic Trooper (Female)
+K	50	Pegasus Knight
+K	51	Falcoknight
+K	52	Wyvern Rider (Male)
+K	53	Wyvern Rider (Female)
+K	54	Wyvern Lord (Male)
+K	55	Wyvern Lord (Female)
+K	56	Soldier
+K	57	Brigand
+K	58	Pirate
+K	59	Berserker
+K	60	Thief (Male)
+K	61	Thief (Female)
+K	62	Assassin
+K	63	Civilian
+K	64	Dancer
+K	65	Bard
+K	66	Archsage
+K	67	Magic Seal
+K	68	Transporter
+K	69	Dark Druid
+K	70	Fire Dragon
+K	71	Civilian
+K	72	Civilian
+K	74	Bramimond
+K	75	Peer
+K	76	Peer
+K	77	Prince
+K	78	Queen
+K	79	Civilian
+K	80	Corsair
+K	81	Prince
+K	82	Prince
+K	83	Prince
+K	84	Child
+K	85	Fire Dragon
+K	86	Warrior
+K	87	Child
+K	88	Child
+K	89	Transporter
+K	90	Sage
+I	1	Iron sword	0
+I	2	Slim sword	0
+I	3	Steel sword	0
+I	4	Silver sword	0
+I	5	Iron blade	0
+I	6	Steel blade	0
+I	7	Silver blade	0
+I	8	Poison sword	0
+I	9	Rapier	0
+I	10	Mani Katti	0
+I	11	Brave sword	0
+I	12	Wo Dao	0
+I	13	Killing edge	0
+I	14	Armorslayer	0
+I	15	Wyrmslayer	0
+I	16	Light Brand	0
+I	17	Runesword	0
+I	18	Lancereaver	0
+I	19	Longsword	0
+I	20	Iron lance	1
+I	21	Slim lance	1
+I	22	Steel lance	1
+I	23	Silver lance	1
+I	24	Poison lance	1
+I	25	Brave lance	1
+I	26	Killer lance	1
+I	27	Horseslayer	1
+I	28	Javelin	1
+I	29	Spear	1
+I	30	Axereaver	1
+I	31	Iron axe	2
+I	32	Steel axe	2
+I	33	Silver axe	2
+I	34	Poison axe	2
+I	35	Brave axe	2
+I	36	Killer axe	2
+I	37	Halberd	2
+I	38	Hammer	2
+I	39	Devil axe	2
+I	40	Hand axe	2
+I	41	Tomahawk	2
+I	42	Swordreaver	2
+I	43	Swordslayer	2
+I	44	Iron bow	3
+I	45	Steel bow	3
+I	46	Silver bow	3
+I	47	Poison bow	3
+I	48	Killer bow	3
+I	49	Brave bow	3
+I	50	Short bow	3
+I	51	Longbow	3
+X	52	Ballista	3
+X	53	Iron ballista	3
+X	54	Killer ballista	3
+I	55	Fire	4
+I	56	Thunder	4
+I	57	Elfire	4
+I	58	Bolting	4
+I	59	Fimbulvetr	4
+I	60	Forblaze	4
+I	61	Excalibur	4
+I	62	Lightning	5
+I	63	Shine	5
+I	64	Divine	5
+I	65	Purge	5
+I	66	Aura	5
+I	67	Luce	5
+I	68	Flux	6
+I	69	Luna	6
+I	70	Nosferatu	6
+I	71	Eclipse	6
+I	72	Fenrir	6
+I	73	Gespenst	6
+I	74	Heal	7
+I	75	Mend	7
+I	76	Recover	7
+I	77	Physic	7
+I	78	Fortify	7
+I	79	Restore	7
+I	80	Silence	7
+I	81	Sleep	7
+I	82	Berserk	7
+I	83	Warp	7
+I	84	Rescue	7
+I	85	Torch (staff)	7
+I	86	Hammerne	7
+I	87	Unlock	7
+I	88	Barrier	7
+I	89	Dragon axe	2
+I	90	Angelic robe	8
+I	91	Energy ring	8
+I	92	Secret book	8
+I	93	Speedwings	8
+I	94	Goddess icon	8
+I	95	Dragonshield	8
+I	96	Talisman	8
+I	97	Boots	8
+I	98	Body ring	8
+I	99	Hero crest	8
+I	100	Knight crest	8
+I	101	Orion's bolt	8
+I	102	Elysian whip	8
+I	103	Guiding ring	8
+I	104	Chest key	8
+I	105	Door key	8
+I	106	Lockpick	8
+I	107	Vulnerary	8
+I	108	Elixir	8
+I	109	Pure water	8
+I	110	Antitoxin	8
+I	111	Torch	8
+I	112	Delphi shield	8
+I	113	Member card	8
+I	114	Silver card	8
+I	115	White gem	8
+I	116	Blue gem	8
+I	117	Red gem	8
+X	118	Gold	8
+X	119	Spear	1
+I	120	Chest key (5 uses)	8
+I	121	Mine	8
+I	122	Light rune	8
+I	123	Iron rune	8
+I	124	Filla's Might	8
+I	125	Nini's Grace	8
+I	126	Thor's Ire	8
+I	127	Set's Litany	8
+I	128	Emblem blade	0
+I	129	Emblem lance	1
+I	130	Emblem axe	2
+I	131	Emblem bow	3
+I	132	Durandal	0
+I	133	Armads	2
+I	134	Aureola	5
+I	135	Earth seal	8
+I	136	Afa's Drops	8
+I	137	Heaven seal	8
+I	138	Emblem seal	8
+I	139	Fell contract	8
+I	140	Sol Katti	0
+I	141	Wolf Beil	2
+I	142	Ereshkigal	6
+X	143	Flametongue	8
+I	144	Regal blade	0
+I	145	Rex Hasta	1
+I	146	Basilikos	2
+I	147	Rienfleche	3
+I	148	Heavy spear	1
+I	149	Short spear	1
+I	150	Ocean seal	8
+X	151	3,000 G	8
+X	152	5,000 G	8
+I	153	Wind sword	0

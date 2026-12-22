@@ -1,6 +1,8 @@
 # screen	status	note
 # status: `sample` = a public save of the game was opened on this screen and checked; `none` = no public save found yet.
 .hack	sample	public fixture from the game-tools-collection repository
+Diddy Kong Racing	sample	public fixtures from the game-tools-collection repository
+Pokémon Trading Card Game	sample	public fixtures from the game-tools-collection repository
 SevenDays	sample	public player files of game versions 1.0 to 2.x from server backup repositories (file versions 55 and 57)
 9 Kings	sample	public starter save from its author's site
 ASTLIBRA Revision	none	no public save of the current game version found (public saves of an older version open on the older-version screen)
@@ -53,6 +55,14 @@ Cairn	none	no public save found
 Car Mechanic Simulator 2018	sample	public saves from a save-sharing site
 Car Mechanic Simulator 2021	sample	public saves from a save-sharing site
 Castle Flipper	sample	public saves from a save-sharing site
+Castlevania Advance Collection	sample	public fixtures from the game-tools-collection repository (new-game saves in every region)
+Castlevania Dominus Collection	sample	public fixtures from the game-tools-collection repository (new-game saves in every region)
+Castlevania: Aria of Sorrow	sample	public fixtures from the game-tools-collection repository (new-game saves in every region)
+Castlevania: Circle of the Moon	sample	public fixtures from the game-tools-collection repository (new-game saves in every region)
+Castlevania: Dawn of Sorrow	sample	public fixtures from the game-tools-collection repository (new-game saves in every region)
+Castlevania: Harmony of Dissonance	sample	public fixtures from the game-tools-collection repository (new-game saves in every region)
+Castlevania: Order of Ecclesia	sample	public fixtures from the game-tools-collection repository (new-game saves in every region)
+Castlevania: Portrait of Ruin	sample	public fixtures from the game-tools-collection repository (new-game saves in every region)
 Castlevania: Symphony of the Night	sample	public fixture from the game-tools-collection repository
 Cat Goes Fishing	sample	public saves from a save-sharing site
 Cave Story	none	no public save found
@@ -76,6 +86,10 @@ Cult of the Lamb	sample	public fixtures from the Cult-of-the-Lamb-Save-Editor (J
 Cuphead	sample	public fixture from the savefiles repository
 Cyberdimension Neptunia: 4 Goddesses Online	sample	public saves from a save-sharing site
 Cyberpunk	sample	public fixture from the Game-Saves repository
+Donkey Kong Country	sample	public fixtures from the game-tools-collection repository
+Donkey Kong Country 2	sample	public fixtures from the game-tools-collection repository
+Donkey Kong Country 3	sample	public fixtures from the game-tools-collection repository
+Donkey Kong Country: Tropical Freeze	sample	public save from a Switch save repository
 DREDGE	sample	public fixture from the Game-Saves repository
 DarkSouls1	sample	public saves from a save-sharing site
 DarkSouls2	sample	public saves from a save-sharing site
@@ -152,12 +166,16 @@ FfResonance	none	no public save found
 Ffx	sample	public fixture from the Game-Saves repository
 Ffx2	sample	public fixture from the Game-Saves repository
 Ffxv	sample	public fixture from the Game-Saves repository
+FANTASIAN Neo Dimension	sample	public save from the Game-Saves repository
+Final Fantasy III (3D Remake)	sample	public save from savegame.pro
+Final Fantasy IV: The After Years	sample	public save from the Game-Saves repository
 Final Fantasy Pixel Remaster (I-VI)	sample	public fixture from the Game-Saves repository
 Final Fantasy Tactics	sample	public fixture from the game-tools-collection repository
 Final Fantasy VI (SNES)	sample	public fixture from the game-tools-collection repository
 Final Fantasy VIII	sample	public fixture from the game-tools-collection repository
 Final Fantasy XII The Zodiac Age	sample	public saves from the Game-Saves repository
 Final Fantasy XIII	sample	public fixture from the Game-Saves repository
+Fire Emblem: Path of Radiance	sample	public fixtures from the game-tools-collection repository (all regions)
 Food Truck Simulator	sample	public saves from a save-sharing site
 For The King	sample	public fixture from the Game-Saves repository
 Game Dev Tycoon	sample	public saves from a save-sharing site
@@ -224,6 +242,9 @@ Kingdom Rush 5: Alliance TD	sample	public saves from a public backup repository
 Kingdom Rush Origins	sample	public save from savegame.pro and a public backup repository
 Kingdom Rush Vengeance	sample	public saves from savegame.pro and a public backup repository
 Kingdom Rush and Kingdom Rush Frontiers	sample	public saves from savegame.pro and a public backup repository (the Frontiers save has no gems field)
+Kirby and the Forgotten Land	sample	public save from a Switch save repository
+Kirby Star Allies	sample	public save from a Switch save repository
+Kirby's Adventure	sample	public fixtures from the game-tools-collection repository
 Kiwami	sample	public fixture from the Game-Saves repository
 Kotor	sample	public saves from savegame.pro (pc-star-wars-knights-of-the-old-republic-savegame)
 LEGO Star Wars: The Skywalker Saga	sample	public save from savegame.pro (pc-lego-star-wars-the-skywalker-saga-savegame)
@@ -241,10 +262,14 @@ Maneater	sample	public save from savegameworld.com (pc-maneater-savegame)
 Mario & Luigi: Dream Team	sample	public save from a save-editor repository (MIT)
 Mario Kart 64	sample	public fixture from the game-tools-collection repository
 Mario Kart 7	none	no public save found
+Mario Kart 8 Deluxe	sample	public save from a Switch save repository
+Mario Party	sample	public fixtures from the game-tools-collection repository
+Mario Party 2	sample	public fixtures from the game-tools-collection repository
 MassEffect	sample	public fixture from the trilogy-save-editor repository
 Master of Orion II	sample	public fixture from the masteroforion2 repository
 Medieval Dynasty	sample	public saves from savegameworld.com (pc-medieval-dynasty-savegame)
 Metro	sample	public saves from savegameworld.com (Metro 2033 Redux, Last Light Redux and Exodus)
+Metroid Dread	sample	public saves of every stage of the game from a format research repository
 Mewgenics	none	no public save found
 Middle-earth: Shadow of War	sample	public save pack from a save-sharing site (two Steam saves)
 Mgsv	sample	public practice/speedrun save pack
@@ -254,6 +279,7 @@ MinecraftBedrock	sample	public example worlds of Bedrock 1.16 to 1.21.123 (an R 
 Minecraft Dungeons	sample	public saves from savegame.pro and a public backup repository
 MISERY	sample	public world save from a save-sharing site
 Mon Bazou	sample	public saves from savegame.pro (pc-mon-bazou-savegame)
+Monster Hunter Generations Ultimate	sample	public save from a player's repository
 Monster Hunter: World	sample	public save-sharing site save from before Iceborne (saves since Iceborne are not supported)
 Monster Train 2	sample	public metagameSave.json from a save-editor repository (MIT)
 Moonlighter	sample	public save from savegameworld.com (pc-moonlighter-savegame-100)
@@ -299,6 +325,7 @@ Paper Mario	sample	public fixture from the game-tools-collection repository
 Paradox	sample	public Stellaris 4.4, 4.5 and 4.6 saves from the test data of an open-source galaxy editor; public CK3, EU5, Victoria 3 and Imperator saves from the test fixtures of the jomini parser
 Pathfinder	sample	public saves from savegameworld.com (Kingmaker and Wrath of the Righteous)
 Pathway	sample	public save from savegame.pro (pc-pathway-savegame)
+Persona 3 (PlayStation 2)	sample	public fixtures from the game-tools-collection repository (Persona 3 and FES, all regions)
 Phasmophobia	sample	public save from savegameworld.com (pc-phasmaphobia-savegame-180lvl; older file layout)
 Phoenix Wright: Ace Attorney Trilogy	sample	public fixture from the Game-Saves repository
 Pillars of Eternity	sample	public fixture saves from a GPL-3.0 editor repository (zipped .savegame and a Microsoft Store folder)
@@ -315,6 +342,7 @@ Project Warlock	sample	public save from savegameworld.com (pc-project-warlock-sa
 Raft	sample	public saves from savegameworld.com (pc-raft-savegame variants)
 Rain World	sample	public saves from the QuitoTactico GAMES repository (both XML layouts)
 Rayman	sample	public fixture from the game-tools-collection repository
+Resident Evil Zero	sample	public fixtures from the game-tools-collection repository
 ReSlot	none	no public save found
 Ready or Not	sample	public save from savegameworld.com (pc-ready-or-not-savegame)
 Red Dead Redemption	none	no public save found
@@ -351,12 +379,14 @@ Schedule I: money	sample	public save folders from two GitHub repositories (game 
 Schedule I: rank	sample	public save folders from two GitHub repositories (game version 0.3.x)
 Schedule I: time	sample	public save folders from two GitHub repositories (game version 0.3.x)
 Sea of Stars	sample	public fixture from the Game-Saves repository
+Secret of Mana (2018)	sample	public saves from the Game-Saves repository
 Secret of Mana (SNES)	sample	public fixture from the game-tools-collection repository
 Sekiro	sample	public fixture from the savefiles repository
 Shadow Warrior 2	sample	public practice/speedrun save pack
 Shape of Dreams	none	no public save found
 Shape of Dreams (statistics)	none	no public save found
 Shin Megami Tensei: Lucifer's Call	sample	public fixture from the game-tools-collection repository
+Shining Force	sample	public fixtures from the game-tools-collection repository
 Silent Hill	sample	public fixture from the game-tools-collection repository
 Silksong	sample	public fixture from the savefiles repository
 Sims1	none	no public save found
@@ -364,12 +394,16 @@ Sims2	none	no public save found
 Sims3	sample	public practice/speedrun save pack
 Sims4	sample	public world and blank save files from a modding site (game versions 1.112 to 1.124)
 Single Player Tarkov (SPT)	sample	public example profiles from the tarkov-stash repository (several SPT versions, one empty profile)
+Skies of Arcadia Legends	sample	public fixtures from the game-tools-collection repository
 Slay the Spire 2	sample	public progress.save from open-source repositories (discovered lists checked on two)
 SlayTheSpire	sample	public fixture from the spireslayer repository
 Sleeping Dogs	sample	public fixture from the Game-Saves repository
 Slime Rancher	sample	public practice/speedrun save pack
 Slime Rancher 2	sample	public early access save from a save-parser repository; the 1.1 to 1.3 layouts are covered by made-up saves
 SnowRunner	sample	public CompleteSave.cfg files from three open-source repositories
+Sonic Advance	sample	public fixtures from the game-tools-collection repository
+Sonic Advance 2	sample	public fixtures from the game-tools-collection repository
+Sonic Advance 3	sample	public fixtures from the game-tools-collection repository
 Sonic Adventure 2	sample	public save files from a save-sharing site
 Sonic Mania	sample	public fixture from the sonic-mania-save-editor repository
 Sons of the Forest: companions	sample	public save folders from two GitHub repositories
@@ -387,6 +421,7 @@ Stardew	sample	public fixture from the stardew-save-editor repository
 Stellar Blade	sample	public fixture from the StellarBlade-save-converter repository
 Stoneshard	none	no public save found
 Stranded Deep	sample	public save from a save-sharing site
+Stranger of Paradise: Final Fantasy Origin	sample	public saves from the Game-Saves repository
 Streets of Rogue	sample	public fixture from the Rogue_Save_Editor_UnlockTool repository
 Subnautica	sample	public 100% save from a save-sharing site (gameinfo.json, scene-objects.bin)
 Subnautica 2	none	no public save found
@@ -394,9 +429,12 @@ SugarCube	sample	public test fixtures of the SavePrism project
 SULFUR	sample	public save from a save-sharing site
 Super Kirby Clash	sample	public sample save from the savegame-editors repository (MIT)
 Super Mario 64	sample	public fixture from the game-tools-collection repository
+Super Mario Bros. Wonder	sample	public save from a Switch save repository
+Super Mario Odyssey	sample	public saves from a Switch save repository and a save editor's repository
 Super Mario Sunshine	sample	public fixture from the game-tools-collection repository
 Super Metroid	sample	public fixture from the game-tools-collection repository
 Super Smash Bros. (N64)	sample	public fixture from the game-tools-collection repository
+Super Smash Bros. Brawl	sample	public fixtures from the game-tools-collection repository
 Super Smash Bros. Ultimate	sample	public sample system save from the savegame-editors repository (MIT)
 Supermarket Simulator	none	no public save found
 Supraland	sample	public fixture from the supraland_saves repository
@@ -422,10 +460,13 @@ The Elder Scrolls IV: Oblivion Remastered	none	no public save found; synthetic s
 The Evil Within	sample	public save from a save-sharing site
 The Forest	sample	public save from a save-sharing site
 The Last Remnant	sample	public save from the Game-Saves repository (original PC release)
+Suikoden I HD Remaster	sample	public saves from sui-hd-savedata
+Suikoden II HD Remaster	sample	public saves from sui-hd-savedata
 The Legend of Heroes: Trails in the Sky the 3rd	sample	public save from a save-sharing site
 The Legend of Heroes: Trails of Cold Steel	sample	public 100% save from a save-sharing site
 The Legend of Zelda: A Link to the Past	sample	public fixture from the game-tools-collection repository
 The Legend of Zelda: Breath of the Wild	sample	public Wii U game_data.sav files from the BOTW-Instant-Start repository (CC BY 4.0) and two editor repositories
+The Legend of Zelda: Link's Awakening	sample	public fixtures from the game-tools-collection repository
 The Legend of Zelda: Majora's Mask	sample	public fixture from the game-tools-collection repository
 The Legend of Zelda: Ocarina of Time	sample	public fixture from the game-tools-collection repository
 The Legend of Zelda: Tears of the Kingdom	sample	public sample save from the savegame-editors repository (game version 1.1.x)
@@ -451,7 +492,7 @@ Torment	sample	public save from a save-sharing site (Planescape: Torment Enhance
 Torment: Tides of Numenera	sample	public saves from a save-sharing site
 TotalWar	sample	public practice/speedrun save pack
 Touhou Luna Nights	sample	public fixture from the js-civ5save repository
-Trails in the Sky 1st Chapter	none	no public save found
+Trails in the Sky 1st Chapter	sample	public clear save linked in the Steam discussions
 Travellers Rest	sample	public saves from a save-sharing site
 TruckSim	sample	public Euro Truck Simulator 2 and American Truck Simulator profiles (text saves) from an open-source repository
 Tyranny	sample	public save from a save-sharing site
@@ -467,6 +508,10 @@ Voidtrain	sample	public save from a save-sharing site
 Wandering Sword	none	no public save found
 Warhammer 40,000: Mechanicus	sample	public 100% save from a save-sharing site
 Warhammer 40,000: Rogue Trader	none	no public save found
+Wario Land 3	sample	public fixtures from the game-tools-collection repository
+Wario Land 4	sample	public fixtures from the game-tools-collection repository
+Wario Land II	sample	public fixtures from the game-tools-collection repository
+Wario Land: Super Mario Land 3	sample	public fixtures from the game-tools-collection repository
 Warm Snow	none	no public save found
 Warriors All-Stars	sample	public 100% save from a save-sharing site
 Warriors Orochi	sample	public save from a save-sharing site
@@ -558,7 +603,6 @@ Dakar Desert Rally	sample	public save from savegame.pro (too big to open as a tr
 WWE 2K Battlegrounds	sample	public save from savegame.pro
 Super Mario RPG: Legend of the Seven Stars	sample	public fixture from the game-tools-collection repository
 Paper Mario: The Thousand-Year Door	sample	public fixture from the game-tools-collection repository (USA and Europe saves)
-Castlevania: Aria of Sorrow	sample	public fixtures from the game-tools-collection repository (new-game saves in three regions)
 Advance Wars	sample	public fixtures from the game-tools-collection repository (USA, Europe and Japan saves)
 Fire Emblem Engage	sample	public Maddening saves from a public save repository
 Fire Emblem: The Blazing Blade	sample	public fixture from the game-tools-collection repository (new-game save, Japanese version)
@@ -566,6 +610,8 @@ Kingdom Hearts: Chain of Memories	sample	public fixtures from the game-tools-col
 Ni no Kuni: Wrath of the White Witch Remastered	sample	public save from savegame.pro (pc-ni-no-kuni-wrath-of-the-white-witch-remastered-savegame)
 The Legend of Heroes: Trails of Cold Steel III	sample	public saves from savegame.pro (pc-the-legend-of-heroes-trails-of-cold-steel-iii-savegame)
 The Legend of Heroes: Trails of Cold Steel IV	sample	public saves from savegameworld.com (Trails of Cold Steel 4 saves)
+The Legend of Heroes: Trails through Daybreak	sample	public clear saves of the English and the Japanese release
+Trails to Azure / Ao no Kiseki KAI	sample	public New Game+ save of the English PC release shared on Steam
 Legend of Mana	sample	public saves from savegame.pro (pc-legend-of-mana-savegame)
 Nioh 2	sample	public save from savegame.pro (pc-nioh-2-complete-edition-savegame)
 Bayonetta	sample	public saves from savegame.pro (pc-bayonetta-savegame)
@@ -666,6 +712,7 @@ Scrapnaut	sample	public PC save from savegame.pro
 Shadow Warrior 3	sample	public PC save from savegame.pro
 Startup Panic	sample	public PC save from savegame.pro
 Animal Crossing: New Horizons	sample	public early saves (1.0.0 and 1.1) from two public save repositories
+Dragon Quest Builders 2	sample	public PC saves of both layouts from a save-sharing site
 Dragon Quest XI S	sample	public PC saves from two save-sharing sites
 Evil West	sample	public PC save from savegame.pro
 Fast & Furious Spy Racers: Rise of SH1FT3R	sample	public PC save from savegame.pro
@@ -780,3 +827,13 @@ Harry Potter and the Prisoner of Azkaban	sample	public PC saves from savegame.pr
 Chernobylite	sample	public PC saves from savegame.pro and savegameworld.com
 Call of Juarez: Gunslinger	sample	public PC saves from savegame.pro and savegameworld.com
 Destroy All Humans! 2 - Reprobed	sample	public PC saves from savegame.pro and savegameworld.com
+The Legend of Heroes: Trails through Daybreak II	sample	public saves from Trails Series Cafe
+The Legend of Heroes: Trails beyond the Horizon	sample	public saves from Trails Series Cafe
+Trails in the Sky 2nd Chapter	sample	public saves from Trails Series Cafe
+Trails from Zero / Zero no Kiseki KAI	sample	public saves from Trails Series Cafe
+The Legend of Heroes: Trails into Reverie	sample	public saves from Trails Series Cafe
+Tokyo Xanadu eX+	sample	public saves from Trails Series Cafe
+The Legend of Heroes: Trails of Cold Steel II	sample	public saves from Trails Series Cafe
+The Legend of Heroes: Trails in the Sky	sample	public save from Trails Series Cafe
+The Legend of Heroes: Trails in the Sky SC	sample	public saves from Trails Series Cafe
+Triangle Strategy	sample	public saves from the TriangleStrategySaves repository
