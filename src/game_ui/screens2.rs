@@ -3353,6 +3353,7 @@ pub fn yakuza0(ui: &mut Ui, cx: &mut GameCtx) {
         ];
         value_rows(ui, cx, "y0_majima", &rows);
     });
+    super::xc3::yakuza0(ui, cx);
     panel(ui, "Game", |ui| {
         value_rows(ui, cx, "y0_game", &[("Difficulty".to_string(), "/Game/Difficulty".to_string())]);
         ui.weak(tr("Takings are what the businesses have earned and you haven't collected yet. Money tops out at \u{00A5}9,999,999,999,999."));

@@ -9188,9 +9188,6 @@ Counters the game keeps for this player (captures, dungeons, effigies). Level an
 Country
 = Paese
 
-Counts only; weapons and picto sit in the list at their owned count.
-= Solo conteggi; le armi e i picto sono nell'elenco con la quantità posseduta.
-
 Courage
 = Coraggio
 
@@ -9762,9 +9759,6 @@ Each stack of these the colony has on the map, with its position. A stack can't 
 
 Each upgrade level is its own entry.
 = Ogni livello di potenziamento è una voce a sé.
-
-Each weapon you own and the level it has been upgraded to.
-= Ogni arma che possiedi e il livello a cui è stata potenziata.
 
 Earned in all
 = Guadagnato in totale
@@ -15639,9 +15633,6 @@ Weaken minions
 
 Weapon elements (fusion materials you own)
 = Elementi delle armi (materiali di fusione che possiedi)
-
-Weapon levels
-= Livelli delle armi
 
 Weapon parts
 = Parti di armi
@@ -33053,9 +33044,6 @@ Some abilities grow stronger with these totals, such as Frog Drop with frogs cau
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = Gil, punti abilità, medaglie, l'esperienza di ogni personaggio in attesa di essere incassata (spendila riposando) e le quantità degli oggetti. Livelli, HP e statistiche sono mostrati; il gioco li calcola dall'esperienza.
 
-Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
-= Denaro e CP di Kiryu e Majima, gli incassi in attesa nelle attività immobiliari e di cabaret, e la difficoltà.
-
 Kiryu's money and the experience he hasn't spent yet.
 = Il denaro di Kiryu e l'esperienza che non ha ancora speso.
 
@@ -43088,6 +43076,81 @@ Magic and abilities
 
 Learn all magic
 = Impara tutte le magie
+
+Pictos
+= Pictos
+
+Hairstyles
+= Acconciature
+
+Get all pictos
+= Ottieni tutti i pictos
+
+Adds every picto you don't have, at level 1.
+= Aggiunge al livello 1 tutti i pictos che non hai.
+
+Learn all pictos you have
+= Impara tutti i tuoi pictos
+
+Marks the Lumina of each picto you have as learned.
+= Segna come appresa la Lumina di ogni picto che hai.
+
+Pick a level for a picto you don't have to add it. A learned picto can be used as a Lumina by everyone.
+= Scegli un livello per un picto che non hai per aggiungerlo. Un picto appreso può essere usato da tutti come Lumina.
+
+Adds every weapon in the open tab that you don't have, at level 1.
+= Aggiunge al livello 1 tutte le armi della scheda aperta che non hai.
+
+Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
+= Scegli un livello per un'arma che non hai per aggiungerla. Le armi arrivano al livello {0}.
+
+Only the ones you don't have yet are listed.
+= Sono elencati solo quelli che non hai ancora.
+
+Get all outfits
+= Ottieni tutti i costumi
+
+Get all hairstyles
+= Ottieni tutte le acconciature
+
+Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
+= Denaro, CP, oggetti, armi ed equipaggiamento di Kiryu e Majima, pezzi del Pocket Circuit, materiali di fabbricazione, hostess, incassi delle attività e difficoltà.
+
+How many are in the item box, which you can open at a phone booth. Set a number for something you don't have to add it.
+= Quanti ce ne sono nella cassa degli oggetti, che si apre in una cabina telefonica. Imposta un numero per qualcosa che non hai per aggiungerlo.
+
+What you add goes into the item box. The ones you already have can't be taken away here.
+= Ciò che aggiungi va nella cassa degli oggetti. Quello che hai già non si può togliere qui.
+
+Majima's materials for the weapon workshop.
+= I materiali di Majima per l'officina delle armi.
+
+Experience of the hostesses at Majima's cabaret club. The platinum hostesses reach level 40 at 1,800,000, the others level 30 at 800,000. Only the ones you have hired are listed.
+= Esperienza delle hostess del cabaret club di Majima. Quelle di platino arrivano al livello 40 a 1.800.000, le altre al livello 30 a 800.000. Sono elencate solo quelle che hai assunto.
+
+Raises every material for the weapon workshop to 999, the most Majima keeps of each, and adds the ones he doesn't have.
+= Porta ogni materiale per l'officina delle armi a 999, il massimo che Majima tiene di ciascuno, e aggiunge quelli che non ha.
+
+Get all weapons
+= Ottieni tutte le armi
+
+Get all gear
+= Ottieni tutto l'equipaggiamento
+
+Get all rods and darts
+= Ottieni tutte le canne e le freccette
+
+Get all parts
+= Ottieni tutti i pezzi
+
+Fishing rods and darts
+= Canne da pesca e freccette
+
+Pocket circuit
+= Pocket Circuit
+
+Hostesses
+= Hostess
 
 Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
 = Gil, oggetti, record del gruppo e livello, esperienza, HP/MP, statistiche base e abilità di ogni personaggio, per ogni partita salvata nel file. La schermata di caricamento tiene un proprio riepilogo, che si aggiorna al prossimo salvataggio nel gioco.
