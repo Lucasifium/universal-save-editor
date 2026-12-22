@@ -3,7 +3,7 @@
 
 use crate::i18n::{tr, trf};
 use crate::widgets::ListBox;
-use super::{bar, columns, fact, fmt_num, hero, meter, panel, GameCtx};
+use super::{bar, columns, fmt_num, hero, meter, panel, GameCtx};
 use crate::json_view::pointer_escape;
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
@@ -531,26 +531,7 @@ pub fn vampire_survivors(ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
     }
-    panel(ui, "Collection", |ui| {
-        ui.horizontal_wrapped(|ui| {
-            for (cap, key) in [
-                ("Characters bought", "BoughtCharacters"),
-                ("Characters unlocked", "UnlockedCharacters"),
-                ("Weapons unlocked", "UnlockedWeapons"),
-                ("Weapons found", "CollectedWeapons"),
-                ("Items found", "CollectedItems"),
-                ("Stages unlocked", "UnlockedStages"),
-                ("Hyper modes", "UnlockedHypers"),
-                ("Arcanas", "UnlockedArcanas"),
-                ("Achievements", "Achievements"),
-            ] {
-                if let Some(Value::Array(a)) = cx.get(&join("", key)) {
-                    fact(ui, cap, &a.len().to_string(), accent);
-                }
-            }
-        });
-        ui.weak(tr("The lists themselves are in the Tree tab."));
-    });
+    super::vampire::show(ui, cx);
     columns(ui, 330.0, 2, |ui, i| {
         if i == 0 {
             panel(ui, "Records", |ui| {

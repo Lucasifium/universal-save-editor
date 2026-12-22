@@ -83,6 +83,10 @@ pub fn about(game: Game) -> &'static str {
             "Raises Artyom's crafting metal and chemicals (Metro Exodus) to 300 each, the most he carries on \
              Reader and Ranger Hardcore (Normal allows more)."
         }
+        Game::YakuzaDe => crate::i18n::tr(
+            "Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most \
+             it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.",
+        ),
         Game::Ffxv => {
             "Raises every treasure (the materials used for elemancy and weapon upgrades) to 99, the most one \
              item stacks to. Key items, food and recovery items are left alone."
@@ -133,6 +137,7 @@ pub fn stacks(game: Game, cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
         Game::Onimusha => Ok(onimusha(cx)),
         Game::Ff7Remake if cx.get("/Inventory/Materials").is_some() => Ok(counts_under(cx, "/Inventory/Materials", FF7_REBIRTH_CAP, |_| true)),
         Game::Ff7Remake => Err(crate::i18n::tr("Only Final Fantasy VII Rebirth has crafting materials.")),
+        Game::YakuzaDe if super::yakuza7::is(cx.root) => Ok(super::yakuza7::material_stacks(cx)),
         _ => Err(crate::i18n::tr("This game has no crafting materials list.")),
     }
 }

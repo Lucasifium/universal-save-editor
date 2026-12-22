@@ -455,7 +455,7 @@ fn noita_wand_stats_edit_in_place() {
         flask
     );
     let (kind, root) = edit_and_reopen("player.xml", xml.as_bytes(), "/Entity/Entity/2/Entity/0/AbilityComponent/gun_config/@deck_capacity", json!(9));
-    assert_eq!(screen_name(&kind, &root), Some("Noita"));
+    assert!(crate::game_ui::noita::looks(&root));
     assert_eq!(root.pointer("/Entity/Entity/2/Entity/0/AbilityComponent/gun_config/@deck_capacity"), Some(&json!(9)));
     let (_, root) = edit_and_reopen("player.xml", xml.as_bytes(), "/Entity/Entity/2/Entity/0/Entity/1/ItemComponent/@uses_remaining", json!(7));
     assert_eq!(root.pointer("/Entity/Entity/2/Entity/0/Entity/1/ItemComponent/@uses_remaining"), Some(&json!(7)));
@@ -471,7 +471,7 @@ fn noita_sample_round_trip_and_wands() {
     let d = decode_with(&raw, &Options::for_path(Path::new("player.xml")));
     assert_eq!(encode(&d.layers, &d.content).unwrap(), raw);
     let Content::Tree(t) = &d.content else { panic!("not a tree") };
-    assert_eq!(screen_name(&t.kind_name, &t.view), Some("Noita"));
+    assert!(crate::game_ui::noita::looks(&t.view));
     let wands = t.view.pointer("/Entity/Entity/2/Entity").and_then(|v| v.as_array()).unwrap();
     assert!(wands.iter().filter(|w| w.pointer("/AbilityComponent/gun_config/@deck_capacity").and_then(|v| v.as_i64()).unwrap_or(0) > 0).count() >= 4);
 }
@@ -481,7 +481,7 @@ fn noita_sample_round_trip_and_wands() {
 fn noita_lone_entities_stay_lists() {
     let xml = r#"<Entity name="DEBUG_NAME:player"><Entity name="arm_r"></Entity><Entity name="cape"></Entity><Entity name="inventory_quick"><Entity name="" tags="wand,item"><AbilityComponent mana="9" mana_max="9" ui_name="Solo wand"><gun_config deck_capacity="3"></gun_config></AbilityComponent><Entity tags="card_action"><ItemActionComponent action_id="DAMAGE"></ItemActionComponent><ItemComponent uses_remaining="-1"></ItemComponent></Entity></Entity></Entity><WalletComponent money="10" money_spent="0"></WalletComponent><DamageModelComponent hp="4" max_hp="4" max_hp_cap="4"></DamageModelComponent><InventoryGuiComponent wallet_money_target="10"></InventoryGuiComponent></Entity>"#;
     let (kind, root) = edit_and_reopen("player.xml", xml.as_bytes(), "/Entity/Entity/2/Entity/0/Entity/0/ItemComponent/@uses_remaining", json!(5));
-    assert_eq!(screen_name(&kind, &root), Some("Noita"));
+    assert!(crate::game_ui::noita::looks(&root));
     assert_eq!(root.pointer("/Entity/Entity/2/Entity/0/Entity/0/ItemComponent/@uses_remaining"), Some(&json!(5)));
     assert_eq!(root.pointer("/Entity/Entity/2/Entity/0/AbilityComponent/gun_config/@deck_capacity"), Some(&json!(3)));
 }

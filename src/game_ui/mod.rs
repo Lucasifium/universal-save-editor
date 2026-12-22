@@ -10,6 +10,10 @@ mod borderlands;
 mod cult;
 mod cuphead;
 mod balatro;
+mod brotato;
+mod noita;
+mod unlocks;
+mod vampire;
 mod isaac;
 mod spire;
 mod gungeon;
@@ -17,6 +21,7 @@ mod cairn;
 mod coop;
 pub mod crafting;
 mod darkest;
+mod dead_cells;
 mod dead_rising;
 mod dashboards;
 pub mod stardew;
@@ -154,6 +159,7 @@ mod ffpr;
 pub mod rpgmaker;
 mod woh;
 mod xc3;
+mod yakuza7;
 
 use crate::i18n::{tr, tr_any, trf};
 use crate::theme;
@@ -260,6 +266,9 @@ pub enum Game {
     Undertale,
     Deltarune,
     VampireSurvivors,
+    Brotato,
+    Noita,
+    DeadCells,
     DarkestDungeon,
     DarkestDungeon2,
     Octopath,
@@ -318,6 +327,8 @@ impl Game {
             Game::Phasmophobia => "Phasmophobia",
             Game::LethalCompany => "Lethal Company",
             Game::Repo => "R.E.P.O.",
+            Game::Brotato => "Brotato",
+            Game::Noita => "Noita",
             Game::Subnautica => "Subnautica",
             Game::Enshrouded => "Enshrouded",
             Game::DysonSphere => "Dyson Sphere Program",
@@ -394,6 +405,9 @@ impl Game {
             Game::Silksong => crate::i18n::tx("Hornet"),
             Game::Deltarune => crate::i18n::tx("Party"),
             Game::VampireSurvivors => crate::i18n::tx("Collection"),
+            Game::Brotato => crate::i18n::tx("Run"),
+            Game::Noita => crate::i18n::tx("Player"),
+            Game::DeadCells => crate::i18n::tx("Progress"),
             Game::DarkestDungeon => crate::i18n::tx("Hamlet"),
             Game::DarkestDungeon2 => crate::i18n::tx("Expedition"),
             Game::Octopath => crate::i18n::tx("Travellers"),
@@ -447,6 +461,8 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         _ if has("/SaveGame/player/farmName") => Game::Stardew,
         _ if has("/Data/Player/Inventory") || minecraft::is_player_file(root) || minecraft::is_world_only(root) || minecraft::is_game_rules(root) => Game::Minecraft,
         _ if minecraft::is_bedrock_world(root) || minecraft::is_bedrock_player(root) => Game::MinecraftBedrock,
+        _ if brotato::looks(root) => Game::Brotato,
+        _ if noita::looks(root) => Game::Noita,
         _ if has("/GAME/dollars") && has("/cardAreas") => Game::Balatro,
         "Lua table" if has("/unlocked") && has("/discovered") && has("/alerted") => Game::BalatroMeta,
         _ if indie::is_silksong(root) => Game::Silksong,
@@ -476,6 +492,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         k if k == crate::fmt::isaac::KIND => Game::Isaac,
         "Undertale save" => Game::Undertale,
         k if k.starts_with("Deltarune save") => Game::Deltarune,
+        crate::fmt::deadcells::KIND => Game::DeadCells,
         "Vampire Survivors save" => Game::VampireSurvivors,
         "Final Fantasy VII save" => Game::Ff7,
         "Final Fantasy IX save" => Game::Ff9,
@@ -1008,6 +1025,9 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Undertale => indie::undertale(ui, cx),
         Game::Deltarune => indie::deltarune(ui, cx),
         Game::VampireSurvivors => indie::vampire_survivors(ui, cx),
+        Game::Brotato => brotato::show(ui, cx),
+        Game::Noita => noita::show(ui, cx),
+        Game::DeadCells => dead_cells::show(ui, cx),
         Game::Ff7 => screens2::ff7(ui, cx),
         Game::Ff7Remake => screens2::ff7_remake(ui, cx),
         Game::Paradox => {
