@@ -1215,6 +1215,7 @@ pub(crate) mod tests {
     fn long_class_paths_are_shortened_in_tables() {
         assert_eq!(short_item_name("/Game/Items/Consumable/BP_Potion_Heal.BP_Potion_Heal_C"), "BP_Potion_Heal");
         assert_eq!(short_item_name("Potion"), "Potion");
+        assert_eq!(short_item_name("7.62 x 51mm"), "7.62 x 51mm");
     }
 
     /// Thymesia's items hold long Unreal class paths; the table must stay inside a phone screen.
@@ -1693,7 +1694,8 @@ pub fn texts() -> Vec<&'static str> {
 
 /// The last part of a long class or asset path: `/Game/x/BP_Item.BP_Item_C` becomes `BP_Item`.
 fn short_item_name(name: &str) -> String {
-    if !name.contains('/') && !name.contains('.') {
+    // A written name can hold a dot too, such as `7.62 x 51mm`.
+    if !name.contains('/') && (!name.contains('.') || name.contains(' ')) {
         return name.to_string();
     }
     let last = name.rsplit('/').next().unwrap_or(name);

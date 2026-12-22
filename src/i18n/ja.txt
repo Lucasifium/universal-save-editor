@@ -747,6 +747,338 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# data/games, indies 4
+
+Armor shards
+= 防具のかけら
+
+Weapon shards
+= 武器のかけら
+
+Fritzy
+= Fritzy
+
+Maximum magic
+= 最大魔力
+
+Current save
+= 現在のセーブ
+
+Start of the mission
+= ミッション開始時
+
+Money from expeditions
+= 探検で得たお金
+
+Races driven
+= 参加したレース
+
+Races won
+= 勝ったレース
+
+Quick races won
+= 勝ったクイックレース
+
+Championships won
+= 優勝した選手権
+
+Gadgets used
+= 使ったガジェット
+
+Sack
+= 袋
+
+Armor level
+= 防具レベル
+
+Gadget level
+= ガジェットレベル
+
+Hat level
+= 帽子レベル
+
+Starting bonuses
+= 開始時のボーナス
+
+Coins in the bank
+= 銀行のコイン
+
+Coins with the mayor
+= 町長が持つコイン
+
+Hubert's gold
+= Hubert のゴールド
+
+House level
+= 家のレベル
+
+Statue level
+= 像のレベル
+
+Attic level
+= 屋根裏のレベル
+
+Cellar level
+= 地下室のレベル
+
+Campaign score
+= キャンペーンのスコア
+
+Carrots
+= ニンジン
+
+Radishes
+= ラディッシュ
+
+Power cells
+= パワーセル
+
+Highest wave
+= 最高ウェーブ
+
+Waves completed
+= クリアしたウェーブ
+
+Monsters killed
+= 倒したモンスター
+
+Structures built
+= 建てた設備
+
+Items gathered
+= 集めたアイテム
+
+Stash boxes bought
+= 購入した保管箱
+
+Episodes
+= エピソード
+
+Best coins
+= 最多コイン
+
+Times solved
+= クリア回数
+
+Times perfect
+= パーフェクト回数
+
+Adhesive
+= 接着剤
+
+Jelly
+= ゼリー
+
+Gold doubloons
+= ダブロン金貨
+
+Shiny objects
+= ピカピカ
+
+Golden spatulas
+= 金のフライ返し
+
+Socks
+= くつ下
+
+Light bits
+= 光のかけら
+
+Characters, save slot 1
+= キャラクター、セーブスロット 1
+
+Characters, save slot 2
+= キャラクター、セーブスロット 2
+
+Characters, save slot 3
+= キャラクター、セーブスロット 3
+
+Vivian
+= Vivian
+
+Gold collected
+= 集めたゴールド
+
+Mana collected
+= 集めたマナ
+
+Kopeks
+= コペイカ
+
+Body parts
+= 体の部位
+
+Bad luck
+= 不運
+
+Ivan
+= イワン
+
+Body bonus
+= 体ボーナス
+
+Mind bonus
+= 心ボーナス
+
+Fate bonus
+= 運命ボーナス
+
+Campaign money
+= キャンペーンのお金
+
+Single mission money
+= 単発ミッションのお金
+
+Campaign mission
+= キャンペーンのミッション
+
+Single mission
+= 単発ミッション
+
+Campaign: weapons
+= キャンペーン：武器
+
+Campaign: cars
+= キャンペーン：車
+
+Ramming
+= 体当たり
+
+Single mission: weapons
+= 単発ミッション：武器
+
+Single mission: cars
+= 単発ミッション：車
+
+Game screen: experience, level and perk points
+= ゲーム画面：経験値、レベル、パークポイント
+
+PlayerStateSave.sav from AppData\\Local\\HighMoon\\Saved\\SaveGames. Experience, level and perk points. Close the game first.
+= AppData\Local\HighMoon\Saved\SaveGames の PlayerStateSave.sav。経験値、レベル、パークポイント。先にゲームを終了してください。
+
+Game screen: coins and race totals
+= ゲーム画面：コインとレースの合計
+
+GameProgression.sav from AppData\\Local\\3DClouds\\FF\\Saved\\SaveGames. Coins and race totals. Close the game first.
+= AppData\Local\3DClouds\FF\Saved\SaveGames の GameProgression.sav。コインとレースの合計。先にゲームを終了してください。
+
+Game screen: money, slingshot ammo and every upgrade level
+= ゲーム画面：お金、パチンコの弾、すべての強化レベル
+
+SaveData1 (one file per slot) from AppData\\LocalLow\\7Levels\\Jet Kave Adventure\\<id>. Money, slingshot ammo and every upgrade level. Close the game first.
+= AppData\LocalLow\7Levels\Jet Kave Adventure\<id> の SaveData1（スロットごとに1ファイル）。お金、パチンコの弾、すべての強化レベル。先にゲームを終了してください。
+
+Game screen: fame, crystals, the gear levels of every hero and the starting bonuses
+= ゲーム画面：名声、クリスタル、各ヒーローの装備レベル、開始時のボーナス
+
+game_data.json from AppData\\LocalLow\\Tortuga Team\\Knights. Fame, crystals, the gear levels of every hero and the starting bonuses. Close the game first.
+= AppData\LocalLow\Tortuga Team\Knights の game_data.json。名声、クリスタル、各ヒーローの装備レベル、開始時のボーナス。先にゲームを終了してください。
+
+Game screen: coins, Hubert's gold and house upgrades
+= ゲーム画面：コイン、Hubert のゴールド、家の強化
+
+VillageData.ltu (one file per profile) from <install folder>\\Lucky Tower Ultimate_Data\\StreamingAssets\\SaveFiles\\CloudFiles\\PROFILE_ONE. Coins, Hubert's gold and house upgrades. Close the game first.
+= <install folder>\Lucky Tower Ultimate_Data\StreamingAssets\SaveFiles\CloudFiles\PROFILE_ONE の VillageData.ltu（プロフィールごとに1ファイル）。コイン、Hubert のゴールド、家の強化。先にゲームを終了してください。
+
+Game screen: coins and totals
+= ゲーム画面：コインと合計
+
+save_1.dat (one file per slot) from AppData\\Roaming\\MonsterOutbreak\\saves. Coins and totals. Close the game first.
+= AppData\Roaming\MonsterOutbreak\saves の save_1.dat（スロットごとに1ファイル）。コインと合計。先にゲームを終了してください。
+
+Game screen: coins, experience, stash boxes and enemies killed
+= ゲーム画面：コイン、経験値、保管箱、倒した敵
+
+PlayerProfile.sav from AppData\\Local\\TowerOfGuns2\\Saved\\SaveGames. Coins, experience, stash boxes and enemies killed. Close the game first.
+= AppData\Local\TowerOfGuns2\Saved\SaveGames の PlayerProfile.sav。コイン、経験値、保管箱、倒した敵。先にゲームを終了してください。
+
+Game screen: money, parts, kills and deaths
+= ゲーム画面：お金、部品、キル数、死亡数
+
+pfSaveData from AppData\\LocalLow\\titolovesyou\\PIGFACE. Money, parts, kills and deaths. Close the game first.
+= AppData\LocalLow\titolovesyou\PIGFACE の pfSaveData。お金、部品、キル数、死亡数。先にゲームを終了してください。
+
+Game screen: shiny objects, golden spatulas, socks and health
+= ゲーム画面：ピカピカ、金のフライ返し、くつ下、体力
+
+Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks and health. Close the game first.
+= AppData\Local\Pineapple\Saved\SaveGames の Slot1.sav（スロットごとに1ファイル）。ピカピカ、金のフライ返し、くつ下、体力。先にゲームを終了してください。
+
+Game screen: jelly, gold doubloons and maximum health
+= ゲーム画面：ゼリー、ダブロン金貨、最大体力
+
+Slot0.sav (one file per slot) from AppData\\Local\\CosmicShake\\Saved\\SaveGames\\<id>. Jelly, gold doubloons and maximum health. Close the game first.
+= AppData\Local\CosmicShake\Saved\SaveGames\<id> の Slot0.sav（スロットごとに1ファイル）。ゼリー、ダブロン金貨、最大体力。先にゲームを終了してください。
+
+Game screen: coins, health, score, shards, upgrade levels and Fritzy's magic
+= ゲーム画面：コイン、体力、スコア、かけら、強化レベル、Fritzy の魔力
+
+savegame.bpm from AppData\\LocalLow\\Causal Bit Games Inc_\\Battle Princess Madelyn\\BattlePrincessMadelyn. Coins, health, score, shards, upgrade levels and Fritzy's magic. Close the game first.
+= AppData\LocalLow\Causal Bit Games Inc_\Battle Princess Madelyn\BattlePrincessMadelyn の savegame.bpm。コイン、体力、スコア、かけら、強化レベル、Fritzy の魔力。先にゲームを終了してください。
+
+Game screen: gold, mana, health, magic, base attack and totals
+= ゲーム画面：ゴールド、マナ、体力、魔力、基本攻撃力、合計
+
+SaveSlot0.sav (one file per slot) from AppData\\Local\\TheVagrant\\Saved\\SaveGames. Gold, mana, health, magic, base attack and totals. Close the game first.
+= AppData\Local\TheVagrant\Saved\SaveGames の SaveSlot0.sav（スロットごとに1ファイル）。ゴールド、マナ、体力、魔力、基本攻撃力、合計。先にゲームを終了してください。
+
+Game screen: coins, experience, level and the result of every event
+= ゲーム画面：コイン、経験値、レベル、各イベントの結果
+
+save0.dat from AppData\\LocalLow\\Playrise Digital\\Table Top Racing World Tour\\<id>. Coins, experience, level and the result of every event. Close the game first.
+= AppData\LocalLow\Playrise Digital\Table Top Racing World Tour\<id> の save0.dat。コイン、経験値、レベル、各イベントの結果。先にゲームを終了してください。
+
+Game screen: kopeks, body parts, bad luck, bonuses, reputation and items
+= ゲーム画面：コペイカ、体の部位、不運、ボーナス、評判、アイテム
+
+saveslot_<id>.dat (one file per slot) from AppData\\LocalLow\\Breadcrumbs\\Yaga\\save_data. Kopeks, body parts, bad luck, bonuses, reputation and items. Close the game first.
+= AppData\LocalLow\Breadcrumbs\Yaga\save_data の saveslot_<id>.dat（スロットごとに1ファイル）。コペイカ、体の部位、不運、ボーナス、評判、アイテム。先にゲームを終了してください。
+
+Game screen: carrots, radishes and power cells
+= ゲーム画面：ニンジン、ラディッシュ、パワーセル
+
+Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes and power cells. Close the game first.
+= AppData\Local\MailMole\Saved\SaveGames の Slot 1 - Gold.sav（スロットごとに1ファイル）。ニンジン、ラディッシュ、パワーセル。先にゲームを終了してください。
+
+Game screen: lives, campaign score and every statistic
+= ゲーム画面：残機、キャンペーンのスコア、すべての統計
+
+udata.dat from Steam\\userdata\\<account>\\25700\\remote. Lives, campaign score and every statistic. Close the game first.
+= Steam\userdata\<account>\25700\remote の udata.dat。残機、キャンペーンのスコア、すべての統計。先にゲームを終了してください。
+
+Game screen: light bits, and the level, experience and skill points of every character
+= ゲーム画面：光のかけらと、各キャラクターのレベル、経験値、スキルポイント
+
+utl.sav from AppData\\LocalLow\\Grumpyface Studios\\Unleash the Light. Light bits, and the level, experience and skill points of every character. Close the game first.
+= AppData\LocalLow\Grumpyface Studios\Unleash the Light の utl.sav。光のかけらと、各キャラクターのレベル、経験値、スキルポイント。先にゲームを終了してください。
+
+Game screen: money and statistics
+= ゲーム画面：お金と統計
+
+completesave.cfg (one file per slot) from Steam\\userdata\\<account>\\2477340\\remote. Money and statistics. Close the game first.
+= Steam\userdata\<account>\2477340\remote の completesave.cfg（スロットごとに1ファイル）。お金と統計。先にゲームを終了してください。
+
+Game screen: money, the next mission, and the weapon and car upgrades
+= ゲーム画面：お金、次のミッション、武器と車の強化
+
+StorInfo.sav from Documents\\ZombieDriverHD. Money, the next mission, and the weapon and car upgrades. Close the game first.
+= Documents\ZombieDriverHD の StorInfo.sav。お金、次のミッション、武器と車の強化。先にゲームを終了してください。
+
+Game screen: the best coins, best score and tries of every episode
+= ゲーム画面：各エピソードの最多コイン、最高スコア、プレイ回数
+
+savegame.sav from AppData\\Roaming\\Neighbours back From Hell. The best coins, best score and tries of every episode. Close the game first.
+= AppData\Roaming\Neighbours back From Hell の savegame.sav。各エピソードの最多コイン、最高スコア、プレイ回数。先にゲームを終了してください。
+
+Game screen: funds, and the fitness, skill, missions and morale of every crew member
+= ゲーム画面：資金と、隊員ごとの体力、技能、任務数、士気
+
+rescue2013savegame01.save (one file per slot) from AppData\\LocalLow\\rondomedia GmbH\\Rescue2013\\Save. Funds, and the fitness, skill, missions and morale of every crew member. Close the game first.
+= AppData\LocalLow\rondomedia GmbH\Rescue2013\Save の rescue2013savegame01.save（スロットごとに1ファイル）。資金と、隊員ごとの体力、技能、任務数、士気。先にゲームを終了してください。
+
+Hired
+= 採用済み
+
 # data/games, indies 3
 
 <name>.gd (one file per slot) from AppData\\LocalLow\\Algorock\\Startup Panic. Cash, trait points, contract points and the skills of every employee. Close the game first.

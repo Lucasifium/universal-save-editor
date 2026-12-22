@@ -747,6 +747,338 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# data/games, indies 4
+
+Armor shards
+= 護甲碎片
+
+Weapon shards
+= 武器碎片
+
+Fritzy
+= Fritzy
+
+Maximum magic
+= 最大魔力
+
+Current save
+= 目前存檔
+
+Start of the mission
+= 任務開始時
+
+Money from expeditions
+= 探險所得金錢
+
+Races driven
+= 參加的比賽
+
+Races won
+= 贏得的比賽
+
+Quick races won
+= 贏得的快速比賽
+
+Championships won
+= 贏得的錦標賽
+
+Gadgets used
+= 使用的道具次數
+
+Sack
+= 袋子
+
+Armor level
+= 護甲等級
+
+Gadget level
+= 道具等級
+
+Hat level
+= 帽子等級
+
+Starting bonuses
+= 起始加成
+
+Coins in the bank
+= 銀行裡的金幣
+
+Coins with the mayor
+= 鎮長處的金幣
+
+Hubert's gold
+= Hubert 的金幣
+
+House level
+= 房屋等級
+
+Statue level
+= 雕像等級
+
+Attic level
+= 閣樓等級
+
+Cellar level
+= 地窖等級
+
+Campaign score
+= 戰役得分
+
+Carrots
+= 胡蘿蔔
+
+Radishes
+= 蘿蔔
+
+Power cells
+= 能量電池
+
+Highest wave
+= 最高波次
+
+Waves completed
+= 完成的波次
+
+Monsters killed
+= 擊殺的怪物
+
+Structures built
+= 建造的設施
+
+Items gathered
+= 收集的物品
+
+Stash boxes bought
+= 購買的儲物箱
+
+Episodes
+= 劇集
+
+Best coins
+= 最多金幣
+
+Times solved
+= 通關次數
+
+Times perfect
+= 完美次數
+
+Adhesive
+= 黏合劑
+
+Jelly
+= 果凍
+
+Gold doubloons
+= 達布隆金幣
+
+Shiny objects
+= 閃亮物品
+
+Golden spatulas
+= 金鍋鏟
+
+Socks
+= 襪子
+
+Light bits
+= 光之碎片
+
+Characters, save slot 1
+= 角色，存檔位 1
+
+Characters, save slot 2
+= 角色，存檔位 2
+
+Characters, save slot 3
+= 角色，存檔位 3
+
+Vivian
+= Vivian
+
+Gold collected
+= 收集的金幣
+
+Mana collected
+= 收集的法力
+
+Kopeks
+= 戈比
+
+Body parts
+= 肢體
+
+Bad luck
+= 厄運
+
+Ivan
+= 伊萬
+
+Body bonus
+= 體魄加成
+
+Mind bonus
+= 心智加成
+
+Fate bonus
+= 命運加成
+
+Campaign money
+= 戰役金錢
+
+Single mission money
+= 單獨任務金錢
+
+Campaign mission
+= 戰役任務
+
+Single mission
+= 單獨任務
+
+Campaign: weapons
+= 戰役：武器
+
+Campaign: cars
+= 戰役：車輛
+
+Ramming
+= 衝撞
+
+Single mission: weapons
+= 單獨任務：武器
+
+Single mission: cars
+= 單獨任務：車輛
+
+Game screen: experience, level and perk points
+= 遊戲畫面：經驗、等級和特長點數
+
+PlayerStateSave.sav from AppData\\Local\\HighMoon\\Saved\\SaveGames. Experience, level and perk points. Close the game first.
+= AppData\Local\HighMoon\Saved\SaveGames 中的 PlayerStateSave.sav。經驗、等級和特長點數。請先關閉遊戲。
+
+Game screen: coins and race totals
+= 遊戲畫面：金幣和比賽統計
+
+GameProgression.sav from AppData\\Local\\3DClouds\\FF\\Saved\\SaveGames. Coins and race totals. Close the game first.
+= AppData\Local\3DClouds\FF\Saved\SaveGames 中的 GameProgression.sav。金幣和比賽統計。請先關閉遊戲。
+
+Game screen: money, slingshot ammo and every upgrade level
+= 遊戲畫面：金錢、彈弓彈藥和所有升級等級
+
+SaveData1 (one file per slot) from AppData\\LocalLow\\7Levels\\Jet Kave Adventure\\<id>. Money, slingshot ammo and every upgrade level. Close the game first.
+= AppData\LocalLow\7Levels\Jet Kave Adventure\<id> 中的 SaveData1（每個存檔位一個檔案）。金錢、彈弓彈藥和所有升級等級。請先關閉遊戲。
+
+Game screen: fame, crystals, the gear levels of every hero and the starting bonuses
+= 遊戲畫面：名望、水晶、每位英雄的裝備等級和起始加成
+
+game_data.json from AppData\\LocalLow\\Tortuga Team\\Knights. Fame, crystals, the gear levels of every hero and the starting bonuses. Close the game first.
+= AppData\LocalLow\Tortuga Team\Knights 中的 game_data.json。名望、水晶、每位英雄的裝備等級和起始加成。請先關閉遊戲。
+
+Game screen: coins, Hubert's gold and house upgrades
+= 遊戲畫面：金幣、Hubert 的金幣和房屋升級
+
+VillageData.ltu (one file per profile) from <install folder>\\Lucky Tower Ultimate_Data\\StreamingAssets\\SaveFiles\\CloudFiles\\PROFILE_ONE. Coins, Hubert's gold and house upgrades. Close the game first.
+= <install folder>\Lucky Tower Ultimate_Data\StreamingAssets\SaveFiles\CloudFiles\PROFILE_ONE 中的 VillageData.ltu（每個檔案一個檔案）。金幣、Hubert 的金幣和房屋升級。請先關閉遊戲。
+
+Game screen: coins and totals
+= 遊戲畫面：金幣和統計
+
+save_1.dat (one file per slot) from AppData\\Roaming\\MonsterOutbreak\\saves. Coins and totals. Close the game first.
+= AppData\Roaming\MonsterOutbreak\saves 中的 save_1.dat（每個存檔位一個檔案）。金幣和統計。請先關閉遊戲。
+
+Game screen: coins, experience, stash boxes and enemies killed
+= 遊戲畫面：金幣、經驗、儲物箱和擊殺的敵人
+
+PlayerProfile.sav from AppData\\Local\\TowerOfGuns2\\Saved\\SaveGames. Coins, experience, stash boxes and enemies killed. Close the game first.
+= AppData\Local\TowerOfGuns2\Saved\SaveGames 中的 PlayerProfile.sav。金幣、經驗、儲物箱和擊殺的敵人。請先關閉遊戲。
+
+Game screen: money, parts, kills and deaths
+= 遊戲畫面：金錢、零件、擊殺數和死亡數
+
+pfSaveData from AppData\\LocalLow\\titolovesyou\\PIGFACE. Money, parts, kills and deaths. Close the game first.
+= AppData\LocalLow\titolovesyou\PIGFACE 中的 pfSaveData。金錢、零件、擊殺數和死亡數。請先關閉遊戲。
+
+Game screen: shiny objects, golden spatulas, socks and health
+= 遊戲畫面：閃亮物品、金鍋鏟、襪子和生命值
+
+Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks and health. Close the game first.
+= AppData\Local\Pineapple\Saved\SaveGames 中的 Slot1.sav（每個存檔位一個檔案）。閃亮物品、金鍋鏟、襪子和生命值。請先關閉遊戲。
+
+Game screen: jelly, gold doubloons and maximum health
+= 遊戲畫面：果凍、達布隆金幣和最大生命值
+
+Slot0.sav (one file per slot) from AppData\\Local\\CosmicShake\\Saved\\SaveGames\\<id>. Jelly, gold doubloons and maximum health. Close the game first.
+= AppData\Local\CosmicShake\Saved\SaveGames\<id> 中的 Slot0.sav（每個存檔位一個檔案）。果凍、達布隆金幣和最大生命值。請先關閉遊戲。
+
+Game screen: coins, health, score, shards, upgrade levels and Fritzy's magic
+= 遊戲畫面：金幣、生命值、得分、碎片、升級等級和 Fritzy 的魔力
+
+savegame.bpm from AppData\\LocalLow\\Causal Bit Games Inc_\\Battle Princess Madelyn\\BattlePrincessMadelyn. Coins, health, score, shards, upgrade levels and Fritzy's magic. Close the game first.
+= AppData\LocalLow\Causal Bit Games Inc_\Battle Princess Madelyn\BattlePrincessMadelyn 中的 savegame.bpm。金幣、生命值、得分、碎片、升級等級和 Fritzy 的魔力。請先關閉遊戲。
+
+Game screen: gold, mana, health, magic, base attack and totals
+= 遊戲畫面：金幣、法力、生命值、魔力、基礎攻擊和統計
+
+SaveSlot0.sav (one file per slot) from AppData\\Local\\TheVagrant\\Saved\\SaveGames. Gold, mana, health, magic, base attack and totals. Close the game first.
+= AppData\Local\TheVagrant\Saved\SaveGames 中的 SaveSlot0.sav（每個存檔位一個檔案）。金幣、法力、生命值、魔力、基礎攻擊和統計。請先關閉遊戲。
+
+Game screen: coins, experience, level and the result of every event
+= 遊戲畫面：金幣、經驗、等級和每項賽事的結果
+
+save0.dat from AppData\\LocalLow\\Playrise Digital\\Table Top Racing World Tour\\<id>. Coins, experience, level and the result of every event. Close the game first.
+= AppData\LocalLow\Playrise Digital\Table Top Racing World Tour\<id> 中的 save0.dat。金幣、經驗、等級和每項賽事的結果。請先關閉遊戲。
+
+Game screen: kopeks, body parts, bad luck, bonuses, reputation and items
+= 遊戲畫面：戈比、肢體、厄運、加成、聲望和物品
+
+saveslot_<id>.dat (one file per slot) from AppData\\LocalLow\\Breadcrumbs\\Yaga\\save_data. Kopeks, body parts, bad luck, bonuses, reputation and items. Close the game first.
+= AppData\LocalLow\Breadcrumbs\Yaga\save_data 中的 saveslot_<id>.dat（每個存檔位一個檔案）。戈比、肢體、厄運、加成、聲望和物品。請先關閉遊戲。
+
+Game screen: carrots, radishes and power cells
+= 遊戲畫面：胡蘿蔔、蘿蔔和能量電池
+
+Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes and power cells. Close the game first.
+= AppData\Local\MailMole\Saved\SaveGames 中的 Slot 1 - Gold.sav（每個存檔位一個檔案）。胡蘿蔔、蘿蔔和能量電池。請先關閉遊戲。
+
+Game screen: lives, campaign score and every statistic
+= 遊戲畫面：生命數、戰役得分和所有統計
+
+udata.dat from Steam\\userdata\\<account>\\25700\\remote. Lives, campaign score and every statistic. Close the game first.
+= Steam\userdata\<account>\25700\remote 中的 udata.dat。生命數、戰役得分和所有統計。請先關閉遊戲。
+
+Game screen: light bits, and the level, experience and skill points of every character
+= 遊戲畫面：光之碎片，以及每個角色的等級、經驗和技能點
+
+utl.sav from AppData\\LocalLow\\Grumpyface Studios\\Unleash the Light. Light bits, and the level, experience and skill points of every character. Close the game first.
+= AppData\LocalLow\Grumpyface Studios\Unleash the Light 中的 utl.sav。光之碎片，以及每個角色的等級、經驗和技能點。請先關閉遊戲。
+
+Game screen: money and statistics
+= 遊戲畫面：金錢和統計
+
+completesave.cfg (one file per slot) from Steam\\userdata\\<account>\\2477340\\remote. Money and statistics. Close the game first.
+= Steam\userdata\<account>\2477340\remote 中的 completesave.cfg（每個存檔位一個檔案）。金錢和統計。請先關閉遊戲。
+
+Game screen: money, the next mission, and the weapon and car upgrades
+= 遊戲畫面：金錢、下一個任務，以及武器和車輛升級
+
+StorInfo.sav from Documents\\ZombieDriverHD. Money, the next mission, and the weapon and car upgrades. Close the game first.
+= Documents\ZombieDriverHD 中的 StorInfo.sav。金錢、下一個任務，以及武器和車輛升級。請先關閉遊戲。
+
+Game screen: the best coins, best score and tries of every episode
+= 遊戲畫面：每集的最多金幣、最高得分和嘗試次數
+
+savegame.sav from AppData\\Roaming\\Neighbours back From Hell. The best coins, best score and tries of every episode. Close the game first.
+= AppData\Roaming\Neighbours back From Hell 中的 savegame.sav。每集的最多金幣、最高得分和嘗試次數。請先關閉遊戲。
+
+Game screen: funds, and the fitness, skill, missions and morale of every crew member
+= 遊戲畫面：資金，以及每名隊員的體能、技能、任務數和士氣
+
+rescue2013savegame01.save (one file per slot) from AppData\\LocalLow\\rondomedia GmbH\\Rescue2013\\Save. Funds, and the fitness, skill, missions and morale of every crew member. Close the game first.
+= AppData\LocalLow\rondomedia GmbH\Rescue2013\Save 中的 rescue2013savegame01.save（每個存檔位一個檔案）。資金，以及每名隊員的體能、技能、任務數和士氣。請先關閉遊戲。
+
+Hired
+= 已僱用
+
 # data/games, indies 3
 
 <name>.gd (one file per slot) from AppData\\LocalLow\\Algorock\\Startup Panic. Cash, trait points, contract points and the skills of every employee. Close the game first.
