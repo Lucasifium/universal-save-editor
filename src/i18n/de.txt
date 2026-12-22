@@ -788,6 +788,25 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = stats.json aus AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Die Summen aller Durchläufe. Freischaltungen und Silber stehen in progression.json. Schließe zuerst das Spiel.
 
+# data/games/timespinner.toml
+
+Orb experience
+= Orb-Erfahrung
+
+Familiar experience
+= Vertrauten-Erfahrung
+
+TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experience, the health, aura and sand upgrades you found, your items and gear, and what your orbs have learned. Close the game first.
+= TSSave.sav aus Saved Games\Timespinner\Timespinner\AllPlayers. Geld, Erfahrung, die gefundenen Verbesserungen für Gesundheit, Aura und Sand, deine Gegenstände und Ausrüstung und die Erfahrung deiner Orbs. Schließ das Spiel vorher.
+
+Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
+= Hak etwas an und speichere; Lunais hat es ab dann. Aufgeführt ist nur, was dir noch fehlt, und ein Zauber oder Ring braucht zuerst seinen Orb. Gegenstände und Ausrüstung beginnen mit einem Stück. Schlüsselkarten und Storygegenstände fehlen hier.
+
+# src/games.rs
+
+Game screen: money, experience, upgrades, items and gear, and orbs, spells, rings, relics and familiars to add
+= Spielansicht: Geld, Erfahrung, Verbesserungen, Gegenstände und Ausrüstung sowie Orbs, Zauber, Ringe, Relikte und Vertraute zum Hinzufügen
+
 # src/fmt/deaths_door.rs
 
 Game screen: soul energy, the four stats, life seeds and shrine shards, and weapons, spells, shiny things and doors to add
@@ -3146,9 +3165,6 @@ Game screen: level, experience, gold, New Game+ and the levels of the gear and s
 Game screen: money for each player of the save
 = Spielansicht: Geld für jeden Spieler des Spielstands
 
-Game screen: money, experience, and the health, aura and sand upgrades
-= Spielansicht: Geld, Erfahrung sowie die Gesundheits-, Aura- und Sand-Verbesserungen
-
 Game screen: money, experience, power, life and magic levels, lives, keys and morality of each save slot
 = Spielansicht: Geld, Erfahrung, Kraft-, Lebens- und Magiestufe, Leben, Schlüssel und Moral jedes Spielstands
 
@@ -3463,9 +3479,6 @@ SystemPlayer.sav, LocalPlayer_2.sav (split screen)
 
 T.W.I.T. Coins
 = T.W.I.T. Coins
-
-TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experience, kills and the health, aura and sand upgrades you found. Items are kept as numbers and stay in the Tree. Close the game first.
-= TSSave.sav aus Saved Games\Timespinner\Timespinner\AllPlayers. Geld, Erfahrung sowie die Gesundheits-, Aura- und Sand-Verbesserungen. Gegenstände sind als Nummern gespeichert und bleiben im Baum. Schließe zuerst das Spiel.
 
 Tabs
 = Tabs

@@ -788,6 +788,25 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = AppData\LocalLow\Ved\Megabonk\Saves\CloudDir の stats.json。全プレイの合計です。解放と銀は progression.json にあります。先にゲームを終了してください。
 
+# data/games/timespinner.toml
+
+Orb experience
+= オーブの経験値
+
+Familiar experience
+= 使い魔の経験値
+
+TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experience, the health, aura and sand upgrades you found, your items and gear, and what your orbs have learned. Close the game first.
+= Saved Games\\Timespinner\\Timespinner\\AllPlayers の TSSave.sav。所持金、経験値、見つけた体力・オーラ・砂の強化、アイテムと装備、オーブの経験値を編集できます。先にゲームを終了してください。
+
+Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
+= 選んで保存すると、ルナイスが持った状態になります。まだ持っていないものだけが並び、スペルと指輪は先にそのオーブが必要です。アイテムと装備は1個から始まります。キーカードと物語のアイテムは含まれません。
+
+# src/games.rs
+
+Game screen: money, experience, upgrades, items and gear, and orbs, spells, rings, relics and familiars to add
+= ゲーム画面: 所持金、経験値、強化、アイテムと装備、追加できるオーブ・スペル・指輪・レリック・使い魔
+
 # src/fmt/deaths_door.rs
 
 Game screen: soul energy, the four stats, life seeds and shrine shards, and weapons, spells, shiny things and doors to add
@@ -3146,9 +3165,6 @@ Game screen: level, experience, gold, New Game+ and the levels of the gear and s
 Game screen: money for each player of the save
 = ゲーム画面：セーブ内の各プレイヤーの所持金
 
-Game screen: money, experience, and the health, aura and sand upgrades
-= ゲーム画面：所持金、経験値、体力・オーラ・砂の強化
-
 Game screen: money, experience, power, life and magic levels, lives, keys and morality of each save slot
 = ゲーム画面：セーブスロットごとの所持金、経験値、パワー・ライフ・魔法のレベル、残機、鍵、道徳値
 
@@ -3463,9 +3479,6 @@ SystemPlayer.sav, LocalPlayer_2.sav (split screen)
 
 T.W.I.T. Coins
 = T.W.I.T. Coins
-
-TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experience, kills and the health, aura and sand upgrades you found. Items are kept as numbers and stay in the Tree. Close the game first.
-= Saved Games\Timespinner\Timespinner\AllPlayers の TSSave.sav。所持金、経験値、体力・オーラ・砂の強化。アイテムは番号で保存されているため、「ツリー」に残ります。先にゲームを終了してください。
 
 Tabs
 = Tabs

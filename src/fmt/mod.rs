@@ -21,6 +21,7 @@ pub mod borderlands3;
 pub mod bsii;
 pub mod dat1;
 pub mod sii;
+mod timespinner;
 pub mod totalwar;
 pub mod mgsv;
 pub mod bsonf;
@@ -2330,6 +2331,11 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
     if t.starts_with('<') {
         if geometrydash::looks(t) {
             if let Ok(doc) = geometrydash::parse(text) {
+                return Some(doc);
+            }
+        }
+        if timespinner::looks(t) {
+            if let Ok(doc) = timespinner::parse(text) {
                 return Some(doc);
             }
         }

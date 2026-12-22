@@ -788,6 +788,25 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = AppData\LocalLow\Ved\Megabonk\Saves\CloudDir 中的 stats.json。所有對局的總計。解鎖內容和銀幣在 progression.json 中。請先關閉遊戲。
 
+# data/games/timespinner.toml
+
+Orb experience
+= 法球經驗
+
+Familiar experience
+= 使魔經驗
+
+TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experience, the health, aura and sand upgrades you found, your items and gear, and what your orbs have learned. Close the game first.
+= Saved Games\\Timespinner\\Timespinner\\AllPlayers 中的 TSSave.sav。金錢、經驗、找到的生命、靈氣和沙漏強化，物品與裝備，以及法球的經驗。請先關閉遊戲。
+
+Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
+= 勾選後儲存，露娜伊斯便會擁有它。只列出你還沒有的東西，法術和戒指需要先有對應的法球。物品和裝備從一件開始。門禁卡和劇情物品不在此列。
+
+# src/games.rs
+
+Game screen: money, experience, upgrades, items and gear, and orbs, spells, rings, relics and familiars to add
+= 遊戲畫面：金錢、經驗、強化、物品與裝備，以及可新增的法球、法術、戒指、遺物和使魔
+
 # src/fmt/deaths_door.rs
 
 Game screen: soul energy, the four stats, life seeds and shrine shards, and weapons, spells, shiny things and doors to add
@@ -3146,9 +3165,6 @@ Game screen: level, experience, gold, New Game+ and the levels of the gear and s
 Game screen: money for each player of the save
 = 遊戲畫面：存檔中每位玩家的金錢
 
-Game screen: money, experience, and the health, aura and sand upgrades
-= 遊戲畫面：金錢、經驗，以及生命、靈氣和時砂升級
-
 Game screen: money, experience, power, life and magic levels, lives, keys and morality of each save slot
 = 遊戲畫面：每個存檔位的金錢、經驗、力量、生命和魔法等級、命數、鑰匙和道德值
 
@@ -3463,9 +3479,6 @@ SystemPlayer.sav, LocalPlayer_2.sav (split screen)
 
 T.W.I.T. Coins
 = T.W.I.T. Coins
-
-TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experience, kills and the health, aura and sand upgrades you found. Items are kept as numbers and stay in the Tree. Close the game first.
-= Saved Games\Timespinner\Timespinner\AllPlayers 中的 TSSave.sav。金錢、經驗，以及生命、靈氣和時砂升級。物品以編號儲存，留在「樹狀」中。請先關閉遊戲。
 
 Tabs
 = Tabs
