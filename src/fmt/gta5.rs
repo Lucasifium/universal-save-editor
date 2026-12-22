@@ -670,6 +670,8 @@ pub fn parse(p: &[u8]) -> Option<TreeDoc> {
     }
     if let Some(at) = stunt_jumps(&s) {
         b.ranged(&["Collectibles", "Stunt jumps", "Found"], at, Kind::I32, 0, STUNTS);
+        // The completion shown below is worked out from it.
+        b.moves(&["Collectibles", "Stunt jumps", "Found"]);
         b.info(&["Collectibles", "Stunt jumps", "Total"], STUNTS);
     }
     if let Some(goals) = checklist(&s) {
