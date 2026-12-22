@@ -3458,14 +3458,14 @@ Gear you add early lets you into places the story opens later. Shop upgrades are
 SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first.
 = %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger 中的 SaveGame.txt（每個字元都經過加密，解開後會重新加密）。每個存檔位的時間碎片、裝備、遊戲時間、死亡次數和新遊戲+。請先關閉遊戲。
 
-Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you
-= 遊戲畫面：每個存檔位的時間碎片、裝備、遊戲時間、死亡次數和新遊戲+次數。加密的文字會自動解開並重新加密
+Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count
+= 遊戲畫面：每個存檔位的時間碎片、裝備、遊戲時間、死亡次數和新遊戲+次數
 
 GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.
 = AppData\\LocalLow\\Contingent99\\Wizard of Legend 中的 GameData.gd（.NET BinaryFormatter，原位讀寫）。混沌寶石、遊戲時間、服裝、奧術和遺物。請先關閉遊戲。
 
-Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock. .NET BinaryFormatter, read and written in place
-= 遊戲畫面：混沌寶石、遊戲時間、服裝，以及可解鎖的全部奧術、招牌奧術和遺物。.NET BinaryFormatter，原位讀寫
+Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock
+= 遊戲畫面：混沌寶石、遊戲時間、服裝，以及可解鎖的全部奧術、招牌奧術和遺物
 
 # src/games.rs
 
@@ -7335,11 +7335,11 @@ Beastling Call
 Elegy of the Deep
 = Elegy of the Deep
 
-Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods; decrypted and encrypted again on save
-= 遊戲畫面：吉歐、面具、護符槽、蒼白礦石、所有護符和能力、法術、地圖和圖釘、獵人日誌、牡鹿站和諸神堂；解密後儲存時重新加密
+Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods
+= 遊戲畫面：吉歐、面具、護符槽、蒼白礦石、所有護符和能力、法術、地圖和圖釘、獵人日誌、牡鹿站和諸神堂
 
-Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal; decrypted and encrypted again on save. Has a Max crafting materials button
-= 遊戲畫面：念珠、甲殼碎片、面具、絲、針、能力、紋章、所有工具和絲之技能、物品、地圖、車站和獵人日誌；解密後儲存時重新加密。附有「製作材料拉滿」按鈕
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal. Has a Max crafting materials button
+= 遊戲畫面：念珠、甲殼碎片、面具、絲、針、能力、紋章、所有工具和絲之技能、物品、地圖、車站和獵人日誌。附有「製作材料拉滿」按鈕
 
 # src/game_ui/re_box.rs
 
@@ -35285,8 +35285,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot)
 = 遊戲畫面：Terra 代幣、每顆星球的地球化改造等級、你的氧氣、口渴度和生命值、遊戲設定，以及背包中的原材料（帶有「製作材料拉滿」按鈕，會填滿空閒欄位，因為每件物品佔一個欄位）
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Has a Max crafting materials button
-= 遊戲畫面：Will 的金幣、已過天數、銀行家的投資金額，以及按名稱列出的背包和已裝備物品及其數量和附魔等級。以 JSON 形式開啟，並以同樣方式寫回。附有「製作材料拉滿」按鈕
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Has a Max crafting materials button
+= 遊戲畫面：Will 的金幣、已過天數、銀行家的投資金額，以及按名稱列出的背包和已裝備物品及其數量和附魔等級。附有「製作材料拉滿」按鈕
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree
 = 遊戲畫面：Yagami 的金錢和 HP；會用遊戲的金鑰解密並保持總和檢查碼正確，其他所有數值都在樹狀檢視中
@@ -35333,8 +35333,8 @@ Game screen: cash, every tool's ammunition and range, damage and size upgrades
 Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 = 遊戲畫面：現金、燃料、彈藥、補給和遠征的天數
 
-Game screen: cash, kudos and hard mode. .NET BinaryFormatter, read and written in place
-= 遊戲畫面：現金、kudos 和困難模式。.NET BinaryFormatter，就地讀寫
+Game screen: cash, kudos and hard mode
+= 遊戲畫面：現金、kudos 和困難模式
 
 Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
 = 遊戲畫面：個人資料的現金、等級、XP 以及技能點和特技點，讀取自 ADF 檔案自帶的型別定義並就地編輯
@@ -35342,8 +35342,8 @@ Game screen: cash, level, XP and the skill and perk points of the profile, read 
 Game screen: cash, level, experience, skill points and hard mode. Plain JSON
 = 遊戲畫面：現金、等級、經驗、技能點和困難模式。純 JSON
 
-Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt). .NET BinaryFormatter, read and written in place; the vehicle, garden and other files open for Tree editing
-= 遊戲畫面：現金、玩家的各項計量條，以及困難模式和永久死亡標誌（marguerite.txt）。.NET BinaryFormatter，就地讀寫；載具、花園及其他檔案可在樹狀檢視中編輯
+Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt); the vehicle, garden and other files open for Tree editing
+= 遊戲畫面：現金、玩家的各項計量條，以及困難模式和永久死亡標誌（marguerite.txt）
 
 Game screen: cash
 = 遊戲畫面：現金
@@ -35462,11 +35462,8 @@ Game screen: every Mania Mode and Encore Mode slot (state, character, zone, live
 Game screen: every faction's money, influence, operations, research, boost, mission control and space resources
 = 遊戲畫面：每個派系的金錢、影響力、行動、研究、助推、任務控制和太空資源
 
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read and round-tripped on Warhammer II and Troy campaign saves
-= 遊戲畫面：每個派系的國庫（你的排在最前），並帶有一鍵補滿的按鈕。存檔中的戰役資料會被解包、編輯，並重新計算其上層的所有大小欄位後再打包（檔案會變大）。已在 Warhammer II 和 Troy 的戰役存檔上讀取並完成往返寫回測試
-
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows)
-= 遊戲畫面：每個派系的國庫（你的排在最前），並帶有一鍵補滿的按鈕。存檔中的戰役資料會被解包、編輯，並重新計算其上層的所有大小欄位後再打包（檔案會變大）
+Game screen: every faction's treasury, yours first, with a button to fill it
+= 遊戲畫面：每個派系的國庫（你的排在最前），並帶有一鍵補滿的按鈕
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = 遊戲畫面：快閃記憶體中的每個檔案及其硬幣、每位隊伍成員的等級、經驗、HP/PP、基礎屬性和物品，以及每種元素的 Djinn（可分配給角色、設為裝備或待命，或收回）；在 Golden Sun 中，還有密碼帶入 The Lost Age 的劇情選擇；總和檢查碼保持正確。
@@ -35552,8 +35549,8 @@ Game screen: for every save on the Controller Pak the lives and each level's red
 Game screen: francs and Creed Points, smoke bombs, berserk darts, medicine, bullets, cherry bombs and stun grenades. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks
 = 遊戲畫面：法郎和 Creed Points、煙霧彈、狂暴飛鏢、藥品、子彈、櫻桃炸彈和眩暈手雷。存檔會被解除混淆（帳戶金鑰從檔案中推算得出）、解包，並在儲存時連同區塊校驗重新打包
 
-Game screen: funds, hull tier, sanity and catch counts. .NET BinaryFormatter, read and written in place
-= 遊戲畫面：資金、船體等級、理智和漁獲數量。.NET BinaryFormatter，就地讀寫
+Game screen: funds, hull tier, sanity and catch counts
+= 遊戲畫面：資金、船體等級、理智和漁獲數量
 
 Game screen: funds, months and days passed, difficulty, scientists and engineers, every soldier's rank, missions, kills and stats, and the stores of the first three bases, from an OpenXcom or OpenXcom Extended save (also plays The X-Com Files and X-Piratez). The data part of the file is rewritten on save
 = 遊戲畫面：來自 OpenXcom 或 OpenXcom Extended 存檔的資金、已過月數和天數、難度、科學家和工程師、每名士兵的軍銜、任務數、擊殺數和屬性，以及前三個基地的庫存（同樣適用於 The X-Com Files 和 X-Piratez）。儲存時會重寫檔案的資料部分
@@ -35699,8 +35696,8 @@ Game screen: magic crystals, ancient blood, chaos cores, the permanent upgrade l
 Game screen: meat (money), level, experience, the class and resistances, the stats, skills and perks by name, and the inventory with quantities
 = 遊戲畫面：meat（金錢）、等級、經驗、職業和抗性、按名稱列出的屬性、技能和特技，以及帶數量的物品欄
 
-Game screen: memento souls, red souls, souls, upgrade levels, health and difficulty. .NET BinaryFormatter, read and written in place
-= 遊戲畫面：memento souls、red souls、souls、升級等級、生命值和難度。.NET BinaryFormatter，就地讀寫
+Game screen: memento souls, red souls, souls, upgrade levels, health and difficulty
+= 遊戲畫面：memento souls、red souls、souls、升級等級、生命值和難度
 
 Game screen: metal shards, skill points and every named resource, with level and experience shown. Has a Max crafting materials button
 = 遊戲畫面：metal shards、技能點和每種有名稱的資源，並顯示等級和經驗。附有「製作材料拉滿」按鈕
@@ -40646,8 +40643,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
 = 遊戲畫面：每位獵人的金錢（Zenny）、公會點數與獵人等級點數，依名稱列出並可加入道具的道具箱、隨身道具袋數量，以及每位獵人也可加入的裝飾品。加密的存檔用你的 Steam 帳號開啟
 
-Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save
-= 遊戲畫面：比塞塔、尖晶石以及手提箱中所有物品的數量，依名稱顯示（武器、彈藥、草藥、寶物、關鍵道具和吊飾）。用你的 Steam 帳號解密，儲存時重新加密
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms)
+= 遊戲畫面：比塞塔、尖晶石以及手提箱中所有物品的數量，依名稱顯示（武器、彈藥、草藥、寶物、關鍵道具和吊飾）
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
@@ -44267,8 +44264,8 @@ Dairy
 <world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
 = %APPDATA%\VintagestoryData\Saves 中的 <世界>.vcdbs。第一位玩家的生命值和食物，以及快捷列和背包（含包袋）中每個堆疊的數量（超過上限的堆疊可能被遊戲削減）。請先關閉遊戲。
 
-Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Has a Max crafting materials button
-= 遊戲介面：第一位玩家的生命值和食物，以及快捷列和背包（含包袋）中每個堆疊的數量（名稱來自世界自帶的物品清單），直接在世界資料庫中修改。附有「製作材料拉滿」按鈕
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list). Has a Max crafting materials button
+= 遊戲介面：第一位玩家的生命值和食物，以及快捷列和背包（含包袋）中每個堆疊的數量（名稱來自世界自帶的物品清單）。附有「製作材料拉滿」按鈕
 
 # Necesse
 players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
@@ -46713,8 +46710,8 @@ Enchanting
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = 每項技能的等級，15 到 100。統計項「Skill Increases」會隨之變化；角色等級和特長點數不變。
 
-Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Has a Max crafting materials button
-= 遊戲畫面：金幣（Gil）、劇情進度與 Triple Triad 戰績、隊伍的經驗值、HP 與屬性加成、所有已儲備的魔法、守護神（GF）、背包與 Triple Triad 卡牌（也支援 2000 年 PC 版的存檔）。存檔會先解壓縮再重新壓縮，並重新寫入 CRC。附有「製作材料拉滿」按鈕
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). Has a Max crafting materials button
+= 遊戲畫面：金幣（Gil）、劇情進度與 Triple Triad 戰績、隊伍的經驗值、HP 與屬性加成、所有已儲備的魔法、守護神（GF）、背包與 Triple Triad 卡牌（也支援 2000 年 PC 版的存檔）。附有「製作材料拉滿」按鈕
 
 1 agent
 = 1 名特工
