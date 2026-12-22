@@ -43248,6 +43248,51 @@ Magic and abilities
 Learn all magic
 = Alle Zauber lernen
 
+Art manuals
+= Technik-Handbücher
+
+Arts
+= Techniken
+
+Region affinity
+= Ansehen in Regionen
+
+Affinity coins
+= Harmonie-Münzen
+
+Reserve experience
+= Erfahrung in Reserve
+
+Noponstones
+= Noponsteine
+
+A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
+= Ein Switch-Spielstand der Hauptgeschichte aus einem Emulator oder Dump (bfsgame00.sav).
+
+Sets every material you carry to 99, the most the game holds.
+= Setzt jedes Material, das du trägst, auf 99, das Maximum des Spiels.
+
+Learn all arts
+= Alle Techniken lernen
+
+Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
+= Lernt jede Technik der Figuren in deiner Gruppe und hebt sie auf die höchste Stufe. Monado-Techniken, die du noch nicht hast, bleiben der Geschichte vorbehalten.
+
+Learns every skill in the branches your characters have opened.
+= Lernt jede Fertigkeit in den Zweigen, die deine Figuren geöffnet haben.
+
+Arts at 0 aren't learned yet. The books a higher level needs count as read.
+= Techniken auf 0 sind noch nicht erlernt. Die Bücher für höhere Stufen gelten als gelesen.
+
+How many skills of each branch are learned, up to 5. The fourth and fifth branches show once their quest is done.
+= Wie viele Fertigkeiten jedes Zweigs erlernt sind, höchstens 5. Der vierte und fünfte Zweig erscheinen, sobald ihre Aufgabe erledigt ist.
+
+Game screen: money, Noponstones, every character's level, AP, Affinity Coins, arts and skills, affinity, and materials, collectables, art manuals, weapons and armor by name, with Max crafting materials (99 each)
+= Spielansicht: Geld, Noponsteine, Stufe, AP, Harmonie-Münzen, Techniken und Fertigkeiten jeder Figur, Affinität sowie Materialien, Sammelobjekte, Technik-Handbücher, Waffen und Rüstung mit Namen, dazu alle Herstellungsmaterialien auf Maximum (je 99)
+
+bfsgame00.sav (title id 0100FF500E34A000)
+= bfsgame00.sav (Title-ID 0100FF500E34A000)
+
 Pictos
 = Pictos
 

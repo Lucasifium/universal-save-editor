@@ -43247,6 +43247,51 @@ Magic and abilities
 Learn all magic
 = Apprendre toute la magie
 
+Art manuals
+= Manuels d'arts
+
+Arts
+= Arts
+
+Region affinity
+= Affinité par région
+
+Affinity coins
+= Pièces d'affinité
+
+Reserve experience
+= Expérience en réserve
+
+Noponstones
+= Pierres nopon
+
+A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
+= Une sauvegarde Switch de l'histoire principale, tirée d'un émulateur ou d'un dump (bfsgame00.sav).
+
+Sets every material you carry to 99, the most the game holds.
+= Met à 99, le maximum du jeu, tous les matériaux que vous portez.
+
+Learn all arts
+= Apprendre tous les arts
+
+Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
+= Apprend tous les arts des personnages de votre équipe et les monte au niveau maximal. Les arts du Monado qu'il vous manque viennent avec l'histoire.
+
+Learns every skill in the branches your characters have opened.
+= Apprend toutes les compétences des branches que vos personnages ont ouvertes.
+
+Arts at 0 aren't learned yet. The books a higher level needs count as read.
+= Les arts à 0 ne sont pas encore appris. Les livres qu'exige un niveau supérieur comptent comme lus.
+
+How many skills of each branch are learned, up to 5. The fourth and fifth branches show once their quest is done.
+= Le nombre de compétences apprises dans chaque branche, 5 au plus. Les quatrième et cinquième branches apparaissent une fois leur quête terminée.
+
+Game screen: money, Noponstones, every character's level, AP, Affinity Coins, arts and skills, affinity, and materials, collectables, art manuals, weapons and armor by name, with Max crafting materials (99 each)
+= Écran de jeu : argent, pierres nopon, niveau, PA, pièces d'affinité, arts et compétences de chaque personnage, affinité, ainsi que matériaux, objets de collection, manuels d'arts, armes et armures par nom, avec matériaux d'artisanat au maximum (99 de chaque)
+
+bfsgame00.sav (title id 0100FF500E34A000)
+= bfsgame00.sav (ID de titre 0100FF500E34A000)
+
 Pictos
 = Pictos
 

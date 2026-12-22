@@ -80,6 +80,7 @@
 
 - Yakuza: Like a Dragon: change or add 269 items by name, see the party by name, and fill up your crafting materials with one button.
 - Dragon Quest XI S: new screen for gold, mini medals, casino tokens, party stats and every item and piece of equipment by name. You can add ones you don't have yet, and Max crafting materials fills up everything used in forging.
+- Xenoblade Chronicles: Definitive Edition (Switch): new screen for money, levels, AP, arts, skills, affinity, items, weapons and armor.
 - Clair Obscur: Expedition 33: add pictos, weapons, outfits, hairstyles and items you don't have, set picto levels and mark pictos as learned.
 - Yakuza 0: add items, weapons, gear, fishing rods, darts and pocket circuit parts, fill up crafting materials with one button, and level up hostesses.
 - NieR:Automata: add any recovery item, material or weapon, and add plug-in chips or change their level and storage cost.

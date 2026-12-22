@@ -43249,6 +43249,51 @@ Magic and abilities
 Learn all magic
 = Naucz całej magii
 
+Art manuals
+= Podręczniki technik
+
+Arts
+= Techniki
+
+Region affinity
+= Więź z regionami
+
+Affinity coins
+= Monety więzi
+
+Reserve experience
+= Doświadczenie w zapasie
+
+Noponstones
+= Kamienie noponów
+
+A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
+= Zapis głównej historii ze Switcha, z emulatora lub zrzutu (bfsgame00.sav).
+
+Sets every material you carry to 99, the most the game holds.
+= Ustawia każdy posiadany materiał na 99, maksimum w grze.
+
+Learn all arts
+= Naucz wszystkich technik
+
+Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
+= Uczy postacie w drużynie wszystkich technik i podnosi je do najwyższego poziomu. Brakujące techniki Monado przychodzą z fabułą.
+
+Learns every skill in the branches your characters have opened.
+= Uczy wszystkich umiejętności z gałęzi otwartych przez twoje postacie.
+
+Arts at 0 aren't learned yet. The books a higher level needs count as read.
+= Techniki na poziomie 0 nie są jeszcze wyuczone. Książki potrzebne do wyższych poziomów liczą się jako przeczytane.
+
+How many skills of each branch are learned, up to 5. The fourth and fifth branches show once their quest is done.
+= Ile umiejętności każdej gałęzi jest wyuczonych, najwyżej 5. Czwarta i piąta gałąź pojawiają się po ukończeniu ich zadania.
+
+Game screen: money, Noponstones, every character's level, AP, Affinity Coins, arts and skills, affinity, and materials, collectables, art manuals, weapons and armor by name, with Max crafting materials (99 each)
+= Ekran gry: pieniądze, kamienie noponów, poziom, PA, monety więzi, techniki i umiejętności każdej postaci, powinowactwo oraz materiały, przedmioty kolekcjonerskie, podręczniki technik, broń i pancerze według nazw, z maksimum materiałów rzemieślniczych (po 99)
+
+bfsgame00.sav (title id 0100FF500E34A000)
+= bfsgame00.sav (title id 0100FF500E34A000)
+
 Pictos
 = Pikto
 

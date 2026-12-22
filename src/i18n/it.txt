@@ -43249,6 +43249,51 @@ Magic and abilities
 Learn all magic
 = Impara tutte le magie
 
+Art manuals
+= Manuali delle arti
+
+Arts
+= Arti
+
+Region affinity
+= Affinità per regione
+
+Affinity coins
+= Monete affinità
+
+Reserve experience
+= Esperienza di riserva
+
+Noponstones
+= Pietre Nopon
+
+A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
+= Un salvataggio Switch della storia principale, da un emulatore o da un dump (bfsgame00.sav).
+
+Sets every material you carry to 99, the most the game holds.
+= Porta a 99, il massimo del gioco, ogni materiale che hai.
+
+Learn all arts
+= Impara tutte le arti
+
+Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
+= Insegna tutte le arti ai personaggi del gruppo e le porta al livello massimo. Le arti Monado che non hai ancora arrivano con la storia.
+
+Learns every skill in the branches your characters have opened.
+= Impara tutte le abilità dei rami che i tuoi personaggi hanno aperto.
+
+Arts at 0 aren't learned yet. The books a higher level needs count as read.
+= Le arti a 0 non sono ancora apprese. I libri richiesti dai livelli più alti risultano letti.
+
+How many skills of each branch are learned, up to 5. The fourth and fifth branches show once their quest is done.
+= Quante abilità di ogni ramo sono state apprese, fino a 5. Il quarto e il quinto ramo compaiono dopo aver completato la loro missione.
+
+Game screen: money, Noponstones, every character's level, AP, Affinity Coins, arts and skills, affinity, and materials, collectables, art manuals, weapons and armor by name, with Max crafting materials (99 each)
+= Schermata del gioco: denaro, pietre Nopon, livello, PA, monete affinità, arti e abilità di ogni personaggio, affinità, e materiali, collezionabili, manuali delle arti, armi e armature per nome, con materiali di fabbricazione al massimo (99 ciascuno)
+
+bfsgame00.sav (title id 0100FF500E34A000)
+= bfsgame00.sav (title id 0100FF500E34A000)
+
 Pictos
 = Pictos
 

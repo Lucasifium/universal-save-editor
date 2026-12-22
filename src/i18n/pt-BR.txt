@@ -43248,6 +43248,51 @@ Magic and abilities
 Learn all magic
 = Aprender todas as magias
 
+Art manuals
+= Manuais de artes
+
+Arts
+= Artes
+
+Region affinity
+= Afinidade por região
+
+Affinity coins
+= Moedas de afinidade
+
+Reserve experience
+= Experiência em reserva
+
+Noponstones
+= Pedras Nopon
+
+A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
+= Um save de Switch da história principal, de um emulador ou dump (bfsgame00.sav).
+
+Sets every material you carry to 99, the most the game holds.
+= Coloca em 99, o máximo do jogo, todos os materiais que você tem.
+
+Learn all arts
+= Aprender todas as artes
+
+Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
+= Ensina todas as artes aos personagens do grupo e as leva ao nível máximo. As artes Monado que você ainda não tem vêm com a história.
+
+Learns every skill in the branches your characters have opened.
+= Aprende todas as habilidades dos ramos que seus personagens abriram.
+
+Arts at 0 aren't learned yet. The books a higher level needs count as read.
+= Artes em 0 ainda não foram aprendidas. Os livros exigidos por níveis maiores contam como lidos.
+
+How many skills of each branch are learned, up to 5. The fourth and fifth branches show once their quest is done.
+= Quantas habilidades de cada ramo foram aprendidas, até 5. O quarto e o quinto ramo aparecem depois de concluir a missão deles.
+
+Game screen: money, Noponstones, every character's level, AP, Affinity Coins, arts and skills, affinity, and materials, collectables, art manuals, weapons and armor by name, with Max crafting materials (99 each)
+= Tela do jogo: dinheiro, pedras Nopon, nível, PA, moedas de afinidade, artes e habilidades de cada personagem, afinidade, e materiais, colecionáveis, manuais de artes, armas e armaduras por nome, com materiais de fabricação no máximo (99 de cada)
+
+bfsgame00.sav (title id 0100FF500E34A000)
+= bfsgame00.sav (title id 0100FF500E34A000)
+
 Pictos
 = Pictos
 
