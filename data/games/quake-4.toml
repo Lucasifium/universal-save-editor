@@ -1,0 +1,25 @@
+name = "Quake 4"
+tab = "Marine"
+accent = [120, 90, 60]
+kind = "Quake 4 save"
+markers = ["/Ammo/Slugs"]
+subtitle = '''A .save file from the savegames folder. Armor, ammo and weapons. Close the game first.'''
+tiles = [
+    ["Map", "/Save/Map"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Armor", "/Player/Armor"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Owned", "/Owned"]]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

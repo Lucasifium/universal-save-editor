@@ -1,0 +1,28 @@
+name = "Serious Sam"
+tab = "Player"
+accent = [170, 60, 40]
+kind = "Serious Sam save"
+markers = ["/Save/Level"]
+subtitle = '''A .sav file from the SaveGame\Player0 folder. Health, armor, ammo and weapons. Close the game first.'''
+tiles = [
+    ["Map", "/Save/Level"],
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Owned", "/Owned"]]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

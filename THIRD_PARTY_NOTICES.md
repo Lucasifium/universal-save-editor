@@ -416,6 +416,20 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [TheMessenger.TAS (item numbers of The Messenger; facts only)](https://github.com/DemoJameson/TheMessenger.TAS) | DemoJameson | facts only, credited |
 | [ninokuni2-editor (Ni no Kuni II save records; facts only, no code)](https://github.com/Coridyn/ninokuni2-editor) | Coridyn | facts only, credited |
 | [Ni no Kuni II item ids and names (a community id list on the FearLess Cheat Engine forum; facts only, checked against public saves)](https://fearlessrevolution.com/viewtopic.php?t=6294) | FearLess Cheat Engine community | facts only (ids and names), credited |
+| [Freelancer-2D (Freelancer faction names, read as facts; no code or files copied)](https://github.com/flathack/Freelancer-2D) | flathack | MIT |
+| [Dead-Space-PC-Save-Editor (Dead Space item ids and block tags, read as facts; no code copied)](https://github.com/malkhal/Dead-Space-PC-Save-Editor) | malkhal | none stated |
+| [koar-item-editor (Kingdoms of Amalur save layout and item names)](https://github.com/mburbea/koar-item-editor) | Michael Burbea, Amir Burbea | MIT |
+| [Arx Libertatis (Arx Fatalis save layout, level and rune rules)](https://github.com/arx/ArxLibertatis) | Arx Libertatis Team, Arkane Studios | GPL-3.0-or-later |
+| [blast.c from zlib (code tables of the PKWARE implode format)](https://github.com/madler/zlib/tree/master/contrib/blast) | Mark Adler | zlib |
+| [TRR-SaveMaster (Tomb Raider I-V Remastered slot layout, read for facts)](https://github.com/JulianOzelRose/TRR-SaveMaster) | JulianOzelRose | no licence, facts only |
+| [System Shock source (save layout)](https://github.com/Interrupt/systemshock) | Night Dive Studios and contributors | GPL-3.0-or-later |
+| [Overlunky (Spelunky 2 save layout and names)](https://github.com/spelunky-fyi/overlunky) | iojon and contributors | MIT |
+| [JS Wizardry Keeper (Wizardry 8 record layout, item and spell names)](https://github.com/bitumin/jswizardry) | bitumin and contributors | GPL-3.0 |
+| [share (The Simpsons: Hit & Run save header, read for facts)](https://github.com/occanowey/share) | occanowey | no licence, facts only |
+| [SHARChecklistChecker (The Simpsons: Hit & Run level records, read for facts)](https://github.com/mja00/SHARChecklistChecker) | mja00 | no licence, facts only |
+| [pirates_savegame_editor (Sid Meier's Pirates! save tables, read for facts)](https://github.com/jlangsdo/pirates_savegame_editor) | Langsdorf | no licence, facts only |
+| [Penumbra: Overture source (limits of health and battery, read for facts)](https://github.com/FrictionalGames/PenumbraOverture) | Frictional Games | GPL-3.0 |
+| [GenomeSDK-R (Risen skill order and stack kinds, read for facts)](https://github.com/AdanosGotoman/GenomeSDK-R) | AdanosGotoman | no licence, facts only |
 
 Copyright notices of the projects above whose code or tables were used:
 

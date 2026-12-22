@@ -1,0 +1,38 @@
+name = "The Simpsons: Hit & Run"
+tab = "Springfield"
+accent = [230, 190, 40]
+kind = "The Simpsons: Hit & Run save"
+markers = ["/Progress/Coins"]
+subtitle = '''Save1 to Save8 in the game's own folder. Tick collector cards and outfits. Close the game first.'''
+tiles = [
+    ["Coins", "/Progress/Coins"],
+    ["Current level", "/Progress/Current level"],
+    ["Furthest level", "/Progress/Furthest level"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/Levels"
+cols = [
+    ["Missions", "/Missions"],
+    ["Street races", "/Street races"],
+    ["Bonus mission", "/Bonus mission"],
+    ["Wasps", "/Wasps"],
+    ["Gags", "/Gags"],
+]
+
+[[tables]]
+title = "Collector cards"
+path = "/Cards"
+cols = [
+    ["Collected", "/Collected"],
+    ["Level", "/Level"],
+]
+
+[[tables]]
+title = "Outfits"
+path = "/Outfits"
+cols = [
+    ["Bought", "/Bought"],
+    ["Level", "/Level"],
+]

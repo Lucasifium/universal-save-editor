@@ -1,0 +1,27 @@
+name = "Risen 2: Dark Waters"
+tab = "Hero"
+accent = [60, 110, 130]
+kind = "Risen 2 save"
+markers = ["/Hero/Glory", "/Talents/Voodoo"]
+subtitle = '''A .save from the SaveGames folder. Gold, glory and the five talents. Close the game first.'''
+tiles = [
+    ["Gold", "/Hero/Gold"],
+    ["Glory", "/Hero/Glory"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Gold", "/Hero/Gold"],
+    ["Glory", "/Hero/Glory"],
+]
+
+[[sections]]
+title = "Talents"
+rows = [
+    ["Blades", "/Talents/Blades"],
+    ["Firearms", "/Talents/Firearms"],
+    ["Toughness", "/Talents/Toughness"],
+    ["Cunning", "/Talents/Cunning"],
+    ["Voodoo", "/Talents/Voodoo"],
+]

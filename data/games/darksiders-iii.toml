@@ -1,0 +1,33 @@
+name = "Darksiders III"
+tab = "Attributes"
+accent = [150, 60, 110]
+kind = "Darksiders III save"
+markers = ["/Overview/Level"]
+subtitle = '''save_N.sav from %LOCALAPPDATA%\Darksiders3\Saved\SaveGames. Raising an attribute uses the points left first. Close the game first.'''
+tiles = [
+    ["Level", "/Overview/Level"],
+    ["Experience", "/Overview/Experience"],
+    ["Play time", "/Overview/Play time"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Souls", "/Souls/Souls"],
+    ["Points left", "/Attributes/Points left"],
+    ["Health", "/Attributes/Health"],
+    ["Stamina", "/Attributes/Stamina"],
+    ["Strength", "/Attributes/Strength"],
+    ["Arcane", "/Attributes/Arcane"],
+    ["Wrath", "/Attributes/Wrath"],
+]
+
+[[lists]]
+title = "Weapons"
+path = "/Weapons"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

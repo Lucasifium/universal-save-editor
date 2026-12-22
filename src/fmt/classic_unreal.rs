@@ -1,0 +1,384 @@
+//! Shooters and adventures on the first two Unreal engines, whose saves are the running map as an
+//! Unreal package (see `unreal_package`): the player is an object with its values as properties,
+//! and what the player carries are objects that name the player as their owner. A value at the
+//! game's default is not in the file, so it isn't shown either.
+//!
+//! Clive Barker's Undying packs what follows the 64 bytes of the header in blocks, each after a
+//! mark, its packed size and its unpacked size.
+
+use crate::i18n::tx;
+use super::fields::{Builder, Checksum, Kind};
+use super::unreal_package::{get, u32_at, Pkg, Prop, COMMANDO, MAGIC};
+use crate::tree::TreeDoc;
+use std::io::{Read, Write};
+use std::ops::RangeInclusive;
+
+/// The highest value: a number, or another property of the same object.
+#[derive(Clone, Copy)]
+enum Most {
+    Is(i64),
+    /// The number stands for the property when the save leaves it out.
+    In(&'static str, i64),
+}
+use Most::{In, Is};
+
+struct Game {
+    kind: &'static str,
+    versions: RangeInclusive<u16>,
+    player: &'static [&'static str],
+    /// Label, property, lowest and highest value.
+    values: &'static [(&'static str, &'static str, i64, Most)],
+    /// Group, label, class, property and highest value.
+    carried: &'static [(&'static str, &'static str, &'static str, &'static str, Most)],
+    /// Whether what is carried names its owner. Otherwise there is one of each class.
+    owned: bool,
+}
+
+const AMMO: &str = "AmmoAmount";
+/// The items beyond the first.
+const COPIES: &str = "NumCopies";
+
+const GAMES: [Game; 8] = [
+    Game {
+        kind: "Unreal save",
+        versions: 61..=69,
+        player: &["MaleOne", "MaleTwo", "MaleThree", "FemaleOne", "FemaleTwo"],
+        values: &[("Health", "Health", 1, Is(200))],
+        carried: &[
+            ("Ammo", tx("Dispersion Pistol"), "DefaultAmmo", AMMO, In("MaxAmmo", 50)),
+            ("Ammo", tx("Automag and minigun"), "ShellBox", AMMO, Is(200)),
+            ("Ammo", tx("Stinger"), "StingerAmmo", AMMO, Is(200)),
+            ("Ammo", "ASMD", "ASMDAmmo", AMMO, Is(50)),
+            ("Ammo", tx("Eightball Gun"), "RocketCan", AMMO, Is(48)),
+            ("Ammo", tx("Flak Cannon"), "FlakBox", AMMO, Is(50)),
+            ("Ammo", tx("Razorjack"), "RazorAmmo", AMMO, Is(75)),
+            ("Ammo", tx("GES Bio Rifle"), "Sludge", AMMO, Is(100)),
+            ("Ammo", "Rifle", "RifleAmmo", AMMO, Is(50)),
+            ("Items", "Flares", "Flare", COPIES, Is(40)),
+            ("Items", tx("Nali seeds"), "Seeds", COPIES, Is(5)),
+        ],
+        owned: true,
+    },
+    Game {
+        kind: "Unreal II save",
+        versions: 100..=119,
+        player: &["U2PlayerSP"],
+        values: &[("Health", "Health", 1, In("InitialHealth", 100))],
+        carried: &[
+            ("Player", "Shield", "PowerSuitMedium", "Power", In("MaxPower", 0)),
+            ("Ammo", "Assault rifle", "ammoInvAssaultRifle", AMMO, Is(500)),
+            ("Ammo", "Shotgun", "ammoInvShotgun", AMMO, Is(64)),
+            ("Ammo", tx("Magnum pistol"), "AmmoInvPistol", AMMO, Is(45)),
+            ("Ammo", tx("Energy rifle"), "ammoInvEnergyRifle", AMMO, Is(320)),
+            ("Ammo", tx("Flamethrower"), "ammoInvFlamethrower", AMMO, Is(400)),
+            ("Ammo", tx("Laser rifle"), "ammoInvLaserRifle", AMMO, Is(250)),
+            ("Ammo", tx("Leech gun"), "ammoInvLeechGun", AMMO, Is(90)),
+            ("Ammo", "Rocket launcher", "ammoInvRocketLauncher", AMMO, Is(25)),
+            ("Ammo", "Sniper rifle", "ammoInvSniperRifle", AMMO, Is(50)),
+            ("Ammo", tx("Fragmentation grenades"), "AmmoInvGrenadeFragment", AMMO, Is(25)),
+            ("Ammo", tx("Incendiary grenades"), "AmmoInvGrenadeIncendiary", AMMO, Is(25)),
+            ("Ammo", tx("EMP grenades"), "AmmoInvGrenadeEMP", AMMO, Is(25)),
+            ("Ammo", tx("Concussion grenades"), "AmmoInvGrenadeConcussion", AMMO, Is(20)),
+            ("Ammo", tx("Smoke grenades"), "AmmoInvGrenadeSmoke", AMMO, Is(20)),
+            ("Ammo", tx("Toxic grenades"), "AmmoInvGrenadeToxic", AMMO, Is(15)),
+        ],
+        owned: true,
+    },
+    Game {
+        kind: "Rune save",
+        versions: 61..=69,
+        player: &["Ragnar", "SarkRagnar"],
+        values: &[("Health", "Health", 1, In("MaxHealth", 100)), ("Rune power", "RunePower", 0, In("MaxPower", 100))],
+        carried: &[],
+        owned: true,
+    },
+    Game {
+        kind: "Postal 2 save",
+        versions: 118..=118,
+        player: &["PostalDude", "AWPostalDude", "PLPostalDude"],
+        // A full bar is 300, and a health pipe takes it to 375.
+        values: &[("Health", "Health", 1, Is(375)), ("Armor", "Armor", 0, Is(150))],
+        carried: &[
+            ("Items", "Money", "MoneyInv", "Amount", Is(50_000)),
+            ("Items", tx("Health pipes"), "CrackInv", "Amount", Is(100)),
+            ("Items", tx("Dog treats"), "DogTreatInv", "Amount", Is(100)),
+            ("Items", tx("Fast food"), "FastFoodInv", "Amount", Is(100)),
+            ("Items", tx("Pizza"), "PizzaInv", "Amount", Is(100)),
+            ("Items", tx("Donuts"), "DonutInv", "Amount", Is(100)),
+            ("Items", tx("Catnip"), "CatnipInv", "Amount", Is(20)),
+            ("Ammo", "Pistol", "PistolBulletAmmoInv", AMMO, In("MaxAmmo", 500)),
+            ("Ammo", "Shotgun", "ShotGunBulletAmmoInv", AMMO, In("MaxAmmo", 100)),
+            ("Ammo", "Machine gun", "MachineGunBulletAmmoInv", AMMO, In("MaxAmmo", 500)),
+            ("Ammo", "MP5", "MP5AmmoInv", AMMO, In("MaxAmmo", 320)),
+            ("Ammo", tx("Hunting rifle"), "RifleAmmoInv", AMMO, In("MaxAmmo", 40)),
+            ("Ammo", "Rocket launcher", "LauncherAmmoInv", AMMO, In("MaxAmmo", 300)),
+            ("Ammo", tx("Napalm launcher"), "NapalmAmmoInv", AMMO, In("MaxAmmo", 6)),
+            ("Ammo", "Grenades", "GrenadeAmmoInv", AMMO, In("MaxAmmo", 50)),
+            ("Ammo", tx("Molotov cocktails"), "MolotovAmmoInv", AMMO, In("MaxAmmo", 14)),
+            ("Ammo", tx("Scissors"), "ScissorsAmmoInv", AMMO, In("MaxAmmo", 83)),
+            ("Ammo", tx("Gasoline"), "GasCanBulletAmmoInv", AMMO, In("MaxAmmo", 100)),
+        ],
+        owned: true,
+    },
+    Game {
+        kind: "Clive Barker's Undying save",
+        versions: 85..=85,
+        player: &["Patrick"],
+        values: &[("Health", "Health", 1, Is(100)), ("Mana", "Mana", 0, In("ManaCapacity", 100))],
+        carried: &[
+            ("Ammo", "Bullets", "BulletAmmo", AMMO, Is(120)),
+            ("Ammo", tx("Silver bullets"), "SilverBulletAmmo", AMMO, Is(60)),
+            ("Ammo", tx("Shotgun shells"), "ShotgunAmmo", AMMO, Is(60)),
+            ("Ammo", tx("Phosphorus shells"), "PhosphorusShellAmmo", AMMO, Is(20)),
+            ("Ammo", tx("Molotov cocktails"), "MolotovAmmo", AMMO, Is(4)),
+            ("Ammo", tx("Phoenix eggs"), "PhoenixAmmo", AMMO, Is(6)),
+            ("Items", tx("Health vials"), "Health", COPIES, Is(7)),
+            ("Items", tx("Amplifiers"), "Amplifier", COPIES, Is(18)),
+            ("Items", "Dynamite", "Dynamite", COPIES, Is(25)),
+            ("Items", tx("Ether traps"), "EtherTrap", COPIES, Is(8)),
+        ],
+        owned: true,
+    },
+    Game {
+        kind: "Star Wars Republic Commando save",
+        versions: COMMANDO..=COMMANDO,
+        player: &["PlayerCommando"],
+        values: &[("Health", "Health", 1, Is(200))],
+        carried: &[
+            ("Ammo", tx("DC-17m blaster"), "DC17mBlasterAmmo", AMMO, Is(300)),
+            ("Ammo", tx("DC-17m sniper"), "DC17mSniperAmmo", AMMO, Is(20)),
+            ("Ammo", tx("DC-17m anti-armor"), "DC17mAntiArmorAmmo", AMMO, Is(4)),
+            ("Ammo", tx("Trandoshan shotgun"), "ShotgunAmmo", AMMO, Is(24)),
+            ("Ammo", tx("Trandoshan submachine gun"), "SMGAmmo", AMMO, Is(160)),
+            ("Ammo", tx("Thermal detonators"), "ThermalDetonatorAmmo", AMMO, Is(4)),
+            ("Ammo", tx("Sonic detonators"), "SonicDetonatorAmmo", AMMO, Is(4)),
+            ("Ammo", tx("EC detonators"), "EMPGrenadeAmmo", AMMO, Is(4)),
+            ("Ammo", tx("Flash bangs"), "FlashBangAmmo", AMMO, Is(4)),
+        ],
+        owned: true,
+    },
+    Game {
+        kind: "Harry Potter and the Philosopher's Stone save",
+        versions: 70..=79,
+        player: &["Harry", "InvisibleHarry"],
+        values: &[
+            ("Bertie Bott's Beans", "numBeans", 0, Is(999)),
+            ("Points Harry earned", "numHousePointsHarry", 0, Is(400)),
+            ("Gryffindor", "numHousePointsGryffindor", 0, Is(400)),
+            ("Slytherin", "numHousePointsSlytherin", 0, Is(400)),
+            ("Hufflepuff", "numHousePointsHufflepuff", 0, Is(400)),
+            ("Ravenclaw", "numHousePointsRavenclaw", 0, Is(400)),
+        ],
+        carried: &[],
+        owned: true,
+    },
+    Game {
+        kind: "Harry Potter and the Prisoner of Azkaban save",
+        versions: 120..=129,
+        player: &["harry"],
+        values: &[],
+        carried: &[
+            ("Player", "Bertie Bott's Beans", "JellybeanCollection", "iNumItems", Is(3000)),
+            ("Player", "Pumpkin Pasties", "PumpkinPastyCollection", "iNumItems", Is(300)),
+            ("Player", "Cauldron Cakes", "CauldronCakeCollection", "iNumItems", Is(100)),
+        ],
+        owned: false,
+    },
+];
+
+const HEADER: usize = 64;
+const BLOCK: [u8; 4] = [0x67, 0x45, 0x23, 0x01];
+
+/// Unpacked saves are a few megabytes.
+const LARGEST: usize = 256 << 20;
+
+/// The packed and the unpacked size of the block at `at`.
+fn block(d: &[u8], at: usize) -> Option<(usize, usize)> {
+    let sizes = (u32_at(d, at + 4)? as usize, u32_at(d, at + 8)? as usize);
+    (d[at..at + 4] == BLOCK && sizes.1 <= 0x10000 && sizes.0 <= d.len() - at - 12).then_some(sizes)
+}
+
+fn unpack(d: &[u8]) -> Option<Vec<u8>> {
+    let (mut out, mut at) = (d.get(..HEADER)?.to_vec(), HEADER);
+    while at < d.len() {
+        let (packed, size) = block(d, at)?;
+        let before = out.len();
+        if before > LARGEST {
+            return None;
+        }
+        flate2::read::ZlibDecoder::new(&d[at + 12..at + 12 + packed]).take(size as u64 + 1).read_to_end(&mut out).ok()?;
+        if out.len() != before + size {
+            return None;
+        }
+        at += 12 + packed;
+    }
+    Some(out)
+}
+
+/// Packs the blocks with a change again and keeps the others as they are.
+fn put(file: &[u8], inner: &[u8]) -> Vec<u8> {
+    let old = unpack(file).expect("it was read from here");
+    let mut out = inner[..HEADER].to_vec();
+    let (mut at, mut from) = (HEADER, HEADER);
+    while at < file.len() {
+        let (packed, size) = block(file, at).expect("it was read from here");
+        let (new, end) = (&inner[from..from + size], at + 12 + packed);
+        if new == &old[from..from + size] {
+            out.extend(&file[at..end]);
+        } else {
+            let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
+            z.write_all(new).expect("a Vec takes everything");
+            let z = z.finish().expect("a Vec takes everything");
+            out.extend(BLOCK);
+            out.extend((z.len() as u32).to_le_bytes());
+            out.extend((size as u32).to_le_bytes());
+            out.extend(z);
+        }
+        (at, from) = (end, from + size);
+    }
+    out
+}
+
+pub fn looks(d: &[u8]) -> bool {
+    u32_at(d, 0) == Some(MAGIC) && d.len() > HEADER
+}
+
+/// A property that is one number, as the kind it is stored in.
+fn number<'p>(props: &'p [Prop], name: &str) -> Option<(&'p Prop, Kind)> {
+    let p = get(props, name).filter(|p| p.size == 4)?;
+    match p.ty {
+        2 => Some((p, Kind::I32)),
+        4 => Some((p, Kind::F32)),
+        _ => None,
+    }
+}
+
+fn show(b: &mut Builder, d: &[u8], path: &[&str], props: &[Prop], name: &str, low: i64, most: Most) {
+    let Some((p, kind)) = number(props, name) else { return };
+    let most = match most {
+        Is(most) => most,
+        In(name, or) => number(props, name).and_then(|(p, kind)| super::fields::read(d, p.at, kind, false)?.as_f64()).map_or(or, |v| v as i64),
+    };
+    if !(1..=99_999).contains(&most) {
+        return;
+    }
+    if name == COPIES {
+        b.bits(path, p.at, Kind::U32, 0, 32, 1, 1, most);
+    } else {
+        b.ranged(path, p.at, kind, low, most);
+    }
+}
+
+pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
+    let refused = "This is not a save from one of the Unreal engine games this program knows.";
+    if !looks(file) {
+        return Err(refused.into());
+    }
+    let unpacked = if file[HEADER..].starts_with(&BLOCK) { Some(unpack(file).ok_or("A packed part of this save is damaged.")?) } else { None };
+    let d = unpacked.as_deref().unwrap_or(file);
+    let pkg = Pkg::open(d).ok_or(refused)?;
+    let class = |i: usize| pkg.class(&pkg.exports[i]);
+    let all = 0..pkg.exports.len();
+    let (game, player) = GAMES
+        .iter()
+        .filter(|g| g.versions.contains(&pkg.version))
+        .find_map(|g| all.clone().find(|i| g.player.contains(&class(*i)) && pkg.exports[*i].size > 0).map(|i| (g, i)))
+        .ok_or("The player is missing from this save.")?;
+    let mut b = Builder::new(d);
+    let title = all.clone().find(|i| class(*i) == "LevelInfo").and_then(|i| pkg.props(i)).and_then(|p| pkg.string(get(&p, "Title")?));
+    b.info(&["Save", "Level"], title.filter(|t| !t.is_empty()).unwrap_or_else(|| "-".into()));
+    let own = pkg.props(player).ok_or("The player in this save can't be read.")?;
+    for (label, name, low, most) in game.values {
+        show(&mut b, d, &["Player", label], &own, name, *low, *most);
+    }
+    let mut found = vec![None; game.carried.len()];
+    for i in all {
+        let Some(at) = game.carried.iter().position(|c| c.2 == class(i)).filter(|at| found[*at].is_none()) else { continue };
+        let Some(props) = pkg.props(i) else { continue };
+        if !game.owned || get(&props, "Owner").and_then(|p| pkg.target(p)) == Some(player) {
+            found[at] = Some(props);
+        }
+    }
+    for ((group, label, _, name, most), props) in game.carried.iter().zip(&found) {
+        if let Some(props) = props {
+            show(&mut b, d, &[group, label], props, name, 0, *most);
+        }
+    }
+    if unpacked.is_some() {
+        b.inside(file, put);
+    }
+    Ok(b.finish(game.kind, Checksum::None))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// Names, then the two objects: the player and one box of ammo.
+    fn save(version: u16, player: &str, item: &str, amount: &str) -> Vec<u8> {
+        let names = ["None", player, "Health", item, amount, "Owner"];
+        let mut d = MAGIC.to_le_bytes().to_vec();
+        d.extend(version.to_le_bytes());
+        d.resize(HEADER, 0);
+        for n in names {
+            d.push(n.len() as u8 + 1);
+            d.extend(n.bytes().chain([0, 0, 0, 0, 0]));
+        }
+        let imports = d.len();
+        for n in [1, 3] {
+            d.extend([0, 0, 0, 0, 0, 0, n]);
+        }
+        let objects = d.len();
+        // Name, an integer of four bytes, the value, and the owner as an object of one byte.
+        d.extend([2, 0x22, 12, 0, 0, 0, 0]);
+        d.extend([4, 0x22, 7, 0, 0, 0, 5, 0x05, 1, 0]);
+        let exports = d.len();
+        for (class, name, size, at) in [(0x81u8, 1, 7, objects), (0x82, 3, 10, objects + 7)] {
+            d.extend([class, 0, 0, 0, 0, 0, name, 0, 0, 0, 0, size]);
+            d.extend([0x40 | (at & 0x3f) as u8, (at >> 6) as u8]);
+        }
+        for (i, v) in [names.len(), HEADER, 2, exports, 2, imports].into_iter().enumerate() {
+            d[12 + 4 * i..16 + 4 * i].copy_from_slice(&(v as u32).to_le_bytes());
+        }
+        d
+    }
+
+    #[test]
+    fn health_and_ammo_change() {
+        let d = save(68, "MaleThree", "RocketCan", AMMO);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.kind_name, "Unreal save");
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert!(doc.set("/Ammo/Eightball Gun", 49.into()).is_err());
+        doc.set("/Ammo/Eightball Gun", 48.into()).unwrap();
+        doc.set("/Player/Health", 200.into()).unwrap();
+        let new = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!((new.view.pointer("/Ammo/Eightball Gun").unwrap(), new.view.pointer("/Player/Health").unwrap()), (&48.into(), &200.into()));
+        assert!(parse(&save(68, "Nali", "RocketCan", AMMO)).is_err());
+        assert!(parse(&d[..d.len() - 5]).is_err());
+    }
+
+    #[test]
+    fn packed_blocks_and_copies_are_put_back() {
+        let plain = save(85, "Patrick", "Health", COPIES);
+        let mut file = plain[..HEADER].to_vec();
+        for part in plain[HEADER..].chunks(70) {
+            let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::best());
+            z.write_all(part).unwrap();
+            let z = z.finish().unwrap();
+            file.extend(BLOCK);
+            file.extend((z.len() as u32).to_le_bytes());
+            file.extend((part.len() as u32).to_le_bytes());
+            file.extend(z);
+        }
+        assert_eq!(put(&file, &plain), file);
+        let mut doc = parse(&file).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), file);
+        assert_eq!(doc.view.pointer("/Items/Health vials").unwrap(), 8);
+        assert!(doc.set("/Items/Health vials", 9.into()).is_err());
+        doc.set("/Items/Health vials", 7.into()).unwrap();
+        let new = unpack(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(new.iter().zip(&plain).filter(|(a, b)| a != b).count(), 1);
+        assert!(parse(&file[..file.len() - 3]).is_err());
+    }
+}

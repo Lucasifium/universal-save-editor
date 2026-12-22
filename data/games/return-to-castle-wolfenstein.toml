@@ -1,0 +1,28 @@
+name = "Return to Castle Wolfenstein"
+tab = "Player"
+accent = [110, 60, 50]
+kind = "Return to Castle Wolfenstein save"
+markers = ["/Ammo/Venom rounds"]
+subtitle = '''A .svg file from the save folder. Health, armor, ammo and weapons. Close the game first.'''
+tiles = [
+    ["Map", "/Save/Map"],
+    ["Time played", "/Save/Time played"],
+    ["Health", "/Player/Health"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Owned", "/Owned"]]
