@@ -31836,8 +31836,6 @@ Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10)
 Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten
 = Oyun ekranı: dokuz kampanya yuvasının her birinde altın ve sahip olduğunuz malzemeler; tüm şifreli bloklar ve tohumları yeniden yazılır
 
-Game screen: the hero's gold, morality, renown level and age. The save's packing and checksum are undone and made again on save
-= Oyun ekranı: kahramanın altını, ahlakı, şöhret seviyesi ve yaşı. Kaydın paketlemesi ve sağlama toplamı geri alınır ve kaydederken yeniden oluşturulur
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again
 = Oyun ekranı: ulaştığınız seviye, her mücevher, iki anahtar ve ciltler; mücevher ve anahtar sayıları, tamamlanma oranı ve sağlama toplamı yeniden yazılır

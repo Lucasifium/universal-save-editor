@@ -31836,8 +31836,6 @@ Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10)
 Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten
 = 게임 화면: 골드와 보유한 재료를 아홉 개 캠페인 슬롯별로 표시. 모든 암호화된 블록과 시드가 다시 기록됩니다
 
-Game screen: the hero's gold, morality, renown level and age. The save's packing and checksum are undone and made again on save
-= 게임 화면: 영웅의 골드, 도덕성, 명성 레벨, 나이. 세이브의 압축과 체크섬은 해제되었다가 저장할 때 다시 만들어집니다
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again
 = 게임 화면: 도달한 레벨, 모든 보석, 열쇠 두 개, 볼륨. 보석과 열쇠 개수, 완료율, 체크섬이 다시 기록됩니다

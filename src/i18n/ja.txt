@@ -31834,8 +31834,6 @@ Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10)
 Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten
 = ゲーム画面: 9 つのキャンペーンスロットそれぞれの所持ゴールドと素材。すべての暗号化ブロックとそのシードは書き直されます
 
-Game screen: the hero's gold, morality, renown level and age. The save's packing and checksum are undone and made again on save
-= ゲーム画面: 主人公のゴールド、道徳値、名声レベル、年齢。セーブの圧縮とチェックサムは解除され、保存時に作り直されます
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again
 = ゲーム画面: 到達したレベル、すべてのジェム、2 つの鍵、音量。ジェムと鍵の数、達成率、チェックサムは書き直されます

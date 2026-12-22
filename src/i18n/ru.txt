@@ -31836,8 +31836,6 @@ Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10)
 Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten
 = Экран игры: золото и имеющиеся материалы в каждом из девяти слотов кампании; все зашифрованные блоки и их начальные значения перезаписываются
 
-Game screen: the hero's gold, morality, renown level and age. The save's packing and checksum are undone and made again on save
-= Экран игры: золото, мораль, уровень известности и возраст героя. Упаковка и контрольная сумма сохранения снимаются и создаются заново при сохранении
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again
 = Экран игры: достигнутый уровень, все самоцветы, оба ключа и тома; количество самоцветов и ключей, процент прохождения и контрольная сумма записываются заново

@@ -31834,8 +31834,6 @@ Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10)
 Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten
 = 遊戲畫面：九個戰役存檔位各自的金幣和你擁有的材料；所有加密區塊及其種子都會重新寫入
 
-Game screen: the hero's gold, morality, renown level and age. The save's packing and checksum are undone and made again on save
-= 遊戲畫面：主角的金幣、道德值、聲望等級和年齡。存檔的打包和總和檢查碼會被還原，並在儲存時重新生成
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again
 = 遊戲畫面：你已到達的關卡、每顆寶石、兩把鑰匙和音量；寶石和鑰匙數量、完成率和總和檢查碼會重新寫入
