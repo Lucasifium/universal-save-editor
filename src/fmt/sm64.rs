@@ -152,4 +152,10 @@ mod tests {
         assert_eq!(u16::from_be_bytes([out[COPY + 0x36], out[COPY + 0x37]]), sum);
         assert!(parse(&out).is_ok());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

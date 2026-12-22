@@ -1,0 +1,23 @@
+name = "Ittle Dew 2"
+tab = "Player"
+accent = [70, 140, 110]
+kind = "Ittle Dew 2 save"
+markers = ["/Items/Force Wand"]
+subtitle = '''A file_1.id2 file from the Saves folder. Health, and the level of each item from 0 to 3. Close the game first.'''
+tiles = [
+    ["Shards", "/Ittle/Shards"],
+    ["Lockpicks", "/Ittle/Lockpicks"],
+    ["Raft pieces", "/Ittle/Raft pieces"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Ittle/Health"],
+    ["Maximum health", "/Ittle/Maximum health"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

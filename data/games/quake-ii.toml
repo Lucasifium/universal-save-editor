@@ -1,0 +1,29 @@
+name = "Quake II"
+tab = "Player"
+accent = [90, 110, 60]
+kind = "Quake II save"
+markers = ["/Player/Maximum health"]
+subtitle = '''The game.ssv file from the folder of a save. Armor, ammo and weapons. Close the game first.'''
+tiles = [
+    ["Maximum health", "/Player/Maximum health"],
+]
+
+[[lists]]
+title = "Armor"
+path = "/Armor"
+shape = "map"
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Owned", "/Owned"]]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Carried"
+shape = "map"

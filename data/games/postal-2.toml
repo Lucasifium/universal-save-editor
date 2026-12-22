@@ -1,0 +1,28 @@
+name = "Postal 2"
+tab = "Player"
+accent = [160, 60, 50]
+kind = "Postal 2 save"
+markers = ["/Save/Level"]
+subtitle = '''A .usa file from the Save folder. Health, armor, money, items and ammo. Close the game first.'''
+tiles = [
+    ["Map", "/Save/Level"],
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

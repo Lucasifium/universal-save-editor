@@ -3,7 +3,7 @@
 //! name and an end but no type, so only fields whose type is known are shown.
 
 use super::fields::{Builder, Checksum, Kind};
-use super::the_ascent::{props as tagged, structs};
+use super::uprops::{props4 as tagged, structs4 as structs};
 use super::uprops::{get, int, int_at, text, text_of, u32_at};
 use crate::tree::TreeDoc;
 
@@ -534,5 +534,13 @@ mod tests {
                 let _ = parse(&x);
             }
         }
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("dealer_save", &dealer_save(), 30);
+        crate::edit_fuzz::edits_hold("ranch_save", &ranch_save(), 30);
+        crate::edit_fuzz::edits_hold("daymare_save", &daymare_save(), 30);
     }
 }

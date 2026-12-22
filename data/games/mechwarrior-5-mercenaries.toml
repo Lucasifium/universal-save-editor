@@ -1,0 +1,58 @@
+name = "MechWarrior 5: Mercenaries"
+tab = "Company"
+accent = [190, 110, 40]
+kind = "MechWarrior 5 save"
+markers = ["/Company/C-Bills"]
+subtitle = '''<long code>.sav from %LOCALAPPDATA%\MW5Mercs\Saved\SaveGames\<campaign> (Campaign.json beside it lists which save is which). Weapons and equipment are the ones in cold storage. A pilot stops gaining experience in a skill at 20,000, and a skill can't pass its limit. Close the game first.'''
+tiles = [
+    ["C-Bills", "/Company/C-Bills"],
+    ["Reputation", "/Company/Reputation"],
+]
+
+[[sections]]
+title = "Company"
+rows = [
+    ["C-Bills", "/Company/C-Bills"],
+    ["Reputation", "/Company/Reputation"],
+    ["Missions", "/Company/Missions"],
+    ["Hours played", "/Company/Hours played"],
+]
+
+[[tables]]
+title = "Pilot experience"
+path = "/Pilot experience"
+cols = [
+    ["Ballistics", "/Ballistics"],
+    ["Energy", "/Energy"],
+    ["Missiles", "/Missiles"],
+    ["Evasion", "/Evasion"],
+    ["Shielding", "/Shielding"],
+    ["Heat management", "/Heat management"],
+]
+
+[[tables]]
+title = "Pilot skill limits"
+path = "/Pilot skill limits"
+cols = [
+    ["Ballistics", "/Ballistics"],
+    ["Energy", "/Energy"],
+    ["Missiles", "/Missiles"],
+    ["Evasion", "/Evasion"],
+    ["Shielding", "/Shielding"],
+    ["Heat management", "/Heat management"],
+]
+
+[[lists]]
+title = "Weapons"
+path = "/Weapons"
+shape = "map"
+
+[[lists]]
+title = "Equipment"
+path = "/Equipment"
+shape = "map"
+
+[[lists]]
+title = "Faction standing"
+path = "/Standing"
+shape = "map"

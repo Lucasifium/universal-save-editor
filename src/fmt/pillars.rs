@@ -1201,6 +1201,11 @@ impl Backend for Back {
         encode(&self.leaves[leaf], v).map(|_| ())
     }
 
+    /// The party's names and the items' come from the objects' own values.
+    fn sums_up(&self) -> bool {
+        true
+    }
+
     fn choices(&self, leaf: usize, _view: &Value) -> Option<Arc<Vec<String>>> {
         self.leaves[leaf].names.map(|n| Arc::new(n.iter().map(|s| s.to_string()).collect()))
     }
@@ -1308,6 +1313,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let all = Value::Object(all);
     let mut ed = view.editable;
+    // The game finds objects by these names, and so does this list.
+    ed.retain(|p, _| !p.ends_with("/ObjectName"));
     let mut root = Map::new();
 
     // The game's settings: difficulty (the screen's drop-down) and the rest for the Tree.
@@ -1628,6 +1635,12 @@ mod tests {
         let mut v = t.view.clone();
         v.as_object_mut().unwrap().remove("Objects");
         println!("{}", serde_json::to_string_pretty(&v).unwrap());
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
     }
 }
 

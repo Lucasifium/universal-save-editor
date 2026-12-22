@@ -1,0 +1,23 @@
+name = "Star Trek: Voyager Elite Force"
+tab = "Player"
+accent = [70, 90, 150]
+kind = "Elite Force save"
+markers = ["/Ammo/Starfleet ammunition"]
+subtitle = '''A .sav file from the saves folder. Health, armor and ammo. Close the game first.'''
+tiles = [
+    ["Map", "/Save/Map"],
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

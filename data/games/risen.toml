@@ -1,0 +1,62 @@
+name = "Risen"
+tab = "Hero"
+accent = [140, 80, 50]
+kind = "Risen save"
+markers = ["/Hero/Learning points", "/Skills/Prospecting"]
+subtitle = '''A .save from the SaveGames folder. Gold, learning points, attributes, skills and the counts of what is in your bag. Close the game first.'''
+tiles = [
+    ["Level", "/Hero/Level"],
+    ["Experience", "/Hero/Experience"],
+    ["Gold", "/Hero/Gold"],
+    ["Learning points", "/Hero/Learning points"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Gold", "/Hero/Gold"],
+    ["Learning points", "/Hero/Learning points"],
+    ["Maximum health", "/Hero/Maximum health"],
+    ["Maximum mana", "/Hero/Maximum mana"],
+    ["Strength", "/Hero/Strength"],
+    ["Dexterity", "/Hero/Dexterity"],
+    ["Wisdom", "/Hero/Wisdom"],
+]
+
+[[sections]]
+title = "Weapons"
+rows = [
+    ["Sword", "/Skills/Sword"],
+    ["Axe", "/Skills/Axe"],
+    ["Staff", "/Skills/Staff"],
+    ["Bow", "/Skills/Bow"],
+    ["Crossbow", "/Skills/Crossbow"],
+]
+
+[[sections]]
+title = "Magic"
+rows = [
+    ["Seal magic", "/Skills/Seal magic"],
+    ["Fireball", "/Skills/Fireball"],
+    ["Frost", "/Skills/Frost"],
+    ["Magic bullet", "/Skills/Magic bullet"],
+]
+
+[[sections]]
+title = "Other skills"
+rows = [
+    ["Smithing", "/Skills/Smithing"],
+    ["Prospecting", "/Skills/Prospecting"],
+    ["Open locks", "/Skills/Open locks"],
+    ["Pickpocketing", "/Skills/Pickpocketing"],
+    ["Sneaking", "/Skills/Sneaking"],
+    ["Acrobatics", "/Skills/Acrobatics"],
+    ["Alchemy", "/Skills/Alchemy"],
+    ["Scribing", "/Skills/Scribing"],
+    ["Gut animals", "/Skills/Gut animals"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Count", "/Count"]]

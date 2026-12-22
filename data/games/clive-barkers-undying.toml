@@ -1,0 +1,28 @@
+name = "Clive Barker's Undying"
+tab = "Player"
+accent = [110, 70, 130]
+kind = "Clive Barker's Undying save"
+markers = ["/Save/Level"]
+subtitle = '''The Current.sav file from the folder of a save. Health, mana, ammo and items. Close the game first.'''
+tiles = [
+    ["Map", "/Save/Level"],
+    ["Health", "/Player/Health"],
+    ["Mana", "/Player/Mana"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Mana", "/Player/Mana"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

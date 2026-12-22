@@ -1,0 +1,37 @@
+name = "Psychonauts 2"
+tab = "Raz"
+accent = [150, 90, 200]
+kind = "Psychonauts 2 save"
+markers = ["/Raz/Psitanium"]
+subtitle = '''Psychonauts2Save files from %LOCALAPPDATA%\Psychonauts2\Saved\SaveGames (_A is the autosave). Your wallet decides how much Psitanium fits: 100 at first, then 1,000 and 5,000. Pin names come from the game's files and can differ from the ones in the shop. Close the game first.'''
+tiles = [
+    ["Psitanium", "/Raz/Psitanium"],
+    ["Upgrade points", "/Raz/Upgrade points"],
+]
+
+[[sections]]
+title = "Raz"
+rows = [
+    ["Psitanium", "/Raz/Psitanium"],
+    ["Upgrade points", "/Raz/Upgrade points"],
+    ["PSI Cards", "/Raz/PSI Cards"],
+    ["PSI Challenge Cores", "/Raz/PSI Challenge Cores"],
+    ["Supply Chest Keys", "/Raz/Supply Chest Keys"],
+    ["Dream Fluffs", "/Raz/Dream Fluffs"],
+    ["Reviving Dream Fluffs", "/Raz/Reviving Dream Fluffs"],
+]
+
+[[sections]]
+title = "Collected"
+rows = [
+    ["PSI Challenge Markers", "/Raz/PSI Challenge Markers"],
+    ["Nuggets of Wisdom", "/Raz/Nuggets of Wisdom"],
+    ["Half-A-Minds", "/Raz/Half-A-Minds"],
+]
+
+[[tables]]
+title = "Pins"
+path = "/Pins"
+cols = [
+    ["Owned", "/Owned"],
+]

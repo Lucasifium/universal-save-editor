@@ -1,0 +1,31 @@
+name = "Dungeon Siege"
+tab = "Party"
+accent = [170, 120, 50]
+kind = "Dungeon Siege save"
+markers = ["/Overview/Gold"]
+subtitle = '''A .dssave from Documents\Dungeon Siege\Save. Experience and the character level follow the skills you set. Close the game first.'''
+tiles = [
+    ["Place", "/Overview/Place"],
+    ["Play time", "/Overview/Play time"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Gold", "/Overview/Gold"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Party"
+cols = [
+    ["Class", "/Class"],
+    ["Level", "/Level"],
+    ["Melee", "/Melee"],
+    ["Ranged", "/Ranged"],
+    ["Nature magic", "/Nature magic"],
+    ["Combat magic", "/Combat magic"],
+    ["Strength", "/Strength"],
+    ["Dexterity", "/Dexterity"],
+    ["Intelligence", "/Intelligence"],
+]
