@@ -199,6 +199,12 @@
 - Motor Rock: new screen for money and points.
 - UFO: Aftermath: new screen for stats and experience of every soldier, and the items in storage.
 - UFO: Aftershock: new screen for resources, the items in storage and the experience of every soldier.
+- Pillars of Eternity II: Deadfire: new screen for money and your party's experience and attributes.
+- This War of Mine: new screen to heal, feed and rest your survivors and stock the shelter.
+- Forager: new screen for coins, health, energy, skill points and the items you carry.
+- Saints Row 2: new screen for cash.
+- Tropico 5: new screen for the dynasty's Swiss bank account.
+- Crimsonland: new screen for kills, shots and high scores.
 - Horizon Zero Dawn, RimWorld, Graveyard Keeper, Vintage Story, Moonlighter, Persona 5 Royal, Final Fantasy VIII, Golden Sun: The Lost Age, Hollow Knight: Silksong and Pokémon Scarlet, Violet and Legends: Arceus have a Max crafting materials button. It fills your materials up to the most the game lets you hold.
 - RimWorld: stacks of devilstrand, smokeleaf leaves and psychoid leaves now show under Other resources.
 

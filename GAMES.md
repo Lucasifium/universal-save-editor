@@ -114,7 +114,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (33)</summary>
+<summary><strong>C</strong> (34)</summary>
 
 | Game | Screen |
 |---|---|
@@ -144,6 +144,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Content Warning | *Crew*: money, the day, the day of the current quota and the views counted towards it, from `Save0.bin`, `Save1.bin` or `Save2.bin`. |
 | Cookie Clicker | *Bakery*: cookies in the bank and baked, counters, ascensions and the number of every building. Paste in the text from Options > Export save. |
 | Core Keeper | *Character*: click a slot to add, swap or remove an item by name, in the backpack and in all three equipment sets. Skill levels, talents, Ancient Coins and the character type. Repair everything and Max crafting materials buttons. |
+| Crimsonland | *Statistics*: kills, shots fired and hit, nests destroyed, deaths, high scores and how often you played each mode, from `1.xml` in the profiles folder. |
 | CrossCode | *Lea*, from `cc.save`: credits, level and experience of the auto save and every save slot, the auto save's skill points in the five elements, the count of every food, trade item and piece of gear by name (up to 99), and what Lea wears. *Max crafting materials* fills the trade items you have. Key items are left alone, and slots you don't change stay as they were. |
 | Crusader Kings II | *Empire*: the ruler's wealth, prestige, piety and attributes. Ironman saves can be edited too, dates included. |
 | Crusader Kings III | *Ruler*, *Traits* and *Family*: gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman. |
@@ -262,7 +263,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>F</strong> (40)</summary>
+<summary><strong>F</strong> (41)</summary>
 
 | Game | Screen |
 |---|---|
@@ -300,6 +301,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | FNaF World | *Party*: Faz Tokens and the level of every character, by name. |
 | Food Truck Simulator | *Truck*: money, prestige and the truck's fuel. |
 | For The King | *Party*: each hero's gold, level, XP, health and focus, and the party's life pool. |
+| Forager | *Forager*: coins, the bank, health, energy, skill points and how many of each item you carry, from `Data.cin`. |
 | Foreclosed | *Evan*: upgrade points, level and progress to the next level. |
 | Fort Zombie | *Fort*: the stats and health of every survivor, the food, fuel, medicine and ammo in the base, and its generators. |
 | Freedom Force | *Heroes*: each hero's experience, character points and power levels. |
@@ -611,7 +613,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (36)</summary>
+<summary><strong>P</strong> (37)</summary>
 
 | Game | Screen |
 |---|---|
@@ -632,6 +634,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Phoenix Wright: Ace Attorney Trilogy | *Episodes*: how many episodes of each of the three games are unlocked on the episode select screen, the volumes and the window size. |
 | PIGFACE | *Exit*: money, adhesive, electrical, medical and metal parts, kills and deaths. |
 | Pillars of Eternity | *Party*: money, camping supplies, the difficulty (the load screen's copy follows), each party member's experience, attributes, skills and unspent skill points, and the size of every stack in the inventory, stash and ingredients. Works with the `.savegame` zip or the Microsoft Store version's `MobileObjects.save`. Everything else opens in the Tree. |
+| Pillars of Eternity II: Deadfire | *Party*: money, and the experience and attributes of everyone in your party, from the `.savegame` zip. |
 | Pirates of the Caribbean | *Captain*: money, level, reputation, skill points, all ten skills, the ship and its cargo. |
 | Pizza Tower | *Tower*: completion %, enemies killed and play time, every level's score, rank (D to P), treasure and secrets found, and the four boss scores and ranks. |
 | Planescape: Torment: Enhanced Edition | Coppers, and for the Nameless One and each companion: experience, level, hit points, abilities, alignment and item stacks. Every global variable by name (quest stages, story choices). |
@@ -704,11 +707,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (71)</summary>
+<summary><strong>S</strong> (72)</summary>
 
 | Game | Screen |
 |---|---|
 | S.T.A.L.K.E.R. (Shadow of Chernobyl, Clear Sky, Call of Pripyat) | *Stalker*: your money, rank and reputation, how many medkits, food, grenades and ammo boxes you carry, the rounds in each box, and how worn your weapons and suits are. Name, health and other items are shown only. The save may change size. |
+| Saints Row 2 | *Boss*: cash, from a `.bbsave` file. |
 | Saints Row IV | *President*: cash (the game keeps it in cents), data clusters, respect level and respect, from `sr4save_N.sr4s_pc`. |
 | Saints Row: The Third (and Remastered) | *Boss*: cash and the crib stash (the game keeps them in cents), respect level and respect, stunt jumps, barnstorms and difficulty, from `sr3save_NN.sr3s_pc`. |
 | Salt and Sanctuary | *Character*: level, salt, gold, kills, deaths, sanctuary rests, corruption, the playthrough number, your creed, and your standing and devotion with each creed, from `datN.slv`. Items and the skill tree can't be changed. |
@@ -783,7 +787,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (90)</summary>
+<summary><strong>T</strong> (92)</summary>
 
 | Game | Screen |
 |---|---|
@@ -843,6 +847,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Thief Simulator | *Thief*: cash, level, experience, skill points, hard mode and New Game Plus, from the `playerdata_…` file. |
 | This Is the Police | *Last day*: money, salary, warnings, the staff limit, SWAT levels, the standing with City Hall and the mafia, and the professionalism and energy of every officer and detective, for the last finished day. |
 | This Is the Police 2 | *Last day*: money, tabs, debt, salary, and the professionalism, skill points, six skills and energy of every officer, for the last finished day. |
+| This War of Mine | *Shelter*: each survivor's hunger, illness, wounds and tiredness, and how much of each item the shelter holds, from `savedgames`. |
 | Thymesia | *Corvus*: experience, healing potions, play time and a table of the carried items with their quantities. |
 | Timberborn | *Colony*: science points and the lengths of temperate seasons, droughts and badtides, from the `.timber` zip. |
 | Timespinner | *Lunais*: money, experience, health, aura and sand upgrades, items, gear, orb and familiar experience, enemies killed and play time. *Add items*: orbs, spells, rings, familiars, relics, gear and items. |
@@ -873,6 +878,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Trials of Mana | *Party*: Lucre, the count of each item carried (by the game's item codes), and each party member's level and total experience. |
 | Trimps | *Resources*: the food, wood, metal, science, gem and fragment stockpiles, helium, radon, bones and nullifium, plus tables of how many trimps work each job and each perk's level. Paste in the text from Export in the game's settings. |
 | Tropico 4 | *Island*: the treasury and the Swiss bank account. |
+| Tropico 5 | *Dynasty*: the Swiss bank account of your dynasty, from the `.dyn.sav` file next to a save. The treasury, population and year are shown. |
 | TUNIC | *Fox*: money, flasks, berries, bombs, keys and offerings, weapons and tools, upgrade levels and hero relics, every card and the slots for them, golden trophies and the pages of the manual. |
 | Twine games (SugarCube) | *Story*: the numbers, flags, texts and lists of the moment you saved, with a filter. Opens saves exported to disk from the game's own menu. |
 | Tyranny | *Party*: money, camping supplies, and each character's experience, attribute and talent points, attributes and skills, from the `.savegame` zip. |

@@ -50867,6 +50867,78 @@ Game screen: each player character's experience, vitality, attributes, abilities
 Close the emulator first.
 = Schließe zuerst den Emulator.
 
+1.xml from AppData\\Roaming\\10tons\\Crimsonland\\profiles. Kills, shots, high scores and how often you played each mode. Quests and weapons are in the Tree. Close the game first.
+= 1.xml aus AppData\\Roaming\\10tons\\Crimsonland\\profiles. Kills, Schüsse, Highscores und wie oft du jeden Modus gespielt hast. Quests und Waffen stehen im Baum. Schließe zuerst das Spiel.
+
+Quest high score
+= Highscore im Questmodus
+
+Nests destroyed
+= Zerstörte Nester
+
+Shots hit
+= Treffer
+
+Hits taken
+= Erlittene Treffer
+
+Blitz high score
+= Highscore im Blitzmodus
+
+Quests played
+= Gespielte Quests
+
+Blitz games played
+= Gespielte Blitzrunden
+
+Data.cin from AppData\\Local\\Forager\\saveData<n>. Coins, the bank, health, energy, skill points and the items you carry. Close the game first.
+= Data.cin aus AppData\\Local\\Forager\\saveData<n>. Münzen, die Bank, Gesundheit, Energie, Fertigkeitspunkte und die Gegenstände, die du trägst. Schließe zuerst das Spiel.
+
+Feats done
+= Erledigte Meisterleistungen
+
+A .savegame from Saved Games\\Pillars of Eternity II (a zip; its crosssceneobjects.lvl is edited and the rest is kept). Money, and the experience and attributes of everyone in your party. Levels go up in the game once the experience is there. Close the game first.
+= Eine .savegame aus Saved Games\\Pillars of Eternity II (ein Zip; darin wird crosssceneobjects.lvl bearbeitet, der Rest bleibt). Geld sowie Erfahrung und Attribute aller in deiner Gruppe. Stufen steigen im Spiel auf, sobald die Erfahrung reicht. Schließe zuerst das Spiel.
+
+A .bbsave file from AppData\\Local\\THQ\\Saints Row 2. Your cash, in dollars. Keep the file name as it is, the game reads it for the list of saves. Close the game first.
+= Eine .bbsave-Datei aus AppData\\Local\\THQ\\Saints Row 2. Dein Bargeld in Dollar. Lass den Dateinamen, wie er ist, das Spiel liest ihn für die Liste der Spielstände. Schließe zuerst das Spiel.
+
+Boss
+= Boss
+
+Completed (%)
+= Abgeschlossen (%)
+
+savedgames from Steam\\userdata\\<account>\\282070\\remote. Heal, feed and rest your survivors by setting a value to 0, and set how much of each item the shelter holds. Close the game first.
+= savedgames aus Steam\\userdata\\<account>\\282070\\remote. Setze einen Wert auf 0, um deine Überlebenden zu heilen, satt zu machen oder auszuruhen, und lege fest, wie viel von jedem Gegenstand im Unterschlupf liegt. Schließe zuerst das Spiel.
+
+Tiredness
+= Müdigkeit
+
+The .dyn.sav file next to a save, from the Tropico 5 folder in AppData\\Roaming. It holds your dynasty and its Swiss bank account. Close the game first.
+= Die .dyn.sav-Datei neben einem Spielstand, aus dem Ordner Tropico 5 in AppData\\Roaming. Darin stehen deine Dynastie und ihr Schweizer Bankkonto. Schließe zuerst das Spiel.
+
+Dynasty
+= Dynastie
+
+Swiss bank account
+= Schweizer Bankkonto
+
+Game screen: kills, shots, high scores and how often you played each mode. Quests and weapons open in the Tree
+= Spielansicht: Kills, Schüsse, Highscores und wie oft du jeden Modus gespielt hast. Quests und Waffen öffnen sich im Baum
+
+Game screen: coins, the bank, health, energy, skill points and how many of each item you carry
+= Spielansicht: Münzen, die Bank, Gesundheit, Energie, Fertigkeitspunkte und wie viele von jedem Gegenstand du trägst
+
+Game screen: money, and the experience and attributes of everyone in your party
+= Spielansicht: Geld sowie Erfahrung und Attribute aller in deiner Gruppe
+
+Game screen: each survivor's hunger, illness, wounds and tiredness, and how much of each item the shelter holds
+= Spielansicht: Hunger, Krankheit, Wunden und Müdigkeit jedes Überlebenden und wie viel von jedem Gegenstand im Unterschlupf liegt
+
+Game screen: the dynasty's Swiss bank account, with the treasury, population and year shown
+= Spielansicht: das Schweizer Bankkonto der Dynastie, dazu werden Staatskasse, Bevölkerung und Jahr angezeigt
+
 Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
 = Schließe zuerst das Spiel oder den Emulator. Angehakte Monde müssen noch in die Odyssey geladen werden. Monde, die die Geschichte eines Landes voranbringen, bleiben dem Spiel überlassen. Namen erscheinen auf Englisch.
 
@@ -51805,6 +51877,9 @@ Bosses and T.T.
 
 Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
 = Spielseite: Rennen, Silbermünzen, Bosse, Pokale und Schlüssel aller drei Slots, dazu Drumstick, T.T. und Adventure Two
+
+Skills learned
+= Erlernte Fertigkeiten
 
 Worlds
 = Welten
