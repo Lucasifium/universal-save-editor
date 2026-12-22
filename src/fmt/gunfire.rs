@@ -336,4 +336,10 @@ mod tests {
         let long = [vec![b'{'], text(&"x".repeat(1 << 20)), vec![b'['], 200_000i32.to_le_bytes().to_vec(), vec![b'N'; 200_000], vec![b'0']].concat();
         assert!(parse(&close(long)).is_err());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("save", &save(), 30);
+    }
 }

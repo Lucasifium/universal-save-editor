@@ -253,4 +253,10 @@ mod tests {
         assert!(explode(&[0x00, 0x04, 0x82, 0x24], 100).is_none());
         assert!(explode(&[0x01, 0x04, 0x82, 0x24, 0x25, 0x8f, 0x80, 0x7f], 100).is_none());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

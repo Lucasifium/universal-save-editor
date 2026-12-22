@@ -120,4 +120,10 @@ mod tests {
         assert_eq!((out[g] & 1, out[g + 2]), (1, 1));
         assert!(looks(&out));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

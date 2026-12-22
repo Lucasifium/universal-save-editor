@@ -205,4 +205,10 @@ pub mod tests {
     fn real_saves() {
         super::super::pkm::check_real_saves(looks, parse, |_| Gen::G8b);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

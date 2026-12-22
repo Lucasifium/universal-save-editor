@@ -790,4 +790,10 @@ pub mod tests {
         std::fs::write(format!("{path}.plain"), &data).unwrap();
         std::fs::write(format!("{path}.head"), &h).unwrap();
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("blank", &blank(), 30);
+    }
 }

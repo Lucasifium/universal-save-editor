@@ -103,4 +103,10 @@ mod tests {
         assert_eq!(t.to_bytes().unwrap(), file(80, 90_000.0));
         assert!(t.set("/Player/UnspentSkillPoints", 81.into()).is_err());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("file", &file(10, 9000.0), 30);
+    }
 }

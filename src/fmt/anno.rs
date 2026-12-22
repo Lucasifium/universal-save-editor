@@ -399,4 +399,10 @@ mod tests {
         assert_eq!(u32at(&h, total_money(&h).unwrap()), Some(2_000_000));
         assert_eq!(rda(&out).unwrap().len(), 3);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(100), 30);
+    }
 }

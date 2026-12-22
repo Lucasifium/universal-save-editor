@@ -16,10 +16,11 @@
 
 use crate::corpus_sweep::{fields, get, plausible, same_value};
 use crate::formats::{decode_with, encode, same_layers, verified, Content, Options};
-use crate::mutate_fuzz::{mutate, panic_text, Rng, Worker};
+use crate::mutate_fuzz::{panic_text, Rng, Seed, Worker, OPENED};
 use serde_json::Value;
 use std::panic::{catch_unwind, AssertUnwindSafe};
 use std::path::{Path, PathBuf};
+use std::sync::atomic::Ordering::Relaxed;
 use std::time::{Duration, Instant};
 
 /// How many values are edited per case.
@@ -58,6 +59,7 @@ fn check(bytes: &[u8], opts: &Options, _exact: bool) -> Option<String> {
         if !matches!(d.content, Content::Tree(_) | Content::Json { .. }) {
             return None;
         }
+        OPENED.fetch_add(1, Relaxed);
         let Ok(first) = encode(&d.layers, &d.content) else { return None };
         let again = decode_with(&first, opts);
         if !same_layers(&again.layers, &d.layers) || !verified(&again.content, &d.content) {
@@ -155,12 +157,16 @@ fn roundtrip_fuzz() {
     for path in list.lines().map(str::trim).filter(|l| !l.is_empty() && !l.starts_with('#')) {
         let Ok(raw) = std::fs::read(path) else { continue };
         let opts = Options::for_path(Path::new(path));
-        let mut rng = Rng(seed ^ raw.len() as u64 ^ 0x9E37_79B9_7F4A_7C15);
+        let size = raw.len();
+        let from = Seed::new(raw, &opts);
+        OPENED.store(0, Relaxed);
+        let mut rng = Rng(seed ^ size as u64 ^ 0x9E37_79B9_7F4A_7C15);
         let (t0, mut cases) = (Instant::now(), 0u64);
         let mut kinds = std::collections::BTreeMap::<String, u64>::new();
         // Case 1 is the file itself.
         while cases == 0 || t0.elapsed() < Duration::from_secs(secs) {
-            let c = if cases == 0 { raw.clone() } else { mutate(&raw, &mut rng) };
+            // `mutation_fuzz` reports data that can't be packed again.
+            let Ok((c, _)) = from.case(cases, &mut rng) else { continue };
             cases += 1;
             let (found, _) = worker.check(c.clone(), opts.clone(), false);
             if let Some(f) = found {
@@ -180,7 +186,7 @@ fn roundtrip_fuzz() {
             }
         }
         problems += kinds.len();
-        println!("{cases:>7} cases, {} problem kinds  {path}", kinds.len());
+        println!("{cases:>7} cases, {} opened, {} problem kinds  {path}", OPENED.load(Relaxed), kinds.len());
     }
     std::panic::set_hook(hook);
     println!("\nPROBLEM KINDS: {problems}");

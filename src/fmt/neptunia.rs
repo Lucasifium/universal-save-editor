@@ -184,6 +184,12 @@ mod tests {
         assert!(!looks(&made()[..1000]));
     }
 
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("made", &made(), 30);
+    }
+
     #[test]
     fn the_other_games_have_their_own_places() {
         for l in &LAYOUTS[1..] {
