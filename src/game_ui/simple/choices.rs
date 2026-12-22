@@ -35,6 +35,7 @@ pub struct Pick {
 use crate::fmt::rogue2_names as rl2;
 
 pub const PICKS: &[Pick] = &[
+    Pick { spec: "Ghostrunner", caption: "Equipped sword", ptr: "/Swords/SelectedID", none: None, names: GHOSTRUNNER_SWORDS },
     Pick { spec: "Rogue Legacy 2", caption: "Class", ptr: "/CurrentCharacter/ClassType/value__", none: None, names: rl2::CLASSES },
     Pick { spec: "Rogue Legacy 2", caption: "Weapon", ptr: "/CurrentCharacter/Weapon/value__", none: None, names: rl2::WEAPONS },
     Pick { spec: "Rogue Legacy 2", caption: "Talent", ptr: "/CurrentCharacter/Talent/value__", none: None, names: rl2::TALENTS },
@@ -42,6 +43,9 @@ pub const PICKS: &[Pick] = &[
     Pick { spec: "Rogue Legacy 2", caption: "First trait", ptr: "/CurrentCharacter/TraitOne/value__", none: Some("No trait"), names: rl2::TRAITS },
     Pick { spec: "Rogue Legacy 2", caption: "Second trait", ptr: "/CurrentCharacter/TraitTwo/value__", none: Some("No trait"), names: rl2::TRAITS },
 ];
+
+/// Swords 15 to 21 came with updates and have no public name, so they aren't offered.
+const GHOSTRUNNER_SWORDS: &[(i64, &str)] = &[(0, "Seisouken"), (1, "TsuruGR-74"), (2, "Sentinel"), (3, "Twilight Seisouken"), (4, "Yama"), (5, "Kinteki Seisouken"), (6, "Venom TsuruGR"), (7, "Vintage Sentinel"), (8, "TsuruGR Nini-chan"), (9, "Modified Carbon Yama"), (10, "Izanami"), (11, "Void Dragon TsuruGR"), (12, "Izanami Unchained"), (13, "Dharma Street Yama"), (14, "Chrome Izanami")];
 
 /// Values the game keeps twice: `(screen, edited value, copy)`. When the first is changed the copy
 /// is set to the same number, so the two never disagree.

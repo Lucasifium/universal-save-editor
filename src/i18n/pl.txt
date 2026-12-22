@@ -802,6 +802,23 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Zaznacz coś i zapisz; od tej pory Lunais to ma. Na liście jest tylko to, czego jeszcze nie masz, a zaklęcie lub pierścień wymaga najpierw swojej kuli. Przedmioty i ekwipunek zaczynają od jednej sztuki. Karty dostępu i przedmioty fabularne pominięto.
 
+# src/fmt/gvas_add.rs
+
+Equipped sword
+= Założony miecz
+
+Audio logs
+= Dzienniki audio
+
+Game screen: the best deaths and times of every level and part, abilities, the equipped sword, and swords, artifacts and audio logs to add
+= Ekran gry: najlepsze wyniki śmierci i czasy każdego poziomu i części, zdolności, założony miecz oraz miecze, artefakty i dzienniki audio do dodania
+
+Tick a sword, artifact or audio log and save; it counts as found from then on. Only ones you don't have yet are listed.
+= Zaznacz miecz, artefakt lub dziennik audio i zapisz; od tej pory liczy się jako znaleziony. Na liście są tylko te, których jeszcze nie masz.
+
+Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, which abilities are unlocked, your sword, and the swords, artifacts and audio logs you can add. The game has no currency. Close the game first.
+= Ghostrunner.sav z %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<Steam ID> (pliki ustawień i osiągnięć obok są osobne). Najlepsze wyniki śmierci i czasy każdego poziomu i części, odblokowane zdolności, twój miecz oraz miecze, artefakty i dzienniki audio, które możesz dodać. Gra nie ma waluty. Najpierw zamknij grę.
+
 # src/game_ui/momodora.rs
 
 Find an item
@@ -36885,12 +36902,6 @@ Can select
 
 Deaths this run
 = Śmierci w tym przejściu
-
-Game screen: the best deaths and times of every level and part, and which abilities are unlocked, from Ghostrunner.sav (an Unreal save; the game has no currency, so upgrades, swords and collectibles stay in the Tree)
-= Ekran gry: najlepsze liczby śmierci i czasy każdego poziomu i części oraz odblokowane umiejętności z pliku Ghostrunner.sav (zapis Unreal; gra nie ma waluty, więc ulepszenia, miecze i przedmioty kolekcjonerskie pozostają w Drzewie)
-
-Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, and which abilities are unlocked. The game has no currency. Upgrades, swords and collectibles stay in the Tree. Close the game first.
-= Ghostrunner.sav z %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<Steam ID> (pliki ustawień i osiągnięć obok są osobne). Najlepsze liczby śmierci i czasy każdego poziomu i części oraz odblokowane umiejętności. Gra nie ma waluty. Ulepszenia, miecze i przedmioty kolekcjonerskie pozostają w Drzewie. Najpierw zamknij grę.
 
 Least deaths
 = Najmniej śmierci

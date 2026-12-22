@@ -10,6 +10,7 @@ pub fn all() -> Vec<&'static str> {
         tr("Talent"),
         tr("Spell"),
         tr("First trait"),
+        tr("Equipped sword"),
         tr("Second trait"),
         tr("No trait"),
         tr("Heir"),

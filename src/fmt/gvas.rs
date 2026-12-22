@@ -43,7 +43,7 @@ enum Kind {
     /// An item the player doesn't own, by its number in the save's `Adder`: written as a new
     /// entry of the inventory.
     Add(u32),
-    /// The same for a list of plain names, by its number in the `NameAdder`.
+    /// The same for a list of plain names or numbers, by its number in the `NameAdder`.
     AddName(u32),
     /// A number inside a JSON text; the flag is whether it is written with decimals.
     JsonNumber(bool),
@@ -1146,6 +1146,9 @@ impl<'a> P<'a> {
                     return Ok(Value::String(format!("<{n} values>")));
                 }
                 (0..n).try_for_each(|i| self.scalar(k, &item(i), sizes).map(|v| out.push(v)))?;
+                if other == "IntProperty" {
+                    self.spot(ptr, count_at, sizes, vec![]);
+                }
             }
         }
         Ok(Value::Array(out))
@@ -1203,7 +1206,7 @@ fn key_text(v: &Value) -> String {
     }
 }
 
-fn fstring_bytes(s: &str) -> Vec<u8> {
+pub(super) fn fstring_bytes(s: &str) -> Vec<u8> {
     if s.is_empty() {
         return 0i32.to_le_bytes().to_vec();
     }
@@ -1407,7 +1410,7 @@ impl Backend for GvasBackend {
             if let (Kind::AddName(i), Some(a)) = (l.kind, &self.name_adder) {
                 if v.as_bool().ok_or("must be on/off")? {
                     let (list, id) = a.items[i as usize];
-                    let (spot, bytes) = (&a.lists[list].1, fstring_bytes(id));
+                    let (spot, bytes) = (&a.lists[list].1, add::entry_bytes(id));
                     for &s in spot.sizes.iter() {
                         *size_delta.entry(s).or_default() += bytes.len() as i64;
                     }
@@ -1975,15 +1978,47 @@ pub(crate) mod tests {
         assert!(!verified(&tree(&parse(&other.to_bytes().unwrap()).unwrap()), &tree(&t)));
     }
 
-    #[test]
-    fn names_join_their_lists() {
-        use crate::formats::{verified, Content};
+    /// The start of an Unreal 4.26 save of this class.
+    fn header(class: &str) -> Vec<u8> {
         let mut save = b"GVAS".to_vec();
         save.extend([3i32, 522, 1009].iter().flat_map(|n| n.to_le_bytes()));
         save.extend([4, 0, 26, 0, 0, 0, 1, 2, 3, 4]);
         save.extend(fs("++UE4+Release-4.26"));
         save.extend([3i32, 0].iter().flat_map(|n| n.to_le_bytes()));
-        save.extend(fs("/Script/Zenith.SaveData"));
+        save.extend(fs(class));
+        save
+    }
+
+    #[test]
+    fn numbers_join_their_lists() {
+        let object = |name: &str, inside: Vec<u8>| {
+            let mut tag = fs("Data");
+            tag.extend([0u8; 16]);
+            prop(name, "StructProperty", &tag, &[inside, fs("None")].concat(), false)
+        };
+        let mut save = header("/Script/Ghostrunner.GhostrunnerSaveGameBase");
+        let swords: Vec<u8> = [2i32, 0, 15].iter().flat_map(|n| n.to_le_bytes()).collect();
+        save.extend(object("Swords", prop("UnlockedList", "ArrayProperty", &fs("IntProperty"), &swords, false)));
+        save.extend(object("Collectibles", prop("CollectedStoryItems", "ArrayProperty", &fs("EnumProperty"), &0i32.to_le_bytes(), false)));
+        save.extend(fs("None"));
+        save.extend(0i32.to_le_bytes());
+
+        let mut t = parse(&save).unwrap();
+        assert!(t.view.pointer("/Add items/Swords/Seisouken").is_none());
+        for p in ["Swords/Yama", "Artifacts/Coffee"] {
+            t.set(&format!("/Add items/{p}"), Value::Bool(true)).unwrap();
+        }
+        let back = parse(&t.to_bytes().unwrap()).unwrap();
+        assert_eq!(back.view.pointer("/Swords/UnlockedList"), Some(&serde_json::json!([0, 15, 4])));
+        assert_eq!(back.view.pointer("/Collectibles/CollectedStoryItems"), Some(&serde_json::json!(["ECollectibleStoryItem::Coffee"])));
+        let tree = |t: &TreeDoc| crate::formats::Content::Tree(Box::new(t.clone()));
+        assert!(crate::formats::verified(&tree(&back), &tree(&t)));
+    }
+
+    #[test]
+    fn names_join_their_lists() {
+        use crate::formats::{verified, Content};
+        let mut save = header("/Script/Zenith.SaveData");
         let names = |name: &str, ids: &[&str]| {
             let mut v = (ids.len() as i32).to_le_bytes().to_vec();
             v.extend(ids.iter().flat_map(|i| fs(i)));

@@ -802,6 +802,23 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Bir şeyi işaretleyip kaydet; artık Lunais'te olur. Yalnızca henüz sende olmayanlar listelenir; büyü veya yüzük için önce küresi gerekir. Eşyalar ve ekipman bir adetle başlar. Anahtar kartları ve hikâye eşyaları listede yoktur.
 
+# src/fmt/gvas_add.rs
+
+Equipped sword
+= Kuşanılan kılıç
+
+Audio logs
+= Ses kayıtları
+
+Game screen: the best deaths and times of every level and part, abilities, the equipped sword, and swords, artifacts and audio logs to add
+= Oyun ekranı: her bölümün ve kısmın en iyi ölüm sayısı ve süresi, yetenekler, kuşanılan kılıç ile eklenebilen kılıçlar, eserler ve ses kayıtları
+
+Tick a sword, artifact or audio log and save; it counts as found from then on. Only ones you don't have yet are listed.
+= Bir kılıcı, eseri veya ses kaydını işaretleyip kaydet; artık bulunmuş sayılır. Yalnızca henüz sende olmayanlar listelenir.
+
+Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, which abilities are unlocked, your sword, and the swords, artifacts and audio logs you can add. The game has no currency. Close the game first.
+= %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<Steam ID> içindeki Ghostrunner.sav (yanındaki ayar ve başarım dosyaları ayrıdır). Her bölümün ve kısmın en iyi ölüm sayısı ve süresi, açılan yetenekler, kılıcın ve ekleyebileceğin kılıçlar, eserler ve ses kayıtları. Oyunda para birimi yok. Önce oyunu kapat.
+
 # src/game_ui/momodora.rs
 
 Find an item
@@ -36882,12 +36899,6 @@ Can select
 
 Deaths this run
 = Bu oyundaki ölümler
-
-Game screen: the best deaths and times of every level and part, and which abilities are unlocked, from Ghostrunner.sav (an Unreal save; the game has no currency, so upgrades, swords and collectibles stay in the Tree)
-= Oyun ekranı: Ghostrunner.sav içindeki her bölüm ve kısmın en iyi ölüm sayıları ve süreleri ile açılmış yetenekler (bir Unreal kaydı; oyunda para birimi yoktur, bu yüzden geliştirmeler, kılıçlar ve koleksiyon ürünleri Ağaç'ta kalır)
-
-Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, and which abilities are unlocked. The game has no currency. Upgrades, swords and collectibles stay in the Tree. Close the game first.
-= %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<Steam ID> içindeki Ghostrunner.sav (yanındaki ayar ve başarım dosyaları ayrıdır). Her bölüm ve kısmın en iyi ölüm sayıları ve süreleri ile açılmış yetenekler. Oyunda para birimi yoktur. Geliştirmeler, kılıçlar ve koleksiyon ürünleri Ağaç'ta kalır. Önce oyunu kapatın.
 
 Least deaths
 = En az ölüm

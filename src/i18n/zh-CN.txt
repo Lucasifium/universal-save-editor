@@ -802,6 +802,23 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 勾选后保存，露娜伊斯便会拥有它。只列出你还没有的东西，法术和戒指需要先有对应的法球。物品和装备从一件开始。门禁卡和剧情物品不在此列。
 
+# src/fmt/gvas_add.rs
+
+Equipped sword
+= 已装备的剑
+
+Audio logs
+= 语音日志
+
+Game screen: the best deaths and times of every level and part, abilities, the equipped sword, and swords, artifacts and audio logs to add
+= 游戏界面：每个关卡和分段的最少死亡次数与最佳时间、能力、已装备的剑，以及可添加的剑、文物和语音日志
+
+Tick a sword, artifact or audio log and save; it counts as found from then on. Only ones you don't have yet are listed.
+= 勾选剑、文物或语音日志并保存，之后即视为已找到。只列出你还没有的。
+
+Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, which abilities are unlocked, your sword, and the swords, artifacts and audio logs you can add. The game has no currency. Close the game first.
+= %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<Steam ID> 中的 Ghostrunner.sav（旁边的设置和成就文件是独立的）。每个关卡和分段的最少死亡次数与最佳时间、已解锁的能力、你的剑，以及可添加的剑、文物和语音日志。游戏没有货币。请先关闭游戏。
+
 # src/game_ui/momodora.rs
 
 Find an item
@@ -36876,12 +36893,6 @@ Can select
 
 Deaths this run
 = 本次死亡次数
-
-Game screen: the best deaths and times of every level and part, and which abilities are unlocked, from Ghostrunner.sav (an Unreal save; the game has no currency, so upgrades, swords and collectibles stay in the Tree)
-= 游戏界面：Ghostrunner.sav 中每个关卡和章节的最少死亡次数与最佳用时，以及已解锁的能力（Unreal 存档；游戏没有货币，因此升级、剑和收集品在“树”中）
-
-Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, and which abilities are unlocked. The game has no currency. Upgrades, swords and collectibles stay in the Tree. Close the game first.
-= %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<Steam ID> 中的 Ghostrunner.sav（旁边的设置和成就文件是独立的）。每个关卡和章节的最少死亡次数与最佳用时，以及已解锁的能力。游戏没有货币。升级、剑和收集品在“树”中。请先关闭游戏。
 
 Least deaths
 = 最少死亡次数

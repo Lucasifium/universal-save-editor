@@ -256,22 +256,44 @@ impl Adder {
     }
 }
 
-/// Lists of owned things kept as plain names, one entry per thing. A new entry is its name.
+/// Lists of owned things kept as plain names or numbers, one entry per thing. A new entry is its
+/// name or number.
 pub struct NameRule {
     class: &'static str,
-    /// Each list, the group its things are shown under, and the things: id and name.
+    /// Each list, the group its things are shown under, and the things: id (a whole number in a
+    /// list of numbers) and name.
     pub lists: &'static [NameList],
 }
 type NameList = (&'static str, &'static str, &'static [(&'static str, &'static str)]);
 
-const NAME_RULES: &[NameRule] = &[NameRule {
-    class: "SaveData",
-    lists: &[
-        ("/Player/Inventory/ItemSpirits", tx("Spirits"), super::gvas_items::ENDER_LILIES_SPIRITS),
-        ("/Player/Inventory/ItemPassives", tx("Relics"), super::gvas_items::ENDER_LILIES_RELICS),
-        ("/Player/Inventory/ItemAptitudes", tx("Abilities"), super::gvas_items::ENDER_LILIES_ABILITIES),
-    ],
-}];
+const NAME_RULES: &[NameRule] = &[
+    NameRule {
+        class: "SaveData",
+        lists: &[
+            ("/Player/Inventory/ItemSpirits", tx("Spirits"), super::gvas_items::ENDER_LILIES_SPIRITS),
+            ("/Player/Inventory/ItemPassives", tx("Relics"), super::gvas_items::ENDER_LILIES_RELICS),
+            ("/Player/Inventory/ItemAptitudes", tx("Abilities"), super::gvas_items::ENDER_LILIES_ABILITIES),
+        ],
+    },
+    NameRule {
+        class: "GhostrunnerSaveGameBase",
+        lists: &[
+            ("/Swords/UnlockedList", tx("Swords"), super::gvas_items::GHOSTRUNNER_SWORDS),
+            ("/Collectibles/CollectedStoryItems", tx("Artifacts"), super::gvas_items::GHOSTRUNNER_ARTIFACTS),
+            ("/Collectibles/CollectedAudiologs", tx("Audio logs"), super::gvas_items::GHOSTRUNNER_AUDIO_LOGS),
+        ],
+    },
+];
+
+/// An id as its list holds it.
+fn entry(id: &str) -> Value {
+    id.parse::<i32>().map_or_else(|_| Value::from(id), Value::from)
+}
+
+/// The same in the file.
+pub fn entry_bytes(id: &str) -> Vec<u8> {
+    id.parse::<i32>().map_or_else(|_| super::gvas::fstring_bytes(id), |n| n.to_le_bytes().to_vec())
+}
 
 pub fn name_rule(class: &str) -> Option<&'static NameRule> {
     NAME_RULES.iter().find(|r| r.class == class)
@@ -295,11 +317,11 @@ impl NameAdder {
         let (mut out, mut places, mut known) = (Map::new(), vec![], false);
         for &(ptr, group, things) in rule.lists {
             let (Some(have), Some(spot)) = (view.pointer(ptr).and_then(Value::as_array), spot(ptr)) else { continue };
-            let have: HashSet<&str> = have.iter().filter_map(Value::as_str).collect();
+            let has = |id: &str| have.contains(&entry(id));
             adder.lists.push((ptr, spot));
-            known |= things.iter().any(|t| have.contains(t.0));
+            known |= things.iter().any(|t| has(t.0));
             let mut m = Map::new();
-            for &(id, name) in things.iter().filter(|t| !have.contains(t.0)) {
+            for &(id, name) in things.iter().filter(|t| !has(t.0)) {
                 m.insert(name.to_string(), Value::Bool(false));
                 adder.items.push((adder.lists.len() - 1, id));
                 places.push((group, name));
@@ -321,7 +343,7 @@ impl NameAdder {
         for &i in added {
             let (list, id) = self.items[i];
             match want.pointer_mut(self.lists[list].0).and_then(Value::as_array_mut) {
-                Some(a) => a.push(Value::from(id)),
+                Some(a) => a.push(entry(id)),
                 None => return false,
             }
         }

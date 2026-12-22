@@ -802,6 +802,23 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 選んで保存すると、ルナイスが持った状態になります。まだ持っていないものだけが並び、スペルと指輪は先にそのオーブが必要です。アイテムと装備は1個から始まります。キーカードと物語のアイテムは含まれません。
 
+# src/fmt/gvas_add.rs
+
+Equipped sword
+= 装備中の刀
+
+Audio logs
+= 音声ログ
+
+Game screen: the best deaths and times of every level and part, abilities, the equipped sword, and swords, artifacts and audio logs to add
+= ゲーム画面: 各レベルと各パートの最少デス数とベストタイム、アビリティ、装備中の刀、追加できる刀・アーティファクト・音声ログ
+
+Tick a sword, artifact or audio log and save; it counts as found from then on. Only ones you don't have yet are listed.
+= 刀、アーティファクト、音声ログを選んで保存すると、発見済みになります。まだ持っていないものだけが並びます。
+
+Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, which abilities are unlocked, your sword, and the swords, artifacts and audio logs you can add. The game has no currency. Close the game first.
+= %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<Steam ID> の Ghostrunner.sav（隣の設定ファイルと実績ファイルは別物です）。各レベルと各パートの最少デス数とベストタイム、解放済みアビリティ、装備中の刀、追加できる刀・アーティファクト・音声ログ。このゲームに通貨はありません。先にゲームを終了してください。
+
 # src/game_ui/momodora.rs
 
 Find an item
@@ -36870,12 +36887,6 @@ Can select
 
 Deaths this run
 = 今回の死亡数
-
-Game screen: the best deaths and times of every level and part, and which abilities are unlocked, from Ghostrunner.sav (an Unreal save; the game has no currency, so upgrades, swords and collectibles stay in the Tree)
-= ゲーム画面：Ghostrunner.sav の各レベルとパートのベスト死亡数とタイム、解放済みのアビリティ（Unreal のセーブ。ゲームに通貨はないため、アップグレード、剣、収集品はツリーに残ります）
-
-Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, and which abilities are unlocked. The game has no currency. Upgrades, swords and collectibles stay in the Tree. Close the game first.
-= %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<Steam ID> の Ghostrunner.sav（隣の設定ファイルと実績ファイルは別のファイルです）。各レベルとパートのベスト死亡数とタイム、解放済みのアビリティを編集できます。ゲームに通貨はありません。アップグレード、剣、収集品はツリーに残ります。先にゲームを終了してください。
 
 Least deaths
 = 最少死亡数
