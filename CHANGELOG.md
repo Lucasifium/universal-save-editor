@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Warcraft II: Tides of Darkness (DOS): new screen for gold, lumber and oil.
 - Dino Crisis 2: new screen for health, extinction points, ammo and items.
 - BioShock Remastered and BioShock 2 Remastered: new screen for money, ADAM, EVE, health, ammo, supplies and invention components.
 - Shadow Warrior (1997): new screen for health, armor, ammo, weapons and items.

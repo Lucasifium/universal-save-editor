@@ -55374,3 +55374,12 @@ Large Med Pak
 = Büyük Sağlık Paketi
 Resuscitation Pak
 = Canlandırma Paketi
+
+# Warcraft II: Tides of Darkness
+
+A .SAV file from the game folder of the DOS version. Gold, lumber and oil. Close the game first.
+= DOS sürümünün oyun klasöründeki bir .SAV dosyası. Altın, kereste ve petrol. Önce oyunu kapat.
+Game screen: gold, lumber and oil
+= Oyun ekranı: altın, kereste ve petrol
+Lumber
+= Kereste

@@ -55533,3 +55533,12 @@ Large Med Pak
 = 대형 구급약
 Resuscitation Pak
 = 소생약
+
+# Warcraft II: Tides of Darkness
+
+A .SAV file from the game folder of the DOS version. Gold, lumber and oil. Close the game first.
+= DOS 버전의 게임 폴더에 있는 .SAV 파일. 골드, 목재, 석유. 먼저 게임을 종료하세요.
+Game screen: gold, lumber and oil
+= 게임 화면: 골드, 목재, 석유
+Lumber
+= 목재

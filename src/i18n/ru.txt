@@ -55374,3 +55374,12 @@ Large Med Pak
 = Большая аптечка
 Resuscitation Pak
 = Реанимационный набор
+
+# Warcraft II: Tides of Darkness
+
+A .SAV file from the game folder of the DOS version. Gold, lumber and oil. Close the game first.
+= Файл .SAV из папки игры версии для DOS. Золото, древесина и нефть. Сначала закройте игру.
+Game screen: gold, lumber and oil
+= Экран игры: золото, древесина и нефть
+Lumber
+= Древесина
