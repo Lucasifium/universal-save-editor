@@ -188,9 +188,9 @@ pub fn valheim(ui: &mut Ui, cx: &mut GameCtx) {
                 egui::Grid::new("vh_vitals").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
                     cx.grid_row(ui, "Health", "/Vitals/Health", 90.0);
                     cx.grid_row(ui, "Stamina", "/Vitals/Stamina", 90.0);
-                    cx.grid_row(ui, "Forsaken power", "/Vitals/Guardian power", 130.0);
+                    cx.grid_row(ui, "Forsaken power", "/Vitals/Guardian power", 125.0);
                     for k in [tx("Hair"), tx("Beard"), tx("Body")] {
-                        cx.grid_row(ui, k, &join("/Looks", k), 130.0);
+                        cx.grid_row(ui, k, &join("/Looks", k), 125.0);
                     }
                 });
                 if let Some(m) = cx.num("/Vitals/Max health") {
