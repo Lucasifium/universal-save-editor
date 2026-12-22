@@ -7,7 +7,7 @@ pub(super) const GUNGEON: Spec = Spec {
     accent: (230, 120, 40),
     kind: None,
     markers: &["/m_characterStats", "/m_flags"],
-    subtitle: "SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.",
+    subtitle: "SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The other tabs hold the hidden Gungeoneers, the Ammonomicon and the unlock flags.",
     tiles: &[],
     sections: &[],
     lists: &[],
