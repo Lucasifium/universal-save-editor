@@ -788,6 +788,20 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = stats.json da AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. I totali di tutte le partite. Sblocchi e argento sono in progression.json. Chiudi prima il gioco.
 
+# src/game_ui/simple/specs/part_02.rs
+
+GameSlot_<n>.sav: Lily's level and blight, prayer heals, the spirit upgrade materials and every spirit's level. Add the spirits, relics and abilities you don't have yet.
+= GameSlot_<n>.sav: livello e blight di Lily, cure della preghiera, materiali di potenziamento degli spiriti e livello di ogni spirito. Aggiungi gli spiriti, le reliquie e le abilità che non hai ancora.
+
+Tick a spirit, relic or ability and save; Lily has it from then on. Only ones you don't have yet are listed. A new spirit starts at level 1.
+= Spunta uno spirito, una reliquia o un'abilità e salva; da quel momento Lily ce l'ha. Sono elencati solo quelli che non hai ancora. Un nuovo spirito parte dal livello 1.
+
+Stone Tablet Fragments
+= Frammenti di tavoletta di pietra
+
+Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls, every spirit's level, and any spirit, relic or ability to add
+= Schermata del gioco: livello, blight (esperienza) e guarigioni di preghiera di Lily, Stagnant Blight, Furious Blight e Ancient Souls, e il livello di ogni spirito. Inoltre spiriti, reliquie e abilità da aggiungere
+
 # src/game_ui/monster_train.rs
 
 Pyre health
@@ -11546,9 +11560,6 @@ Game.json
 
 GameSave_NN_GD.sav, decrypted for you and encrypted again on save. Gold is the sushi bar's money; Bei buys gear from Duff and Cobra.
 = GameSave_NN_GD.sav, decifrato per te e cifrato di nuovo al salvataggio. L'oro è il denaro del sushi bar; Bei compra equipaggiamento da Duff e Cobra.
-
-GameSlot_<n>.sav: Lily's level and blight, prayer heals, the spirit-upgrade materials and every spirit's level.
-= GameSlot_<n>.sav: livello e blight di Lily, cure della preghiera, materiali di potenziamento degli spiriti e livello di ogni spirito.
 
 GameSpeed
 = GameSpeed
@@ -31782,9 +31793,6 @@ Game screen: Kiryu's money, the hostess club's money and his experience. The sav
 
 Game screen: LV, EXP, gold, HP and the other stats, equipment names, the eight item slots and play time from the save file
 = Schermata del gioco: LV, EXP, oro, PV e le altre statistiche, nomi dell'equipaggiamento, gli otto slot oggetto e tempo di gioco dal file di salvataggio
-
-Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls, and every spirit's level
-= Schermata del gioco: livello, blight (esperienza) e guarigioni di preghiera di Lily, Stagnant Blight, Furious Blight e Ancient Souls, e il livello di ogni spirito
 
 Game screen: Lunar coins, coins collected, runs and play time of a profile XML. Unlocks and logbook lists are in the Tree
 = Schermata del gioco: monete lunari, monete raccolte, partite e tempo di gioco di un XML di profilo. Gli sblocchi e le liste del registro sono nell'Albero

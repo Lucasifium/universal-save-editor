@@ -43,6 +43,8 @@ enum Kind {
     /// An item the player doesn't own, by its number in the save's `Adder`: written as a new
     /// entry of the inventory.
     Add(u32),
+    /// The same for a list of plain names, by its number in the `NameAdder`.
+    AddName(u32),
     /// A number inside a JSON text; the flag is whether it is written with decimals.
     JsonNumber(bool),
     /// How many of an item a Palworld storage slot holds, with the most the item stacks to.
@@ -266,7 +268,7 @@ impl<'a> P<'a> {
             Kind::Bool => Value::Bool(rd!(u8) != 0),
             Kind::TagBool(_) => Value::Bool(rd!(u8) & TAG_BOOL_TRUE != 0),
             Kind::Str | Kind::Enum => Value::String(self.fstring()?),
-            Kind::NewField(..) | Kind::Passive(_) | Kind::Add(_) | Kind::Stack(_) | Kind::JsonNumber(_) | Kind::JsonBool => return Err("not a value kind".into()),
+            Kind::NewField(..) | Kind::Passive(_) | Kind::Add(_) | Kind::AddName(_) | Kind::Stack(_) | Kind::JsonNumber(_) | Kind::JsonBool => return Err("not a value kind".into()),
         };
         Ok(self.leaf(ptr, start, kind, sizes, v))
     }
@@ -1128,7 +1130,10 @@ impl<'a> P<'a> {
                 }
             }
             // A byte with an enum type is the enumerator's name.
-            "NameProperty" | "EnumProperty" | "ObjectProperty" | "SoftObjectProperty" | "ByteProperty" => (0..n).try_for_each(|i| self.name(&item(i), sizes).map(|v| out.push(v)))?,
+            "NameProperty" | "EnumProperty" | "ObjectProperty" | "SoftObjectProperty" | "ByteProperty" => {
+                (0..n).try_for_each(|i| self.name(&item(i), sizes).map(|v| out.push(v)))?;
+                self.spot(ptr, count_at, sizes, vec![]);
+            }
             "TextProperty" => (0..n).try_for_each(|i| self.text(&item(i), sizes).map(|v| out.push(v)))?,
             other => {
                 let k = Self::kind_of(other).ok_or("unsupported array type")?;
@@ -1158,6 +1163,7 @@ struct GvasBackend {
     enums: Arc<HashMap<String, Arc<Vec<String>>>>,
     /// Makes new inventory entries, in the games where that is known to work.
     adder: Option<Arc<add::Adder>>,
+    name_adder: Option<Arc<add::NameAdder>>,
 }
 
 /// The bytes of a struct that isn't named: whole numbers or decimals when that is what they
@@ -1251,7 +1257,7 @@ fn encode(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
             id if pal::passive_name(id).is_some() => fstring_bytes(id),
             _ => return Err("not a passive skill this editor knows".into()),
         },
-        Kind::Add(_) => return Err("not a value kind".into()),
+        Kind::Add(_) | Kind::AddName(_) => return Err("not a value kind".into()),
     })
 }
 
@@ -1398,6 +1404,18 @@ impl Backend for GvasBackend {
                 }
                 continue;
             }
+            if let (Kind::AddName(i), Some(a)) = (l.kind, &self.name_adder) {
+                if v.as_bool().ok_or("must be on/off")? {
+                    let (list, id) = a.items[i as usize];
+                    let (spot, bytes) = (&a.lists[list].1, fstring_bytes(id));
+                    for &s in spot.sizes.iter() {
+                        *size_delta.entry(s).or_default() += bytes.len() as i64;
+                    }
+                    *size_delta.entry(spot.count_at).or_default() += 1;
+                    p.add(spot.end, spot.end, bytes);
+                }
+                continue;
+            }
             let bytes = encode(l.kind, v)?;
             let delta = bytes.len() as i64 - (l.end - l.start) as i64;
             if delta != 0 {
@@ -1448,6 +1466,9 @@ impl Backend for GvasBackend {
         if let (Kind::Add(i), Some(a)) = (kind, &self.adder) {
             return a.amount(i as usize, v).map(|_| ());
         }
+        if let Kind::AddName(_) = kind {
+            return v.as_bool().map(|_| ()).ok_or_else(|| "must be on/off".into());
+        }
         encode(kind, v).map(|_| ())
     }
 
@@ -1473,10 +1494,18 @@ impl Backend for GvasBackend {
     }
 
     fn reshapes(&self, leaf: usize) -> bool {
-        matches!(self.leaves[leaf].kind, Kind::Add(_))
+        matches!(self.leaves[leaf].kind, Kind::Add(_) | Kind::AddName(_))
     }
 
     fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
+        if let Some(a) = &self.name_adder {
+            let adds = changes.iter().filter_map(|(id, v)| match self.leaves[*id].kind {
+                Kind::AddName(i) if v == &Value::Bool(true) => Some(i as usize),
+                _ => None,
+            });
+            let adds: Vec<usize> = adds.collect();
+            return (!adds.is_empty()).then(|| a.agrees(view, &adds, other));
+        }
         let a = self.adder.as_ref()?;
         let adds = changes.iter().filter_map(|(id, v)| match self.leaves[*id].kind {
             Kind::Add(i) => Some((i as usize, a.amount(i as usize, v).ok()?)),
@@ -1575,7 +1604,7 @@ pub fn parse_slot(d: &[u8]) -> Result<TreeDoc, String> {
 }
 
 /// The document of a file that was read to its end.
-fn document(mut p: P, props: Map<String, Value>, name: String, raw: Arc<Vec<u8>>, rule: Option<&'static add::Rule>) -> TreeDoc {
+fn document(mut p: P, props: Map<String, Value>, name: String, raw: Arc<Vec<u8>>, rule: Option<&'static add::Rule>, names: Option<&'static add::NameRule>) -> TreeDoc {
     let mut view = Value::Object(props);
     let mut enums: HashMap<String, Vec<String>> = HashMap::new();
     // A screen shows names as what they are; without one, the player may change them.
@@ -1602,9 +1631,19 @@ fn document(mut p: P, props: Map<String, Value>, name: String, raw: Arc<Vec<u8>>
         view.as_object_mut()?.insert(add::VIEW.into(), shown);
         Some(Arc::new(a))
     });
+    let name_adder = names.and_then(|r| {
+        let (a, shown, places) = add::NameAdder::new(r, &view, |ptr| p.spots.remove(ptr)?)?;
+        for (i, ((group, name), item)) in places.iter().zip(&a.items).enumerate() {
+            let spot = &a.lists[item.0].1;
+            p.editable.push((child(&child(&child("", add::VIEW), group), name), p.leaves.len()));
+            p.leaves.push(Leaf { start: spot.end, end: spot.end, kind: Kind::AddName(i as u32), sizes: spot.sizes.clone(), count: None });
+        }
+        view.as_object_mut()?.insert(add::VIEW.into(), shown);
+        Some(Arc::new(a))
+    });
     let editable: HashMap<String, usize> = p.editable.into_iter().collect();
     let enums = Arc::new(enums.into_iter().map(|(k, v)| (k, Arc::new(v))).collect());
-    let backend = GvasBackend { raw, leaves: p.leaves, passive_lists: p.passive_lists, enums, adder };
+    let backend = GvasBackend { raw, leaves: p.leaves, passive_lists: p.passive_lists, enums, adder, name_adder };
     TreeDoc::new(view, editable, name, Box::new(backend))
 }
 
@@ -1631,7 +1670,7 @@ pub fn parse_bare(d: &[u8]) -> Result<TreeDoc, String> {
     if props.is_empty() || d[p.pos..].iter().any(|&b| b != 0) || d.len() - p.pos > 16 {
         return Err("unexpected data after properties".into());
     }
-    Ok(document(p, props, name.to_string(), Arc::new(d.to_vec()), None))
+    Ok(document(p, props, name.to_string(), Arc::new(d.to_vec()), None, None))
 }
 
 /// `tail_ok`: bytes after the properties (Maneater's world actors) are kept as they are.
@@ -1678,6 +1717,10 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     let rule = add::rule(&short).filter(|_| !p.full_types);
     if let Some(r) = rule {
         p.spots = std::iter::once(r.list).chain(r.seen).map(|l| (l, None)).collect();
+    }
+    let names = add::name_rule(&short).filter(|_| !p.full_types);
+    if let Some(r) = names {
+        p.spots.extend(r.lists.iter().map(|l| (l.0, None)));
     }
     if p.full_types {
         p.u8()?; // flags byte after the class name (0)
@@ -1746,7 +1789,7 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     }
     let raw = own.cloned().unwrap_or_else(|| Arc::new(d.to_vec()));
     let name = if short.is_empty() { "Unreal Engine save".to_string() } else { format!("Unreal Engine save ({short})") };
-    Ok(document(p, props, name, raw, rule))
+    Ok(document(p, props, name, raw, rule, names))
 }
 
 #[cfg(test)]
@@ -1930,6 +1973,52 @@ pub(crate) mod tests {
         other.set(&child("/Add items/Amulets", shown(amulets[2])), Value::Bool(true)).unwrap();
         other.set(&b, Value::from(4)).unwrap();
         assert!(!verified(&tree(&parse(&other.to_bytes().unwrap()).unwrap()), &tree(&t)));
+    }
+
+    #[test]
+    fn names_join_their_lists() {
+        use crate::formats::{verified, Content};
+        let mut save = b"GVAS".to_vec();
+        save.extend([3i32, 522, 1009].iter().flat_map(|n| n.to_le_bytes()));
+        save.extend([4, 0, 26, 0, 0, 0, 1, 2, 3, 4]);
+        save.extend(fs("++UE4+Release-4.26"));
+        save.extend([3i32, 0].iter().flat_map(|n| n.to_le_bytes()));
+        save.extend(fs("/Script/Zenith.SaveData"));
+        let names = |name: &str, ids: &[&str]| {
+            let mut v = (ids.len() as i32).to_le_bytes().to_vec();
+            v.extend(ids.iter().flat_map(|i| fs(i)));
+            prop(name, "ArrayProperty", &fs("NameProperty"), &v, false)
+        };
+        let object = |name: &str, inside: Vec<u8>| {
+            let mut tag = fs("Data");
+            tag.extend([0u8; 16]);
+            prop(name, "StructProperty", &tag, &[inside, fs("None")].concat(), false)
+        };
+        // The save has no list of abilities, so none are offered.
+        let lists = [names("ItemSpirits", &["s5000"]), names("ItemPassives", &[])].concat();
+        save.extend(object("Player", object("Inventory", lists)));
+        save.extend(fs("None"));
+        save.extend(0i32.to_le_bytes());
+
+        let mut t = parse(&save).unwrap();
+        assert!(t.view.pointer("/Add items/Spirits/Umbral Knight").is_none());
+        assert!(t.view.pointer("/Add items/Abilities").is_none());
+        let (ulv, ring) = ("/Add items/Spirits/Ulv, the Mad Knight", "/Add items/Relics/Fretia's Ring");
+        assert!(t.set(ulv, Value::from(1)).is_err());
+        t.set(ulv, Value::Bool(true)).unwrap();
+        t.set(ring, Value::Bool(true)).unwrap();
+        let back = parse(&t.to_bytes().unwrap()).unwrap();
+        assert_eq!(back.view.pointer("/Player/Inventory/ItemSpirits"), Some(&serde_json::json!(["s5000", "s5070"])));
+        assert_eq!(back.view.pointer("/Player/Inventory/ItemPassives"), Some(&serde_json::json!(["i_passive_parry"])));
+        let tree = |t: &TreeDoc| Content::Tree(Box::new(t.clone()));
+        assert!(verified(&tree(&back), &tree(&t)));
+        assert!(!verified(&tree(&parse(&save).unwrap()), &tree(&t)));
+        // Left alone, the file is written as it was; another game's lists aren't offered.
+        assert_eq!(parse(&save).unwrap().to_bytes().unwrap(), save);
+        let at = save.windows(5).position(|w| w == b"s5000").unwrap();
+        let mut other = save.clone();
+        other[at] = b'x';
+        assert!(parse(&other).unwrap().view.get("Add items").is_none());
     }
 
     /// One world character's map entry: `player` or a Pal, with the parts a real one carries that

@@ -513,14 +513,15 @@ pub(super) const ENDER_LILIES: Spec = Spec {
     accent: (200, 205, 230),
     kind: Some("Unreal Engine save (SaveData)"),
     markers: &["/Player/Inventory", "/Player/SpiritEquip", "/GameMode/GameStats"],
-    subtitle: "GameSlot_<n>.sav: Lily's level and blight, prayer heals, the spirit-upgrade materials and every spirit's level.",
+    subtitle: "GameSlot_<n>.sav: Lily's level and blight, prayer heals, the spirit upgrade materials and every spirit's level. Add the spirits, relics and abilities you don't have yet.",
     tiles: &[("Level", "/Player/Parameters/Level"), ("Blight (experience)", "/Player/Parameters/ExpPoint"), ("Prayer level", "/Player/Heals/HealPowerLevel")],
     sections: &[Section {
         title: "Lily",
         rows: &[
             ("Level", "/Player/Parameters/Level"), ("Blight (experience)", "/Player/Parameters/ExpPoint"),
             ("Prayer (heal) level", "/Player/Heals/HealPowerLevel"), ("Prayers left", "/Player/Heals/CurrHealCount"),
-            ("Relic slots", "/Player/PassiveEquip/SlotCount"), ("Play time (seconds)", "/GameMode/GameStats/PlayTime"),
+            ("Relic slots", "/Player/PassiveEquip/SlotCount"), ("Stone Tablet Fragments", "/Player/Parameters/FinalPassivePartCount"),
+            ("Play time (seconds)", "/GameMode/GameStats/PlayTime"),
         ],
     }],
     lists: &[
@@ -535,7 +536,7 @@ pub(super) const ENDER_LILIES: Spec = Spec {
             ],
             max: None,
         },
-        List { title: "Spirit levels", path: "/Player/Inventory/ItemSpiritLevels", shape: Shape::Map, names: &[], max: None },
+        List { title: "Spirit levels", path: "/Player/Inventory/ItemSpiritLevels", shape: Shape::Map, names: crate::fmt::gvas_items::ENDER_LILIES_SPIRITS, max: None },
     ],
     tables: &[],
 };

@@ -788,6 +788,20 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = AppData\LocalLow\Ved\Megabonk\Saves\CloudDir의 stats.json. 모든 플레이의 합계입니다. 해금과 은화는 progression.json에 있습니다. 먼저 게임을 종료하세요.
 
+# src/game_ui/simple/specs/part_02.rs
+
+GameSlot_<n>.sav: Lily's level and blight, prayer heals, the spirit upgrade materials and every spirit's level. Add the spirits, relics and abilities you don't have yet.
+= GameSlot_<n>.sav: 릴리의 레벨과 블라이트, 기도 치유, 정령 업그레이드 재료, 모든 정령의 레벨. 아직 없는 정령, 유물, 능력을 추가할 수 있습니다.
+
+Tick a spirit, relic or ability and save; Lily has it from then on. Only ones you don't have yet are listed. A new spirit starts at level 1.
+= 정령, 유물 또는 능력을 선택하고 저장하면 릴리가 갖게 됩니다. 아직 없는 것만 표시됩니다. 새 정령은 레벨 1부터 시작합니다.
+
+Stone Tablet Fragments
+= 석판 조각
+
+Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls, every spirit's level, and any spirit, relic or ability to add
+= 게임 화면: Lily의 레벨, 역병(경험치), 기도 치유, Stagnant Blight, Furious Blight, Ancient Souls, 그리고 모든 영혼의 레벨. 정령, 유물, 능력도 추가할 수 있습니다
+
 # src/game_ui/monster_train.rs
 
 Pyre health
@@ -11546,9 +11560,6 @@ Game.json
 
 GameSave_NN_GD.sav, decrypted for you and encrypted again on save. Gold is the sushi bar's money; Bei buys gear from Duff and Cobra.
 = GameSave_NN_GD.sav는 자동으로 복호화되고 저장할 때 다시 암호화됩니다. 골드는 스시 바의 돈이며, Bei로는 Duff와 Cobra에게서 장비를 구입합니다.
-
-GameSlot_<n>.sav: Lily's level and blight, prayer heals, the spirit-upgrade materials and every spirit's level.
-= GameSlot_<n>.sav: 릴리의 레벨과 블라이트, 기도 치유, 정령 업그레이드 재료, 모든 정령의 레벨.
 
 GameSpeed
 = GameSpeed
@@ -31782,9 +31793,6 @@ Game screen: Kiryu's money, the hostess club's money and his experience. The sav
 
 Game screen: LV, EXP, gold, HP and the other stats, equipment names, the eight item slots and play time from the save file
 = 게임 화면: 세이브 파일의 LV, EXP, 골드, HP 및 기타 능력치, 장비 이름, 아이템 슬롯 8개, 플레이 시간
-
-Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls, and every spirit's level
-= 게임 화면: Lily의 레벨, 역병(경험치), 기도 치유, Stagnant Blight, Furious Blight, Ancient Souls, 그리고 모든 영혼의 레벨
 
 Game screen: Lunar coins, coins collected, runs and play time of a profile XML. Unlocks and logbook lists are in the Tree
 = 게임 화면: 프로필 XML의 달 코인, 수집한 코인, 런, 플레이 시간. 해금 항목과 기록 목록은 트리에 있습니다

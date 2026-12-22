@@ -2,6 +2,7 @@
 //! its id, counts and identifiers replaced.
 
 use super::gvas_items::{Group, LIES_OF_P, LIES_OF_P_ADD, STELLAR_BLADE, STELLAR_BLADE_ADD};
+use crate::i18n::tx;
 use serde_json::{Map, Value};
 use std::collections::HashSet;
 use std::sync::Arc;
@@ -252,5 +253,78 @@ impl Adder {
         } else {
             Err("the save's inventory entries differ from what was expected".into())
         }
+    }
+}
+
+/// Lists of owned things kept as plain names, one entry per thing. A new entry is its name.
+pub struct NameRule {
+    class: &'static str,
+    /// Each list, the group its things are shown under, and the things: id and name.
+    pub lists: &'static [NameList],
+}
+type NameList = (&'static str, &'static str, &'static [(&'static str, &'static str)]);
+
+const NAME_RULES: &[NameRule] = &[NameRule {
+    class: "SaveData",
+    lists: &[
+        ("/Player/Inventory/ItemSpirits", tx("Spirits"), super::gvas_items::ENDER_LILIES_SPIRITS),
+        ("/Player/Inventory/ItemPassives", tx("Relics"), super::gvas_items::ENDER_LILIES_RELICS),
+        ("/Player/Inventory/ItemAptitudes", tx("Abilities"), super::gvas_items::ENDER_LILIES_ABILITIES),
+    ],
+}];
+
+pub fn name_rule(class: &str) -> Option<&'static NameRule> {
+    NAME_RULES.iter().find(|r| r.class == class)
+}
+
+/// The names that can be put into a save's lists.
+#[derive(Clone, Debug)]
+pub struct NameAdder {
+    /// Each list and where it is in the file.
+    pub lists: Vec<(&'static str, Spot)>,
+    /// What each addable leaf stands for: its list and its id.
+    pub items: Vec<(usize, &'static str)>,
+}
+
+impl NameAdder {
+    /// The adder, the tree's list of what can be added, and each thing's group and name there.
+    /// A list the save leaves out can't be added to. `None` when none of the known things are
+    /// owned: another game's save.
+    pub fn new(rule: &NameRule, view: &Value, mut spot: impl FnMut(&str) -> Option<Spot>) -> Option<(NameAdder, Value, Vec<(&'static str, &'static str)>)> {
+        let mut adder = NameAdder { lists: vec![], items: vec![] };
+        let (mut out, mut places, mut known) = (Map::new(), vec![], false);
+        for &(ptr, group, things) in rule.lists {
+            let (Some(have), Some(spot)) = (view.pointer(ptr).and_then(Value::as_array), spot(ptr)) else { continue };
+            let have: HashSet<&str> = have.iter().filter_map(Value::as_str).collect();
+            adder.lists.push((ptr, spot));
+            known |= things.iter().any(|t| have.contains(t.0));
+            let mut m = Map::new();
+            for &(id, name) in things.iter().filter(|t| !have.contains(t.0)) {
+                m.insert(name.to_string(), Value::Bool(false));
+                adder.items.push((adder.lists.len() - 1, id));
+                places.push((group, name));
+            }
+            if !m.is_empty() {
+                out.insert(group.to_string(), Value::Object(m));
+            }
+        }
+        known.then_some((adder, Value::Object(out), places))
+    }
+
+    /// Is `other`, the file read back, the save of `view` with the items `added` at the ends of
+    /// their lists, and nothing else different?
+    pub fn agrees(&self, view: &Value, added: &[usize], other: &Value) -> bool {
+        let (mut want, mut got) = (view.clone(), other.clone());
+        for v in [&mut want, &mut got] {
+            v.as_object_mut().map(|m| m.remove(VIEW));
+        }
+        for &i in added {
+            let (list, id) = self.items[i];
+            match want.pointer_mut(self.lists[list].0).and_then(Value::as_array_mut) {
+                Some(a) => a.push(Value::from(id)),
+                None => return false,
+            }
+        }
+        want == got
     }
 }

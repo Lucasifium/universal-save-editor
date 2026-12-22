@@ -1,7 +1,8 @@
 //! Item names of Unreal games by the id their saves use, and the items that can be added.
 //!
 //! Stellar Blade: names from the game's own tables as collected by perillaroc/sblade-explorer
-//! (Apache-2.0). Lies of P: names by id as listed by community editors.
+//! (Apache-2.0). Lies of P: names by id as listed by community editors. ENDER LILIES: ids and
+//! names from Trexounay/EnderLilies.Randomizer (GPL-3.0); relics the game never gives out are left out.
 
 use crate::i18n::tx;
 
@@ -2039,4 +2040,81 @@ pub const LIES_OF_P_ADD: &[Group] = &[
         "Helpmate_Material",
         "Handle_InfusionStone_Type2",
     ]),
+];
+
+pub const ENDER_LILIES_SPIRITS: &[(&str, &str)] = &[
+    ("s5000", "Umbral Knight"),
+    ("s5050", "Gerrod, the Elder Warrior"),
+    ("s5020", "Guardian Silva"),
+    ("s5030", "Knight Captain Julius"),
+    ("s5070", "Ulv, the Mad Knight"),
+    ("s5040", "Dark Witch Eleine"),
+    ("s5060", "Hoenir, Keeper of the Abyss"),
+    ("s5080", "Faden, the Heretic"),
+    ("s5010", "Guardian Siegrid"),
+    ("s2012", "Cliffside Hamlet Youth"),
+    ("s2002", "Headless Defender"),
+    ("s2102", "Western Merchant"),
+    ("s2082", "Castle Town Maiden"),
+    ("s2022", "Fallen Archer"),
+    ("s2162", "Elder Crypt Keeper"),
+    ("s2122", "Fungal Sorcerer"),
+    ("s2132", "Floral Sorceress"),
+    ("s2192", "Fallen Sentinel"),
+    ("s2072", "Hidden Test Subject"),
+    ("s2182", "Dark Executioner"),
+    ("s2052", "Incompetent Sinner"),
+    ("s2172", "Verboten Champion"),
+    ("s2112", "Cliffside Hamlet Elder"),
+    ("s2092", "Chief Guardian"),
+    ("s2032", "One-Eyed Royal Aegis"),
+    ("s2232", "Forsaken Fellwyrm"),
+];
+
+pub const ENDER_LILIES_RELICS: &[(&str, &str)] = &[
+    ("i_passive_ignore_damage_area", "Heretic's Mask"),
+    ("i_passive_parry", "Fretia's Ring"),
+    ("i_passive_jump_height_up", "Vibrant Plume"),
+    ("i_passive_move_speed_up", "Spellbound Anklet"),
+    ("i_passive_heal_count_up_1", "White Priestess Statue"),
+    ("i_passive_heal_count_up_2", "White Priestess' Earrings"),
+    ("i_passive_heal_count_up_3", "Priestess' Doll"),
+    ("i_passive_maxhpup_LV1", "Soiled Prayer Beads"),
+    ("i_passive_maxhpup_LV2", "Royal Aegis Crest"),
+    ("i_passive_dmgcut_LV1", "Broken Music Box"),
+    ("i_passive_dmgcut_LV2", "Cracked Familiar Stone"),
+    ("i_passive_dmgcut_LV3", "Snowdrop Bracelet"),
+    ("i_passive_dmgup", "Blighted Appendage"),
+    ("i_passive_dmgup_grounded", "Giant's Ring"),
+    ("i_passive_dmgup_airborne", "Ancient Dragon Claw"),
+    ("i_passive_dmgup_swimming", "Rusted Blue Ornament"),
+    ("i_passive_dmgup_maxhp", "Executioner's Gloves"),
+    ("i_passive_stunstamina_damage_up", "Decayed Crown"),
+    ("i_passive_regenHP_kill", "Weathered Necklace"),
+    ("i_passive_regenHP_attack", "Immortal's Crest"),
+    ("i_passive_spirit_maxcast_count_up_LV1", "Manisa's Ring"),
+    ("i_passive_spirit_maxcast_count_up_LV2", "Aura's Ring"),
+    ("i_passive_recast_time_cut_LV1", "Kilteus' Ring"),
+    ("i_passive_recast_time_cut_LV2", "Calivia's Ring"),
+    ("i_passive_heal_power_up", "Holy Spring Water"),
+    ("i_passive_shortheal", "Nymphilia's Ring"),
+    ("i_passive_swim_fast", "Ruined Witch's Book"),
+    ("i_passive_expup_1", "Bloodstained Ribbon"),
+    ("i_passive_expup_2", "Blightwreathed Blade"),
+    ("i_passive_mp_restore_up_LV1", "Eldred's Ring"),
+    ("i_passive_maxmpup", "Ricorus' Ring"),
+    ("i_passive_override_skin_level", "Lost Heirloom"),
+];
+
+pub const ENDER_LILIES_ABILITIES: &[(&str, &str)] = &[
+    ("double_jump", "Guardian's Leap"),
+    ("Dodge", "Guardian's Wings"),
+    ("dash", "Dash"),
+    ("dash_attack", "Piercing Spectral Lance"),
+    ("pound_attack", "Giant's Hammer"),
+    ("dive", "Witch's Bubble"),
+    ("wallgrab", "Bloody Knight's Claws"),
+    ("Hook", "Executioner's Hook"),
+    ("door_unlock", "Unlock"),
+    ("special_attack", "Last Rites"),
 ];

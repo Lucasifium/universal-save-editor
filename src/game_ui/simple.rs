@@ -1074,6 +1074,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == "Stellar Blade" {
         super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick an item and save; it joins Eve's inventory. Only items you don't have yet are listed. Story items and add-on content are left out."));
     }
+    if s.name == "ENDER LILIES: Quietus of the Knights" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick a spirit, relic or ability and save; Lily has it from then on. Only ones you don't have yet are listed. A new spirit starts at level 1."));
+    }
     if s.name == "Lies of P" {
         super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick an item or set a count and save; it joins your bag. Only items you don't have yet are listed. Weapons, keys and story items are left out."));
     }

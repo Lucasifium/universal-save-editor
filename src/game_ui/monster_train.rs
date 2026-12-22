@@ -58,6 +58,17 @@ fn numbers(ui: &mut Ui, cx: &mut GameCtx) {
                 if let Some(v) = drag(ui, have, least..=most.max(least), name) {
                     let first = cx.get(&p).and_then(halves).map_or(0.0, |h| h[0]);
                     cx.set(&p, hidden(v as f64, first));
+                    // What it holds can't stay above a lowered maximum.
+                    let holds = match key {
+                        "maxTowerHP" => "towerHP",
+                        "dragonsHoardCap" => "dragonsHoard",
+                        _ => "",
+                    };
+                    if number(cx, holds).is_some_and(|now| now > v) {
+                        let p = format!("/{holds}/_values");
+                        let first = cx.get(&p).and_then(halves).map_or(0.0, |h| h[0]);
+                        cx.set(&p, hidden(v as f64, first));
+                    }
                 }
                 ui.end_row();
             }

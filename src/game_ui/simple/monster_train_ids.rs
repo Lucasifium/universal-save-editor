@@ -291,7 +291,7 @@ pub const CARDS: [(&str, &str, bool); 282] = [
 ];
 
 #[rustfmt::skip]
-pub const CARDS_2: [(&str, &str, bool); 724] = [
+pub const CARDS_2: [(&str, &str, bool); 723] = [
     ("97d18bbe-6fa9-45a4-90a9-5a1d0ea24ca3", "A Fatal Melting", true),
     ("71df734f-cb47-4f8b-a298-d15052e6b396", "Accelerated Incubation", true),
     ("2ffb1e93-357a-4d82-800a-f41524766981", "Acid Shower", true),
@@ -656,7 +656,6 @@ pub const CARDS_2: [(&str, &str, bool); 724] = [
     ("841340c7-76e3-4336-b8a2-41f308a787fb", "Looming Darkshard II", false),
     ("c62f38bc-3b99-4f90-8d32-59a5588466e8", "Looming Darkshard III", false),
     ("7488b439-316c-4a13-8897-90de239b6250", "Lord Fenix", false),
-    ("“I am happy the Exiles escaped and all, but...how? Have the Shardsouls been weakened by the corruption? If so, who knows what else might escape...”—Tales of the Inferno", "Loy Bouttamy", false),
     ("f8b6af14-e819-4bac-94c3-51babb939be9", "Luna Cyclestaff", true),
     ("e9fa09e5-13bd-4826-a8e5-969332cbfbbf", "Lunacy", true),
     ("f6fa19db-cad1-4104-91a7-48098daabe4f", "Lunar Echo", false),

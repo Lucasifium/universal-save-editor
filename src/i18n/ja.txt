@@ -788,6 +788,20 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = AppData\LocalLow\Ved\Megabonk\Saves\CloudDir の stats.json。全プレイの合計です。解放と銀は progression.json にあります。先にゲームを終了してください。
 
+# src/game_ui/simple/specs/part_02.rs
+
+GameSlot_<n>.sav: Lily's level and blight, prayer heals, the spirit upgrade materials and every spirit's level. Add the spirits, relics and abilities you don't have yet.
+= GameSlot_<n>.sav: リリィのレベルとブライト、祈りの回復、霊の強化素材、各霊のレベル。まだ持っていない霊、レリック、アビリティを追加できます。
+
+Tick a spirit, relic or ability and save; Lily has it from then on. Only ones you don't have yet are listed. A new spirit starts at level 1.
+= 霊、レリック、アビリティにチェックを入れて保存すると、リリィが持っている状態になります。まだ持っていないものだけが表示されます。新しい霊はレベル1から始まります。
+
+Stone Tablet Fragments
+= 石板のかけら
+
+Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls, every spirit's level, and any spirit, relic or ability to add
+= ゲーム画面: Lily のレベル、blight (経験値)、祈りによる回復、Stagnant Blight、Furious Blight、Ancient Souls、すべてのスピリットのレベル。霊、レリック、アビリティの追加もできます
+
 # src/game_ui/monster_train.rs
 
 Pyre health
@@ -11506,9 +11520,6 @@ Game.json
 
 GameSave_NN_GD.sav, decrypted for you and encrypted again on save. Gold is the sushi bar's money; Bei buys gear from Duff and Cobra.
 = GameSave_NN_GD.sav。自動で復号され、保存時に再暗号化されます。Goldは寿司バーの資金で、BeiはDuffとCobraから装備を買うのに使います。
-
-GameSlot_<n>.sav: Lily's level and blight, prayer heals, the spirit-upgrade materials and every spirit's level.
-= GameSlot_<n>.sav: リリィのレベルとブライト、祈りの回復、霊の強化素材、各霊のレベル。
 
 GameSpeed
 = GameSpeed
@@ -31780,9 +31791,6 @@ Game screen: Kiryu's money, the hostess club's money and his experience. The sav
 
 Game screen: LV, EXP, gold, HP and the other stats, equipment names, the eight item slots and play time from the save file
 = ゲーム画面: セーブファイルの LV、EXP、ゴールド、HP などのステータス、装備名、8 つのアイテムスロット、プレイ時間
-
-Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls, and every spirit's level
-= ゲーム画面: Lily のレベル、blight (経験値)、祈りによる回復、Stagnant Blight、Furious Blight、Ancient Souls、すべてのスピリットのレベル
 
 Game screen: Lunar coins, coins collected, runs and play time of a profile XML. Unlocks and logbook lists are in the Tree
 = ゲーム画面: プロフィール XML の Lunar coins、集めたコイン、ラン回数、プレイ時間。アンロックとログブックのリストはツリーにあります
