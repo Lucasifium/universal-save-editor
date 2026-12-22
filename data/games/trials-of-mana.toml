@@ -3,7 +3,7 @@ tab = "Party"
 accent = [90, 170, 90]
 kind = "Unreal Engine save (G00SaveDataBase)"
 markers = ["/InventoryListInfo/InventoryList/623/Num", "/CharacterInfo/CharacterParamList"]
-subtitle = '''SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.'''
+subtitle = '''SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, items, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.'''
 tiles = [
     ["Lucre", "/InventoryListInfo/InventoryList/623/Num"],
 ]
@@ -12,6 +12,147 @@ tiles = [
 title = "Party"
 rows = [
     ["Lucre", "/InventoryListInfo/InventoryList/623/Num"],
+]
+
+[[lists]]
+title = "Consumables"
+path = "/InventoryListInfo/InventoryList"
+shape = "records"
+qty_key = "Num"
+names = [
+    ["0", "Candy"],
+    ["1", "Chocolate"],
+    ["2", "Honey Elixir"],
+    ["3", "Faerie Walnut"],
+    ["4", "Medical Herb"],
+    ["5", "Stardust Herb"],
+    ["6", "Cup of Wishes"],
+    ["7", "Magic Rope"],
+    ["8", "Dream Reed"],
+    ["9", "Curious Cookie"],
+    ["10", "Miracle Cookie"],
+    ["11", "Mythic Cookie"],
+    ["12", "Ample Incense"],
+    ["13", "Rich Incense"],
+    ["14", "Opulent Incense"],
+    ["15", "Strength Serum"],
+    ["16", "Stamina Serum"],
+    ["17", "Intellect Serum"],
+    ["18", "Spirit Serum"],
+    ["19", "Luck Serum"],
+    ["20", "Vitality Elixir"],
+    ["21", "Magic Elixir"],
+]
+
+[[lists]]
+title = "Magic items"
+path = "/InventoryListInfo/InventoryList"
+shape = "records"
+qty_key = "Num"
+names = [
+    ["22", "Earth Coin"],
+    ["23", "Gnome Icon"],
+    ["24", "Basilisk Fang"],
+    ["25", "Bulette Scale"],
+    ["26", "Molebear Claw"],
+    ["27", "Storm Coin"],
+    ["28", "Sylphid Icon"],
+    ["29", "Harpy Fang"],
+    ["30", "Bee Eye"],
+    ["31", "Siren Claw"],
+    ["32", "Ice Coin"],
+    ["33", "Undine Icon"],
+    ["34", "Dragon Fang"],
+    ["35", "Sahagin Chip"],
+    ["36", "Slime Eye"],
+    ["37", "Poseidon Claw"],
+    ["38", "Flame Coin"],
+    ["39", "Mando Icon"],
+    ["40", "Lizard Fang"],
+    ["41", "Drake Scale"],
+    ["42", "Batmo Eye"],
+    ["43", "Cerberus Paw"],
+    ["44", "Dark Coin"],
+    ["45", "Shade Icon"],
+    ["46", "Ghost Eye"],
+    ["47", "Specter Eye"],
+    ["48", "Shadow Eye"],
+    ["49", "Demon Claw"],
+    ["50", "Light Coin"],
+    ["51", "Lumina Icon"],
+    ["52", "Poto Oil"],
+    ["53", "Ton Oil"],
+    ["54", "Marmpoto Oil"],
+    ["55", "Parpoto Claw"],
+    ["56", "Moon Coin"],
+    ["57", "Luna Icon"],
+    ["58", "Imp Eye"],
+    ["59", "Chobin Oil"],
+    ["60", "Wolfiend Oil"],
+    ["61", "Succube Claw"],
+    ["62", "Mushboom Eye"],
+    ["63", "Assassineye"],
+    ["64", "Dryad Icon"],
+    ["65", "Tezla Oil"],
+    ["66", "Matango Oil"],
+    ["67", "Crawler Claw"],
+]
+
+[[lists]]
+title = "Throwing items"
+path = "/InventoryListInfo/InventoryList"
+shape = "records"
+qty_key = "Num"
+names = [
+    ["68", "Hand Axe"],
+    ["69", "Shuriken"],
+    ["70", "Dart"],
+    ["71", "Bumpkin"],
+]
+
+[[lists]]
+title = "Class items"
+path = "/InventoryListInfo/InventoryList"
+shape = "records"
+qty_key = "Num"
+names = [
+    ["72", "Knight Tag"],
+    ["73", "Prince Tag"],
+    ["74", "Battler Tag"],
+    ["75", "Duelist Tag"],
+    ["76", "Arcana Book"],
+    ["77", "Esotera Book"],
+    ["78", "Rune Book"],
+    ["79", "Omen Book"],
+    ["80", "Gold Aura"],
+    ["81", "Silver Aura"],
+    ["82", "Death Aura"],
+    ["83", "Mage Aura"],
+    ["84", "Holy Bottle"],
+    ["85", "Salt Bottle"],
+    ["86", "Ash Bottle"],
+    ["87", "Cursed Bottle"],
+    ["88", "Lucky Dice"],
+    ["89", "Wicked Dice"],
+    ["90", "Precise Dice"],
+    ["91", "Dusk Dice"],
+    ["92", "Brisingamen"],
+    ["93", "Evening Star"],
+    ["94", "Dragoon Band"],
+    ["95", "Gleipnir"],
+]
+
+[[lists]]
+title = "Seeds"
+path = "/InventoryListInfo/InventoryList"
+shape = "records"
+qty_key = "Num"
+names = [
+    ["103", "Item Seed"],
+    ["104", "Silver Item Seed"],
+    ["105", "Gold Item Seed"],
+    ["106", "Rainbow Item Seed"],
+    ["107", "??? Seed"],
 ]
 
 [[tables]]
@@ -29,105 +170,4 @@ names = [
 cols = [
     ["Level", "/CharactorParam/Level"],
     ["Total experience", "/PlayerParam/TotalExp"],
-]
-
-[[tables]]
-title = "Items"
-path = "/InventoryListInfo/InventoryList"
-name = ["/ItemType"]
-only = [
-    "EItemType::ITEM_ID_DROP",
-    "EItemType::ITEM_ID_CHOCO",
-    "EItemType::ITEM_ID_HONEY",
-    "EItemType::ITEM_ID_WALNUT",
-    "EItemType::ITEM_ID_PUIPUI",
-    "EItemType::ITEM_ID_STARDUST",
-    "EItemType::ITEM_ID_ANGEL",
-    "EItemType::ITEM_ID_ROPE",
-    "EItemType::ITEM_ID_DREAMING",
-    "EItemType::ITEM_ID_GNOME",
-    "EItemType::ITEM_ID_BULETTE",
-    "EItemType::ITEM_ID_MALLBEAR",
-    "EItemType::ITEM_ID_STORM",
-    "EItemType::ITEM_ID_JINN",
-    "EItemType::ITEM_ID_HARPY",
-    "EItemType::ITEM_ID_ICECOIN",
-    "EItemType::ITEM_ID_UNDINE",
-    "EItemType::ITEM_ID_SAHAGIN",
-    "EItemType::ITEM_ID_SLIME",
-    "EItemType::ITEM_ID_POSIEDON",
-    "EItemType::ITEM_ID_SALAMAND",
-    "EItemType::ITEM_ID_LIZARD",
-    "EItemType::ITEM_ID_DRAKE",
-    "EItemType::ITEM_ID_KERBEROS",
-    "EItemType::ITEM_ID_DARKCOIN",
-    "EItemType::ITEM_ID_SPECTER",
-    "EItemType::ITEM_ID_SHADOW",
-    "EItemType::ITEM_ID_LIGHT",
-    "EItemType::ITEM_ID_PAKKUN",
-    "EItemType::ITEM_ID_MAMAPOTO",
-    "EItemType::ITEM_ID_PAPAPOTO",
-    "EItemType::ITEM_ID_CARMIRA",
-    "EItemType::ITEM_ID_BUGEYE",
-    "EItemType::ITEM_ID_DRYAD",
-    "EItemType::ITEM_ID_GRELL",
-    "EItemType::ITEM_ID_MATANGO",
-    "EItemType::ITEM_ID_CRAWLER",
-    "EItemType::ITEM_ID_HANDAXE",
-    "EItemType::ITEM_ID_DART",
-    "EItemType::ITEM_ID_ITEMSEED_N",
-    "EItemType::ITEM_ID_ITEMSEED_R",
-    "EItemType::ITEM_ID_ITEMSEED_SR",
-    "EItemType::ITEM_ID_ITEMSEED_SSR",
-    "EItemType::ITEM_ID_ITEMSEED_UK",
-]
-names = [
-    ["EItemType::ITEM_ID_DROP", "DROP"],
-    ["EItemType::ITEM_ID_CHOCO", "CHOCO"],
-    ["EItemType::ITEM_ID_HONEY", "HONEY"],
-    ["EItemType::ITEM_ID_WALNUT", "WALNUT"],
-    ["EItemType::ITEM_ID_PUIPUI", "PUIPUI"],
-    ["EItemType::ITEM_ID_STARDUST", "STARDUST"],
-    ["EItemType::ITEM_ID_ANGEL", "ANGEL"],
-    ["EItemType::ITEM_ID_ROPE", "ROPE"],
-    ["EItemType::ITEM_ID_DREAMING", "DREAMING"],
-    ["EItemType::ITEM_ID_GNOME", "GNOME"],
-    ["EItemType::ITEM_ID_BULETTE", "BULETTE"],
-    ["EItemType::ITEM_ID_MALLBEAR", "MALLBEAR"],
-    ["EItemType::ITEM_ID_STORM", "STORM"],
-    ["EItemType::ITEM_ID_JINN", "JINN"],
-    ["EItemType::ITEM_ID_HARPY", "HARPY"],
-    ["EItemType::ITEM_ID_ICECOIN", "ICECOIN"],
-    ["EItemType::ITEM_ID_UNDINE", "UNDINE"],
-    ["EItemType::ITEM_ID_SAHAGIN", "SAHAGIN"],
-    ["EItemType::ITEM_ID_SLIME", "SLIME"],
-    ["EItemType::ITEM_ID_POSIEDON", "POSIEDON"],
-    ["EItemType::ITEM_ID_SALAMAND", "SALAMAND"],
-    ["EItemType::ITEM_ID_LIZARD", "LIZARD"],
-    ["EItemType::ITEM_ID_DRAKE", "DRAKE"],
-    ["EItemType::ITEM_ID_KERBEROS", "KERBEROS"],
-    ["EItemType::ITEM_ID_DARKCOIN", "DARKCOIN"],
-    ["EItemType::ITEM_ID_SPECTER", "SPECTER"],
-    ["EItemType::ITEM_ID_SHADOW", "SHADOW"],
-    ["EItemType::ITEM_ID_LIGHT", "LIGHT"],
-    ["EItemType::ITEM_ID_PAKKUN", "PAKKUN"],
-    ["EItemType::ITEM_ID_MAMAPOTO", "MAMAPOTO"],
-    ["EItemType::ITEM_ID_PAPAPOTO", "PAPAPOTO"],
-    ["EItemType::ITEM_ID_CARMIRA", "CARMIRA"],
-    ["EItemType::ITEM_ID_BUGEYE", "BUGEYE"],
-    ["EItemType::ITEM_ID_DRYAD", "DRYAD"],
-    ["EItemType::ITEM_ID_GRELL", "GRELL"],
-    ["EItemType::ITEM_ID_MATANGO", "MATANGO"],
-    ["EItemType::ITEM_ID_CRAWLER", "CRAWLER"],
-    ["EItemType::ITEM_ID_HANDAXE", "HANDAXE"],
-    ["EItemType::ITEM_ID_DART", "DART"],
-    ["EItemType::ITEM_ID_ITEMSEED_N", "ITEMSEED N"],
-    ["EItemType::ITEM_ID_ITEMSEED_R", "ITEMSEED R"],
-    ["EItemType::ITEM_ID_ITEMSEED_SR", "ITEMSEED SR"],
-    ["EItemType::ITEM_ID_ITEMSEED_SSR", "ITEMSEED SSR"],
-    ["EItemType::ITEM_ID_ITEMSEED_UK", "ITEMSEED UK"],
-]
-cols = [
-    ["Count", "/Num"],
-    ["In the ring menu", "/InRingCommandNum"],
 ]
