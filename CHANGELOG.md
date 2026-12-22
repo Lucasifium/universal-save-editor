@@ -72,6 +72,7 @@
 - Dead Cells: a new screen for runes, Boss Stem Cells, blueprints by name, the Legendary Forge and Boss Rush. It opens saves from 2018 up to the current version.
 - Brotato: a new screen to unlock characters, items, weapons and Danger levels, and to change the run in progress.
 - Vampire Survivors: characters, stages, weapons, Arcanas and relics can be unlocked by name, and golden eggs set for each character.
+- Darkest Dungeon: add and remove quirks, diseases and trinkets by name, lock quirks in, rename heroes and set their level. One click clears everyone's stress or cures every disease.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.
 - Skyrim: raise the perks of all 18 skill trees, without perk points.
 - XCOM 2: move a soldier's weapon or armour to another tier.

@@ -747,6 +747,68 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/game_ui/darkest.rs
+
+A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
+= Добавленная здесь безделушка новая; в поместье всё остаётся. Некоторые может носить только один класс.
+
+Add a disease
+= Добавить болезнь
+
+Add a negative quirk
+= Добавить отрицательную причуду
+
+Add a positive quirk
+= Добавить положительную причуду
+
+Add a trinket
+= Добавить безделушку
+
+Clear all stress
+= Снять весь стресс
+
+Cure all diseases
+= Вылечить все болезни
+
+Diseases
+= Болезни
+
+Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
+= Экран игры: поместье (золото, бюсты, портреты, грамоты, гербы, чертежи, осколки), безделушки, которые добавляются и убираются по названию, и список героев: имя, уровень, опыт решимости, стресс, здоровье, ранг оружия и брони, причуды и болезни (добавить, убрать, закрепить) и надетые безделушки. Откройте persist.estate.json или persist.roster.json; остальные файлы профиля видны во вкладке «Значения»
+
+Hero details
+= Подробнее о герое
+
+Hero {0}
+= Герой {0}
+
+Negative
+= Отрицательные
+
+Positive
+= Положительные
+
+Remove all negative quirks
+= Убрать все отрицательные причуды
+
+Removes every disease from every hero, bar the Crimson Curse.
+= Убирает все болезни у всех героев, кроме Багрового проклятия.
+
+Removes every negative quirk from every hero, locked in or not.
+= Убирает все отрицательные причуды у всех героев, даже закреплённые.
+
+Sets the stress of every hero in the roster to 0.
+= Сбрасывает стресс всех героев списка до 0.
+
+Trinket
+= Безделушка
+
+Trinkets worn by heroes are kept with the heroes, in the roster file. Some can only be worn by one class.
+= Надетые безделушки хранятся вместе с героями, в файле persist.roster.json. Некоторые может носить только один класс.
+
+{0} in the estate's keeping
+= В поместье хранится: {0}
+
 # # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
@@ -3305,9 +3367,6 @@ None match.
 
 None of these codes name “{0}”; they may be for another file in the save folder.
 = Ни один из этих кодов не называет «{0}»; возможно, они относятся к другому файлу в папке сохранений.
-
-None.
-= Нет.
 
 Note: {0}
 = Примечание: {0}
@@ -18696,9 +18755,6 @@ yes
 {0} (start)
 = {0} (начало)
 
-{0} (upgrade level)
-= {0} (уровень улучшения)
-
 {0} ({1} tiles)
 = {0} (плиток: {1})
 
@@ -29429,9 +29485,6 @@ Game screen: the difficulty, each officer's playable flag, life, Musou, attack, 
 
 Game screen: the driver's health, food, water and sleep, the distance driven and the world time, from the .tlds save (a .NET BinaryFormatter file, read and written in place). Checked on a public save
 = Экран игры: здоровье, еда, вода и сон водителя, пройденное расстояние и мировое время из сохранения .tlds (файл .NET BinaryFormatter, чтение и запись на месте). Проверено на публичном сохранении
-
-Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards) how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
-= Экран игры: поместье (золото, бюсты, портреты, акты, гербы, чертежи, осколки), сколько в нём каждой безделушки и предмета поместья, и состав отряда (опыт стойкости, стресс, HP, ранг оружия и брони, уровни улучшения навыков каждого героя), изменяются на месте. Откройте persist.estate.json или persist.roster.json; остальные файлы профиля показываются в «Значениях»
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = Экран игры: переключатель «всё разблокировано», параметры VS и звука, прогресс Гран-при каждого кубка, кубки, выигранные на всех тридцати машинах в каждом классе, время Time Attack (пять мест и лучший круг) на всех двадцати четырёх трассах и время Death Race. Сумма каждого блока пересчитывается при сохранении; сохранения эмулятора .sra и .srm открываются с переставленными словами или без перестановки. Проверено на публичных сохранениях
