@@ -9188,9 +9188,6 @@ Counters the game keeps for this player (captures, dungeons, effigies). Level an
 Country
 = 国家
 
-Counts only; weapons and picto sit in the list at their owned count.
-= 仅数量；武器和Picto按拥有数量列在列表中。
-
 Courage
 = 勇气
 
@@ -9730,9 +9727,6 @@ Each stack of these the colony has on the map, with its position. A stack can't 
 
 Each upgrade level is its own entry.
 = 每个升级等级都是独立条目。
-
-Each weapon you own and the level it has been upgraded to.
-= 您拥有的每件武器及其强化等级。
 
 Earned in all
 = 累计获得
@@ -15634,9 +15628,6 @@ Weaken minions
 
 Weapon elements (fusion materials you own)
 = 武器元素（拥有的融合材料）
-
-Weapon levels
-= 武器等级
 
 Weapon parts
 = 武器零件
@@ -33045,9 +33036,6 @@ Some abilities grow stronger with these totals, such as Frog Drop with frogs cau
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = Gil、技能点、奖牌、每个角色等待入账的经验（通过休息花掉）和物品数量。等级、HP 和属性会显示；游戏根据经验计算它们。
 
-Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
-= Kiryu 和 Majima 的金钱与 CP、不动产和夜总会生意中等待领取的收入，以及难度。
-
 Kiryu's money and the experience he hasn't spent yet.
 = Kiryu 的金钱和尚未花掉的经验。
 
@@ -43070,6 +43058,81 @@ Magic and abilities
 
 Learn all magic
 = 学会全部魔法
+
+Pictos
+= 符文
+
+Hairstyles
+= 发型
+
+Get all pictos
+= 获得全部符文
+
+Adds every picto you don't have, at level 1.
+= 以1级添加你没有的所有符文。
+
+Learn all pictos you have
+= 习得已有的全部符文
+
+Marks the Lumina of each picto you have as learned.
+= 将你拥有的每个符文的流明标记为已习得。
+
+Pick a level for a picto you don't have to add it. A learned picto can be used as a Lumina by everyone.
+= 为没有的符文选择等级即可添加。已习得的符文所有人都能作为流明使用。
+
+Adds every weapon in the open tab that you don't have, at level 1.
+= 以1级添加当前标签页中你没有的所有武器。
+
+Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
+= 为没有的武器选择等级即可添加。武器最高{0}级。
+
+Only the ones you don't have yet are listed.
+= 只列出你还没有的。
+
+Get all outfits
+= 获得全部服装
+
+Get all hairstyles
+= 获得全部发型
+
+Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
+= 桐生和真岛的金钱、CP、物品、武器和装备、四驱车零件、制作材料、陪酒小姐、生意收入和难度。
+
+How many are in the item box, which you can open at a phone booth. Set a number for something you don't have to add it.
+= 物品箱中的数量，可在电话亭打开。给没有的东西填上数量即可添加。
+
+What you add goes into the item box. The ones you already have can't be taken away here.
+= 添加的东西会放进物品箱。已经拥有的不能在这里移除。
+
+Majima's materials for the weapon workshop.
+= 真岛用于武器工坊的材料。
+
+Experience of the hostesses at Majima's cabaret club. The platinum hostesses reach level 40 at 1,800,000, the others level 30 at 800,000. Only the ones you have hired are listed.
+= 真岛夜总会陪酒小姐的经验值。白金级在1,800,000时达到40级，其他在800,000时达到30级。只列出已雇用的。
+
+Raises every material for the weapon workshop to 999, the most Majima keeps of each, and adds the ones he doesn't have.
+= 将武器工坊的每种材料提升到999（真岛每种最多持有的数量），并添加他没有的材料。
+
+Get all weapons
+= 获得全部武器
+
+Get all gear
+= 获得全部装备
+
+Get all rods and darts
+= 获得全部鱼竿和飞镖
+
+Get all parts
+= 获得全部零件
+
+Fishing rods and darts
+= 鱼竿和飞镖
+
+Pocket circuit
+= 四驱车
+
+Hostesses
+= 陪酒小姐
 
 Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
 = 文件中每个已保存游戏的 Gil、道具、队伍记录以及各角色的等级、经验、HP/MP、基础属性和能力。读取画面有自己的摘要，会在你下次于游戏中保存时更新。

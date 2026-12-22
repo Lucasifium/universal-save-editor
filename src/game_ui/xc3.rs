@@ -81,6 +81,46 @@ pub fn ff13(ui: &mut Ui, cx: &mut GameCtx) {
     }
 }
 
+/// Yakuza 0: what each man owns, the pocket circuit parts, the weapon materials and the hostesses.
+pub fn yakuza0(ui: &mut Ui, cx: &mut GameCtx) {
+    const MEN: [&str; 2] = ["Kiryu", "Majima"];
+    if cx.get("/Items").is_none() {
+        return;
+    }
+    let men = MEN.map(String::from);
+    panel(ui, tr("Items"), |ui| {
+        let who = MEN[name_tabs(ui, "y0_items", &men).min(1)];
+        let about = tr("How many are in the item box, which you can open at a phone booth. Set a number for something you don't have to add it.");
+        group(ui, cx, "y0_items", &format!("/Items/{who}"), about);
+    });
+    for (key, title, all) in [
+        ("Weapons", tr("Weapons"), tr("Get all weapons")),
+        ("Gear", tr("Gear"), tr("Get all gear")),
+        ("Fishing rods and darts", tr("Fishing rods and darts"), tr("Get all rods and darts")),
+    ] {
+        panel(ui, title, |ui| {
+            let who = MEN[name_tabs(ui, &format!("y0_{key}"), &men).min(1)];
+            super::ff12::ticks(ui, cx, &format!("/{key}/{who}"), all);
+            if key != "Fishing rods and darts" {
+                ui.weak(tr("What you add goes into the item box. The ones you already have can't be taken away here."));
+            }
+        });
+    }
+    panel(ui, tr("Pocket circuit"), |ui| super::ff12::ticks(ui, cx, "/Pocket circuit", tr("Get all parts")));
+    if cx.get("/Crafting materials").is_some() {
+        panel(ui, tr("Crafting materials"), |ui| {
+            super::crafting::offer(super::Game::Yakuza0, ui, cx);
+            group(ui, cx, "y0_materials", "/Crafting materials", tr("Majima's materials for the weapon workshop."));
+        });
+    }
+    if cx.get("/Hostesses").is_some() {
+        panel(ui, tr("Hostesses"), |ui| {
+            let about = tr("Experience of the hostesses at Majima's cabaret club. The platinum hostesses reach level 40 at 1,800,000, the others level 30 at 800,000. Only the ones you have hired are listed.");
+            group(ui, cx, "y0_hostesses", "/Hostesses", about);
+        });
+    }
+}
+
 /// NieR Replicant: a panel for each kind of thing carried, with a tab for each used slot.
 pub fn replicant(ui: &mut Ui, cx: &mut GameCtx) {
     let Some(Value::Object(m)) = cx.get("") else { return };
