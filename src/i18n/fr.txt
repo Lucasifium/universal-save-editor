@@ -40862,6 +40862,12 @@ Magic and abilities
 Learn all magic
 = Apprendre toute la magie
 
+Add a plain one with four empty slots
+= Ajouter une pièce simple avec quatre emplacements vides
+
+Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed.
+= Enregistrez après l'ajout et la pièce rejoint la liste, prête à recevoir des capacités. L'équipement de Seymour et des chimères n'est pas affiché.
+
 Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
 = Choisissez un niveau pour une pièce que vous n'avez pas afin de l'ajouter. Si vous en avez plusieurs identiques, la meilleure est affichée.
 

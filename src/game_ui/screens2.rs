@@ -2952,7 +2952,7 @@ pub fn ffx(ui: &mut Ui, cx: &mut GameCtx) {
         "Base evasion", "Base accuracy",
     ];
     const GROW: [&str; 4] = ["AP", "Sphere levels", "Overdrive gauge", "Overdrive mode"];
-    let pages = ["Party".to_string(), "Abilities".into(), "Overdrives".into(), "Items".into(), "Monster Arena".into()];
+    let pages = ["Party".to_string(), "Abilities".into(), "Overdrives".into(), "Items".into(), "Equipment".into(), "Monster Arena".into()];
     match super::pages(ui, "ffx_tab", &pages) {
         0 => {
             for group in ["Characters", "Aeons"] {
@@ -3035,6 +3035,7 @@ pub fn ffx(ui: &mut Ui, cx: &mut GameCtx) {
                 });
             }
         }
+        4 => ffx_gear(ui, cx),
         _ => {
             panel(ui, "Monster Arena", |ui| {
                 let regions = keys_of(cx, "/Monster Arena");
@@ -3057,6 +3058,63 @@ pub fn ffx(ui: &mut Ui, cx: &mut GameCtx) {
             });
         }
     }
+}
+
+/// Final Fantasy X: one party member's weapons and armor, with their slots and abilities.
+fn ffx_gear(ui: &mut Ui, cx: &mut GameCtx) {
+    let who = keys_of(cx, "/Add equipment");
+    let who = if who.is_empty() { keys_of(cx, "/Equipment") } else { who };
+    if who.is_empty() {
+        return;
+    }
+    panel(ui, "Equipment", |ui| {
+        let who = &who[super::name_tabs(ui, "ffx_gear_who", &who).min(who.len() - 1)];
+        for kind in ["Weapons", "Armor"] {
+            ui.add_space(6.0);
+            ui.strong(crate::i18n::tr_any(kind));
+            let base = format!("/Equipment/{who}/{kind}");
+            let pieces = keys_of(cx, &base);
+            egui::ScrollArea::horizontal().id_salt(("ffx_gear_s", kind)).show(ui, |ui| {
+                egui::Grid::new(("ffx_gear", who, kind)).num_columns(6).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
+                    ui.label("");
+                    ui.strong(tr("Slots"));
+                    for n in 1..5 {
+                        ui.strong(trf("Ability {0}", &[&n]));
+                    }
+                    ui.end_row();
+                    for piece in &pieces {
+                        let p = join(&base, piece);
+                        ui.horizontal(|ui| {
+                            let (slot, name) = piece.split_once(' ').unwrap_or(("", piece));
+                            ui.weak(slot); // i18n-ok: a number
+                            ui.label(name); // i18n-ok: a name or value from the save, or already translated
+                            if cx.flag(&join(&p, "Worn")) {
+                                ui.weak(tr("Equipped"));
+                            }
+                        });
+                        cx.compact(ui, &join(&p, "Slots"), 40.0);
+                        for n in 1..5 {
+                            cx.compact(ui, &join(&p, &format!("Ability {n}")), 180.0);
+                        }
+                        // A piece needs a slot for each ability it carries.
+                        let used = (1..5).filter(|n| cx.text(&join(&p, &format!("Ability {n}"))).is_some_and(|t| t != "Empty")).count();
+                        if cx.modified(&p) && cx.num(&join(&p, "Slots")).is_some_and(|s| s < used as f64) {
+                            cx.set(&join(&p, "Slots"), Value::from(used));
+                        }
+                        ui.end_row();
+                    }
+                });
+            });
+            let add = format!("/Add equipment/{who}/{}", kind.trim_end_matches('s'));
+            if cx.get(&add).is_some() {
+                ui.horizontal(|ui| {
+                    ui.label(tr("Add a plain one with four empty slots"));
+                    cx.compact(ui, &add, 130.0);
+                });
+            }
+        }
+        ui.weak(tr("Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed."));
+    });
 }
 
 /// Chips for on/off records grouped as `base/<who>/<name>` or `base/<who>/<group>/<name>`.

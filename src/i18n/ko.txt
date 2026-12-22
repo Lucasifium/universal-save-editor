@@ -40866,6 +40866,12 @@ Magic and abilities
 Learn all magic
 = 모든 마법 습득
 
+Add a plain one with four empty slots
+= 빈 슬롯이 네 개인 기본 장비 추가
+
+Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed.
+= 추가한 뒤 저장하면 목록에 나타나 어빌리티를 붙일 수 있습니다. 시모어와 소환수의 장비는 표시되지 않습니다.
+
 Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
 = 없는 장비는 레벨을 고르면 추가됩니다. 같은 종류가 여러 개 있으면 가장 좋은 것이 표시됩니다.
 

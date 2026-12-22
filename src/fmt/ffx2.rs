@@ -135,6 +135,17 @@ mod ffx {
     pub const ITEM_COUNTS: usize = 0x410C;
     pub const KEY_ITEMS: usize = 0x44CC;
     pub const MONSTERS: usize = 0x424C;
+    /// Weapons and armor: 200 records of 22 bytes, laid out as the community's save notes say and
+    /// as every public save checked has them. +0 name (u16, 0x5000 and up), +2 in use, +3 a mark
+    /// for story pieces, +4 whose it is, +5 weapon or armor, +6 who wears it (0xFF nobody),
+    /// +8 how it hits, +11 ability slots, +12 the look (u16), +14 four abilities (u16).
+    pub const GEAR: usize = 0x44DC;
+    pub const GEAR_SLOTS: usize = 200;
+    pub const GEAR_LEN: usize = 22;
+    /// The plain weapon's and armor's look (the low byte) for each of the seven party members.
+    pub const LOOKS: [[u8; 2]; 7] = [[0x02, 0x42], [0x0B, 0x47], [0x15, 0x4C], [0x1F, 0x50], [0x29, 0x55], [0x33, 0x5A], [0x3D, 0x5F]];
+    /// "No ability" in one of the four places.
+    pub const NO_ABILITY: u64 = 0xFF;
     /// Rows of the names table that start with `tag` (tab-separated; see data/ffx.txt).
     pub fn table(tag: char) -> impl Iterator<Item = Vec<&'static str>> {
         include_str!("data/ffx.txt").lines().filter(move |l| l.starts_with(tag)).map(|l| l.split('\t').collect())
@@ -158,6 +169,66 @@ fn fix_ffx(out: &mut Vec<u8>) {
     let s = ffx_sum(out).to_le_bytes();
     out[ffx::CRC_AT..ffx::CRC_AT + 2].copy_from_slice(&s);
     out[0x1A..0x1C].copy_from_slice(&s);
+}
+
+/// The party's weapons and armor with their ability slots, and a plain piece to add for each.
+fn ffx_gear(b: &mut Builder, d: &[u8]) {
+    let names: Vec<Vec<&str>> = ffx::table('E').collect();
+    let abilities = |armor: bool| {
+        let not = if armor { "W" } else { "A" };
+        let mut v = vec![("Empty".to_string(), ffx::NO_ABILITY)];
+        v.extend(ffx::table('U').filter(|l| l[3] != not).map(|l| (l[2].to_string(), 0x8000 + l[1].parse::<u64>().unwrap_or(0))));
+        v.sort_by(|a, b| (a.1 != ffx::NO_ABILITY, &a.0).cmp(&(b.1 != ffx::NO_ABILITY, &b.0)));
+        super::fields::Choices::new(&v)
+    };
+    let abilities = [abilities(false), abilities(true)];
+    let mut free = 0;
+    for i in 0..ffx::GEAR_SLOTS {
+        let at = ffx::GEAR + ffx::GEAR_LEN * i;
+        let r = &d[at..at + ffx::GEAR_LEN];
+        if r[2] & 1 == 0 {
+            free += 1;
+            continue;
+        }
+        let (who, armor) = (usize::from(r[4]), usize::from(r[5]));
+        // Seymour's and the aeons' own gear is left alone.
+        if who >= 7 || armor > 1 {
+            continue;
+        }
+        let group = ["Weapons", "Armor"][armor];
+        let named = names.iter().find(|l| r[1] == 0x50 && l[1] == r[0].to_string()).map_or("-", |l| l[2 + who]);
+        // Always with its place in the list, so that a new piece never renames the others.
+        let name = format!("{:03} {named}", i + 1);
+        let mut path = ["Equipment", ffx::NAMES[who], group, &name, "Slots"];
+        b.ranged(&path, at + 11, Kind::U8, 0, 4);
+        path[4] = "Worn";
+        b.info(&path, usize::from(r[6]) == who);
+        for (n, key) in ["Ability 1", "Ability 2", "Ability 3", "Ability 4"].into_iter().enumerate() {
+            path[4] = key;
+            if b.pick_from(&path, at + 14 + 2 * n, Kind::U16, &abilities[armor]).is_none() {
+                b.info(&path, format!("{:04X}", u16::from_le_bytes([r[14 + 2 * n], r[15 + 2 * n]])));
+            }
+        }
+    }
+    if free > 0 {
+        for (who, name) in ffx::NAMES.iter().enumerate().take(7).filter(|(c, _)| d[ffx::CHARS + 0x94 * c + 0x20..][..4] != [0; 4]) {
+            for (armor, kind) in ["Weapon", "Armor"].into_iter().enumerate() {
+                b.option(&["Add equipment", name, kind], vec!["Don't add".into(), "Add".into()], format!("{who} {armor}"));
+            }
+        }
+    }
+}
+
+/// Adds the plain weapons and armor asked for, with four free slots and worn by nobody.
+fn add_ffx_gear(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
+    for (tag, _) in chosen.iter().filter(|c| c.1 == "Add") {
+        let (who, armor) = tag.split_once(' ').and_then(|(w, a)| Some((w.parse::<usize>().ok()?, a.parse::<usize>().ok()?))).ok_or("bad request")?;
+        let at = (0..ffx::GEAR_SLOTS).map(|i| ffx::GEAR + ffx::GEAR_LEN * i).find(|at| out[at + 2] & 1 == 0).ok_or("All 200 places for weapons and armor are taken. Sell something in the game first.")?;
+        let name = [0x46, 0x9D][armor];
+        let r = [name, 0x50, 1, 0, who as u8, armor as u8, 0xFF, 0, 1, 16, 3, 4, ffx::LOOKS[who][armor], 0x40, 0xFF, 0, 0xFF, 0, 0xFF, 0, 0xFF, 0];
+        out[at..at + ffx::GEAR_LEN].copy_from_slice(&r);
+    }
+    Ok(())
 }
 
 pub fn parse_ffx(d: &[u8]) -> Result<TreeDoc, String> {
@@ -218,6 +289,7 @@ pub fn parse_ffx(d: &[u8]) -> Result<TreeDoc, String> {
         b.pick(&["Items", &slot, "Item"], ffx::ITEM_IDS + 2 * i, Kind::U16, &items);
         b.ranged(&["Items", &slot, "Count"], ffx::ITEM_COUNTS + i, Kind::U8, 0, 99);
     }
+    ffx_gear(&mut b, d);
     for l in ffx::table('K') {
         let i = l[1].parse::<usize>().unwrap_or(0);
         // The Al Bhed primers are counted in two more places, so they are left alone.
@@ -230,7 +302,7 @@ pub fn parse_ffx(d: &[u8]) -> Result<TreeDoc, String> {
         let i = l[1].parse::<usize>().unwrap_or(0);
         b.ranged(&["Monster Arena", l[2], l[3]], ffx::MONSTERS + i, Kind::U8, 0, l[4].parse().unwrap_or(10));
     }
-    Ok(b.finish("Final Fantasy X save", Checksum::Custom(fix_ffx)).with_note(
+    Ok(b.finish_with("Final Fantasy X save", Checksum::Custom(fix_ffx), Some(add_ffx_gear)).with_note(
         crate::i18n::tx("Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. \
          The checksum is updated when you save."),
     ))
@@ -286,6 +358,72 @@ mod tests {
         assert_eq!(out[0x7B80 + 3], 99);
         assert_eq!(out[DRESS + 28], 1);
         assert_eq!(out[GRIDS], 0b11);
+    }
+
+    #[test]
+    fn ffx_gear_takes_abilities_and_new_pieces() {
+        let mut d = vec![0u8; ffx::LEN];
+        for c in 0..7 {
+            d[ffx::CHARS + 0x94 * c + 0x20] = 100;
+        }
+        let rec = |i: usize| ffx::GEAR + ffx::GEAR_LEN * i;
+        d[rec(0)..rec(1)].copy_from_slice(&[0x37, 0x50, 1, 0, 3, 0, 3, 0, 1, 16, 3, 2, 0x1F, 0x40, 0, 0x80, 0x0B, 0x80, 0xFF, 0, 0xFF, 0]);
+        d[rec(1)..rec(2)].copy_from_slice(&[0, 0, 1, 7, 8, 0, 8, 0, 1, 16, 3, 4, 0, 0, 0x7B, 0x80, 0xFF, 0, 0xFF, 0, 0xFF, 0]);
+        fix_ffx(&mut d);
+        let mut t = parse_ffx(&d).unwrap();
+        assert_eq!(t.to_bytes().unwrap(), d);
+        let spear = t.view.pointer("/Equipment/Kimahri/Weapons").unwrap().as_object().unwrap().keys().next().unwrap().clone();
+        let at = |k: &str| format!("/Equipment/Kimahri/Weapons/{spear}/{k}");
+        assert_eq!(t.view.pointer(&at("Ability 1")).unwrap(), "Sensor");
+        assert!(t.set(&at("Ability 3"), "Ribbon".into()).is_err(), "armor only");
+        t.set(&at("Ability 3"), "Break Damage Limit".into()).unwrap();
+        t.set(&at("Slots"), 3.into()).unwrap();
+        t.set("/Add equipment/Rikku/Armor", "Add".into()).unwrap();
+        let out = t.to_bytes().unwrap();
+        assert!(looks_ffx(&out));
+        assert_eq!(&out[rec(0) + 11..rec(1)], &[3, 0x1F, 0x40, 0, 0x80, 0x0B, 0x80, 0x19, 0x80, 0xFF, 0]);
+        assert_eq!(out[rec(1)..rec(2)], d[rec(1)..rec(2)]);
+        let mut back = parse_ffx(&out).unwrap();
+        // A second one goes in the first free place and leaves the first one's row as it was.
+        back.set("/Equipment/Rikku/Armor/003 Targe/Ability 1", "Ribbon".into()).unwrap();
+        let mut out = back.to_bytes().unwrap();
+        out.copy_within(rec(2)..rec(3), rec(5));
+        out[rec(2)..rec(3)].copy_from_slice(&d[rec(2)..rec(3)]);
+        fix_ffx(&mut out);
+        let mut two = parse_ffx(&out).unwrap();
+        two.set("/Add equipment/Rikku/Armor", "Add".into()).unwrap();
+        let two = parse_ffx(&two.to_bytes().unwrap()).unwrap();
+        assert_eq!(two.view.pointer("/Equipment/Rikku/Armor/006 Targe/Ability 1").unwrap(), "Ribbon");
+        assert_eq!(two.view.pointer("/Equipment/Rikku/Armor/003 Targe/Ability 1").unwrap(), "Empty");
+        let back = parse_ffx(&parse_ffx(&d).map(|mut t| { t.set("/Add equipment/Rikku/Armor", "Add".into()).unwrap(); t.to_bytes().unwrap() }).unwrap()).unwrap();
+        assert_eq!(back.view.pointer("/Equipment/Rikku/Armor/003 Targe/Slots").unwrap(), 4);
+        // Every name row covers the seven party members and every ability has a kind.
+        assert!(ffx::table('E').all(|l| l.len() == 9) && ffx::table('U').all(|l| l.len() == 4));
+    }
+
+    #[test]
+    #[ignore = "needs saves in USE_FFX_SAVES"]
+    fn real_ffx_gear() {
+        for f in std::fs::read_dir(std::env::var("USE_FFX_SAVES").unwrap()).unwrap() {
+            let d = std::fs::read(f.unwrap().path()).unwrap();
+            let mut t = parse_ffx(&d).unwrap();
+            assert_eq!(t.to_bytes().unwrap(), d);
+            let (mut n, mut odd) = (0, 0);
+            for (who, kinds) in t.view["Equipment"].as_object().unwrap().clone() {
+                for (kind, pieces) in kinds.as_object().unwrap() {
+                    for name in pieces.as_object().unwrap().keys() {
+                        let p = format!("/Equipment/{who}/{kind}/{}", crate::json_view::pointer_escape(name));
+                        n += 1;
+                        odd += usize::from(name.ends_with('-')) + (1..5).filter(|i| !t.editable.contains_key(&format!("{p}/Ability {i}"))).count();
+                        t.set(&format!("{p}/Ability 4"), if kind == "Armor" { "Ribbon" } else { "Break Damage Limit" }.into()).unwrap();
+                        t.set(&format!("{p}/Slots"), 4.into()).unwrap();
+                    }
+                }
+            }
+            let out = t.to_bytes().unwrap();
+            assert_eq!(*parse_ffx(&out).unwrap().view, *t.view);
+            println!("{n} pieces, {odd} not understood, {} bytes changed", d.iter().zip(&out).filter(|(a, b)| a != b).count());
+        }
     }
 
     #[test]

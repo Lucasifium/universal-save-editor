@@ -40863,6 +40863,12 @@ Magic and abilities
 Learn all magic
 = Alle Zauber lernen
 
+Add a plain one with four empty slots
+= Ein einfaches Stück mit vier leeren Slots hinzufügen
+
+Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed.
+= Speichere nach dem Hinzufügen, dann erscheint das Stück in der Liste und kann Fähigkeiten bekommen. Die Ausrüstung von Seymour und den Bestia wird nicht aufgeführt.
+
 Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
 = Wähle für ein Stück, das du nicht hast, eine Stufe, um es hinzuzufügen. Hast du mehrere der gleichen Art, wird das beste angezeigt.
 

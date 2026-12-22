@@ -40861,6 +40861,12 @@ Magic and abilities
 Learn all magic
 = Выучить всю магию
 
+Add a plain one with four empty slots
+= Добавить простой предмет с четырьмя пустыми ячейками
+
+Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed.
+= После добавления сохраните файл, и предмет появится в списке, готовый к способностям. Снаряжение Сеймура и эонов не показано.
+
 Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
 = Выберите уровень для предмета, которого у вас нет, чтобы добавить его. Если одинаковых несколько, показан лучший.
 

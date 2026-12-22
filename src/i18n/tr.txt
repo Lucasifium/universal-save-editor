@@ -40861,6 +40861,12 @@ Magic and abilities
 Learn all magic
 = Tüm büyüleri öğren
 
+Add a plain one with four empty slots
+= Dört boş yuvalı sade bir parça ekle
+
+Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed.
+= Bir parça ekledikten sonra kaydedin; parça listeye girer ve yetenek almaya hazır olur. Seymour'un ve aeonların donanımı listelenmez.
+
 Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
 = Sizde olmayan bir parçayı eklemek için ona bir seviye seçin. Aynı türden birkaç tane varsa en iyisi gösterilir.
 

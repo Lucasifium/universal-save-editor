@@ -40851,6 +40851,12 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+Add a plain one with four empty slots
+= 空きスロットが4つある基本装備を追加
+
+Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed.
+= 追加したあとに保存すると一覧に表示され、アビリティを付けられます。シーモアと召喚獣の装備は表示されません。
+
 Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
 = 持っていない装備はレベルを選ぶと追加されます。同じ種類を複数持っている場合は、一番良いものが表示されます。
 

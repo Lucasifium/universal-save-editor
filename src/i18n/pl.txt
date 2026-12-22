@@ -40864,6 +40864,12 @@ Magic and abilities
 Learn all magic
 = Naucz całej magii
 
+Add a plain one with four empty slots
+= Dodaj zwykłą sztukę z czterema pustymi miejscami
+
+Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed.
+= Po dodaniu zapisz plik, a sztuka pojawi się na liście, gotowa na umiejętności. Wyposażenie Seymoura i eonów nie jest pokazane.
+
 Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
 = Wybierz poziom dla sztuki, której nie masz, aby ją dodać. Jeśli masz kilka takich samych, pokazana jest najlepsza.
 

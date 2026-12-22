@@ -40856,6 +40856,12 @@ Magic and abilities
 Learn all magic
 = 學會全部魔法
 
+Add a plain one with four empty slots
+= 新增一件帶四個空槽的普通裝備
+
+Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed.
+= 新增後儲存，該裝備就會出現在清單中，可以設定能力。西摩和召喚獸的裝備不會列出。
+
 Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
 = 為尚未擁有的裝備選擇等級即可新增。同類裝備有多件時，顯示最好的一件。
 
