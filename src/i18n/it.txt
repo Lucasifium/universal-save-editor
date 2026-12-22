@@ -1103,6 +1103,88 @@ Aspects
 Newer additions
 = Aggiunte più recenti
 
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Mazzo di Kaycee's Mod
+
+Act 1
+= Atto 1
+
+Act 1 deck
+= Mazzo dell'atto 1
+
+Act 2 collection
+= Collezione dell'atto 2
+
+Act 2 deck
+= Mazzo dell'atto 2
+
+Act 3
+= Atto 3
+
+Act 3 currency
+= Valuta dell'atto 3
+
+Act 3 deck
+= Mazzo dell'atto 3
+
+Add a sigil
+= Aggiungi un sigillo
+
+Add an item
+= Aggiungi un oggetto
+
+Added health
+= Salute aggiunta
+
+Added power
+= Potenza aggiunta
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= Potenza, salute e sigilli aggiunti sono ciò che una carta ha ottenuto ai falò, alle pietre sacrificali e simili.
+
+Added sigils
+= Sigilli aggiunti
+
+Adds one of each card you don't have yet to the act 2 collection.
+= Aggiunge alla collezione dell'atto 2 una copia di ogni carta che non hai ancora.
+
+Bounty
+= Taglia
+
+Cards
+= Carte
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= Schermata di gioco: i mazzi degli atti 1, 2 e 3 e di Kaycee's Mod, con ogni carta scelta per nome; potenza, salute e sigilli aggiunti a una carta; oggetti, valuta e vite; e la collezione di carte dell'atto 2
+
+Get every act 2 card
+= Ottieni tutte le carte dell'atto 2
+
+Pelts
+= Pellicce
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= Il mazzo mantiene le sue 20 carte. Una carta che inserisci viene aggiunta anche alla collezione.
+
+This card is in the act 2 deck.
+= Questa carta è nel mazzo dell'atto 2.
+
+{0} cards
+= {0} carte
+
 # src/game_ui/noita.rs
 
 A full flask or pouch holds 1000.
@@ -13658,9 +13740,6 @@ e.g. Smithing
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. Il salvataggio viene decifrato per essere modificato e cifrato di nuovo al salvataggio. Il Gil arriva fino a 9.999.999; oggetti e componenti fino a 99. PV, forza e magia sono i valori propri del personaggio, senza armi né accessori.
 
-Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
-= Porta a 99, il massimo del gioco, ogni componente e catalizzatore che hai già. Oggetti e oggetti chiave restano invariati.
-
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = generalprogress.bepis nella cartella dello slot di salvataggio. Ogni variante di arma vale 1 se posseduta e 0 se non lo è; i file dei livelli (lvlNprogress.bepis) contengono ranghi e segreti.
 
@@ -26061,9 +26140,6 @@ Zeni
 Cabin
 = Cabina
 
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= SaveFile.gwsave da %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption. I valori grezzi del salvataggio vengono mostrati con nomi inventati e riscritti così com'erano. Chiudi prima il gioco e conserva una copia.
-
 Act 1 currency
 = Valuta dell'Atto 1
 
@@ -28763,9 +28839,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = Schermata del gioco: livello ed esperienza dell'account, grado, difficoltà, e livello ed esperienza di ogni classe e arma. Il gioco scrive ogni byte del salvataggio diminuito di uno; ciò viene annullato e rifatto, e il resto (cosmetici, mod, contatori delle sfide) si apre per la modifica nell'Albero. Verificato su un salvataggio pubblico
 
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= Schermata del gioco: valuta e vite dell'atto 1, oro e pacchetti aperti dell'atto 2, tempo di gioco. I valori grezzi del salvataggio vengono mostrati con nomi inventati e riscritti com'erano. Verificato su un salvataggio pubblico
-
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = Schermata del gioco: antimateria, punti infinito, punti eternità, macchine della realtà e i contatori dietro di essi (galassie, potenziamenti, replicanti, dilatazione, punti vantaggio). Apre il testo da Opzioni > Salvataggio > Esporta salvataggio come file (formati PC e mobile). Verificato su salvataggi di esempio pubblici
 
@@ -29063,9 +29136,6 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves
 = Schermata del gioco: gil, progressione della storia e record di Triple Triad, esperienza, PV e bonus alle statistiche del gruppo, ogni magia in scorta, i Guardian Force (esperienza, PV, ottenuti), tutti i 198 slot della borsa e la quantità di ogni carta Triple Triad. Il CRC del salvataggio viene riscritto. Verificato su salvataggi pubblici
-
-Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves
-= Schermata del gioco: gil, PC, PV, forza e magia di ogni membro del gruppo, e quantità di oggetti e componenti con un pulsante per massimizzare i materiali di creazione. Il salvataggio viene decifrato, modificato e cifrato di nuovo, con il checksum riscritto. Verificato su salvataggi pubblici
 
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves
 = Schermata del gioco: oro e monete, livello, esperienza, PV, PM, PA, attributi, equipaggiamento e condizioni di ogni membro del gruppo, e la scorta di ogni oggetto, arma, armatura, accessorio, uovo di mana e oggetto di valore. Verificato su salvataggi pubblici
@@ -40908,6 +40978,15 @@ Magic and abilities
 
 Learn all magic
 = Impara tutte le magie
+
+Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
+= Scegli un livello per un pezzo che non hai per aggiungerlo. Se ne hai più di uno uguale, viene mostrato il migliore.
+
+Abilities of roles this character doesn't have yet are left out.
+= Le abilità dei ruoli che questo personaggio non ha ancora non sono elencate.
+
+Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.
+= Porta a 99, il massimo del gioco, ogni componente e catalizzatore e aggiunge quelli che non hai. Oggetti e oggetti chiave restano invariati.
 
 A save slot of KHBbSFM_WW.png (PC).
 = Uno slot di KHBbSFM_WW.png (PC).

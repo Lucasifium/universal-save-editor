@@ -1103,6 +1103,88 @@ Aspects
 Newer additions
 = 최근 추가된 항목
 
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Kaycee's Mod 덱
+
+Act 1
+= 1막
+
+Act 1 deck
+= 1막 덱
+
+Act 2 collection
+= 2막 수집품
+
+Act 2 deck
+= 2막 덱
+
+Act 3
+= 3막
+
+Act 3 currency
+= 3막 화폐
+
+Act 3 deck
+= 3막 덱
+
+Add a sigil
+= 인장 추가
+
+Add an item
+= 아이템 추가
+
+Added health
+= 추가 체력
+
+Added power
+= 추가 공격력
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= 추가 공격력, 체력, 인장은 카드가 모닥불이나 희생의 돌 등에서 얻은 것입니다.
+
+Added sigils
+= 추가 인장
+
+Adds one of each card you don't have yet to the act 2 collection.
+= 아직 없는 카드를 한 장씩 2막 수집품에 추가합니다.
+
+Bounty
+= 현상금
+
+Cards
+= 카드
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= 게임 화면: 1, 2, 3막과 Kaycee's Mod의 덱(카드를 이름으로 선택), 카드에 추가한 공격력과 체력과 인장, 아이템, 화폐, 목숨, 2막 카드 수집품
+
+Get every act 2 card
+= 2막 카드 모두 얻기
+
+Pelts
+= 모피
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= 덱은 20장을 유지합니다. 바꿔 넣은 카드는 수집품에도 추가됩니다.
+
+This card is in the act 2 deck.
+= 이 카드는 2막 덱에 들어 있습니다.
+
+{0} cards
+= 카드 {0}장
+
 # src/game_ui/noita.rs
 
 A full flask or pouch holds 1000.
@@ -13658,9 +13740,6 @@ e.g. Smithing
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat입니다. 세이브는 편집을 위해 복호화되고 저장할 때 다시 암호화됩니다. 길은 최대 9,999,999, 아이템과 소재는 최대 99까지 올릴 수 있습니다. HP, 힘, 마력은 무기와 액세서리를 뺀 캐릭터 자체 수치입니다.
 
-Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
-= 이미 가진 모든 소재와 촉매를 게임의 한도인 99로 올립니다. 아이템과 중요한 물건은 그대로 둡니다.
-
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = 세이브 슬롯 폴더의 generalprogress.bepis입니다. 각 무기 종류는 보유 시 1, 미보유 시 0이며, 레벨 파일(lvlNprogress.bepis)에 랭크와 비밀이 들어 있습니다.
 
@@ -26061,9 +26140,6 @@ Zeni
 Cabin
 = 오두막
 
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption의 SaveFile.gwsave입니다. 세이브의 원시 값이 임의로 붙인 이름과 함께 표시되며 원래 그대로 다시 기록됩니다. 먼저 게임을 종료하고 사본을 보관하십시오.
-
 Act 1 currency
 = Act 1 화폐
 
@@ -28763,9 +28839,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = 게임 화면: 계정 레벨과 경험치, 계급, 난이도, 모든 클래스와 무기의 레벨 및 경험치. 게임은 세이브의 모든 바이트를 1씩 낮춰 기록하는데, 이를 되돌렸다가 다시 적용하며 나머지(치장품, 모드, 도전 카운터)는 트리 편집용으로 열립니다. 공개 세이브로 확인했습니다
 
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= 게임 화면: 1막 재화와 목숨, 2막 골드와 개봉한 팩, 플레이 시간. 세이브의 날것 값은 임의로 붙인 이름으로 표시되며 원래대로 다시 기록됩니다. 공개 세이브로 확인했습니다
-
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = 게임 화면: 반물질, 무한 포인트, 영원 포인트, 현실 기계, 그리고 그 배후의 카운터(은하, 부스트, replicanti, 확장, 퍽 포인트). Options > Saving > Export save as file의 텍스트를 엽니다(PC 및 모바일 형식). 공개 샘플 세이브로 확인했습니다
 
@@ -29063,9 +29136,6 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves
 = 게임 화면: gil, 스토리 진행도와 Triple Triad 기록, 파티의 경험치, HP, 능력치 보너스, 보유한 모든 마법, Guardian Forces(경험치, HP, 획득 여부), 198개 가방 슬롯 전체와 각 Triple Triad 카드의 수량. 세이브의 CRC는 다시 기록됩니다. 공개 세이브로 확인했습니다
-
-Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves
-= 게임 화면: 길, 파티원별 CP, HP, 힘, 마력, 아이템과 소재 개수(제작 재료 최대 버튼 포함). 세이브는 복호화, 편집 후 다시 암호화하며 체크섬을 다시 기록합니다. 공개 세이브로 확인했습니다
 
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves
 = 게임 화면: 골드와 코인, 각 파티원의 레벨, 경험치, HP, MP, SP, 속성, 장비, 상태, 그리고 모든 아이템, 무기, 방어구, 액세서리, mana egg, 귀중품의 재고. 공개 세이브로 확인했습니다
@@ -40910,6 +40980,15 @@ Magic and abilities
 
 Learn all magic
 = 모든 마법 습득
+
+Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
+= 없는 장비는 레벨을 고르면 추가됩니다. 같은 종류가 여러 개 있으면 가장 좋은 것이 표시됩니다.
+
+Abilities of roles this character doesn't have yet are left out.
+= 이 캐릭터가 아직 갖지 않은 롤의 어빌리티는 표시되지 않습니다.
+
+Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.
+= 모든 소재와 촉매를 게임의 한도인 99로 맞추고 없는 것은 추가합니다. 아이템과 중요한 물건은 그대로 둡니다.
 
 A save slot of KHBbSFM_WW.png (PC).
 = KHBbSFM_WW.png의 세이브 슬롯 하나(PC).

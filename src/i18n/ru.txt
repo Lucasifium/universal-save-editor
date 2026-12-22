@@ -1103,6 +1103,88 @@ Aspects
 Newer additions
 = Более новые добавления
 
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Колода в Kaycee's Mod
+
+Act 1
+= Акт 1
+
+Act 1 deck
+= Колода акта 1
+
+Act 2 collection
+= Коллекция акта 2
+
+Act 2 deck
+= Колода акта 2
+
+Act 3
+= Акт 3
+
+Act 3 currency
+= Валюта акта 3
+
+Act 3 deck
+= Колода акта 3
+
+Add a sigil
+= Добавить печать
+
+Add an item
+= Добавить предмет
+
+Added health
+= Добавлено здоровья
+
+Added power
+= Добавлено силы
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= Добавленные сила, здоровье и печати — это то, что карта получила у костров, жертвенных камней и в подобных местах.
+
+Added sigils
+= Добавленные печати
+
+Adds one of each card you don't have yet to the act 2 collection.
+= Добавляет в коллекцию акта 2 по одной каждой карты, которой у вас ещё нет.
+
+Bounty
+= Награда за голову
+
+Cards
+= Карты
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= Экран игры: колоды актов 1, 2 и 3 и Kaycee's Mod, где каждая карта выбирается по названию; сила, здоровье и печати, добавленные карте; предметы, валюта и жизни; коллекция карт акта 2
+
+Get every act 2 card
+= Получить все карты акта 2
+
+Pelts
+= Шкуры
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= В колоде остаётся 20 карт. Новая карта добавляется и в коллекцию.
+
+This card is in the act 2 deck.
+= Эта карта в колоде акта 2.
+
+{0} cards
+= Карт: {0}
+
 # src/game_ui/noita.rs
 
 A full flask or pouch holds 1000.
@@ -13658,9 +13740,6 @@ e.g. Smithing
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. Для редактирования сохранение расшифровывается, а при сохранении шифруется снова. Гил достигает 9 999 999, предметы и компоненты — 99. ОЗ, сила и магия — собственные значения персонажа без оружия и аксессуаров.
 
-Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
-= Поднимает каждый уже имеющийся компонент и катализатор до 99 — предела игры. Предметы и ключевые предметы не меняются.
-
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = generalprogress.bepis в папке слота сохранения. Каждый вариант оружия равен 1, если он есть, и 0, если нет; файлы уровней (lvlNprogress.bepis) хранят ранги и секреты.
 
@@ -26061,9 +26140,6 @@ Zeni
 Cabin
 = Хижина
 
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= SaveFile.gwsave из %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption. Необработанные значения сохранения показаны с придуманными названиями и записываются обратно в прежнем виде. Сначала закройте игру и сделайте копию.
-
 Act 1 currency
 = Валюта акта 1
 
@@ -28763,9 +28839,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = Экран игры: уровень и опыт аккаунта, ранг, сложность, а также уровень и опыт каждого класса и оружия. Игра записывает каждый байт сохранения уменьшенным на единицу; редактор учитывает это при чтении и записи, а остальное (косметика, моды, счётчики испытаний) доступно для редактирования в дереве. Проверено на публичном сохранении
 
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= Экран игры: валюта и жизни акта 1, золото и открытые паки акта 2, время игры. Голые значения сохранения показываются с придуманными именами и записываются обратно как были. Проверено на публичном сохранении
-
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = Экран игры: антиматерия, очки бесконечности, очки вечности, машины реальности и стоящие за ними счётчики (галактики, усиления, репликанти, дилатация, очки перков). Открывает текст из Options > Saving > Export save as file (форматы для ПК и мобильных). Проверено на публичных образцах сохранений
 
@@ -29063,9 +29136,6 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves
 = Экран игры: gil, прогресс сюжета и рекорд Triple Triad, опыт, HP и бонусы к характеристикам отряда, каждая имеющаяся магия, Guardian Forces (опыт, HP, получены ли), все 198 слотов сумки и количество каждой карты Triple Triad. CRC сохранения переписывается. Проверено на публичных сохранениях
-
-Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves
-= Экран игры: гил, CP, ОЗ, сила и магия каждого члена отряда, количество предметов и компонентов с кнопкой максимума материалов для крафта. Сохранение расшифровывается, правится и снова шифруется, контрольная сумма переписывается. Проверено на публичных сохранениях
 
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves
 = Экран игры: золото и монеты, а также уровень, опыт, HP, MP, SP, атрибуты, снаряжение и состояния каждого члена отряда и запас каждого предмета, оружия, брони, аксессуара, mana egg и ценности. Проверено на публичных сохранениях
@@ -40905,6 +40975,15 @@ Magic and abilities
 
 Learn all magic
 = Выучить всю магию
+
+Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
+= Выберите уровень для предмета, которого у вас нет, чтобы добавить его. Если одинаковых несколько, показан лучший.
+
+Abilities of roles this character doesn't have yet are left out.
+= Способности ролей, которых у персонажа ещё нет, не показаны.
+
+Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.
+= Доводит каждый компонент и катализатор до 99, предела игры, и добавляет недостающие. Предметы и ключевые предметы не меняются.
 
 A save slot of KHBbSFM_WW.png (PC).
 = Слот из KHBbSFM_WW.png (ПК).
