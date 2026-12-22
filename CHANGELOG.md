@@ -8,6 +8,7 @@
 - Deep Rock Galactic: Survivor: the save files current versions write (drg_save_slot) are found on your PC.
 - Shape of Dreams: profiles from current versions open on the game screen.
 - Slime Rancher: saves from version 1.3 open on the game screen too.
+- WOLF RPG Editor games: saves can be edited now: the game's own data (characters, items, money) and its variables.
 - Starfield: new screen for credits, digipicks and the inventory. Change how many resources, ammo, aid and food items you carry, and add new ones.
 - Monster Hunter Stories 3: new screen for experience, trade points, items and every Monstie, with a Max crafting materials button.
 - New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.

@@ -758,12 +758,28 @@ impl<'a> P<'a> {
             "IntVector" => (Kind::I32, 3),
             "DateTime" | "Timespan" => return Some(self.scalar(Kind::I64, ptr, sizes)),
             "Guid" => return Some(self.take(16).map(|b| Value::String(b.iter().map(|x| format!("{x:02x}")).collect()))),
+            "InstancedStruct" => return Some(self.instanced_struct(ptr, sizes)),
             _ => return None,
         };
         Some((0..n).map(|i| self.scalar(kind, &format!("{ptr}/{i}"), sizes)).collect::<Result<Vec<_>, _>>().map(Value::Array))
     }
-    /// Parse a value that must occupy exactly `size` bytes; on any mismatch, skip it
-    /// (read-only) and drop leaves registered while trying.
+    /// A struct that names its own type: the type's path, the size of what follows and its
+    /// properties. One in a binary form of its own stays as bytes.
+    fn instanced_struct(&mut self, ptr: &str, sizes: &[usize]) -> Result<Value, String> {
+        let class = self.fstring()?;
+        if !class.is_empty() && !class.starts_with('/') {
+            return Err("struct without its type".into());
+        }
+        let size_off = self.pos;
+        let size = self.count()?;
+        if size == 0 {
+            return Ok(Value::Object(Map::new()));
+        }
+        let mut chain = sizes.to_vec();
+        chain.push(size_off);
+        let start = self.pos;
+        Ok(self.value_or_skip(start, size, |p| p.props(ptr, &chain, None).map(Value::Object)))
+    }
     /// A Milestone object: its address in the game's memory, five zeros, its class, its
     /// properties and a zero.
     fn whole_object(&mut self, ptr: &str, chain: &[usize]) -> Result<Value, String> {
@@ -889,6 +905,8 @@ impl<'a> P<'a> {
         self.pos += i + 1;
         serde_json::from_slice(&rest[..=i]).ok()
     }
+    /// Parse a value that must occupy exactly `size` bytes; on any mismatch, skip it
+    /// (read-only) and drop leaves registered while trying.
     fn value_or_skip(&mut self, start: usize, size: usize, f: impl FnOnce(&mut Self) -> Result<Value, String>) -> Value {
         // Leaves are numbered in order, so the ones added by a failed try are those past `leaves`
         // (no copy of the whole map per value: big saves have tens of thousands of them).
@@ -1783,12 +1801,19 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
         let named: Option<Vec<String>> = (class == "/Script/TtSaveSystem.TtSaveGame")
             .then(|| props.get("SaveData")?.as_array()?.iter().map(|o| Some(o.pointer("/ClassName/AssetName")?.as_str()?.to_string())).collect())
             .flatten();
+        let mut tt = false;
         let objects = match named {
-            Some(names) => p.tt_objects(&names),
+            Some(names) => p.tt_objects(&names).inspect(|_| tt = true),
             None => p.save_objects(),
         };
         match objects {
             Ok(objs) => {
+                if tt {
+                    // The list says which objects follow, so it stays as it is.
+                    for list in [&mut p.editable, &mut p.names] {
+                        list.retain(|(ptr, _)| !ptr.starts_with("/SaveData/"));
+                    }
+                }
                 props.insert("SaveObjects".to_string(), Value::Object(objs));
             }
             Err(_) => {
@@ -3036,11 +3061,14 @@ pub(crate) mod tests {
         let object = tn("StructProperty", &[tn("TtSaveObject", &[tn("/Script/TtSaveSystem", &[])])]);
         v.extend(prop5("SaveData", tn("ArrayProperty", &[object]), 0, &list));
         v.extend(fs("None"));
-        for (field, n) in [("StudsCollected", studs), ("Saved_Total", studs), ("Saved_Total", chips)] {
+        let int = |field: &str, n: i64| [prop5(field, tn("Int64Property", &[]), 0, &n.to_le_bytes()), fs("None")].concat();
+        let copy = int("StudsCollected", studs);
+        let slot = [fs("/Script/Game.LoadSlotData"), (copy.len() as i32).to_le_bytes().to_vec(), copy].concat();
+        let metadata = [prop5("SlotMetaData", tn("StructProperty", &[core("InstancedStruct")]), 8, &slot), fs("None")].concat();
+        for object in [metadata, int("Saved_Total", studs), int("Saved_Total", chips)] {
             v.extend(0i32.to_le_bytes());
             v.push(0);
-            v.extend(prop5(field, tn("Int64Property", &[]), 0, &n.to_le_bytes()));
-            v.extend(fs("None"));
+            v.extend(object);
         }
         v.extend(0i32.to_le_bytes());
         v
@@ -3051,9 +3079,14 @@ pub(crate) mod tests {
         let raw = tt_save(76, 4);
         let mut doc = parse(&raw).unwrap();
         assert_eq!(doc.view_and_editable().0.pointer("/SaveObjects/DinnerCurrency_Studs/Saved_Total"), Some(&json!(76)));
+        let copy = crate::fmt::ttgames::metadata(&doc.view, "StudsCollected").unwrap();
+        assert_eq!(copy, "/SaveObjects/TtSaveSingleSlotMetadata/SlotMetaData/StudsCollected");
         assert_eq!(doc.to_bytes().unwrap(), raw);
         doc.set("/SaveObjects/DinnerCurrency_WayneTechChips/Saved_Total", json!(12)).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), tt_save(76, 12));
+        doc.set(&copy, json!(500)).unwrap();
+        doc.set("/SaveObjects/DinnerCurrency_Studs/Saved_Total", json!(500)).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), tt_save(500, 12));
     }
 
     /// UE 4.25 with save version 3 (no UE 5 package version) and an 8-byte timestamp after
@@ -3129,6 +3162,7 @@ pub(crate) mod tests {
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("sample", &sample(), 30);
         crate::edit_fuzz::edits_hold("sample5", &sample5(), 30);
+        crate::edit_fuzz::edits_hold("tt_save", &tt_save(76, 4), 30);
     }
 }
 

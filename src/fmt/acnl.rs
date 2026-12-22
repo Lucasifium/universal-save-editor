@@ -8,7 +8,8 @@
 use super::acnh::{text, u16_at, Scramble};
 use super::fields::{Builder, Checksum, Choices, Kind};
 use crate::i18n::{trf, tx};
-use crate::tree::TreeDoc;
+use crate::tree::{Rules, TreeDoc};
+use serde_json::Value;
 use std::collections::HashMap;
 use std::sync::{Arc, OnceLock};
 
@@ -241,9 +242,45 @@ fn slots(b: &mut Builder, d: &[u8], place: &str, (player, who): (usize, &str), a
             Some(i) if i.stack > 1 => i64::from(d[at + 2]) + 1,
             Some(_) => 1,
         };
-        // Any number up to the largest pack is taken here, so a new item and its count can be set
-        // in one go: `apply` checks it against the item that ends up in the slot.
-        b.count(&[place, &row, "Count"], n, i64::from(id != EMPTY), n.max(9), format!("n{at}"));
+        // `Packs` narrows this to what the item in the slot allows.
+        b.count(&[place, &row, "Count"], n, 0, n.max(9), format!("n{at}"));
+    }
+}
+
+/// What a slot's item says about its count: none without one, at most a full pack with one.
+#[derive(Debug)]
+struct Packs(usize);
+
+impl Packs {
+    /// The counts that go with the item now in the slot at `slot`.
+    fn range(&self, slot: &str, view: &Value) -> Option<(i64, i64)> {
+        let name = view.pointer(&format!("{slot}/Item"))?.as_str()?;
+        if name == EMPTY_NAME {
+            return Some((0, 0));
+        }
+        let list = items(self.0);
+        Some((1, list.by_id.get(list.ids.get(name)?)?.stack))
+    }
+}
+
+impl Rules for Packs {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        let change = || {
+            let slot = ptr.strip_suffix("/Item")?;
+            let (lo, hi) = self.range(slot, view)?;
+            let at = format!("{slot}/Count");
+            let n = view.pointer(&at)?.as_i64()?;
+            (n < lo || n > hi).then(|| (at, n.clamp(lo, hi).into()))
+        };
+        change().into_iter().collect()
+    }
+    fn check(&self, ptr: &str, v: &Value, view: &Value) -> Result<(), String> {
+        let Some((slot, n)) = ptr.strip_suffix("/Count").zip(v.as_i64()) else { return Ok(()) };
+        match self.range(slot, view) {
+            Some((_, 0)) if n > 0 => Err(tx("Choose an item for this slot before its count").into()),
+            Some((lo, hi)) if n < lo || n > hi => Err(format!("must be between {lo} and {hi}")),
+            _ => Ok(()),
+        }
     }
 }
 
@@ -296,7 +333,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Villagers", &row, "Personality"], PERSONALITIES.get(usize::from(d[at + 2])).copied().unwrap_or("None"));
         b.info(&["Villagers", &row, "Catchphrase"], text(d, at + l.catchphrase, 11));
     }
-    Ok(b.finish_with(KIND, Checksum::Custom(rehash), Some(apply)).with_note(tx("Close the game first. Wrapped presents and event items are shown but not changed.")))
+    let mut doc = b.finish_with(KIND, Checksum::Custom(rehash), Some(apply)).with_note(tx("Close the game first. Wrapped presents and event items are shown but not changed."));
+    doc.rule(Arc::new(Packs(l.items)));
+    Ok(doc)
 }
 
 /// Changes that take more than writing a number in place: a tag says what goes where.
@@ -340,7 +379,6 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use serde_json::Value;
 
     fn put16(d: &mut [u8], at: usize, v: u16) {
         d[at..at + 2].copy_from_slice(&v.to_le_bytes());
@@ -430,8 +468,15 @@ mod tests {
                 assert_eq!(again.view.pointer(p), Some(v), "{p}");
             }
             // More than a slot holds is refused.
-            doc.set("/Pockets/1-003/Count", 2.into()).unwrap();
-            assert!(doc.to_bytes().is_err());
+            assert!(doc.set("/Pockets/1-003/Count", 2.into()).is_err());
+            assert!(doc.set("/Pockets/1-001/Count", 0.into()).is_err());
+            // Emptying a slot takes its count along, and a new item starts at one.
+            doc.set("/Pockets/1-001/Item", EMPTY_NAME.into()).unwrap();
+            assert_eq!(doc.view.pointer("/Pockets/1-001/Count"), Some(&0.into()));
+            assert!(doc.agrees_with(&parse(&doc.to_bytes().unwrap()).unwrap()));
+            doc.set("/Pockets/1-001/Item", "apples".into()).unwrap();
+            assert_eq!(doc.view.pointer("/Pockets/1-001/Count"), Some(&1.into()));
+            assert!(doc.agrees_with(&parse(&doc.to_bytes().unwrap()).unwrap()));
         }
     }
 
@@ -440,5 +485,13 @@ mod tests {
         let mut d = town(&LAYOUTS[0]);
         d[0x9000] ^= 1;
         assert!(parse(&d).is_err());
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        for l in &LAYOUTS {
+            crate::edit_fuzz::edits_hold("garden.dat", &town(l), 10);
+        }
     }
 }

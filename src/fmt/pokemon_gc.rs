@@ -681,4 +681,12 @@ mod tests {
             assert!(!looks(&raw));
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        for g in &GAMES {
+            crate::edit_fuzz::edits_hold("sample", &file(g, &[(3, save(g)), (4, save(g))]), 30);
+        }
+    }
 }
