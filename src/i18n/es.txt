@@ -7530,9 +7530,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = Un archivo de Slot o Autosave en la carpeta SaveGames. La chatarra y las piezas de arma son el almacén compartido del Arca; cada miembro del escuadrón tiene su propio nivel, salud y puntos de mutación.
 
-A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
-= Un system_data.bin de Switch (descifrado). Oro, entradas, martillos, aperitivos, SP y las cantidades de objetos del tablero de espíritus.
-
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = Una partida de 3DS descifrada (ML4_001.sav). Monedas, nivel, experiencia y estadísticas de ambos hermanos, y la cantidad de objetos de recuperación, objetos de batalla y alubias.
 
@@ -31332,9 +31329,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save
 = Pantalla del juego: oro, la EXP almacenada del Dojo, puntos de habilidad compartidos y maestría de armas almacenada, y la madera, el mineral y la tela del castillo; descifrado con el número de su cuenta de Steam y cifrado de nuevo al guardar. Comprobado con una partida pública
 
-Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts. Checked on a public save
-= Pantalla del juego: oro, entradas, martillos, aperitivos, SP y las cantidades de objetos del tablero de espíritus. Comprobado con una partida pública
-
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day. Checked on a public save
 = Pantalla del juego: oro, madera, hierro, piedra, cristales de maná, préstamo y el día. Comprobado con una partida pública
 
@@ -47064,3 +47058,9 @@ Stored items
 
 Stored materials
 = Materiales almacenados
+
+A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.
+= Un system_data.bin de Switch descifrado. Luchadores, oro, tiques, martillos, golosinas, SP y objetos del tablero de espíritus.
+
+Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
+= Pantalla de juego: luchadores, oro, tiques, martillos, golosinas, SP y objetos del tablero de espíritus

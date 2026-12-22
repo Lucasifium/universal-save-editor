@@ -7528,9 +7528,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = SaveGamesフォルダ内のSlotまたはAutosaveファイル。スクラップと武器パーツは方舟の共有ストックで、各分隊員には個別のレベル、体力、ミューテーションポイントがあります。
 
-A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
-= Switchのsystem_data.bin（復号済み）。ゴールド、チケット、ハンマー、おやつ、SP、スピリットボードのアイテム数。
-
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = 復号済みの3DSセーブ（ML4_001.sav）。コイン、兄弟それぞれのレベル、経験値、ステータス、回復アイテム・バトルアイテム・豆の所持数。
 
@@ -31319,9 +31316,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save
 = ゲーム画面: ゴールド、道場のストック EXP、共有スキルポイント、ストックされた武器熟練度、城の木材、鉱物、布。Steam アカウント番号で復号して開き、保存時に再び暗号化します。公開セーブで確認済みですが
 
-Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts. Checked on a public save
-= ゲーム画面: ゴールド、チケット、ハンマー、おやつ、SP、スピリットボードのアイテム数。公開セーブで確認済みですが
-
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day. Checked on a public save
 = ゲーム画面: ゴールド、木材、鉄、石、マナクリスタル、借金、日数。公開セーブで確認済みですが
 
@@ -47053,3 +47047,9 @@ Stored items
 
 Stored materials
 = 保管中の素材
+
+A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.
+= 復号したSwitchのsystem_data.bin。ファイター、ゴールド、チケット、ハンマー、おかし、SP、スピリッツボードのアイテム。
+
+Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
+= ゲーム画面: ファイター、ゴールド、チケット、ハンマー、おかし、SP、スピリッツボードのアイテム

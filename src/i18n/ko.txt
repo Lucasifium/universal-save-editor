@@ -7530,9 +7530,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = SaveGames 폴더의 Slot 또는 Autosave 파일입니다. 고철과 무기 부품은 방주의 공용 재고이며, 각 분대원은 자신의 레벨, 체력, 돌연변이 포인트를 가집니다.
 
-A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
-= Switch system_data.bin(복호화됨). 골드, 티켓, 해머, 간식, SP, 정령 보드 아이템 개수를 편집합니다.
-
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = 복호화된 3DS 세이브(ML4_001.sav). 코인, 두 형제의 레벨, 경험치, 스탯과 회복 아이템, 전투 아이템, 콩의 개수를 편집합니다.
 
@@ -31321,9 +31318,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save
 = 게임 화면: 골드, Dojo의 보관 EXP, 공유 스킬 포인트, 보관 무기 숙련도, 성의 목재, 광물, 직물. Steam 계정 번호로 복호화하고 저장할 때 다시 암호화합니다. 공개 세이브로 확인했습니다
 
-Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts. Checked on a public save
-= 게임 화면: 골드, 티켓, 망치, 간식, SP, 영혼 보드 아이템 개수. 공개 세이브로 확인했습니다
-
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day. Checked on a public save
 = 게임 화면: 골드, 나무, 철, 돌, 마나 크리스털, 대출, 날짜. 공개 세이브로 확인했습니다
 
@@ -47068,3 +47062,9 @@ Stored items
 
 Stored materials
 = 보관 중인 재료
+
+A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.
+= 복호화한 Switch의 system_data.bin. 파이터, 골드, 티켓, 해머, 과자, SP, 스피릿 보드 아이템.
+
+Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
+= 게임 화면: 파이터, 골드, 티켓, 해머, 과자, SP, 스피릿 보드 아이템

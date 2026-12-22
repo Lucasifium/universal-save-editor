@@ -244,6 +244,7 @@
 - Monster Hunter Generations Ultimate: new screen for hunters, the item box, talismans and Palicoes, with a Max crafting materials button.
 - Castlevania Advance Collection and Castlevania Dominus Collection: new screens for the six GBA and DS games inside, in every region.
 - Castlevania: new screens for Circle of the Moon, Harmony of Dissonance, Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia. Aria of Sorrow gains souls, items, equipment, abilities and warp rooms.
+- Super Smash Bros. Ultimate: unlock fighters.
 - Bloodborne: set the level of each weapon, and add items and materials you don't have yet.
 - Advance Wars: unlock single maps and the Advance Campaign, and edit campaign ranks and War Room records.
 - DS saves in Action Replay `.duc` files open.

@@ -7530,9 +7530,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = Файл Slot или Autosave в папке SaveGames. Лом и детали оружия — общий запас Ковчега; у каждого члена отряда есть свой уровень, здоровье и очки мутаций.
 
-A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
-= Файл Switch system_data.bin (расшифрованный). Золото, билеты, молотки, закуски, SP и количества предметов духовной доски.
-
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = Расшифрованное сохранение 3DS (ML4_001.sav). Монеты, уровень, опыт и характеристики обоих братьев, а также количества восстанавливающих предметов, боевых предметов и бобов.
 
@@ -31321,9 +31318,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save
 = Экран игры: золото, запас EXP Додзё, общие очки навыков и запас мастерства оружия, а также древесина, минералы и ткань замка; расшифровывается номером вашей учётной записи Steam и снова шифруется при сохранении. Проверено на публичном сохранении
 
-Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts. Checked on a public save
-= Экран игры: золото, билеты, молотки, закуски, SP и количество предметов на доске духов. Проверено на публичном сохранении
-
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day. Checked on a public save
 = Экран игры: золото, древесина, железо, камень, кристаллы маны, заём и день. Проверено на публичном сохранении
 
@@ -46907,3 +46901,9 @@ Stored items
 
 Stored materials
 = Материалы в хранилище
+
+A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.
+= Расшифрованный system_data.bin со Switch. Бойцы, золото, билеты, молотки, лакомства, SP и предметы доски духов.
+
+Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
+= Экран игры: бойцы, золото, билеты, молотки, лакомства, SP и предметы доски духов

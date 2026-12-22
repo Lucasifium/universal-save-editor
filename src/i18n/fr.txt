@@ -7530,9 +7530,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = Un fichier Slot ou Autosave dans le dossier SaveGames. La ferraille et les pièces d'arme forment le stock commun de l'Arche ; chaque membre de l'escouade a son propre niveau, sa santé et ses points de mutation.
 
-A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
-= Un fichier Switch system_data.bin (déchiffré). Or, tickets, marteaux, en-cas, PC et quantités des objets du tableau des esprits.
-
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = Une sauvegarde 3DS déchiffrée (ML4_001.sav). Pièces, niveau, expérience et statistiques des deux frères, et quantités d'objets de soin, d'objets de combat et de haricots.
 
@@ -31329,9 +31326,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save
 = Écran de jeu : or, EXP en réserve du Dojo, points de compétence partagés et maîtrise d'arme en réserve, et bois, minerai et tissu du château ; déchiffrée avec votre numéro de compte Steam et rechiffrée à l'enregistrement. Vérifié sur une sauvegarde publique
 
-Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts. Checked on a public save
-= Écran de jeu : or, tickets, marteaux, en-cas, PC et quantités d'objets du tableau des esprits. Vérifié sur une sauvegarde publique
-
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day. Checked on a public save
 = Écran de jeu : or, bois, fer, pierre, cristaux de mana, prêt et jour. Vérifié sur une sauvegarde publique
 
@@ -47064,3 +47058,9 @@ Stored items
 
 Stored materials
 = Matériaux stockés
+
+A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.
+= Un system_data.bin Switch déchiffré. Combattants, or, tickets, marteaux, friandises, SP et objets du tableau des esprits.
+
+Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
+= Écran de jeu : combattants, or, tickets, marteaux, friandises, SP et objets du tableau des esprits

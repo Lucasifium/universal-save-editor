@@ -7530,9 +7530,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = SaveGames klasöründeki bir Slot veya Autosave dosyası. Hurda ve silah parçaları Ark'ın ortak stokudur; her ekip üyesinin kendi seviyesi, sağlığı ve mutasyon puanları vardır.
 
-A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
-= Bir Switch system_data.bin (şifresi çözülmüş). Altın, biletler, çekiçler, atıştırmalıklar, SP ve ruh tahtası eşya sayıları.
-
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = Şifresi çözülmüş bir 3DS kaydı (ML4_001.sav). Madeni paralar, iki kardeşin seviyesi, deneyimi ve istatistikleri ile iyileştirme eşyaları, savaş eşyaları ve fasulye sayıları.
 
@@ -31321,9 +31318,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save
 = Oyun ekranı: altın, Dojo'nun stok EXP'si, ortak yetenek puanları ve stok silah ustalığı ile kalenin keresteleri, mineralleri ve kumaşları; Steam hesap numaranızla şifresi çözülür ve kaydederken yeniden şifrelenir. Herkese açık bir kayıtta denetlendi
 
-Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts. Checked on a public save
-= Oyun ekranı: altın, biletler, çekiçler, atıştırmalıklar, SP ve ruh tahtası eşya sayıları. Herkese açık bir kayıtta denetlendi
-
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day. Checked on a public save
 = Oyun ekranı: altın, odun, demir, taş, mana kristalleri, borç ve gün. Herkese açık bir kayıtta denetlendi
 
@@ -46907,3 +46901,9 @@ Stored items
 
 Stored materials
 = Depodaki malzemeler
+
+A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.
+= Şifresi çözülmüş bir Switch system_data.bin dosyası. Dövüşçüler, altın, biletler, çekiçler, atıştırmalıklar, SP ve ruh panosu eşyaları.
+
+Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
+= Oyun ekranı: dövüşçüler, altın, biletler, çekiçler, atıştırmalıklar, SP ve ruh panosu eşyaları

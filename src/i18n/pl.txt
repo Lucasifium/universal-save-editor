@@ -7530,9 +7530,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = Plik Slot lub Autosave w folderze SaveGames. Złom i części broni to wspólny zapas Arki; każdy członek oddziału ma własny poziom, zdrowie i punkty mutacji.
 
-A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
-= Plik system_data.bin ze Switcha (odszyfrowany). Złoto, bilety, młotki, przekąski, SP i liczby przedmiotów tablicy duchów.
-
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = Odszyfrowany zapis 3DS (ML4_001.sav). Monety, poziom, doświadczenie i statystyki obu braci oraz liczby przedmiotów leczących, przedmiotów bitewnych i fasolek.
 
@@ -31321,9 +31318,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save
 = Ekran gry: złoto, zgromadzone EXP Dojo, wspólne punkty umiejętności i zgromadzone mistrzostwo broni oraz drewno, minerały i tkaniny zamku; odszyfrowane numerem Twojego konta Steam i szyfrowane ponownie przy zapisie. Sprawdzono na publicznym zapisie
 
-Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts. Checked on a public save
-= Ekran gry: złoto, bilety, młoty, przekąski, SP i ilości przedmiotów z planszy duchów. Sprawdzono na publicznym zapisie
-
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day. Checked on a public save
 = Ekran gry: złoto, drewno, żelazo, kamień, kryształy many, pożyczka i dzień. Sprawdzono na publicznym zapisie
 
@@ -46910,3 +46904,9 @@ Stored items
 
 Stored materials
 = Materiały w schowku
+
+A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.
+= Odszyfrowany plik system_data.bin ze Switcha. Wojownicy, złoto, bilety, młotki, przekąski, SP i przedmioty z tablicy duchów.
+
+Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
+= Ekran gry: wojownicy, złoto, bilety, młotki, przekąski, SP i przedmioty z tablicy duchów

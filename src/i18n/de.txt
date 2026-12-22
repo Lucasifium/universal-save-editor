@@ -7530,9 +7530,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = Eine Slot- oder Autosave-Datei im Ordner SaveGames. Schrott und Waffenteile sind der gemeinsame Vorrat der Arche; jedes Truppmitglied hat eigenes Level, eigene Gesundheit und eigene Mutationspunkte.
 
-A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
-= Eine Switch-Datei system_data.bin (entschlüsselt). Gold, Tickets, Hämmer, Snacks, SP und die Anzahl der Geisterbrett-Gegenstände.
-
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = Ein entschlüsselter 3DS-Spielstand (ML4_001.sav). Münzen, Level, Erfahrung und Werte beider Brüder sowie die Anzahl von Heilgegenständen, Kampfgegenständen und Bohnen.
 
@@ -31327,9 +31324,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save
 = Spielansicht: Gold, Stock-EXP des Dojos, gemeinsame Skillpunkte und Stock-Waffenmeisterschaft sowie Holz, Mineral und Stoff der Burg; mit Ihrer Steam-Kontonummer entschlüsselt und beim Speichern wieder verschlüsselt. An einem öffentlichen Spielstand geprüft
 
-Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts. Checked on a public save
-= Spielansicht: Gold, Tickets, Hämmer, Snacks, SP und die Gegenstandsanzahlen des Geisterbretts. An einem öffentlichen Spielstand geprüft
-
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day. Checked on a public save
 = Spielansicht: Gold, Holz, Eisen, Stein, Manakristalle, Darlehen und der Tag. An einem öffentlichen Spielstand geprüft
 
@@ -47065,3 +47059,9 @@ Stored items
 
 Stored materials
 = Eingelagerte Materialien
+
+A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.
+= Eine entschlüsselte system_data.bin der Switch. Kämpfer, Gold, Tickets, Hämmer, Snacks, SP und Gegenstände der Geistertafel.
+
+Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
+= Spielbildschirm: Kämpfer, Gold, Tickets, Hämmer, Snacks, SP und Gegenstände der Geistertafel
