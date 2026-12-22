@@ -174,8 +174,8 @@ pub fn show4(ui: &mut Ui, cx: &mut GameCtx) {
 fn teach(ui: &mut Ui, cx: &mut GameCtx, id: &str, mut skills: Vec<(String, String)>) {
     skills.sort_by_cached_key(|(k, _)| crate::i18n::tr_any(k).to_lowercase());
     ui.horizontal(|ui| {
-        let label = ui.label(tr("Teach a skill:"));
-        egui::ComboBox::from_id_salt(id)
+        ui.label(tr("Teach a skill:"));
+        let r = egui::ComboBox::from_id_salt(id)
             .width(180.0)
             .selected_text(tr("Choose\u{2026}"))
             .show_ui(ui, |ui| {
@@ -184,9 +184,8 @@ fn teach(ui: &mut Ui, cx: &mut GameCtx, id: &str, mut skills: Vec<(String, Strin
                         cx.set(p, Value::from(1));
                     }
                 }
-            })
-            .response
-            .labelled_by(label.id);
+            });
+        r.response.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::ComboBox, true, tr("Teach a skill:")));
     });
     ui.weak(tr("Teach only skills from packs you have."));
 }
