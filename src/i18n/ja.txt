@@ -13661,9 +13661,6 @@ e.g. Smithing
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat。セーブは編集のために復号され、保存時に再び暗号化されます。ギルは 9,999,999 まで、アイテムと素材は 99 まで。HP・物理・魔力は武器やアクセサリを除いたキャラクター自身の値です。
 
-Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
-= 所持している素材と触媒をすべて、ゲームの上限である 99 にします。アイテムと大切なものは変更しません。
-
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = セーブスロットフォルダ内の generalprogress.bepis。各武器バリアントは所持なら 1、未所持なら 0 です。レベルファイル（lvlNprogress.bepis）にはランクとシークレットが入っています。
 
@@ -29070,9 +29067,6 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves
 = ゲーム画面: ギル、ストーリーの進行状況と Triple Triad の記録、パーティの経験値、HP、ステータスボーナス、ストックしているすべての魔法、ガーディアンフォース (経験値、HP、入手状況)、198 個すべてのバッグスロット、各 Triple Triad カードの枚数。セーブの CRC は書き直されます。公開セーブで確認済みですが
 
-Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves
-= ゲーム画面: ギル、各メンバーの CP・HP・物理・魔力、アイテムと素材の所持数（素材を最大にするボタン付き）。セーブは復号して編集し、チェックサムを書き直して再び暗号化します。公開セーブで確認済みですが
-
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves
 = ゲーム画面: ゴールドとコイン、各パーティメンバーのレベル、経験値、HP、MP、SP、能力値、装備、状態異常、すべてのアイテム、武器、防具、アクセサリー、マナの卵、貴重品のストック。公開セーブで確認済みですが
 
@@ -40910,6 +40904,60 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
+= 持っていない装備はレベルを選ぶと追加されます。同じ種類を複数持っている場合は、一番良いものが表示されます。
+
+Abilities of roles this character doesn't have yet are left out.
+= このキャラクターがまだ持っていないロールのアビリティは表示されません。
+
+Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.
+= すべての素材と触媒をゲームの上限である 99 にし、持っていないものは追加します。アイテムと大切なものは変更しません。
+
+A save slot of KHBbSFM_WW.png (PC).
+= KHBbSFM_WW.png のセーブスロット1つ（PC）。
+
+Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.
+= 持っていないコマンドのレベルを選ぶと、コマンド一覧に加わり、デッキに組み込めます。アビリティ付きのコマンドはここでは上げられません。ゲーム内で最大レベルにするとアビリティを覚えるためです。同じコマンドが複数ある場合は、一番良いものを表示します。
+
+KHBbSFM_WW.png (every slot in one file)
+= KHBbSFM_WW.png (すべてのスロットが 1 ファイルに入っています)
+
+Played as
+= 使用キャラクター
+
+Arena level
+= アリーナレベル
+
+Arena medals
+= アリーナメダル
+
+Attack commands
+= アタックコマンド
+
+Magic commands
+= マジックコマンド
+
+Movement commands
+= 移動コマンド
+
+Defense and reprisal commands
+= 防御・反撃コマンド
+
+Shotlocks
+= シュートロック
+
+Drive gauge bars
+= ドライヴゲージの数
+
+Summon level
+= 召喚レベル
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX（PC）：ファイル内のセーブスロット1つです。先にゲームを閉じてください。別のスロットはアーカイブの一覧から選びます。
+
+Close the game first. Strength, magic and defense follow the level.
+= 先にゲームを閉じてください。攻撃力、魔力、防御力はレベルで決まります。
+
 A PC save (savedata.dat in one of the data folders).
 = PC版のセーブ（data フォルダー内の savedata.dat）。
 
@@ -42878,8 +42926,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = バイナリ（アイアンマン）セーブ：値はその場で変更され、ファイルはバイナリセーブのままです。ゲームが編集に気づき、このキャンペーンの実績を付与しなくなる可能性があります。
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= ブロックのチェックサムは自動的に修正されます。ポケモンのレベルを変えると経験値と能力値も設定されます。本体から取り出したセーブ（Checkpoint、JKSM）やCitra系エミュレーターのセーブに対応します。サン・ムーンやウルトラサン・ウルトラムーンのセーブを実機の3DSに書き戻す場合は、署名ブロックの再作成が必要になることがあります（実機でのみ必要です）。
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = ゲームのレベル上限を超えたキャラクターや、あり得ないXPを持つキャラクターは、読み込めなかったりオンライン協力プレイで拒否されたりすることがあります。
@@ -42974,8 +43020,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = インベントリは複数の読み方ができるため、個数は表示のみで変更できません。
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= セーブの封印は自動的に作り直されます。ポケモンのレベルを変えると経験値と能力値も設定されます。本体（JKSV、Checkpoint）かエミュレーターの`main`ファイルを使ってください。スカーレット・バイオレットのバッグには、すでに持っている道具だけが表示されます。
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = ワールドのシードは、まだ生成されていない地形にのみ影響します。変更しても探索済みの場所は作り直されないため、新しい場所とつながらないことがあります。
@@ -43038,8 +43082,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = バイナリ（アイアンマン）セーブ：値はその場で変更され、ファイルはバイナリセーブのままです。ゲームが編集に気づき、このキャンペーンの実績を付与しなくなる可能性があります。
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= ブロックのチェックサムは自動的に修正されます。ポケモンのレベルを変えると経験値と能力値も設定されます。本体から取り出したセーブ（Checkpoint、JKSM）やCitra系エミュレーターのセーブに対応します。サン・ムーンやウルトラサン・ウルトラムーンのセーブを実機の3DSに書き戻す場合は、署名ブロックの再作成が必要になることがあります（実機でのみ必要です）。
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = ゲームのレベル上限を超えたキャラクターや、あり得ないXPを持つキャラクターは、読み込めなかったりオンライン協力プレイで拒否されたりすることがあります。
@@ -43134,8 +43176,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = インベントリは複数の読み方ができるため、個数は表示のみで変更できません。
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= セーブの封印は自動的に作り直されます。ポケモンのレベルを変えると経験値と能力値も設定されます。本体（JKSV、Checkpoint）かエミュレーターの`main`ファイルを使ってください。スカーレット・バイオレットのバッグには、すでに持っている道具だけが表示されます。
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = ワールドのシードは、まだ生成されていない地形にのみ影響します。変更しても探索済みの場所は作り直されないため、新しい場所とつながらないことがあります。
@@ -43574,3 +43614,72 @@ Naninovel
 
 Twine
 = Twine
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= チェックサムと署名は自動で作り直されます。ポケモンのレベルを変えると経験値と能力値も合わせて変わります。本体から書き出したファイル（Checkpoint、JKSM、JKSV）かエミュレーターのファイルを使ってください。
+
+Not seen
+= 未発見
+
+Effort levels
+= がんばレベル
+
+Dynamax Level
+= ダイマックスレベル
+
+Gigantamax
+= キョダイマックス
+
+Tera Type
+= テラスタイプ
+
+Alpha
+= オヤブン
+
+Hyper Training
+= すごいとっくん
+
+Satchel
+= ポーチ
+
+Picnic ingredients
+= ピクニックの食材
+
+All badges
+= すべてのバッジ
+
+Gives you every gym badge you don't have yet.
+= まだ持っていないジムバッジをすべて入手します。
+
+Heal the party
+= 手持ちを回復
+
+Restores the HP of every Pokémon in the party.
+= 手持ちのポケモン全員の HP を回復します。
+
+Raises every IV of the Pokémon in the party to its limit.
+= 手持ちのポケモンの個体値をすべて上限まで上げます。
+
+Pokédex: see all
+= 図鑑: すべて見つけた
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= 図鑑でまだ出会っていないポケモンをすべて「見つけた」にします。
+
+Pokédex: catch all
+= 図鑑: すべて捕まえた
+
+Marks every Pokémon in the Pokédex as caught.
+= 図鑑のポケモンをすべて「捕まえた」にします。
+
+{0} of {2} seen, {1} caught
+= {2} 匹中 {0} 匹を発見、{1} 匹を捕獲
+
+You have caught them all.
+= すべて捕まえました。
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= 持っていない道具を追加するには、フィルターに名前を入力して個数を設定します。
+
+Pokédex
+= ポケモン図鑑

@@ -13664,9 +13664,6 @@ e.g. Smithing
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. Для редактирования сохранение расшифровывается, а при сохранении шифруется снова. Гил достигает 9 999 999, предметы и компоненты — 99. ОЗ, сила и магия — собственные значения персонажа без оружия и аксессуаров.
 
-Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
-= Поднимает каждый уже имеющийся компонент и катализатор до 99 — предела игры. Предметы и ключевые предметы не меняются.
-
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = generalprogress.bepis в папке слота сохранения. Каждый вариант оружия равен 1, если он есть, и 0, если нет; файлы уровней (lvlNprogress.bepis) хранят ранги и секреты.
 
@@ -29072,9 +29069,6 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves
 = Экран игры: gil, прогресс сюжета и рекорд Triple Triad, опыт, HP и бонусы к характеристикам отряда, каждая имеющаяся магия, Guardian Forces (опыт, HP, получены ли), все 198 слотов сумки и количество каждой карты Triple Triad. CRC сохранения переписывается. Проверено на публичных сохранениях
 
-Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves
-= Экран игры: гил, CP, ОЗ, сила и магия каждого члена отряда, количество предметов и компонентов с кнопкой максимума материалов для крафта. Сохранение расшифровывается, правится и снова шифруется, контрольная сумма переписывается. Проверено на публичных сохранениях
-
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves
 = Экран игры: золото и монеты, а также уровень, опыт, HP, MP, SP, атрибуты, снаряжение и состояния каждого члена отряда и запас каждого предмета, оружия, брони, аксессуара, mana egg и ценности. Проверено на публичных сохранениях
 
@@ -40920,6 +40914,60 @@ Magic and abilities
 Learn all magic
 = Выучить всю магию
 
+Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
+= Выберите уровень для предмета, которого у вас нет, чтобы добавить его. Если одинаковых несколько, показан лучший.
+
+Abilities of roles this character doesn't have yet are left out.
+= Способности ролей, которых у персонажа ещё нет, не показаны.
+
+Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.
+= Доводит каждый компонент и катализатор до 99, предела игры, и добавляет недостающие. Предметы и ключевые предметы не меняются.
+
+A save slot of KHBbSFM_WW.png (PC).
+= Слот из KHBbSFM_WW.png (ПК).
+
+Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.
+= Выберите уровень для команды, которой у вас нет, и она появится в списке команд; оттуда её можно положить в колоду. Команду со способностью здесь повысить нельзя: способность изучается, когда команда достигает высшего уровня в игре. Если одинаковых команд несколько, показана лучшая.
+
+KHBbSFM_WW.png (every slot in one file)
+= KHBbSFM_WW.png (все слоты в одном файле)
+
+Played as
+= Играет за
+
+Arena level
+= Уровень арены
+
+Arena medals
+= Медали арены
+
+Attack commands
+= Команды атаки
+
+Magic commands
+= Команды магии
+
+Movement commands
+= Команды движения
+
+Defense and reprisal commands
+= Команды защиты и контратаки
+
+Shotlocks
+= Шотлоки
+
+Drive gauge bars
+= Деления шкалы Drive
+
+Summon level
+= Уровень призыва
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PC): один слот файла. Сначала закройте игру; другой слот выберите в списке архива.
+
+Close the game first. Strength, magic and defense follow the level.
+= Сначала закройте игру. Сила, магия и защита зависят от уровня.
+
 A PC save (savedata.dat in one of the data folders).
 = Сохранение с ПК (savedata.dat в одной из папок data).
 
@@ -42888,8 +42936,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = Двоичное сохранение (ironman): значения меняются на месте, и файл остаётся двоичным. Игра, вероятно, заметит изменение и перестанет начислять достижения за эту кампанию.
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= Контрольные суммы блоков исправляются автоматически. При смене уровня покемона задаются и его опыт и характеристики. Подходит для сохранений, извлечённых из консоли (Checkpoint, JKSM), или из эмуляторов семейства Citra; сохранениям Sun/Moon и Ultra Sun/Moon, записанным обратно на настоящую 3DS, может понадобиться ещё и пересоздать блок подписи, что нужно только на консоли.
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = Персонажи выше предела уровня игры или с невозможным опытом могут не загрузиться или быть отклонены в сетевом кооперативе.
@@ -42984,8 +43030,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = Инвентарь можно прочитать несколькими способами, поэтому количества показаны, но не изменяются.
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= Печать сохранения пересоздаётся автоматически. При смене уровня покемона задаются и его опыт и характеристики. Используйте файл `main` с консоли (JKSV, Checkpoint) или из эмулятора. В сумке Scarlet / Violet показаны только предметы, которые у вас уже есть.
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = Сид мира влияет только на местность, которую игра ещё не создала. Изменение не перестраивает исследованные области, поэтому новые могут с ними не стыковаться.
@@ -43424,3 +43468,72 @@ Naninovel
 
 Twine
 = Twine
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= Контрольные суммы и подпись пересчитываются автоматически. При смене уровня покемона меняются и его опыт, и характеристики. Используйте файл, выгруженный с консоли (Checkpoint, JKSM, JKSV) или из эмулятора.
+
+Not seen
+= Не встречен
+
+Effort levels
+= Уровни усилий
+
+Dynamax Level
+= Уровень Динамакса
+
+Gigantamax
+= Гигантамакс
+
+Tera Type
+= Тера-тип
+
+Alpha
+= Альфа
+
+Hyper Training
+= Гипертренировка
+
+Satchel
+= Сумка
+
+Picnic ingredients
+= Продукты для пикника
+
+All badges
+= Все значки
+
+Gives you every gym badge you don't have yet.
+= Выдаёт все значки залов, которых у вас ещё нет.
+
+Heal the party
+= Вылечить команду
+
+Restores the HP of every Pokémon in the party.
+= Восстанавливает HP всех покемонов в команде.
+
+Raises every IV of the Pokémon in the party to its limit.
+= Повышает все IV покемонов в команде до предела.
+
+Pokédex: see all
+= Покедекс: встретить всех
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= Отмечает всех ещё не встреченных покемонов в Покедексе как встреченных.
+
+Pokédex: catch all
+= Покедекс: поймать всех
+
+Marks every Pokémon in the Pokédex as caught.
+= Отмечает всех покемонов в Покедексе как пойманных.
+
+{0} of {2} seen, {1} caught
+= Встречено {0} из {2}, поймано {1}
+
+You have caught them all.
+= Вы поймали всех.
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= Чтобы добавить предмет, которого у вас нет, введите его название в фильтр и укажите количество.
+
+Pokédex
+= Покедекс

@@ -13662,9 +13662,6 @@ e.g. Smithing
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat。編輯時會解密存檔，儲存時重新加密。Gil 上限為 9,999,999，道具和素材上限為 99。HP、力量和魔力是角色自身的數值，不含武器和飾品。
 
-Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
-= 將你已擁有的每種素材和催化劑提升到遊戲上限 99。道具和重要物品保持不變。
-
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = 存檔位資料夾中的 generalprogress.bepis。每種武器變體擁有時為 1，否則為 0；關卡檔案（lvlNprogress.bepis）儲存評級和秘密。
 
@@ -29070,9 +29067,6 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves
 = 遊戲畫面：gil、劇情進度和 Triple Triad 戰績、隊伍的經驗、HP 和屬性加成、每種庫存魔法、Guardian Force（經驗、HP、是否已獲得）、全部 198 個背包欄位以及每張 Triple Triad 卡牌的數量。存檔的 CRC 會重新寫入。已在公開存檔上檢查
 
-Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves
-= 遊戲畫面：gil、每位隊員的 CP、HP、力量和魔力，以及道具和素材數量（附製作材料全滿按鈕）。存檔會被解密、編輯並重新加密，同時重新寫入總和檢查碼。已在公開存檔上檢查
-
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves
 = 遊戲畫面：金幣和硬幣、每位隊伍成員的等級、經驗、HP、MP、SP、屬性、裝備和狀態，以及每件物品、武器、護甲、飾品、mana egg 和貴重物品的庫存。已在公開存檔上檢查
 
@@ -40915,6 +40909,60 @@ Magic and abilities
 Learn all magic
 = 學會全部魔法
 
+Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
+= 為尚未擁有的裝備選擇等級即可新增。同類裝備有多件時，顯示最好的一件。
+
+Abilities of roles this character doesn't have yet are left out.
+= 該角色尚未擁有的職能的能力不會列出。
+
+Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.
+= 將每種素材和催化劑設為遊戲上限 99，並新增你沒有的。道具和重要物品保持不變。
+
+A save slot of KHBbSFM_WW.png (PC).
+= KHBbSFM_WW.png 中的一個存檔位（PC）。
+
+Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.
+= 為沒有的指令選擇等級，它就會加入指令列表，可以放進牌組。帶有能力的指令不能在這裡提升，因為在遊戲中升到最高等級才會學會該能力。同一指令有多個時，顯示最好的一個。
+
+KHBbSFM_WW.png (every slot in one file)
+= KHBbSFM_WW.png（所有存檔位都在一個檔案中）
+
+Played as
+= 使用角色
+
+Arena level
+= 競技場等級
+
+Arena medals
+= 競技場獎章
+
+Attack commands
+= 攻擊指令
+
+Magic commands
+= 魔法指令
+
+Movement commands
+= 移動指令
+
+Defense and reprisal commands
+= 防禦與反擊指令
+
+Shotlocks
+= 射擊鎖定
+
+Drive gauge bars
+= 驅動槽格數
+
+Summon level
+= 召喚等級
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX（PC）：檔案中的一個存檔位。請先關閉遊戲；從壓縮包列表中選擇其他存檔位。
+
+Close the game first. Strength, magic and defense follow the level.
+= 請先關閉遊戲。力量、魔法和防禦由等級決定。
+
 A PC save (savedata.dat in one of the data folders).
 = PC 存檔（某個 data 資料夾中的 savedata.dat）。
 
@@ -42883,8 +42931,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = 二進位制（鐵人）存檔：數值在原位置修改，檔案仍是二進位制存檔。遊戲很可能察覺到修改，並停止為該戰役解鎖成就。
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= 資料塊總和檢查碼會自動修正。更改寶可夢的等級時，經驗值和能力值也會一併設定。支援從主機匯出的存檔（Checkpoint、JKSM）或 Citra 系模擬器的存檔；把太陽/月亮和究極之日/月的存檔寫回真實 3DS 時，可能還需要重做簽名塊，只有實機才需要。
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = 超過遊戲等級上限或經驗值不可能的角色，可能無法讀取，或在聯機合作中被拒絕。
@@ -42979,8 +43025,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = 物品欄存在多種讀法，因此數量只顯示，不能修改。
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= 存檔的封印會自動重建。更改寶可夢的等級時，經驗值和能力值也會一併設定。請使用主機（JKSV、Checkpoint）或模擬器中的 `main` 檔案。朱/紫的背包只列出你已經擁有的道具。
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = 世界種子隻影響遊戲尚未生成的地形。修改它不會重做已探索區域，因此新區域可能與之銜接不上。
@@ -43419,3 +43463,72 @@ Naninovel
 
 Twine
 = Twine
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= 總和檢查碼與簽章會自動重做。修改寶可夢的等級時，經驗值和能力值也會隨之調整。請使用從主機匯出的檔案（Checkpoint、JKSM、JKSV）或模擬器中的檔案。
+
+Not seen
+= 未見過
+
+Effort levels
+= 努力等級
+
+Dynamax Level
+= 極巨化等級
+
+Gigantamax
+= 超極巨化
+
+Tera Type
+= 太晶屬性
+
+Alpha
+= 頭目
+
+Hyper Training
+= 極限特訓
+
+Satchel
+= 隨身包
+
+Picnic ingredients
+= 野餐食材
+
+All badges
+= 全部徽章
+
+Gives you every gym badge you don't have yet.
+= 取得所有尚未擁有的道館徽章。
+
+Heal the party
+= 治療同行隊伍
+
+Restores the HP of every Pokémon in the party.
+= 恢復同行隊伍中所有寶可夢的 HP。
+
+Raises every IV of the Pokémon in the party to its limit.
+= 將同行隊伍中寶可夢的個體值全部提升到上限。
+
+Pokédex: see all
+= 圖鑑：全部見過
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= 將圖鑑中尚未遇到的寶可夢全部標記為見過。
+
+Pokédex: catch all
+= 圖鑑：全部捕捉
+
+Marks every Pokémon in the Pokédex as caught.
+= 將圖鑑中的寶可夢全部標記為已捕捉。
+
+{0} of {2} seen, {1} caught
+= 共 {2} 種，見過 {0} 種，已捕捉 {1} 種
+
+You have caught them all.
+= 你已經全部捕捉了。
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= 要新增沒有的道具，請在篩選框中輸入名稱並設定數量。
+
+Pokédex
+= 寶可夢圖鑑
