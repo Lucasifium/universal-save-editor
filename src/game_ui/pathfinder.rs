@@ -463,6 +463,14 @@ mod tests {
     use super::*;
     use serde_json::json;
 
+    /// Rogue Trader keeps its party the same way but has its own screen.
+    #[test]
+    fn rogue_trader_is_not_pathfinder() {
+        let party = json!({"m_EntityData": []});
+        assert!(is_pathfinder(&json!({"party": party, "player": {"Money": 10}})));
+        assert!(!is_pathfinder(&json!({"party": party, "player": {"Money": 10, "Scrap": {"m_Value": 5}}})));
+    }
+
     #[test]
     fn features_picks_and_stacks() {
         // Kingmaker: features under Progression.Features; Wrath: in the unit's Facts, by $ref.
