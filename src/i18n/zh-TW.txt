@@ -54316,3 +54316,108 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = 遊戲畫面：生命值、升級點數、已裝填彈藥，以及攜帶和儲物箱中每種物品的數量
+
+In the stash
+= 儲藏處
+
+Switched on
+= 已啟用
+
+Psi points
+= 靈能點數
+
+Most psi points
+= 靈能點數上限
+
+Sim points
+= 模擬點數
+
+Contract tokens
+= 合約代幣
+
+Intel tokens
+= 情報代幣
+
+Challenge tokens
+= 挑戰代幣
+
+Bullet heads
+= 彈頭
+
+Mechanical parts
+= 機械零件
+
+Electronic parts
+= 電子零件
+
+Prey
+= Prey
+
+save.CSF from %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon. Close the game first.
+= %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames 中的 save.CSF。生命、靈能點數、氧氣、彈藥、神經調節器、醫療包等物品，製作材料，以及每把武器的裝彈數和狀態。請先關閉遊戲。
+
+Game screen: health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon
+= 遊戲畫面：生命、靈能點數、氧氣、彈藥、神經調節器、醫療包等物品，製作材料，以及每把武器的裝彈數和狀態
+
+default_<level>.CSF from %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames. Health, and the ammo, grenades, explosives and medkits you carry. Close the game first.
+= %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames 中的 default_<level>.CSF。生命，以及攜帶的彈藥、手榴彈、炸藥和醫療包。請先關閉遊戲。
+
+Game screen: health, and the ammo, grenades, explosives and medkits you carry
+= 遊戲畫面：生命，以及攜帶的彈藥、手榴彈、炸藥和醫療包
+
+default_main_GlobalData.CSF from %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames. Money, crafting parts, skill points, skills, and the ammo and gadgets in your stash. Close the game first.
+= %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames 中的 default_main_GlobalData.CSF。金錢、製作零件、技能點、技能，以及儲藏處的彈藥和裝備。請先關閉遊戲。
+
+Game screen: money, crafting parts, skill points, skills, and the ammo and gadgets in your stash
+= 遊戲畫面：金錢、製作零件、技能點、技能，以及儲藏處的彈藥和裝備
+
+default_main_GlobalData.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. Money, the three kinds of tokens, and every skill. Close the game first.
+= <Steam>\userdata\<id>\973580\remote\SaveGames 中的 default_main_GlobalData.CSF。金錢、三種代幣和所有技能。請先關閉遊戲。
+
+Game screen: money, the three kinds of tokens, and every skill
+= 遊戲畫面：金錢、三種代幣和所有技能
+
+default_main_globaldata.csf from <Steam>\userdata\<id>\1338770\remote\savegames. Money, the three kinds of tokens, and every skill. Close the game first.
+= <Steam>\userdata\<id>\1338770\remote\savegames 中的 default_main_globaldata.csf。金錢、三種代幣和所有技能。請先關閉遊戲。
+
+Sniper Ghost Warrior Contracts mission
+= Sniper Ghost Warrior Contracts：任務
+
+default_main_<mission>.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. The ammo, grenades and gadgets you carry in this mission. Close the game first.
+= <Steam>\userdata\<id>\973580\remote\SaveGames 中的 default_main_<mission>.CSF。此任務中攜帶的彈藥、手榴彈和裝備。請先關閉遊戲。
+
+Paper cartridges
+= 紙殼彈
+
+Bottles of wine
+= 瓶裝葡萄酒
+
+Save<number>.sf_pc from <install folder>\sr5\_cloudfolder\saves\SR. Cash, experience, perks and weapon skins. Close the game first.
+= <install folder>\sr5\_cloudfolder\saves\SR 中的 Save<number>.sf_pc。現金、經驗、特長和武器外觀。請先關閉遊戲。
+
+Game screen: cash, experience, perks and weapon skins
+= 遊戲畫面：現金、經驗、特長和武器外觀
+
+Radiance
+= 光輝
+
+Stored weapons
+= 儲存的武器
+
+Save<number>.sav from %LOCALAPPDATA%\LOTF2\Saved\SaveGames. Vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage. Close the game first.
+= %LOCALAPPDATA%\LOTF2\Saved\SaveGames 中的 Save<number>.sav。生命力、六項屬性（等級會隨之變化）、物品、強化材料、武器等級以及倉庫中的物品。請先關閉遊戲。
+
+Game screen: vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage
+= 遊戲畫面：生命力、六項屬性（等級會隨之變化）、物品、強化材料、武器等級以及倉庫中的物品
+
+Rot
+= Rot
+
+Kena
+= Kena
+
+SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, health upgrades, abilities and hats. Close the game first.
+= %LOCALAPPDATA%\Kena\Saved\SaveGames 中的 SaveSlot<number>.sav。水晶、Rot、生命值升級、能力和帽子。請先關閉遊戲。
+
+Game screen: crystals, Rot, health upgrades, abilities and hats
+= 遊戲畫面：水晶、Rot、生命值升級、能力和帽子

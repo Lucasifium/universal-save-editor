@@ -54321,3 +54321,108 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = Oyun ekranı: can, geliştirme puanı, doldurulmuş mermi ve taşıdığın ya da sandıkta tuttuğun her eşyanın sayısı
+
+In the stash
+= Zulada
+
+Switched on
+= Açık
+
+Psi points
+= Psi puanı
+
+Most psi points
+= En fazla psi puanı
+
+Sim points
+= Simülasyon puanı
+
+Contract tokens
+= Sözleşme jetonu
+
+Intel tokens
+= İstihbarat jetonu
+
+Challenge tokens
+= Meydan okuma jetonu
+
+Bullet heads
+= Mermi başlığı
+
+Mechanical parts
+= Mekanik parça
+
+Electronic parts
+= Elektronik parça
+
+Prey
+= Prey
+
+save.CSF from %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon. Close the game first.
+= %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames içindeki save.CSF. Sağlık, psi puanı, oksijen, mühimmat, neuromod, ilk yardım kiti ve diğer eşyalar, üretim malzemeleri ile her silahın dolu mermisi ve durumu. Önce oyunu kapat.
+
+Game screen: health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon
+= Oyun ekranı: sağlık, psi puanı, oksijen, mühimmat, neuromod, ilk yardım kiti ve diğer eşyalar, üretim malzemeleri ile her silahın dolu mermisi ve durumu
+
+default_<level>.CSF from %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames. Health, and the ammo, grenades, explosives and medkits you carry. Close the game first.
+= %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames içindeki default_<level>.CSF. Sağlık ile taşıdığın mühimmat, el bombası, patlayıcı ve ilk yardım kitleri. Önce oyunu kapat.
+
+Game screen: health, and the ammo, grenades, explosives and medkits you carry
+= Oyun ekranı: sağlık ile taşıdığın mühimmat, el bombası, patlayıcı ve ilk yardım kitleri
+
+default_main_GlobalData.CSF from %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames. Money, crafting parts, skill points, skills, and the ammo and gadgets in your stash. Close the game first.
+= %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames içindeki default_main_GlobalData.CSF. Para, üretim parçaları, yetenek puanları, yetenekler ile zuladaki mühimmat ve aletler. Önce oyunu kapat.
+
+Game screen: money, crafting parts, skill points, skills, and the ammo and gadgets in your stash
+= Oyun ekranı: para, üretim parçaları, yetenek puanları, yetenekler ile zuladaki mühimmat ve aletler
+
+default_main_GlobalData.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. Money, the three kinds of tokens, and every skill. Close the game first.
+= <Steam>\userdata\<id>\973580\remote\SaveGames içindeki default_main_GlobalData.CSF. Para, üç tür jeton ve bütün yetenekler. Önce oyunu kapat.
+
+Game screen: money, the three kinds of tokens, and every skill
+= Oyun ekranı: para, üç tür jeton ve bütün yetenekler
+
+default_main_globaldata.csf from <Steam>\userdata\<id>\1338770\remote\savegames. Money, the three kinds of tokens, and every skill. Close the game first.
+= <Steam>\userdata\<id>\1338770\remote\savegames içindeki default_main_globaldata.csf. Para, üç tür jeton ve bütün yetenekler. Önce oyunu kapat.
+
+Sniper Ghost Warrior Contracts mission
+= Sniper Ghost Warrior Contracts: görev
+
+default_main_<mission>.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. The ammo, grenades and gadgets you carry in this mission. Close the game first.
+= <Steam>\userdata\<id>\973580\remote\SaveGames içindeki default_main_<mission>.CSF. Bu görevde taşıdığın mühimmat, el bombası ve aletler. Önce oyunu kapat.
+
+Paper cartridges
+= Kâğıt fişek
+
+Bottles of wine
+= Şarap şişesi
+
+Save<number>.sf_pc from <install folder>\sr5\_cloudfolder\saves\SR. Cash, experience, perks and weapon skins. Close the game first.
+= <install folder>\sr5\_cloudfolder\saves\SR içindeki Save<number>.sf_pc. Nakit, deneyim, avantajlar ve silah görünümleri. Önce oyunu kapat.
+
+Game screen: cash, experience, perks and weapon skins
+= Oyun ekranı: nakit, deneyim, avantajlar ve silah görünümleri
+
+Radiance
+= Işıltı
+
+Stored weapons
+= Depodaki silahlar
+
+Save<number>.sav from %LOCALAPPDATA%\LOTF2\Saved\SaveGames. Vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage. Close the game first.
+= %LOCALAPPDATA%\LOTF2\Saved\SaveGames içindeki Save<number>.sav. Canlılık, altı özellik (seviye onları izler), eşyalar, yükseltme malzemeleri, silah seviyeleri ve depodakiler. Önce oyunu kapat.
+
+Game screen: vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage
+= Oyun ekranı: canlılık, altı özellik (seviye onları izler), eşyalar, yükseltme malzemeleri, silah seviyeleri ve depodakiler
+
+Rot
+= Rot
+
+Kena
+= Kena
+
+SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, health upgrades, abilities and hats. Close the game first.
+= %LOCALAPPDATA%\Kena\Saved\SaveGames içindeki SaveSlot<number>.sav. Kristaller, Rot, sağlık geliştirmeleri, yetenekler ve şapkalar. Önce oyunu kapat.
+
+Game screen: crystals, Rot, health upgrades, abilities and hats
+= Oyun ekranı: kristaller, Rot, sağlık geliştirmeleri, yetenekler ve şapkalar
