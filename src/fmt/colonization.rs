@@ -49,7 +49,7 @@ fn layout(d: &[u8]) -> Option<(usize, usize, usize)> {
     }
     let (player, units, colonies) = (word(d, 0x28), word(d, 0x2C), word(d, 0x2E));
     let nations = COLONIES + COLONY * colonies + UNIT * units;
-    (player < 4 && d[0x36] < 5 && d.len() > nations + 4 * NATION).then_some((player, colonies, nations + NATION * player))
+    (player < 4 && colonies < 256 && d[0x36] < 5 && d.len() > nations + 4 * NATION).then_some((player, colonies, nations + NATION * player))
 }
 
 pub fn looks(d: &[u8]) -> bool {

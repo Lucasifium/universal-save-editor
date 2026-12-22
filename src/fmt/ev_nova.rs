@@ -1,6 +1,6 @@
 //! Escape Velocity Nova pilots (`.plt`, the Windows version): two records with a length before
-//! each, the pilot's and the galaxy's, then the name of the ship. Places as described by the
-//! Drydock project.
+//! each, the pilot's and the galaxy's, then the name of the ship. The game scrambles both records
+//! when it saves, and also reads them plain. Places as described by the Drydock project.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -54,6 +54,44 @@ fn short(d: &[u8], at: usize) -> i64 {
     i16::from_le_bytes([d[at], d[at + 1]]).into()
 }
 
+/// Scrambles a record, or puts it back: every four bytes against the next number of a series.
+fn scramble(record: &mut [u8]) {
+    const STEP: u32 = 0xDEAD_BEEF;
+    let mut key: u32 = 0xB36A_210F;
+    for part in record.chunks_mut(4) {
+        for (byte, k) in part.iter_mut().zip(key.to_be_bytes()) {
+            *byte ^= k;
+        }
+        key = key.wrapping_add(STEP) ^ STEP;
+    }
+}
+
+/// Where the two records are, and whether each is scrambled. The game takes a record as plain when
+/// its first number is under 0x800.
+fn records(d: &[u8]) -> [(std::ops::Range<usize>, bool); 2] {
+    [4..4 + PILOT, GALAXY_AT..GALAXY_AT + GALAXY].map(|r| {
+        let scrambled = d[r.start + 1] >= 8;
+        (r, scrambled)
+    })
+}
+
+fn plain(d: &[u8]) -> Vec<u8> {
+    let mut out = d.to_vec();
+    for (r, _) in records(d).into_iter().filter(|r| r.1) {
+        scramble(&mut out[r]);
+    }
+    out
+}
+
+/// Scrambles again the records that were scrambled in the file.
+fn put(file: &[u8], edited: &[u8]) -> Vec<u8> {
+    let mut out = edited.to_vec();
+    for (r, _) in records(file).into_iter().filter(|r| r.1) {
+        scramble(&mut out[r]);
+    }
+    out
+}
+
 pub fn looks(d: &[u8]) -> bool {
     d.len() > SHIP_NAME && d.len() < SHIP_NAME + 256 && long(d, 0) == PILOT as i64 && long(d, 4 + PILOT) == GALAXY as i64
 }
@@ -62,9 +100,21 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("This is not an EV Nova pilot.".into());
     }
+    let file = d;
+    let d = &plain(file)[..];
+    // The galaxy's record starts with the version of the save, 300 or a little more. A pilot moved
+    // over from a Mac has its numbers the other way round.
+    if !(300..0x800).contains(&short(d, GALAXY_AT)) {
+        return Err("This is not an EV Nova pilot in the Windows format.".into());
+    }
     let text = |d: &[u8]| -> String { d.iter().take_while(|&&c| c != 0).map(|&c| c as char).collect() };
     let mut b = Builder::new(d);
-    let nickname = &d[NICKNAME + 1..][..usize::from(d[NICKNAME]).min(63)];
+    b.inside(file, put);
+    // Some pilots keep the length of the nickname before it.
+    let nickname = match d[NICKNAME] {
+        n @ 1..=31 => &d[NICKNAME + 1..][..usize::from(n)],
+        _ => &d[NICKNAME..][..63],
+    };
     b.info(&["Pilot", "Nickname"], text(nickname));
     b.info(&["Pilot", "Ship"], text(&d[SHIP_NAME..]));
     b.ranged(&["Pilot", "Credits"], CREDITS, Kind::I32, 0, CREDITS_MOST.max(long(d, CREDITS)));
@@ -98,6 +148,7 @@ mod tests {
         let put = |d: &mut Vec<u8>, at: usize, v: &[u8]| d[at..at + v.len()].copy_from_slice(v);
         put(&mut d, 0, &(PILOT as u32).to_le_bytes());
         put(&mut d, 4 + PILOT, &(GALAXY as u32).to_le_bytes());
+        put(&mut d, GALAXY_AT, &300u16.to_le_bytes());
         put(&mut d, NICKNAME, b"\x06Player");
         put(&mut d, SHIP_NAME, b"Shuttle");
         put(&mut d, CREDITS, &25_000u32.to_le_bytes());
@@ -125,6 +176,20 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         d[0] = 0;
         assert!(!looks(&d));
+    }
+
+    #[test]
+    fn a_scrambled_pilot_stays_scrambled() {
+        let plain = sample();
+        let file = put(&{ let mut f = plain.clone(); f[5] = 8; f[GALAXY_AT + 1] = 8; f }, &plain);
+        // An empty stretch shows the series itself.
+        assert_eq!(file[4..12], [0xB3, 0x6A, 0x21, 0x0F, 0x4C, 0xBA, 0x61, 0x11]);
+        let mut doc = parse(&file).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), file);
+        doc.set("/Pilot/Credits", 77_000.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_ne!(out[CREDITS..CREDITS + 4], 77_000u32.to_le_bytes());
+        assert_eq!(parse(&out).unwrap().view.pointer("/Pilot/Credits").unwrap(), 77_000);
     }
 
     #[test]

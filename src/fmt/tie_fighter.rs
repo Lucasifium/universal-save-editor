@@ -6,6 +6,8 @@ use crate::tree::TreeDoc;
 
 pub const KIND: &str = "TIE Fighter pilot";
 const SIZE: usize = 2 * 1928;
+/// Training of craft the game does not fly, set to the same step in every pilot.
+const TRAINING: usize = 97;
 /// Eight places for each craft, of which the game uses four.
 const SIMULATOR: usize = 520;
 const BATTLES: usize = 617;
@@ -54,6 +56,8 @@ pub fn looks(d: &[u8]) -> bool {
                 && d[MISSIONS..MISSIONS + 13].iter().all(|&m| m <= 8)
                 && d[SIMULATOR..SIMULATOR + 56].iter().all(|&m| m <= 1)
                 && d[7] < 0x80
+                && (1..8).contains(&d[TRAINING])
+                && d[TRAINING..TRAINING + 5].iter().all(|&t| t == d[TRAINING])
         })
 }
 
@@ -92,6 +96,9 @@ mod tests {
 
     fn sample() -> Vec<u8> {
         let mut d = vec![0u8; SIZE];
+        for half in [0, SIZE / 2] {
+            d[half + TRAINING..half + TRAINING + 5].fill(2);
+        }
         d[2] = 2;
         d[3] = 1;
         d[4..8].copy_from_slice(&85_021u32.to_le_bytes());
