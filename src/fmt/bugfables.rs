@@ -41,6 +41,10 @@ fn int(t: &str) -> Option<i64> {
     t.trim().parse().ok()
 }
 
+fn member(id: i64) -> String {
+    usize::try_from(id).ok().and_then(|i| NAMES.get(i)).map_or_else(|| format!("Member {id}"), |n| n.to_string())
+}
+
 /// The plain save text and the values shown, when `data` is a PC save.
 pub fn open(data: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
     // The text starts with the player's X position: a digit or '-' (0x30..0x39, 0x2D XOR 543).
@@ -68,9 +72,8 @@ pub fn open(data: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
             return None;
         }
         let id = int(f[0])?;
-        let name = usize::try_from(id).ok().and_then(|i| NAMES.get(i)).map(|n| n.to_string()).unwrap_or_else(|| format!("Member {id}"));
         let mut o = Map::new();
-        o.insert("Member".into(), json!(name));
+        o.insert("Member".into(), json!(member(id)));
         for (k, i) in MEMBER {
             o.insert(k.into(), json!(int(f[i])?));
         }
@@ -109,6 +112,9 @@ pub fn pack(plain: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
         let mut ms: Vec<String> = lines[1].split('@').map(str::to_string).collect();
         for (m, o) in ms.iter_mut().zip(p) {
             let mut f: Vec<String> = m.split(',').map(str::to_string).collect();
+            if f.first().and_then(|t| int(t)).map(member) != o.get("Member").and_then(Value::as_str).map(str::to_string) {
+                return Err("The party members can't be renamed or swapped".into());
+            }
             for (k, i) in MEMBER {
                 if let Some(t) = f.get_mut(i) {
                     patch(t, o.get(k));
@@ -157,5 +163,11 @@ mod tests {
         let d = std::fs::read(p).unwrap();
         let (plain, js) = open(&d).unwrap();
         assert_eq!(pack(&plain, &js).unwrap(), d);
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
     }
 }

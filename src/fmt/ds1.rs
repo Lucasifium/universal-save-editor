@@ -312,7 +312,7 @@ pub fn parse(p: &[u8]) -> Result<TreeDoc, String> {
     if let Some(at) = porter_counters(p) {
         b.ranged(&["Likes", "Likes received"], at + 80, Kind::U32, 0, 99_999_999);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Each facility's material stocks and the likes counter; the data's MD5 is written again on save.")))
+    Ok(b.finish(KIND, Checksum::Custom(|d| fix_md5(d))).with_note(crate::i18n::tx("Each facility's material stocks and the likes counter; the data's MD5 is written again on save.")))
 }
 
 #[cfg(test)]
@@ -367,10 +367,8 @@ mod tests {
         assert_eq!(doc.view.pointer("/Save/Connected facilities").unwrap(), 2);
         assert_eq!(doc.view.pointer("/Likes/Likes received").unwrap(), 59027);
         doc.set("/Facilities/Capital Knot City/Metals", serde_json::Value::from(4000)).unwrap();
-        let mut edited = doc.to_bytes().unwrap();
-        assert!(!looks_data(&edited), "the MD5 no longer matches until it is written again");
-        fix_md5(&mut edited);
-        assert!(looks_data(&edited));
+        let edited = doc.to_bytes().unwrap();
+        assert!(looks_data(&edited), "the MD5 is written again");
         assert_eq!(parse(&edited).unwrap().view.pointer("/Facilities/Capital Knot City/Metals").unwrap(), 4000);
     }
 
@@ -418,5 +416,11 @@ mod tests {
         let back = join(&p.meta, &p.png, p.seed, &p.account, &p.stream);
         assert_eq!(sizes(&back), sizes(&d));
         assert_eq!(back[24..], d[24..]);
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("image", &image(), 30);
     }
 }

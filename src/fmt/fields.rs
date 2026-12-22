@@ -125,6 +125,16 @@ pub type Wrap = fn(&[u8], &[u8]) -> Vec<u8>;
 /// hold what was edited (first)? Used after `Post` ran.
 pub type Agrees = fn(&Value, &Value) -> bool;
 
+/// What the values should read back as (see `Builder::becomes`), from what the screen shows.
+#[derive(Clone)]
+pub struct Becomes(Arc<dyn Fn(&Value) -> Value + Send + Sync>);
+
+impl std::fmt::Debug for Becomes {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.write_str("Becomes")
+    }
+}
+
 /// How the file's checksum is kept right after an edit.
 #[allow(dead_code)]
 #[derive(Clone, Debug)]
@@ -323,9 +333,148 @@ struct FieldsBackend {
     checksum: Checksum,
     post: Option<Post>,
     agrees: Option<Agrees>,
+    becomes: Option<Becomes>,
+    shared: Arc<Shared>,
+}
+
+/// Values stored in the same bytes as others (a star in a level's list and in the total list, a
+/// maximum and the flags it's made of), so the screen shows both change.
+#[derive(Debug, Default)]
+struct Shared {
+    /// For each leaf, the others that writing it changes.
+    with: HashMap<usize, Vec<usize>>,
+    pointers: HashMap<usize, Vec<String>>,
+}
+
+/// Which bits of the value a leaf covers, laid out as in the file.
+fn mask(l: &Leaf) -> Vec<u8> {
+    let Some((shift, width, _)) = l.bits else { return vec![0xFF; l.kind.size()] };
+    let m = ((1u64 << width) - 1) << shift;
+    let mut out: Vec<u8> = (0..l.kind.size()).map(|i| (m >> (8 * i)) as u8).collect();
+    if l.big_endian {
+        out.reverse();
+    }
+    out
+}
+
+/// Every place a leaf is written to: offset and covered bits.
+fn places(l: &Leaf) -> Vec<(usize, Vec<u8>)> {
+    let mut out: Vec<(usize, Vec<u8>)> = std::iter::once(l.at).chain(l.also.iter().copied()).map(|at| (at, mask(l))).collect();
+    out.extend(l.also_as.iter().map(|&(at, kind)| (at, vec![0xFF; kind.size()])));
+    out.extend(l.also_less.iter().map(|&(at, _)| (at, vec![0xFF; l.kind.size()])));
+    out
+}
+
+/// The bytes for `v` at each of the leaf's `places`.
+fn writes(l: &Leaf, v: &Value) -> Result<Vec<(usize, Vec<u8>)>, String> {
+    let bytes = encode(l, v)?;
+    let mut out: Vec<(usize, Vec<u8>)> = std::iter::once(l.at).chain(l.also.iter().copied()).map(|at| (at, bytes.clone())).collect();
+    for &(at, kind) in &l.also_as {
+        let copy = Leaf { at, kind, also: vec![], also_as: vec![], also_less: vec![], bits: None, ..l.clone() };
+        out.push((at, encode(&copy, v)?));
+    }
+    for &(at, less) in &l.also_less {
+        let n = v.as_i64().ok_or("This value must be a whole number")?.checked_sub(less).ok_or("This value is out of range")?;
+        let copy = Leaf { at, range: None, also: vec![], also_as: vec![], also_less: vec![], bits: None, ..l.clone() };
+        out.push((at, encode(&copy, &Value::from(n))?));
+    }
+    Ok(out)
+}
+
+/// Writes the leaf's bits over `out`, which holds the file from `from` on (or a part of it).
+fn lay(out: &mut [u8], from: usize, l: &Leaf, v: &Value) -> Result<Vec<usize>, String> {
+    let writes = writes(l, v)?;
+    for ((at, bytes), (_, mask)) in writes.iter().zip(places(l)) {
+        for (i, (b, m)) in bytes.iter().zip(mask).enumerate() {
+            if let Some(o) = (at + i).checked_sub(from).and_then(|i| out.get_mut(i)) {
+                *o = *o & !m | b & m;
+            }
+        }
+    }
+    Ok(writes.into_iter().map(|w| w.0).collect())
+}
+
+/// What the screen shows for a leaf whose bytes are `b`. None when it would be left out.
+fn shown(l: &Leaf, b: &[u8]) -> Option<Value> {
+    let raw = read(b, 0, l.kind, l.big_endian)?;
+    let raw = match l.bits {
+        Some((shift, width, bias)) => {
+            let n = (raw.as_u64()? >> shift) & ((1u64 << width) - 1);
+            if l.names.is_none() && l.range.is_none() && (width, bias) == (1, 0) {
+                return Some(Value::Bool(n == 1));
+            }
+            Value::from(n as i64 + bias)
+        }
+        None => raw,
+    };
+    match (&l.names, &l.values) {
+        (Some(names), Some(values)) => {
+            let n = raw.as_u64()?;
+            names.get(values.iter().position(|v| *v == n)?).cloned().map(Value::String)
+        }
+        (Some(names), None) => names.get(raw.as_u64()? as usize).cloned().map(Value::String),
+        _ => Some(raw),
+    }
+}
+
+impl Shared {
+    fn of(leaves: &[Leaf], editable: &HashMap<String, usize>) -> Shared {
+        let stored = |i: &usize| leaves[*i].tag.is_none();
+        let mut by_place: Vec<usize> = (0..leaves.len()).filter(stored).collect();
+        by_place.sort_by_key(|&i| leaves[i].at);
+        let mut with: HashMap<usize, Vec<usize>> = HashMap::new();
+        for a in (0..leaves.len()).filter(stored) {
+            for (at, bits) in places(&leaves[a]) {
+                let first = by_place.partition_point(|&i| leaves[i].at + 8 <= at);
+                for &b in by_place[first..].iter().take_while(|&&i| leaves[i].at < at + bits.len()) {
+                    let l = &leaves[b];
+                    let meet = |m: &[u8]| m.iter().enumerate().any(|(i, m)| (l.at + i).checked_sub(at).and_then(|i| bits.get(i)).is_some_and(|n| n & m != 0));
+                    if a != b && meet(&mask(l)) {
+                        let list = with.entry(a).or_default();
+                        if !list.contains(&b) {
+                            list.push(b);
+                        }
+                    }
+                }
+            }
+        }
+        let mut pointers: HashMap<usize, Vec<String>> = with.iter().flat_map(|(&a, l)| std::iter::once(a).chain(l.iter().copied())).map(|i| (i, vec![])).collect();
+        if !pointers.is_empty() {
+            for (p, i) in editable {
+                if let Some(list) = pointers.get_mut(i) {
+                    list.push(p.clone());
+                }
+            }
+        }
+        Shared { with, pointers }
+    }
 }
 
 impl Backend for FieldsBackend {
+    fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        let now = |i: usize| self.shared.pointers.get(&i).and_then(|p| p.iter().find_map(|p| view.pointer(p)));
+        let (Some(others), Some(new)) = (self.shared.with.get(&leaf), now(leaf)) else { return vec![] };
+        let mut out = vec![];
+        for &other in others {
+            let l = &self.leaves[other];
+            let Some(mut bytes) = self.data.get(l.at..l.at + l.kind.size()).map(<[u8]>::to_vec) else { continue };
+            // What is in those bytes now: the file's, with what was edited on top.
+            if let Some(v) = now(other).filter(|v| shown(l, &bytes).as_ref() != Some(*v)) {
+                let any = Leaf { range: l.range.map(|_| (i64::MIN, i64::MAX)), ..l.clone() };
+                if lay(&mut bytes, l.at, &any, v).is_err() {
+                    continue;
+                }
+            }
+            if lay(&mut bytes, l.at, &self.leaves[leaf], new).is_err() {
+                continue;
+            }
+            if let Some(v) = shown(l, &bytes) {
+                out.extend(self.shared.pointers[&other].iter().map(|p| (p.clone(), v.clone())));
+            }
+        }
+        out
+    }
+
     fn agrees(&self, view: &Value, _changes: &[(usize, Value)], other: &Value) -> Option<bool> {
         self.agrees.map(|f| f(view, other))
     }
@@ -339,48 +488,18 @@ impl Backend for FieldsBackend {
         let mut touched: Vec<usize> = vec![];
         for (leaf, v) in changes {
             let l = &self.leaves[*leaf];
-            let bytes = encode(l, v)?;
             if let Some(tag) = &l.tag {
+                encode(l, v)?;
                 chosen.push((tag.clone(), v.as_str().map_or_else(|| v.to_string(), str::to_string)));
                 continue;
             }
-            for at in std::iter::once(l.at).chain(l.also.iter().copied()) {
-                let size = l.kind.size();
-                match l.bits {
-                    // Merge the new bits into what the file holds there now.
-                    Some((shift, width, _)) => {
-                        let le = |b: &[u8]| -> u64 {
-                            let mut x = 0u64;
-                            for i in 0..size {
-                                x |= u64::from(if l.big_endian { b[size - 1 - i] } else { b[i] }) << (8 * i);
-                            }
-                            x
-                        };
-                        let mask = ((1u64 << width) - 1) << shift;
-                        let merged = (le(&out[at..at + size]) & !mask) | (le(&bytes) & mask);
-                        let mut nb: Vec<u8> = (0..size).map(|i| (merged >> (8 * i)) as u8).collect();
-                        if l.big_endian {
-                            nb.reverse();
-                        }
-                        out[at..at + size].copy_from_slice(&nb);
-                    }
-                    None => out[at..at + size].copy_from_slice(&bytes),
-                }
-                touched.push(at);
-            }
-            for &(at, kind) in &l.also_as {
-                let copy = Leaf { at, kind, also: vec![], also_as: vec![], also_less: vec![], bits: None, ..l.clone() };
-                let bytes = encode(&copy, v)?;
-                out[at..at + kind.size()].copy_from_slice(&bytes);
-                touched.push(at);
-            }
-            for &(at, less) in &l.also_less {
-                let n = v.as_i64().ok_or("This value must be a whole number")?.checked_sub(less).ok_or("This value is out of range")?;
-                let copy = Leaf { at, range: None, also: vec![], also_as: vec![], also_less: vec![], bits: None, ..l.clone() };
-                let bytes = encode(&copy, &Value::from(n))?;
-                out[at..at + l.kind.size()].copy_from_slice(&bytes);
-                touched.push(at);
-            }
+            let done = match lay(&mut out, 0, l, v) {
+                // A value that changed because it shares its bytes with an edited one can be past
+                // its own limits.
+                Err(_) if l.range.is_some() && self.shared.pointers.contains_key(leaf) => lay(&mut out, 0, &Leaf { range: Some((i64::MIN, i64::MAX)), ..l.clone() }, v),
+                done => done,
+            };
+            touched.extend(done?);
         }
         if let (Some(post), false) = (self.post, chosen.is_empty()) {
             post(&mut out, &chosen)?;
@@ -436,6 +555,14 @@ impl Backend for FieldsBackend {
         self.leaves[leaf].moves
     }
 
+    fn expected(&self, view: &Value) -> Option<Value> {
+        self.becomes.as_ref().map(|f| f.0(view))
+    }
+
+    fn sums_up(&self) -> bool {
+        true
+    }
+
     fn follows(&self, leaf: usize) -> bool {
         self.leaves[leaf].follows
     }
@@ -470,11 +597,12 @@ pub struct Builder<'a> {
     editable: HashMap<String, usize>,
     wrap: Option<(Arc<Vec<u8>>, Wrap)>,
     agrees: Option<Agrees>,
+    becomes: Option<Becomes>,
 }
 
 impl<'a> Builder<'a> {
     pub fn new(d: &'a [u8]) -> Self {
-        Self { d, big_endian: false, view: Map::new(), leaves: vec![], editable: HashMap::new(), wrap: None, agrees: None }
+        Self { d, big_endian: false, view: Map::new(), leaves: vec![], editable: HashMap::new(), wrap: None, agrees: None, becomes: None }
     }
 
     fn slot(&mut self, path: &[&str]) -> Option<&mut Map<String, Value>> {
@@ -744,12 +872,18 @@ impl<'a> Builder<'a> {
         self.agrees = Some(f);
     }
 
+    /// The `Post` step adds to values that can be edited themselves: `f` says what they become.
+    pub fn becomes(&mut self, f: impl Fn(&Value) -> Value + Send + Sync + 'static) {
+        self.becomes = Some(Becomes(Arc::new(f)));
+    }
+
     pub fn finish(self, kind_name: &str, checksum: Checksum) -> TreeDoc {
         self.finish_with(kind_name, checksum, None)
     }
 
     pub fn finish_with(self, kind_name: &str, checksum: Checksum, post: Option<Post>) -> TreeDoc {
-        let backend = FieldsBackend { wrap: self.wrap, data: Arc::new(self.d.to_vec()), leaves: self.leaves, checksum, post, agrees: self.agrees };
+        let shared = Arc::new(Shared::of(&self.leaves, &self.editable));
+        let backend = FieldsBackend { wrap: self.wrap, data: Arc::new(self.d.to_vec()), leaves: self.leaves, checksum, post, agrees: self.agrees, becomes: self.becomes, shared };
         TreeDoc::new(Value::Object(self.view), self.editable, kind_name, Box::new(backend))
     }
 }
@@ -757,6 +891,35 @@ impl<'a> Builder<'a> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// Two values in the same bytes change together on the screen and in the file.
+    #[test]
+    fn values_that_share_bytes_change_together() {
+        let d = [0b0000_0001u8, 0, 7, 0];
+        let mut b = Builder::new(&d);
+        b.ranged(&["Stars"], 0, Kind::U8, 0, 9);
+        b.tick(&["Level 1"], 0, Kind::U8, 0);
+        b.tick(&["Level 2"], 0, Kind::U8, 1);
+        b.tick(&["Same as level 2"], 0, Kind::U16, 1);
+        b.field(&["Other"], 1, Kind::U8);
+        b.field(&["Copied"], 2, Kind::U8);
+        b.field(&["Copy"], 3, Kind::U8);
+        b.mirror(&["Copied"], 3);
+        let mut doc = b.finish("test", Checksum::None);
+        doc.set("/Level 2", true.into()).unwrap();
+        assert_eq!(doc.view["Stars"], 3);
+        assert_eq!(doc.view["Same as level 2"], true);
+        doc.set("/Level 1", false.into()).unwrap();
+        assert_eq!((&doc.view["Stars"], &doc.view["Level 2"]), (&2.into(), &true.into()));
+        doc.set("/Stars", 9.into()).unwrap();
+        assert_eq!((&doc.view["Level 1"], &doc.view["Same as level 2"]), (&true.into(), &false.into()));
+        doc.set("/Same as level 2", true.into()).unwrap();
+        doc.set("/Copied", 5.into()).unwrap();
+        assert_eq!((&doc.view["Copy"], &doc.view["Other"]), (&5.into(), &0.into()));
+        // 11 is past what "Stars" takes itself.
+        assert_eq!(doc.view["Stars"], 11);
+        assert_eq!(doc.to_bytes().unwrap(), [11, 0, 5, 5]);
+    }
 
     #[test]
     fn a_value_kept_in_step_may_differ_unless_edited() {

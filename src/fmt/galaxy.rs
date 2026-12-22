@@ -100,6 +100,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let p = [slot.as_str()];
             put(&mut b, &p, at(b"PLAY"), g::G2_PLAY);
             put(&mut b, &p, at(b"FLG1"), g::G2_FLG1);
+            b.follows(&[&slot, "General", "World map unlocked"]);
             put(&mut b, &p, at(b"VLE1"), g::G2_VLE1);
             put(&mut b, &p, at(b"STF1"), g::G2_STF1);
             put(&mut b, &p, at(b"SSWM"), g::G2_SSWM);
@@ -138,7 +139,7 @@ fn fix(d: &mut Vec<u8>, touched: &[usize]) {
         if let Some(t) = table(d, count) {
             for k in 1..=slots {
                 let (Some(gala), Some(flg)) = (find(&t, &format!("user{k}"), b"GALA"), find(&t, &format!("user{k}"), b"FLG1")) else { continue };
-                if touched.iter().any(|&x| x >= gala && x < gala + 0x739) && flg + 0x2c < d.len() {
+                if touched.iter().any(|&x| x >= gala && x < gala + 0x739) && !touched.contains(&(flg + 0x2c)) && flg + 0x2c < d.len() {
                     d[flg + 0x2c] |= 0x80;
                 }
             }
@@ -206,5 +207,11 @@ mod tests {
         let mut d = blank2();
         d[0x100] = 1;
         assert!(!looks(&d));
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("blank2", &blank2(), 30);
     }
 }
