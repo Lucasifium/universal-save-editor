@@ -1,0 +1,15 @@
+name = "Yoku's Island Express"
+tab = "Yoku"
+accent = [240, 170, 60]
+markers = ["/_global/fruit", "/_global/ball_laps_rolled"]
+subtitle = '''0.save (1, 2) from Steam\userdata\<account>\334940\remote, or AppData\Roaming\Villa Gorilla\Yoku's Island Express. Fruit and the collected totals. Close the game first.'''
+tiles = [
+    ["Fruit", "/_global/fruit"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Fruit collected in all", "/_global/total_fruit"],
+    ["Slugs exploded", "/_global/slugs_exploded"],
+]

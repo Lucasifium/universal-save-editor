@@ -1,0 +1,40 @@
+name = "Home Behind 2"
+tab = "Convoy"
+accent = [180, 150, 90]
+kind = ".NET BinaryFormatter (ReGameData)"
+markers = ["/PlayerData/supply", "/PlayerData/oil", "/PlayerData/heros", "/PlayerData/money"]
+subtitle = 'ReSave.dat from <install folder>\HomeBehind2_Data\Save. Money, supplies, oil, building materials, reputation and every hero. Close the game first.'
+tiles = [
+    ["Money", "/PlayerData/money"],
+    ["Supplies", "/PlayerData/supply"],
+    ["Oil", "/PlayerData/oil"],
+]
+
+[[sections]]
+title = "Materials"
+rows = [
+    ["Wood", "/PlayerData/wood"],
+    ["Stone", "/PlayerData/stone"],
+    ["Metal", "/PlayerData/metal"],
+    ["Electronics", "/PlayerData/elec"],
+]
+
+[[sections]]
+title = "Convoy"
+rows = [
+    ["Good reputation", "/PlayerData/goodFame"],
+    ["Bad reputation", "/PlayerData/badFame"],
+    ["Most members", "/PlayerData/maxMemberNum"],
+]
+
+[[tables]]
+title = "Heroes"
+path = "/PlayerData/heros"
+name = ["/name"]
+cols = [
+    ["Level", "/lv"],
+    ["Experience", "/exp"],
+    ["Stars", "/star"],
+    ["Attribute points", "/leftAttri"],
+    ["Health", "/hp"],
+]

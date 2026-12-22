@@ -1,0 +1,39 @@
+name = "Morbid: The Seven Acolytes"
+tab = "Striver"
+accent = [120, 40, 60]
+markers = ["/player|xp", "/player|krombi_used", "/blessing|slots"]
+subtitle = 'profile0.msav (one file per slot) from AppData\Local\Morbid\savegame. Experience, skill points, sanity, potions and the level of every blessing. Close the game first.'
+tiles = [
+    ["Experience", "/player|xp"],
+    ["Skill points", "/player|level_points"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Level", "/player|level"],
+    ["Experience for the next level", "/player|level_next"],
+    ["Sanity", "/player|sanity"],
+    ["Health potions", "/player|potions"],
+    ["Sanity potions", "/player|sanity_potions"],
+    ["Gas tanks", "/player|gas_tanks"],
+    ["Maximum gas", "/player|max_gas"],
+]
+
+[[sections]]
+title = "Blessing levels"
+rows = [
+    ["Stoutness", "/blessing|stoutnesslvl"],
+    ["Fitness", "/blessing|fitnesslvl"],
+    ["Acrobat", "/blessing|acrobatlvl"],
+    ["Healer", "/blessing|healerlvl"],
+    ["Recovery", "/blessing|recoverylvl"],
+    ["Sane", "/blessing|sanelvl"],
+    ["Gunslinger", "/blessing|gunslingerlvl"],
+    ["Learned", "/blessing|learnedlvl"],
+    ["Shroomer", "/blessing|shroomerlvl"],
+    ["Krombi", "/blessing|krombilvl"],
+    ["Assassin", "/blessing|assassinlvl"],
+    ["Shadow", "/blessing|shadowlvl"],
+    ["Acolyte", "/blessing|acolytelvl"],
+]

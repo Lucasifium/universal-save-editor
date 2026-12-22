@@ -1,32 +1,32 @@
 name = "Ash of Gods: Redemption"
 tab = "Journey"
 accent = [170, 70, 50]
-markers = ["/States/@last/StringVariables/=?Name=ThornResources.Strix/Value", "/States/@last/CharacterLevelingStates"]
+markers = ["/States/$/StringVariables/=?Name=ThornResources.Strix/Value", "/States/$/CharacterLevelingStates"]
 subtitle = '''slot<n>.jp or slot<n>.jpz from %USERPROFILE%\AppData\LocalLow\AurumDust LLC\Ash of Gods. Gold, strix and morale of both caravans, and how loyal and how badly hurt each companion is, at the newest point of the save. Close the game first.'''
 tiles = [
-    ["Gold", "/States/@last/StringVariables/=?Name=ThornResources.Gold/Value"],
-    ["Strix", "/States/@last/StringVariables/=?Name=ThornResources.Strix/Value"],
+    ["Gold", "/States/$/StringVariables/=?Name=ThornResources.Gold/Value"],
+    ["Strix", "/States/$/StringVariables/=?Name=ThornResources.Strix/Value"],
 ]
 
 [[sections]]
 title = "Thorn's caravan"
 rows = [
-    ["Gold", "/States/@last/StringVariables/=?Name=ThornResources.Gold/Value"],
-    ["Strix", "/States/@last/StringVariables/=?Name=ThornResources.Strix/Value"],
-    ["Team morale", "/States/@last/StringVariables/=?Name=ThornResources.TeamMorale/Value"],
+    ["Gold", "/States/$/StringVariables/=?Name=ThornResources.Gold/Value"],
+    ["Strix", "/States/$/StringVariables/=?Name=ThornResources.Strix/Value"],
+    ["Team morale", "/States/$/StringVariables/=?Name=ThornResources.TeamMorale/Value"],
 ]
 
 [[sections]]
 title = "Lo Pheng's group"
 rows = [
-    ["Gold", "/States/@last/StringVariables/=?Name=LoPhengResources.Gold/Value"],
-    ["Strix", "/States/@last/StringVariables/=?Name=LoPhengResources.Strix/Value"],
-    ["Team morale", "/States/@last/StringVariables/=?Name=LoPhengResources.TeamMorale/Value"],
+    ["Gold", "/States/$/StringVariables/=?Name=LoPhengResources.Gold/Value"],
+    ["Strix", "/States/$/StringVariables/=?Name=LoPhengResources.Strix/Value"],
+    ["Team morale", "/States/$/StringVariables/=?Name=LoPhengResources.TeamMorale/Value"],
 ]
 
 [[tables]]
 title = "Loyalty"
-path = "/States/@last/StringVariables"
+path = "/States/$/StringVariables"
 name = ["/Name"]
 cols = [
     ["Loyalty", "/Value"],
@@ -60,7 +60,7 @@ names = [
 
 [[tables]]
 title = "Injuries"
-path = "/States/@last/StringVariables"
+path = "/States/$/StringVariables"
 name = ["/Name"]
 cols = [
     ["Injury", "/Value"],

@@ -1,0 +1,32 @@
+name = "DC League of Super-Pets: The Adventures of Krypto and Ace"
+tab = "Heroes"
+accent = [60, 130, 220]
+markers = ["/abilityData/remainingAbilityPoints", "/petAdoptionData/petAdoptionRank"]
+subtitle = 'savedata.json from AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves. Ability points, ability levels and pet adoption. Close the game first.'
+tiles = [
+    ["Ability points", "/abilityData/remainingAbilityPoints"],
+    ["Adoption rank", "/petAdoptionData/petAdoptionRank"],
+    ["Adoption experience", "/petAdoptionData/petAdoptionXp"],
+]
+
+[[tables]]
+title = "Main abilities"
+path = "/abilityData/primaryAbilities"
+cols = [
+    ["Level", "/currentLevel"],
+]
+
+[[tables]]
+title = "Super abilities"
+path = "/abilityData/superAbilities"
+cols = [
+    ["Level", "/currentLevel"],
+]
+
+[[tables]]
+title = "Pets waiting for a home"
+path = "/petAdoptionData/ownedPetCards"
+name = ["/id"]
+cols = [
+    ["Happiness", "/happiness"],
+]

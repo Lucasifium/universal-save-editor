@@ -86,6 +86,8 @@ pub mod bloodstained;
 pub mod dmc1;
 pub mod borderlands1;
 pub mod evil_within;
+pub mod expedition33;
+pub mod expedition33_tables;
 pub mod genzero;
 pub mod genzero_names;
 pub mod nier_replicant;
@@ -150,6 +152,7 @@ pub mod midnight_suns;
 pub mod splitfiction;
 pub mod es3;
 pub mod lcf;
+pub mod framed;
 pub mod fromsoft;
 pub mod sekiro_inv;
 pub mod er_inv;
@@ -489,6 +492,7 @@ pub mod lotd;
 pub mod cairn;
 pub mod rgg;
 pub mod yakuza0;
+pub mod yakuza0_items;
 pub mod kiwami;
 pub mod yakuza7_items;
 pub mod yakuza_old;
@@ -2102,7 +2106,18 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         } else if t.view.pointer("/Player/currentMoney").is_some() && t.view.pointer("/unitParameterList").is_some() && t.view.pointer("/visionList").is_some() {
             t.kind_name = ffr::KIND.into();
         }
+        expedition33::offer(&mut t, d);
         return Some(t);
+    }
+    if d.starts_with(gvas::MILESTONE) {
+        if let Ok(t) = gvas::parse_milestone(d) {
+            return Some(t);
+        }
+    }
+    if d.starts_with(&[1, 0, 0, 0]) {
+        if let Ok(t) = gvas::parse_bare(d) {
+            return Some(t);
+        }
     }
     if autostrong::is_plain(d) {
         if let Ok(t) = ree::parse_at(d, 0x20) {

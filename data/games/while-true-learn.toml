@@ -1,0 +1,18 @@
+name = "while True: learn()"
+tab = "Coder"
+accent = [90, 190, 170]
+markers = ["/Money", "/ActionPoints", "/upgradeStats", "/unlockedCatHats"]
+subtitle = '''WTL_saves_game_idPLAYER0 (1, 2) from Steam\userdata\<account>\619150\remote. Money, the week and day, and the startup's servers, views and action points. Close the game first.'''
+tiles = [
+    ["Money", "/Money"],
+    ["Week", "/Weeks"],
+    ["Day", "/Days"],
+]
+
+[[sections]]
+title = "Startup"
+rows = [
+    ["Action points", "/ActionPoints"],
+    ["Servers", "/Servers"],
+    ["Views", "/Views"],
+]

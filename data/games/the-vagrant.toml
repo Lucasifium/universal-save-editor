@@ -1,0 +1,26 @@
+name = "The Vagrant"
+tab = "Vivian"
+accent = [180, 60, 70]
+kind = "Unreal Engine save (TheVagrantSaveGame_C)"
+markers = ["/Gold", "/Mana", "/PlayerBaseStateValue"]
+subtitle = 'SaveSlot0.sav (one file per slot) from AppData\Local\TheVagrant\Saved\SaveGames. Gold, mana, health, magic, base attack and totals. Close the game first.'
+tiles = [
+    ["Gold", "/Gold"],
+    ["Mana", "/Mana"],
+]
+
+[[sections]]
+title = "Vivian"
+rows = [
+    ["Health", "/HPCurrent"],
+    ["Magic", "/MPCurrent"],
+    ["Base attack", "/PlayerBaseStateValue/ATK_6_56ABA3F04A4B708D883B48967396C6B7"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Gold collected", "/TotalGold"],
+    ["Mana collected", "/TotalMana"],
+    ["Enemies killed", "/TotalDefeated"],
+]

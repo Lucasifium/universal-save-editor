@@ -487,6 +487,8 @@ pub enum Layer {
     /// One value per line, each line the base64 of the value's text (Touhou Luna Nights):
     /// opened as a JSON array of numbers and text.
     Base64Values { crlf: bool },
+    /// A text save in a small frame of the game's own (DYSMANTLE, Farm Together, TerraTech…).
+    Framed(fmt::framed::Frame),
 }
 
 impl Layer {
@@ -501,6 +503,7 @@ impl Layer {
             Layer::NineKings => "JSON kept inside JSON (9 Kings)".into(),
             Layer::Form(form) => form.name.into(),
             Layer::ContentWarning => "Named JSON parts (Content Warning)".into(),
+            Layer::Framed(f) => f.label().into(),
             Layer::CharXor { .. } => "XORed JSON text".into(),
             Layer::JsonByPath { .. } => "JSON lines (one object per node path)".into(),
             Layer::Base64Values { .. } => "One base64 value per line".into(),
@@ -747,13 +750,29 @@ pub fn verified(check: &Content, edited: &Content) -> bool {
 /// Do two decoded contents carry the same data? Used to verify a save before writing it.
 pub fn same_data(a: &Content, b: &Content) -> bool {
     match (a, b) {
-        (Content::Json { value: x, .. }, Content::Json { value: y, .. }) => x == y,
+        (Content::Json { value: x, .. }, Content::Json { value: y, .. }) => x == y || same_json(x, y),
         (Content::Tree(x), Content::Tree(y)) => x.view == y.view,
         (Content::Text(x), Content::Text(y)) => x == y,
         (Content::Binary(x), Content::Binary(y)) => x == y,
         // An edit can change how the data is detected (e.g. text that is now valid
         // JSON). That's fine as long as the bytes are identical.
         _ => matches!((a.to_bytes(), b.to_bytes()), (Ok(x), Ok(y)) if x == y),
+    }
+}
+
+/// Is it the same JSON when a whole number may be kept as a decimal one (`1e18` for
+/// 1000000000000000000), as the saves of web games do?
+fn same_json(a: &Value, b: &Value) -> bool {
+    match (a, b) {
+        (Value::Object(x), Value::Object(y)) => x.len() == y.len() && x.iter().all(|(k, v)| y.get(k).is_some_and(|w| same_json(v, w))),
+        (Value::Array(x), Value::Array(y)) => x.len() == y.len() && x.iter().zip(y).all(|(v, w)| same_json(v, w)),
+        (Value::Number(x), Value::Number(y)) if x.is_f64() != y.is_f64() => {
+            let (whole, decimal) = if x.is_f64() { (y, x) } else { (x, y) };
+            // Exactly: a rounded number isn't the one that was asked for.
+            let whole = whole.to_string().parse::<i128>().ok();
+            whole.is_some() && decimal.as_f64().filter(|f| f.fract() == 0.0 && f.abs() < 1e38).map(|f| f as i128) == whole
+        }
+        _ => a == b,
     }
 }
 
@@ -1383,6 +1402,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::NineKings => fmt::nine_kings::pack(&data)?,
         Layer::Form(form) => fmt::forms::pack(form, &data)?,
         Layer::ContentWarning => fmt::content_warning::pack(&data)?,
+        Layer::Framed(f) => fmt::framed::pack(f, &data)?,
         Layer::CharXor { tail } => fmt::charxor::pack(&data, tail)?,
         Layer::JsonByPath { ends_with_newline } => json_by_path_close(&data, *ends_with_newline)?,
         Layer::Base64Values { crlf } => base64_values_close(&data, *crlf)?,
@@ -2184,6 +2204,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(opened) = json_by_path_open(data) {
         return Some(opened);
+    }
+    if let Some((frame, text)) = fmt::framed::open(data) {
+        return Some((Layer::Framed(frame), text));
     }
     if data.last() == Some(&0) {
         let end = data.iter().rposition(|&b| b != 0).map_or(0, |i| i + 1);
@@ -3967,6 +3990,16 @@ fn inflate_with_rest(d: &[u8]) -> std::io::Result<(Vec<u8>, &[u8])> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn whole_numbers_may_read_back_as_decimal_ones() {
+        let v = |t: &str| serde_json::from_str::<Value>(t).unwrap();
+        assert!(same_json(&v(r#"{"a":[1000000000000000000]}"#), &v(r#"{"a":[1e18]}"#)));
+        assert!(same_json(&v("-5.0"), &v("-5")));
+        assert!(!same_json(&v("5"), &v("5.5")));
+        assert!(!same_json(&v("9007199254740993"), &v("9007199254740992.0")));
+        assert!(!same_json(&v(r#"{"a":1}"#), &v(r#"{"a":1.0,"b":2}"#)));
+    }
 
     #[test]
     fn witcher3_chunks_follow_the_data_size() {

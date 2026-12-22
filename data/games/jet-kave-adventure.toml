@@ -1,0 +1,25 @@
+name = "Jet Kave Adventure"
+tab = "Kave"
+accent = [240, 140, 50]
+markers = ["/m_currency", "/m_jetpackLvl", "/m_slidingshotAmmo"]
+subtitle = 'SaveData1 (one file per slot) from AppData\LocalLow\7Levels\Jet Kave Adventure\<id>. Money, slingshot ammo and every upgrade level. Close the game first.'
+tiles = [
+    ["Money", "/m_currency"],
+]
+
+[[sections]]
+title = "Upgrades"
+rows = [
+    ["Jetpack", "/m_jetpackLvl"],
+    ["Sack", "/m_sackLevel"],
+    ["Health", "/m_hpLevel"],
+    ["Weapon", "/m_weaponLevel"],
+    ["Slingshot", "/m_slingshotLevel"],
+]
+
+[[sections]]
+title = "Slingshot"
+rows = [
+    ["Unlocked", "/m_slidingshotUnlocked"],
+    ["Ammo", "/m_slidingshotAmmo"],
+]

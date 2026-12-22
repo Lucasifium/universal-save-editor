@@ -1,0 +1,29 @@
+name = "Party Hard"
+tab = "Progress"
+accent = [200, 60, 150]
+kind = ".NET BinaryFormatter (SaveGameData)"
+markers = ["/levelPool", "/characterPool", "/playedLevelNum"]
+subtitle = 'savedGames.gd from AppData\LocalLow\PinoklGames\PartyHardGame. The score, time and completion of every level, and which characters are open. Close the game first.'
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Levels played", "/playedLevelNum"],
+    ["Current level", "/currentLevelNum"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/levelPool"
+cols = [
+    ["Completed", "/completed"],
+    ["Score", "/score"],
+    ["Time", "/time"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/characterPool"
+cols = [
+    ["Unlocked", "/open"],
+]

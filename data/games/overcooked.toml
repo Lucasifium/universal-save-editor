@@ -1,0 +1,24 @@
+name = "Overcooked"
+tab = "Levels"
+accent = [240, 150, 50]
+kind = "XML"
+markers = ["/GameProgressData/Levels/LevelProgress", "/GameProgressData/LastLevelEntered"]
+subtitle = 'CoopSlot_SaveFile_0.save from AppData\LocalLow\Ghost Town Games\Overcooked. The score, stars and state of every level. The DLC1 and DLC2 files hold the expansions. Close the game first.'
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Last level entered", "/GameProgressData/LastLevelEntered"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/GameProgressData/Levels/LevelProgress"
+name = ["/LevelId"]
+cols = [
+    ["Completed", "/Completed"],
+    ["Unlocked", "/Purchased"],
+    ["Shown on the map", "/Revealed"],
+    ["Best score", "/HighScore"],
+    ["Stars", "/ScoreStars"],
+]

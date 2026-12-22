@@ -1,0 +1,55 @@
+name = "Farm Together"
+tab = "Farm"
+accent = [110, 190, 70]
+markers = ["/Money/Coins", "/Money/Medals", "/FarmStyle", "/ItemExperience"]
+subtitle = '''<steam id>_farm_0 (one file per farm) from Steam\userdata\<account>\673950\remote or AppData\LocalLow\Milkstone Studios\FarmTogether. Coins, diamonds, medals, the farm's level and the level of everything you grow. Close the game first.'''
+tiles = [
+    ["Coins", "/Money/Coins"],
+    ["Diamonds", "/Money/Bills"],
+    ["Medals", "/Money/Medals"],
+]
+
+[[sections]]
+title = "Farm"
+rows = [
+    ["Level", "/Experience/Level"],
+    ["Experience", "/Experience/Progress"],
+]
+
+[[tables]]
+title = "Crops, trees and animals"
+path = "/ItemExperience"
+name = ["/Id"]
+cols = [
+    ["Level", "/Experience/Level"],
+    ["Experience", "/Experience/Progress"],
+]
+names = [
+    ["CropLettuce", "Lettuce"],
+    ["CropCarrot", "Carrot"],
+    ["TreeAppleTree", "Apple tree"],
+    ["PondTropicalFish", "Tropical fish"],
+    ["CropPeanut", "Peanut"],
+    ["AnimalChicken", "Chicken"],
+    ["CropPotato", "Potato"],
+    ["TreeLemonTree", "Lemon tree"],
+    ["CropBlueGrape", "Blue grape"],
+    ["CropZucchini", "Zucchini"],
+    ["TreeAlmondTree", "Almond tree"],
+    ["FlowerRoseWhite", "Rose white"],
+    ["TreePearTree", "Pear tree"],
+    ["AnimalPig", "Pig"],
+    ["FlowerDaisy", "Daisy"],
+    ["CropCabbage", "Cabbage"],
+    ["TreeBamboo", "Bamboo"],
+    ["TreeBananaTree", "Banana tree"],
+    ["CropMushroomParasol", "Mushroom parasol"],
+    ["PondTrout", "Trout"],
+    ["CropEggplant", "Eggplant"],
+    ["CropBean", "Bean"],
+    ["TreeCoconutTree", "Coconut tree"],
+    ["FlowerHydrangea", "Hydrangea"],
+    ["CropTurnip", "Turnip"],
+    ["CropOnion", "Onion"],
+    ["TreeLunarPalmTree", "Lunar palm tree"],
+]
