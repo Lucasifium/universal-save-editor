@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- More to edit in games added in 0.9.16: worlds, race times and outfits in Mail Mole, stickers and high scores in No Straight Roads, bait in Ultimate Fishing Simulator, worlds in SpongeBob: Battle for Bikini Bottom - Rehydrated, skills, tricks and tracks in Moto Racer 4, and abilities in Supraland Six Inches Under.
+- Undo and Revert now also put back the second copy of a value that some games keep in two places, such as the money in House Flipper.
+
 ## 0.9.16
 
 > Over 140 new game screens, deeper Elden Ring and Dark Souls edits, Pokémon fan games
