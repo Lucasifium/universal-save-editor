@@ -35,7 +35,7 @@ pub const MATERIALS: [(&str, &str); 19] = [
     ("Zeolite", "Zeolite"),
     ("Sulfur", "Sulfur"),
     ("Osmium", "Osmium"),
-    ("Uranim", "Uranim"),
+    ("Uranim", "Uranium"),
     ("Obsidian", "Obsidian"),
     ("Selenium", "Selenium"),
     ("Phosphorus", "Phosphorus"),

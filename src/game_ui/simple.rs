@@ -553,7 +553,15 @@ fn entries(cx: &GameCtx, l: &List) -> Vec<(String, String)> {
 fn name_of(l: &List, id: &str) -> String {
     // A map keyed by names (a binary save read by name) needs no table of names.
     if l.names.is_empty() && (matches!(l.shape, Shape::Map) || id.parse::<f64>().is_err()) {
-        return if id.starts_with('/') { short_item_name(id) } else { id.to_string() };
+        // A list holds the game's own item codes; a map holds names the reader made.
+        let code = !matches!(l.shape, Shape::Map) && id.bytes().all(|b| b.is_ascii_alphanumeric());
+        return if id.starts_with('/') {
+            short_item_name(id)
+        } else if code {
+            in_words(id)
+        } else {
+            id.to_string()
+        };
     }
     // Text ids (a game's own item names) read well in words; numeric ids get "Item <id>".
     l.names.iter().find(|(i, _)| *i == id).map_or_else(

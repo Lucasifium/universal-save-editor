@@ -4,6 +4,8 @@
 
 - New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
 - Tables now fit the window, scroll with their headings in view, and leave out rows and gaps with nothing in them. Very large numbers show in full instead of as 3.1838e+006.
+- Item codes read as words in more games (Potion Craft, Minecraft mods, Grim Dawn, No Man's Sky). Monster Hunter Wilds no longer lists empty decoration slots, and NieR's item lists scroll in their own box.
+- Phasmophobia: one row of tabs instead of two.
 - Painkiller, Weird West, Lionheart, Dark Sector and Forgive Me Father: new screens.
 - Might and Magic VI and VIII, Little Big Adventure 2, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.
 - AMID EVIL, Sacred 2: Fallen Angel and Space Siege: new screens.
