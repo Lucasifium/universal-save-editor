@@ -4,6 +4,8 @@ pub mod adventure_creator;
 pub mod bedrock_db;
 pub mod balatro_cards;
 pub mod brotato_names;
+pub mod inscryption;
+pub mod inscryption_names;
 pub mod noita_names;
 pub mod deadcells_names;
 pub mod hxbit;
@@ -33,6 +35,8 @@ pub mod saturn;
 pub mod keyed;
 pub mod kirikiri;
 pub mod ksp;
+pub mod acnh;
+pub mod fe_engage;
 pub mod adf;
 pub mod forest;
 pub mod forest_items;
@@ -121,6 +125,7 @@ pub mod prey;
 pub mod rf4s;
 pub mod sky1st;
 pub mod titanquest;
+pub mod torchlight1;
 pub mod torchlight2;
 pub mod dragonage;
 pub mod gff4;
@@ -321,6 +326,7 @@ pub mod dead_rising;
 pub mod ff12;
 mod ff12_tables;
 pub mod ff13;
+mod ff13_gear;
 pub mod ff13_tables;
 pub mod ffr;
 mod persona;
@@ -365,6 +371,8 @@ pub mod kh1;
 pub mod khpng;
 pub mod crash;
 pub mod kh2;
+pub mod khbbs;
+pub mod khbbs_commands;
 pub mod sm64;
 pub mod botw;
 pub mod totk;
@@ -510,6 +518,7 @@ pub mod sims4;
 pub mod sims3;
 pub mod ds2;
 pub mod ds1;
+pub mod dai;
 pub mod mea;
 pub mod gow;
 pub mod plistf;
@@ -517,7 +526,10 @@ pub mod pokemon12;
 pub mod pkm;
 pub mod pkm_3ds;
 pub mod pkm_lgpe;
+pub mod pkm_bdsp;
+pub mod pkm_dex;
 pub mod pkm_nds;
+pub mod pkm_rules;
 pub mod pkm_switch;
 pub mod pokemon3;
 #[cfg(not(target_arch = "wasm32"))]
@@ -618,6 +630,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if deadspace2::looks(d) {
         if let Ok(t) = deadspace2::parse(d) {
+            return Some(t);
+        }
+    }
+    if khbbs::looks(d) {
+        if let Ok(t) = khbbs::parse(d) {
             return Some(t);
         }
     }
@@ -927,6 +944,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if fe_engage::looks(d) {
+        if let Ok(t) = fe_engage::parse(d) {
+            return Some(t);
+        }
+    }
+    if acnh::looks(d) {
+        if let Ok(t) = acnh::parse(d) {
+            return Some(t);
+        }
+    }
+    if pkm_bdsp::looks(d) {
+        if let Ok(t) = pkm_bdsp::parse(d) {
+            return Some(t);
+        }
+    }
     if pkm_nds::looks(d) {
         if let Ok(t) = pkm_nds::parse(d) {
             return Some(t);
@@ -954,6 +986,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if gow::looks_ragnarok(d) {
         if let Ok(t) = gow::parse_ragnarok(d) {
+            return Some(t);
+        }
+    }
+    if dai::looks(d) {
+        if let Ok(t) = dai::parse(d) {
             return Some(t);
         }
     }
@@ -1730,6 +1767,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if titanquest::looks(d) {
         if let Ok(t) = titanquest::parse(d) {
+            return Some(t);
+        }
+    }
+    if torchlight1::looks(d) {
+        if let Ok(t) = torchlight1::parse(d) {
             return Some(t);
         }
     }

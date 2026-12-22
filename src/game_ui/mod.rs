@@ -11,6 +11,7 @@ mod cult;
 mod cuphead;
 mod balatro;
 mod brotato;
+mod inscryption;
 mod noita;
 mod unlocks;
 mod vampire;
@@ -142,7 +143,10 @@ pub mod simple;
 /// Texts of the table-driven screens, for the translation check.
 #[allow(dead_code)] // only the tests call it (the i18n scan stops at the first cfg(test))
 pub fn spec_texts() -> Vec<&'static str> {
-    simple::texts()
+    let mut out = simple::texts();
+    out.extend(crate::fmt::witcher3::group_names());
+    out.extend(crate::fmt::dai::labels());
+    out
 }
 mod starbound;
 mod survival;
@@ -243,6 +247,7 @@ pub enum Game {
     DeathStranding2,
     DeathStranding1,
     Andromeda,
+    Inquisition,
     Gow2018,
     GowRagnarok,
     Cairn,
@@ -255,6 +260,7 @@ pub enum Game {
     TotalWar,
     GrimDawn,
     TitanQuest,
+    Torchlight1,
     Torchlight2,
     Fallout12,
     DeusEx,
@@ -269,6 +275,7 @@ pub enum Game {
     Deltarune,
     VampireSurvivors,
     Brotato,
+    Inscryption,
     Noita,
     DeadCells,
     DarkestDungeon,
@@ -330,6 +337,7 @@ impl Game {
             Game::LethalCompany => "Lethal Company",
             Game::Repo => "R.E.P.O.",
             Game::Brotato => "Brotato",
+            Game::Inscryption => "Inscryption",
             Game::Noita => "Noita",
             Game::Subnautica => "Subnautica",
             Game::Enshrouded => "Enshrouded",
@@ -389,6 +397,7 @@ impl Game {
             Game::DeathStranding2 => crate::i18n::tx("Facilities"),
             Game::DeathStranding1 => crate::i18n::tx("Facilities"),
             Game::Andromeda => crate::i18n::tx("Pathfinder"),
+            Game::Inquisition => crate::i18n::tx("Inquisitor"),
             Game::Gow2018 => crate::i18n::tx("Kratos"),
             Game::GowRagnarok => crate::i18n::tx("Kratos"),
             Game::Cairn => crate::i18n::tx("Climber"),
@@ -398,7 +407,7 @@ impl Game {
             Game::X4 => crate::i18n::tx("Pilot"),
             Game::Mgsv => crate::i18n::tx("Commander"),
             Game::TotalWar => crate::i18n::tx("Campaign"),
-            Game::GrimDawn | Game::TitanQuest | Game::Torchlight2 => crate::i18n::tx("Character"),
+            Game::GrimDawn | Game::TitanQuest | Game::Torchlight1 | Game::Torchlight2 => crate::i18n::tx("Character"),
             Game::Fallout12 => crate::i18n::tx("Pip-Boy"),
             Game::DeusEx => crate::i18n::tx("JC Denton"),
             Game::Kotor => crate::i18n::tx("Party"),
@@ -409,6 +418,7 @@ impl Game {
             Game::Deltarune => crate::i18n::tx("Party"),
             Game::VampireSurvivors => crate::i18n::tx("Collection"),
             Game::Brotato => crate::i18n::tx("Run"),
+            Game::Inscryption => crate::i18n::tx("Cards"),
             Game::Noita => crate::i18n::tx("Player"),
             Game::DeadCells => crate::i18n::tx("Progress"),
             Game::DarkestDungeon => crate::i18n::tx("Hamlet"),
@@ -465,6 +475,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         _ if has("/Data/Player/Inventory") || minecraft::is_player_file(root) || minecraft::is_world_only(root) || minecraft::is_game_rules(root) => Game::Minecraft,
         _ if minecraft::is_bedrock_world(root) || minecraft::is_bedrock_player(root) => Game::MinecraftBedrock,
         _ if brotato::looks(root) => Game::Brotato,
+        _ if inscryption::looks(root) => Game::Inscryption,
         _ if noita::looks(root) => Game::Noita,
         _ if has("/GAME/dollars") && has("/cardAreas") => Game::Balatro,
         "Lua table" if has("/unlocked") && has("/discovered") && has("/alerted") => Game::BalatroMeta,
@@ -518,6 +529,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         crate::fmt::ds2::KIND => Game::DeathStranding2,
         crate::fmt::ds1::KIND => Game::DeathStranding1,
         crate::fmt::mea::KIND => Game::Andromeda,
+        crate::fmt::dai::KIND => Game::Inquisition,
         "God of War save" => Game::Gow2018,
         "God of War Ragnarök save" => Game::GowRagnarok,
         "Cairn save" => Game::Cairn,
@@ -528,6 +540,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         crate::fmt::totalwar::KIND => Game::TotalWar,
         "Grim Dawn character" => Game::GrimDawn,
         "Titan Quest character" => Game::TitanQuest,
+        "Torchlight character" => Game::Torchlight1,
         "Torchlight II character" => Game::Torchlight2,
         k if k.starts_with("Star Wars: KOTOR") => Game::Kotor,
         k if k.starts_with("Neverwinter Nights") => Game::Nwn,
@@ -994,6 +1007,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::DeathStranding2 => screens2::death_stranding2(ui, cx),
         Game::DeathStranding1 => screens2::death_stranding1(ui, cx),
         Game::Andromeda => screens2::andromeda(ui, cx),
+        Game::Inquisition => screens2::inquisition(ui, cx),
         Game::Gow2018 => screens2::gow2018(ui, cx),
         Game::GowRagnarok => screens2::gow_ragnarok(ui, cx),
         Game::Cairn => cairn::show(ui, cx),
@@ -1006,7 +1020,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::TotalWar => totalwar::show(ui, cx),
         Game::GrimDawn => arpg::grim_dawn(ui, cx),
         Game::TitanQuest => arpg::titan_quest(ui, cx),
-        Game::Torchlight2 => arpg::torchlight2(ui, cx),
+        Game::Torchlight1 | Game::Torchlight2 => arpg::torchlight(ui, cx),
         Game::Fallout12 => fallout12::show(ui, cx),
         Game::DeusEx => deus_ex::show(ui, cx),
         Game::Kotor => kotor::show(ui, cx),
@@ -1062,6 +1076,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Deltarune => indie::deltarune(ui, cx),
         Game::VampireSurvivors => indie::vampire_survivors(ui, cx),
         Game::Brotato => brotato::show(ui, cx),
+        Game::Inscryption => inscryption::show(ui, cx),
         Game::Noita => noita::show(ui, cx),
         Game::DeadCells => dead_cells::show(ui, cx),
         Game::Ff7 => screens2::ff7(ui, cx),
@@ -2000,6 +2015,15 @@ const MANY_TABS: usize = 12;
 
 /// A row of tabs; returns the chosen index (remembered under `id`).
 pub fn tabs(ui: &mut Ui, id: &str, names: &[String]) -> usize {
+    tabs_shown(ui, id, names, tr_any)
+}
+
+/// The same for people's names, which stay as they are (Snow isn't the weather).
+pub fn name_tabs(ui: &mut Ui, id: &str, names: &[String]) -> usize {
+    tabs_shown(ui, id, names, |n| n)
+}
+
+fn tabs_shown(ui: &mut Ui, id: &str, names: &[String], show: fn(&str) -> &str) -> usize {
     let mut cur = selection(ui, id).unwrap_or(0).min(names.len().saturating_sub(1));
     // Dozens of names (a Sims 4 save's households) would wrap into a wall of tabs that pushes
     // the page out of sight: they become one drop-down with a search box instead.
@@ -2011,7 +2035,7 @@ pub fn tabs(ui: &mut Ui, id: &str, names: &[String]) -> usize {
             // A plain ComboBox closes on any click, the search box's too: this pop-up stays open
             // until a name is picked or the click lands outside it.
             let wide = 280f32.min(ui.available_width());
-            let head = ui.add_sized([wide, ui.spacing().interact_size.y], egui::Button::new(format!("{}  \u{23F7}", tr_any(&names[cur]))).truncate());
+            let head = ui.add_sized([wide, ui.spacing().interact_size.y], egui::Button::new(format!("{}  \u{23F7}", show(&names[cur]))).truncate());
             if head.clicked() {
                 ui.memory_mut(|m| m.toggle_popup(pop));
                 ui.data_mut(|d| d.insert_temp(pop, true));
@@ -2026,8 +2050,8 @@ pub fn tabs(ui: &mut Ui, id: &str, names: &[String]) -> usize {
                 }
                 let ql = q.to_lowercase();
                 egui::ScrollArea::vertical().max_height(360.0).auto_shrink([true, true]).show(ui, |ui| {
-                    for (i, n) in names.iter().enumerate().filter(|(_, n)| ql.is_empty() || tr_any(n).to_lowercase().contains(&ql)) {
-                        if ui.selectable_label(cur == i, tr_any(n)).clicked() {
+                    for (i, n) in names.iter().enumerate().filter(|(_, n)| ql.is_empty() || show(n).to_lowercase().contains(&ql)) {
+                        if ui.selectable_label(cur == i, show(n)).clicked() {
                             cur = i;
                             ui.memory_mut(|m| m.close_popup());
                         }
@@ -2042,7 +2066,7 @@ pub fn tabs(ui: &mut Ui, id: &str, names: &[String]) -> usize {
     }
     ui.horizontal_wrapped(|ui| {
         for (i, n) in names.iter().enumerate() {
-            if ui.selectable_label(cur == i, tr_any(n)).clicked() {
+            if ui.selectable_label(cur == i, show(n)).clicked() {
                 cur = i;
             }
         }
@@ -2188,6 +2212,7 @@ mod tests {
         assert_eq!(detect("Ren'Py save", &json!({"Variables": {"money": 5}})), Some(Game::RenPy));
         assert_eq!(detect("Grim Dawn character", &json!({})), Some(Game::GrimDawn));
         assert_eq!(detect("Titan Quest character", &json!({})), Some(Game::TitanQuest));
+        assert_eq!(detect("Torchlight character", &json!({})), Some(Game::Torchlight1));
         assert_eq!(detect("Torchlight II character", &json!({})), Some(Game::Torchlight2));
         assert_eq!(detect("Star Wars: KOTOR II party table", &json!({})), Some(Game::Kotor));
         assert_eq!(detect("Neverwinter Nights character", &json!({})), Some(Game::Nwn));

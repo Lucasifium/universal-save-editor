@@ -2145,3 +2145,31 @@ pub(super) const YS8: Spec = Spec {
         },
     ],
 };
+
+// ------------------------------------------------------------------ Kingdom Hearts Birth by Sleep
+
+pub(super) const KHBBS: Spec = Spec {
+    name: "Kingdom Hearts Birth by Sleep",
+    tab: "Character",
+    accent: (90, 130, 200),
+    kind: Some(crate::fmt::khbbs::KIND),
+    markers: &["/Character"],
+    subtitle: "A save slot of KHBbSFM_WW.png (PC).",
+    tiles: &[("Played as", "/Character/Played as"), ("Difficulty", "/Character/Difficulty")],
+    sections: &[Section {
+        title: "Character",
+        rows: &[
+            ("Level", "/Character/Level"),
+            ("Experience", "/Character/Experience"),
+            ("Munny", "/Character/Munny"),
+            ("Max HP", "/Character/Max HP"),
+            ("Strength", "/Character/Strength"),
+            ("Magic", "/Character/Magic"),
+            ("Defense", "/Character/Defense"),
+            ("Arena level", "/Character/Arena level"),
+            ("Arena medals", "/Character/Arena medals"),
+        ],
+    }],
+    lists: &[List { title: "Items", path: "/Items", shape: Shape::Map, names: &[], max: None }],
+    tables: &[],
+};
