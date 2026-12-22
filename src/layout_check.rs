@@ -79,9 +79,9 @@ const HAND: &[Game] = &[
     Game::Hogwarts, Game::RenPy, Game::SugarCube, Game::Tyrano, Game::Naninovel, Game::MassEffect, Game::Xcom, Game::Xcom2, Game::Civ5, Game::Civ6, Game::Civ7, Game::Diablo2, Game::Diablo2Stash, Game::Pathfinder, Game::Ff7,
     Game::Ff7Remake, Game::HogwartsDb, Game::Ff9, Game::DyingLight2, Game::DyingLight, Game::Witcher3, Game::Cyberpunk, Game::Kenshi,
     Game::KenshiSquad, Game::Palworld, Game::PalworldWorld, Game::P3r, Game::P4g, Game::Ffx2, Game::P5r, Game::P5s, Game::Ffx, Game::Metro, Game::Yakuza0, Game::YakuzaDe,
-    Game::Kiwami, Game::Ffxv, Game::DeathStranding2, Game::DeathStranding1, Game::Andromeda, Game::Gow2018, Game::GowRagnarok, Game::Cairn,
+    Game::Kiwami, Game::Ffxv, Game::DeathStranding2, Game::DeathStranding1, Game::Andromeda, Game::Inquisition, Game::Gow2018, Game::GowRagnarok, Game::Cairn,
     Game::Borderlands, Game::Borderlands3, Game::Wonderlands, Game::TruckSim, Game::X4, Game::Mgsv, Game::TotalWar, Game::GrimDawn,
-    Game::TitanQuest, Game::Torchlight2, Game::Fallout12, Game::DeusEx, Game::Kotor, Game::Nwn, Game::Infinity, Game::DragonAge,
+    Game::TitanQuest, Game::Torchlight1, Game::Torchlight2, Game::Fallout12, Game::DeusEx, Game::Kotor, Game::Nwn, Game::Infinity, Game::DragonAge,
     Game::HalfLife, Game::HalfLife2, Game::Silksong, Game::Undertale, Game::Deltarune, Game::VampireSurvivors, Game::Brotato, Game::Inscryption, Game::Noita, Game::DeadCells, Game::DarkestDungeon,
     Game::DarkestDungeon2, Game::Octopath, Game::LastEpoch, Game::Dos2, Game::Bg3, Game::Wasteland3, Game::Valheim, Game::GoldenSun, Game::Torment,
     Game::Starbound, Game::Expedition33, Game::Phasmophobia, Game::LethalCompany, Game::Repo, Game::Fallout3Nv, Game::Nier,
@@ -98,8 +98,8 @@ fn listed(g: Game) -> bool {
         | Minecraft | MinecraftBedrock | Balatro | BalatroMeta | HollowKnight | SlayTheSpire | Isaac | RpgMaker | Onimusha | Paradox | RimWorld | Subnautica | OxygenNotIncluded | GreenHell
         | ReSlot | Hogwarts | RenPy | SugarCube | Tyrano | Naninovel | MassEffect | Xcom | Xcom2 | Civ5 | Civ6 | Civ7 | Diablo2 | Diablo2Stash | Pathfinder | Ff7 | Ff7Remake | HogwartsDb | Ff9 | DyingLight2
         | DyingLight | Witcher3 | Cyberpunk | Kenshi | KenshiSquad | Palworld | PalworldWorld | P3r | P4g | Ffx2 | P5r | P5s | Ffx | Metro | Yakuza0 | YakuzaDe | Kiwami
-        | Ffxv | DeathStranding2 | DeathStranding1 | Andromeda | Gow2018 | GowRagnarok | Cairn | Borderlands | Borderlands3 | Wonderlands
-        | TruckSim | X4 | Mgsv | TotalWar | GrimDawn | TitanQuest | Torchlight2 | Fallout12 | DeusEx | Kotor | Nwn | Infinity | DragonAge
+        | Ffxv | DeathStranding2 | DeathStranding1 | Andromeda | Inquisition | Gow2018 | GowRagnarok | Cairn | Borderlands | Borderlands3 | Wonderlands
+        | TruckSim | X4 | Mgsv | TotalWar | GrimDawn | TitanQuest | Torchlight1 | Torchlight2 | Fallout12 | DeusEx | Kotor | Nwn | Infinity | DragonAge
         | HalfLife | HalfLife2 | Silksong | Undertale | Deltarune | VampireSurvivors | Brotato | Inscryption | Noita | DeadCells | DarkestDungeon | DarkestDungeon2 | Octopath | LastEpoch | Dos2 | Bg3
         | Wasteland3 | Valheim | GoldenSun | Torment | Starbound | Expedition33 | Phasmophobia | LethalCompany | Repo | Fallout3Nv | Nier
         | WorldOfHorror | Sims1 | Sims2 | Sims4 | Sims3 | DeadRising | DeadRising2 | LegoBatman | PlanetCrafter | FfResonance | Ff16 | Satisfactory => true,
@@ -327,10 +327,13 @@ pub(crate) fn samples() -> Vec<(Vec<u8>, &'static str)> {
         (d2i::tests::sample(), "SharedStashSoftCoreV2.d2i"),
         (starbound::tests::sample(), "player.player"),
         (grimdawn::tests::sample(), "player.gdc"),
+        (torchlight1::tests::sample(), "1.SVT"),
         (torchlight2::tests::sample(), "hero.svt"),
         (dragonage::tests::sample(), "save.das"),
         (infinity::tests::sample(), "BALDUR.gam"),
         (xcom2::tests::sample(), "save_1"),
+        (subnautica::tests::sample(), "scene-objects.bin"),
+        (forest::tests::whole(), "__RESUME__"),
         (valheim::tests::synthetic(37), "hero.fch"),
         (valheim::tests::synthetic_packed(), "hero.fch"),
         (luabins::tests::hades2_sample(), "Profile1.sav"),
@@ -344,6 +347,7 @@ pub(crate) fn samples() -> Vec<(Vec<u8>, &'static str)> {
         (nier::tests::synthetic(), "GameData.dat"),
         (mgsv::tests::sample(), "PERSONAL_DATA"),
         (mea::tests::synthetic(), "Career.sav"),
+        (dai::tests::synthetic(), "DAISAVE0001.DAS"),
         (ffxv::tests::synthetic(), "game.save"),
         (ff7r::tests::remake_slot(), "ff7remake000.sav"),
         (wasteland3::tests::synthetic_xml(), "save.xml"),
@@ -793,5 +797,5 @@ fn every_synthetic_sample_accepts_its_edits() {
 
 /// Problems that are by design: a batch of random picks that the editor rightly refuses.
 fn allowed_edit_problem(line: &str) -> bool {
-    line.contains("a Sim can't have the same trait twice")
+    ["a Sim can't have the same trait twice", "that stack or quality doesn't fit the item picked for it"].iter().any(|p| line.contains(p))
 }

@@ -7,7 +7,9 @@
 //! purchased schematics and the lists of picked-up objects (power slugs). Every other object
 //! stays as the bytes it was, so a 100 MB world is held once.
 //!
-//! Edits are stack counts (a 32-bit number in place), so no size in the file changes. Layout
+//! Edits are stack counts (a 32-bit number in place) and items put in empty slots. An empty slot
+//! has the same fields as a full one with no item path, so a new item is that path written in and
+//! the sizes of everything around it raised. Layout
 //! facts from satisfactory-file-parser (etothepii4, MIT); item names and stack sizes from
 //! SatisfactoryTools' game data (greeny, MIT). See THIRD_PARTY_NOTICES.md.
 
@@ -222,6 +224,8 @@ struct Tag {
     sub: String,
     at: usize,
     size: usize,
+    /// Where the tag keeps `size` (32 bits).
+    size_at: usize,
 }
 
 /// A type node of a complete tag. Real ones nest 3 or 4 deep; a deeper one is a bad save.
@@ -244,9 +248,10 @@ fn read_tag(r: &mut Rd, complete: bool) -> Option<Option<Tag>> {
     if name == "None" {
         return Some(None);
     }
-    let (ty, sub, size);
+    let (ty, sub, size, size_at);
     if complete {
         let (t, kids) = tag_node(r, 0)?;
+        size_at = r.p;
         size = usize::try_from(r.i32()?).ok()?;
         let flags = r.u8()?;
         if flags & 1 != 0 {
@@ -262,6 +267,7 @@ fn read_tag(r: &mut Rd, complete: bool) -> Option<Option<Tag>> {
         sub = kids.into_iter().next().unwrap_or_default();
     } else {
         ty = r.str()?;
+        size_at = r.p;
         size = usize::try_from(r.i32()?).ok()?;
         r.i32()?;
         let mut s = String::new();
@@ -287,7 +293,7 @@ fn read_tag(r: &mut Rd, complete: bool) -> Option<Option<Tag>> {
         sub = s;
     }
     let at = r.p;
-    Some(Some(Tag { name, ty, sub, at, size }))
+    Some(Some(Tag { name, ty, sub, at, size, size_at }))
 }
 
 /// A property list from `r`; the reader ends after its `None`.
@@ -305,16 +311,19 @@ fn props(r: &mut Rd, complete: bool) -> Option<Vec<Tag>> {
 
 /// The elements of an array of structs, each a property list.
 fn struct_array(d: &[u8], t: &Tag, complete: bool) -> Option<Vec<Vec<Tag>>> {
+    struct_array_sized(d, t, complete).map(|(els, _)| els)
+}
+
+/// The same, with where the array's inner tag keeps its size (saves before complete tags).
+fn struct_array_sized(d: &[u8], t: &Tag, complete: bool) -> Option<(Vec<Vec<Tag>>, Option<usize>)> {
     let mut r = Rd::new(d, t.at);
     let n = usize::try_from(r.i32()?).ok()?;
-    if !complete {
-        read_tag(&mut r, false)??;
-    }
+    let inner = if complete { None } else { Some(read_tag(&mut r, false)??.size_at) };
     let mut out = Vec::with_capacity(n.min(4096));
     for _ in 0..n {
         out.push(props(&mut r, complete)?);
     }
-    (r.p == t.at + t.size).then_some(out)
+    (r.p == t.at + t.size).then_some((out, inner))
 }
 
 /// An object reference (level, path) at `at`: the path.
@@ -337,6 +346,8 @@ struct Obj {
     size: usize,
     entity: bool,
     complete: bool,
+    /// Where the level that holds it keeps the size of its data.
+    level_size_at: usize,
 }
 
 /// Where a stack's count lives, and what it holds.
@@ -346,11 +357,35 @@ pub struct Stack {
     pub count_at: usize,
 }
 
+/// An empty slot of an inventory: where its item path and count are, and where the size of its
+/// item value is kept.
+#[derive(Clone, Copy, Debug)]
+struct Slot {
+    path_at: usize,
+    count_at: usize,
+    size_at: usize,
+}
+
+/// One inventory: its label, the class of its owner, its stacks, and the first empty slots with
+/// the sizes that grow when one is filled.
+struct Inventory {
+    label: String,
+    owner: String,
+    stacks: Vec<Stack>,
+    open: Vec<Slot>,
+    sizes: Vec<usize>,
+}
+
+/// Empty slots offered per inventory.
+const OPEN_SLOTS: usize = 4;
+/// Shown for a slot that gets nothing.
+pub const EMPTY: &str = "Empty";
+
 /// What `walk` found.
 #[derive(Default)]
 struct Found {
-    /// (label, owner class, stacks), in the save's order.
-    inventories: Vec<(String, String, Vec<Stack>)>,
+    /// In the save's order.
+    inventories: Vec<Inventory>,
     depot: Vec<(String, i64)>,
     schematics: Vec<String>,
     collected: HashSet<String>,
@@ -362,6 +397,34 @@ fn owner_class(name: &str) -> &str {
     let owner = name.rsplit_once('.').map_or(name, |(o, _)| o);
     let last = owner.rsplit(['.', ':']).next().unwrap_or(owner);
     last.trim_end_matches(|c: char| c.is_ascii_digit()).trim_end_matches('_')
+}
+
+/// Buildings whose slots take any item (the medical, hazard and blueprint boxes and the depot
+/// uploader are for certain ones).
+fn takes_anything(class: &str) -> bool {
+    matches!(class, "Char_Player_C" | "Build_StorageContainerMk1_C" | "Build_StorageContainerMk2_C" | "Build_StoragePlayer_C" | "Build_StorageIntegrated_C")
+}
+
+/// The materials the world already holds somewhere (in a building, on a belt), found by their
+/// paths: name, stack size and path, A to Z. Only these can be added, so nothing turns up before
+/// the player has seen it.
+fn seen_materials(body: &[u8]) -> Vec<(&'static str, i64, String)> {
+    const HEAD: &[u8] = b"/Game/FactoryGame/Resource/";
+    let mut out = std::collections::BTreeMap::new();
+    let mut p = 0;
+    while let Some(i) = super::find_bytes(&body[p..], HEAD) {
+        let at = p + i;
+        p = at + HEAD.len();
+        // The string's own length in front of it says where it ends.
+        let Some(len) = at.checked_sub(4).and_then(|a| int_at(body, a)).and_then(|n| usize::try_from(n).ok()).filter(|n| (30..300).contains(n)) else { continue };
+        let Some(text) = body.get(at..at + len - 1).and_then(|b| std::str::from_utf8(b).ok()) else { continue };
+        p = at + len - 1;
+        let class = class_of(text);
+        if let Some(it) = items().get(class).filter(|_| is_material(text, class)) {
+            out.entry(it.name).or_insert_with(|| (it.stack, text.to_string()));
+        }
+    }
+    out.into_iter().map(|(n, (stack, path))| (n, stack, path)).collect()
 }
 
 fn is_storage(class: &str) -> bool {
@@ -405,6 +468,7 @@ fn walk(body: &[u8], h: &Header) -> Option<Found> {
         let toc_len = r.blob_len(sv)?;
         let toc_at = r.p;
         r.skip(toc_len)?;
+        let level_size_at = r.p;
         let data_len = r.blob_len(sv)?;
         let data_at = r.p;
         r.skip(data_len)?;
@@ -501,7 +565,7 @@ fn walk(body: &[u8], h: &Header) -> Option<Found> {
                 oue5 = b.version_data()?;
             }
             if let Some((class, name, entity)) = head {
-                wanted.push(Obj { class, name, at, size, entity, complete: osv >= VERSION_DATA && oue5 >= COMPLETE_TAGS });
+                wanted.push(Obj { class, name, at, size, entity, level_size_at, complete: osv >= VERSION_DATA && oue5 >= COMPLETE_TAGS });
             }
         }
         if b.p != data_at + data_len {
@@ -514,7 +578,7 @@ fn walk(body: &[u8], h: &Header) -> Option<Found> {
         match o.class.as_str() {
             "FGInventoryComponent" => {
                 let Some(t) = list.iter().find(|t| t.name == "mInventoryStacks") else { continue };
-                let Some(stacks) = inventory_stacks(body, t, o.complete) else { continue };
+                let Some((stacks, open, inner)) = inventory_stacks(body, t, o.complete) else { continue };
                 let owner = owner_class(&o.name).to_string();
                 let label = if owner == "Char_Player_C" {
                     players += 1;
@@ -522,7 +586,8 @@ fn walk(body: &[u8], h: &Header) -> Option<Found> {
                 } else {
                     String::new()
                 };
-                found.inventories.push((label, owner, stacks));
+                let sizes = [o.level_size_at, o.at - 4, t.size_at].into_iter().chain(inner).collect();
+                found.inventories.push(Inventory { label, owner, stacks, open, sizes });
             }
             "BP_SchematicManager_C" => {
                 let Some(t) = list.iter().find(|t| t.name == "mPurchasedSchematics") else { continue };
@@ -561,10 +626,10 @@ fn walk(body: &[u8], h: &Header) -> Option<Found> {
     }
     // Storage gets numbered per kind, in the save's order.
     let mut seen: HashMap<String, usize> = HashMap::new();
-    for inv in found.inventories.iter_mut().filter(|i| i.0.is_empty()) {
-        let n = seen.entry(inv.1.clone()).or_default();
+    for inv in found.inventories.iter_mut().filter(|i| i.label.is_empty()) {
+        let n = seen.entry(inv.owner.clone()).or_default();
         *n += 1;
-        inv.0 = format!("{} {n}", storage_name(&inv.1));
+        inv.label = format!("{} {n}", storage_name(&inv.owner));
     }
     Some(found)
 }
@@ -603,22 +668,32 @@ fn object_props(body: &[u8], o: &Obj) -> Option<Vec<Tag>> {
     props(&mut r, o.complete)
 }
 
-/// The stacks of an inventory's `mInventoryStacks` that hold an item.
-fn inventory_stacks(body: &[u8], t: &Tag, complete: bool) -> Option<Vec<Stack>> {
+/// The stacks of an inventory's `mInventoryStacks` that hold an item, its first empty slots, and
+/// where the inner size of the array is.
+#[allow(clippy::type_complexity)]
+fn inventory_stacks(body: &[u8], t: &Tag, complete: bool) -> Option<(Vec<Stack>, Vec<Slot>, Option<usize>)> {
     if t.ty != "ArrayProperty" {
         return None;
     }
-    let mut out = vec![];
-    for el in struct_array(body, t, complete)? {
-        let path = el.iter().find(|t| t.name == "Item" && (t.sub == "InventoryItem" || t.sub.is_empty())).and_then(|t| object_path(body, t.at));
+    let (mut out, mut open) = (vec![], vec![]);
+    let (els, inner) = struct_array_sized(body, t, complete)?;
+    for el in els {
+        let item = el.iter().find(|t| t.name == "Item" && (t.sub == "InventoryItem" || t.sub.is_empty()));
         let num = el.iter().find(|t| t.name == "NumItems" && t.ty == "IntProperty");
-        if let (Some(path), Some(num)) = (path, num) {
-            if !path.is_empty() && num.size == 4 {
-                out.push(Stack { path, count: int_at(body, num.at)?, count_at: num.at });
-            }
+        let (Some(item), Some(num)) = (item, num) else { continue };
+        let Some(path) = object_path(body, item.at) else { continue };
+        if num.size != 4 {
+            continue;
+        }
+        let count = int_at(body, num.at)?;
+        if !path.is_empty() {
+            out.push(Stack { path, count, count_at: num.at });
+        } else if open.len() < OPEN_SLOTS && count == 0 && item.size == 12 && body.get(item.at..item.at + 12) == Some(&[0; 12]) {
+            // No level, no path, no state: exactly an empty slot.
+            open.push(Slot { path_at: item.at + 4, count_at: num.at, size_at: item.size_at });
         }
     }
-    Some(out)
+    Some((out, open, inner))
 }
 
 /// The game version that writes this save version (approximate: many builds share one).
@@ -685,26 +760,115 @@ fn slug_kind(name: &str) -> Option<usize> {
 
 // ------------------------------------------------------------------ the tree
 
+/// What an editable value is.
+#[derive(Clone, Copy, Debug)]
+enum Leaf {
+    /// A count: where it is and its stack size.
+    Count(usize, i64),
+    /// The item for an empty slot (its place in `B::slots`), and how many of it.
+    NewItem(usize),
+    NewCount(usize),
+}
+
 #[derive(Clone, Debug)]
 struct B {
     body: Arc<Vec<u8>>,
-    /// Each editable count: where it is and its stack size.
-    leaves: Vec<(usize, i64)>,
+    leaves: Vec<Leaf>,
+    /// Each empty slot, the inventory it is in and the sizes to raise.
+    slots: Vec<(Slot, Arc<Vec<usize>>)>,
+    /// The items that can be added: name, stack size and path, A to Z.
+    new: Arc<Vec<(&'static str, i64, String)>>,
+    names: Arc<Vec<String>>,
+    /// The pointer of each empty slot in the view.
+    at: Vec<String>,
+}
+
+impl B {
+    fn picked(&self, view: &Value, slot: usize) -> Option<&(&'static str, i64, String)> {
+        let name = view.pointer(self.at.get(slot)?)?.get("Item")?.as_str()?;
+        self.new.iter().find(|n| n.0 == name)
+    }
 }
 
 impl Backend for B {
-    fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+    fn write(&self, view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut out = self.body.as_ref().clone();
-        for (leaf, v) in changes {
-            let &(at, cap) = self.leaves.get(*leaf).ok_or("Unknown value")?;
-            let n = int_in(v, 1, cap as i128, "A stack")? as i32;
+        let mut add: Vec<(usize, Vec<u8>)> = vec![];
+        let mut grow: HashMap<usize, usize> = HashMap::new();
+        let mut put = |at: usize, n: i32| -> Result<(), String> {
             out.get_mut(at..at + 4).ok_or("The value is outside the save")?.copy_from_slice(&n.to_le_bytes());
+            Ok(())
+        };
+        for (leaf, v) in changes {
+            match *self.leaves.get(*leaf).ok_or("Unknown value")? {
+                Leaf::Count(at, cap) => put(at, int_in(v, 1, cap as i128, "A stack")? as i32)?,
+                Leaf::NewCount(_) => {}
+                Leaf::NewItem(i) => {
+                    let Some((_, cap, path)) = self.picked(view, i) else { continue };
+                    let (slot, sizes) = &self.slots[i];
+                    let count = view.pointer(&self.at[i]).and_then(|v| v.get("Count")).cloned().unwrap_or_default();
+                    put(slot.count_at, int_in(&count, 1, *cap as i128, "A stack")? as i32)?;
+                    let mut text = path.clone().into_bytes();
+                    text.push(0);
+                    put(slot.path_at, text.len() as i32)?;
+                    for at in sizes.iter().chain([&0, &slot.size_at]) {
+                        *grow.entry(*at).or_default() += text.len();
+                    }
+                    add.push((slot.path_at + 4, text));
+                }
+            }
+        }
+        for (at, by) in grow {
+            let size = int_at(&self.body, at).and_then(|n| i32::try_from(n + by as i64).ok()).ok_or("The save would be too large.")?;
+            put(at, size)?;
+        }
+        add.sort_by_key(|a| std::cmp::Reverse(a.0));
+        for (at, text) in add {
+            out.splice(at..at, text);
         }
         Ok(out)
     }
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let cap = self.leaves.get(leaf).map_or(1, |l| l.1);
-        int_in(v, 1, cap as i128, "A stack").map(|_| ())
+        match self.leaves.get(leaf) {
+            Some(Leaf::Count(_, cap)) => int_in(v, 1, *cap as i128, "A stack").map(|_| ()),
+            Some(Leaf::NewItem(_)) if !v.as_str().is_some_and(|s| self.names.iter().any(|n| n == s)) => Err(crate::i18n::tr("Pick an item from the list.").to_string()),
+            _ => Ok(()),
+        }
+    }
+    fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        if let Some(Leaf::NewCount(i)) = self.leaves.get(leaf) {
+            let cap = self.picked(view, *i).map_or(1, |n| n.1);
+            return int_in(v, 1, cap as i128, "A stack").map(|_| ());
+        }
+        self.check(leaf, v)
+    }
+    /// A picked item starts as a full stack.
+    fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        match self.leaves.get(leaf) {
+            Some(Leaf::NewItem(i)) => vec![(format!("{}/Count", self.at[*i]), Value::from(self.picked(view, *i).map_or(1, |n| n.1)))],
+            _ => vec![],
+        }
+    }
+    fn choices(&self, leaf: usize, _view: &Value) -> Option<Arc<Vec<String>>> {
+        matches!(self.leaves.get(leaf), Some(Leaf::NewItem(_))).then(|| self.names.clone())
+    }
+    fn reshapes(&self, leaf: usize) -> bool {
+        matches!(self.leaves.get(leaf), Some(Leaf::NewItem(_)))
+    }
+    /// A filled slot reads back as a stack of its inventory; everything else stays.
+    fn agrees(&self, view: &Value, _changes: &[(usize, Value)], other: &Value) -> Option<bool> {
+        let held = |v: &Value| -> Vec<Vec<(String, i64)>> {
+            let list = v["Inventories"].as_array().into_iter().flatten();
+            list.map(|inv| {
+                let of = |k: &str| inv[k].as_array().into_iter().flatten().filter_map(|s| Some((s["Item"].as_str().filter(|n| *n != EMPTY)?.to_string(), s["Count"].as_i64()?)));
+                let mut all: Vec<_> = of("Stacks").chain(of("New items")).collect();
+                all.sort();
+                all
+            })
+            .collect()
+        };
+        let same = |k: &str| view[k] == other[k];
+        Some(held(view) == held(other) && ["Session", "Dimensional Depot", "Unlocks", "Collectibles"].into_iter().all(same))
     }
     fn read_only_reason(&self, _view: &Value, ptr: &str) -> Option<String> {
         if ptr.ends_with("/Count") && ptr.starts_with("/Inventories/") {
@@ -725,10 +889,13 @@ impl Backend for B {
 pub fn parse(body: Vec<u8>, header_bytes: &[u8]) -> Result<TreeDoc, Vec<u8>> {
     let Some(h) = header(header_bytes).filter(|h| h.save_version >= OLDEST && !h.map.is_empty()) else { return Err(body) };
     let Some(found) = walk(&body, &h) else { return Err(body) };
+    let new = Arc::new(seen_materials(&body));
+    let names = Arc::new(std::iter::once(EMPTY).chain(new.iter().map(|n| n.0)).map(String::from).collect::<Vec<_>>());
+    let (mut slots, mut at) = (vec![], vec![]);
     let mut leaves = vec![];
     let mut editable = HashMap::new();
     let mut invs = vec![];
-    for (i, (label, owner, stacks)) in found.inventories.iter().enumerate() {
+    for (i, Inventory { label, owner, stacks, open, sizes }) in found.inventories.iter().enumerate() {
         let mut rows = vec![];
         for (j, s) in stacks.iter().enumerate() {
             let class = class_of(&s.path);
@@ -744,12 +911,26 @@ pub fn parse(body: Vec<u8>, header_bytes: &[u8]) -> Result<TreeDoc, Vec<u8>> {
                 // counts that fit a stack are editable.
                 if !it.liquid && (1..=it.stack).contains(&s.count) {
                     editable.insert(format!("/Inventories/{i}/Stacks/{j}/Count"), leaves.len());
-                    leaves.push((s.count_at, it.stack));
+                    leaves.push(Leaf::Count(s.count_at, it.stack));
                 }
             }
             rows.push(Value::Object(row));
         }
-        invs.push(json!({ "Name": label, "Building": owner, "Stacks": rows }));
+        let mut inv = json!({ "Name": label, "Building": owner, "Stacks": rows });
+        if !open.is_empty() && !new.is_empty() && takes_anything(owner) {
+            let sizes = Arc::new(sizes.clone());
+            inv["New items"] = open.iter().map(|_| json!({ "Item": EMPTY, "Count": 1 })).collect();
+            for (k, s) in open.iter().enumerate() {
+                let base = format!("/Inventories/{i}/New items/{k}");
+                for (key, leaf) in [("Item", Leaf::NewItem(slots.len())), ("Count", Leaf::NewCount(slots.len()))] {
+                    editable.insert(format!("{base}/{key}"), leaves.len());
+                    leaves.push(leaf);
+                }
+                slots.push((*s, sizes.clone()));
+                at.push(base);
+            }
+        }
+        invs.push(inv);
     }
     let depot: Vec<Value> = found.depot.iter().map(|(c, n)| json!({ "Item": item_name(c), "Class": c, "Count": n })).collect();
     let mut unlocks: Map<String, Value> = Map::new();
@@ -783,7 +964,7 @@ pub fn parse(body: Vec<u8>, header_bytes: &[u8]) -> Result<TreeDoc, Vec<u8>> {
             "Purple power slugs picked up": slugs[2],
         },
     });
-    Ok(TreeDoc::new(view, editable, KIND, Box::new(B { body: Arc::new(body), leaves })))
+    Ok(TreeDoc::new(view, editable, KIND, Box::new(B { body: Arc::new(body), leaves, slots, new, names, at })))
 }
 
 #[cfg(test)]
@@ -846,13 +1027,34 @@ mod tests {
             );
             assert!(invs.iter().any(|i| i["Name"] == "Player 1"), "{}", path.display());
             assert_eq!(crate::formats::encode(&d.layers, &d.content).unwrap(), raw_repacked(&raw), "{}", path.display());
-            if let Some(ptr) = doc.editable.keys().next().cloned() {
+            if let Some(ptr) = doc.editable.keys().find(|p| p.contains("/Stacks/")).cloned() {
                 let mut doc2 = (**doc).clone();
                 doc2.set(&ptr, Value::from(1)).unwrap();
                 let out = crate::formats::encode(&d.layers, &crate::formats::Content::Tree(Box::new(doc2))).unwrap();
                 let back = crate::formats::decode_with(&out, &crate::formats::Options { ext: "sav".into(), ..Default::default() });
                 let crate::formats::Content::Tree(b) = &back.content else { panic!() };
                 assert_eq!(b.view.pointer(&ptr), Some(&Value::from(1)));
+            }
+            // An item put in an empty slot of the player's and of the last inventory that has one.
+            let mut doc3 = (**doc).clone();
+            let open: Vec<usize> = (0..invs.len()).filter(|i| invs[*i].get("New items").is_some()).collect();
+            eprintln!("  {} inventories with room", open.len());
+            for (i, k) in [(open.first(), 1), (open.first(), 0), (open.last(), 0)] {
+                let Some(i) = i else { continue };
+                let base = format!("/Inventories/{i}/New items/{k}");
+                if doc3.view.pointer(&base).is_none() {
+                    continue;
+                }
+                let names = doc3.choices(&format!("{base}/Item")).unwrap();
+                doc3.set(&format!("{base}/Item"), Value::from(names[names.len() / 2].clone())).unwrap();
+                doc3.set(&format!("{base}/Count"), Value::from(7)).unwrap();
+            }
+            let out = crate::formats::encode(&d.layers, &crate::formats::Content::Tree(Box::new(doc3.clone()))).unwrap();
+            let back = crate::formats::decode_with(&out, &crate::formats::Options { ext: "sav".into(), ..Default::default() });
+            let crate::formats::Content::Tree(b) = &back.content else { panic!("{}", path.display()) };
+            assert!(doc3.agrees_with(b), "{}", path.display());
+            if let Ok(to) = std::env::var("SATISFACTORY_OUT") {
+                std::fs::write(std::path::Path::new(&to).join(path.file_name().unwrap()), &out).unwrap();
             }
             seen += 1;
         }

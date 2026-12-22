@@ -42,6 +42,8 @@ enum Kind {
     Passive(bool),
     /// A number inside a JSON text; the flag is whether it is written with decimals.
     JsonNumber(bool),
+    /// How many of an item a Palworld storage slot holds, with the most the item stacks to.
+    Stack(u32),
     /// `true` or `false` inside a JSON text.
     JsonBool,
 }
@@ -259,7 +261,7 @@ impl<'a> P<'a> {
             Kind::Bool => Value::Bool(rd!(u8) != 0),
             Kind::TagBool(_) => Value::Bool(rd!(u8) & TAG_BOOL_TRUE != 0),
             Kind::Str | Kind::Enum => Value::String(self.fstring()?),
-            Kind::NewField(..) | Kind::Passive(_) | Kind::JsonNumber(_) | Kind::JsonBool => return Err("not a value kind".into()),
+            Kind::NewField(..) | Kind::Passive(_) | Kind::Stack(_) | Kind::JsonNumber(_) | Kind::JsonBool => return Err("not a value kind".into()),
         };
         Ok(self.leaf(ptr, start, kind, sizes, v))
     }
@@ -448,13 +450,37 @@ impl<'a> P<'a> {
                 self.skip_next = true;
                 self.drop_next = true;
             }
+            let at = self.pos;
             let v = if self.full_types { self.prop5(&child(ptr, &key), sizes)? } else { self.prop(&child(ptr, &key), sizes)? };
             self.skip_next = false;
+            let items = self.pal_world && !self.full_types && ptr == "/worldSaveData" && name == "ItemContainerSaveData";
+            let v = if items { self.storages(at, &child(ptr, &key)).unwrap_or(v) } else { v };
             // A part of a world's character left unread isn't listed at all (it stays in the file).
             if !std::mem::take(&mut self.drop_next) {
                 m.insert(key, v);
             }
         }
+    }
+    /// The item stacks in a Palworld world's storages, whose property (just passed) starts at
+    /// `at`. Only the counts can be changed, in place.
+    fn storages(&mut self, at: usize, ptr: &str) -> Option<Value> {
+        let end = self.pos;
+        let mut out = Map::new();
+        for (id, stacks) in pal::storages(self.d, at)? {
+            let storage = unique_key(&out, &id);
+            let p = child(ptr, &storage);
+            let mut slots = Map::new();
+            for s in stacks {
+                let cap = pal::item(&s.id)?.cap;
+                let key = unique_key(&slots, &s.slot.to_string());
+                self.pos = s.at + 4;
+                let count = self.leaf(&format!("{p}/{key}/Count"), s.at, Kind::Stack(cap), &[], Value::from(s.count));
+                slots.insert(key, serde_json::json!({ "Item": s.id, "Count": count }));
+            }
+            out.insert(storage, Value::Object(slots));
+        }
+        self.pos = end;
+        Some(Value::Object(out))
     }
     /// One property after its name: type, size, tag data, value.
     fn prop(&mut self, ptr: &str, sizes: &[usize]) -> Result<Value, String> {
@@ -1198,6 +1224,7 @@ fn encode(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
         // The games write four decimals.
         Kind::JsonNumber(true) => format!("{:.4}", v.as_f64().filter(|n| n.is_finite()).ok_or("must be a number")?).into_bytes(),
         Kind::JsonBool => v.as_bool().ok_or("must be on/off")?.to_string().into_bytes(),
+        Kind::Stack(cap) => (int_in(v, 1, cap as i128, "This number")? as i32).to_le_bytes().to_vec(),
         Kind::NewField(f, early) => new_field(f as usize, early, v)?,
         Kind::Passive(_) => match v.as_str().ok_or("must be text")? {
             "" => vec![],
@@ -1910,6 +1937,95 @@ pub(crate) mod tests {
             again.set(&format!("{p2}/Rank"), Value::from(5)).unwrap();
             let back2 = parse(&again.to_bytes().unwrap()).unwrap();
             assert_eq!(back2.view.pointer(&format!("{p2}/Rank")), Some(&Value::from(5)));
+        }
+    }
+
+    /// A world with two storages, one per slot layout, and nothing else.
+    fn pal_storage_world() -> Vec<u8> {
+        let guid = |name: &str, b: u8| {
+            let mut tag = fs("Guid");
+            tag.extend([0u8; 16]);
+            prop(name, "StructProperty", &tag, &[b; 16], false)
+        };
+        let bytes = |b: &[u8]| {
+            let mut v = (b.len() as i32).to_le_bytes().to_vec();
+            v.extend(b);
+            prop("RawData", "ArrayProperty", &fs("ByteProperty"), &v, false)
+        };
+        let early = |slot: i32, id: &str, n: i32| {
+            let mut item = prop("StaticId", "NameProperty", &[], &fs(id), false);
+            item.extend(fs("None"));
+            let mut tag = fs("PalItemId");
+            tag.extend([0u8; 16]);
+            let mut v = prop("SlotIndex", "IntProperty", &[], &slot.to_le_bytes(), false);
+            v.extend(prop("ItemId", "StructProperty", &tag, &item, false));
+            v.extend(prop("StackCount", "IntProperty", &[], &n.to_le_bytes(), false));
+            v.extend(bytes(&[0; 16]));
+            v.extend(fs("None"));
+            v
+        };
+        let late = |slot: i32, id: &str, n: i32| {
+            let mut raw = slot.to_le_bytes().to_vec();
+            raw.extend(n.to_le_bytes());
+            raw.extend(fs(id));
+            raw.extend([0u8; 32 + 20]);
+            let mut v = bytes(&raw);
+            v.extend(fs("None"));
+            v
+        };
+        let mut map = 0i32.to_le_bytes().to_vec();
+        map.extend(2i32.to_le_bytes());
+        for (id, slots) in [(1, vec![early(0, "Wood", 400), early(3, "PalEgg_Dark_03", 1)]), (2, vec![late(0, "Money", 2110), late(1, "None", 0), late(2, "wood", 5)])] {
+            map.extend(guid("ID", id));
+            map.extend(fs("None"));
+            map.extend(struct_array("Slots", "PalItemSlotSaveData", &slots));
+            map.extend(fs("None"));
+        }
+        let mut mtag = fs("StructProperty");
+        mtag.extend(fs("StructProperty"));
+        let items = prop("ItemContainerSaveData", "MapProperty", &mtag, &map, false);
+        // Put before the characters of the plain test world, whose size grows to match.
+        let mut v = pal_world(false);
+        let name = fs("CharacterSaveParameterMap");
+        let at = v.windows(name.len()).position(|w| w == name).unwrap();
+        let ty = fs("worldSaveData");
+        let size_at = v.windows(ty.len()).position(|w| w == ty).unwrap() + ty.len() + fs("StructProperty").len();
+        let size = i32::from_le_bytes(v[size_at..size_at + 4].try_into().unwrap()) + items.len() as i32;
+        v[size_at..size_at + 4].copy_from_slice(&size.to_le_bytes());
+        v.splice(at..at, items);
+        v
+    }
+
+    #[test]
+    fn palworld_stacks_are_changed_in_place_up_to_the_games_limit() {
+        let raw = pal_storage_world();
+        let mut t = parse(&raw).unwrap();
+        assert_eq!(t.to_bytes().unwrap(), raw);
+        let (one, two) = ("01".repeat(16), "02".repeat(16));
+        let base = "/worldSaveData/ItemContainerSaveData";
+        assert_eq!(t.view.pointer(&format!("{base}/{one}")), Some(&serde_json::json!({"0": {"Item": "Wood", "Count": 400}})), "an egg isn't a stack");
+        assert_eq!(t.view.pointer(&format!("{base}/{two}")), Some(&serde_json::json!({"0": {"Item": "Money", "Count": 2110}, "2": {"Item": "wood", "Count": 5}})));
+        for (p, bad) in [(&one, 10_000), (&one, 0), (&two, -1)] {
+            assert!(t.set(&format!("{base}/{p}/0/Count"), Value::from(bad)).is_err(), "{bad}");
+        }
+        t.set(&format!("{base}/{one}/0/Count"), Value::from(9999)).unwrap();
+        t.set(&format!("{base}/{two}/0/Count"), Value::from(1_000_000)).unwrap();
+        let out = t.to_bytes().unwrap();
+        assert_eq!(out.len(), raw.len());
+        assert_eq!(out.iter().zip(&raw).filter(|(a, b)| a != b).count(), 2 + 3);
+        assert_eq!(parse(&out).unwrap().view, t.view);
+    }
+
+    #[test]
+    fn a_damaged_palworld_storage_is_left_unread() {
+        let raw = pal_storage_world();
+        let at = raw.windows(6).position(|w| w == b"Slots\0").unwrap();
+        for cut in 0..200 {
+            let mut d = raw.clone();
+            d[at + cut] ^= 0x7F;
+            if let Ok(t) = parse(&d) {
+                assert_eq!(t.to_bytes().unwrap(), d);
+            }
         }
     }
 

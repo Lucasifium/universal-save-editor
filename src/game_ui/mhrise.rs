@@ -89,7 +89,7 @@ pub(super) fn add_row(ui: &mut Ui, id_src: &str, mut missing: Vec<(String, i64)>
     let names: Vec<String> = missing.iter().map(|m| m.0.clone()).collect();
     let add = ui.horizontal_wrapped(|ui| {
         let pick = remembered_pick(ui, id_src, &names, label);
-        ui.button(tr("Add")).on_hover_text(tr("Puts one of this item in the box. Set the count in the list afterwards.")).clicked().then_some(pick)
+        ui.button(tr("Add")).on_hover_text(tr("Adds one of this item. Set the count in the list afterwards.")).clicked().then_some(pick)
     });
     let pick = add.inner?;
     missing.iter().find(|m| m.0 == pick).map(|m| m.1)

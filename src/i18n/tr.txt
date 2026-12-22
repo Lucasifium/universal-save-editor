@@ -2767,6 +2767,174 @@ Save slot 9
 Save slot 10
 = Kayıt slotu 10
 
+# src/game_ui/palworld.rs
+
+Storage {0}
+= Depo {0}
+
+item name
+= eşya adı
+
+The save doesn't say whose storage is whose: filter by an item you hold to find yours. Eggs, key items and gear aren't listed.
+= Kayıt hangi deponun kime ait olduğunu söylemez: seninkini bulmak için elindeki bir eşyaya göre filtrele. Yumurtalar, önemli eşyalar ve ekipman listelenmez.
+
+Raises the ores, ingots, wood, seeds, Pal drops and crafted parts already in this world's inventories and storage to 9,999 each, the most the game keeps in one stack. Every player and base is included. Gold, eggs, key items, food and gear are left alone.
+= Bu dünyanın envanterlerinde ve depolarında zaten bulunan cevherleri, külçeleri, odunu, tohumları, Pal ganimetlerini ve üretilmiş parçaları, oyunun tek yığında tuttuğu en yüksek sayı olan 9.999'a çıkarır. Tüm oyuncular ve üsler dahildir. Altın, yumurtalar, önemli eşyalar, yiyecek ve ekipman değişmez.
+
+Raises the ores, ingots and parts already in your inventory and storage containers to their stack size (100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.
+= Envanterinde ve depolama kaplarında zaten bulunan cevherleri, külçeleri ve parçaları yığın boyutuna çıkarır (cevher ve külçeler için 100, çoğu parça için 200 veya 500). Sıvılar, radyoaktif eşyalar, uzay asansörü parçaları, yaratık kalıntıları, mühimmat, ekipman, güç sümüklüböcekleri, eserler ve boyutsal depo değişmez.
+
+# src/fmt/satisfactory.rs
+
+Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.
+= Dünyanızda zaten bir yerde bulunan malzemeler, envanterinizin ya da bir deponun boş yuvasına eklenebilir.
+
+Pick an item from the list.
+= Listeden bir eşya seçin.
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, materials added to empty slots, Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2
+= Oyun ekranı: envanterinizdeki ve her depodaki eşyalar (yığın boyutuna kadar miktar, boş yuvalara malzeme ekleme, malzemeleri en üste çıkarma), Boyut Deposu, açılan aşamalar, MAM araştırmaları, alternatif tarifler, AWESOME Shop alışverişleri ve toplanan güç salyangozları. Update 6'dan 1.2'ye kadar kayıtlar
+
+# src/game_ui/sotf.rs
+
+Bring back {0}
+= {0}: hayata döndür
+
+Heal {0}
+= {0}: iyileştir
+
+Befriend {0}
+= {0}: arkadaş ol
+
+Adds one of this item. Set the count in the list afterwards.
+= Bu eşyadan bir tane ekler. Sayısını sonra listeden ayarlayın.
+
+Affection to 100, with no fear or anger left.
+= Sevgi 100 olur, korku ve öfke kalmaz.
+
+Alive again with full health, energy and water.
+= Tam sağlık, enerji ve suyla yeniden hayatta.
+
+Already full.
+= Zaten dolu.
+
+Also untick the death in GameStateSaveData.json, in the same folder. The game reads both files.
+= Aynı klasördeki GameStateSaveData.json dosyasında da ölüm işaretini kaldırın. Oyun iki dosyayı da okur.
+
+Anger
+= Öfke
+
+Each goes from 0 to 100. The save leaves out the ones that are 0.
+= Her biri 0 ile 100 arasındadır. Kayıt, 0 olanları yazmaz.
+
+Fear
+= Korku
+
+Health, energy and hydration to 100.
+= Sağlık, enerji ve su 100 olur.
+
+Kelvin
+= Kelvin
+
+Virginia
+= Virginia
+
+Kelvin and Virginia aren't in this save yet.
+= Kelvin ve Virginia henüz bu kayıtta yok.
+
+Kelvin is dead
+= Kelvin öldü
+
+Virginia is dead
+= Virginia öldü
+
+SaveData.json. How Kelvin and Virginia are doing.
+= SaveData.json. Kelvin ve Virginia'nın durumu.
+
+PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (open one file at a time)
+= PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (her seferinde bir dosya açın)
+
+The survivor's needs and inventory are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= Hayatta kalanın ihtiyaçları ve envanteri gösterilir; kaydın geri kalanı olduğu gibi kalır. En fazla miktar -1 ise oyun sınır koymuyor demektir.
+
+Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name, and more to add), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. SaveData.json has Kelvin and Virginia: their health, energy and affection, and a button that brings them back if they died
+= PlayerStateSaveData.json (sağlık, dayanıklılık, su, dinlenme, güç) ve PlayerInventorySaveData.json (taşınan eşyalar adlarıyla ve eklenebilecek başkaları) ekranları; kütük, sopa, taş, kemik, kumaş, tel, ip, yaprak ve diğer malzemeleri oyunun taşıma sınırlarına dolduran bir düğmeyle. SaveData.json'da Kelvin ve Virginia var: sağlıkları, enerjileri, sevgileri ve öldülerse geri getiren bir düğme
+
+# src/game_ui/simple/specs/part_02.rs (The Forest)
+
+Fullness (%)
+= Tokluk (%)
+
+Thirst (%)
+= Susuzluk (%)
+
+Flashlight battery
+= El feneri pili
+
+The __RESUME__ file of a single-player or multiplayer slot. Set an amount under Add items to carry something new; story items aren't listed.
+= Tek oyunculu veya çok oyunculu bir kaydın __RESUME__ dosyası. Yeni bir şey taşımak için eşya ekleme bölümünde miktar girin; hikâye eşyaları listede yoktur.
+
+Game screen: health, stamina, energy, fullness, thirst, sanity and strength, every item the player carries with the game's own limit, more than 80 tools, weapons, foods and materials to add, and a Max crafting materials button
+= Oyun ekranı: sağlık, dayanıklılık, enerji, tokluk, susuzluk, akıl sağlığı ve güç, oyuncunun taşıdığı her eşya ve oyunun kendi sınırı, eklenebilen 80'den fazla alet, silah, yiyecek ve malzeme ile üretim malzemelerini en üste çıkaran bir düğme
+
+# src/game_ui/survival.rs (Subnautica)
+
+Add one
+= Bir tane ekle
+
+Batteries
+= Piller
+
+Charge all batteries
+= Tüm pilleri şarj et
+
+Every battery is full.
+= Tüm piller dolu.
+
+Every blueprint is learned.
+= Tüm planlar öğrenildi.
+
+Fill the free cells
+= Boş hücreleri doldur
+
+Fills the battery in every tool you carry.
+= Taşıdığınız her aletin pilini doldurur.
+
+Filter blueprints…
+= Planları filtrele…
+
+Learn all blueprints
+= Tüm planları öğren
+
+Learns every blueprint in the list.
+= Listedeki tüm planları öğrenir.
+
+Items can't be added here: the size of something you carry isn't known.
+= Buraya eşya eklenemez: taşıdığınız bir şeyin boyutu bilinmiyor.
+
+Materials and supplies can be changed into each other. Tools, equipment and anything tied to the story stay as they are.
+= Malzemeler ve erzak birbiriyle değiştirilebilir. Aletler, ekipman ve hikâyeyle ilgili her şey olduğu gibi kalır.
+
+The Neptune rocket and other story blueprints aren't listed.
+= Neptune roketi ve diğer hikâye planları listede yer almaz.
+
+{0} of {1} cells free
+= {1} hücrenin {0} tanesi boş
+
+{0} of {1} learned
+= {1} plandan {0} tanesi öğrenildi
+
+{0} items carried
+= Taşınan eşya: {0}
+
+Health, food, the inventory and blueprints are in scene-objects.bin next to this file.
+= Sağlık, yiyecek, envanter ve planlar bu dosyanın yanındaki scene-objects.bin içindedir.
+
+Game screen: health, food, water and oxygen, battery charge, the inventory with 41 materials and supplies to add by name, over 100 blueprints and the game mode
+= Oyun ekranı: sağlık, yiyecek, su ve oksijen, pil şarjı, adıyla eklenebilen 41 malzeme ve erzakla envanter, 100'den fazla plan ve oyun modu
+
+Game screen: health, food, water and oxygen, battery charge and the game mode
+= Oyun ekranı: sağlık, yiyecek, su ve oksijen, pil şarjı ve oyun modu
 # src/game_ui/darkest.rs
 
 A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
@@ -4488,6 +4656,22 @@ Pick a Persona in the empty place to add it, or None to let the last one go. The
 Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
 = Hiçbir şey kaydedilmedi: işareti kaldırılan bir değişiklik, başka biri kaldıkça geri alınamaz. İkisinin de işaretini kaldır ya da Geri Al'ı kullan.
 
+# src/game_ui/terraria.rs
+
+Angler quests completed
+= Tamamlanan balıkçı görevleri
+
+Golf score
+= Golf puanı
+
+# src/games.rs
+
+Game screen: gold, Qi Gems, health, energy, skills, professions, friendships and farm details. Put items in the backpack by name (version 1.6), fill crafting materials to 999, and change recipes, collections, Community Center bundles and mail flags. The load menu's summary file (SaveGameInfo) follows your edits.
+= Oyun ekranı: altın, Qi mücevherleri, sağlık, enerji, yetenekler, meslekler, arkadaşlıklar ve çiftlik bilgileri. Sırt çantasına adıyla eşya koy (sürüm 1.6), üretim malzemelerini 999'a kadar doldur ve tarifleri, koleksiyonları, Toplum Merkezi paketlerini ve posta işaretlerini değiştir. Yükleme menüsünün özet dosyası (SaveGameInfo) değişikliklerini izler.
+
+Game screen for characters saved with profile versions 33 to 47: health, stamina, skills, looks and the Forsaken power. Add, swap or remove items by name and set their stack, quality and durability up to what the game allows (gold is Coins). Buttons repair or upgrade all your gear, fill the crafting materials you carry, and unlock every recipe, material, trophy and biome. A character whose layout isn't recognised opens read-only.
+= 33 ile 47 arası profil sürümlü karakterler için ekran: sağlık, dayanıklılık, yetenekler, görünüm ve Terk Edilmiş gücü. Eşyaları adıyla ekle, değiştir veya kaldır; yığın, kalite ve sağlamlığı oyunun izin verdiği sınıra kadar ayarla (altın, madeni paradır). Düğmeler tüm ekipmanı onarır veya yükseltir, taşıdığın üretim malzemelerini doldurur, tüm tarifleri, malzemeleri, ganimetleri ve biyomları açar. Yapısı tanınmayan bir karakter salt okunur açılır.
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.
@@ -6045,9 +6229,6 @@ Class perks
 Clip capacity
 = Şarjör kapasitesi
 
-Close the game first. Items and weapons are left as they are.
-= Önce oyunu kapatın. Eşyalara ve silahlara dokunulmaz.
-
 Close the game first. Items are listed by their game id; quality is shown as Q1 to Q6. Only the amounts are edited.
 = Önce oyunu kapatın. Eşyalar oyun kimlikleriyle listelenir; kalite Q1’den Q6’ya olarak gösterilir. Yalnızca miktarlar düzenlenir.
 
@@ -6905,9 +7086,6 @@ SPD
 
 Safehouse storage
 = Sığınak deposu
-
-Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Items and weapons are left as they are.
-= Documents\My Games\Borderlands\SaveData içindeki Save0001.sav ve diğerleri (Enhanced sürümü bunları Borderlands GOTY Enhanced\WillowGame\SaveData altında tutar): seviye, deneyim, yetenek puanları, para, yetenek seviyeleri ve cephane. Eşyalar ve silahlar olduğu gibi bırakılır.
 
 Sebastian
 = Sebastian
@@ -11070,9 +11248,6 @@ Inventory (character 6)
 Inventory and storage
 = Envanter ve depo
 
-Inventory, health and blueprints are in global-objects.bin next to this file, which isn't editable yet.
-= Envanter, sağlık ve planlar bu dosyanın yanındaki global-objects.bin içindedir; bu dosya henüz düzenlenemez.
-
 Invincible
 = Yenilmez
 
@@ -11129,9 +11304,6 @@ Item names come from the game's data; an item the editor doesn't know yet shows 
 
 Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
 = Oyunun eşya adları kayıtta olmadığı için eşyalar kimliklerine göre listelenir. Geri kalan her şey Değerler sekmesindedir.
-
-Items are shown by their prefab name. Each item has its own top stack size and quality in the game; going past them may be undone when it loads.
-= Eşyalar prefab adlarıyla gösterilir. Oyunda her eşyanın kendi azami yığın boyutu ve kalitesi vardır; bunları aşmak yükleme sırasında geri alınabilir.
 
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = Eşyalar şablon adlarıyla gösterilir. Parayı, seviyeleri veya XP'yi değiştirmek yalnızca kaydı günceller; kayıt listesindeki özet oyun bir sonraki kaydedişinde güncellenir.
@@ -13076,8 +13248,8 @@ Reputation (x10)
 Reputation points
 = İtibar puanları
 
-Reputation runs from -25000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
-= İtibar -25000 (düşman) ile 25000 (saygı duyulan, en yüksek) arasındadır. "Faction N", düzenleyicinin adını bilmediği hiziplerdir.
+Reputation runs from -20000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
+= İtibar -20000 (düşman) ile 25000 (saygı duyulan, en yüksek) arasındadır. "Faction N", düzenleyicinin adını bilmediği hiziplerdir.
 
 Requiem of Spirit
 = Requiem of Spirit
@@ -14704,9 +14876,6 @@ The Steam version's save (a text key, then base64 of raw-deflated JSON; both han
 The Vigilante
 = The Vigilante
 
-The __RESUME__ file of a single-player or multiplayer slot. The inventory holds what the player carries; the game's own limit for each item is stored with it (Max amount, -1 for no limit).
-= Tek oyunculu veya çok oyunculu bir slotun __RESUME__ dosyası. Envanter oyuncunun taşıdıklarını içerir; her eşya için oyunun kendi sınırı onunla birlikte saklanır (Azami miktar, sınır yoksa -1).
-
 The character's name, level and location are shown as the game recorded them; the values below can be edited.
 = Karakterin adı, seviyesi ve konumu oyunun kaydettiği şekilde gösterilir; aşağıdaki değerler düzenlenebilir.
 
@@ -14766,9 +14935,6 @@ The game's own story counters: quest stages, who has joined or died, what was sa
 
 The gameslot file in the game's save folder. Enchantment levels run 0 to 3. Gold is Will's gold; the banker's invested money is separate.
 = Oyunun kayıt klasöründeki gameslot dosyası. Büyü seviyeleri 0 ile 3 arasındadır. Altın, Will'in altınıdır; bankacının yatırdığı para ayrıdır.
-
-The inventory is empty.
-= Envanter boş.
 
 The item list has no unused entries left.
 = Eşya listesinde kullanılmamış giriş kalmadı.
@@ -30642,9 +30808,6 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set).
 = JC Denton için oyun ekranı: krediler, yetenek puanları, biyoelektrik enerji, vücut bölümü başına sağlık, cephane, tıbbi kitler ve diğer eşya sayıları, yetenek ve geliştirme seviyeleri (oyunun dışarıda bıraktığı değerler ayarlanamaz).
 
-Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. The Unlocks panel adds every recipe, material, trophy and biome the game has to the character's lists.
-= 33 ile 47 arası (güncel oyun sürümleri dahil) profil sürümleriyle kaydedilen karakterler için oyun ekranı: sağlık, dayanıklılık, yetenekler, eşya yığınları (altın Coins'tir), kalite ve dayanıklılık, SHA-512 yeniden yazılarak, ve taşıdığınız odun, taş, cevher, maden, post ve diğer sıradan malzemeleri yığın boyutuna dolduran, patron ganimetlerine, çağırma eşyalarına ve anahtar parçalarına dokunmayan Üretim malzemelerini en üste çıkar düğmesi; yapısı tanınmayan bir karakter salt okunur açılır. «Kilidi aç» paneli, oyundaki tüm tarifleri, malzemeleri, kupaları ve biyomları karakterin listelerine ekler.
-
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save
 = Chao bahçesi dosyası için oyun ekranı: her Chao'nun her istatistiğinin (yüzme, uçma, koşma, güç, dayanıklılık, şans, zekâ) seviyesi ve puanları; bahçenin sağlama toplamı yeniden yazılır. Ana kayıt (halkalar, amblemler) henüz düzenlenmiyor. Herkese açık bir kayıtta denetlendi
 
@@ -30930,8 +31093,6 @@ Game screen: each household's funds and every Sim's lifetime reward points, life
 Game screen: each of the four playable characters' money, experience and skill orbs, and the eco points. The save has no checksum. Checked on a public save
 = Oyun ekranı: dört oynanabilir karakterin her birinin parası, deneyimi ve yetenek küreleri ile eko puanları. Kaydın sağlama toplamı yoktur. Herkese açık bir kayıtta denetlendi
 
-Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
-= Oyun ekranı: her parti üyesinin deneyimi, canlılığı, altını ve eşya yığın boyutları, Original Sin 2 ile aynı ekranda; kayıt paketi açılır ve yeniden paketlenir. Herkese açık bir kayıtta denetlendi
 
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = Oyun ekranı: her oyuncu karakterinin deneyimi, canlılığı, nitelikleri, yetenekleri, kabiliyetleri, öğrendiği becerileri, harcanmamış puanları ve altını ile taşınan her eşyanın yığın boyutu ve bir karakterin çantasına eşya ekleme (kayıttaki bir envanterde bulunan her tür); kaydederken paket sağlama toplamıyla yeniden paketlenir.
@@ -30959,9 +31120,6 @@ Game screen: every faction's treasury, yours first, with a button to fill it. Th
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = Oyun ekranı: flaştaki her dosya jetonlarıyla, her parti üyesinin seviyesi, deneyimi, HP/PP'si, temel istatistikleri ve eşyaları ile element başına Djinn'ler (bir karaktere verin, ayarlayın veya beklemeye alın ya da alın); Golden Sun'da parolanın The Lost Age'e taşıdığı hikâye seçimleri; sağlama toplamları doğru tutulur.
-
-Game screen: every item the player carries with its amount and the game's stored limit, with a Max crafting materials button that raises the plain materials to those limits. Only the amounts change; the rest of the save stays byte for byte. Checked on public saves
-= Oyun ekranı: oyuncunun taşıdığı her eşya miktarı ve oyunun saklanan sınırıyla, sıradan malzemeleri bu sınırlara çıkaran Üretim malzemelerini en üste çıkar düğmesiyle. Yalnızca miktarlar değişir; kaydın geri kalanı bayt bayt aynı kalır. Herkese açık kayıtlarda denetlendi
 
 Game screen: every party member's level, experience, attributes, skills and free points, and each inventory (rubles are the Money item). The save's gzip packing is opened and closed for you. Checked on a public save
 = Oyun ekranı: her parti üyesinin seviyesi, deneyimi, nitelikleri, yetenekleri ve serbest puanları ile her envanter (rubleler Money eşyasıdır). Kaydın gzip paketlemesi sizin için açılır ve kapatılır. Herkese açık bir kayıtta denetlendi
@@ -31092,9 +31250,6 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves
 = Oyun ekranı: altın, Bei, şef alevleri, araştırma ve güven puanları ile her suşi malzemesinin stoku. Kaydın XOR şifrelemesi kaldırılır ve kaydederken geri konur. Herkese açık kayıtlarda denetlendi
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves) The Load menu's summary file (SaveGameInfo) is kept in step with the save. Fish, mineral and artifact collections can be edited too.
-= Oyun ekranı: altın, Qi Gem'ler, Golden Walnut'lar, sağlık, enerji, yetenekler ve çiftlik ayrıntıları; sırt çantasındaki odun, taş, lif, kil, cevherler, külçeler ve canavar ganimetini 999'a dolduran, görev eşyalarına, minerallere ve artefaktlara dokunmayan bir Üretim malzemelerini en üste çıkar düğmesiyle; meslekler, bilinen tarifler, Topluluk Merkezi paketleri ve posta bayrakları da değiştirilebilir Yükleme menüsündeki özet dosyası (SaveGameInfo) kayıtla birlikte güncel tutulur. Balık, mineral ve eser koleksiyonları da düzenlenebilir.
-
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic).
 = Oyun ekranı: oyuncunun (modül .sav'ı, player.bic uyumlu tutulur) veya bir kasa karakterinin (.bic) altını, deneyimi, yetenek skorları, can puanları, hizalaması, yetenekleri ve eşya yığın boyutları.
 
@@ -31187,9 +31342,6 @@ Game screen: level, experience, fame, gold, unspent points, the four stats, heal
 
 Game screen: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition; weapons and upgrades are in the Tree. Each .bin is a zip whose text is opened and packed again for you. Checked on a public save
 = Oyun ekranı: seviye, deneyim, para, kristal puanları, avantaj puanları, sağlık, mana, öfke ve her tür cephane; silahlar ve yükseltmeler Ağaç'ta. Her .bin, metni sizin için açılan ve yeniden paketlenen bir zip'tir. Herkese açık bir kayıtta denetlendi
-
-Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
-= Oyun ekranı: her karakter kaydının seviyesi, deneyimi, yetenek puanları, parası, yetenek seviyeleri ve cephanesi. Eşyalar ve silahlar olduğu gibi bırakılır. Herkese açık kayıtlarda denetlendi
 
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = Oyun ekranı: seviye, can puanları, yetenek puanları ve zorluk ile taşınan her eşya, tüketilebilir ve evcil hayvan eşyasının seviyesi ve miktarı. Unreal kaydı karakteri JSON metni olarak tutar; bu açılır ve o dize olarak geri yazılır. Herkese açık bir kayıtta denetlendi
@@ -31618,9 +31770,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again. Checked on public saves
 = Oyun ekranı: zeni, açılabilen her karakter ve form ile her Z-item ve Ejderha Topu'nun sayısı (Budokai Tenkaichi 2 ve Sparking! NEO); edinildi bayrakları ve kaydın sağlama toplamı yeniden yazılır. Herkese açık kayıtlarda denetlendi
 
-Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
-= PlayerStateSaveData.json (can, dayanıklılık, su dengesi, dinlenme, güç) ve PlayerInventorySaveData.json (taşınan eşyalar adıyla) için oyun ekranları; kütükleri, dalları, kayaları, kemikleri, kumaşı, teli, ipi, yaprakları ve diğer malzemeleri oyunun kendi taşıma sınırlarına dolduran Üretim malzemelerini en üste çıkar düğmesiyle. Kaydın dizeleri içinde tutulan JSON açılır ve dize olarak geri yazılır. Herkese açık bir örnek kayıtta denetlendi
-
 Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console). Checked on a public sample save
 = Kaydın kendi dosyaları için oyun ekranları: Money.json (banka bakiyesi, net değer, ömür boyu kazançlar), Rank.json (rütbe, kademe, XP), Time.json (günler, günün saati) ve Game.json (kuruluş adı, tohum, konsol). Herkese açık bir örnek kayıtta denetlendi
 
@@ -31734,9 +31883,6 @@ PlayerSave<N>.sav (not the QuickSave and GameConfig files)
 
 PlayerSave_N.sav (with dated backups)
 = PlayerSave_N.sav (tarihli yedeklerle)
-
-PlayerStateSaveData.json, PlayerInventorySaveData.json (open one file at a time)
-= PlayerStateSaveData.json, PlayerInventorySaveData.json (her seferinde bir dosya açın)
 
 RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (the PC port's own names)
 = RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (PC sürümünün kendi adları)
@@ -31897,8 +32043,8 @@ game0.sav (game1.sav … one per slot)
 game_data.sav (one per slot folder, with caption.sav and the screenshot)
 = game_data.sav (yuva klasörü başına bir tane, caption.sav ve ekran görüntüsüyle)
 
-gameinfo.json (game mode)
-= gameinfo.json (oyun modu)
+scene-objects.bin (the player), gameinfo.json (game mode)
+= scene-objects.bin (oyuncu), gameinfo.json (oyun modu)
 
 gameplay slot files
 = oyun yuvası dosyaları
@@ -32821,9 +32967,6 @@ GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Oyun ekranı: GMP (ve FOB cüzdanı), kahramanlık ve iblis puanları, her Mother Base personeli (rütbe, yetenek, bölüm, moral, ustalık, istatistik bonusu; herkesi S++'a terfi ettirmek ve morali en üste çıkarmak için düğmeler), Üretim malzemelerini en üste çıkar düğmesiyle kaynak stokları, her Mother Base bölümünü açan bir düğme, Mother Base ve ömür boyu istatistik sayaçları; kayıttaki diğer her değişken Ağaç'ta oyunun kendi değişken adlarıyla bulunur. Kaydın şifrelemesi ve sağlama toplamı yazarken yeniden yapılır. Ground Zeroes kayıtları (Steam\userdata\<account>\311340\remote içinde mgsv_gz_save_data_gl_en0/1) onaltılık görünüm için çözülür, sağlama toplamı yazarken yeniden yapılır. Gerçek bir kayıtta denendi
 
-Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
-= Gil, eşyalar, aksesuarlar, dressphere'ler, giysi ızgaraları ile Yuna, Rikku ve Paine'in seviyesi, deneyimi, HP/MP ve temel değerleri. Kaydın sağlama toplamı kaydederken güncellenir.
-
 Only what you already have is listed, up to 99 of each.
 = Yalnızca zaten sahip olduklarınız listelenir; her biri en fazla 99.
 
@@ -33006,9 +33149,6 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = Her üretim malzemesini oyunun gösterdiği sınır olan 999'a çıkarır (tamamlanmış bir kayıtta çoğu 999'dadır), henüz sahip olmadıklarınız da dahil.
-
-Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save
-= Oyun ekranı: birimler, nanitler ve quicksilver ile Exosuit, yıldız gemileri, çoklu aletler, yük gemisi ve depolama konteynerlerinin her envanteri: yığın miktarları, boş yuvalara ham madde ekleme, Üretim malzemelerini en üste çıkar düğmesi (her yığın kendisiyle saklanan sınıra kadar), teknoloji onarma ve şarj etme. Kaydın LZ4 blokları adlarıyla gösterilen karıştırılmış anahtarlarla açılır ve yeniden paketlenir, yanındaki mf_ dosyası da uyumlu hâle getirilir. Herkese açık bir kayıtta denendi
 
 Nanites
 = Nanitler
@@ -38808,9 +38948,6 @@ V's level, street cred, attributes, skill levels and unspent points, perk levels
 = V'nin seviyesi, Street Cred'i, nitelikleri, beceri seviyeleri ve harcanmamış puanları, satın alınan yetenek seviyeleri (yalnızca gösterilir), eurodolarlar ve V'nin envanterindeki ve zuladaki yığılabilen her eşya (üretim bileşenleri, cephane, sarf malzemeleri ve diğerleri). Diğer değerler: bildiğiniz bir sayıyla Değer aramayı kullanın.
 
 # Dragon Age: The Veilguard
-<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
-= Documents\BioWare\Dragon Age The Veilguard\save games içindeki <kayıt>.csav. Rook'un seviyesi, deneyimi ve yetenek puanları ile kayıtta zaten bulunan yoldaşların yetenek puanları, Rook'un sahip olduğu para birimleri ve üretim malzemeleri ve kayıt listesinde gösterilen seviye (seviyeyle birlikte değiştirin). Sayılar ve anahtarlar yerinde düzenlenir; metinler ve kimlikler salt okunurdur, geri kalan her şey Ağaç'tadır. Bulut kayıtları (EA uygulaması, Steam) eski dosyayı geri getirebilir. Önce oyunu kapatın.
-
 Bellara
 = Bellara
 
@@ -38825,9 +38962,6 @@ Davrin
 
 Emmrich
 = Emmrich
-
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level
-= Oyun ekranı: Rook'un seviyesi, deneyimi ve yetenek puanları ile kayıtta bulunan yoldaşların yetenek puanları, para birimleri ve üretim malzemeleri ve kayıt listesinde gösterilen seviye. Paketlenmiş kayıt açılır, yerinde düzenlenir ve sağlama toplamları yeniden yazılır. Oyunun başından herkese açık kayıtlarda denendi; bunlarda yalnızca kayıt listesindeki seviye var
 
 Harding
 = Harding
@@ -38945,6 +39079,18 @@ New Game+ cycle
 = Yeni Oyun+ döngüsü
 
 # src/game_ui/nms.rs
+
+Add item:
+= Eşya ekle:
+
+Unlock every slot
+= Tüm yuvaları aç
+
+Unlocks the slots still missing from this inventory's grid.
+= Bu envanterin ızgarasında henüz eksik olan yuvaları açar.
+
+Game screen: units, nanites and quicksilver, the class of every starship, multi-tool and freighter, and every inventory: stack amounts, raw materials, crafted products and trade goods added to empty slots, slots unlocked, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The mf_ file beside the save is made to agree
+= Oyun ekranı: birim, nanit ve cıva, her yıldız gemisi, çoklu alet ve yük gemisinin sınıfı ve tüm envanterler: miktarlar, boş yuvalara eklenen hammadde, ürün ve ticaret malları, yuva açma, malzemeleri en üste çıkaran düğme (her yığın kayıtlı sınırına kadar) ve teknoloji onarımı ile şarjı. Kaydın yanındaki mf_ dosyası da uyumlu hale getirilir
 
 Repair and recharge technology
 = Teknolojiyi onar ve şarj et
@@ -40045,6 +40191,12 @@ Game screen: the money kept in each of the four save slots of a profile (a plain
 
 # src/game_ui/stardew.rs
 
+Tool level
+= Alet seviyesi
+
+Iridium
+= İridyum
+
 Collections
 = Koleksiyonlar
 
@@ -40274,11 +40426,11 @@ Game screen: level and experience, skill points, money, Eridium, ammo and SDU le
 Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save.
 = Oyun ekranı: seviye, deneyim, yetenek puanları, para, eridyum, Seraph kristalleri ve Torgue jetonları, cephane ve cephane SDU'ları, sırt çantası ve banka SDU'ları (verdikleri yerle), silah yuvaları ve tamamlanan oynanışlar (Gerçek ve Nihai Kasa Avcısı modlarını açar); sırt çantası ve bankadaki teçhizat: her eşyanın seviyesini değiştirme, kuşanılmamış teçhizatı kaldırma, BL2(…) teçhizat kodlarını kopyalama ve kodlardan teçhizat ekleme. Paketleme ve sağlamalar kaydederken yeniden yapılır.
 
-Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save.
-= Oyun ekranı: seviye, deneyim, yetenek puanları, para, ay taşı, cephane ve cephane SDU'ları, sırt çantası ve banka SDU'ları (verdikleri yerle), silah yuvaları ve tamamlanan oynanışlar; teçhizat listelenir (seviye, yuva), düzenlenmez. Paketleme ve sağlamalar kaydederken yeniden yapılır.
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BLOZ(…) gear codes and add gear from codes. Packing and checksums are redone on save.
+= Oyun ekranı: seviye, deneyim, yetenek puanları, para, ay taşı, cephane ve cephane SDU'ları, sırt çantası ve banka SDU'ları (verdikleri yerle), silah yuvaları ve tamamlanan oynanışlar; sırt çantası ve bankadaki teçhizat: her eşyanın seviyesini değiştirme, kuşanılmamış teçhizatı kaldırma, BLOZ(…) teçhizat kodlarını kopyalama ve kodlardan teçhizat ekleme. Paketleme ve sağlamalar kaydederken yeniden yapılır.
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
-= Teçhizat her eşyanın seri numarasından okunur (seviye ve sağlaması); adlar oyunun parça tablolarını gerektirdiğinden gösterilmez ve The Pre-Sequel teçhizatı düzenlenmez.
+Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's {1}(…) code on the clipboard.
+= Teçhizat her eşyanın seri numarasından okunur; adlar ve parçalar oyunun kendi tablolarını gerektirdiği için gösterilmez ve değiştirilmez. Seviye 1 ile {0} arasındadır ve eşyanın değerlerini de değiştirir. Kuşanılmış teçhizat kaldırılamaz; Kopyala, eşyanın {1}(…) kodunu panoya koyar.
 
 Golden keys
 = Altın anahtarlar
@@ -40307,14 +40459,17 @@ Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they a
 Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
 = Seviye, deneyim, yetenek puanları, para, eridyum, cephane, cephane SDU seviyeleri ve her teçhizat parçasının seviyesi değiştirilebilir, teçhizat kodlardan eklenebilir veya kaldırılabilir; karakter verisi yeniden kodlanır ve sağlamaları (CRC-32 ve SHA-1) kaydederken yazılır. Önce oyun için Steam Cloud'u kapatın, yoksa eski kaydı geri koyabilir.
 
-Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
-= Seviye, deneyim, yetenek puanları, para, ay taşı, cephane ve cephane SDU seviyeleri değiştirilebilir; karakter verisi yeniden kodlanır ve sağlamaları (CRC-32 ve SHA-1) kaydederken yazılır. Silahlar ve eşyalar gösterilir, düzenlenmez. Önce oyun için Steam Cloud'u kapatın, yoksa eski kaydı geri koyabilir.
+Level, experience, skill points, money, Moonstone, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= Seviye, deneyim, yetenek puanları, para, ay taşı, cephane, cephane SDU seviyeleri ve her teçhizat parçasının seviyesi değiştirilebilir, teçhizat kodlardan eklenebilir veya kaldırılabilir; karakter verisi yeniden kodlanır ve sağlamaları (CRC-32 ve SHA-1) kaydederken yazılır. Önce oyun için Steam Cloud'u kapatın, yoksa eski kaydı geri koyabilir.
 
 Manufacturer
 = Üretici
 
 Paste one or more codes, such as BL2(BwAAAAD…)
 = Bir veya daha fazla kod yapıştırın, örneğin BL2(BwAAAAD…)
+
+Paste one or more codes, such as BLOZ(CgAAAAB…)
+= Bir veya daha fazla kod yapıştırın, örneğin BLOZ(CgAAAAB…)
 
 Paste one or more codes, such as BL3(AwAAAAB…)
 = Bir veya daha fazla kod yapıştırın, örneğin BL3(AwAAAAB…)
@@ -40429,9 +40584,6 @@ Material
 
 Stack size
 = Yığın boyutu
-
-Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves
-= Oyun ekranı: envanterindeki ve her depolama konteynerindeki eşyalar (yığın boyutuna kadar miktarlar, Üretim malzemelerini en üste çıkar ile), boyutsal depo, açılan kilometre taşları, MAM araştırmaları, alternatif tarifler ve AWESOME Mağazası alımları ve toplanan enerji sümüklüleri. Update 6'dan 1.2'ye kadar kayıtlar; herkese açık kayıtlarda denendi
 
 # Kingdom Come: Deliverance II
 Melee weapons
@@ -42810,9 +42962,6 @@ Set how many of each decoration the hunter owns, or add one that isn't there yet
 The item box has no free slot left.
 = Eşya sandığında boş yer kalmadı.
 
-Puts one of this item in the box. Set the count in the list afterwards.
-= Bu eşyadan bir tane sandığa koyar. Sayıyı sonra listeden ayarla.
-
 Sunbreak items can be added once the save has a Master Rank.
 = Sunbreak eşyaları, kayıtta usta rütbesi olduğunda eklenebilir.
 
@@ -42910,6 +43059,18 @@ Magic and abilities
 
 Learn all magic
 = Tüm büyüleri öğren
+
+AP earned toward each ability. It is learned once the number is full.
+= Her yetenek için kazanılan AP. Sayı dolduğunda yetenek öğrenilir.
+
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities. The save's checksum is updated when you save.
+= Gil, eşyalar, aksesuarlar, dressphere'ler, giysi ızgaraları ile Yuna, Rikku ve Paine'in seviyesi, deneyimi, HP/MP, temel değerleri ve yetenekleri. Kaydın sağlama toplamı kaydederken güncellenir.
+
+Add a plain one with four empty slots
+= Dört boş yuvalı sade bir parça ekle
+
+Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed.
+= Bir parça ekledikten sonra kaydedin; parça listeye girer ve yetenek almaya hazır olur. Seymour'un ve aeonların donanımı listelenmez.
 
 Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
 = Sizde olmayan bir parçayı eklemek için ona bir seviye seçin. Aynı türden birkaç tane varsa en iyisi gösterilir.
@@ -44775,9 +44936,6 @@ Frank's level, PP, money and the five level-up stats (the load screen's copy is 
 GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
 = GLOBALVARS.res: hikâyenin genel bayrakları ve sayıları (kimi kurtardığınız, aydınlık ve karanlık taraf seçimleri, görev aşamaları), oyunun kendi adlarıyla. Birini değiştirmek ardındaki sahneyi yeniden oynatmaz; birbiriyle çelişen bayraklar sonraki diyalogları karıştırabilir.
 
-Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's BL2(…) code on the clipboard.
-= Ekipman her eşyanın seri numarasından okunur; adlar ve parçalar oyunun kendi tablolarını gerektirdiğinden gösterilmez ve değiştirilmez. Seviye 1 ile {0} arasındadır ve eşyanın istatistikleri de onunla değişir. Kuşanılan ekipman kaldırılamaz; Kopyala, eşyanın BL2(…) kodunu panoya koyar.
-
 Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. The checksum is updated when you save.
 = Gil, eşyalar, anahtar eşyalar, her karakterin ve aeon’un HP, MP, istatistik, yetenek ve overdrive’ları ile Canavar Arenası yakalamaları. Sağlama toplamı kaydederken güncellenir.
 
@@ -44846,6 +45004,167 @@ Genderless
 
 Alolan
 = Alola
+
+Blocking
+= Bloklama
+
+Blood Magic
+= Kan büyüsü
+
+Clubs
+= Sopalar
+
+Elemental Magic
+= Element büyüsü
+
+Jump
+= Zıplama
+
+Knives
+= Bıçaklar
+
+Pickaxes
+= Kazmalar
+
+Ride
+= Binicilik
+
+Spears
+= Mızraklar
+
+Wood Cutting
+= Odun kesme
+
+Row {0}, column {1}
+= {0}. satır, {1}. sütun
+
+up to {0}
+= en çok {0}
+
+Undo this slot
+= Bu yuvayı geri al
+
+Upgrade all gear
+= Tüm ekipmanı yükselt
+
+Raises every tool, weapon, shield and armour piece in the inventory to its highest quality and repairs it.
+= Envanterdeki her aleti, silahı, kalkanı ve zırh parçasını en yüksek kalitesine çıkarır ve onarır.
+
+All gear is at its highest quality.
+= Tüm ekipman en yüksek kalitesinde.
+
+Sets every tool, weapon, shield and armour piece in the inventory to the full durability of its quality.
+= Envanterdeki her alete, silaha, kalkana ve zırh parçasına kalitesinin tam dayanıklılığını verir.
+
+Forsaken power
+= Terk Edilmişlerin gücü
+
+Hair
+= Saç
+
+Beard
+= Sakal
+A number is how many copies you own. Cards you don't have yet can be added, one copy each.
+= Sayı, kaç kopyan olduğunu gösterir. Sende olmayan kartlar birer kopya olarak eklenebilir.
+
+Add missing Gwent cards
+= Eksik Gwent kartlarını ekle
+
+Adds one copy of every card and leader you don't own yet.
+= Henüz sende olmayan her kart ve liderden birer kopya ekler.
+
+Counts stop at the most one stack holds. Quest items and things that don't stack are shown only.
+= Sayılar bir yığının alabileceği en fazla miktarda durur. Görev eşyaları ve yığılmayan şeyler yalnızca gösterilir.
+
+Each piece's condition, up to 100. A ✓ marks what Geralt has equipped.
+= Her parçanın durumu, en fazla 100. ✓ işareti Geralt'ın kuşandıklarını gösterir.
+
+Gwent cards
+= Gwent kartları
+
+No card is missing.
+= Eksik kart yok.
+
+Sets every weapon and armour piece Geralt carries to full condition.
+= Geralt'ın taşıdığı her silahı ve zırh parçasını tam duruma getirir.
+
+Things Geralt isn't carrying. Set how many to put in his bag when you save.
+= Geralt'ın üzerinde olmayan şeyler. Kaydederken çantasına kaç tane konacağını belirle.
+
+Raises the crafting materials and alchemy ingredients Geralt carries to 100, the most one stack holds. Quest items are left alone.
+= Geralt'ın taşıdığı üretim malzemelerini ve simya bileşenlerini bir yığının sınırı olan 100'e çıkarır. Görev eşyalarına dokunulmaz.
+
+Alchemy ingredients
+= Simya bileşenleri
+
+Books and letters
+= Kitaplar ve mektuplar
+
+Diagrams and recipes
+= Şemalar ve tarifler
+
+Food and drink
+= Yiyecek ve içecek
+
+Horse gear and trophies
+= At donanımı ve ganimetler
+
+Potions, bombs and oils
+= İksirler, bombalar ve yağlar
+
+Runes and glyphs
+= Rünler ve glifler
+
+Monsters
+= Canavarlar
+
+Nilfgaardian Empire
+= Nilfgaard İmparatorluğu
+
+Northern Realms
+= Kuzey Krallıkları
+
+Scoia'tael
+= Scoia'tael
+
+Skellige
+= Skellige
+
+Ability points are the ones not spent yet.
+= Yetenek puanları henüz harcanmamış olanlardır.
+
+Add materials
+= Malzeme ekle
+
+Cloth
+= Kumaş
+
+Gold, power, influence, each party member's experience and ability points, and the crafting materials, research items and valuables in the inventory. Gear and schematics stay as they are.
+= Altın, güç, nüfuz, her grup üyesinin deneyimi ve yetenek puanları ile envanterdeki üretim malzemeleri, araştırma eşyaları ve değerli eşyalar. Ekipman ve şemalar olduğu gibi kalır.
+
+Influence sets the Inquisition's rank. Perk points come with each rank, so add them here if you raise influence yourself.
+= Nüfuz, Engizisyon'un rütbesini belirler. Avantaj puanları her rütbeyle gelir, bu yüzden nüfuzu kendin artırırsan onları buradan ekle.
+
+Inquisition
+= Engizisyon
+
+Inquisitor
+= Engizisyoncu
+
+Masterwork materials
+= Başyapıt malzemeleri
+
+Materials you aren't carrying. Set how many to put in the inventory when you save.
+= Yanında olmayan malzemeler. Kaydederken envantere kaç tane konacağını belirle.
+
+Raises every crafting material in the inventory to 99, the most one stack holds. Research items and valuables are left alone.
+= Envanterdeki her üretim malzemesini bir yığının sınırı olan 99'a çıkarır. Araştırma eşyalarına ve değerli eşyalara dokunulmaz.
+
+Research and requisition items
+= Araştırma ve tedarik eşyaları
+
+Rune and tonic ingredients
+= Rün ve tonik malzemeleri
 
 # file notes, value warnings, read-only reasons
 A level above what the game expects can crash it or lock content. The allowed range shown is what the save file can hold, not what the game accepts.
@@ -45006,9 +45325,6 @@ Very large amounts can overflow the game's own limit and wrap around to a negati
 Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
 = Anno 1800 kaydı: paralarınızı okumak için oyun verisi açılır ve kaydederken yeniden paketlenir; büyük kayıtlarda birkaç saniye sürer.
 
-Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
-= Yalnızca envanter adetleri gösterilir; kaydın geri kalanı olduğu gibi korunur. Azami adet -1, oyunun sınır koymadığı anlamına gelir.
-
 Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
 = Yalnızca Ark kaynakları ve Teknik Rahiplerin seviyeleri gösterilir; Meta.sav dosyasının geri kalanı olduğu gibi korunur. SaveState.sav (oyunun bu dosya için sağlama toplamı) kaydederken güncellenir.
 
@@ -45142,6 +45458,115 @@ These are the game's own variable names; values inside characters or other objec
 
 Ren'Py persistent data
 = Ortak Ren'Py verileri
+
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level goes up to 50. When you change it, change the level shown in the save list too, and set the experience that level starts at: 12,600 for level 10, 36,100 for 20, 69,600 for 30, 113,480 for 40 and 196,080 for 50. The companions' experience follows the same steps. Values the save doesn't hold yet aren't shown. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= Documents\BioWare\Dragon Age The Veilguard\save games içindeki <kayıt>.csav. Rook'un seviyesi en fazla 50 olur. Seviyeyi değiştirirken kayıt listesinde görünen seviyeyi de değiştir ve deneyimi o seviyenin başladığı değere getir: seviye 10 için 12.600, 20 için 36.100, 30 için 69.600, 40 için 113.480, 50 için 196.080. Yoldaşların deneyimi de aynı basamakları izler. Kayıtta henüz olmayan değerler gösterilmez. Bulut kayıtları (EA app, Steam) eski dosyayı geri getirebilir. Önce oyunu kapat.
+
+Game screen: Rook's level, experience and skill points; the companions' experience, bonds and skill points; each faction's reputation and strength; currencies and crafting materials
+= Oyun ekranı: Rook'un seviyesi, deneyimi ve beceri puanları; yoldaşların deneyimi, bağı ve beceri puanları; her grubun itibarı ve gücü; para birimleri ve üretim malzemeleri
+
+Companion experience
+= Yoldaş deneyimi
+
+Companion bonds
+= Yoldaşlarla bağ
+
+Faction reputation
+= Grup itibarı
+
+Faction strength
+= Grup gücü
+
+Antivan Crows
+= Antivan Crows
+
+Grey Wardens
+= Grey Wardens
+
+Lords of Fortune
+= Lords of Fortune
+
+Mourn Watch
+= Mourn Watch
+
+Shadow Dragons
+= Shadow Dragons
+
+Veil Jumpers
+= Veil Jumpers
+
+# Dragon Age: Inquisition
+Dragon Age: Inquisition
+= Dragon Age: Inquisition
+
+Game screen: gold, power, influence, perk points and shards, each party member's experience and ability points, and the stack sizes of the crafting materials, research items and valuables in the inventory. Materials you don't have can be added.
+= Oyun ekranı: altın, güç, nüfuz, avantaj puanları ve parçalar, her grup üyesinin deneyimi ve yetenek puanları, envanterdeki üretim malzemelerinin, araştırma eşyalarının ve değerli eşyaların sayıları. Sahip olmadığın malzemeler eklenebilir.
+
+# Titan Quest
+Masteries allowed
+= İzin verilen ustalıklar
+
+Skill points bought back
+= Geri alınan yetenek puanları
+
+The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start.
+= Oyun iki ustalığa izin verir, ikincisi 8. seviyeden itibaren açılır. Geri alınan her yetenek puanı sonrakini pahalılaştırır, 0 yapmak fiyatı başa döndürür.
+
+# Torchlight
+Torchlight character
+= Torchlight karakteri
+
+Very Hard
+= Çok Zor
+
+Level, experience, gold, unspent points, the four stats, health, mana, and the potions and scrolls carried. This file has no checksum; values are changed in place.
+= Seviye, deneyim, altın, harcanmamış puanlar, dört nitelik, can, mana ve taşınan iksirler ile parşömenler. Bu dosyanın sağlama toplamı yoktur; değerler yerinde değiştirilir.
+
+How many potions and scrolls are in each stack, up to 20, by the name the save keeps for them.
+= Her yığında kaç iksir ve parşömen olduğu, en fazla 20, kayıttaki adıyla.
+
+Game screen: level, experience, gold, difficulty, unspent points, the four stats, health, mana, and the potions and scrolls carried.
+= Oyun ekranı: seviye, deneyim, altın, zorluk, harcanmamış puanlar, dört nitelik, can, mana ve taşınan iksirler ile parşömenler.
+
+# Mass Effect 3
+Power upgrades
+= Güç yükseltmeleri
+
+Rank {0}
+= Kademe {0}
+
+Not picked
+= Seçilmedi
+
+First upgrade
+= Birinci yükseltme
+
+Second upgrade
+= İkinci yükseltme
+
+A power gains one of two upgrades at ranks 4, 5 and 6. Pick one for every rank it has reached. The save only numbers them, so look at the power in the game to see which is which.
+= Bir güç 4, 5 ve 6. kademelerde iki yükseltmeden birini alır. Ulaştığı her kademe için birini seç. Kayıt bunları yalnızca numaralandırır; hangisinin hangisi olduğunu görmek için oyunda güce bak.
+
+# Mass Effect 3
+Spacer
+= Uzaylı
+
+Colonist
+= Kolonici
+
+Earthborn
+= Dünyalı
+
+War Hero
+= Savaş kahramanı
+
+Ruthless
+= Acımasız
+
+# Divinity: Original Sin
+Game screen: each party member's attributes, unspent points, experience, vitality, gold and item stack sizes; the save package is unpacked and packed again
+= Oyun ekranı: her parti üyesinin nitelikleri, harcanmamış puanları, deneyimi, canlılığı, altını ve eşya yığın boyutları; kayıt paketi açılır ve yeniden paketlenir
 
 All differences
 = Tüm farklar
@@ -45286,6 +45711,12 @@ Naninovel
 
 Twine
 = Twine
+# Borderlands (2009)
+Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Every weapon, shield, grenade mod and class mod is listed with its item level.
+= Documents\My Games\Borderlands\SaveData içindeki Save0001.sav ve diğerleri (Enhanced sürümü bunları Borderlands GOTY Enhanced\WillowGame\SaveData altında tutar): seviye, deneyim, yetenek puanları, para, yetenek seviyeleri ve cephane. Her silah, kalkan, el bombası modu ve sınıf modu eşya seviyesiyle birlikte listelenir.
+
+Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
+= Oyun ekranı: her karakter kaydının seviyesi, deneyimi, yetenek puanları, parası, yetenek seviyeleri ve cephanesi. Her silah, kalkan, el bombası modu ve sınıf modu eşya seviyesiyle birlikte listelenir
 
 Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
 = Sağlama toplamları ve imza otomatik olarak yenilenir. Bir Pokémon'un seviyesini değiştirmek deneyimini ve istatistiklerini de ayarlar. Konsolundan (Checkpoint, JKSM, JKSV) veya bir emülatörden dışa aktardığın dosyayı kullan.

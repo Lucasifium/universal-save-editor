@@ -76,27 +76,27 @@ pub fn pack(plain: &[u8]) -> Vec<u8> {
 
 type R<T> = Result<T, String>;
 
-struct Rd<'a> {
-    d: &'a [u8],
-    pos: usize,
+pub(super) struct Rd<'a> {
+    pub d: &'a [u8],
+    pub pos: usize,
 }
 
 impl<'a> Rd<'a> {
-    fn take(&mut self, n: usize) -> R<&'a [u8]> {
+    pub fn take(&mut self, n: usize) -> R<&'a [u8]> {
         let s = self.d.get(self.pos..self.pos + n).ok_or("the save ends early")?;
         self.pos += n;
         Ok(s)
     }
-    fn i32(&mut self) -> R<i32> {
+    pub fn i32(&mut self) -> R<i32> {
         Ok(i32::from_le_bytes(self.take(4)?.try_into().unwrap()))
     }
     fn u8(&mut self) -> R<u8> {
         Ok(self.take(1)?[0])
     }
-    fn i16(&mut self) -> R<i16> {
+    pub fn i16(&mut self) -> R<i16> {
         Ok(i16::from_le_bytes(self.take(2)?.try_into().unwrap()))
     }
-    fn count(&mut self, max: i32) -> R<usize> {
+    pub fn count(&mut self, max: i32) -> R<usize> {
         let n = self.i32()?;
         if !(0..=max).contains(&n) {
             return Err(format!("bad count {n} at {}", self.pos - 4));
@@ -104,7 +104,7 @@ impl<'a> Rd<'a> {
         Ok(n as usize)
     }
     /// i16 length, then UTF-16 text.
-    fn text(&mut self) -> R<String> {
+    pub fn text(&mut self) -> R<String> {
         let n = self.i16()?;
         if !(0..=1024).contains(&n) {
             return Err(format!("bad text length at {}", self.pos - 2));
