@@ -2444,10 +2444,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         return Some((Layer::Mgsv { key }, v));
     }
     if fmt::sii::looks_encrypted(data) {
-        match fmt::sii::decrypt(data) {
-            Ok(v) if v.starts_with(b"SiiN") => return Some((Layer::Scsc, v)),
-            Ok(_) => ctx.hint = Some(tx("This truck simulator save is in the game's binary format. In the game's config.cfg set g_save_format to 2 (text), load and save once, then open the new file.").into()),
-            Err(_) => {}
+        if let Some(v) = fmt::sii::decrypt(data).ok().filter(|v| v.starts_with(b"SiiN") || fmt::bsii::looks(v)) {
+            return Some((Layer::Scsc, v));
         }
     }
     if data.starts_with(&[0x1F, 0x8B]) {
@@ -3994,6 +3992,19 @@ mod tests {
             Content::Json { value, .. } => assert_eq!(value["gold"], 1500),
             other => panic!("expected JSON, got {}", other.kind()),
         }
+    }
+
+    #[test]
+    fn a_binary_truck_save_is_edited_inside_its_wrapper() {
+        let raw = fmt::sii::encrypt(&fmt::bsii::sample(), [7; 16]).unwrap();
+        let mut d = decode(&raw);
+        assert_eq!(d.layers, vec![Layer::Scsc]);
+        let Content::Tree(doc) = &mut d.content else { panic!("not read as values") };
+        assert_eq!(doc.kind_name, fmt::sii::KIND);
+        doc.set("/economy/experience_points", 100_000.into()).unwrap();
+        let again = decode(&encode(&d.layers, &d.content).unwrap());
+        let Content::Tree(doc) = &again.content else { panic!("no longer read as values") };
+        assert_eq!(doc.view.pointer("/economy/experience_points"), Some(&100_000.into()));
     }
 
     #[test]

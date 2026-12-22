@@ -79,6 +79,7 @@
 - Morrowind: items and spells are listed by name and new ones can be added. Faction rank and reputation can be edited.
 - Oblivion: add base-game items and learn spells. Names in saves from a Russian Windows show in the right letters.
 - More saves of games without a screen open with their values readable: compressed data behind a game's own header, JSON hidden by a simple XOR key, Valve settings files and loosely written JSON. CRC-32, MD5 and SHA checksums are found and updated by themselves.
+- Marvel's Spider-Man Remastered and Miles Morales: saves open as named values. Change New Game+, difficulty, settings, challenge times, landmarks and towers, and how many parts, tokens and gadget refills you hold.
 - Value search can look for any type of number at once, and a second save can narrow the results. Names you give to values show up in the game's other saves too.
 - Compare with another save shows numbers for saves in the hex view, and can list only what is higher or lower.
 - The Values search box takes `=250`, `>100`, `<5` and `10..20`, and text saves have a find box.
@@ -87,6 +88,7 @@
 - RPG Maker: MZ, VX, VX Ace, 2000 and 2003 games get a full screen like MV and XP. Equipment, skills, items, variables and switches show by name when the game's folder is found, and skills, gear and party members can be added or removed.
 - Ren'Py: the shared `persistent` file has its own screen, with a button that unlocks the gallery and endings. Lists such as inventories show on the main screen, and saves from Ren'Py 7 open there too.
 - More engines open as named values: Godot 3 saves, resource files and compressed files, GameMaker's saved maps and lists, and KiriKiri and WOLF RPG Editor saves.
+- Euro Truck Simulator 2 and American Truck Simulator: saves in the game's normal format open without changing its settings first. Experience and skills now show for your own driver, and the vehicle list has only the trucks you own, by model.
 - Unreal Engine: inventories and other lists that only showed as bytes now open by name. Text the player typed, item names and choices can be edited in games without a screen of their own.
 - Twine, TyranoScript and Naninovel games: a Story screen for the game's variables, with money and the like up front and a filter. In TyranoScript and Naninovel, the file all saves share has a button that unlocks the gallery and endings.
 - Adventure Creator games open with each variable on its own line, and more Unity saves made with Odin open.

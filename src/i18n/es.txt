@@ -9884,9 +9884,6 @@ PP limit
 Packages
 = Paquetes
 
-Packed saves are opened and packed again for you. In the game's config.cfg, g_save_format 2 makes it write plain text saves.
-= Las partidas empaquetadas se abren y se vuelven a empaquetar por usted. En el config.cfg del juego, g_save_format 2 hace que escriba partidas en texto plano.
-
 Pain Threshold
 = Umbral de dolor
 
@@ -39587,9 +39584,6 @@ This looks like a Borderlands 4 save, but no account found from its folder opens
 This is an encrypted Monster Hunter Rise save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\1446780\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
 = Es una partida cifrada de Monster Hunter Rise, pero ninguna de las cuentas de Steam de este equipo la abre. Ábrela desde su propia carpeta (Steam\userdata\<account>\1446780\remote\win64_save) para que se encuentre la cuenta, o escribe tu ID de Steam (17 cifras) en Herramientas › Descifrar con contraseña.
 
-This truck simulator save is in the game's binary format. In the game's config.cfg set g_save_format to 2 (text), load and save once, then open the new file.
-= Esta partida del simulador de camiones está en el formato binario del juego. En el config.cfg del juego pon g_save_format en 2 (texto), carga y guarda una vez y abre el archivo nuevo.
-
 Red Dead Redemption save: decrypted, and encrypted again with its CRC-32 when you save.
 = Partida de Red Dead Redemption: descifrada y cifrada de nuevo con su CRC-32 al guardar.
 
@@ -42302,8 +42296,8 @@ Close the game first. The save's two checksums are written again when you save. 
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = Los cambios van a la más reciente de las dos copias que guarda el juego, y las sumas de verificación se corrigen automáticamente. Al cambiar el nivel de un Pokémon también se ajustan su experiencia y sus estadísticas. Cierra el juego en tu emulador antes de guardar y no cargues después un estado guardado (sobrescribiría el cambio).
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `driver_player`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Partida de Euro Truck Simulator 2 / American Truck Simulator. El dinero está en `bank` y la experiencia y las habilidades en `driver_player`. Los decimales escritos como `&3f000000` se muestran como números. Si venía comprimida, se guarda otra vez en el formato comprimido del juego. Desactiva antes Steam Cloud o puede volver la partida antigua.
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
+= Partida de Euro Truck Simulator 2 / American Truck Simulator. El dinero está en `bank` y la experiencia y las habilidades en `economy`. Los decimales escritos como `&3f000000` se muestran como números. Si venía comprimida, se guarda otra vez en el formato comprimido del juego. Desactiva antes Steam Cloud o puede volver la partida antigua.
 
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = Todas las partidas de game.sav (las más recientes primero): XP, plata y recursos, el equipo de cada una y equipo para añadir en su nivel base. Elige la partida por título y fecha; el número de ranura puede no coincidir con la lista del juego.
@@ -42995,3 +42989,12 @@ Naninovel
 
 Twine
 = Twine
+
+The save is written back in the form it came in: packed, binary or text.
+= La partida se guarda en la misma forma en que venía: comprimida, binaria o en texto.
+
+Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
+= El estado de la partida, los ajustes, los tiempos de los desafíos y los trofeos aparecen aquí con su nombre. Los objetos solo tienen identificadores: compara una cantidad con el juego para saber cuál es. El texto no se puede cambiar.
+
+License plate
+= Matrícula

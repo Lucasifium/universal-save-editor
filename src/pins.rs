@@ -155,7 +155,7 @@ pub fn common_rank(key: &str) -> Option<u8> {
         "id", "ids", "type", "name", "icon", "index", "rate", "multiplier", "mult", "scale", "volume", "sound", "music", "audio", "required", "req", "next", "min", "cap", "limit", "threshold", "time",
         "timer", "date", "seed", "version", "difficulty", "graphics", "quality", "detail", "zoom", "speed", "regen", "chance", "percent", "ratio", "cost", "price", "save", "load", "map", "loading", "ui",
         "setting", "settings", "option", "options", "camera", "unlock", "unlocked", "blocklevel", "water", "light", "sensitivity", "tutorial", "fov", "brightness", "gamma", "slot", "spent", "used",
-        "lost", "total", "earned", "collected", "gained", "spawn", "respawn", "flag", "hash", "random",
+        "lost", "total", "earned", "collected", "gained", "spawn", "respawn", "flag", "flags", "hash", "random",
     ];
     let words: Vec<String> = crate::names::humanize(key).split(' ').map(str::to_lowercase).collect();
     if words.is_empty() || words.iter().any(|w| NOT.contains(&w.as_str())) {
@@ -185,7 +185,7 @@ mod tests {
         for (key, rank) in [("gold", 0), ("_partyGold", 0), ("PlayerMoney", 0), ("level", 1), ("charLv", 1), ("currentExp", 2), ("XP", 2), ("maxHp", 3), ("Health", 3), ("skillPoints", 4), ("itemCount", 5), ("quantity", 5)] {
             assert_eq!(common_rank(key), Some(rank), "{key}");
         }
-        for key in ["goldId", "levelName", "musicVolume", "nextLevelExp", "requiredXp", "goldMultiplier", "MiniMapZoom", "ValidSaveGameData", "difficultyLevel", "totalGoldEarned", "playTime", "itemId"] {
+        for key in ["goldId", "levelName", "musicVolume", "nextLevelExp", "requiredXp", "goldMultiplier", "MiniMapZoom", "ValidSaveGameData", "difficultyLevel", "totalGoldEarned", "playTime", "itemId", "levelCompletedFlags"] {
             assert_eq!(common_rank(key), None, "{key}");
         }
     }

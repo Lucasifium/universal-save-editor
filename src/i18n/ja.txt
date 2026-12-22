@@ -9872,9 +9872,6 @@ PP limit
 Packages
 = パッケージ
 
-Packed saves are opened and packed again for you. In the game's config.cfg, g_save_format 2 makes it write plain text saves.
-= 圧縮されたセーブは自動的に開かれ、再圧縮されます。ゲームのconfig.cfgでg_save_format 2にすると、プレーンテキストのセーブが書き出されます。
-
 Pain Threshold
 = 痛みの閾値
 
@@ -39574,9 +39571,6 @@ This looks like a Borderlands 4 save, but no account found from its folder opens
 This is an encrypted Monster Hunter Rise save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\1446780\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
 = 暗号化されたモンスターハンターライズのセーブですが、このコンピューターのどの Steam アカウントでも開けません。アカウントが見つかるよう本来のフォルダー（Steam\userdata\<account>\1446780\remote\win64_save）から開くか、Steam ID（17桁）を ツール › パスワードで復号 に入力してください。
 
-This truck simulator save is in the game's binary format. In the game's config.cfg set g_save_format to 2 (text), load and save once, then open the new file.
-= このトラックシミュレーターのセーブはゲームのバイナリ形式です。ゲームの config.cfg で g_save_format を 2（テキスト）にし、一度ロードして保存してから、新しいファイルを開いてください。
-
 Red Dead Redemption save: decrypted, and encrypted again with its CRC-32 when you save.
 = レッド・デッド・リデンプションのセーブ：復号され、保存時に CRC-32 とともに再び暗号化されます。
 
@@ -42291,8 +42285,8 @@ Close the game first. The save's two checksums are written again when you save. 
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = 編集はゲームが保持する2つのコピーのうち新しい方に反映され、チェックサムは自動的に修正されます。ポケモンのレベルを変えると経験値と能力値も設定されます。保存する前にエミュレーターのゲームを終了し、その後ステートロードはしないでください（編集が上書きされます）。
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `driver_player`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Euro Truck Simulator 2 / American Truck Simulator のセーブです。資金は `bank`、経験値とスキルは `driver_player` にあります。`&3f000000` の形式で書かれた小数は数値で表示されます。圧縮されていた場合はゲーム独自の圧縮形式で保存し直します。先にSteamクラウドをオフにしないと、古いセーブが戻ることがあります。
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
+= Euro Truck Simulator 2 / American Truck Simulator のセーブです。資金は `bank`、経験値とスキルは `economy` にあります。`&3f000000` の形式で書かれた小数は数値で表示されます。圧縮されていた場合はゲーム独自の圧縮形式で保存し直します。先にSteamクラウドをオフにしないと、古いセーブが戻ることがあります。
 
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = game.sav内のすべてのセーブ（新しい順）：XP、ハックシルバーと資源、それぞれが持つ装備、基本レベルで追加できる装備。タイトルと日付でセーブを選んでください。スロット番号はゲーム内の一覧と異なることがあります。
@@ -42984,3 +42978,12 @@ Naninovel
 
 Twine
 = Twine
+
+The save is written back in the form it came in: packed, binary or text.
+= セーブは元と同じ形式 (圧縮、バイナリ、テキスト) で書き戻されます。
+
+Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
+= プレイ状況、設定、チャレンジのタイム、トロフィーは名前付きで表示されます。アイテムには ID しかないため、個数をゲームと見比べてどれかを確かめてください。テキストは変更できません。
+
+License plate
+= ナンバープレート

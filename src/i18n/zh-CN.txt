@@ -9876,9 +9876,6 @@ PP limit
 Packages
 = 包裹
 
-Packed saves are opened and packed again for you. In the game's config.cfg, g_save_format 2 makes it write plain text saves.
-= 压缩存档会自动解包并重新压缩。在游戏的 config.cfg 中设置 g_save_format 2 可让游戏写入纯文本存档。
-
 Pain Threshold
 = 痛觉阈值
 
@@ -39580,9 +39577,6 @@ This looks like a Borderlands 4 save, but no account found from its folder opens
 This is an encrypted Monster Hunter Rise save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\1446780\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
 = 这是加密的怪物猎人 崛起存档，但这台电脑上没有 Steam 帐户能打开它。请从它自己的文件夹（Steam\userdata\<account>\1446780\remote\win64_save）打开以便找到帐户，或在 工具 › 使用密码解密 中输入你的 Steam ID（17 位）。
 
-This truck simulator save is in the game's binary format. In the game's config.cfg set g_save_format to 2 (text), load and save once, then open the new file.
-= 这个卡车模拟存档是游戏的二进制格式。在游戏的 config.cfg 中把 g_save_format 设为 2（文本），读取并保存一次，然后打开新文件。
-
 Red Dead Redemption save: decrypted, and encrypted again with its CRC-32 when you save.
 = 荒野大镖客存档：已解密，保存时连同 CRC-32 重新加密。
 
@@ -42295,8 +42289,8 @@ Close the game first. The save's two checksums are written again when you save. 
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = 修改写入游戏保留的两份副本中较新的一份，校验和会自动修正。更改宝可梦的等级时，经验值和能力值也会一并设置。保存前请在模拟器中关闭游戏，之后不要读取即时存档（那会覆盖修改）。
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `driver_player`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Euro Truck Simulator 2 / American Truck Simulator 存档。金钱在 `bank` 中，经验和技能在 `driver_player` 中。写成 `&3f000000` 的小数会以数字显示。原本压缩的存档会以游戏自己的压缩格式重新保存。请先关闭 Steam 云，否则旧存档可能会恢复。
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
+= Euro Truck Simulator 2 / American Truck Simulator 存档。金钱在 `bank` 中，经验和技能在 `economy` 中。写成 `&3f000000` 的小数会以数字显示。原本压缩的存档会以游戏自己的压缩格式重新保存。请先关闭 Steam 云，否则旧存档可能会恢复。
 
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = game.sav 中的每个存档（最新的在前）：经验值、碎银和资源，各自拥有的装备，以及可按基础等级添加的装备。请按标题和日期选择存档；槽位编号可能与游戏中的列表不同。
@@ -42828,3 +42822,12 @@ Naninovel
 
 Twine
 = Twine
+
+The save is written back in the form it came in: packed, binary or text.
+= 存档会以原来的形式写回：压缩、二进制或文本。
+
+Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
+= 游戏状态、设置、挑战时间和奖杯在这里都有名称。物品只有 ID：将数量与游戏中的数字对照，即可知道是哪一个。文本无法更改。
+
+License plate
+= 车牌

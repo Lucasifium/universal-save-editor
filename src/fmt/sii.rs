@@ -5,6 +5,7 @@
 //! `key: value` lines, where an array is a count line plus `key[0]`, `key[1]`, … lines and
 //! a float may be written as `&` and its eight hex digits. The game keeps most saves in
 //! an "ScsC" wrapper: a 56-byte header (magic, HMAC-SHA256, IV, size), then the text
+//! (or, unless the player asked for text, the binary form in `fmt::bsii`)
 //! zlib-compressed and AES-256-CBC encrypted with a key every install shares. The text
 //! is edited in place; the wrapper is made again on save.
 //!
@@ -42,10 +43,13 @@ pub fn decrypt(d: &[u8]) -> Result<Vec<u8>, String> {
         .decrypt_padded_mut::<aes::cipher::block_padding::NoPadding>(&mut body)
         .map_err(|_| "the save couldn't be decrypted".to_string())?
         .to_vec();
+    if size > 512 << 20 {
+        return Err("the decrypted save is too large".into());
+    }
     let mut out = Vec::new();
     {
         use std::io::Read;
-        let mut z = flate2::read::ZlibDecoder::new(&plain[..]);
+        let mut z = flate2::read::ZlibDecoder::new(&plain[..]).take(size as u64 + 1);
         z.read_to_end(&mut out).map_err(|e| format!("the decrypted save isn't zlib data: {e}"))?;
     }
     if out.len() != size {
@@ -302,10 +306,12 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
         return Err("no units in this SII file".into());
     }
     let backend = SiiBackend { raw: text.as_bytes().to_vec(), leaves };
-    Ok(TreeDoc::new(Value::Object(root), editable, KIND, Box::new(backend)).with_note(
-        crate::i18n::tx("Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `driver_player`. \
-         Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back."),
-    ))
+    Ok(TreeDoc::new(Value::Object(root), editable, KIND, Box::new(backend)).with_note(note()))
+}
+
+pub fn note() -> &'static str {
+        crate::i18n::tx("Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. \
+         Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.")
 }
 
 fn start_unit(unit: &mut Option<(String, Map<String, Value>, HashMap<String, usize>)>, counts: &HashMap<String, usize>, ty: String, name: String) {

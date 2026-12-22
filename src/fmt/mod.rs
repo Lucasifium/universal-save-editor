@@ -10,6 +10,8 @@ pub mod bl_serial;
 pub mod bl3_cosmetics;
 pub mod bl3_gear;
 pub mod borderlands3;
+pub mod bsii;
+pub mod dat1;
 pub mod sii;
 pub mod totalwar;
 pub mod mgsv;
@@ -544,6 +546,16 @@ use crate::tree::TreeDoc;
 
 /// Binary formats with a recognisable signature (checked before text detection).
 pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
+    if dat1::looks(d) {
+        if let Ok(t) = dat1::parse(d) {
+            return Some(t);
+        }
+    }
+    if bsii::looks(d) {
+        if let Ok(t) = bsii::parse(d) {
+            return Some(t);
+        }
+    }
     if warband::looks(d) {
         if let Ok(t) = warband::parse(d) {
             return Some(t);

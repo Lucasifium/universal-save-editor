@@ -9894,9 +9894,6 @@ PP limit
 Packages
 = Paketler
 
-Packed saves are opened and packed again for you. In the game's config.cfg, g_save_format 2 makes it write plain text saves.
-= Paketlenmiş kayıtlar sizin için açılır ve yeniden paketlenir. Oyunun config.cfg dosyasında g_save_format 2, düz metin kayıt yazmasını sağlar.
-
 Pain Threshold
 = Acı Eşiği
 
@@ -39586,9 +39583,6 @@ This looks like a Borderlands 4 save, but no account found from its folder opens
 This is an encrypted Monster Hunter Rise save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\1446780\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
 = Bu şifreli bir Monster Hunter Rise kaydı, ancak bu bilgisayardaki Steam hesaplarının hiçbiri onu açmıyor. Hesabın bulunması için kendi klasöründen açın (Steam\userdata\<account>\1446780\remote\win64_save) ya da Steam kimliğinizi (17 hane) Araçlar › Parolayla şifreyi çöz'e yazın.
 
-This truck simulator save is in the game's binary format. In the game's config.cfg set g_save_format to 2 (text), load and save once, then open the new file.
-= Bu kamyon simülatörü kaydı oyunun ikili biçiminde. Oyunun config.cfg dosyasında g_save_format değerini 2 (metin) yapın, bir kez yükleyip kaydedin, sonra yeni dosyayı açın.
-
 Red Dead Redemption save: decrypted, and encrypted again with its CRC-32 when you save.
 = Red Dead Redemption kaydı: şifresi çözüldü ve kaydederken CRC-32'siyle yeniden şifrelenir.
 
@@ -42301,8 +42295,8 @@ Close the game first. The save's two checksums are written again when you save. 
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = Değişiklikler oyunun tuttuğu iki kopyadan yeni olanına yazılır ve sağlama toplamları otomatik olarak düzeltilir. Bir Pokémon’un seviyesini değiştirmek deneyimini ve istatistiklerini de ayarlar. Kaydetmeden önce emülatörde oyunu kapatın, ardından durum kaydı yüklemeyin (değişikliğin üzerine yazar).
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `driver_player`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Euro Truck Simulator 2 / American Truck Simulator kaydı. Para `bank` içinde, deneyim ve beceriler `driver_player` içindedir. `&3f000000` biçiminde yazılan ondalıklı sayılar sayı olarak gösterilir. Sıkıştırılmış gelen dosya yine oyunun sıkıştırılmış biçiminde kaydedilir. Önce Steam Cloud’u kapatın, yoksa eski kayıt geri gelebilir.
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
+= Euro Truck Simulator 2 / American Truck Simulator kaydı. Para `bank` içinde, deneyim ve beceriler `economy` içindedir. `&3f000000` biçiminde yazılan ondalıklı sayılar sayı olarak gösterilir. Sıkıştırılmış gelen dosya yine oyunun sıkıştırılmış biçiminde kaydedilir. Önce Steam Cloud’u kapatın, yoksa eski kayıt geri gelebilir.
 
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = game.sav içindeki tüm kayıtlar (en yeni önce): XP, hacksilver ve kaynaklar, her birinin sahip olduğu ekipman ve temel seviyesinde eklenebilecek ekipman. Kaydı başlığı ve tarihiyle seçin; yuva numarası oyundaki listeden farklı olabilir.
@@ -42834,3 +42828,12 @@ Naninovel
 
 Twine
 = Twine
+
+The save is written back in the form it came in: packed, binary or text.
+= Kayıt, geldiği biçimde geri yazılır: paketlenmiş, ikili veya metin.
+
+Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
+= Oyun durumu, ayarlar, meydan okuma süreleri ve kupalar burada adlarıyla yer alır. Eşyaların yalnızca kimliği vardır: hangisi olduğunu anlamak için bir miktarı oyunla karşılaştırın. Metin değiştirilemez.
+
+License plate
+= Plaka
