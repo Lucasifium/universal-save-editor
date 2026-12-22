@@ -16,6 +16,9 @@
 use crate::tree::{child, int_in, num, unique_key, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
+use std::sync::Arc;
+
+pub mod extras;
 
 pub const MAGIC: &[u8] = b"SBVJ01";
 pub const KIND_PLAYER: &str = "Starbound character";
@@ -37,12 +40,26 @@ struct Leaf {
     start: usize,
     end: usize,
     ty: Ty,
+    /// The smallest and largest whole number the game keeps here, when it is known.
+    range: Option<(i64, i64)>,
+}
+
+/// Where a list or map lies: the byte after its type, its first entry, its end, and how many
+/// entries it has.
+#[derive(Clone, Copy, Debug)]
+struct Span {
+    count: usize,
+    first: usize,
+    end: usize,
+    n: u64,
 }
 
 #[derive(Clone, Debug)]
 struct SbBackend {
     raw: Vec<u8>,
     leaves: Vec<Leaf>,
+    /// What the screen can add: leaves numbered from `leaves.len()`.
+    added: extras::Added,
 }
 
 fn put_varint(out: &mut Vec<u8>, mut v: u64) {
@@ -101,15 +118,40 @@ impl Backend for SbBackend {
             return Ok(self.raw.clone());
         }
         let mut p = Patches::default();
+        let mut more = vec![];
         for (id, v) in changes {
-            let l = &self.leaves[*id];
-            p.add(l.start, l.end, encode(l.ty, v)?);
+            match self.leaves.get(*id) {
+                Some(l) => p.add(l.start, l.end, encode(l.ty, v)?),
+                None => more.push((*id - self.leaves.len(), v)),
+            }
         }
+        self.added.write(&more, &mut p, &self.raw)?;
         p.apply(&self.raw)
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        encode(self.leaves[leaf].ty, v).map(|_| ())
+        let Some(l) = self.leaves.get(leaf) else { return self.added.check(leaf - self.leaves.len(), v) };
+        if let Some((lo, hi)) = l.range {
+            int_in(v, lo.into(), hi.into(), "this number")?;
+        }
+        encode(l.ty, v).map(|_| ())
+    }
+
+    fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        self.check(leaf, v)?;
+        leaf.checked_sub(self.leaves.len()).map_or(Ok(()), |l| self.added.check_with(l, v, view))
+    }
+
+    fn choices(&self, leaf: usize, view: &Value) -> Option<Arc<Vec<String>>> {
+        self.added.choices(leaf.checked_sub(self.leaves.len())?, view)
+    }
+
+    fn reshapes(&self, leaf: usize) -> bool {
+        leaf >= self.leaves.len()
+    }
+
+    fn agrees(&self, view: &Value, _changes: &[(usize, Value)], other: &Value) -> Option<bool> {
+        Some(extras::applied(view) == extras::without(other))
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -122,6 +164,10 @@ struct Rd<'a> {
     p: usize,
     leaves: Vec<Leaf>,
     editable: HashMap<String, usize>,
+    /// Empty bag slots, by pointer.
+    empty: HashMap<String, usize>,
+    /// The lists and the map that can take more entries, by pointer.
+    lists: HashMap<String, Span>,
 }
 
 impl Rd<'_> {
@@ -156,7 +202,7 @@ impl Rd<'_> {
 
     fn leaf(&mut self, ptr: &str, start: usize, ty: Ty, v: Value) -> Value {
         self.editable.insert(ptr.to_string(), self.leaves.len());
-        self.leaves.push(Leaf { start, end: self.p, ty });
+        self.leaves.push(Leaf { start, end: self.p, ty, range: None });
         v
     }
 
@@ -166,7 +212,12 @@ impl Rd<'_> {
         }
         let start = self.p;
         Ok(match self.byte()? {
-            1 => Value::Null,
+            1 => {
+                if ptr.starts_with(extras::BAGS) {
+                    self.empty.insert(ptr.to_string(), start);
+                }
+                Value::Null
+            }
             2 => {
                 let b: [u8; 8] = self.d.get(self.p..self.p + 8).ok_or("file ends early")?.try_into().unwrap();
                 self.p += 8;
@@ -195,9 +246,13 @@ impl Rd<'_> {
                 if n as usize > self.d.len() - self.p {
                     return Err("list longer than the file".into());
                 }
-                let mut out = Vec::with_capacity(n as usize);
+                let first = self.p;
+                let mut out = Vec::new();
                 for i in 0..n {
                     out.push(self.value(&format!("{ptr}/{i}"), depth + 1)?);
+                }
+                if extras::LISTS.contains(&ptr) {
+                    self.lists.insert(ptr.to_string(), Span { count: start + 1, first, end: self.p, n });
                 }
                 Value::Array(out)
             }
@@ -206,12 +261,16 @@ impl Rd<'_> {
                 if n as usize > self.d.len() - self.p {
                     return Err("map longer than the file".into());
                 }
+                let first = self.p;
                 let mut out = Map::new();
                 for _ in 0..n {
                     let k = self.text()?;
                     let key = unique_key(&out, &k);
                     let v = self.value(&child(ptr, &key), depth + 1)?;
                     out.insert(key, v);
+                }
+                if ptr == extras::WORN {
+                    self.lists.insert(ptr.to_string(), Span { count: start + 1, first, end: self.p, n });
                 }
                 Value::Object(out)
             }
@@ -224,7 +283,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not a Starbound file".into());
     }
-    let mut r = Rd { d, p: MAGIC.len(), leaves: vec![], editable: HashMap::new() };
+    let mut r = Rd { d, p: MAGIC.len(), leaves: vec![], editable: HashMap::new(), empty: HashMap::new(), lists: HashMap::new() };
     let name = r.text()?;
     let version = if r.byte()? != 0 {
         let b: [u8; 4] = d.get(r.p..r.p + 4).ok_or("file ends early")?.try_into().unwrap();
@@ -233,7 +292,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     } else {
         None
     };
-    let view = r.value("", 0)?;
+    let mut view = r.value("", 0)?;
     if r.p != d.len() {
         return Err("data after the end of the value".into());
     }
@@ -241,7 +300,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         "PlayerEntity" => KIND_PLAYER.to_string(),
         n => format!("Starbound {n}"),
     };
-    let mut doc = TreeDoc::new(view, r.editable, kind, Box::new(SbBackend { raw: d.to_vec(), leaves: r.leaves }));
+    let mut added = extras::Added::default();
+    if name == "PlayerEntity" && version.is_some_and(|v| (30..=31).contains(&v)) && extras::plain(&view) {
+        extras::limits(&view, &r.editable, &mut r.leaves);
+        added = extras::Added::new(&mut view, &r.empty, &r.lists, &mut r.editable, r.leaves.len());
+    }
+    let mut doc = TreeDoc::new(view, r.editable, kind, Box::new(SbBackend { raw: d.to_vec(), leaves: r.leaves, added }));
     if name == "PlayerEntity" && version.is_some_and(|v| v < 20) {
         doc = doc.with_note(crate::i18n::tx("This character comes from an early-access version of Starbound (before 1.0); the game converts it when it loads, and the screen shows only what that older layout has."));
     }
@@ -286,7 +350,7 @@ pub(crate) mod tests {
         d.push(1);
         d.extend_from_slice(&31i32.to_be_bytes());
         d.push(7);
-        put_varint(&mut d, 5);
+        put_varint(&mut d, 7);
         s(&mut d, "uuid");
         d.push(5);
         s(&mut d, "0123456789abcdef0123456789abcdef");
@@ -311,13 +375,51 @@ pub(crate) mod tests {
         int(&mut d, -3);
         s(&mut d, "itemBags");
         d.push(7);
-        put_varint(&mut d, 1);
+        put_varint(&mut d, 5);
         s(&mut d, "mainBag");
         d.push(6);
         put_varint(&mut d, 3);
         item(&mut d, "coalore", 12);
         d.push(1);
         item(&mut d, "torch", 40);
+        for (bag, name, count) in [("materialBag", "dirtmaterial", 700), ("objectBag", "campfire", 2), ("reagentBag", "ironbar", 30), ("foodBag", "cannedfood", 1)] {
+            s(&mut d, bag);
+            d.push(6);
+            put_varint(&mut d, 6);
+            item(&mut d, name, count);
+            d.extend_from_slice(&[1; 5]);
+        }
+        s(&mut d, "techs");
+        d.push(7);
+        put_varint(&mut d, 3);
+        for (list, names) in [("availableTechs", vec!["dash", "distortionsphere", "airdash"]), ("enabledTechs", vec!["dash"])] {
+            s(&mut d, list);
+            d.push(6);
+            put_varint(&mut d, names.len() as u64);
+            for n in names {
+                d.push(5);
+                s(&mut d, n);
+            }
+        }
+        s(&mut d, "equippedTechs");
+        d.push(7);
+        put_varint(&mut d, 1);
+        s(&mut d, "Body");
+        d.push(5);
+        s(&mut d, "dash");
+        s(&mut d, "blueprints");
+        d.push(7);
+        put_varint(&mut d, 1);
+        s(&mut d, "knownBlueprints");
+        d.push(6);
+        put_varint(&mut d, 1);
+        d.push(7);
+        put_varint(&mut d, 2);
+        s(&mut d, "name");
+        d.push(5);
+        s(&mut d, "campfire");
+        s(&mut d, "count");
+        int(&mut d, 1);
         s(&mut d, "statusController");
         d.push(7);
         put_varint(&mut d, 1);
@@ -367,6 +469,89 @@ pub(crate) mod tests {
         assert!(parse(b"SBVJ01\x01x\x00\x09").is_err());
     }
 
+    /// Every kind of addition at once, and what the file reads back as.
+    fn add_everything(doc: &mut TreeDoc) {
+        for (bag, name) in [("reagentBag", "Titanium Bar"), ("foodBag", "Bottled Water"), ("objectBag", "Campfire"), ("mainBag", "Grappling Hook")] {
+            let section = format!("/{}/{bag}", extras::NEW_ITEMS);
+            let Some(slot) = doc.view.pointer(&section).and_then(Value::as_object).and_then(|m| m.keys().next().cloned()) else { continue };
+            let ptr = format!("{section}/{slot}");
+            assert!(doc.set(&ptr, "No such thing".into()).is_err());
+            doc.set(&ptr, name.into()).unwrap();
+        }
+        for (_, _, name) in extras::TECH_LIST {
+            let ptr = format!("/{}/{name}", extras::TECHS);
+            if doc.editable.contains_key(&ptr) {
+                doc.set(&ptr, true.into()).unwrap();
+            }
+        }
+        for (place, name) in [("Head", "Sonic Sphere"), ("Body", "None"), ("Legs", "Wall Jump")] {
+            doc.set(&format!("/{}/{place}", extras::WEARING), name.into()).unwrap();
+        }
+        let section = format!("/{}", extras::RECIPES);
+        let groups = doc.view.pointer(&section).and_then(Value::as_object).unwrap().clone();
+        for (g, rows) in &groups {
+            for (n, on) in rows.as_object().unwrap() {
+                if on == false {
+                    doc.set(&child(&child(&section, g), n), true.into()).unwrap();
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn items_techs_and_recipes_can_be_added() {
+        let raw = sample();
+        let mut doc = parse(&raw).unwrap();
+        let head = format!("/{}/Head", extras::WEARING);
+        assert!(doc.set(&head, "Aqua Sphere".into()).is_err(), "not learned yet");
+        assert!(doc.set("/inventory/itemBags/reagentBag/0/content/count", 1001.into()).is_err());
+        assert!(doc.set("/inventory/itemBags/foodBag/0/content/count", 2.into()).is_err());
+        assert!(doc.set("/inventory/currencies/money", 10_000_000.into()).is_err());
+        assert!(doc.editable.iter().all(|(p, _)| !p.starts_with("/techs/") && !p.starts_with("/blueprints/knownBlueprints/")));
+        let one = format!("/{}/mainBag/2", extras::NEW_ITEMS);
+        doc.set(&one, "Grappling Hook".into()).unwrap();
+        doc.set(&one, "Empty".into()).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), raw);
+        add_everything(&mut doc);
+        assert!(doc.set(&format!("/{}/Sonic Sphere", extras::TECHS), false.into()).is_err(), "in use");
+        doc.set("/inventory/itemBags/reagentBag/0/content/count", 1000.into()).unwrap();
+        let back = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert!(doc.agrees_with(&back));
+        assert_eq!(back.view.pointer("/inventory/itemBags/reagentBag/1/content").unwrap(), &serde_json::json!({"name": "titaniumbar", "count": 1000, "parameters": {}}));
+        assert_eq!(back.view.pointer("/inventory/itemBags/mainBag/1/content/count").unwrap(), 1);
+        assert_eq!(back.view.pointer("/techs/equippedTechs").unwrap(), &serde_json::json!({"Head": "sonicsphere", "Legs": "walljump"}));
+        assert_eq!(back.view.pointer("/techs/enabledTechs").and_then(Value::as_array).unwrap().len(), 12);
+        assert_eq!(back.view.pointer("/techs/availableTechs").and_then(Value::as_array).unwrap().len(), 12);
+        assert_eq!(back.view.pointer("/blueprints/knownBlueprints").and_then(Value::as_array).unwrap().len(), 1210);
+        assert!(back.editable.iter().all(|(p, _)| !p.starts_with("/Recipes/")));
+        assert!(!doc.agrees_with(&parse(&raw).unwrap()));
+    }
+
+    /// Characters of modded games are left as they were: other bags, stacks and techs.
+    #[test]
+    fn a_bag_the_game_does_not_have_turns_the_additions_off() {
+        let raw = sample();
+        let at = raw.windows(7).position(|w| w == b"foodBag").unwrap();
+        let mut modded = raw.clone();
+        modded[at..at + 7].copy_from_slice(b"farmBag");
+        let mut doc = parse(&modded).unwrap();
+        assert!(doc.view.get(extras::NEW_ITEMS).is_none() && doc.view.get(extras::RECIPES).is_none());
+        doc.set("/inventory/itemBags/reagentBag/0/content/count", 9999.into()).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
+    }
+
+    #[test]
+    fn the_item_list_is_sound() {
+        let mut ids = std::collections::HashSet::new();
+        let mut names = std::collections::HashSet::new();
+        for l in include_str!("data/starbound_items.tsv").lines() {
+            let c: Vec<&str> = l.split('\t').collect();
+            assert!(c.len() == 6 && ids.insert(c[0]) && names.insert(c[1]) && c[3].parse::<i64>().is_ok_and(|n| n > 0), "{l}");
+            assert_eq!(extras::item(c[0]).unwrap().name, c[1]);
+        }
+        assert!(ids.len() > 4000 && !names.contains("Empty"));
+    }
+
     #[test]
     #[ignore]
     fn real_starbound_files() {
@@ -383,6 +568,16 @@ pub(crate) mod tests {
             let mut doc = (**t).clone();
             let money = ["/inventory/currencies/money", "/inventory/money"].into_iter().find(|p| doc.view.pointer(p).is_some()).unwrap();
             let n = doc.view.pointer(money).and_then(Value::as_i64).unwrap();
+            if doc.view.get(extras::RECIPES).is_some() {
+                let mut all = doc.clone();
+                add_everything(&mut all);
+                let out = all.to_bytes().unwrap();
+                assert!(all.agrees_with(&parse(&out).unwrap()), "{path}");
+                if let Ok(dir) = std::env::var("STARBOUND_OUT") {
+                    let name = std::path::Path::new(path).file_name().unwrap();
+                    std::fs::write(std::path::Path::new(&dir).join(name), out).unwrap();
+                }
+            }
             // Past 2^20 so the varint gets longer.
             doc.set(money, Value::from(n + 5_000_000)).unwrap();
             let health = "/statusController/resourceValues/health";
