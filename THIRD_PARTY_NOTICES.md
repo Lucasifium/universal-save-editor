@@ -49,6 +49,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Megami Tensei Fusion Tool (how each Persona 4 Golden Persona starts out; Persona 5 Strikers Persona and skill names)](https://github.com/aqiu384/megaten-fusion-tool) | aqiu384 | Unlicense |
 | [P4G Save Tool (Persona 4 Golden field positions, item, skill and Persona names)](https://github.com/fendevel/P4G-Save-Tool) | Jack P. Fenech | MIT |
 | [save-editors by BtEtta (Final Fantasy XIII party record and item list positions, item and component names; ported)](https://github.com/BtEtta/save-editors) | BtEtta | GPL-3.0 |
+| [ff13-crystarium-save-editor (Final Fantasy XIII equipment table, ability lists, and weapon, accessory and ability names; ported)](https://github.com/Cyane1990/ff13-crystarium-save-editor) | Cyane1990 | GPL-3.0 |
+| [FFModdingWPF (Final Fantasy XIII item and ability tables)](https://github.com/Bartz24/FFModdingWPF) | Bartz24 | MIT |
 | [ffxii-save-editor (Final Fantasy XII The Zodiac Age save layout, encryption and names)](https://github.com/mercurialuke/ffxii-save-editor) | mercurialuke | MIT |
 | [ff12tza-utils (Final Fantasy XII The Zodiac Age item, gambit and license names)](https://github.com/LuminaSapphira/ff12tza-utils) | LuminaSapphira | MIT |
 | [ff9SaveLib (Final Fantasy IX save field order, used to place the item list and party records)](https://github.com/EuanFH/ff9SaveLib) | EuanFH | GPL-3.0 |
@@ -348,6 +350,7 @@ Copyright notices of the projects above whose code or tables were used:
 - MandarinJuice (encrypted save layer, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.
 - AutostrongSharp ("Autostrong" save layer and the Devil May Cry 5 key, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.
 - ree-save-editor (RE Engine "Autostrong" keys and layout, ported): kvasszn. Licensed under GPL-3.0.
+- FFModdingWPF (Final Fantasy XIII item and ability tables): Copyright (c) 2023 Bartz24. Licensed under MIT.
 - oni-save-parser (Oxygen Not Included save layout): Copyright (c) 2018 RoboPhred. Licensed under MIT.
 - liblcf (RPG Maker 2000 and 2003 save and database chunk numbers): Copyright (c) 2014-2025 liblcf authors. Licensed under MIT.
 - Gibbed.MassEffect2 / Gibbed.MassEffect3 (Mass Effect save layout): Copyright (c) 2012, 2021 Rick (rick 'at' gibbed 'dot' us). Licensed under Zlib.
