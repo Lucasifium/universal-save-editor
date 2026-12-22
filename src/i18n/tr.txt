@@ -889,6 +889,44 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2} puandan {1} kullanıldı
 
+# src/game_ui/trucks.rs
+
+{0} of {1} visited. Cities the save already lists as visited are greyed out and stay visited, so there is nothing to untick there.
+= {1} şehirden {0} tanesi ziyaret edildi. Kayıtta zaten ziyaret edilmiş görünen şehirler gri gösterilir ve öyle kalır, bu yüzden işaretleri kaldırılamaz.
+
+Cities
+= Şehirler
+
+Driver and trucks
+= Sürücü ve kamyonlar
+
+Garages
+= Garajlar
+
+Own every garage
+= Tüm garajlara sahip ol
+
+Buys every garage on the map and makes each one large, for free.
+= Haritadaki her garajı ücretsiz satın alır ve büyük boya çıkarır.
+
+A tiny garage has room for one truck and driver, a small one for three and a large one for five. A garage can only be sold or made smaller when the places it loses are empty.
+= Minik garajda bir kamyon ve sürücü, küçükte üç, büyükte beş yer vardır. Garaj ancak kaybedeceği yerler boşsa satılabilir veya küçültülebilir.
+
+No city matches.
+= Eşleşen şehir yok.
+
+Visit every city
+= Tüm şehirleri ziyaret et
+
+Marks every city with a company or garage as visited, as if you had driven there.
+= Şirketi veya garajı olan her şehri, oraya sürmüşsünüz gibi ziyaret edilmiş sayar.
+
+A packed save is written as plain text, which the game opens just the same.
+= Paketlenmiş kayıt düz metin olarak yazılır; oyun onu aynı şekilde açar.
+
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. A packed save is written as plain text, which the game opens just the same. Turn off Steam Cloud first, or the old save may come back.
+= Euro Truck Simulator 2 / American Truck Simulator kaydı. Para `bank` içinde, deneyim ve beceriler `economy` içindedir. `&3f000000` biçiminde yazılan ondalıklı sayılar sayı olarak gösterilir. Paketlenmiş kayıt düz metin olarak yazılır; oyun onu aynı şekilde açar. Önce Steam Cloud’u kapatın, yoksa eski kayıt geri gelebilir.
+
 # src/game_ui/starbound.rs
 
 Learn all in this list
@@ -46090,9 +46128,6 @@ Close the game first. Level only changes the number the game shows; the stat poi
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = Değişiklikler oyunun tuttuğu iki kopyadan yeni olanına yazılır ve sağlama toplamları otomatik olarak düzeltilir. Bir Pokémon’un seviyesini değiştirmek deneyimini ve istatistiklerini de ayarlar. Kaydetmeden önce emülatörde oyunu kapatın, ardından durum kaydı yüklemeyin (değişikliğin üzerine yazar).
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Euro Truck Simulator 2 / American Truck Simulator kaydı. Para `bank` içinde, deneyim ve beceriler `economy` içindedir. `&3f000000` biçiminde yazılan ondalıklı sayılar sayı olarak gösterilir. Sıkıştırılmış gelen dosya yine oyunun sıkıştırılmış biçiminde kaydedilir. Önce Steam Cloud’u kapatın, yoksa eski kayıt geri gelebilir.
-
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = game.sav içindeki tüm kayıtlar (en yeni önce): XP, hacksilver ve kaynaklar, her birinin sahip olduğu ekipman ve temel seviyesinde eklenebilecek ekipman. Kaydı başlığı ve tarihiyle seçin; yuva numarası oyundaki listeden farklı olabilir.
 
@@ -46889,9 +46924,6 @@ Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
 = Oyun ekranı: her karakter kaydının seviyesi, deneyimi, yetenek puanları, parası, yetenek seviyeleri ve cephanesi. Her silah, kalkan, el bombası modu ve sınıf modu eşya seviyesiyle birlikte listelenir
-
-The save is written back in the form it came in: packed, binary or text.
-= Kayıt, geldiği biçimde geri yazılır: paketlenmiş, ikili veya metin.
 
 Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
 = Oyun durumu, ayarlar, meydan okuma süreleri ve kupalar burada adlarıyla yer alır. Eşyaların yalnızca kimliği vardır: hangisi olduğunu anlamak için bir miktarı oyunla karşılaştırın. Metin değiştirilemez.

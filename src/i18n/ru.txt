@@ -889,6 +889,44 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: использовано {1} из {2} очков
 
+# src/game_ui/trucks.rs
+
+{0} of {1} visited. Cities the save already lists as visited are greyed out and stay visited, so there is nothing to untick there.
+= Посещено: {0} из {1}. Города, которые в сохранении уже отмечены как посещённые, показаны серым и остаются посещёнными, снять отметку нельзя.
+
+Cities
+= Города
+
+Driver and trucks
+= Водитель и грузовики
+
+Garages
+= Гаражи
+
+Own every garage
+= Получить все гаражи
+
+Buys every garage on the map and makes each one large, for free.
+= Бесплатно покупает все гаражи на карте и делает каждый большим.
+
+A tiny garage has room for one truck and driver, a small one for three and a large one for five. A garage can only be sold or made smaller when the places it loses are empty.
+= Крошечный гараж вмещает один грузовик с водителем, маленький три, большой пять. Продать или уменьшить гараж можно, только если исчезающие места пусты.
+
+No city matches.
+= Нет подходящих городов.
+
+Visit every city
+= Посетить все города
+
+Marks every city with a company or garage as visited, as if you had driven there.
+= Отмечает каждый город с компанией или гаражом как посещённый, будто вы туда доехали.
+
+A packed save is written as plain text, which the game opens just the same.
+= Сжатое сохранение записывается обычным текстом, игра открывает его так же.
+
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. A packed save is written as plain text, which the game opens just the same. Turn off Steam Cloud first, or the old save may come back.
+= Сохранение Euro Truck Simulator 2 / American Truck Simulator. Деньги хранятся в `bank`, опыт и навыки в `economy`. Дробные числа, записанные как `&3f000000`, показаны числами. Сжатое сохранение записывается обычным текстом, игра открывает его так же. Сначала отключите Steam Cloud, иначе может вернуться старое сохранение.
+
 # src/game_ui/starbound.rs
 
 Learn all in this list
@@ -46090,9 +46128,6 @@ Close the game first. Level only changes the number the game shows; the stat poi
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = Изменения вносятся в более новую из двух копий, которые хранит игра, а контрольные суммы исправляются автоматически. При смене уровня покемона задаются и его опыт и характеристики. Перед сохранением закройте игру в эмуляторе и не загружайте после этого сохранение состояния (оно перезапишет изменения).
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Сохранение Euro Truck Simulator 2 / American Truck Simulator. Деньги хранятся в `bank`, опыт и навыки в `economy`. Дробные числа, записанные как `&3f000000`, показаны числами. Если файл был упакован, он снова сохраняется в упакованном формате игры. Сначала отключите Steam Cloud, иначе может вернуться старое сохранение.
-
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = Все сохранения в game.sav (сначала новые): опыт, рубленое серебро и ресурсы, снаряжение каждого и снаряжение, которое можно добавить на базовом уровне. Выбирайте сохранение по названию и дате; номер слота может отличаться от списка в игре.
 
@@ -46889,9 +46924,6 @@ Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
 = Экран игры: уровень, опыт, очки навыков, деньги, уровни навыков и боеприпасы в сохранении каждого персонажа. Всё оружие, щиты, модификаторы гранат и классов перечислены с их уровнем предмета
-
-The save is written back in the form it came in: packed, binary or text.
-= Сохранение записывается в том же виде, в каком было: сжатом, двоичном или текстовом.
 
 Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
 = Состояние игры, настройки, время испытаний и трофеи показаны здесь по названиям. У предметов есть только идентификаторы: сравните количество с игрой, чтобы понять, что это. Текст изменить нельзя.

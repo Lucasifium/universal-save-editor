@@ -889,6 +889,44 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: użyto {1} z {2} punktów
 
+# src/game_ui/trucks.rs
+
+{0} of {1} visited. Cities the save already lists as visited are greyed out and stay visited, so there is nothing to untick there.
+= Odwiedzone: {0} z {1}. Miasta, które zapis już uznaje za odwiedzone, są wyszarzone i takie pozostają, więc nie można ich odznaczyć.
+
+Cities
+= Miasta
+
+Driver and trucks
+= Kierowca i ciężarówki
+
+Garages
+= Garaże
+
+Own every garage
+= Zdobądź wszystkie garaże
+
+Buys every garage on the map and makes each one large, for free.
+= Kupuje za darmo każdy garaż na mapie i rozbudowuje go do dużego.
+
+A tiny garage has room for one truck and driver, a small one for three and a large one for five. A garage can only be sold or made smaller when the places it loses are empty.
+= Maleńki garaż mieści jedną ciężarówkę z kierowcą, mały trzy, a duży pięć. Garaż można sprzedać lub zmniejszyć tylko wtedy, gdy znikające miejsca są puste.
+
+No city matches.
+= Brak pasującego miasta.
+
+Visit every city
+= Odwiedź wszystkie miasta
+
+Marks every city with a company or garage as visited, as if you had driven there.
+= Oznacza każde miasto z firmą lub garażem jako odwiedzone, jakbyś tam dojechał.
+
+A packed save is written as plain text, which the game opens just the same.
+= Spakowany zapis jest zapisywany jako zwykły tekst, który gra otwiera tak samo.
+
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. A packed save is written as plain text, which the game opens just the same. Turn off Steam Cloud first, or the old save may come back.
+= Zapis z Euro Truck Simulator 2 / American Truck Simulator. Pieniądze są w `bank`, a doświadczenie i umiejętności w `economy`. Ułamki zapisane jako `&3f000000` są pokazane jako liczby. Spakowany zapis jest zapisywany jako zwykły tekst, który gra otwiera tak samo. Najpierw wyłącz Steam Cloud, inaczej może wrócić stary zapis.
+
 # src/game_ui/starbound.rs
 
 Learn all in this list
@@ -46093,9 +46131,6 @@ Close the game first. Level only changes the number the game shows; the stat poi
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = Zmiany trafiają do nowszej z dwóch kopii przechowywanych przez grę, a sumy kontrolne są poprawiane automatycznie. Zmiana poziomu Pokémona ustawia też jego doświadczenie i statystyki. Przed zapisem zamknij grę w emulatorze i nie wczytuj potem stanu gry (nadpisałby zmianę).
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Zapis z Euro Truck Simulator 2 / American Truck Simulator. Pieniądze są w `bank`, a doświadczenie i umiejętności w `economy`. Ułamki zapisane jako `&3f000000` są pokazane jako liczby. Jeśli plik był spakowany, zostaje zapisany ponownie w spakowanym formacie gry. Najpierw wyłącz Steam Cloud, inaczej może wrócić stary zapis.
-
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = Wszystkie zapisy w game.sav (od najnowszego): PD, rąbane srebro i zasoby, ekwipunek każdego z nich i ekwipunek do dodania na poziomie podstawowym. Wybierz zapis po tytule i dacie; numer slotu może różnić się od listy w grze.
 
@@ -46892,9 +46927,6 @@ Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
 = Ekran gry: poziom, doświadczenie, punkty umiejętności, pieniądze, poziomy umiejętności i amunicja każdego zapisu postaci. Każda broń, tarcza, mod granatu i mod klasy jest na liście wraz z poziomem przedmiotu
-
-The save is written back in the form it came in: packed, binary or text.
-= Zapis jest zapisywany w tej samej postaci, w jakiej był: spakowanej, binarnej lub tekstowej.
 
 Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
 = Stan gry, ustawienia, czasy wyzwań i trofea są tu podane z nazwy. Przedmioty mają tylko identyfikatory: porównaj ilość z grą, aby sprawdzić, który to przedmiot. Tekstu nie można zmienić.

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Euro Truck Simulator 2 and American Truck Simulator: buy, enlarge and sell garages, and mark cities as visited.
+- Euro Truck Simulator 2 and American Truck Simulator: packed saves are now written as plain text, so there is no signature for the game to turn down.
 - Starbound: add any item to your bags by name, learn techs and recipes, and pick which techs to use.
 - Kenshi: change faction relations, learn research, set weapon and armour grades, and put items into backpacks.
 - Oxygen Not Included: the map now opens for colonies where it said it couldn't be read.

@@ -156,7 +156,8 @@ pub enum Layer {
     JediFo(fmt::jedi::Packed),
     Xz,
     Bzip2,
-    /// Euro / American Truck Simulator "ScsC" file: zlib text under AES-256-CBC and an HMAC.
+    /// Euro / American Truck Simulator "ScsC" file: zlib data under AES-256-CBC. Written back
+    /// as the plain text the game also reads.
     Scsc,
     /// Metal Gear Solid V save: XOR stream keyed by the MD5 of the file's name.
     Mgsv { key: &'static str },
@@ -534,7 +535,7 @@ impl Layer {
             Layer::JediFo(_) => "Jedi: Fallen Order actor records (zlib)".into(),
             Layer::Xz => "xz".into(),
             Layer::Mgsv { .. } => "Metal Gear Solid V save encryption".into(),
-            Layer::Scsc => "ScsC (truck simulator save: zlib, AES-256 and checksum)".into(),
+            Layer::Scsc => "ScsC (truck simulator save, written back as plain text)".into(),
             Layer::Bzip2 => "bzip2".into(),
             Layer::Base64 => "Base64".into(),
             Layer::Base64Lines { .. } => "Base64 (wrapped lines)".into(),
@@ -733,7 +734,9 @@ pub fn describe(layers: &[Layer], content: &Content) -> String {
 /// Same encoding stack? Compares layer kinds only — a rebuilt zip never matches the
 /// original archive byte-for-byte, and that's expected.
 pub fn same_layers(a: &[Layer], b: &[Layer]) -> bool {
-    a.len() == b.len() && a.iter().zip(b).all(|(x, y)| std::mem::discriminant(x) == std::mem::discriminant(y))
+    // A packed truck simulator save is written back without its packing.
+    let kinds = |l: &'_ [Layer]| l.iter().filter(|l| !matches!(l, Layer::Scsc)).map(std::mem::discriminant).collect::<Vec<_>>();
+    kinds(a) == kinds(b)
 }
 
 /// Does the file read back (`check`) hold what was edited (`edited`)? Usually the same data;
@@ -1465,15 +1468,8 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Ddda => fmt::ddda::pack(&data)?,
         Layer::Snappy => compress(snap::write::FrameEncoder::new(Vec::new()), &data)?.into_inner().map_err(|e| e.to_string())?,
         Layer::Mgsv { key } => fmt::mgsv::encrypt(key, &data),
-        Layer::Scsc => {
-            // The IV only has to differ between saves; derive it from the clock and the data.
-            use sha2::Digest;
-            let now = crate::platform::unix_nanos();
-            let h = sha2::Sha256::new().chain_update(now.to_le_bytes()).chain_update(&data).finalize();
-            let mut iv = [0u8; 16];
-            iv.copy_from_slice(&h[..16]);
-            fmt::sii::encrypt(&data, iv)?
-        }
+        // The packing's signature needs a key only the game has. It opens plain text just the same.
+        Layer::Scsc => data,
         Layer::Xz => {
             let mut out = Vec::new();
             lzma_rs::xz_compress(&mut &data[..], &mut out).map_err(io)?;
@@ -2496,8 +2492,14 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         return Some((Layer::Mgsv { key }, v));
     }
     if fmt::sii::looks_encrypted(data) {
-        if let Some(v) = fmt::sii::decrypt(data).ok().filter(|v| v.starts_with(b"SiiN") || fmt::bsii::looks(v)) {
-            return Some((Layer::Scsc, v));
+        if let Ok(v) = fmt::sii::decrypt(data) {
+            if v.starts_with(b"SiiN") {
+                return Some((Layer::Scsc, v));
+            }
+            if fmt::bsii::looks(&v) {
+                let text = fmt::bsii::to_text(&v).map(String::into_bytes);
+                return Some((Layer::Scsc, text.unwrap_or(v)));
+            }
         }
     }
     if data.starts_with(&[0x1F, 0x8B]) {
@@ -4088,7 +4090,10 @@ mod tests {
         let Content::Tree(doc) = &mut d.content else { panic!("not read as values") };
         assert_eq!(doc.kind_name, fmt::sii::KIND);
         doc.set("/economy/experience_points", 100_000.into()).unwrap();
-        let again = decode(&encode(&d.layers, &d.content).unwrap());
+        let bytes = encode(&d.layers, &d.content).unwrap();
+        assert!(bytes.starts_with(b"SiiNunit"));
+        let again = decode(&bytes);
+        assert!(same_layers(&again.layers, &d.layers) && verified(&again.content, &d.content));
         let Content::Tree(doc) = &again.content else { panic!("no longer read as values") };
         assert_eq!(doc.view.pointer("/economy/experience_points"), Some(&100_000.into()));
     }
@@ -4096,10 +4101,9 @@ mod tests {
     #[test]
     fn truck_simulator_scsc() {
         let text = "SiiNunit\n{\nbank : _nameless.1.2 {\n money_account: 1500\n}\n}\n";
-        let bytes = encode(&[Layer::Scsc], &Content::Text(text.into())).unwrap();
-        assert!(bytes.starts_with(b"ScsC"));
-        let decoded = decode(&bytes);
+        let decoded = decode(&fmt::sii::encrypt(text.as_bytes(), [3; 16]).unwrap());
         assert_eq!(decoded.layers, vec![Layer::Scsc]);
+        assert_eq!(encode(&decoded.layers, &decoded.content).unwrap(), text.as_bytes());
         match decoded.content {
             Content::Tree(t) => assert_eq!(t.view.pointer("/bank/money_account"), Some(&1500.into())),
             other => panic!("expected a tree, got {}", other.kind()),

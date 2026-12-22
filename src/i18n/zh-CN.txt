@@ -889,6 +889,44 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}：已用 {1}/{2} 点
 
+# src/game_ui/trucks.rs
+
+{0} of {1} visited. Cities the save already lists as visited are greyed out and stay visited, so there is nothing to untick there.
+= 已访问 {0}/{1}。存档中已标记为访问过的城市显示为灰色并保持已访问状态，因此无法取消勾选。
+
+Cities
+= 城市
+
+Driver and trucks
+= 司机与卡车
+
+Garages
+= 车库
+
+Own every garage
+= 拥有全部车库
+
+Buys every garage on the map and makes each one large, for free.
+= 免费买下地图上的每个车库，并升级为大型。
+
+A tiny garage has room for one truck and driver, a small one for three and a large one for five. A garage can only be sold or made smaller when the places it loses are empty.
+= 微型车库可容纳一辆卡车和司机，小型三组，大型五组。只有减少的车位为空时，才能出售或缩小车库。
+
+No city matches.
+= 没有匹配的城市。
+
+Visit every city
+= 访问全部城市
+
+Marks every city with a company or garage as visited, as if you had driven there.
+= 将每个有公司或车库的城市标记为已访问，如同你亲自开车去过。
+
+A packed save is written as plain text, which the game opens just the same.
+= 打包的存档会以纯文本写入，游戏同样可以打开。
+
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. A packed save is written as plain text, which the game opens just the same. Turn off Steam Cloud first, or the old save may come back.
+= Euro Truck Simulator 2 / American Truck Simulator 存档。金钱在 `bank` 中，经验和技能在 `economy` 中。写成 `&3f000000` 的小数会以数字显示。打包的存档会以纯文本写入，游戏同样可以打开。请先关闭 Steam 云，否则旧存档可能会恢复。
+
 # src/game_ui/starbound.rs
 
 Learn all in this list
@@ -46084,9 +46122,6 @@ Close the game first. Level only changes the number the game shows; the stat poi
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = 修改写入游戏保留的两份副本中较新的一份，校验和会自动修正。更改宝可梦的等级时，经验值和能力值也会一并设置。保存前请在模拟器中关闭游戏，之后不要读取即时存档（那会覆盖修改）。
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Euro Truck Simulator 2 / American Truck Simulator 存档。金钱在 `bank` 中，经验和技能在 `economy` 中。写成 `&3f000000` 的小数会以数字显示。原本压缩的存档会以游戏自己的压缩格式重新保存。请先关闭 Steam 云，否则旧存档可能会恢复。
-
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = game.sav 中的每个存档（最新的在前）：经验值、碎银和资源，各自拥有的装备，以及可按基础等级添加的装备。请按标题和日期选择存档；槽位编号可能与游戏中的列表不同。
 
@@ -46883,9 +46918,6 @@ Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
 = 游戏界面：每个角色存档的等级、经验、技能点、金钱、技能等级和弹药。列出每件武器、护盾、手雷模组和职业模组及其物品等级
-
-The save is written back in the form it came in: packed, binary or text.
-= 存档会以原来的形式写回：压缩、二进制或文本。
 
 Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
 = 游戏状态、设置、挑战时间和奖杯在这里都有名称。物品只有 ID：将数量与游戏中的数字对照，即可知道是哪一个。文本无法更改。

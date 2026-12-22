@@ -889,6 +889,44 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2}ポイント中{1}使用
 
+# src/game_ui/trucks.rs
+
+{0} of {1} visited. Cities the save already lists as visited are greyed out and stay visited, so there is nothing to untick there.
+= {1}のうち{0}を訪問済み。セーブですでに訪問済みの都市は灰色で表示され、訪問済みのままなので、チェックを外すことはできません。
+
+Cities
+= 都市
+
+Driver and trucks
+= ドライバーとトラック
+
+Garages
+= 車庫
+
+Own every garage
+= すべての車庫を所有
+
+Buys every garage on the map and makes each one large, for free.
+= マップ上のすべての車庫を無料で購入し、大型にします。
+
+A tiny garage has room for one truck and driver, a small one for three and a large one for five. A garage can only be sold or made smaller when the places it loses are empty.
+= 極小の車庫はトラックとドライバー1組、小型は3組、大型は5組まで入ります。売却や縮小は、なくなる枠が空いているときだけできます。
+
+No city matches.
+= 一致する都市がありません。
+
+Visit every city
+= すべての都市を訪問
+
+Marks every city with a company or garage as visited, as if you had driven there.
+= 会社か車庫のあるすべての都市を、実際に走って行ったときと同じように訪問済みにします。
+
+A packed save is written as plain text, which the game opens just the same.
+= 圧縮されたセーブはプレーンテキストで書き込まれます。ゲームは同じように開けます。
+
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. A packed save is written as plain text, which the game opens just the same. Turn off Steam Cloud first, or the old save may come back.
+= Euro Truck Simulator 2 / American Truck Simulator のセーブです。資金は `bank`、経験値とスキルは `economy` にあります。`&3f000000` の形式で書かれた小数は数値で表示されます。圧縮されたセーブはプレーンテキストで書き込まれます。ゲームは同じように開けます。先にSteamクラウドをオフにしないと、古いセーブが戻ることがあります。
+
 # src/game_ui/starbound.rs
 
 Learn all in this list
@@ -46080,9 +46118,6 @@ Close the game first. Level only changes the number the game shows; the stat poi
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = 編集はゲームが保持する2つのコピーのうち新しい方に反映され、チェックサムは自動的に修正されます。ポケモンのレベルを変えると経験値と能力値も設定されます。保存する前にエミュレーターのゲームを終了し、その後ステートロードはしないでください（編集が上書きされます）。
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Euro Truck Simulator 2 / American Truck Simulator のセーブです。資金は `bank`、経験値とスキルは `economy` にあります。`&3f000000` の形式で書かれた小数は数値で表示されます。圧縮されていた場合はゲーム独自の圧縮形式で保存し直します。先にSteamクラウドをオフにしないと、古いセーブが戻ることがあります。
-
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = game.sav内のすべてのセーブ（新しい順）：XP、ハックシルバーと資源、それぞれが持つ装備、基本レベルで追加できる装備。タイトルと日付でセーブを選んでください。スロット番号はゲーム内の一覧と異なることがあります。
 
@@ -47035,9 +47070,6 @@ Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
 = ゲーム画面: 各キャラクターセーブのレベル、経験値、スキルポイント、所持金、スキルレベル、弾薬。すべての武器、シールド、グレネードMOD、クラスMODをアイテムレベルと一緒に一覧表示します
-
-The save is written back in the form it came in: packed, binary or text.
-= セーブは元と同じ形式 (圧縮、バイナリ、テキスト) で書き戻されます。
 
 Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
 = プレイ状況、設定、チャレンジのタイム、トロフィーは名前付きで表示されます。アイテムには ID しかないため、個数をゲームと見比べてどれかを確かめてください。テキストは変更できません。

@@ -889,6 +889,44 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0} : {1} points utilisés sur {2}
 
+# src/game_ui/trucks.rs
+
+{0} of {1} visited. Cities the save already lists as visited are greyed out and stay visited, so there is nothing to untick there.
+= {0} sur {1} visitées. Les villes déjà visitées dans la sauvegarde sont grisées et le restent, il n'y a donc rien à décocher.
+
+Cities
+= Villes
+
+Driver and trucks
+= Conducteur et camions
+
+Garages
+= Garages
+
+Own every garage
+= Posséder tous les garages
+
+Buys every garage on the map and makes each one large, for free.
+= Achète gratuitement tous les garages de la carte et les agrandit au maximum.
+
+A tiny garage has room for one truck and driver, a small one for three and a large one for five. A garage can only be sold or made smaller when the places it loses are empty.
+= Un garage minuscule a de la place pour un camion et son chauffeur, un petit pour trois et un grand pour cinq. On ne peut le vendre ou le réduire que si les places perdues sont vides.
+
+No city matches.
+= Aucune ville ne correspond.
+
+Visit every city
+= Visiter toutes les villes
+
+Marks every city with a company or garage as visited, as if you had driven there.
+= Marque comme visitée chaque ville ayant une entreprise ou un garage, comme si vous y étiez allé.
+
+A packed save is written as plain text, which the game opens just the same.
+= Une sauvegarde compressée est écrite en texte simple, que le jeu ouvre de la même façon.
+
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. A packed save is written as plain text, which the game opens just the same. Turn off Steam Cloud first, or the old save may come back.
+= Sauvegarde d'Euro Truck Simulator 2 / American Truck Simulator. L'argent est dans `bank`, l'expérience et les compétences dans `economy`. Les nombres à virgule écrits `&3f000000` s'affichent comme des nombres. Une sauvegarde compressée est écrite en texte simple, que le jeu ouvre de la même façon. Désactivez d'abord Steam Cloud, sinon l'ancienne sauvegarde peut revenir.
+
 # src/game_ui/starbound.rs
 
 Learn all in this list
@@ -46091,9 +46129,6 @@ Close the game first. Level only changes the number the game shows; the stat poi
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = Les modifications vont dans la plus récente des deux copies que garde le jeu, et les sommes de contrôle sont corrigées automatiquement. Changer le niveau d'un Pokémon règle aussi son expérience et ses statistiques. Fermez le jeu dans votre émulateur avant d'enregistrer et ne chargez pas de sauvegarde d'état ensuite (elle écraserait la modification).
 
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `economy`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Sauvegarde d'Euro Truck Simulator 2 / American Truck Simulator. L'argent est dans `bank`, l'expérience et les compétences dans `economy`. Les nombres à virgule écrits `&3f000000` s'affichent comme des nombres. Si le fichier était compressé, il est réenregistré dans le format compressé du jeu. Désactivez d'abord Steam Cloud, sinon l'ancienne sauvegarde peut revenir.
-
 Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
 = Toutes les parties de game.sav (les plus récentes d'abord) : XP, argent haché et ressources, l'équipement de chacune et l'équipement à ajouter à son niveau de base. Choisissez la partie par son titre et sa date ; le numéro d'emplacement peut différer de la liste du jeu.
 
@@ -47046,9 +47081,6 @@ Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
 = Écran de jeu : niveau, expérience, points de compétence, argent, niveaux de compétences et munitions de chaque sauvegarde de personnage. Chaque arme, bouclier, mod de grenade et mod de classe est listé avec son niveau d'objet
-
-The save is written back in the form it came in: packed, binary or text.
-= La sauvegarde est réécrite sous la forme d'origine : compressée, binaire ou en texte.
 
 Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.
 = L'état de la partie, les réglages, les temps des défis et les trophées figurent ici par leur nom. Les objets n'ont que des identifiants : comparez une quantité avec le jeu pour savoir duquel il s'agit. Le texte n'est pas modifiable.

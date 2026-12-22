@@ -11,6 +11,7 @@
 //! Layout checked against public saves of versions 2 and 3; the value types come from
 //! public notes on SII_Decrypt (facts only).
 
+use super::trucks::{self, Entry, Place};
 use crate::tree::{child, f32_value, int_in, round_f32, unique_key, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -391,8 +392,157 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
     if root.is_empty() {
         return None;
     }
-    let backend = BsiiBackend { raw: d.to_vec(), leaves: b.leaves };
-    Some(TreeDoc::new(Value::Object(root), b.editable, super::sii::KIND, Box::new(backend)).with_note(super::sii::note()))
+    let n = b.leaves.len();
+    let backend = Box::new(BsiiBackend { raw: d.to_vec(), leaves: b.leaves });
+    let form = trucks::Form { places, number: |n| n.to_le_bytes().to_vec(), entry };
+    let backend = trucks::wrap(&mut root, &mut b.editable, backend, n, d, form);
+    Some(TreeDoc::new(Value::Object(root), b.editable, super::sii::KIND, backend).with_note(super::sii::note()))
+}
+
+/// Where the company's fields lie.
+fn places(d: &[u8]) -> Option<Vec<Place>> {
+    let mut b = Build { r: Reader { d, at: 0 }, leaves: vec![], editable: HashMap::new() };
+    let mut out = vec![];
+    walk(&mut b, |b, s| {
+        let unit = b.r.link()?;
+        for (name, k) in &s.fields {
+            let start = b.r.at;
+            let field = trucks::FIELDS.iter().find(|f| f.0 == s.name && f.1 == name).map(|f| f.1);
+            match (field, k) {
+                (Some("status"), Kind::U32) => out.push(Place { unit: unit.clone(), field: "status", value: (start, start + 4), first: start + 4, items: vec![] }),
+                (Some(field), Kind::List(k)) if field != "status" && **k == stored_as(field) => {
+                    let n = b.r.u32()?;
+                    let mut items = vec![];
+                    for _ in 0..n {
+                        let at = b.r.at;
+                        skip(&mut b.r, k)?;
+                        items.push((at, b.r.at));
+                    }
+                    out.push(Place { unit: unit.clone(), field, value: (start, start + 4), first: start + 4, items });
+                    continue;
+                }
+                _ => {}
+            }
+            skip(&mut b.r, k)?;
+        }
+        Some(())
+    })?;
+    Some(out)
+}
+
+fn stored_as(list: &str) -> Kind {
+    match list {
+        "visited_cities" => Kind::Name,
+        "visited_cities_count" => Kind::U32,
+        _ => Kind::Link,
+    }
+}
+
+/// One more entry of a list.
+fn entry(_: &Place, _: usize, e: Entry, _: &[u8]) -> Option<Vec<u8>> {
+    match e {
+        Entry::Free => Some(vec![0]),
+        Entry::City(c) => pack_name(c).ok().map(|n| n.to_le_bytes().to_vec()),
+        Entry::Visits(n) => Some(n.to_le_bytes().to_vec()),
+    }
+}
+
+/// The same save in the text form, which the game reads as well. `None` when something in it has
+/// no text form that is sure to read back the same.
+///
+/// How the game writes each kind of value: format notes of leonlarsson/truck-save-editor (MIT).
+pub fn to_text(d: &[u8]) -> Option<String> {
+    if !looks(d) {
+        return None;
+    }
+    let mut out = String::from("SiiNunit\r\n{\r\n");
+    let mut b = Build { r: Reader { d, at: 0 }, leaves: vec![], editable: HashMap::new() };
+    walk(&mut b, |b, s| {
+        let name = b.r.link()?;
+        out += &format!("{} : {name} {{\r\n", s.name);
+        for (field, k) in &s.fields {
+            if let Kind::List(k) = k {
+                let n = b.r.u32()?;
+                out += &format!(" {field}: {n}\r\n");
+                for i in 0..n {
+                    out += &format!(" {field}[{i}]: ");
+                    write_text(&mut b.r, k, &mut out)?;
+                    out += "\r\n";
+                }
+            } else {
+                out += &format!(" {field}: ");
+                write_text(&mut b.r, k, &mut out)?;
+                out += "\r\n";
+            }
+        }
+        out += "}\r\n\r\n";
+        Some(())
+    })?;
+    out += "}\r\n";
+    Some(out)
+}
+
+/// Whole numbers plainly, anything else as its exact bits.
+fn float(f: f32) -> String {
+    if f.is_finite() && f.fract() == 0.0 && f.abs() < 1e7 && !(f == 0.0 && f.is_sign_negative()) {
+        format!("{}", f as i64)
+    } else {
+        format!("&{:08x}", f.to_bits())
+    }
+}
+
+fn quoted(s: &str) -> Option<String> {
+    // The game escapes what the text form can't hold; anything odder is left to the binary form.
+    if s.chars().any(|c| c.is_control() && !matches!(c, '\n' | '\t')) {
+        return None;
+    }
+    let s = s.replace('\\', "\\\\").replace('"', "\\\"").replace('\n', "\\n").replace('\t', "\\t");
+    Some(format!("\"{s}\""))
+}
+
+fn write_text(r: &mut Reader, kind: &Kind, out: &mut String) -> Option<()> {
+    // The game puts a semicolon after a rotation's first number.
+    let rotation = |r: &mut Reader| Some(format!("({}; {}, {}, {})", float(r.f32()?), float(r.f32()?), float(r.f32()?), float(r.f32()?)));
+    *out += &match kind {
+        Kind::Text => quoted(std::str::from_utf8(r.text()?).ok()?)?,
+        Kind::Name => match unpack_name(r.u64()?)? {
+            s if s.is_empty() => "\"\"".into(),
+            s => s,
+        },
+        Kind::F32 => float(r.f32()?),
+        Kind::I16 => i16::from_le_bytes(r.take(2)?.try_into().ok()?).to_string(),
+        Kind::U16 => u16::from_le_bytes(r.take(2)?.try_into().ok()?).to_string(),
+        Kind::I32 => (r.u32()? as i32).to_string(),
+        Kind::U32 => r.u32()?.to_string(),
+        Kind::I64 => (r.u64()? as i64).to_string(),
+        Kind::U64 => r.u64()?.to_string(),
+        Kind::Bool => (r.u8()? != 0).to_string(),
+        Kind::Choice(c) => {
+            let v = r.u32()?;
+            let word = &c.iter().find(|(n, _)| *n == v)?.1;
+            let plain = !word.is_empty() && word.bytes().all(|b| b.is_ascii_lowercase() || b.is_ascii_digit() || b == b'_');
+            if plain { word.clone() } else { quoted(word)? }
+        }
+        Kind::Link => r.link()?,
+        Kind::Placement => {
+            let (x, y, z, sector) = (r.f32()?, r.f32()?, r.f32()?, r.f32()? as i32);
+            let shift = |s: i32| (((s & 0xfff) - 2048) << 9) as f32;
+            format!("({}, {}, {}) {}", float(x + shift(sector)), float(y), float(z + shift(sector >> 12)), rotation(r)?)
+        }
+        Kind::Row(k, 4) if **k == Kind::F32 => rotation(r)?,
+        Kind::Row(k, n) => {
+            let mut parts = Vec::with_capacity(*n);
+            for _ in 0..*n {
+                let mut part = String::new();
+                write_text(r, k, &mut part)?;
+                parts.push(part);
+            }
+            // Version 1 keeps a position and rotation as seven numbers in a row.
+            if *n == 7 { format!("({}) ({}; {})", parts[..3].join(", "), parts[3], parts[4..].join(", ")) } else { format!("({})", parts.join(", ")) }
+        }
+        Kind::List(_) => return None,
+    };
+    Some(())
 }
 
 fn skip(r: &mut Reader, kind: &Kind) -> Option<()> {
@@ -460,6 +610,7 @@ pub fn sample() -> Vec<u8> {
             (0x27, "mechanical"),
             (0x37, "default_training_policy"),
             (0x04, "visited_cities"),
+            (0x28, "visited_cities_count"),
         ],
     );
     unit(&mut o, 1, 0x1d9_b9a0_91a0);
@@ -470,13 +621,17 @@ pub fn sample() -> Vec<u8> {
     for c in ["berlin", "paris"] {
         o.extend(pack_name(c).unwrap().to_le_bytes());
     }
+    for v in [2u32, 1, 4] {
+        o.extend(v.to_le_bytes());
+    }
     describe(&mut o, 2, "bank", &[(0x31, "money_account"), (0x31, "loan_limit"), (0x35, "app_enabled")]);
     unit(&mut o, 2, 0x2a);
     o.extend(49567i64.to_le_bytes());
     o.extend(500_000i64.to_le_bytes());
     o.push(1);
-    describe(&mut o, 3, "player", &[(0x3a, "trucks"), (0x19, "truck_placement")]);
+    describe(&mut o, 3, "player", &[(0x03, "hq_city"), (0x3a, "trucks"), (0x19, "truck_placement")]);
     unit(&mut o, 3, 0x3);
+    o.extend(pack_name("berlin").unwrap().to_le_bytes());
     o.extend(1u32.to_le_bytes());
     link(&mut o, 0x10_0001);
     for f in [1.5f32, 2.0, 3.5, 8_390_657.0, 1.0, 0.0, 0.0, 0.0] {
@@ -506,6 +661,22 @@ pub fn sample() -> Vec<u8> {
         o.extend(1u32.to_le_bytes());
         link(&mut o, part);
     }
+    describe(&mut o, 6, "garage", &[(0x3a, "vehicles"), (0x3a, "drivers"), (0x3a, "trailers"), (0x27, "status")]);
+    // The headquarters with one truck and its driver, and a garage that is not owned.
+    for (city, places, status) in [("berlin", 1u32, 6u32), ("lyon", 0, 0)] {
+        o.extend(6u32.to_le_bytes());
+        o.push(2);
+        o.extend(pack_name("garage").unwrap().to_le_bytes());
+        o.extend(pack_name(city).unwrap().to_le_bytes());
+        for id in [0x10_0001, 0x55] {
+            o.extend(places.to_le_bytes());
+            if places > 0 {
+                link(&mut o, id);
+            }
+        }
+        o.extend(0u32.to_le_bytes());
+        o.extend(status.to_le_bytes());
+    }
     o.extend([0; 5]);
     o
 }
@@ -530,7 +701,7 @@ mod tests {
         doc.set("/bank/money_account", json!(9_000_000_000i64)).unwrap();
         doc.set(&format!("{truck}/fuel_relative"), json!(1)).unwrap();
         doc.set(&format!("{truck}/license_plate"), json!("LONGER THAN BEFORE|germany")).unwrap();
-        doc.set("/economy/visited_cities/0", json!("lyon")).unwrap();
+        doc.set("/player/hq_city", json!("lyon")).unwrap();
         doc.set("/economy/default_training_policy", json!("random")).unwrap();
         doc.set("/bank/app_enabled", json!(false)).unwrap();
         let back = parse(&doc.to_bytes().unwrap()).unwrap();
@@ -543,10 +714,32 @@ mod tests {
         let mut doc = parse(&sample()).unwrap();
         assert!(doc.set("/economy/adr", json!(-1)).is_err());
         assert!(doc.set("/economy/adr", json!(4_294_967_296u64)).is_err());
-        assert!(doc.set("/economy/visited_cities/0", json!("San Francisco")).is_err());
-        assert!(doc.set("/economy/visited_cities/0", json!("aaaaaaaaaaaaa")).is_err());
+        assert!(doc.set("/player/hq_city", json!("San Francisco")).is_err());
+        assert!(doc.set("/player/hq_city", json!("aaaaaaaaaaaaa")).is_err());
         assert!(doc.set("/economy/default_training_policy", json!("other")).is_err());
         assert!(!doc.editable.contains_key("/player/trucks/0"));
+    }
+
+    #[test]
+    fn the_text_form_holds_the_same() {
+        let text = to_text(&sample()).unwrap();
+        for line in [
+            " bank: _nameless.2a",
+            " visited_cities[1]: paris",
+            " default_training_policy: balanced",
+            " truck_placement: (&44006000, 2, &40600000) (1; 0, 0, 0)",
+            " license_plate: \"AB<offset hshift=4>123|germany\"",
+            " fuel_relative: &3f000000",
+            " app_enabled: true",
+            "garage : garage.lyon {",
+        ] {
+            assert!(text.lines().any(|l| l == line), "{line}\n{text}");
+        }
+        let doc = super::super::sii::parse(&text).unwrap();
+        assert_eq!(doc.view.pointer("/player/hq_city"), Some(&json!("berlin")));
+        assert_eq!(doc.view.pointer("/Garages"), parse(&sample()).unwrap().view.pointer("/Garages"));
+        assert_eq!(quoted("a\"b\\c\n"), Some("\"a\\\"b\\\\c\\n\"".into()));
+        assert_eq!((float(-0.0), float(16.0), float(0.3)), ("&80000000".into(), "16".into(), "&3e99999a".into()));
     }
 
     #[test]
