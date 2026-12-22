@@ -2492,6 +2492,68 @@ Save slot 9
 Save slot 10
 = 存檔位 10
 
+# src/game_ui/darkest.rs
+
+A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
+= 在這裡加入的飾品是新的，莊園裡的飾品不變。有些飾品只有一種職業能佩戴。
+
+Add a disease
+= 加入疾病
+
+Add a negative quirk
+= 加入負面怪癖
+
+Add a positive quirk
+= 加入正面怪癖
+
+Add a trinket
+= 加入飾品
+
+Clear all stress
+= 清除所有壓力
+
+Cure all diseases
+= 治癒所有疾病
+
+Diseases
+= 疾病
+
+Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
+= 遊戲畫面：莊園（金幣、半身像、肖像、地契、紋章、藍圖、碎片），按名稱加入和移除飾品，以及英雄名冊：每位英雄的名字、等級、決心經驗、壓力、生命值、武器和護甲等級、怪癖和疾病（加入、移除、固定）與佩戴的飾品。開啟 persist.estate.json 或 persist.roster.json；存檔的其他檔案在「數值」中顯示
+
+Hero details
+= 英雄詳情
+
+Hero {0}
+= 英雄 {0}
+
+Negative
+= 負面
+
+Positive
+= 正面
+
+Remove all negative quirks
+= 移除所有負面怪癖
+
+Removes every disease from every hero, bar the Crimson Curse.
+= 移除所有英雄的疾病，猩紅詛咒除外。
+
+Removes every negative quirk from every hero, locked in or not.
+= 移除所有英雄的負面怪癖，無論是否固定。
+
+Sets the stress of every hero in the roster to 0.
+= 將名冊中所有英雄的壓力設為 0。
+
+Trinket
+= 飾品
+
+Trinkets worn by heroes are kept with the heroes, in the roster file. Some can only be worn by one class.
+= 英雄佩戴的飾品和英雄一起存在名冊檔案 persist.roster.json 中。有些飾品只有一種職業能佩戴。
+
+{0} in the estate's keeping
+= 莊園中有 {0} 件
+
 # # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
@@ -5051,9 +5113,6 @@ None match.
 None of these codes name “{0}”; they may be for another file in the save folder.
 = 這些程式碼都不是針對「{0}」的；它們可能屬於存檔資料夾中的其他檔案。
 
-None.
-= 無。
-
 Note: {0}
 = 備註：{0}
 
@@ -6444,9 +6503,6 @@ r_stats<id>.json in the QuickSave folder: mastery and the record of every travel
 
 save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and every skill and perk are in the skills list below (skills are levels, perks are 1 or 0). The game stores most numbers as text, so type digits only.
 = save-<name>-<number>.json。肉就是金錢；肌肉、神秘、膽量以及所有技能和特長都在下方的技能清單中（技能是等級，特長是 1 或 0）。遊戲把大多數數字存成文字，所以只能輸入數字。
-
-Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
-= 遊戲時間、阿道和拉克西的裝備以及你持有的所有物品（按物品 ID，每種最多 999）。儲存時會更新兩個總和檢查碼。
 
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = 金幣、寶石、設施和武器材料，每位武將的攻擊、防禦和生命，以及武器適性星級。儲存時會更新總和檢查碼。
@@ -20445,9 +20501,6 @@ yes
 {0} (start)
 = {0}（起點）
 
-{0} (upgrade level)
-= {0}（升級等級）
-
 {0} ({1} tiles)
 = {0}（{1} 格）
 
@@ -31074,9 +31127,6 @@ Game screen: pg (money), the difficulty, each party member's level, experience, 
 Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has. Checked on a real character save
 = 遊戲畫面：pixels 和其他貨幣、每個背包中的物品數量（附「製作材料拉滿」按鈕，可將礦石、金屬錠、布料及其他本體遊戲材料補滿至 1000）、生命值、能量和食物、飛船等級、船員規模和燃料箱、死亡次數和遊戲時間；每個數值都單獨重寫，檔案的其餘部分保持不變。搶先體驗期（1.0 之前）的角色會依其較舊版面配置所含的內容開啟。已在真實角色存檔上檢查
 
-Game screen: play time, Adol's and Laxia's equipment and every item you hold (by item id). The two checksums are kept right. Checked on public saves
-= 遊戲畫面：遊戲時間、Adol 和 Laxia 的裝備以及你持有的每件物品（按物品 ID）。兩個總和檢查碼都會保持正確。已在公開存檔上檢查
-
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS; checked on a public save
 = 遊戲畫面：遊戲時間、班次、遭遇次數以及每個轄區的經驗和值勤星級。純 Unreal GVAS；已在公開存檔上檢查
 
@@ -31184,9 +31234,6 @@ Game screen: the difficulty, each officer's playable flag, life, Musou, attack, 
 
 Game screen: the driver's health, food, water and sleep, the distance driven and the world time, from the .tlds save (a .NET BinaryFormatter file, read and written in place). Checked on a public save
 = 遊戲畫面：來自 .tlds 存檔（一個 .NET BinaryFormatter 檔案，就地讀寫）的司機的生命值、食物、水和睡眠、行駛距離和世界時間。已在公開存檔上檢查
-
-Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards) how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
-= 遊戲畫面：莊園（金幣、半身像、肖像、地契、紋章、藍圖、碎片）、其持有的每種飾品和莊園物品的數量，以及名冊（每位英雄的 resolve XP、壓力、HP、武器和護甲等級、技能升級等級），就地修改。請開啟 persist.estate.json 或 persist.roster.json；個人資料的其他檔案顯示在「數值」中
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = 遊戲畫面：全部解鎖開關、VS 和聲音選項、每個盃賽的大獎賽進度、在每個級別中使用全部三十臺機體贏得的杯賽、全部二十四條賽道的計時賽成績（前五名和最佳圈速）以及 Death Race 時間。儲存時會重新生成每個區塊的總和檢查碼；模擬器的 .sra 和 .srm 存檔無論字序是否交換均可開啟。已在公開存檔上檢查
@@ -32481,8 +32528,8 @@ Close the world in Terraria (go back to the title screen) before saving, or the 
 Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
 = 金幣。已在遊戲中用任務結束時的存檔試過。請先備份存檔：符文、重連工具和靈藥尚未定位。
 
-Colonists' skills and passions and every silver stack can be changed. The rest of this (very large) save is kept as it is.
-= 可以更改殖民者的技能和熱情以及每一堆白銀。此（非常大的）存檔的其餘部分保持原樣。
+Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
+= 可以更改殖民者的技能和熱情、研究以及每一堆白銀。此（非常大的）存檔的其餘部分保持原樣。
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = 已為你解密；儲存時會重新計算存檔的 MD5 並再次加密。請用「數值搜尋」編輯數值。
@@ -42459,6 +42506,15 @@ e.g. scroll, potion
 = 還有 {0} 個在編輯器的清單中沒有名稱。
 
 # src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+
+Project
+= 專案
+
+Now researching: {0}
+= 正在研究：{0}
+
+A project is finished when its points reach its cost, shown in the game's Research tab.
+= 點數達到遊戲研究頁面中顯示的所需點數時，專案即完成。
 No traits.
 = 沒有特質。
 
@@ -42603,6 +42659,24 @@ Magic and abilities
 
 Learn all magic
 = 學會全部魔法
+
+A PC save (savedata.dat in one of the data folders).
+= PC 存檔（某個 data 資料夾中的 savedata.dat）。
+
+Close the game first. The level, experience, strength and defense are saved apart, so change them together.
+= 請先關閉遊戲。等級、經驗、力量和防禦是分開儲存的，請一起修改。
+
+Fish and bait
+= 魚和魚餌
+
+Medicine and food
+= 藥品和食物
+
+Raises every crafting material to 999, the most the game holds of each. Ones you don't have yet are added too.
+= 將所有製作素材提高到 999，即遊戲的上限。你還沒有的素材也會新增。
+
+Game screen: level, experience, strength, defense and equipment of all six party members, and every material, medicine, ingredient, fish, armor and accessory by name, with Max crafting materials
+= 遊戲畫面：六名隊員的等級、經驗、力量、防禦和裝備，以及按名稱列出的所有素材、藥品、食材、魚、防具和飾品，並有將素材提升到上限的按鈕
 
 Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
 = 將所有素材（植物、礦石、動物部位、機械零件、廢料）提高到 99，即遊戲的上限。此存檔位尚未擁有的素材也會新增。

@@ -2492,6 +2492,68 @@ Save slot 9
 Save slot 10
 = Slot di salvataggio 10
 
+# src/game_ui/darkest.rs
+
+A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
+= Un ninnolo aggiunto qui è nuovo; la tenuta conserva i suoi. Alcuni possono essere indossati da una sola classe.
+
+Add a disease
+= Aggiungi una malattia
+
+Add a negative quirk
+= Aggiungi una stranezza negativa
+
+Add a positive quirk
+= Aggiungi una stranezza positiva
+
+Add a trinket
+= Aggiungi un ninnolo
+
+Clear all stress
+= Azzera tutto lo stress
+
+Cure all diseases
+= Cura tutte le malattie
+
+Diseases
+= Malattie
+
+Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
+= Schermata di gioco: la tenuta (oro, busti, ritratti, atti, stemmi, progetti, frammenti), ninnoli da aggiungere e togliere per nome, e gli eroi: nome, livello, PE di determinazione, stress, PV, grado di arma e armatura, stranezze e malattie (aggiungere, togliere, fissare) e ninnoli indossati. Apri persist.estate.json o persist.roster.json; gli altri file del profilo si vedono in Valori
+
+Hero details
+= Dettagli dell'eroe
+
+Hero {0}
+= Eroe {0}
+
+Negative
+= Negative
+
+Positive
+= Positive
+
+Remove all negative quirks
+= Rimuovi tutte le stranezze negative
+
+Removes every disease from every hero, bar the Crimson Curse.
+= Rimuove ogni malattia da ogni eroe, tranne la Maledizione Cremisi.
+
+Removes every negative quirk from every hero, locked in or not.
+= Rimuove ogni stranezza negativa da ogni eroe, fissata o no.
+
+Sets the stress of every hero in the roster to 0.
+= Porta a 0 lo stress di ogni eroe della lista.
+
+Trinket
+= Ninnolo
+
+Trinkets worn by heroes are kept with the heroes, in the roster file. Some can only be worn by one class.
+= I ninnoli indossati dagli eroi sono con loro, nel file persist.roster.json. Alcuni possono essere indossati da una sola classe.
+
+{0} in the estate's keeping
+= {0} custoditi nella tenuta
+
 # # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
@@ -5051,9 +5113,6 @@ None match.
 None of these codes name “{0}”; they may be for another file in the save folder.
 = Nessuno di questi codici indica “{0}”; potrebbero riferirsi a un altro file nella cartella dei salvataggi.
 
-None.
-= Nessuno.
-
 Note: {0}
 = Nota: {0}
 
@@ -6444,9 +6503,6 @@ r_stats<id>.json in the QuickSave folder: mastery and the record of every travel
 
 save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and every skill and perk are in the skills list below (skills are levels, perks are 1 or 0). The game stores most numbers as text, so type digits only.
 = save-<name>-<number>.json. La carne è il denaro; muscoli, misticismo, moxie e ogni abilità e vantaggio sono nell'elenco delle abilità qui sotto (le abilità sono livelli, i vantaggi sono 1 o 0). Il gioco memorizza la maggior parte dei numeri come testo, quindi digita solo cifre.
-
-Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
-= Tempo di gioco, equipaggiamento di Adol e Laxia e ogni oggetto che possiedi, per id oggetto (fino a 999 ciascuno). Entrambi i checksum vengono aggiornati al salvataggio.
 
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = Oro, gemme, materiali di strutture e armi, attacco, difesa e salute di ogni ufficiale, e le stelle di compatibilità delle armi. I checksum vengono aggiornati al salvataggio.
@@ -20447,9 +20503,6 @@ yes
 {0} (start)
 = {0} (inizio)
 
-{0} (upgrade level)
-= {0} (livello di potenziamento)
-
 {0} ({1} tiles)
 = {0} ({1} piastrelle)
 
@@ -31076,9 +31129,6 @@ Game screen: pg (money), the difficulty, each party member's level, experience, 
 Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has. Checked on a real character save
 = Schermata del gioco: pixel e altre valute, quantità di oggetti in ogni borsa con un pulsante Materiali di creazione al massimo (minerali, lingotti, stoffa e altri materiali del gioco base fino a 1000), salute, energia e cibo, livello della nave, dimensione dell'equipaggio e serbatoio, morti e tempo di gioco; ogni valore viene riscritto da solo e il resto del file viene conservato. I personaggi dell'accesso anticipato (prima della 1.0) si aprono con ciò che la loro struttura precedente contiene. Verificato su un salvataggio reale di un personaggio
 
-Game screen: play time, Adol's and Laxia's equipment and every item you hold (by item id). The two checksums are kept right. Checked on public saves
-= Schermata del gioco: tempo di gioco, equipaggiamento di Adol e Laxia e ogni oggetto in tuo possesso (per ID oggetto). I due checksum vengono mantenuti corretti. Verificato su salvataggi pubblici
-
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS; checked on a public save
 = Schermata del gioco: tempo di gioco, turni, incontri ed esperienza e stelle di servizio di ogni distretto. Unreal GVAS semplice; verificato su un salvataggio pubblico
 
@@ -31186,9 +31236,6 @@ Game screen: the difficulty, each officer's playable flag, life, Musou, attack, 
 
 Game screen: the driver's health, food, water and sleep, the distance driven and the world time, from the .tlds save (a .NET BinaryFormatter file, read and written in place). Checked on a public save
 = Schermata del gioco: salute, cibo, acqua e sonno del conducente, la distanza percorsa e l'ora del mondo, dal salvataggio .tlds (un file .NET BinaryFormatter, letto e scritto sul posto). Verificato su un salvataggio pubblico
-
-Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards) how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
-= Schermata del gioco: la tenuta (oro, busti, ritratti, atti, stemmi, progetti, frammenti), quanti esemplari di ogni ninnolo e oggetto della tenuta contiene, e l'elenco (XP di determinazione, stress, PV, grado di arma e armatura e livelli di potenziamento delle abilità di ogni eroe), modificati sul posto. Apri persist.estate.json o persist.roster.json; gli altri file del profilo compaiono in Valori
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = Schermata del gioco: l'interruttore di tutto sbloccato, le opzioni VS e audio, i progressi del Grand Prix di ogni coppa, le coppe vinte con tutte e trenta le macchine di ogni classe, i tempi del Time Attack (cinque posizioni e il giro più veloce) di tutti e ventiquattro i percorsi e il tempo della Death Race. La somma di ogni blocco viene ricalcolata al salvataggio; i salvataggi .sra e .srm dell'emulatore si aprono con le parole scambiate o meno. Verificato su salvataggi pubblici
@@ -32489,8 +32536,8 @@ Close the world in Terraria (go back to the title screen) before saving, or the 
 Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
 = Monete. Provato nel gioco su un salvataggio di fine missione. Fai prima il backup del salvataggio: rune, strumenti di rewire ed elisir non sono ancora localizzati.
 
-Colonists' skills and passions and every silver stack can be changed. The rest of this (very large) save is kept as it is.
-= Le abilità e le passioni dei coloni e ogni pila di silver possono essere modificate. Il resto di questo salvataggio (molto grande) viene mantenuto così com'è.
+Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
+= Le abilità e le passioni dei coloni, la ricerca e ogni pila di argento possono essere modificate. Il resto di questo salvataggio (molto grande) viene mantenuto così com'è.
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = Decifrato per te; l'MD5 del salvataggio viene ricalcolato e il salvataggio viene cifrato di nuovo al salvataggio. Modifica i valori con Ricerca valori.
@@ -42467,6 +42514,15 @@ e.g. scroll, potion
 = Altri {0} senza nome nell'elenco dell'editor.
 
 # src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+
+Project
+= Progetto
+
+Now researching: {0}
+= Ricerca in corso: {0}
+
+A project is finished when its points reach its cost, shown in the game's Research tab.
+= Un progetto è completo quando i suoi punti raggiungono il costo indicato nella scheda Ricerca del gioco.
 No traits.
 = Nessun tratto.
 
@@ -42611,6 +42667,24 @@ Magic and abilities
 
 Learn all magic
 = Impara tutte le magie
+
+A PC save (savedata.dat in one of the data folders).
+= Un salvataggio PC (savedata.dat in una delle cartelle data).
+
+Close the game first. The level, experience, strength and defense are saved apart, so change them together.
+= Chiudi prima il gioco. Livello, esperienza, forza e difesa sono salvati separatamente, quindi modificali insieme.
+
+Fish and bait
+= Pesci ed esche
+
+Medicine and food
+= Medicine e cibo
+
+Raises every crafting material to 999, the most the game holds of each. Ones you don't have yet are added too.
+= Porta a 999, il massimo del gioco, ogni materiale di fabbricazione. Vengono aggiunti anche quelli che non hai ancora.
+
+Game screen: level, experience, strength, defense and equipment of all six party members, and every material, medicine, ingredient, fish, armor and accessory by name, with Max crafting materials
+= Schermata del gioco: livello, esperienza, forza, difesa ed equipaggiamento dei sei membri del gruppo, e ogni materiale, medicina, ingrediente, pesce, armatura e accessorio per nome, con un pulsante per portare i materiali al massimo
 
 Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
 = Porta a 99, il massimo del gioco, ogni materiale (piante, minerali, parti di animali, parti di macchine, recuperi). Vengono aggiunti anche quelli che questo slot non ha ancora.

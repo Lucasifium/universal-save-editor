@@ -10,6 +10,7 @@
 - Civilization V: a new screen with every civilization's gold, the last turn, the victory conditions and the game options.
 - Civilization VII: a new screen with every civilization's gold and influence. Saves from current versions of the game work too.
 - Stellaris: edit the progress of what you are researching and your stored research points.
+- RimWorld: edit the points of the research projects in your save, so you can finish them.
 - Europa Universalis V, Victoria 3 and Imperator: Rome: screens for the country you play, with its money, manpower, technology and rulers. Ironman saves work too.
 - Star Wars: Zero Company: new screen for credits, Intel, focus points, bonds, spare gear and zone influence.
 - Samson: A Tyndalston Story: new screen for money, debt, skill points, painkillers, health and adrenaline.
@@ -65,6 +66,7 @@
 - Dragon Quest XI S: new screen for gold, mini medals, casino tokens, party stats and every item and piece of equipment by name. You can add ones you don't have yet, and Max crafting materials fills up everything used in forging.
 - NieR:Automata: add any recovery item, material or weapon, and add plug-in chips or change their level and storage cost.
 - NieR Replicant: add or upgrade any weapon, and change your seeds, crops, bait and fish.
+- Ys VIII: Lacrimosa of DANA: new screen for the whole party's levels, stats and equipment, and every item by name. You can add ones you don't have yet, and Max crafting materials fills up everything used in forging.
 - Xenoblade Chronicles 2: new screen for gold, bonus experience, SP, ideas, weapon points, collectibles, accessories and most other items, with a Max crafting materials button.
 - Xenoblade Chronicles 3: items and characters show by name. Add collectibles and accessories, set Nopon Coins, gem levels and class ranks, and unlock classes for the whole party.
 - Kingdom Hearts III: add Keyblades, staves, shields, armor, accessories and cooking ingredients, teach Sora abilities, and change the difficulty.
@@ -149,6 +151,7 @@
 - Dead Cells: a new screen for runes, Boss Stem Cells, blueprints by name, the Legendary Forge and Boss Rush. It opens saves from 2018 up to the current version.
 - Brotato: a new screen to unlock characters, items, weapons and Danger levels, and to change the run in progress.
 - Vampire Survivors: characters, stages, weapons, Arcanas and relics can be unlocked by name, and golden eggs set for each character.
+- Darkest Dungeon: add and remove quirks, diseases and trinkets by name, lock quirks in, rename heroes and set their level. One click clears everyone's stress or cures every disease.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.
 - Skyrim: raise the perks of all 18 skill trees, without perk points.
 - XCOM 2: move a soldier's weapon or armour to another tier.
@@ -183,6 +186,8 @@
 - If the game writes the save while the editor is still preparing its own copy, the game's file is kept.
 - Backups work for saves with very long file names.
 - Several kinds of damaged file that could close the program are now refused with an error.
+- Setting an item count to 0 no longer stops the save from being written in some games.
+- Borderlands 2 and The Pre-Sequel: backpack and bank upgrades save on their own again.
 - Screen readers now read the name of more fields, and Preferences and the Save manager start with the keyboard on their first control.
 - Notes on many game screens, warnings about risky values and the reasons a value is read-only now follow your language.
 - Fixed text that showed in the wrong language: folder hints and game screen descriptions in Japanese, and many location and event names in German, Spanish, French, Portuguese, Japanese and Chinese.

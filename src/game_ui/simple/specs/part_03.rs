@@ -2095,3 +2095,53 @@ pub(super) const BLASPHEMOUS: Spec = Spec {
     tables: &[],
 };
 
+// ------------------------------------------------------------------ Ys VIII
+
+pub(super) const YS8: Spec = Spec {
+    name: "Ys VIII: Lacrimosa of DANA",
+    tab: "Party",
+    accent: (80, 170, 200),
+    kind: Some(crate::fmt::ys8::KIND),
+    markers: &["/Party"],
+    subtitle: "A PC save (savedata.dat in one of the data folders).",
+    tiles: &[],
+    sections: &[],
+    lists: &[
+        List {
+            title: "Crafting materials",
+            path: "/Items/Crafting materials",
+            shape: Shape::Map,
+            names: &[],
+            max: Some(Max {
+                ids: crate::fmt::ys8_items::MATERIAL_NAMES,
+                cap: 999,
+                caps: &[],
+                estimate: false,
+                label: "",
+                about: "Raises every crafting material to 999, the most the game holds of each. Ones you don't have yet are added too.",
+            }),
+        },
+        List { title: "Medicine and food", path: "/Items/Medicine and food", shape: Shape::Map, names: &[], max: None },
+        List { title: "Cooking ingredients", path: "/Items/Cooking ingredients", shape: Shape::Map, names: &[], max: None },
+        List { title: "Fish and bait", path: "/Items/Fish and bait", shape: Shape::Map, names: &[], max: None },
+        List { title: "Armor and accessories", path: "/Items/Armor and accessories", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[
+        Table {
+            title: "Characters",
+            path: "/Party",
+            name: &[],
+            cols: &[("Level", "/Level"), ("Experience", "/Experience"), ("Strength", "/Strength"), ("Defense", "/Defense")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Equipment",
+            path: "/Party",
+            name: &[],
+            cols: &[("Weapon", "/Weapon"), ("Body", "/Body"), ("Arms", "/Arms"), ("Accessory 1", "/Accessory 1"), ("Accessory 2", "/Accessory 2")],
+            only: &[],
+            names: &[],
+        },
+    ],
+};
