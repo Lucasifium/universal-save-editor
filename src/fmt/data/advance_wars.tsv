@@ -1,0 +1,140 @@
+map	Special	1353	1	Bean Island
+map	Special	1353	2	Crater Isle
+map	Special	1353	3	Triangles
+map	Special	1353	4	Ball Islands
+map	Special	1353	5	Coral Lagoon
+map	Special	1353	6	Puzzle Trio
+map	Special	1353	7	Fist Peninsula
+map	Special	1354	0	Deer Harbor
+map	Special	1354	1	Alara Range
+map	Special	1354	2	Lost River
+map	Special	1354	3	Volcano Isle
+map	Special	1354	4	Turtle Atoll
+map	Special	1354	5	Squash Island
+map	Special	1354	6	Cube Keys
+map	Special	1354	7	Mirror Islands
+map	Special	1355	0	Shark Strait
+map	Special	1355	1	Royal Channel
+map	Vs. Maps	1355	2	Little Island
+map	Vs. Maps	1355	3	Sun Canal
+map	Vs. Maps	1355	4	Beaker River
+map	Vs. Maps	1355	5	Star Islands
+map	Vs. Maps	1355	6	Eon Springs
+map	Vs. Maps	1355	7	Portal Bridge
+map	Vs. Maps	1356	0	Sabre Range
+map	Vs. Maps	1356	1	Asphalt Maze
+map	Vs. Maps	1356	2	Cog Isle
+map	Vs. Maps	1356	3	Zero Wood
+map	Vs. Maps	1356	4	Switchback
+map	Vs. Maps	1356	5	Ruby Keys
+map	Vs. Maps	1356	6	Rainy Haven
+map	Vs. Maps	1356	7	Rail Strait
+map	Vs. Maps	1357	0	Tribe Islands
+map	Vs. Maps	1357	1	Vision Bridge
+map	Vs. Maps	1357	2	Piston Dam
+map	Vs. Maps	1357	3	Hat Harbor
+map	Vs. Maps	1357	4	Swan Cove
+map	Vs. Maps	1357	5	Go Islands
+map	Pre-Deployed	1357	6	Brace Range
+map	Pre-Deployed	1357	7	River Range
+map	Pre-Deployed	1358	0	Moon Isle
+map	Pre-Deployed	1358	1	Mint Plateau
+map	Pre-Deployed	1358	2	Jewel Canal
+map	Pre-Deployed	1358	3	Wrench Island
+map	Pre-Deployed	1358	4	Rapid Ferry
+map	Pre-Deployed	1358	5	Bundle City
+map	Pre-Deployed	1358	6	Scarab Road
+map	Pre-Deployed	1358	7	Pointing River
+map	Pre-Deployed	1359	0	Liaison Wood
+map	Pre-Deployed	1359	1	Delta Heights
+map	Pre-Deployed	1359	2	Poem Cape
+map	Pre-Deployed	1359	3	Blue Lake
+map	Pre-Deployed	1359	4	Coil Range
+map	Pre-Deployed	1359	5	Leaf Haven
+map	Pre-Deployed	1359	6	Battle Cube
+map	3P Maps	1359	7	Pyramid Cape
+map	3P Maps	1360	0	Bead Islands
+map	3P Maps	1360	1	Clover Keys
+map	3P Maps	1360	2	Keyhole Cove
+map	3P Maps	1360	3	Fork River
+map	3P Maps	1360	4	Mantis River
+map	3P Maps	1360	5	Channel City
+map	3P Maps	1360	6	Ink Canal
+map	3P Maps	1360	7	Shield Hills
+map	3P Maps	1361	0	Peril Maze
+map	3P Maps	1361	1	Gem Creek
+map	3P Maps	1361	2	Glass Heights
+map	3P Maps	1361	3	Devil's Inlet
+map	3P Maps	1361	4	Shear Port
+map	3P Maps	1361	5	Liar's Cove
+map	3P Maps	1361	6	Nail Canal
+map	3P Maps	1361	7	Atlas River
+map	3P Maps	1362	0	Eel Channels
+map	3P Maps	1362	1	Jab Peninsula
+map	3P Maps	1362	2	Thorn Islands
+map	4P Maps	1362	3	Four Corners
+map	4P Maps	1362	4	Rocket Cape
+map	4P Maps	1362	5	Crop River
+map	4P Maps	1362	6	Tween Isle
+map	4P Maps	1362	7	Rival Islands
+map	4P Maps	1363	0	Loop Road
+map	4P Maps	1363	1	Plus Canal
+map	4P Maps	1363	2	Islas Five
+map	4P Maps	1363	3	Patriot Cove
+map	4P Maps	1363	4	Web River
+map	4P Maps	1363	5	Cap Narrows
+map	4P Maps	1363	6	Jay Islands
+map	4P Maps	1363	7	Chain Canal
+map	4P Maps	1364	0	Spring Lakes
+map	4P Maps	1364	1	Tatter River
+map	4P Maps	1364	2	Island X
+map	4P Maps	1364	3	Alakule
+map	4P Maps	1364	4	Traitor River
+map	4P Maps	1364	5	Fable Hills
+map	4P Maps	1364	6	South Cape
+map	4P Maps	1364	7	Glory Islands
+map	War Room	1365	0	Spann Island
+map	War Room	1365	1	Moji Island
+map	War Room	1365	2	Duo Falls
+map	War Room	1365	3	Sole Harbor
+map	War Room	1365	4	Pivot Isle
+map	War Room	1365	5	Land's End
+map	War Room	1365	6	Kita Straight
+map	War Room	1365	7	Point Stormy
+map	War Room	1366	0	Ridge Island
+map	War Room	1366	1	Mial's Hope
+map	War Room	1366	2	Bounty River
+map	War Room	1366	3	Toil Ferry
+map	War Room	1366	4	Twin Isle
+map	War Room	1366	5	Dire Range
+map	War Room	1366	6	Egg Islands
+map	War Room	1366	7	Terra Maw
+map	War Room	1367	0	Stamp Islands
+map	War Room	1367	1	Rivers Four
+map	War Room	1367	2	Ring Islands
+map	War Room	1367	3	Last Mission
+mission	0	0--	It's War!
+mission	1	0--	Gunfighter!
+mission	2	0--	Air Ace!
+mission	3	04-	Max Strikes!
+mission	4	-0-	Max's Folly?
+mission	5	00-	Olaf's Navy
+mission	6	00-	Olaf's Sea Strike!
+mission	8	00-	Sniper!
+mission	9	00-	Blizzard Battle!
+mission	10	-0-	History Lesson!
+mission	11	000	Sami's Debut!
+mission	12	000	Kanbei Arrives!
+mission	13	000	Mighty Kanbei!
+mission	14	000	Kanbei's Error?
+mission	15	-0-	Divide & Conquer!
+mission	16	--0	Sami Marches On!
+mission	17	0--	Sonja's Goal!
+mission	18	012	Captain Drake!
+mission	21	012	Naval Clash!
+mission	24	012	Wings of Victory!
+mission	27	012	Battle Mystery!
+mission	30	000	Andy Times Two!
+mission	31	000	Enigma
+mission	32	0--	The Final Battle!
+mission	33	0--	Rivals!

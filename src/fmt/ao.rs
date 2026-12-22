@@ -1,4 +1,4 @@
-//! Trails to Azure (NISA, PC) and Ao no Kiseki KAI (Clouded Leopard, PC) saves.
+//! Trails from Zero and Trails to Azure (NISA, PC), and Zero and Ao no Kiseki KAI (Clouded Leopard, PC) saves.
 //!
 //! The NISA file is one zstd frame holding a 0x2643C-byte save (or that save as it is); the
 //! last eight bytes are two 32-bit checksums. The KAI file is one AES-128-CBC stream (PKCS7)
@@ -7,14 +7,36 @@
 //!
 //! Offsets and the checksum follow the BZH Ao no Kiseki save editor by 424778940z (GPL-3.0),
 //! in the form adapted for these two releases by lmaple0's ao-save-editor (facts only).
+//!
+//! Trails from Zero keeps the same things in the same two containers. Its KAI payload is opened as it is: what the
+//! game's own release has at one place is 4 bytes earlier there for the party and 0x1008 later for the rest. The
+//! positions follow the notes of Trails Save Editor (Kolendi, MIT).
+//!
+//! The bag is one list of item numbers and counts in the order they were found, ended by a 0. What a character
+//! wears is not in it.
 
+use super::ao_items::ITEMS;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use aes::cipher::{block_padding::Pkcs7, BlockDecryptMut, BlockEncryptMut, KeyIvInit};
 use sha2::{Digest, Sha256};
+use std::ops::Range;
+use std::sync::Arc;
+
+pub const KIND: &str = "Trails to Azure save";
+pub const ZERO: &str = "Trails from Zero save";
+/// The highest level and the largest stack in public saves.
+const MAX_LEVEL: i64 = 124;
+pub const STACK: i64 = 99;
+const BAG: Range<usize> = 0xE2C..0x194C;
 
 pub const SIZE: usize = 0x2643C;
 pub const CLE_SIZE: usize = 0x27448;
+const ZERO_SIZE: usize = 0x25FE8;
+const ZERO_KAI: usize = 0x26FF0;
+/// The highest level in Trails from Zero and the experience it takes.
+const ZERO_LEVEL: i64 = 50;
+const ZERO_EXPERIENCE: i64 = 36_190;
 const SCENE: (usize, usize) = (0x4B64, 0x4B68);
 const ACTORS: (usize, usize) = (0x4C04, 0x4C10);
 const ACTOR_SIZE: (usize, usize) = (0x2A0, 0x2C0);
@@ -28,7 +50,7 @@ fn sums(d: &[u8]) -> (u32, u32) {
 }
 
 pub fn fix_sums(d: &mut Vec<u8>) {
-    if d.len() == SIZE {
+    if [SIZE, ZERO_SIZE].contains(&d.len()) {
         let (a, b) = sums(d);
         let n = d.len();
         d[n - 8..n - 4].copy_from_slice(&a.to_le_bytes());
@@ -36,11 +58,15 @@ pub fn fix_sums(d: &mut Vec<u8>) {
     }
 }
 
-/// A NISA-layout save with its checksums right.
+/// A NISA-layout save with its checksums right, or the payload of a Zero no Kiseki KAI save.
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE && {
+    let n = d.len();
+    if n == ZERO_KAI {
+        return (0..4).all(|i| (1..=ZERO_LEVEL).contains(&d[0x94 + i * 52 + 8].into()) && d[0x94 + i * 52 + 9] == 0);
+    }
+    [SIZE, ZERO_SIZE].contains(&n) && {
         let (a, b) = sums(d);
-        d[SIZE - 8..SIZE - 4] == a.to_le_bytes() && d[SIZE - 4..] == b.to_le_bytes()
+        d[n - 8..n - 4] == a.to_le_bytes() && d[n - 4..] == b.to_le_bytes()
     }
 }
 
@@ -101,30 +127,32 @@ pub fn unzstd(d: &[u8]) -> Option<Vec<u8>> {
 pub fn zstd_pack(plain: &[u8]) -> Result<Vec<u8>, String> {
     let mut p = plain.to_vec();
     fix_sums(&mut p);
-    zstd::stream::encode_all(&p[..], 3).map_err(|e| e.to_string())
+    crate::formats::zstd_frame(&p)
 }
 
-/// Opens a KAI file: (plain save in the NISA layout, the original payload).
+/// Opens a KAI file: (plain save, in the NISA layout for Azure, and the original payload).
 pub fn uncle(d: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
-    if d.len() != ((CLE_SIZE + 4) / 16 + 1) * 16 {
-        return None;
-    }
+    let size = [CLE_SIZE, ZERO_KAI].into_iter().find(|s| d.len() == ((s + 4) / 16 + 1) * 16)?;
     let dg = digest();
     let plain = cbc::Decryptor::<aes::Aes128>::new((&dg[..16]).into(), (&dg[16..]).into()).decrypt_padded_vec_mut::<Pkcs7>(d).ok()?;
     let declared = u32::from_le_bytes(plain.get(..4)?.try_into().ok()?) as usize;
-    if declared != CLE_SIZE || plain.len() != CLE_SIZE + 4 {
+    if declared != size || plain.len() != size + 4 {
         return None;
     }
     let payload = plain[4..].to_vec();
+    if size == ZERO_KAI {
+        return looks(&payload).then(|| (payload.clone(), payload));
+    }
     Some((cle_to_nisa(&payload), payload))
 }
 
 pub fn cle_pack(plain: &[u8], original: &[u8]) -> Result<Vec<u8>, String> {
-    if plain.len() != SIZE || original.len() != CLE_SIZE {
-        return Err("a Trails to Azure save keeps its size".into());
-    }
-    let payload = nisa_to_cle(plain, original);
-    let mut buf = (CLE_SIZE as u32).to_le_bytes().to_vec();
+    let payload = match (plain.len(), original.len()) {
+        (SIZE, CLE_SIZE) => nisa_to_cle(plain, original),
+        (ZERO_KAI, ZERO_KAI) => plain.to_vec(),
+        _ => return Err("a save of Trails from Zero or to Azure keeps its size".into()),
+    };
+    let mut buf = (payload.len() as u32).to_le_bytes().to_vec();
     buf.extend_from_slice(&payload);
     let dg = digest();
     Ok(cbc::Encryptor::<aes::Aes128>::new((&dg[..16]).into(), (&dg[16..]).into()).encrypt_padded_vec_mut::<Pkcs7>(&buf))
@@ -144,37 +172,118 @@ const CHARACTERS: [(&str, usize); 11] = [
     ("Garcia", 0x29C),
 ];
 
+/// The items in the bag with their counts, in its order.
+fn bag(d: &[u8]) -> Vec<(u16, u16)> {
+    let two = |w: &[u8]| u16::from_le_bytes([w[0], w[1]]);
+    d[BAG].chunks_exact(4).map(|e| (two(e), two(&e[2..]))).take_while(|e| e.0 != 0).collect()
+}
+
+/// Writes the changed counts: an item set to 0 leaves the list and a new one goes to its end.
+fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
+    let mut held = bag(d);
+    let was = held.len();
+    for (id, n) in chosen {
+        let (Ok(id), Ok(n)) = (id.parse::<u16>(), n.parse::<u16>()) else { return Err("This value is out of range".into()) };
+        match held.iter_mut().find(|e| e.0 == id) {
+            Some(e) => e.1 = n,
+            None => held.push((id, n)),
+        }
+    }
+    held.retain(|e| e.1 > 0 || !chosen.iter().any(|c| c.0.parse() == Ok(e.0)));
+    if held.len() > BAG.len() / 4 {
+        return Err("There is no room left in the bag".into());
+    }
+    // A 0 after the last item ends the list.
+    held.resize((held.len() + 1).max(was).min(BAG.len() / 4), (0, 0));
+    for (e, (id, n)) in d[BAG].chunks_exact_mut(4).zip(held) {
+        e[..2].copy_from_slice(&id.to_le_bytes());
+        e[2..].copy_from_slice(&n.to_le_bytes());
+    }
+    Ok(())
+}
+
+pub fn group(kind: u8) -> &'static str {
+    match kind {
+        b'S' => "Supplies",
+        b'M' => "Upgrade materials",
+        b'I' => "Ingredients",
+        b'F' => "Food and drinks",
+        b'W' => "Weapons",
+        b'A' => "Clothing",
+        b'B' => "Shoes",
+        b'C' => "Accessories",
+        b'Q' => "Quartz",
+        _ => "Fish and bait",
+    }
+}
+
+/// Party money, difficulty, play time and sepith; `at` is where the detective points are.
+fn party(b: &mut Builder, at: usize, difficulty: usize, most_points: i64) {
+    b.ranged(&["Party", "Mira"], at + 0x10, Kind::U32, 0, 9_999_999);
+    b.ranged(&["Party", "Detective points (DP)"], at, Kind::U32, 0, most_points);
+    b.ranged(&["Party", "Medals"], at + 0x18, Kind::U32, 0, 9_999_999);
+    b.named(&["Party", "Difficulty"], difficulty, Kind::U8, &["Normal", "Hard", "Nightmare", "Easy"]);
+    b.ranged(&["Party", "Play time (seconds)"], at + 0x68, Kind::U32, 0, u32::MAX as i64);
+    for (i, s) in ["Earth", "Water", "Fire", "Wind", "Time", "Space", "Mirage"].iter().enumerate() {
+        b.ranged(&["Sepith", s], at + 0x20 + 4 * i, Kind::U32, 0, 9_999);
+    }
+}
+
+fn character(b: &mut Builder, name: &str, at: usize, level: i64, experience: i64) {
+    b.ranged(&["Characters", name, "Level"], at + 0x08, Kind::U16, 1, level);
+    b.ranged(&["Characters", name, "Max HP"], at, Kind::U32, 1, 999_999);
+    b.ranged(&["Characters", name, "HP"], at + 0x04, Kind::U32, 0, 999_999);
+    b.ranged(&["Characters", name, "Max EP"], at + 0x0A, Kind::U16, 0, 9_999);
+    b.ranged(&["Characters", name, "EP"], at + 0x0C, Kind::U16, 0, 9_999);
+    b.ranged(&["Characters", name, "CP"], at + 0x0E, Kind::U16, 0, 200);
+    b.ranged(&["Characters", name, "Experience"], at + 0x10, Kind::U32, 0, experience);
+    for (k, s) in ["Strength", "Defence", "Arts strength", "Arts defence"].iter().enumerate() {
+        b.ranged(&["Characters", name, s], at + 0x14 + 2 * k, Kind::U16, 0, 9_999);
+    }
+}
+
+fn parse_zero(d: &[u8]) -> TreeDoc {
+    let (first, later) = if d.len() == ZERO_KAI { (0x94, 0x1008) } else { (0x98, 0) };
+    let mut b = Builder::new(d);
+    // 384 is what a game with every request done has.
+    party(&mut b, 0x19BA8 + later, 0x1EF91 + later, 384);
+    for (i, name) in ["Lloyd", "Elie", "Tio", "Randy"].into_iter().enumerate() {
+        character(&mut b, name, first + i * 52, ZERO_LEVEL, ZERO_EXPERIENCE);
+    }
+    for (i, name) in ["Elie", "Tio", "Randy"].into_iter().enumerate() {
+        // Five to a heart and thirteen hearts; the points go on after that.
+        let at = 0x1AF59 + later + i;
+        b.ranged(&["Bonding", name], at, Kind::U8, 0, i64::from(d[at]).max(65));
+    }
+    b.finish(ZERO, Checksum::Custom(fix_sums))
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Trails to Azure save".into());
+        return Err("not a save of Trails from Zero or to Azure".into());
+    }
+    if d.len() != SIZE {
+        return Ok(parse_zero(d));
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Party", "Mira"], 0x19C2C, Kind::U32, 0, 9_999_999);
-    b.ranged(&["Party", "Diamond points (DP)"], 0x19C1C, Kind::U32, 0, 9_999_999);
-    b.ranged(&["Party", "Medals"], 0x19C34, Kind::U32, 0, 9_999_999);
-    b.named(&["Party", "Difficulty"], 0x1F36D, Kind::U8, &["Normal", "Hard", "Nightmare", "Easy"]);
-    b.ranged(&["Party", "Play time (seconds)"], 0x19C84, Kind::U32, 0, u32::MAX as i64);
-    for (i, s) in ["Earth", "Water", "Fire", "Wind", "Time", "Space", "Mirage"].iter().enumerate() {
-        b.ranged(&["Sepith", s], 0x19C3C + 4 * i, Kind::U32, 0, 9_999);
-    }
+    party(&mut b, 0x19C1C, 0x1F36D, 9_999_999);
     for (name, at) in CHARACTERS {
-        b.ranged(&["Characters", name, "Level"], at + 0x08, Kind::U16, 1, 99);
-        b.ranged(&["Characters", name, "Max HP"], at, Kind::U32, 1, 999_999);
-        b.ranged(&["Characters", name, "HP"], at + 0x04, Kind::U32, 0, 999_999);
-        b.ranged(&["Characters", name, "Max EP"], at + 0x0A, Kind::U16, 0, 9_999);
-        b.ranged(&["Characters", name, "EP"], at + 0x0C, Kind::U16, 0, 9_999);
-        b.ranged(&["Characters", name, "CP"], at + 0x0E, Kind::U16, 0, 200);
-        b.ranged(&["Characters", name, "Experience"], at + 0x10, Kind::U32, 0, 99_999_999);
-        for (k, s) in ["Strength", "Defence", "Arts strength", "Arts defence"].iter().enumerate() {
-            b.ranged(&["Characters", name, s], at + 0x14 + 2 * k, Kind::U16, 0, 9_999);
-        }
+        character(&mut b, name, at, MAX_LEVEL, 99_999_999);
     }
     for (i, n) in ["Lloyd", "Elie", "Tio", "Randy", "Noel", "Wazy", "Rixia", "Dudley", "Ilia", "Cecile", "Fran", "Sully"].iter().enumerate() {
         b.ranged(&["Bonding", n], 0x1B334 + i, Kind::U8, 0, 255);
     }
-    Ok(b.finish("Trails to Azure save", Checksum::Custom(fix_sums)).with_note(
-        crate::i18n::tx("Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values."),
-    ))
+    let held = bag(d);
+    let once = |id: u16| held.iter().filter(|e| e.0 == id).count() < 2;
+    for &(id, kind, name) in ITEMS.iter().filter(|x| once(x.0)) {
+        let n = held.iter().find(|e| e.0 == id).map_or(0, |e| e.1);
+        // The game hands out only a few of the ores and cloths for the last weapons, so new ones aren't offered.
+        if n == 0 && (916..=918).contains(&id) {
+            continue;
+        }
+        b.count(&["Items", group(kind), name], n.into(), 0, STACK, id.to_string());
+    }
+    Ok(b.finish_with(KIND, Checksum::Custom(fix_sums), Some(put)))
 }
 
 #[cfg(test)]
@@ -187,6 +296,117 @@ mod tests {
         d[0x94 + 8] = 30;
         fix_sums(&mut d);
         d
+    }
+
+    #[test]
+    fn items_are_counted_added_and_removed() {
+        let mut d = nisa();
+        for (i, (id, n)) in [(500u16, 5u16), (700, 1), (300, 9), (910, 2)].into_iter().enumerate() {
+            d[BAG.start + i * 4..][..2].copy_from_slice(&id.to_le_bytes());
+            d[BAG.start + i * 4 + 2..][..2].copy_from_slice(&n.to_le_bytes());
+        }
+        fix_sums(&mut d);
+        let mut t = parse(&d).unwrap();
+        assert_eq!(t.to_bytes().unwrap(), d);
+        assert_eq!(t.view["Items"]["Supplies"]["Tear Balm"], 5);
+        assert!(t.view["Items"]["Upgrade materials"].get("Divine Cloth").is_none());
+        t.set("/Items/Supplies/Tear Balm", 0.into()).unwrap();
+        t.set("/Items/Upgrade materials/U-Material", 99.into()).unwrap();
+        t.set("/Items/Quartz/Action 3", 4.into()).unwrap();
+        assert!(t.set("/Items/Quartz/Action 3", 100.into()).is_err());
+        let out = t.to_bytes().unwrap();
+        assert!(looks(&out));
+        assert_eq!(bag(&out), [(700, 1), (300, 9), (910, 99), (138, 4)]);
+        assert_eq!(out[BAG.end..SIZE - 8], d[BAG.end..SIZE - 8]);
+        assert_eq!(*parse(&out).unwrap().view, *t.view);
+        t.set("/Items/Quartz/Action 3", 0.into()).unwrap();
+        assert_eq!(bag(&t.to_bytes().unwrap()), [(700, 1), (300, 9), (910, 99)]);
+    }
+
+    #[test]
+    fn a_full_bag_takes_no_new_item() {
+        let mut d = nisa();
+        for (i, e) in d[BAG].chunks_exact_mut(4).enumerate() {
+            e.copy_from_slice(&[(i % 200) as u8, 0x20 + (i / 200) as u8, 1, 0]);
+        }
+        d[BAG.start] = 201;
+        fix_sums(&mut d);
+        let mut t = parse(&d).unwrap();
+        t.set("/Items/Quartz/Action 3", 4.into()).unwrap();
+        assert!(t.to_bytes().is_err());
+    }
+
+    #[test]
+    fn every_item_has_its_own_name() {
+        assert!(ITEMS.is_sorted_by_key(|x| x.0));
+        let mut names: Vec<_> = ITEMS.iter().map(|x| (group(x.1), x.2)).collect();
+        names.sort_unstable();
+        names.dedup();
+        assert_eq!(names.len(), ITEMS.len());
+    }
+
+    /// AZURE_SAMPLE = a savedata.dat.
+    #[test]
+    fn public_sample_if_given() {
+        use crate::formats::{decode_with, encode, Content, Options};
+        let Ok(path) = std::env::var("AZURE_SAMPLE") else { return };
+        let mut opened = decode_with(&std::fs::read(path).unwrap(), &Options::default());
+        let Content::Tree(doc) = &mut opened.content else { panic!("not opened") };
+        doc.set("/Party/Mira", 1_234_567.into()).unwrap();
+        doc.set("/Characters/Lloyd/Level", 123.into()).unwrap();
+        doc.set("/Items/Supplies/Tear Balm", 0.into()).unwrap();
+        doc.set("/Items/Supplies/Teara Balm", 98.into()).unwrap();
+        doc.set("/Items/Clothing/Kagemaru Haori", 2.into()).unwrap();
+        let out = encode(&opened.layers, &opened.content).unwrap();
+        if let Ok(to) = std::env::var("AZURE_OUT") {
+            std::fs::write(to, out).unwrap();
+        }
+    }
+
+    #[test]
+    fn zero_in_both_releases() {
+        for size in [ZERO_SIZE, ZERO_KAI] {
+            let kai = size == ZERO_KAI;
+            let (first, later) = if kai { (0x94, 0x1008) } else { (0x98, 0) };
+            let mut d = vec![0u8; size];
+            for i in 0..4 {
+                d[first + i * 52 + 8] = 12;
+            }
+            d[0x1AF59 + later] = 70;
+            d[size - 1] = 9;
+            fix_sums(&mut d);
+            let file = if kai { cle_pack(&d, &d).unwrap() } else { zstd_pack(&d).unwrap() };
+            let opened = crate::formats::decode_with(&file, &crate::formats::Options::default());
+            let crate::formats::Content::Tree(mut t) = opened.content else { panic!("not opened") };
+            assert_eq!((t.kind_name.as_str(), t.view["Bonding"]["Elie"].as_u64()), (ZERO, Some(70)));
+            assert_eq!(t.to_bytes().unwrap(), d);
+            t.set("/Party/Mira", 77.into()).unwrap();
+            t.set("/Characters/Randy/Level", 50.into()).unwrap();
+            assert!(t.set("/Characters/Randy/Level", 51.into()).is_err());
+            let out = t.to_bytes().unwrap();
+            assert_eq!((out[0x19BB8 + later], out[first + 3 * 52 + 8], out[size - 1] == 9), (77, 50, kai));
+            assert!(looks(&out));
+            d[first + 8] = 0;
+            assert!(!looks(&d));
+        }
+    }
+
+    /// ZERO_SAMPLE = a NNN_save.bin or savedata.dat.
+    #[test]
+    fn public_zero_sample_if_given() {
+        use crate::formats::{decode_with, encode, Content, Options};
+        let Ok(path) = std::env::var("ZERO_SAMPLE") else { return };
+        let file = std::fs::read(path).unwrap();
+        let mut opened = decode_with(&file, &Options::default());
+        assert!(encode(&opened.layers, &opened.content).unwrap() == file, "unchanged");
+        let Content::Tree(doc) = &mut opened.content else { panic!("not opened") };
+        doc.set("/Party/Mira", 1_234_567.into()).unwrap();
+        doc.set("/Party/Difficulty", "Easy".into()).unwrap();
+        doc.set("/Characters/Tio/Arts strength", 555.into()).unwrap();
+        doc.set("/Bonding/Randy", 64.into()).unwrap();
+        if let Ok(to) = std::env::var("ZERO_OUT") {
+            std::fs::write(to, encode(&opened.layers, &opened.content).unwrap()).unwrap();
+        }
     }
 
     #[test]

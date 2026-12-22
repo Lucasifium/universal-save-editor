@@ -44,14 +44,19 @@ pub mod adf;
 pub mod forest;
 pub mod forest_items;
 pub mod mechanicus;
+pub mod jsondoc;
 pub mod planet_crafter;
+pub mod suikoden;
+pub mod suikoden_items;
 pub mod prison;
 pub mod dq11;
 pub mod dq11_items;
 pub mod koei;
 pub mod chronicon;
 pub mod lastremnant;
+pub mod lastremnant_items;
 pub mod dqb2;
+pub mod dqb2_items;
 pub mod gothic;
 pub mod saofb;
 pub mod torchlight;
@@ -124,14 +129,23 @@ pub mod ffpr;
 pub mod ffpr_magic;
 pub mod ffpr_names;
 pub mod fantasian;
+pub mod fantasian_items;
 pub mod kh3;
 mod kh3_tables;
 pub mod prey;
 pub mod rf4s;
-pub mod sky1st;
 pub mod titanquest;
 pub mod torchlight1;
 pub mod torchlight2;
+pub mod reverie;
+mod reverie_items;
+pub mod xanadu;
+mod xanadu_items;
+pub mod trails;
+pub mod trails_items;
+pub mod trials_of_mana;
+pub mod triangle;
+pub mod triangle_items;
 pub mod dragonage;
 pub mod gff4;
 pub mod greedfall;
@@ -259,8 +273,11 @@ pub mod tunic;
 pub mod xenonauts;
 pub mod khcom;
 pub mod fe7;
+pub mod fe9;
 pub mod advancewars;
-pub mod aria;
+pub mod castlevania;
+pub mod classics;
+pub mod shiningforce;
 pub mod ttyd;
 pub mod smrpg;
 mod console_b_samples;
@@ -324,7 +341,9 @@ mod p4g_tables;
 mod p5s;
 mod p5s_tables;
 pub mod ao;
+mod ao_items;
 pub mod p3p;
+pub mod p3ps2;
 mod p3p_tables;
 pub mod ffx2;
 pub mod ffx2_tables;
@@ -413,12 +432,27 @@ pub mod majora;
 pub mod papermario;
 pub mod zelda64;
 pub mod smash64;
+pub mod smo;
+pub mod mdread;
+pub mod kirby;
+pub mod mhgu;
+pub mod mhgu_materials;
+pub mod mk8d;
+pub mod dkctf;
+pub mod smbw;
 pub mod n64data;
 pub mod rare;
 pub mod supermetroid;
 pub mod ff6snes;
 pub mod chronotrigger;
 pub mod secretofmana;
+pub mod ff3_3d;
+pub mod ff3_3d_items;
+pub mod ff4ay;
+pub mod som2018;
+pub mod sopffo;
+pub mod sopffo_items;
+pub mod ff4ay_items;
 pub mod mysticquest;
 pub mod oracle;
 pub mod zelda_lttp;
@@ -457,7 +491,9 @@ pub mod lzo1x;
 pub mod stalker;
 pub mod civ4;
 pub mod factorio;
+mod falcom_bag;
 pub mod falcom_cs;
+mod falcom_cs_items;
 pub mod sw4ii;
 pub mod aot;
 pub mod aot3;
@@ -471,7 +507,8 @@ pub mod wo1;
 pub mod sw2;
 pub mod dw4h;
 pub mod falcom;
-mod falcom_tables;
+pub mod sky;
+mod sky_items;
 pub mod mm7;
 pub mod numenera;
 pub mod vampyr;
@@ -965,6 +1002,41 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if kirby::looks(d) {
+        if let Ok(t) = kirby::parse(d) {
+            return Some(t);
+        }
+    }
+    if mhgu::looks(d) {
+        if let Ok(t) = mhgu::parse(d) {
+            return Some(t);
+        }
+    }
+    if mk8d::looks(d) {
+        if let Ok(t) = mk8d::parse(d) {
+            return Some(t);
+        }
+    }
+    if dkctf::looks(d) {
+        if let Ok(t) = dkctf::parse(d) {
+            return Some(t);
+        }
+    }
+    if smbw::looks(d) {
+        if let Ok(t) = smbw::parse(d) {
+            return Some(t);
+        }
+    }
+    if mdread::looks(d) {
+        if let Ok(t) = mdread::parse(d) {
+            return Some(t);
+        }
+    }
+    if smo::looks(d) {
+        if let Ok(t) = smo::parse(d) {
+            return Some(t);
+        }
+    }
     if fe_engage::looks(d) {
         if let Ok(t) = fe_engage::parse(d) {
             return Some(t);
@@ -1095,13 +1167,29 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if fe9::looks(d) {
+        if let Ok(t) = fe9::parse(d) {
+            return Some(t);
+        }
+    }
     if ttyd::looks(d) {
         if let Ok(t) = ttyd::parse(d) {
             return Some(t);
         }
     }
-    if aria::looks(d) {
-        if let Ok(t) = aria::parse(d) {
+    if let Some(t) = shiningforce::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = classics::parse(d) {
+        return Some(t);
+    }
+    if castlevania::looks(d) {
+        if let Ok(t) = castlevania::parse(d) {
+            return Some(t);
+        }
+    }
+    if castlevania::looks_collection(d) {
+        if let Ok(t) = castlevania::parse_collection(d) {
             return Some(t);
         }
     }
@@ -1355,18 +1443,23 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if falcom_cs::looks_cs4(d) {
-        if let Ok(t) = falcom_cs::parse_cs4(d) {
+    if reverie::looks(d) {
+        if let Ok(t) = reverie::parse(d) {
             return Some(t);
         }
     }
-    if falcom_cs::looks_cs3(d) {
-        if let Ok(t) = falcom_cs::parse_cs3(d) {
+    if xanadu::looks(d) {
+        if let Ok(t) = xanadu::parse(d) {
             return Some(t);
         }
     }
-    if falcom::looks_sky3(d) {
-        if let Ok(t) = falcom::parse_sky3(d) {
+    if falcom_cs::looks(d) {
+        if let Ok(t) = falcom_cs::parse(d) {
+            return Some(t);
+        }
+    }
+    if sky::looks(d) {
+        if let Ok(t) = sky::parse(d) {
             return Some(t);
         }
     }
@@ -1590,6 +1683,26 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if sopffo::looks(d) {
+        if let Ok(t) = sopffo::parse(d) {
+            return Some(t);
+        }
+    }
+    if som2018::looks(d) {
+        if let Ok(t) = som2018::parse(d) {
+            return Some(t);
+        }
+    }
+    if ff3_3d::looks(d) {
+        if let Ok(t) = ff3_3d::parse(d) {
+            return Some(t);
+        }
+    }
+    if ff4ay::looks(d) {
+        if let Ok(t) = ff4ay::parse(d) {
+            return Some(t);
+        }
+    }
     if lastremnant::looks(d) {
         if let Ok(t) = lastremnant::parse(d) {
             return Some(t);
@@ -1711,10 +1824,8 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     if let Ok(t) = dishonored1::parse(d) {
         return Some(t);
     }
-    if sky1st::looks(d) {
-        if let Ok(t) = sky1st::parse(d) {
-            return Some(t);
-        }
+    if let Ok(t) = trails::parse(d) {
+        return Some(t);
     }
     if rf4s::looks(d) {
         if let Ok(t) = rf4s::parse(d) {
@@ -1738,6 +1849,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if ao::looks(d) {
         if let Ok(t) = ao::parse(d) {
+            return Some(t);
+        }
+    }
+    if p3ps2::looks(d) {
+        if let Ok(t) = p3ps2::parse(d) {
             return Some(t);
         }
     }
@@ -1771,6 +1887,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if ff9::looks_ps(d) {
+        if let Ok(t) = ff9::parse_ps(d) {
+            return Some(t);
+        }
+    }
     if ff9::looks(d) {
         if let Ok(t) = ff9::parse(d) {
             return Some(t);
@@ -1781,7 +1902,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if ff7::looks(d) {
+    if ff7::looks(d) || ff7::looks_ps(d) {
         if let Ok(t) = ff7::parse(d) {
             return Some(t);
         }
@@ -2121,6 +2242,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if triangle::looks(d) {
+        if let Ok(t) = triangle::parse(d) {
+            return Some(t);
+        }
+    }
     if d.starts_with(b"GVAS") {
         let mut t = gvas::parse(d).ok()?;
         if ttgames::is_lego(&t.view) {
@@ -2231,6 +2357,16 @@ pub fn parse_binary_late(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     godot::parse(d).ok().or_else(|| msgpack::parse(d).ok()).or_else(|| cbor::parse(d).ok())
+}
+
+/// Is this a JSON save that one of the readers below names and checks?
+pub fn is_json_game(text: &str) -> bool {
+    suikoden::looks(text)
+}
+
+/// A JSON save with a reader of its own. Any other JSON is shown as it is.
+pub fn parse_json_game(text: &str) -> Option<TreeDoc> {
+    suikoden::looks(text).then(|| suikoden::parse(text)).flatten()
 }
 
 /// Text formats. Ambiguous ones (YAML, TOML) are only trusted by file extension.
