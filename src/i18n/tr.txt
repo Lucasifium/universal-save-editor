@@ -747,6 +747,338 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# data/games, indies 4
+
+Armor shards
+= Zırh parçaları
+
+Weapon shards
+= Silah parçaları
+
+Fritzy
+= Fritzy
+
+Maximum magic
+= Azami büyü
+
+Current save
+= Şu anki kayıt
+
+Start of the mission
+= Görevin başı
+
+Money from expeditions
+= Keşiflerden gelen para
+
+Races driven
+= Katılınan yarışlar
+
+Races won
+= Kazanılan yarışlar
+
+Quick races won
+= Kazanılan hızlı yarışlar
+
+Championships won
+= Kazanılan şampiyonalar
+
+Gadgets used
+= Kullanılan aletler
+
+Sack
+= Çuval
+
+Armor level
+= Zırh seviyesi
+
+Gadget level
+= Alet seviyesi
+
+Hat level
+= Şapka seviyesi
+
+Starting bonuses
+= Başlangıç bonusları
+
+Coins in the bank
+= Bankadaki paralar
+
+Coins with the mayor
+= Belediye başkanındaki paralar
+
+Hubert's gold
+= Hubert'ın altını
+
+House level
+= Ev seviyesi
+
+Statue level
+= Heykel seviyesi
+
+Attic level
+= Tavan arası seviyesi
+
+Cellar level
+= Kiler seviyesi
+
+Campaign score
+= Senaryo puanı
+
+Carrots
+= Havuç
+
+Radishes
+= Turp
+
+Power cells
+= Güç hücreleri
+
+Highest wave
+= En yüksek dalga
+
+Waves completed
+= Tamamlanan dalgalar
+
+Monsters killed
+= Öldürülen canavarlar
+
+Structures built
+= İnşa edilen yapılar
+
+Items gathered
+= Toplanan eşyalar
+
+Stash boxes bought
+= Alınan depo kutuları
+
+Episodes
+= Bölümler
+
+Best coins
+= En çok para
+
+Times solved
+= Çözülme sayısı
+
+Times perfect
+= Kusursuz sayısı
+
+Adhesive
+= Yapıştırıcı
+
+Jelly
+= Jöle
+
+Gold doubloons
+= Altın dublonlar
+
+Shiny objects
+= Parlak nesneler
+
+Golden spatulas
+= Altın spatulalar
+
+Socks
+= Çoraplar
+
+Light bits
+= Işık parçaları
+
+Characters, save slot 1
+= Karakterler, kayıt 1
+
+Characters, save slot 2
+= Karakterler, kayıt 2
+
+Characters, save slot 3
+= Karakterler, kayıt 3
+
+Vivian
+= Vivian
+
+Gold collected
+= Toplanan altın
+
+Mana collected
+= Toplanan mana
+
+Kopeks
+= Kapik
+
+Body parts
+= Vücut parçaları
+
+Bad luck
+= Kötü şans
+
+Ivan
+= Ivan
+
+Body bonus
+= Beden bonusu
+
+Mind bonus
+= Zihin bonusu
+
+Fate bonus
+= Kader bonusu
+
+Campaign money
+= Senaryo parası
+
+Single mission money
+= Tek görev parası
+
+Campaign mission
+= Senaryo görevi
+
+Single mission
+= Tek görev
+
+Campaign: weapons
+= Senaryo: silahlar
+
+Campaign: cars
+= Senaryo: arabalar
+
+Ramming
+= Çarpma
+
+Single mission: weapons
+= Tek görev: silahlar
+
+Single mission: cars
+= Tek görev: arabalar
+
+Game screen: experience, level and perk points
+= Oyun ekranı: deneyim, seviye ve avantaj puanları
+
+PlayerStateSave.sav from AppData\\Local\\HighMoon\\Saved\\SaveGames. Experience, level and perk points. Close the game first.
+= AppData\Local\HighMoon\Saved\SaveGames içindeki PlayerStateSave.sav. Deneyim, seviye ve avantaj puanları. Önce oyunu kapat.
+
+Game screen: coins and race totals
+= Oyun ekranı: para ve yarış toplamları
+
+GameProgression.sav from AppData\\Local\\3DClouds\\FF\\Saved\\SaveGames. Coins and race totals. Close the game first.
+= AppData\Local\3DClouds\FF\Saved\SaveGames içindeki GameProgression.sav. Para ve yarış toplamları. Önce oyunu kapat.
+
+Game screen: money, slingshot ammo and every upgrade level
+= Oyun ekranı: para, sapan cephanesi ve tüm geliştirme seviyeleri
+
+SaveData1 (one file per slot) from AppData\\LocalLow\\7Levels\\Jet Kave Adventure\\<id>. Money, slingshot ammo and every upgrade level. Close the game first.
+= AppData\LocalLow\7Levels\Jet Kave Adventure\<id> içindeki SaveData1 (slot başına bir dosya). Para, sapan cephanesi ve tüm geliştirme seviyeleri. Önce oyunu kapat.
+
+Game screen: fame, crystals, the gear levels of every hero and the starting bonuses
+= Oyun ekranı: ün, kristaller, her kahramanın ekipman seviyeleri ve başlangıç bonusları
+
+game_data.json from AppData\\LocalLow\\Tortuga Team\\Knights. Fame, crystals, the gear levels of every hero and the starting bonuses. Close the game first.
+= AppData\LocalLow\Tortuga Team\Knights içindeki game_data.json. Ün, kristaller, her kahramanın ekipman seviyeleri ve başlangıç bonusları. Önce oyunu kapat.
+
+Game screen: coins, Hubert's gold and house upgrades
+= Oyun ekranı: para, Hubert'ın altını ve ev geliştirmeleri
+
+VillageData.ltu (one file per profile) from <install folder>\\Lucky Tower Ultimate_Data\\StreamingAssets\\SaveFiles\\CloudFiles\\PROFILE_ONE. Coins, Hubert's gold and house upgrades. Close the game first.
+= <install folder>\Lucky Tower Ultimate_Data\StreamingAssets\SaveFiles\CloudFiles\PROFILE_ONE içindeki VillageData.ltu (profil başına bir dosya). Para, Hubert'ın altını ve ev geliştirmeleri. Önce oyunu kapat.
+
+Game screen: coins and totals
+= Oyun ekranı: para ve toplamlar
+
+save_1.dat (one file per slot) from AppData\\Roaming\\MonsterOutbreak\\saves. Coins and totals. Close the game first.
+= AppData\Roaming\MonsterOutbreak\saves içindeki save_1.dat (slot başına bir dosya). Para ve toplamlar. Önce oyunu kapat.
+
+Game screen: coins, experience, stash boxes and enemies killed
+= Oyun ekranı: para, deneyim, depo kutuları ve öldürülen düşmanlar
+
+PlayerProfile.sav from AppData\\Local\\TowerOfGuns2\\Saved\\SaveGames. Coins, experience, stash boxes and enemies killed. Close the game first.
+= AppData\Local\TowerOfGuns2\Saved\SaveGames içindeki PlayerProfile.sav. Para, deneyim, depo kutuları ve öldürülen düşmanlar. Önce oyunu kapat.
+
+Game screen: money, parts, kills and deaths
+= Oyun ekranı: para, parçalar, öldürmeler ve ölümler
+
+pfSaveData from AppData\\LocalLow\\titolovesyou\\PIGFACE. Money, parts, kills and deaths. Close the game first.
+= AppData\LocalLow\titolovesyou\PIGFACE içindeki pfSaveData. Para, parçalar, öldürmeler ve ölümler. Önce oyunu kapat.
+
+Game screen: shiny objects, golden spatulas, socks and health
+= Oyun ekranı: parlak nesneler, altın spatulalar, çoraplar ve can
+
+Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks and health. Close the game first.
+= AppData\Local\Pineapple\Saved\SaveGames içindeki Slot1.sav (slot başına bir dosya). Parlak nesneler, altın spatulalar, çoraplar ve can. Önce oyunu kapat.
+
+Game screen: jelly, gold doubloons and maximum health
+= Oyun ekranı: jöle, altın dublonlar ve azami can
+
+Slot0.sav (one file per slot) from AppData\\Local\\CosmicShake\\Saved\\SaveGames\\<id>. Jelly, gold doubloons and maximum health. Close the game first.
+= AppData\Local\CosmicShake\Saved\SaveGames\<id> içindeki Slot0.sav (slot başına bir dosya). Jöle, altın dublonlar ve azami can. Önce oyunu kapat.
+
+Game screen: coins, health, score, shards, upgrade levels and Fritzy's magic
+= Oyun ekranı: para, can, puan, parçalar, geliştirme seviyeleri ve Fritzy'nin büyüsü
+
+savegame.bpm from AppData\\LocalLow\\Causal Bit Games Inc_\\Battle Princess Madelyn\\BattlePrincessMadelyn. Coins, health, score, shards, upgrade levels and Fritzy's magic. Close the game first.
+= AppData\LocalLow\Causal Bit Games Inc_\Battle Princess Madelyn\BattlePrincessMadelyn içindeki savegame.bpm. Para, can, puan, parçalar, geliştirme seviyeleri ve Fritzy'nin büyüsü. Önce oyunu kapat.
+
+Game screen: gold, mana, health, magic, base attack and totals
+= Oyun ekranı: altın, mana, can, büyü, temel saldırı ve toplamlar
+
+SaveSlot0.sav (one file per slot) from AppData\\Local\\TheVagrant\\Saved\\SaveGames. Gold, mana, health, magic, base attack and totals. Close the game first.
+= AppData\Local\TheVagrant\Saved\SaveGames içindeki SaveSlot0.sav (slot başına bir dosya). Altın, mana, can, büyü, temel saldırı ve toplamlar. Önce oyunu kapat.
+
+Game screen: coins, experience, level and the result of every event
+= Oyun ekranı: para, deneyim, seviye ve her etkinliğin sonucu
+
+save0.dat from AppData\\LocalLow\\Playrise Digital\\Table Top Racing World Tour\\<id>. Coins, experience, level and the result of every event. Close the game first.
+= AppData\LocalLow\Playrise Digital\Table Top Racing World Tour\<id> içindeki save0.dat. Para, deneyim, seviye ve her etkinliğin sonucu. Önce oyunu kapat.
+
+Game screen: kopeks, body parts, bad luck, bonuses, reputation and items
+= Oyun ekranı: kapik, vücut parçaları, kötü şans, bonuslar, itibar ve eşyalar
+
+saveslot_<id>.dat (one file per slot) from AppData\\LocalLow\\Breadcrumbs\\Yaga\\save_data. Kopeks, body parts, bad luck, bonuses, reputation and items. Close the game first.
+= AppData\LocalLow\Breadcrumbs\Yaga\save_data içindeki saveslot_<id>.dat (slot başına bir dosya). Kapik, vücut parçaları, kötü şans, bonuslar, itibar ve eşyalar. Önce oyunu kapat.
+
+Game screen: carrots, radishes and power cells
+= Oyun ekranı: havuç, turp ve güç hücreleri
+
+Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes and power cells. Close the game first.
+= AppData\Local\MailMole\Saved\SaveGames içindeki Slot 1 - Gold.sav (slot başına bir dosya). Havuç, turp ve güç hücreleri. Önce oyunu kapat.
+
+Game screen: lives, campaign score and every statistic
+= Oyun ekranı: can hakkı, senaryo puanı ve tüm istatistikler
+
+udata.dat from Steam\\userdata\\<account>\\25700\\remote. Lives, campaign score and every statistic. Close the game first.
+= Steam\userdata\<account>\25700\remote içindeki udata.dat. Can hakkı, senaryo puanı ve tüm istatistikler. Önce oyunu kapat.
+
+Game screen: light bits, and the level, experience and skill points of every character
+= Oyun ekranı: ışık parçaları ve her karakterin seviyesi, deneyimi ve yetenek puanı
+
+utl.sav from AppData\\LocalLow\\Grumpyface Studios\\Unleash the Light. Light bits, and the level, experience and skill points of every character. Close the game first.
+= AppData\LocalLow\Grumpyface Studios\Unleash the Light içindeki utl.sav. Işık parçaları ve her karakterin seviyesi, deneyimi ve yetenek puanı. Önce oyunu kapat.
+
+Game screen: money and statistics
+= Oyun ekranı: para ve istatistikler
+
+completesave.cfg (one file per slot) from Steam\\userdata\\<account>\\2477340\\remote. Money and statistics. Close the game first.
+= Steam\userdata\<account>\2477340\remote içindeki completesave.cfg (slot başına bir dosya). Para ve istatistikler. Önce oyunu kapat.
+
+Game screen: money, the next mission, and the weapon and car upgrades
+= Oyun ekranı: para, sıradaki görev, silah ve araba geliştirmeleri
+
+StorInfo.sav from Documents\\ZombieDriverHD. Money, the next mission, and the weapon and car upgrades. Close the game first.
+= Documents\ZombieDriverHD içindeki StorInfo.sav. Para, sıradaki görev, silah ve araba geliştirmeleri. Önce oyunu kapat.
+
+Game screen: the best coins, best score and tries of every episode
+= Oyun ekranı: her bölümün en çok parası, en iyi puanı ve deneme sayısı
+
+savegame.sav from AppData\\Roaming\\Neighbours back From Hell. The best coins, best score and tries of every episode. Close the game first.
+= AppData\Roaming\Neighbours back From Hell içindeki savegame.sav. Her bölümün en çok parası, en iyi puanı ve deneme sayısı. Önce oyunu kapat.
+
+Game screen: funds, and the fitness, skill, missions and morale of every crew member
+= Oyun ekranı: bütçe ve her ekip üyesinin kondisyonu, becerisi, görevleri ve morali
+
+rescue2013savegame01.save (one file per slot) from AppData\\LocalLow\\rondomedia GmbH\\Rescue2013\\Save. Funds, and the fitness, skill, missions and morale of every crew member. Close the game first.
+= AppData\LocalLow\rondomedia GmbH\Rescue2013\Save içindeki rescue2013savegame01.save (slot başına bir dosya). Bütçe ve her ekip üyesinin kondisyonu, becerisi, görevleri ve morali. Önce oyunu kapat.
+
+Hired
+= İşe alındı
+
 # data/games, indies 3
 
 <name>.gd (one file per slot) from AppData\\LocalLow\\Algorock\\Startup Panic. Cash, trait points, contract points and the skills of every employee. Close the game first.

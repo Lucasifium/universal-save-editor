@@ -747,6 +747,338 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Cerca di nuovo nei dischi
 
+# data/games, indies 4
+
+Armor shards
+= Frammenti di armatura
+
+Weapon shards
+= Frammenti di arma
+
+Fritzy
+= Fritzy
+
+Maximum magic
+= Magia massima
+
+Current save
+= Salvataggio attuale
+
+Start of the mission
+= Inizio della missione
+
+Money from expeditions
+= Denaro dalle spedizioni
+
+Races driven
+= Gare disputate
+
+Races won
+= Gare vinte
+
+Quick races won
+= Gare veloci vinte
+
+Championships won
+= Campionati vinti
+
+Gadgets used
+= Gadget usati
+
+Sack
+= Sacca
+
+Armor level
+= Livello armatura
+
+Gadget level
+= Livello gadget
+
+Hat level
+= Livello cappello
+
+Starting bonuses
+= Bonus iniziali
+
+Coins in the bank
+= Monete in banca
+
+Coins with the mayor
+= Monete dal sindaco
+
+Hubert's gold
+= Oro di Hubert
+
+House level
+= Livello casa
+
+Statue level
+= Livello statua
+
+Attic level
+= Livello soffitta
+
+Cellar level
+= Livello cantina
+
+Campaign score
+= Punteggio campagna
+
+Carrots
+= Carote
+
+Radishes
+= Ravanelli
+
+Power cells
+= Celle energetiche
+
+Highest wave
+= Ondata più alta
+
+Waves completed
+= Ondate completate
+
+Monsters killed
+= Mostri uccisi
+
+Structures built
+= Strutture costruite
+
+Items gathered
+= Oggetti raccolti
+
+Stash boxes bought
+= Casse deposito acquistate
+
+Episodes
+= Episodi
+
+Best coins
+= Monete migliori
+
+Times solved
+= Volte risolto
+
+Times perfect
+= Volte perfetto
+
+Adhesive
+= Adesivo
+
+Jelly
+= Gelatina
+
+Gold doubloons
+= Dobloni d'oro
+
+Shiny objects
+= Oggetti luccicanti
+
+Golden spatulas
+= Spatole d'oro
+
+Socks
+= Calzini
+
+Light bits
+= Frammenti di luce
+
+Characters, save slot 1
+= Personaggi, salvataggio 1
+
+Characters, save slot 2
+= Personaggi, salvataggio 2
+
+Characters, save slot 3
+= Personaggi, salvataggio 3
+
+Vivian
+= Vivian
+
+Gold collected
+= Oro raccolto
+
+Mana collected
+= Mana raccolto
+
+Kopeks
+= Copechi
+
+Body parts
+= Parti del corpo
+
+Bad luck
+= Sfortuna
+
+Ivan
+= Ivan
+
+Body bonus
+= Bonus corpo
+
+Mind bonus
+= Bonus mente
+
+Fate bonus
+= Bonus fato
+
+Campaign money
+= Denaro campagna
+
+Single mission money
+= Denaro missione singola
+
+Campaign mission
+= Missione campagna
+
+Single mission
+= Missione singola
+
+Campaign: weapons
+= Campagna: armi
+
+Campaign: cars
+= Campagna: auto
+
+Ramming
+= Speronamento
+
+Single mission: weapons
+= Missione singola: armi
+
+Single mission: cars
+= Missione singola: auto
+
+Game screen: experience, level and perk points
+= Schermata di gioco: esperienza, livello e punti vantaggio
+
+PlayerStateSave.sav from AppData\\Local\\HighMoon\\Saved\\SaveGames. Experience, level and perk points. Close the game first.
+= PlayerStateSave.sav da AppData\Local\HighMoon\Saved\SaveGames. Esperienza, livello e punti vantaggio. Chiudi prima il gioco.
+
+Game screen: coins and race totals
+= Schermata di gioco: monete e totali delle gare
+
+GameProgression.sav from AppData\\Local\\3DClouds\\FF\\Saved\\SaveGames. Coins and race totals. Close the game first.
+= GameProgression.sav da AppData\Local\3DClouds\FF\Saved\SaveGames. Monete e totali delle gare. Chiudi prima il gioco.
+
+Game screen: money, slingshot ammo and every upgrade level
+= Schermata di gioco: denaro, munizioni della fionda e tutti i livelli dei potenziamenti
+
+SaveData1 (one file per slot) from AppData\\LocalLow\\7Levels\\Jet Kave Adventure\\<id>. Money, slingshot ammo and every upgrade level. Close the game first.
+= SaveData1 (un file per slot) da AppData\LocalLow\7Levels\Jet Kave Adventure\<id>. Denaro, munizioni della fionda e tutti i livelli dei potenziamenti. Chiudi prima il gioco.
+
+Game screen: fame, crystals, the gear levels of every hero and the starting bonuses
+= Schermata di gioco: fama, cristalli, i livelli dell'equipaggiamento di ogni eroe e i bonus iniziali
+
+game_data.json from AppData\\LocalLow\\Tortuga Team\\Knights. Fame, crystals, the gear levels of every hero and the starting bonuses. Close the game first.
+= game_data.json da AppData\LocalLow\Tortuga Team\Knights. Fama, cristalli, i livelli dell'equipaggiamento di ogni eroe e i bonus iniziali. Chiudi prima il gioco.
+
+Game screen: coins, Hubert's gold and house upgrades
+= Schermata di gioco: monete, oro di Hubert e potenziamenti della casa
+
+VillageData.ltu (one file per profile) from <install folder>\\Lucky Tower Ultimate_Data\\StreamingAssets\\SaveFiles\\CloudFiles\\PROFILE_ONE. Coins, Hubert's gold and house upgrades. Close the game first.
+= VillageData.ltu (un file per profilo) da <install folder>\Lucky Tower Ultimate_Data\StreamingAssets\SaveFiles\CloudFiles\PROFILE_ONE. Monete, oro di Hubert e potenziamenti della casa. Chiudi prima il gioco.
+
+Game screen: coins and totals
+= Schermata di gioco: monete e totali
+
+save_1.dat (one file per slot) from AppData\\Roaming\\MonsterOutbreak\\saves. Coins and totals. Close the game first.
+= save_1.dat (un file per slot) da AppData\Roaming\MonsterOutbreak\saves. Monete e totali. Chiudi prima il gioco.
+
+Game screen: coins, experience, stash boxes and enemies killed
+= Schermata di gioco: monete, esperienza, casse deposito e nemici uccisi
+
+PlayerProfile.sav from AppData\\Local\\TowerOfGuns2\\Saved\\SaveGames. Coins, experience, stash boxes and enemies killed. Close the game first.
+= PlayerProfile.sav da AppData\Local\TowerOfGuns2\Saved\SaveGames. Monete, esperienza, casse deposito e nemici uccisi. Chiudi prima il gioco.
+
+Game screen: money, parts, kills and deaths
+= Schermata di gioco: denaro, parti, uccisioni e morti
+
+pfSaveData from AppData\\LocalLow\\titolovesyou\\PIGFACE. Money, parts, kills and deaths. Close the game first.
+= pfSaveData da AppData\LocalLow\titolovesyou\PIGFACE. Denaro, parti, uccisioni e morti. Chiudi prima il gioco.
+
+Game screen: shiny objects, golden spatulas, socks and health
+= Schermata di gioco: oggetti luccicanti, spatole d'oro, calzini e salute
+
+Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks and health. Close the game first.
+= Slot1.sav (un file per slot) da AppData\Local\Pineapple\Saved\SaveGames. Oggetti luccicanti, spatole d'oro, calzini e salute. Chiudi prima il gioco.
+
+Game screen: jelly, gold doubloons and maximum health
+= Schermata di gioco: gelatina, dobloni d'oro e salute massima
+
+Slot0.sav (one file per slot) from AppData\\Local\\CosmicShake\\Saved\\SaveGames\\<id>. Jelly, gold doubloons and maximum health. Close the game first.
+= Slot0.sav (un file per slot) da AppData\Local\CosmicShake\Saved\SaveGames\<id>. Gelatina, dobloni d'oro e salute massima. Chiudi prima il gioco.
+
+Game screen: coins, health, score, shards, upgrade levels and Fritzy's magic
+= Schermata di gioco: monete, salute, punteggio, frammenti, livelli dei potenziamenti e magia di Fritzy
+
+savegame.bpm from AppData\\LocalLow\\Causal Bit Games Inc_\\Battle Princess Madelyn\\BattlePrincessMadelyn. Coins, health, score, shards, upgrade levels and Fritzy's magic. Close the game first.
+= savegame.bpm da AppData\LocalLow\Causal Bit Games Inc_\Battle Princess Madelyn\BattlePrincessMadelyn. Monete, salute, punteggio, frammenti, livelli dei potenziamenti e magia di Fritzy. Chiudi prima il gioco.
+
+Game screen: gold, mana, health, magic, base attack and totals
+= Schermata di gioco: oro, mana, salute, magia, attacco base e totali
+
+SaveSlot0.sav (one file per slot) from AppData\\Local\\TheVagrant\\Saved\\SaveGames. Gold, mana, health, magic, base attack and totals. Close the game first.
+= SaveSlot0.sav (un file per slot) da AppData\Local\TheVagrant\Saved\SaveGames. Oro, mana, salute, magia, attacco base e totali. Chiudi prima il gioco.
+
+Game screen: coins, experience, level and the result of every event
+= Schermata di gioco: monete, esperienza, livello e il risultato di ogni evento
+
+save0.dat from AppData\\LocalLow\\Playrise Digital\\Table Top Racing World Tour\\<id>. Coins, experience, level and the result of every event. Close the game first.
+= save0.dat da AppData\LocalLow\Playrise Digital\Table Top Racing World Tour\<id>. Monete, esperienza, livello e il risultato di ogni evento. Chiudi prima il gioco.
+
+Game screen: kopeks, body parts, bad luck, bonuses, reputation and items
+= Schermata di gioco: copechi, parti del corpo, sfortuna, bonus, reputazione e oggetti
+
+saveslot_<id>.dat (one file per slot) from AppData\\LocalLow\\Breadcrumbs\\Yaga\\save_data. Kopeks, body parts, bad luck, bonuses, reputation and items. Close the game first.
+= saveslot_<id>.dat (un file per slot) da AppData\LocalLow\Breadcrumbs\Yaga\save_data. Copechi, parti del corpo, sfortuna, bonus, reputazione e oggetti. Chiudi prima il gioco.
+
+Game screen: carrots, radishes and power cells
+= Schermata di gioco: carote, ravanelli e celle energetiche
+
+Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes and power cells. Close the game first.
+= Slot 1 - Gold.sav (un file per slot) da AppData\Local\MailMole\Saved\SaveGames. Carote, ravanelli e celle energetiche. Chiudi prima il gioco.
+
+Game screen: lives, campaign score and every statistic
+= Schermata di gioco: vite, punteggio campagna e tutte le statistiche
+
+udata.dat from Steam\\userdata\\<account>\\25700\\remote. Lives, campaign score and every statistic. Close the game first.
+= udata.dat da Steam\userdata\<account>\25700\remote. Vite, punteggio campagna e tutte le statistiche. Chiudi prima il gioco.
+
+Game screen: light bits, and the level, experience and skill points of every character
+= Schermata di gioco: frammenti di luce, e livello, esperienza e punti abilità di ogni personaggio
+
+utl.sav from AppData\\LocalLow\\Grumpyface Studios\\Unleash the Light. Light bits, and the level, experience and skill points of every character. Close the game first.
+= utl.sav da AppData\LocalLow\Grumpyface Studios\Unleash the Light. Frammenti di luce, e livello, esperienza e punti abilità di ogni personaggio. Chiudi prima il gioco.
+
+Game screen: money and statistics
+= Schermata di gioco: denaro e statistiche
+
+completesave.cfg (one file per slot) from Steam\\userdata\\<account>\\2477340\\remote. Money and statistics. Close the game first.
+= completesave.cfg (un file per slot) da Steam\userdata\<account>\2477340\remote. Denaro e statistiche. Chiudi prima il gioco.
+
+Game screen: money, the next mission, and the weapon and car upgrades
+= Schermata di gioco: denaro, la prossima missione e i potenziamenti di armi e auto
+
+StorInfo.sav from Documents\\ZombieDriverHD. Money, the next mission, and the weapon and car upgrades. Close the game first.
+= StorInfo.sav da Documents\ZombieDriverHD. Denaro, la prossima missione e i potenziamenti di armi e auto. Chiudi prima il gioco.
+
+Game screen: the best coins, best score and tries of every episode
+= Schermata di gioco: le monete migliori, il punteggio migliore e i tentativi di ogni episodio
+
+savegame.sav from AppData\\Roaming\\Neighbours back From Hell. The best coins, best score and tries of every episode. Close the game first.
+= savegame.sav da AppData\Roaming\Neighbours back From Hell. Le monete migliori, il punteggio migliore e i tentativi di ogni episodio. Chiudi prima il gioco.
+
+Game screen: funds, and the fitness, skill, missions and morale of every crew member
+= Schermata di gioco: fondi, e forma fisica, abilità, missioni e morale di ogni membro della squadra
+
+rescue2013savegame01.save (one file per slot) from AppData\\LocalLow\\rondomedia GmbH\\Rescue2013\\Save. Funds, and the fitness, skill, missions and morale of every crew member. Close the game first.
+= rescue2013savegame01.save (un file per slot) da AppData\LocalLow\rondomedia GmbH\Rescue2013\Save. Fondi, e forma fisica, abilità, missioni e morale di ogni membro della squadra. Chiudi prima il gioco.
+
+Hired
+= Assunto
+
 # data/games, indies 3
 
 <name>.gd (one file per slot) from AppData\\LocalLow\\Algorock\\Startup Panic. Cash, trait points, contract points and the skills of every employee. Close the game first.

@@ -747,6 +747,338 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# data/games, indies 4
+
+Armor shards
+= 방어구 조각
+
+Weapon shards
+= 무기 조각
+
+Fritzy
+= Fritzy
+
+Maximum magic
+= 최대 마력
+
+Current save
+= 현재 저장
+
+Start of the mission
+= 임무 시작 시점
+
+Money from expeditions
+= 탐험으로 번 돈
+
+Races driven
+= 참가한 경주
+
+Races won
+= 이긴 경주
+
+Quick races won
+= 이긴 빠른 경주
+
+Championships won
+= 이긴 챔피언십
+
+Gadgets used
+= 사용한 장치
+
+Sack
+= 자루
+
+Armor level
+= 방어구 레벨
+
+Gadget level
+= 장치 레벨
+
+Hat level
+= 모자 레벨
+
+Starting bonuses
+= 시작 보너스
+
+Coins in the bank
+= 은행의 동전
+
+Coins with the mayor
+= 시장이 가진 동전
+
+Hubert's gold
+= Hubert의 골드
+
+House level
+= 집 레벨
+
+Statue level
+= 조각상 레벨
+
+Attic level
+= 다락방 레벨
+
+Cellar level
+= 지하실 레벨
+
+Campaign score
+= 캠페인 점수
+
+Carrots
+= 당근
+
+Radishes
+= 무
+
+Power cells
+= 파워 셀
+
+Highest wave
+= 최고 웨이브
+
+Waves completed
+= 완료한 웨이브
+
+Monsters killed
+= 처치한 몬스터
+
+Structures built
+= 지은 구조물
+
+Items gathered
+= 모은 아이템
+
+Stash boxes bought
+= 구매한 보관 상자
+
+Episodes
+= 에피소드
+
+Best coins
+= 최고 동전
+
+Times solved
+= 해결 횟수
+
+Times perfect
+= 완벽 횟수
+
+Adhesive
+= 접착제
+
+Jelly
+= 젤리
+
+Gold doubloons
+= 금화 더블룬
+
+Shiny objects
+= 반짝이는 물건
+
+Golden spatulas
+= 황금 뒤집개
+
+Socks
+= 양말
+
+Light bits
+= 빛 조각
+
+Characters, save slot 1
+= 캐릭터, 저장 슬롯 1
+
+Characters, save slot 2
+= 캐릭터, 저장 슬롯 2
+
+Characters, save slot 3
+= 캐릭터, 저장 슬롯 3
+
+Vivian
+= Vivian
+
+Gold collected
+= 모은 골드
+
+Mana collected
+= 모은 마나
+
+Kopeks
+= 코페이카
+
+Body parts
+= 신체 부위
+
+Bad luck
+= 불운
+
+Ivan
+= 이반
+
+Body bonus
+= 육체 보너스
+
+Mind bonus
+= 정신 보너스
+
+Fate bonus
+= 운명 보너스
+
+Campaign money
+= 캠페인 돈
+
+Single mission money
+= 단일 임무 돈
+
+Campaign mission
+= 캠페인 임무
+
+Single mission
+= 단일 임무
+
+Campaign: weapons
+= 캠페인: 무기
+
+Campaign: cars
+= 캠페인: 차량
+
+Ramming
+= 들이받기
+
+Single mission: weapons
+= 단일 임무: 무기
+
+Single mission: cars
+= 단일 임무: 차량
+
+Game screen: experience, level and perk points
+= 게임 화면: 경험치, 레벨, 퍽 포인트
+
+PlayerStateSave.sav from AppData\\Local\\HighMoon\\Saved\\SaveGames. Experience, level and perk points. Close the game first.
+= AppData\Local\HighMoon\Saved\SaveGames의 PlayerStateSave.sav. 경험치, 레벨, 퍽 포인트. 먼저 게임을 종료하세요.
+
+Game screen: coins and race totals
+= 게임 화면: 동전과 경주 합계
+
+GameProgression.sav from AppData\\Local\\3DClouds\\FF\\Saved\\SaveGames. Coins and race totals. Close the game first.
+= AppData\Local\3DClouds\FF\Saved\SaveGames의 GameProgression.sav. 동전과 경주 합계. 먼저 게임을 종료하세요.
+
+Game screen: money, slingshot ammo and every upgrade level
+= 게임 화면: 돈, 새총 탄약과 모든 강화 레벨
+
+SaveData1 (one file per slot) from AppData\\LocalLow\\7Levels\\Jet Kave Adventure\\<id>. Money, slingshot ammo and every upgrade level. Close the game first.
+= AppData\LocalLow\7Levels\Jet Kave Adventure\<id>의 SaveData1(슬롯마다 파일 하나). 돈, 새총 탄약과 모든 강화 레벨. 먼저 게임을 종료하세요.
+
+Game screen: fame, crystals, the gear levels of every hero and the starting bonuses
+= 게임 화면: 명성, 수정, 영웅별 장비 레벨과 시작 보너스
+
+game_data.json from AppData\\LocalLow\\Tortuga Team\\Knights. Fame, crystals, the gear levels of every hero and the starting bonuses. Close the game first.
+= AppData\LocalLow\Tortuga Team\Knights의 game_data.json. 명성, 수정, 영웅별 장비 레벨과 시작 보너스. 먼저 게임을 종료하세요.
+
+Game screen: coins, Hubert's gold and house upgrades
+= 게임 화면: 동전, Hubert의 골드와 집 강화
+
+VillageData.ltu (one file per profile) from <install folder>\\Lucky Tower Ultimate_Data\\StreamingAssets\\SaveFiles\\CloudFiles\\PROFILE_ONE. Coins, Hubert's gold and house upgrades. Close the game first.
+= <install folder>\Lucky Tower Ultimate_Data\StreamingAssets\SaveFiles\CloudFiles\PROFILE_ONE의 VillageData.ltu(프로필마다 파일 하나). 동전, Hubert의 골드와 집 강화. 먼저 게임을 종료하세요.
+
+Game screen: coins and totals
+= 게임 화면: 동전과 합계
+
+save_1.dat (one file per slot) from AppData\\Roaming\\MonsterOutbreak\\saves. Coins and totals. Close the game first.
+= AppData\Roaming\MonsterOutbreak\saves의 save_1.dat(슬롯마다 파일 하나). 동전과 합계. 먼저 게임을 종료하세요.
+
+Game screen: coins, experience, stash boxes and enemies killed
+= 게임 화면: 동전, 경험치, 보관 상자와 처치한 적
+
+PlayerProfile.sav from AppData\\Local\\TowerOfGuns2\\Saved\\SaveGames. Coins, experience, stash boxes and enemies killed. Close the game first.
+= AppData\Local\TowerOfGuns2\Saved\SaveGames의 PlayerProfile.sav. 동전, 경험치, 보관 상자와 처치한 적. 먼저 게임을 종료하세요.
+
+Game screen: money, parts, kills and deaths
+= 게임 화면: 돈, 부품, 처치 수와 사망 수
+
+pfSaveData from AppData\\LocalLow\\titolovesyou\\PIGFACE. Money, parts, kills and deaths. Close the game first.
+= AppData\LocalLow\titolovesyou\PIGFACE의 pfSaveData. 돈, 부품, 처치 수와 사망 수. 먼저 게임을 종료하세요.
+
+Game screen: shiny objects, golden spatulas, socks and health
+= 게임 화면: 반짝이는 물건, 황금 뒤집개, 양말과 체력
+
+Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks and health. Close the game first.
+= AppData\Local\Pineapple\Saved\SaveGames의 Slot1.sav(슬롯마다 파일 하나). 반짝이는 물건, 황금 뒤집개, 양말과 체력. 먼저 게임을 종료하세요.
+
+Game screen: jelly, gold doubloons and maximum health
+= 게임 화면: 젤리, 금화 더블룬과 최대 체력
+
+Slot0.sav (one file per slot) from AppData\\Local\\CosmicShake\\Saved\\SaveGames\\<id>. Jelly, gold doubloons and maximum health. Close the game first.
+= AppData\Local\CosmicShake\Saved\SaveGames\<id>의 Slot0.sav(슬롯마다 파일 하나). 젤리, 금화 더블룬과 최대 체력. 먼저 게임을 종료하세요.
+
+Game screen: coins, health, score, shards, upgrade levels and Fritzy's magic
+= 게임 화면: 동전, 체력, 점수, 조각, 강화 레벨과 Fritzy의 마력
+
+savegame.bpm from AppData\\LocalLow\\Causal Bit Games Inc_\\Battle Princess Madelyn\\BattlePrincessMadelyn. Coins, health, score, shards, upgrade levels and Fritzy's magic. Close the game first.
+= AppData\LocalLow\Causal Bit Games Inc_\Battle Princess Madelyn\BattlePrincessMadelyn의 savegame.bpm. 동전, 체력, 점수, 조각, 강화 레벨과 Fritzy의 마력. 먼저 게임을 종료하세요.
+
+Game screen: gold, mana, health, magic, base attack and totals
+= 게임 화면: 골드, 마나, 체력, 마력, 기본 공격력과 합계
+
+SaveSlot0.sav (one file per slot) from AppData\\Local\\TheVagrant\\Saved\\SaveGames. Gold, mana, health, magic, base attack and totals. Close the game first.
+= AppData\Local\TheVagrant\Saved\SaveGames의 SaveSlot0.sav(슬롯마다 파일 하나). 골드, 마나, 체력, 마력, 기본 공격력과 합계. 먼저 게임을 종료하세요.
+
+Game screen: coins, experience, level and the result of every event
+= 게임 화면: 동전, 경험치, 레벨과 이벤트별 결과
+
+save0.dat from AppData\\LocalLow\\Playrise Digital\\Table Top Racing World Tour\\<id>. Coins, experience, level and the result of every event. Close the game first.
+= AppData\LocalLow\Playrise Digital\Table Top Racing World Tour\<id>의 save0.dat. 동전, 경험치, 레벨과 이벤트별 결과. 먼저 게임을 종료하세요.
+
+Game screen: kopeks, body parts, bad luck, bonuses, reputation and items
+= 게임 화면: 코페이카, 신체 부위, 불운, 보너스, 평판과 아이템
+
+saveslot_<id>.dat (one file per slot) from AppData\\LocalLow\\Breadcrumbs\\Yaga\\save_data. Kopeks, body parts, bad luck, bonuses, reputation and items. Close the game first.
+= AppData\LocalLow\Breadcrumbs\Yaga\save_data의 saveslot_<id>.dat(슬롯마다 파일 하나). 코페이카, 신체 부위, 불운, 보너스, 평판과 아이템. 먼저 게임을 종료하세요.
+
+Game screen: carrots, radishes and power cells
+= 게임 화면: 당근, 무와 파워 셀
+
+Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes and power cells. Close the game first.
+= AppData\Local\MailMole\Saved\SaveGames의 Slot 1 - Gold.sav(슬롯마다 파일 하나). 당근, 무와 파워 셀. 먼저 게임을 종료하세요.
+
+Game screen: lives, campaign score and every statistic
+= 게임 화면: 목숨, 캠페인 점수와 모든 통계
+
+udata.dat from Steam\\userdata\\<account>\\25700\\remote. Lives, campaign score and every statistic. Close the game first.
+= Steam\userdata\<account>\25700\remote의 udata.dat. 목숨, 캠페인 점수와 모든 통계. 먼저 게임을 종료하세요.
+
+Game screen: light bits, and the level, experience and skill points of every character
+= 게임 화면: 빛 조각과 캐릭터별 레벨, 경험치, 기술 포인트
+
+utl.sav from AppData\\LocalLow\\Grumpyface Studios\\Unleash the Light. Light bits, and the level, experience and skill points of every character. Close the game first.
+= AppData\LocalLow\Grumpyface Studios\Unleash the Light의 utl.sav. 빛 조각과 캐릭터별 레벨, 경험치, 기술 포인트. 먼저 게임을 종료하세요.
+
+Game screen: money and statistics
+= 게임 화면: 돈과 통계
+
+completesave.cfg (one file per slot) from Steam\\userdata\\<account>\\2477340\\remote. Money and statistics. Close the game first.
+= Steam\userdata\<account>\2477340\remote의 completesave.cfg(슬롯마다 파일 하나). 돈과 통계. 먼저 게임을 종료하세요.
+
+Game screen: money, the next mission, and the weapon and car upgrades
+= 게임 화면: 돈, 다음 임무, 무기와 차량 강화
+
+StorInfo.sav from Documents\\ZombieDriverHD. Money, the next mission, and the weapon and car upgrades. Close the game first.
+= Documents\ZombieDriverHD의 StorInfo.sav. 돈, 다음 임무, 무기와 차량 강화. 먼저 게임을 종료하세요.
+
+Game screen: the best coins, best score and tries of every episode
+= 게임 화면: 에피소드별 최고 동전, 최고 점수와 시도 횟수
+
+savegame.sav from AppData\\Roaming\\Neighbours back From Hell. The best coins, best score and tries of every episode. Close the game first.
+= AppData\Roaming\Neighbours back From Hell의 savegame.sav. 에피소드별 최고 동전, 최고 점수와 시도 횟수. 먼저 게임을 종료하세요.
+
+Game screen: funds, and the fitness, skill, missions and morale of every crew member
+= 게임 화면: 자금과 대원별 체력, 기술, 임무 수, 사기
+
+rescue2013savegame01.save (one file per slot) from AppData\\LocalLow\\rondomedia GmbH\\Rescue2013\\Save. Funds, and the fitness, skill, missions and morale of every crew member. Close the game first.
+= AppData\LocalLow\rondomedia GmbH\Rescue2013\Save의 rescue2013savegame01.save(슬롯마다 파일 하나). 자금과 대원별 체력, 기술, 임무 수, 사기. 먼저 게임을 종료하세요.
+
+Hired
+= 고용됨
+
 # data/games, indies 3
 
 <name>.gd (one file per slot) from AppData\\LocalLow\\Algorock\\Startup Panic. Cash, trait points, contract points and the skills of every employee. Close the game first.

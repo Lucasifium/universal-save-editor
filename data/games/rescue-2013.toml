@@ -1,0 +1,21 @@
+name = "Rescue 2013: Everyday Heroes"
+tab = "Station"
+accent = [220, 50, 40]
+kind = ".NET BinaryFormatter (SaveGame)"
+markers = ["/_data/=?type=funds/funds", "/_data/=?type=character/fitnesslevel"]
+subtitle = 'rescue2013savegame01.save (one file per slot) from AppData\LocalLow\rondomedia GmbH\Rescue2013\Save. Funds, and the fitness, skill, missions and morale of every crew member. Close the game first.'
+tiles = [
+    ["Funds", "/_data/=?type=funds/funds"],
+]
+
+[[tables]]
+title = "Crew"
+path = "/_data/*?type=character"
+name = ["/id"]
+cols = [
+    ["Fitness", "/fitnesslevel"],
+    ["Skill", "/skilllevel"],
+    ["Missions", "/missioncount"],
+    ["Morale", "/morale"],
+    ["Hired", "/ishired"],
+]

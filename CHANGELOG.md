@@ -101,6 +101,27 @@
 - Scrapnaut: new screen for health, hunger, oxygen and points to spend.
 - Shadow Warrior 3: new screen for health and ammunition.
 - Startup Panic: new screen for cash, trait and contract points and employee skills.
+- Evil West: new screen for experience, level and perk points.
+- Fast & Furious Spy Racers: Rise of SH1FT3R: new screen for coins and race totals.
+- Jet Kave Adventure: new screen for money, slingshot ammo and upgrade levels.
+- Knights of Braveland: new screen for fame, crystals, hero gear levels and starting bonuses.
+- Lucky Tower Ultimate: new screen for coins, Hubert's gold and house upgrades.
+- Monster Outbreak: new screen for coins and totals.
+- MOTHERGUNSHIP: new screen for coins, experience and stash boxes.
+- PIGFACE: new screen for money and parts.
+- SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated: new screen for shiny objects, golden spatulas, socks and health.
+- SpongeBob SquarePants: The Cosmic Shake: new screen for jelly, gold doubloons and maximum health.
+- Battle Princess Madelyn: new screen for coins, shards, upgrade levels and Fritzy's magic.
+- The Vagrant: new screen for gold, mana, health, magic and base attack.
+- Table Top Racing: World Tour: new screen for coins, experience, level and event results.
+- Yaga: new screen for kopeks, body parts, reputation and items.
+- Mail Mole: new screen for carrots, radishes and power cells.
+- Madballs in Babo: Invasion: new screen for lives, campaign score and statistics.
+- Steven Universe: Unleash the Light: new screen for light bits and character levels.
+- Expeditions: A MudRunner Game: new screen for money and statistics.
+- Zombie Driver HD: new screen for money, missions, weapon and car upgrades.
+- Neighbours back From Hell: new screen for the results of every episode.
+- Rescue 2013: Everyday Heroes: new screen for funds and crew skills.
 - Persona 5 Royal: add Personas to Joker's empty slots and register any Persona in the compendium. Skill, weapon, gun and accessory names now match the game.
 - Persona 4 Golden: edit the party's levels, stats and skills, Social Link ranks and the compendium, and add new Personas. Setting a level sets its experience too.
 - Persona 3 Reload: edit items, difficulty, Personas and their skills, party stats and the compendium. Episode Aigis saves open too. Ken and Koromaru are no longer swapped.
