@@ -211,7 +211,7 @@ pub mod pdx;
 pub mod pdxbin;
 pub mod pdx_player;
 mod rimworld;
-mod oni;
+pub(crate) mod oni;
 pub mod oni_map;
 pub mod owlcat;
 pub(crate) mod ree;
@@ -553,6 +553,7 @@ pub mod gdt;
 pub mod starbound;
 pub mod subnautica;
 pub mod enshrouded;
+pub mod ark;
 pub mod astroneer;
 pub mod dyson_sphere;
 pub mod terraria;
@@ -2042,6 +2043,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if subnautica::looks(d) {
         if let Ok(t) = subnautica::parse(d) {
+            return Some(t);
+        }
+    }
+    if ark::looks(d) {
+        if let Ok(t) = ark::parse(d) {
             return Some(t);
         }
     }
