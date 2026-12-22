@@ -1,0 +1,31 @@
+name = "18 Wheels of Steel: Convoy"
+tab = "Driver"
+accent = [60, 130, 200]
+kind = "SCS truck simulator save"
+markers = ["/game_actor/money", "/game_actor/points", "/game_actor/convoy_distance"]
+subtitle = '''save1.sii (one file per slot) from Documents\18 WoS Convoy\save. Money, points and totals. Close the game first.'''
+tiles = [
+    ["Money", "/game_actor/money"],
+    ["Points", "/game_actor/points"],
+    ["Deliveries", "/game_actor/job_delivered"],
+]
+
+[[sections]]
+title = "Driver"
+rows = [
+    ["Money", "/game_actor/money"],
+    ["Points", "/game_actor/points"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Deliveries", "/game_actor/job_delivered"],
+    ["Hired drivers", "/game_actor/hired_drivers"],
+    ["Distance with cargo", "/game_actor/hauled_distance"],
+    ["Distance driven", "/game_actor/drive_distance"],
+    ["Distance in a convoy", "/game_actor/convoy_distance"],
+    ["Income from deliveries", "/game_actor/total_job_income"],
+    ["Fines paid", "/game_actor/total_fine_amount"],
+    ["Emergency calls", "/game_actor/call911_count"],
+]

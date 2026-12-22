@@ -1,0 +1,16 @@
+name = "Bright Memory: Infinite"
+tab = "Shelia"
+accent = [70, 140, 210]
+kind = "Unreal Engine save (BMI_Save_C)"
+markers = ["/Skill_YuXi_Number", "/ID1_MaxAmmo"]
+subtitle = '''BMI_Save.sav from %LOCALAPPDATA%\BrightMemoryInfinite\Saved\SaveGames. Reliquaries for upgrades, and spare rounds for every gun. Close the game first.'''
+tiles = [["Reliquaries", "/Skill_YuXi_Number"]]
+
+[[sections]]
+title = "Ammo"
+rows = [
+    ["Weapon 1, spare rounds", "/ID1_MaxAmmo"],
+    ["Weapon 2, spare rounds", "/ID2_MaxAmmo"],
+    ["Weapon 3, spare rounds", "/ID3_MaxAmmo"],
+    ["Weapon 4, spare rounds", "/ID4_MaxAmmo"],
+]

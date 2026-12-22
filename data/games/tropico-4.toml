@@ -1,0 +1,10 @@
+name = "Tropico 4"
+tab = "Island"
+accent = [230, 160, 60]
+kind = "Tropico 4 save"
+markers = ["/Treasury"]
+subtitle = '''<name>.sav (one file per slot) from %APPDATA%\Tropico 4\users. The treasury and the Swiss bank account. Close the game first.'''
+tiles = [
+    ["Treasury", "/Treasury"],
+    ["Swiss bank account", "/Swiss bank account"],
+]

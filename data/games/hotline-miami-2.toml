@@ -1,0 +1,17 @@
+name = "Hotline Miami 2"
+tab = "Scenes"
+accent = [230, 60, 140]
+kind = "Hotline Miami 2 save"
+markers = ["/Scenes"]
+subtitle = '''savedata.vfs from Documents\My Games\HotlineMiami2. The scenes you can play, on normal and on hard, and your high scores. Close the game first.'''
+
+[[tables]]
+title = "Scenes"
+path = "/Scenes"
+name = ["/Scene"]
+cols = [
+    ["Unlocked", "/Unlocked"],
+    ["Unlocked on hard", "/Unlocked on hard"],
+    ["High score", "/High score"],
+    ["High score on hard", "/High score on hard"],
+]

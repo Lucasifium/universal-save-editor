@@ -1,0 +1,9 @@
+name = "River Tails: Stronger Together"
+tab = "Progress"
+accent = [90, 180, 160]
+kind = "JSON"
+markers = ["/_radishValue", "/_unlockedSkinsGUIds"]
+subtitle = '''RiverTails_save.sav from AppData\LocalLow\Kid Onion Studio\River Tails - Stronger Together. The radishes you spend on outfits. Close the game first.'''
+tiles = [
+    ["Radishes", "/_radishValue"],
+]

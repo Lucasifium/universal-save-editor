@@ -1,0 +1,10 @@
+name = "Wall World"
+tab = "Robospider"
+accent = [200, 100, 60]
+kind = "Odin Serializer data"
+markers = ["/Profile/DustQuantity", "/Profile/BoughtRelics"]
+subtitle = '0SGP.save from Documents\Alawar\WallWorld\Saves. Dust and keys. Close the game first.'
+tiles = [
+    ["Dust", "/Profile/DustQuantity"],
+    ["Keys", "/Profile/KeyQuantity"],
+]

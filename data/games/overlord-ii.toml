@@ -1,0 +1,9 @@
+name = "Overlord II"
+tab = "Overlord"
+accent = [60, 130, 160]
+kind = "Overlord II save"
+markers = ["/Gold"]
+subtitle = '''slot1.osg (one file per slot) from Documents\My Games\Overlord II. The gold in the tower. Close the game first.'''
+tiles = [
+    ["Gold", "/Gold"],
+]

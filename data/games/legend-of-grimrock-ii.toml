@@ -1,0 +1,46 @@
+name = "Legend of Grimrock II"
+tab = "Party"
+accent = [90, 140, 110]
+kind = "Legend of Grimrock II save"
+markers = ["/Party/0/Strength"]
+subtitle = '''savegame01.sav (one file per slot) from Documents\Almost Human\Legend of Grimrock 2. Each champion's health, energy, food, stats and skills. Close the game first.'''
+
+[[tables]]
+title = "Party"
+path = "/Party"
+name = ["/Name"]
+cols = [
+    ["Class", "/Class"],
+    ["Health", "/Health"],
+    ["Maximum health", "/Maximum health"],
+    ["Energy", "/Energy"],
+    ["Maximum energy", "/Maximum energy"],
+    ["Strength", "/Strength"],
+    ["Dexterity", "/Dexterity"],
+    ["Vitality", "/Vitality"],
+    ["Willpower", "/Willpower"],
+    ["Food", "/Food"],
+]
+
+[[tables]]
+title = "Skills"
+path = "/Party"
+name = ["/Name"]
+cols = [
+    ["Alchemy", "/Skills/alchemy"],
+    ["Athletics", "/Skills/athletics"],
+    ["Concentration", "/Skills/concentration"],
+    ["Light weapons", "/Skills/light_weapons"],
+    ["Heavy weapons", "/Skills/heavy_weapons"],
+    ["Missile weapons", "/Skills/missile_weapons"],
+    ["Throwing", "/Skills/throwing"],
+    ["Firearms", "/Skills/firearms"],
+    ["Accuracy", "/Skills/accuracy"],
+    ["Critical", "/Skills/critical"],
+    ["Armors", "/Skills/armors"],
+    ["Dodge", "/Skills/dodge"],
+    ["Fire magic", "/Skills/fire_magic"],
+    ["Air magic", "/Skills/air_magic"],
+    ["Earth magic", "/Skills/earth_magic"],
+    ["Water magic", "/Skills/water_magic"],
+]
