@@ -747,6 +747,80 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+# ARK: Survival Evolved
+
+ARK: Survival Evolved
+= ARK: Survival Evolved
+
+Base game
+= Jeu de base
+
+Creatures
+= Créatures
+
+Engram points
+= Points d'engramme
+
+Engrams
+= Engrammes
+
+Every engram is learned.
+= Tous les engrammes sont appris.
+
+Imprint (%)
+= Imprégnation (%)
+
+Learn every engram
+= Apprendre tous les engrammes
+
+Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
+= Apprend tous les engrammes qui s'achètent avec des points, pour toutes les cartes. Les engrammes Tek viennent toujours des boss.
+
+Level {0}, {1} points
+= Niveau {0}, {1} points
+
+Levels put into each stat. Your level stays the same. LocalPlayer.arkprofile keeps its own copy, used when you respawn.
+= Niveaux mis dans chaque caractéristique. Votre niveau ne change pas. LocalPlayer.arkprofile garde sa propre copie, utilisée à la réapparition.
+
+Levels put into each stat. Your level stays the same. The world file has its own copy for as long as you're alive there.
+= Niveaux mis dans chaque caractéristique. Votre niveau ne change pas. Le fichier du monde a sa propre copie tant que vous y êtes en vie.
+
+New items go to {0}.
+= Les nouveaux objets vont à {0}.
+
+Nothing matches the filter.
+= Rien ne correspond au filtre.
+
+Raises every stack of wood, thatch, metal, hide and other plain materials to the game's stack size, in your inventory and in storage. Single pieces, Element and boss tributes are left alone.
+= Remplit chaque pile de bois, chaume, métal, peau et autres matériaux simples jusqu'à la taille de pile du jeu, dans votre inventaire et dans les coffres. Les pièces seules, l'Élément et les tributs de boss ne changent pas.
+
+Survivors
+= Survivants
+
+Tamed creatures
+= Créatures apprivoisées
+
+Tamed levels
+= Niveaux après apprivoisement
+
+Tick the ones to learn. They cost no points.
+= Cochez ceux à apprendre. Ils ne coûtent aucun point.
+
+Wild levels
+= Niveaux sauvages
+
+box or item name
+= nom du coffre ou de l'objet
+
+creature name
+= nom de la créature
+
+engram name
+= nom de l'engramme
+
+{0} learned
+= {0} appris
+
 # src/game_ui/astroneer.rs
 
 Full stacks

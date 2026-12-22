@@ -747,6 +747,80 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# ARK: Survival Evolved
+
+ARK: Survival Evolved
+= ARK: Survival Evolved
+
+Base game
+= Базовая игра
+
+Creatures
+= Существа
+
+Engram points
+= Очки энграмм
+
+Engrams
+= Энграммы
+
+Every engram is learned.
+= Все энграммы изучены.
+
+Imprint (%)
+= Импринтинг (%)
+
+Learn every engram
+= Изучить все энграммы
+
+Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
+= Изучает все энграммы, которые покупаются за очки, для всех карт. Тек-энграммы по-прежнему дают боссы.
+
+Level {0}, {1} points
+= Уровень {0}, очки: {1}
+
+Levels put into each stat. Your level stays the same. LocalPlayer.arkprofile keeps its own copy, used when you respawn.
+= Уровни, вложенные в каждую характеристику. Ваш уровень не меняется. В LocalPlayer.arkprofile хранится своя копия, она действует при возрождении.
+
+Levels put into each stat. Your level stays the same. The world file has its own copy for as long as you're alive there.
+= Уровни, вложенные в каждую характеристику. Ваш уровень не меняется. Пока вы живы в этом мире, в его файле есть своя копия.
+
+New items go to {0}.
+= Новые предметы получит {0}.
+
+Nothing matches the filter.
+= Ничего не подходит под фильтр.
+
+Raises every stack of wood, thatch, metal, hide and other plain materials to the game's stack size, in your inventory and in storage. Single pieces, Element and boss tributes are left alone.
+= Доводит каждую стопку дерева, соломы, металла, шкур и других обычных материалов до размера стопки в игре, в инвентаре и в хранилищах. Одиночные предметы, Элемент и подношения боссам не меняются.
+
+Survivors
+= Выжившие
+
+Tamed creatures
+= Прирученные существа
+
+Tamed levels
+= Уровни после приручения
+
+Tick the ones to learn. They cost no points.
+= Отметьте те, что нужно изучить. Очки не тратятся.
+
+Wild levels
+= Дикие уровни
+
+box or item name
+= название ящика или предмета
+
+creature name
+= название существа
+
+engram name
+= название энграммы
+
+{0} learned
+= Изучено: {0}
+
 # src/game_ui/astroneer.rs
 
 Full stacks

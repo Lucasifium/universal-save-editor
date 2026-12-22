@@ -747,6 +747,80 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# ARK: Survival Evolved
+
+ARK: Survival Evolved
+= ARK: Survival Evolved
+
+Base game
+= 基本ゲーム
+
+Creatures
+= 生物
+
+Engram points
+= エングラムポイント
+
+Engrams
+= エングラム
+
+Every engram is learned.
+= すべてのエングラムを習得済みです。
+
+Imprint (%)
+= 刷り込み (%)
+
+Learn every engram
+= すべてのエングラムを習得
+
+Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
+= ポイントで習得するエングラムを全マップ分すべて習得します。Tekエングラムはこれまでどおりボスから入手します。
+
+Level {0}, {1} points
+= レベル{0}、{1}ポイント
+
+Levels put into each stat. Your level stays the same. LocalPlayer.arkprofile keeps its own copy, used when you respawn.
+= 各能力に割り振ったレベルです。自分のレベルは変わりません。LocalPlayer.arkprofileにも別に記録があり、リスポーン時に使われます。
+
+Levels put into each stat. Your level stays the same. The world file has its own copy for as long as you're alive there.
+= 各能力に割り振ったレベルです。自分のレベルは変わりません。そのワールドで生きている間は、ワールドのファイルにも別に記録があります。
+
+New items go to {0}.
+= 新しいアイテムは{0}に入ります。
+
+Nothing matches the filter.
+= 絞り込みに一致するものがありません。
+
+Raises every stack of wood, thatch, metal, hide and other plain materials to the game's stack size, in your inventory and in storage. Single pieces, Element and boss tributes are left alone.
+= 木材、わら、金属、皮などの普通の素材を、持ち物と保管庫の両方でゲームのスタック上限まで増やします。1個だけのもの、エレメント、ボスの貢ぎ物はそのままです。
+
+Survivors
+= サバイバー
+
+Tamed creatures
+= テイムした生物
+
+Tamed levels
+= テイム後のレベル
+
+Tick the ones to learn. They cost no points.
+= 習得するものにチェックを入れてください。ポイントは使いません。
+
+Wild levels
+= 野生のレベル
+
+box or item name
+= 箱またはアイテムの名前
+
+creature name
+= 生物の名前
+
+engram name
+= エングラムの名前
+
+{0} learned
+= {0}個習得済み
+
 # src/game_ui/astroneer.rs
 
 Full stacks

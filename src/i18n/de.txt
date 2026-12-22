@@ -747,6 +747,80 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# ARK: Survival Evolved
+
+ARK: Survival Evolved
+= ARK: Survival Evolved
+
+Base game
+= Grundspiel
+
+Creatures
+= Kreaturen
+
+Engram points
+= Engrammpunkte
+
+Engrams
+= Engramme
+
+Every engram is learned.
+= Alle Engramme sind gelernt.
+
+Imprint (%)
+= Prägung (%)
+
+Learn every engram
+= Alle Engramme lernen
+
+Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
+= Lernt jedes Engramm, das man mit Punkten kauft, für alle Karten. Tek-Engramme gibt es weiterhin von Bossen.
+
+Level {0}, {1} points
+= Stufe {0}, {1} Punkte
+
+Levels put into each stat. Your level stays the same. LocalPlayer.arkprofile keeps its own copy, used when you respawn.
+= Stufen, die in jeden Wert geflossen sind. Deine eigene Stufe bleibt gleich. LocalPlayer.arkprofile hat eine eigene Kopie, die beim Wiederbeleben gilt.
+
+Levels put into each stat. Your level stays the same. The world file has its own copy for as long as you're alive there.
+= Stufen, die in jeden Wert geflossen sind. Deine eigene Stufe bleibt gleich. Die Weltdatei hat eine eigene Kopie, solange du dort am Leben bist.
+
+New items go to {0}.
+= Neue Gegenstände bekommt {0}.
+
+Nothing matches the filter.
+= Nichts passt zum Filter.
+
+Raises every stack of wood, thatch, metal, hide and other plain materials to the game's stack size, in your inventory and in storage. Single pieces, Element and boss tributes are left alone.
+= Füllt jeden Stapel Holz, Stroh, Metall, Haut und anderer einfacher Materialien auf die Stapelgröße des Spiels auf, im Inventar und im Lager. Einzelne Stücke, Element und Boss-Tribute bleiben unberührt.
+
+Survivors
+= Überlebende
+
+Tamed creatures
+= Gezähmte Kreaturen
+
+Tamed levels
+= Stufen nach der Zähmung
+
+Tick the ones to learn. They cost no points.
+= Hake an, was gelernt werden soll. Es kostet keine Punkte.
+
+Wild levels
+= Wilde Stufen
+
+box or item name
+= Kisten- oder Gegenstandsname
+
+creature name
+= Name der Kreatur
+
+engram name
+= Name des Engramms
+
+{0} learned
+= {0} gelernt
+
 # src/game_ui/astroneer.rs
 
 Full stacks

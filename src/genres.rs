@@ -13,6 +13,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("American Truck Simulator", "simulation"),
     ("Anno 1800", "strategy"),
     ("Antimatter Dimensions", "roguelike"),
+    ("ARK: Survival Evolved", "survival"),
     ("Assassin's Creed (Ubisoft Connect games)", "action"),
     ("Assassin's Creed Brotherhood", "action"),
     ("Assassin's Creed III Remastered", "action"),

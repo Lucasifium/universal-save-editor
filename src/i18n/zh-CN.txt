@@ -747,6 +747,80 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# ARK: Survival Evolved
+
+ARK: Survival Evolved
+= 方舟：生存进化
+
+Base game
+= 基础游戏
+
+Creatures
+= 生物
+
+Engram points
+= 印痕点数
+
+Engrams
+= 印痕
+
+Every engram is learned.
+= 已学会所有印痕。
+
+Imprint (%)
+= 印记 (%)
+
+Learn every engram
+= 学会所有印痕
+
+Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
+= 学会所有地图中用点数购买的印痕。泰克印痕仍需从首领处获得。
+
+Level {0}, {1} points
+= 等级 {0}，{1} 点
+
+Levels put into each stat. Your level stays the same. LocalPlayer.arkprofile keeps its own copy, used when you respawn.
+= 投入到各项属性的等级。你的等级不变。LocalPlayer.arkprofile 另有一份，重生时使用。
+
+Levels put into each stat. Your level stays the same. The world file has its own copy for as long as you're alive there.
+= 投入到各项属性的等级。你的等级不变。只要你在该世界中活着，世界文件里就另有一份。
+
+New items go to {0}.
+= 新物品会放进 {0} 的物品栏。
+
+Nothing matches the filter.
+= 没有符合筛选的内容。
+
+Raises every stack of wood, thatch, metal, hide and other plain materials to the game's stack size, in your inventory and in storage. Single pieces, Element and boss tributes are left alone.
+= 将物品栏和储物箱里的木材、茅草、金属、兽皮等普通材料补到游戏的堆叠上限。单个物品、元素和首领贡品保持不变。
+
+Survivors
+= 幸存者
+
+Tamed creatures
+= 已驯服的生物
+
+Tamed levels
+= 驯服后的等级
+
+Tick the ones to learn. They cost no points.
+= 勾选要学会的印痕，不消耗点数。
+
+Wild levels
+= 野生等级
+
+box or item name
+= 箱子或物品名称
+
+creature name
+= 生物名称
+
+engram name
+= 印痕名称
+
+{0} learned
+= 已学会 {0} 个
+
 # src/game_ui/astroneer.rs
 
 Full stacks

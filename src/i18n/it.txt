@@ -747,6 +747,80 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Cerca di nuovo nei dischi
 
+# ARK: Survival Evolved
+
+ARK: Survival Evolved
+= ARK: Survival Evolved
+
+Base game
+= Gioco base
+
+Creatures
+= Creature
+
+Engram points
+= Punti engramma
+
+Engrams
+= Engrammi
+
+Every engram is learned.
+= Tutti gli engrammi sono stati imparati.
+
+Imprint (%)
+= Imprinting (%)
+
+Learn every engram
+= Impara tutti gli engrammi
+
+Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
+= Impara tutti gli engrammi che si comprano con i punti, per tutte le mappe. Gli engrammi Tek si ottengono ancora dai boss.
+
+Level {0}, {1} points
+= Livello {0}, {1} punti
+
+Levels put into each stat. Your level stays the same. LocalPlayer.arkprofile keeps its own copy, used when you respawn.
+= Livelli messi in ogni statistica. Il tuo livello resta uguale. LocalPlayer.arkprofile ne tiene una copia propria, usata quando rinasci.
+
+Levels put into each stat. Your level stays the same. The world file has its own copy for as long as you're alive there.
+= Livelli messi in ogni statistica. Il tuo livello resta uguale. Il file del mondo ne ha una copia propria finché sei vivo.
+
+New items go to {0}.
+= I nuovi oggetti vanno a {0}.
+
+Nothing matches the filter.
+= Nessun risultato per il filtro.
+
+Raises every stack of wood, thatch, metal, hide and other plain materials to the game's stack size, in your inventory and in storage. Single pieces, Element and boss tributes are left alone.
+= Porta ogni pila di legno, paglia, metallo, pelle e altri materiali semplici alla dimensione massima del gioco, nell'inventario e nei depositi. I pezzi singoli, l'Elemento e i tributi dei boss non cambiano.
+
+Survivors
+= Sopravvissuti
+
+Tamed creatures
+= Creature addomesticate
+
+Tamed levels
+= Livelli dopo l'addomesticamento
+
+Tick the ones to learn. They cost no points.
+= Spunta quelli da imparare. Non costano punti.
+
+Wild levels
+= Livelli selvatici
+
+box or item name
+= nome del contenitore o dell'oggetto
+
+creature name
+= nome della creatura
+
+engram name
+= nome dell'engramma
+
+{0} learned
+= {0} imparati
+
 # src/game_ui/astroneer.rs
 
 Full stacks

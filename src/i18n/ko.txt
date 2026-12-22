@@ -747,6 +747,80 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# ARK: Survival Evolved
+
+ARK: Survival Evolved
+= ARK: Survival Evolved
+
+Base game
+= 기본 게임
+
+Creatures
+= 생물
+
+Engram points
+= 엔그램 포인트
+
+Engrams
+= 엔그램
+
+Every engram is learned.
+= 모든 엔그램을 배웠습니다.
+
+Imprint (%)
+= 각인 (%)
+
+Learn every engram
+= 모든 엔그램 배우기
+
+Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
+= 포인트로 배우는 모든 맵의 엔그램을 전부 배웁니다. 테크 엔그램은 여전히 보스에게서 얻습니다.
+
+Level {0}, {1} points
+= 레벨 {0}, {1}포인트
+
+Levels put into each stat. Your level stays the same. LocalPlayer.arkprofile keeps its own copy, used when you respawn.
+= 각 능력치에 넣은 레벨입니다. 내 레벨은 그대로입니다. LocalPlayer.arkprofile에는 따로 사본이 있으며, 부활할 때 쓰입니다.
+
+Levels put into each stat. Your level stays the same. The world file has its own copy for as long as you're alive there.
+= 각 능력치에 넣은 레벨입니다. 내 레벨은 그대로입니다. 그 월드에서 살아 있는 동안에는 월드 파일에도 따로 사본이 있습니다.
+
+New items go to {0}.
+= 새 아이템은 {0}에게 들어갑니다.
+
+Nothing matches the filter.
+= 필터에 맞는 항목이 없습니다.
+
+Raises every stack of wood, thatch, metal, hide and other plain materials to the game's stack size, in your inventory and in storage. Single pieces, Element and boss tributes are left alone.
+= 나무, 짚, 금속, 가죽 등 일반 재료 묶음을 인벤토리와 보관함 모두에서 게임의 최대 묶음 수까지 채웁니다. 낱개, 엘리먼트, 보스 공물은 그대로 둡니다.
+
+Survivors
+= 생존자
+
+Tamed creatures
+= 길들인 생물
+
+Tamed levels
+= 길들인 뒤 레벨
+
+Tick the ones to learn. They cost no points.
+= 배울 엔그램을 체크하세요. 포인트는 들지 않습니다.
+
+Wild levels
+= 야생 레벨
+
+box or item name
+= 상자 또는 아이템 이름
+
+creature name
+= 생물 이름
+
+engram name
+= 엔그램 이름
+
+{0} learned
+= {0}개 배움
+
 # src/game_ui/astroneer.rs
 
 Full stacks

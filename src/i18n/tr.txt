@@ -747,6 +747,80 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# ARK: Survival Evolved
+
+ARK: Survival Evolved
+= ARK: Survival Evolved
+
+Base game
+= Ana oyun
+
+Creatures
+= Yaratıklar
+
+Engram points
+= Engram puanı
+
+Engrams
+= Engramlar
+
+Every engram is learned.
+= Bütün engramlar öğrenildi.
+
+Imprint (%)
+= Bağlanma (%)
+
+Learn every engram
+= Bütün engramları öğren
+
+Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
+= Puanla alınan bütün engramları, tüm haritalar için öğrenir. Tek engramları yine boss'lardan gelir.
+
+Level {0}, {1} points
+= Seviye {0}, {1} puan
+
+Levels put into each stat. Your level stays the same. LocalPlayer.arkprofile keeps its own copy, used when you respawn.
+= Her özelliğe verilen seviyeler. Kendi seviyen aynı kalır. LocalPlayer.arkprofile kendi kopyasını tutar, yeniden doğunca o kullanılır.
+
+Levels put into each stat. Your level stays the same. The world file has its own copy for as long as you're alive there.
+= Her özelliğe verilen seviyeler. Kendi seviyen aynı kalır. Orada hayatta olduğun sürece dünya dosyasında ayrı bir kopya bulunur.
+
+New items go to {0}.
+= Yeni eşyalar şu kişiye gider: {0}.
+
+Nothing matches the filter.
+= Filtreye uyan bir şey yok.
+
+Raises every stack of wood, thatch, metal, hide and other plain materials to the game's stack size, in your inventory and in storage. Single pieces, Element and boss tributes are left alone.
+= Envanterindeki ve depolardaki her odun, saz, metal, post ve diğer sıradan malzeme yığınını oyunun yığın sınırına çıkarır. Tek parçalara, Element'e ve boss adaklarına dokunulmaz.
+
+Survivors
+= Hayatta kalanlar
+
+Tamed creatures
+= Evcil yaratıklar
+
+Tamed levels
+= Evcilleştirme sonrası seviyeler
+
+Tick the ones to learn. They cost no points.
+= Öğrenmek istediklerini işaretle. Puan harcanmaz.
+
+Wild levels
+= Yabani seviyeler
+
+box or item name
+= kutu veya eşya adı
+
+creature name
+= yaratık adı
+
+engram name
+= engram adı
+
+{0} learned
+= {0} öğrenildi
+
 # src/game_ui/astroneer.rs
 
 Full stacks

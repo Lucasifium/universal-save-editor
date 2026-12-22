@@ -747,6 +747,80 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Procurar de novo nos discos
 
+# ARK: Survival Evolved
+
+ARK: Survival Evolved
+= ARK: Survival Evolved
+
+Base game
+= Jogo base
+
+Creatures
+= Criaturas
+
+Engram points
+= Pontos de engrama
+
+Engrams
+= Engramas
+
+Every engram is learned.
+= Todos os engramas já foram aprendidos.
+
+Imprint (%)
+= Impressão (%)
+
+Learn every engram
+= Aprender todos os engramas
+
+Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
+= Aprende todos os engramas comprados com pontos, de todos os mapas. Os engramas Tek continuam vindo dos chefes.
+
+Level {0}, {1} points
+= Nível {0}, {1} pontos
+
+Levels put into each stat. Your level stays the same. LocalPlayer.arkprofile keeps its own copy, used when you respawn.
+= Níveis colocados em cada atributo. O seu nível continua o mesmo. O LocalPlayer.arkprofile guarda uma cópia própria, usada quando você renasce.
+
+Levels put into each stat. Your level stays the same. The world file has its own copy for as long as you're alive there.
+= Níveis colocados em cada atributo. O seu nível continua o mesmo. O arquivo do mundo tem uma cópia própria enquanto você estiver vivo nele.
+
+New items go to {0}.
+= Os itens novos vão para {0}.
+
+Nothing matches the filter.
+= Nada corresponde ao filtro.
+
+Raises every stack of wood, thatch, metal, hide and other plain materials to the game's stack size, in your inventory and in storage. Single pieces, Element and boss tributes are left alone.
+= Enche cada pilha de madeira, palha, metal, pele e outros materiais comuns até o tamanho de pilha do jogo, no inventário e no armazenamento. Peças únicas, Elemento e tributos de chefes ficam como estão.
+
+Survivors
+= Sobreviventes
+
+Tamed creatures
+= Criaturas domadas
+
+Tamed levels
+= Níveis após domar
+
+Tick the ones to learn. They cost no points.
+= Marque os que quer aprender. Eles não custam pontos.
+
+Wild levels
+= Níveis selvagens
+
+box or item name
+= nome da caixa ou do item
+
+creature name
+= nome da criatura
+
+engram name
+= nome do engrama
+
+{0} learned
+= {0} aprendidos
+
 # src/game_ui/astroneer.rs
 
 Full stacks

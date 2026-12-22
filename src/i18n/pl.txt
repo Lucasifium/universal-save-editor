@@ -747,6 +747,80 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# ARK: Survival Evolved
+
+ARK: Survival Evolved
+= ARK: Survival Evolved
+
+Base game
+= Podstawowa gra
+
+Creatures
+= Stworzenia
+
+Engram points
+= Punkty engramów
+
+Engrams
+= Engramy
+
+Every engram is learned.
+= Wszystkie engramy są poznane.
+
+Imprint (%)
+= Wdrukowanie (%)
+
+Learn every engram
+= Poznaj wszystkie engramy
+
+Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
+= Poznaje każdy engram kupowany za punkty, ze wszystkich map. Engramy Tek nadal zdobywa się od bossów.
+
+Level {0}, {1} points
+= Poziom {0}, punkty: {1}
+
+Levels put into each stat. Your level stays the same. LocalPlayer.arkprofile keeps its own copy, used when you respawn.
+= Poziomy włożone w każdą statystykę. Twój poziom się nie zmienia. LocalPlayer.arkprofile ma własną kopię, używaną przy odrodzeniu.
+
+Levels put into each stat. Your level stays the same. The world file has its own copy for as long as you're alive there.
+= Poziomy włożone w każdą statystykę. Twój poziom się nie zmienia. Plik świata ma własną kopię, dopóki w nim żyjesz.
+
+New items go to {0}.
+= Nowe przedmioty trafiają do: {0}.
+
+Nothing matches the filter.
+= Nic nie pasuje do filtra.
+
+Raises every stack of wood, thatch, metal, hide and other plain materials to the game's stack size, in your inventory and in storage. Single pieces, Element and boss tributes are left alone.
+= Uzupełnia każdy stos drewna, strzechy, metalu, skór i innych zwykłych materiałów do rozmiaru stosu z gry, w ekwipunku i w magazynach. Pojedyncze sztuki, Element i daniny dla bossów pozostają bez zmian.
+
+Survivors
+= Ocalali
+
+Tamed creatures
+= Oswojone stworzenia
+
+Tamed levels
+= Poziomy po oswojeniu
+
+Tick the ones to learn. They cost no points.
+= Zaznacz te, które chcesz poznać. Nie kosztują punktów.
+
+Wild levels
+= Dzikie poziomy
+
+box or item name
+= nazwa skrzyni lub przedmiotu
+
+creature name
+= nazwa stworzenia
+
+engram name
+= nazwa engramu
+
+{0} learned
+= Poznane: {0}
+
 # src/game_ui/astroneer.rs
 
 Full stacks

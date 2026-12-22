@@ -46,6 +46,7 @@ mod octopath;
 mod palworld;
 mod enshrouded;
 mod seven_days;
+mod ark;
 mod astroneer;
 mod dyson_sphere;
 mod paradox;
@@ -206,6 +207,7 @@ pub enum Game {
     Enshrouded,
     SevenDays,
     DysonSphere,
+    Ark,
     Astroneer,
     OxygenNotIncluded,
     GreenHell,
@@ -346,6 +348,7 @@ impl Game {
             Game::Enshrouded => "Enshrouded",
             Game::SevenDays => "7 Days to Die",
             Game::DysonSphere => "Dyson Sphere Program",
+            Game::Ark => "ARK: Survival Evolved",
             Game::Astroneer => "Astroneer",
             Game::DarkestDungeon2 => "Darkest Dungeon II",
             Game::GreenHell => "Green Hell",
@@ -448,6 +451,7 @@ impl Game {
             Game::LegoBatman => crate::i18n::tx("Studs"),
             Game::PlanetCrafter => crate::i18n::tx("Terraformer"),
             Game::Satisfactory | Game::DysonSphere => crate::i18n::tx("Factory"),
+            Game::Ark => crate::i18n::tx("Survivors"),
             Game::Astroneer => crate::i18n::tx("Base"),
             Game::FfResonance => crate::i18n::tx("Party"),
             Game::Ff16 => crate::i18n::tx("Clive"),
@@ -566,6 +570,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         crate::fmt::enshrouded::KIND => Game::Enshrouded,
         crate::fmt::sdtd::KIND => Game::SevenDays,
         crate::fmt::dyson_sphere::KIND => Game::DysonSphere,
+        crate::fmt::ark::KIND | crate::fmt::ark::CHARACTER => Game::Ark,
         crate::fmt::astroneer::KIND => Game::Astroneer,
         crate::fmt::starbound::KIND_PLAYER => Game::Starbound,
         crate::fmt::fos::KIND => Game::Fallout3Nv,
@@ -983,6 +988,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Enshrouded => enshrouded::show(ui, cx),
         Game::SevenDays => seven_days::show(ui, cx),
         Game::DysonSphere => dyson_sphere::show(ui, cx),
+        Game::Ark => ark::show(ui, cx),
         Game::Astroneer => astroneer::show(ui, cx),
         Game::Subnautica if cx.get("/Player").is_some() => survival::subnautica(ui, cx),
         Game::Subnautica => dashboards::subnautica(ui, cx),
