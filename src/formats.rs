@@ -3583,6 +3583,11 @@ fn peel_xor(data: &[u8], json: &JsonOnce) -> Option<(u8, Vec<u8>)> {
         if k == 0 {
             continue;
         }
+        // The start tells for most files, without going through all of a big one.
+        let start: Vec<u8> = data.iter().take(4096).map(|b| b ^ k).collect();
+        if std::str::from_utf8(&start).is_err_and(|e| e.error_len().is_some()) {
+            continue;
+        }
         let plain: Vec<u8> = data.iter().map(|b| b ^ k).collect();
         let Ok(text) = std::str::from_utf8(&plain) else { continue };
         let t = text.trim();
