@@ -1,0 +1,45 @@
+name = "Neighbours back From Hell"
+tab = "Woody"
+accent = [100, 170, 90]
+kind = ".NET BinaryFormatter (SaveGameData)"
+markers = ["/levelStats", "/PlayerName", "/completedTutorials", "/HasWatchedIntro"]
+subtitle = 'savegame.sav from AppData\Roaming\Neighbours back From Hell. The best coins, best score and tries of every episode. Close the game first.'
+
+[[tables]]
+title = "Episodes"
+path = "/levelStats"
+name = ["/_levelName"]
+cols = [
+    ["Best coins", "/_maxCoinsAchieved"],
+    ["Best score", "/_maxScoreAchieved"],
+    ["Times played", "/_timesPlayed"],
+    ["Times solved", "/_timesSolved"],
+    ["Times perfect", "/_timesPerfect"],
+]
+names = [
+    ["level_peep", "Peep"],
+    ["level_sofa", "Sofa"],
+    ["level_mail", "Mail"],
+    ["level_pie", "Pie"],
+    ["level_piano", "Piano"],
+    ["level_bath", "Bath"],
+    ["level_art", "Art"],
+    ["level_suntan", "Suntan"],
+    ["level_barbecue", "Barbecue"],
+    ["level_fitness", "Fitness"],
+    ["level_DIY", "DIY"],
+    ["level_aboard", "Aboard"],
+    ["level_covert", "Covert"],
+    ["level_occupied", "Occupied"],
+    ["level_gong", "Gong"],
+    ["level_fucius", "Fucius"],
+    ["level_shot", "Shot"],
+    ["level_darling", "Darling"],
+    ["level_clouds", "Clouds"],
+    ["level_ambition", "Ambition"],
+    ["level_enlightenment", "Enlightenment"],
+    ["level_overboard", "Overboard"],
+    ["level_action", "Action"],
+    ["level_eaten", "Eaten"],
+    ["level_panic", "Panic"],
+]

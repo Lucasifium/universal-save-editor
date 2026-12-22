@@ -1,0 +1,50 @@
+name = "TowerFall Ascension"
+tab = "Unlocks"
+accent = [220, 170, 60]
+kind = "XML"
+markers = ["/SaveData/Unlocks/TowerForge", "/SaveData/Quest/Towers", "/SaveData/Stats"]
+subtitle = "tf_saveData from the game's install folder. The towers and archers you unlocked, the Quest and Dark World records and your totals. Close the game first."
+
+[[sections]]
+title = "Unlocked"
+rows = [
+    ["Sunken City", "/SaveData/Unlocks/SunkenCity"],
+    ["Moonstone", "/SaveData/Unlocks/Moonstone"],
+    ["TowerForge", "/SaveData/Unlocks/TowerForge"],
+    ["Ascension", "/SaveData/Unlocks/Ascension"],
+    ["GunnStyle", "/SaveData/Unlocks/GunnStyle"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Arrows shot", "/SaveData/Stats/ArrowsShot"],
+    ["Arrows caught", "/SaveData/Stats/ArrowsCaught"],
+    ["Arrows collected", "/SaveData/Stats/ArrowsCollected"],
+    ["Jumps", "/SaveData/Stats/Jumps"],
+    ["Dodges", "/SaveData/Stats/Dodges"],
+]
+
+[[tables]]
+title = "Quest towers"
+path = "/SaveData/Quest/Towers/QuestTowerStats"
+cols = [
+    ["Shown", "/Revealed"],
+    ["Normal", "/CompletedNormal"],
+    ["Hardcore", "/CompletedHardcore"],
+    ["No deaths", "/CompletedNoDeaths"],
+    ["Attempts", "/TotalAttempts"],
+    ["Deaths", "/TotalDeaths"],
+]
+
+[[tables]]
+title = "Dark World towers"
+path = "/SaveData/DarkWorld/Towers/DarkWorldTowerStats"
+cols = [
+    ["Shown", "/Revealed"],
+    ["Normal", "/CompletedNormal"],
+    ["Hardcore", "/CompletedHardcore"],
+    ["Legendary", "/CompletedLegendary"],
+    ["Attempts", "/Attempts"],
+    ["Deaths", "/Deaths"],
+]

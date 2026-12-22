@@ -1,0 +1,73 @@
+name = "DYSMANTLE"
+tab = "Survivor"
+accent = [120, 160, 90]
+kind = "XML"
+markers = ["/root/array/=?@id=PLAYER_STATE/node/=?@id=material_storage", "/root/array/=?@id=PLAYER_STATE/node/=?@id=num_skills_to_pick/@value"]
+subtitle = 'profile.save from AppData\Roaming\10tons\DYSMANTLE\save\0. Level, experience, skills to pick and every material in storage. There is one folder per slot. Close the game first.'
+tiles = [
+    ["Level", "/root/array/=?@id=PLAYER_STATE/node/=?@id=experience_level/@value"],
+    ["Experience", "/root/array/=?@id=PLAYER_STATE/node/=?@id=experience_points/@value"],
+    ["Skills to pick", "/root/array/=?@id=PLAYER_STATE/node/=?@id=num_skills_to_pick/@value"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Hit points", "/root/array/=?@id=PLAYER_STATE/node/=?@id=hit_points/@value"],
+    ["Enemies killed", "/root/array/=?@id=PLAYER_STATE/node/=?@id=num_enemies_killed/@value"],
+    ["Deaths", "/root/array/=?@id=PLAYER_STATE/node/=?@id=num_times_died/@value"],
+]
+
+[[lists]]
+title = "Materials in storage"
+path = "/root/array/=?@id=PLAYER_STATE/node/=?@id=material_storage"
+shape = "map"
+names = [
+    ["@PLANTS", "Plants"],
+    ["@SCRAP_METAL", "Scrap metal"],
+    ["@CERAMICS", "Ceramics"],
+    ["@TOMATO", "Tomato"],
+    ["@SCRAP_FABRIC", "Scrap fabric"],
+    ["@PLASTICS", "Plastics"],
+    ["@IRON", "Iron"],
+    ["@TOMB_ORB", "Tomb orb"],
+    ["@SCRAP_ELECTRONICS", "Scrap electronics"],
+    ["@BERRIES", "Berries"],
+    ["@BONE", "Bone"],
+    ["@HIDE", "Hide"],
+    ["@MEAT", "Meat"],
+    ["@EGG", "Egg"],
+    ["@SPICES", "Spices"],
+    ["@WHEAT", "Wheat"],
+    ["@MUSHROOM_BROWN", "Brown mushroom"],
+    ["@MUSHROOM_RED", "Red mushroom"],
+    ["@FISH_A", "Fish A"],
+    ["@FISH_B", "Fish B"],
+    ["@POTATO", "Potato"],
+    ["@ONION", "Onion"],
+    ["@RUBBER", "Rubber"],
+    ["@CORN", "Corn"],
+    ["@FABRIC", "Fabric"],
+    ["@LETTUCE", "Lettuce"],
+    ["@CARROT", "Carrot"],
+    ["@ELECTRONICS", "Electronics"],
+    ["@STEEL", "Steel"],
+    ["@FISH_C", "Fish C"],
+    ["@MUSHROOM_WHITE", "White mushroom"],
+    ["@SCRAP_WOOD", "Scrap wood"],
+    ["@WOOD", "Wood"],
+    ["@MANA_BEAD", "Mana bead"],
+    ["@LUMBER", "Lumber"],
+    ["@CURED_LEATHER", "Cured leather"],
+    ["@STONE", "Stone"],
+    ["@CPU", "CPU"],
+    ["@FISH_E", "Fish E"],
+    ["@FISH_D", "Fish D"],
+    ["@TITANIUM", "Titanium"],
+    ["@CACTUS", "Cactus"],
+    ["@BRICKS", "Bricks"],
+    ["@MANA_CHUNK", "Mana chunk"],
+    ["@MANA_SHARD", "Mana shard"],
+    ["@RICE", "Rice"],
+    ["@FUEL_CELL", "Fuel cell"],
+]

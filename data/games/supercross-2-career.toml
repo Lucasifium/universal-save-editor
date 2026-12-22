@@ -1,0 +1,10 @@
+name = "Monster Energy Supercross - The Official Videogame 2 (career)"
+tab = "Career"
+accent = [90, 190, 70]
+kind = "Unreal Engine save (CareerSaveGame)"
+markers = ["/CareerManager/Reputation", "/CareerManager/Experience"]
+subtitle = 'Career.sav from AppData\Local\supercross2\Saved\SaveGames. Reputation and experience. Close the game first.'
+tiles = [
+    ["Reputation", "/CareerManager/Reputation"],
+    ["Experience", "/CareerManager/Experience"],
+]

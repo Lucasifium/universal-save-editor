@@ -1,0 +1,22 @@
+name = "Monster Outbreak"
+tab = "Hunter"
+accent = [140, 90, 200]
+kind = "Godot binary save (store_var)"
+markers = ["/player_data/coins", "/player_data/progress_data/highest_reached_wave", "/player_data/progress_data/total_structure_build"]
+subtitle = 'save_1.dat (one file per slot) from AppData\Roaming\MonsterOutbreak\saves. Coins and totals. Close the game first.'
+tiles = [
+    ["Coins", "/player_data/coins"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Coins collected", "/player_data/progress_data/total_coins_collected"],
+    ["Highest wave", "/player_data/progress_data/highest_reached_wave"],
+    ["Waves completed", "/player_data/progress_data/total_wave_completed"],
+    ["Monsters killed", "/player_data/progress_data/total_monster_kill"],
+    ["Bosses beaten", "/player_data/progress_data/total_boss_kill"],
+    ["Structures built", "/player_data/progress_data/total_structure_build"],
+    ["Items gathered", "/player_data/progress_data/total_item_gathered"],
+    ["Deaths", "/player_data/progress_data/death_count"],
+]

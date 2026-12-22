@@ -1,0 +1,47 @@
+name = "Cat Quest II"
+tab = "Heroes"
+accent = [230, 150, 60]
+kind = ".NET BinaryFormatter (SavedGame)"
+markers = ["/catEquipment", "/dogEquipment", "/gold"]
+subtitle = 'save_file1.dat (one file per slot) from Documents\Cat Quest II. Level, experience, gold, New Game+ and the levels of the gear and spells both heroes have on. Close the game first.'
+tiles = [
+    ["Level", "/level"],
+    ["Experience", "/exp"],
+    ["Gold", "/gold"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Dungeons cleared", "/dungeonsCleared"],
+    ["Final quest completed", "/isFinalQuestCompleted"],
+    ["New Game+ level", "/newGamePlusLevel"],
+]
+
+[[tables]]
+title = "Cat's equipment"
+path = "/catEquipment"
+cols = [
+    ["Level", "/level"],
+]
+
+[[tables]]
+title = "Dog's equipment"
+path = "/dogEquipment"
+cols = [
+    ["Level", "/level"],
+]
+
+[[tables]]
+title = "Cat's spells"
+path = "/catSpells"
+cols = [
+    ["Level", "/level"],
+]
+
+[[tables]]
+title = "Dog's spells"
+path = "/dogSpells"
+cols = [
+    ["Level", "/level"],
+]
