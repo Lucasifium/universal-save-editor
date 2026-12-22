@@ -3,6 +3,12 @@
 pub mod adventure_creator;
 pub mod bedrock_db;
 pub mod balatro_cards;
+pub mod brotato_names;
+pub mod noita_names;
+pub mod deadcells_names;
+pub mod hxbit;
+pub mod rogue2_names;
+pub mod vampire_names;
 pub mod spire_ids;
 pub mod bethesda;
 pub mod borderlands;
@@ -94,6 +100,10 @@ pub mod cookieclicker;
 pub mod cotl;
 pub mod hotlinemiami;
 pub mod looseson;
+pub mod laxjson;
+pub mod keyvalues;
+pub mod packed;
+pub mod xorguess;
 pub mod shifted;
 pub mod ddda;
 pub mod ftl;
@@ -465,6 +475,7 @@ pub mod cairn;
 pub mod rgg;
 pub mod yakuza0;
 pub mod kiwami;
+pub mod yakuza7_items;
 pub mod yakuza_old;
 pub mod ishin;
 pub mod ffxv;
@@ -816,6 +827,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if es2::looks(d) {
         if let Some(t) = es2::parse(d) {
+            return Some(t);
+        }
+    }
+    if deadcells::looks_chunks(d) {
+        if let Some(t) = deadcells::parse(d) {
             return Some(t);
         }
     }
@@ -2235,7 +2251,15 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
         "toml" => return tomlf::parse(text).ok(),
         _ => {}
     }
-    godot_text::parse(text).or_else(|| ini::parse(text, ext).ok())
+    if let Some(doc) = godot_text::parse(text) {
+        return Some(doc);
+    }
+    if t.starts_with(['{', '[', '/']) {
+        if let Some(doc) = laxjson::parse(text) {
+            return Some(doc);
+        }
+    }
+    ini::parse(text, ext).ok().or_else(|| keyvalues::parse(text))
 }
 
 /// Windows-1252 byte to character (older Paradox and Bethesda text).

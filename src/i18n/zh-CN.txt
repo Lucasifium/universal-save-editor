@@ -747,6 +747,421 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
+
+Unlock every blueprint found
+= 解锁所有已找到的蓝图
+
+Pays off the blueprints already handed to the Collector, and adds no others.
+= 付清已交给收藏家的蓝图，不会添加其他蓝图。
+
+Unlock every blueprint
+= 解锁所有蓝图
+
+Every weapon, skill, mutation, aspect, outfit, head and upgrade. Those from an expansion need that expansion installed.
+= 所有武器、技能、变异、面相、服装、头部和升级。来自扩展的内容需要安装该扩展。
+
+Handed in. Cells put in so far: {0}
+= 已上交。目前投入的细胞：{0}
+
+A ticked blueprint is paid off, so the item turns up in runs. Outfits and heads can be worn at the Tailor.
+= 勾选的蓝图已付清，对应物品会在流程中出现。服装和头部可在裁缝处更换。
+
+Finish the Legendary Forge
+= 完成传奇熔炉
+
+Puts in the cells for all three qualities: 500, 3,000 and 10,000.
+= 投入全部三种品质所需的细胞：500、3,000 和 10,000。
+
+Legendary Forge
+= 传奇熔炉
+
+Cells for quality {0}
+= 品质 {0} 的细胞
+
+Each quality has to be full before the next one can be raised.
+= 每种品质填满后才能提升下一种。
+
+Unlock all of Boss Rush
+= 解锁全部 Boss Rush
+
+Opens every Boss Rush stage and every part of its statue.
+= 开放 Boss Rush 的所有阶段和雕像的所有部件。
+
+Boss Rush
+= Boss Rush
+
+Stages unlocked: {0} of {1}
+= 已解锁阶段：{0}/{1}
+
+Statue parts unlocked: {0} of {1}
+= 已解锁雕像部件：{0}/{1}
+
+Stage {0}
+= 阶段 {0}
+
+Gold for the next run
+= 下一局的金币
+
+Boss Stem Cells active
+= 已激活的 Boss 干细胞
+
+Runs won
+= 通关次数
+
+Next run
+= 下一局
+
+Runs won in a row
+= 连续通关次数
+
+Outfit
+= 服装
+
+Gold is what the Gold Reserves upgrade carried over from the last run. Boss Stem Cells set the difficulty, so activate only as many as you own.
+= 金币是 Gold Reserves 升级从上一局保留下来的数量。Boss 干细胞决定难度，激活数量不要超过拥有的数量。
+
+Runes and Boss Stem Cells
+= 符文和 Boss 干细胞
+
+Boss Stem Cells
+= Boss 干细胞
+
+Runes open new paths between biomes. Each Boss Stem Cell makes one more difficulty available.
+= 符文会打开生态群系之间的新路线。每个 Boss 干细胞会多开放一个难度。
+
+Get every rune
+= 获得所有符文
+
+All the runes and the Training Room key. Boss Stem Cells are left as they are.
+= 所有符文和训练室钥匙。Boss 干细胞保持不变。
+
+Most gold in a run
+= 单局最多金币
+
+Most cells in a run
+= 单局最多细胞
+
+Cells earned
+= 获得的细胞
+
+Cells spent
+= 花费的细胞
+
+Cells lost
+= 失去的细胞
+
+Flasks used
+= 使用的药瓶
+
+Curses survived
+= 熬过的诅咒
+
+Teleports used
+= 使用传送次数
+
+Cursed chests opened
+= 打开的诅咒宝箱
+
+Daily runs won
+= 每日挑战通关次数
+
+Timed doors reached
+= 及时到达的限时门
+
+No-hit doors reached
+= 到达的无伤门
+
+HP Regeneration
+= 生命再生
+
+Life Steal
+= 生命窃取
+
+Melee Damage
+= 近战伤害
+
+Ranged Damage
+= 远程伤害
+
+Elemental Damage
+= 元素伤害
+
+Attack Speed
+= 攻击速度
+
+Crit Chance
+= 暴击率
+
+Engineering
+= 工程学
+
+Range
+= 范围
+
+Bagged materials
+= 袋中的材料
+
+These are the stats before the bonuses a weapon class or an item works out during a wave.
+= 这是未计入武器类别或物品在波次中产生的加成的属性。
+
+Danger levels
+= 危险等级
+
+Unlock Danger 5 for every character
+= 为所有角色解锁危险 5
+
+Every character in the save can be played on any Danger level, on every map listed for them.
+= 存档中的每个角色都能在其列出的所有地图上以任意危险等级游玩。
+
+The highest Danger level each character can be started on. The game goes up to Danger 5.
+= 每个角色可以选择的最高危险等级。游戏最高为危险 5。
+
+Covers the base game and every expansion this save already has something from.
+= 包括基础游戏，以及此存档中已有内容的每个扩展。
+
+A ticked character can be picked for a run.
+= 勾选的角色可在开局时选择。
+
+Unlock every character
+= 解锁所有角色
+
+A ticked item can turn up in the shop and in crates.
+= 勾选的物品会出现在商店和箱子中。
+
+Unlock every item
+= 解锁所有物品
+
+A ticked weapon can turn up in the shop.
+= 勾选的武器会出现在商店中。
+
+Unlock every weapon
+= 解锁所有武器
+
+Enemies killed from afar
+= 远距离击杀的敌人
+
+Materials collected
+= 收集的材料
+
+Trees killed
+= 摧毁的树
+
+Steps taken
+= 走过的步数
+
+Runs started
+= 开始的局数
+
+Dig sites dug up
+= 挖开的挖掘点
+
+{0}: {1} golden eggs
+= {0}：{1} 个金蛋
+
+Each number is how many eggs went into that stat. The character's total and the save's total follow.
+= 每个数字表示该属性用了多少个蛋。角色总数和存档总数会一起更新。
+
+A ticked character can be played. Characters from an expansion need that expansion installed.
+= 勾选的角色可以使用。扩展中的角色需要安装该扩展。
+
+Stages
+= 关卡
+
+Stages from an expansion need that expansion installed.
+= 扩展中的关卡需要安装该扩展。
+
+Unlock every stage
+= 解锁所有关卡
+
+Hyper mode can be turned on for a ticked stage.
+= 勾选的关卡可以开启超级模式。
+
+Unlock every Hyper mode
+= 解锁所有超级模式
+
+Weapons and passive items
+= 武器和被动道具
+
+A ticked one can be offered when you level up. Evolutions need no unlocking, so they aren't listed.
+= 勾选的内容会在升级时出现。进化武器无需解锁，因此未列出。
+
+Arcanas also need the Randomazzo relic, and Darkanas the Darkasso.
+= 秘法卡还需要遗物 Randomazzo，Darkana 还需要 Darkasso。
+
+Unlock every Arcana
+= 解锁所有秘法卡
+
+Relics open up parts of the game such as Arcanas, Limit Break and new stages, so tick only what you want to skip ahead to.
+= 遗物会开放秘法卡、Limit Break 和新关卡等内容，只勾选你想提前开放的。
+
+Every save starts with this one.
+= 每个存档一开始就有。
+
+Dead Cells save: its checksum and compression are handled for you. A run in progress is kept as it is, so change things between runs.
+= Dead Cells 存档：校验和与压缩会自动处理。进行中的一局保持原样，请在两局之间修改。
+
+Game screen: characters, items and weapons unlocked by name, the highest Danger level of every character, and the materials, level and stats of the run in progress
+= 游戏界面：按名称解锁角色、物品和武器，每个角色的最高危险等级，以及当前一局的材料、等级和属性
+
+Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forge, Boss Rush, outfits and statistics. The checksum is worked out again on save
+= 游戏界面：符文、Boss 干细胞、按名称列出的所有蓝图、传奇熔炉、Boss Rush、服装和统计。保存时重新计算校验和
+
+Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name. The checksum is worked out again on save.
+= 游戏界面：金币、强化等级、金蛋，以及按名称列出的所有角色、关卡、武器、秘法卡和遗物。保存时重新计算校验和。
+
+# # src/game_ui/brotato.rs
+
+Brotato
+= Brotato
+
+Dead Cells
+= Dead Cells
+
+Crash Zone
+= Crash Zone
+
+The Abyss
+= The Abyss
+
+The Jungle
+= The Jungle
+
+# # src/game_ui/dead_cells.rs
+
+Weapons and skills
+= 武器和技能
+
+Mutations
+= 变异
+
+Aspects
+= 面相
+
+Newer additions
+= 较新的内容
+
+# src/game_ui/noita.rs
+
+A full flask or pouch holds 1000.
+= 装满的药瓶或粉末袋容量为 1000。
+
+Always cast
+= 始终施放
+
+Container
+= 容器
+
+Every spell already has unlimited uses.
+= 所有法术已是无限次数。
+
+Every spell in your wands and your bag can be cast without running out.
+= 法杖和背包中的所有法术都可以无限次施放。
+
+Flasks and pouches
+= 药瓶与粉末袋
+
+Heal fully
+= 完全治疗
+
+Health and gold
+= 生命值与金币
+
+Health is already full.
+= 生命值已满。
+
+Keep the capacity at least as high as the last slot in use. A spell set to always cast goes off with every shot.
+= 容量至少要等于最后一个已用槽位的编号。设为“始终施放”的法术会随每次射击触发。
+
+Noita
+= Noita
+
+Powder pouch
+= 粉末袋
+
+Sets health to the maximum.
+= 将生命值设为最大值。
+
+Spells in the bag
+= 背包中的法术
+
+The game shows health as 25 times the number stored here.
+= 游戏显示的生命值是此处数值的 25 倍。
+
+This wand has no spells.
+= 这根法杖没有法术。
+
+Unlimited uses for every spell
+= 所有法术无限次数
+
+Uses left
+= 剩余次数
+
+player.xml from the save00 folder. Close the game first.
+= save00 文件夹中的 player.xml。请先关闭游戏。
+
+Game screen: gold and health, each wand's statistics, every spell in your wands and bag by name (swap it for another, set its uses or make it always cast), and what the flasks and powder pouches hold (player.xml)
+= 游戏界面：金币和生命值，每根法杖的属性，法杖和背包中的所有法术（按名称显示，可换成其他法术、设置次数或始终施放），以及药瓶和粉末袋的内容（player.xml）
+
+# src/game_ui/simple: Rogue Legacy 2
+
+Aether
+= 以太
+
+Burdens needed (1 = normal)
+= 所需负担（1 = 正常）
+
+Enemy damage (1 = normal)
+= 敌人伤害（1 = 正常）
+
+Enemy health (1 = normal)
+= 敌人生命值（1 = 正常）
+
+First trait
+= 第一个特质
+
+Second trait
+= 第二个特质
+
+Game screen: gold, ore, aether and the Living Safe, the heir's name, class, weapon, talent, spell and traits, New Game Plus and the house rules (Player.rc2dat). The other files open as .NET data with every value by name
+= 游戏界面：金币、矿石、以太和活体保险箱，继承人的名字、职业、武器、天赋、法术和特质，New Game Plus 以及自定规则（Player.rc2dat）。其他文件以 .NET 数据打开，每个值都有名称
+
+Gold given to Charon
+= 交给卡戎的金币
+
+Gold in the Living Safe
+= 活体保险箱中的金币
+
+Heir's name
+= 继承人的名字
+
+Highest New Game Plus beaten
+= 已通关的最高 New Game Plus
+
+House rules
+= 自定规则
+
+House rules on
+= 启用自定规则
+
+No contact damage
+= 无接触伤害
+
+No trait
+= 无特质
+
+No traits
+= 关闭特质
+
+Speed while aiming (1 = normal)
+= 瞄准时的速度（1 = 正常）
+
+Talent
+= 天赋
+
+Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules. Close the game first.
+= Player.rc2dat，位于 AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves （.NET BinaryFormatter，原位修改）。金币、矿石和以太，当前继承人以及自定规则。请先关闭游戏。
+
 # src/formats.rs
 
 Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
@@ -2666,9 +3081,6 @@ Bring it back from Value search
 Watches the file and refines with the test chosen in Value search as soon as the game writes it again
 = 监视文件，游戏一再次写入就立即按“数值搜索”中选定的条件筛选
 
-No luck? Try another number type, or
-= 没找到？试试其他数字类型，或者
-
 The game saved, but you have unsaved changes here, so refining stopped. Revert or save them, then refine.
 = 游戏已保存，但这里有未保存的更改，因此筛选已停止。请还原或保存更改，然后再筛选。
 
@@ -3568,9 +3980,6 @@ First village: stored resources
 Food
 = 食物
 
-GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, recovery items and materials of each used slot. Slot checksums are written again on save.
-= 来自 Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account> 的 GAMEDATA：每个已使用存档位的生命值、等级、经验、金钱、恢复道具和素材。保存时会重新写入存档位的校验和。
-
 Gadgets unlocked
 = 已解锁的装置
 
@@ -4000,20 +4409,11 @@ Item limit
 Kaine 1: materials
 = Kaine 1: 素材
 
-Kaine 1: recovery items
-= Kaine 1: 恢复道具
-
 Kaine 2: materials
 = Kaine 2: 素材
 
-Kaine 2: recovery items
-= Kaine 2: 恢复道具
-
 Kaine 3: materials
 = Kaine 3: 素材
-
-Kaine 3: recovery items
-= Kaine 3: 恢复道具
 
 Karma
 = 业力
@@ -4087,26 +4487,14 @@ Money gain
 NieR (after ending D): materials
 = NieR (结局D之后): 素材
 
-NieR (after ending D): recovery items
-= NieR (结局D之后): 恢复道具
-
 NieR 1: materials
 = NieR 1: 素材
-
-NieR 1: recovery items
-= NieR 1: 恢复道具
 
 NieR 2: materials
 = NieR 2: 素材
 
-NieR 2: recovery items
-= NieR 2: 恢复道具
-
 NieR 3: materials
 = NieR 3: 素材
-
-NieR 3: recovery items
-= NieR 3: 恢复道具
 
 Pickup range
 = 拾取范围
@@ -4329,9 +4717,6 @@ Each custom character's level, experience, attribute points and the six attribut
 
 RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.
 = 来自 %LOCALAPPDATA%\RoboQuest\Saved\SaveGames 的 RQProfile.sav。扳手、难度、职业和统计。
-
-Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
-= 将此存档位已有的所有素材（植物、矿石、动物部位、机械零件、废料）提高到 99，即游戏的携带上限。
 
 Red orbs
 = 红色宝珠
@@ -8098,9 +8483,6 @@ Health (Endurance pool)
 
 Health (maximum)
 = 生命值(上限)
-
-Health (shown value = stored x 25)
-= 生命值(显示值 = 存储值 x 25)
 
 Health (stored)
 = 生命值(存储值)
@@ -12243,9 +12625,6 @@ The large key
 The level follows from experience; points not yet spent can be spent in the game. Vitality is the current value.
 = 等级由经验决定；未使用的点数可在游戏中使用。活力为当前值。
 
-The lists themselves are in the Tree tab.
-= 列表本身在“树”标签页中。
-
 The load menu shows the name, LV and time from undertale.ini in the same folder; the game itself loads file0.
 = 读取菜单显示同文件夹中 undertale.ini 的名称、LV 和时间；游戏本身加载 file0。
 
@@ -14169,12 +14548,6 @@ Chapter 1
 Character & ship
 = 角色与船
 
-Characters bought
-= 已购买角色
-
-Characters unlocked
-= 已解锁角色
-
 Charm notches
 = 护符槽
 
@@ -15044,9 +15417,6 @@ Hyper modes
 INT
 = INT
 
-Ichiban
-= Ichiban
-
 In the party
 = 在队伍中
 
@@ -15106,9 +15476,6 @@ Item
 
 Item upgrades
 = 物品升级
-
-Items found
-= 已找到的物品
 
 JSON
 = JSON
@@ -16196,9 +16563,6 @@ Stagecoach armour
 Stagecoach wheels
 = 马车车轮
 
-Stages unlocked
-= 已解锁关卡
-
 Stalwart Shell
 = Stalwart Shell
 
@@ -16543,12 +16907,6 @@ Weapon AT
 
 Weapon Modding
 = 武器改装
-
-Weapons found
-= 已发现武器
-
-Weapons unlocked
-= 已解锁武器
 
 Weaversong
 = Weaversong
@@ -28440,9 +28798,6 @@ Game screen: coins, each brother's level, experience, HP, BP, Power, Defense, Sp
 Game screen: coins, extra prestige, landing permissions, and the health, food, water, oxygen, sleep and morale of every colonist and the condition of every bot. Checked on public saves
 = 游戏界面：硬币、额外声望、着陆许可，以及每位殖民者的生命值、食物、水、氧气、睡眠和士气，还有每个机器人的状况。已在公开存档上检查
 
-Game screen: coins, power-up ranks and what's unlocked; the checksum is worked out again on save.
-= 游戏界面：硬币、强化道具等级和已解锁内容；保存时会重新计算校验和。
-
 Game screen: coins, removal and reroll tokens, spins, the floor, the rent due and the run's progress. The save's JSON lines are opened as one object keyed by each node's path and written back line by line. Checked on a public save
 = 游戏界面：硬币、移除和重掷代币、旋转次数、楼层、应付租金和本次游玩的进度。存档中的 JSON 行会作为一个以各节点路径为键的对象打开，并逐行写回。已在公开存档上检查
 
@@ -28704,9 +29059,6 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save
 = 游戏界面：金币、宝石、设施和武器材料，以及每位武将的攻击、防御、生命和武器适性星级。加密的存档会被打开，并保持两个校验和正确。已在公开存档上检查
 
-Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save
-= 游戏界面:player.xml 中的金币、生命值、每根法杖的属性(法力、容量、充能、施放延迟、散射)及其法术的剩余使用次数。已在公开存档上检查
-
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save
 = 游戏界面：金币、铁、钢、血、jotunjarn、矿石和 bloodstone、已发现的秘密以及已完成的游玩次数。纯 JSON；已在公开存档上检查
 
@@ -28760,9 +29112,6 @@ Game screen: health, food, water, sleep, the five skills and the day count. Chec
 
 Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
 = 游戏界面：生命值、饥饿值、理智、体温、存活时间和天数。base64 和 zlib 外层会被去除并重新套上，其中的 Lua 文本按名称编辑（整个世界可在树状视图中编辑；profile 以 JSON 打开）。已在公开存档上检查
-
-Game screen: health, level, experience and money of each used slot, plus recovery items and materials with a Max crafting materials button (99 each). Slot checksums are written again on save. Checked on a public save
-= 游戏界面：每个已使用存档位的生命值、等级、经验和金钱，以及恢复道具和材料（带有“制作材料拉满”按钮，每种 99）。保存时会重新写入存档位的校验和。已在公开存档上检查
 
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = 游戏界面：生命值、氧气、食物和水及其上限、玩家物品栏以及每个储物柜、载具和储存容器，在存档中就地修改（已在真实的抢先体验存档上检查；需要任一已安装游戏自带的 压缩库，与游戏读取它的方式相同）
@@ -29295,9 +29644,6 @@ Neighborhood.iff (one per neighbourhood: UserData, UserData2 …)
 OKAMI (all 30 save slots in one file)
 = OKAMI（全部 30 个存档位都在一个文件中）
 
-Opens as .NET data: gold (GoldCollected), ore (EquipmentOreCollected) and aether (RuneOreCollected) in Player.rc2dat, with every other value by name. Values are changed in place; there is no checksum
-= 以 .NET 数据打开：Player.rc2dat 中的金币（GoldCollected）、矿石（EquipmentOreCollected）和以太（RuneOreCollected），其他所有数值按名称列出。数值就地修改；没有校验和
-
 Opens as JSON (with its byte-order mark kept): the session in each slot, every value by name. Most numbers are stored as text ("4355"), so keep them in quotes
 = 以 JSON 打开（保留其字节序标记）：每个存档位中的会话，每个数值按名称列出。大多数数字以文本形式存储（"4355"），因此请保留引号
 
@@ -29330,9 +29676,6 @@ Opens as JSON: party, recruited stars, items, runes and story flags, every value
 
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists). Checked on a public save
 = 以 JSON 打开：十六进制头部和 base64 外层会被去除并重新套上，因此每个数值都按名称显示（生命值和特殊升级、钥匙、死亡次数、游戏时间，以及打包的房间、Boss 和物品列表）。已在公开存档上检查
-
-Opens as JSON: the run in progress and the progress file, every value by name
-= 以 JSON 打开：进行中的游玩和进度文件，每个数值按名称列出
 
 Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
 = 以 JSON 打开：解锁项、进度和属性，每个数值按名称列出。存档的 AES 加密会被去除，并在保存时重新套上
@@ -29438,9 +29781,6 @@ The emulator's save folder: Snes9x keeps <ROM name>.srm in Saves\\, bsnes and hi
 
 The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next to the ROM (or in the save folder set in their options)
 = 模拟器的存档文件夹：mGBA 和 VisualBoyAdvance-M 将 <ROM name>.sav 保存在 ROM 旁边（或其选项中设置的存档文件夹内）
-
-The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept
-= 存档的 SHA-1 校验和与 zlib 压缩都会被处理，因此解包后的数据可在十六进制视图中修改，或通过数值搜索查找（cells、金币），并保存回去让游戏接受。
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 会解包以供数值搜索（查找一个你知道的数字，然后修改它）；保存时重新打包
@@ -30131,9 +30471,6 @@ type a name for the backup
 
 {0} other files (routes, tutorials, run info) are in the pack too: Tools › Open another file in this archive.
 = 包中还有 {0} 个其他文件（路线、教程、流程信息）：工具 › 打开此压缩包中的其他文件。
-
-{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left.
-= 有 {0} 个位置存有这个数字。在游戏中改变它（花掉或赚取一些），保存后输入新数字并点击“筛选”。重复直到只剩几个。
 
 {0} s. Big saves take a moment.
 = {0} 秒。较大的存档需要一点时间。
@@ -39562,9 +39899,6 @@ This looks like an encrypted Kingdom Hearts III save, but the Steam account that
 FANTASIAN Neo Dimension save: one save slot is open, decrypted (Tools › Open another file in this archive lists the others). It is encrypted again on save and the other slots are left as they were.
 = FANTASIAN Neo Dimension 存档：已解密并打开一个存档位（工具 › 打开此压缩包中的其他文件 可列出其他存档位）。保存时重新加密，其他存档位保持不变。
 
-Dead Cells save: its checksum and compression are handled for you. The values inside are hxbit binary data, so use the value search to find gold or cells.
-= 死亡细胞存档：校验和与压缩会自动处理。其中的值是 hxbit 二进制数据，请用数值搜索查找金币或细胞。
-
 DOOM Eternal save: decrypted with your Steam account and encrypted again on save. game.details carries a checksum the editor doesn't work out, so change values in profile.bin. Close the game first and turn Steam Cloud off for it.
 = 毁灭战士：永恒存档：已用你的 Steam 帐户解密，保存时重新加密。game.details 带有编辑器不计算的校验和，所以请在 profile.bin 中修改数值。请先关闭游戏并为它关闭 Steam 云。
 
@@ -40524,6 +40858,30 @@ Magic and abilities
 Learn all magic
 = 学会全部魔法
 
+Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
+= 将所有素材（植物、矿石、动物部位、机械零件、废料）提高到 99，即游戏的上限。此存档位尚未拥有的素材也会添加。
+
+Seeds and crops
+= 种子和作物
+
+Bait and fish
+= 鱼饵和鱼
+
+Pick a level for a weapon you don't have to add it. Weapons you own can't be taken away.
+= 为你没有的武器选择等级即可添加。已拥有的武器无法移除。
+
+Game screen: health, level, experience and money of each used slot, every weapon and its level, recovery items, seeds, crops, bait, fish and materials, with a Max crafting materials button (99 each)
+= 游戏界面：每个已使用存档位的生命值、等级、经验和金钱，所有武器及其等级，恢复道具、种子、作物、鱼饵、鱼和素材，并有将素材提升到上限（各 99）的按钮
+
+GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot.
+= 来自 Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account> 的 GAMEDATA：每个已使用存档位的生命值、等级、经验、金钱、武器、道具、种子、作物、鱼饵和鱼。
+
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
+= 将背包中的木材、布料、金属、玻璃、塑料、皮革、石头、钉子和铁丝提升到 500，即每种的上限。High-density Metal、宝石、金属锭、昆虫和关键物品不变。
+
+What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
+= 队伍随身携带的物品，每种可设到背包上限。道具箱里的物品、装备和关键物品不在此列表中。
+
 A PC save (data000.sav and the other slots).
 = PC 存档（data000.sav 及其他栏位）。
 
@@ -40816,33 +41174,6 @@ Shuffle
 
 Uses left (-1: unlimited)
 = 剩余使用次数(-1:无限)
-
-player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
-= save00 文件夹中的 player.xml(请先关闭游戏)。金币和生命值(游戏显示的是存储值的 25 倍)、每根法杖的属性以及每个法术的剩余使用次数。此处不能添加或移除法杖的法术(按其在携带物品中的栏位;放药瓶的栏位为空),且其容量不得小于法术数量。祝福是文件内的实体,位于树中。
-
-Slot 1 spells
-= 栏位 1 的法术
-
-Slot 2 spells
-= 栏位 2 的法术
-
-Slot 3 spells
-= 栏位 3 的法术
-
-Slot 4 spells
-= 栏位 4 的法术
-
-Slot 5 spells
-= 栏位 5 的法术
-
-Slot 6 spells
-= 栏位 6 的法术
-
-Slot 7 spells
-= 栏位 7 的法术
-
-Slot 8 spells
-= 栏位 8 的法术
 
 # src/game_ui/last_epoch.rs
 
@@ -42691,6 +43022,96 @@ These are the game's own variable names; values inside characters or other objec
 Ren'Py persistent data
 = Ren'Py 共享数据
 
+All differences
+= 所有差异
+
+Another save of this game has {0} named values, but it isn't the same size, so they may sit elsewhere in this one.
+= 此游戏的另一个存档有 {0} 个已命名的值，但大小不同，它们在这个存档里可能位于别处。
+
+Any number
+= 任意数字
+
+Check against which save?
+= 用哪个存档核对？
+
+Checked against {0}: {1} › {2} possible locations.
+= 已用 {0} 核对：{1} › {2} 个可能的位置。
+
+Don't know the name? Tools › Compare with another save lists what changed between an older save and this one.
+= 不知道名称？“工具 › 与另一个存档比较”会列出较早的存档与此存档之间的变化。
+
+Don't use them here
+= 不在此使用
+
+Every place in the file is still possible. Change the value in the game, save, then refine with Increased, Decreased or Changed.
+= 文件中的每个位置都还有可能。在游戏中改变这个值，保存，然后用“增加”“减少”或“已变化”筛选。
+
+Higher in the other save
+= 在另一个存档中更高
+
+Looks for the number in every size and as a decimal number, so you don't have to know how the game stores it
+= 按各种大小的整数和小数查找这个数字，不需要知道游戏的保存方式
+
+Lower in the other save
+= 在另一个存档中更低
+
+No luck? Untick Aligned or try Big-endian. A game can also keep its number multiplied or hidden: start with Unknown starting value instead, or
+= 没找到？取消“对齐”或试试“大端序”。游戏也可能把数字乘以倍数或隐藏起来：改用“未知初始值”开始，或者
+
+Nothing holds that number. Untick Aligned, try Big-endian below, or start with Unknown starting value. Some games keep a number multiplied (12.50 as 1250) or as text.
+= 没有位置存有这个数字。取消“对齐”，试试下面的“大端序”，或用“未知初始值”开始。有些游戏会把数字乘以倍数（12.50 存为 1250）或存为文本。
+
+Part of a name or a value. For numbers: =250 finds exactly 250, >100 and <5 more or less, 10..20 a range. Put a name in front to look only there: gold >100
+= 名称或值的一部分。对于数字：=250 查找正好 250，>100 和 <5 查找更大或更小，10..20 查找范围。在前面加上名称则只在其中查找：gold >100
+
+Pick an older or newer save of the same game. The test above is applied to that save, and only the places that pass it are kept; this save stays open.
+= 选择同一游戏较早或较新的存档。上面的条件会用于该存档，只保留符合的位置；当前存档保持打开。
+
+Refine with another save…
+= 用另一个存档筛选…
+
+The editor doesn't know this format, so the names are places in the file and the numbers are its best guess. Click a place to see it in the grid and name it.
+= 编辑器不认识这种格式，因此名称是文件中的位置，数字是推测的。点击某个位置可在网格中查看并命名。
+
+The packed data in this file can be read, but not changed: the file has a checksum or layout of its own that the editor can't write to match, so the game would refuse it.
+= 此文件中的压缩数据可以读取，但不能修改：文件带有编辑器无法重新生成的校验和或结构，游戏会拒绝它。
+
+The two saves differ in size, so a value may sit in another place in each.
+= 两个存档大小不同，同一个值在两边可能位于不同位置。
+
+These names come from another save of this game. Check that the numbers look right before you change one: some games move their data around.
+= 这些名称来自此游戏的另一个存档。修改前请确认数字看起来正确：有些游戏会移动数据的位置。
+
+This is a picture ({0}), not a save. Games often keep one next to the save it was taken for: look for a file with a similar name.
+= 这是图片（{0}），不是存档。游戏常把它放在对应存档旁边：请找名称相近的文件。
+
+This is a program or one of its libraries, not a save.
+= 这是程序或程序库，不是存档。
+
+This is a {0} archive. Unpack it first, then open the files inside.
+= 这是 {0} 压缩包。请先解压，再打开里面的文件。
+
+This save is plain text. Find a number or a name you know, change it here and save; leave the lines and punctuation around it as they are.
+= 此存档是纯文本。找到你知道的数字或名称，在这里修改并保存；前后的行和标点保持原样。
+
+Try them here
+= 在此试用
+
+there is more data after this part and nothing the editor knows says where it starts, so a changed file wouldn't load
+= 这部分后面还有数据，而编辑器不知道其起始位置记录在哪里，修改后的文件将无法加载
+
+this file has a checksum or signature the editor can't work out, so the game would refuse a changed file
+= 此文件带有编辑器无法计算的校验和或签名，游戏会拒绝修改后的文件
+
+{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= 有 {0} 个位置存有这个数字。在游戏中改变它（花掉或赚取一些），保存后输入新数字并点击“筛选”。重复直到只剩几个。有数字不同的较早存档吗？输入那个数字并点击“用另一个存档筛选”。
+
+{0} possible locations
+= {0} 个可能的位置
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= 此文件开头有一个编辑器不认识的数字。如果游戏拒绝修改后的存档，它很可能是校验和：请恢复备份。
+
 Minor
 = 小
 
@@ -42744,4 +43165,3 @@ Naninovel
 
 Twine
 = Twine
-

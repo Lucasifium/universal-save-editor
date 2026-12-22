@@ -680,7 +680,7 @@ fn website_schema(app: &str, crumb: Option<(&str, &str)>) -> String {
 pub(super) const FEATURES: &[&str] = &[
     "It lists the games whose saves are on your computer, newest first. It also looks in Steam libraries on other drives, and in the Proton and Wine folders used by Linux and the Steam Deck.",
     "If the game or a cloud sync changes a save after you open it, the editor asks before writing over it.",
-    "For games without a screen, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down.",
+    "For games without a screen, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down. An older save can narrow the results too.",
     "You can name the values you found and use those names for every save of that game, or share them with others as a small template file.",
     "Saves from the Xbox app and PC Game Pass open with the same screens as Steam saves, and can be copied to where the Steam version of the game looks for them.",
     "You can open several saves in tabs and copy a value, or a whole inventory, from one to another.",
