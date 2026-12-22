@@ -373,6 +373,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.info(&[place, &slot, "Holds"], h.as_str());
         }
         b.ranged(&[place, &slot, "Amount"], i.at, Kind::PartsI32(ONE), 0, i.most);
+        // A stack filled here leaves the list (see `agrees`).
+        b.moves(&[place, &slot, "Amount"]);
         b.info(&[place, &slot, "Stack"], i.most);
         if i.material {
             b.info(&[place, &slot, "Material"], true);
@@ -577,6 +579,22 @@ pub mod tests {
         assert_eq!(back["Research"]["Bytes"], 500000);
         assert_eq!(back["World"]["2"]["Amount"], 400.0);
         assert_eq!(back["Backpack"]["1"]["Amount"], 1.0);
+    }
+
+    #[test]
+    fn filled_stacks_leave_the_list_and_still_save() {
+        let mut doc = parse(&sample()).unwrap();
+        for (k, i) in doc.view["World"].as_object().unwrap().clone() {
+            doc.set(&format!("/World/{k}/Amount"), i["Stack"].clone()).unwrap();
+        }
+        let back = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert!(back.view["World"].as_object().unwrap().len() < doc.view["World"].as_object().unwrap().len());
+        let tree = |t: TreeDoc| crate::formats::Content::Tree(Box::new(t));
+        assert!(crate::formats::verified(&tree(back), &tree(doc)));
+        // Another amount than the one asked for isn't taken for it.
+        let mut doc = parse(&sample()).unwrap();
+        doc.set("/World/2/Amount", json!(300)).unwrap();
+        assert!(!crate::formats::verified(&tree(parse(&sample()).unwrap()), &tree(doc)));
     }
 
     #[test]

@@ -1657,7 +1657,7 @@ pub(super) const SLIME_RANCHER_2: Spec = Spec {
     accent: (240, 130, 150),
     kind: Some(crate::fmt::slime2::KIND),
     markers: &["/Player/Newbucks"],
-    subtitle: "A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Extra tanks and the water tank can be added but not taken away.",
+    subtitle: "A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. In early access saves, extra tanks and the water tank can be added but not taken away.",
     tiles: &[("Newbucks", "/Player/Newbucks"), ("Rainbow Coins", "/Player/Rainbow Coins"), ("Sprinkles", "/Player/Sprinkles")],
     sections: &[
         Section {

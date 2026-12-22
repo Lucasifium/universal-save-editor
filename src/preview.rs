@@ -222,12 +222,16 @@ mod tests {
 
     #[test]
     fn reads_a_skyrim_header() {
+        let _lang = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
         assert_eq!(bethesda(&skyrim("Lydia", 24, "Whiterun")).as_deref(), Some("Lydia, level 24, Whiterun"));
         assert_eq!(bethesda(&skyrim("Lydia", 24, "")).as_deref(), Some("Lydia, level 24"));
     }
 
     #[test]
     fn details_of_multi_slot_saves() {
+        let _lang = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
         let d = crate::fmt::slot_copy::tests::elden_ring(&[(0, "Tarnished", 125), (2, "Other", 40)]);
         assert_eq!(details_of(&d).as_deref(), Some("Slot 1: Tarnished, level 125  \u{00B7}  Slot 3: Other, level 40"));
         let many: Vec<(usize, &str, u32)> = (0..5).map(|i| (i, "A", 10 + i as u32)).collect();
@@ -238,6 +242,8 @@ mod tests {
 
     #[test]
     fn details_of_a_diablo_ii_character() {
+        let _lang = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
         let d = crate::fmt::d2s::tests::sample();
         let (name, class, level) = crate::fmt::d2s::summary(&d).expect("a character");
         assert_eq!(details_of(&d), Some(format!("{name}, {class}, level {level}")));
@@ -245,6 +251,8 @@ mod tests {
 
     #[test]
     fn details_wait_for_the_worker_then_stay() {
+        let _lang = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
         let dir = std::env::temp_dir().join(format!("use_details_{}", std::process::id()));
         std::fs::create_dir_all(&dir).unwrap();
         let p = dir.join("x.sl2");
