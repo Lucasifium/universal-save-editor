@@ -42,7 +42,8 @@ fn chunk(d: &[u8], i: usize) -> Option<(Vec<u8>, usize, usize)> {
 }
 
 pub fn unpack(d: &[u8]) -> Option<(Chunks, Vec<u8>)> {
-    if d.len() < 64 || md5::Md5::digest(&d[16..])[..] != d[..16] {
+    // The mark of a chunk is quicker to look for than the checksum is to work out.
+    if d.len() < 64 || super::find_bytes(&d[16..], &MAGIC).is_none() || md5::Md5::digest(&d[16..])[..] != d[..16] {
         return None;
     }
     let mut view = Vec::with_capacity(d.len() * 4);

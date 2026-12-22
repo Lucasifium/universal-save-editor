@@ -14,7 +14,8 @@ pub fn open(data: &[u8], trimmed_is_json: impl FnOnce() -> bool) -> Option<Vec<u
     let mut out = String::with_capacity(t.len() + 1024);
     let mut stack: Vec<u8> = Vec::new();
     let mut want_key = false; // inside an object, a key (or `}`) is due next
-    let mut n = 0usize;
+    // Bare values are numbered on their own: a reference edited into plain text renames none.
+    let (mut n, mut refs) = (0usize, 0usize);
     let mut i = 0;
     let mut last = 0;
     while i < b.len() {
@@ -56,7 +57,7 @@ pub fn open(data: &[u8], trimmed_is_json: impl FnOnce() -> bool) -> Option<Vec<u
                     out.push('"');
                     out.push_str(&t[i..j]);
                     out.push('"');
-                    n += 1;
+                    refs += 1;
                     last = j;
                     i = j;
                     continue;
@@ -79,7 +80,7 @@ pub fn open(data: &[u8], trimmed_is_json: impl FnOnce() -> bool) -> Option<Vec<u
         }
         i += 1;
     }
-    if n == 0 {
+    if n + refs == 0 {
         return None;
     }
     out.push_str(&t[last..]);
@@ -157,6 +158,15 @@ mod tests {
         let plain = open(src).unwrap();
         assert!(serde_json::from_slice::<serde_json::Value>(&plain).is_ok());
         assert_eq!(pack(&plain), src);
+    }
+
+    #[test]
+    fn an_edited_reference_leaves_the_other_values_alone() {
+        let src = br#"{"b":[$iref:3,$iref:4],"at":{0.5,0.42}}"#;
+        let plain = String::from_utf8(open(src).unwrap()).unwrap();
+        let edited = plain.replace("$iref:4", "Wolf");
+        let again = open(&pack(edited.as_bytes())).unwrap();
+        assert_eq!(serde_json::from_slice::<serde_json::Value>(&again).unwrap(), serde_json::from_str::<serde_json::Value>(&edited).unwrap());
     }
 
     #[test]
