@@ -781,7 +781,7 @@ fn friendly_kind(layers: &[Layer], content: &Content) -> String {
         Content::Json { value, .. } if layers.iter().any(|l| matches!(l, Layer::Rgg(_))) => {
             value.pointer("/base/m_title").and_then(|t| t.as_str()).map(|t| format!("{t} save")).unwrap_or_else(|| "Yakuza save".into())
         }
-        Content::Json { .. } if layers.contains(&Layer::LzString) => "RPG Maker MV".into(),
+        Content::Json { value, .. } if layers.contains(&Layer::LzString) && value.get("state").is_none() => "RPG Maker MV".into(),
         Content::Json { .. } if layers.contains(&Layer::RpgMzZlib) => "RPG Maker MZ".into(),
         Content::Json { value, .. } if names::is_rpgmaker(value) => "RPG Maker".into(),
         Content::Binary(_) if layers.iter().any(|l| matches!(l, Layer::Copeck { .. })) => "Cairn save".into(),

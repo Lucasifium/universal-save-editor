@@ -4315,9 +4315,6 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
 = プレイ時間、アドルとラクシャの装備、所持しているすべてのアイテム（アイテムID別、各999まで）。保存時に2つのチェックサムが更新されます。
 
-Each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to the item's own maximum). The CRC is updated when you save.
-= 各パーティメンバーのレベル、HP、MP、能力値、経験値と、各バッグ内のアイテム数（アイテムごとの上限まで）。保存時にCRCが更新されます。
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = ゴールド、宝石、施設・武器素材、各武将の攻撃・防御・体力、武器相性の星。保存時にチェックサムが更新されます。
 
@@ -28527,8 +28524,6 @@ Game screen: each household's funds and every Sim's lifetime reward points, life
 Game screen: each of the four playable characters' money, experience and skill orbs, and the eco points. The save has no checksum. Checked on a public save
 = ゲーム画面: 4 人の操作キャラクターそれぞれの所持金、経験値、スキルオーブ、エコポイント。このセーブにはチェックサムがありません。公開セーブで確認済みですが
 
-Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
-= ゲーム画面: 各パーティメンバーのレベル、HP、MP、ステータス、経験値と、すべてのバッグのアイテム数 (各アイテムの上限まで)。暗号化されたセーブを開き、CRC を正しく保ちます。公開セーブで確認済みですが
 
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = ゲーム画面: 各プレイヤーキャラクターの経験値、バイタリティ、能力値、アビリティ、タレント、習得済みスキル、未使用のポイント、ゴールド、所持している各アイテムのスタック数、およびキャラクターのバッグへのアイテム追加 (セーブ内のインベントリにある任意の種類)。保存時にパッケージのチェックサムとともに再び圧縮します。
@@ -40520,6 +40515,30 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+A PC save (data000.sav and the other slots).
+= PC版のセーブ（data000.sav とほかのスロット）。
+
+Deftness
+= きようさ
+
+Magical might
+= こうげき魔力
+
+Magical mending
+= かいふく魔力
+
+Mini medals
+= ちいさなメダル
+
+Perfectionist pearls
+= うちなおしの宝珠
+
+Sets everything used in forging to 99, the most the bag holds. Key items are left alone.
+= 鍛冶に使うものをすべて、ふくろの上限の99にします。だいじなものは変更しません。
+
+Game screen: gold, mini medals, Perfectionist's Pearls and casino tokens, every party member's level and stats, and items and equipment by name with ones you don't have yet. Max crafting materials fills up everything used in forging
+= ゲーム画面：ゴールド、ちいさなメダル、うちなおしの宝珠、カジノコイン、仲間全員のレベルとステータス、名前で並んだ道具と装備（まだ持っていないものも追加可能）。「クラフト素材を最大に」で鍛冶の素材をすべて補充
+
 bf2savefile.sav (title id 0100E95004038000)
 = bf2savefile.sav（タイトルID 0100E95004038000）
 
@@ -42919,9 +42938,6 @@ These are the game's own variable names; values inside characters or other objec
 
 # RPG Maker and Ren'Py
 
-Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot（store_var、暗号化） · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-
 Ren'Py persistent data
 = Ren'Pyの共有データ
 
@@ -43036,3 +43052,57 @@ Ruthless
 # Divinity: Original Sin
 Game screen: each party member's attributes, unspent points, experience, vitality, gold and item stack sizes; the save package is unpacked and packed again
 = ゲーム画面: 各パーティメンバーの能力値、未使用ポイント、経験値、バイタリティ、ゴールド、アイテムのスタック数。セーブパッケージは展開し、再び圧縮します
+
+Minor
+= 小
+
+Left arm
+= 左腕
+
+Right arm
+= 右腕
+
+Left leg
+= 左脚
+
+Right leg
+= 右脚
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= このマップファイルには、JC Dentonが最後にこのマップを離れた時点のコピーしかありません。ゲームは、セーブした時にいたマップから読み込みます（マップ名は同じフォルダーのSaveInfo.dxsにあります）。編集するにはそのマップの.dxsファイルを開いてください。このコピーは読み取り専用です。
+
+# RPG Maker and Ren'Py
+
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot（store_var、暗号化） · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+
+# src/game_ui/story.rs
+
+at the passage {0}
+= 場面：{0}
+
+in the script {0}
+= スクリプト：{0}
+
+# src/games.rs
+
+<game>-<date>.save, exported from the game's Saves menu
+= <game>-<date>.save（ゲームのセーブメニューから書き出したもの）
+
+Game screen: the story's variables (numbers, on/off flags and texts) and what the game's own parts keep, with a filter; the file every save shares also unlocks the gallery and the endings
+= ゲーム画面：物語の変数（数値、オン／オフのフラグ、テキスト）とゲーム独自のデータ、絞り込み付き。全セーブ共通のファイルではギャラリーとエンディングも解放できます
+
+Game screen: the story's variables as they are at the moment you saved (numbers, on/off flags, texts and lists), with money and the like up front and a filter. Works on saves exported to disk from the game's own menu
+= ゲーム画面：セーブした時点の物語の変数（数値、オン／オフのフラグ、テキスト、リスト）。所持金などは先頭に表示、絞り込み付き。ゲームのメニューからファイルに書き出したセーブに対応
+
+Game screen: the story's variables in every save slot (numbers, on/off flags, texts and lists), and the variables all slots share, with a button for the gallery and the endings
+= ゲーム画面：各セーブスロットの物語の変数（数値、オン／オフのフラグ、テキスト、リスト）と全スロット共通の変数。ギャラリーとエンディングのボタン付き
+
+the game's own folder
+= ゲーム自体のフォルダー
+
+Naninovel
+= Naninovel
+
+Twine
+= Twine
