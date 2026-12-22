@@ -156,8 +156,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <summary><strong>D</strong> (71)</summary>
 
 | Game | Screen |
-| Dakar 18 | *Rally*: experience, rank, fuel and vehicle damage of every career, and totals. |
 |---|---|
+| Dakar 18 | *Rally*: experience, rank, fuel and vehicle damage of every career, and totals. |
 | Dakar Desert Rally | *Profile*: Dakar Points, level and experience, from `DakarDRSave1Slot.sav`. The career slots stay in the Tree. A save that has grown very large opens only as hex. |
 | Dark Deception | *Ring altar*: level, lives, soul shards, and the unlock and upgrade level of every power. |
 | Dark Souls II: Scholar of the First Sin | *Character*: name, souls, New Game+ cycle and the nine attributes, with the soul level following them, and class, soul memory and HP shown. *Inventory*: grids with a search box for items, spells, key items, gestures, the item box, weapons (level and infusion), armor (level) and rings, where you can change what you have or add something new. Levels, infusions and quantities stop where the game stops them. A *Max upgrade materials* button sets every titanite to 99. |
@@ -861,9 +861,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <summary><strong>U</strong> (7)</summary>
 
 | Game | Screen |
+|---|---|
 | UFO: Aftermath | *Soldiers*: stats and experience of every soldier, and the items in storage. |
 | UFO: Aftershock | *Base*: resources, the items in storage and the experience of every soldier. |
-|---|---|
 | Ultimate Fishing Simulator | *Angler*: money, level, experience, score, skill points and the choice of units. |
 | ULTRAKILL | *V1*: points (P) and every weapon variant and arm, owned or not, in `generalprogress.bepis`. Each level file's ranks and secrets open too. |
 | Underrail | *Character*: experience, level and the unspent attribute, skill, feat and specialization points, from `global.dat`. |
@@ -895,8 +895,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <summary><strong>W</strong> (27)</summary>
 
 | Game | Screen |
-| Wall World | *Robospider*: dust and keys. |
 |---|---|
+| Wall World | *Robospider*: dust and keys. |
 | Wandering Sword | *Jianghu*: money, with the map, mount, play time and difficulty shown. |
 | Warhammer 40,000: Mechanicus | *Cadmus*: Blackstone, the Ark's bonus points and slots, and each Techpriest's level, XP, skill points, slot points and augment capacity. |
 | Warhammer 40,000: Rogue Trader | *Dynasty*: scrap, Profit Factor, the Navigator's insight, difficulty settings and reputation with each faction. Same save family as Pathfinder. |
