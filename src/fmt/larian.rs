@@ -19,7 +19,7 @@ use super::lsf::{self, Lsf};
 use super::lspk;
 use crate::tree::TreeDoc;
 use serde_json::{json, Value};
-use std::collections::{BTreeMap, HashMap};
+use std::collections::{BTreeMap, HashMap, HashSet};
 
 pub const DOS2: &str = "Divinity: Original Sin 2 save";
 /// Divinity: Original Sin (Enhanced Edition): the same layout in an older (version 10) package.
@@ -253,6 +253,8 @@ fn add_items(b: &mut Builder, l: &Lsf, plain: &[u8]) {
     if party.is_empty() || offers.is_empty() {
         return;
     }
+    let stacks: HashSet<String> = offers.iter().filter(|o| o.stackable).map(|o| o.stats.clone()).collect();
+    b.becomes(move |view| with_added(view, &stacks));
     b.option(&["Add items", "Add to"], party.iter().map(|p| p.0.clone()).collect(), "W".into());
     for o in &offers {
         let mut names = vec!["Don't add".to_string()];
@@ -260,6 +262,20 @@ fn add_items(b: &mut Builder, l: &Lsf, plain: &[u8]) {
         names.extend(amounts.iter().map(|n| format!("Add {n}")));
         b.option(&["Add items", o.stats.as_str()], names, format!("I{}", o.stats));
     }
+}
+
+/// Items added on top of a stack the character has make that stack bigger.
+fn with_added(view: &Value, stacks: &HashSet<String>) -> Value {
+    let mut out = view.clone();
+    let adds = view["Add items"].as_object().into_iter().flatten().filter_map(|(k, v)| Some((k, v.as_str()?.strip_prefix("Add ")?.parse::<i64>().ok()?)));
+    let who = view["Add items"]["Add to"].as_str().unwrap_or_default();
+    for (item, n) in adds.filter(|a| stacks.contains(a.0)) {
+        let list = if is_gold(item) { "Gold" } else { "Inventory" };
+        if let Some(have) = out.get_mut("Party").and_then(|p| p.get_mut(who)?.get_mut(list)?.get_mut(item)) {
+            *have = Value::from(have.as_i64().unwrap_or(0) + n);
+        }
+    }
+    out
 }
 
 /// Saves the skills ticked under "Learn skills", then the items chosen under "Add items" into the

@@ -612,4 +612,10 @@ pub mod tests {
         let out = edited(&d, &[("/Player/Health", json!(100.0)), ("/Batteries/3/Charge", json!(100.0)), ("/New items/1", json!("Titanium")), ("/New items/2", json!("Ruby")), ("/Blueprints/Cyclops Shield Generator", json!(LEARNED))]);
         std::fs::write(std::env::var("SUBNAUTICA_OUT").expect("SUBNAUTICA_OUT"), out).unwrap();
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

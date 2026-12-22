@@ -3,7 +3,7 @@
 
 use super::simple::wasteland2_ids::{item_name, pack_stack, ranger_name, Layout, LEVELS, SKILLS};
 use super::{panel, row_columns, GameCtx};
-use crate::i18n::tr;
+use crate::i18n::{tr, trf};
 use crate::widgets::{choice_editor_named, ListBox as _};
 use eframe::egui::{self, Ui};
 use serde_json::{json, Value};
@@ -30,7 +30,13 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx, layout: &Layout) {
     if rangers.is_empty() {
         return;
     }
-    let names: Vec<String> = rangers.iter().map(|r| ranger_name(&cx.text(&format!("{r}/displayName")).unwrap_or_default())).collect();
+    let names: Vec<String> = (1..)
+        .zip(&rangers)
+        .map(|(n, r)| match ranger_name(&cx.text(&format!("{r}/displayName")).unwrap_or_default()) {
+            name if name.trim().is_empty() => trf("Character {0}", &[&n]),
+            name => name,
+        })
+        .collect();
     panel(ui, tr("Skills"), |ui| {
         let n = super::name_tabs(ui, "wasteland2_skills", &names).min(rangers.len() - 1);
         skills(ui, cx, layout, &rangers[n]);

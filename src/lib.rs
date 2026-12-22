@@ -11,6 +11,8 @@ mod corpus_sweep;
 #[cfg(test)]
 mod decode_fuzz;
 #[cfg(test)]
+mod edit_fuzz;
+#[cfg(test)]
 mod layout_check;
 #[cfg(test)]
 mod mutate_fuzz;

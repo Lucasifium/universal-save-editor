@@ -30,7 +30,7 @@ fn pipboy_visuals(ui: &mut Ui) {
     v.faint_bg_color = CARD;
     v.extreme_bg_color = Color32::from_rgb(3, 12, 4);
     v.panel_fill = SCREEN;
-    v.window_fill = SCREEN;
+    v.window_fill = CARD;
     v.selection.bg_fill = Color32::from_rgb(30, 100, 40);
     v.selection.stroke.color = GREEN;
     v.hyperlink_color = GREEN;

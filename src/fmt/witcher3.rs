@@ -1039,4 +1039,10 @@ mod tests {
         assert!(t2.view.get("Add items").is_none(), "{}", t2.view["Add items"]);
         assert_eq!(t2.view["Geralt"]["Crowns"], 65535);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(100), 30);
+    }
 }

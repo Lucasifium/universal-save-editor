@@ -559,4 +559,10 @@ pub(crate) mod tests {
             assert_eq!(t2.view["Player"]["Strength"].as_i64().unwrap(), 4);
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

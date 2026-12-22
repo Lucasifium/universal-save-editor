@@ -109,6 +109,8 @@ pub enum Layer {
     NineKings,
     /// Content Warning: named JSON parts joined by `|` under a version line.
     ContentWarning,
+    /// Plain names and values in a small layout of their own (see `fmt::forms`).
+    Form(&'static fmt::forms::Form),
     /// JSON with every character XORed with 0x81 (The Messenger).
     CharXor { tail: Vec<u8> },
     /// JSON text followed by NUL bytes (SnowRunner's `CompleteSave.cfg` ends in one).
@@ -154,6 +156,8 @@ pub enum Layer {
     Ottd(fmt::ottd::Packed),
     /// Underrail `global.dat`: a 24-byte header kept as it is, then gzip around a .NET message.
     Underrail(fmt::underrail::Packed),
+    /// Homeworld: Deserts of Kharak: a row of LZ4 chunks around JSON text.
+    Lz4Net(fmt::lz4net::Packed),
     /// Final Fantasy VIII on PC: a length, then LZSS around the 8 KiB PlayStation-style block.
     Ff8Pc(fmt::ff8pc::Packed),
     /// GreedFall `.fsav`: a 168-byte header and a trailing preview kept, gzip around a PSSG world.
@@ -510,6 +514,7 @@ impl Layer {
             Layer::LenJson => "Length-prefixed JSON".into(),
             Layer::OldenEra { .. } => "Heroes of Might and Magic: Olden Era save".into(),
             Layer::NineKings => "JSON kept inside JSON (9 Kings)".into(),
+            Layer::Form(form) => form.name.into(),
             Layer::ContentWarning => "Named JSON parts (Content Warning)".into(),
             Layer::Framed(f) => f.label().into(),
             Layer::CharXor { .. } => "XORed JSON text".into(),
@@ -543,6 +548,7 @@ impl Layer {
             Layer::Grimrock2(_) => "Legend of Grimrock II save (GRIM header, zlib)".into(),
             Layer::Ottd(_) => "OpenTTD save compression".into(),
             Layer::Underrail(_) => "Underrail save (header and gzip)".into(),
+            Layer::Lz4Net(_) => "LZ4 chunks (lz4-net)".into(),
             Layer::Ff8Pc(_) => "Final Fantasy VIII PC save (LZSS)".into(),
             Layer::GreedFall(_) => "GreedFall save (header, gzip and preview)".into(),
             Layer::JediFo(_) => "Jedi: Fallen Order actor records (zlib)".into(),
@@ -748,28 +754,32 @@ pub fn describe(layers: &[Layer], content: &Content) -> String {
 }
 
 /// Same encoding stack? Compares layer kinds only — a rebuilt zip never matches the
-/// original archive byte-for-byte, and that's expected.
+/// original archive byte-for-byte, and that's expected. JSON whose last `Infinity` was edited
+/// away is plain JSON.
 pub fn same_layers(a: &[Layer], b: &[Layer]) -> bool {
     // A packed truck simulator save is written back without its packing.
-    let kinds = |l: &'_ [Layer]| l.iter().filter(|l| !matches!(l, Layer::Scsc)).map(std::mem::discriminant).collect::<Vec<_>>();
+    let kinds = |l: &[Layer]| l.iter().filter(|l| !matches!(l, Layer::Scsc | Layer::NonFinite)).map(std::mem::discriminant).collect::<Vec<_>>();
     kinds(a) == kinds(b)
 }
 
 /// Does the file read back (`check`) hold what was edited (`edited`)? Usually the same data;
 /// after an edit that changes the layout (adding items), the same values wherever both have them;
+/// where the rest is worked out from the editable values, the same editable values;
 /// and after a count is set to 0, everything but the entry that is now empty.
 pub fn verified(check: &Content, edited: &Content) -> bool {
     same_data(check, edited)
-        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.reshaped() && e.agrees_with(c) || e.emptied_in(c))
+        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.compared_by_values() && e.agrees_with(c) || e.emptied_in(c))
 }
 
 /// Do two decoded contents carry the same data? Used to verify a save before writing it.
 pub fn same_data(a: &Content, b: &Content) -> bool {
     match (a, b) {
         (Content::Json { value: x, .. }, Content::Json { value: y, .. }) => x == y || same_json(x, y),
-        (Content::Tree(x), Content::Tree(y)) => x.view == y.view,
+        (Content::Tree(x), Content::Tree(y)) => x.view == y.view || same_json(&x.view, &y.view),
         (Content::Text(x), Content::Text(y)) => x == y,
         (Content::Binary(x), Content::Binary(y)) => x == y,
+        // Relaxed JSON is read as plain JSON once an edit took away what made it relaxed.
+        (Content::Tree(t), Content::Json { value, .. }) | (Content::Json { value, .. }, Content::Tree(t)) if t.kind_name == fmt::laxjson::KIND => same_json(&t.view, value),
         // An edit can change how the data is detected (e.g. text that is now valid
         // JSON). That's fine as long as the bytes are identical.
         _ => matches!((a.to_bytes(), b.to_bytes()), (Ok(x), Ok(y)) if x == y),
@@ -1417,6 +1427,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::LenJson => fmt::lenjson::pack(&data),
         Layer::OldenEra { around } => fmt::olden_era::pack(around, &data),
         Layer::NineKings => fmt::nine_kings::pack(&data)?,
+        Layer::Form(form) => fmt::forms::pack(form, &data)?,
         Layer::ContentWarning => fmt::content_warning::pack(&data)?,
         Layer::Framed(f) => fmt::framed::pack(f, &data)?,
         Layer::CharXor { tail } => fmt::charxor::pack(&data, tail)?,
@@ -1465,6 +1476,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Grimrock2(p) => fmt::grimrock2::close(p, &data)?,
         Layer::Ottd(p) => fmt::ottd::close(p, &data)?,
         Layer::Underrail(p) => fmt::underrail::close(p, &data)?,
+        Layer::Lz4Net(p) => fmt::lz4net::close(p, &data),
         Layer::Ff8Pc(p) => fmt::ff8pc::close(p, &data)?,
         Layer::GreedFall(p) => fmt::greedfall::close(p, &data)?,
         Layer::JediFo(p) => fmt::jedi::close(p, &data)?,
@@ -2000,6 +2012,11 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::Underrail(p), inner));
         }
     }
+    if fmt::lz4net::maybe(data) {
+        if let Some((p, inner)) = fmt::lz4net::open(data) {
+            return Some((Layer::Lz4Net(p), inner));
+        }
+    }
     if fmt::ff8pc::maybe(data) {
         if let Some((p, inner)) = fmt::ff8pc::open(data) {
             return Some((Layer::Ff8Pc(p), inner));
@@ -2167,16 +2184,18 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         ctx.hint = Some(tx("Astroneer save: unpacked for you and packed again on save.").into());
         return Some((Layer::Astroneer, body));
     }
-    // Midnight Suns saves use the same chunks but have a screen of their own.
-    if data.len() > 400 && (ctx.opts.ext.eq_ignore_ascii_case("sav") || ctx.opts.ext.eq_ignore_ascii_case("save")) && !fmt::midnight_suns::looks(data) {
+    // These two use the same chunks but have readers of their own.
+    if data.len() > 400 && (ctx.opts.ext.eq_ignore_ascii_case("sav") || ctx.opts.ext.eq_ignore_ascii_case("save") || ctx.opts.ext.eq_ignore_ascii_case("aesave")) && !fmt::midnight_suns::looks(data) && !fmt::forgive_me_father::looks(data) {
         if let Some((info, body)) = fmt::uepack::sat_open(data) {
-            ctx.hint = Some(if info.r2 {
-                tx("Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.").into()
+            ctx.hint = if fmt::amid_evil::looks(&body) {
+                None
+            } else if info.r2 {
+                Some(tx("Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.").into())
             } else if info.header.is_empty() {
-                tx("Unreal save: unpacked for you and packed again on save.").into()
+                Some(tx("Unreal save: unpacked for you and packed again on save.").into())
             } else {
-                tx("Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.").into()
-            });
+                Some(tx("Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.").into())
+            };
             return Some((Layer::Satisfactory { info }, body));
         }
     }
@@ -2221,6 +2240,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(json) = fmt::content_warning::open(data) {
         return Some((Layer::ContentWarning, json));
+    }
+    if let Some((form, json)) = fmt::forms::open(data) {
+        return Some((Layer::Form(form), json));
     }
     if let Some((json, _)) = fmt::lenjson::open(data) {
         return Some((Layer::LenJson, json));
@@ -4064,6 +4086,26 @@ mod tests {
     use super::*;
 
     #[test]
+    fn json_that_stops_being_special_after_an_edit_still_counts_as_the_same() {
+        // The only `Infinity`, and the only comma too many, edited away with the value it's in.
+        let d = decode(br#"{"buff": {"duration": Infinity, "level": 2}}"#);
+        let Content::Json { mut value, layout } = d.content else { panic!() };
+        assert_eq!(d.layers, [Layer::NonFinite]);
+        value["buff"]["duration"] = 30.into();
+        let c = Content::Json { value, layout };
+        let back = decode(&encode(&d.layers, &c).unwrap());
+        assert!(back.layers.is_empty() && same_layers(&back.layers, &d.layers) && verified(&back.content, &c));
+
+        let mut d = decode(b"{\"name\": 'Ann', \"gold\": 5}");
+        let Content::Tree(t) = &mut d.content else { panic!() };
+        t.set("/gold", 7.into()).unwrap();
+        let plain = decode(br#"{"name": "Ann", "gold": 7}"#);
+        assert!(matches!(plain.content, Content::Json { .. }) && verified(&plain.content, &d.content));
+        let other = decode(br#"{"name": "Ann", "gold": 5}"#);
+        assert!(!verified(&other.content, &d.content));
+    }
+
+    #[test]
     fn whole_numbers_may_read_back_as_decimal_ones() {
         let v = |t: &str| serde_json::from_str::<Value>(t).unwrap();
         assert!(same_json(&v(r#"{"a":[1000000000000000000]}"#), &v(r#"{"a":[1e18]}"#)));
@@ -5036,6 +5078,8 @@ pub fn companion_files(path: &std::path::Path, bytes: &[u8]) -> Vec<(std::path::
     out.extend(fmt::alien_shooter::companions(path, bytes));
     // No Man's Sky: mf_saveN.hg beside saveN.hg holds the unpacked size.
     out.extend(fmt::nms::companions(path, bytes));
+    // Fable III: *_checksumsave.bin beside the hero file holds the size of the whole save.
+    out.extend(fmt::fable3::companions(path, bytes));
     // Stardew Valley: SaveGameInfo beside the farm save is the Load menu's summary.
     out.extend(fmt::xml::info::companions(path, bytes));
     out

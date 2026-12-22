@@ -638,4 +638,11 @@ pub(crate) mod tests {
         assert!(!looks_platoon(&d));
         assert!(!looks_platoon(&[15, 0, 0, 0, 1, 0, 0, 0, 255, 255, 255, 127]));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+        crate::edit_fuzz::edits_hold("world_sample", &world_sample(), 30);
+    }
 }

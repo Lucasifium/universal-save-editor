@@ -623,4 +623,10 @@ pub(crate) mod tests {
             println!("{path}: {} rangers, money {money} -> {}, {sk} of {ranger} {lv} -> {}, packed {} -> {} bytes", doc.view["Rangers"].as_object().unwrap().len(), money + 1, lv.as_i64().unwrap() + 1, raw.len(), out.len());
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("synthetic_xml", &synthetic_xml(), 30);
+    }
 }

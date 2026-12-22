@@ -232,6 +232,21 @@ impl Backend for YamlBackend {
         let Some(c) = self.row_code(view, r) else { return vec![] };
         vec![(format!("{}/Level", r.row), Value::from(c.level)), (format!("{}/Kind", r.row), Value::String(c.kind_name()))]
     }
+    /// A code that another item in the backpack has too: which of the two is the equipped one is
+    /// told from the code, so that may be shown at the other item when the file is read back.
+    fn reshapes(&self, leaf: usize) -> bool {
+        self.by_serial.contains_key(&leaf)
+    }
+    fn agrees(&self, view: &Value, _changes: &[(usize, Value)], other: &Value) -> Option<bool> {
+        let rest = |v: &Value| {
+            let mut v = v.clone();
+            for row in v.pointer_mut("/Gear").and_then(Value::as_array_mut).into_iter().flatten() {
+                row.as_object_mut().map(|r| r.shift_remove("Equipped"));
+            }
+            v
+        };
+        Some(rest(view) == rest(other))
+    }
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())
     }
@@ -509,6 +524,18 @@ mod tests {
         assert_eq!(typed_id("0123456789abcdef0123456789ABCDEF"), Some(key));
         assert_eq!(typed_id("76561197960265729"), Some(steam_id(76561197960265729)));
         assert_eq!(typed_id("bad id!"), None);
+    }
+
+    #[test]
+    fn a_code_two_items_share_is_kept() {
+        let (a, b) = ("@UgdhV<FoXybw}L{W3bm+2J*ppS3@Q$47AhQSCjt", "@Ugr$Q9m/zGIhDHZ1>QL*W;USm+");
+        let y = format!("state: \n  char_guid: 1\n  inventory: \n    items: \n      backpack: \n        slot_0: \n          serial: '{a}'\n        slot_1: \n          serial: '{b}'\n    equipped_inventory: \n      equipped: \n        slot_4: \n        - serial: '{b}'\n");
+        let mut doc = parse(&y).unwrap();
+        doc.set("/state/inventory/items/backpack/slot_1/serial", a.into()).unwrap();
+        let mut back = parse(&String::from_utf8(doc.to_bytes().unwrap()).unwrap()).unwrap();
+        assert!(back.view != doc.view && doc.agrees_with(&back), "equipped is told from the code");
+        back.set_plain("/state/char_guid", 2.into());
+        assert!(!doc.agrees_with(&back), "anything else must be as edited");
     }
 
     #[test]

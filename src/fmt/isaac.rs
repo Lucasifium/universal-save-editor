@@ -290,4 +290,10 @@ mod tests {
         assert_eq!((mark(REPENTANCE, 14, 9), mark(REPENTANCE, 16, 0), mark(REPENTANCE, 33, 9), mark(REPENTANCE, 33, 11)), (213, 215, 422, 490));
         assert_eq!((mark(AFTERBIRTH, 12, 8), mark(95, 10, 5)), (147, 91));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("synthetic", &synthetic(), 30);
+    }
 }

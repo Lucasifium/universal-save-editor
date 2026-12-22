@@ -114,7 +114,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if list.is_empty() {
         return Err("no Paper Mario file has been started".into());
     }
-    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tr("Close the emulator first. The newest save of each file is the one shown. Max HP and Max FP include the HP Plus and FP Plus badges worn; the base values are worked out from them on save. Both sums of each edited save are made again.")))
+    let mut doc = b.finish(KIND, Checksum::Touched(fix));
+    doc.rule(std::sync::Arc::new(crate::tree::Within(
+        list.iter()
+            .flat_map(|(file, _)| [("Stats/HP", "Stats/Max HP"), ("Stats/FP", "Stats/Max FP"), ("General/Star Energy", "General/Star Spirits saved")].map(|(v, most)| (format!("/File {}/{v}", file + 1), format!("/File {}/{most}", file + 1))))
+            .collect(),
+    )));
+    Ok(doc.with_note(crate::i18n::tr("Close the emulator first. The newest save of each file is the one shown. Max HP and Max FP include the HP Plus and FP Plus badges worn; the base values are worked out from them on save. Both sums of each edited save are made again.")))
 }
 
 fn equipped(d: &[u8], b: usize, id: u16) -> u8 {
@@ -194,5 +200,11 @@ mod tests {
             assert_eq!(doc.to_bytes().unwrap(), d, "{:?}", e.path());
             println!("{:?}: {}", e.file_name(), doc.view.pointer("/Info/Files in use").unwrap());
         }
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
     }
 }

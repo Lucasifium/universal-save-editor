@@ -1,0 +1,70 @@
+name = "Arx Fatalis"
+tab = "Hero"
+accent = [150, 90, 60]
+kind = "Arx Fatalis save"
+markers = ["/Hero/Gold", "/Attributes/Mental"]
+subtitle = '''Gsave.sav from a numbered folder in Save (Arx Libertatis: Saved Games\Arx Libertatis\save). Experience past the next level gives the level and its points when the save loads. Close the game first.'''
+tiles = [
+    ["Level", "/Hero/Level"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Experience", "/Hero/Experience"],
+    ["Gold", "/Hero/Gold"],
+    ["Life", "/Hero/Life"],
+    ["Mana", "/Hero/Mana"],
+    ["Food", "/Hero/Food"],
+    ["Poison", "/Hero/Poison"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Attribute points", "/Hero/Attribute points"],
+    ["Strength", "/Attributes/Strength"],
+    ["Mental", "/Attributes/Mental"],
+    ["Dexterity", "/Attributes/Dexterity"],
+    ["Constitution", "/Attributes/Constitution"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Skill points", "/Hero/Skill points"],
+    ["Stealth", "/Skills/Stealth"],
+    ["Technical", "/Skills/Technical"],
+    ["Intuition", "/Skills/Intuition"],
+    ["Ethereal link", "/Skills/Ethereal link"],
+    ["Object knowledge", "/Skills/Object knowledge"],
+    ["Casting", "/Skills/Casting"],
+    ["Close combat", "/Skills/Close combat"],
+    ["Projectile weapons", "/Skills/Projectile weapons"],
+    ["Defense", "/Skills/Defense"],
+]
+
+[[tables]]
+title = "Runes"
+path = "/Runes"
+cols = [
+    ["Learned", "/Learned"],
+]
+
+[[tables]]
+title = "Worn"
+path = "/Worn"
+cols = [
+    ["Count", "/Count"],
+    ["Condition", "/Condition"],
+    ["Best condition", "/Best condition"],
+]
+
+[[tables]]
+title = "Bags"
+path = "/Bags"
+cols = [
+    ["Count", "/Count"],
+    ["Condition", "/Condition"],
+    ["Best condition", "/Best condition"],
+]

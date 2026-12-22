@@ -1029,15 +1029,21 @@ fn shown(app: &mut App, ctx: &egui::Context, text: &str) -> bool {
 /// Clicks the text starting with `text`, as a player would with the mouse.
 fn click(app: &mut App, ctx: &egui::Context, text: &str) {
     // A window that just opened is sized on its first frame and drawn on the next.
+    // It may also move once more as the window settles: wait until it stays put.
     let mut all = vec![];
-    for _ in 0..3 {
+    let mut last = None;
+    for _ in 0..5 {
         all = texts(&run(app, ctx, vec![]));
-        if all.iter().any(|(t, _)| t.starts_with(text)) {
+        let at = all.iter().find(|(t, _)| t.starts_with(text)).map(|t| t.1);
+        if at.is_some() && at == last {
             break;
         }
+        last = at;
     }
     let at = all.iter().find(|(t, _)| t.starts_with(text)).unwrap_or_else(|| panic!("{text:?} is not shown; shown: {:?}", all.iter().map(|t| &t.0).collect::<Vec<_>>())).1;
     run(app, ctx, vec![egui::Event::PointerMoved(at)]);
+    // A tooltip is sized on its first frame and can sit under the pointer until the next.
+    run(app, ctx, vec![]);
     let press = |pressed| egui::Event::PointerButton { pos: at, button: egui::PointerButton::Primary, pressed, modifiers: egui::Modifiers::NONE };
     run(app, ctx, vec![press(true), press(false)]);
     run(app, ctx, vec![]);
@@ -1598,6 +1604,14 @@ fn a_value_kept_twice_changes_undoes_and_reverts_as_one() {
         ("House Flipper", json!({"moneyProgress": {"Money": 50, "_money": 50}}), "/moneyProgress/Money", "/moneyProgress/_money", json!(90), json!(90)),
         ("Ultimate Fishing Simulator", json!({"BAIT_CORN_01_amount": 0, "BAIT_CORN_01_isBought": false}), "/BAIT_CORN_01_amount", "/BAIT_CORN_01_isBought", json!(5), json!(true)),
         ("Ultimate Fishing Simulator", json!({"BAIT_CORN_01_amount": 5, "BAIT_CORN_01_isBought": true}), "/BAIT_CORN_01_amount", "/BAIT_CORN_01_isBought", json!(0), json!(false)),
+        (
+            "The Banner Saga",
+            json!({"saga_id": "saga1", "cast_info": {}, "caravans": [{"name": "other"}, {"name": "rookcaravan", "legend": {"renown": 7}, "vars": {"renown": "7"}}]}),
+            "/caravans/1/legend/renown",
+            "/caravans/1/vars/renown",
+            json!(90),
+            json!("90"),
+        ),
     ] {
         std::fs::write(&path, json.to_string()).unwrap();
         let mut app = opened(&ctx, &path);

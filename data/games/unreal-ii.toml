@@ -1,0 +1,23 @@
+name = "Unreal II: The Awakening"
+tab = "Player"
+accent = [150, 90, 50]
+kind = "Unreal II save"
+markers = ["/Save/Level"]
+subtitle = '''A .usa file from the Save folder. Health, shield and ammo. Close the game first.'''
+tiles = [
+    ["Map", "/Save/Level"],
+    ["Health", "/Player/Health"],
+    ["Shield", "/Player/Shield"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Shield", "/Player/Shield"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

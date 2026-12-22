@@ -1,0 +1,28 @@
+name = "Soldier of Fortune II: Double Helix"
+tab = "Player"
+accent = [100, 90, 50]
+kind = "Soldier of Fortune II save"
+markers = ["/Player/Health"]
+subtitle = '''A .sof2 file from the save folder. Health, armor, ammo and grenades. Close the game first.'''
+tiles = [
+    ["Map", "/Save/Map"],
+    ["Difficulty", "/Save/Difficulty"],
+    ["Health", "/Player/Health"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Grenades"
+path = "/Grenades"
+shape = "map"

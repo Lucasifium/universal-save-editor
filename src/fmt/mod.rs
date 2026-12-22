@@ -1,6 +1,7 @@
 //! Structured save formats. Each module turns bytes into an editable `TreeDoc`.
 
 pub mod adventure_creator;
+pub mod arx;
 pub mod alien_shooter;
 pub mod bedrock_db;
 pub mod balatro_cards;
@@ -25,6 +26,12 @@ pub mod sii;
 pub mod trucks;
 mod timespinner;
 pub mod totalwar;
+pub mod totalwar1;
+pub mod xgames;
+pub mod ufoet;
+pub mod swheist;
+pub mod bussim16;
+pub mod disciples_liberation;
 pub mod mgsv;
 pub mod bsonf;
 pub mod civ5;
@@ -112,6 +119,7 @@ pub mod wreckfest;
 pub mod deadisland;
 pub mod dontstarve;
 pub mod geometrydash;
+pub mod caesar3;
 pub mod content_warning;
 pub mod crosscode;
 pub mod rainworld;
@@ -227,7 +235,7 @@ pub mod ck3_traits;
 pub mod pdx;
 pub mod pdxbin;
 pub mod pdx_player;
-mod rimworld;
+pub mod rimworld;
 pub(crate) mod oni;
 pub mod oni_map;
 pub mod owlcat;
@@ -273,7 +281,12 @@ pub mod essentials_classic;
 pub mod pif;
 pub mod marshal;
 mod marshal_graph;
+pub mod forms;
 pub mod msgpack;
+pub mod powerwash;
+pub mod simcity4;
+pub mod starpoint;
+pub mod stream_parts;
 pub mod nightreign;
 pub mod ninesols;
 pub mod gunfire;
@@ -311,6 +324,8 @@ pub mod bsinfinite;
 pub mod ue3pkg;
 pub mod cbor;
 pub mod nbt;
+pub mod lz4net;
+pub mod majesty2;
 pub mod nrbf;
 pub mod fields;
 pub mod masseffect;
@@ -551,6 +566,82 @@ pub mod falcom;
 pub mod sky;
 mod sky_items;
 pub mod mm7;
+pub mod kbii;
+pub mod mw5;
+pub mod psychonauts2;
+pub mod dungeon_siege;
+pub mod gunfire_games;
+pub mod implode;
+pub mod phoenix_point;
+pub mod pyre;
+pub mod state_of_decay2;
+pub mod darksiders2;
+pub mod darksiders;
+pub mod bastion;
+pub mod simpsons;
+pub mod wizardry8;
+pub mod pirates;
+pub mod penumbra;
+pub mod hat_in_time;
+pub mod fable3;
+pub mod outer_worlds;
+pub mod ruined_king;
+pub mod sandrock;
+pub mod sudeki;
+pub mod arkham_asylum;
+pub mod aquaria;
+pub mod far_cry2;
+pub mod galaxy_on_fire2;
+pub mod doom;
+pub mod hexen;
+pub mod idtech4;
+pub mod ittle_dew2;
+pub mod jagged_alliance2;
+pub mod classic_unreal;
+pub mod crysis;
+pub mod unreal_package;
+pub mod serious_sam;
+pub mod amid_evil;
+pub mod sacred2;
+pub mod space_siege;
+pub mod lba2;
+pub mod painkiller;
+pub mod weird_west;
+pub mod lionheart;
+pub mod dark_sector;
+pub mod forgive_me_father;
+pub mod sinking_city;
+pub mod terminator_resistance;
+pub mod neversoft;
+pub mod gunslinger;
+pub mod theme_hospital;
+pub mod true_crime;
+pub mod quake;
+pub mod quake2;
+pub mod raven;
+pub mod rtcw;
+pub mod sof2;
+pub mod scrapland;
+pub mod shadowgrounds;
+pub mod spaceforce;
+mod text_values;
+pub mod anachronox;
+pub mod psychonauts;
+pub mod silverfall;
+pub mod risen;
+pub mod risen2;
+pub mod spelunky;
+pub mod spelunky2;
+pub mod system_shock;
+pub mod tank;
+pub mod tomb_raider;
+pub mod solasta;
+pub mod witcher1;
+pub mod freelancer;
+pub mod deadspace1;
+pub mod southpark;
+pub mod amalur;
+pub mod shadowrun;
 pub mod numenera;
 pub mod vampyr;
 pub mod obsidian;
@@ -1477,6 +1568,83 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if bloodborne::looks(d) {
         if let Ok(t) = bloodborne::parse(d) {
+            return Some(t);
+        }
+    }
+    for (looks, parse) in [
+        (caesar3::looks as fn(&[u8]) -> bool, caesar3::parse as fn(&[u8]) -> Option<TreeDoc>),
+        (simcity4::looks, simcity4::parse),
+        (powerwash::looks, powerwash::parse),
+        (starpoint::looks, starpoint::parse),
+        (majesty2::looks, majesty2::parse),
+        (totalwar1::looks, totalwar1::parse),
+        (xgames::looks, xgames::parse),
+        (ufoet::looks, ufoet::parse),
+        (swheist::looks, swheist::parse),
+        (bussim16::looks, bussim16::parse),
+        (disciples_liberation::looks, disciples_liberation::parse),
+        (stream_parts::looks, stream_parts::parse),
+    ] {
+        if looks(d) {
+            if let Some(t) = parse(d) {
+                return Some(t);
+            }
+        }
+    }
+    if kbii::looks(d) {
+        if let Ok(t) = kbii::parse(d) {
+            return Some(t);
+        }
+    }
+    for (looks, parse) in [(arx::looks as fn(&[u8]) -> bool, arx::parse as fn(&[u8]) -> Result<TreeDoc, String>), (dungeon_siege::looks, dungeon_siege::parse), (darksiders2::looks, darksiders2::parse), (darksiders::looks, darksiders::parse), (bastion::looks, bastion::parse), (simpsons::looks, simpsons::parse), (wizardry8::looks, wizardry8::parse), (pirates::looks, pirates::parse), (hat_in_time::looks, hat_in_time::parse), (risen::looks, risen::parse), (risen2::looks, risen2::parse), (outer_worlds::looks, outer_worlds::parse), (fable3::looks, fable3::parse), (ruined_king::looks, ruined_king::parse), (sandrock::looks, sandrock::parse), (sudeki::looks, sudeki::parse), (arkham_asylum::looks, arkham_asylum::parse), (psychonauts::looks, psychonauts::parse), (silverfall::looks, silverfall::parse), (anachronox::looks, anachronox::parse), (far_cry2::looks, far_cry2::parse), (aquaria::looks, aquaria::parse), (galaxy_on_fire2::looks, galaxy_on_fire2::parse), (doom::looks, doom::parse), (hexen::looks, hexen::parse), (idtech4::looks, idtech4::parse), (quake::looks, quake::parse), (ittle_dew2::looks, ittle_dew2::parse), (jagged_alliance2::looks, jagged_alliance2::parse), (amid_evil::looks, amid_evil::parse), (sacred2::looks, sacred2::parse), (space_siege::looks, space_siege::parse), (lba2::looks, lba2::parse), (sinking_city::looks, sinking_city::parse), (painkiller::looks, painkiller::parse), (weird_west::looks, weird_west::parse), (lionheart::looks, lionheart::parse), (dark_sector::looks, dark_sector::parse), (forgive_me_father::looks, forgive_me_father::parse), (terminator_resistance::looks, terminator_resistance::parse), (neversoft::looks, neversoft::parse), (gunslinger::looks, gunslinger::parse), (classic_unreal::looks, classic_unreal::parse), (crysis::looks, crysis::parse), (serious_sam::looks, serious_sam::parse), (theme_hospital::looks, theme_hospital::parse), (true_crime::looks, true_crime::parse), (quake2::looks, quake2::parse), (raven::looks, raven::parse), (rtcw::looks, rtcw::parse), (sof2::looks, sof2::parse), (scrapland::looks, scrapland::parse), (shadowgrounds::looks, shadowgrounds::parse), (spaceforce::looks, spaceforce::parse), (spelunky::looks, spelunky::parse), (spelunky2::looks, spelunky2::parse), (system_shock::looks, system_shock::parse), (tomb_raider::looks, tomb_raider::parse), (gunfire_games::looks as fn(&[u8]) -> bool, gunfire_games::parse as fn(&[u8]) -> Result<TreeDoc, String>), (phoenix_point::looks, phoenix_point::parse), (pyre::looks as fn(&[u8]) -> bool, pyre::parse as fn(&[u8]) -> Result<TreeDoc, String>), (state_of_decay2::looks, state_of_decay2::parse)] {
+        if looks(d) {
+            if let Ok(t) = parse(d) {
+                return Some(t);
+            }
+        }
+    }
+    if psychonauts2::looks(d) {
+        if let Ok(t) = psychonauts2::parse(d) {
+            return Some(t);
+        }
+    }
+    if mw5::looks(d) {
+        if let Ok(t) = mw5::parse(d) {
+            return Some(t);
+        }
+    }
+    if solasta::looks(d) {
+        if let Some(t) = solasta::parse(d) {
+            return Some(t);
+        }
+    }
+    if witcher1::looks(d) {
+        if let Some(t) = witcher1::parse(d) {
+            return Some(t);
+        }
+    }
+    if freelancer::looks(d) {
+        if let Some(t) = freelancer::parse(d) {
+            return Some(t);
+        }
+    }
+    if amalur::looks(d) {
+        if let Ok(t) = amalur::parse(d) {
+            return Some(t);
+        }
+    }
+    if southpark::looks(d) {
+        if let Ok(t) = southpark::parse(d) {
+            return Some(t);
+        }
+    }
+    if deadspace1::looks(d) {
+        if let Some(t) = deadspace1::parse(d) {
+            return Some(t);
+        }
+    }
+    if shadowrun::looks(d) {
+        if let Some(t) = shadowrun::parse(d) {
             return Some(t);
         }
     }
@@ -2634,6 +2802,11 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
     // Noita's player.xml: every nested `Entity` is a list even when it holds one (a lone quick-slot item or a one-spell wand), so the screen's pointers stay the same.
     if t.starts_with("<Entity") && t.get(..400).is_some_and(|h| h.contains("name=\"DEBUG_NAME:player\"")) {
         if let Ok(doc) = xml::parse_with(text, text.as_bytes(), &["Entity"]) {
+            return Some(doc);
+        }
+    }
+    if penumbra::looks(t) {
+        if let Ok(doc) = penumbra::parse(text) {
             return Some(doc);
         }
     }

@@ -1,0 +1,46 @@
+name = "The Witcher: Enhanced Edition"
+tab = "Geralt"
+accent = [170, 60, 50]
+kind = "The Witcher save"
+markers = ["/Geralt/Orens", "/Geralt/Experience"]
+subtitle = '''<save name>.TheWitcherSave from Documents\The Witcher\saves. Talents are the ones you still have to spend. Experience counts towards the next level the next time you earn some. Ingredients and food can go up to a full stack; the rest of the bag is shown only. Close the game first.'''
+tiles = [
+    ["Orens", "/Geralt/Orens"],
+    ["Level", "/Geralt/Level"],
+]
+
+[[sections]]
+title = "Geralt"
+rows = [
+    ["Orens", "/Geralt/Orens"],
+    ["Experience", "/Geralt/Experience"],
+    ["Bronze talents", "/Geralt/Bronze talents"],
+    ["Silver talents", "/Geralt/Silver talents"],
+    ["Gold talents", "/Geralt/Gold talents"],
+    ["Toxicity", "/Geralt/Toxicity"],
+]
+
+[[lists]]
+title = "Ingredients"
+path = "/Ingredients"
+shape = "map"
+
+[lists.max]
+ids = ["*"]
+cap = 50
+about = "Raises every alchemy ingredient you carry to 50, a full stack. Quest items are left alone."
+
+[[lists]]
+title = "Food"
+path = "/Food"
+shape = "map"
+
+[[lists]]
+title = "Potions"
+path = "/Potions"
+shape = "map"
+
+[[lists]]
+title = "Other items"
+path = "/Other items"
+shape = "map"

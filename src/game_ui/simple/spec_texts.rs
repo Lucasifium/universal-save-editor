@@ -537,5 +537,6 @@ pub fn all() -> Vec<&'static str> {
         tr("None"),
         tr("Blade level"),
         tr("+99 with star"),
+        tr("Raises the sticks, clay, boards, metal ingots, plates and nails, coal, flax, cloth, leather, resin, rope and other crafting materials here to one full stack each: 64 for most, 32 for firewood, flax, cloth and nails, 16 for ingots and rope, 8 for metal plates and 128 for feathers. Food, tools, gears, blocks and ores are left alone."),
     ]
 }

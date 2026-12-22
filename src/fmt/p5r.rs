@@ -202,7 +202,13 @@ const ITEM_LISTS: [(&str, usize, usize, u16, Items); 9] = [
 ];
 const ITEM_COPY: usize = 0x18510;
 /// The most of one item the game lets you carry.
-const MAX_ITEM: i64 = 99;
+pub const MAX_ITEM: i64 = 99;
+
+/// What infiltration tools are made of.
+pub const TOOL_MATERIALS: [&str; 11] = [
+    "Silk Yarn", "Thick Parchment", "Tin Clasp", "Plant Balm", "Cork Bark", "Iron Sand", "Condenser Lens", "Aluminum Sheet",
+    "Tanned Leather", "Red Phosphorus", "Liquid Mercury",
+];
 
 #[derive(Clone, Copy, PartialEq)]
 enum Items {
@@ -783,5 +789,11 @@ pub mod tests {
         println!("{:?}", doc.view.pointer("/Ryuji/Persona"));
         std::fs::write(format!("{path}.plain"), &data).unwrap();
         std::fs::write(format!("{path}.head"), &h).unwrap();
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("blank", &blank(), 30);
     }
 }

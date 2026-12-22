@@ -1,0 +1,43 @@
+name = "The Outer Worlds"
+tab = "Character"
+accent = [190, 90, 50]
+kind = "The Outer Worlds save"
+markers = ["/Character/Level"]
+subtitle = '''SaveGame.dat from a save's own folder. Bits, unspent skill points, item counts and reputations. Close the game first.'''
+tiles = [
+    ["Level", "/Character/Level"],
+    ["Bits", "/Character/Bits"],
+    ["Skill points", "/Character/Skill points"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Bits", "/Character/Bits"],
+    ["Skill points", "/Character/Skill points"],
+]
+
+[[tables]]
+title = "Reputation"
+path = "/Reputation"
+cols = [["Liked", "/Liked"], ["Disliked", "/Disliked"]]
+
+[[lists]]
+title = "Ammo and parts"
+path = "/Ammo and parts"
+shape = "map"
+
+[[lists]]
+title = "Consumables"
+path = "/Consumables"
+shape = "map"
+
+[[lists]]
+title = "Mods"
+path = "/Mods"
+shape = "map"
+
+[[lists]]
+title = "Junk"
+path = "/Junk"
+shape = "map"

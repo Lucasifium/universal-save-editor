@@ -124,4 +124,10 @@ mod tests {
             assert!(!looks(&made(l)[..5000]));
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("made", &made(&LAYOUTS[0]), 30);
+    }
 }

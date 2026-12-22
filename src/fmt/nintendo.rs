@@ -187,16 +187,14 @@ pub fn parse_ki(d: &[u8]) -> Result<TreeDoc, String> {
         if float {
             b.ranged(&["Statistics", name], at, Kind::F32, 0, 9);
         } else {
-            // The solo time is part of the total, so neither can pass the other.
-            let (lo, hi) = match i {
-                1 => (ki_u32(d, at + 4), u32::MAX),
-                2 => (0, ki_u32(d, at - 4)),
-                _ => (0, u32::MAX),
-            };
-            b.ranged(&["Statistics", name], at, Kind::U32, lo.into(), hi.into());
+            b.ranged(&["Statistics", name], at, Kind::U32, 0, u32::MAX.into());
         }
     }
-    Ok(b.finish(KI_KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first. The save is the decrypted 0x.sav. Weapons are not edited yet.")))
+    let mut doc = b.finish(KI_KIND, Checksum::None);
+    // The solo time is part of the total.
+    let time = |i: usize| format!("/Statistics/{}", KI_STATS[i].1);
+    doc.rule(std::sync::Arc::new(crate::tree::Within(vec![(time(2), time(1))])));
+    Ok(doc.with_note(crate::i18n::tx("Close the emulator first. The save is the decrypted 0x.sav. Weapons are not edited yet.")))
 }
 
 pub fn tkc_looks(d: &[u8]) -> bool {
@@ -288,6 +286,9 @@ mod tests {
         let mut doc = parse_ki(&d).unwrap();
         let solo = "/Statistics/Total Solo play time (in seconds)";
         assert!(doc.set(solo, u32::MAX.into()).is_err(), "past the total play time");
+        doc.set("/Statistics/Total play time (in seconds)", 5.into()).unwrap();
+        assert_eq!(doc.view.pointer(solo), Some(&5.into()), "the solo time comes down with it");
+        assert!(ki_looks(&doc.to_bytes().unwrap()));
         doc.set("/Statistics/Total play time (in seconds)", u32::MAX.into()).unwrap();
         assert!(ki_looks(&doc.to_bytes().unwrap()));
         // Over the hearts cap, solo time above the total, or a weapon class the game lacks.
@@ -320,5 +321,11 @@ mod tests {
             assert!(!ki_looks(&d));
             assert!(parse_ki(&d).is_err());
         }
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("ki_save", &ki_save(), 30);
     }
 }
