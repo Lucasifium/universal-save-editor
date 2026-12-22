@@ -1,0 +1,96 @@
+name = "Fort Zombie"
+tab = "Fort"
+accent = [110, 130, 70]
+kind = "XML"
+markers = ["/GameSaveData/BaseManager", "/GameSaveData/HumanManager", "/GameSaveData/ZombieClock"]
+subtitle = '<name>.sav (one file per slot) from Documents\Fort Zombie Saved Games. Survivor stats and health, supplies and generators. Close the game first.'
+
+[[tables]]
+title = "People"
+path = "/GameSaveData/HumanManager/Humans/HumanSaveData"
+name = ["/Name"]
+cols = [
+    ["Smarts", "/CurrentStats/Smarts"],
+    ["Power", "/CurrentStats/Power"],
+    ["Speed", "/CurrentStats/Speed"],
+    ["Finesse", "/CurrentStats/Finesse"],
+    ["Toughness", "/CurrentStats/Toughness"],
+]
+
+[[tables]]
+title = "Health"
+path = "/GameSaveData/HumanManager/Humans/HumanSaveData"
+name = ["/Name"]
+cols = [
+    ["Head", "/Health/Head"],
+    ["Torso", "/Health/Torso"],
+    ["Left arm", "/Health/LeftArm"],
+    ["Right arm", "/Health/RightArm"],
+    ["Legs", "/Health/Legs"],
+]
+
+[[tables]]
+title = "Stores"
+path = "/GameSaveData/BaseManager/Inventory/Items/ItemSaveData"
+name = ["/ItemClassName"]
+cols = [
+    ["Food", "/FoodUnits"],
+    ["Fuel", "/FuelUnits"],
+    ["Medicine", "/MedicineUnits"],
+    ["Rounds", "/NumRounds"],
+]
+names = [
+    ["Med_AntiB", "Antibiotics"],
+    ["Med_MTape", "Medical tape"],
+    ["Med_Medkit", "Medkit"],
+    ["Med_PainKiller", "Painkillers"],
+    ["Reagents_HWater", "Holy water"],
+    ["Reagents_Lighter", "Lighter"],
+    ["Reagents_Milk", "Milk"],
+    ["Reagents_Rattle", "Rattle"],
+    ["Reagents_Wine", "Wine"],
+    ["Supplies_Bungies", "Bungies"],
+    ["Supplies_DuctTape", "Duct tape"],
+    ["Supplies_GasCylinder", "Gas cylinder"],
+    ["Supplies_Knife", "Knife"],
+    ["Supplies_Nails", "Nails"],
+    ["Supplies_Rope", "Rope"],
+    ["Supplies_Spraycan_Paint", "Spray paint"],
+    ["Supplies_Spring", "Spring"],
+    ["ammobox_12g_Shot", "12 gauge shells"],
+    ["ammobox_303cal", ".303 ammo box"],
+    ["ammobox_38cal_fed", ".38 ammo box"],
+    ["ammobox_7.62mm", "7.62 mm ammo box"],
+    ["ammobox_9mm", "9 mm ammo box"],
+    ["food_Bacon", "Bacon"],
+    ["food_Cookies", "Cookies"],
+    ["food_GranolaBar", "Granola bar"],
+    ["food_Ham", "Ham"],
+    ["food_Sausages", "Sausages"],
+    ["food_brans", "Brans"],
+    ["food_chocolate", "Chocolate"],
+    ["food_citrol", "Citrol"],
+    ["food_colacola", "Cola"],
+    ["food_fud", "Fud"],
+    ["food_herkeysjerkey", "Herkey's jerkey"],
+    ["food_natural_living", "Natural living"],
+    ["food_salad", "Salad"],
+    ["food_sup", "Sup"],
+    ["supply_carbattery", "Car battery"],
+    ["supply_gascan", "Gas can"],
+    ["supply_waterjug", "Water jug"],
+    ["weap_ak47_light", "AK-47"],
+    ["weap_broadsword", "Broadsword"],
+]
+
+[[tables]]
+title = "Generators"
+path = "/GameSaveData/BaseManager/Generators/GeneratorSaveData"
+name = ["/DisplayName"]
+cols = [
+    ["Health", "/Health"],
+    ["Maximum health", "/MaxHealth"],
+    ["Output", "/Output"],
+    ["Highest output", "/MaxOutput"],
+    ["Fuel a day", "/DailyFuelRequired"],
+]

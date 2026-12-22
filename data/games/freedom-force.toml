@@ -1,0 +1,23 @@
+name = "Freedom Force"
+tab = "Heroes"
+accent = [60, 90, 200]
+kind = "Freedom Force save"
+markers = ["/Heroes"]
+subtitle = '''<name>.dat (one file per slot) from <install folder>\Data\SaveGames. Each hero's experience, character points and power levels. Close the game first.'''
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+name = ["/Hero"]
+cols = [
+    ["Experience", "/Experience"],
+    ["Character points", "/Character points"],
+]
+
+[[tables]]
+title = "Powers"
+path = "/Powers"
+name = ["/Power"]
+cols = [
+    ["Level", "/Level"],
+]

@@ -1,0 +1,31 @@
+name = "Silent Hill: Townfall"
+tab = "Simon"
+accent = [120, 130, 130]
+kind = "Unreal Engine save (SaveData)"
+markers = ["/SavedFloatMap/TFPC_Health", "/SavedFloatMap/TFPC_MaxHealth"]
+subtitle = 'SaveGame.sav from AppData\Local\Townfall\Saved\SaveGames. Health, and the counters behind the results and achievements. Close the game first.'
+tiles = [["Health", "/SavedFloatMap/TFPC_Health"]]
+
+[[sections]]
+title = "Health"
+rows = [
+    ["Health", "/SavedFloatMap/TFPC_Health"],
+    ["Maximum health", "/SavedFloatMap/TFPC_MaxHealth"],
+]
+
+[[sections]]
+title = "This playthrough"
+rows = [
+    ["Deaths", "/SavedIntMap/Deaths_CurrentPlaythrough"],
+    ["Saves made", "/SavedIntMap/TFPC_NumSavesCreated"],
+    ["Healing items used", "/SavedIntMap/TFPC_NumHealthItemsUsed"],
+    ["Cannula refills", "/SavedIntMap/TFPC_NumCannulaRefills"],
+    ["Items crafted", "/SavedIntMap/TFPC_NumItemsCrafted"],
+    ["Enemies killed", "/SavedIntMap/TFPC_NumEnemiesKilled"],
+    ["Times spotted", "/SavedIntMap/TFPC_NumTimesSpotted"],
+    ["Grapples escaped", "/SavedIntMap/TFPC_NumGrapplesEscaped"],
+    ["Objects thrown", "/SavedIntMap/TFPC_NumObjectsThrown"],
+    ["Pistol shots", "/SavedIntMap/TFPC_NumPistolShotsFired"],
+    ["Shotgun shots", "/SavedIntMap/TFPC_NumShotgunShotsFired"],
+    ["Flare gun shots", "/SavedIntMap/TFPC_NumFlareGunShotsFired"],
+]

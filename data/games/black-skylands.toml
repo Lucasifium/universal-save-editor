@@ -1,0 +1,31 @@
+name = "Black Skylands"
+tab = "Player"
+accent = [90, 170, 220]
+kind = "JSON"
+markers = ["/inventory/_consumablesStorage/_consumables/Money", "/inventory/_shipInventories"]
+subtitle = '''save.dat from AppData\LocalLow\HungryCouch\BlackSkylands\Saves. Money, health, supplies and spare ammo. Close the game first.'''
+tiles = [
+    ["Money", "/inventory/_consumablesStorage/_consumables/Money"],
+    ["Health", "/player/0/hp"],
+    ["Medkits", "/inventory/_consumablesStorage/_consumables/Medkit"],
+]
+
+[[sections]]
+title = "Supplies"
+rows = [
+    ["Luma energy", "/inventory/_consumablesStorage/_consumables/LumaEnergy"],
+    ["Ship energy", "/inventory/_consumablesStorage/_consumables/ShipEnergy"],
+]
+
+[[sections]]
+title = "Spare ammo"
+rows = [
+    ["Pistols", "/inventory/freeAmmo/Pistols"],
+    ["Shotguns", "/inventory/freeAmmo/Shotguns"],
+    ["Assault rifles", "/inventory/freeAmmo/Assault"],
+    ["Rifles", "/inventory/freeAmmo/Rifles"],
+    ["Sniper rifles", "/inventory/freeAmmo/SniperRifles"],
+    ["Submachine guns", "/inventory/freeAmmo/SubMachineGuns"],
+    ["Special weapons", "/inventory/freeAmmo/Specials"],
+    ["Grenades", "/inventory/freeAmmo/Grenades"],
+]

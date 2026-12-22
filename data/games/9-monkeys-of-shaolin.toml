@@ -1,0 +1,10 @@
+name = "9 Monkeys of Shaolin"
+tab = "Upgrades"
+accent = [200, 60, 50]
+kind = "Unreal Engine save (UpgradeTreeSaveGame_BP_C)"
+markers = ["/ListOfUpgrades/EFirstPlayerIdx/UpgradePoints"]
+subtitle = '''UpgradeTreeSaveFile.sav from %LOCALAPPDATA%\9MonkeysOfShaolin\Saved\SaveGames. The upgrade points of both players. Close the game first.'''
+tiles = [
+    ["First player", "/ListOfUpgrades/EFirstPlayerIdx/UpgradePoints"],
+    ["Second player", "/ListOfUpgrades/ESecondPlayerIdx/UpgradePoints"],
+]

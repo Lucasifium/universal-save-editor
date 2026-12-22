@@ -1,0 +1,20 @@
+name = "Farming Simulator 2013"
+tab = "Farm"
+accent = [110, 160, 60]
+kind = "XML"
+markers = ["/careerSavegame/@money", "/careerSavegame/@foundHorseshoeCount"]
+subtitle = '''careerSavegame.xml (one folder per slot) from Documents\My Games\FarmingSimulator2013. Money, loan, difficulty and the farm's totals. Close the game first.'''
+tiles = [
+    ["Money", "/careerSavegame/@money"],
+    ["Play time", "/careerSavegame/@playTime"],
+]
+
+[[sections]]
+title = "Farm"
+rows = [
+    ["Loan", "/careerSavegame/@loan"],
+    ["Loan interest rate", "/careerSavegame/@loanAnnualInterestRate"],
+    ["Revenue", "/careerSavegame/@revenue"],
+    ["Expenses", "/careerSavegame/@expenses"],
+    ["Day", "/careerSavegame/@currentDay"],
+]

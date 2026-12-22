@@ -1,0 +1,19 @@
+name = "Neon White"
+tab = "Heaven"
+accent = [230, 90, 160]
+markers = ["/_moneySidequest", "/relationships/values", "/levelRushes"]
+subtitle = '''savedata.dat from AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id>. Insight with every character and the gifts you can give them. Close the game first.'''
+
+[[tables]]
+title = "Characters"
+path = "/relationships/values"
+name = ["/actorID"]
+cols = [["Insight", "/relationshipXP"], ["Gifts to give", "/giftsAvailable"]]
+names = [
+    ["RED", "Neon Red"],
+    ["YELLOW", "Neon Yellow"],
+    ["VIOLET", "Neon Violet"],
+    ["GREEN", "Neon Green"],
+    ["RAZ", "Raz"],
+    ["MIKEY", "Mikey"],
+]

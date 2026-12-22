@@ -1,0 +1,98 @@
+name = "Bloons TD 5"
+tab = "Profile"
+accent = [90, 170, 60]
+markers = ["/Items/MonkeyMoney", "/Items/TowerInventory", "/Levels/RankXP"]
+subtitle = 'Profile.save from Steam\userdata\<account>\306020\local\Data\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab. Close the game first.'
+tiles = [
+    ["Monkey money", "/Items/MonkeyMoney"],
+    ["Tokens", "/Items/Tokens"],
+    ["Rank", "/Levels/Rank"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Rank", "/Levels/Rank"],
+    ["Rank experience", "/Levels/RankXP"],
+]
+
+[[lists]]
+title = "Special agents"
+path = "/Items/TowerInventory"
+shape = "array"
+id_key = "Type"
+qty_keys = ["Amount"]
+names = [
+    ["MeerkatSpy", "Meerkat Spy"],
+    ["TribalTurtle", "Tribal Turtle"],
+    ["PortableLake", "Portable Lake"],
+    ["Pontoon", "Pontoon"],
+    ["BloonsdayDevice", "Bloonsday Device"],
+    ["AngrySquirrel", "Angry Squirrel"],
+    ["SuperMonkeyStorm", "Super Monkey Storm"],
+    ["BeeKeeper", "Beekeeper"],
+    ["BloonberryBush", "Bloonberry Bush"],
+    ["Radadactyl", "Radadactyl"],
+    ["BananaFarmer", "Banana Farmer"],
+]
+
+[[tables]]
+title = "Tower experience"
+path = "/Levels/Towers"
+name = ["/Type"]
+cols = [
+    ["Experience", "/XP"],
+]
+only = ["DartMonkey", "TackTower", "SniperMonkey", "BoomerangThrower", "NinjaMonkey", "BombTower", "IceTower", "GlueGunner", "MonkeyBuccaneer", "MonkeyAce", "SuperMonkey", "MonkeyApprentice", "MonkeyVillage", "BananaFarm", "MortarTower", "DartlingGun", "SpikeFactory", "HeliPilot", "MonkeyEngineer", "Bloonchipper", "MonkeySub"]
+names = [
+    ["DartMonkey", "Dart Monkey"],
+    ["TackTower", "Tack Shooter"],
+    ["SniperMonkey", "Sniper Monkey"],
+    ["BoomerangThrower", "Boomerang Thrower"],
+    ["NinjaMonkey", "Ninja Monkey"],
+    ["BombTower", "Bomb Tower"],
+    ["IceTower", "Ice Tower"],
+    ["GlueGunner", "Glue Gunner"],
+    ["MonkeyBuccaneer", "Monkey Buccaneer"],
+    ["MonkeyAce", "Monkey Ace"],
+    ["SuperMonkey", "Super Monkey"],
+    ["MonkeyApprentice", "Monkey Apprentice"],
+    ["MonkeyVillage", "Monkey Village"],
+    ["BananaFarm", "Banana Farm"],
+    ["MortarTower", "Mortar Tower"],
+    ["DartlingGun", "Dartling Gun"],
+    ["SpikeFactory", "Spike Factory"],
+    ["HeliPilot", "Heli Pilot"],
+    ["MonkeyEngineer", "Monkey Engineer"],
+    ["Bloonchipper", "Bloonchipper"],
+    ["MonkeySub", "Monkey Sub"],
+]
+
+[[tables]]
+title = "Specialty buildings"
+path = "/Items/Specialties"
+name = ["/Type"]
+cols = [
+    ["Level", "/Level"],
+]
+names = [
+    ["AcePrivateHangar.json", "Ace Private Hangar"],
+    ["AlsCustomChippers.json", "Al's Custom Chippers"],
+    ["BombingRange.json", "Bombing Range"],
+    ["BoomerangDojo.json", "Boomerang Dojo"],
+    ["DartTrainingFacility.json", "Dart Training Facility"],
+    ["DartlingAmmoDump.json", "Dartling Ammo Dump"],
+    ["EngineersWorkshop.json", "Engineer's Workshop"],
+    ["GlueSupplyDepot.json", "Glue Supply Depot"],
+    ["HeloHangar.json", "Helo Hangar"],
+    ["IceFortress.json", "Ice Fortress"],
+    ["MageSpire.json", "Mage Spire"],
+    ["MortarEmplacement.json", "Mortar Emplacement"],
+    ["NinjaAcademy.json", "Ninja Academy"],
+    ["PirateCove.json", "Pirate Cove"],
+    ["RifleRange.json", "Rifle Range"],
+    ["SpecialtyLand.json", "Specialty Land"],
+    ["SpikesRUs.json", "Spikes R Us"],
+    ["SuperMonkeyLair.json", "Super Monkey Lair"],
+    ["TackResearchCenter.json", "Tack Research Center"],
+]

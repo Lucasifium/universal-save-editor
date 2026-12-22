@@ -1,0 +1,14 @@
+name = "Styx: Master of Shadows"
+tab = "Styx"
+accent = [120, 170, 70]
+kind = "Styx: Master of Shadows save"
+markers = ["/Skill points"]
+subtitle = '''AutoSave.sav from Documents\My Games\Styx\Save. Skill points, vials, sand, acid and throwing knives, up to 9 of each. Close the game first.'''
+tiles = [
+    ["Skill points", "/Skill points"],
+    ["Health vials", "/Health vials"],
+    ["Amber vials", "/Amber vials"],
+    ["Sand", "/Sand"],
+    ["Acid", "/Acid"],
+    ["Throwing knives", "/Throwing knives"],
+]
