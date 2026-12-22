@@ -60,14 +60,13 @@ each written back byte for byte (the few the parser can't write back exactly ope
 They open with every value by name (objects, lists, maps, enums) and are written back with only the
 edited numbers, flags and text changed; dates, bytes and shared references are kept as they were.
 *OpenFL and HaxeFlixel games (Haxe saves)* lists the `%APPDATA%\<company>` folders, which covers
-Friday Night Funkin' and its engines and mods. Checked on a public Friday Night Funkin' save, written
-back byte for byte.
+Friday Night Funkin' and its engines and mods. An unchanged save is written back byte for byte.
 
 **Koei Tecmo games**: Nioh, Nioh 2 and Nioh 3, Wo Long: Fallen Dynasty, Fatal Frame II: Crimson
 Butterfly Remake and Stranger of Paradise: Final Fantasy Origin decrypt on open and encrypt again
 on save with the file's own keys, so an unchanged save writes back byte for byte. Wo Long and Fatal
 Frame II keep JSON inside, which opens with every value by name, and both of their checksums are
-made again. Ported from KatanaSaveDataResigner (MIT); checked on its test files, not yet in the games.
+made again. Ported from KatanaSaveDataResigner (MIT).
 
 **Dead Cells**: the save's SHA-1 and zlib packing are handled, so the unpacked data can be changed
 in the hex view or found with the value search and saved back with a fresh checksum.
@@ -79,7 +78,7 @@ blocks. A PlayStation 2 card from PCSX2 (`.ps2` with error-correction codes, or 
 lists every file in every save folder the same way; saving writes the card's codes again. DeSmuME
 `.dsv` saves open without their footer, which is put back on save. The editor doesn't know each
 game's own checksums inside these saves, so find values with the value search and test the edit in
-the emulator. Checked on a public PlayStation card and on PS2 cards made by mymc.
+the emulator.
 
 **Single PlayStation 1 and 2 saves**: the files cheat devices and PC tools export open the same
 way, one file of the save folder at a time: `.mcs` and `.psx` (PlayStation), `.psu` (uLaunchELF),
@@ -127,8 +126,7 @@ older ones with the game's own key ("Autostrong": Resident Evil 2 and 3 from 201
 **JSON saves with a key built into the game**: Megabonk (AES), Eiyuden Chronicle: Hundred Heroes
 (Triple-DES), Suikoden I & II HD Remaster (AES with a salt, which is kept), Bounty of One, Idle Slayer
 and CloverPit (XOR) open already decrypted, show every value by name, and are encrypted again on save.
-A key is only used when it gives back JSON. Bounty of One was checked on a public sample save; the
-others follow the published keys.
+A key is only used when it gives back JSON.
 
 **The Long Dark**: the slot file is LZF-packed JSON that holds more LZF/base64 entries (`boot`,
 `global`) and JSON inside strings. All of it opens as one tree, and every level is packed again on
@@ -147,7 +145,7 @@ read back).
 **S.T.A.L.K.E.R. (Shadow of Chernobyl, Clear Sky, Call of Pripyat)**: the `.sav`/`.scop` LZO container is unpacked
 and packed again; the player's money, rank and reputation are on their own screen, with name, health and the
 carried items; the rounds in each ammo box can be changed and boxes added or taken out, other items
-are shown read only. Checked on public saves of all three games.
+are shown read only.
 
 **FANTASIAN Neo Dimension**: `root.json` holds every save slot, each encrypted on its own. One slot
 opens at a time (Tools › Open another file in this archive lists the rest), decrypted and shown as one
@@ -238,7 +236,7 @@ The games with a screen of their own are listed under *Game screens* above.
 | KiriKiri / KAG | `.ksd`, `.kdt` (`saveStruct` text: plain, scrambled, packed or after a load-screen picture) | sample files, round-trip tests |
 | Adventure Creator (Unity) | save files in JSON, XML or binary form; global and scene variables one by one | sample files, round-trip tests |
 | Unity (Odin Serializer) | binary data of any game; dictionaries by key | sample files, round-trip tests |
-| WOLF RPG Editor | `SaveData<nn>.sav` (scrambled or plain, with its byte-sum check; the game's own database and its plain variables, up to version 3.279) | sample saves, round-trip tests |
+| WOLF RPG Editor | `SaveData<nn>.sav` (scrambled or plain, with its byte-sum check; the game's own database and its plain variables, up to version 3.279), for viewing | sample saves, round-trip tests |
 | Kagero: Deception II (PlayStation) | *Traps* (PlayStation memory card, `.mcs`, `.psx` or `.psv` save, USA and Europe): the Ark you hold and the total earned, clear count, slain enemies, endings seen, every trap unlocked and how often each was used, and the options; the check bytes are written again (checked on public saves) |
 | LÖVE / Lua games | `return { ... }` table saves (plain or deflated) | sample saves |
 | TyranoScript / TyranoBuilder | *Story* (`.sav`, URL-escaped JSON): the variables of every save slot, and those all slots share | sample files, JavaScript `escape()` test vectors |
