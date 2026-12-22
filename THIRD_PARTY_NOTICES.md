@@ -59,6 +59,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [ff12tza-utils (Final Fantasy XII The Zodiac Age item, gambit and license names)](https://github.com/LuminaSapphira/ff12tza-utils) | LuminaSapphira | MIT |
 | [ff9SaveLib (Final Fantasy IX save field order, used to place the item list and party records)](https://github.com/EuanFH/ff9SaveLib) | EuanFH | GPL-3.0 |
 | [y0-cli-save (Yakuza 0 item ids, names, limits and places in the save, and the hostess list)](https://github.com/apocalyptech/y0-cli-save) | CJ Kucera (apocalyptech) | BSD-3-Clause |
+| [swh_savegame (SteamWorld Heist save layout)](https://github.com/apocalyptech/swh_savegame) | CJ Kucera (apocalyptech) | BSD-3-Clause |
 | [Memoria (Final Fantasy IX item and ability names and ability costs)](https://github.com/Albeoris/Memoria) | Albeoris and contributors | MIT |
 | [game-tools-collection (Octopath Traveler and Octopath Traveler II item ids, kinds, names and the 99 stack limit; equipment slots, job and support skill names and ids)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Final Fantasy VII item and materia names; its test save used for checks only, not included)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
@@ -438,6 +439,7 @@ Copyright notices of the projects above whose code or tables were used:
 - Dark Souls Remastered and Sekiro save editors (item tables): alfizari. Licensed under Apache-2.0.
 - XBDE Save Editor (Xenoblade Chronicles: Definitive Edition layout, limits, ids and names): Copyright (c) 2026 Jing Haihan. Licensed under MIT.
 - y0-cli-save (Yakuza 0 item ids, names, limits and places in the save, and the hostess list): Copyright (c) 2021 CJ Kucera. Licensed under BSD-3-Clause.
+- swh_savegame (SteamWorld Heist save layout): Copyright (c) 2017 CJ Kucera. Licensed under BSD-3-Clause.
 - Nioh 2 save editor (item and effect names): alfizari. Licensed under Apache-2.0.
 - EldenRing-SaveForge (Elden Ring carry and storage limits, weapon and Ash of War data, bell bearing flags): oisis. Licensed under GPL-3.0.
 - ER-Save-Editor (Elden Ring item names): ClayAmore. Licensed under Apache-2.0.

@@ -1,0 +1,22 @@
+name = "Homeworld: Deserts of Kharak"
+tab = "Fleet"
+accent = [210, 150, 80]
+markers = ["/**/LinkedToCommanderBank"]
+subtitle = '''A .sbsave mission save, or M<number>.sbfleet with the fleet a mission starts with, from Steam\steamapps\common\Deserts of Kharak\Win64\out\cloud. The resources to build and research with. Close the game first.'''
+tiles = [
+    ["Construction units", "/1/CommanderManager/Commanders/0/Value/Storage/LocalInventories/=?Key=Resource1/Value/CurrentAmount"],
+    ["Resource units", "/1/CommanderManager/Commanders/0/Value/Storage/LocalInventories/=?Key=Resource2/Value/CurrentAmount"],
+    ["Construction units", "/Storage/LocalInventories/=?Key=Resource1/Value/CurrentAmount"],
+    ["Resource units", "/Storage/LocalInventories/=?Key=Resource2/Value/CurrentAmount"],
+]
+
+[[sections]]
+title = "Fleet"
+rows = [
+    ["Construction units", "/1/CommanderManager/Commanders/0/Value/Storage/LocalInventories/=?Key=Resource1/Value/CurrentAmount"],
+    ["Resource units", "/1/CommanderManager/Commanders/0/Value/Storage/LocalInventories/=?Key=Resource2/Value/CurrentAmount"],
+    ["Construction units", "/Storage/LocalInventories/=?Key=Resource1/Value/CurrentAmount"],
+    ["Resource units", "/Storage/LocalInventories/=?Key=Resource2/Value/CurrentAmount"],
+    ["Carrier health", "/HealthComponents/0/Value/CurrentHealth"],
+    ["Carrier health when repaired", "/HealthComponents/0/Value/MaxHealth"],
+]

@@ -109,6 +109,8 @@ pub enum Layer {
     NineKings,
     /// Content Warning: named JSON parts joined by `|` under a version line.
     ContentWarning,
+    /// Plain names and values in a small layout of their own (see `fmt::forms`).
+    Form(&'static fmt::forms::Form),
     /// JSON with every character XORed with 0x81 (The Messenger).
     CharXor { tail: Vec<u8> },
     /// JSON text followed by NUL bytes (SnowRunner's `CompleteSave.cfg` ends in one).
@@ -154,6 +156,8 @@ pub enum Layer {
     Ottd(fmt::ottd::Packed),
     /// Underrail `global.dat`: a 24-byte header kept as it is, then gzip around a .NET message.
     Underrail(fmt::underrail::Packed),
+    /// Homeworld: Deserts of Kharak: a row of LZ4 chunks around JSON text.
+    Lz4Net(fmt::lz4net::Packed),
     /// Final Fantasy VIII on PC: a length, then LZSS around the 8 KiB PlayStation-style block.
     Ff8Pc(fmt::ff8pc::Packed),
     /// GreedFall `.fsav`: a 168-byte header and a trailing preview kept, gzip around a PSSG world.
@@ -510,6 +514,7 @@ impl Layer {
             Layer::LenJson => "Length-prefixed JSON".into(),
             Layer::OldenEra { .. } => "Heroes of Might and Magic: Olden Era save".into(),
             Layer::NineKings => "JSON kept inside JSON (9 Kings)".into(),
+            Layer::Form(form) => form.name.into(),
             Layer::ContentWarning => "Named JSON parts (Content Warning)".into(),
             Layer::Framed(f) => f.label().into(),
             Layer::CharXor { .. } => "XORed JSON text".into(),
@@ -543,6 +548,7 @@ impl Layer {
             Layer::Grimrock2(_) => "Legend of Grimrock II save (GRIM header, zlib)".into(),
             Layer::Ottd(_) => "OpenTTD save compression".into(),
             Layer::Underrail(_) => "Underrail save (header and gzip)".into(),
+            Layer::Lz4Net(_) => "LZ4 chunks (lz4-net)".into(),
             Layer::Ff8Pc(_) => "Final Fantasy VIII PC save (LZSS)".into(),
             Layer::GreedFall(_) => "GreedFall save (header, gzip and preview)".into(),
             Layer::JediFo(_) => "Jedi: Fallen Order actor records (zlib)".into(),
@@ -1417,6 +1423,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::LenJson => fmt::lenjson::pack(&data),
         Layer::OldenEra { around } => fmt::olden_era::pack(around, &data),
         Layer::NineKings => fmt::nine_kings::pack(&data)?,
+        Layer::Form(form) => fmt::forms::pack(form, &data)?,
         Layer::ContentWarning => fmt::content_warning::pack(&data)?,
         Layer::Framed(f) => fmt::framed::pack(f, &data)?,
         Layer::CharXor { tail } => fmt::charxor::pack(&data, tail)?,
@@ -1465,6 +1472,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Grimrock2(p) => fmt::grimrock2::close(p, &data)?,
         Layer::Ottd(p) => fmt::ottd::close(p, &data)?,
         Layer::Underrail(p) => fmt::underrail::close(p, &data)?,
+        Layer::Lz4Net(p) => fmt::lz4net::close(p, &data),
         Layer::Ff8Pc(p) => fmt::ff8pc::close(p, &data)?,
         Layer::GreedFall(p) => fmt::greedfall::close(p, &data)?,
         Layer::JediFo(p) => fmt::jedi::close(p, &data)?,
@@ -2000,6 +2008,11 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::Underrail(p), inner));
         }
     }
+    if fmt::lz4net::maybe(data) {
+        if let Some((p, inner)) = fmt::lz4net::open(data) {
+            return Some((Layer::Lz4Net(p), inner));
+        }
+    }
     if fmt::ff8pc::maybe(data) {
         if let Some((p, inner)) = fmt::ff8pc::open(data) {
             return Some((Layer::Ff8Pc(p), inner));
@@ -2223,6 +2236,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(json) = fmt::content_warning::open(data) {
         return Some((Layer::ContentWarning, json));
+    }
+    if let Some((form, json)) = fmt::forms::open(data) {
+        return Some((Layer::Form(form), json));
     }
     if let Some((json, _)) = fmt::lenjson::open(data) {
         return Some((Layer::LenJson, json));

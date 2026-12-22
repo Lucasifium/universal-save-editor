@@ -4,7 +4,7 @@
 use super::{Section, Spec, Table};
 use crate::i18n::tx;
 
-pub static MORE: &[Spec] = &[STRANDED_DEEP, LOKR, BANNER_SAGA3, TRIMPS, PROJECT_WARLOCK, HORIZON_CHASE, DOORKICKERS, DOORKICKERS_DOCTRINE, DOORKICKERS_UNLOCKED, SATELLITE_REIGN, TOOTH_AND_TAIL, CHEF, XREBIRTH, ETHERLORDS, NECROMUNDA, FOOD_TRUCK, WORKSHOP_SIM, PATHWAY, GLADIATOR_GUILD, CAT_GOES_FISHING, THYMESIA, KING_ARTHUR, VOTV, VOTV_STATS, SPACE_ENGINEERS];
+pub static MORE: &[Spec] = &[STRANDED_DEEP, LOKR, TRIMPS, PROJECT_WARLOCK, HORIZON_CHASE, DOORKICKERS, DOORKICKERS_DOCTRINE, DOORKICKERS_UNLOCKED, SATELLITE_REIGN, TOOTH_AND_TAIL, CHEF, XREBIRTH, ETHERLORDS, NECROMUNDA, FOOD_TRUCK, WORKSHOP_SIM, PATHWAY, GLADIATOR_GUILD, CAT_GOES_FISHING, THYMESIA, KING_ARTHUR, VOTV, VOTV_STATS, SPACE_ENGINEERS];
 
 // ------------------------------------------------------------------ House Flipper
 
@@ -74,42 +74,6 @@ const LOKR: Spec = Spec {
     }],
     lists: &[],
     tables: &[Table { title: tx("Heroes"), path: "/heroRosterData/data", name: &["/id"], only: &[], cols: &[(tx("Experience"), "/xp"), (tx("Unlocked"), "/unlocked")], names: &[] }],
-};
-
-// ------------------------------------------------------------------ The Banner Saga 3
-
-const BANNER_SAGA3: Spec = Spec {
-    name: "The Banner Saga 3",
-    tab: "Caravan",
-    accent: (200, 160, 80),
-    kind: None,
-    markers: &["/caravans/0/legend/renown", "/cast_info", "/caravans/=?name=alpha1_caravan"],
-    subtitle: tx("resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. The caravan's renown and supplies and each hero's rank, kills and stat bonuses. Several figures are stored as text; keep them whole numbers."),
-    tiles: &[(tx("Renown"), "/caravans/0/legend/renown"), (tx("Supplies"), "/caravans/0/vars/supplies")],
-    sections: &[Section {
-        title: tx("Caravan"),
-        rows: &[
-            (tx("Renown"), "/caravans/0/legend/renown"), (tx("Renown (second copy, keep equal)"), "/caravans/0/vars/renown"), (tx("Supplies"), "/caravans/0/vars/supplies"),
-            (tx("Morale"), "/caravans/0/vars/morale"), (tx("Fighters"), "/caravans/0/vars/num_fighters"), (tx("Peasants"), "/caravans/0/vars/num_peasants"), (tx("Varl"), "/caravans/0/vars/num_varl"),
-            (tx("Battles won"), "/caravans/0/vars/tot_battles_won"), (tx("Kills"), "/caravans/0/vars/tot_kills"),
-        ],
-    }],
-    lists: &[],
-    tables: &[Table {
-        title: tx("Heroes"),
-        path: "/cast_info",
-        name: &[],
-        only: &[],
-        cols: &[
-            (tx("Rank"), "/stat_ups/RANK"),
-            (tx("Kills"), "/stat_ups/KILLS"),
-            (tx("Strength"), "/stat_ups/STRENGTH"),
-            (tx("Armor"), "/stat_ups/ARMOR"),
-            (tx("Willpower"), "/stat_ups/WILLPOWER"),
-            (tx("Exertion"), "/stat_ups/EXERTION"),
-        ],
-        names: &[],
-    }],
 };
 
 // ------------------------------------------------------------------ Trimps

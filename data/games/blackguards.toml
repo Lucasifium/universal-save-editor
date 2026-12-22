@@ -1,0 +1,123 @@
+name = "Blackguards"
+tab = "Party"
+accent = [170, 60, 50]
+kind = "Blackguards save"
+markers = ["/1/_party/_players/0/name", "/1/_party/_money/_ducats"]
+subtitle = '''<name>.sav from %LOCALAPPDATA%\Daedalic Entertainment GmbH\Blackguards\<number>\save. Money, and each hero's adventure points, weapon skills, talents and spells. Close the game first.'''
+tiles = [
+    ["Ducats", "/1/_party/_money/_ducats"],
+    ["Silver", "/1/_party/_money/_silver"],
+    ["Farthings", "/1/_party/_money/_farthings"],
+]
+
+[[sections]]
+title = "Money"
+rows = [
+    ["Ducats", "/1/_party/_money/_ducats"],
+    ["Silver", "/1/_party/_money/_silver"],
+    ["Farthings", "/1/_party/_money/_farthings"],
+]
+
+[[tables]]
+title = "Heroes"
+path = "/1/_party/_players"
+name = ["/name"]
+cols = [
+    ["Unspent adventure points", "/miscvaluesBase/1"],
+    ["Health", "/health"],
+    ["Astral energy", "/astral"],
+]
+
+[[tables]]
+title = "Weapon skills"
+path = "/1/_party/_players"
+name = ["/name"]
+cols = [
+    ["Daggers", "/skills/=?id=dagger/value"],
+    ["Fencing weapons", "/skills/=?id=fencing/value"],
+    ["Blunt weapons", "/skills/=?id=bluntweapon/value"],
+    ["Swords", "/skills/=?id=sword/value"],
+    ["Spears", "/skills/=?id=spear/value"],
+    ["Staves", "/skills/=?id=staff/value"],
+    ["Two-handed blunt weapons", "/skills/=?id=twohandedbluntweapon/value"],
+    ["Two-handed swords", "/skills/=?id=twohandedsword/value"],
+    ["Crossbows", "/skills/=?id=crossbow/value"],
+    ["Bows", "/skills/=?id=bow/value"],
+    ["Throwing weapons", "/skills/=?id=throwing/value"],
+]
+
+[[tables]]
+title = "Talents"
+path = "/1/_party/_players"
+name = ["/name"]
+cols = [
+    ["Body control", "/skills/=?id=bodycontrol/value"],
+    ["Willpower", "/skills/=?id=willpower/value"],
+    ["Perception", "/skills/=?id=perception/value"],
+    ["Warfare", "/skills/=?id=warfare/value"],
+    ["Treat wounds", "/skills/=?id=treat_wounds/value"],
+    ["Survival", "/skills/=?id=survival/value"],
+    ["Traps", "/skills/=?id=traps/value"],
+    ["Animal lore", "/skills/=?id=zoology/value"],
+    ["Streetwise", "/skills/=?id=backstreetknowledge/value"],
+]
+
+[[tables]]
+title = "Spells"
+path = "/1/_party/_players"
+name = ["/name"]
+cols = [
+    ["Armatrutz", "/spells/=?id=armatrutz/value"],
+    ["Axxeleratus", "/spells/=?id=axxeleratus/value"],
+    ["Balsam", "/spells/=?id=balsam/value"],
+    ["Clarum Purum", "/spells/=?id=klarum/value"],
+    ["Corpofesso", "/spells/=?id=corpofesso/value"],
+    ["Corpofrigo", "/spells/=?id=corpofrigo/value"],
+    ["Eagle eye", "/spells/=?id=eagleeye/value"],
+    ["Ecliptifactus", "/spells/=?id=ecliptifactus/value"],
+    ["Fortifex", "/spells/=?id=fortifex/value"],
+    ["Ignifaxius", "/spells/=?id=ignifaxius/value"],
+    ["Ignisphaero", "/spells/=?id=ignisphaero/value"],
+    ["Karnifilo", "/spells/=?id=karnifilo/value"],
+    ["Lightning Find You", "/spells/=?id=blitz_dich_find/value"],
+    ["Sure footing", "/spells/=?id=standfest/value"],
+    ["Witch's bile", "/spells/=?id=hexengalle/value"],
+    ["Witch's spit", "/spells/=?id=hexenspeichel/value"],
+    ["Wrath of the elements", "/spells/=?id=wrath_of_the_elements/value"],
+]
+
+[[tables]]
+title = "Supplies"
+path = "/1/_party/_inventory/_items"
+name = ["/id"]
+cols = [
+    ["Count", "/stackCount"],
+]
+only = ["Antidote", "Arachnae poison", "Arax poison", "Astral potion B", "Astral potion C", "Astral potion D", "Bandage", "Crimson poison", "Cutting arrow", "Health potion B", "Health potion C", "Health potion D", "Health potion E", "Hunting arrow", "Hunting bolt", "Kelmon poison", "Kukris poison", "Morfu poison", "Ration", "Spike trap", "Spring trap", "Thousand bites", "Throwing dagger", "Throwing knife", "War arrow"]
+names = [
+    ["arrow_cutting", "Cutting arrow"],
+    ["arrow_hunting", "Hunting arrow"],
+    ["arrow_war", "War arrow"],
+    ["bandage", "Bandage"],
+    ["bolt_hunting", "Hunting bolt"],
+    ["poison_arachnae", "Arachnae poison"],
+    ["poison_arax", "Arax poison"],
+    ["poison_crimson", "Crimson poison"],
+    ["poison_kelmon", "Kelmon poison"],
+    ["poison_kukris", "Kukris poison"],
+    ["poison_morfu", "Morfu poison"],
+    ["potion_antidote", "Antidote"],
+    ["potion_astral_b", "Astral potion B"],
+    ["potion_astral_c", "Astral potion C"],
+    ["potion_astral_d", "Astral potion D"],
+    ["potion_health_b", "Health potion B"],
+    ["potion_health_c", "Health potion C"],
+    ["potion_health_d", "Health potion D"],
+    ["potion_health_e", "Health potion E"],
+    ["ration", "Ration"],
+    ["spiketrap", "Spike trap"],
+    ["springtrap", "Spring trap"],
+    ["thousandbites", "Thousand bites"],
+    ["throwing_dagger", "Throwing dagger"],
+    ["throwing_knife", "Throwing knife"],
+]

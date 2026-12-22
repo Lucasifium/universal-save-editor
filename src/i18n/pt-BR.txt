@@ -6949,8 +6949,8 @@ Elegy of the Deep
 Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods; decrypted and encrypted again on save
 = Tela do jogo: geo, máscaras, entalhes, minério pálido, todos os amuletos e habilidades, feitiços, mapas e alfinetes, o Diário do Caçador, as estações de cervo e o Salão dos Deuses; descriptografado e criptografado de novo ao salvar
 
-Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal; decrypted and encrypted again on save
-= Tela do jogo: rosários, fragmentos de casca, máscaras, seda, agulha, habilidades, brasões, todas as ferramentas e habilidades de seda, itens, mapas, estações e o Diário do Caçador; descriptografado e criptografado de novo ao salvar
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal; decrypted and encrypted again on save. Has a Max crafting materials button
+= Tela do jogo: rosários, fragmentos de casca, máscaras, seda, agulha, habilidades, brasões, todas as ferramentas e habilidades de seda, itens, mapas, estações e o Diário do Caçador; descriptografado e criptografado de novo ao salvar. Com o botão "Materiais de criação no máximo"
 
 # src/game_ui/re_box.rs
 
@@ -8802,8 +8802,8 @@ Pick a Persona for one of Joker's slots, empty ones included, and it arrives as 
 Setting a level also sets the experience it starts at. Stats stay as they are.
 = Mudar o nível também ajusta a experiência em que ele começa. Os atributos ficam como estão.
 
-Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
-= Tela do jogo: dinheiro, atributos sociais, níveis de confidentes e a quantidade de cada item pelo nome, e HP, SP, nível, experiência, atributos, característica e habilidades das Personas do Joker e de cada membro do grupo. Adicione Personas aos espaços vazios do Joker e registre qualquer uma no compêndio
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium. Has a Max crafting materials button
+= Tela do jogo: dinheiro, atributos sociais, níveis de confidentes e a quantidade de cada item pelo nome, e HP, SP, nível, experiência, atributos, característica e habilidades das Personas do Joker e de cada membro do grupo. Adicione Personas aos espaços vazios do Joker e registre qualquer uma no compêndio. Com o botão "Materiais de criação no máximo"
 
 Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
 = Tela do jogo: ienes, dificuldade, cada item pelo nome, as Personas que você carrega e o compêndio, o nível, os atributos e as habilidades de cada membro do grupo, os três atributos sociais e o rank de cada Social Link. Também abre saves de Episode Aigis
@@ -10164,7 +10164,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Um .pcsave de AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (mostrado em duas partes: o nome e o dia do save, depois o estado do jogo). Feche o jogo antes de editar.
-
 
 A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources.
 = Um map.wbox de AppData\LocalLow\mkarpenko\WorldBox\saves\saveN (JSON comprimido com zlib, descompactado e compactado de novo). Nível, experiência, saúde, fome e atributos de governante de cada unidade, e os recursos armazenados da primeira vila.
@@ -11683,7 +11682,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = Um arquivo de Slot ou Autosave na pasta SaveGames. Sucata e peças de arma são o estoque compartilhado da Arca; cada membro do esquadrão tem seu próprio nível, vida e pontos de mutação.
-
 
 A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.
 = Um save de 3DS descriptografado (ML4_001.sav). Moedas, nível, experiência e atributos dos dois irmãos, e a quantidade de itens de recuperação, itens de batalha e feijões.
@@ -17770,9 +17768,6 @@ Scientists in the second base
 Guild experience
 = Experiência da guilda
 
-resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. The caravan's renown and supplies and each hero's rank, kills and stat bonuses. Several figures are stored as text; keep them whole numbers.
-= resume.save.json ou um sav_*.save.json de %APPDATA%\TheBannerSaga3\Local Store\save\saga3. A renome e os suprimentos da caravana e o posto, as mortes e os bônus de cada herói. Vários valores são guardados como texto; mantenha números inteiros.
-
 Renown
 = Renome
 
@@ -17782,17 +17777,11 @@ Supplies
 Caravan
 = Caravana
 
-Renown (second copy, keep equal)
-= Renome (segunda cópia, manter igual)
-
 Morale
 = Moral
 
 Fighters
 = Combatentes
-
-Peasants
-= Camponeses
 
 Varl
 = Varl
@@ -19832,7 +19821,7 @@ Wildnisleben
 = Wildnisleben
 
 Will and the shop
-= Vontade e a loja
+= Will e a loja
 
 Win streak
 = Sequência de vitórias
@@ -20177,8 +20166,6 @@ Saves\\0.celeste … 2.celeste. Times are in ticks of 100 nanoseconds (10,000,00
 
 Skills and personality go from 0 to 1000; every 100 is one point on the game's bars. Sims carry their file name (user00012 is Characters\\User00012.iff). Townies and visitors are under Other Sims on the Values tab with Rarely needed on.
 = As habilidades e a personalidade vão de 0 a 1000; cada 100 é um ponto nas barras do jogo. Os Sims usam o nome do arquivo (user00012 é Characters\User00012.iff). Moradores e visitantes ficam em Outros Sims, na aba Valores, com Raramente necessários ativado.
-
-
 
 The save file from %LOCALAPPDATA%\\UNDERTALE_YELLOW (the one with Save1 and Items sections). Stats, gold, equipment names, the eight item slots and the play time. Layout from KockaAdmiralac's uty-save-editor.
 = O arquivo de save de %LOCALAPPDATA%\UNDERTALE_YELLOW (o que tem as seções Save1 e Items). Atributos, ouro, nomes de equipamentos, os oito slots de itens e o tempo de jogo. Estrutura do uty-save-editor de KockaAdmiralac.
@@ -23441,7 +23428,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = Feche o emulador primeiro. O jogo salvo é o system_data.bin descriptografado.
 
-
 Hinox defeated
 = Hinox derrotados
 
@@ -23465,7 +23451,6 @@ Raises every material you already have (fruit, mushrooms, plants, fish, insects,
 
 Talus defeated
 = Talus derrotados
-
 
 Tokens (profile copy, keep equal)
 = Fichas (cópia do perfil, manter igual)
@@ -34928,8 +34913,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot)
 = Tela do jogo: Terra tokens, os níveis de terraformação de cada planeta, seu oxigênio, sede e saúde, as configurações do jogo, e as matérias-primas na sua mochila (com um botão Materiais de criação no máximo que preenche os slots livres, já que cada item ocupa um slot)
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way
-= Tela do jogo: ouro de Will, dias passados, o dinheiro investido do banqueiro, e a mochila e os itens equipados por nome com suas quantidades e níveis de encantamento. Abre como JSON, gravado de volta da mesma forma
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Has a Max crafting materials button
+= Tela do jogo: ouro de Will, dias passados, o dinheiro investido do banqueiro, e a mochila e os itens equipados por nome com suas quantidades e níveis de encantamento. Abre como JSON, gravado de volta da mesma forma. Com o botão "Materiais de criação no máximo"
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree
 = Tela do jogo: dinheiro e HP de Yagami; descriptografado com a chave do jogo e o checksum mantido correto, todos os outros valores na Árvore
@@ -35096,7 +35081,6 @@ Game screen: each household's funds and every Sim's lifetime reward points, life
 Game screen: each of the four playable characters' money, experience and skill orbs, and the eco points. The save has no checksum
 = Tela do jogo: dinheiro, experiência e skill orbs de cada um dos quatro personagens jogáveis, e os eco points. O save não tem checksum
 
-
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day
 = Tela do jogo: recursos elementais e mana restante de cada jogador, nível, experiência e melhorias de habilidade de cada herói, e pontos e dia da campanha
 
@@ -35217,8 +35201,8 @@ Game screen: gems, the difficulty, the upgrade ranks, the consumables and each h
 Game screen: gil, Ability Points, consumables and materials, and Max crafting materials (99, 999 or 9999 per material); level and max HP shown. The save inside each slot picture is unpacked with a dictionary read from your own installed copy of the game and packed again with its CRC-32 rewritten; the autosave's ten saves are picked with Tools › Open another file in this archive
 = Tela do jogo: gil, Ability Points, consumíveis e materiais, e Materiais de criação no máximo (99, 999 ou 9999 por material); nível e HP máximo mostrados. O save dentro da imagem de cada slot é descompactado com um dicionário lido da sua própria cópia instalada do jogo e compactado de novo com o CRC-32 regravado; os dez saves do save automático são escolhidos em Ferramentas › Abrir outro arquivo deste pacote
 
-Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again
-= Tela do jogo: gil, progresso da história e recorde de Triple Triad, a experiência, HP e bônus de atributos do grupo, cada magia estocada, as Guardian Forces (experiência, HP, obtida), todos os 198 slots da bolsa e a quantidade de cada carta de Triple Triad. O CRC do save é gravado de novo
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Has a Max crafting materials button
+= Tela do jogo: gil, progresso da história e recorde de Triple Triad, a experiência, HP e bônus de atributos do grupo, cada magia estocada, as Guardian Forces (experiência, HP, obtida), todos os 198 slots da bolsa e a quantidade de cada carta de Triple Triad. O CRC do save é gravado de novo. Com o botão "Materiais de criação no máximo"
 
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable
 = Tela do jogo: ouro e moedas, o nível, experiência, HP, MP, SP, atributos, equipamento e condições de cada membro do grupo, e o estoque de cada item, arma, armadura, acessório, mana egg e objeto de valor
@@ -35240,8 +35224,6 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 
 Game screen: gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack, and every learned skill. Western and Japanese save slots
 = Tela do jogo: peças de ouro, o nível, experiência, HP, SP e atributos de cada personagem, níveis de magia e de arma, equipamento, os itens de cada mochila, e cada habilidade aprendida. Slots de save ocidentais e japoneses
-
-
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic).
 = Tela do jogo: ouro, experiência, pontuações de atributos, pontos de vida, alinhamento, habilidades e tamanhos de pilha de itens do jogador (o .sav do módulo, com player.bic mantido em sincronia) ou de um personagem do cofre (.bic).
@@ -35272,7 +35254,6 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = Tela do jogo: ouro, o EXP em estoque do Dojo, pontos de habilidade compartilhados e maestria de armas em estoque, e a madeira, o mineral e o tecido do castelo; descriptografado com o número da sua conta Steam e criptografado de novo ao salvar
-
 
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day
 = Tela do jogo: ouro, madeira, ferro, pedra, cristais de mana, empréstimo e o dia
@@ -35349,8 +35330,8 @@ Game screen: meat (money), level, experience, the class and resistances, the sta
 Game screen: memento souls, red souls, souls, upgrade levels, health and difficulty. .NET BinaryFormatter, read and written in place
 = Tela do jogo: memento souls, almas vermelhas, almas, níveis de melhoria, saúde e dificuldade. .NET BinaryFormatter, lido e gravado no próprio arquivo
 
-Game screen: metal shards, skill points and every named resource, with level and experience shown
-= Tela do jogo: metal shards, pontos de habilidade e cada recurso com nome, com nível e experiência mostrados
+Game screen: metal shards, skill points and every named resource, with level and experience shown. Has a Max crafting materials button
+= Tela do jogo: metal shards, pontos de habilidade e cada recurso com nome, com nível e experiência mostrados. Com o botão "Materiais de criação no máximo"
 
 Game screen: money (both copies kept equal), unused perk points of each skill and statistics. Plain JSON
 = Tela do jogo: dinheiro (as duas cópias mantidas iguais), pontos de perk não usados de cada habilidade e estatísticas. JSON simples
@@ -35523,7 +35504,6 @@ Game screen: reales, the Jackdaw's wood, metal and cloth (with a Max crafting ma
 Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max crafting materials button that fills the hold to 2,500), tobacco, and ammunition (smoke bombs, rope darts, bullets, mortar shots, heavy shot, burning oil…). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks
 = Tela do jogo: reales, a madeira, o metal, o tecido e a pedra do Morrigan (com um botão Materiais de criação no máximo que enche o porão até 2.500), tabaco, e munição (bombas de fumaça, dardos de corda, balas, tiros de morteiro, tiros pesados, óleo em chamas…). O save é desembaralhado (a chave da conta é calculada a partir do arquivo), descompactado e compactado de novo com as verificações de seus blocos
 
-
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition
 = Tela do jogo: pontuação, vidas, nível, saúde, mana, os quatro atributos, pontos a gastar e a munição de cada arma
 
@@ -35586,9 +35566,6 @@ Game screen: the best rating, best time and times completed of every mission (Le
 
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points
 = Tela do jogo: o orçamento, pontos de ingredientes, nível do restaurante, avaliação, assentos e pontos do mapa da cidade
-
-Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses
-= Tela do jogo: a renown, os suprimentos, a moral e as contagens da caravana e uma tabela com o rank, abates e bônus de atributos de cada herói
 
 Game screen: the difficulty rank points, New Game+ count and game time, every item and currency by its game code with its quantity, each weapon's level and unlock, and the perks. Items, weapons and perks use the game's codes because its text files aren't read. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = Tela do jogo: os pontos de rank de dificuldade, a contagem de New Game+ e o tempo de jogo, cada item e moeda pelo seu código no jogo com sua quantidade, o nível e o desbloqueio de cada arma, e os perks. Itens, armas e perks usam os códigos do jogo porque seus arquivos de texto não são lidos. Feche o jogo e desative a Steam Cloud para ele antes, ou a Steam pode trazer o save antigo de volta
@@ -35722,8 +35699,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again
 = Tela do jogo: zeni, cada personagem e forma desbloqueável, e a contagem de cada Z-item e Dragon Ball (Budokai Tenkaichi 2 e Sparking! NEO); as flags de obtido e o checksum do save são gravados de novo
 
-
-
 GameSaveData<n>.sav (0 is the autosave)
 = GameSaveData<n>.sav (0 é o save automático)
 
@@ -35795,7 +35770,6 @@ Opens as JSON: money, level, experience, ingredients and drinks, every value by 
 
 Opens as JSON: money, the roster, stats, equipment and inventory, every value by name. The save's Triple-DES encryption is removed and put back on save
 = Abre como JSON: dinheiro, o elenco, atributos, equipamento e inventário, cada valor por nome. A criptografia Triple-DES do save é removida e recolocada ao salvar
-
 
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = Abre como um save Unreal: cada propriedade por nome, números e texto alterados no próprio arquivo
@@ -37114,8 +37088,6 @@ Game screen: money, store level and points, the store upgrade and storage levels
 
 Game screen: pesos. Every other inventory count and story flag is in the Tree
 = Tela do jogo: pesos. As outras quantidades do inventário e os marcadores da história estão na Árvore
-
-
 
 Guild rank
 = Rank da guilda
@@ -39711,8 +39683,6 @@ Flask shards
 Fox
 = Raposa
 
-
-
 Green hexagons
 = Hexágonos verdes
 
@@ -40034,8 +40004,6 @@ Neutral
 
 Wave
 = Onda
-
-
 
 # Rain World screen
 Current slugcat
@@ -43455,7 +43423,6 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 
 # Castlevania: Aria of Sorrow
 
-
 # Advance Wars
 COs
 = COs
@@ -43508,16 +43475,9 @@ Sonja
 Sturm
 = Sturm
 
-
-
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = Força / Magia
-
-
-
-
-
 
 # Kingdom Hearts Chain of Memories
 Riku 1
@@ -43875,7 +43835,6 @@ Bloodtinge
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = Feche o jogo antes. Este é um save descriptografado: o arquivo do PS4 precisa ser descriptografado primeiro, ou é um save do shadPS4. Alterar um perfil real da PlayStation Network e jogar online pode resultar em banimento da conta.
 
-
 Insight
 = Discernimento
 
@@ -43932,8 +43891,8 @@ Dairy
 <world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
 = <mundo>.vcdbs em %APPDATA%\VintagestoryData\Saves. A saúde e a comida do primeiro jogador e o tamanho de cada pilha na barra de atalhos e na mochila com suas bolsas (o jogo pode reduzir uma pilha acima do limite). Feche o jogo primeiro.
 
-Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database
-= Tela do jogo: a saúde e a comida do primeiro jogador e o tamanho de cada pilha na barra de atalhos e na mochila com suas bolsas (com os nomes da lista de itens do próprio mundo), alterados no banco de dados do mundo
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Has a Max crafting materials button
+= Tela do jogo: a saúde e a comida do primeiro jogador e o tamanho de cada pilha na barra de atalhos e na mochila com suas bolsas (com os nomes da lista de itens do próprio mundo), alterados no banco de dados do mundo. Com o botão "Materiais de criação no máximo"
 
 # Necesse
 players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
@@ -44972,7 +44931,6 @@ Opens camaraderie for every soldier shown as "?" in the game's Camaraderie list.
 
 e.g. fire
 = ex.: fire
-
 
 Materia
 = Matéria
@@ -46379,8 +46337,8 @@ Enchanting
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = O nível de cada habilidade, de 15 a 100. A estatística "Skill Increases" muda junto; o nível do personagem e os pontos de vantagem não mudam.
 
-Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again
-= Tela do jogo: guis, progresso da história e histórico de Triple Triad, experiência, PV e bônus de atributos do grupo, toda a magia guardada, as Guardian Forces, a bolsa e as cartas de Triple Triad (também saves da versão de PC de 2000). O save é descompactado e compactado de novo, e o seu CRC é escrito outra vez
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Has a Max crafting materials button
+= Tela do jogo: guis, progresso da história e histórico de Triple Triad, experiência, PV e bônus de atributos do grupo, toda a magia guardada, as Guardian Forces, a bolsa e as cartas de Triple Triad (também saves da versão de PC de 2000). O save é descompactado e compactado de novo, e o seu CRC é escrito outra vez. Com o botão "Materiais de criação no máximo"
 
 1 agent
 = 1 agente
@@ -49490,7 +49448,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = Save binário (ironman): os valores são alterados no lugar e o arquivo continua sendo um save binário. É provável que o jogo note a edição e pare de conceder conquistas nesta campanha.
 
-
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = Personagens acima do nível máximo do jogo, ou com XP impossível, podem não carregar ou ser rejeitados no cooperativo online.
 
@@ -49583,7 +49540,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = O inventário podia ser lido de mais de uma forma, então as quantidades são mostradas, mas não podem ser alteradas.
-
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = A semente do mundo só importa para o terreno que o jogo ainda não criou. Mudá-la não refaz áreas exploradas, então as novas podem não se encaixar.
@@ -51800,6 +51756,681 @@ Medium young fish
 Large young fish
 = Peixinhos grandes
 
+Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone.
+= Aumenta cada material que você tem até uma pilha completa: 250 de Ridge-Wood, 100 de Wire e Sparker, 50 de Chillwater, Metalburn e Metal Vessel, 25 de cada raiz (Root) e de Processed Metal Block, e 5 de corações (Heart) e lentes (Lens) de máquina, ossos (Bone) e peles (Skin) de animais. Blaze, Echo Shell, munição, caixas de tesouro, itens de troca e colecionáveis não mudam.
+
+Raises the ores, ingots, metal parts, stone, wood, glass, paper, paint, alchemy powders and solutions and other crafting materials you carry to one full stack each (30 for most, 10 to 100 for the rest). Body parts, food, seeds, crops, church items and quest items are left alone.
+= Aumenta os minérios, lingotes, peças de metal, pedra, madeira, vidro, papel, tinta, pós e soluções alquímicas e outros materiais de criação que você carrega até uma pilha completa de cada (30 na maioria, de 10 a 100 no resto). Partes de corpos, comida, sementes, colheitas, itens de igreja e itens de missão não mudam.
+
+Raises every stack of steel, plasteel, uranium, jade, gold, wood, cloth, components, chemfuel, neutroamine, smokeleaf and psychoid leaves lying on the map to a full stack in the unmodded game (75 for most, 50 components, 150 chemfuel and neutroamine, 500 gold). Medicine, drugs, silver and goods without a place on the map are left alone. More goods raise the colony's wealth, and a richer colony draws bigger raids.
+= Aumenta cada pilha de aço, plastaço, urânio, jade, ouro, madeira, tecido, componentes, quimiocombustível, neutroamina e folhas de fumolha e psicoide que está no mapa até uma pilha completa do jogo sem mods (75 na maioria, 50 componentes, 150 de quimiocombustível e neutroamina, 500 de ouro). Remédios, drogas, prata e bens sem lugar no mapa não mudam. Mais bens aumentam a riqueza da colônia, e uma colônia mais rica atrai ataques maiores.
+
+Raises the sticks, clay, boards, metal ingots, plates and nails, coal, flax, cloth, leather, resin, rope and other crafting materials here to one full stack each: 64 for most, 32 for firewood, flax, cloth and nails, 16 for ingots and rope, 8 for metal plates and 128 for feathers. Food, tools, gears, blocks and ores are left alone.
+= Aumenta os gravetos, a argila, as tábuas, os lingotes, placas e pregos de metal, o carvão, o linho, o tecido, o couro, a resina, a corda e outros materiais de criação daqui até uma pilha completa de cada: 64 na maioria, 32 de lenha, linho, tecido e pregos, 16 de lingotes e corda, 8 de placas de metal e 128 de penas. Comida, ferramentas, engrenagens, blocos e minérios não mudam.
+
+Raises the crafting materials in the backpack (metals, cloth, wood, plants, jellies and machine parts) to one full stack, which is 5 or 10 depending on the item. Potions, artifacts, notes, gear and New Game+ materials are left alone.
+= Aumenta os materiais de criação da mochila (metais, tecidos, madeira, plantas, geleias e peças de máquina) até uma pilha completa, de 5 ou 10 conforme o item. Poções, artefatos, anotações, equipamentos e materiais de Novo Jogo+ não mudam.
+
+Scarlet and Violet: raises every TM material from the base game, and the DLC ones you already hold, to 999. Gimmighoul Coins are left alone. Legends: Arceus: raises the Apricorns, Tumblestones, Iron Chunks, plants and other crafting materials in your satchel to 999. Berries, treasures and finished items are left alone.
+= Scarlet e Violet: sobe para 999 todos os materiais de TM do jogo base e os das DLCs que você já tem. As moedas de Gimmighoul não mudam. Legends: Arceus: sobe para 999 os Apricorns, as pedras, os pedaços de ferro, as plantas e os outros materiais de criação da sua bolsa. Frutas, tesouros e itens prontos não mudam.
+
+Raises the parts the junk shop uses to remodel weapons (screws, steel pipes, stones, fangs, fins and the rest), where you already have some, to 100, the most the bag holds of one item. Everything else in the bag is left alone.
+= Sobe para 100, o máximo que a bolsa guarda de um mesmo item, as peças que o ferro-velho usa para remodelar armas (parafusos, canos de aço, pedras, presas, barbatanas e o resto) e que você já tem. O resto da bolsa não muda.
+
+Raises the metals, stones and hides the blacksmith in Yallam forges into gear, for everyone in this file's party, to 30, the most one character carries of an item. Only materials somebody already holds are raised. Rusty weapons, herbs and everything else are left alone.
+= Sobe para 30, o máximo que um personagem carrega de um mesmo item, os metais, pedras e peles que o ferreiro de Yallam transforma em equipamento, para todo o grupo deste arquivo. Só sobem os materiais que alguém já carrega. Armas enferrujadas, ervas e o resto não mudam.
+
+Fills Hornet's shell shards, used to craft and repair tools, to the most she can carry: 400, plus 100 for each tool pouch upgrade (800 with all four). Rosaries, Craftmetal and quest items are left alone.
+= Enche os shell shards da Hornet, usados para criar e consertar ferramentas, até o máximo que ela pode carregar: 400, mais 100 por melhoria da bolsa de ferramentas (800 com as quatro). Rosários, Craftmetal e itens de missão não mudam.
+
+Raises the eleven materials infiltration tools are made of (Silk Yarn, Tin Clasp, Plant Balm, Liquid Mercury and the rest) to 99, the most you can carry of an item. Tools, treasures and key items are left alone.
+= Sobe para 99, o máximo que você carrega de um item, os onze materiais das ferramentas de infiltração (Silk Yarn, Tin Clasp, Plant Balm, Liquid Mercury e o resto). Ferramentas, tesouros e itens-chave não mudam.
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json ou um arquivo sav_*.save.json de %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. O renome, os suprimentos, a moral e as pessoas de cada caravana, e o nível, os abates e os bônus de atributos de cada herói. Feche o jogo antes.
+
+Rook's caravan
+= Caravana de Rook
+
+Clansmen
+= Membros do clã
+
+Hakon's caravan
+= Caravana de Hakon
+
+Armor break
+= Quebra de armadura
+
+Days injured
+= Dias ferido
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json ou um arquivo sav_*.save.json de %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. O renome, os suprimentos, a moral e as pessoas de cada caravana, e o nível, os abates e os bônus de atributos de cada herói. Feche o jogo antes.
+
+Main caravan
+= Caravana principal
+
+Bolverk's caravan
+= Caravana de Bolverk
+
+Iver's caravan
+= Caravana de Iver
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json ou um arquivo sav_*.save.json de %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. O renome, os suprimentos, a moral e as pessoas de cada caravana, e o nível, os abates e os bônus de atributos de cada herói. Feche o jogo antes.
+
+slot<n>.jp or slot<n>.jpz from %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Gold, strix and morale of both caravans, and how loyal and how badly hurt each companion is, at the newest point of the save. Close the game first.
+= slot<n>.jp ou slot<n>.jpz de %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. O ouro, os strix e a moral das duas caravanas, e a lealdade e os ferimentos de cada companheiro, no ponto mais recente do save. Feche o jogo antes.
+
+Strix
+= Strix
+
+Thorn's caravan
+= Caravana de Thorn
+
+Team morale
+= Moral da equipe
+
+Lo Pheng's group
+= Grupo de Lo Pheng
+
+Injury
+= Ferimento
+
+gamesaves.cfs23 from %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Cash, level, skill points, tools and what you owe in taxes and loans. Close the game first.
+= gamesaves.cfs23 de %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Dinheiro em caixa, nível, pontos de habilidade, ferramentas e o que você deve em impostos e empréstimos. Feche o jogo antes.
+
+Dealer
+= Vendedor
+
+Office name
+= Nome do escritório
+
+Days played
+= Dias jogados
+
+Tablets
+= Tablets
+
+Beer
+= Cerveja
+
+Auction tickets
+= Ingressos de leilão
+
+Taxes and loan
+= Impostos e empréstimo
+
+Office tax
+= Imposto do escritório
+
+Car tax
+= Imposto dos carros
+
+Car tax not billed yet
+= Imposto dos carros ainda não cobrado
+
+Bank tax
+= Imposto bancário
+
+Employee tax
+= Imposto de funcionários
+
+Next payment
+= Próximo pagamento
+
+Garage
+= Oficina
+
+Streamer
+= Streamer
+
+Karakter.xml from Documents\\Streamer Daily\\Saves\\<save>. Money, Bitcoin, followers, level, skill points, needs and the loan. Needs run from 0 to 1. Close the game first.
+= Karakter.xml de Documents\\Streamer Daily\\Saves\\<save>. Dinheiro, Bitcoin, seguidores, nível, pontos de habilidade, necessidades e o empréstimo. As necessidades vão de 0 a 1. Feche o jogo antes.
+
+Bitcoin
+= Bitcoin
+
+Channel name
+= Nome do canal
+
+Loan payment
+= Parcela do empréstimo
+
+Needs (0 to 1)
+= Necessidades (0 a 1)
+
+Physical needs
+= Necessidades físicas
+
+CareerTrack.upc from Documents\\SH4\\data\\cfg\\SaveGames\\<number>. The captain's renown, rating, finished patrols and sunk tonnage. The game shows at most 99,999 renown. Close the game first.
+= CareerTrack.upc de Documents\\SH4\\data\\cfg\\SaveGames\\<number>. O renome e a avaliação do capitão, as patrulhas concluídas e a tonelagem afundada. O jogo mostra no máximo 99.999 de renome. Feche o jogo antes.
+
+Tonnage sunk
+= Tonelagem afundada
+
+Patrols completed
+= Patrulhas concluídas
+
+Ships sunk
+= Navios afundados
+
+Warship tonnage
+= Tonelagem de navios de guerra
+
+Merchant tonnage
+= Tonelagem de navios mercantes
+
+Crew promotions to give
+= Promoções da tripulação a dar
+
+A .save file from %USERPROFILE%\\AppData\\LocalLow\\Mirage Game Studios\\Little Big Workshop\\saves. Money and development points. Close the game first.
+= Um arquivo .save de %USERPROFILE%\\AppData\\LocalLow\\Mirage Game Studios\\Little Big Workshop\\saves. Dinheiro e pontos de desenvolvimento. Feche o jogo antes.
+
+Brasserie
+= Brasserie
+
+UserSave<n>.sav from %LOCALAPPDATA%\\BrasserieSimulator\\Saved\\SaveGames. Money, customer satisfaction, dish prices and the ingredients in each fridge and rack. Close the game first.
+= UserSave<n>.sav de %LOCALAPPDATA%\\BrasserieSimulator\\Saved\\SaveGames. Dinheiro, satisfação dos clientes, preços dos pratos e os ingredientes de cada geladeira e prateleira. Feche o jogo antes.
+
+Customer satisfaction (0 to 1)
+= Satisfação dos clientes (0 a 1)
+
+Total earnings
+= Ganhos totais
+
+Total expenses
+= Despesas totais
+
+Dish prices
+= Preços dos pratos
+
+Stored ingredients
+= Ingredientes guardados
+
+Mayonnaise
+= Maionese
+
+Lemon
+= Limão
+
+Ribeye
+= Ancho
+
+Salad
+= Salada
+
+Bread basket
+= Cesta de pães
+
+Potato
+= Batata
+
+Pepper
+= Pimenta-do-reino
+
+Coke
+= Cola
+
+Glass
+= Copo
+
+Ork
+= Ork
+
+savedData.sav from %USERPROFILE%\\AppData\\LocalLow\\Rogueside\\Shootas, Blood & Teef. Teef to spend, the unlocked campaign levels and the kill counters. Close the game first.
+= savedData.sav de %USERPROFILE%\\AppData\\LocalLow\\Rogueside\\Shootas, Blood & Teef. Os dentes para gastar, as fases da campanha liberadas e os contadores de abates. Feche o jogo antes.
+
+Teef
+= Dentes
+
+Stikkbombs left
+= Bombas de cabo restantes
+
+Boss kills
+= Chefes derrotados
+
+Miniboss kills
+= Subchefes derrotados
+
+Levels completed
+= Fases concluídas
+
+Squigs eaten
+= Squigs comidos
+
+Teef spent
+= Dentes gastos
+
+GameProgression.sav from %LOCALAPPDATA%\\3DClouds\\XenonRacer\\Saved\\SaveGames. The career championships that are locked, and your races and wins. Close the game first.
+= GameProgression.sav de %LOCALAPPDATA%\\3DClouds\\XenonRacer\\Saved\\SaveGames. Os campeonatos da carreira ainda bloqueados, e suas corridas e vitórias. Feche o jogo antes.
+
+Races played
+= Corridas disputadas
+
+Career championships
+= Campeonatos da carreira
+
+savepool.xml from Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded. Domination points, score, and the districts of Shatter Bay you may race in. Close the game first.
+= savepool.xml de Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded. Pontos de dominação, pontuação e os distritos de Shatter Bay onde você pode correr. Feche o jogo antes.
+
+Domination points
+= Pontos de dominação
+
+Score outside the career
+= Pontuação fora da carreira
+
+Dominated
+= Dominado
+
+pers3.dat from %LOCALAPPDATA%\\2DBoy\\WorldOfGoo. The most goo balls, fewest moves and best time of every level you have finished. Close the game first.
+= pers3.dat de %LOCALAPPDATA%\\2DBoy\\WorldOfGoo. O maior número de bolas de goo, o menor número de jogadas e o melhor tempo de cada fase concluída. Feche o jogo antes.
+
+Most goo balls
+= Mais bolas de goo
+
+Fewest moves
+= Menos jogadas
+
+Player.sav from %USERPROFILE%\\AppData\\LocalLow\\FuturLab\\PowerWash Simulator\\SaveData\\<number>. The money for washers, nozzles and soap. Close the game first.
+= Player.sav de %USERPROFILE%\\AppData\\LocalLow\\FuturLab\\PowerWash Simulator\\SaveData\\<number>. O dinheiro para lavadoras, bicos e sabão. Feche o jogo antes.
+
+Jobs started
+= Serviços iniciados
+
+WORLD<number>.dat from %USERPROFILE%\\AppData\\LocalLow\\BEHEMUTT\\Nova Lands\\Worlds. Credits, level, experience, skill points, health and oxygen. Close the game first.
+= WORLD<number>.dat de %USERPROFILE%\\AppData\\LocalLow\\BEHEMUTT\\Nova Lands\\Worlds. Créditos, nível, experiência, pontos de habilidade, saúde e oxigênio. Feche o jogo antes.
+
+The save file from %USERPROFILE%\\AppData\\LocalLow\\Anuman Interactive\\Garfield Kart. The coins to spend on karts, hats and spoilers. Close the game first.
+= O arquivo de save de %USERPROFILE%\\AppData\\LocalLow\\Anuman Interactive\\Garfield Kart. As moedas para gastar em karts, chapéus e aerofólios. Feche o jogo antes.
+
+A .sgs file from Steam\\steamapps\\common\\Starpoint Gemini 2\\Saves. Credits, experience, skill and perk points, and the ship's hull, troops and missiles. Close the game first.
+= Um arquivo .sgs de Steam\\steamapps\\common\\Starpoint Gemini 2\\Saves. Créditos, experiência, pontos de habilidade e de vantagem, e o casco, as tropas e os mísseis da nave. Feche o jogo antes.
+
+Launchers
+= Lançadores
+
+A .sav file from the Caesar 3 game folder. The treasury, taxes, wages, city mood and health, the four ratings, how the gods feel and the governor's savings. Close the game first.
+= Um arquivo .sav da pasta do jogo Caesar 3. O tesouro, os impostos, os salários, o humor e a saúde da cidade, as quatro avaliações, o humor dos deuses e as economias do governador. Feche o jogo antes.
+
+Tax rate
+= Alíquota de imposto
+
+Wages
+= Salários
+
+Wages paid by Rome
+= Salários pagos por Roma
+
+City mood
+= Humor da cidade
+
+City health
+= Saúde da cidade
+
+Ratings
+= Avaliações
+
+Culture
+= Cultura
+
+Peace
+= Paz
+
+Favor
+= Favor
+
+Mood of the gods
+= Humor dos deuses
+
+Ceres (farming)
+= Ceres (agricultura)
+
+Neptune (sea)
+= Netuno (mar)
+
+Mercury (trade)
+= Mercúrio (comércio)
+
+Mars (war)
+= Marte (guerra)
+
+Venus (love)
+= Vênus (amor)
+
+Governor
+= Governador
+
+Savings
+= Economias
+
+City - <name>.sc4 from Documents\\SimCity 4\\Regions\\<region>. The city's funds, with its mayor and population shown. Close the game first.
+= City - <name>.sc4 de Documents\\SimCity 4\\Regions\\<region>. Os fundos da cidade; o prefeito e a população também aparecem. Feche o jogo antes.
+
+Residents
+= Moradores
+
+Mayor
+= Prefeito
+
+Commercial jobs
+= Empregos no comércio
+
+Industrial jobs
+= Empregos na indústria
+
+Home city
+= Metrópole
+
+sp_<city>_homecity.xml from Documents\\My Games\\Age of Empires 3\\Savegame. The home city's name, level, experience and the points for new shipment cards. Close the game first.
+= sp_<city>_homecity.xml de Documents\\My Games\\Age of Empires 3\\Savegame. O nome, o nível e a experiência da metrópole, e os pontos para novas cartas de remessa. Feche o jogo antes.
+
+Shipment points
+= Pontos de remessa
+
+City name
+= Nome da cidade
+
+Explorer
+= Explorador
+
+Game screen: each home city's name, explorer, level, experience and shipment points
+= Tela do jogo: nome, explorador, nível, experiência e pontos de envio de cada metrópole
+
+Game screen: gold, strix and team morale of both caravans, and each companion's loyalty and injuries
+= Tela do jogo: ouro, strix e moral das duas caravanas, e a lealdade e os ferimentos de cada companheiro
+
+Game screen: the treasury, taxes, wages, city mood and health, the four ratings, the mood of the gods and the governor's savings
+= Tela do jogo: o tesouro, os impostos, os salários, o humor e a saúde da cidade, as quatro avaliações, o humor dos deuses e as economias do governador
+
+Game screen: cash, level, experience, skill points, tools, taxes and the bank loan
+= Tela do jogo: dinheiro, nível, experiência, pontos de habilidade, ferramentas, impostos e o empréstimo do banco
+
+Game screen: coins
+= Tela do jogo: moedas
+
+the save file, which has no extension
+= o arquivo de save, que não tem extensão
+
+Game screen: money and development points
+= Tela do jogo: dinheiro e pontos de desenvolvimento
+
+Game screen: credits, level, experience, skill points, health and oxygen
+= Tela do jogo: créditos, nível, experiência, pontos de habilidade, saúde e oxigênio
+
+Game screen: money, customer satisfaction, dish prices and the stored ingredients
+= Tela do jogo: dinheiro, satisfação dos clientes, preços dos pratos e os ingredientes guardados
+
+Game screen: career money, with the stars earned and jobs started shown
+= Tela do jogo: dinheiro da carreira, com as estrelas ganhas e os trabalhos iniciados à mostra
+
+Game screen: domination points, score, and which districts are locked or dominated
+= Tela do jogo: pontos de dominação, pontuação e quais distritos estão bloqueados ou dominados
+
+Game screen: the captain's renown, rating, finished patrols, sunk ships and tonnage, and the crew promotions left to give
+= Tela do jogo: renome e avaliação do capitão, patrulhas concluídas, navios e tonelagem afundados, e as promoções que faltam dar
+
+Game screen: the city's funds, with its mayor and population shown
+= Tela do jogo: os fundos da cidade, com o prefeito e a população à mostra
+
+Game screen: credits, experience, skill and perk points, reputation, and the ship's hull, troops and missiles
+= Tela do jogo: créditos, experiência, pontos de habilidade e de vantagem, reputação, e o casco, as tropas e os mísseis da nave
+
+Game screen: money, Bitcoin, followers, subscribers, level, skill points, needs and the loan
+= Tela do jogo: dinheiro, Bitcoin, seguidores, inscritos, nível, pontos de habilidade, necessidades e o empréstimo
+
+Game screen: each caravan's renown, supplies, morale and people, and a table of every hero's rank, kills, stat bonuses and injuries
+= Tela do jogo: renome, suprimentos, moral e pessoas de cada caravana, e uma tabela com posto, abates, bônus e ferimentos de cada herói
+
+Game screen: teef, unlocked campaign levels and the kill counters
+= Tela do jogo: dentes, fases da campanha liberadas e os contadores de abates
+
+Game screen: the most goo balls, fewest moves and best time of every finished level
+= Tela do jogo: o máximo de bolas de goo, o mínimo de movimentos e o melhor tempo de cada fase concluída
+
+Game screen: which career championships are locked, and the races played and won
+= Tela do jogo: quais campeonatos da carreira estão bloqueados, e as corridas disputadas e vencidas
+
+Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+= Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded
+
+Plates
+= Pratos
+
+<name>.sav from %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards\\<number>\\save. Money, and each hero's adventure points, weapon skills, talents and spells. Close the game first.
+= <name>.sav de %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards\\<number>\\save. O dinheiro e os pontos de aventura, perícias com armas, talentos e feitiços de cada herói. Feche o jogo antes.
+
+<name>.sav from Documents\\TransOcean\\Savegames. The company's money and reputation, and every ship's fuel and condition. Close the game first.
+= <name>.sav de Documents\\TransOcean\\Savegames. O dinheiro e a reputação da empresa, e o combustível e a condição de cada navio. Feche o jogo antes.
+
+A .sbsave mission save, or M<number>.sbfleet with the fleet a mission starts with, from Steam\\steamapps\\common\\Deserts of Kharak\\Win64\\out\\cloud. The resources to build and research with. Close the game first.
+= Um save de missão .sbsave, ou M<number>.sbfleet com a frota que começa uma missão, de Steam\\steamapps\\common\\Deserts of Kharak\\Win64\\out\\cloud. Os recursos para construir e pesquisar. Feche o jogo antes.
+
+mission.sav from Documents\\majesty2\\profiles\\<number>\\saves\\campaigns\\<save> for the gold in the treasury, or <number>.profile for the lords of the campaign. Close the game first.
+= mission.sav de Documents\\majesty2\\profiles\\<number>\\saves\\campaigns\\<save> para o ouro do tesouro, ou <number>.profile para os lordes da campanha. Feche o jogo antes.
+
+savegame.json from %USERPROFILE%\\AppData\\LocalLow\\Eden Games\\GCU2. Money, gold, tickets and rewinds. Close the game first.
+= savegame.json de %USERPROFILE%\\AppData\\LocalLow\\Eden Games\\GCU2. Dinheiro, ouro, bilhetes e retrocessos. Feche o jogo antes.
+
+player<number>.yaml from %USERPROFILE%\\AppData\\LocalLow\\Bigben Interactive\\Pro Fishing Simulator\\Save\\save. The money for rods, boats and trips, and the stars. Close the game first.
+= player<number>.yaml de %USERPROFILE%\\AppData\\LocalLow\\Bigben Interactive\\Pro Fishing Simulator\\Save\\save. O dinheiro para varas, barcos e viagens, e as estrelas. Feche o jogo antes.
+
+Game screen: money, supplies and each hero's adventure points, weapon skills, talents and spells
+= Tela do jogo: dinheiro, suprimentos e os pontos de aventura, perícias com armas, talentos e feitiços de cada herói
+
+Game screen: the company's money and reputation, and every ship's fuel and condition
+= Tela do jogo: o dinheiro e a reputação da empresa, e o combustível e a condição de cada navio
+
+Game screen: the construction and resource units of a mission or of the fleet carried into it
+= Tela do jogo: as unidades de construção e de recursos de uma missão ou da frota levada para ela
+
+Game screen: the gold of a mission, and the level, experience, health and gold of the campaign's lords
+= Tela do jogo: o ouro de uma missão, e o nível, a experiência, a vida e o ouro dos lordes da campanha
+
+Game screen: money, gold, tickets and rewinds
+= Tela do jogo: dinheiro, ouro, bilhetes e retrocessos
+
+Game screen: name, money and stars
+= Tela do jogo: nome, dinheiro e estrelas
+
+Ducats
+= Ducados
+
+Farthings
+= Centavos
+
+Unspent adventure points
+= Pontos de aventura não gastos
+
+Fencing weapons
+= Armas de esgrima
+
+Blunt weapons
+= Armas de contusão
+
+Two-handed blunt weapons
+= Armas de contusão de duas mãos
+
+Body control
+= Controle corporal
+
+Treat wounds
+= Tratar ferimentos
+
+Traps
+= Armadilhas
+
+Animal lore
+= Conhecimento de animais
+
+Eagle eye
+= Olho de águia
+
+Lightning Find You
+= Relâmpago, encontre-o
+
+Sure footing
+= Passo firme
+
+Witch's bile
+= Bile de bruxa
+
+Witch's spit
+= Saliva de bruxa
+
+Wrath of the elements
+= Fúria dos elementos
+
+Company name
+= Nome da empresa
+
+Contracts completed
+= Contratos cumpridos
+
+Ships
+= Navios
+
+Condition (0 to 1)
+= Condição (0 a 1)
+
+Fleet
+= Frota
+
+Construction units
+= Unidades de construção
+
+Resource units
+= Unidades de recursos
+
+Carrier health
+= Vida do porta-aviões
+
+Carrier health when repaired
+= Vida do porta-aviões reparado
+
+Lords
+= Lordes
+
+Rewinds
+= Retrocessos
+
+Armatrutz
+= Armatrutz
+
+Axxeleratus
+= Axxeleratus
+
+Balsam
+= Balsam
+
+Clarum Purum
+= Clarum Purum
+
+Corpofesso
+= Corpofesso
+
+Corpofrigo
+= Corpofrigo
+
+Ecliptifactus
+= Ecliptifactus
+
+Fortifex
+= Fortifex
+
+Ignifaxius
+= Ignifaxius
+
+Ignisphaero
+= Ignisphaero
+
+Karnifilo
+= Karnifilo
+
+<name>.empire_save from %APPDATA%\\The Creative Assembly\\Empire\\save_games. The treasury, the men and experience of your units, and the points put into each technology you can study. Close the game first.
+= <name>.empire_save de %APPDATA%\\The Creative Assembly\\Empire\\save_games. O tesouro, os homens e a experiência das suas unidades e os pontos investidos em cada tecnologia que você pode estudar. Feche o jogo antes.
+
+<name>.save from %APPDATA%\\The Creative Assembly\\Napoleon\\save_games. The treasury, the men and experience of your units, and the points put into each technology you can study. Close the game first.
+= <name>.save de %APPDATA%\\The Creative Assembly\\Napoleon\\save_games. O tesouro, os homens e a experiência das suas unidades e os pontos investidos em cada tecnologia que você pode estudar. Feche o jogo antes.
+
+X<number>.sav from Steam\\steamapps\\common\\x2 the threat\\save. The credits on your account. Close the game first.
+= X<number>.sav de Steam\\steamapps\\common\\x2 the threat\\save. Os créditos da sua conta. Feche o jogo antes.
+
+X<number>.sav from Documents\\Egosoft\\X3AP\\save. The credits on your account. Close the game first.
+= X<number>.sav de Documents\\Egosoft\\X3AP\\save. Os créditos da sua conta. Feche o jogo antes.
+
+X<number>.sav from Documents\\Egosoft\\X3\\save. The credits on your account. Close the game first.
+= X<number>.sav de Documents\\Egosoft\\X3\\save. Os créditos da sua conta. Feche o jogo antes.
+
+Game screen: every nation's treasury, the men and experience of your units, and your research points
+= Tela do jogo: o tesouro de cada nação, os homens e a experiência das suas unidades e seus pontos de pesquisa
+
+Game screen: the credits on your account
+= Tela do jogo: os créditos da sua conta
+
+Nation
+= Nação
+
+Men
+= Homens
+
+Technologies
+= Tecnologias
+
+All nations
+= Todas as nações
+
+ManualSave__slotData_<number>.d4s from %APPDATA%\\Kalypso Media\\Disciples Liberation\\Saves\\<Steam ID>. Avyanna's level and skill points, the gold, and the level of every unit you own. Close the game first.
+= ManualSave__slotData_<number>.d4s de %APPDATA%\\Kalypso Media\\Disciples Liberation\\Saves\\<Steam ID>. O nível e os pontos de habilidade de Avyanna, o ouro e o nível de todas as suas unidades. Feche o jogo antes.
+
+game.sav from Steam\\steamapps\\common\\UFO Extraterrestrials Gold\\data\\saves\\<slot>. The money, your scientists and technicians, every soldier's attributes and what each base has in store. Close the game first.
+= game.sav de Steam\\steamapps\\common\\UFO Extraterrestrials Gold\\data\\saves\\<slot>. O dinheiro, seus cientistas e técnicos, os atributos de cada soldado e o estoque de cada base. Feche o jogo antes.
+
+<company>.save from the Saves\\Games folder of the game. The company's money. Close the game first.
+= <company>.save da pasta Saves\\Games do jogo. O dinheiro da empresa. Feche o jogo antes.
+
+Game screen: Avyanna's level and skill points, gold, and every unit's level and experience
+= Tela do jogo: o nível e os pontos de habilidade de Avyanna, o ouro, e o nível e a experiência de cada unidade
+
+Game screen: money, staff, soldiers' attributes and the stores of each base
+= Tela do jogo: dinheiro, equipe, atributos dos soldados e o estoque de cada base
+
+Game screen: the company's money
+= Tela do jogo: o dinheiro da empresa
+
+Avyanna
+= Avyanna
+
+Technicians
+= Técnicos
+
+Reputation level
+= Nível de reputação
+
+savegame_<slot>.dat from Documents\\My Games\\SteamWorld Heist. Water, room in the inventory and each crew member's experience. New abilities arrive after the next mission. Close the game first.
+= savegame_<slot>.dat de Documents\\My Games\\SteamWorld Heist. A água, o espaço no inventário e a experiência de cada tripulante. As novas habilidades chegam depois da próxima missão. Feche o jogo antes.
+
+Game screen: water, inventory size and each crew member's experience
+= Tela do jogo: água, tamanho do inventário e a experiência de cada tripulante
+
+Inventory size
+= Tamanho do inventário
+
+Items held
+= Itens guardados
+
+Hats
+= Chapéus
+
+Turns taken
+= Turnos jogados
+
+Antidotes
+= Antídotos
+
+Island unlocked
+= Ilha desbloqueada
+
 Game screen: the hero's gold, morality, renown level, age, and the general, strength, skill and will experience left to spend
 = Tela do jogo: o ouro, a moralidade, o nível de renown e a idade do herói, e a experiência geral, de força, de habilidade e de vontade ainda por gastar
 
@@ -52232,27 +52863,6 @@ Tomb Raider V: guns
 Tomb Raider V: ammo
 = Tomb Raider V: munição
 
-Game screen: each caravan's renown, supplies, morale, fighters, clansmen and varl, and each hero's rank, kills and stat bonuses
-= Tela do jogo: renome, suprimentos, moral, guerreiros, aldeões e varls de cada caravana, e a patente, os abates e os bônus de cada herói
-
-Caravans
-= Caravanas
-
-Renown copy
-= Renome (cópia)
-
-Clansmen
-= Aldeões
-
-Armor break
-= Quebra de armadura
-
-resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Each caravan's renown is stored twice: keep both numbers equal. Close the game first.
-= resume.save.json ou um sav_*.save.json de %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. O renome de cada caravana é salvo duas vezes: mantenha os dois números iguais. Feche o jogo antes.
-
-resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Each caravan's renown is stored twice: keep both numbers equal. Close the game first.
-= resume.save.json ou um sav_*.save.json de %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. O renome de cada caravana é salvo duas vezes: mantenha os dois números iguais. Feche o jogo antes.
-
 Game screen: health, energy, cyberspace integrity, difficulty, and how many of each ammo type, patch and explosive you carry, with your hardware versions
 = Tela do jogo: saúde, energia, integridade no ciberespaço, dificuldade e quantidade de cada munição, adesivo e explosivo, com as versões do seu hardware
 
@@ -52312,9 +52922,6 @@ savegame.sav in the game's own folder. Tick characters, journal entries and Terr
 
 Places
 = Lugares
-
-Traps
-= Armadilhas
 
 Killed
 = Mortos
@@ -52390,9 +52997,6 @@ Fighting
 
 Trauma
 = Trauma
-
-Injury
-= Ferimentos
 
 Zombies killed
 = Zumbis mortos
@@ -52502,17 +53106,11 @@ Cannon
 Nations
 = Nações
 
-Nation
-= Nação
-
 Specialists
 = Especialistas
 
 On board
 = A bordo
-
-Fleet
-= Frota
 
 Hull damage
 = Dano no casco
@@ -52603,9 +53201,6 @@ Extra badge pins
 
 Time pieces and tasks
 = Ampulhetas e tarefas
-
-Hats
-= Chapéus
 
 Decorations
 = Enfeites
@@ -53459,12 +54054,6 @@ Game screen: cash, skills and ammo
 A save from the Save folder. Cash. Close the game first.
 = Um save da pasta Save. Dinheiro. Feche o jogo antes.
 
-A .sav file from the game folder. Treasury, personal savings, taxes and ratings. Close the game first.
-= Um arquivo .sav da pasta do jogo. Tesouro, economias pessoais, impostos e avaliações. Feche o jogo antes.
-
-Game screen: treasury, personal savings, taxes and ratings
-= Tela do jogo: tesouro, economias pessoais, impostos e avaliações
-
 Colton
 = Colton
 
@@ -53473,30 +54062,6 @@ Quickdraw
 
 Horses lost
 = Cavalos perdidos
-
-Personal savings
-= Economias pessoais
-
-Tax rate
-= Taxa de imposto
-
-Ratings
-= Avaliações
-
-Favor
-= Favor
-
-Culture
-= Cultura
-
-Peace
-= Paz
-
-City sentiment
-= Humor da cidade
-
-City health
-= Saúde da cidade
 
 Save.dat from the numbered folder of a save. Gold, health, armor and ammo. Close the game first.
 = Save.dat da pasta numerada de um jogo salvo. Ouro, vida, armadura e munição. Feche o jogo antes.

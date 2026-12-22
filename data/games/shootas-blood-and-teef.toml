@@ -1,0 +1,40 @@
+name = "Warhammer 40,000: Shootas, Blood & Teef"
+tab = "Ork"
+accent = [90, 150, 60]
+markers = ["/Items/=?Key=Currency/Val", "/Items/=?Key=UnlockedWeapons", "/Items/=?Key=CompletedLevels/Val/LevelProgress"]
+subtitle = '''savedData.sav from %USERPROFILE%\AppData\LocalLow\Rogueside\Shootas, Blood & Teef. Teef to spend, the unlocked campaign levels and the kill counters. Close the game first.'''
+tiles = [
+    ["Teef", "/Items/=?Key=Currency/Val"],
+    ["Kills", "/Items/=?Key=SavedStats/Val/^keys=Stat_Kill_TotalKills(Clone)/values"],
+]
+
+[[sections]]
+title = "Ork"
+rows = [
+    ["Teef", "/Items/=?Key=Currency/Val"],
+    ["Stikkbombs left", "/Items/=?Key=StikkBombAmmoRemaining0/Val"],
+    ["Play time (seconds)", "/Items/=?Key=Playtime/Val"],
+]
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Kills", "/Items/=?Key=SavedStats/Val/^keys=Stat_Kill_TotalKills(Clone)/values"],
+    ["Melee kills", "/Items/=?Key=SavedStats/Val/^keys=Stat_Kill_MeleeKills(Clone)/values"],
+    ["Headshots", "/Items/=?Key=SavedStats/Val/^keys=Stat_Headshot_Headshots(Clone)/values"],
+    ["Boss kills", "/Items/=?Key=SavedStats/Val/^keys=Stat_Kill_BossKills(Clone)/values"],
+    ["Miniboss kills", "/Items/=?Key=SavedStats/Val/^keys=Stat_Kill_MinibossKills(Clone)/values"],
+    ["Deaths", "/Items/=?Key=SavedStats/Val/^keys=Stat_TotalDeaths(Clone)/values"],
+    ["Levels completed", "/Items/=?Key=SavedStats/Val/^keys=Stat_CompletedLevels(Clone)/values"],
+    ["Secrets found", "/Items/=?Key=SavedStats/Val/^keys=Stat_Collectable_SecretsFound(Clone)/values"],
+    ["Squigs eaten", "/Items/=?Key=SavedStats/Val/^keys=Stat_HealthChange_SquigsEaten(Clone)/values"],
+    ["Teef spent", "/Items/=?Key=SavedStats/Val/^keys=Stat_CurrencySpentStatItem(Clone)/values"],
+]
+
+[[tables]]
+title = "Campaign levels"
+path = "/Items/=?Key=CompletedLevels/Val/LevelProgress"
+name = ["/CampaignLevelId"]
+cols = [
+    ["Unlocked", "/Unlocked"],
+]
