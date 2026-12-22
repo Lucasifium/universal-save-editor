@@ -138,7 +138,7 @@ fn forge(ui: &mut Ui, cx: &mut GameCtx) {
                     let label = trf("Cells for quality {0}", &[&name]);
                     ui.label(&label); // i18n-ok: translated above
                     ui.horizontal(|ui| {
-                        let r = ui.add(egui::DragValue::new(&mut n).range(0..=full).clamp_existing_to_range(false).speed(5.0));
+                        let r = crate::widgets::drag(ui, egui::DragValue::new(&mut n).range(0..=full).clamp_existing_to_range(false).speed(5.0));
                         r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, &label));
                         ui.weak(format!("/ {full}")); // i18n-ok: a number
                     });

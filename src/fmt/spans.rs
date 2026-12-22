@@ -16,6 +16,8 @@ pub enum Kind {
     Truth,
     /// A whole number between two limits.
     Number(i64, i64),
+    /// A number with a decimal point, between two limits.
+    Real(f64, f64),
     /// One of these words.
     Word(&'static [&'static str]),
 }
@@ -45,6 +47,7 @@ impl Backend for Spans {
                 (Kind::Tick, Value::Bool(b)) => u8::from(*b).to_string(),
                 (Kind::Truth, Value::Bool(b)) => b.to_string(),
                 (_, Value::String(s)) => s.clone(),
+                (Kind::Real(..), v) => Value::from(v.as_f64().ok_or("expected a number")?).to_string(),
                 (_, v) => v.as_i64().ok_or("expected a whole number")?.to_string(),
             };
             todo.extend(span.at.iter().map(|r| (r.clone(), text.clone(), &span.lengths)));
@@ -70,6 +73,10 @@ impl Backend for Spans {
             Kind::Number(least, most) => match v.as_i64() {
                 Some(n) if (least..=most).contains(&n) => Ok(()),
                 _ => Err(format!("must be a whole number between {least} and {most}")),
+            },
+            Kind::Real(least, most) => match v.as_f64() {
+                Some(n) if (least..=most).contains(&n) => Ok(()),
+                _ => Err(format!("must be a number between {least} and {most}")),
             },
             Kind::Word(all) => match v.as_str() {
                 Some(s) if all.contains(&s) => Ok(()),
@@ -101,6 +108,7 @@ pub fn read(text: &[u8], kind: Kind) -> Option<Value> {
         Kind::Tick => matches!(s, "0" | "1").then(|| (s == "1").into()),
         Kind::Truth => matches!(s, "true" | "false").then(|| (s == "true").into()),
         Kind::Number(..) => s.parse::<i64>().ok().filter(|n| n.to_string() == s).map(Value::from),
+        Kind::Real(..) => s.parse::<f64>().ok().map(Value::from).filter(|n| n.to_string() == s),
         Kind::Word(all) => all.contains(&s).then(|| s.into()),
     }
 }

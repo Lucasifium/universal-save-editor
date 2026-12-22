@@ -1,0 +1,27 @@
+name = "WRATH: Aeon of Ruin"
+tab = "Player"
+accent = [190, 60, 40]
+kind = "WRATH: Aeon of Ruin save"
+markers = ["/Player/Health"]
+subtitle = '''<map>.sav from <Steam>\steamapps\common\WRATH\kp1\data\profiles. Health, armor and the ammunition of every weapon. Close the game first.'''
+tiles = [["Health", "/Player/Health"]]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+    ["Dark armor", "/Player/Dark armor"],
+]
+
+[[sections]]
+title = "Ammunition"
+rows = [
+    ["Revolver rounds", "/Player/Revolver rounds"],
+    ["Shotgun shells", "/Player/Shotgun shells"],
+    ["Spitter fangs", "/Player/Spitter fangs"],
+    ["Retcher cysts", "/Player/Retcher cysts"],
+    ["Cannon slag", "/Player/Cannon slag"],
+    ["Lances", "/Player/Lances"],
+    ["Crystals", "/Player/Crystals"],
+]

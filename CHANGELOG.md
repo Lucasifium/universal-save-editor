@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Fobia - St. Dinfna Hotel: new screen for health, upgrade points, loaded rounds and items.
+- Pumpkin Jack: new screen for crow skulls, weapons and levels.
+- Lollipop Chainsaw RePOP: new screen for medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets.
+- The Plucky Squire: new screen for light bulbs, moves and sword upgrades.
+- Itorah: new screen for money, life, stamina and heals.
+- Recompile: new screen for bits, abilities, weapons, and jumps and dashes in the air.
+- WRATH: Aeon of Ruin: new screen for health, armor and ammunition.
+- Two Point Campus: new screen for money, loans, salaries, energy and happiness, and for Kudosh.
+- Two Point Hospital: new screen for money, loans, staff ranks, experience, salaries, energy and happiness, and for Kudosh.
 - New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
 - Tables now fit the window, scroll with their headings in view, and leave out rows and gaps with nothing in them. Very large numbers show in full instead of as 3.1838e+006.
 - Item codes read as words in more games (Potion Craft, Minecraft mods, Grim Dawn, No Man's Sky). Monster Hunter Wilds no longer lists empty decoration slots, and NieR's item lists scroll in their own box.
@@ -316,6 +325,9 @@
 - Dying Light: fixed a wrong number written into the save when a skill tree was at level 1.
 - Elden Ring Nightreign: a new effect on a relic that sits in a vessel can now be saved.
 - Baldur's Gate and other Infinity Engine games: reputation is one list, and an odd value can be changed to a round one.
+- Some text files and blank files no longer open as a Kirby, Smash Bros. or Final Fantasy save.
+- Donkey Kong 64: removed the Jetpac high score, which showed a wrong number.
+- Final Fantasy VI (SNES): an inventory place can be set to empty.
 - Anno 1404: new screen for gold, honour and the goods on each of your islands, with or without Venice.
 - Anno 2070: new screen for credits, licences and the goods on each of your islands.
 - Avatar Legends: The Fighting Game: new screen for coins and the experience of every fighter in story mode.

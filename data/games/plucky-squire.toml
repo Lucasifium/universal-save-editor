@@ -1,0 +1,19 @@
+name = "The Plucky Squire"
+tab = "Player"
+accent = [230, 80, 90]
+kind = "Unreal Engine save (GameSlotSave)"
+markers = ["/ActiveState/Header/SaveHistoryInfo/PlayerBulbs", "/ActiveState/Header/PlayerUpgrades/SwordAttackLevel"]
+subtitle = '''PlayerSlot<n>.sav from %LOCALAPPDATA%\Storybook\Saved\SaveGames. Light bulbs, moves and sword upgrades. Close the game first.'''
+tiles = [["Light bulbs", "/ActiveState/Header/SaveHistoryInfo/PlayerBulbs"]]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Light bulbs", "/ActiveState/Header/SaveHistoryInfo/PlayerBulbs"],
+    ["Sword level", "/ActiveState/Header/PlayerUpgrades/SwordAttackLevel"],
+    ["Sword throw level", "/ActiveState/Header/PlayerUpgrades/SwordThrowLevel"],
+    ["Spin attack level", "/ActiveState/Header/PlayerUpgrades/SpinAttackLevel"],
+    ["Can throw the sword", "/ActiveState/Header/PlayerUpgrades/bCanThrowSword"],
+    ["Can spin attack", "/ActiveState/Header/PlayerUpgrades/bCanSpinAttack"],
+    ["Can jump attack", "/ActiveState/Header/PlayerUpgrades/bCanJumpAttack"],
+]

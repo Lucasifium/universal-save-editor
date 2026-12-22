@@ -422,14 +422,14 @@ fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool, accent: Color32) {
             ui.set_min_width(ui.available_width());
             // A long (translated) name or heading wraps on a phone instead of pushing the boxes past the edge.
             let names_w = (ui.available_width() - 220.0).max(110.0);
-            egui::Grid::new("hades_arcana").num_columns(3).striped(true).spacing([18.0, 4.0]).max_col_width(names_w).show(ui, |ui| {
+            egui::Grid::new("hades_arcana").num_columns(3).striped(true).spacing([12.0, 4.0]).max_col_width(names_w).show(ui, |ui| {
                 ui.strong(tr("Card"));
                 ui.strong(tr("Rank"));
                 ui.strong(tr("Unlocked"));
                 ui.end_row();
                 for (name, level, unlocked) in &cards {
                     cx.label(ui, name, level);
-                    cx.compact(ui, level, 70.0);
+                    cx.compact(ui, level, 36.0);
                     // A card not unlocked yet has no such entry; the save can still be given one.
                     let unlocked = if cx.get(unlocked).is_some() { unlocked.clone() } else { join("/Unlocks/Arcana", name) };
                     if cx.get(&unlocked).is_some() {
@@ -1012,7 +1012,7 @@ fn onimusha_add_material(ui: &mut Ui, cx: &mut GameCtx, items: &str, slot: usize
                 ui.selectable_value(&mut pick, *m, *n);
             }
         });
-        ui.add(egui::DragValue::new(&mut count).range(1..=ONIMUSHA_CAP));
+        crate::widgets::drag(ui, egui::DragValue::new(&mut count).range(1..=ONIMUSHA_CAP));
         add = ui
             .add_enabled(!free.is_empty(), egui::Button::new(tr("Add")))
             .on_hover_text(tr("Adds it on hand, in the next unused entry of the item list, as if just picked up."))
@@ -1049,7 +1049,7 @@ fn percent_box(ui: &mut Ui, cx: &mut GameCtx, p: &str, name: &str) {
         ui.scope(|ui| {
             ui.visuals_mut().override_text_color = Some(color);
             let drag = egui::DragValue::new(&mut pct).range(0.0..=100.0).clamp_existing_to_range(false).max_decimals(1).suffix("%");
-            let r = ui.add_enabled(editable, drag);
+            let r = ui.add_enabled_ui(editable, |ui| crate::widgets::drag(ui, drag)).inner;
             r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, editable, name));
             if r.changed() && percent_changed(v, pct) {
                 cx.set(p, Value::from(pct.clamp(0.0, 100.0) / 100.0));

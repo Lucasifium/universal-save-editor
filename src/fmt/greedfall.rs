@@ -241,7 +241,8 @@ fn character(p: &Pssg, b: &mut Builder, base: &[&str], actor: Node) -> bool {
         };
         if let Some((at, _)) = find("Experience") {
             let whole = super::fields::read(p.d, at, Kind::F32, true).and_then(|v| v.as_f64()).is_some_and(|v| v.fract() == 0.0 && v.abs() < 16_777_216.0);
-            put(b, "Experience", at, if whole { Kind::F32Int } else { Kind::F32 }, 0, 100_000_000);
+            // A 32-bit float holds whole numbers exactly up to here.
+            put(b, "Experience", at, if whole { Kind::F32Int } else { Kind::F32 }, 0, 16_777_215);
         }
         for (field, label) in ATTRIBUTES {
             if let Some((at, kind)) = find(field) {
