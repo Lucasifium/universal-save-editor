@@ -3,7 +3,7 @@ tab = "Dynasty"
 accent = [40, 150, 140]
 kind = "Tropico 5 dynasty"
 markers = ["/Swiss bank account"]
-subtitle = '''The .dyn.sav file next to a save, from AppData\Roaming\Tropico 5\<number>\Savegames. It holds your dynasty and its Swiss bank account. Close the game first.'''
+subtitle = '''The .dyn.sav file next to a save, from the Tropico 5 folder in AppData\Roaming. It holds your dynasty and its Swiss bank account. Close the game first.'''
 tiles = [
     ["Swiss bank account", "/Swiss bank account"],
     ["Treasury", "/Treasury"],

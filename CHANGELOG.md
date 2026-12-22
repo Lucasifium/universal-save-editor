@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- Pillars of Eternity II: Deadfire: new screen for money and your party's experience and attributes.
+- This War of Mine: new screen to heal, feed and rest your survivors and stock the shelter.
+- Forager: new screen for coins, health, energy, skill points and the items you carry.
+- Saints Row 2: new screen for cash.
+- Tropico 5: new screen for the dynasty's Swiss bank account.
+- Crimsonland: new screen for kills, shots and high scores.
+
 ## 0.9.16
 
 > Over 140 new game screens, deeper Elden Ring and Dark Souls edits, Pokémon fan games

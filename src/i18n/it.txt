@@ -46849,3 +46849,81 @@ Game screen: each player character's experience, vitality, attributes, abilities
 
 Close the emulator first.
 = Chiudi prima l'emulatore.
+
+1.xml from AppData\\Roaming\\10tons\\Crimsonland\\profiles. Kills, shots, high scores and how often you played each mode. Quests and weapons are in the Tree. Close the game first.
+= 1.xml da AppData\\Roaming\\10tons\\Crimsonland\\profiles. Uccisioni, colpi, punteggi migliori e quante volte hai giocato ogni modalità. Missioni e armi sono nell'Albero. Chiudi prima il gioco.
+
+Quest high score
+= Record nelle missioni
+
+Nests destroyed
+= Nidi distrutti
+
+Shots hit
+= Colpi a segno
+
+Hits taken
+= Colpi subiti
+
+Blitz high score
+= Record in Blitz
+
+Quests played
+= Missioni giocate
+
+Blitz games played
+= Partite Blitz giocate
+
+Data.cin from AppData\\Local\\Forager\\saveData<n>. Coins, the bank, health, energy, skill points and the items you carry. Close the game first.
+= Data.cin da AppData\\Local\\Forager\\saveData<n>. Monete, banca, salute, energia, punti abilità e gli oggetti che porti con te. Chiudi prima il gioco.
+
+Feats done
+= Imprese completate
+
+A .savegame from Saved Games\\Pillars of Eternity II (a zip; its crosssceneobjects.lvl is edited and the rest is kept). Money, and the experience and attributes of everyone in your party. Levels go up in the game once the experience is there. Close the game first.
+= Un .savegame da Saved Games\\Pillars of Eternity II (uno zip; il suo crosssceneobjects.lvl viene modificato e il resto viene conservato). Denaro, e l'esperienza e gli attributi di tutto il tuo gruppo. I livelli salgono nel gioco quando l'esperienza è sufficiente. Chiudi prima il gioco.
+
+A .bbsave file from AppData\\Local\\THQ\\Saints Row 2. Your cash, in dollars. Keep the file name as it is, the game reads it for the list of saves. Close the game first.
+= Un file .bbsave da AppData\\Local\\THQ\\Saints Row 2. I tuoi contanti, in dollari. Lascia il nome del file così com'è, il gioco lo legge per l'elenco dei salvataggi. Chiudi prima il gioco.
+
+Boss
+= Boss
+
+Completed (%)
+= Completato (%)
+
+savedgames from Steam\\userdata\\<account>\\282070\\remote. Heal, feed and rest your survivors by setting a value to 0, and set how much of each item the shelter holds. Close the game first.
+= savedgames da Steam\\userdata\\<account>\\282070\\remote. Cura, sfama e fai riposare i tuoi sopravvissuti portando un valore a 0, e scegli quanti oggetti di ogni tipo ci sono nel rifugio. Chiudi prima il gioco.
+
+Survivors
+= Sopravvissuti
+
+Wounds
+= Ferite
+
+Tiredness
+= Stanchezza
+
+The .dyn.sav file next to a save, from the Tropico 5 folder in AppData\\Roaming. It holds your dynasty and its Swiss bank account. Close the game first.
+= Il file .dyn.sav accanto a un salvataggio, dalla cartella Tropico 5 in AppData\\Roaming. Contiene la tua dinastia e il suo conto in Svizzera. Chiudi prima il gioco.
+
+Dynasty
+= Dinastia
+
+Swiss bank account
+= Conto in Svizzera
+
+Game screen: kills, shots, high scores and how often you played each mode. Quests and weapons open in the Tree
+= Schermata del gioco: uccisioni, colpi, punteggi migliori e quante volte hai giocato ogni modalità. Missioni e armi si aprono nell'Albero
+
+Game screen: coins, the bank, health, energy, skill points and how many of each item you carry
+= Schermata del gioco: monete, banca, salute, energia, punti abilità e quanti oggetti di ogni tipo porti con te
+
+Game screen: money, and the experience and attributes of everyone in your party
+= Schermata del gioco: denaro, e l'esperienza e gli attributi di tutto il tuo gruppo
+
+Game screen: each survivor's hunger, illness, wounds and tiredness, and how much of each item the shelter holds
+= Schermata del gioco: fame, malattia, ferite e stanchezza di ogni sopravvissuto, e quanti oggetti di ogni tipo ci sono nel rifugio
+
+Game screen: the dynasty's Swiss bank account, with the treasury, population and year shown
+= Schermata del gioco: il conto in Svizzera della dinastia; vengono mostrati anche tesoro, popolazione e anno
