@@ -2292,7 +2292,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if fmt::deadcells::looks(data) {
         if let Some((header, chunks)) = fmt::deadcells::open(data) {
-            ctx.hint = Some(tx("Dead Cells save: its checksum and compression are handled for you. The values inside are hxbit binary data, so use the value search to find gold or cells.").into());
+            ctx.hint = Some(tx("Dead Cells save: its checksum and compression are handled for you. A run in progress is kept as it is, so change things between runs.").into());
             return Some((Layer::DeadCells { header: Arc::new(header) }, chunks));
         }
     }

@@ -48,6 +48,7 @@ Borderlands 4	sample	public fixture from the Borderlands4SaveDataResigner reposi
 Borderlands3	sample	public fixture from the bl3_save_edit repository
 Bravely Default II	sample	public fixture from the Game-Saves repository
 Bug Fables: The Everlasting Sapling	sample	public fixture from the Bug-Fables-Save-Editor repository
+Brotato	sample	public save folder from an open-source repository (2024 builds)
 Cairn	none	no public save found
 Car Mechanic Simulator 2018	sample	public saves from a save-sharing site
 Car Mechanic Simulator 2021	sample	public saves from a save-sharing site
@@ -83,6 +84,7 @@ DarkestDungeon	sample	public fixture from the Darkest-Dungeon-Save-Editor reposi
 DarkestDungeon2	none	no public save found
 Darksiders Genesis	sample	public saves from a save-sharing site
 Dave the Diver	sample	public practice/speedrun save pack
+DeadCells	sample	public saves from open-source repositories and a save-sharing site (2018 to 2026 builds)
 Dead Island	sample	public fixture from the dead-island-definitive-save-editor repository
 Dead or Alive 2	sample	public fixture from the game-tools-collection repository
 DeadRising	sample	public saves from a save-sharing site
@@ -452,7 +454,7 @@ ULTRAKILL	sample	public test saves from an open-source editor repository
 Undertale	sample	public save files from three open-source repositories
 Undertale Yellow	sample	public practice/speedrun save pack
 Valheim	sample	public fixture from the valheim-save-tools repository
-VampireSurvivors	none	no public save found
+VampireSurvivors	sample	public sample save from the vampire-survivors-progress repository
 Vampyr	sample	public saves from a save-sharing site
 Vikings: Wolves of Midgard	sample	public 100% save from a save-sharing site
 Voidtrain	sample	public save from a save-sharing site
@@ -509,6 +511,7 @@ Legend of Grimrock	sample	public save pack from a save-sharing site (fifteen sav
 OpenTTD	sample	public title-screen saves of many versions and a played game from the savegame-collection and reader repositories
 Rogue Legacy	sample	public save pack from a save-sharing site
 Rogue Legacy (manor)	sample	public save pack from a save-sharing site
+Rogue Legacy 2	sample	public save pack from a save-sharing site
 Underrail	sample	public fixture saves from a respec-editor repository
 Dead Space 2	sample	public saves from a save-sharing site (several slots)
 Just Cause 2	sample	public saves from a save-sharing site (three slots)
@@ -580,3 +583,4 @@ Grand Theft Auto: San Andreas - The Definitive Edition	sample	public test files 
 Ni no Kuni II: Revenant Kingdom	sample	public PC saves from savegame.pro and savegameworld.com
 Jade Empire: Special Edition	sample	public PC saves from savegame.pro (87 saves of one playthrough)
 Dragon Quest XI S	sample	public PC saves from two save-sharing sites
+Ys VIII: Lacrimosa of DANA	sample	public PC saves from savegame.pro (pc-ys-viii-lacrimosa-of-dana-savegame)

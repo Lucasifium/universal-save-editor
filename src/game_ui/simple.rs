@@ -649,7 +649,7 @@ pub fn apply_max(cx: &mut GameCtx, l: &List) -> usize {
 /// Lists this short are read at a glance; a filter box above them is clutter.
 const FILTER_FROM: usize = 9;
 
-fn filter(ui: &mut Ui, id: &str, rows: usize) -> String {
+pub(super) fn filter(ui: &mut Ui, id: &str, rows: usize) -> String {
     let sid = egui::Id::new(("simple_filter", id));
     let mut q = ui.data(|d| d.get_temp::<String>(sid)).unwrap_or_default();
     if rows < FILTER_FROM && q.is_empty() {
@@ -723,6 +723,18 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 let levels: Vec<(&str, Value)> = c.levels.iter().map(|(n, v)| (tr(n), Value::from(*v))).collect();
                 cx.difficulty(ui, &tr_text(c.caption), &resolve(cx.root, c.ptr), &levels);
             }
+        });
+    }
+    let named: Vec<&choices::Pick> = choices::PICKS.iter().filter(|c| c.spec == s.name && cx.get(c.ptr).is_some()).collect();
+    if !named.is_empty() {
+        panel(ui, &tr("Character"), |ui| {
+            super::row_columns(ui, 380.0, named.len(), |ui, range, col| {
+                egui::Grid::new(("simple_picks", i, col)).num_columns(2).spacing([14.0, 5.0]).show(ui, |ui| {
+                    for c in &named[range] {
+                        pick_row(cx, ui, c);
+                    }
+                });
+            });
         });
     }
     let rows_of = |sec: &Section| -> Vec<(&'static str, String)> { sec.rows.iter().map(|(l, p)| (tr(l), resolve(cx.root, p))).collect() };
@@ -1005,6 +1017,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.kind == Some(crate::fmt::xc2::KIND) {
         super::xc3::weapon_points(ui, cx);
+    }
+    if s.kind == Some(crate::fmt::nier_replicant::KIND) {
+        super::xc3::replicant(ui, cx);
     }
 }
 
@@ -1619,4 +1634,31 @@ fn short_item_name(name: &str) -> String {
     let last = name.rsplit('/').next().unwrap_or(name);
     let last = last.split('.').next().unwrap_or(last);
     if last.is_empty() { name.to_string() } else { last.to_string() }
+}
+
+/// One `choices::Pick`: its caption and a drop-down of the game's names. A number without a name is
+/// shown as it is stored, and stays until another entry is picked.
+fn pick_row(cx: &mut GameCtx, ui: &mut Ui, c: &choices::Pick) {
+    let Some(cur) = cx.get(c.ptr).and_then(Value::as_i64) else { return };
+    let caption = tr_text(c.caption);
+    let none = c.none.map(|n| (0, crate::i18n::tr_any(n)));
+    let shown = none.iter().chain(c.names).find(|(v, _)| *v == cur).map_or_else(|| cur.to_string(), |(_, n)| n.to_string());
+    let color = if cx.modified(c.ptr) { crate::theme::fg(ui, crate::theme::MODIFIED) } else { ui.visuals().text_color() };
+    ui.label(egui::RichText::new(&caption).color(color));
+    let mut to = None;
+    let editable = cx.can_edit(c.ptr);
+    ui.add_enabled_ui(editable, |ui| {
+        let r = egui::ComboBox::from_id_salt(("simple_pick", c.ptr)).width(200.0).selected_text(shown).show_ui(ui, |ui| {
+            for (v, n) in none.iter().chain(c.names) {
+                if ui.selectable_label(*v == cur, *n).clicked() && *v != cur {
+                    to = Some(*v);
+                }
+            }
+        });
+        crate::widgets::named(r.response, egui::WidgetType::ComboBox, &caption);
+    });
+    ui.end_row();
+    if let Some(v) = to {
+        cx.set(c.ptr, Value::from(v));
+    }
 }

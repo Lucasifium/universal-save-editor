@@ -1097,6 +1097,50 @@ pub(super) const SUPRALAND: Spec = Spec {
     tables: &[],
 };
 
+// ------------------------------------------------------------------ Rogue Legacy 2
+
+pub(super) const ROGUE_LEGACY_2: Spec = Spec {
+    name: "Rogue Legacy 2",
+    tab: "Heir",
+    accent: (200, 90, 110),
+    kind: Some(".NET BinaryFormatter (PlayerSaveData)"),
+    markers: &["/GoldCollected", "/RuneOreCollected"],
+    subtitle: "Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules. Close the game first.",
+    tiles: &[("Gold", "/GoldCollected"), ("Ore", "/EquipmentOreCollected"), ("Aether", "/RuneOreCollected"), ("New Game Plus", "/NewGamePlusLevel")],
+    sections: &[
+        Section {
+            title: "Resources",
+            rows: &[("Gold", "/GoldCollected"), ("Gold in the Living Safe", "/GoldSaved"), ("Ore", "/EquipmentOreCollected"), ("Aether", "/RuneOreCollected"), ("Heir's name", "/CurrentCharacter/Name")],
+        },
+        Section {
+            title: "House rules",
+            rows: &[
+                ("House rules on", "/EnableHouseRules"),
+                ("Enemy health (1 = normal)", "/Assist_EnemyHealthMod"),
+                ("Enemy damage (1 = normal)", "/Assist_EnemyDamageMod"),
+                ("Speed while aiming (1 = normal)", "/Assist_AimTimeSlow"),
+                ("Burdens needed (1 = normal)", "/Assist_BurdenRequirementsMod"),
+                ("Flight", "/Assist_EnableFlightToggle"),
+                ("No contact damage", "/Assist_DisableEnemyContactDamage"),
+                ("No traits", "/Assist_DisableTraits"),
+            ],
+        },
+        Section {
+            title: "Progress",
+            rows: &[
+                ("New Game Plus", "/NewGamePlusLevel"),
+                ("Highest New Game Plus beaten", "/HighestNGPlusBeaten"),
+                ("Deaths", "/TimesDied"),
+                ("Enemies killed", "/EnemiesKilled"),
+                ("Gold given to Charon", "/GoldGivenToCharon"),
+                ("Seconds played", "/SecondsPlayed"),
+            ],
+        },
+    ],
+    lists: &[],
+    tables: &[],
+};
+
 // ------------------------------------------------------------------ Warm Snow
 
 pub(super) const WARM_SNOW: Spec = Spec {

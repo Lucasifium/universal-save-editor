@@ -3,6 +3,12 @@
 pub mod adventure_creator;
 pub mod bedrock_db;
 pub mod balatro_cards;
+pub mod brotato_names;
+pub mod noita_names;
+pub mod deadcells_names;
+pub mod hxbit;
+pub mod rogue2_names;
+pub mod vampire_names;
 pub mod spire_ids;
 pub mod bethesda;
 pub mod borderlands;
@@ -46,6 +52,7 @@ pub mod saofb;
 pub mod torchlight;
 pub mod xenoverse1;
 pub mod ys8;
+pub mod ys8_items;
 pub mod tld;
 pub mod nfsmw;
 pub mod nfsu2;
@@ -122,6 +129,7 @@ pub mod gff4;
 pub mod greedfall;
 pub mod infinity;
 pub mod darkest;
+pub mod darkest_names;
 mod dos2_names;
 pub mod larian;
 pub mod larian_add;
@@ -471,6 +479,7 @@ pub mod cairn;
 pub mod rgg;
 pub mod yakuza0;
 pub mod kiwami;
+pub mod yakuza7_items;
 pub mod yakuza_old;
 pub mod ishin;
 pub mod ffxv;
@@ -832,6 +841,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if es2::looks(d) {
         if let Some(t) = es2::parse(d) {
+            return Some(t);
+        }
+    }
+    if deadcells::looks_chunks(d) {
+        if let Some(t) = deadcells::parse(d) {
             return Some(t);
         }
     }
