@@ -2345,6 +2345,10 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::RegFile(Arc::new(meta)), json));
         }
     }
+    // (A game with a reader of its own keeps the JSON it holds in text as text.)
+    if std::str::from_utf8(data).is_ok_and(fmt::is_json_game) {
+        return None;
+    }
     if let Some(o) = fmt::nested::open(data) {
         return Some((Layer::NestedJson { paths: o.paths, pretty: o.pretty }, o.bytes));
     }
@@ -3820,7 +3824,9 @@ fn classify(data: Vec<u8>, opts: &Options, json: Option<Option<Value>>) -> Conte
     match String::from_utf8(data) {
         Ok(text) => {
             let t = text.trim();
-            if let Some(value) = json.unwrap_or_else(|| parse_json(t)) {
+            if let Some(doc) = fmt::parse_json_game(&text) {
+                Content::Tree(Box::new(doc))
+            } else if let Some(value) = json.unwrap_or_else(|| parse_json(t)) {
                 Content::Json { value: value.into(), layout: Layout::Like(text.into()) }
             } else if crate::progress::was_too_big(text.len()) {
                 // JSON with too many values: the readers of nearly-JSON text would run out too.

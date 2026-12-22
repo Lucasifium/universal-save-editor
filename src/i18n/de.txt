@@ -31983,9 +31983,6 @@ Opens as JSON: money, level, experience, ingredients and drinks, every value by 
 Opens as JSON: money, the roster, stats, equipment and inventory, every value by name. The save's Triple-DES encryption is removed and put back on save
 = Öffnet sich als JSON: Geld, das Roster, Werte, Ausrüstung und Inventar, jeder Wert nach Namen. Die Triple-DES-Verschlüsselung des Spielstands wird entfernt und beim Speichern wieder angebracht
 
-Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
-= Öffnet sich als JSON: Gruppe, rekrutierte Stars, Gegenstände, Runen und Story-Flags, jeder Wert nach Namen. Die AES-Verschlüsselung des Spielstands wird entfernt und beim Speichern mit demselben Salt wieder angebracht
-
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists)
 = Öffnet sich als JSON: der Hex-Header und die base64-Hülle werden entfernt und wieder angebracht, sodass jeder Wert mit Namen angezeigt wird (Gesundheits- und Spezial-Upgrades, Schlüssel, Tode, Spielzeit und die gepackten Raum-, Boss- und Gegenstandslisten)
 
@@ -43130,6 +43127,39 @@ Magic and abilities
 
 Learn all magic
 = Alle Zauber lernen
+
+DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
+= DataN im Ordner gsd1. Potch, Stufe, Werte und Rune jedes Kämpfers und das Lager.
+
+DataN in the gsd2 folder. Potch, every fighter's level, stats, gear and runes, the bag and the warehouse.
+= DataN im Ordner gsd2. Potch, Stufe, Werte, Ausrüstung und Runen jedes Kämpfers, die Tasche und das Lager.
+
+Game screens for both games: Potch, every fighter's level, stats and runes, and the warehouse, where you can add items. In the second game also gear, carried items and the bag. Gear and runes keep to what each fighter can wear
+= Spielansichten für beide Spiele: Potch, Stufe, Werte und Runen jedes Kämpfers und das Lager, in das du Gegenstände legen kannst. Im zweiten Spiel auch Ausrüstung, getragene Gegenstände und die Tasche. Ausrüstung und Runen richten sich danach, was der Kämpfer tragen kann
+
+Head rune
+= Rune am Kopf
+
+Right hand rune
+= Rune der rechten Hand
+
+Left hand rune
+= Rune der linken Hand
+
+Weapon rune
+= Waffenrune
+
+Headquarters
+= Hauptquartier
+
+Names
+= Namen
+
+Potch
+= Potch
+
+Rune
+= Rune
 
 savedata.dat or NNN_save.bin. The party, bonds and sepith.
 = savedata.dat oder NNN_save.bin. Gruppe, Bindungen und Sepith.

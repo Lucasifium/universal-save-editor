@@ -31975,9 +31975,6 @@ Opens as JSON: money, level, experience, ingredients and drinks, every value by 
 Opens as JSON: money, the roster, stats, equipment and inventory, every value by name. The save's Triple-DES encryption is removed and put back on save
 = 以 JSON 開啟：金錢、名冊、屬性、裝備和物品欄，每個數值按名稱列出。存檔的 Triple-DES 加密會被去除，並在儲存時重新套上
 
-Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
-= 以 JSON 開啟：隊伍、已招募的 stars、物品、符文和劇情標誌，每個數值按名稱列出。存檔的 AES 加密會被去除，並在儲存時使用相同的鹽重新套上
-
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists)
 = 以 JSON 開啟：十六進位標頭和 base64 外層會被移除並重新套上，因此每個數值都依名稱顯示（生命值和特殊升級、鑰匙、死亡次數、遊戲時間，以及打包的房間、Boss 和物品清單）
 
@@ -43123,6 +43120,39 @@ Magic and abilities
 
 Learn all magic
 = 學會全部魔法
+
+DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
+= gsd1 資料夾中的 DataN。Potch、每名戰鬥成員的等級、屬性和紋章，以及倉庫。
+
+DataN in the gsd2 folder. Potch, every fighter's level, stats, gear and runes, the bag and the warehouse.
+= gsd2 資料夾中的 DataN。Potch、每名戰鬥成員的等級、屬性、裝備和紋章，以及背包和倉庫。
+
+Game screens for both games: Potch, every fighter's level, stats and runes, and the warehouse, where you can add items. In the second game also gear, carried items and the bag. Gear and runes keep to what each fighter can wear
+= 兩部作品都有遊戲畫面：Potch、每名戰鬥成員的等級、屬性和紋章，以及可以加入物品的倉庫。第二部還有裝備、攜帶物品和背包。裝備和紋章只限於該成員能使用的
+
+Head rune
+= 頭部紋章
+
+Right hand rune
+= 右手紋章
+
+Left hand rune
+= 左手紋章
+
+Weapon rune
+= 武器紋章
+
+Headquarters
+= 總部
+
+Names
+= 名稱
+
+Potch
+= Potch
+
+Rune
+= 紋章
 
 savedata.dat or NNN_save.bin. The party, bonds and sepith.
 = savedata.dat 或 NNN_save.bin。隊伍、羈絆和Sepith。

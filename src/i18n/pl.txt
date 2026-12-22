@@ -31977,9 +31977,6 @@ Opens as JSON: money, level, experience, ingredients and drinks, every value by 
 Opens as JSON: money, the roster, stats, equipment and inventory, every value by name. The save's Triple-DES encryption is removed and put back on save
 = Otwiera się jako JSON: pieniądze, skład drużyny, statystyki, wyposażenie i ekwipunek, każda wartość według nazwy. Szyfrowanie Triple-DES zapisu jest zdejmowane i zakładane z powrotem przy zapisie
 
-Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
-= Otwiera się jako JSON: drużyna, zrekrutowane gwiazdy, przedmioty, runy i flagi fabuły, każda wartość według nazwy. Szyfrowanie AES zapisu jest zdejmowane i zakładane z powrotem przy zapisie z tą samą solą
-
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists)
 = Otwiera się jako JSON: nagłówek szesnastkowy i otoczka base64 są zdejmowane i zakładane z powrotem, dzięki czemu każda wartość jest pokazana według nazwy (ulepszenia zdrowia i specjalne, klucze, śmierci, czas gry oraz spakowane listy pokoi, bossów i przedmiotów)
 
@@ -43131,6 +43128,39 @@ Magic and abilities
 
 Learn all magic
 = Naucz całej magii
+
+DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
+= DataN w folderze gsd1. Potch, poziom, statystyki i runa każdego wojownika oraz magazyn.
+
+DataN in the gsd2 folder. Potch, every fighter's level, stats, gear and runes, the bag and the warehouse.
+= DataN w folderze gsd2. Potch, poziom, statystyki, ekwipunek i runy każdego wojownika, torba i magazyn.
+
+Game screens for both games: Potch, every fighter's level, stats and runes, and the warehouse, where you can add items. In the second game also gear, carried items and the bag. Gear and runes keep to what each fighter can wear
+= Ekrany dla obu gier: Potch, poziom, statystyki i runy każdego wojownika oraz magazyn, do którego możesz dodawać przedmioty. W drugiej grze także ekwipunek, noszone przedmioty i torba. Ekwipunek i runy ograniczają się do tego, co dany wojownik może nosić
+
+Head rune
+= Runa na głowie
+
+Right hand rune
+= Runa prawej ręki
+
+Left hand rune
+= Runa lewej ręki
+
+Weapon rune
+= Runa broni
+
+Headquarters
+= Siedziba
+
+Names
+= Nazwy
+
+Potch
+= Potch
+
+Rune
+= Runa
 
 savedata.dat or NNN_save.bin. The party, bonds and sepith.
 = savedata.dat lub NNN_save.bin. Drużyna, więzi i sepith.

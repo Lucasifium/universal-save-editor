@@ -193,6 +193,8 @@ pub static SPECS: &[Spec] = &[
     BD2,
     SKY_FC,
     SKY_SC,
+    SUIKODEN_1,
+    SUIKODEN_2,
     SKY3,
     CS1,
     WO4,

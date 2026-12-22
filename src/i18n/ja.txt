@@ -31975,9 +31975,6 @@ Opens as JSON: money, level, experience, ingredients and drinks, every value by 
 Opens as JSON: money, the roster, stats, equipment and inventory, every value by name. The save's Triple-DES encryption is removed and put back on save
 = JSON として開きます: 所持金、ロスター、ステータス、装備、インベントリ。すべての値が名前付きで表示されます。セーブの Triple-DES 暗号化は取り除かれ、保存時に元に戻されます
 
-Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
-= JSON として開きます: パーティ、勧誘したスター、アイテム、ルーン、ストーリーのフラグ。すべての値が名前付きで表示されます。セーブの AES 暗号化は取り除かれ、保存時に同じソルトで元に戻されます
-
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists)
 = JSON として開きます: 16 進ヘッダーと base64 ラップは取り除かれて元に戻されるため、すべての値が名前付きで表示されます (体力とスペシャルの強化、鍵、死亡回数、プレイ時間、圧縮された部屋、ボス、アイテムのリスト)
 
@@ -43118,6 +43115,39 @@ Magic and abilities
 
 Learn all magic
 = 魔法をすべて習得
+
+DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
+= gsd1フォルダのDataN。ポッチ、全員のレベル・能力値・紋章、倉庫。
+
+DataN in the gsd2 folder. Potch, every fighter's level, stats, gear and runes, the bag and the warehouse.
+= gsd2フォルダのDataN。ポッチ、全員のレベル・能力値・装備・紋章、持ち物、倉庫。
+
+Game screens for both games: Potch, every fighter's level, stats and runes, and the warehouse, where you can add items. In the second game also gear, carried items and the bag. Gear and runes keep to what each fighter can wear
+= 両作品のゲーム画面：ポッチ、全員のレベル・能力値・紋章、アイテムを追加できる倉庫。2作目では装備、所持アイテム、持ち物も。装備と紋章は各キャラクターが付けられるものだけです
+
+Head rune
+= 頭の紋章
+
+Right hand rune
+= 右手の紋章
+
+Left hand rune
+= 左手の紋章
+
+Weapon rune
+= 武器の紋章
+
+Headquarters
+= 本拠地
+
+Names
+= 名前
+
+Potch
+= ポッチ
+
+Rune
+= 紋章
 
 savedata.dat or NNN_save.bin. The party, bonds and sepith.
 = savedata.dat または NNN_save.bin。パーティ、絆、セピス。

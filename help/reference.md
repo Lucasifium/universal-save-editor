@@ -124,7 +124,7 @@ Dead Rising Deluxe Remaster, Kunitsu-Gami) decrypt and open with their values, a
 older ones with the game's own key ("Autostrong": Resident Evil 2 and 3 from 2019 and 2020, Resident Evil 7 and Village, Devil May Cry 5), whose checksum is made again on save.
 
 **JSON saves with a key built into the game**: Megabonk (AES), Eiyuden Chronicle: Hundred Heroes
-(Triple-DES), Suikoden I & II HD Remaster (AES with a salt, which is kept), Bounty of One, Idle Slayer
+(Triple-DES), Bounty of One, Idle Slayer
 and CloverPit (XOR) open already decrypted, show every value by name, and are encrypted again on save.
 A key is only used when it gives back JSON.
 
@@ -277,6 +277,7 @@ The games with a screen of their own are listed under *Game screens* above.
 | Grand Theft Auto IV | `SGTA400` … `SGTA414` (32 `BLOCK` sections and a byte sum; money, health, armor, ammo and statistics patched in place, the sum moved by the change) | a public save |
 | Dragon Quest Builders 2 | `CMNDAT.BIN` (`aerC` header, zlib; numbers patched in place, new items go to free bag slots, the file keeps its size) | public saves of both layouts |
 | Trails through Daybreak I and II, Trails beyond the Horizon, Trails in the Sky 1st and 2nd Chapter | `user.dat` (one zstd frame with its length in the header, or plain) or `savedata` of the 2nd Chapter (that frame with the picture and text of the slot); numbers patched in place, the CRC-32 at 0x08 rewritten | public saves of all five games |
+| Suikoden I & II HD Remaster | `DataN` in `gsd1` and `gsd2` (AES-256-CBC JSON; the salt is kept, and only the numbers that changed are written into the text) | public saves |
 | Trails into Reverie | `saveNNN.dat` (plain or one zstd frame; five bags of 16-byte records, the first is the one in use; the CRC-32 at 0x0C rewritten). Files of the Clouded Leopard release add a signature and aren't opened | public saves |
 | Tokyo Xanadu eX+ | `saveNNN.dat` (1,408,880 bytes, no checksum; two copies of the game, of which the first is edited; bags of 16-byte records as in Trails into Reverie, the first is the one in use) | public saves |
 | Trails of Cold Steel (PC) | `saveNNN.dat` (460,992 bytes, no checksum; a bag of 36-byte records ended by item number 9999) | public saves |

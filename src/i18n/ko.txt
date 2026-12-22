@@ -31977,9 +31977,6 @@ Opens as JSON: money, level, experience, ingredients and drinks, every value by 
 Opens as JSON: money, the roster, stats, equipment and inventory, every value by name. The save's Triple-DES encryption is removed and put back on save
 = JSON으로 열림: 돈, 로스터, 스탯, 장비, 인벤토리와 이름이 있는 모든 값. 세이브의 Triple-DES 암호화는 제거했다가 저장할 때 다시 적용됩니다
 
-Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
-= JSON으로 열림: 파티, 영입한 스타, 아이템, 룬, 스토리 플래그와 이름이 있는 모든 값. 세이브의 AES 암호화는 제거했다가 저장할 때 같은 솔트로 다시 적용됩니다
-
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists)
 = JSON으로 열림: 16진수 헤더와 base64 래퍼를 제거했다가 다시 씌우므로 모든 값이 이름으로 표시됩니다(체력과 특수 업그레이드, 열쇠, 사망 횟수, 플레이 시간, 압축된 방, 보스, 아이템 목록)
 
@@ -43133,6 +43130,39 @@ Magic and abilities
 
 Learn all magic
 = 모든 마법 습득
+
+DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
+= gsd1 폴더의 DataN. 포치, 모든 전투원의 레벨, 능력치, 문장과 창고.
+
+DataN in the gsd2 folder. Potch, every fighter's level, stats, gear and runes, the bag and the warehouse.
+= gsd2 폴더의 DataN. 포치, 모든 전투원의 레벨, 능력치, 장비, 문장, 가방과 창고.
+
+Game screens for both games: Potch, every fighter's level, stats and runes, and the warehouse, where you can add items. In the second game also gear, carried items and the bag. Gear and runes keep to what each fighter can wear
+= 두 게임 모두의 게임 화면: 포치, 모든 전투원의 레벨, 능력치, 문장, 그리고 아이템을 추가할 수 있는 창고. 두 번째 게임에서는 장비, 소지 아이템, 가방도 바꿀 수 있습니다. 장비와 문장은 각자 착용할 수 있는 것만 고를 수 있습니다
+
+Head rune
+= 머리 문장
+
+Right hand rune
+= 오른손 문장
+
+Left hand rune
+= 왼손 문장
+
+Weapon rune
+= 무기 문장
+
+Headquarters
+= 본거지
+
+Names
+= 이름
+
+Potch
+= 포치
+
+Rune
+= 문장
 
 savedata.dat or NNN_save.bin. The party, bonds and sepith.
 = savedata.dat 또는 NNN_save.bin. 파티, 인연, Sepith.

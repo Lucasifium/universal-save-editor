@@ -31977,9 +31977,6 @@ Opens as JSON: money, level, experience, ingredients and drinks, every value by 
 Opens as JSON: money, the roster, stats, equipment and inventory, every value by name. The save's Triple-DES encryption is removed and put back on save
 = Открывается как JSON: деньги, состав, характеристики, снаряжение и инвентарь, каждое значение по имени. Шифрование Triple-DES сохранения снимается и накладывается обратно при сохранении
 
-Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
-= Открывается как JSON: отряд, завербованные звёзды, предметы, руны и сюжетные флаги, каждое значение по имени. Шифрование AES сохранения снимается и накладывается обратно при сохранении с той же солью
-
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists)
 = Открывается как JSON: шестнадцатеричный заголовок и оболочка base64 снимаются и возвращаются обратно, поэтому каждое значение показано по имени (улучшения здоровья и особые улучшения, ключи, смерти, время игры и упакованные списки комнат, боссов и предметов)
 
@@ -43128,6 +43125,39 @@ Magic and abilities
 
 Learn all magic
 = Выучить всю магию
+
+DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
+= DataN в папке gsd1. Потч, уровень, характеристики и руна каждого бойца, а также склад.
+
+DataN in the gsd2 folder. Potch, every fighter's level, stats, gear and runes, the bag and the warehouse.
+= DataN в папке gsd2. Потч, уровень, характеристики, снаряжение и руны каждого бойца, сумка и склад.
+
+Game screens for both games: Potch, every fighter's level, stats and runes, and the warehouse, where you can add items. In the second game also gear, carried items and the bag. Gear and runes keep to what each fighter can wear
+= Экраны для обеих игр: потч, уровень, характеристики и руны каждого бойца и склад, куда можно добавлять предметы. Во второй игре также снаряжение, носимые предметы и сумка. Снаряжение и руны ограничены тем, что боец может носить
+
+Head rune
+= Руна на голове
+
+Right hand rune
+= Руна правой руки
+
+Left hand rune
+= Руна левой руки
+
+Weapon rune
+= Руна оружия
+
+Headquarters
+= Штаб
+
+Names
+= Имена
+
+Potch
+= Потч
+
+Rune
+= Руна
 
 savedata.dat or NNN_save.bin. The party, bonds and sepith.
 = savedata.dat или NNN_save.bin. Отряд, узы и Sepith.

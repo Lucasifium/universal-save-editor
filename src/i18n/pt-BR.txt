@@ -31986,9 +31986,6 @@ Opens as JSON: money, level, experience, ingredients and drinks, every value by 
 Opens as JSON: money, the roster, stats, equipment and inventory, every value by name. The save's Triple-DES encryption is removed and put back on save
 = Abre como JSON: dinheiro, o elenco, atributos, equipamento e inventário, cada valor por nome. A criptografia Triple-DES do save é removida e recolocada ao salvar
 
-Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
-= Abre como JSON: grupo, estrelas recrutadas, itens, runas e flags da história, cada valor por nome. A criptografia AES do save é removida e recolocada ao salvar com o mesmo salt
-
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists)
 = Abre como JSON: o cabeçalho hex e o invólucro base64 são removidos e recolocados, então cada valor é mostrado por nome (melhorias de saúde e de especial, chaves, mortes, tempo de jogo e as listas compactadas de salas, chefes e itens)
 
@@ -43130,6 +43127,39 @@ Magic and abilities
 
 Learn all magic
 = Aprender todas as magias
+
+DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
+= DataN na pasta gsd1. Potch, o nível, os atributos e a runa de cada lutador e o armazém.
+
+DataN in the gsd2 folder. Potch, every fighter's level, stats, gear and runes, the bag and the warehouse.
+= DataN na pasta gsd2. Potch, o nível, os atributos, o equipamento e as runas de cada lutador, a bolsa e o armazém.
+
+Game screens for both games: Potch, every fighter's level, stats and runes, and the warehouse, where you can add items. In the second game also gear, carried items and the bag. Gear and runes keep to what each fighter can wear
+= Telas para os dois jogos: Potch, o nível, os atributos e as runas de cada lutador e o armazém, onde você pode adicionar itens. No segundo jogo, também o equipamento, os itens carregados e a bolsa. Equipamento e runas se limitam ao que cada lutador pode usar
+
+Head rune
+= Runa da cabeça
+
+Right hand rune
+= Runa da mão direita
+
+Left hand rune
+= Runa da mão esquerda
+
+Weapon rune
+= Runa da arma
+
+Headquarters
+= Quartel-general
+
+Names
+= Nomes
+
+Potch
+= Potch
+
+Rune
+= Runa
 
 savedata.dat or NNN_save.bin. The party, bonds and sepith.
 = savedata.dat ou NNN_save.bin. O grupo, os laços e os sepith.

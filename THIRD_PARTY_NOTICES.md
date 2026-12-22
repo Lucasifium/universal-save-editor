@@ -136,6 +136,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Megabonk-Save-Decryptor (Megabonk save key and IV; facts only)](https://github.com/GuardianN06/Megabonk-Save-Decryptor) | GuardianN06 | facts only (key and layout), credited |
 | [Eiyuden-Chronicle-Save-Editor (Eiyuden Chronicle save key and IV; facts only)](https://github.com/TheSparda/Eiyuden-Chronicle-Save-Editor) | TheSparda | facts only (key and layout), credited |
 | [SuikodenSaveDecrypter (Suikoden I & II HD save encryption, ported)](https://github.com/d3xMachina/SuikodenSaveDecrypter) | d3xMachina | MIT |
+| [suisaveeditor (Suikoden I & II HD Remaster item, rune and character numbers and names)](https://github.com/faospark/suisaveeditor) | faospark | MIT (Copyright (c) 2025 faospark) |
+| [Suikoden-HD-Remaster-Save-Editor (Suikoden I & II HD Remaster item kinds, warehouse layout and limits)](https://github.com/nintendogamer15/Suikoden-HD-Remaster-Save-Editor) | nintendogamer15 and contributors | 0BSD |
+| [suikoden_ref (Suikoden I & II HD Remaster number tables; facts only)](https://github.com/asilverthorn/suikoden_ref) | asilverthorn | facts only, no code copied, credited |
 | [game-bounty-of-one-save-editor (Bounty of One XOR key)](https://github.com/n0isy/game-bounty-of-one-save-editor) | n0isy | MIT |
 | [idle-slayer-editor (Idle Slayer XOR phrase; facts only)](https://github.com/Tocdor-creator/idle-slayer-editor) | Tocdor-creator | facts only, credited |
 | [cloverpit-save-editor (CloverPit password and key derivation, ported)](https://github.com/jexxme/cloverpit-save-editor), with [Serialize-Deserialize-Save-CloverPit](https://github.com/mikhael-coder/Serialize-Deserialize-Save-CloverPit) (MIT) | jexxme; mikhael-coder | GPL-3.0; MIT |

@@ -43,7 +43,10 @@ pub mod adf;
 pub mod forest;
 pub mod forest_items;
 pub mod mechanicus;
+pub mod jsondoc;
 pub mod planet_crafter;
+pub mod suikoden;
+pub mod suikoden_items;
 pub mod prison;
 pub mod dq11;
 pub mod dq11_items;
@@ -2266,6 +2269,16 @@ pub fn parse_binary_late(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     godot::parse(d).ok().or_else(|| msgpack::parse(d).ok()).or_else(|| cbor::parse(d).ok())
+}
+
+/// Is this a JSON save that one of the readers below names and checks?
+pub fn is_json_game(text: &str) -> bool {
+    suikoden::looks(text)
+}
+
+/// A JSON save with a reader of its own. Any other JSON is shown as it is.
+pub fn parse_json_game(text: &str) -> Option<TreeDoc> {
+    suikoden::looks(text).then(|| suikoden::parse(text)).flatten()
 }
 
 /// Text formats. Ambiguous ones (YAML, TOML) are only trusted by file extension.

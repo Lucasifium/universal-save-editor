@@ -31985,9 +31985,6 @@ Opens as JSON: money, level, experience, ingredients and drinks, every value by 
 Opens as JSON: money, the roster, stats, equipment and inventory, every value by name. The save's Triple-DES encryption is removed and put back on save
 = S'ouvre en JSON : argent, effectif, stats, équipement et inventaire, chaque valeur par nom. Le chiffrement Triple-DES de la sauvegarde est retiré puis remis à l'enregistrement
 
-Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
-= S'ouvre en JSON : groupe, étoiles recrutées, objets, runes et indicateurs d'histoire, chaque valeur par nom. Le chiffrement AES de la sauvegarde est retiré puis remis à l'enregistrement avec le même sel
-
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists)
 = S'ouvre en JSON : l'en-tête hexadécimal et l'enveloppe base64 sont retirés puis remis, si bien que chaque valeur est affichée par nom (améliorations de santé et spéciales, clés, morts, temps de jeu et listes compressées des salles, des boss et des objets)
 
@@ -43129,6 +43126,39 @@ Magic and abilities
 
 Learn all magic
 = Apprendre toute la magie
+
+DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
+= DataN dans le dossier gsd1. Les potchs, le niveau, les stats et la rune de chaque combattant, et l'entrepôt.
+
+DataN in the gsd2 folder. Potch, every fighter's level, stats, gear and runes, the bag and the warehouse.
+= DataN dans le dossier gsd2. Les potchs, le niveau, les stats, l'équipement et les runes de chaque combattant, le sac et l'entrepôt.
+
+Game screens for both games: Potch, every fighter's level, stats and runes, and the warehouse, where you can add items. In the second game also gear, carried items and the bag. Gear and runes keep to what each fighter can wear
+= Écrans pour les deux jeux : les potchs, le niveau, les stats et les runes de chaque combattant, et l'entrepôt, où l'on peut ajouter des objets. Dans le second, aussi l'équipement, les objets portés et le sac. L'équipement et les runes se limitent à ce que chacun peut porter
+
+Head rune
+= Rune de tête
+
+Right hand rune
+= Rune main droite
+
+Left hand rune
+= Rune main gauche
+
+Weapon rune
+= Rune d'arme
+
+Headquarters
+= Quartier général
+
+Names
+= Noms
+
+Potch
+= Potch
+
+Rune
+= Rune
 
 savedata.dat or NNN_save.bin. The party, bonds and sepith.
 = savedata.dat ou NNN_save.bin. Le groupe, les liens et les sepith.

@@ -31977,9 +31977,6 @@ Opens as JSON: money, level, experience, ingredients and drinks, every value by 
 Opens as JSON: money, the roster, stats, equipment and inventory, every value by name. The save's Triple-DES encryption is removed and put back on save
 = JSON olarak açılır: para, kadro, istatistikler, teçhizat ve envanter, her değer adıyla. Kaydın Triple-DES şifrelemesi çıkarılır ve kaydederken geri konur
 
-Opens as JSON: party, recruited stars, items, runes and story flags, every value by name. The save's AES encryption is removed and put back on save with the same salt
-= JSON olarak açılır: ekip, devşirilen yıldızlar, eşyalar, rünler ve hikâye bayrakları, her değer adıyla. Kaydın AES şifrelemesi çıkarılır ve kaydederken aynı tuzla geri konur
-
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists)
 = JSON olarak açılır: onaltılık başlık ve base64 kabuğu çıkarılıp geri konur, böylece her değer adıyla gösterilir (can ve özel yükseltmeler, anahtarlar, ölümler, oynama süresi ve paketlenmiş oda, patron ve eşya listeleri)
 
@@ -43128,6 +43125,39 @@ Magic and abilities
 
 Learn all magic
 = Tüm büyüleri öğren
+
+DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.
+= gsd1 klasöründeki DataN. Potch, her savaşçının seviyesi, özellikleri ve rünü, bir de depo.
+
+DataN in the gsd2 folder. Potch, every fighter's level, stats, gear and runes, the bag and the warehouse.
+= gsd2 klasöründeki DataN. Potch, her savaşçının seviyesi, özellikleri, donanımı ve rünleri, çanta ve depo.
+
+Game screens for both games: Potch, every fighter's level, stats and runes, and the warehouse, where you can add items. In the second game also gear, carried items and the bag. Gear and runes keep to what each fighter can wear
+= Her iki oyun için oyun ekranları: Potch, her savaşçının seviyesi, özellikleri ve rünleri, bir de eşya ekleyebileceğin depo. İkinci oyunda donanım, taşınan eşyalar ve çanta da var. Donanım ve rünler her savaşçının kullanabildikleriyle sınırlıdır
+
+Head rune
+= Baş rünü
+
+Right hand rune
+= Sağ el rünü
+
+Left hand rune
+= Sol el rünü
+
+Weapon rune
+= Silah rünü
+
+Headquarters
+= Karargâh
+
+Names
+= Adlar
+
+Potch
+= Potch
+
+Rune
+= Rün
 
 savedata.dat or NNN_save.bin. The party, bonds and sepith.
 = savedata.dat veya NNN_save.bin. Grup, bağlar ve sepith.
