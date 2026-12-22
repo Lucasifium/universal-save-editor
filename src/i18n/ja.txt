@@ -3682,6 +3682,20 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2}ポイント中{1}使用
 
+# src/game_ui/sims.rs
+
+Teaches this household's teens and grown-ups every listed skill they don't have, at its highest level. The packs a skill belongs to must be installed.
+= この世帯のティーン以上のシムに、まだ持っていない一覧のスキルを最高レベルで習得させます。スキルが含まれるパックのインストールが必要です。
+
+Every listed skill is already learned.
+= 一覧のスキルはすべて習得済みです。
+
+Teach a skill:
+= スキルを教える：
+
+Teach only skills from packs you have.
+= 持っているパックのスキルだけを教えてください。
+
 # src/game_ui/farming.rs
 
 Farming Simulator

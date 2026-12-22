@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- The Sims 4: teach teens and grown-ups skills they don't have yet.
 - Nuclear Throne: unlock mutants, B-skins, crowns and hard mode.
 - Gunfire Reborn: new screen for Soul Essence and hero levels.
 - Peglin: new screen to unlock classes, orbs and relics by name, and to set the Cruciball level of each class.
