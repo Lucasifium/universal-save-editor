@@ -19462,8 +19462,8 @@ The game leaves out values that are zero, so there is nothing in the file to cha
 The game may recalculate level and stats from experience.
 = O jogo pode recalcular o nível e os atributos a partir da experiência.
 
-The game shows Owned = online + local (the number with the globe is the online part). Checked against the in-game vehicle, walker gear and placed-weapon screens.
-= O jogo mostra Possuídos = online + local (o número com o globo é a parte online). Conferido com as telas de veículos, equipamentos de walker e armas posicionadas do jogo.
+The game shows Owned = online + local (the number with the globe is the online part).
+= O jogo mostra Possuídos = online + local (o número com o globo é a parte online).
 
 The game shows these counts as On Hand and In Storage. Key items (weapons, the bow) have no count.
 = O jogo mostra essas quantidades como Em mãos e No depósito. Itens-chave (armas, o arco) não têm quantidade.
@@ -34314,9 +34314,6 @@ Homing Ammo
 Jetpac
 = Jetpac
 
-Jetpac high score
-= Recorde do Jetpac
-
 Jungle Boss
 = Chefe da selva
 
@@ -35479,8 +35476,8 @@ Game screen: every faction's money, influence, operations, research, boost, miss
 Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read and round-tripped on Warhammer II and Troy campaign saves
 = Tela do jogo: o tesouro de cada facção, a sua primeiro, com um botão para enchê-lo. A campanha dentro do save é descompactada, editada com todos os tamanhos acima dela recalculados, e compactada de novo (o arquivo cresce). Lido e regravado com sucesso em saves de campanha de Warhammer II e Troy
 
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read on public campaign saves of the game
-= Tela do jogo: o tesouro de cada facção, a sua primeiro, com um botão para enchê-lo. A campanha dentro do save é descompactada, editada com todos os tamanhos acima dela recalculados, e compactada de novo (o arquivo cresce). Lido em saves de campanha públicos do jogo
+Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows)
+= Tela do jogo: o tesouro de cada facção, a sua primeiro, com um botão para enchê-lo. A campanha dentro do save é descompactada, editada com todos os tamanhos acima dela recalculados, e compactada de novo (o arquivo cresce)
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = Tela do jogo: cada arquivo na flash com suas moedas, o nível, experiência, HP/PP, atributos básicos e itens de cada membro do grupo, e os Djinn por elemento (dê um a um personagem, defina-o ou coloque-o em espera, ou retire-o); no Golden Sun, as escolhas da história que a senha leva para o The Lost Age; checksums mantidos corretos.
@@ -37207,8 +37204,8 @@ Close the game first. Weapons fill the slots from Weapon 1 with no gaps: to add 
 Close the world in Terraria (go back to the title screen) before saving, or the game will overwrite your edit. Keep a copy of the .wld until you've loaded it in the game.
 = Feche o mundo no Terraria (volte à tela de título) antes de salvar, ou o jogo vai sobrescrever sua edição. Guarde uma cópia do .wld até carregá-lo no jogo.
 
-Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
-= Moedas. Testado no jogo com um save do fim de uma missão. Faça um backup do save antes: runas, ferramentas de rewire e elixires ainda não foram localizados.
+Coins only. Back up the save first. Runes, rewire tools and elixirs can't be edited yet.
+= Somente moedas. Faça backup do save primeiro. Runas, ferramentas de religação e elixires ainda não podem ser editados.
 
 Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
 = As habilidades e paixões dos colonos, a pesquisa e cada pilha de prata podem ser alteradas. O resto deste save (muito grande) é mantido como está.
@@ -40656,8 +40653,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
 = Tela do jogo: zenny, Pontos da Guilda e pontos de Posto de Caçador de cada caçador, a caixa de itens por nome com itens que você pode adicionar, quantidades da bolsa e as joias de cada caçador, que você também pode adicionar. Saves criptografados abrem com sua conta Steam
 
-Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file)
-= Tela do jogo: pesetas, espinélios e as quantidades de tudo na maleta, por nome (armas, munição, ervas, tesouros, itens-chave e amuletos). Descriptografado com sua conta Steam e criptografado de novo ao salvar (verificado byte a byte em um arquivo de teste público)
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save
+= Tela do jogo: pesetas, espinélios e as quantidades de tudo na maleta, por nome (armas, munição, ervas, tesouros, itens-chave e amuletos). Descriptografado com sua conta Steam e criptografado de novo ao salvar
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)

@@ -1575,4 +1575,11 @@ pub(crate) mod tests {
             }
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("red_save", &red_save(), 30);
+        crate::edit_fuzz::edits_hold("crystal_save", &crystal_save(), 30);
+    }
 }

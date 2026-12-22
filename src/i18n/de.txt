@@ -19420,8 +19420,8 @@ The game leaves out values that are zero, so there is nothing in the file to cha
 The game may recalculate level and stats from experience.
 = Das Spiel kann Level und Werte aus der Erfahrung neu berechnen.
 
-The game shows Owned = online + local (the number with the globe is the online part). Checked against the in-game vehicle, walker gear and placed-weapon screens.
-= Das Spiel zeigt Besitz = online + lokal (die Zahl mit dem Globus ist der Online-Anteil). Abgeglichen mit den Bildschirmen für Fahrzeuge, Walker-Ausrüstung und platzierte Waffen im Spiel.
+The game shows Owned = online + local (the number with the globe is the online part).
+= Das Spiel zeigt Besitz = online + lokal (die Zahl mit dem Globus ist der Online-Anteil).
 
 The game shows these counts as On Hand and In Storage. Key items (weapons, the bow) have no count.
 = Das Spiel zeigt diese Anzahlen als Im Besitz und Im Lager. Schlüsselgegenstände (Waffen, der Bogen) haben keine Anzahl.
@@ -34311,9 +34311,6 @@ Homing Ammo
 Jetpac
 = Jetpac
 
-Jetpac high score
-= Jetpac-Rekord
-
 Jungle Boss
 = Dschungelboss
 
@@ -35476,8 +35473,8 @@ Game screen: every faction's money, influence, operations, research, boost, miss
 Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read and round-tripped on Warhammer II and Troy campaign saves
 = Spielansicht: Staatskasse jeder Fraktion, Ihre zuerst, mit einer Schaltfläche zum Auffüllen. Die Kampagne im Spielstand wird entpackt, bearbeitet, wobei alle darüberliegenden Größen neu berechnet werden, und wieder gepackt (die Datei wird größer). An Kampagnenspielständen von Warhammer II und Troy gelesen und rundgeführt
 
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read on public campaign saves of the game
-= Spielansicht: Staatskasse jeder Fraktion, Ihre zuerst, mit einer Schaltfläche zum Auffüllen. Die Kampagne im Spielstand wird entpackt, bearbeitet, wobei alle darüberliegenden Größen neu berechnet werden, und wieder gepackt (die Datei wird größer). An öffentlichen Kampagnenspielständen des Spiels gelesen
+Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows)
+= Spielansicht: Staatskasse jeder Fraktion, Ihre zuerst, mit einer Schaltfläche zum Auffüllen. Die Kampagne im Spielstand wird entpackt, bearbeitet, wobei alle darüberliegenden Größen neu berechnet werden, und wieder gepackt (die Datei wird größer)
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = Spielansicht: jede Datei im Flash mit ihren Münzen, Level, Erfahrung, HP/PP, Basiswerte und Gegenstände jedes Gruppenmitglieds sowie die Djinn pro Element (einem Charakter geben, setzen oder auf Standby stellen oder wegnehmen); in Golden Sun die Story-Entscheidungen, die das Passwort in The Lost Age mitnimmt; Prüfsummen bleiben korrekt.
@@ -37207,8 +37204,8 @@ Close the game first. Weapons fill the slots from Weapon 1 with no gaps: to add 
 Close the world in Terraria (go back to the title screen) before saving, or the game will overwrite your edit. Keep a copy of the .wld until you've loaded it in the game.
 = Die Welt in Terraria schließen (zum Titelbildschirm zurückkehren), bevor gespeichert wird, sonst überschreibt das Spiel die Änderung. Eine Kopie der .wld behalten, bis sie im Spiel geladen wurde.
 
-Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
-= Münzen. Im Spiel an einem Spielstand vom Ende einer Mission getestet. Zuerst den Spielstand sichern: Runen, Rewire-Werkzeuge und Elixiere sind noch nicht lokalisiert.
+Coins only. Back up the save first. Runes, rewire tools and elixirs can't be edited yet.
+= Nur Münzen. Zuerst den Spielstand sichern. Runen, Rewire-Werkzeuge und Elixiere lassen sich noch nicht bearbeiten.
 
 Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
 = Fertigkeiten und Leidenschaften der Kolonisten, die Forschung sowie jeder Silberstapel lassen sich ändern. Der Rest dieses (sehr großen) Spielstands bleibt unverändert.
@@ -40656,8 +40653,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
 = Spielbildschirm: Zenny, Gildenpunkte und Jägerrang-Punkte jedes Jägers, die Itemkiste nach Namen mit hinzufügbaren Gegenständen, Mengen im Beutel und der Schmuck jedes Jägers, den du auch hinzufügen kannst. Verschlüsselte Spielstände öffnen sich mit deinem Steam-Konto
 
-Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file)
-= Spielansicht: Peseten, Spinelle und die Anzahl von allem im Aktenkoffer, mit Namen (Waffen, Munition, Kräuter, Schätze, Schlüsselgegenstände und Anhänger). Mit deinem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt (an einer öffentlichen Testdatei Byte für Byte geprüft)
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save
+= Spielansicht: Peseten, Spinelle und die Anzahl von allem im Aktenkoffer, mit Namen (Waffen, Munition, Kräuter, Schätze, Schlüsselgegenstände und Anhänger). Mit deinem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)

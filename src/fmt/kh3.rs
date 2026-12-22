@@ -528,4 +528,11 @@ mod tests {
         assert!(moved.iter().all(|i| allowed.iter().any(|r| r.contains(i))));
         assert!(crate::formats::verified(&crate::formats::Content::Tree(Box::new(parse(&out).unwrap())), &crate::formats::Content::Tree(Box::new(doc))));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("fixture", &fixture(1, 6), 30);
+        crate::edit_fuzz::edits_hold("fixture", &fixture(3, 7), 30);
+    }
 }

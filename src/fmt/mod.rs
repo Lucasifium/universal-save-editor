@@ -774,6 +774,10 @@ const CLASSICS: [Format; 7] = [
 
 /// Binary formats with a recognisable signature (checked before text detection).
 pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
+    // A blank file (all zeros, or an erased cartridge) isn't any game's save yet.
+    if d.iter().all(|b| *b == d[0]) {
+        return None;
+    }
     if dat1::looks(d) {
         if let Ok(t) = dat1::parse(d) {
             return Some(t);
