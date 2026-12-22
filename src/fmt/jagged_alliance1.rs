@@ -7,27 +7,29 @@ use crate::tree::TreeDoc;
 
 const PEOPLE: usize = 60;
 const PERSON: usize = 90;
-/// The nickname takes 10 bytes and the full name the next 27.
+/// The nickname takes 10 bytes and the full name the next 30.
 const FULL_NAME: usize = 10;
-const NAMES: usize = 37;
+const NAMES: usize = 40;
 /// The day's accounts, counted from the first entry.
 const DAY: usize = 0x40b4;
 const MONEY: usize = 0x40d8;
 
 const IN_PLAY: usize = 512;
-const MOST_IN_PLAY: usize = 32;
+/// Your team comes first, then the guards.
+const TEAM: usize = 8;
+const FRIENDS: usize = 16;
 
 /// (name on the screen, place in the entry of a person)
 const SKILLS: [(&str, usize); 9] = [
     ("Health", 42),
     ("Agility", 44),
-    ("Dexterity", 63),
+    ("Dexterity", 66),
     ("Wisdom", 46),
-    ("Medical", 61),
-    ("Explosives", 64),
-    ("Mechanical", 62),
+    ("Medical", 64),
+    ("Explosives", 67),
+    ("Mechanical", 65),
     ("Marksmanship", 45),
-    ("Level", 65),
+    ("Level", 68),
 ];
 /// The same for a person in play.
 const NOW: [(&str, usize); 10] = [
@@ -64,9 +66,13 @@ fn people(d: &[u8]) -> Option<usize> {
     })
 }
 
-fn in_play(e: &[u8]) -> bool {
-    let Some(n) = name(&e[..FULL_NAME]) else { return false };
-    e[n.len()..20].iter().all(|b| *b == 0) && e[20] == 1 && e[21] <= e[22] && (1..=100).contains(&e[22]) && NOW[2..].iter().all(|(_, at)| e[*at] <= 100)
+/// Someone alive in this place of the sector's list.
+fn in_play(e: &[u8], place: usize) -> bool {
+    name(&e[..FULL_NAME]).is_some()
+        && usize::from(e[12]) == place
+        && e[20] == 1
+        && e[21] <= e[22]
+        && NOW[1..].iter().all(|(_, at)| e[*at] <= 100)
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -81,12 +87,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Island", "Day"], day);
         b.ranged(&["Island", "Money"], start + MONEY, Kind::I32, 0, 9_999_999);
     }
-    if let Some(first) = (0..start.saturating_sub(IN_PLAY)).find(|p| in_play(&d[*p..*p + IN_PLAY])) {
-        let all = d[first..start].chunks_exact(IN_PLAY).take(MOST_IN_PLAY).take_while(|e| in_play(e));
-        for (i, e) in all.enumerate() {
+    // The guards have a name whether they are there or not.
+    if let Some(first) = memchr::memmem::find(&d[..start], b"GUARD 8\0").and_then(|n| n.checked_sub(TEAM * IN_PLAY)) {
+        let friends = d[first..start].chunks_exact(IN_PLAY).take(FRIENDS).enumerate().filter(|(i, e)| in_play(e, *i));
+        for (i, e) in friends {
             let who = name(&e[..FULL_NAME]).unwrap_or_default();
             for (skill, at) in NOW {
-                let lo = i64::from(at == 22 || at == 36);
+                let lo = i64::from(skill == "Max health" || skill == "Level");
                 b.ranged(&["In the sector", who, skill], first + i * IN_PLAY + at, Kind::U8, lo, if skill == "Level" { 10 } else { 100 });
             }
         }
@@ -109,10 +116,11 @@ mod tests {
     fn save(sector: bool) -> Vec<u8> {
         let mut d = vec![0; 0x170];
         if sector {
-            for (n, hp) in [("Vinny", 81u8), ("Bob", 40)] {
-                let at = d.len();
+            for (place, n, hp) in [(0u8, "Vinny", 81u8), (3, "Bob", 40), (8, "GUARD 8", 30)] {
+                let at = 0x170 + usize::from(place) * IN_PLAY;
                 d.resize(at + IN_PLAY, 0);
                 d[at..at + n.len()].copy_from_slice(n.as_bytes());
+                d[at + 11..at + 15].copy_from_slice(&[5, place, 6, 9]);
                 d[at + 20..at + 37].copy_from_slice(&[1, hp, 90, 0, 0, 0, 0, 0, 100, 82, 73, 49, 0, 16, 92, 56, 2]);
             }
             d.resize(d.len() + 3 * IN_PLAY + 7, 0);
@@ -124,7 +132,7 @@ mod tests {
             e[..nick.len()].copy_from_slice(nick.as_bytes());
             e[FULL_NAME..FULL_NAME + full.len()].copy_from_slice(full.as_bytes());
             e[40..47].copy_from_slice(&[0x6c, 7, 92, 100, 80, 62, 88]);
-            e[61..66].copy_from_slice(&[98, 34, 81, 6, 2]);
+            e[64..69].copy_from_slice(&[98, 34, 81, 6, 2]);
             d.extend(e);
         }
         d.resize(start + 35_000, 0);
@@ -144,7 +152,7 @@ mod tests {
             assert_eq!(doc.view["Mercenaries"].as_object().unwrap().len(), PEOPLE);
             assert_eq!(doc.view["Mercenaries"]["Merc 5"]["Daily wage"], 1900);
             assert_eq!(doc.view["Mercenaries"]["Merc 5"]["Dexterity"], 81);
-            assert_eq!(doc.view.get("In the sector").map(|t| t.as_object().unwrap().len()), sector.then_some(2));
+            assert_eq!(doc.view.get("In the sector").map(|t| t.as_object().unwrap().len()), sector.then_some(3));
             doc.set("/Island/Money", 500_000.into()).unwrap();
             doc.set("/Mercenaries/Merc 5/Medical", 100.into()).unwrap();
             assert!(doc.set("/Mercenaries/Merc 5/Medical", 101.into()).is_err());
