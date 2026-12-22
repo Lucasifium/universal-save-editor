@@ -747,6 +747,409 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# data/games, indies 15
+
+'Bullseye' Navior
+= 'Bullseye' Navior
+
+*.json from %USERPROFILE%\\AppData\\LocalLow\\Tortuga Team\\Spaceland. Money, rare money, reputation, and the level and experience of your heroes. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Tortuga Team\Spaceland의 *.json. 돈, 희귀 화폐, 평판, 영웅의 레벨과 경험치. 먼저 게임을 종료하세요.
+
+*.sav (one file per profile, named after it) from <game folder>\\data\\player. Truguts, pit droids, podracer parts and unlocked podracers. Close the game first.
+= <게임 설치 폴더>\data\player의 *.sav(프로필마다 파일 하나, 이름은 프로필 이름과 같음). 트루구트, 피트 드로이드, 포드레이서 부품, 잠금 해제된 포드레이서. 먼저 게임을 종료하세요.
+
+*.sav (one file per save, named after it) from %LOCALAPPDATA%\\Ski-E-O\\SaveGames. Money, ticket price, experience, and the wage of the people you can hire. Close the game first.
+= %LOCALAPPDATA%\Ski-E-O\SaveGames의 *.sav(저장마다 파일 하나, 이름은 저장 이름과 같음). 돈, 티켓 가격, 경험치, 고용할 수 있는 사람의 임금. 먼저 게임을 종료하세요.
+
+*.xml (one file per save, named after it) from <game folder>\\Data\\Games. Money and loan. Close the game first.
+= <게임 설치 폴더>\Data\Games의 *.xml(저장마다 파일 하나, 이름은 저장 이름과 같음). 돈과 대출. 먼저 게임을 종료하세요.
+
+Air brake
+= 에어 브레이크
+
+Aldar Beedo
+= Aldar Beedo
+
+Anakin Skywalker
+= Anakin Skywalker
+
+Arenas
+= 경기장
+
+Ark 'Bumpy' Roose
+= Ark 'Bumpy' Roose
+
+Ben Quadinaros
+= Ben Quadinaros
+
+Best scores
+= 최고 점수 목록
+
+Boles Roor
+= Boles Roor
+
+Bozzie Baranta
+= Bozzie Baranta
+
+Cars destroyed
+= 파괴한 자동차
+
+Clegg Holdfast
+= Clegg Holdfast
+
+Coins found
+= 찾은 코인
+
+Cooling
+= 냉각
+
+Daily wage
+= 일당
+
+Dud Bolt
+= Dud Bolt
+
+Ebe Endocott
+= Ebe Endocott
+
+Elan Mak
+= Elan Mak
+
+Fud Sang
+= Fud Sang
+
+Fuel in canisters
+= 연료통의 연료
+
+Game screen: Truguts, pit droids, podracer parts and unlocked podracers
+= 게임 화면: 트루구트, 피트 드로이드, 포드레이서 부품, 잠금 해제된 포드레이서
+
+Game screen: coins and unlocked vehicles
+= 게임 화면: 코인과 잠금 해제된 차량
+
+Game screen: money
+= 게임 화면: 돈
+
+Game screen: money and loan
+= 게임 화면: 돈과 대출
+
+Game screen: money, rare money, reputation, and the level and experience of your heroes
+= 게임 화면: 돈, 희귀 화폐, 평판, 영웅의 레벨과 경험치
+
+Game screen: money, stars, and the fuel and damage of your cars
+= 게임 화면: 돈, 별, 자동차의 연료와 손상
+
+Game screen: money, ticket price, experience, and the wage of the people you can hire
+= 게임 화면: 돈, 티켓 가격, 경험치, 고용할 수 있는 사람의 임금
+
+Game screen: points to spend, career level and best scores
+= 게임 화면: 사용할 포인트, 경력 레벨, 최고 점수
+
+Game screen: points, and which cars and arenas are open
+= 게임 화면: 포인트, 열려 있는 자동차와 경기장
+
+Gasgano
+= Gasgano
+
+Gold cups
+= 금컵
+
+Mars Guo
+= Mars Guo
+
+Mawhonic
+= Mawhonic
+
+Neva Kee
+= Neva Kee
+
+Ody Mandrell
+= Ody Mandrell
+
+People to hire
+= 고용할 수 있는 사람
+
+Pit droids
+= 피트 드로이드
+
+Player<n>.xml (one file per profile) from <game folder>\\Players. Points to spend, career level and best scores. Close the game first.
+= <게임 설치 폴더>\Players의 Player<n>.xml(프로필마다 파일 하나). 사용할 포인트, 경력 레벨, 최고 점수. 먼저 게임을 종료하세요.
+
+Podracers
+= 포드레이서
+
+Points earned
+= 획득한 포인트
+
+Profile<nn>.sav (one file per profile) from <game folder>\\Drive Green\\Profile<nn>. Coins and unlocked vehicles. Close the game first.
+= <게임 설치 폴더>\Drive Green\Profile<nn>의 Profile<nn>.sav(프로필마다 파일 하나). 코인과 잠금 해제된 차량. 먼저 게임을 종료하세요.
+
+Rare money
+= 희귀 화폐
+
+Ratts Tyerell
+= Ratts Tyerell
+
+Resort
+= 리조트
+
+Sebulba
+= Sebulba
+
+Silver cups
+= 은컵
+
+Slide Paramita
+= Slide Paramita
+
+Teemto Pagalies
+= Teemto Pagalies
+
+Ticket price
+= 티켓 가격
+
+Tournament
+= 토너먼트
+
+Toy Dampner
+= Toy Dampner
+
+Traction
+= 접지력
+
+Truguts
+= 트루구트
+
+Turning
+= 선회
+
+Unlocked vehicles
+= 잠금 해제된 차량
+
+Vehicle 1
+= 차량 1
+
+Vehicle 10
+= 차량 10
+
+Vehicle 11
+= 차량 11
+
+Vehicle 12
+= 차량 12
+
+Vehicle 13
+= 차량 13
+
+Vehicle 14
+= 차량 14
+
+Vehicle 15
+= 차량 15
+
+Vehicle 16
+= 차량 16
+
+Vehicle 17
+= 차량 17
+
+Vehicle 18
+= 차량 18
+
+Vehicle 19
+= 차량 19
+
+Vehicle 2
+= 차량 2
+
+Vehicle 20
+= 차량 20
+
+Vehicle 3
+= 차량 3
+
+Vehicle 4
+= 차량 4
+
+Vehicle 5
+= 차량 5
+
+Vehicle 6
+= 차량 6
+
+Vehicle 7
+= 차량 7
+
+Vehicle 8
+= 차량 8
+
+Vehicle 9
+= 차량 9
+
+Wan Sandage
+= Wan Sandage
+
+local_player.cfg from <game folder>\\Game. Money. Close the game first.
+= <게임 설치 폴더>\Game의 local_player.cfg. 돈. 먼저 게임을 종료하세요.
+
+player.xml from Documents\\Motorm4x. Money, stars, and the fuel and damage of your cars. Close the game first.
+= Documents\Motorm4x의 player.xml. 돈, 별, 자동차의 연료와 손상. 먼저 게임을 종료하세요.
+
+tournament.cfg from <game folder>\\core\\profiles\\profile<n>. Points, and which cars and arenas are open. Close the game first.
+= <게임 설치 폴더>\core\profiles\profile<n>의 tournament.cfg. 포인트, 열려 있는 자동차와 경기장. 먼저 게임을 종료하세요.
+
+# data/games, indies 14
+
+*.apf (one file per character, named after them) from <game folder>\\save_game. Skill points. Close the game first.
+= <게임 설치 폴더>\save_game의 *.apf(캐릭터마다 파일 하나, 캐릭터 이름). 스킬 포인트. 먼저 게임을 종료하세요.
+
+*.sww (one file per save, named after it) from Documents\\ANNO 2070\\Accounts\\<id>\\Savegames. Credits, licences and the goods on each of your islands. Close the game first.
+= Documents\ANNO 2070\Accounts\<id>\Savegames의 *.sww(저장마다 파일 하나, 이름은 저장 이름과 같음). 크레딧, 라이선스, 각 섬의 상품. 먼저 게임을 종료하세요.
+
+*.sww (one file per save, named after it) from Documents\\Anno 1404\\Savegames or Documents\\Anno 1404 Venice\\Savegames. Gold, honour and the goods on each of your islands, with or without Venice. Close the game first.
+= Documents\Anno 1404\Savegames 또는 Documents\Anno 1404 Venice\Savegames의 *.sww(저장마다 파일 하나, 이름은 저장 이름과 같음). 금, 명예, 각 섬의 상품(베니스 확장팩 유무 무관). 먼저 게임을 종료하세요.
+
+<Steam ID>.json from the game's own folder. Credits and experience. Close the game first.
+= 게임 폴더의 <Steam ID>.json. 크레딧과 경험치. 먼저 게임을 종료하세요.
+
+Aang
+= Aang
+
+Aang (Avatar state)
+= 아앙(아바타 상태)
+
+Azula
+= Azula
+
+Azula (super)
+= 아줄라(슈퍼)
+
+First star
+= 첫 번째 별
+
+Fourth star
+= 네 번째 별
+
+Game screen: coins and the experience of every fighter in story mode
+= 게임 화면: 코인과 스토리 모드 각 캐릭터의 경험치
+
+Game screen: credits, licences and the goods on each of your islands
+= 게임 화면: 크레딧, 라이선스, 각 섬의 상품
+
+Game screen: gold, honour and the goods on each of your islands, with or without Venice
+= 게임 화면: 금, 명예, 각 섬의 상품(베니스 확장팩 유무 무관)
+
+Game screen: high score and best time
+= 게임 화면: 최고 점수와 최고 기록
+
+Game screen: money of every profile, and the fuel and damage of your trucks
+= 게임 화면: 각 프로필의 돈과 트럭의 연료 및 손상
+
+Game screen: night and stars
+= 게임 화면: 밤과 별
+
+Game screen: night, and which nights are beaten
+= 게임 화면: 밤과 완료한 밤
+
+Game screen: night, lives and the keycard
+= 게임 화면: 밤, 목숨, 키카드
+
+Game screen: night, stars and the good ending
+= 게임 화면: 밤, 별, 굿 엔딩
+
+Game screen: skill points
+= 게임 화면: 스킬 포인트
+
+Good ending
+= 굿 엔딩
+
+Honour
+= 명예
+
+Katara
+= Katara
+
+Keycard
+= 키카드
+
+Korra
+= Korra
+
+Korra (nightmare)
+= 코라(악몽)
+
+Kyoshi
+= Kyoshi
+
+Licences
+= 라이선스
+
+Night 5 beaten
+= 5번째 밤 완료
+
+Night 6 beaten
+= 6번째 밤 완료
+
+Night 7 beaten
+= 7번째 밤 완료
+
+Night 8 beaten
+= 8번째 밤 완료
+
+Ozai
+= Ozai
+
+Profiles
+= 프로필
+
+Second star
+= 두 번째 별
+
+Sokka
+= Sokka
+
+Tens of seconds
+= 초 십의 자리
+
+Tenths
+= 0.1초
+
+Third star
+= 세 번째 별
+
+Toph
+= Toph
+
+Trucks of the first profile
+= 첫 번째 프로필의 트럭
+
+Zaheer
+= Zaheer
+
+cn from %APPDATA%\\MMFApplications. High score and best time. Close the game first.
+= %APPDATA%\MMFApplications의 cn. 최고 점수와 최고 기록. 먼저 게임을 종료하세요.
+
+fn4 from %APPDATA%\\MMFApplications. Night, and which nights are beaten. Close the game first.
+= %APPDATA%\MMFApplications의 fn4. 밤과 완료한 밤. 먼저 게임을 종료하세요.
+
+freddy from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= %APPDATA%\MMFApplications의 freddy. 밤과 별. 먼저 게임을 종료하세요.
+
+freddy2 from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= %APPDATA%\MMFApplications의 freddy2. 밤과 별. 먼저 게임을 종료하세요.
+
+freddy3 from %APPDATA%\\MMFApplications. Night, stars and the good ending. Close the game first.
+= %APPDATA%\MMFApplications의 freddy3. 밤, 별, 굿 엔딩. 먼저 게임을 종료하세요.
+
+profiles.xml from Documents\\Garbage Truck Simulator 2011. Money of every profile, and the fuel and damage of your trucks. Close the game first.
+= Documents\Garbage Truck Simulator 2011의 profiles.xml. 각 프로필의 돈과 트럭의 연료 및 손상. 먼저 게임을 종료하세요.
+
+savedata.dat from the game's own folder. Coins and the experience of every fighter in story mode. Close the game first.
+= 게임 폴더의 savedata.dat. 코인과 스토리 모드 각 캐릭터의 경험치. 먼저 게임을 종료하세요.
+
+sl from %APPDATA%\\MMFApplications. Night, lives and the keycard. Close the game first.
+= %APPDATA%\MMFApplications의 sl. 밤, 목숨, 키카드. 먼저 게임을 종료하세요.
+
 # data/games, indies 13
 
 *.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.
@@ -17388,9 +17791,6 @@ Replicanti galaxies
 
 Reputation
 = 평판
-
-Reputation (x10)
-= 평판 (x10)
 
 Reputation points
 = 평판 포인트

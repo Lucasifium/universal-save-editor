@@ -124,4 +124,10 @@ mod tests {
         println!("{}", serde_json::to_string_pretty(&t.view).unwrap());
         assert_eq!(t.to_bytes().unwrap(), d);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("made", &made(), 30);
+    }
 }

@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
 - Painkiller, Weird West, Lionheart, Dark Sector and Forgive Me Father: new screens.
 - Might and Magic VI and VIII, Little Big Adventure 2, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.
 - AMID EVIL, Sacred 2: Fallen Angel and Space Siege: new screens.
@@ -308,6 +309,32 @@
 - Crimsonland: new screen for kills, shots and high scores.
 - Horizon Zero Dawn, RimWorld, Graveyard Keeper, Vintage Story, Moonlighter, Persona 5 Royal, Final Fantasy VIII, Golden Sun: The Lost Age, Hollow Knight: Silksong and Pokémon Scarlet, Violet and Legends: Arceus have a Max crafting materials button. It fills your materials up to the most the game lets you hold.
 - RimWorld: stacks of devilstrand, smokeleaf leaves and psychoid leaves now show under Other resources.
+- Fixed edits that were refused when saving in Super Mario 64, Donkey Kong 64, Ocarina of Time, Majora's Mask, Super Mario Galaxy 2, Paper Mario, The Bouncer, Golden Sun, Fallout 1 and 2, Attack on Titan 3, Persona 4 Golden, Divinity: Original Sin, NieR Replicant, Red Dead Redemption 2, Borderlands 4, Raft and other games. Values that belong together now change together on screen.
+- Dying Light: fixed a wrong number written into the save when a skill tree was at level 1.
+- Elden Ring Nightreign: a new effect on a relic that sits in a vessel can now be saved.
+- Baldur's Gate and other Infinity Engine games: reputation is one list, and an odd value can be changed to a round one.
+- Anno 1404: new screen for gold, honour and the goods on each of your islands, with or without Venice.
+- Anno 2070: new screen for credits, licences and the goods on each of your islands.
+- Avatar Legends: The Fighting Game: new screen for coins and the experience of every fighter in story mode.
+- Atlantis Underwater Tycoon: new screen for skill points.
+- Berkley Bass Tournament Tycoon: new screen for skill points.
+- Five Nights at Freddy's: new screen for night and stars.
+- Five Nights at Freddy's 2: new screen for night and stars.
+- Five Nights at Freddy's 3: new screen for night, stars and the good ending.
+- Five Nights at Freddy's 4: new screen for night, and which nights are beaten.
+- Five Nights at Freddy's: Sister Location: new screen for night, lives and the keycard.
+- Ultimate Custom Night: new screen for high score and best time.
+- Filthy Lucre: new screen for credits and experience.
+- Garbage Truck Simulator 2011: new screen for money of every profile, and the fuel and damage of your trucks.
+- Star Wars Episode I: Racer: new screen for Truguts, pit droids, podracer parts and unlocked podracers.
+- Hot Wheels Bash Arena: new screen for points, and which cars and arenas are open.
+- Spaceland: new screen for money, rare money, reputation, and the level and experience of your heroes.
+- MotorM4X: new screen for money, stars, and the fuel and damage of your cars.
+- John Deere: American Farmer: new screen for money and loan.
+- John Deere: Drive Green: new screen for coins and unlocked vehicles.
+- Ski-E-O! Ski Resort Tycoon: new screen for money, ticket price, experience, and the wage of the people you can hire.
+- Super Stunt Spectacular: new screen for points to spend, career level and best scores.
+- Adrenalin: Extreme Show: new screen for money.
 
 ## 0.9.16
 

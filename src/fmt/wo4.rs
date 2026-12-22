@@ -154,4 +154,10 @@ mod tests {
         assert_eq!(le32(&p, 0x274), 9_999_999);
         assert_eq!(p[GAME + 20], 99);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

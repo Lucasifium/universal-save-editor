@@ -327,8 +327,8 @@ enum Leaf {
     /// Murks or Sigs: the entry's offset and size in the file, and the value's offset in its data.
     Amount { off: usize, size: usize, at: usize },
     /// One of a relic's six effect slots: the entry, where the relic starts in its data, the
-    /// relic's id, its object in the view and the slot (0-2 effects, 3-5 curses).
-    Effect { off: usize, size: usize, rec: usize, relic: u32, base: String, slot: usize },
+    /// relic's id, its object in the view, the slot (0-2 effects, 3-5 curses) and what is in it.
+    Effect { off: usize, size: usize, rec: usize, relic: u32, base: String, slot: usize, was: u32 },
     /// One of a vessel's six relic slots: the entry, where the vessel's six handles start in
     /// its data, the vessel's object in the view, the character's relics, the slot colours,
     /// and the hero's "current preset" byte when this is the vessel the hero has on.
@@ -348,6 +348,12 @@ struct OwnedRelics {
     locked: HashSet<u32>,
     /// Whether the hero loadouts were found (if not, no relic changes colour).
     loadout_known: bool,
+}
+
+/// How a vessel's slot lists the relic at `x` in the character's list.
+fn relic_label(r: &Value, x: usize) -> String {
+    let fx: Vec<&str> = FX_KEYS[..3].iter().filter_map(|k| r.get(*k).and_then(Value::as_str)).collect();
+    format!("{} #{}: {}", r["Relic"].as_str().unwrap_or_default(), x + 1, fx.join(", "))
 }
 
 /// A relic's colour as the view now has it (its colour can be changed), or as loaded.
@@ -595,6 +601,38 @@ impl Backend for NrBackend {
         Some(std::sync::Arc::new(options(*relic, fx, *slot)))
     }
 
+    fn sums_up(&self) -> bool {
+        true
+    }
+
+    /// A relic with a new effect reads back with its effects in the game's order, and vessels
+    /// list it by those.
+    fn expected(&self, view: &Value) -> Option<Value> {
+        let mut out = view.clone();
+        for l in &self.leaves {
+            let Leaf::Effect { base, slot, was, .. } = l else { continue };
+            let changed = view.pointer(&format!("{base}/{}", FX_KEYS[*slot])).and_then(Value::as_str).and_then(effect_id) != Some(*was);
+            if let (true, Some(fx), Some(Value::Object(relic))) = (changed, Self::effects_in(view, base), out.pointer_mut(base)) {
+                for (key, id) in FX_KEYS.iter().zip(canonical(fx)) {
+                    if let Some(v) = relic.get_mut(*key) {
+                        *v = Value::from(effect_label(id));
+                    }
+                }
+            }
+        }
+        for l in &self.leaves {
+            let Leaf::Vessel { base, ch, slot, .. } = l else { continue };
+            let at = format!("{base}/{}", VESSEL_KEYS[*slot]);
+            let (Some(shown), Some(owned)) = (view.pointer(&at).and_then(Value::as_str), self.chars.get(*ch)) else { continue };
+            let Some(relic) = owned.by_label.get(shown).and_then(|h| owned.list.iter().find(|r| r.1 == *h)) else { continue };
+            let label = out.pointer(&relic.4).zip(relic.4.rsplit('/').next().and_then(|x| x.parse().ok())).map(|(r, x)| relic_label(r, x));
+            if let (Some(label), Some(v)) = (label, out.pointer_mut(&at)) {
+                *v = Value::from(label);
+            }
+        }
+        Some(out)
+    }
+
     fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
         // A relic of another colour has that colour's name.
         let Some(Leaf::Colour { relic, base, .. }) = self.leaves.get(leaf) else { return vec![] };
@@ -727,7 +765,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         // Where each relic record sits in the list (a record that can't be read is left out).
         let mut list_at = HashMap::new();
         for (n, &rec) in s.relics.iter().enumerate() {
-            let Some((relic, _, m, slots)) = relic_view(&p, rec) else { continue };
+            let Some((relic, fx, m, slots)) = relic_view(&p, rec) else { continue };
             list_at.insert(n, list.len());
             let base = format!("/Characters/{i}/Relic list/{}", list.len());
             // Colour: random relics whose id is kept the same in both places, effects all known.
@@ -740,7 +778,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
             for k in slots {
                 editable.insert(format!("{base}/{}", FX_KEYS[k]), leaves.len());
-                leaves.push(Leaf::Effect { off: e.offset, size: e.size, rec, relic, base: base.clone(), slot: k });
+                leaves.push(Leaf::Effect { off: e.offset, size: e.size, rec, relic, base: base.clone(), slot: k, was: fx[k] });
             }
             list.push(Value::Object(m));
         }
@@ -758,8 +796,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 continue;
             }
             let Some((x, r)) = list_at.get(&n).and_then(|&x| list.get(x).map(|r| (x, r))) else { continue };
-            let fx: Vec<&str> = FX_KEYS[..3].iter().filter_map(|k| r.get(*k).and_then(Value::as_str)).collect();
-            let label = format!("{} #{}: {}", r["Relic"].as_str().unwrap_or_default(), x + 1, fx.join(", "));
+            let label = relic_label(r, x);
             owned.by_label.insert(label.clone(), h);
             owned.list.push((label, h, def.deep, def.colour, format!("/Characters/{i}/Relic list/{x}")));
         }
@@ -970,6 +1007,7 @@ mod tests {
         let back = parse(&out).unwrap();
         let fx = |doc: &TreeDoc| canonical(NrBackend::effects_in(&doc.view, base).unwrap());
         assert_eq!(fx(&back), fx(&doc));
+        assert!(doc.agrees_with(&back));
         // Undo and redo put back exactly what was picked.
         doc.set(&format!("{base}/Effect 1"), Value::from(first.clone())).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
@@ -1153,5 +1191,11 @@ mod tests {
         d[es[0].offset + 20] ^= 0xFF;
         assert!(!looks(&d));
         assert!(!looks(b"BND4 not really"));
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(5000, 3), 30);
     }
 }

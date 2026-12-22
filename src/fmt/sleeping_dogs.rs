@@ -222,5 +222,11 @@ mod tests {
         assert_eq!(back.view.pointer("/Wei/Triad XP").unwrap(), 50_000);
         assert_eq!(back.view.pointer("/Wei/Face XP").unwrap(), 50_000);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }
 

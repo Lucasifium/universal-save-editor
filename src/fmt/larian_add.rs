@@ -845,4 +845,10 @@ mod tests {
         assert!(add(&plain, who, &[("WPN_Sword_1H".into(), 2)]).is_err());
         assert!(add(&plain, who, &[("Nothing_Like_This".into(), 1)]).is_err());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("save", &save(), 30);
+    }
 }

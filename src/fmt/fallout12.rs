@@ -322,6 +322,27 @@ fn combat(d: &[u8], at: usize, ai: bool) -> Option<usize> {
     (end <= d.len()).then_some(end)
 }
 
+/// A trait is only had once: choosing the one in the other slot empties that slot.
+#[derive(Debug)]
+struct Traits;
+
+impl crate::tree::Rules for Traits {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        let other = match ptr {
+            "/Trait slots/Trait 1" => "/Trait slots/Trait 2",
+            "/Trait slots/Trait 2" => "/Trait slots/Trait 1",
+            _ => return vec![],
+        };
+        match view.pointer(ptr) {
+            Some(v) if v != "(none)" && view.pointer(other) == Some(v) => vec![(other.into(), "(none)".into())],
+            _ => vec![],
+        }
+    }
+    fn check(&self, _ptr: &str, _v: &Value, _view: &Value) -> Result<(), String> {
+        Ok(())
+    }
+}
+
 fn traits_ok(d: &[u8], at: usize) -> bool {
     let (Some(a), Some(b)) = (i32_at(d, at), i32_at(d, at + 4)) else { return false };
     let ok = |t: i32| (-1..16).contains(&t);
@@ -442,7 +463,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Character", "Hit points"], crit + 32, Kind::I32, 1, 999);
     let stat = |i: usize| l.proto + 8 + 4 * i;
     let bonus = |i: usize| i32_at(d, l.proto + 148 + 4 * i).unwrap_or(0);
-    b.ranged(&["Character", "Max hit points (base)"], stat(7), Kind::I32, 1, 999);
+    // From 11: up to 10 it could be one of the attributes when the file is read again.
+    b.ranged(&["Character", "Max hit points (base)"], stat(7), Kind::I32, 11, 999);
     b.info(&["Character", "Max hit points"], i64::from(i32_at(d, stat(7)).unwrap_or(0) + bonus(7)));
     b.ranged(&["Character", "Radiation"], crit + 36, Kind::I32, 0, 2000);
     b.ranged(&["Character", "Poison"], crit + 40, Kind::I32, 0, 2000);
@@ -517,6 +539,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let kind = if f2 { "Fallout 2 save" } else { "Fallout 1 save" };
     let mut doc = b.finish(kind, Checksum::None);
+    doc.rule(std::sync::Arc::new(Traits));
     // Bottle caps: the caps stack, under a second name for the money tile (the same leaf,
     // so an edit to either shows in both).
     if let Some(p) = caps {
@@ -771,5 +794,12 @@ pub(crate) mod tests {
             assert_eq!(back.view, doc.view, "{path}: edits read back, nothing else moved");
             assert_ne!(back.view, before);
         }
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(false), 30);
+        crate::edit_fuzz::edits_hold("sample", &sample(true), 30);
     }
 }

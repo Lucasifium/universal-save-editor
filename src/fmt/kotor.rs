@@ -124,6 +124,18 @@ fn creature(b: &mut Builder, base: &[&str], c: At, copies: &[At]) {
     }
 }
 
+fn total_level(c: &At) -> i64 {
+    c.list("ClassList").iter().filter_map(|x| x.int("ClassLevel")).sum()
+}
+
+/// Experience is written to every copy of the player, so without `savenfo.res` another copy can be
+/// the one shown afterwards.
+fn agrees(now: &Value, back: &Value) -> bool {
+    let rest = |v: &Value| v.as_object().map(|m| m.iter().filter(|(k, _)| !["Save", "Player"].contains(&k.as_str())).map(|(k, v)| (k.clone(), v.clone())).collect::<Vec<_>>());
+    let same_player = now["Player"] == back["Player"] || now["Save"]["Module"] != back["Save"]["Module"] && now["Player"]["Experience"] == back["Player"]["Experience"];
+    same_player && rest(now) == rest(back)
+}
+
 /// A party member past the known list: its own first name, else its tag.
 fn name_of(c: &At) -> String {
     if let Some(n) = c.text("FirstName").filter(|n| !n.trim().is_empty()) {
@@ -177,7 +189,7 @@ fn parse_save(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
     let live = match last.as_deref().and_then(|l| modules.iter().position(|m| m.0.eq_ignore_ascii_case(l))) {
         Some(i) => Some(i),
         // Without savenfo.res: the copy with the most experience (the newest).
-        None => (0..modules.len()).max_by_key(|&i| (modules[i].1.int("Experience").unwrap_or(0), std::cmp::Reverse(i))),
+        None => (0..modules.len()).max_by_key(|&i| (modules[i].1.int("Experience").unwrap_or(0), total_level(&modules[i].1), std::cmp::Reverse(i))),
     };
     let pifo = sibling(path, "pifo.ifo").is_some();
     if let Some(i) = live {
@@ -223,6 +235,7 @@ fn parse_save(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
         doc_items = seen.into_iter().map(|(t, _)| t).collect();
     }
     b.info(&["Inventory"], doc_items);
+    b.agree_by(agrees);
     let doc = b.finish(if k2 { "Star Wars: KOTOR II save" } else { "Star Wars: KOTOR save" }, Checksum::None);
     if live.is_none() && old_pc.is_none() && !pifo {
         return Err("no player found in this save".into());
@@ -542,5 +555,12 @@ mod tests {
                 println!("  edit ok, {changed} bytes changed; {}", serde_json::to_string(&again.view["Party"]).unwrap().chars().take(300).collect::<String>());
             }
         }
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("save", &save(false), 30);
+        crate::edit_fuzz::edits_hold("save", &save(true), 30);
     }
 }

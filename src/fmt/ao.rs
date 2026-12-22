@@ -433,4 +433,10 @@ mod tests {
         assert_eq!(payload[ACTORS.1 + 0x20 + 0x3C], 0xAB);
         assert_eq!(payload[0x10], 7);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("nisa", &nisa(), 30);
+    }
 }

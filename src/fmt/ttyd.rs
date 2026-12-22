@@ -120,4 +120,10 @@ mod tests {
         assert!(used(&out, 2));
         assert_eq!(&out[..2 * SLOT], &d[..2 * SLOT]);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

@@ -201,7 +201,7 @@ fn phone_layout_has_one_toolbar_line_and_section_tabs_in_every_language() {
                 problems.push(format!("{who}: the menu bar is shown on a phone"));
             }
             match panel_rect(&ctx, "toolbar") {
-                Some(r) if r.height() > 56.0 => problems.push(format!("{who}: toolbar is {} px tall (more than one line)", r.height())),
+                Some(r) if r.height() > 60.0 => problems.push(format!("{who}: toolbar is {} px tall (more than one line)", r.height())),
                 None => problems.push(format!("{who}: no toolbar")),
                 _ => {}
             }
