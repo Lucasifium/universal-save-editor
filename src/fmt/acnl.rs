@@ -229,7 +229,7 @@ fn slots(b: &mut Builder, d: &[u8], place: &str, (player, who): (usize, &str), a
         let row = format!("{}-{:03}", player + 1, i + 1);
         b.info(&[place, &row, "Resident"], who);
         b.info(&[place, &row, "Slot"], (i + 1) as i64);
-        if id != EMPTY && !choices.has(u64::from(id)) {
+        if id != EMPTY && (d[at + 3] != 0 || !choices.has(u64::from(id))) {
             // Wrapped, or something the editor wouldn't hand out: shown, not changed.
             b.info(&[place, &row, "Item"], list.by_id.get(&id).map_or_else(|| format!("Item {id}"), |i| i.name.clone()));
             continue;

@@ -311,7 +311,7 @@ fn places(g: &Game, d: &[u8]) -> Option<Places> {
         return Some(Places { trainer: 0x78, money: 0xAFC, party: 0xA8, boxes: 0xB90, bag: 0x7F8, shadows: None });
     }
     // The save lists where its parts start, as two halves in the wrong order.
-    let part = |i: usize| 0xA8 + (usize::from(u16_at(d, 0x40 + i * 4)) | usize::from(u16_at(d, 0x42 + i * 4)) << 16);
+    let part = |i: usize| (usize::from(u16_at(d, 0x40 + i * 4)) | usize::from(u16_at(d, 0x42 + i * 4)) << 16).min(g.slot) + 0xA8;
     let length = usize::from(u16_at(d, 0x20 + 7 * 2));
     let step = if length == 0x1E00 { 60 } else { 72 };
     let p = Places { trainer: part(1), money: part(1) + 0x8E4, party: part(1) + 0x30, boxes: part(2), bag: part(1) + 0x4C8, shadows: Some((part(7), step, length / step)) };
@@ -465,6 +465,9 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     let part = |t: &str, i: usize| -> usize { t[1..].split(':').nth(i).and_then(|n| n.parse().ok()).unwrap_or(0) };
     let mut changed = BTreeSet::new();
     let mut trained = BTreeSet::new();
+    // Room is made in the bag before anything goes in.
+    let mut chosen: Vec<_> = chosen.iter().collect();
+    chosen.sort_by_key(|(tag, value)| tag.starts_with('b') && value != "0");
     for (tag, value) in chosen {
         let number = || value.parse::<u16>().map_err(|_| "this must be a whole number".to_string());
         let (at, i) = (part(tag, 0), part(tag, 1));
@@ -598,8 +601,11 @@ mod tests {
             }
             None => put32(&mut d, p.boxes + 0x14 + 0xDC, 900),
         }
-        put16(&mut d, p.bag, 13);
-        put16(&mut d, p.bag + 2, 3);
+        // A pocket with no room left.
+        for i in 0..g.pockets[0].slots {
+            put16(&mut d, p.bag + i * 4, 13 + i as u16);
+            put16(&mut d, p.bag + i * 4 + 2, 3);
+        }
         d
     }
 
@@ -639,7 +645,7 @@ mod tests {
                 ("/Pokémon/Party 1/Moves/Move 2", "Cut".into()),
                 ("/Pokémon/Party 1/Held item", "Leftovers".into()),
                 ("/Pokémon/Box 1-01/Heart gauge", 0.into()),
-                ("/Items/Potion", 0.into()),
+                ("/Items/Super Potion", 0.into()),
                 ("/Items/Rare Candy", 99.into()),
                 ("/TMs/TM26", 1.into()),
             ];

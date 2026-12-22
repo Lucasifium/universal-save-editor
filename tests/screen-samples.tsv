@@ -353,7 +353,7 @@ Rayman	sample	public fixture from the game-tools-collection repository
 Resident Evil Zero	sample	public fixtures from the game-tools-collection repository
 ReSlot	sample	public Resident Evil Requiem saves from a player repository
 Ready or Not	sample	public save from savegameworld.com (pc-ready-or-not-savegame)
-Red Dead Redemption	none	no public save found
+Red Dead Redemption	sample	public 100% PC saves from save-sharing sites
 Red Dead Redemption 2	sample	public save from savegameworld.com (pc-red-dead-redemption-2-savegame-100)
 RenPy	sample	public saves from a public backup repository (Ren'Py visual novels)
 Repo	sample	public fixture from the R.E.P.O-Save-Editor repository
@@ -411,7 +411,7 @@ Skies of Arcadia Legends	sample	public fixtures from the game-tools-collection r
 Slay the Spire 2	sample	public progress.save from open-source repositories (discovered lists checked on two)
 SlayTheSpire	sample	public fixture from the spireslayer repository
 Sleeping Dogs	sample	public fixture from the Game-Saves repository
-Slime Rancher	sample	public practice/speedrun save pack
+Slime Rancher	sample	public practice/speedrun save pack; public 1.3 save from a save-sharing site
 Slime Rancher 2	sample	public early access save from a save-parser repository; the 1.1 to 1.3 layouts are covered by made-up saves
 SnowRunner	sample	public CompleteSave.cfg files from three open-source repositories
 Sonic Advance	sample	public fixtures from the game-tools-collection repository
