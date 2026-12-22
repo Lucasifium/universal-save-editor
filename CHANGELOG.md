@@ -28,6 +28,15 @@
 - Shining Resonance Refrain: new screen for money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button.
 - SpellForce: The Order of Dawn: new screen for level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix.
 - Way of the Samurai 4: new screen for money, samurai points, health and vitality, items, and every weapon's attack, durability and quality.
+- Fobia - St. Dinfna Hotel: new screen for health, upgrade points, loaded rounds and items.
+- Pumpkin Jack: new screen for crow skulls, weapons and levels.
+- Lollipop Chainsaw RePOP: new screen for medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets.
+- The Plucky Squire: new screen for light bulbs, moves and sword upgrades.
+- Itorah: new screen for money, life, stamina and heals.
+- Recompile: new screen for bits, abilities, weapons, and jumps and dashes in the air.
+- WRATH: Aeon of Ruin: new screen for health, armor and ammunition.
+- Two Point Campus: new screen for money, loans, salaries, energy and happiness, and for Kudosh.
+- Two Point Hospital: new screen for money, loans, staff ranks, experience, salaries, energy and happiness, and for Kudosh.
 - New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
 - Painkiller, Weird West, Lionheart, Dark Sector and Forgive Me Father: new screens.
 - Might and Magic VI and VIII, Little Big Adventure 2, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.

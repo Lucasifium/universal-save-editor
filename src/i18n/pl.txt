@@ -54907,3 +54907,127 @@ Game screen: money, and the health, attributes, skills, level and wage of every 
 
 In the sector
 = W sektorze
+Air jump
+= Skok w powietrzu
+Bond
+= Więź
+Campus
+= Kampus
+Can jump attack
+= Może atakować z wyskoku
+Can spin attack
+= Może atakować z obrotu
+Can throw the sword
+= Może rzucać mieczem
+Cannon slag
+= Żużel do działa
+Chainsaw Blaster rounds
+= Pociski do blastera piły
+Christopher's items
+= Przedmioty Christophera
+Crow skulls spent
+= Wydane czaszki wron
+Dark armor
+= Mroczny pancerz
+Dashes in the air
+= Zrywy w powietrzu
+Heals left
+= Pozostałe leczenia
+Jumps in the air
+= Skoki w powietrzu
+Kudosh
+= Kudosh
+Lances
+= Lance
+Left to pay
+= Do spłaty
+Levels unlocked
+= Odblokowane poziomy
+Life restored by a heal
+= Życie z jednego leczenia
+Light bulbs
+= Żarówki
+Loaded rounds
+= Załadowana amunicja
+Loans
+= Pożyczki
+Lollipops
+= Lizaki
+Megabeam
+= Megapromień
+Most heals
+= Maks. leczeń
+Most life
+= Maks. życia
+Nick tickets
+= Bilety Nicka
+People on campus
+= Osoby na kampusie
+Platinum medals
+= Platynowe medale
+Ranking mode
+= Tryb rankingowy
+Recompile
+= Rekompilacja
+Respawn
+= Odrodzenie
+Retcher cysts
+= Cysty rzygacza
+Roberto's items
+= Przedmioty Roberta
+Roberto's storage box
+= Skrzynia Roberta
+Slow time
+= Spowolnienie czasu
+Spin attack level
+= Poziom ataku z obrotu
+Spitter fangs
+= Kły pluwacza
+Story mode
+= Tryb fabularny
+Sword throw level
+= Poziom rzutu mieczem
+Weapons unlocked
+= Odblokowane bronie
+Zombie medals
+= Medale zombie
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Money, loans, and every staff member's rank, experience, salary, energy and happiness. Close the game first.
+= <number>.sav z %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Pieniądze, pożyczki oraz ranga, doświadczenie, pensja, energia i szczęście każdego pracownika. Najpierw zamknij grę.
+Game screen: money, loans, and every staff member's rank, experience, salary, energy and happiness
+= Ekran gry: pieniądze, pożyczki oraz ranga, doświadczenie, pensja, energia i szczęście każdego pracownika
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Money, loans, salaries, and the energy and happiness of everyone on campus. Close the game first.
+= <number>.sav z %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Pieniądze, pożyczki, pensje oraz energia i szczęście wszystkich na kampusie. Najpierw zamknij grę.
+Game screen: money, loans, salaries, and the energy and happiness of everyone on campus
+= Ekran gry: pieniądze, pożyczki, pensje oraz energia i szczęście wszystkich na kampusie
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. The Kudosh you spend on new items. Close the game first.
+= career.csav z %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Kudosh, które wydajesz na nowe przedmioty. Najpierw zamknij grę.
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. The Kudosh you spend on new items. Close the game first.
+= career.csav z %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Kudosh, które wydajesz na nowe przedmioty. Najpierw zamknij grę.
+<map>.sav from <Steam>\steamapps\common\WRATH\kp1\data\profiles. Health, armor and the ammunition of every weapon. Close the game first.
+= <map>.sav z <Steam>\steamapps\common\WRATH\kp1\data\profiles. Zdrowie, pancerz i amunicja każdej broni. Najpierw zamknij grę.
+Game screen: health, armor and the ammunition of every weapon
+= Ekran gry: zdrowie, pancerz i amunicja każdej broni
+Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, abilities, weapons, and jumps and dashes in the air. Close the game first.
+= Recompile.sav z %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bity, zdolności, bronie oraz skoki i zrywy w powietrzu. Najpierw zamknij grę.
+Game screen: bits, abilities, weapons, and jumps and dashes in the air
+= Ekran gry: bity, zdolności, bronie oraz skoki i zrywy w powietrzu
+slot1.sav from %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Money, life, stamina and heals. Close the game first.
+= slot1.sav z %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Pieniądze, życie, wytrzymałość i leczenia. Najpierw zamknij grę.
+Game screen: money, life, stamina and heals
+= Ekran gry: pieniądze, życie, wytrzymałość i leczenia
+PlayerSlot<n>.sav from %LOCALAPPDATA%\Storybook\Saved\SaveGames. Light bulbs, moves and sword upgrades. Close the game first.
+= PlayerSlot<n>.sav z %LOCALAPPDATA%\Storybook\Saved\SaveGames. Żarówki, ruchy i ulepszenia miecza. Najpierw zamknij grę.
+Game screen: light bulbs, moves and sword upgrades
+= Ekran gry: żarówki, ruchy i ulepszenia miecza
+lollipop.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode. Close the game first.
+= lollipop.sav z %LOCALAPPDATA%\<game>\Saved\SaveGames. Medale, zdrowie, lizaki, pociski do blastera piły i bilety Nicka, w trybie fabularnym i rankingowym. Najpierw zamknij grę.
+Game screen: medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode
+= Ekran gry: medale, zdrowie, lizaki, pociski do blastera piły i bilety Nicka, w trybie fabularnym i rankingowym
+GameSave.sav from %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. The crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked. Close the game first.
+= GameSave.sav z %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. Wydane czaszki wron (zmniejsz liczbę, by wydać je ponownie) oraz odblokowane bronie i poziomy. Najpierw zamknij grę.
+Game screen: the crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked
+= Ekran gry: wydane czaszki wron (zmniejsz liczbę, by wydać je ponownie) oraz odblokowane bronie i poziomy
+FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box. Close the game first.
+= FobiaSave<n>.sav z %LOCALAPPDATA%\Fobia\Saved\SaveGames. Zdrowie, punkty ulepszeń, załadowana amunicja oraz liczba każdego przedmiotu, który nosisz lub trzymasz w skrzyni. Najpierw zamknij grę.
+Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
+= Ekran gry: zdrowie, punkty ulepszeń, załadowana amunicja oraz liczba każdego przedmiotu, który nosisz lub trzymasz w skrzyni
