@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Palworld: edit gold, materials, food and ammo in every inventory and storage of a world, with a Max crafting materials button.
+- Satisfactory: add materials to empty slots of your inventory and storage containers.
+- No Man's Sky: item names, stacks of crafted products and trade goods added to any inventory, ship, multi-tool and freighter classes, and an Unlock every slot button.
+- Sons of the Forest: heal, befriend or bring back Kelvin and Virginia, and add items to the inventory.
+- The Forest: set health, thirst, sanity, strength and the other needs, and add tools, weapons, food and materials by name.
+- Subnautica: open scene-objects.bin to set health, food, water and oxygen, charge your batteries, add materials and supplies to the inventory and learn blueprints.
+- Stardew Valley: click a backpack slot to add, swap or remove an item by name (version 1.6).
+- Terraria characters: set the finished angler quests and the golf score.
+- Valheim: click a slot to add, swap or remove an item by name. Repair or upgrade all your gear at once, choose the Forsaken power, hair, beard and body, and set skills you haven't used yet.
 - Crusader Kings III: a full screen for your ruler. Edit gold, prestige, piety, skills, health and stress, swap personality, education and inherited traits by name, and do the same for your spouses and children.
 - Hearts of Iron IV: edit your generals', field marshals' and admirals' skills, party popularity, fuel, convoys and nuclear bombs.
 - Europa Universalis IV: edit the abilities of your ruler, heir, consort, generals and admirals, technology levels and estate loyalty. Compressed saves now open on your own country.

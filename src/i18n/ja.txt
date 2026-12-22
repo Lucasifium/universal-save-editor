@@ -747,6 +747,174 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/palworld.rs
+
+Storage {0}
+= 保管場所{0}
+
+item name
+= アイテム名
+
+The save doesn't say whose storage is whose: filter by an item you hold to find yours. Eggs, key items and gear aren't listed.
+= どの保管場所が誰のものかはセーブに記録されていません。持っているアイテムで絞り込むと自分のものが見つかります。タマゴ、大事なもの、装備は表示されません。
+
+Raises the ores, ingots, wood, seeds, Pal drops and crafted parts already in this world's inventories and storage to 9,999 each, the most the game keeps in one stack. Every player and base is included. Gold, eggs, key items, food and gear are left alone.
+= このワールドの持ち物と保管場所にある鉱石、インゴット、木材、種、パルの素材、加工部品を、1スタックの上限である9,999個にします。すべてのプレイヤーと拠点が対象です。金貨、タマゴ、大事なもの、食料、装備は変わりません。
+
+Raises the ores, ingots and parts already in your inventory and storage containers to their stack size (100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.
+= インベントリと保管コンテナにある鉱石、インゴット、部品をスタック上限まで増やします（鉱石とインゴットは100、ほとんどの部品は200または500）。液体、放射性アイテム、宇宙エレベーターの部品、生物の残骸、弾薬、装備、パワースラッグ、アーティファクト、次元デポは変わりません。
+
+# src/fmt/satisfactory.rs
+
+Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.
+= ワールドのどこかにすでにある素材は、自分のインベントリやコンテナの空きスロットに追加できます。
+
+Pick an item from the list.
+= 一覧からアイテムを選んでください。
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, materials added to empty slots, Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2
+= ゲーム画面: インベントリと全コンテナのアイテム (スタック上限までの個数、空きスロットへの素材追加、クラフト素材を最大に)、次元デポ、解放済みマイルストーン、MAM研究、代替レシピ、AWESOMEショップの購入品、集めたパワースラッグ。Update 6から1.2までのセーブ
+
+# src/game_ui/sotf.rs
+
+Bring back {0}
+= {0}を生き返らせる
+
+Heal {0}
+= {0}を回復させる
+
+Befriend {0}
+= {0}と親友になる
+
+Adds one of this item. Set the count in the list afterwards.
+= このアイテムを1個追加します。個数はあとで一覧で設定してください。
+
+Affection to 100, with no fear or anger left.
+= 好感度を100にし、恐怖と怒りをなくします。
+
+Alive again with full health, energy and water.
+= 体力、エネルギー、水分が満タンの状態で生き返ります。
+
+Already full.
+= すでに満タンです。
+
+Also untick the death in GameStateSaveData.json, in the same folder. The game reads both files.
+= 同じフォルダーの GameStateSaveData.json でも死亡のチェックを外してください。ゲームは両方のファイルを読みます。
+
+Anger
+= 怒り
+
+Each goes from 0 to 100. The save leaves out the ones that are 0.
+= それぞれ0から100までです。0のものはセーブに書かれません。
+
+Fear
+= 恐怖
+
+Health, energy and hydration to 100.
+= 体力、エネルギー、水分を100にします。
+
+Kelvin
+= ケルビン
+
+Virginia
+= バージニア
+
+Kelvin and Virginia aren't in this save yet.
+= このセーブにはまだケルビンとバージニアがいません。
+
+Kelvin is dead
+= ケルビンは死亡
+
+Virginia is dead
+= バージニアは死亡
+
+SaveData.json. How Kelvin and Virginia are doing.
+= SaveData.json。ケルビンとバージニアの状態。
+
+PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (open one file at a time)
+= PlayerStateSaveData.json、PlayerInventorySaveData.json、SaveData.json (1つずつ開いてください)
+
+The survivor's needs and inventory are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= 生存者の状態と持ち物を表示します。セーブの残りはそのまま保たれます。最大数の -1 はゲームに上限がないことを表します。
+
+Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name, and more to add), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. SaveData.json has Kelvin and Virginia: their health, energy and affection, and a button that brings them back if they died
+= PlayerStateSaveData.json (体力、スタミナ、水分、休息、筋力) と PlayerInventorySaveData.json (所持アイテムの名前表示と追加) の画面。丸太、枝、石、骨、布、ワイヤー、ロープ、葉などの素材をゲームの所持上限まで満たすボタン付き。SaveData.json ではケルビンとバージニアの体力、エネルギー、好感度を編集でき、死亡していれば生き返らせるボタンもあります
+
+# src/game_ui/simple/specs/part_02.rs (The Forest)
+
+Fullness (%)
+= 満腹度 (%)
+
+Thirst (%)
+= のどの渇き (%)
+
+Flashlight battery
+= 懐中電灯のバッテリー
+
+The __RESUME__ file of a single-player or multiplayer slot. Set an amount under Add items to carry something new; story items aren't listed.
+= シングルプレイまたはマルチプレイのスロットにある __RESUME__ ファイルです。「アイテムを追加」で数を入れると新しい持ち物が増えます。ストーリーのアイテムは一覧にありません。
+
+Game screen: health, stamina, energy, fullness, thirst, sanity and strength, every item the player carries with the game's own limit, more than 80 tools, weapons, foods and materials to add, and a Max crafting materials button
+= ゲーム画面: 体力、スタミナ、エネルギー、満腹度、のどの渇き、正気度、筋力、ゲームの上限つきの持ち物すべて、追加できる80種類以上の道具、武器、食料、素材、クラフト素材を最大にするボタン
+
+# src/game_ui/survival.rs (Subnautica)
+
+Add one
+= 1個追加
+
+Batteries
+= バッテリー
+
+Charge all batteries
+= すべてのバッテリーを充電
+
+Every battery is full.
+= すべて満充電です。
+
+Every blueprint is learned.
+= すべての設計図を習得済みです。
+
+Fill the free cells
+= 空きマスを埋める
+
+Fills the battery in every tool you carry.
+= 持っている道具のバッテリーをすべて満タンにします。
+
+Filter blueprints…
+= 設計図を絞り込む…
+
+Learn all blueprints
+= すべての設計図を習得
+
+Learns every blueprint in the list.
+= 一覧の設計図をすべて習得します。
+
+Items can't be added here: the size of something you carry isn't known.
+= ここにはアイテムを追加できません。持ち物の中に大きさの分からないものがあります。
+
+Materials and supplies can be changed into each other. Tools, equipment and anything tied to the story stay as they are.
+= 素材と消耗品は互いに変更できます。道具、装備、ストーリーに関わるものはそのままです。
+
+The Neptune rocket and other story blueprints aren't listed.
+= ネプチューンロケットなどストーリーの設計図は一覧にありません。
+
+{0} of {1} cells free
+= 空きマス {0} / {1}
+
+{0} of {1} learned
+= 習得済み {0} / {1}
+
+{0} items carried
+= 所持品 {0}個
+
+Health, food, the inventory and blueprints are in scene-objects.bin next to this file.
+= 体力、食料、持ち物、設計図は、このファイルの隣にある scene-objects.bin に入っています。
+
+Game screen: health, food, water and oxygen, battery charge, the inventory with 41 materials and supplies to add by name, over 100 blueprints and the game mode
+= ゲーム画面: 体力、食料、水、酸素、バッテリー残量、名前で追加できる41種類の素材と消耗品を含む持ち物、100以上の設計図、ゲームモード
+
+Game screen: health, food, water and oxygen, battery charge and the game mode
+= ゲーム画面: 体力、食料、水、酸素、バッテリー残量、ゲームモード
 # src/game_ui/darkest.rs
 
 A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
@@ -2467,6 +2635,22 @@ Pick a Persona in the empty place to add it, or None to let the last one go. The
 
 Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
 = 保存していません：チェックを外した変更は、ほかの変更が残っていると元に戻せません。両方のチェックを外すか、「元に戻す」を使ってください。
+
+# src/game_ui/terraria.rs
+
+Angler quests completed
+= 達成した釣り人クエスト
+
+Golf score
+= ゴルフのスコア
+
+# src/games.rs
+
+Game screen: gold, Qi Gems, health, energy, skills, professions, friendships and farm details. Put items in the backpack by name (version 1.6), fill crafting materials to 999, and change recipes, collections, Community Center bundles and mail flags. The load menu's summary file (SaveGameInfo) follows your edits.
+= ゲーム画面:ゴールド、チージェム、体力、エネルギー、スキル、職業、友好度、牧場の詳細。バックパックに名前でアイテムを入れ(バージョン1.6)、クラフト素材を999まで補充し、レシピ、コレクション、公民館のバンドル、メールのフラグを変更できます。ロード画面の概要ファイル(SaveGameInfo)も編集に合わせて更新されます。
+
+Game screen for characters saved with profile versions 33 to 47: health, stamina, skills, looks and the Forsaken power. Add, swap or remove items by name and set their stack, quality and durability up to what the game allows (gold is Coins). Buttons repair or upgrade all your gear, fill the crafting materials you carry, and unlock every recipe, material, trophy and biome. A character whose layout isn't recognised opens read-only.
+= プロフィールバージョン33〜47のキャラクター用の画面です。体力、スタミナ、スキル、外見、見捨てられし者の力を編集できます。アイテムは名前で追加、交換、削除でき、スタック数、品質、耐久度はゲームの上限まで設定できます(ゴールドはコインです)。すべての装備の修理や強化、所持しているクラフト素材の補充、すべてのレシピ、素材、トロフィー、バイオームの解放もボタンで行えます。構造を認識できないキャラクターは読み取り専用で開きます。
 
 # src/game_ui/ffpr.rs, src/formats.rs
 
@@ -9024,9 +9208,6 @@ Inventory (character 6)
 Inventory and storage
 = インベントリと保管庫
 
-Inventory, health and blueprints are in global-objects.bin next to this file, which isn't editable yet.
-= インベントリ、体力、設計図はこのファイルと同じ場所のglobal-objects.binにあり、まだ編集できません。
-
 Invincible
 = 無敵
 
@@ -9083,9 +9264,6 @@ Item names come from the game's data; an item the editor doesn't know yet shows 
 
 Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
 = ゲームのアイテム名はセーブに含まれないため、アイテムはIDで表示されます。その他はすべて「値」タブにあります。
-
-Items are shown by their prefab name. Each item has its own top stack size and quality in the game; going past them may be undone when it loads.
-= アイテムはプレハブ名で表示されます。ゲームでは各アイテムに固有のスタック上限と品質があり、超えるとロード時に元に戻る場合があります。
 
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = アイテムはテンプレート名で表示されます。所持金、レベル、XPを変更してもセーブのみ更新され、セーブ一覧の概要は次回ゲームがセーブするときに更新されます。
@@ -12673,9 +12851,6 @@ The Steam version's save (a text key, then base64 of raw-deflated JSON; both han
 The Vigilante
 = The Vigilante
 
-The __RESUME__ file of a single-player or multiplayer slot. The inventory holds what the player carries; the game's own limit for each item is stored with it (Max amount, -1 for no limit).
-= シングルまたはマルチプレイのスロットの__RESUME__ファイルです。インベントリにはプレイヤーの所持品が入り、各アイテムのゲーム側の上限も一緒に保存されます(Max amount、-1は上限なし)。
-
 The character's name, level and location are shown as the game recorded them; the values below can be edited.
 = キャラクターの名前、レベル、場所はゲームが記録したまま表示されます。以下の値は編集できます。
 
@@ -12735,9 +12910,6 @@ The game's own story counters: quest stages, who has joined or died, what was sa
 
 The gameslot file in the game's save folder. Enchantment levels run 0 to 3. Gold is Will's gold; the banker's invested money is separate.
 = ゲームのセーブフォルダにあるgameslotファイルです。エンチャントレベルは0~3です。ゴールドはWillの所持金で、銀行家への投資額は別です。
-
-The inventory is empty.
-= インベントリは空です。
 
 The item list has no unused entries left.
 = アイテムリストに空きがありません。
@@ -28614,9 +28786,6 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set).
 = JC Dentonのゲーム画面：クレジット、スキルポイント、バイオ電気エネルギー、部位ごとの体力、弾薬、医療キットなどの所持数、スキルと強化のレベル（ゲームが省いた値は設定できません）。
 
-Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. The Unlocks panel adds every recipe, material, trophy and biome the game has to the character's lists.
-= プロフィールバージョン 33～47（現行のゲームバージョンを含む）で保存されたキャラクター用のゲーム画面。体力、スタミナ、スキル、アイテムのスタック（ゴールドは Coins）、品質と耐久度を編集でき、SHA-512 は書き直されます。「クラフト素材を最大に」ボタンは、所持している木材、石、鉱石、金属、毛皮などの通常素材をスタック上限まで増やし、ボスのドロップ、召喚アイテム、鍵の欠片はそのままにします。構造を認識できないキャラクターは読み取り専用で開きます。「解放」パネルは、ゲームにあるすべてのレシピ、素材、トロフィー、バイオームをキャラクターのリストに追加します。
-
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save
 = チャオガーデンのファイル用ゲーム画面：各チャオのレベルと全ステータス（スイム、フライ、ラン、パワー、スタミナ、ラック、インテリ）のポイント。ガーデンのチェックサムは書き直されます。メインセーブ（リング、エンブレム）はまだ編集できません。公開セーブで確認済み
 
@@ -28930,9 +29099,6 @@ Game screen: every faction's treasury, yours first, with a button to fill it. Th
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = ゲーム画面: フラッシュ内のすべてのファイルとそのコイン、各パーティメンバーのレベル、経験値、HP/PP、基本ステータス、アイテム、属性ごとの Djinn (キャラクターに与える、セットする、待機させる、取り上げる)。Golden Sun ではパスワードが The Lost Age に引き継ぐストーリー上の選択。チェックサムは正しく保たれます。
 
-Game screen: every item the player carries with its amount and the game's stored limit, with a Max crafting materials button that raises the plain materials to those limits. Only the amounts change; the rest of the save stays byte for byte. Checked on public saves
-= ゲーム画面: プレイヤーが所持しているすべてのアイテムの数量とゲームが保存している上限。通常素材をその上限まで引き上げる「クラフト素材を最大に」ボタン付き。変更されるのは数量だけで、セーブのそれ以外の部分はバイト単位でそのままです。公開セーブで確認済みですが
-
 Game screen: every party member's level, experience, attributes, skills and free points, and each inventory (rubles are the Money item). The save's gzip packing is opened and closed for you. Checked on a public save
 = ゲーム画面: すべてのパーティメンバーのレベル、経験値、能力値、スキル、未使用のポイント、および各インベントリ (ルーブルは Money アイテム)。セーブの gzip 圧縮は自動で展開され、再び圧縮されます。公開セーブで確認済みですが
 
@@ -29061,9 +29227,6 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves
 = ゲーム画面: ゴールド、Bei、シェフの炎、研究ポイントと信頼ポイント、すべての寿司食材のストック。セーブの XOR 暗号化は取り除かれ、保存時に元に戻されます。公開セーブで確認済みですが
-
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves) The Load menu's summary file (SaveGameInfo) is kept in step with the save. Fish, mineral and artifact collections can be edited too.
-= ゲーム画面: ゴールド、Qi Gems、Golden Walnuts、体力、エネルギー、スキル、農場の詳細。バックパック内の木材、石、繊維、粘土、鉱石、インゴット、モンスターのドロップ品を 999 まで増やす「クラフト素材を最大に」ボタン付きで、クエストアイテム、鉱物、遺物は変更しません。職業、習得済みレシピ、コミュニティセンターのバンドル、メールフラグも変更できます ロードメニューの概要ファイル（SaveGameInfo）もセーブに合わせて更新されます。 魚、鉱物、遺物のコレクションも編集できます。
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic).
 = ゲーム画面: プレイヤー (モジュールの .sav。player.bic も連動して更新) または保管庫キャラクター (.bic) のゴールド、経験値、能力値、ヒットポイント、属性、スキル、アイテムのスタック数。
@@ -29585,9 +29748,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again. Checked on public saves
 = ゲーム画面: ゼニー、アンロック可能なすべてのキャラクターとフォーム、すべての Z アイテムとドラゴンボールの数 (Budokai Tenkaichi 2 と Sparking! NEO)。入手済みフラグとセーブのチェックサムは書き直されます。公開セーブで確認済みですが
 
-Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
-= PlayerStateSaveData.json (体力、スタミナ、水分、休息、筋力) と PlayerInventorySaveData.json (所持品を名前別に表示) のゲーム画面。丸太、棒、石、骨、布、ワイヤー、ロープ、葉、その他の素材をゲーム自身の携行上限まで増やす「クラフト素材を最大に」ボタン付き。セーブの文字列に含まれる JSON は開き、文字列として書き戻します。公開サンプルのセーブで確認済みですが
-
 Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console). Checked on a public sample save
 = セーブ自身のファイルごとのゲーム画面: Money.json (銀行残高、純資産、通算収益)、Rank.json (ランク、ティア、XP)、Time.json (日数、時刻)、Game.json (組織名、シード、コンソール)。公開サンプルのセーブで確認済みですが
 
@@ -29701,9 +29861,6 @@ PlayerSave<N>.sav (not the QuickSave and GameConfig files)
 
 PlayerSave_N.sav (with dated backups)
 = PlayerSave_N.sav (日付付きのバックアップ付き)
-
-PlayerStateSaveData.json, PlayerInventorySaveData.json (open one file at a time)
-= PlayerStateSaveData.json、PlayerInventorySaveData.json (1 ファイルずつ開きます)
 
 RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (the PC port's own names)
 = RDR2SAVE0.SAV、REDDEAD2HCOR0.SAV、RDR2ZOMBIESAVE0.SAV … (PC 版独自の名前)
@@ -29864,8 +30021,8 @@ game0.sav (game1.sav … one per slot)
 game_data.sav (one per slot folder, with caption.sav and the screenshot)
 = game_data.sav (スロットフォルダーごとに 1 つ。caption.sav とスクリーンショット付き)
 
-gameinfo.json (game mode)
-= gameinfo.json (ゲームモード)
+scene-objects.bin (the player), gameinfo.json (game mode)
+= scene-objects.bin (プレイヤー)、gameinfo.json (ゲームモード)
 
 gameplay slot files
 = ゲームプレイのスロットファイル
@@ -30967,9 +31124,6 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = まだ所持していないものも含め、すべての素材をゲームが表示する上限の999にします（クリア済みセーブでは多くが999です）。
-
-Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save
-= ゲーム画面: ユニット、ナナイト、クイックシルバー、そしてエクソスーツ、宇宙船、マルチツール、貨物船、保管コンテナの各インベントリ: スタックの数量、空き枠への原材料の追加、最大クラフト素材ボタン(各スタックに保存されている上限まで)、テクノロジーの修理と充電。セーブのLZ4ブロックを展開し、難読化されたキーを名前で表示して再び圧縮し、隣のmf_ファイルも合わせて更新します。公開セーブで確認済み
 
 Nanites
 = ナナイト
@@ -36894,6 +37048,18 @@ New Game+ cycle
 
 # src/game_ui/nms.rs
 
+Add item:
+= アイテムを追加:
+
+Unlock every slot
+= 全スロットを解放
+
+Unlocks the slots still missing from this inventory's grid.
+= このインベントリのマス目でまだ使えないスロットを解放します。
+
+Game screen: units, nanites and quicksilver, the class of every starship, multi-tool and freighter, and every inventory: stack amounts, raw materials, crafted products and trade goods added to empty slots, slots unlocked, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The mf_ file beside the save is made to agree
+= ゲーム画面: ユニット、ナノマシン、水銀、すべての宇宙船・マルチツール・貨物船のクラス、全インベントリの個数、空きスロットへの原料・製品・交易品の追加、スロットの解放、クラフト素材を最大にするボタン (各スタックに保存された上限まで)、テクノロジーの修理と充填。セーブと並ぶ mf_ ファイルも合わせて更新します
+
 Repair and recharge technology
 = テクノロジーを修理して充電
 
@@ -37831,6 +37997,12 @@ The New Game+ cycle sets how strong enemies are the next time you load the game;
 
 # src/game_ui/stardew.rs
 
+Tool level
+= 道具レベル
+
+Iridium
+= イリジウム
+
 Collections
 = コレクション
 
@@ -38380,9 +38552,6 @@ Material
 
 Stack size
 = スタック上限
-
-Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves
-= ゲーム画面: インベントリとすべての保管コンテナ内のアイテム（数はスタック上限まで、クラフト素材を最大に対応）、次元保管庫、アンロック済みのマイルストーン、MAMリサーチ、代替レシピ、AWESOMEショップでの購入、拾ったパワースラッグ。Update 6から1.2までのセーブに対応。公開セーブで確認済み
 
 # Kingdom Come: Deliverance II
 Melee weapons
@@ -40763,9 +40932,6 @@ Set how many of each decoration the hunter owns, or add one that isn't there yet
 The item box has no free slot left.
 = アイテムボックスに空きがありません。
 
-Puts one of this item in the box. Set the count in the list afterwards.
-= このアイテムを1個ボックスに入れます。個数はその後リストで設定してください。
-
 Sunbreak items can be added once the save has a Master Rank.
 = サンブレイクのアイテムは、セーブにマスターランクがあれば追加できます。
 
@@ -42809,6 +42975,65 @@ Genderless
 Alolan
 = アローラ
 
+Blocking
+= 防御
+
+Blood Magic
+= 血魔法
+
+Clubs
+= 棍棒
+
+Elemental Magic
+= 元素魔法
+
+Jump
+= ジャンプ
+
+Knives
+= ナイフ
+
+Pickaxes
+= ツルハシ
+
+Ride
+= 騎乗
+
+Spears
+= 槍
+
+Wood Cutting
+= 伐採
+
+Row {0}, column {1}
+= {0}行{1}列
+
+up to {0}
+= 最大 {0}
+
+Undo this slot
+= この枠を元に戻す
+
+Upgrade all gear
+= 装備をすべて強化
+
+Raises every tool, weapon, shield and armour piece in the inventory to its highest quality and repairs it.
+= インベントリの道具、武器、盾、防具をすべて最高品質にして修理します。
+
+All gear is at its highest quality.
+= 装備はすべて最高品質です。
+
+Sets every tool, weapon, shield and armour piece in the inventory to the full durability of its quality.
+= インベントリの道具、武器、盾、防具の耐久度を、その品質の最大値に戻します。
+
+Forsaken power
+= 見捨てられし者の力
+
+Hair
+= 髪型
+
+Beard
+= ひげ
 A number is how many copies you own. Cards you don't have yet can be added, one copy each.
 = 数字は所持枚数です。持っていないカードは1枚ずつ追加できます。
 
@@ -43225,9 +43450,6 @@ Very large amounts can overflow the game's own limit and wrap around to a negati
 
 Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
 = Anno 1800のセーブ：コインを読み取るためにゲームデータを展開し、保存時に再圧縮します。大きなセーブでは数秒かかります。
-
-Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
-= 所持品の個数のみ表示します。セーブの他の部分はそのまま保持されます。最大数が-1の場合、ゲームに上限はありません。
 
 Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
 = アークの資源とテックプリーストのレベルのみ表示します。Meta.savの他の部分はそのまま保持されます。SaveState.sav（このファイルのチェックサム）は保存時に更新されます。
