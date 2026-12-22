@@ -889,6 +889,29 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}：已用 {1}/{2} 点
 
+# src/game_ui/raft.rs
+
+Learn every recipe
+= 学会所有配方
+
+Learns every recipe the research table can teach. Recipes from blueprints still have to be found.
+= 学会研究台能教的所有配方。来自蓝图的配方仍需自己寻找。
+
+Recipes to learn
+= 待学习的配方
+
+Tick the ones to learn. No materials are used up.
+= 勾选要学会的配方，不消耗材料。
+
+Game screen: a world's day, time, weather and game mode, the items in every storage box, with more added by name, and the recipes left to learn. The player file has health, hunger, thirst, hotbar and inventory in every world. Both have a Max crafting materials button
+= 游戏界面：世界的天数、时间、天气和游戏模式，每个储物箱中的物品（可按名称添加），以及尚未学会的配方。玩家文件包含每个世界中的生命、饥饿、口渴、快捷栏和物品栏。两者都有制作材料加满按钮
+
+A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World. Day, time, weather and game mode, the items in every storage box, and the recipes learned and left to learn. Close the game first.
+= 来自 AppData\LocalLow\Redbeet Interactive\Raft\User\<id>\World 的世界 .rgd。天数、时间、天气和游戏模式，每个储物箱中的物品，以及已学会和待学习的配方。请先关闭游戏。
+
+Game screen: every character's hours survived, kills and weight, needs, the health and wounds of each body part, all skills, and traits to add or remove, with buttons to heal fully and raise every skill to level 10. Dead characters can be brought back. For players.db (Build 42)
+= 游戏界面：每个角色的存活时间、击杀数和体重，各项需求，每个身体部位的生命和伤口，所有技能，以及可添加或移除的特质，并有完全治疗和将所有技能升到 10 级的按钮。死亡的角色可以复活。适用于 players.db（Build 42）
+
 # src/game_ui/zomboid.rs
 
 Infected wound
@@ -25104,9 +25127,6 @@ Fall
 Pride
 = Pride
 
-A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World (.NET BinaryFormatter, read and written in place). Day, time played, time of day, weather, game mode, the amounts in every storage box and the learned and researched items. Close the game first.
-= AppData\LocalLow\Redbeet Interactive\Raft\User\<id>\World 中的世界 .rgd(.NET BinaryFormatter,就地读写)。天数、游戏时间、时间、天气、游戏模式、每个储物箱中的数量，以及已学习和已研究的物品。请先关闭游戏。
-
 Time played
 = 游戏时间
 
@@ -30376,9 +30396,6 @@ Game screen: the builder's level, experience, hit points, attack and defence, th
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = 游戏界面：商队的声望、补给、士气和数量，以及每位英雄的等级、击杀数和属性加成的表格。已在公开存档上检查
 
-Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing. The player screen was checked on a real save
-= 游戏界面：某个世界（.rgd）的天数、游玩时间、一天中的时间、天气和无线电塔标志。游戏模式、每个储物箱中每个堆叠的数量(带“最大制作材料”按钮),以及已学习和已研究的物品。.NET BinaryFormatter，就地读写；该世界的其他所有数值可在树状视图中编辑。已在公开存档上检查，尚未在游戏中测试 另有一个玩家文件界面(Player 文件夹中的 RGD_Users.rgd):每个世界中的生命、饥饿和口渴，以及按物品名称显示的快捷栏和背包，并带有“Max crafting materials”按钮。玩家界面已在真实存档上检查。
-
 Game screen: the difficulty rank points, New Game+ count and game time, every item and currency by its game code with its quantity, each weapon's level and unlock, and the perks. Items, weapons and perks use the game's codes because its text files aren't read. Checked on real saves and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = 游戏界面：难度等级点数、New Game+ 次数和游戏时间，每件物品和货币（按游戏代码）及其数量，每件武器的等级和解锁状态，以及特技。物品、武器和特技使用游戏代码，因为不会读取其文本文件。已在真实存档和游戏中检查。请先关闭游戏并为其关闭 Steam 云存档，否则 Steam 可能会恢复旧存档
 
@@ -32546,9 +32563,6 @@ Boredom
 
 Food sickness
 = 食物中毒
-
-Game screen: every character's hours survived, kills, weight and whether they are dead, hunger, thirst, tiredness and the other needs, pain, sickness and infection, the health of each body part, and every skill's level and experience, from players.db (Build 42). Checked on a public save
-= 游戏界面:每个角色的存活小时数、击杀数、体重和是否死亡，饥饿、口渴、疲劳等需求，疼痛、疾病和感染，各身体部位的健康，以及每项技能的等级和经验(来自 players.db,Build 42)。已在公开存档上检查
 
 Groin
 = 腹股沟

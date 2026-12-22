@@ -889,6 +889,29 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0} : {1} points utilisés sur {2}
 
+# src/game_ui/raft.rs
+
+Learn every recipe
+= Apprendre toutes les recettes
+
+Learns every recipe the research table can teach. Recipes from blueprints still have to be found.
+= Apprend toutes les recettes de la table de recherche. Celles des plans restent à trouver.
+
+Recipes to learn
+= Recettes à apprendre
+
+Tick the ones to learn. No materials are used up.
+= Cochez celles à apprendre. Aucun matériau n'est utilisé.
+
+Game screen: a world's day, time, weather and game mode, the items in every storage box, with more added by name, and the recipes left to learn. The player file has health, hunger, thirst, hotbar and inventory in every world. Both have a Max crafting materials button
+= Écran du jeu : jour, heure, météo et mode de jeu d'un monde, objets de chaque coffre de stockage, avec ajout par nom, et recettes restant à apprendre. Le fichier du joueur contient la santé, la faim, la soif, la barre rapide et l'inventaire dans chaque monde. Les deux ont un bouton pour remplir les matériaux d'artisanat
+
+A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World. Day, time, weather and game mode, the items in every storage box, and the recipes learned and left to learn. Close the game first.
+= Un .rgd de monde dans AppData\LocalLow\Redbeet Interactive\Raft\User\<id>\World. Jour, heure, météo et mode de jeu, objets de chaque coffre de stockage, recettes apprises et à apprendre. Fermez d'abord le jeu.
+
+Game screen: every character's hours survived, kills and weight, needs, the health and wounds of each body part, all skills, and traits to add or remove, with buttons to heal fully and raise every skill to level 10. Dead characters can be brought back. For players.db (Build 42)
+= Écran du jeu : heures de survie, victimes et poids de chaque personnage, besoins, santé et blessures de chaque partie du corps, toutes les compétences et des traits à ajouter ou retirer, avec des boutons pour tout soigner et monter chaque compétence au niveau 10. Les personnages morts peuvent revenir. Pour players.db (Build 42)
+
 # src/game_ui/zomboid.rs
 
 Infected wound
@@ -25111,9 +25134,6 @@ Fall
 Pride
 = Pride
 
-A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World (.NET BinaryFormatter, read and written in place). Day, time played, time of day, weather, game mode, the amounts in every storage box and the learned and researched items. Close the game first.
-= Un .rgd de monde depuis AppData\LocalLow\Redbeet Interactive\Raft\User\<id>\World (.NET BinaryFormatter, lu et écrit sur place). Jour, temps de jeu, heure, météo, mode de jeu, les quantités de chaque coffre et les objets appris et recherchés. Fermez d'abord le jeu.
-
 Time played
 = Temps de jeu
 
@@ -30380,9 +30400,6 @@ Game screen: the builder's level, experience, hit points, attack and defence, th
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = Écran de jeu : renommée, provisions, moral et effectifs de la caravane, et un tableau du rang, des victimes et des bonus de stats de chaque héros. Vérifié sur une sauvegarde publique
 
-Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing. The player screen was checked on a real save
-= Écran de jeu : jour, temps joué, heure du jour, météo et indicateur de la tour radio d'un monde (.rgd). le mode de jeu, la quantité de chaque pile de chaque coffre (avec Max matériaux d'artisanat) et les objets appris et recherchés. BinaryFormatter .NET, lu et écrit sur place ; toutes les autres valeurs du monde s'ouvrent pour modification dans l'Arbre. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu Un second écran pour le fichier du joueur (RGD_Users.rgd, dans le dossier Player) : santé, faim et soif, et barre rapide et inventaire par nom d’objet dans chaque monde, avec « Max crafting materials ». L’écran du joueur a été vérifié sur une vraie sauvegarde.
-
 Game screen: the difficulty rank points, New Game+ count and game time, every item and currency by its game code with its quantity, each weapon's level and unlock, and the perks. Items, weapons and perks use the game's codes because its text files aren't read. Checked on real saves and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = Écran de jeu : points de rang de difficulté, nombre de New Game+ et temps de jeu, chaque objet et monnaie par son code de jeu avec sa quantité, niveau et déblocage de chaque arme, et avantages. Les objets, armes et avantages utilisent les codes du jeu car ses fichiers texte ne sont pas lus. Vérifié sur de vraies sauvegardes et dans le jeu. Fermez d'abord le jeu et désactivez-lui Steam Cloud, sinon Steam risque de ramener l'ancienne sauvegarde
 
@@ -32553,9 +32570,6 @@ Boredom
 
 Food sickness
 = Intoxication alimentaire
-
-Game screen: every character's hours survived, kills, weight and whether they are dead, hunger, thirst, tiredness and the other needs, pain, sickness and infection, the health of each body part, and every skill's level and experience, from players.db (Build 42). Checked on a public save
-= Écran de jeu : heures survécues, victimes, poids et état de mort de chaque personnage, faim, soif, fatigue et les autres besoins, douleur, maladie et infection, la santé de chaque partie du corps, et le niveau et l'expérience de chaque compétence, depuis players.db (Build 42). Vérifié sur une sauvegarde publique
 
 Groin
 = Aine

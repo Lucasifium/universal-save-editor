@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Raft: add items to storage boxes by name, and learn the research table's recipes.
 - Project Zomboid: add or remove traits by name, heal wounds, cure the zombie infection, raise any skill, and bring dead characters back.
 - Core Keeper: click a slot to add, swap or remove any item by name. Skill levels, talents, worn gear, and buttons to repair everything and max your materials.
 - ARK: Survival Evolved: new screen for worlds and characters. Set stat levels, tamed creatures' levels and imprint, item stacks in every box, add items by name, and learn engrams.

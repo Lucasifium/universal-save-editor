@@ -889,6 +889,29 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2} puandan {1} kullanıldı
 
+# src/game_ui/raft.rs
+
+Learn every recipe
+= Tüm tarifleri öğren
+
+Learns every recipe the research table can teach. Recipes from blueprints still have to be found.
+= Araştırma masasının öğretebildiği tüm tarifleri öğretir. Planlardan gelen tarifleri yine bulman gerekir.
+
+Recipes to learn
+= Öğrenilecek tarifler
+
+Tick the ones to learn. No materials are used up.
+= Öğrenilecekleri işaretle. Malzeme harcanmaz.
+
+Game screen: a world's day, time, weather and game mode, the items in every storage box, with more added by name, and the recipes left to learn. The player file has health, hunger, thirst, hotbar and inventory in every world. Both have a Max crafting materials button
+= Oyun ekranı: bir dünyanın günü, saati, hava durumu ve oyun modu, adıyla yenileri eklenebilen tüm depo kutularındaki eşyalar ve öğrenilecek tarifler. Oyuncu dosyasında her dünyadaki sağlık, açlık, susuzluk, hızlı erişim çubuğu ve envanter bulunur. İkisinde de üretim malzemelerini en üste çıkaran bir düğme var
+
+A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World. Day, time, weather and game mode, the items in every storage box, and the recipes learned and left to learn. Close the game first.
+= AppData\LocalLow\Redbeet Interactive\Raft\User\<id>\World içindeki bir dünya .rgd dosyası. Gün, saat, hava durumu ve oyun modu, tüm depo kutularındaki eşyalar, öğrenilmiş ve öğrenilecek tarifler. Önce oyunu kapat.
+
+Game screen: every character's hours survived, kills and weight, needs, the health and wounds of each body part, all skills, and traits to add or remove, with buttons to heal fully and raise every skill to level 10. Dead characters can be brought back. For players.db (Build 42)
+= Oyun ekranı: her karakterin hayatta kaldığı saatler, öldürmeleri ve kilosu, ihtiyaçları, her vücut bölgesinin sağlığı ve yaraları, tüm beceriler ve eklenip çıkarılabilen özellikler; tamamen iyileştiren ve her beceriyi 10. seviyeye çıkaran düğmelerle. Ölen karakterler geri getirilebilir. players.db için (Build 42)
+
 # src/game_ui/zomboid.rs
 
 Infected wound
@@ -25103,9 +25126,6 @@ Fall
 Pride
 = Pride
 
-A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World (.NET BinaryFormatter, read and written in place). Day, time played, time of day, weather, game mode, the amounts in every storage box and the learned and researched items. Close the game first.
-= AppData\LocalLow\Redbeet Interactive\Raft\User\<id>\World içindeki bir dünya .rgd dosyası (.NET BinaryFormatter, yerinde okunur ve yazılır). Gün, oynama süresi, günün saati, hava durumu, oyun modu, her depolama sandığındaki miktarlar ile öğrenilen ve araştırılan eşyalar. Önce oyunu kapatın.
-
 Time played
 = Oynama süresi
 
@@ -30372,9 +30392,6 @@ Game screen: the builder's level, experience, hit points, attack and defence, th
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = Oyun ekranı: kervanın şöhreti, erzakı, morali ve sayıları ile her kahramanın derecesi, öldürmeleri ve istatistik bonuslarından oluşan bir tablo. Herkese açık bir kayıtta denetlendi
 
-Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing. The player screen was checked on a real save
-= Oyun ekranı: bir dünyanın (.rgd) günü, oynama süresi, günün saati, havası ve radyo kulesi bayrağı, oyun modu, her depo kutusundaki her yığının miktarı (Üretim malzemelerini en üste çıkar ile) ve öğrenilen ve araştırılan eşyalar. Oyuncu dosyası için ikinci bir ekran (RGD_Users.rgd, Player klasöründe): can, açlık ve susuzluk, ayrıca her dünyadaki hızlı erişim çubuğu ve envanter eşya adıyla, Üretim malzemelerini en üste çıkar ile. .NET BinaryFormatter, yerinde okunur ve yazılır; diğer tüm değerler Ağaç'ta düzenlemek için açılır. Oyuncu ekranı gerçek bir kayıtta denetlendi
-
 Game screen: the difficulty rank points, New Game+ count and game time, every item and currency by its game code with its quantity, each weapon's level and unlock, and the perks. Items, weapons and perks use the game's codes because its text files aren't read. Checked on real saves and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = Oyun ekranı: zorluk derecesi puanları, New Game+ sayısı ve oyun süresi, her eşya ve para birimi oyun koduyla ve miktarıyla, her silahın seviyesi ve kilidi ile avantajlar. Eşyalar, silahlar ve avantajlar oyunun kodlarını kullanır çünkü oyunun metin dosyaları okunmaz. Gerçek kayıtlarda ve oyunda denetlendi. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın, yoksa Steam eski kaydı geri getirebilir
 
@@ -32545,9 +32562,6 @@ Boredom
 
 Food sickness
 = Gıda zehirlenmesi
-
-Game screen: every character's hours survived, kills, weight and whether they are dead, hunger, thirst, tiredness and the other needs, pain, sickness and infection, the health of each body part, and every skill's level and experience, from players.db (Build 42). Checked on a public save
-= Oyun ekranı: players.db'den (Build 42) her karakterin hayatta kalma saatleri, öldürmeleri, ağırlığı ve ölü olup olmadığı, açlık, susuzluk, yorgunluk ve diğer ihtiyaçlar, acı, hastalık ve enfeksiyon, her vücut bölümünün sağlığı ve her becerinin seviyesi ile deneyimi. Herkese açık bir kayıtta denendi
 
 Groin
 = Kasık

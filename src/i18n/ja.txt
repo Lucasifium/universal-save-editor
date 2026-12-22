@@ -889,6 +889,29 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2}ポイント中{1}使用
 
+# src/game_ui/raft.rs
+
+Learn every recipe
+= すべてのレシピを習得
+
+Learns every recipe the research table can teach. Recipes from blueprints still have to be found.
+= 研究テーブルで習得できるレシピをすべて習得します。設計図のレシピは自分で見つける必要があります。
+
+Recipes to learn
+= 未習得のレシピ
+
+Tick the ones to learn. No materials are used up.
+= 習得するものにチェックを入れてください。素材は消費しません。
+
+Game screen: a world's day, time, weather and game mode, the items in every storage box, with more added by name, and the recipes left to learn. The player file has health, hunger, thirst, hotbar and inventory in every world. Both have a Max crafting materials button
+= ゲーム画面: ワールドの日数、時刻、天気、ゲームモード、すべての収納箱のアイテム（名前で追加可能）、未習得のレシピ。プレイヤーファイルでは、各ワールドの体力、空腹、喉の渇き、ホットバー、インベントリを編集できます。どちらにもクラフト素材を最大にするボタンがあります
+
+A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World. Day, time, weather and game mode, the items in every storage box, and the recipes learned and left to learn. Close the game first.
+= AppData\LocalLow\Redbeet Interactive\Raft\User\<id>\World にあるワールドの .rgd。日数、時刻、天気、ゲームモード、すべての収納箱のアイテム、習得済みと未習得のレシピ。先にゲームを終了してください。
+
+Game screen: every character's hours survived, kills and weight, needs, the health and wounds of each body part, all skills, and traits to add or remove, with buttons to heal fully and raise every skill to level 10. Dead characters can be brought back. For players.db (Build 42)
+= ゲーム画面: 各キャラクターの生存時間、キル数、体重、欲求、部位ごとの体力と傷、すべてのスキル、追加や削除ができる特性。完全に治療するボタンと全スキルをレベル10にするボタンがあります。死亡したキャラクターの復活もできます。players.db（Build 42）用
+
 # src/game_ui/zomboid.rs
 
 Infected wound
@@ -25098,9 +25121,6 @@ Fall
 Pride
 = Pride
 
-A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World (.NET BinaryFormatter, read and written in place). Day, time played, time of day, weather, game mode, the amounts in every storage box and the learned and researched items. Close the game first.
-= AppData\LocalLow\Redbeet Interactive\Raft\User\<id>\World のワールド .rgd(.NET BinaryFormatter、その場で読み書き)。日数、プレイ時間、時刻、天候、ゲームモード、各ストレージの数量、習得済みと研究済みのアイテム。先にゲームを閉じてください。
-
 Time played
 = プレイ時間
 
@@ -30370,9 +30390,6 @@ Game screen: the builder's level, experience, hit points, attack and defence, th
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses. Checked on a public save
 = ゲーム画面: キャラバンの名声、物資、士気、人数、および各ヒーローのランク、撃破数、ステータスボーナスの表。公開セーブで確認済みですが
 
-Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing. The player screen was checked on a real save
-= ゲーム画面: ワールド (.rgd) の日数、プレイ時間、時刻、天気、ラジオ塔のフラグ。ゲームモード、各ストレージの全スタックの数量(クラフト素材を最大にするボタン付き)、習得済みと研究済みのアイテム。.NET BinaryFormatter で、その場で読み書きします。ワールドのその他すべての値はツリー編集で開きます。公開セーブで確認済みですが、ゲームではまだ試していません プレイヤーファイル(Player フォルダの RGD_Users.rgd)用の2つ目の画面で、各ワールドの体力・空腹・喉の渇き、ホットバーとインベントリをアイテム名で表示し、「Max crafting materials」ボタンもあります。プレイヤー画面は実際のセーブで確認済みです。
-
 Game screen: the difficulty rank points, New Game+ count and game time, every item and currency by its game code with its quantity, each weapon's level and unlock, and the perks. Items, weapons and perks use the game's codes because its text files aren't read. Checked on real saves and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = ゲーム画面: 難易度ランクポイント、New Game+ の回数、ゲーム時間、すべてのアイテムと通貨 (ゲーム内コード別、数量付き)、各武器のレベルとアンロック、パーク。ゲームのテキストファイルは読み込まないため、アイテム、武器、パークはゲームのコードで表示されます。実際のセーブとゲームで確認済みです。先にゲームを終了し、そのゲームの Steam Cloud をオフにしてください。そうしないと Steam が古いセーブを戻すことがあります
 
@@ -32540,9 +32557,6 @@ Boredom
 
 Food sickness
 = 食あたり
-
-Game screen: every character's hours survived, kills, weight and whether they are dead, hunger, thirst, tiredness and the other needs, pain, sickness and infection, the health of each body part, and every skill's level and experience, from players.db (Build 42). Checked on a public save
-= ゲーム画面:各キャラクターの生存時間、撃破数、体重、死亡の有無、空腹・喉の渇き・疲労などの欲求、痛み・病気・感染、体の各部位の体力、各スキルのレベルと経験値(players.db、Build 42)。公開セーブで確認済み
 
 Groin
 = 股間

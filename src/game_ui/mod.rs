@@ -642,8 +642,13 @@ pub fn quick_button(ui: &Ui, label: impl AsRef<str>, tip: impl AsRef<str>) -> bo
 /// what was added so far. The save lists its free slots under `/New items` by number, each a
 /// choice of item with "Empty" first.
 pub fn add_to_slots(ui: &mut Ui, cx: &mut GameCtx, id: &str) {
+    add_to_slots_of(ui, cx, id, "/New items");
+}
+
+/// The same for free slots listed under `base` (one storage box of many).
+pub fn add_to_slots_of(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str) {
     let number = |p: &String| p.rsplit('/').next().and_then(|n| n.parse::<u32>().ok());
-    let slots: Vec<String> = cx.get("/New items").and_then(Value::as_object).map(|m| m.keys().map(|k| format!("/New items/{k}")).collect()).unwrap_or_default();
+    let slots: Vec<String> = cx.get(base).and_then(Value::as_object).map(|m| m.keys().map(|k| format!("{base}/{k}")).collect()).unwrap_or_default();
     let (used, mut open): (Vec<String>, Vec<String>) = slots.into_iter().partition(|p| cx.text(p).is_some_and(|t| t != "Empty"));
     open.sort_by_key(number);
     ui.label(trf("{0} free slots", &[&open.len()]));
