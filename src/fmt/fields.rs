@@ -760,6 +760,7 @@ impl<'a> Builder<'a> {
     pub fn bits(&mut self, path: &[&str], at: usize, kind: Kind, shift: u32, width: u32, bias: i64, lo: i64, hi: i64) -> Option<Value> {
         let raw = read(self.d, at, kind, self.big_endian)?.as_u64()?;
         let shown = Value::from(((raw >> shift) & ((1u64 << width) - 1)) as i64 + bias);
+        let hi = hi.min(((1u64 << width) - 1) as i64 + bias);
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
         self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: Some((lo, hi)), names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: None, bits: Some((shift, width, bias)), moves: false, follows: false });
