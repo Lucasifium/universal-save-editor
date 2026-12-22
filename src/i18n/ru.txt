@@ -1864,8 +1864,8 @@ Adoption experience
 Adoption rank
 = Ранг пристройства
 
-Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health and the ammo of every weapon. Close the game first.
-= Autosave_Classic.sav из AppData\Local\PostalREDUX\Saved\SaveGames. Здоровье и патроны каждого оружия. Сначала закройте игру.
+Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health, armor and the ammo of every weapon. Close the game first.
+= Autosave_Classic.sav из AppData\Local\PostalREDUX\Saved\SaveGames. Здоровье, броня и патроны каждого оружия. Сначала закройте игру.
 
 Badge points
 = Очки значков
@@ -1984,8 +1984,8 @@ Game screen: the bike upgrades of every rider and challenge stars
 Game screen: the day, the time, strength, hunger, hydration, proteins and vegetables
 = Экран игры: день, время, сила, голод, вода, белки и овощи
 
-Game_0.sav (one file per slot) from AppData\\Local\\MR4\\Saved\\SaveGames. The bike upgrades of every rider and challenge stars. Close the game first.
-= Game_0.sav (по файлу на слот) из AppData\Local\MR4\Saved\SaveGames. Улучшения мотоциклов каждого гонщика и звёзды испытаний. Сначала закройте игру.
+Game_0.sav (one file per slot) from AppData\\Local\\MR4\\Saved\\SaveGames. The bike upgrades of every rider, challenge stars, skills, tricks and tracks. Close the game first.
+= Game_0.sav (по файлу на слот) из AppData\Local\MR4\Saved\SaveGames. Улучшения мотоциклов каждого гонщика, звёзды испытаний, навыки, трюки и трассы. Сначала закройте игру.
 
 Gears
 = Шестерни
@@ -2032,8 +2032,8 @@ PlayerProfile.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Historic mode
 PlayerProfile.sav from AppData\\Local\\ride3\\Saved\\SaveGames. Credits, experience and events won. Close the game first.
 = PlayerProfile.sav из AppData\Local\ride3\Saved\SaveGames. Кредиты, опыт и выигранные события. Сначала закройте игру.
 
-PlayerProfile.sav from AppData\\Local\\ride4\\Saved\\SaveGames. Credits and experience. Close the game first.
-= PlayerProfile.sav из AppData\Local\ride4\Saved\SaveGames. Кредиты и опыт. Сначала закройте игру.
+PlayerProfile.sav from AppData\\Local\\ride4\\Saved\\SaveGames. Credits, experience and manufacturer affinity. Close the game first.
+= PlayerProfile.sav из AppData\Local\ride4\Saved\SaveGames. Кредиты, опыт и близость с производителями. Сначала закройте игру.
 
 PlayerProfile.sav from AppData\\Local\\supercross2\\Saved\\SaveGames. Credits and prestige. Close the game first.
 = PlayerProfile.sav из AppData\Local\supercross2\Saved\SaveGames. Кредиты и престиж. Сначала закройте игру.
@@ -2083,8 +2083,8 @@ Secret areas
 Shift
 = Смена
 
-SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps and totals. Close the game first.
-= SixInchesSave1.sav (по файлу на слот) из AppData\Local\SupralandSIU\Saved\SaveGames. Монеты, здоровье, характеристики меча, прыжки и итоги. Сначала закройте игру.
+SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps, abilities and totals. Close the game first.
+= SixInchesSave1.sav (по файлу на слот) из AppData\Local\SupralandSIU\Saved\SaveGames. Монеты, здоровье, характеристики меча, прыжки, способности и итоги. Сначала закройте игру.
 
 Speeding tickets
 = Штрафы за скорость
@@ -2107,8 +2107,8 @@ Voodoo dolls
 Weapons picked up
 = Подобрано оружия
 
-gamesaveslot_01.sav (one file per slot) from AppData\\Local\\The_Dark_Occult\\Saved\\SaveGames. Talismans, voodoo dolls and crow eyes. Close the game first.
-= gamesaveslot_01.sav (по файлу на слот) из AppData\Local\The_Dark_Occult\Saved\SaveGames. Талисманы, куклы вуду и вороньи глаза. Сначала закройте игру.
+gamesaveslot_01.sav (one file per slot) from AppData\\Local\\The_Dark_Occult\\Saved\\SaveGames. Talismans, voodoo dolls, crow eyes and the flashlight battery. Close the game first.
+= gamesaveslot_01.sav (по файлу на слот) из AppData\Local\The_Dark_Occult\Saved\SaveGames. Талисманы, куклы вуду, вороньи глаза и батарея фонарика. Сначала закройте игру.
 
 global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechanic Simulator 2015\\profile1. Money, experience and totals. Close the game first.
 = global (по файлу на профиль) из AppData\LocalLow\Red Dot Games\Car Mechanic Simulator 2015\profile1. Деньги, опыт и итоги. Сначала закройте игру.
@@ -2116,8 +2116,8 @@ global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechani
 profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
 = profiles2.json из AppData\Local\Quadriga Games\Police Force 2. Счёт, смена и одобрение каждого профиля. Сначала закройте игру.
 
-saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, strength, hunger, hydration, proteins and vegetables. Close the game first.
-= saveGame1.sav (по файлу на слот) из <папка игры>\Binaries\Win32. День, время, сила, голод, вода, белки и овощи. Сначала закройте игру.
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables. Close the game first.
+= saveGame1.sav (по файлу на слот) из <папка игры>\Binaries\Win32. День, время, здоровье, сила, голод, вода, белки и овощи. Сначала закройте игру.
 
 savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
 = savedata.json из AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves. Очки способностей, уровни способностей и пристройство питомцев. Сначала закройте игру.
@@ -2379,8 +2379,8 @@ pfSaveData from AppData\\LocalLow\\titolovesyou\\PIGFACE. Money, parts, kills an
 Game screen: shiny objects, golden spatulas, socks and health
 = Экран игры: блестяшки, золотые лопатки, носки и здоровье
 
-Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks and health. Close the game first.
-= Slot1.sav (по файлу на слот) из AppData\Local\Pineapple\Saved\SaveGames. Блестяшки, золотые лопатки, носки и здоровье. Сначала закройте игру.
+Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks, health and which worlds are open. Close the game first.
+= Slot1.sav (по файлу на слот) из AppData\Local\Pineapple\Saved\SaveGames. Блестяшки, золотые лопатки, носки, здоровье и открытые миры. Сначала закройте игру.
 
 Game screen: jelly, gold doubloons and maximum health
 = Экран игры: желе, золотые дублоны и максимальное здоровье
@@ -2415,8 +2415,8 @@ saveslot_<id>.dat (one file per slot) from AppData\\LocalLow\\Breadcrumbs\\Yaga\
 Game screen: carrots, radishes and power cells
 = Экран игры: морковь, редис и энергоячейки
 
-Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes and power cells. Close the game first.
-= Slot 1 - Gold.sav (по файлу на слот) из AppData\Local\MailMole\Saved\SaveGames. Морковь, редис и энергоячейки. Сначала закройте игру.
+Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes, power cells, the worlds, race times and the outfits you own. Close the game first.
+= Slot 1 - Gold.sav (по файлу на слот) из AppData\Local\MailMole\Saved\SaveGames. Морковь, редис, энергоячейки, миры, время гонок и ваши наряды. Сначала закройте игру.
 
 Game screen: lives, campaign score and every statistic
 = Экран игры: жизни, счёт кампании и вся статистика
@@ -2672,8 +2672,8 @@ SaveGame.sav from AppData\\LocalLow\\Awesome Games Studio\\Fury Unleashed. Hero 
 SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina and spirit slots. Close the game first.
 = SaveGame1.sav (по файлу на слот) из AppData\Local\Blue Fire\Saved\SaveGames. Руда, здоровье, выносливость и ячейки духов. Сначала закройте игру.
 
-SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans and Mini-Qwasas. Close the game first.
-= SaveGame1_EE.sav (по файлу на слот) из AppData\Local\NoStraightRoads\Saved\SaveGames. Фанаты и мини-квасы. Сначала закройте игру.
+SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans, Mini-Qwasas, stickers and high scores. Close the game first.
+= SaveGame1_EE.sav (по файлу на слот) из AppData\Local\NoStraightRoads\Saved\SaveGames. Фанаты, мини-квасы, наклейки и рекорды. Сначала закройте игру.
 
 SaveSlotIndex1.sav (one file per slot) from AppData\\Local\\SW3\\Saved\\SaveGames. Health and the ammunition of every weapon. Close the game first.
 = SaveSlotIndex1.sav (по файлу на слот) из AppData\Local\SW3\Saved\SaveGames. Здоровье и боеприпасы каждого оружия. Сначала закройте игру.
@@ -2720,8 +2720,8 @@ autosave.sav from AppData\\LocalLow\\Antab Studio\\Foreclosed. Upgrade points, l
 profile_1.sav (one file per profile) from AppData\\Local\\DevilsHuntUnreal\\Saved\\SaveGames. Souls and fury. Close the game first.
 = profile_1.sav (по файлу на профиль) из AppData\Local\DevilsHuntUnreal\Saved\SaveGames. Души и ярость. Сначала закройте игру.
 
-save1.json (one file per slot) from AppData\\LocalLow\\SpiffyBit\\Scrapnaut\\Saves. Health, hunger, oxygen and the points to spend. Close the game first.
-= save1.json (по файлу на слот) из AppData\LocalLow\SpiffyBit\Scrapnaut\Saves. Здоровье, голод, кислород и нераспределённые очки. Сначала закройте игру.
+save1.json (one file per slot) from AppData\\LocalLow\\SpiffyBit\\Scrapnaut\\Saves. Health, hunger, oxygen, the day and the points to spend. Close the game first.
+= save1.json (по файлу на слот) из AppData\LocalLow\SpiffyBit\Scrapnaut\Saves. Здоровье, голод, кислород, день и нераспределённые очки. Сначала закройте игру.
 
 saveA.sav (one file per slot) from <install folder>\\CastleOnTheCoast\\Saved\\SaveGames. Flower points and the star keys in the bag and found so far. Close the game first.
 = saveA.sav (по файлу на слот) из <install folder>\CastleOnTheCoast\Saved\SaveGames. Цветочные очки, звёздные ключи в сумке и найденные за всё время. Сначала закройте игру.
@@ -3588,8 +3588,8 @@ Officers and detectives
 Open houses completed
 = Проведено показов жилья
 
-PROFILE_0 (one file per profile) from AppData\\LocalLow\\PlayWay\\UltimateFishing. Money, level, experience, score and skill points. Rods, reels and bait stay in the Tree. Close the game first.
-= PROFILE_0 (по файлу на профиль) из AppData\LocalLow\PlayWay\UltimateFishing. Деньги, уровень, опыт, счёт и очки навыков. Удочки, катушки и наживка остаются в «Дереве». Сначала закройте игру.
+PROFILE_0 (one file per profile) from AppData\\LocalLow\\PlayWay\\UltimateFishing. Money, level, experience, score, skill points and bait. Rods and reels stay in the Tree. Close the game first.
+= PROFILE_0 (по файлу на профиль) из AppData\LocalLow\PlayWay\UltimateFishing. Деньги, уровень, опыт, счёт, очки навыков и наживка. Удочки и катушки остаются в «Дереве». Сначала закройте игру.
 
 Paper Pals
 = Paper Pals
@@ -48854,3 +48854,99 @@ Game screen: races, silver coins, bosses, trophies and keys of all three slots, 
 
 Skills learned
 = Изученные навыки
+
+Worlds
+= Миры
+
+Tracks
+= Трассы
+
+Crazy
+= Безумный
+
+Manufacturer affinity
+= Близость с производителями
+
+Double speed
+= Двойная скорость
+
+Force Cube
+= Силовой куб
+
+Grapple
+= Крюк
+
+Translocator
+= Транслокатор
+
+Fire gun
+= Огненная пушка
+
+Electricity gun
+= Электропушка
+
+Crouching
+= Приседание
+
+Higher jumps
+= Высокие прыжки
+
+Chest detector
+= Искатель сундуков
+
+Maggots
+= Опарыши
+
+Red worms
+= Красные черви
+
+Wax worms
+= Восковая моль
+
+Flies
+= Мухи
+
+Dragonflies
+= Стрекозы
+
+Grasshoppers
+= Кузнечики
+
+Bread
+= Хлеб
+
+Corn
+= Кукуруза
+
+Peas
+= Горох
+
+Cheese
+= Сыр
+
+Dough balls
+= Шарики из теста
+
+Semolina balls
+= Шарики из манки
+
+Artificial eggs
+= Искусственная икра
+
+Natural eggs
+= Натуральная икра
+
+Cut bait 1
+= Резка рыбы 1
+
+Cut bait 2
+= Резка рыбы 2
+
+Small young fish
+= Мелкий малёк
+
+Medium young fish
+= Средний малёк
+
+Large young fish
+= Крупный малёк
