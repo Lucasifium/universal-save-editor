@@ -55,7 +55,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (20)</summary>
+<summary><strong>B</strong> (21)</summary>
 
 | Game | Screen |
 |---|---|
@@ -78,6 +78,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Borderlands 4 | *Character*: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition, from each character's `.sav`. *Loot*: every piece of gear in the backpack, the lost loot machine and the bank (`profile.sav`), by kind (maker and type) and level. Change one item's level or all gear to the character's level (1 to 70), and copy the item code (`@Ug…`) or replace it with another. Parts and rolls stay as they are. |
 | Borderlands: The Pre-Sequel | *Vault Hunter*: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, backpack and bank SDUs, weapon slots and playthroughs completed. *Loot*: weapons, items and the bank, with each item's level (1 to 70, or all gear to the character's level at once). You can remove gear that isn't equipped, copy an item's BLOZ(…) gear code, and add gear from codes. |
 | Bravely Default II | *Party*: pg (money), the difficulty, each party member's level, experience, HP, MP, special ability points and stat raises, and how many of each item the party carries. |
+| Brotato | *Run*: characters, items and weapons unlocked by name, the highest Danger level of each character on each map, and the career records, from `save_v3.json`. With a run in progress, also its materials, level, HP, wave and stats. |
 | Bug Fables: The Everlasting Sapling | *Team Snakemouth*: berries, rank, experience, TP, MP, inventory and storage sizes, play time, and the HP, attack and defense of Vi, Kabbu and Leif, in `save0.dat` to `save2.dat` (PC). |
 
 </details>
@@ -129,6 +130,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Darksiders Genesis | *Horsemen*: souls, coins, keys, health potions, Strife's and War's powers, play time, and each horseman's wrath and health and wrath shards, from `SaveSlot_N.sav`. |
 | Darkwood | *Survivor*: level, experience, health, stamina and lives, karma, the day and workbench level, and every item in the backpack and hotbar by name and amount, from `sav.dat`. |
 | Dave the Diver | *Dave*: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. |
+| Dead Cells | *Progress*: the permanent runes and Boss Stem Cells, every blueprint by name (weapons, skills, mutations, aspects, outfits, heads and upgrades), the Legendary Forge, Boss Rush stages, gold for the next run, the outfit you wear and the statistics, from `user_0.dat`. A run in progress is left as it is. |
 | Dead Island | *Survivor*: money, level, maximum health and health, from `save_N.sav`. |
 | Dead Island: Riptide | *Survivor*: the same four values as Dead Island, from `save_N.sav`. |
 | Dead Rising | *Survivor*: Frank's level, PP, maximum health and skills, with buttons to learn every skill or reach level 50. |
@@ -447,7 +449,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Nioh 2 | *Samurai*: amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name, from `SAVEDATA.BIN`. Counts of consumables, smithing materials and ammunition can be set from 1 to 9,999. Tea sets and key items are listed. Weapons, armour, soul cores and accessories have an editable level, familiarity (up to the limit of their rarity) and effect values. Some effects are shown only. Edit offline only. |
 | Nioh 3 | *Samurai*: amrita, gold, the seven attributes, and every item by name, from `SAVEDATA.BIN`. Counts of carried and stored consumables and materials can be set from 1 to 9,999. Keys, texts and summoning seals are shown only, and weapons, armour, soul cores and accessories are listed with their level. The layouts of four game versions are recognised, but only the first has been confirmed. Edit offline only. |
 | No Man's Sky | *Currencies*: units, nanites and quicksilver. *Exosuit* (general, cargo and technology), *Starships* (each owned ship), *Multi-tools*, *Freighter* and *Storage* (every storage container and ingredient storage): the amount in every stack. **Add material** puts a new stack of a raw material in the first empty unlocked slot. A **Max crafting materials** button per inventory raises the raw materials you hold (elements, refined metals, plants) to the limit stored with each stack, and leaves story items, salvage and junk alone. **Repair and recharge technology** clears damage, finishes unfinished installs and fills charge. |
-| Noita | *Player*: gold, gold spent, health and maximum health (the game shows 25 times the stored value), from `player.xml`. *Wands* table: mana, mana charge speed, capacity, spells per cast, recharge time, cast delay, spread and shuffle of each wand, plus the uses left of each wand's spells. Spells can't be added or removed, and perks are in the Tree. |
+| Noita | *Health and gold*: gold, health and maximum health (the game shows 25 times the stored value), from `player.xml`. *Wands*: mana, charge speed, capacity, spells per cast, recharge time, cast delay, spread and shuffle of each wand, and its spells by name: swap a spell for another, set its uses, or make it always cast. *Spells in the bag* work the same way. *Flasks and pouches*: what each holds and how much. Spells can't be added to an empty slot, and perks are in the Tree. |
 | Nuclear Throne | *Mutants*: each mutant's runs, wins, deaths and kills, from `nuclearthrone.sav`. |
 
 </details>
@@ -511,7 +513,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (27)</summary>
+<summary><strong>R</strong> (28)</summary>
 
 | Game | Screen |
 |---|---|
@@ -535,6 +537,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Road Redemption | *Rider*: the permanent upgrade ranks (health, damage, armor, nitro, critical hits, XP and money gain, store prices, ammo, durability, jump jets), kills, wins and the XP carried over, from `N_N.save`. |
 | Roboquest | *Robot*: wrenches (and wrenches spent), the selected difficulty and class, the saved run's player level and the lifetime statistics (enemies destroyed, bosses taken down, damage dealt), from `RQProfile.sav`. |
 | Rogue Legacy | *Heir*: gold, health, mana, class, traits, spells, special item, bonus stats, bosses, progress and hours played, from `RogueLegacyPlayer.rcdat`. *Manor*: the level of every manor skill, limited to what the manor allows, from `RogueLegacyBP.rcdat`. |
+| Rogue Legacy 2 | *Heir*: gold, ore, aether and the gold in the Living Safe, the heir's name, class, weapon, talent, spell and both traits by name, New Game Plus and the house rules, from `Player.rc2dat`. |
 | RollerCoaster Tycoon | *Park*: cash, bank loan, maximum loan and the entrance fee, from a saved park (`.SV4`, including Added Attractions and Loopy Landscapes). |
 | RollerCoaster Tycoon 2 | *Park*: cash, bank loan, maximum loan and the entrance fee, from a saved park (`.SV6`). |
 | RPG Maker 2000 / 2003 games | *Characters*: name, level with its EXP, HP and MP, stat bonuses, equipment and skills. *Items and equipment*: change counts, add or remove. *Party*: members, gold, steps and play time. *Variables* and *Switches*. Names come from `RPG_RT.ldb` beside the save. |
@@ -691,7 +694,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Game | Screen |
 |---|---|
 | Valheim (characters, profile versions 33 to 47, current game builds included) | Health, stamina, skills, item stacks (gold is Coins), quality and durability. An **Unlocks** panel adds every recipe, material and biome the game has, all trophies or single ones, to the character's lists, with names from the game's own data. A **Max crafting materials** button fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, and leaves boss drops, summoning items and key fragments alone. A character whose layout isn't recognised opens read-only. The file grows when you use Unlocks. |
-| Vampire Survivors | Coins, power-up ranks and what's unlocked. |
+| Vampire Survivors | *Collection*: coins, power-up ranks, each character's golden eggs, and what is unlocked by name: characters, stages, Hyper modes, weapons, Arcanas and relics, including those of the expansions. |
 | Vampire: The Masquerade - Bloodlines | *Kindred*: money, experience to spend, humanity, and every attribute, ability and discipline, from `Vampire-NNN.sav`. |
 | Vampyr | *Character*: shillings, XP to spend, health, blood, deaths and skill resets. *Consumables*, *Ammunition*, *Crafting materials* and *Scrap*: the count of every item you have carried, up to 999. From `GameSave_Slot<n>.sav`. |
 | Victoria 3 | *Economy* and *Research*: the treasury, investment pool, infamy and the innovation put into each technology. Ironman saves can be edited and stay ironman. |

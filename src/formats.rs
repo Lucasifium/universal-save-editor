@@ -79,7 +79,11 @@ impl Options {
     pub fn pinned(&self, layers: &[Layer]) -> Self {
         let mut o = self.clone();
         if o.zip_entry.is_none() {
-            o.zip_entry = layers.iter().find_map(|l| if let Layer::ZipEntry { name, .. } = l { Some(name.clone()) } else { None });
+            o.zip_entry = layers.iter().find_map(|l| match l {
+                Layer::ZipEntry { name, .. } => Some(name.clone()),
+                Layer::Packed(p) => p.entry().map(str::to_string),
+                _ => None,
+            });
         }
         o
     }
@@ -325,6 +329,12 @@ pub enum Layer {
     BugFables { plain: Arc<Vec<u8>> },
     /// Hotline Miami: the file bundle holding `saves.dat`; the original is kept for every other byte.
     HotlineMiami { original: Arc<Vec<u8>> },
+    /// A game's own header around zlib or gzip data (one of its parts is opened).
+    Packed(Arc<fmt::packed::Packed>),
+    /// XOR with a repeating key that was worked out from the text itself.
+    XorFound(fmt::xorguess::Key),
+    /// Base64 text with something in front of it or white space after it.
+    Base64Text { head: String, tail: String },
     /// JSON with bare values in objects (Inscryption): they get made-up keys while editing.
     LooseJson,
     /// Dead Island: level, health and money patched into the flat binary (the original bytes are kept).
@@ -603,6 +613,10 @@ impl Layer {
             Layer::BugFables { .. } => "Bug Fables save text (XORed)".into(),
             Layer::HotlineMiami { .. } => "Hotline Miami save bundle".into(),
             Layer::LooseJson => "JSON with bare values (Inscryption)".into(),
+            Layer::Packed(p) if p.names().len() > 1 => format!("packed data after a header (part {})", p.name()),
+            Layer::Packed(_) => "packed data after a header".into(),
+            Layer::XorFound(k) => format!("XOR (key {})", k.describe()),
+            Layer::Base64Text { .. } => "Base64".into(),
             Layer::DeadIsland { .. } => "Dead Island save values".into(),
             Layer::P3rSteam => "Persona 3 Reload save encryption".into(),
             Layer::Antimatter { .. } => "Antimatter Dimensions export text".into(),
@@ -743,9 +757,137 @@ pub fn decode(raw: &[u8]) -> Decoded {
 
 pub fn decode_with(raw: &[u8], opts: &Options) -> Decoded {
     match opts.most_values {
-        Some(most) => crate::memory::with_most_values(most, || decode_here(raw, opts)),
-        None => decode_here(raw, opts),
+        Some(most) => crate::memory::with_most_values(most, || decode_deep(raw, opts, 0)),
+        None => decode_deep(raw, opts, 0),
     }
+}
+
+/// `decode_here`, then a second look at what no reader knew: packing that can only be told from
+/// the whole file, which must not get in the way of a format's own reader.
+fn decode_deep(raw: &[u8], opts: &Options, depth: usize) -> Decoded {
+    let mut d = decode_here(raw, opts);
+    if matches!(opts.read_as, ReadAs::Bytes | ReadAs::Text) || depth >= 4 || d.layers.len() >= MAX_LAYERS || crate::progress::cancelled() {
+        return d;
+    }
+    // Unpacked data is only looked into when it isn't something the editor reads.
+    if opts.read_as == ReadAs::Unpacked && !matches!(decode_here(raw, &Options { read_as: ReadAs::NoScreen, ..opts.clone() }).content, Content::Text(_) | Content::Binary(_)) {
+        return d;
+    }
+    let wanted = opts.zip_entry.as_deref().filter(|_| d.zip_entries.is_empty());
+    if let Some((layer, inner)) = opts.sum.is_none().then(|| second_look(&d.content, wanted)).flatten() {
+        let mut hint = None;
+        let mut entries = d.zip_entries;
+        if let Layer::Packed(p) = &layer {
+            if entries.is_empty() && p.names().len() > 1 {
+                entries = p.names();
+            }
+            if p.doubt {
+                hint = Some(tx("The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.").to_string());
+            }
+            hint = hint.or(p.locked.map(|_| tx("The packed data in this file can be read, but not changed: the file has a checksum or layout of its own that the editor can't write to match, so the game would refuse it.").to_string()));
+        }
+        // An entry asked for is somewhere below, unless this layer had it.
+        let used = matches!(&layer, Layer::Packed(p) if p.entry().is_some()) || d.layers.iter().any(|l| matches!(l, Layer::ZipEntry { .. }));
+        let zip_entry = opts.zip_entry.clone().filter(|_| !used);
+        let rest = decode_deep(&inner, &Options { zip_entry, ..opts.clone() }, depth + 1);
+        d.layers.push(layer);
+        d.layers.extend(rest.layers);
+        return Decoded { layers: d.layers, content: rest.content, zip_entries: if entries.is_empty() { rest.zip_entries } else { entries }, hint: hint.or(rest.hint) };
+    }
+    if let (Content::Binary(_), ReadAs::Detected | ReadAs::NoScreen) = (&d.content, opts.read_as) {
+        keep_sums(&mut d);
+    }
+    d
+}
+
+/// Unknown data with its checksums as the file has them; they show as zeros while editing.
+pub fn with_sums(layers: &[Layer], content: &Content) -> Result<Vec<u8>, String> {
+    let n = layers.iter().rev().take_while(|l| matches!(l, Layer::Sum(_))).count();
+    encode(&layers[layers.len() - n..], content)
+}
+
+/// Finds the checksums of unknown data, to write them again when the file is saved.
+fn keep_sums(d: &mut Decoded) {
+    let Ok(whole) = with_sums(&d.layers, &d.content) else { return };
+    let split = d.layers.iter().rposition(|l| !matches!(l, Layer::Sum(_))).map_or(0, |i| i + 1);
+    let mut sums: Vec<_> = d.layers[split..].iter().filter_map(|l| if let Layer::Sum(s) = l { Some(*s) } else { None }).collect();
+    // One the player picked stays.
+    let picked = sums.len();
+    for s in fmt::sumfind::auto(&whole) {
+        if sums.iter().all(|p| s.at >= p.at + p.algo.width() || p.at >= s.at + s.algo.width()) {
+            sums.push(s);
+        }
+    }
+    if sums.len() == picked {
+        return;
+    }
+    let Some(sums) = fmt::sumfind::in_order(sums) else { return };
+    let mut shown = whole.clone();
+    sums.iter().for_each(|s| shown[s.at..s.at + s.algo.width()].fill(0));
+    let layers: Vec<Layer> = sums.into_iter().map(Layer::Sum).collect();
+    let shown = Content::Binary(shown);
+    if encode(&layers, &shown).is_ok_and(|b| b == whole) {
+        d.layers.truncate(split);
+        d.layers.extend(layers);
+        d.content = shown;
+    }
+}
+
+/// Packing found in data that nothing else could read.
+fn second_look(content: &Content, wanted: Option<&str>) -> Option<(Layer, Vec<u8>)> {
+    let readable = |t: &str| parse_json(t).is_some() || (fmt::xml::looks_like_xml(t) && fmt::xml::parse(t).is_ok());
+    let bytes = match content {
+        Content::Binary(b) => b.as_slice(),
+        Content::Text(t) => t.as_bytes(),
+        _ => return None,
+    };
+    if let Content::Text(t) = content {
+        if let Some(found) = peel_base64_text(t) {
+            return Some(found);
+        }
+    } else if let Some((p, inner)) = fmt::packed::open(bytes, wanted) {
+        return Some((Layer::Packed(Arc::new(p)), inner));
+    }
+    fmt::xorguess::open(bytes, readable).map(|(k, plain)| (Layer::XorFound(k), plain))
+}
+
+/// Base64 of any data, when the text is long enough to be sure of it and encodes back to the
+/// same characters. Some games put a word in front ("Binary" and then a .NET save) or several
+/// pieces in one file: then the longest piece opens, if it is a kind of data the editor knows.
+fn peel_base64_text(text: &str) -> Option<(Layer, Vec<u8>)> {
+    let body = text.trim_end();
+    if body.len() < 64 {
+        return None;
+    }
+    let exact = |s: &str| STANDARD.decode(s).ok().filter(|b| STANDARD.encode(b) == s);
+    let layer = |from: usize, to: usize| Layer::Base64Text { head: text[..from].into(), tail: text[to..].into() };
+    let sure = |b: &[u8]| {
+        b.starts_with(&[0, 1, 0, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF]) || b.starts_with(b"GVAS") || gunzip(b).is_ok() || inflate(b).is_ok() || std::str::from_utf8(b).is_ok_and(|t| parse_json(t.trim()).is_some())
+    };
+    let whole = is_base64_charset(body).then(|| exact(body)).flatten();
+    if let Some(b) = whole.as_ref().filter(|b| sure(b)) {
+        return Some((layer(0, body.len()), b.clone()));
+    }
+    // The longest run of base64 characters, and where in it the data could begin: how .NET,
+    // gzip, zlib, JSON and Unreal data look once encoded.
+    const STARTS: [&str; 8] = ["AAEAAAD/////", "H4sIA", "eyJ", "eJ", "eNo", "eAE", "eF4", "R1ZBU"];
+    let (mut run, mut from) = ((0, 0), 0);
+    for piece in body.split_inclusive(|c: char| !c.is_ascii() || !is_base64_charset(c.encode_utf8(&mut [0; 4]))) {
+        let len = piece.trim_end_matches(|c: char| !(c.is_ascii_alphanumeric() || matches!(c, '+' | '/' | '='))).len();
+        if len > run.1 - run.0 {
+            run = (from, from + len);
+        }
+        from += piece.len();
+    }
+    if (run.1 - run.0) * 2 >= body.len() {
+        let piece = &body[run.0..run.1];
+        let found = (0..piece.len().min(64)).filter(|&i| STARTS.iter().any(|s| piece[i..].starts_with(s))).find_map(|i| Some((i, exact(&piece[i..]).filter(|b| sure(b))?)));
+        if let Some((i, b)) = found {
+            return Some((layer(run.0 + i, run.1), b));
+        }
+    }
+    let mixed = body.bytes().any(|b| b.is_ascii_uppercase()) && body.bytes().any(|b| b.is_ascii_lowercase()) && body.bytes().any(|b| b.is_ascii_digit());
+    whole.filter(|_| mixed).map(|b| (layer(0, body.len()), b))
 }
 
 fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
@@ -904,6 +1046,9 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
         let hint = crate::i18n::trf("This save ({0} MB) is too big to open as a tree with the memory free on this computer, so it is shown as hex. Close other programs and open it again, or use Value search.", &[&mb]);
         ctx.hint = Some(hint);
     }
+    if let (Content::Binary(b), None) = (&content, &ctx.hint) {
+        ctx.hint = not_a_save(b);
+    }
     if matches!(content, Content::Binary(ref b) if ctx.hint.is_none() && fmt::crypto::looks_encrypted(b)) {
         ctx.hint = Some(tx("This data looks encrypted. If you know the game's password, use Tools \u{203A} Decrypt with password.").into());
     }
@@ -927,6 +1072,23 @@ fn download_only(content: &Content) -> Option<&'static str> {
     } else {
         None
     }
+}
+
+/// What a file that isn't a save is, by its first bytes.
+fn not_a_save(b: &[u8]) -> Option<String> {
+    let start = |m: &[u8]| b.starts_with(m);
+    let archive = [(&b"7z\xBC\xAF\x27\x1C"[..], "7-Zip"), (b"Rar!\x1A\x07", "RAR"), (b"MSCF\0\0\0\0", "CAB")].into_iter().find(|(m, _)| start(m));
+    if let Some((_, kind)) = archive {
+        return Some(crate::i18n::trf("This is a {0} archive. Unpack it first, then open the files inside.", &[&kind]));
+    }
+    let picture = [(&b"\x89PNG\r\n\x1A\n"[..], "PNG"), (b"\xFF\xD8\xFF", "JPEG"), (b"DDS \x7C\0\0\0", "DDS"), (b"GIF8", "GIF")].into_iter().find(|(m, _)| start(m));
+    let picture = picture.or_else(|| (start(b"RIFF") && b.get(8..12) == Some(b"WEBP")).then_some((&b""[..], "WebP")));
+    let bmp = start(b"BM") && b.len() > 26 && u32::from_le_bytes([b[2], b[3], b[4], b[5]]) as usize == b.len();
+    if let Some((_, kind)) = picture.or_else(|| bmp.then_some((&b""[..], "BMP"))) {
+        return Some(crate::i18n::trf("This is a picture ({0}), not a save. Games often keep one next to the save it was taken for: look for a file with a similar name.", &[&kind]));
+    }
+    let program = start(b"\x7FELF") || (start(b"MZ") && b.len() > 0x40 && b.get(u32::from_le_bytes([b[0x3C], b[0x3D], b[0x3E], b[0x3F]]) as usize..).is_some_and(|r| r.starts_with(b"PE\0\0")));
+    program.then(|| tx("This is a program or one of its libraries, not a save.").into())
 }
 
 /// A note for a file with nothing in it, or a .json file that isn't JSON (cut short or damaged),
@@ -1488,6 +1650,9 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::BugFables { plain } => fmt::bugfables::pack(plain, &data)?,
         Layer::HotlineMiami { original } => fmt::hotlinemiami::pack(original, &data)?,
         Layer::LooseJson => fmt::looseson::pack(&data),
+        Layer::Packed(p) => p.close(&data)?,
+        Layer::XorFound(k) => k.apply(&data)?,
+        Layer::Base64Text { head, tail } => format!("{head}{}{tail}", STANDARD.encode(&data)).into_bytes(),
         Layer::DeadIsland { original } => fmt::deadisland::pack(original, &data)?,
         Layer::P3rSteam => fmt::p3r::steam_encrypt(&data),
         Layer::Antimatter { kind, version } => fmt::antimatter::close(*kind, version, &data)?,
@@ -2139,7 +2304,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if fmt::deadcells::looks(data) {
         if let Some((header, chunks)) = fmt::deadcells::open(data) {
-            ctx.hint = Some(tx("Dead Cells save: its checksum and compression are handled for you. The values inside are hxbit binary data, so use the value search to find gold or cells.").into());
+            ctx.hint = Some(tx("Dead Cells save: its checksum and compression are handled for you. A run in progress is kept as it is, so change things between runs.").into());
             return Some((Layer::DeadCells { header: Arc::new(header) }, chunks));
         }
     }
@@ -4877,5 +5042,70 @@ mod download_only_tests {
         assert!(note(b"SQLite format 3\0rest").is_some());
         assert!(note(b"\0\xbf\0\0\0\x20TCSO\0\x04\0\0\0\0\0").is_some());
         assert!(note(&[1, 2, 3, 4]).is_none());
+    }
+}
+
+#[cfg(test)]
+mod second_look_tests {
+    use super::*;
+    use base64::Engine as _;
+
+    fn data(n: u32) -> Vec<u8> {
+        (0..n).flat_map(|i| (i.wrapping_mul(2_654_435_761) >> 9).to_le_bytes()).collect()
+    }
+
+    fn unchanged(raw: &[u8]) -> Decoded {
+        let d = decode(raw);
+        assert_eq!(encode(&d.layers, &d.content).unwrap(), raw);
+        d
+    }
+
+    #[test]
+    fn checksums_over_checksums_are_kept_right() {
+        // An MD5 of the data, and a CRC-32 over both.
+        let make = |body: &[u8]| {
+            let mut inner = <md5::Md5 as md5::Digest>::digest(body).to_vec();
+            inner.extend(body);
+            let mut out = flate2::Crc::new();
+            out.update(&inner);
+            [&out.sum().to_le_bytes()[..], &inner].concat()
+        };
+        let mut body = data(500);
+        let d = unchanged(&make(&body));
+        assert_eq!(d.layers.iter().filter(|l| matches!(l, Layer::Sum(_))).count(), 2);
+        let Content::Binary(mut b) = d.content else { panic!("not binary") };
+        b[20 + 100] ^= 0x11;
+        body[100] ^= 0x11;
+        assert_eq!(encode(&d.layers, &Content::Binary(b)).unwrap(), make(&body));
+    }
+
+    #[test]
+    fn base64_text_is_unpacked_also_after_a_prefix() {
+        let b64 = |d: &[u8]| base64::engine::general_purpose::STANDARD.encode(d);
+        let d = unchanged(b64(&data(300)).as_bytes());
+        assert!(matches!((&d.layers[..], &d.content), ([Layer::Base64Text { .. }], Content::Binary(b)) if *b == data(300)));
+        let json = format!("{{\"gold\":250,\"note\":\"{}\"}}", "x".repeat(90));
+        let d = unchanged(format!("v2|{}", b64(json.as_bytes())).as_bytes());
+        assert!(matches!((&d.layers[..], &d.content), ([Layer::Base64Text { .. }], Content::Json { .. })));
+    }
+
+    #[test]
+    fn json_behind_a_header_or_a_key_opens_by_name() {
+        let json = format!("{{\"gold\":250,\"names\":[{}\"end\"]}}", "\"Harbor\",\"Lamp\",".repeat(40));
+        let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
+        z.write_all(json.as_bytes()).unwrap();
+        let z = z.finish().unwrap();
+        let file = [b"SAV1", &(json.len() as u32).to_le_bytes()[..], &(z.len() as u32).to_le_bytes(), &z].concat();
+        let d = unchanged(&file);
+        assert!(matches!((&d.layers[..], &d.content), ([Layer::Packed(_)], Content::Json { .. })));
+        let hidden: Vec<u8> = json.bytes().zip(b"lantern".iter().cycle()).map(|(b, k)| b ^ k).collect();
+        let d = unchanged(&hidden);
+        assert!(matches!((&d.layers[..], &d.content), ([Layer::XorFound(_)], Content::Json { .. })));
+    }
+
+    #[test]
+    fn a_picture_is_named_as_one() {
+        let d = decode(&[b"\x89PNG\r\n\x1a\n", &data(50)[..]].concat());
+        assert!(d.hint.is_some_and(|h| h.contains("PNG")));
     }
 }
