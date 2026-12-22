@@ -58,7 +58,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     b.ranged(&["Corvo", "Coins"], at, Kind::U32, COINS_MIN, COINS_MAX);
     Ok(b.finish(KIND, Checksum::None).with_note(
-        crate::i18n::tx("Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet."),
+        crate::i18n::tx("Coins only. Back up the save first. Runes, rewire tools and elixirs can't be edited yet."),
     ))
 }
 

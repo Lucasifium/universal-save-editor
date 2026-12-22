@@ -19408,8 +19408,8 @@ The game leaves out values that are zero, so there is nothing in the file to cha
 The game may recalculate level and stats from experience.
 = Игра может пересчитать уровень и характеристики по опыту.
 
-The game shows Owned = online + local (the number with the globe is the online part). Checked against the in-game vehicle, walker gear and placed-weapon screens.
-= Игра показывает Owned = онлайн + локально (число с глобусом — онлайн-часть). Сверено с экранами транспорта, ходячей техники и размещённого оружия в игре.
+The game shows Owned = online + local (the number with the globe is the online part).
+= Игра показывает Owned = онлайн + локально (число с глобусом — онлайн-часть).
 
 The game shows these counts as On Hand and In Storage. Key items (weapons, the bow) have no count.
 = Игра показывает эти количества как On Hand и In Storage. У ключевых предметов (оружие, лук) количества нет.
@@ -35458,8 +35458,8 @@ Game screen: every faction's money, influence, operations, research, boost, miss
 Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read and round-tripped on Warhammer II and Troy campaign saves
 = Экран игры: казна каждой фракции, ваша первой, с кнопкой для её заполнения. Кампания внутри сохранения распаковывается, правится с пересчётом всех размеров выше по структуре и снова упаковывается (файл увеличивается). Прочитано и записано обратно на сохранениях кампаний Warhammer II и Troy
 
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read on public campaign saves of the game
-= Экран игры: казна каждой фракции, ваша первой, с кнопкой для её заполнения. Кампания внутри сохранения распаковывается, правится с пересчётом всех размеров выше по структуре и снова упаковывается (файл увеличивается). Прочитано на публичных сохранениях кампаний этой игры
+Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows)
+= Экран игры: казна каждой фракции, ваша первой, с кнопкой для её заполнения. Кампания внутри сохранения распаковывается, правится с пересчётом всех размеров выше по структуре и снова упаковывается (файл увеличивается)
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = Экран игры: каждый файл во флеш-памяти с его монетами, а также уровень, опыт, HP/PP, базовые характеристики и предметы каждого члена отряда и Djinn по стихиям (отдать одного персонажу, задать его или поставить в резерв, либо убрать); в Golden Sun — сюжетные выборы, которые пароль переносит в The Lost Age; контрольные суммы остаются верными.
@@ -37183,8 +37183,8 @@ Close the game first. Weapons fill the slots from Weapon 1 with no gaps: to add 
 Close the world in Terraria (go back to the title screen) before saving, or the game will overwrite your edit. Keep a copy of the .wld until you've loaded it in the game.
 = Закройте мир в Terraria (вернитесь на титульный экран) перед сохранением, иначе игра перезапишет ваши правки. Храните копию .wld, пока не загрузите её в игре.
 
-Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
-= Монеты. Опробовано в игре на сохранении из конца миссии. Сначала сделайте резервную копию сохранения: руны, инструменты перепрокладки и эликсиры пока не найдены.
+Coins only. Back up the save first. Runes, rewire tools and elixirs can't be edited yet.
+= Только монеты. Сначала сделайте копию сохранения. Руны, инструменты перемонтажа и эликсиры пока нельзя изменять.
 
 Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
 = Навыки и увлечения колонистов, исследования и все стопки серебра можно изменить. Остальная часть этого (очень большого) сохранения остаётся как есть.
@@ -40639,8 +40639,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
 = Экран игры: зенни, очки гильдии и очки ранга охотника каждого охотника, ящик предметов по названиям с возможностью добавлять предметы, количество в сумке и украшения каждого охотника, которые тоже можно добавлять. Зашифрованные сохранения открываются с вашей учётной записью Steam
 
-Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file)
-= Экран игры: песеты, шпинели и количество всего в кейсе, по названиям (оружие, патроны, травы, сокровища, ключевые предметы и брелоки). Расшифровывается с вашей учётной записью Steam и снова шифруется при сохранении (проверено побайтово на общедоступном тестовом файле)
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save
+= Экран игры: песеты, шпинели и количество всего в кейсе, по названиям (оружие, патроны, травы, сокровища, ключевые предметы и брелоки). Расшифровывается с вашей учётной записью Steam и снова шифруется при сохранении
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)

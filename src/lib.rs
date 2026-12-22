@@ -19,6 +19,8 @@ mod mutate_fuzz;
 #[cfg(test)]
 mod roundtrip_fuzz;
 #[cfg(test)]
+mod public_text;
+#[cfg(test)]
 mod sample_check;
 #[cfg(test)]
 mod stress;
