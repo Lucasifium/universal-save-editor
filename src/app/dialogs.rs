@@ -393,7 +393,10 @@ impl App {
 
     pub(super) fn find_sums(&mut self) {
         let Some(d) = &self.doc else { return };
-        let Content::Binary(b) = &d.content else { return };
+        if !matches!(d.content, Content::Binary(_)) {
+            return;
+        }
+        let Ok(b) = &formats::with_sums(&d.layers, &d.content) else { return };
         // Earlier copies of the file weed out values that only match by chance.
         #[cfg(not(target_arch = "wasm32"))]
         let others: Vec<Vec<u8>> = crate::backups::list(&d.path)
@@ -410,6 +413,7 @@ impl App {
     pub(super) fn sums_dialog(&mut self, ctx: &egui::Context) {
         let Some(hits) = self.sum_hits.clone() else { return };
         let current = self.doc.as_ref().and_then(|d| d.opts.sum);
+        let fixed: Vec<_> = self.doc.iter().flat_map(|d| &d.layers).filter_map(|l| if let Layer::Sum(s) = l { Some(*s) } else { None }).collect();
         let mut close = false;
         let mut pick: Option<Option<crate::fmt::sumfind::Sum>> = None;
         modal(ctx, tr("Find checksum"), |ui| {
@@ -423,7 +427,7 @@ impl App {
                 for h in &hits {
                     ui.horizontal(|ui| {
                         ui.label(h.describe());
-                        if current == Some(*h) {
+                        if fixed.contains(h) {
                             ui.weak(tr("(kept fixed)"));
                         } else if ui.button(tr("Keep fixed")).clicked() {
                             pick = Some(Some(*h));

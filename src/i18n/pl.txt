@@ -3081,9 +3081,6 @@ Bring it back from Value search
 Watches the file and refines with the test chosen in Value search as soon as the game writes it again
 = Obserwuje plik i zawęża testem wybranym w Wyszukiwaniu wartości, gdy tylko gra zapisze go ponownie
 
-No luck? Try another number type, or
-= Bez skutku? Spróbuj innego typu liczby lub
-
 The game saved, but you have unsaved changes here, so refining stopped. Revert or save them, then refine.
 = Gra zapisała stan, ale masz tu niezapisane zmiany, więc zawężanie zostało zatrzymane. Przywróć je lub zapisz, a potem zawężaj.
 
@@ -3577,7 +3574,6 @@ Progress to next level
 
 A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
 = Zapis .ess z Morrowinda: poziom, złoto, osiem atrybutów, wszystkie 27 umiejętności, zdrowie, zmęczenie i magicka, rangi we frakcjach, noszone przedmioty i zaklęcia. Przedmioty i zaklęcia można dodawać.
-
 
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Plik .pcsave z AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (pokazany w dwóch częściach: nazwa i dzień zapisu, potem stan gry). Zamknij grę przed edycją.
@@ -5000,7 +4996,6 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 # src/game_ui/simple/specs.rs (console screens)
 An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
 = Zapis .ess z Obliviona: poziom, złoto, osiem atrybutów, wszystkie 21 umiejętności, podstawowe zdrowie, noszone przedmioty i zaklęcia. Przedmioty i zaklęcia można dodawać.
-
 
 100 coins
 = 100 monet
@@ -30506,9 +30501,6 @@ type a name for the backup
 {0} other files (routes, tutorials, run info) are in the pack too: Tools › Open another file in this archive.
 = W paczce jest też {0} innych plików (trasy, samouczki, informacje o przebiegu): Narzędzia › Otwórz inny plik w tym archiwum.
 
-{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left.
-= {0} miejsc zawiera tę liczbę. Zmień ją w grze (wydaj lub zdobądź trochę), zapisz, wpisz nową liczbę i naciśnij Zawęź. Powtarzaj, aż zostanie kilka.
-
 {0} s. Big saves take a moment.
 = {0} s. Duże zapisy chwilę trwają.
 
@@ -30664,7 +30656,6 @@ YoRHa
 # src/fmt/*.rs file notes, Bonus stat, Broken
 Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
 = Poziom, złoto, atrybuty, umiejętności, podstawowe zdrowie, noszone przedmioty i zaklęcia z zapisu .ess Obliviona. Przedmioty i zaklęcia można dodawać.
-
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = Plik postaci. W folderze zapisów gra wczytuje gracza z pliku .sav: otwórz go (player.bic jest aktualizowany razem z nim).
@@ -33531,7 +33522,7 @@ Survival and crafting
 = Przetrwanie i wytwarzanie
 
 The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
-= Odznaka obok każdej gry mówi, jak daleko sięga edycja: Screen (osobny ekran), Values (każda wartość według nazwy) lub Hex (znajdź znaną liczbę, a potem ją zmień).
+= Odznaka obok każdej gry mówi, jak daleko sięga edycja: Ekran (osobny ekran), Wartości (każda wartość według nazwy) lub Hex (znajdź znaną liczbę, a potem ją zmień).
 
 The most this field takes. Click to set it to {0}.
 = Maksimum, jakie przyjmuje to pole. Kliknij, aby ustawić {0}.
@@ -37878,7 +37869,6 @@ Tick a spell to learn it, as if the character had read its spell tome. Known spe
 The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
 = Własne wartości postaci, bez wyposażenia i atutów. Zdrowie, magicka i wytrzymałość zaczynają od 100, a na każdym poziomie jedna z nich rośnie o 10. Za każdy poziom przeznaczony na wytrzymałość gra dodaje 5 do udźwigu.
 
-
 Text encoding
 = Kodowanie tekstu
 
@@ -40071,7 +40061,6 @@ Carry weight
 
 Dragon souls
 = Smocze dusze
-
 
 Arrows and bolts
 = Strzały i bełty
@@ -43050,6 +43039,114 @@ These are the game's own variable names; values inside characters or other objec
 
 Ren'Py persistent data
 = Wspólne dane Ren'Py
+
+All differences
+= Wszystkie różnice
+
+Another save of this game has {0} named values, but it isn't the same size, so they may sit elsewhere in this one.
+= Inny zapis tej gry ma nazwane wartości ({0}), ale ma inny rozmiar, więc w tym mogą leżeć gdzie indziej.
+
+Any number
+= Dowolna liczba
+
+Check against which save?
+= Z którym zapisem sprawdzić?
+
+Checked against {0}: {1} › {2} possible locations.
+= Sprawdzono z {0}: {1} › {2} możliwych miejsc.
+
+Don't know the name? Tools › Compare with another save lists what changed between an older save and this one.
+= Nie znasz nazwy? Narzędzia › Porównaj z innym zapisem pokazuje, co się zmieniło między starszym zapisem a tym.
+
+Don't use them here
+= Nie używaj ich tutaj
+
+Every place in the file is still possible. Change the value in the game, save, then refine with Increased, Decreased or Changed.
+= Każde miejsce w pliku jest nadal możliwe. Zmień wartość w grze, zapisz, a potem zawęź przez Zwiększono, Zmniejszono lub Zmieniono.
+
+Higher in the other save
+= Wyższe w drugim zapisie
+
+Looks for the number in every size and as a decimal number, so you don't have to know how the game stores it
+= Szuka liczby w każdym rozmiarze i jako ułamka dziesiętnego, więc nie trzeba wiedzieć, jak gra ją zapisuje
+
+Lower in the other save
+= Niższe w drugim zapisie
+
+No luck? Untick Aligned or try Big-endian. A game can also keep its number multiplied or hidden: start with Unknown starting value instead, or
+= Bez skutku? Odznacz Wyrównane lub spróbuj Big-endian. Gra może też trzymać liczbę pomnożoną lub ukrytą: zacznij wtedy od Nieznana wartość początkowa lub
+
+Nothing holds that number. Untick Aligned, try Big-endian below, or start with Unknown starting value. Some games keep a number multiplied (12.50 as 1250) or as text.
+= Żadne miejsce nie zawiera tej liczby. Odznacz Wyrównane, spróbuj Big-endian poniżej lub zacznij od Nieznana wartość początkowa. Niektóre gry trzymają liczbę pomnożoną (12,50 jako 1250) albo jako tekst.
+
+Part of a name or a value. For numbers: =250 finds exactly 250, >100 and <5 more or less, 10..20 a range. Put a name in front to look only there: gold >100
+= Część nazwy lub wartości. Dla liczb: =250 znajduje dokładnie 250, >100 i <5 więcej lub mniej, 10..20 zakres. Wpisz nazwę z przodu, aby szukać tylko tam: gold >100
+
+Pick an older or newer save of the same game. The test above is applied to that save, and only the places that pass it are kept; this save stays open.
+= Wybierz starszy lub nowszy zapis tej samej gry. Powyższy warunek zostanie sprawdzony w tamtym zapisie i zostaną tylko miejsca, które go spełniają; ten zapis pozostanie otwarty.
+
+Refine with another save…
+= Zawęź innym zapisem…
+
+The editor doesn't know this format, so the names are places in the file and the numbers are its best guess. Click a place to see it in the grid and name it.
+= Edytor nie zna tego formatu, więc nazwy to miejsca w pliku, a liczby to przybliżone odczyty. Kliknij miejsce, aby zobaczyć je w siatce i nadać mu nazwę.
+
+The packed data in this file can be read, but not changed: the file has a checksum or layout of its own that the editor can't write to match, so the game would refuse it.
+= Spakowane dane w tym pliku można odczytać, ale nie zmienić: plik ma własną sumę kontrolną lub układ, których edytor nie potrafi odtworzyć, więc gra by go odrzuciła.
+
+The two saves differ in size, so a value may sit in another place in each.
+= Oba zapisy mają różny rozmiar, więc wartość może leżeć w każdym z nich w innym miejscu.
+
+These names come from another save of this game. Check that the numbers look right before you change one: some games move their data around.
+= Te nazwy pochodzą z innego zapisu tej gry. Sprawdź, czy liczby wyglądają dobrze, zanim coś zmienisz: niektóre gry przesuwają swoje dane.
+
+This is a picture ({0}), not a save. Games often keep one next to the save it was taken for: look for a file with a similar name.
+= To jest obraz ({0}), a nie zapis gry. Gry często trzymają go obok zapisu, którego dotyczy: poszukaj pliku o podobnej nazwie.
+
+This is a program or one of its libraries, not a save.
+= To jest program lub jedna z jego bibliotek, a nie zapis gry.
+
+This is a {0} archive. Unpack it first, then open the files inside.
+= To jest archiwum {0}. Najpierw je rozpakuj, a potem otwórz pliki ze środka.
+
+This save is plain text. Find a number or a name you know, change it here and save; leave the lines and punctuation around it as they are.
+= Ten zapis to zwykły tekst. Znajdź znaną liczbę lub nazwę, zmień ją tutaj i zapisz; wiersze i znaki wokół zostaw bez zmian.
+
+Try them here
+= Wypróbuj je tutaj
+
+there is more data after this part and nothing the editor knows says where it starts, so a changed file wouldn't load
+= za tą częścią są kolejne dane, a edytor nie wie, gdzie zapisano ich początek, więc zmieniony plik by się nie wczytał
+
+this file has a checksum or signature the editor can't work out, so the game would refuse a changed file
+= ten plik ma sumę kontrolną lub podpis, których edytor nie potrafi obliczyć, więc gra odrzuciłaby zmieniony plik
+
+{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= {0} miejsc zawiera tę liczbę. Zmień ją w grze (wydaj lub zdobądź trochę), zapisz, wpisz nową liczbę i naciśnij Zawęź. Powtarzaj, aż zostanie kilka. Masz starszy zapis z inną liczbą? Wpisz tamtą liczbę i naciśnij Zawęź innym zapisem.
+
+{0} possible locations
+= Możliwe miejsca: {0}
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= Na początku tego pliku jest liczba, której edytor nie zna. Jeśli gra odrzuci zmieniony zapis, to prawdopodobnie suma kontrolna: przywróć kopię zapasową.
+
+Minor
+= Mała
+
+Left arm
+= Lewa ręka
+
+Right arm
+= Prawa ręka
+
+Left leg
+= Lewa noga
+
+Right leg
+= Prawa noga
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= Ten plik mapy zawiera tylko kopię JC Dentona z chwili, gdy ostatnio opuścił tę mapę; gra wczytuje go z mapy, na której byłeś podczas zapisu (jej nazwa jest w SaveInfo.dxs w tym samym folderze). Aby go edytować, otwórz plik .dxs tamtej mapy; ta kopia jest tylko do odczytu.
 
 # RPG Maker and Ren'Py
 
