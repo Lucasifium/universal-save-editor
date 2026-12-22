@@ -7,6 +7,7 @@
 //! PC; Gen II keeps a 16-bit sum and a second copy of the main data. All of that is
 //! rewritten on save.
 
+use super::pkm_dex::STATES;
 use crate::tree::{esc, int_in, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -349,6 +350,8 @@ struct Offsets {
     cur_box_index: usize,
     box_names: usize,
     gender: usize,
+    /// The caught and seen lists of the Pokédex: PKHeX (GPL-3.0), SAV1Offsets and SAV2Offsets.
+    dex: (usize, usize),
 }
 
 fn offsets(g: Game) -> Offsets {
@@ -356,15 +359,15 @@ fn offsets(g: Game) -> Offsets {
     match g {
         Game::RedBlue | Game::Yellow => Offsets {
             name: 0x2598, rival: 0x25F6, tid: 0x2605, money: 0x25F3, coins: 0x2850, badges: 0x2602, time: 0x2CED, items: 0x25C9,
-            pc_items: 0x27E6, balls: n, keys: n, tms: n, party: 0x2F2C, cur_box: 0x30C0, cur_box_index: 0x284C, box_names: n, gender: n,
+            pc_items: 0x27E6, balls: n, keys: n, tms: n, party: 0x2F2C, cur_box: 0x30C0, cur_box_index: 0x284C, box_names: n, gender: n, dex: (0x25A3, 0x25B6),
         },
         Game::GoldSilver => Offsets {
             name: 0x200B, rival: 0x2021, tid: 0x2009, money: 0x23DB, coins: 0x23E2, badges: 0x23E4, time: 0x2053, items: 0x241F,
-            pc_items: 0x247E, balls: 0x2464, keys: 0x2449, tms: 0x23E6, party: 0x288A, cur_box: 0x2D6C, cur_box_index: 0x2724, box_names: 0x2727, gender: n,
+            pc_items: 0x247E, balls: 0x2464, keys: 0x2449, tms: 0x23E6, party: 0x288A, cur_box: 0x2D6C, cur_box_index: 0x2724, box_names: 0x2727, gender: n, dex: (0x2A4C, 0x2A6C),
         },
         Game::Crystal => Offsets {
             name: 0x200B, rival: 0x2021, tid: 0x2009, money: 0x23DC, coins: 0x23E3, badges: 0x23E5, time: 0x2052, items: 0x2420,
-            pc_items: 0x247F, balls: 0x2465, keys: 0x244A, tms: 0x23E7, party: 0x2865, cur_box: 0x2D10, cur_box_index: 0x2700, box_names: 0x2703, gender: 0x3E3D,
+            pc_items: 0x247F, balls: 0x2465, keys: 0x244A, tms: 0x23E7, party: 0x2865, cur_box: 0x2D10, cur_box_index: 0x2700, box_names: 0x2703, gender: 0x3E3D, dex: (0x2A27, 0x2A47),
         },
     }
 }
@@ -420,6 +423,8 @@ enum Part {
     Experience,
     HeldItem,
     Friendship,
+    /// Gen II: decided by the IVs, so setting it changes those.
+    Shiny,
     Move(usize),
     Pp(usize),
     PpUps(usize),
@@ -440,6 +445,8 @@ enum Field {
     ListItem { list: usize, slot: usize },
     ListQty { list: usize, slot: usize },
     Mon { mon: usize, part: Part },
+    /// How far a species is in the Pokédex.
+    Dex { species: usize },
 }
 
 #[derive(Clone, Debug)]
@@ -511,9 +518,8 @@ impl GbBackend {
     }
 
     /// Stats from the view's species, level, IVs and stat experience.
-    fn stats(&self, mon: usize, view: &Value, level: u32) -> Option<Vec<u32>> {
+    fn stats(&self, mon: usize, view: &Value, level: u32, iv: [u32; 4]) -> Option<Vec<u32>> {
         let (b, ..) = self.base(self.species_in_view(mon, view))?;
-        let iv = self.ivs_in_view(mon, view);
         let hp_iv = (iv[0] & 1) << 3 | (iv[1] & 1) << 2 | (iv[2] & 1) << 1 | (iv[3] & 1);
         let se = |k: &str| num_at(view, &self.mon_ptr(mon, &format!("Stat experience/{k}")));
         let names: &[&str] = if self.g2() { &STAT_NAMES_G2 } else { &STAT_NAMES_G1 };
@@ -540,6 +546,17 @@ impl GbBackend {
 /// Gen II: shiny if Defense, Speed and Special IVs are 10 and Attack is 2, 3, 6, 7, 10, 11, 14 or 15.
 fn g2_shiny(iv: [u32; 4]) -> bool {
     iv[1] == 10 && iv[2] == 10 && iv[3] == 10 && matches!(iv[0], 2 | 3 | 6 | 7 | 10 | 11 | 14 | 15)
+}
+
+/// The IVs a Gen II Pokémon gets when it's made shiny or not. Attack keeps the gender where it can.
+fn g2_make_shiny(iv: [u32; 4], ratio: u16, on: bool) -> [u32; 4] {
+    if !on {
+        return if g2_shiny(iv) { [iv[0], 11, iv[2], iv[3]] } else { iv };
+    }
+    let gender = g2_gender(ratio, iv);
+    let near = |a: &u32| (g2_gender(ratio, [*a, 10, 10, 10]) != gender, a.abs_diff(iv[0]));
+    let attack = [2, 3, 6, 7, 10, 11, 14, 15].into_iter().min_by_key(near).unwrap_or(10);
+    [attack, 10, 10, 10]
 }
 
 /// Gen II gender: female when (Attack IV << 4 | Speed IV) <= the species' ratio
@@ -580,6 +597,21 @@ impl Backend for GbBackend {
                 Field::Bit { at, bit } => {
                     let on = v.as_bool().ok_or("expected on/off")?;
                     out[*at] = if on { out[*at] | 1 << bit } else { out[*at] & !(1 << bit) };
+                }
+                Field::Dex { species } => {
+                    let state = STATES.iter().position(|s| v == s).ok_or("unknown state")?;
+                    let (caught, seen) = offsets(self.game).dex;
+                    let (byte, bit) = ((species - 1) / 8, (species - 1) % 8);
+                    for (at, on) in [(caught + byte, state == 2), (seen + byte, state > 0)] {
+                        out[at] = out[at] & !(1 << bit) | u8::from(on) << bit;
+                    }
+                    if g2 && *species == 201 && state == 2 && out[seen + 0x20] == 0 {
+                        // The Unown page needs at least one letter; it gets them all.
+                        for i in 1..=26 {
+                            out[seen + 0x1F + i] = i as u8;
+                        }
+                        out[seen + 0x1F + 28] = out[seen + 0x1F + 28].max(1);
+                    }
                 }
                 Field::Gender { at } => out[*at] = u8::from(as_str(v)? == "Girl"),
                 Field::ListItem { list, .. } | Field::ListQty { list, .. } => {
@@ -627,6 +659,8 @@ impl Backend for GbBackend {
                         }
                         Part::Experience => put(&mut out, if g2 { 8 } else { 0x0E }, 3, int(0xFF_FFFF)?),
                         Part::HeldItem => out[r + 1] = index_of(self.items(), as_str(v)?).ok_or("unknown item")? as u8,
+                        // The IVs that go with it are changed along with it.
+                        Part::Shiny => {}
                         Part::Friendship => out[r + 0x1B] = int(255)? as u8,
                         Part::Move(i) => out[r + if g2 { 2 } else { 8 } + i] = index_of(self.moves(), as_str(v)?).ok_or("unknown move")? as u8,
                         Part::Pp(i) => {
@@ -737,6 +771,7 @@ impl Backend for GbBackend {
             Field::Bit { .. } => v.as_bool().map(|_| ()).ok_or_else(|| "expected on/off".into()),
             Field::Gender { .. } => matches!(as_str(v)?, "Boy" | "Girl").then_some(()).ok_or_else(|| "choose Boy or Girl".into()),
             Field::ListItem { .. } => known(self.items(), "item"),
+            Field::Dex { .. } => STATES.iter().any(|s| v == s).then_some(()).ok_or_else(|| "unknown state".into()),
             Field::ListQty { .. } => int_in(v, 0, 99, "Quantity").map(|_| ()),
             Field::Mon { part, .. } => match part {
                 Part::Species => match index_of(self.species_names(), as_str(v)?) {
@@ -745,6 +780,7 @@ impl Backend for GbBackend {
                 },
                 Part::Nickname => encode_text(as_str(v)?, 11, 11, 10, &[TERM; 11], g2).map(|_| ()),
                 Part::HeldItem => known(self.items(), "item"),
+                Part::Shiny => v.as_bool().map(|_| ()).ok_or_else(|| "expected on/off".into()),
                 Part::Move(_) => known(self.moves(), "move"),
                 Part::Level => int_in(v, 2, 100, "Level").map(|_| ()),
                 Part::Experience => int_in(v, 0, 1_640_000, "Experience").map(|_| ()),
@@ -797,7 +833,7 @@ impl Backend for GbBackend {
                         level = level_for(growth, num_at(view, &p("Experience")));
                         out.push((p("Level"), Value::from(level)));
                     }
-                    Part::Iv(_) | Part::StatExp(_) => {}
+                    Part::Iv(_) | Part::StatExp(_) | Part::Shiny => {}
                     _ => return vec![],
                 }
                 if part == Part::Species {
@@ -812,14 +848,21 @@ impl Backend for GbBackend {
                         out.push((p("Nickname"), Value::from(self.default_name(species))));
                     }
                 }
-                let iv = self.ivs_in_view(mon, view);
+                let mut iv = self.ivs_in_view(mon, view);
+                if part == Part::Shiny {
+                    let on = view.pointer(&p("Shiny")).and_then(Value::as_bool).unwrap_or(false);
+                    iv = g2_make_shiny(iv, ratio, on);
+                    for i in 0..4 {
+                        out.push((p(&format!("IVs/{}", IV_NAMES[i])), Value::from(iv[i])));
+                    }
+                }
                 out.push((p("IVs/HP (from the others)"), Value::from((iv[0] & 1) << 3 | (iv[1] & 1) << 2 | (iv[2] & 1) << 1 | (iv[3] & 1))));
                 if self.g2() {
                     out.push((p("Shiny"), Value::Bool(g2_shiny(iv))));
                     out.push((p("Gender"), Value::from(g2_gender(ratio, iv))));
                 }
                 if self.mons[mon].party {
-                    if let Some(stats) = self.stats(mon, view, level) {
+                    if let Some(stats) = self.stats(mon, view, level, iv) {
                         let names: &[&str] = if self.g2() { &STAT_NAMES_G2 } else { &STAT_NAMES_G1 };
                         let old_max = num_at(view, &p("Stats/Max HP"));
                         let cur = num_at(view, &p("Stats/Current HP"));
@@ -843,6 +886,7 @@ impl Backend for GbBackend {
         match &self.fields[leaf] {
             Field::Gender { .. } => Some(Arc::new(vec!["Boy".into(), "Girl".into()])),
             Field::ListItem { .. } => items(),
+            Field::Dex { .. } => Some(Arc::new(STATES.map(String::from).to_vec())),
             Field::Mon { part, .. } => match part {
                 Part::Species => Some(if g2 { t.g2_species_list.clone() } else { t.g1_species_list.clone() }),
                 Part::HeldItem => items(),
@@ -950,7 +994,7 @@ impl Builder<'_> {
         if g2 {
             self.add(&mut m, ptr, "Held item", Value::from(name_of(&t.g2_items, d[r + 1] as usize)), mf(Part::HeldItem));
             self.add(&mut m, ptr, "Friendship", Value::from(d[r + 0x1B]), mf(Part::Friendship));
-            m.insert("Shiny".into(), Value::Bool(g2_shiny(iv)));
+            self.add(&mut m, ptr, "Shiny", Value::Bool(g2_shiny(iv)), mf(Part::Shiny));
             m.insert("Gender".into(), Value::from(g2_gender(ratio, iv)));
         } else {
             m.insert("Type".into(), Value::from(type_text(d[r + 5], d[r + 6])));
@@ -1114,6 +1158,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         pc.insert(key, Value::Object(bm));
     }
     root.insert("PC boxes".into(), Value::Object(pc));
+
+    let mut dex = Map::new();
+    let on = |at: usize, species: usize| d[at + (species - 1) / 8] >> ((species - 1) % 8) & 1 == 1;
+    for (species, name) in super::pkm::names().species.iter().enumerate().take(if g2 { 252 } else { 152 }).skip(1) {
+        let state = if on(o.dex.0, species) { 2 } else { usize::from(on(o.dex.1, species)) };
+        b.add(&mut dex, "/Pokédex", name, Value::from(STATES[state]), Some(Field::Dex { species }));
+    }
+    root.insert("Pokédex".into(), Value::Object(dex));
 
     let backend = GbBackend { raw: d.to_vec(), game, fields: b.fields, mons: b.mons, lists: b.lists, boxes_live, cur_box: cur };
     let doc = TreeDoc::new(Value::Object(root), b.editable, game.name(), Box::new(backend));
@@ -1345,6 +1397,10 @@ pub(crate) mod tests {
         assert_eq!(doc.view.pointer(&format!("{p}/Shiny")).unwrap(), true, "all-10 IVs are shiny");
         doc.set(&format!("{p}/IVs/Defense"), Value::from(15)).unwrap();
         assert_eq!(doc.view.pointer(&format!("{p}/Shiny")).unwrap(), false);
+        doc.set(&format!("{p}/Shiny"), Value::Bool(true)).unwrap();
+        assert_eq!(doc.view.pointer(&format!("{p}/IVs/Defense")).unwrap(), 10);
+        doc.set("/Pokédex/Unown", Value::from("Caught")).unwrap();
+        doc.set("/Pokédex/Celebi", Value::from("Seen")).unwrap();
         doc.set(&format!("{p}/Held item"), Value::from("Leftovers")).unwrap();
         doc.set(&format!("{p}/Level"), Value::from(36)).unwrap();
         doc.set("/Trainer/Name", Value::from("LYRA")).unwrap();
@@ -1376,6 +1432,30 @@ pub(crate) mod tests {
         let dir = std::env::var("SAVE_EDITOR_SAMPLES").expect("SAVE_EDITOR_SAMPLES");
         std::fs::write(format!("{dir}/red.sav"), red_save()).unwrap();
         std::fs::write(format!("{dir}/crystal.sav"), crystal_save()).unwrap();
+    }
+
+    /// Real saves (GEN12_SAVES) come back unchanged, and edits read back.
+    #[test]
+    #[ignore]
+    fn real_saves() {
+        for e in std::fs::read_dir(std::env::var("GEN12_SAVES").expect("GEN12_SAVES")).unwrap().flatten() {
+            let d = std::fs::read(e.path()).unwrap();
+            if !looks(&d) {
+                continue;
+            }
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            let count = |s: &str| doc.view["Pokédex"].as_object().unwrap().values().filter(|v| *v == s).count();
+            println!("{} {}: {} caught, {} seen", e.path().display(), doc.kind_name, count("Caught"), count("Seen"));
+            let mons: Vec<String> = doc.editable.keys().filter_map(|k| k.strip_suffix("/Shiny").map(String::from)).collect();
+            for m in &mons {
+                doc.set(&format!("{m}/Shiny"), Value::Bool(true)).unwrap();
+                assert_eq!(doc.view.pointer(&format!("{m}/Shiny")).unwrap(), true);
+            }
+            doc.set("/Pokédex/Mew", Value::from("Seen")).unwrap();
+            assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
+            println!("  {} made shiny", mons.len());
+        }
     }
 
     #[test]

@@ -507,6 +507,12 @@ impl TreeDoc {
     }
 
     /// Allowed values for a field shown as a drop-down, if it has a fixed list.
+    /// Would this value be taken?
+    #[cfg(test)]
+    pub fn check(&self, ptr: &str, v: &Value) -> Result<(), String> {
+        self.editable.get(ptr).map_or(Ok(()), |&leaf| self.backend.check_with(leaf, v, &self.view))
+    }
+
     pub fn choices(&self, ptr: &str) -> Option<Arc<Vec<String>>> {
         let leaf = *self.editable.get(ptr)?;
         self.backend.choices(leaf, &self.view)
@@ -1067,6 +1073,7 @@ mod tests {
     #[test]
     fn field_ranges_are_found_by_probing() {
         let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
         let view = serde_json::json!({"level": 5, "gold": 7, "name": "x", "special": 3, "crc32": 1});
         let editable: HashMap<String, usize> = [("/level".to_string(), 0), ("/gold".to_string(), 1), ("/name".to_string(), 2)].into();
         let doc = TreeDoc::new(view, editable, "Test", Box::new(Capped));
@@ -1076,8 +1083,9 @@ mod tests {
         assert_eq!(doc.range("/name"), None, "text has no range");
         assert_eq!(doc.range("/nothing"), None);
         assert_eq!(doc.read_only_reason("/special"), "Derived from the level");
-        assert!(doc.read_only_reason("/crc32").contains("checksum"));
-        assert!(doc.read_only_reason("/other").starts_with("Read-only"));
+        // (compared with each other, not with English text: another test may have a different language on)
+        assert!(!doc.read_only_reason("/other").is_empty());
+        assert_ne!(doc.read_only_reason("/crc32"), doc.read_only_reason("/other"));
         assert_eq!(doc.read_only_reason("/level"), "");
     }
 

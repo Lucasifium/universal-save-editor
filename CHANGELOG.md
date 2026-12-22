@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Palworld: edit gold, materials, food and ammo in every inventory and storage of a world, with a Max crafting materials button.
+- Satisfactory: add materials to empty slots of your inventory and storage containers.
+- No Man's Sky: item names, stacks of crafted products and trade goods added to any inventory, ship, multi-tool and freighter classes, and an Unlock every slot button.
+- Sons of the Forest: heal, befriend or bring back Kelvin and Virginia, and add items to the inventory.
+- The Forest: set health, thirst, sanity, strength and the other needs, and add tools, weapons, food and materials by name.
+- Subnautica: open scene-objects.bin to set health, food, water and oxygen, charge your batteries, add materials and supplies to the inventory and learn blueprints.
+- Stardew Valley: click a backpack slot to add, swap or remove an item by name (version 1.6).
+- Terraria characters: set the finished angler quests and the golf score.
+- Valheim: click a slot to add, swap or remove an item by name. Repair or upgrade all your gear at once, choose the Forsaken power, hair, beard and body, and set skills you haven't used yet.
 - Crusader Kings III: a full screen for your ruler. Edit gold, prestige, piety, skills, health and stress, swap personality, education and inherited traits by name, and do the same for your spouses and children.
 - Hearts of Iron IV: edit your generals', field marshals' and admirals' skills, party popularity, fuel, convoys and nuclear bombs.
 - Europa Universalis IV: edit the abilities of your ruler, heir, consort, generals and admirals, technology levels and estate loyalty. Compressed saves now open on your own country.
@@ -49,6 +58,8 @@
 - Grand Theft Auto V: new screen for story mode saves on PC, with cash, skills, weapons, businesses, collectibles and the 100% checklist.
 - Grand Theft Auto III, Vice City and San Andreas - The Definitive Edition: new screens for money, statistics and collectibles, plus weapons, side jobs, skills and story progress where the game saves them.
 - Ni no Kuni II: new screen for money, the party and every item by name, with a Max crafting materials button.
+- Dragon Age: Inquisition: new screen for gold, power, influence, the party's experience and ability points, and crafting materials, including ones you haven't found yet.
+- Dragon Age: The Veilguard: the experience box now shows and changes Rook's real experience. Also new are each companion's experience and bond, and every faction's reputation and strength.
 - Jade Empire: new screen for silver, attributes, alignment, health, chi, focus and follower levels.
 - Mount & Blade: With Fire & Sword: new screen for gold, attributes, skills, companions, troops, prisoners and inventory.
 - Torment: Tides of Numenera: new screen for shins, XP, health and stat pools of the whole party, and supplies.
@@ -59,8 +70,15 @@
 - NieR:Automata: add any recovery item, material or weapon, and add plug-in chips or change their level and storage cost.
 - NieR Replicant: add or upgrade any weapon, and change your seeds, crops, bait and fish.
 - Ys VIII: Lacrimosa of DANA: new screen for the whole party's levels, stats and equipment, and every item by name. You can add ones you don't have yet, and Max crafting materials fills up everything used in forging.
+- Final Fantasy X: change the slots and abilities on any weapon or armor, and add new pieces with four empty slots.
+- Final Fantasy X-2: edit the AP of every ability on every dressphere, or learn them all at once.
+- Octopath Traveler and Octopath Traveler II: add items, gear and concocting ingredients you don't have yet.
+- Final Fantasy IX: add items you don't have yet, and edit the AP of each character's abilities or learn them all at once.
+- Final Fantasy XIII: add any weapon, accessory, item or component, raise gear to its top level, and teach each character the abilities of the roles they have.
 - Xenoblade Chronicles 2: new screen for gold, bonus experience, SP, ideas, weapon points, collectibles, accessories and most other items, with a Max crafting materials button.
 - Xenoblade Chronicles 3: items and characters show by name. Add collectibles and accessories, set Nopon Coins, gem levels and class ranks, and unlock classes for the whole party.
+- Kingdom Hearts Birth by Sleep Final Mix (PC): new screen for munny, level, commands, items and abilities.
+- Kingdom Hearts II: change the drive gauge, summon level and max HP.
 - Kingdom Hearts III: add Keyblades, staves, shields, armor, accessories and cooking ingredients, teach Sora abilities, and change the difficulty.
 - Persona 5 Royal: add Personas to Joker's empty slots and register any Persona in the compendium. Skill, weapon, gun and accessory names now match the game.
 - Persona 4 Golden: edit the party's levels, stats and skills, Social Link ranks and the compendium, and add new Personas. Setting a level sets its experience too.
@@ -70,6 +88,9 @@
 - Monster Hunter Wilds: add items and decorations, and edit the item pouch.
 - Monster Hunter: World (saves from before Iceborne): edit the item and ammo pouches.
 - Pokémon Infinite Fusion: change a Pokémon's species or fusion, moves, Ability, held item, Poké Ball and nickname, and add or remove bag items.
+- Pokémon: Brilliant Diamond, Shining Pearl and Legends: Arceus saves open.
+- Pokémon Diamond to Violet: change species, form, gender, ability, moves and Tera Type with the choices each game allows, add bag items by name, and fill in the Pokédex. Some X, Y, Omega Ruby, Alpha Sapphire, Sun, Moon, Scarlet and Violet saves that were refused before now open.
+- Pokémon Red to LeafGreen: fill in the Pokédex and make Pokémon shiny (from Gold and Silver on). In Ruby to LeafGreen, change natures and PP Ups too.
 - Pokémon: Let's Go, Pikachu! and Let's Go, Eevee! saves open: change species, Alolan forms, levels, IVs, AVs, moves and the bag. Stats and CP follow.
 - Pokémon fan games made with Pokémon Essentials have a screen of their own: money, badges, party, PC boxes and bag.
 - Browser version: Minecraft Bedrock worlds now open. Before, they stopped the page.
@@ -79,6 +100,8 @@
 - Elden Ring: set flask charges and level, the Wondrous Physick's tears, the equipped Great Rune and Talisman Pouches. Fit Ashes of War on weapons, and tick the bell bearings the Twin Maiden Husks have.
 - Graveyard Keeper: edit technology points, energy and the counts of the items you carry.
 - Cult of the Lamb: opens the saves of version 1.5 and later. Add items, edit followers and their traits, swap doctrines, and unlock tarot cards, relics, weapons, fleeces and more.
+- Borderlands: The Pre-Sequel: change the level of your gear, remove items, and copy or add gear with BLOZ codes.
+- The Witcher 3: change item counts, repair weapons and armour, add ingredients, runes, dyes and food by name, and add missing Gwent cards. Crowns stop at 65,535, the most the save can hold.
 - Slime Rancher 2: a new screen for newbucks, upgrades, the refinery, the vacpack, silos and ranch plots.
 - Slime Rancher: pick items by name, set the refinery's counts, and bring plort prices back to full.
 - Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
@@ -86,6 +109,7 @@
 - Balatro: change the rank, suit, enhancement, edition and seal of any card in your deck, and the edition of your jokers. Runs played with Steamodded and big-number mods open too.
 - Slay the Spire: pick cards, relics and potions by name, upgrade the whole deck at once, and set energy, cards drawn and orb slots.
 - The Binding of Isaac: Rebirth: achievements, collectibles and challenges are listed by name, and completion marks can be set for each character. Several counters were showing the wrong number, and the first Rebirth's saves did not open. Both are fixed.
+- Inscryption: a new screen for your decks in every act and in Kaycee's Mod. Swap, add and remove cards by name, raise their power and health, add sigils, choose your items, and get every act 2 card.
 - Dead Cells: a new screen for runes, Boss Stem Cells, blueprints by name, the Legendary Forge and Boss Rush. It opens saves from 2018 up to the current version.
 - Brotato: a new screen to unlock characters, items, weapons and Danger levels, and to change the run in progress.
 - Vampire Survivors: characters, stages, weapons, Arcanas and relics can be unlocked by name, and golden eggs set for each character.
@@ -98,7 +122,13 @@
 - The Sims 4: set a Sim's job level.
 - Blasphemous: add or take out prayers and relics.
 - Final Fantasy I, III and IV Pixel Remaster: characters can learn and forget spells.
-- Titan Quest: change the kill and death counters.
+- Titan Quest: change the kill and death counters, how many masteries a character may pick, and what buying skill points back costs. The masteries show by name.
+- Torchlight: new screen for level, experience, gold, difficulty, unspent points, the four stats, health, mana, and the potions and scrolls you carry.
+- Mass Effect 3: pick the upgrades of every power at ranks 4, 5 and 6, for Shepard and the squad.
+- Divinity: Original Sin Enhanced Edition: edit the six attributes and the unspent attribute, ability and talent points.
+- Mass Effect 2 and 3: change Shepard's origin and reputation.
+- Borderlands (2009): change the item level of every weapon, shield, grenade mod and class mod.
+- Grim Dawn: factions, classes and masteries show by name.
 - Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 - Minecraft Java and Bedrock: fill empty slots, swap or remove items, and add or remove enchantments in the inventory, armour slots and ender chest. The player's position, the game rules and a Repair all items button are new too.
 - Skyrim: set health, magicka, stamina, carry weight and dragon souls, and learn spells from a list sorted by school.
@@ -132,6 +162,10 @@
 - Super Mario Sunshine location names no longer show stray formatting codes.
 - More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
 - Final Fantasy XII The Zodiac Age: new game screen. Edit gil, levels, stats, jobs, licenses, gambits and gear, and set how many of every item and piece of loot you own.
+- Animal Crossing: New Horizons: new screens for Bells, Nook Miles, items, recipes, turnip prices, villagers and house loans.
+- The Legend of Zelda: Breath of the Wild: change the durability and bonuses of weapons, bows and shields, upgrade and dye armour, and raise the bond with your horses.
+- Fire Emblem Engage: new screen for money, characters, classes, skills, equipment, the convoy, bonds, supports and bond rings.
+- Super Mario Sunshine, Luigi's Mansion and The Wind Waker: collectibles that share a description are numbered, so every blue coin, money spot and decoration can be changed.
 - Noita: every spell in your wands and bag shows by name. Swap it for another, make it always cast or give it unlimited uses, and change what your flasks and pouches hold.
 - Rogue Legacy 2: new screen for gold, ore, aether, the Living Safe, the heir's class, weapon, talent, spell and traits, New Game Plus and the house rules.
 

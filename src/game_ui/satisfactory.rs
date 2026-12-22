@@ -4,6 +4,7 @@
 
 use super::screens2::filter_box;
 use super::{fact, hero, panel, GameCtx};
+use crate::fmt::satisfactory::EMPTY;
 use crate::i18n::{tr, trf, tx};
 use crate::widgets::ListBox;
 use eframe::egui::{self, Color32, Ui};
@@ -15,9 +16,7 @@ const ACCENT: Color32 = Color32::from_rgb(232, 150, 52);
 const LIST_MAX: usize = 200;
 
 /// The button's hover text (also in `crafting::about`).
-pub const ABOUT: &str = "Raises the ores, ingots and parts already in your inventory and storage containers to their stack size \
-(100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, \
-ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.";
+pub const ABOUT: &str = tx("Raises the ores, ingots and parts already in your inventory and storage containers to their stack size (100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.");
 
 const UNLOCKS: &[&str] = &[tx("Milestones"), tx("MAM research"), tx("Alternate recipes"), tx("AWESOME Shop"), tx("Other unlocks")];
 const SLUGS: &[(&str, &str)] = &[
@@ -111,12 +110,15 @@ fn inventories(ui: &mut Ui, cx: &mut GameCtx) {
     let q = filter_box(ui, "satisfactory_filter", &tr("item or building"));
     // Rows are built only for the inventories shown, so a big factory stays smooth.
     let name = |i: usize| cx.text(&format!("/Inventories/{i}/Name")).unwrap_or_default();
-    let has_stacks = |i: usize| cx.get(&format!("/Inventories/{i}/Stacks")).and_then(Value::as_array).is_some_and(|a| !a.is_empty());
+    // An empty container is listed too when something can be put in it.
+    let listed = |i: usize| ["Stacks", "New items"].iter().any(|k| cx.get(&format!("/Inventories/{i}/{k}")).and_then(Value::as_array).is_some_and(|a| !a.is_empty()));
     let mut total_matching = 0;
     let mut matching: Vec<(usize, String, Vec<Row>)> = vec![];
-    for i in 0..total {
+    let mut order: Vec<usize> = (0..total).collect();
+    order.sort_by_key(|&i| cx.get(&format!("/Inventories/{i}/Stacks/0")).is_none());
+    for i in order {
         if q.is_empty() {
-            if !has_stacks(i) {
+            if !listed(i) {
                 continue;
             }
             total_matching += 1;
@@ -127,8 +129,9 @@ fn inventories(ui: &mut Ui, cx: &mut GameCtx) {
         }
         let n = name(i);
         let all = rows(cx, i);
-        let shown: Vec<Row> = if n.to_lowercase().contains(&q) { all } else { all.into_iter().filter(|r| r.item.to_lowercase().contains(&q)).collect() };
-        if shown.is_empty() {
+        let named = n.to_lowercase().contains(&q);
+        let shown: Vec<Row> = if named { all } else { all.into_iter().filter(|r| r.item.to_lowercase().contains(&q)).collect() };
+        if shown.is_empty() && !(named && listed(i)) {
             continue;
         }
         total_matching += 1;
@@ -148,6 +151,7 @@ fn inventories(ui: &mut Ui, cx: &mut GameCtx) {
         for (n, (i, inv_name, list)) in matching.iter().enumerate() {
             let title = format!("{}  \u{00B7}  {}", inv_name, trf("{0} stacks", &[&list.len()]));
             egui::CollapsingHeader::new(title).id_salt(("satisfactory_inv", i)).default_open(n == 0 || !q.is_empty()).show(ui, |ui| {
+                new_items(ui, cx, *i);
                 egui::Grid::new(("satisfactory_grid", i)).num_columns(2).spacing([14.0, 4.0]).striped(true).show(ui, |ui| {
                     for r in list {
                         cx.label(ui, &r.item, &r.ptr);
@@ -159,6 +163,24 @@ fn inventories(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     ui.weak(tr("Counts go up to the item's stack size. Fluids and items the editor doesn't know are shown only."));
+    ui.weak(tr("Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container."));
+}
+
+/// The items being put in an inventory's empty slots, and a row to add one more.
+fn new_items(ui: &mut Ui, cx: &mut GameCtx, i: usize) {
+    let slots = cx.get(&format!("/Inventories/{i}/New items")).and_then(Value::as_array).map_or(0, Vec::len);
+    let ptr = |k: usize, key: &str| format!("/Inventories/{i}/New items/{k}/{key}");
+    let picked: Vec<bool> = (0..slots).map(|k| cx.text(&ptr(k, "Item")).is_some_and(|t| t != EMPTY)).collect();
+    let next = picked.iter().position(|p| !p);
+    for k in (0..slots).filter(|k| picked[*k] || Some(*k) == next) {
+        ui.horizontal(|ui| {
+            ui.label(tr("Add item:"));
+            cx.editor_named(ui, &ptr(k, "Item"), 200.0, tr("Item to add"));
+            if picked[k] {
+                cx.editor(ui, &ptr(k, "Count"), 90.0);
+            }
+        });
+    }
 }
 
 fn depot(ui: &mut Ui, cx: &mut GameCtx) {

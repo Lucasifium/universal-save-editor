@@ -561,7 +561,24 @@ pub(super) const SOTF_GAME: Spec = Spec {
     sections: &[Section {
         title: "Game clock",
         rows: &[("Day", "/Data/GameState/GameDays"), ("Hour", "/Data/GameState/GameHours"), ("Minute", "/Data/GameState/GameMinutes"), ("Second", "/Data/GameState/GameSeconds")],
+    }, Section {
+        title: "Companions",
+        rows: &[("Kelvin is dead", "/Data/GameState/IsRobbyDead"), ("Virginia is dead", "/Data/GameState/IsVirginiaDead")],
     }],
+    lists: &[],
+    tables: &[],
+};
+
+/// Drawn by `game_ui::sotf`.
+pub(super) const SOTF_WORLD: Spec = Spec {
+    name: "Sons of the Forest: companions",
+    tab: "Companions",
+    accent: (90, 150, 70),
+    kind: None,
+    markers: &["/Data/VailWorldSim/Actors"],
+    subtitle: "SaveData.json. How Kelvin and Virginia are doing.",
+    tiles: &[],
+    sections: &[],
     lists: &[],
     tables: &[],
 };
@@ -1746,7 +1763,7 @@ pub(super) const FF13: Spec = Spec {
                 cap: crate::fmt::ff13::STACK,
                 caps: &[],
                 estimate: false,
-                label: "", about: "Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.",
+                label: "", about: "Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.",
             }),
         },
     ],
