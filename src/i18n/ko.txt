@@ -889,6 +889,74 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2}포인트 중 {1} 사용
 
+# src/game_ui/kenshi.rs
+
+Game screen: cats, faction relations and research (quick.save), and each squad member's attributes, skills, health and bags (.platoon files)
+= 게임 화면: 고양이, 세력 관계, 연구(quick.save)와 부대원별 능력치, 기술, 체력, 소지품(.platoon 파일)
+
+How each faction feels about yours, from −100 (at war) to 100 (allies).
+= 각 세력이 당신의 세력을 어떻게 생각하는지 나타냅니다. −100(전쟁)부터 100(동맹)까지입니다.
+
+Learn all research
+= 모든 연구 배우기
+
+Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found.
+= 연구대에서 배울 수 있는 것을 모두 배웁니다. 무기와 방어구 설계도는 여전히 사거나 찾아야 합니다.
+
+Make friends with everyone you've met
+= 만난 모든 세력과 친해지기
+
+Met
+= 만난 세력
+
+New items
+= 새 아이템
+
+Not met yet
+= 아직 만나지 못한 세력
+
+Put in backpack
+= 배낭에 넣기
+
+Raises the building materials, plates, ores, fabrics, components, crops and other crafting materials this squad carries to a full stack each. Many of them stack only in trader's, wooden and animal backpacks. Food, medicine, books and gear are left alone.
+= 이 부대가 지닌 건축 자재, 판, 광석, 직물, 부품, 작물 등 제작 재료를 각각 최대 묶음까지 채웁니다. 상당수는 상인용, 나무, 동물 배낭에서만 겹쳐집니다. 음식, 의약품, 책, 장비는 그대로 둡니다.
+
+Relations
+= 관계
+
+Save first, then add more.
+= 먼저 저장한 다음 더 추가하세요.
+
+Sets the relation with every faction you have met to 100, bandits included.
+= 도적을 포함해 만난 모든 세력과의 관계를 100으로 설정합니다.
+
+Take out
+= 꺼내기
+
+Tech level {0}
+= 기술 레벨 {0}
+
+There is no room for it in the backpack.
+= 배낭에 넣을 자리가 없습니다.
+
+There is no room left for {0} in the backpack.
+= 배낭에 {0}을(를) 넣을 자리가 남아 있지 않습니다.
+
+Tick what to learn. What a subject builds on is learned with it, and nothing is used up.
+= 배울 항목에 체크하세요. 선행 연구도 함께 배우며 아무것도 소모되지 않습니다.
+
+New gear comes in the best grade a smith can make. Put it on in the game.
+= 새 장비는 대장장이가 만들 수 있는 최고 등급입니다. 게임에서 착용하세요.
+
+New items go into a backpack. This character isn't wearing one.
+= 새 아이템은 배낭에 들어갑니다. 이 캐릭터는 배낭을 메고 있지 않습니다.
+
+Core
+= 기본
+
+Electrics
+= 전기
+
 # src/game_ui/oni.rs
 
 Active (% of that time)
@@ -30617,9 +30685,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = 게임 화면: 모든 것 해금 스위치, VS 및 사운드 옵션, 각 컵의 그랑프리 진행도, 모든 클래스에서 서른 대의 머신 전부로 획득한 컵, 스물네 개 코스 전체의 타임 어택 기록(5위까지와 최고 랩), 데스 레이스 기록. 각 블록의 합계는 저장할 때 다시 만들어지며, 에뮬레이터의 .sra 및 .srm 세이브는 워드 순서 교환 여부와 관계없이 열립니다. 공개 세이브로 확인했으며
-
-Game screen: the faction's cats (quick.save) and, in each squad's .platoon file, every member's attributes and skills, the health of each body part, blood, hunger, bleeding, lost or robotic limbs and the dead, unconscious and coma flags, with a button to max everyone's stats. Checked on public saves
-= 게임 화면: 진영의 고양이(quick.save)와 각 분대의 .platoon 파일에 있는 모든 대원의 능력치와 스킬, 각 신체 부위의 체력, 혈액, 허기, 출혈, 상실했거나 로봇인 팔다리, 사망, 의식 불명, 혼수 플래그. 모든 대원의 능력치를 최대로 올리는 버튼이 있습니다. 공개 세이브로 확인했으며
 
 Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree). Checked on a public save
 = 게임 화면: farms.xml의 농장 돈과 대출, careerSavegame.xml의 난이도, 게임 규칙, 플레이 시간(일반 XML, 모든 값은 트리에서 이름으로 표시). 공개 세이브로 확인했으며

@@ -889,6 +889,74 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2} puandan {1} kullanıldı
 
+# src/game_ui/kenshi.rs
+
+Game screen: cats, faction relations and research (quick.save), and each squad member's attributes, skills, health and bags (.platoon files)
+= Oyun ekranı: kediler, grup ilişkileri ve araştırmalar (quick.save) ile her takım üyesinin nitelikleri, becerileri, sağlığı ve çantaları (.platoon dosyaları)
+
+How each faction feels about yours, from −100 (at war) to 100 (allies).
+= Her grubun sizinkine bakışı, −100 (savaşta) ile 100 (müttefik) arası.
+
+Learn all research
+= Tüm araştırmaları öğren
+
+Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found.
+= Araştırma tezgâhının öğretebileceği her şeyi öğretir. Silah ve zırh planları yine satın alınır ya da bulunur.
+
+Make friends with everyone you've met
+= Tanıştığın herkesle dost ol
+
+Met
+= Tanışılanlar
+
+New items
+= Yeni eşyalar
+
+Not met yet
+= Henüz tanışılmayanlar
+
+Put in backpack
+= Sırt çantasına koy
+
+Raises the building materials, plates, ores, fabrics, components, crops and other crafting materials this squad carries to a full stack each. Many of them stack only in trader's, wooden and animal backpacks. Food, medicine, books and gear are left alone.
+= Bu takımın taşıdığı yapı malzemelerini, levhaları, cevherleri, kumaşları, parçaları, ürünleri ve diğer üretim malzemelerini tam yığına çıkarır. Birçoğu yalnızca tüccar, ahşap ve hayvan sırt çantalarında yığılır. Yiyecek, ilaç, kitap ve donanıma dokunulmaz.
+
+Relations
+= İlişkiler
+
+Save first, then add more.
+= Önce kaydedin, sonra daha fazlasını ekleyin.
+
+Sets the relation with every faction you have met to 100, bandits included.
+= Haydutlar dahil tanıştığınız her grupla ilişkiyi 100 yapar.
+
+Take out
+= Çıkar
+
+Tech level {0}
+= Teknoloji seviyesi {0}
+
+There is no room for it in the backpack.
+= Sırt çantasında bunun için yer yok.
+
+There is no room left for {0} in the backpack.
+= Sırt çantasında {0} için yer kalmadı.
+
+Tick what to learn. What a subject builds on is learned with it, and nothing is used up.
+= Öğrenilecekleri işaretleyin. Bir konunun dayandıkları onunla birlikte öğrenilir ve hiçbir şey harcanmaz.
+
+New gear comes in the best grade a smith can make. Put it on in the game.
+= Yeni donanım, bir demircinin yapabileceği en iyi kalitede gelir. Oyunda kuşanın.
+
+New items go into a backpack. This character isn't wearing one.
+= Yeni eşyalar sırt çantasına girer. Bu karakter çanta takmıyor.
+
+Core
+= Temel
+
+Electrics
+= Elektrik
+
 # src/game_ui/oni.rs
 
 Active (% of that time)
@@ -30617,9 +30685,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = Oyun ekranı: her şeyin kilidi açık anahtarı, VS ve ses seçenekleri, her kupanın Grand Prix ilerlemesi, her sınıfta otuz makinenin tümüyle kazanılan kupalar, yirmi dört pistin tamamının Time Attack süreleri (beş sıra ve en iyi tur) ve Death Race süresi. Her bloğun toplamı kaydederken yeniden oluşturulur; emülatörün .sra ve .srm kayıtları kelimeleri değiştirilmiş ya da değiştirilmemiş olarak açılır. Herkese açık kayıtlarda denetlendi
-
-Game screen: the faction's cats (quick.save) and, in each squad's .platoon file, every member's attributes and skills, the health of each body part, blood, hunger, bleeding, lost or robotic limbs and the dead, unconscious and coma flags, with a button to max everyone's stats. Checked on public saves
-= Oyun ekranı: hizbin kedileri (quick.save) ve her takımın .platoon dosyasında her üyenin nitelikleri ve yetenekleri, her vücut bölümünün canı, kan, açlık, kanama, kaybedilmiş veya robotik uzuvlar ile ölü, baygın ve koma bayrakları; herkesin istatistiklerini azamiye çıkaran bir düğmeyle. Herkese açık kayıtlarda denetlendi
 
 Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree). Checked on a public save
 = Oyun ekranı: farms.xml içindeki çiftliğin parası ve kredisi ile careerSavegame.xml içindeki zorluk, oyun kuralları ve oynama süresi (düz XML, her değer Ağaç'ta adıyla). Herkese açık bir kayıtta denetlendi

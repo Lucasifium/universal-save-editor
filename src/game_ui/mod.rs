@@ -39,6 +39,7 @@ mod golden_sun;
 mod half_life;
 mod indie;
 mod infinity;
+mod kenshi;
 mod kotor;
 mod larian;
 mod last_epoch;
@@ -1021,8 +1022,8 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::DyingLight => screens2::dying_light(ui, cx),
         Game::Witcher3 => screens2::witcher3(ui, cx),
         Game::Cyberpunk => screens2::cyberpunk(ui, cx),
-        Game::Kenshi => screens2::kenshi(ui, cx),
-        Game::KenshiSquad => screens2::kenshi_squad(ui, cx),
+        Game::Kenshi => kenshi::show(ui, cx),
+        Game::KenshiSquad => kenshi::squad(ui, cx),
         Game::Palworld => screens2::palworld(ui, cx),
         Game::PalworldWorld => palworld::show(ui, cx),
         Game::P3r => screens2::p3r(ui, cx),

@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Kenshi: change faction relations, learn research, set weapon and armour grades, and put items into backpacks
 - Oxygen Not Included: the map now opens for colonies where it said it couldn't be read.
 - Oxygen Not Included: give duplicants the traits, interests and skills you want, fill their health and food, clear their stress, and set how much every geyser gives.
 - Don't Starve and Don't Starve Together: add, swap and remove items in the inventory, backpack and chests, repair gear, freshen food, fill every stack of crafting materials and learn recipes. The season can be changed too.

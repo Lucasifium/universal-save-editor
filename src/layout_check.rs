@@ -569,6 +569,7 @@ fn fixtures(ctx: &egui::Context) -> Vec<Fixture> {
     for (raw, file, name) in [
         (game_ui::dont_starve::tests::sample(), "survival_1", "Don't Starve (world)"),
         (crate::fmt::oni::tests::sample(), "Test Colony.sav", "Oxygen Not Included (made-up colony)"),
+        (crate::fmt::kenshi::tests::world_sample(), "quick.save", "Kenshi (made-up faction)"),
     ] {
         let d = decode_with(&raw, &Options::for_path(std::path::Path::new(file)));
         if let Content::Tree(t) = &d.content {

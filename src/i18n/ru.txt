@@ -889,6 +889,74 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: использовано {1} из {2} очков
 
+# src/game_ui/kenshi.rs
+
+Game screen: cats, faction relations and research (quick.save), and each squad member's attributes, skills, health and bags (.platoon files)
+= Экран игры: кошки, отношения с фракциями и исследования (quick.save), а также характеристики, навыки, здоровье и сумки каждого бойца отряда (файлы .platoon)
+
+How each faction feels about yours, from −100 (at war) to 100 (allies).
+= Как каждая фракция относится к вашей: от −100 (война) до 100 (союз).
+
+Learn all research
+= Изучить все исследования
+
+Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found.
+= Изучает всё, чему учит исследовательский стол. Чертежи оружия и брони по-прежнему нужно покупать или находить.
+
+Make friends with everyone you've met
+= Подружиться со всеми знакомыми
+
+Met
+= Знакомые
+
+New items
+= Новые предметы
+
+Not met yet
+= Ещё не встречались
+
+Put in backpack
+= Положить в рюкзак
+
+Raises the building materials, plates, ores, fabrics, components, crops and other crafting materials this squad carries to a full stack each. Many of them stack only in trader's, wooden and animal backpacks. Food, medicine, books and gear are left alone.
+= Увеличивает строительные материалы, пластины, руду, ткани, детали, урожай и другие материалы для крафта, которые несёт этот отряд, до полной стопки. Многие складываются в стопки только в торговых, деревянных и вьючных рюкзаках. Еда, медикаменты, книги и снаряжение не меняются.
+
+Relations
+= Отношения
+
+Save first, then add more.
+= Сначала сохраните, затем добавляйте ещё.
+
+Sets the relation with every faction you have met to 100, bandits included.
+= Устанавливает отношения со всеми встреченными фракциями на 100, включая бандитов.
+
+Take out
+= Убрать
+
+Tech level {0}
+= Технический уровень {0}
+
+There is no room for it in the backpack.
+= В рюкзаке нет для этого места.
+
+There is no room left for {0} in the backpack.
+= В рюкзаке не осталось места для {0}.
+
+Tick what to learn. What a subject builds on is learned with it, and nothing is used up.
+= Отметьте, что изучить. Основы темы изучаются вместе с ней, и ничего не тратится.
+
+New gear comes in the best grade a smith can make. Put it on in the game.
+= Новое снаряжение имеет лучшее качество, доступное кузнецу. Наденьте его в игре.
+
+New items go into a backpack. This character isn't wearing one.
+= Новые предметы кладутся в рюкзак. У этого персонажа его нет.
+
+Core
+= Основы
+
+Electrics
+= Электрика
+
 # src/game_ui/oni.rs
 
 Active (% of that time)
@@ -30617,9 +30685,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = Экран игры: переключатель «всё разблокировано», параметры VS и звука, прогресс Гран-при каждого кубка, кубки, выигранные на всех тридцати машинах в каждом классе, время Time Attack (пять мест и лучший круг) на всех двадцати четырёх трассах и время Death Race. Сумма каждого блока пересчитывается при сохранении; сохранения эмулятора .sra и .srm открываются с переставленными словами или без перестановки. Проверено на публичных сохранениях
-
-Game screen: the faction's cats (quick.save) and, in each squad's .platoon file, every member's attributes and skills, the health of each body part, blood, hunger, bleeding, lost or robotic limbs and the dead, unconscious and coma flags, with a button to max everyone's stats. Checked on public saves
-= Экран игры: кошки фракции (quick.save) и, в файле .platoon каждого отряда, атрибуты и навыки каждого бойца, здоровье каждой части тела, кровь, голод, кровотечение, потерянные или роботизированные конечности, а также флаги мёртв, без сознания и кома, с кнопкой для максимума всех характеристик. Проверено на публичных сохранениях
 
 Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree). Checked on a public save
 = Экран игры: деньги и кредит фермы из farms.xml, а также сложность, правила игры и время игры из careerSavegame.xml (обычный XML, каждое значение по имени в Дереве). Проверено на публичном сохранении

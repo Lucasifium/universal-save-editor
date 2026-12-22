@@ -889,6 +889,74 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: użyto {1} z {2} punktów
 
+# src/game_ui/kenshi.rs
+
+Game screen: cats, faction relations and research (quick.save), and each squad member's attributes, skills, health and bags (.platoon files)
+= Ekran gry: koty, relacje z frakcjami i badania (quick.save) oraz atrybuty, umiejętności, zdrowie i torby każdego członka oddziału (pliki .platoon)
+
+How each faction feels about yours, from −100 (at war) to 100 (allies).
+= Jak każda frakcja postrzega twoją, od −100 (wojna) do 100 (sojusz).
+
+Learn all research
+= Opanuj wszystkie badania
+
+Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found.
+= Opanowuje wszystko, czego uczy stół badawczy. Schematy broni i pancerzy nadal trzeba kupić lub znaleźć.
+
+Make friends with everyone you've met
+= Zaprzyjaźnij się ze wszystkimi poznanymi
+
+Met
+= Poznane
+
+New items
+= Nowe przedmioty
+
+Not met yet
+= Jeszcze niepoznane
+
+Put in backpack
+= Włóż do plecaka
+
+Raises the building materials, plates, ores, fabrics, components, crops and other crafting materials this squad carries to a full stack each. Many of them stack only in trader's, wooden and animal backpacks. Food, medicine, books and gear are left alone.
+= Uzupełnia materiały budowlane, płyty, rudy, tkaniny, części, plony i inne materiały rzemieślnicze niesione przez ten oddział do pełnych stosów. Wiele z nich układa się w stosy tylko w plecakach kupieckich, drewnianych i zwierzęcych. Jedzenie, leki, książki i wyposażenie pozostają bez zmian.
+
+Relations
+= Relacje
+
+Save first, then add more.
+= Najpierw zapisz, potem dodaj więcej.
+
+Sets the relation with every faction you have met to 100, bandits included.
+= Ustawia relacje z każdą poznaną frakcją na 100, także z bandytami.
+
+Take out
+= Wyjmij
+
+Tech level {0}
+= Poziom technologii {0}
+
+There is no room for it in the backpack.
+= Nie ma na to miejsca w plecaku.
+
+There is no room left for {0} in the backpack.
+= W plecaku nie ma już miejsca na {0}.
+
+Tick what to learn. What a subject builds on is learned with it, and nothing is used up.
+= Zaznacz, czego się nauczyć. Podstawy danego tematu są opanowywane razem z nim i nic nie jest zużywane.
+
+New gear comes in the best grade a smith can make. Put it on in the game.
+= Nowe wyposażenie ma najlepszą jakość, jaką potrafi wykonać kowal. Załóż je w grze.
+
+New items go into a backpack. This character isn't wearing one.
+= Nowe przedmioty trafiają do plecaka. Ta postać go nie nosi.
+
+Core
+= Podstawy
+
+Electrics
+= Elektryka
+
 # src/game_ui/oni.rs
 
 Active (% of that time)
@@ -30617,9 +30685,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = Ekran gry: przełącznik wszystkiego odblokowanego, opcje VS i dźwięku, postęp Grand Prix każdego pucharu, puchary wygrane wszystkimi trzydziestoma maszynami w każdej klasie, czasy Time Attack (pięć miejsc i najlepsze okrążenie) wszystkich dwudziestu czterech tras oraz czas Death Race. Suma każdego bloku jest tworzona ponownie przy zapisie; zapisy .sra i .srm z emulatora otwierają się z zamienionymi słowami lub bez. Sprawdzono na publicznych zapisach
-
-Game screen: the faction's cats (quick.save) and, in each squad's .platoon file, every member's attributes and skills, the health of each body part, blood, hunger, bleeding, lost or robotic limbs and the dead, unconscious and coma flags, with a button to max everyone's stats. Checked on public saves
-= Ekran gry: koty frakcji (quick.save) oraz, w pliku .platoon każdego oddziału, atrybuty i umiejętności każdego członka, zdrowie każdej części ciała, krew, głód, krwawienie, utracone lub robotyczne kończyny oraz flagi martwy, nieprzytomny i śpiączka, z przyciskiem do maksymalizacji statystyk wszystkich. Sprawdzono na publicznych zapisach
 
 Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree). Checked on a public save
 = Ekran gry: pieniądze i pożyczka gospodarstwa z farms.xml oraz poziom trudności, zasady gry i czas gry z careerSavegame.xml (zwykły XML, każda wartość według nazwy w Drzewie). Sprawdzono na publicznym zapisie

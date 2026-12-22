@@ -106,7 +106,7 @@ pub fn files_text(g: &GameInfo) -> &'static str {
 const FULL: &str = "Game screen";
 const SUBNAUTICA: &str = "Game screen: health, food, water and oxygen, battery charge, the inventory with 41 materials and supplies to add by name, over 100 blueprints and the game mode";
 const BELOW_ZERO: &str = "Game screen: health, food, water and oxygen, battery charge and the game mode";
-const KENSHI: &str = "Game screen: the faction's cats (quick.save) and, in each squad's .platoon file, every member's attributes and skills, the health of each body part, blood, hunger, bleeding, lost or robotic limbs and the dead, unconscious and coma flags, with a button to max everyone's stats. Checked on public saves";
+const KENSHI: &str = "Game screen: cats, faction relations and research (quick.save), and each squad member's attributes, skills, health and bags (.platoon files)";
 const VALUES: &str = "Values and Tree";
 const HEX: &str = "Hex view and Value search (find a number you know, then change it)";
 const METRO: &str = "Game screen for the level saves (.player); the auto save is unpacked for Value search. Metro Exodus has a Max crafting materials button that fills metal and chemicals to 300 (the Reader and Ranger Hardcore limit; Normal allows more)";

@@ -889,6 +889,74 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}：已用 {1}/{2} 點
 
+# src/game_ui/kenshi.rs
+
+Game screen: cats, faction relations and research (quick.save), and each squad member's attributes, skills, health and bags (.platoon files)
+= 遊戲介面：貓、派系關係和研究（quick.save），以及每名隊員的屬性、技能、生命和背包（.platoon 檔案）
+
+How each faction feels about yours, from −100 (at war) to 100 (allies).
+= 各派系對你的派系的態度，從 −100（交戰）到 100（同盟）。
+
+Learn all research
+= 學會全部研究
+
+Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found.
+= 學會研究臺能教的一切。武器和護甲藍圖仍需購買或尋找。
+
+Make friends with everyone you've met
+= 與所有遇見過的派系交好
+
+Met
+= 已遇見
+
+New items
+= 新物品
+
+Not met yet
+= 尚未遇見
+
+Put in backpack
+= 放入背包
+
+Raises the building materials, plates, ores, fabrics, components, crops and other crafting materials this squad carries to a full stack each. Many of them stack only in trader's, wooden and animal backpacks. Food, medicine, books and gear are left alone.
+= 將這支小隊攜帶的建築材料、板材、礦石、布料、零件、作物及其他製作材料各補滿一組。其中許多只能在商人背包、木製背包和動物背包中堆疊。食物、藥品、書籍和裝備保持不變。
+
+Relations
+= 關係
+
+Save first, then add more.
+= 請先儲存，再繼續新增。
+
+Sets the relation with every faction you have met to 100, bandits included.
+= 將與所有遇見過的派系（包括強盜）的關係設為 100。
+
+Take out
+= 取出
+
+Tech level {0}
+= 科技等級 {0}
+
+There is no room for it in the backpack.
+= 背包裡放不下。
+
+There is no room left for {0} in the backpack.
+= 背包裡已沒有空間放 {0}。
+
+Tick what to learn. What a subject builds on is learned with it, and nothing is used up.
+= 勾選要學會的內容。前置研究會一併學會，不消耗任何物品。
+
+New gear comes in the best grade a smith can make. Put it on in the game.
+= 新裝備為鐵匠能打造的最高等級。請在遊戲中穿戴。
+
+New items go into a backpack. This character isn't wearing one.
+= 新物品會放入背包。該角色沒有背背包。
+
+Core
+= 核心
+
+Electrics
+= 電力
+
 # src/game_ui/oni.rs
 
 Active (% of that time)
@@ -30615,9 +30683,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = 遊戲畫面：全部解鎖開關、VS 和聲音選項、每個盃賽的大獎賽進度、在每個級別中使用全部三十臺機體贏得的杯賽、全部二十四條賽道的計時賽成績（前五名和最佳圈速）以及 Death Race 時間。儲存時會重新生成每個區塊的總和檢查碼；模擬器的 .sra 和 .srm 存檔無論字序是否交換均可開啟。已在公開存檔上檢查
-
-Game screen: the faction's cats (quick.save) and, in each squad's .platoon file, every member's attributes and skills, the health of each body part, blood, hunger, bleeding, lost or robotic limbs and the dead, unconscious and coma flags, with a button to max everyone's stats. Checked on public saves
-= 遊戲畫面：派系的 cats（quick.save），以及每個小隊 .platoon 檔案中每位成員的屬性和技能、各身體部位的生命值、血量、飢餓、出血、缺失或機械肢體，以及死亡、昏迷和昏厥標誌，並帶有將所有人屬性拉滿的按鈕。已在公開存檔上檢查
 
 Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree). Checked on a public save
 = 遊戲畫面：來自 farms.xml 的農場金錢和貸款，以及來自 careerSavegame.xml 的難度、遊戲規則和遊戲時間（純 XML，每個數值都以名稱顯示在樹狀檢視中）。已在公開存檔上檢查

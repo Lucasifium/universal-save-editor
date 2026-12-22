@@ -889,6 +889,74 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2}ポイント中{1}使用
 
+# src/game_ui/kenshi.rs
+
+Game screen: cats, faction relations and research (quick.save), and each squad member's attributes, skills, health and bags (.platoon files)
+= ゲーム画面：猫、勢力との関係、研究（quick.save）、部隊メンバーごとの能力値、スキル、体力、持ち物（.platoonファイル）
+
+How each faction feels about yours, from −100 (at war) to 100 (allies).
+= 各勢力があなたの勢力をどう思っているか。−100（戦争状態）から100（同盟）まで。
+
+Learn all research
+= すべての研究を習得
+
+Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found.
+= 研究台で学べることをすべて習得します。武器と防具の設計図は、これまでどおり購入するか見つける必要があります。
+
+Make friends with everyone you've met
+= 出会った全勢力と友好関係を結ぶ
+
+Met
+= 出会った勢力
+
+New items
+= 新しいアイテム
+
+Not met yet
+= まだ出会っていない勢力
+
+Put in backpack
+= バックパックに入れる
+
+Raises the building materials, plates, ores, fabrics, components, crops and other crafting materials this squad carries to a full stack each. Many of them stack only in trader's, wooden and animal backpacks. Food, medicine, books and gear are left alone.
+= この部隊が持っている建築資材、鉄板、鉱石、布、部品、作物などの製作素材を、それぞれ最大スタックまで増やします。多くは商人用、木製、動物用のバックパックでのみ重ねられます。食料、医薬品、本、装備は変更しません。
+
+Relations
+= 関係
+
+Save first, then add more.
+= 先に保存してから、さらに追加してください。
+
+Sets the relation with every faction you have met to 100, bandits included.
+= 出会ったすべての勢力との関係を、盗賊も含めて100にします。
+
+Take out
+= 取り出す
+
+Tech level {0}
+= 技術レベル{0}
+
+There is no room for it in the backpack.
+= バックパックに入れる場所がありません。
+
+There is no room left for {0} in the backpack.
+= バックパックに{0}を入れる場所が残っていません。
+
+Tick what to learn. What a subject builds on is learned with it, and nothing is used up.
+= 習得する項目にチェックを入れます。前提となる研究も一緒に習得され、何も消費しません。
+
+New gear comes in the best grade a smith can make. Put it on in the game.
+= 新しい装備は、鍛冶師が作れる最高の等級になります。ゲーム内で装備してください。
+
+New items go into a backpack. This character isn't wearing one.
+= 新しいアイテムはバックパックに入ります。このキャラクターは背負っていません。
+
+Core
+= 基本
+
+Electrics
+= 電気
+
 # src/game_ui/oni.rs
 
 Active (% of that time)
@@ -30615,9 +30683,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = ゲーム画面: 全アンロックのスイッチ、VS とサウンドのオプション、各カップのグランプリの進行状況、全クラスで 30 台すべてのマシンで獲得したカップ、全 24 コースのタイムアタックのタイム (5 位までとベストラップ)、デスレースのタイム。各ブロックの合計値は保存時に作り直されます。エミュレーターの .sra と .srm のセーブはワード入れ替えの有無にかかわらず開きます。公開セーブで確認済みですが
-
-Game screen: the faction's cats (quick.save) and, in each squad's .platoon file, every member's attributes and skills, the health of each body part, blood, hunger, bleeding, lost or robotic limbs and the dead, unconscious and coma flags, with a button to max everyone's stats. Checked on public saves
-= ゲーム画面: 勢力のネコ (quick.save) と、各分隊の .platoon ファイル内にある全メンバーの能力値とスキル、各部位の体力、血液、空腹、出血、失った手足や義肢、死亡・気絶・昏睡のフラグ。全員のステータスを最大にするボタン付き。公開セーブで確認済みですが
 
 Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree). Checked on a public save
 = ゲーム画面: farms.xml の農場の所持金とローン、および careerSavegame.xml の難易度、ゲームルール、プレイ時間 (プレーンな XML で、すべての値が名前付きでツリーに表示されます)。公開セーブで確認済みですが
