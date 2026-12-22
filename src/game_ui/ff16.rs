@@ -48,6 +48,6 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             _ => tr("Potions and tonics in your satchel, up to the most the game shows for each with the satchel fully expanded."),
         });
     });
-    ui.weak(tr("Level and HP come from experience and gear, so they are shown but not edited. Materials you have never picked up aren't in the save yet. The save's checksum is written again when you save. Tried in the game.",
+    ui.weak(tr("Level and HP come from experience and gear, so they are shown but not edited. Materials you have never picked up aren't in the save yet.",
     ));
 }

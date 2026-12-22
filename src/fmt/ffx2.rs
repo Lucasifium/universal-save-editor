@@ -120,7 +120,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.bits(&["Garment grids", name], GRIDS + i / 8, Kind::U8, (i % 8) as u32, 1, 0, 0, 1);
     }
     Ok(b.finish("Final Fantasy X-2 save", Checksum::Custom(fix)).with_note(
-        crate::i18n::tx("Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities. The save's checksum is updated when you save."),
+        crate::i18n::tx("Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP, base stats and abilities."),
     ))
 }
 
@@ -316,8 +316,7 @@ pub fn parse_ffx(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Monster Arena", l[2], l[3]], ffx::MONSTERS + i, Kind::U8, 0, l[4].parse().unwrap_or(10));
     }
     Ok(b.finish_with("Final Fantasy X save", Checksum::Custom(fix_ffx), Some(add_ffx_gear)).with_note(
-        crate::i18n::tx("Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. \
-         The checksum is updated when you save."),
+        crate::i18n::tx("Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures."),
     ))
 }
 
