@@ -163,6 +163,7 @@ pub fn spec_texts() -> Vec<&'static str> {
     let mut out = simple::texts();
     out.extend(crate::fmt::witcher3::group_names());
     out.extend(crate::fmt::dai::labels());
+    #[cfg(not(target_arch = "wasm32"))]
     out.extend(crate::fmt::zomboid::labels());
     out
 }
@@ -202,6 +203,7 @@ mod woh;
 mod workshop;
 mod xc3;
 mod yakuza7;
+#[cfg(not(target_arch = "wasm32"))]
 mod zomboid;
 
 use crate::i18n::{tr, tr_any, trf};
@@ -613,6 +615,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         crate::fmt::subnautica::KIND => Game::Subnautica,
         crate::fmt::enshrouded::KIND => Game::Enshrouded,
         crate::fmt::sdtd::KIND => Game::SevenDays,
+        #[cfg(not(target_arch = "wasm32"))]
         crate::fmt::zomboid::KIND => Game::Zomboid,
         crate::fmt::dyson_sphere::KIND => Game::DysonSphere,
         crate::fmt::ark::KIND | crate::fmt::ark::CHARACTER => Game::Ark,
@@ -1046,7 +1049,11 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::RimWorld => dashboards::rimworld(ui, cx),
         Game::Enshrouded => enshrouded::show(ui, cx),
         Game::SevenDays => seven_days::show(ui, cx),
+        #[cfg(not(target_arch = "wasm32"))]
         Game::Zomboid => zomboid::show(ui, cx),
+        // The database reader is not part of the browser version.
+        #[cfg(target_arch = "wasm32")]
+        Game::Zomboid => {}
         Game::DysonSphere => dyson_sphere::show(ui, cx),
         Game::Ark => ark::show(ui, cx),
         Game::Farming => farming::show(ui, cx),

@@ -25,7 +25,7 @@ fn sum(d: &[u8], s: usize) -> u16 {
 
 fn valid(d: &[u8], n: usize) -> bool {
     let s = n * SLOT;
-    d[s] != 0 && sum(d, s) == u16::from_le_bytes([d[s + 4], d[s + 5]])
+    d[s] != 0 && (1..=41).contains(&d[s + 0x16]) && sum(d, s) == u16::from_le_bytes([d[s + 4], d[s + 5]])
 }
 
 pub fn looks(d: &[u8]) -> bool {

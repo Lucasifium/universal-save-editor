@@ -180,4 +180,10 @@ mod tests {
         odd[card(3, 2) + 16] = 7;
         assert!(!looks(&odd) && parse(&odd).is_err());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

@@ -421,14 +421,14 @@ fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool, accent: Color32) {
             ui.set_min_width(ui.available_width());
             // A long (translated) name or heading wraps on a phone instead of pushing the boxes past the edge.
             let names_w = (ui.available_width() - 220.0).max(110.0);
-            egui::Grid::new("hades_arcana").num_columns(3).striped(true).spacing([18.0, 4.0]).max_col_width(names_w).show(ui, |ui| {
+            egui::Grid::new("hades_arcana").num_columns(3).striped(true).spacing([12.0, 4.0]).max_col_width(names_w).show(ui, |ui| {
                 ui.strong(tr("Card"));
                 ui.strong(tr("Rank"));
                 ui.strong(tr("Unlocked"));
                 ui.end_row();
                 for (name, level, unlocked) in &cards {
                     cx.label(ui, name, level);
-                    cx.compact(ui, level, 70.0);
+                    cx.compact(ui, level, 36.0);
                     // A card not unlocked yet has no such entry; the save can still be given one.
                     let unlocked = if cx.get(unlocked).is_some() { unlocked.clone() } else { join("/Unlocks/Arcana", name) };
                     if cx.get(&unlocked).is_some() {

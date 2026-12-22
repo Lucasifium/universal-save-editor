@@ -1304,7 +1304,6 @@ pub const DK64: Spec = Spec {
             (tx("Tiny Kong"), "/Mystery/General/Tiny Kong"),
             (tx("Chunky Kong"), "/Mystery/General/Chunky Kong"),
             (tx("Krusha"), "/Mystery/General/Krusha"),
-            (tx("Jetpac high score"), "/Mystery/High Scores/Jetpac/High Score"),
         ] },
     ],
     lists: &[],

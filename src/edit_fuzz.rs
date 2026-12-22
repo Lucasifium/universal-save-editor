@@ -519,3 +519,28 @@ fn edit_fuzz() {
     std::panic::set_hook(hook);
     println!("\nPROBLEM KINDS: {problems}");
 }
+
+/// Does a reader take a file that only has the right size? For the size of every file on the list
+/// (`SAVE_EDITOR_SCAN`): zeros, 0xFF, noise and plain text of that length must not open as a game's save.
+#[test]
+#[ignore]
+fn size_alone_is_not_enough() {
+    let list = std::fs::read_to_string(std::env::var("SAVE_EDITOR_SCAN").expect("SAVE_EDITOR_SCAN")).unwrap();
+    let sizes: std::collections::BTreeSet<usize> = list.lines().filter_map(|p| Some(std::fs::metadata(p.trim()).ok()?.len() as usize)).filter(|n| (16..8 << 20).contains(n)).collect();
+    let mut claimed = std::collections::BTreeMap::new();
+    for &n in &sizes {
+        let mut rng = Rng(n as u64 | 1);
+        let text: Vec<u8> = b"<notes>\nMeet at the gate at 9, bring 12 torches.\n".iter().copied().cycle().take(n).collect();
+        let tries = [("zeros", vec![0; n]), ("0xFF", vec![0xFF; n]), ("noise", (0..n).map(|_| rng.next() as u8).collect()), ("text", text)];
+        for (what, d) in tries {
+            let got = decode_with(&d, &Options::default());
+            if matches!(got.content, Content::Tree(_)) {
+                claimed.entry((got.content.kind(), what)).or_insert(n);
+            }
+        }
+    }
+    println!("{} sizes", sizes.len());
+    for ((kind, what), n) in claimed {
+        println!("CLAIMED {kind} | {what} of {n} bytes");
+    }
+}
