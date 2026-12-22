@@ -1827,9 +1827,6 @@ Bell Mage
 Bird Mage
 = Bird Mage
 
-Bread
-= パン
-
 Bucket
 = バケツ
 
@@ -3597,8 +3594,8 @@ Adoption experience
 Adoption rank
 = 里親探しランク
 
-Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health and the ammo of every weapon. Close the game first.
-= AppData\Local\PostalREDUX\Saved\SaveGames の Autosave_Classic.sav。体力と各武器の弾薬。先にゲームを終了してください。
+Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health, armor and the ammo of every weapon. Close the game first.
+= AppData\Local\PostalREDUX\Saved\SaveGames の Autosave_Classic.sav。体力、アーマー、各武器の弾薬。先にゲームを終了してください。
 
 Badge points
 = バッジポイント
@@ -3717,8 +3714,8 @@ Game screen: the bike upgrades of every rider and challenge stars
 Game screen: the day, the time, strength, hunger, hydration, proteins and vegetables
 = ゲーム画面：日数、時刻、体力、空腹、水分、たんぱく質、野菜
 
-Game_0.sav (one file per slot) from AppData\\Local\\MR4\\Saved\\SaveGames. The bike upgrades of every rider and challenge stars. Close the game first.
-= AppData\Local\MR4\Saved\SaveGames の Game_0.sav（スロットごとに1ファイル）。各ライダーのバイク強化とチャレンジの星。先にゲームを終了してください。
+Game_0.sav (one file per slot) from AppData\\Local\\MR4\\Saved\\SaveGames. The bike upgrades of every rider, challenge stars, skills, tricks and tracks. Close the game first.
+= AppData\Local\MR4\Saved\SaveGames の Game_0.sav（スロットごとに1ファイル）。各ライダーのバイク強化、チャレンジの星、スキル、トリック、コース。先にゲームを終了してください。
 
 Gears
 = ギア
@@ -3765,8 +3762,8 @@ PlayerProfile.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Historic mode
 PlayerProfile.sav from AppData\\Local\\ride3\\Saved\\SaveGames. Credits, experience and events won. Close the game first.
 = AppData\Local\ride3\Saved\SaveGames の PlayerProfile.sav。クレジット、経験値、勝利イベント数。先にゲームを終了してください。
 
-PlayerProfile.sav from AppData\\Local\\ride4\\Saved\\SaveGames. Credits and experience. Close the game first.
-= AppData\Local\ride4\Saved\SaveGames の PlayerProfile.sav。クレジットと経験値。先にゲームを終了してください。
+PlayerProfile.sav from AppData\\Local\\ride4\\Saved\\SaveGames. Credits, experience and manufacturer affinity. Close the game first.
+= AppData\Local\ride4\Saved\SaveGames の PlayerProfile.sav。クレジット、経験値、メーカーとの相性。先にゲームを終了してください。
 
 PlayerProfile.sav from AppData\\Local\\supercross2\\Saved\\SaveGames. Credits and prestige. Close the game first.
 = AppData\Local\supercross2\Saved\SaveGames の PlayerProfile.sav。クレジットとプレステージ。先にゲームを終了してください。
@@ -3816,8 +3813,8 @@ Secret areas
 Shift
 = シフト
 
-SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps and totals. Close the game first.
-= AppData\Local\SupralandSIU\Saved\SaveGames の SixInchesSave1.sav（スロットごとに1ファイル）。コイン、体力、剣の性能、ジャンプ、合計。先にゲームを終了してください。
+SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps, abilities and totals. Close the game first.
+= AppData\Local\SupralandSIU\Saved\SaveGames の SixInchesSave1.sav（スロットごとに1ファイル）。コイン、体力、剣の性能、ジャンプ、能力、合計。先にゲームを終了してください。
 
 Speeding tickets
 = スピード違反
@@ -3840,8 +3837,8 @@ Voodoo dolls
 Weapons picked up
 = 拾った武器
 
-gamesaveslot_01.sav (one file per slot) from AppData\\Local\\The_Dark_Occult\\Saved\\SaveGames. Talismans, voodoo dolls and crow eyes. Close the game first.
-= AppData\Local\The_Dark_Occult\Saved\SaveGames の gamesaveslot_01.sav（スロットごとに1ファイル）。タリスマン、ブードゥー人形、カラスの目。先にゲームを終了してください。
+gamesaveslot_01.sav (one file per slot) from AppData\\Local\\The_Dark_Occult\\Saved\\SaveGames. Talismans, voodoo dolls, crow eyes and the flashlight battery. Close the game first.
+= AppData\Local\The_Dark_Occult\Saved\SaveGames の gamesaveslot_01.sav（スロットごとに1ファイル）。タリスマン、ブードゥー人形、カラスの目、懐中電灯の電池。先にゲームを終了してください。
 
 global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechanic Simulator 2015\\profile1. Money, experience and totals. Close the game first.
 = AppData\LocalLow\Red Dot Games\Car Mechanic Simulator 2015\profile1 の global（プロフィールごとに1ファイル）。お金、経験値、合計。先にゲームを終了してください。
@@ -3849,8 +3846,8 @@ global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechani
 profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
 = AppData\Local\Quadriga Games\Police Force 2 の profiles2.json。各プロフィールのスコア、シフト、支持率。先にゲームを終了してください。
 
-saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, strength, hunger, hydration, proteins and vegetables. Close the game first.
-= <ゲームのインストールフォルダー>\Binaries\Win32 の saveGame1.sav（スロットごとに1ファイル）。日数、時刻、体力、空腹、水分、たんぱく質、野菜。先にゲームを終了してください。
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables. Close the game first.
+= <ゲームのインストールフォルダー>\Binaries\Win32 の saveGame1.sav（スロットごとに1ファイル）。日数、時刻、体力、力、空腹、水分、たんぱく質、野菜。先にゲームを終了してください。
 
 savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
 = AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves の savedata.json。アビリティポイント、アビリティレベル、ペットの里親探し。先にゲームを終了してください。
@@ -4112,8 +4109,8 @@ pfSaveData from AppData\\LocalLow\\titolovesyou\\PIGFACE. Money, parts, kills an
 Game screen: shiny objects, golden spatulas, socks and health
 = ゲーム画面：ピカピカ、金のフライ返し、くつ下、体力
 
-Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks and health. Close the game first.
-= AppData\Local\Pineapple\Saved\SaveGames の Slot1.sav（スロットごとに1ファイル）。ピカピカ、金のフライ返し、くつ下、体力。先にゲームを終了してください。
+Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks, health and which worlds are open. Close the game first.
+= AppData\Local\Pineapple\Saved\SaveGames の Slot1.sav（スロットごとに1ファイル）。ピカピカ、金のフライ返し、くつ下、体力、開いているワールド。先にゲームを終了してください。
 
 Game screen: jelly, gold doubloons and maximum health
 = ゲーム画面：ゼリー、ダブロン金貨、最大体力
@@ -4148,8 +4145,8 @@ saveslot_<id>.dat (one file per slot) from AppData\\LocalLow\\Breadcrumbs\\Yaga\
 Game screen: carrots, radishes and power cells
 = ゲーム画面：ニンジン、ラディッシュ、パワーセル
 
-Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes and power cells. Close the game first.
-= AppData\Local\MailMole\Saved\SaveGames の Slot 1 - Gold.sav（スロットごとに1ファイル）。ニンジン、ラディッシュ、パワーセル。先にゲームを終了してください。
+Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes, power cells, the worlds, race times and the outfits you own. Close the game first.
+= AppData\Local\MailMole\Saved\SaveGames の Slot 1 - Gold.sav（スロットごとに1ファイル）。ニンジン、ラディッシュ、パワーセル、ワールド、レースのタイム、持っている衣装。先にゲームを終了してください。
 
 Game screen: lives, campaign score and every statistic
 = ゲーム画面：残機、キャンペーンのスコア、すべての統計
@@ -4405,8 +4402,8 @@ SaveGame.sav from AppData\\LocalLow\\Awesome Games Studio\\Fury Unleashed. Hero 
 SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina and spirit slots. Close the game first.
 = AppData\Local\Blue Fire\Saved\SaveGames の SaveGame1.sav（スロットごとに1ファイル）。鉱石、体力、スタミナ、スピリット枠。先にゲームを終了してください。
 
-SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans and Mini-Qwasas. Close the game first.
-= AppData\Local\NoStraightRoads\Saved\SaveGames の SaveGame1_EE.sav（スロットごとに1ファイル）。ファンとミニクワサ。先にゲームを終了してください。
+SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans, Mini-Qwasas, stickers and high scores. Close the game first.
+= AppData\Local\NoStraightRoads\Saved\SaveGames の SaveGame1_EE.sav（スロットごとに1ファイル）。ファン、ミニクワサ、ステッカー、ハイスコア。先にゲームを終了してください。
 
 SaveSlotIndex1.sav (one file per slot) from AppData\\Local\\SW3\\Saved\\SaveGames. Health and the ammunition of every weapon. Close the game first.
 = AppData\Local\SW3\Saved\SaveGames の SaveSlotIndex1.sav（スロットごとに1ファイル）。体力と全武器の弾薬。先にゲームを終了してください。
@@ -4453,8 +4450,8 @@ autosave.sav from AppData\\LocalLow\\Antab Studio\\Foreclosed. Upgrade points, l
 profile_1.sav (one file per profile) from AppData\\Local\\DevilsHuntUnreal\\Saved\\SaveGames. Souls and fury. Close the game first.
 = AppData\Local\DevilsHuntUnreal\Saved\SaveGames の profile_1.sav（プロフィールごとに1ファイル）。ソウルとフューリー。先にゲームを終了してください。
 
-save1.json (one file per slot) from AppData\\LocalLow\\SpiffyBit\\Scrapnaut\\Saves. Health, hunger, oxygen and the points to spend. Close the game first.
-= AppData\LocalLow\SpiffyBit\Scrapnaut\Saves の save1.json（スロットごとに1ファイル）。体力、空腹度、酸素、使えるポイント。先にゲームを終了してください。
+save1.json (one file per slot) from AppData\\LocalLow\\SpiffyBit\\Scrapnaut\\Saves. Health, hunger, oxygen, the day and the points to spend. Close the game first.
+= AppData\LocalLow\SpiffyBit\Scrapnaut\Saves の save1.json（スロットごとに1ファイル）。体力、空腹度、酸素、日数、使えるポイント。先にゲームを終了してください。
 
 saveA.sav (one file per slot) from <install folder>\\CastleOnTheCoast\\Saved\\SaveGames. Flower points and the star keys in the bag and found so far. Close the game first.
 = <install folder>\CastleOnTheCoast\Saved\SaveGames の saveA.sav（スロットごとに1ファイル）。フラワーポイント、所持中と発見済みのスターキー。先にゲームを終了してください。
@@ -5321,8 +5318,8 @@ Officers and detectives
 Open houses completed
 = 完了した内覧会
 
-PROFILE_0 (one file per profile) from AppData\\LocalLow\\PlayWay\\UltimateFishing. Money, level, experience, score and skill points. Rods, reels and bait stay in the Tree. Close the game first.
-= AppData\LocalLow\PlayWay\UltimateFishing の PROFILE_0（プロフィールごとに1ファイル）。所持金、レベル、経験値、スコア、スキルポイント。ロッド、リール、エサは「ツリー」に残ります。先にゲームを終了してください。
+PROFILE_0 (one file per profile) from AppData\\LocalLow\\PlayWay\\UltimateFishing. Money, level, experience, score, skill points and bait. Rods and reels stay in the Tree. Close the game first.
+= AppData\LocalLow\PlayWay\UltimateFishing の PROFILE_0（プロフィールごとに1ファイル）。所持金、レベル、経験値、スコア、スキルポイント、エサ。ロッドとリールは「ツリー」に残ります。先にゲームを終了してください。
 
 Paper Pals
 = Paper Pals
@@ -24183,9 +24180,6 @@ Rank 0 is Rookie … 7 is Colonel (8 Brigadier with some classes). A stat sets t
 
 Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
 = キャラクターはセーブに保存されている順に番号が付きます（通常はクラウドが最初）。ゲームはレベルと装備から最大HP・MPを再計算することがあるため、変更を維持するにはレベルと経験値を一緒に上げてください。
-
-Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. In Rebirth, level and AP can be changed up to the materia's top level.
-= マテリアは、同じ種類が複数あることが多いため、スロット番号付きで一覧表示されます。装備中のマテリアは削除できません。リバースでは、レベルとAPをマテリアの最大レベルまで変更できます。
 
 Items and materials go up to 99. Removing frees the slot when you save. Key items, currencies, outfits, folios and trophies are shown but can't be removed. Armor and accessories someone is wearing can't be removed (in Rebirth they can't be removed at all, only changed in number).
 = アイテムと素材は 99 個まで増やせます。削除すると保存時にスロットが空きます。キーアイテム、通貨、衣装、フォリオ、トロフィーは表示されますが削除できません。誰かが装備中の防具とアクセサリーは削除できません（リバースでは一切削除できず、個数の変更のみ可能です）。
@@ -45693,6 +45687,33 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+Transmuter chips
+= チップ
+
+Folios and manuscripts
+= スキルブックと指南書
+
+Chocobo gear
+= チョコボ装備
+
+Queen's Blood cards
+= クイーンズ・ブラッドのカード
+
+Treasure Trove
+= トレジャーコレクション
+
+The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
+= ゲームはレベルと装備から最大HP・MPを再計算することがあるため、変更を維持するにはレベルと経験値を一緒に上げてください。
+
+Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. Level and AP go up to the materia's top level. In Remake, AP counts from the last level, so it stays below what the next level takes.
+= マテリアは、同じ種類が複数あることが多いため、スロット番号付きで一覧表示されます。装備中のマテリアは削除できません。レベルとAPはマテリアの最大レベルまで上げられます。リメイクではAPは前のレベルからの値なので、次のレベルに必要な量までです。
+
+Gil, the inventory and materia (add, remove and change amounts), weapons, party levels, HP, MP and experience. The game may recalculate max HP and MP from level and equipment when it loads.
+= ギル、持ち物とマテリア（追加、削除、個数の変更）、武器、パーティのレベル、HP、MP、経験値。ゲームは読み込み時にレベルと装備から最大HP・MPを再計算することがあります。
+
+An added weapon has no upgrades and empty materia slots, like one you just found.
+= 追加した武器は、手に入れたばかりの武器と同じく、強化なし、マテリア穴は空の状態です。
+
 Convictions
 = 信念
 
@@ -50631,3 +50652,99 @@ Bosses and T.T.
 
 Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
 = ゲーム画面：3つのスロットのレース、銀コイン、ボス、トロフィー、鍵と、ドラムスティック、T.T.、アドベンチャー2
+
+Worlds
+= ワールド
+
+Tracks
+= コース
+
+Crazy
+= クレイジー
+
+Manufacturer affinity
+= メーカーとの相性
+
+Double speed
+= 2倍速
+
+Force Cube
+= フォースキューブ
+
+Grapple
+= グラップル
+
+Translocator
+= トランスロケーター
+
+Fire gun
+= 火炎銃
+
+Electricity gun
+= 電撃銃
+
+Crouching
+= しゃがみ
+
+Higher jumps
+= ハイジャンプ
+
+Chest detector
+= 宝箱探知機
+
+Maggots
+= サシ
+
+Red worms
+= 赤ミミズ
+
+Wax worms
+= ハチノスツヅリガの幼虫
+
+Flies
+= ハエ
+
+Dragonflies
+= トンボ
+
+Grasshoppers
+= バッタ
+
+Bread
+= パン
+
+Corn
+= トウモロコシ
+
+Peas
+= エンドウ豆
+
+Cheese
+= チーズ
+
+Dough balls
+= 練りエサ玉
+
+Semolina balls
+= セモリナ団子
+
+Artificial eggs
+= 人工の卵
+
+Natural eggs
+= 天然の卵
+
+Cut bait 1
+= 切り身エサ 1
+
+Cut bait 2
+= 切り身エサ 2
+
+Small young fish
+= 稚魚（小）
+
+Medium young fish
+= 稚魚（中）
+
+Large young fish
+= 稚魚（大）
