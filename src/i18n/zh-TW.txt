@@ -6585,7 +6585,7 @@ Clones used
 = 已用複製體
 
 Coffee
-= Coffee
+= 咖啡
 
 Components and modules
 = 元件和模組
@@ -12169,9 +12169,6 @@ Ability scores
 Ability tree
 = 能力樹
 
-About the numbers
-= 關於數值
-
 Above Clanker using his bolt
 = 在使用螺栓的 Clanker 上方
 
@@ -12276,9 +12273,6 @@ Akçe
 
 Alchemy
 = 鍊金術
-
-Alchimie
-= Alchimie
 
 Alertness
 = 警覺
@@ -12661,9 +12655,6 @@ Area
 Ark
 = 方舟
 
-Armbrust
-= 弩
-
 Armies
 = 軍隊
 
@@ -12969,9 +12960,6 @@ Best win streak
 Beta gauge
 = β 計量條
 
-Betoeren
-= Betoeren
-
 Big Guns
 = Big Guns
 
@@ -13049,12 +13037,6 @@ Boats exploded
 
 Body parts at full health (100) aren't written in the save, so they can't be changed here.
 = 生命值滿(100)的身體部位不會寫入存檔，因此無法在此修改。
-
-Bogen
-= Bogen
-
-Bogenbau
-= Bogenbau
 
 Bolero of Fire
 = Bolero of Fire
@@ -13919,12 +13901,6 @@ Dash (84)
 Dash cooldown
 = 衝刺冷卻
 
-DashAssist
-= DashAssist
-
-DashMode
-= DashMode
-
 Dashes
 = 衝刺次數
 
@@ -14087,9 +14063,6 @@ Diamond
 Difficulty (0 beginner, 1 experienced, 2 veteran, 3 genius, 4 superhuman)
 = 難度(0 新手,1 老手,2 老兵,3 天才,4 超人)
 
-Difficulty (EDifficulty::Easy, …)
-= 難度 (EDifficulty::Easy, …)
-
 Difficulty (diffNormal, …)
 = 難度 (diffNormal, …)
 
@@ -14158,9 +14131,6 @@ Dodge
 
 Dodging
 = 閃避中
-
-Dolche
-= Dolche
 
 Donald HP
 = 唐老鴨生命值
@@ -14284,9 +14254,6 @@ Eggs
 
 Eggs max
 = 蛋上限
-
-Einschuechtern
-= Einschuechtern
 
 Electric railcannon
 = 電磁軌道炮
@@ -14453,9 +14420,6 @@ Ether cylinders
 Ether medallion
 = 以太徽章
 
-Etikette
-= Etikette
-
 Etiquette
 = 禮儀
 
@@ -14618,12 +14582,6 @@ Faith
 Fake Peppino
 = Fake Peppino
 
-Fallen Entschaerfen
-= 解除陷阱
-
-Fallenstellen
-= 設定陷阱
-
 Falls
 = 墜落
 
@@ -14654,17 +14612,11 @@ Favorite
 Feathery Flap
 = Feathery Flap
 
-Fechtwaffen
-= 劍術武器
-
 Feed the Croctus
 = Feed the Croctus
 
 Feeding Juju
 = Feeding Juju
-
-Feilschen
-= 討價還價
 
 Fertilizer
 = 肥料
@@ -15053,9 +15005,6 @@ Game.json
 GameSave_NN_GD.sav, decrypted for you and encrypted again on save. Gold is the sushi bar's money; Bei buys gear from Duff and Cobra.
 = GameSave_NN_GD.sav,會自動解密並在儲存時重新加密。Gold 是壽司吧的資金;Bei 用於向 Duff 和 Cobra 購買裝備。
 
-GameSpeed
-= GameSpeed
-
 GameStateSaveData.json. The in-game clock the save shows in its slot.
 = GameStateSaveData.json。存檔在槽位中顯示的遊戲內時鐘。
 
@@ -15079,9 +15028,6 @@ Gardening Glove
 
 Gas Cloud
 = Gas Cloud
-
-Gassenwissen
-= 街頭知識
 
 Gatling Pea
 = 機槍射手
@@ -15445,12 +15391,6 @@ Heavy shell points
 Hegemony credits
 = Hegemony 信用點
 
-Heilkunde Gift
-= Heilkunde Gift
-
-Heilkunde Wunden
-= Heilkunde Wunden
-
 Heirlooms
 = 傳家寶
 
@@ -15486,9 +15426,6 @@ Hidden packages collected
 
 Hidden packages in the game
 = 遊戲中的隱藏包裹
-
-Hiebwaffen
-= Hiebwaffen
 
 High Jump
 = 高跳
@@ -15696,9 +15633,6 @@ Industry
 Infinite Ammo
 = 無限彈藥
 
-InfiniteStamina
-= InfiniteStamina
-
 Infinities
 = 無限
 
@@ -15804,9 +15738,6 @@ Inventory and storage
 Invincible
 = 無敵
 
-InvisibleMotion
-= InvisibleMotion
-
 Iron Boots
 = 鐵靴
 
@@ -15843,7 +15774,7 @@ Item stacks
 Items (ids)
 = 物品(ID)
 
-Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them — change one and check it in the game.
+Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them; change one and check it in the game.
 = 總部持有的物品(按遊戲物品編號，僅列出已有的)。其中包括 Elerium、合金和 Meld,修改後請在遊戲中確認。
 
 Items HQ holds, by the game's template name.
@@ -16179,9 +16110,6 @@ Loss streak
 Lovers
 = 戀人
 
-LowFriction
-= LowFriction
-
 Luigi
 = 路易吉
 
@@ -16220,9 +16148,6 @@ Magical weapons
 
 Magicka
 = Magicka
-
-Magiekunde
-= Magiekunde
 
 Magnet
 = 磁鐵
@@ -16473,9 +16398,6 @@ Melee Weapons
 Members
 = 成員
 
-Menschenkenntnis
-= Menschenkenntnis
-
 Mercantile
 = 交易
 
@@ -16543,9 +16465,6 @@ Mirage
 
 Mirror Shield
 = Mirror Shield
-
-MirrorMode
-= MirrorMode
 
 Misconduct
 = 不當行為
@@ -16907,9 +16826,6 @@ No wood, stone, ores, bars or other crafting materials in the backpack.
 No worlds found in this save.
 = 此存檔中未找到世界。
 
-NoGrabbing
-= NoGrabbing
-
 Nobility
 = 貴族
 
@@ -17222,9 +17138,6 @@ Personality
 Pet carriers
 = 寵物籠
 
-Pflanzenkunde
-= Pflanzenkunde
-
 Phone
 = 電話
 
@@ -17299,9 +17212,6 @@ Play time (ticks)
 
 Play time counts frames (30 a second). The story flags are under Other lines (Advanced).
 = 遊戲時間以幀計（每秒 30 幀）。劇情標記在「其他行（高階）」下。
-
-PlayAsBadeline
-= PlayAsBadeline
 
 Played
 = 已遊玩
@@ -17663,9 +17573,6 @@ Rare shards
 Rat-a-tat Rap
 = Rat-a-tat Rap
 
-Raufen
-= Raufen
-
 Raw Whalebone
 = Raw Whalebone
 
@@ -17978,9 +17885,6 @@ STR
 Sacrifices
 = 祭品
 
-Saebel
-= Saebel
-
 Saejima
 = Saejima
 
@@ -18086,20 +17990,8 @@ Sawed-On
 Scale
 = 縮放
 
-Schleichen
-= Schleichen
-
-Schloesser
-= Schloesser
-
-Schmieden
-= Schmieden
-
 Scholars
 = 學者
-
-Schwerter
-= Schwerter
 
 Science
 = 科學
@@ -18181,9 +18073,6 @@ Security
 
 Seed slot upgrades
 = 種子槽升級
-
-Selbstbeherrschung
-= Selbstbeherrschung
 
 Selected character
 = 所選角色
@@ -18373,9 +18262,6 @@ Silver PP7
 
 Silver stacks
 = 銀堆疊
-
-Sinnenschaerfe
-= Sinnenschaerfe
 
 Skill
 = 技能
@@ -18776,9 +18662,6 @@ Speed booster
 Speedrun challenge available
 = 速通挑戰可用
 
-Speere
-= Speere
-
 Spell levels: 0 not learned, 1 the first form, 2 the upgraded one. Set Mode back to 0 to open a dead Steel Soul save as a normal one.
 = 法術等級：0＝未學會，1＝初始形態，2＝升級形態。將「模式」改回0，即可把已死亡的Steel Soul存檔當作普通存檔開啟。
 
@@ -18874,9 +18757,6 @@ Stack
 
 Stack sizes of the party's backpack. Items are shown by their internal resource name; items can't be added here.
 = 隊伍背包的堆疊數量。物品以內部資源名顯示；無法在此新增物品。
-
-Staebe
-= Staebe
 
 Cooking
 = 烹飪
@@ -19176,9 +19056,6 @@ Super missiles
 Super missiles (max)
 = 超級導彈(上限)
 
-SuperDashing
-= SuperDashing
-
 Supplies (count + 1000)
 = 物資(數量 + 1000)
 
@@ -19283,9 +19160,6 @@ Tar lost on death
 Targets killed this loop
 = 本迴圈擊殺的目標
 
-Taschendiebstahl
-= 扒竊
-
 Task and contest payouts
 = 任務和競賽獎金
 
@@ -19340,11 +19214,11 @@ The 18/xx bonus only counts for warriors with Strength 18.
 The Ark
 = 方舟
 
-The Estate — its coffers and heirlooms
-= 莊園——金庫與傳家寶
+The Estate: its coffers and heirlooms
+= 莊園：金庫與傳家寶
 
-The Expedition — this run
-= 遠征——本輪
+The Expedition: this run
+= 遠征：本輪
 
 The Heroes of this run
 = 本輪的英雄
@@ -19361,8 +19235,8 @@ The Noise
 The Planet Crafter
 = The Planet Crafter
 
-The Roster — heroes of the Hamlet
-= 名冊——村莊英雄
+The Roster: heroes of the Hamlet
+= 名冊：村莊英雄
 
 The Secret Aquarium
 = The Secret Aquarium
@@ -19559,8 +19433,8 @@ This save has no households.
 This save has no ship upgrades.
 = 此存檔沒有飛船升級。
 
-This save has no unspent skill points: the game doesn't store a 0, so there's nothing here to raise — earn one in the game first.
-= 此存檔沒有未使用的技能點：遊戲不儲存 0，因此這裡無可提升的內容——請先在遊戲中獲得一點。
+This save has no unspent skill points: the game doesn't store a 0, so there's nothing here to raise; earn one in the game first.
+= 此存檔沒有未使用的技能點：遊戲不儲存 0，因此這裡無可提升的內容；請先在遊戲中獲得一點。
 
 This save keeps no vitals.
 = 此存檔不含生命體徵。
@@ -19574,9 +19448,6 @@ This world has no chests.
 This world has no signs.
 = 此世界沒有告示牌。
 
-ThreeSixtyDashing
-= ThreeSixtyDashing
-
 Throwing
 = 投擲
 
@@ -19588,9 +19459,6 @@ Tickets
 
 Tier
 = 階級
-
-Tierkunde
-= Tierkunde
 
 Time
 = 時間
@@ -19855,9 +19723,6 @@ Twin Sunflower
 
 Two-handed
 = 雙手
-
-Ueberreden
-= Ueberreden
 
 Ultra Candy
 = 超級糖果
@@ -20144,9 +20009,6 @@ Whole value
 Wild Dancer
 = 狂野舞者
 
-Wildnisleben
-= Wildnisleben
-
 Will and the shop
 = Will 與商店
 
@@ -20267,9 +20129,6 @@ Worn
 Writes the game's own unlock code into every achievement, mystery ending, enemy, event and pantheon entry whose code is known. Characters, outfits and the other rewards that follow from achievements unlock with them.
 = 將遊戲自身的解鎖程式碼寫入每個已知程式碼的成就、神秘結局、敵人、事件和萬神殿條目。隨成就而來的角色、服裝及其他獎勵也會一併解鎖。
 
-Wurfwaffen
-= Wurfwaffen
-
 X-ray scope
 = X光瞄準鏡
 
@@ -20339,15 +20198,6 @@ Zora's Sapphire
 Zora's flippers
 = Zora的腳蹼
 
-Zw Hiebwaffen
-= Zw Hiebwaffen
-
-Zw Schwerter
-= Zw Schwerter
-
-Zwergennase
-= Zwergennase
-
 career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one). Each branch (the career's skill lines) keeps its own value, shown in the Tree tab.
 = 職業存檔槽中最新自動存檔資料夾內的career/playerAttributes.json（遊戲會載入輪換自動存檔中最新的一個，請編輯它）。每個分支（職業的技能線）各有自己的值，顯示在Tree標籤頁中。
 
@@ -20390,12 +20240,6 @@ pg (money)
 quality
 = 品質
 
-rget Entity Id
-= rget Entity Id
-
-rget Size
-= rget Size
-
 saveData.ini (the file is a GameMaker ini; values are written as text like 1.000000). Scores are points, ranks are the letters d, c, b, a, s and p, treasure is 1 when found and secrets found are 0 to 3.
 = saveData.ini（該檔案是 GameMaker 的 ini；值以 1.000000 這樣的文字寫入）。分數為點數，評級為字母 d、c、b、a、s 和 p，寶物找到時為 1，已找到的秘密為 0 至 3。
 
@@ -20405,8 +20249,8 @@ saveFile<n>.sav: level, ability points, life and energy cells, keystones, mapsto
 save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Weapons and upgrades are in the Tree tab under PlayerTemplate.
 = 遊戲存檔資料夾中的 save_auto.bin 及其他 .bin 存檔（均為 zip，其中的文字會自動開啟）。武器和升級位於「樹」選項卡的 PlayerTemplate 下。
 
-savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in "Spendable AP". Items and money are in the Tree.
-= savegame_N 資料夾中的 savegame.dsa（SQLite 資料庫；旁邊的截圖和 .nfo 不需要）。隊伍位為 0 或更大的英雄在您的隊伍中；其餘行是過場動畫及其他地點的角色。可花費的冒險點數在「Spendable AP」中。物品和金錢位於樹狀檢視中。
+savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in "Spendable AP"; a talent at -500 hasn't been learned. Items and money are in the Tree.
+= savegame_N 資料夾中的 savegame.dsa（SQLite 資料庫；旁邊的截圖和 .nfo 不需要）。隊伍位為 0 或更大的英雄在您的隊伍中；其餘行是過場動畫及其他地點的角色。可花費的冒險點數在「Spendable AP」中。物品和金錢位於樹狀檢視中。數值為 -500 的才能尚未學會。
 
 savegameN.sav in the Steam remote folder. Each of the four playable characters keeps their own money, experience and skill orbs. The save has no checksum; close the game first.
 = Steam remote 資料夾中的 savegameN.sav。四名可玩角色各自擁有獨立的金錢、經驗和技能寶珠。存檔沒有總和檢查碼；請先關閉遊戲。
@@ -25046,8 +24890,8 @@ Charm {0}
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = 第 {0} 週期  ·  {1} 名複製人  ·  Oxygen Not Included
 
-Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet — the Values tab lists everything.
-= 每個存檔槽需單獨編輯；遊戲會保留你載入的存檔槽。物品和裝備名稱暫時未知——「數值」標籤頁列出了全部內容。
+Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet; the Values tab lists everything.
+= 每個存檔槽需單獨編輯；遊戲會保留你載入的存檔槽。物品和裝備名稱暫時未知；「數值」標籤頁列出了全部內容。
 
 Floor {0}
 = 第 {0} 層
@@ -25085,8 +24929,8 @@ Round {0}
 Skills learned: {0}
 = 已學技能：{0}
 
-Slot {0} — {1}
-= 存檔位 {0} — {1}
+Slot {0}: {1}
+= 存檔位 {0}：{1}
 
 Staff ({0})
 = 人員（{0}）
@@ -25301,8 +25145,8 @@ Painting changes what fills each cell: its element, mass, temperature and germs.
 Pocket {0}
 = 口袋 {0}
 
-Profile — {0}
-= 檔案 — {0}
+Profile: {0}
+= 檔案：{0}
 
 Rocket {0}
 = 火箭 {0}
@@ -25790,8 +25634,8 @@ Characters are numbered in the order the save keeps them (Cloud is usually first
 Items and materials go up to 99. Removing frees the slot when you save. Key items, currencies, outfits, folios and trophies are shown but can't be removed. Armor and accessories someone is wearing can't be removed (in Rebirth they can't be removed at all, only changed in number).
 = 物品和材料最多 99 個。移除後，儲存時會釋放該欄位。關鍵物品、貨幣、服裝、圖鑑冊和獎盃會顯示，但無法移除。有人正在穿戴的護甲和飾品無法移除（在《重生》中完全無法移除，只能修改數量）。
 
-Hand a civilisation to a human or the AI, or change whose turn it is — for hotseat or play-by-cloud games when someone drops out. Gold, faith, cities and units are in the packed part of the save, which isn't mapped yet.
-= 可以把某個文明交給人類玩家或 AI，或更改輪到誰行動——適用於熱座或雲端對戰中有人退出的情況。黃金、信仰、城市和單位位於存檔的壓縮部分，目前尚未解析。
+Hand a civilisation to a human or the AI, or change whose turn it is, for hotseat or play-by-cloud games when someone drops out. Gold, faith, cities and units are in the packed part of the save, which isn't mapped yet.
+= 可以把某個文明交給人類玩家或 AI，或更改輪到誰行動，適用於熱座或雲端對戰中有人退出的情況。黃金、信仰、城市和單位位於存檔的壓縮部分，目前尚未解析。
 
 Pieces this save doesn't have at any level. They're added at their base level when you save; upgrade them at a shop in the game. Up to 32 at a time. Keep a copy of game.sav until you've loaded the save in the game.
 = 此存檔中任何等級都沒有的裝備。儲存時會以基礎等級新增，請在遊戲內商店中升級。一次最多 32 件。在遊戲中成功讀取存檔之前，請保留一份 game.sav 的副本。
@@ -54548,3 +54392,84 @@ Booster packs
 
 drgs.dat from the game's save folder. Close the game first.
 = 遊戲存檔資料夾中的 drgs.dat。請先關閉遊戲。
+
+Game speed
+= 遊戲速度
+
+Dash mode
+= 衝刺模式
+
+Dash assist
+= 衝刺輔助
+
+Infinite stamina
+= 無限體力
+
+Mirror mode
+= 鏡像模式
+
+360° dashing
+= 360°衝刺
+
+Invisible motion
+= 隱形移動
+
+No grabbing
+= 禁止攀爬
+
+Low friction
+= 低摩擦力
+
+Super dashing
+= 超級衝刺
+
+Play as Badeline
+= 扮演 Badeline
+
+Sabers
+= 軍刀
+
+Self-control
+= 自制
+
+Dwarfnose
+= 矮人之鼻
+
+Set traps
+= 佈置陷阱
+
+Plant lore
+= 植物學識
+
+Arcane lore
+= 奧術學識
+
+Treat poison
+= 治療中毒
+
+Bowmaking
+= 製弓
+
+Disarm traps
+= 解除陷阱
+
+Pick locks
+= 撬鎖
+
+Intimidate
+= 威嚇
+
+Seduce
+= 魅惑
+
+Fast talk
+= 巧言
+
+Human nature
+= 識人
+
+No
+= 否
+
+None trained.
+= 沒有已訓練的技能。

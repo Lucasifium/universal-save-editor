@@ -2191,7 +2191,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 None
             } else if info.r2 {
                 Some(tx("Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.").into())
-            } else if info.header.is_empty() {
+            } else if fmt::satisfactory::header(&info.header).is_none_or(|h| h.map.is_empty()) {
                 Some(tx("Unreal save: unpacked for you and packed again on save.").into())
             } else {
                 Some(tx("Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.").into())

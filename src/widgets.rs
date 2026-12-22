@@ -598,6 +598,15 @@ fn name_box(resp: Response, opts: &EditOpts) -> Response {
     }
 }
 
+/// An Unreal enum value without its type: "EDifficulty::Easy" is "Easy". Other text stays.
+fn without_enum(text: &str) -> &str {
+    let word = |s: &str| !s.is_empty() && s.chars().all(|c| c.is_ascii_alphanumeric() || c == '_');
+    match text.split_once("::") {
+        Some((kind, value)) if kind.starts_with('E') && word(kind) && word(value) => value,
+        _ => text,
+    }
+}
+
 fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32, opts: &EditOpts) -> (Option<Value>, Option<Response>) {
     if !editable {
         let why = opts.tree.map(|t| t.read_only_reason(id_src)).filter(|w| !w.is_empty()).unwrap_or_else(|| tr("Read-only: this value can't be edited safely").into());
@@ -607,7 +616,16 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
                 let why = if rounds(n) { format!("{full}\n{why}") } else { why };
                 (short, why)
             }
-            _ => (display_shown(v), why),
+            _ => {
+                let text = display_shown(v);
+                // What a reader wrote for a flag of the save, and Unreal's own names for a choice.
+                let text = match without_enum(&text) {
+                    "Yes" => tr("Yes"),
+                    "No" => tr("No"),
+                    plain => plain,
+                };
+                (text.to_string(), why)
+            }
         };
         // A long line goes on below instead of running out of the window; a narrow cell scrolls.
         let room = ui.available_width();
@@ -752,7 +770,8 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
             // the value to it. Not in tight tables or on a phone-width screen, and not for on/off
             // fields kept as 0 or 1.
             if !COMPACT.with(|c| c.get()) && ui.ctx().screen_rect().width() >= 520.0 {
-                if let Some((hi, text)) = cap_shown(opts.tree, id_src) {
+                // A value already past the limit ("102 / 99") shows that the game's own is higher.
+                if let Some((hi, text)) = cap_shown(opts.tree, id_src).filter(|(hi, _)| v.as_f64() <= hi.as_f64()) {
                     let r = ui.add(egui::Button::new(RichText::new(format!("/ {text}")).weak()).frame(false)).on_hover_text(trf("The most this field takes. Click to set it to {0}.", &[&text]));
                     let hi = same_kind(v, hi);
                     if r.clicked() && hi != *v {

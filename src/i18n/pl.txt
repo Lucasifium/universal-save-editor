@@ -6585,7 +6585,7 @@ Clones used
 = Zużyte klony
 
 Coffee
-= Coffee
+= Kawa
 
 Components and modules
 = Komponenty i moduły
@@ -12171,9 +12171,6 @@ Ability scores
 Ability tree
 = Drzewko zdolności
 
-About the numbers
-= O liczbach
-
 Above Clanker using his bolt
 = Nad Clankerem, używając jego śruby
 
@@ -12278,9 +12275,6 @@ Akçe
 
 Alchemy
 = Alchemia
-
-Alchimie
-= Alchimie
 
 Alertness
 = Czujność
@@ -12663,9 +12657,6 @@ Area
 Ark
 = Arka
 
-Armbrust
-= Armbrust
-
 Armies
 = Armie
 
@@ -12969,9 +12960,6 @@ Best win streak
 Beta gauge
 = Wskaźnik beta
 
-Betoeren
-= Betoeren
-
 Big Guns
 = Ciężka broń
 
@@ -13049,12 +13037,6 @@ Boats exploded
 
 Body parts at full health (100) aren't written in the save, so they can't be changed here.
 = Części ciała z pełnym zdrowiem (100) nie są zapisywane w zapisie, więc nie można ich tu zmienić.
-
-Bogen
-= Bogen
-
-Bogenbau
-= Bogenbau
 
 Bolero of Fire
 = Bolero of Fire
@@ -13919,12 +13901,6 @@ Dash (84)
 Dash cooldown
 = Odnowienie uniku
 
-DashAssist
-= DashAssist
-
-DashMode
-= DashMode
-
 Dashes
 = Uniki
 
@@ -14119,9 +14095,6 @@ Diamond
 Difficulty (0 beginner, 1 experienced, 2 veteran, 3 genius, 4 superhuman)
 = Poziom trudności (0 początkujący, 1 doświadczony, 2 weteran, 3 geniusz, 4 nadludzki)
 
-Difficulty (EDifficulty::Easy, …)
-= Poziom trudności (EDifficulty::Easy, …)
-
 Difficulty (diffNormal, …)
 = Poziom trudności (diffNormal, …)
 
@@ -14190,9 +14163,6 @@ Dodge
 
 Dodging
 = Unik
-
-Dolche
-= Dolche
 
 Donald HP
 = HP Donalda
@@ -14316,9 +14286,6 @@ Eggs
 
 Eggs max
 = Maks. jajek
-
-Einschuechtern
-= Einschuechtern
 
 Electric railcannon
 = Elektryczne działo szynowe
@@ -14485,9 +14452,6 @@ Ether cylinders
 Ether medallion
 = Medalion Eteru
 
-Etikette
-= Etikette
-
 Etiquette
 = Etykieta
 
@@ -14650,12 +14614,6 @@ Faith
 Fake Peppino
 = Fałszywy Peppino
 
-Fallen Entschaerfen
-= Fallen Entschaerfen
-
-Fallenstellen
-= Fallenstellen
-
 Falls
 = Upadki
 
@@ -14686,17 +14644,11 @@ Favorite
 Feathery Flap
 = Feathery Flap
 
-Fechtwaffen
-= Fechtwaffen
-
 Feed the Croctus
 = Nakarm Croctusa
 
 Feeding Juju
 = Karmienie Juju
-
-Feilschen
-= Feilschen
 
 Fertilizer
 = Nawóz
@@ -15091,9 +15043,6 @@ Game.json
 GameSave_NN_GD.sav, decrypted for you and encrypted again on save. Gold is the sushi bar's money; Bei buys gear from Duff and Cobra.
 = GameSave_NN_GD.sav, odszyfrowany za Ciebie i ponownie zaszyfrowany przy zapisie. Złoto to pieniądze baru sushi; Bei kupuje sprzęt od Duffa i Cobry.
 
-GameSpeed
-= GameSpeed
-
 GameStateSaveData.json. The in-game clock the save shows in its slot.
 = GameStateSaveData.json. Zegar gry, który zapis pokazuje w swoim slocie.
 
@@ -15117,9 +15066,6 @@ Gardening Glove
 
 Gas Cloud
 = Chmura gazu
-
-Gassenwissen
-= Gassenwissen
 
 Gatling Pea
 = Gatling Pea
@@ -15483,12 +15429,6 @@ Heavy shell points
 Hegemony credits
 = Kredyty Hegemonii
 
-Heilkunde Gift
-= Heilkunde Gift
-
-Heilkunde Wunden
-= Heilkunde Wunden
-
 Heirlooms
 = Pamiątki rodowe
 
@@ -15524,9 +15464,6 @@ Hidden packages collected
 
 Hidden packages in the game
 = Ukryte paczki w grze
-
-Hiebwaffen
-= Hiebwaffen
 
 High Jump
 = Wysoki skok
@@ -15714,9 +15651,6 @@ Industry
 Infinite Ammo
 = Nieskończona amunicja
 
-InfiniteStamina
-= InfiniteStamina
-
 Infinities
 = Nieskończoności
 
@@ -15822,9 +15756,6 @@ Inventory and storage
 Invincible
 = Niezwyciężony
 
-InvisibleMotion
-= InvisibleMotion
-
 Iron Boots
 = Żelazne buty
 
@@ -15861,8 +15792,8 @@ Item stacks
 Items (ids)
 = Przedmioty (ID)
 
-Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them — change one and check it in the game.
-= Przedmioty w HQ, według numeru przedmiotu w grze (wymienione są tylko te, które masz). Elerium, stopy i Meld są wśród nich — zmień jeden i sprawdź w grze.
+Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them; change one and check it in the game.
+= Przedmioty w HQ, według numeru przedmiotu w grze (wymienione są tylko te, które masz). Elerium, stopy i Meld są wśród nich; zmień jeden i sprawdź w grze.
 
 Items HQ holds, by the game's template name.
 = Przedmioty w HQ, według nazwy szablonu w grze.
@@ -16197,9 +16128,6 @@ Loss streak
 Lovers
 = Kochankowie
 
-LowFriction
-= LowFriction
-
 Luigi
 = Luigi
 
@@ -16238,9 +16166,6 @@ Magical weapons
 
 Magicka
 = Magicka
-
-Magiekunde
-= Magiekunde
 
 Magnet
 = Magnes
@@ -16493,9 +16418,6 @@ Melee Weapons
 Members
 = Członkowie
 
-Menschenkenntnis
-= Menschenkenntnis
-
 Mercantile
 = Handel
 
@@ -16561,9 +16483,6 @@ Mirage
 
 Mirror Shield
 = Tarcza Lustrzana
-
-MirrorMode
-= MirrorMode
 
 Misconduct
 = Wykroczenie
@@ -16925,9 +16844,6 @@ No wood, stone, ores, bars or other crafting materials in the backpack.
 No worlds found in this save.
 = Nie znaleziono światów w tym zapisie.
 
-NoGrabbing
-= NoGrabbing
-
 Nobility
 = Szlachectwo
 
@@ -17240,9 +17156,6 @@ Personality
 Pet carriers
 = Transportery dla zwierząt
 
-Pflanzenkunde
-= Pflanzenkunde
-
 Phone
 = Telefon
 
@@ -17317,9 +17230,6 @@ Play time (ticks)
 
 Play time counts frames (30 a second). The story flags are under Other lines (Advanced).
 = Czas gry liczy klatki (30 na sekundę). Flagi fabuły znajdują się w sekcji Pozostałe wiersze (Zaawansowane).
-
-PlayAsBadeline
-= PlayAsBadeline
 
 Played
 = Zagrano
@@ -17681,9 +17591,6 @@ Rare shards
 Rat-a-tat Rap
 = Rat-a-tat Rap
 
-Raufen
-= Raufen
-
 Raw Whalebone
 = Surowa kość wieloryba
 
@@ -17996,9 +17903,6 @@ STR
 Sacrifices
 = Ofiary
 
-Saebel
-= Saebel
-
 Saejima
 = Saejima
 
@@ -18104,20 +18008,8 @@ Sawed-On
 Scale
 = Skala
 
-Schleichen
-= Schleichen
-
-Schloesser
-= Schloesser
-
-Schmieden
-= Schmieden
-
 Scholars
 = Uczeni
-
-Schwerter
-= Schwerter
 
 Science
 = Nauka
@@ -18199,9 +18091,6 @@ Security
 
 Seed slot upgrades
 = Ulepszenia slotów nasion
-
-Selbstbeherrschung
-= Selbstbeherrschung
 
 Selected character
 = Wybrana postać
@@ -18391,9 +18280,6 @@ Silver PP7
 
 Silver stacks
 = Stosy srebra
-
-Sinnenschaerfe
-= Sinnenschaerfe
 
 Skill
 = Umiejętność
@@ -18794,9 +18680,6 @@ Speed booster
 Speedrun challenge available
 = Dostępne wyzwanie speedrun
 
-Speere
-= Speere
-
 Spell levels: 0 not learned, 1 the first form, 2 the upgraded one. Set Mode back to 0 to open a dead Steel Soul save as a normal one.
 = Poziomy zaklęć: 0 nienauczone, 1 pierwsza forma, 2 ulepszona. Ustaw Tryb z powrotem na 0, aby otworzyć martwy zapis Steel Soul jako zwykły.
 
@@ -18892,9 +18775,6 @@ Stack
 
 Stack sizes of the party's backpack. Items are shown by their internal resource name; items can't be added here.
 = Rozmiary stosów w plecaku drużyny. Przedmioty są pokazane pod wewnętrznymi nazwami zasobów; nie można tu dodawać przedmiotów.
-
-Staebe
-= Staebe
 
 Day of the month
 = Dzień miesiąca
@@ -19180,9 +19060,6 @@ Super missiles
 Super missiles (max)
 = Super rakiety (maks.)
 
-SuperDashing
-= SuperDashing
-
 Supplies (count + 1000)
 = Zaopatrzenie (liczba + 1000)
 
@@ -19285,9 +19162,6 @@ Tar lost on death
 Targets killed this loop
 = Zabite cele w tej pętli
 
-Taschendiebstahl
-= Taschendiebstahl
-
 Task and contest payouts
 = Wypłaty za zlecenia i zawody
 
@@ -19342,11 +19216,11 @@ The 18/xx bonus only counts for warriors with Strength 18.
 The Ark
 = Arka
 
-The Estate — its coffers and heirlooms
-= Posiadłość — skarbce i pamiątki rodowe
+The Estate: its coffers and heirlooms
+= Posiadłość: skarbce i pamiątki rodowe
 
-The Expedition — this run
-= Wyprawa — ta rozgrywka
+The Expedition: this run
+= Wyprawa: ta rozgrywka
 
 The Heroes of this run
 = Bohaterowie tej rozgrywki
@@ -19363,8 +19237,8 @@ The Noise
 The Planet Crafter
 = The Planet Crafter
 
-The Roster — heroes of the Hamlet
-= Lista — bohaterowie Osady
+The Roster: heroes of the Hamlet
+= Lista: bohaterowie Osady
 
 The Secret Aquarium
 = The Secret Aquarium
@@ -19561,8 +19435,8 @@ This save has no households.
 This save has no ship upgrades.
 = Ten zapis nie ma ulepszeń statku.
 
-This save has no unspent skill points: the game doesn't store a 0, so there's nothing here to raise — earn one in the game first.
-= Ten zapis nie ma niewydanych punktów umiejętności: gra nie zapisuje zera, więc nie ma tu nic do zwiększenia — najpierw zdobądź jeden w grze.
+This save has no unspent skill points: the game doesn't store a 0, so there's nothing here to raise; earn one in the game first.
+= Ten zapis nie ma niewydanych punktów umiejętności: gra nie zapisuje zera, więc nie ma tu nic do zwiększenia; najpierw zdobądź jeden w grze.
 
 This save keeps no vitals.
 = Ten zapis nie przechowuje parametrów życiowych.
@@ -19576,9 +19450,6 @@ This world has no chests.
 This world has no signs.
 = Ten świat nie ma tabliczek.
 
-ThreeSixtyDashing
-= ThreeSixtyDashing
-
 Throwing
 = Rzucanie
 
@@ -19590,9 +19461,6 @@ Tickets
 
 Tier
 = Poziom zaawansowania
-
-Tierkunde
-= Tierkunde
 
 Time
 = Czas
@@ -19857,9 +19725,6 @@ Twin Sunflower
 
 Two-handed
 = Dwuręczna
-
-Ueberreden
-= Ueberreden
 
 Ultra Candy
 = Ultra Candy
@@ -20146,9 +20011,6 @@ Whole value
 Wild Dancer
 = Wild Dancer
 
-Wildnisleben
-= Wildnisleben
-
 Will and the shop
 = Will i sklep
 
@@ -20269,9 +20131,6 @@ Worn
 Writes the game's own unlock code into every achievement, mystery ending, enemy, event and pantheon entry whose code is known. Characters, outfits and the other rewards that follow from achievements unlock with them.
 = Zapisuje własny kod odblokowania gry w każdym osiągnięciu, tajemniczym zakończeniu, przeciwniku, wydarzeniu i wpisie panteonu, którego kod jest znany. Postacie, stroje i inne nagrody wynikające z osiągnięć odblokowują się razem z nimi.
 
-Wurfwaffen
-= Broń miotana
-
 X-ray scope
 = Celownik rentgenowski
 
@@ -20341,15 +20200,6 @@ Zora's Sapphire
 Zora's flippers
 = Zora's flippers
 
-Zw Hiebwaffen
-= Zw Hiebwaffen
-
-Zw Schwerter
-= Zw Schwerter
-
-Zwergennase
-= Zwergennase
-
 career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one). Each branch (the career's skill lines) keeps its own value, shown in the Tree tab.
 = career/playerAttributes.json w folderze najnowszego automatycznego zapisu slotu zapisu kariery (gra wczytuje najnowszy ze swoich rotujących autozapisów, więc edytuj ten). Każda gałąź (linie umiejętności kariery) ma własną wartość, widoczną na karcie Drzewo.
 
@@ -20392,12 +20242,6 @@ pg (money)
 quality
 = jakość
 
-rget Entity Id
-= rget Entity Id
-
-rget Size
-= rget Size
-
 saveData.ini (the file is a GameMaker ini; values are written as text like 1.000000). Scores are points, ranks are the letters d, c, b, a, s and p, treasure is 1 when found and secrets found are 0 to 3.
 = saveData.ini (plik jest plikiem ini GameMakera; wartości są zapisane jako tekst, np. 1.000000). Wyniki to punkty, rangi to litery d, c, b, a, s i p, skarb ma wartość 1, gdy znaleziony, a znalezione sekrety to 0 do 3.
 
@@ -20407,8 +20251,8 @@ saveFile<n>.sav: level, ability points, life and energy cells, keystones, mapsto
 save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Weapons and upgrades are in the Tree tab under PlayerTemplate.
 = save_auto.bin i pozostałe zapisy .bin w folderze zapisów gry (każdy jest archiwum zip; tekst w środku jest otwierany automatycznie). Broń i ulepszenia są na karcie Drzewo pod PlayerTemplate.
 
-savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in "Spendable AP". Items and money are in the Tree.
-= savegame.dsa w folderze savegame_N (baza danych SQLite; zrzut ekranu i plik .nfo obok niej nie są potrzebne). Bohaterowie ze slotem drużyny równym 0 lub więcej są w twojej drużynie; pozostałe wiersze to postacie w scenach przerywnikowych i innych miejscach. Punkty przygody do wydania są w "Spendable AP". Przedmioty i pieniądze są w Drzewie.
+savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in "Spendable AP"; a talent at -500 hasn't been learned. Items and money are in the Tree.
+= savegame.dsa w folderze savegame_N (baza danych SQLite; zrzut ekranu i plik .nfo obok niej nie są potrzebne). Bohaterowie ze slotem drużyny równym 0 lub więcej są w twojej drużynie; pozostałe wiersze to postacie w scenach przerywnikowych i innych miejscach. Punkty przygody do wydania są w "Spendable AP". Przedmioty i pieniądze są w Drzewie. Talent o wartości -500 nie został jeszcze poznany.
 
 savegameN.sav in the Steam remote folder. Each of the four playable characters keeps their own money, experience and skill orbs. The save has no checksum; close the game first.
 = savegameN.sav w folderze remote Steam. Każda z czterech grywalnych postaci ma własne pieniądze, doświadczenie i kule umiejętności. Zapis nie ma sumy kontrolnej; najpierw zamknij grę.
@@ -25048,8 +24892,8 @@ Charm {0}
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = Cykl {0}  ·  {1} duplikantów  ·  Oxygen Not Included
 
-Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet — the Values tab lists everything.
-= Każdy slot zapisu jest edytowany osobno; gra zachowuje slot, który wczytasz. Nazwy przedmiotów i wyposażenia nie są jeszcze znane — karta Wartości wyświetla wszystko.
+Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet; the Values tab lists everything.
+= Każdy slot zapisu jest edytowany osobno; gra zachowuje slot, który wczytasz. Nazwy przedmiotów i wyposażenia nie są jeszcze znane; karta Wartości wyświetla wszystko.
 
 Floor {0}
 = Piętro {0}
@@ -25087,8 +24931,8 @@ Round {0}
 Skills learned: {0}
 = Poznane umiejętności: {0}
 
-Slot {0} — {1}
-= Slot {0} — {1}
+Slot {0}: {1}
+= Slot {0}: {1}
 
 Staff ({0})
 = Personel ({0})
@@ -25303,8 +25147,8 @@ Painting changes what fills each cell: its element, mass, temperature and germs.
 Pocket {0}
 = Kieszeń {0}
 
-Profile — {0}
-= Profil — {0}
+Profile: {0}
+= Profil: {0}
 
 Rocket {0}
 = Rakieta {0}
@@ -25795,8 +25639,8 @@ Characters are numbered in the order the save keeps them (Cloud is usually first
 Items and materials go up to 99. Removing frees the slot when you save. Key items, currencies, outfits, folios and trophies are shown but can't be removed. Armor and accessories someone is wearing can't be removed (in Rebirth they can't be removed at all, only changed in number).
 = Przedmioty i materiały sięgają 99. Usunięcie zwalnia slot przy zapisie. Przedmioty fabularne, waluty, stroje, foliały i trofea są pokazane, ale nie można ich usunąć. Zbroi i akcesoriów, które ktoś nosi, nie można usunąć (w Rebirth nie można ich usunąć wcale, tylko zmienić ich liczbę).
 
-Hand a civilisation to a human or the AI, or change whose turn it is — for hotseat or play-by-cloud games when someone drops out. Gold, faith, cities and units are in the packed part of the save, which isn't mapped yet.
-= Przekaż cywilizację człowiekowi lub SI albo zmień, czyja jest tura — w grach hotseat lub play-by-cloud, gdy ktoś odpadnie. Złoto, wiara, miasta i jednostki są w upakowanej części zapisu, która nie została jeszcze zmapowana.
+Hand a civilisation to a human or the AI, or change whose turn it is, for hotseat or play-by-cloud games when someone drops out. Gold, faith, cities and units are in the packed part of the save, which isn't mapped yet.
+= Przekaż cywilizację człowiekowi lub SI albo zmień, czyja jest tura, w grach hotseat lub play-by-cloud, gdy ktoś odpadnie. Złoto, wiara, miasta i jednostki są w upakowanej części zapisu, która nie została jeszcze zmapowana.
 
 Pieces this save doesn't have at any level. They're added at their base level when you save; upgrade them at a shop in the game. Up to 32 at a time. Keep a copy of game.sav until you've loaded the save in the game.
 = Elementy, których ten zapis nie ma na żadnym poziomie. Są dodawane na poziomie bazowym przy zapisie; ulepsz je w sklepie w grze. Do 32 naraz. Zachowaj kopię game.sav, dopóki nie wczytasz zapisu w grze.
@@ -54556,3 +54400,84 @@ Booster packs
 
 drgs.dat from the game's save folder. Close the game first.
 = drgs.dat z folderu zapisów gry. Najpierw zamknij grę.
+
+Game speed
+= Szybkość gry
+
+Dash mode
+= Tryb zrywu
+
+Dash assist
+= Pomoc przy zrywie
+
+Infinite stamina
+= Nieskończona wytrzymałość
+
+Mirror mode
+= Tryb lustrzany
+
+360° dashing
+= Zryw w 360°
+
+Invisible motion
+= Niewidzialny ruch
+
+No grabbing
+= Bez chwytania
+
+Low friction
+= Małe tarcie
+
+Super dashing
+= Superzryw
+
+Play as Badeline
+= Graj jako Badeline
+
+Sabers
+= Szable
+
+Self-control
+= Samokontrola
+
+Dwarfnose
+= Krasnoludzki nos
+
+Set traps
+= Zastawianie pułapek
+
+Plant lore
+= Wiedza o roślinach
+
+Arcane lore
+= Wiedza tajemna
+
+Treat poison
+= Leczenie zatruć
+
+Bowmaking
+= Wyrób łuków
+
+Disarm traps
+= Rozbrajanie pułapek
+
+Pick locks
+= Otwieranie zamków
+
+Intimidate
+= Zastraszanie
+
+Seduce
+= Uwodzenie
+
+Fast talk
+= Krętactwo
+
+Human nature
+= Znajomość ludzi
+
+No
+= Nie
+
+None trained.
+= Brak wyszkolonych.

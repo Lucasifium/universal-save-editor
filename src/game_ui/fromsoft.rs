@@ -222,7 +222,7 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
         super::souls::show(g, ui, cx);
     }
     item_lists(g, ui, cx, lk.accent);
-    if g != Game::Sekiro {
+    if g != Game::Sekiro && super::panel_on_view(ui, "Attributes") {
         ui.label(RichText::new(trf("Raise attributes here and your {0} follows; change your {1} in the tile above.", &[&in_sentence(lk.level), &in_sentence(lk.currency)])).weak());
     }
 }
@@ -575,14 +575,17 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
         egui::ScrollArea::vertical().show_list(ui, ("er_progress", t), 320.0, |ui| {
-            for (k, v) in &m {
-                let p = format!("{base}/{}", pointer_escape(k));
-                let mut b = v.as_bool().unwrap_or(false);
-                let text = if cx.modified(&p) { RichText::new(k).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(k) };
-                if crate::widgets::checkbox(ui, &mut b, text).changed() {
-                    cx.set(&p, serde_json::Value::Bool(b));
+            let rows: Vec<(&String, &serde_json::Value)> = m.iter().collect();
+            super::row_columns(ui, 300.0, rows.len(), |ui, range, _| {
+                for (k, v) in &rows[range] {
+                    let p = format!("{base}/{}", pointer_escape(k));
+                    let mut b = v.as_bool().unwrap_or(false);
+                    let text = if cx.modified(&p) { RichText::new(k.to_string()).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(k.to_string()) };
+                    if crate::widgets::checkbox(ui, &mut b, text).changed() {
+                        cx.set(&p, serde_json::Value::Bool(b));
+                    }
                 }
-            }
+            });
         });
         ui.weak(match lists[t] {
             "Sites of Grace" => tr("Graces you unlock show up on the map for fast travel. Shadow of the Erdtree graces need the DLC."),

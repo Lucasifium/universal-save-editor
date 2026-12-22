@@ -887,6 +887,12 @@ pub fn open_tab_is_none_of(ui: &Ui, titles: &[&str]) -> bool {
     open_tab(ui).map_or(true, |open| !titles.iter().any(|t| same_tab(&open, t) || same_tab(&open, tr_any(t))))
 }
 
+/// Whether the panel titled `title` (in English) is on view: its tab is the open one, or the
+/// screen shows every panel. For a line under the panels that is about one of them.
+pub fn panel_on_view(ui: &Ui, title: &str) -> bool {
+    open_tab(ui).map_or(true, |open| same_tab(&open, title) || same_tab(&open, tr_any(title)))
+}
+
 /// The title (as drawn) of the game screen's open tab, as [`tab_body`] picks it; `None` outside
 /// a game screen, where every panel shows.
 fn open_tab(ui: &Ui) -> Option<String> {
@@ -1269,7 +1275,7 @@ impl GameCtx<'_> {
         let editable = self.can_edit(p);
         let choices = if editable { self.tree.and_then(|t| t.choices(p)) } else { None };
         // One group, so a number's box and its −/+ stay in one cell of a grid.
-        let opts = widgets::EditOpts { tree: self.tree, baseline: Some(self.baseline), name: Some(name).filter(|n| copyable && !n.is_empty()), spoken: Some(name), kind: self.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: true };
+        let opts = widgets::EditOpts { tree: self.tree, baseline: Some(self.baseline).filter(|_| self.modified(p)), name: Some(name).filter(|n| copyable && !n.is_empty()), spoken: Some(name), kind: self.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: true };
         // A value shown twice on one screen (a hero tile and its panel row) got the same widget
         // ids for both boxes: they shared focus and the debug build painted ID-clash warnings.
         // The first box keeps its ids; later ones this frame are told apart by their count.
@@ -1351,6 +1357,8 @@ impl GameCtx<'_> {
         let text_w = ui.fonts(|f| f.layout_no_wrap(label.to_string(), egui::TextStyle::Body.resolve(ui.style()), Color32::WHITE).size().x);
         let label_w = label_w.max(text_w.ceil() + 2.0).min(room);
         ui.horizontal(|ui| {
+            // A value that is only shown is as tall as one with a box, so the rows keep their pace.
+            ui.set_min_height(ui.spacing().interact_size.y);
             let c = if self.modified(p) { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().text_color() };
             ui.allocate_ui_with_layout(egui::vec2(label_w, 22.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
                 ui.set_width(label_w);
@@ -1473,8 +1481,11 @@ impl GameCtx<'_> {
                 find_mark(ui, r.rect, name);
             });
             // Decimals need a wider box than whole numbers. The line has room for −/+ on a phone.
+            // A value that is only shown keeps that width too, so the bars start in line.
+            let left = ui.cursor().left();
             widgets::with_steppers(|| self.editor_as(ui, p, box_w, name, false));
             if let Some((max, color)) = cap {
+                ui.add_space((left + box_w - ui.cursor().left()).max(0.0));
                 let w = (ui.available_width() - 8.0).max(30.0);
                 bar(ui, w, (n / max) as f32, color, None);
             }
@@ -1487,6 +1498,7 @@ impl GameCtx<'_> {
         let caption = tr_any(caption);
         let Some(cur) = self.get(p).cloned() else { return };
         let editable = self.can_edit(p);
+        let levels = levels_as_saved(&cur, levels);
         let same = |a: &Value, b: &Value| match (a.as_f64(), b.as_f64()) {
             (Some(x), Some(y)) => x == y,
             _ => a == b,
@@ -1500,7 +1512,7 @@ impl GameCtx<'_> {
             let c = if modified { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().text_color() };
             let r = ui.label(RichText::new(caption).color(c));
             find_mark(ui, r.rect, caption);
-            for (name, v) in levels {
+            for (name, v) in &levels {
                 let on = same(&cur, v);
                 if ui.add_enabled(editable, egui::SelectableLabel::new(on, tr_any(name))).clicked() && !on {
                     pick = Some(v.clone());
@@ -2471,6 +2483,23 @@ pub(super) fn sort_by_name(rows: &mut [(String, String)]) {
     rows.sort_by(|(a, _), (b, _)| numbered(a).cmp(&numbered(b)).then_with(|| simple::natural_cmp(tr_any(a), tr_any(b))));
 }
 
+/// The levels of a selector as this save keeps them. A game may move from numbers to the level's
+/// name in a later version ("EASY"): then the names are what is compared and written, in the same
+/// letter case. Selectors that already give texts are left as they are.
+fn levels_as_saved<'a>(cur: &Value, levels: &[(&'a str, Value)]) -> Vec<(&'a str, Value)> {
+    let named = cur
+        .as_str()
+        .filter(|_| levels.iter().all(|(_, v)| v.is_number()))
+        .filter(|s| levels.iter().any(|(n, _)| n.eq_ignore_ascii_case(s)));
+    let Some(now) = named else { return levels.to_vec() };
+    let as_now = |n: &str| match now {
+        s if s.chars().all(|c| !c.is_lowercase()) => n.to_uppercase(),
+        s if s.chars().all(|c| !c.is_uppercase()) => n.to_lowercase(),
+        _ => n.to_string(),
+    };
+    levels.iter().map(|(n, _)| (*n, Value::String(as_now(n)))).collect()
+}
+
 /// Item rows (name, then its editor of `width`; `extra` is room for buttons beside it) in as many
 /// columns as fit, each column as wide as its longest item name needs, so no name is cut off.
 /// Only when even one column is too narrow (a phone) is a name shortened, and its full text shows
@@ -2491,6 +2520,8 @@ pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash +
         .filter_map(|(_, p)| widgets::cap_shown(cx.tree, p))
         .map(|(_, t)| ui.fonts(|f| f.layout_no_wrap(format!("/ {t}"), font.clone(), color).size().x) + gap + 8.0)
         .fold(0.0_f32, f32::max);
+    // Drop-downs are as wide as the widest choice in them, so they line up.
+    let width = cx.choice_width(ui, rows.iter().map(|(_, p)| p.as_str())).map_or(width, |w| w.max(width));
     let need = label_w + width + extra + cap_w + gap * 2.0 + 16.0;
     let avail = ui.available_width();
     let cols = ((avail / need).floor() as usize).clamp(1, rows.len().min(3));
@@ -2531,5 +2562,24 @@ mod gamemaker_number_tests {
         assert_eq!(super::gamemaker_number("1.0000000"), None);
         assert_eq!(super::gamemaker_number("v1.000000"), None);
         assert_eq!(super::gamemaker_number(".600000"), None);
+    }
+}
+
+#[cfg(test)]
+mod level_name_tests {
+    use super::{levels_as_saved, Value};
+    use serde_json::json;
+
+    #[test]
+    fn a_level_kept_by_name_is_written_by_name() {
+        let numbers = [("Easy", json!(1)), ("Hard", json!(3))];
+        let values = |cur: Value, levels: &[(&str, Value)]| levels_as_saved(&cur, levels).into_iter().map(|(_, v)| v).collect::<Vec<_>>();
+        assert_eq!(values(json!("EASY"), &numbers), [json!("EASY"), json!("HARD")]);
+        assert_eq!(values(json!("easy"), &numbers), [json!("easy"), json!("hard")]);
+        assert_eq!(values(json!(1), &numbers), [json!(1), json!(3)]);
+        assert_eq!(values(json!("1"), &numbers), [json!(1), json!(3)]);
+        // A selector with its own texts keeps them.
+        let texts = [("Easy", json!("easy")), ("Hard", json!("hard"))];
+        assert_eq!(values(json!("easy"), &texts), [json!("easy"), json!("hard")]);
     }
 }

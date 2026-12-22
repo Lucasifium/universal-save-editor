@@ -224,7 +224,7 @@ pub(super) const AC_BROTHERHOOD: Spec = Spec {
     markers: &["/Money/Money"],
     subtitle: "ACBROTHERHOODSAVEGAME0.SAV in Saved Games\\Assassin's Creed Brotherhood\\SAVES (or the Ubisoft Connect savegames folder). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
     tiles: &[("Florins", "/Money/Money")],
-    sections: &[Section { title: "Save", rows: &[("Game", "/Save/Game")] }],
+    sections: &[Section { title: "Money", rows: &[("Florins", "/Money/Money")] }],
     lists: &[
         List { title: "Crafting materials", path: "/Crafting materials", shape: Shape::Map, names: &[], max: None },
         List { title: "Trade goods", path: "/Trade goods", shape: Shape::Map, names: &[], max: None },
@@ -240,7 +240,7 @@ pub(super) const AC_REVELATIONS: Spec = Spec {
     markers: &["/Money/Money"],
     subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 40). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
     tiles: &[("Akçe", "/Money/Money")],
-    sections: &[Section { title: "Save", rows: &[("Game", "/Save/Game")] }],
+    sections: &[Section { title: "Money", rows: &[("Akçe", "/Money/Money")] }],
     lists: &[
         List { title: "Crafting materials", path: "/Crafting materials", shape: Shape::Map, names: &[], max: None },
         List { title: "Trade goods", path: "/Trade goods", shape: Shape::Map, names: &[], max: None },
@@ -256,7 +256,7 @@ pub(super) const AC3R: Spec = Spec {
     markers: &["/Money/Money"],
     subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 5183). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is.",
     tiles: &[("Money", "/Money/Money")],
-    sections: &[Section { title: "Save", rows: &[("Game", "/Save/Game")] }],
+    sections: &[Section { title: "Money", rows: &[("Money", "/Money/Money")] }],
     lists: &[
         List { title: "Crafting materials", path: "/Crafting materials", shape: Shape::Map, names: &[], max: None },
         List { title: "Trade goods", path: "/Trade goods", shape: Shape::Map, names: &[], max: None },
@@ -272,7 +272,7 @@ pub(super) const AC_LIBERATION: Spec = Spec {
     markers: &["/Money/Money"],
     subtitle: "<number>.save in the Ubisoft Connect savegames folder (games 625 and 632). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
     tiles: &[("Money", "/Money/Money")],
-    sections: &[Section { title: "Save", rows: &[("Game", "/Save/Game")] }],
+    sections: &[Section { title: "Money", rows: &[("Money", "/Money/Money")] }],
     lists: &[
         List { title: "Crafting materials", path: "/Crafting materials", shape: Shape::Map, names: &[], max: None },
         List { title: "Trade goods", path: "/Trade goods", shape: Shape::Map, names: &[], max: None },
@@ -288,7 +288,7 @@ pub(super) const AC_BLACK_FLAG: Spec = Spec {
     markers: &["/Money/Money"],
     subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 273 or 437). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
     tiles: &[("Reales", "/Money/Money")],
-    sections: &[Section { title: "Save", rows: &[("Game", "/Save/Game")] }],
+    sections: &[Section { title: "Money", rows: &[("Reales", "/Money/Money")] }],
     lists: &[
         List {
             title: "Crafting materials",
@@ -310,7 +310,7 @@ pub(super) const AC_ROGUE: Spec = Spec {
     markers: &["/Money/Money"],
     subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 895 or 934). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
     tiles: &[("Reales", "/Money/Money")],
-    sections: &[Section { title: "Save", rows: &[("Game", "/Save/Game")] }],
+    sections: &[Section { title: "Money", rows: &[("Reales", "/Money/Money")] }],
     lists: &[
         List {
             title: "Crafting materials",
@@ -332,7 +332,7 @@ pub(super) const AC_UNITY: Spec = Spec {
     markers: &["/Money/Money"],
     subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 720 or 857). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
     tiles: &[("Francs", "/Money/Money"), ("Creed Points", "/Money/Creed Points")],
-    sections: &[Section { title: "Save", rows: &[("Game", "/Save/Game")] }],
+    sections: &[Section { title: "Money", rows: &[("Francs", "/Money/Money"), ("Creed Points", "/Money/Creed Points")] }],
     lists: &[
         List { title: "Crafting materials", path: "/Crafting materials", shape: Shape::Map, names: &[], max: None },
         List { title: "Trade goods", path: "/Trade goods", shape: Shape::Map, names: &[], max: None },
@@ -348,7 +348,7 @@ pub(super) const AC_SYNDICATE: Spec = Spec {
     markers: &["/Money/Money"],
     subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 1875 or 1957). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is.",
     tiles: &[("Pounds", "/Money/Money")],
-    sections: &[Section { title: "Save", rows: &[("Game", "/Save/Game")] }],
+    sections: &[Section { title: "Money", rows: &[("Pounds", "/Money/Money")] }],
     lists: &[
         List { title: "Crafting materials", path: "/Crafting materials", shape: Shape::Map, names: &[], max: None },
         List { title: "Trade goods", path: "/Trade goods", shape: Shape::Map, names: &[], max: None },
@@ -364,7 +364,7 @@ pub(super) const AC_ORIGINS: Spec = Spec {
     markers: &["/Money/Drachmae"],
     subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 3539 or 4923). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is. Other crafting materials are stored by item number and aren't named yet.",
     tiles: &[("Drachmae", "/Money/Drachmae"), ("XP", "/Progress/XP"), ("Ability points", "/Progress/Ability points")],
-    sections: &[Section { title: "Save", rows: &[("Game", "/Save/Game")] }, Section { title: "Progress", rows: &[("XP", "/Progress/XP"), ("Ability points", "/Progress/Ability points")] }],
+    sections: &[Section { title: "Money", rows: &[("Drachmae", "/Money/Drachmae")] }, Section { title: "Progress", rows: &[("XP", "/Progress/XP"), ("Ability points", "/Progress/Ability points")] }],
     lists: &[
         List { title: "Crafting materials", path: "/Crafting materials", shape: Shape::Map, names: &[], max: None },
         List { title: "Trade goods", path: "/Trade goods", shape: Shape::Map, names: &[], max: None },
@@ -380,7 +380,7 @@ pub(super) const AC_ODYSSEY: Spec = Spec {
     markers: &["/Money/Drachmae"],
     subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 5059 or 5092). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
     tiles: &[("Drachmae", "/Money/Drachmae"), ("XP", "/Progress/XP"), ("Ability points", "/Progress/Ability points")],
-    sections: &[Section { title: "Save", rows: &[("Game", "/Save/Game")] }, Section { title: "Progress", rows: &[("XP", "/Progress/XP"), ("Ability points", "/Progress/Ability points")] }],
+    sections: &[Section { title: "Money", rows: &[("Drachmae", "/Money/Drachmae")] }, Section { title: "Progress", rows: &[("XP", "/Progress/XP"), ("Ability points", "/Progress/Ability points")] }],
     lists: &[
         List { title: "Crafting materials", path: "/Crafting materials", shape: Shape::Map, names: &[], max: None },
         List { title: "Trade goods", path: "/Trade goods", shape: Shape::Map, names: &[], max: None },
@@ -1566,7 +1566,7 @@ pub(super) const EVERSPACE1: Spec = Spec {
             title: tx("Pilot"),
             rows: &[
                 (tx("Pilot name"), "/PlayerName"), (tx("DNA fragments"), "/DNAFragments"), (tx("Flashback progression"), "/FlashbackProgression"),
-                ("Difficulty (EDifficulty::Easy, …)", "/LastDifficulty"), (tx("Highest sector"), "/MaxSector"),
+                (tx("Difficulty"), "/LastDifficulty"), (tx("Highest sector"), "/MaxSector"),
             ],
         },
         Section {

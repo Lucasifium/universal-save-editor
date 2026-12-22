@@ -67,7 +67,7 @@ fn covenants(ui: &mut Ui, cx: &mut GameCtx) {
         ui.add_space(6.0);
         ui.label(RichText::new(tr("Offerings")).strong());
         let rows: Vec<(String, String)> = m.keys().filter(|k| *k != "Covenant").map(|k| (k.clone(), format!("/Covenants/{}", pointer_escape(k)))).collect();
-        grid(ui, cx, "offerings", 100.0, &rows);
+        super::fit_rows(ui, cx, "offerings", &rows, 100.0, 84.0);
         ui.weak(tr("What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game."));
     });
 }
@@ -82,7 +82,7 @@ fn kindling(ui: &mut Ui, cx: &mut GameCtx) {
                 cx.set(p, Value::from(3));
             }
         }
-        egui::ScrollArea::vertical().show_list(ui, "souls_kindling", 320.0, |ui| grid(ui, cx, "kindling", 100.0, &rows));
+        egui::ScrollArea::vertical().show_list(ui, "souls_kindling", 320.0, |ui| super::fit_rows(ui, cx, "kindling", &rows, 100.0, 84.0));
         ui.weak(tr("The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus)."));
     });
 }

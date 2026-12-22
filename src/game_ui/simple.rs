@@ -989,7 +989,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if !picks.is_empty() {
         panel(ui, &tr("Difficulty"), |ui| {
             for c in &picks {
-                let levels: Vec<(&str, Value)> = c.levels.iter().map(|(n, v)| (tr(n), Value::from(*v))).collect();
+                let levels: Vec<(&str, Value)> = c.levels.iter().map(|(n, v)| (*n, Value::from(*v))).collect();
                 cx.difficulty(ui, &tr_text(c.caption), &resolve(cx.root, c.ptr), &levels);
             }
         });
@@ -1194,11 +1194,14 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         super::mhwilds::add_item(ui, cx, l);
                     }
                     let q = filter(ui, &format!("{i}/{li}"), list.len());
-                    let mut shown: Vec<(String, &String)> = list.iter().map(|(id, p)| (name_of(l, id), p)).filter(|(name, _)| q.is_empty() || name.to_lowercase().contains(&q)).collect();
+                    // The Pixel Remasters share one screen, but an item's id means something else in each game.
+                    let ffpr = (s.name == "Final Fantasy Pixel Remaster (I-VI)").then(|| crate::fmt::ffpr_names::which_game(cx.root)).flatten();
+                    let named = |id: &str| ffpr.zip(id.parse().ok()).and_then(|(game, id)| crate::fmt::ffpr_names::item_name(game, id));
+                    let mut shown: Vec<(String, &String)> = list.iter().map(|(id, p)| (named(id).map_or_else(|| name_of(l, id), str::to_string), p)).filter(|(name, _)| q.is_empty() || name.to_lowercase().contains(&q)).collect();
                     // A to Z, as the other lists of names are; entries without a name of their
                     // own ("Item 302") after the named ones. Each list keeps its rows in place
                     // while it is edited, as names don't change.
-                    let unnamed: std::collections::HashSet<&str> = list.iter().filter(|(id, _)| !l.names.is_empty() && id.parse::<f64>().is_ok() && !l.names.iter().any(|(i, _)| i == id)).map(|(_, p)| p.as_str()).collect();
+                    let unnamed: std::collections::HashSet<&str> = list.iter().filter(|(id, _)| (ffpr.is_some() || !l.names.is_empty()) && id.parse::<f64>().is_ok() && named(id).is_none() && !l.names.iter().any(|(i, _)| i == id)).map(|(_, p)| p.as_str()).collect();
                     shown.sort_by(|a, b| unnamed.contains(a.1.as_str()).cmp(&unnamed.contains(b.1.as_str())).then_with(|| natural_cmp(&a.0, &b.0)));
                     // In columns where the window is wide, so a long list doesn't leave most of the panel empty;
                     // a long one scrolls in a box of steady size, as the other screens' lists do.
@@ -1210,7 +1213,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                             for (name, p) in &shown[range] {
                                 // Long tables of names are the game's own item names: left as they are
                                 // rather than translating the few that match a word of the editor.
-                                if l.names.len() > 100 {
+                                if l.names.len() > 100 || ffpr.is_some() {
                                     cx.label_as_is(ui, name, p);
                                 } else {
                                     cx.label(ui, name, p);

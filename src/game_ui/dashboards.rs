@@ -1144,7 +1144,7 @@ pub fn onimusha(ui: &mut Ui, cx: &mut GameCtx) {
         let sub = cx.text(&format!("{base}/{i}/Subtitle")).unwrap_or_default();
         let place = sub.split('\t').nth(1).filter(|s| !s.is_empty());
         match place {
-            Some(p) => trf("Slot {0} \u{2014} {1}", &[&(i + 1), &p]),
+            Some(p) => trf("Slot {0}: {1}", &[&(i + 1), &p]),
             None if i + 1 == count => tr("Autosave").to_string(),
             None => trf("Slot {0}", &[&(i + 1)]),
         }
@@ -1289,7 +1289,7 @@ pub fn onimusha(ui: &mut Ui, cx: &mut GameCtx) {
     });
     onimusha_appearances(ui, cx);
     ui.add_space(4.0);
-    ui.weak(tr("Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet \u{2014} the Values tab lists everything."));
+    ui.weak(tr("Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet; the Values tab lists everything."));
 }
 
 /// Stellaris, Hearts of Iron IV and other Paradox text saves.

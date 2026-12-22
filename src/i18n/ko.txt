@@ -6585,7 +6585,7 @@ Clones used
 = 사용한 클론
 
 Coffee
-= Coffee
+= 커피
 
 Components and modules
 = 부품과 모듈
@@ -12171,9 +12171,6 @@ Ability scores
 Ability tree
 = 능력 트리
 
-About the numbers
-= 수치에 대해
-
 Above Clanker using his bolt
 = Clanker의 볼트를 이용해 올라가는 Clanker 위
 
@@ -12278,9 +12275,6 @@ Akçe
 
 Alchemy
 = 연금술
-
-Alchimie
-= Alchimie
 
 Alertness
 = 경계
@@ -12663,9 +12657,6 @@ Area
 Ark
 = 방주
 
-Armbrust
-= Armbrust
-
 Armies
 = 군대
 
@@ -12969,9 +12960,6 @@ Best win streak
 Beta gauge
 = Beta 게이지
 
-Betoeren
-= Betoeren
-
 Big Guns
 = 중화기
 
@@ -13049,12 +13037,6 @@ Boats exploded
 
 Body parts at full health (100) aren't written in the save, so they can't be changed here.
 = 체력이 가득 찬(100) 신체 부위는 세이브에 기록되지 않으므로 여기서 변경할 수 없습니다.
-
-Bogen
-= Bogen
-
-Bogenbau
-= Bogenbau
 
 Bolero of Fire
 = Bolero of Fire
@@ -13919,12 +13901,6 @@ Dash (84)
 Dash cooldown
 = 대시 쿨다운
 
-DashAssist
-= DashAssist
-
-DashMode
-= DashMode
-
 Dashes
 = 대시 횟수
 
@@ -14119,9 +14095,6 @@ Diamond
 Difficulty (0 beginner, 1 experienced, 2 veteran, 3 genius, 4 superhuman)
 = 난이도 (0 beginner, 1 experienced, 2 veteran, 3 genius, 4 superhuman)
 
-Difficulty (EDifficulty::Easy, …)
-= 난이도 (EDifficulty::Easy, …)
-
 Difficulty (diffNormal, …)
 = 난이도 (diffNormal, …)
 
@@ -14190,9 +14163,6 @@ Dodge
 
 Dodging
 = 회피
-
-Dolche
-= Dolche
 
 Donald HP
 = 도널드 HP
@@ -14316,9 +14286,6 @@ Eggs
 
 Eggs max
 = 알 최대
-
-Einschuechtern
-= Einschuechtern
 
 Electric railcannon
 = 전기 레일캐논
@@ -14485,9 +14452,6 @@ Ether cylinders
 Ether medallion
 = Ether medallion
 
-Etikette
-= Etikette
-
 Etiquette
 = 에티켓
 
@@ -14650,12 +14614,6 @@ Faith
 Fake Peppino
 = Fake Peppino
 
-Fallen Entschaerfen
-= Fallen Entschaerfen
-
-Fallenstellen
-= Fallenstellen
-
 Falls
 = 낙하
 
@@ -14686,17 +14644,11 @@ Favorite
 Feathery Flap
 = Feathery Flap
 
-Fechtwaffen
-= Fechtwaffen
-
 Feed the Croctus
 = Feed the Croctus
 
 Feeding Juju
 = Feeding Juju
-
-Feilschen
-= Feilschen
 
 Fertilizer
 = 비료
@@ -15091,9 +15043,6 @@ Game.json
 GameSave_NN_GD.sav, decrypted for you and encrypted again on save. Gold is the sushi bar's money; Bei buys gear from Duff and Cobra.
 = GameSave_NN_GD.sav는 자동으로 복호화되고 저장할 때 다시 암호화됩니다. 골드는 스시 바의 돈이며, Bei로는 Duff와 Cobra에게서 장비를 구입합니다.
 
-GameSpeed
-= GameSpeed
-
 GameStateSaveData.json. The in-game clock the save shows in its slot.
 = GameStateSaveData.json. 세이브가 슬롯에 표시하는 게임 내 시계입니다.
 
@@ -15117,9 +15066,6 @@ Gardening Glove
 
 Gas Cloud
 = 가스 구름
-
-Gassenwissen
-= Gassenwissen
 
 Gatling Pea
 = Gatling Pea
@@ -15483,12 +15429,6 @@ Heavy shell points
 Hegemony credits
 = Hegemony 크레딧
 
-Heilkunde Gift
-= Heilkunde Gift
-
-Heilkunde Wunden
-= Heilkunde Wunden
-
 Heirlooms
 = 가보
 
@@ -15524,9 +15464,6 @@ Hidden packages collected
 
 Hidden packages in the game
 = 게임 내 숨겨진 소포
-
-Hiebwaffen
-= Hiebwaffen
 
 High Jump
 = 높이 뛰기
@@ -15714,9 +15651,6 @@ Industry
 Infinite Ammo
 = 무한 탄약
 
-InfiniteStamina
-= InfiniteStamina
-
 Infinities
 = 무한
 
@@ -15822,9 +15756,6 @@ Inventory and storage
 Invincible
 = 무적
 
-InvisibleMotion
-= InvisibleMotion
-
 Iron Boots
 = Iron Boots
 
@@ -15861,7 +15792,7 @@ Item stacks
 Items (ids)
 = 아이템 (ID)
 
-Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them — change one and check it in the game.
+Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them; change one and check it in the game.
 = HQ가 보유한 아이템이며, 게임의 아이템 번호 기준입니다(보유 중인 것만 표시). 엘리륨, 합금, Meld도 포함됩니다. 하나를 변경한 뒤 게임에서 확인하세요.
 
 Items HQ holds, by the game's template name.
@@ -16197,9 +16128,6 @@ Loss streak
 Lovers
 = 연인
 
-LowFriction
-= LowFriction
-
 Luigi
 = Luigi
 
@@ -16238,9 +16166,6 @@ Magical weapons
 
 Magicka
 = Magicka
-
-Magiekunde
-= Magiekunde
 
 Magnet
 = 자석
@@ -16493,9 +16418,6 @@ Melee Weapons
 Members
 = 멤버
 
-Menschenkenntnis
-= Menschenkenntnis
-
 Mercantile
 = 상업
 
@@ -16561,9 +16483,6 @@ Mirage
 
 Mirror Shield
 = Mirror Shield
-
-MirrorMode
-= MirrorMode
 
 Misconduct
 = 비행
@@ -16925,9 +16844,6 @@ No wood, stone, ores, bars or other crafting materials in the backpack.
 No worlds found in this save.
 = 이 세이브에서 월드를 찾을 수 없습니다.
 
-NoGrabbing
-= NoGrabbing
-
 Nobility
 = 귀족
 
@@ -17240,9 +17156,6 @@ Personality
 Pet carriers
 = 펫 케이지
 
-Pflanzenkunde
-= Pflanzenkunde
-
 Phone
 = 전화기
 
@@ -17317,9 +17230,6 @@ Play time (ticks)
 
 Play time counts frames (30 a second). The story flags are under Other lines (Advanced).
 = 플레이 시간은 프레임(초당 30)으로 계산됩니다. 스토리 플래그는 기타 줄(고급)에 있습니다.
-
-PlayAsBadeline
-= PlayAsBadeline
 
 Played
 = 플레이함
@@ -17681,9 +17591,6 @@ Rare shards
 Rat-a-tat Rap
 = Rat-a-tat Rap
 
-Raufen
-= Raufen
-
 Raw Whalebone
 = Raw Whalebone
 
@@ -17996,9 +17903,6 @@ STR
 Sacrifices
 = 희생
 
-Saebel
-= Saebel
-
 Saejima
 = Saejima
 
@@ -18104,20 +18008,8 @@ Sawed-On
 Scale
 = 크기
 
-Schleichen
-= Schleichen
-
-Schloesser
-= Schloesser
-
-Schmieden
-= Schmieden
-
 Scholars
 = 학자
-
-Schwerter
-= Schwerter
 
 Science
 = 과학
@@ -18199,9 +18091,6 @@ Security
 
 Seed slot upgrades
 = 씨앗 슬롯 업그레이드
-
-Selbstbeherrschung
-= Selbstbeherrschung
 
 Selected character
 = 선택한 캐릭터
@@ -18391,9 +18280,6 @@ Silver PP7
 
 Silver stacks
 = 은 스택
-
-Sinnenschaerfe
-= Sinnenschaerfe
 
 Skill
 = 스킬
@@ -18794,9 +18680,6 @@ Speed booster
 Speedrun challenge available
 = 스피드런 챌린지 가능
 
-Speere
-= Speere
-
 Spell levels: 0 not learned, 1 the first form, 2 the upgraded one. Set Mode back to 0 to open a dead Steel Soul save as a normal one.
 = 주문 레벨: 0은 미습득, 1은 첫 번째 형태, 2는 강화된 형태입니다. 사망한 Steel Soul 세이브를 일반 세이브로 열려면 모드를 0으로 되돌리세요.
 
@@ -18892,9 +18775,6 @@ Stack
 
 Stack sizes of the party's backpack. Items are shown by their internal resource name; items can't be added here.
 = 파티 배낭의 스택 크기입니다. 아이템은 내부 리소스 이름으로 표시되며, 여기서는 아이템을 추가할 수 없습니다.
-
-Staebe
-= Staebe
 
 Day of the month
 = 일
@@ -19180,9 +19060,6 @@ Super missiles
 Super missiles (max)
 = 슈퍼 미사일 (최대)
 
-SuperDashing
-= SuperDashing
-
 Supplies (count + 1000)
 = 보급품 (수량 + 1000)
 
@@ -19285,9 +19162,6 @@ Tar lost on death
 Targets killed this loop
 = 이번 루프에서 처치한 대상
 
-Taschendiebstahl
-= Taschendiebstahl
-
 Task and contest payouts
 = 임무 및 대회 보수
 
@@ -19342,11 +19216,11 @@ The 18/xx bonus only counts for warriors with Strength 18.
 The Ark
 = The Ark
 
-The Estate — its coffers and heirlooms
-= The Estate — 금고와 가보
+The Estate: its coffers and heirlooms
+= 영지: 금고와 가보
 
-The Expedition — this run
-= The Expedition — 이번 플레이
+The Expedition: this run
+= 원정: 이번 플레이
 
 The Heroes of this run
 = 이번 플레이의 영웅
@@ -19363,8 +19237,8 @@ The Noise
 The Planet Crafter
 = The Planet Crafter
 
-The Roster — heroes of the Hamlet
-= The Roster — Hamlet의 영웅
+The Roster: heroes of the Hamlet
+= 명단: 마을의 영웅
 
 The Secret Aquarium
 = The Secret Aquarium
@@ -19561,7 +19435,7 @@ This save has no households.
 This save has no ship upgrades.
 = 이 세이브에는 선박 업그레이드가 없습니다.
 
-This save has no unspent skill points: the game doesn't store a 0, so there's nothing here to raise — earn one in the game first.
+This save has no unspent skill points: the game doesn't store a 0, so there's nothing here to raise; earn one in the game first.
 = 이 세이브에는 쓰지 않은 스킬 포인트가 없습니다. 게임은 0을 저장하지 않으므로 올릴 것이 없습니다. 먼저 게임에서 하나를 얻으세요.
 
 This save keeps no vitals.
@@ -19576,9 +19450,6 @@ This world has no chests.
 This world has no signs.
 = 이 월드에는 표지판이 없습니다.
 
-ThreeSixtyDashing
-= ThreeSixtyDashing
-
 Throwing
 = 투척
 
@@ -19590,9 +19461,6 @@ Tickets
 
 Tier
 = 티어
-
-Tierkunde
-= Tierkunde
 
 Time
 = 시간
@@ -19857,9 +19725,6 @@ Twin Sunflower
 
 Two-handed
 = 양손
-
-Ueberreden
-= Ueberreden
 
 Ultra Candy
 = Ultra Candy
@@ -20146,9 +20011,6 @@ Whole value
 Wild Dancer
 = Wild Dancer
 
-Wildnisleben
-= Wildnisleben
-
 Will and the shop
 = Will과 상점
 
@@ -20269,9 +20131,6 @@ Worn
 Writes the game's own unlock code into every achievement, mystery ending, enemy, event and pantheon entry whose code is known. Characters, outfits and the other rewards that follow from achievements unlock with them.
 = 알려진 코드가 있는 모든 업적, 미스터리 엔딩, 적, 이벤트, 판테온 항목에 게임 고유의 해금 코드를 기록합니다. 업적에 따라 얻는 캐릭터, 의상 및 기타 보상도 함께 해금됩니다.
 
-Wurfwaffen
-= Wurfwaffen
-
 X-ray scope
 = X-ray scope
 
@@ -20341,15 +20200,6 @@ Zora's Sapphire
 Zora's flippers
 = Zora's flippers
 
-Zw Hiebwaffen
-= Zw Hiebwaffen
-
-Zw Schwerter
-= Zw Schwerter
-
-Zwergennase
-= Zwergennase
-
 career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one). Each branch (the career's skill lines) keeps its own value, shown in the Tree tab.
 = 커리어 세이브 슬롯의 가장 최근 자동 저장 폴더 안에 있는 career/playerAttributes.json입니다(게임은 순환되는 자동 저장 중 가장 최근 것을 불러오므로 그 파일을 편집하세요). 각 브랜치(커리어의 스킬 계열)는 자체 값을 가지며 트리 탭에 표시됩니다.
 
@@ -20392,12 +20242,6 @@ pg (money)
 quality
 = 품질
 
-rget Entity Id
-= rget Entity Id
-
-rget Size
-= rget Size
-
 saveData.ini (the file is a GameMaker ini; values are written as text like 1.000000). Scores are points, ranks are the letters d, c, b, a, s and p, treasure is 1 when found and secrets found are 0 to 3.
 = saveData.ini입니다(GameMaker ini 파일이며, 값은 1.000000처럼 텍스트로 기록됩니다). 점수는 포인트, 랭크는 d, c, b, a, s, p 문자, 보물은 발견 시 1, 발견한 비밀은 0에서 3입니다.
 
@@ -20407,8 +20251,8 @@ saveFile<n>.sav: level, ability points, life and energy cells, keystones, mapsto
 save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Weapons and upgrades are in the Tree tab under PlayerTemplate.
 = save_auto.bin과 게임 세이브 폴더에 있는 다른 .bin 세이브입니다(각각 zip이며 안의 텍스트는 자동으로 열립니다). 무기와 강화는 트리 탭의 PlayerTemplate 아래에 있습니다.
 
-savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in "Spendable AP". Items and money are in the Tree.
-= savegame_N 폴더의 savegame.dsa입니다(SQLite 데이터베이스이며 옆의 스크린샷과 .nfo는 필요하지 않습니다). 파티 슬롯이 0 이상인 영웅은 파티에 속하며, 나머지 행은 컷신 및 기타 장소의 캐릭터입니다. 사용할 수 있는 모험 포인트는 "Spendable AP"에 있습니다. 아이템과 돈은 트리에 있습니다.
+savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in "Spendable AP"; a talent at -500 hasn't been learned. Items and money are in the Tree.
+= savegame_N 폴더의 savegame.dsa입니다(SQLite 데이터베이스이며 옆의 스크린샷과 .nfo는 필요하지 않습니다). 파티 슬롯이 0 이상인 영웅은 파티에 속하며, 나머지 행은 컷신 및 기타 장소의 캐릭터입니다. 사용할 수 있는 모험 포인트는 "Spendable AP"에 있습니다. 아이템과 돈은 트리에 있습니다. -500인 재능은 아직 배우지 않은 것입니다.
 
 savegameN.sav in the Steam remote folder. Each of the four playable characters keeps their own money, experience and skill orbs. The save has no checksum; close the game first.
 = Steam 원격 폴더의 savegameN.sav입니다. 플레이 가능한 네 캐릭터는 각자 돈, 경험치, 스킬 오브를 가지고 있습니다. 이 세이브에는 체크섬이 없으므로 먼저 게임을 종료하세요.
@@ -25048,7 +24892,7 @@ Charm {0}
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = {0}주기  ·  듀플리컨트 {1}명  ·  Oxygen Not Included
 
-Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet — the Values tab lists everything.
+Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet; the Values tab lists everything.
 = 각 세이브 슬롯은 따로 편집하며, 게임은 불러오는 슬롯을 유지합니다. 아이템과 장비 이름은 아직 알려지지 않았습니다. 값 탭에 모든 항목이 나열됩니다.
 
 Floor {0}
@@ -25087,8 +24931,8 @@ Round {0}
 Skills learned: {0}
 = 습득한 스킬: {0}
 
-Slot {0} — {1}
-= 슬롯 {0} — {1}
+Slot {0}: {1}
+= 슬롯 {0}: {1}
 
 Staff ({0})
 = 직원({0})
@@ -25303,8 +25147,8 @@ Painting changes what fills each cell: its element, mass, temperature and germs.
 Pocket {0}
 = 주머니 {0}
 
-Profile — {0}
-= 프로필 — {0}
+Profile: {0}
+= 프로필: {0}
 
 Rocket {0}
 = 로켓 {0}
@@ -25795,7 +25639,7 @@ Characters are numbered in the order the save keeps them (Cloud is usually first
 Items and materials go up to 99. Removing frees the slot when you save. Key items, currencies, outfits, folios and trophies are shown but can't be removed. Armor and accessories someone is wearing can't be removed (in Rebirth they can't be removed at all, only changed in number).
 = 아이템과 재료는 99개까지입니다. 제거하면 저장할 때 슬롯이 비워집니다. 핵심 아이템, 화폐, 의상, 폴리오, 트로피는 표시되지만 제거할 수 없습니다. 누군가 착용 중인 방어구와 액세서리는 제거할 수 없습니다(Rebirth에서는 전혀 제거할 수 없으며 수량만 변경할 수 있습니다).
 
-Hand a civilisation to a human or the AI, or change whose turn it is — for hotseat or play-by-cloud games when someone drops out. Gold, faith, cities and units are in the packed part of the save, which isn't mapped yet.
+Hand a civilisation to a human or the AI, or change whose turn it is, for hotseat or play-by-cloud games when someone drops out. Gold, faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = 문명을 사람이나 AI에게 넘기거나 누구의 턴인지 변경합니다. 누군가 빠졌을 때 핫시트나 플레이 바이 클라우드 게임에 사용하세요. 골드, 신앙, 도시, 유닛은 세이브의 압축된 부분에 있으며 아직 매핑되지 않았습니다.
 
 Pieces this save doesn't have at any level. They're added at their base level when you save; upgrade them at a shop in the game. Up to 32 at a time. Keep a copy of game.sav until you've loaded the save in the game.
@@ -54712,3 +54556,84 @@ Booster packs
 
 drgs.dat from the game's save folder. Close the game first.
 = 게임 저장 폴더의 drgs.dat입니다. 먼저 게임을 종료하세요.
+
+Game speed
+= 게임 속도
+
+Dash mode
+= 대시 모드
+
+Dash assist
+= 대시 보조
+
+Infinite stamina
+= 무한 스태미나
+
+Mirror mode
+= 거울 모드
+
+360° dashing
+= 360° 대시
+
+Invisible motion
+= 투명 이동
+
+No grabbing
+= 잡기 금지
+
+Low friction
+= 낮은 마찰
+
+Super dashing
+= 슈퍼 대시
+
+Play as Badeline
+= 배덜린으로 플레이
+
+Sabers
+= 세이버
+
+Self-control
+= 자제력
+
+Dwarfnose
+= 드워프의 코
+
+Set traps
+= 함정 설치
+
+Plant lore
+= 식물 지식
+
+Arcane lore
+= 비전 지식
+
+Treat poison
+= 독 치료
+
+Bowmaking
+= 활 제작
+
+Disarm traps
+= 함정 해제
+
+Pick locks
+= 자물쇠 따기
+
+Intimidate
+= 위협
+
+Seduce
+= 유혹
+
+Fast talk
+= 말재간
+
+Human nature
+= 사람 보는 눈
+
+No
+= 아니요
+
+None trained.
+= 익힌 기술이 없습니다.
