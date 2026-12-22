@@ -258,6 +258,8 @@ struct Save {
     items: Vec<String>,
     parts_names: Vec<String>,
     version: String,
+    /// A save of early access.
+    early: bool,
     /// The load screen's copy of the money.
     summary: Vec<Purse>,
     money: Vec<Purse>,
@@ -371,6 +373,7 @@ fn open(d: &[u8]) -> Option<Save> {
         items,
         parts_names: vec![],
         version,
+        early: early.is_some(),
         summary,
         money,
         vitals,
@@ -381,13 +384,13 @@ fn open(d: &[u8]) -> Option<Save> {
         plots: vec![],
     };
     // The rest is shown as far as it reads as expected.
-    let _ = player_rest(&mut c, &mut s, early.is_some());
+    let _ = player_rest(&mut c, &mut s);
     s.plots = plots(d, &s).unwrap_or_default();
     Some(s)
 }
 
-fn player_rest(c: &mut Cursor, s: &mut Save, early: bool) -> Option<()> {
-    if !early {
+fn player_rest(c: &mut Cursor, s: &mut Save) -> Option<()> {
+    if !s.early {
         c.i32()?;
     }
     (c.text()? == s.version).then_some(())?;
@@ -822,8 +825,8 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         for (i, (id, name, _)) in UPGRADES.iter().enumerate() {
             let n = s.level(*id);
             m.insert(name.to_string(), n.into());
-            // Another tank needs a slot to go with it.
-            if s.pack.as_ref().is_some_and(|p| !p.1.is_empty()) || !matches!(*id, EXTRA_TANK | WATER_TANK) {
+            // Another tank needs a slot to go with it, which is only known for early access.
+            if s.early && s.pack.as_ref().is_some_and(|p| !p.1.is_empty()) || !matches!(*id, EXTRA_TANK | WATER_TANK) {
                 b.leaf(format!("/Upgrades/{name}"), Leaf::Upgrade(i, n));
             }
         }
@@ -1075,17 +1078,20 @@ pub(crate) mod tests {
 
     #[test]
     fn more_tanks_bring_their_slots() {
-        for version in [1, 10, 11] {
-            let mut doc = parse(&sample(version)).unwrap();
-            doc.set("/Upgrades/Extra Tank", json!(2)).unwrap();
-            doc.set("/Pack/3/Count", json!(3)).unwrap();
-            assert!(doc.set("/Upgrades/Extra Tank", json!(0)).is_err());
-            assert!(doc.set("/Upgrades/Water Tank", json!(0)).is_err());
-            let back = parse(&doc.to_bytes().unwrap()).unwrap();
-            assert_eq!(back.view["Pack"].as_array().unwrap().len(), 5);
-            assert_eq!(back.view["Pack"][3]["Item"], "Empty slot");
-            assert_eq!(back.view["Pack"][4], json!({"Item": "Water", "Count": 3}));
-            assert_eq!(back.view["Refinery"], doc.view["Refinery"]);
+        let mut doc = parse(&sample(1)).unwrap();
+        doc.set("/Upgrades/Extra Tank", json!(2)).unwrap();
+        doc.set("/Pack/3/Count", json!(3)).unwrap();
+        assert!(doc.set("/Upgrades/Extra Tank", json!(0)).is_err());
+        assert!(doc.set("/Upgrades/Water Tank", json!(0)).is_err());
+        let back = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(back.view["Pack"].as_array().unwrap().len(), 5);
+        assert_eq!(back.view["Pack"][3]["Item"], "Empty slot");
+        assert_eq!(back.view["Pack"][4], json!({"Item": "Water", "Count": 3}));
+        assert_eq!(back.view["Refinery"], doc.view["Refinery"]);
+        for version in [10, 11] {
+            let doc = parse(&sample(version)).unwrap();
+            assert_eq!(doc.view["Upgrades"]["Extra Tank"], 1);
+            assert!(!doc.editable.contains_key("/Upgrades/Extra Tank") && !doc.editable.contains_key("/Upgrades/Water Tank"));
         }
     }
 

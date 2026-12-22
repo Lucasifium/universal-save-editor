@@ -116,6 +116,7 @@ fn description(g: &GameInfo, rows: &[(String, String)]) -> Option<String> {
     }
     has_screen(g).then(|| {
         let t = g.support.trim_start_matches("Game screen").trim_start_matches([':', ' ']);
+        let t = t.split_once(". Checked on ").map_or(t, |(t, _)| t);
         let mut c = t.chars();
         c.next().map(|f| f.to_uppercase().chain(c).collect::<String>() + ".").unwrap_or_default()
     })
@@ -936,7 +937,7 @@ pub(super) fn checked_counts() -> (usize, usize) {
 /// players' reports, and how many games players confirmed (`{0}`, shown once there are any).
 pub(super) const CHECKED: [&str; 4] = [
     "How games are checked",
-    "{0} game screens have been tried on real saves from public collections, with their values checked one by one.",
+    "{0} game screens have been tried on real saves from public collections: opened, changed, written and read back.",
     "When you try an edit in your game, the form at the end of that game's page lets you tell us whether it worked.",
     "Players have confirmed {0} games so far.",
 ];
