@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Dragon Quest Builders 2: item changes in the pockets and the bag save again.
+- Dynasty Warriors 7 and Inscryption: some edits that were refused when saving now go through.
+- Castlevania saves from the Game Boy Advance no longer open as Hitman: Blood Money.
+- Zipped saves and large saves such as King's Bounty II open faster.
+
 ## 0.9.16
 
 > Over 140 new game screens, deeper Elden Ring and Dark Souls edits, Pokémon fan games
