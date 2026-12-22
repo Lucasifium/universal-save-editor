@@ -6,7 +6,8 @@ use super::screens2::value_rows;
 use super::{name_tabs, panel, tabs, GameCtx};
 use crate::i18n::tr;
 use crate::json_view::pointer_escape;
-use eframe::egui::Ui;
+use crate::widgets::ListBox;
+use eframe::egui::{self, Ui};
 use serde_json::Value;
 
 pub fn class_ranks(ui: &mut Ui, cx: &mut GameCtx) {
@@ -37,12 +38,21 @@ pub(super) fn grouped(ui: &mut Ui, cx: &mut GameCtx, id: &str, title: &str, abou
     });
 }
 
+/// From this many values on, a group gets a filter and scrolls in a box of its own.
+const LONG_LIST: usize = 40;
+
 /// The values of the group at `base`, A to Z, and a line about them.
 fn group(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, about: &str) {
     let Some(Value::Object(m)) = cx.get(base) else { return };
     let mut rows: Vec<(String, String)> = m.keys().map(|k| (k.clone(), format!("{base}/{}", pointer_escape(k)))).collect();
     rows.sort();
-    value_rows(ui, cx, id, &rows);
+    if rows.len() < LONG_LIST {
+        value_rows(ui, cx, id, &rows);
+    } else {
+        let q = super::simple::filter(ui, id, rows.len());
+        rows.retain(|(name, _)| name.to_lowercase().contains(&q));
+        egui::ScrollArea::vertical().show_list(ui, (id, "list"), 420.0, |ui| value_rows(ui, cx, id, &rows));
+    }
     if !about.is_empty() {
         ui.weak(about); // i18n-ok: translated by the callers
     }
@@ -101,6 +111,37 @@ pub fn xenoblade1(ui: &mut Ui, cx: &mut GameCtx) {
 pub fn birth_by_sleep(ui: &mut Ui, cx: &mut GameCtx) {
     let about = tr("Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.");
     per_character(ui, cx, "/Commands", tr("Commands"), about);
+}
+
+/// Final Fantasy IV: The After Years: gil, party and bag, each with the same tabs for the saves in the file.
+pub fn after_years(ui: &mut Ui, cx: &mut GameCtx) {
+    let names = |cx: &GameCtx, path: &str| match cx.get(path) {
+        Some(Value::Object(m)) => m.keys().cloned().collect::<Vec<String>>(),
+        _ => vec![],
+    };
+    let saves = names(cx, "/Saves");
+    if saves.is_empty() {
+        return;
+    }
+    let pick = |ui: &mut Ui| format!("/Saves/{}", pointer_escape(&saves[name_tabs(ui, "ff4ay_save", &saves).min(saves.len() - 1)]));
+    panel(ui, tr("Gil"), |ui| {
+        let base = pick(ui);
+        value_rows(ui, cx, "ff4ay_gil", &[(tr("Gil").to_string(), format!("{base}/Gil"))]);
+    });
+    panel(ui, tr("Party"), |ui| {
+        let base = pick(ui);
+        let who = names(cx, &format!("{base}/Party"));
+        if !who.is_empty() {
+            ui.separator();
+            let who = &who[name_tabs(ui, "ff4ay_who", &who).min(who.len() - 1)];
+            group(ui, cx, "ff4ay_party", &format!("{base}/Party/{who}"), "");
+        }
+    });
+    panel(ui, tr("Items"), |ui| {
+        let base = pick(ui);
+        let about = tr("Set a number for an item you don't have to add it. Items for the story and tails for trading show once you have them.");
+        group(ui, cx, "ff4ay_items", &format!("{base}/Items"), about);
+    });
 }
 
 /// Final Fantasy XIII: weapons and abilities with a tab for each party member, and accessories.

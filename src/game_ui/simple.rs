@@ -1071,6 +1071,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.kind == Some(crate::fmt::lastremnant::KIND) {
         super::xc3::last_remnant(ui, cx);
     }
+    if s.kind == Some(crate::fmt::ff4ay::KIND) {
+        super::xc3::after_years(ui, cx);
+    }
     if s.kind == Some(crate::fmt::xc2::KIND) {
         super::xc3::weapon_points(ui, cx);
     }

@@ -420,6 +420,8 @@ pub mod supermetroid;
 pub mod ff6snes;
 pub mod chronotrigger;
 pub mod secretofmana;
+pub mod ff4ay;
+pub mod ff4ay_items;
 pub mod mysticquest;
 pub mod oracle;
 pub mod zelda_lttp;
@@ -1587,6 +1589,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if saofb::looks(d) {
         if let Ok(t) = saofb::parse(d) {
+            return Some(t);
+        }
+    }
+    if ff4ay::looks(d) {
+        if let Ok(t) = ff4ay::parse(d) {
             return Some(t);
         }
     }

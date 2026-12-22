@@ -43229,6 +43229,18 @@ Magic and abilities
 Learn all magic
 = 學會全部魔法
 
+SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items.
+= AppData\Local\FF4A 中的 SAVE.BIN（PC 的 3D 版）。其中包含所有篇章的存檔。選擇一個即可編輯其金幣、隊伍和物品。
+
+Game screen: gil, each party member's experience, max HP, max MP and attributes, and every item by name, including ones you don't have, for each save of every tale
+= 遊戲畫面：每個篇章的每個存檔中的金幣、每名隊員的經驗、最大HP、最大MP和屬性，以及按名稱列出的全部物品，包括尚未擁有的
+
+Set a number for an item you don't have to add it. Items for the story and tails for trading show once you have them.
+= 為尚未擁有的物品填入數量即可新增。劇情物品和用於交換的尾巴在獲得後才會顯示。
+
+Saves in the file
+= 檔案中的存檔
+
 savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here.
 = 文件\My Games\The Last Remnant 中的 savegame00 及之後（PC 原版）。可編輯金幣、戰鬥等級及其經驗，以及按名稱列出的物品。填入數量即可新增尚未擁有的物品。聯盟和裝備無法在此編輯。
 

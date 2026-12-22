@@ -43224,6 +43224,18 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items.
+= AppData\Local\FF4A の SAVE.BIN (PC の 3D 版)。各編のセーブがすべて入っています。1つ選ぶと、ギル、パーティ、アイテムを編集できます。
+
+Game screen: gil, each party member's experience, max HP, max MP and attributes, and every item by name, including ones you don't have, for each save of every tale
+= ゲーム画面: 各編のセーブごとに、ギル、各メンバーの経験値・最大HP・最大MP・能力値、名前で表示される全アイテム (持っていないものも追加可能)
+
+Set a number for an item you don't have to add it. Items for the story and tails for trading show once you have them.
+= 持っていないアイテムも、個数を入れると追加されます。ストーリー用のアイテムと交換用のしっぽは、入手すると表示されます。
+
+Saves in the file
+= ファイル内のセーブ数
+
 savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here.
 = ドキュメント\My Games\The Last Remnant の savegame00 以降 (PC 版オリジナル)。所持金、バトルランクとその経験値、アイテムの所持数を名前で編集できます。個数を入れると、持っていないアイテムも追加されます。ユニオンと装備はここでは編集できません。
 

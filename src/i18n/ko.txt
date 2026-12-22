@@ -43239,6 +43239,18 @@ Magic and abilities
 Learn all magic
 = 모든 마법 습득
 
+SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items.
+= AppData\Local\FF4A의 SAVE.BIN(PC용 3D 버전). 모든 이야기의 세이브가 들어 있습니다. 하나를 골라 길, 파티, 아이템을 편집하세요.
+
+Game screen: gil, each party member's experience, max HP, max MP and attributes, and every item by name, including ones you don't have, for each save of every tale
+= 게임 화면: 모든 이야기의 세이브마다 길, 파티원별 경험치·최대 HP·최대 MP·능력치, 이름으로 표시되는 모든 아이템(없는 것도 추가 가능)
+
+Set a number for an item you don't have to add it. Items for the story and tails for trading show once you have them.
+= 없는 아이템도 개수를 입력하면 추가됩니다. 이야기용 아이템과 교환용 꼬리는 획득한 뒤에 표시됩니다.
+
+Saves in the file
+= 파일 안의 세이브
+
 savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here.
 = 문서\My Games\The Last Remnant의 savegame00 이후(PC 오리지널판). 골드, 배틀 랭크와 그 경험치, 이름으로 표시되는 아이템 가방을 편집합니다. 개수를 입력하면 없는 아이템도 추가됩니다. 유니언과 장비는 여기서 편집할 수 없습니다.
 

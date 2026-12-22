@@ -43234,6 +43234,18 @@ Magic and abilities
 Learn all magic
 = Tüm büyüleri öğren
 
+SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items.
+= AppData\Local\FF4A içindeki SAVE.BIN (PC için 3B sürüm). Tüm hikâyelerin kayıtlarını içerir. Gil, grup ve eşyaları düzenlemek için birini seçin.
+
+Game screen: gil, each party member's experience, max HP, max MP and attributes, and every item by name, including ones you don't have, for each save of every tale
+= Oyun ekranı: her hikâyenin her kaydı için gil, her grup üyesinin deneyimi, azami HP ve MP değerleri ve özellikleri ile sizde olmayanlar dahil adlarıyla tüm eşyalar
+
+Set a number for an item you don't have to add it. Items for the story and tails for trading show once you have them.
+= Sizde olmayan bir eşyayı eklemek için sayısını girin. Hikâye eşyaları ve takas kuyrukları, elde ettikten sonra görünür.
+
+Saves in the file
+= Dosyadaki kayıtlar
+
 savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here.
 = Belgeler\My Games\The Last Remnant içinde savegame00 ve sonrası (orijinal PC sürümü). Altın, savaş rütbesi ve deneyimi ile adlarıyla eşya çantası. Sizde olmayan bir eşyayı eklemek için bir sayı girin. Birlikler ve donanım burada düzenlenemez.
 

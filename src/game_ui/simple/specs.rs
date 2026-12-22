@@ -295,6 +295,7 @@ pub static SPECS: &[Spec] = &[
     GTASA,
     GTA4,
     LAST_REMNANT,
+    FF4AY,
     SPT,
     ARKHAM_CITY,
     GRANDIA2,

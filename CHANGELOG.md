@@ -82,6 +82,7 @@
 - Dragon Quest XI S: new screen for gold, mini medals, casino tokens, party stats and every item and piece of equipment by name. You can add ones you don't have yet, and Max crafting materials fills up everything used in forging.
 - Xenoblade Chronicles: Definitive Edition (Switch): new screen for money, levels, AP, arts, skills, affinity, items, weapons and armor.
 - FANTASIAN Neo Dimension: new screen for money, experience, skill points and items, with adding items you don't have.
+- Final Fantasy IV: The After Years: new screen for gil, the party's experience, HP, MP and attributes, and every item by name.
 - The Last Remnant: set how many of each item you carry and add consumables, materials, monsters and recipes by name, with a Max crafting materials button.
 - Clair Obscur: Expedition 33: add pictos, weapons, outfits, hairstyles and items you don't have, set picto levels and mark pictos as learned.
 - Yakuza 0: add items, weapons, gear, fishing rods, darts and pocket circuit parts, fill up crafting materials with one button, and level up hostesses.

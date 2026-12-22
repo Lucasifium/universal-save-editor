@@ -43234,6 +43234,18 @@ Magic and abilities
 Learn all magic
 = Выучить всю магию
 
+SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items.
+= SAVE.BIN из AppData\Local\FF4A (3D-версия для ПК). В нём сохранения всех историй. Выберите одно, чтобы изменить гилы, отряд и предметы.
+
+Game screen: gil, each party member's experience, max HP, max MP and attributes, and every item by name, including ones you don't have, for each save of every tale
+= Экран игры: гилы, опыт, макс. ОЗ, макс. ОМ и характеристики каждого члена отряда и все предметы по названиям, в том числе те, которых у вас нет, для каждого сохранения каждой истории
+
+Set a number for an item you don't have to add it. Items for the story and tails for trading show once you have them.
+= Укажите число для предмета, которого у вас нет, чтобы добавить его. Сюжетные предметы и хвосты для обмена появляются, когда они у вас есть.
+
+Saves in the file
+= Сохранения в файле
+
 savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here.
 = savegame00 и далее в папке Документы\My Games\The Last Remnant (оригинальная версия для ПК). Золото, боевой ранг и его опыт, а также сумка с предметами по названиям. Укажите количество, чтобы добавить предмет, которого у вас нет. Союзы и снаряжение здесь не редактируются.
 

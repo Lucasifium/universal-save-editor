@@ -112,6 +112,21 @@ pub const LAST_REMNANT: Spec = Spec {
     tables: &[],
 };
 
+// ------------------------------------------------------------------ Final Fantasy IV: The After Years
+
+pub const FF4AY: Spec = Spec {
+    name: "Final Fantasy IV: The After Years",
+    tab: "Party",
+    accent: (150, 120, 220),
+    kind: Some(crate::fmt::ff4ay::KIND),
+    markers: &["/Info/Saves in the file"],
+    subtitle: tx("SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items."),
+    tiles: &[(tx("Saves in the file"), "/Info/Saves in the file")],
+    sections: &[],
+    lists: &[],
+    tables: &[],
+};
+
 // ------------------------------------------------------------------ Single Player Tarkov (SPT)
 
 pub const SPT: Spec = Spec {

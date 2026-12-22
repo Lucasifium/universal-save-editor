@@ -43235,6 +43235,18 @@ Magic and abilities
 Learn all magic
 = Aprender toda la magia
 
+SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items.
+= SAVE.BIN de AppData\Local\FF4A (la versión 3D de PC). Contiene las partidas de todas las historias. Elige una para editar sus guiles, su grupo y sus objetos.
+
+Game screen: gil, each party member's experience, max HP, max MP and attributes, and every item by name, including ones you don't have, for each save of every tale
+= Pantalla del juego: guiles, experiencia, PV máx., PM máx. y atributos de cada miembro del grupo, y todos los objetos por nombre, también los que no tienes, en cada partida de cada historia
+
+Set a number for an item you don't have to add it. Items for the story and tails for trading show once you have them.
+= Pon un número a un objeto que no tienes para añadirlo. Los objetos de la historia y las colas para intercambiar aparecen cuando los tienes.
+
+Saves in the file
+= Partidas en el archivo
+
 savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here.
 = savegame00 y siguientes en Documentos\My Games\The Last Remnant (la versión original de PC). Oro, rango de batalla y su experiencia, y la bolsa de objetos por nombre. Pon una cantidad para añadir un objeto que no tienes. Las uniones y el equipo no se pueden editar aquí.
 
