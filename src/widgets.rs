@@ -269,7 +269,14 @@ pub fn choice_editor_named(ui: &mut Ui, id_src: &str, current: &str, list: &[Str
     let mut out = None;
     let id = ui.make_persistent_id(("choice", id_src));
     let fid = id.with("filter");
-    let combo = egui::ComboBox::from_id_salt(id).selected_text(crate::i18n::tr_any(current)).width(width.min(260.0)).height(CHOICE_POPUP_HEIGHT).show_ui(ui, |ui| {
+    // A list of the game's own names keeps them, apart from the entry for no choice at all.
+    let names_known = std::cell::OnceCell::new();
+    let label = |n: &str| -> String {
+        let t = crate::i18n::tr_any(n);
+        let whole = t == n || ["None", "Empty"].contains(&n) || *names_known.get_or_init(|| crate::i18n::mostly_known(list.iter().map(String::as_str)));
+        if whole { t.to_string() } else { n.to_string() }
+    };
+    let combo = egui::ComboBox::from_id_salt(id).selected_text(label(current)).width(width.min(260.0)).height(CHOICE_POPUP_HEIGHT).show_ui(ui, |ui| {
         let before = ui.data(|d| d.get_temp::<String>(fid)).unwrap_or_default();
         let mut filter = before.clone();
         let r = ui.add(TextEdit::singleline(&mut filter).hint_text(tr("Type to filter…")).desired_width(f32::INFINITY));
@@ -277,7 +284,7 @@ pub fn choice_editor_named(ui: &mut Ui, id_src: &str, current: &str, list: &[Str
             r.request_focus();
         }
         let f = filter.trim().to_lowercase();
-        let shown: Vec<&String> = list.iter().filter(|n| f.is_empty() || n.to_lowercase().contains(&f) || crate::i18n::tr_any(n).to_lowercase().contains(&f)).collect();
+        let shown: Vec<&String> = list.iter().filter(|n| f.is_empty() || n.to_lowercase().contains(&f) || label(n).to_lowercase().contains(&f)).collect();
         // The rows get a fixed-height box of their own (the filter box stays outside it), so the
         // list keeps one readable size however few rows match, and goes back to the top when the
         // filter changes instead of keeping an offset that no longer fits the shorter list.
@@ -290,7 +297,7 @@ pub fn choice_editor_named(ui: &mut Ui, id_src: &str, current: &str, list: &[Str
         area.show_rows(ui, ui.spacing().interact_size.y, shown.len(), |ui, range| {
             for i in range {
                 let name = shown[i];
-                if ui.selectable_label(name == current, crate::i18n::tr_any(name)).clicked() && name != current {
+                if ui.selectable_label(name == current, label(name)).clicked() && name != current {
                     out = Some(Value::String(name.clone()));
                 }
             }
