@@ -333,4 +333,10 @@ mod tests {
         assert_eq!(back.view.pointer("/Hero/Renown level").unwrap(), 2);
         assert!(!looks(b"FableSav"));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

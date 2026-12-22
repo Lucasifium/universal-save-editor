@@ -327,4 +327,10 @@ pub(crate) mod tests {
         println!("{} -> {}; {changed} bytes changed", before.pointer("/Funds").unwrap(), again.view.pointer("/Funds").unwrap());
         assert!(changed <= 16 && out.len() == raw.len());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

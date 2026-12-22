@@ -129,4 +129,10 @@ mod tests {
             assert_eq!(f64::from_le_bytes(p2[24..32].try_into().unwrap()), 120.0);
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("plain", &plain(), 30);
+    }
 }

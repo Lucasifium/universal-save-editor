@@ -2205,4 +2205,12 @@ mod tests {
             }
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("synthetic_save", &synthetic_save(b"Player"), 30);
+        crate::edit_fuzz::edits_hold("synthetic_save_with_items", &synthetic_save_with_items(true), 30);
+        crate::edit_fuzz::edits_hold("synthetic_save_with_items", &synthetic_save_with_items(false), 30);
+    }
 }
