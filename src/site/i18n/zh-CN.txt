@@ -234,8 +234,8 @@ It lists the games whose saves are on your computer, newest first. It also looks
 If the game or a cloud sync changes a save after you open it, the editor asks before writing over it.
 = 如果在你打开存档后游戏或云同步改动了它，编辑器会在覆盖前先询问你。
 
-For games without a screen, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down.
-= 对于没有专用界面的游戏，数值搜索可以找到你知道的数字，比如金币，也能找到你不知道的，比如血条：存档、游玩、再存档，留下变大或变小的数值。
+For games without a screen, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down. An older save can narrow the results too.
+= 对于没有专用界面的游戏，数值搜索可以找到你知道的数字，比如金币，也能找到你不知道的，比如血条：存档、游玩、再存档，留下变大或变小的数值。也可以用较早的存档来缩小结果范围。
 
 You can name the values you found and use those names for every save of that game, or share them with others as a small template file.
 = 你可以给找到的数值命名，在这个游戏的每个存档里使用这些名字，或者把它们作为小模板文件分享给别人。

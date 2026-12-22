@@ -15,7 +15,7 @@ use serde_json::{Map, Value};
 use std::collections::HashMap;
 use std::sync::Arc;
 
-pub const PASSIONS: [&str; 3] = ["None", "Minor", "Major"];
+pub const PASSIONS: [&str; 3] = ["None", crate::i18n::tx("Minor"), "Major"];
 /// The base game's top skill level.
 const MAX_LEVEL: i128 = 20;
 

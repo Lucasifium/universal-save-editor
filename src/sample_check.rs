@@ -306,3 +306,72 @@ fn dump_view() {
     };
     println!("DUMP {}", text.chars().take(n).collect::<String>());
 }
+
+/// Lists the files in a list that open without a game screen, with how each one was read:
+/// layers and format, how it writes back, and the first and last bytes of anything left as
+/// bytes. For finding containers the editor could unpack:
+///
+///     SAVE_EDITOR_SCAN=files.txt cargo test --release opens_without_a_screen -- --ignored --nocapture
+#[test]
+#[ignore]
+fn opens_without_a_screen() {
+    std::panic::set_hook(Box::new(|_| {}));
+    let list = std::fs::read_to_string(std::env::var("SAVE_EDITOR_SCAN").expect("SAVE_EDITOR_SCAN")).unwrap();
+    for path in list.lines().map(str::trim).filter(|l| !l.is_empty()) {
+        let p = Path::new(path);
+        let Ok(raw) = std::fs::read(p) else { continue };
+        let opts = Options::for_path(p);
+        let r = catch_unwind(AssertUnwindSafe(|| {
+            let d = decode_with(&raw, &opts);
+            if screen_of(&d).is_some() {
+                return None;
+            }
+            let kind = describe(&d.layers, &d.content);
+            let pinned = opts.pinned(&d.layers);
+            let back = match encode(&d.layers, &d.content) {
+                Err(e) => format!("no-encode ({e})"),
+                Ok(out) if out == raw => "identical".to_string(),
+                Ok(out) => {
+                    let again = decode_with(&out, &pinned);
+                    if same_layers(&again.layers, &d.layers) && same_data(&again.content, &d.content) { "same-data" } else { "READBACK-DIFFERS" }.to_string()
+                }
+            };
+            // The same with a byte changed: does the file read back with the change?
+            let changed = match &d.content {
+                Content::Binary(b) if !d.layers.is_empty() && !b.is_empty() => {
+                    let mut b = b.clone();
+                    let mid = b.len() / 2;
+                    b[mid] ^= 1;
+                    let c = Content::Binary(b);
+                    match encode(&d.layers, &c) {
+                        Err(e) => format!(", edit refused ({e})"),
+                        Ok(out) => {
+                            let again = decode_with(&out, &pinned);
+                            if same_layers(&again.layers, &d.layers) && same_data(&again.content, &c) { ", edit kept" } else { ", EDIT-LOST" }.to_string()
+                        }
+                    }
+                }
+                _ => String::new(),
+            };
+            let bytes = match &d.content {
+                Content::Binary(b) => {
+                    let mut n = [0usize; 256];
+                    b.iter().for_each(|&x| n[x as usize] += 1);
+                    let len = b.len().max(1) as f64;
+                    let entropy: f64 = n.iter().filter(|&&c| c > 0).map(|&c| c as f64 / len).map(|f| -f * f.log2()).sum();
+                    let hex = |s: &[u8]| s.iter().map(|b| format!("{b:02x}")).collect::<String>();
+                    format!("{} bytes, {entropy:.2} bits, {} .. {}", b.len(), hex(&b[..b.len().min(48)]), hex(&b[b.len().saturating_sub(24)..]))
+                }
+                Content::Text(t) => format!("text {:?}", t.chars().take(80).collect::<String>()),
+                Content::Tree(t) => format!("{} values", t.editable.len()),
+                Content::Json { .. } => String::new(),
+            };
+            Some(format!("{kind}\t{back}{changed}\t{bytes}\t{}", d.hint.unwrap_or_default()))
+        }));
+        match r {
+            Ok(Some(line)) => println!("OPEN\t{path}\t{}\t{line}", raw.len()),
+            Ok(None) => {}
+            Err(_) => println!("PANIC\t{path}"),
+        }
+    }
+}
