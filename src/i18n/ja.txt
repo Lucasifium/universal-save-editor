@@ -747,6 +747,161 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# data/games, indies 14
+
+*.apf (one file per character, named after them) from <game folder>\\save_game. Skill points. Close the game first.
+= <ゲームのインストールフォルダー>\save_game の *.apf（キャラクターごとに1ファイル、名前はキャラクター名）。スキルポイント。先にゲームを終了してください。
+
+*.sww (one file per save, named after it) from Documents\\ANNO 2070\\Accounts\\<id>\\Savegames. Credits, licences and the goods on each of your islands. Close the game first.
+= Documents\ANNO 2070\Accounts\<id>\Savegames の *.sww（セーブごとに1ファイル、名前はセーブ名と同じ）。クレジット、ライセンス、各島の物資。先にゲームを終了してください。
+
+*.sww (one file per save, named after it) from Documents\\Anno 1404\\Savegames or Documents\\Anno 1404 Venice\\Savegames. Gold, honour and the goods on each of your islands, with or without Venice. Close the game first.
+= Documents\Anno 1404\SavegamesまたはDocuments\Anno 1404 Venice\Savegames の *.sww（セーブごとに1ファイル、名前はセーブ名と同じ）。金、名誉、各島の物資（Veniceの有無を問わず）。先にゲームを終了してください。
+
+<Steam ID>.json from the game's own folder. Credits and experience. Close the game first.
+= ゲームのフォルダー の <Steam ID>.json。クレジットと経験値。先にゲームを終了してください。
+
+Aang
+= Aang
+
+Aang (Avatar state)
+= アン（アバター・ステート）
+
+Azula
+= Azula
+
+Azula (super)
+= アズーラ（スーパー）
+
+First star
+= 1つ目の星
+
+Fourth star
+= 4つ目の星
+
+Game screen: coins and the experience of every fighter in story mode
+= ゲーム画面：コインと、ストーリーモードの各ファイターの経験値
+
+Game screen: credits, licences and the goods on each of your islands
+= ゲーム画面：クレジット、ライセンス、各島の物資
+
+Game screen: gold, honour and the goods on each of your islands, with or without Venice
+= ゲーム画面：金、名誉、各島の物資（Veniceの有無を問わず）
+
+Game screen: high score and best time
+= ゲーム画面：ハイスコアとベストタイム
+
+Game screen: money of every profile, and the fuel and damage of your trucks
+= ゲーム画面：各プロフィールのお金と、トラックの燃料・損傷
+
+Game screen: night and stars
+= ゲーム画面：夜と星
+
+Game screen: night, and which nights are beaten
+= ゲーム画面：夜とクリア済みの夜
+
+Game screen: night, lives and the keycard
+= ゲーム画面：夜、ライフ、キーカード
+
+Game screen: night, stars and the good ending
+= ゲーム画面：夜、星、グッドエンド
+
+Game screen: skill points
+= ゲーム画面：スキルポイント
+
+Good ending
+= グッドエンド
+
+Goods
+= 物資
+
+Honour
+= 名誉
+
+Katara
+= Katara
+
+Keycard
+= キーカード
+
+Korra
+= Korra
+
+Korra (nightmare)
+= コーラ（ナイトメア）
+
+Kyoshi
+= Kyoshi
+
+Licences
+= ライセンス
+
+Night 5 beaten
+= 5日目の夜クリア
+
+Night 6 beaten
+= 6日目の夜クリア
+
+Night 7 beaten
+= 7日目の夜クリア
+
+Night 8 beaten
+= 8日目の夜クリア
+
+Ozai
+= Ozai
+
+Profiles
+= プロフィール
+
+Second star
+= 2つ目の星
+
+Sokka
+= Sokka
+
+Tens of seconds
+= 秒の十の位
+
+Tenths
+= 0.1秒
+
+Third star
+= 3つ目の星
+
+Toph
+= Toph
+
+Trucks of the first profile
+= 1つ目のプロフィールのトラック
+
+Zaheer
+= Zaheer
+
+cn from %APPDATA%\\MMFApplications. High score and best time. Close the game first.
+= %APPDATA%\MMFApplications の cn。ハイスコアとベストタイム。先にゲームを終了してください。
+
+fn4 from %APPDATA%\\MMFApplications. Night, and which nights are beaten. Close the game first.
+= %APPDATA%\MMFApplications の fn4。夜とクリア済みの夜。先にゲームを終了してください。
+
+freddy from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= %APPDATA%\MMFApplications の freddy。夜と星。先にゲームを終了してください。
+
+freddy2 from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= %APPDATA%\MMFApplications の freddy2。夜と星。先にゲームを終了してください。
+
+freddy3 from %APPDATA%\\MMFApplications. Night, stars and the good ending. Close the game first.
+= %APPDATA%\MMFApplications の freddy3。夜、星、グッドエンド。先にゲームを終了してください。
+
+profiles.xml from Documents\\Garbage Truck Simulator 2011. Money of every profile, and the fuel and damage of your trucks. Close the game first.
+= Documents\Garbage Truck Simulator 2011 の profiles.xml。各プロフィールのお金と、トラックの燃料・損傷。先にゲームを終了してください。
+
+savedata.dat from the game's own folder. Coins and the experience of every fighter in story mode. Close the game first.
+= ゲームのフォルダー の savedata.dat。コインと、ストーリーモードの各ファイターの経験値。先にゲームを終了してください。
+
+sl from %APPDATA%\\MMFApplications. Night, lives and the keycard. Close the game first.
+= %APPDATA%\MMFApplications の sl。夜、ライフ、キーカード。先にゲームを終了してください。
+
 # data/games, indies 13
 
 *.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.

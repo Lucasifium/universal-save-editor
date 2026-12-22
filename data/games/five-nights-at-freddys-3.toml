@@ -1,0 +1,23 @@
+name = "Five Nights at Freddy's 3"
+tab = "Night"
+accent = [110, 140, 60]
+kind = "INI / config"
+markers = ["/freddy3/level"]
+subtitle = '''freddy3 from %APPDATA%\MMFApplications. Night, stars and the good ending. Close the game first.'''
+tiles = [
+    ["Night", "/freddy3/level"],
+    ["First star", "/freddy3/beatgame"],
+    ["Second star", "/freddy3/beat6"],
+    ["Third star", "/freddy3/beat7"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Night", "/freddy3/level"],
+    ["First star", "/freddy3/beatgame"],
+    ["Second star", "/freddy3/beat6"],
+    ["Third star", "/freddy3/beat7"],
+    ["Fourth star", "/freddy3/4thstar"],
+    ["Good ending", "/freddy3/goodend"],
+]

@@ -747,6 +747,161 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# data/games, indies 14
+
+*.apf (one file per character, named after them) from <game folder>\\save_game. Skill points. Close the game first.
+= *.apf (один файл на персонажа, назван его именем) из <папка игры>\save_game. Очки навыков. Сначала закройте игру.
+
+*.sww (one file per save, named after it) from Documents\\ANNO 2070\\Accounts\\<id>\\Savegames. Credits, licences and the goods on each of your islands. Close the game first.
+= *.sww (один файл на каждое сохранение с его именем) из Documents\ANNO 2070\Accounts\<id>\Savegames. Кредиты, лицензии и товары на каждом вашем острове. Сначала закройте игру.
+
+*.sww (one file per save, named after it) from Documents\\Anno 1404\\Savegames or Documents\\Anno 1404 Venice\\Savegames. Gold, honour and the goods on each of your islands, with or without Venice. Close the game first.
+= *.sww (один файл на каждое сохранение с его именем) из Documents\Anno 1404\Savegames или Documents\Anno 1404 Venice\Savegames. Золото, честь и товары на каждом вашем острове, с дополнением «Венеция» или без него. Сначала закройте игру.
+
+<Steam ID>.json from the game's own folder. Credits and experience. Close the game first.
+= <Steam ID>.json из папки игры. Кредиты и опыт. Сначала закройте игру.
+
+Aang
+= Aang
+
+Aang (Avatar state)
+= Аанг (состояние Аватара)
+
+Azula
+= Azula
+
+Azula (super)
+= Азула (супер)
+
+First star
+= Первая звезда
+
+Fourth star
+= Четвёртая звезда
+
+Game screen: coins and the experience of every fighter in story mode
+= Экран игры: монеты и опыт каждого бойца в режиме истории
+
+Game screen: credits, licences and the goods on each of your islands
+= Экран игры: кредиты, лицензии и товары на каждом вашем острове
+
+Game screen: gold, honour and the goods on each of your islands, with or without Venice
+= Экран игры: золото, честь и товары на каждом вашем острове, с дополнением «Венеция» или без него
+
+Game screen: high score and best time
+= Экран игры: рекорд и лучшее время
+
+Game screen: money of every profile, and the fuel and damage of your trucks
+= Экран игры: деньги каждого профиля, топливо и повреждения грузовиков
+
+Game screen: night and stars
+= Экран игры: ночь и звёзды
+
+Game screen: night, and which nights are beaten
+= Экран игры: ночь и какие ночи пройдены
+
+Game screen: night, lives and the keycard
+= Экран игры: ночь, жизни и ключ-карта
+
+Game screen: night, stars and the good ending
+= Экран игры: ночь, звёзды и хорошая концовка
+
+Game screen: skill points
+= Экран игры: очки навыков
+
+Good ending
+= Хорошая концовка
+
+Goods
+= Товары
+
+Honour
+= Честь
+
+Katara
+= Katara
+
+Keycard
+= Ключ-карта
+
+Korra
+= Korra
+
+Korra (nightmare)
+= Корра (кошмар)
+
+Kyoshi
+= Kyoshi
+
+Licences
+= Лицензии
+
+Night 5 beaten
+= Ночь 5 пройдена
+
+Night 6 beaten
+= Ночь 6 пройдена
+
+Night 7 beaten
+= Ночь 7 пройдена
+
+Night 8 beaten
+= Ночь 8 пройдена
+
+Ozai
+= Ozai
+
+Profiles
+= Профили
+
+Second star
+= Вторая звезда
+
+Sokka
+= Sokka
+
+Tens of seconds
+= Десятки секунд
+
+Tenths
+= Десятые
+
+Third star
+= Третья звезда
+
+Toph
+= Toph
+
+Trucks of the first profile
+= Грузовики первого профиля
+
+Zaheer
+= Zaheer
+
+cn from %APPDATA%\\MMFApplications. High score and best time. Close the game first.
+= cn из %APPDATA%\MMFApplications. Рекорд и лучшее время. Сначала закройте игру.
+
+fn4 from %APPDATA%\\MMFApplications. Night, and which nights are beaten. Close the game first.
+= fn4 из %APPDATA%\MMFApplications. Ночь и какие ночи пройдены. Сначала закройте игру.
+
+freddy from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= freddy из %APPDATA%\MMFApplications. Ночь и звёзды. Сначала закройте игру.
+
+freddy2 from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= freddy2 из %APPDATA%\MMFApplications. Ночь и звёзды. Сначала закройте игру.
+
+freddy3 from %APPDATA%\\MMFApplications. Night, stars and the good ending. Close the game first.
+= freddy3 из %APPDATA%\MMFApplications. Ночь, звёзды и хорошая концовка. Сначала закройте игру.
+
+profiles.xml from Documents\\Garbage Truck Simulator 2011. Money of every profile, and the fuel and damage of your trucks. Close the game first.
+= profiles.xml из Documents\Garbage Truck Simulator 2011. Деньги каждого профиля, топливо и повреждения грузовиков. Сначала закройте игру.
+
+savedata.dat from the game's own folder. Coins and the experience of every fighter in story mode. Close the game first.
+= savedata.dat из папки игры. Монеты и опыт каждого бойца в режиме истории. Сначала закройте игру.
+
+sl from %APPDATA%\\MMFApplications. Night, lives and the keycard. Close the game first.
+= sl из %APPDATA%\MMFApplications. Ночь, жизни и ключ-карта. Сначала закройте игру.
+
 # data/games, indies 13
 
 *.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.

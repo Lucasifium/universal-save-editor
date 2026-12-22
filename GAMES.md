@@ -23,7 +23,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>A</strong> (39)</summary>
+<summary><strong>A</strong> (43)</summary>
 
 | Game | Screen |
 |---|---|
@@ -38,7 +38,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | American Truck Simulator | The same screen as Euro Truck Simulator 2: money, loan limit, experience, skills, the fuel, odometer and wear of the trucks you own, garages and visited cities. |
 | Amnesia: The Dark Descent | *Daniel*: health, sanity, lamp oil and tinderboxes. |
 | Ancestors: The Humankind Odyssey | *Clan*: neuronal energy, and the health, energy and stamina of every clan member. |
+| Anno 1404 | *Company*: gold, honour and the goods on each of your islands, with or without Venice. |
 | Anno 1800 | *Company*: your coins and the rest of your company's storage. The load screen's coin total changes with them. |
+| Anno 2070 | *Company*: credits, licences and the goods on each of your islands. |
 | Antimatter Dimensions | *Dimensions*: antimatter, infinity points, eternity points, reality machines, replicanti, dilation, perk points and the counters behind them. Paste in the exported save text from Options > Saving. |
 | Aragami 2 | *Shadow*: money and experience of each save slot. |
 | ARK: Survival Evolved | *Survivors*: open a world (`TheIsland.ark` and the other maps) to set every survivor's stat levels, add materials and ammo by name, change the stacks you carry or keep in storage, and set tamed creatures' wild and tamed levels and imprint. **Max crafting materials** fills the stacks of plain materials. Open `LocalPlayer.arkprofile` to set stat levels and engram points and learn engrams, one by one or all at once. |
@@ -59,18 +61,20 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Atelier Ryza 2: Lost Legends & the Secret Fairy | *Resources*: Cole, and the save slot's preview follows. Item qualities, recipes and the alchemy tree are left alone. Original 2020 release. |
 | Atelier Ryza: Ever Darkness & the Secret Hideout | *Resources*: Cole, and the save slot's preview follows. Item qualities and recipes are left alone. Original 2019 release. |
 | Atelier Sophie: The Alchemist of the Mysterious Book | *Resources*: Cole and Tess exchange tickets. Item qualities and recipes are left alone. Original 2017 release. |
+| Atlantis Underwater Tycoon | *Character*: skill points. |
 | ATOM RPG | *Party*: every party member's level, experience, seven attributes, seventeen skills and free skill, stat and perk points, plus each member's inventory with counts. The player's rubles are the Money item. |
 | Atomic Heart | *P-3*: metal parts, synthetic material, biomaterial, superconductors, chemicals, energy cells and microelectronics, plus neural modules and neuropolymer. Only stacks the save already holds. |
 | Attack on Titan (A.O.T.: Wings of Freedom) | *Resources*: funds and the quantity of every item you own, listed by number rather than name. |
 | Attack on Titan 2 | *Resources*: regiment funds, base supplies (up to 999,999), Wings of Freedom (up to 999), player level (up to 120) and experience, training points for each Training Field course, and the Titan Research Room's level and EXP. Also the friendship points of every character you've met, the camaraderie XP of every pair of soldiers, and which soldiers have camaraderie unlocked (with an Unlock all soldiers button). Crafting materials and gifts are listed by name, including ones you don't own yet, with a *Max crafting materials* button (999 each). Blades, Scabbards and ODM gear can be upgraded up to +99, added into free slots or raised together with Max gear upgrades, and you can pick which skills are equipped (Equip all skills) in the Final Battle save. |
 | Attack on Titan 3 (A.O.T. 3) | *Regiment*: money and renown (renown moves only the rank and skill capacity, not the rewards of a real rank-up), and the count of every named item in the inventory tabs (materials, ingredients, Recon Squad supplies, training manuals, gifts and key items). Each tab has a *Max all* button that leaves key items and unnamed items alone. *Motivation*: the Bravery, Knowledge and Leadership points. |
+| Avatar Legends: The Fighting Game | *Story*: coins and the experience of every fighter in story mode. |
 | Axiom Verge | *Trace*: deaths, screens explored, red goo and bricks destroyed, from `Save<n>.sav`. |
 | Axiom Verge 2 | *Indra*: skill points, deaths and totals. |
 
 </details>
 
 <details>
-<summary><strong>B</strong> (36)</summary>
+<summary><strong>B</strong> (37)</summary>
 
 | Game | Screen |
 |---|---|
@@ -85,6 +89,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Bayonetta | *Bayonetta*: halos and how many of each item you carry (up to 99), from `data00` and the other data files. |
 | BeamNG.drive | *Career*: career money and BeamXP from `career/playerAttributes.json` of a save slot. Other career values, such as branch levels and vehicles, open by name in the Tree. |
 | Beholder 2 | *Evan*: money and authority. |
+| Berkley Bass Tournament Tycoon | *Character*: skill points. |
 | Big Ambitions | *Player*: money, energy, hunger, happiness and the day, from a `.hsg` save. |
 | Big Hops | *Hop*: coins, flowers, dark bits, health and trinkets. |
 | BioShock Infinite | *Booker*: Silver Eagles (up to 99,999), salts, lockpicks and the Health, Shield and Salts infusion levels (0 to 10). An infusion you never picked has no entry yet. |
@@ -262,7 +267,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>F</strong> (40)</summary>
+<summary><strong>F</strong> (46)</summary>
 
 | Game | Screen |
 |---|---|
@@ -281,6 +286,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Farming Simulator 2013 | *Farm*: money, loan, difficulty and the farm's totals. |
 | Fast & Furious Spy Racers: Rise of SH1FT3R | *Racer*: coins, races driven and won, championships won and gadgets used. |
 | Fight'N Rage | *Coins*: the coins you spend on characters, costumes and modes. |
+| Filthy Lucre | *Thief*: credits and experience. |
 | Final Fantasy III (3D Remake) (PC) | *Party*: the three saves and the quicksave in `SAVE.BIN`. Gil, each party member's experience, HP and job levels, and how many of each item, weapon, piece of armor and spell you carry, with ones you don't have yet. |
 | Final Fantasy IV: The After Years (PC) | *Party*: the saves of every tale in `SAVE.BIN`. Gil, each party member's experience, max HP, max MP and attributes, and how many of each item you carry, with ones you don't have yet. |
 | Final Fantasy IX (Steam) | *Party*: every saved game in `SavedData_ww.dat`: gil, every item by name including ones you don't have yet, party records (frogs caught, dragons defeated, escapes, card games), and each character's level, experience, HP / MP, base stats and the AP of their abilities. |
@@ -297,6 +303,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Final Fantasy XV (Windows Edition) | *Party*: gil, ability points and medals. Every character's level, HP / MP and stats, the experience waiting to be banked at the next rest, total experience and kills. Item amounts in every bag by name, with a **Max crafting materials** button that fills every treasure to 99. |
 | Final Fantasy XVI (PC) | *Clive*: gil and Ability Points, with level and max HP shown. Every consumable and material you have picked up, with a **Max crafting materials** button (99, 999 or 9999 per material, as the game's Items menu shows them). Needs your own installed copy of the game. |
 | Fishing Sim World | *Angler*: points to spend, level, experience, and how many of each species you caught with the best weight. |
+| Five Nights at Freddy's | *Night*: night and stars. |
+| Five Nights at Freddy's 2 | *Night*: night and stars. |
+| Five Nights at Freddy's 3 | *Night*: night, stars and the good ending. |
+| Five Nights at Freddy's 4 | *Night*: night, and which nights are beaten. |
+| Five Nights at Freddy's: Sister Location | *Night*: night, lives and the keycard. |
 | FNaF World | *Party*: Faz Tokens and the level of every character, by name. |
 | Food Truck Simulator | *Truck*: money, prestige and the truck's fuel. |
 | For The King | *Party*: each hero's gold, level, XP, health and focus, and the party's life pool. |
@@ -310,11 +321,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (30)</summary>
+<summary><strong>G</strong> (31)</summary>
 
 | Game | Screen |
 |---|---|
 | Game Dev Tycoon | *Saved companies*: every saved company's cash, fans, research points, staff limit and level, from the game's Local Storage database. A single slot kept as a file of its own, such as the Steam Cloud copy, opens on a company screen too. |
+| Garbage Truck Simulator 2011 | *Company*: money of every profile, and the fuel and damage of your trucks. |
 | Gas Guzzlers Extreme | *Driver*: money, sponsor level, and the engine, armor, brakes, tires, capacity, nitro and damage of every car you own. |
 | Gas Guzzlers: Combat Carnage | *Driver*: money, sponsor level, and the upgrades and damage of every car you own. |
 | Gas Station Simulator | *Station*: the player's and the station's money, fuel income and purchases, popularity level, gas station level and quest progress, from `GameSave_N.sav` or `AutoSaveN.sav`. |
@@ -879,12 +891,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>U</strong> (7)</summary>
+<summary><strong>U</strong> (8)</summary>
 
 | Game | Screen |
 |---|---|
 | UFO: Aftermath | *Soldiers*: stats and experience of every soldier, and the items in storage. |
 | UFO: Aftershock | *Base*: resources, the items in storage and the experience of every soldier. |
+| Ultimate Custom Night | *Record*: high score and best time. |
 | Ultimate Fishing Simulator | *Angler*: money, level, experience, score, skill points, bait and the choice of units. |
 | ULTRAKILL | *V1*: points (P) and every weapon variant and arm, owned or not, in `generalprogress.bepis`. Each level file's ranks and secrets open too. |
 | Underrail | *Character*: experience, level and the unspent attribute, skill, feat and specialization points, from `global.dat`. |

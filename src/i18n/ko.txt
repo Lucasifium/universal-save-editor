@@ -747,6 +747,161 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# data/games, indies 14
+
+*.apf (one file per character, named after them) from <game folder>\\save_game. Skill points. Close the game first.
+= <게임 설치 폴더>\save_game의 *.apf(캐릭터마다 파일 하나, 캐릭터 이름). 스킬 포인트. 먼저 게임을 종료하세요.
+
+*.sww (one file per save, named after it) from Documents\\ANNO 2070\\Accounts\\<id>\\Savegames. Credits, licences and the goods on each of your islands. Close the game first.
+= Documents\ANNO 2070\Accounts\<id>\Savegames의 *.sww(저장마다 파일 하나, 이름은 저장 이름과 같음). 크레딧, 라이선스, 각 섬의 상품. 먼저 게임을 종료하세요.
+
+*.sww (one file per save, named after it) from Documents\\Anno 1404\\Savegames or Documents\\Anno 1404 Venice\\Savegames. Gold, honour and the goods on each of your islands, with or without Venice. Close the game first.
+= Documents\Anno 1404\Savegames 또는 Documents\Anno 1404 Venice\Savegames의 *.sww(저장마다 파일 하나, 이름은 저장 이름과 같음). 금, 명예, 각 섬의 상품(베니스 확장팩 유무 무관). 먼저 게임을 종료하세요.
+
+<Steam ID>.json from the game's own folder. Credits and experience. Close the game first.
+= 게임 폴더의 <Steam ID>.json. 크레딧과 경험치. 먼저 게임을 종료하세요.
+
+Aang
+= Aang
+
+Aang (Avatar state)
+= 아앙(아바타 상태)
+
+Azula
+= Azula
+
+Azula (super)
+= 아줄라(슈퍼)
+
+First star
+= 첫 번째 별
+
+Fourth star
+= 네 번째 별
+
+Game screen: coins and the experience of every fighter in story mode
+= 게임 화면: 코인과 스토리 모드 각 캐릭터의 경험치
+
+Game screen: credits, licences and the goods on each of your islands
+= 게임 화면: 크레딧, 라이선스, 각 섬의 상품
+
+Game screen: gold, honour and the goods on each of your islands, with or without Venice
+= 게임 화면: 금, 명예, 각 섬의 상품(베니스 확장팩 유무 무관)
+
+Game screen: high score and best time
+= 게임 화면: 최고 점수와 최고 기록
+
+Game screen: money of every profile, and the fuel and damage of your trucks
+= 게임 화면: 각 프로필의 돈과 트럭의 연료 및 손상
+
+Game screen: night and stars
+= 게임 화면: 밤과 별
+
+Game screen: night, and which nights are beaten
+= 게임 화면: 밤과 완료한 밤
+
+Game screen: night, lives and the keycard
+= 게임 화면: 밤, 목숨, 키카드
+
+Game screen: night, stars and the good ending
+= 게임 화면: 밤, 별, 굿 엔딩
+
+Game screen: skill points
+= 게임 화면: 스킬 포인트
+
+Good ending
+= 굿 엔딩
+
+Goods
+= 상품
+
+Honour
+= 명예
+
+Katara
+= Katara
+
+Keycard
+= 키카드
+
+Korra
+= Korra
+
+Korra (nightmare)
+= 코라(악몽)
+
+Kyoshi
+= Kyoshi
+
+Licences
+= 라이선스
+
+Night 5 beaten
+= 5번째 밤 완료
+
+Night 6 beaten
+= 6번째 밤 완료
+
+Night 7 beaten
+= 7번째 밤 완료
+
+Night 8 beaten
+= 8번째 밤 완료
+
+Ozai
+= Ozai
+
+Profiles
+= 프로필
+
+Second star
+= 두 번째 별
+
+Sokka
+= Sokka
+
+Tens of seconds
+= 초 십의 자리
+
+Tenths
+= 0.1초
+
+Third star
+= 세 번째 별
+
+Toph
+= Toph
+
+Trucks of the first profile
+= 첫 번째 프로필의 트럭
+
+Zaheer
+= Zaheer
+
+cn from %APPDATA%\\MMFApplications. High score and best time. Close the game first.
+= %APPDATA%\MMFApplications의 cn. 최고 점수와 최고 기록. 먼저 게임을 종료하세요.
+
+fn4 from %APPDATA%\\MMFApplications. Night, and which nights are beaten. Close the game first.
+= %APPDATA%\MMFApplications의 fn4. 밤과 완료한 밤. 먼저 게임을 종료하세요.
+
+freddy from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= %APPDATA%\MMFApplications의 freddy. 밤과 별. 먼저 게임을 종료하세요.
+
+freddy2 from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= %APPDATA%\MMFApplications의 freddy2. 밤과 별. 먼저 게임을 종료하세요.
+
+freddy3 from %APPDATA%\\MMFApplications. Night, stars and the good ending. Close the game first.
+= %APPDATA%\MMFApplications의 freddy3. 밤, 별, 굿 엔딩. 먼저 게임을 종료하세요.
+
+profiles.xml from Documents\\Garbage Truck Simulator 2011. Money of every profile, and the fuel and damage of your trucks. Close the game first.
+= Documents\Garbage Truck Simulator 2011의 profiles.xml. 각 프로필의 돈과 트럭의 연료 및 손상. 먼저 게임을 종료하세요.
+
+savedata.dat from the game's own folder. Coins and the experience of every fighter in story mode. Close the game first.
+= 게임 폴더의 savedata.dat. 코인과 스토리 모드 각 캐릭터의 경험치. 먼저 게임을 종료하세요.
+
+sl from %APPDATA%\\MMFApplications. Night, lives and the keycard. Close the game first.
+= %APPDATA%\MMFApplications의 sl. 밤, 목숨, 키카드. 먼저 게임을 종료하세요.
+
 # data/games, indies 13
 
 *.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.

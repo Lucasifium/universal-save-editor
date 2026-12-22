@@ -747,6 +747,161 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# data/games, indies 14
+
+*.apf (one file per character, named after them) from <game folder>\\save_game. Skill points. Close the game first.
+= *.apf (un archivo por personaje, con su nombre) de <carpeta del juego>\save_game. Puntos de habilidad. Cierra primero el juego.
+
+*.sww (one file per save, named after it) from Documents\\ANNO 2070\\Accounts\\<id>\\Savegames. Credits, licences and the goods on each of your islands. Close the game first.
+= *.sww (un archivo por partida guardada, con su nombre) de Documents\ANNO 2070\Accounts\<id>\Savegames. Créditos, licencias y las mercancías de cada una de tus islas. Cierra primero el juego.
+
+*.sww (one file per save, named after it) from Documents\\Anno 1404\\Savegames or Documents\\Anno 1404 Venice\\Savegames. Gold, honour and the goods on each of your islands, with or without Venice. Close the game first.
+= *.sww (un archivo por partida guardada, con su nombre) de Documents\Anno 1404\Savegames o Documents\Anno 1404 Venice\Savegames. Oro, honor y las mercancías de cada una de tus islas, con o sin Venecia. Cierra primero el juego.
+
+<Steam ID>.json from the game's own folder. Credits and experience. Close the game first.
+= <Steam ID>.json de la carpeta del juego. Créditos y experiencia. Cierra primero el juego.
+
+Aang
+= Aang
+
+Aang (Avatar state)
+= Aang (estado Avatar)
+
+Azula
+= Azula
+
+Azula (super)
+= Azula (súper)
+
+First star
+= Primera estrella
+
+Fourth star
+= Cuarta estrella
+
+Game screen: coins and the experience of every fighter in story mode
+= Pantalla del juego: monedas y la experiencia de cada luchador en el modo historia
+
+Game screen: credits, licences and the goods on each of your islands
+= Pantalla del juego: créditos, licencias y las mercancías de cada una de tus islas
+
+Game screen: gold, honour and the goods on each of your islands, with or without Venice
+= Pantalla del juego: oro, honor y las mercancías de cada una de tus islas, con o sin Venecia
+
+Game screen: high score and best time
+= Pantalla del juego: puntuación máxima y mejor tiempo
+
+Game screen: money of every profile, and the fuel and damage of your trucks
+= Pantalla del juego: dinero de cada perfil, y el combustible y los daños de tus camiones
+
+Game screen: night and stars
+= Pantalla del juego: noche y estrellas
+
+Game screen: night, and which nights are beaten
+= Pantalla del juego: noche y qué noches están superadas
+
+Game screen: night, lives and the keycard
+= Pantalla del juego: noche, vidas y la tarjeta de acceso
+
+Game screen: night, stars and the good ending
+= Pantalla del juego: noche, estrellas y el final bueno
+
+Game screen: skill points
+= Pantalla del juego: puntos de habilidad
+
+Good ending
+= Final bueno
+
+Goods
+= Mercancías
+
+Honour
+= Honor
+
+Katara
+= Katara
+
+Keycard
+= Tarjeta de acceso
+
+Korra
+= Korra
+
+Korra (nightmare)
+= Korra (pesadilla)
+
+Kyoshi
+= Kyoshi
+
+Licences
+= Licencias
+
+Night 5 beaten
+= Noche 5 superada
+
+Night 6 beaten
+= Noche 6 superada
+
+Night 7 beaten
+= Noche 7 superada
+
+Night 8 beaten
+= Noche 8 superada
+
+Ozai
+= Ozai
+
+Profiles
+= Perfiles
+
+Second star
+= Segunda estrella
+
+Sokka
+= Sokka
+
+Tens of seconds
+= Decenas de segundos
+
+Tenths
+= Décimas
+
+Third star
+= Tercera estrella
+
+Toph
+= Toph
+
+Trucks of the first profile
+= Camiones del primer perfil
+
+Zaheer
+= Zaheer
+
+cn from %APPDATA%\\MMFApplications. High score and best time. Close the game first.
+= cn de %APPDATA%\MMFApplications. Puntuación máxima y mejor tiempo. Cierra primero el juego.
+
+fn4 from %APPDATA%\\MMFApplications. Night, and which nights are beaten. Close the game first.
+= fn4 de %APPDATA%\MMFApplications. Noche y qué noches están superadas. Cierra primero el juego.
+
+freddy from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= freddy de %APPDATA%\MMFApplications. Noche y estrellas. Cierra primero el juego.
+
+freddy2 from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= freddy2 de %APPDATA%\MMFApplications. Noche y estrellas. Cierra primero el juego.
+
+freddy3 from %APPDATA%\\MMFApplications. Night, stars and the good ending. Close the game first.
+= freddy3 de %APPDATA%\MMFApplications. Noche, estrellas y el final bueno. Cierra primero el juego.
+
+profiles.xml from Documents\\Garbage Truck Simulator 2011. Money of every profile, and the fuel and damage of your trucks. Close the game first.
+= profiles.xml de Documents\Garbage Truck Simulator 2011. Dinero de cada perfil, y el combustible y los daños de tus camiones. Cierra primero el juego.
+
+savedata.dat from the game's own folder. Coins and the experience of every fighter in story mode. Close the game first.
+= savedata.dat de la carpeta del juego. Monedas y la experiencia de cada luchador en el modo historia. Cierra primero el juego.
+
+sl from %APPDATA%\\MMFApplications. Night, lives and the keycard. Close the game first.
+= sl de %APPDATA%\MMFApplications. Noche, vidas y la tarjeta de acceso. Cierra primero el juego.
+
 # data/games, indies 13
 
 *.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.

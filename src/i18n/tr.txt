@@ -747,6 +747,161 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# data/games, indies 14
+
+*.apf (one file per character, named after them) from <game folder>\\save_game. Skill points. Close the game first.
+= <oyun klasörü>\save_game içindeki *.apf (karakter başına bir dosya, adını ondan alır). Beceri puanı. Önce oyunu kapat.
+
+*.sww (one file per save, named after it) from Documents\\ANNO 2070\\Accounts\\<id>\\Savegames. Credits, licences and the goods on each of your islands. Close the game first.
+= Documents\ANNO 2070\Accounts\<id>\Savegames içindeki *.sww (her kayıt için, onun adını taşıyan bir dosya). Kredi, lisans ve her adandaki mallar. Önce oyunu kapat.
+
+*.sww (one file per save, named after it) from Documents\\Anno 1404\\Savegames or Documents\\Anno 1404 Venice\\Savegames. Gold, honour and the goods on each of your islands, with or without Venice. Close the game first.
+= Documents\Anno 1404\Savegames ya da Documents\Anno 1404 Venice\Savegames içindeki *.sww (her kayıt için, onun adını taşıyan bir dosya). Altın, onur ve her adandaki mallar, Venice ile veya onsuz. Önce oyunu kapat.
+
+<Steam ID>.json from the game's own folder. Credits and experience. Close the game first.
+= Oyunun klasöründeki <Steam ID>.json. Kredi ve deneyim. Önce oyunu kapat.
+
+Aang
+= Aang
+
+Aang (Avatar state)
+= Aang (Avatar hâli)
+
+Azula
+= Azula
+
+Azula (super)
+= Azula (süper)
+
+First star
+= Birinci yıldız
+
+Fourth star
+= Dördüncü yıldız
+
+Game screen: coins and the experience of every fighter in story mode
+= Oyun ekranı: jetonlar ve hikâye modunda her dövüşçünün deneyimi
+
+Game screen: credits, licences and the goods on each of your islands
+= Oyun ekranı: kredi, lisans ve her adandaki mallar
+
+Game screen: gold, honour and the goods on each of your islands, with or without Venice
+= Oyun ekranı: altın, onur ve her adandaki mallar, Venice ile veya onsuz
+
+Game screen: high score and best time
+= Oyun ekranı: en yüksek skor ve en iyi süre
+
+Game screen: money of every profile, and the fuel and damage of your trucks
+= Oyun ekranı: her profilin parası, kamyonlarının yakıtı ve hasarı
+
+Game screen: night and stars
+= Oyun ekranı: gece ve yıldızlar
+
+Game screen: night, and which nights are beaten
+= Oyun ekranı: gece ve bitirilen geceler
+
+Game screen: night, lives and the keycard
+= Oyun ekranı: gece, can hakkı ve anahtar kart
+
+Game screen: night, stars and the good ending
+= Oyun ekranı: gece, yıldızlar ve iyi son
+
+Game screen: skill points
+= Oyun ekranı: beceri puanı
+
+Good ending
+= İyi son
+
+Goods
+= Mallar
+
+Honour
+= Onur
+
+Katara
+= Katara
+
+Keycard
+= Anahtar kart
+
+Korra
+= Korra
+
+Korra (nightmare)
+= Korra (kâbus)
+
+Kyoshi
+= Kyoshi
+
+Licences
+= Lisanslar
+
+Night 5 beaten
+= 5. gece bitti
+
+Night 6 beaten
+= 6. gece bitti
+
+Night 7 beaten
+= 7. gece bitti
+
+Night 8 beaten
+= 8. gece bitti
+
+Ozai
+= Ozai
+
+Profiles
+= Profiller
+
+Second star
+= İkinci yıldız
+
+Sokka
+= Sokka
+
+Tens of seconds
+= Saniyenin onlar basamağı
+
+Tenths
+= Onda birler
+
+Third star
+= Üçüncü yıldız
+
+Toph
+= Toph
+
+Trucks of the first profile
+= İlk profilin kamyonları
+
+Zaheer
+= Zaheer
+
+cn from %APPDATA%\\MMFApplications. High score and best time. Close the game first.
+= %APPDATA%\MMFApplications içindeki cn. En yüksek skor ve en iyi süre. Önce oyunu kapat.
+
+fn4 from %APPDATA%\\MMFApplications. Night, and which nights are beaten. Close the game first.
+= %APPDATA%\MMFApplications içindeki fn4. Gece ve bitirilen geceler. Önce oyunu kapat.
+
+freddy from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= %APPDATA%\MMFApplications içindeki freddy. Gece ve yıldızlar. Önce oyunu kapat.
+
+freddy2 from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= %APPDATA%\MMFApplications içindeki freddy2. Gece ve yıldızlar. Önce oyunu kapat.
+
+freddy3 from %APPDATA%\\MMFApplications. Night, stars and the good ending. Close the game first.
+= %APPDATA%\MMFApplications içindeki freddy3. Gece, yıldızlar ve iyi son. Önce oyunu kapat.
+
+profiles.xml from Documents\\Garbage Truck Simulator 2011. Money of every profile, and the fuel and damage of your trucks. Close the game first.
+= Documents\Garbage Truck Simulator 2011 içindeki profiles.xml. Her profilin parası, kamyonlarının yakıtı ve hasarı. Önce oyunu kapat.
+
+savedata.dat from the game's own folder. Coins and the experience of every fighter in story mode. Close the game first.
+= Oyunun klasöründeki savedata.dat. Jetonlar ve hikâye modunda her dövüşçünün deneyimi. Önce oyunu kapat.
+
+sl from %APPDATA%\\MMFApplications. Night, lives and the keycard. Close the game first.
+= %APPDATA%\MMFApplications içindeki sl. Gece, can hakkı ve anahtar kart. Önce oyunu kapat.
+
 # data/games, indies 13
 
 *.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.

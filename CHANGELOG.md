@@ -192,6 +192,19 @@
 - Motor Rock: new screen for money and points.
 - UFO: Aftermath: new screen for stats and experience of every soldier, and the items in storage.
 - UFO: Aftershock: new screen for resources, the items in storage and the experience of every soldier.
+- Anno 1404: new screen for gold, honour and the goods on each of your islands, with or without Venice.
+- Anno 2070: new screen for credits, licences and the goods on each of your islands.
+- Avatar Legends: The Fighting Game: new screen for coins and the experience of every fighter in story mode.
+- Atlantis Underwater Tycoon: new screen for skill points.
+- Berkley Bass Tournament Tycoon: new screen for skill points.
+- Five Nights at Freddy's: new screen for night and stars.
+- Five Nights at Freddy's 2: new screen for night and stars.
+- Five Nights at Freddy's 3: new screen for night, stars and the good ending.
+- Five Nights at Freddy's 4: new screen for night, and which nights are beaten.
+- Five Nights at Freddy's: Sister Location: new screen for night, lives and the keycard.
+- Ultimate Custom Night: new screen for high score and best time.
+- Filthy Lucre: new screen for credits and experience.
+- Garbage Truck Simulator 2011: new screen for money of every profile, and the fuel and damage of your trucks.
 
 ## 0.9.16
 

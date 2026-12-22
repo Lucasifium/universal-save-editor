@@ -1,0 +1,36 @@
+name = "Avatar Legends: The Fighting Game"
+tab = "Story"
+accent = [90, 150, 190]
+kind = "INI / config"
+markers = ["/SM_Coins", "/SM_Progress_Chapter"]
+subtitle = '''savedata.dat from the game's own folder. Coins and the experience of every fighter in story mode. Close the game first.'''
+tiles = [
+    ["Coins", "/SM_Coins"],
+    ["Chapter", "/SM_Progress_Chapter"],
+]
+
+[[sections]]
+title = "Story"
+rows = [
+    ["Coins", "/SM_Coins"],
+    ["Chapter", "/SM_Progress_Chapter"],
+    ["Mission", "/SM_Progress_Mission"],
+]
+
+[[sections]]
+title = "Experience"
+rows = [
+    ["Aang", "/SM_AANG_XP"],
+    ["Aang (Avatar state)", "/SM_aang_avchar_XP"],
+    ["Azula", "/SM_AZULA_XP"],
+    ["Azula (super)", "/SM_Azula_Super_XP"],
+    ["Katara", "/SM_KATARA_XP"],
+    ["Korra", "/SM_KORRA_XP"],
+    ["Korra (nightmare)", "/SM_KORRA_NIGHTMARE_XP"],
+    ["Kyoshi", "/SM_KYOSHI_XP"],
+    ["Ozai", "/SM_Ozai_XP"],
+    ["Sokka", "/SM_SOKKA_XP"],
+    ["Toph", "/SM_TOPH_XP"],
+    ["Zaheer", "/SM_ZAHEER_XP"],
+    ["Zuko", "/SM_ZUKO_XP"],
+]

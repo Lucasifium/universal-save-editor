@@ -747,6 +747,161 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# data/games, indies 14
+
+*.apf (one file per character, named after them) from <game folder>\\save_game. Skill points. Close the game first.
+= <游戏安装文件夹>\save_game 中的 *.apf（每个角色一个文件，以角色命名）。技能点。请先关闭游戏。
+
+*.sww (one file per save, named after it) from Documents\\ANNO 2070\\Accounts\\<id>\\Savegames. Credits, licences and the goods on each of your islands. Close the game first.
+= Documents\ANNO 2070\Accounts\<id>\Savegames 中的 *.sww（每个存档一个文件，以存档名命名）。信用点、许可证和你每座岛屿上的货物。请先关闭游戏。
+
+*.sww (one file per save, named after it) from Documents\\Anno 1404\\Savegames or Documents\\Anno 1404 Venice\\Savegames. Gold, honour and the goods on each of your islands, with or without Venice. Close the game first.
+= Documents\Anno 1404\Savegames或Documents\Anno 1404 Venice\Savegames 中的 *.sww（每个存档一个文件，以存档名命名）。金币、荣誉和你每座岛屿上的货物，有无威尼斯资料片均可。请先关闭游戏。
+
+<Steam ID>.json from the game's own folder. Credits and experience. Close the game first.
+= 游戏文件夹 中的 <Steam ID>.json。信用点和经验值。请先关闭游戏。
+
+Aang
+= Aang
+
+Aang (Avatar state)
+= 安昂（降世神通状态）
+
+Azula
+= Azula
+
+Azula (super)
+= 阿祖拉（超级）
+
+First star
+= 第一颗星
+
+Fourth star
+= 第四颗星
+
+Game screen: coins and the experience of every fighter in story mode
+= 游戏界面：金币和故事模式中每位斗士的经验值
+
+Game screen: credits, licences and the goods on each of your islands
+= 游戏界面：信用点、许可证和你每座岛屿上的货物
+
+Game screen: gold, honour and the goods on each of your islands, with or without Venice
+= 游戏界面：金币、荣誉和你每座岛屿上的货物，有无威尼斯资料片均可
+
+Game screen: high score and best time
+= 游戏界面：最高分和最佳时间
+
+Game screen: money of every profile, and the fuel and damage of your trucks
+= 游戏界面：每个存档的金钱，以及卡车的燃油和损坏
+
+Game screen: night and stars
+= 游戏界面：夜晚与星星
+
+Game screen: night, and which nights are beaten
+= 游戏界面：夜晚和已通过的夜晚
+
+Game screen: night, lives and the keycard
+= 游戏界面：夜晚、生命数和门禁卡
+
+Game screen: night, stars and the good ending
+= 游戏界面：夜晚、星星和好结局
+
+Game screen: skill points
+= 游戏界面：技能点
+
+Good ending
+= 好结局
+
+Goods
+= 货物
+
+Honour
+= 荣誉
+
+Katara
+= Katara
+
+Keycard
+= 门禁卡
+
+Korra
+= Korra
+
+Korra (nightmare)
+= 科拉（噩梦）
+
+Kyoshi
+= Kyoshi
+
+Licences
+= 许可证
+
+Night 5 beaten
+= 已通过第5夜
+
+Night 6 beaten
+= 已通过第6夜
+
+Night 7 beaten
+= 已通过第7夜
+
+Night 8 beaten
+= 已通过第8夜
+
+Ozai
+= Ozai
+
+Profiles
+= 档案
+
+Second star
+= 第二颗星
+
+Sokka
+= Sokka
+
+Tens of seconds
+= 秒的十位
+
+Tenths
+= 十分之一秒
+
+Third star
+= 第三颗星
+
+Toph
+= Toph
+
+Trucks of the first profile
+= 第一个存档的卡车
+
+Zaheer
+= Zaheer
+
+cn from %APPDATA%\\MMFApplications. High score and best time. Close the game first.
+= %APPDATA%\MMFApplications 中的 cn。最高分和最佳时间。请先关闭游戏。
+
+fn4 from %APPDATA%\\MMFApplications. Night, and which nights are beaten. Close the game first.
+= %APPDATA%\MMFApplications 中的 fn4。夜晚和已通过的夜晚。请先关闭游戏。
+
+freddy from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= %APPDATA%\MMFApplications 中的 freddy。夜晚与星星。请先关闭游戏。
+
+freddy2 from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= %APPDATA%\MMFApplications 中的 freddy2。夜晚与星星。请先关闭游戏。
+
+freddy3 from %APPDATA%\\MMFApplications. Night, stars and the good ending. Close the game first.
+= %APPDATA%\MMFApplications 中的 freddy3。夜晚、星星和好结局。请先关闭游戏。
+
+profiles.xml from Documents\\Garbage Truck Simulator 2011. Money of every profile, and the fuel and damage of your trucks. Close the game first.
+= Documents\Garbage Truck Simulator 2011 中的 profiles.xml。每个存档的金钱，以及卡车的燃油和损坏。请先关闭游戏。
+
+savedata.dat from the game's own folder. Coins and the experience of every fighter in story mode. Close the game first.
+= 游戏文件夹 中的 savedata.dat。金币和故事模式中每位斗士的经验值。请先关闭游戏。
+
+sl from %APPDATA%\\MMFApplications. Night, lives and the keycard. Close the game first.
+= %APPDATA%\MMFApplications 中的 sl。夜晚、生命数和门禁卡。请先关闭游戏。
+
 # data/games, indies 13
 
 *.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.
