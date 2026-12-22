@@ -19282,9 +19282,6 @@ solid
 Abe
 = Abe
 
-Above a cloud in the Sand Bird level
-= Sopra una nuvola nel livello dell'Uccello di Sabbia
-
 Above a fountain
 = Sopra una fontana
 
@@ -19336,9 +19333,6 @@ Armos
 Armos Knight
 = Armos Knight
 
-Around the last platform
-= Intorno all'ultima piattaforma
-
 Aryll
 = Aryll
 
@@ -19347,9 +19341,6 @@ Astral path appeared
 
 At one end of the river
 = A un'estremità del fiume
-
-At the base of the stage
-= Alla base del palco
 
 At the end of the Turbo Nozzle mini-game
 = Alla fine del minigioco dell'Ugello Turbo
@@ -19360,17 +19351,11 @@ At the end of the amphitheater path, between two walls
 At the end of the slide mini-game
 = Alla fine del minigioco dello scivolo
 
-At the top of a pillar in the underwater city
-= In cima a un pilastro nella città sommersa
-
 At the top of a platform near the two clouds
 = In cima a una piattaforma vicino alle due nuvole
 
 At the top of a pole near the amphitheater
 = In cima a un palo vicino all'anfiteatro
-
-At the top of the gate
-= In cima al cancello
 
 At the top of the highest platform of the swinging ships
 = In cima alla piattaforma più alta delle navi oscillanti
@@ -19666,14 +19651,8 @@ Button moving wall pressed
 Button releasing Boos pressed
 = Pulsante che libera i Boo premuto
 
-By cleaning a Pianta after the bridge
-= Pulendo un Pianta dopo il ponte
-
 By cleaning a Pianta near the couple
 = Pulendo un Pianta vicino alla coppia
-
-By cleaning a Pianta near the fruit tree
-= Pulendo un Pianta vicino all'albero da frutta
 
 By cleaning a Pianta near the giant tree
 = Pulendo un Pianta vicino all'albero gigante
@@ -19708,9 +19687,6 @@ By defeating Bowser
 By defeating a Blooper inside the yellow cage
 = Sconfiggendo un Blooper dentro la gabbia gialla
 
-By defeating a Klamber on a ship
-= Sconfiggendo un Klamber su una nave
-
 By defeating a Pokey at the top of the windmill
 = Sconfiggendo un Pokey in cima al mulino a vento
 
@@ -19737,9 +19713,6 @@ By eating a blue butterfly with Yoshi
 
 By eating a blue butterfly with Yoshi near the pond
 = Mangiando una farfalla blu con Yoshi vicino allo stagno
-
-By eating a blue butterfly with Yoshi near the sunflowers
-= Mangiando una farfalla blu con Yoshi vicino ai girasoli
 
 By eating bees with Yoshi
 = Mangiando le api con Yoshi
@@ -19789,14 +19762,8 @@ By spraying a torch in front of the hotel
 By spraying a torch in the casino
 = Spruzzando una torcia nel casinò
 
-By spraying a vase in the ancient Noki king's tomb
-= Spruzzando un vaso nella tomba dell'antico re Noki
-
 By spraying a windmill near the 3 bells
 = Spruzzando un mulino a vento vicino alle 3 campane
-
-By spraying the blue bird above the amphitheater
-= Spruzzando l'uccello blu sopra l'anfiteatro
 
 By spraying the blue bird at the entrance
 = Spruzzando l'uccello blu all'ingresso
@@ -19899,9 +19866,6 @@ Crab
 
 Dampa the Sailor
 = Dampa il marinaio
-
-Darknut
-= Darknut
 
 David, Jr.
 = David Jr.
@@ -20287,12 +20251,6 @@ Garrickson
 Gillian
 = Gillian
 
-Given by a dirty Noki near the lawn chairs
-= Dato da un Noki sporco vicino alle sedie a sdraio
-
-Given by a dirty Noki near the left pool
-= Dato da un Noki sporco vicino alla piscina di sinistra
-
 Given by a dirty Pianta
 = Dato da un Pianta sporco
 
@@ -20406,9 +20364,6 @@ Hidden in a wall near a climbable ledge above the second vase
 
 Hidden in a wall near a climbable ledge near the second vase
 = Nascosto in un muro vicino a una sporgenza scalabile vicino al secondo vaso
-
-Hidden in one of the set of seven brown tiles on the left side
-= Nascosto in una delle sette piastrelle marroni sul lato sinistro
 
 Hidden in one of the set of two alcoves on the very left side
 = Nascosto in una delle due nicchie all'estrema sinistra
@@ -20554,9 +20509,6 @@ Inside a M on the ceiling below the village
 Inside a M on the floor near the Ricco Tower
 = Dentro una M sul pavimento vicino alla Torre Ricco
 
-Inside a M on the floor near the golden mushroom
-= Dentro una M sul pavimento vicino al fungo dorato
-
 Inside a M on the floor of a ship
 = Dentro una M sul ponte di una nave
 
@@ -20656,12 +20608,6 @@ Inside a ◯ on the side of the Ferris wheel axe
 Inside a ◯ on the towers building
 = Dentro un ◯ sull'edificio delle torri
 
-Inside a basket near the entrance
-= Dentro un cesto vicino all'ingresso
-
-Inside a basket on the beach
-= Dentro un cesto sulla spiaggia
-
 Inside a blue shine outline near the cannon
 = Dentro un contorno luminoso blu vicino al cannone
 
@@ -20670,9 +20616,6 @@ Inside a blue shine outline near the sunflowers
 
 Inside a blue shine outline on the wall near the Ricco Tower
 = Dentro un contorno luminoso blu sul muro vicino alla Torre Ricco
-
-Inside a book
-= Dentro un libro
 
 Inside a bookshelf
 = Dentro una libreria
@@ -20704,9 +20647,6 @@ Inside a crate near the Ricco Tower
 Inside a cubboard
 = Dentro una credenza
 
-Inside a cup
-= Dentro una tazza
-
 Inside a cupboard
 = Dentro una credenza
 
@@ -20718,9 +20658,6 @@ Inside a green cage near the swinging ships
 
 Inside a gutter
 = Dentro una grondaia
-
-Inside a jar
-= Dentro un barattolo
 
 Inside a oven
 = Dentro un forno
@@ -20742,15 +20679,6 @@ Inside a shine drawing in the sand near the lighthouse
 
 Inside a statue
 = Dentro una statua
-
-Inside a torch
-= Dentro una torcia
-
-Inside a trophy
-= Dentro un trofeo
-
-Inside a vase
-= Dentro un vaso
 
 Inside a wardrobe
 = Dentro un armadio
@@ -21388,29 +21316,17 @@ Nayru's Pearl
 Near Chu Jelly Juice Shop
 = Vicino al Chu Jelly Juice Shop
 
-Near the Hall of Wealth
-= Vicino alla Hall of Wealth
-
 New Game +
 = Nuovo gioco +
 
-Next to Sam's bench
-= Accanto alla panchina di Sam
-
 Next to a bookshelf
 = Accanto a una libreria
-
-Next to a fireplace
-= Accanto a un camino
 
 Next to the counter
 = Accanto al bancone
 
 Next to the door
 = Accanto alla porta
-
-Next to the stairs
-= Accanto alle scale
 
 Niko
 = Niko
@@ -21447,9 +21363,6 @@ On a ledge near the towers building
 
 On a platform at the top of a palm tree
 = Su una piattaforma in cima a una palma
-
-On a shelf
-= Su uno scaffale
 
 On a table
 = Su un tavolo
@@ -23515,9 +23428,6 @@ Underwater following a school of blue fish
 Underwater following a school of red fish
 = Sott'acqua seguendo un banco di pesci rossi
 
-Underwater near the island with palm trees
-= Sott'acqua vicino all'isola con le palme
-
 Underwater near the wooden planks in the river
 = Sott'acqua vicino alle assi di legno nel fiume
 
@@ -23568,9 +23478,6 @@ Windfall Island: Received from Mila
 
 Windfall's Gang of Boys, The Killer Bees
 = La banda di ragazzi di Windfall, le Killer Bees
-
-Wizzrobe
-= Wizzrobe
 
 Yoshi unlocked
 = Yoshi sbloccato
@@ -43599,3 +43506,378 @@ Auto or Manual0 (title id 0100A6301214E000)
 
 Level {0} is too high for this class, which ends at level {1}
 = Il livello {0} è troppo alto per questa classe, che finisce al livello {1}
+
+By defeating a Klamber on a ship (1)
+= Sconfiggendo un Klamber su una nave (1)
+
+By defeating a Klamber on a ship (2)
+= Sconfiggendo un Klamber su una nave (2)
+
+Underwater near the island with palm trees (1)
+= Sott'acqua vicino all'isola con le palme (1)
+
+Underwater near the island with palm trees (2)
+= Sott'acqua vicino all'isola con le palme (2)
+
+By spraying the blue bird above the amphitheater (1)
+= Spruzzando l'uccello blu sopra l'anfiteatro (1)
+
+By spraying the blue bird above the amphitheater (2)
+= Spruzzando l'uccello blu sopra l'anfiteatro (2)
+
+Above a cloud in the Sand Bird level (1)
+= Sopra una nuvola nel livello dell'Uccello di Sabbia (1)
+
+Above a cloud in the Sand Bird level (2)
+= Sopra una nuvola nel livello dell'Uccello di Sabbia (2)
+
+Above a cloud in the Sand Bird level (3)
+= Sopra una nuvola nel livello dell'Uccello di Sabbia (3)
+
+Above a cloud in the Sand Bird level (4)
+= Sopra una nuvola nel livello dell'Uccello di Sabbia (4)
+
+Inside a basket near the entrance (1)
+= Dentro un cesto vicino all'ingresso (1)
+
+Inside a basket near the entrance (2)
+= Dentro un cesto vicino all'ingresso (2)
+
+Inside a basket near the entrance (3)
+= Dentro un cesto vicino all'ingresso (3)
+
+Inside a basket on the beach (1)
+= Dentro un cesto sulla spiaggia (1)
+
+Inside a basket on the beach (2)
+= Dentro un cesto sulla spiaggia (2)
+
+Inside a basket on the beach (3)
+= Dentro un cesto sulla spiaggia (3)
+
+By eating a blue butterfly with Yoshi near the sunflowers (1)
+= Mangiando una farfalla blu con Yoshi vicino ai girasoli (1)
+
+By eating a blue butterfly with Yoshi near the sunflowers (2)
+= Mangiando una farfalla blu con Yoshi vicino ai girasoli (2)
+
+Given by a dirty Noki near the left pool (1)
+= Dato da un Noki sporco vicino alla piscina di sinistra (1)
+
+Given by a dirty Noki near the left pool (2)
+= Dato da un Noki sporco vicino alla piscina di sinistra (2)
+
+Given by a dirty Noki near the lawn chairs (1)
+= Dato da un Noki sporco vicino alle sedie a sdraio (1)
+
+Given by a dirty Noki near the lawn chairs (2)
+= Dato da un Noki sporco vicino alle sedie a sdraio (2)
+
+Hidden in one of the set of seven brown tiles on the left side (1)
+= Nascosto in una delle sette piastrelle marroni sul lato sinistro (1)
+
+Hidden in one of the set of seven brown tiles on the left side (2)
+= Nascosto in una delle sette piastrelle marroni sul lato sinistro (2)
+
+By spraying a vase in the ancient Noki king's tomb (1)
+= Spruzzando un vaso nella tomba dell'antico re Noki (1)
+
+By spraying a vase in the ancient Noki king's tomb (2)
+= Spruzzando un vaso nella tomba dell'antico re Noki (2)
+
+At the top of a pillar in the underwater city (1)
+= In cima a un pilastro nella città sommersa (1)
+
+At the top of a pillar in the underwater city (2)
+= In cima a un pilastro nella città sommersa (2)
+
+At the top of a pillar in the underwater city (3)
+= In cima a un pilastro nella città sommersa (3)
+
+At the top of a pillar in the underwater city (4)
+= In cima a un pilastro nella città sommersa (4)
+
+By cleaning a Pianta after the bridge (1)
+= Pulendo un Pianta dopo il ponte (1)
+
+By cleaning a Pianta after the bridge (2)
+= Pulendo un Pianta dopo il ponte (2)
+
+By cleaning a Pianta near the fruit tree (1)
+= Pulendo un Pianta vicino all'albero da frutta (1)
+
+By cleaning a Pianta near the fruit tree (2)
+= Pulendo un Pianta vicino all'albero da frutta (2)
+
+Inside a M on the floor near the golden mushroom (1)
+= Dentro una M sul pavimento vicino al fungo dorato (1)
+
+Inside a M on the floor near the golden mushroom (2)
+= Dentro una M sul pavimento vicino al fungo dorato (2)
+
+Around the last platform (1)
+= Intorno all'ultima piattaforma (1)
+
+Around the last platform (2)
+= Intorno all'ultima piattaforma (2)
+
+Around the last platform (3)
+= Intorno all'ultima piattaforma (3)
+
+Around the last platform (4)
+= Intorno all'ultima piattaforma (4)
+
+Around the last platform (5)
+= Intorno all'ultima piattaforma (5)
+
+Around the last platform (6)
+= Intorno all'ultima piattaforma (6)
+
+Around the last platform (7)
+= Intorno all'ultima piattaforma (7)
+
+Around the last platform (8)
+= Intorno all'ultima piattaforma (8)
+
+Around the last platform (9)
+= Intorno all'ultima piattaforma (9)
+
+Inside a vase (1)
+= Dentro un vaso (1)
+
+Inside a vase (2)
+= Dentro un vaso (2)
+
+Inside a vase (3)
+= Dentro un vaso (3)
+
+Inside a vase (4)
+= Dentro un vaso (4)
+
+Inside a chandelier (1)
+= Dentro un lampadario (1)
+
+Inside a chandelier (2)
+= Dentro un lampadario (2)
+
+Inside a drawer (1)
+= Dentro un cassetto (1)
+
+Inside a drawer (2)
+= Dentro un cassetto (2)
+
+Inside a cup (1)
+= Dentro una tazza (1)
+
+Inside a cup (2)
+= Dentro una tazza (2)
+
+Inside a chest (1)
+= Dentro un forziere (1)
+
+Inside a chest (2)
+= Dentro un forziere (2)
+
+Inside a chest (3)
+= Dentro un forziere (3)
+
+Inside a chest (4)
+= Dentro un forziere (4)
+
+Inside a chest (5)
+= Dentro un forziere (5)
+
+Inside a chest (6)
+= Dentro un forziere (6)
+
+Inside a chest (7)
+= Dentro un forziere (7)
+
+By watering a plant (1)
+= Annaffiando una pianta (1)
+
+By watering a plant (2)
+= Annaffiando una pianta (2)
+
+By watering a plant (3)
+= Annaffiando una pianta (3)
+
+By watering a plant (4)
+= Annaffiando una pianta (4)
+
+By watering a plant (5)
+= Annaffiando una pianta (5)
+
+By watering a plant (6)
+= Annaffiando una pianta (6)
+
+By watering a plant (7)
+= Annaffiando una pianta (7)
+
+By watering a plant (8)
+= Annaffiando una pianta (8)
+
+By watering a plant (9)
+= Annaffiando una pianta (9)
+
+By watering a plant (10)
+= Annaffiando una pianta (10)
+
+By watering a plant (11)
+= Annaffiando una pianta (11)
+
+By watering a plant (12)
+= Annaffiando una pianta (12)
+
+By watering a plant (13)
+= Annaffiando una pianta (13)
+
+Inside a book (1)
+= Dentro un libro (1)
+
+Inside a book (2)
+= Dentro un libro (2)
+
+Gold Mouse captured (1)
+= Topo d'oro catturato (1)
+
+Gold Mouse captured (2)
+= Topo d'oro catturato (2)
+
+Inside a trophy (1)
+= Dentro un trofeo (1)
+
+Inside a trophy (2)
+= Dentro un trofeo (2)
+
+Inside a trophy (3)
+= Dentro un trofeo (3)
+
+Inside a ceiling light (1)
+= Dentro una luce a soffitto (1)
+
+Inside a ceiling light (2)
+= Dentro una luce a soffitto (2)
+
+Inside a jar (1)
+= Dentro un barattolo (1)
+
+Inside a jar (2)
+= Dentro un barattolo (2)
+
+Inside a jar (3)
+= Dentro un barattolo (3)
+
+Inside a jar (4)
+= Dentro un barattolo (4)
+
+Inside a jar (5)
+= Dentro un barattolo (5)
+
+Inside a jar (6)
+= Dentro un barattolo (6)
+
+On a shelf (1)
+= Su uno scaffale (1)
+
+On a shelf (2)
+= Su uno scaffale (2)
+
+On a shelf (3)
+= Su uno scaffale (3)
+
+On a shelf (4)
+= Su uno scaffale (4)
+
+On a shelf (5)
+= Su uno scaffale (5)
+
+On a shelf (6)
+= Su uno scaffale (6)
+
+Inside a torch (1)
+= Dentro una torcia (1)
+
+Inside a torch (2)
+= Dentro una torcia (2)
+
+Darknut (1)
+= Darknut (1)
+
+Darknut (2)
+= Darknut (2)
+
+Wizzrobe (1)
+= Wizzrobe (1)
+
+Wizzrobe (2)
+= Wizzrobe (2)
+
+Postbox is wriggling (1)
+= La cassetta postale si dimena (1)
+
+Postbox is wriggling (2)
+= La cassetta postale si dimena (2)
+
+Postbox is wriggling (3)
+= La cassetta postale si dimena (3)
+
+At the top of the gate (1)
+= In cima al cancello (1)
+
+At the top of the gate (2)
+= In cima al cancello (2)
+
+At the top of the gate (3)
+= In cima al cancello (3)
+
+At the top of the gate (4)
+= In cima al cancello (4)
+
+At the top of the gate (5)
+= In cima al cancello (5)
+
+At the top of the gate (6)
+= In cima al cancello (6)
+
+Near the Hall of Wealth (1)
+= Vicino alla Hall of Wealth (1)
+
+Near the Hall of Wealth (2)
+= Vicino alla Hall of Wealth (2)
+
+Next to Sam's bench (1)
+= Accanto alla panchina di Sam (1)
+
+Next to Sam's bench (2)
+= Accanto alla panchina di Sam (2)
+
+Next to Sam's bench (3)
+= Accanto alla panchina di Sam (3)
+
+Next to the stairs (1)
+= Accanto alle scale (1)
+
+Next to the stairs (2)
+= Accanto alle scale (2)
+
+Next to the stairs (3)
+= Accanto alle scale (3)
+
+Next to the stairs (4)
+= Accanto alle scale (4)
+
+At the base of the stage (1)
+= Alla base del palco (1)
+
+At the base of the stage (2)
+= Alla base del palco (2)
+
+Next to a fireplace (1)
+= Accanto a un camino (1)
+
+Next to a fireplace (2)
+= Accanto a un camino (2)
+
+Next to a fireplace (3)
+= Accanto a un camino (3)
