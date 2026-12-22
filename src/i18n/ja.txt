@@ -47329,3 +47329,123 @@ Wario's Homerun Derby
 
 Wario's Roulette
 = ワリオのルーレット
+
+Assist trophies
+= アシストフィギュア
+
+Boards
+= ボードマップ
+
+Coaster coins
+= コースターのコイン
+
+Coaster lives
+= コースターの残機
+
+Coin matches
+= コイン制の対戦
+
+DK
+= ドンキー
+
+Fighters in versus matches
+= 対戦に参加したファイター数
+
+Game screen: coins, wins on every board, Bowser Land, every mini-game and the Mini-Game Coaster
+= ゲーム画面：コイン、各ボードの勝利数、クッパランド、すべてのミニゲーム、ミニゲームコースター
+
+Game screen: gold, the squad, every character's stats, items and spells for all three slots
+= ゲーム画面：3つのスロットのゴールド、出撃メンバー、各キャラクターの能力値・アイテム・魔法
+
+Game screen: hidden fighters and stages, 544 trophies, 699 stickers, songs, the challenge walls, coins and records
+= ゲーム画面：隠しファイターとステージ、フィギュア544種、シール699種、曲、クリアゲッター、コイン、戦績
+
+Game screen: stars, coins, boards, shop items, every mini-game and Mini-Game Island
+= ゲーム画面：スター、コイン、ボードマップ、ショップの商品、すべてのミニゲーム、ミニゲームアイランド
+
+Golden Hammers
+= ゴールデンハンマー
+
+Island coins
+= アイランドのコイン
+
+Island lives
+= アイランドの残機
+
+Masterpieces
+= 名作トライアル
+
+Matches reset
+= リセットした対戦
+
+Matches watched
+= 観戦した対戦
+
+Mini-Game Coaster
+= ミニゲームコースター
+
+Mini-Game Island
+= ミニゲームアイランド
+
+Mini-games
+= ミニゲーム
+
+Modes
+= モード
+
+Movies
+= ムービー
+
+Other matches
+= その他の対戦
+
+Peach
+= ピーチ
+
+Self-destructs
+= 自滅
+
+Shop items
+= ショップの商品
+
+Stage parts
+= ステージパーツ
+
+Stars won
+= 獲得したスター
+
+Stock matches
+= ストック制の対戦
+
+The autosv0.bin file of a Wii save, as copied off the console or out of an emulator.
+= Wiiのセーブデータの autosv0.bin ファイル（本体またはエミュレーターからコピーしたもの）。
+
+The battery save of the Genesis game. The squad holds up to twelve characters.
+= メガドライブ版のバッテリーセーブ。出撃メンバーは12人までです。
+
+The squad has room for twelve. Send someone to the reserve first.
+= 出撃メンバーは12人までです。先に誰かを控えに回してください。
+
+Time matches
+= タイム制の対戦
+
+Times turned on
+= 起動回数
+
+Wario
+= ワリオ
+
+Yoshi
+= ヨッシー
+
+Slot 1: items and magic
+= スロット1：アイテムと魔法
+
+Slot 2: items and magic
+= スロット2：アイテムと魔法
+
+Slot 3: items and magic
+= スロット3：アイテムと魔法
+
+The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= エミュレーターのセーブフォルダー：BlastEmはゲームごとのフォルダー、Kega FusionはROMと同じ場所またはバッテリーRAM用のフォルダー、RetroArchは saves\\ に保存します

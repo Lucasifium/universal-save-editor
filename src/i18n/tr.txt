@@ -47183,3 +47183,123 @@ Wario's Homerun Derby
 
 Wario's Roulette
 = Wario's Roulette
+
+Assist trophies
+= Yardımcı kupalar
+
+Boards
+= Oyun tahtaları
+
+Coaster coins
+= Coaster altınları
+
+Coaster lives
+= Coaster canları
+
+Coin matches
+= Altın maçları
+
+DK
+= DK
+
+Fighters in versus matches
+= Karşılaşmalardaki dövüşçüler
+
+Game screen: coins, wins on every board, Bowser Land, every mini-game and the Mini-Game Coaster
+= Oyun ekranı: altınlar, her tahtadaki galibiyetler, Bowser Land, tüm mini oyunlar ve Mini-Game Coaster
+
+Game screen: gold, the squad, every character's stats, items and spells for all three slots
+= Oyun ekranı: üç yuvanın hepsi için altın, birlik ve her karakterin özellikleri, eşyaları ve büyüleri
+
+Game screen: hidden fighters and stages, 544 trophies, 699 stickers, songs, the challenge walls, coins and records
+= Oyun ekranı: gizli dövüşçüler ve arenalar, 544 kupa, 699 çıkartma, şarkılar, meydan okuma duvarları, altınlar ve rekorlar
+
+Game screen: stars, coins, boards, shop items, every mini-game and Mini-Game Island
+= Oyun ekranı: yıldızlar, altınlar, tahtalar, dükkân eşyaları, tüm mini oyunlar ve Mini-Game Island
+
+Golden Hammers
+= Altın çekiçler
+
+Island coins
+= Ada altınları
+
+Island lives
+= Ada canları
+
+Masterpieces
+= Başyapıtlar
+
+Matches reset
+= Sıfırlanan maçlar
+
+Matches watched
+= İzlenen maçlar
+
+Mini-Game Coaster
+= Mini-Game Coaster
+
+Mini-Game Island
+= Mini-Game Island
+
+Mini-games
+= Mini oyunlar
+
+Modes
+= Modlar
+
+Movies
+= Videolar
+
+Other matches
+= Diğer maçlar
+
+Peach
+= Peach
+
+Self-destructs
+= Kendini yok etmeler
+
+Shop items
+= Dükkân eşyaları
+
+Stage parts
+= Arena parçaları
+
+Stars won
+= Kazanılan yıldızlar
+
+Stock matches
+= Can maçları
+
+The autosv0.bin file of a Wii save, as copied off the console or out of an emulator.
+= Konsoldan veya bir emülatörden kopyalanmış Wii kaydının autosv0.bin dosyası.
+
+The battery save of the Genesis game. The squad holds up to twelve characters.
+= Mega Drive oyununun pilli kaydı. Birlik en fazla on iki karakter alır.
+
+The squad has room for twelve. Send someone to the reserve first.
+= Birlikte on iki kişilik yer var. Önce birini yedeğe gönderin.
+
+Time matches
+= Süreli maçlar
+
+Times turned on
+= Açılış sayısı
+
+Wario
+= Wario
+
+Yoshi
+= Yoshi
+
+Slot 1: items and magic
+= Yuva 1: eşyalar ve büyü
+
+Slot 2: items and magic
+= Yuva 2: eşyalar ve büyü
+
+Slot 3: items and magic
+= Yuva 3: eşyalar ve büyü
+
+The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= Emülatörün kayıt klasörü: BlastEm oyuna ait ayrı bir klasörde, Kega Fusion ROM'un yanında veya pilli RAM klasöründe, RetroArch saves\\ içinde tutar

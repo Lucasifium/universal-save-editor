@@ -47344,3 +47344,123 @@ Wario's Homerun Derby
 
 Wario's Roulette
 = 와리오의 룰렛
+
+Assist trophies
+= 어시스트 피규어
+
+Boards
+= 보드 맵
+
+Coaster coins
+= 코스터 코인
+
+Coaster lives
+= 코스터 남은 목숨
+
+Coin matches
+= 코인제 대전
+
+DK
+= 동키
+
+Fighters in versus matches
+= 대전에 참가한 파이터 수
+
+Game screen: coins, wins on every board, Bowser Land, every mini-game and the Mini-Game Coaster
+= 게임 화면: 코인, 보드별 승리 수, 쿠파 랜드, 모든 미니게임, 미니게임 코스터
+
+Game screen: gold, the squad, every character's stats, items and spells for all three slots
+= 게임 화면: 세 슬롯의 골드, 출전 부대, 모든 캐릭터의 능력치, 아이템, 마법
+
+Game screen: hidden fighters and stages, 544 trophies, 699 stickers, songs, the challenge walls, coins and records
+= 게임 화면: 숨겨진 파이터와 스테이지, 피규어 544종, 스티커 699종, 음악, 도전 과제 벽, 코인, 기록
+
+Game screen: stars, coins, boards, shop items, every mini-game and Mini-Game Island
+= 게임 화면: 스타, 코인, 보드 맵, 상점 아이템, 모든 미니게임, 미니게임 아일랜드
+
+Golden Hammers
+= 골든 해머
+
+Island coins
+= 아일랜드 코인
+
+Island lives
+= 아일랜드 남은 목숨
+
+Masterpieces
+= 명작 체험판
+
+Matches reset
+= 리셋한 대전
+
+Matches watched
+= 관전한 대전
+
+Mini-Game Coaster
+= 미니게임 코스터
+
+Mini-Game Island
+= 미니게임 아일랜드
+
+Mini-games
+= 미니게임
+
+Modes
+= 모드
+
+Movies
+= 무비
+
+Other matches
+= 기타 대전
+
+Peach
+= 피치
+
+Self-destructs
+= 자멸
+
+Shop items
+= 상점 아이템
+
+Stage parts
+= 스테이지 파츠
+
+Stars won
+= 획득한 스타
+
+Stock matches
+= 스톡제 대전
+
+The autosv0.bin file of a Wii save, as copied off the console or out of an emulator.
+= 본체나 에뮬레이터에서 복사한 Wii 세이브의 autosv0.bin 파일입니다.
+
+The battery save of the Genesis game. The squad holds up to twelve characters.
+= 메가 드라이브 게임의 배터리 세이브입니다. 출전 부대는 최대 12명입니다.
+
+The squad has room for twelve. Send someone to the reserve first.
+= 출전 부대는 12명까지입니다. 먼저 누군가를 대기로 보내세요.
+
+Time matches
+= 타임제 대전
+
+Times turned on
+= 실행 횟수
+
+Wario
+= 와리오
+
+Yoshi
+= 요시
+
+Slot 1: items and magic
+= 슬롯 1: 아이템과 마법
+
+Slot 2: items and magic
+= 슬롯 2: 아이템과 마법
+
+Slot 3: items and magic
+= 슬롯 3: 아이템과 마법
+
+The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= 에뮬레이터의 세이브 폴더: BlastEm은 게임별 폴더, Kega Fusion은 ROM 옆이나 배터리 RAM 폴더, RetroArch는 saves\\ 에 저장합니다

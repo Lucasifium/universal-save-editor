@@ -19,6 +19,7 @@ mod part_05;
 mod part_06;
 mod part_07;
 mod part_08;
+mod shining_force;
 use self::castlevania::*;
 use self::classics::*;
 use self::part_01::*;
@@ -29,6 +30,7 @@ use self::part_05::*;
 use self::part_06::*;
 use self::part_07::*;
 use self::part_08::*;
+use self::shining_force::*;
 
 pub static SPECS: &[Spec] = &[
     OPENXCOM,
@@ -181,6 +183,9 @@ pub static SPECS: &[Spec] = &[
     KIRBY,
     SKIES,
     RE0,
+    BRAWL,
+    PARTY1,
+    PARTY2,
     COTM,
     HOD,
     AOS,
@@ -188,6 +193,7 @@ pub static SPECS: &[Spec] = &[
     POR,
     OOE,
     ADVANCE,
+    SHINING_FORCE,
     DOMINUS,
     MK8D,
     DKCTF,

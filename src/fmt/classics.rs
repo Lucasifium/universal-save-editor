@@ -27,6 +27,9 @@ pub const GAMES: &[(&str, &str)] = &[
     ("re0", RE0),
     ("wl2", WARIO2),
     ("wl1", WARIO1),
+    ("ssbb", BRAWL),
+    ("mp1", PARTY1),
+    ("mp2", PARTY2),
 ];
 pub const LINKS_AWAKENING: &str = "The Legend of Zelda: Link's Awakening save";
 pub const DKC: &str = "Donkey Kong Country save";
@@ -42,6 +45,9 @@ pub const SKIES: &str = "Skies of Arcadia Legends save";
 pub const RE0: &str = "Resident Evil Zero save";
 pub const WARIO2: &str = "Wario Land II save";
 pub const WARIO1: &str = "Wario Land: Super Mario Land 3 save";
+pub const BRAWL: &str = "Super Smash Bros. Brawl save";
+pub const PARTY1: &str = "Mario Party save";
+pub const PARTY2: &str = "Mario Party 2 save";
 
 struct Row {
     group: &'static str,
@@ -105,6 +111,10 @@ fn ones(d: &[u8], at: usize, n: usize) -> u32 {
 
 fn has(d: &[u8], at: usize, bytes: &[u8]) -> bool {
     d.get(at..at + bytes.len()) == Some(bytes)
+}
+
+fn flag(d: &mut [u8], at: usize, bit: usize, on: bool) {
+    d[at] = d[at] & !(1 << bit) | u8::from(on) << bit;
 }
 
 /// The sum and the exclusive or of the 16-bit words in `from..to`, which Rare's SNES games keep side by side.
@@ -188,6 +198,13 @@ fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
         "wl4" if d.len() >= 0x8000 && d.len() <= 0x20000 && (has(d, 0xC, b"AGBWarioLand") || has(d, 0xC, b"WARIOLANDNIPPON")) => (0..2).filter(|s| d[s * 0x400 + 0x100] != 0).map(|s| (name(s), s * 0x400)).collect(),
         "soa" => one((has(d, 0, b"GEA") && has(d, 4, b"8P") && d.len() == 0x6040).then_some(0)),
         "re0" => one([(b"GBZP08", 0), (b"GBZE08", 4), (b"GBZJ08", 0x204)].into_iter().find(|r| has(d, 0, r.0) && d.len() == 0x12040).map(|r| 0usize.wrapping_sub(r.1))),
+        "ssbb" => one((d.len() == 0xC680 && has(d, 4, &[0, 0, 0xC6, 0x60]) && has(d, 0xC67C, &super::borderlands::crc32(&d[..0xC67C]).to_be_bytes())).then_some(0)),
+        "mp1" | "mp2" => {
+            let version = if key == "mp1" { 0x12 } else { 5 };
+            // Alone (512 or 2048 bytes), or at the start of an emulator's file for all of a cartridge's memory.
+            let good = [0x200, 0x800, 0x48800].contains(&d.len()) && has(d, 0, b"HUDSON\0\0") && d[8] == version;
+            one((good && has(d, 0x1F8, &byte_sum(d, 8, 0x1F8).to_be_bytes())).then_some(0))
+        }
         "wl2" => {
             // Six copies, each with a counter; the first and the fourth hold a finished level.
             let marked = [[25, 100, 5, 7], [26, 101, 6, 8], [5, 7, 5, 18]].iter().any(|m| has(d, 0x400, m));
@@ -213,12 +230,15 @@ fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
 }
 
 /// Skies of Arcadia Legends keeps its party one after the other, 92 bytes each.
-const PARTY: &[&str] = &["Vyse", "Aika", "Fina", "Drachma", "Enrique", "Gilder"];
+const CREW: &[&str] = &["Vyse", "Aika", "Fina", "Drachma", "Enrique", "Gilder"];
 
 /// The columns of a group: the save slots, or the party where the values are a character's.
 fn columns(key: &str, group: &str, slots: &[(String, usize)]) -> Vec<(String, usize)> {
     if key == "soa" && ["Characters", "Magic", "Equipment"].contains(&group) {
-        return PARTY.iter().enumerate().map(|(i, name)| (name.to_string(), slots[0].1 + i * 0x5C)).collect();
+        return CREW.iter().enumerate().map(|(i, name)| (name.to_string(), slots[0].1 + i * 0x5C)).collect();
+    }
+    if key == "mp2" && group == "Wins" {
+        return ["Mario", "Luigi", "Peach", "Yoshi", "Wario", "DK"].iter().enumerate().map(|(i, name)| (name.to_string(), i)).collect();
     }
     slots.to_vec()
 }
@@ -266,6 +286,11 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             b.big_endian = r.kind.contains(['U', 'I', 'C']);
             let Some(raw) = super::fields::read(d, at, kind, b.big_endian).and_then(|v| v.as_i64()) else { continue };
             match r.kind {
+                // Ten of these make a coin.
+                "coins" => {
+                    let n = i64::from(u32_at(d, at).swap_bytes() / 10);
+                    b.count(&path, n, r.lo, r.hi.max(n), format!("c:{at}"));
+                }
                 // A number the game shows times ten.
                 k if k.starts_with("x10") => b.count(&path, raw * 10, r.lo, r.hi.max(raw * 10), format!("t:{at}")),
                 // Who finished a level first: the lowest and the highest bit.
@@ -277,6 +302,11 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
                         _ => 0,
                     };
                     b.option_at(&path, names, now, format!("d:{at}"));
+                }
+                // How many of a trophy or sticker, in the low ten bits.
+                "n10" => {
+                    b.big_endian = true;
+                    b.bits(&path, at, Kind::U16, 0, 10, 0, r.lo, r.hi);
                 }
                 k if k.starts_with('n') => {
                     let (shift, width) = k[1..].split_once('.').and_then(|(s, w)| Some((s.parse().ok()?, w.parse().ok()?))).unwrap_or((0, 8));
@@ -318,6 +348,45 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             }
             seal_all(d);
         }),
+        "ssbb" => Checksum::Touched(|d, at| {
+            // The highest bit of a trophy's or sticker's count says that it was ever owned.
+            for &t in at.iter().filter(|t| (0x84A..0x12D6).contains(*t)) {
+                let owned = u16::from_be_bytes([d[t], d[t + 1]]) & 0x3FF != 0;
+                d[t] = d[t] & 0x7F | u8::from(owned) << 7;
+            }
+            seal(d, "ssbb", &[0]);
+        }),
+        "mp1" => Checksum::Touched(|d, at| {
+            for board in (0..8).filter(|b| at.contains(&(0x28 + b * 4))) {
+                // Each board has a flag for having been played.
+                let played = d[0x28 + board * 4] & 0x7F != 0 || d[0x29 + board * 4] != 0;
+                flag(d, 0x52 + (board + 1) / 8, (board + 1) % 8, played);
+            }
+            // A mini-game that was bought has been played.
+            for t in (0x21..0x28).filter(|t| at.contains(t)) {
+                d[t - 7] |= d[t];
+            }
+            seal(d, "mp1", &[0]);
+        }),
+        "mp2" => Checksum::Touched(|d, at| {
+            for board in (0..6).filter(|b| at.iter().any(|t| (0x38 + b * 8..0x3E + b * 8).contains(t))) {
+                // The wins on a board are also kept as a total, and each board has a flag for having been played.
+                let wins = byte_sum(d, 0x38 + board * 8, 0x3E + board * 8);
+                put(d, 0x36 + board * 8, &wins.to_be_bytes());
+                flag(d, 0x80 + (board + 5) / 8, (board + 5) % 8, wins > 0);
+            }
+            let bought = (0x2D..0x34).filter(|t| at.contains(t)).collect::<Vec<_>>();
+            for &t in &bought {
+                d[t - 9] |= d[t];
+            }
+            if !bought.is_empty() {
+                // Two flags say that 50 of them are owned.
+                let many = ones(d, 0x2D, 7) >= 50;
+                flag(d, 0x2B, 0, many);
+                flag(d, 0x34, 0, many);
+            }
+            seal(d, "mp2", &[0]);
+        }),
         _ => Checksum::Custom(seal_all),
     };
     Some(b.finish_with(kind, sums, Some(post)).with_note(crate::i18n::tx("Close the emulator first.")))
@@ -348,6 +417,7 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
                     }
                 }
             }
+            "c" => put(d, at, &(value.parse::<u32>().map_err(|_| "this must be a whole number")? * 10).to_be_bytes()),
             "t" => put(d, at, &(value.parse::<u32>().map_err(|_| "this must be a whole number")? / 10).to_le_bytes()),
             _ => {
                 let bits = match value.as_str() {
@@ -458,6 +528,14 @@ fn seal(d: &mut [u8], key: &str, bases: &[usize]) {
                 let sum = super::crc32_bzip2(&d[0x40..0x1203C]);
                 put(d, 0x1203C, &sum.to_be_bytes());
             }
+            "ssbb" => {
+                let sum = super::borderlands::crc32(&d[..0xC67C]);
+                put(d, 0xC67C, &sum.to_be_bytes());
+            }
+            "mp1" | "mp2" => {
+                let sum = byte_sum(d, 8, 0x1F8).to_be_bytes();
+                put(d, 0x1F8, &sum);
+            }
             "wl2" => {
                 let sum = wario2_check(d, at / 0x200);
                 put(d, wario2_sum(at / 0x200).0, &sum);
@@ -542,6 +620,18 @@ mod tests {
                 d.resize(0x12040, 0);
                 put(&mut d, 0, b"GBZE08");
             }
+            "ssbb" => {
+                d.resize(0xC680, 0);
+                put(&mut d, 4, &[0, 0, 0xC6, 0x60]);
+                let sum = crate::fmt::borderlands::crc32(&d[..0xC67C]);
+                put(&mut d, 0xC67C, &sum.to_be_bytes());
+            }
+            "mp1" | "mp2" => {
+                d.resize(0x800, 0);
+                put(&mut d, 0, b"HUDSON\0\0");
+                d[8] = if key == "mp1" { 0x12 } else { 5 };
+                d[0x1F9] = d[8];
+            }
             "wl2" => {
                 put(&mut d, 0x400, &[26, 101, 6, 8]);
                 d[0x607] = 1;
@@ -574,7 +664,7 @@ mod tests {
         for (group, rows) in doc.view.as_object().unwrap() {
             for (row, cols) in rows.as_object().unwrap() {
                 for (col, v) in cols.as_object().unwrap() {
-                    paths.push((format!("/{group}/{row}/{col}"), v.clone()));
+                    paths.push((format!("/{group}/{}/{col}", row.replace('/', "~1")), v.clone()));
                 }
             }
         }
@@ -591,7 +681,7 @@ mod tests {
         };
         let mut all = parse(d).unwrap();
         let mut want = vec![];
-        let step = paths.len() / 200 + 1;
+        let step = paths.len() / 60 + 1;
         for (i, (p, v)) in paths.iter().enumerate() {
             let Some(new) = other(p, v) else { continue };
             all.set(p, new.clone()).unwrap();

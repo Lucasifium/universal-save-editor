@@ -254,6 +254,8 @@ Mario & Luigi: Dream Team	sample	public save from a save-editor repository (MIT)
 Mario Kart 64	sample	public fixture from the game-tools-collection repository
 Mario Kart 7	none	no public save found
 Mario Kart 8 Deluxe	sample	public save from a Switch save repository
+Mario Party	sample	public fixtures from the game-tools-collection repository
+Mario Party 2	sample	public fixtures from the game-tools-collection repository
 MassEffect	sample	public fixture from the trilogy-save-editor repository
 Master of Orion II	sample	public fixture from the masteroforion2 repository
 Medieval Dynasty	sample	public saves from savegameworld.com (pc-medieval-dynasty-savegame)
@@ -374,6 +376,7 @@ Shadow Warrior 2	sample	public practice/speedrun save pack
 Shape of Dreams	none	no public save found
 Shape of Dreams (statistics)	none	no public save found
 Shin Megami Tensei: Lucifer's Call	sample	public fixture from the game-tools-collection repository
+Shining Force	sample	public fixtures from the game-tools-collection repository
 Silent Hill	sample	public fixture from the game-tools-collection repository
 Silksong	sample	public fixture from the savefiles repository
 Sims1	none	no public save found
@@ -420,6 +423,7 @@ Super Mario Odyssey	sample	public saves from a Switch save repository and a save
 Super Mario Sunshine	sample	public fixture from the game-tools-collection repository
 Super Metroid	sample	public fixture from the game-tools-collection repository
 Super Smash Bros. (N64)	sample	public fixture from the game-tools-collection repository
+Super Smash Bros. Brawl	sample	public fixtures from the game-tools-collection repository
 Super Smash Bros. Ultimate	sample	public sample system save from the savegame-editors repository (MIT)
 Supermarket Simulator	none	no public save found
 Supraland	sample	public fixture from the supraland_saves repository

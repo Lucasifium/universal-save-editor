@@ -47178,3 +47178,123 @@ Wario's Homerun Derby
 
 Wario's Roulette
 = 瓦利歐輪盤
+
+Assist trophies
+= 輔助模型
+
+Boards
+= 棋盤地圖
+
+Coaster coins
+= 雲霄飛車模式硬幣
+
+Coaster lives
+= 雲霄飛車模式生命
+
+Coin matches
+= 硬幣賽對戰
+
+DK
+= 森喜剛
+
+Fighters in versus matches
+= 對戰參與角色數
+
+Game screen: coins, wins on every board, Bowser Land, every mini-game and the Mini-Game Coaster
+= 遊戲畫面：硬幣、每張地圖的勝場、庫巴之地、全部小遊戲和小遊戲雲霄飛車
+
+Game screen: gold, the squad, every character's stats, items and spells for all three slots
+= 遊戲畫面：三個存檔位的金幣、出戰隊伍，以及每名角色的屬性、物品和魔法
+
+Game screen: hidden fighters and stages, 544 trophies, 699 stickers, songs, the challenge walls, coins and records
+= 遊戲畫面：隱藏角色和場景、544 個模型、699 張貼紙、樂曲、挑戰牆、硬幣和戰績
+
+Game screen: stars, coins, boards, shop items, every mini-game and Mini-Game Island
+= 遊戲畫面：星星、硬幣、棋盤地圖、商店道具、全部小遊戲和小遊戲島
+
+Golden Hammers
+= 黃金鎚
+
+Island coins
+= 小遊戲島硬幣
+
+Island lives
+= 小遊戲島生命
+
+Masterpieces
+= 名作試玩
+
+Matches reset
+= 重置的對戰
+
+Matches watched
+= 觀看的對戰
+
+Mini-Game Coaster
+= 小遊戲雲霄飛車
+
+Mini-Game Island
+= 小遊戲島
+
+Mini-games
+= 小遊戲
+
+Modes
+= 模式
+
+Movies
+= 影片
+
+Other matches
+= 其他對戰
+
+Peach
+= 碧姬
+
+Self-destructs
+= 自毀次數
+
+Shop items
+= 商店道具
+
+Stage parts
+= 場景部件
+
+Stars won
+= 贏得的星星
+
+Stock matches
+= 命數賽對戰
+
+The autosv0.bin file of a Wii save, as copied off the console or out of an emulator.
+= 從主機或模擬器中複製出來的 Wii 存檔的 autosv0.bin 檔案。
+
+The battery save of the Genesis game. The squad holds up to twelve characters.
+= Mega Drive 遊戲的電池存檔。出戰隊伍最多十二人。
+
+The squad has room for twelve. Send someone to the reserve first.
+= 出戰隊伍最多十二人。請先讓一人轉入預備隊。
+
+Time matches
+= 計時賽對戰
+
+Times turned on
+= 啟動次數
+
+Wario
+= 瓦利歐
+
+Yoshi
+= 耀西
+
+Slot 1: items and magic
+= 存檔位 1：物品和魔法
+
+Slot 2: items and magic
+= 存檔位 2：物品和魔法
+
+Slot 3: items and magic
+= 存檔位 3：物品和魔法
+
+The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= 模擬器的存檔資料夾：BlastEm 儲存在該遊戲的單獨資料夾中，Kega Fusion 儲存在 ROM 旁邊或其電池記憶體資料夾中，RetroArch 儲存在 saves\\ 中

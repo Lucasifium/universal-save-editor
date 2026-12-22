@@ -47183,3 +47183,123 @@ Wario's Homerun Derby
 
 Wario's Roulette
 = Wario's Roulette
+
+Assist trophies
+= Трофеи-помощники
+
+Boards
+= Игровые поля
+
+Coaster coins
+= Монеты (Coaster)
+
+Coaster lives
+= Жизни (Coaster)
+
+Coin matches
+= Бои на монеты
+
+DK
+= ДК
+
+Fighters in versus matches
+= Бойцы в боях «Versus»
+
+Game screen: coins, wins on every board, Bowser Land, every mini-game and the Mini-Game Coaster
+= Экран игры: монеты, победы на каждом поле, Bowser Land, все мини-игры и Mini-Game Coaster
+
+Game screen: gold, the squad, every character's stats, items and spells for all three slots
+= Экран игры: золото, отряд, а также характеристики, предметы и заклинания каждого персонажа во всех трёх слотах
+
+Game screen: hidden fighters and stages, 544 trophies, 699 stickers, songs, the challenge walls, coins and records
+= Экран игры: скрытые бойцы и арены, 544 трофея, 699 наклеек, музыка, стены испытаний, монеты и рекорды
+
+Game screen: stars, coins, boards, shop items, every mini-game and Mini-Game Island
+= Экран игры: звёзды, монеты, поля, товары магазина, все мини-игры и Mini-Game Island
+
+Golden Hammers
+= Золотые молоты
+
+Island coins
+= Монеты (остров)
+
+Island lives
+= Жизни (остров)
+
+Masterpieces
+= Шедевры
+
+Matches reset
+= Сброшенные бои
+
+Matches watched
+= Просмотренные бои
+
+Mini-Game Coaster
+= Mini-Game Coaster
+
+Mini-Game Island
+= Mini-Game Island
+
+Mini-games
+= Мини-игры
+
+Modes
+= Режимы
+
+Movies
+= Ролики
+
+Other matches
+= Другие бои
+
+Peach
+= Пич
+
+Self-destructs
+= Самоуничтожения
+
+Shop items
+= Товары магазина
+
+Stage parts
+= Детали арен
+
+Stars won
+= Полученные звёзды
+
+Stock matches
+= Бои на жизни
+
+The autosv0.bin file of a Wii save, as copied off the console or out of an emulator.
+= Файл autosv0.bin из сохранения Wii, скопированный с консоли или из эмулятора.
+
+The battery save of the Genesis game. The squad holds up to twelve characters.
+= Сохранение с картриджа игры для Mega Drive. В отряде может быть до двенадцати персонажей.
+
+The squad has room for twelve. Send someone to the reserve first.
+= В отряде только двенадцать мест. Сначала отправьте кого-нибудь в резерв.
+
+Time matches
+= Бои на время
+
+Times turned on
+= Число запусков
+
+Wario
+= Варио
+
+Yoshi
+= Йоши
+
+Slot 1: items and magic
+= Слот 1: предметы и магия
+
+Slot 2: items and magic
+= Слот 2: предметы и магия
+
+Slot 3: items and magic
+= Слот 3: предметы и магия
+
+The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= Папка сохранений эмулятора: BlastEm хранит его в отдельной папке игры, Kega Fusion рядом с ROM или в своей папке памяти с батареей, RetroArch в saves\\

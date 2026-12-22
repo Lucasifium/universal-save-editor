@@ -292,3 +292,73 @@ pub const RE0: Spec = Spec {
         Table { title: "Files", path: "/Files", name: &[], only: &[], names: &[], cols: &[("Found", "/Value")] },
     ],
 };
+
+pub const BRAWL: Spec = Spec {
+    name: "Super Smash Bros. Brawl",
+    tab: "Status",
+    accent: (150, 60, 60),
+    kind: Some(crate::fmt::classics::BRAWL),
+    markers: &[],
+    subtitle: "The autosv0.bin file of a Wii save, as copied off the console or out of an emulator.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Status", rows: &[("Golden Hammers", "/Status/Golden Hammers/Value"), ("Coins", "/Status/Coins/Value")] },
+        Section { title: "Records", rows: &[("Times turned on", "/Records/Times turned on/Value"), ("Matches watched", "/Records/Matches watched/Value"), ("Time matches", "/Records/Time matches/Value"), ("Stock matches", "/Records/Stock matches/Value"), ("Coin matches", "/Records/Coin matches/Value"), ("Other matches", "/Records/Other matches/Value"), ("Fighters in versus matches", "/Records/Fighters in versus matches/Value"), ("Matches reset", "/Records/Matches reset/Value"), ("Damage dealt", "/Records/Damage dealt/Value"), ("KOs", "/Records/KOs/Value"), ("Self-destructs", "/Records/Self-destructs/Value")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Fighters", path: "/Fighters", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Value")] },
+        Table { title: "Stages", path: "/Stages", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Value")] },
+        Table { title: "Modes", path: "/Modes", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Value")] },
+        Table { title: "Assist trophies", path: "/Assist trophies", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Value")] },
+        Table { title: "Stage parts", path: "/Stage parts", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Value")] },
+        Table { title: "Masterpieces", path: "/Masterpieces", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Value")] },
+        Table { title: "Trophies", path: "/Trophies", name: &[], only: &[], names: &[], cols: &[("Owned", "/Value")] },
+        Table { title: "Stickers", path: "/Stickers", name: &[], only: &[], names: &[], cols: &[("Owned", "/Value")] },
+        Table { title: "Challenges", path: "/Challenges", name: &[], only: &[], names: &[], cols: &[("State", "/Value")] },
+        Table { title: "Songs", path: "/Songs", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Value")] },
+        Table { title: "Movies", path: "/Movies", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Value")] },
+    ],
+};
+
+pub const PARTY1: Spec = Spec {
+    name: "Mario Party",
+    tab: "Boards",
+    accent: (200, 60, 60),
+    kind: Some(crate::fmt::classics::PARTY1),
+    markers: &[],
+    subtitle: "An emulator's save file.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Status", rows: &[("Stars", "/Status/Stars/Value"), ("Coins", "/Status/Coins/Value"), ("Island lives", "/Status/Island lives/Value"), ("Island coins", "/Status/Island coins/Value")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Boards", path: "/Boards", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Value")] },
+        Table { title: "Times played", path: "/Times played", name: &[], only: &[], names: &[], cols: &[("Games", "/Value")] },
+        Table { title: "Stars won", path: "/Stars won", name: &[], only: &[], names: &[], cols: &[("Stars", "/Value")] },
+        Table { title: "Shop items", path: "/Shop items", name: &[], only: &[], names: &[], cols: &[("Owned", "/Value")] },
+        Table { title: "Mini-games", path: "/Mini-games", name: &[], only: &[], names: &[], cols: &[("Owned", "/Value")] },
+        Table { title: "Mini-Game Island", path: "/Mini-Game Island", name: &[], only: &[], names: &[], cols: &[("Cleared", "/Value")] },
+    ],
+};
+
+pub const PARTY2: Spec = Spec {
+    name: "Mario Party 2",
+    tab: "Boards",
+    accent: (60, 110, 190),
+    kind: Some(crate::fmt::classics::PARTY2),
+    markers: &[],
+    subtitle: "An emulator's save file.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Status", rows: &[("Coins", "/Status/Coins/Value"), ("Coaster lives", "/Status/Coaster lives/Value"), ("Coaster coins", "/Status/Coaster coins/Value")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Wins", path: "/Wins", name: &[], only: &[], names: &[], cols: &[("Mario", "/Mario"), ("Luigi", "/Luigi"), ("Peach", "/Peach"), ("Yoshi", "/Yoshi"), ("Wario", "/Wario"), ("DK", "/DK")] },
+        Table { title: "Unlocks", path: "/Unlocks", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Value")] },
+        Table { title: "Mini-games", path: "/Mini-games", name: &[], only: &[], names: &[], cols: &[("Owned", "/Value")] },
+        Table { title: "Mini-Game Coaster", path: "/Mini-Game Coaster", name: &[], only: &[], names: &[], cols: &[("Cleared", "/Value")] },
+    ],
+};

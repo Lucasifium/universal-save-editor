@@ -47340,3 +47340,123 @@ Wario's Homerun Derby
 
 Wario's Roulette
 = Wario's Roulette
+
+Assist trophies
+= Trophées Aide
+
+Boards
+= Plateaux
+
+Coaster coins
+= Pièces (Coaster)
+
+Coaster lives
+= Vies (Coaster)
+
+Coin matches
+= Combats aux pièces
+
+DK
+= DK
+
+Fighters in versus matches
+= Combattants en combats VS
+
+Game screen: coins, wins on every board, Bowser Land, every mini-game and the Mini-Game Coaster
+= Écran de jeu : pièces, victoires sur chaque plateau, Bowser Land, tous les mini-jeux et le Mini-Game Coaster
+
+Game screen: gold, the squad, every character's stats, items and spells for all three slots
+= Écran de jeu : or, l'équipe, et les statistiques, objets et sorts de chaque personnage pour les trois emplacements
+
+Game screen: hidden fighters and stages, 544 trophies, 699 stickers, songs, the challenge walls, coins and records
+= Écran de jeu : combattants et stages cachés, 544 trophées, 699 autocollants, musiques, murs de défis, pièces et records
+
+Game screen: stars, coins, boards, shop items, every mini-game and Mini-Game Island
+= Écran de jeu : étoiles, pièces, plateaux, objets du magasin, tous les mini-jeux et Mini-Game Island
+
+Golden Hammers
+= Marteaux d'or
+
+Island coins
+= Pièces (île)
+
+Island lives
+= Vies (île)
+
+Masterpieces
+= Chefs-d'œuvre
+
+Matches reset
+= Combats annulés
+
+Matches watched
+= Combats regardés
+
+Mini-Game Coaster
+= Mini-Game Coaster
+
+Mini-Game Island
+= Mini-Game Island
+
+Mini-games
+= Mini-jeux
+
+Modes
+= Modes
+
+Movies
+= Vidéos
+
+Other matches
+= Autres combats
+
+Peach
+= Peach
+
+Self-destructs
+= Autodestructions
+
+Shop items
+= Objets du magasin
+
+Stage parts
+= Éléments de stage
+
+Stars won
+= Étoiles gagnées
+
+Stock matches
+= Combats aux vies
+
+The autosv0.bin file of a Wii save, as copied off the console or out of an emulator.
+= Le fichier autosv0.bin d'une sauvegarde Wii, copié depuis la console ou un émulateur.
+
+The battery save of the Genesis game. The squad holds up to twelve characters.
+= La sauvegarde sur pile du jeu Mega Drive. L'équipe compte jusqu'à douze personnages.
+
+The squad has room for twelve. Send someone to the reserve first.
+= L'équipe est limitée à douze. Envoyez d'abord quelqu'un en réserve.
+
+Time matches
+= Combats au temps
+
+Times turned on
+= Nombre de démarrages
+
+Wario
+= Wario
+
+Yoshi
+= Yoshi
+
+Slot 1: items and magic
+= Emplacement 1 : objets et magie
+
+Slot 2: items and magic
+= Emplacement 2 : objets et magie
+
+Slot 3: items and magic
+= Emplacement 3 : objets et magie
+
+The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= Le dossier de sauvegarde de l'émulateur : BlastEm la garde dans un dossier propre au jeu, Kega Fusion à côté de la ROM ou dans son dossier de RAM sur pile, RetroArch dans saves\\

@@ -47186,3 +47186,123 @@ Wario's Homerun Derby
 
 Wario's Roulette
 = Wario's Roulette
+
+Assist trophies
+= Trofea pomocy
+
+Boards
+= Plansze
+
+Coaster coins
+= Monety (Coaster)
+
+Coaster lives
+= Życia (Coaster)
+
+Coin matches
+= Walki na monety
+
+DK
+= DK
+
+Fighters in versus matches
+= Wojownicy w walkach versus
+
+Game screen: coins, wins on every board, Bowser Land, every mini-game and the Mini-Game Coaster
+= Ekran gry: monety, zwycięstwa na każdej planszy, Bowser Land, wszystkie minigry i Mini-Game Coaster
+
+Game screen: gold, the squad, every character's stats, items and spells for all three slots
+= Ekran gry: złoto, drużyna oraz statystyki, przedmioty i zaklęcia każdej postaci we wszystkich trzech slotach
+
+Game screen: hidden fighters and stages, 544 trophies, 699 stickers, songs, the challenge walls, coins and records
+= Ekran gry: ukryci wojownicy i areny, 544 trofea, 699 naklejek, utwory, tablice wyzwań, monety i rekordy
+
+Game screen: stars, coins, boards, shop items, every mini-game and Mini-Game Island
+= Ekran gry: gwiazdki, monety, plansze, przedmioty ze sklepu, wszystkie minigry i Mini-Game Island
+
+Golden Hammers
+= Złote młoty
+
+Island coins
+= Monety (wyspa)
+
+Island lives
+= Życia (wyspa)
+
+Masterpieces
+= Arcydzieła
+
+Matches reset
+= Przerwane walki
+
+Matches watched
+= Obejrzane walki
+
+Mini-Game Coaster
+= Mini-Game Coaster
+
+Mini-Game Island
+= Mini-Game Island
+
+Mini-games
+= Minigry
+
+Modes
+= Tryby
+
+Movies
+= Filmy
+
+Other matches
+= Inne walki
+
+Peach
+= Peach
+
+Self-destructs
+= Samozniszczenia
+
+Shop items
+= Przedmioty ze sklepu
+
+Stage parts
+= Elementy aren
+
+Stars won
+= Zdobyte gwiazdki
+
+Stock matches
+= Walki na życia
+
+The autosv0.bin file of a Wii save, as copied off the console or out of an emulator.
+= Plik autosv0.bin z zapisu Wii, skopiowany z konsoli lub emulatora.
+
+The battery save of the Genesis game. The squad holds up to twelve characters.
+= Zapis bateryjny gry na Mega Drive. Drużyna mieści do dwunastu postaci.
+
+The squad has room for twelve. Send someone to the reserve first.
+= W drużynie mieści się dwanaście postaci. Najpierw odeślij kogoś do rezerwy.
+
+Time matches
+= Walki na czas
+
+Times turned on
+= Liczba uruchomień
+
+Wario
+= Wario
+
+Yoshi
+= Yoshi
+
+Slot 1: items and magic
+= Slot 1: przedmioty i magia
+
+Slot 2: items and magic
+= Slot 2: przedmioty i magia
+
+Slot 3: items and magic
+= Slot 3: przedmioty i magia
+
+The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= Folder zapisów emulatora: BlastEm trzyma go w osobnym folderze gry, Kega Fusion obok ROM-u lub w folderze pamięci bateryjnej, RetroArch w saves\\
