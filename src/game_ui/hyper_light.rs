@@ -132,7 +132,7 @@ fn number(ui: &mut Ui, cx: &mut GameCtx, label: &str, at: &str, most: i64) {
     let Some(have) = cx.int(at) else { return };
     cx.label(ui, label, at); // i18n-ok: translated by the caller
     let mut v = have;
-    let r = ui.add_enabled_ui(cx.can_edit(at), |ui| ui.add_sized([70.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(0..=most).clamp_existing_to_range(false).speed(0.1))).inner;
+    let r = ui.add_enabled_ui(cx.can_edit(at), |ui| crate::widgets::drag_sized(ui, [70.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(0..=most).clamp_existing_to_range(false).speed(0.1))).inner;
     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, label));
     ui.weak(format!("/ {most}")); // i18n-ok: a number
     if v != have && !super::only_left(&r, have as f64, v as f64, most as f64, 0) {
