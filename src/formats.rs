@@ -359,6 +359,8 @@ pub enum Layer {
     DsssPlain,
     /// Borderlands 4: AES-256-ECB under the Steam account's key around zlib, Adler-32 and length.
     Bl4 { user: Vec<u8> },
+    /// Animal Crossing: New Horizons: AES-CTR with the key in the header file beside the save.
+    Acnh { header: Vec<u8> },
     /// Samurai Warriors 5: AES-128-CBC keyed by the Steam account number, the IV seed kept.
     Sw5 { account: u32, seed: u32 },
     /// Middle-earth: Shadow of War: AES-256-CBC keyed by the user id, the CRC-32 of the plain data in the header.
@@ -629,6 +631,7 @@ impl Layer {
             Layer::Autostrong { game } => format!("{} save encryption", fmt::autostrong::GAMES[*game].title),
             Layer::DsssPlain => "Capcom save checksum".into(),
             Layer::Bl4 { .. } => "Borderlands 4 save encryption".into(),
+            Layer::Acnh { .. } => "Animal Crossing save encryption".into(),
             Layer::Sw5 { .. } => "Samurai Warriors 5 save encryption".into(),
             Layer::Sow { .. } => "Shadow of War save encryption (checksum written again)".into(),
             Layer::DoomEternal { .. } => "DOOM Eternal save encryption".into(),
@@ -1666,6 +1669,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Autostrong { game } => fmt::autostrong::encrypt(&data, *game)?,
         Layer::DsssPlain => fmt::ree::seal_plain(&data)?,
         Layer::Bl4 { user } => fmt::bl4::encrypt(&data, user)?,
+        Layer::Acnh { header } => fmt::acnh::crypt(&data, header)?,
         Layer::Sw5 { account, seed } => fmt::sw5::encrypt(&data, *account, *seed)?,
         Layer::Sow { user } => fmt::sow::encrypt(&data, *user),
         Layer::DoomEternal { steam, nonce, name } => fmt::doometernal::encrypt(&data, nonce, *steam, name),
@@ -2354,6 +2358,19 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::Sow { user }, plain));
         }
         ctx.hint = Some(tx("This looks like a Shadow of War save, but no user id opens it. Keep the file's own name (<8 hex digits>_ShadowOfWar.sav) or enter its user id in Tools \u{203A} Decrypt with password (0 opens a GOG save).").into());
+    }
+    match fmt::acnh::open(data, ctx.opts.path.as_deref()) {
+        Some(fmt::acnh::Found::Open { header, plain }) => {
+            ctx.hint = Some(tx("Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.").into());
+            return Some((Layer::Acnh { header }, plain));
+        }
+        Some(fmt::acnh::Found::NoHeader) => {
+            ctx.hint = Some(tx("This looks like an Animal Crossing: New Horizons save, but the header file that opens it is missing or belongs to another save. Open main.dat with mainHeader.dat beside it, or personal.dat with personalHeader.dat beside it.").into());
+        }
+        Some(fmt::acnh::Found::Newer) => {
+            ctx.hint = Some(tx("This Animal Crossing: New Horizons save is from a newer version of the game than the editor knows, so it isn't opened.").into());
+        }
+        None => {}
     }
     if data.len() == fmt::sw5::SIZE {
         let mut ids: Vec<u32> = vec![];

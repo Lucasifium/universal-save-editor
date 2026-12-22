@@ -3123,6 +3123,88 @@ Aspects
 Newer additions
 = Añadidos más recientes
 
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Mazo de Kaycee's Mod
+
+Act 1
+= Acto 1
+
+Act 1 deck
+= Mazo del acto 1
+
+Act 2 collection
+= Colección del acto 2
+
+Act 2 deck
+= Mazo del acto 2
+
+Act 3
+= Acto 3
+
+Act 3 currency
+= Moneda del acto 3
+
+Act 3 deck
+= Mazo del acto 3
+
+Add a sigil
+= Añadir un sigilo
+
+Add an item
+= Añadir un objeto
+
+Added health
+= Salud añadida
+
+Added power
+= Fuerza añadida
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= La fuerza, la salud y los sigilos añadidos son lo que una carta ganó en hogueras, piedras de sacrificio y sitios así.
+
+Added sigils
+= Sigilos añadidos
+
+Adds one of each card you don't have yet to the act 2 collection.
+= Añade a la colección del acto 2 una de cada carta que aún no tienes.
+
+Bounty
+= Recompensa
+
+Cards
+= Cartas
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= Pantalla del juego: los mazos de los actos 1, 2 y 3 y de Kaycee's Mod, con cada carta elegida por nombre; fuerza, salud y sigilos añadidos a una carta; objetos, moneda y vidas; y la colección de cartas del acto 2
+
+Get every act 2 card
+= Conseguir todas las cartas del acto 2
+
+Pelts
+= Pieles
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= El mazo conserva sus 20 cartas. La carta que pongas también se añade a la colección.
+
+This card is in the act 2 deck.
+= Esta carta está en el mazo del acto 2.
+
+{0} cards
+= {0} cartas
+
 # src/game_ui/noita.rs
 
 A full flask or pouch holds 1000.
@@ -15706,9 +15788,6 @@ e.g. Smithing
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. La partida se descifra para editarla y se vuelve a cifrar al guardar. Los gil llegan hasta 9.999.999; los objetos y componentes, hasta 99. Los PV, la fuerza y la magia son los valores propios del personaje, sin armas ni accesorios.
 
-Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
-= Sube a 99, el máximo del juego, cada componente y catalizador que ya tengas. Los objetos y los objetos clave no se tocan.
-
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = generalprogress.bepis en la carpeta de la ranura de partida. Cada variante de arma es 1 si se tiene y 0 si no; los archivos de nivel (lvlNprogress.bepis) guardan rangos y secretos.
 
@@ -19147,8 +19226,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = Cierra primero el emulador. La partida es el system_data.bin descifrado.
 
-Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
-= Cierra primero el juego o el emulador. Las armas, armaduras y objetos clave no se editan. Los nombres de los objetos aparecen en inglés.
 
 Hinox defeated
 = Hinox derrotados
@@ -19174,8 +19251,6 @@ Raises every material you already have (fruit, mushrooms, plants, fish, insects,
 Talus defeated
 = Talus derrotados
 
-game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows.
-= game_data.sav del juego de Wii U o Switch (cualquier versión). Rupias, corazones, aguante, semillas kolog, contadores de jefes y las cantidades de materiales, comida y flechas.
 
 Tokens (profile copy, keep equal)
 = Fichas (copia del perfil, mantener igual)
@@ -21337,9 +21412,6 @@ solid
 Abe
 = Abe
 
-Above a cloud in the Sand Bird level
-= Sobre una nube en el nivel del pájaro de arena
-
 Above a fountain
 = Sobre una fuente
 
@@ -21391,9 +21463,6 @@ Armos
 Armos Knight
 = Armos Knight
 
-Around the last platform
-= Alrededor de la última plataforma
-
 Aryll
 = Aryll
 
@@ -21402,9 +21471,6 @@ Astral path appeared
 
 At one end of the river
 = En un extremo del río
-
-At the base of the stage
-= En la base del escenario
 
 At the end of the Turbo Nozzle mini-game
 = Al final del minijuego del turbopropulsor
@@ -21415,17 +21481,11 @@ At the end of the amphitheater path, between two walls
 At the end of the slide mini-game
 = Al final del minijuego del tobogán
 
-At the top of a pillar in the underwater city
-= En lo alto de un pilar en la ciudad sumergida
-
 At the top of a platform near the two clouds
 = En lo alto de una plataforma cerca de las dos nubes
 
 At the top of a pole near the amphitheater
 = En lo alto de un poste cerca del anfiteatro
-
-At the top of the gate
-= En lo alto del portón
 
 At the top of the highest platform of the swinging ships
 = En la plataforma más alta de los barcos columpio
@@ -21721,14 +21781,8 @@ Button moving wall pressed
 Button releasing Boos pressed
 = Pulsado el botón que libera a los Boos
 
-By cleaning a Pianta after the bridge
-= Limpiando a un Pianta después del puente
-
 By cleaning a Pianta near the couple
 = Limpiando a un Pianta cerca de la pareja
-
-By cleaning a Pianta near the fruit tree
-= Limpiando a un Pianta cerca del árbol frutal
 
 By cleaning a Pianta near the giant tree
 = Limpiando a un Pianta cerca del árbol gigante
@@ -21763,9 +21817,6 @@ By defeating Bowser
 By defeating a Blooper inside the yellow cage
 = Derrotando a un Blooper dentro de la jaula amarilla
 
-By defeating a Klamber on a ship
-= Derrotando a un Klamber en un barco
-
 By defeating a Pokey at the top of the windmill
 = Derrotando a un Pokey en lo alto del molino
 
@@ -21792,9 +21843,6 @@ By eating a blue butterfly with Yoshi
 
 By eating a blue butterfly with Yoshi near the pond
 = Comiendo una mariposa azul con Yoshi cerca del estanque
-
-By eating a blue butterfly with Yoshi near the sunflowers
-= Comiendo una mariposa azul con Yoshi cerca de los girasoles
 
 By eating bees with Yoshi
 = Comiendo abejas con Yoshi
@@ -21844,14 +21892,8 @@ By spraying a torch in front of the hotel
 By spraying a torch in the casino
 = Rociando una antorcha en el casino
 
-By spraying a vase in the ancient Noki king's tomb
-= Rociando un jarrón en la tumba del antiguo rey Noki
-
 By spraying a windmill near the 3 bells
 = Rociando un molino cerca de las 3 campanas
-
-By spraying the blue bird above the amphitheater
-= Rociando al pájaro azul sobre el anfiteatro
 
 By spraying the blue bird at the entrance
 = Rociando al pájaro azul de la entrada
@@ -21954,9 +21996,6 @@ Crab
 
 Dampa the Sailor
 = Dampa the Sailor
-
-Darknut
-= Darknut
 
 David, Jr.
 = David, Jr.
@@ -22342,12 +22381,6 @@ Garrickson
 Gillian
 = Gillian
 
-Given by a dirty Noki near the lawn chairs
-= Lo da un Noki sucio cerca de las tumbonas
-
-Given by a dirty Noki near the left pool
-= Lo da un Noki sucio cerca de la piscina izquierda
-
 Given by a dirty Pianta
 = Lo da un Pianta sucio
 
@@ -22461,9 +22494,6 @@ Hidden in a wall near a climbable ledge above the second vase
 
 Hidden in a wall near a climbable ledge near the second vase
 = Escondido en un muro cerca de una cornisa escalable junto al segundo jarrón
-
-Hidden in one of the set of seven brown tiles on the left side
-= Escondido en una de las siete baldosas marrones de la izquierda
 
 Hidden in one of the set of two alcoves on the very left side
 = Escondido en uno de los dos huecos del extremo izquierdo
@@ -22609,9 +22639,6 @@ Inside a M on the ceiling below the village
 Inside a M on the floor near the Ricco Tower
 = Dentro de una M en el suelo cerca de Ricco Tower
 
-Inside a M on the floor near the golden mushroom
-= Dentro de una M en el suelo cerca de la seta dorada
-
 Inside a M on the floor of a ship
 = Dentro de una M en el suelo de un barco
 
@@ -22711,12 +22738,6 @@ Inside a ◯ on the side of the Ferris wheel axe
 Inside a ◯ on the towers building
 = Dentro de un ◯ en el edificio de las torres
 
-Inside a basket near the entrance
-= Dentro de una cesta cerca de la entrada
-
-Inside a basket on the beach
-= Dentro de una cesta en la playa
-
 Inside a blue shine outline near the cannon
 = Dentro de un contorno azul de Shine cerca del cañón
 
@@ -22725,9 +22746,6 @@ Inside a blue shine outline near the sunflowers
 
 Inside a blue shine outline on the wall near the Ricco Tower
 = Dentro de un contorno azul de Shine en el muro cerca de Ricco Tower
-
-Inside a book
-= Dentro de un libro
 
 Inside a bookshelf
 = Dentro de una estantería
@@ -22759,9 +22777,6 @@ Inside a crate near the Ricco Tower
 Inside a cubboard
 = Dentro de un armario
 
-Inside a cup
-= Dentro de una taza
-
 Inside a cupboard
 = Dentro de un armario
 
@@ -22773,9 +22788,6 @@ Inside a green cage near the swinging ships
 
 Inside a gutter
 = Dentro de un canalón
-
-Inside a jar
-= Dentro de un tarro
 
 Inside a oven
 = Dentro de un horno
@@ -22797,15 +22809,6 @@ Inside a shine drawing in the sand near the lighthouse
 
 Inside a statue
 = Dentro de una estatua
-
-Inside a torch
-= Dentro de una antorcha
-
-Inside a trophy
-= Dentro de un trofeo
-
-Inside a vase
-= Dentro de un jarrón
 
 Inside a wardrobe
 = Dentro de un ropero
@@ -23443,29 +23446,17 @@ Nayru's Pearl
 Near Chu Jelly Juice Shop
 = Near Chu Jelly Juice Shop
 
-Near the Hall of Wealth
-= Cerca del salón de la riqueza
-
 New Game +
 = New Game +
 
-Next to Sam's bench
-= Junto al banco de Sam
-
 Next to a bookshelf
 = Junto a una estantería
-
-Next to a fireplace
-= Junto a una chimenea
 
 Next to the counter
 = Junto al mostrador
 
 Next to the door
 = Junto a la puerta
-
-Next to the stairs
-= Junto a las escaleras
 
 Niko
 = Niko
@@ -23502,9 +23493,6 @@ On a ledge near the towers building
 
 On a platform at the top of a palm tree
 = En una plataforma en lo alto de una palmera
-
-On a shelf
-= En un estante
 
 On a table
 = Sobre una mesa
@@ -25570,9 +25558,6 @@ Underwater following a school of blue fish
 Underwater following a school of red fish
 = Bajo el agua, siguiendo un banco de peces rojos
 
-Underwater near the island with palm trees
-= Bajo el agua cerca de la isla con palmeras
-
 Underwater near the wooden planks in the river
 = Bajo el agua cerca de las tablas de madera del río
 
@@ -25623,9 +25608,6 @@ Windfall Island: Received from Mila
 
 Windfall's Gang of Boys, The Killer Bees
 = Windfall's Gang of Boys, The Killer Bees
-
-Wizzrobe
-= Wizzrobe
 
 Yoshi unlocked
 = Yoshi desbloqueado
@@ -28094,9 +28076,6 @@ Zeni
 
 Cabin
 = Cabaña
-
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= SaveFile.gwsave de %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption. Los valores sueltos de la partida se muestran con nombres inventados y se escriben de vuelta tal como estaban. Cierra antes el juego y guarda una copia.
 
 Act 1 currency
 = Moneda del acto 1
@@ -30800,9 +30779,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = Pantalla del juego: nivel y experiencia de la cuenta, rango, dificultad, y el nivel y la experiencia de cada clase y arma. El juego escribe cada byte de la partida con una unidad menos; eso se deshace y se rehace, y el resto (cosméticos, mods, contadores de desafíos) se abre para editar en el Árbol. Comprobado con una partida pública
 
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= Pantalla del juego: moneda y vidas del acto 1, oro y paquetes abiertos del acto 2, tiempo de juego. Los valores sin nombre de la partida se muestran con nombres inventados y se escriben de nuevo tal como estaban. Comprobado con una partida pública
-
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = Pantalla del juego: antimateria, puntos de infinito, puntos de eternidad, máquinas de realidad y los contadores relacionados (galaxias, impulsos, replicanti, dilatación, puntos de ventaja). Abre el texto de Options > Saving > Export save as file (formatos de PC y móvil). Comprobado con partidas de muestra públicas
 
@@ -31102,9 +31078,6 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves
 = Pantalla del juego: gil, progreso de la historia y récord de Triple Triad, la experiencia, HP y bonificaciones de estadísticas del grupo, cada magia almacenada, las Guardian Forces (experiencia, HP, obtenida), las 198 ranuras de la bolsa y la cantidad de cada carta de Triple Triad. Se reescribe el CRC de la partida. Comprobado con partidas públicas
-
-Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves
-= Pantalla del juego: gil, PC, PV, fuerza y magia de cada miembro del grupo, y cantidades de objetos y componentes con un botón para maximizar los materiales de fabricación. La partida se descifra, se edita y se cifra de nuevo, con su suma de verificación reescrita. Comprobado con partidas públicas
 
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves
 = Pantalla del juego: oro y monedas, el nivel, experiencia, HP, MP, SP, atributos, equipo y estados de cada miembro del grupo, y las existencias de cada objeto, arma, armadura, accesorio, huevo de maná y objeto de valor. Comprobado con partidas públicas
@@ -31436,8 +31409,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
 = Pantalla del juego: rosarios, fragmentos de concha, máscaras, seda, aguja, habilidades, blasones, herramientas y objetos; descifrado y cifrado de nuevo al guardar.
 
-Game screen: rupees, monster parts, max hearts and stamina, Korok seeds, boss counts, play time, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version. Checked on a public save
-= Pantalla del juego: rupias, partes de monstruos, corazones máximos y resistencia, semillas Korok, recuentos de jefes, tiempo de juego, y las cantidades de materiales (con un botón «Materiales de fabricación al máximo» en el límite de 999 del juego), comida y flechas por nombre. Partidas de Wii U y Switch de cualquier versión del juego. Comprobado con una partida pública
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save
 = Pantalla del juego: puntuación, vidas, nivel, salud, maná, las cuatro estadísticas, puntos por gastar y la munición de cada arma. Comprobado con una partida pública
@@ -42941,6 +42912,15 @@ Magic and abilities
 Learn all magic
 = Aprender toda la magia
 
+Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
+= Elige un nivel para una pieza que no tengas y se añadirá. Si tienes varias iguales, se muestra la mejor.
+
+Abilities of roles this character doesn't have yet are left out.
+= No aparecen las habilidades de los roles que este personaje aún no tiene.
+
+Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.
+= Pone en 99, el máximo del juego, cada componente y catalizador, y añade los que no tengas. Los objetos y los objetos clave no se tocan.
+
 A save slot of KHBbSFM_WW.png (PC).
 = Una ranura de KHBbSFM_WW.png (PC).
 
@@ -45532,3 +45512,579 @@ To add an item you don't have, type its name in the filter and set how many you 
 
 Pokédex
 = Pokédex
+
+Afternoon
+= Tarde
+
+Morning
+= Mañana
+
+Airport colour
+= Color del aeropuerto
+
+Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.
+= Partida de Animal Crossing: New Horizons: descifrada con el archivo de cabecera que está a su lado y cifrada de nuevo al guardar. Mantén los dos archivos juntos.
+
+This Animal Crossing: New Horizons save is from a newer version of the game than the editor knows, so it isn't opened.
+= Esta partida de Animal Crossing: New Horizons es de una versión del juego más nueva de las que conoce el editor, así que no se abre.
+
+This looks like an Animal Crossing: New Horizons save, but the header file that opens it is missing or belongs to another save. Open main.dat with mainHeader.dat beside it, or personal.dat with personalHeader.dat beside it.
+= Parece una partida de Animal Crossing: New Horizons, pero falta el archivo de cabecera que la abre o es de otra partida. Abre main.dat con mainHeader.dat al lado, o personal.dat con personalHeader.dat al lado.
+
+Bells carried
+= Bayas en el monedero
+
+Bells in the bank
+= Bayas en el banco
+
+Nook Miles
+= Millas Nook
+
+Hotel tickets
+= Vales del hotel
+
+Bond (%)
+= Vínculo (%)
+
+Catchphrase
+= Muletilla
+
+Choose an item for this slot before its count
+= Elige un objeto para esta casilla antes que su cantidad
+
+Close the game first. Keep the header file (mainHeader.dat) beside this one: the save can't be read without it. Money, pockets, storage and recipes are in each resident's personal.dat, in the Villager0 to Villager7 folders.
+= Cierra antes el juego. Deja el archivo de cabecera (mainHeader.dat) junto a este: sin él la partida no se puede leer. El dinero, los bolsillos, el almacén y las recetas están en el personal.dat de cada residente, en las carpetas Villager0 a Villager7.
+
+Close the game first. Keep the header file (personalHeader.dat) beside this one: the save can't be read without it. Wrapped items are shown but not changed, and a changed item starts in its standard colour.
+= Cierra antes el juego. Deja el archivo de cabecera (personalHeader.dat) junto a este: sin él la partida no se puede leer. Los objetos envueltos se muestran pero no se cambian, y un objeto cambiado empieza con su color normal.
+
+Close the game or emulator first. Key items and the map are not edited. Item names show in English.
+= Cierra antes el juego o el emulador. Los objetos clave y el mapa no se editan. Los nombres de los objetos aparecen en inglés.
+
+Critical hit up plus
+= Golpe crítico + (mejorado)
+
+Daisy Mae's price
+= Precio de Juliana
+
+Extra pockets
+= Bolsillos adicionales
+
+Pockets
+= Bolsillos
+
+Fills the first stack you have of each crafting material to 30, the most one slot holds. Materials you have none of are left alone.
+= Llena hasta 30, el máximo de una casilla, el primer montón que tengas de cada material. Los materiales que no tienes no cambian.
+
+Five-shot burst
+= Ráfaga de cinco flechas
+
+Five-shot burst plus
+= Ráfaga de cinco flechas (mejorada)
+
+Handed in
+= Entregadas
+
+Hemisphere
+= Hemisferio
+
+Houses
+= Casas
+
+Known
+= Aprendido
+
+Long throw
+= Lanzamiento largo
+
+Long throw plus
+= Lanzamiento largo (mejorado)
+
+Moving out
+= Se muda
+
+Native flower
+= Flor autóctona
+
+Native fruit
+= Fruta autóctona
+
+Quick shot plus
+= Disparo rápido (mejorado)
+
+Resident
+= Residente
+
+Shield guard up
+= Guardia de escudo +
+
+Shield guard up plus
+= Guardia de escudo + (mejorada)
+
+Shield surf up
+= Surf con escudo +
+
+Shield surf up plus
+= Surf con escudo + (mejorado)
+
+Turnip prices
+= Precios de los nabos
+
+Villagers
+= Vecinos
+
+game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows.
+= game_data.sav del juego de Wii U o Switch (cualquier versión). Rupias, corazones, resistencia, armas, arcos, escudos, armaduras, caballos y las cantidades de materiales, comida y flechas.
+
+main.dat: the island, turnip prices, villagers and house loans. Each resident's money and items are in personal.dat in their Villager folder.
+= main.dat: la isla, los precios de los nabos, los vecinos y los préstamos de las casas. El dinero y los objetos de cada residente están en personal.dat, en su carpeta Villager.
+
+personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, storage, recipes and reactions. The island itself is in main.dat.
+= personal.dat en una carpeta Villager: las bayas, millas Nook, bolsillos, almacén, recetas y reacciones de un residente. La isla en sí está en main.dat.
+
+{0}: one slot holds {1} at most
+= {0}: una casilla admite {1} como máximo
+
+Auto or Manual save files from the Switch game: money, every character's class, level, stats, equipment and skills, the convoy, items, bonds and supports.
+= Archivos de guardado Auto o Manual del juego de Switch: dinero, clase, nivel, atributos, equipo y habilidades de cada personaje, convoy, objetos, vínculos y apoyos.
+
+Bond fragments
+= Fragmentos de vínculo
+
+Bond rings
+= Anillos de vínculo
+
+Close the game or emulator first. A new class starts at its first level, as in the game, unless you set the level too. Names show in English.
+= Cierra antes el juego o el emulador. Una clase nueva empieza en su primer nivel, como en el juego, salvo que cambies también el nivel. Los nombres aparecen en inglés.
+
+Convoy
+= Convoy
+
+Copies
+= Copias
+
+Emblem bonds
+= Vínculos con Emblemas
+
+Forge level
+= Nivel de forja
+
+Ingots
+= Lingotes
+
+Inherited skill 1
+= Habilidad heredada 1
+
+Inherited skill 2
+= Habilidad heredada 2
+
+Sets iron, steel and silver ingots to 9999, the most the game keeps.
+= Pone los lingotes de hierro, acero y plata a 9999, el máximo que guarda el juego.
+
+Supports
+= Apoyos
+
+Unit
+= Unidad
+
+Uses
+= Usos
+
+With
+= Con
+
+{0}: this character already knows a stronger version
+= {0}: este personaje ya conoce una versión más fuerte
+
+Game screens: Bells, Nook Miles, pockets, storage, recipes, reactions, turnip prices, villager friendship, house loans and the island's fruit, flower, airport colour and hemisphere, with a Max crafting materials button. Decrypted with the header file beside the save and encrypted again
+= Pantallas del juego: bayas, millas Nook, bolsillos, almacén, proyectos de bricolaje, reacciones, precios de los nabos, amistad de los vecinos, préstamos de la casa y la fruta, la flor, el color del aeropuerto y el hemisferio de la isla, con un botón de materiales al máximo. Se descifra con el archivo de cabecera junto a la partida y se vuelve a cifrar
+
+Game screen: rupees, max hearts and stamina, Korok seeds, weapon, bow and shield durability and bonuses, armour upgrades and dyes, horse bonds, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version
+= Pantalla del juego: rupias, máximo de corazones y vigor, semillas kolog, durabilidad y bonificaciones de armas, arcos y escudos, mejoras y tintes de la ropa, vínculo de los caballos y las cantidades de materiales (con un botón de materiales al máximo hasta el límite de 999 del juego), comida y flechas por nombre. Partidas de Wii U y Switch de cualquier versión
+
+main.dat and Villager0\personal.dat, each with its header file beside it (title id 01006F8002326000)
+= main.dat y Villager0\personal.dat, cada uno con su archivo de cabecera al lado (ID de título 01006F8002326000)
+
+Game screen: money, bond fragments, difficulty and mode; every character's class, level, experience, skill points, stats, inherited skills and equipment; the convoy, items, ingots (with a Max crafting materials button), Emblem bonds, supports and bond rings
+= Pantalla del juego: dinero, fragmentos de vínculo, dificultad y modo; clase, nivel, experiencia, puntos de habilidad, atributos, habilidades heredadas y equipo de cada personaje; convoy, objetos, lingotes (con un botón de materiales al máximo), vínculos con Emblemas, apoyos y anillos de vínculo
+
+Auto or Manual0 (title id 0100A6301214E000)
+= Auto o Manual0 (ID de título 0100A6301214E000)
+
+Level {0} is too high for this class, which ends at level {1}
+= El nivel {0} es demasiado alto para esta clase, que termina en el nivel {1}
+
+By defeating a Klamber on a ship (1)
+= Derrotando a un Klamber en un barco (1)
+
+By defeating a Klamber on a ship (2)
+= Derrotando a un Klamber en un barco (2)
+
+Underwater near the island with palm trees (1)
+= Bajo el agua cerca de la isla con palmeras (1)
+
+Underwater near the island with palm trees (2)
+= Bajo el agua cerca de la isla con palmeras (2)
+
+By spraying the blue bird above the amphitheater (1)
+= Rociando al pájaro azul sobre el anfiteatro (1)
+
+By spraying the blue bird above the amphitheater (2)
+= Rociando al pájaro azul sobre el anfiteatro (2)
+
+Above a cloud in the Sand Bird level (1)
+= Sobre una nube en el nivel del pájaro de arena (1)
+
+Above a cloud in the Sand Bird level (2)
+= Sobre una nube en el nivel del pájaro de arena (2)
+
+Above a cloud in the Sand Bird level (3)
+= Sobre una nube en el nivel del pájaro de arena (3)
+
+Above a cloud in the Sand Bird level (4)
+= Sobre una nube en el nivel del pájaro de arena (4)
+
+Inside a basket near the entrance (1)
+= Dentro de una cesta cerca de la entrada (1)
+
+Inside a basket near the entrance (2)
+= Dentro de una cesta cerca de la entrada (2)
+
+Inside a basket near the entrance (3)
+= Dentro de una cesta cerca de la entrada (3)
+
+Inside a basket on the beach (1)
+= Dentro de una cesta en la playa (1)
+
+Inside a basket on the beach (2)
+= Dentro de una cesta en la playa (2)
+
+Inside a basket on the beach (3)
+= Dentro de una cesta en la playa (3)
+
+By eating a blue butterfly with Yoshi near the sunflowers (1)
+= Comiendo una mariposa azul con Yoshi cerca de los girasoles (1)
+
+By eating a blue butterfly with Yoshi near the sunflowers (2)
+= Comiendo una mariposa azul con Yoshi cerca de los girasoles (2)
+
+Given by a dirty Noki near the left pool (1)
+= Lo da un Noki sucio cerca de la piscina izquierda (1)
+
+Given by a dirty Noki near the left pool (2)
+= Lo da un Noki sucio cerca de la piscina izquierda (2)
+
+Given by a dirty Noki near the lawn chairs (1)
+= Lo da un Noki sucio cerca de las tumbonas (1)
+
+Given by a dirty Noki near the lawn chairs (2)
+= Lo da un Noki sucio cerca de las tumbonas (2)
+
+Hidden in one of the set of seven brown tiles on the left side (1)
+= Escondido en una de las siete baldosas marrones de la izquierda (1)
+
+Hidden in one of the set of seven brown tiles on the left side (2)
+= Escondido en una de las siete baldosas marrones de la izquierda (2)
+
+By spraying a vase in the ancient Noki king's tomb (1)
+= Rociando un jarrón en la tumba del antiguo rey Noki (1)
+
+By spraying a vase in the ancient Noki king's tomb (2)
+= Rociando un jarrón en la tumba del antiguo rey Noki (2)
+
+At the top of a pillar in the underwater city (1)
+= En lo alto de un pilar en la ciudad sumergida (1)
+
+At the top of a pillar in the underwater city (2)
+= En lo alto de un pilar en la ciudad sumergida (2)
+
+At the top of a pillar in the underwater city (3)
+= En lo alto de un pilar en la ciudad sumergida (3)
+
+At the top of a pillar in the underwater city (4)
+= En lo alto de un pilar en la ciudad sumergida (4)
+
+By cleaning a Pianta after the bridge (1)
+= Limpiando a un Pianta después del puente (1)
+
+By cleaning a Pianta after the bridge (2)
+= Limpiando a un Pianta después del puente (2)
+
+By cleaning a Pianta near the fruit tree (1)
+= Limpiando a un Pianta cerca del árbol frutal (1)
+
+By cleaning a Pianta near the fruit tree (2)
+= Limpiando a un Pianta cerca del árbol frutal (2)
+
+Inside a M on the floor near the golden mushroom (1)
+= Dentro de una M en el suelo cerca de la seta dorada (1)
+
+Inside a M on the floor near the golden mushroom (2)
+= Dentro de una M en el suelo cerca de la seta dorada (2)
+
+Around the last platform (1)
+= Alrededor de la última plataforma (1)
+
+Around the last platform (2)
+= Alrededor de la última plataforma (2)
+
+Around the last platform (3)
+= Alrededor de la última plataforma (3)
+
+Around the last platform (4)
+= Alrededor de la última plataforma (4)
+
+Around the last platform (5)
+= Alrededor de la última plataforma (5)
+
+Around the last platform (6)
+= Alrededor de la última plataforma (6)
+
+Around the last platform (7)
+= Alrededor de la última plataforma (7)
+
+Around the last platform (8)
+= Alrededor de la última plataforma (8)
+
+Around the last platform (9)
+= Alrededor de la última plataforma (9)
+
+Inside a vase (1)
+= Dentro de un jarrón (1)
+
+Inside a vase (2)
+= Dentro de un jarrón (2)
+
+Inside a vase (3)
+= Dentro de un jarrón (3)
+
+Inside a vase (4)
+= Dentro de un jarrón (4)
+
+Inside a chandelier (1)
+= Dentro de una araña de luces (1)
+
+Inside a chandelier (2)
+= Dentro de una araña de luces (2)
+
+Inside a drawer (1)
+= Dentro de un cajón (1)
+
+Inside a drawer (2)
+= Dentro de un cajón (2)
+
+Inside a cup (1)
+= Dentro de una taza (1)
+
+Inside a cup (2)
+= Dentro de una taza (2)
+
+Inside a chest (1)
+= Dentro de un cofre (1)
+
+Inside a chest (2)
+= Dentro de un cofre (2)
+
+Inside a chest (3)
+= Dentro de un cofre (3)
+
+Inside a chest (4)
+= Dentro de un cofre (4)
+
+Inside a chest (5)
+= Dentro de un cofre (5)
+
+Inside a chest (6)
+= Dentro de un cofre (6)
+
+Inside a chest (7)
+= Dentro de un cofre (7)
+
+By watering a plant (1)
+= Regando una planta (1)
+
+By watering a plant (2)
+= Regando una planta (2)
+
+By watering a plant (3)
+= Regando una planta (3)
+
+By watering a plant (4)
+= Regando una planta (4)
+
+By watering a plant (5)
+= Regando una planta (5)
+
+By watering a plant (6)
+= Regando una planta (6)
+
+By watering a plant (7)
+= Regando una planta (7)
+
+By watering a plant (8)
+= Regando una planta (8)
+
+By watering a plant (9)
+= Regando una planta (9)
+
+By watering a plant (10)
+= Regando una planta (10)
+
+By watering a plant (11)
+= Regando una planta (11)
+
+By watering a plant (12)
+= Regando una planta (12)
+
+By watering a plant (13)
+= Regando una planta (13)
+
+Inside a book (1)
+= Dentro de un libro (1)
+
+Inside a book (2)
+= Dentro de un libro (2)
+
+Gold Mouse captured (1)
+= Ratón dorado capturado (1)
+
+Gold Mouse captured (2)
+= Ratón dorado capturado (2)
+
+Inside a trophy (1)
+= Dentro de un trofeo (1)
+
+Inside a trophy (2)
+= Dentro de un trofeo (2)
+
+Inside a trophy (3)
+= Dentro de un trofeo (3)
+
+Inside a ceiling light (1)
+= Dentro de una lámpara de techo (1)
+
+Inside a ceiling light (2)
+= Dentro de una lámpara de techo (2)
+
+Inside a jar (1)
+= Dentro de un tarro (1)
+
+Inside a jar (2)
+= Dentro de un tarro (2)
+
+Inside a jar (3)
+= Dentro de un tarro (3)
+
+Inside a jar (4)
+= Dentro de un tarro (4)
+
+Inside a jar (5)
+= Dentro de un tarro (5)
+
+Inside a jar (6)
+= Dentro de un tarro (6)
+
+On a shelf (1)
+= En un estante (1)
+
+On a shelf (2)
+= En un estante (2)
+
+On a shelf (3)
+= En un estante (3)
+
+On a shelf (4)
+= En un estante (4)
+
+On a shelf (5)
+= En un estante (5)
+
+On a shelf (6)
+= En un estante (6)
+
+Inside a torch (1)
+= Dentro de una antorcha (1)
+
+Inside a torch (2)
+= Dentro de una antorcha (2)
+
+Darknut (1)
+= Darknut (1)
+
+Darknut (2)
+= Darknut (2)
+
+Wizzrobe (1)
+= Wizzrobe (1)
+
+Wizzrobe (2)
+= Wizzrobe (2)
+
+Postbox is wriggling (1)
+= El buzón se está moviendo (1)
+
+Postbox is wriggling (2)
+= El buzón se está moviendo (2)
+
+Postbox is wriggling (3)
+= El buzón se está moviendo (3)
+
+At the top of the gate (1)
+= En lo alto del portón (1)
+
+At the top of the gate (2)
+= En lo alto del portón (2)
+
+At the top of the gate (3)
+= En lo alto del portón (3)
+
+At the top of the gate (4)
+= En lo alto del portón (4)
+
+At the top of the gate (5)
+= En lo alto del portón (5)
+
+At the top of the gate (6)
+= En lo alto del portón (6)
+
+Near the Hall of Wealth (1)
+= Cerca del salón de la riqueza (1)
+
+Near the Hall of Wealth (2)
+= Cerca del salón de la riqueza (2)
+
+Next to Sam's bench (1)
+= Junto al banco de Sam (1)
+
+Next to Sam's bench (2)
+= Junto al banco de Sam (2)
+
+Next to Sam's bench (3)
+= Junto al banco de Sam (3)
+
+Next to the stairs (1)
+= Junto a las escaleras (1)
+
+Next to the stairs (2)
+= Junto a las escaleras (2)
+
+Next to the stairs (3)
+= Junto a las escaleras (3)
+
+Next to the stairs (4)
+= Junto a las escaleras (4)
+
+At the base of the stage (1)
+= En la base del escenario (1)
+
+At the base of the stage (2)
+= En la base del escenario (2)
+
+Next to a fireplace (1)
+= Junto a una chimenea (1)
+
+Next to a fireplace (2)
+= Junto a una chimenea (2)
+
+Next to a fireplace (3)
+= Junto a una chimenea (3)

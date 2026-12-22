@@ -100,3 +100,24 @@ pub fn sram_put(outer: &[u8], inner: &[u8], valid: fn(&[u8]) -> bool) -> Vec<u8>
 pub fn eeprom_size(d: &[u8]) -> bool {
     matches!(d.len(), 512 | 2048 | 296_960)
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// Two values with one name would hide one of them.
+    #[test]
+    fn every_value_has_its_own_name() {
+        let tables = [
+            bk::SLOT, bk::SWOP, bt::SLOT, dk::SLOT, dk::GLOBAL, galaxy::G1_PLAY, galaxy::G1_FLG1, galaxy::G1_VLE1, galaxy::G1_PCE1, galaxy::G1_GALA_MARIO,
+            galaxy::G1_GALA_LUIGI, galaxy::G2_PLAY, galaxy::G2_FLG1, galaxy::G2_VLE1, galaxy::G2_STF1, galaxy::G2_SSWM, galaxy::G2_GALA, lm::SLOT, lm::GLOBAL,
+            melee::SAVE, mm::SLOT, mm::SLOT_JP, oot::SLOT, pm::SAVE, smash64::SLOT, sms::SLOT, tmc::SLOT, tp::SLOT, ww::SLOT,
+        ];
+        let mut twice = vec![];
+        for t in tables {
+            let mut seen = std::collections::HashSet::new();
+            twice.extend(t.iter().map(|f| f.path).filter(|p| !seen.insert(*p)));
+        }
+        assert!(twice.is_empty(), "{twice:?}");
+    }
+}

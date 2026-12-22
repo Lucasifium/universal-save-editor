@@ -3123,6 +3123,88 @@ Aspects
 Newer additions
 = 新しめの追加分
 
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Kaycee's Modのデッキ
+
+Act 1
+= 第1幕
+
+Act 1 deck
+= 第1幕のデッキ
+
+Act 2 collection
+= 第2幕のコレクション
+
+Act 2 deck
+= 第2幕のデッキ
+
+Act 3
+= 第3幕
+
+Act 3 currency
+= 第3幕の通貨
+
+Act 3 deck
+= 第3幕のデッキ
+
+Add a sigil
+= 印を追加
+
+Add an item
+= アイテムを追加
+
+Added health
+= 追加した体力
+
+Added power
+= 追加した攻撃力
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= 追加した攻撃力、体力、印は、焚き火や生贄の石などでカードが得たものです。
+
+Added sigils
+= 追加した印
+
+Adds one of each card you don't have yet to the act 2 collection.
+= 第2幕のコレクションに、まだ持っていないカードを1枚ずつ追加します。
+
+Bounty
+= 賞金
+
+Cards
+= カード
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= ゲーム画面：第1～3幕とKaycee's Modのデッキ（カードは名前で選択）、カードに追加した攻撃力・体力・印、アイテム、通貨、ライフ、第2幕のカードコレクション
+
+Get every act 2 card
+= 第2幕のカードをすべて入手
+
+Pelts
+= 毛皮
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= デッキは20枚のままです。入れ替えたカードはコレクションにも追加されます。
+
+This card is in the act 2 deck.
+= このカードは第2幕のデッキに入っています。
+
+{0} cards
+= {0}枚
+
 # src/game_ui/noita.rs
 
 A full flask or pouch holds 1000.
@@ -15681,9 +15763,6 @@ e.g. Smithing
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat。セーブは編集のために復号され、保存時に再び暗号化されます。ギルは 9,999,999 まで、アイテムと素材は 99 まで。HP・物理・魔力は武器やアクセサリを除いたキャラクター自身の値です。
 
-Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
-= 所持している素材と触媒をすべて、ゲームの上限である 99 にします。アイテムと大切なものは変更しません。
-
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = セーブスロットフォルダ内の generalprogress.bepis。各武器バリアントは所持なら 1、未所持なら 0 です。レベルファイル（lvlNprogress.bepis）にはランクとシークレットが入っています。
 
@@ -19089,8 +19168,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = 先にエミュレーターを閉じてください。セーブは復号済みのsystem_data.binです。
 
-Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
-= 先にゲームまたはエミュレーターを閉じてください。武器、防具、キーアイテムは編集しません。アイテム名は英語で表示されます。
 
 Hinox defeated
 = 倒したヒノックス
@@ -19116,8 +19193,6 @@ Raises every material you already have (fruit, mushrooms, plants, fish, insects,
 Talus defeated
 = 倒したイシロック
 
-game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows.
-= Wii UまたはSwitch版のgame_data.sav(どのバージョンでも可)。ルピー、ハート、スタミナ、コログのみ、ボスの討伐数、素材・料理・矢の数量。
 
 Capacity
 = 容量
@@ -21324,9 +21399,6 @@ solid
 Abe
 = Abe
 
-Above a cloud in the Sand Bird level
-= 砂の鳥のステージの雲の上
-
 Above a fountain
 = 噴水の上
 
@@ -21378,9 +21450,6 @@ Armos
 Armos Knight
 = Armos Knight
 
-Around the last platform
-= 最後の足場の周り
-
 Aryll
 = Aryll
 
@@ -21389,9 +21458,6 @@ Astral path appeared
 
 At one end of the river
 = 川の片端
-
-At the base of the stage
-= ステージの下
 
 At the end of the Turbo Nozzle mini-game
 = ターボノズルのミニゲームの最後
@@ -21402,17 +21468,11 @@ At the end of the amphitheater path, between two walls
 At the end of the slide mini-game
 = スライダーのミニゲームの最後
 
-At the top of a pillar in the underwater city
-= 水中都市の柱の上
-
 At the top of a platform near the two clouds
 = 2つの雲の近くの足場の上
 
 At the top of a pole near the amphitheater
 = 円形劇場の近くのポールの上
-
-At the top of the gate
-= 門の上
 
 At the top of the highest platform of the swinging ships
 = バイキングの一番高い足場の上
@@ -21708,14 +21768,8 @@ Button moving wall pressed
 Button releasing Boos pressed
 = テレサを解き放つスイッチを押した
 
-By cleaning a Pianta after the bridge
-= 橋の先でモンテをきれいにする
-
 By cleaning a Pianta near the couple
 = カップルの近くのモンテをきれいにする
-
-By cleaning a Pianta near the fruit tree
-= 果物の木の近くのモンテをきれいにする
 
 By cleaning a Pianta near the giant tree
 = 大きな木の近くのモンテをきれいにする
@@ -21750,9 +21804,6 @@ By defeating Bowser
 By defeating a Blooper inside the yellow cage
 = 黄色いおりの中のゲッソーを倒す
 
-By defeating a Klamber on a ship
-= 船の上のKlamberを倒す
-
 By defeating a Pokey at the top of the windmill
 = 風車の上のサンボを倒す
 
@@ -21779,9 +21830,6 @@ By eating a blue butterfly with Yoshi
 
 By eating a blue butterfly with Yoshi near the pond
 = 池の近くでヨッシーで青いチョウを食べる
-
-By eating a blue butterfly with Yoshi near the sunflowers
-= ヒマワリの近くでヨッシーで青いチョウを食べる
 
 By eating bees with Yoshi
 = ヨッシーでハチを食べる
@@ -21831,14 +21879,8 @@ By spraying a torch in front of the hotel
 By spraying a torch in the casino
 = カジノのたいまつに水をかける
 
-By spraying a vase in the ancient Noki king's tomb
-= 古代マーレの王の墓のつぼに水をかける
-
 By spraying a windmill near the 3 bells
 = 3つの鐘の近くの風車に水をかける
-
-By spraying the blue bird above the amphitheater
-= 円形劇場の上の青い鳥に水をかける
 
 By spraying the blue bird at the entrance
 = 入口の青い鳥に水をかける
@@ -21941,9 +21983,6 @@ Crab
 
 Dampa the Sailor
 = Dampa the Sailor
-
-Darknut
-= Darknut
 
 David, Jr.
 = David, Jr.
@@ -22329,12 +22368,6 @@ Garrickson
 Gillian
 = Gillian
 
-Given by a dirty Noki near the lawn chairs
-= デッキチェアの近くの汚れたマーレからもらう
-
-Given by a dirty Noki near the left pool
-= 左のプール近くの汚れたマーレからもらう
-
 Given by a dirty Pianta
 = 汚れたモンテからもらう
 
@@ -22448,9 +22481,6 @@ Hidden in a wall near a climbable ledge above the second vase
 
 Hidden in a wall near a climbable ledge near the second vase
 = 2つ目のつぼの近く、よじ登れる足場の壁の中
-
-Hidden in one of the set of seven brown tiles on the left side
-= 左側の茶色いタイル7枚のどれかに隠れている
 
 Hidden in one of the set of two alcoves on the very left side
 = 一番左の2つのくぼみのどちらかに隠れている
@@ -22596,9 +22626,6 @@ Inside a M on the ceiling below the village
 Inside a M on the floor near the Ricco Tower
 = リコタワー近くの床のMの中
 
-Inside a M on the floor near the golden mushroom
-= 金色のキノコ近くの床のMの中
-
 Inside a M on the floor of a ship
 = 船の床のMの中
 
@@ -22698,12 +22725,6 @@ Inside a ◯ on the side of the Ferris wheel axe
 Inside a ◯ on the towers building
 = 塔の建物の◯の中
 
-Inside a basket near the entrance
-= 入口近くのかごの中
-
-Inside a basket on the beach
-= 浜辺のかごの中
-
 Inside a blue shine outline near the cannon
 = 大砲近くの青いシャインの輪郭の中
 
@@ -22712,9 +22733,6 @@ Inside a blue shine outline near the sunflowers
 
 Inside a blue shine outline on the wall near the Ricco Tower
 = リコタワー近くの壁の青いシャインの輪郭の中
-
-Inside a book
-= 本の中
 
 Inside a bookshelf
 = 本棚の中
@@ -22746,9 +22764,6 @@ Inside a crate near the Ricco Tower
 Inside a cubboard
 = 戸棚の中
 
-Inside a cup
-= カップの中
-
 Inside a cupboard
 = 戸棚の中
 
@@ -22760,9 +22775,6 @@ Inside a green cage near the swinging ships
 
 Inside a gutter
 = 雨どいの中
-
-Inside a jar
-= びんの中
 
 Inside a oven
 = オーブンの中
@@ -22784,15 +22796,6 @@ Inside a shine drawing in the sand near the lighthouse
 
 Inside a statue
 = 像の中
-
-Inside a torch
-= たいまつの中
-
-Inside a trophy
-= トロフィーの中
-
-Inside a vase
-= つぼの中
 
 Inside a wardrobe
 = タンスの中
@@ -23430,29 +23433,17 @@ Nayru's Pearl
 Near Chu Jelly Juice Shop
 = Near Chu Jelly Juice Shop
 
-Near the Hall of Wealth
-= 富の広間の近く
-
 New Game +
 = New Game +
 
-Next to Sam's bench
-= サムのベンチの横
-
 Next to a bookshelf
 = 本棚の横
-
-Next to a fireplace
-= 暖炉の横
 
 Next to the counter
 = カウンターの横
 
 Next to the door
 = 扉の横
-
-Next to the stairs
-= 階段の横
 
 Niko
 = Niko
@@ -23489,9 +23480,6 @@ On a ledge near the towers building
 
 On a platform at the top of a palm tree
 = ヤシの木の上の足場
-
-On a shelf
-= 棚の上
 
 On a table
 = テーブルの上
@@ -25557,9 +25545,6 @@ Underwater following a school of blue fish
 Underwater following a school of red fish
 = 水中、赤い魚の群れを追う
 
-Underwater near the island with palm trees
-= 水中、ヤシの木の島の近く
-
 Underwater near the wooden planks in the river
 = 水中、川の木の板の近く
 
@@ -25610,9 +25595,6 @@ Windfall Island: Received from Mila
 
 Windfall's Gang of Boys, The Killer Bees
 = Windfall's Gang of Boys, The Killer Bees
-
-Wizzrobe
-= Wizzrobe
 
 Yoshi unlocked
 = ヨッシーを解放済み
@@ -28081,9 +28063,6 @@ Zeni
 
 Cabin
 = 小屋
-
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption の SaveFile.gwsave。セーブ内のキーなしの値は仮の名前で表示され、元のまま書き戻されます。先にゲームを閉じ、コピーを残してください。
 
 Act 1 currency
 = 第1幕の通貨
@@ -30787,9 +30766,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = ゲーム画面: アカウントのレベルと経験値、ランク、難易度、すべてのクラスと武器のレベルと経験値。ゲームはセーブの全バイトを 1 小さい値で書き込みますが、これは元に戻して再度適用されます。残り (コスメティック、Mod、チャレンジのカウンター) はツリー編集で開きます。公開セーブで確認済みですが
 
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= ゲーム画面: 第 1 幕の通貨とライフ、第 2 幕のゴールドと開封したパック数、プレイ時間。セーブの名前のない値は仮の名前で表示され、元のまま書き戻されます。公開セーブで確認済みですが
-
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = ゲーム画面: 反物質、無限ポイント、永遠ポイント、リアリティマシン、およびその背後にあるカウンター (銀河、ブースト、レプリカンティ、膨張、パークポイント)。Options > Saving > Export save as file (PC とモバイル形式) で出力されたテキストを開きます。公開サンプルのセーブで確認済みですが
 
@@ -31089,9 +31065,6 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves
 = ゲーム画面: ギル、ストーリーの進行状況と Triple Triad の記録、パーティの経験値、HP、ステータスボーナス、ストックしているすべての魔法、ガーディアンフォース (経験値、HP、入手状況)、198 個すべてのバッグスロット、各 Triple Triad カードの枚数。セーブの CRC は書き直されます。公開セーブで確認済みですが
-
-Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves
-= ゲーム画面: ギル、各メンバーの CP・HP・物理・魔力、アイテムと素材の所持数（素材を最大にするボタン付き）。セーブは復号して編集し、チェックサムを書き直して再び暗号化します。公開セーブで確認済みですが
 
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves
 = ゲーム画面: ゴールドとコイン、各パーティメンバーのレベル、経験値、HP、MP、SP、能力値、装備、状態異常、すべてのアイテム、武器、防具、アクセサリー、マナの卵、貴重品のストック。公開セーブで確認済みですが
@@ -31423,8 +31396,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
 = ゲーム画面: ロザリオ、殻の破片、マスク、絹、針、アビリティ、紋章、道具、アイテム。復号して開き、保存時に再び暗号化します。
 
-Game screen: rupees, monster parts, max hearts and stamina, Korok seeds, boss counts, play time, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version. Checked on a public save
-= ゲーム画面: ルピー、モンスターの素材、最大ハートとスタミナ、コログの実、ボスの討伐数、プレイ時間、素材の数 (ゲームの上限 999 まで増やす「クラフト素材を最大に」ボタン付き)、料理と矢 (名前付き)。ゲームバージョンを問わず Wii U と Switch のセーブに対応。公開セーブで確認済みですが
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save
 = ゲーム画面: スコア、ライフ、レベル、体力、マナ、4 つのステータス、使用可能なポイント、すべての武器の弾薬。公開セーブで確認済みですが
@@ -42930,6 +42901,15 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
+= 持っていない装備はレベルを選ぶと追加されます。同じ種類を複数持っている場合は、一番良いものが表示されます。
+
+Abilities of roles this character doesn't have yet are left out.
+= このキャラクターがまだ持っていないロールのアビリティは表示されません。
+
+Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.
+= すべての素材と触媒をゲームの上限である 99 にし、持っていないものは追加します。アイテムと大切なものは変更しません。
+
 A save slot of KHBbSFM_WW.png (PC).
 = KHBbSFM_WW.png のセーブスロット1つ（PC）。
 
@@ -45521,3 +45501,579 @@ To add an item you don't have, type its name in the filter and set how many you 
 
 Pokédex
 = ポケモン図鑑
+
+Afternoon
+= 午後
+
+Morning
+= 午前
+
+Airport colour
+= 飛行場の色
+
+Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.
+= Animal Crossing: New Horizons のセーブ: 隣のヘッダーファイルで復号し、保存時に再び暗号化します。2つのファイルは一緒に置いてください。
+
+This Animal Crossing: New Horizons save is from a newer version of the game than the editor knows, so it isn't opened.
+= この Animal Crossing: New Horizons のセーブは、エディターが対応するものより新しいバージョンのゲームのものなので開きません。
+
+This looks like an Animal Crossing: New Horizons save, but the header file that opens it is missing or belongs to another save. Open main.dat with mainHeader.dat beside it, or personal.dat with personalHeader.dat beside it.
+= Animal Crossing: New Horizons のセーブのようですが、開くためのヘッダーファイルがないか、別のセーブのものです。main.dat は mainHeader.dat と、personal.dat は personalHeader.dat と同じ場所に置いて開いてください。
+
+Bells carried
+= 所持金（ベル）
+
+Bells in the bank
+= 預金（ベル）
+
+Nook Miles
+= たぬきマイル
+
+Hotel tickets
+= ホテルチケット
+
+Bond (%)
+= なつき度 (%)
+
+Catchphrase
+= 口ぐせ
+
+Choose an item for this slot before its count
+= 個数より先に、この枠のアイテムを選んでください
+
+Close the game first. Keep the header file (mainHeader.dat) beside this one: the save can't be read without it. Money, pockets, storage and recipes are in each resident's personal.dat, in the Villager0 to Villager7 folders.
+= 先にゲームを終了してください。ヘッダーファイル (mainHeader.dat) はこのファイルの隣に置いたままにしてください。ないとセーブを読めません。お金、ポケット、収納、レシピは、Villager0 から Villager7 のフォルダーにある各住民の personal.dat に入っています。
+
+Close the game first. Keep the header file (personalHeader.dat) beside this one: the save can't be read without it. Wrapped items are shown but not changed, and a changed item starts in its standard colour.
+= 先にゲームを終了してください。ヘッダーファイル (personalHeader.dat) はこのファイルの隣に置いたままにしてください。ないとセーブを読めません。ラッピングされたアイテムは表示だけで変更できません。変更したアイテムは標準の色になります。
+
+Close the game or emulator first. Key items and the map are not edited. Item names show in English.
+= 先にゲームかエミュレーターを終了してください。だいじなものとマップは編集しません。アイテム名は英語で表示されます。
+
+Critical hit up plus
+= 会心率アップ（強）
+
+Daisy Mae's price
+= ウリの販売価格
+
+Extra pockets
+= 追加のポケット
+
+Pockets
+= ポケット
+
+Fills the first stack you have of each crafting material to 30, the most one slot holds. Materials you have none of are left alone.
+= 持っている各素材の最初のスタックを、1枠の上限である30にします。持っていない素材はそのままです。
+
+Five-shot burst
+= 5連射
+
+Five-shot burst plus
+= 5連射（強）
+
+Handed in
+= 渡した数
+
+Hemisphere
+= 半球
+
+Houses
+= 家
+
+Known
+= 習得済み
+
+Long throw
+= 遠投
+
+Long throw plus
+= 遠投（強）
+
+Moving out
+= 引っ越し
+
+Native flower
+= 島の花
+
+Native fruit
+= 島の特産フルーツ
+
+Quick shot plus
+= 速射（強）
+
+Resident
+= 住民
+
+Shield guard up
+= ガード性能アップ
+
+Shield guard up plus
+= ガード性能アップ（強）
+
+Shield surf up
+= 盾サーフィン性能アップ
+
+Shield surf up plus
+= 盾サーフィン性能アップ（強）
+
+Turnip prices
+= カブ価
+
+Villagers
+= どうぶつの住民
+
+game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows.
+= Wii U 版または Switch 版の game_data.sav（全バージョン）。ルピー、ハート、がんばり、武器、弓、盾、防具、馬、素材・料理・矢の数。
+
+main.dat: the island, turnip prices, villagers and house loans. Each resident's money and items are in personal.dat in their Villager folder.
+= main.dat: 島、カブ価、どうぶつの住民、家のローン。各住民のお金とアイテムは、それぞれの Villager フォルダーの personal.dat にあります。
+
+personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, storage, recipes and reactions. The island itself is in main.dat.
+= Villager フォルダーの personal.dat: 住民1人分のベル、たぬきマイル、ポケット、収納、レシピ、リアクション。島そのものは main.dat にあります。
+
+{0}: one slot holds {1} at most
+= {0}: 1枠に入るのは{1}個までです
+
+Auto or Manual save files from the Switch game: money, every character's class, level, stats, equipment and skills, the convoy, items, bonds and supports.
+= Switch版のAutoまたはManualセーブファイル：所持金、各キャラクターの兵種、レベル、能力値、装備、スキル、輸送隊、アイテム、絆、支援。
+
+Bond fragments
+= 絆のかけら
+
+Bond rings
+= 絆の指輪
+
+Close the game or emulator first. A new class starts at its first level, as in the game, unless you set the level too. Names show in English.
+= 先にゲームまたはエミュレーターを閉じてください。兵種を変えると、レベルも指定しない限り、ゲームと同じく最初のレベルから始まります。名前は英語で表示されます。
+
+Convoy
+= 輸送隊
+
+Copies
+= 所持数
+
+Emblem bonds
+= 紋章士との絆
+
+Forge level
+= 錬成レベル
+
+Ingots
+= インゴット
+
+Inherited skill 1
+= 継承スキル1
+
+Inherited skill 2
+= 継承スキル2
+
+Sets iron, steel and silver ingots to 9999, the most the game keeps.
+= 鉄、鋼、銀のインゴットをゲームの上限である9999にします。
+
+Supports
+= 支援
+
+Unit
+= ユニット
+
+Uses
+= 使用回数
+
+With
+= 相手
+
+{0}: this character already knows a stronger version
+= {0}：このキャラクターはより強いものを習得済みです
+
+Game screens: Bells, Nook Miles, pockets, storage, recipes, reactions, turnip prices, villager friendship, house loans and the island's fruit, flower, airport colour and hemisphere, with a Max crafting materials button. Decrypted with the header file beside the save and encrypted again
+= ゲーム画面：ベル、マイル、ポケット、収納、DIYレシピ、リアクション、カブ価、住民との仲良し度、家のローン、島の果物・花・飛行場の色・半球。素材を最大にするボタン付き。セーブの横にあるヘッダーファイルで復号し、再び暗号化します
+
+Game screen: rupees, max hearts and stamina, Korok seeds, weapon, bow and shield durability and bonuses, armour upgrades and dyes, horse bonds, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version
+= ゲーム画面：ルピー、ハートとがんばりの最大値、コログのミ、武器・弓・盾の耐久度とボーナス、防具の強化と染色、馬のなつき度、素材（ゲームの上限999にするボタン付き）・料理・矢の数を名前付きで表示。Wii U版とSwitch版、全バージョンのセーブに対応
+
+main.dat and Villager0\personal.dat, each with its header file beside it (title id 01006F8002326000)
+= main.dat と Villager0\personal.dat、それぞれヘッダーファイルを横に置く（タイトルID 01006F8002326000）
+
+Game screen: money, bond fragments, difficulty and mode; every character's class, level, experience, skill points, stats, inherited skills and equipment; the convoy, items, ingots (with a Max crafting materials button), Emblem bonds, supports and bond rings
+= ゲーム画面：所持金、絆のかけら、難易度、モード。各キャラクターの兵種、レベル、経験値、SP、能力値、継承スキル、装備。輸送隊、アイテム、インゴット（最大にするボタン付き）、紋章士との絆、支援、絆の指輪
+
+Auto or Manual0 (title id 0100A6301214E000)
+= Auto または Manual0（タイトルID 0100A6301214E000）
+
+Level {0} is too high for this class, which ends at level {1}
+= この兵種はレベル{1}までなので、レベル{0}にはできません
+
+By defeating a Klamber on a ship (1)
+= 船の上のKlamberを倒す (1)
+
+By defeating a Klamber on a ship (2)
+= 船の上のKlamberを倒す (2)
+
+Underwater near the island with palm trees (1)
+= 水中、ヤシの木の島の近く (1)
+
+Underwater near the island with palm trees (2)
+= 水中、ヤシの木の島の近く (2)
+
+By spraying the blue bird above the amphitheater (1)
+= 円形劇場の上の青い鳥に水をかける (1)
+
+By spraying the blue bird above the amphitheater (2)
+= 円形劇場の上の青い鳥に水をかける (2)
+
+Above a cloud in the Sand Bird level (1)
+= 砂の鳥のステージの雲の上 (1)
+
+Above a cloud in the Sand Bird level (2)
+= 砂の鳥のステージの雲の上 (2)
+
+Above a cloud in the Sand Bird level (3)
+= 砂の鳥のステージの雲の上 (3)
+
+Above a cloud in the Sand Bird level (4)
+= 砂の鳥のステージの雲の上 (4)
+
+Inside a basket near the entrance (1)
+= 入口近くのかごの中 (1)
+
+Inside a basket near the entrance (2)
+= 入口近くのかごの中 (2)
+
+Inside a basket near the entrance (3)
+= 入口近くのかごの中 (3)
+
+Inside a basket on the beach (1)
+= 浜辺のかごの中 (1)
+
+Inside a basket on the beach (2)
+= 浜辺のかごの中 (2)
+
+Inside a basket on the beach (3)
+= 浜辺のかごの中 (3)
+
+By eating a blue butterfly with Yoshi near the sunflowers (1)
+= ヒマワリの近くでヨッシーで青いチョウを食べる (1)
+
+By eating a blue butterfly with Yoshi near the sunflowers (2)
+= ヒマワリの近くでヨッシーで青いチョウを食べる (2)
+
+Given by a dirty Noki near the left pool (1)
+= 左のプール近くの汚れたマーレからもらう (1)
+
+Given by a dirty Noki near the left pool (2)
+= 左のプール近くの汚れたマーレからもらう (2)
+
+Given by a dirty Noki near the lawn chairs (1)
+= デッキチェアの近くの汚れたマーレからもらう (1)
+
+Given by a dirty Noki near the lawn chairs (2)
+= デッキチェアの近くの汚れたマーレからもらう (2)
+
+Hidden in one of the set of seven brown tiles on the left side (1)
+= 左側の茶色いタイル7枚のどれかに隠れている (1)
+
+Hidden in one of the set of seven brown tiles on the left side (2)
+= 左側の茶色いタイル7枚のどれかに隠れている (2)
+
+By spraying a vase in the ancient Noki king's tomb (1)
+= 古代マーレの王の墓のつぼに水をかける (1)
+
+By spraying a vase in the ancient Noki king's tomb (2)
+= 古代マーレの王の墓のつぼに水をかける (2)
+
+At the top of a pillar in the underwater city (1)
+= 水中都市の柱の上 (1)
+
+At the top of a pillar in the underwater city (2)
+= 水中都市の柱の上 (2)
+
+At the top of a pillar in the underwater city (3)
+= 水中都市の柱の上 (3)
+
+At the top of a pillar in the underwater city (4)
+= 水中都市の柱の上 (4)
+
+By cleaning a Pianta after the bridge (1)
+= 橋の先でモンテをきれいにする (1)
+
+By cleaning a Pianta after the bridge (2)
+= 橋の先でモンテをきれいにする (2)
+
+By cleaning a Pianta near the fruit tree (1)
+= 果物の木の近くのモンテをきれいにする (1)
+
+By cleaning a Pianta near the fruit tree (2)
+= 果物の木の近くのモンテをきれいにする (2)
+
+Inside a M on the floor near the golden mushroom (1)
+= 金色のキノコ近くの床のMの中 (1)
+
+Inside a M on the floor near the golden mushroom (2)
+= 金色のキノコ近くの床のMの中 (2)
+
+Around the last platform (1)
+= 最後の足場の周り (1)
+
+Around the last platform (2)
+= 最後の足場の周り (2)
+
+Around the last platform (3)
+= 最後の足場の周り (3)
+
+Around the last platform (4)
+= 最後の足場の周り (4)
+
+Around the last platform (5)
+= 最後の足場の周り (5)
+
+Around the last platform (6)
+= 最後の足場の周り (6)
+
+Around the last platform (7)
+= 最後の足場の周り (7)
+
+Around the last platform (8)
+= 最後の足場の周り (8)
+
+Around the last platform (9)
+= 最後の足場の周り (9)
+
+Inside a vase (1)
+= つぼの中 (1)
+
+Inside a vase (2)
+= つぼの中 (2)
+
+Inside a vase (3)
+= つぼの中 (3)
+
+Inside a vase (4)
+= つぼの中 (4)
+
+Inside a chandelier (1)
+= シャンデリアの中 (1)
+
+Inside a chandelier (2)
+= シャンデリアの中 (2)
+
+Inside a drawer (1)
+= 引き出しの中 (1)
+
+Inside a drawer (2)
+= 引き出しの中 (2)
+
+Inside a cup (1)
+= カップの中 (1)
+
+Inside a cup (2)
+= カップの中 (2)
+
+Inside a chest (1)
+= 宝箱の中 (1)
+
+Inside a chest (2)
+= 宝箱の中 (2)
+
+Inside a chest (3)
+= 宝箱の中 (3)
+
+Inside a chest (4)
+= 宝箱の中 (4)
+
+Inside a chest (5)
+= 宝箱の中 (5)
+
+Inside a chest (6)
+= 宝箱の中 (6)
+
+Inside a chest (7)
+= 宝箱の中 (7)
+
+By watering a plant (1)
+= 植物に水をやる (1)
+
+By watering a plant (2)
+= 植物に水をやる (2)
+
+By watering a plant (3)
+= 植物に水をやる (3)
+
+By watering a plant (4)
+= 植物に水をやる (4)
+
+By watering a plant (5)
+= 植物に水をやる (5)
+
+By watering a plant (6)
+= 植物に水をやる (6)
+
+By watering a plant (7)
+= 植物に水をやる (7)
+
+By watering a plant (8)
+= 植物に水をやる (8)
+
+By watering a plant (9)
+= 植物に水をやる (9)
+
+By watering a plant (10)
+= 植物に水をやる (10)
+
+By watering a plant (11)
+= 植物に水をやる (11)
+
+By watering a plant (12)
+= 植物に水をやる (12)
+
+By watering a plant (13)
+= 植物に水をやる (13)
+
+Inside a book (1)
+= 本の中 (1)
+
+Inside a book (2)
+= 本の中 (2)
+
+Gold Mouse captured (1)
+= 金のネズミを捕まえた (1)
+
+Gold Mouse captured (2)
+= 金のネズミを捕まえた (2)
+
+Inside a trophy (1)
+= トロフィーの中 (1)
+
+Inside a trophy (2)
+= トロフィーの中 (2)
+
+Inside a trophy (3)
+= トロフィーの中 (3)
+
+Inside a ceiling light (1)
+= 天井の照明の中 (1)
+
+Inside a ceiling light (2)
+= 天井の照明の中 (2)
+
+Inside a jar (1)
+= びんの中 (1)
+
+Inside a jar (2)
+= びんの中 (2)
+
+Inside a jar (3)
+= びんの中 (3)
+
+Inside a jar (4)
+= びんの中 (4)
+
+Inside a jar (5)
+= びんの中 (5)
+
+Inside a jar (6)
+= びんの中 (6)
+
+On a shelf (1)
+= 棚の上 (1)
+
+On a shelf (2)
+= 棚の上 (2)
+
+On a shelf (3)
+= 棚の上 (3)
+
+On a shelf (4)
+= 棚の上 (4)
+
+On a shelf (5)
+= 棚の上 (5)
+
+On a shelf (6)
+= 棚の上 (6)
+
+Inside a torch (1)
+= たいまつの中 (1)
+
+Inside a torch (2)
+= たいまつの中 (2)
+
+Darknut (1)
+= Darknut (1)
+
+Darknut (2)
+= Darknut (2)
+
+Wizzrobe (1)
+= Wizzrobe (1)
+
+Wizzrobe (2)
+= Wizzrobe (2)
+
+Postbox is wriggling (1)
+= ポストが揺れている (1)
+
+Postbox is wriggling (2)
+= ポストが揺れている (2)
+
+Postbox is wriggling (3)
+= ポストが揺れている (3)
+
+At the top of the gate (1)
+= 門の上 (1)
+
+At the top of the gate (2)
+= 門の上 (2)
+
+At the top of the gate (3)
+= 門の上 (3)
+
+At the top of the gate (4)
+= 門の上 (4)
+
+At the top of the gate (5)
+= 門の上 (5)
+
+At the top of the gate (6)
+= 門の上 (6)
+
+Near the Hall of Wealth (1)
+= 富の広間の近く (1)
+
+Near the Hall of Wealth (2)
+= 富の広間の近く (2)
+
+Next to Sam's bench (1)
+= サムのベンチの横 (1)
+
+Next to Sam's bench (2)
+= サムのベンチの横 (2)
+
+Next to Sam's bench (3)
+= サムのベンチの横 (3)
+
+Next to the stairs (1)
+= 階段の横 (1)
+
+Next to the stairs (2)
+= 階段の横 (2)
+
+Next to the stairs (3)
+= 階段の横 (3)
+
+Next to the stairs (4)
+= 階段の横 (4)
+
+At the base of the stage (1)
+= ステージの下 (1)
+
+At the base of the stage (2)
+= ステージの下 (2)
+
+Next to a fireplace (1)
+= 暖炉の横 (1)
+
+Next to a fireplace (2)
+= 暖炉の横 (2)
+
+Next to a fireplace (3)
+= 暖炉の横 (3)
