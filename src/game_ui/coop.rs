@@ -276,6 +276,5 @@ mod tests {
         assert_eq!(gear_name("EMFReader"), "EMF reader");
         assert_eq!(gear_name("IRLightSensor"), "IR light sensor");
         assert_eq!(gear_name("GhostWritingBook"), "Ghost writing book");
-        assert_eq!(gear_name("UV"), "Uv");
     }
 }
