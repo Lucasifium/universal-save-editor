@@ -7168,9 +7168,6 @@ Counters the game keeps for this player (captures, dungeons, effigies). Level an
 Country
 = Страна
 
-Counts only; weapons and picto sit in the list at their owned count.
-= Только количество; оружие и picto находятся в списке с имеющимся количеством.
-
 Courage
 = Отвага
 
@@ -7742,9 +7739,6 @@ Each stack of these the colony has on the map, with its position. A stack can't 
 
 Each upgrade level is its own entry.
 = Каждый уровень улучшения — отдельная запись.
-
-Each weapon you own and the level it has been upgraded to.
-= Каждое оружие, которым вы владеете, и уровень, до которого оно улучшено.
 
 Earned in all
 = Всего получено
@@ -13619,9 +13613,6 @@ Weaken minions
 
 Weapon elements (fusion materials you own)
 = Элементы оружия (имеющиеся у вас материалы слияния)
-
-Weapon levels
-= Уровни оружия
 
 Weapon parts
 = Детали оружия
@@ -41068,6 +41059,42 @@ Magic and abilities
 
 Learn all magic
 = Выучить всю магию
+
+Pictos
+= Пиктос
+
+Hairstyles
+= Причёски
+
+Get all pictos
+= Получить все пиктос
+
+Adds every picto you don't have, at level 1.
+= Добавляет на уровне 1 все пиктос, которых у вас нет.
+
+Learn all pictos you have
+= Изучить все свои пиктос
+
+Marks the Lumina of each picto you have as learned.
+= Отмечает люмину каждого вашего пиктос как изученную.
+
+Pick a level for a picto you don't have to add it. A learned picto can be used as a Lumina by everyone.
+= Чтобы добавить пиктос, которого у вас нет, выберите его уровень. Изученный пиктос все могут использовать как люмину.
+
+Adds every weapon in the open tab that you don't have, at level 1.
+= Добавляет на уровне 1 всё оружие из открытой вкладки, которого у вас нет.
+
+Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
+= Чтобы добавить оружие, которого у вас нет, выберите его уровень. Высший уровень оружия: {0}.
+
+Only the ones you don't have yet are listed.
+= Показаны только те, которых у вас ещё нет.
+
+Get all outfits
+= Получить все наряды
+
+Get all hairstyles
+= Получить все причёски
 
 Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
 = Деньги, CP, предметы, оружие и снаряжение Кирю и Мадзимы, детали Pocket Circuit, материалы для изготовления, хостес, выручка предприятий и сложность.

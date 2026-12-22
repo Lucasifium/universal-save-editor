@@ -7166,9 +7166,6 @@ Counters the game keeps for this player (captures, dungeons, effigies). Level an
 Country
 = 国
 
-Counts only; weapons and picto sit in the list at their owned count.
-= 数のみ。武器とピクトは所持数でリストに並びます。
-
 Courage
 = 勇気
 
@@ -7708,9 +7705,6 @@ Each stack of these the colony has on the map, with its position. A stack can't 
 
 Each upgrade level is its own entry.
 = 各強化レベルは個別の項目です。
-
-Each weapon you own and the level it has been upgraded to.
-= 所持している各武器と、その強化レベル。
 
 Earned in all
 = 獲得総数
@@ -13614,9 +13608,6 @@ Weaken minions
 
 Weapon elements (fusion materials you own)
 = 武器エレメント（所持している融合素材）
-
-Weapon levels
-= 武器レベル
 
 Weapon parts
 = 武器パーツ
@@ -41058,6 +41049,42 @@ Magic and abilities
 
 Learn all magic
 = 魔法をすべて習得
+
+Pictos
+= ピクトス
+
+Hairstyles
+= 髪型
+
+Get all pictos
+= すべてのピクトスを入手
+
+Adds every picto you don't have, at level 1.
+= 持っていないピクトスをすべてレベル1で追加します。
+
+Learn all pictos you have
+= 所持ピクトスをすべて習得
+
+Marks the Lumina of each picto you have as learned.
+= 所持している各ピクトスのルミナを習得済みにします。
+
+Pick a level for a picto you don't have to add it. A learned picto can be used as a Lumina by everyone.
+= 持っていないピクトスはレベルを選ぶと追加されます。習得したピクトスは全員がルミナとして使えます。
+
+Adds every weapon in the open tab that you don't have, at level 1.
+= 開いているタブの持っていない武器をすべてレベル1で追加します。
+
+Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
+= 持っていない武器はレベルを選ぶと追加されます。武器の最大レベルは{0}です。
+
+Only the ones you don't have yet are listed.
+= まだ持っていないものだけを表示しています。
+
+Get all outfits
+= すべての衣装を入手
+
+Get all hairstyles
+= すべての髪型を入手
 
 Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
 = 桐生と真島の所持金、CP、アイテム、武器、防具、ポケサーのパーツ、素材、キャスト、事業の売上、難易度。

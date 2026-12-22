@@ -7168,9 +7168,6 @@ Counters the game keeps for this player (captures, dungeons, effigies). Level an
 Country
 = País
 
-Counts only; weapons and picto sit in the list at their owned count.
-= Apenas quantidades; armas e pictos ficam na lista com a quantidade possuída.
-
 Courage
 = Coragem
 
@@ -7710,9 +7707,6 @@ Each stack of these the colony has on the map, with its position. A stack can't 
 
 Each upgrade level is its own entry.
 = Cada nível de melhoria é uma entrada própria.
-
-Each weapon you own and the level it has been upgraded to.
-= Cada arma que você possui e o nível ao qual foi melhorada.
 
 Earned in all
 = Total ganho
@@ -13682,9 +13676,6 @@ Weaken minions
 
 Weapon elements (fusion materials you own)
 = Elementos de arma (materiais de fusão que você tem)
-
-Weapon levels
-= Níveis das armas
 
 Weapon parts
 = Peças de arma
@@ -41070,6 +41061,42 @@ Magic and abilities
 
 Learn all magic
 = Aprender todas as magias
+
+Pictos
+= Pictos
+
+Hairstyles
+= Penteados
+
+Get all pictos
+= Obter todos os pictos
+
+Adds every picto you don't have, at level 1.
+= Adiciona no nível 1 todos os pictos que você não tem.
+
+Learn all pictos you have
+= Aprender todos os seus pictos
+
+Marks the Lumina of each picto you have as learned.
+= Marca como aprendida a Lumina de cada picto que você tem.
+
+Pick a level for a picto you don't have to add it. A learned picto can be used as a Lumina by everyone.
+= Escolha um nível para um picto que você não tem para adicioná-lo. Um picto aprendido pode ser usado por todos como Lumina.
+
+Adds every weapon in the open tab that you don't have, at level 1.
+= Adiciona no nível 1 todas as armas da aba aberta que você não tem.
+
+Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
+= Escolha um nível para uma arma que você não tem para adicioná-la. As armas vão até o nível {0}.
+
+Only the ones you don't have yet are listed.
+= Só aparecem os que você ainda não tem.
+
+Get all outfits
+= Obter todos os trajes
+
+Get all hairstyles
+= Obter todos os penteados
 
 Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
 = Dinheiro, CP, itens, armas e equipamento de Kiryu e Majima, peças do Pocket Circuit, materiais de criação, hostesses, ganhos dos negócios e a dificuldade.

@@ -290,7 +290,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [wl3 (Wasteland 3 save re-packing: header sizes; facts, no code)](https://github.com/xeus2001/wl3) | xeus2001 | MIT |
 | [w3se (Wasteland 3 save paths for money, attributes and items)](https://github.com/stolinator/w3se) | stolinator | facts only (file layouts, ids and names), credited |
 | [wasteland-3-save-editor (Wasteland 3 skill numbers)](https://github.com/consolelogreece/wasteland-3-save-editor) | R | MIT |
-| [CO-E33 Save Editor (Clair Obscur: Expedition 33 attribute order)](https://github.com/Infarctus/CO-E33_Save_editor) | Infarctus | GPL-3.0 |
+| [CO-E33 Save Editor (Clair Obscur: Expedition 33 attribute order, ids and names)](https://github.com/Infarctus/CO-E33_Save_editor) | Infarctus | GPL-3.0 |
 | [LibLZF (the LZF stream format; the editor has its own implementation)](http://software.schmorp.de/pkg/liblzf.html) | Marc Alexander Lehmann | facts only (format), credited |
 | [Nautilus (Subnautica item class ids)](https://github.com/SubnauticaModding/Nautilus) | Subnautica Modding | GPL-3.0; ids only |
 | [Subnautica_Autosplitter (Subnautica blueprint numbers)](https://github.com/Sprinter31/Subnautica_Autosplitter) | Sprinter31 | facts only (ids), credited |

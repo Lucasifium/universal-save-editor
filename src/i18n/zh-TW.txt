@@ -7168,9 +7168,6 @@ Counters the game keeps for this player (captures, dungeons, effigies). Level an
 Country
 = 國家
 
-Counts only; weapons and picto sit in the list at their owned count.
-= 僅數量；武器和Picto按擁有數量列在清單中。
-
 Courage
 = 勇氣
 
@@ -7710,9 +7707,6 @@ Each stack of these the colony has on the map, with its position. A stack can't 
 
 Each upgrade level is its own entry.
 = 每個升級等級都是獨立條目。
-
-Each weapon you own and the level it has been upgraded to.
-= 您擁有的每件武器及其強化等級。
 
 Earned in all
 = 累計獲得
@@ -13617,9 +13611,6 @@ Weaken minions
 
 Weapon elements (fusion materials you own)
 = 武器元素（擁有的融合材料）
-
-Weapon levels
-= 武器等級
 
 Weapon parts
 = 武器零件
@@ -41063,6 +41054,42 @@ Magic and abilities
 
 Learn all magic
 = 學會全部魔法
+
+Pictos
+= 符文
+
+Hairstyles
+= 髮型
+
+Get all pictos
+= 取得全部符文
+
+Adds every picto you don't have, at level 1.
+= 以1級新增你沒有的所有符文。
+
+Learn all pictos you have
+= 習得已有的全部符文
+
+Marks the Lumina of each picto you have as learned.
+= 將你擁有的每個符文的流明標記為已習得。
+
+Pick a level for a picto you don't have to add it. A learned picto can be used as a Lumina by everyone.
+= 為沒有的符文選擇等級即可新增。已習得的符文所有人都能作為流明使用。
+
+Adds every weapon in the open tab that you don't have, at level 1.
+= 以1級新增目前分頁中你沒有的所有武器。
+
+Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
+= 為沒有的武器選擇等級即可新增。武器最高{0}級。
+
+Only the ones you don't have yet are listed.
+= 只列出你還沒有的。
+
+Get all outfits
+= 取得全部服裝
+
+Get all hairstyles
+= 取得全部髮型
 
 Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
 = 桐生和真島的金錢、CP、物品、武器和裝備、四驅車零件、製作材料、陪酒小姐、生意收入和難度。

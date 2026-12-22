@@ -86,6 +86,8 @@ pub mod bloodstained;
 pub mod dmc1;
 pub mod borderlands1;
 pub mod evil_within;
+pub mod expedition33;
+pub mod expedition33_tables;
 pub mod genzero;
 pub mod genzero_names;
 pub mod nier_replicant;
@@ -2086,6 +2088,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         } else if t.view.pointer("/Player/currentMoney").is_some() && t.view.pointer("/unitParameterList").is_some() && t.view.pointer("/visionList").is_some() {
             t.kind_name = ffr::KIND.into();
         }
+        expedition33::offer(&mut t, d);
         return Some(t);
     }
     if autostrong::is_plain(d) {

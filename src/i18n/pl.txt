@@ -7168,9 +7168,6 @@ Counters the game keeps for this player (captures, dungeons, effigies). Level an
 Country
 = Kraj
 
-Counts only; weapons and picto sit in the list at their owned count.
-= Tylko liczby; broń i picto są na liście w posiadanej ilości.
-
 Courage
 = Męstwo
 
@@ -7742,9 +7739,6 @@ Each stack of these the colony has on the map, with its position. A stack can't 
 
 Each upgrade level is its own entry.
 = Każdy poziom ulepszenia to osobny wpis.
-
-Each weapon you own and the level it has been upgraded to.
-= Każda posiadana broń i poziom, do którego została ulepszona.
 
 Earned in all
 = Zdobyte łącznie
@@ -13619,9 +13613,6 @@ Weaken minions
 
 Weapon elements (fusion materials you own)
 = Żywioły broni (posiadane materiały do fuzji)
-
-Weapon levels
-= Poziomy broni
 
 Weapon parts
 = Części broni
@@ -41071,6 +41062,42 @@ Magic and abilities
 
 Learn all magic
 = Naucz całej magii
+
+Pictos
+= Pikto
+
+Hairstyles
+= Fryzury
+
+Get all pictos
+= Zdobądź wszystkie pikto
+
+Adds every picto you don't have, at level 1.
+= Dodaje na poziomie 1 każde pikto, którego nie masz.
+
+Learn all pictos you have
+= Naucz wszystkich posiadanych pikto
+
+Marks the Lumina of each picto you have as learned.
+= Oznacza Luminę każdego posiadanego pikto jako wyuczoną.
+
+Pick a level for a picto you don't have to add it. A learned picto can be used as a Lumina by everyone.
+= Wybierz poziom pikto, którego nie masz, aby je dodać. Wyuczonego pikto każdy może używać jako Luminy.
+
+Adds every weapon in the open tab that you don't have, at level 1.
+= Dodaje na poziomie 1 każdą broń z otwartej karty, której nie masz.
+
+Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
+= Wybierz poziom broni, której nie masz, aby ją dodać. Broń ma najwyżej poziom {0}.
+
+Only the ones you don't have yet are listed.
+= Lista zawiera tylko te, których jeszcze nie masz.
+
+Get all outfits
+= Zdobądź wszystkie stroje
+
+Get all hairstyles
+= Zdobądź wszystkie fryzury
 
 Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
 = Pieniądze, CP, przedmioty, broń i wyposażenie Kiryu i Majimy, części Pocket Circuit, materiały rzemieślnicze, hostessy, wpływy z interesów i poziom trudności.

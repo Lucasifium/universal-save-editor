@@ -7168,9 +7168,6 @@ Counters the game keeps for this player (captures, dungeons, effigies). Level an
 Country
 = Ülke
 
-Counts only; weapons and picto sit in the list at their owned count.
-= Yalnızca sayılar; silahlar ve picto'lar listede sahip olunan sayıyla yer alır.
-
 Courage
 = Yiğitlik
 
@@ -7742,9 +7739,6 @@ Each stack of these the colony has on the map, with its position. A stack can't 
 
 Each upgrade level is its own entry.
 = Her yükseltme seviyesi ayrı bir girdidir.
-
-Each weapon you own and the level it has been upgraded to.
-= Sahip olduğunuz her silah ve yükseltildiği seviye.
 
 Earned in all
 = Toplamda kazanılan
@@ -13619,9 +13613,6 @@ Weaken minions
 
 Weapon elements (fusion materials you own)
 = Silah elementleri (sahip olduğunuz füzyon malzemeleri)
-
-Weapon levels
-= Silah seviyeleri
 
 Weapon parts
 = Silah parçaları
@@ -41068,6 +41059,42 @@ Magic and abilities
 
 Learn all magic
 = Tüm büyüleri öğren
+
+Pictos
+= Piktolar
+
+Hairstyles
+= Saç stilleri
+
+Get all pictos
+= Tüm piktoları al
+
+Adds every picto you don't have, at level 1.
+= Sahip olmadığın tüm piktoları 1. seviyede ekler.
+
+Learn all pictos you have
+= Sahip olduğun tüm piktoları öğren
+
+Marks the Lumina of each picto you have as learned.
+= Sahip olduğun her piktonun Lumina'sını öğrenilmiş olarak işaretler.
+
+Pick a level for a picto you don't have to add it. A learned picto can be used as a Lumina by everyone.
+= Sahip olmadığın bir piktoyu eklemek için seviye seç. Öğrenilen piktoyu herkes Lumina olarak kullanabilir.
+
+Adds every weapon in the open tab that you don't have, at level 1.
+= Açık sekmede sahip olmadığın tüm silahları 1. seviyede ekler.
+
+Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
+= Sahip olmadığın bir silahı eklemek için seviye seç. Silahlar en fazla {0}. seviyeye çıkar.
+
+Only the ones you don't have yet are listed.
+= Yalnızca henüz sahip olmadıkların listelenir.
+
+Get all outfits
+= Tüm kıyafetleri al
+
+Get all hairstyles
+= Tüm saç stillerini al
 
 Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
 = Kiryu ile Majima'nın parası, CP'si, eşyaları, silahları ve ekipmanı, Pocket Circuit parçaları, üretim malzemeleri, hostesler, işletme gelirleri ve zorluk.
