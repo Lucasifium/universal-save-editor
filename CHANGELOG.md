@@ -10,6 +10,8 @@
 - Persona 5 Royal: decrypted PS4 saves open on the same screen as PC ones.
 - Persona 4 Golden: change HP and SP for everyone in the party.
 - Slime Rancher: learn any gadget blueprint.
+- Minecraft: choose which potion a bottle or tipped arrow is, add items in Java 1.8 to 1.12 worlds, and change the player of a Bedrock world straight from its folder.
+- Pokémon Sword, Shield, Scarlet and Violet: mark Pokémon as seen or caught in the Pokédex.
 - Painkiller, Weird West, Lionheart, Dark Sector and Forgive Me Father: new screens.
 - Might and Magic VI and VIII, Little Big Adventure 2, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.
 - AMID EVIL, Sacred 2: Fallen Angel and Space Siege: new screens.

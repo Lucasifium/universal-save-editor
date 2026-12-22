@@ -46237,8 +46237,8 @@ Bedrock Edition
 Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
 = 시간은 게임 틱을 셉니다. 24,000틱이 하루이고 0은 해돋이입니다. 치트를 켜면 이 월드에서는 도전 과제를 영영 달성할 수 없습니다.
 
-A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first.
-= 베드락 월드는 플레이어와 인벤토리를 월드 데이터베이스(db 폴더)에 저장합니다. 플레이어의 아이템 묶음을 바꾸려면 월드를 .mcworld로 내보내고 그 파일을 여세요. 먼저 게임에서 월드를 닫으세요.
+A Bedrock world keeps its players and their inventories in the world's database (the db folder). To change them, close the world in the game and open the newest .log file in that folder, or export the world as a .mcworld and open that.
+= 베드락 월드는 플레이어와 인벤토리를 월드 데이터베이스(db 폴더)에 저장합니다. 바꾸려면 게임에서 월드를 닫고 그 폴더의 최신 .log 파일을 열거나, 월드를 .mcworld로 내보내 여세요.
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)
@@ -48892,14 +48892,14 @@ Game mode for new players
 Hotbar {0}
 = 핫바 {0}
 
-Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
-= 저장한 뒤 수정한 .mcworld를 게임으로 가져오세요. Bedrock에는 건축 블록을 추가할 수 없지만 도구, 방어구, 음식, 재료 등 다른 아이템은 추가할 수 있습니다.
+If you opened an exported .mcworld, import it into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= 내보낸 .mcworld를 열었다면 저장한 뒤 게임으로 가져오세요. 베드락에서는 건축 블록을 추가할 수 없지만 도구, 갑옷, 음식, 재료 등 다른 아이템은 추가할 수 있습니다.
 
 Inside it
 = 내용물
 
-Items can only be added to saves from Java 1.13 or later.
-= 아이템은 Java 1.13 이후의 세이브에만 추가할 수 있습니다.
+Items can only be added to saves from Java 1.8 or later. An old save with nothing in its inventory doesn't say which version it is from.
+= 아이템은 Java 1.8 이상의 세이브에만 추가할 수 있습니다. 인벤토리가 빈 오래된 세이브로는 어느 버전인지 알 수 없습니다.
 
 Lava sources form
 = 용암 수원 생성
@@ -49003,8 +49003,8 @@ Water sources form
 XP progress
 = 경험치 진행도
 
-Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
-= 게임 화면: 체력, 음식, 경험치, 게임 모드, 위치, 세계 설정, 게임 규칙과 인벤토리, 방어구, 엔더 상자의 모든 슬롯. 빈 슬롯을 채우고, 아이템을 바꾸거나 제거하고, 개수를 정하고, 도구를 수리하고, 마법 부여를 추가하거나 제거할 수 있습니다. level.dat, 세계의 플레이어 파일, game_rules.dat을 엽니다. 제작 재료 최대로 버튼은 이미 가진 주괴, 원석, 보석, 실, 가죽 등의 재료를 64개로 채우며, 엔더 진주, 엔더의 눈 등 진행 아이템은 그대로 둡니다. Bedrock Edition도 열립니다: 세계의 level.dat(게임 모드, 난이도, 치트, 게임 규칙)과 내보낸 .mcworld(플레이어의 아이템, 체력, 경험치, 위치)
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, choose potions, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld or the newest .log in the world's db folder (the player's items, health, XP and position)
+= 게임 화면: 체력, 음식, 경험치, 게임 모드, 위치, 세계 설정, 게임 규칙과 인벤토리, 방어구, 엔더 상자의 모든 슬롯. 빈 슬롯을 채우고, 아이템을 바꾸거나 제거하고, 개수를 정하고, 도구를 수리하고, 물약을 고르고, 마법 부여를 추가하거나 제거할 수 있습니다. level.dat, 세계의 플레이어 파일, game_rules.dat을 엽니다. 제작 재료 최대로 버튼은 이미 가진 주괴, 원석, 보석, 실, 가죽 등의 재료를 64개로 채우며, 엔더 진주, 엔더의 눈 등 진행 아이템은 그대로 둡니다. Bedrock Edition도 열립니다: 세계의 level.dat(게임 모드, 난이도, 치트, 게임 규칙)과 내보낸 .mcworld 또는 세계의 db 폴더에 있는 최신 .log(플레이어의 아이템, 체력, 경험치, 위치)
 
 Chapter 2 or later
 = 챕터 2 이후
@@ -54378,3 +54378,15 @@ Chaingun rounds
 
 Shurikens
 = 수리검
+
+The player of this Minecraft Bedrock world. Close the world in the game before you save. After you have played, open the newest .log file instead: the game starts a new one.
+= 이 Minecraft 베드락 월드의 플레이어입니다. 저장하기 전에 게임에서 월드를 닫고, 플레이한 뒤에는 게임이 새 파일을 만드니 최신 .log를 다시 여세요.
+
+Potion
+= 물약
+
+Potion {0}
+= 물약 {0}
+
+{0} (longer)
+= {0} (연장)

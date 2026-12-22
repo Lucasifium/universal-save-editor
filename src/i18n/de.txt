@@ -46236,8 +46236,8 @@ Bedrock Edition
 Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
 = Die Zeit zählt Spiel-Ticks: 24.000 ergeben einen Tag, 0 ist Sonnenaufgang. Wenn du Cheats einschaltest, gibt es in dieser Welt dauerhaft keine Erfolge mehr.
 
-A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first.
-= Eine Bedrock-Welt speichert ihre Spieler und deren Inventare in der Datenbank der Welt (Ordner db): Exportiere die Welt als .mcworld und öffne diese, um die Stapel des Spielers zu ändern. Schließe die Welt zuerst im Spiel.
+A Bedrock world keeps its players and their inventories in the world's database (the db folder). To change them, close the world in the game and open the newest .log file in that folder, or export the world as a .mcworld and open that.
+= Eine Bedrock-Welt speichert ihre Spieler und deren Inventare in der Datenbank der Welt (Ordner db). Um sie zu ändern, schließe die Welt im Spiel und öffne die neueste .log-Datei in diesem Ordner, oder exportiere die Welt als .mcworld und öffne diese.
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)
@@ -48889,14 +48889,14 @@ Game mode for new players
 Hotbar {0}
 = Schnellleiste {0}
 
-Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
-= Importiere die bearbeitete .mcworld nach dem Speichern ins Spiel. Baublöcke lassen sich in Bedrock nicht hinzufügen, Werkzeuge, Rüstung, Nahrung, Materialien und andere Gegenstände schon.
+If you opened an exported .mcworld, import it into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= Wenn du eine exportierte .mcworld geöffnet hast, importiere sie nach dem Speichern ins Spiel. Baublöcke lassen sich in Bedrock nicht hinzufügen, Werkzeuge, Rüstung, Nahrung, Materialien und andere Gegenstände schon.
 
 Inside it
 = Inhalt
 
-Items can only be added to saves from Java 1.13 or later.
-= Gegenstände lassen sich nur in Spielständen ab Java 1.13 hinzufügen.
+Items can only be added to saves from Java 1.8 or later. An old save with nothing in its inventory doesn't say which version it is from.
+= Gegenstände lassen sich nur in Spielständen ab Java 1.8 hinzufügen. Ein alter Spielstand mit leerem Inventar verrät nicht, aus welcher Version er stammt.
 
 Lava sources form
 = Lavaquellen entstehen
@@ -49000,8 +49000,8 @@ Water sources form
 XP progress
 = EP-Fortschritt
 
-Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
-= Spielansicht: Gesundheit, Nahrung, EP, Spielmodus, Position, Welteinstellungen und Spielregeln, dazu jeder Platz in Inventar, Rüstung und Endertruhe. Fülle leere Plätze, tausche oder entferne Gegenstände, ändere Mengen, repariere Werkzeuge und füge Verzauberungen hinzu oder entferne sie. Öffnet level.dat, die Spielerdateien einer Welt und game_rules.dat, mit einer Schaltfläche Max. Herstellungsmaterialien, die die bereits getragenen Barren, rohen Erze, Edelsteine, Fäden, Leder und anderen Materialien auf 64 füllt und Enderperlen, Enderaugen und andere Fortschrittsgegenstände unberührt lässt. Die Bedrock Edition lässt sich ebenfalls öffnen: die level.dat einer Welt (Spielmodus, Schwierigkeit, Cheats, Spielregeln) und eine exportierte .mcworld (Gegenstände, Gesundheit, EP und Position des Spielers)
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, choose potions, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld or the newest .log in the world's db folder (the player's items, health, XP and position)
+= Spielansicht: Gesundheit, Nahrung, EP, Spielmodus, Position, Welteinstellungen und Spielregeln, dazu jeder Platz in Inventar, Rüstung und Endertruhe. Fülle leere Plätze, tausche oder entferne Gegenstände, ändere Mengen, repariere Werkzeuge, wähle Tränke und füge Verzauberungen hinzu oder entferne sie. Öffnet level.dat, die Spielerdateien einer Welt und game_rules.dat, mit einer Schaltfläche Max. Herstellungsmaterialien, die die bereits getragenen Barren, rohen Erze, Edelsteine, Fäden, Leder und anderen Materialien auf 64 füllt und Enderperlen, Enderaugen und andere Fortschrittsgegenstände unberührt lässt. Die Bedrock Edition lässt sich ebenfalls öffnen: die level.dat einer Welt (Spielmodus, Schwierigkeit, Cheats, Spielregeln) und eine exportierte .mcworld oder die neueste .log im Ordner db der Welt (Gegenstände, Gesundheit, EP und Position des Spielers)
 
 Chapter 2 or later
 = Kapitel 2 oder später
@@ -54375,3 +54375,15 @@ Chaingun rounds
 
 Shurikens
 = Wurfsterne
+
+The player of this Minecraft Bedrock world. Close the world in the game before you save. After you have played, open the newest .log file instead: the game starts a new one.
+= Der Spieler dieser Minecraft-Bedrock-Welt. Schließe die Welt im Spiel, bevor du speicherst, und öffne nach dem Spielen die neueste .log-Datei: Das Spiel legt eine neue an.
+
+Potion
+= Trank
+
+Potion {0}
+= Trank {0}
+
+{0} (longer)
+= {0} (länger)

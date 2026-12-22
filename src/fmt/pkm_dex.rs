@@ -1,9 +1,11 @@
-//! The Pokédex of the Pokémon games from Diamond to Ultra Moon, and of Brilliant Diamond and
-//! Shining Pearl. Layouts follow PKHeX (GPL-3.0).
+//! The Pokédex of the Pokémon games from Diamond to Ultra Moon, of Brilliant Diamond and
+//! Shining Pearl, Sword and Shield, and Scarlet and Violet. Layouts follow PKHeX (GPL-3.0).
 
-use super::pkm::{base_for, Gen};
+use super::pkm::{base_for, sv_number, Gen};
 use super::pkm_rules::Edition;
 use crate::i18n::tx;
+use std::collections::HashMap;
+use std::sync::OnceLock;
 
 pub const STATES: [&str; 3] = [tx("Not seen"), tx("Seen"), tx("Caught")];
 
@@ -13,7 +15,43 @@ pub struct Dex {
     pub edition: Edition,
     /// The language the save is played in, which an entry is written in.
     pub language: u8,
+    /// Where the lists that came with later versions are: the Isle of Armor and the Crown Tundra
+    /// for Sword and Shield. Scarlet and Violet moved the whole Pokédex to the first of these,
+    /// and have Blueberry's numbers when there is a second.
+    pub later: [Option<usize>; 2],
 }
+
+/// A species in the Switch games: its form there and its number in each of the three regional
+/// Pokédexes (0: not in it).
+struct Entry {
+    form: usize,
+    numbers: [usize; 3],
+}
+
+/// The entries of Sword and Shield, or of Scarlet and Violet.
+fn entries(sv: bool) -> &'static HashMap<usize, Entry> {
+    static T: OnceLock<[HashMap<usize, Entry>; 2]> = OnceLock::new();
+    &T.get_or_init(|| {
+        let src = include_str!("data/pkm_dex_switch.txt");
+        let (swsh, sv) = src.split_once("[sv]").unwrap_or((src, ""));
+        [swsh, sv].map(|part| {
+            let row = |l: &str| -> Option<(usize, Entry)> {
+                let n: Vec<usize> = l.split(' ').map(|x| x.parse().ok()).collect::<Option<_>>()?;
+                let [species, form, a, b, c] = n[..] else { return None };
+                Some((species, Entry { form, numbers: [a, b, c] }))
+            };
+            part.lines().filter_map(row).collect()
+        })
+    })[usize::from(sv)]
+}
+
+/// Bytes of one entry: Sword and Shield, Scarlet and Violet at first, and since version 2.0.1.
+const SWSH: usize = 0x30;
+const PALDEA: usize = 0x18;
+const KITAKAMI: usize = 0x20;
+/// Bytes the blocks of Scarlet and Violet need to have.
+pub const SV_BLOCKS: [usize; 2] = [1026 * PALDEA, 1026 * KITAKAMI];
+pub const SWSH_BLOCKS: [usize; 3] = [400 * SWSH, 211 * SWSH, 210 * SWSH];
 
 /// Where a game with one bit per species has its lists: caught, seen (as male, female, and shiny of both), then which of
 /// those is on show.
@@ -56,6 +94,8 @@ impl Dex {
             Edition::BlackWhite | Edition::Black2White2 => Gen::G5,
             Edition::XY | Edition::RubySapphire => Gen::G6,
             Edition::DiamondPearlRemakes => Gen::G8b,
+            Edition::SwordShield => Gen::G8,
+            Edition::ScarletViolet => Gen::G9,
             _ => Gen::G7,
         }
     }
@@ -80,6 +120,42 @@ impl Dex {
         };
         FORMS.iter().chain(&FORMS_XY).find(|f| f.0 == species && f.1 < most).map(|f| f.1)
     }
+    /// Is the species in this game's Pokédex, with the parts of the game the save has?
+    pub fn lists(&self, species: usize) -> bool {
+        match self.gen() {
+            Gen::G8 => self.entry8(species).is_some(),
+            Gen::G9 => entries(true).get(&species).is_some_and(|e| self.group9(e).is_some()),
+            _ => true,
+        }
+    }
+    /// Where a species of Sword and Shield has its entry, and the form it is there in.
+    fn entry8(&self, species: usize) -> Option<(usize, usize)> {
+        let e = entries(false).get(&species)?;
+        let blocks = [Some(self.off), self.later[0], self.later[1]];
+        // The first Pokédex a species is in keeps it.
+        let (block, n) = blocks.into_iter().zip(e.numbers).find(|(_, n)| *n > 0)?;
+        Some((block? + (n - 1) * SWSH, e.form))
+    }
+    /// Which Pokédex of Scarlet and Violet a species is listed in first, and its number there.
+    fn group9(&self, e: &Entry) -> Option<(usize, usize)> {
+        let open = [true, self.later[0].is_some(), self.later[1].is_some()];
+        (0..3).find(|&i| e.numbers[i] > 0 && open[i]).map(|i| (i, e.numbers[i]))
+    }
+    fn at9(&self, species: usize) -> usize {
+        match self.later[0] {
+            Some(new) => new + sv_number(species) * KITAKAMI,
+            None => self.off + sv_number(species) * PALDEA,
+        }
+    }
+    /// Its language as the games from Sword and Shield on number them.
+    fn language8(&self) -> usize {
+        match self.language {
+            l @ 1..=5 => usize::from(l) - 1,
+            l @ 7..=10 => usize::from(l) - 2,
+            _ => 1,
+        }
+    }
+
     /// Every species is one gender or the other here; those without one count as male.
     fn is_female(&self, species: usize) -> bool {
         base_for(self.gen(), species, 0).is_some_and(|b| b.gender == 254)
@@ -92,6 +168,20 @@ impl Dex {
             Gen::G4 if get(d, o + 4, bit) => 2,
             Gen::G4 => usize::from(get(d, o + 0x44, bit)),
             // Just having heard of one counts as not seen.
+            Gen::G8 => match self.entry8(species) {
+                Some((at, _)) if d[at + 0x20] & 1 == 1 => 2,
+                Some((at, _)) => usize::from(d[at..at + 0x20].iter().any(|&b| b != 0)),
+                None => 0,
+            },
+            Gen::G9 => {
+                let at = self.at9(species);
+                let any = |from: usize| d[from..from + 4].iter().any(|&b| b != 0);
+                match self.later[0] {
+                    Some(_) if any(at) => 2,
+                    Some(_) => usize::from(any(at + 4)),
+                    None => (d[at] as usize).clamp(1, 3) - 1,
+                }
+            }
             Gen::G8b => (d[o + bit * 4] as usize).clamp(1, 3) - 1,
             _ => {
                 let b = self.bits();
@@ -110,6 +200,8 @@ impl Dex {
         match self.gen() {
             Gen::G4 => self.raise4(d, species, state, was),
             Gen::G8b => self.raise8b(d, species, state, was),
+            Gen::G8 => self.raise8(d, species, state, was),
+            Gen::G9 => self.raise9(d, species, state, was),
             _ => {
                 let (o, bit, b) = (self.off, species - 1, self.bits());
                 if was == 0 {
@@ -146,6 +238,84 @@ impl Dex {
                         set(d, o + at, bit * n + language);
                     }
                 }
+            }
+        }
+    }
+
+    fn raise8(&self, d: &mut [u8], species: usize, state: usize, was: usize) {
+        let Some((at, form)) = self.entry8(species) else { return };
+        let female = usize::from(base_for(Gen::G8, species, form).is_some_and(|b| b.gender == 254));
+        if was == 0 {
+            // The forms seen: male, female, then the shiny ones of both.
+            set(d, at + female * 8, form);
+        }
+        if state == 2 {
+            set(d, at + 0x20, 0);
+            set(d, at + 0x20, 2 + self.language8());
+            // The form and gender on show, and how many were battled.
+            let shown = u32::from_le_bytes([d[at + 0x20], d[at + 0x21], d[at + 0x22], d[at + 0x23]]);
+            let shown = shown & !(0x1FFF << 15) & !(3 << 29) | (form as u32) << 15 | (female as u32) << 29;
+            d[at + 0x20..at + 0x24].copy_from_slice(&shown.to_le_bytes());
+            if d[at + 0x24..at + 0x28] == [0; 4] {
+                d[at + 0x24] = 1;
+            }
+        }
+    }
+
+    fn raise9(&self, d: &mut [u8], species: usize, state: usize, was: usize) {
+        let Some(e) = entries(true).get(&species) else { return };
+        let at = self.at9(species);
+        let gender = match base_for(Gen::G9, species, e.form).map(|b| b.gender) {
+            Some(254) => 1,
+            Some(255) => 2,
+            _ => 0,
+        };
+        if self.later[0].is_some() {
+            if was == 0 {
+                // Seen, and heard of; then the gender, and its usual colours.
+                set(d, at + 4, e.form);
+                set(d, at + 8, e.form);
+                d[at + 0x12] |= 1 << gender;
+                d[at + 0x13] |= 1;
+            }
+            if state == 2 {
+                set(d, at, e.form);
+                set(d, at + 0x10, self.language8());
+                for (i, n) in e.numbers.iter().enumerate() {
+                    let shown = at + 0x14 + i * 4;
+                    if *n > 0 && d[shown] == 0 {
+                        d[shown..shown + 3].copy_from_slice(&[e.form as u8, gender, 0]);
+                    }
+                }
+            }
+        } else {
+            if was == 0 {
+                // New, unless its neighbours already told of it.
+                d[at + 0xD] |= u8::from(d[at] == 0);
+                set(d, at + 4, e.form);
+                d[at + 8] |= 1 << gender;
+            }
+            d[at] = d[at].max(state as u8 + 1);
+            if state == 2 {
+                set(d, at + 0xA, self.language8());
+                d[at + 0x10] = e.form as u8;
+                d[at + 0x14] = gender;
+            }
+        }
+        // The entries next to one that was caught are heard of, but those of the starters.
+        let (Some((group, n)), 2) = (self.group9(e), state) else { return };
+        for near in [n - 1, n + 1] {
+            if group == 0 && near <= 9 {
+                continue;
+            }
+            let Some((&s, _)) = entries(true).iter().find(|(_, x)| self.group9(x) == Some((group, near))) else { continue };
+            let at = self.at9(s);
+            if self.later[0].is_some() {
+                if d[at + 8..at + 12] == [0; 4] {
+                    d[at + 8] = 1;
+                }
+            } else {
+                d[at] = d[at].max(1);
             }
         }
     }
@@ -222,6 +392,47 @@ impl Dex {
             };
             let at = o + 0x30B0 - SPECIES + bit * 4 + usize::from(language / 8);
             d[at] |= 1 << (language % 8);
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// Every species of the Switch games goes from unseen to seen to caught without touching
+    /// another species' entry, whichever parts of the game the save has.
+    #[test]
+    fn switch_entries_are_raised_one_by_one() {
+        let end = |sizes: &[usize]| sizes.iter().sum::<usize>();
+        let sw = SWSH_BLOCKS;
+        let cases = [
+            (Edition::SwordShield, [None, None], sw[0], 400),
+            (Edition::SwordShield, [Some(sw[0]), Some(sw[0] + sw[1])], end(&sw), 0),
+            (Edition::ScarletViolet, [None, None], SV_BLOCKS[0], 400),
+            (Edition::ScarletViolet, [Some(SV_BLOCKS[0]), Some(end(&SV_BLOCKS))], end(&SV_BLOCKS), 0),
+        ];
+        for (edition, later, len, count) in cases {
+            let dex = Dex { off: 0, edition, language: 2, later };
+            let listed: Vec<usize> = (1..=1025).filter(|&s| dex.lists(s)).collect();
+            assert!(if count > 0 { listed.len() == count } else { listed.len() > 550 }, "{}", listed.len());
+            let mut d = vec![0; len];
+            for (i, &s) in listed.iter().enumerate() {
+                assert_eq!(dex.state(&d, s), 0, "{s}");
+                dex.raise(&mut d, s, 1);
+                assert_eq!(dex.state(&d, s), 1, "{s}");
+                dex.raise(&mut d, s, 2);
+                assert_eq!(dex.state(&d, s), 2, "{s}");
+                // Never lowered, and nothing changes the second time.
+                let was = d.clone();
+                dex.raise(&mut d, s, 1);
+                dex.raise(&mut d, s, 2);
+                assert!(d == was, "{s}");
+                if i % 50 == 0 {
+                    assert_eq!(listed.iter().filter(|&&s| dex.state(&d, s) == 2).count(), i + 1);
+                }
+            }
+            assert_eq!(listed.iter().filter(|&&s| dex.state(&d, s) == 2).count(), listed.len());
         }
     }
 }

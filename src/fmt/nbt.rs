@@ -264,6 +264,8 @@ enum Leaf {
     Count(usize, bool),
     Damage(usize, bool),
     Enchantments(usize),
+    /// Whether the item stores its potion by name already.
+    Potion(usize, bool),
 }
 
 #[derive(Clone, Debug)]
@@ -282,6 +284,7 @@ struct NbtBackend {
 struct Shown {
     count: Option<String>,
     damage: Option<String>,
+    potion: Option<String>,
     levels: Vec<(String, String)>,
 }
 
@@ -358,7 +361,8 @@ impl NbtBackend {
         let text = at("Enchantments").and_then(Value::as_str).unwrap_or_default();
         let was = &self.rows()[i].was;
         let enchantments = if text == slots::text(&was.enchantments) { was.enchantments.clone() } else { slots::from_text(text)? };
-        Ok(Stack { item, count: int("Count"), damage: int("Damage"), enchantments })
+        let potion = at("Potion").and_then(Value::as_str).unwrap_or_default().to_string();
+        Ok(Stack { item, count: int("Count"), damage: int("Damage"), enchantments, potion })
     }
 
     fn rows(&self) -> &[slots::Slot] {
@@ -375,7 +379,7 @@ impl NbtBackend {
                     let (path, idx) = split(path, &nbt.root);
                     set(get_mut(&mut nbt.root, &path).ok_or("couldn't locate an edited value")?, idx, v)?;
                 }
-                Leaf::Item(i) | Leaf::Count(i, _) | Leaf::Damage(i, _) | Leaf::Enchantments(i) => {
+                Leaf::Item(i) | Leaf::Count(i, _) | Leaf::Damage(i, _) | Leaf::Enchantments(i) | Leaf::Potion(i, _) => {
                     if !touched.contains(i) {
                         touched.push(*i);
                     }
@@ -397,11 +401,13 @@ impl NbtBackend {
             Leaf::Count(i, _) => v.as_i64() == Some(was(i).count),
             Leaf::Damage(i, _) => v.as_i64() == Some(was(i).damage),
             Leaf::Enchantments(i) => v.as_str() == Some(&slots::text(&was(i).enchantments)),
+            Leaf::Potion(i, _) => v.as_str() == Some(&was(i).potion),
             _ => false,
         }
     }
 
     fn check_slot(&self, leaf: usize, v: &Value, item: impl Fn(usize) -> String) -> Result<(), String> {
+        const EMPTY: &str = "this slot is empty: choose an item for it first";
         let Some(slots) = &self.slots else { return Ok(()) };
         match &self.leaves[leaf] {
             _ if self.as_read(leaf, v) => Ok(()),
@@ -409,12 +415,17 @@ impl NbtBackend {
             Leaf::Count(i, _) => {
                 let id = item(*i);
                 if id.is_empty() {
-                    return Err("this slot is empty: choose an item for it first".into());
+                    return Err(EMPTY.into());
                 }
                 int_in(v, 1, i128::from(slots.edition.count_limit(&id)), "The count").map(|_| ())
             }
             Leaf::Damage(i, stored) => {
                 let id = item(*i);
+                let kinds = || slots.edition.legacy().filter(|it| id.strip_prefix("minecraft:") == Some(it.id));
+                if slots::item(&id).is_none_or(|it| it.durability == 0) && kinds().next().is_some() {
+                    let n = v.as_i64().ok_or("must be a whole number")?;
+                    return if kinds().any(|it| it.damage == n) { Ok(()) } else { Err("this version of the game has no such kind of the item".into()) };
+                }
                 let most = match slots::item(&id) {
                     Some(it) => (it.durability - 1).max(0),
                     None if *stored => i64::from(i16::MAX),
@@ -425,10 +436,11 @@ impl NbtBackend {
             Leaf::Enchantments(i) => {
                 let list = slots::from_text(v.as_str().ok_or("must be text")?)?;
                 if item(*i).is_empty() && !list.is_empty() {
-                    return Err("this slot is empty: choose an item for it first".into());
+                    return Err(EMPTY.into());
                 }
                 slots.check_enchantments(*i, &list)
             }
+            Leaf::Potion(i, _) => slots.check_potion(&item(*i), v.as_str().ok_or("must be text")?),
             _ => Ok(()),
         }
     }
@@ -482,7 +494,7 @@ impl Backend for NbtBackend {
 
     fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
         match &self.leaves[leaf] {
-            Leaf::Item(_) | Leaf::Count(..) | Leaf::Damage(..) | Leaf::Enchantments(_) => {
+            Leaf::Item(_) | Leaf::Count(..) | Leaf::Damage(..) | Leaf::Enchantments(_) | Leaf::Potion(..) => {
                 self.check_slot(leaf, v, |i| view.pointer(&format!("/{SECTION}/{}/Item", self.rows()[i].row)).and_then(Value::as_str).unwrap_or_default().to_string())
             }
             _ => self.check(leaf, v),
@@ -524,12 +536,18 @@ impl Backend for NbtBackend {
             Leaf::Item(i) => {
                 let was = &self.rows()[*i].was;
                 let mut now = self.stack(view, *i).unwrap_or_default();
+                // From one kind of potion to another it stays the same potion.
+                now.potion = match (slots.edition.holds_potion(&now.item), slots.check_potion(&now.item, &now.potion)) {
+                    (false, _) => String::new(),
+                    (true, Ok(())) => now.potion,
+                    (true, Err(_)) => "minecraft:water".into(),
+                };
                 if now.item == was.item {
                     now = was.clone();
                 } else if !now.item.is_empty() {
                     now.count = now.count.clamp(1, slots.edition.count_limit(&now.item));
                     if now.count > 1 {
-                        now.count = now.count.min(slots::item(&now.item).map_or(i64::MAX, |it| it.stack));
+                        now.count = now.count.min(slots.edition.stack_size(&now.item, 0).unwrap_or(i64::MAX));
                     }
                     now.damage = 0;
                     if self.rows()[*i].enchantments_fixed() {
@@ -545,7 +563,9 @@ impl Backend for NbtBackend {
                     (row(*i, "Count"), now.count.into()),
                     (row(*i, "Damage"), now.damage.into()),
                     (row(*i, "Enchantments"), slots::text(&now.enchantments).into()),
+                    (row(*i, "Potion"), now.potion.clone().into()),
                 ];
+                out.extend(shown.potion.iter().map(|p| (p.clone(), now.potion.clone().into())));
                 out.extend(shown.count.iter().map(|p| (p.clone(), now.count.into())));
                 out.extend(shown.damage.iter().map(|p| (p.clone(), now.damage.into())));
                 out.extend(levels(*i, &now.enchantments));
@@ -556,7 +576,7 @@ impl Backend for NbtBackend {
     }
 
     fn reshapes(&self, leaf: usize) -> bool {
-        matches!(self.leaves[leaf], Leaf::Item(_) | Leaf::Count(_, false) | Leaf::Damage(_, false) | Leaf::Enchantments(_) | Leaf::Place(_))
+        matches!(self.leaves[leaf], Leaf::Item(_) | Leaf::Count(_, false) | Leaf::Damage(_, false) | Leaf::Enchantments(_) | Leaf::Potion(_, false) | Leaf::Place(_))
     }
 
     fn sums_up(&self) -> bool {
@@ -728,6 +748,7 @@ fn show_slots(root: &Tag, view: &mut Value, b: &mut B, slots: &Slots) -> Vec<Sho
         b.share(show.count.as_deref().unwrap_or(""), &format!("{row}/Count"), Leaf::Count(i, filled && show.count.is_some()));
         if let Some(it) = it.filter(|_| filled) {
             show.damage = slots.edition.damage_at(it).and_then(at);
+            show.potion = slots.edition.potion_at(it).filter(|_| slots.edition.holds_potion(&s.was.item)).and_then(at);
             let fixed = s.enchantments_fixed();
             for (name, _, path) in slots.edition.read_enchantments(it, &s.was.item).into_iter().filter(|_| !fixed) {
                 let Some(p) = at(path) else { continue };
@@ -740,10 +761,15 @@ fn show_slots(root: &Tag, view: &mut Value, b: &mut B, slots: &Slots) -> Vec<Sho
             }
         }
         b.share(show.damage.as_deref().unwrap_or(""), &format!("{row}/Damage"), Leaf::Damage(i, show.damage.is_some()));
+        b.share(show.potion.as_deref().unwrap_or(""), &format!("{row}/Potion"), Leaf::Potion(i, show.potion.is_some()));
+        // Bedrock keeps the potion as a number, which follows its row.
+        if let Some(p) = key("Damage").filter(|_| slots.edition == slots::Edition::Bedrock && slots::is_potion(&s.was.item)) {
+            b.editable.remove(&p);
+        }
         if !s.enchantments_fixed() {
             b.add(&format!("{row}/Enchantments"), Leaf::Enchantments(i));
         }
-        let stack = serde_json::json!({ "Item": s.was.item, "Count": s.was.count, "Damage": s.was.damage, "Enchantments": slots::text(&s.was.enchantments) });
+        let stack = serde_json::json!({ "Item": s.was.item, "Count": s.was.count, "Damage": s.was.damage, "Enchantments": slots::text(&s.was.enchantments), "Potion": s.was.potion });
         let (list, name) = s.row.split_once('/').unwrap_or(("", &s.row));
         let rows = section.entry(list).or_insert_with(|| if name == "0" { Value::Array(vec![]) } else { Value::Object(Map::new()) });
         match rows {
@@ -1070,14 +1096,14 @@ pub(crate) mod tests {
         let s = |t: &str| String(t.to_string());
         let new = version >= 3837;
         let ench = match version {
-            0 => ("tag", c1("ench", List(10, vec![compound(vec![("id", Short(16)), ("lvl", Short(3))])]))),
+            v if v < 1519 => ("tag", c1("ench", List(10, vec![compound(vec![("id", Short(16)), ("lvl", Short(3))])]))),
             v if v < 3837 => ("tag", compound(vec![("Damage", Int(7)), ("Enchantments", List(10, vec![compound(vec![("id", s("minecraft:sharpness")), ("lvl", Short(3))])]))])),
             v if v < 4325 => ("components", compound(vec![("minecraft:damage", Int(7)), ("minecraft:enchantments", c1("levels", c1("minecraft:sharpness", Int(3))))])),
             _ => ("components", compound(vec![("minecraft:damage", Int(7)), ("minecraft:enchantments", c1("minecraft:sharpness", Int(3))), ("minecraft:custom_name", s("Edge"))])),
         };
         let count = |n: i8| if new { ("count", Int(n.into())) } else { ("Count", Byte(n)) };
         let mut sword = vec![("Slot", Byte(0)), ("id", s("minecraft:iron_sword")), count(1), ench];
-        if version == 0 {
+        if version < 1519 {
             sword.push(("Damage", Short(7)));
         }
         let mut inv = vec![compound(sword), compound(vec![("Slot", Byte(4)), ("id", s("minecraft:cobblestone")), count(20)])];
@@ -1169,7 +1195,7 @@ pub(crate) mod tests {
             let raw = player(v);
             let doc = parse(&raw).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), raw);
-            assert_eq!(at(&doc, "Inventory/0"), &serde_json::json!({"Item": "minecraft:iron_sword", "Count": 1, "Damage": 7, "Enchantments": "sharpness 3"}), "{v}");
+            assert_eq!(at(&doc, "Inventory/0"), &serde_json::json!({"Item": "minecraft:iron_sword", "Count": 1, "Damage": 7, "Enchantments": "sharpness 3", "Potion": ""}), "{v}");
             assert_eq!(at(&doc, "Inventory/4/Count"), 20, "{v}");
             assert_eq!(at(&doc, "Inventory/5/Item"), "", "{v}");
             assert_eq!(at(&doc, "Armour/Head/Item"), "minecraft:iron_helmet", "{v}");
@@ -1193,7 +1219,7 @@ pub(crate) mod tests {
             put(&mut doc, "Inventory/0/Enchantments", "unbreaking 3, sharpness 5").unwrap();
             put(&mut doc, "Inventory/0/Damage", 0).unwrap();
             let again = saved(&doc);
-            assert_eq!(at(&again, "Inventory/5"), &serde_json::json!({"Item": "minecraft:diamond", "Count": 64, "Damage": 0, "Enchantments": ""}));
+            assert_eq!(at(&again, "Inventory/5"), &serde_json::json!({"Item": "minecraft:diamond", "Count": 64, "Damage": 0, "Enchantments": "", "Potion": ""}));
             assert_eq!(at(&again, "Ender chest/26/Enchantments"), "mending 1");
             assert_eq!(at(&again, "Armour/Off hand/Enchantments"), "unbreaking 3");
             assert_eq!(at(&again, "Inventory/4/Item"), "");
@@ -1247,9 +1273,18 @@ pub(crate) mod tests {
         assert_eq!(at(&saved(&doc), "Inventory/5/Item"), "minecraft:cobblestone");
         put(&mut doc, "Inventory/5/Item", "minecraft:diamond").unwrap();
         assert!(doc.to_bytes().is_err());
-        // Before 1.13 an id alone doesn't name an item: only what is there can change.
+        // Before 1.13 the damage says which kind of an item it is.
         let mut doc = parse(&player(0)).unwrap();
-        assert!(put(&mut doc, "Inventory/5/Item", "minecraft:diamond").is_err());
+        assert!(put(&mut doc, "Inventory/5/Item", "minecraft:lapis_lazuli").is_err());
+        assert!(put(&mut doc, "Inventory/5/Item", "minecraft:end_rod").is_err());
+        assert!(put(&mut doc, "Inventory/0/Enchantments", "mending 1").is_err());
+        put(&mut doc, "Inventory/5/Item", "minecraft:dye").unwrap();
+        assert!(put(&mut doc, "Inventory/5/Damage", 16).is_err());
+        put(&mut doc, "Inventory/5/Damage", 4).unwrap();
+        put(&mut doc, "Inventory/6/Item", "minecraft:diamond").unwrap();
+        doc = saved(&doc);
+        assert_eq!(at(&doc, "Inventory/5/Damage"), 4);
+        assert_eq!(at(&doc, "Inventory/6/Item"), "minecraft:diamond");
         put(&mut doc, "Inventory/0/Enchantments", "sharpness 5, unbreaking 3").unwrap();
         put(&mut doc, "Inventory/4/Item", "").unwrap();
         let again = saved(&doc);
@@ -1285,6 +1320,42 @@ pub(crate) mod tests {
         inv[1] = compound(vec![("Block", c1("name", s("minecraft:stone"))), ("Count", Byte(64)), ("Damage", Short(0)), ("Name", s("minecraft:stone")), ("Slot", Byte(1)), ("WasPickedUp", Byte(0))]);
         let root = compound(vec![("Inventory", List(10, inv)), ("PlayerGameMode", Int(0)), ("identifier", s("minecraft:player"))]);
         write(&Nbt { le: true, header: None, root_name: std::string::String::new(), root })
+    }
+
+    #[test]
+    fn potions_keep_their_kind() {
+        for (v, stored) in [(1139, "tag/Potion"), (3465, "tag/Potion"), (4325, "components/minecraft:potion_contents/potion")] {
+            let mut doc = parse(&player(v)).unwrap();
+            put(&mut doc, "Inventory/5/Item", "minecraft:splash_potion").unwrap();
+            assert_eq!(at(&doc, "Inventory/5/Potion"), "minecraft:water");
+            put(&mut doc, "Inventory/5/Potion", "minecraft:strong_healing").unwrap();
+            assert!(put(&mut doc, "Inventory/5/Potion", "minecraft:wither").is_err());
+            assert!(put(&mut doc, "Inventory/0/Potion", "minecraft:healing").is_err());
+            let mut doc = saved(&doc);
+            let raw = format!("/Inventory/{}/{stored}", if v < 4325 { 3 } else { 2 });
+            assert_eq!(doc.view.pointer(&raw).unwrap(), "minecraft:strong_healing", "{v}");
+            // Another kind of bottle holds the same potion, and any other item none.
+            put(&mut doc, "Inventory/5/Item", "minecraft:lingering_potion").unwrap();
+            put(&mut doc, "Inventory/0/Item", "minecraft:tipped_arrow").unwrap();
+            put(&mut doc, "Inventory/0/Potion", "minecraft:poison").unwrap();
+            let mut doc = saved(&doc);
+            assert_eq!(at(&doc, "Inventory/5/Potion"), "minecraft:strong_healing", "{v}");
+            assert_eq!(at(&doc, "Inventory/0/Potion"), "minecraft:poison", "{v}");
+            put(&mut doc, "Inventory/5/Item", "minecraft:diamond").unwrap();
+            let doc = saved(&doc);
+            assert_eq!(at(&doc, "Inventory/5/Potion"), "");
+            assert!(doc.view.pointer(&raw).is_none(), "{v}");
+        }
+        // Java 1.8 says it with the damage; Bedrock always does.
+        assert!(!slots::Edition::Java(1).holds_potion("minecraft:potion"));
+        let mut doc = parse(&bedrock_player()).unwrap();
+        put(&mut doc, "Inventory/2/Item", "minecraft:potion").unwrap();
+        put(&mut doc, "Inventory/2/Potion", "minecraft:strong_healing").unwrap();
+        let mut doc = saved(&doc);
+        assert_eq!(doc.view.pointer("/Inventory/2/Damage").unwrap(), 22);
+        assert!(!doc.editable.contains_key("/Inventory/2/Damage"));
+        put(&mut doc, "Inventory/2/Item", "minecraft:splash_potion").unwrap();
+        assert_eq!(saved(&doc).view.pointer("/Inventory/2/Damage").unwrap(), 22);
     }
 
     #[test]

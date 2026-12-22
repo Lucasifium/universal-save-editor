@@ -46222,8 +46222,8 @@ Bedrock Edition
 Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
 = 時間はゲームのティック数です。24,000で1日、0が日の出です。チートをオンにすると、このワールドでは実績が二度と解除できなくなります。
 
-A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first.
-= 統合版のワールドは、プレイヤーとそのインベントリをワールドのデータベース(dbフォルダー)に保存しています。プレイヤーのスタックを変更するには、ワールドを.mcworldとしてエクスポートし、それを開いてください。先にゲーム内でワールドを閉じてください。
+A Bedrock world keeps its players and their inventories in the world's database (the db folder). To change them, close the world in the game and open the newest .log file in that folder, or export the world as a .mcworld and open that.
+= 統合版のワールドは、プレイヤーとそのインベントリをワールドのデータベース(dbフォルダー)に保存しています。変更するには、ゲーム内でワールドを閉じてからそのフォルダーの最新の.logファイルを開くか、ワールドを.mcworldとしてエクスポートして開いてください。
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)
@@ -48877,14 +48877,14 @@ Game mode for new players
 Hotbar {0}
 = ホットバー {0}
 
-Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
-= 保存したら、編集した .mcworld をゲームにインポートしてください。Bedrockでは建築ブロックは追加できませんが、道具、防具、食料、素材などのアイテムは追加できます。
+If you opened an exported .mcworld, import it into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= エクスポートした.mcworldを開いた場合は、保存後にゲームへインポートしてください。統合版では建築ブロックは追加できませんが、道具、防具、食料、素材などのアイテムは追加できます。
 
 Inside it
 = 中身
 
-Items can only be added to saves from Java 1.13 or later.
-= アイテムを追加できるのは Java 1.13 以降のセーブだけです。
+Items can only be added to saves from Java 1.8 or later. An old save with nothing in its inventory doesn't say which version it is from.
+= アイテムを追加できるのはJava版1.8以降のセーブだけです。インベントリが空の古いセーブからは、どのバージョンのものか分かりません。
 
 Lava sources form
 = 溶岩源ができる
@@ -48988,8 +48988,8 @@ Water sources form
 XP progress
 = 経験値の進み具合
 
-Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
-= ゲーム画面: 体力、食料、経験値、ゲームモード、位置、ワールド設定、ゲームルールに加え、インベントリ、防具、エンダーチェストのすべてのスロット。空のスロットを埋める、アイテムを入れ替える・削除する、個数を変える、道具を修理する、エンチャントを追加・削除することができます。level.dat、ワールドのプレイヤーファイル、game_rules.dat を開けます。「クラフト素材を最大に」ボタンは、所持しているインゴット、原石、宝石、糸、革などの素材を64まで増やし、エンダーパール、エンダーアイなどの進行アイテムはそのままにします。Bedrock Edition も開けます: ワールドの level.dat(ゲームモード、難易度、チート、ゲームルール)と、書き出した .mcworld(プレイヤーのアイテム、体力、経験値、位置)
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, choose potions, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld or the newest .log in the world's db folder (the player's items, health, XP and position)
+= ゲーム画面: 体力、食料、経験値、ゲームモード、位置、ワールド設定、ゲームルールに加え、インベントリ、防具、エンダーチェストのすべてのスロット。空のスロットを埋める、アイテムを入れ替える・削除する、個数を変える、道具を修理する、ポーションを選ぶ、エンチャントを追加・削除することができます。level.dat、ワールドのプレイヤーファイル、game_rules.dat を開けます。「クラフト素材を最大に」ボタンは、所持しているインゴット、原石、宝石、糸、革などの素材を64まで増やし、エンダーパール、エンダーアイなどの進行アイテムはそのままにします。Bedrock Edition も開けます: ワールドの level.dat(ゲームモード、難易度、チート、ゲームルール)と、書き出した .mcworld、またはワールドの db フォルダーにある最新の .log(プレイヤーのアイテム、体力、経験値、位置)
 
 Chapter 2 or later
 = チャプター2以降
@@ -54363,3 +54363,15 @@ Chaingun rounds
 
 Shurikens
 = 手裏剣
+
+The player of this Minecraft Bedrock world. Close the world in the game before you save. After you have played, open the newest .log file instead: the game starts a new one.
+= このMinecraft統合版ワールドのプレイヤーです。保存する前にゲーム内でワールドを閉じてください。プレイした後はゲームが新しいファイルを作るので、最新の.logを開き直してください。
+
+Potion
+= ポーション
+
+Potion {0}
+= ポーション {0}
+
+{0} (longer)
+= {0} (延長)

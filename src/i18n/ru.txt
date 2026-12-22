@@ -46234,8 +46234,8 @@ Bedrock Edition
 Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
 = Время считается в игровых тиках: 24 000 — один день, 0 — рассвет. Если включить читы, достижения в этом мире будут отключены навсегда.
 
-A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first.
-= Мир Bedrock хранит игроков и их инвентарь в базе данных мира (папка db): экспортируйте мир в .mcworld и откройте его, чтобы изменить стопки игрока. Сначала закройте мир в игре.
+A Bedrock world keeps its players and their inventories in the world's database (the db folder). To change them, close the world in the game and open the newest .log file in that folder, or export the world as a .mcworld and open that.
+= Мир Bedrock хранит игроков и их инвентари в базе данных мира (папка db). Чтобы изменить их, закройте мир в игре и откройте самый новый файл .log в этой папке или экспортируйте мир в .mcworld и откройте его.
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)
@@ -48887,14 +48887,14 @@ Game mode for new players
 Hotbar {0}
 = Панель быстрого доступа {0}
 
-Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
-= После сохранения импортируйте изменённый .mcworld в игру. Строительные блоки в Bedrock добавить нельзя, а инструменты, броню, еду, материалы и другие предметы можно.
+If you opened an exported .mcworld, import it into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= Если вы открыли экспортированный .mcworld, импортируйте его в игру после сохранения. В Bedrock нельзя добавлять строительные блоки, но инструменты, броню, еду, материалы и другие предметы можно.
 
 Inside it
 = Содержимое
 
-Items can only be added to saves from Java 1.13 or later.
-= Предметы можно добавлять только в сохранения Java 1.13 и новее.
+Items can only be added to saves from Java 1.8 or later. An old save with nothing in its inventory doesn't say which version it is from.
+= Предметы можно добавлять только в сохранения Java 1.8 и новее. Старое сохранение с пустым инвентарём не говорит, из какой оно версии.
 
 Lava sources form
 = Образуются источники лавы
@@ -48998,8 +48998,8 @@ Water sources form
 XP progress
 = Прогресс опыта
 
-Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
-= Игровой экран: здоровье, еда, опыт, режим игры, позиция, настройки мира и правила игры, а также каждая ячейка инвентаря, брони и сундука Предела. Заполняйте пустые ячейки, меняйте и убирайте предметы, задавайте количество, чините инструменты, добавляйте и снимайте чары. Открывает level.dat, файлы игроков мира и game_rules.dat, с кнопкой «Максимум материалов для крафта», которая доводит до 64 слитки, необработанную руду, самоцветы, нити, кожу и другие имеющиеся материалы, не трогая жемчуг Края, око Края и другие предметы прогресса. Bedrock Edition тоже открывается: level.dat мира (режим игры, сложность, читы, правила игры) и экспортированный .mcworld (предметы, здоровье, опыт и позиция игрока)
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, choose potions, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld or the newest .log in the world's db folder (the player's items, health, XP and position)
+= Игровой экран: здоровье, еда, опыт, режим игры, позиция, настройки мира и правила игры, а также каждая ячейка инвентаря, брони и сундука Предела. Заполняйте пустые ячейки, меняйте и убирайте предметы, задавайте количество, чините инструменты, выбирайте зелья, добавляйте и снимайте чары. Открывает level.dat, файлы игроков мира и game_rules.dat, с кнопкой «Максимум материалов для крафта», которая доводит до 64 слитки, необработанную руду, самоцветы, нити, кожу и другие имеющиеся материалы, не трогая жемчуг Края, око Края и другие предметы прогресса. Bedrock Edition тоже открывается: level.dat мира (режим игры, сложность, читы, правила игры) и экспортированный .mcworld или самый новый .log в папке db мира (предметы, здоровье, опыт и позиция игрока)
 
 Chapter 2 or later
 = Глава 2 или позже
@@ -54219,3 +54219,15 @@ Chaingun rounds
 
 Shurikens
 = Сюрикены
+
+The player of this Minecraft Bedrock world. Close the world in the game before you save. After you have played, open the newest .log file instead: the game starts a new one.
+= Игрок этого мира Minecraft Bedrock. Закройте мир в игре перед сохранением, а после игры откройте самый новый .log: игра создаёт новый файл.
+
+Potion
+= Зелье
+
+Potion {0}
+= Зелье {0}
+
+{0} (longer)
+= {0} (дольше)

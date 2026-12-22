@@ -46229,8 +46229,8 @@ Bedrock Edition
 Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
 = 時間以遊戲刻計算：24,000 刻為一天，0 為日出。開啟作弊後，此世界將永久無法取得成就。
 
-A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first.
-= 基岩版世界把玩家及其物品欄存放在世界資料庫（db 資料夾）中：要修改玩家的物品堆疊，請把世界匯出為 .mcworld 並開啟它。請先在遊戲中關閉該世界。
+A Bedrock world keeps its players and their inventories in the world's database (the db folder). To change them, close the world in the game and open the newest .log file in that folder, or export the world as a .mcworld and open that.
+= 基岩版世界把玩家及其物品欄儲存在世界的資料庫（db 資料夾）中。要修改它們，請先在遊戲中關閉該世界，再開啟該資料夾中最新的 .log 檔案，或將世界匯出為 .mcworld 後開啟。
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)
@@ -48882,14 +48882,14 @@ Game mode for new players
 Hotbar {0}
 = 快捷欄 {0}
 
-Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
-= 儲存後，把修改過的 .mcworld 匯入遊戲。基岩版不能新增建築方塊，但可以新增工具、護甲、食物、材料和其他物品。
+If you opened an exported .mcworld, import it into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= 如果你開啟的是匯出的 .mcworld，儲存後請將其匯入遊戲。基岩版不能新增建築方塊，但可以新增工具、盔甲、食物、材料和其他物品。
 
 Inside it
 = 內含物品
 
-Items can only be added to saves from Java 1.13 or later.
-= 只有 Java 1.13 或更新版本的存檔才能新增物品。
+Items can only be added to saves from Java 1.8 or later. An old save with nothing in its inventory doesn't say which version it is from.
+= 只能向 Java 1.8 或更新版本的存檔新增物品。物品欄為空的舊存檔無法看出來自哪個版本。
 
 Lava sources form
 = 形成熔岩源
@@ -48993,8 +48993,8 @@ Water sources form
 XP progress
 = 經驗進度
 
-Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
-= 遊戲介面：生命、食物、經驗、遊戲模式、位置、世界設定和遊戲規則，以及物品欄、護甲和末影箱的每個格子。可以填滿空格子，更換或移除物品，設定數量，修復工具，新增或移除附魔。可開啟 level.dat、世界的玩家檔案和 game_rules.dat。「製作材料拉滿」按鈕會把已攜帶的錠、原礦、寶石、線、皮革等材料補到 64，不會更動終界珍珠、終界之眼等進度物品。也能開啟基岩版：世界的 level.dat（遊戲模式、難度、作弊、遊戲規則）和匯出的 .mcworld（玩家的物品、生命、經驗和位置）
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, choose potions, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld or the newest .log in the world's db folder (the player's items, health, XP and position)
+= 遊戲介面：生命、食物、經驗、遊戲模式、位置、世界設定和遊戲規則，以及物品欄、護甲和末影箱的每個格子。可以填滿空格子，更換或移除物品，設定數量，修復工具，選擇藥水，新增或移除附魔。可開啟 level.dat、世界的玩家檔案和 game_rules.dat。「製作材料拉滿」按鈕會把已攜帶的錠、原礦、寶石、線、皮革等材料補到 64，不會更動終界珍珠、終界之眼等進度物品。也能開啟基岩版：世界的 level.dat（遊戲模式、難度、作弊、遊戲規則）和匯出的 .mcworld，或世界 db 資料夾中最新的 .log（玩家的物品、生命、經驗和位置）
 
 Chapter 2 or later
 = 第2章及以後
@@ -54214,3 +54214,15 @@ Chaingun rounds
 
 Shurikens
 = 手裏劍
+
+The player of this Minecraft Bedrock world. Close the world in the game before you save. After you have played, open the newest .log file instead: the game starts a new one.
+= 這是該 Minecraft 基岩版世界的玩家。儲存前請先在遊戲中關閉該世界；遊玩之後遊戲會建立新檔案，請重新開啟最新的 .log。
+
+Potion
+= 藥水
+
+Potion {0}
+= 藥水 {0}
+
+{0} (longer)
+= {0}（延長）

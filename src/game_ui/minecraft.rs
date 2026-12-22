@@ -9,7 +9,7 @@
 //! these and for Bedrock players. Everything else in the file is left exactly as it was.
 
 use super::{cell_grid, hero, meter, panel, select, selection, words, Cell, GameCtx};
-use crate::fmt::nbt::slots::{self, Slots};
+use crate::fmt::nbt::slots::{self, Edition, Slots};
 use crate::i18n::{tr, tr_any, trf, tx};
 use crate::json_view::pointer_escape;
 use crate::widgets;
@@ -186,7 +186,7 @@ fn show_bedrock_player(ui: &mut Ui, cx: &mut GameCtx) {
         ui.weak(tr("Pick a spot with room to stand. A player inside a block takes damage."));
     });
     slot_panels(ui, cx, accent);
-    ui.weak(tr("Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can."));
+    ui.weak(tr("If you opened an exported .mcworld, import it into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can."));
 }
 
 /// A Bedrock world's `level.dat`: game mode, difficulty, cheats, time, spawn and game rules.
@@ -216,7 +216,7 @@ pub fn show_bedrock(ui: &mut Ui, cx: &mut GameCtx) {
         });
     };
     super::columns(ui, 360.0, 2, |ui, k| if k == 0 { left(ui, cx) } else { rules_panel(ui, cx, accent) });
-    ui.weak(tr("A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first."));
+    ui.weak(tr("A Bedrock world keeps its players and their inventories in the world's database (the db folder). To change them, close the world in the game and open the newest .log file in that folder, or export the world as a .mcworld and open that."));
 }
 
 /// Where the player's tags are: inside `level.dat`, or at the top of a player file.
@@ -247,9 +247,36 @@ fn slot_row(name: &str) -> String {
     format!("/{}/{name}", slots::SECTION)
 }
 
-fn item_cell(cx: &GameCtx, row: &str) -> Cell {
+/// The item of a slot by name, with its kind where another value says it: "Potion, Healing II".
+fn item_name(cx: &GameCtx, edition: Edition, row: &str) -> String {
     let item = cx.text(&join(row, "Item")).unwrap_or_default();
-    Cell { title: name_of(&item), count: cx.int(&join(row, "Count")), empty: item.is_empty(), modified: cx.modified(row), tint: None }
+    if let Some(kind) = edition.legacy_kind(&item, cx.int(&join(row, "Damage")).unwrap_or(0)).filter(|_| !edition.holds_potion(&item)) {
+        return kind.name.to_string();
+    }
+    match cx.text(&join(row, "Potion")).filter(|p| !p.is_empty()) {
+        Some(p) => format!("{}, {}", name_of(&item), potion_name(&p)),
+        None => name_of(&item),
+    }
+}
+
+/// A potion by name: `minecraft:strong_healing` is "Healing II".
+fn potion_name(id: &str) -> String {
+    let short = id.rsplit_once(':').map_or(id, |(_, s)| s);
+    if let Some(n) = id.strip_prefix('#') {
+        return trf("Potion {0}", &[&n]);
+    }
+    match (short.strip_prefix("strong_"), short.strip_prefix("long_")) {
+        // The strong potion of slowness skips to level IV.
+        (Some(p @ "slowness"), _) => format!("{} IV", words(p)),
+        (Some(p), _) => format!("{} II", words(p)),
+        (_, Some(p)) => trf("{0} (longer)", &[&words(p)]),
+        _ => words(short),
+    }
+}
+
+fn item_cell(cx: &GameCtx, edition: Edition, row: &str) -> Cell {
+    let item = cx.text(&join(row, "Item")).unwrap_or_default();
+    Cell { title: item_name(cx, edition, row), count: cx.int(&join(row, "Count")), empty: item.is_empty(), modified: cx.modified(row), tint: None }
 }
 
 /// The armour rows named the same in the tree and on screen.
@@ -270,7 +297,7 @@ fn slot_panels(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
             let mut sel = selection(ui, id);
             let n = main.len();
             let mut grid = |ui: &mut Ui, cx: &GameCtx, rows: &[String], from: usize| {
-                let cells: Vec<Cell> = rows.iter().map(|r| item_cell(cx, r)).collect();
+                let cells: Vec<Cell> = rows.iter().map(|r| item_cell(cx, slots.edition, r)).collect();
                 if let Some(i) = cell_grid(ui, &cells, 9, sel.and_then(|s| s.checked_sub(from)), accent) {
                     sel = if sel == Some(from + i) { None } else { Some(from + i) };
                     select(ui, id, sel);
@@ -345,7 +372,7 @@ fn slot_details(ui: &mut Ui, cx: &mut GameCtx, slots: &Slots, id: &str, row: &st
     let item = cx.text(&at("Item")).unwrap_or_default();
     ui.label(RichText::new(slot_name(id, row)).strong());
     if item.is_empty() && !edition.adds() {
-        ui.weak(tr("Items can only be added to saves from Java 1.13 or later."));
+        ui.weak(tr("Items can only be added to saves from Java 1.8 or later. An old save with nothing in its inventory doesn't say which version it is from."));
         return;
     }
     let mut pick = None;
@@ -353,26 +380,46 @@ fn slot_details(ui: &mut Ui, cx: &mut GameCtx, slots: &Slots, id: &str, row: &st
     egui::Grid::new((id, "slot")).num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
         cx.label(ui, "Item", &at("Item"));
         if edition.adds() {
-            let known: Vec<(String, &str)> = slots::items().iter().filter(|i| edition.offers(i)).map(|i| (name_of(i.id), i.id)).collect();
-            let mut names: Vec<String> = known.iter().map(|(n, _)| n.clone()).collect();
+            // Before 1.13 the damage picks one of several items with the same id.
+            let mut known: Vec<(String, &str, i64)> = slots::items().iter().filter(|i| edition.offers(i)).map(|i| (name_of(i.id), i.id, 0)).collect();
+            known.extend(edition.legacy().map(|i| (i.name.to_string(), i.id, i.damage)));
+            let mut names: Vec<String> = known.iter().map(|(n, ..)| n.clone()).collect();
             names.sort();
-            let shown = if item.is_empty() { tr("(empty)").to_string() } else { name_of(&item) };
+            let shown = if item.is_empty() { tr("(empty)").to_string() } else if edition.holds_potion(&item) { name_of(&item) } else { item_name(cx, edition, row) };
             if let Some(Value::String(n)) = widgets::choice_editor_named(ui, &format!("mc_item_{id}"), &shown, &names, 220.0, tr("Item")) {
-                pick = known.iter().find(|(k, _)| *k == n).map(|(_, i)| format!("minecraft:{i}")); // i18n-ok: an item id
+                pick = known.iter().find(|(k, ..)| *k == n).map(|(_, i, d)| (format!("minecraft:{i}"), *d)); // i18n-ok: an item id
             }
         } else {
             cx.editor_named(ui, &at("Item"), 220.0, tr("Item"));
         }
         ui.end_row();
+        if edition.holds_potion(&item) {
+            let potion = cx.text(&at("Potion")).unwrap_or_default();
+            let known: Vec<(String, String)> = edition.potions().map(|p| (potion_name(&p), p)).collect();
+            let mut names: Vec<String> = known.iter().map(|(n, _)| n.clone()).collect();
+            names.sort();
+            cx.label(ui, "Potion", &at("Potion"));
+            let shown = if potion.is_empty() { tr("(none)").to_string() } else { potion_name(&potion) };
+            if let Some(Value::String(n)) = widgets::choice_editor_named(ui, &format!("mc_potion_{id}"), &shown, &names, 220.0, tr("Potion")) {
+                if let Some((_, p)) = known.into_iter().find(|(k, _)| *k == n) {
+                    cx.set(&at("Potion"), p.into());
+                }
+            }
+            ui.end_row();
+        }
         if !item.is_empty() {
             cx.grid_row(ui, "Count", &at("Count"), boxes);
-            if wears(cx, row) || (edition.adds() && cx.int(&at("Damage")).is_some_and(|d| d > 0)) {
+            if wears(cx, row) || (edition.flat() && cx.int(&at("Damage")).is_some_and(|d| d > 0)) {
                 cx.grid_row(ui, "Damage taken", &at("Damage"), boxes);
             }
         }
     });
-    if let Some(i) = pick {
+    if let Some((i, damage)) = pick {
         cx.set(&at("Item"), i.into());
+        // Another item starts with no damage, which is also its first kind.
+        if cx.int(&at("Damage")) != Some(damage) && !wears(cx, row) {
+            cx.set(&at("Damage"), damage.into());
+        }
     }
     if item.is_empty() {
         return;
@@ -646,12 +693,21 @@ mod tests {
     /// The list of items is picked from by name, so no two may share one.
     #[test]
     fn item_and_enchantment_names_are_unique() {
-        for names in [slots::items().iter().map(|i| name_of(i.id)).collect::<Vec<_>>(), slots::enchantments().iter().map(|e| name_of(e.id)).collect()] {
+        let old = |v| Edition::Java(v).legacy().map(|i| i.name.to_string()).collect::<Vec<_>>();
+        let potions = Edition::Bedrock.potions().chain(Edition::Java(4325).potions().filter(|p| p.ends_with("luck"))).map(|p| potion_name(&p)).collect();
+        for names in [slots::items().iter().map(|i| name_of(i.id)).collect(), slots::enchantments().iter().map(|e| name_of(e.id)).collect(), old(1), old(1139), potions] {
             let mut n = names.clone();
             n.sort();
             n.dedup();
             assert_eq!(n.len(), names.len());
         }
+    }
+
+    #[test]
+    fn potions_have_names() {
+        assert_eq!(potion_name("minecraft:strong_healing"), "Healing II");
+        assert_eq!(potion_name("minecraft:long_night_vision"), "Night vision (longer)");
+        assert_eq!(potion_name("#99"), "Potion 99");
     }
 
     #[test]

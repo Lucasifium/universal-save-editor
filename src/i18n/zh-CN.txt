@@ -46228,8 +46228,8 @@ Bedrock Edition
 Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
 = 时间按游戏刻计算：24,000 刻为一天，0 为日出。开启作弊后，此世界将永久无法获得成就。
 
-A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first.
-= 基岩版世界把玩家及其物品栏存放在世界数据库（db 文件夹）中：要修改玩家的物品堆叠，请把世界导出为 .mcworld 并打开它。请先在游戏中关闭该世界。
+A Bedrock world keeps its players and their inventories in the world's database (the db folder). To change them, close the world in the game and open the newest .log file in that folder, or export the world as a .mcworld and open that.
+= 基岩版世界把玩家及其物品栏保存在世界的数据库（db 文件夹）中。要修改它们，请先在游戏中关闭该世界，再打开该文件夹中最新的 .log 文件，或将世界导出为 .mcworld 后打开。
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)
@@ -48881,14 +48881,14 @@ Game mode for new players
 Hotbar {0}
 = 快捷栏 {0}
 
-Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
-= 保存后，把修改过的 .mcworld 导入游戏。基岩版不能添加建筑方块，但可以添加工具、护甲、食物、材料和其他物品。
+If you opened an exported .mcworld, import it into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= 如果你打开的是导出的 .mcworld，保存后请将其导入游戏。基岩版不能添加建筑方块，但可以添加工具、盔甲、食物、材料和其他物品。
 
 Inside it
 = 内含物品
 
-Items can only be added to saves from Java 1.13 or later.
-= 只有 Java 1.13 或更高版本的存档才能添加物品。
+Items can only be added to saves from Java 1.8 or later. An old save with nothing in its inventory doesn't say which version it is from.
+= 只能向 Java 1.8 或更高版本的存档添加物品。物品栏为空的旧存档无法看出来自哪个版本。
 
 Lava sources form
 = 形成熔岩源
@@ -48992,8 +48992,8 @@ Water sources form
 XP progress
 = 经验进度
 
-Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
-= 游戏界面：生命、食物、经验、游戏模式、位置、世界设置和游戏规则，以及物品栏、护甲和末影箱的每个格子。可以填充空格子，更换或移除物品，设置数量，修复工具，添加或移除附魔。可打开 level.dat、世界的玩家文件和 game_rules.dat。“制作材料拉满”按钮会把已携带的锭、粗矿、宝石、线、皮革等材料补到 64，不会改动末影珍珠、末影之眼等进度物品。也能打开基岩版：世界的 level.dat（游戏模式、难度、作弊、游戏规则）和导出的 .mcworld（玩家的物品、生命、经验和位置）
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, choose potions, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld or the newest .log in the world's db folder (the player's items, health, XP and position)
+= 游戏界面：生命、食物、经验、游戏模式、位置、世界设置和游戏规则，以及物品栏、护甲和末影箱的每个格子。可以填充空格子，更换或移除物品，设置数量，修复工具，选择药水，添加或移除附魔。可打开 level.dat、世界的玩家文件和 game_rules.dat。“制作材料拉满”按钮会把已携带的锭、粗矿、宝石、线、皮革等材料补到 64，不会改动末影珍珠、末影之眼等进度物品。也能打开基岩版：世界的 level.dat（游戏模式、难度、作弊、游戏规则）和导出的 .mcworld，或世界 db 文件夹中最新的 .log（玩家的物品、生命、经验和位置）
 
 Chapter 2 or later
 = 第2章及以后
@@ -54213,3 +54213,15 @@ Chaingun rounds
 
 Shurikens
 = 手里剑
+
+The player of this Minecraft Bedrock world. Close the world in the game before you save. After you have played, open the newest .log file instead: the game starts a new one.
+= 这是该 Minecraft 基岩版世界的玩家。保存前请先在游戏中关闭该世界；游玩之后游戏会新建文件，请重新打开最新的 .log。
+
+Potion
+= 药水
+
+Potion {0}
+= 药水 {0}
+
+{0} (longer)
+= {0}（延长）
