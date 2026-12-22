@@ -75,7 +75,8 @@ impl App {
         if before == v && derived.is_empty() {
             return Ok(false);
         }
-        let merge = matches!(&self.last_edit, Some((p, t)) if *p == ptr && now - t < 1.5);
+        // Typing in one box is one step; two entries added to one list are two.
+        let merge = !v.is_array() && matches!(&self.last_edit, Some((p, t)) if *p == ptr && now - t < 1.5);
         let mut dropped = false;
         match (merge, self.undo.last_mut()) {
             (true, Some(Change::Value { ptr: p, before: b, after, extra })) if *p == ptr => {

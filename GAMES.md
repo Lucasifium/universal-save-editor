@@ -451,7 +451,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Neverwinter Nights: Enhanced Edition | *Character*: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module `.sav`, with `player.bic` kept in step) or a vault character (`.bic`). |
 | Ni no Kuni II: Revenant Kingdom | *Saved game*: guilders, kingsguilders, tokens and difficulty. *Party*: each member's experience, HP and MP. *Items*: all 554 remedies, sweets, meals, ingredients and materials by name, with a Max crafting materials button (999 each). *Statistics*. |
 | Ni no Kuni: Wrath of the White Witch Remastered | *Party*: each character's and familiar's level, HP, MP and six stats, from `savedata00` and the other slots. Turn Steam Cloud off for the game first. |
-| NieR Replicant ver.1.22474487139... | *Slots*: health, level, experience, money, recovery items and materials, with Max crafting materials (99 each), from `GAMEDATA`. |
+| NieR Replicant ver.1.22474487139... | *Slots*: health, level, experience, money, weapons and their levels, recovery items, seeds, crops, bait, fish and materials, with Max crafting materials (99 each), from `GAMEDATA`. |
 | NieR:Automata | Money, experience (with the level it gives), every recovery item and material by name (99 each), weapons and their levels (1 to 4), plug-in chips (level, storage cost, new chips) and a *Max crafting materials* button. |
 | Nine Sols | *Yi*: gold, level, experience, skill points left, total skill level and the death count. *Story*: the credits, second playthrough and ending flags, from `flags.sav`. |
 | Nioh 2 | *Samurai*: amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name, from `SAVEDATA.BIN`. Counts of consumables, smithing materials and ammunition can be set from 1 to 9,999. Tea sets and key items are listed. Weapons, armour, soul cores and accessories have an editable level, familiarity (up to the limit of their rarity) and effect values. Some effects are shown only. Edit offline only. |
@@ -759,7 +759,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Y</strong> (12)</summary>
+<summary><strong>Y</strong> (13)</summary>
 
 | Game | Screen |
 |---|---|
@@ -769,8 +769,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Yakuza 5 Remastered | *Kiryu, Saejima, Akiyama, Shinada & Haruka*: each one's money, experience and skill orbs. |
 | Yakuza 6: The Song of Life | Money, HP and Kiryu's five experience pools. Every other value is in the Tree. |
 | Yakuza Kiwami | *Kiryu*: money and the experience he hasn't spent yet (save and autosave files). |
-| Yakuza Kiwami 2, Like a Dragon (Dragon Engine) | *Player*: money, HP, Kiwami 2's experience pools and Like a Dragon's whole party (level, experience, HP, MP). Every other value is in the Tree. |
+| Yakuza Kiwami 2 (Dragon Engine) | *Player*: money, HP and the experience pools. Every other value is in the Tree. |
 | Yakuza Kiwami 3 & Dark Ties | *Kiryu*: money, plus each character's HP and heat. Every other value is in the Tree. |
+| Yakuza: Like a Dragon | *Party*: money, and every member's level, experience, HP and MP. *Bag*: 269 items by name, up to the most the bag holds of each, including ones you don't have yet. **Max crafting materials** sets the lumber, cloth, metals and other parts you carry to 500. Every other value is in the Tree. |
 | Youtubers Life | *Youtuber*: money, house, work hours, your channel (subscribers, views, status) and every youtuber's needs, skills, levels and experience. |
 | Ys VIII: Lacrimosa of DANA | *Party*: play time, Adol's and Laxia's weapon, armour and accessories (by item id) and every item you hold with its count, up to 999. |
 | Ys: The Oath in Felghana | *Adol*: level, maximum HP, experience, gold and the difficulty (all six levels). |

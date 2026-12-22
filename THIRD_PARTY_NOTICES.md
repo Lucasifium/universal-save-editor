@@ -228,6 +228,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [game-tools-collection (Super Mario RPG save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [DQ11_NS (Dragon Quest XI S save key and field positions)](https://github.com/turtle-insect/DQ11_NS) | turtle-insect | GPL-3.0 |
 | [Yggdrasil modding resource (Dragon Quest XI S item ids and names, used for `src/fmt/dq11_items.rs`)](https://sites.google.com/view/dqxi-commands) | Yggdrasil contributors | facts only (ids and names), credited |
+| [Yakuza-Like-A-Dragon-Save-Editor (Yakuza: Like a Dragon item numbers and names, party order)](https://github.com/zXIJz999/Yakuza-Like-A-Dragon-Save-Editor) | zXIJz999 | facts only (ids and names), credited |
 | [XC2SaveNETThingy (Xenoblade Chronicles 2 save layout: gold, drivers, item box)](https://github.com/damysteryman/XC2SaveNETThingy) | damysteryman | facts only (offsets), credited |
 | [Xenoblade Data (Xenoblade Chronicles 2 item names, limits and idea levels)](https://xenobladedata.github.io/) | xenobladedata contributors | facts only (names and numbers), credited |
 | [Xenoblade Data (Xenoblade Chronicles 3 item, gem, class and character names, class points)](https://xenobladedata.github.io/) | xenobladedata contributors | facts only (names and numbers), credited |
