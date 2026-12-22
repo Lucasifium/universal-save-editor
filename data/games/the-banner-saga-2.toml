@@ -1,0 +1,101 @@
+name = "The Banner Saga 2"
+tab = "Caravan"
+accent = [190, 130, 70]
+markers = ["/=?saga_id=saga2/caravans/0/legend/renown", "/cast_info"]
+subtitle = '''resume.save.json or a sav_*.save.json from %APPDATA%\TheBannerSaga2\Local Store\save\saga2. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.'''
+tiles = [
+    ["Renown", "/caravans/=?name=hero_caravan/legend/renown"],
+    ["Supplies", "/caravans/=?name=hero_caravan/vars/supplies"],
+]
+
+[[sections]]
+title = "Main caravan"
+rows = [
+    ["Renown", "/caravans/=?name=hero_caravan/legend/renown"],
+    ["Supplies", "/caravans/=?name=hero_caravan/vars/supplies"],
+    ["Morale", "/caravans/=?name=hero_caravan/vars/morale"],
+    ["Fighters", "/caravans/=?name=hero_caravan/vars/num_fighters"],
+    ["Clansmen", "/caravans/=?name=hero_caravan/vars/num_peasants"],
+    ["Varl", "/caravans/=?name=hero_caravan/vars/num_varl"],
+]
+
+[[sections]]
+title = "Bolverk's caravan"
+rows = [
+    ["Renown", "/caravans/=?name=bolverk_caravan/legend/renown"],
+    ["Supplies", "/caravans/=?name=bolverk_caravan/vars/supplies"],
+    ["Morale", "/caravans/=?name=bolverk_caravan/vars/morale"],
+    ["Fighters", "/caravans/=?name=bolverk_caravan/vars/num_fighters"],
+    ["Clansmen", "/caravans/=?name=bolverk_caravan/vars/num_peasants"],
+    ["Varl", "/caravans/=?name=bolverk_caravan/vars/num_varl"],
+]
+
+[[sections]]
+title = "Iver's caravan"
+rows = [
+    ["Renown", "/caravans/=?name=iver_caravan/legend/renown"],
+    ["Supplies", "/caravans/=?name=iver_caravan/vars/supplies"],
+    ["Morale", "/caravans/=?name=iver_caravan/vars/morale"],
+    ["Fighters", "/caravans/=?name=iver_caravan/vars/num_fighters"],
+    ["Clansmen", "/caravans/=?name=iver_caravan/vars/num_peasants"],
+    ["Varl", "/caravans/=?name=iver_caravan/vars/num_varl"],
+]
+
+[[tables]]
+title = "Heroes"
+path = "/cast_info"
+cols = [
+    ["Rank", "/stat_ups/RANK"],
+    ["Kills", "/stat_ups/KILLS"],
+    ["Strength", "/stat_ups/STRENGTH"],
+    ["Armor", "/stat_ups/ARMOR"],
+    ["Willpower", "/stat_ups/WILLPOWER"],
+    ["Exertion", "/stat_ups/EXERTION"],
+    ["Armor break", "/stat_ups/ARMOR_BREAK"],
+    ["Days injured", "/stat_ups/INJURY"],
+]
+only = ["!narrator"]
+names = [
+    ["aleo", "Aleo"],
+    ["alette", "Alette"],
+    ["bak", "Bak"],
+    ["bersi", "Bersi"],
+    ["bolverk", "Bolverk"],
+    ["canary", "Canary"],
+    ["dagr", "Dagr"],
+    ["derdriu", "Derdriu"],
+    ["dytch", "Dytch"],
+    ["egil", "Egil"],
+    ["eirik", "Eirik"],
+    ["ekkill", "Ekkill"],
+    ["eyvind", "Eyvind"],
+    ["fasolt", "Fasolt"],
+    ["finnr", "Finnr"],
+    ["folka", "Folka"],
+    ["griss", "Griss"],
+    ["gudmundr", "Gudmundr"],
+    ["gunnulf", "Gunnulf"],
+    ["hakon", "Hakon"],
+    ["hogun", "Hogun"],
+    ["holfi", "Holfi"],
+    ["iver", "Iver"],
+    ["josurr", "Josurr"],
+    ["juno", "Juno"],
+    ["krumr", "Krumr"],
+    ["ludin", "Ludin"],
+    ["mogr", "Mogr"],
+    ["mogun", "Mogun"],
+    ["nid", "Nid"],
+    ["nikels", "Nikels"],
+    ["oddleif", "Oddleif"],
+    ["oli", "Oli"],
+    ["roech", "Roech"],
+    ["rook", "Rook"],
+    ["rugga", "Rugga"],
+    ["scathach", "Scathach"],
+    ["sigbjorn", "Sigbjorn"],
+    ["sparr", "Sparr"],
+    ["tryggvi", "Tryggvi"],
+    ["yrsa", "Yrsa"],
+    ["zefr", "Zefr"],
+]

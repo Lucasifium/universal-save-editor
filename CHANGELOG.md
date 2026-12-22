@@ -23,6 +23,26 @@
 - Voidtrain: new screen for research points, ammo and the backpack.
 - Content Warning: new screen for money, the day and the quota.
 - The Ascent: new screen for credits, skill points, components and skills.
+- Age of Empires III: new screen for home city name, level, experience and shipment points.
+- SimCity 4: new screen for the city's funds.
+- Caesar III: new screen for the treasury, taxes, wages, ratings, gods and savings.
+- Starpoint Gemini 2: new screen for credits, experience, skill and perk points, and the ship's hull, troops and missiles.
+- Garfield Kart: new screen for coins.
+- Nova Lands: new screen for credits, level, skill points, health and oxygen.
+- PowerWash Simulator: new screen for career money.
+- World of Goo: new screen for the best result of every finished level.
+- The Banner Saga 3: both caravans now have their own renown, supplies and morale, and the hero table also shows armor break and injuries.
+- Ridge Racer Unbounded: new screen for domination points, score and districts.
+- Xenon Racer: new screen for career championships and race counts.
+- Warhammer 40,000: Shootas, Blood & Teef: new screen for teef, campaign levels and kill counters.
+- Parisian Brasserie Simulator: new screen for money, satisfaction, dish prices and ingredients.
+- Little Big Workshop: new screen for money and development points.
+- Silent Hunter 4: Wolves of the Pacific: new screen for renown, rating, patrols, sunk tonnage and crew promotions.
+- Streamer Daily: new screen for money, Bitcoin, followers, level, skill points and needs.
+- Car For Sale Simulator 2023: new screen for cash, level, skill points, tools, taxes and the loan.
+- Ash of Gods: Redemption: new screen for gold, strix, morale, and companions' loyalty and injuries.
+- The Banner Saga 2: new screen for each caravan's renown, supplies, morale and people, and every hero's stats.
+- The Banner Saga: new screen for each caravan's renown, supplies, morale and people, and every hero's stats.
 - Dark Souls Remastered and Prepare to Die Edition: change your name, New Game+ cycle, covenant, bosses, bonfire kindling and Estus Flask level, and pick a weapon's infusion or an armor's level. Items can now be edited in the Prepare to Die Edition too.
 - Dark Souls II: Scholar of the First Sin: change your name and New Game+ cycle, infuse weapons, level armor, and add gestures and items in the item box. Every item now stops at the game's own limits. Adding the Dagger, Longsword, Knight set and some others now gives you the real item.
 - Dark Souls III: add key items, attune spells, split and level the Estus Flasks, and tick single bonfires and gestures. Item counts stop at the game's own limits, and added weapons and armor are now stored the way the game stores its own.

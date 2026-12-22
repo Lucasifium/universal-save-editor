@@ -43410,3 +43410,372 @@ Naninovel
 
 Twine
 = Twine
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json 또는 sav_*.save.json: %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. 각 캐러밴의 명성, 보급품, 사기, 인원과 각 영웅의 등급, 처치 수, 능력치 보너스. 먼저 게임을 종료하세요.
+
+Rook's caravan
+= 루크의 캐러밴
+
+Clansmen
+= 씨족민
+
+Hakon's caravan
+= 하콘의 캐러밴
+
+Armor break
+= 방어구 파괴
+
+Days injured
+= 부상 일수
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json 또는 sav_*.save.json: %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. 각 캐러밴의 명성, 보급품, 사기, 인원과 각 영웅의 등급, 처치 수, 능력치 보너스. 먼저 게임을 종료하세요.
+
+Main caravan
+= 본대 캐러밴
+
+Bolverk's caravan
+= 볼베르크의 캐러밴
+
+Iver's caravan
+= 이버의 캐러밴
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json 또는 sav_*.save.json: %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. 각 캐러밴의 명성, 보급품, 사기, 인원과 각 영웅의 등급, 처치 수, 능력치 보너스. 먼저 게임을 종료하세요.
+
+Journey
+= 여정
+
+slot<n>.jp or slot<n>.jpz from %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Gold, strix and morale of both caravans, and how loyal and how badly hurt each companion is, at the newest point of the save. Close the game first.
+= slot<n>.jp 또는 slot<n>.jpz: %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. 두 캐러밴의 골드, 스트릭스, 사기와 각 동료의 충성심과 부상 정도. 세이브의 가장 최근 시점 값입니다. 먼저 게임을 종료하세요.
+
+Strix
+= 스트릭스
+
+Thorn's caravan
+= 쏜의 캐러밴
+
+Team morale
+= 팀 사기
+
+Lo Pheng's group
+= 로 펭 일행
+
+Injury
+= 부상
+
+Dealership
+= 자동차 매장
+
+gamesaves.cfs23 from %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Cash, level, skill points, tools and what you owe in taxes and loans. Close the game first.
+= gamesaves.cfs23: %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. 현금, 레벨, 스킬 포인트, 도구, 내야 할 세금과 대출. 먼저 게임을 종료하세요.
+
+Dealer
+= 딜러
+
+Office name
+= 사무실 이름
+
+Days played
+= 플레이한 날
+
+Tablets
+= 태블릿
+
+Beer
+= 맥주
+
+Auction tickets
+= 경매 티켓
+
+Taxes and loan
+= 세금과 대출
+
+Office tax
+= 사무실 세금
+
+Car tax
+= 자동차 세금
+
+Car tax not billed yet
+= 아직 청구되지 않은 자동차 세금
+
+Bank tax
+= 은행 세금
+
+Employee tax
+= 직원 세금
+
+Next payment
+= 다음 납부액
+
+Garage
+= 차고
+
+Streamer
+= 스트리머
+
+Karakter.xml from Documents\\Streamer Daily\\Saves\\<save>. Money, Bitcoin, followers, level, skill points, needs and the loan. Needs run from 0 to 1. Close the game first.
+= Karakter.xml: Documents\\Streamer Daily\\Saves\\<save>. 돈, 비트코인, 팔로워, 레벨, 스킬 포인트, 욕구, 대출. 욕구는 0에서 1까지입니다. 먼저 게임을 종료하세요.
+
+Bitcoin
+= 비트코인
+
+Channel name
+= 채널 이름
+
+Loan payment
+= 대출 상환액
+
+Needs (0 to 1)
+= 욕구(0~1)
+
+Physical needs
+= 신체 욕구
+
+CareerTrack.upc from Documents\\SH4\\data\\cfg\\SaveGames\\<number>. The captain's renown, rating, finished patrols and sunk tonnage. The game shows at most 99,999 renown. Close the game first.
+= CareerTrack.upc: Documents\\SH4\\data\\cfg\\SaveGames\\<number>. 함장의 명성과 평가, 마친 초계 임무, 격침 톤수. 게임에는 명성이 최대 99,999까지 표시됩니다. 먼저 게임을 종료하세요.
+
+Tonnage sunk
+= 격침 톤수
+
+Patrols completed
+= 완료한 초계 임무
+
+Ships sunk
+= 격침한 배
+
+Warship tonnage
+= 군함 톤수
+
+Merchant tonnage
+= 상선 톤수
+
+Crew promotions to give
+= 남은 승무원 진급
+
+A .save file from %USERPROFILE%\\AppData\\LocalLow\\Mirage Game Studios\\Little Big Workshop\\saves. Money and development points. Close the game first.
+= .save 파일: %USERPROFILE%\\AppData\\LocalLow\\Mirage Game Studios\\Little Big Workshop\\saves. 돈과 개발 포인트. 먼저 게임을 종료하세요.
+
+Development points
+= 개발 포인트
+
+Brasserie
+= 브라스리
+
+UserSave<n>.sav from %LOCALAPPDATA%\\BrasserieSimulator\\Saved\\SaveGames. Money, customer satisfaction, dish prices and the ingredients in each fridge and rack. Close the game first.
+= UserSave<n>.sav: %LOCALAPPDATA%\\BrasserieSimulator\\Saved\\SaveGames. 돈, 손님 만족도, 요리 가격, 각 냉장고와 선반의 재료. 먼저 게임을 종료하세요.
+
+Customer satisfaction (0 to 1)
+= 손님 만족도(0~1)
+
+Total earnings
+= 총수익
+
+Total expenses
+= 총지출
+
+Dish prices
+= 요리 가격
+
+Stored ingredients
+= 보관 중인 재료
+
+Mayonnaise
+= 마요네즈
+
+Lemon
+= 레몬
+
+Ribeye
+= 립아이
+
+Salad
+= 샐러드
+
+Bread basket
+= 빵 바구니
+
+Bread
+= 빵
+
+Coffee
+= 커피
+
+Potato
+= 감자
+
+Pepper
+= 후추
+
+Coke
+= 콜라
+
+Glass
+= 유리잔
+
+Ork
+= 오크
+
+savedData.sav from %USERPROFILE%\\AppData\\LocalLow\\Rogueside\\Shootas, Blood & Teef. Teef to spend, the unlocked campaign levels and the kill counters. Close the game first.
+= savedData.sav: %USERPROFILE%\\AppData\\LocalLow\\Rogueside\\Shootas, Blood & Teef. 쓸 수 있는 이빨, 해금된 캠페인 레벨, 처치 수. 먼저 게임을 종료하세요.
+
+Teef
+= 이빨
+
+Stikkbombs left
+= 남은 스틱봄
+
+Boss kills
+= 보스 처치 수
+
+Miniboss kills
+= 중간 보스 처치 수
+
+Levels completed
+= 완료한 레벨
+
+Squigs eaten
+= 먹은 스퀴그
+
+Teef spent
+= 쓴 이빨
+
+GameProgression.sav from %LOCALAPPDATA%\\3DClouds\\XenonRacer\\Saved\\SaveGames. The career championships that are locked, and your races and wins. Close the game first.
+= GameProgression.sav: %LOCALAPPDATA%\\3DClouds\\XenonRacer\\Saved\\SaveGames. 잠겨 있는 커리어 챔피언십과 레이스 수, 승리 수. 먼저 게임을 종료하세요.
+
+Races won
+= 이긴 레이스
+
+Races played
+= 참가한 레이스
+
+Career championships
+= 커리어 챔피언십
+
+savepool.xml from Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded. Domination points, score, and the districts of Shatter Bay you may race in. Close the game first.
+= savepool.xml: Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded. 도미네이션 포인트, 점수, 레이스할 수 있는 섀터 베이 구역. 먼저 게임을 종료하세요.
+
+Domination points
+= 도미네이션 포인트
+
+Score outside the career
+= 커리어 외 점수
+
+Dominated
+= 장악함
+
+pers3.dat from %LOCALAPPDATA%\\2DBoy\\WorldOfGoo. The most goo balls, fewest moves and best time of every level you have finished. Close the game first.
+= pers3.dat: %LOCALAPPDATA%\\2DBoy\\WorldOfGoo. 완료한 각 레벨의 최다 구 볼, 최소 이동 횟수, 최고 기록. 먼저 게임을 종료하세요.
+
+Most goo balls
+= 최다 구 볼
+
+Fewest moves
+= 최소 이동 횟수
+
+Player.sav from %USERPROFILE%\\AppData\\LocalLow\\FuturLab\\PowerWash Simulator\\SaveData\\<number>. The money for washers, nozzles and soap. Close the game first.
+= Player.sav: %USERPROFILE%\\AppData\\LocalLow\\FuturLab\\PowerWash Simulator\\SaveData\\<number>. 세척기, 노즐, 세제를 살 돈. 먼저 게임을 종료하세요.
+
+Jobs started
+= 시작한 작업
+
+WORLD<number>.dat from %USERPROFILE%\\AppData\\LocalLow\\BEHEMUTT\\Nova Lands\\Worlds. Credits, level, experience, skill points, health and oxygen. Close the game first.
+= WORLD<number>.dat: %USERPROFILE%\\AppData\\LocalLow\\BEHEMUTT\\Nova Lands\\Worlds. 크레딧, 레벨, 경험치, 스킬 포인트, 체력, 산소. 먼저 게임을 종료하세요.
+
+The save file from %USERPROFILE%\\AppData\\LocalLow\\Anuman Interactive\\Garfield Kart. The coins to spend on karts, hats and spoilers. Close the game first.
+= 세이브 파일: %USERPROFILE%\\AppData\\LocalLow\\Anuman Interactive\\Garfield Kart. 카트, 모자, 스포일러에 쓸 코인. 먼저 게임을 종료하세요.
+
+A .sgs file from Steam\\steamapps\\common\\Starpoint Gemini 2\\Saves. Credits, experience, skill and perk points, and the ship's hull, troops and missiles. Close the game first.
+= .sgs 파일: Steam\\steamapps\\common\\Starpoint Gemini 2\\Saves. 크레딧, 경험치, 스킬 포인트와 특전 포인트, 함선의 선체, 병력, 미사일. 먼저 게임을 종료하세요.
+
+Launchers
+= 발사대
+
+A .sav file from the Caesar 3 game folder. The treasury, taxes, wages, city mood and health, the four ratings, how the gods feel and the governor's savings. Close the game first.
+= Caesar 3 게임 폴더에 있는 .sav 파일. 국고, 세금, 임금, 도시 분위기와 건강, 네 가지 평가, 신들의 기분, 총독의 저축. 먼저 게임을 종료하세요.
+
+Tax rate
+= 세율
+
+Wages
+= 임금
+
+Wages paid by Rome
+= 로마의 임금
+
+City mood
+= 도시 분위기
+
+City health
+= 도시 건강
+
+Ratings
+= 평가
+
+Culture
+= 문화
+
+Prosperity
+= 번영
+
+Peace
+= 평화
+
+Favor
+= 총애
+
+Mood of the gods
+= 신들의 기분
+
+Ceres (farming)
+= 케레스(농업)
+
+Neptune (sea)
+= 넵투누스(바다)
+
+Mercury (trade)
+= 메르쿠리우스(교역)
+
+Mars (war)
+= 마르스(전쟁)
+
+Venus (love)
+= 베누스(사랑)
+
+Governor
+= 총독
+
+Savings
+= 저축
+
+City - <name>.sc4 from Documents\\SimCity 4\\Regions\\<region>. The city's funds, with its mayor and population shown. Close the game first.
+= City - <name>.sc4: Documents\\SimCity 4\\Regions\\<region>. 도시 자금. 시장과 인구도 표시합니다. 먼저 게임을 종료하세요.
+
+Residents
+= 주민
+
+Mayor
+= 시장
+
+Commercial jobs
+= 상업 일자리
+
+Industrial jobs
+= 공업 일자리
+
+Home city
+= 홈 시티
+
+sp_<city>_homecity.xml from Documents\\My Games\\Age of Empires 3\\Savegame. The home city's name, level, experience and the points for new shipment cards. Close the game first.
+= sp_<city>_homecity.xml: Documents\\My Games\\Age of Empires 3\\Savegame. 홈 시티의 이름, 레벨, 경험치와 새 수송 카드에 쓸 포인트. 먼저 게임을 종료하세요.
+
+Shipment points
+= 수송 포인트
+
+City name
+= 도시 이름
+
+Explorer
+= 탐험가

@@ -43239,3 +43239,372 @@ Naninovel
 
 Twine
 = Twine
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json 或 sav_*.save.json，位于 %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1。每支商队的声望、补给、士气和人员，以及每位英雄的等级、击杀数和属性加成。请先关闭游戏。
+
+Rook's caravan
+= 鲁克的商队
+
+Clansmen
+= 氏族成员
+
+Hakon's caravan
+= 哈康的商队
+
+Armor break
+= 破甲
+
+Days injured
+= 受伤天数
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json 或 sav_*.save.json，位于 %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2。每支商队的声望、补给、士气和人员，以及每位英雄的等级、击杀数和属性加成。请先关闭游戏。
+
+Main caravan
+= 主商队
+
+Bolverk's caravan
+= 博尔维克的商队
+
+Iver's caravan
+= 艾弗的商队
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json 或 sav_*.save.json，位于 %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3。每支商队的声望、补给、士气和人员，以及每位英雄的等级、击杀数和属性加成。请先关闭游戏。
+
+Journey
+= 旅程
+
+slot<n>.jp or slot<n>.jpz from %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Gold, strix and morale of both caravans, and how loyal and how badly hurt each companion is, at the newest point of the save. Close the game first.
+= slot<n>.jp 或 slot<n>.jpz，位于 %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods。两支商队的金币、斯特里克斯和士气，以及每位同伴的忠诚度和伤势，取自存档中最新的时间点。请先关闭游戏。
+
+Strix
+= 斯特里克斯
+
+Thorn's caravan
+= 索恩的商队
+
+Team morale
+= 队伍士气
+
+Lo Pheng's group
+= 罗芬的小队
+
+Injury
+= 伤势
+
+Dealership
+= 车行
+
+gamesaves.cfs23 from %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Cash, level, skill points, tools and what you owe in taxes and loans. Close the game first.
+= gamesaves.cfs23，位于 %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data。现金、等级、技能点、工具，以及您欠下的税款和贷款。请先关闭游戏。
+
+Dealer
+= 车商
+
+Office name
+= 办公室名称
+
+Days played
+= 已玩天数
+
+Tablets
+= 平板电脑
+
+Beer
+= 啤酒
+
+Auction tickets
+= 拍卖门票
+
+Taxes and loan
+= 税款与贷款
+
+Office tax
+= 办公室税
+
+Car tax
+= 汽车税
+
+Car tax not billed yet
+= 尚未计入的汽车税
+
+Bank tax
+= 银行税
+
+Employee tax
+= 员工税
+
+Next payment
+= 下次付款
+
+Garage
+= 车库
+
+Streamer
+= 主播
+
+Karakter.xml from Documents\\Streamer Daily\\Saves\\<save>. Money, Bitcoin, followers, level, skill points, needs and the loan. Needs run from 0 to 1. Close the game first.
+= Karakter.xml，位于 Documents\\Streamer Daily\\Saves\\<save>。金钱、比特币、关注者、等级、技能点、需求和贷款。需求的范围是 0 到 1。请先关闭游戏。
+
+Bitcoin
+= 比特币
+
+Channel name
+= 频道名称
+
+Loan payment
+= 贷款还款额
+
+Needs (0 to 1)
+= 需求（0 到 1）
+
+Physical needs
+= 生理需求
+
+CareerTrack.upc from Documents\\SH4\\data\\cfg\\SaveGames\\<number>. The captain's renown, rating, finished patrols and sunk tonnage. The game shows at most 99,999 renown. Close the game first.
+= CareerTrack.upc，位于 Documents\\SH4\\data\\cfg\\SaveGames\\<number>。艇长的声望和评分、完成的巡逻以及击沉吨位。游戏最多显示 99,999 声望。请先关闭游戏。
+
+Tonnage sunk
+= 击沉吨位
+
+Patrols completed
+= 完成的巡逻
+
+Ships sunk
+= 击沉的船只
+
+Warship tonnage
+= 军舰吨位
+
+Merchant tonnage
+= 商船吨位
+
+Crew promotions to give
+= 可用的船员晋升
+
+A .save file from %USERPROFILE%\\AppData\\LocalLow\\Mirage Game Studios\\Little Big Workshop\\saves. Money and development points. Close the game first.
+= .save 文件，位于 %USERPROFILE%\\AppData\\LocalLow\\Mirage Game Studios\\Little Big Workshop\\saves。金钱和研发点数。请先关闭游戏。
+
+Development points
+= 研发点数
+
+Brasserie
+= 法式餐馆
+
+UserSave<n>.sav from %LOCALAPPDATA%\\BrasserieSimulator\\Saved\\SaveGames. Money, customer satisfaction, dish prices and the ingredients in each fridge and rack. Close the game first.
+= UserSave<n>.sav，位于 %LOCALAPPDATA%\\BrasserieSimulator\\Saved\\SaveGames。金钱、顾客满意度、菜品价格，以及每个冰箱和货架中的食材。请先关闭游戏。
+
+Customer satisfaction (0 to 1)
+= 顾客满意度（0 到 1）
+
+Total earnings
+= 总收益
+
+Total expenses
+= 总支出
+
+Dish prices
+= 菜品价格
+
+Stored ingredients
+= 库存食材
+
+Mayonnaise
+= 蛋黄酱
+
+Lemon
+= 柠檬
+
+Ribeye
+= 肋眼牛排
+
+Salad
+= 沙拉
+
+Bread basket
+= 面包篮
+
+Bread
+= 面包
+
+Coffee
+= 咖啡
+
+Potato
+= 土豆
+
+Pepper
+= 胡椒
+
+Coke
+= 可乐
+
+Glass
+= 玻璃杯
+
+Ork
+= 兽人
+
+savedData.sav from %USERPROFILE%\\AppData\\LocalLow\\Rogueside\\Shootas, Blood & Teef. Teef to spend, the unlocked campaign levels and the kill counters. Close the game first.
+= savedData.sav，位于 %USERPROFILE%\\AppData\\LocalLow\\Rogueside\\Shootas, Blood & Teef。可花费的牙齿、已解锁的战役关卡和击杀计数。请先关闭游戏。
+
+Teef
+= 牙齿
+
+Stikkbombs left
+= 剩余棍棒炸弹
+
+Boss kills
+= 首领击杀数
+
+Miniboss kills
+= 小首领击杀数
+
+Levels completed
+= 完成的关卡
+
+Squigs eaten
+= 吃掉的史古格
+
+Teef spent
+= 花费的牙齿
+
+GameProgression.sav from %LOCALAPPDATA%\\3DClouds\\XenonRacer\\Saved\\SaveGames. The career championships that are locked, and your races and wins. Close the game first.
+= GameProgression.sav，位于 %LOCALAPPDATA%\\3DClouds\\XenonRacer\\Saved\\SaveGames。仍未解锁的生涯锦标赛，以及您的比赛场次和胜场。请先关闭游戏。
+
+Races won
+= 获胜场次
+
+Races played
+= 比赛场次
+
+Career championships
+= 生涯锦标赛
+
+savepool.xml from Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded. Domination points, score, and the districts of Shatter Bay you may race in. Close the game first.
+= savepool.xml，位于 Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded。统治点数、分数，以及您可以参赛的碎裂湾城区。请先关闭游戏。
+
+Domination points
+= 统治点数
+
+Score outside the career
+= 生涯以外的分数
+
+Dominated
+= 已统治
+
+pers3.dat from %LOCALAPPDATA%\\2DBoy\\WorldOfGoo. The most goo balls, fewest moves and best time of every level you have finished. Close the game first.
+= pers3.dat，位于 %LOCALAPPDATA%\\2DBoy\\WorldOfGoo。每个已完成关卡的最多粘球数、最少步数和最佳时间。请先关闭游戏。
+
+Most goo balls
+= 最多粘球数
+
+Fewest moves
+= 最少步数
+
+Player.sav from %USERPROFILE%\\AppData\\LocalLow\\FuturLab\\PowerWash Simulator\\SaveData\\<number>. The money for washers, nozzles and soap. Close the game first.
+= Player.sav，位于 %USERPROFILE%\\AppData\\LocalLow\\FuturLab\\PowerWash Simulator\\SaveData\\<number>。用来购买清洗机、喷嘴和清洁剂的金钱。请先关闭游戏。
+
+Jobs started
+= 已开始的工作
+
+WORLD<number>.dat from %USERPROFILE%\\AppData\\LocalLow\\BEHEMUTT\\Nova Lands\\Worlds. Credits, level, experience, skill points, health and oxygen. Close the game first.
+= WORLD<number>.dat，位于 %USERPROFILE%\\AppData\\LocalLow\\BEHEMUTT\\Nova Lands\\Worlds。点数、等级、经验、技能点、生命值和氧气。请先关闭游戏。
+
+The save file from %USERPROFILE%\\AppData\\LocalLow\\Anuman Interactive\\Garfield Kart. The coins to spend on karts, hats and spoilers. Close the game first.
+= 存档文件，位于 %USERPROFILE%\\AppData\\LocalLow\\Anuman Interactive\\Garfield Kart。可用于卡丁车、帽子和尾翼的金币。请先关闭游戏。
+
+A .sgs file from Steam\\steamapps\\common\\Starpoint Gemini 2\\Saves. Credits, experience, skill and perk points, and the ship's hull, troops and missiles. Close the game first.
+= .sgs 文件，位于 Steam\\steamapps\\common\\Starpoint Gemini 2\\Saves。点数、经验、技能点和专长点，以及飞船的船体、部队和导弹。请先关闭游戏。
+
+Launchers
+= 发射器
+
+A .sav file from the Caesar 3 game folder. The treasury, taxes, wages, city mood and health, the four ratings, how the gods feel and the governor's savings. Close the game first.
+= Caesar 3 游戏文件夹中的 .sav 文件。国库、税收、工资、城市情绪与健康、四项评分、众神的心情以及总督的积蓄。请先关闭游戏。
+
+Tax rate
+= 税率
+
+Wages
+= 工资
+
+Wages paid by Rome
+= 罗马支付的工资
+
+City mood
+= 城市情绪
+
+City health
+= 城市健康
+
+Ratings
+= 评分
+
+Culture
+= 文化
+
+Prosperity
+= 繁荣
+
+Peace
+= 和平
+
+Favor
+= 恩宠
+
+Mood of the gods
+= 众神的心情
+
+Ceres (farming)
+= 刻瑞斯（农业）
+
+Neptune (sea)
+= 尼普顿（海洋）
+
+Mercury (trade)
+= 墨丘利（贸易）
+
+Mars (war)
+= 玛尔斯（战争）
+
+Venus (love)
+= 维纳斯（爱情）
+
+Governor
+= 总督
+
+Savings
+= 积蓄
+
+City - <name>.sc4 from Documents\\SimCity 4\\Regions\\<region>. The city's funds, with its mayor and population shown. Close the game first.
+= City - <name>.sc4，位于 Documents\\SimCity 4\\Regions\\<region>。城市的资金，并显示市长和人口。请先关闭游戏。
+
+Residents
+= 居民
+
+Mayor
+= 市长
+
+Commercial jobs
+= 商业岗位
+
+Industrial jobs
+= 工业岗位
+
+Home city
+= 主城
+
+sp_<city>_homecity.xml from Documents\\My Games\\Age of Empires 3\\Savegame. The home city's name, level, experience and the points for new shipment cards. Close the game first.
+= sp_<city>_homecity.xml，位于 Documents\\My Games\\Age of Empires 3\\Savegame。主城的名称、等级和经验，以及用于新运输卡的点数。请先关闭游戏。
+
+Shipment points
+= 运输点数
+
+City name
+= 城市名称
+
+Explorer
+= 探险家

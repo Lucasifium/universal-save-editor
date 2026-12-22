@@ -43245,3 +43245,372 @@ Naninovel
 
 Twine
 = Twine
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json ya da bir sav_*.save.json dosyası, %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Her kervanın şöhreti, erzağı, morali ve insanları ile her kahramanın rütbesi, öldürmeleri ve nitelik bonusları. Önce oyunu kapatın.
+
+Rook's caravan
+= Rook'un kervanı
+
+Clansmen
+= Klan üyeleri
+
+Hakon's caravan
+= Hakon'un kervanı
+
+Armor break
+= Zırh kırma
+
+Days injured
+= Yaralı gün sayısı
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json ya da bir sav_*.save.json dosyası, %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Her kervanın şöhreti, erzağı, morali ve insanları ile her kahramanın rütbesi, öldürmeleri ve nitelik bonusları. Önce oyunu kapatın.
+
+Main caravan
+= Ana kervan
+
+Bolverk's caravan
+= Bolverk'in kervanı
+
+Iver's caravan
+= Iver'in kervanı
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json ya da bir sav_*.save.json dosyası, %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Her kervanın şöhreti, erzağı, morali ve insanları ile her kahramanın rütbesi, öldürmeleri ve nitelik bonusları. Önce oyunu kapatın.
+
+Journey
+= Yolculuk
+
+slot<n>.jp or slot<n>.jpz from %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Gold, strix and morale of both caravans, and how loyal and how badly hurt each companion is, at the newest point of the save. Close the game first.
+= slot<n>.jp ya da slot<n>.jpz, %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. İki kervanın altını, strix'i ve morali ile her yoldaşın sadakati ve yaraları, kaydın en yeni noktasındaki haliyle. Önce oyunu kapatın.
+
+Strix
+= Strix
+
+Thorn's caravan
+= Thorn'un kervanı
+
+Team morale
+= Takım morali
+
+Lo Pheng's group
+= Lo Pheng'in grubu
+
+Injury
+= Yara
+
+Dealership
+= Galeri
+
+gamesaves.cfs23 from %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Cash, level, skill points, tools and what you owe in taxes and loans. Close the game first.
+= gamesaves.cfs23, %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Nakit, seviye, yetenek puanları, aletler ve vergi ile kredi borcunuz. Önce oyunu kapatın.
+
+Dealer
+= Satıcı
+
+Office name
+= Ofis adı
+
+Days played
+= Oynanan gün
+
+Tablets
+= Tabletler
+
+Beer
+= Bira
+
+Auction tickets
+= Müzayede biletleri
+
+Taxes and loan
+= Vergiler ve kredi
+
+Office tax
+= Ofis vergisi
+
+Car tax
+= Araba vergisi
+
+Car tax not billed yet
+= Henüz kesilmemiş araba vergisi
+
+Bank tax
+= Banka vergisi
+
+Employee tax
+= Çalışan vergisi
+
+Next payment
+= Sonraki ödeme
+
+Garage
+= Garaj
+
+Streamer
+= Yayıncı
+
+Karakter.xml from Documents\\Streamer Daily\\Saves\\<save>. Money, Bitcoin, followers, level, skill points, needs and the loan. Needs run from 0 to 1. Close the game first.
+= Karakter.xml, Documents\\Streamer Daily\\Saves\\<save>. Para, Bitcoin, takipçiler, seviye, yetenek puanları, ihtiyaçlar ve kredi. İhtiyaçlar 0 ile 1 arasındadır. Önce oyunu kapatın.
+
+Bitcoin
+= Bitcoin
+
+Channel name
+= Kanal adı
+
+Loan payment
+= Kredi taksiti
+
+Needs (0 to 1)
+= İhtiyaçlar (0-1)
+
+Physical needs
+= Fiziksel ihtiyaçlar
+
+CareerTrack.upc from Documents\\SH4\\data\\cfg\\SaveGames\\<number>. The captain's renown, rating, finished patrols and sunk tonnage. The game shows at most 99,999 renown. Close the game first.
+= CareerTrack.upc, Documents\\SH4\\data\\cfg\\SaveGames\\<number>. Kaptanın şöhreti ve puanı, biten devriyeler ve batırılan tonaj. Oyun en fazla 99.999 şöhret gösterir. Önce oyunu kapatın.
+
+Tonnage sunk
+= Batırılan tonaj
+
+Patrols completed
+= Tamamlanan devriyeler
+
+Ships sunk
+= Batırılan gemiler
+
+Warship tonnage
+= Savaş gemisi tonajı
+
+Merchant tonnage
+= Ticaret gemisi tonajı
+
+Crew promotions to give
+= Verilecek mürettebat terfileri
+
+A .save file from %USERPROFILE%\\AppData\\LocalLow\\Mirage Game Studios\\Little Big Workshop\\saves. Money and development points. Close the game first.
+= Bir .save dosyası, %USERPROFILE%\\AppData\\LocalLow\\Mirage Game Studios\\Little Big Workshop\\saves. Para ve geliştirme puanları. Önce oyunu kapatın.
+
+Development points
+= Geliştirme puanları
+
+Brasserie
+= Brasserie
+
+UserSave<n>.sav from %LOCALAPPDATA%\\BrasserieSimulator\\Saved\\SaveGames. Money, customer satisfaction, dish prices and the ingredients in each fridge and rack. Close the game first.
+= UserSave<n>.sav, %LOCALAPPDATA%\\BrasserieSimulator\\Saved\\SaveGames. Para, müşteri memnuniyeti, yemek fiyatları ve her buzdolabı ile raftaki malzemeler. Önce oyunu kapatın.
+
+Customer satisfaction (0 to 1)
+= Müşteri memnuniyeti (0-1)
+
+Total earnings
+= Toplam kazanç
+
+Total expenses
+= Toplam gider
+
+Dish prices
+= Yemek fiyatları
+
+Stored ingredients
+= Depolanan malzemeler
+
+Mayonnaise
+= Mayonez
+
+Lemon
+= Limon
+
+Ribeye
+= Antrikot
+
+Salad
+= Salata
+
+Bread basket
+= Ekmek sepeti
+
+Bread
+= Ekmek
+
+Coffee
+= Kahve
+
+Potato
+= Patates
+
+Pepper
+= Karabiber
+
+Coke
+= Kola
+
+Glass
+= Bardak
+
+Ork
+= Ork
+
+savedData.sav from %USERPROFILE%\\AppData\\LocalLow\\Rogueside\\Shootas, Blood & Teef. Teef to spend, the unlocked campaign levels and the kill counters. Close the game first.
+= savedData.sav, %USERPROFILE%\\AppData\\LocalLow\\Rogueside\\Shootas, Blood & Teef. Harcanacak dişler, açılan sefer bölümleri ve öldürme sayaçları. Önce oyunu kapatın.
+
+Teef
+= Dişler
+
+Stikkbombs left
+= Kalan sopalı bombalar
+
+Boss kills
+= Yenilen boss'lar
+
+Miniboss kills
+= Yenilen mini boss'lar
+
+Levels completed
+= Tamamlanan bölümler
+
+Squigs eaten
+= Yenen squig'ler
+
+Teef spent
+= Harcanan dişler
+
+GameProgression.sav from %LOCALAPPDATA%\\3DClouds\\XenonRacer\\Saved\\SaveGames. The career championships that are locked, and your races and wins. Close the game first.
+= GameProgression.sav, %LOCALAPPDATA%\\3DClouds\\XenonRacer\\Saved\\SaveGames. Kilitli kariyer şampiyonaları ile yarışlarınız ve galibiyetleriniz. Önce oyunu kapatın.
+
+Races won
+= Kazanılan yarışlar
+
+Races played
+= Girilen yarışlar
+
+Career championships
+= Kariyer şampiyonaları
+
+savepool.xml from Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded. Domination points, score, and the districts of Shatter Bay you may race in. Close the game first.
+= savepool.xml, Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded. Hakimiyet puanları, skor ve Shatter Bay'de yarışabileceğiniz bölgeler. Önce oyunu kapatın.
+
+Domination points
+= Hakimiyet puanları
+
+Score outside the career
+= Kariyer dışı skor
+
+Dominated
+= Hakim olundu
+
+pers3.dat from %LOCALAPPDATA%\\2DBoy\\WorldOfGoo. The most goo balls, fewest moves and best time of every level you have finished. Close the game first.
+= pers3.dat, %LOCALAPPDATA%\\2DBoy\\WorldOfGoo. Bitirdiğiniz her bölümün en çok goo topu, en az hamlesi ve en iyi süresi. Önce oyunu kapatın.
+
+Most goo balls
+= En çok goo topu
+
+Fewest moves
+= En az hamle
+
+Player.sav from %USERPROFILE%\\AppData\\LocalLow\\FuturLab\\PowerWash Simulator\\SaveData\\<number>. The money for washers, nozzles and soap. Close the game first.
+= Player.sav, %USERPROFILE%\\AppData\\LocalLow\\FuturLab\\PowerWash Simulator\\SaveData\\<number>. Yıkama makineleri, başlıklar ve sabun için para. Önce oyunu kapatın.
+
+Jobs started
+= Başlanan işler
+
+WORLD<number>.dat from %USERPROFILE%\\AppData\\LocalLow\\BEHEMUTT\\Nova Lands\\Worlds. Credits, level, experience, skill points, health and oxygen. Close the game first.
+= WORLD<number>.dat, %USERPROFILE%\\AppData\\LocalLow\\BEHEMUTT\\Nova Lands\\Worlds. Kredi, seviye, deneyim, yetenek puanları, sağlık ve oksijen. Önce oyunu kapatın.
+
+The save file from %USERPROFILE%\\AppData\\LocalLow\\Anuman Interactive\\Garfield Kart. The coins to spend on karts, hats and spoilers. Close the game first.
+= Kayıt dosyası, %USERPROFILE%\\AppData\\LocalLow\\Anuman Interactive\\Garfield Kart. Kartlara, şapkalara ve spoylerlere harcanacak jetonlar. Önce oyunu kapatın.
+
+A .sgs file from Steam\\steamapps\\common\\Starpoint Gemini 2\\Saves. Credits, experience, skill and perk points, and the ship's hull, troops and missiles. Close the game first.
+= Bir .sgs dosyası, Steam\\steamapps\\common\\Starpoint Gemini 2\\Saves. Kredi, deneyim, yetenek ve avantaj puanları ile geminin gövdesi, askerleri ve füzeleri. Önce oyunu kapatın.
+
+Launchers
+= Fırlatıcılar
+
+A .sav file from the Caesar 3 game folder. The treasury, taxes, wages, city mood and health, the four ratings, how the gods feel and the governor's savings. Close the game first.
+= Caesar 3 oyun klasöründeki bir .sav dosyası. Hazine, vergiler, ücretler, şehrin keyfi ve sağlığı, dört derece, tanrıların keyfi ve valinin birikimi. Önce oyunu kapatın.
+
+Tax rate
+= Vergi oranı
+
+Wages
+= Ücretler
+
+Wages paid by Rome
+= Roma'nın ödediği ücret
+
+City mood
+= Şehrin keyfi
+
+City health
+= Şehrin sağlığı
+
+Ratings
+= Dereceler
+
+Culture
+= Kültür
+
+Prosperity
+= Refah
+
+Peace
+= Barış
+
+Favor
+= İltimas
+
+Mood of the gods
+= Tanrıların keyfi
+
+Ceres (farming)
+= Ceres (tarım)
+
+Neptune (sea)
+= Neptün (deniz)
+
+Mercury (trade)
+= Merkür (ticaret)
+
+Mars (war)
+= Mars (savaş)
+
+Venus (love)
+= Venüs (aşk)
+
+Governor
+= Vali
+
+Savings
+= Birikim
+
+City - <name>.sc4 from Documents\\SimCity 4\\Regions\\<region>. The city's funds, with its mayor and population shown. Close the game first.
+= City - <name>.sc4, Documents\\SimCity 4\\Regions\\<region>. Şehrin parası; belediye başkanı ve nüfus da gösterilir. Önce oyunu kapatın.
+
+Residents
+= Sakinler
+
+Mayor
+= Belediye başkanı
+
+Commercial jobs
+= Ticaret işleri
+
+Industrial jobs
+= Sanayi işleri
+
+Home city
+= Ana şehir
+
+sp_<city>_homecity.xml from Documents\\My Games\\Age of Empires 3\\Savegame. The home city's name, level, experience and the points for new shipment cards. Close the game first.
+= sp_<city>_homecity.xml, Documents\\My Games\\Age of Empires 3\\Savegame. Ana şehrin adı, seviyesi ve deneyimi ile yeni sevkiyat kartları için puanlar. Önce oyunu kapatın.
+
+Shipment points
+= Sevkiyat puanları
+
+City name
+= Şehir adı
+
+Explorer
+= Kâşif

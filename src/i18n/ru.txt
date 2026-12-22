@@ -43245,3 +43245,372 @@ Naninovel
 
 Twine
 = Twine
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json или файл sav_*.save.json из %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Известность, припасы, боевой дух и люди каждого каравана, а также ранг, убийства и прибавки к характеристикам каждого героя. Сначала закройте игру.
+
+Rook's caravan
+= Караван Рука
+
+Clansmen
+= Люди клана
+
+Hakon's caravan
+= Караван Хакона
+
+Armor break
+= Пробитие брони
+
+Days injured
+= Дней ранен
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json или файл sav_*.save.json из %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Известность, припасы, боевой дух и люди каждого каравана, а также ранг, убийства и прибавки к характеристикам каждого героя. Сначала закройте игру.
+
+Main caravan
+= Главный караван
+
+Bolverk's caravan
+= Караван Больверка
+
+Iver's caravan
+= Караван Ивера
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json или файл sav_*.save.json из %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Известность, припасы, боевой дух и люди каждого каравана, а также ранг, убийства и прибавки к характеристикам каждого героя. Сначала закройте игру.
+
+Journey
+= Путешествие
+
+slot<n>.jp or slot<n>.jpz from %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Gold, strix and morale of both caravans, and how loyal and how badly hurt each companion is, at the newest point of the save. Close the game first.
+= slot<n>.jp или slot<n>.jpz из %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Золото, стриксы и боевой дух обоих караванов, а также преданность и раны каждого спутника на самый последний момент сохранения. Сначала закройте игру.
+
+Strix
+= Стриксы
+
+Thorn's caravan
+= Караван Торна
+
+Team morale
+= Боевой дух отряда
+
+Lo Pheng's group
+= Группа Ло Фэна
+
+Injury
+= Рана
+
+Dealership
+= Автосалон
+
+gamesaves.cfs23 from %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Cash, level, skill points, tools and what you owe in taxes and loans. Close the game first.
+= gamesaves.cfs23 из %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Наличные, уровень, очки навыков, инструменты и ваш долг по налогам и кредитам. Сначала закройте игру.
+
+Dealer
+= Продавец
+
+Office name
+= Название офиса
+
+Days played
+= Сыграно дней
+
+Tablets
+= Планшеты
+
+Beer
+= Пиво
+
+Auction tickets
+= Билеты на аукцион
+
+Taxes and loan
+= Налоги и кредит
+
+Office tax
+= Налог на офис
+
+Car tax
+= Налог на машины
+
+Car tax not billed yet
+= Ещё не начисленный налог на машины
+
+Bank tax
+= Банковский налог
+
+Employee tax
+= Налог на сотрудников
+
+Next payment
+= Следующий платёж
+
+Garage
+= Гараж
+
+Streamer
+= Стример
+
+Karakter.xml from Documents\\Streamer Daily\\Saves\\<save>. Money, Bitcoin, followers, level, skill points, needs and the loan. Needs run from 0 to 1. Close the game first.
+= Karakter.xml из Documents\\Streamer Daily\\Saves\\<save>. Деньги, биткоины, подписчики, уровень, очки навыков, потребности и кредит. Потребности идут от 0 до 1. Сначала закройте игру.
+
+Bitcoin
+= Биткоины
+
+Channel name
+= Название канала
+
+Loan payment
+= Платёж по кредиту
+
+Needs (0 to 1)
+= Потребности (от 0 до 1)
+
+Physical needs
+= Физические потребности
+
+CareerTrack.upc from Documents\\SH4\\data\\cfg\\SaveGames\\<number>. The captain's renown, rating, finished patrols and sunk tonnage. The game shows at most 99,999 renown. Close the game first.
+= CareerTrack.upc из Documents\\SH4\\data\\cfg\\SaveGames\\<number>. Известность и рейтинг капитана, завершённые походы и потопленный тоннаж. Игра показывает не больше 99 999 известности. Сначала закройте игру.
+
+Tonnage sunk
+= Потопленный тоннаж
+
+Patrols completed
+= Завершено походов
+
+Ships sunk
+= Потоплено кораблей
+
+Warship tonnage
+= Тоннаж военных кораблей
+
+Merchant tonnage
+= Тоннаж торговых судов
+
+Crew promotions to give
+= Доступные повышения экипажа
+
+A .save file from %USERPROFILE%\\AppData\\LocalLow\\Mirage Game Studios\\Little Big Workshop\\saves. Money and development points. Close the game first.
+= Файл .save из %USERPROFILE%\\AppData\\LocalLow\\Mirage Game Studios\\Little Big Workshop\\saves. Деньги и очки разработки. Сначала закройте игру.
+
+Development points
+= Очки разработки
+
+Brasserie
+= Брассери
+
+UserSave<n>.sav from %LOCALAPPDATA%\\BrasserieSimulator\\Saved\\SaveGames. Money, customer satisfaction, dish prices and the ingredients in each fridge and rack. Close the game first.
+= UserSave<n>.sav из %LOCALAPPDATA%\\BrasserieSimulator\\Saved\\SaveGames. Деньги, довольство гостей, цены блюд и продукты в каждом холодильнике и на каждой полке. Сначала закройте игру.
+
+Customer satisfaction (0 to 1)
+= Довольство гостей (от 0 до 1)
+
+Total earnings
+= Всего заработано
+
+Total expenses
+= Всего потрачено
+
+Dish prices
+= Цены блюд
+
+Stored ingredients
+= Запасы продуктов
+
+Mayonnaise
+= Майонез
+
+Lemon
+= Лимон
+
+Ribeye
+= Рибай
+
+Salad
+= Салат
+
+Bread basket
+= Корзинка с хлебом
+
+Bread
+= Хлеб
+
+Coffee
+= Кофе
+
+Potato
+= Картофель
+
+Pepper
+= Перец
+
+Coke
+= Кола
+
+Glass
+= Стакан
+
+Ork
+= Орк
+
+savedData.sav from %USERPROFILE%\\AppData\\LocalLow\\Rogueside\\Shootas, Blood & Teef. Teef to spend, the unlocked campaign levels and the kill counters. Close the game first.
+= savedData.sav из %USERPROFILE%\\AppData\\LocalLow\\Rogueside\\Shootas, Blood & Teef. Зубы, которые можно потратить, открытые уровни кампании и счётчики убийств. Сначала закройте игру.
+
+Teef
+= Зубы
+
+Stikkbombs left
+= Осталось палкобомб
+
+Boss kills
+= Убито боссов
+
+Miniboss kills
+= Убито мини-боссов
+
+Levels completed
+= Пройдено уровней
+
+Squigs eaten
+= Съедено сквигов
+
+Teef spent
+= Потрачено зубов
+
+GameProgression.sav from %LOCALAPPDATA%\\3DClouds\\XenonRacer\\Saved\\SaveGames. The career championships that are locked, and your races and wins. Close the game first.
+= GameProgression.sav из %LOCALAPPDATA%\\3DClouds\\XenonRacer\\Saved\\SaveGames. Закрытые чемпионаты карьеры, а также ваши гонки и победы. Сначала закройте игру.
+
+Races won
+= Выиграно гонок
+
+Races played
+= Проведено гонок
+
+Career championships
+= Чемпионаты карьеры
+
+savepool.xml from Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded. Domination points, score, and the districts of Shatter Bay you may race in. Close the game first.
+= savepool.xml из Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded. Очки доминирования, счёт и районы Шаттер-Бей, в которых вам можно гоняться. Сначала закройте игру.
+
+Domination points
+= Очки доминирования
+
+Score outside the career
+= Счёт вне карьеры
+
+Dominated
+= Захвачено
+
+pers3.dat from %LOCALAPPDATA%\\2DBoy\\WorldOfGoo. The most goo balls, fewest moves and best time of every level you have finished. Close the game first.
+= pers3.dat из %LOCALAPPDATA%\\2DBoy\\WorldOfGoo. Больше всего шариков гу, меньше всего ходов и лучшее время каждого пройденного уровня. Сначала закройте игру.
+
+Most goo balls
+= Больше всего шариков гу
+
+Fewest moves
+= Меньше всего ходов
+
+Player.sav from %USERPROFILE%\\AppData\\LocalLow\\FuturLab\\PowerWash Simulator\\SaveData\\<number>. The money for washers, nozzles and soap. Close the game first.
+= Player.sav из %USERPROFILE%\\AppData\\LocalLow\\FuturLab\\PowerWash Simulator\\SaveData\\<number>. Деньги на мойки, насадки и мыло. Сначала закройте игру.
+
+Jobs started
+= Начато работ
+
+WORLD<number>.dat from %USERPROFILE%\\AppData\\LocalLow\\BEHEMUTT\\Nova Lands\\Worlds. Credits, level, experience, skill points, health and oxygen. Close the game first.
+= WORLD<number>.dat из %USERPROFILE%\\AppData\\LocalLow\\BEHEMUTT\\Nova Lands\\Worlds. Кредиты, уровень, опыт, очки навыков, здоровье и кислород. Сначала закройте игру.
+
+The save file from %USERPROFILE%\\AppData\\LocalLow\\Anuman Interactive\\Garfield Kart. The coins to spend on karts, hats and spoilers. Close the game first.
+= Файл сохранения из %USERPROFILE%\\AppData\\LocalLow\\Anuman Interactive\\Garfield Kart. Монеты на карты, шляпы и спойлеры. Сначала закройте игру.
+
+A .sgs file from Steam\\steamapps\\common\\Starpoint Gemini 2\\Saves. Credits, experience, skill and perk points, and the ship's hull, troops and missiles. Close the game first.
+= Файл .sgs из Steam\\steamapps\\common\\Starpoint Gemini 2\\Saves. Кредиты, опыт, очки навыков и перков, а также корпус, десант и ракеты корабля. Сначала закройте игру.
+
+Launchers
+= Пусковые установки
+
+A .sav file from the Caesar 3 game folder. The treasury, taxes, wages, city mood and health, the four ratings, how the gods feel and the governor's savings. Close the game first.
+= Файл .sav из папки игры Caesar 3. Казна, налоги, жалованье, настроение и здоровье города, четыре рейтинга, настроение богов и сбережения губернатора. Сначала закройте игру.
+
+Tax rate
+= Ставка налога
+
+Wages
+= Жалованье
+
+Wages paid by Rome
+= Жалованье в Риме
+
+City mood
+= Настроение города
+
+City health
+= Здоровье города
+
+Ratings
+= Рейтинги
+
+Culture
+= Культура
+
+Prosperity
+= Процветание
+
+Peace
+= Мир
+
+Favor
+= Благосклонность
+
+Mood of the gods
+= Настроение богов
+
+Ceres (farming)
+= Церера (земледелие)
+
+Neptune (sea)
+= Нептун (море)
+
+Mercury (trade)
+= Меркурий (торговля)
+
+Mars (war)
+= Марс (война)
+
+Venus (love)
+= Венера (любовь)
+
+Governor
+= Губернатор
+
+Savings
+= Сбережения
+
+City - <name>.sc4 from Documents\\SimCity 4\\Regions\\<region>. The city's funds, with its mayor and population shown. Close the game first.
+= City - <name>.sc4 из Documents\\SimCity 4\\Regions\\<region>. Средства города; также показаны мэр и население. Сначала закройте игру.
+
+Residents
+= Жители
+
+Mayor
+= Мэр
+
+Commercial jobs
+= Рабочие места в торговле
+
+Industrial jobs
+= Рабочие места в промышленности
+
+Home city
+= Метрополия
+
+sp_<city>_homecity.xml from Documents\\My Games\\Age of Empires 3\\Savegame. The home city's name, level, experience and the points for new shipment cards. Close the game first.
+= sp_<city>_homecity.xml из Documents\\My Games\\Age of Empires 3\\Savegame. Название, уровень и опыт метрополии, а также очки на новые карты поставок. Сначала закройте игру.
+
+Shipment points
+= Очки поставок
+
+City name
+= Название города
+
+Explorer
+= Исследователь

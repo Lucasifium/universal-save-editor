@@ -1,0 +1,63 @@
+name = "Parisian Brasserie Simulator"
+tab = "Brasserie"
+accent = [190, 60, 70]
+kind = "Unreal Engine save (PlayerSaveGame)"
+markers = ["/BrasserieManager/fMoney", "/BrasserieManager/mDishesPrices", "/SaveInfo/sBrasserieName"]
+subtitle = '''UserSave<n>.sav from %LOCALAPPDATA%\BrasserieSimulator\Saved\SaveGames. Money, customer satisfaction, dish prices and the ingredients in each fridge and rack. Close the game first.'''
+tiles = [
+    ["Money", "/BrasserieManager/fMoney"],
+    ["Customers served", "/BrasserieManager/AllTimeServedCustomers"],
+]
+
+[[sections]]
+title = "Brasserie"
+rows = [
+    ["Name", "/BrasserieManager/sName"],
+    ["Money", "/BrasserieManager/fMoney"],
+    ["Customer satisfaction (0 to 1)", "/BrasserieManager/fSatisfaction"],
+    ["Customers served", "/BrasserieManager/AllTimeServedCustomers"],
+    ["Total earnings", "/BrasserieManager/AllTimeEarnings"],
+    ["Total expenses", "/BrasserieManager/AllTimeExpenses"],
+    ["Day", "/DayManager/uCurrentDay"],
+]
+
+[[lists]]
+title = "Dish prices"
+path = "/BrasserieManager/mDishesPrices"
+shape = "map"
+names = [
+    ["EDishes::EDH_Beer", "Beer"],
+    ["EDishes::EDH_Coke", "Coke"],
+    ["EDishes::EDH_RibeyesFries", "Rib eye and fries"],
+    ["EDishes::EDH_Expresso", "Espresso"],
+    ["EDishes::EDH_BreadBasket", "Bread basket"],
+    ["EDishes::EDH_EggsMayo", "Eggs mayonnaise"],
+    ["EDishes::EDH_CremeBrulee", "Crème brûlée"],
+]
+
+[[tables]]
+title = "Stored ingredients"
+path = "/GenericStorages"
+name = ["/Class"]
+cols = [
+    ["Mayonnaise", "/mIngredients/EIngredients::EIG_Mayonnaise"],
+    ["Lemon", "/mIngredients/EIngredients::EIG_Lemon"],
+    ["Ribeye", "/mIngredients/EIngredients::EIG_Ribeye"],
+    ["Salad", "/mIngredients/EIngredients::EIG_Salad"],
+    ["Egg", "/mIngredients/EIngredients::EIG_Egg"],
+    ["Bread basket", "/mIngredients/EIngredients::EIG_BreadBasket"],
+    ["Bread", "/mIngredients/EIngredients::EIG_Bread"],
+    ["Coffee", "/mIngredients/EIngredients::EIG_Coffee"],
+    ["Plate", "/mIngredients/EIngredients::EIG_Plate"],
+    ["Potato", "/mIngredients/EIngredients::EIG_Potato"],
+    ["Pepper", "/mIngredients/EIngredients::EIG_Pepper"],
+    ["Salt", "/mIngredients/EIngredients::EIG_Salt"],
+    ["Coke", "/mIngredients/EIngredients::EIG_Coke"],
+    ["Glass", "/mIngredients/EIngredients::EIG_Glass"],
+    ["Beer", "/mIngredients/EIngredients::EIG_Beer"],
+]
+names = [
+    ["/Game/Blueprints/Storage/BP_Fridge.BP_Fridge_C", "Fridge"],
+    ["/Game/Blueprints/Storage/BP_Rack.BP_Rack_C", "Rack"],
+    ["/Game/Blueprints/Storage/BP_Freezer.BP_Freezer_C", "Freezer"],
+]

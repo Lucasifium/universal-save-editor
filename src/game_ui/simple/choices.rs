@@ -44,10 +44,26 @@ pub const PICKS: &[Pick] = &[
 ];
 
 /// Values the game keeps twice: `(screen, edited value, copy)`. When the first is changed the copy
-/// is set to the same number, so the two never disagree.
+/// is set to the same number (written as text where the copy is text), so the two never disagree.
 pub const MIRRORS: &[(&str, &str, &str)] = &[
+    ("The Banner Saga", "/caravans/=?name=rookcaravan/legend/renown", "/caravans/=?name=rookcaravan/vars/renown"),
+    ("The Banner Saga", "/caravans/=?name=hakoncaravan/legend/renown", "/caravans/=?name=hakoncaravan/vars/renown"),
+    ("The Banner Saga 2", "/caravans/=?name=hero_caravan/legend/renown", "/caravans/=?name=hero_caravan/vars/renown"),
+    ("The Banner Saga 2", "/caravans/=?name=bolverk_caravan/legend/renown", "/caravans/=?name=bolverk_caravan/vars/renown"),
+    ("The Banner Saga 2", "/caravans/=?name=iver_caravan/legend/renown", "/caravans/=?name=iver_caravan/vars/renown"),
+    ("The Banner Saga 3", "/caravans/=?name=hero_caravan/legend/renown", "/caravans/=?name=hero_caravan/vars/renown"),
+    ("The Banner Saga 3", "/caravans/=?name=iver_caravan/legend/renown", "/caravans/=?name=iver_caravan/vars/renown"),
     ("House Flipper", "/moneyProgress/Money", "/moneyProgress/_money"),
 ];
+
+/// `v` in the form `old` has: a number the save also keeps as text stays text there.
+pub fn same_kind(v: &serde_json::Value, old: &serde_json::Value) -> serde_json::Value {
+    match (v, old) {
+        (serde_json::Value::Number(n), serde_json::Value::String(_)) => n.to_string().into(),
+        (serde_json::Value::String(t), serde_json::Value::Number(_)) => t.parse::<serde_json::Number>().map_or_else(|_| old.clone(), Into::into),
+        _ => v.clone(),
+    }
+}
 
 /// Tables whose rows are named by an id that another list of the same save explains:
 /// `(screen, table path, [(list path, pointer of the id inside an entry, pointer of the name)])`.

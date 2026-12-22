@@ -21,6 +21,7 @@ pub enum Kind {
     U32,
     /// Unsigned 64-bit (money in some games).
     U64,
+    I64,
     F32,
     /// A 32-bit float that holds a whole number (shown and edited as one).
     F32Int,
@@ -75,7 +76,7 @@ impl Kind {
             Kind::U8 | Kind::B8 | Kind::Bcd8 | Kind::PercentU8 => 1,
             Kind::I16 | Kind::U16 | Kind::Bcd16 => 2,
             Kind::U24 => 3,
-            Kind::U64 | Kind::F64Int => 8,
+            Kind::U64 | Kind::I64 | Kind::F64Int => 8,
             _ => 4,
         }
     }
@@ -152,6 +153,7 @@ pub fn read(d: &[u8], at: usize, kind: Kind, be: bool) -> Option<Value> {
         Kind::I32 => Value::from(u(4) as u32 as i32),
         Kind::U32 => Value::from(u(4) as u32),
         Kind::U64 => Value::from(u(8)),
+        Kind::I64 => Value::from(u(8) as i64),
         Kind::F32 => crate::tree::round_f32(Value::from(f64::from(f32::from_bits(u(4) as u32)))),
         Kind::F32Int => Value::from(f32::from_bits(u(4) as u32) as i64),
         Kind::F64Int => Value::from(f64::from_bits(u(8)) as i64),
@@ -271,6 +273,7 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
                 Kind::U24 => (0, 0xff_ffff),
                 Kind::I32 => (i32::MIN.into(), i32::MAX.into()),
                 Kind::U64 => (0, u64::MAX.into()),
+                Kind::I64 => (i64::MIN.into(), i64::MAX.into()),
                 _ => (0, u32::MAX.into()),
             };
             let (min, max) = l.range.map_or((tmin, tmax), |(a, b)| (i128::from(a).max(tmin), i128::from(b).min(tmax)));

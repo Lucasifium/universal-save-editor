@@ -109,6 +109,8 @@ pub enum Layer {
     NineKings,
     /// Content Warning: named JSON parts joined by `|` under a version line.
     ContentWarning,
+    /// Plain names and values in a small layout of their own (see `fmt::forms`).
+    Form(&'static fmt::forms::Form),
     /// JSON with every character XORed with 0x81 (The Messenger).
     CharXor { tail: Vec<u8> },
     /// JSON text followed by NUL bytes (SnowRunner's `CompleteSave.cfg` ends in one).
@@ -495,6 +497,7 @@ impl Layer {
             Layer::LenJson => "Length-prefixed JSON".into(),
             Layer::OldenEra { .. } => "Heroes of Might and Magic: Olden Era save".into(),
             Layer::NineKings => "JSON kept inside JSON (9 Kings)".into(),
+            Layer::Form(form) => form.name.into(),
             Layer::ContentWarning => "Named JSON parts (Content Warning)".into(),
             Layer::CharXor { .. } => "XORed JSON text".into(),
             Layer::JsonByPath { .. } => "JSON lines (one object per node path)".into(),
@@ -1375,6 +1378,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::LenJson => fmt::lenjson::pack(&data),
         Layer::OldenEra { around } => fmt::olden_era::pack(around, &data),
         Layer::NineKings => fmt::nine_kings::pack(&data)?,
+        Layer::Form(form) => fmt::forms::pack(form, &data)?,
         Layer::ContentWarning => fmt::content_warning::pack(&data)?,
         Layer::CharXor { tail } => fmt::charxor::pack(&data, tail)?,
         Layer::JsonByPath { ends_with_newline } => json_by_path_close(&data, *ends_with_newline)?,
@@ -2155,6 +2159,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(json) = fmt::content_warning::open(data) {
         return Some((Layer::ContentWarning, json));
+    }
+    if let Some((form, json)) = fmt::forms::open(data) {
+        return Some((Layer::Form(form), json));
     }
     if let Some((json, _)) = fmt::lenjson::open(data) {
         return Some((Layer::LenJson, json));

@@ -1,0 +1,96 @@
+name = "Ash of Gods: Redemption"
+tab = "Journey"
+accent = [170, 70, 50]
+markers = ["/States/@last/StringVariables/=?Name=ThornResources.Strix/Value", "/States/@last/CharacterLevelingStates"]
+subtitle = '''slot<n>.jp or slot<n>.jpz from %USERPROFILE%\AppData\LocalLow\AurumDust LLC\Ash of Gods. Gold, strix and morale of both caravans, and how loyal and how badly hurt each companion is, at the newest point of the save. Close the game first.'''
+tiles = [
+    ["Gold", "/States/@last/StringVariables/=?Name=ThornResources.Gold/Value"],
+    ["Strix", "/States/@last/StringVariables/=?Name=ThornResources.Strix/Value"],
+]
+
+[[sections]]
+title = "Thorn's caravan"
+rows = [
+    ["Gold", "/States/@last/StringVariables/=?Name=ThornResources.Gold/Value"],
+    ["Strix", "/States/@last/StringVariables/=?Name=ThornResources.Strix/Value"],
+    ["Team morale", "/States/@last/StringVariables/=?Name=ThornResources.TeamMorale/Value"],
+]
+
+[[sections]]
+title = "Lo Pheng's group"
+rows = [
+    ["Gold", "/States/@last/StringVariables/=?Name=LoPhengResources.Gold/Value"],
+    ["Strix", "/States/@last/StringVariables/=?Name=LoPhengResources.Strix/Value"],
+    ["Team morale", "/States/@last/StringVariables/=?Name=LoPhengResources.TeamMorale/Value"],
+]
+
+[[tables]]
+title = "Loyalty"
+path = "/States/@last/StringVariables"
+name = ["/Name"]
+cols = [
+    ["Loyalty", "/Value"],
+]
+only = ["Team.AndraLoyalty", "Team.BrettLoyalty", "Team.FiskLoyalty", "Team.FlittLoyalty", "Team.FoshtaLoyalty", "Team.GledaBreninLoyalty", "Team.KrigerLoyalty", "Team.VaiLoyalty", "Team.RamlinLoyalty", "Team.SkoorLoyalty", "Team.HelmLoyalty", "Team.HodeLoyalty", "Team.SoppLoyalty", "Team.MacktBreninWithHandLoyalty", "Team.RuorLoyalty", "Team.RitLoyalty", "Team.ShannetLoyalty", "Team.DumLoyalty", "Team.SwartyLoyalty", "Team.KendyLoyalty", "Team.BollaLoyalty", "Team.AlusLoyalty", "Team.KshamaLoyalty"]
+names = [
+    ["Team.AndraLoyalty", "Andra"],
+    ["Team.BrettLoyalty", "Brett"],
+    ["Team.FiskLoyalty", "Fisk"],
+    ["Team.FlittLoyalty", "Flitt"],
+    ["Team.FoshtaLoyalty", "Foshta"],
+    ["Team.GledaBreninLoyalty", "Gleda Brenin"],
+    ["Team.KrigerLoyalty", "Kriger"],
+    ["Team.VaiLoyalty", "Vai"],
+    ["Team.RamlinLoyalty", "Ramlin"],
+    ["Team.SkoorLoyalty", "Skoor"],
+    ["Team.HelmLoyalty", "Helm"],
+    ["Team.HodeLoyalty", "Hode"],
+    ["Team.SoppLoyalty", "Sopp"],
+    ["Team.MacktBreninWithHandLoyalty", "Mackt Brenin"],
+    ["Team.RuorLoyalty", "Ruor"],
+    ["Team.RitLoyalty", "Rit"],
+    ["Team.ShannetLoyalty", "Shannet"],
+    ["Team.DumLoyalty", "Dum"],
+    ["Team.SwartyLoyalty", "Swarty"],
+    ["Team.KendyLoyalty", "Kendy"],
+    ["Team.BollaLoyalty", "Bolla"],
+    ["Team.AlusLoyalty", "Alus"],
+    ["Team.KshamaLoyalty", "Kshama"],
+]
+
+[[tables]]
+title = "Injuries"
+path = "/States/@last/StringVariables"
+name = ["/Name"]
+cols = [
+    ["Injury", "/Value"],
+]
+only = ["Team.ThornBreninInjury", "Team.AndraInjury", "Team.BrettInjury", "Team.FiskInjury", "Team.FlittInjury", "Team.FoshtaInjury", "Team.GledaBreninInjury", "Team.KrigerInjury", "Team.VaiInjury", "Team.RamlinInjury", "Team.SkoorInjury", "Team.HelmInjury", "Team.HodeInjury", "Team.SoppInjury", "Team.MacktBreninWithHandInjury", "Team.RuorInjury", "Team.RitInjury", "Team.ShannetInjury", "Team.DumInjury", "Team.SwartyInjury", "Team.KendyInjury", "Team.BollaInjury", "Team.AlusInjury", "Team.KshamaInjury", "Team.BlanceInjury", "Team.LoPhengInjury"]
+names = [
+    ["Team.ThornBreninInjury", "Thorn Brenin"],
+    ["Team.AndraInjury", "Andra"],
+    ["Team.BrettInjury", "Brett"],
+    ["Team.FiskInjury", "Fisk"],
+    ["Team.FlittInjury", "Flitt"],
+    ["Team.FoshtaInjury", "Foshta"],
+    ["Team.GledaBreninInjury", "Gleda Brenin"],
+    ["Team.KrigerInjury", "Kriger"],
+    ["Team.VaiInjury", "Vai"],
+    ["Team.RamlinInjury", "Ramlin"],
+    ["Team.SkoorInjury", "Skoor"],
+    ["Team.HelmInjury", "Helm"],
+    ["Team.HodeInjury", "Hode"],
+    ["Team.SoppInjury", "Sopp"],
+    ["Team.MacktBreninWithHandInjury", "Mackt Brenin"],
+    ["Team.RuorInjury", "Ruor"],
+    ["Team.RitInjury", "Rit"],
+    ["Team.ShannetInjury", "Shannet"],
+    ["Team.DumInjury", "Dum"],
+    ["Team.SwartyInjury", "Swarty"],
+    ["Team.KendyInjury", "Kendy"],
+    ["Team.BollaInjury", "Bolla"],
+    ["Team.AlusInjury", "Alus"],
+    ["Team.KshamaInjury", "Kshama"],
+    ["Team.BlanceInjury", "Blance"],
+    ["Team.LoPhengInjury", "Lo Pheng"],
+]

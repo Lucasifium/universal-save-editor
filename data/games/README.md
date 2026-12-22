@@ -72,6 +72,11 @@ saves that keep their parts in lists whose order and nesting change (RE Engine m
 `/**/?name/other` stops at that object and takes its `other` instead, to reach a field whose
 own name also appears elsewhere.
 
+`/@last` is the last entry of an array, for saves that add a new state at the end. On an object,
+`/=?name=value` stays where it is when the object's `name` holds that value and finds nothing
+when it doesn't, so a marker can tell two games with the same layout apart
+(`/=?saga_id=saga2/caravans`).
+
 A table's path may hold one `*` step, for rows kept one level further down: `/chests/*/items`
 lists the items of every chest, and `/journal/*/` the records kept inside every group of
 `journal`. `*!player_` leaves out the entries whose key starts with

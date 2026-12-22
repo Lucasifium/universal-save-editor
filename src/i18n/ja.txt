@@ -43395,3 +43395,372 @@ Naninovel
 
 Twine
 = Twine
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json または sav_*.save.json： %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1。各キャラバンの名声、物資、士気、人数と、各英雄のランク、撃破数、能力ボーナス。先にゲームを終了してください。
+
+Rook's caravan
+= ルークのキャラバン
+
+Clansmen
+= 氏族の民
+
+Hakon's caravan
+= ハーコンのキャラバン
+
+Armor break
+= アーマーブレイク
+
+Days injured
+= 負傷日数
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json または sav_*.save.json： %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2。各キャラバンの名声、物資、士気、人数と、各英雄のランク、撃破数、能力ボーナス。先にゲームを終了してください。
+
+Main caravan
+= 本隊のキャラバン
+
+Bolverk's caravan
+= ボルヴェルクのキャラバン
+
+Iver's caravan
+= アイヴァーのキャラバン
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json または sav_*.save.json： %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3。各キャラバンの名声、物資、士気、人数と、各英雄のランク、撃破数、能力ボーナス。先にゲームを終了してください。
+
+Journey
+= 旅
+
+slot<n>.jp or slot<n>.jpz from %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Gold, strix and morale of both caravans, and how loyal and how badly hurt each companion is, at the newest point of the save. Close the game first.
+= slot<n>.jp または slot<n>.jpz： %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods。両キャラバンのゴールド、ストリクス、士気と、各仲間の忠誠心と負傷の度合い。セーブの最新の時点の値です。先にゲームを終了してください。
+
+Strix
+= ストリクス
+
+Thorn's caravan
+= ソーンのキャラバン
+
+Team morale
+= チームの士気
+
+Lo Pheng's group
+= ロー・フェンの一行
+
+Injury
+= 負傷
+
+Dealership
+= 販売店
+
+gamesaves.cfs23 from %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Cash, level, skill points, tools and what you owe in taxes and loans. Close the game first.
+= gamesaves.cfs23： %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data。現金、レベル、スキルポイント、工具、税金とローンの残り。先にゲームを終了してください。
+
+Dealer
+= ディーラー
+
+Office name
+= オフィスの名前
+
+Days played
+= プレイ日数
+
+Tablets
+= タブレット
+
+Beer
+= ビール
+
+Auction tickets
+= オークションチケット
+
+Taxes and loan
+= 税金とローン
+
+Office tax
+= オフィス税
+
+Car tax
+= 自動車税
+
+Car tax not billed yet
+= 未請求の自動車税
+
+Bank tax
+= 銀行税
+
+Employee tax
+= 従業員税
+
+Next payment
+= 次の支払い
+
+Garage
+= ガレージ
+
+Streamer
+= 配信者
+
+Karakter.xml from Documents\\Streamer Daily\\Saves\\<save>. Money, Bitcoin, followers, level, skill points, needs and the loan. Needs run from 0 to 1. Close the game first.
+= Karakter.xml： Documents\\Streamer Daily\\Saves\\<save>。お金、ビットコイン、フォロワー、レベル、スキルポイント、欲求、ローン。欲求は 0 から 1 までです。先にゲームを終了してください。
+
+Bitcoin
+= ビットコイン
+
+Channel name
+= チャンネル名
+
+Loan payment
+= ローンの返済額
+
+Needs (0 to 1)
+= 欲求（0～1）
+
+Physical needs
+= 身体的な欲求
+
+CareerTrack.upc from Documents\\SH4\\data\\cfg\\SaveGames\\<number>. The captain's renown, rating, finished patrols and sunk tonnage. The game shows at most 99,999 renown. Close the game first.
+= CareerTrack.upc： Documents\\SH4\\data\\cfg\\SaveGames\\<number>。艦長の名声と評価、終えた哨戒、撃沈トン数。ゲームに表示される名声は 99,999 までです。先にゲームを終了してください。
+
+Tonnage sunk
+= 撃沈トン数
+
+Patrols completed
+= 完了した哨戒
+
+Ships sunk
+= 撃沈した船
+
+Warship tonnage
+= 軍艦のトン数
+
+Merchant tonnage
+= 商船のトン数
+
+Crew promotions to give
+= 残りの乗員昇進
+
+A .save file from %USERPROFILE%\\AppData\\LocalLow\\Mirage Game Studios\\Little Big Workshop\\saves. Money and development points. Close the game first.
+= .save ファイル： %USERPROFILE%\\AppData\\LocalLow\\Mirage Game Studios\\Little Big Workshop\\saves。お金と開発ポイント。先にゲームを終了してください。
+
+Development points
+= 開発ポイント
+
+Brasserie
+= ブラッスリー
+
+UserSave<n>.sav from %LOCALAPPDATA%\\BrasserieSimulator\\Saved\\SaveGames. Money, customer satisfaction, dish prices and the ingredients in each fridge and rack. Close the game first.
+= UserSave<n>.sav： %LOCALAPPDATA%\\BrasserieSimulator\\Saved\\SaveGames。お金、客の満足度、料理の値段、各冷蔵庫と棚の食材。先にゲームを終了してください。
+
+Customer satisfaction (0 to 1)
+= 客の満足度（0～1）
+
+Total earnings
+= 総売上
+
+Total expenses
+= 総支出
+
+Dish prices
+= 料理の値段
+
+Stored ingredients
+= 保管中の食材
+
+Mayonnaise
+= マヨネーズ
+
+Lemon
+= レモン
+
+Ribeye
+= リブアイ
+
+Salad
+= サラダ
+
+Bread basket
+= パンかご
+
+Bread
+= パン
+
+Coffee
+= コーヒー
+
+Potato
+= ジャガイモ
+
+Pepper
+= コショウ
+
+Coke
+= コーラ
+
+Glass
+= グラス
+
+Ork
+= オルク
+
+savedData.sav from %USERPROFILE%\\AppData\\LocalLow\\Rogueside\\Shootas, Blood & Teef. Teef to spend, the unlocked campaign levels and the kill counters. Close the game first.
+= savedData.sav： %USERPROFILE%\\AppData\\LocalLow\\Rogueside\\Shootas, Blood & Teef。使えるティーフ、解放済みのキャンペーンレベル、撃破数。先にゲームを終了してください。
+
+Teef
+= ティーフ
+
+Stikkbombs left
+= 残りのスティックボム
+
+Boss kills
+= ボス撃破数
+
+Miniboss kills
+= 中ボス撃破数
+
+Levels completed
+= クリアしたレベル
+
+Squigs eaten
+= 食べたスクイッグ
+
+Teef spent
+= 使ったティーフ
+
+GameProgression.sav from %LOCALAPPDATA%\\3DClouds\\XenonRacer\\Saved\\SaveGames. The career championships that are locked, and your races and wins. Close the game first.
+= GameProgression.sav： %LOCALAPPDATA%\\3DClouds\\XenonRacer\\Saved\\SaveGames。ロックされているキャリア選手権と、レース数と勝利数。先にゲームを終了してください。
+
+Races won
+= 勝ったレース
+
+Races played
+= 参加したレース
+
+Career championships
+= キャリア選手権
+
+savepool.xml from Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded. Domination points, score, and the districts of Shatter Bay you may race in. Close the game first.
+= savepool.xml： Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded。ドミネーションポイント、スコア、レースできるシャッターベイの地区。先にゲームを終了してください。
+
+Domination points
+= ドミネーションポイント
+
+Score outside the career
+= キャリア以外のスコア
+
+Dominated
+= 制覇済み
+
+pers3.dat from %LOCALAPPDATA%\\2DBoy\\WorldOfGoo. The most goo balls, fewest moves and best time of every level you have finished. Close the game first.
+= pers3.dat： %LOCALAPPDATA%\\2DBoy\\WorldOfGoo。クリアした各レベルのグー最多数、最少手数、ベストタイム。先にゲームを終了してください。
+
+Most goo balls
+= グー最多数
+
+Fewest moves
+= 最少手数
+
+Player.sav from %USERPROFILE%\\AppData\\LocalLow\\FuturLab\\PowerWash Simulator\\SaveData\\<number>. The money for washers, nozzles and soap. Close the game first.
+= Player.sav： %USERPROFILE%\\AppData\\LocalLow\\FuturLab\\PowerWash Simulator\\SaveData\\<number>。洗浄機、ノズル、洗剤を買うお金。先にゲームを終了してください。
+
+Jobs started
+= 始めた仕事
+
+WORLD<number>.dat from %USERPROFILE%\\AppData\\LocalLow\\BEHEMUTT\\Nova Lands\\Worlds. Credits, level, experience, skill points, health and oxygen. Close the game first.
+= WORLD<number>.dat： %USERPROFILE%\\AppData\\LocalLow\\BEHEMUTT\\Nova Lands\\Worlds。クレジット、レベル、経験値、スキルポイント、体力、酸素。先にゲームを終了してください。
+
+The save file from %USERPROFILE%\\AppData\\LocalLow\\Anuman Interactive\\Garfield Kart. The coins to spend on karts, hats and spoilers. Close the game first.
+= セーブファイル： %USERPROFILE%\\AppData\\LocalLow\\Anuman Interactive\\Garfield Kart。カート、帽子、スポイラーに使えるコイン。先にゲームを終了してください。
+
+A .sgs file from Steam\\steamapps\\common\\Starpoint Gemini 2\\Saves. Credits, experience, skill and perk points, and the ship's hull, troops and missiles. Close the game first.
+= .sgs ファイル： Steam\\steamapps\\common\\Starpoint Gemini 2\\Saves。クレジット、経験値、スキルポイントとパークポイント、船の船体、兵士、ミサイル。先にゲームを終了してください。
+
+Launchers
+= ランチャー
+
+A .sav file from the Caesar 3 game folder. The treasury, taxes, wages, city mood and health, the four ratings, how the gods feel and the governor's savings. Close the game first.
+= Caesar 3 のゲームフォルダーにある .sav ファイル。国庫、税金、賃金、都市の気分と健康、4 つの評価、神々の機嫌、総督の貯金。先にゲームを終了してください。
+
+Tax rate
+= 税率
+
+Wages
+= 賃金
+
+Wages paid by Rome
+= ローマの賃金
+
+City mood
+= 都市の気分
+
+City health
+= 都市の健康
+
+Ratings
+= 評価
+
+Culture
+= 文化
+
+Prosperity
+= 繁栄
+
+Peace
+= 平和
+
+Favor
+= 寵愛
+
+Mood of the gods
+= 神々の機嫌
+
+Ceres (farming)
+= ケレス（農業）
+
+Neptune (sea)
+= ネプトゥヌス（海）
+
+Mercury (trade)
+= メルクリウス（商業）
+
+Mars (war)
+= マルス（戦争）
+
+Venus (love)
+= ウェヌス（愛）
+
+Governor
+= 総督
+
+Savings
+= 貯金
+
+City - <name>.sc4 from Documents\\SimCity 4\\Regions\\<region>. The city's funds, with its mayor and population shown. Close the game first.
+= City - <name>.sc4： Documents\\SimCity 4\\Regions\\<region>。都市の資金。市長と人口も表示します。先にゲームを終了してください。
+
+Residents
+= 住民
+
+Mayor
+= 市長
+
+Commercial jobs
+= 商業の雇用
+
+Industrial jobs
+= 工業の雇用
+
+Home city
+= ホームシティ
+
+sp_<city>_homecity.xml from Documents\\My Games\\Age of Empires 3\\Savegame. The home city's name, level, experience and the points for new shipment cards. Close the game first.
+= sp_<city>_homecity.xml： Documents\\My Games\\Age of Empires 3\\Savegame。ホームシティの名前、レベル、経験値と、新しい輸送カードに使うポイント。先にゲームを終了してください。
+
+Shipment points
+= 輸送ポイント
+
+City name
+= 都市名
+
+Explorer
+= 探検家

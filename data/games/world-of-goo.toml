@@ -1,0 +1,75 @@
+name = "World of Goo"
+tab = "Levels"
+accent = [120, 170, 60]
+markers = ["/Values/profile_0/Levels", "/Values/mrpp"]
+subtitle = '''pers3.dat from %LOCALAPPDATA%\2DBoy\WorldOfGoo. The most goo balls, fewest moves and best time of every level you have finished. Close the game first.'''
+tiles = [
+    ["Player", "/Values/profile_0/Name"],
+    ["Seconds played", "/Values/profile_0/Seconds played"],
+]
+
+[[sections]]
+title = "Levels"
+rows = [
+    ["Player", "/Values/profile_0/Name"],
+    ["Seconds played", "/Values/profile_0/Seconds played"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/Values/profile_0/Levels"
+name = ["/Level"]
+cols = [
+    ["Most goo balls", "/Most balls"],
+    ["Fewest moves", "/Fewest moves"],
+    ["Best time", "/Best time"],
+]
+names = [
+    ["GoingUp", "Going Up"],
+    ["EconomicDivide", "Economic Divide"],
+    ["HangLow", "Hang Low"],
+    ["FlyingMachine", "Flying Machine"],
+    ["FistyReachesOut", "Fisty Reaches Out"],
+    ["ImpaleSticky", "Impale Sticky"],
+    ["TowerOfGoo", "Tower of Goo"],
+    ["Tumbler", "Tumbler"],
+    ["IvyTower", "Ivy Tower"],
+    ["Chain", "Chain"],
+    ["OdeToBridgeBuilder", "Ode to the Bridge Builder"],
+    ["RegurgitationPumpingStation", "Regurgitation Pumping Station"],
+    ["Drool", "Drool"],
+    ["FlyAwayLittleOnes", "Fly Away Little Ones"],
+    ["BlusteryDay", "Blustery Day"],
+    ["ImmigrationNaturalizationUnit", "Immigration Naturalization Unit"],
+    ["BeautySchool", "Beauty School"],
+    ["LeapHole", "Leap Hole"],
+    ["VolcanicPercolatorDaySpa", "Volcanic Percolator Day Spa"],
+    ["BeautyAndTheTentacle", "Beauty and the Electric Tentacle"],
+    ["Whistler", "Whistler"],
+    ["RedCarpet", "Red Carpet"],
+    ["GeneticSortingMachine", "Genetic Sorting Machine"],
+    ["BurningMan", "Burning Man"],
+    ["SecondHandSmoke", "Second Hand Smoke"],
+    ["MistysLongBonyRoad", "Misty's Long Bony Road"],
+    ["SuperFuseChallengeTime", "Super Fuse Challenge Time"],
+    ["ThirdWheel", "Third Wheel"],
+    ["UpperShaft", "Upper Shaft"],
+    ["WaterLock", "Water Lock"],
+    ["YouHaveToExplodeTheHead", "You Have to Explode the Head"],
+    ["IncinerationDestination", "Incineration Destination"],
+    ["ProductLauncher", "Product Launcher"],
+    ["HelloWorld", "Hello World"],
+    ["BulletinBoardSystem", "Bulletin Board System"],
+    ["GrapeVineVirus", "Grape Vine Virus"],
+    ["GraphicProcessingUnit", "Graphic Processing Unit"],
+    ["RoadBlocks", "Road Blocks"],
+    ["GracefulFailure", "Graceful Failure"],
+    ["TheServer", "The Server"],
+    ["AB3", "AB3"],
+    ["MOM", "MOM"],
+    ["Deliverance", "Deliverance"],
+    ["ObservatoryObservationStation", "Observatory Observation Station"],
+    ["InfestyTheWorm", "Infesty the Worm"],
+    ["WeatherVane", "Weather Vane"],
+    ["HTInnovationCommittee", "HTInnovation Committee"],
+]

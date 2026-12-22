@@ -15,7 +15,7 @@ struct MsgpackBackend {
 
 /// Collects where each plain value under `at` starts and ends, in the order `B::view` meets
 /// them (names of map entries are passed over). Returns the end.
-fn spans(d: &[u8], at: usize, name: bool, out: &mut Vec<(usize, usize)>) -> Option<usize> {
+pub(super) fn spans(d: &[u8], at: usize, name: bool, out: &mut Vec<(usize, usize)>) -> Option<usize> {
     let big = |from: usize, n: usize| d.get(from..from.checked_add(n)?).map(|b| b.iter().fold(0usize, |v, &b| v << 8 | usize::from(b)));
     // A value of `n` bytes after its head, a list of `n` values, or a map of `n` pairs.
     enum Shape {

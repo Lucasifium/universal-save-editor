@@ -43408,3 +43408,372 @@ Naninovel
 
 Twine
 = Twine
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json o un file sav_*.save.json da %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Fama, provviste, morale e persone di ogni carovana, e rango, uccisioni e bonus alle statistiche di ogni eroe. Chiudi prima il gioco.
+
+Rook's caravan
+= Carovana di Rook
+
+Clansmen
+= Membri del clan
+
+Hakon's caravan
+= Carovana di Hakon
+
+Armor break
+= Rottura armatura
+
+Days injured
+= Giorni di infortunio
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json o un file sav_*.save.json da %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Fama, provviste, morale e persone di ogni carovana, e rango, uccisioni e bonus alle statistiche di ogni eroe. Chiudi prima il gioco.
+
+Main caravan
+= Carovana principale
+
+Bolverk's caravan
+= Carovana di Bolverk
+
+Iver's caravan
+= Carovana di Iver
+
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
+= resume.save.json o un file sav_*.save.json da %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. Fama, provviste, morale e persone di ogni carovana, e rango, uccisioni e bonus alle statistiche di ogni eroe. Chiudi prima il gioco.
+
+Journey
+= Viaggio
+
+slot<n>.jp or slot<n>.jpz from %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Gold, strix and morale of both caravans, and how loyal and how badly hurt each companion is, at the newest point of the save. Close the game first.
+= slot<n>.jp o slot<n>.jpz da %USERPROFILE%\\AppData\\LocalLow\\AurumDust LLC\\Ash of Gods. Oro, strix e morale di entrambe le carovane, e la lealtà e le ferite di ogni compagno, nel punto più recente del salvataggio. Chiudi prima il gioco.
+
+Strix
+= Strix
+
+Thorn's caravan
+= Carovana di Thorn
+
+Team morale
+= Morale della squadra
+
+Lo Pheng's group
+= Gruppo di Lo Pheng
+
+Injury
+= Ferita
+
+Dealership
+= Concessionaria
+
+gamesaves.cfs23 from %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Cash, level, skill points, tools and what you owe in taxes and loans. Close the game first.
+= gamesaves.cfs23 da %USERPROFILE%\\AppData\\LocalLow\\Red Axe Games\\Car For Sale Simulator 2023\\Data. Contanti, livello, punti abilità, attrezzi e quanto devi per tasse e prestiti. Chiudi prima il gioco.
+
+Dealer
+= Venditore
+
+Office name
+= Nome dell'ufficio
+
+Days played
+= Giorni giocati
+
+Tablets
+= Tablet
+
+Beer
+= Birra
+
+Auction tickets
+= Biglietti per le aste
+
+Taxes and loan
+= Tasse e prestito
+
+Office tax
+= Tassa sull'ufficio
+
+Car tax
+= Tassa sulle auto
+
+Car tax not billed yet
+= Tassa sulle auto non ancora addebitata
+
+Bank tax
+= Tassa bancaria
+
+Employee tax
+= Tassa sui dipendenti
+
+Next payment
+= Prossimo pagamento
+
+Garage
+= Officina
+
+Streamer
+= Streamer
+
+Karakter.xml from Documents\\Streamer Daily\\Saves\\<save>. Money, Bitcoin, followers, level, skill points, needs and the loan. Needs run from 0 to 1. Close the game first.
+= Karakter.xml da Documents\\Streamer Daily\\Saves\\<save>. Denaro, Bitcoin, follower, livello, punti abilità, bisogni e prestito. I bisogni vanno da 0 a 1. Chiudi prima il gioco.
+
+Bitcoin
+= Bitcoin
+
+Channel name
+= Nome del canale
+
+Loan payment
+= Rata del prestito
+
+Needs (0 to 1)
+= Bisogni (da 0 a 1)
+
+Physical needs
+= Bisogni fisici
+
+CareerTrack.upc from Documents\\SH4\\data\\cfg\\SaveGames\\<number>. The captain's renown, rating, finished patrols and sunk tonnage. The game shows at most 99,999 renown. Close the game first.
+= CareerTrack.upc da Documents\\SH4\\data\\cfg\\SaveGames\\<number>. Fama e valutazione del capitano, pattuglie concluse e tonnellaggio affondato. Il gioco mostra al massimo 99.999 di fama. Chiudi prima il gioco.
+
+Tonnage sunk
+= Tonnellaggio affondato
+
+Patrols completed
+= Pattuglie completate
+
+Ships sunk
+= Navi affondate
+
+Warship tonnage
+= Tonnellaggio di navi da guerra
+
+Merchant tonnage
+= Tonnellaggio di mercantili
+
+Crew promotions to give
+= Promozioni dell'equipaggio da assegnare
+
+A .save file from %USERPROFILE%\\AppData\\LocalLow\\Mirage Game Studios\\Little Big Workshop\\saves. Money and development points. Close the game first.
+= Un file .save da %USERPROFILE%\\AppData\\LocalLow\\Mirage Game Studios\\Little Big Workshop\\saves. Denaro e punti sviluppo. Chiudi prima il gioco.
+
+Development points
+= Punti sviluppo
+
+Brasserie
+= Brasserie
+
+UserSave<n>.sav from %LOCALAPPDATA%\\BrasserieSimulator\\Saved\\SaveGames. Money, customer satisfaction, dish prices and the ingredients in each fridge and rack. Close the game first.
+= UserSave<n>.sav da %LOCALAPPDATA%\\BrasserieSimulator\\Saved\\SaveGames. Denaro, soddisfazione dei clienti, prezzi dei piatti e ingredienti in ogni frigo e scaffale. Chiudi prima il gioco.
+
+Customer satisfaction (0 to 1)
+= Soddisfazione dei clienti (da 0 a 1)
+
+Total earnings
+= Guadagni totali
+
+Total expenses
+= Spese totali
+
+Dish prices
+= Prezzi dei piatti
+
+Stored ingredients
+= Ingredienti in magazzino
+
+Mayonnaise
+= Maionese
+
+Lemon
+= Limone
+
+Ribeye
+= Costata
+
+Salad
+= Insalata
+
+Bread basket
+= Cestino del pane
+
+Bread
+= Pane
+
+Coffee
+= Caffè
+
+Potato
+= Patata
+
+Pepper
+= Pepe
+
+Coke
+= Cola
+
+Glass
+= Bicchiere
+
+Ork
+= Orko
+
+savedData.sav from %USERPROFILE%\\AppData\\LocalLow\\Rogueside\\Shootas, Blood & Teef. Teef to spend, the unlocked campaign levels and the kill counters. Close the game first.
+= savedData.sav da %USERPROFILE%\\AppData\\LocalLow\\Rogueside\\Shootas, Blood & Teef. Denti da spendere, livelli della campagna sbloccati e contatori delle uccisioni. Chiudi prima il gioco.
+
+Teef
+= Denti
+
+Stikkbombs left
+= Stikkbombe rimaste
+
+Boss kills
+= Boss sconfitti
+
+Miniboss kills
+= Miniboss sconfitti
+
+Levels completed
+= Livelli completati
+
+Squigs eaten
+= Squig mangiati
+
+Teef spent
+= Denti spesi
+
+GameProgression.sav from %LOCALAPPDATA%\\3DClouds\\XenonRacer\\Saved\\SaveGames. The career championships that are locked, and your races and wins. Close the game first.
+= GameProgression.sav da %LOCALAPPDATA%\\3DClouds\\XenonRacer\\Saved\\SaveGames. I campionati della carriera ancora bloccati, e le tue gare e vittorie. Chiudi prima il gioco.
+
+Races won
+= Gare vinte
+
+Races played
+= Gare disputate
+
+Career championships
+= Campionati della carriera
+
+savepool.xml from Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded. Domination points, score, and the districts of Shatter Bay you may race in. Close the game first.
+= savepool.xml da Steam\\userdata\\<Steam id>\\202310\\local\\ridge racer unbounded. Punti dominio, punteggio e i distretti di Shatter Bay in cui puoi correre. Chiudi prima il gioco.
+
+Domination points
+= Punti dominio
+
+Score outside the career
+= Punteggio fuori dalla carriera
+
+Dominated
+= Dominato
+
+pers3.dat from %LOCALAPPDATA%\\2DBoy\\WorldOfGoo. The most goo balls, fewest moves and best time of every level you have finished. Close the game first.
+= pers3.dat da %LOCALAPPDATA%\\2DBoy\\WorldOfGoo. Il maggior numero di palline di goo, il minor numero di mosse e il miglior tempo di ogni livello finito. Chiudi prima il gioco.
+
+Most goo balls
+= Più palline di goo
+
+Fewest moves
+= Meno mosse
+
+Player.sav from %USERPROFILE%\\AppData\\LocalLow\\FuturLab\\PowerWash Simulator\\SaveData\\<number>. The money for washers, nozzles and soap. Close the game first.
+= Player.sav da %USERPROFILE%\\AppData\\LocalLow\\FuturLab\\PowerWash Simulator\\SaveData\\<number>. Il denaro per idropulitrici, ugelli e sapone. Chiudi prima il gioco.
+
+Jobs started
+= Lavori iniziati
+
+WORLD<number>.dat from %USERPROFILE%\\AppData\\LocalLow\\BEHEMUTT\\Nova Lands\\Worlds. Credits, level, experience, skill points, health and oxygen. Close the game first.
+= WORLD<number>.dat da %USERPROFILE%\\AppData\\LocalLow\\BEHEMUTT\\Nova Lands\\Worlds. Crediti, livello, esperienza, punti abilità, salute e ossigeno. Chiudi prima il gioco.
+
+The save file from %USERPROFILE%\\AppData\\LocalLow\\Anuman Interactive\\Garfield Kart. The coins to spend on karts, hats and spoilers. Close the game first.
+= Il file di salvataggio da %USERPROFILE%\\AppData\\LocalLow\\Anuman Interactive\\Garfield Kart. Le monete da spendere in kart, cappelli e alettoni. Chiudi prima il gioco.
+
+A .sgs file from Steam\\steamapps\\common\\Starpoint Gemini 2\\Saves. Credits, experience, skill and perk points, and the ship's hull, troops and missiles. Close the game first.
+= Un file .sgs da Steam\\steamapps\\common\\Starpoint Gemini 2\\Saves. Crediti, esperienza, punti abilità e talento, e lo scafo, le truppe e i missili della nave. Chiudi prima il gioco.
+
+Launchers
+= Lanciatori
+
+A .sav file from the Caesar 3 game folder. The treasury, taxes, wages, city mood and health, the four ratings, how the gods feel and the governor's savings. Close the game first.
+= Un file .sav dalla cartella del gioco Caesar 3. Il tesoro, le tasse, i salari, l'umore e la salute della città, le quattro valutazioni, l'umore degli dei e i risparmi del governatore. Chiudi prima il gioco.
+
+Tax rate
+= Aliquota fiscale
+
+Wages
+= Salari
+
+Wages paid by Rome
+= Salari pagati da Roma
+
+City mood
+= Umore della città
+
+City health
+= Salute della città
+
+Ratings
+= Valutazioni
+
+Culture
+= Cultura
+
+Prosperity
+= Prosperità
+
+Peace
+= Pace
+
+Favor
+= Favore
+
+Mood of the gods
+= Umore degli dei
+
+Ceres (farming)
+= Cerere (agricoltura)
+
+Neptune (sea)
+= Nettuno (mare)
+
+Mercury (trade)
+= Mercurio (commercio)
+
+Mars (war)
+= Marte (guerra)
+
+Venus (love)
+= Venere (amore)
+
+Governor
+= Governatore
+
+Savings
+= Risparmi
+
+City - <name>.sc4 from Documents\\SimCity 4\\Regions\\<region>. The city's funds, with its mayor and population shown. Close the game first.
+= City - <name>.sc4 da Documents\\SimCity 4\\Regions\\<region>. I fondi della città; sono mostrati anche il sindaco e la popolazione. Chiudi prima il gioco.
+
+Residents
+= Residenti
+
+Mayor
+= Sindaco
+
+Commercial jobs
+= Posti nel commercio
+
+Industrial jobs
+= Posti nell'industria
+
+Home city
+= Metropoli
+
+sp_<city>_homecity.xml from Documents\\My Games\\Age of Empires 3\\Savegame. The home city's name, level, experience and the points for new shipment cards. Close the game first.
+= sp_<city>_homecity.xml da Documents\\My Games\\Age of Empires 3\\Savegame. Nome, livello ed esperienza della metropoli, e i punti per nuove carte di spedizione. Chiudi prima il gioco.
+
+Shipment points
+= Punti spedizione
+
+City name
+= Nome della città
+
+Explorer
+= Esploratore

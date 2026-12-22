@@ -91,6 +91,7 @@ pub mod wreckfest;
 pub mod deadisland;
 pub mod dontstarve;
 pub mod geometrydash;
+pub mod caesar3;
 pub mod content_warning;
 pub mod crosscode;
 pub mod rainworld;
@@ -236,7 +237,11 @@ pub mod essentials_classic;
 pub mod pif;
 pub mod marshal;
 mod marshal_graph;
+pub mod forms;
 pub mod msgpack;
+pub mod powerwash;
+pub mod simcity4;
+pub mod starpoint;
 pub mod nightreign;
 pub mod ninesols;
 pub mod odin;
@@ -1267,6 +1272,18 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     if bloodborne::looks(d) {
         if let Ok(t) = bloodborne::parse(d) {
             return Some(t);
+        }
+    }
+    for (looks, parse) in [
+        (caesar3::looks as fn(&[u8]) -> bool, caesar3::parse as fn(&[u8]) -> Option<TreeDoc>),
+        (simcity4::looks, simcity4::parse),
+        (powerwash::looks, powerwash::parse),
+        (starpoint::looks, starpoint::parse),
+    ] {
+        if looks(d) {
+            if let Some(t) = parse(d) {
+                return Some(t);
+            }
         }
     }
     if mm7::looks(d) {

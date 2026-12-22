@@ -158,6 +158,8 @@ static HASH_KEYS: [&str; 2] = ["_Hash", "Hash"];
 ///   saves, whose lists change order between saves), the entry whose hash is that number.
 /// - `=name`: the entry whose `key` (or XML `key` / `identifier` attribute, or RE Engine
 ///   `SaveGuid`) is that name or number; `=?name=value` looks at the field `name` instead.
+///   On an object `=?name=value` stays where it is, and leads nowhere when the field differs.
+/// - `@last`: the last entry of an array (a save that keeps its history, newest at the end).
 /// - `**`: the first object at any depth below (depth first, in file order) that holds the
 ///   next step; `**/?name` stops at that object, so `/**/?_RankPoint/_Rank` is the `_Rank`
 ///   next to a `_RankPoint`. RE Engine saves keep their managers in lists whose order and
@@ -210,7 +212,16 @@ fn resolve_steps(root: &Value, p: &str) -> String {
             i += 2;
             continue;
         }
+        if let (Some(rest), Some(v @ Value::Object(_))) = (seg.strip_prefix("=?"), cur) {
+            let (k, want) = rest.split_once('=').unwrap_or((rest, ""));
+            if !holds(v, k, want) {
+                return "/\u{0}no such entry".to_string();
+            }
+            i += 1;
+            continue;
+        }
         let seg = match (seg.strip_prefix('@').and_then(|h| h.parse::<u64>().ok()), cur) {
+            (None, Some(Value::Array(a))) if seg == "@last" && !a.is_empty() => (a.len() - 1).to_string(),
             (Some(h), Some(Value::Array(a))) => match a.iter().position(|e| HASH_KEYS.iter().any(|k| e.get(*k).and_then(Value::as_u64) == Some(h))) {
                 Some(i) => i.to_string(),
                 None => return "/\u{0}no such entry".to_string(),
@@ -707,12 +718,16 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             }
         }
     });
-    for (spec, from, to) in choices::MIRRORS {
-        if *spec == s.name && cx.modified(from) {
-            if let Some(v) = cx.get(from).cloned() {
-                if cx.get(to) != Some(&v) {
-                    cx.set(to, v);
-                }
+    for (_, from, to) in choices::MIRRORS.iter().filter(|(spec, _, _)| *spec == s.name) {
+        let from = resolve(cx.root, from);
+        if !cx.modified(&from) {
+            continue;
+        }
+        let to = resolve(cx.root, to);
+        if let (Some(v), Some(old)) = (cx.get(&from), cx.get(&to)) {
+            let v = choices::same_kind(v, old);
+            if *old != v {
+                cx.set(&to, v);
             }
         }
     }
@@ -1308,6 +1323,15 @@ pub(crate) mod tests {
             assert_eq!(root.pointer(&resolve(root, "/m/@5/x")).and_then(Value::as_i64), Some(1));
         }
         assert!(a.pointer(&resolve(&a, "/m/@7/x")).is_none());
+    }
+
+    #[test]
+    fn last_and_guard_steps() {
+        let root = json!({"game": "two", "history": [{"gold": 1}, {"gold": 7}], "empty": []});
+        assert_eq!(resolve(&root, "/history/@last/gold"), "/history/1/gold");
+        assert!(root.pointer(&resolve(&root, "/empty/@last/gold")).is_none());
+        assert_eq!(resolve(&root, "/=?game=two/history/0"), "/history/0");
+        assert!(root.pointer(&resolve(&root, "/=?game=one/history/0")).is_none());
     }
 
     #[test]
