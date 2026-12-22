@@ -4731,9 +4731,6 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
 = 遊戲時間、阿道和拉克西的裝備以及你持有的所有物品（按物品 ID，每種最多 999）。儲存時會更新兩個總和檢查碼。
 
-Each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to the item's own maximum). The CRC is updated when you save.
-= 每位隊員的等級、HP、MP、屬性和經驗，以及每個背包中各物品的數量（最多為該物品自身的上限）。儲存時會更新 CRC。
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = 金幣、寶石、設施和武器材料，每位武將的攻擊、防禦和生命，以及武器適性星級。儲存時會更新總和檢查碼。
 
@@ -28920,9 +28917,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
 = 遊戲畫面：每位隊伍成員的經驗、體力、金幣和物品堆疊數量，與 Original Sin 2 使用同一介面；存檔包會被解包並重新打包。已在公開存檔上檢查
 
-Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
-= 遊戲畫面：每位隊伍成員的等級、HP、MP、屬性和經驗，以及每個背包中的物品數量（不超過各物品的上限）。加密的存檔會被開啟，並保持其 CRC 正確。已在公開存檔上檢查
-
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = 遊戲畫面：每個玩家角色的經驗、體力、屬性、技能、天賦、已學技能、未分配點數和金幣，以及每件攜帶物品的堆疊數量，並可向角色背包中新增物品（存檔中任一物品欄裡出現過的種類均可）；儲存時連同存檔包總和檢查碼重新打包。
 
@@ -40908,6 +40902,30 @@ Magic and abilities
 
 Learn all magic
 = 學會全部魔法
+
+A PC save (data000.sav and the other slots).
+= PC 存檔（data000.sav 及其他欄位）。
+
+Deftness
+= 靈巧
+
+Magical might
+= 攻擊魔力
+
+Magical mending
+= 回復魔力
+
+Mini medals
+= 小獎章
+
+Perfectionist pearls
+= 重鑄寶珠
+
+Sets everything used in forging to 99, the most the bag holds. Key items are left alone.
+= 將鍛造所用的一切設為 99，即袋子的上限。關鍵物品不變。
+
+Game screen: gold, mini medals, Perfectionist's Pearls and casino tokens, every party member's level and stats, and items and equipment by name with ones you don't have yet. Max crafting materials fills up everything used in forging
+= 遊戲頁面：金幣、小獎章、重鑄寶珠和賭場代幣，每位隊員的等級和屬性，以及按名稱列出的道具和裝備（包括你還沒有的）。「製作材料拉滿」會補滿鍛造所用的一切
 
 bf2savefile.sav (title id 0100E95004038000)
 = bf2savefile.sav（標題 ID 0100E95004038000）

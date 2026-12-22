@@ -4730,9 +4730,6 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
 = プレイ時間、アドルとラクシャの装備、所持しているすべてのアイテム（アイテムID別、各999まで）。保存時に2つのチェックサムが更新されます。
 
-Each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to the item's own maximum). The CRC is updated when you save.
-= 各パーティメンバーのレベル、HP、MP、能力値、経験値と、各バッグ内のアイテム数（アイテムごとの上限まで）。保存時にCRCが更新されます。
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = ゴールド、宝石、施設・武器素材、各武将の攻撃・防御・体力、武器相性の星。保存時にチェックサムが更新されます。
 
@@ -28918,9 +28915,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
 = ゲーム画面: 各パーティメンバーの経験値、バイタリティ、ゴールド、アイテムのスタック数。Original Sin 2 と同じ画面です。セーブパッケージは展開し、再び圧縮します。公開セーブで確認済みですが
 
-Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
-= ゲーム画面: 各パーティメンバーのレベル、HP、MP、ステータス、経験値と、すべてのバッグのアイテム数 (各アイテムの上限まで)。暗号化されたセーブを開き、CRC を正しく保ちます。公開セーブで確認済みですが
-
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = ゲーム画面: 各プレイヤーキャラクターの経験値、バイタリティ、能力値、アビリティ、タレント、習得済みスキル、未使用のポイント、ゴールド、所持している各アイテムのスタック数、およびキャラクターのバッグへのアイテム追加 (セーブ内のインベントリにある任意の種類)。保存時にパッケージのチェックサムとともに再び圧縮します。
 
@@ -40898,6 +40892,30 @@ Magic and abilities
 
 Learn all magic
 = 魔法をすべて習得
+
+A PC save (data000.sav and the other slots).
+= PC版のセーブ（data000.sav とほかのスロット）。
+
+Deftness
+= きようさ
+
+Magical might
+= こうげき魔力
+
+Magical mending
+= かいふく魔力
+
+Mini medals
+= ちいさなメダル
+
+Perfectionist pearls
+= うちなおしの宝珠
+
+Sets everything used in forging to 99, the most the bag holds. Key items are left alone.
+= 鍛冶に使うものをすべて、ふくろの上限の99にします。だいじなものは変更しません。
+
+Game screen: gold, mini medals, Perfectionist's Pearls and casino tokens, every party member's level and stats, and items and equipment by name with ones you don't have yet. Max crafting materials fills up everything used in forging
+= ゲーム画面：ゴールド、ちいさなメダル、うちなおしの宝珠、カジノコイン、仲間全員のレベルとステータス、名前で並んだ道具と装備（まだ持っていないものも追加可能）。「クラフト素材を最大に」で鍛冶の素材をすべて補充
 
 bf2savefile.sav (title id 0100E95004038000)
 = bf2savefile.sav（タイトルID 0100E95004038000）

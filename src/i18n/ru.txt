@@ -4731,9 +4731,6 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
 = Время игры, снаряжение Адола и Лаксии и все ваши предметы по идентификатору предмета (до 999 каждого). Обе контрольные суммы обновляются при сохранении.
 
-Each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to the item's own maximum). The CRC is updated when you save.
-= Уровень, HP, MP, характеристики и опыт каждого члена отряда, а также количество предметов в каждой сумке (до собственного максимума предмета). CRC обновляется при сохранении.
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = Золото, самоцветы, материалы для построек и оружия, атака, защита и здоровье каждого офицера, а также звёзды совместимости оружия. Контрольные суммы обновляются при сохранении.
 
@@ -28922,9 +28919,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
 = Экран игры: опыт, жизненная сила, золото и размеры стопок предметов каждого члена отряда на том же экране, что и в Original Sin 2; пакет сохранения распаковывается и снова упаковывается. Проверено на публичном сохранении
 
-Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
-= Экран игры: уровень, HP, MP, характеристики и опыт каждого члена отряда, а также количество предметов в каждой сумке (до максимума для каждого предмета). Зашифрованное сохранение открывается, а CRC остаётся верным. Проверено на публичном сохранении
-
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = Экран игры: опыт, жизненная сила, атрибуты, навыки, таланты, изученные умения, нераспределённые очки и золото каждого персонажа игрока, а также размер стопки каждого носимого предмета, и добавление предметов в сумку персонажа (любой вид, найденный в инвентаре сохранения); при сохранении упаковывается снова с контрольной суммой пакета.
 
@@ -40913,6 +40907,30 @@ Magic and abilities
 
 Learn all magic
 = Выучить всю магию
+
+A PC save (data000.sav and the other slots).
+= Сохранение с ПК (data000.sav и другие ячейки).
+
+Deftness
+= Ловкость рук
+
+Magical might
+= Сила боевой магии
+
+Magical mending
+= Сила лечебной магии
+
+Mini medals
+= Мини-медали
+
+Perfectionist pearls
+= Жемчужины перфекциониста
+
+Sets everything used in forging to 99, the most the bag holds. Key items are left alone.
+= Устанавливает всё, что нужно для ковки, на 99, предел сумки. Ключевые предметы не меняются.
+
+Game screen: gold, mini medals, Perfectionist's Pearls and casino tokens, every party member's level and stats, and items and equipment by name with ones you don't have yet. Max crafting materials fills up everything used in forging
+= Экран игры: золото, мини-медали, жемчужины перфекциониста и жетоны казино, уровень и характеристики каждого члена отряда, предметы и снаряжение по названиям, включая те, которых у вас ещё нет. «Максимум материалов для крафта» пополняет всё, что нужно для ковки
 
 bf2savefile.sav (title id 0100E95004038000)
 = bf2savefile.sav (ID игры 0100E95004038000)

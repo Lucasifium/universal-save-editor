@@ -4731,9 +4731,6 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
 = Temps de jeu, équipement d'Adol et de Laxia et chaque objet que vous possédez, par id d'objet (jusqu'à 999 chacun). Les deux sommes de contrôle sont mises à jour à l'enregistrement.
 
-Each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to the item's own maximum). The CRC is updated when you save.
-= Niveau, PV, PM, stats et expérience de chaque membre du groupe, et la quantité de chaque objet dans chaque sac (jusqu'au maximum de l'objet). Le CRC est mis à jour à l'enregistrement.
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = Or, gemmes, matériaux d'installations et d'armes, attaque, défense et santé de chaque officier, et étoiles de compatibilité des armes. Les sommes de contrôle sont mises à jour à l'enregistrement.
 
@@ -28930,9 +28927,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
 = Écran de jeu : expérience, vitalité, or et tailles de piles d'objets de chaque membre du groupe, sur le même écran qu'Original Sin 2 ; le paquet de sauvegarde est décompressé et recompressé. Vérifié sur une sauvegarde publique
 
-Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
-= Écran de jeu : niveau, PV, PM, stats et expérience de chaque membre du groupe, et nombre d'objets dans chaque sac (jusqu'au maximum de chaque objet). La sauvegarde chiffrée est ouverte et son CRC maintenu correct. Vérifié sur une sauvegarde publique
-
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = Écran de jeu : expérience, vitalité, attributs, compétences, talents, sorts appris, points non dépensés et or de chaque personnage joueur, taille de pile de chaque objet porté, et ajout d'objets au sac d'un personnage (tout type présent dans un inventaire de la sauvegarde) ; recompressée avec la somme de contrôle du paquet à l'enregistrement.
 
@@ -40914,6 +40908,30 @@ Magic and abilities
 
 Learn all magic
 = Apprendre toute la magie
+
+A PC save (data000.sav and the other slots).
+= Une sauvegarde PC (data000.sav et les autres emplacements).
+
+Deftness
+= Dextérité
+
+Magical might
+= Magie offensive
+
+Magical mending
+= Magie curative
+
+Mini medals
+= Mini-médailles
+
+Perfectionist pearls
+= Perles de perfectionniste
+
+Sets everything used in forging to 99, the most the bag holds. Key items are left alone.
+= Met à 99, le maximum du sac, tout ce qui sert à la forge. Les objets clés restent tels quels.
+
+Game screen: gold, mini medals, Perfectionist's Pearls and casino tokens, every party member's level and stats, and items and equipment by name with ones you don't have yet. Max crafting materials fills up everything used in forging
+= Écran du jeu : or, mini-médailles, perles de perfectionniste et jetons de casino, niveau et caractéristiques de chaque membre du groupe, objets et équipement par leur nom, y compris ceux que vous n'avez pas encore. « Matériaux d'artisanat au maximum » remplit tout ce qui sert à la forge
 
 bf2savefile.sav (title id 0100E95004038000)
 = bf2savefile.sav (ID du titre 0100E95004038000)
