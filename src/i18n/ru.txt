@@ -747,6 +747,132 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/games.rs
+
+Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count, unlocked shells, weapons and seals, and weapon and tarstone levels
+= Экран игры: Gold, Gloom и Glimpses, их суммы за всё время, количество каждого предмета, открытые панцири, оружие и печати, уровни оружия и смоляных камней
+
+# src/game_ui/mortal_shell_2.rs
+
+Weapon levels
+= Уровни оружия
+
+Sidearms
+= Дополнительное оружие
+
+Seals
+= Печати
+
+Fragile
+= Хрупкие
+
+Weapon: combat
+= Оружие: бой
+
+Weapon: infusion
+= Оружие: насыщение
+
+Weapon: ability
+= Оружие: способность
+
+Sidearm: combat
+= Доп. оружие: бой
+
+Sidearm: infusion
+= Доп. оружие: насыщение
+
+Sidearm: ability
+= Доп. оружие: способность
+
+Tarstones ({0})
+= Смоляные камни ({0})
+
+Max weapon levels
+= Макс. уровни оружия
+
+Max tarstone levels
+= Макс. уровни камней
+
+Raises every weapon listed here to its highest level. No ore is spent.
+= Поднимает всё оружие из списка до высшего уровня. Руда не тратится.
+
+Raises every tarstone you own to level 3.
+= Поднимает все ваши смоляные камни до 3 уровня.
+
+Every weapon is at its highest level already.
+= Всё оружие уже высшего уровня.
+
+Every tarstone is at its highest level already.
+= Все смоляные камни уже высшего уровня.
+
+Only weapons the save already keeps a level for are listed.
+= Показано только оружие, уровень которого уже есть в сохранении.
+
+# src/game_ui/hades.rs
+
+Add resources
+= Добавить ресурсы
+
+Aspects go up to rank 5, and 0 means the aspect is locked. The fourth aspect of each weapon is a hidden one; its reveal counts as seen.
+= Аспекты растут до 5 ранга, 0 — аспект закрыт. Четвёртый аспект каждого оружия скрытый; его раскрытие считается увиденным.
+
+Aspects go up to rank 5. What you own can be lowered to rank 1 but not taken away. The fourth aspect of each weapon is a hidden one; its reveal counts as seen.
+= Аспекты растут до 5 ранга. То, что у вас есть, можно понизить до 1 ранга, но не убрать. Четвёртый аспект каждого оружия скрытый; его раскрытие считается увиденным.
+
+Bonds go up to rank 3. A tool is 1 when you have it and 2 when it is upgraded.
+= Узы растут до 3 ранга. Инструмент равен 1, если он у вас есть, и 2, если улучшен.
+
+Familiars and tools
+= Фамильяры и инструменты
+
+Game screen: all currencies, weapon aspects and their ranks, House Contractor work, keepsakes, relationships, fish and God Mode
+= Экран игры: все валюты, аспекты оружия и их ранги, работы подрядчика Дома, памятные дары, отношения, рыба и режим Бога
+
+Game screen: every resource, weapons, aspects, tools, familiars, incantations, Arcana cards, keepsakes, vows and the Grasp limit
+= Экран игры: все ресурсы, оружие, аспекты, инструменты, фамильяры, заклинания, карты Арканов, памятные дары, обеты и предел Хватки
+
+Gathering tools
+= Инструменты для сбора
+
+Give and max all of these
+= Выдать и поднять всё до максимума
+
+Give every weapon and max every aspect
+= Выдать всё оружие и поднять все аспекты до максимума
+
+House Contractor
+= Подрядчик Дома
+
+Incantations
+= Заклинания
+
+Keepsakes you don't have yet
+= Дары, которых у вас ещё нет
+
+Key upgrades
+= Ключевые улучшения
+
+Lit incantations are done. The ones that move the story along are left to the Cauldron.
+= Подсвеченные заклинания выполнены. Те, что двигают сюжет, оставлены Котлу.
+
+Night upgrades
+= Улучшения ночи
+
+Resources you haven't found yet. Set a count and save; they join the others.
+= Ресурсы, которых вы ещё не нашли. Укажите количество и сохраните; они добавятся к остальным.
+
+Supporting upgrades
+= Вспомогательные улучшения
+
+The Crossroads
+= Перекрёсток
+
+Weapons and aspects
+= Оружие и аспекты
+
+Work that changes your escape attempts. A later step brings the ones before it. Decorations and story work are left to the game.
+= Работы, которые меняют ваши побеги. Более поздний шаг включает предыдущие. Украшения и сюжетные работы оставлены игре.
+
 # src/fmt/gvas_items.rs
 
 Everything else is in the Values tab.
@@ -12118,9 +12244,6 @@ Lunar coins collected (total)
 Lunchboxes
 = Ланч-боксы
 
-Lute: Simple
-= Лютня: простая
-
 Lv
 = Lv
 
@@ -14067,18 +14190,6 @@ Screwdriver
 Seafood
 = Морепродукты
 
-Seal: Default
-= Печать: по умолчанию
-
-Seal: Infinite
-= Печать: бесконечная
-
-Seal: Slayer
-= Печать: Slayer
-
-Seal: Stone
-= Печать: каменная
-
 Search every list:
 = Искать во всех списках:
 
@@ -14207,36 +14318,6 @@ Sharpshooter
 
 Shell game plays
 = Сыграно в напёрстки
-
-Shell: Eredrim
-= Панцирь: Eredrim
-
-Shell: Genessa
-= Панцирь: Genessa
-
-Shell: Gragu
-= Панцирь: Gragu
-
-Shell: Harros
-= Панцирь: Harros
-
-Shell: Knight Lady
-= Панцирь: Knight Lady
-
-Shell: Necrophage
-= Панцирь: Necrophage
-
-Shell: Smert
-= Панцирь: Smert
-
-Shell: Solomon
-= Панцирь: Solomon
-
-Shell: Thorn
-= Панцирь: Thorn
-
-Shell: Tiel
-= Панцирь: Tiel
 
 Shells
 = Панцири
@@ -16061,51 +16142,6 @@ Weapon parts
 Weapon slots
 = Слоты оружия
 
-Weapon: Axatana
-= Оружие: Axatana
-
-Weapon: Ballistazooka
-= Оружие: Ballistazooka
-
-Weapon: Battle Axe
-= Оружие: Battle Axe
-
-Weapon: Black Needle
-= Оружие: Black Needle
-
-Weapon: Clockwork Scythe
-= Оружие: Clockwork Scythe
-
-Weapon: Crossbow
-= Оружие: Crossbow
-
-Weapon: Cursed Child
-= Оружие: Cursed Child
-
-Weapon: Dagger Axe
-= Оружие: Dagger Axe
-
-Weapon: Haderns Sword
-= Оружие: Haderns Sword
-
-Weapon: Heavy Hammer
-= Оружие: Heavy Hammer
-
-Weapon: Machine Gun
-= Оружие: Machine Gun
-
-Weapon: Martyrs Blade
-= Оружие: Martyrs Blade
-
-Weapon: Nail Shotgun
-= Оружие: Nail Shotgun
-
-Weapon: Parasite Gun
-= Оружие: Parasite Gun
-
-Weapon: Trebuchaxe
-= Оружие: Trebuchaxe
-
 Weapons and armor (ids per party member)
 = Оружие и броня (id для каждого члена отряда)
 
@@ -17026,9 +17062,6 @@ Arteria Leaf
 
 Ascension level
 = Уровень Вознесения
-
-Ash
-= Пепел
 
 Ashen One
 = Ashen One
@@ -18573,9 +18606,6 @@ Monarch Wings
 
 Moogle Medals
 = Moogle Medals
-
-Moon Dust
-= Moon Dust
 
 Moonstone
 = Moonstone
@@ -31314,9 +31344,6 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten.
 = Экран игры: Gil и время игры; уровень каждого персонажа (показывается по опыту), опыт, HP, MP, побеждённые враги и бонусные характеристики; очки пробуждения и мастерства каждого Vision; количество предметов с кнопкой «Максимум расходников» (по 99, ключевые предметы не затрагиваются); имеющиеся артефакты, включённые или выключенные. Расшифровывается и снова шифруется, контрольная сумма переписывается
-
-Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal. Checked on public saves
-= Экран игры: Gold, Gloom и Glimpses, их суммарные значения за всё время, количество каждого предмета и каждая открытая раковина, оружие и печать. Проверено на публичных сохранениях
 
 Game screen: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the stream cipher, section sums and checksum are rewritten. Checked on a public save
 = Экран игры: золото, пять стратегических трактатов и бонусы к Health, Attack, Defense, Riding и Speed каждого офицера; потоковый шифр, суммы разделов и контрольная сумма переписываются. Проверено на публичном сохранении

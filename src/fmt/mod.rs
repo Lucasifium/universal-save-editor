@@ -243,6 +243,8 @@ pub mod nested;
 pub mod lua;
 pub mod moai;
 pub mod hades_data;
+pub mod hades_unlock_ids;
+pub mod hades_unlocks;
 pub mod luabins;
 pub mod essentials;
 pub mod essentials_classic;

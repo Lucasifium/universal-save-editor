@@ -747,6 +747,132 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Procurar de novo nos discos
 
+# src/games.rs
+
+Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count, unlocked shells, weapons and seals, and weapon and tarstone levels
+= Tela do jogo: Gold, Gloom e Glimpses, seus totais, a quantidade de cada item, cascas, armas e selos desbloqueados, e os níveis de armas e pedras de alcatrão
+
+# src/game_ui/mortal_shell_2.rs
+
+Weapon levels
+= Níveis das armas
+
+Sidearms
+= Armas secundárias
+
+Seals
+= Selos
+
+Fragile
+= Frágil
+
+Weapon: combat
+= Arma: combate
+
+Weapon: infusion
+= Arma: infusão
+
+Weapon: ability
+= Arma: habilidade
+
+Sidearm: combat
+= Arma secundária: combate
+
+Sidearm: infusion
+= Arma secundária: infusão
+
+Sidearm: ability
+= Arma secundária: habilidade
+
+Tarstones ({0})
+= Pedras de alcatrão ({0})
+
+Max weapon levels
+= Maximizar níveis das armas
+
+Max tarstone levels
+= Maximizar pedras de alcatrão
+
+Raises every weapon listed here to its highest level. No ore is spent.
+= Eleva cada arma desta lista ao nível máximo. Nenhum minério é gasto.
+
+Raises every tarstone you own to level 3.
+= Eleva todas as suas pedras de alcatrão ao nível 3.
+
+Every weapon is at its highest level already.
+= Todas as armas já estão no nível máximo.
+
+Every tarstone is at its highest level already.
+= Todas as pedras de alcatrão já estão no nível máximo.
+
+Only weapons the save already keeps a level for are listed.
+= Só aparecem as armas cujo nível já está no save.
+
+# src/game_ui/hades.rs
+
+Add resources
+= Adicionar recursos
+
+Aspects go up to rank 5, and 0 means the aspect is locked. The fourth aspect of each weapon is a hidden one; its reveal counts as seen.
+= Os aspectos vão até o nível 5, e 0 significa bloqueado. O quarto aspecto de cada arma é oculto; a revelação conta como vista.
+
+Aspects go up to rank 5. What you own can be lowered to rank 1 but not taken away. The fourth aspect of each weapon is a hidden one; its reveal counts as seen.
+= Os aspectos vão até o nível 5. O que você tem pode baixar até o nível 1, mas não ser removido. O quarto aspecto de cada arma é oculto; a revelação conta como vista.
+
+Bonds go up to rank 3. A tool is 1 when you have it and 2 when it is upgraded.
+= Os vínculos vão até o nível 3. Uma ferramenta vale 1 quando você a tem e 2 quando está melhorada.
+
+Familiars and tools
+= Familiares e ferramentas
+
+Game screen: all currencies, weapon aspects and their ranks, House Contractor work, keepsakes, relationships, fish and God Mode
+= Tela do jogo: todas as moedas, aspectos das armas e seus níveis, obras do Empreiteiro da Casa, lembranças, relações, peixes e Modo Deus
+
+Game screen: every resource, weapons, aspects, tools, familiars, incantations, Arcana cards, keepsakes, vows and the Grasp limit
+= Tela do jogo: todos os recursos, armas, aspectos, ferramentas, familiares, encantamentos, cartas de Arcanos, lembranças, votos e o limite de Domínio
+
+Gathering tools
+= Ferramentas de coleta
+
+Give and max all of these
+= Dar e maximizar todos estes
+
+Give every weapon and max every aspect
+= Dar todas as armas e maximizar todos os aspectos
+
+House Contractor
+= Empreiteiro da Casa
+
+Incantations
+= Encantamentos
+
+Keepsakes you don't have yet
+= Lembranças que você ainda não tem
+
+Key upgrades
+= Melhorias essenciais
+
+Lit incantations are done. The ones that move the story along are left to the Cauldron.
+= Os encantamentos acesos já foram feitos. Os que avançam a história ficam para o Caldeirão.
+
+Night upgrades
+= Melhorias da noite
+
+Resources you haven't found yet. Set a count and save; they join the others.
+= Recursos que você ainda não encontrou. Defina uma quantidade e salve; eles se juntam aos outros.
+
+Supporting upgrades
+= Melhorias de apoio
+
+The Crossroads
+= A Encruzilhada
+
+Weapons and aspects
+= Armas e aspectos
+
+Work that changes your escape attempts. A later step brings the ones before it. Decorations and story work are left to the game.
+= Obras que mudam suas tentativas de fuga. Um passo posterior traz os anteriores. Decorações e obras da história ficam com o jogo.
+
 # src/fmt/gvas_items.rs
 
 Everything else is in the Values tab.
@@ -12140,9 +12266,6 @@ Lunar coins collected (total)
 Lunchboxes
 = Lancheiras
 
-Lute: Simple
-= Alaúde: Simples
-
 Lv
 = Lv
 
@@ -14129,18 +14252,6 @@ Screwdriver
 Seafood
 = Frutos do mar
 
-Seal: Default
-= Selo: padrão
-
-Seal: Infinite
-= Selo: infinito
-
-Seal: Slayer
-= Selo: Slayer
-
-Seal: Stone
-= Selo: pedra
-
 Search every list:
 = Pesquisar em todas as listas:
 
@@ -14269,36 +14380,6 @@ Sharpshooter
 
 Shell game plays
 = Jogadas do jogo da concha
-
-Shell: Eredrim
-= Casca: Eredrim
-
-Shell: Genessa
-= Casca: Genessa
-
-Shell: Gragu
-= Casca: Gragu
-
-Shell: Harros
-= Casca: Harros
-
-Shell: Knight Lady
-= Casca: Knight Lady
-
-Shell: Necrophage
-= Casca: Necrophage
-
-Shell: Smert
-= Casca: Smert
-
-Shell: Solomon
-= Casca: Solomon
-
-Shell: Thorn
-= Casca: Thorn
-
-Shell: Tiel
-= Casca: Tiel
 
 Shells
 = Cascas
@@ -16124,51 +16205,6 @@ Weapon parts
 Weapon slots
 = Espaços de arma
 
-Weapon: Axatana
-= Arma: Axatana
-
-Weapon: Ballistazooka
-= Arma: Ballistazooka
-
-Weapon: Battle Axe
-= Arma: Machado de Batalha
-
-Weapon: Black Needle
-= Arma: Agulha Negra
-
-Weapon: Clockwork Scythe
-= Arma: Foice Mecânica
-
-Weapon: Crossbow
-= Arma: Besta
-
-Weapon: Cursed Child
-= Arma: Criança Amaldiçoada
-
-Weapon: Dagger Axe
-= Arma: Machado-Adaga
-
-Weapon: Haderns Sword
-= Arma: Espada de Hadern
-
-Weapon: Heavy Hammer
-= Arma: Martelo Pesado
-
-Weapon: Machine Gun
-= Arma: Metralhadora
-
-Weapon: Martyrs Blade
-= Arma: Lâmina do Mártir
-
-Weapon: Nail Shotgun
-= Arma: Espingarda de Pregos
-
-Weapon: Parasite Gun
-= Arma: Arma Parasita
-
-Weapon: Trebuchaxe
-= Arma: Trebuchaxe
-
 Weapons and armor (ids per party member)
 = Armas e armaduras (ids por membro do grupo)
 
@@ -17047,9 +17083,6 @@ Arteria Leaf
 
 Ascension level
 = Nível de ascensão
-
-Ash
-= Cinza
 
 Ashen One
 = Ashen One
@@ -18648,9 +18681,6 @@ Monarch Wings
 
 Moogle Medals
 = Moogle Medals
-
-Moon Dust
-= Pó lunar
 
 Moonstone
 = Pedra da lua
@@ -31323,9 +31353,6 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten.
 = Tela do jogo: Gil e tempo de jogo; o nível (mostrado a partir da experiência), experiência, HP, MP, inimigos derrotados e atributos de bônus de cada personagem; os pontos de despertar e de maestria de cada Vision; quantidades de itens com um botão Consumíveis no máximo (99 de cada, itens-chave intactos); os artefatos que você possui, ligados ou desligados. Descriptografado e criptografado de novo com o checksum regravado
-
-Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal. Checked on public saves
-= Tela do jogo: Gold, Gloom e Glimpses, seus totais acumulados, a quantidade de cada item e cada shell, arma e selo desbloqueado. Verificado em saves públicos
 
 Game screen: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the stream cipher, section sums and checksum are rewritten. Checked on a public save
 = Tela do jogo: Gold, os cinco tomos de estratégia e os bônus de Health, Attack, Defense, Riding e Speed de cada oficial; a cifra de fluxo, as somas das seções e o checksum são regravados. Verificado em um save público

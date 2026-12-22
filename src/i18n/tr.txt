@@ -747,6 +747,132 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/games.rs
+
+Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count, unlocked shells, weapons and seals, and weapon and tarstone levels
+= Oyun ekranı: Gold, Gloom ve Glimpses, toplamları, her eşyanın sayısı, açılmış kabuklar, silahlar ve mühürler, silah ve katran taşı seviyeleri
+
+# src/game_ui/mortal_shell_2.rs
+
+Weapon levels
+= Silah seviyeleri
+
+Sidearms
+= Yan silahlar
+
+Seals
+= Mühürler
+
+Fragile
+= Kırılgan
+
+Weapon: combat
+= Silah: savaş
+
+Weapon: infusion
+= Silah: aşılama
+
+Weapon: ability
+= Silah: yetenek
+
+Sidearm: combat
+= Yan silah: savaş
+
+Sidearm: infusion
+= Yan silah: aşılama
+
+Sidearm: ability
+= Yan silah: yetenek
+
+Tarstones ({0})
+= Katran taşları ({0})
+
+Max weapon levels
+= Silah seviyelerini en yükseğe çıkar
+
+Max tarstone levels
+= Katran taşlarını en yükseğe çıkar
+
+Raises every weapon listed here to its highest level. No ore is spent.
+= Listedeki her silahı en yüksek seviyesine çıkarır. Cevher harcanmaz.
+
+Raises every tarstone you own to level 3.
+= Sahip olduğunuz tüm katran taşlarını 3. seviyeye çıkarır.
+
+Every weapon is at its highest level already.
+= Tüm silahlar zaten en yüksek seviyede.
+
+Every tarstone is at its highest level already.
+= Tüm katran taşları zaten en yüksek seviyede.
+
+Only weapons the save already keeps a level for are listed.
+= Yalnızca kayıtta seviyesi tutulan silahlar listelenir.
+
+# src/game_ui/hades.rs
+
+Add resources
+= Kaynak ekle
+
+Aspects go up to rank 5, and 0 means the aspect is locked. The fourth aspect of each weapon is a hidden one; its reveal counts as seen.
+= Görünümler 5. seviyeye kadar çıkar; 0 kilitli demektir. Her silahın dördüncü görünümü gizlidir; açığa çıkışı görülmüş sayılır.
+
+Aspects go up to rank 5. What you own can be lowered to rank 1 but not taken away. The fourth aspect of each weapon is a hidden one; its reveal counts as seen.
+= Görünümler 5. seviyeye kadar çıkar. Sahip olduklarınız 1. seviyeye düşürülebilir ama geri alınamaz. Her silahın dördüncü görünümü gizlidir; açığa çıkışı görülmüş sayılır.
+
+Bonds go up to rank 3. A tool is 1 when you have it and 2 when it is upgraded.
+= Bağlar 3. seviyeye kadar çıkar. Bir alet sizdeyse 1, geliştirilmişse 2'dir.
+
+Familiars and tools
+= Yoldaşlar ve aletler
+
+Game screen: all currencies, weapon aspects and their ranks, House Contractor work, keepsakes, relationships, fish and God Mode
+= Oyun ekranı: tüm para birimleri, silah görünümleri ve seviyeleri, Ev Müteahhidi işleri, hatıralar, ilişkiler, balıklar ve Tanrı Modu
+
+Game screen: every resource, weapons, aspects, tools, familiars, incantations, Arcana cards, keepsakes, vows and the Grasp limit
+= Oyun ekranı: tüm kaynaklar, silahlar, görünümler, aletler, yoldaşlar, büyüler, Arkana kartları, hatıralar, yeminler ve Kavrayış sınırı
+
+Gathering tools
+= Toplama aletleri
+
+Give and max all of these
+= Hepsini ver ve en yükseğe çıkar
+
+Give every weapon and max every aspect
+= Tüm silahları ver ve tüm görünümleri en yükseğe çıkar
+
+House Contractor
+= Ev Müteahhidi
+
+Incantations
+= Büyüler
+
+Keepsakes you don't have yet
+= Henüz sahip olmadığınız hatıralar
+
+Key upgrades
+= Temel geliştirmeler
+
+Lit incantations are done. The ones that move the story along are left to the Cauldron.
+= Yanan büyüler yapılmıştır. Hikâyeyi ilerletenler Kazan'a bırakılır.
+
+Night upgrades
+= Gece geliştirmeleri
+
+Resources you haven't found yet. Set a count and save; they join the others.
+= Henüz bulmadığınız kaynaklar. Bir sayı girip kaydedin; diğerlerine katılırlar.
+
+Supporting upgrades
+= Destekleyici geliştirmeler
+
+The Crossroads
+= Kavşak
+
+Weapons and aspects
+= Silahlar ve görünümler
+
+Work that changes your escape attempts. A later step brings the ones before it. Decorations and story work are left to the game.
+= Kaçış denemelerinizi değiştiren işler. Sonraki adım öncekileri de getirir. Süslemeler ve hikâye işleri oyuna bırakılır.
+
 # src/fmt/gvas_items.rs
 
 Everything else is in the Values tab.
@@ -12118,9 +12244,6 @@ Lunar coins collected (total)
 Lunchboxes
 = Beslenme çantaları
 
-Lute: Simple
-= Lavta: Basit
-
 Lv
 = Sv
 
@@ -14067,18 +14190,6 @@ Screwdriver
 Seafood
 = Deniz ürünleri
 
-Seal: Default
-= Mühür: Default
-
-Seal: Infinite
-= Mühür: Infinite
-
-Seal: Slayer
-= Mühür: Slayer
-
-Seal: Stone
-= Mühür: Stone
-
 Search every list:
 = Tüm listelerde ara:
 
@@ -14207,36 +14318,6 @@ Sharpshooter
 
 Shell game plays
 = Oynanan deniz kabuğu oyunları
-
-Shell: Eredrim
-= Kabuk: Eredrim
-
-Shell: Genessa
-= Kabuk: Genessa
-
-Shell: Gragu
-= Kabuk: Gragu
-
-Shell: Harros
-= Kabuk: Harros
-
-Shell: Knight Lady
-= Kabuk: Knight Lady
-
-Shell: Necrophage
-= Kabuk: Necrophage
-
-Shell: Smert
-= Kabuk: Smert
-
-Shell: Solomon
-= Kabuk: Solomon
-
-Shell: Thorn
-= Kabuk: Thorn
-
-Shell: Tiel
-= Kabuk: Tiel
 
 Shells
 = Kabuklar
@@ -16061,51 +16142,6 @@ Weapon parts
 Weapon slots
 = Silah slotları
 
-Weapon: Axatana
-= Silah: Axatana
-
-Weapon: Ballistazooka
-= Silah: Ballistazooka
-
-Weapon: Battle Axe
-= Silah: Battle Axe
-
-Weapon: Black Needle
-= Silah: Black Needle
-
-Weapon: Clockwork Scythe
-= Silah: Clockwork Scythe
-
-Weapon: Crossbow
-= Silah: Crossbow
-
-Weapon: Cursed Child
-= Silah: Cursed Child
-
-Weapon: Dagger Axe
-= Silah: Dagger Axe
-
-Weapon: Haderns Sword
-= Silah: Haderns Sword
-
-Weapon: Heavy Hammer
-= Silah: Heavy Hammer
-
-Weapon: Machine Gun
-= Silah: Machine Gun
-
-Weapon: Martyrs Blade
-= Silah: Martyrs Blade
-
-Weapon: Nail Shotgun
-= Silah: Nail Shotgun
-
-Weapon: Parasite Gun
-= Silah: Parasite Gun
-
-Weapon: Trebuchaxe
-= Silah: Trebuchaxe
-
 Weapons and armor (ids per party member)
 = Silahlar ve zırhlar (parti üyesi başına kimlikler)
 
@@ -17026,9 +17062,6 @@ Arteria Leaf
 
 Ascension level
 = Yükseliş seviyesi
-
-Ash
-= Kül
 
 Ashen One
 = Ashen One
@@ -18573,9 +18606,6 @@ Monarch Wings
 
 Moogle Medals
 = Moogle Medals
-
-Moon Dust
-= Moon Dust
 
 Moonstone
 = Moonstone
@@ -31314,9 +31344,6 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten.
 = Oyun ekranı: Gil ve oynama süresi; her karakterin seviyesi (deneyimden gösterilir), deneyimi, HP'si, MP'si, yenilen düşmanları ve bonus istatistikleri; her Vizyon'un uyanış ve ustalık puanları; Tüketilebilirleri en üste çıkar düğmesiyle eşya miktarları (her biri 99, anahtar eşyalara dokunulmaz); sahip olduğunuz artefaktlar, açık veya kapalı. Şifresi çözülür ve sağlama toplamı yeniden yazılarak yeniden şifrelenir
-
-Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal. Checked on public saves
-= Oyun ekranı: Gold, Gloom ve Glimpses, ömür boyu toplamları, her eşyanın sayısı ve açılan her kabuk, silah ve mühür. Herkese açık kayıtlarda denetlendi
 
 Game screen: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the stream cipher, section sums and checksum are rewritten. Checked on a public save
 = Oyun ekranı: altın, beş strateji kitabı ve her subayın Sağlık, Saldırı, Savunma, Binicilik ve Hız bonusları; akış şifresi, bölüm toplamları ve sağlama toplamı yeniden yazılır. Herkese açık bir kayıtta denetlendi

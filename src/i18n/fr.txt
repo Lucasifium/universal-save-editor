@@ -747,6 +747,132 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+# src/games.rs
+
+Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count, unlocked shells, weapons and seals, and weapon and tarstone levels
+= Écran de jeu : Gold, Gloom et Glimpses, leurs totaux, le nombre de chaque objet, les enveloppes, armes et sceaux débloqués, et les niveaux des armes et pierres de goudron
+
+# src/game_ui/mortal_shell_2.rs
+
+Weapon levels
+= Niveaux des armes
+
+Sidearms
+= Armes secondaires
+
+Seals
+= Sceaux
+
+Fragile
+= Fragile
+
+Weapon: combat
+= Arme : combat
+
+Weapon: infusion
+= Arme : infusion
+
+Weapon: ability
+= Arme : capacité
+
+Sidearm: combat
+= Arme secondaire : combat
+
+Sidearm: infusion
+= Arme secondaire : infusion
+
+Sidearm: ability
+= Arme secondaire : capacité
+
+Tarstones ({0})
+= Pierres de goudron ({0})
+
+Max weapon levels
+= Armes au niveau maximal
+
+Max tarstone levels
+= Pierres de goudron au maximum
+
+Raises every weapon listed here to its highest level. No ore is spent.
+= Monte chaque arme de la liste à son niveau maximal, sans dépenser de minerai.
+
+Raises every tarstone you own to level 3.
+= Monte toutes vos pierres de goudron au niveau 3.
+
+Every weapon is at its highest level already.
+= Toutes les armes sont déjà au niveau maximal.
+
+Every tarstone is at its highest level already.
+= Toutes les pierres de goudron sont déjà au niveau maximal.
+
+Only weapons the save already keeps a level for are listed.
+= Seules les armes dont la sauvegarde garde déjà un niveau sont listées.
+
+# src/game_ui/hades.rs
+
+Add resources
+= Ajouter des ressources
+
+Aspects go up to rank 5, and 0 means the aspect is locked. The fourth aspect of each weapon is a hidden one; its reveal counts as seen.
+= Les aspects vont jusqu'au rang 5 ; 0 signifie verrouillé. Le quatrième aspect de chaque arme est caché ; sa révélation compte comme vue.
+
+Aspects go up to rank 5. What you own can be lowered to rank 1 but not taken away. The fourth aspect of each weapon is a hidden one; its reveal counts as seen.
+= Les aspects vont jusqu'au rang 5. Ce que vous possédez peut redescendre au rang 1, sans être retiré. Le quatrième aspect de chaque arme est caché ; sa révélation compte comme vue.
+
+Bonds go up to rank 3. A tool is 1 when you have it and 2 when it is upgraded.
+= Les liens vont jusqu'au rang 3. Un outil vaut 1 quand vous l'avez et 2 quand il est amélioré.
+
+Familiars and tools
+= Familiers et outils
+
+Game screen: all currencies, weapon aspects and their ranks, House Contractor work, keepsakes, relationships, fish and God Mode
+= Écran de jeu : toutes les monnaies, les aspects d'armes et leurs rangs, les travaux de l'entrepreneur de la Maison, souvenirs, relations, poissons et mode Dieu
+
+Game screen: every resource, weapons, aspects, tools, familiars, incantations, Arcana cards, keepsakes, vows and the Grasp limit
+= Écran de jeu : toutes les ressources, armes, aspects, outils, familiers, incantations, cartes d'Arcanes, souvenirs, vœux et la limite de Poigne
+
+Gathering tools
+= Outils de récolte
+
+Give and max all of these
+= Tout donner et maximiser
+
+Give every weapon and max every aspect
+= Donner toutes les armes et maximiser tous les aspects
+
+House Contractor
+= Entrepreneur de la Maison
+
+Incantations
+= Incantations
+
+Keepsakes you don't have yet
+= Souvenirs que vous n'avez pas encore
+
+Key upgrades
+= Améliorations clés
+
+Lit incantations are done. The ones that move the story along are left to the Cauldron.
+= Les incantations allumées sont faites. Celles qui font avancer l'histoire restent au Chaudron.
+
+Night upgrades
+= Améliorations de la nuit
+
+Resources you haven't found yet. Set a count and save; they join the others.
+= Ressources que vous n'avez pas encore trouvées. Indiquez un nombre et enregistrez ; elles rejoignent les autres.
+
+Supporting upgrades
+= Améliorations de soutien
+
+The Crossroads
+= La Croisée des chemins
+
+Weapons and aspects
+= Armes et aspects
+
+Work that changes your escape attempts. A later step brings the ones before it. Decorations and story work are left to the game.
+= Travaux qui changent vos tentatives d'évasion. Une étape apporte celles d'avant. Les décorations et les travaux liés à l'histoire restent au jeu.
+
 # src/fmt/gvas_items.rs
 
 Everything else is in the Values tab.
@@ -12106,9 +12232,6 @@ Lunar coins collected (total)
 Lunchboxes
 = Boîtes à lunch
 
-Lute: Simple
-= Luth : Simple
-
 Lv
 = Lv
 
@@ -14055,18 +14178,6 @@ Screwdriver
 Seafood
 = Fruits de mer
 
-Seal: Default
-= Sceau : par défaut
-
-Seal: Infinite
-= Sceau : infini
-
-Seal: Slayer
-= Sceau : Slayer
-
-Seal: Stone
-= Sceau : pierre
-
 Search every list:
 = Rechercher dans toutes les listes :
 
@@ -14195,36 +14306,6 @@ Sharpshooter
 
 Shell game plays
 = Parties du jeu des gobelets
-
-Shell: Eredrim
-= Enveloppe : Eredrim
-
-Shell: Genessa
-= Enveloppe : Genessa
-
-Shell: Gragu
-= Enveloppe : Gragu
-
-Shell: Harros
-= Enveloppe : Harros
-
-Shell: Knight Lady
-= Enveloppe : Knight Lady
-
-Shell: Necrophage
-= Enveloppe : Necrophage
-
-Shell: Smert
-= Enveloppe : Smert
-
-Shell: Solomon
-= Enveloppe : Solomon
-
-Shell: Thorn
-= Enveloppe : Thorn
-
-Shell: Tiel
-= Enveloppe : Tiel
 
 Shells
 = Enveloppes
@@ -16068,51 +16149,6 @@ Weapon parts
 Weapon slots
 = Emplacements d'arme
 
-Weapon: Axatana
-= Arme : Axatana
-
-Weapon: Ballistazooka
-= Arme : Ballistazooka
-
-Weapon: Battle Axe
-= Arme : Hache de bataille
-
-Weapon: Black Needle
-= Arme : Aiguille noire
-
-Weapon: Clockwork Scythe
-= Arme : Faux mécanique
-
-Weapon: Crossbow
-= Arme : Arbalète
-
-Weapon: Cursed Child
-= Arme : Enfant maudit
-
-Weapon: Dagger Axe
-= Arme : Hache-dague
-
-Weapon: Haderns Sword
-= Arme : Épée de Hadern
-
-Weapon: Heavy Hammer
-= Arme : Marteau lourd
-
-Weapon: Machine Gun
-= Arme : Mitrailleuse
-
-Weapon: Martyrs Blade
-= Arme : Lame du martyr
-
-Weapon: Nail Shotgun
-= Arme : Fusil à clous
-
-Weapon: Parasite Gun
-= Arme : Pistolet parasite
-
-Weapon: Trebuchaxe
-= Arme : Trebuchaxe
-
 Weapons and armor (ids per party member)
 = Armes et armures (ids par membre du groupe)
 
@@ -17034,9 +17070,6 @@ Arteria Leaf
 
 Ascension level
 = Niveau d'ascension
-
-Ash
-= Cendre
 
 Ashen One
 = Ashen One
@@ -18584,9 +18617,6 @@ Monarch Wings
 
 Moogle Medals
 = Moogle Medals
-
-Moon Dust
-= Poussière lunaire
 
 Moonstone
 = Pierre de lune
@@ -31322,9 +31352,6 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten.
 = Écran de jeu : Gil et temps de jeu ; pour chaque personnage, le niveau (affiché d'après l'expérience), l'expérience, les PV, les PM, les ennemis vaincus et les stats bonus ; pour chaque Vision, les points d'éveil et de maîtrise ; les quantités d'objets avec un bouton Consommables au maximum (99 chacun, objets clés laissés intacts) ; les artefacts que vous possédez, activés ou désactivés. Déchiffrée et rechiffrée avec la somme de contrôle réécrite
-
-Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal. Checked on public saves
-= Écran de jeu : Gold, Gloom et Glimpses, leurs totaux cumulés, le nombre de chaque objet et chaque coquille, arme et sceau débloqués. Vérifié sur des sauvegardes publiques
 
 Game screen: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the stream cipher, section sums and checksum are rewritten. Checked on a public save
 = Écran de jeu : or, les cinq traités de stratégie et les bonus de Santé, d'Attaque, de Défense, d'Équitation et de Vitesse de chaque officier ; le chiffrement de flux, les sommes de section et la somme de contrôle sont réécrits. Vérifié sur une sauvegarde publique

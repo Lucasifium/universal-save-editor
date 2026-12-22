@@ -81,6 +81,9 @@
 - Yoku's Island Express: new screen for fruit and the collected totals.
 - Volcanoids: new screen for the difficulty settings, health and inventory.
 
+- Hades: set the rank of every weapon aspect, hidden ones included, and unlock the House Contractor's work.
+- Mortal Shell II: set weapon and tarstone levels, and see weapons, shells, tarstones and treasures under their names in the game.
+- Hades II: unlock weapons, aspects, tools, familiars, incantations, Arcana cards and keepsakes, and add resources you haven't found yet.
 - Hollow Knight: give every map and pin, complete the Hunter's Journal, unlock the Hall of Gods statues, and edit key items, unbreakable charms, mask shards and vessel fragments.
 - Hollow Knight: Silksong: add any tool or silk skill, maps, pins and stations, complete the Hunter's Journal, and see items by name.
 - Yakuza: Like a Dragon: change or add 269 items by name, see the party by name, and fill up your crafting materials with one button.

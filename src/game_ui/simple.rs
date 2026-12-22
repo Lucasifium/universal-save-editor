@@ -14,6 +14,7 @@ mod choices;
 mod classic_specs;
 pub mod cuphead_ids;
 pub mod gungeon_flags;
+pub mod mortal_shell_2_ids;
 pub mod team_cherry_ids;
 pub mod families;
 mod defs;
@@ -1035,6 +1036,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.name == "Enter the Gungeon" {
         super::gungeon::show(ui, cx);
+    }
+    if s.name == "Mortal Shell II" {
+        super::mortal_shell_2::show(ui, cx);
     }
     if s.name == "Stellar Blade" {
         super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick an item and save; it joins Eve's inventory. Only items you don't have yet are listed. Story items and add-on content are left out."));

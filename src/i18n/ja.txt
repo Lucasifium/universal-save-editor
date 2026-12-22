@@ -747,6 +747,132 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/games.rs
+
+Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count, unlocked shells, weapons and seals, and weapon and tarstone levels
+= ゲーム画面：Gold、Gloom、Glimpsesとその累計、すべてのアイテムの所持数、解放済みのシェル・武器・シール、武器とタールストーンのレベル
+
+# src/game_ui/mortal_shell_2.rs
+
+Weapon levels
+= 武器レベル
+
+Sidearms
+= サイドアーム
+
+Seals
+= シール
+
+Fragile
+= 壊れやすい
+
+Weapon: combat
+= 武器：戦闘
+
+Weapon: infusion
+= 武器：付与
+
+Weapon: ability
+= 武器：能力
+
+Sidearm: combat
+= サイドアーム：戦闘
+
+Sidearm: infusion
+= サイドアーム：付与
+
+Sidearm: ability
+= サイドアーム：能力
+
+Tarstones ({0})
+= タールストーン ({0})
+
+Max weapon levels
+= 武器レベルを最大にする
+
+Max tarstone levels
+= タールストーンを最大にする
+
+Raises every weapon listed here to its highest level. No ore is spent.
+= ここにある武器をすべて最高レベルにします。鉱石は消費しません。
+
+Raises every tarstone you own to level 3.
+= 所持しているタールストーンをすべてレベル3にします。
+
+Every weapon is at its highest level already.
+= すべての武器がすでに最高レベルです。
+
+Every tarstone is at its highest level already.
+= すべてのタールストーンがすでに最高レベルです。
+
+Only weapons the save already keeps a level for are listed.
+= セーブにレベルの記録がある武器だけを表示しています。
+
+# src/game_ui/hades.rs
+
+Add resources
+= 資源を追加
+
+Aspects go up to rank 5, and 0 means the aspect is locked. The fourth aspect of each weapon is a hidden one; its reveal counts as seen.
+= アスペクトは最大ランク5で、0は未解放です。各武器の4番目は隠しアスペクトで、その会話は見たことになります。
+
+Aspects go up to rank 5. What you own can be lowered to rank 1 but not taken away. The fourth aspect of each weapon is a hidden one; its reveal counts as seen.
+= アスペクトは最大ランク5です。所持済みのものはランク1まで下げられますが、取り消しはできません。各武器の4番目は隠しアスペクトで、その会話は見たことになります。
+
+Bonds go up to rank 3. A tool is 1 when you have it and 2 when it is upgraded.
+= 絆は最大ランク3です。道具は所持で1、強化済みで2です。
+
+Familiars and tools
+= 使い魔と道具
+
+Game screen: all currencies, weapon aspects and their ranks, House Contractor work, keepsakes, relationships, fish and God Mode
+= ゲーム画面：すべての通貨、武器のアスペクトとランク、館の工事、記念品、親密度、魚、ゴッドモード
+
+Game screen: every resource, weapons, aspects, tools, familiars, incantations, Arcana cards, keepsakes, vows and the Grasp limit
+= ゲーム画面：すべての資源、武器、アスペクト、道具、使い魔、呪文、アルカナカード、記念品、誓い、グラスプ上限
+
+Gathering tools
+= 採集道具
+
+Give and max all of these
+= すべて入手して最大にする
+
+Give every weapon and max every aspect
+= 全武器を入手し、全アスペクトを最大にする
+
+House Contractor
+= 館の工事
+
+Incantations
+= 呪文
+
+Keepsakes you don't have yet
+= まだ持っていない記念品
+
+Key upgrades
+= 重要な強化
+
+Lit incantations are done. The ones that move the story along are left to the Cauldron.
+= 点灯している呪文は済んでいます。物語を進める呪文は大釜に任せています。
+
+Night upgrades
+= 夜の強化
+
+Resources you haven't found yet. Set a count and save; they join the others.
+= まだ見つけていない資源です。数を入れて保存すると、ほかの資源に加わります。
+
+Supporting upgrades
+= 補助的な強化
+
+The Crossroads
+= 十字路
+
+Weapons and aspects
+= 武器とアスペクト
+
+Work that changes your escape attempts. A later step brings the ones before it. Decorations and story work are left to the game.
+= 脱走に影響する工事です。後の段階を選ぶと前の段階も入ります。装飾と物語の工事はゲームに任せています。
+
 # src/fmt/gvas_items.rs
 
 Everything else is in the Values tab.
@@ -12098,9 +12224,6 @@ Lunar coins collected (total)
 Lunchboxes
 = ランチボックス
 
-Lute: Simple
-= リュート:シンプル
-
 Lv
 = Lv
 
@@ -14047,18 +14170,6 @@ Screwdriver
 Seafood
 = シーフード
 
-Seal: Default
-= シール: デフォルト
-
-Seal: Infinite
-= シール: 無限
-
-Seal: Slayer
-= シール: スレイヤー
-
-Seal: Stone
-= シール: 石
-
 Search every list:
 = すべてのリストを検索:
 
@@ -14187,36 +14298,6 @@ Sharpshooter
 
 Shell game plays
 = シェルゲームのプレイ回数
-
-Shell: Eredrim
-= シェル：Eredrim
-
-Shell: Genessa
-= シェル：Genessa
-
-Shell: Gragu
-= シェル：Gragu
-
-Shell: Harros
-= シェル：Harros
-
-Shell: Knight Lady
-= シェル：Knight Lady
-
-Shell: Necrophage
-= シェル：Necrophage
-
-Shell: Smert
-= シェル：Smert
-
-Shell: Solomon
-= シェル：Solomon
-
-Shell: Thorn
-= シェル：Thorn
-
-Shell: Tiel
-= シェル：Tiel
 
 Shells
 = シェル
@@ -16056,51 +16137,6 @@ Weapon parts
 Weapon slots
 = 武器スロット
 
-Weapon: Axatana
-= 武器：Axatana
-
-Weapon: Ballistazooka
-= 武器：Ballistazooka
-
-Weapon: Battle Axe
-= 武器：バトルアックス
-
-Weapon: Black Needle
-= 武器：ブラックニードル
-
-Weapon: Clockwork Scythe
-= 武器：ぜんまい仕掛けの大鎌
-
-Weapon: Crossbow
-= 武器：クロスボウ
-
-Weapon: Cursed Child
-= 武器：呪われた子
-
-Weapon: Dagger Axe
-= 武器：ダガーアックス
-
-Weapon: Haderns Sword
-= 武器：ハデルンの剣
-
-Weapon: Heavy Hammer
-= 武器：ヘビーハンマー
-
-Weapon: Machine Gun
-= 武器：マシンガン
-
-Weapon: Martyrs Blade
-= 武器：殉教者の刃
-
-Weapon: Nail Shotgun
-= 武器：ネイルショットガン
-
-Weapon: Parasite Gun
-= 武器：パラサイトガン
-
-Weapon: Trebuchaxe
-= 武器：Trebuchaxe
-
 Weapons and armor (ids per party member)
 = 武器と防具（パーティメンバーごとのID）
 
@@ -17024,9 +17060,6 @@ Arteria Leaf
 
 Ascension level
 = アセンションレベル
-
-Ash
-= 灰
 
 Ashen One
 = Ashen One
@@ -18574,9 +18607,6 @@ Monarch Wings
 
 Moogle Medals
 = Moogle Medals
-
-Moon Dust
-= 月の塵
 
 Moonstone
 = ムーンストーン
@@ -31312,9 +31342,6 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten.
 = ゲーム画面: Gil とプレイ時間、各キャラクターのレベル (経験値から算出して表示)、経験値、HP、MP、撃破した敵の数、ボーナスステータス、各 Vision の覚醒ポイントと熟練ポイント、アイテム数量 (消耗品を最大にするボタン付き。各 99、キーアイテムは変更しません)、所持しているアーティファクトのオン/オフ。復号して開き、チェックサムを書き直して再び暗号化します
-
-Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal. Checked on public saves
-= ゲーム画面: Gold、Gloom、Glimpses とその累計、すべてのアイテムの所持数、アンロック済みのすべてのシェル、武器、シール。公開セーブで確認済みですが
 
 Game screen: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the stream cipher, section sums and checksum are rewritten. Checked on a public save
 = ゲーム画面: Gold、5 冊の戦略書、すべての武将の Health、Attack、Defense、Riding、Speed のボーナス。ストリーム暗号、セクションの合計値、チェックサムは書き直されます。公開セーブで確認済みですが

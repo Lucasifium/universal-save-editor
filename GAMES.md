@@ -304,7 +304,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
-| Hades, Hades II | Main currencies, Hades II Arcana ranks, keepsakes and vows, runs, play time and last death, all resources by kind, God Mode and Grasp limit, and Hades relationships and fish. Arcana ranks stop at the game's own rank III limit, and other Hades II values stop at the game's limits too. Only what the save already holds is listed. |
+| Hades | *Zagreus*: Darkness, Gemstones, Chthonic Keys, Nectar, Titan Blood, Diamonds and Ambrosia, the rank of every weapon aspect (hidden ones included), the House Contractor's work that changes your runs, keepsakes, relationships, fish and God Mode. |
+| Hades II | *Melinoë*: every resource by name, with ones you haven't found yet to add, weapons, aspects and gathering tools, familiars and their bonds, incantations, Arcana cards, keepsakes, vows, God Mode and the Grasp limit. Values stop at the limits the game checks. |
 | Half-Life / Opposing Force / Blue Shift | *Save*: difficulty (Easy, Medium, Hard). *Player*: health, armour and flashlight, spare ammo by type, and each carried weapon's magazine, with the weapon in hand marked. |
 | Half-Life 2 / Episode One / Episode Two | *Player*: health, armour and suit power, spare ammo by type (pulse rounds, SMG grenades, energy balls and the rest), and each carried weapon's two magazines, with the weapon in hand marked. |
 | Half-Life: Alyx | *Player*: health and resin, pistol, shotgun and rapidfire ammo in the backpack, and the weapons Alyx has. |
@@ -471,7 +472,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Moonlighter | *Will*: gold, days passed and the banker's invested money, and the backpack and equipped items by name with count and enchantment level. The `gameslot` file opens as JSON. |
 | Morbid: The Seven Acolytes | *Striver*: experience, level, skill points, sanity, health and sanity potions, gas tanks, and the level of all 13 blessings. |
 | Mortal Shell | *Fallgrim*: Tar, the shell points of each shell, max health, deaths, New Game+ level, the Storm Mode run's Tar and Glimpses, and the count of each consumable item (food, tar, effigies, tokens and the like, by the game's item code), in `GPData_<slot>.sav`. |
-| Mortal Shell II | *Harbinger*: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal, in `WorldState_<n>.sav`. |
+| Mortal Shell II | *Harbinger*: Gold, Gloom and Glimpses, their lifetime totals, every item's count, unlocked shells, weapons, sidearms and seals by name, weapon levels up to 20 and each tarstone's level, in `WorldState_<n>.sav`. |
 | MOTHERGUNSHIP | *Joe*: coins, experience, stash boxes bought, and how many of each enemy you killed. |
 | Moto Racer 4 | *Riders*: the locked riders, the speed, acceleration, weight and turbo upgrades of every bike, and the stars of every challenge. |
 | MotoGP 20 | *Career*: credits, reputation, chassis and engine development points and race totals. *Rider*: historic mode money and races won. |

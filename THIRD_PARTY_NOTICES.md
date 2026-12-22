@@ -310,7 +310,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [valheim-save-tools (Valheim character layout by version)](https://github.com/Kakoen/valheim-save-tools) | Kakoen | facts only (file layouts, ids and names), credited |
 | [valheim-character-editor (newer Valheim layouts, skill ids)](https://github.com/bkaznowski/valheim-character-editor) | bkaznowski | facts only (file layouts, ids and names), credited |
 | [Norn (Valheim character layout from profile 38 to 47: version gates, the packed item record, the list of item names that the item hashes are looked up in, each item's stack size, top quality and durability, and its recipe, item and text data for the unlock lists)](https://github.com/jensbrak/Norn) | jensbrak | GPL-3.0 (layout and item names ported with credit; its test characters used for checks only, not included) |
-| [hades-save-editor (Hades and Hades II names of Arcana cards, keepsakes, vows, fish and characters; the limits Hades II checks on every save)](https://github.com/Dospacite/hades-save-editor) | Dospacite | MIT; its example saves used for checks only, not included |
+| [hades-save-editor (Hades and Hades II names of Arcana cards, keepsakes, vows, fish, characters, weapons, familiars, incantations and resources; the limits Hades II checks on every save)](https://github.com/Dospacite/hades-save-editor) | Dospacite | MIT; its example saves used for checks only, not included |
+| [MacGamingTrainer (Hades names of weapon aspects, keepsakes and House Contractor work)](https://github.com/TeaganRicardo/MacGamingTrainer) | TeaganRicardo | MIT |
+| [mortalshell2-mods (Mortal Shell II names of tarstones, weapons, shells and treasures, and how high weapons and tarstones go)](https://github.com/KalilaViolette/mortalshell2-mods) | Kalila Violette | MIT |
 | [obababot (Golden Sun save layout; item, class and Djinn name tables)](https://github.com/Dyrati/obababot) | Dyrati | MIT |
 | [Golden Sun Password Transfer (story event flag numbers)](https://github.com/Dyrati/Golden-Sun-Password-Transfer) | Dyrati | MIT |
 | [golden_sun_save_converter and golden_sun_password_exporter (Golden Sun save blocks and checksum)](https://github.com/Hambaka/golden_sun_save_converter) | Hambaka | MIT |
@@ -423,6 +425,8 @@ Copyright notices of the projects above whose code or tables were used:
 - dsvfile (Dyson Sphere Program storage layout and item names): Copyright (c) 2021 phoenixx-666. Licensed under MIT.
 - valheim-fch-editor (Valheim character layout, skill ids): Copyright (c) 2021 cQuaid. Licensed under MIT.
 - hades-save-editor (Hades and Hades II names and the limits Hades II checks): Copyright (c) 2024-2026 Dospacite. Licensed under MIT.
+- MacGamingTrainer (Hades names of weapon aspects, keepsakes and House Contractor work): Copyright (c) 2026 TeaganRicardo. Licensed under MIT.
+- mortalshell2-mods (Mortal Shell II names and level limits): Copyright (c) 2026 Kalila Violette. Licensed under MIT.
 - obababot (Golden Sun save layout; item, class and Djinn name tables): Copyright (c) 2020 Dyrati. Licensed under MIT.
 - Golden Sun Password Transfer (story event flag numbers): Copyright (c) 2023 Dyrati. Licensed under MIT.
 - golden_sun_save_converter and golden_sun_password_exporter (Golden Sun save blocks and checksum): Copyright (c) 2022 Hambaka. Licensed under MIT.

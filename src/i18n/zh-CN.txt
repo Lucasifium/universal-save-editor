@@ -747,6 +747,132 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# src/games.rs
+
+Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count, unlocked shells, weapons and seals, and weapon and tarstone levels
+= 游戏界面：Gold、Gloom 和 Glimpses 及其累计总数、每种物品的数量、已解锁的躯壳、武器和印记，以及武器和焦油石等级
+
+# src/game_ui/mortal_shell_2.rs
+
+Weapon levels
+= 武器等级
+
+Sidearms
+= 副武器
+
+Seals
+= 印记
+
+Fragile
+= 易碎
+
+Weapon: combat
+= 武器：战斗
+
+Weapon: infusion
+= 武器：灌注
+
+Weapon: ability
+= 武器：能力
+
+Sidearm: combat
+= 副武器：战斗
+
+Sidearm: infusion
+= 副武器：灌注
+
+Sidearm: ability
+= 副武器：能力
+
+Tarstones ({0})
+= 焦油石 ({0})
+
+Max weapon levels
+= 武器等级升满
+
+Max tarstone levels
+= 焦油石等级升满
+
+Raises every weapon listed here to its highest level. No ore is spent.
+= 将列出的每件武器升到最高等级，不消耗矿石。
+
+Raises every tarstone you own to level 3.
+= 将你拥有的所有焦油石升到 3 级。
+
+Every weapon is at its highest level already.
+= 所有武器都已是最高等级。
+
+Every tarstone is at its highest level already.
+= 所有焦油石都已是最高等级。
+
+Only weapons the save already keeps a level for are listed.
+= 只列出存档中已有等级记录的武器。
+
+# src/game_ui/hades.rs
+
+Add resources
+= 添加资源
+
+Aspects go up to rank 5, and 0 means the aspect is locked. The fourth aspect of each weapon is a hidden one; its reveal counts as seen.
+= 形态最高 5 级，0 表示未解锁。每件武器的第四个形态是隐藏形态，其揭示对话视为已看过。
+
+Aspects go up to rank 5. What you own can be lowered to rank 1 but not taken away. The fourth aspect of each weapon is a hidden one; its reveal counts as seen.
+= 形态最高 5 级。已拥有的可以降到 1 级，但不能移除。每件武器的第四个形态是隐藏形态，其揭示对话视为已看过。
+
+Bonds go up to rank 3. A tool is 1 when you have it and 2 when it is upgraded.
+= 羁绊最高 3 级。工具拥有时为 1，升级后为 2。
+
+Familiars and tools
+= 使魔和工具
+
+Game screen: all currencies, weapon aspects and their ranks, House Contractor work, keepsakes, relationships, fish and God Mode
+= 游戏界面：所有货币、武器形态及其等级、冥府工头的工程、信物、好感、鱼类和神力模式
+
+Game screen: every resource, weapons, aspects, tools, familiars, incantations, Arcana cards, keepsakes, vows and the Grasp limit
+= 游戏界面：所有资源、武器、形态、工具、使魔、咒语、秘仪牌、信物、誓约和掌控上限
+
+Gathering tools
+= 采集工具
+
+Give and max all of these
+= 全部给予并升满
+
+Give every weapon and max every aspect
+= 给予所有武器并将所有形态升满
+
+House Contractor
+= 冥府工头
+
+Incantations
+= 咒语
+
+Keepsakes you don't have yet
+= 尚未拥有的信物
+
+Key upgrades
+= 关键升级
+
+Lit incantations are done. The ones that move the story along are left to the Cauldron.
+= 亮起的咒语已完成。推动剧情的咒语留给坩埚。
+
+Night upgrades
+= 夜晚升级
+
+Resources you haven't found yet. Set a count and save; they join the others.
+= 你尚未找到的资源。设置数量并保存后，它们会加入其他资源。
+
+Supporting upgrades
+= 辅助升级
+
+The Crossroads
+= 十字路口
+
+Weapons and aspects
+= 武器和形态
+
+Work that changes your escape attempts. A later step brings the ones before it. Decorations and story work are left to the game.
+= 影响逃脱尝试的工程。选择后面的步骤会一并给予前面的步骤。装饰和剧情工程留给游戏处理。
+
 # src/fmt/gvas_items.rs
 
 Everything else is in the Values tab.
@@ -12100,9 +12226,6 @@ Lunar coins collected (total)
 Lunchboxes
 = 午餐盒
 
-Lute: Simple
-= 鲁特琴:简单
-
 Lv
 = Lv
 
@@ -14049,18 +14172,6 @@ Screwdriver
 Seafood
 = 海鲜
 
-Seal: Default
-= 印记:默认
-
-Seal: Infinite
-= 印记:无限
-
-Seal: Slayer
-= 印记:Slayer
-
-Seal: Stone
-= 印记:石头
-
 Search every list:
 = 搜索所有列表:
 
@@ -14189,36 +14300,6 @@ Sharpshooter
 
 Shell game plays
 = 猜壳游戏次数
-
-Shell: Eredrim
-= 躯壳：Eredrim
-
-Shell: Genessa
-= 躯壳：Genessa
-
-Shell: Gragu
-= 躯壳：Gragu
-
-Shell: Harros
-= 躯壳：Harros
-
-Shell: Knight Lady
-= 躯壳：Knight Lady
-
-Shell: Necrophage
-= 躯壳：Necrophage
-
-Shell: Smert
-= 躯壳：Smert
-
-Shell: Solomon
-= 躯壳：Solomon
-
-Shell: Thorn
-= 躯壳：Thorn
-
-Shell: Tiel
-= 躯壳：Tiel
 
 Shells
 = 躯壳
@@ -16062,51 +16143,6 @@ Weapon parts
 Weapon slots
 = 武器栏位
 
-Weapon: Axatana
-= 武器：Axatana
-
-Weapon: Ballistazooka
-= 武器：Ballistazooka
-
-Weapon: Battle Axe
-= 武器：战斧
-
-Weapon: Black Needle
-= 武器：黑针
-
-Weapon: Clockwork Scythe
-= 武器：发条镰刀
-
-Weapon: Crossbow
-= 武器：弩
-
-Weapon: Cursed Child
-= 武器：被诅咒之子
-
-Weapon: Dagger Axe
-= 武器：匕首斧
-
-Weapon: Haderns Sword
-= 武器：哈德恩之剑
-
-Weapon: Heavy Hammer
-= 武器：重锤
-
-Weapon: Machine Gun
-= 武器：机枪
-
-Weapon: Martyrs Blade
-= 武器：殉道者之刃
-
-Weapon: Nail Shotgun
-= 武器：钉子霰弹枪
-
-Weapon: Parasite Gun
-= 武器：寄生枪
-
-Weapon: Trebuchaxe
-= 武器：Trebuchaxe
-
 Weapons and armor (ids per party member)
 = 武器与护甲（每名队员的ID）
 
@@ -17030,9 +17066,6 @@ Arteria Leaf
 
 Ascension level
 = 进阶等级
-
-Ash
-= 灰烬
 
 Ashen One
 = Ashen One
@@ -18580,9 +18613,6 @@ Monarch Wings
 
 Moogle Medals
 = Moogle Medals
-
-Moon Dust
-= 月尘
 
 Moonstone
 = 月长石
@@ -31318,9 +31348,6 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten.
 = 游戏界面：Gil 和游戏时间；每位角色的等级（根据经验显示）、经验、HP、MP、击败的敌人数和额外属性；每个 Vision 的觉醒点数和精通点数；物品数量（带有“消耗品拉满”按钮，每种 99，关键道具不受影响）；你持有的神器，可开启或关闭。会解密并重新加密，同时重新写入校验和
-
-Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal. Checked on public saves
-= 游戏界面：Gold、Gloom 和 Glimpses 及其累计总量、每件物品的数量以及每个已解锁的 shell、武器和 seal。已在公开存档上检查
 
 Game screen: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the stream cipher, section sums and checksum are rewritten. Checked on a public save
 = 游戏界面：Gold、五本战略书，以及每位武将的 Health、Attack、Defense、Riding 和 Speed 加成；流密码、分段求和值和校验和会重新写入。已在公开存档上检查

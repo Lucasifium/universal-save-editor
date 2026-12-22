@@ -747,6 +747,132 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# src/games.rs
+
+Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count, unlocked shells, weapons and seals, and weapon and tarstone levels
+= Spielbildschirm: Gold, Gloom und Glimpses, ihre Gesamtsummen, die Anzahl jedes Gegenstands, freigeschaltete Hüllen, Waffen und Siegel sowie Waffen- und Teersteinstufen
+
+# src/game_ui/mortal_shell_2.rs
+
+Weapon levels
+= Waffenstufen
+
+Sidearms
+= Zweitwaffen
+
+Seals
+= Siegel
+
+Fragile
+= Zerbrechlich
+
+Weapon: combat
+= Waffe: Kampf
+
+Weapon: infusion
+= Waffe: Infusion
+
+Weapon: ability
+= Waffe: Fähigkeit
+
+Sidearm: combat
+= Zweitwaffe: Kampf
+
+Sidearm: infusion
+= Zweitwaffe: Infusion
+
+Sidearm: ability
+= Zweitwaffe: Fähigkeit
+
+Tarstones ({0})
+= Teersteine ({0})
+
+Max weapon levels
+= Waffenstufen maximieren
+
+Max tarstone levels
+= Teersteinstufen maximieren
+
+Raises every weapon listed here to its highest level. No ore is spent.
+= Hebt jede hier aufgeführte Waffe auf ihre höchste Stufe. Es wird kein Erz verbraucht.
+
+Raises every tarstone you own to level 3.
+= Hebt jeden Teerstein, den Sie besitzen, auf Stufe 3.
+
+Every weapon is at its highest level already.
+= Alle Waffen haben bereits die höchste Stufe.
+
+Every tarstone is at its highest level already.
+= Alle Teersteine haben bereits die höchste Stufe.
+
+Only weapons the save already keeps a level for are listed.
+= Aufgeführt sind nur Waffen, für die der Spielstand bereits eine Stufe führt.
+
+# src/game_ui/hades.rs
+
+Add resources
+= Ressourcen hinzufügen
+
+Aspects go up to rank 5, and 0 means the aspect is locked. The fourth aspect of each weapon is a hidden one; its reveal counts as seen.
+= Aspekte gehen bis Rang 5; 0 heißt, der Aspekt ist gesperrt. Der vierte Aspekt jeder Waffe ist verborgen; seine Enthüllung gilt als gesehen.
+
+Aspects go up to rank 5. What you own can be lowered to rank 1 but not taken away. The fourth aspect of each weapon is a hidden one; its reveal counts as seen.
+= Aspekte gehen bis Rang 5. Was Sie besitzen, lässt sich auf Rang 1 senken, aber nicht entfernen. Der vierte Aspekt jeder Waffe ist verborgen; seine Enthüllung gilt als gesehen.
+
+Bonds go up to rank 3. A tool is 1 when you have it and 2 when it is upgraded.
+= Bindungen gehen bis Rang 3. Ein Werkzeug steht auf 1, wenn Sie es haben, und auf 2, wenn es verbessert ist.
+
+Familiars and tools
+= Vertraute und Werkzeuge
+
+Game screen: all currencies, weapon aspects and their ranks, House Contractor work, keepsakes, relationships, fish and God Mode
+= Spielbildschirm: alle Währungen, Waffenaspekte und ihre Ränge, Arbeiten des Hausverwalters, Andenken, Beziehungen, Fische und Gottmodus
+
+Game screen: every resource, weapons, aspects, tools, familiars, incantations, Arcana cards, keepsakes, vows and the Grasp limit
+= Spielbildschirm: alle Ressourcen, Waffen, Aspekte, Werkzeuge, Vertraute, Beschwörungen, Arkana-Karten, Andenken, Schwüre und das Griff-Limit
+
+Gathering tools
+= Sammelwerkzeuge
+
+Give and max all of these
+= Alle geben und maximieren
+
+Give every weapon and max every aspect
+= Alle Waffen geben und alle Aspekte maximieren
+
+House Contractor
+= Hausverwalter
+
+Incantations
+= Beschwörungen
+
+Keepsakes you don't have yet
+= Andenken, die Sie noch nicht haben
+
+Key upgrades
+= Wichtige Verbesserungen
+
+Lit incantations are done. The ones that move the story along are left to the Cauldron.
+= Leuchtende Beschwörungen sind erledigt. Die, die die Geschichte voranbringen, bleiben dem Kessel überlassen.
+
+Night upgrades
+= Nacht-Verbesserungen
+
+Resources you haven't found yet. Set a count and save; they join the others.
+= Ressourcen, die Sie noch nicht gefunden haben. Anzahl eintragen und speichern; sie kommen zu den anderen.
+
+Supporting upgrades
+= Unterstützende Verbesserungen
+
+The Crossroads
+= Die Kreuzung
+
+Weapons and aspects
+= Waffen und Aspekte
+
+Work that changes your escape attempts. A later step brings the ones before it. Decorations and story work are left to the game.
+= Arbeiten, die Ihre Fluchtversuche verändern. Ein späterer Schritt bringt die vorherigen mit. Dekorationen und Arbeiten für die Geschichte bleiben dem Spiel überlassen.
+
 # src/fmt/gvas_items.rs
 
 Everything else is in the Values tab.
@@ -12118,9 +12244,6 @@ Lunar coins collected (total)
 Lunchboxes
 = Lunchboxen
 
-Lute: Simple
-= Laute: Einfach
-
 Lv
 = Lv
 
@@ -14067,18 +14190,6 @@ Screwdriver
 Seafood
 = Meeresfrüchte
 
-Seal: Default
-= Siegel: Standard
-
-Seal: Infinite
-= Siegel: Unendlich
-
-Seal: Slayer
-= Siegel: Slayer
-
-Seal: Stone
-= Siegel: Stein
-
 Search every list:
 = Alle Listen durchsuchen:
 
@@ -14207,36 +14318,6 @@ Sharpshooter
 
 Shell game plays
 = Hütchenspiel-Partien
-
-Shell: Eredrim
-= Hülle: Eredrim
-
-Shell: Genessa
-= Hülle: Genessa
-
-Shell: Gragu
-= Hülle: Gragu
-
-Shell: Harros
-= Hülle: Harros
-
-Shell: Knight Lady
-= Hülle: Knight Lady
-
-Shell: Necrophage
-= Hülle: Necrophage
-
-Shell: Smert
-= Hülle: Smert
-
-Shell: Solomon
-= Hülle: Solomon
-
-Shell: Thorn
-= Hülle: Thorn
-
-Shell: Tiel
-= Hülle: Tiel
 
 Shells
 = Hüllen
@@ -15885,7 +15966,7 @@ Unlock everything
 = Alles freischalten
 
 Unlocked shells, weapons and seals
-= Freigeschaltete Panzer, Waffen und Siegel
+= Freigeschaltete Hüllen, Waffen und Siegel
 
 Unlocked: Blue Mystery Egg
 = Freigeschaltet: Blaues Mysteriöses Ei
@@ -16063,51 +16144,6 @@ Weapon parts
 
 Weapon slots
 = Waffenplätze
-
-Weapon: Axatana
-= Waffe: Axatana
-
-Weapon: Ballistazooka
-= Waffe: Ballistazooka
-
-Weapon: Battle Axe
-= Waffe: Streitaxt
-
-Weapon: Black Needle
-= Waffe: Schwarze Nadel
-
-Weapon: Clockwork Scythe
-= Waffe: Uhrwerk-Sense
-
-Weapon: Crossbow
-= Waffe: Armbrust
-
-Weapon: Cursed Child
-= Waffe: Verfluchtes Kind
-
-Weapon: Dagger Axe
-= Waffe: Dolchaxt
-
-Weapon: Haderns Sword
-= Waffe: Haderns Schwert
-
-Weapon: Heavy Hammer
-= Waffe: Schwerer Hammer
-
-Weapon: Machine Gun
-= Waffe: Maschinengewehr
-
-Weapon: Martyrs Blade
-= Waffe: Klinge des Märtyrers
-
-Weapon: Nail Shotgun
-= Waffe: Nagelschrotflinte
-
-Weapon: Parasite Gun
-= Waffe: Parasitenwaffe
-
-Weapon: Trebuchaxe
-= Waffe: Trebuchaxe
 
 Weapons and armor (ids per party member)
 = Waffen und Rüstung (IDs je Gruppenmitglied)
@@ -17032,9 +17068,6 @@ Arteria Leaf
 
 Ascension level
 = Aufstiegsstufe
-
-Ash
-= Asche
 
 Ashen One
 = Ashen One
@@ -18579,9 +18612,6 @@ Monarch Wings
 
 Moogle Medals
 = Moogle Medals
-
-Moon Dust
-= Mondstaub
 
 Moonstone
 = Mondstein
@@ -31320,9 +31350,6 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten.
 = Spielansicht: Gil und Spielzeit; Level jedes Charakters (aus der Erfahrung angezeigt), Erfahrung, HP, MP, besiegte Gegner und Bonuswerte; Erwachens- und Meisterschaftspunkte jeder Vision; Gegenstandsmengen mit einer Schaltfläche Max. Verbrauchsgüter (je 99, Schlüsselgegenstände bleiben unberührt); die Artefakte, die Sie besitzen, ein- oder ausgeschaltet. Entschlüsselt und wieder verschlüsselt, mit neu geschriebener Prüfsumme
-
-Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal. Checked on public saves
-= Spielansicht: Gold, Gloom und Glimpses, ihre Gesamtsummen, die Anzahl jedes Gegenstands und jede freigeschaltete Shell, Waffe und jedes Siegel. An öffentlichen Spielständen geprüft
 
 Game screen: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the stream cipher, section sums and checksum are rewritten. Checked on a public save
 = Spielansicht: Gold, die fünf Strategiebücher und die Boni für Gesundheit, Angriff, Verteidigung, Reiten und Tempo jedes Offiziers; die Stromchiffre, Abschnittssummen und Prüfsumme werden neu geschrieben. An einem öffentlichen Spielstand geprüft

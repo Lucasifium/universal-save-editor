@@ -807,6 +807,28 @@ fn saving_again_and_undoing_after_a_save_keep_every_version() {
     assert_eq!(backed_up(&path)[0], third);
 }
 
+/// What a save added has no place to be undone from; other steps keep their undo.
+#[test]
+fn undo_after_a_save_leaves_out_what_was_added_to_it() {
+    let _l = locks();
+    let s = Scratch::new("undo-added");
+    let ctx = window();
+    let path = s.0.join("Profile1.sav");
+    std::fs::write(&path, crate::fmt::luabins::tests::small_hades()).unwrap();
+    let mut app = App::with(&ctx, Settings::default(), false);
+    app.load(&path);
+    let (axe, shards) = ("/Unlocks/Weapons/Moonstone Axe/Unlocked", "/GameState/Resources/MemPointsCommon");
+    app.apply_edit(shards.into(), json!(60), 0.0);
+    app.apply_edit(axe.into(), json!(true), 10.0);
+    app.save_to(&path);
+    assert_eq!(value(&app, axe), Some(json!(true)));
+    app.undo_redo(true);
+    assert_eq!((value(&app, axe), value(&app, shards)), (Some(json!(true)), Some(json!(50))));
+    app.save_to(&path);
+    assert!(!app.dirty);
+    assert_eq!(value(&app, "/GameState/WeaponsUnlocked/WeaponAxe"), Some(json!(true)));
+}
+
 #[test]
 fn save_as_backs_up_the_file_it_replaces_and_a_failed_one_changes_nothing() {
     let _l = locks();

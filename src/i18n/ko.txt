@@ -747,6 +747,132 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/games.rs
+
+Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count, unlocked shells, weapons and seals, and weapon and tarstone levels
+= 게임 화면: Gold, Gloom, Glimpses와 누적 합계, 모든 아이템 수량, 해금한 껍데기·무기·인장, 무기와 타르스톤 레벨
+
+# src/game_ui/mortal_shell_2.rs
+
+Weapon levels
+= 무기 레벨
+
+Sidearms
+= 보조 무기
+
+Seals
+= 인장
+
+Fragile
+= 파손성
+
+Weapon: combat
+= 무기: 전투
+
+Weapon: infusion
+= 무기: 주입
+
+Weapon: ability
+= 무기: 능력
+
+Sidearm: combat
+= 보조 무기: 전투
+
+Sidearm: infusion
+= 보조 무기: 주입
+
+Sidearm: ability
+= 보조 무기: 능력
+
+Tarstones ({0})
+= 타르스톤 ({0})
+
+Max weapon levels
+= 무기 레벨 최대
+
+Max tarstone levels
+= 타르스톤 레벨 최대
+
+Raises every weapon listed here to its highest level. No ore is spent.
+= 여기 있는 모든 무기를 최고 레벨로 올립니다. 광석은 쓰지 않습니다.
+
+Raises every tarstone you own to level 3.
+= 보유한 모든 타르스톤을 3레벨로 올립니다.
+
+Every weapon is at its highest level already.
+= 모든 무기가 이미 최고 레벨입니다.
+
+Every tarstone is at its highest level already.
+= 모든 타르스톤이 이미 최고 레벨입니다.
+
+Only weapons the save already keeps a level for are listed.
+= 세이브에 레벨이 기록된 무기만 표시됩니다.
+
+# src/game_ui/hades.rs
+
+Add resources
+= 자원 추가
+
+Aspects go up to rank 5, and 0 means the aspect is locked. The fourth aspect of each weapon is a hidden one; its reveal counts as seen.
+= 형상은 5등급까지 있으며 0은 잠긴 상태입니다. 각 무기의 네 번째 형상은 숨겨진 형상이며, 공개 장면은 본 것으로 처리됩니다.
+
+Aspects go up to rank 5. What you own can be lowered to rank 1 but not taken away. The fourth aspect of each weapon is a hidden one; its reveal counts as seen.
+= 형상은 5등급까지 있습니다. 보유한 것은 1등급까지 낮출 수 있지만 제거할 수는 없습니다. 각 무기의 네 번째 형상은 숨겨진 형상이며, 공개 장면은 본 것으로 처리됩니다.
+
+Bonds go up to rank 3. A tool is 1 when you have it and 2 when it is upgraded.
+= 유대는 3등급까지 있습니다. 도구는 보유하면 1, 강화하면 2입니다.
+
+Familiars and tools
+= 사역마와 도구
+
+Game screen: all currencies, weapon aspects and their ranks, House Contractor work, keepsakes, relationships, fish and God Mode
+= 게임 화면: 모든 재화, 무기 형상과 등급, 저택 도급업자 공사, 증표, 관계, 물고기, 갓 모드
+
+Game screen: every resource, weapons, aspects, tools, familiars, incantations, Arcana cards, keepsakes, vows and the Grasp limit
+= 게임 화면: 모든 자원, 무기, 형상, 도구, 사역마, 주문, 아르카나 카드, 증표, 서약, 장악력 한도
+
+Gathering tools
+= 채집 도구
+
+Give and max all of these
+= 모두 주고 최대로
+
+Give every weapon and max every aspect
+= 모든 무기를 주고 모든 형상을 최대로
+
+House Contractor
+= 저택 도급업자
+
+Incantations
+= 주문
+
+Keepsakes you don't have yet
+= 아직 없는 증표
+
+Key upgrades
+= 핵심 강화
+
+Lit incantations are done. The ones that move the story along are left to the Cauldron.
+= 켜진 주문은 완료된 것입니다. 이야기를 진행시키는 주문은 가마솥에 맡깁니다.
+
+Night upgrades
+= 밤의 강화
+
+Resources you haven't found yet. Set a count and save; they join the others.
+= 아직 찾지 못한 자원입니다. 수량을 정하고 저장하면 다른 자원에 합쳐집니다.
+
+Supporting upgrades
+= 보조 강화
+
+The Crossroads
+= 교차로
+
+Weapons and aspects
+= 무기와 형상
+
+Work that changes your escape attempts. A later step brings the ones before it. Decorations and story work are left to the game.
+= 탈출 시도에 영향을 주는 공사입니다. 뒤 단계를 고르면 앞 단계도 포함됩니다. 장식과 이야기 공사는 게임에 맡깁니다.
+
 # src/fmt/gvas_items.rs
 
 Everything else is in the Values tab.
@@ -12118,9 +12244,6 @@ Lunar coins collected (total)
 Lunchboxes
 = 도시락
 
-Lute: Simple
-= 류트: 심플
-
 Lv
 = Lv
 
@@ -14067,18 +14190,6 @@ Screwdriver
 Seafood
 = 해산물
 
-Seal: Default
-= 인장: 기본
-
-Seal: Infinite
-= 인장: 무한
-
-Seal: Slayer
-= 인장: Slayer
-
-Seal: Stone
-= 인장: 돌
-
 Search every list:
 = 모든 목록 검색:
 
@@ -14207,36 +14318,6 @@ Sharpshooter
 
 Shell game plays
 = 야바위 플레이 횟수
-
-Shell: Eredrim
-= 껍데기: Eredrim
-
-Shell: Genessa
-= 껍데기: Genessa
-
-Shell: Gragu
-= 껍데기: Gragu
-
-Shell: Harros
-= 껍데기: Harros
-
-Shell: Knight Lady
-= 껍데기: Knight Lady
-
-Shell: Necrophage
-= 껍데기: Necrophage
-
-Shell: Smert
-= 껍데기: Smert
-
-Shell: Solomon
-= 껍데기: Solomon
-
-Shell: Thorn
-= 껍데기: Thorn
-
-Shell: Tiel
-= 껍데기: Tiel
 
 Shells
 = 껍데기
@@ -16061,51 +16142,6 @@ Weapon parts
 Weapon slots
 = 무기 슬롯
 
-Weapon: Axatana
-= 무기: Axatana
-
-Weapon: Ballistazooka
-= 무기: Ballistazooka
-
-Weapon: Battle Axe
-= 무기: Battle Axe
-
-Weapon: Black Needle
-= 무기: Black Needle
-
-Weapon: Clockwork Scythe
-= 무기: Clockwork Scythe
-
-Weapon: Crossbow
-= 무기: Crossbow
-
-Weapon: Cursed Child
-= 무기: Cursed Child
-
-Weapon: Dagger Axe
-= 무기: Dagger Axe
-
-Weapon: Haderns Sword
-= 무기: Haderns Sword
-
-Weapon: Heavy Hammer
-= 무기: Heavy Hammer
-
-Weapon: Machine Gun
-= 무기: Machine Gun
-
-Weapon: Martyrs Blade
-= 무기: Martyrs Blade
-
-Weapon: Nail Shotgun
-= 무기: Nail Shotgun
-
-Weapon: Parasite Gun
-= 무기: Parasite Gun
-
-Weapon: Trebuchaxe
-= 무기: Trebuchaxe
-
 Weapons and armor (ids per party member)
 = 무기와 방어구 (파티원별 id)
 
@@ -17026,9 +17062,6 @@ Arteria Leaf
 
 Ascension level
 = 승천 레벨
-
-Ash
-= 재
 
 Ashen One
 = Ashen One
@@ -18573,9 +18606,6 @@ Monarch Wings
 
 Moogle Medals
 = Moogle Medals
-
-Moon Dust
-= Moon Dust
 
 Moonstone
 = Moonstone
@@ -31314,9 +31344,6 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten.
 = 게임 화면: Gil과 플레이 시간, 각 캐릭터의 레벨(경험치로부터 표시), 경험치, HP, MP, 처치한 적, 보너스 능력치, 각 Vision의 각성 및 숙련 포인트, 아이템 수량(소모품 최대로 버튼 포함, 각 99개, 핵심 아이템은 건드리지 않음), 보유한 아티팩트의 켜기/끄기. 복호화하고 다시 암호화하며 체크섬을 다시 기록합니다
-
-Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal. Checked on public saves
-= 게임 화면: Gold, Gloom, Glimpses와 그 누적 합계, 모든 아이템의 개수, 해금된 모든 껍데기, 무기, 인장. 공개 세이브로 확인했습니다
 
 Game screen: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the stream cipher, section sums and checksum are rewritten. Checked on a public save
 = 게임 화면: 골드, 전략서 5권, 모든 장수의 Health, Attack, Defense, Riding, Speed 보너스. 스트림 암호, 섹션 합계, 체크섬은 다시 기록됩니다. 공개 세이브로 확인했습니다
