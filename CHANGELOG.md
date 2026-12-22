@@ -3,6 +3,41 @@
 ## Unreleased
 
 - New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
+- SteamWorld Heist: new screen for water, inventory size and experience.
+- Bus Simulator 16: new screen for money.
+- UFO: Extraterrestrials: new screen for money, staff, soldiers' attributes and stores.
+- Disciples: Liberation: new screen for levels, experience, skill points and gold.
+- X3: Reunion: new screen for credits.
+- X3: Albion Prelude: new screen for credits.
+- X2: The Threat: new screen for credits.
+- Napoleon: Total War: new screen for treasuries, unit strength, experience and research points.
+- Empire: Total War: new screen for treasuries, unit strength, experience and research points.
+- Pro Fishing Simulator: new screen for name, money and stars.
+- Gear.Club Unlimited 2: new screen for money, gold, tickets and rewinds.
+- Majesty 2: new screen for a mission's gold and the lords' levels, experience and health.
+- Homeworld: Deserts of Kharak: new screen for construction and resource units.
+- TransOcean: The Shipping Company: new screen for money, reputation and every ship's fuel and condition.
+- Blackguards: new screen for money, supplies, adventure points, skills and spells.
+- Age of Empires III: new screen for home city name, level, experience and shipment points.
+- SimCity 4: new screen for the city's funds.
+- Caesar III: new screen for the treasury, taxes, wages, ratings, gods and savings.
+- Starpoint Gemini 2: new screen for credits, experience, skill and perk points, and the ship's hull, troops and missiles.
+- Garfield Kart: new screen for coins.
+- Nova Lands: new screen for credits, level, skill points, health and oxygen.
+- PowerWash Simulator: new screen for career money.
+- World of Goo: new screen for the best result of every finished level.
+- The Banner Saga 3: both caravans now have their own renown, supplies and morale, and the hero table also shows armor break and injuries.
+- Ridge Racer Unbounded: new screen for domination points, score and districts.
+- Xenon Racer: new screen for career championships and race counts.
+- Warhammer 40,000: Shootas, Blood & Teef: new screen for teef, campaign levels and kill counters.
+- Parisian Brasserie Simulator: new screen for money, satisfaction, dish prices and ingredients.
+- Little Big Workshop: new screen for money and development points.
+- Silent Hunter 4: Wolves of the Pacific: new screen for renown, rating, patrols, sunk tonnage and crew promotions.
+- Streamer Daily: new screen for money, Bitcoin, followers, level, skill points and needs.
+- Car For Sale Simulator 2023: new screen for cash, level, skill points, tools, taxes and the loan.
+- Ash of Gods: Redemption: new screen for gold, strix, morale, and companions' loyalty and injuries.
+- The Banner Saga 2: new screen for each caravan's renown, supplies, morale and people, and every hero's stats.
+- The Banner Saga: new screen for each caravan's renown, supplies, morale and people, and every hero's stats.
 - The Sims 4: teach teens and grown-ups skills they don't have yet.
 - Nuclear Throne: unlock mutants, B-skins, crowns and hard mode.
 - Gunfire Reborn: new screen for Soul Essence and hero levels.
@@ -200,6 +235,14 @@
 - Motor Rock: new screen for money and points.
 - UFO: Aftermath: new screen for stats and experience of every soldier, and the items in storage.
 - UFO: Aftershock: new screen for resources, the items in storage and the experience of every soldier.
+- Pillars of Eternity II: Deadfire: new screen for money and your party's experience and attributes.
+- This War of Mine: new screen to heal, feed and rest your survivors and stock the shelter.
+- Forager: new screen for coins, health, energy, skill points and the items you carry.
+- Saints Row 2: new screen for cash.
+- Tropico 5: new screen for the dynasty's Swiss bank account.
+- Crimsonland: new screen for kills, shots and high scores.
+- Horizon Zero Dawn, RimWorld, Graveyard Keeper, Vintage Story, Moonlighter, Persona 5 Royal, Final Fantasy VIII, Golden Sun: The Lost Age, Hollow Knight: Silksong and Pokémon Scarlet, Violet and Legends: Arceus have a Max crafting materials button. It fills your materials up to the most the game lets you hold.
+- RimWorld: stacks of devilstrand, smokeleaf leaves and psychoid leaves now show under Other resources.
 
 ## 0.9.16
 

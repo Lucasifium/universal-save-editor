@@ -25,6 +25,12 @@ pub mod sii;
 pub mod trucks;
 mod timespinner;
 pub mod totalwar;
+pub mod totalwar1;
+pub mod xgames;
+pub mod ufoet;
+pub mod swheist;
+pub mod bussim16;
+pub mod disciples_liberation;
 pub mod mgsv;
 pub mod bsonf;
 pub mod civ5;
@@ -66,7 +72,12 @@ pub mod xenoverse1;
 pub mod ys8;
 pub mod ys8_items;
 pub mod tld;
+pub mod forager;
 pub mod nfsmw;
+pub mod sr2;
+pub mod tentons;
+pub mod tropico5;
+pub mod twom;
 pub mod nfsu2;
 pub mod es2;
 pub mod re5;
@@ -107,6 +118,7 @@ pub mod wreckfest;
 pub mod deadisland;
 pub mod dontstarve;
 pub mod geometrydash;
+pub mod caesar3;
 pub mod content_warning;
 pub mod crosscode;
 pub mod rainworld;
@@ -222,7 +234,7 @@ pub mod ck3_traits;
 pub mod pdx;
 pub mod pdxbin;
 pub mod pdx_player;
-mod rimworld;
+pub mod rimworld;
 pub(crate) mod oni;
 pub mod oni_map;
 pub mod owlcat;
@@ -268,7 +280,12 @@ pub mod essentials_classic;
 pub mod pif;
 pub mod marshal;
 mod marshal_graph;
+pub mod forms;
 pub mod msgpack;
+pub mod powerwash;
+pub mod simcity4;
+pub mod starpoint;
+pub mod stream_parts;
 pub mod nightreign;
 pub mod ninesols;
 pub mod gunfire;
@@ -306,6 +323,8 @@ pub mod bsinfinite;
 pub mod ue3pkg;
 pub mod cbor;
 pub mod nbt;
+pub mod lz4net;
+pub mod majesty2;
 pub mod nrbf;
 pub mod fields;
 pub mod masseffect;
@@ -550,6 +569,7 @@ pub mod numenera;
 pub mod vampyr;
 pub mod obsidian;
 pub mod pillars;
+pub mod pillars2;
 pub mod roadhog;
 pub mod saltsanc;
 pub mod wasteland2;
@@ -863,6 +883,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     if let Some(t) = civ7::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = pillars2::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = sr2::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = tropico5::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = twom::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = forager::parse(d) {
         return Some(t);
     }
     if let Some(t) = nfsmw::parse(d) {
@@ -1457,6 +1492,26 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     if bloodborne::looks(d) {
         if let Ok(t) = bloodborne::parse(d) {
             return Some(t);
+        }
+    }
+    for (looks, parse) in [
+        (caesar3::looks as fn(&[u8]) -> bool, caesar3::parse as fn(&[u8]) -> Option<TreeDoc>),
+        (simcity4::looks, simcity4::parse),
+        (powerwash::looks, powerwash::parse),
+        (starpoint::looks, starpoint::parse),
+        (majesty2::looks, majesty2::parse),
+        (totalwar1::looks, totalwar1::parse),
+        (xgames::looks, xgames::parse),
+        (ufoet::looks, ufoet::parse),
+        (swheist::looks, swheist::parse),
+        (bussim16::looks, bussim16::parse),
+        (disciples_liberation::looks, disciples_liberation::parse),
+        (stream_parts::looks, stream_parts::parse),
+    ] {
+        if looks(d) {
+            if let Some(t) = parse(d) {
+                return Some(t);
+            }
         }
     }
     if mm7::looks(d) {

@@ -1,0 +1,35 @@
+name = "Starpoint Gemini 2"
+tab = "Captain"
+accent = [70, 130, 190]
+kind = "Starpoint Gemini 2 save"
+markers = ["/Player/Credits", "/Player/SkillPoint", "/Player/PerkPoint"]
+subtitle = '''A .sgs file from Steam\steamapps\common\Starpoint Gemini 2\Saves. Credits, experience, skill and perk points, and the ship's hull, troops and missiles. Close the game first.'''
+tiles = [
+    ["Credits", "/Player/Credits"],
+    ["Skill points", "/Player/SkillPoint"],
+    ["Perk points", "/Player/PerkPoint"],
+]
+
+[[sections]]
+title = "Captain"
+rows = [
+    ["Credits", "/Player/Credits"],
+    ["Experience", "/Player/Experience"],
+    ["Skill points", "/Player/SkillPoint"],
+    ["Perk points", "/Player/PerkPoint"],
+    ["Reputation", "/Player/Reputation"],
+]
+
+[[sections]]
+title = "Ship"
+rows = [
+    ["Hull", "/Player/Ship/Hull"],
+    ["Troops", "/Player/Ship/Troopers"],
+]
+
+[[tables]]
+title = "Launchers"
+path = "/Player/Ship/SecundaryWeapons"
+cols = [
+    ["Ammo", "/Ammo"],
+]

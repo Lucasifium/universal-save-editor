@@ -51,8 +51,15 @@ const GHOSTRUNNER_SWORDS: &[(i64, &str)] = &[(0, "Seisouken"), (1, "TsuruGR-74")
 
 /// Values the game keeps twice: `(screen, edited value, copy)`. When the first is changed the copy
 /// is set to the same number, so the two never disagree. A copy that is a yes or no ("owned" beside
-/// a count) is set to whether the number is above 0.
+/// a count) is set to whether the number is above 0, and a copy kept as text stays text.
 pub const MIRRORS: &[(&str, &str, &str)] = &[
+    ("The Banner Saga", "/caravans/=?name=rookcaravan/legend/renown", "/caravans/=?name=rookcaravan/vars/renown"),
+    ("The Banner Saga", "/caravans/=?name=hakoncaravan/legend/renown", "/caravans/=?name=hakoncaravan/vars/renown"),
+    ("The Banner Saga 2", "/caravans/=?name=hero_caravan/legend/renown", "/caravans/=?name=hero_caravan/vars/renown"),
+    ("The Banner Saga 2", "/caravans/=?name=bolverk_caravan/legend/renown", "/caravans/=?name=bolverk_caravan/vars/renown"),
+    ("The Banner Saga 2", "/caravans/=?name=iver_caravan/legend/renown", "/caravans/=?name=iver_caravan/vars/renown"),
+    ("The Banner Saga 3", "/caravans/=?name=hero_caravan/legend/renown", "/caravans/=?name=hero_caravan/vars/renown"),
+    ("The Banner Saga 3", "/caravans/=?name=iver_caravan/legend/renown", "/caravans/=?name=iver_caravan/vars/renown"),
     ("House Flipper", "/moneyProgress/Money", "/moneyProgress/_money"),
     ("The Dark Occult", "/Talisman_Count", "/PlayerAttributes/TalismansCounter_10_5B787EE648A7B5756FFEFD93C26DEDCF"),
     ("Ultimate Fishing Simulator", "/BAIT_MAGGOT_01_amount", "/BAIT_MAGGOT_01_isBought"),
@@ -77,6 +84,15 @@ pub const MIRRORS: &[(&str, &str, &str)] = &[
     ("Ultimate Fishing Simulator", "/BAIT_YOUNG_FISH_M_01_amount", "/BAIT_YOUNG_FISH_M_01_isBought"),
     ("Ultimate Fishing Simulator", "/BAIT_YOUNG_FISH_L_01_amount", "/BAIT_YOUNG_FISH_L_01_isBought"),
 ];
+
+/// `v` in the form `old` has: a number the save also keeps as text stays text there.
+pub fn same_kind(v: &serde_json::Value, old: &serde_json::Value) -> serde_json::Value {
+    match (v, old) {
+        (serde_json::Value::Number(n), serde_json::Value::String(_)) => n.to_string().into(),
+        (serde_json::Value::String(t), serde_json::Value::Number(_)) => t.parse::<serde_json::Number>().map_or_else(|_| old.clone(), Into::into),
+        _ => v.clone(),
+    }
+}
 
 /// Tables whose rows are named by an id that another list of the same save explains:
 /// `(screen, table path, [(list path, pointer of the id inside an entry, pointer of the name)])`.

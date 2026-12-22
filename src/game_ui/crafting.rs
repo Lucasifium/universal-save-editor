@@ -115,6 +115,30 @@ pub fn about(game: Game) -> &'static str {
              rest the Item Transmuter uses) to 99, the most one slot holds. Key items, folios and Treasure Trove \
              trophies are separate lists and are left alone."
         }
+        Game::RimWorld => crate::i18n::tr(
+            "Raises every stack of steel, plasteel, uranium, jade, gold, wood, cloth, components, chemfuel, neutroamine, \
+             smokeleaf and psychoid leaves lying on the map to a full stack in the unmodded game (75 for most, 50 \
+             components, 150 chemfuel and neutroamine, 500 gold). Medicine, drugs, silver and goods without a place on \
+             the map are left alone. More goods raise the colony's wealth, and a richer colony draws bigger raids.",
+        ),
+        Game::GoldenSun => crate::i18n::tr(
+            "Raises the metals, stones and hides the blacksmith in Yallam forges into gear, for everyone in this file's party, to 30, \
+             the most one character carries of an item. Only materials somebody already holds are raised. Rusty weapons, herbs \
+             and everything else are left alone.",
+        ),
+        Game::Silksong => crate::i18n::tr(
+            "Fills Hornet's shell shards, used to craft and repair tools, to the most she can carry: 400, plus 100 for each tool \
+             pouch upgrade (800 with all four). Rosaries, Craftmetal and quest items are left alone.",
+        ),
+        Game::P5r => crate::i18n::tr(
+            "Raises the eleven materials infiltration tools are made of (Silk Yarn, Tin Clasp, Plant Balm, Liquid Mercury and the \
+             rest) to 99, the most you can carry of an item. Tools, treasures and key items are left alone.",
+        ),
+        Game::Pokemon => crate::i18n::tr(
+            "Scarlet and Violet: raises every TM material from the base game, and the DLC ones you already hold, to 999. \
+             Gimmighoul Coins are left alone. Legends: Arceus: raises the Apricorns, Tumblestones, Iron Chunks, plants and \
+             other crafting materials in your satchel to 999. Berries, treasures and finished items are left alone.",
+        ),
         Game::Witcher3 => crate::i18n::tr("Raises the crafting materials and alchemy ingredients Geralt carries to 100, the most one stack holds. Quest items are left alone."),
         _ => "",
     }
@@ -151,6 +175,11 @@ pub fn stacks(game: Game, cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
         Game::Onimusha => Ok(onimusha(cx)),
         Game::Ff7Remake if cx.get("/Inventory/Materials").is_some() => Ok(counts_under(cx, "/Inventory/Materials", FF7_REBIRTH_CAP, |_| true)),
         Game::Ff7Remake => Err(crate::i18n::tr("Only Final Fantasy VII Rebirth has crafting materials.")),
+        Game::RimWorld if cx.get("/Resources").is_some() => Ok(rimworld(cx)),
+        Game::P5r => Ok(counts_under(cx, "/Items/Consumables", crate::fmt::p5r::MAX_ITEM, |k| crate::fmt::p5r::TOOL_MATERIALS.contains(&k))),
+        Game::Silksong if cx.get("/playerData/ShellShards").is_some() => Ok(single(cx, "/playerData/ShellShards".into(), "Shell Shards".into(), shard_cap(cx)).into_iter().collect()),
+        Game::Pokemon if cx.get("/Bag/Materials").is_some() => Ok(tm_materials(cx)),
+        Game::Pokemon if cx.get("/Bag/Satchel").is_some() => Ok(satchel(cx)),
         Game::Yakuza0 => Ok(counts_under(cx, "/Crafting materials", crate::fmt::yakuza0::MATERIAL_CAP, |_| true)),
         Game::Witcher3 => Ok(witcher3(cx)),
         Game::YakuzaDe if super::yakuza7::is(cx.root) => Ok(super::yakuza7::material_stacks(cx)),
@@ -235,6 +264,12 @@ pub fn onimusha_button(ui: &mut Ui, cx: &mut GameCtx, slot: usize) {
     button_for(Game::Onimusha, Ok(list), crate::i18n::tr("this save slot"), ui, cx);
 }
 
+/// The button of Golden Sun: The Lost Age, for the save file on screen (`party` is where its members are).
+pub fn golden_sun_button(ui: &mut Ui, cx: &mut GameCtx, party: &str) {
+    let list = golden_sun(cx, party);
+    button_for(Game::GoldenSun, Ok(list), crate::i18n::tr("this save slot"), ui, cx);
+}
+
 /// The button, only where this save has the game's crafting materials list (nothing otherwise).
 pub fn offer(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
     if stacks(game, cx).is_ok() {
@@ -247,6 +282,66 @@ fn object_keys(cx: &GameCtx, p: &str) -> Vec<String> {
         Some(Value::Object(m)) => m.keys().cloned().collect(),
         _ => vec![],
     }
+}
+
+// ------------------------------------------------------------------ Golden Sun and Silksong
+
+fn golden_sun(cx: &GameCtx, party: &str) -> Vec<Stack> {
+    let mut out = vec![];
+    for m in object_keys(cx, party) {
+        let items = format!("{party}/{}/Items", pointer_escape(&m));
+        for slot in object_keys(cx, &items) {
+            let p = format!("{items}/{}", pointer_escape(&slot));
+            if let Some(name) = cx.text(&format!("{p}/Item")).filter(|n| crate::fmt::goldensun::FORGEABLE.contains(&n.as_str())) {
+                out.extend(single(cx, format!("{p}/Quantity"), name, 30));
+            }
+        }
+    }
+    out
+}
+
+/// The most shell shards Hornet carries: 400 at first, and 100 more for each of the four tool pouch upgrades.
+fn shard_cap(cx: &GameCtx) -> i64 {
+    400 + 100 * cx.int("/playerData/ToolPouchUpgrades").unwrap_or(0).clamp(0, 4)
+}
+
+// ------------------------------------------------------------------ Pokémon
+
+/// The TM materials of Pokémon Scarlet and Violet. Someone without the DLC can't have its materials, so those have to be held already.
+fn tm_materials(cx: &GameCtx) -> Vec<Stack> {
+    let [base, dlc] = crate::fmt::pkm::tm_materials();
+    let mut all = counts_under(cx, "/Bag/Materials", crate::fmt::pkm::MATERIAL_CAP, |k| base.contains(k) || dlc.contains(k));
+    all.retain(|s| s.have > 0 || base.contains(s.name.as_str()));
+    all
+}
+
+/// The crafting materials in the satchel of Pokémon Legends: Arceus.
+fn satchel(cx: &GameCtx) -> Vec<Stack> {
+    object_keys(cx, "/Bag/Satchel")
+        .iter()
+        .filter_map(|k| {
+            let slot = format!("/Bag/Satchel/{}", pointer_escape(k));
+            let name = cx.text(&format!("{slot}/Item")).filter(|n| crate::fmt::pkm::SATCHEL_MATERIALS.contains(&n.as_str()))?;
+            single(cx, format!("{slot}/Quantity"), name, crate::fmt::pkm::MATERIAL_CAP)
+        })
+        .collect()
+}
+
+// ------------------------------------------------------------------ RimWorld
+
+/// Only stacks on the map: one without a position is carried by someone or part of a trader's stock.
+fn rimworld(cx: &GameCtx) -> Vec<Stack> {
+    let mut out = vec![];
+    for (cap, def) in crate::fmt::rimworld::MATERIALS.iter().flat_map(|(cap, defs)| defs.iter().map(move |d| (*cap, *d))) {
+        let base = format!("/Resources/{def}");
+        for k in object_keys(cx, &base).into_iter().filter(|k| k.starts_with("Stack at ") && !k.contains("-1000")) {
+            let p = format!("{base}/{}", pointer_escape(&k));
+            if let Some(have) = cx.int(&p) {
+                out.push(Stack { paths: vec![p], name: def.to_string(), have, cap, create: vec![] });
+            }
+        }
+    }
+    out
 }
 
 // ------------------------------------------------------------------ Terraria
@@ -858,6 +953,75 @@ mod tests {
         for m in super::ELDEN_RING {
             assert_eq!(crate::fmt::er_inv::most_carried(m), Some(999), "{m}");
         }
+    }
+
+    #[test]
+    fn rimworld_raises_stacks_on_the_map() {
+        let root = json!({"Resources": {
+            "Steel": {"Stack at (3, 0, 3)": 40, "Stack at (4, 0, 3)": 75, "Stack 3": 10},
+            "Chemfuel": {"Stack at (5, 0, 3)": 20},
+            "MedicineHerbal": {"Stack at (6, 0, 3)": 5}
+        }});
+        let mut cx = ctx(&root);
+        assert_eq!(apply(Game::RimWorld, &mut cx), 2);
+        let e = edits(&cx);
+        assert_eq!(e["/Resources/Steel/Stack at (3, 0, 3)"], 75);
+        assert_eq!(e["/Resources/Chemfuel/Stack at (5, 0, 3)"], 150);
+    }
+
+    #[test]
+    fn persona_5_royal_tool_materials_reach_99() {
+        let root = json!({"Items": {"Consumables": {"Silk Yarn": 4, "Liquid Mercury": 0, "Lockpick": 2, "Tanned Leather": 99}}});
+        let mut cx = ctx(&root);
+        assert_eq!(apply(Game::P5r, &mut cx), 2);
+        let e = edits(&cx);
+        assert_eq!((&e["/Items/Consumables/Silk Yarn"], &e["/Items/Consumables/Liquid Mercury"]), (&json!(99), &json!(99)));
+    }
+
+    #[test]
+    fn shell_shards_follow_the_tool_pouch() {
+        for (upgrades, cap) in [(0, 400), (3, 700), (4, 800)] {
+            let root = json!({"playerData": {"ShellShards": 120, "ToolPouchUpgrades": upgrades}});
+            let mut cx = ctx(&root);
+            assert_eq!(apply(Game::Silksong, &mut cx), 1);
+            assert_eq!(edits(&cx)["/playerData/ShellShards"], cap);
+        }
+    }
+
+    #[test]
+    fn golden_sun_forging_materials_reach_30() {
+        let root = json!({"File 1": {"Party": {"Felix": {"Items": {
+            "Slot 01": {"Item": "Orihalcon", "Quantity": 2}, "Slot 02": {"Item": "Herb", "Quantity": 5}
+        }}, "Piers": {"Items": {"Slot 01": {"Item": "Tear Stone", "Quantity": 30}}}}}});
+        let mut cx = ctx(&root);
+        let list = golden_sun(&cx, "/File 1/Party");
+        assert_eq!(raise(&list, &mut cx), 1);
+        assert_eq!(edits(&cx)["/File 1/Party/Felix/Items/Slot 01/Quantity"], 30);
+    }
+
+    #[test]
+    fn pokemon_materials_reach_999() {
+        let root = json!({"Bag": {"Materials": {"Venonat Fang": 0, "Eevee Fur": 12, "Gimmighoul Coin": 40, "Ekans Fang": 0, "Vulpix Fur": 3}}});
+        let mut cx = ctx(&root);
+        assert_eq!(apply(Game::Pokemon, &mut cx), 3);
+        let e = edits(&cx);
+        for k in ["Venonat Fang", "Eevee Fur", "Vulpix Fur"] {
+            assert_eq!(e[&format!("/Bag/Materials/{k}")], 999, "{k}");
+        }
+
+        let root = json!({"Bag": {"Satchel": {
+            "Slot 1": {"Item": "Apricorn", "Quantity": 7},
+            "Slot 2": {"Item": "Oran Berry", "Quantity": 4},
+            "Slot 3": {"Item": "Iron Chunk", "Quantity": 999},
+            "Slot 4": {"Item": "None", "Quantity": 0}
+        }}});
+        let mut cx = ctx(&root);
+        assert_eq!(apply(Game::Pokemon, &mut cx), 1);
+        assert_eq!(edits(&cx)["/Bag/Satchel/Slot 1/Quantity"], 999);
+
+        // The older games have no crafting.
+        let root = json!({"Bag": {"Items": {"Slot 1": {"Item": "Potion", "Quantity": 1}}}});
+        assert!(stacks(Game::Pokemon, &ctx(&root)).is_err());
     }
 
     #[test]

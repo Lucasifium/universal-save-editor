@@ -1604,6 +1604,14 @@ fn a_value_kept_twice_changes_undoes_and_reverts_as_one() {
         ("House Flipper", json!({"moneyProgress": {"Money": 50, "_money": 50}}), "/moneyProgress/Money", "/moneyProgress/_money", json!(90), json!(90)),
         ("Ultimate Fishing Simulator", json!({"BAIT_CORN_01_amount": 0, "BAIT_CORN_01_isBought": false}), "/BAIT_CORN_01_amount", "/BAIT_CORN_01_isBought", json!(5), json!(true)),
         ("Ultimate Fishing Simulator", json!({"BAIT_CORN_01_amount": 5, "BAIT_CORN_01_isBought": true}), "/BAIT_CORN_01_amount", "/BAIT_CORN_01_isBought", json!(0), json!(false)),
+        (
+            "The Banner Saga",
+            json!({"saga_id": "saga1", "cast_info": {}, "caravans": [{"name": "other"}, {"name": "rookcaravan", "legend": {"renown": 7}, "vars": {"renown": "7"}}]}),
+            "/caravans/1/legend/renown",
+            "/caravans/1/vars/renown",
+            json!(90),
+            json!("90"),
+        ),
     ] {
         std::fs::write(&path, json.to_string()).unwrap();
         let mut app = opened(&ctx, &path);

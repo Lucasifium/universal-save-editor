@@ -1,0 +1,17 @@
+name = "Little Big Workshop"
+tab = "Factory"
+accent = [230, 150, 60]
+kind = "XML"
+markers = ["/saveData/object/=?@id=EconomyManager/data/@money", "/saveData/object/=?@id=TechManager/saveables/currencies_amount"]
+subtitle = '''A .save file from %USERPROFILE%\AppData\LocalLow\Mirage Game Studios\Little Big Workshop\saves. Money and development points. Close the game first.'''
+tiles = [
+    ["Money", "/saveData/object/=?@id=EconomyManager/data/@money"],
+    ["Development points", "/saveData/object/=?@id=TechManager/saveables/currencies_amount/object/data/@value"],
+]
+
+[[sections]]
+title = "Factory"
+rows = [
+    ["Money", "/saveData/object/=?@id=EconomyManager/data/@money"],
+    ["Development points", "/saveData/object/=?@id=TechManager/saveables/currencies_amount/object/data/@value"],
+]

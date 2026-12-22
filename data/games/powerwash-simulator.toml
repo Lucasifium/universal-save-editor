@@ -1,0 +1,18 @@
+name = "PowerWash Simulator"
+tab = "Career"
+accent = [60, 140, 210]
+kind = "PowerWash Simulator save"
+markers = ["/Career/Money", "/Career/Stars"]
+subtitle = '''Player.sav from %USERPROFILE%\AppData\LocalLow\FuturLab\PowerWash Simulator\SaveData\<number>. The money for washers, nozzles and soap. Close the game first.'''
+tiles = [
+    ["Money", "/Career/Money"],
+    ["Stars", "/Career/Stars"],
+]
+
+[[sections]]
+title = "Career"
+rows = [
+    ["Money", "/Career/Money"],
+    ["Stars", "/Career/Stars"],
+    ["Jobs started", "/Career/Jobs started"],
+]
