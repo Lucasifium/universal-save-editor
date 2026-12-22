@@ -166,6 +166,8 @@ mod mhrise;
 mod tunic;
 mod crosscode;
 mod hyper_light;
+mod messenger;
+mod wizard_of_legend;
 mod dave;
 mod mortal_shell_2;
 mod schedule1;

@@ -1446,7 +1446,7 @@ pub(super) const WIZARD_OF_LEGEND: Spec = Spec {
     accent: (110, 90, 200),
     kind: Some(".NET BinaryFormatter (GameData)"),
     markers: &["/platinumWallet/balance", "/outfitDataDictionary"],
-    subtitle: "GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time and the unlocked outfits. Close the game first.",
+    subtitle: "GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.",
     tiles: &[("Chaos gems", "/platinumWallet/balance"), ("Chaos gem limit", "/platinumWallet/maxBalance"), ("Play time", "/gameStats/totalPlayTime")],
     sections: &[
         Section { title: "Wallet", rows: &[("Chaos gems", "/platinumWallet/balance"), ("Chaos gem limit", "/platinumWallet/maxBalance")] },

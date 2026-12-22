@@ -788,6 +788,41 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = AppData\LocalLow\Ved\Megabonk\Saves\CloudDir 中的 stats.json。所有對局的總計。解鎖內容和銀幣在 progression.json 中。請先關閉遊戲。
 
+# src/game_ui/messenger.rs
+
+Arcana spells
+= 奧術法術
+
+Signature
+= 招牌
+
+Find an arcana
+= 尋找奧術
+
+Find a relic
+= 尋找遺物
+
+Ticks everything in this list.
+= 勾選此清單中的所有項目。
+
+Also carried (shown only):
+= 其他攜帶物品（僅顯示）：
+
+Gear you add early lets you into places the story opens later. Shop upgrades are bought in the game with the shards.
+= 提前加入的裝備能讓你進入劇情後期才開放的地方。商店升級需在遊戲中用碎片購買。
+
+SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger 中的 SaveGame.txt（每個字元都經過加密，解開後會重新加密）。每個存檔位的時間碎片、裝備、遊戲時間、死亡次數和新遊戲+。請先關閉遊戲。
+
+Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you
+= 遊戲畫面：每個存檔位的時間碎片、裝備、遊戲時間、死亡次數和新遊戲+次數。加密的文字會自動解開並重新加密
+
+GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.
+= AppData\\LocalLow\\Contingent99\\Wizard of Legend 中的 GameData.gd（.NET BinaryFormatter，原位讀寫）。混沌寶石、遊戲時間、服裝、奧術和遺物。請先關閉遊戲。
+
+Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock. .NET BinaryFormatter, read and written in place
+= 遊戲畫面：混沌寶石、遊戲時間、服裝，以及可解鎖的全部奧術、招牌奧術和遺物。.NET BinaryFormatter，原位讀寫
+
 # src/games.rs
 
 Game screen: silver, gold, shop upgrades, every character's XP and runs, and unlocks for characters, weapons, tomes, items and skins, plus the totals in stats.json. Saves up to version 1.0.17
@@ -27096,9 +27131,6 @@ Finished games
 Wizard
 = 法師
 
-GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time and the unlocked outfits. Close the game first.
-= AppData\LocalLow\Contingent99\Wizard of Legend 中的 GameData.gd(.NET BinaryFormatter,就地讀寫)。混沌寶石、遊戲時間和已解鎖的服裝。請先關閉遊戲。
-
 Chaos gems
 = 混沌寶石
 
@@ -27630,9 +27662,6 @@ SOS_SaveSlotN.sos from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\Sea of
 
 Ninja
 = 忍者
-
-SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's play time, deaths and New Game Plus. Close the game first.
-= 來自 %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger 的 SaveGame.txt（每個字元都經過加擾，會解擾後重新加擾）。每個存檔位的遊戲時間、死亡次數和新遊戲+。請先關閉遊戲。
 
 Save slot 1
 = 存檔位 1
@@ -31784,9 +31813,6 @@ Game screen: cash, the player's meters and the hard mode and permadeath flags (m
 Game screen: cash. Checked on a public save
 = 遊戲畫面：現金。已在公開存檔上檢查
 
-Game screen: chaos gems, play time and the unlocked outfits. .NET BinaryFormatter, read and written in place; checked on a public save
-= 遊戲畫面：chaos gems、遊戲時間和已解鎖的服裝。.NET BinaryFormatter，就地讀寫；已在公開存檔上檢查
-
 Game screen: character level, free skill points and free mastery points. The character is hex text (older files one hex line per section, newer files JSON); the character section is opened as bytes and written back as hex. Checked on public saves
 = 遊戲畫面：角色等級、未分配技能點和未分配精通點。角色資料為十六進位文字（較舊的檔案每個分段一行十六進位，較新的檔案為 JSON）；角色分段會以位元組形式開啟，並以十六進位寫回。已在公開存檔上檢查
 
@@ -31898,9 +31924,6 @@ Game screen: each player's elemental resources and remaining mana, each hero's l
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save
 = 遊戲畫面：每位遊俠的等級、經驗、生命值、屬性點、技能點和特質點、擊殺數以及七項屬性；技能和物品在樹狀檢視中。請開啟 <save name>.xml。已在公開存檔上檢查
-
-Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save
-= 遊戲畫面：每個存檔位的遊戲時間、死亡次數和 New Game Plus 次數。被混淆的文字會為你解除混淆並重新混淆；已在公開存檔上檢查
 
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves
 = 遊戲畫面：每個 Mania Mode 和 Encore Mode 存檔位（狀態、角色、關卡區域、生命數、得分、Chaos Emerald、續關次數、下一個特殊關卡），就地修改。已在公開存檔上檢查

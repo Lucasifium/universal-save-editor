@@ -788,6 +788,41 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = stats.json depuis AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Les totaux de toutes les parties. Les déblocages et l'argent sont dans progression.json. Fermez d'abord le jeu.
 
+# src/game_ui/messenger.rs
+
+Arcana spells
+= Sorts d'arcane
+
+Signature
+= Signature
+
+Find an arcana
+= Chercher une arcane
+
+Find a relic
+= Chercher une relique
+
+Ticks everything in this list.
+= Coche tout dans cette liste.
+
+Also carried (shown only):
+= Aussi portés (affichage seul) :
+
+Gear you add early lets you into places the story opens later. Shop upgrades are bought in the game with the shards.
+= L'équipement ajouté tôt ouvre des lieux que l'histoire ouvre plus tard. Les améliorations de la boutique s'achètent dans le jeu avec les éclats.
+
+SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first.
+= SaveGame.txt depuis %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (chaque caractère est brouillé, décodé puis brouillé à nouveau). Éclats de temps, équipement, temps de jeu, morts et New Game Plus de chaque emplacement. Fermez d'abord le jeu.
+
+Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you
+= Écran du jeu : éclats de temps, équipement, temps de jeu, morts et nombre de New Game Plus de chaque emplacement. Le texte brouillé est décodé puis brouillé à nouveau pour vous
+
+GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.
+= GameData.gd depuis AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, lu et écrit sur place). Gemmes du chaos, temps de jeu, tenues, arcanes et reliques. Fermez d'abord le jeu.
+
+Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock. .NET BinaryFormatter, read and written in place
+= Écran du jeu : gemmes du chaos, temps de jeu, les tenues, et toutes les arcanes, signatures et reliques à débloquer. .NET BinaryFormatter, lu et écrit sur place
+
 # src/games.rs
 
 Game screen: silver, gold, shop upgrades, every character's XP and runs, and unlocks for characters, weapons, tomes, items and skins, plus the totals in stats.json. Saves up to version 1.0.17
@@ -27109,9 +27144,6 @@ Finished games
 Wizard
 = Magicien
 
-GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time and the unlocked outfits. Close the game first.
-= GameData.gd depuis AppData\LocalLow\Contingent99\Wizard of Legend (.NET BinaryFormatter, lu et écrit sur place). Gemmes du chaos, temps de jeu et tenues débloquées. Fermez d'abord le jeu.
-
 Chaos gems
 = Gemmes du chaos
 
@@ -27643,9 +27675,6 @@ SOS_SaveSlotN.sos from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\Sea of
 
 Ninja
 = Ninja
-
-SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's play time, deaths and New Game Plus. Close the game first.
-= SaveGame.txt depuis %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (chaque caractère est brouillé, puis décodé et rebrouillé). Le temps de jeu, les morts et le New Game Plus de chaque emplacement. Fermez d'abord le jeu.
 
 Save slot 1
 = Emplacement de sauvegarde 1
@@ -31794,9 +31823,6 @@ Game screen: cash, the player's meters and the hard mode and permadeath flags (m
 Game screen: cash. Checked on a public save
 = Écran de jeu : argent. Vérifié sur une sauvegarde publique
 
-Game screen: chaos gems, play time and the unlocked outfits. .NET BinaryFormatter, read and written in place; checked on a public save
-= Écran de jeu : gemmes du chaos, temps de jeu et tenues débloquées. BinaryFormatter .NET, lu et écrit sur place ; vérifié sur une sauvegarde publique
-
 Game screen: character level, free skill points and free mastery points. The character is hex text (older files one hex line per section, newer files JSON); the character section is opened as bytes and written back as hex. Checked on public saves
 = Écran de jeu : niveau du personnage, points de compétence libres et points de maîtrise libres. Le personnage est du texte hexadécimal (anciens fichiers : une ligne hexadécimale par section, fichiers récents : JSON) ; la section du personnage est ouverte comme des octets et réécrite en hexadécimal. Vérifié sur des sauvegardes publiques
 
@@ -31908,9 +31934,6 @@ Game screen: each player's elemental resources and remaining mana, each hero's l
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save
 = Écran de jeu : niveau, expérience, santé, points d'attribut, de compétence et de trait, victimes et sept attributs de chaque ranger ; les compétences et objets sont dans l'Arbre. Ouvrez <save name>.xml. Vérifié sur une sauvegarde publique
-
-Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save
-= Écran de jeu : temps de jeu, morts et nombre de New Game Plus de chaque emplacement de sauvegarde. Le texte brouillé est démêlé puis rebrouillé pour vous ; vérifié sur une sauvegarde publique
 
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves
 = Écran de jeu : chaque emplacement du mode Mania et du mode Encore (état, personnage, zone, vies, score, Chaos Emeralds, continues, prochain niveau spécial), modifié sur place. Vérifié sur des sauvegardes publiques

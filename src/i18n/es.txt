@@ -788,6 +788,41 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = stats.json de AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Los totales de todas las partidas. Los desbloqueos y la plata están en progression.json. Cierra antes el juego.
 
+# src/game_ui/messenger.rs
+
+Arcana spells
+= Hechizos arcanos
+
+Signature
+= Distintivo
+
+Find an arcana
+= Buscar un arcano
+
+Find a relic
+= Buscar una reliquia
+
+Ticks everything in this list.
+= Marca todo lo de esta lista.
+
+Also carried (shown only):
+= También llevas (solo se muestra):
+
+Gear you add early lets you into places the story opens later. Shop upgrades are bought in the game with the shards.
+= El equipo que añadas antes de tiempo te deja entrar en lugares que la historia abre más tarde. Las mejoras de la tienda se compran en el juego con los fragmentos.
+
+SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first.
+= SaveGame.txt de %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (cada carácter está cifrado; se descifra y se vuelve a cifrar). Fragmentos de tiempo, equipo, tiempo de juego, muertes y Nueva partida+ de cada ranura. Cierra antes el juego.
+
+Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you
+= Pantalla del juego: fragmentos de tiempo, equipo, tiempo de juego, muertes y número de Nueva partida+ de cada ranura. El texto cifrado se descifra y se vuelve a cifrar por ti
+
+GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.
+= GameData.gd de AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, leído y escrito en el sitio). Gemas del caos, tiempo de juego, atuendos, arcanos y reliquias. Cierra antes el juego.
+
+Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock. .NET BinaryFormatter, read and written in place
+= Pantalla del juego: gemas del caos, tiempo de juego, los atuendos y todos los arcanos, distintivos y reliquias para desbloquear. .NET BinaryFormatter, leído y escrito en el sitio
+
 # src/games.rs
 
 Game screen: silver, gold, shop upgrades, every character's XP and runs, and unlocks for characters, weapons, tomes, items and skins, plus the totals in stats.json. Saves up to version 1.0.17
@@ -27109,9 +27144,6 @@ Finished games
 Wizard
 = Mago
 
-GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time and the unlocked outfits. Close the game first.
-= GameData.gd de AppData\LocalLow\Contingent99\Wizard of Legend (.NET BinaryFormatter, leído y escrito en el propio archivo). Gemas del caos, tiempo de juego y atuendos desbloqueados. Cierra primero el juego.
-
 Chaos gems
 = Gemas del caos
 
@@ -27643,9 +27675,6 @@ SOS_SaveSlotN.sos from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\Sea of
 
 Ninja
 = Ninja
-
-SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's play time, deaths and New Game Plus. Close the game first.
-= SaveGame.txt de %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (cada carácter está codificado; se descodifica y se vuelve a codificar). El tiempo de juego, las muertes y el Nuevo Juego+ de cada ranura. Cierra primero el juego.
 
 Save slot 1
 = Ranura de guardado 1
@@ -31797,9 +31826,6 @@ Game screen: cash, the player's meters and the hard mode and permadeath flags (m
 Game screen: cash. Checked on a public save
 = Pantalla del juego: efectivo. Comprobado con una partida pública
 
-Game screen: chaos gems, play time and the unlocked outfits. .NET BinaryFormatter, read and written in place; checked on a public save
-= Pantalla del juego: gemas del caos, tiempo de juego y los atuendos desbloqueados. .NET BinaryFormatter, leído y escrito en el sitio; comprobado con una partida pública
-
 Game screen: character level, free skill points and free mastery points. The character is hex text (older files one hex line per section, newer files JSON); the character section is opened as bytes and written back as hex. Checked on public saves
 = Pantalla del juego: nivel del personaje, puntos de habilidad libres y puntos de maestría libres. El personaje es texto hexadecimal (los archivos antiguos, una línea hexadecimal por sección; los nuevos, JSON); la sección del personaje se abre como bytes y se escribe de nuevo como hexadecimal. Comprobado con partidas públicas
 
@@ -31911,9 +31937,6 @@ Game screen: each player's elemental resources and remaining mana, each hero's l
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save
 = Pantalla del juego: el nivel, experiencia, salud, puntos de atributo, de habilidad y de rasgo, bajas y los siete atributos de cada ranger; las habilidades y los objetos están en el Árbol. Abra <save name>.xml. Comprobado con una partida pública
-
-Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save
-= Pantalla del juego: el tiempo de juego, las muertes y la cantidad de New Game Plus de cada ranura de partida. El texto codificado se decodifica y se vuelve a codificar por usted; comprobado con una partida pública
 
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves
 = Pantalla del juego: cada ranura del Mania Mode y del Encore Mode (estado, personaje, zona, vidas, puntuación, Chaos Emeralds, continuaciones, próxima fase especial), modificada en el sitio. Comprobado con partidas públicas

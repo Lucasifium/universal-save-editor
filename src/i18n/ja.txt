@@ -788,6 +788,41 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = AppData\LocalLow\Ved\Megabonk\Saves\CloudDir の stats.json。全プレイの合計です。解放と銀は progression.json にあります。先にゲームを終了してください。
 
+# src/game_ui/messenger.rs
+
+Arcana spells
+= アルカナ（魔法）
+
+Signature
+= シグネチャー
+
+Find an arcana
+= アルカナを検索
+
+Find a relic
+= レリックを検索
+
+Ticks everything in this list.
+= このリストのすべてにチェックを入れます。
+
+Also carried (shown only):
+= その他の所持品（表示のみ）：
+
+Gear you add early lets you into places the story opens later. Shop upgrades are bought in the game with the shards.
+= 装備を早めに追加すると、本来は物語の後半で開く場所に入れます。ショップの強化はゲーム内でシャードを使って購入します。
+
+SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger の SaveGame.txt（全文字が暗号化されており、復号して再び暗号化します）。各スロットのタイムシャード、装備、プレイ時間、死亡回数、ニューゲーム＋。先にゲームを終了してください。
+
+Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you
+= ゲーム画面：各スロットのタイムシャード、装備、プレイ時間、死亡回数、ニューゲーム＋の回数。暗号化されたテキストは自動で復号し、再び暗号化します
+
+GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.
+= AppData\\LocalLow\\Contingent99\\Wizard of Legend の GameData.gd（.NET BinaryFormatter、その場で読み書き）。カオスジェム、プレイ時間、衣装、アルカナ、レリック。先にゲームを終了してください。
+
+Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock. .NET BinaryFormatter, read and written in place
+= ゲーム画面：カオスジェム、プレイ時間、衣装、すべてのアルカナ・シグネチャー・レリックの解放。.NET BinaryFormatter、その場で読み書き
+
 # src/games.rs
 
 Game screen: silver, gold, shop upgrades, every character's XP and runs, and unlocks for characters, weapons, tomes, items and skins, plus the totals in stats.json. Saves up to version 1.0.17
@@ -27096,9 +27131,6 @@ Finished games
 Wizard
 = 魔法使い
 
-GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time and the unlocked outfits. Close the game first.
-= AppData\LocalLow\Contingent99\Wizard of Legend の GameData.gd(.NET BinaryFormatter、その場で読み書き)。カオスジェム、プレイ時間、解放済みのアウトフィット。先にゲームを閉じてください。
-
 Chaos gems
 = カオスジェム
 
@@ -27630,9 +27662,6 @@ SOS_SaveSlotN.sos from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\Sea of
 
 Ninja
 = 忍者
-
-SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's play time, deaths and New Game Plus. Close the game first.
-= %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger の SaveGame.txt（全文字が暗号化されており、復号して再び暗号化します）。各スロットのプレイ時間、死亡回数、ニューゲーム＋。先にゲームを終了してください。
 
 Save slot 1
 = セーブスロット1
@@ -31784,9 +31813,6 @@ Game screen: cash, the player's meters and the hard mode and permadeath flags (m
 Game screen: cash. Checked on a public save
 = ゲーム画面: 所持金。公開セーブで確認済みですが
 
-Game screen: chaos gems, play time and the unlocked outfits. .NET BinaryFormatter, read and written in place; checked on a public save
-= ゲーム画面: カオスジェム、プレイ時間、アンロック済みの衣装。.NET BinaryFormatter で、その場で読み書きします。公開セーブで確認済みですが
-
 Game screen: character level, free skill points and free mastery points. The character is hex text (older files one hex line per section, newer files JSON); the character section is opened as bytes and written back as hex. Checked on public saves
 = ゲーム画面: キャラクターレベル、未使用のスキルポイント、未使用のマスタリーポイント。キャラクターは 16 進テキストです (古いファイルはセクションごとに 16 進 1 行、新しいファイルは JSON)。キャラクターセクションはバイト列として開き、16 進で書き戻します。公開セーブで確認済みですが
 
@@ -31898,9 +31924,6 @@ Game screen: each player's elemental resources and remaining mana, each hero's l
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save
 = ゲーム画面: 各レンジャーのレベル、経験値、体力、能力値・スキル・特性のポイント、撃破数、7 つの能力値。スキルとアイテムはツリーにあります。<save name>.xml を開いてください。公開セーブで確認済みですが
-
-Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save
-= ゲーム画面: 各セーブスロットのプレイ時間、死亡回数、New Game Plus の回数。スクランブルされたテキストは自動でスクランブルを解除し、再びスクランブルします。公開セーブで確認済みですが
 
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves
 = ゲーム画面: Mania Mode と Encore Mode のすべてのスロット (状態、キャラクター、ゾーン、ライフ、スコア、カオスエメラルド、コンティニュー、次のスペシャルステージ)。その場で変更します。公開セーブで確認済みですが

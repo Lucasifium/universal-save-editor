@@ -788,6 +788,41 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = AppData\LocalLow\Ved\Megabonk\Saves\CloudDir içindeki stats.json. Tüm oyunların toplamları. Açılanlar ve gümüş progression.json içindedir. Önce oyunu kapat.
 
+# src/game_ui/messenger.rs
+
+Arcana spells
+= Arkana büyüleri
+
+Signature
+= İmza
+
+Find an arcana
+= Arkana ara
+
+Find a relic
+= Kalıntı ara
+
+Ticks everything in this list.
+= Bu listedeki her şeyi işaretler.
+
+Also carried (shown only):
+= Ayrıca taşınanlar (yalnızca gösterilir):
+
+Gear you add early lets you into places the story opens later. Shop upgrades are bought in the game with the shards.
+= Erken eklediğin ekipman, hikâyenin sonra açtığı yerlere girmeni sağlar. Mağaza yükseltmeleri oyunda parçalarla satın alınır.
+
+SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger içindeki SaveGame.txt (her karakter karıştırılmıştır; çözülür ve yeniden karıştırılır). Her kayıt yuvasının Zaman Parçaları, ekipmanı, oyun süresi, ölümleri ve Yeni Oyun+ sayısı. Önce oyunu kapat.
+
+Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you
+= Oyun ekranı: her kayıt yuvasının Zaman Parçaları, ekipmanı, oyun süresi, ölümleri ve Yeni Oyun+ sayısı. Karıştırılmış metin senin için çözülür ve yeniden karıştırılır
+
+GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.
+= AppData\\LocalLow\\Contingent99\\Wizard of Legend içindeki GameData.gd (.NET BinaryFormatter, yerinde okunur ve yazılır). Kaos taşları, oyun süresi, kıyafetler, arkana ve kalıntılar. Önce oyunu kapat.
+
+Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock. .NET BinaryFormatter, read and written in place
+= Oyun ekranı: kaos taşları, oyun süresi, kıyafetler ve açılacak tüm arkana, imza ve kalıntılar. .NET BinaryFormatter, yerinde okunur ve yazılır
+
 # src/games.rs
 
 Game screen: silver, gold, shop upgrades, every character's XP and runs, and unlocks for characters, weapons, tomes, items and skins, plus the totals in stats.json. Saves up to version 1.0.17
@@ -27101,9 +27136,6 @@ Finished games
 Wizard
 = Büyücü
 
-GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time and the unlocked outfits. Close the game first.
-= AppData\LocalLow\Contingent99\Wizard of Legend içindeki GameData.gd (.NET BinaryFormatter, yerinde okunur ve yazılır). Kaos taşları, oynama süresi ve açılan kıyafetler. Önce oyunu kapatın.
-
 Chaos gems
 = Kaos taşları
 
@@ -27635,9 +27667,6 @@ SOS_SaveSlotN.sos from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\Sea of
 
 Ninja
 = Ninja
-
-SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's play time, deaths and New Game Plus. Close the game first.
-= %USERPROFILE%\AppData\LocalLow\Sabotage Studio\The Messenger içindeki SaveGame.txt (her karakter karıştırılmıştır, açılır ve yeniden karıştırılır). Her kayıt slotunun oynama süresi, ölümleri ve New Game Plus'ı. Önce oyunu kapatın.
 
 Save slot 1
 = Kayıt slotu 1
@@ -31786,9 +31815,6 @@ Game screen: cash, the player's meters and the hard mode and permadeath flags (m
 Game screen: cash. Checked on a public save
 = Oyun ekranı: nakit. Herkese açık bir kayıtta denetlendi
 
-Game screen: chaos gems, play time and the unlocked outfits. .NET BinaryFormatter, read and written in place; checked on a public save
-= Oyun ekranı: kaos mücevherleri, oynama süresi ve açılan kıyafetler. .NET BinaryFormatter, yerinde okunur ve yazılır; herkese açık bir kayıtta denetlendi
-
 Game screen: character level, free skill points and free mastery points. The character is hex text (older files one hex line per section, newer files JSON); the character section is opened as bytes and written back as hex. Checked on public saves
 = Oyun ekranı: karakter seviyesi, serbest yetenek puanları ve serbest ustalık puanları. Karakter onaltılık metindir (eski dosyalarda bölüm başına bir onaltılık satır, yeni dosyalarda JSON); karakter bölümü bayt olarak açılır ve onaltılık olarak geri yazılır. Herkese açık kayıtlarda denetlendi
 
@@ -31900,9 +31926,6 @@ Game screen: each player's elemental resources and remaining mana, each hero's l
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save
 = Oyun ekranı: her korucunun seviyesi, deneyimi, sağlığı, nitelik, yetenek ve özellik puanları, öldürmeleri ve yedi niteliği; yetenekler ve eşyalar Ağaç'ta. <kayıt adı>.xml dosyasını açın. Herkese açık bir kayıtta denetlendi
-
-Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save
-= Oyun ekranı: her kayıt slotunun oynama süresi, ölümleri ve New Game Plus sayısı. Karıştırılmış metin sizin için çözülür ve yeniden karıştırılır; herkese açık bir kayıtta denetlendi
 
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves
 = Oyun ekranı: her Mania Mode ve Encore Mode slotu (durum, karakter, bölge, canlar, skor, Chaos Emerald'lar, devam hakları, sonraki special stage), yerinde değiştirilir. Herkese açık kayıtlarda denetlendi

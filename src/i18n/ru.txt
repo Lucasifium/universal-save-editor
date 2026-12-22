@@ -788,6 +788,41 @@ progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop
 stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json. Close the game first.
 = stats.json из AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Итоги всех забегов. Открытия и серебро находятся в progression.json. Сначала закройте игру.
 
+# src/game_ui/messenger.rs
+
+Arcana spells
+= Заклинания (аркана)
+
+Signature
+= Фирменное
+
+Find an arcana
+= Найти аркану
+
+Find a relic
+= Найти реликвию
+
+Ticks everything in this list.
+= Отмечает всё в этом списке.
+
+Also carried (shown only):
+= Также с собой (только просмотр):
+
+Gear you add early lets you into places the story opens later. Shop upgrades are bought in the game with the shards.
+= Снаряжение, добавленное раньше времени, открывает места, доступные по сюжету позже. Улучшения из магазина покупаются в игре за осколки.
+
+SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first.
+= SaveGame.txt из %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (каждый символ зашифрован; расшифровывается и шифруется снова). Осколки времени, снаряжение, время игры, смерти и Новая игра+ каждой ячейки. Сначала закройте игру.
+
+Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you
+= Экран игры: осколки времени, снаряжение, время игры, смерти и число Новых игр+ каждой ячейки. Зашифрованный текст расшифровывается и шифруется снова
+
+GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.
+= GameData.gd из AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, чтение и запись на месте). Самоцветы хаоса, время игры, наряды, аркана и реликвии. Сначала закройте игру.
+
+Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock. .NET BinaryFormatter, read and written in place
+= Экран игры: самоцветы хаоса, время игры, наряды, а также открытие любой арканы, фирменной арканы и реликвии. .NET BinaryFormatter, чтение и запись на месте
+
 # src/games.rs
 
 Game screen: silver, gold, shop upgrades, every character's XP and runs, and unlocks for characters, weapons, tomes, items and skins, plus the totals in stats.json. Saves up to version 1.0.17
@@ -27101,9 +27136,6 @@ Finished games
 Wizard
 = Волшебник
 
-GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time and the unlocked outfits. Close the game first.
-= GameData.gd из AppData\LocalLow\Contingent99\Wizard of Legend (.NET BinaryFormatter, чтение и запись на месте). Самоцветы хаоса, время игры и открытые наряды. Сначала закройте игру.
-
 Chaos gems
 = Самоцветы хаоса
 
@@ -27635,9 +27667,6 @@ SOS_SaveSlotN.sos from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\Sea of
 
 Ninja
 = Ninja
-
-SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's play time, deaths and New Game Plus. Close the game first.
-= SaveGame.txt из %USERPROFILE%\AppData\LocalLow\Sabotage Studio\The Messenger (каждый символ перемешан, распаковывается и снова перемешивается). Время игры, смерти и New Game Plus в каждом слоте сохранения. Сначала закройте игру.
 
 Save slot 1
 = Слот сохранения 1
@@ -31786,9 +31815,6 @@ Game screen: cash, the player's meters and the hard mode and permadeath flags (m
 Game screen: cash. Checked on a public save
 = Экран игры: наличные. Проверено на публичном сохранении
 
-Game screen: chaos gems, play time and the unlocked outfits. .NET BinaryFormatter, read and written in place; checked on a public save
-= Экран игры: chaos gems, время игры и открытые наряды. .NET BinaryFormatter, чтение и запись на месте; проверено на публичном сохранении
-
 Game screen: character level, free skill points and free mastery points. The character is hex text (older files one hex line per section, newer files JSON); the character section is opened as bytes and written back as hex. Checked on public saves
 = Экран игры: уровень персонажа, свободные очки навыков и свободные очки мастерства. Персонаж хранится как шестнадцатеричный текст (в старых файлах одна шестнадцатеричная строка на раздел, в новых — JSON); раздел персонажа открывается как байты и записывается обратно как hex. Проверено на публичных сохранениях
 
@@ -31900,9 +31926,6 @@ Game screen: each player's elemental resources and remaining mana, each hero's l
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save
 = Экран игры: уровень, опыт, здоровье, очки атрибутов, навыков и черт, убийства и семь атрибутов каждого рейнджера; навыки и предметы в дереве. Откройте <save name>.xml. Проверено на публичном сохранении
-
-Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save
-= Экран игры: время игры, смерти и число New Game Plus каждого слота сохранения. Перемешанный текст восстанавливается и снова перемешивается за вас; проверено на публичном сохранении
 
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves
 = Экран игры: каждый слот Mania Mode и Encore Mode (состояние, персонаж, зона, жизни, счёт, Изумруды Хаоса, продолжения, следующий специальный этап), правится на месте. Проверено на публичных сохранениях
