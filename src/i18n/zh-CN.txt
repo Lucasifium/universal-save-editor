@@ -802,6 +802,62 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 勾选后保存，露娜伊斯便会拥有它。只列出你还没有的东西，法术和戒指需要先有对应的法球。物品和装备从一件开始。门禁卡和剧情物品不在此列。
 
+# src/game_ui/minecraft_dungeons_2.rs
+
+Enchantment
+= 附魔
+
+Effect
+= 效果
+
+Own effect
+= 固有效果
+
+Enchantment books
+= 附魔书
+
+Enchantment points
+= 附魔点数
+
+Echo Shards
+= 回响碎片
+
+Village Merchant level
+= 村庄商人等级
+
+Blacksmith level
+= 铁匠等级
+
+Enchantsmith level
+= 附魔师等级
+
+Melee weapon
+= 近战武器
+
+Ranged weapon
+= 远程武器
+
+Talisman
+= 护符
+
+Opens at level {0}
+= {0} 级开放
+
+A book has nothing to change: owning it lets the Enchantsmith use its enchantment.
+= 附魔书没有可修改的内容：拥有它后，附魔师就能使用其中的附魔。
+
+New gear is as strong as the best item you carry. Set its rarity, power and effects under Items.
+= 新装备的强度与你携带的最强物品相同。可在“物品”中设置稀有度、力量和效果。
+
+Minecart stations
+= 矿车站
+
+Game screen: emeralds, Echo Shards, level and the town merchants, the twelve gear slots, and every weapon, armor piece, artifact, talisman and enchantment book by name, with rarity, power, effects and enchantment to change and items to add
+= 游戏界面：绿宝石、回响碎片、等级和城镇商人、十二个装备栏位，以及按名称列出的所有武器、护甲、神器、护符和附魔书，可修改稀有度、力量、效果和附魔，也可添加物品
+
+A Character .sav file from AppData\\Local\\Dungeons2\\Saved\\SaveGames. Emeralds, level, the town merchants, everything you wear and carry by name with its rarity, power, effects and enchantment, and items to add. Close the game first. Only offline heroes are saved on your PC.
+= AppData\Local\Dungeons2\Saved\SaveGames 中的 Character .sav 文件。绿宝石、等级、城镇商人，以及你穿戴和携带的所有物品的名称、稀有度、力量、效果和附魔，还可添加物品。请先关闭游戏。只有离线英雄会保存在你的电脑上。
+
 # src/game_ui/hellpoint.rs
 
 Game screen: axions, health, energy, the eight stats, equipment, and items by name with the ones you can add

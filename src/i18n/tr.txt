@@ -802,6 +802,62 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Bir şeyi işaretleyip kaydet; artık Lunais'te olur. Yalnızca henüz sende olmayanlar listelenir; büyü veya yüzük için önce küresi gerekir. Eşyalar ve ekipman bir adetle başlar. Anahtar kartları ve hikâye eşyaları listede yoktur.
 
+# src/game_ui/minecraft_dungeons_2.rs
+
+Enchantment
+= Büyü
+
+Effect
+= Etki
+
+Own effect
+= Kendi etkisi
+
+Enchantment books
+= Büyü kitapları
+
+Enchantment points
+= Büyü puanları
+
+Echo Shards
+= Yankı parçaları
+
+Village Merchant level
+= Köy tüccarı seviyesi
+
+Blacksmith level
+= Demirci seviyesi
+
+Enchantsmith level
+= Büyücü seviyesi
+
+Melee weapon
+= Yakın dövüş silahı
+
+Ranged weapon
+= Menzilli silah
+
+Talisman
+= Tılsım
+
+Opens at level {0}
+= {0}. seviyede açılır
+
+A book has nothing to change: owning it lets the Enchantsmith use its enchantment.
+= Kitapta değiştirilecek bir şey yok: ona sahip olmak büyücünün büyüsünü kullanmasını sağlar.
+
+New gear is as strong as the best item you carry. Set its rarity, power and effects under Items.
+= Yeni ekipman, taşıdığın en iyi eşya kadar güçlüdür. Nadirliğini, gücünü ve etkilerini Eşyalar bölümünde ayarla.
+
+Minecart stations
+= Maden arabası istasyonları
+
+Game screen: emeralds, Echo Shards, level and the town merchants, the twelve gear slots, and every weapon, armor piece, artifact, talisman and enchantment book by name, with rarity, power, effects and enchantment to change and items to add
+= Oyun ekranı: zümrütler, yankı parçaları, seviye ve kasaba tüccarları, on iki ekipman yuvası ve her silah, zırh, eser, tılsım ve büyü kitabı adıyla; nadirlik, güç, etki ve büyü değiştirilebilir, eşya eklenebilir
+
+A Character .sav file from AppData\\Local\\Dungeons2\\Saved\\SaveGames. Emeralds, level, the town merchants, everything you wear and carry by name with its rarity, power, effects and enchantment, and items to add. Close the game first. Only offline heroes are saved on your PC.
+= AppData\Local\Dungeons2\Saved\SaveGames içindeki Character .sav dosyası. Zümrütler, seviye, kasaba tüccarları, giydiğin ve taşıdığın her şey adıyla, nadirliği, gücü, etkileri ve büyüsüyle, ayrıca eklenecek eşyalar. Önce oyunu kapat. Bilgisayarına yalnızca çevrimdışı kahramanlar kaydedilir.
+
 # src/game_ui/hellpoint.rs
 
 Game screen: axions, health, energy, the eight stats, equipment, and items by name with the ones you can add

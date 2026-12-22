@@ -424,6 +424,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Might and Magic VII: For Blood and Honor", "rpg"),
     ("Minecraft (Java Edition)", "survival"),
     ("Minecraft Dungeons", "survival"),
+    ("Minecraft Dungeons II", "survival"),
     ("MISERY", "survival"),
     ("Mon Bazou", "simulation"),
     ("Monster Hunter Rise", "rpg"),

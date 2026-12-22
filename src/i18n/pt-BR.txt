@@ -802,6 +802,62 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Marque algo e salve; Lunais passa a ter. Só aparece o que você ainda não tem, e um feitiço ou anel precisa antes do seu orbe. Itens e equipamentos começam com um. Cartões de acesso e itens da história ficam de fora.
 
+# src/game_ui/minecraft_dungeons_2.rs
+
+Enchantment
+= Encantamento
+
+Effect
+= Efeito
+
+Own effect
+= Efeito próprio
+
+Enchantment books
+= Livros de encantamento
+
+Enchantment points
+= Pontos de encantamento
+
+Echo Shards
+= Fragmentos de eco
+
+Village Merchant level
+= Nível do mercador da vila
+
+Blacksmith level
+= Nível do ferreiro
+
+Enchantsmith level
+= Nível do encantador
+
+Melee weapon
+= Arma corpo a corpo
+
+Ranged weapon
+= Arma de longo alcance
+
+Talisman
+= Talismã
+
+Opens at level {0}
+= Abre no nível {0}
+
+A book has nothing to change: owning it lets the Enchantsmith use its enchantment.
+= Um livro não tem nada para mudar: tê-lo permite que o encantador use o encantamento dele.
+
+New gear is as strong as the best item you carry. Set its rarity, power and effects under Items.
+= O equipamento novo é tão forte quanto o seu melhor item. Ajuste raridade, poder e efeitos em Itens.
+
+Minecart stations
+= Estações de carrinho
+
+Game screen: emeralds, Echo Shards, level and the town merchants, the twelve gear slots, and every weapon, armor piece, artifact, talisman and enchantment book by name, with rarity, power, effects and enchantment to change and items to add
+= Tela do jogo: esmeraldas, fragmentos de eco, nível e os mercadores da cidade, os doze espaços de equipamento e cada arma, armadura, artefato, talismã e livro de encantamento pelo nome, com raridade, poder, efeitos e encantamento para mudar e itens para adicionar
+
+A Character .sav file from AppData\\Local\\Dungeons2\\Saved\\SaveGames. Emeralds, level, the town merchants, everything you wear and carry by name with its rarity, power, effects and enchantment, and items to add. Close the game first. Only offline heroes are saved on your PC.
+= Um arquivo Character .sav de AppData\Local\Dungeons2\Saved\SaveGames. Esmeraldas, nível, os mercadores da cidade, tudo o que você veste e carrega pelo nome, com raridade, poder, efeitos e encantamento, e itens para adicionar. Feche o jogo antes. Só os heróis offline ficam salvos no seu PC.
+
 # src/game_ui/hellpoint.rs
 
 Game screen: axions, health, energy, the eight stats, equipment, and items by name with the ones you can add

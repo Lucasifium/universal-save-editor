@@ -802,6 +802,62 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 選んで保存すると、ルナイスが持った状態になります。まだ持っていないものだけが並び、スペルと指輪は先にそのオーブが必要です。アイテムと装備は1個から始まります。キーカードと物語のアイテムは含まれません。
 
+# src/game_ui/minecraft_dungeons_2.rs
+
+Enchantment
+= エンチャント
+
+Effect
+= 効果
+
+Own effect
+= 固有の効果
+
+Enchantment books
+= エンチャントの本
+
+Enchantment points
+= エンチャントポイント
+
+Echo Shards
+= 残響の欠片
+
+Village Merchant level
+= 村の商人のレベル
+
+Blacksmith level
+= 鍛冶屋のレベル
+
+Enchantsmith level
+= エンチャント職人のレベル
+
+Melee weapon
+= 近接武器
+
+Ranged weapon
+= 遠距離武器
+
+Talisman
+= タリスマン
+
+Opens at level {0}
+= レベル{0}で開放
+
+A book has nothing to change: owning it lets the Enchantsmith use its enchantment.
+= 本には変更する項目がありません。持っていると、エンチャント職人がそのエンチャントを使えます。
+
+New gear is as strong as the best item you carry. Set its rarity, power and effects under Items.
+= 新しい装備の強さは、持っている中で一番強いアイテムと同じです。レア度、パワー、効果は「アイテム」で設定できます。
+
+Minecart stations
+= トロッコの駅
+
+Game screen: emeralds, Echo Shards, level and the town merchants, the twelve gear slots, and every weapon, armor piece, artifact, talisman and enchantment book by name, with rarity, power, effects and enchantment to change and items to add
+= ゲーム画面：エメラルド、残響の欠片、レベルと町の商人、12の装備スロット、すべての武器、防具、アーティファクト、タリスマン、エンチャントの本を名前で表示し、レア度、パワー、効果、エンチャントの変更とアイテムの追加ができます
+
+A Character .sav file from AppData\\Local\\Dungeons2\\Saved\\SaveGames. Emeralds, level, the town merchants, everything you wear and carry by name with its rarity, power, effects and enchantment, and items to add. Close the game first. Only offline heroes are saved on your PC.
+= AppData\Local\Dungeons2\Saved\SaveGames の Character で始まる .sav ファイル。エメラルド、レベル、町の商人、装備中と所持中のすべてを名前、レア度、パワー、効果、エンチャント付きで表示し、アイテムも追加できます。先にゲームを終了してください。PC に保存されるのはオフラインのヒーローだけです。
+
 # src/game_ui/hellpoint.rs
 
 Game screen: axions, health, energy, the eight stats, equipment, and items by name with the ones you can add

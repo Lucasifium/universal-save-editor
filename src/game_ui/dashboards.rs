@@ -4,7 +4,7 @@
 
 use crate::i18n::{tr, tr_any, trf, tx};
 use crate::widgets::ListBox;
-use super::{columns, fact, fmt_num, hero, meter, panel, tabs, words, GameCtx};
+use super::{fact, fmt_num, hero, meter, panel, tabs, words, GameCtx};
 use crate::json_view::pointer_escape;
 use eframe::egui::{self, Color32, RichText, Ui};
 use crate::widgets;

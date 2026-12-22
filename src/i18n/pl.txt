@@ -802,6 +802,62 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Zaznacz coś i zapisz; od tej pory Lunais to ma. Na liście jest tylko to, czego jeszcze nie masz, a zaklęcie lub pierścień wymaga najpierw swojej kuli. Przedmioty i ekwipunek zaczynają od jednej sztuki. Karty dostępu i przedmioty fabularne pominięto.
 
+# src/game_ui/minecraft_dungeons_2.rs
+
+Enchantment
+= Zaklęcie
+
+Effect
+= Efekt
+
+Own effect
+= Własny efekt
+
+Enchantment books
+= Księgi zaklęć
+
+Enchantment points
+= Punkty zaklęć
+
+Echo Shards
+= Odłamki echa
+
+Village Merchant level
+= Poziom kupca z wioski
+
+Blacksmith level
+= Poziom kowala
+
+Enchantsmith level
+= Poziom zaklinacza
+
+Melee weapon
+= Broń biała
+
+Ranged weapon
+= Broń dystansowa
+
+Talisman
+= Talizman
+
+Opens at level {0}
+= Otwiera się na poziomie {0}
+
+A book has nothing to change: owning it lets the Enchantsmith use its enchantment.
+= W księdze nie ma nic do zmiany: gdy ją masz, zaklinacz może użyć jej zaklęcia.
+
+New gear is as strong as the best item you carry. Set its rarity, power and effects under Items.
+= Nowy sprzęt jest tak silny jak twój najlepszy przedmiot. Rzadkość, moc i efekty ustawisz w sekcji Przedmioty.
+
+Minecart stations
+= Stacje wagoników
+
+Game screen: emeralds, Echo Shards, level and the town merchants, the twelve gear slots, and every weapon, armor piece, artifact, talisman and enchantment book by name, with rarity, power, effects and enchantment to change and items to add
+= Ekran gry: szmaragdy, odłamki echa, poziom i kupcy z miasta, dwanaście miejsc na ekwipunek oraz każda broń, zbroja, artefakt, talizman i księga zaklęć z nazwy, ze zmianą rzadkości, mocy, efektów i zaklęcia oraz dodawaniem przedmiotów
+
+A Character .sav file from AppData\\Local\\Dungeons2\\Saved\\SaveGames. Emeralds, level, the town merchants, everything you wear and carry by name with its rarity, power, effects and enchantment, and items to add. Close the game first. Only offline heroes are saved on your PC.
+= Plik Character .sav z AppData\Local\Dungeons2\Saved\SaveGames. Szmaragdy, poziom, kupcy z miasta, wszystko, co nosisz, z nazwy, z rzadkością, mocą, efektami i zaklęciem, oraz przedmioty do dodania. Najpierw zamknij grę. Na komputerze zapisywani są tylko bohaterowie offline.
+
 # src/game_ui/hellpoint.rs
 
 Game screen: axions, health, energy, the eight stats, equipment, and items by name with the ones you can add

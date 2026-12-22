@@ -64,6 +64,7 @@
 - Timespinner: new screen for money, experience and the health, aura and sand upgrades.
 - Startup Company: new screen for cash, experience, research points and the components in stock.
 - Hellpoint: new screen for axions, stats, equipment and items by name, with weapons, armor, modules, conductors and materials you can add.
+- Minecraft Dungeons II: new screen for emeralds, level, the town merchants, gear and items, with rarity, power, effects and enchantments to change and items to add.
 - The Tenants: new screen for money, level, skill points and unlocks.
 - Minoria: new screen for money, level, health, attack and defense.
 - Momodora: Reverie Under the Moonlight: new screen for munny, health, equipped items, and every active and passive item with a tick.

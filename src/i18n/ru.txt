@@ -802,6 +802,62 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Отметьте что-нибудь и сохраните: с этого момента оно есть у Лунаис. Показано только то, чего у вас ещё нет, а заклинанию или кольцу сначала нужна их сфера. Предметы и снаряжение начинаются с одной штуки. Ключ-карты и сюжетные предметы не показаны.
 
+# src/game_ui/minecraft_dungeons_2.rs
+
+Enchantment
+= Чары
+
+Effect
+= Эффект
+
+Own effect
+= Собственный эффект
+
+Enchantment books
+= Книги чар
+
+Enchantment points
+= Очки чар
+
+Echo Shards
+= Осколки эха
+
+Village Merchant level
+= Уровень деревенского торговца
+
+Blacksmith level
+= Уровень кузнеца
+
+Enchantsmith level
+= Уровень зачарователя
+
+Melee weapon
+= Оружие ближнего боя
+
+Ranged weapon
+= Оружие дальнего боя
+
+Talisman
+= Талисман
+
+Opens at level {0}
+= Открывается на уровне {0}
+
+A book has nothing to change: owning it lets the Enchantsmith use its enchantment.
+= В книге нечего менять: если она есть, зачарователь может использовать её чары.
+
+New gear is as strong as the best item you carry. Set its rarity, power and effects under Items.
+= Новое снаряжение по силе равно лучшему вашему предмету. Редкость, силу и эффекты можно задать в разделе «Предметы».
+
+Minecart stations
+= Станции вагонеток
+
+Game screen: emeralds, Echo Shards, level and the town merchants, the twelve gear slots, and every weapon, armor piece, artifact, talisman and enchantment book by name, with rarity, power, effects and enchantment to change and items to add
+= Экран игры: изумруды, осколки эха, уровень и городские торговцы, двенадцать ячеек снаряжения и всё оружие, броня, артефакты, талисманы и книги чар по названиям; можно менять редкость, силу, эффекты и чары и добавлять предметы
+
+A Character .sav file from AppData\\Local\\Dungeons2\\Saved\\SaveGames. Emeralds, level, the town merchants, everything you wear and carry by name with its rarity, power, effects and enchantment, and items to add. Close the game first. Only offline heroes are saved on your PC.
+= Файл Character .sav из AppData\Local\Dungeons2\Saved\SaveGames. Изумруды, уровень, городские торговцы, всё надетое и носимое по названиям с редкостью, силой, эффектами и чарами, а также предметы для добавления. Сначала закройте игру. На ПК сохраняются только офлайн-герои.
+
 # src/game_ui/hellpoint.rs
 
 Game screen: axions, health, energy, the eight stats, equipment, and items by name with the ones you can add

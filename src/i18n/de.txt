@@ -802,6 +802,62 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Hak etwas an und speichere; Lunais hat es ab dann. Aufgeführt ist nur, was dir noch fehlt, und ein Zauber oder Ring braucht zuerst seinen Orb. Gegenstände und Ausrüstung beginnen mit einem Stück. Schlüsselkarten und Storygegenstände fehlen hier.
 
+# src/game_ui/minecraft_dungeons_2.rs
+
+Enchantment
+= Verzauberung
+
+Effect
+= Effekt
+
+Own effect
+= Eigener Effekt
+
+Enchantment books
+= Verzauberungsbücher
+
+Enchantment points
+= Verzauberungspunkte
+
+Echo Shards
+= Echoscherben
+
+Village Merchant level
+= Stufe des Dorfhändlers
+
+Blacksmith level
+= Stufe des Schmieds
+
+Enchantsmith level
+= Stufe des Verzauberers
+
+Melee weapon
+= Nahkampfwaffe
+
+Ranged weapon
+= Fernkampfwaffe
+
+Talisman
+= Talisman
+
+Opens at level {0}
+= Öffnet sich mit Stufe {0}
+
+A book has nothing to change: owning it lets the Enchantsmith use its enchantment.
+= An einem Buch lässt sich nichts ändern: Wer es besitzt, kann seine Verzauberung beim Verzauberer nutzen.
+
+New gear is as strong as the best item you carry. Set its rarity, power and effects under Items.
+= Neue Ausrüstung ist so stark wie dein bester Gegenstand. Seltenheit, Kraft und Effekte stellst du unter Gegenstände ein.
+
+Minecart stations
+= Lorenstationen
+
+Game screen: emeralds, Echo Shards, level and the town merchants, the twelve gear slots, and every weapon, armor piece, artifact, talisman and enchantment book by name, with rarity, power, effects and enchantment to change and items to add
+= Spielseite: Smaragde, Echoscherben, Stufe und die Händler der Stadt, die zwölf Ausrüstungsplätze und jede Waffe, Rüstung, jedes Artefakt, jeder Talisman und jedes Verzauberungsbuch mit Namen; Seltenheit, Kraft, Effekte und Verzauberung lassen sich ändern und Gegenstände hinzufügen
+
+A Character .sav file from AppData\\Local\\Dungeons2\\Saved\\SaveGames. Emeralds, level, the town merchants, everything you wear and carry by name with its rarity, power, effects and enchantment, and items to add. Close the game first. Only offline heroes are saved on your PC.
+= Eine Character-.sav-Datei aus AppData\Local\Dungeons2\Saved\SaveGames. Smaragde, Stufe, die Händler der Stadt, alles, was du trägst und dabeihast, mit Namen, Seltenheit, Kraft, Effekten und Verzauberung, und Gegenstände zum Hinzufügen. Schließe zuerst das Spiel. Nur Offline-Helden werden auf deinem PC gespeichert.
+
 # src/game_ui/hellpoint.rs
 
 Game screen: axions, health, energy, the eight stats, equipment, and items by name with the ones you can add
