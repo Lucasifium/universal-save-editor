@@ -534,7 +534,7 @@ fn name_of(l: &List, id: &str) -> String {
 
 /// Compares names the way a person sorts them: letters without regard to case, and runs of
 /// digits by their value ("Slot 2" before "Slot 10").
-pub(super) fn natural_cmp(a: &str, b: &str) -> std::cmp::Ordering {
+pub(crate) fn natural_cmp(a: &str, b: &str) -> std::cmp::Ordering {
     let (mut x, mut y) = (a.chars().peekable(), b.chars().peekable());
     loop {
         match (x.peek().copied(), y.peek().copied()) {
@@ -1054,6 +1054,23 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 });
             }
         }
+    }
+    if s.name == "SnowRunner" {
+        super::roads::snowrunner(ui, cx);
+    }
+    if s.name == "BeamNG.drive" {
+        super::roads::beamng(ui, cx);
+    }
+    match s.name {
+        "Car Mechanic Simulator 2021" => super::workshop::cars_2021(ui, cx),
+        "Car Mechanic Simulator 2018 upgrades" => super::workshop::cars_2018(ui, cx),
+        "House Flipper" => super::workshop::house_flipper(ui, cx),
+        "PC Building Simulator" => super::workshop::pc_building(ui, cx),
+        "Tavern Master" => super::workshop::tavern_master(ui, cx),
+        _ => {}
+    }
+    if s.name == "Fallout Shelter" {
+        super::fallout_shelter::show(ui, cx);
     }
     if s.name == COTL {
         super::cult::show(ui, cx);

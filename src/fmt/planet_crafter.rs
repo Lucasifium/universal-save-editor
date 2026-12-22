@@ -15,6 +15,7 @@
 //! the last ones. Everything else is rewritten in place and the rest of the file stays byte
 //! for byte.
 
+use crate::i18n::tx;
 use crate::tree::{child, text_to_value, value_to_text, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::{HashMap, HashSet};
@@ -45,10 +46,38 @@ pub const MATERIALS: [(&str, &str); 19] = [
     ("ice", "Ice"),
 ];
 
+/// The groups of [`Item`]s, in the order the item table numbers them.
+pub const GROUPS: [&str; 8] = [tx("Materials"), tx("Components"), tx("Consumables"), tx("Food"), tx("Seeds and plants"), tx("Larvae and eggs"), tx("Equipment"), tx("Vehicle parts")];
+
+pub struct Item {
+    pub gid: &'static str,
+    pub name: &'static str,
+    /// Its group when it fits in the backpack.
+    pub group: Option<usize>,
+    /// Whether it is unlocked as a blueprint.
+    pub blueprint: bool,
+}
+
+pub fn items() -> &'static [Item] {
+    static ALL: std::sync::OnceLock<Vec<Item>> = std::sync::OnceLock::new();
+    ALL.get_or_init(|| {
+        include_str!("planet_crafter.tsv")
+            .lines()
+            .filter(|l| !l.starts_with('#'))
+            .filter_map(|l| {
+                let mut f = l.split('\t');
+                let (gid, name, group) = (f.next()?, f.next()?, f.next()?);
+                Some(Item { gid, name, group: group.parse().ok(), blueprint: f.next() == Some("b") })
+            })
+            .collect()
+    })
+}
+
 #[derive(Clone, Debug)]
 enum Leaf {
     Scalar { start: usize, end: usize, orig: String },
     Material { gid: String },
+    Blueprint { gid: &'static str },
 }
 
 #[derive(Clone, Debug)]
@@ -73,6 +102,8 @@ struct PcBackend {
     gid_of: HashMap<u64, String>,
     lines: HashMap<u64, Line>,
     used_ids: HashSet<u64>,
+    /// The `unlockedGroups` value (between the quotes).
+    unlocked: Option<(usize, usize)>,
 }
 
 impl PcBackend {
@@ -94,11 +125,25 @@ impl Backend for PcBackend {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
         let mut mats: Vec<(&str, usize)> = vec![];
+        let mut plans: Vec<(&str, bool)> = vec![];
         for (id, v) in changes {
             match &self.leaves[*id] {
                 Leaf::Scalar { start, end, orig } => p.add(*start, *end, value_to_text(orig, v).into_bytes()),
                 Leaf::Material { gid } => mats.push((gid, v.as_u64().ok_or("not a whole number")? as usize)),
+                Leaf::Blueprint { gid } => plans.push((gid, v.as_bool().ok_or("true or false")?)),
             }
+        }
+        if let (false, Some((s, e))) = (plans.is_empty(), self.unlocked) {
+            let text = String::from_utf8_lossy(&self.raw[s..e]).into_owned();
+            let mut list: Vec<&str> = text.split(',').filter(|x| !x.is_empty()).collect();
+            for (gid, on) in plans {
+                if !on {
+                    list.retain(|x| *x != gid);
+                } else if !list.contains(&gid) {
+                    list.push(gid);
+                }
+            }
+            p.add(s, e, list.join(",").into_bytes());
         }
         if !mats.is_empty() {
             let mut pack = self.pack.clone();
@@ -151,6 +196,7 @@ impl Backend for PcBackend {
                 Some(n) if n <= 100_000 => Ok(()),
                 _ => Err("A material count is a whole number from 0 to 100000".into()),
             },
+            Leaf::Blueprint { .. } => v.as_bool().map(|_| ()).ok_or_else(|| "true or false".into()),
             Leaf::Scalar { orig, .. } => {
                 if orig == "true" || orig == "false" {
                     return v.as_bool().map(|_| ()).ok_or_else(|| "true or false".into());
@@ -164,7 +210,7 @@ impl Backend for PcBackend {
     }
 
     fn reshapes(&self, leaf: usize) -> bool {
-        matches!(self.leaves[leaf], Leaf::Material { .. })
+        matches!(self.leaves[leaf], Leaf::Material { .. } | Leaf::Blueprint { .. })
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -292,6 +338,17 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     }
     let unlocked = str_after(hb, "unlockedGroups").map_or(0, |s| s.split(',').filter(|x| !x.is_empty()).count());
     root.entry("Progress").or_insert_with(|| Value::Object(Map::new())).as_object_mut().unwrap().insert("Blueprints unlocked".into(), Value::from(unlocked));
+    let unlocked = value_span(hs, hb, "unlockedGroups").map(|(s, e)| (s + 1, e - 1));
+    if unlocked.is_some() {
+        let have: HashSet<&str> = str_after(hb, "unlockedGroups").unwrap_or_default().split(',').collect();
+        let mut plans = Map::new();
+        for i in items().iter().filter(|i| i.blueprint) {
+            plans.insert(i.name.into(), Value::Bool(have.contains(i.gid)));
+            editable.insert(child("/Blueprints", i.name), leaves.len());
+            leaves.push(Leaf::Blueprint { gid: i.gid });
+        }
+        root.insert("Blueprints".into(), Value::Object(plans));
+    }
 
     // Planets.
     for (start, _, rec) in records(text, secs[1]) {
@@ -357,10 +414,10 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
         *counts.entry(g.as_str()).or_default() += 1;
     }
     let mut bp = Map::new();
-    for (gid, name) in MATERIALS {
-        bp.insert(name.into(), Value::from(counts.get(gid).copied().unwrap_or(0)));
-        editable.insert(child("/Backpack", name), leaves.len());
-        leaves.push(Leaf::Material { gid: gid.into() });
+    for i in items().iter().filter(|i| i.group.is_some()) {
+        bp.insert(i.name.into(), Value::from(counts.get(i.gid).copied().unwrap_or(0)));
+        editable.insert(child("/Backpack", i.name), leaves.len());
+        leaves.push(Leaf::Material { gid: i.gid.into() });
     }
     bp.insert("Slots".into(), Value::from(size));
     bp.insert("Items carried".into(), Value::from(pack.len()));
@@ -398,11 +455,11 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
         }
     }
 
-    let backend = PcBackend { raw: text.as_bytes().to_vec(), leaves, objects_at, woids, pack, gid_of, lines, used_ids };
+    let backend = PcBackend { raw: text.as_bytes().to_vec(), leaves, objects_at, woids, pack, gid_of, lines, used_ids, unlocked };
     let doc = TreeDoc::new(Value::Object(root), editable, KIND, Box::new(backend));
     Ok(doc.with_note(
-        crate::i18n::tx("Terra tokens, terraformation levels, your gauges, the game settings and the raw materials in your backpack. \
-         Every item takes one backpack slot, so a material count can't go past the free slots. Close the game before saving."),
+        tx("Terra tokens, terraformation levels, your gauges, the game settings, your blueprints and the items in your backpack. \
+         Every item takes one backpack slot, so a count can't go past the free slots. Close the game before saving."),
     ))
 }
 
@@ -463,6 +520,31 @@ mod tests {
         assert_eq!(again.view.pointer("/Backpack/Items carried"), Some(&Value::from(6)));
         assert!(!out.contains("\"id\":103,"));
         assert!(out.contains("\"id\":104,\"gId\":\"Seed\"}\n@"));
+    }
+
+    #[test]
+    fn blueprints_come_and_go() {
+        let t = S.replace("A,B,C", "A,Pod4x,Jetpack2,C");
+        let mut doc = parse(&t).unwrap();
+        let name = |gid: &str| items().iter().find(|i| i.gid == gid).unwrap().name;
+        assert_eq!(doc.view.pointer(&child("/Blueprints", name("Pod4x"))), Some(&Value::Bool(true)));
+        doc.set(&child("/Blueprints", name("Pod4x")), Value::Bool(false)).unwrap();
+        doc.set(&child("/Blueprints", name("Fence")), Value::Bool(true)).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(out, t.replace("A,Pod4x,Jetpack2,C", "A,Jetpack2,C,Fence"));
+    }
+
+    #[test]
+    fn the_item_table_is_whole() {
+        let mut names = HashSet::new();
+        for i in items() {
+            assert!(names.insert(i.name), "{} twice", i.name);
+            assert!(i.blueprint || i.group.is_some());
+            assert!(i.group.is_none_or(|g| g < GROUPS.len()));
+        }
+        for (gid, name) in MATERIALS {
+            assert!(items().iter().any(|i| i.gid == gid && i.name == name && i.group == Some(0)), "{gid}");
+        }
     }
 
     /// `SAVE_EDITOR_PC=<file> cargo test --release --lib planet_crafter_real -- --ignored --nocapture`

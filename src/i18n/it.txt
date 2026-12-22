@@ -2520,6 +2520,317 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Spunta qualcosa e salva; da allora Lunais lo avrà. È elencato solo ciò che non hai ancora, e un incantesimo o un anello richiede prima la sua sfera. Oggetti ed equipaggiamento partono da uno. Tessere e oggetti della storia sono esclusi.
 
+# src/game_ui/workshop.rs
+
+A save .json from AppData\\LocalLow\\Untitled Studio\\Tavern Master. Gold, quest points, the tavern's name, your staff and guards, and the barrels and crates. Close the game first.
+= Un salvataggio .json da AppData\LocalLow\Untitled Studio\Tavern Master. Oro, punti missione, nome della taverna, personale e guardie, botti e casse. Chiudi prima il gioco.
+
+AI racing
+= Gare contro l'IA
+
+Adds every weapon and outfit recipe you don't have yet.
+= Aggiunge tutte le ricette di armi e abiti che ti mancano.
+
+Baseball bat
+= Mazza da baseball
+
+Better repair chance
+= Più probabilità di riparare
+
+Bigger hammer
+= Martello più grande
+
+Bought for the store
+= Acquisti per il negozio
+
+Boxes to open
+= Casse da aprire
+
+Bricklayer
+= Muratore
+
+Build enough storage rooms for what you add. While storage is over its limit, new finds can't be collected.
+= Costruisci abbastanza magazzini per ciò che aggiungi. Se il magazzino è oltre il limite, non puoi raccogliere altri oggetti.
+
+Car
+= Auto
+
+Car lifts
+= Ponti sollevatori
+
+Checkouts done
+= Clienti serviti alla cassa
+
+Clean and fix every part
+= Pulisci e ripara tutti i pezzi
+
+Cleaning
+= Pulizia
+
+Closed
+= Chiuso
+
+Collect
+= Raccogli
+
+Collect every upgrade
+= Raccogli tutti i potenziamenti
+
+Compression tester
+= Tester di compressione
+
+Crafting still needs the junk and the right workshop level.
+= Per creare servono comunque la robaccia e il livello giusto del laboratorio.
+
+Crate
+= Cassa
+
+Demolition
+= Demolizione
+
+Design
+= Arredamento
+
+Designer
+= Designer
+
+Dirt cleaned
+= Sporco pulito
+
+Dweller
+= Abitante
+
+Dwellers' weapons and outfits
+= Armi e abiti degli abitanti
+
+Electronic multimeter
+= Multimetro elettronico
+
+Every part and panel goes to 100%, stuck bolts come loose and the fluids are fresh and full.
+= Pezzi e pannelli tornano al 100%, i bulloni bloccati si sbloccano e i liquidi sono nuovi e pieni.
+
+Every part in your PCs and your inventory works again and is free of dust. Customers' broken parts are left for the job.
+= Tutti i pezzi nei tuoi PC e nell'inventario tornano a funzionare, senza polvere. I pezzi rotti dei clienti restano per l'incarico.
+
+Every part in your inventory goes to 100%.
+= Tutti i pezzi nell'inventario tornano al 100%.
+
+Fast hands
+= Mani veloci
+
+Faster bolts
+= Bulloni più veloci
+
+Faster examining
+= Esame più veloce
+
+Faster orders
+= Ordini più veloci
+
+Faster part removal
+= Smontaggio più veloce
+
+Faster walking
+= Camminata più veloce
+
+Fill every barrel and crate
+= Riempi tutte le botti e le casse
+
+Fills each barrel and crate you own to what it holds.
+= Riempie ogni botte e cassa che possiedi fino alla capienza.
+
+Fitter
+= Montatore
+
+Fixer
+= Riparatore
+
+Fuel pressure tester
+= Tester pressione carburante
+
+Garage
+= Garage
+
+Garage upgrades
+= Miglioramenti del garage
+
+Good sense
+= Buon fiuto
+
+Guards
+= Guardie
+
+Haggling
+= Contrattazione
+
+Handyman
+= Tuttofare
+
+Higher payment
+= Paga più alta
+
+Larvae and eggs
+= Larve e uova
+
+Late fee
+= Mora
+
+Litter picked up
+= Rifiuti raccolti
+
+Long reach
+= Lunga portata
+
+Marks every upgrade hidden on the maps as collected.
+= Segna come raccolti tutti i potenziamenti nascosti nelle mappe.
+
+Marks every watchtower as found, which uncovers the map around it.
+= Segna come trovate tutte le torri di guardia, scoprendo la mappa intorno.
+
+Max every perk
+= Tutti i vantaggi al massimo
+
+Mileage
+= Chilometraggio
+
+Mother-in-law's eye
+= Occhio della suocera
+
+Mr. Handy boxes
+= Casse di Mr. Handy
+
+Number plate (front)
+= Targa (anteriore)
+
+Number plate (rear)
+= Targa (posteriore)
+
+OBD scanner
+= Scanner OBD
+
+Online orders done
+= Ordini online completati
+
+Online orders failed
+= Ordini online falliti
+
+Open every garage
+= Apri tutti i garage
+
+Opens the garage of every map that has one.
+= Apre il garage di ogni mappa che ne ha uno.
+
+Paint more
+= Dipingi di più
+
+Painting base
+= Basi della pittura
+
+Parking
+= Parcheggio
+
+Plasterer
+= Intonacatore
+
+PlayerProgress.dat from Empyrean\\House Flipper Game\\Profiles\\Profile N in AppData\\LocalLow. Money, perks and the statistics. Close the game first.
+= PlayerProgress.dat da Empyrean\House Flipper Game\Profiles\Profile N in AppData\LocalLow. Denaro, vantaggi e statistiche. Chiudi prima il gioco.
+
+Quick
+= Rapido
+
+Raises every perk to its third and last step.
+= Porta ogni vantaggio al terzo e ultimo livello.
+
+Raises every skill to that person's own limit, and their mood to 100.
+= Porta ogni abilità al limite di ciascuna persona e l'umore a 100.
+
+Rent
+= Affitto
+
+Reveal
+= Rivela
+
+Reveal every watchtower
+= Rivela tutte le torri di guardia
+
+SaveFile.es3 from AppData\\LocalLow\\Nokta Games\\Supermarket Simulator (the other .es3 files there are backups). Your money, the store level and points, store upgrades and helpers, unpaid bills and the day. Close the game first.
+= SaveFile.es3 da AppData\LocalLow\Nokta Games\Supermarket Simulator (gli altri .es3 sono copie). Denaro, livello e punti del negozio, miglioramenti e aiuti, bollette da pagare e giorno. Chiudi prima il gioco.
+
+Shop
+= Negozio
+
+Shop name
+= Nome del negozio
+
+Staff (beach tavern)
+= Personale (taverna sulla spiaggia)
+
+Staff (winter tavern)
+= Personale (taverna invernale)
+
+Storage room
+= Magazzino
+
+Strong back
+= Schiena forte
+
+Tablet
+= Tablet
+
+Terra tokens, terraformation levels, your gauges, the game settings, your blueprints and the items in your backpack. Every item takes one backpack slot, so a count can't go past the free slots. Close the game before saving.
+= Gettoni Terra, livelli di terraformazione, i tuoi indicatori, le impostazioni, i progetti e gli oggetti nello zaino. Ogni oggetto occupa uno spazio, quindi una quantità non può superare gli spazi liberi. Chiudi il gioco prima di salvare.
+
+Test path
+= Pista di prova
+
+The new piece takes the place of the old one, which doesn't go back to storage.
+= Il nuovo oggetto sostituisce il vecchio, che non torna in magazzino.
+
+There is nothing left to change.
+= Non c'è più niente da cambiare.
+
+Tiler
+= Piastrellista
+
+Train the whole staff
+= Addestra tutto il personale
+
+Tyre tread gauge
+= Misuratore del battistrada
+
+Unlocks the blueprints on this list, as if you had found a microchip for each.
+= Sblocca i progetti di questo elenco, come se avessi trovato un microchip per ognuno.
+
+Unpaid bills
+= Bollette da pagare
+
+Unpaid rent
+= Affitto da pagare
+
+Utility bill
+= Utenze
+
+Vegetable stall
+= Banco delle verdure
+
+Watchtowers
+= Torri di guardia
+
+Windows cleaned
+= Finestre pulite
+
+career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one).
+= career/playerAttributes.json nella cartella di autosalvataggio più recente di una carriera (il gioco carica il più nuovo dei suoi autosalvataggi a rotazione, quindi modifica quello).
+
+upgrades.dat from a profile folder (profile0 …) of the game's Saves folder: the garage and skill upgrades. Money and level are in GlobalData.dat beside it. Close the game first.
+= upgrades.dat da una cartella profilo (profile0 …) nella cartella Saves del gioco: i miglioramenti del garage e delle abilità. Denaro e livello sono in GlobalData.dat, accanto. Chiudi prima il gioco.
+
+{0} (customer's)
+= {0} (del cliente)
+
+{0} held
+= {0} posseduti
+
 # src/game_ui/minecraft_dungeons.rs
 
 Gilded with
@@ -2840,13 +3151,13 @@ Gear you add early lets you into places the story opens later. Shop upgrades are
 = L'equipaggiamento aggiunto in anticipo apre luoghi che la storia sblocca più avanti. I potenziamenti del negozio si comprano nel gioco con i frammenti.
 
 SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first.
-= SaveGame.txt da %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (ogni carattere è cifrato, viene decifrato e cifrato di nuovo). Frammenti temporali, equipaggiamento, tempo di gioco, morti e New Game Plus di ogni slot. Chiudi prima il gioco.
+= SaveGame.txt da %USERPROFILE%\AppData\LocalLow\Sabotage Studio\The Messenger (ogni carattere è cifrato, viene decifrato e cifrato di nuovo). Frammenti temporali, equipaggiamento, tempo di gioco, morti e New Game Plus di ogni slot. Chiudi prima il gioco.
 
 Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you
 = Schermata del gioco: frammenti temporali, equipaggiamento, tempo di gioco, morti e numero di New Game Plus di ogni slot. Il testo cifrato viene decifrato e cifrato di nuovo per te
 
 GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.
-= GameData.gd da AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, letto e scritto sul posto). Gemme del caos, tempo di gioco, abiti, arcani e reliquie. Chiudi prima il gioco.
+= GameData.gd da AppData\LocalLow\Contingent99\Wizard of Legend (.NET BinaryFormatter, letto e scritto sul posto). Gemme del caos, tempo di gioco, abiti, arcani e reliquie. Chiudi prima il gioco.
 
 Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock. .NET BinaryFormatter, read and written in place
 = Schermata del gioco: gemme del caos, tempo di gioco, gli abiti e tutti gli arcani, le firme e le reliquie da sbloccare. .NET BinaryFormatter, letto e scritto sul posto
@@ -7528,7 +7839,7 @@ Talent
 = Talento
 
 Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules. Close the game first.
-= Player.rc2dat da AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, modificato sul posto). Oro, minerale ed etere, l'erede attuale e le regole della casa. Chiudi prima il gioco.
+= Player.rc2dat da AppData\LocalLow\Cellar Door Games\Rogue Legacy 2\Saves (.NET BinaryFormatter, modificato sul posto). Oro, minerale ed etere, l'erede attuale e le regole della casa. Chiudi prima il gioco.
 
 # src/formats.rs
 
@@ -12232,9 +12543,6 @@ Back up this save first…
 Backpack
 = Zaino
 
-Backpack materials
-= Materiali dello zaino
-
 Backstabbing
 = Colpo alle spalle
 
@@ -13133,15 +13441,6 @@ Courage
 
 Crabs collected
 = Granchi raccolti
-
-Crafted outfits
-= Abiti creati
-
-Crafted themes
-= Temi creati
-
-Crafted weapons
-= Armi create
 
 Crafting
 = Creazione
@@ -16127,9 +16426,6 @@ Moves, dream nail and travel
 
 Moxie XP
 = PE Moxie
-
-Mr. Handy
-= Mr. Handy
 
 Mr. Vile game
 = Gioco di Mr. Vile
@@ -19771,9 +20067,6 @@ Zw Schwerter
 
 Zwergennase
 = Zwergennase
-
-career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one). Each branch (the career's skill lines) keeps its own value, shown in the Tree tab.
-= career/playerAttributes.json nella cartella dell'autosalvataggio più recente di uno slot di salvataggio della carriera (il gioco carica il più recente tra i suoi autosalvataggi a rotazione, quindi modificare quello). Ogni ramo (le linee di abilità della carriera) conserva il proprio valore, mostrato nella scheda Albero.
 
 carried
 = trasportato
@@ -36941,9 +37234,6 @@ SAVE_<n>.DAT from AppData\\Local\\ASTLIBRA\\SAVE (or Steam\\userdata\\<account>\
 SaveData<n>.sav from AppData\\Local\\CyberdimensionNeptunia4GoddessesOnline\\Saved\\SaveGames. Your money, guild rank, the totals the game keeps (money earned, enemies defeated, dungeons cleared) and the time played. Close the game first.
 = SaveData<n>.sav da AppData\Local\CyberdimensionNeptunia4GoddessesOnline\Saved\SaveGames. Il tuo denaro, il grado della gilda, i totali tenuti dal gioco (denaro guadagnato, nemici sconfitti, dungeon completati) e il tempo giocato. Chiudi prima il gioco.
 
-SaveFile.es3 from AppData\\LocalLow\\Nokta Games\\Supermarket Simulator (the other .es3 files there are backups). Your money, the store level and points, the upgrade and storage levels and the day. Prices, licences and boxes stay in the Tree. Close the game first.
-= SaveFile.es3 da AppData\LocalLow\Nokta Games\Supermarket Simulator (gli altri file .es3 lì sono backup). Il tuo denaro, il livello e i punti del negozio, i livelli dei potenziamenti e dello stoccaggio e il giorno. Prezzi, licenze e scatole restano nell'Albero. Chiudi prima il gioco.
-
 Shots fired
 = Colpi sparati
 
@@ -42809,7 +43099,7 @@ The name and house the game uses. The game's save list shows a separate copy of 
 = Il nome e la casa usati dal gioco. L'elenco dei salvataggi del gioco ne mostra una copia separata.
 
 saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
-= saveN.hg da %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) con il mf_saveN.hg accanto, che viene adeguato. Unità, naniti e argento vivo, e ogni inventario di Exosuit, astronavi, multiattrezzi, cargo e contenitori: quantità, materie prime aggiunte negli slot liberi, materiali di creazione al massimo, e tecnologia riparata e ricaricata. Chiudi prima il gioco.
+= saveN.hg da %APPDATA%\HelloGames\NMS\st_<id> (Steam) con il mf_saveN.hg accanto, che viene adeguato. Unità, naniti e argento vivo, e ogni inventario di Exosuit, astronavi, multiattrezzi, cargo e contenitori: quantità, materie prime aggiunte negli slot liberi, materiali di creazione al massimo, e tecnologia riparata e ricaricata. Chiudi prima il gioco.
 
 # Palworld world screen
 
@@ -43488,7 +43778,7 @@ Game screen: money (both copies), health, armor and the ammo of each weapon held
 = Schermata di gioco: denaro (entrambe le copie), salute, giubbotto e le munizioni di ogni arma posseduta, con le statistiche principali mostrate (progressi, missioni, giorni, uccisioni, arresti, salti acrobatici)
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
-= SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (versioni precedenti: la cartella savegames). Denaro (entrambe le copie), salute, giubbotto e le munizioni di ogni arma posseduta; le statistiche (progresso, missioni, giorni, uccisioni, arresti, salti acrobatici) si possono modificare. Se il Rockstar Games Launcher conserva salvataggi nel cloud, può rimettere la propria copia.
+= SGTA4nn in Documents\Rockstar Games\GTA IV\Profiles\<id> (versioni precedenti: la cartella savegames). Denaro (entrambe le copie), salute, giubbotto e le munizioni di ogni arma posseduta; le statistiche (progresso, missioni, giorni, uccisioni, arresti, salti acrobatici) si possono modificare. Se il Rockstar Games Launcher conserva salvataggi nel cloud, può rimettere la propria copia.
 
 Close the game first. Money is kept twice (the amount and the figure on screen); both are set.
 = Chiudi prima il gioco. Il denaro è salvato due volte (l'importo e la cifra sullo schermo); vengono impostati entrambi.
@@ -45245,7 +45535,7 @@ New systems
 # src/game_ui/stellaris.rs
 
 ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
-= ArchiveSaveFile.<n>.sav da b1\\Saved\\SaveGames\\<ID Steam>. Volontà, scintille, livello, esperienza, tempo di gioco, quantità degli oggetti e spiriti, curiosità, zucche e vasi che non hai ancora; il checksum del file viene riscritto al salvataggio. Chiudi prima il gioco e tieni il backup. Alzare il livello non aggiunge scintille né esperienza. La scorta di una pillola ne ricarica la quantità quando riposi a un santuario.
+= ArchiveSaveFile.<n>.sav da b1\Saved\SaveGames\<ID Steam>. Volontà, scintille, livello, esperienza, tempo di gioco, quantità degli oggetti e spiriti, curiosità, zucche e vasi che non hai ancora; il checksum del file viene riscritto al salvataggio. Chiudi prima il gioco e tieni il backup. Alzare il livello non aggiunge scintille né esperienza. La scorta di una pillola ne ricarica la quantità quando riposi a un santuario.
 
 Game screen: Will, Sparks, level, experience, play time, item counts with names, and spirits, curios, gourds and vessels you can add, from ArchiveSaveFile.<n>.sav
 = Schermata di gioco: volontà, scintille, livello, esperienza, tempo di gioco, quantità degli oggetti con nome e spiriti, curiosità, zucche e vasi da aggiungere, da ArchiveSaveFile.<n>.sav
@@ -45797,7 +46087,7 @@ savegame.das (and <number>.das auto saves)
 = savegame.das (e i salvataggi automatici <numero>.das)
 
 Save files (.fsav) from Documents\\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The file's two gzip blocks and header are rewritten when you save. Close the game first and keep the backup. Changing experience may not give the points a level-up gives.
-= File di salvataggio (.fsav) da Documents\\GreedFall. Oro, esperienza, livelli degli attributi e punti abilità dell'eroe e di ogni compagno, e dimensioni delle pile degli inventari del gruppo e dell'eroe. I due blocchi gzip e l'intestazione del file vengono riscritti al salvataggio. Chiudi prima il gioco e conserva il backup. Cambiare l'esperienza potrebbe non dare i punti di un aumento di livello.
+= File di salvataggio (.fsav) da Documents\GreedFall. Oro, esperienza, livelli degli attributi e punti abilità dell'eroe e di ogni compagno, e dimensioni delle pile degli inventari del gruppo e dell'eroe. I due blocchi gzip e l'intestazione del file vengono riscritti al salvataggio. Chiudi prima il gioco e conserva il backup. Cambiare l'esperienza potrebbe non dare i punti di un aumento di livello.
 
 Aphra
 = Aphra
@@ -49117,14 +49407,11 @@ Shepard, resources and the squad from player.sav. Paragon and Renegade live in s
 Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
 = Livelli dell'albero delle abilità (tutte le copie del salvataggio vengono cambiate insieme). Il gioco può ricalcolare un livello dai punti guadagnati in quell'albero.
 
-Terra tokens, terraformation levels, your gauges, the game settings and the raw materials in your backpack. Every item takes one backpack slot, so a material count can't go past the free slots. Close the game before saving.
-= Gettoni Terra, livelli di terraformazione, i tuoi indicatori, le impostazioni della partita e le materie prime nel tuo zaino. Ogni oggetto occupa uno spazio dello zaino, quindi la quantità di un materiale non può superare gli spazi liberi. Chiudi il gioco prima di salvare.
-
 The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
 = Le impostazioni della partita e le sue civiltà. Ogni civiltà può passare a un giocatore umano o all'IA, e si può cambiare di chi è il turno (come nelle partite hotseat e Play Your Damn Turn). Oro, fede e mappa si trovano nella parte compressa del salvataggio, che non è decifrata.
 
 Variables are named by the hash of their Lua name; the few the Player screen uses are named. The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
-= Le variabili prendono il nome dall'hash del loro nome Lua; le poche usate dalla schermata Giocatore hanno un nome. MD5 e cifratura del salvataggio vengono rifatti al salvataggio. Disattiva prima Steam Cloud e modifica il file che il gioco legge (in 311340\\remote per la versione PC), non solo la copia di riserva.
+= Le variabili prendono il nome dall'hash del loro nome Lua; le poche usate dalla schermata Giocatore hanno un nome. MD5 e cifratura del salvataggio vengono rifatti al salvataggio. Disattiva prima Steam Cloud e modifica il file che il gioco legge (in 311340\remote per la versione PC), non solo la copia di riserva.
 
 XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources, Yggdrasil's dew, health and rage, the level of each piece of equipment, and new pieces to add (campaign saves).
 = PE di Kratos, Atreus e Freya, argento e le altre valute, risorse, rugiada di Yggdrasill, salute e furia, il livello di ogni pezzo di equipaggiamento e nuovi pezzi da aggiungere (salvataggi della campagna).
@@ -49456,7 +49743,7 @@ Unlocking everything at once can skip content you later find missing, and some g
 = Sbloccare tutto in una volta può far saltare contenuti che poi ti mancheranno, e alcuni giochi legano obiettivi della piattaforma a questi flag.
 
 Vampire Survivors save ({0} build): the checksum is worked out again when you save. The game reads the copy in Steam\\userdata\\<account>\\1794680\\remote; close the game (and let Steam Cloud finish) before editing.
-= Salvataggio di Vampire Survivors (versione {0}): il checksum viene ricalcolato al salvataggio. Il gioco legge la copia in Steam\\userdata\\<account>\\1794680\\remote; chiudi il gioco (e lascia finire Steam Cloud) prima di modificare.
+= Salvataggio di Vampire Survivors (versione {0}): il checksum viene ricalcolato al salvataggio. Il gioco legge la copia in Steam\userdata\<account>\1794680\remote; chiudi il gioco (e lascia finire Steam Cloud) prima di modificare.
 
 Very large amounts can overflow the game's own limit and wrap around to a negative number. Stay under the game's in-game cap (often 999,999,999) to be safe.
 = Quantità molto grandi possono superare il limite del gioco e diventare negative. Per sicurezza resta sotto il tetto del gioco (spesso 999.999.999).
@@ -49612,7 +49899,7 @@ Unlocking everything at once can skip content you later find missing, and some g
 = Sbloccare tutto in una volta può far saltare contenuti che poi ti mancheranno, e alcuni giochi legano obiettivi della piattaforma a questi flag.
 
 Vampire Survivors save ({0} build): the checksum is worked out again when you save. The game reads the copy in Steam\\userdata\\<account>\\1794680\\remote; close the game (and let Steam Cloud finish) before editing.
-= Salvataggio di Vampire Survivors (versione {0}): il checksum viene ricalcolato al salvataggio. Il gioco legge la copia in Steam\\userdata\\<account>\\1794680\\remote; chiudi il gioco (e lascia finire Steam Cloud) prima di modificare.
+= Salvataggio di Vampire Survivors (versione {0}): il checksum viene ricalcolato al salvataggio. Il gioco legge la copia in Steam\userdata\<account>\1794680\remote; chiudi il gioco (e lascia finire Steam Cloud) prima di modificare.
 
 Very large amounts can overflow the game's own limit and wrap around to a negative number. Stay under the game's in-game cap (often 999,999,999) to be safe.
 = Quantità molto grandi possono superare il limite del gioco e diventare negative. Per sicurezza resta sotto il tetto del gioco (spesso 999.999.999).
@@ -49627,7 +49914,7 @@ Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta
 = Sono mostrate solo le risorse dell'Arca e i livelli dei Tecnopreti; il resto di Meta.sav resta com'era. SaveState.sav (il checksum del gioco per questo file) viene aggiornato al salvataggio.
 
 This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools › Decrypt with password.
-= Sembra un salvataggio di DOOM Eternal, ma nessun account Steam su questo computer lo apre. Mantieni il nome del file e aprilo dalla sua cartella (Steam\\userdata\\<account>\\782330\\remote), oppure inserisci il tuo ID Steam (17 cifre) in Strumenti › Decifra con password.
+= Sembra un salvataggio di DOOM Eternal, ma nessun account Steam su questo computer lo apre. Mantieni il nome del file e aprilo dalla sua cartella (Steam\userdata\<account>\782330\remote), oppure inserisci il tuo ID Steam (17 cifre) in Strumenti › Decifra con password.
 
 # RPG Maker and Ren'Py
 
@@ -51173,7 +51460,7 @@ Main character
 = Personaggio principale
 
 A decrypted PS4 save, or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Close the game first, and keep an edited save off a PlayStation Network profile you play online with.
-= Un salvataggio PS4 decifrato o un salvataggio shadPS4 in shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echi, attributi, livelli delle armi, oggetti e materiali. Chiudi prima il gioco e non usare un salvataggio modificato con un profilo PlayStation Network con cui giochi online.
+= Un salvataggio PS4 decifrato o un salvataggio shadPS4 in shadPS4\user\savedata\1\<CUSA id>\SPRJ0005. Echi, attributi, livelli delle armi, oggetti e materiali. Chiudi prima il gioco e non usare un salvataggio modificato con un profilo PlayStation Network con cui giochi online.
 
 An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.
 = Un file .sav di un emulatore. Monete, punti, comandanti, mappe, gradi della campagna e record di War Room del salvataggio più recente.
@@ -51452,7 +51739,7 @@ The Wario Hop
 = The Wario Hop
 
 The emulator's save folder: Mesen keeps <ROM name>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
-= La cartella dei salvataggi dell'emulatore: Mesen tiene <nome ROM>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
+= La cartella dei salvataggi dell'emulatore: Mesen tiene <nome ROM>.sav in Saves\, FCEUX in sav\, RetroArch in saves\
 
 Thefts
 = Furti
@@ -51611,7 +51898,7 @@ Slot 3: items and magic
 = Slot 3: oggetti e magia
 
 The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
-= La cartella dei salvataggi dell'emulatore: BlastEm lo tiene in una cartella dedicata al gioco, Kega Fusion accanto alla ROM o nella sua cartella della RAM a batteria, RetroArch in saves\\
+= La cartella dei salvataggi dell'emulatore: BlastEm lo tiene in una cartella dedicata al gioco, Kega Fusion accanto alla ROM o nella sua cartella della RAM a batteria, RetroArch in saves\
 
 This amount has to be a multiple of 10.
 = Questo importo deve essere un multiplo di 10.

@@ -928,7 +928,7 @@ pub(super) const BEAMNG: Spec = Spec {
     accent: (240, 120, 30),
     kind: None,
     markers: &["/money/value", "/beamXP/value"],
-    subtitle: "career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one). Each branch (the career's skill lines) keeps its own value, shown in the Tree tab.",
+    subtitle: "career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one).",
     tiles: &[("Money", "/money/value"), ("BeamXP", "/beamXP/value")],
     sections: &[],
     lists: &[],

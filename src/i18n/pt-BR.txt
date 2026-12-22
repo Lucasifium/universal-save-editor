@@ -2520,6 +2520,317 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Marque algo e salve; Lunais passa a ter. Só aparece o que você ainda não tem, e um feitiço ou anel precisa antes do seu orbe. Itens e equipamentos começam com um. Cartões de acesso e itens da história ficam de fora.
 
+# src/game_ui/workshop.rs
+
+A save .json from AppData\\LocalLow\\Untitled Studio\\Tavern Master. Gold, quest points, the tavern's name, your staff and guards, and the barrels and crates. Close the game first.
+= Um save .json de AppData\LocalLow\Untitled Studio\Tavern Master. Ouro, pontos de missão, o nome da taverna, sua equipe e os guardas, e os barris e caixas. Feche o jogo antes.
+
+AI racing
+= Corridas contra a IA
+
+Adds every weapon and outfit recipe you don't have yet.
+= Adiciona todas as receitas de armas e trajes que faltam.
+
+Baseball bat
+= Taco de beisebol
+
+Better repair chance
+= Mais chance de reparo
+
+Bigger hammer
+= Martelo maior
+
+Bought for the store
+= Comprado para a loja
+
+Boxes to open
+= Caixas para abrir
+
+Bricklayer
+= Pedreiro
+
+Build enough storage rooms for what you add. While storage is over its limit, new finds can't be collected.
+= Construa depósitos suficientes para o que adicionar. Com o depósito acima do limite, não dá para coletar novos achados.
+
+Car
+= Carro
+
+Car lifts
+= Elevadores de carro
+
+Checkouts done
+= Atendimentos no caixa
+
+Clean and fix every part
+= Limpar e consertar todas as peças
+
+Cleaning
+= Limpeza
+
+Closed
+= Fechada
+
+Collect
+= Coletar
+
+Collect every upgrade
+= Coletar todas as melhorias
+
+Compression tester
+= Medidor de compressão
+
+Crafting still needs the junk and the right workshop level.
+= A fabricação ainda exige a tralha e o nível certo da oficina.
+
+Crate
+= Caixote
+
+Demolition
+= Demolição
+
+Design
+= Decoração
+
+Designer
+= Designer
+
+Dirt cleaned
+= Sujeira limpa
+
+Dweller
+= Morador
+
+Dwellers' weapons and outfits
+= Armas e trajes dos moradores
+
+Electronic multimeter
+= Multímetro eletrônico
+
+Every part and panel goes to 100%, stuck bolts come loose and the fluids are fresh and full.
+= Todas as peças e painéis vão a 100%, parafusos presos se soltam e os fluidos ficam novos e cheios.
+
+Every part in your PCs and your inventory works again and is free of dust. Customers' broken parts are left for the job.
+= Todas as peças dos seus PCs e do inventário voltam a funcionar e ficam sem poeira. As peças quebradas dos clientes ficam para o serviço.
+
+Every part in your inventory goes to 100%.
+= Todas as peças do inventário vão a 100%.
+
+Fast hands
+= Mãos rápidas
+
+Faster bolts
+= Parafusos mais rápidos
+
+Faster examining
+= Exame mais rápido
+
+Faster orders
+= Pedidos mais rápidos
+
+Faster part removal
+= Desmontagem mais rápida
+
+Faster walking
+= Andar mais rápido
+
+Fill every barrel and crate
+= Encher todos os barris e caixas
+
+Fills each barrel and crate you own to what it holds.
+= Enche cada barril e caixa que você tem até a capacidade.
+
+Fitter
+= Montador
+
+Fixer
+= Reparador
+
+Fuel pressure tester
+= Medidor de pressão de combustível
+
+Garage
+= Garagem
+
+Garage upgrades
+= Melhorias da garagem
+
+Good sense
+= Bom senso
+
+Guards
+= Guardas
+
+Haggling
+= Pechincha
+
+Handyman
+= Faz-tudo
+
+Higher payment
+= Pagamento maior
+
+Larvae and eggs
+= Larvas e ovos
+
+Late fee
+= Multa por atraso
+
+Litter picked up
+= Lixo recolhido
+
+Long reach
+= Longo alcance
+
+Marks every upgrade hidden on the maps as collected.
+= Marca como coletadas todas as melhorias escondidas nos mapas.
+
+Marks every watchtower as found, which uncovers the map around it.
+= Marca todas as torres de vigia como encontradas, revelando o mapa ao redor.
+
+Max every perk
+= Maximizar todas as vantagens
+
+Mileage
+= Quilometragem
+
+Mother-in-law's eye
+= Olho de sogra
+
+Mr. Handy boxes
+= Caixas de Mr. Handy
+
+Number plate (front)
+= Placa (dianteira)
+
+Number plate (rear)
+= Placa (traseira)
+
+OBD scanner
+= Scanner OBD
+
+Online orders done
+= Pedidos on-line concluídos
+
+Online orders failed
+= Pedidos on-line perdidos
+
+Open every garage
+= Abrir todas as garagens
+
+Opens the garage of every map that has one.
+= Abre a garagem de cada mapa que tem uma.
+
+Paint more
+= Pintar mais
+
+Painting base
+= Base da pintura
+
+Parking
+= Estacionamento
+
+Plasterer
+= Gesseiro
+
+PlayerProgress.dat from Empyrean\\House Flipper Game\\Profiles\\Profile N in AppData\\LocalLow. Money, perks and the statistics. Close the game first.
+= PlayerProgress.dat de Empyrean\House Flipper Game\Profiles\Profile N em AppData\LocalLow. Dinheiro, vantagens e estatísticas. Feche o jogo antes.
+
+Quick
+= Rápido
+
+Raises every perk to its third and last step.
+= Leva cada vantagem ao terceiro e último nível.
+
+Raises every skill to that person's own limit, and their mood to 100.
+= Leva cada habilidade ao limite da pessoa e o humor a 100.
+
+Rent
+= Aluguel
+
+Reveal
+= Revelar
+
+Reveal every watchtower
+= Revelar todas as torres de vigia
+
+SaveFile.es3 from AppData\\LocalLow\\Nokta Games\\Supermarket Simulator (the other .es3 files there are backups). Your money, the store level and points, store upgrades and helpers, unpaid bills and the day. Close the game first.
+= SaveFile.es3 de AppData\LocalLow\Nokta Games\Supermarket Simulator (os outros .es3 são cópias). Seu dinheiro, o nível e os pontos da loja, melhorias e ajudas, contas a pagar e o dia. Feche o jogo antes.
+
+Shop
+= Loja
+
+Shop name
+= Nome da loja
+
+Staff (beach tavern)
+= Equipe (taverna da praia)
+
+Staff (winter tavern)
+= Equipe (taverna de inverno)
+
+Storage room
+= Depósito
+
+Strong back
+= Costas fortes
+
+Tablet
+= Tablet
+
+Terra tokens, terraformation levels, your gauges, the game settings, your blueprints and the items in your backpack. Every item takes one backpack slot, so a count can't go past the free slots. Close the game before saving.
+= Fichas Terra, níveis de terraformação, seus medidores, as configurações do jogo, seus projetos e os itens da mochila. Cada item ocupa um espaço, então a quantidade não passa dos espaços livres. Feche o jogo antes de salvar.
+
+Test path
+= Pista de testes
+
+The new piece takes the place of the old one, which doesn't go back to storage.
+= A peça nova substitui a antiga, que não volta para o depósito.
+
+There is nothing left to change.
+= Não há mais nada para mudar.
+
+Tiler
+= Azulejista
+
+Train the whole staff
+= Treinar toda a equipe
+
+Tyre tread gauge
+= Medidor de sulco do pneu
+
+Unlocks the blueprints on this list, as if you had found a microchip for each.
+= Desbloqueia os projetos desta lista, como se você tivesse achado um microchip para cada um.
+
+Unpaid bills
+= Contas a pagar
+
+Unpaid rent
+= Aluguel a pagar
+
+Utility bill
+= Conta de serviços
+
+Vegetable stall
+= Banca de legumes
+
+Watchtowers
+= Torres de vigia
+
+Windows cleaned
+= Janelas limpas
+
+career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one).
+= career/playerAttributes.json na pasta de autosave mais recente de um save de carreira (o jogo carrega o mais novo dos autosaves rotativos, então edite esse).
+
+upgrades.dat from a profile folder (profile0 …) of the game's Saves folder: the garage and skill upgrades. Money and level are in GlobalData.dat beside it. Close the game first.
+= upgrades.dat de uma pasta de perfil (profile0 …) na pasta Saves do jogo: as melhorias da garagem e das habilidades. Dinheiro e nível ficam ao lado, em GlobalData.dat. Feche o jogo antes.
+
+{0} (customer's)
+= {0} (do cliente)
+
+{0} held
+= {0} em posse
+
 # src/game_ui/minecraft_dungeons.rs
 
 Gilded with
@@ -2840,13 +3151,13 @@ Gear you add early lets you into places the story opens later. Shop upgrades are
 = Equipamentos adicionados cedo abrem lugares que a história só libera depois. As melhorias da loja são compradas no jogo com os fragmentos.
 
 SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first.
-= SaveGame.txt de %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (cada caractere é embaralhado; é desembaralhado e embaralhado de novo). Fragmentos do tempo, equipamentos, tempo de jogo, mortes e Novo Jogo+ de cada espaço. Feche o jogo antes.
+= SaveGame.txt de %USERPROFILE%\AppData\LocalLow\Sabotage Studio\The Messenger (cada caractere é embaralhado; é desembaralhado e embaralhado de novo). Fragmentos do tempo, equipamentos, tempo de jogo, mortes e Novo Jogo+ de cada espaço. Feche o jogo antes.
 
 Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you
 = Tela do jogo: fragmentos do tempo, equipamentos, tempo de jogo, mortes e contagem de Novo Jogo+ de cada espaço. O texto embaralhado é decodificado e embaralhado de novo para você
 
 GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.
-= GameData.gd de AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, lido e gravado no lugar). Gemas do caos, tempo de jogo, trajes, arcanos e relíquias. Feche o jogo antes.
+= GameData.gd de AppData\LocalLow\Contingent99\Wizard of Legend (.NET BinaryFormatter, lido e gravado no lugar). Gemas do caos, tempo de jogo, trajes, arcanos e relíquias. Feche o jogo antes.
 
 Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock. .NET BinaryFormatter, read and written in place
 = Tela do jogo: gemas do caos, tempo de jogo, os trajes e todos os arcanos, assinaturas e relíquias para desbloquear. .NET BinaryFormatter, lido e gravado no lugar
@@ -7528,7 +7839,7 @@ Talent
 = Talento
 
 Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules. Close the game first.
-= Player.rc2dat de AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, alterado no lugar). Ouro, minério e éter, o herdeiro atual e as regras da casa. Feche o jogo antes.
+= Player.rc2dat de AppData\LocalLow\Cellar Door Games\Rogue Legacy 2\Saves (.NET BinaryFormatter, alterado no lugar). Ouro, minério e éter, o herdeiro atual e as regras da casa. Feche o jogo antes.
 
 # src/formats.rs
 
@@ -12232,9 +12543,6 @@ Back up this save first…
 Backpack
 = Mochila
 
-Backpack materials
-= Materiais da mochila
-
 Backstabbing
 = Facada pelas costas
 
@@ -13133,15 +13441,6 @@ Courage
 
 Crabs collected
 = Caranguejos coletados
-
-Crafted outfits
-= Roupas criadas
-
-Crafted themes
-= Temas criados
-
-Crafted weapons
-= Armas criadas
 
 Crafting
 = Criação
@@ -16147,9 +16446,6 @@ Moves, dream nail and travel
 
 Moxie XP
 = XP de Moxie
-
-Mr. Handy
-= Mr. Handy
 
 Mr. Vile game
 = Jogo do Mr. Vile
@@ -19791,9 +20087,6 @@ Zw Schwerter
 
 Zwergennase
 = Zwergennase
-
-career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one). Each branch (the career's skill lines) keeps its own value, shown in the Tree tab.
-= career/playerAttributes.json dentro da pasta de autosave mais recente de um slot de save de carreira (o jogo carrega o mais recente dos seus autosaves rotativos, então edite esse). Cada ramo (as linhas de habilidades da carreira) guarda seu próprio valor, mostrado na aba Tree.
 
 carried
 = Carregado
@@ -30041,7 +30334,7 @@ Horsemen
 = Cavaleiros
 
 SaveSlot_N.sav from %LOCALAPPDATA%\\THQ Nordic\\Darksiders Genesis\\Saved\\SaveGames\\user. Souls, coins, keys, potions and the shards and wrath of Strife and War. Close the game first.
-= SaveSlot_N.sav de %LOCALAPPDATA%\\THQ Nordic\\Darksiders Genesis\\Saved\\SaveGames\\user. Almas, moedas, chaves, poções e os fragmentos e a fúria de Strife e War. Feche o jogo primeiro.
+= SaveSlot_N.sav de %LOCALAPPDATA%\THQ Nordic\Darksiders Genesis\Saved\SaveGames\user. Almas, moedas, chaves, poções e os fragmentos e a fúria de Strife e War. Feche o jogo primeiro.
 
 Health potions
 = Poções de vida
@@ -30080,13 +30373,13 @@ Stash
 = Estoque
 
 PlayerSave_N.sav from %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<id>. The resources in the stash and the items in the bag. Close the game first.
-= PlayerSave_N.sav de %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<id>. Os recursos do estoque e os itens da bolsa. Feche o jogo primeiro.
+= PlayerSave_N.sav de %LOCALAPPDATA%\Towers\Saved\SaveGames\<id>. Os recursos do estoque e os itens da bolsa. Feche o jogo primeiro.
 
 systemdata.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id>. Cash. Close the game first.
-= systemdata.sav de %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id>. Dinheiro. Feche o jogo primeiro.
+= systemdata.sav de %LOCALAPPDATA%\BANDAI NAMCO Entertainment\My Hero Ones Justice\Saved\SaveGames\<id>. Dinheiro. Feche o jogo primeiro.
 
 systemdata*.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice 2\\Saved\\SaveGames\\<id>. Hero coins. Close the game first.
-= systemdata*.sav de %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice 2\\Saved\\SaveGames\\<id>. Moedas de herói. Feche o jogo primeiro.
+= systemdata*.sav de %LOCALAPPDATA%\BANDAI NAMCO Entertainment\My Hero Ones Justice 2\Saved\SaveGames\<id>. Moedas de herói. Feche o jogo primeiro.
 
 Hero coins
 = Moedas de herói
@@ -30095,7 +30388,7 @@ Clan
 = Clã
 
 game_*.sav from %USERPROFILE%\\AppData\\LocalLow\\Games Farm s_r_o_\\Vikings_ Wolves of Midgard\\saves. Gold, iron, steel, blood and jotunjarn, the ores, secrets found and finished runs. Close the game first.
-= game_*.sav de %USERPROFILE%\\AppData\\LocalLow\\Games Farm s_r_o_\\Vikings_ Wolves of Midgard\\saves. Ouro, ferro, aço, sangue e jotunjarn, os minérios, os segredos encontrados e os jogos terminados. Feche o jogo primeiro.
+= game_*.sav de %USERPROFILE%\AppData\LocalLow\Games Farm s_r_o_\Vikings_ Wolves of Midgard\saves. Ouro, ferro, aço, sangue e jotunjarn, os minérios, os segredos encontrados e os jogos terminados. Feche o jogo primeiro.
 
 Steel
 = Aço
@@ -30472,13 +30765,13 @@ Musou
 = Musou
 
 SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each of the nine campaign slots in use; every encrypted block and its seed are handled.
-= SAVEDATA.BIN de Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. O ouro e os materiais que você possui em cada um dos nove slots de campanha em uso; cada bloco criptografado e sua semente são tratados.
+= SAVEDATA.BIN de Documents\KoeiTecmo\WARRIORS ALL-STARS\Savedata. O ouro e os materiais que você possui em cada um dos nove slots de campanha em uso; cada bloco criptografado e sua semente são tratados.
 
 SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS OROCHI 3 Ultimate\\SAVEDATA. Growth Points, Gems, each officer's Health, Musou, Attack, Defense and Speed, and the weapon attribute orbs and crafting materials you own.
-= SAVEDATA.BIN de Documents\\KoeiTecmo\\WARRIORS OROCHI 3 Ultimate\\SAVEDATA. Pontos de crescimento, gemas, e a saúde, Musou, ataque, defesa e velocidade de cada oficial, além dos orbes de atributo de arma e materiais de criação que você possui.
+= SAVEDATA.BIN de Documents\KoeiTecmo\WARRIORS OROCHI 3 Ultimate\SAVEDATA. Pontos de crescimento, gemas, e a saúde, Musou, ataque, defesa e velocidade de cada oficial, além dos orbes de atributo de arma e materiais de criação que você possui.
 
 SAVEDATA00.BIN from Documents\\KoeiTecmo\\SAMURAI WARRIORS 5\\Savedata (made in My Castle). Gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the castle's lumber, mineral and fabric. Decrypted with your Steam account number.
-= SAVEDATA00.BIN de Documents\\KoeiTecmo\\SAMURAI WARRIORS 5\\Savedata (criado em Meu Castelo). Ouro, a EXP armazenada do dojo, pontos de habilidade compartilhados e maestria de arma armazenada, e a madeira, o minério e o tecido do castelo. Descriptografado com o número da sua conta Steam.
+= SAVEDATA00.BIN de Documents\KoeiTecmo\SAMURAI WARRIORS 5\Savedata (criado em Meu Castelo). Ouro, a EXP armazenada do dojo, pontos de habilidade compartilhados e maestria de arma armazenada, e a madeira, o minério e o tecido do castelo. Descriptografado com o número da sua conta Steam.
 
 Shared skill points
 = Pontos de habilidade compartilhados
@@ -30526,13 +30819,13 @@ Weapon attribute orbs (fusion materials you own)
 = Orbes de atributo de arma (materiais de fusão que você possui)
 
 save.dat from Documents\\KOEI\\Samurai Warriors 2 (the original 2008 release). Money and the stored stats of each unlocked officer; the checksum is handled.
-= save.dat de Documents\\KOEI\\Samurai Warriors 2 (a versão original de 2008). O dinheiro e os atributos guardados de cada oficial desbloqueado; a soma de verificação é tratada.
+= save.dat de Documents\KOEI\Samurai Warriors 2 (a versão original de 2008). O dinheiro e os atributos guardados de cada oficial desbloqueado; a soma de verificação é tratada.
 
 save.dat from Documents\\KOEI\\Warriors OROCHI\\Savedata (the original 2008 release). The shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is handled.
-= save.dat de Documents\\KOEI\\Warriors OROCHI\\Savedata (a versão original de 2008). Os pontos de crescimento compartilhados e a vida, Musou, ataque, defesa e velocidade de cada oficial; a soma de verificação é tratada.
+= save.dat de Documents\KOEI\Warriors OROCHI\Savedata (a versão original de 2008). Os pontos de crescimento compartilhados e a vida, Musou, ataque, defesa e velocidade de cada oficial; a soma de verificação é tratada.
 
 save.dat from Documents\\KoeiTecmo\\Dynasty Warriors 7 DX\\Savedata. Gold and each officer's Health, Attack, Defense, Power, Speed and skill points; the stream cipher and word checksum are handled.
-= save.dat de Documents\\KoeiTecmo\\Dynasty Warriors 7 DX\\Savedata. O ouro e a saúde, ataque, defesa, poder, velocidade e pontos de habilidade de cada oficial; a cifra de fluxo e a soma de verificação de palavras são tratadas.
+= save.dat de Documents\KoeiTecmo\Dynasty Warriors 7 DX\Savedata. O ouro e a saúde, ataque, defesa, poder, velocidade e pontos de habilidade de cada oficial; a cifra de fluxo e a soma de verificação de palavras são tratadas.
 
 # src/fmt/dw4h.rs (Omega Force games)
 
@@ -30552,7 +30845,7 @@ Weapon EXP
 = EXP da arma
 
 save.dat from Documents\\KOEI\\Dynasty Warriors 4 Hyper\\Savedata. The difficulty, each officer's life, Musou, attack, defense, experience and weapon experience, and the level of every item; the checksum is handled.
-= save.dat de Documents\\KOEI\\Dynasty Warriors 4 Hyper\\Savedata. A dificuldade e a vida, Musou, ataque, defesa, experiência e experiência de arma de cada oficial, e o nível de cada item; a soma de verificação é tratada.
+= save.dat de Documents\KOEI\Dynasty Warriors 4 Hyper\Savedata. A dificuldade e a vida, Musou, ataque, defesa, experiência e experiência de arma de cada oficial, e o nível de cada item; a soma de verificação é tratada.
 
 Times busted
 = Vezes preso
@@ -30645,7 +30938,7 @@ Special coins
 = Moedas especiais
 
 SOS_SaveSlotN.sos from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\Sea of Stars (JSON behind a length prefix, unpacked and packed again). The party's level and experience, gold and the number of deaths. Close the game first.
-= SOS_SaveSlotN.sos de %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\Sea of Stars (JSON após um prefixo de tamanho, desempacotado e empacotado de novo). O nível e a experiência do grupo, o ouro e o número de mortes. Feche o jogo primeiro.
+= SOS_SaveSlotN.sos de %USERPROFILE%\AppData\LocalLow\Sabotage Studio\Sea of Stars (JSON após um prefixo de tamanho, desempacotado e empacotado de novo). O nível e a experiência do grupo, o ouro e o número de mortes. Feche o jogo primeiro.
 
 Ninja
 = Ninja
@@ -30665,7 +30958,7 @@ New Game Plus count
 # new games list, part 3
 
 A SlotNNNN.sav from Documents\\ONINAKI\\Steam\\<account> (the Header.sav lists the slots). The Watcher's level, health and experience, the souls you hold, the healing charges, and every daemon's rank and soul count. Close the game first.
-= Um SlotNNNN.sav de Documents\\ONINAKI\\Steam\\<conta> (o Header.sav lista os slots). Nível, saúde e experiência do Vigia, as almas que você possui, as cargas de cura e o nível e as almas de cada daimon. Feche o jogo primeiro.
+= Um SlotNNNN.sav de Documents\ONINAKI\Steam\<conta> (o Header.sav lista os slots). Nível, saúde e experiência do Vigia, as almas que você possui, as cargas de cura e o nível e as almas de cada daimon. Feche o jogo primeiro.
 
 Active
 = Ativo
@@ -30680,7 +30973,7 @@ Daemons
 = Daimons
 
 Data.dat from a save's folder under AppData\\LocalLow (one folder per quest). Money, stone and wood, the skill points and the current mission. Close the game first.
-= Data.dat da pasta de um save em AppData\\LocalLow (uma pasta por missão). Dinheiro, pedra e madeira, os pontos de habilidade e a missão atual. Feche o jogo primeiro.
+= Data.dat da pasta de um save em AppData\LocalLow (uma pasta por missão). Dinheiro, pedra e madeira, os pontos de habilidade e a missão atual. Feche o jogo primeiro.
 
 Enemies defeated for souls
 = Inimigos derrotados por almas
@@ -30719,7 +31012,7 @@ Watcher
 = Vigia
 
 save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four. Close the game first.
-= save_N.dat da pasta de saves do jogo em AppData\\LocalLow (a cópia de cada sala do save não é alterada). Nível, experiência, pontos de nível, saúde, energia e os atributos de Aletheia e Trinta e Quatro. Feche o jogo primeiro.
+= save_N.dat da pasta de saves do jogo em AppData\LocalLow (a cópia de cada sala do save não é alterada). Nível, experiência, pontos de nível, saúde, energia e os atributos de Aletheia e Trinta e Quatro. Feche o jogo primeiro.
 
 Phase of the day
 = Fase do dia
@@ -30815,16 +31108,16 @@ Reinforcements
 = Reforços
 
 slot_N.lua from %APPDATA%\\kingdom_rush_origins. Gems, the difficulty, the upgrade ranks and each hero's experience. Close the game first.
-= slot_N.lua de %APPDATA%\\kingdom_rush_origins. Gemas, a dificuldade, os níveis de melhoria e a experiência de cada herói. Feche o jogo primeiro.
+= slot_N.lua de %APPDATA%\kingdom_rush_origins. Gemas, a dificuldade, os níveis de melhoria e a experiência de cada herói. Feche o jogo primeiro.
 
 slot_N.lua from %APPDATA%\\kingdom_rush_alliance. Gems, the difficulty, the upgrade ranks and each hero's experience. Close the game first.
-= slot_N.lua de %APPDATA%\\kingdom_rush_alliance. Gemas, a dificuldade, os níveis de melhoria e a experiência de cada herói. Feche o jogo primeiro.
+= slot_N.lua de %APPDATA%\kingdom_rush_alliance. Gemas, a dificuldade, os níveis de melhoria e a experiência de cada herói. Feche o jogo primeiro.
 
 slot_N.plist from %LOCALAPPDATA%\\Kingdom Rush Vengeance. Gems and the stars earned on each campaign level. Close the game first.
-= slot_N.plist de %LOCALAPPDATA%\\Kingdom Rush Vengeance. As gemas e as estrelas ganhas em cada fase da campanha. Feche o jogo primeiro.
+= slot_N.plist de %LOCALAPPDATA%\Kingdom Rush Vengeance. As gemas e as estrelas ganhas em cada fase da campanha. Feche o jogo primeiro.
 
 slot_N.lua from %APPDATA%\\kingdom_rush (or kingdom_rush_frontiers). Gems, the difficulty, the upgrade ranks and each hero's experience. Close the game first.
-= slot_N.lua de %APPDATA%\\kingdom_rush (ou kingdom_rush_frontiers). Gemas, a dificuldade, os níveis de melhoria e a experiência de cada herói. Feche o jogo primeiro.
+= slot_N.lua de %APPDATA%\kingdom_rush (ou kingdom_rush_frontiers). Gemas, a dificuldade, os níveis de melhoria e a experiência de cada herói. Feche o jogo primeiro.
 
 Casual
 = Casual
@@ -34051,7 +34344,7 @@ Format version
 = Versão do formato
 
 Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav or auto.sav: supplies, flowers, Ghost Flowers, crafting materials and technique points to spend.
-= Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav ou auto.sav: suprimentos, flores, Flores Fantasma, materiais de criação e pontos de técnica para gastar.
+= Documents\Ghost of Tsushima DIRECTOR'S CUT\<id>\manual_NNNN.sav ou auto.sav: suprimentos, flores, Flores Fantasma, materiais de criação e pontos de técnica para gastar.
 
 Raises bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides to 500, the carry limit fan wikis give. Amounts above that are kept. Flowers and Ghost Flowers are left alone.
 = Eleva bambu, madeira de teixo, madeira de cera, ferro, aço, ouro, linho, couro, seda e peles de predador a 500, o limite de carga que as wikis de fãs informam. Quantidades acima disso são mantidas. Flores e Flores Fantasma não são alteradas.
@@ -36486,7 +36779,7 @@ Game screen: for each of the three slots health, heart pieces, rupees, deaths, s
 = Tela do jogo: por slot, saúde, pedaços de coração, rupias, mortes, níveis de espada e escudo, bombas, bombchus e todos os tipos de sementes. A soma de cada slot é mantida correta
 
 The emulator's save folder: BGB and SameBoy keep <ROM name>.sav next to the ROM, RetroArch in saves\\
-= A pasta de saves do emulador: BGB e SameBoy guardam <nome da ROM>.sav ao lado da ROM, o RetroArch em saves\\
+= A pasta de saves do emulador: BGB e SameBoy guardam <nome da ROM>.sav ao lado da ROM, o RetroArch em saves\
 
 # src/app.rs (Changes panel groups)
 
@@ -36537,7 +36830,7 @@ A character file. In a save folder the game loads the player from the .sav inste
 = Um arquivo de personagem. Em uma pasta de save, o jogo carrega o jogador a partir do .sav: abra esse (o player.bic é atualizado junto).
 
 A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Saved\\SaveGames\\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points, and every piece of gear with its kind and level; the rest is in the Tree.
-= Um save de personagem (1.sav, 2.sav …) de Documents\\My Games\\Borderlands 4\\Saved\\SaveGames\\<Steam id>. Abra-o a partir da própria pasta para que a conta Steam que o desbloqueia possa ser encontrada. Dinheiro, Eridium, nível, munição e pontos de habilidade, e cada peça de equipamento com seu tipo e nível; o resto está na Árvore.
+= Um save de personagem (1.sav, 2.sav …) de Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id>. Abra-o a partir da própria pasta para que a conta Steam que o desbloqueia possa ser encontrada. Dinheiro, Eridium, nível, munição e pontos de habilidade, e cada peça de equipamento com seu tipo e nível; o resto está na Árvore.
 
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Alyx como salva no mapa atual. A descrição do save no menu Carregar do jogo (saúde, resina e munição) é escrita quando o jogo salva, então mostra os números antigos até você salvar de novo.
@@ -36606,7 +36899,7 @@ Close the game first. Edit a copy of a SAVEn.GAM, then load it in the game. The 
 = Feche o jogo primeiro. Edite uma cópia de um SAVEn.GAM e depois carregue-a no jogo. O tesouro e os pontos de pesquisa são os valores que o próprio jogo guarda.
 
 Close the game first. Edit one checkpoint at a time; the game reads Checkpoints\\*.sav and safehouse.sav.
-= Feche o jogo primeiro. Edite um checkpoint por vez; o jogo lê Checkpoints\\*.sav e safehouse.sav.
+= Feche o jogo primeiro. Edite um checkpoint por vez; o jogo lê Checkpoints\*.sav e safehouse.sav.
 
 Close the game first. Item counts go up to 20; key items are single items. Techs, titles, recipes and the Collector's Book are not shown.
 = Feche o jogo primeiro. As quantidades de itens vão até 20; itens-chave são itens únicos. Techs, títulos, receitas e o Collector's Book não são mostrados.
@@ -36681,13 +36974,13 @@ Frank's level, PP, maximum health and skills. The block checksums are updated wh
 = Nível, PP, saúde máxima e habilidades do Frank. Os checksums dos blocos são atualizados ao salvar.
 
 GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 release). Cole; item qualities and recipes are left alone.
-= Arquivos de slot GAMEDATA de Documents\\KoeiTecmo\\A18\\SAVEDATA (o lançamento original de 2017). Cole; qualidades de itens e receitas ficam intactas.
+= Arquivos de slot GAMEDATA de Documents\KoeiTecmo\A18\SAVEDATA (o lançamento original de 2017). Cole; qualidades de itens e receitas ficam intactas.
 
 GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone.
-= GAMEDATA00 a GAMEDATA30 de Documents\\KoeiTecmo\\A17\\SAVEDATA (o lançamento original de 2017). Cole e Tess trocam bilhetes; qualidades de itens e receitas ficam intactas.
+= GAMEDATA00 a GAMEDATA30 de Documents\KoeiTecmo\A17\SAVEDATA (o lançamento original de 2017). Cole e Tess trocam bilhetes; qualidades de itens e receitas ficam intactas.
 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write
-= Tela do jogo: GMP (e a carteira da FOB), pontos de heroísmo e demônio, todos os membros da equipe da Mother Base (rank, habilidade, seção, moral, proficiência, bônus de atributo; botões para promover todos a S++ e moral máxima), estoques de recursos com um botão Max crafting materials, um botão para abrir todas as seções da Mother Base e os contadores da Mother Base e de estatísticas gerais; todas as outras variáveis do save estão na Árvore com os nomes de variável do próprio jogo. A criptografia e o checksum do save são refeitos ao gravar. Os saves do Ground Zeroes (mgsv_gz_save_data_gl_en0/1 em Steam\\userdata\\<account>\\311340\\remote) são descriptografados para a visualização hexadecimal, com o checksum refeito ao gravar
+= Tela do jogo: GMP (e a carteira da FOB), pontos de heroísmo e demônio, todos os membros da equipe da Mother Base (rank, habilidade, seção, moral, proficiência, bônus de atributo; botões para promover todos a S++ e moral máxima), estoques de recursos com um botão Max crafting materials, um botão para abrir todas as seções da Mother Base e os contadores da Mother Base e de estatísticas gerais; todas as outras variáveis do save estão na Árvore com os nomes de variável do próprio jogo. A criptografia e o checksum do save são refeitos ao gravar. Os saves do Ground Zeroes (mgsv_gz_save_data_gl_en0/1 em Steam\userdata\<account>\311340\remote) são descriptografados para a visualização hexadecimal, com o checksum refeito ao gravar
 
 Only what you already have is listed, up to 99 of each.
 = Só aparece o que você já tem, até 99 de cada.
@@ -36759,7 +37052,7 @@ Silver Eagles, salts and lockpicks, and the infusion levels you've picked (a kin
 = Silver Eagles, sais e gazuas, e os níveis de infusão que você escolheu (um tipo que você nunca escolheu ainda não tem entrada).
 
 Sims are listed by their file name (user00012 is Characters\\User00012.iff, which holds the Sim's own name). Change the file while the game is closed.
-= Os Sims são listados pelo nome do arquivo (user00012 é Characters\\User00012.iff, que guarda o nome do próprio Sim). Altere o arquivo com o jogo fechado.
+= Os Sims são listados pelo nome do arquivo (user00012 é Characters\User00012.iff, que guarda o nome do próprio Sim). Altere o arquivo com o jogo fechado.
 
 Sims are listed by their id; their names are in the character files. Edited parts are stored uncompressed when you save. Change the file while the game is closed.
 = Os Sims são listados pelo id; seus nomes estão nos arquivos de personagem. As partes editadas são guardadas sem compactação ao salvar. Altere o arquivo com o jogo fechado.
@@ -36807,10 +37100,10 @@ Peaceful
 # src/fmt/aot.rs (Attack on Titan)
 
 atwin0000.dat from Documents\\KoeiTecmo\\Attack on Titan\\SAVEDATA. Your funds and the quantity of every item you own; the stream cipher and word checksum are handled.
-= atwin0000.dat de Documents\\KoeiTecmo\\Attack on Titan\\SAVEDATA. Seus fundos e a quantidade de cada item que você tem; a cifra de fluxo e a soma de palavras são tratadas.
+= atwin0000.dat de Documents\KoeiTecmo\Attack on Titan\SAVEDATA. Seus fundos e a quantidade de cada item que você tem; a cifra de fluxo e a soma de palavras são tratadas.
 
 Attack on Titan2_AOT2_PK_WIN0000.dat from Documents\\KoeiTecmo\\Attack on Titan2_AOT2\\SAVEDATA (Final Battle). Regiment funds, Wings of Freedom (up to 999), your player level (up to 120) and experience, each character's Another Mode EXP (up to 472,000, with a Max button; the game ranks them up itself), the training points of each Training Field course (up to 3,000, 100 per level), the Titan Research Room's level (up to 10) and EXP (up to 33,000), the friendship points (up to 1,000) of every character you've met, every crafting material, including ones you don't own yet, by name, with a Max crafting materials button (999 each), which skills are equipped, and every gift by name, up to 999 each, including ones you don't own yet; the stream cipher and word checksum are handled. Camaraderie: the XP (up to 150) of every pair of soldiers who have it open, written for both soldiers. Base supplies (up to 999,999). Unlock all soldiers opens camaraderie for the soldiers still shown as "?".
-= Attack on Titan2_AOT2_PK_WIN0000.dat de Documents\\KoeiTecmo\\Attack on Titan2_AOT2\\SAVEDATA (Final Battle). Fundos do regimento, Wings of Freedom (até 999), seu nível de jogador (até 120) e sua experiência, a EXP (até 472.000, com botão Máx.; o jogo sobe de rank sozinho) de cada personagem no Another Mode, os pontos de treinamento de cada curso do campo de treinamento (até 3.000, 100 por nível), o nível (até 10) e a EXP (até 33.000) da sala de pesquisa de titãs, os pontos de amizade (até 1.000) de cada personagem que você conheceu, cada material de criação, inclusive os que você ainda não tem, pelo nome, com um botão Máx. materiais de criação (999 cada), quais habilidades estão equipadas e cada presente pelo nome, até 999 cada, inclusive os que você ainda não tem; a cifra de fluxo e a soma de palavras são tratadas. Camaradagem: o XP (até 150) de cada par de soldados que a tem aberta, gravado para os dois soldados. Suprimentos da base (até 999.999). Desbloquear todos os soldados abre a camaradagem dos soldados ainda exibidos como "?".
+= Attack on Titan2_AOT2_PK_WIN0000.dat de Documents\KoeiTecmo\Attack on Titan2_AOT2\SAVEDATA (Final Battle). Fundos do regimento, Wings of Freedom (até 999), seu nível de jogador (até 120) e sua experiência, a EXP (até 472.000, com botão Máx.; o jogo sobe de rank sozinho) de cada personagem no Another Mode, os pontos de treinamento de cada curso do campo de treinamento (até 3.000, 100 por nível), o nível (até 10) e a EXP (até 33.000) da sala de pesquisa de titãs, os pontos de amizade (até 1.000) de cada personagem que você conheceu, cada material de criação, inclusive os que você ainda não tem, pelo nome, com um botão Máx. materiais de criação (999 cada), quais habilidades estão equipadas e cada presente pelo nome, até 999 cada, inclusive os que você ainda não tem; a cifra de fluxo e a soma de palavras são tratadas. Camaradagem: o XP (até 150) de cada par de soldados que a tem aberta, gravado para os dois soldados. Suprimentos da base (até 999.999). Desbloquear todos os soldados abre a camaradagem dos soldados ainda exibidos como "?".
 
 Close the game first. Training points, the Research Room and friendship points only fill the bars: a level the game didn't reach itself gives none of its rewards (stats, skills, missions or conversations), so let the game level up. Every material and gift is listed; giving one you don't own a quantity adds it. Equipping skills doesn't check your SP. The stream cipher and the word checksum are written again. Camaraderie XP only fills the bar: the game pays a rank-up's rewards (Regiment Funds, Skill Points) itself, so a rank you only set here may give none. Rank 1 begins at 10 XP and the top rank at 150.
 = Feche o jogo primeiro. Pontos de treinamento, a sala de pesquisa e pontos de amizade só enchem as barras: um nível que o jogo não alcançou sozinho não dá nenhuma de suas recompensas (atributos, habilidades, missões ou conversas), então deixe o jogo subir de nível. Todos os materiais e presentes são listados; dar uma quantidade a um que você não tem o adiciona. Equipar habilidades não verifica seus SP. A cifra de fluxo e a soma de palavras são gravadas de novo. O XP de camaradagem só preenche a barra: o jogo paga por conta própria as recompensas de uma subida de rank (fundos do regimento, pontos de habilidade), então um rank apenas definido aqui pode não dar nenhuma. O rank 1 começa em 10 XP e o rank máximo em 150.
@@ -36946,9 +37239,6 @@ SAVE_<n>.DAT from AppData\\Local\\ASTLIBRA\\SAVE (or Steam\\userdata\\<account>\
 
 SaveData<n>.sav from AppData\\Local\\CyberdimensionNeptunia4GoddessesOnline\\Saved\\SaveGames. Your money, guild rank, the totals the game keeps (money earned, enemies defeated, dungeons cleared) and the time played. Close the game first.
 = SaveData<n>.sav de AppData\Local\CyberdimensionNeptunia4GoddessesOnline\Saved\SaveGames. Seu dinheiro, rank da guilda, os totais do jogo (dinheiro ganho, inimigos derrotados, masmorras concluídas) e o tempo de jogo. Feche o jogo antes.
-
-SaveFile.es3 from AppData\\LocalLow\\Nokta Games\\Supermarket Simulator (the other .es3 files there are backups). Your money, the store level and points, the upgrade and storage levels and the day. Prices, licences and boxes stay in the Tree. Close the game first.
-= SaveFile.es3 de AppData\LocalLow\Nokta Games\Supermarket Simulator (os outros .es3 são backups). Seu dinheiro, nível e pontos da loja, níveis de melhoria e de estoque e o dia. Preços, licenças e caixas ficam na Árvore. Feche o jogo antes.
 
 Shots fired
 = Tiros disparados
@@ -37632,12 +37922,12 @@ The .meow save or backup of Epic Battle Fantasy 5 (base64 text holding JSON; it 
 = O save .meow ou o backup de Epic Battle Fantasy 5 (texto base64 com JSON; ele é desempacotado e empacotado de novo para você). Ouro, pontos de habilidade, poder de invocação e o nível, a experiência, os AP e o limite de cada herói. As quantidades de itens, o equipamento e as invocações estão na Árvore. Feche o jogo primeiro.
 
 context.sav from AppData\\LocalLow\\DigixArt\\Road 96\\Saves (plain JSON). Your money, energy and karma on the road. Energy and karma are kept by the game as fractions between 0 and 1. Close the game first.
-= context.sav de AppData\\LocalLow\\DigixArt\\Road 96\\Saves (JSON simples). Seu dinheiro, sua energia e seu carma na estrada. O jogo guarda energia e carma como frações entre 0 e 1. Feche o jogo primeiro.
+= context.sav de AppData\LocalLow\DigixArt\Road 96\Saves (JSON simples). Seu dinheiro, sua energia e seu carma na estrada. O jogo guarda energia e carma como frações entre 0 e 1. Feche o jogo primeiro.
 
 # data/games: Amnesia: The Dark Descent
 
 AutoSave_*.sav and the manual saves from Documents\\Amnesia\\Main\\<profile> (plain XML text). Health, sanity, lamp oil and tinderboxes. Health, sanity and lamp oil run from 0 to 100. Close the game first.
-= AutoSave_*.sav e os saves manuais de Documents\\Amnesia\\Main\\<perfil> (texto XML simples). Saúde, sanidade, óleo da lamparina e caixas de fósforos. Saúde, sanidade e óleo da lamparina vão de 0 a 100. Feche o jogo primeiro.
+= AutoSave_*.sav e os saves manuais de Documents\Amnesia\Main\<perfil> (texto XML simples). Saúde, sanidade, óleo da lamparina e caixas de fósforos. Saúde, sanidade e óleo da lamparina vão de 0 a 100. Feche o jogo primeiro.
 
 AutoSave_<map>_<date>.sav and your manual saves
 = AutoSave_<mapa>_<data>.sav e seus saves manuais
@@ -38026,7 +38316,7 @@ justcause2saveNN.sav (NN is the slot)
 
 # data/games: Middle-earth: Shadow of War
 <user id>_ShadowOfWar.sav from Steam\\userdata\\<account>\\356190\\remote (or %LOCALAPPDATA%\\WB Games\\Shadow of War; the _1 to _5 files are the game's own backups). The game's lifetime statistics: Mirian and skill points earned, levels, quests, gear, kills of every enemy kind, how you kill, and the orcs you branded, dominated and recruited. Your current Mirian, XP, gear and orcs are not mapped yet. The save is decrypted with the user id in its file name and encrypted again with its checksum written. Close the game first and turn Steam Cloud off.
-= <user id>_ShadowOfWar.sav de Steam\\userdata\\<account>\\356190\\remote (ou %LOCALAPPDATA%\\WB Games\\Shadow of War; os arquivos _1 a _5 são os backups do próprio jogo). As estatísticas de toda a partida: Mirian e pontos de habilidade ganhos, níveis, missões, equipamentos, mortes por tipo de inimigo, como você mata e os orcs que você marcou, dominou e recrutou. Seu Mirian atual, XP, equipamentos e orcs ainda não foram mapeados. O save é descriptografado com o id de usuário do nome do arquivo e criptografado de novo com a soma de verificação recalculada. Feche o jogo antes e desative a nuvem da Steam.
+= <user id>_ShadowOfWar.sav de Steam\userdata\<account>\356190\remote (ou %LOCALAPPDATA%\WB Games\Shadow of War; os arquivos _1 a _5 são os backups do próprio jogo). As estatísticas de toda a partida: Mirian e pontos de habilidade ganhos, níveis, missões, equipamentos, mortes por tipo de inimigo, como você mata e os orcs que você marcou, dominou e recrutou. Seu Mirian atual, XP, equipamentos e orcs ainda não foram mapeados. O save é descriptografado com o id de usuário do nome do arquivo e criptografado de novo com a soma de verificação recalculada. Feche o jogo antes e desative a nuvem da Steam.
 
 Mirian earned
 = Mirian ganhos
@@ -38372,11 +38662,11 @@ Xyz Summons
 = Invocações-Xyz
 
 savegame.dat of Legacy of the Duelist (Steam\\userdata\\<account>\\601510\\remote). Your duel points and the game's statistics; the save's CRC-32 signature is written again when you save. Cards, decks and unlocks are not edited. Close the game first.
-= savegame.dat de Legacy of the Duelist (Steam\\userdata\\<account>\\601510\\remote). Seus Pontos de Duelo e as estatísticas do jogo; a assinatura CRC-32 do save é gravada novamente ao salvar. Cartas, decks e desbloqueios não são editados. Feche o jogo primeiro.
+= savegame.dat de Legacy of the Duelist (Steam\userdata\<account>\601510\remote). Seus Pontos de Duelo e as estatísticas do jogo; a assinatura CRC-32 do save é gravada novamente ao salvar. Cartas, decks e desbloqueios não são editados. Feche o jogo primeiro.
 
 # src/game_ui/simple/specs_more.rs (Voices of the Void)
 s_<name>.sav from %LOCALAPPDATA%\\VotV\\Saved\\SaveGames. Your points, food, sleep and suit battery, the moon phase and the levels of the base upgrades you have bought (an upgrade shows once it has a level). Lifetime statistics are in data.sav in the same folder. Close the game first.
-= s_<name>.sav em %LOCALAPPDATA%\\VotV\\Saved\\SaveGames. Seus pontos, comida, sono e bateria do traje, a fase da lua e os níveis das melhorias da base que você comprou (uma melhoria aparece quando tem nível). As estatísticas gerais ficam em data.sav na mesma pasta. Feche o jogo antes.
+= s_<name>.sav em %LOCALAPPDATA%\VotV\Saved\SaveGames. Seus pontos, comida, sono e bateria do traje, a fase da lua e os níveis das melhorias da base que você comprou (uma melhoria aparece quando tem nível). As estatísticas gerais ficam em data.sav na mesma pasta. Feche o jogo antes.
 
 Suit battery
 = Bateria do traje
@@ -38433,7 +38723,7 @@ Find chance
 = Chance de achado
 
 data.sav from %LOCALAPPDATA%\\VotV\\Saved\\SaveGames: the lifetime statistics shared by every save. Points, food and upgrades are in the s_<name>.sav of each save. Close the game first.
-= data.sav em %LOCALAPPDATA%\\VotV\\Saved\\SaveGames: as estatísticas gerais compartilhadas por todos os saves. Pontos, comida e melhorias ficam no s_<name>.sav de cada save. Feche o jogo antes.
+= data.sav em %LOCALAPPDATA%\VotV\Saved\SaveGames: as estatísticas gerais compartilhadas por todos os saves. Pontos, comida e melhorias ficam no s_<name>.sav de cada save. Feche o jogo antes.
 
 Total points
 = Pontos totais
@@ -38522,7 +38812,7 @@ World rules
 = Regras do mundo
 
 Sandbox.sbc from a world folder of %APPDATA%\\SpaceEngineers\\Saves\\<id>. The world's rules (inventory, assembler, refinery, welder and grinder multipliers) and the credits of each identity; ships, blocks and inventories are in the Tree and in SANDBOX_0_0_0_.sbs. Close the game first.
-= Sandbox.sbc de uma pasta de mundo de %APPDATA%\\SpaceEngineers\\Saves\\<id>. As regras do mundo (multiplicadores de inventário, montador, refinaria, solda e desmonte) e os créditos de cada identidade; naves, blocos e inventários estão na Árvore e em SANDBOX_0_0_0_.sbs. Feche o jogo antes.
+= Sandbox.sbc de uma pasta de mundo de %APPDATA%\SpaceEngineers\Saves\<id>. As regras do mundo (multiplicadores de inventário, montador, refinaria, solda e desmonte) e os créditos de cada identidade; naves, blocos e inventários estão na Árvore e em SANDBOX_0_0_0_.sbs. Feche o jogo antes.
 
 Game screen: the world's rules (inventory, assembler, refinery, welder, grinder and hacking multipliers, damage, player limit) and the credits of every identity in Sandbox.sbc
 = Tela do jogo: as regras do mundo (multiplicadores de inventário, montador, refinaria, solda, desmonte e invasão, dano, limite de jogadores) e os créditos de cada identidade em Sandbox.sbc
@@ -38538,7 +38828,7 @@ Game screen: Geralt's experience, unspent talent points, Orens and the counts of
 = Tela do jogo: a experiência de Geralt, os pontos de talento não gastos e os orens e a quantidade dos seus itens empilháveis (ingredientes, materiais, armadilhas, melhorias, virotes e adagas) por nome. O contêiner DZIP do save é descompactado e compactado de novo
 
 ManualSave_N.sav, AutoSave_N.sav or QuickSave.sav from Documents\\Witcher 2\\gamesaves. Geralt's experience, unspent talent points and Orens. The save is unpacked and packed again when you save. Close the game first.
-= ManualSave_N.sav, AutoSave_N.sav ou QuickSave.sav em Documents\\Witcher 2\\gamesaves. A experiência de Geralt, os pontos de talento não gastos e os orens. O save é descompactado e compactado de novo ao salvar. Feche o jogo antes.
+= ManualSave_N.sav, AutoSave_N.sav ou QuickSave.sav em Documents\Witcher 2\gamesaves. A experiência de Geralt, os pontos de talento não gastos e os orens. O save é descompactado e compactado de novo ao salvar. Feche o jogo antes.
 
 Orens
 = Orens
@@ -38549,7 +38839,7 @@ Orens
 = <id> <nome>.savegame (a versão da Microsoft Store guarda MobileObjects.save em uma pasta)
 
 A .savegame from Saved Games\\Pillars of Eternity (a zip; its MobileObjects.save is edited and the rest is kept), or the MobileObjects.save of the Microsoft Store version. Money, camping supplies, the difficulty, each party member's experience, attributes and skills, and the size of every stack you carry or keep in the stash. Skills count the skill points spent on them. Levels go up in the game once the experience is there. Everything else is in the Tree. Close the game first.
-= Um .savegame de Saved Games\\Pillars of Eternity (um zip; o MobileObjects.save dele é editado e o resto é mantido), ou o MobileObjects.save da versão da Microsoft Store. Dinheiro, suprimentos de acampamento, a dificuldade, a experiência, os atributos e as perícias de cada membro do grupo, e o tamanho de cada pilha que você carrega ou guarda no baú. As perícias contam os pontos de perícia gastos nelas. Os níveis sobem no jogo quando a experiência é suficiente. Todo o resto está na Árvore. Feche o jogo primeiro.
+= Um .savegame de Saved Games\Pillars of Eternity (um zip; o MobileObjects.save dele é editado e o resto é mantido), ou o MobileObjects.save da versão da Microsoft Store. Dinheiro, suprimentos de acampamento, a dificuldade, a experiência, os atributos e as perícias de cada membro do grupo, e o tamanho de cada pilha que você carrega ou guarda no baú. As perícias contam os pontos de perícia gastos nelas. Os níveis sobem no jogo quando a experiência é suficiente. Todo o resto está na Árvore. Feche o jogo primeiro.
 
 Game screen: money, camping supplies, the difficulty, each party member's experience, attributes, skills and unspent skill points, and the size of every stack in the inventory, stash and ingredients. The .savegame zip is opened and its object list edited in place; the rest is kept
 = Tela do jogo: dinheiro, suprimentos de acampamento, a dificuldade, a experiência, os atributos, as perícias e os pontos de perícia não gastos de cada membro do grupo, e o tamanho de cada pilha do inventário, do baú e dos ingredientes. O zip .savegame é aberto e sua lista de objetos editada no lugar; o resto é mantido
@@ -42808,7 +43098,7 @@ The name and house the game uses. The game's save list shows a separate copy of 
 = O nome e a casa que o jogo usa. A lista de saves do jogo mostra uma cópia separada deles.
 
 saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
-= saveN.hg de %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) com o mf_saveN.hg ao lado, que é ajustado para combinar. Unidades, nanitos e mercúrio, e cada inventário do exotraje, naves, multiferramentas, cargueiro e contêineres: quantidades, matérias-primas adicionadas a espaços livres, materiais de criação no máximo, e tecnologia reparada e recarregada. Feche o jogo primeiro.
+= saveN.hg de %APPDATA%\HelloGames\NMS\st_<id> (Steam) com o mf_saveN.hg ao lado, que é ajustado para combinar. Unidades, nanitos e mercúrio, e cada inventário do exotraje, naves, multiferramentas, cargueiro e contêineres: quantidades, matérias-primas adicionadas a espaços livres, materiais de criação no máximo, e tecnologia reparada e recarregada. Feche o jogo primeiro.
 
 # Palworld world screen
 
@@ -43487,7 +43777,7 @@ Game screen: money (both copies), health, armor and the ammo of each weapon held
 = Tela do jogo: dinheiro (as duas cópias), saúde, colete e a munição de cada arma que você carrega, com as principais estatísticas exibidas (progresso, missões, dias, mortes, prisões, saltos acrobáticos)
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
-= SGTA4nn em Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (versões antigas: a pasta savegames). Dinheiro (as duas cópias), saúde, colete e a munição de cada arma que você carrega; as estatísticas (progresso, missões, dias, mortes, prisões, saltos acrobáticos) podem ser editadas. Se o Rockstar Games Launcher mantiver saves na nuvem, ele pode colocar a própria cópia de volta.
+= SGTA4nn em Documents\Rockstar Games\GTA IV\Profiles\<id> (versões antigas: a pasta savegames). Dinheiro (as duas cópias), saúde, colete e a munição de cada arma que você carrega; as estatísticas (progresso, missões, dias, mortes, prisões, saltos acrobáticos) podem ser editadas. Se o Rockstar Games Launcher mantiver saves na nuvem, ele pode colocar a própria cópia de volta.
 
 Close the game first. Money is kept twice (the amount and the figure on screen); both are set.
 = Feche o jogo primeiro. O dinheiro fica guardado duas vezes (o valor e o número na tela); os dois são alterados.
@@ -45244,7 +45534,7 @@ New systems
 # src/game_ui/stellaris.rs
 
 ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
-= ArchiveSaveFile.<n>.sav de b1\\Saved\\SaveGames\\<ID da Steam>. Vontade, centelhas, nível, experiência, tempo de jogo, quantidades de itens e os espíritos, curiosidades, cabaças e vasos que você ainda não tem; a soma de verificação do arquivo é reescrita ao salvar. Feche o jogo antes e guarde o backup. Subir o nível não adiciona centelhas nem experiência. A reserva de uma pílula repõe a quantidade quando você descansa num santuário.
+= ArchiveSaveFile.<n>.sav de b1\Saved\SaveGames\<ID da Steam>. Vontade, centelhas, nível, experiência, tempo de jogo, quantidades de itens e os espíritos, curiosidades, cabaças e vasos que você ainda não tem; a soma de verificação do arquivo é reescrita ao salvar. Feche o jogo antes e guarde o backup. Subir o nível não adiciona centelhas nem experiência. A reserva de uma pílula repõe a quantidade quando você descansa num santuário.
 
 Game screen: Will, Sparks, level, experience, play time, item counts with names, and spirits, curios, gourds and vessels you can add, from ArchiveSaveFile.<n>.sav
 = Tela do jogo: vontade, centelhas, nível, experiência, tempo de jogo, quantidades de itens com nomes e espíritos, curiosidades, cabaças e vasos que você pode adicionar, de ArchiveSaveFile.<n>.sav
@@ -45796,7 +46086,7 @@ savegame.das (and <number>.das auto saves)
 = savegame.das (e os saves automáticos <número>.das)
 
 Save files (.fsav) from Documents\\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The file's two gzip blocks and header are rewritten when you save. Close the game first and keep the backup. Changing experience may not give the points a level-up gives.
-= Arquivos de save (.fsav) de Documents\\GreedFall. Ouro, experiência, níveis de atributos e pontos de habilidade do herói e de cada companheiro, e os tamanhos das pilhas dos inventários do grupo e do herói. Os dois blocos gzip e o cabeçalho do arquivo são reescritos ao salvar. Feche o jogo antes e guarde o backup. Mudar a experiência pode não dar os pontos de um aumento de nível.
+= Arquivos de save (.fsav) de Documents\GreedFall. Ouro, experiência, níveis de atributos e pontos de habilidade do herói e de cada companheiro, e os tamanhos das pilhas dos inventários do grupo e do herói. Os dois blocos gzip e o cabeçalho do arquivo são reescritos ao salvar. Feche o jogo antes e guarde o backup. Mudar a experiência pode não dar os pontos de um aumento de nível.
 
 Aphra
 = Aphra
@@ -49116,14 +49406,11 @@ Shepard, resources and the squad from player.sav. Paragon and Renegade live in s
 Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
 = Níveis da árvore de habilidades (todas as cópias do save são alteradas juntas). O jogo pode recalcular um nível pelos pontos ganhos naquela árvore.
 
-Terra tokens, terraformation levels, your gauges, the game settings and the raw materials in your backpack. Every item takes one backpack slot, so a material count can't go past the free slots. Close the game before saving.
-= Fichas Terra, níveis de terraformação, seus medidores, as configurações do jogo e as matérias-primas na sua mochila. Cada item ocupa um espaço da mochila, então a quantidade de um material não pode passar dos espaços livres. Feche o jogo antes de salvar.
-
 The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
 = As configurações do jogo e suas civilizações. Cada civilização pode passar para um jogador humano ou para a IA, e é possível mudar de quem é o turno (como em partidas hotseat e do Play Your Damn Turn). Ouro, fé e o mapa ficam na parte compactada do save, que não está mapeada.
 
 Variables are named by the hash of their Lua name; the few the Player screen uses are named. The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
-= As variáveis têm o nome do hash do nome Lua; as poucas que a tela Jogador usa têm nome. O MD5 e a criptografia do save são refeitos ao salvar. Desative o Steam Cloud antes e edite o arquivo que o jogo lê (em 311340\\remote na versão de PC), não só a cópia de backup.
+= As variáveis têm o nome do hash do nome Lua; as poucas que a tela Jogador usa têm nome. O MD5 e a criptografia do save são refeitos ao salvar. Desative o Steam Cloud antes e edite o arquivo que o jogo lê (em 311340\remote na versão de PC), não só a cópia de backup.
 
 XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources, Yggdrasil's dew, health and rage, the level of each piece of equipment, and new pieces to add (campaign saves).
 = XP de Kratos, Atreus e Freya, prata e as outras moedas, recursos, orvalho de Yggdrasil, vida e fúria, o nível de cada peça de equipamento e peças novas para adicionar (saves de campanha).
@@ -49455,7 +49742,7 @@ Unlocking everything at once can skip content you later find missing, and some g
 = Desbloquear tudo de uma vez pode pular conteúdo que fará falta depois, e alguns jogos ligam conquistas da plataforma a essas marcações.
 
 Vampire Survivors save ({0} build): the checksum is worked out again when you save. The game reads the copy in Steam\\userdata\\<account>\\1794680\\remote; close the game (and let Steam Cloud finish) before editing.
-= Save de Vampire Survivors (versão {0}): a soma de verificação é recalculada ao salvar. O jogo lê a cópia em Steam\\userdata\\<account>\\1794680\\remote; feche o jogo (e deixe o Steam Cloud terminar) antes de editar.
+= Save de Vampire Survivors (versão {0}): a soma de verificação é recalculada ao salvar. O jogo lê a cópia em Steam\userdata\<account>\1794680\remote; feche o jogo (e deixe o Steam Cloud terminar) antes de editar.
 
 Very large amounts can overflow the game's own limit and wrap around to a negative number. Stay under the game's in-game cap (often 999,999,999) to be safe.
 = Quantias muito grandes podem estourar o limite do jogo e virar um número negativo. Por segurança, fique abaixo do teto do jogo (muitas vezes 999.999.999).
@@ -49470,7 +49757,7 @@ Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta
 = Só os recursos da Arca e os níveis dos Tecnossacerdotes são mostrados; o resto do Meta.sav é mantido como estava. SaveState.sav (a soma de verificação deste arquivo) é atualizado ao salvar.
 
 This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools › Decrypt with password.
-= Parece um save de DOOM Eternal, mas nenhuma conta Steam neste computador o abre. Mantenha o nome do arquivo e abra-o da pasta dele (Steam\\userdata\\<account>\\782330\\remote), ou digite seu Steam ID (17 dígitos) em Ferramentas › Descriptografar com senha.
+= Parece um save de DOOM Eternal, mas nenhuma conta Steam neste computador o abre. Mantenha o nome do arquivo e abra-o da pasta dele (Steam\userdata\<account>\782330\remote), ou digite seu Steam ID (17 dígitos) em Ferramentas › Descriptografar com senha.
 
 # RPG Maker and Ren'Py
 
@@ -51016,7 +51303,7 @@ Main character
 = Personagem principal
 
 A decrypted PS4 save, or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Close the game first, and keep an edited save off a PlayStation Network profile you play online with.
-= Um save de PS4 descriptografado ou um save do shadPS4 em shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Ecos, atributos, níveis das armas, itens e materiais. Feche o jogo antes e não use um save editado em um perfil da PlayStation Network com o qual você joga online.
+= Um save de PS4 descriptografado ou um save do shadPS4 em shadPS4\user\savedata\1\<CUSA id>\SPRJ0005. Ecos, atributos, níveis das armas, itens e materiais. Feche o jogo antes e não use um save editado em um perfil da PlayStation Network com o qual você joga online.
 
 An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.
 = Um arquivo .sav de emulador. Moedas, pontos, comandantes, mapas, ranks da campanha e recordes do War Room do save mais recente.
@@ -51295,7 +51582,7 @@ The Wario Hop
 = The Wario Hop
 
 The emulator's save folder: Mesen keeps <ROM name>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
-= A pasta de saves do emulador: o Mesen guarda <nome da ROM>.sav em Saves\\, o FCEUX em sav\\, o RetroArch em saves\\
+= A pasta de saves do emulador: o Mesen guarda <nome da ROM>.sav em Saves\, o FCEUX em sav\, o RetroArch em saves\
 
 Thefts
 = Roubos
@@ -51454,7 +51741,7 @@ Slot 3: items and magic
 = Slot 3: itens e magia
 
 The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
-= A pasta de saves do emulador: o BlastEm guarda em uma pasta própria do jogo, o Kega Fusion ao lado da ROM ou na pasta de RAM com bateria, o RetroArch em saves\\
+= A pasta de saves do emulador: o BlastEm guarda em uma pasta própria do jogo, o Kega Fusion ao lado da ROM ou na pasta de RAM com bateria, o RetroArch em saves\
 
 This amount has to be a multiple of 10.
 = Este valor precisa ser múltiplo de 10.

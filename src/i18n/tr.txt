@@ -2515,10 +2515,321 @@ Familiar experience
 = Yoldaş deneyimi
 
 TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experience, the health, aura and sand upgrades you found, your items and gear, and what your orbs have learned. Close the game first.
-= Saved Games\\Timespinner\\Timespinner\\AllPlayers içindeki TSSave.sav. Para, deneyim, bulduğun can, aura ve kum yükseltmeleri, eşyaların ve ekipmanın ve kürelerinin deneyimi. Önce oyunu kapat.
+= Saved Games\Timespinner\Timespinner\AllPlayers içindeki TSSave.sav. Para, deneyim, bulduğun can, aura ve kum yükseltmeleri, eşyaların ve ekipmanın ve kürelerinin deneyimi. Önce oyunu kapat.
 
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Bir şeyi işaretleyip kaydet; artık Lunais'te olur. Yalnızca henüz sende olmayanlar listelenir; büyü veya yüzük için önce küresi gerekir. Eşyalar ve ekipman bir adetle başlar. Anahtar kartları ve hikâye eşyaları listede yoktur.
+
+# src/game_ui/workshop.rs
+
+A save .json from AppData\\LocalLow\\Untitled Studio\\Tavern Master. Gold, quest points, the tavern's name, your staff and guards, and the barrels and crates. Close the game first.
+= AppData\LocalLow\Untitled Studio\Tavern Master içindeki bir .json kaydı. Altın, görev puanları, meyhanenin adı, çalışanların ve muhafızların, fıçılar ve kasalar. Önce oyunu kapat.
+
+AI racing
+= Yapay zekâ yarışları
+
+Adds every weapon and outfit recipe you don't have yet.
+= Eksik olan tüm silah ve kıyafet tariflerini ekler.
+
+Baseball bat
+= Beyzbol sopası
+
+Better repair chance
+= Daha yüksek onarım şansı
+
+Bigger hammer
+= Daha büyük balyoz
+
+Bought for the store
+= Mağaza için alınanlar
+
+Boxes to open
+= Açılacak kutular
+
+Bricklayer
+= Duvarcı
+
+Build enough storage rooms for what you add. While storage is over its limit, new finds can't be collected.
+= Eklediklerin için yeterince depo kur. Depo sınırı aşıldığında yeni bulunanlar toplanamaz.
+
+Car
+= Araba
+
+Car lifts
+= Araç liftleri
+
+Checkouts done
+= Kasa işlemleri
+
+Clean and fix every part
+= Tüm parçaları temizle ve onar
+
+Cleaning
+= Temizlik
+
+Closed
+= Kapalı
+
+Collect
+= Topla
+
+Collect every upgrade
+= Tüm yükseltmeleri topla
+
+Compression tester
+= Kompresyon test cihazı
+
+Crafting still needs the junk and the right workshop level.
+= Üretim için yine hurda ve uygun atölye seviyesi gerekir.
+
+Crate
+= Kasa
+
+Demolition
+= Yıkım
+
+Design
+= Tasarım
+
+Designer
+= Tasarımcı
+
+Dirt cleaned
+= Temizlenen kir
+
+Dweller
+= Sakin
+
+Dwellers' weapons and outfits
+= Sakinlerin silah ve kıyafetleri
+
+Electronic multimeter
+= Elektronik multimetre
+
+Every part and panel goes to 100%, stuck bolts come loose and the fluids are fresh and full.
+= Tüm parça ve paneller %100 olur, sıkışmış cıvatalar gevşer, sıvılar yenilenip dolar.
+
+Every part in your PCs and your inventory works again and is free of dust. Customers' broken parts are left for the job.
+= Bilgisayarlarındaki ve envanterindeki tüm parçalar yeniden çalışır ve tozdan arınır. Müşterilerin bozuk parçaları iş için olduğu gibi kalır.
+
+Every part in your inventory goes to 100%.
+= Envanterindeki tüm parçalar %100 olur.
+
+Fast hands
+= Hızlı eller
+
+Faster bolts
+= Daha hızlı cıvata
+
+Faster examining
+= Daha hızlı inceleme
+
+Faster orders
+= Daha hızlı siparişler
+
+Faster part removal
+= Daha hızlı parça sökme
+
+Faster walking
+= Daha hızlı yürüme
+
+Fill every barrel and crate
+= Tüm fıçı ve kasaları doldur
+
+Fills each barrel and crate you own to what it holds.
+= Sahip olduğun her fıçı ve kasayı kapasitesine kadar doldurur.
+
+Fitter
+= Montajcı
+
+Fixer
+= Tamirci
+
+Fuel pressure tester
+= Yakıt basınç test cihazı
+
+Garage
+= Garaj
+
+Garage upgrades
+= Garaj yükseltmeleri
+
+Good sense
+= Sağduyu
+
+Guards
+= Muhafızlar
+
+Haggling
+= Pazarlık
+
+Handyman
+= Usta
+
+Higher payment
+= Daha yüksek ücret
+
+Larvae and eggs
+= Larvalar ve yumurtalar
+
+Late fee
+= Gecikme ücreti
+
+Litter picked up
+= Toplanan çöp
+
+Long reach
+= Uzun erişim
+
+Marks every upgrade hidden on the maps as collected.
+= Haritalarda gizli tüm yükseltmeleri toplanmış olarak işaretler.
+
+Marks every watchtower as found, which uncovers the map around it.
+= Tüm gözetleme kulelerini bulunmuş olarak işaretler ve çevrelerindeki haritayı açar.
+
+Max every perk
+= Tüm avantajları en üste çıkar
+
+Mileage
+= Kilometre
+
+Mother-in-law's eye
+= Kaynana gözü
+
+Mr. Handy boxes
+= Mr. Handy kutuları
+
+Number plate (front)
+= Plaka (ön)
+
+Number plate (rear)
+= Plaka (arka)
+
+OBD scanner
+= OBD tarayıcı
+
+Online orders done
+= Tamamlanan çevrimiçi siparişler
+
+Online orders failed
+= Başarısız çevrimiçi siparişler
+
+Open every garage
+= Tüm garajları aç
+
+Opens the garage of every map that has one.
+= Garajı olan her haritadaki garajı açar.
+
+Paint more
+= Daha çok boya
+
+Painting base
+= Boya temeli
+
+Parking
+= Otopark
+
+Plasterer
+= Sıvacı
+
+PlayerProgress.dat from Empyrean\\House Flipper Game\\Profiles\\Profile N in AppData\\LocalLow. Money, perks and the statistics. Close the game first.
+= AppData\LocalLow içindeki Empyrean\House Flipper Game\Profiles\Profile N klasöründen PlayerProgress.dat. Para, avantajlar ve istatistikler. Önce oyunu kapat.
+
+Quick
+= Hızlı
+
+Raises every perk to its third and last step.
+= Her avantajı üçüncü ve son basamağa çıkarır.
+
+Raises every skill to that person's own limit, and their mood to 100.
+= Her beceriyi kişinin kendi sınırına, moralini de 100'e çıkarır.
+
+Rent
+= Kira
+
+Reveal
+= Göster
+
+Reveal every watchtower
+= Tüm gözetleme kulelerini göster
+
+SaveFile.es3 from AppData\\LocalLow\\Nokta Games\\Supermarket Simulator (the other .es3 files there are backups). Your money, the store level and points, store upgrades and helpers, unpaid bills and the day. Close the game first.
+= AppData\LocalLow\Nokta Games\Supermarket Simulator içindeki SaveFile.es3 (diğer .es3 dosyaları yedektir). Paran, mağaza seviyesi ve puanları, mağaza yükseltmeleri ve yardımcılar, ödenmemiş faturalar ve gün. Önce oyunu kapat.
+
+Shop
+= Mağaza
+
+Shop name
+= Mağaza adı
+
+Staff (beach tavern)
+= Çalışanlar (sahil meyhanesi)
+
+Staff (winter tavern)
+= Çalışanlar (kış meyhanesi)
+
+Storage room
+= Depo
+
+Strong back
+= Güçlü sırt
+
+Tablet
+= Tablet
+
+Terra tokens, terraformation levels, your gauges, the game settings, your blueprints and the items in your backpack. Every item takes one backpack slot, so a count can't go past the free slots. Close the game before saving.
+= Terra jetonları, dünyalaştırma seviyeleri, göstergelerin, oyun ayarları, planların ve sırt çantandaki eşyalar. Her eşya bir göz kaplar, bu yüzden sayı boş gözleri aşamaz. Kaydetmeden önce oyunu kapat.
+
+Test path
+= Test pisti
+
+The new piece takes the place of the old one, which doesn't go back to storage.
+= Yeni parça eskisinin yerini alır, eskisi depoya dönmez.
+
+There is nothing left to change.
+= Değiştirilecek bir şey kalmadı.
+
+Tiler
+= Fayansçı
+
+Train the whole staff
+= Tüm çalışanları eğit
+
+Tyre tread gauge
+= Lastik diş ölçer
+
+Unlocks the blueprints on this list, as if you had found a microchip for each.
+= Bu listedeki planları, her biri için bir mikroçip bulmuşsun gibi açar.
+
+Unpaid bills
+= Ödenmemiş faturalar
+
+Unpaid rent
+= Ödenmemiş kira
+
+Utility bill
+= Fatura giderleri
+
+Vegetable stall
+= Sebze tezgâhı
+
+Watchtowers
+= Gözetleme kuleleri
+
+Windows cleaned
+= Silinen camlar
+
+career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one).
+= Bir kariyer kaydının en yeni otomatik kayıt klasöründeki career/playerAttributes.json (oyun dönüşümlü otomatik kayıtların en yenisini yükler, onu düzenle).
+
+upgrades.dat from a profile folder (profile0 …) of the game's Saves folder: the garage and skill upgrades. Money and level are in GlobalData.dat beside it. Close the game first.
+= Oyunun Saves klasöründeki bir profil klasöründen (profile0 …) upgrades.dat: garaj ve beceri yükseltmeleri. Para ve seviye yanındaki GlobalData.dat dosyasında. Önce oyunu kapat.
+
+{0} (customer's)
+= {0} (müşterinin)
+
+{0} held
+= {0} adet var
 
 # src/game_ui/minecraft_dungeons.rs
 
@@ -2840,13 +3151,13 @@ Gear you add early lets you into places the story opens later. Shop upgrades are
 = Erken eklediğin ekipman, hikâyenin sonra açtığı yerlere girmeni sağlar. Mağaza yükseltmeleri oyunda parçalarla satın alınır.
 
 SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first.
-= %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger içindeki SaveGame.txt (her karakter karıştırılmıştır; çözülür ve yeniden karıştırılır). Her kayıt yuvasının Zaman Parçaları, ekipmanı, oyun süresi, ölümleri ve Yeni Oyun+ sayısı. Önce oyunu kapat.
+= %USERPROFILE%\AppData\LocalLow\Sabotage Studio\The Messenger içindeki SaveGame.txt (her karakter karıştırılmıştır; çözülür ve yeniden karıştırılır). Her kayıt yuvasının Zaman Parçaları, ekipmanı, oyun süresi, ölümleri ve Yeni Oyun+ sayısı. Önce oyunu kapat.
 
 Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you
 = Oyun ekranı: her kayıt yuvasının Zaman Parçaları, ekipmanı, oyun süresi, ölümleri ve Yeni Oyun+ sayısı. Karıştırılmış metin senin için çözülür ve yeniden karıştırılır
 
 GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.
-= AppData\\LocalLow\\Contingent99\\Wizard of Legend içindeki GameData.gd (.NET BinaryFormatter, yerinde okunur ve yazılır). Kaos taşları, oyun süresi, kıyafetler, arkana ve kalıntılar. Önce oyunu kapat.
+= AppData\LocalLow\Contingent99\Wizard of Legend içindeki GameData.gd (.NET BinaryFormatter, yerinde okunur ve yazılır). Kaos taşları, oyun süresi, kıyafetler, arkana ve kalıntılar. Önce oyunu kapat.
 
 Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock. .NET BinaryFormatter, read and written in place
 = Oyun ekranı: kaos taşları, oyun süresi, kıyafetler ve açılacak tüm arkana, imza ve kalıntılar. .NET BinaryFormatter, yerinde okunur ve yazılır
@@ -7528,7 +7839,7 @@ Talent
 = Yetenek
 
 Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules. Close the game first.
-= Player.rc2dat, AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, yerinde değiştirilir). Altın, cevher ve eter, şimdiki varis ve ev kuralları. Önce oyunu kapatın.
+= Player.rc2dat, AppData\LocalLow\Cellar Door Games\Rogue Legacy 2\Saves (.NET BinaryFormatter, yerinde değiştirilir). Altın, cevher ve eter, şimdiki varis ve ev kuralları. Önce oyunu kapatın.
 
 # src/formats.rs
 
@@ -12232,9 +12543,6 @@ Back up this save first…
 Backpack
 = Sırt çantası
 
-Backpack materials
-= Sırt çantası malzemeleri
-
 Backstabbing
 = Sırtından Bıçaklama
 
@@ -13133,15 +13441,6 @@ Courage
 
 Crabs collected
 = Toplanan yengeçler
-
-Crafted outfits
-= Üretilen kıyafetler
-
-Crafted themes
-= Üretilen temalar
-
-Crafted weapons
-= Üretilen silahlar
 
 Crafting
 = Üretim
@@ -16127,9 +16426,6 @@ Moves, dream nail and travel
 
 Moxie XP
 = Moxie XP
-
-Mr. Handy
-= Mr. Handy
 
 Mr. Vile game
 = Mr. Vile oyunu
@@ -19771,9 +20067,6 @@ Zw Schwerter
 
 Zwergennase
 = Zwergennase
-
-career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one). Each branch (the career's skill lines) keeps its own value, shown in the Tree tab.
-= Bir kariyer kayıt slotunun en yeni otomatik kayıt klasöründeki career/playerAttributes.json (oyun dönüşümlü otomatik kayıtlarından en yenisini yükler, bu yüzden onu düzenleyin). Her dal (kariyerin yetenek hatları) kendi değerini tutar; Ağaç sekmesinde gösterilir.
 
 carried
 = taşınan
@@ -36938,9 +37231,6 @@ SAVE_<n>.DAT from AppData\\Local\\ASTLIBRA\\SAVE (or Steam\\userdata\\<account>\
 SaveData<n>.sav from AppData\\Local\\CyberdimensionNeptunia4GoddessesOnline\\Saved\\SaveGames. Your money, guild rank, the totals the game keeps (money earned, enemies defeated, dungeons cleared) and the time played. Close the game first.
 = AppData\Local\CyberdimensionNeptunia4GoddessesOnline\Saved\SaveGames içinden SaveData<n>.sav. Paranız, lonca rütbeniz, oyunun tuttuğu toplamlar (kazanılan para, yenilen düşmanlar, tamamlanan zindanlar) ve oynama süresi. Önce oyunu kapatın.
 
-SaveFile.es3 from AppData\\LocalLow\\Nokta Games\\Supermarket Simulator (the other .es3 files there are backups). Your money, the store level and points, the upgrade and storage levels and the day. Prices, licences and boxes stay in the Tree. Close the game first.
-= AppData\LocalLow\Nokta Games\Supermarket Simulator içinden SaveFile.es3 (oradaki diğer .es3 dosyaları yedeklerdir). Paranız, mağaza seviyesi ve puanları, yükseltme ve depolama seviyeleri ve gün. Fiyatlar, lisanslar ve kutular Ağaç'ta kalır. Önce oyunu kapatın.
-
 Shots fired
 = Atılan atışlar
 
@@ -42806,7 +43096,7 @@ The name and house the game uses. The game's save list shows a separate copy of 
 = Oyunun kullandığı ad ve bina. Oyunun kayıt listesi bunların ayrı bir kopyasını gösterir.
 
 saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
-= %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) içindeki saveN.hg ve yanındaki, ona uyacak şekilde güncellenen mf_saveN.hg. Units, nanit ve cıva ile Exosuit, yıldız gemileri, çoklu aletler, yük gemisi ve depolama konteynerlerinin her envanteri: miktarlar, boş yuvalara ham madde ekleme, en fazla üretim malzemesi, teknoloji onarma ve şarj etme. Önce oyunu kapatın.
+= %APPDATA%\HelloGames\NMS\st_<id> (Steam) içindeki saveN.hg ve yanındaki, ona uyacak şekilde güncellenen mf_saveN.hg. Units, nanit ve cıva ile Exosuit, yıldız gemileri, çoklu aletler, yük gemisi ve depolama konteynerlerinin her envanteri: miktarlar, boş yuvalara ham madde ekleme, en fazla üretim malzemesi, teknoloji onarma ve şarj etme. Önce oyunu kapatın.
 
 # Palworld world screen
 
@@ -43485,7 +43775,7 @@ Game screen: money (both copies), health, armor and the ammo of each weapon held
 = Oyun ekranı: para (iki kopya), sağlık, zırh ve taşınan her silahın cephanesi, ana istatistikler (ilerleme, görevler, günler, öldürmeler, tutuklanmalar, akrobasi atlayışları) gösterilir
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
-= Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> içindeki SGTA4nn (eski sürümler: savegames klasörü). Para (iki kopya), sağlık, zırh ve taşınan her silahın cephanesi; istatistikler (ilerleme, görevler, günler, öldürmeler, tutuklanmalar, akrobasi atlayışları) düzenlenebilir. Rockstar Games Launcher bulut kayıtları tutuyorsa kendi kopyasını geri koyabilir.
+= Documents\Rockstar Games\GTA IV\Profiles\<id> içindeki SGTA4nn (eski sürümler: savegames klasörü). Para (iki kopya), sağlık, zırh ve taşınan her silahın cephanesi; istatistikler (ilerleme, görevler, günler, öldürmeler, tutuklanmalar, akrobasi atlayışları) düzenlenebilir. Rockstar Games Launcher bulut kayıtları tutuyorsa kendi kopyasını geri koyabilir.
 
 Close the game first. Money is kept twice (the amount and the figure on screen); both are set.
 = Önce oyunu kapatın. Para iki kez tutulur (miktar ve ekrandaki rakam); ikisi de ayarlanır.
@@ -45242,7 +45532,7 @@ New systems
 # src/game_ui/stellaris.rs
 
 ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
-= b1\\Saved\\SaveGames\\<Steam kimliği> içindeki ArchiveSaveFile.<n>.sav. İrade, kıvılcımlar, seviye, deneyim, oynama süresi, eşya sayıları ve henüz sahip olmadığın ruhlar, nadide eşyalar, su kabakları ve kaplar; kaydederken dosyanın sağlama toplamı yeniden yazılır. Önce oyunu kapat ve yedeği sakla. Seviyeyi yükseltmek kendiliğinden kıvılcım ya da deneyim eklemez. Bir hapın yedek stoğu, bir tapınakta dinlendiğinde sayısını doldurur.
+= b1\Saved\SaveGames\<Steam kimliği> içindeki ArchiveSaveFile.<n>.sav. İrade, kıvılcımlar, seviye, deneyim, oynama süresi, eşya sayıları ve henüz sahip olmadığın ruhlar, nadide eşyalar, su kabakları ve kaplar; kaydederken dosyanın sağlama toplamı yeniden yazılır. Önce oyunu kapat ve yedeği sakla. Seviyeyi yükseltmek kendiliğinden kıvılcım ya da deneyim eklemez. Bir hapın yedek stoğu, bir tapınakta dinlendiğinde sayısını doldurur.
 
 Game screen: Will, Sparks, level, experience, play time, item counts with names, and spirits, curios, gourds and vessels you can add, from ArchiveSaveFile.<n>.sav
 = Oyun ekranı: ArchiveSaveFile.<n>.sav dosyasından irade, kıvılcımlar, seviye, deneyim, oynama süresi, adlarıyla eşya sayıları ve eklenebilen ruhlar, nadide eşyalar, su kabakları ve kaplar
@@ -45794,7 +46084,7 @@ savegame.das (and <number>.das auto saves)
 = savegame.das (ve <numara>.das otomatik kayıtları)
 
 Save files (.fsav) from Documents\\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The file's two gzip blocks and header are rewritten when you save. Close the game first and keep the backup. Changing experience may not give the points a level-up gives.
-= Documents\\GreedFall klasöründeki kayıt dosyaları (.fsav). Kahramanın ve her yoldaşın altını, deneyimi, nitelik seviyeleri ve beceri puanları ile grup ve kahraman envanterlerindeki yığın boyutları. Dosyanın iki gzip bloğu ve başlığı kaydederken yeniden yazılır. Önce oyunu kapatın ve yedeği saklayın. Deneyimi değiştirmek seviye atlamanın verdiği puanları vermeyebilir.
+= Documents\GreedFall klasöründeki kayıt dosyaları (.fsav). Kahramanın ve her yoldaşın altını, deneyimi, nitelik seviyeleri ve beceri puanları ile grup ve kahraman envanterlerindeki yığın boyutları. Dosyanın iki gzip bloğu ve başlığı kaydederken yeniden yazılır. Önce oyunu kapatın ve yedeği saklayın. Deneyimi değiştirmek seviye atlamanın verdiği puanları vermeyebilir.
 
 Aphra
 = Aphra
@@ -49114,14 +49404,11 @@ Shepard, resources and the squad from player.sav. Paragon and Renegade live in s
 Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
 = Beceri ağacı seviyeleri (kaydın tuttuğu tüm kopyalar birlikte değiştirilir). Oyun, o ağaçta kazanılan puanlardan bir seviyeyi yeniden hesaplayabilir.
 
-Terra tokens, terraformation levels, your gauges, the game settings and the raw materials in your backpack. Every item takes one backpack slot, so a material count can't go past the free slots. Close the game before saving.
-= Terra jetonları, dünyalaştırma seviyeleri, göstergeleriniz, oyun ayarları ve sırt çantanızdaki ham maddeler. Her eşya bir çanta yuvası kaplar, bu yüzden malzeme sayısı boş yuvaları aşamaz. Kaydetmeden önce oyunu kapatın.
-
 The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
 = Oyunun ayarları ve uygarlıkları. Her uygarlık bir insan oyuncuya veya yapay zekâya devredilebilir ve sıranın kimde olduğu değiştirilebilir (hotseat ve Play Your Damn Turn oyunlarındaki gibi). Altın, inanç ve harita kaydın henüz çözülmemiş sıkıştırılmış bölümündedir.
 
 Variables are named by the hash of their Lua name; the few the Player screen uses are named. The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
-= Değişkenler Lua adlarının karmasıyla adlandırılır; yalnızca Oyuncu ekranının kullandığı birkaçının adı vardır. Kaydın MD5’i ve şifrelemesi kaydederken yeniden yapılır. Önce Steam Cloud’u kapatın ve yalnızca yedek kopyayı değil, oyunun okuduğu dosyayı düzenleyin (PC sürümünde 311340\\remote içinde).
+= Değişkenler Lua adlarının karmasıyla adlandırılır; yalnızca Oyuncu ekranının kullandığı birkaçının adı vardır. Kaydın MD5’i ve şifrelemesi kaydederken yeniden yapılır. Önce Steam Cloud’u kapatın ve yalnızca yedek kopyayı değil, oyunun okuduğu dosyayı düzenleyin (PC sürümünde 311340\remote içinde).
 
 XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources, Yggdrasil's dew, health and rage, the level of each piece of equipment, and new pieces to add (campaign saves).
 = Kratos, Atreus ve Freya’nın XP’si, hacksilver ve diğer para birimleri, kaynaklar, Yggdrasil çiyi, sağlık ve öfke, her ekipman parçasının seviyesi ve eklenecek yeni parçalar (ana oyun kayıtları).
@@ -49453,7 +49740,7 @@ Unlocking everything at once can skip content you later find missing, and some g
 = Her şeyi bir anda açmak, sonradan eksikliğini duyacağınız içeriği atlayabilir; bazı oyunlar platform başarımlarını bu bayraklara bağlar.
 
 Vampire Survivors save ({0} build): the checksum is worked out again when you save. The game reads the copy in Steam\\userdata\\<account>\\1794680\\remote; close the game (and let Steam Cloud finish) before editing.
-= Vampire Survivors kaydı ({0} sürümü): sağlama toplamı kaydederken yeniden hesaplanır. Oyun Steam\\userdata\\<account>\\1794680\\remote içindeki kopyayı okur; düzenlemeden önce oyunu kapatın (ve Steam Cloud’un bitmesini bekleyin).
+= Vampire Survivors kaydı ({0} sürümü): sağlama toplamı kaydederken yeniden hesaplanır. Oyun Steam\userdata\<account>\1794680\remote içindeki kopyayı okur; düzenlemeden önce oyunu kapatın (ve Steam Cloud’un bitmesini bekleyin).
 
 Very large amounts can overflow the game's own limit and wrap around to a negative number. Stay under the game's in-game cap (often 999,999,999) to be safe.
 = Çok büyük miktarlar oyunun sınırını aşıp eksiye dönebilir. Güvende olmak için oyunun üst sınırının (çoğunlukla 999.999.999) altında kalın.
@@ -49468,7 +49755,7 @@ Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta
 = Yalnızca Ark kaynakları ve Teknik Rahiplerin seviyeleri gösterilir; Meta.sav dosyasının geri kalanı olduğu gibi korunur. SaveState.sav (oyunun bu dosya için sağlama toplamı) kaydederken güncellenir.
 
 This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools › Decrypt with password.
-= Bu bir DOOM Eternal kaydına benziyor ama bu bilgisayardaki hiçbir Steam hesabı onu açmıyor. Dosyanın adını değiştirmeden kendi klasöründen (Steam\\userdata\\<account>\\782330\\remote) açın veya Araçlar › Parolayla şifreyi çöz’e Steam ID’nizi (17 hane) girin.
+= Bu bir DOOM Eternal kaydına benziyor ama bu bilgisayardaki hiçbir Steam hesabı onu açmıyor. Dosyanın adını değiştirmeden kendi klasöründen (Steam\userdata\<account>\782330\remote) açın veya Araçlar › Parolayla şifreyi çöz’e Steam ID’nizi (17 hane) girin.
 
 # RPG Maker and Ren'Py
 
@@ -51014,7 +51301,7 @@ Main character
 = Ana karakter
 
 A decrypted PS4 save, or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Close the game first, and keep an edited save off a PlayStation Network profile you play online with.
-= Şifresi çözülmüş bir PS4 kaydı veya shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005 içindeki bir shadPS4 kaydı. Yankılar, nitelikler, silah seviyeleri, eşyalar ve malzemeler. Önce oyunu kapatın ve düzenlenmiş kaydı çevrimiçi oynadığınız PlayStation Network profilinde kullanmayın.
+= Şifresi çözülmüş bir PS4 kaydı veya shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 içindeki bir shadPS4 kaydı. Yankılar, nitelikler, silah seviyeleri, eşyalar ve malzemeler. Önce oyunu kapatın ve düzenlenmiş kaydı çevrimiçi oynadığınız PlayStation Network profilinde kullanmayın.
 
 An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.
 = Bir emülatörün .sav dosyası. En yeni kaydın paraları, puanları, komutanları, haritaları, sefer dereceleri ve War Room rekorları.
@@ -51293,7 +51580,7 @@ The Wario Hop
 = The Wario Hop
 
 The emulator's save folder: Mesen keeps <ROM name>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
-= Emülatörün kayıt klasörü: Mesen <ROM adı>.sav dosyasını Saves\\ içinde, FCEUX sav\\ içinde, RetroArch saves\\ içinde tutar
+= Emülatörün kayıt klasörü: Mesen <ROM adı>.sav dosyasını Saves\ içinde, FCEUX sav\ içinde, RetroArch saves\ içinde tutar
 
 Thefts
 = Hırsızlıklar
@@ -51452,7 +51739,7 @@ Slot 3: items and magic
 = Yuva 3: eşyalar ve büyü
 
 The emulator's save folder: BlastEm keeps it in its own folder for the game, Kega Fusion next to the ROM or in its battery RAM folder, RetroArch in saves\\
-= Emülatörün kayıt klasörü: BlastEm oyuna ait ayrı bir klasörde, Kega Fusion ROM'un yanında veya pilli RAM klasöründe, RetroArch saves\\ içinde tutar
+= Emülatörün kayıt klasörü: BlastEm oyuna ait ayrı bir klasörde, Kega Fusion ROM'un yanında veya pilli RAM klasöründe, RetroArch saves\ içinde tutar
 
 This amount has to be a multiple of 10.
 = Bu tutar 10'un katı olmalı.

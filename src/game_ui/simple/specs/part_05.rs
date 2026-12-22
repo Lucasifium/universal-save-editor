@@ -932,7 +932,7 @@ pub(super) const HOUSE_FLIPPER: Spec = Spec {
     accent: (240, 140, 50),
     kind: None,
     markers: &["/moneyProgress/Money", "/skills"],
-    subtitle: "PlayerProgress.dat from Empyrean\\House Flipper Game\\Profiles\\Profile N in AppData\\LocalLow. Money, unused perk points of each skill and the statistics. Close the game first.",
+    subtitle: "PlayerProgress.dat from Empyrean\\House Flipper Game\\Profiles\\Profile N in AppData\\LocalLow. Money, perks and the statistics. Close the game first.",
     tiles: &[("Money", "/moneyProgress/Money")],
     sections: &[Section {
         title: "Statistics",
@@ -942,10 +942,11 @@ pub(super) const HOUSE_FLIPPER: Spec = Spec {
             ("Minutes played", "/statistics/minutesPlayed"),
             ("Items bought", "/statistics/bought"),
             ("Items sold", "/statistics/sold"),
+            ("Windows cleaned", "/statistics/windowsCleaned"),
         ],
     }],
     lists: &[],
-    tables: &[Table { title: "Skills", path: "/skills", name: &[], only: &[], cols: &[("Unused perk points", "/numberOfPerksAvailable")], names: &[] }],
+    tables: &[],
 };
 
 // ------------------------------------------------------------------ Tavern Master
@@ -956,11 +957,16 @@ pub(super) const TAVERN_MASTER: Spec = Spec {
     accent: (210, 140, 60),
     kind: None,
     markers: &["/TavernModelBase/money", "/StaffModelBase"],
-    subtitle: "A save .json from AppData\\LocalLow\\Untitled Studio\\Tavern Master. Gold, quest points, the tavern's name and every employee's level and salary. Close the game first.",
+    subtitle: "A save .json from AppData\\LocalLow\\Untitled Studio\\Tavern Master. Gold, quest points, the tavern's name, your staff and guards, and the barrels and crates. Close the game first.",
     tiles: &[("Money", "/TavernModelBase/money"), ("Quest points", "/QuestsModelBase/QuestPoints"), ("Customers served", "/TavernModelBase/customersServed")],
     sections: &[Section { title: "Tavern", rows: &[("Name", "/TavernModelBase/TavernName"), ("Money", "/TavernModelBase/money"), ("Quest points", "/QuestsModelBase/QuestPoints"), ("Customers served", "/TavernModelBase/customersServed"), ("Staff hired so far", "/StaffModelBase/PeopleHiredEver")] }],
     lists: &[],
-    tables: &[Table { title: "Staff", path: "/StaffModelBase/StaffInfos", name: &["/Name"], only: &[], cols: &[("Level", "/Level"), ("Salary", "/Salary")], names: &[] }],
+    tables: &[
+        Table { title: "Staff", path: "/StaffModelBase/StaffInfos", name: &["/Name"], only: &[], cols: &[("Level", "/Level"), ("Salary", "/Salary"), ("Experience", "/Xp"), ("Mood", "/Mood"), ("Free points", "/FreePoints")], names: &[] },
+        Table { title: "Guards", path: "/StaffModelBase/GuardInfos", name: &["/Name"], only: &[], cols: &[("Level", "/Level"), ("Salary", "/Salary"), ("Experience", "/Xp"), ("Mood", "/Mood"), ("Free points", "/FreePoints")], names: &[] },
+        Table { title: "Staff (winter tavern)", path: "/StaffModelWinter/StaffInfos", name: &["/Name"], only: &[], cols: &[("Level", "/Level"), ("Salary", "/Salary"), ("Experience", "/Xp"), ("Mood", "/Mood"), ("Free points", "/FreePoints")], names: &[] },
+        Table { title: "Staff (beach tavern)", path: "/StaffModelBeach/StaffInfos", name: &["/Name"], only: &[], cols: &[("Level", "/Level"), ("Salary", "/Salary"), ("Experience", "/Xp"), ("Mood", "/Mood"), ("Free points", "/FreePoints")], names: &[] },
+    ],
 };
 
 // ------------------------------------------------------------------ Road Redemption
@@ -1061,7 +1067,7 @@ pub(super) const PC_BUILDING_SIM: Spec = Spec {
     markers: &["/0/m_cash", "/0/m_kudos"],
     subtitle: "A save from Documents\\PCBS (save1.binary … or auto.binary; .NET BinaryFormatter, read and written in place). Cash, kudos and hard mode. Close the game first.",
     tiles: &[("Cash", "/0/m_cash"), ("Kudos", "/0/m_kudos")],
-    sections: &[Section { title: "Career", rows: &[("Cash", "/0/m_cash"), ("Kudos", "/0/m_kudos"), ("Hard mode", "/0/m_hardMode")] }],
+    sections: &[Section { title: "Career", rows: &[("Cash", "/0/m_cash"), ("Kudos", "/0/m_kudos"), ("Hard mode", "/0/m_hardMode"), ("Rent", "/0/m_rent"), ("Utility bill", "/0/m_utilityCost")] }],
     lists: &[],
     tables: &[],
 };
