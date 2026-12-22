@@ -1103,6 +1103,88 @@ Aspects
 Newer additions
 = Adições mais recentes
 
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Baralho de Kaycee's Mod
+
+Act 1
+= Ato 1
+
+Act 1 deck
+= Baralho do ato 1
+
+Act 2 collection
+= Coleção do ato 2
+
+Act 2 deck
+= Baralho do ato 2
+
+Act 3
+= Ato 3
+
+Act 3 currency
+= Moeda do ato 3
+
+Act 3 deck
+= Baralho do ato 3
+
+Add a sigil
+= Adicionar um sigilo
+
+Add an item
+= Adicionar um item
+
+Added health
+= Vida adicionada
+
+Added power
+= Poder adicionado
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= Poder, vida e sigilos adicionados são o que uma carta ganhou em fogueiras, pedras de sacrifício e afins.
+
+Added sigils
+= Sigilos adicionados
+
+Adds one of each card you don't have yet to the act 2 collection.
+= Adiciona à coleção do ato 2 uma de cada carta que você ainda não tem.
+
+Bounty
+= Recompensa
+
+Cards
+= Cartas
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= Tela do jogo: os baralhos dos atos 1, 2 e 3 e de Kaycee's Mod, com cada carta escolhida pelo nome; poder, vida e sigilos adicionados a uma carta; itens, moeda e vidas; e a coleção de cartas do ato 2
+
+Get every act 2 card
+= Obter todas as cartas do ato 2
+
+Pelts
+= Peles
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= O baralho mantém suas 20 cartas. Uma carta trocada também entra na coleção.
+
+This card is in the act 2 deck.
+= Esta carta está no baralho do ato 2.
+
+{0} cards
+= {0} cartas
+
 # src/game_ui/noita.rs
 
 A full flask or pouch holds 1000.
@@ -25973,9 +26055,6 @@ Zeni
 Cabin
 = Cabana
 
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= SaveFile.gwsave em %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption. Os valores soltos do save aparecem com nomes inventados e são gravados de volta como estavam. Feche o jogo antes e guarde uma cópia.
-
 Act 1 currency
 = Moeda do ato 1
 
@@ -28677,9 +28756,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = Tela do jogo: nível e experiência da conta, rank, dificuldade, e o nível e a experiência de cada classe e arma. O jogo grava cada byte do save um a menos; isso é desfeito e refeito, e o resto (cosméticos, mods, contadores de desafios) abre para edição na Árvore. Verificado em um save público
-
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= Tela do jogo: moeda e vidas do ato 1, ouro e pacotes abertos do ato 2, tempo de jogo. Os valores brutos do save são mostrados com nomes inventados e gravados de volta como estavam. Verificado em um save público
 
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = Tela do jogo: antimatéria, infinity points, eternity points, reality machines e os contadores por trás deles (galáxias, boosts, replicanti, dilatação, perk points). Abre o texto de Options > Saving > Export save as file (formatos de PC e celular). Verificado em saves de exemplo públicos

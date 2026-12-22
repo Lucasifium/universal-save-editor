@@ -1103,6 +1103,88 @@ Aspects
 Newer additions
 = 較新的內容
 
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Kaycee's Mod 牌組
+
+Act 1
+= 第一幕
+
+Act 1 deck
+= 第一幕牌組
+
+Act 2 collection
+= 第二幕收藏
+
+Act 2 deck
+= 第二幕牌組
+
+Act 3
+= 第三幕
+
+Act 3 currency
+= 第三幕貨幣
+
+Act 3 deck
+= 第三幕牌組
+
+Add a sigil
+= 加入印記
+
+Add an item
+= 加入物品
+
+Added health
+= 增加的生命
+
+Added power
+= 增加的力量
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= 增加的力量、生命和印記是卡牌在營火、獻祭石等處獲得的。
+
+Added sigils
+= 增加的印記
+
+Adds one of each card you don't have yet to the act 2 collection.
+= 把第二幕收藏中還沒有的卡牌各加入一張。
+
+Bounty
+= 懸賞金
+
+Cards
+= 卡牌
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= 遊戲畫面：第一、二、三幕和 Kaycee's Mod 的牌組，每張卡牌都可按名稱選擇；卡牌增加的力量、生命和印記；物品、貨幣和生命數；以及第二幕的卡牌收藏
+
+Get every act 2 card
+= 取得第二幕所有卡牌
+
+Pelts
+= 毛皮
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= 牌組保持 20 張牌。換入的卡牌也會加入收藏。
+
+This card is in the act 2 deck.
+= 這張卡牌在第二幕牌組中。
+
+{0} cards
+= {0} 張卡牌
+
 # src/game_ui/noita.rs
 
 A full flask or pouch holds 1000.
@@ -25962,9 +26044,6 @@ Zeni
 Cabin
 = 木屋
 
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption 中的 SaveFile.gwsave。存檔裡沒有鍵名的值會以臨時名稱顯示，並按原樣寫回。請先關閉遊戲並保留副本。
-
 Act 1 currency
 = 第1幕貨幣
 
@@ -28666,9 +28745,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = 遊戲畫面：帳戶等級和經驗、軍銜、難度，以及每個職業和武器的等級和經驗。遊戲會將存檔的每個位元組寫成低 1 的值；這一處理會被還原並在儲存時重新應用，其餘內容（外觀、模組、挑戰計數器）可在樹狀檢視中編輯。已在公開存檔上檢查
-
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= 遊戲畫面：第 1 幕的貨幣和生命數、第 2 幕的金幣和已開啟的卡包數、遊戲時間。存檔中的裸數值會以自擬的名稱顯示，並按原樣寫回。已在公開存檔上檢查
 
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = 遊戲畫面：antimatter、infinity points、eternity points、reality machines 及其背後的計數器（galaxies、boosts、replicanti、dilation、perk points）。可開啟透過 Options > Saving > Export save as file 匯出的文字（PC 和手機格式）。已在公開的樣本存檔上檢查

@@ -324,7 +324,6 @@ pub static SPECS: &[Spec] = &[
     SMT3,
     GRANDIA1,
     GRANDIA_HD,
-    INSCRYPTION,
     COOKIE_CLICKER,
     BUG_FABLES,
     PLANETBASE,

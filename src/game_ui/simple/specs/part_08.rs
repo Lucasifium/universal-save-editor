@@ -211,28 +211,6 @@ pub(super) const MANEATER: Spec = Spec {
     tables: &[],
 };
 
-// ------------------------------------------------------------------ Inscryption
-
-pub(super) const INSCRYPTION: Spec = Spec {
-    name: "Inscryption",
-    tab: "Cabin",
-    accent: (170, 130, 60),
-    kind: None,
-    markers: &["/currentRun/currency", "/gbcData/currency"],
-    subtitle: "SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.",
-    tiles: &[("Act 1 currency", "/currentRun/currency"), ("Act 2 gold", "/gbcData/currency"), ("Lives", "/currentRun/playerLives"), ("Play time (seconds)", "/playTime")],
-    sections: &[
-        Section {
-            title: "Act 1 run",
-            rows: &[("Currency", "/currentRun/currency"), ("Lives", "/currentRun/playerLives"), ("Most lives", "/currentRun/maxPlayerLives"), ("Skull teeth", "/currentRun/skullTeeth")],
-        },
-        Section { title: "Act 2", rows: &[("Gold", "/gbcData/currency"), ("Packs opened", "/gbcData/packsOpened")] },
-        Section { title: "General", rows: &[("Play time (seconds)", "/playTime")] },
-    ],
-    lists: &[],
-    tables: &[],
-};
-
 // ------------------------------------------------------------------ Cookie Clicker
 
 pub(super) const COOKIE_CLICKER: Spec = Spec {

@@ -1103,6 +1103,88 @@ Aspects
 Newer additions
 = Neuere Ergänzungen
 
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Deck in Kaycee's Mod
+
+Act 1
+= Akt 1
+
+Act 1 deck
+= Deck aus Akt 1
+
+Act 2 collection
+= Sammlung aus Akt 2
+
+Act 2 deck
+= Deck aus Akt 2
+
+Act 3
+= Akt 3
+
+Act 3 currency
+= Währung in Akt 3
+
+Act 3 deck
+= Deck aus Akt 3
+
+Add a sigil
+= Siegel hinzufügen
+
+Add an item
+= Gegenstand hinzufügen
+
+Added health
+= Zusätzliche Gesundheit
+
+Added power
+= Zusätzliche Kraft
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= Zusätzliche Kraft, Gesundheit und Siegel sind das, was eine Karte an Lagerfeuern, Opfersteinen und Ähnlichem bekommen hat.
+
+Added sigils
+= Zusätzliche Siegel
+
+Adds one of each card you don't have yet to the act 2 collection.
+= Fügt der Sammlung aus Akt 2 jede Karte, die noch fehlt, einmal hinzu.
+
+Bounty
+= Kopfgeld
+
+Cards
+= Karten
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= Spielansicht: die Decks aus Akt 1, 2 und 3 und aus Kaycee's Mod, jede Karte nach Namen wählbar; zusätzliche Kraft, Gesundheit und Siegel einer Karte; Gegenstände, Währung und Leben; und die Kartensammlung aus Akt 2
+
+Get every act 2 card
+= Alle Karten aus Akt 2 holen
+
+Pelts
+= Pelze
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= Das Deck behält seine 20 Karten. Eine eingetauschte Karte kommt auch in die Sammlung.
+
+This card is in the act 2 deck.
+= Diese Karte ist im Deck aus Akt 2.
+
+{0} cards
+= {0} Karten
+
 # src/game_ui/noita.rs
 
 A full flask or pouch holds 1000.
@@ -25973,9 +26055,6 @@ Zeni
 Cabin
 = Hütte
 
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= SaveFile.gwsave aus %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption. Die nackten Werte des Spielstands werden unter erfundenen Namen gezeigt und so wieder zurückgeschrieben, wie sie waren. Schließe zuerst das Spiel und behalte eine Kopie.
-
 Act 1 currency
 = Akt-1-Währung
 
@@ -28674,9 +28753,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = Spielansicht: Kontolevel und Erfahrung, Rang, Schwierigkeitsgrad sowie Level und Erfahrung jeder Klasse und Waffe. Das Spiel schreibt jedes Byte des Spielstands um eins niedriger; das wird rückgängig gemacht und wieder angewendet, und der Rest (Kosmetik, Mods, Herausforderungszähler) lässt sich im Baum bearbeiten. An einem öffentlichen Spielstand geprüft
-
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= Spielansicht: Währung und Leben von Akt 1, Gold und geöffnete Packs von Akt 2, Spielzeit. Die blanken Werte des Spielstands werden mit erfundenen Namen angezeigt und unverändert zurückgeschrieben. An einem öffentlichen Spielstand geprüft
 
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = Spielansicht: Antimaterie, Infinity Points, Eternity Points, Reality Machines und die Zähler dahinter (Galaxien, Boosts, Replicanti, Dilation, Perk-Punkte). Öffnet den Text aus Options > Saving > Export save as file (PC- und Mobilformate). An öffentlichen Beispielspielständen geprüft
