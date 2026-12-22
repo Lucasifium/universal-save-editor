@@ -126,6 +126,10 @@ pub enum Layer {
     Zstd,
     Lz4,
     Snappy,
+    /// gzip in a file kept at one size, filled up with zeros (Windbound); the number is that size.
+    PaddedGzip(usize),
+    /// Bloons TD 5: `DGDATA`, a checksum and JSON text with a small number added to each byte.
+    Bloons,
     /// A 12-byte header (12, unpacked size, packed size) and one zlib stream (Wandering Sword).
     SizedZlib,
     /// Bravely Default II: `SAVE`, 1, the unpacked size, then a zlib stream around a GVAS save.
@@ -144,6 +148,8 @@ pub enum Layer {
     Sv4(fmt::sv4::Packed),
     /// Legend of Grimrock `savegameNN.sav`: `GRIM`, a version, the size and a zlib stream of chunks.
     Grimrock(fmt::grimrock::Packed),
+    /// Legend of Grimrock II: the same without the size.
+    Grimrock2(fmt::grimrock2::Packed),
     /// OpenTTD `.sav`: a compression tag (zlib, xz or zstd) and a version, shown as an unpacked `OTTN` file.
     Ottd(fmt::ottd::Packed),
     /// Underrail `global.dat`: a 24-byte header kept as it is, then gzip around a .NET message.
@@ -513,6 +519,8 @@ impl Layer {
                 format!("UTF-16 {}{}", if *big_endian { "BE" } else { "LE" }, if *bom { "" } else { " (no BOM)" })
             }
             Layer::Gzip => "gzip".into(),
+            Layer::PaddedGzip(_) => "gzip, filled up with zeros".into(),
+            Layer::Bloons => "Bloons TD 5 checksum and byte shift".into(),
             Layer::Zlib => "zlib".into(),
             Layer::Deflate => "deflate".into(),
             Layer::Zstd => "zstd".into(),
@@ -530,6 +538,7 @@ impl Layer {
             Layer::Sv6(_) => "RollerCoaster Tycoon 2 chunks (run-length packed, file sum written again)".into(),
             Layer::Sv4(_) => "RollerCoaster Tycoon run-length packing".into(),
             Layer::Grimrock(_) => "Legend of Grimrock save (GRIM header, zlib)".into(),
+            Layer::Grimrock2(_) => "Legend of Grimrock II save (GRIM header, zlib)".into(),
             Layer::Ottd(_) => "OpenTTD save compression".into(),
             Layer::Underrail(_) => "Underrail save (header and gzip)".into(),
             Layer::Ff8Pc(_) => "Final Fantasy VIII PC save (LZSS)".into(),
@@ -647,6 +656,7 @@ impl Layer {
             Layer::Stoneshard { .. } => "Stoneshard save (zlib and MD5)".into(),
             Layer::Astroneer => "Astroneer save (zlib)".into(),
             Layer::SizePrefixedGvas => "Length-prefixed Unreal save".into(),
+            Layer::Satisfactory { info } if info.header.is_empty() => "Unreal save (zlib chunks)".into(),
             Layer::Satisfactory { info } => if info.r2 { "Remnant 2 save (zlib chunks)".into() } else { "Satisfactory save (zlib chunks)".into() },
             Layer::Civ7 { .. } => "Civilization VII save (zlib chunks)".into(),
             Layer::Tld { .. } => "The Long Dark save (nested LZF)".into(),
@@ -1429,6 +1439,15 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             }
             out
         }
+        Layer::Bloons => fmt::bloons::close(&data),
+        Layer::PaddedGzip(size) => {
+            let mut out = compress(GzEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?;
+            if out.len() > *size {
+                return Err("The save no longer fits in the file's fixed size".into());
+            }
+            out.resize(*size, 0);
+            out
+        }
         Layer::Gzip => compress(GzEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?,
         Layer::Zlib => compress(ZlibEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?,
         Layer::Deflate => compress(flate2::write::DeflateEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?,
@@ -1438,6 +1457,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Sv6(p) => fmt::sv6::close(p, &data)?,
         Layer::Sv4(p) => fmt::sv4::close(p, &data)?,
         Layer::Grimrock(p) => fmt::grimrock::close(p, &data)?,
+        Layer::Grimrock2(p) => fmt::grimrock2::close(p, &data)?,
         Layer::Ottd(p) => fmt::ottd::close(p, &data)?,
         Layer::Underrail(p) => fmt::underrail::close(p, &data)?,
         Layer::Ff8Pc(p) => fmt::ff8pc::close(p, &data)?,
@@ -1998,6 +2018,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some((p, inner)) = fmt::grimrock::open(data) {
             return Some((Layer::Grimrock(p), inner));
         }
+        if let Some((p, inner)) = fmt::grimrock2::open(data) {
+            return Some((Layer::Grimrock2(p), inner));
+        }
     }
     if fmt::oblivion_remastered::looks(data) {
         match fmt::oblivion_remastered::unpack(data) {
@@ -2145,6 +2168,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 None
             } else if info.r2 {
                 Some(tx("Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.").into())
+            } else if info.header.is_empty() {
+                Some(tx("Unreal save: unpacked for you and packed again on save.").into())
             } else {
                 Some(tx("Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.").into())
             };
@@ -2514,9 +2539,15 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             }
         }
     }
+    if let Some(v) = fmt::bloons::open(data) {
+        return Some((Layer::Bloons, v));
+    }
     if data.starts_with(&[0x1F, 0x8B]) {
         if let Ok(v) = gunzip(data) {
             return Some((Layer::Gzip, v));
+        }
+        if let Some(v) = gunzip_padded(data) {
+            return Some((Layer::PaddedGzip(data.len()), v));
         }
         if let Some(v) = fmt::heroes3::gunzip_lax(data) {
             return Some((Layer::Gzip, v));
@@ -3967,6 +3998,17 @@ fn gunzip(d: &[u8]) -> std::io::Result<Vec<u8>> {
     Ok(out)
 }
 
+/// Decompress gzip when nothing but zeros follow it.
+fn gunzip_padded(d: &[u8]) -> Option<Vec<u8>> {
+    if d.last() != Some(&0) {
+        return None;
+    }
+    let mut out = Vec::new();
+    let mut dec = flate2::bufread::GzDecoder::new(d);
+    dec.read_to_end(&mut out).ok()?;
+    dec.into_inner().iter().all(|&b| b == 0).then_some(out)
+}
+
 /// Decompress zlib, requiring the stream to cover the whole input (see `gunzip`).
 fn inflate(d: &[u8]) -> std::io::Result<Vec<u8>> {
     match inflate_with_rest(d)? {
@@ -4203,6 +4245,14 @@ mod tests {
     fn rpg_maker_mz() { roundtrip(&[Layer::RpgMzZlib]); }
     #[test]
     fn gzip() { roundtrip(&[Layer::Gzip]); }
+    #[test]
+    fn bloons() { roundtrip(&[Layer::Bloons]); }
+    #[test]
+    fn padded_gzip() {
+        roundtrip(&[Layer::PaddedGzip(4096)]);
+        let big = Content::Json { value: serde_json::json!({ "gold": 5 }).into(), layout: Layout::Compact };
+        assert!(encode(&[Layer::PaddedGzip(8)], &big).is_err());
+    }
     #[test]
     fn zlib() { roundtrip(&[Layer::Zlib]); }
 
@@ -4975,6 +5025,8 @@ pub fn companion_files(path: &std::path::Path, bytes: &[u8]) -> Vec<(std::path::
     out.extend(fmt::lego_classic::companions(path, bytes));
     // Warhammer 40,000: Mechanicus: SaveState.sav holds the CRC-32 of Meta.sav.
     out.extend(fmt::mechanicus::companions(path, bytes));
+    // Alien Shooter: Vengeance: NN_hashcmpgn.cfg beside NN.cfg holds its CRC-32.
+    out.extend(fmt::alien_shooter::companions(path, bytes));
     // No Man's Sky: mf_saveN.hg beside saveN.hg holds the unpacked size.
     out.extend(fmt::nms::companions(path, bytes));
     // Fable III: *_checksumsave.bin beside the hero file holds the size of the whole save.

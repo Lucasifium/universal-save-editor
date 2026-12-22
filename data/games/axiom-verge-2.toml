@@ -1,0 +1,19 @@
+name = "Axiom Verge 2"
+tab = "Indra"
+accent = [60, 150, 170]
+kind = "XML"
+markers = ["/THSaveData/mNumApocalypsePoints", "/THSaveData/mRedGooDestroyed"]
+subtitle = 'Save0.sav (one file per slot) from Documents\SavedGames\AxiomVerge2\Saves\Player1. Skill points and totals. Close the game first.'
+tiles = [
+    ["Skill points", "/THSaveData/mNumApocalypsePoints"],
+    ["Deaths", "/THSaveData/mNumDeaths"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Rooms visited", "/THSaveData/mScreenCount"],
+    ["Red goo destroyed", "/THSaveData/mRedGooDestroyed"],
+    ["Bricks destroyed", "/THSaveData/mBricksDestroyed"],
+    ["Weeds cut", "/THSaveData/mWeedsWhacked"],
+]

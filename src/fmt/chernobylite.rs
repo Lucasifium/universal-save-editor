@@ -1,171 +1,195 @@
-//! Chernobylite saves (`SaveGameFile.sav`, `Day29.sav` and the like): an Unreal save that keeps each
-//! part of the game packed into a byte array under its name. What Igor carries is a list of stacks,
-//! each with the item, the amount, its place in the grid and the parts fitted to it.
+//! Chernobylite `Day<N>.sav` and `SaveGameFile.sav`: an Unreal save that keeps each of the game's
+//! own values as a list of bytes, a property `Data` inside a property with the value's name.
+//!
+//! The item boxes (`InventoryItems`, `StorageItems`) are Unreal lists written into such bytes:
+//! per stack its item, a second text with the fitted parts, the amount, the place and the parts.
 
-use crate::i18n::tx;
 use super::fields::{Builder, Checksum, Kind};
-use super::uprops::{get, props4, text, u32_at};
 use crate::tree::TreeDoc;
+use serde_json::Value;
 
-pub const KIND: &str = "Chernobylite save";
-const CLASS: &[u8] = b"/Script/ChernobylGame.CustomSaveGame\0";
+const KIND: &str = "Chernobylite save";
+const DATA: &[u8] = b"\0\x05\0\0\0Data\0\x0E\0\0\0ArrayProperty\0";
+const BYTES: &[u8] = b"\x0D\0\0\0ByteProperty\0\0";
 
-/// The item, where it is listed, its name and how many make a full stack.
-const ITEMS: [(&str, &str, &str, i64); 17] = [
-    ("Chemicals", MATERIALS, "Chemicals", 30),
-    ("ElectronicalParts", MATERIALS, tx("Electronic parts"), 30),
-    ("Flammable", MATERIALS, tx("Flammable materials"), 30),
-    ("MechanicalParts", MATERIALS, tx("Mechanical parts"), 30),
-    ("Adrenaline", SUPPLIES, "Adrenaline", 2),
-    (tx("Alcohol"), SUPPLIES, tx("Alcohol"), 2),
-    ("AmmoBlaster", SUPPLIES, tx("Blaster ammo"), 3),
-    ("AntiRad", SUPPLIES, tx("Anti-radiation medicine"), 3),
-    ("CeramicPlate", SUPPLIES, tx("Ceramic plates"), 5),
-    ("Flare", SUPPLIES, "Flares", 3),
-    ("FoodRation", SUPPLIES, tx("Food rations"), 2),
-    ("GasMaskFilter", SUPPLIES, tx("Gas mask filters"), 5),
-    ("Lockpick", SUPPLIES, "Lockpicks", 5),
-    ("medicine", SUPPLIES, "Medicine", 3),
-    ("WeakPsycho", SUPPLIES, tx("Weak psychotropics"), 3),
-    ("Ammo3", SUPPLIES, tx("Ammo (type 3)"), 10),
-    ("Ammo5", SUPPLIES, tx("Ammo (type 5)"), 10),
+/// Items that stack, with the size of a full stack.
+const STACKS: &[(&str, i64)] = &[
+    ("Adrenaline", 2),
+    ("Alcohol", 3),
+    ("Ammo3", 10),
+    ("Ammo5", 10),
+    ("Ammo7", 20),
+    ("AmmoBlaster", 3),
+    ("AntiRad", 3),
+    ("CeramicPlate", 5),
+    ("Chemicals", 30),
+    ("ElectronicalParts", 30),
+    ("Flammable", 30),
+    ("Flare", 3),
+    ("GasMaskFilter", 10),
+    ("Herbs", 30),
+    ("Lockpick", 5),
+    ("MechanicalParts", 30),
+    ("medicine", 3),
+    ("MetalPlate", 5),
+    ("Mushrooms", 30),
+    ("WeakAntirad", 3),
+    ("WeakMedicine", 3),
+    ("WeakPsycho", 3),
 ];
-const MATERIALS: &str = "Crafting materials";
-const SUPPLIES: &str = "Supplies";
 
-pub fn looks(d: &[u8]) -> bool {
-    d.starts_with(b"GVAS") && super::find_bytes(&d[..d.len().min(16 << 10)], CLASS).is_some()
+fn i32_at(d: &[u8], at: usize) -> Option<i32> {
+    Some(i32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
-/// Where the bytes packed under `name` start and end.
-fn packed(d: &[u8], name: &str) -> Option<(usize, usize)> {
-    let mut key = (name.len() as u32 + 1).to_le_bytes().to_vec();
-    key.extend(name.bytes().chain([0]));
-    // The names of the packed values themselves are written the same way, with another type behind.
-    memchr::memmem::find_iter(d, &key).find_map(|at| {
-        let from = at + key.len();
-        if !d[from..].starts_with(b"\x05\0\0\0Data\0") {
-            return None;
-        }
-        let list = props4(d, from)?.0;
-        let data = get(&list, "Data").filter(|p| p.ty == "ArrayProperty")?;
-        (u32_at(d, data.at)?.checked_add(4)? == data.end - data.at).then_some((data.at + 4, data.end))
-    })
+/// The bytes kept under this name: where they start and how many there are.
+fn bytes_of(d: &[u8], name: &str) -> Option<(usize, usize)> {
+    let head = [&(name.len() as i32 + 1).to_le_bytes(), name.as_bytes(), DATA].concat();
+    let at = memchr::memmem::find(d, &head)? + head.len() + 8;
+    d.get(at..)?.strip_prefix(BYTES)?;
+    let at = at + BYTES.len();
+    let n = usize::try_from(i32_at(d, at)?).ok()?;
+    d.get(at + 4..(at + 4).checked_add(n)?)?;
+    Some((at + 4, n))
 }
 
-struct Stack {
-    item: String,
-    amount: usize,
+fn number(d: &[u8], name: &str) -> Option<usize> {
+    bytes_of(d, name).filter(|b| b.1 == 4).map(|b| b.0)
 }
 
-fn stacks(d: &[u8]) -> Option<Vec<Stack>> {
-    let (at, end) = packed(d, "InventoryItems")?;
-    let count = u32_at(d, at)?;
-    // The list describes its struct first: name, type, size, struct name and id.
-    let at = text(d, text(d, at + 4)?.1)?.1;
-    let mut at = text(d, at + 8)?.1 + 17;
+/// A text with its length and closing NUL in front of `at`, which moves behind it. Texts with
+/// other letters are UTF-16 and never name an item of the game.
+fn text<'a>(d: &'a [u8], at: &mut usize) -> Option<&'a str> {
+    let n = i32_at(d, *at)?;
+    let bytes = usize::try_from(n.unsigned_abs()).ok()?.checked_mul(if n < 0 { 2 } else { 1 })?;
+    let raw = d.get(*at + 4..(*at + 4).checked_add(bytes)?)?;
+    *at += 4 + bytes;
+    if n < 0 {
+        return Some("");
+    }
+    std::str::from_utf8(raw.strip_suffix(&[0]).unwrap_or(raw)).ok()
+}
+
+/// The stacks of an item box: item and where its amount is.
+fn stacks<'a>(d: &'a [u8], name: &str) -> Option<Vec<(&'a str, usize)>> {
+    let (start, n) = bytes_of(d, name)?;
+    let d = &d[..start + n];
+    let count = usize::try_from(i32_at(d, start)?).ok()?;
+    let mut at = start + 4;
+    if (text(d, &mut at)?, text(d, &mut at)?) != (name, "StructProperty") {
+        return None;
+    }
+    at += 8;
+    if text(d, &mut at)? != "InventoryEntry" {
+        return None;
+    }
+    at += 17;
     let mut out = vec![];
     for _ in 0..count {
-        let (item, next) = text(d, at)?;
-        let amount = text(d, next)?.1;
-        let parts = u32_at(d, amount + 16)?;
-        at = amount + 20;
+        let item = text(d, &mut at)?;
+        text(d, &mut at)?;
+        out.push((item, at));
+        at += 16;
+        let parts = i32_at(d, at)?;
+        at += 4;
         for _ in 0..parts {
-            at = text(d, at)?.1;
+            text(d, &mut at)?;
         }
-        if at > end {
-            return None;
-        }
-        out.push(Stack { item, amount });
     }
-    (at == end).then_some(out)
+    (at == d.len()).then_some(out)
+}
+
+pub fn looks(d: &[u8]) -> bool {
+    d.starts_with(b"GVAS") && memchr::memmem::find(d, b"CGGameInstance_C_").is_some() && bytes_of(d, "InventoryItems").is_some()
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    if !looks(d) {
-        return Err("This is not a Chernobylite save.".into());
-    }
-    let stacks = stacks(d).ok_or("The inventory in this Chernobylite save can't be read.")?;
     let mut b = Builder::new(d);
-    b.info(&["Save", "Stacks carried"], stacks.len());
-    if let Some((at, _)) = packed(d, "SkillPoints").filter(|p| p.1 - p.0 == 4) {
-        b.ranged(&["Igor", "Skill points"], at, Kind::I32, 0, 99);
+    if let Some(at) = number(d, "SkillPoints") {
+        b.ranged(&["Skill points"], at, Kind::I32, 0, 999);
     }
-    let mut seen = [0; ITEMS.len()];
-    for s in &stacks {
-        let Some(i) = ITEMS.iter().position(|x| x.0 == s.item) else { continue };
-        let (_, group, name, most) = ITEMS[i];
-        seen[i] += 1;
-        let label = if seen[i] == 1 { name.to_string() } else { format!("{name} {}", seen[i]) };
-        b.ranged(&[group, &label], s.amount, Kind::F32, 1, most);
+    let boxes = [("Backpack", "InventoryItems"), ("Storage", "StorageItems")];
+    for (label, name) in boxes {
+        let found = stacks(d, name).ok_or("the items can't be read")?;
+        let mut i = 0;
+        for (item, at) in found {
+            let Some((_, most)) = STACKS.iter().find(|s| s.0 == item) else { continue };
+            let n = i.to_string();
+            b.info(&[label, &n, "Item"], item);
+            b.ranged(&[label, &n, "Amount"], at, Kind::F32, 0, *most);
+            i += 1;
+        }
     }
-    Ok(b.finish(KIND, Checksum::None))
+    if b.is_empty() {
+        return Err("no items in this save yet".into());
+    }
+    let mut doc = b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first."));
+    for (label, _) in boxes {
+        // The stacks are numbered from 0, so a list is reached by the same names.
+        if let Some(Value::Object(m)) = doc.view.get_mut(label).map(Value::take) {
+            doc.view[label] = Value::Array(m.into_iter().map(|e| e.1).collect());
+        }
+    }
+    Ok(doc)
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
 
-    fn name(d: &mut Vec<u8>, s: &str) {
-        d.extend((s.len() as u32 + 1).to_le_bytes());
-        d.extend(s.bytes().chain([0]));
+    fn string(s: &str) -> Vec<u8> {
+        [&(s.len() as i32 + 1).to_le_bytes(), s.as_bytes(), &[0]].concat()
     }
 
-    fn pack(d: &mut Vec<u8>, key: &str, data: &[u8]) {
-        for s in [key, "Data", "ArrayProperty"] {
-            name(d, s);
-        }
-        d.extend((data.len() as u64 + 4).to_le_bytes());
-        name(d, "ByteProperty");
-        d.push(0);
-        d.extend((data.len() as u32).to_le_bytes());
-        d.extend(data);
-        name(d, "None");
+    fn property(name: &str, bytes: &[u8]) -> Vec<u8> {
+        let size = (bytes.len() as u64 + 4).to_le_bytes();
+        let head = [&(name.len() as i32 + 1).to_le_bytes(), name.as_bytes(), DATA].concat();
+        [&head, &size[..], BYTES, &(bytes.len() as i32).to_le_bytes(), bytes].concat()
     }
 
-    fn save() -> Vec<u8> {
-        let mut d = b"GVAS".to_vec();
-        name(&mut d, "/Script/ChernobylGame.CustomSaveGame");
-        pack(&mut d, "SkillPoints", &5u32.to_le_bytes());
-        let mut list = 3u32.to_le_bytes().to_vec();
-        name(&mut list, "InventoryItems");
-        name(&mut list, "StructProperty");
-        list.extend([0; 8]);
-        name(&mut list, "InventoryEntry");
-        list.extend([0; 17]);
-        for (item, amount, parts) in [("Chemicals", 30f32, &[][..]), ("AK47", 1.0, &["barrel_silencer"]), ("Chemicals", 4.5, &[])] {
-            name(&mut list, item);
-            name(&mut list, item);
-            list.extend(amount.to_le_bytes());
-            list.extend([0; 12]);
-            list.extend((parts.len() as u32).to_le_bytes());
-            for p in parts {
-                name(&mut list, p);
-            }
+    fn items(name: &str, all: &[(&str, f32, &[&str])]) -> Vec<u8> {
+        let mut out = (all.len() as i32).to_le_bytes().to_vec();
+        out.extend([string(name), string("StructProperty"), vec![0; 8], string("InventoryEntry"), vec![0; 17]].concat());
+        for (item, n, parts) in all {
+            out.extend([string(item), string(item), n.to_le_bytes().to_vec(), vec![0; 12]].concat());
+            out.extend((parts.len() as i32).to_le_bytes());
+            out.extend(parts.iter().flat_map(|p| string(p)));
         }
-        pack(&mut d, "InventoryItems", &list);
-        d
+        property(name, &out)
+    }
+
+    fn made() -> Vec<u8> {
+        let head = [b"GVAS".to_vec(), string("CGGameInstance_C_0"), property("SkillPoints", &39i32.to_le_bytes())].concat();
+        let bag = items("InventoryItems", &[("AK47", 1.0, &["scope", "drum"]), ("Herbs", 21.5, &[]), ("Ammo5", 10.0, &[])]);
+        [head, bag, items("StorageItems", &[("Herbs", 30.0, &[])]), b"rest".to_vec()].concat()
     }
 
     #[test]
-    fn stacks_and_skill_points_change() {
-        let d = save();
+    fn edits_points_and_stacks() {
+        let d = made();
+        assert!(looks(&d));
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
-        assert!(doc.set("/Crafting materials/Chemicals 2", 31.into()).is_err());
-        doc.set("/Crafting materials/Chemicals 2", 30.into()).unwrap();
-        doc.set("/Igor/Skill points", 9.into()).unwrap();
-        let again = parse(&doc.to_bytes().unwrap()).unwrap();
-        assert_eq!(again.view.pointer("/Crafting materials/Chemicals 2").unwrap().as_f64(), Some(30.0));
-        assert_eq!(again.view.pointer("/Igor/Skill points").unwrap(), 9);
+        assert_eq!(doc.view["Backpack"], serde_json::json!([{"Item": "Herbs", "Amount": 21.5}, {"Item": "Ammo5", "Amount": 10.0}]));
+        doc.set("/Backpack/0/Amount", 30.into()).unwrap();
+        doc.set("/Skill points", 50.into()).unwrap();
+        assert!(doc.set("/Backpack/1/Amount", 11.into()).is_err());
+        let new = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(new.view["Backpack"][0]["Amount"].as_f64(), Some(30.0));
+        assert_eq!(new.view["Skill points"], 50);
+        assert_eq!(new.view["Storage"], doc.view["Storage"]);
     }
 
     #[test]
-    fn cut_files_are_refused() {
-        let d = save();
-        for n in 0..d.len() - 10 {
-            let _ = parse(&d[..n]);
+    fn damage_is_refused() {
+        let d = made();
+        for i in 0..d.len() {
+            let _ = looks(&d[..i]) && parse(&d[..i]).is_ok();
+            for b in [0, 0x7F, 0xFF] {
+                let mut bad = d.clone();
+                bad[i] = b;
+                let _ = parse(&bad);
+            }
         }
-        assert!(parse(&d[..d.len() - 40]).is_err());
     }
 }

@@ -1,0 +1,23 @@
+name = "DreamWorks Dragons Dawn of New Riders"
+tab = "Scribbler"
+accent = [80, 150, 90]
+markers = ["/additionalHearts", "/axeLevel", "/terrorMailsFound"]
+subtitle = 'storageslot0.dat (one file per slot) from AppData\LocalLow\Outright Games Ltd\Dragons Dawn Of New Riders. Extra hearts, weapon levels and resources. Close the game first.'
+tiles = [
+    ["Extra hearts", "/additionalHearts"],
+]
+
+[[sections]]
+title = "Weapon levels"
+rows = [
+    ["Axe", "/axeLevel"],
+    ["Hammer", "/hammerLevel"],
+    ["Sword", "/swordLevel"],
+]
+
+[[tables]]
+title = "Resources"
+path = "/resources"
+cols = [
+    ["Amount", ""],
+]

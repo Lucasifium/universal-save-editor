@@ -1,0 +1,46 @@
+name = "Daymare: 1998"
+tab = "Inventory"
+accent = [150, 60, 50]
+kind = "Daymare: 1998 inventory"
+markers = []
+subtitle = 'Slot0InventoryObjects.sav (one file per slot) from AppData\Local\Daymare_MASTER\Saved. The rounds in every ammo box and magazine. Close the game first.'
+
+[[tables]]
+title = "Liev"
+path = "/Liev"
+name = ["/Item"]
+cols = [
+    ["Rounds", "/Rounds"],
+]
+
+[[tables]]
+title = "Raven"
+path = "/Raven"
+name = ["/Item"]
+cols = [
+    ["Rounds", "/Rounds"],
+]
+
+[[tables]]
+title = "Samuel"
+path = "/Samuel"
+name = ["/Item"]
+cols = [
+    ["Rounds", "/Rounds"],
+]
+
+[[tables]]
+title = "Raven's storage"
+path = "/Raven's storage"
+name = ["/Item"]
+cols = [
+    ["Rounds", "/Rounds"],
+]
+
+[[tables]]
+title = "Samuel's storage"
+path = "/Samuel's storage"
+name = ["/Item"]
+cols = [
+    ["Rounds", "/Rounds"],
+]

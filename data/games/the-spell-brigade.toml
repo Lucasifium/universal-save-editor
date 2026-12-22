@@ -1,0 +1,60 @@
+name = "The Spell Brigade"
+tab = "Progress"
+accent = [130, 90, 200]
+kind = "Easy Save 3 data"
+markers = ["/0/value/Gold", "/0/value/RankProgressPerCharacter", "/0/value/LevelForUpgrades"]
+subtitle = 'SaveFile.es3 from AppData\LocalLow\BoltBlasterGames\TheSpellBrigade. Gold, upgrades and the rank of every wizard. Close the game first.'
+tiles = [["Gold", "/0/value/Gold"]]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Gold", "/0/value/Gold"],
+    ["Minutes played", "/0/value/PlayTimeInMinutes"],
+    ["Runs started", "/0/value/NumberOfAttemptedRuns"],
+]
+
+[[sections]]
+title = "Rank"
+rows = [
+    ["Reginald", "/0/value/RankProgressPerCharacter/0/CurrentRank"],
+    ["Moon Mage", "/0/value/RankProgressPerCharacter/1/CurrentRank"],
+    ["Sun Mage", "/0/value/RankProgressPerCharacter/2/CurrentRank"],
+    ["Key Mage", "/0/value/RankProgressPerCharacter/3/CurrentRank"],
+    ["Ludwig", "/0/value/RankProgressPerCharacter/4/CurrentRank"],
+    ["Campanelli", "/0/value/RankProgressPerCharacter/5/CurrentRank"],
+    ["Hatty", "/0/value/RankProgressPerCharacter/6/CurrentRank"],
+    ["Wizard King", "/0/value/RankProgressPerCharacter/7/CurrentRank"],
+    ["Star Mage", "/0/value/RankProgressPerCharacter/8/CurrentRank"],
+    ["Smithy", "/0/value/RankProgressPerCharacter/9/CurrentRank"],
+    ["Bird Mage", "/0/value/RankProgressPerCharacter/10/CurrentRank"],
+    ["Plant Mage", "/0/value/RankProgressPerCharacter/11/CurrentRank"],
+    ["Flute Mage", "/0/value/RankProgressPerCharacter/12/CurrentRank"],
+    ["Vampire Mage", "/0/value/RankProgressPerCharacter/13/CurrentRank"],
+    ["Bell Mage", "/0/value/RankProgressPerCharacter/14/CurrentRank"],
+]
+
+[[sections]]
+title = "Upgrades"
+rows = [
+    ["Damage", "/0/value/LevelForUpgrades/0"],
+    ["Pickup radius", "/0/value/LevelForUpgrades/1"],
+    ["Revive speed", "/0/value/LevelForUpgrades/2"],
+    ["Maximum health", "/0/value/LevelForUpgrades/3"],
+    ["Critical damage", "/0/value/LevelForUpgrades/4"],
+    ["XP gain", "/0/value/LevelForUpgrades/5"],
+    ["Revive zone size", "/0/value/LevelForUpgrades/6"],
+    ["Armor", "/0/value/LevelForUpgrades/7"],
+    ["Fire rate", "/0/value/LevelForUpgrades/8"],
+    ["Gold gain", "/0/value/LevelForUpgrades/9"],
+    ["Revives", "/0/value/LevelForUpgrades/10"],
+    ["Health regeneration", "/0/value/LevelForUpgrades/11"],
+    ["Size", "/0/value/LevelForUpgrades/12"],
+    ["Rerolls", "/0/value/LevelForUpgrades/13"],
+    ["Luck", "/0/value/LevelForUpgrades/14"],
+    ["Movement speed", "/0/value/LevelForUpgrades/15"],
+    ["Critical chance", "/0/value/LevelForUpgrades/16"],
+    ["Bans", "/0/value/LevelForUpgrades/17"],
+    ["Pins", "/0/value/LevelForUpgrades/18"],
+    ["Dodge", "/0/value/LevelForUpgrades/19"],
+]

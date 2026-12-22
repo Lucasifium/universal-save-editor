@@ -2,6 +2,7 @@
 
 pub mod adventure_creator;
 pub mod arx;
+pub mod alien_shooter;
 pub mod bedrock_db;
 pub mod balatro_cards;
 pub mod brotato_names;
@@ -473,7 +474,9 @@ pub mod wukong;
 pub mod zero_company;
 pub mod uprops;
 pub mod samson;
+pub mod rama;
 pub mod the_ascent;
+pub mod mafia_toc;
 pub mod olden_era;
 pub mod nine_kings;
 pub mod ysf;
@@ -481,7 +484,30 @@ pub mod gust;
 pub mod ryza;
 pub mod disgaea;
 pub mod xenoverse2;
+pub mod megadimension;
 pub mod neptunia;
+pub mod tropico4;
+pub mod spans;
+pub mod hotline2;
+pub mod brutal_legend;
+pub mod bards_tale;
+pub mod overlord;
+pub mod freedom_force;
+pub mod transistor;
+pub mod double_dragon_neon;
+pub mod chernobylite;
+pub mod depth_hunter2;
+pub mod super_luckys_tale;
+pub mod named_values;
+pub mod nine_years_of_shadows;
+pub mod zombotron;
+pub mod styx;
+pub mod headlander;
+pub mod storm;
+pub mod swashbucklers;
+pub mod altar;
+pub mod grimrock2;
+pub mod bloons;
 pub mod wo4;
 pub mod ninokuni;
 pub mod ninokuni2;
@@ -546,7 +572,6 @@ pub mod arkham_asylum;
 pub mod aquaria;
 pub mod far_cry2;
 pub mod galaxy_on_fire2;
-pub mod hard_truck;
 pub mod doom;
 pub mod hexen;
 pub mod idtech4;
@@ -556,7 +581,6 @@ pub mod classic_unreal;
 pub mod crysis;
 pub mod unreal_package;
 pub mod serious_sam;
-pub mod chernobylite;
 pub mod amid_evil;
 pub mod sacred2;
 pub mod space_siege;
@@ -1512,7 +1536,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    for (looks, parse) in [(arx::looks as fn(&[u8]) -> bool, arx::parse as fn(&[u8]) -> Result<TreeDoc, String>), (dungeon_siege::looks, dungeon_siege::parse), (darksiders2::looks, darksiders2::parse), (darksiders::looks, darksiders::parse), (bastion::looks, bastion::parse), (simpsons::looks, simpsons::parse), (wizardry8::looks, wizardry8::parse), (pirates::looks, pirates::parse), (hat_in_time::looks, hat_in_time::parse), (risen::looks, risen::parse), (risen2::looks, risen2::parse), (outer_worlds::looks, outer_worlds::parse), (fable3::looks, fable3::parse), (ruined_king::looks, ruined_king::parse), (sandrock::looks, sandrock::parse), (sudeki::looks, sudeki::parse), (arkham_asylum::looks, arkham_asylum::parse), (psychonauts::looks, psychonauts::parse), (silverfall::looks, silverfall::parse), (anachronox::looks, anachronox::parse), (far_cry2::looks, far_cry2::parse), (aquaria::looks, aquaria::parse), (galaxy_on_fire2::looks, galaxy_on_fire2::parse), (hard_truck::looks, hard_truck::parse), (doom::looks, doom::parse), (hexen::looks, hexen::parse), (idtech4::looks, idtech4::parse), (quake::looks, quake::parse), (ittle_dew2::looks, ittle_dew2::parse), (jagged_alliance2::looks, jagged_alliance2::parse), (chernobylite::looks, chernobylite::parse), (amid_evil::looks, amid_evil::parse), (sacred2::looks, sacred2::parse), (space_siege::looks, space_siege::parse), (lba2::looks, lba2::parse), (sinking_city::looks, sinking_city::parse), (painkiller::looks, painkiller::parse), (weird_west::looks, weird_west::parse), (lionheart::looks, lionheart::parse), (dark_sector::looks, dark_sector::parse), (forgive_me_father::looks, forgive_me_father::parse), (terminator_resistance::looks, terminator_resistance::parse), (neversoft::looks, neversoft::parse), (caesar3::looks, caesar3::parse), (gunslinger::looks, gunslinger::parse), (classic_unreal::looks, classic_unreal::parse), (crysis::looks, crysis::parse), (serious_sam::looks, serious_sam::parse), (theme_hospital::looks, theme_hospital::parse), (true_crime::looks, true_crime::parse), (quake2::looks, quake2::parse), (raven::looks, raven::parse), (rtcw::looks, rtcw::parse), (sof2::looks, sof2::parse), (scrapland::looks, scrapland::parse), (shadowgrounds::looks, shadowgrounds::parse), (spaceforce::looks, spaceforce::parse), (spelunky::looks, spelunky::parse), (spelunky2::looks, spelunky2::parse), (system_shock::looks, system_shock::parse), (tomb_raider::looks, tomb_raider::parse), (gunfire::looks as fn(&[u8]) -> bool, gunfire::parse as fn(&[u8]) -> Result<TreeDoc, String>), (phoenix_point::looks, phoenix_point::parse), (pyre::looks as fn(&[u8]) -> bool, pyre::parse as fn(&[u8]) -> Result<TreeDoc, String>), (state_of_decay2::looks, state_of_decay2::parse)] {
+    for (looks, parse) in [(arx::looks as fn(&[u8]) -> bool, arx::parse as fn(&[u8]) -> Result<TreeDoc, String>), (dungeon_siege::looks, dungeon_siege::parse), (darksiders2::looks, darksiders2::parse), (darksiders::looks, darksiders::parse), (bastion::looks, bastion::parse), (simpsons::looks, simpsons::parse), (wizardry8::looks, wizardry8::parse), (pirates::looks, pirates::parse), (hat_in_time::looks, hat_in_time::parse), (risen::looks, risen::parse), (risen2::looks, risen2::parse), (outer_worlds::looks, outer_worlds::parse), (fable3::looks, fable3::parse), (ruined_king::looks, ruined_king::parse), (sandrock::looks, sandrock::parse), (sudeki::looks, sudeki::parse), (arkham_asylum::looks, arkham_asylum::parse), (psychonauts::looks, psychonauts::parse), (silverfall::looks, silverfall::parse), (anachronox::looks, anachronox::parse), (far_cry2::looks, far_cry2::parse), (aquaria::looks, aquaria::parse), (galaxy_on_fire2::looks, galaxy_on_fire2::parse), (doom::looks, doom::parse), (hexen::looks, hexen::parse), (idtech4::looks, idtech4::parse), (quake::looks, quake::parse), (ittle_dew2::looks, ittle_dew2::parse), (jagged_alliance2::looks, jagged_alliance2::parse), (amid_evil::looks, amid_evil::parse), (sacred2::looks, sacred2::parse), (space_siege::looks, space_siege::parse), (lba2::looks, lba2::parse), (sinking_city::looks, sinking_city::parse), (painkiller::looks, painkiller::parse), (weird_west::looks, weird_west::parse), (lionheart::looks, lionheart::parse), (dark_sector::looks, dark_sector::parse), (forgive_me_father::looks, forgive_me_father::parse), (terminator_resistance::looks, terminator_resistance::parse), (neversoft::looks, neversoft::parse), (caesar3::looks, caesar3::parse), (gunslinger::looks, gunslinger::parse), (classic_unreal::looks, classic_unreal::parse), (crysis::looks, crysis::parse), (serious_sam::looks, serious_sam::parse), (theme_hospital::looks, theme_hospital::parse), (true_crime::looks, true_crime::parse), (quake2::looks, quake2::parse), (raven::looks, raven::parse), (rtcw::looks, rtcw::parse), (sof2::looks, sof2::parse), (scrapland::looks, scrapland::parse), (shadowgrounds::looks, shadowgrounds::parse), (spaceforce::looks, spaceforce::parse), (spelunky::looks, spelunky::parse), (spelunky2::looks, spelunky2::parse), (system_shock::looks, system_shock::parse), (tomb_raider::looks, tomb_raider::parse), (gunfire::looks as fn(&[u8]) -> bool, gunfire::parse as fn(&[u8]) -> Result<TreeDoc, String>), (phoenix_point::looks, phoenix_point::parse), (pyre::looks as fn(&[u8]) -> bool, pyre::parse as fn(&[u8]) -> Result<TreeDoc, String>), (state_of_decay2::looks, state_of_decay2::parse)] {
         if looks(d) {
             if let Ok(t) = parse(d) {
                 return Some(t);
@@ -1641,6 +1665,111 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if disgaea::looks(d) {
         if let Ok(t) = disgaea::parse(d) {
+            return Some(t);
+        }
+    }
+    if grimrock2::looks(d) {
+        if let Ok(t) = grimrock2::parse(d) {
+            return Some(t);
+        }
+    }
+    if hotline2::looks(d) {
+        if let Ok(t) = hotline2::parse(d) {
+            return Some(t);
+        }
+    }
+    if transistor::looks(d) {
+        if let Ok(t) = transistor::parse(d) {
+            return Some(t);
+        }
+    }
+    if double_dragon_neon::looks(d) {
+        if let Ok(t) = double_dragon_neon::parse(d) {
+            return Some(t);
+        }
+    }
+    if chernobylite::looks(d) {
+        if let Ok(t) = chernobylite::parse(d) {
+            return Some(t);
+        }
+    }
+    if depth_hunter2::looks(d) {
+        if let Ok(t) = depth_hunter2::parse(d) {
+            return Some(t);
+        }
+    }
+    if super_luckys_tale::looks(d) {
+        if let Ok(t) = super_luckys_tale::parse(d) {
+            return Some(t);
+        }
+    }
+    if nine_years_of_shadows::looks(d) {
+        if let Ok(t) = nine_years_of_shadows::parse(d) {
+            return Some(t);
+        }
+    }
+    if zombotron::looks(d) {
+        if let Ok(t) = zombotron::parse(d) {
+            return Some(t);
+        }
+    }
+    if styx::looks(d) {
+        if let Ok(t) = styx::parse(d) {
+            return Some(t);
+        }
+    }
+    if headlander::looks(d) {
+        if let Ok(t) = headlander::parse(d) {
+            return Some(t);
+        }
+    }
+    if storm::looks(d) {
+        if let Ok(t) = storm::parse(d) {
+            return Some(t);
+        }
+    }
+    if swashbucklers::looks(d) {
+        if let Ok(t) = swashbucklers::parse(d) {
+            return Some(t);
+        }
+    }
+    if altar::looks(d) {
+        if let Ok(t) = altar::parse(d) {
+            return Some(t);
+        }
+    }
+    if named_values::looks(d) {
+        if let Ok(t) = named_values::parse(d) {
+            return Some(t);
+        }
+    }
+    if brutal_legend::looks(d) {
+        if let Ok(t) = brutal_legend::parse(d) {
+            return Some(t);
+        }
+    }
+    if bards_tale::looks(d) {
+        if let Ok(t) = bards_tale::parse(d) {
+            return Some(t);
+        }
+    }
+    if overlord::looks(d) {
+        if let Ok(t) = overlord::parse(d) {
+            return Some(t);
+        }
+    }
+    if freedom_force::looks(d) {
+        if let Ok(t) = freedom_force::parse(d) {
+            return Some(t);
+        }
+    }
+    if tropico4::looks(d) {
+        if let Ok(t) = tropico4::parse(d) {
+            return Some(t);
+        }
+    }
+    if megadimension::looks(d) {
+        if let Ok(t) = megadimension::parse(d) {
             return Some(t);
         }
     }
@@ -2378,8 +2507,18 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if rama::looks(d) {
+        if let Ok(t) = rama::parse(d) {
+            return Some(t);
+        }
+    }
     if the_ascent::looks(d) {
         if let Ok(t) = the_ascent::parse(d) {
+            return Some(t);
+        }
+    }
+    if mafia_toc::looks(d) {
+        if let Some(t) = mafia_toc::parse(d) {
             return Some(t);
         }
     }

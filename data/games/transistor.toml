@@ -1,0 +1,17 @@
+name = "Transistor"
+tab = "Limits"
+accent = [60, 190, 180]
+kind = "Transistor save"
+markers = ["/GENERAL/SUPPLY", "/GENERAL/MAX_PASSIVE_SIZE"]
+subtitle = '''Profile1.sav (one file per slot) from Documents\Saved Games\Transistor. Memory (MEM) and the slots for passive and upgrade Functions. Close the game first.'''
+tiles = [
+    ["Memory (MEM)", "/GENERAL/SUPPLY"],
+    ["Passive slots", "/GENERAL/MAX_PASSIVE_SIZE"],
+    ["Upgrade slots per Function", "/GENERAL/MAX_UPGRADES_PER_SLOT"],
+]
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Fights completed", "/GENERAL/ENCOUNTERS_COMPLETED"],
+]

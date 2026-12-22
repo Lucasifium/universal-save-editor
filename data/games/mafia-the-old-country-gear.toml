@@ -1,0 +1,66 @@
+name = "Mafia: The Old Country (gear)"
+tab = "Gear"
+accent = [150, 50, 40]
+kind = "Mafia: The Old Country save"
+markers = ["/Gear"]
+subtitle = 'Collectibles.sav, StoryProgression.sav from AppData\Local\Hangar 13 Games\Mafia The Old Country\SaveGames\<account>. Dinari, and the bandages, grenades and ammo you carry. Close the game first.'
+
+[[sections]]
+title = "Story"
+rows = [
+    ["Long weapon", "/Gear/Story/Long weapon"],
+    ["Pistol", "/Gear/Story/Pistol"],
+    ["Knife", "/Gear/Story/Knife"],
+    ["Bandages", "/Gear/Story/Bandages"],
+    ["Whetstones", "/Gear/Story/Whetstones"],
+    ["Grenades", "/Gear/Story/Grenades"],
+    ["Coins to throw", "/Gear/Story/Coins to throw"],
+    ["Pistol ammo", "/Gear/Story/Pistol ammo"],
+    ["Shotgun ammo", "/Gear/Story/Shotgun ammo"],
+    ["Rifle ammo", "/Gear/Story/Rifle ammo"],
+]
+
+[[sections]]
+title = "Explore mode"
+rows = [
+    ["Long weapon", "/Gear/Explore mode/Long weapon"],
+    ["Pistol", "/Gear/Explore mode/Pistol"],
+    ["Knife", "/Gear/Explore mode/Knife"],
+    ["Bandages", "/Gear/Explore mode/Bandages"],
+    ["Whetstones", "/Gear/Explore mode/Whetstones"],
+    ["Grenades", "/Gear/Explore mode/Grenades"],
+    ["Coins to throw", "/Gear/Explore mode/Coins to throw"],
+    ["Pistol ammo", "/Gear/Explore mode/Pistol ammo"],
+    ["Shotgun ammo", "/Gear/Explore mode/Shotgun ammo"],
+    ["Rifle ammo", "/Gear/Explore mode/Rifle ammo"],
+]
+
+[[sections]]
+title = "Man of Honor"
+rows = [
+    ["Long weapon", "/Gear/Man of Honor/Long weapon"],
+    ["Pistol", "/Gear/Man of Honor/Pistol"],
+    ["Knife", "/Gear/Man of Honor/Knife"],
+    ["Bandages", "/Gear/Man of Honor/Bandages"],
+    ["Whetstones", "/Gear/Man of Honor/Whetstones"],
+    ["Grenades", "/Gear/Man of Honor/Grenades"],
+    ["Coins to throw", "/Gear/Man of Honor/Coins to throw"],
+    ["Pistol ammo", "/Gear/Man of Honor/Pistol ammo"],
+    ["Shotgun ammo", "/Gear/Man of Honor/Shotgun ammo"],
+    ["Rifle ammo", "/Gear/Man of Honor/Rifle ammo"],
+]
+
+[[sections]]
+title = "Set by the chapter"
+rows = [
+    ["Long weapon", "/Gear/Set by the chapter/Long weapon"],
+    ["Pistol", "/Gear/Set by the chapter/Pistol"],
+    ["Knife", "/Gear/Set by the chapter/Knife"],
+    ["Bandages", "/Gear/Set by the chapter/Bandages"],
+    ["Whetstones", "/Gear/Set by the chapter/Whetstones"],
+    ["Grenades", "/Gear/Set by the chapter/Grenades"],
+    ["Coins to throw", "/Gear/Set by the chapter/Coins to throw"],
+    ["Pistol ammo", "/Gear/Set by the chapter/Pistol ammo"],
+    ["Shotgun ammo", "/Gear/Set by the chapter/Shotgun ammo"],
+    ["Rifle ammo", "/Gear/Set by the chapter/Rifle ammo"],
+]

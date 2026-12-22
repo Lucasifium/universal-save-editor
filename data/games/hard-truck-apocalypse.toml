@@ -1,22 +1,25 @@
 name = "Hard Truck Apocalypse"
 tab = "Truck"
-accent = [165, 110, 50]
-kind = "Hard Truck Apocalypse save"
-markers = ["/Driver/Money"]
-subtitle = '''The currentmap.xml in the maps folder of a save. Money, and repairs for the cab and cargo bed. Close the game first.'''
+accent = [190, 120, 60]
+kind = "XML"
+markers = ["/General/DynamicScene/Object/=?@Prototype=player/@Money", "/General/GUI"]
+subtitle = '''currentmap.xml from <install folder>\data\profiles. Money, and the condition, fuel and stats of the truck and its guns. Close the game first.'''
 tiles = [
-    ["Money", "/Driver/Money"],
+    ["Money", "/General/DynamicScene/Object/=?@Prototype=player/@Money"],
+    ["Fuel", "/General/DynamicScene/Object/=?@Prototype=player/Object/Parts/CHASSIS/@Fuel"],
 ]
 
-[[sections]]
-title = "Driver"
-rows = [
-    ["Money", "/Driver/Money"],
-]
-
-[[sections]]
-title = "Truck"
-rows = [
-    ["Driver's cab", "/Truck/Driver's cab"],
-    ["Cargo bed", "/Truck/Cargo bed"],
+[[tables]]
+title = "Truck parts and guns"
+path = "/General/DynamicScene/Object/=?@Prototype=player/Object/Parts"
+name = ["/@Prototype"]
+cols = [
+    ["Condition", "/@Durability"],
+    ["Best condition", "/@MaxDurability"],
+    ["Damage", "/@Damage"],
+    ["Rate of fire", "/@FiringRate"],
+    ["Reload time", "/@ReChargingTime"],
+    ["Top speed", "/@MaxSpeed"],
+    ["Torque", "/@MaxTorque"],
+    ["Handling", "/@Control"],
 ]

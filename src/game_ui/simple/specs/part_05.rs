@@ -849,7 +849,7 @@ pub(super) const FS15: Spec = Spec {
     tab: "Farm",
     accent: (110, 160, 60),
     kind: Some("XML"),
-    markers: &["/careerSavegame/@money", "/careerSavegame/@loan"],
+    markers: &["/careerSavegame/@money", "/careerSavegame/@loan", "/careerSavegame/@isPlantWitheringEnabled"],
     subtitle: "careerSavegame.xml from Documents\\My Games\\FarmingSimulator2015\\savegame1 …: money, loan, difficulty and the farm's totals. Close the game first.",
     tiles: &[("Money", "/careerSavegame/@money"), ("Loan", "/careerSavegame/@loan"), ("Play time", "/careerSavegame/@playTime")],
     sections: &[

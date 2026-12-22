@@ -1,0 +1,32 @@
+name = "UFO: Aftershock"
+tab = "Base"
+accent = [80, 130, 170]
+kind = "UFO: Aftershock save"
+markers = ["/Resources/Human"]
+subtitle = '''*.vfs (one file per save, named after it) from <game folder>\Profiles\<profile>\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.'''
+tiles = [
+    ["Resources (humans)", "/Resources/Human"],
+    ["Resources (cyborgs)", "/Resources/Cyborg"],
+    ["Resources (psionics)", "/Resources/Psionic"],
+]
+
+[[sections]]
+title = "Resources"
+rows = [
+    ["Resources (humans)", "/Resources/Human"],
+    ["Resources (cyborgs)", "/Resources/Cyborg"],
+    ["Resources (psionics)", "/Resources/Psionic"],
+]
+
+[[tables]]
+title = "Soldiers"
+path = "/Soldiers"
+name = ["/Name"]
+cols = [["Level", "/Level"], ["Experience", "/Experience"]]
+
+[[lists]]
+title = "Storage"
+path = "/Storage"
+shape = "array"
+id_key = "Item"
+qty_keys = ["Amount"]

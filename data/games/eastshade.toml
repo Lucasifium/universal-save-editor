@@ -1,0 +1,50 @@
+name = "Eastshade"
+tab = "Painter"
+accent = [110, 160, 150]
+kind = ".NET BinaryFormatter (SaveData)"
+markers = ["/ItemAmounts/0/Key", "/ArtShopCommissions"]
+subtitle = '''Manualsave.BIN (one file per slot) from AppData\LocalLow\Eastshade Studios\Eastshade. Glowstones, inspiration, materials and teas. Close the game first.'''
+tiles = [
+    ["Glowstones", "/ItemAmounts/=?Key=Glowstones/Value"],
+    ["Inspiration", "/Floats/=?Key=InspirationLevel/Value"],
+]
+
+[[sections]]
+title = "Materials"
+rows = [
+    ["Feathers", "/ItemAmounts/=?Key=Feather/Value"],
+    ["Sticks", "/ItemAmounts/=?Key=Stick/Value"],
+    ["Boards", "/ItemAmounts/=?Key=Boards/Value"],
+    ["Fabric", "/ItemAmounts/=?Key=Fabric/Value"],
+    ["Canvases", "/ItemAmounts/=?Key=Canvas/Value"],
+    ["Twine", "/ItemAmounts/=?Key=Twine/Value"],
+    ["Rope", "/ItemAmounts/=?Key=Rope/Value"],
+    ["Sealant", "/ItemAmounts/=?Key=Sealant/Value"],
+    ["Wax", "/ItemAmounts/=?Key=Wax/Value"],
+    ["Roots", "/ItemAmounts/=?Key=Roots/Value"],
+    ["Heavy reeds", "/ItemAmounts/=?Key=HeavyReeds/Value"],
+    ["Water", "/ItemAmounts/=?Key=Water/Value"],
+    ["Black thistle", "/ItemAmounts/=?Key=BlackThistle/Value"],
+    ["Inky caps", "/ItemAmounts/=?Key=InkyCap/Value"],
+    ["Mountainwort", "/ItemAmounts/=?Key=Mountainwort/Value"],
+    ["White bloomsacs", "/ItemAmounts/=?Key=WhiteBloomsac/Value"],
+    ["Bad weed", "/ItemAmounts/=?Key=BadWeed/Value"],
+    ["Hydrathistle", "/ItemAmounts/=?Key=Hydrathistle/Value"],
+    ["Thunder trout", "/ItemAmounts/=?Key=ThunderTrout/Value"],
+    ["Ultramarine minnows", "/ItemAmounts/=?Key=UltramarineMinnow/Value"],
+    ["Fooxitar eggs", "/ItemAmounts/=?Key=FooxitarEggs/Value"],
+]
+
+[[sections]]
+title = "Teas"
+rows = [
+    ["Mountainwort tea", "/ItemAmounts/=?Key=MountainwortTea/Value"],
+    ["Earthroot tea", "/ItemAmounts/=?Key=EarthrootTea/Value"],
+    ["Bloomsac tea", "/ItemAmounts/=?Key=BloomsacTea/Value"],
+    ["Netherleaf tea", "/ItemAmounts/=?Key=NetherleafTea/Value"],
+    ["Scrag tea", "/ItemAmounts/=?Key=ScragTea/Value"],
+    ["Sesha tea", "/ItemAmounts/=?Key=SeshaTea/Value"],
+    ["Red dream tea", "/ItemAmounts/=?Key=RedDreamTea/Value"],
+    ["Blue dream tea", "/ItemAmounts/=?Key=BlueDreamTea/Value"],
+    ["Silver dream tea", "/ItemAmounts/=?Key=SilverDreamTea/Value"],
+]
