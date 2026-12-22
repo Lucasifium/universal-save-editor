@@ -17069,8 +17069,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = 請先關閉模擬器。存檔是已解密的 system_data.bin。
 
-Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
-= 請先關閉遊戲或模擬器。不會編輯武器、護甲和關鍵道具。道具名稱以英文顯示。
 
 Hinox defeated
 = 擊敗的巨人
@@ -17096,8 +17094,6 @@ Raises every material you already have (fruit, mushrooms, plants, fish, insects,
 Talus defeated
 = 擊敗的石巨人
 
-game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows.
-= 來自 Wii U 或 Switch 版的 game_data.sav(任何版本)。盧比、心數、耐力、呼呼種子、首領計數以及材料、食物和箭的數量。
 
 Capacity
 = 容量
@@ -19304,9 +19300,6 @@ solid
 Abe
 = Abe
 
-Above a cloud in the Sand Bird level
-= 沙鳥關卡的雲朵上方
-
 Above a fountain
 = 噴泉上方
 
@@ -19358,9 +19351,6 @@ Armos
 Armos Knight
 = Armos Knight
 
-Around the last platform
-= 最後一個平臺周圍
-
 Aryll
 = Aryll
 
@@ -19369,9 +19359,6 @@ Astral path appeared
 
 At one end of the river
 = 河流的一端
-
-At the base of the stage
-= 舞臺底部
 
 At the end of the Turbo Nozzle mini-game
 = 渦輪噴嘴小遊戲的終點
@@ -19382,17 +19369,11 @@ At the end of the amphitheater path, between two walls
 At the end of the slide mini-game
 = 滑道小遊戲的終點
 
-At the top of a pillar in the underwater city
-= 水下城市的柱子頂端
-
 At the top of a platform near the two clouds
 = 兩朵雲附近的平臺頂端
 
 At the top of a pole near the amphitheater
 = 圓形劇場附近的桿子頂端
-
-At the top of the gate
-= 大門頂端
 
 At the top of the highest platform of the swinging ships
 = 海盜船最高平臺的頂端
@@ -19688,14 +19669,8 @@ Button moving wall pressed
 Button releasing Boos pressed
 = 釋放Boo的按鈕已按下
 
-By cleaning a Pianta after the bridge
-= 清洗橋後面的一個Pianta
-
 By cleaning a Pianta near the couple
 = 清洗情侶附近的一個Pianta
-
-By cleaning a Pianta near the fruit tree
-= 清洗果樹附近的一個Pianta
 
 By cleaning a Pianta near the giant tree
 = 清洗巨樹附近的一個Pianta
@@ -19730,9 +19705,6 @@ By defeating Bowser
 By defeating a Blooper inside the yellow cage
 = 打敗黃色籠子裡的Blooper
 
-By defeating a Klamber on a ship
-= 打敗船上的Klamber
-
 By defeating a Pokey at the top of the windmill
 = 打敗風車頂上的Pokey
 
@@ -19759,9 +19731,6 @@ By eating a blue butterfly with Yoshi
 
 By eating a blue butterfly with Yoshi near the pond
 = 讓耀西吃掉池塘附近的藍蝴蝶
-
-By eating a blue butterfly with Yoshi near the sunflowers
-= 讓耀西吃掉向日葵附近的藍蝴蝶
 
 By eating bees with Yoshi
 = 讓耀西吃掉蜜蜂
@@ -19811,14 +19780,8 @@ By spraying a torch in front of the hotel
 By spraying a torch in the casino
 = 向賭場裡的火炬噴水
 
-By spraying a vase in the ancient Noki king's tomb
-= 向古代Noki國王陵墓裡的花瓶噴水
-
 By spraying a windmill near the 3 bells
 = 向3座鐘附近的風車噴水
-
-By spraying the blue bird above the amphitheater
-= 向圓形劇場上方的藍鳥噴水
 
 By spraying the blue bird at the entrance
 = 向入口處的藍鳥噴水
@@ -19921,9 +19884,6 @@ Crab
 
 Dampa the Sailor
 = Dampa the Sailor
-
-Darknut
-= Darknut
 
 David, Jr.
 = David, Jr.
@@ -20309,12 +20269,6 @@ Garrickson
 Gillian
 = Gillian
 
-Given by a dirty Noki near the lawn chairs
-= 由躺椅附近髒兮兮的Noki贈送
-
-Given by a dirty Noki near the left pool
-= 由左側水池附近髒兮兮的Noki贈送
-
 Given by a dirty Pianta
 = 由髒兮兮的Pianta贈送
 
@@ -20428,9 +20382,6 @@ Hidden in a wall near a climbable ledge above the second vase
 
 Hidden in a wall near a climbable ledge near the second vase
 = 藏在第二個花瓶旁可攀爬邊緣附近的牆裡
-
-Hidden in one of the set of seven brown tiles on the left side
-= 藏在左側七塊棕色方磚之一中
 
 Hidden in one of the set of two alcoves on the very left side
 = 藏在最左側兩個壁龕之一中
@@ -20576,9 +20527,6 @@ Inside a M on the ceiling below the village
 Inside a M on the floor near the Ricco Tower
 = Ricco Tower附近地面上的M裡
 
-Inside a M on the floor near the golden mushroom
-= 金色蘑菇附近地面上的M裡
-
 Inside a M on the floor of a ship
 = 船甲板上的M裡
 
@@ -20678,12 +20626,6 @@ Inside a ◯ on the side of the Ferris wheel axe
 Inside a ◯ on the towers building
 = 塔樓上的◯裡
 
-Inside a basket near the entrance
-= 入口附近的籃子裡
-
-Inside a basket on the beach
-= 海灘上的籃子裡
-
 Inside a blue shine outline near the cannon
 = 大炮附近藍色太陽輪廓裡
 
@@ -20692,9 +20634,6 @@ Inside a blue shine outline near the sunflowers
 
 Inside a blue shine outline on the wall near the Ricco Tower
 = Ricco Tower附近牆上的藍色太陽輪廓裡
-
-Inside a book
-= 書裡
 
 Inside a bookshelf
 = 書架裡
@@ -20726,9 +20665,6 @@ Inside a crate near the Ricco Tower
 Inside a cubboard
 = 櫥櫃裡
 
-Inside a cup
-= 杯子裡
-
 Inside a cupboard
 = 櫥櫃裡
 
@@ -20740,9 +20676,6 @@ Inside a green cage near the swinging ships
 
 Inside a gutter
 = 排水槽裡
-
-Inside a jar
-= 罐子裡
 
 Inside a oven
 = 烤箱裡
@@ -20764,15 +20697,6 @@ Inside a shine drawing in the sand near the lighthouse
 
 Inside a statue
 = 雕像裡
-
-Inside a torch
-= 火炬裡
-
-Inside a trophy
-= 獎盃裡
-
-Inside a vase
-= 花瓶裡
 
 Inside a wardrobe
 = 衣櫃裡
@@ -21410,29 +21334,17 @@ Nayru's Pearl
 Near Chu Jelly Juice Shop
 = Near Chu Jelly Juice Shop
 
-Near the Hall of Wealth
-= 財富大廳附近
-
 New Game +
 = New Game +
 
-Next to Sam's bench
-= Sam的長椅旁
-
 Next to a bookshelf
 = 書架旁
-
-Next to a fireplace
-= 壁爐旁
 
 Next to the counter
 = 櫃檯旁
 
 Next to the door
 = 門旁
-
-Next to the stairs
-= 樓梯旁
 
 Niko
 = Niko
@@ -21469,9 +21381,6 @@ On a ledge near the towers building
 
 On a platform at the top of a palm tree
 = 棕櫚樹頂端的平臺上
-
-On a shelf
-= 架子上
 
 On a table
 = 桌子上
@@ -23537,9 +23446,6 @@ Underwater following a school of blue fish
 Underwater following a school of red fish
 = 水下，跟隨紅色魚群
 
-Underwater near the island with palm trees
-= 水下，棕櫚樹小島附近
-
 Underwater near the wooden planks in the river
 = 水下，河中木板附近
 
@@ -23590,9 +23496,6 @@ Windfall Island: Received from Mila
 
 Windfall's Gang of Boys, The Killer Bees
 = Windfall's Gang of Boys, The Killer Bees
-
-Wizzrobe
-= Wizzrobe
 
 Yoshi unlocked
 = 耀西已解鎖
@@ -29403,8 +29306,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
 = 遊戲畫面：念珠、殼片、面具、絲線、骨針、能力、紋章、工具和物品；會解密，並在儲存時重新加密。
 
-Game screen: rupees, monster parts, max hearts and stamina, Korok seeds, boss counts, play time, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version. Checked on a public save
-= 遊戲畫面：盧比、怪物部位、最大心數和耐力、Korok 種子、Boss 擊敗次數、遊戲時間，以及按名稱列出的材料數量（帶有按遊戲上限 999 補滿的「製作材料拉滿」按鈕）、食物和箭矢。適用於任意遊戲版本的 Wii U 和 Switch 存檔。已在公開存檔上檢查
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save
 = 遊戲畫面：得分、生命數、等級、生命值、法力值、四項屬性、可用點數以及每件武器的彈藥。已在公開存檔上檢查
@@ -43350,3 +43251,579 @@ To add an item you don't have, type its name in the filter and set how many you 
 
 Pokédex
 = 寶可夢圖鑑
+
+Afternoon
+= 下午
+
+Morning
+= 上午
+
+Airport colour
+= 機場顏色
+
+Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.
+= Animal Crossing: New Horizons 存檔：用旁邊的標頭檔解密，儲存時重新加密。請把兩個檔案放在一起。
+
+This Animal Crossing: New Horizons save is from a newer version of the game than the editor knows, so it isn't opened.
+= 這個 Animal Crossing: New Horizons 存檔來自比編輯器所知更新的遊戲版本，因此無法開啟。
+
+This looks like an Animal Crossing: New Horizons save, but the header file that opens it is missing or belongs to another save. Open main.dat with mainHeader.dat beside it, or personal.dat with personalHeader.dat beside it.
+= 這看起來是 Animal Crossing: New Horizons 存檔，但用來開啟它的標頭檔遺失或屬於另一個存檔。開啟 main.dat 時旁邊要有 mainHeader.dat，開啟 personal.dat 時旁邊要有 personalHeader.dat。
+
+Bells carried
+= 隨身鈴錢
+
+Bells in the bank
+= 存款鈴錢
+
+Nook Miles
+= 狸克里數
+
+Hotel tickets
+= 飯店票券
+
+Bond (%)
+= 親密度 (%)
+
+Catchphrase
+= 口頭禪
+
+Choose an item for this slot before its count
+= 請先為此格選擇物品，再設數量
+
+Close the game first. Keep the header file (mainHeader.dat) beside this one: the save can't be read without it. Money, pockets, storage and recipes are in each resident's personal.dat, in the Villager0 to Villager7 folders.
+= 請先關閉遊戲。標頭檔 (mainHeader.dat) 要一直放在本檔案旁邊，沒有它就無法讀取存檔。錢、口袋、收納和配方在每位居民的 personal.dat 裡，位於 Villager0 到 Villager7 資料夾。
+
+Close the game first. Keep the header file (personalHeader.dat) beside this one: the save can't be read without it. Wrapped items are shown but not changed, and a changed item starts in its standard colour.
+= 請先關閉遊戲。標頭檔 (personalHeader.dat) 要一直放在本檔案旁邊，沒有它就無法讀取存檔。包裝好的物品只顯示不修改，改過的物品一開始是標準顏色。
+
+Close the game or emulator first. Key items and the map are not edited. Item names show in English.
+= 請先關閉遊戲或模擬器。重要物品和地圖不能編輯。物品名稱以英文顯示。
+
+Critical hit up plus
+= 暴擊提升（強）
+
+Daisy Mae's price
+= 曹賣的售價
+
+Extra pockets
+= 額外口袋
+
+Pockets
+= 口袋
+
+Fills the first stack you have of each crafting material to 30, the most one slot holds. Materials you have none of are left alone.
+= 把你擁有的每種材料的第一組補到 30，即一格的上限。你沒有的材料保持不變。
+
+Five-shot burst
+= 五連射
+
+Five-shot burst plus
+= 五連射（強）
+
+Handed in
+= 已交出
+
+Hemisphere
+= 半球
+
+Houses
+= 房屋
+
+Known
+= 已學會
+
+Long throw
+= 遠投
+
+Long throw plus
+= 遠投（強）
+
+Moving out
+= 正在搬走
+
+Native flower
+= 本地花卉
+
+Native fruit
+= 本地水果
+
+Quick shot plus
+= 速射（強）
+
+Resident
+= 居民
+
+Shield guard up
+= 盾防禦提升
+
+Shield guard up plus
+= 盾防禦提升（強）
+
+Shield surf up
+= 盾滑提升
+
+Shield surf up plus
+= 盾滑提升（強）
+
+Turnip prices
+= 大頭菜價格
+
+Villagers
+= 動物居民
+
+game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows.
+= Wii U 或 Switch 版的 game_data.sav（任意版本）。盧比、心、精力、武器、弓、盾、防具、馬，以及材料、食物和箭的數量。
+
+main.dat: the island, turnip prices, villagers and house loans. Each resident's money and items are in personal.dat in their Villager folder.
+= main.dat：島嶼、大頭菜價格、動物居民和房貸。每位居民的錢和物品在其 Villager 資料夾的 personal.dat 裡。
+
+personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, storage, recipes and reactions. The island itself is in main.dat.
+= Villager 資料夾中的 personal.dat：一位居民的鈴錢、狸克里數、口袋、收納、配方和表情。島嶼本身在 main.dat 裡。
+
+{0}: one slot holds {1} at most
+= {0}：一格最多放 {1} 個
+
+Auto or Manual save files from the Switch game: money, every character's class, level, stats, equipment and skills, the convoy, items, bonds and supports.
+= Switch 遊戲的 Auto 或 Manual 存檔檔案：金錢，每個角色的兵種、等級、能力值、裝備和技能，運輸隊、道具、羈絆和支援。
+
+Bond fragments
+= 羈絆碎片
+
+Bond rings
+= 羈絆戒指
+
+Close the game or emulator first. A new class starts at its first level, as in the game, unless you set the level too. Names show in English.
+= 請先關閉遊戲或模擬器。除非同時設定等級，否則新兵種會像遊戲中一樣從初始等級開始。名稱以英文顯示。
+
+Convoy
+= 運輸隊
+
+Copies
+= 持有數
+
+Emblem bonds
+= 紋章士羈絆
+
+Forge level
+= 鍛造等級
+
+Ingots
+= 金屬錠
+
+Inherited skill 1
+= 繼承技能 1
+
+Inherited skill 2
+= 繼承技能 2
+
+Sets iron, steel and silver ingots to 9999, the most the game keeps.
+= 將鐵錠、鋼錠和銀錠設為遊戲上限 9999。
+
+Supports
+= 支援
+
+Unit
+= 單位
+
+Uses
+= 使用次數
+
+With
+= 對象
+
+{0}: this character already knows a stronger version
+= {0}：該角色已掌握更強的版本
+
+Game screens: Bells, Nook Miles, pockets, storage, recipes, reactions, turnip prices, villager friendship, house loans and the island's fruit, flower, airport colour and hemisphere, with a Max crafting materials button. Decrypted with the header file beside the save and encrypted again
+= 遊戲畫面：鈴錢、哩數、口袋、收納、DIY 方程式、反應、大頭菜價格、島民友好度、房貸，以及島嶼的水果、花、機場顏色和半球，並有製作材料最大化按鈕。使用存檔旁的標頭檔解密並重新加密
+
+Game screen: rupees, max hearts and stamina, Korok seeds, weapon, bow and shield durability and bonuses, armour upgrades and dyes, horse bonds, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version
+= 遊戲畫面：盧比、心心和精力上限、克洛格果實、武器、弓和盾的耐久度與加成、防具強化與染色、馬匹羈絆，以及按名稱顯示的材料（附一鍵設為遊戲上限 999 的按鈕）、食物和箭的數量。支援任意版本的 Wii U 和 Switch 存檔
+
+main.dat and Villager0\personal.dat, each with its header file beside it (title id 01006F8002326000)
+= main.dat 和 Villager0\personal.dat，旁邊各有標頭檔（遊戲 ID 01006F8002326000）
+
+Game screen: money, bond fragments, difficulty and mode; every character's class, level, experience, skill points, stats, inherited skills and equipment; the convoy, items, ingots (with a Max crafting materials button), Emblem bonds, supports and bond rings
+= 遊戲畫面：金錢、羈絆碎片、難度和模式；每個角色的兵種、等級、經驗、技能點、能力值、繼承技能和裝備；運輸隊、道具、金屬錠（附材料最大化按鈕）、紋章士羈絆、支援和羈絆戒指
+
+Auto or Manual0 (title id 0100A6301214E000)
+= Auto 或 Manual0（遊戲 ID 0100A6301214E000）
+
+Level {0} is too high for this class, which ends at level {1}
+= 等級 {0} 對該兵種過高，該兵種最高為等級 {1}
+
+By defeating a Klamber on a ship (1)
+= 打敗船上的Klamber (1)
+
+By defeating a Klamber on a ship (2)
+= 打敗船上的Klamber (2)
+
+Underwater near the island with palm trees (1)
+= 水下，棕櫚樹小島附近 (1)
+
+Underwater near the island with palm trees (2)
+= 水下，棕櫚樹小島附近 (2)
+
+By spraying the blue bird above the amphitheater (1)
+= 向圓形劇場上方的藍鳥噴水 (1)
+
+By spraying the blue bird above the amphitheater (2)
+= 向圓形劇場上方的藍鳥噴水 (2)
+
+Above a cloud in the Sand Bird level (1)
+= 沙鳥關卡的雲朵上方 (1)
+
+Above a cloud in the Sand Bird level (2)
+= 沙鳥關卡的雲朵上方 (2)
+
+Above a cloud in the Sand Bird level (3)
+= 沙鳥關卡的雲朵上方 (3)
+
+Above a cloud in the Sand Bird level (4)
+= 沙鳥關卡的雲朵上方 (4)
+
+Inside a basket near the entrance (1)
+= 入口附近的籃子裡 (1)
+
+Inside a basket near the entrance (2)
+= 入口附近的籃子裡 (2)
+
+Inside a basket near the entrance (3)
+= 入口附近的籃子裡 (3)
+
+Inside a basket on the beach (1)
+= 海灘上的籃子裡 (1)
+
+Inside a basket on the beach (2)
+= 海灘上的籃子裡 (2)
+
+Inside a basket on the beach (3)
+= 海灘上的籃子裡 (3)
+
+By eating a blue butterfly with Yoshi near the sunflowers (1)
+= 讓耀西吃掉向日葵附近的藍蝴蝶 (1)
+
+By eating a blue butterfly with Yoshi near the sunflowers (2)
+= 讓耀西吃掉向日葵附近的藍蝴蝶 (2)
+
+Given by a dirty Noki near the left pool (1)
+= 由左側水池附近髒兮兮的Noki贈送 (1)
+
+Given by a dirty Noki near the left pool (2)
+= 由左側水池附近髒兮兮的Noki贈送 (2)
+
+Given by a dirty Noki near the lawn chairs (1)
+= 由躺椅附近髒兮兮的Noki贈送 (1)
+
+Given by a dirty Noki near the lawn chairs (2)
+= 由躺椅附近髒兮兮的Noki贈送 (2)
+
+Hidden in one of the set of seven brown tiles on the left side (1)
+= 藏在左側七塊棕色方磚之一中 (1)
+
+Hidden in one of the set of seven brown tiles on the left side (2)
+= 藏在左側七塊棕色方磚之一中 (2)
+
+By spraying a vase in the ancient Noki king's tomb (1)
+= 向古代Noki國王陵墓裡的花瓶噴水 (1)
+
+By spraying a vase in the ancient Noki king's tomb (2)
+= 向古代Noki國王陵墓裡的花瓶噴水 (2)
+
+At the top of a pillar in the underwater city (1)
+= 水下城市的柱子頂端 (1)
+
+At the top of a pillar in the underwater city (2)
+= 水下城市的柱子頂端 (2)
+
+At the top of a pillar in the underwater city (3)
+= 水下城市的柱子頂端 (3)
+
+At the top of a pillar in the underwater city (4)
+= 水下城市的柱子頂端 (4)
+
+By cleaning a Pianta after the bridge (1)
+= 清洗橋後面的一個Pianta (1)
+
+By cleaning a Pianta after the bridge (2)
+= 清洗橋後面的一個Pianta (2)
+
+By cleaning a Pianta near the fruit tree (1)
+= 清洗果樹附近的一個Pianta (1)
+
+By cleaning a Pianta near the fruit tree (2)
+= 清洗果樹附近的一個Pianta (2)
+
+Inside a M on the floor near the golden mushroom (1)
+= 金色蘑菇附近地面上的M裡 (1)
+
+Inside a M on the floor near the golden mushroom (2)
+= 金色蘑菇附近地面上的M裡 (2)
+
+Around the last platform (1)
+= 最後一個平臺周圍 (1)
+
+Around the last platform (2)
+= 最後一個平臺周圍 (2)
+
+Around the last platform (3)
+= 最後一個平臺周圍 (3)
+
+Around the last platform (4)
+= 最後一個平臺周圍 (4)
+
+Around the last platform (5)
+= 最後一個平臺周圍 (5)
+
+Around the last platform (6)
+= 最後一個平臺周圍 (6)
+
+Around the last platform (7)
+= 最後一個平臺周圍 (7)
+
+Around the last platform (8)
+= 最後一個平臺周圍 (8)
+
+Around the last platform (9)
+= 最後一個平臺周圍 (9)
+
+Inside a vase (1)
+= 花瓶裡 (1)
+
+Inside a vase (2)
+= 花瓶裡 (2)
+
+Inside a vase (3)
+= 花瓶裡 (3)
+
+Inside a vase (4)
+= 花瓶裡 (4)
+
+Inside a chandelier (1)
+= 枝形吊燈裡 (1)
+
+Inside a chandelier (2)
+= 枝形吊燈裡 (2)
+
+Inside a drawer (1)
+= 抽屜裡 (1)
+
+Inside a drawer (2)
+= 抽屜裡 (2)
+
+Inside a cup (1)
+= 杯子裡 (1)
+
+Inside a cup (2)
+= 杯子裡 (2)
+
+Inside a chest (1)
+= 寶箱裡 (1)
+
+Inside a chest (2)
+= 寶箱裡 (2)
+
+Inside a chest (3)
+= 寶箱裡 (3)
+
+Inside a chest (4)
+= 寶箱裡 (4)
+
+Inside a chest (5)
+= 寶箱裡 (5)
+
+Inside a chest (6)
+= 寶箱裡 (6)
+
+Inside a chest (7)
+= 寶箱裡 (7)
+
+By watering a plant (1)
+= 給植物澆水 (1)
+
+By watering a plant (2)
+= 給植物澆水 (2)
+
+By watering a plant (3)
+= 給植物澆水 (3)
+
+By watering a plant (4)
+= 給植物澆水 (4)
+
+By watering a plant (5)
+= 給植物澆水 (5)
+
+By watering a plant (6)
+= 給植物澆水 (6)
+
+By watering a plant (7)
+= 給植物澆水 (7)
+
+By watering a plant (8)
+= 給植物澆水 (8)
+
+By watering a plant (9)
+= 給植物澆水 (9)
+
+By watering a plant (10)
+= 給植物澆水 (10)
+
+By watering a plant (11)
+= 給植物澆水 (11)
+
+By watering a plant (12)
+= 給植物澆水 (12)
+
+By watering a plant (13)
+= 給植物澆水 (13)
+
+Inside a book (1)
+= 書裡 (1)
+
+Inside a book (2)
+= 書裡 (2)
+
+Gold Mouse captured (1)
+= 已捕獲金老鼠 (1)
+
+Gold Mouse captured (2)
+= 已捕獲金老鼠 (2)
+
+Inside a trophy (1)
+= 獎盃裡 (1)
+
+Inside a trophy (2)
+= 獎盃裡 (2)
+
+Inside a trophy (3)
+= 獎盃裡 (3)
+
+Inside a ceiling light (1)
+= 吸頂燈裡 (1)
+
+Inside a ceiling light (2)
+= 吸頂燈裡 (2)
+
+Inside a jar (1)
+= 罐子裡 (1)
+
+Inside a jar (2)
+= 罐子裡 (2)
+
+Inside a jar (3)
+= 罐子裡 (3)
+
+Inside a jar (4)
+= 罐子裡 (4)
+
+Inside a jar (5)
+= 罐子裡 (5)
+
+Inside a jar (6)
+= 罐子裡 (6)
+
+On a shelf (1)
+= 架子上 (1)
+
+On a shelf (2)
+= 架子上 (2)
+
+On a shelf (3)
+= 架子上 (3)
+
+On a shelf (4)
+= 架子上 (4)
+
+On a shelf (5)
+= 架子上 (5)
+
+On a shelf (6)
+= 架子上 (6)
+
+Inside a torch (1)
+= 火炬裡 (1)
+
+Inside a torch (2)
+= 火炬裡 (2)
+
+Darknut (1)
+= Darknut (1)
+
+Darknut (2)
+= Darknut (2)
+
+Wizzrobe (1)
+= Wizzrobe (1)
+
+Wizzrobe (2)
+= Wizzrobe (2)
+
+Postbox is wriggling (1)
+= 郵筒在扭動 (1)
+
+Postbox is wriggling (2)
+= 郵筒在扭動 (2)
+
+Postbox is wriggling (3)
+= 郵筒在扭動 (3)
+
+At the top of the gate (1)
+= 大門頂端 (1)
+
+At the top of the gate (2)
+= 大門頂端 (2)
+
+At the top of the gate (3)
+= 大門頂端 (3)
+
+At the top of the gate (4)
+= 大門頂端 (4)
+
+At the top of the gate (5)
+= 大門頂端 (5)
+
+At the top of the gate (6)
+= 大門頂端 (6)
+
+Near the Hall of Wealth (1)
+= 財富大廳附近 (1)
+
+Near the Hall of Wealth (2)
+= 財富大廳附近 (2)
+
+Next to Sam's bench (1)
+= Sam的長椅旁 (1)
+
+Next to Sam's bench (2)
+= Sam的長椅旁 (2)
+
+Next to Sam's bench (3)
+= Sam的長椅旁 (3)
+
+Next to the stairs (1)
+= 樓梯旁 (1)
+
+Next to the stairs (2)
+= 樓梯旁 (2)
+
+Next to the stairs (3)
+= 樓梯旁 (3)
+
+Next to the stairs (4)
+= 樓梯旁 (4)
+
+At the base of the stage (1)
+= 舞臺底部 (1)
+
+At the base of the stage (2)
+= 舞臺底部 (2)
+
+Next to a fireplace (1)
+= 壁爐旁 (1)
+
+Next to a fireplace (2)
+= 壁爐旁 (2)
+
+Next to a fireplace (3)
+= 壁爐旁 (3)

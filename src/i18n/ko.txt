@@ -17068,8 +17068,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = 먼저 에뮬레이터를 종료하세요. 세이브는 복호화된 system_data.bin입니다.
 
-Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
-= 먼저 게임 또는 에뮬레이터를 종료하세요. 무기, 방어구, 핵심 아이템은 편집하지 않습니다. 아이템 이름은 영어로 표시됩니다.
 
 Hinox defeated
 = 처치한 히녹스
@@ -17095,8 +17093,6 @@ Raises every material you already have (fruit, mushrooms, plants, fish, insects,
 Talus defeated
 = 처치한 탈루스
 
-game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows.
-= Wii U 또는 Switch 게임의 game_data.sav(모든 버전). 루피, 하트, 스태미나, 코로그 씨앗, 보스 횟수, 재료·음식·화살의 수량.
 
 Capacity
 = 용량
@@ -19309,9 +19305,6 @@ solid
 Abe
 = Abe
 
-Above a cloud in the Sand Bird level
-= Sand Bird 레벨의 구름 위
-
 Above a fountain
 = 분수 위
 
@@ -19363,9 +19356,6 @@ Armos
 Armos Knight
 = Armos Knight
 
-Around the last platform
-= 마지막 플랫폼 주변
-
 Aryll
 = Aryll
 
@@ -19374,9 +19364,6 @@ Astral path appeared
 
 At one end of the river
 = 강의 한쪽 끝
-
-At the base of the stage
-= 스테이지 아래쪽
 
 At the end of the Turbo Nozzle mini-game
 = Turbo Nozzle 미니게임의 끝
@@ -19387,17 +19374,11 @@ At the end of the amphitheater path, between two walls
 At the end of the slide mini-game
 = 슬라이드 미니게임의 끝
 
-At the top of a pillar in the underwater city
-= 수중 도시의 기둥 위
-
 At the top of a platform near the two clouds
 = 구름 두 개 근처 플랫폼 위
 
 At the top of a pole near the amphitheater
 = 원형극장 근처 기둥 위
-
-At the top of the gate
-= 문 위
 
 At the top of the highest platform of the swinging ships
 = 흔들리는 배들의 가장 높은 플랫폼 위
@@ -19693,14 +19674,8 @@ Button moving wall pressed
 Button releasing Boos pressed
 = Boos 해방 버튼 누름
 
-By cleaning a Pianta after the bridge
-= 다리 이후의 Pianta 청소
-
 By cleaning a Pianta near the couple
 = 커플 근처의 Pianta 청소
-
-By cleaning a Pianta near the fruit tree
-= 과일 나무 근처의 Pianta 청소
 
 By cleaning a Pianta near the giant tree
 = 거대한 나무 근처의 Pianta 청소
@@ -19735,9 +19710,6 @@ By defeating Bowser
 By defeating a Blooper inside the yellow cage
 = 노란 우리 안의 Blooper 처치
 
-By defeating a Klamber on a ship
-= 배 위의 Klamber 처치
-
 By defeating a Pokey at the top of the windmill
 = 풍차 꼭대기의 Pokey 처치
 
@@ -19764,9 +19736,6 @@ By eating a blue butterfly with Yoshi
 
 By eating a blue butterfly with Yoshi near the pond
 = Yoshi로 연못 근처의 파란 나비 먹기
-
-By eating a blue butterfly with Yoshi near the sunflowers
-= Yoshi로 해바라기 근처의 파란 나비 먹기
 
 By eating bees with Yoshi
 = Yoshi로 벌 먹기
@@ -19816,14 +19785,8 @@ By spraying a torch in front of the hotel
 By spraying a torch in the casino
 = 카지노의 횃불에 물 뿌리기
 
-By spraying a vase in the ancient Noki king's tomb
-= 고대 Noki 왕의 무덤 안의 항아리에 물 뿌리기
-
 By spraying a windmill near the 3 bells
 = 종 3개 근처의 풍차에 물 뿌리기
-
-By spraying the blue bird above the amphitheater
-= 원형 극장 위의 파란 새에 물 뿌리기
 
 By spraying the blue bird at the entrance
 = 입구의 파란 새에 물 뿌리기
@@ -19926,9 +19889,6 @@ Crab
 
 Dampa the Sailor
 = Dampa the Sailor
-
-Darknut
-= Darknut
 
 David, Jr.
 = David, Jr.
@@ -20314,12 +20274,6 @@ Garrickson
 Gillian
 = Gillian
 
-Given by a dirty Noki near the lawn chairs
-= 잔디 의자 근처의 더러운 Noki에게서 받음
-
-Given by a dirty Noki near the left pool
-= 왼쪽 수영장 근처의 더러운 Noki에게서 받음
-
 Given by a dirty Pianta
 = 더러운 Pianta에게서 받음
 
@@ -20433,9 +20387,6 @@ Hidden in a wall near a climbable ledge above the second vase
 
 Hidden in a wall near a climbable ledge near the second vase
 = 두 번째 항아리 근처 오를 수 있는 턱 근처의 벽에 숨겨져 있음
-
-Hidden in one of the set of seven brown tiles on the left side
-= 왼쪽의 갈색 타일 7개 중 하나에 숨겨져 있음
 
 Hidden in one of the set of two alcoves on the very left side
 = 맨 왼쪽의 벽감 2개 중 하나에 숨겨져 있음
@@ -20581,9 +20532,6 @@ Inside a M on the ceiling below the village
 Inside a M on the floor near the Ricco Tower
 = Ricco Tower 근처 바닥의 M 안
 
-Inside a M on the floor near the golden mushroom
-= 황금 버섯 근처 바닥의 M 안
-
 Inside a M on the floor of a ship
 = 배 바닥의 M 안
 
@@ -20683,12 +20631,6 @@ Inside a ◯ on the side of the Ferris wheel axe
 Inside a ◯ on the towers building
 = 탑 건물 위의 ◯ 안
 
-Inside a basket near the entrance
-= 입구 근처 바구니 안
-
-Inside a basket on the beach
-= 해변의 바구니 안
-
 Inside a blue shine outline near the cannon
 = 대포 근처 파란 빛 윤곽 안
 
@@ -20697,9 +20639,6 @@ Inside a blue shine outline near the sunflowers
 
 Inside a blue shine outline on the wall near the Ricco Tower
 = Ricco Tower 근처 벽의 파란 빛 윤곽 안
-
-Inside a book
-= 책 안
 
 Inside a bookshelf
 = 책장 안
@@ -20731,9 +20670,6 @@ Inside a crate near the Ricco Tower
 Inside a cubboard
 = 수납장 안
 
-Inside a cup
-= 컵 안
-
 Inside a cupboard
 = 찬장 안
 
@@ -20745,9 +20681,6 @@ Inside a green cage near the swinging ships
 
 Inside a gutter
 = 배수로 안
-
-Inside a jar
-= 항아리 안
 
 Inside a oven
 = 오븐 안
@@ -20769,15 +20702,6 @@ Inside a shine drawing in the sand near the lighthouse
 
 Inside a statue
 = 동상 안
-
-Inside a torch
-= 횃불 안
-
-Inside a trophy
-= 트로피 안
-
-Inside a vase
-= 꽃병 안
 
 Inside a wardrobe
 = 옷장 안
@@ -21415,29 +21339,17 @@ Nayru's Pearl
 Near Chu Jelly Juice Shop
 = Chu Jelly Juice Shop 근처
 
-Near the Hall of Wealth
-= Hall of Wealth 근처
-
 New Game +
 = 뉴 게임 +
 
-Next to Sam's bench
-= Sam의 벤치 옆
-
 Next to a bookshelf
 = 책장 옆
-
-Next to a fireplace
-= 벽난로 옆
 
 Next to the counter
 = 카운터 옆
 
 Next to the door
 = 문 옆
-
-Next to the stairs
-= 계단 옆
 
 Niko
 = Niko
@@ -21474,9 +21386,6 @@ On a ledge near the towers building
 
 On a platform at the top of a palm tree
 = 야자나무 꼭대기의 플랫폼 위
-
-On a shelf
-= 선반 위
 
 On a table
 = 탁자 위
@@ -23542,9 +23451,6 @@ Underwater following a school of blue fish
 Underwater following a school of red fish
 = 빨간 물고기 떼를 따라간 물속
 
-Underwater near the island with palm trees
-= 야자나무가 있는 섬 근처 물속
-
 Underwater near the wooden planks in the river
 = 강의 나무 널빤지 근처 물속
 
@@ -23595,9 +23501,6 @@ Windfall Island: Received from Mila
 
 Windfall's Gang of Boys, The Killer Bees
 = Windfall's Gang of Boys, The Killer Bees
-
-Wizzrobe
-= Wizzrobe
 
 Yoshi unlocked
 = Yoshi 잠금 해제됨
@@ -29405,8 +29308,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
 = 게임 화면: 묵주, 조개 파편, 가면, 비단, 바늘, 능력, 문장, 도구, 아이템. 복호화하고 저장할 때 다시 암호화합니다.
 
-Game screen: rupees, monster parts, max hearts and stamina, Korok seeds, boss counts, play time, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version. Checked on a public save
-= 게임 화면: 루피, 몬스터 부위, 최대 하트와 스태미나, 코로그 씨앗, 보스 처치 수, 플레이 시간, 재료 수량(제작 재료 최대로 버튼으로 게임의 한도인 999까지), 음식과 화살(이름 기준). 모든 게임 버전의 Wii U 및 Switch 세이브를 지원합니다. 공개 세이브로 확인했으며
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save
 = 게임 화면: 점수, 생명, 레벨, 체력, 마나, 네 가지 능력치, 사용 가능한 포인트, 모든 무기의 탄약. 공개 세이브로 확인했으며
@@ -43516,3 +43417,579 @@ To add an item you don't have, type its name in the filter and set how many you 
 
 Pokédex
 = 포켓몬 도감
+
+Afternoon
+= 오후
+
+Morning
+= 오전
+
+Airport colour
+= 비행장 색상
+
+Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.
+= Animal Crossing: New Horizons 세이브: 옆에 있는 헤더 파일로 복호화하고 저장할 때 다시 암호화합니다. 두 파일을 함께 두세요.
+
+This Animal Crossing: New Horizons save is from a newer version of the game than the editor knows, so it isn't opened.
+= 이 Animal Crossing: New Horizons 세이브는 편집기가 아는 것보다 새로운 게임 버전의 것이라 열지 않습니다.
+
+This looks like an Animal Crossing: New Horizons save, but the header file that opens it is missing or belongs to another save. Open main.dat with mainHeader.dat beside it, or personal.dat with personalHeader.dat beside it.
+= Animal Crossing: New Horizons 세이브로 보이지만 이를 여는 헤더 파일이 없거나 다른 세이브의 것입니다. main.dat은 mainHeader.dat과, personal.dat은 personalHeader.dat과 같은 곳에 두고 여세요.
+
+Bells carried
+= 소지한 벨
+
+Bells in the bank
+= 저금한 벨
+
+Nook Miles
+= 너굴 마일
+
+Hotel tickets
+= 호텔 티켓
+
+Bond (%)
+= 친밀도 (%)
+
+Catchphrase
+= 말버릇
+
+Choose an item for this slot before its count
+= 개수보다 먼저 이 칸의 아이템을 고르세요
+
+Close the game first. Keep the header file (mainHeader.dat) beside this one: the save can't be read without it. Money, pockets, storage and recipes are in each resident's personal.dat, in the Villager0 to Villager7 folders.
+= 먼저 게임을 종료하세요. 헤더 파일(mainHeader.dat)을 이 파일 옆에 두세요. 없으면 세이브를 읽을 수 없습니다. 돈, 주머니, 수납, 레시피는 Villager0~Villager7 폴더에 있는 각 주민의 personal.dat에 있습니다.
+
+Close the game first. Keep the header file (personalHeader.dat) beside this one: the save can't be read without it. Wrapped items are shown but not changed, and a changed item starts in its standard colour.
+= 먼저 게임을 종료하세요. 헤더 파일(personalHeader.dat)을 이 파일 옆에 두세요. 없으면 세이브를 읽을 수 없습니다. 포장된 아이템은 보이기만 하고 바꾸지 않으며, 바꾼 아이템은 기본 색상으로 시작합니다.
+
+Close the game or emulator first. Key items and the map are not edited. Item names show in English.
+= 먼저 게임이나 에뮬레이터를 종료하세요. 중요한 물건과 지도는 편집하지 않습니다. 아이템 이름은 영어로 표시됩니다.
+
+Critical hit up plus
+= 치명타 상승 (강)
+
+Daisy Mae's price
+= 무파니의 판매가
+
+Extra pockets
+= 추가 주머니
+
+Pockets
+= 주머니
+
+Fills the first stack you have of each crafting material to 30, the most one slot holds. Materials you have none of are left alone.
+= 가지고 있는 각 재료의 첫 번째 묶음을 한 칸의 최대치인 30으로 채웁니다. 없는 재료는 그대로 둡니다.
+
+Five-shot burst
+= 5연사
+
+Five-shot burst plus
+= 5연사 (강)
+
+Handed in
+= 건넨 수
+
+Hemisphere
+= 반구
+
+Houses
+= 집
+
+Known
+= 습득
+
+Long throw
+= 멀리 던지기
+
+Long throw plus
+= 멀리 던지기 (강)
+
+Moving out
+= 이사 예정
+
+Native flower
+= 섬의 꽃
+
+Native fruit
+= 섬의 특산 과일
+
+Quick shot plus
+= 속사 (강)
+
+Resident
+= 주민
+
+Shield guard up
+= 방패 가드 상승
+
+Shield guard up plus
+= 방패 가드 상승 (강)
+
+Shield surf up
+= 방패 서핑 상승
+
+Shield surf up plus
+= 방패 서핑 상승 (강)
+
+Turnip prices
+= 무 가격
+
+Villagers
+= 동물 주민
+
+game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows.
+= Wii U 또는 Switch판의 game_data.sav(모든 버전). 루피, 하트, 스태미나, 무기, 활, 방패, 방어구, 말, 그리고 소재, 요리, 화살의 개수.
+
+main.dat: the island, turnip prices, villagers and house loans. Each resident's money and items are in personal.dat in their Villager folder.
+= main.dat: 섬, 무 가격, 동물 주민, 집 대출금. 각 주민의 돈과 아이템은 해당 Villager 폴더의 personal.dat에 있습니다.
+
+personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, storage, recipes and reactions. The island itself is in main.dat.
+= Villager 폴더의 personal.dat: 주민 한 명의 벨, 너굴 마일, 주머니, 수납, 레시피, 리액션. 섬 자체는 main.dat에 있습니다.
+
+{0}: one slot holds {1} at most
+= {0}: 한 칸에는 최대 {1}개까지 들어갑니다
+
+Auto or Manual save files from the Switch game: money, every character's class, level, stats, equipment and skills, the convoy, items, bonds and supports.
+= Switch 게임의 Auto 또는 Manual 세이브 파일: 소지금, 각 캐릭터의 병종, 레벨, 능력치, 장비, 스킬, 수송대, 아이템, 인연, 지원.
+
+Bond fragments
+= 인연의 조각
+
+Bond rings
+= 인연의 반지
+
+Close the game or emulator first. A new class starts at its first level, as in the game, unless you set the level too. Names show in English.
+= 먼저 게임이나 에뮬레이터를 종료하세요. 병종을 바꾸면 레벨을 따로 정하지 않는 한 게임에서처럼 첫 레벨부터 시작합니다. 이름은 영어로 표시됩니다.
+
+Convoy
+= 수송대
+
+Copies
+= 보유 수
+
+Emblem bonds
+= 문장사와의 인연
+
+Forge level
+= 연성 레벨
+
+Ingots
+= 주괴
+
+Inherited skill 1
+= 계승 스킬 1
+
+Inherited skill 2
+= 계승 스킬 2
+
+Sets iron, steel and silver ingots to 9999, the most the game keeps.
+= 철, 강철, 은 주괴를 게임의 최대치인 9999로 설정합니다.
+
+Supports
+= 지원
+
+Unit
+= 유닛
+
+Uses
+= 사용 횟수
+
+With
+= 상대
+
+{0}: this character already knows a stronger version
+= {0}: 이 캐릭터는 이미 더 강한 버전을 알고 있습니다
+
+Game screens: Bells, Nook Miles, pockets, storage, recipes, reactions, turnip prices, villager friendship, house loans and the island's fruit, flower, airport colour and hemisphere, with a Max crafting materials button. Decrypted with the header file beside the save and encrypted again
+= 게임 화면: 벨, 마일, 주머니, 수납, DIY 레시피, 리액션, 무 가격, 주민 친밀도, 주택 대출, 섬의 과일, 꽃, 비행장 색상, 반구. 제작 재료 최대 버튼 포함. 세이브 옆의 헤더 파일로 복호화한 뒤 다시 암호화합니다
+
+Game screen: rupees, max hearts and stamina, Korok seeds, weapon, bow and shield durability and bonuses, armour upgrades and dyes, horse bonds, and the amounts of materials (with a Max crafting materials button at the game's 999 limit), food and arrows by name. Wii U and Switch saves of any game version
+= 게임 화면: 루피, 하트와 기력 최대치, 코로그 열매, 무기·활·방패의 내구도와 보너스, 방어구 강화와 염색, 말의 유대, 재료(게임 한도 999로 채우는 버튼 포함)·음식·화살 수량을 이름으로 표시. 모든 버전의 Wii U 및 Switch 세이브
+
+main.dat and Villager0\personal.dat, each with its header file beside it (title id 01006F8002326000)
+= main.dat 및 Villager0\personal.dat, 각각 옆에 헤더 파일 필요 (타이틀 ID 01006F8002326000)
+
+Game screen: money, bond fragments, difficulty and mode; every character's class, level, experience, skill points, stats, inherited skills and equipment; the convoy, items, ingots (with a Max crafting materials button), Emblem bonds, supports and bond rings
+= 게임 화면: 소지금, 인연의 조각, 난이도, 모드. 각 캐릭터의 병종, 레벨, 경험치, SP, 능력치, 계승 스킬, 장비. 수송대, 아이템, 주괴(최대 버튼 포함), 문장사와의 인연, 지원, 인연의 반지
+
+Auto or Manual0 (title id 0100A6301214E000)
+= Auto 또는 Manual0 (타이틀 ID 0100A6301214E000)
+
+Level {0} is too high for this class, which ends at level {1}
+= 이 병종은 레벨 {1}까지이므로 레벨 {0}은(는) 너무 높습니다
+
+By defeating a Klamber on a ship (1)
+= 배 위의 Klamber 처치 (1)
+
+By defeating a Klamber on a ship (2)
+= 배 위의 Klamber 처치 (2)
+
+Underwater near the island with palm trees (1)
+= 야자나무가 있는 섬 근처 물속 (1)
+
+Underwater near the island with palm trees (2)
+= 야자나무가 있는 섬 근처 물속 (2)
+
+By spraying the blue bird above the amphitheater (1)
+= 원형 극장 위의 파란 새에 물 뿌리기 (1)
+
+By spraying the blue bird above the amphitheater (2)
+= 원형 극장 위의 파란 새에 물 뿌리기 (2)
+
+Above a cloud in the Sand Bird level (1)
+= Sand Bird 레벨의 구름 위 (1)
+
+Above a cloud in the Sand Bird level (2)
+= Sand Bird 레벨의 구름 위 (2)
+
+Above a cloud in the Sand Bird level (3)
+= Sand Bird 레벨의 구름 위 (3)
+
+Above a cloud in the Sand Bird level (4)
+= Sand Bird 레벨의 구름 위 (4)
+
+Inside a basket near the entrance (1)
+= 입구 근처 바구니 안 (1)
+
+Inside a basket near the entrance (2)
+= 입구 근처 바구니 안 (2)
+
+Inside a basket near the entrance (3)
+= 입구 근처 바구니 안 (3)
+
+Inside a basket on the beach (1)
+= 해변의 바구니 안 (1)
+
+Inside a basket on the beach (2)
+= 해변의 바구니 안 (2)
+
+Inside a basket on the beach (3)
+= 해변의 바구니 안 (3)
+
+By eating a blue butterfly with Yoshi near the sunflowers (1)
+= Yoshi로 해바라기 근처의 파란 나비 먹기 (1)
+
+By eating a blue butterfly with Yoshi near the sunflowers (2)
+= Yoshi로 해바라기 근처의 파란 나비 먹기 (2)
+
+Given by a dirty Noki near the left pool (1)
+= 왼쪽 수영장 근처의 더러운 Noki에게서 받음 (1)
+
+Given by a dirty Noki near the left pool (2)
+= 왼쪽 수영장 근처의 더러운 Noki에게서 받음 (2)
+
+Given by a dirty Noki near the lawn chairs (1)
+= 잔디 의자 근처의 더러운 Noki에게서 받음 (1)
+
+Given by a dirty Noki near the lawn chairs (2)
+= 잔디 의자 근처의 더러운 Noki에게서 받음 (2)
+
+Hidden in one of the set of seven brown tiles on the left side (1)
+= 왼쪽의 갈색 타일 7개 중 하나에 숨겨져 있음 (1)
+
+Hidden in one of the set of seven brown tiles on the left side (2)
+= 왼쪽의 갈색 타일 7개 중 하나에 숨겨져 있음 (2)
+
+By spraying a vase in the ancient Noki king's tomb (1)
+= 고대 Noki 왕의 무덤 안의 항아리에 물 뿌리기 (1)
+
+By spraying a vase in the ancient Noki king's tomb (2)
+= 고대 Noki 왕의 무덤 안의 항아리에 물 뿌리기 (2)
+
+At the top of a pillar in the underwater city (1)
+= 수중 도시의 기둥 위 (1)
+
+At the top of a pillar in the underwater city (2)
+= 수중 도시의 기둥 위 (2)
+
+At the top of a pillar in the underwater city (3)
+= 수중 도시의 기둥 위 (3)
+
+At the top of a pillar in the underwater city (4)
+= 수중 도시의 기둥 위 (4)
+
+By cleaning a Pianta after the bridge (1)
+= 다리 이후의 Pianta 청소 (1)
+
+By cleaning a Pianta after the bridge (2)
+= 다리 이후의 Pianta 청소 (2)
+
+By cleaning a Pianta near the fruit tree (1)
+= 과일 나무 근처의 Pianta 청소 (1)
+
+By cleaning a Pianta near the fruit tree (2)
+= 과일 나무 근처의 Pianta 청소 (2)
+
+Inside a M on the floor near the golden mushroom (1)
+= 황금 버섯 근처 바닥의 M 안 (1)
+
+Inside a M on the floor near the golden mushroom (2)
+= 황금 버섯 근처 바닥의 M 안 (2)
+
+Around the last platform (1)
+= 마지막 플랫폼 주변 (1)
+
+Around the last platform (2)
+= 마지막 플랫폼 주변 (2)
+
+Around the last platform (3)
+= 마지막 플랫폼 주변 (3)
+
+Around the last platform (4)
+= 마지막 플랫폼 주변 (4)
+
+Around the last platform (5)
+= 마지막 플랫폼 주변 (5)
+
+Around the last platform (6)
+= 마지막 플랫폼 주변 (6)
+
+Around the last platform (7)
+= 마지막 플랫폼 주변 (7)
+
+Around the last platform (8)
+= 마지막 플랫폼 주변 (8)
+
+Around the last platform (9)
+= 마지막 플랫폼 주변 (9)
+
+Inside a vase (1)
+= 꽃병 안 (1)
+
+Inside a vase (2)
+= 꽃병 안 (2)
+
+Inside a vase (3)
+= 꽃병 안 (3)
+
+Inside a vase (4)
+= 꽃병 안 (4)
+
+Inside a chandelier (1)
+= 샹들리에 안 (1)
+
+Inside a chandelier (2)
+= 샹들리에 안 (2)
+
+Inside a drawer (1)
+= 서랍 안 (1)
+
+Inside a drawer (2)
+= 서랍 안 (2)
+
+Inside a cup (1)
+= 컵 안 (1)
+
+Inside a cup (2)
+= 컵 안 (2)
+
+Inside a chest (1)
+= 상자 안 (1)
+
+Inside a chest (2)
+= 상자 안 (2)
+
+Inside a chest (3)
+= 상자 안 (3)
+
+Inside a chest (4)
+= 상자 안 (4)
+
+Inside a chest (5)
+= 상자 안 (5)
+
+Inside a chest (6)
+= 상자 안 (6)
+
+Inside a chest (7)
+= 상자 안 (7)
+
+By watering a plant (1)
+= 식물에 물 주기 (1)
+
+By watering a plant (2)
+= 식물에 물 주기 (2)
+
+By watering a plant (3)
+= 식물에 물 주기 (3)
+
+By watering a plant (4)
+= 식물에 물 주기 (4)
+
+By watering a plant (5)
+= 식물에 물 주기 (5)
+
+By watering a plant (6)
+= 식물에 물 주기 (6)
+
+By watering a plant (7)
+= 식물에 물 주기 (7)
+
+By watering a plant (8)
+= 식물에 물 주기 (8)
+
+By watering a plant (9)
+= 식물에 물 주기 (9)
+
+By watering a plant (10)
+= 식물에 물 주기 (10)
+
+By watering a plant (11)
+= 식물에 물 주기 (11)
+
+By watering a plant (12)
+= 식물에 물 주기 (12)
+
+By watering a plant (13)
+= 식물에 물 주기 (13)
+
+Inside a book (1)
+= 책 안 (1)
+
+Inside a book (2)
+= 책 안 (2)
+
+Gold Mouse captured (1)
+= Gold Mouse 포획함 (1)
+
+Gold Mouse captured (2)
+= Gold Mouse 포획함 (2)
+
+Inside a trophy (1)
+= 트로피 안 (1)
+
+Inside a trophy (2)
+= 트로피 안 (2)
+
+Inside a trophy (3)
+= 트로피 안 (3)
+
+Inside a ceiling light (1)
+= 천장 조명 안 (1)
+
+Inside a ceiling light (2)
+= 천장 조명 안 (2)
+
+Inside a jar (1)
+= 항아리 안 (1)
+
+Inside a jar (2)
+= 항아리 안 (2)
+
+Inside a jar (3)
+= 항아리 안 (3)
+
+Inside a jar (4)
+= 항아리 안 (4)
+
+Inside a jar (5)
+= 항아리 안 (5)
+
+Inside a jar (6)
+= 항아리 안 (6)
+
+On a shelf (1)
+= 선반 위 (1)
+
+On a shelf (2)
+= 선반 위 (2)
+
+On a shelf (3)
+= 선반 위 (3)
+
+On a shelf (4)
+= 선반 위 (4)
+
+On a shelf (5)
+= 선반 위 (5)
+
+On a shelf (6)
+= 선반 위 (6)
+
+Inside a torch (1)
+= 횃불 안 (1)
+
+Inside a torch (2)
+= 횃불 안 (2)
+
+Darknut (1)
+= Darknut (1)
+
+Darknut (2)
+= Darknut (2)
+
+Wizzrobe (1)
+= Wizzrobe (1)
+
+Wizzrobe (2)
+= Wizzrobe (2)
+
+Postbox is wriggling (1)
+= 우체통이 꿈틀거림 (1)
+
+Postbox is wriggling (2)
+= 우체통이 꿈틀거림 (2)
+
+Postbox is wriggling (3)
+= 우체통이 꿈틀거림 (3)
+
+At the top of the gate (1)
+= 문 위 (1)
+
+At the top of the gate (2)
+= 문 위 (2)
+
+At the top of the gate (3)
+= 문 위 (3)
+
+At the top of the gate (4)
+= 문 위 (4)
+
+At the top of the gate (5)
+= 문 위 (5)
+
+At the top of the gate (6)
+= 문 위 (6)
+
+Near the Hall of Wealth (1)
+= Hall of Wealth 근처 (1)
+
+Near the Hall of Wealth (2)
+= Hall of Wealth 근처 (2)
+
+Next to Sam's bench (1)
+= Sam의 벤치 옆 (1)
+
+Next to Sam's bench (2)
+= Sam의 벤치 옆 (2)
+
+Next to Sam's bench (3)
+= Sam의 벤치 옆 (3)
+
+Next to the stairs (1)
+= 계단 옆 (1)
+
+Next to the stairs (2)
+= 계단 옆 (2)
+
+Next to the stairs (3)
+= 계단 옆 (3)
+
+Next to the stairs (4)
+= 계단 옆 (4)
+
+At the base of the stage (1)
+= 스테이지 아래쪽 (1)
+
+At the base of the stage (2)
+= 스테이지 아래쪽 (2)
+
+Next to a fireplace (1)
+= 벽난로 옆 (1)
+
+Next to a fireplace (2)
+= 벽난로 옆 (2)
+
+Next to a fireplace (3)
+= 벽난로 옆 (3)
