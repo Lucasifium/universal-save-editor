@@ -1,5 +1,5 @@
 name = "Police Force 2"
-tab = "Station"
+tab = "Profile"
 accent = [60, 90, 180]
 markers = ["/profile_0/approbation", "/profile_0/shift_num"]
 subtitle = 'profiles2.json from AppData\Local\Quadriga Games\Police Force 2. Score, shift and approval of every profile. Close the game first.'
