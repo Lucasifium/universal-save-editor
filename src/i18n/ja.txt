@@ -42865,8 +42865,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = バイナリ（アイアンマン）セーブ：値はその場で変更され、ファイルはバイナリセーブのままです。ゲームが編集に気づき、このキャンペーンの実績を付与しなくなる可能性があります。
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= ブロックのチェックサムは自動的に修正されます。ポケモンのレベルを変えると経験値と能力値も設定されます。本体から取り出したセーブ（Checkpoint、JKSM）やCitra系エミュレーターのセーブに対応します。サン・ムーンやウルトラサン・ウルトラムーンのセーブを実機の3DSに書き戻す場合は、署名ブロックの再作成が必要になることがあります（実機でのみ必要です）。
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = ゲームのレベル上限を超えたキャラクターや、あり得ないXPを持つキャラクターは、読み込めなかったりオンライン協力プレイで拒否されたりすることがあります。
@@ -42961,8 +42959,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = インベントリは複数の読み方ができるため、個数は表示のみで変更できません。
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= セーブの封印は自動的に作り直されます。ポケモンのレベルを変えると経験値と能力値も設定されます。本体（JKSV、Checkpoint）かエミュレーターの`main`ファイルを使ってください。スカーレット・バイオレットのバッグには、すでに持っている道具だけが表示されます。
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = ワールドのシードは、まだ生成されていない地形にのみ影響します。変更しても探索済みの場所は作り直されないため、新しい場所とつながらないことがあります。
@@ -43025,8 +43021,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = バイナリ（アイアンマン）セーブ：値はその場で変更され、ファイルはバイナリセーブのままです。ゲームが編集に気づき、このキャンペーンの実績を付与しなくなる可能性があります。
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= ブロックのチェックサムは自動的に修正されます。ポケモンのレベルを変えると経験値と能力値も設定されます。本体から取り出したセーブ（Checkpoint、JKSM）やCitra系エミュレーターのセーブに対応します。サン・ムーンやウルトラサン・ウルトラムーンのセーブを実機の3DSに書き戻す場合は、署名ブロックの再作成が必要になることがあります（実機でのみ必要です）。
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = ゲームのレベル上限を超えたキャラクターや、あり得ないXPを持つキャラクターは、読み込めなかったりオンライン協力プレイで拒否されたりすることがあります。
@@ -43121,8 +43115,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = インベントリは複数の読み方ができるため、個数は表示のみで変更できません。
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= セーブの封印は自動的に作り直されます。ポケモンのレベルを変えると経験値と能力値も設定されます。本体（JKSV、Checkpoint）かエミュレーターの`main`ファイルを使ってください。スカーレット・バイオレットのバッグには、すでに持っている道具だけが表示されます。
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = ワールドのシードは、まだ生成されていない地形にのみ影響します。変更しても探索済みの場所は作り直されないため、新しい場所とつながらないことがあります。
@@ -43443,3 +43435,72 @@ Naninovel
 
 Twine
 = Twine
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= チェックサムと署名は自動で作り直されます。ポケモンのレベルを変えると経験値と能力値も合わせて変わります。本体から書き出したファイル（Checkpoint、JKSM、JKSV）かエミュレーターのファイルを使ってください。
+
+Not seen
+= 未発見
+
+Effort levels
+= がんばレベル
+
+Dynamax Level
+= ダイマックスレベル
+
+Gigantamax
+= キョダイマックス
+
+Tera Type
+= テラスタイプ
+
+Alpha
+= オヤブン
+
+Hyper Training
+= すごいとっくん
+
+Satchel
+= ポーチ
+
+Picnic ingredients
+= ピクニックの食材
+
+All badges
+= すべてのバッジ
+
+Gives you every gym badge you don't have yet.
+= まだ持っていないジムバッジをすべて入手します。
+
+Heal the party
+= 手持ちを回復
+
+Restores the HP of every Pokémon in the party.
+= 手持ちのポケモン全員の HP を回復します。
+
+Raises every IV of the Pokémon in the party to its limit.
+= 手持ちのポケモンの個体値をすべて上限まで上げます。
+
+Pokédex: see all
+= 図鑑: すべて見つけた
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= 図鑑でまだ出会っていないポケモンをすべて「見つけた」にします。
+
+Pokédex: catch all
+= 図鑑: すべて捕まえた
+
+Marks every Pokémon in the Pokédex as caught.
+= 図鑑のポケモンをすべて「捕まえた」にします。
+
+{0} of {2} seen, {1} caught
+= {2} 匹中 {0} 匹を発見、{1} 匹を捕獲
+
+You have caught them all.
+= すべて捕まえました。
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= 持っていない道具を追加するには、フィルターに名前を入力して個数を設定します。
+
+Pokédex
+= ポケモン図鑑
