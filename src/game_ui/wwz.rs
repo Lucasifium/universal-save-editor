@@ -1,5 +1,6 @@
 //! World War Z: class skills, weapons, outfits and rewards.
 
+use crate::tree::esc;
 use super::{grid_head, panel, quick_action, GameCtx};
 use crate::i18n::{tr, trf, tx};
 use crate::widgets::ListBox as _;
@@ -48,10 +49,6 @@ static WEAPONS: [(&str, &str); 24] = [
 
 static CITIES: [(&str, &str); 5] =
     [("ny", tx("New York")), ("jer", tx("Jerusalem")), ("mos", tx("Moscow")), ("jpn", tx("Tokyo")), ("mar", tx("Marseille"))];
-
-fn esc(k: &str) -> String {
-    k.replace('~', "~0").replace('/', "~1")
-}
 
 fn off(v: &Value, k: &str) -> bool {
     v.get(k) == Some(&Value::Bool(false))

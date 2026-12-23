@@ -2,11 +2,10 @@
 //! `fmt::darkest`) and Darkest Dungeon II (plain JSON: the profile, a run and its heroes).
 //! One file at a time, as the games keep them: the screen shows what the open file holds.
 
-use super::{columns, fact, fmt_num, hero, note_edited, panel, quick_button, words, GameCtx};
+use super::{columns, fact, fmt_num, hero, join, note_edited, panel, quick_button, words, GameCtx};
 use crate::fmt::darkest_names::{Kind, QUIRKS, TRINKETS};
 use crate::i18n::{tr, trf};
 use crate::widgets::{self, choice_editor_named, ListBox};
-use crate::json_view::pointer_escape;
 use crate::theme;
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::{json, Map, Value};
@@ -14,10 +13,6 @@ use serde_json::{json, Map, Value};
 /// Old blood and candle light.
 const BLOOD: Color32 = Color32::from_rgb(140, 28, 24);
 const TORCH: Color32 = Color32::from_rgb(196, 120, 40);
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
 
 /// A thin rule with a diamond in the middle, between sections.
 fn rule(ui: &mut Ui, accent: Color32) {

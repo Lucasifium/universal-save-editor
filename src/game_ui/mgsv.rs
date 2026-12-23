@@ -2,6 +2,7 @@
 //! Mother Base switches and the lifetime statistics.
 
 use crate::i18n::{tr, trf};
+use crate::tree::esc;
 use crate::widgets::ScrollLock;
 use super::{hero, panel, GameCtx};
 use eframe::egui::{Color32, Grid, ScrollArea, Ui};
@@ -15,10 +16,6 @@ fn names(cx: &GameCtx, group: &str) -> Vec<String> {
         Some(Value::Object(m)) => m.keys().cloned().collect(),
         _ => vec![],
     }
-}
-
-fn esc(k: &str) -> String {
-    k.replace('~', "~0").replace('/', "~1")
 }
 
 fn grid(ui: &mut Ui, cx: &mut GameCtx, group: &str, id: &str) {

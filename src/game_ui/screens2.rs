@@ -4,14 +4,10 @@
 
 use crate::i18n::{tr, tr_any, trf};
 use crate::widgets::{ListBox, ScrollLock};
-use super::{columns, crafting, fact, fmt_num, hero, panel, quick_action, tabs, words, Game, GameCtx};
+use super::{columns, crafting, fact, fmt_num, hero, join, keys, panel, quick_action, tabs, words, Game, GameCtx};
 use crate::json_view::pointer_escape;
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
 
 /// Pointers (at most `limit`, depth-first, in file order) of objects that have `key`.
 pub fn objects_with(root: &Value, key: &str, limit: usize) -> Vec<String> {
@@ -669,8 +665,8 @@ pub fn mass_effect(ui: &mut Ui, cx: &mut GameCtx) {
 /// Mass Effect 2 and 3 story flags (loyalty, romance, who lived, imported choices) and the
 /// numbers beside them, by section.
 pub(super) fn story(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
-    let flags = keys_of(cx, "/Story flags");
-    let numbers = keys_of(cx, "/Story numbers");
+    let flags = keys(cx, "/Story flags");
+    let numbers = keys(cx, "/Story numbers");
     if flags.is_empty() && numbers.is_empty() {
         return;
     }
@@ -686,8 +682,8 @@ pub(super) fn story(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
             let fb = join("/Story flags", sec);
             let nb = join("/Story numbers", sec);
             let hit = |k: &String| q.is_empty() || k.to_lowercase().contains(&q) || sec.to_lowercase().contains(&q);
-            let f: Vec<String> = keys_of(cx, &fb).into_iter().filter(hit).collect();
-            let n: Vec<String> = keys_of(cx, &nb).into_iter().filter(hit).collect();
+            let f: Vec<String> = keys(cx, &fb).into_iter().filter(hit).collect();
+            let n: Vec<String> = keys(cx, &nb).into_iter().filter(hit).collect();
             if f.is_empty() && n.is_empty() {
                 continue;
             }
@@ -713,7 +709,7 @@ pub(super) fn story(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
 /// that have reached rank 4.
 fn power_upgrades(ui: &mut Ui, cx: &mut GameCtx, base: &str, id: &str) {
     let all = format!("{base}/Power upgrades");
-    let powers: Vec<(String, f64)> = keys_of(cx, &all)
+    let powers: Vec<(String, f64)> = keys(cx, &all)
         .into_iter()
         .filter_map(|k| {
             let rank = cx.get(&join(&format!("{base}/Powers"), &k))?.as_f64()?;
@@ -1427,7 +1423,7 @@ pub fn diablo2(ui: &mut Ui, cx: &mut GameCtx) {
     if !ways.is_empty() {
         panel(ui, "Waypoints", |ui| {
             for base in &ways {
-                let keys = keys_of(cx, base);
+                let keys = keys(cx, base);
                 let on = keys.iter().filter(|k| cx.flag(&join(base, k))).count();
                 egui::CollapsingHeader::new(trf("{0}  ({1} of {2})", &[&crate::i18n::tr_any(base.trim_start_matches("/Waypoints: ")), &on, &keys.len()])).id_salt(("d2_wp", base)).show(ui, |ui| {
                     if super::quick_button(ui, tr("Open every waypoint"), "") {
@@ -1451,7 +1447,7 @@ pub fn diablo2(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here."));
             for diff in ["Normal", "Nightmare", "Hell"] {
                 let base = format!("/Quests: {diff}");
-                let keys = keys_of(cx, &base);
+                let keys = keys(cx, &base);
                 if keys.is_empty() {
                     continue;
                 }
@@ -1877,11 +1873,11 @@ pub fn ff7_remake(ui: &mut Ui, cx: &mut GameCtx) {
 
 /// FF7 Remake: which weapons the party has, and the missing ones to add.
 fn ff7r_weapons(ui: &mut Ui, cx: &mut GameCtx) {
-    let all: Vec<(String, String, String)> = keys_of(cx, "/Weapons")
+    let all: Vec<(String, String, String)> = keys(cx, "/Weapons")
         .into_iter()
         .flat_map(|who| {
             let p = join("/Weapons", &who);
-            keys_of(cx, &p).into_iter().map(|w| (who.clone(), join(&p, &w), w)).collect::<Vec<_>>()
+            keys(cx, &p).into_iter().map(|w| (who.clone(), join(&p, &w), w)).collect::<Vec<_>>()
         })
         .collect();
     if all.is_empty() {
@@ -1907,7 +1903,7 @@ fn ff7r_weapons(ui: &mut Ui, cx: &mut GameCtx) {
 
 /// FF7 Remake / Rebirth: owned materia (level, AP, remove) and materia to add.
 fn ff7r_materia(ui: &mut Ui, cx: &mut GameCtx) {
-    let all = keys_of(cx, "/Materia");
+    let all = keys(cx, "/Materia");
     if all.is_empty() {
         return;
     }
@@ -1937,7 +1933,7 @@ fn ff7r_materia(ui: &mut Ui, cx: &mut GameCtx) {
         ui.weak(tr("Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. Level and AP go up to the materia's top level. In Remake, AP counts from the last level, so it stays below what the next level takes."));
     });
     let add = "/Add materia";
-    let kinds = keys_of(cx, add);
+    let kinds = keys(cx, add);
     if kinds.is_empty() {
         return;
     }
@@ -1945,7 +1941,7 @@ fn ff7r_materia(ui: &mut Ui, cx: &mut GameCtx) {
         let q = filter_box(ui, "ff7r_add_materia", tr("e.g. Fire, Ifrit"));
         for c in &kinds {
             let p = join(add, c);
-            let rows: Vec<(String, String)> = keys_of(cx, &p).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&p, &k))).collect();
+            let rows: Vec<(String, String)> = keys(cx, &p).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&p, &k))).collect();
             if rows.is_empty() {
                 continue;
             }
@@ -1982,17 +1978,17 @@ fn ff7r_group(name: &str) -> &str {
 
 /// FF7 Remake / Rebirth: the inventory by category (amounts, remove) and items to add.
 fn ff7r_inventory(ui: &mut Ui, cx: &mut GameCtx) {
-    let groups = keys_of(cx, "/Inventory");
+    let groups = keys(cx, "/Inventory");
     if groups.is_empty() {
         return;
     }
     panel(ui, "Inventory", |ui| {
-        let labels: Vec<String> = groups.iter().map(|g| format!("{} ({})", ff7r_group(g), keys_of(cx, &join("/Inventory", g)).len())).collect();
+        let labels: Vec<String> = groups.iter().map(|g| format!("{} ({})", ff7r_group(g), keys(cx, &join("/Inventory", g)).len())).collect();
         let t = tabs(ui, "ff7r_inv_tab", &labels);
         let g = &groups[t.min(groups.len() - 1)];
         let q = filter_box(ui, "ff7r_inv", tr("e.g. Potion, Bangle"));
         let base = join("/Inventory", g);
-        let names: Vec<String> = keys_of(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).collect();
+        let names: Vec<String> = keys(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).collect();
         egui::ScrollArea::vertical().show_list(ui, "ff7r_inv_scroll", 360.0, |ui| {
             egui::Grid::new(("ff7r_inv_grid", g.as_str())).num_columns(3).striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
                 for n in &names {
@@ -2013,7 +2009,7 @@ fn ff7r_inventory(ui: &mut Ui, cx: &mut GameCtx) {
     });
     ff7r_materia(ui, cx);
     let add = "/Add items";
-    let cats = keys_of(cx, add);
+    let cats = keys(cx, add);
     if cats.is_empty() {
         return;
     }
@@ -2021,7 +2017,7 @@ fn ff7r_inventory(ui: &mut Ui, cx: &mut GameCtx) {
         let q = filter_box(ui, "ff7r_add", tr("e.g. Elixir, Ring"));
         for c in &cats {
             let p = join(add, c);
-            let rows: Vec<(String, String)> = keys_of(cx, &p).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&p, &k))).collect();
+            let rows: Vec<(String, String)> = keys(cx, &p).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&p, &k))).collect();
             if rows.is_empty() {
                 continue;
             }
@@ -2166,7 +2162,7 @@ pub fn ff9(ui: &mut Ui, cx: &mut GameCtx) {
         });
         ui.weak(tr("Strength, Magic, Spirit and Speed are the base values before equipment and abilities. Level 99, HP 9999 and MP 999 are the game's limits."));
     });
-    let learners = keys_of(cx, &join(&base, "Abilities"));
+    let learners = keys(cx, &join(&base, "Abilities"));
     if !learners.is_empty() {
         panel(ui, tr("Abilities"), |ui| {
             let who = &learners[super::name_tabs(ui, "ff9_ap_who", &learners).min(learners.len() - 1)];
@@ -2257,7 +2253,7 @@ pub fn dying_light2(ui: &mut Ui, cx: &mut GameCtx) {
 
 pub fn dying_light(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(190, 100, 40);
-    let trees = keys_of(cx, "/Skill trees");
+    let trees = keys(cx, "/Skill trees");
     hero(ui, accent, "Dying Light", "", |ui| {
         cx.tile(ui, "Money", "/Player/Money", accent);
         for k in &trees {
@@ -2283,7 +2279,7 @@ pub fn dying_light(ui: &mut Ui, cx: &mut GameCtx) {
 /// One list of a Dying Light save: each item's count, and the condition of weapons that wear out.
 fn dying_light_items(ui: &mut Ui, cx: &mut GameCtx, title: &'static str) {
     let base = format!("/{title}");
-    let mut names = keys_of(cx, &base);
+    let mut names = keys(cx, &base);
     if names.is_empty() {
         return;
     }
@@ -2343,23 +2339,23 @@ pub fn witcher3(ui: &mut Ui, cx: &mut GameCtx) {
 
 /// A tab per group under `base`, a filter, and the group's values in a scrolling list.
 fn grouped_rows(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, hint: &str) {
-    let groups = keys_of(cx, base);
+    let groups = keys(cx, base);
     let t = tabs(ui, id, &groups);
     let Some(group) = groups.get(t) else { return };
     let q = filter_box(ui, id, hint);
     let group = join(base, group);
-    let rows: Vec<(String, String)> = keys_of(cx, &group).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&group, &k))).collect();
+    let rows: Vec<(String, String)> = keys(cx, &group).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&group, &k))).collect();
     egui::ScrollArea::vertical().show_list(ui, (id, t), 380.0, |ui| value_rows(ui, cx, &format!("{id}_{t}"), &rows));
 }
 
 /// Every value two levels under `base` that can be changed.
 fn witcher3_leaves(cx: &GameCtx, base: &str) -> Vec<String> {
-    let groups = keys_of(cx, base).into_iter().map(|g| join(base, &g));
-    groups.flat_map(|g| keys_of(cx, &g).into_iter().map(|k| join(&g, &k)).collect::<Vec<_>>()).filter(|p| cx.can_edit(p)).collect()
+    let groups = keys(cx, base).into_iter().map(|g| join(base, &g));
+    groups.flat_map(|g| keys(cx, &g).into_iter().map(|k| join(&g, &k)).collect::<Vec<_>>()).filter(|p| cx.can_edit(p)).collect()
 }
 
 fn witcher3_gear(ui: &mut Ui, cx: &mut GameCtx) {
-    if keys_of(cx, "/Gear").is_empty() {
+    if keys(cx, "/Gear").is_empty() {
         return;
     }
     panel(ui, "Gear", |ui| {
@@ -2373,14 +2369,14 @@ fn witcher3_gear(ui: &mut Ui, cx: &mut GameCtx) {
 }
 
 fn witcher3_items(ui: &mut Ui, cx: &mut GameCtx) {
-    if !keys_of(cx, "/Inventory").is_empty() {
+    if !keys(cx, "/Inventory").is_empty() {
         panel(ui, "Inventory", |ui| {
             grouped_rows(ui, cx, "w3_items", "/Inventory", tr("Type to filter…"));
             crafting::offer(Game::Witcher3, ui, cx);
             ui.weak(tr("Counts stop at the most one stack holds. Quest items and things that don't stack are shown only."));
         });
     }
-    if !keys_of(cx, "/Add items").is_empty() {
+    if !keys(cx, "/Add items").is_empty() {
         panel(ui, "Add items", |ui| {
             grouped_rows(ui, cx, "w3_add", "/Add items", tr("Type to filter…"));
             ui.weak(tr("Things Geralt isn't carrying. Set how many to put in his bag when you save."));
@@ -2389,7 +2385,7 @@ fn witcher3_items(ui: &mut Ui, cx: &mut GameCtx) {
 }
 
 fn witcher3_gwent(ui: &mut Ui, cx: &mut GameCtx) {
-    if keys_of(cx, "/Gwent").is_empty() {
+    if keys(cx, "/Gwent").is_empty() {
         return;
     }
     panel(ui, "Gwent cards", |ui| {
@@ -2569,7 +2565,7 @@ fn p3r_party(ui: &mut Ui, cx: &mut GameCtx, leader: &str) {
             cx.difficulty(ui, "Difficulty", "/Difficulty", &levels);
         });
     }
-    let party: Vec<(String, String)> = keys_of(cx, "/Party").into_iter().filter(|k| k != leader).map(|k| (k.clone(), join("/Party", &k))).collect();
+    let party: Vec<(String, String)> = keys(cx, "/Party").into_iter().filter(|k| k != leader).map(|k| (k.clone(), join("/Party", &k))).collect();
     if party.is_empty() {
         return;
     }
@@ -2596,7 +2592,7 @@ fn persona_stock(ui: &mut Ui, cx: &mut GameCtx, id: &str, note: &str) {
 }
 
 fn social_links(ui: &mut Ui, cx: &mut GameCtx, id: &str, note: &str) {
-    let rows: Vec<(String, String)> = keys_of(cx, "/Social links").into_iter().map(|k| (k.clone(), join("/Social links", &k))).collect();
+    let rows: Vec<(String, String)> = keys(cx, "/Social links").into_iter().map(|k| (k.clone(), join("/Social links", &k))).collect();
     if !rows.is_empty() {
         panel(ui, "Social Links", |ui| {
             value_rows(ui, cx, id, &rows);
@@ -2650,7 +2646,7 @@ pub fn p4g(ui: &mut Ui, cx: &mut GameCtx) {
 }
 
 fn p4g_party(ui: &mut Ui, cx: &mut GameCtx) {
-    let party: Vec<(String, String)> = keys_of(cx, "/Party").into_iter().map(|k| (k.clone(), join("/Party", &k))).collect();
+    let party: Vec<(String, String)> = keys(cx, "/Party").into_iter().map(|k| (k.clone(), join("/Party", &k))).collect();
     if party.is_empty() {
         return;
     }
@@ -2675,7 +2671,7 @@ fn p4g_bonds(ui: &mut Ui, cx: &mut GameCtx) {
 
 pub fn p5s(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(220, 30, 40);
-    let slots: Vec<String> = keys_of(cx, "").into_iter().filter(|k| cx.get(&join(&join("", k), "Money")).is_some()).collect();
+    let slots: Vec<String> = keys(cx, "").into_iter().filter(|k| cx.get(&join(&join("", k), "Money")).is_some()).collect();
     if slots.is_empty() {
         return;
     }
@@ -2709,7 +2705,7 @@ const P5S_CATEGORIES: [&str; 2] = [crate::i18n::tx("Cooking ingredients"), crate
 
 fn p5s_party(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
     let list = join(base, "Party");
-    let party: Vec<(String, String)> = keys_of(cx, &list).into_iter().map(|k| (crate::i18n::tr_any(&k).to_string(), join(&list, &k))).collect();
+    let party: Vec<(String, String)> = keys(cx, &list).into_iter().map(|k| (crate::i18n::tr_any(&k).to_string(), join(&list, &k))).collect();
     panel(ui, "Party", |ui| {
         p5s_levels(ui, cx, "p5s_party", &party);
         ui.weak(tr("Setting a level also sets the experience it starts at. Futaba always has the protagonist's level."));
@@ -2720,12 +2716,12 @@ fn p5s_party(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
 
 fn p5s_personas(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
     let list = join(base, "Carried");
-    let slots: Vec<(String, String)> = keys_of(cx, &list).into_iter().map(|k| (cx.text(&join(&list, &k)).unwrap_or_default(), join(&list, &k))).collect();
+    let slots: Vec<(String, String)> = keys(cx, &list).into_iter().map(|k| (cx.text(&join(&list, &k)).unwrap_or_default(), join(&list, &k))).collect();
     let all = join(base, "Personas");
     let mut held: Vec<(String, String)> = slots.iter().filter(|(n, _)| n != "None").map(|(n, _)| (n.clone(), join(&all, n))).collect();
     if slots.is_empty() {
         // The list couldn't be read: every Persona's level and skills instead.
-        held = keys_of(cx, &all).into_iter().map(|n| (n.clone(), join(&all, &n))).collect();
+        held = keys(cx, &all).into_iter().map(|n| (n.clone(), join(&all, &n))).collect();
     }
     let carried = |ui: &mut Ui, cx: &mut GameCtx| {
         ui.horizontal_wrapped(|ui| {
@@ -2787,7 +2783,7 @@ fn p5s_levels(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, String)]
 /// The AP rows of one ability list, with a button that fills them all.
 fn ap_rows(ui: &mut Ui, cx: &mut GameCtx, id: &str, all: &str) {
     // The most a row accepts is what the ability costs.
-    let costs: Vec<(String, String, i64)> = keys_of(cx, all)
+    let costs: Vec<(String, String, i64)> = keys(cx, all)
         .into_iter()
         .map(|k| {
             let p = join(all, &k);
@@ -2837,7 +2833,7 @@ pub fn ffx2(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, tr("Abilities"), |ui| {
         let members: Vec<String> = ["Yuna", "Rikku", "Paine"].map(String::from).to_vec();
         let base = join("/Abilities", &members[super::name_tabs(ui, "ffx2_ap_who", &members)]);
-        let dresses = keys_of(cx, &base);
+        let dresses = keys(cx, &base);
         if dresses.is_empty() {
             return;
         }
@@ -2845,7 +2841,7 @@ pub fn ffx2(ui: &mut Ui, cx: &mut GameCtx) {
         ap_rows(ui, cx, "ffx2_ap", &all);
     });
     for (group, title, id, hint) in [("/Items", tr("Items"), "ffx2_items", tr("e.g. potion")), ("/Accessories", tr("Accessories"), "ffx2_accessories", tr("e.g. ribbon"))] {
-        let rows: Vec<(String, String)> = keys_of(cx, group).into_iter().map(|k| (k.clone(), join(group, &k))).collect();
+        let rows: Vec<(String, String)> = keys(cx, group).into_iter().map(|k| (k.clone(), join(group, &k))).collect();
         if rows.is_empty() {
             continue;
         }
@@ -2856,14 +2852,14 @@ pub fn ffx2(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Only what you already have is listed, up to 99 of each."));
         });
     }
-    let dresspheres: Vec<(String, String)> = keys_of(cx, "/Dresspheres").into_iter().map(|k| (k.clone(), join("/Dresspheres", &k))).collect();
+    let dresspheres: Vec<(String, String)> = keys(cx, "/Dresspheres").into_iter().map(|k| (k.clone(), join("/Dresspheres", &k))).collect();
     if !dresspheres.is_empty() {
         panel(ui, tr("Dresspheres"), |ui| {
             value_rows(ui, cx, "ffx2_dresspheres", &dresspheres);
             ui.weak(tr("How many of each dressphere you hold. At 0 you don't have it."));
         });
     }
-    let grids = keys_of(cx, "/Garment grids");
+    let grids = keys(cx, "/Garment grids");
     if !grids.is_empty() {
         panel(ui, tr("Garment grids"), |ui| {
             let q = filter_box(ui, "ffx2_grids", tr("e.g. First Steps"));
@@ -2900,7 +2896,7 @@ pub fn p5r(ui: &mut Ui, cx: &mut GameCtx) {
 /// A Persona game's compendium (in `base`): a chip per Persona, on when it's registered.
 fn persona_compendium(ui: &mut Ui, cx: &mut GameCtx, base: &str, accent: Color32) {
     let list = join(base, "Compendium");
-    let mut all = keys_of(cx, &list);
+    let mut all = keys(cx, &list);
     all.sort_by_key(|k| k.to_lowercase());
     if all.is_empty() {
         return;
@@ -2941,7 +2937,7 @@ fn p5r_bonds(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Points in each social stat; the game works out the rank from them (0 to 999)."));
         });
     }
-    let who = keys_of(cx, "/Confidants");
+    let who = keys(cx, "/Confidants");
     if !who.is_empty() {
         panel(ui, "Confidants", |ui| {
             egui::ScrollArea::vertical().show_list(ui, "p5r_conf_s", 360.0, |ui| {
@@ -2973,7 +2969,7 @@ fn p5r_items(ui: &mut Ui, cx: &mut GameCtx) {
 /// The bag in `base`: a tab per kind of item in `order`, a filter and a count for each item.
 fn persona_items(ui: &mut Ui, cx: &mut GameCtx, base: &str, id: &str, order: &[&str], note: &str) {
     let bag = join(base, "Items");
-    let mut parts: Vec<String> = keys_of(cx, &bag).into_iter().filter(|k| !keys_of(cx, &join(&bag, k)).is_empty()).collect();
+    let mut parts: Vec<String> = keys(cx, &bag).into_iter().filter(|k| !keys(cx, &join(&bag, k)).is_empty()).collect();
     if parts.is_empty() {
         return;
     }
@@ -3100,7 +3096,7 @@ fn persona_names(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, Strin
 /// The carried Personas under `base` as rows: every slot, and the filled ones labelled with
 /// the Persona in them ("01 Arsene").
 fn persona_slots(cx: &GameCtx, base: &str) -> (Vec<(String, String)>, Vec<(String, String)>) {
-    let slots: Vec<(String, String)> = keys_of(cx, base).into_iter().filter(|k| k.starts_with("Persona ")).map(|k| (k.clone(), join(base, &k))).collect();
+    let slots: Vec<(String, String)> = keys(cx, base).into_iter().filter(|k| k.starts_with("Persona ")).map(|k| (k.clone(), join(base, &k))).collect();
     let filled = slots
         .iter()
         .filter(|(_, p)| !persona_empty(cx, p))
@@ -3152,7 +3148,7 @@ pub fn ffx(ui: &mut Ui, cx: &mut GameCtx) {
     match super::pages(ui, "ffx_tab", &pages) {
         0 => {
             for group in ["Characters", "Aeons"] {
-                let who = keys_of(cx, &join("", group));
+                let who = keys(cx, &join("", group));
                 if who.is_empty() {
                     continue;
                 }
@@ -3192,7 +3188,7 @@ pub fn ffx(ui: &mut Ui, cx: &mut GameCtx) {
         }
         3 => {
             panel(ui, "Items", |ui| {
-                let slots = keys_of(cx, "/Items");
+                let slots = keys(cx, "/Items");
                 if super::quick_button(ui, tr("Set every stack to 99"), tr("Raises the count of each item you already hold to 99.")) {
                     for s in &slots {
                         let p = join("/Items", s);
@@ -3219,7 +3215,7 @@ pub fn ffx(ui: &mut Ui, cx: &mut GameCtx) {
                 });
                 ui.weak(tr("Pick an item for an empty slot and give it a count to add it. Keep each item in one slot only."));
             });
-            let keys = keys_of(cx, "/Key items");
+            let keys = keys(cx, "/Key items");
             if !keys.is_empty() {
                 panel(ui, "Key items", |ui| {
                     ui.horizontal_wrapped(|ui| {
@@ -3234,20 +3230,20 @@ pub fn ffx(ui: &mut Ui, cx: &mut GameCtx) {
         4 => ffx_gear(ui, cx),
         _ => {
             panel(ui, "Monster Arena", |ui| {
-                let regions = keys_of(cx, "/Monster Arena");
+                let regions = keys(cx, "/Monster Arena");
                 if super::quick_button(ui, tr("Capture 10 of every fiend"), tr("Sets every area's fiends to 10 captured. The arena's own creations are left alone.")) {
                     for r in &regions {
                         if r.contains("Conquest") || r == "Original" {
                             continue;
                         }
-                        for m in keys_of(cx, &join("/Monster Arena", r)) {
+                        for m in keys(cx, &join("/Monster Arena", r)) {
                             cx.set(&join(&join("/Monster Arena", r), &m), Value::from(10));
                         }
                     }
                 }
                 for r in &regions {
                     let base = join("/Monster Arena", r);
-                    let rows: Vec<(String, String)> = keys_of(cx, &base).into_iter().map(|m| (m.clone(), join(&base, &m))).collect();
+                    let rows: Vec<(String, String)> = keys(cx, &base).into_iter().map(|m| (m.clone(), join(&base, &m))).collect();
                     egui::CollapsingHeader::new(r).id_salt(("ffx_arena", r)).show(ui, |ui| value_rows(ui, cx, &format!("ffx_arena_{r}"), &rows));
                 }
                 ui.weak(tr("How many of each fiend the Monster Arena holds (10 at most). The conquest and original entries are the arena's creations: 1 means unlocked."));
@@ -3258,8 +3254,8 @@ pub fn ffx(ui: &mut Ui, cx: &mut GameCtx) {
 
 /// Final Fantasy X: one party member's weapons and armor, with their slots and abilities.
 fn ffx_gear(ui: &mut Ui, cx: &mut GameCtx) {
-    let who = keys_of(cx, "/Add equipment");
-    let who = if who.is_empty() { keys_of(cx, "/Equipment") } else { who };
+    let who = keys(cx, "/Add equipment");
+    let who = if who.is_empty() { keys(cx, "/Equipment") } else { who };
     if who.is_empty() {
         return;
     }
@@ -3269,7 +3265,7 @@ fn ffx_gear(ui: &mut Ui, cx: &mut GameCtx) {
             ui.add_space(6.0);
             ui.strong(crate::i18n::tr_any(kind));
             let base = format!("/Equipment/{who}/{kind}");
-            let pieces = keys_of(cx, &base);
+            let pieces = keys(cx, &base);
             egui::ScrollArea::horizontal().id_salt(("ffx_gear_s", kind)).show(ui, |ui| {
                 egui::Grid::new(("ffx_gear", who, kind)).num_columns(6).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
                     ui.label("");
@@ -3315,7 +3311,7 @@ fn ffx_gear(ui: &mut Ui, cx: &mut GameCtx) {
 
 /// Chips for on/off records grouped as `base/<who>/<name>` or `base/<who>/<group>/<name>`.
 fn ffx_flags(ui: &mut Ui, cx: &mut GameCtx, base: &str, what: &str, accent: Color32, nested: bool) {
-    let who = keys_of(cx, base);
+    let who = keys(cx, base);
     if who.is_empty() {
         return;
     }
@@ -3323,8 +3319,8 @@ fn ffx_flags(ui: &mut Ui, cx: &mut GameCtx, base: &str, what: &str, accent: Colo
         for w in &who {
             let wb = join(base, w);
             let groups: Vec<(String, String)> =
-                if nested { keys_of(cx, &wb).into_iter().map(|g| (g.clone(), join(&wb, &g))).collect() } else { vec![(String::new(), wb.clone())] };
-            let all: Vec<String> = groups.iter().flat_map(|(_, gb)| keys_of(cx, gb).into_iter().map(|k| join(gb, &k)).collect::<Vec<_>>()).collect();
+                if nested { keys(cx, &wb).into_iter().map(|g| (g.clone(), join(&wb, &g))).collect() } else { vec![(String::new(), wb.clone())] };
+            let all: Vec<String> = groups.iter().flat_map(|(_, gb)| keys(cx, gb).into_iter().map(|k| join(gb, &k)).collect::<Vec<_>>()).collect();
             let on = all.iter().filter(|p| cx.flag(p)).count();
             egui::CollapsingHeader::new(trf("{0}  ({1} of {2})", &[w, &on, &all.len()])).id_salt((base, w)).show(ui, |ui| {
                 if ui.button(trf("Learn every {0}", &[&what])).clicked() {
@@ -3337,7 +3333,7 @@ fn ffx_flags(ui: &mut Ui, cx: &mut GameCtx, base: &str, what: &str, accent: Colo
                         ui.strong(crate::i18n::tr_any(g));
                     }
                     ui.horizontal_wrapped(|ui| {
-                        for k in keys_of(cx, gb) {
+                        for k in keys(cx, gb) {
                             cx.chip(ui, &k, &join(gb, &k), accent);
                         }
                     });
@@ -3753,7 +3749,7 @@ pub fn inquisition(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     let base = join("", INQUISITION);
-    let rows: Vec<(String, String)> = keys_of(cx, &base).into_iter().map(|k| (tr_any(&k).to_string(), join(&base, &k))).collect();
+    let rows: Vec<(String, String)> = keys(cx, &base).into_iter().map(|k| (tr_any(&k).to_string(), join(&base, &k))).collect();
     if !rows.is_empty() {
         panel(ui, "Inquisition", |ui| {
             value_rows(ui, cx, "dai_inq", &rows);
@@ -3761,7 +3757,7 @@ pub fn inquisition(ui: &mut Ui, cx: &mut GameCtx) {
         });
     }
     let base = join("", PARTY);
-    let party = keys_of(cx, &base);
+    let party = keys(cx, &base);
     if !party.is_empty() {
         panel(ui, "Party", |ui| {
             // Two tables side by side where they fit.
@@ -3790,14 +3786,14 @@ pub fn inquisition(ui: &mut Ui, cx: &mut GameCtx) {
         });
     }
     let base = join("", INVENTORY);
-    if !keys_of(cx, &base).is_empty() {
+    if !keys(cx, &base).is_empty() {
         panel(ui, "Inventory", |ui| {
             grouped_rows(ui, cx, "dai_items", &base, tr("Type to filter…"));
             crafting::offer(Game::Inquisition, ui, cx);
         });
     }
     let base = join("", ADD);
-    if !keys_of(cx, &base).is_empty() {
+    if !keys(cx, &base).is_empty() {
         panel(ui, "Add materials", |ui| {
             grouped_rows(ui, cx, "dai_add", &base, tr("Type to filter…"));
             ui.weak(tr("Materials you aren't carrying. Set how many to put in the inventory when you save."));
@@ -3810,14 +3806,14 @@ pub fn inquisition(ui: &mut Ui, cx: &mut GameCtx) {
 /// "Add equipment": a drop-down per piece the save doesn't have, grouped by type.
 fn gow_add_panel(ui: &mut Ui, cx: &mut GameCtx, base: &str, id: &str, note: &str) {
     let add = join(base, "Add equipment");
-    let cats = keys_of(cx, &add);
+    let cats = keys(cx, &add);
     if cats.is_empty() {
         return;
     }
     panel(ui, "Add equipment", |ui| {
         for c in &cats {
             let p = join(&add, c);
-            let rows: Vec<(String, String)> = keys_of(cx, &p).into_iter().map(|k| (k.clone(), join(&p, &k))).collect();
+            let rows: Vec<(String, String)> = keys(cx, &p).into_iter().map(|k| (k.clone(), join(&p, &k))).collect();
             let chosen = rows.iter().filter(|(_, p)| cx.text(p).is_some_and(|v| v != "Don't add")).count();
             let title = if chosen > 0 { trf("{0} ({1}, {2} to add)", &[c, &rows.len(), &chosen]) } else { format!("{c} ({})", rows.len()) };
             egui::CollapsingHeader::new(title).id_salt((id, c.as_str())).show(ui, |ui| {
@@ -3869,16 +3865,9 @@ pub(super) fn panel_globals(ui: &mut Ui, cx: &mut GameCtx, names: &[String]) {
     }));
 }
 
-fn keys_of(cx: &GameCtx, p: &str) -> Vec<String> {
-    match cx.get(p) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
-}
-
 pub fn gow2018(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(170, 40, 30);
-    let slots = keys_of(cx, "");
+    let slots = keys(cx, "");
     if slots.is_empty() {
         return;
     }
@@ -3891,7 +3880,7 @@ pub fn gow2018(ui: &mut Ui, cx: &mut GameCtx) {
         cx.tile(ui, "Experience", &join(&base, "Experience"), accent);
     });
     let res = join(&base, "Resources");
-    let rows: Vec<(String, String)> = keys_of(cx, &res).into_iter().map(|k| (k.clone(), join(&res, &k))).collect();
+    let rows: Vec<(String, String)> = keys(cx, &res).into_iter().map(|k| (k.clone(), join(&res, &k))).collect();
     if !rows.is_empty() {
         panel(ui, "Resources", |ui| {
             value_rows(ui, cx, "gow_res", &rows);
@@ -3899,7 +3888,7 @@ pub fn gow2018(ui: &mut Ui, cx: &mut GameCtx) {
         });
     }
     let eq = join(&base, "Equipment owned");
-    let cats = keys_of(cx, &eq);
+    let cats = keys(cx, &eq);
     if !cats.is_empty() {
         panel(ui, "Equipment owned", |ui| {
             for c in &cats {
@@ -3944,7 +3933,7 @@ pub fn gow_ragnarok(ui: &mut Ui, cx: &mut GameCtx) {
         ("Resources", "gowr_res", tr("Resources this save hasn't found yet aren't listed.")),
     ] {
         let p = join("", group);
-        let rows: Vec<(String, String)> = keys_of(cx, &p).into_iter().map(|k| (k.clone(), join(&p, &k))).collect();
+        let rows: Vec<(String, String)> = keys(cx, &p).into_iter().map(|k| (k.clone(), join(&p, &k))).collect();
         if rows.is_empty() {
             continue;
         }
@@ -3955,7 +3944,7 @@ pub fn gow_ragnarok(ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
     }
-    let cats = keys_of(cx, "/Equipment");
+    let cats = keys(cx, "/Equipment");
     if cats.is_empty() {
         if mode == "Valhalla" {
             ui.weak(tr("Equipment levels are edited in campaign saves."));
@@ -3965,7 +3954,7 @@ pub fn gow_ragnarok(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, "Equipment levels", |ui| {
         for c in &cats {
             let p = join("/Equipment", c);
-            let rows: Vec<(String, String)> = keys_of(cx, &p).into_iter().map(|k| (k.clone(), join(&p, &k))).collect();
+            let rows: Vec<(String, String)> = keys(cx, &p).into_iter().map(|k| (k.clone(), join(&p, &k))).collect();
             egui::CollapsingHeader::new(format!("{c} ({})", rows.len())).id_salt(("gowr_eq", c)).show(ui, |ui| {
                 value_rows(ui, cx, &format!("gowr_eq_{c}"), &rows);
             });

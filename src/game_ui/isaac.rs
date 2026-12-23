@@ -1,6 +1,6 @@
 //! The Binding of Isaac: Rebirth and its expansions: what a save file has unlocked.
 
-use super::{columns, fact, hero, panel, quick_button, row_grid, tabs, GameCtx};
+use super::{columns, fact, hero, keys, panel, quick_button, row_grid, tabs, GameCtx};
 use crate::fmt::isaac::{GREED, MARKS};
 use crate::fmt::isaac_names::{ACHIEVEMENTS, CHALLENGES, CHARACTERS, ITEMS};
 use crate::i18n::{tr, trf};
@@ -16,11 +16,6 @@ const COUNTERS: [&str; 17] = [
     "Mom's Heart kills", "Deaths", "Rocks broken", "Tinted rocks broken", "Poop destroyed", "Pills eaten", "Arcades entered", "Shell game plays", "Slots destroyed",
     "Shopkeepers destroyed", "Blood donations", "Angel deals taken", "Devil deals taken", "Best win streak", "Loss streak", "Coins in the donation machine", "Coins in the greed donation machine",
 ];
-
-/// The numbers a list of the save holds, in its own order.
-fn entries(cx: &GameCtx, base: &str) -> Vec<String> {
-    cx.get(base).and_then(Value::as_object).map(|m| m.keys().cloned().collect()).unwrap_or_default()
-}
 
 fn on(cx: &GameCtx, base: &str, keys: &[String]) -> usize {
     keys.iter().filter(|k| cx.int(&format!("{base}/{k}")) == Some(1)).count()
@@ -40,7 +35,7 @@ fn challenge(n: usize) -> Option<(&'static str, &'static str)> {
 
 /// One of the save's lists as ticks by name, with a button that ticks everything in it.
 fn ticks(ui: &mut Ui, cx: &mut GameCtx, title: &str, base: &str, name: fn(usize) -> Option<(&'static str, &'static str)>, all: (&str, &str)) {
-    let keys = entries(cx, base);
+    let keys = keys(cx, base);
     if keys.is_empty() {
         return;
     }
@@ -141,7 +136,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         cx.tile(ui, "Eden tokens", "/Counters/Eden tokens", ACCENT);
         cx.tile(ui, "Win streak", "/Counters/Win streak", ACCENT);
         for (label, base) in [("Achievements", "/Achievements"), ("Collectibles seen", "/Items seen")] {
-            let keys = entries(cx, base);
+            let keys = keys(cx, base);
             fact(ui, crate::i18n::tr_any(label), &trf("{0} of {1}", &[&on(cx, base, &keys), &keys.len()]), ACCENT);
         }
     });

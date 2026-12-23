@@ -4,21 +4,9 @@
 
 use crate::i18n::{tr};
 use crate::widgets::ScrollLock;
-use super::{fact, hero, panel, GameCtx};
-use crate::json_view::pointer_escape;
+use super::{fact, hero, join, keys, panel, GameCtx};
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
-
-fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
-    match cx.get(p) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
-}
 
 /// The HUD colour of each game.
 fn accent(game: &str) -> Color32 {

@@ -4,18 +4,11 @@
 
 use crate::i18n::{tr, trf};
 use crate::widgets::{ListBox, ScrollLock};
-use super::{columns, fact, fit_rows as item_rows, fmt_num, hero, panel, tabs, GameCtx};
+use super::{columns, fact, fit_rows as item_rows, fmt_num, hero, keys, panel, tabs, GameCtx};
 use crate::fmt::larian::{ATTRIBUTES, DOS1_ATTRIBUTES};
 use crate::tree::esc;
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
-
-fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
-    match cx.get(p) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
-}
 
 fn gold_of(cx: &GameCtx, base: &str) -> i64 {
     keys(cx, &format!("{base}/Gold")).iter().filter_map(|k| cx.int(&format!("{base}/Gold/{}", esc(k)))).sum()

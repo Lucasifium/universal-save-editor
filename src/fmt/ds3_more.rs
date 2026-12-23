@@ -204,14 +204,10 @@ fn is_set(d: &[u8], bits: &[(usize, u8)], all: bool) -> bool {
     }
 }
 
-fn escape(s: &str) -> String {
-    s.replace('~', "~0").replace('/', "~1")
-}
-
 pub fn build(d: &[u8], sections: Option<&Sections>, p: Places, first_leaf: usize, root: &mut Map<String, Value>, editable: &mut HashMap<String, usize>) -> More {
     let mut out = More { first_leaf, leaves: vec![], spells: p.spells, ring_slots: p.ring_slots, flasks: p.flasks, quick_ids: p.quick_ids, known: p.spells_known };
     let mut add = |root: &mut Map<String, Value>, section: &str, key: &str, v: Value, what: What| {
-        let ptr = format!("/{}/{}", escape(section), escape(key));
+        let ptr = format!("/{}/{}", crate::tree::esc(section), crate::tree::esc(key));
         if let Some(m) = root.entry(section.to_string()).or_insert_with(|| Value::Object(Map::new())).as_object_mut() {
             m.insert(key.to_string(), v);
             editable.insert(ptr.clone(), first_leaf + out.leaves.len());

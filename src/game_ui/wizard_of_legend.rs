@@ -1,6 +1,6 @@
 //! Wizard of Legend: every arcana and relic with a tick. The save lists them all, bought or not.
 
-use super::dashboards::{join, keys};
+use super::{join, keys};
 use super::simple::wizard_ids::RELICS;
 use super::{panel, quick_button, row_columns, GameCtx};
 use crate::i18n::tr;

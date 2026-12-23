@@ -3,35 +3,12 @@
 //! doesn't have them.
 
 use crate::i18n::{tr, trf, tx};
-use super::{cell_grid, columns, fact, fmt_num, hero, panel, select, selection, tabs, Cell, GameCtx};
+use super::screens2::filter_box;
+use super::{cell_grid, columns, fact, fmt_num, hero, join, keys, panel, select, selection, tabs, Cell, GameCtx};
 use crate::fmt::{valheim, wasteland3_add};
-use crate::json_view::pointer_escape;
 use crate::widgets::ListBox;
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
-
-fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
-    match cx.get(p) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
-}
-
-/// A filter box remembered under `id`; returns the lowercase query.
-fn filter(ui: &mut Ui, id: &str, hint: &str) -> String {
-    let sid = egui::Id::new(("survival_filter", id));
-    let mut q = ui.data(|d| d.get_temp::<String>(sid)).unwrap_or_default();
-    ui.horizontal(|ui| {
-        ui.label(tr("Filter:"));
-        ui.add(egui::TextEdit::singleline(&mut q).hint_text(hint).desired_width(220.0));
-    });
-    ui.data_mut(|d| d.insert_temp(sid, q.clone()));
-    q.to_lowercase()
-}
 
 // ------------------------------------------------------------------ Wasteland 3
 
@@ -101,7 +78,7 @@ pub fn wasteland3(ui: &mut Ui, cx: &mut GameCtx) {
         panel(ui, "Story values", |ui| {
             super::screens2::story_guard(ui, |ui| {
                 egui::CollapsingHeader::new(crate::i18n::trf("{0} quest and tutorial records", &[&story.len()])).id_salt("w3_story").show(ui, |ui| {
-                    let q = filter(ui, "w3_story", tr("Type to filter…"));
+                    let q = filter_box(ui, "w3_story", tr("Type to filter…"));
                     for k in story {
                         if q.is_empty() || k.to_lowercase().contains(&q.to_lowercase()) {
                             cx.row_fixed(ui, &k, &join("/Story values", &k), 380.0, 70.0);
@@ -117,7 +94,7 @@ pub fn wasteland3(ui: &mut Ui, cx: &mut GameCtx) {
             continue;
         }
         panel(ui, title, |ui| {
-            let q = filter(ui, base, tr("Type to filter…"));
+            let q = filter_box(ui, base, tr("Type to filter…"));
             w3_items(ui, cx, base, base, &q);
         });
     }
@@ -125,7 +102,7 @@ pub fn wasteland3(ui: &mut Ui, cx: &mut GameCtx) {
     if !groups.is_empty() {
         panel(ui, "Add items", |ui| {
             let base = join("/Add items", &groups[tabs(ui, "w3_add", &groups).min(groups.len() - 1)]);
-            let q = filter(ui, "w3_add", tr("Type to filter…"));
+            let q = filter_box(ui, "w3_add", tr("Type to filter…"));
             w3_items(ui, cx, &base, &base, &q);
             ui.weak(tr("Things the party doesn't carry. Set how many to put in the inventory when you save."));
         });
@@ -627,7 +604,7 @@ fn subnautica_blueprints(ui: &mut Ui, cx: &mut GameCtx) {
     let left: Vec<String> = names.iter().filter(|n| !knows(cx, n)).cloned().collect();
     panel(ui, "Blueprints", |ui| {
         ui.label(trf("{0} of {1} learned", &[&(names.len() - left.len()), &names.len()]));
-        let query = filter(ui, "sn_blueprints", tr("Filter blueprints…"));
+        let query = filter_box(ui, "sn_blueprints", tr("Filter blueprints…"));
         let shown: Vec<&String> = names.iter().filter(|n| query.is_empty() || n.to_lowercase().contains(&query)).collect();
         egui::ScrollArea::vertical().show_list(ui, "sn_blueprint_list", 360.0, |ui| {
             columns(ui, 260.0, shown.len(), |ui, i| {

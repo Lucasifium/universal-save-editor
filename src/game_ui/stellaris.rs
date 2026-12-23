@@ -3,10 +3,9 @@
 //! leader in full (`STELLARIS_FIELDS` in `fmt/pdx.rs`), however big the galaxy.
 
 use super::screens2::filter_box;
-use super::{columns, fact, panel, words, GameCtx};
+use super::{columns, fact, join, panel, words, GameCtx};
 use crate::fmt::pdx::bodies::{self, Item};
 use crate::i18n::{tr, tr_any, trf};
-use crate::json_view::pointer_escape;
 use crate::widgets::{self, ListBox};
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
@@ -20,10 +19,6 @@ const LIST_MAX: usize = 300;
 pub const HABITABLE: &[&str] = &["pc_alpine", "pc_arctic", "pc_arid", "pc_continental", "pc_desert", "pc_gaia", "pc_nuked", "pc_ocean", "pc_savannah", "pc_tropical", "pc_tundra"];
 /// Other ordinary bodies: given a habitable class (or one of these) only while nobody lives there.
 pub const UNINHABITED: &[&str] = &["pc_asteroid", "pc_barren", "pc_barren_cold", "pc_frozen", "pc_gas_giant", "pc_ice_asteroid", "pc_molten", "pc_toxic"];
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
 
 /// A Stellaris name block as the game would show it: a literal name, a localisation key made
 /// readable, or a format's parts (a planet's system name and numeral, a leader's two names).

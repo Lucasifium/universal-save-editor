@@ -8,6 +8,7 @@
 //! The Long Dark Save Editor (MIT, FINDarkside) reads it.
 
 use super::wasteland3::{lzf_compress, lzf_inflate};
+use crate::tree::esc;
 use base64::Engine;
 use serde_json::Value;
 
@@ -27,10 +28,6 @@ pub enum As {
 /// What to turn back again, deepest first: where it is, and how it is written.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Wrapped(pub Vec<(String, As)>);
-
-pub(crate) fn esc(k: &str) -> String {
-    k.replace('~', "~0").replace('/', "~1")
-}
 
 pub(crate) fn as_json(s: &str) -> Option<Value> {
     let t = s.trim_start();

@@ -8,7 +8,8 @@
 //! ffpr-save-cypher (KiameV, MIT). The Rijndael with a 256-bit block is written here from the
 //! specification, since AES only has 128-bit blocks.
 
-use super::tld::{As, as_json, esc, expand, restring};
+use super::tld::{As, as_json, expand, restring};
+use crate::tree::esc;
 use base64::Engine;
 use serde_json::Value;
 use std::io::Read;

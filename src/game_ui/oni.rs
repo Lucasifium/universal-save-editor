@@ -1,10 +1,10 @@
 //! Oxygen Not Included: the duplicants (health and needs, attributes, traits, interests and
 //! skills) and the geysers. The map is in `oni_map`.
 
-use super::{columns, hero, name_tabs, panel, quick_action, words, GameCtx};
+use super::{columns, hero, join, name_tabs, panel, quick_action, words, GameCtx};
 use crate::fmt::oni::GEYSER_ROLLS;
 use crate::i18n::{tr, tr_any, trf, tx};
-use crate::tree::{esc, f32_value};
+use crate::tree::f32_value;
 use crate::widgets::{choice_editor_named, value_editor_ex, EditOpts, ScrollLock};
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::{json, Value};
@@ -13,10 +13,6 @@ use std::sync::OnceLock;
 
 const ACCENT: Color32 = Color32::from_rgb(110, 180, 90);
 const SPACED_OUT: &str = "EXPANSION1_ID";
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", esc(key))
-}
 
 /// Values with a fixed range: id, name, lowest, highest, and the best one.
 const NEEDS: &[(&str, &str, f64, f64, f64)] = &[
