@@ -10,6 +10,7 @@ use crate::json_view::pointer_escape;
 use crate::widgets::{self, ListBox};
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
+use crate::widgets::ScrollLock;
 
 /// The id Stellaris writes for "nobody" (no colony, no owner).
 const NONE: i64 = 4_294_967_295;
@@ -721,7 +722,7 @@ fn system_card(ui: &mut Ui, cx: &mut GameCtx, id: &str, player: i64, accent: Col
         };
         let can_change = cx.can_edit(&bp);
         let mut changed = false;
-        egui::ScrollArea::horizontal().id_salt(("st_planets_scroll", id)).auto_shrink([false, true]).show(ui, |ui| {
+        egui::ScrollArea::horizontal().id_salt(("st_planets_scroll", id)).auto_shrink([false, true]).show_wide(ui, |ui| {
         // Cells keep to the top of a row, by an opened deposit list's toggle.
         ui.with_layout(egui::Layout::top_down(egui::Align::Min), |ui| {
         egui::Grid::new(("st_planets", id)).num_columns(6).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
