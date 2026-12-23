@@ -146,7 +146,7 @@ fn goo_write(v: &Value) -> Option<Vec<u8>> {
 /// Lines of `base64(name);base64(value)`.
 fn kart_read(d: &[u8]) -> Option<Value> {
     // "coins" in base64, which every save has.
-    if d.len() > 1 << 20 || !d.windows(9).any(|w| w == b"Y29pbnM=;") {
+    if d.len() > 1 << 20 || !crate::fmt::find_bytes(d, b"Y29pbnM=;").is_some() {
         return None;
     }
     let text = std::str::from_utf8(d).ok()?;

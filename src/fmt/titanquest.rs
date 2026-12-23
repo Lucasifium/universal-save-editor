@@ -243,7 +243,7 @@ pub(crate) mod tests {
     fn a_name_cut_short_is_not_read() {
         let d = sample();
         let key = b"myPlayerName";
-        let end = d.windows(key.len()).position(|w| w == key).unwrap() + key.len();
+        let end = crate::fmt::find_bytes(&d, key).unwrap() + key.len();
         for n in 0..8 {
             let _ = parse(&d[..end + n]);
         }
@@ -276,7 +276,7 @@ pub(crate) mod tests {
         assert_eq!(again.view.pointer("/Points/Skill points bought back"), Some(&0.into()));
         // The header's copy of the level and the highest level follow.
         for key in ["playerLevel", "maxLevel"] {
-            let at = d.windows(key.len()).position(|w| w == key.as_bytes()).unwrap() + key.len();
+            let at = crate::fmt::find_bytes(&d, key.as_bytes()).unwrap() + key.len();
             assert_eq!(&out[at..at + 4], &11u32.to_le_bytes());
         }
     }

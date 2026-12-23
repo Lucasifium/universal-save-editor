@@ -24,7 +24,7 @@ title = "Your players"
 path = "/bb_player_listing/*?idTeamListing=@bb_team_listing?predefined=0#ID"
 name = ["/name"]
 cols = [
-    ["Number", "/number"],
+    ["Shirt number", "/number"],
     ["Star player points", "/experience"],
     ["Level", "/idPlayerLevels"],
     ["Movement", "/characsMovementAllowance"],

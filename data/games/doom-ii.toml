@@ -20,7 +20,7 @@ rows = [
 ]
 
 [[sections]]
-title = "Save"
+title = "Saved game"
 rows = [
     ["Title", "/Save/Title"],
     ["Map", "/Save/Map"],

@@ -100,7 +100,7 @@ impl Backend for Parts {
 }
 
 fn holds(d: &[u8], name: &[u8]) -> bool {
-    d[..d.len().min(200)].windows(name.len()).any(|w| w == name)
+    crate::fmt::find_bytes(&d[..d.len().min(200)], name).is_some()
 }
 
 pub fn looks(d: &[u8]) -> bool {

@@ -398,14 +398,13 @@ pub(super) mod tests {
         pub dir: PathBuf,
         pub path: PathBuf,
         pub ctx: egui::Context,
-        _locks: (std::sync::MutexGuard<'static, ()>, std::sync::MutexGuard<'static, ()>),
+        _lock: std::sync::MutexGuard<'static, ()>,
     }
 
     impl Fixture {
         pub fn new(tag: &str, bytes: &[u8]) -> Self {
             let b = crate::backups::tests::LOCK.lock().unwrap_or_else(|e| e.into_inner());
             crate::backups::set_root(None);
-            let lang = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
             crate::i18n::set(Some("en"));
             let dir = std::env::temp_dir().join(format!("use-{tag}-{}", std::process::id()));
             let _ = std::fs::remove_dir_all(&dir);
@@ -414,7 +413,7 @@ pub(super) mod tests {
             std::fs::write(&path, bytes).unwrap();
             let ctx = egui::Context::default();
             theme::install_fonts(&ctx);
-            Fixture { dir, path, ctx, _locks: (b, lang) }
+            Fixture { dir, path, ctx, _lock: b }
         }
 
         pub fn app(&self) -> App {

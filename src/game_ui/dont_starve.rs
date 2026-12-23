@@ -79,12 +79,12 @@ fn items() -> &'static HashMap<&'static str, Item> {
             let stack = [size()?, size()?, size()?];
             Some((id, Item { id, name, stack, learned: c.next()? }))
         };
-        include_str!("../fmt/data/dont_starve.tsv").lines().filter_map(row).collect()
+        crate::packed_text!("fmt/data/dont_starve.tsv").lines().filter_map(row).collect()
     })
 }
 
 fn name_of(id: &str) -> String {
-    items().get(id).map_or_else(|| id.to_string(), |i| tr_any(i.name).to_string())
+    items().get(id).map_or_else(|| super::words(id), |i| tr_any(i.name).to_string())
 }
 
 /// Which game the save is from.

@@ -32,13 +32,13 @@ pub(super) fn u32le(d: &[u8], at: usize) -> Option<u32> {
 }
 
 pub(super) fn find(d: &[u8], pat: &[u8]) -> Option<usize> {
-    d.windows(pat.len()).position(|w| w == pat)
+    crate::fmt::find_bytes(d, pat)
 }
 
 fn items() -> &'static Vec<([u8; 16], String)> {
     static N: OnceLock<Vec<([u8; 16], String)>> = OnceLock::new();
     N.get_or_init(|| {
-        include_str!("data/ds2_items.txt")
+        crate::packed_text!("fmt/data/ds2_items.txt")
             .lines()
             .filter_map(|l| {
                 let mut p = l.splitn(3, ':');

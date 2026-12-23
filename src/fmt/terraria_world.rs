@@ -40,7 +40,7 @@ pub fn palette() -> &'static Palette {
     static P: OnceLock<Palette> = OnceLock::new();
     P.get_or_init(|| {
         let (mut tiles, mut walls): (Vec<Option<Kind>>, Vec<Option<Kind>>) = (vec![], vec![]);
-        for l in include_str!("data/terraria_tiles.txt").lines().filter(|l| !l.starts_with('#')) {
+        for l in crate::packed_text!("fmt/data/terraria_tiles.txt").lines().filter(|l| !l.starts_with('#')) {
             let mut f = l.splitn(3, '\t');
             let (Some(id), Some(col), Some(name)) = (f.next(), f.next(), f.next()) else { continue };
             let (list, n) = match id.split_at(1) {

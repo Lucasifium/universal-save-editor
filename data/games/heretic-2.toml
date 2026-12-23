@@ -1,0 +1,25 @@
+name = "Heretic II"
+tab = "Player"
+accent = [140, 60, 40]
+kind = "Heretic II save"
+markers = ["/Mana and ammo/Offensive mana"]
+subtitle = '''The game.ssv file from the folder of a save. Mana, ammo, weapons and spells. Close the game first.'''
+tiles = [
+    ["Offensive mana", "/Mana and ammo/Offensive mana"],
+    ["Defensive mana", "/Mana and ammo/Defensive mana"],
+]
+
+[[lists]]
+title = "Mana and ammo"
+path = "/Mana and ammo"
+shape = "map"
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Owned", "/Owned"]]
+
+[[tables]]
+title = "Spells"
+path = "/Spells"
+cols = [["Owned", "/Owned"]]

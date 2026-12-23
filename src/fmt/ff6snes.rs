@@ -24,7 +24,7 @@ fn names() -> &'static Names {
     static N: OnceLock<Names> = OnceLock::new();
     N.get_or_init(|| {
         let mut n = Names { items: vec![], chars: vec![], espers: vec![] };
-        for l in include_str!("data/ff6_snes.txt").lines() {
+        for l in crate::packed_text!("fmt/data/ff6_snes.txt").lines() {
             let mut p = l.splitn(3, ':');
             let (Some(t), Some(i), Some(name)) = (p.next(), p.next(), p.next()) else { continue };
             let Ok(i) = i.parse::<u64>() else { continue };

@@ -91,7 +91,7 @@ pub(super) const RE5: Spec = Spec {
     subtitle: "savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).",
     tiles: &[("Money", "/Save/Money"), ("Exchange points", "/Save/Exchange points")],
     sections: &[
-        Section { title: "Save", rows: &[("Money", "/Save/Money"), ("Exchange points", "/Save/Exchange points"), ("Saved", "/Save/Saved")] },
+        Section { title: "Saved game", rows: &[("Money", "/Save/Money"), ("Exchange points", "/Save/Exchange points"), ("Saved", "/Save/Saved")] },
         Section {
             title: "Costumes",
             rows: &[
@@ -314,7 +314,7 @@ pub(super) const MEDIEVAL_DYNASTY: Spec = Spec {
     accent: (170, 130, 70),
     kind: Some("Unreal Engine save (SAVE_Game_C)"),
     markers: &["/DynastyReputation", "/PlayerData"],
-    subtitle: "A Quicksave or Autosave file. Money is the Coin item in the bag; skill levels and the four technology point pools are below.",
+    subtitle: "A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.",
     tiles: &[("Reputation", "/DynastyReputation"), ("Tax", "/CurrentTax")],
     sections: &[
         Section {
@@ -347,14 +347,19 @@ pub(super) const MEDIEVAL_DYNASTY: Spec = Spec {
                 ("Crafting", "/PlayerData/Skills_27_BC25071441646825BA0361A6C186A2B6/C_L_80_2067C5474E664F95D07DB69DD2B8968B"),
             ],
         },
+        Section {
+            title: "Unspent skill points",
+            rows: &[
+                ("Extraction", "/PlayerData/Skills_27_BC25071441646825BA0361A6C186A2B6/E_Pt_64_6F840D5D41BFBBFF5E49CB8F78BC2346"),
+                ("Hunting", "/PlayerData/Skills_27_BC25071441646825BA0361A6C186A2B6/H_Pt_67_3979F61044D5201D9295D196DF566391"),
+                ("Farming", "/PlayerData/Skills_27_BC25071441646825BA0361A6C186A2B6/F_Pt_85_4B923C784F6BDF87BEFE43A4A0FE2451"),
+                ("Diplomacy", "/PlayerData/Skills_27_BC25071441646825BA0361A6C186A2B6/D_Pt_73_035768C54579004A4DDA54AED93629E7"),
+                ("Survival", "/PlayerData/Skills_27_BC25071441646825BA0361A6C186A2B6/S_Pt_76_1DB5D1F74F08D7F9AFBA568B562A0A5D"),
+                ("Crafting", "/PlayerData/Skills_27_BC25071441646825BA0361A6C186A2B6/C_Pt_82_480053A347F908412C2AEAAA6927EF92"),
+            ],
+        },
     ],
-    lists: &[List {
-        title: "Bag",
-        path: "/PlayerData/EQ_58_E8A95A55473CB02502A1959F9FCF1D1C",
-        shape: Shape::Array { id_key: "ID_8_4F27866A4A6D5E95B59001A7FC0A0EB3", qty_keys: &["Count_5_C53A69004BB01EEBBA02CD86D4CBA6C6"], empty: &[] },
-        names: &[],
-        max: None,
-    }],
+    lists: &[],
     tables: &[],
 };
 
@@ -1184,7 +1189,7 @@ pub(super) const DRAKENSANG: Spec = Spec {
     accent: (176, 120, 70),
     kind: Some("SQLite database"),
     markers: &["/_Instance_PC/0/Stufe", "/_Instance_PC/0/UpgradeXP"],
-    subtitle: "savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in \"Spendable AP\". Items and money are in the Tree.",
+    subtitle: "savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in \"Spendable AP\"; a talent at -500 hasn't been learned. Items and money are in the Tree.",
     tiles: &[],
     sections: &[],
     lists: &[],
@@ -1198,9 +1203,9 @@ pub(super) const DRAKENSANG: Spec = Spec {
             ("Life", "/LE"), ("Endurance", "/AU"), ("Astral energy", "/AE"),
             ("Courage", "/MU"), ("Cleverness", "/KL"), ("Intuition", "/IN"), ("Charisma", "/CH"),
             ("Dexterity", "/FF"), ("Agility", "/GE"), ("Constitution", "/KO"), ("Strength", "/KK"),
-            ("Armbrust", "/TaArmbrust"), ("Dolche", "/TaDolche"), ("Fechtwaffen", "/TaFechtwaffen"), ("Hiebwaffen", "/TaHiebwaffen"), ("Saebel", "/TaSaebel"), ("Schwerter", "/TaSchwerter"), ("Speere", "/TaSpeere"), ("Staebe", "/TaStaebe"), ("Zw Hiebwaffen", "/TaZwHiebwaffen"), ("Zw Schwerter", "/TaZwSchwerter"), ("Raufen", "/TaRaufen"), ("Bogen", "/TaBogen"), ("Wurfwaffen", "/TaWurfwaffen"), ("Schleichen", "/TaSchleichen"), ("Selbstbeherrschung", "/TaSelbstbeherrschung"), ("Sinnenschaerfe", "/TaSinnenschaerfe"), ("Taschendiebstahl", "/TaTaschendiebstahl"), ("Zwergennase", "/TaZwergennase"), ("Fallenstellen", "/TaFallenstellen"), ("Pflanzenkunde", "/TaPflanzenkunde"), ("Tierkunde", "/TaTierkunde"), ("Wildnisleben", "/TaWildnisleben"), ("Magiekunde", "/TaMagiekunde"), ("Heilkunde Wunden", "/TaHeilkundeWunden"), ("Heilkunde Gift", "/TaHeilkundeGift"), ("Gassenwissen", "/TaGassenwissen"), ("Alchimie", "/TaAlchimie"), ("Bogenbau", "/TaBogenbau"), ("Schmieden", "/TaSchmieden"), ("Fallen Entschaerfen", "/TaFallenEntschaerfen"), ("Schloesser", "/TaSchloesser"), ("Feilschen", "/TaFeilschen"), ("Etikette", "/TaEtikette"), ("Einschuechtern", "/TaEinschuechtern"), ("Betoeren", "/TaBetoeren"), ("Ueberreden", "/TaUeberreden"), ("Menschenkenntnis", "/TaMenschenkenntnis"), ("rget Size", "/TargetSize"), ("rget Entity Id", "/TargetEntityId"),
+            ("Crossbows", "/TaArmbrust"), ("Daggers", "/TaDolche"), ("Fencing weapons", "/TaFechtwaffen"), ("Blunt weapons", "/TaHiebwaffen"), ("Sabers", "/TaSaebel"), ("Swords", "/TaSchwerter"), ("Spears", "/TaSpeere"), ("Staves", "/TaStaebe"), ("Two-handed blunt weapons", "/TaZwHiebwaffen"), ("Two-handed swords", "/TaZwSchwerter"), ("Brawling", "/TaRaufen"), ("Bows", "/TaBogen"), ("Throwing weapons", "/TaWurfwaffen"), ("Sneak", "/TaSchleichen"), ("Self-control", "/TaSelbstbeherrschung"), ("Perception", "/TaSinnenschaerfe"), ("Pickpocket", "/TaTaschendiebstahl"), ("Dwarfnose", "/TaZwergennase"), ("Set traps", "/TaFallenstellen"), ("Plant lore", "/TaPflanzenkunde"), ("Animal lore", "/TaTierkunde"), ("Survival", "/TaWildnisleben"), ("Arcane lore", "/TaMagiekunde"), ("Treat wounds", "/TaHeilkundeWunden"), ("Treat poison", "/TaHeilkundeGift"), ("Streetwise", "/TaGassenwissen"), ("Alchemy", "/TaAlchimie"), ("Bowmaking", "/TaBogenbau"), ("Blacksmithing", "/TaSchmieden"), ("Disarm traps", "/TaFallenEntschaerfen"), ("Pick locks", "/TaSchloesser"), ("Haggle", "/TaFeilschen"), ("Etiquette", "/TaEtikette"), ("Intimidate", "/TaEinschuechtern"), ("Seduce", "/TaBetoeren"), ("Fast talk", "/TaUeberreden"), ("Human nature", "/TaMenschenkenntnis"),
         ],
-        names: &[],
+        names: &[("pc_buddy_halbelfe", "Half-elf"), ("pc_buddy_magier", "Mage"), ("pc_cuano", "Cuano"), ("pc_forgrimm", "Forgrimm"), ("pc_ardo", "Ardo"), ("pc_rhulana", "Rhulana"), ("pc_dranor", "Dranor"), ("pc_traldar", "Traldar"), ("pc_gladys", "Gladys")],
     }],
 };
 

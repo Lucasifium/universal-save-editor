@@ -1,5 +1,5 @@
 name = "Swashbucklers: Blue vs. Grey"
-tab = "Captain"
+tab = "Ship's captain"
 accent = [80, 110, 180]
 kind = "Swashbucklers: Blue vs. Grey save"
 markers = ["/Money"]
@@ -11,7 +11,7 @@ tiles = [
 ]
 
 [[sections]]
-title = "Captain"
+title = "Ship's captain"
 rows = [
     ["Money", "/Money"],
     ["Skill points", "/Skill points"],

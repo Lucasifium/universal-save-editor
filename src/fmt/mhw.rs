@@ -112,7 +112,7 @@ pub fn encrypt(plain: &[u8]) -> Result<Vec<u8>, String> {
 fn items() -> &'static HashMap<u32, (u32, &'static str)> {
     static N: OnceLock<HashMap<u32, (u32, &'static str)>> = OnceLock::new();
     N.get_or_init(|| {
-        include_str!("data/mhw_items.tsv")
+        crate::packed_text!("fmt/data/mhw_items.tsv")
             .lines()
             .filter(|l| !l.starts_with('#'))
             .filter_map(|l| {

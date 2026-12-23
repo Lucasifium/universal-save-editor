@@ -141,7 +141,9 @@ pub enum Layer {
     /// Dragon's Dogma: Dark Arisen: a 32-byte header and one zlib stream of XML in a 512 KB file.
     Ddda,
     /// Prey (2017): RC4 over zlib chunks and an MD5'd XMLCPB header.
-    Prey { header: Arc<Vec<u8>> },
+    Prey(fmt::prey::Packed),
+    /// Lords of the Fallen (2023): zlib chunks behind an Unreal header, CRC-32 at the end.
+    Lotf(fmt::lotf::Packed),
     /// Ace Combat 8: the packed property lists inside the save, with their checksum.
     Ac8(fmt::ac8::Packed),
     /// RollerCoaster Tycoon 2 saved game: the park chunk, scrambled cash, file sum.
@@ -544,7 +546,8 @@ impl Layer {
             Layer::ClickerHeroes => "Clicker Heroes save (base64, deflate)".into(),
             Layer::SizedZlib => "zlib with a size header".into(),
             Layer::SaveZlib => "SAVE header with zlib".into(),
-            Layer::Prey { .. } => "Prey save (RC4, zlib chunks, MD5 written again)".into(),
+            Layer::Prey(_) => "Prey save (RC4, zlib chunks, MD5 written again)".into(),
+            Layer::Lotf(_) => "Lords of the Fallen save (zlib chunks, CRC-32 written again)".into(),
             Layer::Ac8(_) => "Ace Combat 8 packed data (checksum written again)".into(),
             Layer::Sv6(_) => "RollerCoaster Tycoon 2 chunks (run-length packed, file sum written again)".into(),
             Layer::Sv4(_) => "RollerCoaster Tycoon run-length packing".into(),
@@ -662,7 +665,7 @@ impl Layer {
             Layer::Sw5 { .. } => "Samurai Warriors 5 save encryption".into(),
             Layer::Sow { .. } => "Shadow of War save encryption (checksum written again)".into(),
             Layer::DoomEternal { .. } => "DOOM Eternal save encryption".into(),
-            Layer::Kcd(_) => "Kingdom Come: Deliverance save (zlib pieces)".into(),
+            Layer::Kcd(_) => "CryEngine save (zlib pieces)".into(),
             Layer::Citrus { .. } => "Monster Hunter Rise save encryption".into(),
             Layer::RegFile(_) => "Registry values (Unity PlayerPrefs)".into(),
             Layer::Sol { .. } => "Flash shared object (.sol)".into(),
@@ -1252,7 +1255,7 @@ fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
 fn peel_pdx_sav(data: &[u8]) -> Option<(Layer, Vec<u8>)> {
     let h = fmt::pdxbin::SavHeader::read(data).filter(|h| h.zipped())?;
     let after = h.len + h.meta_len;
-    let zip_at = if data.get(after..after + 4) == Some(b"PK\x03\x04") { after } else { h.len + data[h.len..].windows(4).position(|w| w == b"PK\x03\x04")? };
+    let zip_at = if data.get(after..after + 4) == Some(b"PK\x03\x04") { after } else { h.len + crate::fmt::find_bytes(&data[h.len..], b"PK\x03\x04")? };
     let mut zip = zip::ZipArchive::new(Cursor::new(data)).ok()?;
     let mut out = Vec::new();
     zip.by_name("gamestate").ok()?.read_to_end(&mut out).ok()?;
@@ -1313,7 +1316,7 @@ fn zip_entry_close(archive: &[u8], name: &str, data: &[u8]) -> Result<Vec<u8>, S
 /// The top `name="…"` line of a Paradox game state, near its start.
 fn pdx_name_line(d: &[u8]) -> Option<(usize, usize)> {
     let head = &d[..d.len().min(4096)];
-    let start = if head.starts_with(b"name=\"") { 0 } else { head.windows(7).position(|w| w == b"\nname=\"")? + 1 };
+    let start = if head.starts_with(b"name=\"") { 0 } else { crate::fmt::find_bytes(head, b"\nname=\"")? + 1 };
     let end = head[start..].iter().position(|&c| c == b'\n').map(|i| start + i)?;
     Some((start, end))
 }
@@ -1489,7 +1492,8 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Ff8Pc(p) => fmt::ff8pc::close(p, &data)?,
         Layer::GreedFall(p) => fmt::greedfall::close(p, &data)?,
         Layer::JediFo(p) => fmt::jedi::close(p, &data)?,
-        Layer::Prey { header } => fmt::prey::close(header, &data)?,
+        Layer::Prey(p) => fmt::prey::close(p, &data)?,
+        Layer::Lotf(p) => fmt::lotf::close(p, &data)?,
         Layer::SizedZlib => {
             let packed = compress(ZlibEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?;
             let mut out = 12u32.to_le_bytes().to_vec();
@@ -1842,7 +1846,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             // "DONE"; the table moves when the packed data changes size.
             let mut tail = footer.as_ref().clone();
             if tail.len() >= 8 && tail.ends_with(b"ENOD") {
-                if let Some(pos) = tail.windows(4).position(|w| w == b"EDON") {
+                if let Some(pos) = crate::fmt::find_bytes(&tail, b"EDON") {
                     let n = tail.len();
                     tail[n - 8..n - 4].copy_from_slice(&((out.len() + pos) as u32).to_le_bytes());
                 }
@@ -2002,6 +2006,10 @@ impl<'a> JsonOnce<'a> {
 }
 
 fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)> {
+    // The reader unpacks the file and packs it again on its own.
+    if fmt::dark_envoy::looks(data) {
+        return None;
+    }
     if let Some((s, p)) = fmt::cotl::unseal(data) {
         return Some((Layer::CotlSeal(s), p));
     }
@@ -2074,10 +2082,13 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some((p, inner)) = fmt::jedi::open(data) {
             return Some((Layer::JediFo(p), inner));
         }
+        if let Some((p, inner)) = fmt::lotf::open(data) {
+            return Some((Layer::Lotf(p), inner));
+        }
     }
     if data.starts_with(b"CRY3SDK") {
-        if let Some((inner, header)) = fmt::prey::open(data) {
-            return Some((Layer::Prey { header: Arc::new(header) }, inner));
+        if let Some((p, inner)) = fmt::prey::open(data) {
+            return Some((Layer::Prey(p), inner));
         }
     }
     if let Some(padded) = fmt::fromsoft::ptde_pad(data) {
@@ -2202,7 +2213,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 None
             } else if info.r2 {
                 Some(tx("Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.").into())
-            } else if info.header.len() < 16 {
+            } else if fmt::satisfactory::header(&info.header).is_none_or(|h| h.map.is_empty()) {
                 Some(tx("Unreal save: unpacked for you and packed again on save.").into())
             } else {
                 Some(tx("Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.").into())
@@ -2673,7 +2684,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some((w, p)) = fmt::rgg::decrypt(data) {
         return Some((Layer::Rgg(w), p));
     }
-    if fmt::rgmh::looks(data) {
+    // The level the player is in has a reader of its own; anything else is unpacked in place.
+    if fmt::rgmh::looks(data) && !fmt::bioshock_player::opens(data) {
         if let Some((blocks, p)) = fmt::rgmh::unpack(data) {
             return Some((Layer::Rgmh { original: Arc::new(data.to_vec()), blocks: Arc::new(blocks) }, p));
         }
@@ -3086,7 +3098,7 @@ fn peel_hogwarts(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     if !data.starts_with(b"GVAS") {
         return None;
     }
-    let at = data.windows(NAME.len()).position(|w| w == NAME)? + NAME.len();
+    let at = crate::fmt::find_bytes(data, NAME)? + NAME.len();
     if data.get(at..at + TYPE.len())? != TYPE {
         return None;
     }
@@ -3230,7 +3242,7 @@ pub fn cdpr_plain(data: &[u8]) -> Option<(usize, Vec<u8>, Vec<u8>)> {
 /// Cyberpunk 2077 / The Witcher 3: `FZLC`, chunk count, where the first chunk starts, then
 /// (compressed size, unpacked size, end) per chunk (the last one's end is left 0).
 fn peel_cdpr(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
-    let fzlc = data[..data.len().min(64)].windows(4).position(|w| w == b"FZLC")?;
+    let fzlc = crate::fmt::find_bytes(&data[..data.len().min(64)], b"FZLC")?;
     let u = |o: usize| data.get(o..o + 4).map(|b| u32::from_le_bytes(b.try_into().unwrap()) as usize);
     let n = u(fzlc + 4)?;
     let start = u(fzlc + 8)?;
@@ -5044,7 +5056,6 @@ mod tests {
 
     #[test]
     fn empty_and_damaged_files_say_why() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let opts = |name: &str| Options::for_path(std::path::Path::new(name));
         let empty = decode_with(&[], &opts("slot1.sav"));
@@ -5059,7 +5070,6 @@ mod tests {
 
     #[test]
     fn old_terraria_files_say_how_to_update_them() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let file = |version: i32, kind: u8| {
             let mut d = version.to_le_bytes().to_vec();
@@ -5281,7 +5291,6 @@ mod download_only_tests {
 #[cfg(test)]
 mod second_look_tests {
     use super::*;
-    use base64::Engine as _;
 
     fn data(n: u32) -> Vec<u8> {
         (0..n).flat_map(|i| (i.wrapping_mul(2_654_435_761) >> 9).to_le_bytes()).collect()

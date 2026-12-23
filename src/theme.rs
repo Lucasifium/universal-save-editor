@@ -80,7 +80,25 @@ pub fn install_fonts(ctx: &egui::Context) -> bool {
 }
 
 /// The language (index in `i18n::LANGS`, plus one) the CJK fonts were last installed for; 0 = not yet.
+#[cfg(not(test))]
 static CJK_ON: std::sync::atomic::AtomicUsize = std::sync::atomic::AtomicUsize::new(0);
+// The tests each have their own language and window, on their own thread.
+#[cfg(test)]
+thread_local!(static CJK_ON: std::cell::Cell<usize> = const { std::cell::Cell::new(0) });
+
+fn cjk_on() -> usize {
+    #[cfg(not(test))]
+    return CJK_ON.load(std::sync::atomic::Ordering::Relaxed);
+    #[cfg(test)]
+    CJK_ON.get()
+}
+
+fn set_cjk_on(language: usize) {
+    #[cfg(not(test))]
+    CJK_ON.store(language, std::sync::atomic::Ordering::Relaxed);
+    #[cfg(test)]
+    CJK_ON.set(language);
+}
 
 /// Whether `s` has Japanese, Chinese or Korean characters, which the main fonts don't have.
 pub fn has_cjk(s: &str) -> bool {
@@ -95,17 +113,16 @@ pub fn has_cjk(s: &str) -> bool {
 /// that needs them shows up (they are large, so they aren't read at start-up). Returns false
 /// when none was found (always, in the browser version).
 pub fn enable_cjk(ctx: &egui::Context) -> bool {
-    use std::sync::atomic::Ordering;
     // The fonts are ordered by the interface language (a Traditional Chinese interface wants
     // Traditional glyph shapes first), so a language change installs them again.
     let want = crate::i18n::current_index() + 1;
-    if CJK_ON.load(Ordering::Relaxed) == want {
+    if cjk_on() == want {
         return true;
     }
     if cjk_fonts().is_empty() {
         return false;
     }
-    CJK_ON.store(want, Ordering::Relaxed);
+    set_cjk_on(want);
     let (fonts, _) = definitions(true);
     ctx.set_fonts(fonts);
     true

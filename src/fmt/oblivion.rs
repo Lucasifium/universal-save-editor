@@ -472,7 +472,7 @@ fn inventory(d: &[u8], pl: &Change) -> Option<Bag> {
 fn item_names() -> &'static HashMap<u32, (&'static str, &'static str)> {
     static T: std::sync::OnceLock<HashMap<u32, (&'static str, &'static str)>> = std::sync::OnceLock::new();
     T.get_or_init(|| {
-        include_str!("data/oblivion_items.tsv")
+        crate::packed_text!("fmt/data/oblivion_items.tsv")
             .lines()
             .filter_map(|l| {
                 let mut c = l.split('\t');
@@ -561,7 +561,7 @@ fn list_addable(b: &mut Builder, stacks: &[Stack], ids: &[u32]) {
 /// The base game's spells: form id, name, school and whether a merchant sells it. Facts from
 /// the spell tables on UESP.
 fn spells() -> impl Iterator<Item = (u32, &'static str, &'static str, bool)> {
-    include_str!("data/oblivion_spells.tsv").lines().filter_map(|l| {
+    crate::packed_text!("fmt/data/oblivion_spells.tsv").lines().filter_map(|l| {
         let mut c = l.split('\t');
         Some((u32::from_str_radix(c.next()?, 16).ok()?, c.next()?, c.next()?, c.next() == Some("a")))
     })

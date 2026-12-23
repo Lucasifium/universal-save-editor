@@ -81,7 +81,7 @@ type FormNames = Vec<(usize, Vec<(usize, &'static str)>)>;
 fn form_names() -> &'static FormNames {
     static T: OnceLock<FormNames> = OnceLock::new();
     T.get_or_init(|| {
-        let src = include_str!("data/pkm_rules.txt").split("[forms]\n").nth(1).unwrap_or("");
+        let src = crate::packed_text!("fmt/data/pkm_rules.txt").split("[forms]\n").nth(1).unwrap_or("");
         let row = |l: &'static str| {
             let mut p = l.split('|');
             let species = p.next()?.parse().ok()?;
@@ -108,7 +108,7 @@ pub fn form_number(species: usize, name: &str) -> Option<usize> {
 
 fn read(tag: &'static str) -> Rules {
     let mut r = Rules { tag, ..Rules::default() };
-    let src = include_str!("data/pkm_rules.txt");
+    let src = crate::packed_text!("fmt/data/pkm_rules.txt");
     for l in src.lines().skip_while(|l| l.trim_matches(['[', ']']) != tag).skip(1).take_while(|l| !l.starts_with('[')) {
         let p: Vec<&'static str> = l.split('|').collect();
         match p[..] {

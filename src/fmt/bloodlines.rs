@@ -118,8 +118,8 @@ fn pack(name: &[u8], data: &[u8]) -> Vec<u8> {
 /// The map the game was saved in, named in the header.
 fn current_map(d: &[u8]) -> Option<String> {
     let head = d.get(..FIRST)?;
-    let a = head.windows(5).position(|w| w == b"maps/")? + 5;
-    let n = head[a..].windows(4).position(|w| w == b".bsp")?;
+    let a = crate::fmt::find_bytes(head, b"maps/")? + 5;
+    let n = crate::fmt::find_bytes(&head[a..], b".bsp")?;
     Some(String::from_utf8_lossy(&head[a..a + n]).into_owned())
 }
 

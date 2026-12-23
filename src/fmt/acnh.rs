@@ -32,8 +32,8 @@ const MAX_LOAN: i64 = 2_498_000;
 /// The best price turnips can reach.
 const MAX_TURNIP: i64 = 660;
 
-const FRUITS: [u16; 5] = [2213, 2214, 2285, 2286, 2287];
-const FLOWERS: [&str; 8] = ["Windflowers", "Hyacinths", "Tulips", "Roses", "Cosmos", "Lilies", "Mums", "Pansies"];
+const FRUITS: [(&str, u16); 5] = [(tx("Apples"), 2213), (tx("Oranges"), 2214), (tx("Pears"), 2285), (tx("Peaches"), 2286), (tx("Cherries"), 2287)];
+const FLOWERS: [&str; 8] = [tx("Windflowers"), tx("Hyacinths"), tx("Tulips"), tx("Roses"), tx("Cosmos"), tx("Lilies"), tx("Mums"), tx("Pansies")];
 /// Crafting materials, all of them 30 to a slot.
 pub const MATERIALS: [&str; 18] = [
     "tree branch", "softwood", "wood", "hardwood", "bamboo piece", "young spring bamboo", "vine", "stone", "clay", "iron nugget", "gold nugget", "acorn",
@@ -83,7 +83,7 @@ fn layouts() -> &'static [Layout] {
         let hex = |s: &str| usize::from_str_radix(s, 16).unwrap_or(0);
         let list = |s: &str| -> Vec<usize> { s.split(',').map(hex).collect() };
         let pairs = |s: &str| -> Vec<(usize, usize)> { s.split(',').filter_map(|p| p.split_once(':')).map(|(a, b)| (hex(a), hex(b))).collect() };
-        include_str!("data/acnh_layouts.tsv")
+        crate::packed_text!("fmt/data/acnh_layouts.tsv")
             .lines()
             .filter_map(|l| {
                 let c: Vec<&str> = l.split('\t').collect();
@@ -116,7 +116,7 @@ struct Item {
 fn items() -> &'static HashMap<u16, Item> {
     static I: OnceLock<HashMap<u16, Item>> = OnceLock::new();
     I.get_or_init(|| {
-        let rows: Vec<(u16, u32, i64, &str)> = include_str!("data/acnh_items.tsv")
+        let rows: Vec<(u16, u32, i64, &str)> = crate::packed_text!("fmt/data/acnh_items.tsv")
             .lines()
             .filter_map(|l| {
                 let mut c = l.split('\t');
@@ -156,7 +156,7 @@ fn item_choices(version: u32) -> Choices {
 
 fn villager_name(species: u8, variant: u8) -> Option<&'static str> {
     static V: OnceLock<HashMap<&str, &str>> = OnceLock::new();
-    let names = V.get_or_init(|| include_str!("data/acnh_villagers.tsv").lines().filter_map(|l| l.split_once('\t')).collect());
+    let names = V.get_or_init(|| crate::packed_text!("fmt/data/acnh_villagers.tsv").lines().filter_map(|l| l.split_once('\t')).collect());
     names.get(format!("{}{variant:02}", SPECIES.get(species as usize)?).as_str()).copied()
 }
 
@@ -386,7 +386,7 @@ fn parse_resident(d: &[u8], l: &Layout) -> TreeDoc {
     slots(&mut b, d, "Extra pockets", pockets2, open(pockets2, 20), 20, &choices, &mut materials);
     slots(&mut b, d, "Storage", storage, open(storage, storage_size), SPARE_SLOTS, &choices, &mut materials);
 
-    let mut known: Vec<(&str, usize)> = include_str!("data/acnh_recipes.tsv")
+    let mut known: Vec<(&str, usize)> = crate::packed_text!("fmt/data/acnh_recipes.tsv")
         .lines()
         .filter_map(|r| r.split_once('\t'))
         .filter_map(|(r, i)| Some((r.parse::<usize>().ok()?, items().get(&i.parse().ok()?)?)))
@@ -413,9 +413,9 @@ fn parse_resident(d: &[u8], l: &Layout) -> TreeDoc {
 fn parse_island(d: &[u8], l: &Layout) -> TreeDoc {
     let [villagers, villager_size, weather, houses, house_size, turnips, fruit, flower, airport] = l.main[..] else { unreachable!("checked by a test") };
     let mut b = Builder::new(d);
-    b.named(&["Island", "Hemisphere"], weather, Kind::U8, &["Northern", "Southern"]);
+    b.named(&["Island", "Hemisphere"], weather, Kind::U8, &[tx("Northern"), tx("Southern")]);
     b.named(&["Island", "Airport colour"], airport, Kind::U8, &["Blue", "Yellow", "Orange", "Green"]);
-    let fruits: Vec<(String, u64)> = FRUITS.iter().map(|&f| (item_name(f), u64::from(f))).collect();
+    let fruits = FRUITS.map(|(name, f)| (name.to_string(), u64::from(f)));
     b.pick(&["Island", "Native fruit"], fruit, Kind::U16, &fruits);
     b.named(&["Island", "Native flower"], flower, Kind::U8, &FLOWERS);
 

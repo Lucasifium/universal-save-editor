@@ -1,0 +1,16 @@
+name = "Iron Marines"
+tab = "Currency"
+accent = [70, 110, 150]
+markers = ["/Ironmarines.Savegames.com.ironhidegames.ironmarines.savegame/currency/techpoints"]
+subtitle = '''The registry values of Iron Marines. Tech points and credits. Close the game first.'''
+tiles = [
+    ["Tech points", "/Ironmarines.Savegames.com.ironhidegames.ironmarines.savegame/currency/techpoints"],
+    ["Credits", "/Ironmarines.Savegames.com.ironhidegames.ironmarines.savegame/currency/credits"],
+]
+
+[[sections]]
+title = "Currency"
+rows = [
+    ["Tech points", "/Ironmarines.Savegames.com.ironhidegames.ironmarines.savegame/currency/techpoints"],
+    ["Credits", "/Ironmarines.Savegames.com.ironhidegames.ironmarines.savegame/currency/credits"],
+]

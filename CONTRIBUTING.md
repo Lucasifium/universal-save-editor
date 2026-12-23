@@ -20,6 +20,7 @@ Use the [request a game form](https://github.com/Lucasifium/universal-save-edito
 - A game with its own screen needs an entry in `src/games.rs` and a screen under `src/game_ui/`. Look at a game with a similar save for a pattern.
 - Add a row to `tests/screen-samples.tsv` for the screen, and use a small public save as a test fixture only if its licence allows it.
 - Add the game to [GAMES.md](GAMES.md), then rebuild the website pages with `cargo test --release --lib build_site -- --ignored`.
+- Read name lists of 4 KB and more with `packed_text!("fmt/data/<file>.tsv")` instead of `include_str!`: they are stored compressed and unpacked when first used.
 - Every piece of text in the interface goes through `tr()` and needs a translation in each language file in `src/i18n/`. The tests check this.
 
 ## Before you open a pull request
