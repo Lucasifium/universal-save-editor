@@ -458,7 +458,6 @@ pub fn auto(d: &[u8]) -> Vec<Sum> {
         let w = algo.width();
         // The slower ones on big files would hold up opening them.
         let most = if algo == Algo::Crc32 { 8 << 20 } else { 1 << 20 };
-        let most = if cfg!(target_arch = "wasm32") { most / 4 } else { most };
         if n < w + 16 || n > most || (algo == Algo::Adler32 && n < 512) {
             continue;
         }

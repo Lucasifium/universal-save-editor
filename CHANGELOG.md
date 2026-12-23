@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Browser version: large save files with a checksum now have it updated when you edit them, as in the downloaded app.
+- Blood Bowl 2, Car Dealer Simulator and Madballs: their pages now say the saves need the downloaded app.
 - Legend of Mana (PlayStation): new screen for Lucre, and the level, experience, HP and stats of the hero, the companion and the pet.
 - Gran Turismo 2 (PlayStation): new screen for credits and the medal of every licence test.
 - Digimon World 3 (PlayStation): new screen for bits, and the level, experience, HP, MP, stats and resistances of all eight partners.

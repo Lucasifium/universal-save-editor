@@ -191,6 +191,8 @@ fn needs_app(g: &GameInfo) -> bool {
 /// a compression library that only an installed game provides.
 const NEEDS_APP: &[&str] = &[
     "Atomic Heart",
+    "Blood Bowl 2",
+    "Car Dealer Simulator",
     "Death Stranding (Director's Cut)",
     "Deathloop",
     "Drakensang: River of Time",
@@ -198,6 +200,7 @@ const NEEDS_APP: &[&str] = &[
     "F1 Manager 2022",
     "Flash and AIR games (.sol saves)",
     "Hogwarts Legacy",
+    "Madballs in Babo: Invasion",
     "Mewgenics",
     "Palworld",
     "Project Zomboid",
