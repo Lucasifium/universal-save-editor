@@ -650,6 +650,7 @@ pub mod headlander;
 pub mod storm;
 pub mod swashbucklers;
 pub mod altar;
+pub mod anno1602;
 pub mod anno_old;
 pub mod apf;
 pub mod bash_arena;
@@ -762,6 +763,7 @@ pub mod binary_domain;
 pub mod heretic2;
 pub mod kingpin;
 pub mod sonic_adventure_dx;
+pub mod worms_revolution;
 pub mod worms_xom;
 pub mod bombshell;
 pub mod tomb_raider_classic;
@@ -927,8 +929,9 @@ fn car_dealer_texts(t: TreeDoc) -> TreeDoc {
 type Format = (fn(&[u8]) -> bool, fn(&[u8]) -> Result<TreeDoc, String>);
 
 /// Strategy games, space sims and role-playing games of the nineties and after.
-const CLASSICS: [Format; 32] = [
+const CLASSICS: [Format; 34] = [
     (albion::looks, albion::parse),
+    (anno1602::looks, anno1602::parse),
     (arena::looks, arena::parse),
     (civ2::looks, civ2::parse),
     (civ3::looks, civ3::parse),
@@ -958,6 +961,7 @@ const CLASSICS: [Format; 32] = [
     (ultima4::looks, ultima4::parse),
     (ultima8::looks, ultima8::parse),
     (wolf3d::looks, wolf3d::parse),
+    (worms_revolution::looks, worms_revolution::parse),
     (xeen::looks, xeen::parse),
     (zeus::looks, zeus::parse),
 ];
