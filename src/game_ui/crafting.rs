@@ -80,6 +80,7 @@ pub fn about(game: Game) -> &'static str {
             "Raises the minerals, biological materials and faction materials in Ryder's inventory to 999, \
              the resource limit in the game's settings. Research data, salvage and augmentations are left alone."
         }
+        Game::DyingLight2 => crate::i18n::tx("Raises every crafting part, infected trophy and herb in the backpack to 999, the most one stack holds. UV shrooms and the stash are left alone."),
         Game::DeathStranding2 => {
             "Raises the chiral crystals, resins, metals, ceramics, chemicals and special alloys stored at every \
              facility you've found to the most that kind of facility stores at five stars (for example 960 \
@@ -156,6 +157,7 @@ pub fn stacks(game: Game, cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
         Game::Minecraft => Ok(minecraft(cx)),
         Game::Nier => Ok(nier(cx)),
         Game::Ff16 => Ok(ff16(cx)),
+        Game::DyingLight2 => Ok(counts_under(cx, "/Crafting parts", crate::fmt::sgd::STACK, crate::fmt::sgd::stacks_high)),
         Game::Satisfactory => Ok(super::satisfactory::material_stacks(cx)),
         Game::PalworldWorld => Ok(super::palworld::material_stacks(cx)),
         Game::Enshrouded => Ok(super::enshrouded::material_stacks(cx)),
