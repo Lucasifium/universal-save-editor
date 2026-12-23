@@ -161,7 +161,7 @@ fn view(d: &[u8]) -> Option<TreeDoc> {
         // The spaces hang on the building as a chain of building numbers.
         let mut next = i16_at(r, 0x3A);
         let mut space = 0;
-        while space < 16 {
+        for _ in 0..16 {
             let Some(id) = usize::try_from(next).ok().filter(|&n| n > 0) else { break };
             let Some(part) = building(id).filter(|p| p[0] == 1) else { break };
             next = i16_at(part, 0x3A);
@@ -294,6 +294,14 @@ mod tests {
         let buildings = read(&out, &blocks(&out).unwrap(), BUILDINGS).unwrap();
         assert_eq!(i16_at(&buildings, BUILDING_LEN + 0x56), 1700, "the room left in the granary follows");
         assert!(!looks(&d[..d.len() - 1 - poseidon.len()]), "a cut-off save stays closed");
+
+        // A pier whose land side hangs on itself.
+        let mut d = zeus.clone();
+        // 102 blocks of 4 bytes stand behind the buildings.
+        let land = d.len() - 102 * 4 - (4000 - 6) * BUILDING_LEN;
+        assert_eq!(i16_at(&d[land..], 0x10), PIER_LAND);
+        d[land + 0x3A] = 6;
+        assert!(at(&parse(&d).unwrap(), "/Storehouses/Pier 1, space 1/Goods").is_null());
     }
 
     #[test]

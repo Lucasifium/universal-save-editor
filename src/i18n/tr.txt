@@ -58651,9 +58651,6 @@ Maximum life
 Spell levels
 = Büyü seviyeleri
 
-Kingdoms
-= Krallıklar
-
 Hero skills
 = Kahraman becerileri
 
@@ -58842,3 +58839,135 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Oyun ekranı: kristaller, Rot, sağlık geliştirmeleri, yetenekler ve şapkalar
+
+.sav, .savc (campaign), .savh (hot seat), .savm
+= .sav, .savc (sefer), .savh (sırayla oynama), .savm
+
+A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
+= Emperor: Rise of the Middle Kingdom'ın Save klasöründen bir .sav dosyası. Hazinede ne kadar para olacağını belirleyin. Önce oyunu kapatın.
+
+Game screen: the city's treasury
+= Oyun ekranı: şehrin hazinesi
+
+Your units
+= Birimleriniz
+
+Research done
+= Biriken araştırma
+
+Units in the world
+= Dünyadaki birimler
+
+Cities in the world
+= Dünyadaki şehirler
+
+A .SAV file from the Saves folder of Civilization III: Conquests or Play the World. Every civilization's gold and research, and the experience and damage of your units. Close the game first.
+= Civilization III: Conquests veya Play the World'ün Saves klasöründen bir .SAV dosyası. Her uygarlığın altını ve araştırması ile birimlerinizin deneyimi ve hasarı. Önce oyunu kapatın.
+
+Game screen: every civilization's gold and research, and the experience and damage of your units. For Conquests and Play the World
+= Oyun ekranı: her uygarlığın altını ve araştırması ile birimlerinizin deneyimi ve hasarı. Conquests ve Play the World için
+
+Your cities
+= Şehirlerin
+
+Food in store
+= Depodaki yiyecek
+
+Shields in store
+= Depodaki kalkan
+
+City improvements
+= Şehir geliştirmeleri
+
+Granary
+= Tahıl ambarı
+
+Marketplace
+= Pazar yeri
+
+Courthouse
+= Adliye
+
+City Walls
+= Şehir surları
+
+Aqueduct
+= Su kemeri
+
+Cathedral
+= Katedral
+
+University
+= Üniversite
+
+Mass Transit
+= Toplu taşıma
+
+Colosseum
+= Kolezyum
+
+Manufacturing Plant
+= Üretim tesisi
+
+SDI Defense
+= SDI savunması
+
+Recycling Center
+= Geri dönüşüm merkezi
+
+Power Plant
+= Elektrik santrali
+
+Hydro Plant
+= Hidroelektrik santrali
+
+Nuclear Plant
+= Nükleer santral
+
+Stock Exchange
+= Borsa
+
+Sewer System
+= Kanalizasyon
+
+Supermarket
+= Süpermarket
+
+Superhighways
+= Otoyollar
+
+Research Lab
+= Araştırma laboratuvarı
+
+SAM Missile Battery
+= SAM füze bataryası
+
+Coastal Fortress
+= Kıyı kalesi
+
+Solar Plant
+= Güneş santrali
+
+Harbor
+= Liman
+
+Offshore Platform
+= Açık deniz platformu
+
+Airport
+= Havaalanı
+
+Police Station
+= Polis karakolu
+
+Port Facility
+= Liman tesisi
+
+Movement used
+= Kullanılan hareket
+
+A .sav file from the game folder of Civilization II, with or without its expansions, Multiplayer Gold Edition or Test of Time. Every civilization's gold and research, and your cities and units. Close the game first.
+= Civilization II oyun klasöründeki bir .sav dosyası; ek paketli veya ek paketsiz, Multiplayer Gold Edition ya da Test of Time. Her uygarlığın altını ve araştırması, senin şehirlerin ve birliklerin. Önce oyunu kapat.
+
+Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time
+= Oyun ekranı: her uygarlığın altını ve araştırması, şehirlerinin yiyeceği, kalkanları ve geliştirmeleri, birliklerinin kıdemi, hasarı ve hareketi. İlk sürümden Test of Time'a kadar

@@ -58638,9 +58638,6 @@ Maximum life
 Spell levels
 = 法术等级
 
-Kingdoms
-= 王国
-
 Hero skills
 = 英雄技能
 
@@ -58829,3 +58826,135 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = 游戏界面：水晶、Rot、生命值升级、能力和帽子
+
+.sav, .savc (campaign), .savh (hot seat), .savm
+= .sav, .savc (战役), .savh (热座), .savm
+
+A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
+= Emperor: Rise of the Middle Kingdom 的 Save 文件夹中的 .sav 文件。设置国库中有多少钱。请先关闭游戏。
+
+Game screen: the city's treasury
+= 游戏界面：城市的国库
+
+Your units
+= 您的单位
+
+Research done
+= 已积累的研究
+
+Units in the world
+= 世界上的单位
+
+Cities in the world
+= 世界上的城市
+
+A .SAV file from the Saves folder of Civilization III: Conquests or Play the World. Every civilization's gold and research, and the experience and damage of your units. Close the game first.
+= Civilization III: Conquests 或 Play the World 的 Saves 文件夹中的 .SAV 文件。每个文明的黄金和研究，以及您的单位的经验和伤害。请先关闭游戏。
+
+Game screen: every civilization's gold and research, and the experience and damage of your units. For Conquests and Play the World
+= 游戏界面：每个文明的黄金和研究，以及您的单位的经验和伤害。适用于 Conquests 和 Play the World
+
+Your cities
+= 你的城市
+
+Food in store
+= 食物储备
+
+Shields in store
+= 盾牌储备
+
+City improvements
+= 城市建筑
+
+Granary
+= 粮仓
+
+Marketplace
+= 市场
+
+Courthouse
+= 法院
+
+City Walls
+= 城墙
+
+Aqueduct
+= 水渠
+
+Cathedral
+= 大教堂
+
+University
+= 大学
+
+Mass Transit
+= 公共交通
+
+Colosseum
+= 竞技场
+
+Manufacturing Plant
+= 制造厂
+
+SDI Defense
+= SDI 防御
+
+Recycling Center
+= 回收中心
+
+Power Plant
+= 发电厂
+
+Hydro Plant
+= 水电站
+
+Nuclear Plant
+= 核电站
+
+Stock Exchange
+= 证券交易所
+
+Sewer System
+= 下水道
+
+Supermarket
+= 超级市场
+
+Superhighways
+= 高速公路
+
+Research Lab
+= 研究实验室
+
+SAM Missile Battery
+= 防空导弹阵地
+
+Coastal Fortress
+= 海岸要塞
+
+Solar Plant
+= 太阳能发电厂
+
+Harbor
+= 港口
+
+Offshore Platform
+= 海上平台
+
+Airport
+= 机场
+
+Police Station
+= 警察局
+
+Port Facility
+= 港口设施
+
+Movement used
+= 已用移动力
+
+A .sav file from the game folder of Civilization II, with or without its expansions, Multiplayer Gold Edition or Test of Time. Every civilization's gold and research, and your cities and units. Close the game first.
+= 《文明 II》游戏文件夹中的 .sav 文件，包括资料片、Multiplayer Gold Edition 和 Test of Time。各文明的金币和研究，以及你的城市和单位。请先关闭游戏。
+
+Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time
+= 游戏界面：各文明的金币和研究，你的城市的食物、盾牌和建筑，以及单位的老兵状态、伤害和移动力。从最初版本到 Test of Time

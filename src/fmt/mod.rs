@@ -369,6 +369,9 @@ pub mod heroes2;
 pub mod heroes3;
 pub mod pharaoh;
 pub mod zeus;
+pub mod emperor;
+pub mod civ2;
+pub mod civ3;
 pub mod moo2;
 pub mod openxcom;
 pub mod sv6;
@@ -847,13 +850,16 @@ use crate::tree::TreeDoc;
 type Format = (fn(&[u8]) -> bool, fn(&[u8]) -> Result<TreeDoc, String>);
 
 /// Strategy games, space sims and role-playing games of the nineties and after.
-const CLASSICS: [Format; 25] = [
+const CLASSICS: [Format; 28] = [
     (albion::looks, albion::parse),
     (arena::looks, arena::parse),
+    (civ2::looks, civ2::parse),
+    (civ3::looks, civ3::parse),
     (colonization::looks, colonization::parse),
     (daggerfall::looks, daggerfall::parse),
     (darklands::looks, darklands::parse),
     (diablo::looks, diablo::parse),
+    (emperor::looks, emperor::parse),
     (ev_nova::looks, ev_nova::parse),
     (eye_of_the_beholder::looks, eye_of_the_beholder::parse),
     (heroes2::looks, heroes2::parse),

@@ -58652,9 +58652,6 @@ Maximum life
 Spell levels
 = 呪文レベル
 
-Kingdoms
-= 王国
-
 Hero skills
 = 英雄のスキル
 
@@ -58843,3 +58840,135 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = ゲーム画面: クリスタル、Rot、体力の強化、アビリティ、帽子
+
+.sav, .savc (campaign), .savh (hot seat), .savm
+= .sav, .savc (キャンペーン), .savh (ホットシート), .savm
+
+A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
+= Emperor: Rise of the Middle KingdomのSaveフォルダーにある.savファイル。国庫の金額を変更できます。先にゲームを終了してください。
+
+Game screen: the city's treasury
+= ゲーム画面：都市の国庫
+
+Your units
+= あなたのユニット
+
+Research done
+= 研究の蓄積
+
+Units in the world
+= 世界のユニット数
+
+Cities in the world
+= 世界の都市数
+
+A .SAV file from the Saves folder of Civilization III: Conquests or Play the World. Every civilization's gold and research, and the experience and damage of your units. Close the game first.
+= Civilization III: ConquestsまたはPlay the WorldのSavesフォルダーにある.SAVファイル。すべての文明のゴールドと研究、あなたのユニットの経験とダメージ。先にゲームを終了してください。
+
+Game screen: every civilization's gold and research, and the experience and damage of your units. For Conquests and Play the World
+= ゲーム画面：すべての文明のゴールドと研究、あなたのユニットの経験とダメージ。ConquestsとPlay the Worldに対応
+
+Your cities
+= 自分の都市
+
+Food in store
+= 食料の蓄え
+
+Shields in store
+= シールドの蓄え
+
+City improvements
+= 都市改善
+
+Granary
+= 穀物庫
+
+Marketplace
+= 市場
+
+Courthouse
+= 裁判所
+
+City Walls
+= 城壁
+
+Aqueduct
+= 水道橋
+
+Cathedral
+= 大聖堂
+
+University
+= 大学
+
+Mass Transit
+= 公共交通機関
+
+Colosseum
+= コロッセウム
+
+Manufacturing Plant
+= 製造プラント
+
+SDI Defense
+= SDI防衛
+
+Recycling Center
+= リサイクルセンター
+
+Power Plant
+= 発電所
+
+Hydro Plant
+= 水力発電所
+
+Nuclear Plant
+= 原子力発電所
+
+Stock Exchange
+= 証券取引所
+
+Sewer System
+= 下水道
+
+Supermarket
+= スーパーマーケット
+
+Superhighways
+= 高速道路
+
+Research Lab
+= 研究所
+
+SAM Missile Battery
+= SAMミサイル砲台
+
+Coastal Fortress
+= 沿岸要塞
+
+Solar Plant
+= 太陽光発電所
+
+Harbor
+= 港
+
+Offshore Platform
+= 海上プラットフォーム
+
+Airport
+= 空港
+
+Police Station
+= 警察署
+
+Port Facility
+= 港湾施設
+
+Movement used
+= 使用済みの移動力
+
+A .sav file from the game folder of Civilization II, with or without its expansions, Multiplayer Gold Edition or Test of Time. Every civilization's gold and research, and your cities and units. Close the game first.
+= Civilization II のゲームフォルダーにある .sav ファイル（拡張版、Multiplayer Gold Edition、Test of Time を含む）。各文明の資金と研究、自分の都市とユニット。先にゲームを終了してください。
+
+Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time
+= ゲーム画面：各文明の資金と研究、自分の都市の食料・シールド・改善、ユニットのベテラン状態・ダメージ・移動力。初版から Test of Time まで

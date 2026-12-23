@@ -58648,9 +58648,6 @@ Maximum life
 Spell levels
 = 주문 레벨
 
-Kingdoms
-= 왕국
-
 Hero skills
 = 영웅 기술
 
@@ -58839,3 +58836,135 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = 게임 화면: 크리스탈, Rot, 체력 강화, 능력, 모자
+
+.sav, .savc (campaign), .savh (hot seat), .savm
+= .sav, .savc (캠페인), .savh (핫시트), .savm
+
+A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
+= Emperor: Rise of the Middle Kingdom의 Save 폴더에 있는 .sav 파일입니다. 국고의 금액을 정할 수 있습니다. 먼저 게임을 종료하세요.
+
+Game screen: the city's treasury
+= 게임 화면: 도시의 국고
+
+Your units
+= 내 유닛
+
+Research done
+= 누적 연구
+
+Units in the world
+= 세계의 유닛 수
+
+Cities in the world
+= 세계의 도시 수
+
+A .SAV file from the Saves folder of Civilization III: Conquests or Play the World. Every civilization's gold and research, and the experience and damage of your units. Close the game first.
+= Civilization III: Conquests 또는 Play the World의 Saves 폴더에 있는 .SAV 파일입니다. 모든 문명의 금과 연구, 내 유닛의 경험과 피해. 먼저 게임을 종료하세요.
+
+Game screen: every civilization's gold and research, and the experience and damage of your units. For Conquests and Play the World
+= 게임 화면: 모든 문명의 금과 연구, 내 유닛의 경험과 피해. Conquests와 Play the World용
+
+Your cities
+= 내 도시
+
+Food in store
+= 저장된 식량
+
+Shields in store
+= 저장된 방패
+
+City improvements
+= 도시 시설
+
+Granary
+= 곡물 창고
+
+Marketplace
+= 시장
+
+Courthouse
+= 법원
+
+City Walls
+= 성벽
+
+Aqueduct
+= 수로
+
+Cathedral
+= 대성당
+
+University
+= 대학교
+
+Mass Transit
+= 대중교통
+
+Colosseum
+= 콜로세움
+
+Manufacturing Plant
+= 제조 공장
+
+SDI Defense
+= SDI 방어
+
+Recycling Center
+= 재활용 센터
+
+Power Plant
+= 발전소
+
+Hydro Plant
+= 수력 발전소
+
+Nuclear Plant
+= 원자력 발전소
+
+Stock Exchange
+= 증권 거래소
+
+Sewer System
+= 하수도
+
+Supermarket
+= 슈퍼마켓
+
+Superhighways
+= 고속도로
+
+Research Lab
+= 연구소
+
+SAM Missile Battery
+= SAM 미사일 포대
+
+Coastal Fortress
+= 해안 요새
+
+Solar Plant
+= 태양열 발전소
+
+Harbor
+= 항구
+
+Offshore Platform
+= 해상 플랫폼
+
+Airport
+= 공항
+
+Police Station
+= 경찰서
+
+Port Facility
+= 항만 시설
+
+Movement used
+= 사용한 이동력
+
+A .sav file from the game folder of Civilization II, with or without its expansions, Multiplayer Gold Edition or Test of Time. Every civilization's gold and research, and your cities and units. Close the game first.
+= Civilization II 게임 폴더의 .sav 파일(확장팩, Multiplayer Gold Edition, Test of Time 포함). 모든 문명의 금과 연구, 내 도시와 유닛. 먼저 게임을 종료하세요.
+
+Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time
+= 게임 화면: 모든 문명의 금과 연구, 내 도시의 식량·방패·시설, 유닛의 베테랑 상태·피해·이동력. 첫 출시판부터 Test of Time까지

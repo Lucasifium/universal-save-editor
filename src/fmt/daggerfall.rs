@@ -158,8 +158,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, name) in STATS.iter().enumerate() {
         // The lasting value. The one in use has the effect of spells and disease in it.
         let (lasting, now) = (0x30 + i * 2, 0x20 + i * 2);
-        b.ranged(&["Attributes", name], at + lasting, Kind::I16, 1, 100);
-        b.mirror_less(&["Attributes", name], at + now, i64::from(i16_at(hero, lasting)) - i64::from(i16_at(hero, now)));
+        let drained = i64::from(i16_at(hero, lasting)) - i64::from(i16_at(hero, now));
+        // The one in use must stay above 0.
+        b.ranged(&["Attributes", name], at + lasting, Kind::I16, (1 + drained).clamp(1, 100), 100);
+        b.mirror_less(&["Attributes", name], at + now, drained);
     }
     for (i, name) in SKILLS.iter().enumerate() {
         b.ranged(&["Skills", name], at + 0x9D + i * 6, Kind::I16, 1, 100);

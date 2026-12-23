@@ -58642,9 +58642,6 @@ Maximum life
 Spell levels
 = Уровни заклинаний
 
-Kingdoms
-= Королевства
-
 Hero skills
 = Навыки героев
 
@@ -58833,3 +58830,135 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Экран игры: кристаллы, Rot, улучшения здоровья, способности и шляпы
+
+.sav, .savc (campaign), .savh (hot seat), .savm
+= .sav, .savc (кампания), .savh (хотсит), .savm
+
+A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
+= Файл .sav из папки Save игры Emperor: Rise of the Middle Kingdom. Задайте, сколько денег в казне. Сначала закройте игру.
+
+Game screen: the city's treasury
+= Экран игры: казна города
+
+Your units
+= Ваши юниты
+
+Research done
+= Накоплено науки
+
+Units in the world
+= Юнитов в мире
+
+Cities in the world
+= Городов в мире
+
+A .SAV file from the Saves folder of Civilization III: Conquests or Play the World. Every civilization's gold and research, and the experience and damage of your units. Close the game first.
+= Файл .SAV из папки Saves игры Civilization III: Conquests или Play the World. Золото и наука каждой цивилизации, опыт и повреждения ваших юнитов. Сначала закройте игру.
+
+Game screen: every civilization's gold and research, and the experience and damage of your units. For Conquests and Play the World
+= Экран игры: золото и наука каждой цивилизации, опыт и повреждения ваших юнитов. Для Conquests и Play the World
+
+Your cities
+= Ваши города
+
+Food in store
+= Запас еды
+
+Shields in store
+= Запас щитов
+
+City improvements
+= Улучшения городов
+
+Granary
+= Амбар
+
+Marketplace
+= Рынок
+
+Courthouse
+= Здание суда
+
+City Walls
+= Городские стены
+
+Aqueduct
+= Акведук
+
+Cathedral
+= Собор
+
+University
+= Университет
+
+Mass Transit
+= Общественный транспорт
+
+Colosseum
+= Колизей
+
+Manufacturing Plant
+= Промышленный завод
+
+SDI Defense
+= Система СОИ
+
+Recycling Center
+= Центр переработки
+
+Power Plant
+= Электростанция
+
+Hydro Plant
+= Гидроэлектростанция
+
+Nuclear Plant
+= Атомная электростанция
+
+Stock Exchange
+= Биржа
+
+Sewer System
+= Канализация
+
+Supermarket
+= Супермаркет
+
+Superhighways
+= Автомагистрали
+
+Research Lab
+= Исследовательская лаборатория
+
+SAM Missile Battery
+= Батарея ЗРК
+
+Coastal Fortress
+= Береговая крепость
+
+Solar Plant
+= Солнечная электростанция
+
+Harbor
+= Гавань
+
+Offshore Platform
+= Морская платформа
+
+Airport
+= Аэропорт
+
+Police Station
+= Полицейский участок
+
+Port Facility
+= Портовый комплекс
+
+Movement used
+= Потрачено хода
+
+A .sav file from the game folder of Civilization II, with or without its expansions, Multiplayer Gold Edition or Test of Time. Every civilization's gold and research, and your cities and units. Close the game first.
+= Файл .sav из папки игры Civilization II, с дополнениями или без них, Multiplayer Gold Edition или Test of Time. Золото и исследования всех цивилизаций, ваши города и юниты. Сначала закройте игру.
+
+Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time
+= Экран игры: золото и исследования всех цивилизаций, еда, щиты и улучшения ваших городов, а также статус ветерана, урон и ход ваших юнитов. От первого выпуска до Test of Time

@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Civilization II (every release up to Test of Time): new screen for gold and research, your cities' food, shields and improvements, and your units.
+- Civilization III (Conquests and Play the World): new screen for every civilization's gold and research, and your units' experience and damage.
+- Emperor: Rise of the Middle Kingdom: new screen for the city's treasury.
 - Zeus and Poseidon: new screen for the treasury and the food and goods in granaries, storehouses, piers and trading posts.
 - The Elder Scrolls II: Daggerfall: new screen for the original game's SAVETREE.DAT, with gold, attributes, skills, reputation, bank accounts and items.
 - Pharaoh and Cleopatra: new screen for the treasury, savings, taxes, wages, ratings, the mood of the gods, and the goods in granaries and storage yards.

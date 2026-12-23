@@ -58645,9 +58645,6 @@ Maximum life
 Spell levels
 = Poziomy czarów
 
-Kingdoms
-= Królestwa
-
 Hero skills
 = Umiejętności bohaterów
 
@@ -58836,3 +58833,135 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Ekran gry: kryształy, Rot, ulepszenia zdrowia, umiejętności i kapelusze
+
+.sav, .savc (campaign), .savh (hot seat), .savm
+= .sav, .savc (kampania), .savh (gorące krzesła), .savm
+
+A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
+= Plik .sav z folderu Save gry Emperor: Rise of the Middle Kingdom. Ustaw, ile pieniędzy jest w skarbcu. Najpierw zamknij grę.
+
+Game screen: the city's treasury
+= Ekran gry: skarbiec miasta
+
+Your units
+= Twoje jednostki
+
+Research done
+= Postęp badań
+
+Units in the world
+= Jednostki na świecie
+
+Cities in the world
+= Miasta na świecie
+
+A .SAV file from the Saves folder of Civilization III: Conquests or Play the World. Every civilization's gold and research, and the experience and damage of your units. Close the game first.
+= Plik .SAV z folderu Saves gry Civilization III: Conquests lub Play the World. Złoto i badania każdej cywilizacji oraz doświadczenie i obrażenia twoich jednostek. Najpierw zamknij grę.
+
+Game screen: every civilization's gold and research, and the experience and damage of your units. For Conquests and Play the World
+= Ekran gry: złoto i badania każdej cywilizacji oraz doświadczenie i obrażenia twoich jednostek. Dla Conquests i Play the World
+
+Your cities
+= Twoje miasta
+
+Food in store
+= Zapas żywności
+
+Shields in store
+= Zapas tarcz
+
+City improvements
+= Ulepszenia miast
+
+Granary
+= Spichlerz
+
+Marketplace
+= Targowisko
+
+Courthouse
+= Sąd
+
+City Walls
+= Mury miejskie
+
+Aqueduct
+= Akwedukt
+
+Cathedral
+= Katedra
+
+University
+= Uniwersytet
+
+Mass Transit
+= Transport miejski
+
+Colosseum
+= Koloseum
+
+Manufacturing Plant
+= Zakład przemysłowy
+
+SDI Defense
+= Obrona SDI
+
+Recycling Center
+= Zakład recyklingu
+
+Power Plant
+= Elektrownia
+
+Hydro Plant
+= Elektrownia wodna
+
+Nuclear Plant
+= Elektrownia jądrowa
+
+Stock Exchange
+= Giełda
+
+Sewer System
+= Kanalizacja
+
+Supermarket
+= Supermarket
+
+Superhighways
+= Autostrady
+
+Research Lab
+= Laboratorium badawcze
+
+SAM Missile Battery
+= Bateria rakiet SAM
+
+Coastal Fortress
+= Twierdza nadbrzeżna
+
+Solar Plant
+= Elektrownia słoneczna
+
+Harbor
+= Port
+
+Offshore Platform
+= Platforma wiertnicza
+
+Airport
+= Lotnisko
+
+Police Station
+= Posterunek policji
+
+Port Facility
+= Obiekt portowy
+
+Movement used
+= Zużyty ruch
+
+A .sav file from the game folder of Civilization II, with or without its expansions, Multiplayer Gold Edition or Test of Time. Every civilization's gold and research, and your cities and units. Close the game first.
+= Plik .sav z folderu gry Civilization II, z dodatkami lub bez, w wersji Multiplayer Gold Edition lub Test of Time. Złoto i badania każdej cywilizacji oraz twoje miasta i jednostki. Najpierw zamknij grę.
+
+Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time
+= Ekran gry: złoto i badania każdej cywilizacji, żywność, tarcze i ulepszenia twoich miast oraz status weterana, obrażenia i ruch twoich jednostek. Od pierwszego wydania do Test of Time

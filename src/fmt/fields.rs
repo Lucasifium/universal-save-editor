@@ -604,11 +604,6 @@ impl Choices {
         Choices { names: Arc::new(options.iter().map(|(n, _)| n.clone()).collect()), values: Arc::new(options.iter().map(|(_, v)| *v).collect()) }
     }
 
-    /// What `v` is called.
-    pub fn name(&self, v: u64) -> Option<&str> {
-        self.values.iter().position(|x| *x == v).map(|i| self.names[i].as_str())
-    }
-
     pub fn has(&self, v: u64) -> bool {
         self.values.contains(&v)
     }
@@ -627,9 +622,11 @@ impl Choices {
 /// `name`, or `name (2)` and so on when an earlier one has it, so that no two share a path.
 pub fn unique(seen: &mut Vec<String>, name: &str) -> String {
     let mut own = name.to_string();
-    let mut n = 1;
+    let number = |s: &String| if s == name { Some(1) } else { s.strip_prefix(name)?.strip_prefix(" (")?.strip_suffix(')')?.parse::<u32>().ok() };
+    // Go on from the last one of this name: a long list can hold thousands of them.
+    let mut n = if seen.contains(&own) { seen.iter().rev().find_map(number).unwrap_or(1) } else { 1 };
     while seen.contains(&own) {
-        n += 1;
+        n = n.saturating_add(1);
         own = format!("{name} ({n})");
     }
     seen.push(own.clone());

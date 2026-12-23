@@ -75,6 +75,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [fheroes2 (Heroes of Might and Magic II save field order, creature and artifact names; reimplemented, not copied)](https://github.com/ihhub/fheroes2) | fheroes2 team | GPL-2.0-or-later |
 | [Tutankhamun (Pharaoh save blocks and the places of the city values)](https://github.com/dalerank/tutankhamun) | Tutankhamun authors | MIT |
 | [eZeus (Zeus and Poseidon goods and building numbers; format notes only, no code copied)](https://github.com/MaurycyLiebner/eZeus) | eZeus contributors | GPL-3.0 |
+| [Civ2-clone (Civilization II save layout)](https://github.com/axx0/Civ2-clone) | axx0 and Civ2-clone contributors | GPL-3.0 |
+| [OpenCiv3 (Civilization III save sections and the places of their values)](https://github.com/C7-Game/OpenCiv3) | OpenCiv3 contributors | MIT |
+| [c3sat (Civilization III save notes)](https://github.com/JimOfLeisure/c3sat) | Jim Nelson | MIT |
 | [DevilutionX (Diablo character record layout and save encoding; format notes only, no code copied)](https://github.com/diasurgical/DevilutionX) | DevilutionX contributors | Sustainable Use License |
 | Morrowind and Oblivion save layouts (record framing, the player's NPC change record; worked out from save files, with Wrye Bash's save reader as the reference for the Oblivion record layout) | Wrye Bash contributors | GPL-3.0 (layouts and field order ported with credit) |
 | [Nickeno's Oblivion Converter (Oblivion Remastered `.sav` container layout and the stored-block packing; format notes only, no code copied)](https://github.com/nickeno/oblivion-converter) | nickeno | GPL-3.0 |
