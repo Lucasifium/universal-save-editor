@@ -56,7 +56,7 @@ fn stacks(ui: &mut Ui, cx: &mut GameCtx, id: &str, groups: &[String], note: &str
         return;
     }
     panel(ui, "Item stacks", |ui| {
-        let labels: Vec<String> = groups.iter().map(|g| format!("{g} ({})", keys(cx, &join("", g)).len())).collect();
+        let labels: Vec<String> = groups.iter().map(|g| format!("{} ({})", crate::i18n::tr_any(g), keys(cx, &join("", g)).len())).collect();
         let t = tabs(ui, id, &labels);
         list(ui, cx, &format!("{id}{t}"), &join("", &groups[t]), tr("Type to filter…"));
         ui.weak(note); // i18n-ok: a name or value from the save, or already translated

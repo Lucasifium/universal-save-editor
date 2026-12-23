@@ -254,7 +254,7 @@ fn potions(ui: &mut Ui, cx: &mut GameCtx, me: &str) {
         }
         egui::Grid::new("sts2_potions").num_columns(2).spacing([14.0, 5.0]).show(ui, |ui| {
             for n in 0..slots {
-                let slot = trf("Slot {0}", &[&(n + 1)]);
+                let slot = trf("Inventory slot {0}", &[&(n + 1)]);
                 let id = held.iter().find(|p| p.get("slot_index").and_then(Value::as_i64) == Some(n)).map_or(EMPTY, id_of);
                 let name = if id.is_empty() { tr("Empty slot").to_string() } else { name_of(POTIONS, id) };
                 ui.label(&slot); // i18n-ok: translated above

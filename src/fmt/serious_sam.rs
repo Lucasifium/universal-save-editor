@@ -139,7 +139,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let level = memchr::memmem::find(&d[..d.len().min(4096)], b"Levels\\").filter(|at| *at >= 4);
     let level = level.and_then(|at| d.get(at..at.checked_add(u32_at(d, at - 4)? as usize)?)).unwrap_or(b"-");
     // `Levels\01_Hatshepsut.wld` is shown as "01 Hatshepsut".
-    let level = String::from_utf8_lossy(level).replace("Levels\\", "").replace(".wld", "").replace('_', " ");
+    let level = String::from_utf8_lossy(level);
+    let level = level.rsplit('\\').next().unwrap_or_default().replace(".wld", "").replace('_', " ");
     b.info(&["Save", "Level"], level);
     // The dead stay dead.
     let health = player.end;
