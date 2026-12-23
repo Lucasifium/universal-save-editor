@@ -4,6 +4,7 @@
 //! the type `HeroSquad` in it, wherever that was first reached from; its members are characters
 //! met before or in it, linked by number.
 
+use super::bytes::ReadBytes;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::{HashMap, HashSet};
@@ -56,30 +57,22 @@ struct Reader<'a> {
     left: usize,
 }
 
+impl<'a> ReadBytes<'a> for Reader<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.at)
+    }
+}
+
 impl<'a> Reader<'a> {
-    fn take(&mut self, n: usize) -> Option<&'a [u8]> {
-        let part = self.d.get(self.at..self.at.checked_add(n)?)?;
-        self.at += n;
-        Some(part)
-    }
-
-    fn byte(&mut self) -> Option<u8> {
-        Some(self.take(1)?[0])
-    }
-
-    fn i32(&mut self) -> Option<i32> {
-        Some(i32::from_le_bytes(self.take(4)?.try_into().ok()?))
-    }
-
     /// A text as it is stored; every name that is looked for is plain.
     fn text(&mut self) -> Option<&'a [u8]> {
-        let wide = self.byte()?;
+        let wide = self.u8()?;
         let n = usize::try_from(self.i32()?).ok()?;
         self.take(n.checked_mul(usize::from(wide) + 1)?)
     }
 
     fn kind(&mut self) -> Option<&'a [u8]> {
-        match self.byte()? {
+        match self.u8()? {
             0x2E => Some(b""),
             0x2F => {
                 let id = self.i32()?;
@@ -100,7 +93,7 @@ impl<'a> Reader<'a> {
         let deep = deep.checked_sub(1)?;
         let mut out = vec![];
         loop {
-            let code = self.byte()?;
+            let code = self.u8()?;
             if code == end {
                 return Some(out);
             }
@@ -239,7 +232,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     let d = unpack(file).ok_or(bad)?;
     let world = block(&d, 0).ok_or(bad)?;
     let mut r = Reader { d: &d[..world.end], at: world.start, types: HashMap::new(), left: MANY };
-    let code = r.byte().ok_or(bad)?;
+    let code = r.u8().ok_or(bad)?;
     let Some((_, V::Node(root))) = r.entry(code, DEEP) else { return Err(bad.into()) };
     let mut all = HashMap::new();
     objects(&root, &mut all);

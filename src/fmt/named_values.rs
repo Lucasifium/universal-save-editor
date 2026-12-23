@@ -2,6 +2,7 @@
 //! Double Dragon Gaiden: Rise of the Dragons. Names and texts have a 7-bit encoded length in
 //! front. The layouts were worked out from public saves.
 
+use super::bytes::ReadBytes;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -23,17 +24,13 @@ struct Reader<'a> {
     at: usize,
 }
 
+impl<'a> ReadBytes<'a> for Reader<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.at)
+    }
+}
+
 impl<'a> Reader<'a> {
-    fn take(&mut self, n: usize) -> Option<&'a [u8]> {
-        let b = self.d.get(self.at..self.at.checked_add(n)?)?;
-        self.at += n;
-        Some(b)
-    }
-
-    fn u32(&mut self) -> Option<u32> {
-        Some(u32::from_le_bytes(self.take(4)?.try_into().ok()?))
-    }
-
     fn text(&mut self) -> Option<&'a str> {
         let mut n = usize::from(self.take(1)?[0]);
         if n >= 0x80 {

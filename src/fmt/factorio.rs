@@ -6,6 +6,7 @@
 //! four more bytes, then the mods (name, version as three short numbers, CRC). Written for this
 //! editor from that published field order; nothing in the save is changed.
 
+use super::bytes::ReadBytes;
 use super::fields::Builder;
 use crate::tree::TreeDoc;
 
@@ -16,21 +17,13 @@ struct Rd<'a> {
     p: usize,
 }
 
+impl<'a> ReadBytes<'a> for Rd<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.p)
+    }
+}
+
 impl<'a> Rd<'a> {
-    fn take(&mut self, n: usize) -> Option<&'a [u8]> {
-        let s = self.d.get(self.p..self.p.checked_add(n)?)?;
-        self.p += n;
-        Some(s)
-    }
-    fn u8(&mut self) -> Option<u8> {
-        self.take(1).map(|b| b[0])
-    }
-    fn u16(&mut self) -> Option<u16> {
-        self.take(2).map(|b| u16::from_le_bytes([b[0], b[1]]))
-    }
-    fn u32(&mut self) -> Option<u32> {
-        self.take(4).map(|b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
-    }
     fn flag(&mut self) -> Option<bool> {
         match self.u8()? {
             0 => Some(false),

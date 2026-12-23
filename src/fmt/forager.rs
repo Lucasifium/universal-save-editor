@@ -12,7 +12,7 @@ use std::collections::HashMap;
 use std::io::{Read, Write};
 use std::ops::Range;
 use std::sync::Arc;
-use super::bytes::size_at;
+use super::bytes::{ReadBytes, size_at};
 
 pub const KIND: &str = "Forager save";
 /// Above any amount a long game reaches, and well inside what the game's numbers hold.
@@ -57,15 +57,13 @@ struct Reader<'a> {
     keys: &'a [(String, u8)],
 }
 
+impl<'a> ReadBytes<'a> for Reader<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.p)
+    }
+}
+
 impl Reader<'_> {
-    fn take(&mut self, n: usize) -> Option<&[u8]> {
-        let b = self.d.get(self.p..self.p.checked_add(n)?)?;
-        self.p += n;
-        Some(b)
-    }
-    fn u8(&mut self) -> Option<u8> {
-        Some(self.take(1)?[0])
-    }
     fn u16(&mut self) -> Option<usize> {
         Some(u16::from_le_bytes(self.take(2)?.try_into().ok()?).into())
     }

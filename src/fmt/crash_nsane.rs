@@ -7,7 +7,7 @@
 //!
 //! The layout and the rules for Crash 3 follow `nsane-save-editor` by blubster (MIT).
 
-use super::bytes::u32_at;
+use super::bytes::{ReadBytes, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -114,21 +114,15 @@ struct Reader<'a> {
     at: usize,
 }
 
-impl<'a> Reader<'a> {
-    fn u32(&mut self) -> Option<u32> {
-        let v = u32_at(self.d, self.at)?;
-        self.at += 4;
-        Some(v)
+impl<'a> ReadBytes<'a> for Reader<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.at)
     }
+}
 
+impl<'a> Reader<'a> {
     fn size(&mut self) -> Option<usize> {
         Some(self.u32()? as usize)
-    }
-
-    fn take(&mut self, n: usize) -> Option<&'a [u8]> {
-        let part = self.d.get(self.at..self.at.checked_add(n)?)?;
-        self.at += n;
-        Some(part)
     }
 
     /// A part of the file that has to end where its size says.

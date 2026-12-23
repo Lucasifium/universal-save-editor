@@ -7,7 +7,7 @@ mod world;
 pub use bags::left_over;
 pub use world::{subjects, Subject};
 
-use super::bytes::i32_at;
+use super::bytes::{ReadBytes, i32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
@@ -125,15 +125,13 @@ struct Rd<'a> {
     p: usize,
 }
 
+impl<'a> ReadBytes<'a> for Rd<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.p)
+    }
+}
+
 impl Rd<'_> {
-    fn take(&mut self, n: usize) -> Option<&[u8]> {
-        let s = self.d.get(self.p..self.p.checked_add(n)?)?;
-        self.p += n;
-        Some(s)
-    }
-    fn i32(&mut self) -> Option<i32> {
-        Some(i32::from_le_bytes(self.take(4)?.try_into().ok()?))
-    }
     fn count(&mut self) -> Option<usize> {
         let n = self.i32()?;
         // Every entry takes at least four bytes.

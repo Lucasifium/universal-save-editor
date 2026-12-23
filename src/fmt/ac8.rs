@@ -12,14 +12,9 @@ use super::bytes::u32_at;
 
 const SALT: &str = "XnMVqmFJnH!2";
 
-fn update(c: u32, bytes: impl IntoIterator<Item = u8>) -> u32 {
-    let bytes: Vec<u8> = bytes.into_iter().collect();
-    !super::crc32_raw(!c, &bytes)
-}
-
 fn checksum(packed: &[u8]) -> u32 {
-    let seed = update(0, SALT.chars().flat_map(|c| (c as u32).to_le_bytes()));
-    update(seed, packed.iter().copied())
+    let salt: Vec<u8> = SALT.chars().flat_map(|c| (c as u32).to_le_bytes()).collect();
+    !super::crc32_raw(super::crc32_raw(!0, &salt), packed)
 }
 
 /// Where the parts sit in the original file.
@@ -145,16 +140,16 @@ mod tests {
     }
 
     #[test]
-    fn salt_seed_is_the_wide_string_crc() {
+    fn the_checksum_starts_with_the_wide_salt() {
         // Four bytes per character, as FCrc::StrCrc32 feeds them.
         let mut wide = Vec::new();
         for c in SALT.chars() {
             wide.extend((c as u32).to_le_bytes());
         }
-        assert_eq!(update(0, wide.iter().copied()), update(0, SALT.chars().flat_map(|c| (c as u32).to_le_bytes())));
         let mut h = flate2::Crc::new();
         h.update(&wide);
-        assert_eq!(h.sum(), update(0, wide));
+        h.update(b"packed");
+        assert_eq!(checksum(b"packed"), h.sum());
     }
 
     #[test]

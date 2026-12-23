@@ -22,7 +22,7 @@ use crate::tree::{esc, int_in, Backend, Patches, TreeDoc};
 use serde_json::{json, Map, Value};
 use std::collections::HashMap;
 use std::sync::Arc;
-use super::bytes::i32_at;
+use super::bytes::{ReadBytes, i32_at};
 
 pub const KIND: &str = "Slime Rancher 2 save";
 const LOOKUP: &[u8] = b"\x0bINDXTBLLKUP\x01\x00\x00\x00\x00\x30";
@@ -75,19 +75,15 @@ pub(super) struct Cursor<'a> {
     pub at: usize,
 }
 
-impl<'a> Cursor<'a> {
-    pub fn take(&mut self, n: usize) -> Option<&'a [u8]> {
-        let b = self.d.get(self.at..self.at.checked_add(n)?)?;
-        self.at += n;
-        Some(b)
+impl<'a> ReadBytes<'a> for Cursor<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.at)
     }
+}
+
+impl<'a> Cursor<'a> {
     pub fn is(&mut self, want: &[u8]) -> Option<()> {
         (self.take(want.len())? == want).then_some(())
-    }
-    pub fn i32(&mut self) -> Option<i32> {
-        let v = i32_at(self.d, self.at)?;
-        self.at += 4;
-        Some(v)
     }
     pub fn flag(&mut self) -> Option<bool> {
         match self.take(1)?[0] {

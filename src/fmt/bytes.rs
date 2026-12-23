@@ -11,6 +11,14 @@ macro_rules! readers {
     )*};
 }
 
+macro_rules! take_numbers {
+    ($($t:ident)*) => {$(
+        fn $t(&mut self) -> Option<$t> {
+            Some($t::from_le_bytes(self.take(size_of::<$t>())?.try_into().ok()?))
+        }
+    )*};
+}
+
 readers! {
     u16_at from_le_bytes u16;
     i16_at from_le_bytes i16;
@@ -81,6 +89,29 @@ pub fn put32(d: &mut [u8], at: usize, v: u32) {
     d[at..at + 4].copy_from_slice(&v.to_le_bytes());
 }
 
+/// Reads values one after the other. A reader says what it reads and where it is, and stays
+/// where it is when the data ends too early.
+pub trait ReadBytes<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize);
+
+    fn take(&mut self, n: usize) -> Option<&'a [u8]> {
+        let (d, at) = self.place();
+        let part = d.get(*at..at.checked_add(n)?)?;
+        *at += n;
+        Some(part)
+    }
+
+    fn skip(&mut self, n: usize) -> Option<()> {
+        self.take(n).map(|_| ())
+    }
+
+    fn u8(&mut self) -> Option<u8> {
+        self.take(1).map(|b| b[0])
+    }
+
+    take_numbers! { u16 i16 u32 i32 u64 i64 f32 f64 }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -106,5 +137,18 @@ mod tests {
         put16(&mut d, 1, 0x0201);
         put32(&mut d, 4, 0x0403_0201);
         assert_eq!(d, [9, 1, 2, 9, 1, 2, 3, 4]);
+    }
+
+    #[test]
+    fn values_are_read_one_after_the_other() {
+        struct R<'a>(&'a [u8], usize);
+        impl<'a> ReadBytes<'a> for R<'a> {
+            fn place(&mut self) -> (&'a [u8], &mut usize) {
+                (self.0, &mut self.1)
+            }
+        }
+        let mut r = R(&[1, 2, 0, 9, 9, 255, 255, 255, 255, 7], 0);
+        assert_eq!((r.u8(), r.u16(), r.skip(2), r.i32()), (Some(1), Some(2), Some(()), Some(-1)));
+        assert_eq!((r.u32(), r.1, r.take(usize::MAX), r.take(1)), (None, 9, None, Some(&[7][..])));
     }
 }

@@ -21,6 +21,7 @@
 //! some, all of things a refinery takes. The world record (`SRW` version 22) starts with the
 //! plort market: how flooded it is with each plort, 0 for the full price.
 
+use super::bytes::ReadBytes;
 use super::bytes::i32_at;
 use super::slime2::{count_fits, Cursor, Dict, PAIR};
 use super::slime_items::ITEMS;
