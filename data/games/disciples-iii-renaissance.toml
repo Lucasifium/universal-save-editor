@@ -1,0 +1,48 @@
+name = "Disciples III: Renaissance"
+tab = "Army"
+accent = [150, 60, 60]
+kind = "Disciples III save"
+markers = ["/Resources", "/Units"]
+subtitle = '''<map>.dat (one file per map) from Documents\My Games\DisciplesIII\Save\Maps, also for Resurrection. Gold, stone and mana, and your units' HP and attributes, skill points, runes and other items. Close the game first.'''
+tiles = [
+    ["Gold", "/Resources/Gold"],
+]
+
+[[sections]]
+title = "Resources"
+rows = [
+    ["Side", "/Side"],
+    ["Turn", "/Turn"],
+    ["Gold", "/Resources/Gold"],
+    ["Stone", "/Resources/Stone"],
+    ["Empire mana", "/Resources/Empire mana"],
+    ["Legions mana", "/Resources/Legions mana"],
+    ["Elves mana", "/Resources/Elves mana"],
+    ["Undead mana", "/Resources/Undead mana"],
+]
+
+[[tables]]
+title = "Units"
+path = "/Units"
+name = ["/Unit"]
+cols = [
+    ["Level", "/Level"],
+    ["HP", "/HP"],
+    ["Strength", "/Strength"],
+    ["Intelligence", "/Intelligence"],
+    ["Dexterity", "/Dexterity"],
+    ["Agility", "/Agility"],
+    ["Vitality", "/Vitality"],
+    ["Defence", "/Defence"],
+    ["Initiative", "/Initiative"],
+    ["Skill points", "/Skill points"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = ["/Item"]
+cols = [
+    ["Unit", "/Unit"],
+    ["Count", "/Count"],
+]

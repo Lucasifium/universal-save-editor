@@ -10,6 +10,9 @@
 //! | Bedrock | `Name` | `Count` byte | `tag.Damage` | `tag.ench`, by number |
 //!
 //! Java leaves empty slots out of the list. Bedrock keeps them, with an empty name.
+//!
+//! Before 1.13 the damage of an item that doesn't wear out is its kind: `dye` 4 is lapis lazuli.
+//! What a potion is comes from `tag.Potion`, `minecraft:potion_contents` or, on Bedrock, `Damage`.
 
 use super::{get, get_mut, Tag};
 use std::collections::HashMap;
@@ -92,6 +95,62 @@ pub fn enchantments() -> &'static [Enchantment] {
     })
 }
 
+/// An item of Java 1.8 to 1.12, where the damage says which kind of the id it is.
+#[derive(Debug)]
+pub struct LegacyItem {
+    pub id: &'static str,
+    pub damage: i64,
+    since: i64,
+    until: i64,
+    pub stack: i64,
+    pub name: &'static str,
+}
+
+fn legacy_items() -> &'static [LegacyItem] {
+    static LIST: OnceLock<Vec<LegacyItem>> = OnceLock::new();
+    LIST.get_or_init(|| {
+        rows(include_str!("../data/minecraft_items_legacy.tsv"))
+            .map(|r| LegacyItem {
+                id: r[0],
+                damage: number(r[1]).unwrap_or(0),
+                since: number(r[2]).unwrap_or(i64::MAX),
+                until: number(r[3]).unwrap_or(i64::MAX),
+                stack: number(r[4]).unwrap_or(1),
+                name: r[5],
+            })
+            .collect()
+    })
+}
+
+/// Potions: the id, Java's first data version with it (none if Bedrock only) and Bedrock's number.
+#[rustfmt::skip]
+const POTIONS: &[(&str, Option<i64>, Option<i64>)] = &[
+    ("water", Some(EFFECT_POTIONS), Some(0)), ("mundane", Some(EFFECT_POTIONS), Some(1)), ("long_mundane", None, Some(2)),
+    ("thick", Some(EFFECT_POTIONS), Some(3)), ("awkward", Some(EFFECT_POTIONS), Some(4)),
+    ("night_vision", Some(EFFECT_POTIONS), Some(5)), ("long_night_vision", Some(EFFECT_POTIONS), Some(6)),
+    ("invisibility", Some(EFFECT_POTIONS), Some(7)), ("long_invisibility", Some(EFFECT_POTIONS), Some(8)),
+    ("leaping", Some(EFFECT_POTIONS), Some(9)), ("long_leaping", Some(EFFECT_POTIONS), Some(10)), ("strong_leaping", Some(EFFECT_POTIONS), Some(11)),
+    ("fire_resistance", Some(EFFECT_POTIONS), Some(12)), ("long_fire_resistance", Some(EFFECT_POTIONS), Some(13)),
+    ("swiftness", Some(EFFECT_POTIONS), Some(14)), ("long_swiftness", Some(EFFECT_POTIONS), Some(15)), ("strong_swiftness", Some(EFFECT_POTIONS), Some(16)),
+    ("slowness", Some(EFFECT_POTIONS), Some(17)), ("long_slowness", Some(EFFECT_POTIONS), Some(18)), ("strong_slowness", Some(FLATTENING), Some(42)),
+    ("water_breathing", Some(EFFECT_POTIONS), Some(19)), ("long_water_breathing", Some(EFFECT_POTIONS), Some(20)),
+    ("healing", Some(EFFECT_POTIONS), Some(21)), ("strong_healing", Some(EFFECT_POTIONS), Some(22)),
+    ("harming", Some(EFFECT_POTIONS), Some(23)), ("strong_harming", Some(EFFECT_POTIONS), Some(24)),
+    ("poison", Some(EFFECT_POTIONS), Some(25)), ("long_poison", Some(EFFECT_POTIONS), Some(26)), ("strong_poison", Some(EFFECT_POTIONS), Some(27)),
+    ("regeneration", Some(EFFECT_POTIONS), Some(28)), ("long_regeneration", Some(EFFECT_POTIONS), Some(29)), ("strong_regeneration", Some(EFFECT_POTIONS), Some(30)),
+    ("strength", Some(EFFECT_POTIONS), Some(31)), ("long_strength", Some(EFFECT_POTIONS), Some(32)), ("strong_strength", Some(EFFECT_POTIONS), Some(33)),
+    ("weakness", Some(EFFECT_POTIONS), Some(34)), ("long_weakness", Some(EFFECT_POTIONS), Some(35)),
+    ("wither", None, Some(36)), ("luck", Some(EFFECT_POTIONS), None),
+    ("turtle_master", Some(FLATTENING), Some(37)), ("long_turtle_master", Some(FLATTENING), Some(38)), ("strong_turtle_master", Some(FLATTENING), Some(39)),
+    ("slow_falling", Some(FLATTENING), Some(40)), ("long_slow_falling", Some(FLATTENING), Some(41)),
+    ("wind_charged", Some(3953), Some(43)), ("weaving", Some(3953), Some(44)), ("oozing", Some(3953), Some(45)), ("infested", Some(3953), Some(46)),
+];
+
+/// Is `id` an item that is some potion?
+pub fn is_potion(id: &str) -> bool {
+    matches!(id.strip_prefix("minecraft:"), Some("potion" | "splash_potion" | "lingering_potion" | "tipped_arrow"))
+}
+
 /// The table's entry for an item id, with or without `minecraft:`.
 pub fn item(id: &str) -> Option<&'static Item> {
     static BY_ID: OnceLock<HashMap<&'static str, usize>> = OnceLock::new();
@@ -108,29 +167,65 @@ pub enum Edition {
     Java(i64),
 }
 
+/// Stands for Java 1.8, which has no data version but already stores item ids as text.
+const NAMED_IDS: i64 = 1;
+/// Java 1.9, the first to store potions by name.
+const EFFECT_POTIONS: i64 = 169;
 /// Data versions where Java's storage changed.
 const FLATTENING: i64 = 1519;
 const COMPONENTS: i64 = 3837;
 const FLAT_ENCHANTMENTS: i64 = 4325;
 
 impl Edition {
-    /// Can new items be written? Before 1.13 an id alone doesn't say which item it is.
+    /// Can new items be written? Before 1.8 items are numbers only.
     pub fn adds(self) -> bool {
+        !matches!(self, Edition::Java(v) if v < NAMED_IDS)
+    }
+    /// Does an id alone say which item it is? Before 1.13 the damage does too.
+    pub fn flat(self) -> bool {
         !matches!(self, Edition::Java(v) if v < FLATTENING)
+    }
+    /// The items of a version before 1.13; none for the others.
+    pub fn legacy(self) -> impl Iterator<Item = &'static LegacyItem> {
+        let v = if let (Edition::Java(v), false) = (self, self.flat()) { v } else { i64::MIN };
+        legacy_items().iter().filter(move |i| i.since <= v && v < i.until)
+    }
+    /// Is it an item of the game itself, not of a mod?
+    pub fn known(self, id: &str) -> bool {
+        item(id).is_some() || id.strip_prefix("minecraft:").is_some_and(|short| self.legacy().any(|i| i.id == short))
+    }
+    /// The kind of `id` that `damage` stands for before 1.13.
+    pub fn legacy_kind(self, id: &str, damage: i64) -> Option<&'static LegacyItem> {
+        let short = id.strip_prefix("minecraft:")?;
+        // The damage of a tool is wear, not another kind.
+        let damage = if item(id).is_some_and(|i| i.durability > 0) { 0 } else { damage };
+        self.legacy().find(|i| i.id == short && i.damage == damage)
+    }
+    /// How many of an item (of the kind `damage`, before 1.13) one stack usually holds.
+    pub fn stack_size(self, id: &str, damage: i64) -> Option<i64> {
+        self.legacy_kind(id, damage).map(|i| i.stack).or_else(|| item(id).map(|i| i.stack))
+    }
+    /// The potions of this version, by id with `minecraft:`.
+    pub fn potions(self) -> impl Iterator<Item = String> {
+        POTIONS.iter().filter(move |(_, java, bedrock)| if let Edition::Java(v) = self { java.is_some_and(|s| s <= v) } else { bedrock.is_some() }).map(|p| format!("minecraft:{}", p.0))
+    }
+    /// Is `id` an item of this version that is some potion? (Before 1.9 the damage says which.)
+    pub fn holds_potion(self, id: &str) -> bool {
+        is_potion(id) && !matches!(self, Edition::Java(v) if v < EFFECT_POTIONS)
     }
     fn components(self) -> bool {
         matches!(self, Edition::Java(v) if v >= COMPONENTS)
     }
     /// Enchantments are stored as numbers.
     fn numbered(self) -> bool {
-        self == Edition::Bedrock || !self.adds()
+        self == Edition::Bedrock || !self.flat()
     }
     /// Can `it` be stored in this version? (On Bedrock a block needs its block state too, so
     /// only the other items can.)
     fn knows(self, it: &Item) -> bool {
         match self {
             Edition::Bedrock => it.bedrock,
-            Edition::Java(v) => self.adds() && it.since <= v && v < it.until,
+            Edition::Java(v) => self.flat() && it.since <= v && v < it.until,
         }
     }
     /// Is `it` an item to offer: one that is complete with nothing but its id?
@@ -142,7 +237,9 @@ impl Edition {
     }
     pub fn has(self, e: &Enchantment) -> bool {
         match self {
-            Edition::Java(v) if self.adds() => e.since <= v && v < e.until,
+            Edition::Java(v) if self.flat() => e.since <= v && v < e.until,
+            // Those 1.9, 1.11 and 1.11.1 brought.
+            Edition::Java(v) if v < 1139 => e.legacy.is_some_and(|n| v >= match n { 9 | 70 => EFFECT_POTIONS, 10 | 71 => 819, 22 => 921, _ => 0 }),
             _ => self.enchantment_number(e).is_some(),
         }
     }
@@ -162,6 +259,7 @@ impl Edition {
 }
 
 const BOOK: &str = "enchanted_book";
+const POTION: &str = "minecraft:potion_contents";
 
 fn is_book(id: &str) -> bool {
     id.strip_prefix("minecraft:").unwrap_or(id) == BOOK
@@ -175,6 +273,9 @@ pub struct Stack {
     pub damage: i64,
     /// Enchantment (without `minecraft:`; `#7` for a number the table doesn't know) and level.
     pub enchantments: Vec<(String, i64)>,
+    /// Which potion it is (`minecraft:strong_healing`, or `#50` for a number the table doesn't
+    /// know), for the items that are one.
+    pub potion: String,
 }
 
 /// Enchantments as one line of text: `sharpness 5, unbreaking 3`.
@@ -316,7 +417,7 @@ impl Edition {
     fn damage_key(self) -> (Option<&'static str>, &'static str) {
         match self {
             _ if self.components() => (Some("components"), "minecraft:damage"),
-            Edition::Java(_) if !self.adds() => (None, "Damage"),
+            Edition::Java(_) if !self.flat() => (None, "Damage"),
             _ => (Some("tag"), "Damage"),
         }
     }
@@ -326,7 +427,7 @@ impl Edition {
             (_, true) if self.components() => ("components", "minecraft:stored_enchantments"),
             _ if self.components() => ("components", "minecraft:enchantments"),
             (_, true) => ("tag", "StoredEnchantments"),
-            _ if self.adds() => ("tag", "Enchantments"),
+            _ if self.flat() => ("tag", "Enchantments"),
             _ => ("tag", "ench"),
         }
     }
@@ -392,6 +493,53 @@ impl Edition {
         field(t, key).filter(|(_, v)| int(v).is_some()).map(|(i, _)| child(&path, i))
     }
 
+    /// Where a potion's id is, below the item (Java).
+    pub(super) fn potion_at(self, it: &Tag) -> Option<Vec<usize>> {
+        let text = |t: &Tag| matches!(t, Tag::String(_));
+        if self.components() {
+            let (c, t) = field(it, "components")?;
+            let (p, t) = field(t, POTION)?;
+            // Either the contents with the potion in them, or only the potion.
+            return match t {
+                Tag::String(_) => Some(vec![c, p]),
+                t => field(t, "potion").filter(|(_, t)| text(t)).map(|(i, _)| vec![c, p, i]),
+            };
+        }
+        let (i, t) = field(it, "tag").filter(|_| self != Edition::Bedrock)?;
+        field(t, "Potion").filter(|(_, t)| text(t)).map(|(j, _)| vec![i, j])
+    }
+
+    fn read_potion(self, it: &Tag, id: &str) -> String {
+        if !self.holds_potion(id) {
+            return String::new();
+        }
+        if self == Edition::Bedrock {
+            let n = value(it, "Damage").and_then(int).unwrap_or(0);
+            return POTIONS.iter().find(|p| p.2 == Some(n)).map_or_else(|| format!("#{n}"), |p| format!("minecraft:{}", p.0));
+        }
+        self.potion_at(it).and_then(|p| string(get(it, &p)?)).unwrap_or_default().to_string()
+    }
+
+    fn write_potion(self, it: &mut Tag, want: &Stack) -> Result<(), String> {
+        if !self.holds_potion(&want.item) || self.read_potion(it, &want.item) == want.potion {
+            return Ok(());
+        }
+        if self == Edition::Bedrock {
+            let n = match want.potion.strip_prefix('#') {
+                Some(n) => n.parse().ok(),
+                None => POTIONS.iter().find(|p| want.potion.strip_prefix("minecraft:") == Some(p.0)).and_then(|p| p.2).and_then(|n| i16::try_from(n).ok()),
+            };
+            return put(it, "Damage", Tag::Short(n.ok_or("this version of the game doesn't have that potion")?));
+        }
+        let new = Tag::String(want.potion.clone());
+        match self.potion_at(it).and_then(|p| get_mut(it, &p)) {
+            Some(old) => *old = new,
+            None if self.components() => put(section(section(it, "components")?, POTION)?, "potion", new)?,
+            None => put(section(it, "tag")?, "Potion", new)?,
+        }
+        Ok(())
+    }
+
     fn read(self, it: &Tag) -> Option<Stack> {
         let id = string(value(it, self.id_key())?)?.to_string();
         if id.is_empty() {
@@ -401,6 +549,7 @@ impl Edition {
             count: value(it, self.count_key()).and_then(int).unwrap_or(1),
             damage: self.damage_at(it).and_then(|p| int(get(it, &p)?)).unwrap_or(0),
             enchantments: self.read_enchantments(it, &id).into_iter().map(|(n, l, _)| (n, l)).collect(),
+            potion: self.read_potion(it, &id),
             item: id,
         })
     }
@@ -411,7 +560,7 @@ impl Edition {
         if want.item != was.item {
             // Between two tools (or to an item of a mod) the item keeps what else it had, such as
             // its name; anything else starts as a plain new item.
-            if !(wears(&was.item) && wears(&want.item)) && item(&want.item).is_some() {
+            if !(wears(&was.item) && wears(&want.item)) && self.known(&want.item) {
                 remove(it, "tag");
                 remove(it, "components");
             } else {
@@ -438,6 +587,7 @@ impl Edition {
                 (None, key) => put(it, key, Tag::Short(n as i16))?,
             }
         }
+        self.write_potion(it, want)?;
         self.write_enchantments(it, want)?;
         prune(it, "tag");
         prune(it, "components");
@@ -498,6 +648,9 @@ impl Edition {
         }
         f.push((self.id_key().to_string(), Tag::String(want.item.clone())));
         f.push((self.count_key().to_string(), if self.components() { Tag::Int(1) } else { Tag::Byte(1) }));
+        if !self.flat() {
+            f.push(("Damage".to_string(), Tag::Short(0)));
+        }
         let mut t = Tag::Compound(f);
         self.change(&mut t, &Stack { item: want.item.clone(), ..Stack::default() }, want)?;
         Ok(t)
@@ -529,6 +682,10 @@ pub(super) fn find(root: &Tag, little_endian: bool) -> Option<Slots> {
     let version = value(p, "DataVersion").or_else(|| value(value(root, "Data")?, "DataVersion")).and_then(int).unwrap_or(0);
     // Snapshots between two versions: go by how the items themselves are stored.
     let spelled = |key: &str| items.iter().any(|it| value(it, key).is_some());
+    // Java 1.8 has no data version, but unlike the ones before it stores ids as text.
+    let ender = field(p, "EnderItems").and_then(|(_, t)| if let Tag::List(_, l) = t { Some(&l[..]) } else { None }).unwrap_or_default();
+    let ids: Vec<bool> = items.iter().chain(ender).filter_map(|it| value(it, "id")).map(|id| string(id).is_some()).collect();
+    let version = if version == 0 && !ids.is_empty() && ids.iter().all(|t| *t) { NAMED_IDS } else { version };
     let edition = Edition::Java(match (spelled("count"), spelled("Count")) {
         (true, false) => version.max(COMPONENTS),
         (false, true) => version.min(COMPONENTS - 1),
@@ -702,12 +859,27 @@ impl Slots {
             return Err("an item id looks like minecraft:diamond".into());
         };
         if !self.edition.adds() {
-            return if self.slots[i].at.is_some() { Ok(()) } else { Err("items can only be added to saves from Java 1.13 or later".into()) };
+            return if self.slots[i].at.is_some() { Ok(()) } else { Err("items can only be added to saves from Java 1.8 or later".into()) };
+        }
+        if !self.edition.flat() {
+            let known = space != "minecraft" || self.edition.legacy().any(|it| it.id == name);
+            return if known { Ok(()) } else { Err(format!("this version of the game has no item called {name} that can be added here")) };
         }
         if space == "minecraft" && !item(name).is_some_and(|it| self.edition.knows(it)) {
             return Err(format!("this version of the game has no item called {name} that can be added here"));
         }
         Ok(())
+    }
+
+    /// Checks a potion for an item `id`.
+    pub fn check_potion(&self, id: &str, potion: &str) -> Result<(), String> {
+        if !self.edition.holds_potion(id) {
+            return if potion.is_empty() { Ok(()) } else { Err("this item isn't a potion".into()) };
+        }
+        if self.edition.potions().any(|p| p == potion) {
+            return Ok(());
+        }
+        Err(format!("this version of the game has no potion called {potion}"))
     }
 
     /// Checks an enchantment list for slot `i` holding `item_id`.
