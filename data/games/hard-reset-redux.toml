@@ -1,0 +1,20 @@
+name = "Hard Reset Redux"
+tab = "Major O'Neil"
+accent = [190, 70, 40]
+kind = "Hard Reset save"
+markers = ["/PlayerTemplate/Stats"]
+subtitle = '''save_<id>.bin (one file per save, named after it) from Documents\Hard Reset Redux\profiles\<profile>. Level, experience, skill points, health and shield. Close the game first.'''
+tiles = [
+    ["Skill points", "/PlayerTemplate/Stats/SkillPoints"],
+    ["Experience", "/PlayerTemplate/Stats/XP"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Level", "/PlayerTemplate/Stats/Level"],
+    ["Experience", "/PlayerTemplate/Stats/XP"],
+    ["Skill points", "/PlayerTemplate/Stats/SkillPoints"],
+    ["Health", "/PlayerTemplate/Stats/HP"],
+    ["Shield", "/PlayerTemplate/Stats/SP"],
+]

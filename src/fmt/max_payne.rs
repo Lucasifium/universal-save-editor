@@ -87,10 +87,10 @@ fn block(d: &[u8], at: usize, limit: usize) -> Option<Block> {
     (end >= at + HEAD && end <= limit).then_some(Block { id: u32_at(d, at + 1)?, at, end })
 }
 
-/// The blocks that follow one another from `at`.
-fn blocks(d: &[u8], mut at: usize, limit: usize) -> Vec<Block> {
+/// The blocks that follow one another from `at`, up to `most`.
+fn blocks(d: &[u8], mut at: usize, limit: usize, most: usize) -> Vec<Block> {
     let mut out = vec![];
-    while let Some(b) = block(d, at, limit) {
+    while let Some(b) = block(d, at, limit).filter(|_| out.len() < most) {
         at = b.end;
         out.push(b);
     }
@@ -172,7 +172,7 @@ fn read(d: &[u8], weapons: &[Weapon]) -> Option<Save> {
     let title = string(d, 15)?.0.trim().to_string();
     let first = block(d, 0, d.len())?;
     let level = block(d, first.end, d.len()).filter(|b| b.id == LEVEL)?;
-    let (name, at) = string(d, level.at + HEAD)?;
+    let (name, at) = string(d, level.at + HEAD).filter(|(_, at)| *at <= level.end)?;
     let mut around = vec![level.at];
     let mut inside = at..level.end;
     // The first game keeps the characters in a block, after one yes or no.
@@ -208,7 +208,7 @@ fn items(d: &[u8], list: &Block, weapons: &[Weapon]) -> Option<Vec<Item>> {
     if n as usize != weapons.len() {
         return None;
     }
-    let all = blocks(d, at, list.end);
+    let all = blocks(d, at, list.end, weapons.len());
     if all.len() < weapons.len() {
         return None;
     }
@@ -355,7 +355,7 @@ mod tests {
         assert_eq!(at(&parse(&out).unwrap(), "/Weapons/Ingram/Ammo"), Some(Value::from(300)));
         // The blocks around the list still end where the next ones start.
         let (first, level) = (block(&out, 0, out.len()).unwrap(), block(&out, block(&out, 0, out.len()).unwrap().end, out.len()).unwrap());
-        assert_eq!(blocks(&out, first.at, out.len()).last().unwrap().end, out.len());
+        assert_eq!(blocks(&out, first.at, out.len(), 9).last().unwrap().end, out.len());
         assert_eq!(level.end, out.len() - HEAD - 2);
     }
 
@@ -377,6 +377,9 @@ mod tests {
             hurt[n] ^= 0xFF;
             let _ = parse(&hurt);
         }
+        // The level's name runs past the end of the level.
+        let short = [boxed(1, 1, &[&[0x14, 0x30, 0x0D, 0x14][..], &[0; 60]].concat()), boxed(LEVEL, 13, &[]), text("a")].concat();
+        assert!(looks(&short) && parse(&short).is_err());
         assert!(parse(&d[..d.len() - 40]).is_err());
     }
 

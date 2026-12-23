@@ -77,6 +77,7 @@ fn search_name(name: &str) -> String {
         "The Elder Scrolls II: Daggerfall" if n == name => "The Elder Scrolls II: Daggerfall DOS".into(),
         "Final Fantasy III" => "Final Fantasy III 3D Remake".into(),
         "Final Fantasy VII" | "Final Fantasy IX" if name.contains("PlayStation") => format!("{n} PlayStation"),
+        "God of War" | "Resident Evil 2" | "Resident Evil 4" | "Tomb Raider II" | "Grand Theft Auto III" | "Grand Theft Auto: Vice City" if name.contains("PlayStation") => format!("{n} PlayStation"),
         // A second entry for the same game's other save folder, or a game with the name of another, gets a page name of its own.
         _ if [" (account)", " (skills)", " (2006)", " (1996)", " (2007)"].iter().any(|end| name.ends_with(end)) => format!("{n} {}", name.rsplit('(').next().unwrap_or("").trim_end_matches(')')),
         _ => n.to_string(),
@@ -1093,6 +1094,10 @@ fn with_game_count(text: &str) -> String {
 fn row_consoles(name: &str) -> Vec<&'static str> {
     let own = crate::games::consoles_of(name);
     if !own.is_empty() {
+        return own;
+    }
+    // The PC game keeps its row when a console version has the same name.
+    if GAMES.iter().any(|g| g.name == name) {
         return own;
     }
     let lower = name.to_lowercase();

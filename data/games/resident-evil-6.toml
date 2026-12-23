@@ -1,0 +1,16 @@
+name = "Resident Evil 6"
+tab = "Skills"
+accent = [170, 60, 60]
+kind = "Resident Evil 6 save"
+markers = ["/Skill points"]
+subtitle = '''savedata.bin from Steam\userdata\<account>\221040\remote. Skill points. Close the game first.'''
+tiles = [
+    ["Skill points", "/Skill points"],
+    ["Saved", "/Saved"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Skill points", "/Skill points"],
+]

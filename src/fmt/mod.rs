@@ -12,6 +12,7 @@ pub mod bge;
 pub mod bladerunner;
 pub mod blood;
 pub mod brotato_names;
+pub mod command_conquer;
 pub mod deadpool;
 pub mod duke_forever;
 pub mod dune2;
@@ -53,6 +54,12 @@ pub mod rogue2_names;
 pub mod ultima123;
 pub mod ultima4;
 pub mod ultima8;
+pub mod starcraft;
+pub mod arrowhead;
+pub mod disney_infinity;
+pub mod hard_reset;
+pub mod mercenaries2;
+pub mod neverend;
 pub mod silenthill4;
 pub mod sin;
 pub mod vampire_names;
@@ -375,6 +382,7 @@ pub mod khcom;
 pub mod fe7;
 pub mod fe9;
 pub mod advancewars;
+pub mod cartsave;
 pub mod castlevania;
 pub mod classics;
 pub mod dot_heroes;
@@ -455,6 +463,7 @@ pub mod p3r;
 mod p3r_forms;
 mod p3r_tables;
 pub mod p4g;
+pub mod p4ps2;
 mod p4g_forms;
 mod p4g_tables;
 mod p5s;
@@ -493,12 +502,21 @@ pub mod ff8;
 pub mod ff8pc;
 pub mod fft;
 pub mod re1;
+pub mod dmc3;
+pub mod re23;
+pub mod xenogears;
+pub mod gow_ps2;
+pub mod dark_cloud;
+pub mod mgs1;
+pub mod re4;
 pub mod thps;
 pub mod silenthill;
 pub mod tekken;
 pub mod dmcps2;
 pub mod kagero;
 pub mod dothack;
+pub mod hackgu;
+pub mod layouts;
 pub mod dq8;
 pub mod bouncer;
 pub mod doa2;
@@ -635,6 +653,18 @@ pub mod altar;
 pub mod anno_old;
 pub mod apf;
 pub mod bash_arena;
+pub mod warrior_kings;
+pub mod bitser;
+pub mod afterimage;
+pub mod yuppie;
+pub mod re6;
+pub mod mirror_of_fate;
+pub mod tropico3;
+pub mod warcraft2;
+pub mod republique;
+pub mod dragon_commander;
+pub mod locomotion;
+pub mod lords_of_shadow2;
 pub mod podracer;
 pub mod grimrock2;
 pub mod bloons;
@@ -809,6 +839,7 @@ pub mod nier;
 pub mod dbpf;
 pub mod pvz;
 pub mod gta3;
+pub mod gtastories;
 pub mod gtade;
 pub mod gtasa;
 pub mod gta4;
@@ -1092,6 +1123,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if let Some(l) = layouts::LAYOUTS.iter().find(|l| l.looks(d)) {
+        if let Ok(t) = l.parse(d) {
+            return Some(t);
+        }
+    }
+    if hackgu::looks(d) {
+        if let Ok(t) = hackgu::parse(d) {
+            return Some(t);
+        }
+    }
     if dothack::looks(d) {
         if let Ok(t) = dothack::parse(d) {
             return Some(t);
@@ -1124,6 +1165,46 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if crash::looks(d) {
         if let Ok(t) = crash::parse(d) {
+            return Some(t);
+        }
+    }
+    if dmc3::looks(d) {
+        if let Ok(t) = dmc3::parse(d) {
+            return Some(t);
+        }
+    }
+    if dark_cloud::looks_like(d) {
+        if let Ok(t) = dark_cloud::parse(d) {
+            return Some(t);
+        }
+    }
+    if gow_ps2::looks_like(d) {
+        if let Ok(t) = gow_ps2::parse(d) {
+            return Some(t);
+        }
+    }
+    if re4::looks(d) {
+        if let Ok(t) = re4::parse(d) {
+            return Some(t);
+        }
+    }
+    if mgs1::looks_like(d) {
+        if let Ok(t) = mgs1::parse(d) {
+            return Some(t);
+        }
+    }
+    if xenogears::looks_like(d) {
+        if let Ok(t) = xenogears::parse(d) {
+            return Some(t);
+        }
+    }
+    if re23::looks_2(d) {
+        if let Ok(t) = re23::parse_2(d) {
+            return Some(t);
+        }
+    }
+    if re23::looks_3(d) {
+        if let Ok(t) = re23::parse_3(d) {
             return Some(t);
         }
     }
@@ -1240,6 +1321,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         if let Some(t) = re5::parse(d) {
             return Some(t);
         }
+    }
+    if let Some(t) = republique::parse(d) {
+        return Some(t);
     }
     if es2::looks(d) {
         if let Some(t) = es2::parse(d) {
@@ -2014,6 +2098,50 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     if let Some(t) = bash_arena::parse(d) {
         return Some(t);
     }
+    if let Some(t) = warrior_kings::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = bitser::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = afterimage::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = yuppie::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = re6::parse(d) {
+        return Some(t);
+    }
+    for read in [arrowhead::parse, disney_infinity::parse, hard_reset::parse, mercenaries2::parse, neverend::parse] {
+        if let Some(t) = read(d) {
+            return Some(t);
+        }
+    }
+    if let Some(t) = starcraft::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = command_conquer::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = warcraft2::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = tropico3::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = dragon_commander::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = locomotion::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = mirror_of_fate::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = lords_of_shadow2::parse(d) {
+        return Some(t);
+    }
     if let Some(t) = podracer::parse(d) {
         return Some(t);
     }
@@ -2502,6 +2630,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if p4ps2::looks(d) {
+        if let Ok(t) = p4ps2::parse(d) {
+            return Some(t);
+        }
+    }
     if p4g::looks(d) {
         if let Ok(t) = p4g::parse(d) {
             return Some(t);
@@ -2644,6 +2777,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if gta4::looks(d) {
         if let Ok(t) = gta4::parse(d) {
+            return Some(t);
+        }
+    }
+    if gtastories::looks(d) {
+        if let Ok(t) = gtastories::parse(d) {
             return Some(t);
         }
     }

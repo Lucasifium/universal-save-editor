@@ -262,6 +262,9 @@ fn empires(b: &mut Builder, d: &[u8], part: Range<usize>) -> Option<()> {
         if Some(money) == usual || name.is_empty() {
             continue;
         }
+        if seen.len() == 500 {
+            return None;
+        }
         let name = unique(&mut seen, &name);
         b.ranged(&["Empires", &name, "Sporebucks"], at, Kind::I32, 0, MONEY_CAP);
     }
@@ -291,6 +294,10 @@ fn hold(b: &mut Builder, d: &[u8], parts: &HashMap<u32, Range<usize>>) -> Option
         } else if let Some(i) = SPICES.iter().position(|s| s.0 == key) {
             spices.extend(number(&v, ITEM_COUNT).map(|at| (i, at)));
         }
+    }
+    // A ship holds a few dozen.
+    if tools.len() + spices.len() > 500 {
+        return None;
     }
     tools.sort_unstable();
     spices.sort_unstable();
