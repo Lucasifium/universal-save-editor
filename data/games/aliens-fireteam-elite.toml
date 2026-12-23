@@ -1,0 +1,95 @@
+name = "Aliens: Fireteam Elite"
+tab = "Marine"
+accent = [210, 120, 40]
+markers = ["/DocLevel/LevelInstance/Level", "/CharacterInventory/CharacterKits", "/PromotionRank"]
+subtitle = 'char.sav from %LOCALAPPDATA%\Endeavor\Saved\SaveGames (the game writes every byte one lower; that is undone and redone). Account level and experience, rank, difficulty, money, and the level and experience of every class and weapon. Close the game first.'
+tiles = [
+    ["Level", "/DocLevel/LevelInstance/Level"],
+    ["Experience", "/DocLevel/LevelInstance/ExperiencePoints"],
+    ["Time played (seconds)", "/TimePlayed"],
+]
+
+[[sections]]
+title = "Marine"
+rows = [
+    ["Level", "/DocLevel/LevelInstance/Level"],
+    ["Experience", "/DocLevel/LevelInstance/ExperiencePoints"],
+    ["Time played (seconds)", "/TimePlayed"],
+    ["Rank", "/PromotionRank"],
+    ["Last difficulty", "/LastUsedDifficulty"],
+    ["Highest difficulty unlocked", "/MaxUnlockedDifficulty"],
+]
+
+[[tables]]
+title = "Classes"
+path = "/CharacterInventory/CharacterKits"
+name = ["/CharacterClass"]
+cols = [
+    ["Level", "/LevelData/Level"],
+    ["Experience", "/LevelData/ExperiencePoints"],
+]
+names = [
+    ["/Game/Blueprints/Classes/Gunner/Player_Gunner.Player_Gunner_C", "Gunner"],
+    ["/Game/Blueprints/Classes/Demolisher/Player_Demolisher.Player_Demolisher_C", "Demolisher"],
+    ["/Game/Blueprints/Classes/Technician/Player_Technician.Player_Technician_C", "Technician"],
+    ["/Game/Blueprints/Classes/Doc/Player_Doc.Player_Doc_C", "Doc"],
+    ["/Game/Blueprints/Classes/Recon/Player_Recon.Player_Recon_C", "Recon"],
+    ["/Game/Blueprints/Classes/Phalanx/Player_Phalanx.Player_Phalanx_C", "Phalanx"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/GunInventory/GunFrames"
+name = ["/GunClass"]
+cols = [
+    ["Level", "/LevelData/Level"],
+    ["Experience", "/LevelData/ExperiencePoints"],
+]
+names = [
+    ["/Game/Blueprints/Weapons/Guns/CQW/Flamethrower/CQW_Flamethrower_Type99.CQW_Flamethrower_Type99_C", "Type 99 flamethrower"],
+    ["/Game/Blueprints/Weapons/Guns/CQW/SMG/CQW_SMG_M39.CQW_SMG_M39_C", "M39 SMG"],
+    ["/Game/Blueprints/Weapons/Guns/CQW/SMG/CQW_SMG_Stormsurge.CQW_SMG_Stormsurge_C", "Stormsurge SMG"],
+    ["/Game/Blueprints/Weapons/Guns/CQW/SMG/CQW_SMG_X43.CQW_SMG_X43_C", "X43 SMG"],
+    ["/Game/Blueprints/Weapons/Guns/CQW/Shotgun/CQW_Shotgun_DT57.CQW_Shotgun_DT57_C", "DT57 shotgun"],
+    ["/Game/Blueprints/Weapons/Guns/CQW/Shotgun/CQW_Shotgun_M37A3.CQW_Shotgun_M37A3_C", "M37A3 shotgun"],
+    ["/Game/Blueprints/Weapons/Guns/CQW/Shotgun/CQW_Shotgun_Stakeout.CQW_Shotgun_Stakeout_C", "Stakeout shotgun"],
+    ["/Game/Blueprints/Weapons/Guns/CQW/Shotgun/CQW_Shotgun_Type21.CQW_Shotgun_Type21_C", "Type 21 shotgun"],
+    ["/Game/Blueprints/Weapons/Guns/Handgun/HandCannon/Handgun_HandCannon_K50.Handgun_HandCannon_K50_C", "K50 hand cannon"],
+    ["/Game/Blueprints/Weapons/Guns/Handgun/HandCannon/Handgun_HandCannon_N79.Handgun_HandCannon_N79_C", "N79 hand cannon"],
+    ["/Game/Blueprints/Weapons/Guns/Handgun/HandCannon/Handgun_HandCannon_Twinhammer.Handgun_HandCannon_Twinhammer_C", "Twinhammer hand cannon"],
+    ["/Game/Blueprints/Weapons/Guns/Handgun/HandCannon/Handgun_HandCannon_Type95.Handgun_HandCannon_Type95_C", "Type 95 hand cannon"],
+    ["/Game/Blueprints/Weapons/Guns/Handgun/MachinePistol/Handgun_MacPistol_M10.Handgun_MacPistol_M10_C", "M10 machine pistol"],
+    ["/Game/Blueprints/Weapons/Guns/Handgun/RiotGun/Handgun_RiotGun_KramerSB.Handgun_RiotGun_KramerSB_C", "Kramer SB riot gun"],
+    ["/Game/Blueprints/Weapons/Guns/Handgun/RiotGun/Handgun_Riotgun_RapidResponder.Handgun_Riotgun_RapidResponder_C", "Rapid Responder riot gun"],
+    ["/Game/Blueprints/Weapons/Guns/Heavy/Flamethrower/Heavy_Flamethrower_Volcan.Heavy_Flamethrower_Volcan_C", "Volcan heavy flamethrower"],
+    ["/Game/Blueprints/Weapons/Guns/Heavy/Launcher/Heavy_Launcher_M12.Heavy_Launcher_M12_C", "M12 launcher"],
+    ["/Game/Blueprints/Weapons/Guns/Heavy/Launcher/Heavy_Launcher_M12A1.Heavy_Launcher_M12A1_C", "M12A1 launcher"],
+    ["/Game/Blueprints/Weapons/Guns/Heavy/Launcher/Heavy_Launcher_M94.Heavy_Launcher_M94_C", "M94 launcher"],
+    ["/Game/Blueprints/Weapons/Guns/Heavy/Launcher/Heavy_Launcher_M95.Heavy_Launcher_M95_C", "M95 launcher"],
+    ["/Game/Blueprints/Weapons/Guns/Heavy/Machinegun/Heavy_Machinegun_L56A3.Heavy_Machinegun_L56A3_C", "L56A3 machine gun"],
+    ["/Game/Blueprints/Weapons/Guns/Heavy/Machinegun/Heavy_Machinegun_L59.Heavy_Machinegun_L59_C", "L59 machine gun"],
+    ["/Game/Blueprints/Weapons/Guns/Rifle/Auto/Rifle_Auto_L36.Rifle_Auto_L36_C", "L36 rifle"],
+    ["/Game/Blueprints/Weapons/Guns/Rifle/Auto/Rifle_Auto_M41A2.Rifle_Auto_M41A2_C", "M41A2 rifle"],
+    ["/Game/Blueprints/Weapons/Guns/Rifle/Auto/Rifle_Auto_Type88.Rifle_Auto_Type88_C", "Type 88 rifle"],
+    ["/Game/Blueprints/Weapons/Guns/Rifle/DMR/Rifle_DMR_AM16.Rifle_DMR_AM16_C", "AM16 marksman rifle"],
+    ["/Game/Blueprints/Weapons/Guns/Rifle/DMR/Rifle_DMR_M41A3.Rifle_DMR_M41A3_C", "M41A3 marksman rifle"],
+    ["/Game/Blueprints/Weapons/Guns/Rifle/DMR/Rifle_DMR_M42A2.Rifle_DMR_M42A2_C", "M42A2 marksman rifle"],
+    ["/Game/Blueprints/Weapons/Guns/Rifle/DMR/Rifle_DMR_Twilight.Rifle_DMR_Twilight_C", "Twilight marksman rifle"],
+    ["/Game/Blueprints/Weapons/Guns/Rifle/Sniper/Rifle_Sniper_L33.Rifle_Sniper_L33_C", "L33 sniper rifle"],
+    ["/Game/Blueprints/Weapons/Guns/Rifle/Sniper/Rifle_Sniper_M42A3.Rifle_Sniper_M42A3_C", "M42A3 sniper rifle"],
+    ["/Game/Blueprints/Weapons/Guns/Rifle/Sniper/Rifle_Sniper_X46.Rifle_Sniper_X46_C", "X46 sniper rifle"],
+    ["/Game/Blueprints/Weapons/Guns/Sidearm_Default.Sidearm_Default_C", "Default sidearm"],
+]
+
+[[tables]]
+title = "Money"
+path = "/GeneralInventory/Items"
+name = ["/Class"]
+cols = [
+    ["Count", "/Count"],
+]
+only = ["/Game/Blueprints/Resources/Resource_Common_Cash.Resource_Common_Cash_C", "/Game/Blueprints/Resources/Resource_Common_RepScrip.Resource_Common_RepScrip_C"]
+names = [
+    ["/Game/Blueprints/Resources/Resource_Common_Cash.Resource_Common_Cash_C", "Credits"],
+    ["/Game/Blueprints/Resources/Resource_Common_RepScrip.Resource_Common_RepScrip_C", "Reputation scrip"],
+]

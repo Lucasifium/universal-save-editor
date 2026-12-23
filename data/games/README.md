@@ -57,11 +57,23 @@ title = "Party"
 path = "/Party"
 name = ["/Name"]                    # pointers inside an entry whose text names the row
 cols = [["Level", "/Level"]]        # editable columns: [heading, pointer inside the entry]
-# only = ["Aria"]                   # optional: only rows with one of these names
+# only = ["Aria"]                   # optional: only rows with one of these names or ids
+#                                   #   ("#2" is the second of rows without a name)
 # names = [["id_7", "Aria"]]        # optional: names for rows whose name text is an id
 #                                   #   ["#2", "Aria"] names the second row of rows without a name,
 #                                   #   ["#", "Level {0}"] all rows with only a number
 ```
+
+### Values with names
+
+```toml
+[[picks]]                           # ids shown as a drop-down of names; repeat for more groups
+at = ["/weapon/*", "/party/*/item"] # pointers of the values; `*` stands for any key
+names = [["0", "None"], ["3", "Pencil"]]   # [the value as the save keeps it, its name]
+```
+
+The values must also be in a section or a table. A value without a name is shown as it is and
+stays until something is picked. Leave out things the game can't cope with (test items).
 
 ### Pointers
 

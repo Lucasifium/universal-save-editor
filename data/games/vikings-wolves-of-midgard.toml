@@ -1,0 +1,103 @@
+name = "Vikings: Wolves of Midgard"
+tab = "Clan"
+accent = [150, 100, 50]
+markers = ["/playerStorage/data/0/goldStor", "/playerStorage/data/0/ironStor"]
+subtitle = 'game_*.sav from %USERPROFILE%\AppData\LocalLow\Games Farm s_r_o_\Vikings_ Wolves of Midgard\saves. Gold, iron, steel, blood and jotunjarn, the ores, level, skill points, trophies and how far the village is built. Close the game first.'
+tiles = [
+    ["Gold", "/playerStorage/data/0/goldStor"],
+    ["Iron", "/playerStorage/data/0/ironStor"],
+    ["Steel", "/playerStorage/data/0/steelStor"],
+]
+
+[[sections]]
+title = "Resources"
+rows = [
+    ["Gold", "/playerStorage/data/0/goldStor"],
+    ["Iron", "/playerStorage/data/0/ironStor"],
+    ["Steel", "/playerStorage/data/0/steelStor"],
+    ["Blood", "/playerStorage/data/0/bloodStor"],
+    ["Jotunjarn", "/playerStorage/data/0/jotunjarnStor"],
+    ["Gold ore", "/playerStorage/data/0/goldOreStor"],
+    ["Iron ore", "/playerStorage/data/0/ironOreStor"],
+    ["Bloodstone", "/playerStorage/data/0/bloodStoneStor"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Secrets found", "/playerStorage/data/0/numSecretsFoundStor"],
+    ["Finished games", "/playerStorage/data/0/finishedGameCount"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Level", "/playerStorage/data/2/level"],
+    ["Skill points", "/playerStorage/data/4/skillPoints"],
+    ["Difficulty", "/playerStorage/data/0/difficultyStor"],
+]
+
+[[tables]]
+title = "Village buildings"
+path = "/playerStorage/data/0/meadhalLevel"
+name = ["/buildingCategory"]
+cols = [
+    ["Level", "/buildingLevel"],
+]
+names = [
+    ["Altar", "Altar"],
+    ["Armorer", "Armorer"],
+    ["Longship", "Longship"],
+    ["Merchant", "Merchant"],
+    ["Runesmither", "Runesmith"],
+    ["Skald", "Skald"],
+    ["Smithy", "Smithy"],
+    ["Village", "Village"],
+]
+
+[[picks]]
+at = ["/playerStorage/data/0/meadhalLevel/*/buildingLevel"]
+names = [
+    ["Default", "0"],
+    ["Level1", "1"],
+    ["Level2", "2"],
+    ["Level3", "3"],
+    ["Level4", "4"],
+    ["Level5", "5"],
+]
+
+[[tables]]
+title = "Trophies"
+path = "/playerStorage/data/2/items_inventory"
+name = ["/name"]
+cols = [
+    ["Count", "/count"],
+]
+only = ["collectibles_carapace", "collectibles_tomteear", "collectibles_holysymbol", "collectibles_crystal", "collectibles_rustyaxe", "collectibles_ectoplasma", "collectibles_ironshard", "collectibles_albioninsignia", "collectibles_haugbuiamulet", "collectibles_woodentotem", "collectibles_firegem", "collectibles_wolfpelt", "collectibles_boartusk", "collectibles_gianthelmet", "collectibles_bracelet", "collectibles_jotanhearth", "collectibles_insignia", "collectibles_icegem"]
+names = [
+    ["collectibles_carapace", "Carapace"],
+    ["collectibles_tomteear", "Tomte ear"],
+    ["collectibles_holysymbol", "Holy symbol"],
+    ["collectibles_crystal", "Crystal"],
+    ["collectibles_rustyaxe", "Rusty axe"],
+    ["collectibles_ectoplasma", "Ectoplasm"],
+    ["collectibles_ironshard", "Iron shard"],
+    ["collectibles_albioninsignia", "Albion insignia"],
+    ["collectibles_haugbuiamulet", "Haugbui amulet"],
+    ["collectibles_woodentotem", "Wooden totem"],
+    ["collectibles_firegem", "Fire gem"],
+    ["collectibles_wolfpelt", "Wolf pelt"],
+    ["collectibles_boartusk", "Boar tusk"],
+    ["collectibles_gianthelmet", "Giant helmet"],
+    ["collectibles_bracelet", "Bracelet"],
+    ["collectibles_jotanhearth", "Jotan heart"],
+    ["collectibles_insignia", "Insignia"],
+    ["collectibles_icegem", "Ice gem"],
+]
+
+[[picks]]
+at = ["/playerStorage/data/0/difficultyStor"]
+names = [
+    ["Normal", "Normal"],
+    ["Insane", "Insane"],
+]

@@ -2,12 +2,39 @@
 
 ## Unreleased
 
+- Legend of Mana (PlayStation): new screen for Lucre, and the level, experience, HP and stats of the hero, the companion and the pet.
+- Gran Turismo 2 (PlayStation): new screen for credits and the medal of every licence test.
+- Digimon World 3 (PlayStation): new screen for bits, and the level, experience, HP, MP, stats and resistances of all eight partners.
+- Digimon World (PlayStation): new screen for bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage.
+- Harvest Moon: Back to Nature (PlayStation): new screen for money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf.
+- Dragon Warrior VII (PlayStation): new screen for gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions.
+- Final Fantasy II (PlayStation): new screen for gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag.
+- Final Fantasy (PlayStation): new screen for gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag.
+- Final Fantasy V (PlayStation): new screen for gil, the job, level, experience, HP, MP, stats and equipment of the four heroes, and the inventory's items.
+- Chrono Trigger (PlayStation): new screen for gold and silver points, the experience, tech points, HP, MP, stats and equipment of all seven heroes, and the inventory's items.
+- Final Fantasy VI (PlayStation): new screen for money, steps and play time, the level, HP, MP, experience, stats, esper and equipment of the party, and the inventory's items.
+- Mega Man Legends 2 (PlayStation): new screen for zenny, Mega Man's gear and buster parts, and the upgrade levels of the Mega Buster and every special weapon.
+- Persona 2: Eternal Punishment (PlayStation): new screen for money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item.
+- Lunar 2: Eternal Blue Complete (PlayStation): new screen for silver, the level, experience, HP, MP, stats, equipment and crests of all seven characters, and the count of every item.
+- SaGa Frontier 2 (PlayStation): new screen for chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places.
+- SaGa Frontier (PlayStation): new screen for credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag.
+- Parasite Eve (PlayStation): new screen for Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage.
+- Wild Arms 2 (PlayStation): new screen for gella, the level, experience, HP, stats and equipment of every character, and the items.
+- Wild Arms (PlayStation): new screen for gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia.
+- Vagrant Story (PlayStation): new screen for Ashley's HP, MP and stats, the points and values of every blade, piece of armor and gem against enemy types and affinities, the items, and the kills with each kind of weapon.
+- Lunar: Silver Star Story Complete (PlayStation): new screen for silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag.
+- Breath of Fire III (PlayStation): new screen for zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories.
+- Legend of Legaia (PlayStation): new screen for gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items.
+- The Legend of Dragoon (PlayStation): new screen for gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried.
+- Tales of Symphonia: GameCube saves now open too.
+- Rogue Galaxy: new screen for zehn, hunter points and the whole party (PlayStation 2).
+- Suikoden IV: new screen for potch, characters, rune levels and items (PlayStation 2).
 - Spider-Man: Friend or Foe: new screen for tech tokens and the upgrades of six sidekicks.
 - Disney Bolt: new screen for health and power upgrades and the mini-games.
 - Worms Revolution: a new screen for credits and the record of every worm.
 - Anno 1602: a new screen for money, the goods in your cities' warehouses, and peace and trade treaties.
 - Of Orcs and Men: a new screen for favor points and both heroes' experience, attributes and skill points.
-- Gods Will Fall: new screen for vigour, strength and speed of every warrior.
+- Gods Will Fall: new screen for vigour and speed of every warrior.
 - Ori and the Will of the Wisps: new screen for Spirit Light, ore, health, energy, difficulty, abilities and shards.
 - Muse Dash: new screen for experience and the pieces of every character and elfin.
 - We Happy Few: new screen for everything you carry and the skills you have learned.
@@ -230,7 +257,7 @@
 - Return to Krondor: new screen for each party member's level, experience, advancement points, health and spell points, and the items they carry.
 - Immortal: Unchained: new screen for Bits, attributes, and the count of each item you carry.
 - The Disappearing of Gensokyo: new screen for points, each character's level and experience, and Kogasa's upgrades.
-- Breath of Fire IV: new screen for Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag.
+- Breath of Fire IV: new screen for zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag.
 - Dungeon Lords: new screen for gold, experience, advancement points, attributes, protections and all 43 skills.
 - Shining Resonance Refrain: new screen for money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button.
 - SpellForce: The Order of Dawn: new screen for level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix.
@@ -312,7 +339,7 @@
 - Unreal Gold, Unreal II, Rune Classic, Postal 2, Clive Barker's Undying and Star Wars: Republic Commando: new screens for health, ammo and what you carry.
 - Harry Potter and the Philosopher's Stone and The Prisoner of Azkaban: new screens for beans, sweets and house points.
 - Jagged Alliance 2: new screen for money, also for Wildfire saves.
-- Theme Hospital: new screen for your hospital's money.
+- Theme Hospital: new screen for the hospital's money.
 - True Crime: New York City: new screen for money.
 - Dark Messiah of Might and Magic: new screen for skill points, health, stamina and arrows.
 - Return to Castle Wolfenstein: new screen for health, armor, ammo and weapons.
@@ -802,6 +829,22 @@
 - Dodo Peak: new screen for coins, the highest level unlocked, and the stars and best time of every level.
 - DARQ: new screen for unlocked levels and found journals.
 - PlayStation 2 saves in CodeBreaker files (.cbs): fixed the length written after an edit for files that count their header in it.
+- Yu-Gi-Oh! Legacy of the Duelist: own three copies of every card, open card packs, avatars, deck recipes and the shop, and mark any campaign duel as won. Link Evolution saves open too.
+- X-COM: UFO Defense and Terror from the Deep: soldiers' ranks, stats and armor, and each base's stores, staff and buildings under construction.
+- One Piece: Pirate Warriors 3 and 4 and Sword Art Online: Fatal Bullet: new screens for characters, coins and inventory.
+- Bug Fables: items, key items, medals, recipes and discoveries by name.
+- Undertale Yellow: item and equipment lists, the Dimensional Box, the route and the kills left in each area.
+- Deltatraveler: items, weapons and armor are picked by name.
+- Shadow Warrior 2: the level of 36 skills.
+- King Arthur: Knight's Tale: morality, faith, Camelot's buildings and hero loyalty. Hero experience and skill points now show.
+- Necromunda: Hired Gun: stimms, grenades, augmetics and their modules.
+- Mutant Year Zero: the places on the map you know and can travel to.
+- Pathway: each party member's level, experience, health, bravery and armor.
+- Vikings: Wolves of Midgard: level, skill points, difficulty, village buildings and trophies.
+- Satellite Reign: each agent's level, experience and skill points.
+- Road Redemption: more upgrade ranks, bikes, armor and unlocks.
+- Aliens: Fireteam Elite: money, and classes and weapons by name.
+- Invisible, Inc.: each campaign's difficulty settings and agent skills.
 
 ## 0.9.16
 

@@ -940,35 +940,6 @@ pub(super) const SKC: Spec = Spec {
     tables: &[],
 };
 
-// ------------------------------------------------------------------ Undertale Yellow
-
-pub(super) const UTY: Spec = Spec {
-    name: "Undertale Yellow",
-    tab: "Clover",
-    accent: (255, 222, 0),
-    kind: Some("INI / config"),
-    markers: &["/Save1/Gold", "/Save1/MAXHP", "/Items"],
-    subtitle: "The save file from %LOCALAPPDATA%\\UNDERTALE_YELLOW (the one with Save1 and Items sections). Stats, gold, equipment names, the eight item slots and the play time. Layout from KockaAdmiralac's uty-save-editor.",
-    tiles: &[("Gold", "/Save1/Gold"), ("LV", "/Save1/LV"), ("HP", "/Save1/HP")],
-    sections: &[
-        Section { title: "Stats", rows: &[
-            ("LV", "/Save1/LV"), ("EXP", "/Save1/EXP"), ("Gold", "/Save1/Gold"), ("HP", "/Save1/HP"), ("Max HP", "/Save1/MAXHP"),
-            ("AT (primary)", "/Save1/AT - Primary"), ("AT (ammo)", "/Save1/AT - Secondary"), ("DF (primary)", "/Save1/DFP"), ("DF (accessory)", "/Save1/DFS"),
-            ("PP", "/Save1/PP"), ("Max PP", "/Save1/MAXPP"), ("SP", "/Save1/SP"), ("Max SP", "/Save1/MAXSP"), ("RP", "/Save1/RP"), ("Max RP", "/Save1/MAXRP"),
-        ] },
-        Section { title: "Equipment (names as the game writes them)", rows: &[
-            ("Weapon", "/Save1/Weapon"), ("Ammo", "/Save1/Ammo"), ("Armor", "/Save1/Armor"), ("Accessory", "/Save1/Accessory"),
-        ] },
-        Section { title: "Items", rows: &[
-            ("Slot 1", "/Items/00"), ("Slot 2", "/Items/01"), ("Slot 3", "/Items/02"), ("Slot 4", "/Items/03"),
-            ("Slot 5", "/Items/04"), ("Slot 6", "/Items/05"), ("Slot 7", "/Items/06"), ("Slot 8", "/Items/07"),
-        ] },
-        Section { title: "Progress", rows: &[("Play time (seconds)", "/Playtime/Seconds"), ("Fast travel unlocked", "/Save1/FTravel"), ("Running allowed", "/Save1/playerCanRun")] },
-    ],
-    lists: &[],
-    tables: &[],
-};
-
 // ------------------------------------------------------------------ Daggerfall Unity
 
 pub(super) const DAGGERFALL_UNITY: Spec = Spec {
@@ -1117,52 +1088,6 @@ pub(super) const MEWGENICS: Spec = Spec {
             ("Completion (%)", "/properties/=save_file_percent/data"),
         ],
     }],
-    lists: &[],
-    tables: &[],
-};
-
-// ------------------------------------------------------------------ Deltatraveler
-
-pub(super) const DELTATRAVELER: Spec = Spec {
-    name: "Deltatraveler",
-    tab: "Party",
-    accent: (90, 160, 230),
-    kind: Some(".NET BinaryFormatter (SAVEFile)"),
-    markers: &["/gold", "/exp", "/susieActive"],
-    subtitle: "A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for you). Name, gold, experience, play time, party members, and the item, weapon and armor ids. Layout from BenjaminUrquhart's DeltatravelerSaveEditor.",
-    tiles: &[("Gold", "/gold"), ("EXP", "/exp")],
-    sections: &[
-        Section {
-            title: "Saved game",
-            rows: &[
-                ("Name", "/name"),
-                ("Gold", "/gold"),
-                ("EXP", "/exp"),
-                ("Play time", "/playTime"),
-                ("Zone", "/zone"),
-                ("Deaths", "/deaths"),
-                ("Susie in party", "/susieActive"),
-                ("Noelle in party", "/noelleActive"),
-            ],
-        },
-        Section {
-            title: "Items (ids)",
-            rows: &[
-                ("Item 1", "/items/0"),
-                ("Item 2", "/items/1"),
-                ("Item 3", "/items/2"),
-                ("Item 4", "/items/3"),
-                ("Item 5", "/items/4"),
-                ("Item 6", "/items/5"),
-                ("Item 7", "/items/6"),
-                ("Item 8", "/items/7"),
-            ],
-        },
-        Section {
-            title: "Weapons and armor (ids per party member)",
-            rows: &[("Weapon", "/weapon/0"), ("Weapon", "/weapon/1"), ("Weapon", "/weapon/2"), ("Armor", "/armor/0"), ("Armor", "/armor/1"), ("Armor", "/armor/2")],
-        },
-    ],
     lists: &[],
     tables: &[],
 };

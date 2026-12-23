@@ -1,0 +1,20 @@
+name = "One Piece: Pirate Warriors 3"
+tab = "Pirates"
+accent = [225, 60, 45]
+kind = "One Piece: Pirate Warriors 3 save"
+markers = ["/Characters"]
+subtitle = "OP3WIN0000.dat in Documents\\BNE\\One Piece Pirate Warriors 3\\SAVEDATA. Each character's health, attack, defence, special bars and skill slots. A level-up in the game can set the stats again."
+tiles = [
+    ["Beli", "/Beli (read only)"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Health", "/Health"],
+    ["Attack", "/Attack"],
+    ["Defence", "/Defence"],
+    ["Special bars", "/Special bars"],
+    ["Skill slots", "/Skill slots"],
+]

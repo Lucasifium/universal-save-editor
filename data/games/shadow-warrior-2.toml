@@ -1,0 +1,82 @@
+name = "Shadow Warrior 2"
+tab = "Lo Wang"
+accent = [214, 60, 48]
+kind = "RoadHog engine save"
+markers = ["/PlayerTemplate/Stats/Money", "/PlayerTemplate/Stats/Level"]
+subtitle = "save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Level, money, ammunition and skill levels."
+tiles = [
+    ["Level", "/PlayerTemplate/Stats/Level"],
+    ["Money", "/PlayerTemplate/Stats/Money"],
+    ["Crystal points", "/PlayerTemplate/Stats/CrystalPoints"],
+    ["Perk points", "/PlayerTemplate/Stats/PerksPoints"],
+]
+
+[[sections]]
+title = "Lo Wang"
+rows = [
+    ["Level", "/PlayerTemplate/Stats/Level"],
+    ["Experience", "/PlayerTemplate/Stats/XP"],
+    ["Money", "/PlayerTemplate/Stats/Money"],
+    ["Crystal points", "/PlayerTemplate/Stats/CrystalPoints"],
+    ["Perk points", "/PlayerTemplate/Stats/PerksPoints"],
+    ["Health", "/PlayerTemplate/Stats/HP"],
+    ["Mana (chi)", "/PlayerTemplate/Stats/Mana"],
+    ["Rage", "/PlayerTemplate/Stats/Rage"],
+]
+
+[[sections]]
+title = "Ammunition"
+rows = [
+    ["Light bullets", "/PlayerTemplate/Stats/Ammo_Bullet_Light"],
+    ["Medium bullets", "/PlayerTemplate/Stats/Ammo_Bullet_Medium"],
+    ["Heavy bullets", "/PlayerTemplate/Stats/Ammo_Bullet_Heavy"],
+    ["Shells", "/PlayerTemplate/Stats/Ammo_Shell"],
+    ["Energy", "/PlayerTemplate/Stats/Ammo_Energy"],
+    ["Plasma", "/PlayerTemplate/Stats/Ammo_Plasma"],
+    ["Rockets", "/PlayerTemplate/Stats/Ammo_Rocket"],
+    ["Grenades", "/PlayerTemplate/Stats/Ammo_Grenade"],
+    ["Bolts", "/PlayerTemplate/Stats/Ammo_Bolt"],
+    ["Arrows", "/PlayerTemplate/Stats/Ammo_Arrow"],
+    ["Chainsaw fuel", "/PlayerTemplate/Stats/Ammo_Chainsaw"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Bullet damage", "/PlayerTemplate/Private/PerksUnlocked/ammo_bullets"],
+    ["Energy damage", "/PlayerTemplate/Private/PerksUnlocked/ammo_energetic"],
+    ["Explosive damage", "/PlayerTemplate/Private/PerksUnlocked/ammo_explosive"],
+    ["Find ammo", "/PlayerTemplate/Private/PerksUnlocked/ammo_find"],
+    ["Heavy ammo damage", "/PlayerTemplate/Private/PerksUnlocked/ammo_heavy"],
+    ["Projectile damage", "/PlayerTemplate/Private/PerksUnlocked/ammo_projectiles"],
+    ["Berserk", "/PlayerTemplate/Private/PerksUnlocked/berserk"],
+    ["Pickup radius", "/PlayerTemplate/Private/PerksUnlocked/collect_radius"],
+    ["Circle attack", "/PlayerTemplate/Private/PerksUnlocked/combo_circle"],
+    ["Power attack", "/PlayerTemplate/Private/PerksUnlocked/combo_power"],
+    ["Slash attack", "/PlayerTemplate/Private/PerksUnlocked/combo_slash"],
+    ["Toxic damage", "/PlayerTemplate/Private/PerksUnlocked/elemental_acid"],
+    ["Elemental conversion", "/PlayerTemplate/Private/PerksUnlocked/elemental_convert"],
+    ["Elemental effect resistance", "/PlayerTemplate/Private/PerksUnlocked/elemental_effect_resist"],
+    ["Shock damage", "/PlayerTemplate/Private/PerksUnlocked/elemental_electric"],
+    ["Fire damage", "/PlayerTemplate/Private/PerksUnlocked/elemental_fire"],
+    ["Frost damage", "/PlayerTemplate/Private/PerksUnlocked/elemental_ice"],
+    ["Elemental resistance", "/PlayerTemplate/Private/PerksUnlocked/elemental_resist"],
+    ["Max health", "/PlayerTemplate/Private/PerksUnlocked/hp_max"],
+    ["Carried medkits", "/PlayerTemplate/Private/PerksUnlocked/hp_medkit"],
+    ["Health regeneration", "/PlayerTemplate/Private/PerksUnlocked/hp_regen_max"],
+    ["Karma gain", "/PlayerTemplate/Private/PerksUnlocked/karma_gain"],
+    ["Max chi", "/PlayerTemplate/Private/PerksUnlocked/mana"],
+    ["Chi regeneration", "/PlayerTemplate/Private/PerksUnlocked/mana_regen"],
+    ["Medkit drops", "/PlayerTemplate/Private/PerksUnlocked/medkit_drop_chance"],
+    ["Medkit healing", "/PlayerTemplate/Private/PerksUnlocked/medkit_heal"],
+    ["Movement speed", "/PlayerTemplate/Private/PerksUnlocked/movement"],
+    ["Healing Flame", "/PlayerTemplate/Private/PerksUnlocked/power_heal"],
+    ["Grip of Darkness", "/PlayerTemplate/Private/PerksUnlocked/power_levitate"],
+    ["Chi Blast", "/PlayerTemplate/Private/PerksUnlocked/power_push"],
+    ["Rage power", "/PlayerTemplate/Private/PerksUnlocked/power_rage"],
+    ["Chi refund", "/PlayerTemplate/Private/PerksUnlocked/power_special_success"],
+    ["Vanish", "/PlayerTemplate/Private/PerksUnlocked/power_vanish"],
+    ["Reload while holstered", "/PlayerTemplate/Private/PerksUnlocked/reload_inactive"],
+    ["Second chance", "/PlayerTemplate/Private/PerksUnlocked/second_chance"],
+    ["Shop prices", "/PlayerTemplate/Private/PerksUnlocked/shop"],
+]
