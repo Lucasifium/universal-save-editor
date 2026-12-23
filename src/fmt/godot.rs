@@ -406,12 +406,20 @@ fn at<'a>(v: &'a V, path: &[usize]) -> Option<&'a V> {
     }
 }
 
+/// A whole list of texts.
+fn texts(new: &Value) -> Result<Vec<String>, String> {
+    let list = new.as_array().ok_or("must be a list")?;
+    list.iter().map(|e| Ok(e.as_str().ok_or("must be text")?.to_string())).collect()
+}
+
 fn apply(v: &mut V, path: &[usize], new: &Value) -> Result<(), String> {
     match (v, path) {
         (V::Bool(b), []) => *b = new.as_bool().ok_or("must be on/off")?,
         (V::Int(i), []) => *i = int_in(new, i64::MIN as i128, i64::MAX as i128, "This number")? as i64,
         (V::Float(f), []) => *f = number(new, f64::MAX)?,
         (V::Str(s), []) => *s = new.as_str().ok_or("must be text")?.to_string(),
+        (V::Array(_, items), []) => *items = texts(new)?.into_iter().map(V::Str).collect(),
+        (V::PackedStr(_, a), []) => *a = texts(new)?,
         (V::Floats(_, wide, c), [i]) => *c.get_mut(*i).ok_or("bad index")? = number(new, if *wide { f64::MAX } else { f32::MAX.into() })?,
         (V::Ints(_, c), [i]) => *c.get_mut(*i).ok_or("bad index")? = int_in(new, i32::MIN as i128, i32::MAX as i128, "This number")? as i32,
         (V::PackedBytes(a), [i]) => *a.get_mut(*i).ok_or("bad index")? = int_in(new, 0, 255, "A byte")? as u8,
@@ -511,7 +519,10 @@ impl B {
             V::PackedI64(a) => self.list(ptr, path, a.iter().map(|&x| Value::from(x)).collect()),
             V::PackedF32(a) => self.list(ptr, path, a.iter().map(|&x| f32_value(x)).collect()),
             V::PackedF64(a) => self.list(ptr, path, a.iter().map(|&x| num(x)).collect()),
-            V::PackedStr(_, a) => self.list(ptr, path, a.iter().map(|x| Value::String(x.clone())).collect()),
+            V::PackedStr(_, a) => {
+                let list = self.list(ptr, path, a.iter().map(|x| Value::String(x.clone())).collect());
+                self.leaf(ptr, path, list)
+            }
             V::PackedVec(_, _, a) => self.list(ptr, path, a.iter().map(|&x| f32_value(x)).collect()),
             V::Path(s, _) => Value::String(s.clone()),
             V::ObjectId(_) => Value::String("<object>".into()),
@@ -527,8 +538,8 @@ impl B {
                 }
                 Value::Object(m)
             }
-            V::Array(_, items) => Value::Array(
-                items
+            V::Array(_, items) => {
+                let list = items
                     .iter()
                     .enumerate()
                     .map(|(i, c)| {
@@ -537,8 +548,14 @@ impl B {
                         path.pop();
                         r
                     })
-                    .collect(),
-            ),
+                    .collect();
+                // A list of texts (things unlocked, by id) can also be set whole, to grow or shrink.
+                // It comes after its entries, so it is written over them.
+                if !items.is_empty() && items.iter().all(|i| matches!(i, V::Str(_))) {
+                    return self.leaf(ptr, path, Value::Array(list));
+                }
+                Value::Array(list)
+            }
             V::Dict(_, pairs) => {
                 let mut m = Map::new();
                 for (i, (k, c)) in pairs.iter().enumerate() {
@@ -633,6 +650,32 @@ mod tests {
         assert_eq!(again.view.pointer("/Value 1/name").unwrap(), "Misty");
         assert_eq!(again.view.pointer("/Value 1/pos/1").unwrap().as_f64(), Some(8.25));
         assert_eq!(again.view.pointer("/Value 1/inv/0").unwrap(), 9);
+    }
+
+    /// A list of ids can grow, shrink and empty, after a change to one of its entries too.
+    #[test]
+    fn lists_of_texts_change_size() {
+        use serde_json::json;
+        let text = |s: &str| V::Str(s.into());
+        let raw = serialize(&GodotDoc {
+            records: false,
+            old: true,
+            values: vec![V::Dict(Held::default(), vec![
+                (text("hats"), V::Array(Held::default(), vec![text("cap"), text("crown")])),
+                (text("mixed"), V::Array(Held::default(), vec![text("cap"), V::Int(1)])),
+                (text("gold"), V::Int(5)),
+            ])],
+        });
+        for hats in [json!(["cap", "crown", "beanie"]), json!(["crown"]), json!([])] {
+            let mut t = parse(&raw).unwrap();
+            assert!(!t.editable.contains_key("/mixed"));
+            assert!(t.set("/hats", json!(["cap", 3])).is_err());
+            t.set("/hats/1", Value::from("bucket")).unwrap();
+            t.set("/hats", hats.clone()).unwrap();
+            t.set("/gold", Value::from(6)).unwrap();
+            let again = parse(&t.to_bytes().unwrap()).unwrap();
+            assert_eq!(again.view, json!({"hats": hats, "mixed": ["cap", 1], "gold": 6}));
+        }
     }
 
     /// Version 3 files, typed lists, texts closed with a zero and objects keep every byte.

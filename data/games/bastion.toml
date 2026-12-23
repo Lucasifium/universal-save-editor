@@ -24,3 +24,10 @@ cols = [
     ["Upgrade items", "/Upgrade items"],
     ["Upgrades", "/Upgrades"],
 ]
+
+[[tables]]
+title = "Buildings"
+path = "/Buildings"
+cols = [
+    ["Level", "/Level"],
+]
