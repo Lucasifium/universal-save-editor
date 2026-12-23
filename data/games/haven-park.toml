@@ -1,5 +1,5 @@
 name = "Haven Park"
-tab = "Flint"
+tab = "Progress"
 accent = [110, 160, 80]
 kind = "JSON"
 markers = ["/skillPoints", "/camps", "/vehicules"]
@@ -11,7 +11,7 @@ tiles = [
 ]
 
 [[sections]]
-title = "Flint"
+title = "Progress"
 rows = [
     ["Level", "/level"],
     ["Experience", "/experience"],
