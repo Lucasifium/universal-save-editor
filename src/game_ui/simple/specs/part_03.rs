@@ -416,13 +416,15 @@ pub(super) const WORLDBOX: Spec = Spec {
 
 // ------------------------------------------------------------------ HoloCure
 
+use crate::fmt::holocure_names as hc;
+
 pub(super) const HOLOCURE: Spec = Spec {
     name: "HoloCure - Save the Fans!",
     tab: "Fans",
     accent: (110, 190, 235),
     kind: None,
     markers: &["/holoCoins", "/unlockedWeapons", "/ATK"],
-    subtitle: "A save_n.dat from %LOCALAPPDATA%\\HoloCure (base64 JSON, unpacked and packed again). HoloCoins and the level of each upgrade.",
+    subtitle: "Open a save_n.dat from %LOCALAPPDATA%\\HoloCure. Close the game first.",
     tiles: &[("HoloCoins", "/holoCoins")],
     sections: &[Section {
         title: "Upgrades (levels)",
@@ -433,8 +435,16 @@ pub(super) const HOLOCURE: Spec = Spec {
             ("Food", "/food"), ("Growth", "/growth"), ("Item limit", "/itemLimit"), ("Weapon limit", "/weaponLimit"), ("Fandom", "/fandom"), ("Stamps", "/stamps"),
         ],
     }],
-    lists: &[],
-    tables: &[],
+    lists: &[
+        List { title: "Stages", path: "/unlockedStages", shape: Shape::Ids { free: hc::STAGES_IDS, keep: &[] }, names: hc::STAGES, max: None },
+        List { title: "Weapons", path: "/unlockedWeapons", shape: Shape::Ids { free: hc::WEAPONS_IDS, keep: &[] }, names: hc::WEAPONS, max: None },
+        List { title: "Items", path: "/unlockedItems", shape: Shape::Ids { free: hc::ITEMS_IDS, keep: &[] }, names: hc::ITEMS, max: None },
+        List { title: "Outfits", path: "/unlockedOutfits", shape: Shape::Ids { free: hc::OUTFITS_IDS, keep: &[] }, names: hc::OUTFITS, max: None },
+    ],
+    tables: &[
+        Table { title: tx("Idols"), path: "/characters", name: &["/0"], cols: &[(tx("G rank"), "/1")], only: &["!none", "!empty", "!random"], names: hc::IDOLS },
+        Table { title: tx("Fandom tears"), path: "/tears", name: &["/0"], cols: &[(tx("Tears"), "/1")], only: &[], names: hc::GROUPS },
+    ],
 };
 
 // ------------------------------------------------------------------ Potion Craft
@@ -1868,7 +1878,7 @@ pub(super) const WOLCEN: Spec = Spec {
         },
     ],
     lists: &[],
-    tables: &[],
+    tables: &[Table { title: "Skills", path: "/UnlockedSkills", name: &["/SkillName"], cols: &[("Level", "/Level"), ("Experience", "/CurrentXp")], only: &[], names: &[("player_aetherblade", "Aether blade"), ("player_aetherblast", "Aether blast"), ("player_arrowsrain", "Rain of arrows"), ("player_bladeslinger", "Bladeslinger"), ("player_bomb", "Bomb"), ("player_brutalstrike", "Brutal strike"), ("player_bulleye", "Bull's eye"), ("player_chainlightning", "Chain lightning"), ("player_charge", "Charge"), ("player_corpseexplosion", "Corpse explosion"), ("player_deathmark", "Death mark"), ("player_dualstrike", "Dual strike"), ("player_fireball", "Fireball"), ("player_frostnova", "Frost nova"), ("player_frostcomet", "Frost comet"), ("player_frostlance", "Frost lance"), ("player_hammer", "Hammer"), ("player_holydive", "Holy dive"), ("player_hook", "Hook"), ("player_ironguard", "Iron guard"), ("player_laceration", "Laceration"), ("player_laser", "Laser"), ("player_leap", "Leap"), ("player_possession", "Possession"), ("player_reave", "Reave"), ("player_ringofpain", "Ring of pain"), ("player_sacredground", "Sacred ground"), ("player_smokebomb", "Smoke bomb"), ("player_sniper", "Sniper"), ("player_solarfall", "Solar fall"), ("player_spreadshot", "Spread shot"), ("player_summon_champion", "Summon champion"), ("player_summon_melee", "Summon melee"), ("player_summon_ranged", "Summon ranged"), ("player_teleport", "Teleport"), ("player_turret", "Turret"), ("player_vault", "Vault"), ("player_vortex", "Vortex"), ("player_warcry", "War cry"), ("player_whirlwind", "Whirlwind")] }],
 };
 
 // ------------------------------------------------------------------ Blasphemous

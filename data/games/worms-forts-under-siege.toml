@@ -1,0 +1,54 @@
+name = "Worms Forts: Under Siege"
+tab = "Unlocks"
+accent = [190, 120, 60]
+kind = "Worms Forts: Under Siege save"
+markers = ["/Fortapedia"]
+subtitle = '''SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.'''
+tiles = [
+    ["Unlocked", "/Progress/Unlocked"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Missions"
+path = "/Missions"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Maps"
+path = "/Maps"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Hats"
+path = "/Hats"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Flags"
+path = "/Flags"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Gravestones"
+path = "/Gravestones"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Game styles"
+path = "/Game styles"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Voices"
+path = "/Voices"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Fortapedia"
+path = "/Fortapedia"
+cols = [["Unlocked", "/Unlocked"]]

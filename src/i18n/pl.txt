@@ -1,5 +1,632 @@
 # src/app.rs
 
+Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
+= Ekran gry: Zeni, medale TP, przedmioty, kapsułki, superdusze i ubrania z nazwami, poznane umiejętności oraz poziom, doświadczenie i atrybuty każdej własnej postaci. Edytuj tylko offline
+
+Game screen: studs, minikits, red bricks and True Jedi for every chapter, characters, extras, bounty hunter missions and bonus levels
+= Ekran gry: monety, minizestawy, czerwone klocki i Prawdziwy Jedi w każdym rozdziale, postacie, dodatki, misje łowcy nagród i poziomy bonusowe
+
+Game screen: credits, faction standing, the pilot's inventory and the skills of the crew
+= Ekran gry: kredyty, reputacja u frakcji, ekwipunek pilota i umiejętności załogi
+
+Game screen: all Mania Mode and Encore Mode slots with their Chaos Emeralds, the Mania Mode options and the Blue Spheres medallions
+= Ekran gry: wszystkie miejsca trybów Mania i Encore z ich Chaos Emeralds, opcje trybu Mania i medaliony Blue Spheres
+
+Sets all five skills of everyone who works for you to 15, which is five stars in the game.
+= Ustawia wszystkie pięć umiejętności każdego, kto dla ciebie pracuje, na 15, czyli pięć gwiazdek w grze.
+
+Everyone already has five stars in every skill.
+= Wszyscy mają już pięć gwiazdek w każdej umiejętności.
+
+Learn every Super Attack
+= Naucz się każdego superataku
+
+Learn every Ultimate Attack
+= Naucz się każdego ataku ostatecznego
+
+Learn every Evasive Skill
+= Naucz się każdej umiejętności unikowej
+
+Learn every Awoken Skill
+= Naucz się każdej umiejętności przebudzenia
+
+& Knuckles mode
+= Tryb & Knuckles
+
+A SaveGameN file. The gold brick total follows what you change.
+= Plik SaveGameN. Suma złotych klocków zmienia się razem z twoimi zmianami.
+
+Awoken Skills
+= Umiejętności przebudzenia
+
+Blue Spheres medallions
+= Medaliony Blue Spheres
+
+Boarding
+= Abordaż
+
+Bonus levels
+= Poziomy bonusowe
+
+Bottoms
+= Dolne części stroju
+
+Bounty hunter missions
+= Misje łowcy nagród
+
+Buys every extra without its red brick.
+= Kupuje każdy dodatek bez czerwonego klocka.
+
+Capsules
+= Kapsułki
+
+Close the game first. Play times are not shown.
+= Najpierw zamknij grę. Czasy gry nie są pokazywane.
+
+Credits, faction standing, the pilot's inventory and the crew. Ships, stations and the rest of the save stay as they are.
+= Kredyty, reputacja u frakcji, ekwipunek pilota i załoga. Statki, stacje i reszta zapisu pozostają bez zmian.
+
+DBXV2.sav. Items and skills are shared by all your characters. Edit offline only.
+= DBXV2.sav. Przedmioty i umiejętności są wspólne dla wszystkich twoich postaci. Edytuj tylko offline.
+
+Debug Mode
+= Tryb debugowania
+
+Eight Mania Mode slots, three Encore Mode slots and the Blue Spheres medallions, from SaveData.bin.
+= Osiem miejsc trybu Mania, trzy trybu Encore i medaliony Blue Spheres, z pliku SaveData.bin.
+
+Evasive Skills
+= Umiejętności unikowe
+
+Every stage already has gold.
+= Każdy etap ma już złoto.
+
+Extras
+= Dodatki
+
+Gives every Blue Spheres stage a gold medallion.
+= Daje złoty medalion każdemu etapowi Blue Spheres.
+
+Gives your account every skill in this list.
+= Daje twojemu kontu każdą umiejętność z tej listy.
+
+Gold bricks
+= Złote klocki
+
+Gold in every stage
+= Złoto w każdym etapie
+
+Mania Mode options
+= Opcje trybu Mania
+
+Max capsules
+= Maksimum kapsułek
+
+Max crew skills
+= Maksimum umiejętności załogi
+
+Medallion
+= Medalion
+
+Minikits
+= Minizestawy
+
+Mix items
+= Przedmioty do mieszania
+
+No time limit
+= Bez limitu czasu
+
+Red brick
+= Czerwony klocek
+
+Sets every capsule in the list to 99, the most a stack holds.
+= Ustawia każdą kapsułkę z listy na 99, czyli maksimum stosu.
+
+Sets the shards, crystals, mix capsules, badges and devices to 99, the most a stack holds. Food and presents stay as they are.
+= Ustawia odłamki, kryształy, kapsułki do mieszania, odznaki i urządzenia na 99, czyli maksimum stosu. Jedzenie i prezenty pozostają bez zmian.
+
+Sonic's ability
+= Zdolność Sonica
+
+Story finished
+= Historia ukończona
+
+Super Attacks
+= Superataki
+
+Super Souls
+= Superdusze
+
+Tops
+= Górne części stroju
+
+True Jedi
+= Prawdziwy Jedi
+
+Ultimate Attacks
+= Ataki ostateczne
+
+Unlock every extra
+= Odblokuj każdy dodatek
+
+Unlocks every character and vehicle for Free Play.
+= Odblokowuje każdą postać i pojazd w trybie swobodnej gry.
+
+Open a save_n.dat from %LOCALAPPDATA%\\HoloCure. Close the game first.
+= Otwórz save_n.dat z %LOCALAPPDATA%\HoloCure. Najpierw zamknij grę.
+
+Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers, and the levels of every hero, ancient, outsider, relic and mercenary
+= Ekran gry: złoto, rubiny, dusze bohaterów, pradawne dusze, osiągnięte strefy, mnożniki oraz poziomy bohaterów, pradawnych, outsiderów, reliktów i najemników
+
+Game screen: HoloCoins, every upgrade level, each idol's G rank, fandom tears, and the stages, weapons, items and outfits you have unlocked
+= Ekran gry: HoloCoins, poziomy ulepszeń, ranga G każdej idolki, łzy fandomu oraz odblokowane etapy, bronie, przedmioty i stroje
+
+Game screen: cash, the player's meters, the clock, the sugar shack, bills and fuel (marguerite.txt), and the fuel, distance and plate of every vehicle (braaaap.txt)
+= Ekran gry: gotówka, wskaźniki gracza, zegar, cukrownia klonowa, rachunki i paliwo (marguerite.txt) oraz paliwo, przebieg i rejestracja każdego pojazdu (braaaap.txt)
+
+Game screen: money, needs and bills, the Satsuma's fluids, wear, tuning and bolts, the fuel of the other vehicles, and the keys
+= Ekran gry: pieniądze, potrzeby i rachunki, płyny, zużycie, regulacja i śruby Satsumy, paliwo innych pojazdów oraz klucze
+
+Day and time
+= Dzień i godzina
+
+Open defaultES2File.txt. Money is in marks. The needs run from 0 (fine) to 100 (passing out).
+= Otwórz defaultES2File.txt. Pieniądze są w markach. Potrzeby mają od 0 (dobrze) do 100 (omdlenie).
+
+Open marguerite.txt from a save's folder for the player, and braaaap.txt beside it for the vehicles. Close the game first.
+= Otwórz marguerite.txt z folderu zapisu, aby zmienić gracza, a braaaap.txt obok, aby zmienić pojazdy. Najpierw zamknij grę.
+
+The exported save text (Settings, Save) or the Steam version's save. The game keeps very large numbers such as gold as text, and they are edited that way.
+= Wyeksportowany tekst zapisu (Ustawienia, Zapisz) albo zapis z wersji Steam. Bardzo duże liczby, jak złoto, są zapisane jako tekst i tak się je edytuje.
+
+Drunkenness
+= Upojenie
+
+Body weight
+= Masa ciała
+
+Unpaid fines
+= Niezapłacone mandaty
+
+Unpaid electricity bill
+= Niezapłacony rachunek za prąd
+
+Unpaid phone bill
+= Niezapłacony rachunek za telefon
+
+Lottery jackpot
+= Kumulacja w lotto
+
+G rank
+= Ranga G
+
+Fandom tears
+= Łzy fandomu
+
+Ancients
+= Pradawni
+
+Hero souls spent
+= Wydane dusze bohaterów
+
+Extra lives
+= Dodatkowe życia
+
+Sugar shack
+= Cukrownia klonowa
+
+Water in the tank
+= Woda w zbiorniku
+
+Water in the evaporator
+= Woda w wyparce
+
+Syrup
+= Syrop
+
+Lids at the canning machine
+= Wieczka przy zamykarce puszek
+
+Logs on the slab
+= Kłody na płycie
+
+Fuel in the generator
+= Paliwo w generatorze
+
+Fuel in the speedway tank
+= Paliwo w zbiorniku na torze
+
+Cheese curds at the fryer
+= Ser przy frytownicy
+
+Compost at the cottage
+= Kompost przy domku
+
+Fertilizer at the cottage
+= Nawóz przy domku
+
+Fertilizer in the bunker
+= Nawóz w bunkrze
+
+Best drag time
+= Najlepszy czas na ćwierć mili
+
+Best track time
+= Najlepszy czas na torze
+
+Best oval time
+= Najlepszy czas na owalu
+
+Derbies won
+= Wygrane derby
+
+braaaap.txt from a save's folder. Your cash is in marguerite.txt beside it. Close the game first.
+= braaaap.txt z folderu zapisu. Gotówka jest obok, w marguerite.txt. Najpierw zamknij grę.
+
+Distance (km)
+= Przebieg (km)
+
+Main car
+= Główny samochód
+
+Race car
+= Samochód wyścigowy
+
+Aluminium trailer
+= Przyczepa aluminiowa
+
+Dolly trailer
+= Laweta dolly
+
+Wood splitter
+= Łuparka do drewna
+
+Engine oil
+= Olej silnikowy
+
+Coolant, stock radiator
+= Płyn, chłodnica seryjna
+
+Coolant, racing radiator
+= Płyn, chłodnica wyścigowa
+
+Brake fluid, front
+= Płyn hamulcowy, przód
+
+Brake fluid, rear
+= Płyn hamulcowy, tył
+
+Clutch fluid
+= Płyn sprzęgła
+
+Alternator
+= Alternator
+
+Crankshaft
+= Wał korbowy
+
+Fuel pump
+= Pompa paliwa
+
+Head gasket
+= Uszczelka pod głowicą
+
+Piston {0}
+= Tłok {0}
+
+Rocker shaft
+= Wałek dźwigienek
+
+Starter
+= Rozrusznik
+
+Water pump
+= Pompa wody
+
+Tire, front left
+= Opona, lewy przód
+
+Tire, front right
+= Opona, prawy przód
+
+Tire, rear left
+= Opona, lewy tył
+
+Tire, rear right
+= Opona, prawy tył
+
+Spark timing
+= Wyprzedzenie zapłonu
+
+Fan belt tightness
+= Napięcie paska
+
+Camshaft gear angle
+= Kąt koła rozrządu
+
+Stock carburetor
+= Gaźnik seryjny
+
+Twin carburetors
+= Podwójny gaźnik
+
+Racing carburetor {0}
+= Gaźnik wyścigowy {0}
+
+Intake valve {0}
+= Zawór ssący {0}
+
+Exhaust valve {0}
+= Zawór wydechowy {0}
+
+Wheel alignment, left
+= Zbieżność, lewa
+
+Wheel alignment, right
+= Zbieżność, prawa
+
+Final gear ratio
+= Przełożenie główne
+
+{0}: distance
+= {0}: przebieg
+
+Fuel and distance
+= Paliwo i przebieg
+
+Diesel can
+= Kanister z ropą
+
+Fluids
+= Płyny
+
+Fill the Satsuma's fluids
+= Uzupełnij płyny Satsumy
+
+Fills the fuel, coolant, brake and clutch fluid, and the oil with fresh oil.
+= Uzupełnia paliwo, płyn chłodniczy, hamulcowy i sprzęgła oraz wlewa świeży olej.
+
+Dirt in the oil
+= Zabrudzenie oleju
+
+Renew worn parts
+= Odnów zużyte części
+
+Sets the engine parts and the tires on the car back to 100.
+= Przywraca 100 częściom silnika i założonym oponom.
+
+A new part is at 100.
+= Nowa część ma 100.
+
+Tuning
+= Regulacja
+
+Tune the engine
+= Wyreguluj silnik
+
+Sets the valves, carburetors, timing, belt and wheel alignment to good values. The gear ratio stays.
+= Ustawia zawory, gaźniki, zapłon, pasek i zbieżność na dobre wartości. Przełożenie zostaje bez zmian.
+
+Tighten every bolt
+= Dokręć wszystkie śruby
+
+Tightens the bolts of every part that is on the car.
+= Dokręca śruby każdej części założonej w samochodzie.
+
+Loose bolts
+= Luźne śruby
+
+{0} of {1} tight
+= Dokręcone: {0} z {1}
+
+Rogue Trader
+= Wolny kupiec
+
+Characteristics
+= Cechy
+
+Coercion
+= Przymus
+
+Medicae
+= Medicae
+
+Movement points
+= Punkty ruchu
+
+Fellowship
+= Ogłada
+
+Psy rating
+= Poziom psioniczny
+
+Weapon skill
+= Walka wręcz
+
+Ballistic skill
+= Umiejętności strzeleckie
+
+Carouse
+= Hulanka
+
+Lore (Imperium)
+= Wiedza (Imperium)
+
+Lore (Warp)
+= Wiedza (Osnowa)
+
+Lore (Xenos)
+= Wiedza (Xenos)
+
+Tech-use
+= Obsługa techniki
+
+Colony resources
+= Zasoby kolonii
+
+Contentment (base)
+= Zadowolenie (podstawa)
+
+Efficiency (base)
+= Wydajność (podstawa)
+
+Security (base)
+= Bezpieczeństwo (podstawa)
+
+Experience and turns
+= Doświadczenie i tury
+
+Medikits, grenades and drugs
+= Apteczki, granaty i narkotyki
+
+Base values, before level-ups, talents and gear.
+= Wartości podstawowe, bez awansów, talentów i ekwipunku.
+
+What is added here comes on top of the characteristic behind the skill.
+= To, co tu dodasz, dolicza się do cechy, na której opiera się umiejętność.
+
+More experience gives level-ups to pick in the game.
+= Więcej doświadczenia daje awanse do wybrania w grze.
+
+Game screen: scrap, Profit Factor, reputation, colony resources, the characteristics and skills of the party, medikits, grenades and drugs, and the difficulty
+= Ekran gry: złom, współczynnik zysku, reputacja, zasoby kolonii, cechy i umiejętności drużyny, apteczki, granaty i narkotyki oraz poziom trudności
+
+Close the game before you save here. What you carry and what is in storage are in the same lists.
+= Zamknij grę, zanim tu zapiszesz. To, co masz przy sobie, i to, co jest w schowku, jest na tych samych listach.
+
+Close the game before you save here. The other items and the story flags are in the Tree.
+= Zamknij grę, zanim tu zapiszesz. Pozostałe przedmioty i flagi fabularne są w drzewie.
+
+Warp Crystals
+= Kryształy warp
+
+Game screen: money, level, health, and the weapons, crafting parts and supplies you carry or keep in storage
+= Ekran gry: pieniądze, poziom, zdrowie oraz broń, części do wytwarzania i zapasy przy sobie lub w schowku
+
+Game screen: pesos and Warp Crystals. The other items and the story flags are in the Tree
+= Ekran gry: pesos i kryształy warp. Pozostałe przedmioty i flagi fabularne są w drzewie
+
+4S market data
+= Dane rynkowe 4S
+
+4S market data API
+= API danych rynkowych 4S
+
+A tick reveals everything an entry has to say. Two numbers after a name show how much of it is known.
+= Zaznaczenie odkrywa całą treść wpisu. Dwie liczby po nazwie pokazują, ile z niej już wiadomo.
+
+Buy every upgrade
+= Kup wszystkie ulepszenia
+
+CPU cores
+= Rdzenie procesora
+
+Conduct points
+= Punkty postępowania
+
+Cores collected
+= Zebrane rdzenie
+
+Creature cores
+= Rdzenie stworów
+
+Fill the whole ship log
+= Wypełnij cały dziennik statku
+
+Gives every hero the experience of level 10 and every rank of its skills.
+= Daje każdemu bohaterowi doświadczenie z poziomu 10 i wszystkie rangi jego umiejętności.
+
+Handcuffs
+= Kajdanki
+
+Heroic challenge
+= Wyzwanie bohaterskie
+
+Home computer
+= Komputer domowy
+
+Iron challenge
+= Żelazne wyzwanie
+
+Learn every signal
+= Poznaj wszystkie sygnały
+
+Marks every entry of the ship log as found and read.
+= Oznacza każdy wpis dziennika statku jako znaleziony i przeczytany.
+
+Master every hero
+= Mistrzostwo każdego bohatera
+
+RAM (GB)
+= RAM (GB)
+
+Ranks are bought with the points a hero earns by leveling up, so raise the experience as well.
+= Rangi kupuje się za punkty, które bohater zdobywa z kolejnymi poziomami, więc zwiększ też doświadczenie.
+
+Rounds in the gun
+= Naboje w broni
+
+Shift and equipment
+= Zmiana i wyposażenie
+
+Ship log
+= Dziennik statku
+
+Signals
+= Sygnały
+
+Spare magazines
+= Zapasowe magazynki
+
+Stock market
+= Giełda
+
+Stock market account
+= Konto giełdowe
+
+TIX API access
+= Dostęp do API TIX
+
+Taser cartridges
+= Kartridże do tasera
+
+The signalscope then knows every signal and frequency listed here.
+= Sygnaloskop zna wtedy wszystkie wymienione tu sygnały i częstotliwości.
+
+Ticks every upgrade below, also those your stars would not pay for yet.
+= Zaznacza wszystkie ulepszenia poniżej, także te, na które nie starczyłoby ci jeszcze gwiazdek.
+
+Weapons and gadgets
+= Broń i gadżety
+
+Game screen: gems, the difficulty, upgrades, the consumables, the stars on each level, and each hero's experience and skills
+= Ekran gry: klejnoty, poziom trudności, ulepszenia, przedmioty jednorazowe, gwiazdki każdego poziomu oraz doświadczenie i umiejętności każdego bohatera
+
+Game screen: gems, the difficulty, upgrades, the stars on each level and each hero's experience
+= Ekran gry: klejnoty, poziom trudności, ulepszenia, gwiazdki każdego poziomu i doświadczenie każdego bohatera
+
+Game screen: gems, the difficulty, upgrades, the stars on each level, and each hero's experience and skills
+= Ekran gry: klejnoty, poziom trudności, ulepszenia, gwiazdki każdego poziomu oraz doświadczenie i umiejętności każdego bohatera
+
+Game screen: gems, upgrades, the stars on each level, and each hero's level and skills
+= Ekran gry: klejnoty, ulepszenia, gwiazdki każdego poziomu oraz poziom i umiejętności każdego bohatera
+
+Game screen: gold, level, experience, attributes, the points to spend and the level of each skill, from a character file
+= Ekran gry: złoto, poziom, doświadczenie, atrybuty, punkty do wydania i poziom każdej umiejętności, z pliku postaci
+
+Game screen: money, skills and experience, BitNode, karma, HP, the home computer, the stock market and the factions. Open an exported save (bitburnerSave_*.json)
+= Ekran gry: pieniądze, umiejętności i doświadczenie, BitNode, karma, HP, komputer domowy, giełda i frakcje. Otwórz wyeksportowany zapis (bitburnerSave_*.json)
+
+Game screen: play time, the week, shifts, conduct points, equipment, and each district's experience and duty stars
+= Ekran gry: czas gry, tydzień, zmiany, punkty postępowania, wyposażenie oraz doświadczenie i gwiazdki służby każdej dzielnicy
+
+Game screen: souls, coins, keys, health potions, creature cores, weapons and gadgets, the horsemen's powers, and the wrath and health shards of Strife and War
+= Ekran gry: dusze, monety, klucze, mikstury zdrowia, rdzenie stworów, broń i gadżety, moce jeźdźców oraz odłamki gniewu i zdrowia Strife'a i War
+
+Game screen: the ship log, the signals of the signalscope, the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp
+= Ekran gry: dziennik statku, sygnały sygnaloskopu, liczniki pętli, zjedzone pianki, kody startowe i skok do Eye of the Universe
+
 Against blades
 = Przed ostrzami
 
@@ -12769,9 +13396,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Plik .pcsave z AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (pokazany w dwóch częściach: nazwa i dzień zapisu, potem stan gry). Zamknij grę przed edycją.
 
-A save_n.dat from %LOCALAPPDATA%\\HoloCure (base64 JSON, unpacked and packed again). HoloCoins and the level of each upgrade.
-= Plik save_n.dat z %LOCALAPPDATA%\HoloCure (JSON w base64, dekodowany i kodowany ponownie). HoloCoins i poziom każdego ulepszenia.
-
 ATK
 = ATK
 
@@ -20097,9 +20721,6 @@ Save slots
 SaveData-<n>_Character_<slot>.sav. Ergo held is what you can spend; the level is kept with the stats, so raise both together.
 = SaveData-<n>_Character_<slot>.sav. Posiadane Ergo to kwota do wydania; poziom jest przechowywany ze statystykami, więc zwiększ oba razem.
 
-SaveData.bin: eight Mania Mode and three Encore Mode slots. Emeralds are a bit field (127 = all seven).
-= SaveData.bin: osiem slotów Mania Mode i trzy Encore Mode. Szmaragdy to pole bitowe (127 = wszystkie siedem).
-
 SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.
 = SaveGameData0.sav (nagłówek SAVE i pakowanie zlib są obsługiwane). pg, poziom trudności, poziom, doświadczenie, HP, MP i punkty umiejętności specjalnej każdego członka drużyny oraz liczby przedmiotów.
 
@@ -20228,9 +20849,6 @@ Servers with character checks (ELC/ILR) may refuse a character edited past the r
 
 Sessions played
 = Rozegrane sesje
-
-Set credits everywhere
-= Ustaw kredyty wszędzie
 
 Set each ammo type to what its SDU level holds (without relic or class mod bonuses).
 = Ustaw każdy typ amunicji na wartość, jaką mieści jego poziom SDU (bez premii z relikwii i modów klasy).
@@ -21348,9 +21966,6 @@ The Planet Crafter
 The Secret Aquarium
 = The Secret Aquarium
 
-The Steam version's save (a text key, then base64 of raw-deflated JSON; both handled for you). Gold, rubies, hero souls, ancient souls, zones and each hero's and outsider's level. Numbers the game keeps as text (gold, primal souls) are edited as text.
-= Zapis wersji Steam (klucz tekstowy, a potem base64 z JSON skompresowanego raw-deflate; oba formaty są obsługiwane automatycznie). Złoto, rubiny, dusze bohaterów, dusze starożytne, strefy oraz poziom każdego bohatera i outsidera. Liczby, które gra przechowuje jako tekst (złoto, dusze pierwotne), są edytowane jako tekst.
-
 The Vigilante
 = The Vigilante
 
@@ -21476,9 +22091,6 @@ The run's stats, doom and items are in the Values tab under town.
 
 The save has no checksum. Close the game before editing; it writes the file when you save and exit.
 = Zapis nie ma sumy kontrolnej. Zamknij grę przed edycją; zapisuje ona plik przy zapisie i wyjściu.
-
-The save keeps the player's credits in {0} places; these are the values as the game stores them.
-= Zapis przechowuje kredyty gracza w {0} miejscach; to wartości w takiej postaci, w jakiej przechowuje je gra.
 
 The save lists 35 platform slots in order: Mother Base, then FOB 1 to 4, each Command, Combat, R&D, Base Development, Support, Intel, Medical (matches the in-game base screens). Not every FOB platform exists until built in the game.
 = Zapis zawiera 35 slotów platform w kolejności: Mother Base, potem FOB 1 do 4, każda z działami Dowodzenie, Walka, B+R, Rozwój bazy, Wsparcie, Wywiad, Medyczny (zgodnie z ekranami baz w grze). Nie wszystkie platformy FOB istnieją, dopóki nie zostaną zbudowane w grze.
@@ -22301,9 +22913,6 @@ carried
 
 count
 = liczba
-
-defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
-= defaultES2File.txt (items.txt zawiera przedmioty ze sklepu). Pieniądze są w markach. Potrzeby mieszczą się w zakresie od 0 (w porządku) do 100 (omdlenie); głód, pragnienie i resztę najlepiej ustawić nisko.
 
 The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
 = Gra trzyma cztery wymieniane pliki na slot (drg_save_slot<n>_0 do _3): edytuj najnowszy. Najpierw zamknij grę.
@@ -25628,9 +26237,6 @@ Wolf
 
 Worlds & rockets
 = Światy i rakiety
-
-X4: Foundations
-= X4: Foundations
 
 XCOM 2 game data
 = Dane gry XCOM 2
@@ -33011,7 +33617,6 @@ Times cheated
 Times wasted
 = Liczba zgonów
 
-
 Currency stacks
 = Stosy walut
 
@@ -33193,9 +33798,6 @@ Permadeath
 
 Cheats activated
 = Oszustwa aktywowane
-
-save_N.sav from the game's remote\\out\\save folder (the gzip wrapper is removed and put back; only these four values are shown and the rest of the file is kept). Money, level and health. Close the game first.
-= save_N.sav z folderu remote\out\save gry (opakowanie gzip jest usuwane i przywracane; wyświetlane są tylko te cztery wartości, a reszta pliku zostaje zachowana). Pieniądze, poziom i zdrowie. Najpierw zamknij grę.
 
 A PlayStation save (memory card, .mcs, .psx or .psv), USA or Japanese. Your gold, each character's HP and stats and equipment, and every inventory slot: materials, weapons, armor and accessories, and the elements you hold. The game's packed data and the save's checksum are written again.
 = Zapis PlayStation (karta pamięci, .mcs, .psx lub .psv), amerykański lub japoński. Twoje złoto, HP, statystyki i wyposażenie każdej postaci oraz każdy slot ekwipunku: materiały, broń, zbroje i akcesoria oraz posiadane żywioły. Spakowane dane gry i suma kontrolna zapisu są zapisywane ponownie.
@@ -35690,10 +36292,6 @@ Slot 3: characters
 Slot 3: key items
 = Slot 3: przedmioty kluczowe
 
-# src/game_ui/simple/hardpc_specs.rs (Outer Wilds, Hotline Miami)
-data.owsave in LocalLow\\Mobius Digital\\Outer Wilds\\SteamSaves\\<account> (plain JSON). The loop counters, marshmallows eaten, whether Hornfels has given you the launch codes, and the Eye of the Universe warp. Ship log entries and signals are in the Tree.
-= data.owsave w LocalLow\Mobius Digital\Outer Wilds\SteamSaves\<account> (zwykły JSON). Liczniki pętli, zjedzone pianki, informacja, czy Hornfels dał Ci kody startowe, oraz skok do Oka Wszechświata. Wpisy dziennika pokładowego i sygnały są w Drzewie.
-
 Loops
 = Pętle
 
@@ -37117,9 +37715,6 @@ Game screen: Gold, the five strategy tomes and every officer's Health, Attack, D
 Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own
 = Ekran gry: Punkty Wzrostu, Klejnoty, zdrowie, Musou, atak, obrona i szybkość każdego oficera oraz posiadane kule atrybutów broni i materiały do wytwarzania
 
-Game screen: HoloCoins and the levels of every Holo House upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest). The save_n.dat is base64 JSON, unpacked and packed again
-= Ekran gry: HoloCoins i poziomy każdego ulepszenia Holo House (ATK, HP, SPD, krytyk, zasięg zbierania, przyspieszenie, odporność na obrażenia, regeneracja, EXP, zysk pieniędzy, ponowne losowania i reszta). Plik save_n.dat to JSON w base64, rozpakowywany i pakowany ponownie
-
 Game screen: Kiryu's money and each character's HP and heat; the MessagePack save is decrypted with the game's key and its checksum kept right, every other value in the Tree
 = Ekran gry: pieniądze Kiryu oraz HP i heat każdej postaci; zapis MessagePack jest odszyfrowywany kluczem gry, a jego suma kontrolna pozostaje poprawna, każda inna wartość w Drzewie
 
@@ -37191,9 +37786,6 @@ Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 
 Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
 = Ekran gry: gotówka, poziom, XP oraz punkty umiejętności i perków profilu, odczytywane z własnych definicji typów pliku ADF i edytowane w miejscu
-
-Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt); the vehicle, garden and other files open for Tree editing
-= Ekran gry: gotówka, liczniki gracza oraz flagi trybu trudnego i permadeath (marguerite.txt)
 
 Game screen: cash
 = Ekran gry: gotówka
@@ -37297,9 +37889,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day
 = Ekran gry: zasoby żywiołów i pozostała mana każdego gracza, poziom, doświadczenie i ulepszenia umiejętności każdego bohatera oraz punkty i dzień kampanii
 
-Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place
-= Ekran gry: każdy slot Mania Mode i Encore Mode (stan, postać, strefa, życia, wynik, Chaos Emeraldy, kontynuacje, następny special stage), zmieniany w miejscu
-
 Game screen: every faction's money, influence, operations, research, boost, mission control and space resources
 = Ekran gry: pieniądze, wpływy, operacje, badania, wzmocnienie, kontrola misji i zasoby kosmiczne każdej frakcji
 
@@ -37396,15 +37985,6 @@ Game screen: funds, months and days passed, difficulty, scientists and engineers
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it
 = Ekran gry: gald, punkty oceny, rekordy, wszystkie dziewięć postaci (poziom, doświadczenie, HP, TP i statystyki) oraz każdy przedmiot. Gald jest zapisywany w obu miejscach, w których przechowuje go gra
 
-Game screen: gems and the stars on each campaign level. Property-list XML
-= Ekran gry: klejnoty i gwiazdy na każdym poziomie kampanii. XML property-list
-
-Game screen: gems, the difficulty, the upgrade ranks and each hero's experience. Plain Lua text
-= Ekran gry: klejnoty, poziom trudności, rangi ulepszeń i doświadczenie każdego bohatera. Zwykły tekst Lua
-
-Game screen: gems, the difficulty, the upgrade ranks, the consumables and each hero's experience. Plain Lua text
-= Ekran gry: klejnoty, poziom trudności, rangi ulepszeń, materiały zużywalne i doświadczenie każdego bohatera. Zwykły tekst Lua
-
 Game screen: gil, Ability Points, consumables and materials, and Max crafting materials (99, 999 or 9999 per material); level and max HP shown. The save inside each slot picture is unpacked with a dictionary read from your own installed copy of the game and packed again with its CRC-32 rewritten; the autosave's ten saves are picked with Tools › Open another file in this archive
 = Ekran gry: gil, Punkty Zdolności, materiały zużywalne i materiały oraz Maksymalna liczba materiałów do wytwarzania (99, 999 lub 9999 na materiał); pokazywane są poziom i maksymalne HP. Zapis wewnątrz każdego obrazka slotu jest rozpakowywany za pomocą słownika odczytanego z Twojej zainstalowanej kopii gry i pakowany ponownie z ponownie zapisanym CRC-32; dziesięć zapisów autozapisu wybiera się przez Narzędzia › Otwórz inny plik w tym archiwum
 
@@ -37444,17 +38024,11 @@ Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secre
 Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seven gems, the abilities and keys, and the shop counters. The save's base64 lines are opened as one list of 1,000 values and written back the same way
 = Ekran gry: złoto, poziom, doświadczenie, HP, MP, ulepszenia noża i zegara, siedem klejnotów, zdolności i klucze oraz liczniki sklepu. Linie base64 zapisu są otwierane jako jedna lista 1000 wartości i zapisywane z powrotem tak samo
 
-Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file
-= Ekran gry: złoto, poziom, doświadczenie, cztery atrybuty oraz punkty umiejętności atrybutów i pasywnych do wydania, poziom trudności i liga, z pliku postaci
-
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save
 = Ekran gry: złoto, popularność, karma, doświadczenie i cały ekwipunek (składniki, wytworzone mikstury). Plik .pcsave jest dekodowany do JSON i kodowany ponownie przy zapisie
 
 Game screen: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. The save container is opened and packed again
 = Ekran gry: złoto, pył relikwii, dusza, odłamki iglicy oraz poziom, doświadczenie i punkty umiejętności każdego bohatera. Kontener zapisu jest otwierany i pakowany ponownie
-
-Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers and every hero's and outsider's level. The save's base64 and deflate packing is handled
-= Ekran gry: złoto, rubiny, dusze bohaterów, starożytne dusze, osiągnięte strefy, mnożniki oraz poziom każdego bohatera i outsidera. Pakowanie base64 i deflate zapisu jest obsługiwane
 
 Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings
 = Ekran gry: złoto, rozgrywki, wygrane, serie i czas gry. JSON zawarty w ciągach zapisu jest otwierany i zapisywany z powrotem jako ciągi
@@ -37549,9 +38123,6 @@ Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP
 Game screen: money and face, cop and triad XP. The save is unscrambled and scrambled again, with its checksum, on save
 = Ekran gry: pieniądze i XP twarzy, policji i triady. Zapis jest odmieszywany i mieszany ponownie, wraz z sumą kontrolną, przy zapisie
 
-Game screen: money and the needs (hunger, thirst, fatigue, stress, urine, dirtiness); every other single value of the Easy Save 2 file by name
-= Ekran gry: pieniądze i potrzeby (głód, pragnienie, zmęczenie, stres, mocz, brud); każda inna pojedyncza wartość pliku Easy Save 2 według nazwy
-
 Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, the Zen Garden's plants, and the mini-game and puzzle trophies (with Win all buttons)
 = Ekran gry: pieniądze, poziom Adventure i ukończenia, sklep Crazy Dave'a, zapasy, postęp Survival rośliny w Zen Garden oraz trofea minigier i łamigłówek (z przyciskami Wygraj wszystkie)
 
@@ -37597,12 +38168,6 @@ Game screen: money, level, experience, the chosen rod and gear
 Game screen: money, level, experience, unspent attribute/skill/devotion points, attributes, skill ranks, item stacks and faction reputation; decrypted, then encrypted again with fresh checksums.
 = Ekran gry: pieniądze, poziom, doświadczenie, niewydane punkty atrybutów/umiejętności/oddania, atrybuty, rangi umiejętności, stosy przedmiotów i reputacja frakcji; odszyfrowane, a potem ponownie zaszyfrowane ze świeżymi sumami kontrolnymi.
 
-Game screen: money, level, maximum health and health. The gzip wrapper is removed and put back and every other byte of the save is kept (weapons, parts and skills are not decoded yet)
-= Ekran gry: pieniądze, poziom, maksymalne zdrowie i zdrowie. Otoczka gzip jest zdejmowana i zakładana z powrotem, a każdy inny bajt zapisu zostaje zachowany (broń, części i umiejętności nie są jeszcze dekodowane)
-
-Game screen: money, level, maximum health and health. The gzip wrapper is removed and put back and every other byte of the save is kept. Uses the Dead Island layout, which a Definitive Edition sample matched; no Riptide save has been checked yet
-= Ekran gry: pieniądze, poziom, maksymalne zdrowie i zdrowie. Otoczka gzip jest zdejmowana i zakładana z powrotem, a każdy inny bajt zapisu zostaje zachowany. Używa układu Dead Island, do którego pasowała próbka Definitive Edition; nie sprawdzono jeszcze żadnego zapisu Riptide
-
 Game screen: money, level, prestige and experience, how many of each item you own, item tiers and their unlocks, and the journal's statistics; each value is changed in place and the file encrypted again on save
 = Ekran gry: pieniądze, poziom, prestiż i doświadczenie, ile sztuk każdego przedmiotu posiadasz, poziomy przedmiotów i ich odblokowania oraz statystyki z dziennika; każda wartość jest zmieniana w miejscu, a plik jest ponownie szyfrowany przy zapisie
 
@@ -37617,9 +38182,6 @@ Game screen: money, smoke bombs, poison, rope darts, arrows, bullets and snares.
 
 Game screen: money, stone, wood, skill points and the current mission
 = Ekran gry: pieniądze, kamień, drewno, punkty umiejętności i bieżąca misja
-
-Game screen: money, the three groups of skills and experience, BitNode, karma and HP. Open an exported save (bitburnerSave_*.json); the nested JSON inside it is handled
-= Ekran gry: pieniądze, trzy grupy umiejętności i doświadczenia, BitNode, karma i HP. Otwórz wyeksportowany zapis (bitburnerSave_*.json); zagnieżdżony JSON w jego wnętrzu jest obsługiwany
 
 Game screen: money; decrypted, with its checksum kept right, and every other value in the Tree
 = Ekran gry: pieniądze; odszyfrowane, z poprawną sumą kontrolną, a każda inna wartość w Drzewie
@@ -37666,9 +38228,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled
 = Ekran gry: pg (pieniądze), poziom trudności, poziom, doświadczenie, HP i MP każdego członka drużyny, punkty zdolności specjalnych i podwyżki statystyk postaci oraz ile sztuk każdego przedmiotu jest w torbie; nagłówek SAVE i pakowanie zlib są obsługiwane
 
-Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS
-= Ekran gry: czas gry, zmiany, spotkania oraz doświadczenie i gwiazdki służby każdego dystryktu. Zwykły Unreal GVAS
-
 Game screen: points (P) and every weapon variant and arm you own (generalprogress.bepis); level ranks and secrets in the level files
 = Ekran gry: punkty (P) oraz każdy posiadany wariant broni i ramię (generalprogress.bepis); rangi poziomów i sekrety w plikach poziomów
 
@@ -37687,9 +38246,6 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition
 = Ekran gry: wynik, życia, poziom, zdrowie, mana, cztery statystyki, punkty do wydania i amunicja każdej broni
 
-Game screen: scrap, Profit Factor, the Navigator's insight, difficulty settings and reputation with each faction; every other value is in the Tree. Read from the same save family as the Pathfinder games
-= Ekran gry: złom, Profit Factor, olśnienie Nawigatora, ustawienia poziomu trudności i reputacja u każdej frakcji; każda inna wartość jest w Drzewie. Odczytywane z tej samej rodziny zapisów co gry Pathfinder
-
 Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, XP, health, sanity and mutation points
 = Ekran gry: złom, części broni i apteczki, punkty artefaktów Arki, populacja i poziomy, poziom oddziału oraz poziom, XP, zdrowie, poczytalność i punkty mutacji każdego członka oddziału
 
@@ -37704,9 +38260,6 @@ Game screen: silver, health, stamina, mana, hunger, thirst, sleep and the burnt 
 
 Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids
 = Ekran gry: punkty umiejętności, doświadczenie, poziom i ilości w ekwipunku każdej postaci, zapas zasobów do wytwarzania i magazyn kryjówki. Przedmioty są nazywane według ich identyfikatorów z gry
-
-Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War
-= Ekran gry: dusze, monety, klucze, mikstury zdrowia, moce jeźdźców oraz odłamki gniewu i zdrowia Strife'a i War
 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = Ekran gry: gotówka do wydania, konto offshore, poziom, ranga i punkty niesławy, punkty umiejętności, niewydane punkty atutów i monety Continental. Szyfrowanie XOR zapisu, sumy kontrolne bloków i końcowy skrót są obsługiwane za Ciebie
@@ -37762,9 +38315,6 @@ Game screen: the gold and the materials you own in each of the nine campaign slo
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again
 = Ekran gry: osiągnięty poziom, każdy klejnot, oba klucze i tomy; liczby klejnotów i kluczy, wskaźnik ukończenia i suma kontrolna są zapisywane ponownie
 
-Game screen: the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp (plain JSON; ship log and signals in the Tree)
-= Ekran gry: liczniki pętli, zjedzone pianki, kody startowe i skok do Oka Wszechświata (zwykły JSON; dziennik statku i sygnały w Drzewie)
-
 Game screen: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity; the checksums are written again
 = Ekran gry: opcje i odblokowane zakończenia oraz dla każdego slotu zapisu w pliku poziom trudności, zdrowie, liczby zapisów i kontynuacji, statystyki strzelania i cały ekwipunek z przedmiotem i ilością; sumy kontrolne są zapisywane ponownie
 
@@ -37776,9 +38326,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = Ekran gry: poziom i doświadczenie drużyny, złoto i śmierci. JSON z prefiksem długości jest rozpakowywany i pakowany ponownie za Ciebie
-
-Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
-= Ekran gry: kredyty gracza, zapisywane we wszystkich trzech miejscach, w których zapis je przechowuje (wiersz informacji, konto frakcji gracza, statystyki); wszystko inne w drzewie XML. Otwiera bezpośrednio .xml.gz i pakuje go ponownie.
 
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = Ekran gry: ilość każdej broni, kostiumu, akcesorium, pocisku i materiału w ekwipunku, z nazwami przedmiotów. Zapis to bloki szyfrowane AES-256 (w nowszych wersjach z HMAC na końcu), otwierane i ponownie zapieczętowywane za Ciebie
@@ -38950,9 +39497,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = Najpierw zamknij grę. Pieniądze są przechowywane podzielone przez 10; limit gry to 99 990. Osiągnięcia nie są pokazywane.
 
-Close the game first. The Chaos Emerald number is a bit field: Green 1, Yellow 2, Purple 4, Pink 8, Grey 16, Blue 32, Red 64 (127 = all). Play times and the extras are not shown.
-= Najpierw zamknij grę. Liczba Szmaragdów Chaosu to pole bitowe: zielony 1, żółty 2, fioletowy 4, różowy 8, szary 16, niebieski 32, czerwony 64 (127 = wszystkie). Czasy gry i dodatki nie są pokazywane.
-
 Close the game first. The checksum is rewritten, and CODE.BIN beside LSW.BIN is rewritten with the stud count.
 = Najpierw zamknij grę. Suma kontrolna jest przepisywana, a CODE.BIN obok LSW.BIN jest przepisywany z liczbą studów.
 
@@ -39236,9 +39780,6 @@ Game screen: gold, level, experience towards the next level and the six force po
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played)
 = Ekran Gra: pieniądze, ranga gildii i sumy trzymane przez grę (zarobione pieniądze, pokonani wrogowie, ukończone lochy, najdłuższe combo, czas gry)
 
-Game screen: pesos. Every other inventory count and story flag is in the Tree
-= Ekran Gra: pesos. Każda inna ilość w ekwipunku i flaga fabularna jest w Drzewie
-
 Guild rank
 = Ranga gildii
 
@@ -39271,9 +39812,6 @@ SaveData<n>.sav from AppData\\Local\\CyberdimensionNeptunia4GoddessesOnline\\Sav
 
 Shots fired
 = Oddane strzały
-
-Slot<n>.sav from AppData\\Local\\Oregon\\Saved\\SaveGames (Profile.sav holds settings only). Your pesos. Every other inventory count and story flag is in the Tree under SaveData/DictionaryRaw. Close the game first.
-= Slot<n>.sav z AppData\Local\Oregon\Saved\SaveGames (Profile.sav zawiera tylko ustawienia). Twoje pesos. Każda inna ilość w ekwipunku i flaga fabularna jest w Drzewie pod SaveData/DictionaryRaw. Najpierw zamknij grę.
 
 Storage level
 = Poziom magazynu
@@ -45366,12 +45904,6 @@ Ki blast supers
 Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
 = Najpierw zamknij grę i edytuj tylko offline: tryby online sprawdzają twoje konto. Szyfrowanie i sumy nagłówka są za ciebie obliczane na nowo.
 
-DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
-= DBXV2.sav z Steam\userdata\<id>\454650\remote\DBXV2 (zaszyfrowany zapis wersji 1.0; późniejsze wersje używają tych samych przesunięć). Zeni, medale TP oraz poziom, doświadczenie, punkty atrybutów i sześć atrybutów każdej własnej postaci. Szyfrowanie i sumy nagłówka są za ciebie obliczane na nowo. Edytuj tylko offline: tryby online sprawdzają twoje konto. Najpierw zamknij grę.
-
-Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. The online modes check your account, so edit offline only
-= Ekran gry: Zeni, medale TP oraz poziom, doświadczenie, punkty atrybutów i sześć atrybutów każdej własnej postaci. Zaszyfrowany zapis jest otwierany i szyfrowany ponownie z sumami nagłówka i MD5. Tryby online sprawdzają twoje konto, więc edytuj tylko offline
-
 # Disgaea PC
 HIT
 = Celność
@@ -48190,9 +48722,6 @@ This Terraria player was saved by a version older than 1.4 (file version {0}), s
 
 This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
 = Ten świat Terrarii został zapisany przez wersję starszą niż 1.4 (wersja pliku {0}), dlatego jest pokazany jako hex. Wczytaj świat w obecnej wersji gry i pozwól grze raz go zapisać; potem otworzy się na ekranie gry.
-
-This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
-= Ten zapis jest za duży, by otworzyć go w całości przy wolnej pamięci tego komputera, więc odczytywane i edytowane są tylko kredyty gracza; reszta pliku zostaje dokładnie taka, jaka jest.
 
 # src/game_ui/simple/spec_texts.rs
 
@@ -56062,12 +56591,6 @@ Tower {0}
 Championship {0}
 = Mistrzostwa {0}
 
-Your faction's account
-= Konto Twojej frakcji
-
-Ships, stations and wares are in the Advanced tab.
-= Statki, stacje i towary są na karcie Zaawansowane.
-
 What the Avenger has in storage.
 = To, co znajduje się w magazynie Avengera.
 
@@ -56913,8 +57436,6 @@ Added value
 
 # SiN
 
-
-
 Monsties
 = Monstie
 Growth items
@@ -56983,8 +57504,6 @@ WayneTech Chips
 = Chipy WayneTech
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = Ekran gry: studsy, chipy WayneTech i czas gry; szyfrowanie jest obsługiwane za ciebie, a cała reszta jest w Drzewie.
-
-
 
 Playable shells
 = Muszle
@@ -63014,6 +63533,115 @@ Lisa
 Lumber
 = Drewno
 
+# Disney Epic Mickey: Rebrushed
+
+Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches. Close the game first.
+= Slot<n>_AutoSave<n>.sav, jeden zestaw plików na slot. E-tickety, zdrowie, farba, rozpuszczalnik, strażnicy i szkice. Najpierw zamknij grę.
+Game screen: e-tickets, health, paint, thinner, guardians and sketches
+= Ekran gry: e-tickety, zdrowie, farba, rozpuszczalnik, strażnicy i szkice
+E-tickets
+= E-tickety
+Thinner
+= Rozpuszczalnik
+Guardians
+= Strażnicy
+Anvil sketches
+= Szkice kowadła
+TV sketches
+= Szkice telewizora
+Watch sketches
+= Szkice zegarka
+What Mickey can hold
+= Ile Miki może unieść
+
+# Carnivores 2
+
+trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points. Close the game first.
+= Od trophy00.sav do trophy05.sav w folderze gry, jeden plik na myśliwego. Punkty. Najpierw zamknij grę.
+Game screen: points
+= Ekran gry: punkty
+Shots
+= Strzały
+
+# Thief (2014)
+
+Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies. Close the game first.
+= Thief<slot>C.sav, ostatni punkt kontrolny slotu, albo inny plik Thief<slot> obok. Widać tylko zapasy, które już udało się znaleźć. Złoto, punkty skupienia, strzały, żywność i maki. Najpierw zamknij grę.
+Game screen: gold, focus points, arrows, food and poppies
+= Ekran gry: złoto, punkty skupienia, strzały, żywność i maki
+Focus points
+= Punkty skupienia
+Sawtooth arrows
+= Strzały ząbkowane
+Blunt arrows
+= Tępe strzały
+Blast arrows
+= Wybuchowe strzały
+Choke arrows
+= Strzały duszące
+Poppies
+= Maki
+
+Mickey
+= Miki
+
+# Agents of Mayhem
+
+aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech. Close the game first.
+= aom_save.sf_pc, jeden plik na całą grę. Gotówka, informacje, ciemna materia i technologia. Najpierw zamknij grę.
+Game screen: cash, intel, dark matter and tech
+= Ekran gry: gotówka, informacje, ciemna materia i technologia
+Agency
+= Agencja
+Dark matter cores
+= Rdzenie ciemnej materii
+Dark matter shards
+= Odłamki ciemnej materii
+Common tech
+= Zwykła technologia
+Rare tech A
+= Rzadka technologia A
+Rare tech B
+= Rzadka technologia B
+Rare tech C
+= Rzadka technologia C
+
+# Grand Theft Auto 2
+
+plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.
+= Od plyslot0.svg do plyslot7.svg w folderze player, jeden plik na gracza. Gotówka, życia, mnożnik, zdrowie i amunicja. Najpierw zamknij grę.
+Game screen: cash, lives, multiplier, health and ammo
+= Ekran gry: gotówka, życia, mnożnik, zdrowie i amunicja
+Multiplier
+= Mnożnik
+Electro gun
+= Broń elektryczna
+Electro baton
+= Pałka elektryczna
+Silenced machine gun
+= Wyciszony karabin maszynowy
+Dual pistols
+= Podwójne pistolety
+
+# Worms 3D
+
+SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.
+= SaveGame.xom z folderu Data gry. Bronie, mapy, wyzwania i głosy. Najpierw zamknij grę.
+Game screen: weapons, maps, challenges and voices
+= Ekran gry: bronie, mapy, wyzwania i głosy
+Gravestones
+= Nagrobki
+Wormapedia
+= Wormapedia
+Fortapedia
+= Fortapedia
+
+# Worms Forts: Under Siege
+
+SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.
+= SaveGame.xom z folderu Data gry. Bronie, misje, mapy, kapelusze i flagi. Najpierw zamknij grę.
+Game screen: weapons, missions, maps, hats and flags
+= Ekran gry: bronie, misje, mapy, kapelusze i flagi
 Opened
 = Otwarte
 
@@ -63131,6 +63759,14 @@ Tower
 Defensive
 = Defensywa
 
+# Rayman Redemption
+
+rayrede1.txt to rayrede3.txt from %LOCALAPPDATA%\\RaymanRedemption, one file per slot. Tings, lives and health. Close the game first.
+= rayrede1.txt do rayrede3.txt z %LOCALAPPDATA%\RaymanRedemption, jeden plik na slot. Tings, życia i zdrowie. Najpierw zamknij grę.
+Game screen: tings, lives and health
+= Ekran gry: Tings, życia i zdrowie
+Rayman
+= Rayman
 save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
 = save.<n> z %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, zapasy baru z sokami, poziom, doświadczenie, mana, karma i podstawowe statystyki każdej postaci oraz statystyki każdego przedmiotu. Najpierw zamknij grę.
 
