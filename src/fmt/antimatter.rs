@@ -3,8 +3,9 @@
 //! `0` -> `0a`, `+` -> `0b`, `/` -> `0c`, no padding and, for PC version `AAB` and mobile,
 //! a closing `EndOfSavefile`.
 use base64::{engine::general_purpose::STANDARD, Engine};
-use flate2::{bufread::{GzDecoder, ZlibDecoder}, write::{GzEncoder, ZlibEncoder}, Compression};
-use std::io::{Read, Write};
+use flate2::bufread::{GzDecoder, ZlibDecoder};
+use std::io::Read;
+use super::zlib::{gzip, zlib};
 
 const PREFIXES: [&str; 3] = [
     "AntimatterDimensionsSavefileFormat",
@@ -37,16 +38,7 @@ pub fn open(data: &[u8]) -> Option<(u8, String, Vec<u8>)> {
 }
 
 pub fn close(kind: u8, version: &str, plain: &[u8]) -> Result<Vec<u8>, String> {
-    let e = |e: std::io::Error| e.to_string();
-    let raw = if kind == 0 {
-        let mut z = ZlibEncoder::new(Vec::new(), Compression::default());
-        z.write_all(plain).map_err(e)?;
-        z.finish().map_err(e)?
-    } else {
-        let mut z = GzEncoder::new(Vec::new(), Compression::default());
-        z.write_all(plain).map_err(e)?;
-        z.finish().map_err(e)?
-    };
+    let raw = if kind == 0 { zlib(plain, 6) } else { gzip(plain, 6) };
     let b64 = STANDARD.encode(raw).trim_end_matches('=').replace('0', "0a").replace('+', "0b").replace('/', "0c");
     let prefix = PREFIXES.get(kind as usize).ok_or("unknown Antimatter Dimensions platform")?;
     let end = if kind != 0 || version == "AAB" { END } else { "" };

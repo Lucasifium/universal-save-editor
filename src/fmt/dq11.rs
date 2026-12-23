@@ -8,6 +8,8 @@
 //! Layout facts and the key follow turtle-insect/DQ11_NS (GPL-3.0). Item names are in
 //! `dq11_items.rs`.
 
+use super::bytes::u32_at;
+use super::crc32;
 use super::dq11_items::ITEMS;
 use crate::i18n::tx;
 use crate::tree::{esc, int_in, insert_unique, Backend, TreeDoc};
@@ -19,21 +21,6 @@ use std::sync::Arc;
 pub const KIND: &str = "Dragon Quest XI S save";
 const KEY: &[u8; 32] = b"C5VbD9SJxe4FhK7wnWxy_LVSuHfbQjAU";
 const CHARACTER: &[u8] = b"JackFriendGameCharacter\0";
-
-fn crc32(d: &[u8]) -> u32 {
-    let mut c = !0u32;
-    for &b in d {
-        c ^= b as u32;
-        for _ in 0..8 {
-            c = if c & 1 != 0 { (c >> 1) ^ 0xEDB8_8320 } else { c >> 1 };
-        }
-    }
-    !c
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 fn crc_ok(plain: &[u8]) -> bool {
     let n = plain.len();

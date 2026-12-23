@@ -1,8 +1,8 @@
 //! Freedom Force saves (`<name>.dat`): numbered parts in pages of 1 KB. The part
 //! `_CampaignData` holds one record of 822 bytes for each hero, `sCDef`, with the names of the
 //! ten powers, the level bought for each, the character points left to spend and the
-//! experience. Later in the file comes a second set of the same records, which is changed
-//! along with the first. The layout was worked out from public saves.
+//! experience. Later in the file comes a second set of the same records, which is changed along
+//! with the first.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::find_bytes;

@@ -10,8 +10,8 @@
 //!
 //! An edit flips the byte in `Globals.lsf`; when the package is written, `DB_GlobalFlag` is
 //! brought in step: a cleared flag's fact is taken out and a set flag gets a fact (copied from
-//! an existing one, with the new name). Checked on public sample saves: every flag in
-//! `DB_GlobalFlag` is set in the flag map, and no cleared flag is in it.
+//! an existing one, with the new name). Every flag in `DB_GlobalFlag` is set in the flag map,
+//! and no cleared flag is in it.
 
 use super::fields::{Builder, Kind};
 use super::lsf::Lsf;

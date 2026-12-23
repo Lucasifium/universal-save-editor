@@ -242,7 +242,7 @@ impl Changes {
     }
 }
 
-fn root(c: &Content) -> Option<&Value> {
+pub(crate) fn root(c: &Content) -> Option<&Value> {
     match c {
         Content::Json { value, .. } => Some(value),
         Content::Tree(t) => Some(&t.view),
@@ -251,7 +251,7 @@ fn root(c: &Content) -> Option<&Value> {
 }
 
 /// Scalar values of a structured document by pointer (for comparing two saves).
-fn flatten(v: &Value, ptr: &str, out: &mut Vec<(String, Value)>) {
+pub(crate) fn flatten(v: &Value, ptr: &str, out: &mut Vec<(String, Value)>) {
     match v {
         Value::Object(m) => m.iter().for_each(|(k, c)| flatten(c, &crate::tree::child(ptr, k), out)),
         Value::Array(a) => a.iter().enumerate().for_each(|(i, c)| flatten(c, &format!("{ptr}/{i}"), out)),

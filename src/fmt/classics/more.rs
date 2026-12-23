@@ -24,12 +24,12 @@ pub fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
         "ff1" => one((0x2000..=0x8000).contains(&d.len()) && has(d, 0x4FE, &[0x55, 0xAA]) && d[0x4FD] == ff1_sum(d), 0),
         "smk" => {
             // The sum of the cups, then twenty courses with a sum each. A new file is all zeros.
-            let good = d.len() == 0x800 && u16_at(d, 0x7F0) == cup_sum(d) && (0..20).all(|c| u16_at(d, 0x660 + c * 20) == byte_sum(d, 0x662 + c * 20, 0x674 + c * 20));
+            let good = d.len() == 0x800 && le16_or_0(d, 0x7F0) == cup_sum(d) && (0..20).all(|c| le16_or_0(d, 0x660 + c * 20) == byte_sum(d, 0x662 + c * 20, 0x674 + c * 20));
             one(good && d[0x660..0x7F0].iter().any(|b| *b != 0), 0)
         }
         "ps" if (0x1FF0..=0x8000).contains(&d.len()) && d.starts_with(b"PHANTASY STAR") => (0..5).filter(|s| d[0x201 + s] == 1).map(|s| (name(s), s * 0x400)).collect(),
         "spo" if (0x2000..=0x8000).contains(&d.len()) => {
-            let good = (0..8).all(|s| u16_at(d, 0x101 + s * 0x80) == punch_sum(d, s));
+            let good = (0..8).all(|s| le16_or_0(d, 0x101 + s * 0x80) == punch_sum(d, s));
             (0..8).filter(|s| good && d[6 + s] == 1).map(|s| (name(s), s * 0x80)).collect()
         }
         "ys" | "ysj" => {
@@ -44,8 +44,8 @@ pub fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
                 return vec![];
             }
             // Ten copies, written in turn: the one with the highest count is the newest.
-            let good = |i: &usize| has(d, i * 0x320 + 0xC, &crate::fmt::borderlands::crc32(&d[i * 0x320 + 0x10..(i + 1) * 0x320]).to_le_bytes());
-            let copy = (0..10).filter(good).max_by_key(|i| (u32_at(d, i * 0x320 + 0x10), 10 - i));
+            let good = |i: &usize| has(d, i * 0x320 + 0xC, &crate::fmt::crc32(&d[i * 0x320 + 0x10..(i + 1) * 0x320]).to_le_bytes());
+            let copy = (0..10).filter(good).max_by_key(|i| (le32_or_0(d, i * 0x320 + 0x10), 10 - i));
             copy.map_or(vec![], |i| one(true, i * 0x320))
         }
         _ => discs::slots(key, d),
@@ -105,7 +105,7 @@ pub fn value(b: &mut Builder, r: &Row, path: &[&str], at: usize, base: usize, d:
             b.tick(path, at, Kind::U8, 0);
             b.mirror(path, at - 0x1F);
         }
-        "info16" => b.info(path, u16_at(d, at)),
+        "info16" => b.info(path, le16_or_0(d, at)),
         // What is worn has the highest bit, and its stats are already counted in.
         "worn" => {
             let now = r.list.as_ref().and_then(|l| l.name(u64::from(raw & 0x7F)));
@@ -330,7 +330,7 @@ pub fn seal_of(key: &str) -> Option<Checksum> {
             if at.contains(&(copy + 0x1B)) {
                 d[copy + 0x73] = d[copy + 0x1B];
             }
-            let (sonic, blaze) = (u16_at(d, copy + 0x18) == 0x1A, u16_at(d, copy + 0x70) == 0x1C);
+            let (sonic, blaze) = (le16_or_0(d, copy + 0x18) == 0x1A, le16_or_0(d, copy + 0x70) == 0x1C);
             if at.contains(&(copy + 0x18)) {
                 flag(d, copy + 0x16, 3, sonic);
             }
@@ -341,10 +341,10 @@ pub fn seal_of(key: &str) -> Option<Checksum> {
                 let all = d[copy + 0x16] & 0x18 == 0x18 && d[copy + 0x1B] & 0x7F == 0x7F;
                 flag(d, copy + 0x16, 5, all);
             }
-            let sum = crate::fmt::borderlands::crc32(&d[copy + 0x10..copy + 0x320]);
+            let sum = crate::fmt::crc32(&d[copy + 0x10..copy + 0x320]);
             put(d, copy + 0xC, &sum.to_le_bytes());
             // Every save is written twice.
-            if copy + 0x640 <= 0x1F40 && u32_at(d, copy + 0x330) == u32_at(d, copy + 0x10) {
+            if copy + 0x640 <= 0x1F40 && le32_or_0(d, copy + 0x330) == le32_or_0(d, copy + 0x10) {
                 d.copy_within(copy + 0xC..copy + 0x320, copy + 0x32C);
             }
         },
@@ -358,7 +358,7 @@ fn ff1_sum(d: &[u8]) -> u8 {
 }
 
 fn cup_sum(d: &[u8]) -> u16 {
-    u16_at(d, 0x7F2).wrapping_add(u16_at(d, 0x7F4))
+    le16_or_0(d, 0x7F2).wrapping_add(le16_or_0(d, 0x7F4))
 }
 
 fn punch_sum(d: &[u8], slot: usize) -> u16 {

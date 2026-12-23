@@ -14,7 +14,6 @@ pub enum Field {
     Int(i64, i64),
     /// Names with the number each stands for in the file.
     Pick(Arc<Vec<String>>, Arc<Vec<i64>>),
-    Tick,
     Text(usize),
     /// Any value of the same type.
     Same,
@@ -71,8 +70,6 @@ impl Backend for JsonBackend {
             (Field::Int(lo, hi), _) => int_in(v, (*lo).into(), (*hi).into(), "This value").map(|_| ()),
             (Field::Pick(names, _), Value::String(s)) if names.contains(s) => Ok(()),
             (Field::Pick(..), _) => Err("pick one from the list".into()),
-            (Field::Tick, Value::Bool(_)) => Ok(()),
-            (Field::Tick, _) => Err("tick or untick it".into()),
             (Field::Text(max), Value::String(s)) if !s.is_empty() && s.chars().count() <= *max => Ok(()),
             (Field::Text(max), _) => Err(format!("must be 1 to {max} letters")),
             (Field::Same, _) => {

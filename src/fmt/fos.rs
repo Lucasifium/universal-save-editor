@@ -7,11 +7,12 @@
 //! value arrays (experience, karma, the skills' permanent bonuses) and the inventory (bottle caps), and the player's base
 //! form (0x7), which holds S.P.E.C.I.A.L.
 //!
-//! Everything is a fixed-size value changed in place; there is no checksum. Layout facts
-//! from the NVForever project's clean-room save notes (facts only) and xEdit's save
-//! definitions (facts only), checked on real Fallout 3 and New Vegas saves.
+//! Everything is a fixed-size value changed in place; there is no checksum. Layout facts from
+//! the NVForever project's clean-room save notes (facts only) and xEdit's save definitions
+//! (facts only).
 
 use super::bethesda::HeaderText;
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
@@ -48,10 +49,6 @@ pub const SKILLS_FO3: &[(usize, &str)] = &[
 
 pub fn looks(d: &[u8]) -> bool {
     d.starts_with(MAGIC)
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 /// A cursor over the `|`-separated header fields.

@@ -4,6 +4,7 @@
 //! The layout and the achievement ids follow enoy19's ftl-editor and Vhati's FTL Profile Editor
 //! (both GPL-3.0; the code here is new).
 
+use super::ftl::R;
 use crate::tree::{Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -66,36 +67,6 @@ struct Profile {
     /// Where the counters start in `tail`, and each crew record's value.
     counters: usize,
     records: [usize; 5],
-}
-
-struct R<'a> {
-    d: &'a [u8],
-    at: usize,
-}
-
-impl R<'_> {
-    fn i32(&mut self) -> Option<i32> {
-        let v = i32::from_le_bytes(self.d.get(self.at..self.at + 4)?.try_into().ok()?);
-        self.at += 4;
-        Some(v)
-    }
-    fn flag(&mut self) -> Option<bool> {
-        match self.i32()? {
-            0 => Some(false),
-            1 => Some(true),
-            _ => None,
-        }
-    }
-    fn count(&mut self, max: i32) -> Option<usize> {
-        let n = self.i32()?;
-        (0..=max).contains(&n).then_some(n as usize)
-    }
-    fn text(&mut self) -> Option<String> {
-        let n = self.count(256)?;
-        let s = self.d.get(self.at..self.at + n)?;
-        self.at += n;
-        String::from_utf8(s.to_vec()).ok()
-    }
 }
 
 fn read(d: &[u8]) -> Option<(Profile, [String; 5])> {

@@ -42,7 +42,7 @@ fn actraiser_sum(d: &[u8]) -> [u8; 4] {
 fn actraiser_shift(d: &[u8]) -> Option<usize> {
     let fits = |s: &usize| {
         let level = usize::from(d[0x1444 - s]);
-        level == 17 || (1..17).contains(&level) && u16_at(d, 0x144A - s) == next_level(*s == 3, level)
+        level == 17 || (1..17).contains(&level) && le16_or_0(d, 0x144A - s) == next_level(*s == 3, level)
     };
     let mut good = [0, 2, 3].into_iter().filter(fits);
     good.next().filter(|_| good.next().is_none())
@@ -187,7 +187,7 @@ pub fn value(b: &mut Builder, r: &Row, path: &[&str], at: usize, d: &[u8]) -> bo
 }
 
 fn big(d: &[u8], at: usize) -> u32 {
-    u32_at(d, at).swap_bytes()
+    le32_or_0(d, at).swap_bytes()
 }
 
 /// Writes what isn't a plain number (see `value`).

@@ -4,6 +4,7 @@
 //! menu, and one at its end for everything before it. Bytes go in at the top of the register,
 //! which starts at 0 and isn't inverted.
 
+use super::bytes::{le16_or_0, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use super::crc32_msb;
 use crate::i18n::tx;
@@ -29,7 +30,6 @@ const ASHLEY: usize = 0x3a;
 const ITEMS: usize = 0x3524;
 const ITEM: usize = 12;
 const PLACES: usize = 384;
-const NO_ITEM: u16 = 0xffff;
 
 const MOST_PESETAS: i64 = 9_999_999;
 const MOST_HEALTH: i64 = 2400;
@@ -47,14 +47,6 @@ const AMMO: [(u16, &str, i64); 9] = [
     (114, tx("Arrows"), 20),
 ];
 
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    d.get(at..at + 2).map_or(0, |b| u16::from_le_bytes([b[0], b[1]]))
-}
-
-fn le32(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
 fn slot_at(n: usize) -> usize {
     FIRST + n * SLOT
 }
@@ -67,7 +59,7 @@ fn sums(d: &[u8], at: usize) -> [(usize, u32); 2] {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE && le32(d, 0) == Some(COMMON as u32) && (1..=SLOTS).all(|n| le32(d, 4 * n) == Some(SLOT as u32))
+    d.len() == SIZE && u32_at(d, 0) == Some(COMMON as u32) && (1..=SLOTS).all(|n| u32_at(d, 4 * n) == Some(SLOT as u32))
 }
 
 fn seal(d: &mut Vec<u8>) {
@@ -81,7 +73,7 @@ fn seal(d: &mut Vec<u8>) {
 /// Where the stacks of an item are, and how many each holds.
 fn stacks(d: &[u8], slot: usize, id: u16) -> Vec<(usize, i64)> {
     let places = (0..PLACES).map(|n| slot + ITEMS + n * ITEM);
-    places.filter(|at| u16_at(d, *at) == id).map(|at| (at + 2, u16_at(d, at + 2).into())).collect()
+    places.filter(|at| le16_or_0(d, *at) == id).map(|at| (at + 2, le16_or_0(d, at + 2).into())).collect()
 }
 
 /// Spreads the new number of rounds over the stacks there are, at least one in each.
@@ -116,16 +108,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if d[at..at + SLOT].iter().all(|x| *x == 0) {
             continue;
         }
-        if sums(d, at).iter().any(|(at, sum)| le32(d, *at) != Some(*sum)) {
+        if sums(d, at).iter().any(|(at, sum)| u32_at(d, *at) != Some(*sum)) {
             return Err(format!("The checksum of slot {} doesn't match, so the save may be damaged.", n + 1));
         }
-        let seconds = le32(d, at + SECONDS).unwrap_or(0);
+        let seconds = u32_at(d, at + SECONDS).unwrap_or(0);
         b.info(&["Slots", slot, tx("Play time")], format!("{}:{:02}:{:02}", seconds / 3600, seconds / 60 % 60, seconds % 60));
         b.ranged(&["Slots", slot, tx("Pesetas")], at + PESETAS, Kind::I32, 0, MOST_PESETAS);
-        let most = i64::from(u16_at(d, at + HEALTH + 2));
+        let most = i64::from(le16_or_0(d, at + HEALTH + 2));
         b.ranged(&["Slots", slot, tx("Health")], at + HEALTH, Kind::I16, 1, most);
         b.ranged(&["Slots", slot, tx("Highest health")], at + HEALTH + 2, Kind::I16, most, MOST_HEALTH.max(most));
-        let ashley = i64::from(u16_at(d, at + ASHLEY + 2));
+        let ashley = i64::from(le16_or_0(d, at + ASHLEY + 2));
         if ashley > 0 {
             b.ranged(&["Slots", slot, tx("Ashley's health")], at + ASHLEY, Kind::I16, 1, ashley);
         }
@@ -143,6 +135,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    const NO_ITEM: u16 = 0xffff;
 
     fn put(d: &mut [u8], at: usize, v: u16) {
         d[at..at + 2].copy_from_slice(&v.to_le_bytes());

@@ -5,6 +5,7 @@
 //! The segment container and the order of the record follow ShikenNuggets/ArkhamSaveParser (MIT; see
 //! THIRD_PARTY_NOTICES.md). Segment boundaries stay where they are; every segment is compressed again.
 
+use super::bytes::u32_be_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -19,25 +20,21 @@ struct Seg {
     unc: usize,
 }
 
-fn be(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_be_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
 /// The segments and the decompressed record.
 fn unpack(d: &[u8]) -> Option<(Vec<Seg>, Vec<u8>)> {
-    if d.len() < 80 || be(d, 0)? != 3 || be(d, 4)? != 1 || be(d, 20)? != 4 || d[40..44] != TAG {
+    if d.len() < 80 || u32_be_at(d, 0)? != 3 || u32_be_at(d, 4)? != 1 || u32_be_at(d, 20)? != 4 || d[40..44] != TAG {
         return None;
     }
     let (mut segs, mut rec, mut p) = (vec![], vec![], 40);
     while d.get(p..p + 4) == Some(&TAG[..]) {
-        let (comp, unc) = (be(d, p + 8)? as usize, be(d, p + 12)? as usize);
+        let (comp, unc) = (u32_be_at(d, p + 8)? as usize, u32_be_at(d, p + 12)? as usize);
         let n = unc.div_ceil(BLOCK);
-        if be(d, p + 4)? as usize != BLOCK || n == 0 || segs.len() > 8 {
+        if u32_be_at(d, p + 4)? as usize != BLOCK || n == 0 || segs.len() > 8 {
             return None;
         }
         let mut at = p + 16 + 8 * n;
         for i in 0..n {
-            let (bc, bu) = (be(d, p + 16 + 8 * i)? as usize, be(d, p + 20 + 8 * i)? as usize);
+            let (bc, bu) = (u32_be_at(d, p + 16 + 8 * i)? as usize, u32_be_at(d, p + 20 + 8 * i)? as usize);
             let data = d.get(at..at.checked_add(bc)?)?;
             let out = super::lzo1x::decompress(data, bu)?;
             rec.extend(out);
@@ -63,7 +60,7 @@ impl Rd<'_> {
         Some(())
     }
     fn u(&mut self) -> Option<u32> {
-        let v = be(self.d, self.p)?;
+        let v = u32_be_at(self.d, self.p)?;
         self.p += 4;
         Some(v)
     }
@@ -187,7 +184,7 @@ fn repack(outer: &[u8], inner: &[u8]) -> Option<Vec<u8>> {
     let parts = |sizes: &[usize]| [(12, sizes.first().copied()), (16, sizes.get(1).copied()), (24, Some(sizes.iter().skip(2).sum::<usize>()))];
     let old: Vec<usize> = segs.iter().map(|s| s.len).collect();
     for ((at, was), (_, now)) in parts(&old).into_iter().zip(parts(&sizes)) {
-        if was.map(|n| n as u32) == be(&out, at) {
+        if was.map(|n| n as u32) == u32_be_at(&out, at) {
             out[at..at + 4].copy_from_slice(&(now? as u32).to_be_bytes());
         }
     }
@@ -259,7 +256,7 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view);
         let sizes: Vec<usize> = unpack(&out).unwrap().0.iter().map(|s| s.len).collect();
-        assert_eq!([be(&out, 12), be(&out, 16), be(&out, 24)].map(|n| n.unwrap() as usize), [sizes[0], sizes[1], sizes[2..].iter().sum()]);
+        assert_eq!([u32_be_at(&out, 12), u32_be_at(&out, 16), u32_be_at(&out, 24)].map(|n| n.unwrap() as usize), [sizes[0], sizes[1], sizes[2..].iter().sum()]);
         crate::edit_fuzz::edits_hold("Save0.sgd", &d, 30);
     }
 

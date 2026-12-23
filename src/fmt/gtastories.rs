@@ -2,8 +2,8 @@
 //! (`SIMP`, `SRPT`, `GRGE`, `PLYR`, `STAT`), each `[4-letter name][u32 size][data]`, then leftovers of
 //! memory up to a fixed file size. The last four bytes are the sum of every byte before them.
 //!
-//! Where the money, rewards and statistics sit comes from public notes on the Liberty City Stories
-//! format (facts), checked on public saves of both games. The weapons held are not in these blocks.
+//! Where the money, rewards and statistics sit comes from public notes on the Liberty City
+//! Stories format (facts). The weapons held are not in these blocks.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;

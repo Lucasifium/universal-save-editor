@@ -9,6 +9,7 @@
 //! Numbers are changed in the JSON text; the lengths in front of it follow, and a companion's
 //! slot keeps its size. Everything else is written back byte for byte.
 
+use super::bytes::size_at;
 use super::wasteland3::{lzf_compress, lzf_inflate};
 use crate::tree::{esc, int_in, unique_key, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
@@ -53,16 +54,12 @@ pub fn pack(original: &[u8], data: &[u8]) -> Result<Vec<u8>, String> {
 
 // ------------------------------------------------------------------ blocks
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// Start and end of each block's data; `None` when they don't end exactly at the end of `d`.
 fn blocks(d: &[u8]) -> Option<Vec<(usize, usize)>> {
     let mut at = 0;
     let mut out = vec![];
     while at < d.len() {
-        let end = (at + 4).checked_add(u32_at(d, at)?)?;
+        let end = (at + 4).checked_add(size_at(d, at)?)?;
         if end > d.len() || out.len() == 64 {
             return None;
         }
@@ -258,7 +255,7 @@ impl Backend for Backing {
         }
         for (home, by) in self.homes.iter().zip(grown).filter(|(_, by)| *by != 0) {
             let mut size = |at: usize| -> Result<(), String> {
-                let n = u32_at(d, at).and_then(|n| n.checked_add_signed(by)).and_then(|n| u32::try_from(n).ok()).ok_or("the save's lengths don't add up")?;
+                let n = size_at(d, at).and_then(|n| n.checked_add_signed(by)).and_then(|n| u32::try_from(n).ok()).ok_or("the save's lengths don't add up")?;
                 p.add(at, at + 4, n.to_le_bytes().to_vec());
                 Ok(())
             };
@@ -422,7 +419,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
     let mut away = Map::new();
     let (first, last) = blocks[2];
-    let count = u32_at(d, first).unwrap_or(0);
+    let count = size_at(d, first).unwrap_or(0);
     // The block has room for every companion in the game; the count is of those met.
     if count.checked_mul(SLOT).is_some_and(|n| n <= (last - first).saturating_sub(4)) {
         for i in 0..count {
@@ -453,10 +450,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 /// A companion's slot: the offset of the JSON's length, and the JSON's start and end.
 fn slot(d: &[u8], start: usize) -> Option<(usize, usize, usize)> {
-    let used = u32_at(d, start)?;
-    let id = u32_at(d, start + 4)?;
+    let used = size_at(d, start)?;
+    let id = size_at(d, start + 4)?;
     let len_at = (start + 8).checked_add(id)?;
-    let end = (len_at + 4).checked_add(u32_at(d, len_at)?)?;
+    let end = (len_at + 4).checked_add(size_at(d, len_at)?)?;
     (used <= SLOT && end == start + used).then_some((len_at, len_at + 4, end))
 }
 

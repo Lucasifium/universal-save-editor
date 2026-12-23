@@ -4,6 +4,7 @@
 //! The section table and the field positions follow AdmiralCurtiss/HyoutaTools (MIT; see THIRD_PARTY_NOTICES.md),
 //! including the 3072 item counts (u32 each) at 0x38 in `PARTY_DATA`, indexed by item id.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -12,20 +13,16 @@ const SIZE: usize = 838_872;
 const BASE: usize = 0x228;
 const NAMES: [&str; 9] = ["Yuri", "Estelle", "Karol", "Rita", "Raven", "Judith", "Repede", "Flynn", "Patty"];
 
-fn le(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 /// (name, offset in the file, size) of every section.
 fn sections(d: &[u8]) -> Option<Vec<(String, usize, usize)>> {
     if d.len() != SIZE || &d[BASE..BASE + 8] != b"TO8SAVE\0" {
         return None;
     }
-    let (meta, count, data, strs) = (le(d, BASE + 0x20)?, le(d, BASE + 0x24)?, le(d, BASE + 0x28)?, le(d, BASE + 0x2c)?);
+    let (meta, count, data, strs) = (size_at(d, BASE + 0x20)?, size_at(d, BASE + 0x24)?, size_at(d, BASE + 0x28)?, size_at(d, BASE + 0x2c)?);
     let mut v = vec![];
     for i in 0..count.min(64) {
         let h = BASE + meta + i * 0x20;
-        let (name_at, off, size) = (BASE + strs + le(d, h)?, BASE + data + le(d, h + 4)?, le(d, h + 8)?);
+        let (name_at, off, size) = (BASE + strs + size_at(d, h)?, BASE + data + size_at(d, h + 4)?, size_at(d, h + 8)?);
         let end = d.get(name_at..)?.iter().position(|&c| c == 0)? + name_at;
         v.push((String::from_utf8_lossy(&d[name_at..end]).into_owned(), off, size));
     }

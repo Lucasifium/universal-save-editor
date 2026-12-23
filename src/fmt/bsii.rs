@@ -8,9 +8,9 @@
 //! and layout as the text form (`fmt::sii`), so one screen serves both, and edits are
 //! written in place.
 //!
-//! Layout checked against public saves of versions 2 and 3; the value types come from
-//! public notes on SII_Decrypt (facts only).
+//! The value types come from public notes on SII_Decrypt (facts only).
 
+use super::bytes::ReadBytes;
 use super::trucks::{self, Entry, Place};
 use crate::tree::{child, f32_value, int_in, round_f32, unique_key, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
@@ -105,24 +105,13 @@ struct Reader<'a> {
     at: usize,
 }
 
+impl<'a> ReadBytes<'a> for Reader<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.at)
+    }
+}
+
 impl<'a> Reader<'a> {
-    fn take(&mut self, n: usize) -> Option<&'a [u8]> {
-        let b = self.d.get(self.at..self.at.checked_add(n)?)?;
-        self.at += n;
-        Some(b)
-    }
-    fn u8(&mut self) -> Option<u8> {
-        Some(self.take(1)?[0])
-    }
-    fn u32(&mut self) -> Option<u32> {
-        Some(u32::from_le_bytes(self.take(4)?.try_into().ok()?))
-    }
-    fn u64(&mut self) -> Option<u64> {
-        Some(u64::from_le_bytes(self.take(8)?.try_into().ok()?))
-    }
-    fn f32(&mut self) -> Option<f32> {
-        self.u32().map(f32::from_bits)
-    }
     fn text(&mut self) -> Option<&'a [u8]> {
         let n = self.u32()? as usize;
         self.take(n)

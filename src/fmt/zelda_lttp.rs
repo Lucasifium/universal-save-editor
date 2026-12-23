@@ -4,7 +4,7 @@
 //! 16-bit word that makes the little-endian word sum of the slot 0x5a5a.
 //!
 //! Offsets follow the MIT-licensed save editor in RyudoSynbios/game-tools-collection (see
-//! THIRD_PARTY_NOTICES.md) and are checked on a public save's sum.
+//! THIRD_PARTY_NOTICES.md).
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

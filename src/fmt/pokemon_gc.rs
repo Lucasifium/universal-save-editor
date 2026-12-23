@@ -4,6 +4,7 @@
 //! scrambled with numbers it carries itself, and holds Pokémon as plain records with their stats
 //! worked out. Layouts after PKHeX (GPL-3.0, see THIRD_PARTY_NOTICES.md).
 
+use super::bytes::{be16_or_0, be32_or_0};
 use super::fields::{Builder, Checksum, Choices, Kind};
 use super::pokemon3::{calc_stats, exp_for, tables, NATURES};
 use crate::i18n::{tr, trf, tx};
@@ -168,14 +169,6 @@ fn item_name(g: &Game, id: usize) -> String {
 
 // ---------------------------------------------------------------- bytes
 
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    d.get(at..at + 2).map_or(0, |b| u16::from_be_bytes([b[0], b[1]]))
-}
-
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    d.get(at..at + 4).map_or(0, |b| u32::from_be_bytes([b[0], b[1], b[2], b[3]]))
-}
-
 fn put16(d: &mut [u8], at: usize, v: u16) {
     d[at..at + 2].copy_from_slice(&v.to_be_bytes());
 }
@@ -185,7 +178,7 @@ fn put32(d: &mut [u8], at: usize, v: u32) {
 }
 
 fn text(d: &[u8], at: usize, chars: usize) -> String {
-    let units: Vec<u16> = (0..chars).map(|i| u16_at(d, at + i * 2)).take_while(|&u| u != 0).collect();
+    let units: Vec<u16> = (0..chars).map(|i| be16_or_0(d, at + i * 2)).take_while(|&u| u != 0).collect();
     String::from_utf16_lossy(&units)
 }
 
@@ -193,10 +186,10 @@ fn text(d: &[u8], at: usize, chars: usize) -> String {
 
 /// XD: every number has one of four rolling numbers added to it.
 fn roll(d: &mut [u8], open: bool) {
-    let mut keys: [u16; 4] = std::array::from_fn(|i| u16_at(d, 8 + i * 2));
+    let mut keys: [u16; 4] = std::array::from_fn(|i| be16_or_0(d, 8 + i * 2));
     for group in d[0x10..0x27FD8].chunks_exact_mut(8) {
         for (i, key) in keys.iter().enumerate() {
-            let v = u16_at(group, i * 2);
+            let v = be16_or_0(group, i * 2);
             put16(group, i * 2, if open { v.wrapping_sub(*key) } else { v.wrapping_add(*key) });
         }
         let k = [keys[0].wrapping_add(0x43), keys[1].wrapping_add(0x29), keys[2].wrapping_add(0x17), keys[3].wrapping_add(0x13)];
@@ -236,8 +229,8 @@ fn colosseum_sums(d: &[u8]) -> ([u8; SHA], u32) {
     let mut body = d[..d.len() - 2 * SHA].to_vec();
     put32(&mut body, 0xC, 0);
     let hash: [u8; SHA] = Sha1::digest(&body).into();
-    let words = (0..6).fold(0u32, |a, i| a.wrapping_sub(u32_at(&body, i * 4)));
-    let sum = [0, 4].iter().fold(words, |a, &i| a.wrapping_sub(u32_at(&body, 0x18 + i) ^ !u32_at(&hash, i)));
+    let words = (0..6).fold(0u32, |a, i| a.wrapping_sub(be32_or_0(&body, i * 4)));
+    let sum = [0, 4].iter().fold(words, |a, &i| a.wrapping_sub(be32_or_0(&body, 0x18 + i) ^ !be32_or_0(&hash, i)));
     (hash, sum)
 }
 
@@ -246,7 +239,7 @@ fn whole(d: &[u8]) -> bool {
         d[0x10..0x20] == xd_sums(d)
     } else {
         let (hash, sum) = colosseum_sums(d);
-        d[d.len() - SHA..] == hash && u32_at(d, 0xC) == sum
+        d[d.len() - SHA..] == hash && be32_or_0(d, 0xC) == sum
     }
 }
 
@@ -275,7 +268,7 @@ fn newest(d: &[u8]) -> Option<(&'static Game, usize, Vec<u8>)> {
     // Bare, `.gci`, `.sav` and `.gcs`: they differ in the header in front.
     let (g, head) = GAMES.iter().find_map(|g| Some((g, [0, 0x40, 0xC0, 0x150].into_iter().find(|h| h + g.size == d.len())?)))?;
     let mut starts: Vec<usize> = (0..g.slots).map(|i| head + FIRST + i * g.slot).collect();
-    starts.sort_by_key(|&at| std::cmp::Reverse(u32_at(d, at + 4) as i32));
+    starts.sort_by_key(|&at| std::cmp::Reverse(be32_or_0(d, at + 4) as i32));
     starts.into_iter().find_map(|at| {
         let mut save = d[at..at + g.slot].to_vec();
         scramble(&mut save, true);
@@ -311,8 +304,8 @@ fn places(g: &Game, d: &[u8]) -> Option<Places> {
         return Some(Places { trainer: 0x78, money: 0xAFC, party: 0xA8, boxes: 0xB90, bag: 0x7F8, shadows: None });
     }
     // The save lists where its parts start, as two halves in the wrong order.
-    let part = |i: usize| (usize::from(u16_at(d, 0x40 + i * 4)) | usize::from(u16_at(d, 0x42 + i * 4)) << 16).min(g.slot) + 0xA8;
-    let length = usize::from(u16_at(d, 0x20 + 7 * 2));
+    let part = |i: usize| (usize::from(be16_or_0(d, 0x40 + i * 4)) | usize::from(be16_or_0(d, 0x42 + i * 4)) << 16).min(g.slot) + 0xA8;
+    let length = usize::from(be16_or_0(d, 0x20 + 7 * 2));
     let step = if length == 0x1E00 { 60 } else { 72 };
     let p = Places { trainer: part(1), money: part(1) + 0x8E4, party: part(1) + 0x30, boxes: part(2), bag: part(1) + 0x4C8, shadows: Some((part(7), step, length / step)) };
     let ends = [p.money + 8, p.boxes + g.boxes * box_size(g), part(7) + length];
@@ -327,7 +320,7 @@ fn box_size(g: &Game) -> usize {
 /// The entry in XD's table that a Pokémon points to.
 fn shadow_entry(g: &Game, p: &Places, d: &[u8], at: usize) -> Option<usize> {
     let (from, step, count) = p.shadows?;
-    let id = usize::from(u16_at(d, at + g.mon.shadow));
+    let id = usize::from(be16_or_0(d, at + g.mon.shadow));
     (id > 0 && id < count).then_some(from + id * step)
 }
 
@@ -336,7 +329,7 @@ fn gauge(g: &Game, p: &Places, d: &[u8], at: usize) -> Option<usize> {
     if p.shadows.is_some() {
         return shadow_entry(g, p, d, at).filter(|&e| d[e] >> 7 == 0).map(|e| e + 0x24);
     }
-    (u16_at(d, at + g.mon.shadow) != 0 && u32_at(d, at + 0xDC) as i32 != PURIFIED).then_some(at + 0xDC)
+    (be16_or_0(d, at + g.mon.shadow) != 0 && be32_or_0(d, at + 0xDC) as i32 != PURIFIED).then_some(at + 0xDC)
 }
 
 // ---------------------------------------------------------------- reading
@@ -367,18 +360,18 @@ fn lists() -> &'static Lists {
 
 fn mon(b: &mut Builder, g: &Game, p: &Places, d: &[u8], at: usize, key: &str) {
     let (m, t, l) = (&g.mon, tables(), lists());
-    let species = usize::from(u16_at(d, at));
+    let species = usize::from(be16_or_0(d, at));
     let Some(base) = t.base.get(species).copied().flatten() else { return };
     let row = |k: &'static str| ["Pokémon", key, k];
     b.info(&row("Nickname"), text(d, at + m.nickname, 10));
     b.info(&row("Species"), t.species.get(species).cloned().unwrap_or_default());
-    b.info(&row("Nature"), NATURES[(u32_at(d, at + m.personality) % 25) as usize]);
+    b.info(&row("Nature"), NATURES[(be32_or_0(d, at + m.personality) % 25) as usize]);
     let level = i64::from(d[at + m.level]);
     let gauge = gauge(g, p, d, at);
     if let Some(at) = gauge {
         // A Shadow Pokémon doesn't grow or learn until it is purified.
         b.info(&row("Level"), level);
-        let left = i64::from(u32_at(d, at) as i32);
+        let left = i64::from(be32_or_0(d, at) as i32);
         if left > 0 {
             b.ranged(&row("Heart gauge"), at, Kind::I32, 0, left);
         } else {
@@ -389,13 +382,13 @@ fn mon(b: &mut Builder, g: &Game, p: &Places, d: &[u8], at: usize, key: &str) {
     }
     b.ranged(&row("Friendship"), at + m.friendship, Kind::U16, 0, 255);
     if b.pick_from(&row("Held item"), at + m.held, Kind::U16, &l.held).is_none() {
-        b.info(&row("Held item"), item_name(g, u16_at(d, at + m.held).into()));
+        b.info(&row("Held item"), item_name(g, be16_or_0(d, at + m.held).into()));
     }
     for i in 0..4 {
-        let id = usize::from(u16_at(d, at + m.moves + i * 4));
+        let id = usize::from(be16_or_0(d, at + m.moves + i * 4));
         let name = if id == 0 { NONE.to_string() } else { t.moves.get(id).cloned().unwrap_or_else(|| tx("Shadow move").into()) };
         let path = ["Pokémon", key, "Moves", ["Move 1", "Move 2", "Move 3", "Move 4"][i]];
-        let next = id == 0 && (i == 0 || u16_at(d, at + m.moves + i * 4 - 4) != 0);
+        let next = id == 0 && (i == 0 || be16_or_0(d, at + m.moves + i * 4 - 4) != 0);
         let list = if next { &l.more_moves } else { &l.moves };
         if gauge.is_some() || !list.has(id as u64) {
             b.info(&path, name);
@@ -404,7 +397,7 @@ fn mon(b: &mut Builder, g: &Game, p: &Places, d: &[u8], at: usize, key: &str) {
         }
     }
     for (i, stat) in STATS.into_iter().enumerate() {
-        let (iv, ev) = (d[at + m.ivs + (i + 1) * m.iv_step - 1], u16_at(d, at + m.evs + i * 2));
+        let (iv, ev) = (d[at + m.ivs + (i + 1) * m.iv_step - 1], be16_or_0(d, at + m.evs + i * 2));
         let (ivs, evs) = (["Pokémon", key, "IVs", stat], ["Pokémon", key, "EVs", stat]);
         if gauge.is_some() || iv > 31 || ev > 255 {
             b.info(&ivs, iv);
@@ -418,7 +411,7 @@ fn mon(b: &mut Builder, g: &Game, p: &Places, d: &[u8], at: usize, key: &str) {
 
 /// The used slots of a pocket: item and count.
 fn stacks(p: &Pocket, bag: usize, d: &[u8]) -> Vec<(usize, i64)> {
-    (0..p.slots).map(|i| bag + p.at + i * 4).map(|at| (u16_at(d, at).into(), u16_at(d, at + 2).into())).filter(|s: &(usize, i64)| s.0 != 0).collect()
+    (0..p.slots).map(|i| bag + p.at + i * 4).map(|at| (be16_or_0(d, at).into(), be16_or_0(d, at + 2).into())).filter(|s: &(usize, i64)| s.0 != 0).collect()
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -432,7 +425,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.big_endian = true;
     b.info(&["Trainer", "Name"], text(&save, p.trainer, 10));
     for (name, at) in [("Money", p.money), ("Poké Coupons", p.money + 4)] {
-        b.ranged(&["Trainer", name], at, Kind::U32, 0, MAX_MONEY.max(u32_at(&save, at).into()));
+        b.ranged(&["Trainer", name], at, Kind::U32, 0, MAX_MONEY.max(be32_or_0(&save, at).into()));
     }
     for i in 0..6 {
         mon(&mut b, g, &p, &save, p.party + i * g.mon.size, &format!("Party {}", i + 1));
@@ -482,7 +475,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
                 let iv = number()?.min(31) as u8;
                 d[at + m.ivs + (i + 1) * m.iv_step - 1] = iv;
                 // XD keeps a second copy for a Pokémon that was a Shadow one.
-                if let Some(entry) = shadow_entry(g, &p, d, at).filter(|&e| u32_at(d, e + 0x1C) == u32_at(d, at + m.personality)) {
+                if let Some(entry) = shadow_entry(g, &p, d, at).filter(|&e| be32_or_0(d, e + 0x1C) == be32_or_0(d, at + m.personality)) {
                     d[entry + 0xB + i] = iv;
                 }
                 changed.insert(at);
@@ -503,7 +496,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
         }
     }
     for &at in &trained {
-        if (0..6).map(|i| u32::from(u16_at(d, at + m.evs + i * 2))).sum::<u32>() > 510 {
+        if (0..6).map(|i| u32::from(be16_or_0(d, at + m.evs + i * 2))).sum::<u32>() > 510 {
             return Err(trf("{0}: all EVs together can be at most 510", &[&text(d, at + m.nickname, 10)]));
         }
     }
@@ -540,11 +533,11 @@ fn restat(d: &mut [u8], m: &Mon, at: usize) {
     let (mut ivs, mut evs) = ([0; 6], [0; 6]);
     for (i, &gba) in GBA_ORDER.iter().enumerate() {
         ivs[gba] = d[at + m.ivs + (i + 1) * m.iv_step - 1].into();
-        evs[gba] = u16_at(d, at + m.evs + i * 2).into();
+        evs[gba] = be16_or_0(d, at + m.evs + i * 2).into();
     }
-    let nature = (u32_at(d, at + m.personality) % 25) as usize;
-    let Some(stats) = calc_stats(u16_at(d, at).into(), ivs, evs, d[at + m.level].into(), nature) else { return };
-    let (full, now) = (u16_at(d, at + m.stats), u16_at(d, at + m.health));
+    let nature = (be32_or_0(d, at + m.personality) % 25) as usize;
+    let Some(stats) = calc_stats(be16_or_0(d, at).into(), ivs, evs, d[at + m.level].into(), nature) else { return };
+    let (full, now) = (be16_or_0(d, at + m.stats), be16_or_0(d, at + m.health));
     for (i, &gba) in GBA_ORDER.iter().enumerate() {
         put16(d, at + m.stats + i * 2, stats[gba] as u16);
     }
@@ -661,9 +654,9 @@ mod tests {
             let (_, _, d) = newest(&out).unwrap();
             let p = places(g, &d).unwrap();
             // Bulbasaur: base HP 45 and Speed 45 at level 50.
-            assert_eq!(u16_at(&d, p.party + g.mon.stats), (90 + 63) / 2 + 60);
-            assert_eq!(u16_at(&d, p.party + g.mon.stats + 10), (90 + 31) / 2 + 5);
-            assert_eq!(u32_at(&d, p.party + g.mon.experience), 117_360);
+            assert_eq!(be16_or_0(&d, p.party + g.mon.stats), (90 + 63) / 2 + 60);
+            assert_eq!(be16_or_0(&d, p.party + g.mon.stats + 10), (90 + 31) / 2 + 5);
+            assert_eq!(be32_or_0(&d, p.party + g.mon.experience), 117_360);
             for i in 0..3 {
                 doc.set(&format!("/Pokémon/Party 1/EVs/{}", STATS[i]), 200.into()).unwrap();
             }

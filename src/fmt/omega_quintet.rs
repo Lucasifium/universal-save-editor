@@ -1,6 +1,7 @@
 //! Omega Quintet (`OmegaQuintet<NN>.SAV`): a sum of every number after it, then the size and plain
 //! numbers at fixed places. The bag is a row of records with the item's id and how many there are.
 
+use super::bytes::le32_or_0;
 use super::fields::{Builder, Checksum, Kind};
 use super::omega_quintet_items::{EQUIPMENT, ITEMS, MATERIALS, WEAPONS};
 use crate::tree::TreeDoc;
@@ -23,16 +24,12 @@ const EXPERIENCE: usize = 0x54;
 const HP: usize = 0x58;
 const SP: usize = 0x5C;
 
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    d.get(at..at + 4).map_or(0, |b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
-}
-
 fn sum(d: &[u8]) -> u32 {
     d[4..].chunks_exact(4).fold(0, |n, b| n.wrapping_add(u32::from_le_bytes([b[0], b[1], b[2], b[3]])))
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == LEN && u32_at(d, 4) == 1 && u32_at(d, 8) as usize == LEN - 4 && u32_at(d, 0) == sum(d)
+    d.len() == LEN && le32_or_0(d, 4) == 1 && le32_or_0(d, 8) as usize == LEN - 4 && le32_or_0(d, 0) == sum(d)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -44,7 +41,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, who) in NAMES.iter().enumerate() {
         let at = PEOPLE + i * PERSON;
         let named = d[at + NAME..].starts_with(who.as_bytes()) && d[at + NAME + who.len()] == 0;
-        if !named || u32_at(d, at + LEVEL) == 0 {
+        if !named || le32_or_0(d, at + LEVEL) == 0 {
             continue;
         }
         b.ranged(&["Characters", who, "Level"], at + LEVEL, Kind::U32, 1, 999);
@@ -53,8 +50,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Characters", who, "SP"], at + SP, Kind::U32, 0, 99_999);
     }
     let mut seen = HashSet::new();
-    for at in (0..MOST_ENTRIES).map(|i| BAG + i * ENTRY).take_while(|at| u32_at(d, *at) != 0) {
-        let (count, id) = (u32_at(d, at + 4), u32_at(d, at + 12));
+    for at in (0..MOST_ENTRIES).map(|i| BAG + i * ENTRY).take_while(|at| le32_or_0(d, *at) != 0) {
+        let (count, id) = (le32_or_0(d, at + 4), le32_or_0(d, at + 12));
         let find = |list: &'static [(u32, &'static str, i64)]| list.iter().find(|x| x.0 == id);
         let kinds = [("Items", find(&ITEMS)), ("Materials", find(&MATERIALS)), ("Weapons", find(&WEAPONS)), ("Equipment", find(&EQUIPMENT))];
         let Some((group, (_, name, most))) = kinds.iter().find_map(|(group, found)| found.map(|x| (*group, x))) else { continue };
@@ -112,7 +109,7 @@ mod tests {
         doc.set("/Characters/Otoha/Level", 999.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));
-        assert_eq!(u32_at(&out, BAG + 4), 99);
+        assert_eq!(le32_or_0(&out, BAG + 4), 99);
         assert_eq!(parse(&out).unwrap().view.pointer("/Party/Money").unwrap(), 99_999);
     }
 

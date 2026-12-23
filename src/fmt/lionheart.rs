@@ -2,6 +2,7 @@
 //! zlib behind nine bytes: a 1, the packed size and the unpacked size. An attribute or a skill is
 //! written with its lowest and highest value next to it.
 
+use super::bytes::size_at;
 use super::text_values::{between, TextValues};
 use crate::tree::TreeDoc;
 use std::io::{Read, Write};
@@ -18,15 +19,11 @@ const ATTRIBUTES: [(&str, &str); 7] = [("Strength", "ST"), ("Perception", "PE"),
 const BRANCHES: [(&str, &str); 5] =
     [("Fighting", "Fighting"), ("Thieving", "Thieving"), ("Divine magic", "Magic Divine"), ("Thought magic", "Magic Thought"), ("Tribal magic", "Magic Tribal")];
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
-    if d.first() != Some(&1) || u32_at(d, 1)?.checked_add(HEAD) != Some(d.len()) {
+    if d.first() != Some(&1) || size_at(d, 1)?.checked_add(HEAD) != Some(d.len()) {
         return None;
     }
-    let size = u32_at(d, 5).filter(|n| *n <= BIGGEST)?;
+    let size = size_at(d, 5).filter(|n| *n <= BIGGEST)?;
     let mut out = vec![];
     flate2::read::ZlibDecoder::new(&d[HEAD..]).take(size as u64 + 1).read_to_end(&mut out).ok()?;
     (out.len() == size && out.starts_with(START)).then_some(out)

@@ -6,6 +6,7 @@
 //! lies between them grows with the game, so every value here is read next to an id.
 //! Values keep their size, and nothing else in the zip repeats them.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -31,10 +32,6 @@ const ATTRIBUTES: [&str; 6] = ["Dexterity", "Might", "Resolve", "Intellect", "Pe
 /// Level 20, the last one, starts here.
 const MOST_EXPERIENCE: i64 = 190_000;
 const MOST_MONEY: i64 = 99_999_999;
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 fn finds<'a>(d: &'a [u8], id: &'a [u8]) -> impl Iterator<Item = usize> + 'a {
     memchr::memmem::find_iter(d, id)

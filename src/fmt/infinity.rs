@@ -5,10 +5,10 @@
 //! name, …, value at +0x28).
 //!
 //! The creature holds experience (0x18), hit points (0x24 / 0x26), levels (0x234–0x236),
-//! abilities (0x238–0x23E), race / class (0x272 / 0x273), alignment (0x27B) and its item
-//! table (offset / count at 0x2BC / 0x2C0, 0x14 bytes per item: resref, …, three u16
-//! charges). Layouts per IESDP (facts only), checked on sample BG:EE and BG2:EE saves.
-//! Everything here is a fixed-size value, edited in place; no checksum.
+//! abilities (0x238–0x23E), race / class (0x272 / 0x273), alignment (0x27B) and its item table
+//! (offset / count at 0x2BC / 0x2C0, 0x14 bytes per item: resref, …, three u16 charges).
+//! Layouts per IESDP (facts only). Everything here is a fixed-size value, edited in place; no
+//! checksum.
 //!
 //! The original editions use the same header fields, NPC structs and variables:
 //! - Baldur's Gate II with Throne of Bhaal writes `GAMEV2.1` (the `GAMEV2.0` layout) with
@@ -23,10 +23,11 @@
 //! Planescape: Torment's own `GAMEV1.1` (`CRE V1.2`), Icewind Dale II (`GAMEV2.2`) and any
 //! other version are refused. Checked on public original-edition saves of all three games.
 //!
-//! Planescape: Torment: Enhanced Edition writes the same `GAMEV2.0` / `CRE V1.0` files
-//! (also named `BALDUR.gam`), checked on real PST:EE saves. It is told apart by the
-//! protagonist's death variable `Nameless`, and its creatures use PST's own RACE.IDS.
+//! Planescape: Torment: Enhanced Edition writes the same `GAMEV2.0` / `CRE V1.0` files (also
+//! named `BALDUR.gam`). It is told apart by the protagonist's death variable `Nameless`, and
+//! its creatures use PST's own RACE.IDS.
 
+use super::bytes::{u16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use serde_json::Value;
@@ -46,14 +47,6 @@ const NPC_SIZE_IWD: usize = 0x180;
 const CRE_V9_SHIFT: usize = 0x68;
 const VAR_SIZE: usize = 0x54;
 const ITEM_SIZE: usize = 0x14;
-
-fn u16_at(d: &[u8], at: usize) -> Option<u16> {
-    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?))
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 /// A NUL-padded text field.
 fn text(d: &[u8], at: usize, n: usize) -> String {
@@ -206,12 +199,6 @@ fn pretty(s: &str) -> String {
         Some(f) => f.to_uppercase().chain(c.flat_map(char::to_lowercase)).collect(),
         None => String::new(),
     }
-}
-
-/// The value of a global variable (e.g. CHAPTER).
-fn global(d: &[u8], name: &str) -> Option<(usize, i32)> {
-    let (off, n) = table(d, 0x38, VAR_SIZE)?;
-    (0..n).map(|i| off + i * VAR_SIZE).find(|&v| text(d, v, 32).eq_ignore_ascii_case(name)).and_then(|v| Some((v + 0x28, u32_at(d, v + 0x28)? as i32)))
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {

@@ -10,6 +10,7 @@
 //! (+0x18, copy at +0x126) and five attributes (+0x120, u8). The bag is 512 entries of item id (u16), count (u8)
 //! and an unused byte at 0x3284, without gaps; a used-up item can stay in it with a count of 0.
 
+use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};
 use super::ff4ay_items::ITEMS;
 use crate::tree::TreeDoc;
@@ -70,21 +71,17 @@ const WHO: [(usize, &str); 26] = [
     (30, "Golbez"),
 ];
 
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap_or_default())
-}
-
 fn sum(slot: &[u8], start: u32) -> u32 {
-    slot[DATA..SLOT].chunks_exact(4).fold(start, |a, w| a.wrapping_add(u32_at(w, 0)))
+    slot[DATA..SLOT].chunks_exact(4).fold(start, |a, w| a.wrapping_add(le32(w, 0)))
 }
 
 /// The number the check values of this file start from.
 fn start(d: &[u8]) -> u32 {
-    u32_at(d, 0x1C).wrapping_sub(sum(&d[..SLOT], 0))
+    le32(d, 0x1C).wrapping_sub(sum(&d[..SLOT], 0))
 }
 
 fn used(slot: &[u8]) -> bool {
-    u32_at(slot, 0x20) as usize == SLOT - DATA
+    le32(slot, 0x20) as usize == SLOT - DATA
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -93,7 +90,7 @@ pub fn looks(d: &[u8]) -> bool {
     }
     let start = start(d);
     d.chunks_exact(SLOT).take(SLOTS).any(used)
-        && d.chunks_exact(SLOT).take(SLOTS).all(|s| &s[7..12] == b"BABil" && u32_at(s, 0x1C) == sum(s, start) && (used(s) || u32_at(s, 0x20) == 0))
+        && d.chunks_exact(SLOT).take(SLOTS).all(|s| &s[7..12] == b"BABil" && le32(s, 0x1C) == sum(s, start) && (used(s) || le32(s, 0x20) == 0))
 }
 
 /// Gives the slots of the edited file their check values.
@@ -152,7 +149,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for (i, who) in WHO {
             let r = PARTY + i * RECORD;
             // No experience: the character hasn't joined in this save.
-            if u32_at(s, r + 4) == 0 {
+            if le32(s, r + 4) == 0 {
                 continue;
             }
             let r = start + r;
@@ -232,7 +229,7 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));
         let o = &out[3 * SLOT..];
-        assert_eq!(u32_at(o, 0x88), 9_999_999);
+        assert_eq!(le32(o, 0x88), 9_999_999);
         assert_eq!(o[BAG + 10], 5);
         assert_eq!(o[BAG + 12..BAG + 20], [0x0F, 0x08, 1, 0, 0xA3, 0x08, 3, 0]);
         let again = parse(&out).unwrap();

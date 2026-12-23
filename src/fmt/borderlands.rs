@@ -8,17 +8,18 @@
 //! a leaf, 0 for a branch; bits most significant first). The character data is a
 //! protobuf message (`WillowTwoPlayerSaveGame`).
 //!
-//! Numbers in a protobuf change size, so an edit rewrites the fields it touches and
-//! codes the message again (new Huffman tree, CRC, sizes); everything else is copied as
-//! it was. Field numbers and the container from Gibbed's Borderlands 2 tools (zlib); the
-//! black market (SDU) order, currency slots, ammo capacities and item header bit widths
-//! from apocalyptech's borderlands2 (facts only), checked against sample saves.
+//! Numbers in a protobuf change size, so an edit rewrites the fields it touches and codes the
+//! message again (new Huffman tree, CRC, sizes); everything else is copied as it was. Field
+//! numbers and the container from Gibbed's Borderlands 2 tools (zlib); the black market (SDU)
+//! order, currency slots, ammo capacities and item header bit widths from apocalyptech's
+//! borderlands2 (facts only).
 
 use super::bl_serial;
 use crate::tree::{Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 use std::sync::Arc;
+use super::crc32;
 
 // ------------------------------------------------------------------ protobuf wire format
 
@@ -234,12 +235,6 @@ const DRAGON_KEEP: &[u8; 3] = b"PSG";
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() > 19 && (d[4..7] == *b"WSG" || d[4..7] == *DRAGON_KEEP) && u32::from_be_bytes(d[0..4].try_into().unwrap()) as usize + 4 == d.len()
-}
-
-pub fn crc32(d: &[u8]) -> u32 {
-    let mut h = flate2::Crc::new();
-    h.update(d);
-    h.sum()
 }
 
 /// Version, then CRC and size in the version's byte order (little-endian on PC).

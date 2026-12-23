@@ -1,6 +1,7 @@
 //! Ultima VIII: Pagan (`SAVEGAME/U8SAVE.000`): a small archive with the Avatar and everybody else in it.
 //! Layout as described by the ScummVM project.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -15,10 +16,6 @@ const MANA: usize = 0x2D;
 /// The most the game trains an attribute to.
 const TRAINED_MOST: i64 = 25;
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 /// Where the Avatar's record starts.
 fn avatar(d: &[u8]) -> Option<usize> {
     if !d.starts_with(MAGIC) {
@@ -27,12 +24,12 @@ fn avatar(d: &[u8]) -> Option<usize> {
     let count = u16::from_le_bytes(d.get(MAGIC.len()..MAGIC.len() + 2)?.try_into().ok()?);
     let mut at = MAGIC.len() + 2;
     for _ in 0..count.min(64) {
-        let name = at + 4..(at + 4).checked_add(u32_at(d, at)?)?;
+        let name = at + 4..(at + 4).checked_add(size_at(d, at)?)?;
         let from = name.end + 4;
-        let end = from.checked_add(u32_at(d, name.end)?)?;
+        let end = from.checked_add(size_at(d, name.end)?)?;
         if d.get(name)? == PEOPLE {
-            let part = from.checked_add(u32_at(d, from + PARTS)?)?;
-            let size = u32_at(d, from + PARTS + 4)?;
+            let part = from.checked_add(size_at(d, from + PARTS)?)?;
+            let size = size_at(d, from + PARTS + 4)?;
             let fits = size >= 2 * RECORD && part.checked_add(size).is_some_and(|e| e <= end) && end <= d.len() && d[part + RECORD..part + RECORD + 3].iter().all(|v| (1..=100).contains(v));
             return fits.then_some(part + RECORD);
         }

@@ -7,6 +7,7 @@
 //! before 2021 keep it with everything else. Research is inside a block of the game's own, found
 //! by its properties. All edits keep the length. Layout from astroneer-viewer (GPL-3.0).
 
+use super::bytes::{ReadBytes, i32_at};
 use super::fields::{read, Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use serde_json::Value;
@@ -27,24 +28,20 @@ struct Reader<'a> {
     at: usize,
 }
 
+impl<'a> ReadBytes<'a> for Reader<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.at)
+    }
+}
+
 impl<'a> Reader<'a> {
-    fn take(&mut self, n: usize) -> Option<&'a [u8]> {
-        let b = self.d.get(self.at..self.at.checked_add(n)?)?;
-        self.at += n;
-        Some(b)
-    }
-
-    fn int(&mut self) -> Option<i32> {
-        Some(i32::from_le_bytes(self.take(4)?.try_into().ok()?))
-    }
-
     fn len(&mut self) -> Option<usize> {
-        usize::try_from(self.int()?).ok()
+        usize::try_from(self.i32()?).ok()
     }
 
     /// A text with its length in front, negative for two bytes a letter.
     fn text(&mut self) -> Option<&'a [u8]> {
-        let n = self.int()?;
+        let n = self.i32()?;
         let bytes = if n < 0 { (n.unsigned_abs() as usize).checked_mul(2)? } else { n as usize };
         self.take(bytes)
     }
@@ -54,10 +51,9 @@ fn plain(b: &[u8]) -> &str {
     std::str::from_utf8(b.strip_suffix(&[0]).unwrap_or(b)).unwrap_or("")
 }
 
-/// One object of a level: its class, the object it belongs to, and where its properties are.
+/// One object of a level: its class and where its properties are.
 struct Object<'a> {
     class: &'a [u8],
-    owner: i32,
     at: usize,
     end: usize,
 }
@@ -71,7 +67,7 @@ struct Level<'a> {
 
 impl<'a> Level<'a> {
     fn read(r: &mut Reader<'a>) -> Option<Self> {
-        r.int()?;
+        r.i32()?;
         let count = usize::try_from(i64::from_le_bytes(r.take(8)?.try_into().ok()?)).ok()?.saturating_sub(1);
         // A name takes at least its length.
         let mut names = Vec::with_capacity(count.min(r.d.len() / 4));
@@ -86,16 +82,16 @@ impl<'a> Level<'a> {
             let class = r.text()?;
             r.take(8)?;
             let flags = r.take(1)?[0];
-            let owner = r.int()?;
+            r.i32()?; // the object it belongs to
             let size = r.len()?;
             let all = if flags & 4 > 0 { r.len()? } else { size };
             let at = r.at;
             r.take(size.max(all))?;
-            objects.push(Object { class, owner, at, end: at + size });
+            objects.push(Object { class, at, end: at + size });
         }
         let actors = r.len()?;
         for _ in 0..actors {
-            r.int()?;
+            r.i32()?;
             for _ in 0..2 {
                 let n = r.len()?;
                 r.take(n.checked_mul(8)?)?;
@@ -104,7 +100,7 @@ impl<'a> Level<'a> {
         }
         let roots = r.len()?;
         r.take(roots.checked_mul(4)?)?;
-        r.int()?;
+        r.i32()?;
         Some(Level { names, ids, objects })
     }
 
@@ -124,7 +120,7 @@ fn levels(d: &[u8]) -> Option<Vec<Level<'_>>> {
     }
     let mut r = Reader { d, at: 22 };
     r.text()?;
-    r.int()?;
+    r.i32()?;
     let parts = r.len()?;
     r.take(parts.checked_mul(20)?)?;
     if plain(r.text()?) != "AstroSave" {
@@ -183,13 +179,13 @@ impl<'a> Iterator for Properties<'a, '_> {
 
     fn next(&mut self) -> Option<Property<'a>> {
         let (l, r) = (self.level, &mut self.r);
-        let name = l.name(r.int()?);
-        let sort = l.name(r.int()?);
+        let name = l.name(r.i32()?);
+        let sort = l.name(r.i32()?);
         if name.is_empty() || !sort.ends_with("Property") {
             return None;
         }
         let size = r.len()?;
-        r.int()?;
+        r.i32()?;
         r.take(match sort {
             "StructProperty" => 20,
             "BoolProperty" => 1,
@@ -301,10 +297,6 @@ fn items(d: &[u8], l: &Level) -> Vec<Item> {
         Some(Item { name: listed(NAMES, key)?.to_string(), holds: Some(material_name(holds)), material: true, at, amount, most })
     };
     l.objects.iter().filter(|o| class(o)).filter_map(one).collect()
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 /// The player's research: where the unspent bytes are and how they're kept, and how many

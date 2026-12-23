@@ -10,6 +10,7 @@
 //! that start with the job's level (u32). The bag has 384 entries of item id and count (u16 each) from 0xC50, with
 //! id 0xFFFF in a free one; the key items follow it. Gil is at 0x1950 (u32), then come the numbers for the records.
 
+use super::bytes::{le16, le32};
 use super::ff3_3d_items::ITEMS;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -31,22 +32,14 @@ const JOBS: [&str; 23] = [
     "Dragoon", "Viking", "Dark Knight", "Evoker", "Bard", "Black Belt", "Devout", "Magus", "Summoner", "Sage", "Ninja",
 ];
 
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap_or_default())
-}
-
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
 fn sum(slot: &[u8]) -> u32 {
-    slot[DATA..].chunks_exact(4).fold(0, |a, w| a.wrapping_add(u32_at(w, 0)))
+    slot[DATA..].chunks_exact(4).fold(0, |a, w| a.wrapping_add(le32(w, 0)))
 }
 
 /// The bytes of a slot that has a save.
 fn slot(d: &[u8], start: usize) -> Option<&[u8]> {
     let head = d.get(start..start + DATA)?;
-    let size = u32_at(head, 0x20) as usize;
+    let size = le32(head, 0x20) as usize;
     let known = if start == SLOTS[3].1 { 0x3B48 } else { 0x3B38 };
     if size != known || &head[..6] != b"cd1000" || &head[7..13] != b"EUReKa" {
         return None;
@@ -62,7 +55,7 @@ fn slots(d: &[u8]) -> impl Iterator<Item = (usize, &[u8])> {
 /// adds a number that differs from player to player, so one that all slots share is kept. With a single save there is
 /// nothing to compare it with.
 fn extra(slot: &[u8]) -> u32 {
-    u32_at(slot, 0x1C).wrapping_sub(sum(slot))
+    le32(slot, 0x1C).wrapping_sub(sum(slot))
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -71,7 +64,7 @@ pub fn looks(d: &[u8]) -> bool {
     }
     let mut extras = slots(d).map(|(_, s)| extra(s));
     let Some(first) = extras.next() else { return false };
-    extras.all(|e| e == first) && slots(d).all(|(_, s)| (0..4).all(|i| s[PARTY + i * RECORD] <= 1) && u32_at(s, GIL) <= 9_999_999)
+    extras.all(|e| e == first) && slots(d).all(|(_, s)| (0..4).all(|i| s[PARTY + i * RECORD] <= 1) && le32(s, GIL) <= 9_999_999)
 }
 
 /// Gives the slots of the edited file their check values, with what the file as it was adds to the sums.
@@ -96,7 +89,7 @@ fn add_items(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), Strin
             continue;
         }
         let bag = SLOTS.get(slot).ok_or_else(lost)?.1 + BAG;
-        let at = (0..BAG_LEN).map(|i| bag + i * 4).find(|&at| u16_at(d, at) == FREE).ok_or("The bag is full")?;
+        let at = (0..BAG_LEN).map(|i| bag + i * 4).find(|&at| le16(d, at) == FREE).ok_or("The bag is full")?;
         d[at..at + 2].copy_from_slice(&id.to_le_bytes());
         d[at + 2..at + 4].copy_from_slice(&n.to_le_bytes());
     }
@@ -125,7 +118,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             names.push(name.clone());
             let who = name.as_str();
             let r = start + r;
-            let job = u32_at(d, r + 0x10C) as usize;
+            let job = le32(d, r + 0x10C) as usize;
             b.info(&["Saves", slot, "Party", who, "Job"], JOBS.get(job).copied().unwrap_or("Unknown"));
             b.info(&["Saves", slot, "Party", who, "Level"], d[r + 0x1B]);
             b.ranged(&["Saves", slot, "Party", who, "Experience"], r + 0x1C, Kind::U32, 0, 9_999_999);
@@ -137,7 +130,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         for (kind, items) in ITEMS {
             for (id, name) in items {
-                let mut found = (0..BAG_LEN).map(|i| BAG + i * 4).filter(|&at| u16_at(s, at) == *id);
+                let mut found = (0..BAG_LEN).map(|i| BAG + i * 4).filter(|&at| le16(s, at) == *id);
                 match found.next() {
                     Some(at) => {
                         b.ranged(&["Saves", slot, kind, name], start + at + 2, Kind::U16, 1, 99);
@@ -191,7 +184,7 @@ mod tests {
             assert!(looks(&out));
             let s = &out[SLOTS[1].1..];
             assert_eq!(s[BAG..BAG + 12], [0x93, 0x13, 5, 0, 0x89, 0x13, 99, 0, 0x1C, 0x10, 1, 0]);
-            assert_eq!(u32_at(s, PARTY + 0x110 + 22 * 20), 99);
+            assert_eq!(le32(s, PARTY + 0x110 + 22 * 20), 99);
             assert_eq!(extra(slot(&out, SLOTS[1].1).unwrap()), more);
             assert_eq!(out[SLOTS[3].1..], d[SLOTS[3].1..], "the quicksave stays as it was");
         }

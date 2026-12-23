@@ -2,6 +2,7 @@
 //! then the record of the player with energy, score, weapons and ammo.
 //! Layout from the game's source, DescentDevelopers/Descent3 (GPL-3.0).
 
+use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -68,10 +69,6 @@ fn f32_at(d: &[u8], at: usize) -> f32 {
     f32::from_le_bytes(d[at..at + 4].try_into().expect("four bytes"))
 }
 
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().expect("four bytes"))
-}
-
 /// The first object, when it is the player's ship and has no name of its own.
 fn ship(d: &[u8]) -> Option<usize> {
     let at = memchr::memmem::find(d, OBJECT)?;
@@ -83,7 +80,7 @@ fn player(d: &[u8], from: usize) -> Option<usize> {
     let size = (PLAYER as u16).to_le_bytes();
     let mut found = memchr::memmem::find_iter(&d[from..], &size).map(|i| from + i + 2).filter(|&p| {
         p + PLAYER <= d.len()
-            && u32_at(d, p + SHIP) < 8
+            && le32(d, p + SHIP) < 8
             && (0.0..=1000.0).contains(&f32_at(d, p + ENERGY))
             && (0..3).all(|r| {
                 let row = [0, 4, 8].map(|c| f32_at(d, p + FACING + r * 12 + c));
@@ -115,11 +112,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (label, place) in [("Shields", ship + SHIELDS), ("Energy", at + ENERGY)] {
         b.ranged(&["Ship", label], place, Kind::F32, 1, MOST.max(f32_at(d, place).ceil() as i64));
     }
-    b.ranged(&["Ship", "Score"], at + SCORE, Kind::I32, 0, 9_999_999.max(u32_at(d, at + SCORE).cast_signed().into()));
+    b.ranged(&["Ship", "Score"], at + SCORE, Kind::I32, 0, 9_999_999.max(le32(d, at + SCORE).cast_signed().into()));
     for (i, name) in WEAPONS.iter().enumerate() {
         b.tick(&["Weapons", name, "Owned"], at + OWNED, Kind::U32, i as u32);
     }
-    let pyro = u32_at(d, at + SHIP) == 0;
+    let pyro = le32(d, at + SHIP) == 0;
     for (i, small, large) in CARRIED {
         let place = at + AMMO + 2 * i;
         let now = i64::from(u16::from_le_bytes([d[place], d[place + 1]]));

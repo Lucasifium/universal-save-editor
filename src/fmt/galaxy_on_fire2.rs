@@ -2,6 +2,7 @@
 //! ones are the stations you have been to, then your credits and the figures on your status page.
 //! Later versions end the file with a SHA-256 of the rest and a fixed text.
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use sha2::{Digest, Sha256};
@@ -10,22 +11,18 @@ pub const KIND: &str = "Galaxy on Fire 2 save";
 const SALT: [u8; 25] = *b"\x23\x2b\xc2\xa7R0LL3r(0aSter&_%=$+#\0";
 const SEAL: usize = 32;
 
-fn int(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
 /// Where the numbers after the list of stations start.
 fn numbers(d: &[u8]) -> Option<usize> {
-    let stations = usize::try_from(int(d, 0)?).ok().filter(|n| (90..=130).contains(n))?;
+    let stations = usize::try_from(i32_at(d, 0)?).ok().filter(|n| (90..=130).contains(n))?;
     let at = 4 + stations;
     let sane = d.get(4..at)?.iter().all(|b| *b <= 1)
-        && int(d, at)? >= 0
-        && (0..=1_000_000_000).contains(&int(d, at + 8)?)
-        && int(d, at + 12)? == 0
-        && (0..=1_000_000).contains(&int(d, at + 16)?)
-        && (0..=100_000).contains(&int(d, at + 20)?)
-        && (0..=100).contains(&int(d, at + 24)?)
-        && (0..=300).contains(&int(d, at + 40)?);
+        && i32_at(d, at)? >= 0
+        && (0..=1_000_000_000).contains(&i32_at(d, at + 8)?)
+        && i32_at(d, at + 12)? == 0
+        && (0..=1_000_000).contains(&i32_at(d, at + 16)?)
+        && (0..=100_000).contains(&i32_at(d, at + 20)?)
+        && (0..=100).contains(&i32_at(d, at + 24)?)
+        && (0..=300).contains(&i32_at(d, at + 40)?);
     sane.then_some(at)
 }
 
@@ -58,14 +55,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     let ending = ending(d);
     if matches!(ending, Ending::Unknown) {
-        b.info(&["Pilot", "Credits"], int(d, at));
+        b.info(&["Pilot", "Credits"], i32_at(d, at));
     } else {
         b.ranged(&["Pilot", "Credits"], at, Kind::I32, 0, 99_999_999);
     }
     for (name, off) in [("Level", 24), ("Kills", 16), ("Missions completed", 20)] {
-        b.info(&["Pilot", name], int(d, at + off));
+        b.info(&["Pilot", name], i32_at(d, at + off));
     }
-    b.info(&["Pilot", "Minutes played"], int(d, at + 8).map(|ms| ms / 60_000));
+    b.info(&["Pilot", "Minutes played"], i32_at(d, at + 8).map(|ms| ms / 60_000));
     Ok(b.finish(
         KIND,
         match ending {

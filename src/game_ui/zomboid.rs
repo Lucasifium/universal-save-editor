@@ -1,9 +1,8 @@
 //! Project Zomboid survivors: needs, condition, body, skills and traits. See `fmt::zomboid`.
 
-use super::{columns, hero, name_tabs, panel, GameCtx};
+use super::{columns, hero, join, keys, name_tabs, panel, GameCtx};
 use crate::fmt::zomboid::{clash, traits, xp_for, Trait, INFECTED, LASTING, MARKS, SKILLS, TIMES};
 use crate::i18n::{tr, tr_any, trf, tx};
-use crate::json_view::pointer_escape;
 use eframe::egui::{Checkbox, Color32, RichText, Ui};
 use serde_json::Value;
 
@@ -32,14 +31,6 @@ const CONDITION: [(&str, f64); 9] = [
     ("Zombie infection", 100.0),
     ("Zombie fever", 100.0),
 ];
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
-
-fn keys(cx: &GameCtx, base: &str) -> Vec<String> {
-    cx.get(base).and_then(Value::as_object).map(|m| m.keys().cloned().collect()).unwrap_or_default()
-}
 
 fn set_all(cx: &mut GameCtx, list: Vec<(String, Value)>) {
     list.into_iter().for_each(|(p, v)| cx.set(&p, v));

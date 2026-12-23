@@ -6,13 +6,10 @@
 //! Diablo II characters, Pokémon trainers and the multi-slot saves that slots can be copied in.
 //! It runs on a background thread, for the saves on screen only (`cached_details`).
 
+use crate::fmt::bytes::u32_at;
 use crate::i18n::trf;
 use std::io::Read;
 use std::path::Path;
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 /// A string stored as a 16-bit length and that many bytes; returns it and the next offset.
 fn wstring(d: &[u8], at: usize) -> Option<(String, usize)> {

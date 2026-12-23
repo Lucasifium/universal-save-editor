@@ -9,6 +9,7 @@
 //! Every saved edit is also held to the app's write rule (`formats::verified`): the file written must read
 //! back as the edited document.
 
+use crate::app::root;
 use crate::formats::{decode_with, describe, encode, same_layers, Content, Decoded, Options};
 use serde_json::Value;
 use std::panic::{catch_unwind, AssertUnwindSafe};
@@ -43,14 +44,6 @@ fn tweak(v: &Value, choices: Option<&Vec<String>>, attempt: usize) -> Option<Val
         }),
         _ => return None,
     })
-}
-
-fn root(c: &Content) -> Option<&Value> {
-    match c {
-        Content::Json { value, .. } => Some(value),
-        Content::Tree(t) => Some(&t.view),
-        _ => None,
-    }
 }
 
 /// Re-open edited bytes and list pointers whose values differ from what we set.
@@ -113,11 +106,7 @@ pub(crate) fn first_diff(a: &Value, b: &Value, at: String) -> Option<String> {
     }
 }
 
-fn edit_test(raw: &[u8], opts: &Options, report: &mut Vec<String>) {
-    edit_test_capped(raw, opts, report, None);
-}
-
-/// `edit_test` with at most `cap` edits (`None`: as many as the file size allows).
+/// Changes values one by one and checks each change, with at most `cap` edits (`None`: as many as the file size allows).
 pub(crate) fn edit_test_capped(raw: &[u8], opts: &Options, report: &mut Vec<String>, cap: Option<usize>) {
     let d = decode_with(raw, opts);
     if let Content::Tree(t) = &d.content {

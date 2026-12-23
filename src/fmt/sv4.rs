@@ -7,6 +7,7 @@
 //! The four bytes after the packed data are not the byte sum OpenRCT2 writes (none of 85 public
 //! saves matches it), so they are kept as they were.
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::sv6::{rle_decode, rle_encode};
 use crate::tree::TreeDoc;
@@ -24,10 +25,6 @@ pub struct Packed {
     tail: [u8; 4],
     original: Arc<Vec<u8>>,
     file: Arc<Vec<u8>>,
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 /// Cheap test before any unpacking.

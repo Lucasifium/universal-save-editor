@@ -2,6 +2,7 @@
 //! chunk, the living world, holds a copy of the state from before the last mission and then the
 //! current one, with the units that march from mission to mission in every army.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -21,10 +22,6 @@ const MOST_UPGRADES: u16 = 64;
 const MOST_LEVEL: i64 = 20;
 const MOST: i64 = 99_999;
 const SIDES: [&str; 4] = ["Rohan", "Gondor", "Isengard", "Mordor"];
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 /// A text with its length in a byte, and where it ends.
 fn text(d: &[u8], at: usize) -> Option<(&str, usize)> {

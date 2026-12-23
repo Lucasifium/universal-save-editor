@@ -2,6 +2,7 @@
 //! and types are numbers into a list of texts at the end, and a property is its name, its type,
 //! 0x1E, a length and the value.
 
+use super::bytes::{u16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use memchr::memmem;
@@ -44,14 +45,6 @@ const STATS: [(&str, &str, &str); 3] = [
     ("SP", "Endurance", "Max endurance"),
     ("MP", "Mana", "Max mana"),
 ];
-
-fn u16_at(d: &[u8], at: usize) -> Option<u16> {
-    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?))
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     let len = u64::from(u32_at(d, 8)?);

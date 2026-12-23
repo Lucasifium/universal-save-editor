@@ -22,17 +22,12 @@
 //! of the block moves, and the file's size counters are updated. Both are checked by reading
 //! the result back before it is saved.
 
+use super::bytes::{size16_at, size_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::{HashMap, HashSet};
 use std::sync::OnceLock;
 
-fn u16_at(d: &[u8], o: usize) -> Option<usize> {
-    Some(u16::from_le_bytes(d.get(o..o + 2)?.try_into().ok()?) as usize)
-}
-fn u32_at(d: &[u8], o: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(o..o + 4)?.try_into().ok()?) as usize)
-}
 fn hex(b: &[u8]) -> String {
     b.iter().map(|x| format!("{x:02X}")).collect()
 }
@@ -158,10 +153,10 @@ const HACKSILVER: &str = "9E5240D27406E85A";
 
 pub fn looks_2018(d: &[u8]) -> bool {
     d.len() == HEADER + SLOT * SLOTS
-        && u32_at(d, 8) == Some(4)
-        && u32_at(d, 16) == Some(208)
-        && u32_at(d, 20) == Some(SLOT)
-        && u32_at(d, 24) == Some(d.len())
+        && size_at(d, 8) == Some(4)
+        && size_at(d, 16) == Some(208)
+        && size_at(d, 20) == Some(SLOT)
+        && size_at(d, 24) == Some(d.len())
 }
 
 struct Slot2018 {
@@ -177,7 +172,7 @@ fn slot_2018(d: &[u8], index: usize) -> Option<Slot2018> {
         return None;
     }
     let time = u64::from_le_bytes(d.get(base..base + 8)?.try_into().ok()?);
-    if !(946_684_800..7_258_118_400).contains(&time) || u32_at(d, base + 8)? != 10 {
+    if !(946_684_800..7_258_118_400).contains(&time) || size_at(d, base + 8)? != 10 {
         return None;
     }
     let raw = d.get(base + 16..base + 256)?;
@@ -186,7 +181,7 @@ fn slot_2018(d: &[u8], index: usize) -> Option<Slot2018> {
     if d.get(t - 20..t - 16)? != [0x5F, 0x22, 0x43, 0xC6] || hex(d.get(t..t + 8)?) != XP {
         return None;
     }
-    let count = u32_at(d, t - 12)?;
+    let count = size_at(d, t - 12)?;
     if count == 0 || count > 4096 || t + count * 16 > base + SLOT {
         return None;
     }
@@ -251,17 +246,17 @@ fn active_2018(d: &[u8], s: &Slot2018) -> Result<(usize, usize, usize), String> 
     if !ok {
         return Err(bad());
     }
-    let stats_end = stats + 4 + u32_at(d, stats).ok_or_else(bad)?;
+    let stats_end = stats + 4 + size_at(d, stats).ok_or_else(bad)?;
     let table_end = table + s.rows.len() * 16;
     let mut cur = stats_end;
     for _ in 0..3 {
-        cur += 2 + u16_at(d, cur).ok_or_else(bad)?;
+        cur += 2 + size16_at(d, cur).ok_or_else(bad)?;
     }
     if d.get(cur..cur + 2) != Some(&[0x2E, 0xFA][..]) {
         return Err(bad());
     }
-    let end = cur + 4 + u16_at(d, cur + 2).ok_or_else(bad)?;
-    if stats_end <= table_end || end != base + ACTIVE + u32_at(d, base + 0x124).ok_or_else(bad)? || end > base + ACTIVE_END {
+    let end = cur + 4 + size16_at(d, cur + 2).ok_or_else(bad)?;
+    if stats_end <= table_end || end != base + ACTIVE + size_at(d, base + 0x124).ok_or_else(bad)? || end > base + ACTIVE_END {
         return Err(bad());
     }
     Ok((stats, table_end, end))
@@ -302,7 +297,7 @@ fn post_2018(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Res
             out[at + 12..at + 16].copy_from_slice(&((s.rows.len() + k) as u32).to_le_bytes());
         }
         let bump = |out: &mut Vec<u8>, at: usize, by: usize| -> Result<(), String> {
-            let v = u32_at(out, at).ok_or("bad size")? + by;
+            let v = size_at(out, at).ok_or("bad size")? + by;
             out[at..at + 4].copy_from_slice(&(v as u32).to_le_bytes());
             Ok(())
         };
@@ -431,13 +426,13 @@ struct AddRagnarok {
 
 fn add_ragnarok(d: &[u8], l: &Layout) -> Result<AddRagnarok, String> {
     let bad = |what: &str| format!("adding equipment isn't possible in this save ({what})");
-    let inv_size = u16_at(d, l.inv_header).ok_or_else(|| bad("inventory"))?;
+    let inv_size = size16_at(d, l.inv_header).ok_or_else(|| bad("inventory"))?;
     let stats_header = l.attr_start - 24;
-    let stats_size = u32_at(d, stats_header).ok_or_else(|| bad("attributes"))?;
-    if l.inv_header + inv_size + 2 != stats_header || u32_at(d, stats_header + 12) != Some(l.attr_count) {
+    let stats_size = size_at(d, stats_header).ok_or_else(|| bad("attributes"))?;
+    if l.inv_header + inv_size + 2 != stats_header || size_at(d, stats_header + 12) != Some(l.attr_count) {
         return Err(bad("table limits"));
     }
-    let (count8, count4) = (u32_at(d, stats_header + 16).ok_or_else(|| bad("refs"))?, u32_at(d, stats_header + 20).ok_or_else(|| bad("refs"))?);
+    let (count8, count4) = (size_at(d, stats_header + 16).ok_or_else(|| bad("refs"))?, size_at(d, stats_header + 20).ok_or_else(|| bad("refs"))?);
     let owned_start = l.attr_start + l.attr_count * 16 + count8 * 8;
     let owned_end = owned_start + count4 * 4;
     // The sections after the attributes: events, talismans, settings, ids, counters, an
@@ -447,8 +442,8 @@ fn add_ragnarok(d: &[u8], l: &Layout) -> Result<AddRagnarok, String> {
     for width in [2usize, 2, 2, 2, 4, 1, 4] {
         let len = match width {
             1 => *d.get(cur).ok_or_else(|| bad("sections"))? as usize,
-            2 => u16_at(d, cur).ok_or_else(|| bad("sections"))?,
-            _ => u32_at(d, cur).ok_or_else(|| bad("sections"))?,
+            2 => size16_at(d, cur).ok_or_else(|| bad("sections"))?,
+            _ => size_at(d, cur).ok_or_else(|| bad("sections"))?,
         };
         frames.push((cur + width, len));
         cur += width + len;
@@ -456,26 +451,26 @@ fn add_ragnarok(d: &[u8], l: &Layout) -> Result<AddRagnarok, String> {
             return Err(bad("sections"));
         }
     }
-    let total = u32_at(d, 24).ok_or_else(|| bad("header"))?;
-    let parts: Vec<usize> = [408, 412, 416].iter().filter_map(|&o| u32_at(d, o)).collect();
+    let total = size_at(d, 24).ok_or_else(|| bad("header"))?;
+    let parts: Vec<usize> = [408, 412, 416].iter().filter_map(|&o| size_at(d, o)).collect();
     let (ev, tal, _, ids, counters, opt, fin) = (frames[0], frames[1], frames[2], frames[3], frames[4], frames[5], frames[6]);
     let ok = parts.len() == 3
         && total == parts.iter().sum::<usize>()
         && cur == BLOCK_START + parts[1]
         && ev.1 >= 4
-        && Some(ev.1) == u32_at(d, ev.0).map(|n| 4 + n * 32)
+        && Some(ev.1) == size_at(d, ev.0).map(|n| 4 + n * 32)
         && tal.1 == 2208
         && d.get(tal.0..tal.0 + 20) == Some(&unhex("FFFFFFFFFFFFFFFF0100000005000000C65F8613")[..])
         && ids.1 >= 6
         && (ids.1 - 6) % 8 == 0
         && counters.1 == 72_520
         && opt.1 == 0
-        && Some(fin.1) == u32_at(d, fin.0).map(|n| 4 + n * 8);
+        && Some(fin.1) == size_at(d, fin.0).map(|n| 4 + n * 8);
     if !ok {
         return Err(bad("sections"));
     }
     let uids: HashSet<usize> = l.rows.iter().map(|r| r.instance).collect();
-    let owned: Vec<usize> = (0..count4).filter_map(|i| u32_at(d, owned_start + 4 * i)).collect();
+    let owned: Vec<usize> = (0..count4).filter_map(|i| size_at(d, owned_start + 4 * i)).collect();
     if uids.len() != l.rows.len() || owned.iter().any(|u| !uids.contains(u)) || owned.iter().collect::<HashSet<_>>().len() != owned.len() {
         return Err(bad("owned list"));
     }
@@ -544,8 +539,8 @@ fn post_ragnarok(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) ->
     }
     let set16 = |out: &mut Vec<u8>, at: usize, v: usize| out[at..at + 2].copy_from_slice(&(v as u16).to_le_bytes());
     let set32 = |out: &mut Vec<u8>, at: usize, v: usize| out[at..at + 4].copy_from_slice(&(v as u32).to_le_bytes());
-    let get = |at: usize| u32_at(&original, at).unwrap_or(0);
-    set16(out, st.inv_header, u16_at(&original, st.inv_header).unwrap_or(0) + items);
+    let get = |at: usize| size_at(&original, at).unwrap_or(0);
+    set16(out, st.inv_header, size16_at(&original, st.inv_header).unwrap_or(0) + items);
     set32(out, st.inv_header + 2, get(st.inv_header + 2) + n);
     let stats = st.stats_header + items;
     set32(out, stats, get(st.stats_header) + refs);
@@ -590,7 +585,7 @@ fn layout_ragnarok(d: &[u8]) -> Result<Layout, String> {
     }
     let inv_header = marker + 49 + pointers * 8;
     let inv_start = inv_header + 6;
-    let inv_count = u32_at(d, inv_header + 2).ok_or_else(bad)?;
+    let inv_count = size_at(d, inv_header + 2).ok_or_else(bad)?;
     if inv_count > 20_000 {
         return Err(bad());
     }
@@ -599,7 +594,7 @@ fn layout_ragnarok(d: &[u8]) -> Result<Layout, String> {
     for pat in EXTRA_GROUPS {
         if let Some(hit) = find(d, &unhex(pat), inv_start, GEAR_BLOCK) {
             let start = hit - 3;
-            groups.insert(start, u32_at(d, start + 16).ok_or_else(bad)?);
+            groups.insert(start, size_at(d, start + 16).ok_or_else(bad)?);
         }
     }
     let mut rows = vec![];
@@ -607,13 +602,13 @@ fn layout_ragnarok(d: &[u8]) -> Result<Layout, String> {
     for _ in 0..inv_count {
         let extra = groups.get(&cur).copied().unwrap_or(0);
         let r = d.get(cur..cur + 24).ok_or_else(bad)?;
-        rows.push(InvRow { id: hex(&r[..8]), at: cur, instance: u32_at(r, 8).unwrap_or(0), simple: extra == 0 && r[16..24].iter().all(|&b| b == 0) });
+        rows.push(InvRow { id: hex(&r[..8]), at: cur, instance: size_at(r, 8).unwrap_or(0), simple: extra == 0 && r[16..24].iter().all(|&b| b == 0) });
         cur += 24 + extra * 8;
     }
     // The attributes table comes after the inventory block.
-    let block_end = inv_start + u16_at(d, inv_header).ok_or_else(bad)? - 4;
+    let block_end = inv_start + size16_at(d, inv_header).ok_or_else(bad)? - 4;
     let count_at = if valhalla { find(d, &unhex("FA40764A30A428C3"), block_end, GEAR_BLOCK).ok_or_else(bad)? + 8 } else { block_end + 12 };
-    let attr_count = u32_at(d, count_at).ok_or_else(bad)?;
+    let attr_count = size_at(d, count_at).ok_or_else(bad)?;
     if attr_count > 20_000 || cur > block_end || count_at + 12 + attr_count * 16 > GEAR_BLOCK {
         return Err(bad());
     }
@@ -622,11 +617,11 @@ fn layout_ragnarok(d: &[u8]) -> Result<Layout, String> {
 
 pub fn looks_ragnarok(d: &[u8]) -> bool {
     (787_800..64 << 20).contains(&d.len())
-        && u32_at(d, 8) == Some(8)
-        && u32_at(d, 72) == Some(35)
-        && u32_at(d, 16) == Some(696)
-        && u16_at(d, GEAR_BLOCK) == Some(2)
-        && u32_at(d, HEALTH_BLOCK) == Some(0xD31A_D457)
+        && size_at(d, 8) == Some(8)
+        && size_at(d, 72) == Some(35)
+        && size_at(d, 16) == Some(696)
+        && size16_at(d, GEAR_BLOCK) == Some(2)
+        && size_at(d, HEALTH_BLOCK) == Some(0xD31A_D457)
 }
 
 struct InvRow {
@@ -665,7 +660,7 @@ pub fn parse_ragnarok(d: &[u8]) -> Result<TreeDoc, String> {
     }
     // Health and rage.
     if let Some(m) = find(d, &unhex("2BC947DCFC98D20F"), HEALTH_BLOCK, d.len().saturating_sub(256)) {
-        let at = if m >= 151 && u16_at(d, m - 151) == Some(1530) { m - 138 } else { m - 42 };
+        let at = if m >= 151 && size16_at(d, m - 151) == Some(1530) { m - 138 } else { m - 42 };
         b.ranged(&["Kratos", "Health"], at, Kind::F32, 0, 2_000_000_000);
         b.ranged(&["Kratos", "Rage"], at + 8, Kind::F32, 0, 2_000_000_000);
     }

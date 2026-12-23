@@ -5,6 +5,8 @@
 //! cipher text. Cipher by Luigi Auriemma's `ysnacci` (GPL-2.0-or-later); field layout and the
 //! difficulty table from geq991/ysf-save-tools (GPL-2.0-or-later).
 
+use super::bytes::{le32, put32};
+use super::crc32;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::sync::Arc;
@@ -14,25 +16,6 @@ const SIZE: usize = 7208;
 const B1: usize = 0x30;
 const B1_LEN: usize = 0x8C;
 const B2: usize = 0xBC;
-
-fn le32(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
-fn put32(d: &mut [u8], at: usize, v: u32) {
-    d[at..at + 4].copy_from_slice(&v.to_le_bytes());
-}
-
-fn crc32(d: &[u8]) -> u32 {
-    let mut c = !0u32;
-    for &b in d {
-        c ^= u32::from(b);
-        for _ in 0..8 {
-            c = if c & 1 != 0 { (c >> 1) ^ 0xEDB8_8320 } else { c >> 1 };
-        }
-    }
-    !c
-}
 
 /// Takes the keystream off (`sign` = -1) or puts it back on (`sign` = 1).
 fn nacci(buf: &mut [u8], seed: u32, add: bool) {

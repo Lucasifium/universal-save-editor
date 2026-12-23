@@ -5,6 +5,7 @@
 
 use md5::{Digest, Md5};
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -108,10 +109,6 @@ fn float(d: &[u8], at: usize) -> f32 {
     f32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
 }
 
-fn long(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 fn md5(d: &[u8]) -> [u8; 16] {
     Md5::digest(d).into()
 }
@@ -119,13 +116,13 @@ fn md5(d: &[u8]) -> [u8; 16] {
 /// The data of the three blocks and where the last one ends. A block is a size, the version, the
 /// data and the MD5 of the data.
 fn blocks(d: &[u8]) -> Option<([std::ops::Range<usize>; 3], usize)> {
-    let version = long(d, 0).filter(|v| [3, 5].contains(v))?;
+    let version = size_at(d, 0).filter(|v| [3, 5].contains(v))?;
     let mut at = 4;
     let mut out: [std::ops::Range<usize>; 3] = Default::default();
     for b in &mut out {
-        let size = long(d, at)?;
+        let size = size_at(d, at)?;
         let end = at.checked_add(4)?.checked_add(size)?;
-        if size < 20 || end > d.len() || long(d, at + 4)? != version {
+        if size < 20 || end > d.len() || size_at(d, at + 4)? != version {
             return None;
         }
         *b = at + 8..end - 16;
@@ -163,7 +160,7 @@ pub fn looks(d: &[u8]) -> bool {
     if d.starts_with(&DICT) {
         return d.ends_with(&END);
     }
-    d.len() > HEAD && long(d, 0).is_some_and(|v| [3, 5].contains(&v)) && blocks(d).is_some_and(|(b, _)| d[b[1].clone()].starts_with(&DICT))
+    d.len() > HEAD && size_at(d, 0).is_some_and(|v| [3, 5].contains(&v)) && blocks(d).is_some_and(|(b, _)| d[b[1].clone()].starts_with(&DICT))
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {

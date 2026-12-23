@@ -1,6 +1,6 @@
 //! Slay the Spire 2 compendium ids (cards, relics, potions, events) as the game writes them in
-//! progress.save, with names spelled out from the ids. Collected from public saves; the `_IDS`
-//! lists (what the screen may add) leave out the game's placeholder and test entries.
+//! progress.save, with names spelled out from the ids. The `_IDS` lists (what the screen may
+//! add) leave out the game's placeholder and test entries.
 
 pub const CARDS: &[(&str, &str)] = &[
     ("CARD.ABRASIVE", "Abrasive"), ("CARD.ACCELERANT", "Accelerant"), ("CARD.ACCURACY", "Accuracy"), ("CARD.ACROBATICS", "Acrobatics"),

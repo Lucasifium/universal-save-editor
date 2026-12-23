@@ -4,21 +4,8 @@
 
 use crate::i18n::tr;
 use crate::widgets::ListBox;
-use super::{columns, fact, fmt_num, hero, panel, tabs, GameCtx};
-use crate::json_view::pointer_escape;
+use super::{columns, fact, fmt_num, hero, join, keys, panel, tabs, GameCtx};
 use eframe::egui::{self, Color32, RichText, Ui};
-use serde_json::Value;
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
-
-fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
-    match cx.get(p) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
-}
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(150, 110, 170);

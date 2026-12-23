@@ -2,6 +2,7 @@
 //! No checksum. The layout, Hunter Rank steps and charm tables are ported from MHGU Save Editor
 //! (GPL-3.0); item and skill names are from MHGU Database (MIT), see THIRD_PARTY_NOTICES.md.
 
+use super::bytes::{le16_or_0, le32_or_0};
 use super::fields::{Builder, Checksum, Choices, Kind};
 use crate::i18n::{trf, tx};
 use crate::tree::TreeDoc;
@@ -158,14 +159,6 @@ fn tables() -> &'static Tables {
     })
 }
 
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    d.get(at..at + 2).map_or(0, |b| u16::from_le_bytes([b[0], b[1]]))
-}
-
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    d.get(at..at + 4).map_or(0, |b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
-}
-
 fn put32(d: &mut [u8], at: usize, v: u32) {
     if let Some(b) = d.get_mut(at..at + 4) {
         b.copy_from_slice(&v.to_le_bytes());
@@ -179,29 +172,29 @@ fn text(d: &[u8], at: usize) -> String {
 
 /// The hunters in use: their number and where they start.
 fn hunters(d: &[u8]) -> Vec<(usize, usize)> {
-    (0..3).filter(|&i| d[USED + i] == 1).map(|i| (i, VERSION + u32_at(d, STARTS + 4 * i) as usize)).collect()
+    (0..3).filter(|&i| d[USED + i] == 1).map(|i| (i, VERSION + le32_or_0(d, STARTS + 4 * i) as usize)).collect()
 }
 
 /// Item number (12 bits) and count (7 bits) of a box slot; the slots follow each other bit by bit.
 fn stack(d: &[u8], hunter: usize, slot: usize) -> (u16, u8) {
-    let v = u32_at(d, hunter + BOX + slot * 19 / 8) >> (slot * 19 % 8);
+    let v = le32_or_0(d, hunter + BOX + slot * 19 / 8) >> (slot * 19 % 8);
     ((v & 0xFFF) as u16, (v >> 12 & 0x7F) as u8)
 }
 
 fn put_stack(d: &mut [u8], hunter: usize, slot: usize, id: u16, count: u8) {
     let (at, shift) = (hunter + BOX + slot * 19 / 8, slot * 19 % 8);
     let new = u32::from(id & 0xFFF) | u32::from(count & 0x7F) << 12;
-    let v = u32_at(d, at) & !(0x7_FFFF << shift) | new << shift;
+    let v = le32_or_0(d, at) & !(0x7_FFFF << shift) | new << shift;
     put32(d, at, v);
 }
 
 /// The rank is worked out from points once the game has lifted the limit at the end of its story.
 fn rank(d: &[u8], hunter: usize) -> (u32, bool) {
-    let star = u32::from(u16_at(d, hunter + HUB_STAR));
+    let star = u32::from(le16_or_0(d, hunter + HUB_STAR));
     if star == 0 || d[hunter + PROGRESS + 2] & 0x10 == 0 {
         return (star.min(12), false);
     }
-    let points = u32_at(d, hunter + HR_POINTS);
+    let points = le32_or_0(d, hunter + HR_POINTS);
     ((13..=MAX_RANK).rev().find(|&n| points >= rank_points(n)).unwrap_or(13), true)
 }
 
@@ -216,7 +209,7 @@ struct Talisman {
 
 impl Talisman {
     fn read(p: &[u8]) -> Option<Self> {
-        let charm = u16_at(p, 0x12).checked_sub(FIRST_CHARM).filter(|&c| c < 4)?;
+        let charm = le16_or_0(p, 0x12).checked_sub(FIRST_CHARM).filter(|&c| c < 4)?;
         Some(Talisman { charm: charm.into(), skills: [p[0x0C], p[0x0D]], points: [i64::from(p[0x0E] as i8), i64::from(p[0x0F] as i8)], slots: p[0x10].into() })
     }
 
@@ -249,7 +242,7 @@ impl Talisman {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE && u32_at(d, VERSION) == 198 && d[USED..=LAST_PLAYED].iter().all(|&b| b < 3) && {
+    d.len() == SIZE && le32_or_0(d, VERSION) == 198 && d[USED..=LAST_PLAYED].iter().all(|&b| b < 3) && {
         let h = hunters(d);
         !h.is_empty() && h.iter().all(|&(_, at)| at >= 0x100 && at + HUNTER <= SIZE)
     }
@@ -270,7 +263,7 @@ fn read_hunter(b: &mut Builder, d: &[u8], number: usize, at: usize, materials: b
     }
     // A number the game keeps in one or more places.
     let number_at = |b: &mut Builder, p: &[&str], at: usize, hi: i64, copies: &[usize]| {
-        b.ranged(p, at, Kind::U32, 0, hi.max(u32_at(d, at).into()));
+        b.ranged(p, at, Kind::U32, 0, hi.max(le32_or_0(d, at).into()));
         copies.iter().for_each(|&c| b.mirror(p, c));
     };
     number_at(b, &["Hunters", &key, "Zenny"], at + ZENNY, MAX_MONEY, &[at + ZENNY_COPY]);
@@ -314,7 +307,7 @@ fn read_hunter(b: &mut Builder, d: &[u8], number: usize, at: usize, materials: b
         }
         let Some(now) = Talisman::read(&d[p..p + PIECE]) else { continue };
         let row = format!("{}-{:04}", number + 1, i + 1);
-        let kind = usize::from(u16_at(d, p + 2)).checked_sub(1).and_then(|k| TALISMANS.get(k)).unwrap_or(&"?");
+        let kind = usize::from(le16_or_0(d, p + 2)).checked_sub(1).and_then(|k| TALISMANS.get(k)).unwrap_or(&"?");
         b.info(&["Talismans", &row, "Talisman"], *kind);
         b.info(&["Talismans", &row, "Hunter"], name.as_str());
         let skill = |i: usize| if now.skills[i] == 0 { NO_SKILL } else { t.skills.get(&now.skills[i]).copied().unwrap_or("?") };

@@ -7,6 +7,7 @@
 //! creature block. The layout follows the GPL-3.0 S.T.A.L.K.E.R. Save Editor by Dmitriy-DE
 //! (`XRayContainer`, `XRayTrilogyReader`), ported here.
 
+use super::bytes::{ReadBytes, put16, u16_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -26,27 +27,13 @@ struct Rd<'a> {
     p: usize,
 }
 
+impl<'a> ReadBytes<'a> for Rd<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.p)
+    }
+}
+
 impl<'a> Rd<'a> {
-    fn take(&mut self, n: usize) -> Option<&'a [u8]> {
-        let s = self.d.get(self.p..self.p.checked_add(n)?)?;
-        self.p += n;
-        Some(s)
-    }
-    fn skip(&mut self, n: usize) -> Option<()> {
-        self.take(n).map(|_| ())
-    }
-    fn u8(&mut self) -> Option<u8> {
-        self.take(1).map(|b| b[0])
-    }
-    fn u16(&mut self) -> Option<u16> {
-        self.take(2).map(|b| u16::from_le_bytes([b[0], b[1]]))
-    }
-    fn u32(&mut self) -> Option<u32> {
-        self.take(4).map(|b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
-    }
-    fn f32(&mut self) -> Option<f32> {
-        self.u32().map(f32::from_bits)
-    }
     fn sz(&mut self) -> Option<&'a [u8]> {
         let n = self.d.get(self.p..)?.iter().position(|c| *c == 0)?;
         let s = self.take(n)?;
@@ -259,14 +246,6 @@ fn ammo_count_at(raw: &[u8], o: &Object) -> Option<usize> {
     (r.p + 2 <= o.state_len).then_some(o.state + r.p)
 }
 
-fn u16_at(d: &[u8], at: usize) -> Option<u16> {
-    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?))
-}
-
-fn put_u16(d: &mut [u8], at: usize, v: u16) {
-    d[at..at + 2].copy_from_slice(&v.to_le_bytes());
-}
-
 /// The objects of a save and where the object list starts and how long it is.
 fn layout(raw: &[u8]) -> Option<(Vec<Object>, usize, usize)> {
     let ch = chunks(raw)?;
@@ -318,9 +297,9 @@ fn clone_record(raw: &[u8], o: &Object, new_id: u16, actor: u16) -> Option<Vec<u
     if ![0, u32::MAX].contains(&story) || ![0, u32::MAX].contains(&spawn_story) {
         return None;
     }
-    put_u16(&mut rec, rel(o.id_at), new_id);
-    put_u16(&mut rec, rel(o.id_at) + 2, actor);
-    put_u16(&mut rec, rel(o.spawn_id_at), u16::MAX);
+    put16(&mut rec, rel(o.id_at), new_id);
+    put16(&mut rec, rel(o.id_at) + 2, actor);
+    put16(&mut rec, rel(o.spawn_id_at), u16::MAX);
     if let Some((_, at)) = place(raw, o) {
         let b = &mut rec[rel(at)];
         *b = if packed_place(o) { *b & 0xF0 | 3 } else { 3 };
@@ -329,7 +308,7 @@ fn clone_record(raw: &[u8], o: &Object, new_id: u16, actor: u16) -> Option<Vec<u
     if d2 != 0 {
         rec.splice(rel(o.name2.start)..rel(o.name2.end), [0u8]);
         let spawn_len = u16_at(&rec, 0)? as isize + d2;
-        put_u16(&mut rec, 0, u16::try_from(spawn_len).ok()?);
+        put16(&mut rec, 0, u16::try_from(spawn_len).ok()?);
     }
     Some(rec)
 }

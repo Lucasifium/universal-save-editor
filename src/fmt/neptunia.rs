@@ -5,6 +5,7 @@
 //! what the equipment adds). The Re;Birth1 offsets are facts taken from a public save-tools
 //! repository; the code here is written for this editor.
 
+use super::bytes::{u16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::path::{Path, PathBuf};
@@ -47,14 +48,6 @@ fn name_at(d: &[u8], l: &Layout, i: usize) -> Option<String> {
     }
     let level = u16_at(d, at + l.level)?;
     (1..=l.top_level).contains(&level).then(|| String::from_utf8_lossy(&raw[..end]).into_owned())
-}
-
-fn u16_at(d: &[u8], at: usize) -> Option<u16> {
-    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?))
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 fn layout(d: &[u8]) -> Option<&'static Layout> {

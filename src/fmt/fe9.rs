@@ -3,6 +3,7 @@
 //! with the highest save count. Layout and names after RyudoSynbios/game-tools-collection (MIT;
 //! see THIRD_PARTY_NOTICES.md).
 
+use super::bytes::be32_or_0;
 use super::fields::{Builder, Checksum, Choices, Kind};
 use crate::i18n::tx;
 use crate::tree::{ItemFirst, TreeDoc};
@@ -61,19 +62,15 @@ fn u16_at(d: &[u8], at: usize) -> usize {
     d.get(at..at + 2).map_or(0, |b| usize::from(b[0]) << 8 | usize::from(b[1]))
 }
 
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    d.get(at..at + 4).map_or(0, |b| u32::from_be_bytes([b[0], b[1], b[2], b[3]]))
-}
-
 /// The save count of the block at `at`, if one is there in full.
 fn block(d: &[u8], at: usize) -> Option<(u32, usize)> {
-    let size = u32_at(d, at + 12) as usize;
+    let size = be32_or_0(d, at + 12) as usize;
     let ok = matches!(d.get(at..at + 3), Some(b"FE8"));
-    (ok && matches!(size, 0x4000 | 0x6000) && at - 0x40 + size <= d.len()).then(|| (u32_at(d, at + 8), size))
+    (ok && matches!(size, 0x4000 | 0x6000) && at - 0x40 + size <= d.len()).then(|| (be32_or_0(d, at + 8), size))
 }
 
 fn sum(d: &[u8], at: usize, size: usize) -> u32 {
-    super::borderlands::crc32(&d[at + 0x30..at - 0x40 + size])
+    super::crc32(&d[at + 0x30..at - 0x40 + size])
 }
 
 /// Where the newest block of every slot in use starts.
@@ -279,13 +276,13 @@ mod tests {
         assert_eq!(out[..at], d[..at]);
         assert_eq!((out[p + 9], out[p + 10]), (20, 255));
         assert_eq!((u16_at(&out, p + 0x3E), out[p + 0x40], out[p + 0x3D]), (19, 1, 0x80));
-        assert_eq!(u32_at(&out, at + 0x10), sum(&out, at, BLOCK));
+        assert_eq!(be32_or_0(&out, at + 0x10), sum(&out, at, BLOCK));
 
         // A plain value alone is sealed too.
         let mut doc = parse(&out).unwrap();
         doc.set("/Slots/Slot 1/Funds", 1234.into()).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!((u32_at(&out, at + 0x94), u32_at(&out, at + 0x10)), (1234, sum(&out, at, BLOCK)));
+        assert_eq!((be32_or_0(&out, at + 0x94), be32_or_0(&out, at + 0x10)), (1234, sum(&out, at, BLOCK)));
     }
 
     #[test]
@@ -303,7 +300,7 @@ mod tests {
             let Ok(mut doc) = parse(&d) else { println!("no: {:?}", f.file_name()); continue };
             assert_eq!(doc.to_bytes().unwrap(), d);
             for (_, at) in slots(&d) {
-                assert_eq!(u32_at(&d, at + 0x10), sum(&d, at, BLOCK));
+                assert_eq!(be32_or_0(&d, at + 0x10), sum(&d, at, BLOCK));
             }
             let fields: Vec<String> = doc.editable.iter().map(|(p, _)| p.to_string()).collect();
             let mut n = 0;

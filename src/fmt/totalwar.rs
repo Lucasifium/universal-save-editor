@@ -17,6 +17,7 @@ use crate::tree::{Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 use std::sync::Arc;
+use super::bytes::{size16_at, size_at};
 
 pub const KIND: &str = "Total War campaign save";
 const HEADER: usize = 16;
@@ -48,13 +49,6 @@ fn put_varint(mut v: usize) -> Vec<u8> {
     groups
 }
 
-fn u16_at(d: &[u8], p: usize) -> Option<usize> {
-    Some(u16::from_le_bytes(d.get(p..p + 2)?.try_into().ok()?) as usize)
-}
-fn u32_at(d: &[u8], p: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(p..p + 4)?.try_into().ok()?) as usize)
-}
-
 /// The name tables at the end of an ESF file.
 #[allow(dead_code)]
 struct Esf<'a> {
@@ -66,33 +60,33 @@ struct Esf<'a> {
 }
 
 fn open(d: &[u8]) -> Option<Esf<'_>> {
-    if u32_at(d, 0)? != 0xABCA {
+    if size_at(d, 0)? != 0xABCA {
         return None;
     }
-    let off = u32_at(d, 12)?;
+    let off = size_at(d, 12)?;
     let mut p = off;
-    let n = u16_at(d, p)?;
+    let n = size16_at(d, p)?;
     p += 2;
     let mut names = Vec::with_capacity(n);
     for _ in 0..n {
-        let l = u16_at(d, p)?;
+        let l = size16_at(d, p)?;
         names.push(String::from_utf8_lossy(d.get(p + 2..p + 2 + l)?).into_owned());
         p += 2 + l;
     }
-    let c = u32_at(d, p)?;
+    let c = size_at(d, p)?;
     p += 4;
     for _ in 0..c {
-        let l = u16_at(d, p)?;
+        let l = size16_at(d, p)?;
         p += 2 + 2 * l + 4;
     }
-    let c = u32_at(d, p)?;
+    let c = size_at(d, p)?;
     p += 4;
     let mut ascii = HashMap::new();
     for _ in 0..c {
-        let l = u16_at(d, p)?;
+        let l = size16_at(d, p)?;
         let s = String::from_utf8_lossy(d.get(p + 2..p + 2 + l)?).into_owned();
         p += 2 + l;
-        ascii.insert(u32_at(d, p)?, s);
+        ascii.insert(size_at(d, p)?, s);
         p += 4;
     }
     (p <= d.len()).then_some(Esf { d, names, ascii, end: off })
@@ -122,7 +116,7 @@ fn rec_at(d: &[u8], start: usize) -> Option<Rec> {
     }
     let mut p = start + 1;
     let name = if start == HEADER || t & 0x20 != 0 {
-        let n = u16_at(d, p)?;
+        let n = size16_at(d, p)?;
         p += 3;
         n
     } else {
@@ -283,7 +277,7 @@ fn treasuries(d: &[u8]) -> Result<(Vec<Treasury>, Option<String>), String> {
         let name = fk
             .iter()
             .find_map(|n| match n {
-                Node::Val { start, t: 0x0f | 0x21 | 0x25, .. } => u32_at(d, start + 1).and_then(|i| e.ascii.get(&i).cloned()),
+                Node::Val { start, t: 0x0f | 0x21 | 0x25, .. } => size_at(d, start + 1).and_then(|i| e.ascii.get(&i).cloned()),
                 _ => None,
             })
             .unwrap_or_default();
@@ -319,7 +313,7 @@ fn treasuries(d: &[u8]) -> Result<(Vec<Treasury>, Option<String>), String> {
         let texts: Vec<String> = children(d, h.body, h.end)?
             .iter()
             .filter_map(|n| match n {
-                Node::Val { start, t: 0x0f | 0x21 | 0x25, .. } => u32_at(d, start + 1).and_then(|i| e.ascii.get(&i).cloned()),
+                Node::Val { start, t: 0x0f | 0x21 | 0x25, .. } => size_at(d, start + 1).and_then(|i| e.ascii.get(&i).cloned()),
                 _ => None,
             })
             .collect();
@@ -346,7 +340,7 @@ fn set_treasury(d: &[u8], i: usize, v: i32) -> Result<Vec<u8>, String> {
         p.add(at, at + len, enc);
     }
     let mut out = p.apply(d)?;
-    let off = u32_at(&out, 12).ok_or("bad header")? as i64 + acc;
+    let off = size_at(&out, 12).ok_or("bad header")? as i64 + acc;
     out[12..16].copy_from_slice(&(off as u32).to_le_bytes());
     Ok(out)
 }
@@ -373,11 +367,11 @@ fn unwrap(d: &[u8]) -> Result<Wrapped, String> {
     let ik = children(d, info.body, info.end).ok_or("bad info")?;
     let size = match ik.first() {
         Some(Node::Val { start, t, .. }) => match t {
-            0x08 => u32_at(d, start + 1).ok_or("bad size")?,
+            0x08 => size_at(d, start + 1).ok_or("bad size")?,
             0x14 => 0,
             0x15 => 1,
             0x16 => d[start + 1] as usize,
-            0x17 => u16_at(d, start + 1).ok_or("bad size")?,
+            0x17 => size16_at(d, start + 1).ok_or("bad size")?,
             0x18 => ((d[start + 1] as usize) << 16) | ((d[start + 2] as usize) << 8) | d[start + 3] as usize,
             _ => return Err("unknown size encoding".into()),
         },
@@ -451,7 +445,7 @@ fn rewrap(d: &[u8], inner: &[u8]) -> Result<Vec<u8>, String> {
     let acc = delta + enc.len() as i64 - root.size_len as i64;
     p.add(root.size_at, root.size_at + root.size_len, enc);
     let mut out = p.apply(d)?;
-    let off = u32_at(&out, 12).ok_or("bad header")? as i64 + acc;
+    let off = size_at(&out, 12).ok_or("bad header")? as i64 + acc;
     out[12..16].copy_from_slice(&(off as u32).to_le_bytes());
     Ok(out)
 }
@@ -496,7 +490,7 @@ impl Backend for TwBackend {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() > 64 && u32_at(d, 0) == Some(0xABCA) && open(d).is_some_and(|e| e.names.first().is_some_and(|n| n == "CAMPAIGN_SAVE_GAME") || e.names.iter().any(|n| n == "COMPRESSED_DATA"))
+    d.len() > 64 && size_at(d, 0) == Some(0xABCA) && open(d).is_some_and(|e| e.names.first().is_some_and(|n| n == "CAMPAIGN_SAVE_GAME") || e.names.iter().any(|n| n == "COMPRESSED_DATA"))
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -510,7 +504,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             if let Some(b) = child_rec(&e, &kids, "BUILD") {
                 if let Some(Node::Val { start, .. }) = children(&w.inner, b.body, b.end).and_then(|k| k.first().copied()) {
                     let (_, l) = varint(&w.inner, start + 1).unwrap_or((0, 0));
-                    if let Some(t) = u32_at(&w.inner, start + 1 + l).and_then(|i| e.ascii.get(&i)) {
+                    if let Some(t) = size_at(&w.inner, start + 1 + l).and_then(|i| e.ascii.get(&i)) {
                         save.insert("Build".into(), t.clone().into());
                     }
                 }

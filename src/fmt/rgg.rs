@@ -2,8 +2,7 @@
 //! Kiwami 3 and Pirate Yakuza; binary in Ishin), XORed with a repeating per-game key, then a
 //! 32-bit check of the plain data. Keys, which games use which check and Ishin's 16-byte
 //! trailer are from rgg_save_tool_py (MIT; keys found by its contributors), and the
-//! Adler-32-from-0 check from SutandoTsukai181's yk2_save. Kiwami 2 and Like a Dragon were
-//! checked against sample saves.
+//! Adler-32-from-0 check from SutandoTsukai181's yk2_save.
 
 /// (games, key)
 pub const KEYS: [(&str, &[u8]); 6] = [

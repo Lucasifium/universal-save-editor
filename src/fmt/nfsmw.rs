@@ -6,6 +6,7 @@
 //! range, are as published by nfsmw-save-editor (x07x08, Unlicense). The cars, their parts, the
 //! reward markers and the CRCs follow nfsmw-studio (GPL-3.0) and are read on PC only.
 
+use super::bytes::{le16, le32};
 use super::nfsmw_names::{CARS, MARKERS, PARTS};
 use crate::tree::{Backend, TreeDoc};
 use md5::{Digest, Md5};
@@ -103,7 +104,7 @@ fn all_markers(view: &Value) -> u64 {
 }
 
 fn markers(d: &[u8]) -> impl Iterator<Item = (usize, [u32; 3])> + '_ {
-    (0..MARKER.1).map(|i| MARKER.0 + i * 12).map(|at| (at, [u32at(d, at), u32at(d, at + 4), u32at(d, at + 8)]))
+    (0..MARKER.1).map(|i| MARKER.0 + i * 12).map(|at| (at, [le32(d, at), le32(d, at + 4), le32(d, at + 8)]))
 }
 
 fn marker_count(d: &[u8], kind: u32) -> usize {
@@ -150,7 +151,7 @@ impl Backend for B {
                 Leaf::Count(at) => put(&mut out, at, &(n as u16).to_le_bytes()),
                 Leaf::Level(at, _) => put(&mut out, at, &(n as u32).to_le_bytes()),
                 Leaf::Junkman(at, bit) => {
-                    let bits = u32at(&out, at) & !(1 << bit) | u32::from(v == &Value::Bool(true)) << bit;
+                    let bits = le32(&out, at) & !(1 << bit) | u32::from(v == &Value::Bool(true)) << bit;
                     put(&mut out, at, &bits.to_le_bytes());
                 }
                 Leaf::Marker(kind) => counts.push((kind, n as usize)),
@@ -164,7 +165,7 @@ impl Backend for B {
         let h = hash(&out);
         let n = out.len();
         out[n - 16..].copy_from_slice(&h);
-        if crcs(n).iter().all(|&(at, from, to)| u32at(&self.data, at) == crc(&self.data[from..to])) {
+        if crcs(n).iter().all(|&(at, from, to)| le32(&self.data, at) == crc(&self.data[from..to])) {
             for (at, from, to) in crcs(n) {
                 let c = crc(&out[from..to]);
                 put(&mut out, at, &c.to_le_bytes());
@@ -223,14 +224,6 @@ fn put(d: &mut [u8], at: usize, bytes: &[u8]) {
     d[at..at + bytes.len()].copy_from_slice(bytes);
 }
 
-fn u16at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes(d[at..at + 2].try_into().unwrap())
-}
-
-fn u32at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
-}
-
 /// Builds the view and notes what can be edited in it.
 struct Reader<'a> {
     d: &'a [u8],
@@ -240,12 +233,12 @@ struct Reader<'a> {
 impl Reader<'_> {
     fn value(&mut self, ptr: String, leaf: Leaf) -> Value {
         let v = match leaf {
-            Leaf::Money => u32at(self.d, MONEY).into(),
-            Leaf::Bounty(at) => u32at(self.d, at).into(),
-            Leaf::Heat(at) => crate::tree::f32_value(f32::from_bits(u32at(self.d, at))),
-            Leaf::Count(at) => u16at(self.d, at).into(),
-            Leaf::Level(at, _) => u32at(self.d, at).into(),
-            Leaf::Junkman(at, bit) => (u32at(self.d, at) >> bit & 1 == 1).into(),
+            Leaf::Money => le32(self.d, MONEY).into(),
+            Leaf::Bounty(at) => le32(self.d, at).into(),
+            Leaf::Heat(at) => crate::tree::f32_value(f32::from_bits(le32(self.d, at))),
+            Leaf::Count(at) => le16(self.d, at).into(),
+            Leaf::Level(at, _) => le32(self.d, at).into(),
+            Leaf::Junkman(at, bit) => (le32(self.d, at) >> bit & 1 == 1).into(),
             Leaf::Marker(kind) => marker_count(self.d, kind).into(),
         };
         // A value past its limit stays as it is.
@@ -270,10 +263,10 @@ impl Reader<'_> {
     fn cars(&mut self) -> [Vec<Value>; 2] {
         let d = self.d;
         let mut out = [vec![], vec![]];
-        let used: Vec<usize> = (0..CAR.1).map(|i| CAR.0 + i * 20).take_while(|at| u16at(d, at + 18) == 0xCDCD).filter(|at| u32at(d, *at) != u32::MAX && matches!(u16at(d, at + 12), 2 | 4 | 66)).collect();
+        let used: Vec<usize> = (0..CAR.1).map(|i| CAR.0 + i * 20).take_while(|at| le16(d, at + 18) == 0xCDCD).filter(|at| le32(d, *at) != u32::MAX && matches!(le16(d, at + 12), 2 | 4 | 66)).collect();
         for at in &used {
-            let Some(model) = CARS.iter().find(|c| (c.0, c.1) == (u32at(d, at + 4), u32at(d, at + 8))) else { continue };
-            let mine = u16at(d, at + 12) == 4;
+            let Some(model) = CARS.iter().find(|c| (c.0, c.1) == (le32(d, at + 4), le32(d, at + 8))) else { continue };
+            let mine = le16(d, at + 12) == 4;
             let list = if mine { "/My Cars" } else { "/Cars" };
             let ptr = format!("{list}/{}", out[usize::from(mine)].len());
             let mut car = Map::from_iter([("Car".to_string(), Value::from(model.2))]);
@@ -386,10 +379,10 @@ mod tests {
         assert_eq!(doc.view.pointer("/Profile/Total bounty").unwrap(), 250_000);
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));
-        assert!(crcs(PC).iter().all(|&(at, from, to)| u32at(&out, at) == crc(&out[from..to])));
-        assert_eq!(u32at(&out, MONEY), 9_999_999);
-        assert_eq!(u32at(&out, PART + LEVELS + 4), 4);
-        assert_eq!(u32at(&out, PART + JUNKMAN), 1 << 6);
+        assert!(crcs(PC).iter().all(|&(at, from, to)| le32(&out, at) == crc(&out[from..to])));
+        assert_eq!(le32(&out, MONEY), 9_999_999);
+        assert_eq!(le32(&out, PART + LEVELS + 4), 4);
+        assert_eq!(le32(&out, PART + JUNKMAN), 1 << 6);
         assert_eq!((marker_count(&out, 21), marker_count(&out, 2)), (1, 2));
         let back = parse(&out).unwrap();
         assert_eq!(back.view, doc.view);

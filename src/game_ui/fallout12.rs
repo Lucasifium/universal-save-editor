@@ -2,26 +2,13 @@
 
 use crate::i18n::{tr, tr_any, trf};
 use crate::widgets::ListBox;
-use super::{columns, panel, GameCtx};
-use crate::json_view::pointer_escape;
+use super::{columns, join, keys, panel, GameCtx};
 use eframe::egui::{self, Color32, RichText, Ui};
-use serde_json::Value;
 
 const GREEN: Color32 = Color32::from_rgb(80, 235, 100);
 const DIM: Color32 = Color32::from_rgb(56, 170, 70);
 const SCREEN: Color32 = Color32::from_rgb(6, 20, 8);
 const CARD: Color32 = Color32::from_rgb(12, 36, 15);
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
-
-fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
-    match cx.get(p) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
-}
 
 /// Green-on-black colours for everything drawn inside.
 fn pipboy_visuals(ui: &mut Ui) {

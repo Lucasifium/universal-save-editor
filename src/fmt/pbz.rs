@@ -17,10 +17,13 @@
 //! codec (Oodle only with the library the game installs, loaded from this computer) and
 //! sealed with a fresh nonce, and the directory is written again.
 
+use super::doometernal::j0;
 use aes::cipher::{BlockEncrypt, KeyInit};
 use aes::Aes256;
 use serde_json::{Map, Value};
-use std::io::{Read, Write};
+use std::io::Read;
+use super::bytes::{size16_at, size_at};
+use super::zlib::zlib;
 
 const TABLE_A: [u8; 32] = [
     0xf9, 0x29, 0x5b, 0x79, 0x5f, 0x2d, 0x10, 0x12, 0xbe, 0xa5, 0x64, 0xd9, 0xf9, 0x84, 0x94, 0x43, 0xac, 0xf0, 0x7e, 0x18, 0xda, 0x4c, 0x34, 0xf0, 0xe6, 0x99, 0x9f, 0x26, 0xe0, 0xd1, 0x42, 0x56,
@@ -53,13 +56,6 @@ fn ctr(c: &Aes256, j0: u128, data: &mut [u8]) {
             *b ^= k;
         }
     }
-}
-
-fn j0(nonce: &[u8]) -> u128 {
-    let mut b = [0u8; 16];
-    b[..12].copy_from_slice(nonce);
-    b[15] = 1;
-    u128::from_be_bytes(b)
 }
 
 fn unseal(b: &[u8]) -> Option<Vec<u8>> {
@@ -130,19 +126,11 @@ pub fn looks(d: &[u8]) -> bool {
     d.len() > 12 + 36 && d.starts_with(b"PBZS") && d[4] == 3 && d[12..18] == SEAL[..6]
 }
 
-fn le16(d: &[u8], o: usize) -> Option<usize> {
-    Some(u16::from_le_bytes(d.get(o..o + 2)?.try_into().ok()?) as usize)
-}
-
-fn le32(d: &[u8], o: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(o..o + 4)?.try_into().ok()?) as usize)
-}
-
 /// Opens the save: the slots as one JSON document (see the module notes).
 pub fn unpack(d: &[u8]) -> Result<(Layout, Vec<u8>), String> {
     let bad = || "the save's directory is damaged".to_string();
-    let count = le16(d, 6).ok_or_else(bad)?;
-    let dir_len = le32(d, 8).ok_or_else(bad)?;
+    let count = size16_at(d, 6).ok_or_else(bad)?;
+    let dir_len = size_at(d, 8).ok_or_else(bad)?;
     let dir = unseal(d.get(12..12 + dir_len).ok_or_else(bad)?).ok_or("the save's directory doesn't decrypt (damaged, or not a Phantom Blade Zero save)")?;
     if dir.get(..12) != Some(&d[..12]) {
         return Err(bad());
@@ -153,16 +141,16 @@ pub fn unpack(d: &[u8]) -> Result<(Layout, Vec<u8>), String> {
     let mut game = vec![];
     let mut other = Map::new();
     for _ in 0..count {
-        let n = le16(&dir, pos).ok_or_else(bad)?;
+        let n = size16_at(&dir, pos).ok_or_else(bad)?;
         let name = String::from_utf8(dir.get(pos + 2..pos + 2 + n).ok_or_else(bad)?.to_vec()).map_err(|_| bad())?;
         pos += 2 + n;
         let rec = dir.get(pos..pos + 14).ok_or_else(bad)?;
         let (codec, flag) = (rec[0], rec[1]);
-        let raw = le32(rec, 2).ok_or_else(bad)?;
+        let raw = size_at(rec, 2).ok_or_else(bad)?;
         if raw > MAX_SLOT {
             return Err(format!("the slot {name} says it is larger than any save ({raw} bytes)"));
         }
-        let (off, size) = (le32(rec, 6).ok_or_else(bad)?, le32(rec, 10).ok_or_else(bad)?);
+        let (off, size) = (size_at(rec, 6).ok_or_else(bad)?, size_at(rec, 10).ok_or_else(bad)?);
         pos += 14;
         let sealed = d.get(base + off..base + off + size).ok_or_else(bad)?.to_vec();
         let plain = unseal(&sealed).ok_or_else(|| format!("the slot {name} doesn't decrypt"))?;
@@ -248,9 +236,7 @@ pub fn pack(l: &Layout, json: &[u8]) -> Result<Vec<u8>, String> {
                 }
             }
             1 => {
-                let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-                e.write_all(&text).map_err(|e| e.to_string())?;
-                e.finish().map_err(|e| e.to_string())?
+                zlib(&text, 6)
             }
             _ => crate::oodle::compress(&text).ok_or("Couldn't pack the slot again (no compression library found)")?,
         };
@@ -293,11 +279,9 @@ pub(crate) mod tests {
     pub(crate) fn sample() -> Vec<u8> {
         let game = br#"{"PBZGameSystem":{"HasGameTime":2495,"CycleCount":0},"Inventory":{"InventoryInfos":{"Mat_Iron":{"CurrentAmount":12,"MaxAmount":999}}},"Player":{"RemainingDays":65,"Dust":1500,"UltimateCharge":68.77584838867188,"SpiritShadow":4}}"#;
         let adv = br#"{"Options":{"Lang":"en"}}"#;
-        let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-        z.write_all(game).unwrap();
         let slots: Vec<(&str, u8, usize, Vec<u8>)> = vec![
             ("__Advanced__", 0, adv.len(), seal_with(&[&[0xCC, 0x0A][..], adv].concat(), [1; 12])),
-            ("ManualSave1", 1, game.len(), seal_with(&z.finish().unwrap(), [2; 12])),
+            ("ManualSave1", 1, game.len(), seal_with(&zlib(game, 6), [2; 12])),
         ];
         let mut body = vec![];
         let mut off = 0;

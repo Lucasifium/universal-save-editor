@@ -16,6 +16,7 @@ use std::rc::Rc;
 use std::sync::Arc;
 
 use super::sumfind::Algo;
+use super::zlib::{deflate, zlib};
 
 /// The archive entry the player is shown under (it is not a file of the archive).
 pub const PLAYER: &str = "db/~local_player";
@@ -31,9 +32,7 @@ fn fail(e: std::io::Error) -> Status {
 struct Zlib;
 impl Compressor for Zlib {
     fn encode(&self, b: Vec<u8>) -> rusty_leveldb::Result<Vec<u8>> {
-        let mut e = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
-        e.write_all(&b).map_err(fail)?;
-        e.finish().map_err(fail)
+        Ok(zlib(&b, 6))
     }
     fn decode(&self, b: Vec<u8>) -> rusty_leveldb::Result<Vec<u8>> {
         let mut o = vec![];
@@ -45,9 +44,7 @@ impl Compressor for Zlib {
 struct Deflate;
 impl Compressor for Deflate {
     fn encode(&self, b: Vec<u8>) -> rusty_leveldb::Result<Vec<u8>> {
-        let mut e = flate2::write::DeflateEncoder::new(vec![], flate2::Compression::default());
-        e.write_all(&b).map_err(fail)?;
-        e.finish().map_err(fail)
+        Ok(deflate(&b, 6))
     }
     fn decode(&self, b: Vec<u8>) -> rusty_leveldb::Result<Vec<u8>> {
         let mut o = vec![];

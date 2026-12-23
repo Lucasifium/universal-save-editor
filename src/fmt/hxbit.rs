@@ -5,6 +5,7 @@
 //! Layout from the hxbit sources (HeapsIO, MIT). Numbers are written in as few bytes as fit and
 //! nothing holds an offset, so lists can grow and text can change length.
 
+use super::bytes::ReadBytes;
 use serde_json::{Map, Number, Value};
 use std::collections::HashMap;
 
@@ -80,23 +81,15 @@ struct Reader<'a> {
     at: usize,
 }
 
+impl<'a> ReadBytes<'a> for Reader<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.at)
+    }
+}
+
 impl Reader<'_> {
-    fn take(&mut self, n: usize) -> Option<&[u8]> {
-        let s = self.d.get(self.at..self.at.checked_add(n)?)?;
-        self.at += n;
-        Some(s)
-    }
-
-    fn byte(&mut self) -> Option<u8> {
-        self.take(1).map(|b| b[0])
-    }
-
-    fn i32(&mut self) -> Option<i32> {
-        Some(i32::from_le_bytes(self.take(4)?.try_into().ok()?))
-    }
-
     fn int(&mut self) -> Option<i32> {
-        match self.byte()? {
+        match self.u8()? {
             0x80 => self.i32(),
             b => Some(b.into()),
         }
@@ -139,7 +132,7 @@ impl Reader<'_> {
             return None;
         }
         let inner = |r: &mut Self| r.kind(depth + 1).map(Box::new);
-        Some(match self.byte()?.checked_sub(1)? {
+        Some(match self.u8()?.checked_sub(1)? {
             // An enum's flags are one number too.
             0 => Type::Int,
             16 => {
@@ -171,7 +164,7 @@ impl Reader<'_> {
                         return None;
                     }
                     let name = r.text()??;
-                    r.byte()?;
+                    r.u8()?;
                     Some((name, r.kind(depth + 1)?))
                 };
                 Type::Fields(self.list(field)??)
@@ -210,14 +203,14 @@ impl Reader<'_> {
             Type::Float => Node::Float(f32::from_le_bytes(self.take(4)?.try_into().ok()?)),
             Type::Double => Node::Double(f64::from_le_bytes(self.take(8)?.try_into().ok()?)),
             Type::Int64 => Node::Int64(i64::from_le_bytes(self.take(8)?.try_into().ok()?)),
-            Type::Bool => match self.byte()? {
+            Type::Bool => match self.u8()? {
                 0 => Node::Bool(false),
                 1 => Node::Bool(true),
                 _ => return None,
             },
             Type::Text => self.text()?.map_or(Node::Null, Node::Text),
             Type::Bytes => self.bytes()?.map_or(Node::Null, Node::Bytes),
-            Type::Enum => match self.byte()? {
+            Type::Enum => match self.u8()? {
                 0 => Node::Null,
                 b => Node::Enum(b - 1),
             },
@@ -227,7 +220,7 @@ impl Reader<'_> {
                 let pair = |r: &mut Self| Some((r.value(k, classes, seen, depth + 1)?, r.value(v, classes, seen, depth + 1)?));
                 self.list(pair)?.map_or(Node::Null, Node::Map)
             }
-            Type::Maybe(t) => match self.byte()? {
+            Type::Maybe(t) => match self.u8()? {
                 0 => Node::Null,
                 1 => self.value(t, classes, seen, depth + 1)?,
                 _ => return None,
@@ -455,7 +448,7 @@ impl Block {
     /// for byte is accepted.
     pub fn parse(d: &[u8], root: &str) -> Option<Block> {
         let mut r = Reader { d, at: 0 };
-        if r.text()??.as_str() != "HXS" || r.byte()? != 1 {
+        if r.text()??.as_str() != "HXS" || r.u8()? != 1 {
             return None;
         }
         let mut names = vec![];
@@ -468,7 +461,7 @@ impl Block {
         let mut classes = Classes::new();
         for name in names {
             r.int()?;
-            r.byte()?;
+            r.u8()?;
             let fields = r.list(|r| r.text()?)??;
             let types = r.list(|r| r.kind(0))??;
             if fields.len() != types.len() {

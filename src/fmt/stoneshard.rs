@@ -4,7 +4,8 @@
 //! (denbkh, Apache-2.0).
 
 use md5::{Digest, Md5};
-use std::io::{Read, Write};
+use std::io::Read;
+use super::zlib::zlib;
 
 const OLD_SALT: &str = "stOne!characters_v1!shArd";
 
@@ -61,9 +62,7 @@ pub fn pack(salt: &str, data: &[u8]) -> Result<Vec<u8>, String> {
     let mut text = json.clone();
     text.extend_from_slice(md5_hex(&json, salt).as_bytes());
     text.push(0);
-    let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-    z.write_all(&text).map_err(|e| e.to_string())?;
-    z.finish().map_err(|e| e.to_string())
+    Ok(zlib(&text, 6))
 }
 
 #[cfg(test)]

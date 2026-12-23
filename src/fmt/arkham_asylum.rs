@@ -3,6 +3,7 @@
 //! the loaded maps, thousands of flags by name, then the player. Only the runs that change are packed
 //! again.
 
+use super::bytes::size_be_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -15,10 +16,6 @@ const HEAD: usize = 24;
 /// the experience of the next one, and the level.
 const PLAYER: usize = 28;
 
-fn be(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_be_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// One packed run of up to 128 KiB: its bytes in the file and its unpacked size.
 type Run = (std::ops::Range<usize>, usize);
 
@@ -26,11 +23,11 @@ type Run = (std::ops::Range<usize>, usize);
 fn runs(d: &[u8], mut at: usize, end: usize) -> Option<Vec<Run>> {
     let mut out = vec![];
     while at < end {
-        let (packed, size) = (be(d, at + 8)?, be(d, at + 12)?);
+        let (packed, size) = (size_be_at(d, at + 8)?, size_be_at(d, at + 12)?);
         let start = at + HEAD;
-        let known = d.get(at..at + 4) == Some(&TAG[..]) && be(d, at + 4)? == BLOCK;
+        let known = d.get(at..at + 4) == Some(&TAG[..]) && size_be_at(d, at + 4)? == BLOCK;
         // One block in each run, listed again right after the header.
-        if !known || size == 0 || size > BLOCK || (be(d, at + 16)?, be(d, at + 20)?) != (packed, size) {
+        if !known || size == 0 || size > BLOCK || (size_be_at(d, at + 16)?, size_be_at(d, at + 20)?) != (packed, size) {
             return None;
         }
         at = start.checked_add(packed).filter(|&e| e <= end)?;
@@ -45,8 +42,8 @@ fn runs(d: &[u8], mut at: usize, end: usize) -> Option<Vec<Run>> {
 
 /// The runs of the story, and where it ends.
 fn story(d: &[u8]) -> Option<(Vec<Run>, usize)> {
-    let start = be(d, 0)?.checked_add(8)?;
-    let end = start.checked_add(be(d, 4)?).filter(|&e| e <= d.len())?;
+    let start = size_be_at(d, 0)?.checked_add(8)?;
+    let end = start.checked_add(size_be_at(d, 4)?).filter(|&e| e <= d.len())?;
     runs(d, 8, start)?;
     // Some copies are filled up to a fixed size with zeros.
     let runs = runs(d, start, end)?;
@@ -63,13 +60,13 @@ fn unpack(d: &[u8], runs: &[Run]) -> Option<Vec<u8>> {
 
 /// Steps over an Unreal string: a signed length (negative for UTF-16), then the characters.
 fn text(d: &[u8], at: usize) -> Option<usize> {
-    let n = be(d, at)? as u32 as i32;
+    let n = size_be_at(d, at)? as u32 as i32;
     let size = n.unsigned_abs() as usize * if n < 0 { 2 } else { 1 };
     (at + 4).checked_add(size).filter(|&e| e <= d.len())
 }
 
 fn texts(d: &[u8], at: usize) -> Option<usize> {
-    (0..be(d, at)?).try_fold(at + 4, |at, _| text(d, at))
+    (0..size_be_at(d, at)?).try_fold(at + 4, |at, _| text(d, at))
 }
 
 /// Where the player's numbers stand in the story.
@@ -82,7 +79,7 @@ fn player(s: &[u8]) -> Option<usize> {
     let at = texts(s, texts(s, mission)?)?;
     let f = |i: usize| s.get(at + i..at + i + 4).map(|b| f32::from_be_bytes(b.try_into().unwrap()));
     let (xp, from, next, level) = (f(12)?, f(16)?, f(20)?, f(24)?);
-    ((1..=200).contains(&be(s, at)?) && from <= xp && from < next && (0.0..100.0).contains(&level) && xp.fract() == 0.0).then_some(at)
+    ((1..=200).contains(&size_be_at(s, at)?) && from <= xp && from < next && (0.0..100.0).contains(&level) && xp.fract() == 0.0).then_some(at)
 }
 
 pub fn looks(d: &[u8]) -> bool {

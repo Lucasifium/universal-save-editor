@@ -45,15 +45,14 @@ pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::fmt::zlib::gzip;
 
     #[test]
     fn the_header_is_kept_and_unchanged_files_come_back_exactly() {
         let mut msg = vec![0u8, 1, 0, 0, 0, 0xff, 0xff, 0xff, 0xff, 1, 0, 0, 0, 0, 0, 0, 0, 11];
         msg.extend_from_slice(&[0; 20]);
         let mut f = vec![7u8; HEAD];
-        let mut z = GzEncoder::new(Vec::new(), Compression::fast());
-        z.write_all(&msg).unwrap();
-        f.extend(z.finish().unwrap());
+        f.extend(gzip(&msg, 1));
         let (p, inner) = open(&f).unwrap();
         assert_eq!(inner, msg);
         assert_eq!(close(&p, &inner).unwrap(), f);

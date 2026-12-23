@@ -4,6 +4,7 @@
 //! follows its last property.
 
 use crate::i18n::tx;
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -53,10 +54,6 @@ const SECOND: [(&str, u32); 14] = [
     ("Sniper rifle", 12),
     ("Cannon", 13),
 ];
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 fn key(class: u32, number: u32, kind: u32) -> u32 {
     class << 16 | number << 8 | kind

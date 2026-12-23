@@ -5,6 +5,7 @@
 //! fills the record and moves the sizes and the index along. Things are named by a hash of the
 //! game's own Japanese id. Layout, names and rules ported from mjsxi's fe-save-editor (GPL-3.0).
 
+use super::bytes::{le32_or_0, put32};
 use super::fields::{Builder, Checksum, Choices, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -551,14 +552,6 @@ fn read(d: &[u8]) -> Option<Save> {
     Some(Save { player, units, convoy, sections })
 }
 
-fn put32(d: &mut [u8], at: usize, v: u32) {
-    d[at..at + 4].copy_from_slice(&v.to_le_bytes());
-}
-
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    d.get(at..at + 4).map_or(0, |b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
-}
-
 /// Swaps pieces of the file for others, last one first, and moves along the size of the section
 /// and unit around each piece and the index of the sections after it.
 fn splice(d: &mut Vec<u8>, units: &[Unit], mut pieces: Vec<(Range<usize>, Vec<u8>)>) {
@@ -570,7 +563,7 @@ fn splice(d: &mut Vec<u8>, units: &[Unit], mut pieces: Vec<(Range<usize>, Vec<u8
         let mut section = 0;
         for i in 0..32 {
             let slot = INDEX + 4 + i * 4;
-            let v = u32_at(d, slot);
+            let v = le32_or_0(d, slot);
             if v as usize > start {
                 put32(d, slot, v.wrapping_add(grown));
             } else if v != 0 {
@@ -578,17 +571,17 @@ fn splice(d: &mut Vec<u8>, units: &[Unit], mut pieces: Vec<(Range<usize>, Vec<u8
             }
         }
         for size in [section + 4].into_iter().chain(units.iter().find(|u| u.at.contains(&start)).map(|u| u.at.start)) {
-            let v = u32_at(d, size).wrapping_add(grown);
+            let v = le32_or_0(d, size).wrapping_add(grown);
             put32(d, size, v);
         }
     }
 }
 
 fn reseal(d: &mut Vec<u8>) {
-    let crc = crate::fmt::borderlands::crc32(&d[..HEADER_CRC]);
+    let crc = crate::fmt::crc32(&d[..HEADER_CRC]);
     put32(d, HEADER_CRC, crc);
     let end = d.len() - 4;
-    let crc = crate::fmt::borderlands::crc32(&d[..end]);
+    let crc = crate::fmt::crc32(&d[..end]);
     put32(d, end, crc);
 }
 
@@ -646,7 +639,7 @@ fn change_class(d: &mut [u8], u: &Unit, new: u32, difficulty: u8) -> Result<(), 
     d[u.level + 2] = i64::from(d[u.level + 2]).min(hp).clamp(1, 255) as u8;
     d[u.inner_level] = inner as u8;
     let weapons = first_weapons(c);
-    let known = u32_at(d, u.weapons) | weapons;
+    let known = le32_or_0(d, u.weapons) | weapons;
     put32(d, u.weapons, known);
     put32(d, u.weapons + 4, weapons);
     Ok(())
@@ -666,7 +659,7 @@ fn item_record(d: &[u8], old: &Carried, name: &str, uses: Option<u32>, forge: Op
     out.extend(SOME.to_le_bytes());
     out.extend(id.to_le_bytes());
     let (kept, flags, engraving) = match old.item {
-        Some((_, at)) => (d[at + 1], u32_at(d, at + 2), if item.engrave { d[at + 6..old.at.end].to_vec() } else { NONE.to_le_bytes().to_vec() }),
+        Some((_, at)) => (d[at + 1], le32_or_0(d, at + 2), if item.engrave { d[at + 6..old.at.end].to_vec() } else { NONE.to_le_bytes().to_vec() }),
         None => (0, 0, NONE.to_le_bytes().to_vec()),
     };
     let uses = uses.filter(|_| item.uses != 255).map_or(item.uses, |n| n.clamp(1, item.uses.into()) as u8);
@@ -724,7 +717,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     // Levels, experience and stats are what was asked for, in the class just taken.
     for (tag, level) in of(b'l') {
         let (u, level) = (unit(tag)?, whole(level)?);
-        let most = tables().classes.get(&u32_at(d, u.class_at)).map_or(255, |c| c.max as u32).max(u32::from(d[u.level]));
+        let most = tables().classes.get(&le32_or_0(d, u.class_at)).map_or(255, |c| c.max as u32).max(u32::from(d[u.level]));
         if level > most {
             return Err(crate::i18n::trf("Level {0} is too high for this class, which ends at level {1}", &[&level, &most]));
         }
@@ -735,7 +728,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     }
     for (tag, n) in of(b'v') {
         let (u, i) = (unit(tag)?, part(tag, 1).min(STATS.len() - 1));
-        let (c, p) = (tables().classes.get(&u32_at(d, u.class_at)).ok_or("not a class of the game")?, &tables().persons[&u.person]);
+        let (c, p) = (tables().classes.get(&le32_or_0(d, u.class_at)).ok_or("not a class of the game")?, &tables().persons[&u.person]);
         d[u.stats + i] = (i64::from(whole(n)?).min(stat_limit(c, p, i, 0)) - c.base[i]).max(0) as u8;
     }
     let slot = |t: &str| -> Result<&Carried, String> {
@@ -779,7 +772,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     }
     if new > 0 {
         let p = &save.player;
-        let (size, count) = (p.variables.len() + added.len(), u32_at(d, p.count) + new);
+        let (size, count) = (p.variables.len() + added.len(), le32_or_0(d, p.count) + new);
         put32(d, p.variables.start, size as u32);
         put32(d, p.count, count);
         pieces.push((p.variables.end..p.variables.end, added));
@@ -822,10 +815,10 @@ fn set_bond(d: &mut [u8], at: usize, flags: usize, level: u32) {
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() > FIRST + 8
-        && u32_at(d, 0) == 9
+        && le32_or_0(d, 0) == 9
         && d[INDEX..INDEX + 4] == *b"EDNI"
-        && crate::fmt::borderlands::crc32(&d[..HEADER_CRC]) == u32_at(d, HEADER_CRC)
-        && crate::fmt::borderlands::crc32(&d[..d.len() - 4]) == u32_at(d, d.len() - 4)
+        && crate::fmt::crc32(&d[..HEADER_CRC]) == le32_or_0(d, HEADER_CRC)
+        && crate::fmt::crc32(&d[..d.len() - 4]) == le32_or_0(d, d.len() - 4)
 }
 
 /// The most a stat can be in a class, for a character that already has `own` of it.

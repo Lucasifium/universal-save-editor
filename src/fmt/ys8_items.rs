@@ -476,4 +476,12 @@ pub const PARTY: [(&str, &Items); 6] = [
 ];
 
 /// `MATERIALS` by name, for the Max crafting materials button.
-pub const MATERIAL_NAMES: &[&str] = &["Light Bone", "Sturdy Bone", "Beast Bone", "Ancient Bone", "Thin Hide", "Thick Hide", "Beast Hide", "Ancient Hide", "Murky Mucus", "Sterile Mucus", "Sparkling Mucus", "Ancient Mucus", "Flexible Branch", "Sturdy Lumber", "Warm Lumber", "Ancient Lumber", "Small Leaf", "Beautiful Flower", "Sparkling Leaf", "Ancient Flower", "Strange Mass", "Iron Ore", "Tectite Ore", "Essence Stone", "Beast Claw", "Remex", "Strong Shell", "Soft Fiber", "Gwaranga Pincer", "Bullfrodon Mucus", "Digitalis Leaf", "Sword Tip Fang", "Razor Feather", "Accursed Shell", "Lustrous Scale", "Salamandine Hide", "Zaspion Tail", "Big Pearl", "Glow Rock", "Stalactite", "Lateka Resin", "Thunder Claw", "Blue Feather", "Diamond Shell", "Hard Fiber", "Vivine Bitters", "Essence Panzer", "Saurian Scale", "Moonlight Grass", "Rim Flower", "Sunlight Fang", "Lunar Wings", "Starry Shell", "Acidic Liquid", "Dornicle Shell", "Dandale Horn", "Saurian Fang", "Prismatic Jewel", "Dragon Crest Stone", "Great Tree Lumber", "Underworld Bone", "Underworld Hide", "Saurian Carapace", "Rivera's Undying Flower", "Pure Orichalcum", "Aura Grass"];
+pub const MATERIAL_NAMES: &[&str] = &{
+    let mut names = [""; MATERIALS.len()];
+    let mut i = 0;
+    while i < names.len() {
+        names[i] = MATERIALS[i].1;
+        i += 1;
+    }
+    names
+};

@@ -5,7 +5,7 @@
 //! +0x17, HP +0x1a, max HP +0x1c, spell counts +0x1e..0x20 and their maxima +0x21..0x23).
 //!
 //! Layout follows the MIT-licensed save editor in RyudoSynbios/game-tools-collection (see
-//! THIRD_PARTY_NOTICES.md); the sums are checked on public saves.
+//! THIRD_PARTY_NOTICES.md).
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

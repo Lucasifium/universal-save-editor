@@ -229,6 +229,7 @@ mod yakuza7;
 mod zomboid;
 
 use crate::i18n::{tr, tr_any, trf};
+pub(crate) use crate::tree::child as join;
 use crate::theme;
 use crate::tree::TreeDoc;
 use crate::widgets;
@@ -1960,6 +1961,11 @@ pub fn tile_frame_min(ui: &mut Ui, accent: Color32, modified: bool, min: f32, ad
             ui.set_width(tile_w.min(ui.available_width()));
             ui.vertical(add);
         });
+}
+
+/// The names of the entries under a pointer, none when it isn't a list of named entries.
+pub(crate) fn keys(cx: &GameCtx, base: &str) -> Vec<String> {
+    cx.get(base).and_then(Value::as_object).map(|m| m.keys().cloned().collect()).unwrap_or_default()
 }
 
 /// A read-only figure in the same style as `tile`.

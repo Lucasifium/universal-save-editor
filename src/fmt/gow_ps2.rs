@@ -1,9 +1,9 @@
 //! God of War and God of War II for the PlayStation 2: `data<n>.bin` in the save folder is one save.
 //! It starts with a marker and ends with the sum of all 32-bit words before it.
 //!
-//! Kratos's health, magic and rage are three floats in a row, the red orbs follow, and then come the
-//! upgrades. Every six Gorgon Eyes or Phoenix Feathers make a bar longer. The order of the floats is
-//! known from cheat lists, the rest was worked out from public saves.
+//! Kratos's health, magic and rage are three floats in a row, the red orbs follow, and then
+//! come the upgrades. Every six Gorgon Eyes or Phoenix Feathers make a bar longer. The order of
+//! the floats is known from cheat lists, the rest from public saves.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

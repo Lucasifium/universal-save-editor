@@ -4,10 +4,9 @@
 //! `fmt::gvas_pal`.
 
 use super::screens2::filter_box;
-use super::{fact, hero, panel, GameCtx};
+use super::{fact, hero, join, panel, GameCtx};
 use crate::fmt::gvas_pal as pal;
 use crate::i18n::{tr, tr_any, trf, tx};
-use crate::json_view::pointer_escape;
 use crate::widgets::ListBox;
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
@@ -53,10 +52,6 @@ const STATS: &[(&str, &str)] = &[
     ("パルスフィアホーミング", tx("Sphere homing")),
     ("スタミナ消費軽減", tx("Stamina use reduction")),
 ];
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
 
 pub fn is_world(root: &Value) -> bool {
     root.pointer(MAP).is_some_and(|m| m.is_string() || m.as_object().is_some_and(|m| m.values().any(|c| c.pointer("/RawData/SaveParameter").is_some())))

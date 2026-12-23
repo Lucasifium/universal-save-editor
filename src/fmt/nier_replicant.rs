@@ -7,6 +7,7 @@
 //! the item names are as published by nier_replicant (dskrypa, MIT), which credits Acurisu's
 //! NieR-Replicant editor for most of the field decoding; the code is a new implementation.
 
+use super::bytes::le32;
 use super::fields::{Builder, Choices, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -42,12 +43,8 @@ fn sum_ok(d: &[u8], slot: usize) -> bool {
     d[b + SUM_AT..b + SUM_AT + 4] == s.to_le_bytes()
 }
 
-fn rd(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
-}
-
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE && (0..7).all(|i| rd(d, HEAD + i * SLOT) == 200 && sum_ok(d, i))
+    d.len() == SIZE && (0..7).all(|i| le32(d, HEAD + i * SLOT) == 200 && sum_ok(d, i))
 }
 
 /// Writes the checksum of every slot that was touched.
@@ -73,7 +70,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let levels_or_none = Choices::new(&[vec![("Not owned".to_string(), NOT_OWNED)], steps].concat());
     for (i, name) in SLOTS.iter().enumerate() {
         let o = HEAD + i * SLOT;
-        let used = rd(d, o + 76) > 0 || rd(d, o + 112) > 0 || rd(d, o + 188) > 0 || rd(d, o + 100) > 0;
+        let used = le32(d, o + 76) > 0 || le32(d, o + 112) > 0 || le32(d, o + 188) > 0 || le32(d, o + 100) > 0;
         if !used {
             continue;
         }
@@ -131,7 +128,7 @@ mod tests {
         t.set("/NieR 1/Materials/Aquatic Plant", serde_json::Value::from(99)).unwrap();
         let out = t.to_bytes().unwrap();
         assert!(looks(&out));
-        assert_eq!(rd(&out, HEAD + 188), 5000);
+        assert_eq!(le32(&out, HEAD + 188), 5000);
     }
 
     #[test]

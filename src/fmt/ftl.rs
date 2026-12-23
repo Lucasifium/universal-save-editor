@@ -38,19 +38,19 @@ const SYSTEMS: [(&str, i64, bool); 16] = [
 /// The skills in the order of the file, with the points one mastery takes a human and the others.
 const SKILLS: [(&str, i64, i64); 6] = [("Piloting", 13, 15), ("Engines", 13, 15), ("Shields", 50, 55), ("Weapons", 58, 65), ("Repair skill", 16, 18), ("Combat", 7, 8)];
 
-struct R<'a> {
-    d: &'a [u8],
-    at: usize,
+pub(super) struct R<'a> {
+    pub d: &'a [u8],
+    pub at: usize,
 }
 
 impl R<'_> {
-    fn i32(&mut self) -> Option<i32> {
+    pub fn i32(&mut self) -> Option<i32> {
         let v = i32::from_le_bytes(self.d.get(self.at..self.at + 4)?.try_into().ok()?);
         self.at += 4;
         Some(v)
     }
     /// A 32-bit true/false (0 or 1 only).
-    fn flag(&mut self) -> Option<bool> {
+    pub fn flag(&mut self) -> Option<bool> {
         match self.i32()? {
             0 => Some(false),
             1 => Some(true),
@@ -58,11 +58,11 @@ impl R<'_> {
         }
     }
     /// A count that must be small enough to be believable.
-    fn count(&mut self, max: i32) -> Option<usize> {
+    pub fn count(&mut self, max: i32) -> Option<usize> {
         let n = self.i32()?;
         (0..=max).contains(&n).then_some(n as usize)
     }
-    fn text(&mut self) -> Option<String> {
+    pub fn text(&mut self) -> Option<String> {
         let n = self.i32()?;
         if !(0..=256).contains(&n) {
             return None;
@@ -71,7 +71,7 @@ impl R<'_> {
         self.at += n as usize;
         String::from_utf8(s.to_vec()).ok()
     }
-    fn skip(&mut self, ints: usize) -> Option<()> {
+    pub fn skip(&mut self, ints: usize) -> Option<()> {
         self.at = self.at.checked_add(ints.checked_mul(4)?).filter(|e| *e <= self.d.len())?;
         Some(())
     }

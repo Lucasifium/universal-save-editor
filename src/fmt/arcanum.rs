@@ -2,6 +2,7 @@
 //! other, with their names and sizes in the `.tfai` beside it. The hero is an object in the file of
 //! the map they stand on. Every object starts with a version, two ids and its type; lists of
 //! numbers have a size, a count and a bit for each place in use.
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -52,10 +53,6 @@ struct Hero {
     skills: Option<usize>,
     tech_skills: Option<usize>,
     magick: Option<usize>,
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 /// The list of `want` numbers at `at`: where its numbers are (none when it isn't stored) and what

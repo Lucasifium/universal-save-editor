@@ -3,6 +3,7 @@
 //! many pairs of item code and amount are at a fixed place; experience, level and skill points
 //! follow the pairs.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -127,13 +128,9 @@ const GAMES: [Game; 3] = [
     },
 ];
 
-fn word(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// The game whose size this is and whose pairs and state are where they should be.
 fn game(d: &[u8]) -> Option<&'static Game> {
-    GAMES.iter().find(|g| g.size == d.len() && word(d, g.items + g.state) == Some(NORMAL) && word(d, g.items).is_some_and(|n| n <= (g.state - 4) / 8))
+    GAMES.iter().find(|g| g.size == d.len() && size_at(d, g.items + g.state) == Some(NORMAL) && size_at(d, g.items).is_some_and(|n| n <= (g.state - 4) / 8))
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -144,20 +141,20 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let g = game(d).ok_or("not a save of these games")?;
     let mut b = Builder::new(d);
     let xp = g.items + g.experience;
-    b.info(&["Lara", "Level"], word(d, xp + 8).unwrap_or(0) as u64);
+    b.info(&["Lara", "Level"], size_at(d, xp + 8).unwrap_or(0) as u64);
     b.ranged(&["Lara", "Experience"], xp, Kind::I32, 0, g.most_experience);
     b.ranged(&["Lara", "Skill points"], xp + 12, Kind::I32, 0, g.most_skill_points);
-    let minutes = word(d, 24).unwrap_or(0) / 60;
+    let minutes = size_at(d, 24).unwrap_or(0) / 60;
     b.info(&["Lara", "Play time"], format!("{}:{:02}", minutes / 60, minutes % 60));
     if g.percent {
-        let done = f32::from_bits(word(d, 40).unwrap_or(0) as u32);
+        let done = f32::from_bits(size_at(d, 40).unwrap_or(0) as u32);
         if (0.0..=100.0).contains(&done) {
             b.info(&["Lara", "Completion %"], (f64::from(done) * 10.0).round() / 10.0);
         }
     }
-    for i in 0..word(d, g.items).unwrap_or(0) {
+    for i in 0..size_at(d, g.items).unwrap_or(0) {
         let at = g.items + 4 + 8 * i;
-        let code = word(d, at);
+        let code = size_at(d, at);
         for (list, items) in [("Ammo", g.ammo), ("Materials", g.materials)] {
             if let Some((_, name, most)) = items.iter().find(|(c, ..)| code == Some(*c as usize)) {
                 b.ranged(&[list, name], at + 4, Kind::I32, 0, *most);

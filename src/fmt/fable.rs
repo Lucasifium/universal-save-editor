@@ -20,7 +20,9 @@
 use crate::tree::{f32_value, round_f32, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
+use super::bytes::{u32_at, u64_at};
+use super::zlib::zlib;
 
 pub const KIND: &str = "Fable: The Lost Chapters save";
 pub const KIND_ANNIVERSARY: &str = "Fable Anniversary save";
@@ -66,27 +68,7 @@ enum Ty {
 }
 
 fn crc(d: &[u8]) -> u32 {
-    let mut c = 0u32;
-    for &b in d {
-        let mut x = (c ^ b as u32) & 0xFF;
-        for _ in 0..8 {
-            x = if x & 1 != 0 {
-                (x >> 1) ^ 0xEDB8_8320
-            } else {
-                x >> 1
-            };
-        }
-        c = (c >> 8) ^ x;
-    }
-    c
-}
-
-fn u32at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
-fn u64at(d: &[u8], at: usize) -> Option<u64> {
-    Some(u64::from_le_bytes(d.get(at..at + 8)?.try_into().ok()?))
+    super::crc32_raw(0, d)
 }
 
 /// Unpacks zlib data that has to come out `size` bytes long.
@@ -100,9 +82,7 @@ fn inflate(z: &[u8], size: usize) -> Option<Vec<u8>> {
 }
 
 fn deflate(u: &[u8]) -> Vec<u8> {
-    let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::best());
-    z.write_all(u).expect("writing to memory");
-    z.finish().expect("writing to memory")
+    zlib(u, 9)
 }
 
 #[derive(Clone, Debug)]
@@ -133,7 +113,7 @@ fn value_at(cell: &[u8], f: &FieldSpec) -> Option<usize> {
     let rest = &cell[from..(from + 0x400).min(cell.len())];
     let part = &rest[..find(rest, b"\0CTC").unwrap_or(rest.len())];
     let at = find(part, &crc(f.name.as_bytes()).to_le_bytes())? + 4;
-    if f.name == "StatExperiencePoints" && u32at(part, at) != Some(3) {
+    if f.name == "StatExperiencePoints" && u32_at(part, at) != Some(3) {
         return None;
     }
     part.get(at + f.skip..at + f.skip + 4)?;
@@ -146,20 +126,20 @@ fn open(file: &[u8]) -> Option<Save> {
     if !anniversary && !d.starts_with(MAGIC) {
         return None;
     }
-    let end = u32at(d, 12)? as usize;
-    let (u0, u1, c0) = (u32at(d, 16)?, u32at(d, 20)?, u32at(d, 24)? as usize);
-    let c1 = u32at(d, 28usize.checked_add(c0)?)? as usize;
+    let end = u32_at(d, 12)? as usize;
+    let (u0, u1, c0) = (u32_at(d, 16)?, u32_at(d, 20)?, u32_at(d, 24)? as usize);
+    let c1 = u32_at(d, 28usize.checked_add(c0)?)? as usize;
     let chunks = 32usize.checked_add(c0)?.checked_add(c1)?;
     let outer = if anniversary {
         // Here the offset of the checksum is counted from the start of the file.
-        let sizes = u32at(file, 8)?.checked_add(u32at(file, 12)?);
-        if end + 4 != file.len() || u32at(file, 0)? as usize != OUTER + chunks || sizes != u0.checked_add(u1) || u32at(file, end)? != crc(&file[..end]) {
+        let sizes = u32_at(file, 8)?.checked_add(u32_at(file, 12)?);
+        if end + 4 != file.len() || u32_at(file, 0)? as usize != OUTER + chunks || sizes != u0.checked_add(u1) || u32_at(file, end)? != crc(&file[..end]) {
             return None;
         }
         Some((file[..OUTER].to_vec(), file.get(OUTER + chunks..end)?.to_vec()))
     } else {
         // The game only takes files of this size, with nothing after the checksum.
-        if d.len() != SLAB || chunks != end || u32at(d, end)? != crc(&d[..end]) || d[end + 4..].iter().any(|b| *b != 0) {
+        if d.len() != SLAB || chunks != end || u32_at(d, end)? != crc(&d[..end]) || d[end + 4..].iter().any(|b| *b != 0) {
             return None;
         }
         None
@@ -167,11 +147,11 @@ fn open(file: &[u8]) -> Option<Save> {
     let chunk1 = inflate(d.get(32 + c0..chunks)?, u1 as usize)?;
     let name = find(&chunk1, b"SAVED_ENTITIES\0")?;
     let se = name + 15;
-    let se_end = se + 4 + u32at(&chunk1, se)? as usize;
+    let se_end = se + 4 + u32_at(&chunk1, se)? as usize;
     // PLAYER follows, or nothing in the hero-only files the game keeps next to a quick save.
     let entities_len_at = match find(&chunk1[..name], b"ENTITIES\0") {
         Some(at) => {
-            let end = at + 13 + u32at(&chunk1, at + 9)? as usize;
+            let end = at + 13 + u32_at(&chunk1, at + 9)? as usize;
             if end != chunk1.len() && !chunk1.get(end..)?.starts_with(b"PLAYER\0") {
                 return None;
             }
@@ -182,10 +162,10 @@ fn open(file: &[u8]) -> Option<Save> {
     let mut q = se + 16;
     while q + 36 < se_end.min(chunk1.len()) {
         if chunk1[q..q + 8].iter().all(|b| *b == 0) {
-            let (rec, cl) = (u64at(&chunk1, q + 8)?, u64at(&chunk1, q + 24)? as usize);
+            let (rec, cl) = (u64_at(&chunk1, q + 8)?, u64_at(&chunk1, q + 24)? as usize);
             if Some(rec) == (cl as u64).checked_add(29) && chunk1[q + 36] == 0x78 {
                 if let Some(packed) = chunk1.get(q + 36..q + 36 + cl) {
-                    let size = u32at(&chunk1, q + 32)? as usize;
+                    let size = u32_at(&chunk1, q + 32)? as usize;
                     let cell = if size > 0 { inflate(packed, size) } else { None };
                     if let Some(cell) = cell {
                         let fields: Vec<_> = FIELDS.iter().map(|f| value_at(&cell, f)).collect();
@@ -219,7 +199,7 @@ impl Save {
 
     fn build(&self, cell: &[u8]) -> Result<Vec<u8>, String> {
         let q = self.cell_at;
-        let old_cl = u64at(&self.chunk1, q + 24).unwrap_or(0) as usize;
+        let old_cl = u64_at(&self.chunk1, q + 24).unwrap_or(0) as usize;
         let z = deflate(cell);
         let mut c1 = self.chunk1[..q + 8].to_vec();
         c1.extend((29 + z.len() as u64).to_le_bytes());
@@ -229,7 +209,7 @@ impl Save {
         c1.extend(&z);
         c1.extend_from_slice(&self.chunk1[q + 36 + old_cl..]);
         let grow = |d: &mut [u8], at: usize| {
-            let n = u32at(d, at).unwrap_or(0) as i64 + z.len() as i64 - old_cl as i64;
+            let n = u32_at(d, at).unwrap_or(0) as i64 + z.len() as i64 - old_cl as i64;
             d[at..at + 4].copy_from_slice(&(n as u32).to_le_bytes());
         };
         grow(&mut c1, self.se_len_at);

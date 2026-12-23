@@ -1,10 +1,9 @@
 //! 7 Days to Die players: needs, level, attributes, perks, crafting skills, books and, with the
 //! world's item list beside the file, what is carried. See `fmt::sdtd`.
 
-use super::{columns, hero, panel, GameCtx};
+use super::{columns, hero, join, keys, panel, GameCtx};
 use crate::fmt::sdtd::MAX_LEVEL;
 use crate::i18n::{tr, tr_any, trf, tx};
-use crate::json_view::pointer_escape;
 use eframe::egui::{Color32, RichText, Ui};
 use serde_json::Value;
 
@@ -12,14 +11,6 @@ const ACCENT: Color32 = Color32::from_rgb(196, 78, 52);
 
 /// The button's hover text (also in `crafting::about`).
 pub const ABOUT: &str = tx("Raises the iron, wood, stone, cloth, parts and other crafting materials you carry to a full stack each. Food, medicine, ammo, coins and gear are left alone.");
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
-
-fn keys(cx: &GameCtx, base: &str) -> Vec<String> {
-    cx.get(base).and_then(Value::as_object).map(|m| m.keys().cloned().collect()).unwrap_or_default()
-}
 
 /// The used slots in order.
 fn carried(cx: &GameCtx) -> Vec<String> {

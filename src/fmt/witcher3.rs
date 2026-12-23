@@ -11,6 +11,7 @@
 //!
 //! Item names, stack sizes and Gwent cards come from the game's own definition tables.
 
+use super::bytes::u16_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::{HashMap, HashSet};
@@ -311,10 +312,6 @@ fn has_content(names: &Names, from: char) -> bool {
         _ => return true,
     };
     names.list.iter().any(|n| n.starts_with(prefix))
-}
-
-fn u16_at(d: &[u8], o: usize) -> Option<u16> {
-    Some(u16::from_le_bytes(d.get(o..o + 2)?.try_into().ok()?))
 }
 
 struct Item {

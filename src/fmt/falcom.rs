@@ -1,7 +1,8 @@
-//! The Legend of Heroes: Trails of Cold Steel (`saveNNN.dat`, 460,992 bytes): a plain file of a fixed layout.
-//! Offsets follow the GameSaveEditor by Andrew Cornforth and contributors (GPL-3.0); the character fields were checked
-//! against public saves.
+//! The Legend of Heroes: Trails of Cold Steel (`saveNNN.dat`, 460,992 bytes): a plain file of a
+//! fixed layout. Offsets follow the GameSaveEditor by Andrew Cornforth and contributors
+//! (GPL-3.0).
 
+use super::bytes::{le16, le32};
 use super::falcom_bag::Records;
 use super::falcom_cs_items::CS1;
 use super::fields::{Builder, Checksum, Kind};
@@ -15,16 +16,8 @@ const CS1_SIZE: usize = 460_992;
 const BAG: Records = Records::Long(36);
 const CS1_BAG: Range<usize> = 0x4_0C24..0x5_2C24;
 
-fn u16at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
-fn u32at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
 pub fn looks_cs1(d: &[u8]) -> bool {
-    d.len() == CS1_SIZE && u32at(d, 0) as usize == CS1_SIZE && u32at(d, 4) == 8 && u32at(d, 0x65814) <= 99_999_999 && BAG.held(&d[CS1_BAG]).is_some()
+    d.len() == CS1_SIZE && le32(d, 0) as usize == CS1_SIZE && le32(d, 4) == 8 && le32(d, 0x65814) <= 99_999_999 && BAG.held(&d[CS1_BAG]).is_some()
 }
 
 pub fn parse_cs1(d: &[u8]) -> Result<TreeDoc, String> {
@@ -39,7 +32,7 @@ pub fn parse_cs1(d: &[u8]) -> Result<TreeDoc, String> {
     const NAMES: [&str; 12] = ["Rean", "Alisa", "Elliot", "Laura", "Machias", "Emma", "Jusis", "Fie", "Gaius", "Millium", "Crow", "Sara"];
     for (i, name) in NAMES.iter().enumerate() {
         let at = 0x480 + 80 * i;
-        if u16at(d, at + 36) == 0 {
+        if le16(d, at + 36) == 0 {
             continue;
         }
         b.ranged(&["Characters", name, "Level"], at + 36, Kind::U16, 1, 99);

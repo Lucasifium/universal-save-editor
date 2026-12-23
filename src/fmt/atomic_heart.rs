@@ -73,17 +73,13 @@ fn split_blocks(d: &[u8], first: usize, end: usize) -> Result<Vec<(&[u8], usize)
 }
 
 fn zlib_unpack(b: &[u8], n: usize) -> Option<Vec<u8>> {
-    use std::io::Read;
-    let mut out = Vec::with_capacity(n);
-    flate2::read::ZlibDecoder::new(b).take(n as u64 + 1).read_to_end(&mut out).ok()?;
-    (out.len() == n).then_some(out)
+    
+    unzlib(b, n)
 }
 
 fn zlib_pack(b: &[u8]) -> Option<Vec<u8>> {
-    use std::io::Write;
-    let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-    e.write_all(b).ok()?;
-    e.finish().ok()
+    
+    Some(zlib(b, 6))
 }
 
 /// Splits the file into the part before the blocks and the unpacked stream.
@@ -147,6 +143,8 @@ pub fn pack(l: &Layout, stream: &[u8]) -> Result<Vec<u8>, String> {
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
+use super::bytes::i32_at;
+use super::zlib::{unzlib, zlib};
 
 pub const KIND: &str = "Atomic Heart save";
 
@@ -156,10 +154,6 @@ pub fn stream_looks(d: &[u8]) -> bool {
         && i32_at(d, 0) == Some(d.len() as i32 - 4)
         && d[4..].starts_with(b"\x04\x00\x00\x00Map\x00\x0d\x00\x00\x00NameProperty\x00")
         && d.windows(22).take(65536).any(|w| w == b"/Script/AtomicHeart.AH")
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 /// The inventory lists of the player (the first set that follows `BP_PlayerInventory_C`):

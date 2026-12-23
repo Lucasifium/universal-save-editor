@@ -5,19 +5,18 @@
 //!
 //! Where things are (field ids): root 16000 campaign (16014 campaign resource, 17101 area),
 //! 16002 player → 16208 the player creature, 16003 party: 16212 money in copper, 16204
-//! followers, 16210 backpack (items: 3 resource name, 1002 stack size), 16275 approval
-//! (16276 follower object id, 16277 approval). A creature: 23 object id, 3 resource name,
-//! 16222 tag, 16255 name, 16219 equipped items, 16209 stats → 16350 list of stat
-//! properties (16353 stat id, 16300 base value as a float). Stat ids as in the MIT
-//! dragon-age-save-editor by Aleksei Tovkachev: 1–6 the attributes, 15 level, 19
-//! experience, 34 / 35 / 36 / 38 attribute / skill / talent / specialization points.
-//! Dragon Age II (ids checked on a real late-game save: the mages' high stat is id 3, the
-//! warrior's id 1 and 6, the rogue's id 2; the level, experience and point ids as in the
-//! MIT editor): 1 Strength, 2 Dexterity, 3 Magic, 4 Cunning, 5 Willpower, 6 Constitution,
-//! 36 level, 35 experience, 38 attribute points, 39 ability points, 7 / 10 health and mana
-//! or stamina; its items name their resource by string-table index, and the backpack,
-//! followers, money and approval sit at the same field ids as in Origins.
-//! Values are edited in place; the file has no checksum.
+//! followers, 16210 backpack (items: 3 resource name, 1002 stack size), 16275 approval (16276
+//! follower object id, 16277 approval). A creature: 23 object id, 3 resource name, 16222 tag,
+//! 16255 name, 16219 equipped items, 16209 stats → 16350 list of stat properties (16353 stat
+//! id, 16300 base value as a float). Stat ids as in the MIT dragon-age-save-editor by Aleksei
+//! Tovkachev: 1–6 the attributes, 15 level, 19 experience, 34 / 35 / 36 / 38 attribute / skill
+//! / talent / specialization points. Dragon Age II (the mages' high stat is id 3, the warrior's
+//! id 1 and 6, the rogue's id 2; the level, experience and point ids as in the MIT editor): 1
+//! Strength, 2 Dexterity, 3 Magic, 4 Cunning, 5 Willpower, 6 Constitution, 36 level, 35
+//! experience, 38 attribute points, 39 ability points, 7 / 10 health and mana or stamina; its
+//! items name their resource by string-table index, and the backpack, followers, money and
+//! approval sit at the same field ids as in Origins. Values are edited in place; the file has
+//! no checksum.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::gff4::{Gff4, St};

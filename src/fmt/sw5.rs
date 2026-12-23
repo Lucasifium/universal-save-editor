@@ -1,9 +1,9 @@
 //! Samurai Warriors 5 (`SAVEDATA00.BIN`, 4,493,236 bytes, stream revision 39): AES-128-CBC over
 //! everything but the last four bytes, which hold the seed of the IV. The key comes from the
-//! Steam account number: ten steps of x = (3.66 * x) * (1 - x) from 1/12, the low 32 bits of the
-//! result XOR the account, then an LCG (`* 0x343FD + 0x269EC3`, high byte). The decrypted data
-//! ends in `01Finger2Print34`; there is no other checksum. Envelope and field offsets follow the
-//! Universal Koei Tecmo Save Editor by Sanrenan (MIT), checked on a public save.
+//! Steam account number: ten steps of x = (3.66 * x) * (1 - x) from 1/12, the low 32 bits of
+//! the result XOR the account, then an LCG (`* 0x343FD + 0x269EC3`, high byte). The decrypted
+//! data ends in `01Finger2Print34`; there is no other checksum. Envelope and field offsets
+//! follow the Universal Koei Tecmo Save Editor by Sanrenan (MIT).
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

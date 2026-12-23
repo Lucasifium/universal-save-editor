@@ -6,6 +6,7 @@
 //! and the counts a game keeps beside the flags they count. The offsets, names and sums follow the
 //! MIT-licensed editors in RyudoSynbios/game-tools-collection (see THIRD_PARTY_NOTICES.md).
 
+use super::bytes::{le16_or_0, le32_or_0};
 use super::fields::{Builder, Checksum, Choices, Kind};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
@@ -125,14 +126,6 @@ fn tables() -> &'static Tables {
     })
 }
 
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    d.get(at..at + 2).map_or(0, |b| u16::from_le_bytes([b[0], b[1]]))
-}
-
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    d.get(at..at + 4).map_or(0, |b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
-}
-
 fn put(d: &mut [u8], at: usize, bytes: &[u8]) {
     if let Some(b) = d.get_mut(at..at + bytes.len()) {
         b.copy_from_slice(bytes);
@@ -153,11 +146,11 @@ fn flag(d: &mut [u8], at: usize, bit: usize, on: bool) {
 
 /// The sum and the exclusive or of the 16-bit words in `from..to`, which Rare's SNES games keep side by side.
 fn sum_xor(d: &[u8], from: usize, to: usize) -> (u16, u16) {
-    (from..to).step_by(2).map(|i| u16_at(d, i)).fold((0, 0), |(s, x), w| (s.wrapping_add(w), x ^ w))
+    (from..to).step_by(2).map(|i| le16_or_0(d, i)).fold((0, 0), |(s, x), w| (s.wrapping_add(w), x ^ w))
 }
 
 fn words(d: &[u8], from: usize, to: usize) -> u32 {
-    (from..to).step_by(4).fold(0, |s: u32, i| s.wrapping_add(u32_at(d, i)))
+    (from..to).step_by(4).fold(0, |s: u32, i| s.wrapping_add(le32_or_0(d, i)))
 }
 
 /// The two bytes Kirby's Adventure checks a slot with.
@@ -228,7 +221,7 @@ fn newest(d: &[u8], magic: &[u8], copies: usize) -> Option<usize> {
         // The first game fills them in order and starts over: the last one of the first run counts.
         return (0..copies).map(|i| i * 0x1000).take_while(|&at| has(d, at, magic)).last();
     }
-    all.max_by_key(|&at| (u32_at(d, at + 4), usize::MAX - at))
+    all.max_by_key(|&at| (le32_or_0(d, at + 4), usize::MAX - at))
 }
 
 /// The slots of the second and third Donkey Kong Country. One in use has its two sums, then "R" and
@@ -238,7 +231,7 @@ fn rare_slots(d: &[u8], step: usize, sums: usize, range: std::ops::Range<usize>,
     for slot in 0..3 {
         let at = slot * step;
         let (sum, xor) = sum_xor(d, at + range.start, at + range.end);
-        if has(d, at + sums + 4, b"R") && u16_at(d, at + sums) == sum && u16_at(d, at + sums + 2) == xor {
+        if has(d, at + sums + 4, b"R") && le16_or_0(d, at + sums) == sum && le16_or_0(d, at + sums + 2) == xor {
             out.push((format!("Slot {}", slot + 1), at));
             if d[at + sums + 5] == 2 {
                 out.push((format!("Slot {}: Player 2", slot + 1), at + second));
@@ -270,7 +263,7 @@ fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
         "wl4" if d.len() >= 0x8000 && d.len() <= 0x20000 && (has(d, 0xC, b"AGBWarioLand") || has(d, 0xC, b"WARIOLANDNIPPON")) => (0..2).filter(|s| d[s * 0x400 + 0x100] != 0).map(|s| (name(s), s * 0x400)).collect(),
         "soa" => one((has(d, 0, b"GEA") && has(d, 4, b"8P") && d.len() == 0x6040).then_some(0)),
         "re0" => one([(b"GBZP08", 0), (b"GBZE08", 4), (b"GBZJ08", 0x204)].into_iter().find(|r| has(d, 0, r.0) && d.len() == 0x12040).map(|r| 0usize.wrapping_sub(r.1))),
-        "ssbb" => one((d.len() == 0xC680 && has(d, 4, &[0, 0, 0xC6, 0x60]) && has(d, 0xC67C, &super::borderlands::crc32(&d[..0xC67C]).to_be_bytes())).then_some(0)),
+        "ssbb" => one((d.len() == 0xC680 && has(d, 4, &[0, 0, 0xC6, 0x60]) && has(d, 0xC67C, &super::crc32(&d[..0xC67C]).to_be_bytes())).then_some(0)),
         "dkr" if [0x200, 0x800, 0x48800].contains(&d.len()) => {
             // What was never written is all FF, and everything else has a sum.
             let state = |from: usize, to: usize| {
@@ -281,7 +274,7 @@ fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
             let good = used.iter().chain(&[state(0x80, 0x140), state(0x140, 0x200)]).all(|s| s.1);
             (0..3).filter(|&s| good && used[s].0).map(|s| (name(s), s * 0x28)).collect()
         }
-        "ptcg" => one((d.len() == 0x8000 && has(d, 0, &[4, 0x21, 5]) && has(d, 0x5800, &[8, 0, 0xB3, 0]) && u16_at(d, 0x5804) == byte_sum(d, 0x5806, 0x58BB)).then_some(0)),
+        "ptcg" => one((d.len() == 0x8000 && has(d, 0, &[4, 0x21, 5]) && has(d, 0x5800, &[8, 0, 0xB3, 0]) && le16_or_0(d, 0x5804) == byte_sum(d, 0x5806, 0x58BB)).then_some(0)),
         "mp1" | "mp2" => {
             let version = if key == "mp1" { 0x12 } else { 5 };
             // Alone (512 or 2048 bytes), or at the start of an emulator's file for all of a cartridge's memory.
@@ -291,7 +284,7 @@ fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
         "wl2" => {
             // Six copies, each with a counter; the first and the fourth hold a finished level.
             let marked = [[25, 100, 5, 7], [26, 101, 6, 8], [5, 7, 5, 18]].iter().any(|m| has(d, 0x400, m));
-            let count = |i: usize| Some(u32_at(d, 0x404 + i * 0x200).swap_bytes()).filter(|n| *n != u32::MAX).unwrap_or(0);
+            let count = |i: usize| Some(le32_or_0(d, 0x404 + i * 0x200).swap_bytes()).filter(|n| *n != u32::MAX).unwrap_or(0);
             let copy = (0..6).fold(0, |best, i| if count(i) > count(best) { i } else { best });
             one((small && marked && d.len() >= 0x1000 && has(d, wario2_sum(copy).0, &wario2_check(d, copy))).then_some(copy * 0x200))
         }
@@ -398,7 +391,7 @@ fn read_save(d: &[u8], outer: Option<(&[u8], super::fields::Wrap)>) -> Option<Tr
             match r.kind {
                 // Ten of these make a coin.
                 "coins" => {
-                    let n = i64::from(u32_at(d, at).swap_bytes() / 10);
+                    let n = i64::from(le32_or_0(d, at).swap_bytes() / 10);
                     b.count(&path, n, r.lo, r.hi.max(n), format!("c:{at}"));
                 }
                 // A number the game shows times ten.
@@ -660,7 +653,7 @@ fn seal(d: &mut [u8], key: &str, bases: &[usize]) {
             "sa1" | "sa2" | "sa3" => {
                 let end = match key {
                     "sa1" => {
-                        d[at + 0x424] = d[at + 0x424] & 0xFE | u8::from(u16_at(d, at + 8) == 0xF);
+                        d[at + 0x424] = d[at + 0x424] & 0xFE | u8::from(le16_or_0(d, at + 8) == 0xF);
                         0x42C
                     }
                     "sa2" => {
@@ -675,7 +668,7 @@ fn seal(d: &mut [u8], key: &str, bases: &[usize]) {
                 put(d, at + end, &sum.to_le_bytes());
             }
             "soa" => {
-                let sum = (0x1480..0x467C).step_by(4).fold(0, |x, i| x ^ u32_at(d, i));
+                let sum = (0x1480..0x467C).step_by(4).fold(0, |x, i| x ^ le32_or_0(d, i));
                 put(d, 0x467C, &sum.to_le_bytes());
             }
             "re0" => {
@@ -685,7 +678,7 @@ fn seal(d: &mut [u8], key: &str, bases: &[usize]) {
                 put(d, 0x1203C, &sum.to_be_bytes());
             }
             "ssbb" => {
-                let sum = super::borderlands::crc32(&d[..0xC67C]);
+                let sum = super::crc32(&d[..0xC67C]);
                 put(d, 0xC67C, &sum.to_be_bytes());
             }
             "dkr" => {
@@ -790,7 +783,7 @@ mod tests {
             "ssbb" => {
                 d.resize(0xC680, 0);
                 put(&mut d, 4, &[0, 0, 0xC6, 0x60]);
-                let sum = crate::fmt::borderlands::crc32(&d[..0xC67C]);
+                let sum = crate::fmt::crc32(&d[..0xC67C]);
                 put(&mut d, 0xC67C, &sum.to_be_bytes());
             }
             "dkr" => {

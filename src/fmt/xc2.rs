@@ -13,6 +13,7 @@
 //! An item is 12 bytes: 13 bits id, 6 bits kind, 10 bits amount and flags (bit 30 = worn), the
 //! play time it was picked up, and its serial number. An empty slot is all zeros.
 
+use super::bytes::{le16, le32, put32};
 use super::xc2_tables::{Item, ACCESSORIES, AUX_CORES, BOOSTERS, COLLECTIBLES, CORE_CHIPS, CRYSTALS, CYLINDERS, POUCH_ITEMS, TREASURE, UNREFINED};
 use crate::i18n::tx;
 use crate::tree::{esc, int_in, insert_unique, Backend, TreeDoc};
@@ -80,18 +81,6 @@ const SINGLES: [(&str, Pocket, &[Item]); 2] = [("Accessories", pocket(200, 900, 
 
 pub fn looks(d: &[u8]) -> bool {
     SIZES.contains(&d.len()) && d[..4] == MAGIC && le16(d, DRIVERS + 0x22) == 1
-}
-
-fn le16(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
-fn le32(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
-fn put32(d: &mut [u8], at: usize, v: u32) {
-    d[at..at + 4].copy_from_slice(&v.to_le_bytes());
 }
 
 /// The used slots of a pocket: (where, item id, amount).

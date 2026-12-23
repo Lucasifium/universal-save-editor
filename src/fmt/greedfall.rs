@@ -4,23 +4,24 @@
 //! stream with the preview, also kept.
 //!
 //! The PSSG database lists its node and attribute names first, then nodes as `id, size,
-//! attribute-block size, attributes (id, size, bytes)`, then the children (or, for a leaf,
-//! its value). The party and every companion are `ACTOR` nodes: the player is `pla_hero_*`,
-//! the shared state `GameState` (its `Inventory` holds the gold as the item `item_gold`),
-//! and a character's `ExperienceController` holds the experience and attribute levels as
-//! named leaf values. Every value edited here has a fixed size, so nothing moves.
-//! Layout and names found by reading public saves.
+//! attribute-block size, attributes (id, size, bytes)`, then the children (or, for a leaf, its
+//! value). The party and every companion are `ACTOR` nodes: the player is `pla_hero_*`, the
+//! shared state `GameState` (its `Inventory` holds the gold as the item `item_gold`), and a
+//! character's `ExperienceController` holds the experience and attribute levels as named leaf
+//! values. Every value edited here has a fixed size, so nothing moves.
 //!
 //! Mars: War Logs, Bound by Flame and The Technomancer are older games on the same engine. The
 //! first two have a header of 160 bytes, and all three keep the experience in `CharacterState`.
 //! Of Orcs and Men, the oldest, has two heroes, the orc `orp` and the goblin `gop`, and no money.
 
+use super::bytes::size_be_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
-use flate2::{read::GzDecoder, write::GzEncoder, Compression};
+use flate2::read::GzDecoder;
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
 use std::sync::Arc;
+use super::zlib::gzip;
 
 pub const KIND: &str = "GreedFall save";
 
@@ -54,17 +55,13 @@ pub struct Packed {
     file: Arc<Vec<u8>>,
 }
 
-fn be32(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_be_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 pub fn maybe(d: &[u8]) -> bool {
     layout(d).is_some()
 }
 
 pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
     let (gz, len_at) = layout(d)?;
-    let end = gz.checked_add(be32(d, len_at)?)?;
+    let end = gz.checked_add(size_be_at(d, len_at)?)?;
     if end > d.len() {
         return None;
     }
@@ -80,9 +77,7 @@ pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
     if data == p.original.as_slice() {
         return Ok((*p.file).clone());
     }
-    let mut z = GzEncoder::new(Vec::new(), Compression::default());
-    z.write_all(data).map_err(|e| e.to_string())?;
-    let gz = z.finish().map_err(|e| e.to_string())?;
+    let gz = gzip(data, 6);
     let len_at = layout(&p.file).ok_or("not a GreedFall save")?.1;
     let mut out = p.head.to_vec();
     out[len_at..len_at + 4].copy_from_slice(&(gz.len() as u32).to_be_bytes());
@@ -113,24 +108,24 @@ struct Pssg<'a> {
 
 impl<'a> Pssg<'a> {
     fn open(d: &'a [u8]) -> Option<Self> {
-        let n_nodes = be32(d, 12)?;
+        let n_nodes = size_be_at(d, 12)?;
         if n_nodes > 4096 {
             return None;
         }
         let (mut nodes, mut attrs) = (HashMap::new(), HashMap::new());
         let mut p = 16;
         let name = |p: usize| -> Option<(&'a str, usize)> {
-            let n = be32(d, p + 4)?;
+            let n = size_be_at(d, p + 4)?;
             Some((std::str::from_utf8(d.get(p + 8..p + 8 + n)?).ok()?, p + 8 + n))
         };
         for _ in 0..n_nodes {
-            let id = be32(d, p)? as u32;
+            let id = size_be_at(d, p)? as u32;
             let (nm, q) = name(p)?;
             nodes.insert(id, nm);
-            let ac = be32(d, q)?;
+            let ac = size_be_at(d, q)?;
             p = q + 4;
             for _ in 0..ac.min(4096) {
-                let aid = be32(d, p)? as u32;
+                let aid = size_be_at(d, p)? as u32;
                 let (an, q) = name(p)?;
                 attrs.insert(aid, an);
                 p = q;
@@ -140,9 +135,9 @@ impl<'a> Pssg<'a> {
     }
 
     fn node(&self, at: usize, limit: usize) -> Option<Node> {
-        let id = be32(self.d, at)? as u32;
-        let size = be32(self.d, at + 4)?;
-        let ah = be32(self.d, at + 8)?;
+        let id = size_be_at(self.d, at)? as u32;
+        let size = size_be_at(self.d, at + 4)?;
+        let ah = size_be_at(self.d, at + 8)?;
         let end = (at + 8).checked_add(size)?;
         let attrs_end = (at + 12).checked_add(ah)?;
         if !self.nodes.contains_key(&id) || end > limit || attrs_end > end {
@@ -170,8 +165,8 @@ impl<'a> Pssg<'a> {
     fn attr(&self, n: Node, want: &str) -> Option<&'a [u8]> {
         let mut p = n.at + 12;
         while p + 8 <= n.attrs_end {
-            let aid = be32(self.d, p)? as u32;
-            let size = be32(self.d, p + 4)?;
+            let aid = size_be_at(self.d, p)? as u32;
+            let size = size_be_at(self.d, p + 4)?;
             let v = self.d.get(p + 8..p + 8 + size)?;
             if self.attrs.get(&aid).copied() == Some(want) {
                 return Some(v);
@@ -401,7 +396,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
     if let Some(g) = state.and_then(|s| p.kids(s).into_iter().find(|k| p.name(*k) == "GAMEACTOR")) {
         let (lv, strings) = leaves(&p, g);
-        let version = lv.iter().find(|l| l.0 == "GameStateClassVersion").and_then(|l| be32(d, l.2));
+        let version = lv.iter().find(|l| l.0 == "GameStateClassVersion").and_then(|l| size_be_at(d, l.2));
         older = version.and_then(|v| OLDER.iter().find(|o| v <= o.0 as usize)).map(|o| o.1);
         if let Some((_, k)) = strings.iter().find(|s| s.0 == "LevelName") {
             if let Some(a) = p.text(*k, "Value") {
@@ -654,9 +649,7 @@ pub(crate) mod tests {
         assert_eq!(supply("item_potionlife###").as_deref(), Some("Life potion"));
         assert_eq!(supply("item_que_schbook###"), None);
         let gz = |d: &[u8]| {
-            let mut z = GzEncoder::new(Vec::new(), Compression::fast());
-            z.write_all(d).unwrap();
-            z.finish().unwrap()
+            gzip(d, 1)
         };
         let inner = sample();
         let packed = gz(&inner);
@@ -682,9 +675,7 @@ pub(crate) mod tests {
         let inner = sample();
         let mut f = vec![0u8; GZ];
         f[..4].copy_from_slice(&[0xab, 0xcd, 0x00, 0x0a]);
-        let mut z = GzEncoder::new(Vec::new(), Compression::fast());
-        z.write_all(&inner).unwrap();
-        let gz = z.finish().unwrap();
+        let gz = gzip(&inner, 1);
         f[160..164].copy_from_slice(&(gz.len() as u32).to_be_bytes());
         f.extend(&gz);
         f.extend([0x1f, 0x8b, 8, 0, 1, 2, 3, 4, 5, 6, 7, 8]);

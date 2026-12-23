@@ -132,6 +132,7 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::fmt::unreal_samples::cut_and_broken;
     use serde_json::Value;
 
     fn words(out: &mut Vec<u8>, s: &str) {
@@ -222,13 +223,7 @@ mod tests {
 
     #[test]
     fn a_cut_or_broken_save_never_panics() {
-        let d = synthetic();
-        for n in 0..d.len() {
-            let _ = parse(&d[..n]);
-            let mut x = d.clone();
-            x[n] ^= 0xFF;
-            let _ = parse(&x);
-        }
+        cut_and_broken(&synthetic(), |d| drop(parse(d)));
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.

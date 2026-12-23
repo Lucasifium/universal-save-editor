@@ -4,6 +4,7 @@
 //! offset kept at 8. A pair with hash 0 starts the next type of value; lists are kept further on,
 //! as a count and the values, and the pair holds where.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -16,10 +17,6 @@ const LIVES: u32 = 0x7940_DC77;
 /// The numbers of the two types of value read here.
 const NUMBER: u32 = 2;
 const NUMBERS: u32 = 3;
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 /// Where the value of `hash` is.
 fn find(d: &[u8], hash: u32, kind: u32) -> Option<usize> {

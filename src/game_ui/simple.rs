@@ -69,7 +69,6 @@ pub struct Section {
 }
 
 /// How the items of a list are stored.
-#[allow(dead_code)]
 pub enum Shape {
     /// An array of objects: `id_key` names the item, `qty_keys[0]` is the count the screen
     /// edits and the others (a reserved or unreserved copy) are kept equal to it.
@@ -2484,7 +2483,6 @@ mod delta_tests {
 }
 
 /// Every label, title and description the table-driven screens show (for the translation check).
-#[allow(dead_code)] // only the tests call it (the i18n scan stops at the first cfg(test))
 pub fn texts() -> Vec<&'static str> {
     let mut out = vec![];
     for s in all().iter() {

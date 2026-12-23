@@ -3,10 +3,11 @@
 //! bytes `Edf5.*_Steam_Ver`, and the counter starts at the MD5 of `edf5<file name>.stm`. Decrypted, it starts with
 //! `MDB0`; the word at 0x0C is the bitwise complement of the CRC-32C of everything from 0x20 on. This reader takes
 //! the file named `MAIN.GST` only (the name is part of the key, and a renamed copy cannot be told from other files).
-//! The four armor totals at 0x140 to 0x14C are the one part of the file checked against public saves.
+//! The four armor totals are at 0x140 to 0x14C.
 //!
 //! The key recipe, the checksum range and the armor offsets follow the EDFSaveEditor by FevGrave (CC0-1.0).
 
+use super::crc32c;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use aes::cipher::{generic_array::GenericArray, BlockEncrypt, KeyInit};
@@ -39,17 +40,6 @@ fn ctr(d: &[u8]) -> Vec<u8> {
         counter = counter.wrapping_add(1);
     }
     out
-}
-
-fn crc32c(d: &[u8]) -> u32 {
-    let mut crc = 0xFFFF_FFFFu32;
-    for &b in d {
-        crc ^= u32::from(b);
-        for _ in 0..8 {
-            crc = if crc & 1 != 0 { (crc >> 1) ^ 0x82F6_3B78 } else { crc >> 1 };
-        }
-    }
-    !crc
 }
 
 fn sum_ok(p: &[u8]) -> bool {

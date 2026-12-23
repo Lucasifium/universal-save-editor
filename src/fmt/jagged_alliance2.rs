@@ -2,6 +2,7 @@
 //! state one after the other. The balance is in the header, which the load screen shows, and in the
 //! laptop's own part, which the game goes by. The mercenaries are encrypted and stay as they are.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -22,19 +23,15 @@ const BALANCE: usize = 104;
 
 const MONEY_MOST: i64 = 10_000_000;
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
-}
-
 /// Where the laptop keeps the balance.
 fn balance(d: &[u8]) -> Option<usize> {
-    let version = u32_at(d, 0)?;
+    let version = size_at(d, 0)?;
     if !(80..=110).contains(&version) || !d[4..].starts_with(b"Build ") || d.get(HOUR)? > &23 || d.get(MINUTE)? > &59 {
         return None;
     }
-    let events = u32_at(d, EVENTS).filter(|n| *n < 10_000)?;
+    let events = size_at(d, EVENTS).filter(|n| *n < 10_000)?;
     let at = EVENTS + 4 + events * EVENT + BALANCE;
-    (u32_at(d, at)? == u32_at(d, HEADER_BALANCE)?).then_some(at)
+    (size_at(d, at)? == size_at(d, HEADER_BALANCE)?).then_some(at)
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -48,7 +45,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // Localised versions keep the bytes of their Windows code page, one to a character.
     let bytes: Option<Vec<u8>> = name.iter().map(|&c| u8::try_from(c).ok()).collect();
     b.info(&["Save", "Name"], bytes.map_or_else(|| String::from_utf16_lossy(&name), |bytes| super::bethesda_legacy_text(&bytes)));
-    b.info(&["Save", "Day"], u32_at(d, DAY).unwrap_or_default());
+    b.info(&["Save", "Day"], size_at(d, DAY).unwrap_or_default());
     b.info(&["Save", "Time"], format!("{:02}:{:02}", d[HOUR], d[MINUTE]));
     b.info(&["Team", "Mercenaries"], d[MERCS]);
     b.ranged(&["Team", "Money"], at, Kind::I32, 0, MONEY_MOST);

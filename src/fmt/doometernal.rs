@@ -74,7 +74,7 @@ fn ctr(c: &Aes128, j0: u128, data: &mut [u8]) {
     }
 }
 
-fn j0(nonce: &[u8]) -> u128 {
+pub(super) fn j0(nonce: &[u8]) -> u128 {
     let mut b = [0u8; 16];
     b[..12].copy_from_slice(nonce);
     b[15] = 1;

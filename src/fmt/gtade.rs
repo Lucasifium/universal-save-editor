@@ -10,6 +10,8 @@
 //! Layout, offsets and mission counters from the GTA DE Save Editor (MIT, GTA DE Save Editor
 //! contributors).
 
+use super::bloodborne::put;
+use super::bytes::{size_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::{Rules, TreeDoc};
 use serde_json::Value;
@@ -34,23 +36,9 @@ enum Game {
     Andreas,
 }
 
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
-fn size_at(d: &[u8], at: usize) -> Option<usize> {
-    u32_at(d, at).map(|n| n as usize)
-}
-
 fn long_at(d: &[u8], at: usize) -> Option<usize> {
     let n = u64::from_le_bytes(d.get(at..at.checked_add(8)?)?.try_into().ok()?);
     usize::try_from(n).ok().filter(|n| *n <= MOST_TEXT)
-}
-
-fn put(d: &mut [u8], at: usize, v: u32) {
-    if let Some(b) = d.get_mut(at..at + 4) {
-        b.copy_from_slice(&v.to_le_bytes());
-    }
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -880,15 +868,14 @@ fn texts() -> [&'static str; 33] {
 mod tests {
     use super::*;
     use serde_json::Value;
+    use crate::fmt::zlib::zlib;
 
     /// A GTA III save with every block, three variables' worth of names and one jump.
     fn sample() -> Vec<u8> {
         let text = "//Globalvariables V2 5\r\n//MissionName, VariableName, ArrayCount, Index, Used, Type\r\nMAIN,ONE_SIXTEENTH,1,0,3,1\r\nMAIN,ONE_THIRTYSECOND,1,4,3,1\r\nMAIN,ONE_SIXTYFOURTH,1,8,3,1\r\nUSJ,FLAG_USJ1_PASSED,1,12,3,0\r\nUSJ,TOTAL_COMPLETED_USJ,1,16,3,0\r\n//EndGlobalvariables\r\n";
         let mut open = (text.len() as u32).to_le_bytes().to_vec();
         open.extend(text.as_bytes());
-        let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
-        std::io::Write::write_all(&mut z, &open).unwrap();
-        let z = z.finish().unwrap();
+        let z = zlib(&open, 6);
         let mut d = MARK.to_vec();
         d.extend(16u32.to_le_bytes());
         d.extend([0; 16]);

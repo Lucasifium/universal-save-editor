@@ -4,8 +4,9 @@
 //!
 //! The key formula is as published by World-War-Z-Save-Editor (Chase-Simmons, MIT).
 
-use flate2::{bufread::ZlibDecoder, write::ZlibEncoder, Compression};
-use std::io::{Read, Write};
+use flate2::bufread::ZlibDecoder;
+use std::io::Read;
+use super::zlib::zlib;
 
 fn key(seed: u8) -> [u8; 4] {
     let k = 0x358637BDu32.wrapping_mul(0x49F42400).wrapping_add(0x40490FDB).wrapping_mul(seed as u32);
@@ -36,9 +37,7 @@ pub fn open(data: &[u8], file_name: &str) -> Option<(u8, Vec<u8>)> {
 }
 
 pub fn pack(seed: u8, plain: &[u8]) -> Result<Vec<u8>, String> {
-    let mut e = ZlibEncoder::new(Vec::new(), Compression::new(1));
-    e.write_all(plain).map_err(|e| e.to_string())?;
-    let mut d = e.finish().map_err(|e| e.to_string())?;
+    let mut d = zlib(plain, 1);
     xor4(&mut d, seed);
     Ok(d)
 }

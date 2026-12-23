@@ -2,9 +2,8 @@
 //! size and one zlib stream. The unpacked data is a list of chunks (a four-letter tag, a 32-bit
 //! length, the data). Each `CHAR` chunk is one party member: a champion record whose named
 //! blocks (`STAT` current stats, `BSTA` base stats, `COND` conditions, `SKIL` skill levels)
-//! hold the values as 64-bit floats. Values are changed in place and no length changes, so
-//! the chunk list stays valid. The layout was worked out from public saves (no editor or
-//! documentation of it is known).
+//! hold the values as 64-bit floats. Values are changed in place and no length changes, so the
+//! chunk list stays valid.
 
 use crate::tree::{Backend, TreeDoc};
 use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
@@ -12,6 +11,7 @@ use serde_json::{Map, Value};
 use std::collections::HashMap;
 use std::io::{Read, Write};
 use std::sync::Arc;
+use super::bytes::u32_at;
 
 pub const KIND: &str = "Legend of Grimrock save";
 
@@ -24,10 +24,6 @@ pub struct Packed {
 
 pub fn maybe(d: &[u8]) -> bool {
     d.len() > 64 && d.starts_with(b"GRIM")
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
 fn f64_at(d: &[u8], at: usize) -> Option<f64> {

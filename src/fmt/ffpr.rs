@@ -8,10 +8,12 @@
 //! ffpr-save-cypher (KiameV, MIT). The Rijndael with a 256-bit block is written here from the
 //! specification, since AES only has 128-bit blocks.
 
-use super::tld::{As, as_json, esc, expand, restring};
+use super::tld::{As, as_json, expand, restring};
+use crate::tree::esc;
 use base64::Engine;
 use serde_json::Value;
-use std::io::{Read, Write};
+use std::io::Read;
+use super::zlib::deflate;
 
 const PASSWORD: &[u8] = b"TKX73OHHK1qMonoICbpVT0hIDGe7SkW0";
 const SALT: &[u8] = b"71Ba2p0ULBGaE6oJ7TjCqwsls1jBKmRL";
@@ -268,9 +270,7 @@ pub fn pack(w: &Wrapped, bom: bool, data: &[u8]) -> Result<Vec<u8>, String> {
     let list = strings(&root, &w.0);
     restring(&mut root, &list)?;
     let text = serde_json::to_vec(&root).map_err(|e| e.to_string())?;
-    let mut z = flate2::write::DeflateEncoder::new(Vec::new(), flate2::Compression::default());
-    z.write_all(&text).map_err(|e| e.to_string())?;
-    let packed = z.finish().map_err(|e| e.to_string())?;
+    let packed = deflate(&text, 6);
     let mut out = if bom { BOM.to_vec() } else { vec![] };
     out.extend_from_slice(base64::engine::general_purpose::STANDARD.encode(cbc_encrypt(&packed)).as_bytes());
     out.extend_from_slice(b"\r\n");
