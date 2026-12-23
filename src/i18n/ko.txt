@@ -65616,3 +65616,113 @@ Doctor Octopus
 = 닥터 옥토퍼스
 Venom
 = 베놈
+*.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious의 *.savegame. 돈, 체력, 방어구, 제작 재료, 가방과 무기에 든 탄약. 먼저 게임을 종료하세요.
+
+Game screen: cash, health, armor, crafting materials, and the ammo in your bag and in your weapons
+= 게임 화면: 돈, 체력, 방어구, 제작 재료, 가방과 무기에 든 탄약
+
+PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves. Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades. Close the game first.
+= Documents\My Games\Prince Of Persia The Lost Crown\Saves의 PopSaveGame*.AlkSave. 시간의 수정, 크세르크세스 주화, 화살, 회복 물약, 부적 칸, 강화. 먼저 게임을 종료하세요.
+
+Game screen: Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades
+= 게임 화면: 시간의 수정, 크세르크세스 주화, 화살, 회복 물약, 부적 칸, 강화
+
+AutoSave.sav from Documents\We Happy Few\SaveGames\<slot>. The amount and condition of everything you carry or keep in the stash, and the skills you have learned. Close the game first.
+= Documents\We Happy Few\SaveGames\<slot>의 AutoSave.sav. 가지고 있거나 보관함에 둔 모든 물건의 수량과 상태, 배운 기술. 먼저 게임을 종료하세요.
+
+Game screen: the amount and condition of everything you carry or keep in the stash, and the skills you have learned
+= 게임 화면: 가지고 있거나 보관함에 둔 모든 물건의 수량과 상태, 배운 기술
+
+Rounds loaded, primary weapon
+= 장전된 탄약, 주무기
+
+Condition, primary weapon
+= 상태, 주무기
+
+Rounds loaded, sidearm
+= 장전된 탄약, 보조무기
+
+Condition, sidearm
+= 상태, 보조무기
+
+Sargon
+= 사르곤
+
+Time Crystals
+= 시간의 수정
+
+Xerxes Coins
+= 크세르크세스 주화
+
+Azure Damascus Ingots
+= 푸른 다마스쿠스 주괴
+
+Soma Tree Petals
+= 소마 나무 꽃잎
+
+Sword upgrades
+= 검 강화
+
+Bow upgrades
+= 활 강화
+
+Quiver upgrades
+= 화살통 강화
+
+Healing potion upgrades
+= 회복 물약 강화
+
+Healing effect upgrades
+= 회복 효과 강화
+
+Amulet slots
+= 부적 칸
+
+Holster
+= 권총집
+
+Pneumatic Stash
+= 공압 보관함
+
+*MuseDashSaves.sav from %LOCALAPPDATA%\Steam\MuseDash. Experience and the pieces won for every character and elfin. Close the game first.
+= %LOCALAPPDATA%\Steam\MuseDash의 *MuseDashSaves.sav. 경험치와 각 캐릭터 및 엘핀의 획득한 조각. 먼저 게임을 종료하세요.
+
+Game screen: experience and the pieces won for every character and elfin
+= 게임 화면: 경험치와 각 캐릭터 및 엘핀의 획득한 조각
+
+Elfins
+= 엘핀
+
+saveFile*.uberstate from %LOCALAPPDATA%\Ori and the Will of The Wisps. Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards. Close the game first.
+= %LOCALAPPDATA%\Ori and the Will of The Wisps의 saveFile*.uberstate. 영혼의 빛, 고렉 광석, 열쇠석, 체력, 에너지, 난이도, 능력, 영혼의 파편. 먼저 게임을 종료하세요.
+
+Game screen: Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards
+= 게임 화면: 영혼의 빛, 고렉 광석, 열쇠석, 체력, 에너지, 난이도, 능력, 영혼의 파편
+
+Spirit Light
+= 영혼의 빛
+
+Gorlek Ore
+= 고렉 광석
+
+Shard slots
+= 파편 칸
+
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>의 DATA. 모든 전사의 활력, 힘, 속도, 투척 피해. 먼저 게임을 종료하세요.
+
+Game screen: vigour, strength, speed and throwing damage of every warrior
+= 게임 화면: 모든 전사의 활력, 힘, 속도, 투척 피해
+
+Warriors
+= 전사
+
+Vigour
+= 활력
+
+Throw damage
+= 투척 피해
+
+%LOCALAPPDATA%\Ori and the Will of The Wisps
+= %LOCALAPPDATA%\Ori and the Will of The Wisps

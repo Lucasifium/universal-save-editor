@@ -1,0 +1,32 @@
+name = "Prince of Persia: The Lost Crown"
+tab = "Sargon"
+accent = [80, 160, 200]
+markers = ["/m_list", "/m_worldDataGUID", "/m_levelDataGUID"]
+subtitle = '''PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves. Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades. Close the game first.'''
+tiles = [
+    ["Time Crystals", "/m_list/=?m_sceneName=EntitiesManager/m_entities/0/m_frames/0/m_dataList/=?@type=Alkawa.Gameplay.PlayerProgressionSubComponent+PlayerProgressionSaveData/m_progression/m_playerInventoryProgressionData/m_inventory/=?m_itemType=Crystal/m_itemAmount"],
+    ["Xerxes Coins", "/m_list/=?m_sceneName=EntitiesManager/m_entities/0/m_frames/0/m_dataList/=?@type=Alkawa.Gameplay.PlayerProgressionSubComponent+PlayerProgressionSaveData/m_progression/m_playerInventoryProgressionData/m_inventory/=?m_itemType=CollectorToken/m_itemAmount"],
+]
+
+[[sections]]
+title = "Sargon"
+rows = [
+    ["Time Crystals", "/m_list/=?m_sceneName=EntitiesManager/m_entities/0/m_frames/0/m_dataList/=?@type=Alkawa.Gameplay.PlayerProgressionSubComponent+PlayerProgressionSaveData/m_progression/m_playerInventoryProgressionData/m_inventory/=?m_itemType=Crystal/m_itemAmount"],
+    ["Xerxes Coins", "/m_list/=?m_sceneName=EntitiesManager/m_entities/0/m_frames/0/m_dataList/=?@type=Alkawa.Gameplay.PlayerProgressionSubComponent+PlayerProgressionSaveData/m_progression/m_playerInventoryProgressionData/m_inventory/=?m_itemType=CollectorToken/m_itemAmount"],
+    ["Azure Damascus Ingots", "/m_list/=?m_sceneName=EntitiesManager/m_entities/0/m_frames/0/m_dataList/=?@type=Alkawa.Gameplay.PlayerProgressionSubComponent+PlayerProgressionSaveData/m_progression/m_playerInventoryProgressionData/m_inventory/=?m_itemType=DamascusOre/m_itemAmount"],
+    ["Soma Tree Petals", "/m_list/=?m_sceneName=EntitiesManager/m_entities/0/m_frames/0/m_dataList/=?@type=Alkawa.Gameplay.PlayerProgressionSubComponent+PlayerProgressionSaveData/m_progression/m_playerInventoryProgressionData/m_inventory/=?m_itemType=HaomaFragment/m_itemAmount"],
+    ["Arrows", "/m_list/=?m_sceneName=EntitiesManager/m_entities/0/m_frames/0/m_dataList/=?@type=Alkawa.Gameplay.PlayerProgressionSubComponent+PlayerProgressionSaveData/m_progression/m_playerInventoryProgressionData/m_inventory/=?m_itemType=Arrow/m_itemAmount"],
+    ["Healing potions", "/m_list/=?m_sceneName=EntitiesManager/m_entities/0/m_frames/0/m_dataList/=?@type=Alkawa.Gameplay.PlayerProgressionSubComponent+PlayerProgressionSaveData/m_progression/m_playerInventoryProgressionData/m_inventory/=?m_itemType=HealingPotion/m_itemAmount"],
+]
+
+[[sections]]
+title = "Upgrades"
+rows = [
+    ["Health upgrades", "/m_list/=?m_sceneName=EntitiesManager/m_entities/0/m_frames/0/m_dataList/=?@type=Alkawa.Gameplay.PlayerProgressionSubComponent+PlayerProgressionSaveData/m_progression/m_playerUpgradeProgressionData/m_healthUpgrades"],
+    ["Sword upgrades", "/m_list/=?m_sceneName=EntitiesManager/m_entities/0/m_frames/0/m_dataList/=?@type=Alkawa.Gameplay.PlayerProgressionSubComponent+PlayerProgressionSaveData/m_progression/m_playerUpgradeProgressionData/m_swordUpgrades"],
+    ["Bow upgrades", "/m_list/=?m_sceneName=EntitiesManager/m_entities/0/m_frames/0/m_dataList/=?@type=Alkawa.Gameplay.PlayerProgressionSubComponent+PlayerProgressionSaveData/m_progression/m_playerUpgradeProgressionData/m_bowUpgrades"],
+    ["Quiver upgrades", "/m_list/=?m_sceneName=EntitiesManager/m_entities/0/m_frames/0/m_dataList/=?@type=Alkawa.Gameplay.PlayerProgressionSubComponent+PlayerProgressionSaveData/m_progression/m_playerUpgradeProgressionData/m_quiverUpgrades"],
+    ["Healing potion upgrades", "/m_list/=?m_sceneName=EntitiesManager/m_entities/0/m_frames/0/m_dataList/=?@type=Alkawa.Gameplay.PlayerProgressionSubComponent+PlayerProgressionSaveData/m_progression/m_playerUpgradeProgressionData/m_potionNumberUpgrades"],
+    ["Healing effect upgrades", "/m_list/=?m_sceneName=EntitiesManager/m_entities/0/m_frames/0/m_dataList/=?@type=Alkawa.Gameplay.PlayerProgressionSubComponent+PlayerProgressionSaveData/m_progression/m_playerUpgradeProgressionData/m_potionEffectUpgrades"],
+    ["Amulet slots", "/m_list/=?m_sceneName=EntitiesManager/m_entities/0/m_frames/0/m_dataList/=?@type=Alkawa.Gameplay.PlayerProgressionSubComponent+PlayerProgressionSaveData/m_progression/m_playerStoneOfKnowledgeProgressionData/m_maxStoneAmount"],
+]

@@ -19,28 +19,40 @@ const DEEP: usize = 200;
 /// Entries in a node, below which everything is kept.
 const MANY: usize = 20_000_000;
 
-enum V<'a> {
+/// A value of an Odin Serializer stream.
+pub(super) enum V<'a> {
     Num(usize, Kind),
     Text(&'a [u8]),
+    /// An array of single bytes: a stream of its own in some games.
+    Bytes(Range<usize>),
     Node(Node<'a>),
     Ref(i32),
     List(Vec<V<'a>>),
     Other,
 }
 
-struct Node<'a> {
+pub(super) struct Node<'a> {
     kind: &'a [u8],
     id: Option<i32>,
     fields: Vec<(&'a [u8], V<'a>)>,
 }
 
+/// Whether a text of the stream, stored with one or two bytes a letter, is this plain one.
+pub(super) fn same(raw: &[u8], name: &str) -> bool {
+    raw == name.as_bytes() || raw.len() == name.len() * 2 && name.bytes().zip(raw.chunks_exact(2)).all(|(c, two)| two == [c, 0])
+}
+
 impl<'a> Node<'a> {
-    fn get(&self, name: &str) -> Option<&V<'a>> {
-        self.fields.iter().find(|(n, _)| *n == name.as_bytes()).map(|(_, v)| v)
+    pub(super) fn get(&self, name: &str) -> Option<&V<'a>> {
+        self.fields.iter().find(|(n, _)| same(n, name)).map(|(_, v)| v)
+    }
+
+    pub(super) fn values(&self) -> impl Iterator<Item = &V<'a>> {
+        self.fields.iter().map(|(_, v)| v)
     }
 
     /// The entries of a list or a dictionary: the one array in it.
-    fn entries(&self) -> &[V<'a>] {
+    pub(super) fn entries(&self) -> &[V<'a>] {
         let list = self.fields.iter().find_map(|(_, v)| match v {
             V::List(all) => Some(all.as_slice()),
             _ => None,
@@ -125,8 +137,9 @@ impl<'a> Reader<'a> {
             }
             8 => {
                 let (n, size) = (usize::try_from(self.i32()?).ok()?, usize::try_from(self.i32()?).ok()?);
+                let at = self.at;
                 self.take(n.checked_mul(size)?)?;
-                V::Other
+                if size == 1 { V::Bytes(at..self.at) } else { V::Other }
             }
             9 | 10 => V::Ref(self.i32()?),
             11 | 12 => {
@@ -160,6 +173,16 @@ impl<'a> Reader<'a> {
             _ => return None,
         };
         Some((name, v))
+    }
+}
+
+/// The object that a whole stream holds; the places in it count from the start of `d`.
+pub(super) fn read(d: &[u8], part: Range<usize>) -> Option<Node<'_>> {
+    let mut r = Reader { d: d.get(..part.end)?, at: part.start, types: HashMap::new(), left: MANY };
+    let code = r.byte()?;
+    match r.entry(code, DEEP)? {
+        (_, V::Node(root)) => Some(root),
+        _ => None,
     }
 }
 
@@ -238,9 +261,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     let bad = "The party was not found in this save";
     let d = unpack(file).ok_or(bad)?;
     let world = block(&d, 0).ok_or(bad)?;
-    let mut r = Reader { d: &d[..world.end], at: world.start, types: HashMap::new(), left: MANY };
-    let code = r.byte().ok_or(bad)?;
-    let Some((_, V::Node(root))) = r.entry(code, DEEP) else { return Err(bad.into()) };
+    let root = read(&d, world).ok_or(bad)?;
     let mut all = HashMap::new();
     objects(&root, &mut all);
     let world = World(all);

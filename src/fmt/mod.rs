@@ -32,6 +32,7 @@ pub mod friend_or_foe;
 pub mod ghost_master;
 pub mod gta2;
 pub mod halo1;
+pub mod lost_crown;
 pub mod kaze;
 pub mod lost_planet3;
 pub mod manhunt;
@@ -296,6 +297,7 @@ pub mod larian_add;
 pub mod bg3_add;
 pub mod lsf;
 pub mod lsmf;
+pub mod ori_wisps;
 pub mod osiris;
 pub mod bg3_flags;
 pub mod lspk;
@@ -761,6 +763,7 @@ pub mod sky;
 mod sky_items;
 pub mod mm7;
 pub mod kbii;
+pub mod muse_dash;
 pub mod mw5;
 pub mod psychonauts2;
 pub mod divine_divinity;
@@ -804,6 +807,7 @@ pub mod sacred2;
 pub mod space_siege;
 pub mod lba2;
 pub mod painkiller;
+pub mod we_happy_few;
 pub mod weird_west;
 pub mod lionheart;
 pub mod dark_sector;
@@ -1060,6 +1064,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if gunfire::looks(d) {
         if let Ok(t) = gunfire::parse(d) {
+            return Some(t);
+        }
+    }
+    if muse_dash::looks(d) {
+        if let Ok(t) = muse_dash::parse(d) {
             return Some(t);
         }
     }
@@ -2258,6 +2267,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if ori_wisps::looks(d) {
+        if let Ok(t) = ori_wisps::parse(d) {
+            return Some(t);
+        }
+    }
     if naheulbeuk::looks(d) {
         if let Ok(t) = naheulbeuk::parse(d) {
             return Some(t);
@@ -2305,6 +2319,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if system_shock_2023::looks(d) {
         if let Ok(t) = system_shock_2023::parse(d) {
+            return Some(t);
+        }
+    }
+    if we_happy_few::looks(d) {
+        if let Ok(t) = we_happy_few::parse(d) {
             return Some(t);
         }
     }
