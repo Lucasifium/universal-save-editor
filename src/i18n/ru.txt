@@ -61127,3 +61127,138 @@ A .ds2party from My Games\Dungeon Siege 2\Save. Skill and power ranks for everyo
 
 Game screen: skill and power ranks for every character in the party, up to 20 and 3. Levels and attributes are shown
 = Экран игры: ранги навыков и сил каждого персонажа группы, до 20 и 3. Уровни и характеристики показаны
+
+odsave1.sav from %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools. Close the game first.
+= odsave1.sav из %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Стабильная, нестабильная и искажённая энергия якорей, здоровье, топливо, состояние и износ каждой детали машины и прочность инструментов. Сначала закройте игру.
+
+Game screen: stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools
+= Экран игры: стабильная, нестабильная и искажённая энергия якорей, здоровье, топливо, состояние и износ каждой детали машины и прочность инструментов
+
+Anchor energy
+= Энергия якорей
+
+Stable energy
+= Стабильная энергия
+
+Unstable energy
+= Нестабильная энергия
+
+Corrupted energy
+= Искажённая энергия
+
+Car parts
+= Детали машины
+
+Game_*.sav from %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save. Gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack. Close the game first.
+= Game_*.sav из %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save. Золото, опыт, очки характеристик, очки навыков, здоровье и астральная энергия каждого героя и количество предметов в рюкзаке. Сначала закройте игру.
+
+Game screen: gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack
+= Экран игры: золото, опыт, очки характеристик, очки навыков, здоровье и астральная энергия каждого героя и количество предметов в рюкзаке
+
+*-day-*.sav from %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames. Every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop. Close the game first.
+= *-day-*.sav из %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames. Все ресурсы на складе, например металлы, органика и рапидиум, и предметы, сделанные в мастерской. Сначала закройте игру.
+
+Game screen: every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop
+= Экран игры: все ресурсы на складе, например металлы, органика и рапидиум, и предметы, сделанные в мастерской
+
+savedata.sim.zip from %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves. The cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn. Close the game first.
+= savedata.sim.zip из %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves. Деньги и товары в убежище, машинах и других зданиях, а также то, что каждый член банды ещё может сделать в этот ход. Сначала закройте игру.
+
+Game screen: the cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn
+= Экран игры: деньги и товары в убежище, машинах и других зданиях, а также то, что каждый член банды ещё может сделать в этот ход
+
+*.sav from %USERPROFILE%\AppData\LocalLow\Dark Crystal Games\Encased\UserProfiles. Combonds, crafting materials, ammunition, and every other stack your character carries. Close the game first.
+= *.sav из %USERPROFILE%\AppData\LocalLow\Dark Crystal Games\Encased\UserProfiles. Комбонды, материалы для крафта, патроны и все остальные предметы, которые персонаж носит стопками. Сначала закройте игру.
+
+Game screen: combonds, crafting materials, ammunition, and every other stack your character carries
+= Экран игры: комбонды, материалы для крафта, патроны и все остальные предметы, которые персонаж носит стопками
+
+Organic matter
+= Органика
+
+Rapidium
+= Рапидиум
+
+Actions left
+= Осталось действий
+
+Moves left
+= Осталось ходов
+
+Combonds
+= Комбонды
+
+Sets every material you carry to 10,000, the size of a full stack in this game.
+= Устанавливает количество каждого материала с собой на 10 000: это размер полной стопки в этой игре.
+
+save_*.dat from %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves. Money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage. Close the game first.
+= save_*.dat из %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves. Деньги, опыт, предметы с собой и сколько раз их ещё можно использовать, а также топливо и повреждения машин в гараже. Сначала закройте игру.
+
+Game screen: money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage
+= Экран игры: деньги, опыт, предметы с собой и сколько раз их ещё можно использовать, а также топливо и повреждения машин в гараже
+
+0.sav from <install folder>\Saves. Gold, health, mana, and how many of each weapon, spell, potion and food item you carry. Close the game first.
+= 0.sav из <папка игры>\Saves. Золото, здоровье, мана и количество каждого оружия, заклинания, зелья и еды с собой. Сначала закройте игру.
+
+Game screen: gold, health, mana, and how many of each weapon, spell, potion and food item you carry
+= Экран игры: золото, здоровье, мана и количество каждого оружия, заклинания, зелья и еды с собой
+
+PlayerSave.svf from %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus. Level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts. Close the game first.
+= PlayerSave.svf из %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus. Уровень, опыт, мана, души копателей, опыт, очки и здоровье каждого слуги и качество частей тел. Сначала закройте игру.
+
+Game screen: level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts
+= Экран игры: уровень, опыт, мана, души копателей, опыт, очки и здоровье каждого слуги и качество частей тел
+
+SnowPlow.sav from %LOCALAPPDATA%\SPS\Saved\SaveGames. Money, calories, body temperature, and the vehicles you can drive. Close the game first.
+= SnowPlow.sav из %LOCALAPPDATA%\SPS\Saved\SaveGames. Деньги, калории, температура тела и доступные машины. Сначала закройте игру.
+
+Game screen: money, calories, body temperature, and the vehicles you can drive
+= Экран игры: деньги, калории, температура тела и доступные машины
+
+*.sav from %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames. Money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon. Close the game first.
+= *.sav из %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames. Деньги, лёд, бутылки за стойкой, специи, вместимость кладовой и всё, что куплено для салуна. Сначала закройте игру.
+
+Game screen: money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon
+= Экран игры: деньги, лёд, бутылки за стойкой, специи, вместимость кладовой и всё, что куплено для салуна
+
+Inspector
+= Инспектор
+
+Days until bankruptcy
+= Дней до банкротства
+
+Weapons at hand
+= Оружие под рукой
+
+Necromancer
+= Некромант
+
+Diggers' souls
+= Души копателей
+
+Minions
+= Слуги
+
+Health (1 = full)
+= Здоровье (1 = полное)
+
+Minions in the lair
+= Слуги в логове
+
+Ice made
+= Приготовленный лёд
+
+Bottles (ml)
+= Бутылки (мл)
+
+Spices
+= Специи
+
+Storage room limits
+= Пределы кладовой
+
+Bought for the saloon
+= Куплено для салуна
+
+Vehicles you can drive
+= Доступные машины

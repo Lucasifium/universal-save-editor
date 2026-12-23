@@ -8,6 +8,16 @@
 - Red Dead Redemption 2: weapons, ammo, food and skins are listed under their names from the game, and most compendium entries that showed as a number now have a name.
 - Fallout and Fallout 2: saves from Fallout with its 1.2 patch open on their screen, and nearly every item in the inventory has a name.
 - Wasteland 3: learn any skill or perk, items listed by name, and a tab to add weapons, armor, mods, ammo and supplies.
+- Saloon Simulator: new screen for money, bottles, spices, storage and furniture.
+- Snow Plowing Simulator: new screen for money, calories, body temperature and vehicles.
+- Iratus: Lord of the Dead: new screen for level, mana, diggers' souls, minions and body parts.
+- Lost Ruins: new screen for gold, health, mana and items.
+- Contraband Police: new screen for money, experience, items and vehicles.
+- Encased: new screen for combonds, crafting materials, ammunition and other stacks.
+- City of Gangsters: new screen for cash, goods and the crew's actions.
+- The Alters: new screen for the resources and items in storage.
+- The Dungeon of Naheulbeuk: The Amulet of Chaos: new screen for gold, every hero's experience, points, health and astral energy, and the backpack.
+- Pacific Drive: new screen for anchor energy, fuel, car parts and tools.
 - Dungeon Siege II: new screen for the skill and power ranks of everyone in the party.
 - Rise of the Tomb Raider: new screen for experience, skill points, Byzantine coins, materials and ammo.
 - Shadow of the Tomb Raider: new screen for experience, skill points, gold pieces, materials and ammo.

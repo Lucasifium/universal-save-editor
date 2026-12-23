@@ -61132,3 +61132,138 @@ A .ds2party from My Games\Dungeon Siege 2\Save. Skill and power ranks for everyo
 
 Game screen: skill and power ranks for every character in the party, up to 20 and 3. Levels and attributes are shown
 = 게임 화면: 파티의 모든 캐릭터의 기술과 파워 랭크(최대 20과 3). 레벨과 능력치도 표시됩니다
+
+odsave1.sav from %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools. Close the game first.
+= %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames의 odsave1.sav. 안정, 불안정, 오염된 앵커 에너지, 체력, 연료, 자동차 부품별 내구력과 마모, 도구의 내구도. 먼저 게임을 종료하세요.
+
+Game screen: stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools
+= 게임 화면: 안정, 불안정, 오염된 앵커 에너지, 체력, 연료, 자동차 부품별 내구력과 마모, 도구의 내구도
+
+Anchor energy
+= 앵커 에너지
+
+Stable energy
+= 안정 에너지
+
+Unstable energy
+= 불안정 에너지
+
+Corrupted energy
+= 오염된 에너지
+
+Car parts
+= 자동차 부품
+
+Game_*.sav from %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save. Gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save의 Game_*.sav. 골드, 영웅별 경험치, 능력치 포인트, 스킬 포인트, 체력, 아스트랄 에너지, 배낭 속 수량. 먼저 게임을 종료하세요.
+
+Game screen: gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack
+= 게임 화면: 골드, 영웅별 경험치, 능력치 포인트, 스킬 포인트, 체력, 아스트랄 에너지, 배낭 속 수량
+
+*-day-*.sav from %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames. Every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop. Close the game first.
+= %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames의 *-day-*.sav. 금속, 유기물, 라피듐 등 보관 중인 모든 자원과 작업장에서 만든 아이템. 먼저 게임을 종료하세요.
+
+Game screen: every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop
+= 게임 화면: 금속, 유기물, 라피듐 등 보관 중인 모든 자원과 작업장에서 만든 아이템
+
+savedata.sim.zip from %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves. The cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves의 savedata.sim.zip. 은신처, 자동차, 다른 건물에 있는 현금과 물품, 그리고 각 조직원이 이번 턴에 할 수 있는 행동. 먼저 게임을 종료하세요.
+
+Game screen: the cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn
+= 게임 화면: 은신처, 자동차, 다른 건물에 있는 현금과 물품, 그리고 각 조직원이 이번 턴에 할 수 있는 행동
+
+*.sav from %USERPROFILE%\AppData\LocalLow\Dark Crystal Games\Encased\UserProfiles. Combonds, crafting materials, ammunition, and every other stack your character carries. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Dark Crystal Games\Encased\UserProfiles의 *.sav. 콤본드, 제작 재료, 탄약, 캐릭터가 지닌 그 밖의 묶음 아이템. 먼저 게임을 종료하세요.
+
+Game screen: combonds, crafting materials, ammunition, and every other stack your character carries
+= 게임 화면: 콤본드, 제작 재료, 탄약, 캐릭터가 지닌 그 밖의 묶음 아이템
+
+Organic matter
+= 유기물
+
+Rapidium
+= 라피듐
+
+Actions left
+= 남은 행동
+
+Moves left
+= 남은 이동
+
+Combonds
+= 콤본드
+
+Sets every material you carry to 10,000, the size of a full stack in this game.
+= 지니고 있는 모든 재료를 이 게임의 최대 묶음 크기인 10,000으로 설정합니다.
+
+save_*.dat from %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves. Money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves의 save_*.dat. 돈, 경험치, 소지품과 남은 사용 횟수, 차고에 있는 차량의 연료와 손상. 먼저 게임을 종료하세요.
+
+Game screen: money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage
+= 게임 화면: 돈, 경험치, 소지품과 남은 사용 횟수, 차고에 있는 차량의 연료와 손상
+
+0.sav from <install folder>\Saves. Gold, health, mana, and how many of each weapon, spell, potion and food item you carry. Close the game first.
+= <게임 설치 폴더>\Saves의 0.sav. 골드, 체력, 마나, 지니고 있는 무기, 주문, 물약, 음식 각각의 수량. 먼저 게임을 종료하세요.
+
+Game screen: gold, health, mana, and how many of each weapon, spell, potion and food item you carry
+= 게임 화면: 골드, 체력, 마나, 지니고 있는 무기, 주문, 물약, 음식 각각의 수량
+
+PlayerSave.svf from %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus. Level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus의 PlayerSave.svf. 레벨, 경험치, 마나, 광부의 영혼, 하수인별 경험치, 포인트, 체력, 신체 부위의 품질. 먼저 게임을 종료하세요.
+
+Game screen: level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts
+= 게임 화면: 레벨, 경험치, 마나, 광부의 영혼, 하수인별 경험치, 포인트, 체력, 신체 부위의 품질
+
+SnowPlow.sav from %LOCALAPPDATA%\SPS\Saved\SaveGames. Money, calories, body temperature, and the vehicles you can drive. Close the game first.
+= %LOCALAPPDATA%\SPS\Saved\SaveGames의 SnowPlow.sav. 돈, 칼로리, 체온, 운전할 수 있는 차량. 먼저 게임을 종료하세요.
+
+Game screen: money, calories, body temperature, and the vehicles you can drive
+= 게임 화면: 돈, 칼로리, 체온, 운전할 수 있는 차량
+
+*.sav from %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames. Money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon. Close the game first.
+= %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames의 *.sav. 돈, 얼음, 바 뒤의 술병, 향신료, 창고 크기, 살롱을 위해 산 모든 것. 먼저 게임을 종료하세요.
+
+Game screen: money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon
+= 게임 화면: 돈, 얼음, 바 뒤의 술병, 향신료, 창고 크기, 살롱을 위해 산 모든 것
+
+Inspector
+= 검사관
+
+Days until bankruptcy
+= 파산까지 남은 일수
+
+Weapons at hand
+= 손에 든 무기
+
+Necromancer
+= 강령술사
+
+Diggers' souls
+= 광부의 영혼
+
+Minions
+= 하수인
+
+Health (1 = full)
+= 체력 (1 = 가득)
+
+Minions in the lair
+= 소굴의 하수인
+
+Ice made
+= 만든 얼음
+
+Bottles (ml)
+= 술병 (ml)
+
+Spices
+= 향신료
+
+Storage room limits
+= 창고 한도
+
+Bought for the saloon
+= 살롱용으로 구매함
+
+Vehicles you can drive
+= 운전할 수 있는 차량

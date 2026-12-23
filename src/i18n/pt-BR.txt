@@ -61129,3 +61129,138 @@ A .ds2party from My Games\Dungeon Siege 2\Save. Skill and power ranks for everyo
 
 Game screen: skill and power ranks for every character in the party, up to 20 and 3. Levels and attributes are shown
 = Tela do jogo: níveis de habilidades e poderes de cada personagem do grupo, até 20 e 3. Os níveis dos personagens e os atributos são mostrados
+
+odsave1.sav from %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools. Close the game first.
+= odsave1.sav de %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Energia de âncora estável, instável e corrompida, saúde, combustível, a saúde e o desgaste de cada peça do carro e a durabilidade das ferramentas. Feche o jogo primeiro.
+
+Game screen: stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools
+= Tela do jogo: energia de âncora estável, instável e corrompida, saúde, combustível, a saúde e o desgaste de cada peça do carro e a durabilidade das ferramentas
+
+Anchor energy
+= Energia de âncora
+
+Stable energy
+= Energia estável
+
+Unstable energy
+= Energia instável
+
+Corrupted energy
+= Energia corrompida
+
+Car parts
+= Peças do carro
+
+Game_*.sav from %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save. Gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack. Close the game first.
+= Game_*.sav de %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save. Ouro, a experiência, os pontos de atributo, os pontos de habilidade, a saúde e a energia astral de cada herói e as quantidades na mochila. Feche o jogo primeiro.
+
+Game screen: gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack
+= Tela do jogo: ouro, a experiência, os pontos de atributo, os pontos de habilidade, a saúde e a energia astral de cada herói e as quantidades na mochila
+
+*-day-*.sav from %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames. Every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop. Close the game first.
+= *-day-*.sav de %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames. Todos os recursos armazenados, como metais, matéria orgânica e rapidium, e os itens feitos na oficina. Feche o jogo primeiro.
+
+Game screen: every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop
+= Tela do jogo: todos os recursos armazenados, como metais, matéria orgânica e rapidium, e os itens feitos na oficina
+
+savedata.sim.zip from %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves. The cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn. Close the game first.
+= savedata.sim.zip de %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves. O dinheiro e as mercadorias no esconderijo, nos carros e em outros prédios, e o que cada membro do bando ainda pode fazer neste turno. Feche o jogo primeiro.
+
+Game screen: the cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn
+= Tela do jogo: o dinheiro e as mercadorias no esconderijo, nos carros e em outros prédios, e o que cada membro do bando ainda pode fazer neste turno
+
+*.sav from %USERPROFILE%\AppData\LocalLow\Dark Crystal Games\Encased\UserProfiles. Combonds, crafting materials, ammunition, and every other stack your character carries. Close the game first.
+= *.sav de %USERPROFILE%\AppData\LocalLow\Dark Crystal Games\Encased\UserProfiles. Combonds, materiais de criação, munição e todas as outras pilhas que o personagem carrega. Feche o jogo primeiro.
+
+Game screen: combonds, crafting materials, ammunition, and every other stack your character carries
+= Tela do jogo: combonds, materiais de criação, munição e todas as outras pilhas que o personagem carrega
+
+Organic matter
+= Matéria orgânica
+
+Rapidium
+= Rapidium
+
+Actions left
+= Ações restantes
+
+Moves left
+= Movimentos restantes
+
+Combonds
+= Combonds
+
+Sets every material you carry to 10,000, the size of a full stack in this game.
+= Define cada material que você carrega como 10.000, o tamanho de uma pilha cheia neste jogo.
+
+save_*.dat from %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves. Money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage. Close the game first.
+= save_*.dat de %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves. Dinheiro, experiência, os itens que você carrega com os usos restantes, e o combustível e os danos dos veículos na garagem. Feche o jogo primeiro.
+
+Game screen: money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage
+= Tela do jogo: dinheiro, experiência, os itens que você carrega com os usos restantes, e o combustível e os danos dos veículos na garagem
+
+0.sav from <install folder>\Saves. Gold, health, mana, and how many of each weapon, spell, potion and food item you carry. Close the game first.
+= 0.sav de <pasta do jogo>\Saves. Ouro, saúde, mana e quantas armas, magias, poções e comidas de cada tipo você carrega. Feche o jogo primeiro.
+
+Game screen: gold, health, mana, and how many of each weapon, spell, potion and food item you carry
+= Tela do jogo: ouro, saúde, mana e quantas armas, magias, poções e comidas de cada tipo você carrega
+
+PlayerSave.svf from %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus. Level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts. Close the game first.
+= PlayerSave.svf de %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus. Nível, experiência, mana, almas de escavadores, a experiência, os pontos e a saúde de cada lacaio, e a qualidade das partes do corpo. Feche o jogo primeiro.
+
+Game screen: level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts
+= Tela do jogo: nível, experiência, mana, almas de escavadores, a experiência, os pontos e a saúde de cada lacaio, e a qualidade das partes do corpo
+
+SnowPlow.sav from %LOCALAPPDATA%\SPS\Saved\SaveGames. Money, calories, body temperature, and the vehicles you can drive. Close the game first.
+= SnowPlow.sav de %LOCALAPPDATA%\SPS\Saved\SaveGames. Dinheiro, calorias, temperatura corporal e os veículos que você pode dirigir. Feche o jogo primeiro.
+
+Game screen: money, calories, body temperature, and the vehicles you can drive
+= Tela do jogo: dinheiro, calorias, temperatura corporal e os veículos que você pode dirigir
+
+*.sav from %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames. Money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon. Close the game first.
+= *.sav de %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames. Dinheiro, gelo, as garrafas atrás do balcão, temperos, o tamanho do depósito e tudo o que foi comprado para o saloon. Feche o jogo primeiro.
+
+Game screen: money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon
+= Tela do jogo: dinheiro, gelo, as garrafas atrás do balcão, temperos, o tamanho do depósito e tudo o que foi comprado para o saloon
+
+Inspector
+= Inspetor
+
+Days until bankruptcy
+= Dias até a falência
+
+Weapons at hand
+= Armas à mão
+
+Necromancer
+= Necromante
+
+Diggers' souls
+= Almas de escavadores
+
+Minions
+= Lacaios
+
+Health (1 = full)
+= Saúde (1 = cheia)
+
+Minions in the lair
+= Lacaios no covil
+
+Ice made
+= Gelo feito
+
+Bottles (ml)
+= Garrafas (ml)
+
+Spices
+= Temperos
+
+Storage room limits
+= Limites do depósito
+
+Bought for the saloon
+= Comprado para o saloon
+
+Vehicles you can drive
+= Veículos que você pode dirigir
