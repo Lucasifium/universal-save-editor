@@ -56435,3 +56435,105 @@ Wooden boards
 
 Twine cord
 = 細繩
+
+Game screen: money, reputation points, the truck's odometer and fuel, garages and visited cities
+= 遊戲畫面：金錢、聲望點數、卡車里程和燃料、車庫和已造訪城市
+
+Maximum life
+= 最大生命值
+
+Spell levels
+= 法術等級
+
+Kingdoms
+= 王國
+
+Hero skills
+= 英雄技能
+
+Castle garrisons
+= 城堡駐軍
+
+Creatures for hire
+= 可招募生物
+
+Personal savings
+= 個人積蓄
+
+Wages paid by the kingdom
+= 王國的工資
+
+City sentiment
+= 城市民心
+
+Monument
+= 紀念建築
+
+Granaries
+= 糧倉
+
+Lettuce
+= 萵苣
+
+Chickpeas
+= 鷹嘴豆
+
+Pomegranates
+= 石榴
+
+Figs
+= 無花果
+
+Game meat
+= 野味
+
+Storage yards
+= 貨場
+
+Maximum spell points
+= 最大法術點數
+
+Gold value
+= 金幣價值
+
+%APPDATA%\\diasurgical\\devilution (DevilutionX) or the install folder
+= %APPDATA%\diasurgical\devilution（DevilutionX）或安裝資料夾
+
+A single_0.sv to single_9.sv file, from the original game or from DevilutionX (%APPDATA%\\diasurgical\\devilution). Gold, experience, attributes, spell levels, and the durability and charges of items. Close the game first.
+= 原版遊戲或 DevilutionX（%APPDATA%\diasurgical\devilution）的 single_0.sv 至 single_9.sv 檔案。金幣、經驗、屬性、法術等級，以及物品的耐久度和充能次數。請先關閉遊戲。
+
+Game screen: gold, experience, attributes, life and mana, spell levels, and the durability and charges of items. Works with DevilutionX saves too
+= 遊戲畫面：金幣、經驗、屬性、生命和法力、法術等級，以及物品的耐久度和充能次數。也支援 DevilutionX 存檔
+
+A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\\fheroes2\\files\\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
+= fheroes2 在 %APPDATA%\fheroes2\files\save 中產生的 .sav、.savc、.savh 或 .savm 檔案。每位玩家的資源，英雄的技能、軍隊和寶物，以及城堡中的部隊。請先關閉遊戲。
+
+Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2
+= 遊戲畫面：每位玩家的金幣和資源，每位英雄的經驗、屬性、法術點數、技能等級、軍隊和寶物，以及城堡駐軍和可招募生物。適用於 fheroes2 存檔
+
+A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.
+= Pharaoh 或 Pharaoh + Cleopatra 的 Save 資料夾中的 .sav 檔案。國庫、家族積蓄、稅收、工資、評價、眾神的心情，以及糧倉和貨場中的貨物。請先關閉遊戲。
+
+Game screen: the treasury, personal savings, tax rate, wages, prosperity and kingdom ratings, the mood of the gods, and the food and goods in every granary and storage yard. Cleopatra included
+= 遊戲畫面：國庫、個人積蓄、稅率、工資、繁榮與王國評價、眾神的心情，以及每座糧倉和貨場中的食物和貨物。包含 Cleopatra
+
+SAVETREE.DAT from a SAVE0 to SAVE5 folder of the original DOS game. Gold, level, health, attributes, skills, reputation, the bank in each region, and the condition of items. Close the game first.
+= 原版 DOS 遊戲 SAVE0 至 SAVE5 資料夾中的 SAVETREE.DAT。金幣、等級、生命值、屬性、技能、聲望、各地區的銀行，以及物品的狀況。請先關閉遊戲。
+
+Game screen: gold, level, health, spell points, attributes, all 35 skills, reputation, the bank account and loan in every region, letters of credit, arrows, and the condition of items. For the original game
+= 遊戲畫面：金幣、等級、生命值、法術點數、屬性、全部 35 項技能、聲望、各地區的銀行帳戶和貸款、信用狀、箭矢，以及物品的狀況。適用於原版遊戲
+
+Urchins
+= 海膽
+
+Onions
+= 洋蔥
+
+Storehouses
+= 倉庫
+
+A .sav file from the Save folder of Zeus or Poseidon. The treasury, and the food and goods in granaries, storehouses, piers and trading posts. In a colony, the city you are playing is shown. Close the game first.
+= Zeus 或 Poseidon 的 Save 資料夾中的 .sav 檔案。國庫，以及糧倉、倉庫、碼頭和貿易站中的食物和貨物。在殖民地中顯示的是您正在玩的城市。請先關閉遊戲。
+
+Game screen: the treasury, and the food and goods in every granary, storehouse, pier and trading post. Poseidon included
+= 遊戲畫面：國庫，以及每座糧倉、倉庫、碼頭和貿易站中的食物和貨物。包含 Poseidon

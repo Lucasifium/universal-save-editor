@@ -56450,3 +56450,105 @@ Wooden boards
 
 Twine cord
 = Sicim
+
+Game screen: money, reputation points, the truck's odometer and fuel, garages and visited cities
+= Oyun ekranı: para, itibar puanları, kamyonun kilometresi ve yakıtı, garajlar ve ziyaret edilen şehirler
+
+Maximum life
+= Azami can
+
+Spell levels
+= Büyü seviyeleri
+
+Kingdoms
+= Krallıklar
+
+Hero skills
+= Kahraman becerileri
+
+Castle garrisons
+= Kale garnizonları
+
+Creatures for hire
+= Kiralanabilir yaratıklar
+
+Personal savings
+= Kişisel birikim
+
+Wages paid by the kingdom
+= Krallıktaki ücretler
+
+City sentiment
+= Şehrin ruh hali
+
+Monument
+= Anıt
+
+Granaries
+= Tahıl ambarları
+
+Lettuce
+= Marul
+
+Chickpeas
+= Nohut
+
+Pomegranates
+= Nar
+
+Figs
+= İncir
+
+Game meat
+= Av eti
+
+Storage yards
+= Depolar
+
+Maximum spell points
+= Azami büyü puanı
+
+Gold value
+= Altın değeri
+
+%APPDATA%\\diasurgical\\devilution (DevilutionX) or the install folder
+= %APPDATA%\diasurgical\devilution (DevilutionX) veya kurulum klasörü
+
+A single_0.sv to single_9.sv file, from the original game or from DevilutionX (%APPDATA%\\diasurgical\\devilution). Gold, experience, attributes, spell levels, and the durability and charges of items. Close the game first.
+= Orijinal oyundan veya DevilutionX'ten (%APPDATA%\diasurgical\devilution) single_0.sv ile single_9.sv arası bir dosya. Altın, deneyim, özellikler, büyü seviyeleri ve eşyaların dayanıklılığı ile şarjları. Önce oyunu kapatın.
+
+Game screen: gold, experience, attributes, life and mana, spell levels, and the durability and charges of items. Works with DevilutionX saves too
+= Oyun ekranı: altın, deneyim, özellikler, can ve mana, büyü seviyeleri ve eşyaların dayanıklılığı ile şarjları. DevilutionX kayıtlarıyla da çalışır
+
+A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\\fheroes2\\files\\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
+= %APPDATA%\fheroes2\files\save içinde, fheroes2'nin oluşturduğu bir .sav, .savc, .savh veya .savm dosyası. Her oyuncunun kaynakları, becerileri, orduları ve artefaktlarıyla kahramanlar ve kalelerdeki birlikler. Önce oyunu kapatın.
+
+Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2
+= Oyun ekranı: her oyuncunun altını ve kaynakları, her kahramanın deneyimi, özellikleri, büyü puanları, beceri seviyeleri, ordusu ve artefaktları, ayrıca kale garnizonları ve kiralanabilir yaratıklar. fheroes2 kayıtları için
+
+A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.
+= Pharaoh veya Pharaoh + Cleopatra'nın Save klasöründen bir .sav dosyası. Hazine, ailenizin birikimi, vergiler, ücretler, derecelendirmeler, tanrıların ruh hali ve ambarlar ile depolardaki mallar. Önce oyunu kapatın.
+
+Game screen: the treasury, personal savings, tax rate, wages, prosperity and kingdom ratings, the mood of the gods, and the food and goods in every granary and storage yard. Cleopatra included
+= Oyun ekranı: hazine, kişisel birikim, vergi oranı, ücretler, refah ve krallık derecelendirmeleri, tanrıların ruh hali ve her ambar ile depodaki yiyecek ve mallar. Cleopatra dahil
+
+SAVETREE.DAT from a SAVE0 to SAVE5 folder of the original DOS game. Gold, level, health, attributes, skills, reputation, the bank in each region, and the condition of items. Close the game first.
+= Orijinal DOS oyununun SAVE0 ile SAVE5 arası klasörlerinden birindeki SAVETREE.DAT. Altın, seviye, sağlık, özellikler, beceriler, itibar, her bölgedeki banka ve eşyaların durumu. Önce oyunu kapatın.
+
+Game screen: gold, level, health, spell points, attributes, all 35 skills, reputation, the bank account and loan in every region, letters of credit, arrows, and the condition of items. For the original game
+= Oyun ekranı: altın, seviye, sağlık, büyü puanları, özellikler, 35 becerinin tümü, itibar, her bölgedeki banka hesabı ve kredi, kredi mektupları, oklar ve eşyaların durumu. Orijinal oyun için
+
+Urchins
+= Deniz kestaneleri
+
+Onions
+= Soğanlar
+
+Storehouses
+= Depolar
+
+A .sav file from the Save folder of Zeus or Poseidon. The treasury, and the food and goods in granaries, storehouses, piers and trading posts. In a colony, the city you are playing is shown. Close the game first.
+= Zeus veya Poseidon'un Save klasöründen bir .sav dosyası. Hazine ile tahıl ambarları, depolar, iskeleler ve ticaret noktalarındaki yiyecek ve mallar. Bir kolonide, o an oynadığınız şehir gösterilir. Önce oyunu kapatın.
+
+Game screen: the treasury, and the food and goods in every granary, storehouse, pier and trading post. Poseidon included
+= Oyun ekranı: hazine ile her tahıl ambarı, depo, iskele ve ticaret noktasındaki yiyecek ve mallar. Poseidon dahil

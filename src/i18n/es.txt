@@ -56453,3 +56453,105 @@ Wooden boards
 
 Twine cord
 = Cordel
+
+Game screen: money, reputation points, the truck's odometer and fuel, garages and visited cities
+= Pantalla del juego: dinero, puntos de reputación, kilómetros y combustible del camión, garajes y ciudades visitadas
+
+Maximum life
+= Vida máxima
+
+Spell levels
+= Niveles de hechizos
+
+Kingdoms
+= Reinos
+
+Hero skills
+= Habilidades de los héroes
+
+Castle garrisons
+= Guarniciones de los castillos
+
+Creatures for hire
+= Criaturas para reclutar
+
+Personal savings
+= Ahorros personales
+
+Wages paid by the kingdom
+= Salarios del reino
+
+City sentiment
+= Ánimo de la ciudad
+
+Monument
+= Monumento
+
+Granaries
+= Graneros
+
+Lettuce
+= Lechuga
+
+Chickpeas
+= Garbanzos
+
+Pomegranates
+= Granadas
+
+Figs
+= Higos
+
+Game meat
+= Carne de caza
+
+Storage yards
+= Almacenes
+
+Maximum spell points
+= Puntos de magia máximos
+
+Gold value
+= Valor en oro
+
+%APPDATA%\\diasurgical\\devilution (DevilutionX) or the install folder
+= %APPDATA%\diasurgical\devilution (DevilutionX) o la carpeta de instalación
+
+A single_0.sv to single_9.sv file, from the original game or from DevilutionX (%APPDATA%\\diasurgical\\devilution). Gold, experience, attributes, spell levels, and the durability and charges of items. Close the game first.
+= Un archivo de single_0.sv a single_9.sv, del juego original o de DevilutionX (%APPDATA%\diasurgical\devilution). Oro, experiencia, atributos, niveles de hechizos y la durabilidad y las cargas de los objetos. Cierra antes el juego.
+
+Game screen: gold, experience, attributes, life and mana, spell levels, and the durability and charges of items. Works with DevilutionX saves too
+= Pantalla del juego: oro, experiencia, atributos, vida y maná, niveles de hechizos y la durabilidad y las cargas de los objetos. También funciona con partidas de DevilutionX
+
+A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\\fheroes2\\files\\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
+= Un archivo .sav, .savc, .savh o .savm creado por fheroes2, en %APPDATA%\fheroes2\files\save. Los recursos de cada jugador, los héroes con sus habilidades, ejércitos y artefactos, y las tropas de los castillos. Cierra antes el juego.
+
+Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2
+= Pantalla del juego: el oro y los recursos de cada jugador, y la experiencia, los atributos, los puntos de magia, las habilidades, el ejército y los artefactos de cada héroe, además de las guarniciones de los castillos y las criaturas para reclutar. Para partidas de fheroes2
+
+A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.
+= Un archivo .sav de la carpeta Save de Pharaoh o Pharaoh + Cleopatra. El tesoro, los ahorros de tu familia, impuestos, salarios, valoraciones, el ánimo de los dioses y las mercancías de graneros y almacenes. Cierra antes el juego.
+
+Game screen: the treasury, personal savings, tax rate, wages, prosperity and kingdom ratings, the mood of the gods, and the food and goods in every granary and storage yard. Cleopatra included
+= Pantalla del juego: el tesoro, los ahorros personales, el tipo impositivo, los salarios, las valoraciones de prosperidad y del reino, el ánimo de los dioses, y los alimentos y las mercancías de cada granero y almacén. Incluye Cleopatra
+
+SAVETREE.DAT from a SAVE0 to SAVE5 folder of the original DOS game. Gold, level, health, attributes, skills, reputation, the bank in each region, and the condition of items. Close the game first.
+= SAVETREE.DAT de una carpeta SAVE0 a SAVE5 del juego original de DOS. Oro, nivel, salud, atributos, habilidades, reputación, el banco de cada región y el estado de los objetos. Cierra antes el juego.
+
+Game screen: gold, level, health, spell points, attributes, all 35 skills, reputation, the bank account and loan in every region, letters of credit, arrows, and the condition of items. For the original game
+= Pantalla del juego: oro, nivel, salud, puntos de magia, atributos, las 35 habilidades, reputación, la cuenta bancaria y el préstamo de cada región, cartas de crédito, flechas y el estado de los objetos. Para el juego original
+
+Urchins
+= Erizos de mar
+
+Onions
+= Cebollas
+
+Storehouses
+= Almacenes
+
+A .sav file from the Save folder of Zeus or Poseidon. The treasury, and the food and goods in granaries, storehouses, piers and trading posts. In a colony, the city you are playing is shown. Close the game first.
+= Un archivo .sav de la carpeta Save de Zeus o Poseidon. El tesoro, y los alimentos y las mercancías de graneros, almacenes, muelles y puestos comerciales. En una colonia se muestra la ciudad que estás jugando. Cierra antes el juego.
+
+Game screen: the treasury, and the food and goods in every granary, storehouse, pier and trading post. Poseidon included
+= Pantalla del juego: el tesoro, y los alimentos y las mercancías de cada granero, almacén, muelle y puesto comercial. Incluye Poseidon

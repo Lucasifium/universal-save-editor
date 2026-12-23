@@ -18,6 +18,7 @@ pub mod deadcells_names;
 pub mod hxbit;
 pub mod nostalgaia;
 pub mod albion;
+pub mod daggerfall;
 pub mod darklands;
 pub mod eye_of_the_beholder;
 pub mod master_of_orion;
@@ -351,7 +352,11 @@ pub mod ac8;
 pub mod morrowind;
 pub mod oblivion;
 pub mod oblivion_remastered;
+pub mod diablo;
+pub mod heroes2;
 pub mod heroes3;
+pub mod pharaoh;
+pub mod zeus;
 pub mod moo2;
 pub mod openxcom;
 pub mod sv6;
@@ -809,19 +814,23 @@ use crate::tree::TreeDoc;
 type Format = (fn(&[u8]) -> bool, fn(&[u8]) -> Result<TreeDoc, String>);
 
 /// Strategy games, space sims and role-playing games of the nineties and after.
-const CLASSICS: [Format; 20] = [
+const CLASSICS: [Format; 25] = [
     (albion::looks, albion::parse),
     (arena::looks, arena::parse),
     (colonization::looks, colonization::parse),
+    (daggerfall::looks, daggerfall::parse),
     (darklands::looks, darklands::parse),
+    (diablo::looks, diablo::parse),
     (ev_nova::looks, ev_nova::parse),
     (eye_of_the_beholder::looks, eye_of_the_beholder::parse),
+    (heroes2::looks, heroes2::parse),
     (imperialism2::looks, imperialism2::parse),
     (master_of_magic::looks, master_of_magic::parse),
     (master_of_orion::looks, master_of_orion::parse),
     (might_magic12::looks, might_magic12::parse),
     (might_magic9::looks, might_magic9::parse),
     (nox::looks, nox::parse),
+    (pharaoh::looks, pharaoh::parse),
     (robin_hood::looks, robin_hood::parse),
     (simcity2000::looks, simcity2000::parse),
     (tie_fighter::looks, tie_fighter::parse),
@@ -830,6 +839,7 @@ const CLASSICS: [Format; 20] = [
     (ultima8::looks, ultima8::parse),
     (wolf3d::looks, wolf3d::parse),
     (xeen::looks, xeen::parse),
+    (zeus::looks, zeus::parse),
 ];
 
 /// Binary formats with a recognisable signature (checked before text detection).

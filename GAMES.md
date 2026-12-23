@@ -965,12 +965,16 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 |---|---|
 | Albion | *Companions*: level, experience, training points, gold, rations, attributes, skills, spells and backpack items by name |
 | Darklands | *Party*: florins, groschen and pfennigs, bank notes, reputation, the philosopher's stone, and the attributes and all 19 skills of every member |
+| Diablo | *Character*: gold, experience, points to spend, attributes, life and mana, the level of every spell, and the durability and charges of items (original game and DevilutionX) |
 | Eye of the Beholder | *Party*: hit points, food, level and experience in each class, attributes and alignment of every character |
+| German Truck Simulator | The same screen as Euro Truck Simulator 2: money, reputation points, the truck's odometer and fuel, garages and visited cities. |
+| Heroes of Might and Magic II | *Kingdoms* (fheroes2 saves): every player's resources, every hero's experience, attributes, spell points, skill levels, army and artifacts, castle garrisons and creatures for hire |
 | Master of Orion (1993) | *Empire*: treasury, race and difficulty, population, factories, missile bases, reserve and waste of every colony, ships in orbit by design, and the money of your rivals |
 | Might and Magic II: Gates to Another World | *Characters*: class, race, alignment, level, experience, attributes, gold, gems, food, hit and spell points, and all 255 items by name |
 | Might and Magic IX: Writ of Fate | *Party*: gold, level, experience, attributes, all 23 skills with their mastery, 48 spells, and every item in the backpacks by name |
 | Might and Magic: Secret of the Inner Sanctum | *Characters*: class, race, alignment, level, experience, attributes, gold, gems, food, hit and spell points, and all 255 items by name |
 | Nox | *Character*: gold, health and mana, the quality and material of every weapon and armor, chakrams and arrows, and spell levels |
+| Pharaoh | *City* (Cleopatra too): the treasury, personal savings, tax rate, wages, prosperity and kingdom ratings, the mood of the gods, and the food and goods in every granary and storage yard |
 | Robin Hood: The Legend of Sherwood | *Campaign*: money, clovers and score, and the health, combat and archery skill, arrows, purses, apples, nets, herbs and other supplies of every merry man |
 | Table Top Racing: World Tour | *Garage*: coins, experience, level, and the stars and wins of every event. |
 | Tails of Iron | *Redgi*: health and maximum health, arrows, bolts, spears and bullets, and which weapon types are unlocked. |
@@ -994,7 +998,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Dark Occult | *House*: talismans, voodoo dolls, crow eyes and the flashlight battery. |
 | The Disappearing of Gensokyo | *Progress*: points, each character's level and experience, and Kogasa's upgrades. |
 | The Elder Scrolls Adventures: Redguard | *Cyrus*: gold, potions and other supplies, and which items Cyrus carries. |
-| The Elder Scrolls II: Daggerfall (Daggerfall Unity) | *Character*: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold and loan in each region's bank, from a save folder's `SaveData.txt`. Classic `SAVETREE.DAT` saves aren't supported yet. |
+| The Elder Scrolls II: Daggerfall | *Character* (original DOS game): gold, level, health, spell points, attributes, all 35 skills, reputation, the bank account and loan in every region, letters of credit, arrows, and the condition of items, from `SAVETREE.DAT` |
+| The Elder Scrolls II: Daggerfall (Daggerfall Unity) | *Character*: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold and loan in each region's bank, from a save folder's `SaveData.txt`. |
 | The Elder Scrolls III: Morrowind | *Character*: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka (now and full), progress to the next level, and rank and reputation in each faction. Every carried item is listed by name, and over a thousand base-game items (weapons, armour, clothing, potions, ingredients, books, tools) and the spells merchants sell can be added. |
 | The Elder Scrolls IV: Oblivion | *Character*: level (the load screen's copy follows), gold, the eight attributes, all 21 skills and base health. *Items*: the carried items by name in the game's own groups (weapons, armor and clothing, potions and ingredients, misc), with their counts. Keys, quest items and items from mods are shown only. About two thousand base-game items and the spells merchants sell can be added. |
 | The Elder Scrolls IV: Oblivion Remastered | *Character*: level (the load screen's copy follows), gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside the `.sav`. Needs the compression library of any game on the PC. |
@@ -1091,6 +1096,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Ultima IV: Quest of the Avatar | *Party*: gold, food, torches, gems, keys and sextants, all eight virtues, runes and stones, quest items, reagents, spells, weapons and armor by name, and each companion's class, hit points, experience, attributes and equipment. PC and ScummVM saves |
 | Ultima VIII: Pagan | *Avatar*: hit points, mana, strength, dexterity and intelligence |
 | Wolfenstein 3D | *Player*: lives, health, ammo, keys, weapon, score and difficulty. Opens Spear of Destiny saves too |
+| Zeus: Master of Olympus | *City* (Poseidon too): the treasury, and the food and goods in every granary, storehouse, pier and trading post |
 
 </details>
 

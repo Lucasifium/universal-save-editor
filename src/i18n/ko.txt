@@ -56448,3 +56448,105 @@ Wooden boards
 
 Twine cord
 = 노끈
+
+Game screen: money, reputation points, the truck's odometer and fuel, garages and visited cities
+= 게임 화면: 돈, 평판 점수, 트럭의 주행 거리와 연료, 차고, 방문한 도시
+
+Maximum life
+= 최대 생명력
+
+Spell levels
+= 주문 레벨
+
+Kingdoms
+= 왕국
+
+Hero skills
+= 영웅 기술
+
+Castle garrisons
+= 성 수비대
+
+Creatures for hire
+= 고용 가능한 생물
+
+Personal savings
+= 개인 저축
+
+Wages paid by the kingdom
+= 왕국의 임금
+
+City sentiment
+= 도시 민심
+
+Monument
+= 기념물
+
+Granaries
+= 곡물 창고
+
+Lettuce
+= 상추
+
+Chickpeas
+= 병아리콩
+
+Pomegranates
+= 석류
+
+Figs
+= 무화과
+
+Game meat
+= 사냥 고기
+
+Storage yards
+= 저장소
+
+Maximum spell points
+= 최대 주문 점수
+
+Gold value
+= 금화 가치
+
+%APPDATA%\\diasurgical\\devilution (DevilutionX) or the install folder
+= %APPDATA%\diasurgical\devilution(DevilutionX) 또는 설치 폴더
+
+A single_0.sv to single_9.sv file, from the original game or from DevilutionX (%APPDATA%\\diasurgical\\devilution). Gold, experience, attributes, spell levels, and the durability and charges of items. Close the game first.
+= 원작 또는 DevilutionX(%APPDATA%\diasurgical\devilution)의 single_0.sv~single_9.sv 파일입니다. 금화, 경험치, 능력치, 주문 레벨, 아이템의 내구도와 충전 횟수. 먼저 게임을 종료하세요.
+
+Game screen: gold, experience, attributes, life and mana, spell levels, and the durability and charges of items. Works with DevilutionX saves too
+= 게임 화면: 금화, 경험치, 능력치, 생명력과 마나, 주문 레벨, 아이템의 내구도와 충전 횟수. DevilutionX 세이브도 지원
+
+A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\\fheroes2\\files\\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
+= %APPDATA%\fheroes2\files\save에 있는 fheroes2의 .sav, .savc, .savh 또는 .savm 파일입니다. 모든 플레이어의 자원, 영웅의 기술과 군대와 유물, 성의 부대. 먼저 게임을 종료하세요.
+
+Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2
+= 게임 화면: 모든 플레이어의 금화와 자원, 각 영웅의 경험치, 능력치, 주문 점수, 기술 레벨, 군대와 유물, 성 수비대와 고용 가능한 생물. fheroes2 세이브용
+
+A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.
+= Pharaoh 또는 Pharaoh + Cleopatra의 Save 폴더에 있는 .sav 파일입니다. 국고, 가문의 저축, 세금, 임금, 평가, 신들의 기분, 곡물 창고와 저장소의 물품. 먼저 게임을 종료하세요.
+
+Game screen: the treasury, personal savings, tax rate, wages, prosperity and kingdom ratings, the mood of the gods, and the food and goods in every granary and storage yard. Cleopatra included
+= 게임 화면: 국고, 개인 저축, 세율, 임금, 번영과 왕국 평가, 신들의 기분, 모든 곡물 창고와 저장소의 식량과 물품. Cleopatra 포함
+
+SAVETREE.DAT from a SAVE0 to SAVE5 folder of the original DOS game. Gold, level, health, attributes, skills, reputation, the bank in each region, and the condition of items. Close the game first.
+= 원작 DOS 게임의 SAVE0~SAVE5 폴더에 있는 SAVETREE.DAT입니다. 금화, 레벨, 체력, 능력치, 기술, 평판, 지역별 은행, 아이템 상태. 먼저 게임을 종료하세요.
+
+Game screen: gold, level, health, spell points, attributes, all 35 skills, reputation, the bank account and loan in every region, letters of credit, arrows, and the condition of items. For the original game
+= 게임 화면: 금화, 레벨, 체력, 주문 점수, 능력치, 35가지 기술 전체, 평판, 지역별 은행 계좌와 대출, 신용장, 화살, 아이템 상태. 원작 게임용
+
+Urchins
+= 성게
+
+Onions
+= 양파
+
+Storehouses
+= 창고
+
+A .sav file from the Save folder of Zeus or Poseidon. The treasury, and the food and goods in granaries, storehouses, piers and trading posts. In a colony, the city you are playing is shown. Close the game first.
+= Zeus 또는 Poseidon의 Save 폴더에 있는 .sav 파일입니다. 국고와 곡물 창고, 창고, 부두, 교역소의 식량과 물품. 식민지에서는 지금 플레이 중인 도시가 표시됩니다. 먼저 게임을 종료하세요.
+
+Game screen: the treasury, and the food and goods in every granary, storehouse, pier and trading post. Poseidon included
+= 게임 화면: 국고와 모든 곡물 창고, 창고, 부두, 교역소의 식량과 물품. Poseidon 포함

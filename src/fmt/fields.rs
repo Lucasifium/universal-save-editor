@@ -388,6 +388,13 @@ fn writes(l: &Leaf, v: &Value) -> Result<Vec<(usize, Vec<u8>)>, String> {
         out.push((at, encode(&copy, v)?));
     }
     for &(at, less) in &l.also_less {
+        // An amount in parts keeps its bonus in the same parts.
+        if let (Kind::PartsI32(_), &[a, b, c, d]) = (l.kind, bytes.as_slice()) {
+            let read = if l.big_endian { i32::from_be_bytes } else { i32::from_le_bytes };
+            let n = i64::from(read([a, b, c, d])).checked_sub(less).and_then(|n| i32::try_from(n).ok()).ok_or("This value is out of range")?;
+            out.push((at, if l.big_endian { n.to_be_bytes() } else { n.to_le_bytes() }.to_vec()));
+            continue;
+        }
         let n = v.as_i64().ok_or("This value must be a whole number")?.checked_sub(less).ok_or("This value is out of range")?;
         let copy = Leaf { at, range: None, also: vec![], also_as: vec![], also_less: vec![], bits: None, ..l.clone() };
         out.push((at, encode(&copy, &Value::from(n))?));
@@ -866,7 +873,7 @@ impl<'a> Builder<'a> {
     }
 
     /// Writes the value last added at `path` to `at` as well, less `less` (a base value the
-    /// game keeps under a bonus), in the same type.
+    /// game keeps under a bonus), in the same type. For `PartsI32`, `less` is in parts.
     pub fn mirror_less(&mut self, path: &[&str], at: usize, less: i64) {
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         if let Some(&id) = self.editable.get(&ptr) {

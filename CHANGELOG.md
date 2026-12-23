@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Zeus and Poseidon: new screen for the treasury and the food and goods in granaries, storehouses, piers and trading posts.
+- The Elder Scrolls II: Daggerfall: new screen for the original game's SAVETREE.DAT, with gold, attributes, skills, reputation, bank accounts and items.
+- Pharaoh and Cleopatra: new screen for the treasury, savings, taxes, wages, ratings, the mood of the gods, and the goods in granaries and storage yards.
+- Heroes of Might and Magic II (fheroes2): new screen for every player's resources, heroes, armies, artifacts and castle garrisons.
+- Diablo: new screen for gold, experience, attributes, spell levels, and the durability and charges of items. It opens saves from the original game and from DevilutionX.
+- Euro Truck Simulator: the odometer and fuel are shown when you pull a trailer too.
+- German Truck Simulator: money, reputation points, the truck's odometer and fuel, garages and visited cities.
 - Ultima I, II, III, IV and VIII, Albion, Might and Magic I, II and IX, Eye of the Beholder, Wolfenstein 3D with Spear of Destiny, Master of Orion (1993), Darklands, Nox, Robin Hood: The Legend of Sherwood and The Elder Scrolls: Arena: new screens.
 - Master of Magic, Might and Magic: World of Xeen, Sid Meier's Colonization, SimCity 2000, Imperialism II, Escape Velocity Nova and Star Wars: TIE Fighter: new screens.
 - Suikoden I & II HD Remaster: changes to characters, gear and bags can be saved again instead of being refused.
