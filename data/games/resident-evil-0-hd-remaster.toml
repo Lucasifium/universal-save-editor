@@ -1,0 +1,34 @@
+name = "Resident Evil 0 HD Remaster"
+tab = "Survival"
+accent = [150, 60, 50]
+kind = "Resident Evil 0 HD Remaster save"
+markers = ["/Saves", "/Items"]
+subtitle = '''data0.bin from Steam\userdata\<account>\339340\remote (the encryption and checksum are handled). For every save in the file: the difficulty, the rewards, and what Rebecca and Billy carry.'''
+
+[[tables]]
+title = "Saves"
+path = "/Saves"
+name = []
+cols = [["Difficulty", "/Difficulty"], ["Time played", "/Time played"], ["Times saved", "/Times saved"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Item", "/Item"], ["Count", "/Count"]]
+
+[[tables]]
+title = "Rewards"
+path = "/Rewards"
+name = []
+cols = [
+    ["Leech Hunter", "/Leech Hunter"],
+    ["Closet Key", "/Closet Key"],
+    ["Sub-Machinegun", "/Sub-Machinegun"],
+    ["Rocket Launcher", "/Rocket Launcher"],
+    ["Infinite ammo", "/Infinite ammo"],
+    ["Magnum Revolver", "/Magnum Revolver"],
+    ["Infinite Hunting Gun ammo", "/Infinite Hunting Gun ammo"],
+    ["Infinite Handgun ammo", "/Infinite Handgun ammo"],
+    ["Sub-Machinegun ammo", "/Sub-Machinegun ammo"],
+]

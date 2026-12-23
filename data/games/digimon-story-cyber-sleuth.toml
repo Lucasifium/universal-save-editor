@@ -1,0 +1,28 @@
+name = "Digimon Story Cyber Sleuth: Complete Edition"
+tab = "Sleuth"
+accent = [60, 130, 210]
+kind = "Digimon Story Cyber Sleuth save"
+markers = ["/Stories", "/Party"]
+subtitle = '''0000.bin and the other numbered saves, from the PC version (the encryption is handled) or the Switch. Yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods you own, for both stories.'''
+
+[[tables]]
+title = "Stories"
+path = "/Stories"
+name = []
+cols = [["Yen", "/Yen"], ["Party memory", "/Party memory"], ["Hacker rank", "/Hacker rank"]]
+
+[[tables]]
+title = "Party"
+path = "/Party"
+name = ["/Digimon"]
+cols = [["Level", "/Level"], ["ABI", "/ABI"], ["CAM (%)", "/CAM (%)"], ["Personality", "/Personality"]]
+
+[[lists]]
+title = "Items (Cyber Sleuth)"
+path = "/Items/Cyber Sleuth"
+shape = "map"
+
+[[lists]]
+title = "Items (Hacker's Memory)"
+path = "/Items/Hacker's Memory"
+shape = "map"

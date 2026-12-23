@@ -66367,6 +66367,96 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, expe
 Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
 = ゲーム画面：ルクと、主人公、仲間、ペットのレベル、経験値、HP、能力値
 
+0000.bin and the other numbered saves, from the PC version (the encryption is handled) or the Switch. Yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods you own, for both stories.
+= PC版（暗号化は自動で処理されます）またはSwitch版の0000.binなど番号付きのセーブ。両方のストーリーの円、パーティメモリ、パーティのデジモンのABI・CAM・性格、所持している消費アイテム、装備、ファーム用品を編集できます。
+
+A ys6_NN.nacci save (the cipher and both checksums are handled). Gold and HP.
+= ys6_NN.nacciのセーブ（暗号化と2つのチェックサムは自動で処理されます）。ゴールドとHP。
+
+A yso_NN.bin save from the PC or Switch version (the cipher and both checksums are handled). The SP you spend on blessings.
+= PC版またはSwitch版のyso_NN.binのセーブ（暗号化と2つのチェックサムは自動で処理されます）。祝福に使うSP。
+
+ABI
+= ABI
+
+CAM (%)
+= CAM（%）
+
+Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten.
+= 先にゲームを終了し、Steamクラウドセーブをオフにしてください。ゲームの2つのチェックサムは書き直されます。
+
+Close the game and turn off Steam cloud saves first. The save's encryption and checksum are handled.
+= 先にゲームを終了し、Steamクラウドセーブをオフにしてください。セーブの暗号化とチェックサムは自動で処理されます。
+
+Close the game and turn off Steam cloud saves first. The save's encryption is handled.
+= 先にゲームを終了し、Steamクラウドセーブをオフにしてください。セーブの暗号化は自動で処理されます。
+
+Closet Key
+= クローゼットの鍵
+
+Game screen: Adol's gold, HP and maximum HP; the save's two cipher layers and checksums are handled
+= ゲーム画面: アドルのゴールド、HP、最大HP。セーブの2層の暗号化とチェックサムは自動で処理されます
+
+Game screen: difficulty, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
+= ゲーム画面: ファイル内の各セーブの難易度、解放した特典、レベッカとビリーの所持品。暗号化とチェックサムは自動で処理されます
+
+Game screen: karma tokens and all the gear your goat can own; the save's encryption is handled
+= ゲーム画面: カルマトークンと、ヤギが持てるすべての装備。セーブの暗号化は自動で処理されます
+
+Game screen: the SP you spend on blessings; the save's two cipher layers and checksums are handled
+= ゲーム画面: 祝福に使うSP。セーブの2層の暗号化とチェックサムは自動で処理されます
+
+Game screen: the ammo, herbs, sprays, ink ribbons and defense items carried or kept in the item box, for every save in the file; the encryption and checksum are handled
+= ゲーム画面: ファイル内の各セーブで所持またはアイテムボックスに保管している弾薬、ハーブ、スプレー、インクリボン、護身用アイテム。暗号化とチェックサムは自動で処理されます
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods, for both stories; the PC version's encryption is handled, and Switch saves open too
+= ゲーム画面: 両方のストーリーの円、パーティメモリ、パーティのデジモンのABI・CAM・性格、消費アイテム、装備、ファーム用品。PC版の暗号化は自動で処理され、Switch版のセーブも開けます
+
+Hacker rank
+= ハッカーランク
+
+Infinite Handgun ammo
+= ハンドガンの弾無限
+
+Infinite Hunting Gun ammo
+= 猟銃の弾無限
+
+Items (Cyber Sleuth)
+= アイテム（Cyber Sleuth）
+
+Items (Hacker's Memory)
+= アイテム（Hacker's Memory）
+
+Leech Hunter
+= リーチハンター
+
+Magnum Revolver
+= マグナムリボルバー
+
+Party memory
+= パーティメモリ
+
+PlayerGoatSave.sav from AppData\\Local\\Goat2\\Saved\\SaveGames (the encryption is handled). Karma tokens and the gear your goat owns.
+= AppData\\Local\\Goat2\\Saved\\SaveGamesのPlayerGoatSave.sav（暗号化は自動で処理されます）。カルマトークンと、ヤギが持っている装備。
+
+Stories
+= ストーリー
+
+Sub-Machinegun
+= サブマシンガン
+
+Sub-Machinegun ammo
+= サブマシンガンの弾
+
+This save can take new entries here, but not lose any.
+= このセーブではここに新しい項目を追加できますが、削除はできません。
+
+biodata.bin from Steam\\userdata\\<account>\\304240\\remote (the encryption and checksum are handled). The ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box, for every save in the file.
+= Steam\\userdata\\<account>\\304240\\remoteのbiodata.bin（暗号化とチェックサムは自動で処理されます）。ファイル内の各セーブで所持またはアイテムボックスに保管している弾薬、ハーブ、スプレー、インクリボン、護身用アイテム。
+
+data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, the rewards, and what Rebecca and Billy carry.
+= Steam\\userdata\\<account>\\339340\\remoteのdata0.bin（暗号化とチェックサムは自動で処理されます）。ファイル内の各セーブの難易度、特典、レベッカとビリーの所持品。
+
 The player has to keep one weapon in this save
 = このセーブではプレイヤーが武器を1つ持っている必要があります
 

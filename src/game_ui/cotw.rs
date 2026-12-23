@@ -97,7 +97,9 @@ fn table(ui: &mut Ui, cx: &mut GameCtx, s: &Species, all: &[Animal], medals: &[u
             add(ui);
         });
     };
-    let choices = |male: bool| -> Vec<String> { medals_of(s, male).map(str::to_string).collect() };
+    // Older saves have no mark for a Great One.
+    let great = all.first().is_some_and(|a| cx.get(&format!("{}/Great One", a.at)).is_some());
+    let choices = |male: bool| -> Vec<String> { medals_of(s, male).filter(|m| great || *m != MEDALS[5]).map(str::to_string).collect() };
     let (males, females) = (choices(true), choices(false));
     ScrollArea::horizontal().auto_shrink([false, true]).id_salt("cotw_h").show_locked(ui, |ui| {
         ui.horizontal(|ui| {

@@ -18,6 +18,12 @@
 - Dark Souls III: the two flasks keep at least one use between them, and an Elden Ring spell can't be memorised twice.
 - Unnamed items in Skyrim and Fallout 4 no longer accept a count of 0, which could not be saved.
 - Switch saves now open on their game screens for A Hat in Time, Bayonetta, FEZ, Gear.Club Unlimited 2, Inscryption, Minecraft Dungeons, Monster Sanctuary, Moonlighter, Ori and the Blind Forest, Phoenix Wright: Ace Attorney Trilogy, Rogue Legacy, Salt and Sanctuary and The Messenger.
+- Digimon Story Cyber Sleuth: Complete Edition: new screen for yen, party memory, the party's ABI, CAM and personality, and the items, in both stories. PC and Switch saves open.
+- Goat Simulator 3: new screen for karma tokens and the gear your goat owns. The save's encryption is handled.
+- Resident Evil 0 HD Remaster: new screen for the difficulty, the unlocked rewards, and the items and ammo Rebecca and Billy carry.
+- Resident Evil HD Remaster: new screen for the ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box.
+- Ys Origin: new screen for SP. PC and Switch saves open.
+- Ys VI: The Ark of Napishtim: new screen for gold, HP and maximum HP.
 
 ## 0.9.17
 
