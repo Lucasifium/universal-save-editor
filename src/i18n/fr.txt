@@ -64146,7 +64146,7 @@ Scrooge
 savefile.kaz from the game's Steam cloud folder. Levels. Close the game first.
 = savefile.kaz dans le dossier Steam Cloud du jeu. Niveaux. Fermez d'abord le jeu.
 Game screen: levels
-= Écran de jeu : niveaux
+= Écran de jeu : niveaux
 Bonus 1
 = Bonus 1
 Bonus 2
@@ -64157,7 +64157,7 @@ Bonus 2
 SaveData0.save from AppData\\LocalLow\\PHL Collective\\Ben 10-2. Alien points and alien upgrades. Close the game first.
 = SaveData0.save dans AppData\LocalLow\PHL Collective\Ben 10-2. Points d'alien et améliorations des aliens. Fermez d'abord le jeu.
 Game screen: alien points and alien upgrades
-= Écran de jeu : points d'alien et améliorations des aliens
+= Écran de jeu : points d'alien et améliorations des aliens
 Alien points
 = Points d'alien
 Alien upgrades (0 to 3)
@@ -64190,7 +64190,7 @@ Omnitrix
 save0.ini to save2.ini from %LOCALAPPDATA%\\GatoRoboto_patch_1_1\\default. Maximum health and palettes. Close the game first.
 = save0.ini à save2.ini dans %LOCALAPPDATA%\GatoRoboto_patch_1_1\default. Santé maximale et palettes. Fermez d'abord le jeu.
 Game screen: maximum health and palettes
-= Osanté maximale et palettes
+= Écran de jeu : santé maximale et palettes
 Palette 2
 = Palette 2
 Palette 3

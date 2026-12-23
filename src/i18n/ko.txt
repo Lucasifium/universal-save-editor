@@ -65338,7 +65338,7 @@ Omnitrix
 save0.ini to save2.ini from %LOCALAPPDATA%\\GatoRoboto_patch_1_1\\default. Maximum health and palettes. Close the game first.
 = %LOCALAPPDATA%\GatoRoboto_patch_1_1\default의 save0.ini~save2.ini. 최대 체력, 팔레트. 먼저 게임을 종료하세요.
 Game screen: maximum health and palettes
-= L최대 체력, 팔레트
+= 게임 화면: 최대 체력, 팔레트
 Palette 2
 = 팔레트 2
 Palette 3

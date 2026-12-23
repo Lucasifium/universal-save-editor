@@ -6258,7 +6258,7 @@ A hero's save (Players\\Active\\*.dat). Level, emeralds, and everything you wear
 = Der Spielstand eines Helden (Players\Active\*.dat). Stufe, Smaragde und alles, was du trägst und dabeihast, mit Namen, Seltenheit, Kraft und Verzauberungen, dazu Gegenstände zum Hinzufügen. Schließe zuerst das Spiel.
 
 Game screen: level, emeralds, gold and Eyes of Ender, the gear you wear, and every weapon, armor and artifact by name, with rarity, power, enchantments and gilding to change and items to add
-= Spielseite: Stufe, Smaragde, Gold und Enderaugen, die getragene Ausrüstung und jede Waffe, Rüstung und jedes Artefakt mit Namen; Seltenheit, Kraft, Verzauberungen und Vergoldung lassen sich ändern und Gegenstände hinzufügen
+= Spielansicht: Stufe, Smaragde, Gold und Enderaugen, die getragene Ausrüstung und jede Waffe, Rüstung und jedes Artefakt mit Namen; Seltenheit, Kraft, Verzauberungen und Vergoldung lassen sich ändern und Gegenstände hinzufügen
 
 # src/game_ui/minecraft_dungeons_2.rs
 
@@ -6311,7 +6311,7 @@ Minecart stations
 = Lorenstationen
 
 Game screen: emeralds, Echo Shards, level and the town merchants, the twelve gear slots, and every weapon, armor piece, artifact, talisman and enchantment book by name, with rarity, power, effects and enchantment to change and items to add
-= Spielseite: Smaragde, Echoscherben, Stufe und die Händler der Stadt, die zwölf Ausrüstungsplätze und jede Waffe, Rüstung, jedes Artefakt, jeder Talisman und jedes Verzauberungsbuch mit Namen; Seltenheit, Kraft, Effekte und Verzauberung lassen sich ändern und Gegenstände hinzufügen
+= Spielansicht: Smaragde, Echoscherben, Stufe und die Händler der Stadt, die zwölf Ausrüstungsplätze und jede Waffe, Rüstung, jedes Artefakt, jeder Talisman und jedes Verzauberungsbuch mit Namen; Seltenheit, Kraft, Effekte und Verzauberung lassen sich ändern und Gegenstände hinzufügen
 
 A Character .sav file from AppData\\Local\\Dungeons2\\Saved\\SaveGames. Emeralds, level, the town merchants, everything you wear and carry by name with its rarity, power, effects and enchantment, and items to add. Close the game first. Only offline heroes are saved on your PC.
 = Eine Character-.sav-Datei aus AppData\Local\Dungeons2\Saved\SaveGames. Smaragde, Stufe, die Händler der Stadt, alles, was du trägst und dabeihast, mit Namen, Seltenheit, Kraft, Effekten und Verzauberung, und Gegenstände zum Hinzufügen. Schließe zuerst das Spiel. Nur Offline-Helden werden auf deinem PC gespeichert.
@@ -54016,16 +54016,16 @@ Fighters in versus matches
 = Kämpfer in Versus-Kämpfen
 
 Game screen: coins, wins on every board, Bowser Land, every mini-game and the Mini-Game Coaster
-= Spielseite: Münzen, Siege auf jedem Brett, Bowser Land, alle Minispiele und der Mini-Game Coaster
+= Spielansicht: Münzen, Siege auf jedem Brett, Bowser Land, alle Minispiele und der Mini-Game Coaster
 
 Game screen: gold, the squad, every character's stats, items and spells for all three slots
-= Spielseite: Gold, die Truppe sowie Werte, Gegenstände und Zauber jeder Figur für alle drei Slots
+= Spielansicht: Gold, die Truppe sowie Werte, Gegenstände und Zauber jeder Figur für alle drei Slots
 
 Game screen: hidden fighters and stages, 544 trophies, 699 stickers, songs, the challenge walls, coins and records
-= Spielseite: versteckte Kämpfer und Stages, 544 Trophäen, 699 Sticker, Musikstücke, die Herausforderungswände, Münzen und Rekorde
+= Spielansicht: versteckte Kämpfer und Stages, 544 Trophäen, 699 Sticker, Musikstücke, die Herausforderungswände, Münzen und Rekorde
 
 Game screen: stars, coins, boards, shop items, every mini-game and Mini-Game Island
-= Spielseite: Sterne, Münzen, Spielbretter, Ladenartikel, alle Minispiele und Mini-Game Island
+= Spielansicht: Sterne, Münzen, Spielbretter, Ladenartikel, alle Minispiele und Mini-Game Island
 
 Golden Hammers
 = Goldene Hämmer
@@ -54118,7 +54118,7 @@ This amount has to be a multiple of 10.
 = Dieser Betrag muss ein Vielfaches von 10 sein.
 
 Game screen: how many of each of the 228 cards you own, the Master Medals and the Challenge Machine
-= Spielseite: wie viele du von jeder der 228 Karten besitzt, die Meister-Orden und die Herausforderungsmaschine
+= Spielansicht: wie viele du von jeder der 228 Karten besitzt, die Meister-Orden und die Herausforderungsmaschine
 
 The save of the Game Boy Color game. Choose Continue from Diary to load the changes.
 = Der Spielstand des Game-Boy-Color-Spiels. Wähle im Spiel „Continue from Diary“, um die Änderungen zu laden.
@@ -54127,7 +54127,7 @@ Bosses and T.T.
 = Bosse und T.T.
 
 Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
-= Spielseite: Rennen, Silbermünzen, Bosse, Pokale und Schlüssel aller drei Slots, dazu Drumstick, T.T. und Adventure Two
+= Spielansicht: Rennen, Silbermünzen, Bosse, Pokale und Schlüssel aller drei Slots, dazu Drumstick, T.T. und Adventure Two
 
 Skills learned
 = Erlernte Fertigkeiten
@@ -58198,25 +58198,25 @@ Floater
 = Floater
 
 Game screen: Black and White Yoshi, the trial courses, and the best scores of the story and every course
-= Spielseite: Schwarzer und Weißer Yoshi, die Strecken des Übungsmodus und die Bestwerte der Geschichte und jeder Strecke
+= Spielansicht: Schwarzer und Weißer Yoshi, die Strecken des Übungsmodus und die Bestwerte der Geschichte und jeder Strecke
 
 Game screen: Meseta, the party's levels, HP, MP, stats and spells, and every item for all five slots
-= Spielseite: Meseta, Stufen, TP, MP, Werte und Zauber der Gruppe und jeder Gegenstand aller fünf Slots
+= Spielansicht: Meseta, Stufen, TP, MP, Werte und Zauber der Gruppe und jeder Gegenstand aller fünf Slots
 
 Game screen: gil, every hero's class, level, stats, weapons, armor and spells, the orbs, items and key items
-= Spielseite: Gil, Klasse, Stufe, Werte, Waffen, Rüstung und Zauber jedes Helden, die Kugeln, Gegenstände und Schlüsselgegenstände
+= Spielansicht: Gil, Klasse, Stufe, Werte, Waffen, Rüstung und Zauber jedes Helden, die Kugeln, Gegenstände und Schlüsselgegenstände
 
 Game screen: how far Sonic and Blaze have come, lives, Chaos Emeralds, Time Attack, the sound test and the score of every act
-= Spielseite: Fortschritt von Sonic und Blaze, Leben, Chaos Emeralds, Zeitangriff, Soundtest und die Punkte jedes Akts
+= Spielansicht: Fortschritt von Sonic und Blaze, Leben, Chaos Emeralds, Zeitangriff, Soundtest und die Punkte jedes Akts
 
 Game screen: open courses, food, Pester Balls, Poké Flute and Dash Engine, challenge scores and the score of every photo in the report
-= Spielseite: offene Strecken, Futter, Rauchbälle, Pokéflöte und Turbomotor, Herausforderungspunkte und die Punkte jedes Fotos im Bericht
+= Spielansicht: offene Strecken, Futter, Rauchbälle, Pokéflöte und Turbomotor, Herausforderungspunkte und die Punkte jedes Fotos im Bericht
 
 Game screen: the cups of all three classes and the best times and drivers of every track
-= Spielseite: die Cups aller drei Klassen und die Bestzeiten und Fahrer jeder Strecke
+= Spielansicht: die Cups aller drei Klassen und die Bestzeiten und Fahrer jeder Strecke
 
 Game screen: the last opponent beaten, wins, losses, circuit scores and best times for all eight slots
-= Spielseite: der zuletzt besiegte Gegner, Siege, Niederlagen, Punkte der Ligen und Bestzeiten aller acht Slots
+= Spielansicht: der zuletzt besiegte Gegner, Siege, Niederlagen, Punkte der Ligen und Bestzeiten aller acht Slots
 
 Heal
 = Heilen
@@ -64140,14 +64140,14 @@ These games keep their saves the same way. Pick the one you play.
 # DuckTales: Remastered
 
 save0.sav from %APPDATA%\\Wayforward Technologies\\DuckTales, one file per slot. Money. Close the game first.
-= save0.sav aus %APPDATA%\Wayforward Technologies\DuckTales, eine Datei je Spielstand. Geld. Spiel vorher schließen.
+= save0.sav aus %APPDATA%\Wayforward Technologies\DuckTales, eine Datei je Spielstand. Geld. Schließe zuerst das Spiel.
 Scrooge
 = Dagobert
 
 # Kaze and the Wild Masks
 
 savefile.kaz from the game's Steam cloud folder. Levels. Close the game first.
-= savefile.kaz aus dem Steam-Cloud-Ordner des Spiels. Level. Spiel vorher schließen.
+= savefile.kaz aus dem Steam-Cloud-Ordner des Spiels. Level. Schließe zuerst das Spiel.
 Game screen: levels
 = Spielansicht: Level
 Bonus 1
@@ -64158,7 +64158,7 @@ Bonus 2
 # Ben 10: Power Trip
 
 SaveData0.save from AppData\\LocalLow\\PHL Collective\\Ben 10-2. Alien points and alien upgrades. Close the game first.
-= SaveData0.save aus AppData\LocalLow\PHL Collective\Ben 10-2. Alienpunkte und Alien-Verbesserungen. Spiel vorher schließen.
+= SaveData0.save aus AppData\LocalLow\PHL Collective\Ben 10-2. Alienpunkte und Alien-Verbesserungen. Schließe zuerst das Spiel.
 Game screen: alien points and alien upgrades
 = Spielansicht: Alienpunkte und Alien-Verbesserungen
 Alien points
@@ -64191,9 +64191,9 @@ Omnitrix
 # Gato Roboto
 
 save0.ini to save2.ini from %LOCALAPPDATA%\\GatoRoboto_patch_1_1\\default. Maximum health and palettes. Close the game first.
-= save0.ini bis save2.ini aus %LOCALAPPDATA%\GatoRoboto_patch_1_1\default. Maximale Gesundheit und Farbpaletten. Spiel vorher schließen.
+= save0.ini bis save2.ini aus %LOCALAPPDATA%\GatoRoboto_patch_1_1\default. Maximale Gesundheit und Farbpaletten. Schließe zuerst das Spiel.
 Game screen: maximum health and palettes
-= %maximale Gesundheit und Farbpaletten
+= Spielansicht: maximale Gesundheit und Farbpaletten
 Palette 2
 = Palette 2
 Palette 3

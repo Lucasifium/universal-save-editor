@@ -64139,14 +64139,14 @@ These games keep their saves the same way. Pick the one you play.
 # DuckTales: Remastered
 
 save0.sav from %APPDATA%\\Wayforward Technologies\\DuckTales, one file per slot. Money. Close the game first.
-= save0.sav de %APPDATA%\Wayforward Technologies\DuckTales, um arquivo por espaço. Dinheiro. Feche o jogo antes.
+= save0.sav de %APPDATA%\Wayforward Technologies\DuckTales, um arquivo por slot. Dinheiro. Feche o jogo primeiro.
 Scrooge
 = Patinhas
 
 # Kaze and the Wild Masks
 
 savefile.kaz from the game's Steam cloud folder. Levels. Close the game first.
-= savefile.kaz da pasta do Steam Cloud do jogo. Níveis. Feche o jogo antes.
+= savefile.kaz da pasta do Steam Cloud do jogo. Níveis. Feche o jogo primeiro.
 Game screen: levels
 = Tela do jogo: níveis
 Bonus 1
@@ -64157,7 +64157,7 @@ Bonus 2
 # Ben 10: Power Trip
 
 SaveData0.save from AppData\\LocalLow\\PHL Collective\\Ben 10-2. Alien points and alien upgrades. Close the game first.
-= SaveData0.save de AppData\LocalLow\PHL Collective\Ben 10-2. Pontos de alienígena e melhorias dos alienígenas. Feche o jogo antes.
+= SaveData0.save de AppData\LocalLow\PHL Collective\Ben 10-2. Pontos de alienígena e melhorias dos alienígenas. Feche o jogo primeiro.
 Game screen: alien points and alien upgrades
 = Tela do jogo: pontos de alienígena e melhorias dos alienígenas
 Alien points
@@ -64190,9 +64190,9 @@ Omnitrix
 # Gato Roboto
 
 save0.ini to save2.ini from %LOCALAPPDATA%\\GatoRoboto_patch_1_1\\default. Maximum health and palettes. Close the game first.
-= De save0.ini a save2.ini em %LOCALAPPDATA%\GatoRoboto_patch_1_1\default. Vida máxima e paletas. Feche o jogo antes.
+= De save0.ini a save2.ini em %LOCALAPPDATA%\GatoRoboto_patch_1_1\default. Vida máxima e paletas. Feche o jogo primeiro.
 Game screen: maximum health and palettes
-= Pvida máxima e paletas
+= Tela do jogo: vida máxima e paletas
 Palette 2
 = Paleta 2
 Palette 3

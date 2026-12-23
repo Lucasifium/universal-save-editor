@@ -64260,7 +64260,7 @@ Omnitrix
 save0.ini to save2.ini from %LOCALAPPDATA%\\GatoRoboto_patch_1_1\\default. Maximum health and palettes. Close the game first.
 = От save0.ini до save2.ini из %LOCALAPPDATA%\GatoRoboto_patch_1_1\default. Максимальное здоровье и палитры. Сначала закройте игру.
 Game screen: maximum health and palettes
-= Pмаксимальное здоровье и палитры
+= Экран игры: максимальное здоровье и палитры
 Palette 2
 = Палитра 2
 Palette 3
