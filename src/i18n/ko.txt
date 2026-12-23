@@ -1862,9 +1862,6 @@ Game screen: experience, spent skill points and extra attributes of Arkail and S
 Game screen: glimmer, lightstones, erasers and health
 = 게임 화면: 글리머, 빛의 돌, 지우개, 체력
 
-Game screen: gold, and the experience, attribute points and skill points of every hero
-= 게임 화면: 골드와 모든 영웅의 경험치, 능력치 포인트, 스킬 포인트
-
 Game screen: gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths
 = 게임 화면: 골드, 황금 열쇠, 하트 그릇, 황금 호박, 왕실 고기, 로보토마이저, 할로윈 티켓, 새 게임 플러스, 처치 수, 사망 수
 
@@ -1910,8 +1907,6 @@ Game screen: wisdom, tokens, combat shards, the day and the level of every ally
 GameSaveNew.mountain from %USERPROFILE%\\AppData\\LocalLow\\adamgryu\\A Short Hike. Coins, golden feathers, sticks and shells. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\adamgryu\A Short Hike의 GameSaveNew.mountain. 동전, 황금 깃털, 막대기, 조개껍데기. 먼저 게임을 종료하세요.
 
-Game_<name>.sav from %USERPROFILE%\\AppData\\LocalLow\\Artefacts Studio\\Naheulbeuk\\Save. Gold, and the experience, attribute points and skill points of every hero. Close the game first.
-= %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save의 Game_<name>.sav. 골드와 모든 영웅의 경험치, 능력치 포인트, 스킬 포인트. 먼저 게임을 종료하세요.
 
 Glimmer
 = 글리머

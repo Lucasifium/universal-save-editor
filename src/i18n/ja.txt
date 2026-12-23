@@ -1868,9 +1868,6 @@ Game screen: experience, spent skill points and extra attributes of Arkail and S
 Game screen: glimmer, lightstones, erasers and health
 = ゲーム画面：グリマー、光の石、消しゴム、体力
 
-Game screen: gold, and the experience, attribute points and skill points of every hero
-= ゲーム画面：ゴールド、各ヒーローの経験値、能力値ポイント、スキルポイント
-
 Game screen: gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths
 = ゲーム画面：ゴールド、金の鍵、ハートの器、金の琥珀、王家の肉、ロボトマイザー、ハロウィンチケット、強くてニューゲーム、キル数、死亡数
 
@@ -1916,8 +1913,6 @@ Game screen: wisdom, tokens, combat shards, the day and the level of every ally
 GameSaveNew.mountain from %USERPROFILE%\\AppData\\LocalLow\\adamgryu\\A Short Hike. Coins, golden feathers, sticks and shells. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\adamgryu\A Short Hike の GameSaveNew.mountain。コイン、金の羽、枝、貝殻。先にゲームを終了してください。
 
-Game_<name>.sav from %USERPROFILE%\\AppData\\LocalLow\\Artefacts Studio\\Naheulbeuk\\Save. Gold, and the experience, attribute points and skill points of every hero. Close the game first.
-= %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save の Game_<name>.sav。ゴールド、各ヒーローの経験値、能力値ポイント、スキルポイント。先にゲームを終了してください。
 
 Glimmer
 = グリマー

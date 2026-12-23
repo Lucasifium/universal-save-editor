@@ -76,7 +76,6 @@ pub enum Frame {
     Plague(Arc<Vec<u8>>),
     /// The whole file.
     Pathless(Arc<Vec<u8>>),
-    /// The whole file.
 }
 
 impl Frame {
@@ -130,7 +129,7 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
         [0xE3, 0x7B, 0xCF, 0x18, ..] => super::neverend::open(d).map(|x| (Frame::Neverend(Arc::new(d.to_vec())), x)),
         [0xD0, 0xE4, 0xF0, 0xF0, ..] => super::force_unleashed::open(d).map(|x| (Frame::ForceUnleashed2(Arc::new(d.to_vec())), x)),
         [0x10, 0x53, 0x67, 0x08, 0x02, 0x89, 0x26, 0xB0, ..] => pathless(d).map(|x| (Frame::Pathless(Arc::new(d.to_vec())), x)),
-        [b'H', b'3', b'Z', b'l', ..] if d.starts_with(super::plague::START) => super::plague::open(d).map(|x| (Frame::Plague(Arc::new(d.to_vec())), x)),
+        [_, _, b'Z', b'l', ..] if super::plague::looks(d) => super::plague::open(d).map(|x| (Frame::Plague(Arc::new(d.to_vec())), x)),
         [b'X', b'o', b'r', b'n', ..] => super::constance::open(d).map(|x| (Frame::Constance, x)),
         [b'S', b'D', b'S', b'D', ..] => super::deep_sky::open(d).map(|x| (Frame::DeepSky(Arc::new(d.to_vec())), x)),
         _ if d.len() == super::lenjson::LOST_CASTLE => super::lenjson::open_first(d).map(|x| (Frame::LostCastle(Arc::new(d.to_vec())), x)),

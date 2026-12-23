@@ -9,13 +9,18 @@ use base64::{engine::general_purpose::STANDARD, Engine};
 use serde_json::{Map, Value};
 
 pub const KIND: &str = "Plague Inc: Evolved save";
-/// A run of 32 plain bytes that starts with `version:`.
-pub const START: &[u8] = b"H3ZlcnNpb246";
+const START: &[u8] = b"version:";
 const MOST: usize = 64 << 20;
+
+/// Whether the base64 begins with an LZF run of letters that is the text's first word.
+pub fn looks(d: &[u8]) -> bool {
+    let head = d.get(..12).and_then(|b| STANDARD.decode(b).ok());
+    head.is_some_and(|b| b.len() == 9 && b[0] < 32 && &b[1..] == START)
+}
 
 pub fn open(d: &[u8]) -> Option<Vec<u8>> {
     let text = lzf_inflate(&STANDARD.decode(d).ok()?, MOST).ok()?;
-    text.starts_with(b"version:").then_some(text)
+    text.starts_with(START).then_some(text)
 }
 
 pub fn pack(text: &[u8]) -> Vec<u8> {
@@ -170,7 +175,7 @@ mod tests {
     fn stream_goes_both_ways() {
         let d = made("2462", "2E+07", "0.5");
         let packed = pack(&d);
-        assert!(packed.starts_with(START) && packed.len() < d.len());
+        assert!(looks(&packed) && packed.len() < d.len());
         assert_eq!(open(&packed).unwrap(), d);
         for n in 0..packed.len() {
             let _ = open(&packed[..n]);

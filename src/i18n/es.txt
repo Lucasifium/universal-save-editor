@@ -1868,9 +1868,6 @@ Game screen: experience, spent skill points and extra attributes of Arkail and S
 Game screen: glimmer, lightstones, erasers and health
 = Pantalla del juego: destellos, piedras de luz, gomas de borrar y salud
 
-Game screen: gold, and the experience, attribute points and skill points of every hero
-= Pantalla del juego: oro, y la experiencia, los puntos de atributo y los puntos de habilidad de cada héroe
-
 Game screen: gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths
 = Pantalla del juego: oro, llaves doradas, contenedores de corazón, ámbar dorado, carne real, lobotomizadores, boletos de Halloween, nueva partida plus, bajas y muertes
 
@@ -1916,8 +1913,6 @@ Game screen: wisdom, tokens, combat shards, the day and the level of every ally
 GameSaveNew.mountain from %USERPROFILE%\\AppData\\LocalLow\\adamgryu\\A Short Hike. Coins, golden feathers, sticks and shells. Close the game first.
 = GameSaveNew.mountain de %USERPROFILE%\AppData\LocalLow\adamgryu\A Short Hike. Monedas, plumas doradas, palos y conchas. Cierra primero el juego.
 
-Game_<name>.sav from %USERPROFILE%\\AppData\\LocalLow\\Artefacts Studio\\Naheulbeuk\\Save. Gold, and the experience, attribute points and skill points of every hero. Close the game first.
-= Game_<name>.sav de %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save. Oro, y la experiencia, los puntos de atributo y los puntos de habilidad de cada héroe. Cierra primero el juego.
 
 Glimmer
 = Destellos

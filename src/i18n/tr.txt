@@ -1868,9 +1868,6 @@ Game screen: experience, spent skill points and extra attributes of Arkail and S
 Game screen: glimmer, lightstones, erasers and health
 = Oyun ekranı: ışıltı, ışık taşları, silgiler ve sağlık
 
-Game screen: gold, and the experience, attribute points and skill points of every hero
-= Oyun ekranı: altın ve her kahramanın deneyimi, nitelik puanları ve yetenek puanları
-
 Game screen: gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths
 = Oyun ekranı: altın, altın anahtarlar, kalp kapları, altın kehribar, kraliyet eti, lobotomi aletleri, Cadılar Bayramı biletleri, yeni oyun artı, öldürmeler ve ölümler
 
@@ -1916,8 +1913,6 @@ Game screen: wisdom, tokens, combat shards, the day and the level of every ally
 GameSaveNew.mountain from %USERPROFILE%\\AppData\\LocalLow\\adamgryu\\A Short Hike. Coins, golden feathers, sticks and shells. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\adamgryu\A Short Hike içindeki GameSaveNew.mountain. Paralar, altın tüyler, çubuklar ve deniz kabukları. Önce oyunu kapat.
 
-Game_<name>.sav from %USERPROFILE%\\AppData\\LocalLow\\Artefacts Studio\\Naheulbeuk\\Save. Gold, and the experience, attribute points and skill points of every hero. Close the game first.
-= %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save içindeki Game_<name>.sav. Altın ve her kahramanın deneyimi, nitelik puanları ve yetenek puanları. Önce oyunu kapat.
 
 Glimmer
 = Işıltı
