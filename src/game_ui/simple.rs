@@ -878,13 +878,13 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     let rows_of = |sec: &Section| -> Vec<(&'static str, String)> { sec.rows.iter().map(|(l, p)| (*l, resolve(cx.root, p))).collect() };
     // A list or a group (upgrades nobody bought yet) is no single value to show.
-    let single = |p: &String| cx.get(p).is_some_and(|v| !v.is_object() && !v.is_array());
+    let single = |cx: &GameCtx, p: &str| cx.get(p).is_some_and(|v| !v.is_object() && !v.is_array());
     let visible: Vec<(&Section, Vec<(&str, String)>)> =
-        s.sections.iter().map(|sec| (sec, rows_of(sec))).filter(|(_, rows)| rows.iter().any(|(_, p)| single(p))).collect();
+        s.sections.iter().map(|sec| (sec, rows_of(sec))).filter(|(_, rows)| rows.iter().any(|(_, p)| single(cx, p))).collect();
     columns(ui, 360.0, visible.len(), |ui, k| {
         let (sec, rows) = &visible[k];
         panel(ui, &label_text(sec.title), |ui| {
-            let shown: Vec<&(&str, String)> = rows.iter().filter(|(_, p)| cx.get(p).is_some_and(|v| !v.is_object() && !v.is_array())).collect();
+            let shown: Vec<&(&str, String)> = rows.iter().filter(|(_, p)| single(cx, p)).collect();
             // In columns where the window is wide, so a long panel doesn't leave most of it empty.
             super::row_columns(ui, 380.0, shown.len(), |ui, range, col| {
                 // A long label ("Max health (sixteenths of a heart)", longer still translated) pushed its
@@ -1751,7 +1751,11 @@ pub(crate) mod tests {
         let ctx = egui::Context::default();
         crate::theme::install_fonts(&ctx);
         let cut = |i: usize, root: &Value, w: f32| -> Vec<String> {
-            ctx.memory_mut(|m| *m = egui::Memory { options: m.options.clone(), ..Default::default() });
+            ctx.memory_mut(|m| {
+                let mut empty = egui::Memory::default();
+                empty.options = m.options.clone();
+                *m = empty;
+            });
             let mut bad = vec![];
             for frame in 0..3 {
                 let input = egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(w, 800.0))), ..Default::default() };
