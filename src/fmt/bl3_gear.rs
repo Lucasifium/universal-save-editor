@@ -29,7 +29,7 @@ fn db() -> &'static Db {
     DB.get_or_init(|| {
         let mut db = Db { bits: Default::default(), max_version: 0, makers: vec![], balances: vec![] };
         let mut section = "";
-        for line in include_str!("bl3_gear.txt").lines() {
+        for line in crate::packed_text!("fmt/bl3_gear.txt").lines() {
             if line.starts_with('#') || line.is_empty() {
                 continue;
             }

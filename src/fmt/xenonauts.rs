@@ -129,7 +129,7 @@ struct Soldier {
 fn soldiers(d: &[u8]) -> Vec<Soldier> {
     let mut out = vec![];
     let mut from = 0;
-    while let Some(i) = d[from..].windows(FLAGS_TAG.len()).position(|w| w == FLAGS_TAG) {
+    while let Some(i) = crate::fmt::find_bytes(&d[from..], FLAGS_TAG) {
         let tag = from + i;
         from = tag + FLAGS_TAG.len();
         let Some(s) = (|| {
@@ -273,7 +273,7 @@ pub(crate) mod tests {
     #[test]
     fn funds_stay_read_only_without_the_organisation_record() {
         let mut raw = sample();
-        let at = raw.windows(ORG_TAG.len()).position(|w| w == ORG_TAG).unwrap();
+        let at = crate::fmt::find_bytes(&raw, ORG_TAG).unwrap();
         raw[at + ORG_TAG.len()] ^= 1;
         let doc = parse(&raw).unwrap();
         assert!(!doc.editable.contains_key("/Funds"));

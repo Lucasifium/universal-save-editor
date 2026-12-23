@@ -90,7 +90,7 @@ struct ItemKind {
 fn item_kinds() -> &'static Vec<ItemKind> {
     static T: OnceLock<Vec<ItemKind>> = OnceLock::new();
     T.get_or_init(|| {
-        include_str!("data/dai_items.tsv")
+        crate::packed_text!("fmt/data/dai_items.tsv")
             .lines()
             .filter(|l| !l.starts_with('#') && !l.is_empty())
             .filter_map(|l| {
@@ -840,7 +840,7 @@ pub(crate) mod tests {
             assert!(GROUPS.contains(&k.group), "{}", k.group);
             assert!(seen.insert(k.id) && k.text != 0 && !k.name.is_empty(), "{}", k.name);
         }
-        assert_eq!(item_kinds().len(), include_str!("data/dai_items.tsv").lines().filter(|l| !l.starts_with('#')).count());
+        assert_eq!(item_kinds().len(), crate::packed_text!("fmt/data/dai_items.tsv").lines().filter(|l| !l.starts_with('#')).count());
         assert_eq!(id_of("Iron"), djb_low("DA3/Equipment/Crafting/Materials/Metal/recipe_material_Iron"));
     }
 

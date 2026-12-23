@@ -49,7 +49,7 @@ struct Item {
 fn items() -> &'static [Item] {
     static T: std::sync::OnceLock<Vec<Item>> = std::sync::OnceLock::new();
     T.get_or_init(|| {
-        let rows = include_str!("../fmt/data/nms_items.tsv").lines().filter(|l| !l.starts_with('#'));
+        let rows = crate::packed_text!("fmt/data/nms_items.tsv").lines().filter(|l| !l.starts_with('#'));
         rows.filter_map(|l| {
             let mut c = l.split('\t');
             Some(Item { id: c.next()?, name: c.next()?, stack: c.next().and_then(|n| n.parse().ok()) })

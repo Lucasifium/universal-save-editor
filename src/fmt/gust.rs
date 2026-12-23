@@ -43,8 +43,8 @@ fn roots(d: &[u8]) -> Option<Vec<(String, usize, usize)>> {
 fn node(d: &[u8], name: &str, s: usize, e: usize) -> Option<usize> {
     let m: Vec<u8> = name.bytes().chain([0]).collect();
     let hay = d.get(s + 4..e)?;
-    let first = hay.windows(m.len()).position(|w| w == m)?;
-    if hay[first + 1..].windows(m.len()).any(|w| w == m) {
+    let first = crate::fmt::find_bytes(hay, &m)?;
+    if crate::fmt::find_bytes(&hay[first + 1..], &m).is_some() {
         return None;
     }
     Some(s + 4 + first + m.len())

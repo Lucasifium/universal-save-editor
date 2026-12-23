@@ -60,7 +60,7 @@ fn tables() -> &'static Tables {
     static T: OnceLock<Tables> = OnceLock::new();
     T.get_or_init(|| {
         let mut t = Tables::default();
-        for line in include_str!("data/d2_items.tsv").lines() {
+        for line in crate::packed_text!("fmt/data/d2_items.tsv").lines() {
             if line.starts_with('#') || line.is_empty() {
                 continue;
             }

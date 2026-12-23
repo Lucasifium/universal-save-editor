@@ -61,7 +61,7 @@ pub struct Item {
 pub fn items() -> &'static [Item] {
     static ALL: std::sync::OnceLock<Vec<Item>> = std::sync::OnceLock::new();
     ALL.get_or_init(|| {
-        include_str!("planet_crafter.tsv")
+        crate::packed_text!("fmt/planet_crafter.tsv")
             .lines()
             .filter(|l| !l.starts_with('#'))
             .filter_map(|l| {

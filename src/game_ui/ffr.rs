@@ -22,7 +22,7 @@ struct Data {
 fn data() -> &'static Data {
     static D: OnceLock<Data> = OnceLock::new();
     D.get_or_init(|| {
-        let v: Value = serde_json::from_str(include_str!("../fmt/data/ffr.json")).unwrap_or_default();
+        let v: Value = serde_json::from_str(crate::packed_text!("fmt/data/ffr.json")).unwrap_or_default();
         let strs = |k: &str| -> HashMap<String, String> {
             v[k].as_object().map(|m| m.iter().filter_map(|(a, b)| Some((a.clone(), b.as_str()?.to_string()))).collect()).unwrap_or_default()
         };

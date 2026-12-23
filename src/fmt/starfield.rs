@@ -428,7 +428,7 @@ fn names() -> &'static HashMap<u32, Named> {
     static NAMES: OnceLock<HashMap<u32, Named>> = OnceLock::new();
     NAMES.get_or_init(|| {
         let mut map = HashMap::new();
-        for line in include_str!("data/starfield_items.tsv").lines() {
+        for line in crate::packed_text!("fmt/data/starfield_items.tsv").lines() {
             let mut f = line.split('\t');
             let (Some(id), Some(name), Some(group)) = (f.next().and_then(|i| u32::from_str_radix(i, 16).ok()), f.next(), f.next()) else { continue };
             let flags = f.next().unwrap_or("");

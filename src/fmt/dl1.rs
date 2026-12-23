@@ -19,7 +19,7 @@ fn find_all(d: &[u8], pat: &[u8]) -> Vec<usize> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() > 1024 && d.starts_with(&[0xFF, 0xFF, 0xFF, 0xFF, 0, 0, 0, 0]) && d[..1024].windows(8).any(|w| w == b"\x06\x00Runner")
+    d.len() > 1024 && d.starts_with(&[0xFF, 0xFF, 0xFF, 0xFF, 0, 0, 0, 0]) && crate::fmt::find_bytes(&d[..1024], b"\x06\x00Runner").is_some()
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {

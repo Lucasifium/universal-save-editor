@@ -897,7 +897,7 @@ pub(crate) mod tests {
         assert_eq!(again.view.pointer("/Skills/Soldier: Blitz1"), Some(&6.into()));
         assert_eq!(again.view.pointer("/Inventory"), doc.view.pointer("/Inventory"));
         // The header's level follows.
-        let lvl_at = plain.windows(19).position(|w| w == b"tagSkillClassName01").unwrap() + 19;
+        let lvl_at = crate::fmt::find_bytes(&plain, b"tagSkillClassName01").unwrap() + 19;
         assert_eq!(&plain2[lvl_at..lvl_at + 4], &13u32.to_le_bytes());
         // A damaged checksum is refused.
         let mut bad = file.clone();

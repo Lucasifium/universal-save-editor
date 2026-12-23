@@ -165,7 +165,7 @@ pub struct Tables {
 pub fn tables() -> &'static Tables {
     static T: OnceLock<Tables> = OnceLock::new();
     T.get_or_init(|| {
-        let src = include_str!("data/goldensun.txt");
+        let src = crate::packed_text!("fmt/data/goldensun.txt");
         let line = |k: &str| src.lines().find_map(|l| l.strip_prefix(k)).unwrap_or("");
         let names = |k: &str| line(k).split('|').map(str::to_string).collect::<Vec<_>>();
         let ids = |k: &str| line(k).split(',').filter_map(|x| x.parse().ok()).collect::<Vec<u16>>();

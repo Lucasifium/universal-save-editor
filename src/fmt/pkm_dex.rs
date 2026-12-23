@@ -32,7 +32,7 @@ struct Entry {
 fn entries(sv: bool) -> &'static HashMap<usize, Entry> {
     static T: OnceLock<[HashMap<usize, Entry>; 2]> = OnceLock::new();
     &T.get_or_init(|| {
-        let src = include_str!("data/pkm_dex_switch.txt");
+        let src = crate::packed_text!("fmt/data/pkm_dex_switch.txt");
         let (swsh, sv) = src.split_once("[sv]").unwrap_or((src, ""));
         [swsh, sv].map(|part| {
             let row = |l: &str| -> Option<(usize, Entry)> {

@@ -220,7 +220,7 @@ fn inventory(d: &[u8], from: usize, end: usize, fids: &[u32]) -> Option<Inventor
 fn item_names(fnv: bool) -> &'static HashMap<(String, u32), (&'static str, &'static str)> {
     static T: [std::sync::OnceLock<HashMap<(String, u32), (&'static str, &'static str)>>; 2] = [std::sync::OnceLock::new(), std::sync::OnceLock::new()];
     T[fnv as usize].get_or_init(|| {
-        (if fnv { include_str!("data/falloutnv_items.tsv") } else { include_str!("data/fallout3_items.tsv") })
+        (if fnv { crate::packed_text!("fmt/data/falloutnv_items.tsv") } else { crate::packed_text!("fmt/data/fallout3_items.tsv") })
             .lines()
             .filter_map(|l| {
                 let mut c = l.split('\t');
@@ -238,7 +238,7 @@ type Perks = HashMap<(String, u32), (&'static str, u8, &'static str)>;
 fn perk_table(fnv: bool) -> &'static Perks {
     static T: [std::sync::OnceLock<Perks>; 2] = [std::sync::OnceLock::new(), std::sync::OnceLock::new()];
     T[fnv as usize].get_or_init(|| {
-        (if fnv { include_str!("data/falloutnv_perks.tsv") } else { include_str!("data/fallout3_perks.tsv") })
+        (if fnv { crate::packed_text!("fmt/data/falloutnv_perks.tsv") } else { crate::packed_text!("fmt/data/fallout3_perks.tsv") })
             .lines()
             .filter_map(|l| {
                 let mut c = l.split('\t');
@@ -905,7 +905,7 @@ pub(crate) mod tests {
         doc.set("/Character/Karma", Value::from(-40)).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
-        assert!(out.windows(name.len()).any(|w| w == name) && out.windows(place.len()).any(|w| w == place));
+        assert!(crate::fmt::find_bytes(&out, &name).is_some() && crate::fmt::find_bytes(&out, &place).is_some());
     }
 
     #[test]
