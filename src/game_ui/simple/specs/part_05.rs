@@ -1020,39 +1020,6 @@ pub(super) const TAVERN_MASTER: Spec = Spec {
 
 // ------------------------------------------------------------------ Road Redemption
 
-pub(super) const ROAD_REDEMPTION: Spec = Spec {
-    name: "Road Redemption",
-    tab: "Rider",
-    accent: (200, 70, 40),
-    kind: Some("XML"),
-    markers: &["/PlayerSave/maxHealthUpRank", "/PlayerSave/MoneyAcquired"],
-    subtitle: "A N_N.save from the Road Redemption folder in AppData\\LocalLow (profile 0, slot 0 and so on). Upgrade ranks, kills and the XP carried over. Close the game first.",
-    tiles: &[("Money acquired", "/PlayerSave/MoneyAcquired"), ("Melee kills", "/PlayerSave/MeleeKills"), ("Wins", "/PlayerSave/NumberOfWins")],
-    sections: &[
-        Section {
-            title: "Upgrade ranks",
-            rows: &[
-                ("Max health", "/PlayerSave/maxHealthUpRank"), ("Base damage", "/PlayerSave/baseDamageUpRank"), ("Base armor", "/PlayerSave/baseArmorUpRank"), ("Max nitro", "/PlayerSave/maxNitroUpRank"),
-                ("Nitro gain", "/PlayerSave/nitroGainUpRank"), ("Health gain", "/PlayerSave/healthGainUpRank"), ("Critical hit damage", "/PlayerSave/critDamageUpRank"), ("Critical hit chance", "/PlayerSave/critChanceUpRank"),
-                ("XP gain", "/PlayerSave/xpGainUpRank"), ("Money gain", "/PlayerSave/moneyGainUpRank"), ("Store prices", "/PlayerSave/storeCostDownRank"), ("Ammo", "/PlayerSave/increasedAmmoRank"),
-                ("Weapon durability", "/PlayerSave/increasedWeaponDurabilityRank"), ("Jump jets", "/PlayerSave/startWithJumpJetRank"),
-            ],
-        },
-        Section {
-            title: "Progress",
-            rows: &[
-                ("XP at death", "/PlayerSave/amountOfXPAtDeath"),
-                ("Money acquired", "/PlayerSave/MoneyAcquired"),
-                ("Melee kills", "/PlayerSave/MeleeKills"),
-                ("Wins", "/PlayerSave/NumberOfWins"),
-                ("Campaign Plus wins", "/PlayerSave/NumberOfCampaignPlusWins"),
-            ],
-        },
-    ],
-    lists: &[],
-    tables: &[],
-};
-
 pub(super) const SOPHIE: Spec = Spec {
     name: "Atelier Sophie: The Alchemist of the Mysterious Book",
     tab: "Resources",
