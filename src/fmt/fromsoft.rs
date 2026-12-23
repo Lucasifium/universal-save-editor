@@ -448,7 +448,7 @@ impl Backend for SlotBackend {
 /// (found by alfizari's Elden-Ring-Save-Editor); only trusted when it reads as a real cycle.
 fn er_ng_at(d: &[u8]) -> Option<usize> {
     const MARK: [u8; 14] = [0xFF, 0xFF, 0xFF, 0xFF, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1];
-    let hit = d.windows(MARK.len()).position(|w| w == MARK)?;
+    let hit = crate::fmt::find_bytes(d, &MARK)?;
     let o = hit.checked_sub(280)?;
     (d[o] <= 7).then_some(o)
 }

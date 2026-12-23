@@ -3046,6 +3046,414 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 選んで保存すると、ルナイスが持った状態になります。まだ持っていないものだけが並び、スペルと指輪は先にそのオーブが必要です。アイテムと装備は1個から始まります。キーカードと物語のアイテムは含まれません。
 
+# src/game_ui/kotor.rs
+
+Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
+= ゲーム画面: SAVEGAME.sav のプレイヤーとパーティメンバー (能力値、スキル、特技、フォースパワー、HP とフォースポイント、XP) およびパーティが所持している各アイテムの数、GLOBALVARS.res のすべてのストーリー変数 (グローバルのフラグと数値: 選択とクエストの段階。ゲーム自身の名前で表示)、PARTYTABLE.res のクレジット、パーティ XP、(KOTOR II では) 影響力、コンポーネント、化学物質。
+
+How many of each item is in the stack. The game may cut a stack back to what the item allows; items can't be added or removed here.
+= スタック内の各アイテムの数。ゲームがアイテムの許容数までスタックを減らす場合があります。ここではアイテムの追加・削除はできません。
+
+Feats meant for another class or for droids can be ticked too, but may do nothing.
+= ほかのクラスやドロイド向けの特技にもチェックを付けられますが、効果がないことがあります。
+
+Learn every Force power
+= フォースパワーをすべて習得
+
+Lightsaber forms and powers that belong to certain characters stay as they are.
+= ライトセーバーの型と、特定のキャラクターだけのパワーは変わりません。
+
+# src/game_ui/wwz.rs
+
+Brings every class to level 30 with all of its skills.
+= すべてのクラスをレベル30にし、スキルもすべて習得させます。
+
+Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
+= すべての武器を最高レベルにし、強化をすべて購入します。スキンは変わりません。
+
+Class {0}
+= クラス{0}
+
+Dronemaster
+= ドローンマスター
+
+Exterminator
+= エクスターミネーター
+
+Hellraiser
+= ヘルレイザー
+
+Medic
+= メディック
+
+Slasher
+= スラッシャー
+
+Vanguard
+= ヴァンガード
+
+Game screen: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards
+= ゲーム画面：通貨、コイン、アカウントレベル、クラスとそのスキルとプレステージ、武器、衣装、報酬
+
+Icon frames
+= アイコンフレーム
+
+Jerusalem
+= エルサレム
+
+Marseille
+= マルセイユ
+
+Moscow
+= モスクワ
+
+New York
+= ニューヨーク
+
+Tokyo
+= 東京
+
+Max every class
+= 全クラスを最大にする
+
+Max every weapon
+= 全武器を最大にする
+
+Pump-action shotgun
+= ポンプアクション式ショットガン
+
+Sawed-off Benelli shotgun
+= ソードオフ・ベネリ・ショットガン
+
+Sawed-off double-barreled shotgun
+= ソードオフ・ダブルバレル・ショットガン
+
+M79 grenade launcher
+= M79グレネードランチャー
+
+AR-10 sniper rifle
+= AR-10スナイパーライフル
+
+Tier (0 to 4)
+= ティア（0～4）
+
+Unlock every outfit and reward
+= 衣装と報酬をすべて解除
+
+Unlocks everything in the Unlocks list.
+= 解除リストにあるものをすべて解除します。
+
+Upgrades bought
+= 購入済みの強化
+
+AK rifle
+= AKライフル
+
+AR-15 rifle
+= AR-15ライフル
+
+ASh-12 rifle
+= ASh-12ライフル
+
+FAL rifle
+= FALライフル
+
+FAMAS rifle
+= FAMASライフル
+
+M16 rifle
+= M16ライフル
+
+Mini-14 rifle
+= Mini-14ライフル
+
+SCAR rifle
+= SCARライフル
+
+Tavor rifle
+= Tavorライフル
+
+Glock pistol
+= Glockピストル
+
+M1911 pistol
+= M1911ピストル
+
+Benelli shotgun
+= Benelliショットガン
+
+Saiga shotgun
+= Saigaショットガン
+
+CPW submachine gun
+= CPWサブマシンガン
+
+UMP submachine gun
+= UMPサブマシンガン
+
+Uzi submachine gun
+= Uziサブマシンガン
+
+Vector submachine gun
+= Vectorサブマシンガン
+
+user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots. Currency, classes, weapons, outfits and rewards. Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it. Close the game first.
+= user_progression.dat（%LOCALAPPDATA%\Saber\WWZ\client\storage\slots）。通貨、クラス、武器、衣装、報酬。ゲームはファイル名を使って読み込むため、名前は変えないでください。新しいバージョンでは、武器は同じ場所の user_firearms.dat にあります。先にゲームを終了してください。
+
+user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots: the level and experience of every weapon. Keep the file's name, since the game reads it with that. Close the game first.
+= %LOCALAPPDATA%\Saber\WWZ\client\storage\slots の user_progression.dat と同じ場所にある user_firearms.dat。各武器のレベルと経験値です。ゲームはファイル名を使って読み込むため、名前は変えないでください。先にゲームを終了してください。
+
+# src/game_ui/wreckfest.rs and more
+
+A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.
+= Quicksave または Autosave ファイル: 体の状態、スキル、バッグ、村の倉庫、村人、レシピ、ワールドのルール。お金はバッグの中の Coin です。先にゲームを終了してください。
+
+A save from %LOCALAPPDATA%\\Medieval_Dynasty\\Saved\\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers and the world rules. Coins are in the bag. Close the game first.
+= %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames のセーブ (ゲームのバージョン 2 以降)。各プレイヤーの体の状態、スキル、バッグ、村の倉庫、村人、ワールドのルール。コインはバッグの中です。先にゲームを終了してください。
+
+Add missions and grades
+= ミッションと評価を追加
+
+Air filtering unit
+= 空気清浄ユニット
+
+An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health, hideout and the stacks of roubles, dollars and euros in your stash.
+= SPT のプロファイル (user/profiles/<id>.json、プレーンな JSON ファイル)。PMC のレベルと経験値、スキル、トレーダーの信頼度、体力、隠れ家、スタッシュ内のルーブル・ドル・ユーロのスタック。
+
+Animal damage (times)
+= 動物のダメージ (倍)
+
+Animal health (times)
+= 動物の体力 (倍)
+
+Armor wear (times)
+= 防具の消耗 (倍)
+
+Bandit damage (times)
+= 盗賊のダメージ (倍)
+
+Bitcoin farm
+= ビットコインファーム
+
+Booze generator
+= 蒸留器
+
+Brings every skill of your PMC to the elite level.
+= PMC のすべてのスキルをエリートレベルにします。
+
+Build the whole hideout
+= 隠れ家をすべて建設
+
+Building limit (times)
+= 建物の上限 (倍)
+
+Choose a color
+= 色を選ぶ
+
+Counts every mission as completed with the best grade, which opens the gear and clothing it gives.
+= すべてのミッションを最高評価でクリアした扱いにし、報酬の装備と衣装を開放します。
+
+Days per season
+= 季節ごとの日数
+
+Dropped items don't spoil
+= 落としたアイテムは腐らない
+
+Dynasty reputation
+= 一族の評判
+
+Factory paint
+= 純正塗装
+
+Fast building
+= 高速建築
+
+Fast crafting
+= 高速クラフト
+
+Food storage
+= 食料倉庫
+
+Food villagers need (times)
+= 村人に必要な食料 (倍)
+
+Fuel in the tank
+= タンクの燃料
+
+Fuel tank size
+= 燃料タンクの容量
+
+Game screen: credits, experience and tournament fame from career.cres, and the paint of every car from cars5.ccrs
+= ゲーム画面: career.cres のクレジット、経験値、トーナメントの名声と、cars5.ccrs の各車の塗装
+
+Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels, the bag and the village storage by name (money is the Coin item), your villagers, recipes and the world rules
+= ゲーム画面: 体力、スタミナ、食料と水、評判、税、技術ポイント、スキルレベル、名前で表示するバッグと村の倉庫 (お金は Coin)、村人、レシピ、ワールドのルール
+
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). The roster opens for Tree editing
+= ゲーム画面: 各ミッションの最高評価、最短時間、クリア回数 (LevelStats.sav) と、報酬を開放するミッションと評価 (MetaGameProfile.sav)。隊員名簿はツリーで編集できます
+
+Game screen: the player's and the station's money, popularity, fuel, the station's levels, stock and decorations
+= ゲーム画面: プレイヤーとスタンドの所持金、人気、燃料、スタンドのレベル、在庫、装飾
+
+Game screen: your PMC's level, experience, skills, trader standing, health, hideout and the roubles, dollars and euros stacks in the stash
+= ゲーム画面: PMC のレベル、経験値、スキル、トレーダーの信頼度、体力、隠れ家、スタッシュ内のルーブル・ドル・ユーロのスタック
+
+GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity, fuel, stock, decorations and the station's level. Close the game first.
+= %LOCALAPPDATA%\GSS2\Saved\SaveGames の GameSave_N.sav または AutoSaveN.sav。お金、人気、燃料、在庫、装飾、スタンドのレベル。先にゲームを終了してください。
+
+Garage income
+= ガレージの収入
+
+Garage level
+= ガレージのレベル
+
+Generator
+= 発電機
+
+Grades
+= 評価
+
+Hall of fame
+= 栄光の殿堂
+
+Heating
+= 暖房
+
+Hideout
+= 隠れ家
+
+Illumination
+= 照明
+
+Intelligence center
+= 情報センター
+
+Lavatory
+= 洗面所
+
+Library
+= 図書室
+
+Lime
+= ライム
+
+Magenta
+= マゼンタ
+
+Medstation
+= 医療ステーション
+
+MetaGameProfile.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames: the missions you have completed and the grades you earned on them, which open the gear and clothing rewards. Close the game first.
+= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames の MetaGameProfile.sav: クリアしたミッションと獲得した評価。装備や衣装の報酬を開放します。先にゲームを終了してください。
+
+Nutrition unit
+= 栄養ユニット
+
+Opens every building and crafting recipe, whatever technology you have.
+= 技術の進み具合に関係なく、すべての建築とクラフトのレシピを開放します。
+
+Own color
+= 独自の色
+
+Paint
+= 塗装
+
+Paint every car
+= すべての車を塗装
+
+Please every villager
+= 村人全員を満足させる
+
+Reputation gain (times)
+= 評判の獲得量 (倍)
+
+Rest space
+= 休憩スペース
+
+Scav case
+= スカブケース
+
+Sets every station except the stash to its highest level.
+= スタッシュ以外のすべての施設を最高レベルにします。
+
+Sets the affection and mood of everyone in your village to 100.
+= 村の全員の好感度と機嫌を 100 にします。
+
+Shooting range
+= 射撃場
+
+Skill experience (times)
+= スキル経験値 (倍)
+
+Sky blue
+= 空色
+
+Solar power
+= 太陽光発電
+
+Teal
+= 青緑
+
+Technology gain (times)
+= 技術の獲得量 (倍)
+
+Tick a mission or a grade and save. Only what you don't have yet is listed, and the missions of the add-ons are left out.
+= ミッションか評価にチェックを入れて保存します。まだ持っていないものだけが表示され、追加コンテンツのミッションは含まれません。
+
+Tutorial completed
+= チュートリアル完了
+
+Unlimited carry weight
+= 所持重量無制限
+
+Unlimited food
+= 食料無制限
+
+Unlimited health
+= 体力無制限
+
+Unlimited stamina
+= スタミナ無制限
+
+Unlimited water
+= 水無制限
+
+Unlock every recipe
+= すべてのレシピを開放
+
+Unlock every reward
+= すべての報酬を開放
+
+Vents
+= 換気設備
+
+Village
+= 村
+
+Warehouse level
+= 倉庫のレベル
+
+Water collector
+= 集水器
+
+Water villagers need (times)
+= 村人に必要な水 (倍)
+
+Weapon wear (times)
+= 武器の消耗 (倍)
+
+Wood villagers need (times)
+= 村人に必要な木材 (倍)
+
+Workbench
+= 作業台
+
+career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder: credits, experience and tournament fame. Open cars5.ccrs beside it to paint your cars.
+= Steam\userdata\<account>\228380\local\wreckfest、Documents\My Games\wreckfest、または GOG のプロフィールフォルダーにある career.cres: クレジット、経験値、トーナメントの名声。車を塗装するには、同じ場所の cars5.ccrs を開いてください。
+
+cars5.ccrs, beside career.cres in the game's profile folder. Give each car a color, or paint them all at once. Pick Factory paint to take a color off again. Close the game first.
+= ゲームのプロフィールフォルダーで career.cres の隣にある cars5.ccrs。車ごとに色を付けるか、まとめて塗装できます。色を外すには「純正塗装」を選びます。先にゲームを終了してください。
+
 # src/game_ui/src/game_ui/worldbox.rs, ftl.rs
 
 Age of Ash
@@ -12605,9 +13013,6 @@ Wrenches spent
 Yellow orbs
 = 黄オーブ
 
-career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder: credits, experience and tournament fame. The cars file opens as hex.
-= Steam\userdata\<account>\228380\local\wreckfest、Documents\My Games\wreckfest、または GOG のプロファイルフォルダにある career.cres：クレジット、経験値、トーナメントの名声。車のファイルは16進表示で開きます。
-
 dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: orbs and play time of each used slot.
 = Steam\userdata\<account>\631510\remote の dmc1.sav：使用中の各スロットのオーブとプレイ時間。
 
@@ -12619,9 +13024,6 @@ savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: sk
 
 steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves (a SQLite database). The cats' own data is kept as it is.
 = %APPDATA%\Glaiel Games\Mewgenics\<Steam id>\saves の steamcampaign01.sav（SQLiteデータベース）。猫自身のデータはそのままです。
-
-user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots (unpacked with the key derived from the file name, and packed again).
-= %LOCALAPPDATA%\Saber\WWZ\client\storage\slots の user_progression.dat（ファイル名から導いた鍵で展開し、再度パックします）。
 
 Days
 = 日数
@@ -12839,9 +13241,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = 2005のプロファイル（PCまたはPlayStation 2）。保存時にファイルのMD5が作り直されます
-
-A Quicksave or Autosave file. Money is the Coin item in the bag; skill levels and the four technology point pools are below.
-= QuicksaveまたはAutosaveのファイル。お金はバッグ内のCoinアイテムです。スキルレベルと4つのテクノロジーポイントのプールは下にあります。
 
 A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for you). Name, gold, experience, play time, party members, and the item, weapon and armor ids. Layout from BenjaminUrquhart's DeltatravelerSaveEditor.
 = SAVEn.sav（.NET BinaryFormatterファイル。自動で展開され、書き戻されます）。名前、ゴールド、経験値、プレイ時間、パーティメンバー、アイテム・武器・防具のID。構造はBenjaminUrquhartのDeltatravelerSaveEditorによります。
@@ -13223,9 +13622,6 @@ Expenses
 
 Station
 = ガソリンスタンド
-
-GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity and the station's level. Close the game first.
-= %LOCALAPPDATA%\GSS2\Saved\SaveGames の GameSave_N.sav または AutoSaveN.sav。所持金、人気、スタンドのレベル。先にゲームを終了してください。
 
 Player's money
 = プレイヤーの所持金
@@ -25639,9 +26035,6 @@ Max consumables ({0} each)
 Objective: {0}
 = 目的：{0}
 
-Party inventory ({0} kinds)
-= パーティーのインベントリ（{0} 種類）
-
 Rank 0 means not taken; most perks have one rank, a few two or three. A perk that gives a one-off gain when picked (Gain Strength, Lifegiver, the skill-point perks) doesn't give it when set here, so raise that number yourself.
 = ランク 0 は未取得です。ほとんどの特典はランク 1、一部は 2 か 3 まであります。取得時に一度だけ効果が出る特典（Gain Strength、Lifegiver、スキルポイント系）は、ここで設定しても効果が出ないため、その数値は自分で上げてください。
 
@@ -31683,9 +32076,6 @@ Times cheated
 Times wasted
 = 死亡した回数
 
-An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
-= SPTプロファイル(user/profiles/<id>.json)。単純なJSONファイルです。PMCのレベルと経験値、スキル、トレーダーとの関係、体力、隠し場所にあるルーブル・ドル・ユーロの束を編集できます。
-
 Currency stacks
 = 通貨の束
 
@@ -35922,9 +36312,6 @@ Game screen: credits, Praxis kits, crafting parts and ammo stacks; experience is
 Game screen: credits, days, every licence test medal and the result of every league, special event and spot race. Garage cars: colour and dirtiness can be changed. Tuning parts are not edited yet
 = ゲーム画面: クレジット、日数、すべてのライセンステストのメダル、すべてのリーグ、スペシャルイベント、スポットレースの結果。ガレージの車：色と汚れを変更できます。チューニングパーツはまだ編集できません
 
-Game screen: credits, experience and tournament fame from career.cres (the block-compressed file is unpacked, edited and packed again with fresh checksums). The garage and parts files open as hex
-= ゲーム画面: career.cres のクレジット、経験値、トーナメントの名声 (ブロック圧縮されたファイルは展開、編集し、新しいチェックサムとともに再び圧縮します)。ガレージとパーツのファイルは 16 進で開きます
-
 Game screen: credits, level, experience and device upgrade tokens, and the crafting resources by name. The packed save is unpacked and packed again for you; ships and items are in the Tree
 = ゲーム画面: クレジット、レベル、経験値、デバイス強化トークン、および名前付きのクラフト資源。圧縮されたセーブは自動で展開し、再び圧縮します。船とアイテムはツリーにあります
 
@@ -35936,9 +36323,6 @@ Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP 
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = ゲーム画面: クレジット、利益ノルマとその支払済み額、達成したノルマ数、期限、現在の月、保管中の船のアップグレード、ランの統計 (LCSaveFile1〜3)、経験値とランク (LCGeneralSaveData)。復号して開き、保存時に再び暗号化します
-
-Game screen: currency, coins, account level and the class perk levels. The progression file is unpacked (its key comes from the file name) and packed again on save
-= ゲーム画面: 通貨、コイン、アカウントレベル、クラスパークのレベル。進行ファイルは展開し (キーはファイル名から生成)、保存時に再び圧縮します
 
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened
 = ゲーム画面: 難易度、経験値、プレイヤーレベル、Batman と Catwoman のために購入したアップグレード。LZO 圧縮されたセーブは展開し、再び圧縮します。新規ゲームのセーブはまだ経験値がないため開けません
@@ -36158,9 +36542,6 @@ Game screen: health, oxygen, food and water with their maximums, the player inve
 
 Game screen: health, resin, and pistol, shotgun and rapidfire ammo in the backpack, changed in place; the weapons Alyx has are listed. The Load menu keeps showing the old numbers until the game saves again.
 = ゲーム画面: 体力、レジン、バックパック内のピストル、ショットガン、ラピッドファイアの弾薬。その場で変更します。Alyx が持っている武器が一覧表示されます。ロードメニューは、ゲームが再びセーブするまで古い数値を表示し続けます。
-
-Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels and every stack in the bag (money is the Coin item)
-= ゲーム画面: 体力、スタミナ、食料と水、評判、税金、テクノロジーポイント、スキルレベル、バッグ内のすべてのスタック (所持金は Coin アイテム)
 
 Game screen: hearts, hearts offered to Palutena and Viridi, and the play statistics
 = ゲーム画面: ハート、パルテナとヴィリディに捧げたハート、プレイ統計
@@ -36405,9 +36786,6 @@ Game screen: the account balance, total money earned and orders finished. Large 
 Game screen: the bank balance, play time, the main prison settings and every bureaucracy research item (with a Finish all research button), changed in place in the (often very large) text save
 = ゲーム画面: 銀行残高、プレイ時間、刑務所の主な設定、すべての官僚研究項目 (「すべての研究を完了」ボタン付き)。(非常に大きいことが多い) テキスト形式のセーブ内でその場で変更します
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav). Plain Unreal GVAS; the other files (roster, unlock tags) open for Tree editing
-= ゲーム画面: 各ミッションのベスト評価、ベストタイム、クリア回数 (LevelStats.sav)。プレーンな Unreal GVAS です。その他のファイル (ロスター、アンロックタグ) はツリー編集で開きます
-
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points
 = ゲーム画面: 予算、食材ポイント、レストランのレベル、評価、座席数、街のマップポイント
 
@@ -36446,12 +36824,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = ゲーム画面: パーティのレベルと経験値、ゴールド、死亡回数。長さ前置の JSON は自動で展開し、再び圧縮します
-
-Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
-= ゲーム画面: SAVEGAME.sav のプレイヤーとパーティメンバー (能力値、スキル、HP とフォースポイント、XP) およびパーティが所持している各アイテムの数、GLOBALVARS.res のすべてのストーリー変数 (グローバルのフラグと数値: 選択とクエストの段階。ゲーム自身の名前で表示)、PARTYTABLE.res のクレジット、パーティ XP、(KOTOR II では) 影響力、コンポーネント、化学物質。
-
-Game screen: the player's and the station's money, popularity and station level. Plain Unreal GVAS
-= ゲーム画面: プレイヤーとステーションの所持金、人気、ステーションレベル。プレーンな Unreal GVAS です
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
 = ゲーム画面: プレイヤーのクレジット。セーブが保持する 3 か所 (情報行、プレイヤー勢力の口座、統計) すべてに書き込みます。その他はすべて XML ツリーにあります。.xml.gz を直接開き、再び圧縮します。
@@ -36509,9 +36881,6 @@ Game screen: which campaign missions are marked complete
 
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS
 = ゲーム画面: レンチ、使用済みのレンチ、難易度、クラス、プレイヤーレベル、ランの統計。プレーンな Unreal GVAS です
-
-Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file
-= ゲーム画面: PMC のレベル、経験値、スキル、トレーダーとの評価、体力、保管庫内のルーブル、ドル、ユーロのスタック。プロフィールはプレーンな JSON ファイルです
 
 Game screen: your company's coins (the load screen's total is kept equal) and the rest of its storage by GUID; the save archive and its game data are unpacked and packed again
 = ゲーム画面: 会社のコイン (ロード画面の合計も同じ値に保たれます) と、GUID で示されるその他のストレージ。セーブアーカイブとそのゲームデータは展開し、再び圧縮します

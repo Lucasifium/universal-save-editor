@@ -159,7 +159,7 @@ pub fn space_haven(ui: &mut Ui, cx: &mut GameCtx) {
                     for (n, p, name, now, most) in &rows[range] {
                         cx.label_as_is(ui, name, p);
                         let mut v = *now;
-                        let r = ui.push_id(p, |ui| ui.add_enabled(cx.can_edit(p), egui::DragValue::new(&mut v).range(0..=*most).clamp_existing_to_range(false).speed(0.5))).inner;
+                        let r = ui.push_id(p, |ui| ui.add_enabled_ui(cx.can_edit(p), |ui| crate::widgets::drag(ui, egui::DragValue::new(&mut v).range(0..=*most).clamp_existing_to_range(false).speed(0.5))).inner).inner;
                         r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, format!("{name}, {}", tr("Count"))));
                         if v != *now {
                             // Attributes keep the kind of value they had.

@@ -13,7 +13,7 @@ use std::ops::Range;
 use std::sync::{Arc, OnceLock};
 
 pub const KIND: &str = "Fire Emblem Engage save";
-const DATA: &str = include_str!("data/fe_engage.tsv");
+static DATA: std::sync::LazyLock<&str> = std::sync::LazyLock::new(|| crate::packed_text!("fmt/data/fe_engage.tsv"));
 
 const INDEX: usize = 0x80;
 const FIRST: usize = INDEX + 4 + 32 * 4;

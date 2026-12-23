@@ -32,7 +32,7 @@ pub struct Layout {
 pub fn looks(d: &[u8]) -> bool {
     d.len() > 4096
         && d.starts_with(&[1, 0, 0, 0, 2, 0, 0, 0])
-        && d[..4096.min(d.len())].windows(30).any(|w| w == b"/Script/SaveExtension.SlotInfo")
+        && crate::fmt::find_bytes(&d[..4096.min(d.len())], b"/Script/SaveExtension.SlotInfo").is_some()
 }
 
 fn i64_at(d: &[u8], at: usize) -> Option<i64> {
@@ -41,7 +41,7 @@ fn i64_at(d: &[u8], at: usize) -> Option<i64> {
 
 /// Where the block length is: right after the "Oodle" compressor name that follows the SlotData class.
 fn start(d: &[u8]) -> Option<usize> {
-    let m = d.windows(MARKER.len()).position(|w| w == MARKER)? + MARKER.len() + 1;
+    let m = crate::fmt::find_bytes(d, MARKER)? + MARKER.len() + 1;
     let name = b"\x06\x00\x00\x00Oodle\x00";
     (d.get(m..m + name.len())? == name).then_some(m + name.len())
 }
@@ -49,7 +49,7 @@ fn start(d: &[u8]) -> Option<usize> {
 /// The early variant: after the class name 4 bytes (`01 01 00 00`), the block length, then
 /// zlib blocks up to the end of the file.
 fn start_zlib(d: &[u8]) -> Option<usize> {
-    let m = d.windows(MARKER.len()).position(|w| w == MARKER)? + MARKER.len() + 1;
+    let m = crate::fmt::find_bytes(d, MARKER)? + MARKER.len() + 1;
     let at = m + 4;
     let total = u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize;
     (d.get(m..m + 4)? != b"\x06\x00\x00\x00" && at.checked_add(4 + total)? == d.len() && i64_at(d, at + 4) == Some(TAG)).then_some(at)
@@ -188,7 +188,7 @@ pub struct Stack {
 
 /// Finds the player's stacks of resources and of the special resource (polymer jelly).
 pub fn scan(d: &[u8]) -> Vec<Stack> {
-    let Some(inv) = d.windows(22).position(|w| w == b"BP_PlayerInventory_C_0") else { return vec![] };
+    let Some(inv) = crate::fmt::find_bytes(d, b"BP_PlayerInventory_C_0") else { return vec![] };
     let amount: &[u8] = b"\x07\x00\x00\x00Amount\x00\x0c\x00\x00\x00IntProperty\x00\x04\x00\x00\x00\x00\x00\x00\x00\x00";
     let mut out = vec![];
     for (list, group) in LISTS {
@@ -196,17 +196,17 @@ pub fn scan(d: &[u8]) -> Vec<Stack> {
         tag.extend((list.len() as u32 + 1).to_le_bytes());
         tag.extend(list.as_bytes());
         tag.extend(b"\x00\x0f\x00\x00\x00StructProperty\x00");
-        let Some(at) = d[inv..].windows(tag.len()).position(|w| w == tag.as_slice()).map(|p| p + inv) else { continue };
+        let Some(at) = crate::fmt::find_bytes(&d[inv..], tag.as_slice()).map(|p| p + inv) else { continue };
         let Some(size) = i32_at(d, at + tag.len()).filter(|s| *s > 0) else { continue };
         let (start, end) = (at + tag.len(), (at + tag.len() + size as usize + 16).min(d.len()));
         let mut prev = start;
         let mut p = start;
-        while let Some(i) = d[p..end].windows(amount.len()).position(|w| w == amount) {
+        while let Some(i) = crate::fmt::find_bytes(&d[p..end], amount) {
             let a = p + i;
             let seg = &d[prev..a];
             if let Some(k) = seg.windows(14).rposition(|w| w == b"ItemDataAsset\0") {
                 let path = &seg[k + 14..];
-                if let Some(s) = path.windows(6).position(|w| w == b"/Game/") {
+                if let Some(s) = crate::fmt::find_bytes(path, b"/Game/") {
                     let text = String::from_utf8_lossy(&path[s..]);
                     let asset = text.split('\0').next().unwrap_or("").rsplit('.').next().unwrap_or("").to_string();
                     if let Some((_, name, _)) = ITEMS.iter().find(|(id, ..)| *id == asset) {

@@ -208,6 +208,13 @@ pub fn terraria_decrypt(data: &[u8]) -> Option<Vec<u8>> {
         return None;
     }
     let k = terraria_key();
+    // The signature is in the first block, so any other file costs one block.
+    let mut first = aes::cipher::generic_array::GenericArray::clone_from_slice(&data[..16]);
+    aes::Aes128::new(&k.into()).decrypt_block(&mut first);
+    first.iter_mut().zip(k).for_each(|(b, c)| *b ^= c);
+    if &first[4..11] != b"relogic" || first[11] != 3 {
+        return None;
+    }
     let plain = cbc::Decryptor::<aes::Aes128>::new(&k.into(), &k.into()).decrypt_padded_vec_mut::<Pkcs7>(data).ok()?;
     // Version, then the "relogic" file signature with file type 3 (player).
     (plain.len() > 12 && &plain[4..11] == b"relogic" && plain[11] == 3).then_some(plain)

@@ -31,7 +31,7 @@ struct Item {
 fn items() -> &'static [Item] {
     static ALL: std::sync::OnceLock<Vec<Item>> = std::sync::OnceLock::new();
     ALL.get_or_init(|| {
-        catalog::table(include_str!("ids/fallout_shelter.tsv"))
+        catalog::table(crate::packed_text!("game_ui/ids/fallout_shelter.tsv"))
             .into_iter()
             .map(|f| Item {
                 kind: match f[0] {
@@ -160,7 +160,7 @@ fn boxes(ui: &mut Ui, cx: &mut GameCtx) {
                 let was = list.iter().filter(|v| v.as_i64() == Some(kind)).count();
                 let mut now = was;
                 ui.label(tr(name));
-                let r = ui.add_sized([90.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut now).range(0..=999).clamp_existing_to_range(false).speed(0.2));
+                let r = crate::widgets::drag_sized(ui, [90.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut now).range(0..=999).clamp_existing_to_range(false).speed(0.2));
                 r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, tr(name)));
                 if now != was {
                     let next = catalog::settled(cx, BOXES, with_boxes(&list, kind, now));

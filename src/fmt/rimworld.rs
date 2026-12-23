@@ -376,7 +376,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let mut f = sk;
         let header = loop {
             let Some(p) = d[..f].windows(9).rposition(|w| w == b"<faction>") else { break None };
-            if d[p.saturating_sub(160)..p].windows(5).any(|w| w == b"</id>") {
+            if crate::fmt::find_bytes(&d[p.saturating_sub(160)..p], b"</id>").is_some() {
                 break Some(p);
             }
             f = p;

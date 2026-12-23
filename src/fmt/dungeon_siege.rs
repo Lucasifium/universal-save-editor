@@ -124,7 +124,7 @@ fn heroes(text: &[u8]) -> Option<(Vec<Hero>, Vec<Range<usize>>)> {
             b"}" => in_skills = false,
             _ => {}
         }
-        let Some(eq) = line.windows(3).position(|w| w == b" = ") else { continue };
+        let Some(eq) = crate::fmt::find_bytes(line, b" = ") else { continue };
         let Some(end) = line.iter().rposition(|&b| b == b';').filter(|&e| e >= eq + 3) else { continue };
         let key = std::str::from_utf8(line[..eq].trim_ascii()).ok()?;
         let place = from + eq + 3..from + end;

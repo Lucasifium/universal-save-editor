@@ -835,7 +835,6 @@ mod tests {
 
     #[test]
     fn long_decimals_are_rounded_for_reading_only() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let shown = |x: f64| number_shown(serde_json::json!(x).as_number().unwrap());
         for (x, text) in [(253462.4219, "253,462.42"), (57.142857, "57.14"), (0.14691, "0.1469"), (-2.5, "-2.5"), (3.0, "3"), (0.0, "0"), (2.999999, "3")] {
@@ -945,7 +944,6 @@ mod tests {
 
     #[test]
     fn numbers_parse_strictly() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         // In the interface language's style (English in tests); every language has its own
         // table in number_input.

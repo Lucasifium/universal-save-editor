@@ -312,7 +312,7 @@ pub struct Stack4 {
 /// Also returns where the list is: from its item count to the end of its last stack.
 pub fn fallout4_items(d: &[u8]) -> Option<(Vec<Stack4>, std::ops::Range<usize>)> {
     const GRAPH: &[u8] = b"\x13\x00BShkbAnimationGraph";
-    let mark = d.windows(GRAPH.len()).position(|w| w == GRAPH)?;
+    let mark = crate::fmt::find_bytes(d, GRAPH)?;
     // Before the name: the block's reference id, a byte and a 32-bit number.
     let end = mark.checked_sub(3 + 1 + 4)?;
     let mut found = None;

@@ -909,7 +909,7 @@ fn plugins(body: &[u8], game: Game) -> Vec<String> {
 fn skyrim_items() -> &'static HashMap<(&'static str, u32), (&'static str, &'static str)> {
     static T: std::sync::OnceLock<HashMap<(&'static str, u32), (&'static str, &'static str)>> = std::sync::OnceLock::new();
     T.get_or_init(|| {
-        include_str!("data/skyrim_items.tsv")
+        crate::packed_text!("fmt/data/skyrim_items.tsv")
             .lines()
             .filter_map(|l| {
                 let mut c = l.split('\t');
@@ -926,7 +926,7 @@ fn skyrim_items() -> &'static HashMap<(&'static str, u32), (&'static str, &'stat
 fn fallout4_items() -> &'static HashMap<(&'static str, u32), (&'static str, &'static str)> {
     static T: std::sync::OnceLock<HashMap<(&'static str, u32), (&'static str, &'static str)>> = std::sync::OnceLock::new();
     T.get_or_init(|| {
-        include_str!("data/fallout4_items.tsv")
+        crate::packed_text!("fmt/data/fallout4_items.tsv")
             .lines()
             .filter_map(|l| {
                 let mut c = l.split('\t');
@@ -944,7 +944,7 @@ fn fallout4_items() -> &'static HashMap<(&'static str, u32), (&'static str, &'st
 fn fallout4_perks() -> &'static HashMap<u32, (&'static str, u8, &'static str)> {
     static T: std::sync::OnceLock<HashMap<u32, (&'static str, u8, &'static str)>> = std::sync::OnceLock::new();
     T.get_or_init(|| {
-        include_str!("data/fallout4_perks.tsv")
+        crate::packed_text!("fmt/data/fallout4_perks.tsv")
             .lines()
             .filter_map(|l| {
                 let mut c = l.split('\t');
@@ -1042,7 +1042,7 @@ fn perk_rows<'a>(base: &str, forms: PerkForms<'a>, held: &PerkRanks<'a>, map: &m
 fn skyrim_perks() -> &'static [(u32, &'static str, u8, &'static str)] {
     static T: std::sync::OnceLock<Vec<(u32, &'static str, u8, &'static str)>> = std::sync::OnceLock::new();
     T.get_or_init(|| {
-        include_str!("data/skyrim_perks.tsv")
+        crate::packed_text!("fmt/data/skyrim_perks.tsv")
             .lines()
             .filter_map(|l| {
                 let mut c = l.split('\t');
@@ -1153,7 +1153,7 @@ fn fallout4_addable(carried: &std::collections::HashSet<u32>, editable: &mut Has
 fn skyrim_spells(known: &[[u8; 3]], ids: &[u32], plugins: &[String], editable: &mut HashMap<String, usize>, fields: &mut Vec<Field>) -> Map<String, Value> {
     let known: std::collections::HashSet<u32> = known.iter().filter_map(|&s| item_form(s, ids)).collect();
     let mut out = Map::new();
-    for l in include_str!("data/skyrim_spells.tsv").lines() {
+    for l in crate::packed_text!("fmt/data/skyrim_spells.tsv").lines() {
         let c: Vec<&str> = l.split('\t').collect();
         let [id, name, school, kind, plugin] = c[..] else { continue };
         let Ok(id) = u32::from_str_radix(id, 16) else { continue };
@@ -1329,7 +1329,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         level_note = true;
     }
     // Enderal runs on Skyrim and writes the same saves; its own master file is in the plugin list.
-    let enderal = c.game == Game::Skyrim && body.get(..body.len().min(64 * 1024)).is_some_and(|b| b.windows(8).any(|w| w == b"Enderal "));
+    let enderal = c.game == Game::Skyrim && body.get(..body.len().min(64 * 1024)).is_some_and(|b| crate::fmt::find_bytes(b, b"Enderal ").is_some());
     // The player's items: only when the whole list reads cleanly. Enderal's character
     // starts with a different kit, which isn't known, so its counts can't be worked out.
     let mut items = Map::new();

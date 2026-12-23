@@ -3,6 +3,7 @@
 //! XP and KOTOR II's influence, components and chemicals. Values come from `fmt::kotor`.
 
 use crate::i18n::{tr, trf};
+use crate::fmt::kotor::{item_name, for_any_jedi};
 use crate::widgets::ListBox;
 use super::{columns, hero, panel, tabs, GameCtx};
 use crate::json_view::pointer_escape;
@@ -53,6 +54,10 @@ fn short_game_or(cx: &GameCtx) -> String {
 fn short_game(cx: &GameCtx) -> String {
     let g = cx.text("/Save/Game").unwrap_or_default();
     g.trim_start_matches("Star Wars: ").to_string()
+}
+
+fn is_second(cx: &GameCtx) -> bool {
+    cx.text("/Save/Game").is_some_and(|g| g.ends_with("II"))
 }
 
 fn party_table(ui: &mut Ui, cx: &mut GameCtx) {
@@ -138,26 +143,29 @@ fn save(ui: &mut Ui, cx: &mut GameCtx) {
     sheet(ui, cx, &base, t);
     let items = list(cx, "/Inventory");
     if !items.is_empty() {
-        egui::CollapsingHeader::new(RichText::new(trf("Party inventory ({0} kinds)", &[&items.len()])).strong()).id_salt("kotor_inv").show(ui, |ui| {
-        let stacks: Vec<String> = match cx.get("/Items") {
-            Some(Value::Object(m)) => m.keys().cloned().collect(),
-            _ => vec![],
-        };
-        if stacks.is_empty() {
-            ui.horizontal_wrapped(|ui| {
-                for it in &items {
-                    ui.label(RichText::new(it).monospace().size(crate::theme::size::CAPTION));
-                    ui.add_space(8.0);
-                }
-            });
-        } else {
-            egui::ScrollArea::vertical().show_list(ui, "kotor_inv_s", 300.0, |ui| {
-                super::columns(ui, 280.0, stacks.len(), |ui, i| {
-                    cx.row_fixed(ui, &stacks[i], &format!("/Items/{}", crate::json_view::pointer_escape(&stacks[i])), 180.0, 56.0);
+        panel(ui, tr("Party inventory"), |ui| {
+            let second = is_second(cx);
+            let named = |tag: &str| {
+                let (code, copy) = tag.split_once(" (").unwrap_or((tag, ""));
+                let name = item_name(code, second).unwrap_or(code);
+                if copy.is_empty() { name.to_string() } else { format!("{name} ({copy}") }
+            };
+            let mut stacks: Vec<(String, String)> = keys(cx, "/Items").into_iter().map(|k| (named(&k), join("/Items", &k))).collect();
+            stacks.sort_by(|a, b| super::simple::natural_cmp(&a.0, &b.0));
+            if stacks.is_empty() {
+                let mut all: Vec<String> = items.iter().map(|i| named(i)).collect();
+                all.sort();
+                ui.label(all.join(", "));
+                return;
+            }
+            let q = super::simple::filter(ui, "kotor_inv_filter", stacks.len());
+            stacks.retain(|s| q.is_empty() || s.0.to_lowercase().contains(&q));
+            egui::ScrollArea::vertical().show_list(ui, "kotor_inv_s", 360.0, |ui| {
+                super::columns(ui, 340.0, stacks.len(), |ui, i| {
+                    cx.row_fixed(ui, &stacks[i].0, &stacks[i].1, 240.0, 56.0);
                 });
             });
-        }
-        ui.weak(tr("How many of each item is in the stack, by the item's tag. The game may cut a stack back to what the item allows; items can't be added or removed here."));
+            ui.weak(tr("How many of each item is in the stack. The game may cut a stack back to what the item allows; items can't be added or removed here."));
         });
     }
     ui.add_space(6.0);
@@ -225,6 +233,39 @@ fn sheet(ui: &mut Ui, cx: &mut GameCtx, base: &str, id: usize) {
                 });
                 ui.weak(tr("Ranks put into each skill (attribute bonuses and items add to them in the game)."));
             });
+        }
+        for (group, title, every) in [("Feats", tr("Feats"), false), ("Force powers", tr("Force powers"), true)] {
+            abilities(ui, cx, &join(base, group), title, every);
+        }
+    });
+}
+
+/// A tick box for every feat, or for every Force power, of one character.
+fn abilities(ui: &mut Ui, cx: &mut GameCtx, base: &str, title: &'static str, every: bool) {
+    let all: Vec<(String, bool)> = match cx.get(base) {
+        Some(Value::Object(m)) => m.iter().map(|(k, v)| (k.clone(), v == &Value::Bool(true))).collect(),
+        _ => return,
+    };
+    panel(ui, title, |ui| {
+        ui.horizontal(|ui| {
+            ui.label(trf("{0} of {1}", &[&all.iter().filter(|a| a.1).count(), &all.len()]));
+            let left: Vec<&String> = all.iter().filter(|a| !a.1 && for_any_jedi(&a.0)).map(|a| &a.0).collect();
+            if every && ui.add_enabled(!left.is_empty(), egui::Button::new(tr("Learn every Force power"))).on_hover_text(tr("Lightsaber forms and powers that belong to certain characters stay as they are.")).clicked() {
+                for n in left {
+                    cx.set(&join(base, n), true.into());
+                }
+            }
+        });
+        let q = super::simple::filter(ui, base, all.len());
+        let rows: Vec<&(String, bool)> = all.iter().filter(|a| q.is_empty() || a.0.to_lowercase().contains(&q)).collect();
+        let shown: Vec<(String, bool, bool)> = rows.iter().map(|a| (a.0.clone(), a.1, cx.modified(&join(base, &a.0)))).collect();
+        egui::ScrollArea::vertical().show_list(ui, ("kotor_abilities", title), 320.0, |ui| {
+            if let Some(n) = super::worldbox::ticks(ui, title, &shown) {
+                cx.set(&join(base, &rows[n].0), (!rows[n].1).into());
+            }
+        });
+        if !every {
+            ui.weak(tr("Feats meant for another class or for droids can be ticked too, but may do nothing."));
         }
     });
 }

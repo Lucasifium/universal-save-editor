@@ -993,7 +993,6 @@ mod tests {
 
     #[test]
     fn commands_are_found_by_their_translated_or_english_name() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("de"));
         let ctx = window();
         let mut a = app(&ctx);
@@ -1013,7 +1012,6 @@ mod tests {
 
     #[test]
     fn enter_runs_the_command_the_menu_item_runs() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let ctx = window();
         let mut a = app(&ctx);
         search(&mut a, &ctx, "keyboard short");
@@ -1050,7 +1048,6 @@ mod tests {
 
     #[test]
     fn escape_closes_only_the_box() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let ctx = window();
         let mut a = app(&ctx);
         a.help = Some(help::Window::About);
@@ -1063,7 +1060,6 @@ mod tests {
 
     #[test]
     fn a_greyed_out_command_does_not_run() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let ctx = window();
         let mut a = app(&ctx);
         // No save open: Close save is listed, greyed out, and Enter does nothing.
@@ -1086,7 +1082,6 @@ mod tests {
 
     #[test]
     fn a_value_found_is_shown_in_the_values_list() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let path = json_save("jump");
         let ctx = window();
         let mut a = app(&ctx);
@@ -1120,7 +1115,6 @@ mod tests {
         if !HAS_GAMES {
             return;
         }
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let ctx = window();
         let mut a = app(&ctx);
         let name = crate::games::GAMES[0].name;
@@ -1135,7 +1129,6 @@ mod tests {
 
     #[test]
     fn a_recent_file_opens() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let path = json_save("recent");
         let ctx = window();
         let mut a = app(&ctx);
@@ -1158,7 +1151,6 @@ mod tests {
 
     #[test]
     fn the_box_fits_and_nothing_is_cut_off_in_every_language() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let path = json_save("layout");
         let long = "C:\\Users\\SomeOne\\AppData\\Local\\Packages\\Some.Very.Long.PublisherName.GameTitle_8wekyb3d8bbwe\\SystemAppData\\wgs\\Slot1";
         let mut problems = vec![];

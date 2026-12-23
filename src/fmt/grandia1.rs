@@ -47,7 +47,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut names: HashMap<&str, Vec<(String, u64)>> = HashMap::new();
     let mut everything: Vec<(String, u64)> = vec![("-".to_string(), 0)];
     let mut skills: Vec<(String, String, usize)> = vec![];
-    for l in include_str!("data/grandia1.tsv").lines().filter(|l| !l.starts_with('#') && !l.is_empty()) {
+    for l in crate::packed_text!("fmt/data/grandia1.tsv").lines().filter(|l| !l.starts_with('#') && !l.is_empty()) {
         let f: Vec<&str> = l.split('\t').collect();
         if f[0] == "skill" {
             skills.push((f[2].to_string(), f[3].to_string(), f[1].parse().unwrap_or(0)));

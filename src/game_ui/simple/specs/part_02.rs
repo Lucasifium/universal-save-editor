@@ -314,7 +314,7 @@ pub(super) const MEDIEVAL_DYNASTY: Spec = Spec {
     accent: (170, 130, 70),
     kind: Some("Unreal Engine save (SAVE_Game_C)"),
     markers: &["/DynastyReputation", "/PlayerData"],
-    subtitle: "A Quicksave or Autosave file. Money is the Coin item in the bag; skill levels and the four technology point pools are below.",
+    subtitle: "A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.",
     tiles: &[("Reputation", "/DynastyReputation"), ("Tax", "/CurrentTax")],
     sections: &[
         Section {
@@ -347,14 +347,19 @@ pub(super) const MEDIEVAL_DYNASTY: Spec = Spec {
                 ("Crafting", "/PlayerData/Skills_27_BC25071441646825BA0361A6C186A2B6/C_L_80_2067C5474E664F95D07DB69DD2B8968B"),
             ],
         },
+        Section {
+            title: "Unspent skill points",
+            rows: &[
+                ("Extraction", "/PlayerData/Skills_27_BC25071441646825BA0361A6C186A2B6/E_Pt_64_6F840D5D41BFBBFF5E49CB8F78BC2346"),
+                ("Hunting", "/PlayerData/Skills_27_BC25071441646825BA0361A6C186A2B6/H_Pt_67_3979F61044D5201D9295D196DF566391"),
+                ("Farming", "/PlayerData/Skills_27_BC25071441646825BA0361A6C186A2B6/F_Pt_85_4B923C784F6BDF87BEFE43A4A0FE2451"),
+                ("Diplomacy", "/PlayerData/Skills_27_BC25071441646825BA0361A6C186A2B6/D_Pt_73_035768C54579004A4DDA54AED93629E7"),
+                ("Survival", "/PlayerData/Skills_27_BC25071441646825BA0361A6C186A2B6/S_Pt_76_1DB5D1F74F08D7F9AFBA568B562A0A5D"),
+                ("Crafting", "/PlayerData/Skills_27_BC25071441646825BA0361A6C186A2B6/C_Pt_82_480053A347F908412C2AEAAA6927EF92"),
+            ],
+        },
     ],
-    lists: &[List {
-        title: "Bag",
-        path: "/PlayerData/EQ_58_E8A95A55473CB02502A1959F9FCF1D1C",
-        shape: Shape::Array { id_key: "ID_8_4F27866A4A6D5E95B59001A7FC0A0EB3", qty_keys: &["Count_5_C53A69004BB01EEBBA02CD86D4CBA6C6"], empty: &[] },
-        names: &[],
-        max: None,
-    }],
+    lists: &[],
     tables: &[],
 };
 
