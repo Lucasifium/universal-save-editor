@@ -64422,3 +64422,114 @@ Sanity upgrades
 
 Dark Shrine weapons
 = Karanlık Tapınak silahları
+
+*.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious içindeki *.savegame. Para, sağlık, zırh, üretim malzemeleri, çantandaki ve silahlarındaki mermiler. Önce oyunu kapat.
+
+Game screen: cash, health, armor, crafting materials, and the ammo in your bag and in your weapons
+= Oyun ekranı: para, sağlık, zırh, üretim malzemeleri, çantandaki ve silahlarındaki mermiler
+
+PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves. Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades. Close the game first.
+= Documents\My Games\Prince Of Persia The Lost Crown\Saves içindeki PopSaveGame*.AlkSave. Zaman kristalleri, Kserkses paraları, oklar, şifa iksirleri, muska yuvaları ve geliştirmeler. Önce oyunu kapat.
+
+Game screen: Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades
+= Oyun ekranı: zaman kristalleri, Kserkses paraları, oklar, şifa iksirleri, muska yuvaları ve geliştirmeler
+
+AutoSave.sav from Documents\We Happy Few\SaveGames\<slot>. The amount and condition of everything you carry or keep in the stash, and the skills you have learned. Close the game first.
+= Documents\We Happy Few\SaveGames\<slot> içindeki AutoSave.sav. Taşıdığın veya depoda tuttuğun her şeyin miktarı ve durumu ile öğrendiğin yetenekler. Önce oyunu kapat.
+
+Game screen: the amount and condition of everything you carry or keep in the stash, and the skills you have learned
+= Oyun ekranı: taşıdığın veya depoda tuttuğun her şeyin miktarı ve durumu ile öğrendiğin yetenekler
+
+Rounds loaded, primary weapon
+= Dolu mermi, ana silah
+
+Condition, primary weapon
+= Durum, ana silah
+
+Rounds loaded, sidearm
+= Dolu mermi, yan silah
+
+Condition, sidearm
+= Durum, yan silah
+
+Sargon
+= Sargon
+
+Time Crystals
+= Zaman kristalleri
+
+Xerxes Coins
+= Kserkses paraları
+
+Azure Damascus Ingots
+= Gök mavisi Şam külçeleri
+
+Soma Tree Petals
+= Soma ağacı yaprakları
+
+Sword upgrades
+= Kılıç geliştirmeleri
+
+Bow upgrades
+= Yay geliştirmeleri
+
+Quiver upgrades
+= Sadak geliştirmeleri
+
+Healing potion upgrades
+= Şifa iksiri geliştirmeleri
+
+Healing effect upgrades
+= Şifa etkisi geliştirmeleri
+
+Amulet slots
+= Muska yuvaları
+
+Holster
+= Kılıf
+
+Pneumatic Stash
+= Pnömatik depo
+
+*MuseDashSaves.sav from %LOCALAPPDATA%\Steam\MuseDash. Experience and the pieces won for every character and elfin. Close the game first.
+= %LOCALAPPDATA%\Steam\MuseDash içindeki *MuseDashSaves.sav. Deneyim ile her karakter ve elfin için kazanılan parçalar. Önce oyunu kapat.
+
+Game screen: experience and the pieces won for every character and elfin
+= Oyun ekranı: deneyim ile her karakter ve elfin için kazanılan parçalar
+
+Elfins
+= Elfinler
+
+saveFile*.uberstate from %LOCALAPPDATA%\Ori and the Will of The Wisps. Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards. Close the game first.
+= %LOCALAPPDATA%\Ori and the Will of The Wisps içindeki saveFile*.uberstate. Ruh ışığı, Gorlek cevheri, anahtar taşları, sağlık, enerji, zorluk, yetenekler ve ruh parçaları. Önce oyunu kapat.
+
+Game screen: Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards
+= Oyun ekranı: ruh ışığı, Gorlek cevheri, anahtar taşları, sağlık, enerji, zorluk, yetenekler ve ruh parçaları
+
+Spirit Light
+= Ruh ışığı
+
+Gorlek Ore
+= Gorlek cevheri
+
+Shard slots
+= Parça yuvaları
+
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id> içindeki DATA. Her savaşçının dinçliği, gücü, hızı ve fırlatma hasarı. Önce oyunu kapat.
+
+Game screen: vigour, strength, speed and throwing damage of every warrior
+= Oyun ekranı: her savaşçının dinçliği, gücü, hızı ve fırlatma hasarı
+
+Warriors
+= Savaşçılar
+
+Vigour
+= Dinçlik
+
+Throw damage
+= Fırlatma hasarı
+
+%LOCALAPPDATA%\Ori and the Will of The Wisps
+= %LOCALAPPDATA%\Ori and the Will of The Wisps

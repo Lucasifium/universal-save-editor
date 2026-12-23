@@ -1,0 +1,21 @@
+name = "Muse Dash"
+tab = "Player"
+accent = [230, 90, 160]
+kind = "Muse Dash save"
+markers = ["/Player/Experience"]
+subtitle = '''*MuseDashSaves.sav from %LOCALAPPDATA%\Steam\MuseDash. Experience and the pieces won for every character and elfin. Close the game first.'''
+tiles = [["Experience", "/Player/Experience"]]
+
+[[sections]]
+title = "Player"
+rows = [["Experience", "/Player/Experience"]]
+
+[[lists]]
+title = "Characters"
+path = "/Characters"
+shape = "map"
+
+[[lists]]
+title = "Elfins"
+path = "/Elfins"
+shape = "map"

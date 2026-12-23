@@ -64431,3 +64431,114 @@ Sanity upgrades
 
 Dark Shrine weapons
 = Waffen im Dunklen Schrein
+
+*.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
+= *.savegame aus %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Geld, Gesundheit, Rüstung, Herstellungsmaterial sowie die Munition in deiner Tasche und in deinen Waffen. Schließe zuerst das Spiel.
+
+Game screen: cash, health, armor, crafting materials, and the ammo in your bag and in your weapons
+= Spielansicht: Geld, Gesundheit, Rüstung, Herstellungsmaterial sowie die Munition in deiner Tasche und in deinen Waffen
+
+PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves. Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades. Close the game first.
+= PopSaveGame*.AlkSave aus Documents\My Games\Prince Of Persia The Lost Crown\Saves. Zeitkristalle, Xerxes-Münzen, Pfeile, Heiltränke, Amulettplätze und Verbesserungen. Schließe zuerst das Spiel.
+
+Game screen: Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades
+= Spielansicht: Zeitkristalle, Xerxes-Münzen, Pfeile, Heiltränke, Amulettplätze und Verbesserungen
+
+AutoSave.sav from Documents\We Happy Few\SaveGames\<slot>. The amount and condition of everything you carry or keep in the stash, and the skills you have learned. Close the game first.
+= AutoSave.sav aus Documents\We Happy Few\SaveGames\<slot>. Menge und Zustand von allem, was du bei dir trägst oder im Lager hast, und die gelernten Fähigkeiten. Schließe zuerst das Spiel.
+
+Game screen: the amount and condition of everything you carry or keep in the stash, and the skills you have learned
+= Spielansicht: Menge und Zustand von allem, was du bei dir trägst oder im Lager hast, und die gelernten Fähigkeiten
+
+Rounds loaded, primary weapon
+= Geladene Schuss, Hauptwaffe
+
+Condition, primary weapon
+= Zustand, Hauptwaffe
+
+Rounds loaded, sidearm
+= Geladene Schuss, Zweitwaffe
+
+Condition, sidearm
+= Zustand, Zweitwaffe
+
+Sargon
+= Sargon
+
+Time Crystals
+= Zeitkristalle
+
+Xerxes Coins
+= Xerxes-Münzen
+
+Azure Damascus Ingots
+= Azurblaue Damaszener Barren
+
+Soma Tree Petals
+= Blütenblätter des Soma-Baums
+
+Sword upgrades
+= Schwertverbesserungen
+
+Bow upgrades
+= Bogenverbesserungen
+
+Quiver upgrades
+= Köcherverbesserungen
+
+Healing potion upgrades
+= Verbesserungen der Heiltränke
+
+Healing effect upgrades
+= Verbesserungen der Heilwirkung
+
+Amulet slots
+= Amulettplätze
+
+Holster
+= Holster
+
+Pneumatic Stash
+= Rohrpostlager
+
+*MuseDashSaves.sav from %LOCALAPPDATA%\Steam\MuseDash. Experience and the pieces won for every character and elfin. Close the game first.
+= *MuseDashSaves.sav aus %LOCALAPPDATA%\Steam\MuseDash. Erfahrung und die gewonnenen Teile für jeden Charakter und Elfin. Schließe zuerst das Spiel.
+
+Game screen: experience and the pieces won for every character and elfin
+= Spielansicht: Erfahrung und die gewonnenen Teile für jeden Charakter und Elfin
+
+Elfins
+= Elfins
+
+saveFile*.uberstate from %LOCALAPPDATA%\Ori and the Will of The Wisps. Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards. Close the game first.
+= saveFile*.uberstate aus %LOCALAPPDATA%\Ori and the Will of The Wisps. Geisterlicht, Gorlek-Erz, Schlüsselsteine, Gesundheit, Energie, Schwierigkeitsgrad, Fähigkeiten und Geistersplitter. Schließe zuerst das Spiel.
+
+Game screen: Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards
+= Spielansicht: Geisterlicht, Gorlek-Erz, Schlüsselsteine, Gesundheit, Energie, Schwierigkeitsgrad, Fähigkeiten und Geistersplitter
+
+Spirit Light
+= Geisterlicht
+
+Gorlek Ore
+= Gorlek-Erz
+
+Shard slots
+= Splitterplätze
+
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
+= DATA aus %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Lebenskraft, Stärke, Tempo und Wurfschaden jedes Kriegers. Schließe zuerst das Spiel.
+
+Game screen: vigour, strength, speed and throwing damage of every warrior
+= Spielansicht: Lebenskraft, Stärke, Tempo und Wurfschaden jedes Kriegers
+
+Warriors
+= Krieger
+
+Vigour
+= Lebenskraft
+
+Throw damage
+= Wurfschaden
+
+%LOCALAPPDATA%\Ori and the Will of The Wisps
+= %LOCALAPPDATA%\Ori and the Will of The Wisps

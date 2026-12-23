@@ -1,0 +1,31 @@
+name = "Ferocious"
+tab = "Player"
+accent = [90, 150, 90]
+markers = ["/version", "/scene", "/objects/=?typeID=InventorySystem.Inventory/equipmentSlots"]
+subtitle = '''*.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.'''
+tiles = [
+    ["Cash", "/objects/=?typeID=InventorySystem.Inventory/items/=?id=Cash/amount"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Cash", "/objects/=?typeID=InventorySystem.Inventory/items/=?id=Cash/amount"],
+    ["Health", "/objects/=?typeID=PlayerTutorialPrompts/+1/=?typeID=CharacterHealth/currentHealth"],
+    ["Armor", "/objects/=?typeID=BodyArmor/armor"],
+]
+
+[[sections]]
+title = "Weapons"
+rows = [
+    ["Rounds loaded, primary weapon", "/objects/=?typeID=InventorySystem.Inventory/equipmentSlots/0/equipment/0/data/rounds"],
+    ["Condition, primary weapon", "/objects/=?typeID=InventorySystem.Inventory/equipmentSlots/0/equipment/0/data/integrity"],
+    ["Rounds loaded, sidearm", "/objects/=?typeID=InventorySystem.Inventory/equipmentSlots/1/equipment/0/data/rounds"],
+    ["Condition, sidearm", "/objects/=?typeID=InventorySystem.Inventory/equipmentSlots/1/equipment/0/data/integrity"],
+]
+
+[[tables]]
+title = "Items"
+path = "/objects/=?typeID=InventorySystem.Inventory/items"
+name = ["/id"]
+cols = [["Amount", "/amount"]]
