@@ -66655,5 +66655,8 @@ Game screen: Dark Quartz, the people rescued and play counts
 The game has nothing with that name here.
 = 遊戲的這裡沒有這個名稱的內容。
 
+A ticked entry counts as found. What was ticked when the save was opened stays.
+= 勾選的項目視為已找到。開啟存檔時已勾選的會保留。
+
 Already in the save: it stays.
 = 存檔中已有，會保留。

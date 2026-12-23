@@ -66585,5 +66585,8 @@ Game screen: Dark Quartz, the people rescued and play counts
 The game has nothing with that name here.
 = ゲームのここには、その名前のものはありません。
 
+A ticked entry counts as found. What was ticked when the save was opened stays.
+= チェックされた項目は発見済みになります。セーブを開いたときにチェックされていたものはそのまま残ります。
+
 Already in the save: it stays.
 = すでにセーブにあるため、外せません。

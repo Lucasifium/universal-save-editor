@@ -66587,5 +66587,8 @@ Game screen: Dark Quartz, the people rescued and play counts
 The game has nothing with that name here.
 = Le jeu n'a rien de ce nom ici.
 
+A ticked entry counts as found. What was ticked when the save was opened stays.
+= Une entrée cochée compte comme trouvée. Ce qui était coché à l'ouverture de la sauvegarde reste.
+
 Already in the save: it stays.
 = Déjà dans la sauvegarde : cela reste.

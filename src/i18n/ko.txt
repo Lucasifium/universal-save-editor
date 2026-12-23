@@ -67735,5 +67735,8 @@ Game screen: Dark Quartz, the people rescued and play counts
 The game has nothing with that name here.
 = 게임의 이곳에는 그런 이름의 항목이 없습니다.
 
+A ticked entry counts as found. What was ticked when the save was opened stays.
+= 체크된 항목은 찾은 것으로 처리됩니다. 세이브를 열 때 체크되어 있던 항목은 그대로 유지됩니다.
+
 Already in the save: it stays.
 = 이미 세이브에 있으므로 그대로 유지됩니다.
