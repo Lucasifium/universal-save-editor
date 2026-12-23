@@ -1,0 +1,29 @@
+name = "In Sound Mind"
+tab = "Desmond"
+accent = [170, 90, 60]
+kind = "In Sound Mind save"
+markers = ["/Desmond"]
+subtitle = '''AutoSave*.ism from %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Health, the pills taken, and ammo for every weapon. Close the game first.'''
+tiles = [["Health", "/Desmond/Health"], ["Pistol rounds", "/Gear/Pistol rounds"], ["Flares", "/Gear/Flares"]]
+
+[[sections]]
+title = "Desmond"
+rows = [
+    ["Health", "/Desmond/Health"],
+    ["Health pills", "/Desmond/Health pills"],
+    ["Stamina pills", "/Desmond/Stamina pills"],
+    ["Speed pills", "/Desmond/Speed pills"],
+    ["Stealth pills", "/Desmond/Stealth pills"],
+]
+
+[[sections]]
+title = "Gear"
+rows = [
+    ["Loaded pistol rounds", "/Gear/Loaded pistol rounds"],
+    ["Pistol rounds", "/Gear/Pistol rounds"],
+    ["Loaded shotgun shells", "/Gear/Loaded shotgun shells"],
+    ["Shotgun shells", "/Gear/Shotgun shells"],
+    ["Loaded flares", "/Gear/Loaded flares"],
+    ["Flares", "/Gear/Flares"],
+    ["Flashlight charge", "/Gear/Flashlight charge"],
+]

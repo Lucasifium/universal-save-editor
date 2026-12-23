@@ -253,6 +253,8 @@ impl P<'_> {
         Ok(out)
     }
     fn members(&mut self, meta: &ClassMeta) -> Result<Vec<(String, Val)>, String> {
+        // The names are kept again for every object of the class.
+        self.room(meta.names.len() + meta.names.iter().map(String::len).sum::<usize>() / 64)?;
         let mut out = Vec::with_capacity(meta.names.len());
         for (i, name) in meta.names.iter().enumerate() {
             let v = match &meta.types {
@@ -478,10 +480,17 @@ struct V<'a> {
     sites: HashMap<usize, usize>,
     editable: HashMap<String, usize>,
     visiting: HashSet<i32>,
+    /// How many more values are shown. An object used in many places is shown in each, and
+    /// a damaged file could ask for more of them than there is memory.
+    left: usize,
 }
 
 impl V<'_> {
     fn val(&mut self, v: &Val, ptr: &str, depth: usize) -> Value {
+        if self.left == 0 {
+            return Value::String("<reference>".into());
+        }
+        self.left -= 1;
         match v {
             Val::Null => Value::Null,
             Val::Prim(x, leaf) => {
@@ -727,6 +736,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // One message, or (Green Hell) several written one after another, then zero padding.
     let mut messages: Vec<(String, Value)> = vec![];
     let mut editable = HashMap::new();
+    let mut left = d.len().saturating_mul(8).max(1 << 21);
     loop {
         p.objects.clear();
         p.metas.clear();
@@ -746,8 +756,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         };
         let n = messages.len();
         backs.extend(p.backs.drain(..).filter(|(_, id)| matches!(p.objects.get(id), Some(Obj::Str(_)))));
-        let mut v = V { objects: &p.objects, own: &p.own, leaves: &mut p.leaves, sites: HashMap::new(), editable: HashMap::new(), visiting: HashSet::new() };
+        let mut v = V { objects: &p.objects, own: &p.own, leaves: &mut p.leaves, sites: HashMap::new(), editable: HashMap::new(), visiting: HashSet::new(), left };
         let view = v.obj(p.root, &format!("/{n}"), 0);
+        left = v.left;
         editable.extend(v.editable);
         messages.push((class, view));
         let rest = &d[p.pos..];
@@ -1011,5 +1022,21 @@ mod tests {
         (0..4).for_each(|_| wide.extend(1000i32.to_le_bytes()));
         wide.extend([0, 17]);
         assert!(parse(&save(&["a"], &wide)).is_err());
+    }
+
+    #[test]
+    fn objects_shared_over_and_over_are_not_all_shown() {
+        // Sixty lists, each with the next one twice.
+        let mut lists = vec![];
+        for id in 2..62i32 {
+            lists.push(16);
+            lists.extend(id.to_le_bytes());
+            lists.extend(2i32.to_le_bytes());
+            lists.extend([back(id + 1), back(id + 1)].concat());
+        }
+        lists.extend(string_record(62, "x"));
+        let names: Vec<String> = (0..61).map(|i| i.to_string()).collect();
+        let d = save(&names.iter().map(String::as_str).collect::<Vec<_>>(), &lists);
+        assert_eq!(parse(&d).unwrap().to_bytes().unwrap(), d);
     }
 }

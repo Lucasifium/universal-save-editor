@@ -1,0 +1,32 @@
+name = "Cronos: The New Dawn"
+tab = "Traveler"
+accent = [200, 110, 50]
+kind = "Cronos: The New Dawn save"
+markers = ["/Traveler"]
+subtitle = '''SaveGameData_*.sav from %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energy, crafting resources, loaded ammo, and every stack in your inventory and storage. Close the game first.'''
+tiles = [["Energy", "/Traveler/Energy"]]
+
+[[sections]]
+title = "Traveler"
+rows = [
+    ["Energy", "/Traveler/Energy"],
+    ["Chemicals or metal scraps (1)", "/Traveler/Chemicals or metal scraps (1)"],
+    ["Chemicals or metal scraps (2)", "/Traveler/Chemicals or metal scraps (2)"],
+]
+
+[[tables]]
+title = "Inventory"
+path = "/Inventory"
+name = ["/Item"]
+cols = [["Amount", "/Amount"]]
+
+[[tables]]
+title = "Storage"
+path = "/Storage"
+name = ["/Item"]
+cols = [["Amount", "/Amount"]]
+
+[[lists]]
+title = "Loaded ammo"
+path = "/Loaded ammo"
+shape = "map"

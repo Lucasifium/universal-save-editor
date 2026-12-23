@@ -64068,3 +64068,80 @@ Most damage in a turn
 Crates collected
 = Gesammelte Kisten
 
+*.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
+= *.sav aus Documents\My Games\Amnesia Rebirth\Main\<user>. Die Menge von allem, was Tasi bei sich trägt: Streichholzheftchen, Öl, Laudanum und der Rest. Schließe zuerst das Spiel.
+
+Game screen: the amount of everything Tasi carries: matchbooks, oil, laudanum and the rest
+= Spielansicht: die Menge von allem, was Tasi bei sich trägt: Streichholzheftchen, Öl, Laudanum und der Rest
+
+*.sav from Documents\My Games\Amnesia The Bunker\Main\<user>. Health, generator fuel, and the amount of everything in your bag, ammunition included. Close the game first.
+= *.sav aus Documents\My Games\Amnesia The Bunker\Main\<user>. Gesundheit, Treibstoff des Generators und die Menge von allem in deiner Tasche, auch der Munition. Schließe zuerst das Spiel.
+
+Game screen: health, generator fuel, and the amount of everything in your bag, ammunition included
+= Spielansicht: Gesundheit, Treibstoff des Generators und die Menge von allem in deiner Tasche, auch der Munition
+
+SaveGameData_*.sav from %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energy, crafting resources, loaded ammo, and every stack in your inventory and storage. Close the game first.
+= SaveGameData_*.sav aus %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energie, Herstellungsmaterial, geladene Munition und jeder Stapel in Inventar und Lager. Schließe zuerst das Spiel.
+
+Game screen: energy, crafting resources, loaded ammo, and every stack in your inventory and storage
+= Spielansicht: Energie, Herstellungsmaterial, geladene Munition und jeder Stapel in Inventar und Lager
+
+AutoSave*.ism from %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Health, the pills taken, and ammo for every weapon. Close the game first.
+= AutoSave*.ism aus %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Gesundheit, die eingenommenen Pillen und Munition für jede Waffe. Schließe zuerst das Spiel.
+
+Game screen: health, the pills taken, and ammo for every weapon
+= Spielansicht: Gesundheit, die eingenommenen Pillen und Munition für jede Waffe
+
+SaveSlot*.sav from %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings. Close the game first.
+= SaveSlot*.sav aus %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Glaube, die Verbesserungen für Gesundheit, Ausdauer und Verstand, Haltbarkeit der Waffen, Heilmittel und Opfergaben. Schließe zuerst das Spiel.
+
+Game screen: faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings
+= Spielansicht: Glaube, die Verbesserungen für Gesundheit, Ausdauer und Verstand, Haltbarkeit der Waffen, Heilmittel und Opfergaben
+
+Henri
+= Henri
+
+Hinako
+= Hinako
+
+Generator fuel
+= Treibstoff des Generators
+
+Chemicals or metal scraps (1)
+= Chemikalien oder Metallreste (1)
+
+Chemicals or metal scraps (2)
+= Chemikalien oder Metallreste (2)
+
+Health pills
+= Gesundheitspillen
+
+Stamina pills
+= Ausdauerpillen
+
+Speed pills
+= Tempopillen
+
+Stealth pills
+= Schleichpillen
+
+Loaded pistol rounds
+= Geladene Pistolenkugeln
+
+Loaded shotgun shells
+= Geladene Schrotpatronen
+
+Loaded flares
+= Geladene Leuchtkugeln
+
+Flashlight charge
+= Ladung der Taschenlampe
+
+Stamina upgrades
+= Ausdauer-Verbesserungen
+
+Sanity upgrades
+= Verstand-Verbesserungen
+
+Dark Shrine weapons
+= Waffen im Dunklen Schrein

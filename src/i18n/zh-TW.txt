@@ -64133,3 +64133,80 @@ Most damage in a turn
 Crates collected
 = 收集的箱子
 
+*.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
+= Documents\My Games\Amnesia Rebirth\Main\<user> 中的 *.sav。塔西攜帶的所有物品的數量：火柴、燈油、鴉片酊等。請先關閉遊戲。
+
+Game screen: the amount of everything Tasi carries: matchbooks, oil, laudanum and the rest
+= 遊戲畫面：塔西攜帶的所有物品的數量：火柴、燈油、鴉片酊等
+
+*.sav from Documents\My Games\Amnesia The Bunker\Main\<user>. Health, generator fuel, and the amount of everything in your bag, ammunition included. Close the game first.
+= Documents\My Games\Amnesia The Bunker\Main\<user> 中的 *.sav。生命值、發電機燃料，以及背包中所有物品的數量，包括彈藥。請先關閉遊戲。
+
+Game screen: health, generator fuel, and the amount of everything in your bag, ammunition included
+= 遊戲畫面：生命值、發電機燃料，以及背包中所有物品的數量，包括彈藥
+
+SaveGameData_*.sav from %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energy, crafting resources, loaded ammo, and every stack in your inventory and storage. Close the game first.
+= %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number> 中的 SaveGameData_*.sav。能量、製作資源、已裝填的彈藥，以及物品欄和倉庫中的每一堆物品。請先關閉遊戲。
+
+Game screen: energy, crafting resources, loaded ammo, and every stack in your inventory and storage
+= 遊戲畫面：能量、製作資源、已裝填的彈藥，以及物品欄和倉庫中的每一堆物品
+
+AutoSave*.ism from %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Health, the pills taken, and ammo for every weapon. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind 中的 AutoSave*.ism。生命值、服用的藥片，以及每種武器的彈藥。請先關閉遊戲。
+
+Game screen: health, the pills taken, and ammo for every weapon
+= 遊戲畫面：生命值、服用的藥片，以及每種武器的彈藥
+
+SaveSlot*.sav from %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings. Close the game first.
+= %LOCALAPPDATA%\SHf\Saved\SaveGames\<number> 中的 SaveSlot*.sav。信仰、生命值、體力和理智的強化，武器耐久度，治療物品和供品。請先關閉遊戲。
+
+Game screen: faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings
+= 遊戲畫面：信仰、生命值、體力和理智的強化，武器耐久度，治療物品和供品
+
+Henri
+= 亨利
+
+Hinako
+= 雛子
+
+Generator fuel
+= 發電機燃料
+
+Chemicals or metal scraps (1)
+= 化學品或金屬廢料 (1)
+
+Chemicals or metal scraps (2)
+= 化學品或金屬廢料 (2)
+
+Health pills
+= 生命藥片
+
+Stamina pills
+= 體力藥片
+
+Speed pills
+= 速度藥片
+
+Stealth pills
+= 潛行藥片
+
+Loaded pistol rounds
+= 手槍已裝子彈
+
+Loaded shotgun shells
+= 霰彈槍已裝子彈
+
+Loaded flares
+= 已裝信號彈
+
+Flashlight charge
+= 手電筒電量
+
+Stamina upgrades
+= 體力強化
+
+Sanity upgrades
+= 理智強化
+
+Dark Shrine weapons
+= 暗之神社武器

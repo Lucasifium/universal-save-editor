@@ -5,6 +5,11 @@
 - Worms Revolution: a new screen for credits and the record of every worm.
 - Anno 1602: a new screen for money, the goods in your cities' warehouses, and peace and trade treaties.
 - Of Orcs and Men: a new screen for favor points and both heroes' experience, attributes and skill points.
+- Cronos: The New Dawn: new screen for Energy, crafting resources and every stack of ammo and healing items.
+- Amnesia: Rebirth: new screen for matchbooks, oil, laudanum and everything else you carry.
+- Amnesia: The Bunker: new screen for health, generator fuel and everything in the bag.
+- In Sound Mind: new screen for health, pills and ammo.
+- SILENT HILL f: new screen for Faith, upgrades, weapon durability and items.
 - Rayman Redemption: new screen for Tings, lives and health.
 - Worms Forts: Under Siege: new screen to unlock weapons, missions, maps, hats, flags, gravestones, voices and Fortapedia pages.
 - Worms 3D: new screen to unlock weapons, maps, challenges, game styles, voices and Wormapedia pages.
