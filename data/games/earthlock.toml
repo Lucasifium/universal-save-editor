@@ -1,0 +1,25 @@
+name = "Earthlock"
+tab = "Party"
+accent = [90, 150, 130]
+kind = "Earthlock save"
+markers = ["/m_partySave", "/m_questSave"]
+subtitle = '''Earthlock_Save_<time>.efom from AppData\LocalLow\Snowcastle Games\Earthlock. Money and the level of everyone in the party. Close the game first.'''
+tiles = [
+    ["Money", "/m_partySave/m_currentEra/m_inventory/m_money"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Money", "/m_partySave/m_currentEra/m_inventory/m_money"],
+]
+
+[[tables]]
+title = "Party members"
+path = "/m_partySave/m_currentEra/m_currentParty/m_mainCharacters"
+cols = [["Level", "/m_level"]]
+
+[[tables]]
+title = "Reserve"
+path = "/m_partySave/m_currentEra/m_currentParty/m_reserveCharacters"
+cols = [["Level", "/m_level"]]

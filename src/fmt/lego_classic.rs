@@ -18,7 +18,7 @@
 //!   fixed place, followed by two u16 counters. Pirates keeps five copies of the block, all
 //!   written. Marvel Super Heroes and The Lord of the Rings have the same file size as Batman 2,
 //!   so the title in the header tells them apart.
-//! * The games after those (The Hobbit, Jurassic World, Batman 3, The Force Awakens, The
+//! * The games after those (The Hobbit, Jurassic World, Batman 3, Marvel's Avengers, The Force Awakens, The
 //!   Incredibles, DC Super-Villains, Marvel Super Heroes 2) drop the header; see `BARE`.
 
 use super::fields::{Builder, Checksum, Kind};
@@ -71,11 +71,12 @@ const V1: [u8; 8] = [1, 0, 0, 0, 0x5b, 0xf2, 0x12, 0x8f];
 const V2: [u8; 8] = [2, 0, 0, 0, 0x7a, 0xd8, 0x5e, 0xd2];
 const V3: [u8; 8] = [3, 0, 0, 0, 0xc5, 0x8b, 0x45, 0x11];
 const TAG_END: [u8; 4] = [0x6e, 0x48, 0x54, 0xeb];
-const BARE: [Bare; 8] = [
+const BARE: [Bare; 9] = [
     ("LEGO The Hobbit", 262164, V1, 0xd19c, 2, 0x20a64, false),
     ("LEGO Jurassic World", 163860, V1, 0x260f, 2, 0x24493, true),
     ("LEGO Batman 3: Beyond Gotham", 307220, V1, 0xf7d4, 4, 0x11833, true),
     ("LEGO Star Wars: The Force Awakens", 307224, V2, 0x8dbf, 4, 0x13a47, true),
+    ("LEGO Marvel's Avengers", 307224, V1, 0x12cee, 3, 0x1371b, true),
     ("LEGO The Incredibles", 358424, V1, 0x1c35b, 2, 0x1e6df, true),
     ("LEGO DC Super-Villains", 358424, V1, 0x22cca, 2, 0x241fb, true),
     ("LEGO Marvel Super Heroes 2", 358424, V3, 0x22582, 2, 0x23a1b, true),

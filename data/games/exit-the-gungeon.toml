@@ -1,0 +1,22 @@
+name = "Exit the Gungeon"
+tab = "Progress"
+accent = [180, 70, 50]
+kind = "JSON"
+markers = ["/m_metaCurrency", "/m_numberTimesFellOffElevator"]
+subtitle = '''Slot<A to D>.save from AppData\LocalLow\Dodge Roll\Exit the Gungeon\<Steam id>. Hegemony credits, wins, deaths, chests opened and play time. Close the game first.'''
+tiles = [
+    ["Hegemony credits", "/m_metaCurrency"],
+    ["Wins", "/m_victories"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Hegemony credits", "/m_metaCurrency"],
+    ["Wins", "/m_victories"],
+    ["Deaths", "/m_deaths"],
+    ["Play time (seconds)", "/m_playtimeSeconds"],
+    ["Chests opened", "/m_numberChestsOpened"],
+    ["Hats bought", "/m_numberHatsPurchased"],
+    ["Credits spent", "/m_metaCurrencySpentAtMetaShop"],
+]

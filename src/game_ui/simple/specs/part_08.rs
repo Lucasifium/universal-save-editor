@@ -793,7 +793,7 @@ pub(super) const KIRBY_ALLIES: Spec = Spec {
             name: &["/Stage"],
             only: &[],
             cols: &[
-                ("File", "/File"), ("Open", "/Open"), ("Unlocked", "/Unlocked"), ("Cleared", "/Cleared"), ("Big Switch", "/Big Switch"),
+                ("File", "/File"), ("Opened", "/Opened"), ("Unlocked", "/Unlocked"), ("Cleared", "/Cleared"), ("Big Switch", "/Big Switch"),
                 ("Rare piece", "/Rare piece"),
             ],
             names: &[],

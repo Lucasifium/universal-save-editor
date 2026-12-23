@@ -1,0 +1,18 @@
+name = "A Knight's Quest"
+tab = "Hero"
+accent = [70, 130, 170]
+kind = "Unreal Engine save (SaveSlotData)"
+markers = ["/GameVars/Gold", "/AreaCollectablesSlimes"]
+subtitle = '''AKQ Save 1.sav (one file per slot) from %LOCALAPPDATA%\AKnightsQuest\Saved\SaveGames. Gold, health and keys. Close the game first.'''
+tiles = [
+    ["Gold", "/GameVars/Gold"],
+    ["Health", "/GameVars/CurrentHealth"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Gold", "/GameVars/Gold"],
+    ["Health", "/GameVars/CurrentHealth"],
+    ["Keys", "/GameVars/Key"],
+]

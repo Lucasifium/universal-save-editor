@@ -193,6 +193,51 @@ fn valve(text: &str) -> Option<TreeDoc> {
     (!out.leaves.is_empty() && view.values().all(Value::is_object)).then(|| out.doc(text, view, KIND, None))
 }
 
+/// The same with bare names, one thing per line (X-Morph: Defense): a name whose next line is a
+/// bracket opens a block, with the kind of thing it holds in quotes behind it, and every other
+/// line is a name with its value in quotes, or with nothing for an empty one.
+fn bare_blocks(text: &str) -> Option<TreeDoc> {
+    let mut rest = text.lines().map(str::trim).filter(|l| !l.is_empty()).peekable();
+    let mut out = Out::new(text);
+    // The blocks that are open: name, where it is, and what it holds so far.
+    let mut open: Vec<(String, String, Map<String, Value>)> = vec![];
+    let mut root = Map::new();
+    while let Some(line) = rest.next() {
+        if line == "}" {
+            let (name, _, map) = open.pop()?;
+            open.last_mut().map_or(&mut root, |b| &mut b.2).insert(name, Value::Object(map));
+            continue;
+        }
+        let ptr = open.last().map_or("", |b| b.1.as_str()).to_owned();
+        let depth = open.len();
+        let map = open.last_mut().map_or(&mut root, |b| &mut b.2);
+        let (name, value) = match line.split_once(" \"") {
+            Some((name, v)) => (name, Some(v.strip_suffix('"').filter(|v| !v.contains('"'))?)),
+            None => (line, None),
+        };
+        if name.len() > 200 || !name.starts_with(|c: char| c.is_ascii_alphabetic() || c == '_') || !name.bytes().all(|b| b.is_ascii_alphanumeric() || matches!(b, b'_' | b' ')) {
+            return None;
+        }
+        if rest.next_if_eq(&"{").is_some() {
+            if depth > 64 {
+                return None;
+            }
+            let name = unique_key(map, &value.map_or(name.to_owned(), |v| format!("{name} {v}")));
+            let at = child(&ptr, &name);
+            out.room = out.room.checked_sub(at.len())?;
+            open.push((name, at, Map::new()));
+        } else if depth == 0 {
+            return None;
+        } else if let Some(value) = value {
+            let start = value.as_ptr() as usize - text.as_ptr() as usize;
+            out.add(map, &ptr, name, value, (start, start + value.len()), true)?;
+        } else {
+            insert_unique(map, name, Value::from(""));
+        }
+    }
+    (open.is_empty() && out.leaves.len() > 2).then(|| out.doc(text, root, KIND, None))
+}
+
 /// A name in a line-by-line file: a word that starts with a letter and isn't a web address or a time.
 fn name_ok(s: &str) -> bool {
     s.len() <= 80 && s.starts_with(|c: char| c.is_alphabetic() || c == '_') && s.chars().all(|c| c.is_alphanumeric() || matches!(c, '_' | '.' | '-' | '[' | ']' | ' ')) && s.split(' ').count() <= 3
@@ -274,7 +319,7 @@ pub fn parse(text: &str) -> Option<TreeDoc> {
     if !crate::memory::text_fits(text.len(), || (text.lines().count() + text.bytes().filter(|&b| b == b'"').count() / 2) as u64) {
         return None;
     }
-    valve(text).or_else(|| lines(text))
+    valve(text).or_else(|| bare_blocks(text)).or_else(|| lines(text))
 }
 
 #[cfg(test)]
@@ -333,6 +378,19 @@ mod tests {
             "gold: 5",
         ] {
             assert!(parse(t).is_none(), "{t}");
+        }
+    }
+
+    #[test]
+    fn blocks_with_bare_names() {
+        let text = "Progress\n{\n\tDifficulty\n\treward_points \"5\"\n\tPair_String0_unsigned int0\n\t{\n\t\tint \"1\"\n\t\tint \"2\"\n\t}\n\n\tBaseReward \"WeaponUnlock\"\n\t{\n\t}\n}\n";
+        let doc = parse(text).unwrap();
+        assert_eq!(doc.view["Progress"]["reward_points"], 5);
+        assert_eq!(doc.view["Progress"]["BaseReward WeaponUnlock"], serde_json::json!({}));
+        assert_eq!(edit(text, "/Progress/reward_points", 900.into()), text.replace("\"5\"", "\"900\""));
+        assert!(!doc.editable.contains_key("/Progress/Difficulty"));
+        for bad in [text.replace("}\n}", "}"), text.replace("5\"", "5"), text.replace("Progress\n{", "Progress"), format!("{text}}}\n"), format!("{text}x \"1\"\n")] {
+            assert!(bare_blocks(&bad).is_none(), "{bad}");
         }
     }
 }

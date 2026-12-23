@@ -10,10 +10,13 @@
 //! are the bolts of a part (a list of texts such as `int(8)`, one per bolt); vectors, colours,
 //! transforms and other collections are left exactly as they were. Worked out from
 //! public My Summer Car saves.
+//!
+//! An inventory (Dead in Bermuda) is `S`, 0xFF, a u32 type hash, 0 and a u32 count, then that many
+//! names with a 32-bit number each. The numbers can be changed.
 
 use crate::tree::{f32_value, round_f32, Backend, TreeDoc};
 use serde_json::{Map, Value};
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 
 pub const KIND: &str = "Easy Save 2 file";
 
@@ -40,6 +43,36 @@ struct Entry {
     body: usize,
     end: usize,
     ty: Option<Ty>,
+}
+
+/// The names of an inventory, and where the number of each is in the file.
+fn inventory(d: &[u8], e: &Entry) -> Option<Vec<(String, usize)>> {
+    let b = d.get(..e.end)?.strip_suffix(b"{")?;
+    let mut p = e.body + 7;
+    // The four bytes after the start name the type of the values: only whole numbers are known.
+    if b.get(e.body..p)? != b"S\xFF\x1B\xC5\x31\xBC\0" {
+        return None;
+    }
+    let count = u32::from_le_bytes(b.get(p..p + 4)?.try_into().ok()?) as usize;
+    p += 4;
+    let mut out = vec![];
+    // A name and a number take at least six bytes.
+    if count == 0 || count > b.len() / 6 {
+        return None;
+    }
+    let mut seen = HashSet::new();
+    for _ in 0..count {
+        let n = read_len(b, &mut p)?;
+        let name = std::str::from_utf8(b.get(p..p.checked_add(n)?)?).ok()?;
+        p += n;
+        b.get(p..p + 4)?;
+        if n == 0 || !seen.insert(name) {
+            return None;
+        }
+        out.push((name.to_string(), p));
+        p += 4;
+    }
+    (p == b.len()).then_some(out)
 }
 
 /// A 7-bit encoded length (as .NET's BinaryWriter writes it).
@@ -159,9 +192,18 @@ fn value(d: &[u8], e: &Entry) -> Option<Value> {
 struct B {
     raw: Vec<u8>,
     entries: Vec<Entry>,
+    /// Where the numbers of inventories are. They are counted on behind the entries.
+    numbers: Vec<usize>,
 }
 
 impl B {
+    fn kind(&self, leaf: usize) -> Option<Ty> {
+        match self.entries.get(leaf) {
+            Some(e) => e.ty,
+            None => (leaf - self.entries.len() < self.numbers.len()).then_some(Ty::I32),
+        }
+    }
+
     fn encode(&self, e: &Entry, v: &Value) -> Result<Vec<u8>, String> {
         let mut body = self.raw[e.body..e.body + 5].to_vec();
         match e.ty.ok_or("This value can't be changed")? {
@@ -207,11 +249,16 @@ impl Backend for B {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut by: HashMap<usize, &Value> = HashMap::new();
         let mut parts: HashMap<usize, Vec<(usize, &Value)>> = HashMap::new();
+        let mut raw = self.raw.clone();
         for (id, v) in changes {
-            if *id < BOLT {
-                by.insert(*id, v);
-            } else {
+            if *id >= BOLT {
                 parts.entry(id % BOLT).or_default().push((id / BOLT - 1, v));
+                continue;
+            }
+            by.insert(*id, v);
+            if let Some(at) = id.checked_sub(self.entries.len()).and_then(|i| self.numbers.get(i)) {
+                let n = v.as_i64().and_then(|n| i32::try_from(n).ok()).ok_or("Must be a whole number")?;
+                raw[*at..*at + 4].copy_from_slice(&n.to_le_bytes());
             }
         }
         let mut out = Vec::with_capacity(self.raw.len());
@@ -219,13 +266,13 @@ impl Backend for B {
             match (by.get(&i), parts.get(&i)) {
                 (Some(v), _) => out.extend(self.encode(e, v)?),
                 (_, Some(c)) => out.extend(self.encode_bolts(e, c)?),
-                _ => out.extend_from_slice(&self.raw[e.start..e.end]),
+                _ => out.extend_from_slice(&raw[e.start..e.end]),
             }
         }
         Ok(out)
     }
     fn normalize(&self, leaf: usize, v: Value) -> Value {
-        match self.entries.get(leaf).and_then(|e| e.ty) {
+        match self.kind(leaf) {
             Some(Ty::F32) => round_f32(v),
             _ => v,
         }
@@ -234,7 +281,7 @@ impl Backend for B {
         if leaf >= BOLT {
             return if v.as_i64().is_some_and(|n| (0..=TIGHT).contains(&n)) { Ok(()) } else { Err("Must be a whole number from 0 to 8".into()) };
         }
-        match self.entries.get(leaf).and_then(|e| e.ty) {
+        match self.kind(leaf) {
             Some(Ty::F32) if v.as_f64().is_some_and(f64::is_finite) => Ok(()),
             Some(Ty::I32) if v.as_i64().is_some_and(|n| i32::try_from(n).is_ok()) => Ok(()),
             Some(Ty::Bool) if v.is_boolean() => Ok(()),
@@ -254,7 +301,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let entries = entries(d)?;
     (entries.len() < BOLT && entries.iter().any(|e| e.ty.is_some())).then_some(())?;
     let mut root = Map::new();
-    let mut edit = HashMap::new();
+    let (mut edit, mut numbers) = (HashMap::new(), vec![]);
     for (i, e) in entries.iter().enumerate() {
         if root.contains_key(&e.tag) {
             continue;
@@ -270,12 +317,24 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
                 }
                 root.insert(e.tag.clone(), v);
             }
+            None if inventory(d, e).is_some() => {
+                let mut items = Map::new();
+                for (name, at) in inventory(d, e)? {
+                    let n = i32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?);
+                    let path = format!("/{}/{}", crate::json_view::pointer_escape(&e.tag), crate::json_view::pointer_escape(&name));
+                    edit.insert(path, entries.len() + numbers.len());
+                    numbers.push(at);
+                    items.insert(name, n.into());
+                }
+                root.insert(e.tag.clone(), items.into());
+            }
             None => {
                 root.insert(e.tag.clone(), Value::String(format!("({} bytes, kept as it is)", e.end - e.body)));
             }
         }
     }
-    Some(TreeDoc::new(Value::Object(root), edit, KIND, Box::new(B { raw: d.to_vec(), entries })))
+    (entries.len() + numbers.len() < BOLT).then_some(())?;
+    Some(TreeDoc::new(Value::Object(root), edit, KIND, Box::new(B { raw: d.to_vec(), entries, numbers })))
 }
 
 #[cfg(test)]
@@ -320,5 +379,27 @@ mod tests {
         assert_eq!(back.view["floppy1in"], true);
         assert_eq!(back.view["Slot1Cash"], 5310);
         assert!(out.ends_with(&entry("Wheel", &[0xFF, 1, 2, 3, 4, 9, 9, 9, b'{'])));
+    }
+
+    #[test]
+    fn inventories_can_be_changed() {
+        let items = b"S\xFF\x1B\xC5\x31\xBC\0\x02\0\0\0\x04Wood\x05\0\0\0\x04Rope\x07\0\0\0{";
+        let mut d = entry("Day", &single(INT, &3i32.to_le_bytes()));
+        d.extend(entry("Inventory", items));
+        d.extend(entry("Text", &single(STRING, b"\x02ok")));
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view["Inventory"], serde_json::json!({"Wood": 5, "Rope": 7}));
+        doc.set("/Inventory/Rope", Value::from(300)).unwrap();
+        doc.set("/Text", Value::from("longer")).unwrap();
+        assert!(doc.set("/Inventory/Wood", Value::from(1u64 << 40)).is_err());
+        let back = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(back.view["Inventory"], serde_json::json!({"Wood": 5, "Rope": 300}));
+        assert_eq!(back.view["Text"], "longer");
+        for i in 0..d.len() {
+            let mut bad = d.clone();
+            bad[i] ^= 0x55;
+            let _ = parse(&bad);
+            let _ = parse(&d[..i]);
+        }
     }
 }

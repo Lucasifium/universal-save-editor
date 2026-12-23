@@ -1,0 +1,19 @@
+name = "Alien Market Simulator"
+tab = "Shop"
+accent = [90, 160, 90]
+kind = "Easy Save 3 data"
+markers = ["/b96005c7-7ac4-41b6-8efe-eba6fcfd1c23/value/=?components~10~1__type=GameManager,Assembly-CSharp/components/0/Cash", "/b96005c7-7ac4-41b6-8efe-eba6fcfd1c23/value/=?components~10~1__type=GameManager,Assembly-CSharp/components/0/DayCount"]
+subtitle = '''SaveFile.save from AppData\LocalLow\Silly Sloth Studios\Alien Market Simulator. Money, day, level and experience. Close the game first.'''
+tiles = [
+    ["Money", "/b96005c7-7ac4-41b6-8efe-eba6fcfd1c23/value/=?components~10~1__type=GameManager,Assembly-CSharp/components/0/Cash"],
+    ["Day", "/b96005c7-7ac4-41b6-8efe-eba6fcfd1c23/value/=?components~10~1__type=GameManager,Assembly-CSharp/components/0/DayCount"],
+]
+
+[[sections]]
+title = "Shop"
+rows = [
+    ["Money", "/b96005c7-7ac4-41b6-8efe-eba6fcfd1c23/value/=?components~10~1__type=GameManager,Assembly-CSharp/components/0/Cash"],
+    ["Day", "/b96005c7-7ac4-41b6-8efe-eba6fcfd1c23/value/=?components~10~1__type=GameManager,Assembly-CSharp/components/0/DayCount"],
+    ["Level", "/b96005c7-7ac4-41b6-8efe-eba6fcfd1c23/value/=?components~10~1__type=GameManager,Assembly-CSharp/components/0/currentLevel"],
+    ["Experience", "/b96005c7-7ac4-41b6-8efe-eba6fcfd1c23/value/=?components~10~1__type=GameManager,Assembly-CSharp/components/0/currentScore"],
+]

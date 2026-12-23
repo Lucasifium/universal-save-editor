@@ -611,6 +611,40 @@
 - Mars: War Logs: new screen for serum, experience, ammunition, potions and crafting parts.
 - Bound by Flame: new screen for gold, experience, potions, ammunition and crafting parts.
 - The Technomancer: new screen for serum, experience of the hero and the companions, potions and crafting parts.
+- 20 Minutes Till Dawn: new screen for souls and the darkness level unlocked.
+- A Knight's Quest: new screen for gold, health and keys.
+- Alien Market Simulator: new screen for money, day, level and experience.
+- Autobahn Police Simulator: new screen for experience, level and kilometres driven.
+- Bad North: new screen for coins, the turn, and the upgrades of each commander.
+- Blackguards 2: new screen for the money of the party.
+- Bus Flipper: Renovator Simulator: new screen for money, level and experience.
+- Crying Suns: new screen for scrap, Neo-N and commandos of the current run.
+- Dark Deity: new screen for gold, and the level, experience and health of every character.
+- Dead in Bermuda: new screen for water, the fire, the day and everything in the inventory.
+- Deep Sky Derelicts: new screen for credits, energy, and the experience, health and ability points of the crew.
+- Duke of Alpha Centauri: new screen for experience, hull, shield and weapon damage.
+- Endless Space: new screen for the Dust in the treasury.
+- Earthlock: new screen for money and the level of everyone in the party.
+- Exit the Gungeon: new screen for Hegemony credits, wins, deaths, chests opened and play time.
+- Fashion Police Squad: new screen to open and complete levels, with the best time of each.
+- Guild of Dungeoneering: new screen for glory and the record of every hero.
+- Halcyon 6: Starbase Commander: new screen for crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships.
+- Kao the Kangaroo: new screen for diamonds.
+- LEGO Marvel's Avengers: the stud wallet.
+- Lost Castle: new screen for souls, level and runs of every save slot.
+- Of Ash and Steel: new screen for level, experience, and how fast you get hungry, thirsty and tired.
+- Party Hard 2: new screen for upgrade points, and which levels are completed.
+- Rally Mechanic Simulator: new screen for money, level, experience and fame.
+- Redeemer: new screen for tablets, manuscripts and the level of every weapon and style.
+- Runbow: new screen for the medals of the adventure and of the space adventure.
+- Sunless Sea: new screen for Echoes, fuel, supplies, crew, hull, terror and the captain's five stats.
+- Tharsis: new screen for supplies, hull and research, and the health, dice and stress of the crew.
+- The Hong Kong Massacre: new screen for points, unlocked levels and the upgrades of all four weapons.
+- Stirring Abyss: new screen for marrow, clues and supplies, and the level, health, sanity and attributes of every diver.
+- X-Morph: Defense: new screen for upgrade points, skill points, finished missions, and the weapons and towers you have.
+- Command & Conquer: Red Alert 2: new screen for credits of every side.
+- Costume Quest: new screen for candy, experience, battle stamps, costume patterns and costume pieces.
+- Costume Quest 2: new screen for candy, experience, costume patterns, pieces and upgrades.
 - Final Fantasy (NES), Phantasy Star, Super Mario Kart, Super Punch-Out!!, Yoshi's Story, Pokémon Snap and Sonic Rush: new screens for emulator saves.
 - Sonic Adventure 2: the main save now opens too, with lives, rings, story progress, upgrades and the rank, score, time and rings of every mission. Chao can also change type, looks, animal parts, medals and lessons. The GameCube version's saves work as well.
 - Solatorobo: Red the Hunter and Muramasa: The Demon Blade: new screens for emulator saves.
@@ -620,7 +654,7 @@
 - Nintendo 64 Controller Pak saves from a DexDrive (`.n64`) open too.
 - A Nintendo 64 Controller Pak that holds saves of several games lists all of them, and the cartridge saves a DexDrive keeps on it open too.
 - Pokémon Mystery Dungeon: Red and Blue Rescue Team, Explorers of Time, Darkness and Sky: new screens for emulator saves, with money, every Pokémon that joined, their moves, the bag and the storage.
-- PlayStation memory cards from a DexDrive (`.gme`) that were cut after the last save open too.
+- PlayStation memory cards from a DexDrive (`.gme`) that were cut after the last save, or whose header is damaged, open too.
 - 3D Dot Game Heroes: new screen for PlayStation 3 saves, with gold, life, magic, potions, tools, every sword and the bestiary.
 - Theatrhythm Final Fantasy: Curtain Call: new screen for 3DS saves, with Rhythmia, every character, items, scrolls and CollectaCards.
 - Outer Wilds: fill the ship log by place, and learn the signals of the signalscope.
@@ -640,6 +674,10 @@
 - LEGO Star Wars: The Complete Saga: minikits, red bricks, True Jedi, characters, extras, bounty hunter missions and bonus levels.
 - Dragon Ball Xenoverse 2: items, capsules, Super Souls, clothes and skills by name.
 - X4: Foundations: faction standing, the pilot's inventory and crew skills. Late-game saves open faster.
+- Cryptark: new screen for money, wave, total revenue, kills and deaths.
+- Ghostrunner 2: new screen for data, shards, and the best and last deaths and times of every level.
+- Hell is Other Demons: new screen for gems, kills and equipment load.
+- Jitsu Squad: new screen for level, health and SP level, scrolls, lives and score of every character.
 - Final Fantasy XII: saves from the PlayStation 2 now open, both the first release and the International Zodiac Job System one, with the same gear, licenses, gambits and item lists as on PC.
 - Final Fantasy X-2: PlayStation 2 saves now open with gil, items, dresspheres, garment grids and the party's stats and abilities.
 - Persona 4: PlayStation 2 saves now open with yen, social stats, Social Links, Personas, the compendium, items and the party's levels, stats and skills.

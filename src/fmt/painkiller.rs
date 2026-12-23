@@ -26,7 +26,7 @@ const PLAYER: &str = "\no._Class = \"CPlayer\"";
 
 const AMMO: [(&str, &str, i64); 7] = [
     ("Shotgun", "Shotgun", 100),
-    ("Freezer", "IceBullets", 100),
+    (tx("Freezer ammo"), "IceBullets", 100),
     (tx("Stakes"), "Stakes", 100),
     (tx("Grenades and rockets"), "Grenades", 100),
     (tx("Chaingun rounds"), "MiniGun", 500),

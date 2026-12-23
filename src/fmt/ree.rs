@@ -502,9 +502,9 @@ fn limit_mhstories3(doc: &mut TreeDoc) {
             let (Some(items), Some(monsties)) = (rider.pointer("/_ItemParam/_ItemBox").and_then(Value::as_array), rider.pointer("/_OtomonParam/_OtomonBox").and_then(Value::as_array)) else { continue };
             let at = format!("/{}/{}", esc(outer), esc(key));
             let each = |n: usize, list: &str, field: &str| -> Vec<String> { (0..n).map(|i| format!("{at}{list}/{i}{field}")).collect() };
-            let mut experience = each(monsties.len(), "/_OtomonParam/_OtomonBox", "/NowExp");
-            experience.push(format!("{at}/_PlayerParam/NowExp"));
-            held.push((experience, 0, 10_400_000));
+            // Some Monsties take a tenth more than the rider to reach level 99.
+            held.push((each(monsties.len(), "/_OtomonParam/_OtomonBox", "/NowExp"), 0, 11_440_000));
+            held.push((vec![format!("{at}/_PlayerParam/NowExp")], 0, 10_400_000));
             held.push((each(monsties.len(), "/_OtomonParam/_OtomonBox", "/FriendShip"), 0, 9999));
             held.push((each(3, "/_ShopParam/TradeRankPoints", ""), 0, 9_999_999));
             held.push((each(items.len(), "/_ItemParam/_ItemBox", "/Num"), 0, 999));

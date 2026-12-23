@@ -7,6 +7,7 @@ use crate::i18n::tr;
 pub fn all() -> Vec<&'static str> {
     vec![
         tr("Weapon"),
+        tr("Rack"),
         tr("Talent"),
         tr("Spell"),
         tr("First trait"),
@@ -378,6 +379,8 @@ pub fn all() -> Vec<&'static str> {
         tr("Chaos spells available"),
         tr("Outfits unlocked"),
         tr("Hope"),
+        tr("Tower"),
+        tr("Defensive"),
         tr("Patience"),
         tr("Grit"),
         tr("Pink"),

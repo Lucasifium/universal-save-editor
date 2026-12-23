@@ -132,9 +132,6 @@ Sonic's ability
 Story finished
 = Historia terminada
 
-Studs in LEGO Star Wars (2005), Batman and Indiana Jones.
-= Monedas en LEGO Star Wars (2005), Batman e Indiana Jones.
-
 Super Attacks
 = Superataques
 
@@ -1607,6 +1604,403 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 
 Search the drives again
 = Buscar de nuevo en las unidades
+
+# data/games, indies 22
+
+<captain>.json from AppData\\LocalLow\\Failbetter Games\\Sunless Sea\\saves. Echoes, fuel, supplies, crew, hull, terror and the captain's five stats. Close the game first.
+= <captain>.json de AppData\LocalLow\Failbetter Games\Sunless Sea\saves. Echoes, combustible, suministros, tripulación, casco, terror y los cinco atributos del capitán. Cierra primero el juego.
+
+<name>.binary from Documents\\My Games\\Stirring Abyss. Marrow, clues and supplies, and the level, health, sanity and attributes of every diver. Close the game first.
+= <name>.binary de Documents\My Games\Stirring Abyss. Médula, pistas y suministros, y el nivel, la salud, la cordura y los atributos de cada buzo. Cierra primero el juego.
+
+Battle stamps
+= Sellos de batalla
+
+CQ_save_0 from %LOCALAPPDATA%\\Doublefine\\CostumeQuest. Candy, experience, battle stamps, costume patterns and costume pieces. Close the game first.
+= CQ_save_0 de %LOCALAPPDATA%\Doublefine\CostumeQuest. Caramelos, experiencia, sellos de batalla, patrones y piezas de disfraz. Cierra primero el juego.
+
+Campaign-<number>.sav from <game folder>\\Content\\SavedGames. Money, wave, total revenue, kills and deaths. Close the game first.
+= Campaign-<number>.sav de <game folder>\Content\SavedGames. Dinero, oleada, ingresos totales, bajas y muertes. Cierra primero el juego.
+
+Clues
+= Pistas
+
+Costume patterns
+= Patrones de disfraz
+
+Costume upgrades
+= Mejoras de disfraz
+
+Data
+= Datos
+
+Dice
+= Dados
+
+Divers
+= Buzos
+
+Echoes
+= Echoes
+
+Equipment load
+= Carga de equipo
+
+Extra ammo
+= Munición adicional
+
+Game screen: Echoes, fuel, supplies, crew, hull, terror and the captain's five stats
+= Pantalla del juego: Echoes, combustible, suministros, tripulación, casco, terror y los cinco atributos del capitán
+
+Game screen: candy, experience, battle stamps, costume patterns and costume pieces
+= Pantalla del juego: caramelos, experiencia, sellos de batalla, patrones y piezas de disfraz
+
+Game screen: candy, experience, costume patterns, pieces and upgrades
+= Pantalla del juego: caramelos, experiencia, y patrones, piezas y mejoras de disfraz
+
+Game screen: data, shards, and the best and last deaths and times of every level
+= Pantalla del juego: datos, fragmentos y las mejores y últimas muertes y tiempos de cada nivel
+
+Game screen: gems, kills and equipment load
+= Pantalla del juego: gemas, bajas y carga de equipo
+
+Game screen: level, health and SP level, scrolls, lives and score of every character
+= Pantalla del juego: nivel, nivel de salud y de SP, pergaminos, vidas y puntuación de cada personaje
+
+Game screen: marrow, clues and supplies, and the level, health, sanity and attributes of every diver
+= Pantalla del juego: médula, pistas y suministros, y el nivel, la salud, la cordura y los atributos de cada buzo
+
+Game screen: money, wave, total revenue, kills and deaths
+= Pantalla del juego: dinero, oleada, ingresos totales, bajas y muertes
+
+Game screen: points, unlocked levels and the upgrades of all four weapons
+= Pantalla del juego: puntos, niveles desbloqueados y las mejoras de las cuatro armas
+
+Game screen: supplies, hull and research, and the health, dice and stress of the crew
+= Pantalla del juego: suministros, casco e investigación, y la salud, los dados y el estrés de la tripulación
+
+Game screen: upgrade points, skill points, finished missions, and the weapons and towers you have
+= Pantalla del juego: puntos de mejora, puntos de habilidad, misiones terminadas y las armas y torres que tienes
+
+Ghostrunner2.sav from %LOCALAPPDATA%\\Ghostrunner2\\Saved\\SaveGames. Data, shards, and the best and last deaths and times of every level. Close the game first.
+= Ghostrunner2.sav de %LOCALAPPDATA%\Ghostrunner2\Saved\SaveGames. Datos, fragmentos y las mejores y últimas muertes y tiempos de cada nivel. Cierra primero el juego.
+
+Last deaths
+= Últimas muertes
+
+Last time
+= Último tiempo
+
+Marrow
+= Médula
+
+Maximum dice
+= Dados máximos
+
+Mirrors
+= Espejos
+
+Pages
+= Páginas
+
+SP level
+= Nivel de SP
+
+Save0 from Steam\\steamapps\\common\\Hell is other demons\\Saves. Gems, kills and equipment load. Close the game first.
+= Save0 de Steam\steamapps\common\Hell is other demons\Saves. Gemas, bajas y carga de equipo. Cierra primero el juego.
+
+Steam\\steamapps\\common\\Hell is other demons\\Saves
+= Steam\steamapps\common\Hell is other demons\Saves
+
+Stomp kills
+= Bajas por pisotón
+
+Submarine
+= Submarino
+
+Terror
+= Terror
+
+Total gems
+= Gemas totales
+
+Total revenue
+= Ingresos totales
+
+Unlimited ammo
+= Munición ilimitada
+
+Veils
+= Velos
+
+auto.sav from %APPDATA%\\Doublefine\\CostumeQuest2. Candy, experience, costume patterns, pieces and upgrades. Close the game first.
+= auto.sav de %APPDATA%\Doublefine\CostumeQuest2. Caramelos, experiencia, y patrones, piezas y mejoras de disfraz. Cierra primero el juego.
+
+main_story from Documents\\X-Morph Defense\\playerinfo. Upgrade points, skill points, finished missions, and the weapons and towers you have. Close the game first.
+= main_story de Documents\X-Morph Defense\playerinfo. Puntos de mejora, puntos de habilidad, misiones terminadas y las armas y torres que tienes. Cierra primero el juego.
+
+playerSave.thkm from AppData\\LocalLow\\VRESKI\\The Hong Kong Massacre. Points, unlocked levels and the upgrades of all four weapons. Close the game first.
+= playerSave.thkm de AppData\LocalLow\VRESKI\The Hong Kong Massacre. Puntos, niveles desbloqueados y las mejoras de las cuatro armas. Cierra primero el juego.
+
+save.dat from %LOCALAPPDATA%\\Jitsu_Squad. Level, health and SP level, scrolls, lives and score of every character. Close the game first.
+= save.dat de %LOCALAPPDATA%\Jitsu_Squad. Nivel, nivel de salud y de SP, pergaminos, vidas y puntuación de cada personaje. Cierra primero el juego.
+
+savedata.sav from Steam\\userdata\\<account>\\323060\\remote. Supplies, hull and research, and the health, dice and stress of the crew. Close the game first.
+= savedata.sav de Steam\userdata\<account>\323060\remote. Suministros, casco e investigación, y la salud, los dados y el estrés de la tripulación. Cierra primero el juego.
+
+# data/games, indies 21
+
+<name>.bin from Documents\\Endless Space\\Save. The Dust in the treasury. Close the game first.
+= <name>.bin de Documents\Endless Space\Save. El Dust del tesoro. Cierra primero el juego.
+
+<name>.json (one file per save) from AppData\\LocalLow\\Play2ChillSA\\RallyMechanicSimulator\\Saves. Money, level, experience and fame. Close the game first.
+= <name>.json (un archivo por partida) de AppData\LocalLow\Play2ChillSA\RallyMechanicSimulator\Saves. Dinero, nivel, experiencia y fama. Cierra primero el juego.
+
+<name>.lua (one file per save, named after it) from AppData\\LocalLow\\MASSDMG\\Halcyon6LSE. Crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships. Close the game first.
+= <name>.lua (un archivo por partida guardada, con su nombre) de AppData\LocalLow\MASSDMG\Halcyon6LSE. Tripulación, materiales, combustible, materia oscura y drones, y la experiencia y los puntos de habilidad de oficiales y naves. Cierra primero el juego.
+
+<name>.sav (one file per save, named after it) from %LOCALAPPDATA%\\Daedalic Entertainment GmbH\\Blackguards 2\\<number>\\Save. The money of the party. Close the game first.
+= <name>.sav (un archivo por partida guardada, con su nombre) de %LOCALAPPDATA%\Daedalic Entertainment GmbH\Blackguards 2\<number>\Save. El dinero del grupo. Cierra primero el juego.
+
+AKQ Save 1.sav (one file per slot) from %LOCALAPPDATA%\\AKnightsQuest\\Saved\\SaveGames. Gold, health and keys. Close the game first.
+= AKQ Save 1.sav (un archivo por ranura) de %LOCALAPPDATA%\AKnightsQuest\Saved\SaveGames. Oro, salud y llaves. Cierra primero el juego.
+
+AppData\\LocalLow\\Duke of alpha centauri\\Duke of alpha centauri
+= AppData\\LocalLow\\Duke of alpha centauri\\Duke of alpha centauri
+
+Best time (seconds)
+= Mejor tiempo (segundos)
+
+Commandos
+= Comandos
+
+Corruption points
+= Puntos de corrupción
+
+Dark matter
+= Materia oscura
+
+Darkness unlocked
+= Oscuridad desbloqueada
+
+Drones
+= Drones
+
+Drug points
+= Puntos de drogas
+
+Dungeon runs
+= Incursiones en mazmorras
+
+Earthlock_Save_<time>.efom from AppData\\LocalLow\\Snowcastle Games\\Earthlock. Money and the level of everyone in the party. Close the game first.
+= Earthlock_Save_<time>.efom de AppData\LocalLow\Snowcastle Games\Earthlock. Dinero y el nivel de todos los miembros del grupo. Cierra primero el juego.
+
+Experience multiplier
+= Multiplicador de experiencia
+
+Fights won
+= Combates ganados
+
+Fists
+= Puños
+
+Game screen: Hegemony credits, wins, deaths, chests opened and play time
+= Pantalla del juego: créditos de la Hegemonía, victorias, muertes, cofres abiertos y tiempo de juego
+
+Game screen: coins, the turn, and the upgrades of each commander
+= Pantalla del juego: monedas, el turno y las mejoras de cada comandante
+
+Game screen: credits, energy, and the experience, health and ability points of the crew
+= Pantalla del juego: créditos, energía y la experiencia, la salud y los puntos de habilidad de la tripulación
+
+Game screen: crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships
+= Pantalla del juego: tripulación, materiales, combustible, materia oscura y drones, y la experiencia y los puntos de habilidad de oficiales y naves
+
+Game screen: diamonds
+= Pantalla del juego: diamantes
+
+Game screen: experience, hull, shield and weapon damage
+= Pantalla del juego: experiencia, casco, escudo y daño de las armas
+
+Game screen: experience, level and kilometres driven
+= Pantalla del juego: experiencia, nivel y kilómetros recorridos
+
+Game screen: glory, and what each hero has done
+= Pantalla del juego: gloria y lo que ha hecho cada héroe
+
+Game screen: gold, and the level, experience and health of every character
+= Pantalla del juego: oro y el nivel, la experiencia y la salud de cada personaje
+
+Game screen: gold, health and keys
+= Pantalla del juego: oro, salud y llaves
+
+Game screen: level, experience, and how fast you get hungry, thirsty and tired
+= Pantalla del juego: nivel, experiencia y la rapidez con la que te entran hambre, sed y sueño
+
+Game screen: money and the level of everyone in the party
+= Pantalla del juego: dinero y el nivel de todos los miembros del grupo
+
+Game screen: money, day, level and experience
+= Pantalla del juego: dinero, día, nivel y experiencia
+
+Game screen: money, level and experience
+= Pantalla del juego: dinero, nivel y experiencia
+
+Game screen: money, level, experience and fame
+= Pantalla del juego: dinero, nivel, experiencia y fama
+
+Game screen: scrap, Neo-N and commandos of the current run
+= Pantalla del juego: chatarra, Neo-N y comandos de la partida actual
+
+Game screen: souls and the darkness level unlocked
+= Pantalla del juego: almas y el nivel de oscuridad desbloqueado
+
+Game screen: souls, level and runs of every save slot
+= Pantalla del juego: almas, nivel y partidas de cada ranura
+
+Game screen: tablets, manuscripts and the level of every weapon and style
+= Pantalla del juego: tablillas, manuscritos y el nivel de cada arma y estilo
+
+Game screen: the Dust in the treasury
+= Pantalla del juego: el Dust del tesoro
+
+Game screen: the medals of the adventure and of the space adventure
+= Pantalla del juego: las medallas de la aventura y de la aventura espacial
+
+Game screen: the money of the party
+= Pantalla del juego: el dinero del grupo
+
+Game screen: upgrade points, and which levels are completed
+= Pantalla del juego: puntos de mejora y qué niveles están completados
+
+Game screen: water, the fire, the day and everything in the inventory
+= Pantalla del juego: agua, el fuego, el día y todo el inventario
+
+Game screen: which levels are open and completed, and the best time of each
+= Pantalla del juego: qué niveles están abiertos y completados, y el mejor tiempo de cada uno
+
+Glory earned
+= Gloria ganada
+
+Hats bought
+= Sombreros comprados
+
+Hull repair rate
+= Reparación del casco
+
+Kao_Save.sav from %LOCALAPPDATA%\\KaoDRMFree\\Saved\\SaveGames. Diamonds. Close the game first.
+= Kao_Save.sav de %LOCALAPPDATA%\KaoDRMFree\Saved\SaveGames. Diamantes. Cierra primero el juego.
+
+Kicks
+= Patadas
+
+Kilometres driven
+= Kilómetros recorridos
+
+Laser bolt damage
+= Daño del rayo láser
+
+Laser damage
+= Daño del láser
+
+Manuscripts
+= Manuscritos
+
+Maximum hull
+= Casco máximo
+
+Maximum shield
+= Escudo máximo
+
+Monk
+= Monje
+
+Mothership
+= Nave nodriza
+
+Mystic points
+= Puntos místicos
+
+Neo-N
+= Neo-N
+
+Plane uses left
+= Usos restantes del avión
+
+Plasma damage
+= Daño del plasma
+
+Plasma weapons
+= Armas de plasma
+
+Player.sav from %LOCALAPPDATA%\\ofAshAndSteel\\Saved\\SaveGames\\Slot_<N>. Level, experience, and how fast you get hungry, thirsty and tired. Close the game first.
+= Player.sav de %LOCALAPPDATA%\ofAshAndSteel\Saved\SaveGames\Slot_<N>. Nivel, experiencia y la rapidez con la que te entran hambre, sed y sueño. Cierra primero el juego.
+
+PlayerUpgrades.json from AppData\\LocalLow\\Duke of alpha centauri\\Duke of alpha centauri. Experience, hull, shield and weapon damage. Close the game first.
+= PlayerUpgrades.json de AppData\LocalLow\Duke of alpha centauri\Duke of alpha centauri. Experiencia, casco, escudo y daño de las armas. Cierra primero el juego.
+
+Save<N>.ini (one file per slot) from %LOCALAPPDATA%\\Dark_Deity. Gold, and the level, experience and health of every character. Close the game first.
+= Save<N>.ini (un archivo por ranura) de %LOCALAPPDATA%\Dark_Deity. Oro y el nivel, la experiencia y la salud de cada personaje. Cierra primero el juego.
+
+SaveFile.save from AppData\\LocalLow\\Silly Sloth Studios\\Alien Market Simulator. Money, day, level and experience. Close the game first.
+= SaveFile.save de AppData\LocalLow\Silly Sloth Studios\Alien Market Simulator. Dinero, día, nivel y experiencia. Cierra primero el juego.
+
+SaveGame<N>.sav (one file per slot) from %LOCALAPPDATA%\\BusFlipperGame\\Saved\\SaveGames. Money, level and experience. Close the game first.
+= SaveGame<N>.sav (un archivo por ranura) de %LOCALAPPDATA%\BusFlipperGame\Saved\SaveGames. Dinero, nivel y experiencia. Cierra primero el juego.
+
+SaveInBermuda.sib (one file per profile) from AppData\\LocalLow\\CCCP\\Dead In Bermuda\\Profile<N>. Water, the fire, the day and everything in the inventory. Close the game first.
+= SaveInBermuda.sib (un archivo por perfil) de AppData\LocalLow\CCCP\Dead In Bermuda\Profile<N>. Agua, el fuego, el día y todo el inventario. Cierra primero el juego.
+
+Save_<N>.json (one file per slot) from AppData\\LocalLow\\Mopeful Games\\Fashion Police Squad. Which levels are open and completed, and the best time of each. Close the game first.
+= Save_<N>.json (un archivo por ranura) de AppData\LocalLow\Mopeful Games\Fashion Police Squad. Qué niveles están abiertos y completados, y el mejor tiempo de cada uno. Cierra primero el juego.
+
+SavedGame_<N>.sav (one file per slot) from AppData\\LocalLow\\Snowhound\\Deep Sky Derelicts. Credits, energy, and the experience, health and ability points of the crew. Close the game first.
+= SavedGame_<N>.sav (un archivo por ranura) de AppData\LocalLow\Snowhound\Deep Sky Derelicts. Créditos, energía y la experiencia, la salud y los puntos de habilidad de la tripulación. Cierra primero el juego.
+
+Shield recharge rate
+= Recarga del escudo
+
+Slot<A to D>.save from AppData\\LocalLow\\Dodge Roll\\Exit the Gungeon\\<Steam id>. Hegemony credits, wins, deaths, chests opened and play time. Close the game first.
+= Slot<A to D>.save de AppData\LocalLow\Dodge Roll\Exit the Gungeon\<Steam id>. Créditos de la Hegemonía, victorias, muertes, cofres abiertos y tiempo de juego. Cierra primero el juego.
+
+Space medals
+= Medallas espaciales
+
+Stealth points
+= Puntos de sigilo
+
+Tiredness rate
+= Ritmo del cansancio
+
+Upgrade tablets
+= Tablillas de mejora
+
+UpgradesSaveFile.sav from %LOCALAPPDATA%\\Redeemer\\Saved\\SaveGames\\<number>. Tablets, manuscripts and the level of every weapon and style. Close the game first.
+= UpgradesSaveFile.sav de %LOCALAPPDATA%\Redeemer\Saved\SaveGames\<number>. Tablillas, manuscritos y el nivel de cada arma y estilo. Cierra primero el juego.
+
+campaign - 0 (one file per slot) from AppData\\LocalLow\\Plausible Concept\\Bad North\\Saves. Coins, the turn, and the upgrades of each commander. Close the game first.
+= campaign - 0 (un archivo por ranura) de AppData\LocalLow\Plausible Concept\Bad North\Saves. Monedas, el turno y las mejoras de cada comandante. Cierra primero el juego.
+
+game_save.sav from AppData\\LocalLow\\Hunter Studio\\Lost_Castle\\<number>. Souls, level and runs of every save slot. Close the game first.
+= game_save.sav de AppData\LocalLow\Hunter Studio\Lost_Castle\<number>. Almas, nivel y partidas de cada ranura. Cierra primero el juego.
+
+gamedata.json from AppData\\LocalLow\\Flanne\\MinutesTillDawn. Souls and the darkness level unlocked. Close the game first.
+= gamedata.json de AppData\LocalLow\Flanne\MinutesTillDawn. Almas y el nivel de oscuridad desbloqueado. Cierra primero el juego.
+
+profiles.bin from Steam\\userdata\\<account>\\348510\\remote. Experience, level and kilometres driven. Close the game first.
+= profiles.bin de Steam\userdata\<account>\348510\remote. Experiencia, nivel y kilómetros recorridos. Cierra primero el juego.
+
+runb.bow from AppData\\LocalLow\\13AM Games\\RUNBOW. The medals of the adventure and of the space adventure. Close the game first.
+= runb.bow de AppData\LocalLow\13AM Games\RUNBOW. Las medallas de la aventura y de la aventura espacial. Cierra primero el juego.
+
+runstate_data (one folder per slot) from AppData\\LocalLow\\Alt Shift\\Crying Suns\\saves\\save<N>. Scrap, Neo-N and commandos of the current run. Close the game first.
+= runstate_data (una carpeta por partida) de AppData\LocalLow\Alt Shift\Crying Suns\saves\save<N>. Chatarra, Neo-N y comandos de la partida actual. Cierra primero el juego.
+
+savegameSlot<N>.data (one file per slot) from AppData\\LocalLow\\PinoklGames\\PartyHard2\\savegame. Upgrade points, and which levels are completed. Close the game first.
+= savegameSlot<N>.data (un archivo por ranura) de AppData\LocalLow\PinoklGames\PartyHard2\savegame. Puntos de mejora y qué niveles están completados. Cierra primero el juego.
+
+slot<N>.sav from %APPDATA%\\dungeoneering\\Local Store. Glory, and what each hero has done. Close the game first.
+= slot<N>.sav de %APPDATA%\dungeoneering\Local Store. Gloria y lo que ha hecho cada héroe. Cierra primero el juego.
 
 # data/games, indies 20
 
@@ -21211,6 +21605,9 @@ Studied
 
 Studs
 = Studs
+
+The studs in this save.
+= Los studs de esta partida.
 
 Stuns
 = Aturdimientos
@@ -56985,8 +57382,8 @@ Creativity
 Aspiration score
 = Puntos de aspiración
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= El archivo .sav con el nombre del nivel, de la carpeta de una partida. Salud, armadura y munición. Cierra el juego antes.
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= El archivo .sav del nivel en el que estás, de la carpeta de una partida. Salud, armadura y munición. Cierra el juego antes.
 
 10mm bullets
 = Balas de 10 mm
@@ -59271,8 +59668,8 @@ User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health,
 Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
 = Pantalla del juego: saber, la salud, la concentración y los puntos de acción del grupo, y el oro, la experiencia y los objetos de cada uno
 
-Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
-= Macro de AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Créditos, qué personajes y armas están desbloqueados, equipamientos, prestigio y fichas. Cierra primero el juego.
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Marco, Eri and Fio are there from the start and show as Off. Close the game first.
+= Macro de AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Créditos, qué personajes y armas están desbloqueados, equipamientos, prestigio y fichas. Marco, Eri y Fio están desde el principio y aparecen como «Desactivadas». Cierra primero el juego.
 
 Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
 = Pantalla del juego: créditos, qué personajes y armas están desbloqueados, equipamientos, prestigio y fichas
@@ -62249,3 +62646,120 @@ Lisa
 
 Lumber
 = Madera
+
+Opened
+= Abierto
+
+Freezer ammo
+= Munición del arma congelante
+
+Rack
+= Estantería
+
+Immune
+= Inmune
+
+Fists
+= Puños
+
+Thrown
+= Arrojadizas
+
+Camera
+= Cámara
+
+Gift
+= Regalo
+
+Detonator
+= Detonador
+
+Changes on its own
+= Cambia solo
+
+All done
+= Todas completadas
+
+Sunny
+= Soleado
+
+Cloudy
+= Nublado
+
+Rainy
+= Lluvioso
+
+Foggy
+= Con niebla
+
+Extra sunny
+= Muy soleado
+
+Hurricane
+= Huracán
+
+Extra sunny (Los Santos)
+= Muy soleado (Los Santos)
+
+Sunny (Los Santos)
+= Soleado (Los Santos)
+
+Extra sunny with smog (Los Santos)
+= Muy soleado con esmog (Los Santos)
+
+Sunny with smog (Los Santos)
+= Soleado con esmog (Los Santos)
+
+Cloudy (Los Santos)
+= Nublado (Los Santos)
+
+Sunny (San Fierro)
+= Soleado (San Fierro)
+
+Extra sunny (San Fierro)
+= Muy soleado (San Fierro)
+
+Cloudy (San Fierro)
+= Nublado (San Fierro)
+
+Rainy (San Fierro)
+= Lluvioso (San Fierro)
+
+Foggy (San Fierro)
+= Con niebla (San Fierro)
+
+Sunny (Las Venturas)
+= Soleado (Las Venturas)
+
+Extra sunny (Las Venturas)
+= Muy soleado (Las Venturas)
+
+Cloudy (Las Venturas)
+= Nublado (Las Venturas)
+
+Extra sunny (countryside)
+= Muy soleado (campo)
+
+Sunny (countryside)
+= Soleado (campo)
+
+Cloudy (countryside)
+= Nublado (campo)
+
+Rainy (countryside)
+= Lluvioso (campo)
+
+Extra sunny (desert)
+= Muy soleado (desierto)
+
+Sunny (desert)
+= Soleado (desierto)
+
+Sandstorm (desert)
+= Tormenta de arena (desierto)
+
+Tower
+= Torre
+
+Defensive
+= Defensiva
