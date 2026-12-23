@@ -64786,3 +64786,114 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the HP, MP,
 
 Game screen: Gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag
 = 遊戲畫面：金幣和步數，九位角色的HP、MP、能力值、裝備、武器熟練度和魔法，以及背包裡的物品
+
+Style
+= 帥氣
+
+Fodder
+= 飼料
+
+Chicken feed
+= 雞飼料
+
+Fish food
+= 魚飼料
+
+Power Berries eaten
+= 吃過的力量果實
+
+Tool experience
+= 工具經驗
+
+Sickle
+= 鐮刀
+
+Hoe
+= 鋤頭
+
+Ax
+= 斧頭
+
+Watering can
+= 灑水壺
+
+Rucksack tools
+= 背包（工具）
+
+Rucksack items
+= 背包（物品）
+
+Refrigerator
+= 冰箱
+
+Toolbox
+= 工具箱
+
+Shelf
+= 架子
+
+Merit points
+= 功績點
+
+Partners
+= 夥伴
+
+Brains
+= 智力
+
+Discipline
+= 紀律
+
+Item storage
+= 物品倉庫
+
+Below bronze
+= 銅牌以下
+
+B
+= B
+
+IC
+= IC
+
+IB
+= IB
+
+IA
+= IA
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。金幣、銀行存款和賭場代幣，以及主角和五名同伴的等級、經驗、HP、MP和能力值。
+
+Game screen: gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions
+= 遊戲畫面：金幣、銀行存款和賭場代幣，以及主角和五名同伴的等級、經驗、HP、MP和能力值
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。金錢、木材、飼料、體力、每種工具的經驗，以及背包、冰箱、工具箱和架子裡的物品。
+
+Game screen: money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf
+= 遊戲畫面：金錢、木材、飼料、體力、每種工具的經驗，以及背包、冰箱、工具箱和架子裡的物品
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。位元和功績點，夥伴的HP、MP、能力值、心情、體重和年齡，以及背包和倉庫中的物品。
+
+Game screen: bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage
+= 遊戲畫面：位元和功績點，夥伴的HP、MP、能力值、心情、體重和年齡，以及背包和倉庫中的物品
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Bits, and the level, experience, HP, MP, stats and resistances of all eight partners.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。位元，以及八個夥伴的等級、經驗、HP、MP、能力值和抗性。
+
+Game screen: bits, and the level, experience, HP, MP, stats and resistances of all eight partners
+= 遊戲畫面：位元，以及八個夥伴的等級、經驗、HP、MP、能力值和抗性
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Credits and the medal of every licence test.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。點數和每項執照考試的獎牌。
+
+Game screen: credits and the medal of every licence test
+= 遊戲畫面：點數和每項執照考試的獎牌
+
+A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, experience, HP and stats of the hero, the companion and the pet.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。盧克，以及主角、同伴和寵物的等級、經驗、HP和能力值。
+
+Game screen: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet
+= 遊戲畫面：盧克，以及主角、同伴和寵物的等級、經驗、HP和能力值
