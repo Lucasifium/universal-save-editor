@@ -392,6 +392,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("SpongeBob SquarePants: The Cosmic Shake", "action"),
     ("Spyro Reignited Trilogy", "action"),
     ("Star Wars Episode I: Racer", "simulation"),
+    ("Starfield", "rpg"),
     ("Startup Company", "simulation"),
     ("Startup Panic", "simulation"),
     ("Steven Universe: Unleash the Light", "rpg"),

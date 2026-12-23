@@ -4,8 +4,9 @@
 //!
 //! The package is a DBPF 1.x file (see `dbpf`); the editor unpacks the `FAMI` (family), `SDSC`
 //! (Sim description) and the `STR#` that names each family into a flat form, and the layer in
-//! `formats` writes the package again. `FAMI` (version 0x55) has the lot at body offset 12, the
-//! funds at 28 and the member count at 40. `SDSC` has u16 values: personality at 0x10 (Nice),
+//! `formats` writes the package again. `FAMI` has its version at body offset 4, the lot
+//! at 12, then the funds at 20 (version 0x4E, the base game) or 28 (0x55), and the member
+//! count 12 bytes after the funds. `SDSC` has u16 values: personality at 0x10 (Nice),
 //! 0x12 (Active), 0x16 (Playful), 0x18 (Outgoing), 0x1A (Neat); skills at 0x1E (Cleaning), 0x20
 //! (Cooking), 0x22 (Charisma), 0x24 (Mechanical), 0x2A (Creativity), 0x2E (Body), 0x30 (Logic);
 //! age at 0x80, family number at 0x86 (the `FAMI` instance), job performance at 0x8A, gender at
@@ -69,9 +70,22 @@ fn family_name(b: &[u8]) -> Option<String> {
     (!s.trim().is_empty() && s.chars().all(|c| !c.is_control())).then(|| s.trim().to_string())
 }
 
-const PERSONALITY: [(&str, usize); 5] = [("Neat", 0x1A), ("Outgoing", 0x18), ("Active", 0x12), ("Playful", 0x16), ("Nice", 0x10)];
+/// Where a `FAMI` keeps the funds. Each version added a lot number in front of them; the member
+/// count behind the funds has to fit the resource, so an unknown layout gives nothing.
+fn funds_at(b: &[u8]) -> Option<usize> {
+    let at = match u16_at(b, 4)? {
+        0x4E => 20,
+        0x4F..=0x54 => 24,
+        0x55 => 28,
+        _ => return None,
+    };
+    let members = usize::try_from(i32_at(b, at + 12)?).ok()?;
+    (at + 16 + members.checked_mul(4)? <= b.len()).then_some(at)
+}
+
+const PERSONALITY: [(&str, usize); 5] = [("Neat", 0x1A), ("Outgoing", 0x18), ("Active", 0x12), (crate::i18n::tx("Playful"), 0x16), (crate::i18n::tx("Nice"), 0x10)];
 const SKILLS: [(&str, usize); 7] =
-    [("Cooking", 0x20), ("Mechanical", 0x24), ("Charisma", 0x22), ("Body", 0x2E), ("Logic", 0x30), ("Creativity", 0x2A), ("Cleaning", 0x1E)];
+    [("Cooking", 0x20), ("Mechanical", 0x24), ("Charisma", 0x22), ("Body", 0x2E), ("Logic", 0x30), (crate::i18n::tx("Creativity"), 0x2A), ("Cleaning", 0x1E)];
 
 fn age(v: u16) -> String {
     match v {
@@ -95,7 +109,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         sims.entry(u16_at(f.body, 0x86).unwrap_or(0) as u32).or_default().push(f);
     }
     let mut used = std::collections::HashSet::new();
-    let mut fams: Vec<&dbpf::Flat> = es.iter().filter(|f| f.key[0] == FAMI && f.body.len() >= 44).collect();
+    let mut fams: Vec<&dbpf::Flat> = es.iter().filter(|f| f.key[0] == FAMI).collect();
     fams.sort_by_key(|f| f.key[2]);
     for f in fams {
         let mut name = names.get(&f.key[2]).cloned().unwrap_or_else(|| format!("Family {}", f.key[2]));
@@ -104,7 +118,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             used.insert(name.clone());
         }
         let lot = i32_at(f.body, 12).unwrap_or(0);
-        b.ranged(&["Families", &name, "Funds"], f.at + 28, Kind::I32, 0, 99_999_999);
+        if let Some(at) = funds_at(f.body) {
+            b.ranged(&["Families", &name, "Funds"], f.at + at, Kind::I32, 0, 99_999_999);
+        }
         b.info(&["Families", &name, "Lot"], if lot > 0 { format!("{lot}") } else { "None (not moved in)".to_string() });
         for s in sims.remove(&f.key[2]).unwrap_or_default() {
             person(&mut b, &["Families", &name, "Sims", &format!("Sim {}", s.key[2])], s);
@@ -141,7 +157,7 @@ fn person(b: &mut Builder, path: &[&str], f: &dbpf::Flat) {
     p.push("Job performance");
     b.field(&p, at(0x8A), Kind::U16);
     p.pop();
-    p.push("Aspiration score");
+    p.push(crate::i18n::tx("Aspiration score"));
     b.field(&p, at(0x14C), Kind::U16);
 }
 
@@ -164,7 +180,9 @@ pub(crate) mod tests {
     }
 
     pub fn sample() -> Vec<u8> {
-        let mut fami = vec![0u8; 52];
+        let mut fami = vec![0u8; 60];
+        fami[4] = 0x55;
+        fami[40] = 1;
         fami[12..16].copy_from_slice(&7i32.to_le_bytes());
         fami[28..32].copy_from_slice(&20_000i32.to_le_bytes());
         let mut sdsc = vec![0u8; 0x160];
@@ -194,6 +212,39 @@ pub(crate) mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         assert_eq!(v(&parse(&out).unwrap(), "/Families/Goth/Funds"), Some(Value::from(99_999_999)));
+    }
+
+    /// The base game's packages have a shorter index and its families keep the funds earlier.
+    #[test]
+    fn reads_and_rewrites_a_base_game_package() {
+        let mut fami = vec![0u8; 44];
+        fami[4] = 0x4E;
+        fami[20..24].copy_from_slice(&511_632i32.to_le_bytes());
+        fami[32] = 1;
+        let parts: Vec<(u32, u32, Vec<u8>)> = vec![(FAMI, 1, fami), (SDSC, 5, vec![0u8; 0x168]), (0x1234_5678, 9, b"kept".to_vec()), (dbpf::DIR_TYPE, 0x286B_1F03, vec![7u8; 16])];
+        let mut d = b"DBPF".to_vec();
+        d.resize(96, 0);
+        for (at, v) in [(4, 1u32), (8, 2), (32, 7), (36, parts.len() as u32), (44, 20 * parts.len() as u32), (60, 1)] {
+            d[at..at + 4].copy_from_slice(&v.to_le_bytes());
+        }
+        let mut idx = vec![];
+        for (t, i, body) in &parts {
+            idx.extend([*t, 0xFFFF_FFFF, *i, d.len() as u32, body.len() as u32].iter().flat_map(|v| v.to_le_bytes()));
+            d.extend(body);
+        }
+        let at = d.len() as u32;
+        d[40..44].copy_from_slice(&at.to_le_bytes());
+        d.extend(idx);
+
+        let flat = flatten(&d).expect("opens");
+        assert_eq!(dbpf::rebuild(&d, &flat, editable).unwrap(), d);
+        let mut doc = parse(&flat).unwrap();
+        assert_eq!(doc.view.pointer("/Families/Family 1/Funds"), Some(&Value::from(511_632)));
+        doc.set("/Families/Family 1/Funds", Value::from(1_000)).unwrap();
+        let out = dbpf::rebuild(&d, &doc.to_bytes().unwrap(), editable).unwrap();
+        assert_eq!(out.len(), d.len());
+        assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 3, "only the funds change");
+        assert_eq!(parse(&flatten(&out).unwrap()).unwrap().view.pointer("/Families/Family 1/Funds"), Some(&Value::from(1_000)));
     }
 
     /// Research aid: SAVE_EDITOR_SIMS2 = packages separated by `|`.

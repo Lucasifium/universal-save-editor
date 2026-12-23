@@ -26,10 +26,10 @@ pub const KIND: &str = "The Sims neighbourhood";
 const MAGIC: &[u8] = b"IFF FILE 2.5:TYPE FOLLOWED BY SIZE";
 const HEAD: usize = 76;
 
-pub const PERSONALITY: [(&str, usize); 6] = [("Neat", 7), ("Outgoing", 6), ("Active", 3), ("Playful", 5), ("Nice", 2), ("Generous", 4)];
+pub const PERSONALITY: [(&str, usize); 6] = [("Neat", 7), ("Outgoing", 6), ("Active", 3), (crate::i18n::tx("Playful"), 5), (crate::i18n::tx("Nice"), 2), (crate::i18n::tx("Generous"), 4)];
 /// The seven skills the game shows.
 pub const SKILLS: [(&str, usize); 7] =
-    [("Cooking", 10), ("Mechanical", 12), ("Charisma", 11), ("Body", 17), ("Logic", 18), ("Creativity", 15), ("Cleaning", 9)];
+    [("Cooking", 10), ("Mechanical", 12), ("Charisma", 11), ("Body", 17), ("Logic", 18), (crate::i18n::tx("Creativity"), 15), ("Cleaning", 9)];
 const JOB: usize = 56;
 const AGE: usize = 58;
 const JOB_PERFORMANCE: usize = 63;

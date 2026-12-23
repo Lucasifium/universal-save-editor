@@ -226,7 +226,9 @@ pub fn valheim(ui: &mut Ui, cx: &mut GameCtx) {
         panel(ui, "Skills", |ui| {
             columns(ui, 300.0, skills.len(), |ui, i| {
                 // cap: skill levels run 0 to 100 (note below the list)
-                cx.capped_attribute(ui, &skills[i], &join("/Skills", &skills[i]), 100.0, accent);
+                // "Run" alone is translated as a playthrough elsewhere.
+                let name = if skills[i] == "Run" { tr("Running") } else { &skills[i] };
+                cx.capped_attribute(ui, name, &join("/Skills", &skills[i]), 100.0, accent);
             });
             ui.weak(tr("Skill levels go from 0 to 100."));
         });

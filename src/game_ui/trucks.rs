@@ -221,7 +221,7 @@ fn garages(ui: &mut Ui, cx: &mut GameCtx) {
         columns(ui, 300.0, shown.len(), |ui, i| {
             let (name, p) = shown[i];
             ui.horizontal(|ui| {
-                cx.editor_named(ui, p, 130.0, name);
+                cx.editor_named(ui, p, 160.0, name);
                 ui.label(name); // i18n-ok: already translated
             });
         });

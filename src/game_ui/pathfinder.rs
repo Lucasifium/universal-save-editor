@@ -21,9 +21,9 @@ const ABILITIES: [(&str, &str); 6] = [
     ("Charisma", "CHA"),
 ];
 
-/// Rogue Trader saves share the layout and still carry an unused `Money`; `Scrap` is theirs alone.
 pub fn is_pathfinder(root: &Value) -> bool {
-    root.pointer("/party/m_EntityData").is_some() && root.pointer("/player/Money").is_some() && root.pointer("/player/Scrap").is_none()
+    // Rogue Trader is built on the same engine and keeps an unused Money too.
+    root.pointer("/party/m_EntityData").is_some() && root.pointer("/player/Money").is_some() && root.pointer("/player/ProfitFactor").is_none()
 }
 
 thread_local! {
@@ -468,7 +468,7 @@ mod tests {
     fn rogue_trader_is_not_pathfinder() {
         let party = json!({"m_EntityData": []});
         assert!(is_pathfinder(&json!({"party": party, "player": {"Money": 10}})));
-        assert!(!is_pathfinder(&json!({"party": party, "player": {"Money": 10, "Scrap": {"m_Value": 5}}})));
+        assert!(!is_pathfinder(&json!({"party": party, "player": {"Money": 10, "ProfitFactor": {"InitialValue": 5}}})));
     }
 
     #[test]

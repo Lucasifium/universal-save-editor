@@ -45,7 +45,7 @@ const STRANDED_DEEP: Spec = Spec {
         },
     ],
     lists: &[],
-    tables: &[],
+    tables: &[Table { title: tx("Recipes"), path: "/Persistent/PlayerRegistry/0/Crafter/Combinations", name: &["/Name"], only: &[], cols: &[(tx("Unlocked"), "/Unlocked"), (tx("Times crafted"), "/CraftedCount")], names: &[] }],
 };
 
 // ------------------------------------------------------------------ Tavern Master

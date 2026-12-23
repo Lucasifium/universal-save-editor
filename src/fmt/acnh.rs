@@ -271,31 +271,48 @@ fn rehash(d: &mut Vec<u8>) {
 
 // ---------------------------------------------------------------- scrambled money
 
-const MONEY: u32 = 0x80E3_2B11;
+/// How one game of the series scrambles its amounts of money.
+pub(super) struct Scramble {
+    pub add: u32,
+    pub turn: u32,
+    pub check: u8,
+}
 
-fn check_byte(scrambled: u32) -> u8 {
-    scrambled.to_le_bytes().iter().fold(0u8, |a, &b| a.wrapping_add(b)).wrapping_sub(0x2D)
+const MONEY: Scramble = Scramble { add: 0x80E3_2B11, turn: 3, check: 0xD3 };
+
+impl Scramble {
+    fn check_byte(&self, scrambled: u32) -> u8 {
+        scrambled.to_le_bytes().iter().fold(self.check, |a, &b| a.wrapping_add(b))
+    }
+
+    pub fn read(&self, d: &[u8], at: usize) -> Option<u32> {
+        let b = d.get(at..at + 8)?;
+        let v = u32::from_le_bytes([b[0], b[1], b[2], b[3]]);
+        if self.check_byte(v) != b[7] {
+            return None;
+        }
+        Some(v.rotate_right(u32::from(b[6]) + self.turn).wrapping_add(self.add).wrapping_sub(u32::from(u16::from_le_bytes([b[4], b[5]]))))
+    }
+
+    /// Writes an amount with the scrambling numbers the file already has there.
+    pub fn write(&self, d: &mut [u8], at: usize, amount: u32) {
+        let v = amount.wrapping_add(u32::from(u16::from_le_bytes([d[at + 4], d[at + 5]]))).wrapping_sub(self.add).rotate_left(u32::from(d[at + 6]) + self.turn);
+        d[at..at + 4].copy_from_slice(&v.to_le_bytes());
+        d[at + 7] = self.check_byte(v);
+    }
 }
 
 fn money(d: &[u8], at: usize) -> Option<u32> {
-    let b = d.get(at..at + 8)?;
-    let v = u32::from_le_bytes([b[0], b[1], b[2], b[3]]);
-    if check_byte(v) != b[7] {
-        return None;
-    }
-    Some(v.rotate_right(u32::from(b[6]) + 3).wrapping_add(MONEY).wrapping_sub(u32::from(u16::from_le_bytes([b[4], b[5]]))))
+    MONEY.read(d, at)
 }
 
-/// Writes an amount with the scrambling numbers the file already has there.
 fn set_money(d: &mut [u8], at: usize, amount: u32) {
-    let v = amount.wrapping_add(u32::from(u16::from_le_bytes([d[at + 4], d[at + 5]]))).wrapping_sub(MONEY).rotate_left(u32::from(d[at + 6]) + 3);
-    d[at..at + 4].copy_from_slice(&v.to_le_bytes());
-    d[at + 7] = check_byte(v);
+    MONEY.write(d, at, amount);
 }
 
 // ---------------------------------------------------------------- reading
 
-fn u16_at(d: &[u8], at: usize) -> u16 {
+pub(super) fn u16_at(d: &[u8], at: usize) -> u16 {
     d.get(at..at + 2).map_or(0, |b| u16::from_le_bytes([b[0], b[1]]))
 }
 
@@ -303,7 +320,7 @@ fn u32_at(d: &[u8], at: usize) -> u32 {
     d.get(at..at + 4).map_or(0, |b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
 }
 
-fn text(d: &[u8], at: usize, chars: usize) -> String {
+pub(super) fn text(d: &[u8], at: usize, chars: usize) -> String {
     let units: Vec<u16> = (0..chars).map(|i| u16_at(d, at + i * 2)).take_while(|&u| u != 0).collect();
     String::from_utf16_lossy(&units)
 }

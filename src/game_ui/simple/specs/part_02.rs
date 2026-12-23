@@ -91,7 +91,7 @@ pub(super) const RE5: Spec = Spec {
     subtitle: "savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).",
     tiles: &[("Money", "/Save/Money"), ("Exchange points", "/Save/Exchange points")],
     sections: &[
-        Section { title: "Save", rows: &[("Money", "/Save/Money"), ("Exchange points", "/Save/Exchange points"), ("Saved", "/Save/Saved")] },
+        Section { title: "This save", rows: &[("Money", "/Save/Money"), ("Exchange points", "/Save/Exchange points"), ("Saved", "/Save/Saved")] },
         Section {
             title: "Costumes",
             rows: &[
@@ -945,7 +945,7 @@ pub(super) const BEAMNG: Spec = Spec {
     accent: (240, 120, 30),
     kind: None,
     markers: &["/money/value", "/beamXP/value"],
-    subtitle: "career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one). Each branch (the career's skill lines) keeps its own value, shown in the Tree tab.",
+    subtitle: "career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one).",
     tiles: &[("Money", "/money/value"), ("BeamXP", "/beamXP/value")],
     sections: &[],
     lists: &[],

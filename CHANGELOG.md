@@ -2,6 +2,32 @@
 
 ## Unreleased
 
+- FTL: Faster Than Light: the reactor, every system and crew skills. Your profile has a screen too, to unlock ships and their layouts.
+- WorldBox: world laws and ages, the traits of every creature, and every village's storage.
+- Travellers Rest: reputation, skill points, names and the calendar.
+- Slay the Spire 2: a screen for the run in progress, with gold, HP, deck, upgrades, relics and potions.
+- Kerbal Space Program: Space Center building levels, repairs, crew training and jobs, and bringing back lost kerbals.
+- Space Haven: the items in your ships' storage.
+- Thief Simulator: skills, and the tips and routines of every house.
+- Stranded Deep: crafting recipes.
+- Fallout Shelter: weapons, outfits and junk by name, what each dweller wears, crafting recipes, and the boxes waiting to be opened.
+- SnowRunner: a Maps tab to open garages, reveal watchtowers and collect hidden upgrades.
+- The Planet Crafter: every backpack item by name, and blueprints to unlock.
+- Car Mechanic Simulator 2021: repair your cars and parts in one click, set mileage and number plates, and unlock skills and garage upgrades. The 2018 game's upgrades.dat now has a screen too.
+- PC Building Simulator: clean and fix every part you own, and change rent and bills. Changing cash or kudos now reaches the career itself, where before only the number on the load screen changed.
+- House Flipper: every perk.
+- Tavern Master: train staff and guards, fill barrels and crates, and edit the winter and beach taverns.
+- Supermarket Simulator: store name, equipment, unpaid bills and rent.
+- BeamNG.drive: career skills and reputation.
+- Pokémon Colosseum and Pokémon XD: Gale of Darkness: new screens for money, the bag and every Pokémon in the party and the PC, with levels, moves, IVs, EVs and a Shadow Pokémon's heart gauge.
+- Animal Crossing: New Leaf: new screen for each resident's Bells, medals and items, turnip prices, native fruit and the villagers.
+- LEGO Batman: Legacy of the Dark Knight: current saves open on the game screen, with studs and WayneTech Chips.
+- Deep Rock Galactic: Survivor: the save files current versions write (drg_save_slot) are found on your PC.
+- Shape of Dreams: profiles from current versions open on the game screen.
+- Slime Rancher: saves from version 1.3 open on the game screen too.
+- WOLF RPG Editor games: saves can be edited now: the game's own data (characters, items, money) and its variables.
+- Starfield: new screen for credits, digipicks and the inventory. Change how many resources, ammo, aid and food items you carry, and add new ones.
+- Monster Hunter Stories 3: new screen for experience, trade points, items and every Monstie, with a Max crafting materials button.
 - Fobia - St. Dinfna Hotel: new screen for health, upgrade points, loaded rounds and items.
 - Pumpkin Jack: new screen for crow skulls, weapons and levels.
 - Lollipop Chainsaw RePOP: new screen for medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets.
@@ -213,6 +239,9 @@
 - Trials of Mana: items are shown by name, and you can add ones you don't have.
 - Final Fantasy VII Remake Intergrade: add weapons you missed, change the level and AP of materia, and see party members by name.
 - Triangle Strategy: new screen for money, convictions, levels and every item by name, with adding items you don't have.
+- The Sims 2: Pleasantview, Strangetown, Veronaville and the tutorial neighbourhood open, with their families and funds.
+- Warhammer 40,000: Rogue Trader saves open on their own screen instead of the Pathfinder one.
+- Cave Story+ saves open when the first slot is empty.
 - More to edit in games added in 0.9.16: worlds, race times and outfits in Mail Mole, stickers and high scores in No Straight Roads, bait in Ultimate Fishing Simulator, worlds in SpongeBob: Battle for Bikini Bottom - Rehydrated, skills, tricks and tracks in Moto Racer 4, and abilities in Supraland Six Inches Under.
 - Undo and Revert now also put back the second copy of a value that some games keep in two places, such as the money in House Flipper.
 - Dead Age 2: edit the ammo, crafting parts and consumables in storage.

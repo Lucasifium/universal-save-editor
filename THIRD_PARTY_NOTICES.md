@@ -6,6 +6,10 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 
 | What | By | Licence |
 |---|---|---|
+| [fallout-shelter-save-editor (Fallout Shelter weapon, outfit, junk and recipe ids and names)](https://github.com/dneverson/fallout-shelter-save-editor) | dneverson | MIT |
+| [snowrunner-save-editor (SnowRunner map names and where garages, watchtowers and upgrades are kept)](https://github.com/randombits-dev/snowrunner-save-editor) | Matthew Nienow | MIT |
+| [SpaceHaven-Save-Editor (Space Haven item ids and names, and how much each storage holds)](https://github.com/xLPMG/SpaceHaven-Save-Editor) | xLPMG | GPL-3.0 |
+| [PCEdit (The Planet Crafter item ids and names)](https://github.com/Valkerran/PCEdit) | Valkerran | GPL-3.0 |
 | [Star Wars: Zero Company Save Editor (where the campaign values, gear, focus points and bonds are kept)](https://github.com/starmast/zero-company-save-editor) | Zero Company Save Editor contributors | MIT |
 | [bloons-td-5-vita (the Bloons TD 5 save checksum and byte shift)](https://github.com/reallootfury/bloons-td-5-vita) | Andy Nguyen | MIT |
 | [LastEpochBuilder (Last Epoch save and item layout notes; item, affix, unique and skill names and passive and skill tree shapes)](https://github.com/weksil/LastEpochBuilder) | Kirill Mamontov | MIT |
@@ -13,7 +17,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [CyberCAT-SimpleGUI (Cyberpunk 2077 item names and item classes) and CyberCAT (inventory layout)](https://github.com/Deweh/CyberCAT-SimpleGUI) | DeweySalt, Mathies Föls | MIT |
 | [WolvenKit (Cyberpunk 2077 save item layout, read for facts)](https://github.com/WolvenKit/WolvenKit) | WolvenKit contributors | GPL-3.0 |
 | [cp2077-save-editor (Cyberpunk 2077 object package reader, ported; where V's level, street cred, attributes and points are kept)](https://github.com/niposch/cp2077-save-editor) | niposch | MIT |
-| [PKHeX (Pokémon Generation IV–IX save layouts, Pokémon encryption, checksums, stat tables and name lists, ported)](https://github.com/kwsch/PKHeX) | Kurt (kwsch) and contributors | GPL-3.0 |
+| [PKHeX (Pokémon Generation IV–IX, Colosseum and XD save layouts, Pokémon encryption, checksums, stat tables and name lists, ported)](https://github.com/kwsch/PKHeX) | Kurt (kwsch) and contributors | GPL-3.0 |
+| [ACNL Editor (Animal Crossing: New Leaf save layout, item and villager names)](https://github.com/marcrobledo/acnl-editor) | Marc Robledo | MIT |
+| [NLTK (Animal Crossing: New Leaf Welcome amiibo offsets and checksums)](https://github.com/Slattz/NLTK) | Slattz, Cuyler | MIT |
 | [NHSE (Animal Crossing: New Horizons save encryption, hashes, offsets, item stack sizes and English names, ported)](https://github.com/kwsch/NHSE) | Kurt (kwsch) and contributors | GPL-3.0 |
 | [IdolRecomp-Saints-Row-The-Third save format notes (Saints Row: The Third save offsets and checksum)](https://github.com/PurrsianMilkman/IdolRecomp-Saints-Row-The-Third) | Purrsian | MIT |
 | [Elden Ring, Dark Souls III, Dark Souls II save editors (item, weapon and flag tables)](https://github.com/alfizari/Elden-Ring-Save-Editor) | alfizari | MIT |
@@ -85,7 +91,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Kingdom-Hearts-1FM-Completion-Check (layout of the save archive inside KHFM_WW.png: directory records, XORed directory start, entry stride, also used for KHIIFM_WW.png; facts only, no code)](https://github.com/Alba6rek/Kingdom-Hearts-1FM-Completion-Check) | Alba6rek | GPL-3.0 |
 | [h3sed (Heroes of Might and Magic III save layout, creature ids and names; the shapes of the hero and player records)](https://github.com/suurjaak/h3sed) | Erki Suurjaak | MIT |
 | [OpenOrion2 (Master of Orion II save layout: player, colony, planet and star records; format notes only, no code copied)](https://github.com/openorion2/openorion2) | OpenOrion2 contributors | GPL-3.0 |
-| [ftl-editor and FTL Profile Editor (FTL continue.sav layout up to the crew list; facts only, no code; the fixture save was used for checks only, not included)](https://github.com/enoy19/ftl-editor) | enoy19 and Vhati | GPL-3.0 |
+| [ftl-editor and FTL Profile Editor (FTL continue.sav layout up to the ship's systems with the most each can hold, and the ae_prof.sav layout with its ship and achievement ids; facts only, no code; the fixture saves were used for checks only, not included)](https://github.com/enoy19/ftl-editor) | enoy19 and Vhati | GPL-3.0 |
 | [shadow-of-war-save-converter (Shadow of War save header, key construction and AES-256-CBC layer; the statistics were matched by CRC-32 of their names)](https://github.com/SystematicSkid/shadow-of-war-save-converter) | SystematicSkid | MIT |
 | [shadowofwar-save-tools (Shadow of War save header and checksum rules)](https://github.com/MarcelloCuoghi/shadowofwar-save-tools) | Marcello Cuoghi | MIT |
 | [DDsavetool and pyDDDAsavetool (Dragon's Dogma: Dark Arisen save header and packing; facts only, no code)](https://github.com/RamKromberg/pyDDDAsavetool) | FluffyQuack and RamKromberg | facts only (file layout), credited |
@@ -527,6 +533,8 @@ Copyright notices of the projects above whose code or tables were used:
 - jomini (Paradox binary save layout): Nick Babcock. Licensed under MIT.
 - CEParser (Paradox field ids): Copyright (c) 2015-2019 Witold Budziszewski. Licensed under MIT.
 - GtaVEditor (Grand Theft Auto V save fields, weapon slots, checklist rules and collectible flags, ported): Copyright 2026 Nikan (nikankad). Licensed under Apache-2.0. Altered: rewritten in Rust.
+- ACNL Editor (Animal Crossing: New Leaf save layout, item and villager names): Copyright (c) 2015-2026 Marc Robledo. Licensed under MIT.
+- NLTK (Animal Crossing: New Leaf offsets and checksums): Copyright (c) 2018-2019 Slattz, Cuyler. Licensed under MIT.
 - NHSE (Animal Crossing: New Horizons encryption, hashes, offsets and names): Copyright (c) Kurt (kwsch) and NHSE contributors. Licensed under GPL-3.0.
 - GTA DE Save Editor (GTA Trilogy save layout, offsets and mission counters): Copyright (c) 2025 GTA DE Save Editor contributors. Licensed under MIT.
 - JadeForge (Jade Empire save layout, limits and names): Copyright (c) 2026 Nils Feierabend. Licensed under MIT.
