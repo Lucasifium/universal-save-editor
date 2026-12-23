@@ -2923,6 +2923,146 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Cochez un élément et enregistrez ; Lunais l'aura dès lors. Seul ce qui vous manque encore est listé, et un sort ou un anneau exige d'abord son orbe. Objets et équipement commencent à un exemplaire. Les cartes d'accès et les objets d'histoire ne sont pas proposés.
 
+# src/game_ui/wwz.rs
+
+Brings every class to level 30 with all of its skills.
+= Amène chaque classe au niveau 30 avec toutes ses compétences.
+
+Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
+= Amène chaque arme à son niveau maximal et achète toutes ses améliorations. Les apparences ne changent pas.
+
+Class {0}
+= Classe {0}
+
+Dronemaster
+= Maître des drones
+
+Exterminator
+= Exterminateur
+
+Hellraiser
+= Trublion
+
+Medic
+= Médecin
+
+Slasher
+= Trancheur
+
+Vanguard
+= Avant-garde
+
+Game screen: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards
+= Écran de jeu : devises, pièces, niveau de compte, classes avec leurs compétences et leur prestige, armes, tenues et récompenses
+
+Icon frames
+= Cadres d'icône
+
+Jerusalem
+= Jérusalem
+
+Marseille
+= Marseille
+
+Moscow
+= Moscou
+
+New York
+= New York
+
+Tokyo
+= Tokyo
+
+Max every class
+= Tout maximiser pour les classes
+
+Max every weapon
+= Tout maximiser pour les armes
+
+Pump-action shotgun
+= Fusil à pompe
+
+Sawed-off Benelli shotgun
+= Fusil à pompe Benelli à canon scié
+
+Sawed-off double-barreled shotgun
+= Fusil à double canon scié
+
+M79 grenade launcher
+= Lance-grenades M79
+
+AR-10 sniper rifle
+= Fusil de précision AR-10
+
+Tier (0 to 4)
+= Rang (0 à 4)
+
+Unlock every outfit and reward
+= Débloquer toutes les tenues et récompenses
+
+Unlocks everything in the Unlocks list.
+= Débloque tout ce qui figure dans la liste des déblocages.
+
+Upgrades bought
+= Améliorations achetées
+
+AK rifle
+= Fusil AK
+
+AR-15 rifle
+= Fusil AR-15
+
+ASh-12 rifle
+= Fusil ASh-12
+
+FAL rifle
+= Fusil FAL
+
+FAMAS rifle
+= Fusil FAMAS
+
+M16 rifle
+= Fusil M16
+
+Mini-14 rifle
+= Fusil Mini-14
+
+SCAR rifle
+= Fusil SCAR
+
+Tavor rifle
+= Fusil Tavor
+
+Glock pistol
+= Pistolet Glock
+
+M1911 pistol
+= Pistolet M1911
+
+Benelli shotgun
+= Fusil à pompe Benelli
+
+Saiga shotgun
+= Fusil à pompe Saiga
+
+CPW submachine gun
+= Pistolet-mitrailleur CPW
+
+UMP submachine gun
+= Pistolet-mitrailleur UMP
+
+Uzi submachine gun
+= Pistolet-mitrailleur Uzi
+
+Vector submachine gun
+= Pistolet-mitrailleur Vector
+
+user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots. Currency, classes, weapons, outfits and rewards. Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it. Close the game first.
+= user_progression.dat depuis %LOCALAPPDATA%\Saber\WWZ\client\storage\slots. Devises, classes, armes, tenues et récompenses. Gardez le nom du fichier, car le jeu s'en sert pour le lire. Dans les versions récentes, les armes se trouvent dans user_firearms.dat, à côté. Fermez d'abord le jeu.
+
+user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots: the level and experience of every weapon. Keep the file's name, since the game reads it with that. Close the game first.
+= user_firearms.dat, à côté de user_progression.dat dans %LOCALAPPDATA%\Saber\WWZ\client\storage\slots : le niveau et l'expérience de chaque arme. Gardez le nom du fichier, car le jeu s'en sert pour le lire. Fermez d'abord le jeu.
+
 # src/game_ui/wreckfest.rs and more
 
 A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.
@@ -12744,9 +12884,6 @@ savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: sk
 
 steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves (a SQLite database). The cats' own data is kept as it is.
 = steamcampaign01.sav de %APPDATA%\Glaiel Games\Mewgenics\<Steam id>\saves (une base de données SQLite). Les données des chats eux-mêmes restent telles quelles.
-
-user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots (unpacked with the key derived from the file name, and packed again).
-= user_progression.dat de %LOCALAPPDATA%\Saber\WWZ\client\storage\slots (déchiffré avec la clé dérivée du nom du fichier, puis rechiffré).
 
 Days
 = Jours
@@ -36264,9 +36401,6 @@ Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP 
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = Écran de jeu : crédits, quota de profit et ce qui y a été versé, quotas atteints, échéance, lune actuelle, améliorations du vaisseau en stockage et statistiques de la partie (LCSaveFile1 à 3) ; votre expérience et votre rang (LCGeneralSaveData). Déchiffrée et rechiffrée à l'enregistrement
-
-Game screen: currency, coins, account level and the class perk levels. The progression file is unpacked (its key comes from the file name) and packed again on save
-= Écran de jeu : monnaie, pièces, niveau de compte et niveaux d'avantages de classe. Le fichier de progression est décompressé (sa clé vient du nom du fichier) et recompressé à l'enregistrement
 
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened
 = Écran de jeu : difficulté, expérience, niveau du joueur et améliorations achetées pour Batman et Catwoman ; la sauvegarde compressée en LZO est décompressée et recompressée. Les sauvegardes d'une toute nouvelle partie n'ont pas encore d'expérience et ne sont pas ouvertes

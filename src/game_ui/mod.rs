@@ -23,6 +23,7 @@ mod space;
 mod worldbox;
 mod ready_or_not;
 mod wreckfest;
+mod wwz;
 mod spire;
 mod spire2;
 mod tarkov;

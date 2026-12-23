@@ -2923,6 +2923,146 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Отметьте что-нибудь и сохраните: с этого момента оно есть у Лунаис. Показано только то, чего у вас ещё нет, а заклинанию или кольцу сначала нужна их сфера. Предметы и снаряжение начинаются с одной штуки. Ключ-карты и сюжетные предметы не показаны.
 
+# src/game_ui/wwz.rs
+
+Brings every class to level 30 with all of its skills.
+= Поднимает каждый класс до 30 уровня со всеми навыками.
+
+Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
+= Поднимает каждое оружие до высшего уровня и покупает все улучшения. Облики не меняются.
+
+Class {0}
+= Класс {0}
+
+Dronemaster
+= Мастер дронов
+
+Exterminator
+= Истребитель
+
+Hellraiser
+= Подрывник
+
+Medic
+= Медик
+
+Slasher
+= Рубака
+
+Vanguard
+= Авангард
+
+Game screen: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards
+= Экран игры: валюта, монеты, уровень аккаунта, классы с навыками и престижем, оружие, костюмы и награды
+
+Icon frames
+= Рамки значков
+
+Jerusalem
+= Иерусалим
+
+Marseille
+= Марсель
+
+Moscow
+= Москва
+
+New York
+= Нью-Йорк
+
+Tokyo
+= Токио
+
+Max every class
+= Максимум для всех классов
+
+Max every weapon
+= Максимум для всего оружия
+
+Pump-action shotgun
+= Помповый дробовик
+
+Sawed-off Benelli shotgun
+= Обрез дробовика Benelli
+
+Sawed-off double-barreled shotgun
+= Обрез двустволки
+
+M79 grenade launcher
+= Гранатомёт M79
+
+AR-10 sniper rifle
+= Снайперская винтовка AR-10
+
+Tier (0 to 4)
+= Ранг (0–4)
+
+Unlock every outfit and reward
+= Открыть все костюмы и награды
+
+Unlocks everything in the Unlocks list.
+= Открывает всё из списка открытий.
+
+Upgrades bought
+= Куплено улучшений
+
+AK rifle
+= Винтовка AK
+
+AR-15 rifle
+= Винтовка AR-15
+
+ASh-12 rifle
+= Винтовка ASh-12
+
+FAL rifle
+= Винтовка FAL
+
+FAMAS rifle
+= Винтовка FAMAS
+
+M16 rifle
+= Винтовка M16
+
+Mini-14 rifle
+= Винтовка Mini-14
+
+SCAR rifle
+= Винтовка SCAR
+
+Tavor rifle
+= Винтовка Tavor
+
+Glock pistol
+= Пистолет Glock
+
+M1911 pistol
+= Пистолет M1911
+
+Benelli shotgun
+= Дробовик Benelli
+
+Saiga shotgun
+= Дробовик Saiga
+
+CPW submachine gun
+= Пистолет-пулемёт CPW
+
+UMP submachine gun
+= Пистолет-пулемёт UMP
+
+Uzi submachine gun
+= Пистолет-пулемёт Uzi
+
+Vector submachine gun
+= Пистолет-пулемёт Vector
+
+user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots. Currency, classes, weapons, outfits and rewards. Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it. Close the game first.
+= user_progression.dat из %LOCALAPPDATA%\Saber\WWZ\client\storage\slots. Валюта, классы, оружие, костюмы и награды. Не меняйте имя файла: игра использует его при чтении. В новых версиях оружие лежит рядом, в user_firearms.dat. Сначала закройте игру.
+
+user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots: the level and experience of every weapon. Keep the file's name, since the game reads it with that. Close the game first.
+= user_firearms.dat, рядом с user_progression.dat в %LOCALAPPDATA%\Saber\WWZ\client\storage\slots: уровень и опыт каждого оружия. Не меняйте имя файла: игра использует его при чтении. Сначала закройте игру.
+
 # src/game_ui/wreckfest.rs and more
 
 A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.
@@ -12744,9 +12884,6 @@ savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: sk
 
 steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves (a SQLite database). The cats' own data is kept as it is.
 = steamcampaign01.sav из %APPDATA%\Glaiel Games\Mewgenics\<Steam id>\saves (база данных SQLite). Собственные данные кошек остаются как есть.
-
-user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots (unpacked with the key derived from the file name, and packed again).
-= user_progression.dat из %LOCALAPPDATA%\Saber\WWZ\client\storage\slots (распаковывается ключом, полученным из имени файла, и упаковывается обратно).
 
 Days
 = Дни
@@ -36256,9 +36393,6 @@ Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP 
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = Экран игры: кредиты, план по прибыли и сколько выплачено в его счёт, выполненные планы, крайний срок, текущая луна, улучшения корабля на складе и статистика забега (LCSaveFile1–3); ваш опыт и ранг (LCGeneralSaveData). Расшифровывается и снова шифруется при сохранении
-
-Game screen: currency, coins, account level and the class perk levels. The progression file is unpacked (its key comes from the file name) and packed again on save
-= Экран игры: валюта, монеты, уровень учётной записи и уровни перков классов. Файл прогресса распаковывается (ключ берётся из имени файла) и снова упаковывается при сохранении
 
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened
 = Экран игры: сложность, опыт, уровень игрока и купленные улучшения для Batman и Catwoman; сохранение, упакованное LZO, распаковывается и снова упаковывается. Сохранения совершенно новой игры ещё не содержат опыта и не открываются

@@ -2923,6 +2923,146 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Hak etwas an und speichere; Lunais hat es ab dann. Aufgeführt ist nur, was dir noch fehlt, und ein Zauber oder Ring braucht zuerst seinen Orb. Gegenstände und Ausrüstung beginnen mit einem Stück. Schlüsselkarten und Storygegenstände fehlen hier.
 
+# src/game_ui/wwz.rs
+
+Brings every class to level 30 with all of its skills.
+= Bringt jede Klasse mit allen Fähigkeiten auf Stufe 30.
+
+Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
+= Bringt jede Waffe auf die höchste Stufe und kauft alle Verbesserungen. Skins bleiben unverändert.
+
+Class {0}
+= Klasse {0}
+
+Dronemaster
+= Drohnenmeister
+
+Exterminator
+= Vernichter
+
+Hellraiser
+= Höllenbote
+
+Medic
+= Sanitäter
+
+Slasher
+= Schlitzer
+
+Vanguard
+= Vorhut
+
+Game screen: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards
+= Spielansicht: Währung, Münzen, Kontostufe, Klassen mit Fähigkeiten und Prestige, Waffen, Outfits und Belohnungen
+
+Icon frames
+= Symbolrahmen
+
+Jerusalem
+= Jerusalem
+
+Marseille
+= Marseille
+
+Moscow
+= Moskau
+
+New York
+= New York
+
+Tokyo
+= Tokio
+
+Max every class
+= Alle Klassen maximieren
+
+Max every weapon
+= Alle Waffen maximieren
+
+Pump-action shotgun
+= Vorderschaftrepetierflinte
+
+Sawed-off Benelli shotgun
+= Abgesägte Benelli-Schrotflinte
+
+Sawed-off double-barreled shotgun
+= Abgesägte Doppelflinte
+
+M79 grenade launcher
+= M79-Granatwerfer
+
+AR-10 sniper rifle
+= AR-10-Scharfschützengewehr
+
+Tier (0 to 4)
+= Rang (0 bis 4)
+
+Unlock every outfit and reward
+= Alle Outfits und Belohnungen freischalten
+
+Unlocks everything in the Unlocks list.
+= Schaltet alles in der Liste der Freischaltungen frei.
+
+Upgrades bought
+= Gekaufte Verbesserungen
+
+AK rifle
+= AK-Gewehr
+
+AR-15 rifle
+= AR-15-Gewehr
+
+ASh-12 rifle
+= ASh-12-Gewehr
+
+FAL rifle
+= FAL-Gewehr
+
+FAMAS rifle
+= FAMAS-Gewehr
+
+M16 rifle
+= M16-Gewehr
+
+Mini-14 rifle
+= Mini-14-Gewehr
+
+SCAR rifle
+= SCAR-Gewehr
+
+Tavor rifle
+= Tavor-Gewehr
+
+Glock pistol
+= Glock-Pistole
+
+M1911 pistol
+= M1911-Pistole
+
+Benelli shotgun
+= Benelli-Schrotflinte
+
+Saiga shotgun
+= Saiga-Schrotflinte
+
+CPW submachine gun
+= CPW-Maschinenpistole
+
+UMP submachine gun
+= UMP-Maschinenpistole
+
+Uzi submachine gun
+= Uzi-Maschinenpistole
+
+Vector submachine gun
+= Vector-Maschinenpistole
+
+user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots. Currency, classes, weapons, outfits and rewards. Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it. Close the game first.
+= user_progression.dat aus %LOCALAPPDATA%\Saber\WWZ\client\storage\slots. Währung, Klassen, Waffen, Outfits und Belohnungen. Den Dateinamen nicht ändern, denn das Spiel braucht ihn zum Lesen. In späteren Versionen liegen die Waffen daneben in user_firearms.dat. Vorher das Spiel schließen.
+
+user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots: the level and experience of every weapon. Keep the file's name, since the game reads it with that. Close the game first.
+= user_firearms.dat, neben user_progression.dat in %LOCALAPPDATA%\Saber\WWZ\client\storage\slots: Stufe und Erfahrung jeder Waffe. Den Dateinamen nicht ändern, denn das Spiel braucht ihn zum Lesen. Vorher das Spiel schließen.
+
 # src/game_ui/wreckfest.rs and more
 
 A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.
@@ -12744,9 +12884,6 @@ savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: sk
 
 steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves (a SQLite database). The cats' own data is kept as it is.
 = steamcampaign01.sav aus %APPDATA%\Glaiel Games\Mewgenics\<Steam id>\saves (eine SQLite-Datenbank). Die Daten der Katzen selbst bleiben unverändert.
-
-user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots (unpacked with the key derived from the file name, and packed again).
-= user_progression.dat aus %LOCALAPPDATA%\Saber\WWZ\client\storage\slots (mit dem aus dem Dateinamen abgeleiteten Schlüssel entpackt und wieder gepackt).
 
 Days
 = Tage
@@ -36262,9 +36399,6 @@ Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP 
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = Spielansicht: Credits, die Gewinnquote und was darauf eingezahlt wurde, erreichte Quoten, die Frist, der aktuelle Mond, gelagerte Schiffs-Upgrades und die Statistiken des Runs (LCSaveFile1 bis 3); Ihre Erfahrung und Ihr Rang (LCGeneralSaveData). Beim Speichern entschlüsselt und wieder verschlüsselt
-
-Game screen: currency, coins, account level and the class perk levels. The progression file is unpacked (its key comes from the file name) and packed again on save
-= Spielansicht: Währung, Münzen, Kontolevel und die Level der Klassen-Perks. Die Fortschrittsdatei wird entpackt (ihr Schlüssel stammt aus dem Dateinamen) und beim Speichern wieder gepackt
 
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened
 = Spielansicht: Schwierigkeitsgrad, Erfahrung, Spielerlevel und die für Batman und Catwoman gekauften Upgrades; der LZO-gepackte Spielstand wird entpackt und wieder gepackt. Spielstände eines brandneuen Spiels haben noch keine Erfahrung und werden nicht geöffnet

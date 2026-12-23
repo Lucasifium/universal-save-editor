@@ -41,7 +41,7 @@ static RULES: [(&str, &str, f64); 21] = [
     ("AnimalsDamageMultiplier", tx("Animal damage (times)"), 10.0),
     ("WeaponDurabilityMultiplier", tx("Weapon wear (times)"), 10.0),
     ("ArmorDurabilityMultiplier", tx("Armor wear (times)"), 10.0),
-    ("BuildingsLimitMultiplier", tx("Building limit (times)"), 10.0),
+    ("BuildingsLimitMultiplier", tx("Building limit (times)"), 20.0),
 ];
 
 /// The key of the field `name`: blueprint fields carry a number and an identifier behind it
@@ -115,12 +115,13 @@ fn with_count(now: &Value, n: i64) -> Value {
 
 /// A number box of one width, so the columns line up.
 fn drag_box(ui: &mut Ui, on: bool, p: &str, drag: egui::DragValue) -> egui::Response {
-    let size = egui::vec2(68.0, ui.spacing().interact_size.y);
-    ui.push_id(p, |ui| ui.add_enabled_ui(on, |ui| ui.add_sized(size, drag)).inner).inner
+    let size = egui::vec2(78.0, ui.spacing().interact_size.y);
+    ui.push_id(p, |ui| ui.add_enabled_ui(on, |ui| crate::widgets::drag_sized(ui, size, drag)).inner).inner
 }
 
 fn number(ui: &mut Ui, cx: &mut GameCtx, p: &str, name: &str, range: std::ops::RangeInclusive<f64>) {
-    let Some(now) = cx.get(p) else {
+    // An empty pointer is a field this save does not have, not the whole save.
+    let Some(now) = cx.get(p).filter(|_| !p.is_empty()) else {
         ui.label("");
         return;
     };
@@ -289,6 +290,9 @@ fn players(ui: &mut Ui, cx: &mut GameCtx) {
         egui::Grid::new("md_needs").num_columns(4).spacing([14.0, 5.0]).show(ui, |ui| {
             for (i, (k, h)) in [("Health", tr("Health")), ("Stamina", tr("Stamina")), ("Food", tr("Food")), ("Water", tr("Water"))].into_iter().enumerate() {
                 let p = at(cx, &["Stats", k]);
+                if p.is_empty() {
+                    continue;
+                }
                 cx.label(ui, h, &p);
                 number(ui, cx, &p, h, 0.0..=1.0);
                 if i % 2 == 1 {

@@ -89,11 +89,15 @@ fn repaint(cx: &mut GameCtx, car: &str, slot: usize, to: Option<Paint>) {
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let Some(cars) = cx.get("/Cars").and_then(Value::as_object) else { return };
     // Name, painted by the player, its paints, and whether any of that was changed here.
-    let rows: Vec<(String, bool, Vec<Paint>, bool)> = cars
+    let rows: Vec<(String, bool, Vec<(usize, Paint)>, bool)> = cars
         .iter()
         .map(|(n, c)| {
             let was = cx.baseline.get("Cars").and_then(|b| b.get(n));
-            (n.clone(), c.get(PAINTED).and_then(Value::as_bool).unwrap_or(false), (1..=4).filter_map(|s| paint_of(c, s)).collect(), was != Some(c))
+            (n.clone(), c.get(PAINTED).and_then(Value::as_bool).unwrap_or(false), (1..=4)
+                    .filter_map(|s| Some((s, paint_of(c, s)?)))
+                    // The last three belong to the pattern a paint job adds, and are left out without one.
+                    .filter(|(s, p)| *s == 1 || [Some(*p), was.and_then(|w| paint_of(w, *s))].into_iter().flatten().any(|p| !same(p, [0.0; 3])))
+                    .collect(), was != Some(c))
         })
         .collect();
     if rows.is_empty() {
@@ -118,15 +122,11 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                     }
                     ui.label(name); // i18n-ok: a name from the save
                     ui.vertical(|ui| {
-                        for (k, p) in paints.iter().enumerate() {
-                            let set = if k == 0 { *painted || !same(*p, [0.0; 3]) } else { !same(*p, [0.0; 3]) };
-                            // The other three belong to the pattern a paint job adds.
-                            if k > 0 && !set {
-                                continue;
-                            }
+                        for (slot, p) in paints {
+                            let set = *slot > 1 || *painted || !same(*p, [0.0; 3]);
                             let shown = if !set { tr("Factory paint") } else { PAINTS.iter().find(|n| same(n.1, *p)).map_or(tr("Own color"), |n| tr(n.0)) };
-                            if let Some(to) = pick(ui, ("wf", car, k), shown, set.then_some(*p), k == 0) {
-                                change.push((car.clone(), k + 1, to));
+                            if let Some(to) = pick(ui, ("wf", car, slot), shown, set.then_some(*p), *slot == 1) {
+                                change.push((car.clone(), *slot, to));
                             }
                         }
                     });

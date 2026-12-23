@@ -1116,10 +1116,10 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Workshop Simulator | *Workshop*: the account balance, total money earned and orders finished. Large saves take a moment to open. |
 | World of Goo | *Levels*: the most goo balls, fewest moves and best time of every finished level. |
 | World of Horror | *Unlocks*: unlock every achievement, mystery ending, enemy, event and pantheon entry the way the game itself records them (a plain "yes" unlocks nothing), with the unlock counts, the last run's character, items and mystery board, and the settings in `save.ito`. |
-| World War Z (and Aftermath) | *Survivor*: currency, coins, account level and the class perk levels, from `user_progression.dat`. |
+| World War Z (and Aftermath) | *Survivor*: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards, from `user_progression.dat`. *Weapons*: weapon levels, from `user_firearms.dat`. |
 | WorldBox - God Simulator | *World*: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare) and traits, the world laws and ages, and every village's stored resources, from `map.wbox`. |
-| Wreckfest | *Driver*: credits, experience and tournament fame, from `career.cres`. *Paint*: a color for each car, or one for all of them, from `cars5.ccrs`. |
 | WRATH: Aeon of Ruin | *Player*: health, armor, dark armor and the ammunition of every weapon. |
+| Wreckfest | *Driver*: credits, experience and tournament fame, from `career.cres`. *Paint*: a color for each car, or one for all of them, from `cars5.ccrs`. |
 | WWE 2K Battlegrounds | *Roster*: whether the campaign is unlocked for each wrestler the save lists, from `WWE2KBATTLEGROUNDS.sav`. Unlock lists stay in the Tree. |
 
 </details>

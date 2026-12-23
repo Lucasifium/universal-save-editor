@@ -938,7 +938,7 @@ pub(super) const GAS_STATION_SIM: Spec = Spec {
     ],
     lists: &[],
     tables: &[
-        Table { title: "Stock", path: "/PlayerSave/SavedInventory/Slots", name: &["/ItemClass"], only: &[], cols: &[("Count", "/QuantityItem")], names: GAS_ITEMS },
+        Table { title: "Inventory", path: "/PlayerSave/SavedInventory/Slots", name: &["/ItemClass"], only: &[], cols: &[("Count", "/QuantityItem")], names: GAS_ITEMS },
         Table { title: "Decorations", path: "/GameStateSave/Decorations", name: &["/Item"], only: &[], cols: &[("Unlocked", "/bUnLocked")], names: GAS_ITEMS },
     ],
 };

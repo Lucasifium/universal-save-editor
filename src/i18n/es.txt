@@ -2923,6 +2923,146 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Marca algo y guarda; Lunais lo tendrá desde entonces. Solo aparece lo que aún no tienes, y un hechizo o anillo necesita antes su orbe. Los objetos y el equipo empiezan con uno. Las tarjetas y los objetos de la historia no aparecen.
 
+# src/game_ui/wwz.rs
+
+Brings every class to level 30 with all of its skills.
+= Sube cada clase al nivel 30 con todas sus habilidades.
+
+Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
+= Sube cada arma a su nivel máximo y compra todas sus mejoras. Los aspectos no cambian.
+
+Class {0}
+= Clase {0}
+
+Dronemaster
+= Maestro de drones
+
+Exterminator
+= Exterminador
+
+Hellraiser
+= Demoledor
+
+Medic
+= Médico
+
+Slasher
+= Acuchillador
+
+Vanguard
+= Vanguardia
+
+Game screen: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards
+= Pantalla del juego: dinero, monedas, nivel de cuenta, clases con sus habilidades y prestigio, armas, atuendos y recompensas
+
+Icon frames
+= Marcos de icono
+
+Jerusalem
+= Jerusalén
+
+Marseille
+= Marsella
+
+Moscow
+= Moscú
+
+New York
+= Nueva York
+
+Tokyo
+= Tokio
+
+Max every class
+= Maximizar todas las clases
+
+Max every weapon
+= Maximizar todas las armas
+
+Pump-action shotgun
+= Escopeta de corredera
+
+Sawed-off Benelli shotgun
+= Escopeta Benelli recortada
+
+Sawed-off double-barreled shotgun
+= Escopeta recortada de dos cañones
+
+M79 grenade launcher
+= Lanzagranadas M79
+
+AR-10 sniper rifle
+= Fusil de francotirador AR-10
+
+Tier (0 to 4)
+= Rango (0 a 4)
+
+Unlock every outfit and reward
+= Desbloquear todos los atuendos y recompensas
+
+Unlocks everything in the Unlocks list.
+= Desbloquea todo lo que aparece en la lista de desbloqueos.
+
+Upgrades bought
+= Mejoras compradas
+
+AK rifle
+= Fusil AK
+
+AR-15 rifle
+= Fusil AR-15
+
+ASh-12 rifle
+= Fusil ASh-12
+
+FAL rifle
+= Fusil FAL
+
+FAMAS rifle
+= Fusil FAMAS
+
+M16 rifle
+= Fusil M16
+
+Mini-14 rifle
+= Fusil Mini-14
+
+SCAR rifle
+= Fusil SCAR
+
+Tavor rifle
+= Fusil Tavor
+
+Glock pistol
+= Pistola Glock
+
+M1911 pistol
+= Pistola M1911
+
+Benelli shotgun
+= Escopeta Benelli
+
+Saiga shotgun
+= Escopeta Saiga
+
+CPW submachine gun
+= Subfusil CPW
+
+UMP submachine gun
+= Subfusil UMP
+
+Uzi submachine gun
+= Subfusil Uzi
+
+Vector submachine gun
+= Subfusil Vector
+
+user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots. Currency, classes, weapons, outfits and rewards. Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it. Close the game first.
+= user_progression.dat de %LOCALAPPDATA%\Saber\WWZ\client\storage\slots. Dinero, clases, armas, atuendos y recompensas. No cambies el nombre del archivo, porque el juego lo usa para leerlo. En versiones posteriores las armas están en user_firearms.dat, en la misma carpeta. Cierra antes el juego.
+
+user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots: the level and experience of every weapon. Keep the file's name, since the game reads it with that. Close the game first.
+= user_firearms.dat, junto a user_progression.dat en %LOCALAPPDATA%\Saber\WWZ\client\storage\slots: el nivel y la experiencia de cada arma. No cambies el nombre del archivo, porque el juego lo usa para leerlo. Cierra antes el juego.
+
 # src/game_ui/wreckfest.rs and more
 
 A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.
@@ -12744,9 +12884,6 @@ savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: sk
 
 steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves (a SQLite database). The cats' own data is kept as it is.
 = steamcampaign01.sav de %APPDATA%\Glaiel Games\Mewgenics\<Steam id>\saves (una base de datos SQLite). Los datos propios de los gatos se dejan como están.
-
-user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots (unpacked with the key derived from the file name, and packed again).
-= user_progression.dat de %LOCALAPPDATA%\Saber\WWZ\client\storage\slots (se descifra con la clave derivada del nombre del archivo y se vuelve a cifrar).
 
 Days
 = Días
@@ -36267,9 +36404,6 @@ Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP 
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = Pantalla del juego: créditos, la cuota de beneficios y lo que se ha pagado de ella, cuotas superadas, el plazo, la luna actual, las mejoras de la nave en almacén y las estadísticas de la partida (LCSaveFile1 a 3); su experiencia y rango (LCGeneralSaveData). Descifrado y cifrado de nuevo al guardar
-
-Game screen: currency, coins, account level and the class perk levels. The progression file is unpacked (its key comes from the file name) and packed again on save
-= Pantalla del juego: moneda, monedas, nivel de cuenta y los niveles de ventaja de clase. El archivo de progresión se desempaqueta (su clave sale del nombre del archivo) y se vuelve a empaquetar al guardar
 
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened
 = Pantalla del juego: dificultad, experiencia, nivel del jugador y las mejoras compradas para Batman y Catwoman; la partida empaquetada con LZO se desempaqueta y se vuelve a empaquetar. Las partidas de un juego recién empezado aún no tienen experiencia y no se abren

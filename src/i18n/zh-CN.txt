@@ -2923,6 +2923,146 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 勾选后保存，露娜伊斯便会拥有它。只列出你还没有的东西，法术和戒指需要先有对应的法球。物品和装备从一件开始。门禁卡和剧情物品不在此列。
 
+# src/game_ui/wwz.rs
+
+Brings every class to level 30 with all of its skills.
+= 将每个职业升到30级并学会全部技能。
+
+Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
+= 将每件武器升到最高级并购买全部升级。皮肤保持不变。
+
+Class {0}
+= 职业 {0}
+
+Dronemaster
+= 无人机大师
+
+Exterminator
+= 歼灭者
+
+Hellraiser
+= 爆破手
+
+Medic
+= 医疗兵
+
+Slasher
+= 砍杀者
+
+Vanguard
+= 先锋
+
+Game screen: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards
+= 游戏界面：货币、硬币、账号等级、职业及其技能和威望、武器、服装和奖励
+
+Icon frames
+= 头像框
+
+Jerusalem
+= 耶路撒冷
+
+Marseille
+= 马赛
+
+Moscow
+= 莫斯科
+
+New York
+= 纽约
+
+Tokyo
+= 东京
+
+Max every class
+= 所有职业升满
+
+Max every weapon
+= 所有武器升满
+
+Pump-action shotgun
+= 泵动式霰弹枪
+
+Sawed-off Benelli shotgun
+= 贝内利短管霰弹枪
+
+Sawed-off double-barreled shotgun
+= 短管双管霰弹枪
+
+M79 grenade launcher
+= M79榴弹发射器
+
+AR-10 sniper rifle
+= AR-10狙击步枪
+
+Tier (0 to 4)
+= 阶级（0到4）
+
+Unlock every outfit and reward
+= 解锁全部服装和奖励
+
+Unlocks everything in the Unlocks list.
+= 解锁解锁列表中的所有内容。
+
+Upgrades bought
+= 已购买的升级
+
+AK rifle
+= AK步枪
+
+AR-15 rifle
+= AR-15步枪
+
+ASh-12 rifle
+= ASh-12步枪
+
+FAL rifle
+= FAL步枪
+
+FAMAS rifle
+= FAMAS步枪
+
+M16 rifle
+= M16步枪
+
+Mini-14 rifle
+= Mini-14步枪
+
+SCAR rifle
+= SCAR步枪
+
+Tavor rifle
+= Tavor步枪
+
+Glock pistol
+= Glock手枪
+
+M1911 pistol
+= M1911手枪
+
+Benelli shotgun
+= Benelli霰弹枪
+
+Saiga shotgun
+= Saiga霰弹枪
+
+CPW submachine gun
+= CPW冲锋枪
+
+UMP submachine gun
+= UMP冲锋枪
+
+Uzi submachine gun
+= Uzi冲锋枪
+
+Vector submachine gun
+= Vector冲锋枪
+
+user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots. Currency, classes, weapons, outfits and rewards. Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it. Close the game first.
+= user_progression.dat（%LOCALAPPDATA%\Saber\WWZ\client\storage\slots）。货币、职业、武器、服装和奖励。游戏靠文件名读取该文件，请不要改名。较新版本的武器保存在同目录的 user_firearms.dat 中。请先关闭游戏。
+
+user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots: the level and experience of every weapon. Keep the file's name, since the game reads it with that. Close the game first.
+= user_firearms.dat，与 user_progression.dat 同在 %LOCALAPPDATA%\Saber\WWZ\client\storage\slots 中：每件武器的等级和经验。游戏靠文件名读取该文件，请不要改名。请先关闭游戏。
+
 # src/game_ui/wreckfest.rs and more
 
 A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.
@@ -12744,9 +12884,6 @@ savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: sk
 
 steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves (a SQLite database). The cats' own data is kept as it is.
 = 来自 %APPDATA%\Glaiel Games\Mewgenics\<Steam id>\saves 的 steamcampaign01.sav（SQLite 数据库）。猫咪自身的数据保持不变。
-
-user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots (unpacked with the key derived from the file name, and packed again).
-= 来自 %LOCALAPPDATA%\Saber\WWZ\client\storage\slots 的 user_progression.dat（使用由文件名派生的密钥解开，并重新打包）。
 
 Days
 = 天数
@@ -36260,9 +36397,6 @@ Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP 
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = 游戏界面：credits、利润配额及已缴纳金额、已完成的配额数、截止日期、当前月球、仓库中的飞船升级以及本次游玩的统计数据（LCSaveFile1 至 3）；你的经验和等级（LCGeneralSaveData）。会解密，并在保存时重新加密
-
-Game screen: currency, coins, account level and the class perk levels. The progression file is unpacked (its key comes from the file name) and packed again on save
-= 游戏界面：货币、硬币、账户等级和职业特技等级。进度文件会被解包（其密钥来自文件名），并在保存时重新打包
 
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened
 = 游戏界面：难度、经验、玩家等级以及为 Batman 和 Catwoman 购买的升级；经 LZO 压缩的存档会被解包并重新打包。全新游戏的存档尚无经验值，无法打开

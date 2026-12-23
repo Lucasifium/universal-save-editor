@@ -273,7 +273,7 @@ Mario Party 2	sample	public fixtures from the game-tools-collection repository
 MassEffect	sample	public fixture from the trilogy-save-editor repository
 Master of Orion II	sample	public fixture from the masteroforion2 repository
 Medieval Dynasty	sample	public saves from savegameworld.com (pc-medieval-dynasty-savegame)
-Medieval Dynasty (co-op versions)	synthetic	built from the layout notes of Medieval-Dynasty-Save-Editor
+Medieval Dynasty (co-op versions)	none	no public save of these versions found; synthetic only
 Metro	sample	public saves from savegameworld.com (Metro 2033 Redux, Last Light Redux and Exodus)
 Metroid Dread	sample	public saves of every stage of the game from a format research repository
 Mewgenics	none	no public save found
@@ -359,7 +359,7 @@ Resident Evil Zero	sample	public fixtures from the game-tools-collection reposit
 ReSlot	sample	public Resident Evil Requiem saves from a player repository
 Ready or Not	sample	public save from savegameworld.com (pc-ready-or-not-savegame)
 Ready or Not profile	sample	public save from savegameworld.com (pc-ready-or-not-savegame)
-Red Dead Redemption	none	no public save found
+Red Dead Redemption	sample	public 100% PC saves from save-sharing sites
 Red Dead Redemption 2	sample	public save from savegameworld.com (pc-red-dead-redemption-2-savegame-100)
 RenPy	sample	public saves from a public backup repository (Ren'Py visual novels)
 Repo	sample	public fixture from the R.E.P.O-Save-Editor repository
@@ -551,6 +551,7 @@ Wolcen: Lords of Mayhem	sample	public fixture from the WolcenSaveEditor reposito
 Wonderlands	sample	public practice/speedrun save pack
 Workshop Simulator	sample	public saves from a save-sharing site
 World War Z (and Aftermath)	sample	public 100% save (user_progression.dat) from a save-sharing site
+World War Z weapons	none	user_firearms.dat of later versions, laid out as in World-War-Z-Save-Editor; synthetic only
 WorldBox - God Simulator	sample	public 100% save from a save-sharing site
 WorldOfHorror	none	no public save found
 Wreckfest	sample	public career.cres of the older one-block form (header number 4) from savegame.pro

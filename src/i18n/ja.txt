@@ -2923,6 +2923,146 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 選んで保存すると、ルナイスが持った状態になります。まだ持っていないものだけが並び、スペルと指輪は先にそのオーブが必要です。アイテムと装備は1個から始まります。キーカードと物語のアイテムは含まれません。
 
+# src/game_ui/wwz.rs
+
+Brings every class to level 30 with all of its skills.
+= すべてのクラスをレベル30にし、スキルもすべて習得させます。
+
+Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
+= すべての武器を最高レベルにし、強化をすべて購入します。スキンは変わりません。
+
+Class {0}
+= クラス{0}
+
+Dronemaster
+= ドローンマスター
+
+Exterminator
+= エクスターミネーター
+
+Hellraiser
+= ヘルレイザー
+
+Medic
+= メディック
+
+Slasher
+= スラッシャー
+
+Vanguard
+= ヴァンガード
+
+Game screen: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards
+= ゲーム画面：通貨、コイン、アカウントレベル、クラスとそのスキルとプレステージ、武器、衣装、報酬
+
+Icon frames
+= アイコンフレーム
+
+Jerusalem
+= エルサレム
+
+Marseille
+= マルセイユ
+
+Moscow
+= モスクワ
+
+New York
+= ニューヨーク
+
+Tokyo
+= 東京
+
+Max every class
+= 全クラスを最大にする
+
+Max every weapon
+= 全武器を最大にする
+
+Pump-action shotgun
+= ポンプアクション式ショットガン
+
+Sawed-off Benelli shotgun
+= ソードオフ・ベネリ・ショットガン
+
+Sawed-off double-barreled shotgun
+= ソードオフ・ダブルバレル・ショットガン
+
+M79 grenade launcher
+= M79グレネードランチャー
+
+AR-10 sniper rifle
+= AR-10スナイパーライフル
+
+Tier (0 to 4)
+= ティア（0～4）
+
+Unlock every outfit and reward
+= 衣装と報酬をすべて解除
+
+Unlocks everything in the Unlocks list.
+= 解除リストにあるものをすべて解除します。
+
+Upgrades bought
+= 購入済みの強化
+
+AK rifle
+= AKライフル
+
+AR-15 rifle
+= AR-15ライフル
+
+ASh-12 rifle
+= ASh-12ライフル
+
+FAL rifle
+= FALライフル
+
+FAMAS rifle
+= FAMASライフル
+
+M16 rifle
+= M16ライフル
+
+Mini-14 rifle
+= Mini-14ライフル
+
+SCAR rifle
+= SCARライフル
+
+Tavor rifle
+= Tavorライフル
+
+Glock pistol
+= Glockピストル
+
+M1911 pistol
+= M1911ピストル
+
+Benelli shotgun
+= Benelliショットガン
+
+Saiga shotgun
+= Saigaショットガン
+
+CPW submachine gun
+= CPWサブマシンガン
+
+UMP submachine gun
+= UMPサブマシンガン
+
+Uzi submachine gun
+= Uziサブマシンガン
+
+Vector submachine gun
+= Vectorサブマシンガン
+
+user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots. Currency, classes, weapons, outfits and rewards. Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it. Close the game first.
+= user_progression.dat（%LOCALAPPDATA%\Saber\WWZ\client\storage\slots）。通貨、クラス、武器、衣装、報酬。ゲームはファイル名を使って読み込むため、名前は変えないでください。新しいバージョンでは、武器は同じ場所の user_firearms.dat にあります。先にゲームを終了してください。
+
+user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots: the level and experience of every weapon. Keep the file's name, since the game reads it with that. Close the game first.
+= %LOCALAPPDATA%\Saber\WWZ\client\storage\slots の user_progression.dat と同じ場所にある user_firearms.dat。各武器のレベルと経験値です。ゲームはファイル名を使って読み込むため、名前は変えないでください。先にゲームを終了してください。
+
 # src/game_ui/wreckfest.rs and more
 
 A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.
@@ -12744,9 +12884,6 @@ savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: sk
 
 steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves (a SQLite database). The cats' own data is kept as it is.
 = %APPDATA%\Glaiel Games\Mewgenics\<Steam id>\saves の steamcampaign01.sav（SQLiteデータベース）。猫自身のデータはそのままです。
-
-user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots (unpacked with the key derived from the file name, and packed again).
-= %LOCALAPPDATA%\Saber\WWZ\client\storage\slots の user_progression.dat（ファイル名から導いた鍵で展開し、再度パックします）。
 
 Days
 = 日数
@@ -36254,9 +36391,6 @@ Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP 
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = ゲーム画面: クレジット、利益ノルマとその支払済み額、達成したノルマ数、期限、現在の月、保管中の船のアップグレード、ランの統計 (LCSaveFile1〜3)、経験値とランク (LCGeneralSaveData)。復号して開き、保存時に再び暗号化します
-
-Game screen: currency, coins, account level and the class perk levels. The progression file is unpacked (its key comes from the file name) and packed again on save
-= ゲーム画面: 通貨、コイン、アカウントレベル、クラスパークのレベル。進行ファイルは展開し (キーはファイル名から生成)、保存時に再び圧縮します
 
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened
 = ゲーム画面: 難易度、経験値、プレイヤーレベル、Batman と Catwoman のために購入したアップグレード。LZO 圧縮されたセーブは展開し、再び圧縮します。新規ゲームのセーブはまだ経験値がないため開けません

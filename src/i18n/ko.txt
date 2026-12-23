@@ -2923,6 +2923,146 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 체크하고 저장하면 루나이스가 그것을 갖게 됩니다. 아직 없는 것만 표시되며, 주문과 반지는 해당 오브가 먼저 있어야 합니다. 아이템과 장비는 1개로 시작합니다. 키카드와 스토리 아이템은 제외됩니다.
 
+# src/game_ui/wwz.rs
+
+Brings every class to level 30 with all of its skills.
+= 모든 클래스를 레벨 30으로 올리고 스킬을 전부 배웁니다.
+
+Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
+= 모든 무기를 최고 레벨로 올리고 강화를 전부 구매합니다. 스킨은 그대로 둡니다.
+
+Class {0}
+= 클래스 {0}
+
+Dronemaster
+= 드론마스터
+
+Exterminator
+= 처단자
+
+Hellraiser
+= 헬레이저
+
+Medic
+= 의무병
+
+Slasher
+= 슬래셔
+
+Vanguard
+= 뱅가드
+
+Game screen: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards
+= 게임 화면: 재화, 코인, 계정 레벨, 클래스별 스킬과 프레스티지, 무기, 의상, 보상
+
+Icon frames
+= 아이콘 테두리
+
+Jerusalem
+= 예루살렘
+
+Marseille
+= 마르세유
+
+Moscow
+= 모스크바
+
+New York
+= 뉴욕
+
+Tokyo
+= 도쿄
+
+Max every class
+= 모든 클래스 최대로
+
+Max every weapon
+= 모든 무기 최대로
+
+Pump-action shotgun
+= 펌프 액션 샷건
+
+Sawed-off Benelli shotgun
+= 소드오프 베넬리 샷건
+
+Sawed-off double-barreled shotgun
+= 소드오프 더블 배럴 샷건
+
+M79 grenade launcher
+= M79 유탄 발사기
+
+AR-10 sniper rifle
+= AR-10 저격 소총
+
+Tier (0 to 4)
+= 등급(0~4)
+
+Unlock every outfit and reward
+= 모든 의상과 보상 해금
+
+Unlocks everything in the Unlocks list.
+= 해금 목록에 있는 것을 전부 해금합니다.
+
+Upgrades bought
+= 구매한 강화
+
+AK rifle
+= AK 소총
+
+AR-15 rifle
+= AR-15 소총
+
+ASh-12 rifle
+= ASh-12 소총
+
+FAL rifle
+= FAL 소총
+
+FAMAS rifle
+= FAMAS 소총
+
+M16 rifle
+= M16 소총
+
+Mini-14 rifle
+= Mini-14 소총
+
+SCAR rifle
+= SCAR 소총
+
+Tavor rifle
+= Tavor 소총
+
+Glock pistol
+= Glock 권총
+
+M1911 pistol
+= M1911 권총
+
+Benelli shotgun
+= Benelli 샷건
+
+Saiga shotgun
+= Saiga 샷건
+
+CPW submachine gun
+= CPW 기관단총
+
+UMP submachine gun
+= UMP 기관단총
+
+Uzi submachine gun
+= Uzi 기관단총
+
+Vector submachine gun
+= Vector 기관단총
+
+user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots. Currency, classes, weapons, outfits and rewards. Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it. Close the game first.
+= user_progression.dat (%LOCALAPPDATA%\Saber\WWZ\client\storage\slots). 재화, 클래스, 무기, 의상, 보상. 게임이 파일 이름을 이용해 읽으므로 이름을 바꾸지 마세요. 이후 버전에서는 무기가 같은 폴더의 user_firearms.dat에 있습니다. 먼저 게임을 종료하세요.
+
+user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots: the level and experience of every weapon. Keep the file's name, since the game reads it with that. Close the game first.
+= %LOCALAPPDATA%\Saber\WWZ\client\storage\slots에 user_progression.dat와 함께 있는 user_firearms.dat. 각 무기의 레벨과 경험치입니다. 게임이 파일 이름을 이용해 읽으므로 이름을 바꾸지 마세요. 먼저 게임을 종료하세요.
+
 # src/game_ui/wreckfest.rs and more
 
 A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.
@@ -12744,9 +12884,6 @@ savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: sk
 
 steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves (a SQLite database). The cats' own data is kept as it is.
 = %APPDATA%\Glaiel Games\Mewgenics\<Steam id>\saves의 steamcampaign01.sav(SQLite 데이터베이스). 고양이들의 자체 데이터는 그대로 유지됩니다.
-
-user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots (unpacked with the key derived from the file name, and packed again).
-= %LOCALAPPDATA%\Saber\WWZ\client\storage\slots의 user_progression.dat(파일 이름에서 만든 키로 압축을 풀고 다시 압축합니다).
 
 Days
 = 일수
@@ -36256,9 +36393,6 @@ Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP 
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = 게임 화면: 크레딧, 수익 할당량과 그에 낸 금액, 통과한 할당량, 마감일, 현재 달, 보관 중인 함선 업그레이드, 런 통계(LCSaveFile1~3), 경험치와 계급(LCGeneralSaveData). 복호화하고 저장할 때 다시 암호화합니다
-
-Game screen: currency, coins, account level and the class perk levels. The progression file is unpacked (its key comes from the file name) and packed again on save
-= 게임 화면: 재화, 코인, 계정 레벨, 클래스 퍽 레벨. 진행 파일은 압축 해제(키는 파일 이름에서 가져옴)하고 저장할 때 다시 압축합니다
 
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened
 = 게임 화면: 난이도, 경험치, 플레이어 레벨, Batman과 Catwoman을 위해 구매한 업그레이드. LZO로 압축된 세이브는 압축 해제 후 다시 압축합니다. 새 게임의 세이브는 아직 경험치가 없어 열리지 않습니다

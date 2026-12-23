@@ -2923,6 +2923,146 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Bir şeyi işaretleyip kaydet; artık Lunais'te olur. Yalnızca henüz sende olmayanlar listelenir; büyü veya yüzük için önce küresi gerekir. Eşyalar ve ekipman bir adetle başlar. Anahtar kartları ve hikâye eşyaları listede yoktur.
 
+# src/game_ui/wwz.rs
+
+Brings every class to level 30 with all of its skills.
+= Her sınıfı tüm becerileriyle 30. seviyeye çıkarır.
+
+Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
+= Her silahı en yüksek seviyeye çıkarır ve tüm geliştirmelerini satın alır. Görünümler değişmez.
+
+Class {0}
+= Sınıf {0}
+
+Dronemaster
+= Drone ustası
+
+Exterminator
+= Yok edici
+
+Hellraiser
+= Ortalık karıştıran
+
+Medic
+= Sıhhiyeci
+
+Slasher
+= Kesici
+
+Vanguard
+= Öncü
+
+Game screen: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards
+= Oyun ekranı: para, jetonlar, hesap seviyesi, becerileri ve prestijleriyle sınıflar, silahlar, kıyafetler ve ödüller
+
+Icon frames
+= Simge çerçeveleri
+
+Jerusalem
+= Kudüs
+
+Marseille
+= Marsilya
+
+Moscow
+= Moskova
+
+New York
+= New York
+
+Tokyo
+= Tokyo
+
+Max every class
+= Her sınıfı en üst düzeye çıkar
+
+Max every weapon
+= Her silahı en üst düzeye çıkar
+
+Pump-action shotgun
+= Pompalı av tüfeği
+
+Sawed-off Benelli shotgun
+= Kesik namlulu Benelli av tüfeği
+
+Sawed-off double-barreled shotgun
+= Kesik namlulu çifte
+
+M79 grenade launcher
+= M79 bombaatar
+
+AR-10 sniper rifle
+= AR-10 keskin nişancı tüfeği
+
+Tier (0 to 4)
+= Kademe (0-4)
+
+Unlock every outfit and reward
+= Tüm kıyafetlerin ve ödüllerin kilidini aç
+
+Unlocks everything in the Unlocks list.
+= Kilitler listesindeki her şeyin kilidini açar.
+
+Upgrades bought
+= Satın alınan geliştirmeler
+
+AK rifle
+= AK tüfeği
+
+AR-15 rifle
+= AR-15 tüfeği
+
+ASh-12 rifle
+= ASh-12 tüfeği
+
+FAL rifle
+= FAL tüfeği
+
+FAMAS rifle
+= FAMAS tüfeği
+
+M16 rifle
+= M16 tüfeği
+
+Mini-14 rifle
+= Mini-14 tüfeği
+
+SCAR rifle
+= SCAR tüfeği
+
+Tavor rifle
+= Tavor tüfeği
+
+Glock pistol
+= Glock tabancası
+
+M1911 pistol
+= M1911 tabancası
+
+Benelli shotgun
+= Benelli av tüfeği
+
+Saiga shotgun
+= Saiga av tüfeği
+
+CPW submachine gun
+= CPW hafif makineli tüfeği
+
+UMP submachine gun
+= UMP hafif makineli tüfeği
+
+Uzi submachine gun
+= Uzi hafif makineli tüfeği
+
+Vector submachine gun
+= Vector hafif makineli tüfeği
+
+user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots. Currency, classes, weapons, outfits and rewards. Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it. Close the game first.
+= user_progression.dat (%LOCALAPPDATA%\Saber\WWZ\client\storage\slots). Para, sınıflar, silahlar, kıyafetler ve ödüller. Oyun dosyayı adıyla okuduğu için adını değiştirmeyin. Sonraki sürümlerde silahlar aynı klasördeki user_firearms.dat dosyasındadır. Önce oyunu kapatın.
+
+user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots: the level and experience of every weapon. Keep the file's name, since the game reads it with that. Close the game first.
+= %LOCALAPPDATA%\Saber\WWZ\client\storage\slots içinde user_progression.dat ile aynı yerdeki user_firearms.dat: her silahın seviyesi ve deneyimi. Oyun dosyayı adıyla okuduğu için adını değiştirmeyin. Önce oyunu kapatın.
+
 # src/game_ui/wreckfest.rs and more
 
 A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.
@@ -12744,9 +12884,6 @@ savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: sk
 
 steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves (a SQLite database). The cats' own data is kept as it is.
 = %APPDATA%\Glaiel Games\Mewgenics\<Steam id>\saves içindeki steamcampaign01.sav (bir SQLite veritabanı). Kedilerin kendi verileri olduğu gibi bırakılır.
-
-user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots (unpacked with the key derived from the file name, and packed again).
-= %LOCALAPPDATA%\Saber\WWZ\client\storage\slots içindeki user_progression.dat (dosya adından türetilen anahtarla açılır ve yeniden paketlenir).
 
 Days
 = Günler
@@ -36256,9 +36393,6 @@ Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP 
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = Oyun ekranı: krediler, kâr kotası ve ona ödenen miktar, geçilen kotalar, son tarih, geçerli ay, depodaki gemi yükseltmeleri ve turun istatistikleri (LCSaveFile1 ile 3); deneyiminiz ve rütbeniz (LCGeneralSaveData). Şifresi çözülür ve kaydederken yeniden şifrelenir
-
-Game screen: currency, coins, account level and the class perk levels. The progression file is unpacked (its key comes from the file name) and packed again on save
-= Oyun ekranı: para birimi, jetonlar, hesap seviyesi ve sınıf avantajı seviyeleri. İlerleme dosyası açılır (anahtarı dosya adından gelir) ve kaydederken yeniden paketlenir
 
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened
 = Oyun ekranı: zorluk, deneyim, oyuncu seviyesi ve Batman ile Catwoman için satın alınan yükseltmeler; LZO ile paketlenmiş kayıt açılır ve yeniden paketlenir. Yepyeni bir oyunun kayıtlarında henüz deneyim yoktur ve açılmaz

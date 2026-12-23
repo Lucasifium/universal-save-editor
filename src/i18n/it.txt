@@ -2923,6 +2923,146 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Spunta qualcosa e salva; da allora Lunais lo avrà. È elencato solo ciò che non hai ancora, e un incantesimo o un anello richiede prima la sua sfera. Oggetti ed equipaggiamento partono da uno. Tessere e oggetti della storia sono esclusi.
 
+# src/game_ui/wwz.rs
+
+Brings every class to level 30 with all of its skills.
+= Porta ogni classe al livello 30 con tutte le abilità.
+
+Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are.
+= Porta ogni arma al livello massimo e acquista tutti i potenziamenti. Gli aspetti non cambiano.
+
+Class {0}
+= Classe {0}
+
+Dronemaster
+= Maestro dei droni
+
+Exterminator
+= Sterminatore
+
+Hellraiser
+= Attaccabrighe
+
+Medic
+= Medico
+
+Slasher
+= Squartatore
+
+Vanguard
+= Avanguardia
+
+Game screen: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards
+= Schermata di gioco: valuta, monete, livello dell'account, classi con abilità e prestigio, armi, completi e ricompense
+
+Icon frames
+= Cornici delle icone
+
+Jerusalem
+= Gerusalemme
+
+Marseille
+= Marsiglia
+
+Moscow
+= Mosca
+
+New York
+= New York
+
+Tokyo
+= Tokyo
+
+Max every class
+= Porta al massimo ogni classe
+
+Max every weapon
+= Porta al massimo ogni arma
+
+Pump-action shotgun
+= Fucile a pompa
+
+Sawed-off Benelli shotgun
+= Fucile Benelli a canne mozze
+
+Sawed-off double-barreled shotgun
+= Doppietta a canne mozze
+
+M79 grenade launcher
+= Lanciagranate M79
+
+AR-10 sniper rifle
+= Fucile di precisione AR-10
+
+Tier (0 to 4)
+= Grado (da 0 a 4)
+
+Unlock every outfit and reward
+= Sblocca ogni completo e ricompensa
+
+Unlocks everything in the Unlocks list.
+= Sblocca tutto ciò che compare nell'elenco degli sblocchi.
+
+Upgrades bought
+= Potenziamenti acquistati
+
+AK rifle
+= Fucile AK
+
+AR-15 rifle
+= Fucile AR-15
+
+ASh-12 rifle
+= Fucile ASh-12
+
+FAL rifle
+= Fucile FAL
+
+FAMAS rifle
+= Fucile FAMAS
+
+M16 rifle
+= Fucile M16
+
+Mini-14 rifle
+= Fucile Mini-14
+
+SCAR rifle
+= Fucile SCAR
+
+Tavor rifle
+= Fucile Tavor
+
+Glock pistol
+= Pistola Glock
+
+M1911 pistol
+= Pistola M1911
+
+Benelli shotgun
+= Fucile a pompa Benelli
+
+Saiga shotgun
+= Fucile a pompa Saiga
+
+CPW submachine gun
+= Mitra CPW
+
+UMP submachine gun
+= Mitra UMP
+
+Uzi submachine gun
+= Mitra Uzi
+
+Vector submachine gun
+= Mitra Vector
+
+user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots. Currency, classes, weapons, outfits and rewards. Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it. Close the game first.
+= user_progression.dat da %LOCALAPPDATA%\Saber\WWZ\client\storage\slots. Valuta, classi, armi, completi e ricompense. Non cambiare il nome del file, perché il gioco lo usa per leggerlo. Nelle versioni successive le armi sono in user_firearms.dat, nella stessa cartella. Chiudi prima il gioco.
+
+user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots: the level and experience of every weapon. Keep the file's name, since the game reads it with that. Close the game first.
+= user_firearms.dat, accanto a user_progression.dat in %LOCALAPPDATA%\Saber\WWZ\client\storage\slots: livello ed esperienza di ogni arma. Non cambiare il nome del file, perché il gioco lo usa per leggerlo. Chiudi prima il gioco.
+
 # src/game_ui/wreckfest.rs and more
 
 A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.
@@ -12744,9 +12884,6 @@ savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: sk
 
 steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves (a SQLite database). The cats' own data is kept as it is.
 = steamcampaign01.sav da %APPDATA%\Glaiel Games\Mewgenics\<Steam id>\saves (un database SQLite). I dati dei gatti restano come sono.
-
-user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots (unpacked with the key derived from the file name, and packed again).
-= user_progression.dat da %LOCALAPPDATA%\Saber\WWZ\client\storage\slots (estratto con la chiave derivata dal nome del file e reimpacchettato).
 
 Days
 = Giorni
@@ -36256,9 +36393,6 @@ Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP 
 
 Game screen: credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon, ship upgrades in storage and the run's statistics (LCSaveFile1 to 3); your experience and rank (LCGeneralSaveData). Decrypted and encrypted again on save
 = Schermata del gioco: crediti, la quota di profitto e quanto è stato versato per essa, quote superate, la scadenza, la luna attuale, i potenziamenti della nave in deposito e le statistiche della partita (da LCSaveFile1 a 3); la tua esperienza e il tuo grado (LCGeneralSaveData). Decifrato e cifrato di nuovo al salvataggio
-
-Game screen: currency, coins, account level and the class perk levels. The progression file is unpacked (its key comes from the file name) and packed again on save
-= Schermata del gioco: valuta, monete, livello dell'account e livelli dei vantaggi di classe. Il file di progressione viene decompresso (la sua chiave deriva dal nome del file) e compresso di nuovo al salvataggio
 
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened
 = Schermata del gioco: difficoltà, esperienza, livello del giocatore e i potenziamenti acquistati per Batman e Catwoman; il salvataggio compresso con LZO viene decompresso e compresso di nuovo. I salvataggi di una partita nuova di zecca non hanno ancora esperienza e non vengono aperti
