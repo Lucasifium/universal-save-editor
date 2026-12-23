@@ -20814,18 +20814,6 @@ Zora's Sapphire
 Zora's flippers
 = Zora's flippers
 
-career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one). Each branch (the career's skill lines) keeps its own value, shown in the Tree tab.
-= career/playerAttributes.json в папке самого нового автосохранения слота сохранения карьеры (игра загружает самое новое из чередующихся автосохранений, поэтому редактируйте именно его). Каждая ветвь (линии навыков карьеры) хранит своё значение, которое показано на вкладке «Дерево».
-
-Zw Hiebwaffen
-= Zw Hiebwaffen
-
-Zw Schwerter
-= Zw Schwerter
-
-Zwergennase
-= Zwergennase
-
 carried
 = в руках
 

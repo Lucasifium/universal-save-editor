@@ -20817,18 +20817,6 @@ Zora's Sapphire
 Zora's flippers
 = Zora的脚蹼
 
-career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one). Each branch (the career's skill lines) keeps its own value, shown in the Tree tab.
-= 职业存档槽中最新自动存档文件夹内的career/playerAttributes.json（游戏会载入轮换自动存档中最新的一个，请编辑它）。每个分支（职业的技能线）各有自己的值，显示在Tree标签页中。
-
-Zw Hiebwaffen
-= Zw Hiebwaffen
-
-Zw Schwerter
-= Zw Schwerter
-
-Zwergennase
-= Zwergennase
-
 carried
 = 携带中
 

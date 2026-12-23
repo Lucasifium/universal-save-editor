@@ -20832,18 +20832,6 @@ Zora's Sapphire
 Zora's flippers
 = Aletas de Zora
 
-career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one). Each branch (the career's skill lines) keeps its own value, shown in the Tree tab.
-= career/playerAttributes.json dentro de la carpeta de autoguardado más reciente de una ranura de partida de carrera (el juego carga el más reciente de sus autoguardados rotativos, así que edite ese). Cada rama (las líneas de habilidades de la carrera) tiene su propio valor, que se muestra en la pestaña Tree.
-
-Zw Hiebwaffen
-= Zw Hiebwaffen
-
-Zw Schwerter
-= Zw Schwerter
-
-Zwergennase
-= Zwergennase
-
 carried
 = Llevado
 
