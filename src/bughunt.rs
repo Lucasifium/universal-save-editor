@@ -1471,29 +1471,39 @@ fn er_flag_pack_save() {
 fn souls_flag_save() {
     let path = std::env::var("SAVE_EDITOR_SOULS").expect("SAVE_EDITOR_SOULS");
     let raw = std::fs::read(&path).unwrap();
-    let mut file = raw.clone();
+    let (mut file, none) = (raw.clone(), Value::Null);
     for e in crate::fmt::containers::bnd4_entries(&raw).unwrap() {
         let Some((plain, key, iv)) = crate::fmt::containers::bnd4_open(&raw, &e) else { continue };
-        let Ok(mut doc) = crate::fmt::fromsoft::parse(&plain) else { continue };
+        let Ok(mut doc) = crate::fmt::fromsoft::parse(&plain).or_else(|_| crate::fmt::ds2_world::parse(&plain)) else { continue };
         assert_eq!(doc.to_bytes().unwrap(), plain, "{} must round-trip", e.name);
         let count = |doc: &crate::tree::TreeDoc, s: &str| doc.view.get(s).and_then(Value::as_object).map_or((0, 0), |m| (m.values().filter(|v| v == &&Value::Bool(true)).count(), m.len()));
-        println!("{}: {} name {} ng {:?} bonfires {:?} bosses {:?}", e.name, doc.kind_name, doc.view["Character"].get("Name").unwrap_or(&Value::Null), doc.view["Character"].get("New Game+ cycle"), count(&doc, "Bonfires"), count(&doc, "Bosses defeated"));
-        for s in ["Bonfires", "Bosses defeated"] {
+        println!("{}: {} name {} ng {:?} bonfires {:?} bosses {:?}", e.name, doc.kind_name, doc.view.get("Character").unwrap_or(&none).get("Name").unwrap_or(&Value::Null), doc.view.get("Character").unwrap_or(&none).get("New Game+ cycle"), count(&doc, "Bonfires"), count(&doc, "Bosses defeated"));
+        for s in ["Bonfires", "Bonfire warps", "Bosses defeated"] {
             if let Some(m) = doc.view.get(s).and_then(Value::as_object) {
                 println!("   {s}: {}", m.iter().map(|(k, v)| format!("{}={}", k, v)).collect::<Vec<_>>().join(", "));
             }
         }
-        for s in ["Bonfires", "Bosses defeated"] {
+        for s in ["Bonfires", "Bonfire warps", "Bosses defeated"] {
             let keys: Vec<String> = doc.view.get(s).and_then(Value::as_object).map(|m| m.keys().cloned().collect()).unwrap_or_default();
             for k in keys {
-                doc.set(&format!("/{s}/{}", k.replace('~', "~0").replace('/', "~1")), Value::Bool(true)).unwrap();
+                let p = format!("/{s}/{}", k.replace('~', "~0").replace('/', "~1"));
+                if doc.editable.contains_key(&p) {
+                    doc.set(&p, Value::Bool(true)).unwrap();
+                }
             }
         }
-        if doc.view["Character"].get("Name").is_some() {
+        // Every attunement slot that is open gets the last spell it can have.
+        for i in 1..=14 {
+            let p = format!("/Attuned spells/Slot {i}");
+            if let Some(c) = doc.choices(&p).and_then(|c| c.last().cloned()) {
+                println!("   spell {i}: {c} {:?}", doc.set(&p, Value::from(c.clone())).err());
+            }
+        }
+        if doc.view.get("Character").unwrap_or(&none).get("Name").is_some() {
             doc.set("/Character/Name", Value::from("Test Name")).unwrap();
             assert!(doc.set("/Character/Name", Value::from("12345678901234567")).is_err());
         }
-        if doc.view["Character"].get("New Game+ cycle").is_some() {
+        if doc.view.get("Character").unwrap_or(&none).get("New Game+ cycle").is_some() {
             doc.set("/Character/New Game+ cycle", Value::from(3)).unwrap();
             assert!(doc.set("/Character/New Game+ cycle", Value::from(8)).is_err());
         }
@@ -1503,9 +1513,12 @@ fn souls_flag_save() {
         file = crate::fmt::containers::bnd4_replace(&file, &e.name, &out, key, &iv).unwrap();
         let ent = crate::fmt::containers::bnd4_entries(&file).unwrap().into_iter().find(|x| x.name == e.name).unwrap();
         let (again, _, _) = crate::fmt::containers::bnd4_open(&file, &ent).expect("checksum ok after the edit");
-        let back = crate::fmt::fromsoft::parse(&again).unwrap();
+        let back = crate::fmt::fromsoft::parse(&again).or_else(|_| crate::fmt::ds2_world::parse(&again)).unwrap();
         assert_eq!(back.view, doc.view, "{}: reads back", e.name);
-        println!("  -> {changed} bytes changed; after: name {} ng {:?} bonfires {:?} bosses {:?}", back.view["Character"].get("Name").unwrap_or(&Value::Null), back.view["Character"].get("New Game+ cycle"), count(&back, "Bonfires"), count(&back, "Bosses defeated"));
+        if let Ok(to) = std::env::var("SAVE_EDITOR_OUT") {
+            std::fs::write(format!("{to}/{}-{}", e.name, std::path::Path::new(&path).file_name().unwrap().to_string_lossy()), &again).unwrap();
+        }
+        println!("  -> {changed} bytes changed; after: name {} ng {:?} bonfires {:?} bosses {:?}", back.view.get("Character").unwrap_or(&none).get("Name").unwrap_or(&Value::Null), back.view.get("Character").unwrap_or(&none).get("New Game+ cycle"), count(&back, "Bonfires"), count(&back, "Bosses defeated"));
     }
 }
 

@@ -3,14 +3,40 @@
 //!
 //! The layout follows the public descriptions of the file by Vhati's FTL Profile Editor and
 //! enoy19's ftl-editor (both GPL-3.0; the code here is new, only the layout is shared). Only the
-//! part up to the crew list is read: that holds the run's counters and the ship's hull, fuel,
-//! missiles, drone parts and scrap, and each crew member's health and records.
+//! part up to the ship's systems is read: that holds the run's counters, the ship's hull, fuel,
+//! missiles, drone parts and scrap, each crew member's health, skills and records, the reactor
+//! and the level of every system. What follows can't be found without the ship's floor plan.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "FTL saved game";
 const FORMAT: i32 = 11;
+/// The most reactor power the game's upgrade screen sells.
+const REACTOR: i64 = 25;
+
+/// The systems in the order of the file: name, highest level, and whether it draws reactor power.
+const SYSTEMS: [(&str, i64, bool); 16] = [
+    ("Shields", 8, true),
+    ("Engines", 8, true),
+    ("Oxygen", 3, true),
+    ("Weapon control", 8, true),
+    ("Drone control", 8, true),
+    ("Medbay", 3, true),
+    ("Piloting", 3, false),
+    ("Sensors", 3, false),
+    ("Door system", 3, false),
+    ("Crew teleporter", 3, true),
+    ("Cloaking", 3, true),
+    ("Artillery", 4, true),
+    ("Backup battery", 2, false),
+    ("Clone bay", 3, true),
+    ("Mind control", 3, true),
+    ("Hacking", 3, true),
+];
+
+/// The skills in the order of the file, with the points one mastery takes a human and the others.
+const SKILLS: [(&str, i64, i64); 6] = [("Piloting", 13, 15), ("Engines", 13, 15), ("Shields", 50, 55), ("Weapons", 58, 65), ("Repair skill", 16, 18), ("Combat", 7, 8)];
 
 struct R<'a> {
     d: &'a [u8],
@@ -49,6 +75,38 @@ impl R<'_> {
         self.at = self.at.checked_add(ints.checked_mul(4)?).filter(|e| *e <= self.d.len())?;
         Some(())
     }
+}
+
+/// Where the reactor's power and each installed system's level are, with the least and most
+/// each can be: a level never drops below the bars in use or broken.
+type Power = (usize, i64, Vec<(&'static str, usize, i64, i64)>);
+
+fn power(r: &mut R) -> Option<Power> {
+    let reactor = r.at;
+    let bars = i64::from(r.i32()?);
+    let (mut used, mut found) = (0, vec![]);
+    for (name, most, draws) in SYSTEMS {
+        let at = r.at;
+        let level = i64::from(r.i32()?);
+        if level == 0 {
+            continue;
+        }
+        let (on, broken) = (i64::from(r.i32()?), i64::from(r.i32()?));
+        r.skip(4)?; // ion bars and three timers
+        let battery = i64::from(r.i32()?);
+        r.i32()?; // hack level
+        r.flag()?;
+        r.skip(3)?; // limits set by events
+        // A level the game doesn't sell means a mod's extra rooms have shifted the list.
+        if !(1..=most).contains(&level) || !(0..=level).contains(&on) || !(0..=level).contains(&broken) {
+            return None;
+        }
+        if draws {
+            used += (on - battery).max(0);
+        }
+        found.push((name, at, (on + broken).clamp(1, level), most));
+    }
+    (0..=99).contains(&bars).then_some((reactor, used.min(bars), found))
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -110,7 +168,8 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
         r.skip(2)?; // clone ready, death order
         let tints = r.count(64)?;
         r.skip(tints + 3)?; // tints, mind controlled, saved square, saved room
-        r.skip(6)?; // six skill values
+        let skills = r.at;
+        r.skip(6)?;
         r.flag()?; // male
         let records = r.at;
         r.skip(5)?; // repairs, kills, evasions, jumps, masteries
@@ -121,8 +180,10 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
         if race == "crystal" {
             r.skip(3)?;
         }
-        crew.push((n, name, race, health, records));
+        crew.push((n, name, race, health, records, skills));
     }
+    // A ship changed by a mod may hold more rooms of one system: its systems are left out then.
+    let power = power(&mut r);
 
     let mut b = Builder::new(d);
     b.named(&["Run", "Difficulty"], diff_at, Kind::I32, &["Easy", "Normal", "Hard"])?;
@@ -137,13 +198,25 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
     b.ranged(&["Ship", "Missiles"], missiles, Kind::I32, 0, 999)?;
     b.ranged(&["Ship", "Drone parts"], drones, Kind::I32, 0, 999)?;
     b.ranged(&["Ship", "Hull"], hull, Kind::I32, 1, 30)?;
-    for (n, name, race, health, records) in crew {
+    for (n, name, race, health, records, skills) in crew {
         let who = format!("{} - {name} ({race})", n + 1);
         b.ranged(&["Crew", &who, "Health"], health, Kind::I32, 1, 1000)?;
         b.ranged(&["Crew", &who, "Repairs"], records, Kind::I32, 0, 99_999)?;
         b.ranged(&["Crew", &who, "Combat kills"], records + 4, Kind::I32, 0, 99_999)?;
         b.ranged(&["Crew", &who, "Piloted evasions"], records + 8, Kind::I32, 0, 99_999)?;
         b.ranged(&["Crew", &who, "Jumps survived"], records + 12, Kind::I32, 0, 99_999)?;
+        for (i, (skill, human, other)) in SKILLS.iter().enumerate() {
+            let at = skills + i * 4;
+            let now = i64::from(R { d, at }.i32()?);
+            b.ranged(&["Crew", &who, skill], at, Kind::I32, now.min(0), (2 * if race == "human" { human } else { other }).max(now))?;
+        }
+    }
+    if let Some((reactor, used, systems)) = power {
+        let now = i64::from(R { d, at: reactor }.i32()?);
+        b.ranged(&["Systems", "Reactor"], reactor, Kind::I32, used, REACTOR.max(now))?;
+        for (name, at, lo, hi) in systems {
+            b.ranged(&["Systems", name], at, Kind::I32, lo, hi)?;
+        }
     }
     Some(b.finish(KIND, Checksum::None))
 }
@@ -211,6 +284,18 @@ pub(crate) mod tests {
             int(&mut o, 0); // animation
         }
         int(&mut o, 0); // reversed
+        int(&mut o, 9); // reactor
+        for (n, _) in SYSTEMS.iter().enumerate() {
+            // Shields at level 4 with two bars on, piloting at level 1.
+            let state: &[i32] = match n {
+                0 => &[4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                6 => &[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                _ => &[0],
+            };
+            for v in state {
+                int(&mut o, *v);
+            }
+        }
         o.extend([0u8; 64]); // the rest of the file
         o
     }
@@ -233,6 +318,21 @@ pub(crate) mod tests {
         let back = parse(&out).unwrap();
         assert_eq!(back.view.pointer("/Ship/Scrap").unwrap(), 9999);
         assert_eq!(back.view.pointer("/Crew/1 - Ann (human)/Health").unwrap(), 150);
+    }
+
+    #[test]
+    fn levels_stay_between_the_bars_in_use_and_the_most_sold() {
+        let mut t = parse(&synthetic()).unwrap();
+        assert_eq!(t.view["Systems"], serde_json::json!({"Reactor": 9, "Shields": 4, "Piloting": 1}));
+        for (p, bad, good) in [("Shields", 1, 2), ("Shields", 9, 8), ("Reactor", 1, 2), ("Reactor", 26, 25), ("Piloting", 4, 3)] {
+            let p = format!("/Systems/{p}");
+            assert!(t.set(&p, serde_json::json!(bad)).is_err(), "{p} {bad}");
+            t.set(&p, serde_json::json!(good)).unwrap();
+        }
+        let ann = "/Crew/1 - Ann (human)";
+        assert_eq!((&t.view.pointer(ann).unwrap()["Shields"], &t.view.pointer(ann).unwrap()["Combat"]), (&5.into(), &8.into()));
+        assert!(t.set(&format!("{ann}/Combat"), serde_json::json!(15)).is_err());
+        t.set(&format!("{ann}/Combat"), serde_json::json!(14)).unwrap();
     }
 
     /// A real save: `FTL_SAVE=path cargo test --release --lib ftl_real -- --ignored --nocapture`.

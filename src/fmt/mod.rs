@@ -158,6 +158,7 @@ pub mod xorguess;
 pub mod shifted;
 pub mod ddda;
 pub mod ftl;
+pub mod ftl_profile;
 pub mod hld;
 pub mod payday2;
 pub mod wwz;
@@ -223,6 +224,7 @@ pub fn known_goods(game: &str) -> std::collections::HashSet<&'static str> {
     t.iter().map(|g| g.1).collect()
 }
 pub mod ds2_inv;
+pub mod ds2_world;
 mod ds1_data;
 mod ds1_inv;
 mod ds2_data;
@@ -408,6 +410,7 @@ pub mod ff13_tables;
 pub mod ffr;
 mod persona;
 pub mod p5r;
+pub mod p5r_console;
 mod p5r_forms;
 mod p5r_items;
 mod p5r_tables;
@@ -2161,6 +2164,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if let Some(t) = ftl_profile::parse(d) {
+        return Some(t);
+    }
     if sow::looks(d) {
         if let Ok(t) = sow::parse(d) {
             return Some(t);
@@ -2557,6 +2563,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if fromsoft::detect(d).is_some() {
         if let Ok(t) = fromsoft::parse(d) {
+            return Some(t);
+        }
+    }
+    if ds2_world::looks(d) {
+        if let Ok(t) = ds2_world::parse(d) {
             return Some(t);
         }
     }
