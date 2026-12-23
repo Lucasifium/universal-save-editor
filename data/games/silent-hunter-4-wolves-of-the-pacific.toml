@@ -10,7 +10,7 @@ tiles = [
 ]
 
 [[sections]]
-title = "Captain"
+title = "Ship's captain"
 rows = [
     ["Name", "/CareerTrack 1.CareerStatusHeader/UserPlayerNameDisplayable"],
     ["Renown", "/CareerTrack 1.CareerStatusLast/PlayerCurrentRenown"],
