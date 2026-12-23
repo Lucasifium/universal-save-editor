@@ -34,6 +34,8 @@ pub struct Options {
     pub sum: Option<fmt::sumfind::Sum>,
     /// How the player chose to open the file (File › Open as), when not as detected.
     pub read_as: ReadAs,
+    /// The game screen the player picked, for a save that fits more than one.
+    pub screen: Option<crate::game_ui::Game>,
     /// How many values a tree may hold, from the memory that was free when the file was first
     /// opened. Reading it again (to check a save) must not give up on it, or read it another
     /// way, because less is free now.

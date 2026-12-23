@@ -664,6 +664,24 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
     })
 }
 
+/// Every screen this save fits, the likeliest first. Saves of two games built the same way can
+/// fit both; `path` tells them apart when the file is in one game's save folder.
+pub fn fitting(kind: &str, root: &Value, path: &std::path::Path) -> Vec<Game> {
+    let Some(first) = detect(kind, root) else { return vec![] };
+    let mut out = vec![first];
+    if let Game::Simple(i) = first {
+        out.extend(simple::others(kind, root, i).into_iter().map(Game::Simple));
+    }
+    if out.len() > 1 {
+        let words = |s: &str| crate::game_search::fold(s.split('(').next().unwrap_or(s));
+        if let Some(here) = crate::game_match::by_path(path).map(|g| words(g.name)) {
+            // Stable: the others keep their order.
+            out.sort_by_key(|g| g.name().map(words) != Some(here.clone()));
+        }
+    }
+    out
+}
+
 /// One save-wide action offered in the strip at the top of a screen.
 #[derive(Clone, PartialEq)]
 struct QuickAction {
@@ -2271,6 +2289,22 @@ fn tabs_shown(ui: &mut Ui, id: &str, names: &[String], show: fn(&str) -> &str) -
 mod tests {
     use super::*;
     use serde_json::json;
+
+    #[test]
+    fn a_save_two_games_fit_offers_both_and_the_folder_decides() {
+        let kind = "Unreal Engine save (AfrPersistentUser)";
+        let racers = json!({"ShopData": {"AvailableCoins": 5}, "PlayerStats": {"ChampionshipWon": 1, "QuickRaceWon": 2, "RacesWon": 3, "RacesPlayed": 4}, "CareerProgression": [{"bLocked": false}]});
+        let names = |path: &str| fitting(kind, &racers, std::path::Path::new(path)).iter().filter_map(|g| g.name()).collect::<Vec<_>>();
+        let (spy, xenon) = ("Fast & Furious Spy Racers: Rise of SH1FT3R", "Xenon Racer");
+        // Nothing in the path to go by: the screen the save has always opened on.
+        let plain = names("GameProgression.sav");
+        assert_eq!(plain.len(), 2, "{plain:?}");
+        assert!(plain.contains(&spy) && plain.contains(&xenon));
+        assert_eq!(names("C:/Users/user/AppData/Local/3DClouds/XenonRacer/Saved/SaveGames/GameProgression.sav"), [xenon, spy]);
+        assert_eq!(names("C:/Users/user/AppData/Local/3DClouds/FF/Saved/SaveGames/GameProgression.sav"), [spy, xenon]);
+        // A save only one screen fits offers no choice.
+        assert_eq!(fitting(kind, &json!({"PlayerStats": {"RacesWon": 3}, "CareerProgression": [{"bLocked": false}]}), std::path::Path::new("a.sav")).len(), 1);
+    }
 
     /// A bar means "this far toward the game's own limit". `capped_attribute` calls must say
     /// where the limit comes from (`// cap: ..` on the line above); a value that can go higher,

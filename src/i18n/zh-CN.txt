@@ -36353,9 +36353,6 @@ none found
 {0} {1} not changed, the save can't hold that: {2}
 = {0} 有 {1} 个未更改，存档无法容纳该值：{2}
 
-Words in any order work ("witcher 3" or "3 witcher"), and so do short names made from the initials of the name with its numbers, such as bg3, gta5 or ff7.
-= 单词顺序不限("witcher 3" 或 "3 witcher" 均可),也可以输入由名称首字母加数字组成的简称，例如 bg3、gta5 或 ff7。
-
 Show all {0}
 = 显示全部 {0} 个
 
@@ -41213,9 +41210,6 @@ Click a save to open it. Nothing is written until you save, and the file on disk
 
 The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
 = 每个游戏旁的标记表示可编辑的程度：屏幕（有专门的界面）、数值（按名称列出所有数值）或十六进制（找到你知道的数字后修改）。
-
-Type part of a name, or short names such as bg3 or ff7; the letters holding a match open by themselves.
-= 输入名称的一部分，或 bg3、ff7 这样的简称；含有匹配项的字母会自动展开。
 
 Look through all the usual places on this computer again, for games added since.
 = 重新查找这台电脑上所有常见位置，找出之后新增的游戏。
@@ -61342,3 +61336,36 @@ Bought for the saloon
 
 Vehicles you can drive
 = 可驾驶的车辆
+
+A to Z
+= 按名称
+
+By series
+= 按系列
+
+By genre
+= 按类型
+
+Other games
+= 其他游戏
+
+How the list is grouped while no name is typed
+= 未输入名称时列表的分组方式
+
+Part of a name is enough, in any order and with small typos. Short names work too, such as bg3, gta 5 or re4 remake. Enter picks the first game.
+= 输入名称的一部分即可，顺序不限，有小的拼写错误也没关系。也可以用简称，例如 bg3、gta 5 或 re4 remake。按 Enter 选择第一个游戏。
+
+No name matches exactly. Did you mean:
+= 没有完全匹配的名称。您要找的是不是：
+
+Games found: {0}
+= 找到的游戏：{0}
+
+Type part of a name, or a short name such as bg3 or ff7. The closest match comes first.
+= 输入名称的一部分，或 bg3、ff7 这样的简称。最接近的排在最前面。
+
+This save fits more than one game:
+= 这个存档符合多个游戏：
+
+These games keep their saves the same way. Pick the one you play.
+= 这些游戏的存档方式相同。请选择您玩的那个。
