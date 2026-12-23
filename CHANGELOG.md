@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- Saloon Simulator: new screen for money, bottles, spices, storage and furniture.
+- Snow Plowing Simulator: new screen for money, calories, body temperature and vehicles.
+- Iratus: Lord of the Dead: new screen for level, mana, diggers' souls, minions and body parts.
+- Lost Ruins: new screen for gold, health, mana and items.
+- Contraband Police: new screen for money, experience, items and vehicles.
+- Encased: new screen for combonds, crafting materials, ammunition and other stacks.
+- City of Gangsters: new screen for cash, goods and the crew's actions.
+- The Alters: new screen for the resources and items in storage.
+- The Dungeon of Naheulbeuk: The Amulet of Chaos: new screen for gold, every hero's experience, points, health and astral energy, and the backpack.
+- Pacific Drive: new screen for anchor energy, fuel, car parts and tools.
 - Tony Hawk's Pro Skater 2 (PC): new screen for every pro's cash and stats.
 - Duke Nukem Forever: new screen for ego and ammo.
 - Resident Evil 4 (2007): new screen for pesetas, health and ammo in every slot.

@@ -1,0 +1,17 @@
+name = "Snow Plowing Simulator"
+tab = "Player"
+accent = [90, 150, 200]
+kind = "Snow Plowing Simulator save"
+markers = ["/Player/Money"]
+subtitle = '''SnowPlow.sav from %LOCALAPPDATA%\SPS\Saved\SaveGames. Money, calories, body temperature, and the vehicles you can drive. Close the game first.'''
+tiles = [["Money", "/Player/Money"]]
+
+[[sections]]
+title = "Player"
+rows = [["Money", "/Player/Money"], ["Calories", "/Player/Calories"], ["Body temperature", "/Player/Body temperature"]]
+
+[[tables]]
+title = "Vehicles you can drive"
+path = "/Vehicles"
+name = ["/Vehicle"]
+cols = [["Available", "/Available"]]

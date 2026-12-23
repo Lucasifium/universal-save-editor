@@ -289,7 +289,7 @@ fn last_text(d: &[u8], len_at: usize) -> Option<(Frame, Vec<u8>)> {
     let (n, at) = text_len(rest)?;
     let (text, end) = rest[at..].split_at_checked(n)?;
     let open = text.trim_ascii_start();
-    if end != [NET_END] || !(open.starts_with(b"<") || open.starts_with(b"{")) {
+    if end != [NET_END] || !(open.starts_with(b"<") || open.starts_with(b"{") || open.starts_with(b"[\"")) {
         return None;
     }
     let frame = Frame::NetText(Arc::new(head.to_vec()));

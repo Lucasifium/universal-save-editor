@@ -80,6 +80,15 @@ pub mod saturn;
 pub mod keyed;
 pub mod khazan;
 pub mod dead_island_2;
+pub mod pacific_drive;
+pub mod ue_pieces;
+pub mod the_alters;
+pub mod encased;
+pub mod snow_plowing;
+pub mod saloon_simulator;
+pub mod lost_ruins;
+pub mod city_of_gangsters;
+pub mod naheulbeuk;
 pub mod kirikiri;
 pub mod ksp;
 pub mod acnh;
@@ -1997,6 +2006,46 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if dead_island_2::looks(d) {
         if let Ok(t) = dead_island_2::parse(d) {
+            return Some(t);
+        }
+    }
+    if pacific_drive::looks(d) {
+        if let Ok(t) = pacific_drive::parse(d) {
+            return Some(t);
+        }
+    }
+    if naheulbeuk::looks(d) {
+        if let Ok(t) = naheulbeuk::parse(d) {
+            return Some(t);
+        }
+    }
+    if the_alters::looks(d) {
+        if let Ok(t) = the_alters::parse(d) {
+            return Some(t);
+        }
+    }
+    if city_of_gangsters::looks(d) {
+        if let Ok(t) = city_of_gangsters::parse(d) {
+            return Some(t);
+        }
+    }
+    if encased::looks(d) {
+        if let Ok(t) = encased::parse(d) {
+            return Some(t);
+        }
+    }
+    if saloon_simulator::looks(d) {
+        if let Ok(t) = saloon_simulator::parse(d) {
+            return Some(t);
+        }
+    }
+    if snow_plowing::looks(d) {
+        if let Ok(t) = snow_plowing::parse(d) {
+            return Some(t);
+        }
+    }
+    if lost_ruins::looks(d) {
+        if let Ok(t) = lost_ruins::parse(d) {
             return Some(t);
         }
     }
