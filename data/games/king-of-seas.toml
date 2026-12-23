@@ -1,0 +1,112 @@
+name = "King of Seas"
+tab = "Ship"
+accent = [40, 130, 180]
+kind = "Unreal Engine save (KOSPersistentUser)"
+markers = ["/CurrentGameStats/AllResources"]
+subtitle = '''GameProgression.sav from %LOCALAPPDATA%\3DClouds\KOS\Saved\SaveGames. Gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots. The slot you play keeps its own copy: give it the same values. Close the game first.'''
+tiles = [["Gold", "/CurrentGameStats/AllResources/Golds/Quantity"], ["Level", "/CurrentGameStats/PlayerLevel"], ["Talent points", "/CurrentGameStats/TalentPoints"]]
+
+[[sections]]
+title = "Captain"
+rows = [["Gold", "/CurrentGameStats/AllResources/Golds/Quantity"], ["Level", "/CurrentGameStats/PlayerLevel"], ["Experience", "/CurrentGameStats/PlayerCurrentXp"], ["Talent points", "/CurrentGameStats/TalentPoints"], ["Bounty", "/CurrentGameStats/Bounty/Gold"]]
+
+[[sections]]
+title = "Ship"
+rows = [["Hull", "/CurrentGameStats/HullHp"], ["Crew", "/CurrentGameStats/CrewHp"], ["Sails", "/CurrentGameStats/SailsHp"]]
+
+[[lists]]
+title = "Hold"
+path = "/CurrentGameStats/AllResources"
+shape = "records"
+qty_key = "Quantity"
+names = [
+    ["RepairKit", "Repair kits"],
+    ["Golds", "Gold"],
+    ["PelicanEggs", "Pelican eggs"],
+    ["ChickenThighs", "Chicken thighs"],
+    ["Rum", "Rum"],
+    ["Candies", "Candies"],
+    ["Rubies", "Rubies"],
+    ["Wood", "Wood"],
+    ["Medicines", "Medicines"],
+    ["Carp", "Carp"],
+    ["RedFish", "Red fish"],
+    ["Branzino", "Branzino"],
+    ["SeaBream", "Sea bream"],
+    ["Butterlyfish", "Butterflyfish"],
+    ["Greenfish", "Greenfish"],
+    ["SeaUrchin", "Sea urchin"],
+    ["FightingFish", "Fighting fish"],
+    ["Squid", "Squid"],
+    ["Flounder", "Flounder"],
+    ["Cod", "Cod"],
+    ["ScorpionFish", "Scorpion fish"],
+    ["Mullet", "Mullet"],
+    ["Mackerel", "Mackerel"],
+    ["TrumpetFish", "Trumpet fish"],
+    ["NapoleonFish", "Napoleon fish"],
+    ["ChineseTrumpetFish", "Chinese trumpet fish"],
+    ["StartFish", "Starfish"],
+    ["SwordFish", "Sword fish"],
+    ["AngelFish", "Angel fish"],
+    ["AmazonianDolphin", "Amazonian dolphin"],
+    ["PufferFish", "Puffer fish"],
+    ["TangFish", "Tang fish"],
+    ["BridesmaidFish", "Bridesmaid fish"],
+    ["Tuna", "Tuna"],
+    ["RedOctopus", "Red octopus"],
+    ["GoldenCrab", "Golden crab"],
+    ["Ray", "Ray"],
+    ["BlackDevil", "Black devil"],
+]
+
+[[lists]]
+title = "Bank"
+path = "/CurrentGameStats/BankResources"
+shape = "map"
+names = [
+    ["EDCResourceType::R_RepairKit", "Repair kits"],
+    ["EDCResourceType::R_Golds", "Gold"],
+    ["EDCResourceType::R_PelicanEggs", "Pelican eggs"],
+    ["EDCResourceType::R_ChickenThighs", "Chicken thighs"],
+    ["EDCResourceType::R_Rum", "Rum"],
+    ["EDCResourceType::R_Candies", "Candies"],
+    ["EDCResourceType::R_Rubies", "Rubies"],
+    ["EDCResourceType::R_Wood", "Wood"],
+    ["EDCResourceType::R_Medicines", "Medicines"],
+    ["EDCResourceType::R_Carp", "Carp"],
+    ["EDCResourceType::R_RedFish", "Red fish"],
+    ["EDCResourceType::R_Branzino", "Branzino"],
+    ["EDCResourceType::R_SeaBream", "Sea bream"],
+    ["EDCResourceType::R_Butterlyfish", "Butterflyfish"],
+    ["EDCResourceType::R_Greenfish", "Greenfish"],
+    ["EDCResourceType::R_SeaUrchin", "Sea urchin"],
+    ["EDCResourceType::R_FightingFish", "Fighting fish"],
+    ["EDCResourceType::R_Squid", "Squid"],
+    ["EDCResourceType::R_Flounder", "Flounder"],
+    ["EDCResourceType::R_Cod", "Cod"],
+    ["EDCResourceType::R_ScorpionFish", "Scorpion fish"],
+    ["EDCResourceType::R_Mullet", "Mullet"],
+    ["EDCResourceType::R_Mackerel", "Mackerel"],
+    ["EDCResourceType::R_TrumpetFish", "Trumpet fish"],
+    ["EDCResourceType::R_NapoleonFish", "Napoleon fish"],
+    ["EDCResourceType::R_ChineseTrumpetFish", "Chinese trumpet fish"],
+    ["EDCResourceType::R_StartFish", "Starfish"],
+    ["EDCResourceType::R_SwordFish", "Sword fish"],
+    ["EDCResourceType::R_AngelFish", "Angel fish"],
+    ["EDCResourceType::R_AmazonianDolphin", "Amazonian dolphin"],
+    ["EDCResourceType::R_PufferFish", "Puffer fish"],
+    ["EDCResourceType::R_TangFish", "Tang fish"],
+    ["EDCResourceType::R_BridesmaidFish", "Bridesmaid fish"],
+    ["EDCResourceType::R_Tuna", "Tuna"],
+    ["EDCResourceType::R_RedOctopus", "Red octopus"],
+    ["EDCResourceType::R_GoldenCrab", "Golden crab"],
+    ["EDCResourceType::R_Ray", "Ray"],
+    ["EDCResourceType::R_BlackDevil", "Black devil"],
+]
+
+[[tables]]
+title = "Save slots"
+path = "/AllSaveGame"
+name = ["/PirateName"]
+cols = [["Gold", "/AllResources/Golds/Quantity"], ["Level", "/PlayerLevel"], ["Experience", "/PlayerCurrentXp"]]

@@ -45,7 +45,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let at = balance(d).filter(|_| looks(d)).ok_or("This is not a Jagged Alliance 2 save this program knows.")?;
     let name: Vec<u16> = d[NAME..NAME + 2 * NAME_CHARACTERS].chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|c| *c != 0).collect();
     let mut b = Builder::new(d);
-    b.info(&["Save", "Name"], String::from_utf16_lossy(&name));
+    // Localised versions keep the bytes of their Windows code page, one to a character.
+    let bytes: Option<Vec<u8>> = name.iter().map(|&c| u8::try_from(c).ok()).collect();
+    b.info(&["Save", "Name"], bytes.map_or_else(|| String::from_utf16_lossy(&name), |bytes| super::bethesda_legacy_text(&bytes)));
     b.info(&["Save", "Day"], u32_at(d, DAY).unwrap_or_default());
     b.info(&["Save", "Time"], format!("{:02}:{:02}", d[HOUR], d[MINUTE]));
     b.info(&["Team", "Mercenaries"], d[MERCS]);

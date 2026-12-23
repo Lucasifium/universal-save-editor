@@ -1,0 +1,58 @@
+name = "Metal Slug Tactics"
+tab = "Barracks"
+accent = [220, 150, 40]
+markers = ["/_credits", "/_characters", "/_weapons"]
+subtitle = '''Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.'''
+tiles = [["Credits", "/_credits"]]
+
+[[sections]]
+title = "Barracks"
+rows = [["Credits", "/_credits"]]
+
+[[tables]]
+title = "Characters"
+path = "/_characters"
+name = ["/_characterId"]
+cols = [["Unlocked", "/_isUnlocked"], ["Loadouts unlocked", "/_unlockedKit"], ["Prestige", "/_prestigeLevel"], ["Tokens", "/_token"]]
+
+[[tables]]
+title = "Weapons"
+path = "/_weapons"
+name = ["/_weaponId"]
+cols = [["Unlocked", "/_isUnlocked"]]
+names = [
+    ["HandGun.weapon", "Handgun"],
+    ["MachineGun.weapon", "Machine gun"],
+    ["Focused blast.weapon", "Focused blast"],
+    ["Double S.weapon", "Double S"],
+    ["Synchronizer.weapon", "Synchronizer"],
+    ["Flatline.weapon", "Flatline"],
+    ["Double flick.weapon", "Double flick"],
+    ["Agony.weapon", "Agony"],
+    ["Grenade.weapon", "Grenade"],
+    ["GrenadeLauncher.weapon", "Grenade launcher"],
+    ["Tatsumaki.weapon", "Tatsumaki"],
+    ["Tonfa.weapon", "Tonfa"],
+    ["Pierced shotgun.weapon", "Pierced shotgun"],
+    ["Molotov.weapon", "Molotov"],
+    ["Hearth.weapon", "Hearth"],
+    ["Scrutiny.weapon", "Scrutiny"],
+    ["Precious.weapon", "Precious"],
+    ["Automatic Handgun.weapon", "Automatic Handgun"],
+    ["Wrench.weapon", "Wrench"],
+    ["Glitter bomb.weapon", "Glitter bomb"],
+    ["Knife.weapon", "Knife"],
+    ["Tiny Shotgun.weapon", "Tiny Shotgun"],
+    ["Presence.weapon", "Presence"],
+    ["Bruteforce.weapon", "Bruteforce"],
+    ["Afterburn.weapon", "Afterburn"],
+    ["Flying punch.weapon", "Flying punch"],
+    ["Punch packer.weapon", "Punch packer"],
+]
+
+[[tables]]
+title = "Rerolls"
+path = "/_rerolls"
+name = ["/_rerollId"]
+cols = [["Uses", "/_maxUses"]]
+names = [["Margaret.reroll", "Margaret"], ["Arsenal.reroll", "Arsenal"], ["Rumi.reroll", "Rumi"]]

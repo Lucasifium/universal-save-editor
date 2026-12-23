@@ -1,0 +1,36 @@
+name = "The Last of Us Part II"
+tab = "Characters"
+accent = [90, 110, 120]
+kind = "The Last of Us Part II save"
+markers = ["/Player"]
+subtitle = '''USR-DATA from Documents\The Last of Us Part II\<id>\savedata\SAVEFILE<slot>. Health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon. Close the game first.'''
+
+[[tables]]
+title = "Player"
+path = "/Player"
+name = []
+cols = [["Ellie", "/Ellie"], ["Abby", "/Abby"]]
+
+[[tables]]
+title = "Crafting materials"
+path = "/Crafting materials"
+name = []
+cols = [["Ellie", "/Ellie"], ["Abby", "/Abby"]]
+
+[[tables]]
+title = "Ready to use"
+path = "/Ready to use"
+name = []
+cols = [["Ellie", "/Ellie"], ["Abby", "/Abby"]]
+
+[[tables]]
+title = "Ammunition"
+path = "/Ammunition"
+name = []
+cols = [["Ellie", "/Ellie"], ["Abby", "/Abby"]]
+
+[[tables]]
+title = "Rounds loaded"
+path = "/Rounds loaded"
+name = []
+cols = [["Ellie", "/Ellie"], ["Abby", "/Abby"]]

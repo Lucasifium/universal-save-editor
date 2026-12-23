@@ -1,0 +1,15 @@
+name = "The Precinct"
+tab = "Officer"
+accent = [60, 110, 190]
+kind = "BSON"
+markers = ["/MGR_PLAYERUPGRADEMANAGER.UpgradePoints", "/MGR_PLAYER.Pistol"]
+subtitle = '''AllManagers.dat.bson from AppData\LocalLow\Fallen Tree Games Ltd\The Precinct. Upgrade points and the ammunition for every weapon. Close the game first.'''
+tiles = [["Upgrade points", "/MGR_PLAYERUPGRADEMANAGER.UpgradePoints"], ["Rank", "/MGR_PLAYER.RankWhenSaved"]]
+
+[[sections]]
+title = "Officer"
+rows = [["Upgrade points", "/MGR_PLAYERUPGRADEMANAGER.UpgradePoints"], ["Metal detector allowed", "/MGR_PLAYER.MetalDetectorAllowed"], ["Partner does the paperwork", "/MGR_PLAYER.DelegatePaperwork"]]
+
+[[sections]]
+title = "Ammunition"
+rows = [["Pistol", "/MGR_PLAYER.Pistol"], ["Special handgun", "/MGR_PLAYER.Special_Handgun"], ["9 mm submachine gun", "/MGR_PLAYER.SMG9mm"], ["V80 MP", "/MGR_PLAYER.V80MP"], ["ARM-16", "/MGR_PLAYER.ARM16"], ["SV-47", "/MGR_PLAYER.SV47"], ["Semi-automatic rifle", "/MGR_PLAYER.Semiauto_Rifle"], ["Pump shotgun", "/MGR_PLAYER.Pump_Shotgun"], ["Automatic shotgun", "/MGR_PLAYER.Auto_Shotgun"], ["Sawed-off shotgun", "/MGR_PLAYER.Sawedoff_Shotgun"], ["Minigun", "/MGR_PLAYER.Minigun"], ["Grenades", "/MGR_PLAYER.Grenade"], ["Explosives", "/MGR_PLAYER.Explosive"], ["Stun gun", "/MGR_PLAYER.ElectroShock"], ["Fire extinguisher", "/MGR_PLAYER.FireExtinguisher"]]

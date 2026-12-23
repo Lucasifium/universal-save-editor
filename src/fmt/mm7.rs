@@ -142,11 +142,11 @@ const GAMES: [Game; 3] = [
             ("Skill points", 0x1410, Kind::U32, 0, 99_999),
             ("Health", 0x1414, Kind::I32, -9_999, 9_999),
             ("Spell points", 0x1418, Kind::I32, 0, 9_999),
-            ("Fire resistance", 0x1254, Kind::I16, 0, 999),
-            ("Cold resistance", 0x1258, Kind::I16, 0, 999),
-            ("Electricity resistance", 0x125C, Kind::I16, 0, 999),
-            ("Poison resistance", 0x1260, Kind::I16, 0, 999),
-            ("Magic resistance", 0x1264, Kind::I16, 0, 999),
+            ("Fire resistance", 0x1254, Kind::U16, 0, 999),
+            ("Cold resistance", 0x1258, Kind::U16, 0, 999),
+            ("Electricity resistance", 0x125C, Kind::U16, 0, 999),
+            ("Poison resistance", 0x1260, Kind::U16, 0, 999),
+            ("Magic resistance", 0x1264, Kind::U16, 0, 999),
         ],
         skills: (0x60, &SKILLS_VI),
         spells: (0xBF, &SPELLS_VI),
@@ -181,12 +181,12 @@ const GAMES: [Game; 3] = [
             ("Skill points", 0x1938, Kind::U32, 0, 99_999),
             ("Health", 0x193C, Kind::I32, -9_999, 9_999),
             ("Spell points", 0x1940, Kind::I32, 0, 9_999),
-            ("Fire resistance", 0x1774, Kind::I16, 0, 999),
-            ("Air resistance", 0x1776, Kind::I16, 0, 999),
-            ("Water resistance", 0x1778, Kind::I16, 0, 999),
-            ("Earth resistance", 0x177A, Kind::I16, 0, 999),
-            ("Mind resistance", 0x1782, Kind::I16, 0, 999),
-            ("Body resistance", 0x1784, Kind::I16, 0, 999),
+            ("Fire resistance", 0x1774, Kind::U16, 0, 999),
+            ("Air resistance", 0x1776, Kind::U16, 0, 999),
+            ("Water resistance", 0x1778, Kind::U16, 0, 999),
+            ("Earth resistance", 0x177A, Kind::U16, 0, 999),
+            ("Mind resistance", 0x1782, Kind::U16, 0, 999),
+            ("Body resistance", 0x1784, Kind::U16, 0, 999),
         ],
         skills: (0x108, &SKILLS),
         spells: (0x192, &SPELLS),
@@ -218,12 +218,12 @@ const GAMES: [Game; 3] = [
             ("Skill points", 0x1BF4, Kind::U32, 0, 99_999),
             ("Health", 0x1BF8, Kind::I32, -9_999, 9_999),
             ("Spell points", 0x1BFC, Kind::I32, 0, 9_999),
-            ("Fire resistance", 0x1A08, Kind::I16, 0, 999),
-            ("Air resistance", 0x1A0A, Kind::I16, 0, 999),
-            ("Water resistance", 0x1A0C, Kind::I16, 0, 999),
-            ("Earth resistance", 0x1A0E, Kind::I16, 0, 999),
-            ("Mind resistance", 0x1A16, Kind::I16, 0, 999),
-            ("Body resistance", 0x1A18, Kind::I16, 0, 999),
+            ("Fire resistance", 0x1A08, Kind::U16, 0, 999),
+            ("Air resistance", 0x1A0A, Kind::U16, 0, 999),
+            ("Water resistance", 0x1A0C, Kind::U16, 0, 999),
+            ("Earth resistance", 0x1A0E, Kind::U16, 0, 999),
+            ("Mind resistance", 0x1A16, Kind::U16, 0, 999),
+            ("Body resistance", 0x1A18, Kind::U16, 0, 999),
         ],
         skills: (0x378, &SKILLS_VIII),
         spells: (0x406, &SPELLS),
@@ -283,6 +283,11 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         b.info(&[at[0], at[1], "Name"], who.as_str());
         b.named(&[at[0], at[1], "Class"], c + g.class, Kind::U8, g.classes);
         for &(label, off, kind, lo, hi) in g.row {
+            // A lich in VIII resists mind and body with 65,000, which the game shows as immune.
+            if label.ends_with("resistance") && d.get(c + off..c + off + 2).is_some_and(|v| u16::from_le_bytes([v[0], v[1]]) >= 65_000) {
+                b.info(&[at[0], at[1], label], "Immune");
+                continue;
+            }
             b.ranged(&[at[0], at[1], label], c + off, kind, lo, hi);
         }
         for (i, label) in ATTRIBUTES.into_iter().enumerate() {

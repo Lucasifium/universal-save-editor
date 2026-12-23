@@ -73,7 +73,7 @@ const LOKR: Spec = Spec {
         ],
     }],
     lists: &[],
-    tables: &[Table { title: tx("Heroes"), path: "/heroRosterData/data", name: &["/id"], only: &[], cols: &[(tx("Experience"), "/xp"), (tx("Unlocked"), "/unlocked")], names: &[] }],
+    tables: &[Table { title: tx("Heroes"), path: "/heroRosterData/data", name: &["/id"], only: &[], cols: &[(tx("Experience"), "/xp"), (tx("Unlocked"), "/unlocked")], names: &[("ArcaneMage", "Arcane Mage"), ("DemonOloch", "Demon Oloch"), ("FemaleKnight", "Female Knight"), ("OrcCleaver", "Orc Cleaver"), ("SylvanElf", "Sylvan Elf")] }],
 };
 
 // ------------------------------------------------------------------ Trimps
@@ -543,7 +543,14 @@ const KING_ARTHUR: Spec = Spec {
         name: &["/HeroType"],
         only: &[],
         cols: &[(tx("Level"), "/Level"), (tx("Experience"), "/xp"), (tx("Skill points"), "/extraskillpoints"), (tx("Enemies killed"), "/EnemiesKilled")],
-        names: &[],
+        names: &[
+            ("SirKay", "Sir Kay"), ("SirMordred", "Sir Mordred"), ("LadyDindraine", "Lady Dindraine"), ("SirEctor", "Sir Ector"),
+            ("SirTegyr", "Sir Tegyr"), ("SirLeodegrance", "Sir Leodegrance"), ("LadyGuinevere", "Lady Guinevere"), ("WhiteKnight", "White Knight"),
+            ("SirLucan", "Sir Lucan"), ("SirPercival", "Sir Percival"), ("SirLancelot", "Sir Lancelot"), ("SirGalahad", "Sir Galahad"),
+            ("SirTristan", "Sir Tristan"), ("SirPelleas", "Sir Pelleas"), ("SirBalan", "Sir Balan"), ("SirBors", "Sir Bors"),
+            ("SirYvain", "Sir Yvain"), ("FaerieKnight", "Faerie Knight"), ("LadyBoudicea", "Lady Boudicea"), ("SirAlun", "Sir Alun"),
+            ("SirBrunorleNoir", "Sir Brunor le Noir"),
+        ],
     }],
 };
 
