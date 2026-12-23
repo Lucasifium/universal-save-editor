@@ -1,0 +1,6 @@
+name = "Car Mechanic Simulator 2018 upgrades"
+tab = "Upgrades"
+accent = [230, 120, 40]
+kind = ".NET BinaryFormatter (UpgradeSystemData)"
+markers = ["/id/0", "/unlocked/0/0"]
+subtitle = "upgrades.dat from a profile folder (profile0 …) of the game's Saves folder: the garage and skill upgrades. Money and level are in GlobalData.dat beside it. Close the game first."

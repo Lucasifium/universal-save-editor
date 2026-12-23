@@ -50,6 +50,7 @@ pub mod keyed;
 pub mod kirikiri;
 pub mod ksp;
 pub mod acnh;
+pub mod acnl;
 pub mod fe_engage;
 pub mod adf;
 pub mod forest;
@@ -139,6 +140,7 @@ pub mod xorguess;
 pub mod shifted;
 pub mod ddda;
 pub mod ftl;
+pub mod ftl_profile;
 pub mod hld;
 pub mod payday2;
 pub mod wwz;
@@ -204,6 +206,7 @@ pub fn known_goods(game: &str) -> std::collections::HashSet<&'static str> {
     t.iter().map(|g| g.1).collect()
 }
 pub mod ds2_inv;
+pub mod ds2_world;
 mod ds1_data;
 mod ds1_inv;
 mod ds2_data;
@@ -389,6 +392,7 @@ pub mod ff13_tables;
 pub mod ffr;
 mod persona;
 pub mod p5r;
+pub mod p5r_console;
 mod p5r_forms;
 mod p5r_items;
 mod p5r_tables;
@@ -579,6 +583,7 @@ pub mod dw7xl;
 pub mod wo3u;
 pub mod sw5;
 pub mod sow;
+pub mod starfield;
 pub mod stars;
 pub mod wo1;
 pub mod sw2;
@@ -732,6 +737,7 @@ pub mod pkm_nds;
 pub mod pkm_rules;
 pub mod pkm_switch;
 pub mod pokemon3;
+pub mod pokemon_gc;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod sqlite;
 #[cfg(not(target_arch = "wasm32"))]
@@ -1228,6 +1234,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if acnl::looks(d) {
+        if let Ok(t) = acnl::parse(d) {
+            return Some(t);
+        }
+    }
+    if pokemon_gc::looks(d) {
+        if let Ok(t) = pokemon_gc::parse(d) {
+            return Some(t);
+        }
+    }
     if pkm_bdsp::looks(d) {
         if let Ok(t) = pkm_bdsp::parse(d) {
             return Some(t);
@@ -1315,6 +1331,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if morrowind::looks(d) {
         if let Ok(t) = morrowind::parse(d) {
+            return Some(t);
+        }
+    }
+    if starfield::looks(d) {
+        if let Ok(t) = starfield::parse(d) {
             return Some(t);
         }
     }
@@ -2149,6 +2170,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if let Some(t) = ftl_profile::parse(d) {
+        return Some(t);
+    }
     if sow::looks(d) {
         if let Ok(t) = sow::parse(d) {
             return Some(t);
@@ -2545,6 +2569,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if fromsoft::detect(d).is_some() {
         if let Ok(t) = fromsoft::parse(d) {
+            return Some(t);
+        }
+    }
+    if ds2_world::looks(d) {
+        if let Ok(t) = ds2_world::parse(d) {
             return Some(t);
         }
     }

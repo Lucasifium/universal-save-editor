@@ -14,7 +14,7 @@
 //! decrypted block isn't part of the data).
 
 use super::ds1_data::{Upgrade, ARMOR_INFO, ARMOR_ORDER, CARRY, GOODS_KNOWN, GOODS_ORDER, KEY_GOODS, RING_ORDER, WEAPON_INFO, WEAPON_ORDER};
-use super::ds1_more::{self, Flask, More};
+use super::ds1_more::{self, attuned, Flask, More, ATTUNED, SPELL_SLOTS};
 use super::ds1_items::{ARMOR, GOODS, RINGS, WEAPONS};
 use super::er_inv::{Names, NO_AFFINITY};
 use super::sekiro_inv::EMPTY;
@@ -35,8 +35,6 @@ const EQUIP_SLOTS: usize = 20;
 const COMMON_COUNT: usize = 0x354;
 const KEY_COUNT: usize = 0x358;
 const HIGHEST: usize = 0xE360;
-/// Twelve attuned spells: goods id and uses left.
-const ATTUNED: usize = 0xE364;
 /// Remastered only: the best weapon level reached, which online matchmaking goes by.
 const WEAPON_LEVEL: usize = 0x169;
 /// Everything from the equipment on lies this much earlier in Prepare to Die Edition.
@@ -212,6 +210,12 @@ fn order(kind: Kind, base: u32) -> u32 {
     near.min_by_key(|e| e.0.abs_diff(base)).map_or(0, |e| e.1)
 }
 
+/// Every sorcery, pyromancy and miracle: its name and goods id.
+pub fn spells() -> &'static Vec<(String, u32)> {
+    static S: OnceLock<Vec<(String, u32)>> = OnceLock::new();
+    S.get_or_init(|| GOODS_KNOWN.iter().filter(|id| (3000..6000).contains(*id)).map(|&id| (names(Kind::Good).name(id, "Item"), id)).collect())
+}
+
 pub fn is_estus(good: u32) -> bool {
     (200..=215).contains(&good)
 }
@@ -300,7 +304,7 @@ pub fn build(d: &[u8], ptde: bool, first_leaf: usize, root: &mut Map<String, Val
         return None;
     }
     let equipped: Vec<(usize, usize)> = (0..EQUIP_SLOTS).map(|i| (u32_at(d, EQUIPPED - shift + i * 4) as usize, EQUIPPED_IDS - shift + i * 4)).collect();
-    let attuned: Vec<u32> = (0..12).map(|i| u32_at(d, ATTUNED - shift + i * 8)).collect();
+    let attuned: Vec<u32> = (0..SPELL_SLOTS).map(|i| u32_at(d, ATTUNED - shift + i * 8)).collect();
     let mut rows: Vec<Row> = vec![];
     let mut flasks = vec![];
     let mut sections: Vec<(&str, Map<String, Value>)> = ["Items", "Key items", "Weapons", "Armor", "Rings"].iter().map(|s| (*s, Map::new())).collect();
@@ -364,7 +368,7 @@ pub fn build(d: &[u8], ptde: bool, first_leaf: usize, root: &mut Map<String, Val
     for (s, m) in sections {
         root.insert(s.into(), Value::Object(m));
     }
-    let more = ds1_more::build(d, flasks, first_leaf + rows.len() * 4, root, editable);
+    let more = ds1_more::build(d, ptde, flasks, first_leaf + rows.len() * 4, root, editable);
     Some(Inventory { rows, first_leaf, shift, more })
 }
 
@@ -429,9 +433,16 @@ impl Inventory {
     }
 
     pub fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        if self.more.owns(leaf) {
+            return self.more.check_with(leaf, v, view, &|n| self.carried(n, view));
+        }
         self.check(leaf, v)?;
         let Some((row, 0)) = self.row(leaf) else { return Ok(()) };
         let name = v.as_str().unwrap_or(EMPTY);
+        let now = Self::get(row, view, 0).and_then(Value::as_str).unwrap_or(EMPTY);
+        if row.kind == Kind::Good && name != now && attuned(view).contains(&now) {
+            return Err(format!("{now} is attuned: take it out of its spell slot first"));
+        }
         if name != EMPTY && name != row.orig_name && self.taken(row, view).contains(name) {
             return Err(is_there(name));
         }
@@ -467,6 +478,10 @@ impl Inventory {
         out
     }
 
+    fn carried(&self, name: &str, view: &Value) -> bool {
+        self.rows.iter().any(|r| r.kind == Kind::Good && Self::get(r, view, 0).and_then(Value::as_str) == Some(name))
+    }
+
     /// What the other rows hold, for the kinds that are kept once with a quantity.
     fn taken<'a>(&self, row: &Row, view: &'a Value) -> BTreeSet<&'a str> {
         if !row.kind.stacks() {
@@ -477,7 +492,7 @@ impl Inventory {
     }
 
     pub fn choices(&self, leaf: usize, view: &Value) -> Option<Arc<Vec<String>>> {
-        let Some((row, f)) = self.row(leaf) else { return self.more.choices(leaf) };
+        let Some((row, f)) = self.row(leaf) else { return self.more.choices(leaf, view, &|n| self.carried(n, view)) };
         if f == 3 {
             let name = Self::get(row, view, 0).and_then(Value::as_str).unwrap_or(EMPTY);
             let base = if name == EMPTY { None } else { Self::id_in(row, name) };
@@ -506,7 +521,8 @@ impl Inventory {
     }
 
     pub fn write(&self, out: &mut [u8], view: &Value, changes: &[(usize, Value)]) -> Result<(), String> {
-        self.more.write(out, view, changes)?;
+        // A spell that was attuned without being carried can stay that way.
+        self.more.write(out, view, changes, &|n| self.carried(n, view) || !self.rows.iter().any(|r| r.orig_name == n))?;
         let touched: BTreeSet<usize> = changes.iter().filter_map(|(l, _)| l.checked_sub(self.first_leaf).map(|i| i / 4)).filter(|&r| r < self.rows.len()).collect();
         if touched.is_empty() {
             return Ok(());

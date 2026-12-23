@@ -8,6 +8,7 @@
 mod arpg;
 mod borderlands;
 mod cult;
+mod catalog;
 mod cuphead;
 mod balatro;
 mod brotato;
@@ -16,7 +17,11 @@ mod noita;
 mod unlocks;
 mod vampire;
 mod isaac;
+mod ftl;
+mod space;
+mod worldbox;
 mod spire;
+mod spire2;
 mod gungeon;
 mod hades;
 mod team_cherry;
@@ -34,6 +39,7 @@ pub mod stardew;
 mod deus_ex;
 mod dragon_age;
 mod fallout12;
+mod fallout_shelter;
 mod fromsoft;
 mod souls;
 pub mod minecraft;
@@ -77,6 +83,7 @@ mod nier;
 mod nioh2;
 mod nightreign;
 mod sims;
+mod slime;
 mod sotf;
 mod screens2;
 pub mod stellaris;
@@ -191,8 +198,10 @@ mod mortal_shell_2;
 mod schedule1;
 mod mhwilds;
 mod ffpr;
+mod roads;
 pub mod rpgmaker;
 mod woh;
+mod workshop;
 mod xc3;
 mod yakuza7;
 #[cfg(not(target_arch = "wasm32"))]
@@ -504,12 +513,12 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
     Some(match kind {
         "Elden Ring character" => Game::EldenRing,
         "Dark Souls III character" => Game::DarkSouls3,
-        "Dark Souls II character" => Game::DarkSouls2,
+        "Dark Souls II character" | crate::fmt::ds2_world::KIND => Game::DarkSouls2,
         "Dark Souls character" => Game::DarkSouls1,
         "Sekiro character" => Game::Sekiro,
         "Terraria player" => Game::Terraria,
         "Terraria world" => Game::TerrariaWorld,
-        k if k.starts_with("Pok\u{00E9}mon") && k != crate::fmt::classics::PTCG => Game::Pokemon,
+        k if k.starts_with("Pok\u{00E9}mon") && ![crate::fmt::classics::PTCG, crate::fmt::pokemon_gc::COLOSSEUM, crate::fmt::pokemon_gc::XD].contains(&k) => Game::Pokemon,
         crate::fmt::essentials::KIND if crate::fmt::essentials::is_infinite_fusion(root) => Game::InfiniteFusion,
         crate::fmt::essentials::KIND | crate::fmt::essentials_classic::KIND => Game::Essentials,
         "Fallout 1 save" | "Fallout 2 save" => Game::Fallout12,
@@ -1170,7 +1179,7 @@ pub struct GameCtx<'a> {
     /// where every value can be edited.
     pub tree: Option<&'a TreeDoc>,
     pub edits: Vec<(String, Value)>,
-    /// For saves inside an archive (a Cairn slot pack): the entry open now and all entries.
+    /// For saves inside an archive (a Cairn slot pack, a FromSoftware save): the entry open now and all entries.
     /// The third item is the entry the game itself would load (Cairn: the newest save).
     pub archive: Option<(&'a str, &'a [String], Option<&'a str>)>,
     /// An entry of that archive the screen asked to open instead.
@@ -2228,6 +2237,7 @@ mod tests {
         assert_eq!(detect("Elden Ring character", &json!({})), Some(Game::EldenRing));
         assert_eq!(detect("Pok\u{00E9}mon Crystal", &json!({})), Some(Game::Pokemon));
         assert_ne!(detect(crate::fmt::classics::PTCG, &json!({"Medals": {}})), Some(Game::Pokemon));
+        assert_ne!(detect(crate::fmt::pokemon_gc::XD, &json!({"Trainer": {"Pok\u{00E9} Coupons": 0}})), Some(Game::Pokemon));
         assert_eq!(detect("Lua table", &json!({"GAME": {"dollars": 4}, "cardAreas": {}})), Some(Game::Balatro));
         assert_eq!(detect("Lua table", &json!({"unlocked": {"j_joker": true}, "discovered": {}, "alerted": {}})), Some(Game::BalatroMeta));
         assert_eq!(detect("JSON", &json!({"playerData": {"geo": 1}})), Some(Game::HollowKnight));
@@ -2261,6 +2271,8 @@ mod tests {
         assert_eq!(detect("Divinity: Original Sin 2 save", &json!({})), Some(Game::Dos2));
         assert_eq!(detect("Baldur's Gate 3 save", &json!({})), Some(Game::Bg3));
         assert_eq!(detect("JSON", &json!({"player": {"Money": 1}, "party": {"m_EntityData": []}})), Some(Game::Pathfinder));
+        let trader = json!({"player": {"Money": 0, "Scrap": {"m_Value": 5}, "ProfitFactor": {"InitialValue": 10}}, "party": {"m_EntityData": []}});
+        assert!(matches!(detect("JSON", &trader), Some(Game::Simple(i)) if simple::game_name(i) == "Warhammer 40,000: Rogue Trader"));
         assert_eq!(detect("Borderlands: The Pre-Sequel character", &json!({})), Some(Game::Borderlands));
         assert_eq!(detect("Borderlands 3 character", &json!({})), Some(Game::Borderlands3));
         assert_eq!(detect("Tiny Tina's Wonderlands character", &json!({})), Some(Game::Wonderlands));

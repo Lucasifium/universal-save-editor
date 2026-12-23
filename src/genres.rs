@@ -411,6 +411,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Spyro Reignited Trilogy", "action"),
     ("Star Wars Episode I: Racer", "simulation"),
     ("StarCraft", "strategy"),
+    ("Starfield", "rpg"),
     ("Startup Company", "simulation"),
     ("Startup Panic", "simulation"),
     ("Steven Universe: Unleash the Light", "rpg"),

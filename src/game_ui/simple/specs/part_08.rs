@@ -439,6 +439,118 @@ pub(super) const ACNH_ISLAND: Spec = Spec {
     ],
 };
 
+pub(super) const ACNL: Spec = Spec {
+    name: "Animal Crossing: New Leaf",
+    tab: "Town",
+    accent: (90, 170, 120),
+    kind: Some(crate::fmt::acnl::KIND),
+    markers: &["/Residents"],
+    subtitle: "garden.dat, or garden_plus.dat after the Welcome amiibo update. Each resident's Bells, medals and items, turnip prices and the villagers.",
+    tiles: &[("Town", "/Town/Name"), ("Days played", "/Town/Days played")],
+    sections: &[Section { title: "Town", rows: &[("Native fruit", "/Town/Native fruit")] }],
+    lists: &[],
+    tables: &[
+        Table {
+            title: "Residents",
+            path: "/Residents",
+            name: &["/Name"],
+            only: &[],
+            cols: &[
+                ("Bells carried", "/Bells carried"), ("Bells in the bank", "/Bells in the bank"), ("Medals", "/Medals"), ("MEOW Coupons", "/MEOW Coupons"),
+            ],
+            names: &[],
+        },
+        Table { title: "Turnip prices", path: "/Turnip prices", name: &[], only: &[], cols: &[("Morning", "/Morning"), ("Afternoon", "/Afternoon")], names: &[] },
+        Table { title: "Villagers", path: "/Villagers", name: &["/Name"], only: &[], cols: &[("Personality", "/Personality"), ("Catchphrase", "/Catchphrase")], names: &[] },
+        Table { title: "Pockets", path: "/Pockets", name: &["/Resident"], only: &[], cols: &[("Slot", "/Slot"), ("Item", "/Item"), ("Count", "/Count")], names: &[] },
+        Table { title: "Island box", path: "/Island box", name: &["/Resident"], only: &[], cols: &[("Slot", "/Slot"), ("Item", "/Item"), ("Count", "/Count")], names: &[] },
+        Table { title: "Dressers", path: "/Dressers", name: &["/Resident"], only: &[], cols: &[("Slot", "/Slot"), ("Item", "/Item"), ("Count", "/Count")], names: &[] },
+        Table { title: "Secret storage", path: "/Secret storage", name: &["/Resident"], only: &[], cols: &[("Slot", "/Slot"), ("Item", "/Item"), ("Count", "/Count")], names: &[] },
+    ],
+};
+
+const POKEMON_GC_TABLES: &[Table] = &[
+    Table {
+        title: "Pokémon",
+        path: "/Pokémon",
+        name: &["/Nickname"],
+        only: &[],
+        cols: &[
+            ("Species", "/Species"), ("Level", "/Level"), ("Held item", "/Held item"), ("Friendship", "/Friendship"), ("Nature", "/Nature"), ("Heart gauge", "/Heart gauge"),
+        ],
+        names: &[],
+    },
+    Table {
+        title: "Moves",
+        path: "/Pokémon",
+        name: &["/Nickname"],
+        only: &[],
+        cols: &[
+            ("Move 1", "/Moves/Move 1"), ("Move 2", "/Moves/Move 2"), ("Move 3", "/Moves/Move 3"), ("Move 4", "/Moves/Move 4"),
+        ],
+        names: &[],
+    },
+    Table {
+        title: "IVs",
+        path: "/Pokémon",
+        name: &["/Nickname"],
+        only: &[],
+        cols: &[
+            ("HP", "/IVs/HP"), ("Attack", "/IVs/Attack"), ("Defense", "/IVs/Defense"), ("Sp. Atk", "/IVs/Sp. Atk"), ("Sp. Def", "/IVs/Sp. Def"), ("Speed", "/IVs/Speed"),
+        ],
+        names: &[],
+    },
+    Table {
+        title: "EVs",
+        path: "/Pokémon",
+        name: &["/Nickname"],
+        only: &[],
+        cols: &[
+            ("HP", "/EVs/HP"), ("Attack", "/EVs/Attack"), ("Defense", "/EVs/Defense"), ("Sp. Atk", "/EVs/Sp. Atk"), ("Sp. Def", "/EVs/Sp. Def"), ("Speed", "/EVs/Speed"),
+        ],
+        names: &[],
+    },
+];
+
+pub(super) const POKEMON_COLOSSEUM: Spec = Spec {
+    name: "Pokémon Colosseum",
+    tab: "Trainer",
+    accent: (120, 90, 170),
+    kind: Some(crate::fmt::pokemon_gc::COLOSSEUM),
+    markers: &["/Trainer/Poké Coupons"],
+    subtitle: "A .gci file from Dolphin or a memory card. Money, the bag and every Pokémon in the party and the PC, from the newest save in the file.",
+    tiles: &[("Trainer", "/Trainer/Name")],
+    sections: &[Section { title: "Trainer", rows: &[("Money", "/Trainer/Money"), ("Poké Coupons", "/Trainer/Poké Coupons")] }],
+    lists: &[
+        List { title: "Items", path: "/Items", shape: Shape::Map, names: &[], max: None },
+        List { title: "Poké Balls", path: "/Poké Balls", shape: Shape::Map, names: &[], max: None },
+        List { title: "TMs", path: "/TMs", shape: Shape::Map, names: &[], max: None },
+        List { title: "Berries", path: "/Berries", shape: Shape::Map, names: &[], max: None },
+        List { title: "Scents", path: "/Scents", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: POKEMON_GC_TABLES,
+};
+
+pub(super) const POKEMON_XD: Spec = Spec {
+    name: "Pokémon XD: Gale of Darkness",
+    tab: "Trainer",
+    accent: (120, 90, 170),
+    kind: Some(crate::fmt::pokemon_gc::XD),
+    markers: &["/Trainer/Poké Coupons"],
+    subtitle: "A .gci file from Dolphin or a memory card. Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file.",
+    tiles: &[("Trainer", "/Trainer/Name")],
+    sections: &[Section { title: "Trainer", rows: &[("Money", "/Trainer/Money"), ("Poké Coupons", "/Trainer/Poké Coupons")] }],
+    lists: &[
+        List { title: "Items", path: "/Items", shape: Shape::Map, names: &[], max: None },
+        List { title: "Poké Balls", path: "/Poké Balls", shape: Shape::Map, names: &[], max: None },
+        List { title: "TMs", path: "/TMs", shape: Shape::Map, names: &[], max: None },
+        List { title: "Berries", path: "/Berries", shape: Shape::Map, names: &[], max: None },
+        List { title: "Scents", path: "/Scents", shape: Shape::Map, names: &[], max: None },
+        List { title: "Battle CDs", path: "/Battle CDs", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: POKEMON_GC_TABLES,
+};
+
 pub(super) const FE9: Spec = Spec {
     name: "Fire Emblem: Path of Radiance",
     tab: "Army",
