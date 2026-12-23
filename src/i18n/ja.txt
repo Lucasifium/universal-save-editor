@@ -56995,7 +56995,7 @@ Game screen: the last opponent beaten, wins, losses, circuit scores and best tim
 = ゲーム画面：最後に倒した相手、勝敗数、サーキットのスコア、ベストタイム（全8スロット）
 
 Heal
-= Heal
+= 治療
 
 Herb
 = Herb
@@ -58385,6 +58385,128 @@ Lip balance
 
 Manuals
 = マニュアル
+
+# F.E.A.R.
+
+A slot such as Slot01.sav from the game's folder in Public Documents. Extraction Point and Perseus Mandate open too.
+= パブリックのドキュメントにあるゲームフォルダーの Slot01.sav などのスロット。Extraction Point と Perseus Mandate も開けます。
+Game screen: health, slow motion, medkits and ammo
+= ゲーム画面: 体力、スローモーション、医療キット、弾薬
+Semi-automatic rifle
+= セミオートライフル
+Advanced rifle
+= アドバンストライフル
+Penetrator
+= ペネトレーター
+Repeating cannon
+= 連射砲
+Particle weapon
+= 粒子兵器
+Laser carbine
+= レーザーカービン
+Lightning gun
+= ライトニングガン
+Proximity mines
+= 近接地雷
+Remote bombs
+= リモート爆弾
+Turrets
+= タレット
+Slow motion
+= スローモーション
+
+# Arcanum: Of Steamworks and Magick Obscura
+
+A slot's .tfaf file, such as Slot0001.tfaf, from modules/Arcanum/Save in the game folder. Leave the .tfai file next to it.
+= ゲームフォルダーの modules/Arcanum/Save にある Slot0001.tfaf などの .tfaf ファイル。隣の .tfai ファイルはそのまま残してください。
+Game screen: gold, experience, attributes and skills
+= ゲーム画面: ゴールド、経験値、能力値、スキル
+Beauty
+= 美しさ
+Backstab
+= バックスタブ
+Pick pocket
+= スリ
+Prowling
+= 忍び歩き
+Spot trap
+= 罠の発見
+Apprentice
+= 見習い
+Expert
+= 熟練
+Master
+= 達人
+Conveyance
+= 移送
+Divination
+= 占術
+Meta
+= メタ
+Morph
+= 変化
+Black necromancy
+= 黒の死霊術
+White necromancy
+= 白の死霊術
+Phantasm
+= 幻影
+Temporal
+= 時間
+Herbology
+= 薬草学
+Chemistry
+= 化学
+Electric
+= 電気
+Gunsmithy
+= 銃器製造
+Therapeutics
+= 治療学
+Fate points
+= 運命ポイント
+
+# Mount & Blade
+
+sg00.sav and the others from the Native folder. Saves of the first game open here; Warband and With Fire & Sword have screens of their own. Gold, experience, attributes, skills, companions and troops. Close the game first.
+= Native フォルダーの sg00.sav など。ここで開くのは初代のセーブです。Warband と With Fire & Sword には専用の画面があります。ゴールド、経験値、能力値、スキル、仲間、部隊。先にゲームを閉じてください。
+Game screen: gold, experience, attributes, skills, companions and troops
+= ゲーム画面: ゴールド、経験値、能力値、スキル、仲間、部隊
+
+# The Bureau: XCOM Declassified
+
+An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills. Close the game first.
+= Steam フォルダーの XSave ファイル。ゲームは任務ごとに 1 つ保存します。経験値、キル数。先にゲームを閉じてください。
+Game screen: experience and kills
+= ゲーム画面: 経験値、キル数
+Field commander
+= 現場指揮官
+Commando
+= コマンドー
+Recon
+= 偵察兵
+
+# Ghost Master
+
+The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings. Close the game first.
+= SaveGames にある、プレイ中のスロットの .sav ファイル。ゴールドプラズム、怪奇現象。先にゲームを閉じてください。
+Game screen: gold plasm and hauntings
+= ゲーム画面: ゴールドプラズム、怪奇現象
+Gold plasm
+= ゴールドプラズム
+Hauntings
+= 怪奇現象
+Hauntings finished
+= 完了した怪奇現象
+Haunters
+= 幽霊
+
+# The Lord of the Rings: The Battle for Middle-earth
+
+A campaign .sav file from the Save folder. Every unit that has fought in your armies is listed. Skirmish saves can't be opened here. Units, levels, experience and kills. Close the game first.
+= Save フォルダーにあるキャンペーンの .sav ファイル。戦闘に参加した自軍の全ユニットを表示します。スカーミッシュのセーブは開けません。ユニット、レベル、経験値、キル数。先にゲームを閉じてください。
+Game screen: units, levels, experience and kills
+= ゲーム画面: ユニット、レベル、経験値、キル数
 Two-handed melee
 = 両手近接
 
@@ -59093,6 +59215,93 @@ Ellie
 Abby
 = アビー
 
+# Codename: Panzers, Phase One
+
+Any .save file from the SaveGames folder of a campaign. The experience of the units can be changed before a mission and after you win it, but not during one. Prestige, units and experience. Close the game first.
+= SaveGames フォルダーにあるキャンペーンの .save ファイル。ユニットの経験値はミッション前と勝利後に変更でき、ミッション中は変更できません。名声、ユニット、経験値。先にゲームを閉じてください。
+Game screen: prestige, units and experience
+= ゲーム画面: 名声、ユニット、経験値
+
+# Lost Planet 3
+
+SPCheckpoint0.sav from the SaveSlot folder you play. Ammo can be changed for the weapons you carry. T-Energy and ammo. Close the game first.
+= プレイ中の SaveSlot フォルダーにある SPCheckpoint0.sav。弾薬は持っている武器の分を変更できます。サーマルエナジー、弾薬。先にゲームを閉じてください。
+Game screen: T-Energy and ammo
+= ゲーム画面: サーマルエナジー、弾薬
+T-Energy
+= サーマルエナジー
+Halberd rifle
+= ハルバードライフル
+Disc grenades
+= ディスクグレネード
+Pulse rifle
+= パルスライフル
+
+# The Evil Within 2
+
+global.tsb from the GAME-SLOT folder you play. The other files next to it stay as they are. Green gel, weapon parts, crafting materials and ammo. Close the game first.
+= プレイ中の GAME-SLOT フォルダーにある global.tsb。隣にある他のファイルは変わりません。緑ジェル、武器パーツ、クラフト素材、弾薬。先にゲームを閉じてください。
+Game screen: green gel, weapon parts, crafting materials and ammo
+= ゲーム画面: 緑ジェル、武器パーツ、クラフト素材、弾薬
+Red gel
+= 赤ジェル
+High-grade weapon parts
+= 高品質な武器パーツ
+Pipes
+= パイプ
+Nails
+= 釘
+Smoke powder
+= 発煙剤
+Coolant
+= 冷却剤
+Sniper rifle ammo
+= スナイパーライフルの弾
+Harpoon bolts
+= ハープーンボルト
+Shock bolts
+= ショックボルト
+Smoke bolts
+= スモークボルト
+Cryo bolts
+= 冷凍ボルト
+Explosive bolts
+= 爆発ボルト
+Wire bolts
+= ワイヤーボルト
+Medical kits
+= 医療キット
+
+# Crash Bandicoot N. Sane Trilogy
+
+ALCHEMYXSAVE_0 to 3 are Crash 1, 4 to 7 are Crash 2 and 8 to 11 are Crash 3. Every game's lives can be changed, the rest only for Crash 3. Lives, gems, relics and super powers. Close the game first.
+= ALCHEMYXSAVE_0～3 はクラッシュ1、4～7 はクラッシュ2、8～11 はクラッシュ3です。残機はどのゲームでも変更でき、それ以外はクラッシュ3のみです。残機、宝石、レリック、スーパーパワー。先にゲームを閉じてください。
+Game screen: lives, gems, relics and super powers
+= ゲーム画面: 残機、宝石、レリック、スーパーパワー
+Super powers
+= スーパーパワー
+Super Charged Body Slam
+= スーパーボディプレス
+Death Tornado Spin
+= デストルネードスピン
+Fruit Bazooka
+= フルーツバズーカ
+Speed Shoes
+= スピードシューズ
+Clear gem
+= 無色のダイヤ
+Second gem
+= 2つ目のダイヤ
+Colored gem
+= カラーダイヤ
+Sapphire relics
+= サファイアの遺物
+Gold relics
+= ゴールドの遺物
+Platinum relics
+= プラチナの遺物
+Completion
+= 達成率
 # data/games, indies 5
 
 # src/game_ui/darkest.rs
