@@ -32168,7 +32168,7 @@ Meteor level 2
 = Meteor 等級2
 
 Michelle
-= Michelle
+= 蜜雪兒
 
 Mission
 = 任務
@@ -32504,7 +32504,7 @@ Grit
 = Grit
 
 Pink
-= Pink
+= 粉紅色
 
 Pace
 = Pace
@@ -62188,3 +62188,120 @@ Lisa
 
 Lumber
 = 木材
+
+Opened
+= 已開啟
+
+Freezer ammo
+= 冷凍槍彈藥
+
+Rack
+= 貨架
+
+Immune
+= 免疫
+
+Fists
+= 徒手
+
+Thrown
+= 投擲武器
+
+Camera
+= 相機
+
+Gift
+= 禮物
+
+Detonator
+= 引爆器
+
+Changes on its own
+= 自動變化
+
+All done
+= 全部完成
+
+Sunny
+= 晴
+
+Cloudy
+= 多雲
+
+Rainy
+= 雨
+
+Foggy
+= 霧
+
+Extra sunny
+= 大晴
+
+Hurricane
+= 颶風
+
+Extra sunny (Los Santos)
+= 大晴（Los Santos）
+
+Sunny (Los Santos)
+= 晴（Los Santos）
+
+Extra sunny with smog (Los Santos)
+= 大晴，有霧霾（Los Santos）
+
+Sunny with smog (Los Santos)
+= 晴，有霧霾（Los Santos）
+
+Cloudy (Los Santos)
+= 多雲（Los Santos）
+
+Sunny (San Fierro)
+= 晴（San Fierro）
+
+Extra sunny (San Fierro)
+= 大晴（San Fierro）
+
+Cloudy (San Fierro)
+= 多雲（San Fierro）
+
+Rainy (San Fierro)
+= 雨（San Fierro）
+
+Foggy (San Fierro)
+= 霧（San Fierro）
+
+Sunny (Las Venturas)
+= 晴（Las Venturas）
+
+Extra sunny (Las Venturas)
+= 大晴（Las Venturas）
+
+Cloudy (Las Venturas)
+= 多雲（Las Venturas）
+
+Extra sunny (countryside)
+= 大晴（鄉村）
+
+Sunny (countryside)
+= 晴（鄉村）
+
+Cloudy (countryside)
+= 多雲（鄉村）
+
+Rainy (countryside)
+= 雨（鄉村）
+
+Extra sunny (desert)
+= 大晴（沙漠）
+
+Sunny (desert)
+= 晴（沙漠）
+
+Sandstorm (desert)
+= 沙塵暴（沙漠）
+
+Tower
+= 塔樓
+
+Defensive
+= 防禦

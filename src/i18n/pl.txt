@@ -32507,7 +32507,7 @@ Grit
 = Grit
 
 Pink
-= Pink
+= Różowy
 
 Pace
 = Pace
@@ -40455,7 +40455,7 @@ Potence
 = Potence
 
 Presence
-= Presence
+= Obecność
 
 Protean
 = Protean
@@ -48078,7 +48078,7 @@ Snapshots in the world
 = Zdjęcia na świecie
 
 Unique jumps found
-= Znalezione skoki
+= Znalezione unikalne skoki
 
 Unique jumps in the world
 = Skoki na świecie
@@ -62194,3 +62194,120 @@ Lisa
 
 Lumber
 = Drewno
+
+Opened
+= Otwarte
+
+Freezer ammo
+= Amunicja do broni zamrażającej
+
+Rack
+= Regał
+
+Immune
+= Odporny
+
+Fists
+= Pięści
+
+Thrown
+= Broń miotana
+
+Camera
+= Aparat
+
+Gift
+= Prezent
+
+Detonator
+= Detonator
+
+Changes on its own
+= Zmienia się samo
+
+All done
+= Wszystkie ukończone
+
+Sunny
+= Słonecznie
+
+Cloudy
+= Pochmurno
+
+Rainy
+= Deszczowo
+
+Foggy
+= Mgliście
+
+Extra sunny
+= Bardzo słonecznie
+
+Hurricane
+= Huragan
+
+Extra sunny (Los Santos)
+= Bardzo słonecznie (Los Santos)
+
+Sunny (Los Santos)
+= Słonecznie (Los Santos)
+
+Extra sunny with smog (Los Santos)
+= Bardzo słonecznie, smog (Los Santos)
+
+Sunny with smog (Los Santos)
+= Słonecznie, smog (Los Santos)
+
+Cloudy (Los Santos)
+= Pochmurno (Los Santos)
+
+Sunny (San Fierro)
+= Słonecznie (San Fierro)
+
+Extra sunny (San Fierro)
+= Bardzo słonecznie (San Fierro)
+
+Cloudy (San Fierro)
+= Pochmurno (San Fierro)
+
+Rainy (San Fierro)
+= Deszczowo (San Fierro)
+
+Foggy (San Fierro)
+= Mgliście (San Fierro)
+
+Sunny (Las Venturas)
+= Słonecznie (Las Venturas)
+
+Extra sunny (Las Venturas)
+= Bardzo słonecznie (Las Venturas)
+
+Cloudy (Las Venturas)
+= Pochmurno (Las Venturas)
+
+Extra sunny (countryside)
+= Bardzo słonecznie (wieś)
+
+Sunny (countryside)
+= Słonecznie (wieś)
+
+Cloudy (countryside)
+= Pochmurno (wieś)
+
+Rainy (countryside)
+= Deszczowo (wieś)
+
+Extra sunny (desert)
+= Bardzo słonecznie (pustynia)
+
+Sunny (desert)
+= Słonecznie (pustynia)
+
+Sandstorm (desert)
+= Burza piaskowa (pustynia)
+
+Tower
+= Wieża
+
+Defensive
+= Defensywa

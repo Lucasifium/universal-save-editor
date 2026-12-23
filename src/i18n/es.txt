@@ -62113,3 +62113,120 @@ Lisa
 
 Lumber
 = Madera
+
+Opened
+= Abierto
+
+Freezer ammo
+= Munición del arma congelante
+
+Rack
+= Estantería
+
+Immune
+= Inmune
+
+Fists
+= Puños
+
+Thrown
+= Arrojadizas
+
+Camera
+= Cámara
+
+Gift
+= Regalo
+
+Detonator
+= Detonador
+
+Changes on its own
+= Cambia solo
+
+All done
+= Todas completadas
+
+Sunny
+= Soleado
+
+Cloudy
+= Nublado
+
+Rainy
+= Lluvioso
+
+Foggy
+= Con niebla
+
+Extra sunny
+= Muy soleado
+
+Hurricane
+= Huracán
+
+Extra sunny (Los Santos)
+= Muy soleado (Los Santos)
+
+Sunny (Los Santos)
+= Soleado (Los Santos)
+
+Extra sunny with smog (Los Santos)
+= Muy soleado con esmog (Los Santos)
+
+Sunny with smog (Los Santos)
+= Soleado con esmog (Los Santos)
+
+Cloudy (Los Santos)
+= Nublado (Los Santos)
+
+Sunny (San Fierro)
+= Soleado (San Fierro)
+
+Extra sunny (San Fierro)
+= Muy soleado (San Fierro)
+
+Cloudy (San Fierro)
+= Nublado (San Fierro)
+
+Rainy (San Fierro)
+= Lluvioso (San Fierro)
+
+Foggy (San Fierro)
+= Con niebla (San Fierro)
+
+Sunny (Las Venturas)
+= Soleado (Las Venturas)
+
+Extra sunny (Las Venturas)
+= Muy soleado (Las Venturas)
+
+Cloudy (Las Venturas)
+= Nublado (Las Venturas)
+
+Extra sunny (countryside)
+= Muy soleado (campo)
+
+Sunny (countryside)
+= Soleado (campo)
+
+Cloudy (countryside)
+= Nublado (campo)
+
+Rainy (countryside)
+= Lluvioso (campo)
+
+Extra sunny (desert)
+= Muy soleado (desierto)
+
+Sunny (desert)
+= Soleado (desierto)
+
+Sandstorm (desert)
+= Tormenta de arena (desierto)
+
+Tower
+= Torre
+
+Defensive
+= Defensiva
