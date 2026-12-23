@@ -61160,3 +61160,189 @@ Bag size
 
 Game screen: gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon
 = Oyun ekranı: gilda, altı karakterin HP ve savunması, çanta, depo ve her silahın özellikleri
+
+Unspent dragon skill points
+= Harcanmamış ejderha beceri puanları
+
+inv.b0 from the save's folder. The gold your hero carries, up to 32,767. Carry some gold before you save. Experience and attributes are in data.000, in the same folder. Close the game first.
+= Kaydın klasöründeki inv.b0. Kahramanının taşıdığı altın, en fazla 32.767. Kaydetmeden önce üzerinde biraz altın bulundur. Deneyim ve nitelikler aynı klasördeki data.000 dosyasında. Önce oyunu kapat.
+
+data.000 from the save's folder. Experience and attributes. Gold is in inv.b0, in the same folder. Close the game first.
+= Kaydın klasöründeki data.000. Deneyim ve nitelikler. Altın aynı klasördeki inv.b0 dosyasında. Önce oyunu kapat.
+
+savegame<NN>.dxg from the Savegames folder. Gold, experience, unspent points and attributes. Close the game first.
+= Savegames klasöründeki savegame<NN>.dxg. Altın, deneyim, harcanmamış puanlar ve nitelikler. Önce oyunu kapat.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, salvage and the ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= Oyunun Steam klasöründeki save<n>.dat, lastcamp.dat veya lastauto.dat. Deneyim, beceri puanları, hurda ve Lara'nın taşıdığı cephane. Oyun için Steam Cloud'u kapat ve önce oyundan çık.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, Byzantine coins, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= Oyunun Steam klasöründeki save<n>.dat, lastcamp.dat veya lastauto.dat. Deneyim, beceri puanları, Bizans sikkeleri ve Lara'nın taşıdığı malzemelerle cephane. Oyun için Steam Cloud'u kapat ve önce oyundan çık.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, gold pieces, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= Oyunun Steam klasöründeki save<n>.dat, lastcamp.dat veya lastauto.dat. Deneyim, beceri puanları, altın parçaları ve Lara'nın taşıdığı malzemelerle cephane. Oyun için Steam Cloud'u kapat ve önce oyundan çık.
+
+Game screen: gold, experience, unspent attribute and skill points, and the five attributes
+= Oyun ekranı: altın, deneyim, harcanmamış nitelik ve beceri puanları ve beş nitelik
+
+Game screen: experience and attributes, and the gold your hero carries
+= Oyun ekranı: deneyim ve nitelikler, ayrıca kahramanının taşıdığı altın
+
+Game screen: experience, skill points, salvage and ammo
+= Oyun ekranı: deneyim, beceri puanları, hurda ve cephane
+
+Game screen: experience, skill points, Byzantine coins, materials and ammo
+= Oyun ekranı: deneyim, beceri puanları, Bizans sikkeleri, malzemeler ve cephane
+
+Game screen: experience, skill points, gold pieces, materials and ammo
+= Oyun ekranı: deneyim, beceri puanları, altın parçaları, malzemeler ve cephane
+
+Character 4
+= Karakter 4
+
+Character 5
+= Karakter 5
+
+Character 6
+= Karakter 6
+
+A .ds2party from My Games\Dungeon Siege 2\Save. Skill and power ranks for everyone in the party. Close the game first.
+= My Games\Dungeon Siege 2\Save klasöründeki bir .ds2party. Gruptaki herkesin beceri ve güç dereceleri. Önce oyunu kapat.
+
+Game screen: skill and power ranks for every character in the party, up to 20 and 3. Levels and attributes are shown
+= Oyun ekranı: gruptaki her karakterin beceri ve güç dereceleri, en fazla 20 ve 3. Seviyeler ve nitelikler gösterilir
+
+odsave1.sav from %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools. Close the game first.
+= %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames içindeki odsave1.sav. Kararlı, kararsız ve bozulmuş çapa enerjisi, sağlık, yakıt, her araba parçasının sağlığı ve aşınması ile aletlerin dayanıklılığı. Önce oyunu kapat.
+
+Game screen: stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools
+= Oyun ekranı: kararlı, kararsız ve bozulmuş çapa enerjisi, sağlık, yakıt, her araba parçasının sağlığı ve aşınması ile aletlerin dayanıklılığı
+
+Anchor energy
+= Çapa enerjisi
+
+Stable energy
+= Kararlı enerji
+
+Unstable energy
+= Kararsız enerji
+
+Corrupted energy
+= Bozulmuş enerji
+
+Car parts
+= Araba parçaları
+
+Game_*.sav from %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save. Gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save içindeki Game_*.sav. Altın, her kahramanın deneyimi, özellik puanları, yetenek puanları, sağlığı ve astral enerjisi ile sırt çantasındaki miktarlar. Önce oyunu kapat.
+
+Game screen: gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack
+= Oyun ekranı: altın, her kahramanın deneyimi, özellik puanları, yetenek puanları, sağlığı ve astral enerjisi ile sırt çantasındaki miktarlar
+
+*-day-*.sav from %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames. Every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop. Close the game first.
+= %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames içindeki *-day-*.sav. Metaller, organik madde ve rapidium gibi depodaki tüm kaynaklar ve atölyede yapılan eşyalar. Önce oyunu kapat.
+
+Game screen: every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop
+= Oyun ekranı: metaller, organik madde ve rapidium gibi depodaki tüm kaynaklar ve atölyede yapılan eşyalar
+
+savedata.sim.zip from %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves. The cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves içindeki savedata.sim.zip. Sığınağındaki, arabalardaki ve diğer binalardaki nakit ve mallar ile her çete üyesinin bu tur daha neler yapabileceği. Önce oyunu kapat.
+
+Game screen: the cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn
+= Oyun ekranı: sığınağındaki, arabalardaki ve diğer binalardaki nakit ve mallar ile her çete üyesinin bu tur daha neler yapabileceği
+
+*.sav from %USERPROFILE%\AppData\LocalLow\Dark Crystal Games\Encased\UserProfiles. Combonds, crafting materials, ammunition, and every other stack your character carries. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Dark Crystal Games\Encased\UserProfiles içindeki *.sav. Combond, üretim malzemeleri, mühimmat ve karakterinin taşıdığı diğer tüm yığınlar. Önce oyunu kapat.
+
+Game screen: combonds, crafting materials, ammunition, and every other stack your character carries
+= Oyun ekranı: combond, üretim malzemeleri, mühimmat ve karakterinin taşıdığı diğer tüm yığınlar
+
+Organic matter
+= Organik madde
+
+Rapidium
+= Rapidium
+
+Actions left
+= Kalan eylem
+
+Moves left
+= Kalan hareket
+
+Combonds
+= Combond
+
+Sets every material you carry to 10,000, the size of a full stack in this game.
+= Taşıdığın her malzemeyi bu oyundaki tam yığın boyutu olan 10.000'e ayarlar.
+
+save_*.dat from %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves. Money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves içindeki save_*.dat. Para, deneyim, taşıdığın eşyalar ve kalan kullanımları ile garajdaki araçların yakıtı ve hasarı. Önce oyunu kapat.
+
+Game screen: money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage
+= Oyun ekranı: para, deneyim, taşıdığın eşyalar ve kalan kullanımları ile garajdaki araçların yakıtı ve hasarı
+
+0.sav from <install folder>\Saves. Gold, health, mana, and how many of each weapon, spell, potion and food item you carry. Close the game first.
+= <oyun klasörü>\Saves içindeki 0.sav. Altın, sağlık, mana ve taşıdığın her silah, büyü, iksir ve yiyecekten kaç tane olduğu. Önce oyunu kapat.
+
+Game screen: gold, health, mana, and how many of each weapon, spell, potion and food item you carry
+= Oyun ekranı: altın, sağlık, mana ve taşıdığın her silah, büyü, iksir ve yiyecekten kaç tane olduğu
+
+PlayerSave.svf from %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus. Level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus içindeki PlayerSave.svf. Seviye, deneyim, mana, kazıcı ruhları, her uşağın deneyimi, puanları ve sağlığı ile vücut parçalarının kalitesi. Önce oyunu kapat.
+
+Game screen: level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts
+= Oyun ekranı: seviye, deneyim, mana, kazıcı ruhları, her uşağın deneyimi, puanları ve sağlığı ile vücut parçalarının kalitesi
+
+SnowPlow.sav from %LOCALAPPDATA%\SPS\Saved\SaveGames. Money, calories, body temperature, and the vehicles you can drive. Close the game first.
+= %LOCALAPPDATA%\SPS\Saved\SaveGames içindeki SnowPlow.sav. Para, kalori, vücut sıcaklığı ve kullanabildiğin araçlar. Önce oyunu kapat.
+
+Game screen: money, calories, body temperature, and the vehicles you can drive
+= Oyun ekranı: para, kalori, vücut sıcaklığı ve kullanabildiğin araçlar
+
+*.sav from %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames. Money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon. Close the game first.
+= %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames içindeki *.sav. Para, buz, barın arkasındaki şişeler, baharatlar, depo odasının kapasitesi ve salon için alınan her şey. Önce oyunu kapat.
+
+Game screen: money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon
+= Oyun ekranı: para, buz, barın arkasındaki şişeler, baharatlar, depo odasının kapasitesi ve salon için alınan her şey
+
+Inspector
+= Müfettiş
+
+Days until bankruptcy
+= İflasa kalan gün
+
+Weapons at hand
+= Eldeki silahlar
+
+Necromancer
+= Ölü çağıran
+
+Diggers' souls
+= Kazıcı ruhları
+
+Minions
+= Uşaklar
+
+Health (1 = full)
+= Sağlık (1 = dolu)
+
+Minions in the lair
+= İndeki uşaklar
+
+Ice made
+= Yapılan buz
+
+Bottles (ml)
+= Şişeler (ml)
+
+Spices
+= Baharatlar
+
+Storage room limits
+= Depo odası sınırları
+
+Bought for the saloon
+= Salon için alınanlar
+
+Vehicles you can drive
+= Kullanabildiğin araçlar

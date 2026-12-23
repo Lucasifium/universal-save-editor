@@ -394,7 +394,13 @@ impl<'a> Walk<'a> {
                     let c = self.u8()?;
                     items.push(self.entry(c)?.1);
                 }
-                if self.u8()? != 7 {
+                let mut end = self.u8()?;
+                // A grid has its sizes ("99|108") in front, which the count leaves out.
+                if end != 7 && matches!(items.first(), Some(N::Leaf(Value::String(s), _)) if s.contains('|')) {
+                    items.push(self.entry(end)?.1);
+                    end = self.u8()?;
+                }
+                if end != 7 {
                     return Err("an array doesn't end where it should".into());
                 }
                 (None, N::Array(items))
