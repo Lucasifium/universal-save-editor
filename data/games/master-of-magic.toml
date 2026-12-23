@@ -1,0 +1,81 @@
+name = "Master of Magic"
+tab = "Wizard"
+accent = [150, 90, 190]
+kind = "Master of Magic save"
+markers = ["/Wizard/Gold", "/Retorts/Alchemy"]
+subtitle = '''A SAVE1.GAM to SAVE9.GAM file from the game's folder. Your wizard's gold, mana, fame, retorts and spells, and the people of your cities. Close the game first.'''
+tiles = [
+    ["Gold", "/Wizard/Gold"],
+    ["Mana", "/Wizard/Mana"],
+    ["Fame", "/Wizard/Fame"],
+    ["Turn", "/Wizard/Turn"],
+]
+
+[[sections]]
+title = "Wizard"
+rows = [
+    ["Name", "/Wizard/Name"],
+    ["Gold", "/Wizard/Gold"],
+    ["Mana", "/Wizard/Mana"],
+    ["Fame", "/Wizard/Fame"],
+    ["Casting skill points", "/Wizard/Casting skill points"],
+    ["Tax per citizen", "/Wizard/Tax per citizen"],
+    ["Difficulty", "/Wizard/Difficulty"],
+]
+
+[[tables]]
+title = "Cities"
+path = "/Cities"
+cols = [
+    ["Race", "/Race"],
+    ["Population", "/Population"],
+]
+
+[[tables]]
+title = "Retorts"
+path = "/Retorts"
+cols = [
+    ["Picked", "/Picked"],
+]
+
+[[tables]]
+title = "Nature spells"
+path = "/Spells/Nature"
+cols = [
+    ["State", "/State"],
+]
+
+[[tables]]
+title = "Sorcery spells"
+path = "/Spells/Sorcery"
+cols = [
+    ["State", "/State"],
+]
+
+[[tables]]
+title = "Chaos spells"
+path = "/Spells/Chaos"
+cols = [
+    ["State", "/State"],
+]
+
+[[tables]]
+title = "Life spells"
+path = "/Spells/Life"
+cols = [
+    ["State", "/State"],
+]
+
+[[tables]]
+title = "Death spells"
+path = "/Spells/Death"
+cols = [
+    ["State", "/State"],
+]
+
+[[tables]]
+title = "Arcane spells"
+path = "/Spells/Arcane"
+cols = [
+    ["State", "/State"],
+]

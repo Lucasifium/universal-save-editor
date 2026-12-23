@@ -10,6 +10,7 @@
 - BioShock Remastered and BioShock 2 Remastered: new screen for money, ADAM, EVE, health, ammo, supplies and invention components.
 - Shadow Warrior (1997): new screen for health, armor, ammo, weapons and items.
 - Redneck Rampage: new screen for health, ammo, weapons and items.
+- Master of Magic, Might and Magic: World of Xeen, Sid Meier's Colonization, SimCity 2000, Imperialism II, Escape Velocity Nova and Star Wars: TIE Fighter: new screens.
 - Suikoden I & II HD Remaster: changes to characters, gear and bags can be saved again instead of being refused.
 - OpenXcom: bases can be renamed and soldiers moved from one base to another.
 - Depth Hunter 2: the profile's checksum is written again after a change.

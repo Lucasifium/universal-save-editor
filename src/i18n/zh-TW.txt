@@ -55133,6 +55133,272 @@ Chaingun rounds
 Shurikens
 = 手裏劍
 
+# Classic PC games
+
+A .SC2 file from the CITIES folder. Money, taxes, demand, department funding and ordinances. Close the game first.
+= CITIES 資料夾中的 .SC2 檔案。金錢、稅收、需求、部門撥款和法令。請先關閉遊戲。
+
+A .TFR pilot file from the game's folder. Rank, secret order, score, battles, simulator missions and kills. Close the game first.
+= 遊戲資料夾中的 .TFR 飛行員檔案。軍階、秘密教團、得分、戰役、模擬器任務和擊落數。請先關閉遊戲。
+
+A .plt pilot file from the Pilots folder (Windows version). Credits, combat rating, upgrades, licenses and ammunition. Plug-ins can give outfits other names. Close the game first.
+= Pilots 資料夾中的 .plt 飛行員檔案（Windows 版）。信用點、戰鬥評級、升級、許可證和彈藥。外掛程式可能會給裝備換用其他名稱。請先關閉遊戲。
+
+A COLONY00.SAV to COLONY09.SAV file from the game's folder. Gold, the tax rate, the king's army, boycotts, and the goods and buildings of your colonies. Close the game first.
+= 遊戲資料夾中的 COLONY00.SAV 至 COLONY09.SAV 檔案。金幣、稅率、國王的軍隊、抵制，以及各殖民地的貨物和建築。請先關閉遊戲。
+
+A DARK or XEEN .SAV file from the game's folder, from Clouds of Xeen, Darkside of Xeen or both as World of Xeen. Gold, gems, food, and each character's level, attributes and things. Close the game first.
+= 遊戲資料夾中的 DARK 或 XEEN .SAV 檔案，來自 Clouds of Xeen、Darkside of Xeen 或兩者合併的 World of Xeen。金幣、寶石、食物，以及每個角色的等級、屬性和物品。請先關閉遊戲。
+
+A SAVE1.GAM to SAVE9.GAM file from the game's folder. Your wizard's gold, mana, fame, retorts and spells, and the people of your cities. Close the game first.
+= 遊戲資料夾中的 SAVE1.GAM 至 SAVE9.GAM 檔案。巫師的金幣、法力、名望、專長和法術，以及城市的人口。請先關閉遊戲。
+
+A slot0.imp file from the game's folder. Your treasury and warehouse, and the money of the other great powers. Close the game first.
+= 遊戲資料夾中的 slot0.imp 檔案。你的國庫和倉庫，以及其他列強的資金。請先關閉遊戲。
+
+Arcane spells
+= 奧術法術
+
+Armory
+= 軍械庫
+
+Boycotted
+= 已抵制
+
+Boycotts
+= 抵制
+
+Bridges
+= 橋樑
+
+Captures
+= 俘獲數
+
+Casting skill points
+= 施法技能點數
+
+Cavalry
+= 騎兵
+
+Chaos spells
+= 混沌法術
+
+Church
+= 教堂
+
+Cigars
+= 雪茄
+
+Coats
+= 大衣
+
+Colleges
+= 大學
+
+Combat rating
+= 戰鬥評級
+
+Combat simulator
+= 戰鬥模擬器
+
+Commercial
+= 商業
+
+Conditions
+= 狀態
+
+Craft lost
+= 損失戰機
+
+Crosses
+= 十字架
+
+Crosses for the next immigrant
+= 下一位移民所需十字架
+
+Cursed
+= 被詛咒
+
+Custom House
+= 海關
+
+Death spells
+= 死亡法術
+
+Demand
+= 需求
+
+Devices
+= 裝置
+
+Diseased
+= 患病
+
+Docks
+= 碼頭
+
+Eradicated
+= 湮滅
+
+Finished goods
+= 製成品
+
+Flight record
+= 飛行記錄
+
+Funding (%)
+= 撥款 (%)
+
+Furs
+= 毛皮
+
+Game screen: credits, combat rating, ship upgrades, licenses and ammunition
+= 遊戲畫面：信用點、戰鬥評級、飛船升級、許可證和彈藥
+
+Game screen: gold, gems, food, the bank, and each character's level, experience, attributes, conditions and items
+= 遊戲畫面：金幣、寶石、食物、銀行，以及每個角色的等級、經驗、屬性、狀態和物品
+
+Game screen: gold, mana, fame, casting skill, retorts, every spell by name and the population of your cities
+= 遊戲畫面：金幣、法力、名望、施法技能、專長、所有帶名稱的法術和城市人口
+
+Game screen: gold, tax rate, the king's army, boycotts, and the goods and buildings of every colony
+= 遊戲畫面：金幣、稅率、國王的軍隊、抵制，以及每個殖民地的貨物和建築
+
+Game screen: money, every good in the warehouse and the money of the other great powers
+= 遊戲畫面：金錢、倉庫中的所有貨物和其他列強的資金
+
+Game screen: money, tax rates, demand, department funding, ordinances and difficulty
+= 遊戲畫面：金錢、稅率、需求、部門撥款、法令和難度
+
+Game screen: rank, secret order, status, score, battle progress, combat simulator missions and kills
+= 遊戲畫面：軍階、秘密教團、狀態、得分、戰役進度、戰鬥模擬器任務和擊落數
+
+Gems in the bank
+= 銀行中的寶石
+
+Highways
+= 高速公路
+
+In force
+= 生效中
+
+Insane
+= 瘋狂
+
+Kills by craft
+= 各機型擊落數
+
+King's army
+= 國王的軍隊
+
+Lasers fired
+= 雷射發射數
+
+Lasers hit
+= 雷射命中數
+
+Life spells
+= 生命法術
+
+Lumber
+= 木材
+
+Men-O-War
+= 戰艦
+
+Missions flown
+= 已飛任務
+
+Money of the other powers
+= 其他列強的資金
+
+Muskets
+= 火槍
+
+Nature spells
+= 自然法術
+
+No disasters
+= 無災害
+
+Ordinances
+= 法令
+
+Paralyzed
+= 麻痺
+
+Picked
+= 已選
+
+Poisoned
+= 中毒
+
+Police
+= 警察
+
+Rail
+= 鐵路
+
+Raw goods
+= 原料
+
+Regulars
+= 正規軍
+
+Residential
+= 住宅
+
+Retorts
+= 專長
+
+Roads
+= 道路
+
+Secret Order
+= 秘密教團
+
+Sex
+= 性別
+
+Sorcery spells
+= 巫術法術
+
+Stables
+= 馬廄
+
+Stoned
+= 石化
+
+Subway
+= 地鐵
+
+Tax per citizen
+= 每位市民稅額
+
+Tax rates
+= 稅率
+
+Tour of duty
+= 服役戰役
+
+Town buildings
+= 城鎮建築
+
+Tunnels
+= 隧道
+
+Unconscious
+= 昏迷
+
+Warheads fired
+= 彈頭發射數
+
+Warheads hit
+= 彈頭命中數
+
+Workshops
+= 作坊
+
 BOF4-<NN>.DAT (one file per slot) from the game's folder. Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag. Close the game first.
 = 遊戲資料夾中的 BOF4-<NN>.DAT（每個存檔位一個檔案）。Zenny，每個角色的等級、經驗、HP、AP 和屬性，以及包包裡的物品、武器、防具和飾品。請先關閉遊戲。
 

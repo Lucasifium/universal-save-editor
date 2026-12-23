@@ -441,6 +441,15 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [TR-SaveMaster (save layout of the first five Tomb Raider games, read for facts)](https://github.com/JulianOzelRose/TR-SaveMaster) | JulianOzelRose | no licence, facts only |
 | [dethrace (layout and checksum of the Carmageddon save, read for facts)](https://github.com/dethrace-labs/dethrace) | dethrace-labs | GPL-3.0 |
 | [Descent 3 (save file layout)](https://github.com/DescentDevelopers/Descent3) | Parallax Software and the Descent 3 contributors | GPL-3.0 |
+| [ScummVM Xeen engine (Might and Magic: World of Xeen save layout and item names)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
+| [ReMoM (Master of Magic save layout, retort and spell names)](https://github.com/jbalcomb/ReMoM) | jbalcomb | GPL-3.0 |
+| [TIE Fighter Pilot Editor (Star Wars: TIE Fighter pilot layout and craft names)](https://github.com/j-mathes/TIE-Fighter-Pilot-Editor) | j-mathes | GPL-3.0 |
+| [imp (Imperialism II save layout)](https://github.com/chriswilding/imp) | Chris Wilding | Apache-2.0 |
+| [Drydock (Escape Velocity Nova pilot layout and encryption)](https://github.com/geuis/drydock) | geuis | MIT |
+| [OpenSC2K (SimCity 2000 city layout)](https://github.com/OpenSC2K/OpenSC2K) | Nicholas Ochoa | MIT |
+| [SC2k-docs (SimCity 2000 MISC part, read for facts)](https://github.com/OpenCity2k/SC2k-docs) | OpenCity2k contributors | no licence, facts only |
+| [smcol_saves_utility (Sid Meier's Colonization save layout, read for facts)](https://github.com/pavelbel/smcol_saves_utility) | pavelbel | no licence, facts only |
+| [EndlessNovaTC (Escape Velocity Nova outfit and ship numbers and names, read for facts)](https://github.com/iswitz/EndlessNovaTC) | iswitz | facts only |
 | [bof4-save-editor (Breath of Fire IV save layout, item and character names)](https://github.com/glitch-in-the-herring/bof4-save-editor) | Red Herring | MIT |
 | [dlse (Dungeon Lords save layout and skill names)](https://github.com/stolenlan/dlse) | Tyler Anderson | MIT |
 | [shining-editor (Shining Resonance Refrain save layout, item and character names)](https://github.com/type0dev/shining-editor) | CriminalMuppet | GPL-3.0 |
@@ -551,6 +560,8 @@ Copyright notices of the projects above whose code or tables were used:
 - JadeForge (Jade Empire save layout, limits and names): Copyright (c) 2026 Nils Feierabend. Licensed under MIT.
 - ark-savegame-toolkit (ARK: Survival Evolved world and character file layout): Copyright (c) 2016 Roland Firmont. Licensed under MIT.
 - Core-Keeper-Save-Editor (Core Keeper level curve and world session): Copyright (c) 2026 YuYueSama. Licensed under MIT.
+- Drydock (Escape Velocity Nova pilot layout and encryption): Copyright (c) 2026 geuis. Licensed under MIT.
+- OpenSC2K (SimCity 2000 city layout): Copyright (c) 2026 Nicholas Ochoa. Licensed under MIT.
 
 The MIT, Apache-2.0 and zlib licence texts are included below with the crates that use them.
 
