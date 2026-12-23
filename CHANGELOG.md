@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Dungeon Siege II: new screen for the skill and power ranks of everyone in the party.
 - Rise of the Tomb Raider: new screen for experience, skill points, Byzantine coins, materials and ammo.
 - Shadow of the Tomb Raider: new screen for experience, skill points, gold pieces, materials and ammo.
 - Tomb Raider (2013): new screen for experience, skill points, salvage and ammo.

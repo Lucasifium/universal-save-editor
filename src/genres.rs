@@ -908,6 +908,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Darksiders III", "action"),
     ("Remnant: From the Ashes", "shooter"),
     ("Dungeon Siege", "rpg"),
+    ("Dungeon Siege II", "rpg"),
     ("Phoenix Point", "strategy"),
     ("Arx Fatalis", "rpg"),
     ("Tomb Raider I-III Remastered", "action"),

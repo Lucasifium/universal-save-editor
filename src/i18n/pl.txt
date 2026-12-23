@@ -56181,3 +56181,18 @@ Game screen: experience, skill points, Byzantine coins, materials and ammo
 
 Game screen: experience, skill points, gold pieces, materials and ammo
 = Ekran gry: doświadczenie, punkty umiejętności, sztuki złota, materiały i amunicja
+
+Character 4
+= Postać 4
+
+Character 5
+= Postać 5
+
+Character 6
+= Postać 6
+
+A .ds2party from My Games\Dungeon Siege 2\Save. Skill and power ranks for everyone in the party. Close the game first.
+= Plik .ds2party z My Games\Dungeon Siege 2\Save. Rangi umiejętności i mocy całej drużyny. Najpierw zamknij grę.
+
+Game screen: skill and power ranks for every character in the party, up to 20 and 3. Levels and attributes are shown
+= Ekran gry: rangi umiejętności i mocy każdej postaci w drużynie, do 20 i 3. Poziomy i atrybuty są pokazane

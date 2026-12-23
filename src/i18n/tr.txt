@@ -56190,3 +56190,18 @@ Game screen: experience, skill points, Byzantine coins, materials and ammo
 
 Game screen: experience, skill points, gold pieces, materials and ammo
 = Oyun ekranı: deneyim, beceri puanları, altın parçaları, malzemeler ve cephane
+
+Character 4
+= Karakter 4
+
+Character 5
+= Karakter 5
+
+Character 6
+= Karakter 6
+
+A .ds2party from My Games\Dungeon Siege 2\Save. Skill and power ranks for everyone in the party. Close the game first.
+= My Games\Dungeon Siege 2\Save klasöründeki bir .ds2party. Gruptaki herkesin beceri ve güç dereceleri. Önce oyunu kapat.
+
+Game screen: skill and power ranks for every character in the party, up to 20 and 3. Levels and attributes are shown
+= Oyun ekranı: gruptaki her karakterin beceri ve güç dereceleri, en fazla 20 ve 3. Seviyeler ve nitelikler gösterilir

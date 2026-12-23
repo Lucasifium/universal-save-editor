@@ -136,7 +136,7 @@ mod tests {
         assert_eq!(parse_inventory(&out).unwrap().view, doc.view);
         // With a second such pile there is no telling whose it is.
         let mut two = d.clone();
-        two.copy_within(40 * ITEM..41 * ITEM, 70 * ITEM);
+        two.copy_within(60 * ITEM..61 * ITEM, 70 * ITEM);
         assert!(!looks_inventory(&two));
         assert!(!looks_inventory(&d[..d.len() - 1]) && !looks_inventory(&[0; 4000]));
     }

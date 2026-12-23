@@ -56188,3 +56188,18 @@ Game screen: experience, skill points, Byzantine coins, materials and ammo
 
 Game screen: experience, skill points, gold pieces, materials and ammo
 = 게임 화면: 경험치, 기술 포인트, 금화, 재료, 탄약
+
+Character 4
+= 캐릭터 4
+
+Character 5
+= 캐릭터 5
+
+Character 6
+= 캐릭터 6
+
+A .ds2party from My Games\Dungeon Siege 2\Save. Skill and power ranks for everyone in the party. Close the game first.
+= My Games\Dungeon Siege 2\Save의 .ds2party 파일. 파티원 모두의 기술과 파워 랭크. 먼저 게임을 종료하세요.
+
+Game screen: skill and power ranks for every character in the party, up to 20 and 3. Levels and attributes are shown
+= 게임 화면: 파티의 모든 캐릭터의 기술과 파워 랭크(최대 20과 3). 레벨과 능력치도 표시됩니다
