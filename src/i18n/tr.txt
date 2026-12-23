@@ -60265,3 +60265,24 @@ Ellie
 
 Abby
 = Abby
+
+A .mps file from Documents\\Max Payne Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= Belgeler\Max Payne Savegames klasöründeki bir .mps dosyası. Taşımak için bir silahı işaretleyin ve cephanesini ayarlayın. İki şekilde tutulan silahlar aynı cephaneyi kullanır.
+
+A .mp2s file from Documents\\Max Payne 2 Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= Belgeler\Max Payne 2 Savegames klasöründeki bir .mp2s dosyası. Taşımak için bir silahı işaretleyin ve cephanesini ayarlayın. İki şekilde tutulan silahlar aynı cephaneyi kullanır.
+
+Game screen: weapons carried, ammo for every weapon, grenades, Molotov cocktails and painkillers
+= Oyun ekranı: taşınan silahlar, her silahın cephanesi, el bombaları, molotof kokteylleri ve ağrı kesiciler
+
+From %APPDATA%\\SPORE\\Games\\Game0. A planet's .spo file has the ship's tools and spice for the Space Stage, and stars.db has the Sporebucks of every empire you have played. A tool or spice has to be on board before its amount can be changed. Close the game first.
+= %APPDATA%\SPORE\Games\Game0 klasöründen. Bir gezegenin .spo dosyasında geminin Uzay Aşaması araçları ve baharatı, stars.db dosyasında oynadığınız her imparatorluğun Sporebucks parası bulunur. Miktarı değiştirmek için araç ya da baharat gemide olmalıdır. Önce oyunu kapatın.
+
+Game screen: Sporebucks of every empire you have played, and in the Space Stage the uses left of each ship tool and the spice in the cargo hold
+= Oyun ekranı: oynadığınız her imparatorluğun Sporebucks parası, Uzay Aşamasında gemi araçlarının kalan kullanımları ve ambardaki baharat
+
+Tools on board
+= Gemideki araçlar
+
+Sporebucks
+= Sporebucks

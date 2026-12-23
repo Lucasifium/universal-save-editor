@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Max Payne and Max Payne 2: new screens for weapons, ammo and painkillers.
+- Spore: a new screen for each empire's Sporebucks, the uses left of ship tools and the spice in the hold.
 - Evil Genius: a new screen for money, agency heat and notoriety, henchmen and minions.
 - Stronghold, Stronghold Crusader and Crusader Extreme: new screens for every lord's gold, popularity, taxes and rations, and the goods in their stockpiles, granaries and armouries.
 - Civilization II (every release up to Test of Time): new screen for gold and research, your cities' food, shields and improvements, and your units.

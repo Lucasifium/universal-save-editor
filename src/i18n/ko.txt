@@ -60268,3 +60268,24 @@ Ellie
 
 Abby
 = 애비
+
+A .mps file from Documents\\Max Payne Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= 문서\Max Payne Savegames의 .mps 파일입니다. 무기에 체크하면 소지하게 되며 탄약을 설정할 수 있습니다. 두 가지 방식으로 드는 무기는 탄약을 함께 씁니다.
+
+A .mp2s file from Documents\\Max Payne 2 Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= 문서\Max Payne 2 Savegames의 .mp2s 파일입니다. 무기에 체크하면 소지하게 되며 탄약을 설정할 수 있습니다. 두 가지 방식으로 드는 무기는 탄약을 함께 씁니다.
+
+Game screen: weapons carried, ammo for every weapon, grenades, Molotov cocktails and painkillers
+= 게임 화면: 소지한 무기, 무기별 탄약, 수류탄, 화염병, 진통제
+
+From %APPDATA%\\SPORE\\Games\\Game0. A planet's .spo file has the ship's tools and spice for the Space Stage, and stars.db has the Sporebucks of every empire you have played. A tool or spice has to be on board before its amount can be changed. Close the game first.
+= %APPDATA%\SPORE\Games\Game0에 있습니다. 행성의 .spo 파일에는 우주 단계 우주선의 도구와 스파이스가, stars.db에는 플레이한 각 제국의 Sporebucks가 들어 있습니다. 도구나 스파이스는 배에 실려 있어야 수량을 바꿀 수 있습니다. 먼저 게임을 종료하세요.
+
+Game screen: Sporebucks of every empire you have played, and in the Space Stage the uses left of each ship tool and the spice in the cargo hold
+= 게임 화면: 플레이한 각 제국의 Sporebucks, 우주 단계에서는 우주선 도구별 남은 사용 횟수와 화물칸의 스파이스
+
+Tools on board
+= 탑재된 도구
+
+Sporebucks
+= Sporebucks

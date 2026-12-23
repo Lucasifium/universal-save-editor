@@ -44,6 +44,7 @@ pub mod darklands;
 pub mod evil_genius;
 pub mod eye_of_the_beholder;
 pub mod master_of_orion;
+pub mod max_payne;
 pub mod might_magic12;
 pub mod might_magic9;
 pub mod robin_hood;
@@ -395,6 +396,7 @@ pub mod heroes2;
 pub mod heroes3;
 pub mod pharaoh;
 pub mod zeus;
+pub mod spore;
 pub mod stronghold;
 pub mod emperor;
 pub mod civ2;
@@ -894,7 +896,7 @@ fn car_dealer_texts(t: TreeDoc) -> TreeDoc {
 type Format = (fn(&[u8]) -> bool, fn(&[u8]) -> Result<TreeDoc, String>);
 
 /// Strategy games, space sims and role-playing games of the nineties and after.
-const CLASSICS: [Format; 30] = [
+const CLASSICS: [Format; 32] = [
     (albion::looks, albion::parse),
     (arena::looks, arena::parse),
     (civ2::looks, civ2::parse),
@@ -911,12 +913,14 @@ const CLASSICS: [Format; 30] = [
     (imperialism2::looks, imperialism2::parse),
     (master_of_magic::looks, master_of_magic::parse),
     (master_of_orion::looks, master_of_orion::parse),
+    (max_payne::looks, max_payne::parse),
     (might_magic12::looks, might_magic12::parse),
     (might_magic9::looks, might_magic9::parse),
     (nox::looks, nox::parse),
     (pharaoh::looks, pharaoh::parse),
     (robin_hood::looks, robin_hood::parse),
     (simcity2000::looks, simcity2000::parse),
+    (spore::looks, spore::parse),
     (stronghold::looks, stronghold::parse),
     (tie_fighter::looks, tie_fighter::parse),
     (ultima123::looks, ultima123::parse),

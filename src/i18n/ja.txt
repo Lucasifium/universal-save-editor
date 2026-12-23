@@ -60272,3 +60272,24 @@ Ellie
 
 Abby
 = アビー
+
+A .mps file from Documents\\Max Payne Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= ドキュメント\Max Payne Savegames の .mps ファイルです。武器にチェックを入れると所持し、弾薬数を設定できます。二通りの持ち方がある武器は弾薬を共有します。
+
+A .mp2s file from Documents\\Max Payne 2 Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= ドキュメント\Max Payne 2 Savegames の .mp2s ファイルです。武器にチェックを入れると所持し、弾薬数を設定できます。二通りの持ち方がある武器は弾薬を共有します。
+
+Game screen: weapons carried, ammo for every weapon, grenades, Molotov cocktails and painkillers
+= ゲーム画面：所持している武器、各武器の弾薬、グレネード、火炎瓶、鎮痛剤
+
+From %APPDATA%\\SPORE\\Games\\Game0. A planet's .spo file has the ship's tools and spice for the Space Stage, and stars.db has the Sporebucks of every empire you have played. A tool or spice has to be on board before its amount can be changed. Close the game first.
+= %APPDATA%\SPORE\Games\Game0 にあります。惑星の .spo ファイルには宇宙ステージの宇宙船のツールとスパイスが、stars.db にはプレイした各帝国の Sporebucks が入っています。ツールやスパイスは、船に積んでいる場合だけ数を変更できます。先にゲームを終了してください。
+
+Game screen: Sporebucks of every empire you have played, and in the Space Stage the uses left of each ship tool and the spice in the cargo hold
+= ゲーム画面：プレイした各帝国の Sporebucks、宇宙ステージでは宇宙船の各ツールの残り使用回数と貨物室のスパイス
+
+Tools on board
+= 搭載ツール
+
+Sporebucks
+= Sporebucks

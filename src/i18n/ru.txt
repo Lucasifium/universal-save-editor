@@ -60262,3 +60262,24 @@ Ellie
 
 Abby
 = Эбби
+
+A .mps file from Documents\\Max Payne Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= Файл .mps из папки Документы\Max Payne Savegames. Отметьте оружие, чтобы носить его, и задайте боезапас. У оружия, которое держат двумя способами, патроны общие.
+
+A .mp2s file from Documents\\Max Payne 2 Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= Файл .mp2s из папки Документы\Max Payne 2 Savegames. Отметьте оружие, чтобы носить его, и задайте боезапас. У оружия, которое держат двумя способами, патроны общие.
+
+Game screen: weapons carried, ammo for every weapon, grenades, Molotov cocktails and painkillers
+= Экран игры: носимое оружие, патроны к каждому оружию, гранаты, коктейли Молотова и обезболивающее
+
+From %APPDATA%\\SPORE\\Games\\Game0. A planet's .spo file has the ship's tools and spice for the Space Stage, and stars.db has the Sporebucks of every empire you have played. A tool or spice has to be on board before its amount can be changed. Close the game first.
+= Из %APPDATA%\SPORE\Games\Game0. В файле .spo планеты хранятся инструменты и специи корабля для этапа «Космос», а в stars.db — споробаксы каждой империи, за которую вы играли. Инструмент или специя должны быть на борту, чтобы их количество можно было изменить. Сначала закройте игру.
+
+Game screen: Sporebucks of every empire you have played, and in the Space Stage the uses left of each ship tool and the spice in the cargo hold
+= Экран игры: споробаксы каждой империи, за которую вы играли, а на этапе «Космос» — оставшиеся применения инструментов корабля и специи в трюме
+
+Tools on board
+= Инструменты на борту
+
+Sporebucks
+= Споробаксы

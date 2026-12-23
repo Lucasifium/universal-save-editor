@@ -60258,3 +60258,24 @@ Ellie
 
 Abby
 = 艾比
+
+A .mps file from Documents\\Max Payne Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= 文档\Max Payne Savegames 中的 .mps 文件。勾选武器即可携带，并可设置弹药。有两种持握方式的武器共用弹药。
+
+A .mp2s file from Documents\\Max Payne 2 Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= 文档\Max Payne 2 Savegames 中的 .mp2s 文件。勾选武器即可携带，并可设置弹药。有两种持握方式的武器共用弹药。
+
+Game screen: weapons carried, ammo for every weapon, grenades, Molotov cocktails and painkillers
+= 游戏界面：携带的武器、每种武器的弹药、手榴弹、燃烧瓶和止痛药
+
+From %APPDATA%\\SPORE\\Games\\Game0. A planet's .spo file has the ship's tools and spice for the Space Stage, and stars.db has the Sporebucks of every empire you have played. A tool or spice has to be on board before its amount can be changed. Close the game first.
+= 位于 %APPDATA%\SPORE\Games\Game0。行星的 .spo 文件包含太空阶段飞船的工具和香料，stars.db 包含你玩过的每个帝国的 Sporebucks。工具或香料必须已在船上，才能更改数量。请先关闭游戏。
+
+Game screen: Sporebucks of every empire you have played, and in the Space Stage the uses left of each ship tool and the spice in the cargo hold
+= 游戏界面：你玩过的每个帝国的 Sporebucks，以及太空阶段飞船各工具的剩余使用次数和货舱中的香料
+
+Tools on board
+= 船上工具
+
+Sporebucks
+= Sporebucks

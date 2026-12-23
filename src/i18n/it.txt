@@ -60279,3 +60279,24 @@ Ellie
 
 Abby
 = Abby
+
+A .mps file from Documents\\Max Payne Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= Un file .mps da Documenti\Max Payne Savegames. Spunta un'arma per portarla e imposta le sue munizioni. Le armi impugnabili in due modi condividono le munizioni.
+
+A .mp2s file from Documents\\Max Payne 2 Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= Un file .mp2s da Documenti\Max Payne 2 Savegames. Spunta un'arma per portarla e imposta le sue munizioni. Le armi impugnabili in due modi condividono le munizioni.
+
+Game screen: weapons carried, ammo for every weapon, grenades, Molotov cocktails and painkillers
+= Schermata di gioco: armi trasportate, munizioni per ogni arma, granate, bombe molotov e antidolorifici
+
+From %APPDATA%\\SPORE\\Games\\Game0. A planet's .spo file has the ship's tools and spice for the Space Stage, and stars.db has the Sporebucks of every empire you have played. A tool or spice has to be on board before its amount can be changed. Close the game first.
+= Da %APPDATA%\SPORE\Games\Game0. Il file .spo di un pianeta contiene gli strumenti e la spezia della nave per la fase Spazio, e stars.db gli Sporebucks di ogni impero giocato. Uno strumento o una spezia deve essere a bordo perché se ne possa cambiare la quantità. Prima chiudi il gioco.
+
+Game screen: Sporebucks of every empire you have played, and in the Space Stage the uses left of each ship tool and the spice in the cargo hold
+= Schermata di gioco: Sporebucks di ogni impero giocato e, nella fase Spazio, gli usi rimasti di ogni strumento della nave e la spezia nella stiva
+
+Tools on board
+= Strumenti a bordo
+
+Sporebucks
+= Sporebucks
