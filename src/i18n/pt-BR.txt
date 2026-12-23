@@ -65244,6 +65244,45 @@ Sanity upgrades
 Dark Shrine weapons
 = Armas do Santuário Sombrio
 
+# Disney Bolt
+
+Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
+= Arquivos Saved Game de %APPDATA%\Disney Interactive Studios\Disney Bolt\storage. Melhorias de vida, melhorias de energia e minijogos. Feche o jogo antes.
+Game screen: health upgrades, power upgrades and mini-games
+= Amelhorias de vida, melhorias de energia e minijogos
+Power upgrades (Bolt)
+= Melhorias de energia (Bolt)
+Power upgrades (Penny)
+= Melhorias de energia (Penny)
+
+# Spider-Man: Friend or Foe
+
+SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
+= Arquivos SavedGame de Documents\Activision\Spider-Man FoF\Saved Games. Fichas de tecnologia e melhorias dos parceiros. Feche o jogo antes.
+Game screen: tech tokens and sidekick upgrades
+= tfichas de tecnologia e melhorias dos parceiros
+Tech tokens
+= Fichas de tecnologia
+Sidekicks
+= Parceiros
+Tangaroa
+= Tangaroa
+Egypt
+= Egito
+Transylvania
+= Transilvânia
+Nepal
+= Nepal
+Silver Sable
+= Silver Sable
+Prowler
+= Gatuno
+Black Cat
+= Gata Negra
+Doctor Octopus
+= Doutor Octopus
+Venom
+= Venom
 *.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
 = *.savegame de %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Dinheiro, vida, armadura, materiais de fabricação e a munição na bolsa e nas armas. Feche o jogo primeiro.
 
