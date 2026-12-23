@@ -568,11 +568,26 @@ fn name_of(l: &List, id: &str) -> String {
             id.to_string()
         };
     }
+    if let Some(name) = named_in_words(l.names, id) {
+        return name;
+    }
     // Text ids (a game's own item names) read well in words; numeric ids get "Item <id>".
     l.names.iter().find(|(i, _)| *i == id).map_or_else(
         || if id.parse::<f64>().is_ok() { format!("Item {id}") } else { short_item_name(id) },
         |(_, n)| n.to_string(),
     )
+}
+
+/// Names that end with `["*", "words"]` have every other id written out in words
+/// (`HERB_GODSBEARD_01` is "Herb godsbeard 01"). In a row named by two fields the second
+/// can be such an id: "Ann ScoundrelID" is "Ann (Scoundrel)".
+fn named_in_words(names: &[(&str, &str)], id: &str) -> Option<String> {
+    let known = |id: &str| names.iter().find(|(i, _)| *i == id).map(|(_, n)| n.to_string());
+    known("*")?;
+    known(id).or_else(|| id.rsplit_once(' ').and_then(|(who, id)| Some(format!("{who} ({})", known(id)?)))).or_else(|| {
+        let coded = !id.contains(' ') && id.chars().any(char::is_alphabetic);
+        coded.then(|| super::words(id))
+    })
 }
 
 /// Compares names the way a person sorts them: letters without regard to case, and runs of
@@ -647,6 +662,9 @@ fn table_row_name(t: &Table, name: String) -> String {
     let short = short_item_name(&name);
     if let Some((_, n)) = t.names.iter().find(|(id, _)| *id == name || *id == short) {
         return n.to_string();
+    }
+    if let Some(name) = named_in_words(t.names, &name) {
+        return name;
     }
     if t.names.is_empty() {
         return wasteland2_ids::ranger_name(&name);
@@ -1586,6 +1604,16 @@ pub(crate) mod tests {
         assert_eq!(detect("XML", &fs17).map(game_name), Some("Farming Simulator 17"));
         let fs19 = json!({"careerSavegame": {"settings": {"mapId": "MapUS"}, "statistics": {"money": 1, "playTime": 3}}});
         assert_eq!(detect("XML", &fs19).map(game_name), Some("Farming Simulator 19, 22 and 25: savegame"));
+    }
+
+    #[test]
+    fn ids_without_a_name_are_written_in_words() {
+        let names = &[("XP", "Experience"), ("ScoundrelID", "Scoundrel"), ("*", "words")][..];
+        let shown = |id| named_in_words(names, id);
+        assert_eq!(shown("XP").as_deref(), Some("Experience"));
+        assert_eq!(shown("HERB_GODSBEARD_01").as_deref(), Some("Herb godsbeard 01"));
+        assert_eq!(shown("Ann ScoundrelID").as_deref(), Some("Ann (Scoundrel)"));
+        assert_eq!((shown("94"), named_in_words(&names[..2], "HERB")), (None, None));
     }
 
     #[test]

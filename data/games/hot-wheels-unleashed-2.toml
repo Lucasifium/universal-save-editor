@@ -1,0 +1,15 @@
+name = "Hot Wheels Unleashed 2: Turbocharged"
+tab = "Garage"
+accent = [240, 110, 30]
+kind = "Unreal Engine save (GameSpecificPlayerProfileSaveGame)"
+markers = ["/PlayerProfile/CurrenciesData/Coins", "/PlayerProfile/CurrenciesData/UpgradeKits"]
+subtitle = '''PlayerProfile.sav from %LOCALAPPDATA%\hotwheels2\Saved\SaveGames. Coins, upgrade kits, skill points, spin tokens and totals. Close the game first.'''
+tiles = [["Coins", "/PlayerProfile/CurrenciesData/Coins"], ["Upgrade kits", "/PlayerProfile/CurrenciesData/UpgradeKits"], ["Skill points", "/PlayerProfile/CurrenciesData/SkillPoints"], ["Spin tokens", "/PlayerProfile/CurrenciesData/SpinTokens"]]
+
+[[sections]]
+title = "Garage"
+rows = [["Coins", "/PlayerProfile/CurrenciesData/Coins"], ["Upgrade kits", "/PlayerProfile/CurrenciesData/UpgradeKits"], ["Skill points", "/PlayerProfile/CurrenciesData/SkillPoints"], ["Spin tokens", "/PlayerProfile/CurrenciesData/SpinTokens"]]
+
+[[sections]]
+title = "Totals"
+rows = [["Coins collected", "/PlayerProfile/CurrenciesData/TotalObtainedCoins"], ["Upgrade kits collected", "/PlayerProfile/CurrenciesData/TotalObtainedUpgradeKits"], ["Skill points collected", "/PlayerProfile/CurrenciesData/TotalObtainedSkillPoints"], ["Spin tokens collected", "/PlayerProfile/CurrenciesData/TotalObtainedSpinTokens"], ["Spins", "/PlayerProfile/HotSpinData/TotalSpins"]]

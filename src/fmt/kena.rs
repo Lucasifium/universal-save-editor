@@ -5,7 +5,7 @@
 
 use super::fields::{Builder, Checksum, Kind};
 use super::spans::u32_at;
-use super::ue_tags::{tag, tags, text, within, Tag};
+use super::ue_tags::{tag, text, within, Tag};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Kena: Bridge of Spirits save";
@@ -122,7 +122,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let bad = "what Kena has was not found";
     let from = at.checked_add(u32_at(d, at - 4).ok_or(bad)? as usize).ok_or(bad)?;
     let end = from.checked_add(4).zip(u32_at(d, from)).and_then(|(at, size)| at.checked_add(size as usize)).filter(|end| *end <= d.len()).ok_or(bad)?;
-    let list = Tag { name: "", kind: "", at: from + 4, end };
+    let list = Tag { name: "", kind: "", index: 0, at: from + 4, end };
     let map = within(d, &list, "Inventory").ok_or(bad)?;
     let mut b = Builder::new(d);
     let mut bought = vec![];
