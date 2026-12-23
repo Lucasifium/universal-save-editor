@@ -1323,6 +1323,8 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Kaze and the Wild Masks", "action"),
     ("Ben 10: Power Trip", "action"),
     ("Gato Roboto", "action"),
+    ("Disney Bolt", "action"),
+    ("Spider-Man: Friend or Foe", "action"),
 ];
 
 #[cfg(test)]

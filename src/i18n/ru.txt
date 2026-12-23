@@ -64374,3 +64374,43 @@ Sanity upgrades
 
 Dark Shrine weapons
 = Оружие Тёмного святилища
+
+# Disney Bolt
+
+Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
+= Файлы Saved Game из %APPDATA%\Disney Interactive Studios\Disney Bolt\storage. Улучшения здоровья, улучшения энергии и мини-игры. Сначала закройте игру.
+Game screen: health upgrades, power upgrades and mini-games
+= %улучшения здоровья, улучшения энергии и мини-игры
+Power upgrades (Bolt)
+= Улучшения энергии (Вольт)
+Power upgrades (Penny)
+= Улучшения энергии (Пенни)
+
+# Spider-Man: Friend or Foe
+
+SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
+= Файлы SavedGame из Documents\Activision\Spider-Man FoF\Saved Games. Техножетоны и улучшения напарников. Сначала закройте игру.
+Game screen: tech tokens and sidekick upgrades
+= sтехножетоны и улучшения напарников
+Tech tokens
+= Техножетоны
+Sidekicks
+= Напарники
+Tangaroa
+= Тангароа
+Egypt
+= Египет
+Transylvania
+= Трансильвания
+Nepal
+= Непал
+Silver Sable
+= Серебряный Соболь
+Prowler
+= Бродяга
+Black Cat
+= Чёрная Кошка
+Doctor Octopus
+= Доктор Осьминог
+Venom
+= Веном

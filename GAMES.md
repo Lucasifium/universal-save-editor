@@ -229,7 +229,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (107)</summary>
+<summary><strong>D</strong> (108)</summary>
 
 | Game | Screen |
 |---|---|
@@ -297,6 +297,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Disgaea PC | *Characters*: each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. |
 | Dishonored | *Corvo*: coins. Runes, rewire tools and elixirs aren't editable yet. |
 | Dishonored 2 | *Bonecharms*: Raw Whalebone, runes, and crossbow bolts, pistol bullets, grenades, spring razors and stun mines up to what the player can carry, from `checkpoint.dat`. |
+| Disney Bolt | *Upgrades*: health upgrades, power upgrades of Bolt and Penny (up to 27 each) and which mini-games are unlocked |
 | Disney Epic Mickey: Rebrushed | *Mickey*: e-tickets, health, paint, thinner, guardians and sketches, each up to what Mickey can hold |
 | Disney Infinity | *Collection*: sparks, and the money of each play set. |
 | Divine Divinity | *Hero*: experience and attributes in `data.000`, and the gold you carry in `inv.b0`. |
@@ -1013,7 +1014,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (141)</summary>
+<summary><strong>S</strong> (142)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1096,6 +1097,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | SpellForce: The Order of Dawn | *Hero*: level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix. |
 | Spelunky | *Journal*: the characters you can play as, every journal entry, the Tunnel Man's shortcuts and your totals |
 | Spelunky 2 | *Journal*: the characters you can play as, every journal entry with your kill counts, Terra Tunnel's shortcuts, seeded runs and your totals |
+| Spider-Man: Friend or Foe | *Progress*: tech tokens, with the levels finished in each place shown; *Sidekicks*: the ten upgrades of Silver Sable, Prowler, Black Cat, Doctor Octopus, Blade and Venom |
 | Spiritfarer | *Boat*: Glims, the name, play time, quests completed and distance travelled, from `SF_SAVE_GAME<n>.sav`. Items stay in the Tree. |
 | Split Fiction | *Progress*: jumps, trick points, cats found and the phone game's progress, from `SaveData.Split`. |
 | SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated | *SpongeBob*: shiny objects, golden spatulas, socks, health, and which worlds are open. |

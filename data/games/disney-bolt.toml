@@ -1,0 +1,17 @@
+name = "Disney Bolt"
+tab = "Upgrades"
+accent = [70, 150, 220]
+kind = "Disney Bolt save"
+markers = ["/Upgrades"]
+subtitle = '''Saved Game files from %APPDATA%\Disney Interactive Studios\Disney Bolt\storage. Health upgrades, power upgrades and mini-games. Close the game first.'''
+tiles = [
+    ["Health upgrades", "/Upgrades/Health upgrades"],
+    ["Power upgrades (Bolt)", "/Upgrades/Power upgrades (Bolt)"],
+    ["Power upgrades (Penny)", "/Upgrades/Power upgrades (Penny)"],
+    ["Enemies defeated", "/Upgrades/Enemies defeated"],
+]
+
+[[tables]]
+title = "Mini-games"
+path = "/Mini-games"
+cols = [["Unlocked", "/Unlocked"]]

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Spider-Man: Friend or Foe: new screen for tech tokens and the upgrades of six sidekicks.
+- Disney Bolt: new screen for health and power upgrades and the mini-games.
 - Gato Roboto: new screen for maximum health and the colour palettes.
 - Ben 10: Power Trip: new screen for alien points and the upgrade level of each alien.
 - Kaze and the Wild Masks: new screen for completed levels, bonus rooms and letters.

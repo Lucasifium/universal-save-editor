@@ -64304,3 +64304,43 @@ Sanity upgrades
 
 Dark Shrine weapons
 = Armes du Sanctuaire obscur
+
+# Disney Bolt
+
+Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
+= Fichiers Saved Game dans %APPDATA%\Disney Interactive Studios\Disney Bolt\storage. Améliorations de santé, améliorations d'énergie et mini-jeux. Fermez d'abord le jeu.
+Game screen: health upgrades, power upgrades and mini-games
+= Paméliorations de santé, améliorations d'énergie et mini-jeux
+Power upgrades (Bolt)
+= Améliorations d'énergie (Volt)
+Power upgrades (Penny)
+= Améliorations d'énergie (Penny)
+
+# Spider-Man: Friend or Foe
+
+SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
+= Fichiers SavedGame dans Documents\Activision\Spider-Man FoF\Saved Games. Jetons technologiques et améliorations des alliés. Fermez d'abord le jeu.
+Game screen: tech tokens and sidekick upgrades
+= cjetons technologiques et améliorations des alliés
+Tech tokens
+= Jetons technologiques
+Sidekicks
+= Alliés
+Tangaroa
+= Tangaroa
+Egypt
+= Égypte
+Transylvania
+= Transylvanie
+Nepal
+= Népal
+Silver Sable
+= Silver Sable
+Prowler
+= Rôdeur
+Black Cat
+= Chatte Noire
+Doctor Octopus
+= Docteur Octopus
+Venom
+= Venom

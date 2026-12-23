@@ -65452,3 +65452,43 @@ Sanity upgrades
 
 Dark Shrine weapons
 = 어둠의 신사 무기
+
+# Disney Bolt
+
+Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
+= %APPDATA%\Disney Interactive Studios\Disney Bolt\storage의 Saved Game 파일. 체력 강화, 파워 강화, 미니게임. 먼저 게임을 종료하세요.
+Game screen: health upgrades, power upgrades and mini-games
+= A체력 강화, 파워 강화, 미니게임
+Power upgrades (Bolt)
+= 파워 강화(볼트)
+Power upgrades (Penny)
+= 파워 강화(페니)
+
+# Spider-Man: Friend or Foe
+
+SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
+= Documents\Activision\Spider-Man FoF\Saved Games의 SavedGame 파일. 기술 토큰, 동료 강화. 먼저 게임을 종료하세요.
+Game screen: tech tokens and sidekick upgrades
+= e기술 토큰, 동료 강화
+Tech tokens
+= 기술 토큰
+Sidekicks
+= 동료
+Tangaroa
+= 탕가로아
+Egypt
+= 이집트
+Transylvania
+= 트란실바니아
+Nepal
+= 네팔
+Silver Sable
+= 실버 세이블
+Prowler
+= 프라울러
+Black Cat
+= 블랙캣
+Doctor Octopus
+= 닥터 옥토퍼스
+Venom
+= 베놈
