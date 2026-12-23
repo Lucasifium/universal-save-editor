@@ -1,5 +1,6 @@
 //! Dark Souls (Prepare to Die Edition and Remastered) beyond the item list: bosses, how far
-//! lit bonfires are kindled, the Estus Flask's level, the covenant and the New Game+ cycle.
+//! lit bonfires are kindled, the bonfires that can be warped to, attuned spells, the Estus
+//! Flask's level, the covenant and the New Game+ cycle.
 //!
 //! Event flags have no fixed place; they start 13 bytes after a record that appears once
 //! (FF FF FF FF, a number in three bytes, 00 00 08). A flag's number is group (1 digit),
@@ -7,9 +8,14 @@
 //! words with the first flag in the highest bit. The New Game+ count lies 0xC13 bytes before
 //! the flags. Bonfires of the maps visited so far follow further on as objects: type 11, the
 //! bonfire's id and its state (10 lit, 20 to 40 kindled). Flag and bonfire numbers were
-//! checked against a run of public saves of one playthrough.
+//! checked against a run of public saves of one playthrough. The warp flags' names are those of
+//! ArsonAssassin's DSAP (MIT).
+//!
+//! Twelve attuned spells (goods id, uses left) are followed by the selected one's place. The
+//! game keeps no gap between them and refills them at a bonfire.
 
-use super::ds1_inv::{estus_name, is_estus};
+use super::ds1_inv::{estus_name, is_estus, spells};
+use super::sekiro_inv::EMPTY;
 use crate::tree::int_in;
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -96,6 +102,35 @@ const BONFIRES: [(u32, &str); 42] = [
     (1_211_962, "Oolacile Township (DLC)"),
     (1_211_964, "Oolacile Township: Dungeon (DLC)"),
 ];
+/// Set once a bonfire can be warped to.
+const WARPS: [(u32, &str); 20] = [
+    (200, "Firelink Shrine"),
+    (205, "Undead Burg: Sunlight Altar"),
+    (215, "Undead Parish"),
+    (214, "Depths"),
+    (202, "Quelaag's Domain: Daughter of Chaos"),
+    (201, "Ash Lake: Stone Dragon"),
+    (203, "Anor Londo"),
+    (208, "Anor Londo: Darkmoon Tomb"),
+    (207, "Anor Londo: Chamber of the Princess"),
+    (216, "Painted World of Ariamis"),
+    (218, "The Duke's Archives: Balcony"),
+    (219, "Crystal Cave"),
+    (217, "Tomb of the Giants: Patches"),
+    (206, "Tomb of the Giants: Altar of the Gravelord"),
+    (204, "The Abyss"),
+    (209, "Sanctuary Garden (DLC)"),
+    (210, "Oolacile Sanctuary (DLC)"),
+    (211, "Oolacile Township (DLC)"),
+    (213, "Oolacile Township: Dungeon (DLC)"),
+    (212, "Chasm of the Abyss (DLC)"),
+];
+const REMASTERED_WARP: (u32, &str) = (220, "The Catacombs: Vamos");
+/// Remastered only: the attuned spells.
+pub const ATTUNED: usize = 0xE364;
+pub const SPELL_SLOTS: usize = 12;
+/// Spells that fill two slots; how the game lists those isn't known.
+const TWO_SLOTS: [u32; 8] = [3740, 4500, 4510, 4520, 5030, 5050, 5520, 5810];
 const COVENANT: usize = 0x163;
 pub const COVENANTS: [&str; 10] = [
     "None", "Way of White", "Princess's Guard", "Warrior of Sunlight", "Darkwraith", "Path of the Dragon", "Gravelord Servant", "Forest Hunter", "Blade of the Darkmoon", "Chaos Servant",
@@ -128,6 +163,28 @@ fn flags_start(d: &[u8]) -> Option<usize> {
     (hits.next().is_none() && at + FLAGS_LEN <= d.len()).then_some(at)
 }
 
+/// Spells that can be attuned at an Attunement of `a`.
+pub fn attunement_slots(a: u64) -> usize {
+    [10, 12, 14, 16, 19, 23, 28, 34, 41, 50].iter().filter(|&&n| a >= n).count()
+}
+
+/// The spells in the view's attunement slots, in order.
+pub fn attuned(view: &Value) -> Vec<&str> {
+    let slots = view.get("Attuned spells").and_then(Value::as_object);
+    slots.into_iter().flat_map(|m| m.values()).filter_map(Value::as_str).filter(|s| *s != EMPTY).collect()
+}
+
+fn spell_name(id: u32) -> Option<&'static str> {
+    spells().iter().find(|s| s.1 == id && !TWO_SLOTS.contains(&id)).map(|s| s.0.as_str())
+}
+
+/// The attuned spells' names, if they are all ones that can be put back.
+fn read_spells(d: &[u8]) -> Option<Vec<&'static str>> {
+    let ids: Vec<u32> = d.get(ATTUNED..ATTUNED + SPELL_SLOTS * 8)?.chunks_exact(8).map(|c| u32_at(c, 0)).collect();
+    let used = ids.iter().position(|&id| id == u32::MAX).unwrap_or(SPELL_SLOTS);
+    ids[used..].iter().all(|&id| id == u32::MAX).then(|| ids[..used].iter().map(|&id| spell_name(id)).collect())?
+}
+
 /// The Estus Flask among the carried items.
 #[derive(Clone, Debug)]
 pub struct Flask {
@@ -147,6 +204,8 @@ enum What {
     Kindled { at: usize, was: u32 },
     Covenant,
     FlaskLevel,
+    /// An attuned spell's place.
+    Spell(usize),
 }
 
 #[derive(Clone, Debug)]
@@ -157,7 +216,7 @@ pub struct More {
     flags: Option<usize>,
 }
 
-pub fn build(d: &[u8], mut flasks: Vec<Flask>, first_leaf: usize, root: &mut Map<String, Value>, editable: &mut HashMap<String, usize>) -> More {
+pub fn build(d: &[u8], ptde: bool, mut flasks: Vec<Flask>, first_leaf: usize, root: &mut Map<String, Value>, editable: &mut HashMap<String, usize>) -> More {
     let mut leaves: Vec<(String, What)> = vec![];
     let mut add = |section: &str, key: &str, v: Value, what: What| {
         let ptr = format!("/{section}/{}", key.replace('~', "~0").replace('/', "~1"));
@@ -169,6 +228,11 @@ pub fn build(d: &[u8], mut flasks: Vec<Flask>, first_leaf: usize, root: &mut Map
     };
     if let Some(name) = d.get(COVENANT).and_then(|&c| COVENANTS.get(c as usize)) {
         add("Covenants", "Covenant", Value::from(*name), What::Covenant);
+    }
+    if let Some(names) = (!ptde).then(|| read_spells(d)).flatten() {
+        for i in 0..SPELL_SLOTS {
+            add("Attuned spells", &format!("Slot {}", i + 1), Value::from(names.get(i).copied().unwrap_or(EMPTY)), What::Spell(i));
+        }
     }
     let flask = if flasks.len() == 1 { flasks.pop() } else { None };
     if let Some(f) = &flask {
@@ -196,6 +260,11 @@ pub fn build(d: &[u8], mut flasks: Vec<Flask>, first_leaf: usize, root: &mut Map
                 add("Bonfires kindled", name, Value::from(state / 10 - 1), What::Kindled { at: *at, was: state / 10 - 1 });
             }
         }
+        for (flag, name) in WARPS.into_iter().chain((!ptde).then_some(REMASTERED_WARP)) {
+            if let Some((at, m)) = flag_at(flag).map(|(at, m)| (start + at, m)) {
+                add("Bonfire warps", name, Value::Bool(d[at] & m != 0), What::Flag(vec![(at, m)]));
+            }
+        }
         for (name, ids) in BOSSES {
             let bits: Vec<(usize, u8)> = ids.iter().filter_map(|&f| flag_at(f)).map(|(at, m)| (start + at, m)).collect();
             add("Bosses defeated", name, Value::Bool(bits.iter().any(|&(at, m)| d[at] & m != 0)), What::Flag(bits));
@@ -213,12 +282,42 @@ impl More {
         self.leaf(leaf).is_some()
     }
 
+    /// `carried`: whether the named spell is among the carried items.
+    pub fn check_with(&self, leaf: usize, v: &Value, view: &Value, carried: &dyn Fn(&str) -> bool) -> Result<(), String> {
+        self.check(leaf, v)?;
+        let Some((ptr, What::Spell(slot))) = self.leaf(leaf) else { return Ok(()) };
+        let name = v.as_str().unwrap_or(EMPTY);
+        if name == EMPTY || view.pointer(ptr) == Some(v) {
+            return Ok(());
+        }
+        if !carried(name) {
+            return Err("you can only attune a spell you carry".into());
+        }
+        if attuned(view).contains(&name) {
+            return Err("this spell is attuned already".into());
+        }
+        let a = view.pointer("/Attributes/Attunement").and_then(Value::as_u64).unwrap_or(0);
+        // Rings add slots, so one that holds a spell can always take another.
+        if *slot >= attunement_slots(a) && view.pointer(ptr).and_then(Value::as_str) == Some(EMPTY) {
+            return Err("your Attunement is too low for this slot".into());
+        }
+        Ok(())
+    }
+
     pub fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match &self.leaf(leaf).ok_or("unknown value")?.1 {
             What::Flag(_) => v.as_bool().map(|_| ()).ok_or_else(|| "tick or untick it".to_string()),
             What::Cycle { max, .. } => int_in(v, 0, *max, "New Game+ cycle").map(|_| ()),
             What::Kindled { was, .. } => int_in(v, *was as i128, 3, "Kindling").map(|_| ()),
             What::FlaskLevel => int_in(v, 0, MAX_FLASK, "Flask level").map(|_| ()),
+            What::Spell(_) => {
+                let name = v.as_str().ok_or("pick a spell from the list")?;
+                match spells().iter().find(|s| s.0 == name) {
+                    Some(s) if TWO_SLOTS.contains(&s.1) => Err(format!("{name} fills two slots, so it can only be attuned in the game")),
+                    None if name != EMPTY => Err(format!("\u{201C}{name}\u{201D} isn't a Dark Souls spell")),
+                    _ => Ok(()),
+                }
+            }
             What::Covenant => v.as_str().filter(|s| COVENANTS.contains(s)).map(|_| ()).ok_or_else(|| "pick a covenant from the list".to_string()),
         }
     }
@@ -235,15 +334,58 @@ impl More {
                 let empty = view.pointer(&f.name).and_then(Value::as_str).is_some_and(|n| n.contains("Empty"));
                 vec![(f.name.clone(), Value::from(estus_name(Self::flask_id(u32::from(!empty), level))))]
             }
+            // Attuned spells close ranks.
+            (Some((_, What::Spell(_))), _) => {
+                let names = attuned(view);
+                (0..SPELL_SLOTS).map(|i| (format!("/Attuned spells/Slot {}", i + 1), Value::from(names.get(i).copied().unwrap_or(EMPTY)))).collect()
+            }
             _ => vec![],
         }
     }
 
-    pub fn choices(&self, leaf: usize) -> Option<Arc<Vec<String>>> {
-        matches!(self.leaf(leaf)?.1, What::Covenant).then(|| Arc::new(COVENANTS.iter().map(|s| s.to_string()).collect()))
+    pub fn choices(&self, leaf: usize, view: &Value, carried: &dyn Fn(&str) -> bool) -> Option<Arc<Vec<String>>> {
+        let (ptr, what) = self.leaf(leaf)?;
+        match what {
+            What::Covenant => Some(Arc::new(COVENANTS.iter().map(|s| s.to_string()).collect())),
+            What::Spell(_) => {
+                let now = view.pointer(ptr).and_then(Value::as_str).unwrap_or(EMPTY);
+                let taken = attuned(view);
+                let mut all = vec![EMPTY.to_string()];
+                let open = spells().iter().filter(|s| !TWO_SLOTS.contains(&s.1)).map(|s| &s.0);
+                all.extend(open.filter(|n| *n == now || carried(n) && !taken.contains(&n.as_str())).cloned());
+                Some(Arc::new(all))
+            }
+            _ => None,
+        }
     }
 
-    pub fn write(&self, out: &mut [u8], view: &Value, changes: &[(usize, Value)]) -> Result<(), String> {
+    /// Spells keep the uses they have left; new ones are filled by resting.
+    fn write_spells(out: &mut [u8], names: &[&str]) -> Result<(), String> {
+        let mut had: Vec<(u32, u32)> = (0..SPELL_SLOTS).map(|i| (u32_at(out, ATTUNED + i * 8), u32_at(out, ATTUNED + i * 8 + 4))).collect();
+        for i in 0..SPELL_SLOTS {
+            let id = match names.get(i) {
+                Some(n) => spells().iter().find(|s| s.0 == *n).ok_or("pick a spell from the list")?.1,
+                None => u32::MAX,
+            };
+            let uses = had.iter().position(|h| h.0 == id).map_or(0, |at| had.remove(at).1);
+            put(out, ATTUNED + i * 8, id);
+            put(out, ATTUNED + i * 8 + 4, uses);
+        }
+        // The selected spell: none without spells, else one that's there.
+        let at = ATTUNED + SPELL_SLOTS * 8;
+        let selected = u32_at(out, at);
+        put(out, at, if names.is_empty() { u32::MAX } else if (selected as usize) < names.len() { selected } else { 0 });
+        Ok(())
+    }
+
+    pub fn write(&self, out: &mut [u8], view: &Value, changes: &[(usize, Value)], carried: &dyn Fn(&str) -> bool) -> Result<(), String> {
+        let names = attuned(view);
+        if let Some(gone) = names.iter().find(|n| !carried(n)).filter(|_| !changes.is_empty()) {
+            return Err(format!("{gone} is attuned, so it has to stay among your items"));
+        }
+        if changes.iter().any(|(l, _)| matches!(self.leaf(*l), Some((_, What::Spell(_))))) {
+            Self::write_spells(out, &names)?;
+        }
         for (leaf, v) in changes {
             let Some((ptr, what)) = self.leaf(*leaf) else { continue };
             self.check(*leaf, v)?;
@@ -254,6 +396,7 @@ impl More {
                         out[at] = if v == &Value::Bool(true) { out[at] | m } else { out[at] & !m };
                     }
                 }
+                What::Spell(_) => {}
                 What::Cycle { at, max } => put(out, *at, int_in(v, 0, *max, "New Game+ cycle")? as u32),
                 What::Kindled { at, was } => {
                     let level = int_in(v, *was as i128, 3, "Kindling")? as u8 + 1;

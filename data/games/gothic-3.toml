@@ -1,0 +1,34 @@
+name = "Gothic 3"
+tab = "Hero"
+accent = [150, 60, 45]
+kind = "Gothic 3 save"
+markers = ["/Hero/Learning points", "/Attributes/Hunting skill"]
+subtitle = '''Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\gothic3, or Documents\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods. Close the game first.'''
+tiles = [
+    ["Gold", "/Hero/Gold"],
+    ["Level", "/Hero/Level"],
+    ["Experience", "/Hero/Experience"],
+    ["Learning points", "/Hero/Learning points"],
+]
+
+[[sections]]
+title = "Stats"
+rows = [
+    ["Life energy", "/Stats/Life energy"],
+    ["Max life energy", "/Stats/Max life energy"],
+    ["Endurance", "/Stats/Endurance"],
+    ["Max endurance", "/Stats/Max endurance"],
+    ["Mana", "/Stats/Mana"],
+    ["Max mana", "/Stats/Max mana"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Attributes/Strength"],
+    ["Hunting skill", "/Attributes/Hunting skill"],
+    ["Ancient knowledge", "/Attributes/Ancient knowledge"],
+    ["Smithing", "/Attributes/Smithing"],
+    ["Alchemy", "/Attributes/Alchemy"],
+    ["Thieving", "/Attributes/Thieving"],
+]
