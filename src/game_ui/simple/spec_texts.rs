@@ -438,7 +438,6 @@ pub fn all() -> Vec<&'static str> {
         tr("Poutine"),
         tr("Permadeath"),
         tr("Cheats activated"),
-        tr("save_N.sav from the game's remote\\out\\save folder (the gzip wrapper is removed and put back; only these four values are shown and the rest of the file is kept). Money, level and health. Close the game first."),
         tr("Alliance"),
         tr("Towers"),
         tr("Rocks"),

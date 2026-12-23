@@ -4,7 +4,7 @@ use super::simple::new_specs::{KR1_HEROES, KRA_HEROES, KRO_HEROES};
 use super::tick_groups::{self, Group, Tick};
 use super::{panel, quick_action, row_columns, words, GameCtx};
 use crate::fmt::kingdom_rush_names::UPGRADES;
-use crate::i18n::tr;
+use crate::i18n::{tr, tx};
 use crate::widgets::{drag_sized, ListBox as _};
 use eframe::egui::{self, Ui};
 use serde_json::{json, Map, Value};
@@ -78,15 +78,16 @@ fn number(ui: &mut Ui, cx: &mut GameCtx, at: &str, name: &str, most: i64) {
     }
 }
 
-/// Every skill at its last rank, with the experience and level that go with them.
+/// What is still short of every skill at its last rank, with the experience and level that go with them.
+fn missing(cx: &GameCtx, heroes: &[Hero]) -> Vec<(String, i64)> {
+    let full = |h: &Hero| if h.level.is_some() { LAST_LEVEL_XP_VENGEANCE } else { LAST_LEVEL_XP };
+    let all = heroes.iter().flat_map(|h| h.skills.iter().map(|s| (&s.at, s.most)).chain([(&h.xp, full(h))]).chain(h.level.iter().map(|l| (l, LAST_LEVEL))));
+    all.filter(|(at, to)| cx.int(at).is_some_and(|n| n < *to)).map(|(at, to)| (at.clone(), to)).collect()
+}
+
 fn master(cx: &mut GameCtx, heroes: &[Hero]) {
-    for h in heroes {
-        let full = if h.level.is_some() { LAST_LEVEL_XP_VENGEANCE } else { LAST_LEVEL_XP };
-        for (at, to) in h.skills.iter().map(|s| (&s.at, s.most)).chain([(&h.xp, full)]).chain(h.level.iter().map(|l| (l, LAST_LEVEL))) {
-            if cx.int(at).is_some_and(|n| n < to) {
-                cx.set(at, json!(to));
-            }
-        }
+    for (at, to) in missing(cx, heroes) {
+        cx.set(&at, json!(to));
     }
 }
 
@@ -96,7 +97,7 @@ fn skills(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     panel(ui, tr("Hero skills"), |ui| {
-        let open = heroes.iter().any(|h| h.skills.iter().any(|s| cx.int(&s.at).unwrap_or(s.most) < s.most));
+        let open = !missing(cx, &heroes).is_empty();
         if quick_action(ui, tr("Master every hero"), tr("Gives every hero the experience of level 10 and every rank of its skills."), open, tr("There is nothing left to change.")) {
             master(cx, &heroes);
         }
@@ -132,10 +133,10 @@ fn skills(ui: &mut Ui, cx: &mut GameCtx) {
 
 fn tree_name(tree: &str) -> &'static str {
     match tree {
-        "towers" => tr("Towers"),
-        "heroes" => tr("Heroes"),
-        "reinforcements" => tr("Reinforcements"),
-        _ => tr("Alliance"),
+        "towers" => tx("Towers"),
+        "heroes" => tx("Heroes"),
+        "reinforcements" => tx("Reinforcements"),
+        _ => tx("Alliance"),
     }
 }
 
@@ -180,7 +181,7 @@ fn alliance_upgrades(ui: &mut Ui, cx: &mut GameCtx) {
 }
 
 fn vengeance_upgrades(ui: &mut Ui, cx: &mut GameCtx) {
-    let trees = [("TACTICIAN_", tr("Tactics")), ("HEROES_", tr("Heroes")), ("REINFORCEMENT_ATTK_", tr("Reinforcements")), ("POWER_", tr("Powers"))];
+    let trees = [("TACTICIAN_", tx("Tactics")), ("HEROES_", tx("Heroes")), ("REINFORCEMENT_ATTK_", tx("Reinforcements")), ("POWER_", tx("Powers"))];
     let ids: Vec<String> = cx.get("/upgrades").and_then(Value::as_object).map(|m| m.iter().filter(|(_, u)| u.get("active").is_some()).map(|(k, _)| k.clone()).collect()).unwrap_or_default();
     let mut at: Vec<Vec<String>> = vec![];
     let mut groups = vec![];

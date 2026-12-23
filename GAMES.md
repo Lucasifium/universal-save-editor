@@ -212,8 +212,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | DC League of Super-Pets: The Adventures of Krypto and Ace | *Heroes*: ability points, ability levels, adoption rank and experience, and the happiness of the pets waiting for a home. |
 | Dead Age 2 | *Camp*: medals, the level, experience, talent points, attribute points, health and stamina of the party and everyone in the camp, and the ammo, crafting parts and consumables in storage. |
 | Dead Cells | *Progress*: the permanent runes and Boss Stem Cells, every blueprint by name (weapons, skills, mutations, aspects, outfits, heads and upgrades), the Legendary Forge, Boss Rush stages, gold for the next run, the outfit you wear and the statistics, from `user_0.dat`. A run in progress is left as it is. |
-| Dead Island | *Survivor*: money, level, maximum health and health, from `save_N.sav`. |
-| Dead Island: Riptide | *Survivor*: the same four values as Dead Island, from `save_N.sav`. |
+| Dead Island | *Survivor*: money, level, health, the condition and upgrades of each weapon, loaded rounds, crafting parts and supplies, from `save_N.sav`. |
+| Dead Island: Riptide | *Survivor*: the same screen as Dead Island, from `save_N.sav`. |
 | Dead Rising | *Survivor*: Frank's level, PP, maximum health and skills, with buttons to learn every skill or reach level 50. |
 | Dead Rising 2 | *Survivor*: Chuck's level, PP and money, plus attack, speed, health, item slots and throwing as bars up to the game's maximum, with a button to max them. |
 | Dead Rising 2: Off the Record | *Survivor*: Frank's level, PP and money (the load screen's copy follows), plus attack, speed, health, item slots and throwing as bars up to the game's maximum, with a button to max them. |
@@ -448,7 +448,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Heroes of Might and Magic: Olden Era | *Kingdom*: every side's gold, wood, ore, gemstones, crystals, mercury and alchemical dust, and the movement, mana, experience and army of side 1's heroes, from a `.saveskirmish` file. |
 | Hexen | *Hero*: blue and green mana, weapons and carried items, with class and health shown |
 | Hexen II | *Hero*: health, blue and green mana, and artifacts, with class, level and attributes shown |
-| High on Life | Pesos. Every other inventory count and story flag is in the Tree. |
+| High on Life | Pesos and Warp Crystals. Every other inventory count and story flag is in the Tree. |
 | Hitman: Blood Money | *Agent*: the money kept in each of the four save slots of a profile's `Profile.pro`. |
 | Hogwarts Legacy | *Character*: gold, experience, talent points, first and last name and house (the save list keeps its own copy), every resource in the bag and talent levels. If the save's database can't be opened, the load-screen name, house and level still show. |
 | Hollow Knight | Geo, masks, notches, abilities and charms, spell levels, nail arts, Steel Soul mode, Kingsoul state and stag stations (those this save lists), relics (Wanderer's Journals, Hallownest Seals, King's Idols, Arcane Eggs), key items, unbreakable charms, maps and pins, the Hunter's Journal, and the statues of the Hall of Gods. A *Max upgrade materials* button sets all 6 Pale Ore. |

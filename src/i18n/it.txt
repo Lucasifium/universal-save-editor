@@ -1,5 +1,20 @@
 # src/app.rs
 
+Close the game before you save here. What you carry and what is in storage are in the same lists.
+= Chiudi il gioco prima di salvare qui. Ciò che porti con te e ciò che è in deposito sono negli stessi elenchi.
+
+Close the game before you save here. The other items and the story flags are in the Tree.
+= Chiudi il gioco prima di salvare qui. Gli altri oggetti e gli indicatori della storia sono nell'albero.
+
+Warp Crystals
+= Cristalli warp
+
+Game screen: money, level, health, and the weapons, crafting parts and supplies you carry or keep in storage
+= Schermata di gioco: denaro, livello, salute e le armi, i pezzi per la fabbricazione e le provviste che porti o tieni in deposito
+
+Game screen: pesos and Warp Crystals. The other items and the story flags are in the Tree
+= Schermata di gioco: pesos e cristalli warp. Gli altri oggetti e gli indicatori della storia sono nell'albero
+
 4S market data
 = Dati di mercato 4S
 
@@ -32255,9 +32270,6 @@ Permadeath
 Cheats activated
 = Trucchi attivati
 
-save_N.sav from the game's remote\\out\\save folder (the gzip wrapper is removed and put back; only these four values are shown and the rest of the file is kept). Money, level and health. Close the game first.
-= save_N.sav dalla cartella remote\out\save del gioco (l'involucro gzip viene rimosso e rimesso; vengono mostrati solo questi quattro valori e il resto del file viene conservato). Denaro, livello e salute. Chiudi prima il gioco.
-
 A PlayStation save (memory card, .mcs, .psx or .psv), USA or Japanese. Your gold, each character's HP and stats and equipment, and every inventory slot: materials, weapons, armor and accessories, and the elements you hold. The game's packed data and the save's checksum are written again.
 = Un salvataggio PlayStation (memory card, .mcs, .psx o .psv), USA o giapponese. Il tuo oro, PV, statistiche ed equipaggiamento di ogni personaggio, e ogni slot dell'inventario: materiali, armi, armature e accessori, e gli elementi che possiedi. I dati compressi del gioco e il checksum del salvataggio vengono riscritti.
 
@@ -36648,12 +36660,6 @@ Game screen: money, level, experience, the chosen rod and gear
 Game screen: money, level, experience, unspent attribute/skill/devotion points, attributes, skill ranks, item stacks and faction reputation; decrypted, then encrypted again with fresh checksums.
 = Schermata del gioco: denaro, livello, esperienza, punti attributo/abilità/devozione non spesi, attributi, livelli delle abilità, pile di oggetti e reputazione delle fazioni; decifrato, poi cifrato di nuovo con checksum aggiornati.
 
-Game screen: money, level, maximum health and health. The gzip wrapper is removed and put back and every other byte of the save is kept (weapons, parts and skills are not decoded yet)
-= Schermata del gioco: denaro, livello, salute massima e salute. L'involucro gzip viene rimosso e rimesso e ogni altro byte del salvataggio viene conservato (armi, parti e abilità non sono ancora decodificate)
-
-Game screen: money, level, maximum health and health. The gzip wrapper is removed and put back and every other byte of the save is kept. Uses the Dead Island layout, which a Definitive Edition sample matched; no Riptide save has been checked yet
-= Schermata del gioco: denaro, livello, salute massima e salute. L'involucro gzip viene rimosso e rimesso e ogni altro byte del salvataggio viene conservato. Usa la struttura di Dead Island, che corrispondeva a un campione della Definitive Edition; nessun salvataggio di Riptide è stato ancora verificato
-
 Game screen: money, level, prestige and experience, how many of each item you own, item tiers and their unlocks, and the journal's statistics; each value is changed in place and the file encrypted again on save
 = Schermata del gioco: denaro, livello, prestigio ed esperienza, quanti esemplari di ogni oggetto possiedi, livelli degli oggetti e relativi sblocchi e le statistiche del diario; ogni valore viene modificato sul posto e il file viene cifrato di nuovo al salvataggio
 
@@ -38284,9 +38290,6 @@ Game screen: gold, level, experience towards the next level and the six force po
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played)
 = Schermata Gioco: denaro, grado della gilda e i totali tenuti dal gioco (denaro guadagnato, nemici sconfitti, dungeon completati, combo più lunga, tempo giocato)
 
-Game screen: pesos. Every other inventory count and story flag is in the Tree
-= Schermata Gioco: pesos. Ogni altra quantità di inventario e flag della storia è nell'Albero
-
 Guild rank
 = Grado della gilda
 
@@ -38319,9 +38322,6 @@ SaveData<n>.sav from AppData\\Local\\CyberdimensionNeptunia4GoddessesOnline\\Sav
 
 Shots fired
 = Colpi sparati
-
-Slot<n>.sav from AppData\\Local\\Oregon\\Saved\\SaveGames (Profile.sav holds settings only). Your pesos. Every other inventory count and story flag is in the Tree under SaveData/DictionaryRaw. Close the game first.
-= Slot<n>.sav da AppData\Local\Oregon\Saved\SaveGames (Profile.sav contiene solo impostazioni). I tuoi pesos. Ogni altra quantità di inventario e flag della storia è nell'Albero sotto SaveData/DictionaryRaw. Chiudi prima il gioco.
 
 Storage level
 = Livello dello stoccaggio

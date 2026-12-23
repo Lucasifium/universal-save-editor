@@ -1,5 +1,20 @@
 # src/app.rs
 
+Close the game before you save here. What you carry and what is in storage are in the same lists.
+= ここで保存する前にゲームを終了してください。所持品と保管品は同じ一覧に表示されます。
+
+Close the game before you save here. The other items and the story flags are in the Tree.
+= ここで保存する前にゲームを終了してください。その他のアイテムとストーリーフラグはツリーにあります。
+
+Warp Crystals
+= ワープクリスタル
+
+Game screen: money, level, health, and the weapons, crafting parts and supplies you carry or keep in storage
+= ゲーム画面: 所持金、レベル、体力、所持または保管している武器、クラフト素材、補給品
+
+Game screen: pesos and Warp Crystals. The other items and the story flags are in the Tree
+= ゲーム画面: ペソとワープクリスタル。その他のアイテムとストーリーフラグはツリーにあります
+
 4S market data
 = 4S 市場データ
 
@@ -32258,9 +32273,6 @@ Permadeath
 Cheats activated
 = チート有効
 
-save_N.sav from the game's remote\\out\\save folder (the gzip wrapper is removed and put back; only these four values are shown and the rest of the file is kept). Money, level and health. Close the game first.
-= ゲームの remote\out\save フォルダにある save_N.sav(gzip を外して元に戻し、この 4 つの値だけを表示し、ファイルの残りはそのまま保持します)。所持金、レベル、体力。先にゲームを閉じてください。
-
 A PlayStation save (memory card, .mcs, .psx or .psv), USA or Japanese. Your gold, each character's HP and stats and equipment, and every inventory slot: materials, weapons, armor and accessories, and the elements you hold. The game's packed data and the save's checksum are written again.
 = PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)、USA版または日本版。ゴールド、各キャラクターのHP・能力値・装備、そして素材・武器・防具・アクセサリーの全アイテム枠と、所持しているエレメントを編集できます。ゲームの圧縮データとセーブのチェックサムは書き込み時に作り直されます。
 
@@ -36654,12 +36666,6 @@ Game screen: money, level, experience, the chosen rod and gear
 Game screen: money, level, experience, unspent attribute/skill/devotion points, attributes, skill ranks, item stacks and faction reputation; decrypted, then encrypted again with fresh checksums.
 = ゲーム画面: 所持金、レベル、経験値、未使用の能力・スキル・信仰ポイント、能力値、スキルランク、アイテムのスタック、勢力の評判。復号して開き、新しいチェックサムとともに再び暗号化します。
 
-Game screen: money, level, maximum health and health. The gzip wrapper is removed and put back and every other byte of the save is kept (weapons, parts and skills are not decoded yet)
-= ゲーム画面: 所持金、レベル、最大体力、体力。gzip のラップは取り除かれ、元に戻されます。セーブのその他すべてのバイトはそのまま保たれます (武器、パーツ、スキルはまだデコードしていません)
-
-Game screen: money, level, maximum health and health. The gzip wrapper is removed and put back and every other byte of the save is kept. Uses the Dead Island layout, which a Definitive Edition sample matched; no Riptide save has been checked yet
-= ゲーム画面: 所持金、レベル、最大体力、体力。gzip のラップは取り除かれ、元に戻されます。セーブのその他すべてのバイトはそのまま保たれます。Dead Island のレイアウトを使用しており、Definitive Edition のサンプルと一致しました。Riptide のセーブはまだ確認していません
-
 Game screen: money, level, prestige and experience, how many of each item you own, item tiers and their unlocks, and the journal's statistics; each value is changed in place and the file encrypted again on save
 = ゲーム画面: 所持金、レベル、プレステージ、経験値、所持している各アイテムの数、アイテムのティアとそのアンロック、ジャーナルの統計。各値はその場で変更し、保存時にファイルを再び暗号化します
 
@@ -38284,9 +38290,6 @@ Game screen: gold, level, experience towards the next level and the six force po
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played)
 = ゲーム画面：所持金、ギルドランク、ゲームが記録する累計（獲得金額、撃破数、クリアしたダンジョン、最大コンボ、プレイ時間）
 
-Game screen: pesos. Every other inventory count and story flag is in the Tree
-= ゲーム画面：ペソ。その他の所持数やストーリーフラグはツリーにあります
-
 Guild rank
 = ギルドランク
 
@@ -38319,9 +38322,6 @@ SaveData<n>.sav from AppData\\Local\\CyberdimensionNeptunia4GoddessesOnline\\Sav
 
 Shots fired
 = 発砲数
-
-Slot<n>.sav from AppData\\Local\\Oregon\\Saved\\SaveGames (Profile.sav holds settings only). Your pesos. Every other inventory count and story flag is in the Tree under SaveData/DictionaryRaw. Close the game first.
-= AppData\Local\Oregon\Saved\SaveGames の Slot<n>.sav（Profile.sav は設定のみ）。所持ペソ。その他の所持数やストーリーフラグはツリーの SaveData/DictionaryRaw にあります。先にゲームを終了してください。
 
 Storage level
 = 倉庫レベル

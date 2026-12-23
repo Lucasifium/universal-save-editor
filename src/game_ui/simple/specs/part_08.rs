@@ -91,11 +91,16 @@ pub(super) const DEAD_ISLAND: Spec = Spec {
     accent: (200, 60, 50),
     kind: None,
     markers: &["/Money", "/Level", "/Maximum health"],
-    subtitle: "save_N.sav from the game's remote\\out\\save folder (the gzip wrapper is removed and put back; only these four values are shown and the rest of the file is kept). Money, level and health. Close the game first.",
+    subtitle: tx("Close the game before you save here. What you carry and what is in storage are in the same lists."),
     tiles: &[("Money", "/Money"), ("Level", "/Level"), ("Health", "/Health")],
     sections: &[Section { title: "Survivor", rows: &[("Money", "/Money"), ("Level", "/Level"), ("Maximum health", "/Maximum health"), ("Health", "/Health")] }],
     lists: &[],
-    tables: &[],
+    tables: &[
+        Table { title: tx("Melee weapons"), path: "/Melee weapons", name: &["/Name"], cols: &[(tx("Condition"), "/Condition"), ("Upgrades", "/Upgrades")], only: &[], names: &[] },
+        Table { title: tx("Firearms"), path: "/Firearms", name: &["/Name"], cols: &[(tx("Rounds loaded"), "/Rounds loaded"), ("Upgrades", "/Upgrades")], only: &[], names: &[] },
+        Table { title: tx("Crafting parts"), path: "/Crafting parts", name: &["/Name"], cols: &[("Amount", "/Amount")], only: &[], names: &[] },
+        Table { title: tx("Supplies"), path: "/Supplies", name: &["/Name"], cols: &[("Amount", "/Amount")], only: &[], names: &[] },
+    ],
 };
 
 // ------------------------------------------------------------------ Kid Icarus: Uprising and Team Kirby Clash Deluxe

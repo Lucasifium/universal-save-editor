@@ -27,7 +27,9 @@ fn facts(cx: &GameCtx, entry: &str) -> Vec<String> {
 
 /// Makes the facts known, or hides them again. A fact the file already held known gets its old place back.
 fn reveal(cx: &mut GameCtx, ids: &[String], on: bool) {
-    let mut last = cx.get(FACTS).and_then(Value::as_object).into_iter().flatten().filter_map(|(_, f)| f.get("revealOrder")?.as_i64()).max().unwrap_or(UNKNOWN);
+    // Places the file held stay free, so that an entry hidden and shown again gets its own back.
+    let held = [cx.root, cx.baseline].map(|v| v.pointer(FACTS).and_then(Value::as_object).into_iter().flatten().filter_map(|(_, f)| f.get("revealOrder")?.as_i64()).max());
+    let mut last = held.into_iter().flatten().max().unwrap_or(UNKNOWN);
     for id in ids {
         if (order(cx, id) > UNKNOWN) == on {
             continue;
@@ -94,6 +96,13 @@ fn learn(cx: &mut GameCtx, signal: u32, frequency: usize, on: bool) {
     let f = format!("/knownFrequencies/{frequency}");
     if on && cx.get(&f).is_some() && !cx.flag(&f) {
         cx.set(&f, json!(true));
+    }
+    // A band only the ticks taken away again had brought goes with the last of them.
+    if !on && cx.flag(&f) && cx.baseline.pointer(&f) == Some(&json!(false)) {
+        let others = SIGNALS.iter().filter(|(_, n, _)| *n == frequency).flat_map(|(_, _, l)| l.iter());
+        if !others.into_iter().any(|(id, _)| *id != signal && cx.flag(&format!("/knownSignals/{id}"))) {
+            cx.set(&f, json!(false));
+        }
     }
 }
 
@@ -183,6 +192,9 @@ mod tests {
         let root = save();
         let out = edits(&root, |cx| learn(cx, 10, 1, true));
         assert_eq!((&out["knownSignals"]["10"], &out["knownFrequencies"]), (&json!(true), &json!([false, true])));
+        let mut cx = GameCtx { root: &out, baseline: &root, tree: None, edits: vec![], archive: None, open_entry: None };
+        learn(&mut cx, 10, 1, false);
+        assert!(cx.edits.contains(&("/knownFrequencies/1".to_string(), json!(false))));
     }
 
     #[test]

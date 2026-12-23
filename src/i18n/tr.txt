@@ -1,5 +1,20 @@
 # src/app.rs
 
+Close the game before you save here. What you carry and what is in storage are in the same lists.
+= Burada kaydetmeden önce oyunu kapatın. Üzerinizdekiler ve depodakiler aynı listelerdedir.
+
+Close the game before you save here. The other items and the story flags are in the Tree.
+= Burada kaydetmeden önce oyunu kapatın. Diğer eşyalar ve hikâye işaretleri ağaçtadır.
+
+Warp Crystals
+= Işınlanma kristalleri
+
+Game screen: money, level, health, and the weapons, crafting parts and supplies you carry or keep in storage
+= Oyun ekranı: para, seviye, sağlık ve üzerinizdeki ya da depodaki silahlar, üretim parçaları ve malzemeler
+
+Game screen: pesos and Warp Crystals. The other items and the story flags are in the Tree
+= Oyun ekranı: peso ve ışınlanma kristalleri. Diğer eşyalar ve hikâye işaretleri ağaçtadır
+
 4S market data
 = 4S piyasa verileri
 
@@ -32255,9 +32270,6 @@ Permadeath
 Cheats activated
 = Hileler etkinleştirildi
 
-save_N.sav from the game's remote\\out\\save folder (the gzip wrapper is removed and put back; only these four values are shown and the rest of the file is kept). Money, level and health. Close the game first.
-= Oyunun remote\out\save klasöründeki save_N.sav (gzip sarmalayıcısı kaldırılır ve geri konur; yalnızca bu dört değer gösterilir, dosyanın geri kalanı korunur). Para, seviye ve sağlık. Önce oyunu kapatın.
-
 A PlayStation save (memory card, .mcs, .psx or .psv), USA or Japanese. Your gold, each character's HP and stats and equipment, and every inventory slot: materials, weapons, armor and accessories, and the elements you hold. The game's packed data and the save's checksum are written again.
 = ABD veya Japon sürümüne ait bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Altınınız, her karakterin HP'si, istatistikleri ve teçhizatı ile her envanter slotu: malzemeler, silahlar, zırhlar ve aksesuarlar ile sahip olduğunuz elementler. Oyunun paketlenmiş verisi ve kaydın sağlama toplamı yeniden yazılır.
 
@@ -36648,12 +36660,6 @@ Game screen: money, level, experience, the chosen rod and gear
 Game screen: money, level, experience, unspent attribute/skill/devotion points, attributes, skill ranks, item stacks and faction reputation; decrypted, then encrypted again with fresh checksums.
 = Oyun ekranı: para, seviye, deneyim, harcanmamış nitelik/yetenek/adanmışlık puanları, nitelikler, yetenek dereceleri, eşya yığınları ve hizip itibarı; şifresi çözülür, sonra yeni sağlama toplamlarıyla yeniden şifrelenir.
 
-Game screen: money, level, maximum health and health. The gzip wrapper is removed and put back and every other byte of the save is kept (weapons, parts and skills are not decoded yet)
-= Oyun ekranı: para, seviye, azami can ve can. gzip kabuğu çıkarılıp geri konur ve kaydın diğer tüm baytları korunur (silahlar, parçalar ve yetenekler henüz çözülmüyor)
-
-Game screen: money, level, maximum health and health. The gzip wrapper is removed and put back and every other byte of the save is kept. Uses the Dead Island layout, which a Definitive Edition sample matched; no Riptide save has been checked yet
-= Oyun ekranı: para, seviye, azami can ve can. gzip kabuğu çıkarılıp geri konur ve kaydın diğer tüm baytları korunur. Bir Definitive Edition örneğiyle uyuşan Dead Island düzenini kullanır; henüz hiçbir Riptide kaydı denetlenmedi
-
 Game screen: money, level, prestige and experience, how many of each item you own, item tiers and their unlocks, and the journal's statistics; each value is changed in place and the file encrypted again on save
 = Oyun ekranı: para, seviye, prestij ve deneyim, her eşyadan kaç tane sahip olduğunuz, eşya kademeleri ve kilitleri, ayrıca günlüğün istatistikleri; her değer yerinde değiştirilir ve dosya kaydedilirken yeniden şifrelenir
 
@@ -38281,9 +38287,6 @@ Game screen: gold, level, experience towards the next level and the six force po
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played)
 = Oyun ekranı: para, lonca rütbesi ve oyunun tuttuğu toplamlar (kazanılan para, yenilen düşmanlar, tamamlanan zindanlar, en uzun kombo, oynama süresi)
 
-Game screen: pesos. Every other inventory count and story flag is in the Tree
-= Oyun ekranı: pesos. Diğer her envanter sayısı ve hikâye bayrağı Ağaç'ta
-
 Guild rank
 = Lonca rütbesi
 
@@ -38316,9 +38319,6 @@ SaveData<n>.sav from AppData\\Local\\CyberdimensionNeptunia4GoddessesOnline\\Sav
 
 Shots fired
 = Atılan atışlar
-
-Slot<n>.sav from AppData\\Local\\Oregon\\Saved\\SaveGames (Profile.sav holds settings only). Your pesos. Every other inventory count and story flag is in the Tree under SaveData/DictionaryRaw. Close the game first.
-= AppData\Local\Oregon\Saved\SaveGames içinden Slot<n>.sav (Profile.sav yalnızca ayarları tutar). Pesonuz. Diğer her envanter sayısı ve hikâye bayrağı Ağaç'ta SaveData/DictionaryRaw altındadır. Önce oyunu kapatın.
 
 Storage level
 = Depolama seviyesi

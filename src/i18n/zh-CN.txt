@@ -1,5 +1,20 @@
 # src/app.rs
 
+Close the game before you save here. What you carry and what is in storage are in the same lists.
+= 在此保存前请先关闭游戏。随身携带的和存放在仓库里的物品在同一列表中。
+
+Close the game before you save here. The other items and the story flags are in the Tree.
+= 在此保存前请先关闭游戏。其他物品和剧情标记在树形视图中。
+
+Warp Crystals
+= 跃迁水晶
+
+Game screen: money, level, health, and the weapons, crafting parts and supplies you carry or keep in storage
+= 游戏界面：金钱、等级、生命值，以及随身携带或存放的武器、制作零件和补给
+
+Game screen: pesos and Warp Crystals. The other items and the story flags are in the Tree
+= 游戏界面：比索和跃迁水晶。其他物品和剧情标记在树形视图中
+
 4S market data
 = 4S 市场数据
 
@@ -32258,9 +32273,6 @@ Permadeath
 Cheats activated
 = 已启用作弊
 
-save_N.sav from the game's remote\\out\\save folder (the gzip wrapper is removed and put back; only these four values are shown and the rest of the file is kept). Money, level and health. Close the game first.
-= 游戏 remote\out\save 文件夹中的 save_N.sav(去除并还原 gzip 外壳；只显示这四个值，文件其余部分保持不变)。金钱、等级和生命值。请先关闭游戏。
-
 A PlayStation save (memory card, .mcs, .psx or .psv), USA or Japanese. Your gold, each character's HP and stats and equipment, and every inventory slot: materials, weapons, armor and accessories, and the elements you hold. The game's packed data and the save's checksum are written again.
 = PlayStation存档(记忆卡、.mcs、.psx 或 .psv),美版或日版。你的金币、每名角色的HP、属性和装备，以及每个物品栏格子:素材、武器、防具和饰品，还有你持有的元素。游戏的压缩数据和存档校验和会被重新写入。
 
@@ -36654,12 +36666,6 @@ Game screen: money, level, experience, the chosen rod and gear
 Game screen: money, level, experience, unspent attribute/skill/devotion points, attributes, skill ranks, item stacks and faction reputation; decrypted, then encrypted again with fresh checksums.
 = 游戏界面：金钱、等级、经验、未分配的属性点/技能点/信仰点、属性、技能等级、物品堆叠和派系声望；会解密，然后连同新的校验和重新加密。
 
-Game screen: money, level, maximum health and health. The gzip wrapper is removed and put back and every other byte of the save is kept (weapons, parts and skills are not decoded yet)
-= 游戏界面：金钱、等级、最大生命值和生命值。gzip 外层会被去除并重新套上，存档的其他所有字节保持不变（武器、部件和技能暂未解码）
-
-Game screen: money, level, maximum health and health. The gzip wrapper is removed and put back and every other byte of the save is kept. Uses the Dead Island layout, which a Definitive Edition sample matched; no Riptide save has been checked yet
-= 游戏界面：金钱、等级、最大生命值和生命值。gzip 外层会被去除并重新套上，存档的其他所有字节保持不变。使用 Dead Island 的布局，一个 Definitive Edition 样本与之吻合；尚未检查过任何 Riptide 存档
-
 Game screen: money, level, prestige and experience, how many of each item you own, item tiers and their unlocks, and the journal's statistics; each value is changed in place and the file encrypted again on save
 = 游戏界面：金钱、等级、声望和经验、你拥有的每种物品的数量、物品阶级及其解锁项，以及日志的统计数据；每个数值都就地修改，文件在保存时重新加密
 
@@ -38284,9 +38290,6 @@ Game screen: gold, level, experience towards the next level and the six force po
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played)
 = 游戏界面：金钱、公会等级以及游戏记录的累计数据（累计赚取金钱、击败敌人数、通关地下城数、最长连击、游戏时间）
 
-Game screen: pesos. Every other inventory count and story flag is in the Tree
-= 游戏界面：比索。其他物品数量和剧情标记在“树”中
-
 Guild rank
 = 公会等级
 
@@ -38319,9 +38322,6 @@ SaveData<n>.sav from AppData\\Local\\CyberdimensionNeptunia4GoddessesOnline\\Sav
 
 Shots fired
 = 射击次数
-
-Slot<n>.sav from AppData\\Local\\Oregon\\Saved\\SaveGames (Profile.sav holds settings only). Your pesos. Every other inventory count and story flag is in the Tree under SaveData/DictionaryRaw. Close the game first.
-= AppData\Local\Oregon\Saved\SaveGames 中的 Slot<n>.sav（Profile.sav 仅含设置）。你的比索。其他物品数量和剧情标记在“树”的 SaveData/DictionaryRaw 下。请先关闭游戏。
 
 Storage level
 = 仓库等级

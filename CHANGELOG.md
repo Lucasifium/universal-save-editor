@@ -478,6 +478,8 @@
 - Wolcen: the level and experience of each skill.
 - Bitburner: the home computer, the stock market and the reputation of each faction.
 - Police Simulator: conduct points, handcuffs, taser cartridges and ammo, with the districts by name.
+- Dead Island: weapon condition and upgrades, loaded rounds, crafting parts and supplies.
+- High on Life: Warp Crystals.
 
 ## 0.9.16
 
