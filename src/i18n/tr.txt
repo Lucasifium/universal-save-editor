@@ -63679,9 +63679,6 @@ Necromancer
 Diggers' souls
 = Kazıcı ruhları
 
-Minions
-= Uşaklar
-
 Health (1 = full)
 = Sağlık (1 = dolu)
 
@@ -63693,9 +63690,6 @@ Ice made
 
 Bottles (ml)
 = Şişeler (ml)
-
-Spices
-= Baharatlar
 
 Storage room limits
 = Depo odası sınırları
@@ -63835,9 +63829,6 @@ Rack
 
 Immune
 = Bağışık
-
-Fists
-= Yumruklar
 
 Thrown
 = Fırlatılanlar
@@ -64252,6 +64243,81 @@ This save fits more than one game:
 These games keep their saves the same way. Pick the one you play.
 = Bu oyunlar kayıtlarını aynı şekilde tutuyor. Oynadığınızı seçin.
 
+A .fsav file from Documents\\Of Orcs and Men. Extra points add to the attributes a hero gets by levelling up: each point of endurance is 20 health. Close the game first.
+= Belgeler\Of Orcs and Men klasöründeki bir .fsav dosyası. Ek puanlar, kahramanın seviye atlayarak kazandığı niteliklere eklenir: her dayanıklılık puanı 20 can verir. Önce oyunu kapatın.
+
+Game screen: favor points, and for Arkail and Styx the experience, extra attribute points and skill points
+= Oyun ekranı: iyilik puanları ile Arkail ve Styx için deneyim, ek nitelik puanları ve yetenek puanları
+
+Favor points
+= İyilik puanları
+
+Extra strength
+= Ek güç
+
+Extra endurance
+= Ek dayanıklılık
+
+Extra agility
+= Ek çeviklik
+
+Extra mind
+= Ek zihin
+
+A gameNN.gam file, from the SAVEGAME folder of the game or Documents\\Anno 1602 History Edition. Also for 1602 A.D. Stocks are in tons. A city's warehouses take nothing more in while a stock is above what they hold. Close the game first.
+= Oyunun SAVEGAME klasöründen ya da Belgeler\Anno 1602 History Edition klasöründen bir gameNN.gam dosyası. 1602 A.D. için de geçerlidir. Stoklar ton cinsindendir. Bir stok şehir depolarının kapasitesini aştığı sürece o maldan daha fazlası alınmaz. Önce oyunu kapatın.
+
+Game screen: money, the goods in every city's warehouse, and the rivals' money and treaties
+= Oyun ekranı: para, her şehrin deposundaki mallar, rakiplerin parası ve antlaşmaları
+
+Wool
+= Yün
+
+Sugar cane
+= Şeker kamışı
+
+Cattle
+= Sığır
+
+Tobacco products
+= Tütün ürünleri
+
+Spices
+= Baharat
+
+Cocoa
+= Kakao
+
+Peace with you
+= Sizinle barış
+
+Trade with you
+= Sizinle ticaret
+
+Inhabitants
+= Nüfus
+
+Raw materials and weapons
+= Ham maddeler ve silahlar
+
+MainData.dat, from Steam\\userdata\\<account>\\200170\\remote. The credits left for the shop are the ones earned less the ones spent. Close the game first, and turn off Steam Cloud for it before you copy an edited save back.
+= Steam\userdata\<account>\200170\remote klasöründeki MainData.dat. Mağaza için kalan kredi, kazanılandan harcananın çıkarılmış hâlidir. Önce oyunu kapatın ve düzenlenmiş kaydı geri kopyalamadan önce bu oyun için Steam Cloud'u kapatın.
+
+Game screen: credits earned and spent, and the record of every worm
+= Oyun ekranı: kazanılan ve harcanan krediler ile her solucanın kayıtları
+
+Credits earned
+= Kazanılan kredi
+
+Enemies drowned
+= Boğulan düşmanlar
+
+Most damage in a turn
+= Bir turda en çok hasar
+
+Crates collected
+= Toplanan sandıklar
+
 # DuckTales: Remastered
 
 save0.sav from %APPDATA%\\Wayforward Technologies\\DuckTales, one file per slot. Money. Close the game first.
@@ -64422,3 +64488,153 @@ Sanity upgrades
 
 Dark Shrine weapons
 = Karanlık Tapınak silahları
+
+# Disney Bolt
+
+Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
+= %APPDATA%\Disney Interactive Studios\Disney Bolt\storage içindeki Saved Game dosyaları. Can yükseltmeleri, güç yükseltmeleri ve mini oyunlar. Önce oyunu kapat.
+Game screen: health upgrades, power upgrades and mini-games
+= \can yükseltmeleri, güç yükseltmeleri ve mini oyunlar
+Power upgrades (Bolt)
+= Güç yükseltmeleri (Bolt)
+Power upgrades (Penny)
+= Güç yükseltmeleri (Penny)
+
+# Spider-Man: Friend or Foe
+
+SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
+= Documents\Activision\Spider-Man FoF\Saved Games içindeki SavedGame dosyaları. Teknoloji jetonları ve yardımcı yükseltmeleri. Önce oyunu kapat.
+Game screen: tech tokens and sidekick upgrades
+= \teknoloji jetonları ve yardımcı yükseltmeleri
+Tech tokens
+= Teknoloji jetonları
+Sidekicks
+= Yardımcılar
+Tangaroa
+= Tangaroa
+Egypt
+= Mısır
+Transylvania
+= Transilvanya
+Nepal
+= Nepal
+Silver Sable
+= Silver Sable
+Prowler
+= Prowler
+Black Cat
+= Black Cat
+Doctor Octopus
+= Doktor Ahtapot
+Venom
+= Venom
+*.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious içindeki *.savegame. Para, sağlık, zırh, üretim malzemeleri, çantandaki ve silahlarındaki mermiler. Önce oyunu kapat.
+
+Game screen: cash, health, armor, crafting materials, and the ammo in your bag and in your weapons
+= Oyun ekranı: para, sağlık, zırh, üretim malzemeleri, çantandaki ve silahlarındaki mermiler
+
+PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves. Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades. Close the game first.
+= Documents\My Games\Prince Of Persia The Lost Crown\Saves içindeki PopSaveGame*.AlkSave. Zaman kristalleri, Kserkses paraları, oklar, şifa iksirleri, muska yuvaları ve geliştirmeler. Önce oyunu kapat.
+
+Game screen: Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades
+= Oyun ekranı: zaman kristalleri, Kserkses paraları, oklar, şifa iksirleri, muska yuvaları ve geliştirmeler
+
+AutoSave.sav from Documents\We Happy Few\SaveGames\<slot>. The amount and condition of everything you carry or keep in the stash, and the skills you have learned. Close the game first.
+= Documents\We Happy Few\SaveGames\<slot> içindeki AutoSave.sav. Taşıdığın veya depoda tuttuğun her şeyin miktarı ve durumu ile öğrendiğin yetenekler. Önce oyunu kapat.
+
+Game screen: the amount and condition of everything you carry or keep in the stash, and the skills you have learned
+= Oyun ekranı: taşıdığın veya depoda tuttuğun her şeyin miktarı ve durumu ile öğrendiğin yetenekler
+
+Rounds loaded, primary weapon
+= Dolu mermi, ana silah
+
+Condition, primary weapon
+= Durum, ana silah
+
+Rounds loaded, sidearm
+= Dolu mermi, yan silah
+
+Condition, sidearm
+= Durum, yan silah
+
+Sargon
+= Sargon
+
+Time Crystals
+= Zaman kristalleri
+
+Xerxes Coins
+= Kserkses paraları
+
+Azure Damascus Ingots
+= Gök mavisi Şam külçeleri
+
+Soma Tree Petals
+= Soma ağacı yaprakları
+
+Sword upgrades
+= Kılıç geliştirmeleri
+
+Bow upgrades
+= Yay geliştirmeleri
+
+Quiver upgrades
+= Sadak geliştirmeleri
+
+Healing potion upgrades
+= Şifa iksiri geliştirmeleri
+
+Healing effect upgrades
+= Şifa etkisi geliştirmeleri
+
+Amulet slots
+= Muska yuvaları
+
+Holster
+= Kılıf
+
+Pneumatic Stash
+= Pnömatik depo
+
+*MuseDashSaves.sav from %LOCALAPPDATA%\Steam\MuseDash. Experience and the pieces won for every character and elfin. Close the game first.
+= %LOCALAPPDATA%\Steam\MuseDash içindeki *MuseDashSaves.sav. Deneyim ile her karakter ve elfin için kazanılan parçalar. Önce oyunu kapat.
+
+Game screen: experience and the pieces won for every character and elfin
+= Oyun ekranı: deneyim ile her karakter ve elfin için kazanılan parçalar
+
+Elfins
+= Elfinler
+
+saveFile*.uberstate from %LOCALAPPDATA%\Ori and the Will of The Wisps. Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards. Close the game first.
+= %LOCALAPPDATA%\Ori and the Will of The Wisps içindeki saveFile*.uberstate. Ruh ışığı, Gorlek cevheri, anahtar taşları, sağlık, enerji, zorluk, yetenekler ve ruh parçaları. Önce oyunu kapat.
+
+Game screen: Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards
+= Oyun ekranı: ruh ışığı, Gorlek cevheri, anahtar taşları, sağlık, enerji, zorluk, yetenekler ve ruh parçaları
+
+Spirit Light
+= Ruh ışığı
+
+Gorlek Ore
+= Gorlek cevheri
+
+Shard slots
+= Parça yuvaları
+
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id> içindeki DATA. Her savaşçının dinçliği, gücü, hızı ve fırlatma hasarı. Önce oyunu kapat.
+
+Game screen: vigour, strength, speed and throwing damage of every warrior
+= Oyun ekranı: her savaşçının dinçliği, gücü, hızı ve fırlatma hasarı
+
+Warriors
+= Savaşçılar
+
+Vigour
+= Dinçlik
+
+Throw damage
+= Fırlatma hasarı
+
+%LOCALAPPDATA%\Ori and the Will of The Wisps
+= %LOCALAPPDATA%\Ori and the Will of The Wisps

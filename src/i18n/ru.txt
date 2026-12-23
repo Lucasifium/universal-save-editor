@@ -63773,9 +63773,6 @@ Ice made
 Bottles (ml)
 = Бутылки (мл)
 
-Spices
-= Специи
-
 Storage room limits
 = Пределы кладовой
 
@@ -63911,9 +63908,6 @@ Rack
 
 Immune
 = Иммунитет
-
-Fists
-= Кулаки
 
 Thrown
 = Метательное
@@ -64328,6 +64322,81 @@ This save fits more than one game:
 These games keep their saves the same way. Pick the one you play.
 = Эти игры хранят сохранения одинаково. Выберите ту, в которую играете.
 
+A .fsav file from Documents\\Of Orcs and Men. Extra points add to the attributes a hero gets by levelling up: each point of endurance is 20 health. Close the game first.
+= Файл .fsav из папки Документы\Of Orcs and Men. Дополнительные очки прибавляются к характеристикам, которые герой получает с уровнями: каждое очко выносливости даёт 20 здоровья. Сначала закройте игру.
+
+Game screen: favor points, and for Arkail and Styx the experience, extra attribute points and skill points
+= Экран игры: очки благосклонности, а для Аркаила и Стикса — опыт, дополнительные очки характеристик и очки навыков
+
+Favor points
+= Очки благосклонности
+
+Extra strength
+= Доп. сила
+
+Extra endurance
+= Доп. выносливость
+
+Extra agility
+= Доп. ловкость
+
+Extra mind
+= Доп. разум
+
+A gameNN.gam file, from the SAVEGAME folder of the game or Documents\\Anno 1602 History Edition. Also for 1602 A.D. Stocks are in tons. A city's warehouses take nothing more in while a stock is above what they hold. Close the game first.
+= Файл gameNN.gam из папки SAVEGAME игры или из папки Документы\Anno 1602 History Edition. Подходит и для 1602 A.D. Запасы указаны в тоннах. Пока запас превышает вместимость складов города, этот товар на них больше не принимают. Сначала закройте игру.
+
+Game screen: money, the goods in every city's warehouse, and the rivals' money and treaties
+= Экран игры: деньги, товары на складе каждого города, деньги и договоры соперников
+
+Wool
+= Шерсть
+
+Sugar cane
+= Сахарный тростник
+
+Cattle
+= Скот
+
+Tobacco products
+= Табачные изделия
+
+Spices
+= Пряности
+
+Cocoa
+= Какао
+
+Peace with you
+= Мир с вами
+
+Trade with you
+= Торговля с вами
+
+Inhabitants
+= Жители
+
+Raw materials and weapons
+= Сырьё и оружие
+
+MainData.dat, from Steam\\userdata\\<account>\\200170\\remote. The credits left for the shop are the ones earned less the ones spent. Close the game first, and turn off Steam Cloud for it before you copy an edited save back.
+= MainData.dat из папки Steam\userdata\<account>\200170\remote. Для магазина остаются заработанные кредиты за вычетом потраченных. Сначала закройте игру и отключите для неё Steam Cloud, прежде чем копировать изменённое сохранение обратно.
+
+Game screen: credits earned and spent, and the record of every worm
+= Экран игры: заработанные и потраченные кредиты и результаты каждого червяка
+
+Credits earned
+= Заработано кредитов
+
+Enemies drowned
+= Утоплено врагов
+
+Most damage in a turn
+= Макс. урон за ход
+
+Crates collected
+= Собрано ящиков
+
 # DuckTales: Remastered
 
 save0.sav from %APPDATA%\\Wayforward Technologies\\DuckTales, one file per slot. Money. Close the game first.
@@ -64498,3 +64567,153 @@ Sanity upgrades
 
 Dark Shrine weapons
 = Оружие Тёмного святилища
+
+# Disney Bolt
+
+Saved Game files from %APPDATA%\\Disney Interactive Studios\\Disney Bolt\\storage. Health upgrades, power upgrades and mini-games. Close the game first.
+= Файлы Saved Game из %APPDATA%\Disney Interactive Studios\Disney Bolt\storage. Улучшения здоровья, улучшения энергии и мини-игры. Сначала закройте игру.
+Game screen: health upgrades, power upgrades and mini-games
+= %улучшения здоровья, улучшения энергии и мини-игры
+Power upgrades (Bolt)
+= Улучшения энергии (Вольт)
+Power upgrades (Penny)
+= Улучшения энергии (Пенни)
+
+# Spider-Man: Friend or Foe
+
+SavedGame files from Documents\\Activision\\Spider-Man FoF\\Saved Games. Tech tokens and sidekick upgrades. Close the game first.
+= Файлы SavedGame из Documents\Activision\Spider-Man FoF\Saved Games. Техножетоны и улучшения напарников. Сначала закройте игру.
+Game screen: tech tokens and sidekick upgrades
+= sтехножетоны и улучшения напарников
+Tech tokens
+= Техножетоны
+Sidekicks
+= Напарники
+Tangaroa
+= Тангароа
+Egypt
+= Египет
+Transylvania
+= Трансильвания
+Nepal
+= Непал
+Silver Sable
+= Серебряный Соболь
+Prowler
+= Бродяга
+Black Cat
+= Чёрная Кошка
+Doctor Octopus
+= Доктор Осьминог
+Venom
+= Веном
+*.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
+= *.savegame из %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Деньги, здоровье, броня, материалы для создания, патроны в сумке и в оружии. Сначала закройте игру.
+
+Game screen: cash, health, armor, crafting materials, and the ammo in your bag and in your weapons
+= Экран игры: деньги, здоровье, броня, материалы для создания, патроны в сумке и в оружии
+
+PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves. Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades. Close the game first.
+= PopSaveGame*.AlkSave из Documents\My Games\Prince Of Persia The Lost Crown\Saves. Кристаллы времени, монеты Ксеркса, стрелы, лечебные зелья, ячейки амулетов и улучшения. Сначала закройте игру.
+
+Game screen: Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades
+= Экран игры: кристаллы времени, монеты Ксеркса, стрелы, лечебные зелья, ячейки амулетов и улучшения
+
+AutoSave.sav from Documents\We Happy Few\SaveGames\<slot>. The amount and condition of everything you carry or keep in the stash, and the skills you have learned. Close the game first.
+= AutoSave.sav из Documents\We Happy Few\SaveGames\<slot>. Количество и состояние всего, что вы носите или держите в хранилище, и изученные навыки. Сначала закройте игру.
+
+Game screen: the amount and condition of everything you carry or keep in the stash, and the skills you have learned
+= Экран игры: количество и состояние всего, что вы носите или держите в хранилище, и изученные навыки
+
+Rounds loaded, primary weapon
+= Заряжено патронов, основное оружие
+
+Condition, primary weapon
+= Состояние, основное оружие
+
+Rounds loaded, sidearm
+= Заряжено патронов, пистолет
+
+Condition, sidearm
+= Состояние, пистолет
+
+Sargon
+= Саргон
+
+Time Crystals
+= Кристаллы времени
+
+Xerxes Coins
+= Монеты Ксеркса
+
+Azure Damascus Ingots
+= Лазурные дамасские слитки
+
+Soma Tree Petals
+= Лепестки дерева Сома
+
+Sword upgrades
+= Улучшения мечей
+
+Bow upgrades
+= Улучшения лука
+
+Quiver upgrades
+= Улучшения колчана
+
+Healing potion upgrades
+= Улучшения лечебных зелий
+
+Healing effect upgrades
+= Улучшения эффекта лечения
+
+Amulet slots
+= Ячейки амулетов
+
+Holster
+= Кобура
+
+Pneumatic Stash
+= Пневматическое хранилище
+
+*MuseDashSaves.sav from %LOCALAPPDATA%\Steam\MuseDash. Experience and the pieces won for every character and elfin. Close the game first.
+= *MuseDashSaves.sav из %LOCALAPPDATA%\Steam\MuseDash. Опыт и собранные части для каждого персонажа и эльфина. Сначала закройте игру.
+
+Game screen: experience and the pieces won for every character and elfin
+= Экран игры: опыт и собранные части для каждого персонажа и эльфина
+
+Elfins
+= Эльфины
+
+saveFile*.uberstate from %LOCALAPPDATA%\Ori and the Will of The Wisps. Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards. Close the game first.
+= saveFile*.uberstate из %LOCALAPPDATA%\Ori and the Will of The Wisps. Духовный свет, руда горлеков, ключевые камни, здоровье, энергия, сложность, способности и осколки духа. Сначала закройте игру.
+
+Game screen: Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards
+= Экран игры: духовный свет, руда горлеков, ключевые камни, здоровье, энергия, сложность, способности и осколки духа
+
+Spirit Light
+= Духовный свет
+
+Gorlek Ore
+= Руда горлеков
+
+Shard slots
+= Ячейки осколков
+
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
+= DATA из %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Живучесть, сила, скорость и урон от броска у каждого воина. Сначала закройте игру.
+
+Game screen: vigour, strength, speed and throwing damage of every warrior
+= Экран игры: живучесть, сила, скорость и урон от броска у каждого воина
+
+Warriors
+= Воины
+
+Vigour
+= Живучесть
+
+Throw damage
+= Урон от броска
+
+%LOCALAPPDATA%\Ori and the Will of The Wisps
+= %LOCALAPPDATA%\Ori and the Will of The Wisps

@@ -13,6 +13,7 @@
 //!
 //! Mars: War Logs, Bound by Flame and The Technomancer are older games on the same engine. The
 //! first two have a header of 160 bytes, and all three keep the experience in `CharacterState`.
+//! Of Orcs and Men, the oldest, has two heroes, the orc `orp` and the goblin `gop`, and no money.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -25,6 +26,12 @@ pub const KIND: &str = "GreedFall save";
 
 /// The older games, with the last `GameStateClassVersion` each one can have.
 const OLDER: [(u32, &str); 3] = [(17, "Mars: War Logs save"), (25, "Bound by Flame save"), (32, "The Technomancer save")];
+
+const ORCS: &str = "Of Orcs and Men save";
+/// Its heroes, by their ids.
+const DUO: [(&str, &str); 2] = [("orp", "Arkail"), ("gop", "Styx")];
+/// Attribute points on top of the ones the hero's level gives.
+const EXTRA: [(&str, &str); 4] = [("ExtraStrength", "Extra strength"), ("ExtraEndurance", "Extra endurance"), ("ExtraAgility", "Extra agility"), ("ExtraMind", "Extra mind")];
 
 const GZ: usize = 168;
 
@@ -281,6 +288,25 @@ fn character(p: &Pssg, b: &mut Builder, base: &[&str], actor: Node) -> bool {
     false
 }
 
+/// One of the two heroes of Of Orcs and Men.
+fn one_of_two(p: &Pssg, b: &mut Builder, name: &str, actor: Node) -> bool {
+    let state = p.kids(actor).into_iter().find(|c| p.text(*c, "id").is_some_and(|i| i.starts_with("CharacterState")));
+    let Some(dll) = state.and_then(|c| p.kids(c).into_iter().find(|k| p.name(*k) == "GAMECOMPONENTDLL")) else { return false };
+    let (lv, _) = leaves(p, dll);
+    let find = |n: &str, ty: &str| lv.iter().find(|l| l.0 == n && l.1 == ty).map(|l| l.2);
+    let Some(at) = find("Experience", "f") else { return false };
+    b.ranged(&["Heroes", name, "Experience"], at, Kind::F32Int, 0, 9_999_999);
+    for (field, label) in EXTRA {
+        if let Some(at) = find(field, "u") {
+            b.ranged(&["Heroes", name, label], at, Kind::I32, 0, 999);
+        }
+    }
+    if let Some(at) = find("UsedSkillPoints", "u") {
+        b.ranged(&["Heroes", name, "Skill points spent"], at, Kind::I32, 0, 99);
+    }
+    true
+}
+
 /// The (item id, count position) pairs of an `Inventory` component.
 fn inventory(p: &Pssg, actor: Node) -> Vec<(String, usize)> {
     let mut out = vec![];
@@ -365,6 +391,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         .flat_map(|l| p.kids(l))
         .collect();
     let id_of = |n: Node| p.text(n, "id").unwrap_or_default();
+    let duo: Vec<(Node, &str)> = DUO.iter().filter_map(|(id, name)| Some((actors.iter().copied().find(|n| id_of(*n) == *id)?, *name))).collect();
     let player = actors.iter().copied().find(|n| id_of(*n).starts_with("pla_hero") || p.kids(*n).iter().any(|c| p.text(*c, "id").is_some_and(|i| i.starts_with("CharacterState_") && i.contains("(PlayerGameState)")))).ok_or("no player in this save")?;
     let state = actors.iter().copied().find(|n| id_of(*n) == "GameState");
 
@@ -383,6 +410,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 b.info(&["Party", "Play time"], format!("{}h {:02}m", s / 3600, s / 60 % 60));
             }
         }
+    }
+    if !duo.is_empty() {
+        if let Some(l) = state.and_then(|s| p.kids(s).into_iter().find(|k| p.name(*k) == "GAMEACTOR")).and_then(|g| leaves(&p, g).0.into_iter().find(|l| l.0 == "FavorPoints" && l.1 == "u")) {
+            b.ranged(&["Party", "Favor points"], l.2, Kind::I32, 0, 9_999_999);
+        }
+        let found = duo.iter().filter(|(n, name)| one_of_two(&p, &mut b, name, *n)).count();
+        return if found > 0 { Ok(b.finish(ORCS, Checksum::None)) } else { Err("no experience record for the heroes".into()) };
     }
     let party = state.map(|s| inventory(&p, s)).unwrap_or_default();
     if let Some((_, at)) = party.iter().find(|(id, _)| id.split('#').next() == Some("item_gold")) {
@@ -575,6 +609,36 @@ pub(crate) mod tests {
         assert_eq!(again.view.pointer("/Player/Agility"), Some(&5.into()));
         assert_eq!(again.view.pointer("/Party inventory/02 Ing resin red"), Some(&99.into()));
         assert_eq!(again.view.pointer("/Player/Experience").and_then(|x| x.as_f64()), Some(1000.5));
+    }
+
+    /// The two heroes of Of Orcs and Men, and the points they share.
+    fn two_heroes() -> Vec<u8> {
+        let d = sample();
+        let p = Pssg::open(&d).unwrap();
+        let one_of_two = |id: &str, points: u32| {
+            let mut v = vec![leaf(FLT, "Experience", 1580f32.to_be_bytes()), leaf(UINT, "UsedSkillPoints", 3u32.to_be_bytes())];
+            v.extend(EXTRA.iter().map(|(f, _)| leaf(UINT, f, points.to_be_bytes())));
+            node(ACTOR, &[(ID, s(id))], &[], &[node(GACTOR, &[], &[], &[]), component(&format!("CharacterState_({id}(PlayerGameState))"), &v)])
+        };
+        let state = node(ACTOR, &[(ID, s("GameState"))], &[], &[node(GACTOR, &[], &[], &[leaf(UINT, "GameStateClassVersion", 9u32.to_be_bytes()), leaf(UINT, "FavorPoints", 4u32.to_be_bytes())])]);
+        let lib = node(LIB, &[(TYPE, s("ACTOR"))], &[], &[one_of_two("orp", 0), one_of_two("gop", 7), state]);
+        let mut out = d[..p.first].to_vec();
+        out.extend(node(DB, &[], &[], &[lib]));
+        out.extend(vec![0u8; 4096]);
+        out
+    }
+
+    #[test]
+    fn both_heroes_of_of_orcs_and_men_open() {
+        let mut t = parse(&two_heroes()).unwrap();
+        assert_eq!(t.kind_name, ORCS);
+        assert_eq!(t.view.pointer("/Heroes/Styx/Extra mind"), Some(&7.into()));
+        assert_eq!(t.view.pointer("/Heroes/Arkail/Experience"), Some(&1580.into()));
+        assert_eq!(t.view.pointer("/Party/Favor points"), Some(&4.into()));
+        t.set("/Heroes/Arkail/Skill points spent", 0.into()).unwrap();
+        let t = parse(&t.to_bytes().unwrap()).unwrap();
+        assert_eq!(t.view.pointer("/Heroes/Arkail/Skill points spent"), Some(&0.into()));
+        crate::edit_fuzz::edits_hold("two heroes", &two_heroes(), 10);
     }
 
     #[test]

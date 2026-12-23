@@ -315,6 +315,7 @@ mod tests {
             r"AppData\LocalLow\Duke of alpha centauri\Duke of alpha centauri",
             "Power Star: Chompworks Galaxy - Where the Chomps are Made of Gold",
             r"Documents\Harry Potter and the Prisoner of Azkaban\Save",
+            r"%LOCALAPPDATA%\Ori and the Will of The Wisps",
         ];
         let words = |k: &str| {
             k.split_whitespace()

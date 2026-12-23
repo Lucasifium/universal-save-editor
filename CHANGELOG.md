@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+- Spider-Man: Friend or Foe: new screen for tech tokens and the upgrades of six sidekicks.
+- Disney Bolt: new screen for health and power upgrades and the mini-games.
+- Worms Revolution: a new screen for credits and the record of every worm.
+- Anno 1602: a new screen for money, the goods in your cities' warehouses, and peace and trade treaties.
+- Of Orcs and Men: a new screen for favor points and both heroes' experience, attributes and skill points.
+- Gods Will Fall: new screen for vigour, strength and speed of every warrior.
+- Ori and the Will of the Wisps: new screen for Spirit Light, ore, health, energy, difficulty, abilities and shards.
+- Muse Dash: new screen for experience and the pieces of every character and elfin.
+- We Happy Few: new screen for everything you carry and the skills you have learned.
+- Ferocious: new screen for cash, health, armor, materials and ammo.
+- Prince of Persia: The Lost Crown: new screen for Time Crystals, Xerxes Coins, potions, amulet slots and upgrades.
 - theHunter: Call of the Wild: open a reserve's animals, turn any of them into a diamond or a Great One, and clear the hunting pressure.
 - Dying Light 2: weapon condition, crafting parts, items and the stash by name, and Max crafting materials.
 - Necesse: opens characters as well as world player files, lists every item by name and adds new ones.
