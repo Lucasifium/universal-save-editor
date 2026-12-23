@@ -1297,6 +1297,31 @@ pub(super) const OBLIVION: Spec = Spec {
     tables: &[],
 };
 
+pub(super) const STARFIELD: Spec = Spec {
+    name: "Starfield",
+    tab: "Character",
+    accent: (90, 130, 190),
+    kind: Some(crate::fmt::starfield::KIND),
+    markers: &[],
+    subtitle: "A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.",
+    tiles: &[("Credits", "/Character/Credits"), ("Digipicks", "/Character/Digipicks")],
+    sections: &[Section {
+        title: "Character",
+        rows: &[
+            ("Credits", "/Character/Credits"),
+            ("Digipicks", "/Character/Digipicks"),
+            ("Name", "/Character/Name"),
+            ("Level", "/Character/Level"),
+            ("Experience", "/Character/Experience"),
+            ("Place", "/Character/Place"),
+            ("Play time", "/Character/Play time"),
+            ("Game version", "/Character/Game version"),
+        ],
+    }],
+    lists: &[],
+    tables: &[],
+};
+
 pub(super) const OBLIVION_REMASTERED: Spec = Spec {
     name: "The Elder Scrolls IV: Oblivion Remastered",
     tab: "Character",
@@ -1350,8 +1375,8 @@ pub(super) const SOD_PROFILE: Spec = Spec {
     tab: "Traveler",
     accent: (150, 120, 220),
     kind: None,
-    markers: &["/root/stardust", "/root/spentStardust", "/root/preferredHero"],
-    subtitle: tx("r_profile<id>.json in the QuickSave folder. Stardust is the meta currency; the unlocked items live in r_items.json, which the game encrypts (not opened). Mastery and records are in the r_stats file."),
+    markers: &["/root/stardust", "/root/spentStardust", "/root/completedReveries"],
+    subtitle: tx("r_profile<id>.json in the QuickSave folder: Stardust, reveries and preferences. Mastery and records are in the r_stats file."),
     tiles: &[(tx("Stardust"), "/root/stardust"), (tx("Spent stardust"), "/root/spentStardust"), (tx("Reveries done"), "/root/completedReveries")],
     sections: &[
         Section {
@@ -1365,7 +1390,10 @@ pub(super) const SOD_PROFILE: Spec = Spec {
             title: tx("Preferences"),
             rows: &[
                 ("Difficulty (diffNormal, …)", "/root/preferredDifficulty"), (tx("Traveler"), "/root/preferredHero"),
-                (tx("Lobby name"), "/root/preferredLobbyName"),
+                // Current versions keep these per game mode.
+                ("Difficulty (diffNormal, …)", "/root/preferredGameSettings/default/difficulty"),
+                (tx("Traveler"), "/root/preferredGameSettings/default/hero"),
+                (tx("Lobby name"), "/root/preferredLobbyName"), (tx("Lobby name"), "/root/preferredGameSettings/default/lobbyName"),
             ],
         },
     ],
