@@ -56,6 +56,8 @@ pub mod pssave;
 pub mod dreamcast;
 pub mod saturn;
 pub mod keyed;
+pub mod khazan;
+pub mod dead_island_2;
 pub mod kirikiri;
 pub mod ksp;
 pub mod acnh;
@@ -267,6 +269,7 @@ pub mod ck3_traits;
 pub mod pdx;
 pub mod pdxbin;
 pub mod pdx_player;
+pub mod rise_of_industry;
 pub mod rimworld;
 pub(crate) mod oni;
 pub mod oni_map;
@@ -359,6 +362,9 @@ pub mod bsinfinite;
 pub mod ue3pkg;
 pub mod cbor;
 pub mod nbt;
+pub mod crime_boss;
+pub mod wuchang;
+pub mod kept_crc;
 pub mod lz4net;
 pub mod majesty2;
 pub mod nrbf;
@@ -555,6 +561,10 @@ pub mod cry_binary;
 pub mod saints_row_2022;
 pub mod kena;
 pub mod lotf;
+pub mod naughty_dog;
+pub mod returnal;
+pub mod aliens_dark_descent;
+pub mod biomutant;
 pub mod ue_tags;
 pub mod spans;
 pub mod hotline2;
@@ -713,6 +723,7 @@ pub mod risen2;
 pub mod spelunky;
 pub mod spelunky2;
 pub mod system_shock;
+pub mod system_shock_2023;
 pub mod tank;
 pub mod tomb_raider;
 pub mod solasta;
@@ -828,6 +839,15 @@ pub mod bl4_serial;
 pub mod x4;
 
 use crate::tree::TreeDoc;
+
+/// Car Dealer Simulator keeps each part of the game as one text in a row of its database.
+#[cfg(not(target_arch = "wasm32"))]
+fn car_dealer_texts(t: TreeDoc) -> TreeDoc {
+    let rows = t.view.get("table_additional_systems").and_then(serde_json::Value::as_array);
+    let named = rows.into_iter().flatten().enumerate().filter_map(|(i, r)| Some((format!("/table_additional_systems/{i}/json_content"), Some(r.get("system_id")?.as_str()?.to_string()))));
+    let named: Vec<_> = named.collect();
+    t.open_texts(named)
+}
 
 /// Tells whether a file is of one format, and reads it.
 type Format = (fn(&[u8]) -> bool, fn(&[u8]) -> Result<TreeDoc, String>);
@@ -1213,7 +1233,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
                     return Some(t);
                 }
             }
-            return sqlite::parse(d).ok();
+            return sqlite::parse(d).ok().map(car_dealer_texts);
         }
         // The browser version has no SQLite: the file opens as hex.
         #[cfg(target_arch = "wasm32")]
@@ -1949,6 +1969,46 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if kena::looks(d) {
         if let Ok(t) = kena::parse(d) {
+            return Some(t);
+        }
+    }
+    if rise_of_industry::looks(d) {
+        if let Ok(t) = rise_of_industry::parse(d) {
+            return Some(t);
+        }
+    }
+    if dead_island_2::looks(d) {
+        if let Ok(t) = dead_island_2::parse(d) {
+            return Some(t);
+        }
+    }
+    if khazan::looks(d) {
+        if let Ok(t) = khazan::parse(d) {
+            return Some(t);
+        }
+    }
+    if system_shock_2023::looks(d) {
+        if let Ok(t) = system_shock_2023::parse(d) {
+            return Some(t);
+        }
+    }
+    if aliens_dark_descent::looks(d) {
+        if let Ok(t) = aliens_dark_descent::parse(d) {
+            return Some(t);
+        }
+    }
+    if biomutant::looks(d) {
+        if let Ok(t) = biomutant::parse(d) {
+            return Some(t);
+        }
+    }
+    if returnal::looks(d) {
+        if let Ok(t) = returnal::parse(d) {
+            return Some(t);
+        }
+    }
+    if naughty_dog::looks(d) {
+        if let Ok(t) = naughty_dog::parse(d) {
             return Some(t);
         }
     }
@@ -2851,7 +2911,8 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if nrbf::looks(d) {
         if let Ok(t) = nrbf::parse(d) {
-            return Some(monster_sanctuary::offer(deaths_door::offer(t)));
+            // GRIME keeps what the player has in one text.
+            return Some(monster_sanctuary::offer(deaths_door::offer(t)).open_texts([("/playerDataJson".to_string(), None)]));
         }
     }
     if let Ok(t) = nbt::parse(d) {

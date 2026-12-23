@@ -1,0 +1,21 @@
+name = "Returnal"
+tab = "Cycle"
+accent = [70, 120, 160]
+kind = "Returnal save"
+markers = []
+subtitle = '''SaveProfile.sav, SaveProfile.susres.sav from %LOCALAPPDATA%\Returnal\Steam\Saved\SaveGames. Ether and weapon trait levels in the first, and the obolites, keys, proficiency and weapon level of a suspended cycle in the second. Close the game first.'''
+tiles = [["Ether", "/Between cycles/Ether"], ["Obolites", "/Suspended cycle/Obolites"], ["Weapon", "/Suspended cycle/Weapon"]]
+
+[[sections]]
+title = "Between cycles"
+rows = [["Ether", "/Between cycles/Ether"]]
+
+[[sections]]
+title = "Suspended cycle"
+rows = [["Obolites", "/Suspended cycle/Obolites"], ["Door keys", "/Suspended cycle/Door keys"], ["Proficiency", "/Suspended cycle/Proficiency"], ["Weapon level", "/Suspended cycle/Weapon level"]]
+
+[[tables]]
+title = "Weapon traits"
+path = "/Weapon traits"
+name = []
+cols = [["Level", "/Level"]]

@@ -1,0 +1,11 @@
+name = "Rise of Industry"
+tab = "Company"
+accent = [220, 140, 50]
+kind = "Rise of Industry save"
+markers = ["/Company/Money"]
+subtitle = '''*.sav from %APPDATA%\RiseOfIndustry. Money, and unlimited money on or off. Close the game first.'''
+tiles = [["Money", "/Company/Money"]]
+
+[[sections]]
+title = "Company"
+rows = [["Money", "/Company/Money"], ["Unlimited money", "/Company/Unlimited money"]]

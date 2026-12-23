@@ -12,6 +12,8 @@ use serde_json::{Map, Number, Value};
 use std::collections::{HashMap, HashSet};
 use std::sync::Arc;
 
+mod texts;
+
 pub trait Backend: std::fmt::Debug + Send + Sync {
     /// Produce the file bytes with `changes` (leaf id, new value) applied.
     /// With no changes this must reproduce the original data.

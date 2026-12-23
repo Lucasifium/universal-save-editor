@@ -8,6 +8,41 @@
 - Tomb Raider (2013): new screen for experience, skill points, salvage and ammo.
 - Divinity II: Developer's Cut: new screen for gold, experience, unspent points and attributes.
 - Divine Divinity: new screens for experience and attributes, and for the gold you carry.
+- Dead Island 2: new screen for money, crafting materials, zombie parts, ammunition and weapon levels.
+- GRIME: new screen for Mass, Ardor, hunt points and Breath.
+- Car Dealer Simulator: new screen for money, reputation, bills and the condition of every car.
+- Quarantine Zone: The Last Check: new screen for money, base supplies, syringes and points.
+- WUCHANG: Fallen Feathers: new screen for Red Mercury, Red Mercury Essence, consumables and materials.
+- The First Berserker: Khazan: new screen for gold, Lacrima, skill points and attributes.
+- Steel Seed: new screen for Glitch, gadget ammo and energy.
+- The Precinct: new screen for upgrade points and ammunition.
+- Metal Slug Tactics: new screen for credits, characters and weapons.
+- For the King II: new screen for lore, the party and what it carries.
+- JDM: Japanese Drift Master: new screen for money, reputation and records.
+- Rise of Industry: new screen for the money of your company.
+- Daemon X Machina: new screen for money, ice cream tokens and attachments.
+- Hot Wheels Unleashed 2: Turbocharged: new screen for coins, upgrade kits, skill points and spin tokens.
+- Gungrave G.O.R.E: new screen for DNA points and the upgrades you bought.
+- Loopmancer: new screen for cash, cores and upgrade levels.
+- Black Book: new screen for money, experience, sins and items.
+- Another Crab's Treasure: new screen for microplastics, umami crystals, stats, items, stowaways, shells and costumes.
+- System Shock (2023): new screen for health, energy, items, patches and ammunition.
+- Lost Eidolons: new screen for money, levels, masteries and friendships.
+- Crime Boss: Rockay City: new screen for cash, soldiers, heat and the crew.
+- Lost in Random: new screen for coins.
+- Cris Tales: new screen for gold and the party.
+- F.I.S.T.: Forged In Shadow Torch: new screen for money, data disks and health.
+- Gloomhaven: new screen for gold, experience, perks, prosperity and reputation.
+- King of Seas: new screen for gold, supplies, talent points and the bank.
+- Trail Out: new screen for money, fans and cars.
+- Taxi Life: A City Driving Simulator: new screen for money, experience and skills.
+- Crime Scene Cleaner: new screen for money, perk points and finished missions.
+- Sable: new screen for Cuts and belongings.
+- Aliens: Dark Descent: new screen for materials, supplies and marines.
+- Biomutant: new screen for green leaves, level, experience, attributes, points and resources.
+- Returnal: new screen for ether, weapon traits, and the obolites, keys and levels of a suspended cycle.
+- The Last of Us Part II: new screen for health, supplements, parts, crafting materials, items and ammunition of Ellie and Abby.
+- The Last of Us Part I: new screen for health, supplements, parts, crafting materials, items and ammunition of Joel and Ellie.
 - The program is about a quarter smaller on disk, and files it has no screen for open faster.
 - Star Wars: Knights of the Old Republic I and II: feats and Force powers for every party member, and items by name.
 - World War Z: max every class and weapon, set prestige, and unlock outfits, charms and rewards.

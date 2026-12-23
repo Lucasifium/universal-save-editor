@@ -1,0 +1,21 @@
+name = "Car Dealer Simulator"
+tab = "Dealership"
+accent = [60, 140, 220]
+kind = "SQLite database"
+markers = ["/Economy/playerMoney", "/VehicleSystem/VehicleInfo"]
+subtitle = '''*_SaveSlot.hrs from %LOCALAPPDATA%\CarDealerSimulator\Saved. Money, reputation, bills, and the mileage and condition of every car. Close the game first.'''
+tiles = [["Money", "/Economy/playerMoney"], ["Day", "/Economy/dayCounter"], ["Reputation", "/Economy/reputationExperience"]]
+
+[[sections]]
+title = "Dealership"
+rows = [["Money", "/Economy/playerMoney"], ["Reputation", "/Economy/reputationExperience"], ["Electric tools", "/Economy/hasElectricTools"], ["Second repair machine", "/Economy/additionalRepairMachine"]]
+
+[[sections]]
+title = "Bills"
+rows = [["Energy", "/AdditionalGameData/BillsAndLoans/bill_Energy"], ["Water", "/AdditionalGameData/BillsAndLoans/bill_Water"], ["Property", "/AdditionalGameData/BillsAndLoans/bill_Property"]]
+
+[[tables]]
+title = "Cars"
+path = "/VehicleSystem/VehicleInfo"
+name = ["/productionYear"]
+cols = [["Yours", "/playerOwned"], ["Mileage", "/currentMileage"], ["Cleaned (0 to 1)", "/currentDirtValue"], ["Rust removed (0 to 1)", "/currentRustValue"], ["Engine condition (0 to 1)", "/engineParts/engine/durability"]]

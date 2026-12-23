@@ -58361,6 +58361,690 @@ Wounding
 Equipped charm
 = 장착한 부적
 
+Ready to use
+= 바로 사용 가능
+
+Four pieces of a crafting material make one.
+= 제작 재료는 네 조각이 모여 하나가 됩니다.
+
+USR-DATA from %USERPROFILE%\Saved Games\The Last of Us Part I\users\<id>\savedata\SAVEFILE<slot>. Health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon. Close the game first.
+= %USERPROFILE%\Saved Games\The Last of Us Part I\users\<id>\savedata\SAVEFILE<slot>의 USR-DATA. 체력, 보조제, 부품, 제작 재료, 완성품, 탄약, 각 무기에 장전된 탄환. 먼저 게임을 종료하세요.
+
+Game screen: health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon
+= 게임 화면: 체력, 보조제, 부품, 제작 재료, 완성품, 탄약, 각 무기에 장전된 탄환
+
+USR-DATA from Documents\The Last of Us Part II\<id>\savedata\SAVEFILE<slot>. Health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon. Close the game first.
+= Documents\The Last of Us Part II\<id>\savedata\SAVEFILE<slot>의 USR-DATA. 체력, 보조제, 부품, 제작 재료, 완성품, 탄약, 각 무기에 장전된 탄환. 먼저 게임을 종료하세요.
+
+Between cycles
+= 사이클 간 유지
+
+Suspended cycle
+= 중단된 사이클
+
+Ether
+= 에테르
+
+Obolites
+= 오볼라이트
+
+Door keys
+= 문 열쇠
+
+Weapon traits
+= 무기 특성
+
+SaveProfile.sav, SaveProfile.susres.sav from %LOCALAPPDATA%\Returnal\Steam\Saved\SaveGames. Ether and weapon trait levels in the first, and the obolites, keys, proficiency and weapon level of a suspended cycle in the second. Close the game first.
+= %LOCALAPPDATA%\Returnal\Steam\Saved\SaveGames의 SaveProfile.sav, SaveProfile.susres.sav. 첫 번째 파일에는 에테르와 무기 특성 레벨, 두 번째 파일에는 중단된 사이클의 오볼라이트, 열쇠, 숙련도, 무기 레벨. 먼저 게임을 종료하세요.
+
+Game screen: ether and weapon trait levels in the first, and the obolites, keys, proficiency and weapon level of a suspended cycle in the second
+= 게임 화면: 첫 번째 파일에는 에테르와 무기 특성 레벨, 두 번째 파일에는 중단된 사이클의 오볼라이트, 열쇠, 숙련도, 무기 레벨
+
+Green leaves
+= 초록 잎
+
+Bio points
+= 바이오 포인트
+
+Syringes
+= 주사기
+
+BIOMUTANT_SaveGame<number>.sav from %LOCALAPPDATA%\Biomutant\Saved\SaveGames. Green leaves, level, experience, attributes, upgrade, Bio and Psi points, crafting resources and healing supplies. Close the game first.
+= %LOCALAPPDATA%\Biomutant\Saved\SaveGames의 BIOMUTANT_SaveGame<number>.sav. 초록 잎, 레벨, 경험치, 능력치, 업그레이드·바이오·사이 포인트, 제작 재료, 회복 물품. 먼저 게임을 종료하세요.
+
+Game screen: green leaves, level, experience, attributes, upgrade, Bio and Psi points, crafting resources and healing supplies
+= 게임 화면: 초록 잎, 레벨, 경험치, 능력치, 업그레이드·바이오·사이 포인트, 제작 재료, 회복 물품
+
+Xeno samples
+= 제노 샘플
+
+Physicians
+= 의사
+
+Sentry guns
+= 센트리 건
+
+Ammo clips
+= 탄창
+
+Lost health
+= 잃은 체력
+
+The Otago or a mission from %LOCALAPPDATA%\ASF\Saved\SaveGames. Materials, xeno samples, engineers, physicians, tools, medikits, sentry guns, and each marine's experience and lost health. Close the game first.
+= %LOCALAPPDATA%\ASF\Saved\SaveGames의 The Otago or a mission. 자재, 제노 샘플, 기술자, 의사, 도구, 구급상자, 센트리 건, 각 해병의 경험치와 잃은 체력. 먼저 게임을 종료하세요.
+
+Game screen: materials, xeno samples, engineers, physicians, tools, medikits, sentry guns, and each marine's experience and lost health
+= 게임 화면: 자재, 제노 샘플, 기술자, 의사, 도구, 구급상자, 센트리 건, 각 해병의 경험치와 잃은 체력
+
+Otago and mission saves (.sav)
+= 오타고 및 임무 저장 파일 (.sav)
+
+sable_data_* from AppData\LocalLow\Shedworks\Sable\SaveData. Cuts and everything you carry, with how many. Close the game first.
+= AppData\LocalLow\Shedworks\Sable\SaveData의 sable_data_*. 컷과 가지고 있는 모든 물건 및 수량. 먼저 게임을 종료하세요.
+
+Game screen: Cuts and everything you carry, with how many
+= 게임 화면: 컷과 가지고 있는 모든 물건 및 수량
+
+Slot1.es3 from CrimeCleaner_Data\Saves\. Money, perk points, hazard money and points, and the score, time and pay of every finished mission. Close the game first.
+= CrimeCleaner_Data\Saves\의 Slot1.es3. 돈, 특전 포인트, 위험 수당과 위험 포인트, 완료한 각 임무의 점수, 시간, 보수. 먼저 게임을 종료하세요.
+
+Game screen: money, perk points, hazard money and points, and the score, time and pay of every finished mission
+= 게임 화면: 돈, 특전 포인트, 위험 수당과 위험 포인트, 완료한 각 임무의 점수, 시간, 보수
+
+Career0.sav from %LOCALAPPDATA%\TaxiLife\Saved\SaveGames. Money (in cents), experience, skill points and skill levels of every autosave and save in the career file. The first autosave is the newest. Close the game first.
+= %LOCALAPPDATA%\TaxiLife\Saved\SaveGames의 Career0.sav. 경력 파일에 있는 모든 자동 저장과 수동 저장의 돈(센트 단위), 경험치, 기술 포인트, 기술 레벨. 첫 번째 자동 저장이 최신입니다. 먼저 게임을 종료하세요.
+
+Game screen: money (in cents), experience, skill points and skill levels of every autosave and save in the career file. The first autosave is the newest
+= 게임 화면: 경력 파일에 있는 모든 자동 저장과 수동 저장의 돈(센트 단위), 경험치, 기술 포인트, 기술 레벨. 첫 번째 자동 저장이 최신입니다
+
+Save0.sav from %LOCALAPPDATA%\TrailOut\Saved\SaveGames. Money, fans, the cars you own and your records. Close the game first.
+= %LOCALAPPDATA%\TrailOut\Saved\SaveGames의 Save0.sav. 돈, 팬, 보유한 자동차, 기록. 먼저 게임을 종료하세요.
+
+Game screen: money, fans, the cars you own and your records
+= 게임 화면: 돈, 팬, 보유한 자동차, 기록
+
+GameProgression.sav from %LOCALAPPDATA%\3DClouds\KOS\Saved\SaveGames. Gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots. The slot you play keeps its own copy: give it the same values. Close the game first.
+= %LOCALAPPDATA%\3DClouds\KOS\Saved\SaveGames의 GameProgression.sav. 금화, 보급품, 선체·선원·돛, 레벨, 경험치, 재능 포인트, 은행, 저장 슬롯. 플레이 중인 슬롯에는 별도의 사본이 있으니 같은 값으로 맞추세요. 먼저 게임을 종료하세요.
+
+Game screen: gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots. The slot you play keeps its own copy: give it the same values
+= 게임 화면: 금화, 보급품, 선체·선원·돛, 레벨, 경험치, 재능 포인트, 은행, 저장 슬롯. 플레이 중인 슬롯에는 별도의 사본이 있으니 같은 값으로 맞추세요
+
+Campaign_*.dat from AppData\LocalLow\FlamingFowlStudios\Gloomhaven\GloomSaves. Each mercenary's gold, experience, level and perk points, the prosperity, reputation (from -20 to 20) and party gold. Close the game first.
+= AppData\LocalLow\FlamingFowlStudios\Gloomhaven\GloomSaves의 Campaign_*.dat. 각 용병의 금화, 경험치, 레벨, 특전 포인트, 번영도, 평판(-20~20), 파티 금화. 먼저 게임을 종료하세요.
+
+Game screen: each mercenary's gold, experience, level and perk points, the prosperity, reputation (from -20 to 20) and party gold
+= 게임 화면: 각 용병의 금화, 경험치, 레벨, 특전 포인트, 번영도, 평판(-20~20), 파티 금화
+
+SaveData 0.sav from ZingangGame\Saved\SaveGames. Money, data disks, health and stamina. Close the game first.
+= ZingangGame\Saved\SaveGames의 SaveData 0.sav. 돈, 데이터 디스크, 체력, 기력. 먼저 게임을 종료하세요.
+
+Game screen: money, data disks, health and stamina
+= 게임 화면: 돈, 데이터 디스크, 체력, 기력
+
+CristalesSaveData.csd from AppData\LocalLow\Dreams Uncorpored LLC\Cristales. The gold of every save slot, and the level, experience, HP and MP of everyone in the party. Close the game first.
+= AppData\LocalLow\Dreams Uncorpored LLC\Cristales의 CristalesSaveData.csd. 각 저장 슬롯의 골드와 파티원 모두의 레벨, 경험치, HP, MP. 먼저 게임을 종료하세요.
+
+Game screen: the gold of every save slot, and the level, experience, HP and MP of everyone in the party
+= 게임 화면: 각 저장 슬롯의 골드와 파티원 모두의 레벨, 경험치, HP, MP
+
+SaveData_1.sav from AppData\LocalLow\Zoink Games\Lost In Random. The coins you carry. Close the game first.
+= AppData\LocalLow\Zoink Games\Lost In Random의 SaveData_1.sav. 가지고 있는 동전. 먼저 게임을 종료하세요.
+
+Game screen: the coins you carry
+= 게임 화면: 가지고 있는 동전
+
+CareerSlot_SaveName.sav from %USERPROFILE%\Saved Games\CrimeBoss. Cash, soldiers, police investigation and heat, and the level, injuries, cut, jobs per day and upkeep of every heister. Close the game first.
+= %USERPROFILE%\Saved Games\CrimeBoss의 CareerSlot_SaveName.sav. 현금, 병력, 경찰 수사와 수배 압박, 각 강도의 레벨, 부상, 몫, 하루 작업 수, 유지비. 먼저 게임을 종료하세요.
+
+Game screen: cash, soldiers, police investigation and heat, and the level, injuries, cut, jobs per day and upkeep of every heister
+= 게임 화면: 현금, 병력, 경찰 수사와 수배 압박, 각 강도의 레벨, 부상, 몫, 하루 작업 수, 유지비
+
+*.sav from AppData\LocalLow\Ocean Drive Studio\Lost Eidolons\Saves. Money, the level and experience of everyone in the company, weapon and magic masteries, and friendships. Close the game first.
+= AppData\LocalLow\Ocean Drive Studio\Lost Eidolons\Saves의 *.sav. 돈, 부대원 모두의 레벨과 경험치, 무기와 마법 숙련도, 친밀도. 먼저 게임을 종료하세요.
+
+Game screen: money, the level and experience of everyone in the company, weapon and magic masteries, and friendships
+= 게임 화면: 돈, 부대원 모두의 레벨과 경험치, 무기와 마법 숙련도, 친밀도
+
+*.sav from %USERPROFILE%\Saved Games\Nightdive Studios\SystemShock\Saved\SaveGames. Health, energy, and how many of each item, patch and kind of ammunition you carry. Close the game first.
+= %USERPROFILE%\Saved Games\Nightdive Studios\SystemShock\Saved\SaveGames의 *.sav. 체력, 에너지, 가지고 있는 아이템, 패치, 탄약 종류별 수량. 먼저 게임을 종료하세요.
+
+Game screen: health, energy, and how many of each item, patch and kind of ammunition you carry
+= 게임 화면: 체력, 에너지, 가지고 있는 아이템, 패치, 탄약 종류별 수량
+
+*.CRAB from AppData\LocalLow\Aggro Crab\AnotherCrabsTreasure. Microplastics, umami crystals, upgrades and stats, and how many of each item, stowaway, technique, shell and costume you have. Close the game first.
+= AppData\LocalLow\Aggro Crab\AnotherCrabsTreasure의 *.CRAB. 미세 플라스틱, 우마미 결정, 강화와 능력치, 각 아이템, 밀항자, 기술, 껍데기, 의상의 수량. 먼저 게임을 종료하세요.
+
+Game screen: microplastics, umami crystals, upgrades and stats, and how many of each item, stowaway, technique, shell and costume you have
+= 게임 화면: 미세 플라스틱, 우마미 결정, 강화와 능력치, 각 아이템, 밀항자, 기술, 껍데기, 의상의 수량
+
+savefile from AppData\LocalLow\Morteshka\Black Book\Saves. Money, experience, sins and the day of both autosaves, and how many of each item you carry. Close the game first.
+= AppData\LocalLow\Morteshka\Black Book\Saves의 savefile. 두 자동 저장의 돈, 경험치, 죄, 날짜와 가지고 있는 각 아이템의 수량. 먼저 게임을 종료하세요.
+
+Game screen: money, experience, sins and the day of both autosaves, and how many of each item you carry
+= 게임 화면: 두 자동 저장의 돈, 경험치, 죄, 날짜와 가지고 있는 각 아이템의 수량
+
+LM_SaveGame_V1.0_0.sav from %LOCALAPPDATA%\Loopmancer\Saved\SaveGames. Cash, cores, element bottles, and the upgrade levels of weapons, guns, skill chips and gadgets. Close the game first.
+= %LOCALAPPDATA%\Loopmancer\Saved\SaveGames의 LM_SaveGame_V1.0_0.sav. 현금, 코어, 원소 병, 무기, 총, 스킬 칩, 장비의 강화 레벨. 먼저 게임을 종료하세요.
+
+Game screen: cash, cores, element bottles, and the upgrade levels of weapons, guns, skill chips and gadgets
+= 게임 화면: 현금, 코어, 원소 병, 무기, 총, 스킬 칩, 장비의 강화 레벨
+
+AccountDataSlot.sav from %LOCALAPPDATA%\GunGraveGore\Saved\SaveGames. DNA points, the upgrades, skills and outfits you bought, and your records. Close the game first.
+= %LOCALAPPDATA%\GunGraveGore\Saved\SaveGames의 AccountDataSlot.sav. DNA 포인트, 구매한 강화, 기술, 의상과 기록. 먼저 게임을 종료하세요.
+
+Game screen: DNA points, the upgrades, skills and outfits you bought, and your records
+= 게임 화면: DNA 포인트, 구매한 강화, 기술, 의상과 기록
+
+PlayerProfile.sav from %LOCALAPPDATA%\hotwheels2\Saved\SaveGames. Coins, upgrade kits, skill points, spin tokens and totals. Close the game first.
+= %LOCALAPPDATA%\hotwheels2\Saved\SaveGames의 PlayerProfile.sav. 코인, 업그레이드 키트, 스킬 포인트, 스핀 토큰, 합계. 먼저 게임을 종료하세요.
+
+Game screen: coins, upgrade kits, skill points, spin tokens and totals
+= 게임 화면: 코인, 업그레이드 키트, 스킬 포인트, 스핀 토큰, 합계
+
+Slot1.sav from %LOCALAPPDATA%\DXM\Saved\SaveGames. Money, ice cream tokens, mercenary rank, and how many of each attachment you own. Close the game first.
+= %LOCALAPPDATA%\DXM\Saved\SaveGames의 Slot1.sav. 돈, 아이스크림 토큰, 용병 등급, 보유한 각 부착물의 수량. 먼저 게임을 종료하세요.
+
+Game screen: money, ice cream tokens, mercenary rank, and how many of each attachment you own
+= 게임 화면: 돈, 아이스크림 토큰, 용병 등급, 보유한 각 부착물의 수량
+
+*.sav from %APPDATA%\RiseOfIndustry. Money, and unlimited money on or off. Close the game first.
+= %APPDATA%\RiseOfIndustry의 *.sav. 돈, 무제한 돈 켜기 또는 끄기. 먼저 게임을 종료하세요.
+
+Game screen: money, and unlimited money on or off
+= 게임 화면: 돈, 무제한 돈 켜기 또는 끄기
+
+JDMSlot_S_b_*.sav from %LOCALAPPDATA%\JDM\Saved\SaveGames. Money, reputation and your driving records. Close the game first.
+= %LOCALAPPDATA%\JDM\Saved\SaveGames의 JDMSlot_S_b_*.sav. 돈, 평판, 주행 기록. 먼저 게임을 종료하세요.
+
+Game screen: money, reputation and your driving records
+= 게임 화면: 돈, 평판, 주행 기록
+
+User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health, focus and action points of the party, and the gold, experience and items everyone carries. Close the game first.
+= AppData\LocalLow\IronOak Games\For The King II의 User.ftk2. 전승, 파티의 체력, 집중력, 행동 포인트, 각자가 가진 골드, 경험치, 아이템. 먼저 게임을 종료하세요.
+
+Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
+= 게임 화면: 전승, 파티의 체력, 집중력, 행동 포인트, 각자가 가진 골드, 경험치, 아이템
+
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
+= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save의 Macro. 크레딧, 잠금 해제된 캐릭터와 무기, 장비 구성, 프레스티지, 토큰. 먼저 게임을 종료하세요.
+
+Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
+= 게임 화면: 크레딧, 잠금 해제된 캐릭터와 무기, 장비 구성, 프레스티지, 토큰
+
+AllManagers.dat.bson from AppData\LocalLow\Fallen Tree Games Ltd\The Precinct. Upgrade points and the ammunition for every weapon. Close the game first.
+= AppData\LocalLow\Fallen Tree Games Ltd\The Precinct의 AllManagers.dat.bson. 업그레이드 포인트와 각 무기의 탄약. 먼저 게임을 종료하세요.
+
+Game screen: upgrade points and the ammunition for every weapon
+= 게임 화면: 업그레이드 포인트와 각 무기의 탄약
+
+SteelSeed_Manual_1.sav from %LOCALAPPDATA%\SteelSeed\Saved\SaveGames. Glitch, gadget ammo and energy. Close the game first.
+= %LOCALAPPDATA%\SteelSeed\Saved\SaveGames의 SteelSeed_Manual_1.sav. 글리치, 장비 탄약, 에너지. 먼저 게임을 종료하세요.
+
+Game screen: Glitch, gadget ammo and energy
+= 게임 화면: 글리치, 장비 탄약, 에너지
+
+SaveGame00_Player.sav from %LOCALAPPDATA%\The First Berserker Khazan\Saved\SaveGames. Gold, Lacrima, skill points and attributes. Close the game first.
+= %LOCALAPPDATA%\The First Berserker Khazan\Saved\SaveGames의 SaveGame00_Player.sav. 골드, 라크리마, 스킬 포인트, 능력치. 먼저 게임을 종료하세요.
+
+Game screen: gold, Lacrima, skill points and attributes
+= 게임 화면: 골드, 라크리마, 스킬 포인트, 능력치
+
+maingame0.sav from %LOCALAPPDATA%\Project_Plague\Saved\<user ID>\GameSlots. Red Mercury, Red Mercury Essence, and every consumable and material carried or in storage. Close the game first.
+= %LOCALAPPDATA%\Project_Plague\Saved\<user ID>\GameSlots의 maingame0.sav. 붉은 수은, 붉은 수은 정수, 소지하거나 보관 중인 소모품과 재료. 먼저 게임을 종료하세요.
+
+Game screen: Red Mercury, Red Mercury Essence, and every consumable and material carried or in storage
+= 게임 화면: 붉은 수은, 붉은 수은 정수, 소지하거나 보관 중인 소모품과 재료
+
+Save0 from %LOCALAPPDATA%\QZSim\Saved\SaveGames\<Steam ID>. Money, syringes, military and science points, and the food, fuel, medicine and ammunition of the base. Close the game first.
+= %LOCALAPPDATA%\QZSim\Saved\SaveGames\<Steam ID>의 Save0. 돈, 주사기, 군사 및 과학 포인트, 기지의 식량, 연료, 의약품, 탄약. 먼저 게임을 종료하세요.
+
+Game screen: money, syringes, military and science points, and the food, fuel, medicine and ammunition of the base
+= 게임 화면: 돈, 주사기, 군사 및 과학 포인트, 기지의 식량, 연료, 의약품, 탄약
+
+Microplastics
+= 미세 플라스틱
+
+Umami crystals
+= 우마미 크리스탈
+
+Umami
+= 우마미
+
+Shell health
+= 껍데기 체력
+
+Fork
+= 포크
+
+Heartkelp strength
+= 하트켈프 강도
+
+Heartkelp pods
+= 하트켈프 개수
+
+Umami charges
+= 우마미 충전
+
+Barbed hooks carried
+= 소지 가능한 낚싯바늘
+
+Stowaways
+= 밀항자
+
+Umami techniques
+= 우마미 기술
+
+Home autosave
+= 집 자동 저장
+
+Soldiers ready to fight
+= 전투 가능한 병사
+
+Police investigation
+= 경찰 수사
+
+Cut (%)
+= 몫 (%)
+
+Jobs per day
+= 하루 작업 수
+
+Upkeep
+= 유지비
+
+Hired heisters
+= 고용한 강도
+
+Hazard money
+= 위험 수당
+
+Hazard points
+= 위험 포인트
+
+Finished missions
+= 완료한 임무
+
+Cleaning score
+= 청소 점수
+
+Time (s)
+= 시간 (초)
+
+Pay
+= 보수
+
+Gold, first slot
+= 골드, 첫 번째 슬롯
+
+Waiting
+= 대기 중
+
+Ice cream tokens
+= 아이스크림 토큰
+
+Mercenary rank
+= 용병 등급
+
+Attachments
+= 부착물
+
+Data disks
+= 데이터 디스크
+
+Belongings
+= 소지품
+
+Belongings 1
+= 소지품 1
+
+Belongings 2
+= 소지품 2
+
+Belongings 3
+= 소지품 3
+
+Belongings 4
+= 소지품 4
+
+Gold donated to the temple
+= 신전에 기부한 골드
+
+Perk checks
+= 특전 체크
+
+Donations
+= 기부
+
+DNA points
+= DNA 포인트
+
+Laboratory
+= 연구소
+
+DNA points spent
+= 사용한 DNA 포인트
+
+Fury kills
+= 분노 처치
+
+Executions
+= 처형
+
+Objects destroyed
+= 파괴한 물체
+
+Bursts
+= 버스트
+
+Upgrades and skills bought
+= 구매한 업그레이드와 스킬
+
+Upgrade kits
+= 업그레이드 키트
+
+Spin tokens
+= 스핀 토큰
+
+Upgrade kits collected
+= 모은 업그레이드 키트
+
+Skill points collected
+= 모은 스킬 포인트
+
+Spin tokens collected
+= 모은 스핀 토큰
+
+Money won
+= 획득한 상금
+
+Drift points
+= 드리프트 포인트
+
+Best drift (points)
+= 최고 드리프트 (점수)
+
+Longest drift (distance)
+= 최장 드리프트 (거리)
+
+Longest drift (time)
+= 최장 드리프트 (시간)
+
+Hold
+= 화물칸
+
+Cores
+= 코어
+
+Element bottles
+= 원소 병
+
+Combo hits
+= 콤보 타격
+
+Gun upgrades
+= 총기 업그레이드
+
+Skill chip upgrades
+= 스킬 칩 업그레이드
+
+Gadget upgrades
+= 장비 업그레이드
+
+Retreats
+= 퇴각
+
+Weapons and armor
+= 무기와 방어구
+
+Cloth armor
+= 천 방어구
+
+Leather armor
+= 가죽 방어구
+
+Plate armor
+= 판금 방어구
+
+Riding and magic
+= 승마와 마법
+
+Elemental magic
+= 원소 마법
+
+Dark magic
+= 암흑 마법
+
+Light magic
+= 빛 마법
+
+Loadouts unlocked
+= 해금한 장비 세트
+
+Checkpoint
+= 검문소
+
+Military points
+= 군사 포인트
+
+Quarantine medicine
+= 격리용 의약품
+
+Unlimited money
+= 무제한 돈
+
+Cuts
+= 컷
+
+Glitch
+= 글리치
+
+Gadget ammo
+= 장비 탄약
+
+Newest autosave
+= 최신 자동 저장
+
+Autosaves
+= 자동 저장
+
+Your own saves
+= 직접 저장한 파일
+
+Skill levels, autosaves
+= 스킬 레벨, 자동 저장
+
+Ride hailing
+= 승차 호출
+
+Law obedience
+= 준법
+
+Lacrima
+= 라크리마
+
+Weapon mastery
+= 무기 숙련도
+
+Attributes (names as in the save)
+= 능력치 (세이브 속 이름)
+
+Metal detector allowed
+= 금속 탐지기 허용
+
+Partner does the paperwork
+= 파트너가 서류 처리
+
+Special handgun
+= 특수 권총
+
+9 mm submachine gun
+= 9mm 기관단총
+
+V80 MP
+= V80 MP
+
+ARM-16
+= ARM-16
+
+SV-47
+= SV-47
+
+Semi-automatic rifle
+= 반자동 소총
+
+Pump shotgun
+= 펌프 산탄총
+
+Automatic shotgun
+= 자동 산탄총
+
+Sawed-off shotgun
+= 소드오프 산탄총
+
+Stun gun
+= 전기 충격기
+
+Fire extinguisher
+= 소화기
+
+Top speed (km/h)
+= 최고 속도 (km/h)
+
+Red Mercury
+= 붉은 수은
+
+Red Mercury Essence
+= 붉은 수은 정수
+
+Madness
+= 광기
+
+Red Mercury left where you fell
+= 쓰러진 곳에 남긴 붉은 수은
+
+Consumables in storage
+= 보관 중인 소모품
+
+*_SaveSlot.hrs from %LOCALAPPDATA%\CarDealerSimulator\Saved. Money, reputation, bills, and the mileage and condition of every car. Close the game first.
+= %LOCALAPPDATA%\CarDealerSimulator\Saved의 *_SaveSlot.hrs. 돈, 평판, 청구서, 모든 차량의 주행 거리와 상태. 먼저 게임을 종료하세요.
+
+Game screen: money, reputation, bills, and the mileage and condition of every car
+= 게임 화면: 돈, 평판, 청구서, 모든 차량의 주행 거리와 상태
+
+*.gd from AppData\LocalLow\Clover Bite\GRIME\Save Files. Mass, Ardor, hunt points and Breath. Close the game first.
+= AppData\LocalLow\Clover Bite\GRIME\Save Files의 *.gd. 질량, 아도르, 사냥 포인트, 숨결. 먼저 게임을 종료하세요.
+
+Game screen: Mass, Ardor, hunt points and Breath
+= 게임 화면: 질량, 아도르, 사냥 포인트, 숨결
+
+Second repair machine
+= 두 번째 수리 기계
+
+Electric tools
+= 전동 공구
+
+Yours
+= 내 소유
+
+Cleaned (0 to 1)
+= 세차 정도 (0~1)
+
+Rust removed (0 to 1)
+= 녹 제거 정도 (0~1)
+
+Engine condition (0 to 1)
+= 엔진 상태 (0~1)
+
+Ardor
+= 아도르
+
+Hunt points
+= 사냥 포인트
+
+Ardor on your last vessel
+= 마지막 그릇에 남은 아도르
+
+Dealership
+= 대리점
+
+CrimeCleaner_Data\Saves in the game folder
+= 게임 폴더의 CrimeCleaner_Data\Saves
+
+ZingangGame\Saved\SaveGames in the game folder or %LOCALAPPDATA%
+= 게임 폴더 또는 %LOCALAPPDATA%의 ZingangGame\Saved\SaveGames
+
+%USERPROFILE%\Saved Games\CrimeBoss\Steam\Saved\SaveGames (Epic instead of Steam for that version)
+= %USERPROFILE%\Saved Games\CrimeBoss\Steam\Saved\SaveGames (Epic 버전은 Steam 대신 Epic)
+
+%LOCALAPPDATA%\DXM\Saved\SaveGames (Saved_EOS for the Epic version)
+= %LOCALAPPDATA%\DXM\Saved\SaveGames (Epic 버전은 Saved_EOS)
+
+Officer
+= 경찰관
+
+Hacker
+= 해커
+
+Kril
+= 크릴
+
+Outer
+= 아우터
+
+Rayton
+= 레이턴
+
+Xiang Zixu
+= 샹쯔쉬
+
+Zoe
+= 조이
+
+Khazan
+= 카잔
+
+Wuchang
+= 무상
+
+DeadIsland2SaveGame.sav from %LOCALAPPDATA%\DeadIsland\Saved\SaveGames. Money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon. Close the game first.
+= %LOCALAPPDATA%\DeadIsland\Saved\SaveGames의 DeadIsland2SaveGame.sav. 돈, 경험치, 구급상자, 퓨즈, 제작 재료, 좀비 부위, 탄약, 모든 무기의 레벨. 먼저 게임을 종료하세요.
+
+Game screen: money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon
+= 게임 화면: 돈, 경험치, 구급상자, 퓨즈, 제작 재료, 좀비 부위, 탄약, 모든 무기의 레벨
+
+Zombie parts
+= 좀비 부위
+
+Fuses
+= 퓨즈
+
+The .dat file named after the campaign
+= 캠페인 이름의 .dat 파일
+
+The file with SaveData and the slot number
+= SaveData와 슬롯 번호가 붙은 파일
+
+a .sav file named after the save
+= 세이브 이름의 .sav 파일
+
+a .sav file with a number and a code in its name
+= 이름에 번호와 코드가 있는 .sav 파일
+
+sable_data_ and eight letters
+= sable_data_와 여덟 글자
+
+savefile (no extension)
+= savefile (확장자 없음)
+
+Sets every material in this tab to 99, the most one character can carry.
+= 이 탭의 모든 재료를 99로 맞춥니다. 캐릭터 한 명이 가질 수 있는 최대치입니다.
+
+Ellie
+= 엘리
+
+Abby
+= 애비
+
 Unspent dragon skill points
 = 남은 드래곤 기술 포인트
 
