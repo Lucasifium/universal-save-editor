@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- WEBFISHING: tick the lures, bait, clothes, looks and titles you own.
+- Neon White: medals, gifts and best times for every level and side quest, plus missions and level rushes.
+- My Time at Sandrock: knowledge points and friendships.
+- Voidtrain: items stored on the train and at the depot.
+- The Tenants: helpers, gifts, services and sabotage, and each tenant's needs.
+- Startup Company: salary, speed and mood of every employee.
+- Bloons TD 5: medals and highest round for each map.
+- Hot Wheels Unleashed: unlock tracks.
+- Bastion: building levels.
 - Star Wars: Knights of the Old Republic I and II: feats and Force powers for every party member, and items by name.
 - World War Z: max every class and weapon, set prestige, and unlock outfits, charms and rewards.
 - Wreckfest: open cars5.ccrs to paint each car, or all of them at once.

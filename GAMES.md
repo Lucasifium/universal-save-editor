@@ -91,7 +91,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | BALL x PIT | *Homestead*: money, rice, wood, stone, the day, elevator and war room levels. *Characters*: level, experience and unlock of each character, from `meta1.yankai`. |
 | Barn Finders | *Workshop*: money, metal, wood and scraps. |
 | Barotrauma | *Campaign*: money, levels passed and reputation with each faction. *Crew*: each hired crew member's experience, talent points, salary and skills. Works on the campaign's `.save`, multiplayer or single player. |
-| Bastion | *The Kid*: fragments, and the upgrade items you hold for each weapon next to the upgrades it has |
+| Bastion | *The Kid*: fragments, and the upgrade items you hold for each weapon next to the upgrades it has, and the level of each building |
 | Batman: Arkham Asylum | *Batman*: health and experience, with the level and the experience for the next one |
 | Batman: Arkham City | *Progress*: difficulty, experience, player level and the upgrades bought for Batman and Catwoman. A brand-new game has no experience to edit yet. |
 | Battle Mages | *Mage*: mana, skills and experience, and the people and stores of the towns. |
@@ -115,7 +115,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Blasphemous | *Penitent One*: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. Rosary beads, prayers, relics and sword hearts can be ticked on or off by name (worn ones stay). Bones and quest items are listed by name. |
 | Bleed | *Wryn*: money, health and energy bars, and the turbo charger. |
 | Blood Bowl 2 | *Teams*: money, fan factor, rerolls and staff of the teams you made, and the points, level and stats of their players. |
-| Bloons TD 5 | *Profile*: monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab. |
+| Bloons TD 5 | *Profile*: monkey money, tokens, rank, tower experience, special agents, specialty buildings, the monkey lab, and the medals and highest round of each map. |
 | Blue Fire | *Umbra*: ore, health, stamina, spirit slots and carried items. *Add items*: weapons, tunics, spirits and emotes. |
 | Bombshell | *Shelly*: money, upgrade points, pipe bombs, health packs and the other items she carries |
 | Booster Pack Heroes | *Hoard*: coins, mastery, zenith, skulls, ink, cosmic coins, fruits, foilium, shards, rift keys and the day. |
@@ -461,7 +461,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Horizon Forbidden West | *Aloy*: metal shards, skill points and every named resource, with level and experience. A Max crafting materials button raises common and uncommon resources to 200, rare to 35 and very rare to 15, and leaves legendary resources, food, ammunition and key items alone. PC Complete Edition. |
 | Horizon Zero Dawn | *Aloy*: metal shards, skill points and every named resource, with level and experience. A **Max crafting materials** button raises each material to a full stack. PC Complete Edition. |
 | Hot Wheels Bash Arena | *Tournament*: points, and which cars and arenas are open. |
-| Hot Wheels Unleashed | *Garage*: coins, gears, blind boxes, and totals. |
+| Hot Wheels Unleashed | *Garage*: coins, gears, blind boxes, totals, and which tracks are locked or still to buy. |
 | Hotline Miami | *Progress*: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score, in `SaveData.sav`. |
 | Hotline Miami 2 | *Scenes*: the scenes you can play, on normal and on hard, and your high scores. |
 | House Flipper | *Flipper*: money (both copies the game keeps are written together), every perk and the unused perk points, and the statistics, from `PlayerProgress.dat`. |
@@ -667,7 +667,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | My Hero One's Justice | *Heroes*: cash, from `systemdata.sav`. |
 | My Hero One's Justice 2 | *Heroes*: hero coins, from `systemdata*.sav`. |
 | My Summer Car | *Finland*: money and the needs (hunger, thirst, fatigue, stress, urine, dirtiness). Every other single value of `defaultES2File.txt` is in the Tree by name. |
-| My Time at Sandrock | *Builder*: gols and the counts of materials, food and ammo in the bag |
+| My Time at Sandrock | *Builder*: gols, knowledge points to spend, friendships, and the counts of materials, food and ammo in the bag |
 
 </details>
 
@@ -687,7 +687,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Need for Speed: Underground | *Driver*: money, with what was earned and spent shown |
 | Need for Speed: Underground 2 | *Driver*: money and driver name of a career profile (54,966 bytes, PC). The career stage is shown. Opens by its layout, wherever the file is kept. |
 | Neighbours back From Hell | *Woody*: best coins, best score, and times played, solved and perfected for every episode. |
-| Neon White | *Heaven*: insight with every character and the gifts you can give them. |
+| Neon White | *Heaven*: insight with every character, the gifts you can give them, the medal, gift and best time of every level and side quest, and which missions and level rushes are open. |
 | Neoverse | *Agent*: NEO coins, and the gold and skill points of the current run. |
 | Neverwinter Nights: Enhanced Edition | *Character*: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module `.sav`, with `player.bic` kept in step) or a vault character (`.bic`). |
 | New Super Lucky's Tale | *Lucky*: coins, lives and points. |
@@ -964,7 +964,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Stardew Valley | Gold, Qi Gems, casino coins, Golden Walnuts, health and energy. Every villager's friendship points (shown as hearts, with a raise-everyone-to-8-hearts button). The whole backpack with stack sizes, item quality and tool levels, and on version 1.6 you can click a slot to add, swap or remove items by name: crops, materials, food, machines, weapons, rings and more. The six skills (level and XP, with the XP the next level needs) and farm details. A **Max crafting materials** button fills the crafting materials in the backpack (wood, stone, fiber, clay, ores, bars, monster loot…) to 999 and leaves quest items, minerals and artifacts alone. The professions, known cooking and crafting recipes, fish caught, minerals found and artifacts found can be added or removed by name, with a button that completes all three. Community Center bundles (shown only on a farm that took the Joja route) and mail flags. The load menu's summary file (`SaveGameInfo`) beside the save follows your edits to money, name, farm, play time and skill levels. |
 | Starfield | *Character*: credits and digipicks, with the name, level, experience, place and play time shown. *Inventory*: every carried item by name, and the count of each resource, ammo, aid, food and junk item. *Add items*: resources, ammo, medicine and food the character doesn't carry yet. |
 | Starpoint Gemini 2 | *Captain*: credits, experience, skill and perk points, reputation, and the ship's hull, troops and missiles. |
-| Startup Company | *Company*: cash, experience, research points, and how many of every component and module you have, by name. |
+| Startup Company | *Company*: cash, experience, research points, how many of every component and module you have, by name, and each employee's salary, speed and mood. |
 | Startup Panic | *Company*: cash, trait points, contract points, and the tech, aesthetics, usability and marketing skill, motivation and salary of every employee. |
 | State of Decay 2 | *Resources*: influence, food, medicine, ammo, materials, fuel and parts up to 6,000, and prestige up to 9,999. *Survivors*: the four main skills from 0 to 7 and zombies killed, with fatigue, sickness, trauma and injury you can bring down. *Specializations* from 0 to 7. *Storage*: ammo, medicine, throwables and other stacks. *Vehicles*: fuel, engine, bodywork and fuel tank in percent. From `SaveGameN.sav`, or `SaveUser.sav` for the Legacy Pool. |
 | SteamWorld Heist | *Ship*: water, inventory size and each crew member's experience. |
@@ -1063,7 +1063,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Sinking City | *Reed*: skill points, ammunition, first aid and crafting resources, with a button that raises every resource you have found to 20 |
 | The Smurfs 2: The Prisoner of the Green Stone | *Saves*: essence, green crystals and health in each of the three slots. |
 | The Spell Brigade | *Progress*: gold, every upgrade's level and the rank of every wizard. |
-| The Tenants | *Landlord*: money, level, experience, skill points, tenants housed, and which leases, bank offers and storage sizes are unlocked. |
+| The Tenants | *Landlord*: money, level, experience, skill points, tenants housed, which leases, bank offers, storage sizes, helpers, gifts, services and sabotage are unlocked, and the needs of each tenant. |
 | The Vagrant | *Vivian*: gold, mana, health, magic, base attack and totals. |
 | The Witcher 2: Assassins of Kings | *Geralt*: experience, unspent talent points and Orens, plus an *Inventory* list of every stackable item by name with its count. Other items are listed, not editable. From `ManualSave_N.sav`, `AutoSave_N.sav` or `QuickSave.sav`. |
 | The Witcher 3 | *Geralt*: crowns, level, unspent skill points and experience; the condition of every weapon and armour piece, with *Repair all items*; the count of every item he carries, *Max crafting materials* (100 each), and ingredients, runes, glyphs, dyes and food to add by name; the Gwent collection, with the missing cards to add; and a *Story* panel of about 3,000 quest facts by quest type and area (choices made, who lived, who ruled, romances). |
@@ -1159,7 +1159,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Vintage Story | *Player*: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags, in the world's `.vcdbs` database. A **Max crafting materials** button fills the stacks of materials in either. |
 | Voices of the Void | *Base*: points, food, sleep, suit battery, the moon phase and the level of each base upgrade you have bought, from `s_<name>.sav`. *Statistics*: the lifetime totals in `data.sav` (points earned and spent, signals found and processed, servers repaired, distance, play time…). |
 | Void Bastards | *Prisoner*: health, the day, ammunition, fuel, food, warp keys and torpedoes, crafting materials and every part by name, and the campaign settings. |
-| Voidtrain | *Train*: research points, every kind of ammo, and the items in your backpack, from `world.sav` in a save slot's folder. |
+| Voidtrain | *Train*: research points, every kind of ammo, and the items in your backpack, on the train and at the depot, from `world.sav` in a save slot's folder. |
 | Volcanoids | *World*: eruption frequency, deposit richness, damage, respawn and group size settings, and the first player's health and inventory by name. |
 
 </details>
@@ -1187,7 +1187,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Watch Dogs | *Aiden*: money, unspent skill points and experience. |
 | Watch Dogs 2 | *Marcus*: money, followers and research points (while some are unspent), and the lifetime totals. |
 | Way of the Samurai 4 | *Samurai*: money, samurai points, health and vitality, items, and every weapon's attack, durability and quality. |
-| WEBFISHING | *Fishing*: money, level, bait, rod and buddy upgrades, the camp loan, quest progress, and how many of each fish you caught with its record size, from `webfishing_save_slot_0.sav`. |
+| WEBFISHING | *Fishing*: money, level, bait, rod and buddy upgrades, the camp loan, quest progress, how many of each fish you caught with its record size, and which lures, bait, clothes and titles you own, from `webfishing_save_slot_0.sav`. |
 | Weird West | *Hero*: money, Nimp relics, golden aces of spades, ammunition and stacks of supplies |
 | West of Loathing | *Cowpoke*: meat (money), level, experience, the class and resistances, the stats, skills and perks by name, and the inventory with quantities. |
 | while True: learn() | *Coder*: money, the week and day, and the servers, views and action points of your startup. |

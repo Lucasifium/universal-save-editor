@@ -1,5 +1,182 @@
 # src/app.rs
 
+Bait unlocked
+= 已解鎖的魚餌
+
+Best time (microseconds)
+= 最佳時間（微秒）
+
+Book gifts
+= 書籍禮物
+
+Buildings
+= 建築
+
+Chef
+= 廚師
+
+Clothes, looks and titles
+= 服裝、外觀和稱號
+
+Depot storage
+= 車站倉庫
+
+Employees at a desk
+= 有座位的員工
+
+Employees without a desk
+= 沒有座位的員工
+
+Evil clown
+= 邪惡小丑
+
+Medium cleaner
+= 清潔工（中級）
+
+Medium handyman
+= 雜務工（中級）
+
+Medium repairman
+= 維修工（中級）
+
+Expert cleaner
+= 清潔工（專家級）
+
+Expert handyman
+= 雜務工（專家級）
+
+Expert repairman
+= 維修工（專家級）
+
+Master cleaner
+= 清潔工（大師級）
+
+Fake gift
+= 假禮物
+
+Fire dancer
+= 火舞者
+
+Food gifts
+= 食物禮物
+
+Gift found
+= 已找到禮物
+
+Gifts and services for tenants
+= 給租客的禮物和服務
+
+Heaven Rush open
+= 已開放 Heaven Rush
+
+Hell Rush open
+= 已開放 Hell Rush
+
+Helpers
+= 幫手
+
+Hired clown
+= 雇來的小丑
+
+Impoppable
+= 無法戳破
+
+Insight earned
+= 獲得的洞察
+
+Level rushes
+= 關卡衝刺
+
+Lures
+= 擬餌
+
+Make-up artist
+= 化妝師
+
+Manicure
+= 美甲
+
+Map medals
+= 地圖獎牌
+
+Masseur
+= 按摩師
+
+Medal (0 none to 4 ace)
+= 獎牌（0 無至 4 王牌）
+
+More food gifts
+= 更多食物禮物
+
+Movie gifts
+= 電影禮物
+
+Open in the archive
+= 已在檔案中開放
+
+Other gifts
+= 其他禮物
+
+Plant gifts
+= 植物禮物
+
+Press gifts
+= 報刊禮物
+
+Reverse
+= 反向
+
+Sabotage
+= 破壞手段
+
+Side quests
+= 支線任務
+
+Skunk
+= 臭鼬
+
+Spiced cookies
+= 加料餅乾
+
+Still to buy
+= 尚未購買
+
+Tenants
+= 租客
+
+Tough pals
+= 兇悍夥伴
+
+Train storage
+= 列車倉庫
+
+Tuba player
+= 低音號手
+
+Video game gifts
+= 電玩禮物
+
+A .save file. Gols, the points to spend in each knowledge tree, friendships up to the edge of the next relationship, and the counts of materials, food and ammo in the bag. Close the game first.
+= .save 檔案。可編輯金幣、各知識樹的可用點數、到下一段關係之前的好感度，以及背包中材料、食物和彈藥的數量。請先關閉遊戲。
+
+PlayerProfile.sav from AppData\\Local\\hotwheels\\Saved\\SaveGames. Coins, gears, blind boxes and which tracks are open. Close the game first.
+= AppData\\Local\\hotwheels\\Saved\\SaveGames 中的 PlayerProfile.sav。可編輯金幣、齒輪、盲盒和已開放的賽道。請先關閉遊戲。
+
+Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings, the monkey lab and map medals. Close the game first.
+= Steam\\userdata\\<account>\\306020\\local\\Data\\Docs 中的 Profile.save。可編輯猴子幣、代幣、等級、塔經驗、特殊特工、專精建築、猴子實驗室和地圖獎牌。請先關閉遊戲。
+
+save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Money, level, experience, skill points and the leases, helpers, gifts and sabotage you unlocked, with how each tenant feels. Close the game first.
+= AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files 中的 save0.sav（每個存檔位一個檔案）。可編輯金錢、等級、經驗、技能點、已解鎖的租約、幫手、禮物和破壞手段，以及每位租客的狀態。請先關閉遊戲。
+
+savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character, the gifts you can give them, and the medals and gifts of every level. Close the game first.
+= AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id> 中的 savedata.dat。可編輯與每個角色的洞察、可贈送的禮物，以及每個關卡的獎牌和禮物。請先關閉遊戲。
+
+sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points, your employees, and the components and modules in stock. Close the game first.
+= Saved Games\\Startup Company 中的 sg_<company>.json。可編輯現金、經驗、研究點數、員工，以及庫存的元件和模組。請先關閉遊戲。
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\\VoidTrain\\Saved\\SaveGames. Research points, ammo, and the items in your backpack, on the train and at the depot. Close the game first.
+= %LOCALAPPDATA%\\VoidTrain\\Saved\\SaveGames 下 SaveSlot 或 Autosave 資料夾中的 world.sav。可編輯研究點數、彈藥，以及背包、列車和車站中的物品。請先關閉遊戲。
+
 large — may take a while to open
 = 較大 — 開啟可能需要一些時間
 
@@ -2067,9 +2244,6 @@ neoverse_data from Steam\\userdata\\<account>\\994220\\remote. NEO coins, and th
 player.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. The coins you spend on skins and accessories. Close the game first.
 = %LOCALAPPDATA%\Override\Saved\SaveGames 中的 player.sav。用於購買造型和配件的硬幣。請先關閉遊戲。
 
-savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character and the gifts you can give them. Close the game first.
-= AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id> 中的 savedata.dat。與每個角色的洞悉值，以及可以送出的禮物。請先關閉遊戲。
-
 savegame.sav from Documents\\SavedGames\\Bleed\\Bleed\\AllPlayers. Money, health and energy bars, and the turbo charger. Close the game first.
 = Documents\SavedGames\Bleed\Bleed\AllPlayers 中的 savegame.sav。金錢、生命條和能量條，以及渦輪增壓。請先關閉遊戲。
 
@@ -2439,9 +2613,6 @@ PlayerProfile00.sav from AppData\\Local\\Daedalic Entertainment GmbH\\Caravan. M
 
 PlayerSaveFile_1.json (one file per slot) from AppData\\LocalLow\\Eat Pant Games\\Teeto. Points, acts, costumes and the finds in every level. Close the game first.
 = AppData\LocalLow\Eat Pant Games\Teeto 中的 PlayerSaveFile_1.json（每個存檔位一個檔案）。分數、幕、服裝和每個關卡的收集物。請先關閉遊戲。
-
-Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab. Close the game first.
-= Steam\userdata\<account>\306020\local\Data\Docs 中的 Profile.save。猴子貨幣、代幣、等級、塔經驗、特工、特殊建築和猴子實驗室。請先關閉遊戲。
 
 Rank experience
 = 等級經驗
@@ -6434,9 +6605,6 @@ Parts repaired
 Pets waiting for a home
 = 等待領養的寵物
 
-PlayerProfile.sav from AppData\\Local\\hotwheels\\Saved\\SaveGames. Coins, gears and blind boxes. Close the game first.
-= AppData\Local\hotwheels\Saved\SaveGames 中的 PlayerProfile.sav。金幣、齒輪和盲盒。請先關閉遊戲。
-
 PlayerProfile.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Historic mode money and races won. Close the game first.
 = AppData\Local\motogp20\Saved\SaveGames 中的 PlayerProfile.sav。歷史模式資金和獲勝場次。請先關閉遊戲。
 
@@ -8185,9 +8353,6 @@ persistencesaveslot from Steam\\userdata\\<account>\\1140100\\remote. FAB chips,
 profile0.msav (one file per slot) from AppData\\Local\\Morbid\\savegame. Experience, skill points, sanity, potions and the level of every blessing. Close the game first.
 = AppData\Local\Morbid\savegame 中的 profile0.msav（每個存檔位一個檔案）。經驗、技能點、理智、藥水和每個祝福的等級。請先關閉遊戲。
 
-save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Money, level, experience, skill points and the leases, bank offers and storage you unlocked. Close the game first.
-= AppData\LocalLow\Ancient Forge Studio\The Tenants\Save Files 中的 save0.sav（每個存檔位一個檔案）。金錢、等級、經驗、技能點，以及已解鎖的租約、銀行貸款和倉庫。請先關閉遊戲。
-
 save0.sav (one file per slot) from AppData\\LocalLow\\BOMBSERVICE\\Minoria\\saves. Money, level, experience, maximum health and the attack and defense figures. Items are kept as numbers and stay in the Tree. Close the game first.
 = AppData\LocalLow\BOMBSERVICE\Minoria\saves 中的 save0.sav（每個存檔位一個檔案）。金錢、等級、經驗、最大生命值以及攻擊和防禦數值。物品以編號儲存，留在「樹狀」中。請先關閉遊戲。
 
@@ -8196,9 +8361,6 @@ save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experien
 
 savedata.bin from AppData\\Roaming\\Yacht Club Games\\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown. Close the game first.
 = AppData\Roaming\Yacht Club Games\Shovel Knight 中的 savedata.bin。前十個存檔位的金幣、生命和魔力升級，以及 Showdown 寶石。請先關閉遊戲。
-
-sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points and the components and modules in stock. Close the game first.
-= Saved Games\Startup Company 中的 sg_<company>.json。現金、經驗、研究點數以及庫存中的所有元件和模組。請先關閉遊戲。
 
 slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair. Quills, T.W.I.T. Coins, butterflies and tonic ingredients. Close the game first.
 = AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair 中的 slot-patch-0.dat（1、2）。羽毛筆、T.W.I.T. Coins、蝴蝶和補劑原料。請先關閉遊戲。
@@ -9994,9 +10156,6 @@ Stamina drain rate
 
 Carried items
 = 攜帶的物品
-
-world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
-= %LOCALAPPDATA%\VoidTrain\Saved\SaveGames 下 SaveSlot 或 Autosave 資料夾中的 world.sav。可編輯研究點數、彈藥和背包中的物品。請先關閉遊戲。
 
 Maps completed
 = 已完成地圖
@@ -54384,9 +54543,6 @@ Shadow coins
 
 Game screen: gols and the counts of materials, food and ammo in the bag
 = 遊戲畫面：戈爾，以及背包中材料、食物和彈藥的數量
-
-A .save file. Gols and the counts of materials, food and ammo in the bag. Close the game first.
-= 一個 .save 檔案。戈爾，以及背包中材料、食物和彈藥的數量。請先關閉遊戲。
 
 Gols
 = 戈爾

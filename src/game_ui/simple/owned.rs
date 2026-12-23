@@ -25,6 +25,14 @@ pub(super) fn ids_of(v: Option<&Value>) -> Option<Vec<String>> {
     v?.as_array()?.iter().map(id_text).collect()
 }
 
+/// The ids worn: an array of them, or an object of slots each holding one id or an array.
+fn worn_ids(v: Option<&Value>) -> Vec<String> {
+    match v {
+        Some(Value::Object(slots)) => slots.values().flat_map(|s| id_text(s).map_or_else(|| worn_ids(Some(s)), |id| vec![id])).collect(),
+        v => ids_of(v).unwrap_or_default(),
+    }
+}
+
 /// The array with `id` added at the end (`on`) or every copy of it taken out; other entries
 /// keep their order.
 pub(super) fn toggled(arr: &[Value], id: &str, on: bool) -> Vec<Value> {
@@ -52,7 +60,7 @@ pub(super) fn rows(cx: &GameCtx, l: &List) -> Option<Vec<Row>> {
     let Shape::Ids { free, keep } = &l.shape else { return None };
     let path = resolve(cx.root, l.path);
     let owned = ids_of(cx.get(&path))?;
-    let worn: HashSet<String> = keep.iter().filter_map(|k| ids_of(cx.get(&resolve(cx.root, k)))).flatten().collect();
+    let worn: HashSet<String> = keep.iter().flat_map(|k| worn_ids(cx.get(&resolve(cx.root, k)))).collect();
     let growable = cx.tree.is_none() || cx.can_edit(&path);
     let name = |id: &str| l.names.iter().find(|(i, _)| *i == id).map(|(_, n)| n.to_string());
     let mut seen = HashSet::new();
@@ -160,6 +168,13 @@ mod tests {
         assert_eq!(toggled(&a, "Z9", false), a, "not owned: unchanged");
         assert_eq!(toggled(&[json!(97)], "3", true), vec![json!(97), json!(3)], "numbers stay numbers");
         assert_eq!(toggled(&[json!(97), json!(3)], "97", false), vec![json!(3)]);
+    }
+
+    #[test]
+    fn worn_ids_come_from_lists_and_slots() {
+        assert_eq!(worn_ids(Some(&json!(["A1", "A2"]))), ["A1", "A2"]);
+        assert_eq!(worn_ids(Some(&json!({"hat": "A1", "rings": ["A2", "A3"]}))), ["A1", "A2", "A3"]);
+        assert!(worn_ids(None).is_empty());
     }
 
     #[test]

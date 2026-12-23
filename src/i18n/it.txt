@@ -1,5 +1,182 @@
 # src/app.rs
 
+Bait unlocked
+= Esche sbloccate
+
+Best time (microseconds)
+= Tempo migliore (microsecondi)
+
+Book gifts
+= Regali: libri
+
+Buildings
+= Edifici
+
+Chef
+= Cuoco
+
+Clothes, looks and titles
+= Vestiti, aspetto e titoli
+
+Depot storage
+= Magazzino del deposito
+
+Employees at a desk
+= Dipendenti con scrivania
+
+Employees without a desk
+= Dipendenti senza scrivania
+
+Evil clown
+= Clown malvagio
+
+Medium cleaner
+= Addetto alle pulizie (livello medio)
+
+Medium handyman
+= Tuttofare (livello medio)
+
+Medium repairman
+= Riparatore (livello medio)
+
+Expert cleaner
+= Addetto alle pulizie (livello esperto)
+
+Expert handyman
+= Tuttofare (livello esperto)
+
+Expert repairman
+= Riparatore (livello esperto)
+
+Master cleaner
+= Addetto alle pulizie (livello maestro)
+
+Fake gift
+= Regalo finto
+
+Fire dancer
+= Danzatore del fuoco
+
+Food gifts
+= Regali: cibo
+
+Gift found
+= Regalo trovato
+
+Gifts and services for tenants
+= Regali e servizi per gli inquilini
+
+Heaven Rush open
+= Heaven Rush aperto
+
+Hell Rush open
+= Hell Rush aperto
+
+Helpers
+= Aiutanti
+
+Hired clown
+= Clown a noleggio
+
+Impoppable
+= Inscoppiabile
+
+Insight earned
+= Intuito ottenuto
+
+Level rushes
+= Level Rush
+
+Lures
+= Esche artificiali
+
+Make-up artist
+= Truccatore
+
+Manicure
+= Manicure per inquilini
+
+Map medals
+= Medaglie delle mappe
+
+Masseur
+= Massaggiatore
+
+Medal (0 none to 4 ace)
+= Medaglia (da 0 nessuna a 4 asso)
+
+More food gifts
+= Altri regali: cibo
+
+Movie gifts
+= Regali: film
+
+Open in the archive
+= Aperto nell'archivio
+
+Other gifts
+= Altri regali
+
+Plant gifts
+= Regali: piante
+
+Press gifts
+= Regali: riviste
+
+Reverse
+= Inverso
+
+Sabotage
+= Sabotaggio
+
+Side quests
+= Missioni secondarie
+
+Skunk
+= Puzzola
+
+Spiced cookies
+= Biscotti piccanti
+
+Still to buy
+= Da comprare
+
+Tenants
+= Inquilini
+
+Tough pals
+= Amici duri
+
+Train storage
+= Magazzino del treno
+
+Tuba player
+= Suonatore di tuba
+
+Video game gifts
+= Regali: videogiochi
+
+A .save file. Gols, the points to spend in each knowledge tree, friendships up to the edge of the next relationship, and the counts of materials, food and ammo in the bag. Close the game first.
+= Un file .save. Gol, punti da spendere in ogni albero della conoscenza, amicizie fino alla soglia della relazione successiva e quantità di materiali, cibo e munizioni nella borsa. Chiudi prima il gioco.
+
+PlayerProfile.sav from AppData\\Local\\hotwheels\\Saved\\SaveGames. Coins, gears, blind boxes and which tracks are open. Close the game first.
+= PlayerProfile.sav in AppData\\Local\\hotwheels\\Saved\\SaveGames. Monete, ingranaggi, scatole a sorpresa e piste aperte. Chiudi prima il gioco.
+
+Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings, the monkey lab and map medals. Close the game first.
+= Profile.save in Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Denaro scimmia, gettoni, grado, esperienza delle torri, agenti speciali, edifici speciali, laboratorio e medaglie delle mappe. Chiudi prima il gioco.
+
+save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Money, level, experience, skill points and the leases, helpers, gifts and sabotage you unlocked, with how each tenant feels. Close the game first.
+= save0.sav (un file per slot) in AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Denaro, livello, esperienza, punti abilità e i contratti, aiutanti, regali e sabotaggi sbloccati, con lo stato di ogni inquilino. Chiudi prima il gioco.
+
+savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character, the gifts you can give them, and the medals and gifts of every level. Close the game first.
+= savedata.dat in AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Intuito con ogni personaggio, i regali da dare loro e le medaglie e i regali di ogni livello. Chiudi prima il gioco.
+
+sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points, your employees, and the components and modules in stock. Close the game first.
+= sg_<company>.json in Saved Games\\Startup Company. Denaro, esperienza, punti ricerca, i tuoi dipendenti e i componenti e moduli in magazzino. Chiudi prima il gioco.
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\\VoidTrain\\Saved\\SaveGames. Research points, ammo, and the items in your backpack, on the train and at the depot. Close the game first.
+= world.sav in una cartella SaveSlot o Autosave sotto %LOCALAPPDATA%\\VoidTrain\\Saved\\SaveGames. Punti ricerca, munizioni e gli oggetti nello zaino, sul treno e al deposito. Chiudi prima il gioco.
+
 large — may take a while to open
 = grande: l'apertura potrebbe richiedere un po'
 
@@ -2067,9 +2244,6 @@ neoverse_data from Steam\\userdata\\<account>\\994220\\remote. NEO coins, and th
 player.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. The coins you spend on skins and accessories. Close the game first.
 = player.sav da %LOCALAPPDATA%\Override\Saved\SaveGames. Le monete da spendere in aspetti e accessori. Chiudi prima il gioco.
 
-savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character and the gifts you can give them. Close the game first.
-= savedata.dat da AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id>. Affinità con ogni personaggio e i regali che puoi dargli. Chiudi prima il gioco.
-
 savegame.sav from Documents\\SavedGames\\Bleed\\Bleed\\AllPlayers. Money, health and energy bars, and the turbo charger. Close the game first.
 = savegame.sav da Documents\SavedGames\Bleed\Bleed\AllPlayers. Denaro, barre di salute e di energia, e il turbocompressore. Chiudi prima il gioco.
 
@@ -2439,9 +2613,6 @@ PlayerProfile00.sav from AppData\\Local\\Daedalic Entertainment GmbH\\Caravan. M
 
 PlayerSaveFile_1.json (one file per slot) from AppData\\LocalLow\\Eat Pant Games\\Teeto. Points, acts, costumes and the finds in every level. Close the game first.
 = PlayerSaveFile_1.json (un file per slot) da AppData\LocalLow\Eat Pant Games\Teeto. Punti, atti, costumi e ritrovamenti di ogni livello. Chiudi prima il gioco.
-
-Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab. Close the game first.
-= Profile.save da Steam\userdata\<account>\306020\local\Data\Docs. Soldi scimmia, gettoni, grado, esperienza torri, agenti speciali, edifici speciali e laboratorio. Chiudi prima il gioco.
 
 Rank experience
 = Esperienza grado
@@ -6434,9 +6605,6 @@ Parts repaired
 Pets waiting for a home
 = Animali in attesa di una casa
 
-PlayerProfile.sav from AppData\\Local\\hotwheels\\Saved\\SaveGames. Coins, gears and blind boxes. Close the game first.
-= PlayerProfile.sav da AppData\Local\hotwheels\Saved\SaveGames. Monete, ingranaggi e scatole a sorpresa. Chiudi prima il gioco.
-
 PlayerProfile.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Historic mode money and races won. Close the game first.
 = PlayerProfile.sav da AppData\Local\motogp20\Saved\SaveGames. Denaro e gare vinte della modalità storica. Chiudi prima il gioco.
 
@@ -8185,9 +8353,6 @@ persistencesaveslot from Steam\\userdata\\<account>\\1140100\\remote. FAB chips,
 profile0.msav (one file per slot) from AppData\\Local\\Morbid\\savegame. Experience, skill points, sanity, potions and the level of every blessing. Close the game first.
 = profile0.msav (un file per slot) da AppData\Local\Morbid\savegame. Esperienza, punti abilità, sanità mentale, pozioni e livello di ogni benedizione. Chiudi prima il gioco.
 
-save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Money, level, experience, skill points and the leases, bank offers and storage you unlocked. Close the game first.
-= save0.sav (un file per slot) da AppData\LocalLow\Ancient Forge Studio\The Tenants\Save Files. Denaro, livello, esperienza, punti abilità e contratti, offerte della banca e magazzini sbloccati. Chiudi prima il gioco.
-
 save0.sav (one file per slot) from AppData\\LocalLow\\BOMBSERVICE\\Minoria\\saves. Money, level, experience, maximum health and the attack and defense figures. Items are kept as numbers and stay in the Tree. Close the game first.
 = save0.sav (un file per slot) da AppData\LocalLow\BOMBSERVICE\Minoria\saves. Denaro, livello, esperienza, salute massima e valori di attacco e difesa. Gli oggetti sono salvati come numeri e restano nell'Albero. Chiudi prima il gioco.
 
@@ -8196,9 +8361,6 @@ save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experien
 
 savedata.bin from AppData\\Roaming\\Yacht Club Games\\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown. Close the game first.
 = savedata.bin da AppData\Roaming\Yacht Club Games\Shovel Knight. Oro e potenziamenti di salute e magia dei primi dieci slot, più le gemme di Showdown. Chiudi prima il gioco.
-
-sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points and the components and modules in stock. Close the game first.
-= sg_<company>.json da Saved Games\Startup Company. Denaro, esperienza, punti ricerca e tutti i componenti e moduli in magazzino. Chiudi prima il gioco.
 
 slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair. Quills, T.W.I.T. Coins, butterflies and tonic ingredients. Close the game first.
 = slot-patch-0.dat (1, 2) da AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair. Penne, T.W.I.T. Coins, farfalle e ingredienti per tonici. Chiudi prima il gioco.
@@ -9994,9 +10156,6 @@ Stamina drain rate
 
 Carried items
 = Oggetti trasportati
-
-world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
-= world.sav in una cartella SaveSlot o Autosave sotto %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Punti ricerca, munizioni e gli oggetti nello zaino. Chiudi prima il gioco.
 
 Maps completed
 = Mappe completate
@@ -54430,9 +54589,6 @@ Shadow coins
 
 Game screen: gols and the counts of materials, food and ammo in the bag
 = Schermata di gioco: gol e quantità di materiali, cibo e munizioni nella borsa
-
-A .save file. Gols and the counts of materials, food and ammo in the bag. Close the game first.
-= Un file .save. Gol e quantità di materiali, cibo e munizioni nella borsa. Chiudi prima il gioco.
 
 Gols
 = Gol
