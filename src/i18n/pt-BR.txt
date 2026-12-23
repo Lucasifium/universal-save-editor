@@ -58976,3 +58976,78 @@ A .sav file from the game folder of Civilization II, with or without its expansi
 
 Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time
 = Tela do jogo: o ouro e a pesquisa de cada civilização, a comida, os escudos e as melhorias das suas cidades, e o status de veterano, o dano e o movimento das suas unidades. Da primeira versão ao Test of Time
+
+Taxes
+= Impostos
+
+Stockpile
+= Depósito
+
+Armoury
+= Arsenal
+
+Hops
+= Lúpulo
+
+Pitch
+= Piche
+
+Flour
+= Farinha
+
+Pikes
+= Piques
+
+Leather armor
+= Armaduras de couro
+
+Metal armor
+= Armaduras de metal
+
+A .sav file from Documents\\Stronghold\\Saves. Gold, popularity, taxes and rations of every castle, and the goods it stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Um arquivo .sav de Documents\Stronghold\Saves. O ouro, a popularidade, os impostos e as rações de cada castelo, e os bens que ele guarda. É preciso construir um depósito, celeiro ou arsenal antes de colocar bens. Feche o jogo primeiro.
+
+Game screen: gold, popularity, taxes and rations of every castle, and the goods in its stockpile, granary and armoury
+= Tela do jogo: o ouro, a popularidade, os impostos e as rações de cada castelo, e os bens do depósito, do celeiro e do arsenal
+
+A .sav file from Documents\\Stronghold Crusader\\Saves, or SavesExtreme for Crusader Extreme. Gold, popularity, taxes and rations of every lord, and the goods each one stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Um arquivo .sav de Documents\Stronghold Crusader\Saves, ou SavesExtreme no Crusader Extreme. O ouro, a popularidade, os impostos e as rações de cada lorde, e os bens que ele guarda. É preciso construir um depósito, celeiro ou arsenal antes de colocar bens. Feche o jogo primeiro.
+
+Game screen: gold, popularity, taxes and rations of every lord, and the goods in each stockpile, granary and armoury. Crusader Extreme too
+= Tela do jogo: o ouro, a popularidade, os impostos e as rações de cada lorde, e os bens de cada depósito, celeiro e arsenal. Crusader Extreme também
+
+Agencies
+= Agências
+
+Notoriety
+= Notoriedade
+
+Heat level
+= Nível de atenção
+
+Super agent defeated
+= Superagente derrotado
+
+Henchmen
+= Capangas
+
+Minions
+= Lacaios
+
+Attention
+= Atenção
+
+Evil genius
+= Gênio do mal
+
+Special abilities
+= Habilidades especiais
+
+Alert
+= Alerta
+
+A .lay file from DynamicResources\\Layouts in the game's folder. Money goes as high as the strongrooms can hold: another stack of gold makes room for 400,000. Health, loyalty and the rest go up to each minion type's own maximum. Close the game first.
+= Um arquivo .lay de DynamicResources\Layouts, na pasta do jogo. O dinheiro vai até onde couber nas caixas-fortes: cada pilha de ouro a mais abre espaço para 400.000. Saúde, lealdade e os outros valores vão até o máximo de cada tipo de lacaio. Feche o jogo primeiro.
+
+Game screen: money, every agency's heat and notoriety, henchmen with their lives and special abilities, and each minion's health, loyalty, smarts, attention and endurance
+= Tela do jogo: dinheiro, atenção e notoriedade em cada agência, capangas com vidas e habilidades especiais, e saúde, lealdade, esperteza, atenção e resistência de cada lacaio

@@ -58959,3 +58959,78 @@ A .sav file from the game folder of Civilization II, with or without its expansi
 
 Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time
 = 遊戲畫面：各文明的金幣和研究，你的城市的食物、盾牌和建築，以及單位的老兵狀態、傷害和移動力。從最初版本到 Test of Time
+
+Taxes
+= 稅收
+
+Stockpile
+= 倉庫
+
+Armoury
+= 軍械庫
+
+Hops
+= 啤酒花
+
+Pitch
+= 瀝青
+
+Flour
+= 麵粉
+
+Pikes
+= 長矛
+
+Leather armor
+= 皮甲
+
+Metal armor
+= 金屬盔甲
+
+A .sav file from Documents\\Stronghold\\Saves. Gold, popularity, taxes and rations of every castle, and the goods it stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Documents\Stronghold\Saves 中的 .sav 檔案。每座城堡的金幣、民望、稅收和口糧，以及儲存的貨物。需要先建好倉庫、糧倉或軍械庫才能放入貨物。請先關閉遊戲。
+
+Game screen: gold, popularity, taxes and rations of every castle, and the goods in its stockpile, granary and armoury
+= 遊戲畫面：每座城堡的金幣、民望、稅收和口糧，以及倉庫、糧倉和軍械庫中的貨物
+
+A .sav file from Documents\\Stronghold Crusader\\Saves, or SavesExtreme for Crusader Extreme. Gold, popularity, taxes and rations of every lord, and the goods each one stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Documents\Stronghold Crusader\Saves 中的 .sav 檔案，Crusader Extreme 則在 SavesExtreme 中。每位領主的金幣、民望、稅收和口糧，以及儲存的貨物。需要先建好倉庫、糧倉或軍械庫才能放入貨物。請先關閉遊戲。
+
+Game screen: gold, popularity, taxes and rations of every lord, and the goods in each stockpile, granary and armoury. Crusader Extreme too
+= 遊戲畫面：每位領主的金幣、民望、稅收和口糧，以及倉庫、糧倉和軍械庫中的貨物。也支援 Crusader Extreme
+
+Agencies
+= 機構
+
+Notoriety
+= 惡名
+
+Heat level
+= 關注度
+
+Super agent defeated
+= 超級特工已擊敗
+
+Henchmen
+= 親信
+
+Minions
+= 手下
+
+Attention
+= 注意力
+
+Evil genius
+= 邪惡天才
+
+Special abilities
+= 特殊能力
+
+Alert
+= 警報
+
+A .lay file from DynamicResources\\Layouts in the game's folder. Money goes as high as the strongrooms can hold: another stack of gold makes room for 400,000. Health, loyalty and the rest go up to each minion type's own maximum. Close the game first.
+= 遊戲資料夾中 DynamicResources\Layouts 裡的 .lay 檔案。金錢上限取決於金庫能裝多少：每多一堆黃金，就多出 400,000 的空間。生命值、忠誠度等最高可到各類手下自身的上限。請先關閉遊戲。
+
+Game screen: money, every agency's heat and notoriety, henchmen with their lives and special abilities, and each minion's health, loyalty, smarts, attention and endurance
+= 遊戲畫面：金錢、各機構的關注度與惡名、親信的生命數和特殊能力，以及每名手下的生命值、忠誠度、智慧、注意力和耐力

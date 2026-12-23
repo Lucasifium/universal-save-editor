@@ -58965,3 +58965,78 @@ A .sav file from the game folder of Civilization II, with or without its expansi
 
 Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time
 = Ekran gry: złoto i badania każdej cywilizacji, żywność, tarcze i ulepszenia twoich miast oraz status weterana, obrażenia i ruch twoich jednostek. Od pierwszego wydania do Test of Time
+
+Taxes
+= Podatki
+
+Stockpile
+= Skład
+
+Armoury
+= Zbrojownia
+
+Hops
+= Chmiel
+
+Pitch
+= Smoła
+
+Flour
+= Mąka
+
+Pikes
+= Piki
+
+Leather armor
+= Skórzane zbroje
+
+Metal armor
+= Metalowe zbroje
+
+A .sav file from Documents\\Stronghold\\Saves. Gold, popularity, taxes and rations of every castle, and the goods it stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Plik .sav z Documents\Stronghold\Saves. Złoto, popularność, podatki i racje każdego zamku oraz towary, które przechowuje. Aby dodać towary, trzeba najpierw zbudować skład, spichlerz lub zbrojownię. Najpierw zamknij grę.
+
+Game screen: gold, popularity, taxes and rations of every castle, and the goods in its stockpile, granary and armoury
+= Ekran gry: złoto, popularność, podatki i racje każdego zamku oraz towary w jego składzie, spichlerzu i zbrojowni
+
+A .sav file from Documents\\Stronghold Crusader\\Saves, or SavesExtreme for Crusader Extreme. Gold, popularity, taxes and rations of every lord, and the goods each one stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Plik .sav z Documents\Stronghold Crusader\Saves albo SavesExtreme w przypadku Crusader Extreme. Złoto, popularność, podatki i racje każdego władcy oraz towary, które przechowuje. Aby dodać towary, trzeba najpierw zbudować skład, spichlerz lub zbrojownię. Najpierw zamknij grę.
+
+Game screen: gold, popularity, taxes and rations of every lord, and the goods in each stockpile, granary and armoury. Crusader Extreme too
+= Ekran gry: złoto, popularność, podatki i racje każdego władcy oraz towary w składach, spichlerzach i zbrojowniach. Także Crusader Extreme
+
+Agencies
+= Agencje
+
+Notoriety
+= Zła sława
+
+Heat level
+= Poziom zainteresowania
+
+Super agent defeated
+= Superagent pokonany
+
+Henchmen
+= Poplecznicy
+
+Minions
+= Sługusy
+
+Attention
+= Uwaga
+
+Evil genius
+= Geniusz zła
+
+Special abilities
+= Zdolności specjalne
+
+Alert
+= Alarm
+
+A .lay file from DynamicResources\\Layouts in the game's folder. Money goes as high as the strongrooms can hold: another stack of gold makes room for 400,000. Health, loyalty and the rest go up to each minion type's own maximum. Close the game first.
+= Plik .lay z DynamicResources\Layouts w folderze gry. Pieniędzy może być tyle, ile zmieszczą skarbce: każdy kolejny stos złota daje miejsce na 400 000. Zdrowie, lojalność i pozostałe wartości sięgają maksimum danego typu sługusa. Najpierw zamknij grę.
+
+Game screen: money, every agency's heat and notoriety, henchmen with their lives and special abilities, and each minion's health, loyalty, smarts, attention and endurance
+= Ekran gry: pieniądze, zainteresowanie i zła sława u każdej agencji, poplecznicy z życiami i zdolnościami specjalnymi oraz zdrowie, lojalność, spryt, uwaga i wytrzymałość każdego sługusa

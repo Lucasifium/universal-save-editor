@@ -626,11 +626,11 @@ impl Choices {
 /// `name`, or `name (2)` and so on when an earlier one has it, so that no two share a path.
 pub fn unique(seen: &mut Vec<String>, name: &str) -> String {
     let mut own = name.to_string();
-    let number = |s: &String| if s == name { Some(1) } else { s.strip_prefix(name)?.strip_prefix(" (")?.strip_suffix(')')?.parse::<u32>().ok() };
+    let number = |s: &String| if s == name { Some(1u64) } else { s.strip_prefix(name)?.strip_prefix(" (")?.strip_suffix(')')?.parse::<u32>().ok().map(u64::from) };
     // Go on from the last one of this name: a long list can hold thousands of them.
     let mut n = if seen.contains(&own) { seen.iter().rev().find_map(number).unwrap_or(1) } else { 1 };
     while seen.contains(&own) {
-        n = n.saturating_add(1);
+        n += 1;
         own = format!("{name} ({n})");
     }
     seen.push(own.clone());

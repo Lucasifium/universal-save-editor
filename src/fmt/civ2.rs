@@ -172,7 +172,7 @@ mod tests {
 
     /// Two civilizations, a map of 8 by 4, two units and a city.
     fn sample(release: u8) -> Vec<u8> {
-        let mut d = vec![0u8; 40_000];
+        let mut d = vec![0u8; 45_000];
         d[..11].copy_from_slice(&[b"CIVILIZE\0\x1A".as_slice(), &[release]].concat());
         let l = layout(&d).unwrap();
         let mut put = |at: usize, v: &[u8]| d[at..at + v.len()].copy_from_slice(v);

@@ -58972,3 +58972,78 @@ A .sav file from the game folder of Civilization II, with or without its expansi
 
 Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time
 = ゲーム画面：各文明の資金と研究、自分の都市の食料・シールド・改善、ユニットのベテラン状態・ダメージ・移動力。初版から Test of Time まで
+
+Taxes
+= 税金
+
+Stockpile
+= 貯蔵所
+
+Armoury
+= 武器庫
+
+Hops
+= ホップ
+
+Pitch
+= ピッチ
+
+Flour
+= 小麦粉
+
+Pikes
+= パイク
+
+Leather armor
+= 革の鎧
+
+Metal armor
+= 金属の鎧
+
+A .sav file from Documents\\Stronghold\\Saves. Gold, popularity, taxes and rations of every castle, and the goods it stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Documents\Stronghold\Saves にある .sav ファイル。各城の金、人気、税金、配給と、蓄えている物資。物資を入れるには、先に貯蔵所、穀物庫、武器庫が建っている必要があります。先にゲームを終了してください。
+
+Game screen: gold, popularity, taxes and rations of every castle, and the goods in its stockpile, granary and armoury
+= ゲーム画面：各城の金、人気、税金、配給と、貯蔵所・穀物庫・武器庫の物資
+
+A .sav file from Documents\\Stronghold Crusader\\Saves, or SavesExtreme for Crusader Extreme. Gold, popularity, taxes and rations of every lord, and the goods each one stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Documents\Stronghold Crusader\Saves にある .sav ファイル（Crusader Extreme は SavesExtreme）。各領主の金、人気、税金、配給と、蓄えている物資。物資を入れるには、先に貯蔵所、穀物庫、武器庫が建っている必要があります。先にゲームを終了してください。
+
+Game screen: gold, popularity, taxes and rations of every lord, and the goods in each stockpile, granary and armoury. Crusader Extreme too
+= ゲーム画面：各領主の金、人気、税金、配給と、貯蔵所・穀物庫・武器庫の物資。Crusader Extreme にも対応
+
+Agencies
+= 機関
+
+Notoriety
+= 悪名
+
+Heat level
+= 警戒度
+
+Super agent defeated
+= スーパーエージェント撃破
+
+Henchmen
+= 側近
+
+Minions
+= 手下
+
+Attention
+= 注意力
+
+Evil genius
+= 悪の天才
+
+Special abilities
+= 特殊能力
+
+Alert
+= 警報
+
+A .lay file from DynamicResources\\Layouts in the game's folder. Money goes as high as the strongrooms can hold: another stack of gold makes room for 400,000. Health, loyalty and the rest go up to each minion type's own maximum. Close the game first.
+= ゲームフォルダーの DynamicResources\Layouts にある .lay ファイル。お金は金庫室に入る分まで増やせます。金の山がもう一つあれば 400,000 分の空きができます。体力や忠誠心などは、手下の種類ごとの最大値まで上げられます。先にゲームを終了してください。
+
+Game screen: money, every agency's heat and notoriety, henchmen with their lives and special abilities, and each minion's health, loyalty, smarts, attention and endurance
+= ゲーム画面：お金、各機関の警戒度と悪名、側近の残機と特殊能力、手下全員の体力・忠誠心・知力・注意力・スタミナ

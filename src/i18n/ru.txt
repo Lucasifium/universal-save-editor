@@ -58962,3 +58962,78 @@ A .sav file from the game folder of Civilization II, with or without its expansi
 
 Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time
 = Экран игры: золото и исследования всех цивилизаций, еда, щиты и улучшения ваших городов, а также статус ветерана, урон и ход ваших юнитов. От первого выпуска до Test of Time
+
+Taxes
+= Налоги
+
+Stockpile
+= Склад
+
+Armoury
+= Оружейная
+
+Hops
+= Хмель
+
+Pitch
+= Смола
+
+Flour
+= Мука
+
+Pikes
+= Пики
+
+Leather armor
+= Кожаные доспехи
+
+Metal armor
+= Металлические доспехи
+
+A .sav file from Documents\\Stronghold\\Saves. Gold, popularity, taxes and rations of every castle, and the goods it stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Файл .sav из Documents\Stronghold\Saves. Золото, популярность, налоги и рационы каждого замка, а также его запасы. Чтобы добавить товары, сначала нужно построить склад, амбар или оружейную. Сначала закройте игру.
+
+Game screen: gold, popularity, taxes and rations of every castle, and the goods in its stockpile, granary and armoury
+= Экран игры: золото, популярность, налоги и рационы каждого замка, товары на складе, в амбаре и оружейной
+
+A .sav file from Documents\\Stronghold Crusader\\Saves, or SavesExtreme for Crusader Extreme. Gold, popularity, taxes and rations of every lord, and the goods each one stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Файл .sav из Documents\Stronghold Crusader\Saves или SavesExtreme для Crusader Extreme. Золото, популярность, налоги и рационы каждого лорда, а также его запасы. Чтобы добавить товары, сначала нужно построить склад, амбар или оружейную. Сначала закройте игру.
+
+Game screen: gold, popularity, taxes and rations of every lord, and the goods in each stockpile, granary and armoury. Crusader Extreme too
+= Экран игры: золото, популярность, налоги и рационы каждого лорда, товары на складах, в амбарах и оружейных. Также Crusader Extreme
+
+Agencies
+= Агентства
+
+Notoriety
+= Дурная слава
+
+Heat level
+= Уровень внимания
+
+Super agent defeated
+= Суперагент побеждён
+
+Henchmen
+= Подручные
+
+Minions
+= Приспешники
+
+Attention
+= Внимание
+
+Evil genius
+= Злой гений
+
+Special abilities
+= Особые способности
+
+Alert
+= Тревога
+
+A .lay file from DynamicResources\\Layouts in the game's folder. Money goes as high as the strongrooms can hold: another stack of gold makes room for 400,000. Health, loyalty and the rest go up to each minion type's own maximum. Close the game first.
+= Файл .lay из DynamicResources\Layouts в папке игры. Денег может быть столько, сколько вмещают хранилища: каждая новая груда золота даёт место ещё для 400 000. Здоровье, преданность и остальное растут до максимума своего типа приспешников. Сначала закройте игру.
+
+Game screen: money, every agency's heat and notoriety, henchmen with their lives and special abilities, and each minion's health, loyalty, smarts, attention and endurance
+= Экран игры: деньги, внимание и дурная слава у каждого агентства, подручные с жизнями и особыми способностями, а также здоровье, преданность, смекалка, внимание и выносливость каждого приспешника

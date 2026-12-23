@@ -22,6 +22,7 @@ pub mod nostalgaia;
 pub mod albion;
 pub mod daggerfall;
 pub mod darklands;
+pub mod evil_genius;
 pub mod eye_of_the_beholder;
 pub mod master_of_orion;
 pub mod might_magic12;
@@ -369,6 +370,7 @@ pub mod heroes2;
 pub mod heroes3;
 pub mod pharaoh;
 pub mod zeus;
+pub mod stronghold;
 pub mod emperor;
 pub mod civ2;
 pub mod civ3;
@@ -850,7 +852,7 @@ use crate::tree::TreeDoc;
 type Format = (fn(&[u8]) -> bool, fn(&[u8]) -> Result<TreeDoc, String>);
 
 /// Strategy games, space sims and role-playing games of the nineties and after.
-const CLASSICS: [Format; 28] = [
+const CLASSICS: [Format; 30] = [
     (albion::looks, albion::parse),
     (arena::looks, arena::parse),
     (civ2::looks, civ2::parse),
@@ -861,6 +863,7 @@ const CLASSICS: [Format; 28] = [
     (diablo::looks, diablo::parse),
     (emperor::looks, emperor::parse),
     (ev_nova::looks, ev_nova::parse),
+    (evil_genius::looks, evil_genius::parse),
     (eye_of_the_beholder::looks, eye_of_the_beholder::parse),
     (heroes2::looks, heroes2::parse),
     (imperialism2::looks, imperialism2::parse),
@@ -872,6 +875,7 @@ const CLASSICS: [Format; 28] = [
     (pharaoh::looks, pharaoh::parse),
     (robin_hood::looks, robin_hood::parse),
     (simcity2000::looks, simcity2000::parse),
+    (stronghold::looks, stronghold::parse),
     (tie_fighter::looks, tie_fighter::parse),
     (ultima123::looks, ultima123::parse),
     (ultima4::looks, ultima4::parse),

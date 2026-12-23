@@ -76,6 +76,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Tutankhamun (Pharaoh save blocks and the places of the city values)](https://github.com/dalerank/tutankhamun) | Tutankhamun authors | MIT |
 | [eZeus (Zeus and Poseidon goods and building numbers; format notes only, no code copied)](https://github.com/MaurycyLiebner/eZeus) | eZeus contributors | GPL-3.0 |
 | [Civ2-clone (Civilization II save layout)](https://github.com/axx0/Civ2-clone) | axx0 and Civ2-clone contributors | GPL-3.0 |
+| [sourcehold-maps (Stronghold file sections and goods)](https://github.com/sourcehold/sourcehold-maps) | sourcehold contributors | GPL-3.0 |
+| [stronghold-crusader-de-map-format (Stronghold player and building fields; facts only)](https://github.com/giulianowurster/stronghold-crusader-de-map-format) | Giuliano Wurster | No licence; facts only |
 | [OpenCiv3 (Civilization III save sections and the places of their values)](https://github.com/C7-Game/OpenCiv3) | OpenCiv3 contributors | MIT |
 | [c3sat (Civilization III save notes)](https://github.com/JimOfLeisure/c3sat) | Jim Nelson | MIT |
 | [DevilutionX (Diablo character record layout and save encoding; format notes only, no code copied)](https://github.com/diasurgical/DevilutionX) | DevilutionX contributors | Sustainable Use License |

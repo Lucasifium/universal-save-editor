@@ -58971,3 +58971,78 @@ A .sav file from the game folder of Civilization II, with or without its expansi
 
 Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time
 = Oyun ekranı: her uygarlığın altını ve araştırması, şehirlerinin yiyeceği, kalkanları ve geliştirmeleri, birliklerinin kıdemi, hasarı ve hareketi. İlk sürümden Test of Time'a kadar
+
+Taxes
+= Vergiler
+
+Stockpile
+= Stok alanı
+
+Armoury
+= Cephanelik
+
+Hops
+= Şerbetçiotu
+
+Pitch
+= Zift
+
+Flour
+= Un
+
+Pikes
+= Kargılar
+
+Leather armor
+= Deri zırh
+
+Metal armor
+= Metal zırh
+
+A .sav file from Documents\\Stronghold\\Saves. Gold, popularity, taxes and rations of every castle, and the goods it stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Documents\Stronghold\Saves klasöründeki bir .sav dosyası. Her kalenin altını, popülerliği, vergileri, erzakı ve sakladığı mallar. Mal eklemek için önce stok alanı, tahıl ambarı veya cephanelik kurulmuş olmalı. Önce oyunu kapat.
+
+Game screen: gold, popularity, taxes and rations of every castle, and the goods in its stockpile, granary and armoury
+= Oyun ekranı: her kalenin altını, popülerliği, vergileri ve erzakı ile stok alanı, tahıl ambarı ve cephanelikteki mallar
+
+A .sav file from Documents\\Stronghold Crusader\\Saves, or SavesExtreme for Crusader Extreme. Gold, popularity, taxes and rations of every lord, and the goods each one stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Documents\Stronghold Crusader\Saves klasöründeki bir .sav dosyası; Crusader Extreme için SavesExtreme. Her lordun altını, popülerliği, vergileri, erzakı ve sakladığı mallar. Mal eklemek için önce stok alanı, tahıl ambarı veya cephanelik kurulmuş olmalı. Önce oyunu kapat.
+
+Game screen: gold, popularity, taxes and rations of every lord, and the goods in each stockpile, granary and armoury. Crusader Extreme too
+= Oyun ekranı: her lordun altını, popülerliği, vergileri ve erzakı ile stok alanı, tahıl ambarı ve cephanelikteki mallar. Crusader Extreme de dahil
+
+Agencies
+= Teşkilatlar
+
+Notoriety
+= Kötü şöhret
+
+Heat level
+= Dikkat düzeyi
+
+Super agent defeated
+= Süper ajan yenildi
+
+Henchmen
+= Sağ kollar
+
+Minions
+= Uşaklar
+
+Attention
+= Dikkat
+
+Evil genius
+= Şeytani deha
+
+Special abilities
+= Özel yetenekler
+
+Alert
+= Alarm
+
+A .lay file from DynamicResources\\Layouts in the game's folder. Money goes as high as the strongrooms can hold: another stack of gold makes room for 400,000. Health, loyalty and the rest go up to each minion type's own maximum. Close the game first.
+= Oyun klasöründeki DynamicResources\Layouts içinden bir .lay dosyası. Para, kasa odalarının alabildiği kadar artar: eklenen her altın yığını 400.000 için yer açar. Sağlık, sadakat ve diğerleri her uşak türünün kendi üst sınırına kadar çıkar. Önce oyunu kapatın.
+
+Game screen: money, every agency's heat and notoriety, henchmen with their lives and special abilities, and each minion's health, loyalty, smarts, attention and endurance
+= Oyun ekranı: para, her teşkilatın dikkati ve kötü şöhret, canları ve özel yetenekleriyle sağ kollar ve her uşağın sağlığı, sadakati, zekâsı, dikkati ve dayanıklılığı
