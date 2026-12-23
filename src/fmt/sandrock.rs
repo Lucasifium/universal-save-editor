@@ -1,9 +1,11 @@
 //! My Time at Sandrock saves (`.save`): the file's length, then named modules with a size each.
-//! `Player` holds the bag, one record per slot, with the money right
-//! after it. `ProficiencyModule` holds the four knowledge trees, `SocialModule` the friendships. No checksum. Counts are changed where they stand.
+//! `Player` holds the bag, one record per slot, with the money right after it.
+//! `ProficiencyModule` holds the four knowledge trees, `SocialModule` the friendships.
+//! No checksum. Counts are changed where they stand.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
+use serde_json::Value;
 use std::collections::HashMap;
 use std::ops::Range;
 
@@ -199,12 +201,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         .collect();
     let mut b = Builder::new(d);
     b.ranged(&["Builder", "Gols"], money, Kind::I32, 0, 9_999_999);
+    let mut levels = Levels(vec![]);
     for t in knowledge(d).unwrap_or_default() {
         b.info(&["Knowledge", t.name, "Level"], t.level.1);
         let points = ["Knowledge", t.name, "Points to spend"];
         b.ranged(&points, t.free.0, Kind::I32, 0, i64::from(t.most - t.spent));
         b.mirror_less(&points, t.level.0, -i64::from(t.spent));
-        b.moves(&points);
+        levels.0.push((format!("/Knowledge/{}/Points to spend", t.name), format!("/Knowledge/{}/Level", t.name), t.spent.into()));
     }
     for (name, bond, at, (least, most)) in friends(d).unwrap_or_default() {
         b.info(&["Friendships", name, "Relationship"], bond);
@@ -226,7 +229,24 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let shown = if n == 1 { name.to_string() } else { format!("{name} ({n})") };
         b.ranged(&[group, &shown], at, Kind::I32, 1, 999);
     }
-    Ok(b.finish(KIND, Checksum::None))
+    let mut doc = b.finish(KIND, Checksum::None);
+    doc.rule(std::sync::Arc::new(levels));
+    Ok(doc)
+}
+
+/// A knowledge tree's level is its points to spend and those already spent: the pointers of
+/// the points and the level, and the points spent.
+#[derive(Debug)]
+struct Levels(Vec<(String, String, i64)>);
+
+impl crate::tree::Rules for Levels {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        let Some((points, level, spent)) = self.0.iter().find(|(p, ..)| p == ptr) else { return vec![] };
+        view.pointer(points).and_then(Value::as_i64).map(|n| (level.clone(), (n + spent).into())).into_iter().collect()
+    }
+    fn check(&self, _ptr: &str, _v: &Value, _view: &Value) -> Result<(), String> {
+        Ok(())
+    }
 }
 
 #[cfg(test)]
@@ -303,6 +323,7 @@ mod tests {
         assert!(doc.set("/Knowledge/Gathering/Points to spend", 4.into()).is_err());
         doc.set("/Knowledge/Gathering/Points to spend", 3.into()).unwrap();
         doc.set("/Knowledge/Combat/Points to spend", 1.into()).unwrap();
+        assert_eq!(doc.view["Knowledge"]["Gathering"]["Level"], 5);
         let again = parse(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(again.view["Knowledge"]["Gathering"], serde_json::json!({"Level": 5, "Points to spend": 3}));
         assert_eq!(again.view["Knowledge"]["Combat"]["Level"], 2);

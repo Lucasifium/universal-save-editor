@@ -28,17 +28,28 @@ const MOST_ITEMS: i64 = 9_999;
 /// Ore and gold.
 const MOST_MONEY: i64 = 999_999;
 
-/// Skills by their number in the list of talents.
-const SKILLS: [(&str, usize); 8] = [
-    (tx("One-handed"), 1),
-    (tx("Two-handed"), 2),
-    (tx("Bow"), 3),
-    (tx("Crossbow"), 4),
-    (tx("Lockpicking"), 5),
-    (tx("Pickpocketing"), 6),
-    (tx("Sneaking"), 8),
-    (tx("Acrobatics"), 11),
+/// The four weapon skills come first in the list of talents.
+const WEAPONS: [&str; 4] = [tx("One-handed"), tx("Two-handed"), tx("Bow"), tx("Crossbow")];
+/// Skills by their number in the list of talents, in Gothic and in Gothic II.
+const SKILLS: [&[(&str, usize)]; 2] = [
+    &[(tx("Lockpicking"), 5), (tx("Pickpocketing"), 6), (tx("Sneaking"), 8), (tx("Acrobatics"), 11)],
+    &[
+        (tx("Lockpicking"), 5),
+        (tx("Pickpocketing"), 12),
+        (tx("Sneaking"), 8),
+        (tx("Acrobatics"), 11),
+        (tx("Smithing"), 13),
+        (tx("Runes"), 14),
+        (tx("Alchemy"), 15),
+        (tx("Trophies"), 16),
+    ],
 ];
+/// The highest circle of magic. The talent isn't in the save before the first one is learned.
+const CIRCLES: i64 = 6;
+const CIRCLE: usize = 7;
+/// In Gothic a skill keeps the chance that it goes wrong, and starts at this.
+const CLUMSY: i64 = 90;
+const RISKS: [(&str, usize); 2] = [(tx("Lockpick breaks (%)"), 5), (tx("Caught pickpocketing (%)"), 6)];
 const ITEMS: [(&str, &str); 10] = [
     ("ITMINUGGET", tx("Ore")),
     ("ITMI_GOLD", tx("Gold")),
@@ -79,8 +90,10 @@ struct Hero {
     kind: usize,
     /// Level, experience, experience for the next level, learning points.
     level: usize,
+    /// The percentage and the level of each talent.
     talents: Vec<Option<(usize, usize)>>,
-    /// Health, mana (each with its highest value), strength and dexterity.
+    /// Health, mana (each with its highest value), strength, dexterity and two more. In Gothic II
+    /// the chances to hit follow, one for each weapon skill.
     values: usize,
     /// The lines of the inventory.
     pages: Vec<std::ops::Range<usize>>,
@@ -99,7 +112,7 @@ fn hero(d: &[u8]) -> Option<Hero> {
     let mut talents = vec![];
     for _ in 0..TALENTS[kind] {
         let size = u32_at(d, at).filter(|n| (14..=64).contains(n))?;
-        talents.push((size == 36).then_some((at + 24, at + 32)));
+        talents.push((size == 36).then_some((at + 28, at + 32)));
         at += size;
     }
     let values = at + 15;
@@ -214,8 +227,27 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Hero", "Maximum mana"], v + 12, Kind::I32, now(v + 8), taught.max(now(v + 12)));
     b.ranged(&["Hero", "Strength"], v + 16, Kind::I32, 1, taught.max(now(v + 16)));
     b.ranged(&["Hero", "Dexterity"], v + 20, Kind::I32, 1, taught.max(now(v + 20)));
-    for (name, i) in SKILLS {
-        b.info(&["Skills", name], h.talents[i].map_or(0, |(_, skill)| now(skill)));
+    for (i, name) in WEAPONS.iter().enumerate() {
+        let talent = h.talents[i + 1];
+        b.info(&["Skills", name], talent.map_or(0, |(_, level)| now(level)));
+        if h.kind == 1 {
+            b.ranged(&["Weapon skills", name], v + 32 + i * 4, Kind::I32, 0, 100);
+        } else if let Some((chance, _)) = talent {
+            b.ranged(&["Critical hit chance", name], chance, Kind::I32, 0, 100);
+        }
+    }
+    for (name, i) in SKILLS[h.kind] {
+        b.info(&["Skills", name], h.talents[*i].map_or(0, |(_, level)| now(level)));
+    }
+    if let Some((_, level)) = h.talents[CIRCLE] {
+        b.ranged(&["Skills", tx("Magic circle")], level, Kind::I32, 1, CIRCLES);
+    }
+    if h.kind == 0 {
+        for (name, i) in RISKS {
+            if let Some((chance, _)) = h.talents[i] {
+                b.ranged(&["Skills", name], chance, Kind::I32, 0, CLUMSY);
+            }
+        }
     }
     let room = around(d).is_some();
     let mut found: Vec<(String, i64, i64, String)> = vec![];
@@ -304,7 +336,11 @@ mod tests {
         for n in [80, 86, 5, 5, 21, 10] {
             c.extend(i32::to_le_bytes(n));
         }
-        c.extend([7; 30]);
+        c.extend([0; 8]);
+        for n in [81, 39, 10, 10] {
+            c.extend(i32::to_le_bytes(n));
+        }
+        c.extend([7; 6]);
         c.extend(object(0, "enemy", "%", &[]));
         c.push(0);
         c.extend(if second { &b"ITMI_GOLD:99,ITPO_HEALTH_01:8,ITMI_INNOSEYE_MIS:1\0"[..] } else { b"\0ITMW_1H_SWORD_01:1,\0\0\0\0ITFOAPPLE:3,ITFO_CHEESE_02:12\0\0\0ITMINUGGET:99\0" });
@@ -327,6 +363,13 @@ mod tests {
         assert_eq!(doc.view.pointer("/Skills/One-handed").unwrap(), 1);
         assert_eq!(doc.view["Items"].as_object().unwrap().len(), 3);
         assert!(doc.set("/Hero/Experience", 7_501.into()).is_err());
+        assert!(doc.view.get("Weapon skills").is_none());
+        doc.set("/Critical hit chance/Bow", 30.into()).unwrap();
+        assert!(doc.set("/Critical hit chance/Bow", 101.into()).is_err());
+        doc.set("/Skills/Lockpick breaks (%)", 50.into()).unwrap();
+        doc.set("/Skills/Magic circle", 6.into()).unwrap();
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!((&again.view["Critical hit chance"]["Bow"], &again.view["Skills"]["Magic circle"]), (&30.into(), &6.into()));
         doc.set("/Hero/Learning points", 50.into()).unwrap();
         doc.set("/Hero/Strength", 100.into()).unwrap();
         assert_eq!(doc.to_bytes().unwrap().len(), d.len());
@@ -345,7 +388,11 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.kind_name, KIND_2);
         assert_eq!(doc.view["Items"].as_object().unwrap().len(), 2);
+        assert!(doc.view.get("Critical hit chance").is_none() && doc.view["Skills"].get("Lockpick breaks (%)").is_none());
+        assert_eq!(doc.view["Weapon skills"]["Two-handed"], 39);
+        doc.set("/Weapon skills/Two-handed", 100.into()).unwrap();
         doc.set("/Items/Gold", 100.into()).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Weapon skills"]["Two-handed"], 100);
         assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Items"]["Gold"], 100);
         let place = memmem::find(&d, HERO).unwrap();
         let mut other = d.clone();
