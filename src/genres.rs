@@ -1281,4 +1281,58 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Baldur's Gate (1998)", "rpg"),
     ("Baldur's Gate II: Shadows of Amn (2000)", "rpg"),
     ("Icewind Dale (2000)", "rpg"),
+    ("ASTLIBRA Revision", "rpg"),
+    ("Attack on Titan (A.O.T.: Wings of Freedom)", "action"),
+    ("Castlevania Advance Collection", "soulslike"),
+    ("Castlevania Dominus Collection", "soulslike"),
+    ("Cyberdimension Neptunia: 4 Goddesses Online", "rpg"),
+    ("Destroy All Humans! (2020)", "action"),
+    ("Escape from Duckov", "shooter"),
+    ("Final Fantasy III (3D Remake)", "rpg"),
+    ("Final Fantasy IV: The After Years", "rpg"),
+    ("FTL: Faster Than Light", "roguelike"),
+    ("Game Dev Tycoon", "simulation"),
+    ("High on Life", "shooter"),
+    ("Hunting Simulator 2", "simulation"),
+    ("Imperator: Rome", "strategy"),
+    ("Into the Breach", "strategy"),
+    ("Jurassic World Evolution", "simulation"),
+    ("Jurassic World Evolution 2", "simulation"),
+    ("Monster Train 2", "roguelike"),
+    ("Need for Speed: Most Wanted (2005)", "simulation"),
+    ("Nioh 3", "soulslike"),
+    ("No Man's Sky", "survival"),
+    ("RollerCoaster Tycoon", "simulation"),
+    ("Secret of Mana (2018)", "rpg"),
+    ("Stranger of Paradise: Final Fantasy Origin", "soulslike"),
+    ("Supermarket Simulator", "simulation"),
 ];
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// Engines and stores, whose games are of every kind.
+    const NO_GENRE: [&str; 13] = [
+        "Flash and AIR games (.sol saves)",
+        "Naninovel games",
+        "OpenFL and HaxeFlixel games (Haxe saves)",
+        "Pok\u{e9}mon fan games (Pok\u{e9}mon Essentials)",
+        "Ren'Py visual novels",
+        "RPG Maker 2000 / 2003 games",
+        "RPG Maker MV / MZ games",
+        "RPG Maker VX and VX Ace games",
+        "RPG Maker XP games",
+        "Twine games (SugarCube)",
+        "TyranoScript and TyranoBuilder games",
+        "Unity games (PlayerPrefs)",
+        "Xbox app / PC Game Pass saves (any game)",
+    ];
+
+    #[test]
+    fn every_pc_game_has_a_genre() {
+        let known: std::collections::HashSet<&str> = GAME_GENRES.iter().map(|g| g.0).collect();
+        let without: Vec<&str> = crate::games::GAMES.iter().map(|g| g.name).filter(|n| !known.contains(n) && !NO_GENRE.contains(n) && crate::games::consoles_of(n).is_empty()).collect();
+        assert!(without.is_empty(), "add these to GAME_GENRES: {without:?}");
+    }
+}
