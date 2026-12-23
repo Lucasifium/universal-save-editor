@@ -790,9 +790,6 @@ pub enum Part {
 pub enum Slot {
     /// u16 item id, u16 quantity
     Pair,
-    /// u32: item id in the low 10 bits, quantity in the next 10 (Generation 6)
-    #[allow(dead_code)] // layout variant, no game uses it yet
-    Packed10,
     /// u32: item id in the low 10 bits, quantity in the next 10, then flags (Generation 7)
     Packed7,
     /// u32: item id in the low 11 bits, quantity in the 10 bits from bit 15, then flags (Sword / Shield)
@@ -840,9 +837,6 @@ pub struct Mon {
 /// How the edited bytes become a file again (checksums, re-encryption).
 #[derive(Clone, Debug)]
 pub enum Finish {
-    /// Nothing to fix.
-    #[allow(dead_code)] // no game needs it yet
-    None,
     Custom(fn(&mut Vec<u8>, &[usize]) -> Result<Vec<u8>, String>, Vec<usize>),
 }
 
@@ -870,7 +864,7 @@ fn num_at(view: &Value, ptr: &str) -> u32 {
 fn slot_get(raw: &[u8], off: usize, slot: Slot) -> (usize, u32) {
     match slot {
         Slot::Pair => (le16(raw, off) as usize, le16(raw, off + 2) as u32),
-        Slot::Packed10 | Slot::Packed7 => {
+        Slot::Packed7 => {
             let v = le32(raw, off);
             ((v & 0x3FF) as usize, (v >> 10) & 0x3FF)
         }
@@ -919,7 +913,7 @@ fn slot_put(raw: &mut [u8], off: usize, slot: Slot, id: Option<usize>, count: Op
                 raw[off..off + 4].copy_from_slice(&c.to_le_bytes());
             }
         }
-        Slot::Packed10 | Slot::Packed7 => {
+        Slot::Packed7 => {
             let mut v = le32(raw, off);
             if let Some(i) = id {
                 v = v & !0x3FF | (i as u32 & 0x3FF);
@@ -1201,7 +1195,6 @@ impl Backend for PkBackend {
         let mut out = self.raw.clone();
         if changes.is_empty() {
             return match &self.finish {
-                Finish::None => Ok(out),
                 Finish::Custom(f, p) => f(&mut out, p),
             };
         }
@@ -1415,7 +1408,6 @@ impl Backend for PkBackend {
         }
         self.check_gaps(&out)?;
         match &self.finish {
-            Finish::None => Ok(out),
             Finish::Custom(f, p) => f(&mut out, p),
         }
     }

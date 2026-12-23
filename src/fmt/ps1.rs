@@ -43,12 +43,6 @@ pub fn extra_frames(d: &[u8]) -> usize {
     ((d[2] & 3) as usize).saturating_sub(1)
 }
 
-/// A plain number (unsigned, `lo..=hi`) at `at`.
-#[allow(dead_code)] // helper for the PS1 screens, kept next to its siblings
-pub fn num(b: &mut Builder, path: &[&str], at: usize, kind: Kind, hi: i64) {
-    b.ranged(path, at, kind, 0, hi);
-}
-
 /// A pick list of `(name, raw)`.
 pub fn opts(list: &[(&str, u64)]) -> Vec<(String, u64)> {
     list.iter().map(|(n, v)| (n.to_string(), *v)).collect()

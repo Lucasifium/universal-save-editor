@@ -20,7 +20,6 @@ const MONEY: usize = 638;
 const SEXES: [&str; 2] = ["Male", "Female"];
 const RACES: [&str; 5] = ["Human", "Elf", "Dwarf", "Gnome", "Half-orc"];
 const CLASSES: [&str; 10] = ["Knight", "Paladin", "Archer", "Cleric", "Sorcerer", "Robber", "Ninja", "Barbarian", "Druid", "Ranger"];
-/// Each is a value and then the part of it that wears off.
 const CONDITIONS: [&str; 16] = [
     "Cursed", "Heart broken", "Weak", "Poisoned", "Diseased", "Insane", "In love", "Drunk", "Asleep", "Depressed", "Confused", "Paralyzed",
     "Unconscious", "Dead", "Stoned", "Eradicated",
@@ -146,6 +145,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let now = short(d, at) as i16;
             b.ranged(&["Characters", who, field], at, Kind::I16, i64::from(now).min(0), i64::from(now).max(9999));
         }
+        // Each is a value and then the part of it that wears off.
         for (i, stat) in STATS.iter().enumerate() {
             b.field(&["Attributes", who, stat], at + 20 + 2 * i, Kind::U8);
         }

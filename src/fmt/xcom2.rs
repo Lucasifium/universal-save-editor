@@ -78,8 +78,6 @@ fn ident(d: &[u8], at: usize) -> Option<(String, usize)> {
 struct Prop {
     name: String,
     ty: String,
-    #[allow(dead_code)]
-    index: i32,
     /// Where the value starts and its size (BoolProperty: 1).
     at: usize,
     size: usize,
@@ -165,7 +163,7 @@ fn tags(d: &[u8], at: usize, limit: usize, depth: usize) -> Option<(Vec<Prop>, u
             }
         }
         let size = if ty == "BoolProperty" { 1 } else { size };
-        out.push(Prop { name, ty, index: index as i32, at: v, size, sub, start: p, end });
+        out.push(Prop { name, ty, at: v, size, sub, start: p, end });
         p = end;
     }
 }
