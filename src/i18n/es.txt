@@ -1,5 +1,164 @@
 # src/app.rs
 
+Ballista
+= Balista
+
+Game screen: every player's gold and resources, and every hero's level, experience, attributes, spell points, movement, army, war machines, skills, spells and backpack, and the garrisons of the towns. Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer
+= Pantalla del juego: el oro y los recursos de cada jugador; el nivel, la experiencia, los atributos, los puntos de hechizo, el movimiento, el ejército, las máquinas de guerra, las habilidades, los hechizos y la mochila de cada héroe; y las guarniciones de las ciudades. Shadow of Death, Armageddon's Blade y Horn of the Abyss 1.8 o posterior
+
+Game screen: gold, runs, wins, streaks, play time and the bonuses on worn, carried and stashed gear
+= Pantalla del juego: oro, partidas, victorias, rachas, tiempo de juego y las bonificaciones del equipo puesto, llevado y guardado
+
+Game screen: money, bounty and offenses (PC and PlayStation 2). On PC also every car's bounty, heat level, upgrades and Junkman parts, and the reward markers
+= Pantalla del juego: dinero, recompensa e infracciones (PC y PlayStation 2). En PC también la recompensa, el nivel de búsqueda, las mejoras y las piezas Junkman de cada coche, y los marcadores de recompensa
+
+Close the game first. Level and experience are separate numbers in the save: change them together. Heroes 'not hired' are the unused pool.
+= Cierra primero el juego. El nivel y la experiencia son números separados en la partida: cámbialos juntos. Los héroes «not hired» son la reserva sin usar.
+
+A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+).
+= Una partida .GM1, .CGM o .GM2 de la carpeta Games del juego (Shadow of Death, Armageddon's Blade y Horn of the Abyss 1.8+).
+
+Basic skill
+= Nivel básico
+
+Advanced skill
+= Nivel avanzado
+
+Expert skill
+= Nivel experto
+
+A 2005 profile. The PC version also shows the cars, their upgrades and the reward markers.
+= Un perfil de 2005. En la versión de PC también se ven los coches, sus mejoras y los marcadores de recompensa.
+
+Total bounty
+= Recompensa total
+
+Bounty of past cars
+= Recompensa de coches anteriores
+
+Blacklist rival
+= Rival de la Blacklist
+
+Reward markers
+= Marcadores de recompensa
+
+Offenses of past cars
+= Infracciones de coches anteriores
+
+Heat level
+= Nivel de búsqueda
+
+Police escapes
+= Huidas de la policía
+
+Car upgrades
+= Mejoras de los coches
+
+Junkman parts
+= Piezas Junkman
+
+Offenses
+= Infracciones
+
+Speeding
+= Exceso de velocidad
+
+Excessive speeding
+= Exceso de velocidad grave
+
+Reckless driving
+= Conducción temeraria
+
+Ramming a police vehicle
+= Embestir un coche de policía
+
+Hit and run
+= Fuga tras accidente
+
+Damage to property
+= Daños a la propiedad
+
+Resisting arrest
+= Resistencia a la autoridad
+
+Driving off roadway
+= Conducir fuera de la calzada
+
+My Cars upgrades
+= Mejoras de Mis coches
+
+My Cars Junkman parts
+= Piezas Junkman de Mis coches
+
+Nitrous
+= Nitro
+
+Town garrisons
+= Guarniciones de las ciudades
+
+War machines and spell books
+= Máquinas de guerra y libros de hechizos
+
+Spell book
+= Libro de hechizos
+
+Ammo cart
+= Carro de munición
+
+First aid tent
+= Tienda de primeros auxilios
+
+Epic
+= Épico
+
+Mythic
+= Mítico
+
+Immortal
+= Inmortal
+
+Hands
+= Manos
+
+Waist
+= Cintura
+
+Ring
+= Anillo
+
+Gear bonuses
+= Bonificaciones del equipo
+
+Unique items aren't listed: the game always gives them the same bonuses.
+= Los objetos únicos no aparecen: el juego siempre les da las mismas bonificaciones.
+
+Raises every part to the best level the car can have and fits the Junkman's version of it.
+= Sube cada pieza al mejor nivel que admite el coche y monta su versión Junkman.
+
+Max upgrades
+= Mejoras al máximo
+
+Every car already has the best parts.
+= Todos los coches ya tienen las mejores piezas.
+
+Spells in the book
+= Hechizos del libro
+
+Learn every spell
+= Aprender todos los hechizos
+
+Writes every spell into this hero's spell book.
+= Escribe todos los hechizos en el libro de este héroe.
+
+Secondary skills
+= Habilidades secundarias
+
+A hero can have eight secondary skills.
+= Un héroe puede tener ocho habilidades secundarias.
+
+Artifacts go into the backpack. Put them on in the game, which then adds their bonuses.
+= Los artefactos van a la mochila. Equípalos en el juego, que entonces suma sus bonificaciones.
+
 Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
 = Pantalla de juego: Zeni, medallas TP, objetos, cápsulas, superalmas y ropa por su nombre, las habilidades aprendidas y el nivel, la experiencia y los atributos de cada personaje propio. Edita solo sin conexión
 
@@ -14884,14 +15043,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 A
 = A
 
-A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+). Each player's resources, and each hero's level, experience, attributes, spell points, movement, army and the skills they already have.
-= Una partida .GM1, .CGM o .GM2 de la carpeta Games del juego (Shadow of Death, Armageddon's Blade y Horn of the Abyss 1.8+). Los recursos de cada jugador y, de cada héroe, el nivel, la experiencia, los atributos, los puntos de hechizo, el movimiento, el ejército y las habilidades que ya tiene.
-
 A .prison save. The bank balance, the top-level settings and the bureaucracy research (each item's progress, 0 not started to 1 done) are shown; the rest of the file is left byte for byte as it was. Finishing research here doesn't spend money or staff time.
 = Una partida .prison. Se muestran el saldo bancario, los ajustes principales y la investigación burocrática (el progreso de cada elemento, de 0 sin empezar a 1 terminado); el resto del archivo queda byte a byte como estaba. Terminar investigaciones aquí no gasta dinero ni tiempo del personal.
-
-A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
-= Un perfil de 2005 (PC o PlayStation 2); el MD5 del archivo se vuelve a generar al guardar
 
 A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for you). Name, gold, experience, play time, party members, and the item, weapon and armor ids. Layout from BenjaminUrquhart's DeltatravelerSaveEditor.
 = Un SAVEn.sav (un archivo .NET BinaryFormatter; se desempaqueta y se vuelve a escribir por usted). Nombre, oro, experiencia, tiempo de juego, miembros del grupo e ids de objetos, armas y armaduras. Estructura tomada de DeltatravelerSaveEditor de BenjaminUrquhart.
@@ -20174,9 +20327,6 @@ Purple key (94)
 
 Purse
 = Monedero
-
-Pursuit bounty
-= Recompensa de persecución
 
 Puzzle mode unlocked (1 = yes)
 = Modo puzle desbloqueado (1 = sí)
@@ -37913,9 +38063,6 @@ Game screen: every file in the flash with its coins, each party member's level, 
 Game screen: every party member's level, experience, attributes, skills and free points, and each inventory (rubles are the Money item). The save's gzip packing is opened and closed for you
 = Pantalla del juego: el nivel, experiencia, atributos, habilidades y puntos libres de cada miembro del grupo, y cada inventario (los rublos son el objeto Money). El empaquetado gzip de la partida se abre y se cierra por usted
 
-Game screen: every player's gold and resources, and every hero's level, experience, attributes, spell points, movement, army (creature and count) and the skills they already have. Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer; the save's gzip packing is opened and closed for you
-= Pantalla del juego: el oro y los recursos de cada jugador, y el nivel, experiencia, atributos, puntos de hechizo, movimiento, ejército (criatura y cantidad) y las habilidades que ya tiene cada héroe. Shadow of Death, Armageddon's Blade y Horn of the Abyss 1.8 o posterior; el empaquetado gzip de la partida se abre y se cierra por usted
-
 Game screen: every save slot's difficulty (Normal, Easy, Hard), health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo; equipment, items and the stage are shown. The freeware Cave Story's Profile.dat opens too
 = Pantalla del juego: la dificultad (Normal, Fácil, Difícil), salud, salud máxima y Whimsical Stars de cada ranura de partida, y el tipo, nivel, energía y munición de cada arma; se muestran el equipo, los objetos y la fase. También se abre el Profile.dat del Cave Story gratuito
 
@@ -38041,9 +38188,6 @@ Game screen: gold, popularity, karma, experience and the whole inventory (ingred
 
 Game screen: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. The save container is opened and packed again
 = Pantalla del juego: oro, polvo de reliquia, alma, fragmentos de la aguja y el nivel, experiencia y puntos de habilidad de cada héroe. El contenedor de la partida se abre y se vuelve a empaquetar
-
-Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings
-= Pantalla del juego: oro, partidas, victorias, rachas y tiempo de juego. El JSON contenido en las cadenas de la partida se abre y se escribe de nuevo como cadenas
 
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = Pantalla del juego: oro, la EXP almacenada del Dojo, puntos de habilidad compartidos y maestría de armas almacenada, y la madera, el mineral y la tela del castillo; descifrado con el número de su cuenta de Steam y cifrado de nuevo al guardar
@@ -39494,9 +39638,6 @@ Close the game first. Edit one checkpoint at a time; the game reads Checkpoints\
 Close the game first. Item counts go up to 20; key items are single items. Techs, titles, recipes and the Collector's Book are not shown.
 = Cierra primero el juego. Las cantidades de objetos llegan hasta 20; los objetos clave son unidades únicas. Las técnicas, los títulos, las recetas y el Collector's Book no se muestran.
 
-Close the game first. Level and experience are separate numbers in the save: change them together. Skills that a hero already has can change level; heroes 'not hired' are the unused pool.
-= Cierra primero el juego. El nivel y la experiencia son números separados en la partida: cámbialos juntos. Las habilidades que un héroe ya tiene pueden cambiar de nivel; los héroes 'not hired' son la reserva sin usar.
-
 Close the game first. Life counts quarters: 4 is one cell (the game's most is 15 cells, 60). The load menu's copy of life and energy is written again for you.
 = Cierra primero el juego. La vida cuenta cuartos: 4 es una celda (el máximo del juego es 15 celdas, 60). La copia de vida y energía del menú de carga se vuelve a escribir por ti.
 
@@ -39949,9 +40090,6 @@ autosave1.dat, manualsave0.dat, quicksave0.dat ... (the profile file next to the
 
 Raises common and uncommon resources to 200, rare ones to 35 and very rare ones to 15, the largest Resource Pouch capacities the Horizon wiki lists. Legendary resources, food, ammunition, outfits and key items are left alone.
 = Sube los recursos comunes y poco comunes a 200, los raros a 35 y los muy raros a 15, las mayores capacidades de la bolsa de recursos que indica la wiki de Horizon. Los recursos legendarios, la comida, la munición, los trajes y los objetos clave no se tocan.
-
-Game screen: money and pursuit bounty of a profile file (PC and PlayStation 2 layouts); the file's MD5 is made again on save
-= Pantalla del juego: dinero y recompensa de persecución de un archivo de perfil (formatos de PC y PlayStation 2); el MD5 del archivo se recalcula al guardar.
 
 # src/app.rs and src/formats.rs (opening progress)
 Reading the file
@@ -63994,6 +64132,84 @@ This save fits more than one game:
 These games keep their saves the same way. Pick the one you play.
 = Estos juegos guardan las partidas de la misma forma. Elige el que juegas.
 
+*.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
+= *.sav de Documents\My Games\Amnesia Rebirth\Main\<user>. La cantidad de todo lo que lleva Tasi: librillos de cerillas, aceite, láudano y lo demás. Cierra primero el juego.
+
+Game screen: the amount of everything Tasi carries: matchbooks, oil, laudanum and the rest
+= Pantalla del juego: la cantidad de todo lo que lleva Tasi: librillos de cerillas, aceite, láudano y lo demás
+
+*.sav from Documents\My Games\Amnesia The Bunker\Main\<user>. Health, generator fuel, and the amount of everything in your bag, ammunition included. Close the game first.
+= *.sav de Documents\My Games\Amnesia The Bunker\Main\<user>. Salud, combustible del generador y la cantidad de todo lo que llevas en la bolsa, munición incluida. Cierra primero el juego.
+
+Game screen: health, generator fuel, and the amount of everything in your bag, ammunition included
+= Pantalla del juego: salud, combustible del generador y la cantidad de todo lo que llevas en la bolsa, munición incluida
+
+SaveGameData_*.sav from %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energy, crafting resources, loaded ammo, and every stack in your inventory and storage. Close the game first.
+= SaveGameData_*.sav de %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energía, recursos de fabricación, munición cargada y cada montón del inventario y del almacén. Cierra primero el juego.
+
+Game screen: energy, crafting resources, loaded ammo, and every stack in your inventory and storage
+= Pantalla del juego: energía, recursos de fabricación, munición cargada y cada montón del inventario y del almacén
+
+AutoSave*.ism from %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Health, the pills taken, and ammo for every weapon. Close the game first.
+= AutoSave*.ism de %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Salud, las pastillas tomadas y munición para cada arma. Cierra primero el juego.
+
+Game screen: health, the pills taken, and ammo for every weapon
+= Pantalla del juego: salud, las pastillas tomadas y munición para cada arma
+
+SaveSlot*.sav from %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings. Close the game first.
+= SaveSlot*.sav de %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Fe, las mejoras de salud, resistencia y cordura, durabilidad de las armas, objetos curativos y ofrendas. Cierra primero el juego.
+
+Game screen: faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings
+= Pantalla del juego: fe, las mejoras de salud, resistencia y cordura, durabilidad de las armas, objetos curativos y ofrendas
+
+Henri
+= Henri
+
+Hinako
+= Hinako
+
+Generator fuel
+= Combustible del generador
+
+Chemicals or metal scraps (1)
+= Productos químicos o chatarra (1)
+
+Chemicals or metal scraps (2)
+= Productos químicos o chatarra (2)
+
+Health pills
+= Pastillas de salud
+
+Stamina pills
+= Pastillas de resistencia
+
+Speed pills
+= Pastillas de velocidad
+
+Stealth pills
+= Pastillas de sigilo
+
+Loaded pistol rounds
+= Balas en la pistola
+
+Loaded shotgun shells
+= Cartuchos en la escopeta
+
+Loaded flares
+= Bengalas cargadas
+
+Flashlight charge
+= Carga de la linterna
+
+Stamina upgrades
+= Mejoras de resistencia
+
+Sanity upgrades
+= Mejoras de cordura
+
+Dark Shrine weapons
+= Armas del Santuario Oscuro
+
 TOSSaveData0.dat, or a GameCube save. Gald is kept in two places and both are written. Item counts go up to 20.
 = TOSSaveData0.dat, o una partida de GameCube. El Gald se guarda en dos lugares y se escriben ambos. Las cantidades de objetos llegan hasta 20.
 
@@ -64383,9 +64599,6 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Your gil, the job, level, 
 
 Game screen: Your gil, the job, level, experience, HP, MP, stats and equipment of the four heroes, and the inventory's items
 = Pantalla del juego: los gil, el oficio, nivel, experiencia, HP, MP, atributos y equipo de los cuatro héroes y los objetos del inventario
-
-Hands
-= Manos
 
 Level 5
 = Nivel 5

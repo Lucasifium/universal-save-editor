@@ -1605,12 +1605,50 @@ pub(super) const NFSMW: Spec = Spec {
     accent: (210, 160, 30),
     kind: Some(crate::fmt::nfsmw::KIND),
     markers: &["/Profile/Money"],
-    subtitle: "A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save",
-    tiles: &[("Money", "/Profile/Money"), ("Pursuit bounty", "/Profile/Pursuit bounty")],
+    subtitle: tx("A 2005 profile. The PC version also shows the cars, their upgrades and the reward markers."),
+    tiles: &[("Money", "/Profile/Money"), (tx("Total bounty"), "/Profile/Total bounty"), (tx("Bounty of past cars"), "/Profile/Bounty of past cars"), (tx("Blacklist rival"), "/Profile/Blacklist rival")],
     sections: &[],
-    lists: &[],
-    tables: &[],
+    lists: &[
+        List { title: tx("Reward markers"), path: "/Reward markers", shape: Shape::Map, names: &[], max: None },
+        List { title: tx("Offenses of past cars"), path: "/Offenses of past cars", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[
+        Table {
+            title: "Cars",
+            path: "/Cars",
+            name: &["/Car"],
+            only: &[],
+            cols: &[(tx("Bounty"), "/Bounty"), (tx("Heat level"), "/Heat level"), (tx("Police escapes"), "/Escapes"), (tx("Times busted"), "/Busts")],
+            names: &[],
+        },
+        Table { title: tx("Car upgrades"), path: "/Cars", name: &["/Car"], only: &[], cols: NFSMW_UPGRADES, names: &[] },
+        Table { title: tx("Junkman parts"), path: "/Cars", name: &["/Car"], only: &[], cols: NFSMW_JUNKMAN, names: &[] },
+        Table {
+            title: tx("Offenses"),
+            path: "/Cars",
+            name: &["/Car"],
+            only: &[],
+            cols: &[
+                (tx("Speeding"), "/Offenses/Speeding"), (tx("Excessive speeding"), "/Offenses/Excessive speeding"),
+                (tx("Reckless driving"), "/Offenses/Reckless driving"), (tx("Ramming a police vehicle"), "/Offenses/Ramming a police vehicle"),
+                (tx("Hit and run"), "/Offenses/Hit and run"), (tx("Damage to property"), "/Offenses/Damage to property"),
+                (tx("Resisting arrest"), "/Offenses/Resisting arrest"), (tx("Driving off roadway"), "/Offenses/Driving off roadway"),
+            ],
+            names: &[],
+        },
+        Table { title: tx("My Cars upgrades"), path: "/My Cars", name: &["/Car"], only: &[], cols: NFSMW_UPGRADES, names: &[] },
+        Table { title: tx("My Cars Junkman parts"), path: "/My Cars", name: &["/Car"], only: &[], cols: NFSMW_JUNKMAN, names: &[] },
+    ],
 };
+
+const NFSMW_UPGRADES: &[(&str, &str)] = &[
+    (tx("Tires"), "/Upgrades/Tires"), (tx("Brakes"), "/Upgrades/Brakes"), (tx("Suspension"), "/Upgrades/Suspension"), (tx("Transmission"), "/Upgrades/Transmission"),
+    ("Engine", "/Upgrades/Engine"), (tx("Turbo"), "/Upgrades/Turbo"), (tx("Nitrous"), "/Upgrades/Nitrous"),
+];
+const NFSMW_JUNKMAN: &[(&str, &str)] = &[
+    (tx("Tires"), "/Junkman parts/Tires"), (tx("Brakes"), "/Junkman parts/Brakes"), (tx("Suspension"), "/Junkman parts/Suspension"),
+    (tx("Transmission"), "/Junkman parts/Transmission"), ("Engine", "/Junkman parts/Engine"), (tx("Turbo"), "/Junkman parts/Turbo"), (tx("Nitrous"), "/Junkman parts/Nitrous"),
+];
 
 // ------------------------------------------------------------------ Tales of Symphonia
 
