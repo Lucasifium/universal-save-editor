@@ -3,6 +3,9 @@
 ## Unreleased
 
 - Master of Magic, Might and Magic: World of Xeen, Sid Meier's Colonization, SimCity 2000, Imperialism II, Escape Velocity Nova and Star Wars: TIE Fighter: new screens.
+- Suikoden I & II HD Remaster: changes to characters, gear and bags can be saved again instead of being refused.
+- OpenXcom: bases can be renamed and soldiers moved from one base to another.
+- Depth Hunter 2: the profile's checksum is written again after a change.
 - Hammerwatch: new screen for each player's class, money, lives, health, mana and potion, the difficulty and the modifiers.
 - Jagged Alliance: new screen for money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in.
 - The Elder Scrolls Adventures: Redguard: new screen for gold, potions and other supplies, and which items Cyrus carries.
