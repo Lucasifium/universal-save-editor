@@ -1,0 +1,21 @@
+name = "Aliens: Dark Descent"
+tab = "Base"
+accent = [70, 130, 110]
+kind = "Aliens: Dark Descent save"
+markers = ["/Marines"]
+subtitle = '''The Otago or a mission from %LOCALAPPDATA%\ASF\Saved\SaveGames. Materials, xeno samples, engineers, physicians, tools, medikits, sentry guns, and each marine's experience and lost health. Close the game first.'''
+tiles = [["Materials", "/Base/Materials"], ["Xeno samples", "/Base/Xeno samples"]]
+
+[[sections]]
+title = "Base"
+rows = [["Materials", "/Base/Materials"], ["Xeno samples", "/Base/Xeno samples"], ["Engineers", "/Base/Engineers"], ["Physicians", "/Base/Physicians"]]
+
+[[sections]]
+title = "Supplies"
+rows = [["Tools", "/Supplies/Tools"], ["Medikits", "/Supplies/Medikits"], ["Sentry guns", "/Supplies/Sentry guns"], ["Ammo clips", "/Supplies/Ammo clips"]]
+
+[[tables]]
+title = "Marines"
+path = "/Marines"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Lost health", "/Lost health"]]

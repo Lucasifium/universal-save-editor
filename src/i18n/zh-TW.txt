@@ -747,6 +747,502 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# data/games, indies 20
+
+<date>.sav (one file per save, named after it) from <game folder>. Money, experience, health, attributes and weapon skills. Close the game first.
+= <遊戲安裝資料夾> 中的 <date>.sav（每個存檔一個檔案，以存檔名命名）。金錢、經驗、生命、屬性和武器技能。請先關閉遊戲。
+
+<map>.mpak (one file per map; use the one you are on) from Hard to Be a God\\QuickSave. Money, experience, skill points, health, energy and skills. Close the game first.
+= Hard to Be a God\QuickSave 中的 <map>.mpak（每張地圖一個檔案；請用你所在地圖的檔案）。金錢、經驗、技能點、生命、能量和技能。請先關閉遊戲。
+
+<player>.PLR (one file per character, named after them) from <game folder>\\SAVE\\<player>. Credits and race results. Close the game first.
+= <遊戲安裝資料夾>\SAVE\<player> 中的 <player>.PLR（每個角色一個檔案，以角色命名）。點數和比賽成績。請先關閉遊戲。
+
+<save name>.profile (one file per save, named after it) from Mercenaries 2\\SaveGames. Money, fuel and the stock of airstrikes. Close the game first.
+= Mercenaries 2\SaveGames 中的 <save name>.profile（每個存檔一個檔案，以存檔名命名）。金錢、燃料和空襲庫存。請先關閉遊戲。
+
+Airstrikes
+= 空襲
+
+Artillery strikes
+= 砲擊
+
+Bombing runs
+= 轟炸
+
+Bunker busters
+= 掩體破壞彈
+
+CTW_<campaign>.sav (one file per save, named after it) from Documents\\My Games\\Rise of Legends\\<player>\\Saves. Wealth, and military, research, magic and hero points of the campaign. Close the game first.
+= Documents\My Games\Rise of Legends\<player>\Saves 中的 CTW_<campaign>.sav（每個存檔一個檔案，以存檔名命名）。戰役的財富，以及軍事、研究、魔法和英雄點數。請先關閉遊戲。
+
+Cluster bombs
+= 集束炸彈
+
+Combat air patrols
+= 戰鬥空中巡邏
+
+Crystals (Toy Story)
+= 水晶（玩具總動員）
+
+DMSaveGameData_0.sav from %LOCALAPPDATA%\\JDGame\\Saved\\SaveGames. The tickets you hold. Close the game first.
+= %LOCALAPPDATA%\JDGame\Saved\SaveGames 中的 DMSaveGameData_0.sav。你持有的票券。請先關閉遊戲。
+
+Daisy cutters
+= 滾地球炸彈
+
+Finishes
+= 完賽次數
+
+First places
+= 第一名次數
+
+Fuel-air bombs
+= 燃料空氣彈
+
+Game screen: credits and race results
+= 遊戲畫面：點數和比賽成績
+
+Game screen: gold, experience, potions, ammunition and crafting parts
+= 遊戲畫面：金幣、經驗、藥水、彈藥和製作材料
+
+Game screen: level, experience, skill points, health and shield
+= 遊戲畫面：等級、經驗、技能點、生命和護盾
+
+Game screen: money, experience, health, attributes and weapon skills
+= 遊戲畫面：金錢、經驗、生命、屬性和武器技能
+
+Game screen: money, experience, skill points, health, energy and skills
+= 遊戲畫面：金錢、經驗、技能點、生命、能量和技能
+
+Game screen: money, fuel and the stock of airstrikes
+= 遊戲畫面：金錢、燃料和空襲庫存
+
+Game screen: research samples and the service record
+= 遊戲畫面：研究樣本和服役記錄
+
+Game screen: serum, experience of the hero and the companions, potions and crafting parts
+= 遊戲畫面：血清、主角和同伴的經驗、藥水和製作材料
+
+Game screen: serum, experience, ammunition, potions and crafting parts
+= 遊戲畫面：血清、經驗、彈藥、藥水和製作材料
+
+Game screen: sparks, and the money of each play set
+= 遊戲畫面：火花和每個遊戲套組的金錢
+
+Game screen: the gold of all five heroes
+= 遊戲畫面：五位英雄的金幣
+
+Game screen: the tickets you hold
+= 遊戲畫面：你持有的票券
+
+Game screen: wealth, and military, research, magic and hero points of the campaign
+= 遊戲畫面：戰役的財富，以及軍事、研究、魔法和英雄點數
+
+Hero points
+= 英雄點數
+
+Highest points total
+= 最高總積分
+
+Laser-guided bombs
+= 雷射導引炸彈
+
+Long swords
+= 長劍
+
+MOAB
+= MOAB
+
+Magic points
+= 魔法點數
+
+Military points
+= 軍事點數
+
+Missions fought
+= 參與的任務
+
+Missions won
+= 獲勝的任務
+
+Money (Cars)
+= 金錢（汽車總動員）
+
+Money (Monsters University)
+= 金錢（怪獸大學）
+
+Money (Pirates of the Caribbean)
+= 金錢（神鬼奇航）
+
+Money (The Incredibles)
+= 金錢（超人特攻隊）
+
+Money (The Lone Ranger)
+= 金錢（獨行俠）
+
+P0 from %APPDATA%\\Disney Interactive\\Disney Infinity <N>.0\\<account>\\SavedGame\\win32. Sparks, and the money of each play set. Close the game first.
+= %APPDATA%\Disney Interactive\Disney Infinity <N>.0\<account>\SavedGame\win32 中的 P0。火花和每個遊戲套組的金錢。請先關閉遊戲。
+
+Research samples
+= 研究樣本
+
+Rocket artillery
+= 火箭砲
+
+Second places
+= 第二名次數
+
+Serum
+= 血清
+
+Service record
+= 服役記錄
+
+Short swords
+= 短劍
+
+Surgical strikes
+= 精確打擊
+
+Tank busters
+= 反坦克打擊
+
+Third places
+= 第三名次數
+
+gauntlet_steam_<account>.sav from %APPDATA%\\Arrowhead\\Gauntlet\\saves. The gold of all five heroes. Close the game first.
+= %APPDATA%\Arrowhead\Gauntlet\saves 中的 gauntlet_steam_<account>.sav。五位英雄的金幣。請先關閉遊戲。
+
+helldivers_steam_<account>_user.sav from %APPDATA%\\Arrowhead\\Helldivers\\saves. Research samples and the service record. Close the game first.
+= %APPDATA%\Arrowhead\Helldivers\saves 中的 helldivers_steam_<account>_user.sav。研究樣本和服役記錄。請先關閉遊戲。
+
+save_<date>.fsav (one file per save, named after it) from Documents\\Bound by Flame. Gold, experience, potions, ammunition and crafting parts. Close the game first.
+= Documents\Bound by Flame 中的 save_<date>.fsav（每個存檔一個檔案，以存檔名命名）。金幣、經驗、藥水、彈藥和製作材料。請先關閉遊戲。
+
+save_<date>.fsav (one file per save, named after it) from Documents\\Mars - War Logs. Serum, experience, ammunition, potions and crafting parts. Close the game first.
+= Documents\Mars - War Logs 中的 save_<date>.fsav（每個存檔一個檔案，以存檔名命名）。血清、經驗、彈藥、藥水和製作材料。請先關閉遊戲。
+
+save_<date>.fsav (one file per save, named after it) from Documents\\The Technomancer. Serum, experience of the hero and the companions, potions and crafting parts. Close the game first.
+= Documents\The Technomancer 中的 save_<date>.fsav（每個存檔一個檔案，以存檔名命名）。血清、主角和同伴的經驗、藥水和製作材料。請先關閉遊戲。
+
+save_<id>.bin (one file per save, named after it) from Documents\\Hard Reset Redux\\profiles\\<profile>. Level, experience, skill points, health and shield. Close the game first.
+= Documents\Hard Reset Redux\profiles\<設定檔> 中的 save_<id>.bin（每個存檔一個檔案，以存檔名命名）。等級、經驗、技能點、生命和護盾。請先關閉遊戲。
+
+# data/games, indies 16b
+
+%USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data
+= %USERPROFILE%\AppData\LocalLow\Joey Drew Studios\Bendy and the Dark Revival\data
+
+*.sav (one file per save, named after it) from <game folder>\\saved. Food, wood and gold of every player on the map. Close the game first.
+= <遊戲安裝資料夾>\saved 中的 *.sav（每個存檔一個檔案，以存檔名命名）。地圖上每位玩家的食物、木材和黃金。請先關閉遊戲。
+
+<number>.sav (one file per save, named after it) from Documents\\Command and Conquer Generals Zero Hour Data\\Save. Money and general's points of every player. Close the game first.
+= Documents\Command and Conquer Generals Zero Hour Data\Save 中的 <number>.sav（每個存檔一個檔案，以存檔名命名）。每位玩家的資金和將軍點數。請先關閉遊戲。
+
+<save name>.SV5 (one file per save, named after it) from <game folder>\\Single Player Saved Games. Money and loan of every company. Close the game first.
+= <遊戲安裝資料夾>\Single Player Saved Games 中的 <save name>.SV5（每個存檔一個檔案，以存檔名命名）。每家公司的資金和貸款。請先關閉遊戲。
+
+<save name>.lsb (one file per save, named after it) from Documents\\Larian Studios\\Dragon Commander\\Savegames. Gold and research points of every commander. Close the game first.
+= Documents\Larian Studios\Dragon Commander\Savegames 中的 <save name>.lsb（每個存檔一個檔案，以存檔名命名）。每位指揮官的金幣和研究點數。請先關閉遊戲。
+
+<save name>.sav (one file per save, named after it) from %APPDATA%\\Tropico 3\\Saves. The treasury, and the Swiss bank account once it holds money. Close the game first.
+= %APPDATA%\Tropico 3\Saves 中的 <save name>.sav（每個存檔一個檔案，以存檔名命名）。國庫，以及已有存款的瑞士銀行帳戶。請先關閉遊戲。
+
+<save name>.sav (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
+= <遊戲安裝資料夾> 中的 <save name>.sav（每個存檔一個檔案，以存檔名命名）。每個陣營的資金。請先關閉遊戲。
+
+<save name>.sav (one file per save, named after it) from <game folder>\\Save. Gold, lumber and oil of every player. Close the game first.
+= <遊戲安裝資料夾>\Save 中的 <save name>.sav（每個存檔一個檔案，以存檔名命名）。每位玩家的黃金、木料和石油。請先關閉遊戲。
+
+<save name>.sng (one file per save, named after it) from <game folder>\\save\\<player>. Minerals and gas of every player, in StarCraft and Brood War. Close the game first.
+= <遊戲安裝資料夾>\save\<player> 中的 <save name>.sng（每個存檔一個檔案，以存檔名命名）。每位玩家的晶體礦和瓦斯，適用於《星海爭霸》和《怒火燎原》。請先關閉遊戲。
+
+<save>.save (one file per save, named after it) from %USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data. Slugs, parts, batteries and other supplies, and upgrades. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Joey Drew Studios\Bendy and the Dark Revival\data 中的 <存檔名>.save（每個存檔一個檔案，以存檔名命名）。代幣、零件、電池等物資，以及升級。請先關閉遊戲。
+
+Arcade high scores
+= 街機最高分
+
+Audrey
+= Audrey
+
+Balloon World
+= Balloon World
+
+Battery casings
+= 電池外殼
+
+Belmonts
+= 貝爾蒙特家族
+
+Best combo
+= 最高連擊
+
+Brian
+= Brian
+
+Bubble
+= 氣泡
+
+Burst boosters found
+= 找到的爆發強化
+
+Burst with every booster
+= 全部強化後的爆發
+
+Character follower
+= 角色跟隨者
+
+Chica's beak
+= Chica 的喙
+
+Cowboy hat
+= 牛仔帽
+
+Dodo eggs
+= 渡渡鳥蛋
+
+Energy potions
+= 能量藥水
+
+Fazwatch power
+= Fazwatch 電量
+
+Flash charges
+= 閃光次數
+
+Focus potions
+= 專注藥水
+
+Game screen: coins, health, mana, attack, defence, potions, ingredients, food and trade goods
+= 遊戲畫面：金幣、生命、法力、攻擊、防禦、藥水、食材、食物和貿易品
+
+Game screen: credits of every side
+= 遊戲畫面：每個陣營的資金
+
+Game screen: credits, and how many of each item you carry
+= 遊戲畫面：點數，以及你攜帶的每種物品的數量
+
+Game screen: experience points, health, magic and ammo
+= 遊戲畫面：經驗值、生命、魔力和彈藥
+
+Game screen: experience points, potions and dodo eggs of both saves
+= 遊戲畫面：兩個存檔的經驗值、藥水和渡渡鳥蛋
+
+Game screen: food, wood and gold of every player on the map
+= 遊戲畫面：地圖上每位玩家的食物、木材和黃金
+
+Game screen: gold and research points of every commander
+= 遊戲畫面：每位指揮官的金幣和研究點數
+
+Game screen: gold, lumber and oil of every player
+= 遊戲畫面：每位玩家的黃金、木料和石油
+
+Game screen: health, keys, orbs and magic
+= 遊戲畫面：生命、鑰匙、寶珠和魔法
+
+Game screen: minerals and gas of every player, in StarCraft and Brood War
+= 遊戲畫面：每位玩家的晶體礦和瓦斯，適用於《星海爭霸》和《怒火燎原》
+
+Game screen: money and general's points of every player
+= 遊戲畫面：每位玩家的資金和將軍點數
+
+Game screen: money and loan of every company
+= 遊戲畫面：每家公司的資金和貸款
+
+Game screen: money and training experience
+= 遊戲畫面：金錢和訓練經驗
+
+Game screen: money, level, points, followers, and what you own from the shop
+= 遊戲畫面：金錢、等級、點數、粉絲，以及從商店購買的物品
+
+Game screen: money, rescue tokens, health and burst
+= 遊戲畫面：金錢、救援代幣、生命和爆發
+
+Game screen: points to spend, extra health, accessories, and the stages you have cleared
+= 遊戲畫面：可花費的點數、額外生命、配飾，以及已通關的關卡
+
+Game screen: security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores
+= 遊戲畫面：保全等級、閃光次數、Fazwatch 和 Freddy 的電量、Freddy 的升級，以及街機最高分
+
+Game screen: slugs, parts, batteries and other supplies, and upgrades
+= 遊戲畫面：代幣、零件、電池等物資，以及升級
+
+Game screen: the money Hope can spend
+= 遊戲畫面：霍普可以花費的金錢
+
+Game screen: the treasury, and the Swiss bank account once it holds money
+= 遊戲畫面：國庫，以及已有存款的瑞士銀行帳戶
+
+GameSave<n>.aisav (one file per slot) from %LOCALAPPDATA%\\Afterimage\\Saved\\SaveGames. Coins, health, mana, attack, defence, potions, ingredients, food and trade goods. Close the game first.
+= %LOCALAPPDATA%\Afterimage\Saved\SaveGames 中的 GameSave<n>.aisav（每個存檔位一個檔案）。金幣、生命、法力、攻擊、防禦、藥水、食材、食物和貿易品。請先關閉遊戲。
+
+General's points
+= 將軍點數
+
+Gent cards
+= Gent 卡
+
+Gold mined
+= 已採黃金
+
+Gregory
+= Gregory
+
+Hacker level
+= 駭客等級
+
+Health and burst
+= 生命與爆發
+
+Health boosters found
+= 找到的生命強化
+
+Health with every booster
+= 全部強化後的生命
+
+Horse stance
+= 馬步
+
+Kai
+= Kai
+
+Life potions
+= 生命藥水
+
+Lightning
+= 閃電
+
+Lumber cut
+= 已伐木料
+
+Matches
+= 比賽場數
+
+Maximum burst
+= 最大爆發
+
+Maximum secondary weapon ammo
+= 副武器彈藥上限
+
+Monty Golf
+= Monty Golf
+
+Monty's claws
+= Monty 的爪子
+
+Most Fazwatch power
+= Fazwatch 電量上限
+
+Most power
+= 電量上限
+
+Oil pumped
+= 已採石油
+
+One-inch punch
+= 寸拳
+
+Other sides
+= 其他陣營
+
+Party passes used
+= 已使用的派對通行證
+
+Performance
+= 業績
+
+Polar follower
+= Polar 跟隨者
+
+Potions in storage
+= 倉庫中的藥水
+
+Power upgrade
+= 電量升級
+
+Profile.LordsOfShadow2 from Documents\\MercurySteam\\Castlevania Lords of Shadow 2\\<account>. Experience points, potions and dodo eggs of both saves. Close the game first.
+= Documents\MercurySteam\Castlevania Lords of Shadow 2\<account> 中的 Profile.LordsOfShadow2。兩個存檔的經驗值、藥水和渡渡鳥蛋。請先關閉遊戲。
+
+Referee
+= 裁判
+
+Renee
+= Renee
+
+Rescue tokens
+= 救援代幣
+
+Rooster step
+= 雞步
+
+Roxy's eyes
+= Roxy 的眼睛
+
+SaveGameSlot<n>.sav (one file per slot) from %LOCALAPPDATA%\\fnaf9\\Saved\\SaveGames. Security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores. Close the game first.
+= %LOCALAPPDATA%\fnaf9\Saved\SaveGames 中的 SaveGameSlot<n>.sav（每個存檔位一個檔案）。保全等級、閃光次數、Fazwatch 和 Freddy 的電量、Freddy 的升級，以及街機最高分。請先關閉遊戲。
+
+Secondary weapon ammo
+= 副武器彈藥
+
+Security level
+= 保全等級
+
+Shutter shades
+= 百葉窗眼鏡
+
+Slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\Shenmue3\\Saved\\SaveGames. Money and training experience. Close the game first.
+= %LOCALAPPDATA%\Shenmue3\Saved\SaveGames 中的 Slot<n>.sav（每個存檔位一個檔案）。金錢和訓練經驗。請先關閉遊戲。
+
+Slugs
+= 代幣
+
+Speed potions
+= 速度藥水
+
+Tokens spent
+= 已花費的代幣
+
+Toolkits
+= 工具包
+
+Training experience
+= 訓練經驗
+
+UserSlot<n>_Player.save (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\Camouflaj\\R__publique\\<account>\\Save. The money Hope can spend. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Camouflaj\R__publique\<account>\Save 中的 UserSlot<n>_Player.save（每個存檔位一個檔案）。霍普可以花費的金錢。請先關閉遊戲。
+
+Your side
+= 你的陣營
+
+Zoe
+= Zoe
+
+antonblast_save_slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\ANTONBLAST. Points to spend, extra health, accessories, and the stages you have cleared. Close the game first.
+= %LOCALAPPDATA%\ANTONBLAST 中的 antonblast_save_slot<n>.sav（每個存檔位一個檔案）。可花費的點數、額外生命、配飾，以及已通關的關卡。請先關閉遊戲。
+
+common.bmssv from Documents\\MercurySteam\\Castlevania Lords of Shadow Mirror of Fate HD\\<account>\\profile<n>. Experience points, health, magic and ammo. Close the game first.
+= Documents\MercurySteam\Castlevania Lords of Shadow Mirror of Fate HD\<account>\profile<n> 中的 common.bmssv。經驗值、生命、魔力和彈藥。請先關閉遊戲。
+
+playerInfo<n>.dat (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\EldenPixels\\Alwa's Awakening. Health, keys, orbs and magic. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\EldenPixels\Alwa's Awakening 中的 playerInfo<n>.dat（每個存檔位一個檔案）。生命、鑰匙、寶珠和魔法。請先關閉遊戲。
+
+save_<n>_0 (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\VladimirPlyashkun\\Football Referee Simulator. Money, level, points, followers, and what you own from the shop. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\VladimirPlyashkun\Football Referee Simulator 中的 save_<n>_0（每個存檔位一個檔案）。金錢、等級、點數、粉絲，以及從商店購買的物品。請先關閉遊戲。
+
+save_<time> (one file per save, named after it) from <game folder>\\saves. Credits, and how many of each item you carry. Close the game first.
+= <遊戲安裝資料夾>\saves 中的 save_<time>（每個存檔一個檔案，以存檔名命名）。點數，以及你攜帶的每種物品的數量。請先關閉遊戲。
+
+savedata.bin from Steam\\userdata\\<account>\\221040\\remote. Skill points. Close the game first.
+= Steam\userdata\<account>\221040\remote 中的 savedata.bin。技能點。請先關閉遊戲。
+
+savegame.<number> (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
+= <遊戲安裝資料夾> 中的 savegame.<number>（每個存檔一個檔案，以存檔名命名）。每個陣營的資金。請先關閉遊戲。
+
+slot<n>.sav (one file per slot) from %APPDATA%\\Gravity Circuit\\profile. Money, rescue tokens, health and burst. Close the game first.
+= %APPDATA%\Gravity Circuit\profile 中的 slot<n>.sav（每個存檔位一個檔案）。金錢、救援代幣、生命和爆發。請先關閉遊戲。
+
 # data/games, indies 15
 
 'Bullseye' Navior
@@ -14457,7 +14953,7 @@ Charisma
 = 魅力
 
 Charm
-= 護符
+= 魅力
 
 Charms
 = 護符
@@ -17928,9 +18424,6 @@ Obtained: Yellow Mystery Egg
 
 Ocarina
 = 陶笛
-
-Octopath Traveler (2018): these values are read from the save as it is.
-= Octopath Traveler（2018）：這些數值按存檔原樣讀取。
 
 Officers
 = 軍官
@@ -27340,7 +27833,7 @@ ChuChu
 = ChuChu
 
 Cleared
-= Cleared
+= 已通關
 
 Close the emulator first. Health is in quarter hearts, so 12 is three hearts. Changing the sword, shield or bracelets also sets the matching equipped flag. Each edited slot's sum is made again.
 = 請先關閉模擬器。體力以四分之一顆心為單位，所以 12 就是三顆心。更改劍、盾或手鐲時，對應的裝備標記也會同步設定。每個已編輯存檔位的總和檢查碼會重新計算。
@@ -49159,9 +49652,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = 遊戲畫面：金錢、交換點數和已購買的特典（服裝、畫面濾鏡、無限彈藥、資料庫檔案）（Steam 版）；存檔會被解密並重新計算校驗和。不支援舊的 Games for Windows Live 存檔
 
-Research (0 not started, 1 done)
-= 研究（0 為未開始，1 為完成）
-
 Finish all research
 = 完成全部研究
 
@@ -57029,6 +57519,363 @@ WayneTech Chips
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = 遊戲畫面：積木幣、韋恩科技晶片和遊戲時間；加密會自動處理，其餘內容都在樹狀檢視中。
 
+# SiN
+
+The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
+= 存檔資料夾中以關卡命名的 .sav 檔案。生命值、護甲和彈藥。請先關閉遊戲。
+10mm bullets
+= 10公釐子彈
+50mm bullets
+= 50公釐子彈
+Pulse ammo
+= 脈衝彈藥
+Flame fuel
+= 火焰噴射器燃料
+Spider mines
+= 蜘蛛地雷
+Concussion batteries
+= 震盪槍電池
+
+# Silent Hill 4: The Room
+
+The sh4.sav file from the game's save folder. Health, ammo and supplies. Close the game first.
+= 遊戲 save 資料夾中的 sh4.sav 檔案。生命值、彈藥和補給。請先關閉遊戲。
+Game screen: health, ammo and supplies
+= 遊戲畫面：生命值、彈藥和補給
+Eileen
+= 艾琳
+Pistol bullets
+= 手槍子彈
+Revolver bullets
+= 左輪手槍子彈
+Holy candles
+= 聖燭
+Nutrition drinks
+= 營養飲料
+Ampoules
+= 安瓿
+Portable medical kits
+= 攜帶式醫療包
+
+# Silent Hill: Homecoming
+
+A shv_save.bin file from the Silent Hill Homecoming folder. Health, items and ammo. Close the game first.
+= Silent Hill Homecoming 資料夾中的 shv_save.bin 檔案。生命值、物品和彈藥。請先關閉遊戲。
+Game screen: health, items and ammo
+= 遊戲畫面：生命值、物品和彈藥
+Health drinks
+= 健康飲料
+Serums
+= 血清
+
+# Star Trek: Deep Space Nine: The Fallen
+
+A .dsa file from the Save folder. Health, ammo and items. Close the game first.
+= Save 資料夾中的 .dsa 檔案。生命值、彈藥和物品。請先關閉遊戲。
+Phaser rifle
+= 相位步槍
+Cardassian disruptor
+= 卡達西裂解槍
+EM pulse rifle
+= 電磁脈衝步槍
+Plasma thrower
+= 電漿噴射器
+Photon grenades
+= 光子手榴彈
+Phaser mines
+= 相位地雷
+Red hyposprays
+= 紅色無針注射器
+Yellow hyposprays
+= 黃色無針注射器
+Bajoran hyposprays
+= 貝久無針注射器
+Cardassian hyposprays
+= 卡達西無針注射器
+Jem'Hadar hyposprays
+= 詹哈達無針注射器
+
+# The Wheel of Time
+
+A .usa file from the Save folder. Health and items. Close the game first.
+= Save 資料夾中的 .usa 檔案。生命值和物品。請先關閉遊戲。
+Game screen: health and items
+= 遊戲畫面：生命值和物品
+Dart
+= 飛鏢
+Seeker
+= 追蹤彈
+Lightning
+= 閃電
+Balefire
+= 烈火
+Explosive ward
+= 爆炸結界
+Earth tremor
+= 大地震顫
+Whirlwind
+= 旋風
+Ice
+= 冰
+Heal
+= 治療
+Fire shield
+= 火焰護盾
+Remove curse
+= 解除詛咒
+Swap places
+= 交換位置
+Levitate
+= 懸浮
+
+# Alpha Prime
+
+A level start save such as l020004.sav from the save folder. Quick saves can't be opened. Health, oxygen and ammo. Close the game first.
+= save 資料夾中的關卡開始存檔，例如 l020004.sav。無法開啟快速存檔。生命值、氧氣和彈藥。請先關閉遊戲。
+Game screen: health, oxygen and ammo
+= 遊戲畫面：生命值、氧氣和彈藥
+Bullet time
+= 子彈時間
+
+# Dune II
+
+A _SAVE000.DAT file from the Dune II folder. Credits. Close the game first.
+= Dune II 資料夾中的 _SAVE000.DAT 檔案。信用點。請先關閉遊戲。
+
+# Shade: Wrath of Angels
+
+A level start save such as l020004.sav from the save folder. Quick saves can't be opened. Health and ammo. Close the game first.
+= save 資料夾中的關卡開始存檔，例如 l020004.sav。無法開啟快速存檔。生命值和彈藥。請先關閉遊戲。
+Crossbow bolts
+= 弩箭
+Tears
+= 眼淚
+Daemon time
+= 惡魔時間
+
+# Wizardry: Bane of the Cosmic Forge
+
+The SAVEGAME.DBS file from the game folder. Gold, experience, attributes and spell points. Close the game first.
+= 遊戲資料夾中的 SAVEGAME.DBS 檔案。金幣、經驗、屬性和法術點數。請先關閉遊戲。
+Game screen: gold, experience, attributes and spell points
+= 遊戲畫面：金幣、經驗、屬性和法術點數
+Monster kills
+= 擊殺怪物數
+
+# Heavy Metal: F.A.K.K. 2
+
+The .sav file named after the level, from the game's fakk\save folder. Health and ammo. Close the game first.
+= 遊戲 fakk\save 資料夾中以關卡命名的 .sav 檔案。生命值和彈藥。請先關閉遊戲。
+Sling rocks
+= 投石
+Asteroids
+= 小行星
+Gas pods
+= 毒氣囊
+
+# Mafia: The City of Lost Heaven
+
+A file such as mafia000.010 from the savegame folder in the game folder. Health and ammo. Close the game first.
+= 遊戲資料夾中 savegame 資料夾裡的 mafia000.010 之類的檔案。生命值和彈藥。請先關閉遊戲。
+Colt 1911
+= Colt 1911
+Thompson 1928
+= Thompson 1928
+Sawed-off shotgun
+= 短管霰彈槍
+
+# Star Trek: Elite Force II
+
+The .sav file from the game's base\save folder, inside the folder named after the save. Health and ammo. Close the game first.
+= 遊戲 base\save 資料夾中，以存檔命名的資料夾內的 .sav 檔案。生命值和彈藥。請先關閉遊戲。
+Federation ammo
+= 聯邦彈藥
+Idryll ammo
+= 伊德里爾彈藥
+Phaser ammo
+= 相位槍彈藥
+Disruptor ammo
+= 裂解槍彈藥
+
+# American McGee's Alice
+
+A .sav file from the game's base\save folder. Health and willpower. Close the game first.
+= 遊戲 base\save 資料夾中的 .sav 檔案。生命值和意志力。請先關閉遊戲。
+Game screen: health and willpower
+= 遊戲畫面：生命值和意志力
+
+# Medal of Honor: Allied Assault
+
+The .sav file from the game's main\save folder. Spearhead saves are in mainta\save. Health and ammo. Close the game first.
+= 遊戲 main\save 資料夾中的 .sav 檔案。Spearhead 的存檔在 mainta\save 中。生命值和彈藥。請先關閉遊戲。
+Machine gun ammo
+= 機槍彈藥
+Submachine gun ammo
+= 衝鋒槍彈藥
+Rifle grenades
+= 槍榴彈
+German grenades
+= 德軍手榴彈
+German smoke grenades
+= 德軍煙霧彈
+
+# Halo: Combat Evolved
+
+savegame.bin from Documents\My Games\Halo\savegames, in the folder of your profile. This is the PC version from 2003. Health, shield, ammo and grenades. Close the game first.
+= Documents\My Games\Halo\savegames 中個人檔案資料夾裡的 savegame.bin。適用於 2003 年的 PC 版。生命值、護盾、彈藥和手榴彈。請先關閉遊戲。
+Game screen: health, shield, ammo and grenades
+= 遊戲畫面：生命值、護盾、彈藥和手榴彈
+Shield (%)
+= 護盾 （%）
+Battery used (%)
+= 已用電量 （%）
+Heroic
+= 英雄
+
+# Thief Gold
+
+A file such as game0001.sav from the SAVES folder of the game. Health is listed once you've been hurt. Health, arrows, potions and bombs. Close the game first.
+= 遊戲 SAVES 資料夾中如 game0001.sav 的檔案。受過傷後才會顯示生命值。生命值、箭、藥水和炸彈。請先關閉遊戲。
+Game screen: health, arrows, potions and bombs
+= 遊戲畫面：生命值、箭、藥水和炸彈
+Broadhead arrows
+= 寬頭箭
+Water arrows
+= 水箭
+Fire arrows
+= 火箭矢
+Moss arrows
+= 苔蘚箭
+Gas arrows
+= 毒氣箭
+Rope arrows
+= 繩索箭
+Vine arrows
+= 藤蔓箭
+Noisemaker arrows
+= 噪音箭
+Speed potions
+= 速度藥水
+Breath potions
+= 呼吸藥水
+Invisibility potions
+= 隱身藥水
+Slow-fall potions
+= 緩降藥水
+Holy water
+= 聖水
+Flash bombs
+= 閃光彈
+Flash mines
+= 閃光地雷
+Explosive mines
+= 爆炸地雷
+Gas mines
+= 毒氣地雷
+Scouting orbs
+= 偵察球
+Frogbeast eggs
+= 蛙獸蛋
+Loot from finished missions
+= 已完成任務的戰利品
+Kills in finished missions
+= 已完成任務的擊殺數
+
+Garrett
+= Garrett
+
+# Blood
+
+GAME0000.SAV or the like, from the game folder. Saves from the unpatched first release and from newer ports of the game can't be opened. Health, armor, ammo, weapons and items. Close the game first.
+= 遊戲資料夾中的 GAME0000.SAV 等檔案。未安裝修正檔的初版和較新移植版的存檔無法開啟。生命值、護甲、彈藥、武器和物品。請先關閉遊戲。
+Pitchfork
+= 草叉
+Dynamite bundles
+= 炸藥束
+Spray can
+= 噴霧罐
+Tesla cannon
+= 特斯拉炮
+Life leech
+= 生命吸取者
+Voodoo doll
+= 巫毒娃娃
+Proximity dynamite
+= 感應炸藥
+Remote dynamite
+= 遙控炸藥
+Napalm cans
+= 凝固汽油罐
+Spray can fuel
+= 噴霧罐燃料
+Tesla charges
+= 特斯拉充能
+Trapped souls
+= 被困的靈魂
+Voodoo doll pins
+= 巫毒娃娃的針
+Doctor's bag (%)
+= 醫生包 （%）
+Diving suit (%)
+= 潛水服 （%）
+Crystal ball (%)
+= 水晶球 （%）
+Beast vision (%)
+= 野獸視覺 （%）
+Jump boots (%)
+= 跳躍靴 （%）
+Spirit armor
+= 靈魂護甲
+
+# Oddworld: Abe's Oddysee
+
+A .sav file from the game folder. Rescued and killed together can't pass 99. Rescued Mudokons. Close the game first.
+= 遊戲資料夾中的 .sav 檔案。獲救與死亡的總數不能超過 99。獲救的穆多肯人。請先關閉遊戲。
+Game screen: rescued Mudokons
+= 遊戲畫面：獲救的穆多肯人
+Rescued
+= 獲救
+Mudokons
+= 穆多肯人
+
+# Oddworld: Abe's Exoddus
+
+A .sav file from the game folder. Rescued and killed together can't pass 300. Rescued Mudokons. Close the game first.
+= 遊戲資料夾中的 .sav 檔案。獲救與死亡的總數不能超過 300。獲救的穆多肯人。請先關閉遊戲。
+
+# Blade Runner
+
+A .SAV file from the SAVE folder in the game folder. Saves made by ScummVM can't be opened. Chinyen, difficulty and special ammo. Close the game first.
+= 遊戲資料夾裡 SAVE 資料夾中的 .SAV 檔案。無法開啟 ScummVM 的存檔。欽元、難度和特殊彈藥。請先關閉遊戲。
+Game screen: chinyen, difficulty and special ammo
+= 遊戲畫面：欽元、難度和特殊彈藥
+McCoy
+= 麥考伊
+Chinyen
+= 欽元
+Bullet Bob's rounds
+= 子彈鮑勃的彈藥
+Izo's rounds
+= 伊佐的彈藥
+
+# Beyond Good & Evil
+
+slot0.sav to slot4.sav, in the game folder. Units. Close the game first.
+= 遊戲資料夾裡的 slot0.sav 到 slot4.sav。貨幣。請先關閉遊戲。
+Game screen: units
+= 遊戲畫面：貨幣
+
+# Vampire: The Masquerade - Redemption
+
+The file !main.nsg in the folder of a save, such as SaveGames\SP0 in the game folder. Money, experience, health, blood, humanity, strength, dexterity and stamina. Close the game first.
+= 存檔資料夾裡的 !main.nsg 檔案，例如遊戲資料夾中的 SaveGames\SP0。金錢、經驗、生命值、血、人性、力量、敏捷和耐力。請先關閉遊戲。
+Game screen: money, experience, health, blood, humanity, strength, dexterity and stamina
+= 遊戲畫面：金錢、經驗、生命值、血、人性、力量、敏捷和耐力
+
+# Command & Conquer: Renegade
+
+A .sav file from the Data\save folder in the game folder. Health, armor and ammo. Close the game first.
+= 遊戲資料夾裡 Data\save 資料夾中的 .sav 檔案。生命值、護甲和彈藥。請先關閉遊戲。
 100cc: Flower Cup
 = 100cc：花朵盃
 
@@ -58333,3 +59180,880 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = 遊戲畫面：水晶、Rot、生命值升級、能力和帽子
+
+# Deadpool
+
+The .profile file from Documents\My Games\Deadpool\SaveData. Deadpool points, weapons and upgrades. Close the game first.
+= 文件\My Games\Deadpool\SaveData 中的 .profile 檔案。死侍點數、武器和升級。請先關閉遊戲。
+Game screen: Deadpool points, weapons and upgrades
+= 遊戲畫面：死侍點數、武器和升級
+Bear traps
+= 捕熊夾
+Bigger momentum bonus
+= 動量獎勵提升
+Carry more items
+= 攜帶更多物品
+Charge speed
+= 充能速度
+Charged pulse rifle shots
+= 脈衝步槍充能射擊
+Combo
+= 連擊
+Combos restore health
+= 連擊恢復生命值
+Critical hits in combos
+= 連擊中觸發爆擊
+Critical hits more often
+= 爆擊更頻繁
+DP gain
+= DP 獲取量
+Deadpool points
+= 死侍點數
+Evade several times
+= 連續閃避
+Flaming pistol shots
+= 手槍火焰彈
+Health restored more often
+= 更頻繁恢復生命值
+Hit back when knocked out of a combo
+= 連擊被打斷時反擊
+Invincible during momentum attacks
+= 動量攻擊期間無敵
+Katanas
+= 武士刀
+Land mines
+= 地雷
+Less damage when knocked out of a combo
+= 連擊被打斷時傷害降低
+Magazine size
+= 彈匣容量
+Momentum back from ranged momentum attacks
+= 遠程動量攻擊恢復動量
+Momentum bonus more often
+= 動量獎勵更頻繁
+Momentum from combos
+= 連擊獲得動量
+Momentum lasts longer
+= 動量持續更久
+Momentum when knocked out of a combo
+= 連擊被打斷時獲得動量
+More ammo
+= 彈藥上限提升
+More health
+= 生命值上限提升
+More health restored
+= 生命值恢復量提升
+Pulse rifles
+= 脈衝步槍
+Sai
+= 鐵尺
+Sledgehammers
+= 大鎚
+Stronger critical hits
+= 爆擊傷害提升
+Stronger momentum attacks by button mashing
+= 連按強化動量攻擊
+
+# Manhunt (2003)
+
+MANHUNT0.SAV or the like from Documents\Manhunt User Files\SaveGames. Health and ammo. Close the game first.
+= 文件\Manhunt User Files\SaveGames 中的 MANHUNT0.SAV 等檔案。生命值和彈藥。請先關閉遊戲。
+Nail gun
+= 釘槍
+Tranquilizer rifle
+= 麻醉步槍
+Colt Commando
+= 柯爾特突擊隊員
+Large gun
+= 大型槍械
+Small gun
+= 小型槍械
+Large gun ammo
+= 大型槍械彈藥
+Small gun ammo
+= 小型槍械彈藥
+
+# Ninja Gaiden Sigma
+
+A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence. Close the game first.
+= 文件\KoeiTecmo 中遊戲資料夾裡的 .DAT 檔案。精華。請先關閉遊戲。
+Game screen: essence
+= 遊戲畫面：精華
+
+# Resident Evil 4 (2007)
+
+savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health and ammo. Close the game first.
+= 遊戲資料夾中的 savedata.dat。重製版和 Ultimate HD Edition 使用其他存檔格式。比塞塔、生命值和彈藥。請先關閉遊戲。
+Game screen: pesetas, health and ammo
+= 遊戲畫面：比塞塔、生命值和彈藥
+Handgun ammo
+= 手槍子彈
+TMP ammo
+= TMP 子彈
+Handcannon ammo
+= 手炮子彈
+Mine-darts
+= 飛鏢雷
+Bowgun bolts
+= 弩箭
+Ashley's health
+= 艾許莉的生命值
+
+# Duke Nukem Forever
+
+last.dcp from Steam's cloud folder or the game's System folder. Ego and ammo. Close the game first.
+= Steam 雲端資料夾或遊戲 System 資料夾中的 last.dcp。自尊值和彈藥。請先關閉遊戲。
+Game screen: ego and ammo
+= 遊戲畫面：自尊值和彈藥
+Ego
+= 自尊值
+Highest ego
+= 最大自尊值
+Ripper ammo
+= Ripper 子彈
+Devastator rockets
+= Devastator 火箭彈
+Railgun ammo
+= 軌道炮彈藥
+Shrink ray ammo
+= 縮小射線彈藥
+Freeze ray ammo
+= 冰凍射線彈藥
+AT laser ammo
+= AT 雷射彈藥
+AT captain laser ammo
+= AT 隊長雷射彈藥
+Enforcer gun ammo
+= Enforcer 彈藥
+Trip mines
+= 絆雷
+
+# Tony Hawk's Pro Skater 2
+
+A THPS2 CAREER .SAV file from the game folder. Cash and skater stats. Close the game first.
+= 遊戲資料夾中的 THPS2 CAREER .SAV 檔案。現金和滑手屬性。請先關閉遊戲。
+Game screen: cash and skater stats
+= 遊戲畫面：現金和滑手屬性
+Skaters
+= 滑手
+Hangtime
+= 滯空時間
+Ollie
+= 豚跳
+Landing
+= 落地
+Switch stance
+= 反腳站姿
+Rail balance
+= 滑桿平衡
+Lip balance
+= 檯緣平衡
+Manuals
+= 平衡滑行
+Two-handed melee
+= 雙手近戰
+
+One-handed melee
+= 單手近戰
+
+Find traps and secret doors
+= 發現陷阱和暗門
+
+Lockpick and disarm traps
+= 開鎖和拆除陷阱
+
+Divine Favor
+= 神恩
+
+Smite
+= 懲擊
+
+Wounding
+= 致傷
+
+Equipped charm
+= 已裝備的護符
+
+Ready to use
+= 可直接使用
+
+Four pieces of a crafting material make one.
+= 製作材料每四份合為一個。
+
+USR-DATA from %USERPROFILE%\Saved Games\The Last of Us Part I\users\<id>\savedata\SAVEFILE<slot>. Health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon. Close the game first.
+= %USERPROFILE%\Saved Games\The Last of Us Part I\users\<id>\savedata\SAVEFILE<slot> 中的 USR-DATA。生命值、補給品、零件、製作材料、成品道具、彈藥和每把武器裡的子彈。請先關閉遊戲。
+
+Game screen: health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon
+= 遊戲畫面：生命值、補給品、零件、製作材料、成品道具、彈藥和每把武器裡的子彈
+
+USR-DATA from Documents\The Last of Us Part II\<id>\savedata\SAVEFILE<slot>. Health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon. Close the game first.
+= Documents\The Last of Us Part II\<id>\savedata\SAVEFILE<slot> 中的 USR-DATA。生命值、補給品、零件、製作材料、成品道具、彈藥和每把武器裡的子彈。請先關閉遊戲。
+
+Between cycles
+= 循環之間保留
+
+Suspended cycle
+= 暫停的循環
+
+Ether
+= 乙太
+
+Obolites
+= 奧波勒斯
+
+Door keys
+= 門鑰匙
+
+Weapon traits
+= 武器特性
+
+SaveProfile.sav, SaveProfile.susres.sav from %LOCALAPPDATA%\Returnal\Steam\Saved\SaveGames. Ether and weapon trait levels in the first, and the obolites, keys, proficiency and weapon level of a suspended cycle in the second. Close the game first.
+= %LOCALAPPDATA%\Returnal\Steam\Saved\SaveGames 中的 SaveProfile.sav, SaveProfile.susres.sav。前者有乙太和武器特性等級，後者有暫停循環中的奧波勒斯、鑰匙、熟練度和武器等級。請先關閉遊戲。
+
+Game screen: ether and weapon trait levels in the first, and the obolites, keys, proficiency and weapon level of a suspended cycle in the second
+= 遊戲畫面：前者有乙太和武器特性等級，後者有暫停循環中的奧波勒斯、鑰匙、熟練度和武器等級
+
+Green leaves
+= 綠葉
+
+Bio points
+= 生化點數
+
+Syringes
+= 注射器
+
+BIOMUTANT_SaveGame<number>.sav from %LOCALAPPDATA%\Biomutant\Saved\SaveGames. Green leaves, level, experience, attributes, upgrade, Bio and Psi points, crafting resources and healing supplies. Close the game first.
+= %LOCALAPPDATA%\Biomutant\Saved\SaveGames 中的 BIOMUTANT_SaveGame<number>.sav。綠葉、等級、經驗、屬性、升級點數、生化點數、靈能點數、製作材料和治療用品。請先關閉遊戲。
+
+Game screen: green leaves, level, experience, attributes, upgrade, Bio and Psi points, crafting resources and healing supplies
+= 遊戲畫面：綠葉、等級、經驗、屬性、升級點數、生化點數、靈能點數、製作材料和治療用品
+
+Xeno samples
+= 異形樣本
+
+Physicians
+= 醫生
+
+Sentry guns
+= 哨戒炮
+
+Ammo clips
+= 彈匣
+
+Lost health
+= 損失的生命值
+
+The Otago or a mission from %LOCALAPPDATA%\ASF\Saved\SaveGames. Materials, xeno samples, engineers, physicians, tools, medikits, sentry guns, and each marine's experience and lost health. Close the game first.
+= %LOCALAPPDATA%\ASF\Saved\SaveGames 中的 The Otago or a mission。材料、異形樣本、工程師、醫生、工具、醫療包、哨戒炮，以及每名陸戰隊員的經驗和損失的生命值。請先關閉遊戲。
+
+Game screen: materials, xeno samples, engineers, physicians, tools, medikits, sentry guns, and each marine's experience and lost health
+= 遊戲畫面：材料、異形樣本、工程師、醫生、工具、醫療包、哨戒炮，以及每名陸戰隊員的經驗和損失的生命值
+
+Otago and mission saves (.sav)
+= 奧塔哥號和任務存檔 (.sav)
+
+sable_data_* from AppData\LocalLow\Shedworks\Sable\SaveData. Cuts and everything you carry, with how many. Close the game first.
+= AppData\LocalLow\Shedworks\Sable\SaveData 中的 sable_data_*。貨幣 Cuts 以及你攜帶的所有物品和數量。請先關閉遊戲。
+
+Game screen: Cuts and everything you carry, with how many
+= 遊戲畫面：貨幣 Cuts 以及你攜帶的所有物品和數量
+
+Slot1.es3 from CrimeCleaner_Data\Saves\. Money, perk points, hazard money and points, and the score, time and pay of every finished mission. Close the game first.
+= CrimeCleaner_Data\Saves\ 中的 Slot1.es3。金錢、技能點、危險津貼和危險點數，以及每個已完成任務的評分、時間和報酬。請先關閉遊戲。
+
+Game screen: money, perk points, hazard money and points, and the score, time and pay of every finished mission
+= 遊戲畫面：金錢、技能點、危險津貼和危險點數，以及每個已完成任務的評分、時間和報酬
+
+Career0.sav from %LOCALAPPDATA%\TaxiLife\Saved\SaveGames. Money (in cents), experience, skill points and skill levels of every autosave and save in the career file. The first autosave is the newest. Close the game first.
+= %LOCALAPPDATA%\TaxiLife\Saved\SaveGames 中的 Career0.sav。職業存檔中每個自動存檔和手動存檔的金錢（以分為單位）、經驗、技能點和技能等級。第一個自動存檔是最新的。請先關閉遊戲。
+
+Game screen: money (in cents), experience, skill points and skill levels of every autosave and save in the career file. The first autosave is the newest
+= 遊戲畫面：職業存檔中每個自動存檔和手動存檔的金錢（以分為單位）、經驗、技能點和技能等級。第一個自動存檔是最新的
+
+Save0.sav from %LOCALAPPDATA%\TrailOut\Saved\SaveGames. Money, fans, the cars you own and your records. Close the game first.
+= %LOCALAPPDATA%\TrailOut\Saved\SaveGames 中的 Save0.sav。金錢、粉絲、你擁有的車輛和紀錄。請先關閉遊戲。
+
+Game screen: money, fans, the cars you own and your records
+= 遊戲畫面：金錢、粉絲、你擁有的車輛和紀錄
+
+GameProgression.sav from %LOCALAPPDATA%\3DClouds\KOS\Saved\SaveGames. Gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots. The slot you play keeps its own copy: give it the same values. Close the game first.
+= %LOCALAPPDATA%\3DClouds\KOS\Saved\SaveGames 中的 GameProgression.sav。金幣、補給、船體、船員和船帆、等級、經驗、天賦點、銀行和存檔位。你所玩的存檔位有自己的副本，請填入相同的數值。請先關閉遊戲。
+
+Game screen: gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots. The slot you play keeps its own copy: give it the same values
+= 遊戲畫面：金幣、補給、船體、船員和船帆、等級、經驗、天賦點、銀行和存檔位。你所玩的存檔位有自己的副本，請填入相同的數值
+
+Campaign_*.dat from AppData\LocalLow\FlamingFowlStudios\Gloomhaven\GloomSaves. Each mercenary's gold, experience, level and perk points, the prosperity, reputation (from -20 to 20) and party gold. Close the game first.
+= AppData\LocalLow\FlamingFowlStudios\Gloomhaven\GloomSaves 中的 Campaign_*.dat。每名傭兵的金幣、經驗、等級和專精點，繁榮度、聲望（-20 到 20）和隊伍金幣。請先關閉遊戲。
+
+Game screen: each mercenary's gold, experience, level and perk points, the prosperity, reputation (from -20 to 20) and party gold
+= 遊戲畫面：每名傭兵的金幣、經驗、等級和專精點，繁榮度、聲望（-20 到 20）和隊伍金幣
+
+SaveData 0.sav from ZingangGame\Saved\SaveGames. Money, data disks, health and stamina. Close the game first.
+= ZingangGame\Saved\SaveGames 中的 SaveData 0.sav。金錢、數據碟、生命值和耐力。請先關閉遊戲。
+
+Game screen: money, data disks, health and stamina
+= 遊戲畫面：金錢、數據碟、生命值和耐力
+
+CristalesSaveData.csd from AppData\LocalLow\Dreams Uncorpored LLC\Cristales. The gold of every save slot, and the level, experience, HP and MP of everyone in the party. Close the game first.
+= AppData\LocalLow\Dreams Uncorpored LLC\Cristales 中的 CristalesSaveData.csd。每個存檔位的金幣，以及隊伍所有成員的等級、經驗、HP 和 MP。請先關閉遊戲。
+
+Game screen: the gold of every save slot, and the level, experience, HP and MP of everyone in the party
+= 遊戲畫面：每個存檔位的金幣，以及隊伍所有成員的等級、經驗、HP 和 MP
+
+SaveData_1.sav from AppData\LocalLow\Zoink Games\Lost In Random. The coins you carry. Close the game first.
+= AppData\LocalLow\Zoink Games\Lost In Random 中的 SaveData_1.sav。你身上的硬幣。請先關閉遊戲。
+
+Game screen: the coins you carry
+= 遊戲畫面：你身上的硬幣
+
+CareerSlot_SaveName.sav from %USERPROFILE%\Saved Games\CrimeBoss. Cash, soldiers, police investigation and heat, and the level, injuries, cut, jobs per day and upkeep of every heister. Close the game first.
+= %USERPROFILE%\Saved Games\CrimeBoss 中的 CareerSlot_SaveName.sav。現金、士兵、警方調查和通緝熱度，以及每名劫匪的等級、傷勢、分成、每日行動數和維持費。請先關閉遊戲。
+
+Game screen: cash, soldiers, police investigation and heat, and the level, injuries, cut, jobs per day and upkeep of every heister
+= 遊戲畫面：現金、士兵、警方調查和通緝熱度，以及每名劫匪的等級、傷勢、分成、每日行動數和維持費
+
+*.sav from AppData\LocalLow\Ocean Drive Studio\Lost Eidolons\Saves. Money, the level and experience of everyone in the company, weapon and magic masteries, and friendships. Close the game first.
+= AppData\LocalLow\Ocean Drive Studio\Lost Eidolons\Saves 中的 *.sav。金錢、隊伍中每個人的等級和經驗、武器和魔法精通，以及友誼。請先關閉遊戲。
+
+Game screen: money, the level and experience of everyone in the company, weapon and magic masteries, and friendships
+= 遊戲畫面：金錢、隊伍中每個人的等級和經驗、武器和魔法精通，以及友誼
+
+*.sav from %USERPROFILE%\Saved Games\Nightdive Studios\SystemShock\Saved\SaveGames. Health, energy, and how many of each item, patch and kind of ammunition you carry. Close the game first.
+= %USERPROFILE%\Saved Games\Nightdive Studios\SystemShock\Saved\SaveGames 中的 *.sav。生命值、能量，以及你攜帶的每種物品、貼片和彈藥的數量。請先關閉遊戲。
+
+Game screen: health, energy, and how many of each item, patch and kind of ammunition you carry
+= 遊戲畫面：生命值、能量，以及你攜帶的每種物品、貼片和彈藥的數量
+
+*.CRAB from AppData\LocalLow\Aggro Crab\AnotherCrabsTreasure. Microplastics, umami crystals, upgrades and stats, and how many of each item, stowaway, technique, shell and costume you have. Close the game first.
+= AppData\LocalLow\Aggro Crab\AnotherCrabsTreasure 中的 *.CRAB。微塑膠、鮮味水晶、強化和屬性，以及每種物品、偷渡者、技能、外殼和服裝的數量。請先關閉遊戲。
+
+Game screen: microplastics, umami crystals, upgrades and stats, and how many of each item, stowaway, technique, shell and costume you have
+= 遊戲畫面：微塑膠、鮮味水晶、強化和屬性，以及每種物品、偷渡者、技能、外殼和服裝的數量
+
+savefile from AppData\LocalLow\Morteshka\Black Book\Saves. Money, experience, sins and the day of both autosaves, and how many of each item you carry. Close the game first.
+= AppData\LocalLow\Morteshka\Black Book\Saves 中的 savefile。兩個自動存檔的金錢、經驗、罪孽和天數，以及你攜帶的每種物品的數量。請先關閉遊戲。
+
+Game screen: money, experience, sins and the day of both autosaves, and how many of each item you carry
+= 遊戲畫面：兩個自動存檔的金錢、經驗、罪孽和天數，以及你攜帶的每種物品的數量
+
+LM_SaveGame_V1.0_0.sav from %LOCALAPPDATA%\Loopmancer\Saved\SaveGames. Cash, cores, element bottles, and the upgrade levels of weapons, guns, skill chips and gadgets. Close the game first.
+= %LOCALAPPDATA%\Loopmancer\Saved\SaveGames 中的 LM_SaveGame_V1.0_0.sav。現金、核心、元素瓶，以及武器、槍械、技能晶片和裝置的升級等級。請先關閉遊戲。
+
+Game screen: cash, cores, element bottles, and the upgrade levels of weapons, guns, skill chips and gadgets
+= 遊戲畫面：現金、核心、元素瓶，以及武器、槍械、技能晶片和裝置的升級等級
+
+AccountDataSlot.sav from %LOCALAPPDATA%\GunGraveGore\Saved\SaveGames. DNA points, the upgrades, skills and outfits you bought, and your records. Close the game first.
+= %LOCALAPPDATA%\GunGraveGore\Saved\SaveGames 中的 AccountDataSlot.sav。DNA 點數、已購買的強化、技能和服裝，以及你的紀錄。請先關閉遊戲。
+
+Game screen: DNA points, the upgrades, skills and outfits you bought, and your records
+= 遊戲畫面：DNA 點數、已購買的強化、技能和服裝，以及你的紀錄
+
+PlayerProfile.sav from %LOCALAPPDATA%\hotwheels2\Saved\SaveGames. Coins, upgrade kits, skill points, spin tokens and totals. Close the game first.
+= %LOCALAPPDATA%\hotwheels2\Saved\SaveGames 中的 PlayerProfile.sav。金幣、升級套件、技能點、轉盤代幣和總計。請先關閉遊戲。
+
+Game screen: coins, upgrade kits, skill points, spin tokens and totals
+= 遊戲畫面：金幣、升級套件、技能點、轉盤代幣和總計
+
+Slot1.sav from %LOCALAPPDATA%\DXM\Saved\SaveGames. Money, ice cream tokens, mercenary rank, and how many of each attachment you own. Close the game first.
+= %LOCALAPPDATA%\DXM\Saved\SaveGames 中的 Slot1.sav。金錢、冰淇淋代幣、傭兵等級，以及你擁有的每種附件的數量。請先關閉遊戲。
+
+Game screen: money, ice cream tokens, mercenary rank, and how many of each attachment you own
+= 遊戲畫面：金錢、冰淇淋代幣、傭兵等級，以及你擁有的每種附件的數量
+
+*.sav from %APPDATA%\RiseOfIndustry. Money, and unlimited money on or off. Close the game first.
+= %APPDATA%\RiseOfIndustry 中的 *.sav。金錢，以及無限金錢的開關。請先關閉遊戲。
+
+Game screen: money, and unlimited money on or off
+= 遊戲畫面：金錢，以及無限金錢的開關
+
+JDMSlot_S_b_*.sav from %LOCALAPPDATA%\JDM\Saved\SaveGames. Money, reputation and your driving records. Close the game first.
+= %LOCALAPPDATA%\JDM\Saved\SaveGames 中的 JDMSlot_S_b_*.sav。金錢、聲望和你的駕駛紀錄。請先關閉遊戲。
+
+Game screen: money, reputation and your driving records
+= 遊戲畫面：金錢、聲望和你的駕駛紀錄
+
+User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health, focus and action points of the party, and the gold, experience and items everyone carries. Close the game first.
+= AppData\LocalLow\IronOak Games\For The King II 中的 User.ftk2。學識，隊伍的生命值、專注和行動點，以及每個人攜帶的金幣、經驗和物品。請先關閉遊戲。
+
+Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
+= 遊戲畫面：學識，隊伍的生命值、專注和行動點，以及每個人攜帶的金幣、經驗和物品
+
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
+= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save 中的 Macro。信用點、已解鎖的角色和武器、裝備組合、聲望和代幣。請先關閉遊戲。
+
+Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
+= 遊戲畫面：信用點、已解鎖的角色和武器、裝備組合、聲望和代幣
+
+AllManagers.dat.bson from AppData\LocalLow\Fallen Tree Games Ltd\The Precinct. Upgrade points and the ammunition for every weapon. Close the game first.
+= AppData\LocalLow\Fallen Tree Games Ltd\The Precinct 中的 AllManagers.dat.bson。升級點數和每種武器的彈藥。請先關閉遊戲。
+
+Game screen: upgrade points and the ammunition for every weapon
+= 遊戲畫面：升級點數和每種武器的彈藥
+
+SteelSeed_Manual_1.sav from %LOCALAPPDATA%\SteelSeed\Saved\SaveGames. Glitch, gadget ammo and energy. Close the game first.
+= %LOCALAPPDATA%\SteelSeed\Saved\SaveGames 中的 SteelSeed_Manual_1.sav。Glitch、裝置彈藥和能量。請先關閉遊戲。
+
+Game screen: Glitch, gadget ammo and energy
+= 遊戲畫面：Glitch、裝置彈藥和能量
+
+SaveGame00_Player.sav from %LOCALAPPDATA%\The First Berserker Khazan\Saved\SaveGames. Gold, Lacrima, skill points and attributes. Close the game first.
+= %LOCALAPPDATA%\The First Berserker Khazan\Saved\SaveGames 中的 SaveGame00_Player.sav。金幣、拉克里瑪、技能點和屬性。請先關閉遊戲。
+
+Game screen: gold, Lacrima, skill points and attributes
+= 遊戲畫面：金幣、拉克里瑪、技能點和屬性
+
+maingame0.sav from %LOCALAPPDATA%\Project_Plague\Saved\<user ID>\GameSlots. Red Mercury, Red Mercury Essence, and every consumable and material carried or in storage. Close the game first.
+= %LOCALAPPDATA%\Project_Plague\Saved\<user ID>\GameSlots 中的 maingame0.sav。紅汞、紅汞精華，以及攜帶和倉庫中的所有消耗品與材料。請先關閉遊戲。
+
+Game screen: Red Mercury, Red Mercury Essence, and every consumable and material carried or in storage
+= 遊戲畫面：紅汞、紅汞精華，以及攜帶和倉庫中的所有消耗品與材料
+
+Save0 from %LOCALAPPDATA%\QZSim\Saved\SaveGames\<Steam ID>. Money, syringes, military and science points, and the food, fuel, medicine and ammunition of the base. Close the game first.
+= %LOCALAPPDATA%\QZSim\Saved\SaveGames\<Steam ID> 中的 Save0。金錢、注射器、軍事和科學點數，以及基地的食物、燃料、藥品和彈藥。請先關閉遊戲。
+
+Game screen: money, syringes, military and science points, and the food, fuel, medicine and ammunition of the base
+= 遊戲畫面：金錢、注射器、軍事和科學點數，以及基地的食物、燃料、藥品和彈藥
+
+Microplastics
+= 微塑膠
+
+Umami crystals
+= 鮮味水晶
+
+Umami
+= 鮮味
+
+Shell health
+= 外殼生命值
+
+Fork
+= 叉子
+
+Heartkelp strength
+= 心形海帶強度
+
+Heartkelp pods
+= 心形海帶數量
+
+Umami charges
+= 鮮味充能
+
+Barbed hooks carried
+= 可攜帶的倒鉤
+
+Stowaways
+= 偷渡客
+
+Umami techniques
+= 鮮味技巧
+
+Home autosave
+= 家中自動存檔
+
+Soldiers ready to fight
+= 可作戰士兵
+
+Police investigation
+= 警方調查
+
+Cut (%)
+= 分成 (%)
+
+Jobs per day
+= 每日任務數
+
+Upkeep
+= 維護費
+
+Hired heisters
+= 僱用的劫匪
+
+Hazard money
+= 危險津貼
+
+Hazard points
+= 危險點數
+
+Finished missions
+= 已完成任務
+
+Cleaning score
+= 清潔得分
+
+Time (s)
+= 時間（秒）
+
+Pay
+= 報酬
+
+Gold, first slot
+= 金幣（第一個存檔位）
+
+Waiting
+= 待命
+
+Ice cream tokens
+= 冰淇淋代幣
+
+Mercenary rank
+= 傭兵等級
+
+Attachments
+= 配件
+
+Data disks
+= 資料磁碟
+
+Belongings
+= 隨身物品
+
+Belongings 1
+= 隨身物品 1
+
+Belongings 2
+= 隨身物品 2
+
+Belongings 3
+= 隨身物品 3
+
+Belongings 4
+= 隨身物品 4
+
+Gold donated to the temple
+= 捐給神殿的金幣
+
+Perk checks
+= 特長勾選
+
+Donations
+= 捐款
+
+DNA points
+= DNA 點數
+
+Laboratory
+= 實驗室
+
+DNA points spent
+= 已用 DNA 點數
+
+Fury kills
+= 狂怒擊殺
+
+Executions
+= 處決
+
+Objects destroyed
+= 摧毀的物體
+
+Bursts
+= 爆發
+
+Upgrades and skills bought
+= 已購買的升級和技能
+
+Upgrade kits
+= 升級套件
+
+Spin tokens
+= 抽獎代幣
+
+Upgrade kits collected
+= 累計升級套件
+
+Skill points collected
+= 累計技能點
+
+Spin tokens collected
+= 累計抽獎代幣
+
+Money won
+= 贏得的金錢
+
+Drift points
+= 漂移點數
+
+Best drift (points)
+= 最佳漂移（分數）
+
+Longest drift (distance)
+= 最長漂移（距離）
+
+Longest drift (time)
+= 最長漂移（時間）
+
+Hold
+= 貨艙
+
+Cores
+= 核心
+
+Element bottles
+= 元素瓶
+
+Combo hits
+= 連擊數
+
+Gun upgrades
+= 槍械升級
+
+Skill chip upgrades
+= 技能晶片升級
+
+Gadget upgrades
+= 裝置升級
+
+Retreats
+= 撤退
+
+Weapons and armor
+= 武器和護甲
+
+Cloth armor
+= 布甲
+
+Leather armor
+= 皮甲
+
+Plate armor
+= 板甲
+
+Riding and magic
+= 騎術和魔法
+
+Elemental magic
+= 元素魔法
+
+Dark magic
+= 黑暗魔法
+
+Light magic
+= 光明魔法
+
+Loadouts unlocked
+= 已解鎖配裝
+
+Checkpoint
+= 檢查站
+
+Military points
+= 軍事點數
+
+Quarantine medicine
+= 隔離藥品
+
+Unlimited money
+= 無限金錢
+
+Cuts
+= 卡茨
+
+Glitch
+= Glitch
+
+Gadget ammo
+= 裝置彈藥
+
+Newest autosave
+= 最新自動存檔
+
+Autosaves
+= 自動存檔
+
+Your own saves
+= 手動存檔
+
+Skill levels, autosaves
+= 技能等級（自動存檔）
+
+Ride hailing
+= 叫車服務
+
+Law obedience
+= 守法
+
+Lacrima
+= 拉克里瑪
+
+Weapon mastery
+= 武器精通
+
+Attributes (names as in the save)
+= 屬性（存檔中的名稱）
+
+Metal detector allowed
+= 可用金屬探測器
+
+Partner does the paperwork
+= 搭檔處理文書
+
+Special handgun
+= 特殊手槍
+
+9 mm submachine gun
+= 9 毫米衝鋒槍
+
+V80 MP
+= V80 MP
+
+ARM-16
+= ARM-16
+
+SV-47
+= SV-47
+
+Semi-automatic rifle
+= 半自動步槍
+
+Pump shotgun
+= 泵動霰彈槍
+
+Automatic shotgun
+= 自動霰彈槍
+
+Sawed-off shotgun
+= 短管霰彈槍
+
+Stun gun
+= 電擊槍
+
+Fire extinguisher
+= 滅火器
+
+Top speed (km/h)
+= 最高速度（公里/時）
+
+Red Mercury
+= 紅汞
+
+Red Mercury Essence
+= 紅汞精華
+
+Madness
+= 心魔
+
+Red Mercury left where you fell
+= 死亡處遺留的紅汞
+
+Consumables in storage
+= 倉庫中的消耗品
+
+*_SaveSlot.hrs from %LOCALAPPDATA%\CarDealerSimulator\Saved. Money, reputation, bills, and the mileage and condition of every car. Close the game first.
+= %LOCALAPPDATA%\CarDealerSimulator\Saved 中的 *_SaveSlot.hrs。金錢、聲望、帳單，以及每輛車的里程和車況。請先關閉遊戲。
+
+Game screen: money, reputation, bills, and the mileage and condition of every car
+= 遊戲畫面：金錢、聲望、帳單，以及每輛車的里程和車況
+
+*.gd from AppData\LocalLow\Clover Bite\GRIME\Save Files. Mass, Ardor, hunt points and Breath. Close the game first.
+= AppData\LocalLow\Clover Bite\GRIME\Save Files 中的 *.gd。質量、熱忱、狩獵點數和氣息。請先關閉遊戲。
+
+Game screen: Mass, Ardor, hunt points and Breath
+= 遊戲畫面：質量、熱忱、狩獵點數和氣息
+
+Second repair machine
+= 第二台維修機
+
+Electric tools
+= 電動工具
+
+Yours
+= 歸你所有
+
+Cleaned (0 to 1)
+= 清潔度（0 到 1）
+
+Rust removed (0 to 1)
+= 除鏽程度（0 到 1）
+
+Engine condition (0 to 1)
+= 引擎狀況（0 到 1）
+
+Ardor
+= 熱忱
+
+Hunt points
+= 狩獵點數
+
+Ardor on your last vessel
+= 上一具軀殼上的熱忱
+
+Dealership
+= 車行
+
+CrimeCleaner_Data\Saves in the game folder
+= 遊戲資料夾中的 CrimeCleaner_Data\Saves
+
+ZingangGame\Saved\SaveGames in the game folder or %LOCALAPPDATA%
+= 遊戲資料夾或 %LOCALAPPDATA% 中的 ZingangGame\Saved\SaveGames
+
+%USERPROFILE%\Saved Games\CrimeBoss\Steam\Saved\SaveGames (Epic instead of Steam for that version)
+= %USERPROFILE%\Saved Games\CrimeBoss\Steam\Saved\SaveGames（Epic 版為 Epic 而非 Steam）
+
+%LOCALAPPDATA%\DXM\Saved\SaveGames (Saved_EOS for the Epic version)
+= %LOCALAPPDATA%\DXM\Saved\SaveGames（Epic 版為 Saved_EOS）
+
+Officer
+= 警官
+
+Hacker
+= 駭客
+
+Kril
+= 克里爾
+
+Outer
+= Outer
+
+Rayton
+= 雷頓
+
+Xiang Zixu
+= Xiang Zixu
+
+Zoe
+= 佐伊
+
+Khazan
+= 卡贊
+
+Wuchang
+= 無常
+
+DeadIsland2SaveGame.sav from %LOCALAPPDATA%\DeadIsland\Saved\SaveGames. Money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon. Close the game first.
+= %LOCALAPPDATA%\DeadIsland\Saved\SaveGames 中的 DeadIsland2SaveGame.sav。金錢、經驗、醫療包、保險絲、製作材料、殭屍部位、彈藥，以及每把武器的等級。請先關閉遊戲。
+
+Game screen: money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon
+= 遊戲畫面：金錢、經驗、醫療包、保險絲、製作材料、殭屍部位、彈藥，以及每把武器的等級
+
+Zombie parts
+= 殭屍部位
+
+Fuses
+= 保險絲
+
+The .dat file named after the campaign
+= 以戰役命名的 .dat 檔案
+
+The file with SaveData and the slot number
+= 帶有 SaveData 和存檔位編號的檔案
+
+a .sav file named after the save
+= 以存檔命名的 .sav 檔案
+
+a .sav file with a number and a code in its name
+= 名稱中帶有編號和代碼的 .sav 檔案
+
+sable_data_ and eight letters
+= sable_data_ 加八個字母
+
+savefile (no extension)
+= savefile（無副檔名）
+
+Sets every material in this tab to 99, the most one character can carry.
+= 將此分頁中的所有材料設為 99，即一個角色最多能攜帶的數量。
+
+Ellie
+= 艾莉
+
+Abby
+= 艾比

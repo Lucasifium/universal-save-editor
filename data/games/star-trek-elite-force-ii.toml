@@ -1,0 +1,19 @@
+name = "Star Trek: Elite Force II"
+tab = "Player"
+accent = [52, 96, 150]
+kind = "Star Trek: Elite Force II save"
+markers = ["/Player/Health"]
+subtitle = '''The .sav file from the game's base\save folder, inside the folder named after the save. Health and ammo. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

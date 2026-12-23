@@ -1,0 +1,35 @@
+name = "Hard to Be a God"
+tab = "Hero"
+accent = [110, 100, 70]
+kind = "XML"
+markers = ["/Root/hero/rpg/params/@money", "/Root/hero/rpg/params/@lt_wpn"]
+subtitle = '''<map>.mpak (one file per map; use the one you are on) from Hard to Be a God\QuickSave. Money, experience, skill points, health, energy and skills. Close the game first.'''
+tiles = [
+    ["Money", "/Root/hero/rpg/params/@money"],
+    ["Experience", "/Root/hero/rpg/params/@xp"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Money", "/Root/hero/rpg/params/@money"],
+    ["Experience", "/Root/hero/rpg/params/@xp"],
+    ["Skill points", "/Root/hero/rpg/params/@sp"],
+    ["Health", "/Root/hero/rpg/params/@hp"],
+    ["Maximum health", "/Root/hero/rpg/params/@max_hp"],
+    ["Energy", "/Root/hero/rpg/params/@ep"],
+    ["Maximum energy", "/Root/hero/rpg/params/@max_ep"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Light weapons", "/Root/hero/rpg/params/@lt_wpn"],
+    ["Swords", "/Root/hero/rpg/params/@sw_wpn"],
+    ["Heavy weapons", "/Root/hero/rpg/params/@hv_wpn"],
+    ["Ranged weapons", "/Root/hero/rpg/params/@ds_wpn"],
+    ["Dexterity", "/Root/hero/rpg/params/@dex"],
+    ["Diplomacy", "/Root/hero/rpg/params/@dip"],
+    ["Stamina", "/Root/hero/rpg/params/@sta"],
+    ["Medicine", "/Root/hero/rpg/params/@med"],
+]

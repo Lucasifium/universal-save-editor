@@ -1,0 +1,22 @@
+name = "Mafia: The City of Lost Heaven"
+tab = "Player"
+accent = [96, 78, 52]
+kind = "Mafia: The City of Lost Heaven save"
+markers = ["/Player/Health"]
+subtitle = '''A file such as mafia000.010 from the savegame folder in the game folder. Health and ammo. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [
+    ["Loaded", "/Loaded"],
+    ["Spare ammo", "/Spare ammo"],
+]

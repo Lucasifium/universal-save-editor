@@ -1,0 +1,24 @@
+name = "Manhunt (2003)"
+tab = "Player"
+accent = [140, 140, 128]
+kind = "Manhunt save"
+markers = ["/Player/Health", "/Player/Scene"]
+subtitle = '''MANHUNT0.SAV or the like from Documents\Manhunt User Files\SaveGames. Health and ammo. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [
+    ["Large gun", "/Large gun"],
+    ["Large gun ammo", "/Large gun ammo"],
+    ["Small gun", "/Small gun"],
+    ["Small gun ammo", "/Small gun ammo"],
+]

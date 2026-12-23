@@ -747,6 +747,502 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# data/games, indies 20
+
+<date>.sav (one file per save, named after it) from <game folder>. Money, experience, health, attributes and weapon skills. Close the game first.
+= <date>.sav (eine Datei pro Spielstand, nach ihm benannt) aus <Spielordner>. Geld, Erfahrung, Gesundheit, Attribute und Waffenfertigkeiten. Schließe zuerst das Spiel.
+
+<map>.mpak (one file per map; use the one you are on) from Hard to Be a God\\QuickSave. Money, experience, skill points, health, energy and skills. Close the game first.
+= <map>.mpak (eine Datei pro Karte; nimm die, auf der du bist) aus Hard to Be a God\QuickSave. Geld, Erfahrung, Fertigkeitspunkte, Gesundheit, Energie und Fertigkeiten. Schließe zuerst das Spiel.
+
+<player>.PLR (one file per character, named after them) from <game folder>\\SAVE\\<player>. Credits and race results. Close the game first.
+= <player>.PLR (eine Datei pro Charakter, nach ihm benannt) aus <Spielordner>\SAVE\<player>. Credits und Rennergebnisse. Schließe zuerst das Spiel.
+
+<save name>.profile (one file per save, named after it) from Mercenaries 2\\SaveGames. Money, fuel and the stock of airstrikes. Close the game first.
+= <save name>.profile (eine Datei pro Spielstand, nach ihm benannt) aus Mercenaries 2\SaveGames. Geld, Treibstoff und der Vorrat an Luftschlägen. Schließe zuerst das Spiel.
+
+Airstrikes
+= Luftschläge
+
+Artillery strikes
+= Artillerieschläge
+
+Bombing runs
+= Bombenangriffe
+
+Bunker busters
+= Bunkerbrecher
+
+CTW_<campaign>.sav (one file per save, named after it) from Documents\\My Games\\Rise of Legends\\<player>\\Saves. Wealth, and military, research, magic and hero points of the campaign. Close the game first.
+= CTW_<campaign>.sav (eine Datei pro Spielstand, nach ihm benannt) aus Documents\My Games\Rise of Legends\<player>\Saves. Reichtum sowie Militär-, Forschungs-, Magie- und Heldenpunkte der Kampagne. Schließe zuerst das Spiel.
+
+Cluster bombs
+= Streubomben
+
+Combat air patrols
+= Jagdpatrouillen
+
+Crystals (Toy Story)
+= Kristalle (Toy Story)
+
+DMSaveGameData_0.sav from %LOCALAPPDATA%\\JDGame\\Saved\\SaveGames. The tickets you hold. Close the game first.
+= DMSaveGameData_0.sav aus %LOCALAPPDATA%\JDGame\Saved\SaveGames. Deine Tickets. Schließe zuerst das Spiel.
+
+Daisy cutters
+= Daisy Cutter
+
+Finishes
+= Zieleinläufe
+
+First places
+= Erste Plätze
+
+Fuel-air bombs
+= Aerosolbomben
+
+Game screen: credits and race results
+= Spielansicht: Credits und Rennergebnisse
+
+Game screen: gold, experience, potions, ammunition and crafting parts
+= Spielansicht: Gold, Erfahrung, Tränke, Munition und Herstellungsteile
+
+Game screen: level, experience, skill points, health and shield
+= Spielansicht: Stufe, Erfahrung, Fertigkeitspunkte, Gesundheit und Schild
+
+Game screen: money, experience, health, attributes and weapon skills
+= Spielansicht: Geld, Erfahrung, Gesundheit, Attribute und Waffenfertigkeiten
+
+Game screen: money, experience, skill points, health, energy and skills
+= Spielansicht: Geld, Erfahrung, Fertigkeitspunkte, Gesundheit, Energie und Fertigkeiten
+
+Game screen: money, fuel and the stock of airstrikes
+= Spielansicht: Geld, Treibstoff und der Vorrat an Luftschlägen
+
+Game screen: research samples and the service record
+= Spielansicht: Forschungsproben und die Dienstakte
+
+Game screen: serum, experience of the hero and the companions, potions and crafting parts
+= Spielansicht: Serum, Erfahrung des Helden und der Gefährten, Tränke und Herstellungsteile
+
+Game screen: serum, experience, ammunition, potions and crafting parts
+= Spielansicht: Serum, Erfahrung, Munition, Tränke und Herstellungsteile
+
+Game screen: sparks, and the money of each play set
+= Spielansicht: Funken und das Geld jedes Playsets
+
+Game screen: the gold of all five heroes
+= Spielansicht: das Gold aller fünf Helden
+
+Game screen: the tickets you hold
+= Spielansicht: deine Tickets
+
+Game screen: wealth, and military, research, magic and hero points of the campaign
+= Spielansicht: Reichtum sowie Militär-, Forschungs-, Magie- und Heldenpunkte der Kampagne
+
+Hero points
+= Heldenpunkte
+
+Highest points total
+= Höchste Gesamtpunktzahl
+
+Laser-guided bombs
+= Lasergelenkte Bomben
+
+Long swords
+= Langschwerter
+
+MOAB
+= MOAB
+
+Magic points
+= Magiepunkte
+
+Military points
+= Militärpunkte
+
+Missions fought
+= Gespielte Missionen
+
+Missions won
+= Gewonnene Missionen
+
+Money (Cars)
+= Geld (Cars)
+
+Money (Monsters University)
+= Geld (Die Monster Uni)
+
+Money (Pirates of the Caribbean)
+= Geld (Fluch der Karibik)
+
+Money (The Incredibles)
+= Geld (Die Unglaublichen)
+
+Money (The Lone Ranger)
+= Geld (Lone Ranger)
+
+P0 from %APPDATA%\\Disney Interactive\\Disney Infinity <N>.0\\<account>\\SavedGame\\win32. Sparks, and the money of each play set. Close the game first.
+= P0 aus %APPDATA%\Disney Interactive\Disney Infinity <N>.0\<account>\SavedGame\win32. Funken und das Geld jedes Playsets. Schließe zuerst das Spiel.
+
+Research samples
+= Forschungsproben
+
+Rocket artillery
+= Raketenartillerie
+
+Second places
+= Zweite Plätze
+
+Serum
+= Serum
+
+Service record
+= Dienstakte
+
+Short swords
+= Kurzschwerter
+
+Surgical strikes
+= Präzisionsschläge
+
+Tank busters
+= Panzerknacker
+
+Third places
+= Dritte Plätze
+
+gauntlet_steam_<account>.sav from %APPDATA%\\Arrowhead\\Gauntlet\\saves. The gold of all five heroes. Close the game first.
+= gauntlet_steam_<account>.sav aus %APPDATA%\Arrowhead\Gauntlet\saves. Das Gold aller fünf Helden. Schließe zuerst das Spiel.
+
+helldivers_steam_<account>_user.sav from %APPDATA%\\Arrowhead\\Helldivers\\saves. Research samples and the service record. Close the game first.
+= helldivers_steam_<account>_user.sav aus %APPDATA%\Arrowhead\Helldivers\saves. Forschungsproben und die Dienstakte. Schließe zuerst das Spiel.
+
+save_<date>.fsav (one file per save, named after it) from Documents\\Bound by Flame. Gold, experience, potions, ammunition and crafting parts. Close the game first.
+= save_<date>.fsav (eine Datei pro Spielstand, nach ihm benannt) aus Documents\Bound by Flame. Gold, Erfahrung, Tränke, Munition und Herstellungsteile. Schließe zuerst das Spiel.
+
+save_<date>.fsav (one file per save, named after it) from Documents\\Mars - War Logs. Serum, experience, ammunition, potions and crafting parts. Close the game first.
+= save_<date>.fsav (eine Datei pro Spielstand, nach ihm benannt) aus Documents\Mars - War Logs. Serum, Erfahrung, Munition, Tränke und Herstellungsteile. Schließe zuerst das Spiel.
+
+save_<date>.fsav (one file per save, named after it) from Documents\\The Technomancer. Serum, experience of the hero and the companions, potions and crafting parts. Close the game first.
+= save_<date>.fsav (eine Datei pro Spielstand, nach ihm benannt) aus Documents\The Technomancer. Serum, Erfahrung des Helden und der Gefährten, Tränke und Herstellungsteile. Schließe zuerst das Spiel.
+
+save_<id>.bin (one file per save, named after it) from Documents\\Hard Reset Redux\\profiles\\<profile>. Level, experience, skill points, health and shield. Close the game first.
+= save_<id>.bin (eine Datei pro Spielstand, nach ihm benannt) aus Documents\Hard Reset Redux\profiles\<Profil>. Stufe, Erfahrung, Fertigkeitspunkte, Gesundheit und Schild. Schließe zuerst das Spiel.
+
+# data/games, indies 16b
+
+%USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data
+= %USERPROFILE%\AppData\LocalLow\Joey Drew Studios\Bendy and the Dark Revival\data
+
+*.sav (one file per save, named after it) from <game folder>\\saved. Food, wood and gold of every player on the map. Close the game first.
+= *.sav (eine Datei pro Spielstand, nach ihm benannt) aus <Spielordner>\saved. Nahrung, Holz und Gold aller Spieler auf der Karte. Schließe zuerst das Spiel.
+
+<number>.sav (one file per save, named after it) from Documents\\Command and Conquer Generals Zero Hour Data\\Save. Money and general's points of every player. Close the game first.
+= <number>.sav (eine Datei pro Spielstand, nach ihm benannt) aus Documents\Command and Conquer Generals Zero Hour Data\Save. Geld und Generalspunkte jedes Spielers. Schließe zuerst das Spiel.
+
+<save name>.SV5 (one file per save, named after it) from <game folder>\\Single Player Saved Games. Money and loan of every company. Close the game first.
+= <save name>.SV5 (eine Datei pro Spielstand, nach ihm benannt) aus <Spielordner>\Single Player Saved Games. Geld und Kredit jeder Firma. Schließe zuerst das Spiel.
+
+<save name>.lsb (one file per save, named after it) from Documents\\Larian Studios\\Dragon Commander\\Savegames. Gold and research points of every commander. Close the game first.
+= <save name>.lsb (eine Datei pro Spielstand, nach ihm benannt) aus Documents\Larian Studios\Dragon Commander\Savegames. Gold und Forschungspunkte jedes Kommandanten. Schließe zuerst das Spiel.
+
+<save name>.sav (one file per save, named after it) from %APPDATA%\\Tropico 3\\Saves. The treasury, and the Swiss bank account once it holds money. Close the game first.
+= <save name>.sav (eine Datei pro Spielstand, nach ihm benannt) aus %APPDATA%\Tropico 3\Saves. Die Staatskasse, und das Schweizer Bankkonto, sobald Geld darauf ist. Schließe zuerst das Spiel.
+
+<save name>.sav (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
+= <save name>.sav (eine Datei pro Spielstand, nach ihm benannt) aus <Spielordner>. Die Credits jeder Seite. Schließe zuerst das Spiel.
+
+<save name>.sav (one file per save, named after it) from <game folder>\\Save. Gold, lumber and oil of every player. Close the game first.
+= <save name>.sav (eine Datei pro Spielstand, nach ihm benannt) aus <Spielordner>\Save. Gold, Holz und Öl jedes Spielers. Schließe zuerst das Spiel.
+
+<save name>.sng (one file per save, named after it) from <game folder>\\save\\<player>. Minerals and gas of every player, in StarCraft and Brood War. Close the game first.
+= <save name>.sng (eine Datei pro Spielstand, nach ihm benannt) aus <Spielordner>\save\<player>. Mineralien und Gas jedes Spielers, in StarCraft und Brood War. Schließe zuerst das Spiel.
+
+<save>.save (one file per save, named after it) from %USERPROFILE%\\AppData\\LocalLow\\Joey Drew Studios\\Bendy and the Dark Revival\\data. Slugs, parts, batteries and other supplies, and upgrades. Close the game first.
+= <Spielstand>.save (eine Datei pro Spielstand, nach ihm benannt) aus %USERPROFILE%\AppData\LocalLow\Joey Drew Studios\Bendy and the Dark Revival\data. Slugs, Teile, Batterien und andere Vorräte sowie Upgrades. Schließe zuerst das Spiel.
+
+Arcade high scores
+= Arcade-Highscores
+
+Audrey
+= Audrey
+
+Balloon World
+= Balloon World
+
+Battery casings
+= Batteriegehäuse
+
+Belmonts
+= Belmonts
+
+Best combo
+= Beste Kombo
+
+Brian
+= Brian
+
+Bubble
+= Blase
+
+Burst boosters found
+= Gefundene Burst-Verstärker
+
+Burst with every booster
+= Burst mit allen Verstärkern
+
+Character follower
+= Figur als Begleiter
+
+Chica's beak
+= Chicas Schnabel
+
+Cowboy hat
+= Cowboyhut
+
+Dodo eggs
+= Dodo-Eier
+
+Energy potions
+= Energietränke
+
+Fazwatch power
+= Fazwatch-Energie
+
+Flash charges
+= Blitzladungen
+
+Focus potions
+= Fokustränke
+
+Game screen: coins, health, mana, attack, defence, potions, ingredients, food and trade goods
+= Spielansicht: Münzen, Gesundheit, Mana, Angriff, Verteidigung, Tränke, Zutaten, Essen und Handelswaren
+
+Game screen: credits of every side
+= Spielansicht: die Credits jeder Seite
+
+Game screen: credits, and how many of each item you carry
+= Spielansicht: Guthaben, und wie viele Exemplare jedes Gegenstands du trägst
+
+Game screen: experience points, health, magic and ammo
+= Spielansicht: Erfahrungspunkte, Gesundheit, Magie und Munition
+
+Game screen: experience points, potions and dodo eggs of both saves
+= Spielansicht: Erfahrungspunkte, Tränke und Dodo-Eier beider Spielstände
+
+Game screen: food, wood and gold of every player on the map
+= Spielansicht: Nahrung, Holz und Gold aller Spieler auf der Karte
+
+Game screen: gold and research points of every commander
+= Spielansicht: Gold und Forschungspunkte jedes Kommandanten
+
+Game screen: gold, lumber and oil of every player
+= Spielansicht: Gold, Holz und Öl jedes Spielers
+
+Game screen: health, keys, orbs and magic
+= Spielansicht: Gesundheit, Schlüssel, Kugeln und Magie
+
+Game screen: minerals and gas of every player, in StarCraft and Brood War
+= Spielansicht: Mineralien und Gas jedes Spielers, in StarCraft und Brood War
+
+Game screen: money and general's points of every player
+= Spielansicht: Geld und Generalspunkte jedes Spielers
+
+Game screen: money and loan of every company
+= Spielansicht: Geld und Kredit jeder Firma
+
+Game screen: money and training experience
+= Spielansicht: Geld und Trainingserfahrung
+
+Game screen: money, level, points, followers, and what you own from the shop
+= Spielansicht: Geld, Stufe, Punkte, Follower und was dir aus dem Laden gehört
+
+Game screen: money, rescue tokens, health and burst
+= Spielansicht: Geld, Rettungsmarken, Gesundheit und Burst
+
+Game screen: points to spend, extra health, accessories, and the stages you have cleared
+= Spielansicht: Punkte zum Ausgeben, zusätzliche Gesundheit, Accessoires und die geschafften Level
+
+Game screen: security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores
+= Spielansicht: Sicherheitsstufe, Blitzladungen, Energie von Fazwatch und Freddy, Freddys Upgrades und Arcade-Highscores
+
+Game screen: slugs, parts, batteries and other supplies, and upgrades
+= Spielansicht: Slugs, Teile, Batterien und andere Vorräte sowie Upgrades
+
+Game screen: the money Hope can spend
+= Spielansicht: das Geld, das Hope ausgeben kann
+
+Game screen: the treasury, and the Swiss bank account once it holds money
+= Spielansicht: die Staatskasse, und das Schweizer Bankkonto, sobald Geld darauf ist
+
+GameSave<n>.aisav (one file per slot) from %LOCALAPPDATA%\\Afterimage\\Saved\\SaveGames. Coins, health, mana, attack, defence, potions, ingredients, food and trade goods. Close the game first.
+= GameSave<n>.aisav (eine Datei pro Spielstand) aus %LOCALAPPDATA%\Afterimage\Saved\SaveGames. Münzen, Gesundheit, Mana, Angriff, Verteidigung, Tränke, Zutaten, Essen und Handelswaren. Schließe zuerst das Spiel.
+
+General's points
+= Generalspunkte
+
+Gent cards
+= Gent-Karten
+
+Gold mined
+= Gold abgebaut
+
+Gregory
+= Gregory
+
+Hacker level
+= Hackerstufe
+
+Health and burst
+= Gesundheit und Burst
+
+Health boosters found
+= Gefundene Gesundheitsverstärker
+
+Health with every booster
+= Gesundheit mit allen Verstärkern
+
+Horse stance
+= Reiterstellung
+
+Kai
+= Kai
+
+Life potions
+= Lebenstränke
+
+Lightning
+= Blitz
+
+Lumber cut
+= Holz geschlagen
+
+Matches
+= Spiele
+
+Maximum burst
+= Maximaler Burst
+
+Maximum secondary weapon ammo
+= Maximale Munition der Zweitwaffe
+
+Monty Golf
+= Monty Golf
+
+Monty's claws
+= Montys Klauen
+
+Most Fazwatch power
+= Höchste Fazwatch-Energie
+
+Most power
+= Höchste Energie
+
+Oil pumped
+= Öl gefördert
+
+One-inch punch
+= Ein-Zoll-Schlag
+
+Other sides
+= Andere Seiten
+
+Party passes used
+= Benutzte Partypässe
+
+Performance
+= Leistungsindex
+
+Polar follower
+= Polar als Begleiter
+
+Potions in storage
+= Tränke im Lager
+
+Power upgrade
+= Energie-Upgrade
+
+Profile.LordsOfShadow2 from Documents\\MercurySteam\\Castlevania Lords of Shadow 2\\<account>. Experience points, potions and dodo eggs of both saves. Close the game first.
+= Profile.LordsOfShadow2 aus Documents\MercurySteam\Castlevania Lords of Shadow 2\<account>. Erfahrungspunkte, Tränke und Dodo-Eier beider Spielstände. Schließe zuerst das Spiel.
+
+Referee
+= Schiedsrichter
+
+Renee
+= Renee
+
+Rescue tokens
+= Rettungsmarken
+
+Rooster step
+= Hahnenschritt
+
+Roxy's eyes
+= Roxys Augen
+
+SaveGameSlot<n>.sav (one file per slot) from %LOCALAPPDATA%\\fnaf9\\Saved\\SaveGames. Security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores. Close the game first.
+= SaveGameSlot<n>.sav (eine Datei pro Spielstand) aus %LOCALAPPDATA%\fnaf9\Saved\SaveGames. Sicherheitsstufe, Blitzladungen, Energie von Fazwatch und Freddy, Freddys Upgrades und Arcade-Highscores. Schließe zuerst das Spiel.
+
+Secondary weapon ammo
+= Munition der Zweitwaffe
+
+Security level
+= Sicherheitsstufe
+
+Shutter shades
+= Lamellenbrille
+
+Slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\Shenmue3\\Saved\\SaveGames. Money and training experience. Close the game first.
+= Slot<n>.sav (eine Datei pro Spielstand) aus %LOCALAPPDATA%\Shenmue3\Saved\SaveGames. Geld und Trainingserfahrung. Schließe zuerst das Spiel.
+
+Slugs
+= Slugs
+
+Speed potions
+= Tempotränke
+
+Tokens spent
+= Ausgegebene Marken
+
+Toolkits
+= Werkzeugsätze
+
+Training experience
+= Trainingserfahrung
+
+UserSlot<n>_Player.save (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\Camouflaj\\R__publique\\<account>\\Save. The money Hope can spend. Close the game first.
+= UserSlot<n>_Player.save (eine Datei pro Spielstand) aus %USERPROFILE%\AppData\LocalLow\Camouflaj\R__publique\<account>\Save. Das Geld, das Hope ausgeben kann. Schließe zuerst das Spiel.
+
+Your side
+= Deine Seite
+
+Zoe
+= Zoe
+
+antonblast_save_slot<n>.sav (one file per slot) from %LOCALAPPDATA%\\ANTONBLAST. Points to spend, extra health, accessories, and the stages you have cleared. Close the game first.
+= antonblast_save_slot<n>.sav (eine Datei pro Spielstand) aus %LOCALAPPDATA%\ANTONBLAST. Punkte zum Ausgeben, zusätzliche Gesundheit, Accessoires und die geschafften Level. Schließe zuerst das Spiel.
+
+common.bmssv from Documents\\MercurySteam\\Castlevania Lords of Shadow Mirror of Fate HD\\<account>\\profile<n>. Experience points, health, magic and ammo. Close the game first.
+= common.bmssv aus Documents\MercurySteam\Castlevania Lords of Shadow Mirror of Fate HD\<account>\profile<n>. Erfahrungspunkte, Gesundheit, Magie und Munition. Schließe zuerst das Spiel.
+
+playerInfo<n>.dat (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\EldenPixels\\Alwa's Awakening. Health, keys, orbs and magic. Close the game first.
+= playerInfo<n>.dat (eine Datei pro Spielstand) aus %USERPROFILE%\AppData\LocalLow\EldenPixels\Alwa's Awakening. Gesundheit, Schlüssel, Kugeln und Magie. Schließe zuerst das Spiel.
+
+save_<n>_0 (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\VladimirPlyashkun\\Football Referee Simulator. Money, level, points, followers, and what you own from the shop. Close the game first.
+= save_<n>_0 (eine Datei pro Spielstand) aus %USERPROFILE%\AppData\LocalLow\VladimirPlyashkun\Football Referee Simulator. Geld, Stufe, Punkte, Follower und was dir aus dem Laden gehört. Schließe zuerst das Spiel.
+
+save_<time> (one file per save, named after it) from <game folder>\\saves. Credits, and how many of each item you carry. Close the game first.
+= save_<time> (eine Datei pro Spielstand, nach ihm benannt) aus <Spielordner>\saves. Guthaben, und wie viele Exemplare jedes Gegenstands du trägst. Schließe zuerst das Spiel.
+
+savedata.bin from Steam\\userdata\\<account>\\221040\\remote. Skill points. Close the game first.
+= savedata.bin aus Steam\userdata\<account>\221040\remote. Fähigkeitspunkte. Schließe zuerst das Spiel.
+
+savegame.<number> (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
+= savegame.<number> (eine Datei pro Spielstand, nach ihm benannt) aus <Spielordner>. Die Credits jeder Seite. Schließe zuerst das Spiel.
+
+slot<n>.sav (one file per slot) from %APPDATA%\\Gravity Circuit\\profile. Money, rescue tokens, health and burst. Close the game first.
+= slot<n>.sav (eine Datei pro Spielstand) aus %APPDATA%\Gravity Circuit\profile. Geld, Rettungsmarken, Gesundheit und Burst. Schließe zuerst das Spiel.
+
 # data/games, indies 15
 
 'Bullseye' Navior
@@ -14457,7 +14953,7 @@ Charisma
 = Charisma
 
 Charm
-= Amulett
+= Charme
 
 Charms
 = Amulette
@@ -17940,9 +18436,6 @@ Obtained: Yellow Mystery Egg
 
 Ocarina
 = Okarina
-
-Octopath Traveler (2018): these values are read from the save as it is.
-= Octopath Traveler (2018): Diese Werte werden unverändert aus dem Spielstand gelesen.
 
 Officers
 = Offiziere
@@ -27349,7 +27842,7 @@ ChuChu
 = ChuChu
 
 Cleared
-= Cleared
+= Geschafft
 
 Close the emulator first. Health is in quarter hearts, so 12 is three hearts. Changing the sword, shield or bracelets also sets the matching equipped flag. Each edited slot's sum is made again.
 = Schließe zuerst den Emulator. Gesundheit wird in Vierteln eines Herzens angegeben, 12 sind also drei Herzen. Wer Schwert, Schild oder Armreif ändert, setzt auch die passende Ausrüstungsflagge. Die Prüfsumme jedes geänderten Speicherplatzes wird neu berechnet.
@@ -49164,9 +49657,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = Spielansicht: Geld, Tauschpunkte und die gekauften Bonus-Extras (Kostüme, Bildfilter, unendliche Munition, Bibliotheksakten) (Steam-Version); der Spielstand wird entschlüsselt und seine Prüfsumme neu berechnet. Der alte Games-for-Windows-Live-Spielstand wird nicht unterstützt
 
-Research (0 not started, 1 done)
-= Forschung (0 nicht begonnen, 1 fertig)
-
 Finish all research
 = Alle Forschung abschließen
 
@@ -57048,6 +57538,363 @@ WayneTech Chips
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = Spielansicht: Studs, WayneTech-Chips und Spielzeit; die Verschlüsselung wird für dich erledigt, alles andere steht im Baum.
 
+# SiN
+
+The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
+= Die nach dem Level benannte .sav-Datei aus dem Ordner eines Spielstands. Gesundheit, Rüstung und Munition. Spiel vorher schließen.
+10mm bullets
+= 10-mm-Kugeln
+50mm bullets
+= 50-mm-Kugeln
+Pulse ammo
+= Pulsmunition
+Flame fuel
+= Flammenwerfer-Treibstoff
+Spider mines
+= Spinnenminen
+Concussion batteries
+= Schockwellen-Batterien
+
+# Silent Hill 4: The Room
+
+The sh4.sav file from the game's save folder. Health, ammo and supplies. Close the game first.
+= Die Datei sh4.sav aus dem save-Ordner des Spiels. Gesundheit, Munition und Vorräte. Spiel vorher schließen.
+Game screen: health, ammo and supplies
+= Spielansicht: Gesundheit, Munition und Vorräte
+Eileen
+= Eileen
+Pistol bullets
+= Pistolenkugeln
+Revolver bullets
+= Revolverkugeln
+Holy candles
+= Heilige Kerzen
+Nutrition drinks
+= Nährstoffdrinks
+Ampoules
+= Ampullen
+Portable medical kits
+= Verbandskästen
+
+# Silent Hill: Homecoming
+
+A shv_save.bin file from the Silent Hill Homecoming folder. Health, items and ammo. Close the game first.
+= Eine shv_save.bin-Datei aus dem Ordner Silent Hill Homecoming. Gesundheit, Gegenstände und Munition. Spiel vorher schließen.
+Game screen: health, items and ammo
+= Spielansicht: Gesundheit, Gegenstände und Munition
+Health drinks
+= Gesundheitsdrinks
+Serums
+= Seren
+
+# Star Trek: Deep Space Nine: The Fallen
+
+A .dsa file from the Save folder. Health, ammo and items. Close the game first.
+= Eine .dsa-Datei aus dem Ordner Save. Gesundheit, Munition und Gegenstände. Spiel vorher schließen.
+Phaser rifle
+= Phasergewehr
+Cardassian disruptor
+= Cardassianischer Disruptor
+EM pulse rifle
+= EM-Pulsgewehr
+Plasma thrower
+= Plasmawerfer
+Photon grenades
+= Photonengranaten
+Phaser mines
+= Phaserminen
+Red hyposprays
+= Rote Hyposprays
+Yellow hyposprays
+= Gelbe Hyposprays
+Bajoran hyposprays
+= Bajoranische Hyposprays
+Cardassian hyposprays
+= Cardassianische Hyposprays
+Jem'Hadar hyposprays
+= Jem'Hadar-Hyposprays
+
+# The Wheel of Time
+
+A .usa file from the Save folder. Health and items. Close the game first.
+= Eine .usa-Datei aus dem Ordner Save. Gesundheit und Gegenstände. Spiel vorher schließen.
+Game screen: health and items
+= Spielansicht: Gesundheit und Gegenstände
+Dart
+= Pfeil
+Seeker
+= Sucher
+Lightning
+= Blitz
+Balefire
+= Baalsfeuer
+Explosive ward
+= Sprengfalle
+Earth tremor
+= Erdbeben
+Whirlwind
+= Wirbelwind
+Ice
+= Eis
+Heal
+= Heilung
+Fire shield
+= Feuerschild
+Remove curse
+= Fluch aufheben
+Swap places
+= Platztausch
+Levitate
+= Schweben
+
+# Alpha Prime
+
+A level start save such as l020004.sav from the save folder. Quick saves can't be opened. Health, oxygen and ammo. Close the game first.
+= Ein Spielstand vom Levelbeginn wie l020004.sav aus dem Ordner save. Schnellspeicherungen lassen sich nicht öffnen. Gesundheit, Sauerstoff und Munition. Spiel vorher schließen.
+Game screen: health, oxygen and ammo
+= Spielansicht: Gesundheit, Sauerstoff und Munition
+Bullet time
+= Zeitlupe
+
+# Dune II
+
+A _SAVE000.DAT file from the Dune II folder. Credits. Close the game first.
+= Eine _SAVE000.DAT-Datei aus dem Ordner Dune II. Credits. Spiel vorher schließen.
+
+# Shade: Wrath of Angels
+
+A level start save such as l020004.sav from the save folder. Quick saves can't be opened. Health and ammo. Close the game first.
+= Ein Spielstand vom Levelbeginn wie l020004.sav aus dem Ordner save. Schnellspeicherungen lassen sich nicht öffnen. Gesundheit und Munition. Spiel vorher schließen.
+Crossbow bolts
+= Armbrustbolzen
+Tears
+= Tränen
+Daemon time
+= Dämonenzeit
+
+# Wizardry: Bane of the Cosmic Forge
+
+The SAVEGAME.DBS file from the game folder. Gold, experience, attributes and spell points. Close the game first.
+= Die Datei SAVEGAME.DBS aus dem Spielordner. Gold, Erfahrung, Attribute und Zauberpunkte. Spiel vorher schließen.
+Game screen: gold, experience, attributes and spell points
+= Spielansicht: Gold, Erfahrung, Attribute und Zauberpunkte
+Monster kills
+= Getötete Monster
+
+# Heavy Metal: F.A.K.K. 2
+
+The .sav file named after the level, from the game's fakk\save folder. Health and ammo. Close the game first.
+= Die .sav-Datei mit dem Namen des Levels aus dem Ordner fakk\save des Spiels. Gesundheit und Munition. Spiel vorher schließen.
+Sling rocks
+= Schleudersteine
+Asteroids
+= Asteroiden
+Gas pods
+= Gaskapseln
+
+# Mafia: The City of Lost Heaven
+
+A file such as mafia000.010 from the savegame folder in the game folder. Health and ammo. Close the game first.
+= Eine Datei wie mafia000.010 aus dem Ordner savegame im Spielordner. Gesundheit und Munition. Spiel vorher schließen.
+Colt 1911
+= Colt 1911
+Thompson 1928
+= Thompson 1928
+Sawed-off shotgun
+= Abgesägte Schrotflinte
+
+# Star Trek: Elite Force II
+
+The .sav file from the game's base\save folder, inside the folder named after the save. Health and ammo. Close the game first.
+= Die .sav-Datei aus dem Ordner base\save des Spiels, im Unterordner mit dem Namen des Spielstands. Gesundheit und Munition. Spiel vorher schließen.
+Federation ammo
+= Föderationsmunition
+Idryll ammo
+= Idryll-Munition
+Phaser ammo
+= Phaserenergie
+Disruptor ammo
+= Disruptormunition
+
+# American McGee's Alice
+
+A .sav file from the game's base\save folder. Health and willpower. Close the game first.
+= Eine .sav-Datei aus dem Ordner base\save des Spiels. Gesundheit und Willenskraft. Spiel vorher schließen.
+Game screen: health and willpower
+= Spielansicht: Gesundheit und Willenskraft
+
+# Medal of Honor: Allied Assault
+
+The .sav file from the game's main\save folder. Spearhead saves are in mainta\save. Health and ammo. Close the game first.
+= Die .sav-Datei aus dem Ordner main\save des Spiels. Spielstände von Spearhead liegen in mainta\save. Gesundheit und Munition. Spiel vorher schließen.
+Machine gun ammo
+= MG-Munition
+Submachine gun ammo
+= Maschinenpistolenmunition
+Rifle grenades
+= Gewehrgranaten
+German grenades
+= Deutsche Granaten
+German smoke grenades
+= Deutsche Rauchgranaten
+
+# Halo: Combat Evolved
+
+savegame.bin from Documents\My Games\Halo\savegames, in the folder of your profile. This is the PC version from 2003. Health, shield, ammo and grenades. Close the game first.
+= savegame.bin aus Dokumente\My Games\Halo\savegames, im Ordner deines Profils. Gemeint ist die PC-Version von 2003. Gesundheit, Schild, Munition und Granaten. Spiel vorher schließen.
+Game screen: health, shield, ammo and grenades
+= Spielansicht: Gesundheit, Schild, Munition und Granaten
+Shield (%)
+= Schild (%)
+Battery used (%)
+= Batterie verbraucht (%)
+Heroic
+= Heldenhaft
+
+# Thief Gold
+
+A file such as game0001.sav from the SAVES folder of the game. Health is listed once you've been hurt. Health, arrows, potions and bombs. Close the game first.
+= Eine Datei wie game0001.sav aus dem Ordner SAVES des Spiels. Die Gesundheit steht nur dabei, wenn du verletzt wurdest. Gesundheit, Pfeile, Tränke und Bomben. Spiel vorher schließen.
+Game screen: health, arrows, potions and bombs
+= Spielansicht: Gesundheit, Pfeile, Tränke und Bomben
+Broadhead arrows
+= Breitkopfpfeile
+Water arrows
+= Wasserpfeile
+Fire arrows
+= Feuerpfeile
+Moss arrows
+= Moospfeile
+Gas arrows
+= Gaspfeile
+Rope arrows
+= Seilpfeile
+Vine arrows
+= Rankenpfeile
+Noisemaker arrows
+= Lärmpfeile
+Speed potions
+= Geschwindigkeitstränke
+Breath potions
+= Atemtränke
+Invisibility potions
+= Unsichtbarkeitstränke
+Slow-fall potions
+= Tränke für sanften Fall
+Holy water
+= Weihwasser
+Flash bombs
+= Blitzbomben
+Flash mines
+= Blitzminen
+Explosive mines
+= Sprengminen
+Gas mines
+= Gasminen
+Scouting orbs
+= Späherkugeln
+Frogbeast eggs
+= Froschbestieneier
+Loot from finished missions
+= Beute aus abgeschlossenen Missionen
+Kills in finished missions
+= Getötete in abgeschlossenen Missionen
+
+Garrett
+= Garrett
+
+# Blood
+
+GAME0000.SAV or the like, from the game folder. Saves from the unpatched first release and from newer ports of the game can't be opened. Health, armor, ammo, weapons and items. Close the game first.
+= GAME0000.SAV oder ähnlich aus dem Spielordner. Spielstände der ungepatchten Erstversion und neuerer Portierungen lassen sich nicht öffnen. Gesundheit, Rüstung, Munition, Waffen und Gegenstände. Spiel vorher schließen.
+Pitchfork
+= Mistgabel
+Dynamite bundles
+= Dynamitbündel
+Spray can
+= Sprühdose
+Tesla cannon
+= Teslakanone
+Life leech
+= Lebenssauger
+Voodoo doll
+= Voodoo-Puppe
+Proximity dynamite
+= Dynamit mit Näherungszünder
+Remote dynamite
+= Dynamit mit Fernzünder
+Napalm cans
+= Napalmkanister
+Spray can fuel
+= Sprühdosenfüllung
+Tesla charges
+= Tesla-Ladungen
+Trapped souls
+= Gefangene Seelen
+Voodoo doll pins
+= Nadeln der Voodoo-Puppe
+Doctor's bag (%)
+= Arzttasche (%)
+Diving suit (%)
+= Taucheranzug (%)
+Crystal ball (%)
+= Kristallkugel (%)
+Beast vision (%)
+= Bestiensicht (%)
+Jump boots (%)
+= Sprungstiefel (%)
+Spirit armor
+= Geistrüstung
+
+# Oddworld: Abe's Oddysee
+
+A .sav file from the game folder. Rescued and killed together can't pass 99. Rescued Mudokons. Close the game first.
+= Eine .sav-Datei aus dem Spielordner. Gerettete und Getötete ergeben zusammen höchstens 99. Gerettete Mudokons. Spiel vorher schließen.
+Game screen: rescued Mudokons
+= Spielansicht: gerettete Mudokons
+Rescued
+= Gerettet
+Mudokons
+= Mudokons
+
+# Oddworld: Abe's Exoddus
+
+A .sav file from the game folder. Rescued and killed together can't pass 300. Rescued Mudokons. Close the game first.
+= Eine .sav-Datei aus dem Spielordner. Gerettete und Getötete ergeben zusammen höchstens 300. Gerettete Mudokons. Spiel vorher schließen.
+
+# Blade Runner
+
+A .SAV file from the SAVE folder in the game folder. Saves made by ScummVM can't be opened. Chinyen, difficulty and special ammo. Close the game first.
+= Eine .SAV-Datei aus dem Ordner SAVE im Spielordner. Spielstände aus ScummVM lassen sich nicht öffnen. Chinyen, Schwierigkeitsgrad und Spezialmunition. Spiel vorher schließen.
+Game screen: chinyen, difficulty and special ammo
+= Spielansicht: Chinyen, Schwierigkeitsgrad und Spezialmunition
+McCoy
+= McCoy
+Chinyen
+= Chinyen
+Bullet Bob's rounds
+= Patronen von Bullet Bob
+Izo's rounds
+= Patronen von Izo
+
+# Beyond Good & Evil
+
+slot0.sav to slot4.sav, in the game folder. Units. Close the game first.
+= slot0.sav bis slot4.sav im Spielordner. Einheiten. Spiel vorher schließen.
+Game screen: units
+= Spielansicht: Einheiten
+
+# Vampire: The Masquerade - Redemption
+
+The file !main.nsg in the folder of a save, such as SaveGames\SP0 in the game folder. Money, experience, health, blood, humanity, strength, dexterity and stamina. Close the game first.
+= Die Datei !main.nsg im Ordner eines Spielstands, etwa SaveGames\SP0 im Spielordner. Geld, Erfahrung, Gesundheit, Blut, Menschlichkeit, Stärke, Geschicklichkeit und Ausdauer. Spiel vorher schließen.
+Game screen: money, experience, health, blood, humanity, strength, dexterity and stamina
+= Spielansicht: Geld, Erfahrung, Gesundheit, Blut, Menschlichkeit, Stärke, Geschicklichkeit und Ausdauer
+
+# Command & Conquer: Renegade
+
+A .sav file from the Data\save folder in the game folder. Health, armor and ammo. Close the game first.
+= Eine .sav-Datei aus dem Ordner Data\save im Spielordner. Gesundheit, Rüstung und Munition. Spiel vorher schließen.
 100cc: Flower Cup
 = 100 ccm: Blumen-Cup
 
@@ -58352,3 +59199,880 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Spielansicht: Kristalle, Rott, Gesundheitsverbesserungen, Fähigkeiten und Hüte
+
+# Deadpool
+
+The .profile file from Documents\My Games\Deadpool\SaveData. Deadpool points, weapons and upgrades. Close the game first.
+= Die .profile-Datei aus Dokumente\My Games\Deadpool\SaveData. Deadpool-Punkte, Waffen und Upgrades. Spiel vorher schließen.
+Game screen: Deadpool points, weapons and upgrades
+= Spielansicht: Deadpool-Punkte, Waffen und Upgrades
+Bear traps
+= Bärenfallen
+Bigger momentum bonus
+= Größerer Momentum-Bonus
+Carry more items
+= Mehr Gegenstände tragen
+Charge speed
+= Ladegeschwindigkeit
+Charged pulse rifle shots
+= Aufgeladene Impulsgewehrschüsse
+Combo
+= Kombo
+Combos restore health
+= Kombos heilen
+Critical hits in combos
+= Kritische Treffer in Kombos
+Critical hits more often
+= Häufigere kritische Treffer
+DP gain
+= DP-Gewinn
+Deadpool points
+= Deadpool-Punkte
+Evade several times
+= Mehrfach ausweichen
+Flaming pistol shots
+= Flammende Pistolenschüsse
+Health restored more often
+= Häufigere Heilung
+Hit back when knocked out of a combo
+= Zurückschlagen bei unterbrochener Kombo
+Invincible during momentum attacks
+= Unverwundbar bei Momentum-Angriffen
+Katanas
+= Katanas
+Land mines
+= Landminen
+Less damage when knocked out of a combo
+= Weniger Schaden bei unterbrochener Kombo
+Magazine size
+= Magazingröße
+Momentum back from ranged momentum attacks
+= Momentum zurück bei Momentum-Fernangriffen
+Momentum bonus more often
+= Häufigerer Momentum-Bonus
+Momentum from combos
+= Momentum durch Kombos
+Momentum lasts longer
+= Momentum hält länger
+Momentum when knocked out of a combo
+= Momentum bei unterbrochener Kombo
+More ammo
+= Mehr Munition
+More health
+= Mehr Gesundheit
+More health restored
+= Stärkere Heilung
+Pulse rifles
+= Impulsgewehre
+Sai
+= Sai
+Sledgehammers
+= Vorschlaghämmer
+Stronger critical hits
+= Stärkere kritische Treffer
+Stronger momentum attacks by button mashing
+= Stärkere Momentum-Angriffe durch Tastenhämmern
+
+# Manhunt (2003)
+
+MANHUNT0.SAV or the like from Documents\Manhunt User Files\SaveGames. Health and ammo. Close the game first.
+= MANHUNT0.SAV oder ähnlich aus Dokumente\Manhunt User Files\SaveGames. Gesundheit und Munition. Spiel vorher schließen.
+Nail gun
+= Nagelpistole
+Tranquilizer rifle
+= Betäubungsgewehr
+Colt Commando
+= Colt Commando
+Large gun
+= Große Waffe
+Small gun
+= Kleine Waffe
+Large gun ammo
+= Munition der großen Waffe
+Small gun ammo
+= Munition der kleinen Waffe
+
+# Ninja Gaiden Sigma
+
+A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence. Close the game first.
+= Eine .DAT-Datei aus Dokumente\KoeiTecmo, im Ordner des Spiels. Essenz. Spiel vorher schließen.
+Game screen: essence
+= Spielansicht: Essenz
+
+# Resident Evil 4 (2007)
+
+savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health and ammo. Close the game first.
+= savedata.dat aus dem Spielordner. Das Remake und die Ultimate HD Edition speichern in anderen Formaten. Peseten, Gesundheit und Munition. Spiel vorher schließen.
+Game screen: pesetas, health and ammo
+= Spielansicht: Peseten, Gesundheit und Munition
+Handgun ammo
+= Pistolenmunition
+TMP ammo
+= TMP-Munition
+Handcannon ammo
+= Handcannon-Munition
+Mine-darts
+= Minenpfeile
+Bowgun bolts
+= Armbrustbolzen
+Ashley's health
+= Ashleys Gesundheit
+
+# Duke Nukem Forever
+
+last.dcp from Steam's cloud folder or the game's System folder. Ego and ammo. Close the game first.
+= last.dcp aus Steams Cloud-Ordner oder dem System-Ordner des Spiels. Ego und Munition. Spiel vorher schließen.
+Game screen: ego and ammo
+= Spielansicht: Ego und Munition
+Ego
+= Ego
+Highest ego
+= Höchstes Ego
+Ripper ammo
+= Ripper-Munition
+Devastator rockets
+= Devastator-Raketen
+Railgun ammo
+= Railgun-Munition
+Shrink ray ammo
+= Schrumpfstrahler-Munition
+Freeze ray ammo
+= Froststrahler-Munition
+AT laser ammo
+= AT-Laser-Munition
+AT captain laser ammo
+= AT-Captain-Laser-Munition
+Enforcer gun ammo
+= Enforcer-Munition
+Trip mines
+= Stolperminen
+
+# Tony Hawk's Pro Skater 2
+
+A THPS2 CAREER .SAV file from the game folder. Cash and skater stats. Close the game first.
+= Eine .SAV-Datei „THPS2 CAREER“ aus dem Spielordner. Geld und Werte der Skater. Spiel vorher schließen.
+Game screen: cash and skater stats
+= Spielansicht: Geld und Werte der Skater
+Skaters
+= Skater
+Hangtime
+= Hangtime
+Ollie
+= Ollie
+Landing
+= Landung
+Switch stance
+= Switch-Stance
+Rail balance
+= Rail-Balance
+Lip balance
+= Lip-Balance
+Manuals
+= Manuals
+Two-handed melee
+= Zweihändiger Nahkampf
+
+One-handed melee
+= Einhändiger Nahkampf
+
+Find traps and secret doors
+= Fallen und Geheimtüren finden
+
+Lockpick and disarm traps
+= Schlösser knacken und Fallen entschärfen
+
+Divine Favor
+= Göttliche Gunst
+
+Smite
+= Zerschmettern
+
+Wounding
+= Verwunden
+
+Equipped charm
+= Ausgerüsteter Talisman
+
+Ready to use
+= Einsatzbereit
+
+Four pieces of a crafting material make one.
+= Vier Teile eines Herstellungsmaterials ergeben eins.
+
+USR-DATA from %USERPROFILE%\Saved Games\The Last of Us Part I\users\<id>\savedata\SAVEFILE<slot>. Health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon. Close the game first.
+= USR-DATA aus %USERPROFILE%\Saved Games\The Last of Us Part I\users\<id>\savedata\SAVEFILE<slot>. Gesundheit, Ergänzungsmittel, Teile, Herstellungsmaterialien, fertige Gegenstände, Munition und die Schüsse in jeder Waffe. Schließe zuerst das Spiel.
+
+Game screen: health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon
+= Spielansicht: Gesundheit, Ergänzungsmittel, Teile, Herstellungsmaterialien, fertige Gegenstände, Munition und die Schüsse in jeder Waffe
+
+USR-DATA from Documents\The Last of Us Part II\<id>\savedata\SAVEFILE<slot>. Health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon. Close the game first.
+= USR-DATA aus Documents\The Last of Us Part II\<id>\savedata\SAVEFILE<slot>. Gesundheit, Ergänzungsmittel, Teile, Herstellungsmaterialien, fertige Gegenstände, Munition und die Schüsse in jeder Waffe. Schließe zuerst das Spiel.
+
+Between cycles
+= Zwischen den Zyklen
+
+Suspended cycle
+= Unterbrochener Zyklus
+
+Ether
+= Äther
+
+Obolites
+= Oboliten
+
+Door keys
+= Türschlüssel
+
+Weapon traits
+= Waffenmerkmale
+
+SaveProfile.sav, SaveProfile.susres.sav from %LOCALAPPDATA%\Returnal\Steam\Saved\SaveGames. Ether and weapon trait levels in the first, and the obolites, keys, proficiency and weapon level of a suspended cycle in the second. Close the game first.
+= SaveProfile.sav, SaveProfile.susres.sav aus %LOCALAPPDATA%\Returnal\Steam\Saved\SaveGames. Äther und Stufen der Waffenmerkmale in der ersten, Oboliten, Schlüssel, Kompetenz und Waffenstufe eines unterbrochenen Zyklus in der zweiten. Schließe zuerst das Spiel.
+
+Game screen: ether and weapon trait levels in the first, and the obolites, keys, proficiency and weapon level of a suspended cycle in the second
+= Spielansicht: Äther und Stufen der Waffenmerkmale in der ersten, Oboliten, Schlüssel, Kompetenz und Waffenstufe eines unterbrochenen Zyklus in der zweiten
+
+Green leaves
+= Grüne Blätter
+
+Bio points
+= Biopunkte
+
+Syringes
+= Spritzen
+
+BIOMUTANT_SaveGame<number>.sav from %LOCALAPPDATA%\Biomutant\Saved\SaveGames. Green leaves, level, experience, attributes, upgrade, Bio and Psi points, crafting resources and healing supplies. Close the game first.
+= BIOMUTANT_SaveGame<number>.sav aus %LOCALAPPDATA%\Biomutant\Saved\SaveGames. Grüne Blätter, Stufe, Erfahrung, Attribute, Upgrade-, Bio- und Psi-Punkte, Herstellungsmaterialien und Heilmittel. Schließe zuerst das Spiel.
+
+Game screen: green leaves, level, experience, attributes, upgrade, Bio and Psi points, crafting resources and healing supplies
+= Spielansicht: Grüne Blätter, Stufe, Erfahrung, Attribute, Upgrade-, Bio- und Psi-Punkte, Herstellungsmaterialien und Heilmittel
+
+Xeno samples
+= Xeno-Proben
+
+Physicians
+= Ärzte
+
+Sentry guns
+= Wachgeschütze
+
+Ammo clips
+= Magazine
+
+Lost health
+= Verlorene Gesundheit
+
+The Otago or a mission from %LOCALAPPDATA%\ASF\Saved\SaveGames. Materials, xeno samples, engineers, physicians, tools, medikits, sentry guns, and each marine's experience and lost health. Close the game first.
+= The Otago or a mission aus %LOCALAPPDATA%\ASF\Saved\SaveGames. Material, Xeno-Proben, Ingenieure, Ärzte, Werkzeuge, Medikits, Wachgeschütze sowie Erfahrung und verlorene Gesundheit jedes Marines. Schließe zuerst das Spiel.
+
+Game screen: materials, xeno samples, engineers, physicians, tools, medikits, sentry guns, and each marine's experience and lost health
+= Spielansicht: Material, Xeno-Proben, Ingenieure, Ärzte, Werkzeuge, Medikits, Wachgeschütze sowie Erfahrung und verlorene Gesundheit jedes Marines
+
+Otago and mission saves (.sav)
+= Otago- und Missionsspielstände (.sav)
+
+sable_data_* from AppData\LocalLow\Shedworks\Sable\SaveData. Cuts and everything you carry, with how many. Close the game first.
+= sable_data_* aus AppData\LocalLow\Shedworks\Sable\SaveData. Cuts und alles, was du bei dir trägst, mit Anzahl. Schließe zuerst das Spiel.
+
+Game screen: Cuts and everything you carry, with how many
+= Spielansicht: Cuts und alles, was du bei dir trägst, mit Anzahl
+
+Slot1.es3 from CrimeCleaner_Data\Saves\. Money, perk points, hazard money and points, and the score, time and pay of every finished mission. Close the game first.
+= Slot1.es3 aus CrimeCleaner_Data\Saves\. Geld, Perkpunkte, Gefahrengeld und -punkte sowie Wertung, Zeit und Lohn jeder abgeschlossenen Mission. Schließe zuerst das Spiel.
+
+Game screen: money, perk points, hazard money and points, and the score, time and pay of every finished mission
+= Spielansicht: Geld, Perkpunkte, Gefahrengeld und -punkte sowie Wertung, Zeit und Lohn jeder abgeschlossenen Mission
+
+Career0.sav from %LOCALAPPDATA%\TaxiLife\Saved\SaveGames. Money (in cents), experience, skill points and skill levels of every autosave and save in the career file. The first autosave is the newest. Close the game first.
+= Career0.sav aus %LOCALAPPDATA%\TaxiLife\Saved\SaveGames. Geld (in Cent), Erfahrung, Fertigkeitspunkte und Fertigkeitsstufen jedes automatischen und eigenen Spielstands in der Karrieredatei. Der erste automatische Spielstand ist der neueste. Schließe zuerst das Spiel.
+
+Game screen: money (in cents), experience, skill points and skill levels of every autosave and save in the career file. The first autosave is the newest
+= Spielansicht: Geld (in Cent), Erfahrung, Fertigkeitspunkte und Fertigkeitsstufen jedes automatischen und eigenen Spielstands in der Karrieredatei. Der erste automatische Spielstand ist der neueste
+
+Save0.sav from %LOCALAPPDATA%\TrailOut\Saved\SaveGames. Money, fans, the cars you own and your records. Close the game first.
+= Save0.sav aus %LOCALAPPDATA%\TrailOut\Saved\SaveGames. Geld, Fans, deine Autos und deine Rekorde. Schließe zuerst das Spiel.
+
+Game screen: money, fans, the cars you own and your records
+= Spielansicht: Geld, Fans, deine Autos und deine Rekorde
+
+GameProgression.sav from %LOCALAPPDATA%\3DClouds\KOS\Saved\SaveGames. Gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots. The slot you play keeps its own copy: give it the same values. Close the game first.
+= GameProgression.sav aus %LOCALAPPDATA%\3DClouds\KOS\Saved\SaveGames. Gold, Vorräte, Rumpf, Crew und Segel, Stufe, Erfahrung, Talentpunkte, die Bank und die Speicherplätze. Dein Speicherplatz hat eine eigene Kopie: Trage dort dieselben Werte ein. Schließe zuerst das Spiel.
+
+Game screen: gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots. The slot you play keeps its own copy: give it the same values
+= Spielansicht: Gold, Vorräte, Rumpf, Crew und Segel, Stufe, Erfahrung, Talentpunkte, die Bank und die Speicherplätze. Dein Speicherplatz hat eine eigene Kopie: Trage dort dieselben Werte ein
+
+Campaign_*.dat from AppData\LocalLow\FlamingFowlStudios\Gloomhaven\GloomSaves. Each mercenary's gold, experience, level and perk points, the prosperity, reputation (from -20 to 20) and party gold. Close the game first.
+= Campaign_*.dat aus AppData\LocalLow\FlamingFowlStudios\Gloomhaven\GloomSaves. Gold, Erfahrung, Stufe und Perkpunkte jedes Söldners, Wohlstand, Ansehen (von -20 bis 20) und Gruppengold. Schließe zuerst das Spiel.
+
+Game screen: each mercenary's gold, experience, level and perk points, the prosperity, reputation (from -20 to 20) and party gold
+= Spielansicht: Gold, Erfahrung, Stufe und Perkpunkte jedes Söldners, Wohlstand, Ansehen (von -20 bis 20) und Gruppengold
+
+SaveData 0.sav from ZingangGame\Saved\SaveGames. Money, data disks, health and stamina. Close the game first.
+= SaveData 0.sav aus ZingangGame\Saved\SaveGames. Geld, Datendisks, Gesundheit und Ausdauer. Schließe zuerst das Spiel.
+
+Game screen: money, data disks, health and stamina
+= Spielansicht: Geld, Datendisks, Gesundheit und Ausdauer
+
+CristalesSaveData.csd from AppData\LocalLow\Dreams Uncorpored LLC\Cristales. The gold of every save slot, and the level, experience, HP and MP of everyone in the party. Close the game first.
+= CristalesSaveData.csd aus AppData\LocalLow\Dreams Uncorpored LLC\Cristales. Das Gold jedes Speicherplatzes sowie Stufe, Erfahrung, LP und MP aller in der Gruppe. Schließe zuerst das Spiel.
+
+Game screen: the gold of every save slot, and the level, experience, HP and MP of everyone in the party
+= Spielansicht: das Gold jedes Speicherplatzes sowie Stufe, Erfahrung, LP und MP aller in der Gruppe
+
+SaveData_1.sav from AppData\LocalLow\Zoink Games\Lost In Random. The coins you carry. Close the game first.
+= SaveData_1.sav aus AppData\LocalLow\Zoink Games\Lost In Random. Die Münzen, die du bei dir hast. Schließe zuerst das Spiel.
+
+Game screen: the coins you carry
+= Spielansicht: die Münzen, die du bei dir hast
+
+CareerSlot_SaveName.sav from %USERPROFILE%\Saved Games\CrimeBoss. Cash, soldiers, police investigation and heat, and the level, injuries, cut, jobs per day and upkeep of every heister. Close the game first.
+= CareerSlot_SaveName.sav aus %USERPROFILE%\Saved Games\CrimeBoss. Bargeld, Soldaten, polizeiliche Ermittlung und Fahndungsdruck sowie Stufe, Verletzungen, Anteil, Jobs pro Tag und Unterhalt jedes Räubers. Schließe zuerst das Spiel.
+
+Game screen: cash, soldiers, police investigation and heat, and the level, injuries, cut, jobs per day and upkeep of every heister
+= Spielansicht: Bargeld, Soldaten, polizeiliche Ermittlung und Fahndungsdruck sowie Stufe, Verletzungen, Anteil, Jobs pro Tag und Unterhalt jedes Räubers
+
+*.sav from AppData\LocalLow\Ocean Drive Studio\Lost Eidolons\Saves. Money, the level and experience of everyone in the company, weapon and magic masteries, and friendships. Close the game first.
+= *.sav aus AppData\LocalLow\Ocean Drive Studio\Lost Eidolons\Saves. Geld, Stufe und Erfahrung aller in der Kompanie, Waffen- und Magiebeherrschung sowie Freundschaften. Schließe zuerst das Spiel.
+
+Game screen: money, the level and experience of everyone in the company, weapon and magic masteries, and friendships
+= Spielansicht: Geld, Stufe und Erfahrung aller in der Kompanie, Waffen- und Magiebeherrschung sowie Freundschaften
+
+*.sav from %USERPROFILE%\Saved Games\Nightdive Studios\SystemShock\Saved\SaveGames. Health, energy, and how many of each item, patch and kind of ammunition you carry. Close the game first.
+= *.sav aus %USERPROFILE%\Saved Games\Nightdive Studios\SystemShock\Saved\SaveGames. Gesundheit, Energie und wie viele von jedem Gegenstand, Pflaster und jeder Munitionsart du bei dir hast. Schließe zuerst das Spiel.
+
+Game screen: health, energy, and how many of each item, patch and kind of ammunition you carry
+= Spielansicht: Gesundheit, Energie und wie viele von jedem Gegenstand, Pflaster und jeder Munitionsart du bei dir hast
+
+*.CRAB from AppData\LocalLow\Aggro Crab\AnotherCrabsTreasure. Microplastics, umami crystals, upgrades and stats, and how many of each item, stowaway, technique, shell and costume you have. Close the game first.
+= *.CRAB aus AppData\LocalLow\Aggro Crab\AnotherCrabsTreasure. Mikroplastik, Umami-Kristalle, Verbesserungen und Werte sowie wie viele Gegenstände, blinde Passagiere, Techniken, Panzer und Kostüme du hast. Schließe zuerst das Spiel.
+
+Game screen: microplastics, umami crystals, upgrades and stats, and how many of each item, stowaway, technique, shell and costume you have
+= Spielansicht: Mikroplastik, Umami-Kristalle, Verbesserungen und Werte sowie wie viele Gegenstände, blinde Passagiere, Techniken, Panzer und Kostüme du hast
+
+savefile from AppData\LocalLow\Morteshka\Black Book\Saves. Money, experience, sins and the day of both autosaves, and how many of each item you carry. Close the game first.
+= savefile aus AppData\LocalLow\Morteshka\Black Book\Saves. Geld, Erfahrung, Sünden und Tag beider automatischer Spielstände sowie die Anzahl jedes Gegenstands. Schließe zuerst das Spiel.
+
+Game screen: money, experience, sins and the day of both autosaves, and how many of each item you carry
+= Spielansicht: Geld, Erfahrung, Sünden und Tag beider automatischer Spielstände sowie die Anzahl jedes Gegenstands
+
+LM_SaveGame_V1.0_0.sav from %LOCALAPPDATA%\Loopmancer\Saved\SaveGames. Cash, cores, element bottles, and the upgrade levels of weapons, guns, skill chips and gadgets. Close the game first.
+= LM_SaveGame_V1.0_0.sav aus %LOCALAPPDATA%\Loopmancer\Saved\SaveGames. Geld, Kerne, Elementflaschen und die Verbesserungsstufen von Waffen, Schusswaffen, Fertigkeitschips und Geräten. Schließe zuerst das Spiel.
+
+Game screen: cash, cores, element bottles, and the upgrade levels of weapons, guns, skill chips and gadgets
+= Spielansicht: Geld, Kerne, Elementflaschen und die Verbesserungsstufen von Waffen, Schusswaffen, Fertigkeitschips und Geräten
+
+AccountDataSlot.sav from %LOCALAPPDATA%\GunGraveGore\Saved\SaveGames. DNA points, the upgrades, skills and outfits you bought, and your records. Close the game first.
+= AccountDataSlot.sav aus %LOCALAPPDATA%\GunGraveGore\Saved\SaveGames. DNA-Punkte, die gekauften Verbesserungen, Fertigkeiten und Outfits sowie deine Rekorde. Schließe zuerst das Spiel.
+
+Game screen: DNA points, the upgrades, skills and outfits you bought, and your records
+= Spielansicht: DNA-Punkte, die gekauften Verbesserungen, Fertigkeiten und Outfits sowie deine Rekorde
+
+PlayerProfile.sav from %LOCALAPPDATA%\hotwheels2\Saved\SaveGames. Coins, upgrade kits, skill points, spin tokens and totals. Close the game first.
+= PlayerProfile.sav aus %LOCALAPPDATA%\hotwheels2\Saved\SaveGames. Münzen, Verbesserungskits, Fertigkeitspunkte, Drehmarken und Gesamtwerte. Schließe zuerst das Spiel.
+
+Game screen: coins, upgrade kits, skill points, spin tokens and totals
+= Spielansicht: Münzen, Verbesserungskits, Fertigkeitspunkte, Drehmarken und Gesamtwerte
+
+Slot1.sav from %LOCALAPPDATA%\DXM\Saved\SaveGames. Money, ice cream tokens, mercenary rank, and how many of each attachment you own. Close the game first.
+= Slot1.sav aus %LOCALAPPDATA%\DXM\Saved\SaveGames. Geld, Eismarken, Söldnerrang und wie viele von jedem Aufsatz du besitzt. Schließe zuerst das Spiel.
+
+Game screen: money, ice cream tokens, mercenary rank, and how many of each attachment you own
+= Spielansicht: Geld, Eismarken, Söldnerrang und wie viele von jedem Aufsatz du besitzt
+
+*.sav from %APPDATA%\RiseOfIndustry. Money, and unlimited money on or off. Close the game first.
+= *.sav aus %APPDATA%\RiseOfIndustry. Geld und unbegrenztes Geld an oder aus. Schließe zuerst das Spiel.
+
+Game screen: money, and unlimited money on or off
+= Spielansicht: Geld und unbegrenztes Geld an oder aus
+
+JDMSlot_S_b_*.sav from %LOCALAPPDATA%\JDM\Saved\SaveGames. Money, reputation and your driving records. Close the game first.
+= JDMSlot_S_b_*.sav aus %LOCALAPPDATA%\JDM\Saved\SaveGames. Geld, Ansehen und deine Fahrrekorde. Schließe zuerst das Spiel.
+
+Game screen: money, reputation and your driving records
+= Spielansicht: Geld, Ansehen und deine Fahrrekorde
+
+User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health, focus and action points of the party, and the gold, experience and items everyone carries. Close the game first.
+= User.ftk2 aus AppData\LocalLow\IronOak Games\For The King II. Überlieferung, Gesundheit, Fokus und Aktionspunkte der Gruppe sowie Gold, Erfahrung und Gegenstände aller Mitglieder. Schließe zuerst das Spiel.
+
+Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
+= Spielansicht: Überlieferung, Gesundheit, Fokus und Aktionspunkte der Gruppe sowie Gold, Erfahrung und Gegenstände aller Mitglieder
+
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
+= Macro aus AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, freigeschaltete Figuren und Waffen, Ausrüstungen, Prestige und Marken. Schließe zuerst das Spiel.
+
+Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
+= Spielansicht: Credits, freigeschaltete Figuren und Waffen, Ausrüstungen, Prestige und Marken
+
+AllManagers.dat.bson from AppData\LocalLow\Fallen Tree Games Ltd\The Precinct. Upgrade points and the ammunition for every weapon. Close the game first.
+= AllManagers.dat.bson aus AppData\LocalLow\Fallen Tree Games Ltd\The Precinct. Verbesserungspunkte und die Munition jeder Waffe. Schließe zuerst das Spiel.
+
+Game screen: upgrade points and the ammunition for every weapon
+= Spielansicht: Verbesserungspunkte und die Munition jeder Waffe
+
+SteelSeed_Manual_1.sav from %LOCALAPPDATA%\SteelSeed\Saved\SaveGames. Glitch, gadget ammo and energy. Close the game first.
+= SteelSeed_Manual_1.sav aus %LOCALAPPDATA%\SteelSeed\Saved\SaveGames. Glitch, Gerätemunition und Energie. Schließe zuerst das Spiel.
+
+Game screen: Glitch, gadget ammo and energy
+= Spielansicht: Glitch, Gerätemunition und Energie
+
+SaveGame00_Player.sav from %LOCALAPPDATA%\The First Berserker Khazan\Saved\SaveGames. Gold, Lacrima, skill points and attributes. Close the game first.
+= SaveGame00_Player.sav aus %LOCALAPPDATA%\The First Berserker Khazan\Saved\SaveGames. Gold, Lacrima, Fertigkeitspunkte und Attribute. Schließe zuerst das Spiel.
+
+Game screen: gold, Lacrima, skill points and attributes
+= Spielansicht: Gold, Lacrima, Fertigkeitspunkte und Attribute
+
+maingame0.sav from %LOCALAPPDATA%\Project_Plague\Saved\<user ID>\GameSlots. Red Mercury, Red Mercury Essence, and every consumable and material carried or in storage. Close the game first.
+= maingame0.sav aus %LOCALAPPDATA%\Project_Plague\Saved\<user ID>\GameSlots. Rotes Quecksilber, Essenz des Roten Quecksilbers sowie alle mitgeführten und gelagerten Verbrauchsgegenstände und Materialien. Schließe zuerst das Spiel.
+
+Game screen: Red Mercury, Red Mercury Essence, and every consumable and material carried or in storage
+= Spielansicht: Rotes Quecksilber, Essenz des Roten Quecksilbers sowie alle mitgeführten und gelagerten Verbrauchsgegenstände und Materialien
+
+Save0 from %LOCALAPPDATA%\QZSim\Saved\SaveGames\<Steam ID>. Money, syringes, military and science points, and the food, fuel, medicine and ammunition of the base. Close the game first.
+= Save0 aus %LOCALAPPDATA%\QZSim\Saved\SaveGames\<Steam ID>. Geld, Spritzen, Militär- und Forschungspunkte sowie Nahrung, Treibstoff, Medizin und Munition der Basis. Schließe zuerst das Spiel.
+
+Game screen: money, syringes, military and science points, and the food, fuel, medicine and ammunition of the base
+= Spielansicht: Geld, Spritzen, Militär- und Forschungspunkte sowie Nahrung, Treibstoff, Medizin und Munition der Basis
+
+Microplastics
+= Mikroplastik
+
+Umami crystals
+= Umami-Kristalle
+
+Umami
+= Umami
+
+Shell health
+= Panzerzustand
+
+Fork
+= Gabel
+
+Heartkelp strength
+= Herztang-Stärke
+
+Heartkelp pods
+= Herztang-Kapseln
+
+Umami charges
+= Umami-Ladungen
+
+Barbed hooks carried
+= Tragbare Widerhaken
+
+Stowaways
+= Blinde Passagiere
+
+Umami techniques
+= Umami-Techniken
+
+Home autosave
+= Autospeicherung zu Hause
+
+Soldiers ready to fight
+= Kampfbereite Soldaten
+
+Police investigation
+= Polizeiermittlung
+
+Cut (%)
+= Anteil (%)
+
+Jobs per day
+= Jobs pro Tag
+
+Upkeep
+= Unterhalt
+
+Hired heisters
+= Angeheuerte Gangster
+
+Hazard money
+= Gefahrenzulage
+
+Hazard points
+= Gefahrenpunkte
+
+Finished missions
+= Abgeschlossene Missionen
+
+Cleaning score
+= Reinigungswertung
+
+Time (s)
+= Zeit (s)
+
+Pay
+= Bezahlung
+
+Gold, first slot
+= Gold, erster Platz
+
+Waiting
+= In Reserve
+
+Ice cream tokens
+= Eismarken
+
+Mercenary rank
+= Söldnerrang
+
+Attachments
+= Aufsätze
+
+Data disks
+= Datendisketten
+
+Belongings
+= Habseligkeiten
+
+Belongings 1
+= Habseligkeiten 1
+
+Belongings 2
+= Habseligkeiten 2
+
+Belongings 3
+= Habseligkeiten 3
+
+Belongings 4
+= Habseligkeiten 4
+
+Gold donated to the temple
+= Dem Tempel gespendetes Gold
+
+Perk checks
+= Häkchen für Vorteile
+
+Donations
+= Spenden
+
+DNA points
+= DNA-Punkte
+
+Laboratory
+= Labor
+
+DNA points spent
+= Ausgegebene DNA-Punkte
+
+Fury kills
+= Furienabschüsse
+
+Executions
+= Hinrichtungen
+
+Objects destroyed
+= Zerstörte Objekte
+
+Bursts
+= Salven
+
+Upgrades and skills bought
+= Gekaufte Verbesserungen und Fähigkeiten
+
+Upgrade kits
+= Verbesserungssets
+
+Spin tokens
+= Drehmarken
+
+Upgrade kits collected
+= Gesammelte Verbesserungssets
+
+Skill points collected
+= Gesammelte Fertigkeitspunkte
+
+Spin tokens collected
+= Gesammelte Drehmarken
+
+Money won
+= Gewonnenes Geld
+
+Drift points
+= Driftpunkte
+
+Best drift (points)
+= Bester Drift (Punkte)
+
+Longest drift (distance)
+= Längster Drift (Strecke)
+
+Longest drift (time)
+= Längster Drift (Zeit)
+
+Hold
+= Laderaum
+
+Cores
+= Kerne
+
+Element bottles
+= Elementflaschen
+
+Combo hits
+= Kombotreffer
+
+Gun upgrades
+= Waffenverbesserungen
+
+Skill chip upgrades
+= Fähigkeitschip-Verbesserungen
+
+Gadget upgrades
+= Geräteverbesserungen
+
+Retreats
+= Rückzüge
+
+Weapons and armor
+= Waffen und Rüstung
+
+Cloth armor
+= Stoffrüstung
+
+Leather armor
+= Lederrüstung
+
+Plate armor
+= Plattenrüstung
+
+Riding and magic
+= Reiten und Magie
+
+Elemental magic
+= Elementarmagie
+
+Dark magic
+= Dunkle Magie
+
+Light magic
+= Lichtmagie
+
+Loadouts unlocked
+= Freigeschaltete Ausrüstungen
+
+Checkpoint
+= Kontrollpunkt
+
+Military points
+= Militärpunkte
+
+Quarantine medicine
+= Quarantäne-Medizin
+
+Unlimited money
+= Unbegrenztes Geld
+
+Cuts
+= Cuts
+
+Glitch
+= Glitch
+
+Gadget ammo
+= Gerätemunition
+
+Newest autosave
+= Neueste Autospeicherung
+
+Autosaves
+= Autospeicherungen
+
+Your own saves
+= Eigene Spielstände
+
+Skill levels, autosaves
+= Fertigkeitsstufen, Autospeicherungen
+
+Ride hailing
+= Fahrtenvermittlung
+
+Law obedience
+= Gesetzestreue
+
+Lacrima
+= Lacrima
+
+Weapon mastery
+= Waffenmeisterschaft
+
+Attributes (names as in the save)
+= Attribute (Namen wie im Spielstand)
+
+Metal detector allowed
+= Metalldetektor erlaubt
+
+Partner does the paperwork
+= Partner erledigt den Papierkram
+
+Special handgun
+= Spezialpistole
+
+9 mm submachine gun
+= 9-mm-Maschinenpistole
+
+V80 MP
+= V80 MP
+
+ARM-16
+= ARM-16
+
+SV-47
+= SV-47
+
+Semi-automatic rifle
+= Halbautomatisches Gewehr
+
+Pump shotgun
+= Pumpflinte
+
+Automatic shotgun
+= Automatische Schrotflinte
+
+Sawed-off shotgun
+= Abgesägte Schrotflinte
+
+Stun gun
+= Elektroschocker
+
+Fire extinguisher
+= Feuerlöscher
+
+Top speed (km/h)
+= Höchstgeschwindigkeit (km/h)
+
+Red Mercury
+= Rotes Quecksilber
+
+Red Mercury Essence
+= Essenz des Roten Quecksilbers
+
+Madness
+= Wahnsinn
+
+Red Mercury left where you fell
+= Rotes Quecksilber am Ort deines Todes
+
+Consumables in storage
+= Verbrauchsgegenstände im Lager
+
+*_SaveSlot.hrs from %LOCALAPPDATA%\CarDealerSimulator\Saved. Money, reputation, bills, and the mileage and condition of every car. Close the game first.
+= *_SaveSlot.hrs aus %LOCALAPPDATA%\CarDealerSimulator\Saved. Geld, Ruf, Rechnungen sowie Kilometerstand und Zustand jedes Autos. Schließe zuerst das Spiel.
+
+Game screen: money, reputation, bills, and the mileage and condition of every car
+= Spielansicht: Geld, Ruf, Rechnungen sowie Kilometerstand und Zustand jedes Autos
+
+*.gd from AppData\LocalLow\Clover Bite\GRIME\Save Files. Mass, Ardor, hunt points and Breath. Close the game first.
+= *.gd aus AppData\LocalLow\Clover Bite\GRIME\Save Files. Masse, Ardor, Jagdpunkte und Atem. Schließe zuerst das Spiel.
+
+Game screen: Mass, Ardor, hunt points and Breath
+= Spielansicht: Masse, Ardor, Jagdpunkte und Atem
+
+Second repair machine
+= Zweite Reparaturmaschine
+
+Electric tools
+= Elektrowerkzeuge
+
+Yours
+= Deins
+
+Cleaned (0 to 1)
+= Gereinigt (0 bis 1)
+
+Rust removed (0 to 1)
+= Rost entfernt (0 bis 1)
+
+Engine condition (0 to 1)
+= Motorzustand (0 bis 1)
+
+Ardor
+= Ardor
+
+Hunt points
+= Jagdpunkte
+
+Ardor on your last vessel
+= Ardor an deiner letzten Hülle
+
+Dealership
+= Autohaus
+
+CrimeCleaner_Data\Saves in the game folder
+= CrimeCleaner_Data\Saves im Spielordner
+
+ZingangGame\Saved\SaveGames in the game folder or %LOCALAPPDATA%
+= ZingangGame\Saved\SaveGames im Spielordner oder in %LOCALAPPDATA%
+
+%USERPROFILE%\Saved Games\CrimeBoss\Steam\Saved\SaveGames (Epic instead of Steam for that version)
+= %USERPROFILE%\Saved Games\CrimeBoss\Steam\Saved\SaveGames (Epic statt Steam bei dieser Version)
+
+%LOCALAPPDATA%\DXM\Saved\SaveGames (Saved_EOS for the Epic version)
+= %LOCALAPPDATA%\DXM\Saved\SaveGames (Saved_EOS bei der Epic-Version)
+
+Officer
+= Beamter
+
+Hacker
+= Hacker
+
+Kril
+= Kril
+
+Outer
+= Outer
+
+Rayton
+= Rayton
+
+Xiang Zixu
+= Xiang Zixu
+
+Zoe
+= Zoe
+
+Khazan
+= Khazan
+
+Wuchang
+= Wuchang
+
+DeadIsland2SaveGame.sav from %LOCALAPPDATA%\DeadIsland\Saved\SaveGames. Money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon. Close the game first.
+= DeadIsland2SaveGame.sav aus %LOCALAPPDATA%\DeadIsland\Saved\SaveGames. Geld, Erfahrung, Medikits, Sicherungen, Handwerksmaterialien, Zombieteile, Munition und die Stufe jeder Waffe. Schließe zuerst das Spiel.
+
+Game screen: money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon
+= Spielansicht: Geld, Erfahrung, Medikits, Sicherungen, Handwerksmaterialien, Zombieteile, Munition und die Stufe jeder Waffe
+
+Zombie parts
+= Zombieteile
+
+Fuses
+= Sicherungen
+
+The .dat file named after the campaign
+= Die .dat-Datei mit dem Namen der Kampagne
+
+The file with SaveData and the slot number
+= Die Datei mit SaveData und der Nummer des Spielstands
+
+a .sav file named after the save
+= eine .sav-Datei mit dem Namen des Spielstands
+
+a .sav file with a number and a code in its name
+= eine .sav-Datei mit einer Nummer und einem Code im Namen
+
+sable_data_ and eight letters
+= sable_data_ und acht Buchstaben
+
+savefile (no extension)
+= savefile (ohne Endung)
+
+Sets every material in this tab to 99, the most one character can carry.
+= Setzt jedes Material in diesem Reiter auf 99, mehr kann eine Figur nicht tragen.
+
+Ellie
+= Ellie
+
+Abby
+= Abby
