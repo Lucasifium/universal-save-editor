@@ -38038,7 +38038,7 @@ Game screen: Macca and the playthrough cycle, the protagonist's and each demon's
 = ゲーム画面: Macca と周回数、主人公と各悪魔のレベル、経験値、HP、MP、ステータス、スキル、すべてのアイテムと宝石のストック、特殊アイテム。米国版と欧州版のセーブに対応
 
 Game screen: Raw Whalebone, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…)
-= Dishonored 2 のゲーム画面: Raw Whalebone、ルーン、ボルト、弾丸、グレネード、スプリングレイザー、スタンマイン (それぞれプレイヤーの携行上限まで)、さらにマップと習得済みのボーンチャームの特性数。checkpoint.dat は展開し、保存時にチェック値とともに再び圧縮します。game.details は値として開きます (チャプター、カオスレベルなど)
+= ゲーム画面: Raw Whalebone、ルーン、ボルト、弾丸、グレネード、スプリングレイザー、スタンマイン (それぞれプレイヤーの携行上限まで)、さらにマップと習得済みのボーンチャームの特性数。checkpoint.dat は展開し、保存時にチェック値とともに再び圧縮します。game.details は値として開きます (チャプター、カオスレベルなど)
 
 Game screen: Residuum, stress level, the loop's day and location, and the progress flags (first loop, Golden Loop, Julianna, void essence ability). The save's compressed data is unpacked and packed again with the compression library of any game on this PC, and the file's checksum is made again. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = ゲーム画面: Residuum、ストレスレベル、ループの日付と場所、進行フラグ (最初のループ、Golden Loop、Julianna、void essence ability)。セーブの 圧縮データは、このPCにある任意のゲームの 圧縮ライブラリで展開して再び圧縮し、ファイルのチェックサムも作り直します。先にゲームを終了し、そのゲームの Steam Cloud をオフにしてください。そうしないと Steam が古いセーブを戻すことがあります

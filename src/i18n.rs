@@ -384,7 +384,7 @@ mod tests {
             ("pt-BR", &["Tela do jogo: "]),
             ("ja", &["ゲーム画面"]),
             ("ko", &["게임 화면"]),
-            ("pl", &["Ekran gry", "Ekran Gra"]),
+            ("pl", &["Ekran gry"]),
             ("ru", &["Экран игры", "Игровой экран"]),
             ("tr", &["Oyun ekranı"]),
             ("zh-CN", &["游戏"]),
