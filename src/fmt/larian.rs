@@ -1203,6 +1203,12 @@ pub(crate) mod tests {
         assert_eq!(t.view.pointer("/Save/Leader"), Some(&json!("Hero")));
         assert_eq!(crate::formats::encode(&d.layers, &d.content).unwrap(), raw);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("dos2_save", &dos2_save(), 30);
+    }
 }
 
 #[cfg(test)]

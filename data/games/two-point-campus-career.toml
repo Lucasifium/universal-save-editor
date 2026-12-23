@@ -1,0 +1,13 @@
+name = "Two Point Campus (career)"
+tab = "Career"
+accent = [230, 120, 60]
+kind = "Two Point Campus save"
+markers = ["/TotalKudosh", "/FoundationName"]
+subtitle = '''career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. The Kudosh you spend on new items. Close the game first.'''
+tiles = [["Kudosh", "/TotalKudosh"]]
+
+[[sections]]
+title = "Career"
+rows = [
+    ["Kudosh", "/TotalKudosh"],
+]

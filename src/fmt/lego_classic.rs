@@ -370,4 +370,10 @@ mod tests {
         assert_eq!(c[0].1, 9_999_999u32.to_le_bytes());
         std::fs::remove_dir_all(&dir).ok();
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("hmgr", &hmgr(GAMES[0].1, GAMES[0].2, 4, 5), 30);
+    }
 }

@@ -60,7 +60,7 @@ pub const SLOT: &[F] = &[
     F { path: &["General", "Progression"], at: 0x35, kind: Kind::U8, shift: 0, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["General", "Playtime (seconds)"], at: 0x19d, kind: Kind::U32, shift: 4, width: 22, be: false, max: -1, opts: &[] },
     F { path: &["General", "Max Health"], at: 0x19d, kind: Kind::U8, shift: 1, width: 2, be: false, max: -1, opts: &[] },
-    F { path: &["General", "Characters", "Donkey Kong"], at: 0x19d, kind: Kind::U8, shift: 3, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
+    // Donkey Kong's own bit is left out: without it the slot counts as empty.
     F { path: &["General", "Characters", "Diddy Kong"], at: 0x3, kind: Kind::U8, shift: 6, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["General", "Characters", "Lanky Kong"], at: 0xb, kind: Kind::U8, shift: 6, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["General", "Characters", "Tiny Kong"], at: 0xb, kind: Kind::U8, shift: 2, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
@@ -674,7 +674,6 @@ pub const GLOBAL: &[F] = &[
     F { path: &["Mystery", "General", "Tiny Kong"], at: 0x6b0, kind: Kind::U8, shift: 7, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["Mystery", "General", "Chunky Kong"], at: 0x6b7, kind: Kind::U8, shift: 0, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["Mystery", "General", "Krusha"], at: 0x6b7, kind: Kind::U8, shift: 1, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
-    F { path: &["Mystery", "High Scores", "Jetpac", "High Score"], at: 0x6b8, kind: Kind::U24, shift: 0, width: 18, be: false, max: 999995, opts: &[] },
 ];
 
 /// Golden Banana counters: (counter, its bit, the flags that make it up as (byte, bit)).

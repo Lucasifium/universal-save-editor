@@ -3458,14 +3458,14 @@ Gear you add early lets you into places the story opens later. Shop upgrades are
 SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first.
 = SaveGame.txt da %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (ogni carattere è cifrato, viene decifrato e cifrato di nuovo). Frammenti temporali, equipaggiamento, tempo di gioco, morti e New Game Plus di ogni slot. Chiudi prima il gioco.
 
-Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you
-= Schermata del gioco: frammenti temporali, equipaggiamento, tempo di gioco, morti e numero di New Game Plus di ogni slot. Il testo cifrato viene decifrato e cifrato di nuovo per te
+Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count
+= Schermata del gioco: frammenti temporali, equipaggiamento, tempo di gioco, morti e numero di New Game Plus di ogni slot
 
 GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.
 = GameData.gd da AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, letto e scritto sul posto). Gemme del caos, tempo di gioco, abiti, arcani e reliquie. Chiudi prima il gioco.
 
-Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock. .NET BinaryFormatter, read and written in place
-= Schermata del gioco: gemme del caos, tempo di gioco, gli abiti e tutti gli arcani, le firme e le reliquie da sbloccare. .NET BinaryFormatter, letto e scritto sul posto
+Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock
+= Schermata del gioco: gemme del caos, tempo di gioco, gli abiti e tutti gli arcani, le firme e le reliquie da sbloccare
 
 # src/games.rs
 
@@ -7328,11 +7328,11 @@ Beastling Call
 Elegy of the Deep
 = Elegy of the Deep
 
-Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods; decrypted and encrypted again on save
-= Schermata di gioco: geo, maschere, tacche, minerale pallido, tutti gli amuleti e le abilità, incantesimi, mappe e segnalini, il Diario del Cacciatore, le stazioni dei cervi e la Sala degli Dei; decifrato e cifrato di nuovo al salvataggio
+Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods
+= Schermata di gioco: geo, maschere, tacche, minerale pallido, tutti gli amuleti e le abilità, incantesimi, mappe e segnalini, il Diario del Cacciatore, le stazioni dei cervi e la Sala degli Dei
 
-Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal; decrypted and encrypted again on save. Has a Max crafting materials button
-= Schermata di gioco: rosari, frammenti di guscio, maschere, seta, ago, abilità, stemmi, tutti gli strumenti e le abilità della seta, oggetti, mappe, stazioni e il Diario del Cacciatore; decifrato e cifrato di nuovo al salvataggio. Con il pulsante «Materiali di creazione al massimo»
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal. Has a Max crafting materials button
+= Schermata di gioco: rosari, frammenti di guscio, maschere, seta, ago, abilità, stemmi, tutti gli strumenti e le abilità della seta, oggetti, mappe, stazioni e il Diario del Cacciatore. Con il pulsante «Materiali di creazione al massimo»
 
 # src/game_ui/re_box.rs
 
@@ -19410,8 +19410,8 @@ The game leaves out values that are zero, so there is nothing in the file to cha
 The game may recalculate level and stats from experience.
 = Il gioco potrebbe ricalcolare livello e statistiche in base all'esperienza.
 
-The game shows Owned = online + local (the number with the globe is the online part). Checked against the in-game vehicle, walker gear and placed-weapon screens.
-= Il gioco mostra Posseduti = online + locali (il numero con il globo è la parte online). Verificato con le schermate in gioco di veicoli, dotazione dei camminatori e armi piazzate.
+The game shows Owned = online + local (the number with the globe is the online part).
+= Il gioco mostra Posseduti = online + locali (il numero con il globo è la parte online).
 
 The game shows these counts as On Hand and In Storage. Key items (weapons, the bow) have no count.
 = Il gioco mostra questi conteggi come In mano e In deposito. Gli oggetti chiave (armi, l'arco) non hanno conteggio.
@@ -34298,9 +34298,6 @@ Homing Ammo
 Jetpac
 = Jetpac
 
-Jetpac high score
-= Punteggio massimo di Jetpac
-
 Jungle Boss
 = Jungle Boss
 
@@ -35283,8 +35280,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot)
 = Schermata del gioco: gettoni Terra, i livelli di terraformazione di ogni pianeta, il tuo ossigeno, sete e salute, le impostazioni del gioco e le materie prime nel tuo zaino (con un pulsante Materiali di creazione al massimo che riempie gli slot liberi, dato che ogni oggetto occupa uno slot)
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Has a Max crafting materials button
-= Schermata del gioco: oro di Will, giorni trascorsi, il denaro investito del banchiere, e lo zaino e gli oggetti equipaggiati per nome con le loro quantità e i livelli di incantamento. Si apre come JSON, riscritto allo stesso modo. Con il pulsante «Materiali di creazione al massimo»
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Has a Max crafting materials button
+= Schermata del gioco: oro di Will, giorni trascorsi, il denaro investito del banchiere, e lo zaino e gli oggetti equipaggiati per nome con le loro quantità e i livelli di incantamento. Con il pulsante «Materiali di creazione al massimo»
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree
 = Schermata del gioco: denaro e PV di Yagami; decifrato con la chiave del gioco e il checksum mantenuto corretto, ogni altro valore nell'Albero
@@ -35331,8 +35328,8 @@ Game screen: cash, every tool's ammunition and range, damage and size upgrades
 Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 = Schermata del gioco: contanti, carburante, munizioni, rifornimenti e il giorno della spedizione
 
-Game screen: cash, kudos and hard mode. .NET BinaryFormatter, read and written in place
-= Schermata del gioco: contanti, kudos e modalità difficile. .NET BinaryFormatter, letto e scritto sul posto
+Game screen: cash, kudos and hard mode
+= Schermata del gioco: contanti, kudos e modalità difficile
 
 Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
 = Schermata del gioco: contanti, livello, XP e punti abilità e vantaggio del profilo, letti dalle definizioni di tipo del file ADF stesso e modificati sul posto
@@ -35340,8 +35337,8 @@ Game screen: cash, level, XP and the skill and perk points of the profile, read 
 Game screen: cash, level, experience, skill points and hard mode. Plain JSON
 = Schermata del gioco: contanti, livello, esperienza, punti abilità e modalità difficile. JSON semplice
 
-Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt). .NET BinaryFormatter, read and written in place; the vehicle, garden and other files open for Tree editing
-= Schermata del gioco: contanti, i misuratori del giocatore e i flag di modalità difficile e permadeath (marguerite.txt). .NET BinaryFormatter, letto e scritto sul posto; i file di veicoli, giardino e altro si aprono per la modifica nell'Albero
+Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt); the vehicle, garden and other files open for Tree editing
+= Schermata del gioco: contanti, i misuratori del giocatore e i flag di modalità difficile e permadeath (marguerite.txt)
 
 Game screen: cash
 = Schermata del gioco: contanti
@@ -35460,11 +35457,8 @@ Game screen: every Mania Mode and Encore Mode slot (state, character, zone, live
 Game screen: every faction's money, influence, operations, research, boost, mission control and space resources
 = Schermata del gioco: denaro, influenza, operazioni, ricerca, potenziamento, controllo missioni e risorse spaziali di ogni fazione
 
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read and round-tripped on Warhammer II and Troy campaign saves
-= Schermata del gioco: la tesoreria di ogni fazione, la tua per prima, con un pulsante per riempirla. La campagna all'interno del salvataggio viene decompressa, modificata con tutte le dimensioni sovrastanti ricalcolate, e compressa di nuovo (il file cresce). Letto e riscritto su salvataggi di campagna di Warhammer II e Troy
-
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read on public campaign saves of the game
-= Schermata del gioco: la tesoreria di ogni fazione, la tua per prima, con un pulsante per riempirla. La campagna all'interno del salvataggio viene decompressa, modificata con tutte le dimensioni sovrastanti ricalcolate, e compressa di nuovo (il file cresce). Letto su salvataggi di campagna pubblici del gioco
+Game screen: every faction's treasury, yours first, with a button to fill it
+= Schermata del gioco: la tesoreria di ogni fazione, la tua per prima, con un pulsante per riempirla
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = Schermata del gioco: ogni file nella flash con le sue monete, livello, esperienza, PV/PP, statistiche di base e oggetti di ogni membro del gruppo, e i Djinn per elemento (assegnane uno a un personaggio, impostalo o mettilo in standby, o toglilo); in Golden Sun, le scelte della storia che la password porta in The Lost Age; checksum mantenuti corretti.
@@ -35550,8 +35544,8 @@ Game screen: for every save on the Controller Pak the lives and each level's red
 Game screen: francs and Creed Points, smoke bombs, berserk darts, medicine, bullets, cherry bombs and stun grenades. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks
 = Schermata del gioco: franchi e Creed Point, bombe fumogene, dardi berserk, medicine, proiettili, bombe ciliegia e granate stordenti. Il salvataggio viene decifrato (la chiave dell'account è ricavata dal file), decompresso e compresso di nuovo con i controlli dei blocchi
 
-Game screen: funds, hull tier, sanity and catch counts. .NET BinaryFormatter, read and written in place
-= Schermata del gioco: fondi, livello dello scafo, sanità mentale e conteggi delle catture. .NET BinaryFormatter, letto e scritto sul posto
+Game screen: funds, hull tier, sanity and catch counts
+= Schermata del gioco: fondi, livello dello scafo, sanità mentale e conteggi delle catture
 
 Game screen: funds, months and days passed, difficulty, scientists and engineers, every soldier's rank, missions, kills and stats, and the stores of the first three bases, from an OpenXcom or OpenXcom Extended save (also plays The X-Com Files and X-Piratez). The data part of the file is rewritten on save
 = Schermata del gioco: fondi, mesi e giorni trascorsi, difficoltà, scienziati e ingegneri, grado, missioni, uccisioni e statistiche di ogni soldato, e le scorte delle prime tre basi, da un salvataggio OpenXcom o OpenXcom Extended (riproduce anche The X-Com Files e X-Piratez). La parte dati del file viene riscritta al salvataggio
@@ -35697,8 +35691,8 @@ Game screen: magic crystals, ancient blood, chaos cores, the permanent upgrade l
 Game screen: meat (money), level, experience, the class and resistances, the stats, skills and perks by name, and the inventory with quantities
 = Schermata del gioco: carne (denaro), livello, esperienza, la classe e le resistenze, le statistiche, le abilità e i vantaggi per nome, e l'inventario con le quantità
 
-Game screen: memento souls, red souls, souls, upgrade levels, health and difficulty. .NET BinaryFormatter, read and written in place
-= Schermata del gioco: anime memento, anime rosse, anime, livelli dei potenziamenti, salute e difficoltà. .NET BinaryFormatter, letto e scritto sul posto
+Game screen: memento souls, red souls, souls, upgrade levels, health and difficulty
+= Schermata del gioco: anime memento, anime rosse, anime, livelli dei potenziamenti, salute e difficoltà
 
 Game screen: metal shards, skill points and every named resource, with level and experience shown. Has a Max crafting materials button
 = Schermata del gioco: schegge di metallo, punti abilità e ogni risorsa con nome, con livello ed esperienza mostrati. Con il pulsante «Materiali di creazione al massimo»
@@ -37191,8 +37185,8 @@ Close the game first. Weapons fill the slots from Weapon 1 with no gaps: to add 
 Close the world in Terraria (go back to the title screen) before saving, or the game will overwrite your edit. Keep a copy of the .wld until you've loaded it in the game.
 = Chiudi il mondo in Terraria (torna alla schermata del titolo) prima di salvare, altrimenti il gioco sovrascriverà la tua modifica. Conserva una copia del .wld finché non l'hai caricato nel gioco.
 
-Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
-= Monete. Provato nel gioco su un salvataggio di fine missione. Fai prima il backup del salvataggio: rune, strumenti di rewire ed elisir non sono ancora localizzati.
+Coins only. Back up the save first. Runes, rewire tools and elixirs can't be edited yet.
+= Solo monete. Fai prima una copia del salvataggio. Rune, attrezzi di ricablaggio ed elisir non si possono ancora modificare.
 
 Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
 = Le abilità e le passioni dei coloni, la ricerca e ogni pila di argento possono essere modificate. Il resto di questo salvataggio (molto grande) viene mantenuto così com'è.
@@ -40647,8 +40641,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
 = Schermata del gioco: zenny, Punti Gilda e punti grado cacciatore di ogni cacciatore, la cassa oggetti per nome con oggetti da aggiungere, quantità della borsa e le decorazioni di ogni cacciatore, che puoi anche aggiungere. I salvataggi cifrati si aprono con il tuo account Steam
 
-Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file)
-= Schermata del gioco: pesetas, spinelli e le quantità di tutto ciò che c'è nella valigetta, per nome (armi, munizioni, erbe, tesori, oggetti chiave e portafortuna). Decifrato con il tuo account Steam e cifrato di nuovo al salvataggio (verificato byte per byte su un file di prova pubblico)
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms)
+= Schermata del gioco: pesetas, spinelli e le quantità di tutto ciò che c'è nella valigetta, per nome (armi, munizioni, erbe, tesori, oggetti chiave e portafortuna)
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
@@ -44268,8 +44262,8 @@ Dairy
 <world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
 = <mondo>.vcdbs in %APPDATA%\VintagestoryData\Saves. Salute e cibo del primo giocatore e dimensione di ogni pila nella barra rapida e nello zaino con le sue borse (il gioco può ridurre una pila oltre il suo limite). Chiudi prima il gioco.
 
-Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Has a Max crafting materials button
-= Schermata di gioco: salute e cibo del primo giocatore e dimensione di ogni pila nella barra rapida e nello zaino con le sue borse (con i nomi dell'elenco oggetti del mondo), modificate nel database del mondo. Con il pulsante «Materiali di creazione al massimo»
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list). Has a Max crafting materials button
+= Schermata di gioco: salute e cibo del primo giocatore e dimensione di ogni pila nella barra rapida e nello zaino con le sue borse (con i nomi dell'elenco oggetti del mondo). Con il pulsante «Materiali di creazione al massimo»
 
 # Necesse
 players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
@@ -46714,8 +46708,8 @@ Enchanting
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = Il livello di ogni abilità, da 15 a 100. La statistica "Skill Increases" cambia di conseguenza; il livello del personaggio e i punti vantaggio non cambiano.
 
-Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Has a Max crafting materials button
-= Schermata di gioco: guil, progresso della storia e record di Triple Triad, esperienza, PV e bonus statistiche del gruppo, tutta la magia in dotazione, le Guardian Force, la borsa e le carte di Triple Triad (anche i salvataggi della versione PC del 2000). Il salvataggio viene decompresso e ricompresso e il suo CRC viene riscritto. Con il pulsante «Materiali di creazione al massimo»
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). Has a Max crafting materials button
+= Schermata di gioco: guil, progresso della storia e record di Triple Triad, esperienza, PV e bonus statistiche del gruppo, tutta la magia in dotazione, le Guardian Force, la borsa e le carte di Triple Triad (anche i salvataggi della versione PC del 2000). Con il pulsante «Materiali di creazione al massimo»
 
 1 agent
 = 1 agente
@@ -54685,6 +54679,192 @@ Chaingun rounds
 
 Shurikens
 = Shuriken
+
+Air jump
+= Salto in aria
+
+Bond
+= Legame
+
+Campus
+= Campus
+
+Can jump attack
+= Può attaccare saltando
+
+Can spin attack
+= Può fare l'attacco rotante
+
+Can throw the sword
+= Può lanciare la spada
+
+Cannon slag
+= Scorie da cannone
+
+Chainsaw Blaster rounds
+= Colpi del blaster motosega
+
+Christopher's items
+= Oggetti di Christopher
+
+Crow skulls spent
+= Teschi di corvo spesi
+
+Dark armor
+= Armatura oscura
+
+Dashes in the air
+= Scatti in aria
+
+Heals left
+= Cure rimaste
+
+Jumps in the air
+= Salti in aria
+
+Kudosh
+= Kudosh
+
+Lances
+= Lance
+
+Left to pay
+= Da pagare
+
+Levels unlocked
+= Livelli sbloccati
+
+Life restored by a heal
+= Vita data da ogni cura
+
+Light bulbs
+= Lampadine
+
+Loaded rounds
+= Colpi caricati
+
+Loans
+= Prestiti
+
+Lollipops
+= Lecca-lecca
+
+Megabeam
+= Megaraggio
+
+Most heals
+= Cure massime
+
+Most life
+= Vita massima
+
+Nick tickets
+= Biglietti di Nick
+
+People on campus
+= Persone nel campus
+
+Platinum medals
+= Medaglie di platino
+
+Ranking mode
+= Modalità classifica
+
+Recompile
+= Ricompila
+
+Respawn
+= Rinascita
+
+Retcher cysts
+= Cisti di rigurgitatore
+
+Roberto's items
+= Oggetti di Roberto
+
+Roberto's storage box
+= Baule di Roberto
+
+Slow time
+= Rallenta il tempo
+
+Spin attack level
+= Livello dell'attacco rotante
+
+Spitter fangs
+= Zanne di sputatore
+
+Story mode
+= Modalità storia
+
+Sword throw level
+= Livello del lancio della spada
+
+Weapons unlocked
+= Armi sbloccate
+
+Zombie medals
+= Medaglie zombie
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Money, loans, and every staff member's rank, experience, salary, energy and happiness. Close the game first.
+= <number>.sav da %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Denaro, prestiti, e grado, esperienza, stipendio, energia e felicità di ogni dipendente. Chiudi prima il gioco.
+
+Game screen: money, loans, and every staff member's rank, experience, salary, energy and happiness
+= Schermata del gioco: denaro, prestiti, e grado, esperienza, stipendio, energia e felicità di ogni dipendente
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Money, loans, salaries, and the energy and happiness of everyone on campus. Close the game first.
+= <number>.sav da %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Denaro, prestiti, stipendi, ed energia e felicità di tutti nel campus. Chiudi prima il gioco.
+
+Game screen: money, loans, salaries, and the energy and happiness of everyone on campus
+= Schermata del gioco: denaro, prestiti, stipendi, ed energia e felicità di tutti nel campus
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. The Kudosh you spend on new items. Close the game first.
+= career.csav da %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. I Kudosh da spendere in nuovi oggetti. Chiudi prima il gioco.
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. The Kudosh you spend on new items. Close the game first.
+= career.csav da %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. I Kudosh da spendere in nuovi oggetti. Chiudi prima il gioco.
+
+<map>.sav from <Steam>\steamapps\common\WRATH\kp1\data\profiles. Health, armor and the ammunition of every weapon. Close the game first.
+= <map>.sav da <Steam>\steamapps\common\WRATH\kp1\data\profiles. Salute, armatura e munizioni di ogni arma. Chiudi prima il gioco.
+
+Game screen: health, armor and the ammunition of every weapon
+= Schermata del gioco: salute, armatura e munizioni di ogni arma
+
+Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, abilities, weapons, and jumps and dashes in the air. Close the game first.
+= Recompile.sav da %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bit, abilità, armi, e salti e scatti in aria. Chiudi prima il gioco.
+
+Game screen: bits, abilities, weapons, and jumps and dashes in the air
+= Schermata del gioco: bit, abilità, armi, e salti e scatti in aria
+
+slot1.sav from %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Money, life, stamina and heals. Close the game first.
+= slot1.sav da %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Denaro, vita, resistenza e cure. Chiudi prima il gioco.
+
+Game screen: money, life, stamina and heals
+= Schermata del gioco: denaro, vita, resistenza e cure
+
+PlayerSlot<n>.sav from %LOCALAPPDATA%\Storybook\Saved\SaveGames. Light bulbs, moves and sword upgrades. Close the game first.
+= PlayerSlot<n>.sav da %LOCALAPPDATA%\Storybook\Saved\SaveGames. Lampadine, mosse e potenziamenti della spada. Chiudi prima il gioco.
+
+Game screen: light bulbs, moves and sword upgrades
+= Schermata del gioco: lampadine, mosse e potenziamenti della spada
+
+lollipop.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode. Close the game first.
+= lollipop.sav da %LOCALAPPDATA%\<game>\Saved\SaveGames. Medaglie, salute, lecca-lecca, colpi del blaster motosega e biglietti di Nick, nelle modalità storia e classifica. Chiudi prima il gioco.
+
+Game screen: medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode
+= Schermata del gioco: medaglie, salute, lecca-lecca, colpi del blaster motosega e biglietti di Nick, nelle modalità storia e classifica
+
+GameSave.sav from %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. The crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked. Close the game first.
+= GameSave.sav da %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. I teschi di corvo spesi (abbassa il numero per spenderli di nuovo), e le armi e i livelli sbloccati. Chiudi prima il gioco.
+
+Game screen: the crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked
+= Schermata del gioco: i teschi di corvo spesi (abbassa il numero per spenderli di nuovo), e le armi e i livelli sbloccati
+
+FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box. Close the game first.
+= FobiaSave<n>.sav da %LOCALAPPDATA%\Fobia\Saved\SaveGames. Salute, punti potenziamento, colpi caricati e quantità di ogni oggetto che porti o tieni nel baule. Chiudi prima il gioco.
+
+Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
+= Schermata del gioco: salute, punti potenziamento, colpi caricati e quantità di ogni oggetto che porti o tieni nel baule
 
 # ATOM RPG and more
 

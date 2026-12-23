@@ -46,7 +46,7 @@ fn pipboy_visuals(ui: &mut Ui) {
 }
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
-    egui::Frame::none().fill(SCREEN).stroke(egui::Stroke::new(2.0_f32, DIM)).rounding(12.0).inner_margin(egui::Margin::same(14.0)).show(ui, |ui| {
+    egui::Frame::none().fill(SCREEN).stroke(egui::Stroke::new(2.0_f32, DIM)).inner_margin(egui::Margin::same(14.0)).show(ui, |ui| {
         ui.set_width(ui.available_width());
         pipboy_visuals(ui);
         sheet(ui, cx);
@@ -223,7 +223,7 @@ fn chips(ui: &mut Ui, list: &[String], empty: &str) {
     }
     ui.horizontal_wrapped(|ui| {
         for t in list {
-            egui::Frame::none().fill(Color32::from_rgb(20, 64, 26)).rounding(10.0).inner_margin(egui::Margin::symmetric(8.0, 3.0)).show(ui, |ui| {
+            egui::Frame::none().fill(Color32::from_rgb(20, 64, 26)).inner_margin(egui::Margin::symmetric(8.0, 3.0)).show(ui, |ui| {
                 ui.label(RichText::new(t).size(crate::theme::size::CAPTION));
             });
         }
