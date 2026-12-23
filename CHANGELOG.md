@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Ultima I, II, III, IV and VIII, Albion, Might and Magic I, II and IX, Eye of the Beholder, Wolfenstein 3D with Spear of Destiny, Master of Orion (1993), Darklands, Nox, Robin Hood: The Legend of Sherwood and The Elder Scrolls: Arena: new screens.
 - Master of Magic, Might and Magic: World of Xeen, Sid Meier's Colonization, SimCity 2000, Imperialism II, Escape Velocity Nova and Star Wars: TIE Fighter: new screens.
 - Suikoden I & II HD Remaster: changes to characters, gear and bags can be saved again instead of being refused.
 - OpenXcom: bases can be renamed and soldiers moved from one base to another.

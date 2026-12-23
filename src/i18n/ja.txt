@@ -56036,3 +56036,401 @@ WayneTech Chips
 = ウェインテックチップ
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = ゲーム画面: スタッド、ウェインテックチップ、プレイ時間。暗号化は自動で処理され、その他はすべてツリーにあります。
+
+# More classic PC games
+
++2 Axe
+= 斧+2
+
++2 Bow
+= 弓+2
+
++2 Chain
+= チェイン+2
+
++2 Plate
+= プレート+2
+
++2 Sword
+= 剣+2
+
++4 Axe
+= 斧+4
+
++4 Bow
+= 弓+4
+
++4 Sword
+= 剣+4
+
+2-H Sword
+= 両手剣
+
+A .HDR file from the game's SaveGames folder (the .MM9 file of the same name holds the map). Gold, experience, attributes, skills, spells and items of your four characters. Close the game first.
+= ゲームのSaveGamesフォルダーにある.HDRファイル（同じ名前の.MM9ファイルにはマップが入っています）。4人のキャラクターのゴールド、経験値、能力値、スキル、呪文、アイテム。先にゲームを閉じてください。
+
+A DKSAVE0.SAV to DKSAVE99.SAV file from the game's SAVES folder. Money, bank notes, reputation, attributes and skills of your party. Close the game first.
+= ゲームのSAVESフォルダーにあるDKSAVE0.SAVからDKSAVE99.SAVのファイル。パーティーの所持金、銀行手形、評判、能力値、スキル。先にゲームを閉じてください。
+
+A PLAYER1.U1 to PLAYER4.U1 file from the game's folder. Hit points, coin, food, attributes, gems, weapons, armor and spells. Close the game first.
+= ゲームフォルダーにあるPLAYER1.U1からPLAYER4.U1のファイル。ヒットポイント、コイン、食料、能力値、宝石、武器、防具、呪文。先にゲームを閉じてください。
+
+A SAVE.001 file from the SAVES folder of the game. Gold, rations, attributes, skills, spells and backpacks of everyone who can join you. Close the game first.
+= ゲームのSAVESフォルダーにあるSAVE.001などのファイル。仲間になる全員のゴールド、携帯食、能力値、スキル、呪文、バックパック。先にゲームを閉じてください。
+
+A SAVEGAM0 to SAVEGAM9 file (.WL6, or .SOD from Spear of Destiny) from the game's folder. Lives, health, ammo, keys, weapon and score. Close the game first.
+= ゲームフォルダーにあるSAVEGAM0からSAVEGAM9のファイル（.WL6、Spear of Destinyでは.SOD）。残機、体力、弾薬、鍵、武器、スコア。先にゲームを閉じてください。
+
+A Savegame file, QuickSave or Sherwood from Savegame\\Profile_001 in the game's folder (not the ones ending in _t, those are pictures). Money for the ransom, clovers, and the health, skills and supplies of every man. Close the game first.
+= ゲームフォルダーのSavegame\\Profile_001にあるSavegame、QuickSave、Sherwoodのファイル（末尾が_tのものは画像です）。身代金の所持金、クローバー、仲間全員の体力、スキル、物資。先にゲームを閉じてください。
+
+A U8SAVE.000 file from the SAVEGAME folder of the game. Hit points, mana, strength, dexterity and intelligence of the Avatar. Close the game first.
+= ゲームのSAVEGAMEフォルダーにあるU8SAVE.000などのファイル。アバタールのヒットポイント、マナ、筋力、器用さ、知力。先にゲームを閉じてください。
+
+Added value
+= 追加値
+
+Apples
+= リンゴ
+
+Artifice
+= 細工
+
+Avatar
+= アバタール
+
+Backpack charges
+= バックパックのチャージ
+
+Bank notes
+= 銀行手形
+
+Bell of Courage
+= 勇気の鐘
+
+Best weapon
+= 最強の武器
+
+Blue gem
+= 青い宝石
+
+Book of Truth
+= 真実の書
+
+Candle of Love
+= 愛のキャンドル
+
+Coin
+= コイン
+
+Critical hit
+= クリティカルヒット
+
+Design 1
+= 設計1
+
+Design 2
+= 設計2
+
+Design 3
+= 設計3
+
+Design 4
+= 設計4
+
+Design 5
+= 設計5
+
+Design 6
+= 設計6
+
+Divine Favor
+= 神の恩寵
+
+EOBDATA.SAV from the game's folder. Hit points, food, level, experience and attributes of your party. Close the game first.
+= ゲームフォルダーにあるEOBDATA.SAV。パーティーのヒットポイント、食料、レベル、経験値、能力値。先にゲームを閉じてください。
+
+Edged Weapon
+= 刃物
+
+Emperor
+= 皇帝
+
+Enemies spared
+= 見逃した敵
+
+Equipped charges
+= 装備のチャージ
+
+Exotic
+= エキゾチック
+
+Factories
+= 工場
+
+Flail Weapon
+= フレイル
+
+Full name
+= フルネーム
+
+Galaxy
+= 銀河
+
+Game screen: gold, food, virtues, runes, stones, quest items, reagents, spells, weapons, armor and your companions, from the PC version and ScummVM
+= ゲーム画面: ゴールド、食料、徳、ルーン、石、クエストアイテム、試薬、呪文、武器、防具、仲間。PC版とScummVMに対応
+
+Game screen: gold, health, mana, the quality and material of weapons and armor, ammunition and spell levels
+= ゲーム画面: ゴールド、体力、マナ、武器と防具の品質と素材、弾薬、呪文レベル
+
+Game screen: gold, levels, experience, attributes, all 23 skills and 48 spells, and every item in the backpacks by name
+= ゲーム画面: ゴールド、レベル、経験値、能力値、23のスキルと48の呪文すべて、バックパックの全アイテム（名前付き）
+
+Game screen: gold, rations, experience, attributes, skills, spells and backpack items of every companion
+= ゲーム画面: 仲間全員のゴールド、携帯食、経験値、能力値、スキル、呪文、バックパックのアイテム
+
+Game screen: hit points, coin, experience, food, attributes, gems, weapons, armor and spells
+= ゲーム画面: ヒットポイント、コイン、経験値、食料、能力値、宝石、武器、防具、呪文
+
+Game screen: hit points, experience, attributes, gold, food, gems, keys, powders, weapons and armor of every character
+= ゲーム画面: 各キャラクターのヒットポイント、経験値、能力値、ゴールド、食料、宝石、鍵、パウダー、武器、防具
+
+Game screen: hit points, food, level, experience, attributes and alignment of every character
+= ゲーム画面: 各キャラクターのヒットポイント、食料、レベル、経験値、能力値、アライメント
+
+Game screen: hit points, gold, experience, food, attributes, torches, keys, tools, weapons, armor, spells and items
+= ゲーム画面: ヒットポイント、ゴールド、経験値、食料、能力値、たいまつ、鍵、道具、武器、防具、呪文、アイテム
+
+Game screen: hit points, mana, strength, dexterity and intelligence
+= ゲーム画面: ヒットポイント、マナ、筋力、器用さ、知力
+
+Game screen: level, experience, attributes, gold, gems, food and every item of your characters by name
+= ゲーム画面: レベル、経験値、能力値、ゴールド、宝石、食料、キャラクターの全アイテム（名前付き）
+
+Game screen: lives, health, ammo, keys, weapon, score and difficulty, in Spear of Destiny too
+= ゲーム画面: 残機、体力、弾薬、鍵、武器、スコア、難易度。Spear of Destinyにも対応
+
+Game screen: money, bank notes, reputation, the philosopher's stone, and the attributes and 19 skills of your party
+= ゲーム画面: 所持金、銀行手形、評判、賢者の石、パーティーの能力値と19のスキル
+
+Game screen: money, clovers, score, and the health, combat and archery skill and supplies of every merry man
+= ゲーム画面: 所持金、クローバー、スコア、仲間全員の体力、戦闘と弓のスキル、物資
+
+Game screen: treasury, race, difficulty, the people, factories and missile bases of your colonies, ships in orbit and the money of your rivals
+= ゲーム画面: 国庫、種族、難易度、植民地の人口・工場・ミサイル基地、軌道上の艦船、ライバルの資金
+
+Gold key
+= 金の鍵
+
+Green gem
+= 緑の宝石
+
+Healing herbs
+= 薬草
+
+Highest attributes
+= 能力値の上限
+
+Honesty
+= 誠実
+
+Humility
+= 謙譲
+
+Impact Weapon
+= 打撃武器
+
+Key of Courage
+= 勇気の鍵
+
+Key of Love
+= 愛の鍵
+
+Key of Truth
+= 真実の鍵
+
+Learned skills
+= 習得したスキル
+
+Life points
+= ライフポイント
+
+Magic resistance
+= 魔法耐性
+
+Magic talent
+= 魔法の才能
+
+Max spell points
+= 最大スペルポイント
+
+Men so far
+= これまでの仲間の数
+
+Merry men
+= 陽気な仲間たち
+
+Missile Weapon
+= 射撃武器
+
+Missile bases
+= ミサイル基地
+
+More weapons
+= その他の武器
+
+Most people
+= 最大人口
+
+Nets
+= 網
+
+PARTY.SAV from the game's folder, or a slot of ScummVM (ultima4.000 and up). Gold, food, virtues, runes, stones, quest items, reagents, spells and your companions. A virtue at 0 means you have become an Avatar in it. Close the game first.
+= ゲームフォルダーにあるPARTY.SAV、またはScummVMのスロット（ultima4.000以降）。ゴールド、食料、徳、ルーン、石、クエストアイテム、試薬、呪文、仲間。徳が0なら、その徳を極めてアバタールになったことを表します。先にゲームを閉じてください。
+
+PARTY.SAV, ultima4.000 and up
+= PARTY.SAV、ultima4.000以降
+
+Pfennigs
+= ペニヒ
+
+Philosopher's stone
+= 賢者の石
+
+Plate
+= プレート
+
+Player.plr from a folder inside the game's Save folder. Gold, health, mana, what your weapons and armor are made of, ammunition and spell levels. Close the game first.
+= ゲームのSaveフォルダー内の各フォルダーにあるPlayer.plr。ゴールド、体力、マナ、武器と防具の素材、弾薬、呪文レベル。先にゲームを閉じてください。
+
+Powders
+= パウダー
+
+Pure potions used
+= 使った純粋な薬
+
+Purses
+= 財布
+
+ROSTER.ULT or PARTY.ULT from the game's folder. While a party is on its journey its characters are in PARTY.ULT. Gold, food, attributes, weapons and armor. Close the game first.
+= ゲームフォルダーにあるROSTER.ULTまたはPARTY.ULT。旅の途中のパーティーのキャラクターはPARTY.ULTに入っています。ゴールド、食料、能力値、武器、防具。先にゲームを閉じてください。
+
+Ranged combat
+= 遠距離戦闘
+
+Rations
+= 携帯食
+
+Read/Write
+= 読み書き
+
+Red gem
+= 赤い宝石
+
+Religion
+= 宗教
+
+Rivals
+= ライバル
+
+Runes and stones
+= ルーンと石
+
+SAVE1.GAM to SAVE7.GAM from the game's folder (version 1.3). Number 7 is the game you left last. Treasury, colonies, ships in orbit and the money of your rivals. Close the game first.
+= ゲームフォルダーにあるSAVE1.GAMからSAVE7.GAM（バージョン1.3）。7番は最後に終了したゲームです。国庫、植民地、軌道上の艦船、ライバルの資金。先にゲームを閉じてください。
+
+Sacrifice
+= 献身
+
+Second class experience
+= 第2クラスの経験値
+
+Second class level
+= 第2クラスのレベル
+
+Sextants
+= 六分儀
+
+Ship designs
+= 艦船の設計
+
+Ships in orbit
+= 軌道上の艦船
+
+Silver Horn
+= 銀の角笛
+
+Silver key
+= 銀の鍵
+
+Skull of Mondain
+= モンデインの髑髏
+
+Sling
+= スリング
+
+Speak Common
+= 共通語
+
+Speak Latin
+= ラテン語
+
+Spell level
+= 呪文レベル
+
+Spirituality
+= 霊性
+
+Strength (%)
+= 筋力（%）
+
+The PLAYER file from the game's folder. Hit points, gold, food, attributes, supplies, weapons, armor, spells and items. Close the game first.
+= ゲームフォルダーにあるPLAYERファイル。ヒットポイント、ゴールド、食料、能力値、物資、武器、防具、呪文、アイテム。先にゲームを閉じてください。
+
+The ROSTER.DAT file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= ゲームフォルダーにあるROSTER.DATファイル。宿屋で待つ全キャラクターのレベル、能力値、ゴールド、宝石、食料、アイテム。先にゲームを閉じてください。
+
+The ROSTER.DTA file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= ゲームフォルダーにあるROSTER.DTAファイル。宿屋で待つ全キャラクターのレベル、能力値、ゴールド、宝石、食料、アイテム。先にゲームを閉じてください。
+
+Third class experience
+= 第3クラスの経験値
+
+Third class level
+= 第3クラスのレベル
+
+Thrown Weapon
+= 投擲武器
+
+Torches
+= たいまつ
+
+Valor
+= 武勇
+
+Virtues
+= 徳
+
+Wasp nests
+= 蜂の巣
+
+Waste
+= 廃棄物
+
+Wheel of H.M.S. Cape
+= ケープ号の舵輪
+
+White gem
+= 白い宝石
+
+Woodwise
+= 森の知識
+
+A SAVEENGN.00 to SAVEENGN.09 file from the game's ARENA folder. Gold, experience, health, attributes, potions, charges of magic items, and the condition of weapons and armor. Close the game first.
+= ゲームのARENAフォルダーにあるSAVEENGN.00からSAVEENGN.09のファイル。ゴールド、経験値、体力、能力値、ポーション、魔法の品の使用回数、武器と防具の状態。先にゲームを閉じてください。
+
+Game screen: gold, experience, health, spell points, attributes, potions, charges of magic items, and the condition of weapons and armor
+= ゲーム画面: ゴールド、経験値、体力、スペルポイント、能力値、ポーション、魔法の品の使用回数、武器と防具の状態
+
+Weapons and armor
+= 武器と防具

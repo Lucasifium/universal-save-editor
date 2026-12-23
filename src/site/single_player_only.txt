@@ -9,6 +9,7 @@ Agarest: Generations of War
 Age of Empires III
 Age of Pirates 2: City of Abandoned Ships
 Age of Pirates: Caribbean Tales
+Albion
 Alien Shooter 2: Conscription and Vengeance
 Alpha Protocol
 American Fugitive
@@ -122,6 +123,7 @@ Dark Messiah of Might and Magic
 Dark Sector
 Darkest Dungeon
 Darkest Dungeon II
+Darklands
 Darksiders
 Darksiders Genesis
 Darksiders II
@@ -203,6 +205,7 @@ Euro Truck Simulator
 EVERSPACE
 Everspace 2
 Evil West
+Eye of the Beholder
 F-Zero X (N64, emulator saves)
 F1 Manager 2022
 Fable Anniversary
@@ -427,6 +430,7 @@ Mass Effect 2
 Mass Effect Legendary Edition (ME1)
 Mass Effect Legendary Edition (ME2)
 Master of Magic
+Master of Orion (1993)
 Master of Orion II
 MechCommander 2
 MechWarrior 5: Mercenaries
@@ -441,9 +445,12 @@ Mewgenics
 Miasma Chronicles
 Middle-earth: Shadow of War
 Midnight Fight Express
+Might and Magic II: Gates to Another World
+Might and Magic IX: Writ of Fate
 Might and Magic VI: The Mandate of Heaven
 Might and Magic VII: For Blood and Honor
 Might and Magic VIII: Day of the Destroyer
+Might and Magic: Secret of the Inner Sanctum
 Might and Magic: World of Xeen
 Minoria
 Mist Survival
@@ -477,6 +484,7 @@ Nine Sols
 No Straight Roads
 Noita
 Nova Lands
+Nox
 Nuclear Throne
 Octopath Traveler
 Octopath Traveler II
@@ -565,6 +573,7 @@ Risen
 Risen 2: Dark Waters
 River City Girls
 Road 96
+Robin Hood: The Legend of Sherwood
 Rogue Legacy
 Rogue Legacy 2
 RollerCoaster Tycoon
@@ -699,6 +708,7 @@ The Elder Scrolls II: Daggerfall (Daggerfall Unity)
 The Elder Scrolls III: Morrowind
 The Elder Scrolls IV: Oblivion
 The Elder Scrolls IV: Oblivion Remastered
+The Elder Scrolls: Arena
 The Evil Within
 The Fall: Last Days of Gaia
 The Last Hero of Nostalgaia
@@ -765,6 +775,11 @@ Tyranny
 TyranoScript and TyranoBuilder games
 UFO: Aftermath
 UFO: Aftershock
+Ultima I: The First Age of Darkness
+Ultima II: The Revenge of the Enchantress
+Ultima III: Exodus
+Ultima IV: Quest of the Avatar
+Ultima VIII: Pagan
 Ultimate Custom Night
 UFO: Extraterrestrials
 ULTRAKILL
@@ -799,6 +814,7 @@ while True: learn()
 Windbound
 Wizard of Legend
 Wizardry 8
+Wolfenstein 3D
 Workshop Simulator
 World of Goo
 World of Horror

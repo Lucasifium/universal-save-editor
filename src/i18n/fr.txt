@@ -56047,3 +56047,401 @@ WayneTech Chips
 = Puces WayneTech
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = Écran du jeu : studs, puces WayneTech et temps de jeu ; le chiffrement est géré pour vous et tout le reste est dans l'Arbre.
+
+# More classic PC games
+
++2 Axe
+= Hache +2
+
++2 Bow
+= Arc +2
+
++2 Chain
+= Mailles +2
+
++2 Plate
+= Plaques +2
+
++2 Sword
+= Épée +2
+
++4 Axe
+= Hache +4
+
++4 Bow
+= Arc +4
+
++4 Sword
+= Épée +4
+
+2-H Sword
+= Épée à deux mains
+
+A .HDR file from the game's SaveGames folder (the .MM9 file of the same name holds the map). Gold, experience, attributes, skills, spells and items of your four characters. Close the game first.
+= Un fichier .HDR du dossier SaveGames du jeu (le fichier .MM9 du même nom contient la carte). Or, expérience, attributs, compétences, sorts et objets de vos quatre personnages. Fermez d'abord le jeu.
+
+A DKSAVE0.SAV to DKSAVE99.SAV file from the game's SAVES folder. Money, bank notes, reputation, attributes and skills of your party. Close the game first.
+= Un fichier DKSAVE0.SAV à DKSAVE99.SAV du dossier SAVES du jeu. Argent, billets de banque, réputation, attributs et compétences de votre groupe. Fermez d'abord le jeu.
+
+A PLAYER1.U1 to PLAYER4.U1 file from the game's folder. Hit points, coin, food, attributes, gems, weapons, armor and spells. Close the game first.
+= Un fichier PLAYER1.U1 à PLAYER4.U1 du dossier du jeu. Points de vie, pièces, nourriture, attributs, gemmes, armes, armure et sorts. Fermez d'abord le jeu.
+
+A SAVE.001 file from the SAVES folder of the game. Gold, rations, attributes, skills, spells and backpacks of everyone who can join you. Close the game first.
+= Un fichier comme SAVE.001 du dossier SAVES du jeu. Or, rations, attributs, compétences, sorts et sacs à dos de tous ceux qui peuvent vous rejoindre. Fermez d'abord le jeu.
+
+A SAVEGAM0 to SAVEGAM9 file (.WL6, or .SOD from Spear of Destiny) from the game's folder. Lives, health, ammo, keys, weapon and score. Close the game first.
+= Un fichier SAVEGAM0 à SAVEGAM9 (.WL6, ou .SOD pour Spear of Destiny) du dossier du jeu. Vies, santé, munitions, clés, arme et score. Fermez d'abord le jeu.
+
+A Savegame file, QuickSave or Sherwood from Savegame\\Profile_001 in the game's folder (not the ones ending in _t, those are pictures). Money for the ransom, clovers, and the health, skills and supplies of every man. Close the game first.
+= Un fichier Savegame, QuickSave ou Sherwood de Savegame\\Profile_001 dans le dossier du jeu (pas ceux qui finissent par _t, ce sont des images). Argent de la rançon, trèfles, et la santé, les compétences et les provisions de chaque homme. Fermez d'abord le jeu.
+
+A U8SAVE.000 file from the SAVEGAME folder of the game. Hit points, mana, strength, dexterity and intelligence of the Avatar. Close the game first.
+= Un fichier comme U8SAVE.000 du dossier SAVEGAME du jeu. Points de vie, mana, force, dextérité et intelligence de l'Avatar. Fermez d'abord le jeu.
+
+Added value
+= Valeur ajoutée
+
+Apples
+= Pommes
+
+Artifice
+= Artifice
+
+Avatar
+= Avatar
+
+Backpack charges
+= Charges du sac
+
+Bank notes
+= Billets de banque
+
+Bell of Courage
+= Cloche du Courage
+
+Best weapon
+= Meilleure arme
+
+Blue gem
+= Gemme bleue
+
+Book of Truth
+= Livre de la Vérité
+
+Candle of Love
+= Chandelle de l'Amour
+
+Coin
+= Pièces
+
+Critical hit
+= Coup critique
+
+Design 1
+= Modèle 1
+
+Design 2
+= Modèle 2
+
+Design 3
+= Modèle 3
+
+Design 4
+= Modèle 4
+
+Design 5
+= Modèle 5
+
+Design 6
+= Modèle 6
+
+Divine Favor
+= Faveur divine
+
+EOBDATA.SAV from the game's folder. Hit points, food, level, experience and attributes of your party. Close the game first.
+= EOBDATA.SAV du dossier du jeu. Points de vie, nourriture, niveau, expérience et attributs de votre groupe. Fermez d'abord le jeu.
+
+Edged Weapon
+= Arme tranchante
+
+Emperor
+= Empereur
+
+Enemies spared
+= Ennemis épargnés
+
+Equipped charges
+= Charges de l'équipement
+
+Exotic
+= Exotique
+
+Factories
+= Usines
+
+Flail Weapon
+= Fléau
+
+Full name
+= Nom complet
+
+Galaxy
+= Galaxie
+
+Game screen: gold, food, virtues, runes, stones, quest items, reagents, spells, weapons, armor and your companions, from the PC version and ScummVM
+= Écran de jeu : or, nourriture, vertus, runes, pierres, objets de quête, réactifs, sorts, armes, armure et vos compagnons, de la version PC et de ScummVM
+
+Game screen: gold, health, mana, the quality and material of weapons and armor, ammunition and spell levels
+= Écran de jeu : or, santé, mana, la qualité et le matériau des armes et armures, munitions et niveaux de sorts
+
+Game screen: gold, levels, experience, attributes, all 23 skills and 48 spells, and every item in the backpacks by name
+= Écran de jeu : or, niveaux, expérience, attributs, les 23 compétences et 48 sorts, et chaque objet des sacs à dos par son nom
+
+Game screen: gold, rations, experience, attributes, skills, spells and backpack items of every companion
+= Écran de jeu : or, rations, expérience, attributs, compétences, sorts et objets du sac à dos de chaque compagnon
+
+Game screen: hit points, coin, experience, food, attributes, gems, weapons, armor and spells
+= Écran de jeu : points de vie, pièces, expérience, nourriture, attributs, gemmes, armes, armure et sorts
+
+Game screen: hit points, experience, attributes, gold, food, gems, keys, powders, weapons and armor of every character
+= Écran de jeu : points de vie, expérience, attributs, or, nourriture, gemmes, clés, poudres, armes et armure de chaque personnage
+
+Game screen: hit points, food, level, experience, attributes and alignment of every character
+= Écran de jeu : points de vie, nourriture, niveau, expérience, attributs et alignement de chaque personnage
+
+Game screen: hit points, gold, experience, food, attributes, torches, keys, tools, weapons, armor, spells and items
+= Écran de jeu : points de vie, or, expérience, nourriture, attributs, torches, clés, outils, armes, armure, sorts et objets
+
+Game screen: hit points, mana, strength, dexterity and intelligence
+= Écran de jeu : points de vie, mana, force, dextérité et intelligence
+
+Game screen: level, experience, attributes, gold, gems, food and every item of your characters by name
+= Écran de jeu : niveau, expérience, attributs, or, gemmes, nourriture et chaque objet de vos personnages par son nom
+
+Game screen: lives, health, ammo, keys, weapon, score and difficulty, in Spear of Destiny too
+= Écran de jeu : vies, santé, munitions, clés, arme, score et difficulté, dans Spear of Destiny aussi
+
+Game screen: money, bank notes, reputation, the philosopher's stone, and the attributes and 19 skills of your party
+= Écran de jeu : argent, billets de banque, réputation, la pierre philosophale, et les attributs et 19 compétences de votre groupe
+
+Game screen: money, clovers, score, and the health, combat and archery skill and supplies of every merry man
+= Écran de jeu : argent, trèfles, score, et la santé, les compétences de combat et de tir à l'arc et les provisions de chaque compagnon
+
+Game screen: treasury, race, difficulty, the people, factories and missile bases of your colonies, ships in orbit and the money of your rivals
+= Écran de jeu : trésor, race, difficulté, la population, les usines et les bases de missiles de vos colonies, les vaisseaux en orbite et l'argent de vos rivaux
+
+Gold key
+= Clé dorée
+
+Green gem
+= Gemme verte
+
+Healing herbs
+= Herbes médicinales
+
+Highest attributes
+= Attributs maximaux
+
+Honesty
+= Honnêteté
+
+Humility
+= Humilité
+
+Impact Weapon
+= Arme contondante
+
+Key of Courage
+= Clé du Courage
+
+Key of Love
+= Clé de l'Amour
+
+Key of Truth
+= Clé de la Vérité
+
+Learned skills
+= Compétences apprises
+
+Life points
+= Points de vie
+
+Magic resistance
+= Résistance à la magie
+
+Magic talent
+= Talent magique
+
+Max spell points
+= Points de sort max.
+
+Men so far
+= Hommes jusqu'ici
+
+Merry men
+= Joyeux compagnons
+
+Missile Weapon
+= Arme de tir
+
+Missile bases
+= Bases de missiles
+
+More weapons
+= Autres armes
+
+Most people
+= Population maximale
+
+Nets
+= Filets
+
+PARTY.SAV from the game's folder, or a slot of ScummVM (ultima4.000 and up). Gold, food, virtues, runes, stones, quest items, reagents, spells and your companions. A virtue at 0 means you have become an Avatar in it. Close the game first.
+= PARTY.SAV du dossier du jeu, ou un emplacement de ScummVM (ultima4.000 et suivants). Or, nourriture, vertus, runes, pierres, objets de quête, réactifs, sorts et vos compagnons. Une vertu à 0 signifie que vous y êtes devenu un Avatar. Fermez d'abord le jeu.
+
+PARTY.SAV, ultima4.000 and up
+= PARTY.SAV, ultima4.000 et suivants
+
+Pfennigs
+= Pfennigs
+
+Philosopher's stone
+= Pierre philosophale
+
+Plate
+= Plaques
+
+Player.plr from a folder inside the game's Save folder. Gold, health, mana, what your weapons and armor are made of, ammunition and spell levels. Close the game first.
+= Player.plr d'un dossier du dossier Save du jeu. Or, santé, mana, le matériau de vos armes et armures, munitions et niveaux de sorts. Fermez d'abord le jeu.
+
+Powders
+= Poudres
+
+Pure potions used
+= Potions pures utilisées
+
+Purses
+= Bourses
+
+ROSTER.ULT or PARTY.ULT from the game's folder. While a party is on its journey its characters are in PARTY.ULT. Gold, food, attributes, weapons and armor. Close the game first.
+= ROSTER.ULT ou PARTY.ULT du dossier du jeu. Tant qu'un groupe est en voyage, ses personnages sont dans PARTY.ULT. Or, nourriture, attributs, armes et armure. Fermez d'abord le jeu.
+
+Ranged combat
+= Combat à distance
+
+Rations
+= Rations
+
+Read/Write
+= Lire/écrire
+
+Red gem
+= Gemme rouge
+
+Religion
+= Religion
+
+Rivals
+= Rivaux
+
+Runes and stones
+= Runes et pierres
+
+SAVE1.GAM to SAVE7.GAM from the game's folder (version 1.3). Number 7 is the game you left last. Treasury, colonies, ships in orbit and the money of your rivals. Close the game first.
+= SAVE1.GAM à SAVE7.GAM du dossier du jeu (version 1.3). Le numéro 7 est la dernière partie quittée. Trésor, colonies, vaisseaux en orbite et l'argent de vos rivaux. Fermez d'abord le jeu.
+
+Sacrifice
+= Sacrifice
+
+Second class experience
+= Expérience de la deuxième classe
+
+Second class level
+= Niveau de la deuxième classe
+
+Sextants
+= Sextants
+
+Ship designs
+= Modèles de vaisseaux
+
+Ships in orbit
+= Vaisseaux en orbite
+
+Silver Horn
+= Cor d'argent
+
+Silver key
+= Clé argentée
+
+Skull of Mondain
+= Crâne de Mondain
+
+Sling
+= Fronde
+
+Speak Common
+= Langue commune
+
+Speak Latin
+= Latin
+
+Spell level
+= Niveau de sort
+
+Spirituality
+= Spiritualité
+
+Strength (%)
+= Force (%)
+
+The PLAYER file from the game's folder. Hit points, gold, food, attributes, supplies, weapons, armor, spells and items. Close the game first.
+= Le fichier PLAYER du dossier du jeu. Points de vie, or, nourriture, attributs, provisions, armes, armure, sorts et objets. Fermez d'abord le jeu.
+
+The ROSTER.DAT file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= Le fichier ROSTER.DAT du dossier du jeu. Niveau, attributs, or, gemmes, nourriture et objets de chaque personnage qui attend dans une auberge. Fermez d'abord le jeu.
+
+The ROSTER.DTA file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= Le fichier ROSTER.DTA du dossier du jeu. Niveau, attributs, or, gemmes, nourriture et objets de chaque personnage qui attend dans une auberge. Fermez d'abord le jeu.
+
+Third class experience
+= Expérience de la troisième classe
+
+Third class level
+= Niveau de la troisième classe
+
+Thrown Weapon
+= Arme de jet
+
+Torches
+= Torches
+
+Valor
+= Vaillance
+
+Virtues
+= Vertus
+
+Wasp nests
+= Nids de guêpes
+
+Waste
+= Déchets
+
+Wheel of H.M.S. Cape
+= Barre du H.M.S. Cape
+
+White gem
+= Gemme blanche
+
+Woodwise
+= Connaissance des bois
+
+A SAVEENGN.00 to SAVEENGN.09 file from the game's ARENA folder. Gold, experience, health, attributes, potions, charges of magic items, and the condition of weapons and armor. Close the game first.
+= Un fichier SAVEENGN.00 à SAVEENGN.09 du dossier ARENA du jeu. Or, expérience, santé, attributs, potions, charges des objets magiques et état des armes et armures. Fermez d'abord le jeu.
+
+Game screen: gold, experience, health, spell points, attributes, potions, charges of magic items, and the condition of weapons and armor
+= Écran de jeu : or, expérience, santé, points de sort, attributs, potions, charges des objets magiques et état des armes et armures
+
+Weapons and armor
+= Armes et armures

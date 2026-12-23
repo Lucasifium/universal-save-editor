@@ -56042,3 +56042,401 @@ WayneTech Chips
 = WayneTech Çipleri
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = Oyun ekranı: studlar, WayneTech çipleri ve oyun süresi; şifreleme sizin için halledilir, geri kalan her şey Ağaç'ta.
+
+# More classic PC games
+
++2 Axe
+= +2 Balta
+
++2 Bow
+= +2 Yay
+
++2 Chain
+= +2 Zincir zırh
+
++2 Plate
+= +2 Plaka zırh
+
++2 Sword
+= +2 Kılıç
+
++4 Axe
+= +4 Balta
+
++4 Bow
+= +4 Yay
+
++4 Sword
+= +4 Kılıç
+
+2-H Sword
+= Çift elli kılıç
+
+A .HDR file from the game's SaveGames folder (the .MM9 file of the same name holds the map). Gold, experience, attributes, skills, spells and items of your four characters. Close the game first.
+= Oyunun SaveGames klasöründeki bir .HDR dosyası (aynı adlı .MM9 dosyası haritayı tutar). Dört karakterinizin altını, deneyimi, nitelikleri, becerileri, büyüleri ve eşyaları. Önce oyunu kapatın.
+
+A DKSAVE0.SAV to DKSAVE99.SAV file from the game's SAVES folder. Money, bank notes, reputation, attributes and skills of your party. Close the game first.
+= Oyunun SAVES klasöründeki DKSAVE0.SAV ile DKSAVE99.SAV arasındaki bir dosya. Grubunuzun parası, banknotları, itibarı, nitelikleri ve becerileri. Önce oyunu kapatın.
+
+A PLAYER1.U1 to PLAYER4.U1 file from the game's folder. Hit points, coin, food, attributes, gems, weapons, armor and spells. Close the game first.
+= Oyun klasöründeki PLAYER1.U1 ile PLAYER4.U1 arasındaki bir dosya. Can puanları, sikke, yiyecek, nitelikler, mücevherler, silahlar, zırh ve büyüler. Önce oyunu kapatın.
+
+A SAVE.001 file from the SAVES folder of the game. Gold, rations, attributes, skills, spells and backpacks of everyone who can join you. Close the game first.
+= Oyunun SAVES klasöründeki SAVE.001 gibi bir dosya. Size katılabilen herkesin altını, erzakı, nitelikleri, becerileri, büyüleri ve çantaları. Önce oyunu kapatın.
+
+A SAVEGAM0 to SAVEGAM9 file (.WL6, or .SOD from Spear of Destiny) from the game's folder. Lives, health, ammo, keys, weapon and score. Close the game first.
+= Oyun klasöründeki SAVEGAM0 ile SAVEGAM9 arasındaki bir dosya (.WL6 veya Spear of Destiny için .SOD). Canlar, sağlık, cephane, anahtarlar, silah ve puan. Önce oyunu kapatın.
+
+A Savegame file, QuickSave or Sherwood from Savegame\\Profile_001 in the game's folder (not the ones ending in _t, those are pictures). Money for the ransom, clovers, and the health, skills and supplies of every man. Close the game first.
+= Oyun klasöründeki Savegame\\Profile_001 içinden bir Savegame, QuickSave veya Sherwood dosyası (_t ile bitenler değil, onlar resim). Fidye parası, yoncalar ve her adamın sağlığı, becerileri ve malzemeleri. Önce oyunu kapatın.
+
+A U8SAVE.000 file from the SAVEGAME folder of the game. Hit points, mana, strength, dexterity and intelligence of the Avatar. Close the game first.
+= Oyunun SAVEGAME klasöründeki U8SAVE.000 gibi bir dosya. Avatar'ın can puanları, manası, gücü, çevikliği ve zekâsı. Önce oyunu kapatın.
+
+Added value
+= Ek değer
+
+Apples
+= Elmalar
+
+Artifice
+= Zanaat
+
+Avatar
+= Avatar
+
+Backpack charges
+= Çantadaki şarjlar
+
+Bank notes
+= Banknotlar
+
+Bell of Courage
+= Cesaret Çanı
+
+Best weapon
+= En iyi silah
+
+Blue gem
+= Mavi mücevher
+
+Book of Truth
+= Hakikat Kitabı
+
+Candle of Love
+= Sevgi Mumu
+
+Coin
+= Sikke
+
+Critical hit
+= Kritik vuruş
+
+Design 1
+= Tasarım 1
+
+Design 2
+= Tasarım 2
+
+Design 3
+= Tasarım 3
+
+Design 4
+= Tasarım 4
+
+Design 5
+= Tasarım 5
+
+Design 6
+= Tasarım 6
+
+Divine Favor
+= İlahi lütuf
+
+EOBDATA.SAV from the game's folder. Hit points, food, level, experience and attributes of your party. Close the game first.
+= Oyun klasöründeki EOBDATA.SAV. Grubunuzun can puanları, yiyeceği, seviyesi, deneyimi ve nitelikleri. Önce oyunu kapatın.
+
+Edged Weapon
+= Kesici silah
+
+Emperor
+= İmparator
+
+Enemies spared
+= Bağışlanan düşmanlar
+
+Equipped charges
+= Kuşanılanların şarjları
+
+Exotic
+= Egzotik
+
+Factories
+= Fabrikalar
+
+Flail Weapon
+= Döven silahı
+
+Full name
+= Tam ad
+
+Galaxy
+= Galaksi
+
+Game screen: gold, food, virtues, runes, stones, quest items, reagents, spells, weapons, armor and your companions, from the PC version and ScummVM
+= Oyun ekranı: altın, yiyecek, erdemler, rünler, taşlar, görev eşyaları, bileşenler, büyüler, silahlar, zırh ve yoldaşlarınız, PC sürümünden ve ScummVM'den
+
+Game screen: gold, health, mana, the quality and material of weapons and armor, ammunition and spell levels
+= Oyun ekranı: altın, sağlık, mana, silah ve zırhların kalitesi ve malzemesi, cephane ve büyü seviyeleri
+
+Game screen: gold, levels, experience, attributes, all 23 skills and 48 spells, and every item in the backpacks by name
+= Oyun ekranı: altın, seviyeler, deneyim, nitelikler, 23 becerinin ve 48 büyünün tümü ve çantalardaki her eşya adıyla
+
+Game screen: gold, rations, experience, attributes, skills, spells and backpack items of every companion
+= Oyun ekranı: her yoldaşın altını, erzakı, deneyimi, nitelikleri, becerileri, büyüleri ve çantasındaki eşyalar
+
+Game screen: hit points, coin, experience, food, attributes, gems, weapons, armor and spells
+= Oyun ekranı: can puanları, sikke, deneyim, yiyecek, nitelikler, mücevherler, silahlar, zırh ve büyüler
+
+Game screen: hit points, experience, attributes, gold, food, gems, keys, powders, weapons and armor of every character
+= Oyun ekranı: her karakterin can puanları, deneyimi, nitelikleri, altını, yiyeceği, mücevherleri, anahtarları, tozları, silahları ve zırhı
+
+Game screen: hit points, food, level, experience, attributes and alignment of every character
+= Oyun ekranı: her karakterin can puanları, yiyeceği, seviyesi, deneyimi, nitelikleri ve yönelimi
+
+Game screen: hit points, gold, experience, food, attributes, torches, keys, tools, weapons, armor, spells and items
+= Oyun ekranı: can puanları, altın, deneyim, yiyecek, nitelikler, meşaleler, anahtarlar, aletler, silahlar, zırh, büyüler ve eşyalar
+
+Game screen: hit points, mana, strength, dexterity and intelligence
+= Oyun ekranı: can puanları, mana, güç, çeviklik ve zekâ
+
+Game screen: level, experience, attributes, gold, gems, food and every item of your characters by name
+= Oyun ekranı: seviye, deneyim, nitelikler, altın, mücevherler, yiyecek ve karakterlerinizin her eşyası adıyla
+
+Game screen: lives, health, ammo, keys, weapon, score and difficulty, in Spear of Destiny too
+= Oyun ekranı: canlar, sağlık, cephane, anahtarlar, silah, puan ve zorluk, Spear of Destiny dahil
+
+Game screen: money, bank notes, reputation, the philosopher's stone, and the attributes and 19 skills of your party
+= Oyun ekranı: para, banknotlar, itibar, felsefe taşı ve grubunuzun nitelikleri ile 19 becerisi
+
+Game screen: money, clovers, score, and the health, combat and archery skill and supplies of every merry man
+= Oyun ekranı: para, yoncalar, puan ve her adamın sağlığı, dövüş ve okçuluk becerisi ve malzemeleri
+
+Game screen: treasury, race, difficulty, the people, factories and missile bases of your colonies, ships in orbit and the money of your rivals
+= Oyun ekranı: hazine, ırk, zorluk, kolonilerinizin nüfusu, fabrikaları ve füze üsleri, yörüngedeki gemiler ve rakiplerinizin parası
+
+Gold key
+= Altın anahtar
+
+Green gem
+= Yeşil mücevher
+
+Healing herbs
+= Şifalı otlar
+
+Highest attributes
+= En yüksek nitelikler
+
+Honesty
+= Dürüstlük
+
+Humility
+= Alçakgönüllülük
+
+Impact Weapon
+= Darbe silahı
+
+Key of Courage
+= Cesaret Anahtarı
+
+Key of Love
+= Sevgi Anahtarı
+
+Key of Truth
+= Hakikat Anahtarı
+
+Learned skills
+= Öğrenilen beceriler
+
+Life points
+= Yaşam puanı
+
+Magic resistance
+= Büyü direnci
+
+Magic talent
+= Büyü yeteneği
+
+Max spell points
+= Maks. büyü puanı
+
+Men so far
+= Şimdiye dek adamlar
+
+Merry men
+= Neşeli adamlar
+
+Missile Weapon
+= Atış silahı
+
+Missile bases
+= Füze üsleri
+
+More weapons
+= Diğer silahlar
+
+Most people
+= En fazla nüfus
+
+Nets
+= Ağlar
+
+PARTY.SAV from the game's folder, or a slot of ScummVM (ultima4.000 and up). Gold, food, virtues, runes, stones, quest items, reagents, spells and your companions. A virtue at 0 means you have become an Avatar in it. Close the game first.
+= Oyun klasöründeki PARTY.SAV veya bir ScummVM yuvası (ultima4.000 ve sonrası). Altın, yiyecek, erdemler, rünler, taşlar, görev eşyaları, bileşenler, büyüler ve yoldaşlarınız. 0 olan bir erdem, onda Avatar olduğunuz anlamına gelir. Önce oyunu kapatın.
+
+PARTY.SAV, ultima4.000 and up
+= PARTY.SAV, ultima4.000 ve sonrası
+
+Pfennigs
+= Pfennig
+
+Philosopher's stone
+= Felsefe taşı
+
+Plate
+= Plaka zırh
+
+Player.plr from a folder inside the game's Save folder. Gold, health, mana, what your weapons and armor are made of, ammunition and spell levels. Close the game first.
+= Oyunun Save klasörü içindeki bir klasörden Player.plr. Altın, sağlık, mana, silah ve zırhlarınızın malzemesi, cephane ve büyü seviyeleri. Önce oyunu kapatın.
+
+Powders
+= Tozlar
+
+Pure potions used
+= Kullanılan saf iksirler
+
+Purses
+= Para keseleri
+
+ROSTER.ULT or PARTY.ULT from the game's folder. While a party is on its journey its characters are in PARTY.ULT. Gold, food, attributes, weapons and armor. Close the game first.
+= Oyun klasöründeki ROSTER.ULT veya PARTY.ULT. Bir grup yolculuktayken karakterleri PARTY.ULT içindedir. Altın, yiyecek, nitelikler, silahlar ve zırh. Önce oyunu kapatın.
+
+Ranged combat
+= Uzak dövüş
+
+Rations
+= Erzak
+
+Read/Write
+= Okuma/yazma
+
+Red gem
+= Kırmızı mücevher
+
+Religion
+= Din
+
+Rivals
+= Rakipler
+
+Runes and stones
+= Rünler ve taşlar
+
+SAVE1.GAM to SAVE7.GAM from the game's folder (version 1.3). Number 7 is the game you left last. Treasury, colonies, ships in orbit and the money of your rivals. Close the game first.
+= Oyun klasöründeki SAVE1.GAM ile SAVE7.GAM arası (sürüm 1.3). 7 numara en son bıraktığınız oyundur. Hazine, koloniler, yörüngedeki gemiler ve rakiplerinizin parası. Önce oyunu kapatın.
+
+Sacrifice
+= Fedakârlık
+
+Second class experience
+= İkinci sınıf deneyimi
+
+Second class level
+= İkinci sınıf seviyesi
+
+Sextants
+= Sekstantlar
+
+Ship designs
+= Gemi tasarımları
+
+Ships in orbit
+= Yörüngedeki gemiler
+
+Silver Horn
+= Gümüş boru
+
+Silver key
+= Gümüş anahtar
+
+Skull of Mondain
+= Mondain'in Kafatası
+
+Sling
+= Sapan
+
+Speak Common
+= Ortak dil
+
+Speak Latin
+= Latince
+
+Spell level
+= Büyü seviyesi
+
+Spirituality
+= Maneviyat
+
+Strength (%)
+= Güç (%)
+
+The PLAYER file from the game's folder. Hit points, gold, food, attributes, supplies, weapons, armor, spells and items. Close the game first.
+= Oyun klasöründeki PLAYER dosyası. Can puanları, altın, yiyecek, nitelikler, malzemeler, silahlar, zırh, büyüler ve eşyalar. Önce oyunu kapatın.
+
+The ROSTER.DAT file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= Oyun klasöründeki ROSTER.DAT dosyası. Bir handa bekleyen her karakterin seviyesi, nitelikleri, altını, mücevherleri, yiyeceği ve eşyaları. Önce oyunu kapatın.
+
+The ROSTER.DTA file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= Oyun klasöründeki ROSTER.DTA dosyası. Bir handa bekleyen her karakterin seviyesi, nitelikleri, altını, mücevherleri, yiyeceği ve eşyaları. Önce oyunu kapatın.
+
+Third class experience
+= Üçüncü sınıf deneyimi
+
+Third class level
+= Üçüncü sınıf seviyesi
+
+Thrown Weapon
+= Fırlatma silahı
+
+Torches
+= Meşaleler
+
+Valor
+= Yiğitlik
+
+Virtues
+= Erdemler
+
+Wasp nests
+= Eşek arısı yuvaları
+
+Waste
+= Atık
+
+Wheel of H.M.S. Cape
+= H.M.S. Cape'in dümeni
+
+White gem
+= Beyaz mücevher
+
+Woodwise
+= Orman bilgisi
+
+A SAVEENGN.00 to SAVEENGN.09 file from the game's ARENA folder. Gold, experience, health, attributes, potions, charges of magic items, and the condition of weapons and armor. Close the game first.
+= Oyunun ARENA klasöründeki SAVEENGN.00 ile SAVEENGN.09 arasındaki bir dosya. Altın, deneyim, sağlık, nitelikler, iksirler, büyülü eşyaların şarjları ve silah ile zırhların durumu. Önce oyunu kapatın.
+
+Game screen: gold, experience, health, spell points, attributes, potions, charges of magic items, and the condition of weapons and armor
+= Oyun ekranı: altın, deneyim, sağlık, büyü puanları, nitelikler, iksirler, büyülü eşyaların şarjları ve silah ile zırhların durumu
+
+Weapons and armor
+= Silahlar ve zırhlar

@@ -1,6 +1,7 @@
 //! Structured save formats. Each module turns bytes into an editable `TreeDoc`.
 
 pub mod adventure_creator;
+pub mod arena;
 pub mod arx;
 pub mod alien_shooter;
 pub mod bedrock_db;
@@ -16,7 +17,18 @@ pub mod noita_names;
 pub mod deadcells_names;
 pub mod hxbit;
 pub mod nostalgaia;
+pub mod albion;
+pub mod darklands;
+pub mod eye_of_the_beholder;
+pub mod master_of_orion;
+pub mod might_magic12;
+pub mod might_magic9;
+pub mod robin_hood;
+pub mod nox;
 pub mod rogue2_names;
+pub mod ultima123;
+pub mod ultima4;
+pub mod ultima8;
 pub mod vampire_names;
 pub mod spire_ids;
 pub mod bethesda;
@@ -32,6 +44,7 @@ pub mod trucks;
 mod timespinner;
 pub mod totalwar;
 pub mod totalwar1;
+pub mod wolf3d;
 pub mod xgames;
 pub mod ufoet;
 pub mod swheist;
@@ -796,13 +809,26 @@ use crate::tree::TreeDoc;
 type Format = (fn(&[u8]) -> bool, fn(&[u8]) -> Result<TreeDoc, String>);
 
 /// Strategy games, space sims and role-playing games of the nineties and after.
-const CLASSICS: [Format; 7] = [
+const CLASSICS: [Format; 20] = [
+    (albion::looks, albion::parse),
+    (arena::looks, arena::parse),
     (colonization::looks, colonization::parse),
+    (darklands::looks, darklands::parse),
     (ev_nova::looks, ev_nova::parse),
+    (eye_of_the_beholder::looks, eye_of_the_beholder::parse),
     (imperialism2::looks, imperialism2::parse),
     (master_of_magic::looks, master_of_magic::parse),
+    (master_of_orion::looks, master_of_orion::parse),
+    (might_magic12::looks, might_magic12::parse),
+    (might_magic9::looks, might_magic9::parse),
+    (nox::looks, nox::parse),
+    (robin_hood::looks, robin_hood::parse),
     (simcity2000::looks, simcity2000::parse),
     (tie_fighter::looks, tie_fighter::parse),
+    (ultima123::looks, ultima123::parse),
+    (ultima4::looks, ultima4::parse),
+    (ultima8::looks, ultima8::parse),
+    (wolf3d::looks, wolf3d::parse),
     (xeen::looks, xeen::parse),
 ];
 

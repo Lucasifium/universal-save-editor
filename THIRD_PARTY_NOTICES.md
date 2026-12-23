@@ -438,7 +438,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [pirates_savegame_editor (Sid Meier's Pirates! save tables, read for facts)](https://github.com/jlangsdo/pirates_savegame_editor) | Langsdorf | no licence, facts only |
 | [Penumbra: Overture source (limits of health and battery, read for facts)](https://github.com/FrictionalGames/PenumbraOverture) | Frictional Games | GPL-3.0 |
 | [GenomeSDK-R (Risen skill order and stack kinds, read for facts)](https://github.com/AdanosGotoman/GenomeSDK-R) | AdanosGotoman | no licence, facts only |
-| [ScummVM Xeen engine (Might and Magic: World of Xeen save layout and item names)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
+| [ScummVM (save layouts and item names of Might and Magic: World of Xeen, Might and Magic I, Ultima IV, Ultima VIII and Eye of the Beholder)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [ReMoM (Master of Magic save layout, retort and spell names)](https://github.com/jbalcomb/ReMoM) | jbalcomb | GPL-3.0 |
 | [TIE Fighter Pilot Editor (Star Wars: TIE Fighter pilot layout and craft names)](https://github.com/j-mathes/TIE-Fighter-Pilot-Editor) | j-mathes | GPL-3.0 |
 | [imp (Imperialism II save layout)](https://github.com/chriswilding/imp) | Chris Wilding | Apache-2.0 |
@@ -452,6 +452,15 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [shining-editor (Shining Resonance Refrain save layout, item and character names)](https://github.com/type0dev/shining-editor) | CriminalMuppet | GPL-3.0 |
 | [zzio (Zanzarah save layout and item ids)](https://github.com/Helco/zzio) | Helco | MIT |
 | [HWSEdit (Hammerwatch's save values, class, potion and difficulty names)](https://github.com/joedf/HWSEdit) | Joe DF, Drew Burden | MIT |
+| [WhereAreWe (Might and Magic I and II roster layout, Might and Magic II item names)](https://github.com/ericvanheest/WhereAreWe) | ericvanheest | MIT |
+| [OpenYAMM (Might and Magic IX item, skill and spell names)](https://github.com/pjasicek/openyamm) | OpenYAMM contributors | GPL-3.0 |
+| [ualbion (Albion save layout, item and spell names)](https://github.com/csinkers/ualbion) | Cam Sinclair | MIT |
+| [OpenSherwood (Robin Hood: The Legend of Sherwood save layout)](https://github.com/veosar/opensherwood) | OpenSherwood contributors | GPL-3.0 |
+| [u4ed (Ultima IV save layout)](https://github.com/bonkzwonil/u4ed) | Mathias Menzel-Nielsen | MIT |
+| [OpenNox libs and noxcrypt (Nox character file layout and encryption)](https://github.com/opennox/libs) | OpenNox | MIT |
+| [OpenTESArena and tes-arena-rs (The Elder Scrolls: Arena save layout and masking)](https://github.com/afritz1/OpenTESArena) | OpenTESArena developers; [Belphegor](https://github.com/7ucina/tes-arena-rs) | MIT |
+| [1oom (Master of Orion save layout, read as facts; no code ported)](https://github.com/1oom-fork/1oom) | 1oom contributors | GPL-2.0, so facts only, credited |
+| [Darklands (save layout, read as facts; no code ported)](https://github.com/vvendigo/Darklands) | Wendigo | facts only, credited |
 
 Copyright notices of the projects above whose code or tables were used:
 
@@ -559,6 +568,13 @@ Copyright notices of the projects above whose code or tables were used:
 - Core-Keeper-Save-Editor (Core Keeper level curve and world session): Copyright (c) 2026 YuYueSama. Licensed under MIT.
 - Drydock (Escape Velocity Nova pilot layout and encryption): Copyright (c) 2026 geuis. Licensed under MIT.
 - OpenSC2K (SimCity 2000 city layout): Copyright (c) 2026 Nicholas Ochoa. Licensed under MIT.
+- WhereAreWe (Might and Magic I and II roster layout, item names): Copyright (c) 2023 ericvanheest. Licensed under MIT.
+- ualbion (Albion save layout, item and spell names): Copyright (c) 2020 Cam Sinclair. Licensed under MIT.
+- u4ed (Ultima IV save layout): Copyright (c) 2026 Mathias Menzel-Nielsen. Licensed under MIT.
+- OpenNox libs (Nox character file layout): Copyright (c) 2022 NoX World. Licensed under MIT.
+- OpenTESArena (The Elder Scrolls: Arena save layout): Copyright (c) 2016-2026 The OpenTESArena Developers. Licensed under MIT.
+- tes-arena-rs (The Elder Scrolls: Arena item records): Copyright (c) 2026 Belphegor. Licensed under MIT.
+- noxcrypt (Nox file encryption key): Copyright (c) 2021 OpenNox. Licensed under MIT.
 
 The MIT, Apache-2.0 and zlib licence texts are included below with the crates that use them.
 

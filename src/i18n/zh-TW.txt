@@ -56025,3 +56025,401 @@ WayneTech Chips
 = 韋恩科技晶片
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = 遊戲畫面：積木幣、韋恩科技晶片和遊戲時間；加密會自動處理，其餘內容都在樹狀檢視中。
+
+# More classic PC games
+
++2 Axe
+= 斧 +2
+
++2 Bow
+= 弓 +2
+
++2 Chain
+= 鎖子甲 +2
+
++2 Plate
+= 板甲 +2
+
++2 Sword
+= 劍 +2
+
++4 Axe
+= 斧 +4
+
++4 Bow
+= 弓 +4
+
++4 Sword
+= 劍 +4
+
+2-H Sword
+= 雙手劍
+
+A .HDR file from the game's SaveGames folder (the .MM9 file of the same name holds the map). Gold, experience, attributes, skills, spells and items of your four characters. Close the game first.
+= 遊戲 SaveGames 資料夾中的 .HDR 檔案（同名的 .MM9 檔案儲存地圖）。四名角色的金幣、經驗、屬性、技能、法術和物品。請先關閉遊戲。
+
+A DKSAVE0.SAV to DKSAVE99.SAV file from the game's SAVES folder. Money, bank notes, reputation, attributes and skills of your party. Close the game first.
+= 遊戲 SAVES 資料夾中的 DKSAVE0.SAV 至 DKSAVE99.SAV 檔案。隊伍的錢幣、銀行票據、聲望、屬性和技能。請先關閉遊戲。
+
+A PLAYER1.U1 to PLAYER4.U1 file from the game's folder. Hit points, coin, food, attributes, gems, weapons, armor and spells. Close the game first.
+= 遊戲資料夾中的 PLAYER1.U1 至 PLAYER4.U1 檔案。生命值、錢幣、食物、屬性、寶石、武器、護甲和法術。請先關閉遊戲。
+
+A SAVE.001 file from the SAVES folder of the game. Gold, rations, attributes, skills, spells and backpacks of everyone who can join you. Close the game first.
+= 遊戲 SAVES 資料夾中的 SAVE.001 等檔案。所有可加入同伴的金幣、口糧、屬性、技能、法術和背包。請先關閉遊戲。
+
+A SAVEGAM0 to SAVEGAM9 file (.WL6, or .SOD from Spear of Destiny) from the game's folder. Lives, health, ammo, keys, weapon and score. Close the game first.
+= 遊戲資料夾中的 SAVEGAM0 至 SAVEGAM9 檔案（.WL6，Spear of Destiny 為 .SOD）。生命數、生命值、彈藥、鑰匙、武器和得分。請先關閉遊戲。
+
+A Savegame file, QuickSave or Sherwood from Savegame\\Profile_001 in the game's folder (not the ones ending in _t, those are pictures). Money for the ransom, clovers, and the health, skills and supplies of every man. Close the game first.
+= 遊戲資料夾 Savegame\\Profile_001 中的 Savegame、QuickSave 或 Sherwood 檔案（以 _t 結尾的是圖片，不是存檔）。贖金、四葉草，以及每個人的生命值、技能和補給。請先關閉遊戲。
+
+A U8SAVE.000 file from the SAVEGAME folder of the game. Hit points, mana, strength, dexterity and intelligence of the Avatar. Close the game first.
+= 遊戲 SAVEGAME 資料夾中的 U8SAVE.000 等檔案。聖者的生命值、法力、力量、敏捷和智力。請先關閉遊戲。
+
+Added value
+= 附加值
+
+Apples
+= 蘋果
+
+Artifice
+= 機巧
+
+Avatar
+= 聖者
+
+Backpack charges
+= 背包物品充能
+
+Bank notes
+= 銀行票據
+
+Bell of Courage
+= 勇氣之鐘
+
+Best weapon
+= 最佳武器
+
+Blue gem
+= 藍寶石
+
+Book of Truth
+= 真理之書
+
+Candle of Love
+= 愛之燭
+
+Coin
+= 錢幣
+
+Critical hit
+= 致命一擊
+
+Design 1
+= 設計 1
+
+Design 2
+= 設計 2
+
+Design 3
+= 設計 3
+
+Design 4
+= 設計 4
+
+Design 5
+= 設計 5
+
+Design 6
+= 設計 6
+
+Divine Favor
+= 神恩
+
+EOBDATA.SAV from the game's folder. Hit points, food, level, experience and attributes of your party. Close the game first.
+= 遊戲資料夾中的 EOBDATA.SAV。隊伍的生命值、食物、等級、經驗和屬性。請先關閉遊戲。
+
+Edged Weapon
+= 刃類武器
+
+Emperor
+= 皇帝
+
+Enemies spared
+= 放過的敵人
+
+Equipped charges
+= 裝備充能
+
+Exotic
+= 異國武器
+
+Factories
+= 工廠
+
+Flail Weapon
+= 連枷類武器
+
+Full name
+= 全名
+
+Galaxy
+= 銀河
+
+Game screen: gold, food, virtues, runes, stones, quest items, reagents, spells, weapons, armor and your companions, from the PC version and ScummVM
+= 遊戲畫面：金幣、食物、美德、符文、石頭、任務物品、施法材料、法術、武器、護甲和同伴，支援 PC 版和 ScummVM
+
+Game screen: gold, health, mana, the quality and material of weapons and armor, ammunition and spell levels
+= 遊戲畫面：金幣、生命值、法力、武器與護甲的品質和材質、彈藥和法術等級
+
+Game screen: gold, levels, experience, attributes, all 23 skills and 48 spells, and every item in the backpacks by name
+= 遊戲畫面：金幣、等級、經驗、屬性、全部 23 項技能和 48 個法術，以及背包中每件物品的名稱
+
+Game screen: gold, rations, experience, attributes, skills, spells and backpack items of every companion
+= 遊戲畫面：每名同伴的金幣、口糧、經驗、屬性、技能、法術和背包物品
+
+Game screen: hit points, coin, experience, food, attributes, gems, weapons, armor and spells
+= 遊戲畫面：生命值、錢幣、經驗、食物、屬性、寶石、武器、護甲和法術
+
+Game screen: hit points, experience, attributes, gold, food, gems, keys, powders, weapons and armor of every character
+= 遊戲畫面：每個角色的生命值、經驗、屬性、金幣、食物、寶石、鑰匙、粉末、武器和護甲
+
+Game screen: hit points, food, level, experience, attributes and alignment of every character
+= 遊戲畫面：每個角色的生命值、食物、等級、經驗、屬性和陣營
+
+Game screen: hit points, gold, experience, food, attributes, torches, keys, tools, weapons, armor, spells and items
+= 遊戲畫面：生命值、金幣、經驗、食物、屬性、火把、鑰匙、工具、武器、護甲、法術和物品
+
+Game screen: hit points, mana, strength, dexterity and intelligence
+= 遊戲畫面：生命值、法力、力量、敏捷和智力
+
+Game screen: level, experience, attributes, gold, gems, food and every item of your characters by name
+= 遊戲畫面：等級、經驗、屬性、金幣、寶石、食物，以及角色每件物品的名稱
+
+Game screen: lives, health, ammo, keys, weapon, score and difficulty, in Spear of Destiny too
+= 遊戲畫面：生命數、生命值、彈藥、鑰匙、武器、得分和難度，也支援 Spear of Destiny
+
+Game screen: money, bank notes, reputation, the philosopher's stone, and the attributes and 19 skills of your party
+= 遊戲畫面：錢幣、銀行票據、聲望、賢者之石，以及隊伍的屬性和 19 項技能
+
+Game screen: money, clovers, score, and the health, combat and archery skill and supplies of every merry man
+= 遊戲畫面：金錢、四葉草、得分，以及每個人的生命值、戰鬥與箭術技能和補給
+
+Game screen: treasury, race, difficulty, the people, factories and missile bases of your colonies, ships in orbit and the money of your rivals
+= 遊戲畫面：國庫、種族、難度，殖民地的人口、工廠和飛彈基地，軌道上的艦船，以及對手的資金
+
+Gold key
+= 金鑰匙
+
+Green gem
+= 綠寶石
+
+Healing herbs
+= 草藥
+
+Highest attributes
+= 屬性上限
+
+Honesty
+= 誠實
+
+Humility
+= 謙卑
+
+Impact Weapon
+= 打擊類武器
+
+Key of Courage
+= 勇氣之鑰
+
+Key of Love
+= 愛之鑰
+
+Key of Truth
+= 真理之鑰
+
+Learned skills
+= 已學技能
+
+Life points
+= 生命點數
+
+Magic resistance
+= 魔法抗性
+
+Magic talent
+= 魔法天賦
+
+Max spell points
+= 法術點數上限
+
+Men so far
+= 累計人數
+
+Merry men
+= 綠林好漢
+
+Missile Weapon
+= 射擊類武器
+
+Missile bases
+= 飛彈基地
+
+More weapons
+= 更多武器
+
+Most people
+= 人口上限
+
+Nets
+= 網
+
+PARTY.SAV from the game's folder, or a slot of ScummVM (ultima4.000 and up). Gold, food, virtues, runes, stones, quest items, reagents, spells and your companions. A virtue at 0 means you have become an Avatar in it. Close the game first.
+= 遊戲資料夾中的 PARTY.SAV，或 ScummVM 的存檔（ultima4.000 及之後）。金幣、食物、美德、符文、石頭、任務物品、施法材料、法術和同伴。美德為 0 表示你已在該美德上成為聖者。請先關閉遊戲。
+
+PARTY.SAV, ultima4.000 and up
+= PARTY.SAV、ultima4.000 及之後
+
+Pfennigs
+= 芬尼
+
+Philosopher's stone
+= 賢者之石
+
+Plate
+= 板甲
+
+Player.plr from a folder inside the game's Save folder. Gold, health, mana, what your weapons and armor are made of, ammunition and spell levels. Close the game first.
+= 遊戲 Save 資料夾內各子資料夾中的 Player.plr。金幣、生命值、法力、武器與護甲的材質、彈藥和法術等級。請先關閉遊戲。
+
+Powders
+= 粉末
+
+Pure potions used
+= 已用純淨藥水
+
+Purses
+= 錢袋
+
+ROSTER.ULT or PARTY.ULT from the game's folder. While a party is on its journey its characters are in PARTY.ULT. Gold, food, attributes, weapons and armor. Close the game first.
+= 遊戲資料夾中的 ROSTER.ULT 或 PARTY.ULT。隊伍在旅途中時，其角色儲存在 PARTY.ULT 中。金幣、食物、屬性、武器和護甲。請先關閉遊戲。
+
+Ranged combat
+= 遠程戰鬥
+
+Rations
+= 口糧
+
+Read/Write
+= 讀寫
+
+Red gem
+= 紅寶石
+
+Religion
+= 宗教
+
+Rivals
+= 對手
+
+Runes and stones
+= 符文與石頭
+
+SAVE1.GAM to SAVE7.GAM from the game's folder (version 1.3). Number 7 is the game you left last. Treasury, colonies, ships in orbit and the money of your rivals. Close the game first.
+= 遊戲資料夾中的 SAVE1.GAM 至 SAVE7.GAM（1.3 版）。7 號是你最後離開的遊戲。國庫、殖民地、軌道上的艦船和對手的資金。請先關閉遊戲。
+
+Sacrifice
+= 犧牲
+
+Second class experience
+= 第二職業經驗
+
+Second class level
+= 第二職業等級
+
+Sextants
+= 六分儀
+
+Ship designs
+= 艦船設計
+
+Ships in orbit
+= 軌道上的艦船
+
+Silver Horn
+= 銀號角
+
+Silver key
+= 銀鑰匙
+
+Skull of Mondain
+= 蒙代恩的頭骨
+
+Sling
+= 投石索
+
+Speak Common
+= 通用語
+
+Speak Latin
+= 拉丁語
+
+Spell level
+= 法術等級
+
+Spirituality
+= 靈性
+
+Strength (%)
+= 力量（%）
+
+The PLAYER file from the game's folder. Hit points, gold, food, attributes, supplies, weapons, armor, spells and items. Close the game first.
+= 遊戲資料夾中的 PLAYER 檔案。生命值、金幣、食物、屬性、補給、武器、護甲、法術和物品。請先關閉遊戲。
+
+The ROSTER.DAT file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= 遊戲資料夾中的 ROSTER.DAT 檔案。在旅店等候的每個角色的等級、屬性、金幣、寶石、食物和物品。請先關閉遊戲。
+
+The ROSTER.DTA file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= 遊戲資料夾中的 ROSTER.DTA 檔案。在旅店等候的每個角色的等級、屬性、金幣、寶石、食物和物品。請先關閉遊戲。
+
+Third class experience
+= 第三職業經驗
+
+Third class level
+= 第三職業等級
+
+Thrown Weapon
+= 投擲類武器
+
+Torches
+= 火把
+
+Valor
+= 英勇
+
+Virtues
+= 美德
+
+Wasp nests
+= 虎頭蜂窩
+
+Waste
+= 廢料
+
+Wheel of H.M.S. Cape
+= 開普號的舵輪
+
+White gem
+= 白寶石
+
+Woodwise
+= 林地知識
+
+A SAVEENGN.00 to SAVEENGN.09 file from the game's ARENA folder. Gold, experience, health, attributes, potions, charges of magic items, and the condition of weapons and armor. Close the game first.
+= 遊戲 ARENA 資料夾中的 SAVEENGN.00 至 SAVEENGN.09 檔案。金幣、經驗、生命值、屬性、藥水、魔法物品的使用次數，以及武器和護甲的狀態。請先關閉遊戲。
+
+Game screen: gold, experience, health, spell points, attributes, potions, charges of magic items, and the condition of weapons and armor
+= 遊戲畫面：金幣、經驗、生命值、法術點數、屬性、藥水、魔法物品的使用次數，以及武器和護甲的狀態
+
+Weapons and armor
+= 武器和護甲
