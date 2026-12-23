@@ -1639,7 +1639,8 @@ impl GameCtx<'_> {
         }
         let color = accent_of(ui, color);
         let fill = if on { color } else { ui.visuals().widgets.inactive.bg_fill };
-        let text_c = if on { theme::text_on(fill) } else { ui.visuals().weak_text_color() };
+        // A chip that can't be changed is drawn faded, so its text is picked for the faded fill.
+        let text_c = if on { theme::text_on(if editable && ui.is_enabled() { fill } else { ui.visuals().gray_out(fill) }) } else { theme::dim(ui) };
         let mut btn = egui::Button::new(RichText::new(label).color(text_c).size(crate::theme::size::CAPTION)).fill(fill);
         if modified {
             btn = btn.stroke(egui::Stroke::new(1.5_f32, theme::fg(ui, theme::MODIFIED)));
@@ -1863,7 +1864,7 @@ pub fn inset_fill(ui: &Ui, accent: Color32) -> Color32 {
 /// The colour of a tile's small caption: faint text is a little too faint on a tile's tinted
 /// fill (under 4.5:1), so it is drawn a third of the way towards the normal text colour.
 pub fn caption_color(ui: &Ui) -> Color32 {
-    blend(ui.visuals().weak_text_color(), ui.visuals().text_color(), 0.35)
+    theme::dim(ui)
 }
 
 const TILE_W: f32 = 196.0;
@@ -2174,7 +2175,7 @@ pub fn cell_grid(ui: &mut Ui, cells: &[Cell], cols: usize, selected: Option<usiz
                 let fill = if resp.hovered() { blend(base, accent, 0.25) } else { base };
                 p.rect_filled(rect, 0.0, fill);
                 let stroke = if selected == Some(i) {
-                    egui::Stroke::new(2.0_f32, accent)
+                    egui::Stroke::new(2.0_f32, theme::fg(ui, accent))
                 } else if cell.modified {
                     egui::Stroke::new(1.5_f32, theme::fg(ui, theme::MODIFIED))
                 } else {
@@ -2192,6 +2193,13 @@ pub fn cell_grid(ui: &mut Ui, cells: &[Cell], cols: usize, selected: Option<usiz
                 if !cell.empty {
                     find_mark(ui, rect, &cell.title);
                 }
+                // The cell is painted: tell screen readers what is in it and whether it is picked.
+                let name = match cell.count.filter(|&n| n > 1) {
+                    _ if cell.empty => tr("(empty)").to_string(),
+                    Some(n) => format!("{} \u{00D7} {}", cell.title, fmt_num(n as f64)),
+                    None => cell.title.clone(),
+                };
+                resp.widget_info(|| egui::WidgetInfo::selected(egui::WidgetType::SelectableLabel, true, selected == Some(i), &name));
                 let resp = resp.on_hover_text(if cell.empty { tr("(empty)").to_string() } else { cell.title.clone() });
                 if resp.clicked() {
                     clicked = Some(i);
@@ -2283,7 +2291,7 @@ fn tabs_shown(ui: &mut Ui, id: &str, names: &[String], show: fn(&str) -> &str) -
                 });
                 ui.data_mut(|d| d.insert_temp(q_id, q));
             });
-            ui.weak(trf("{0} of {1}", &[&(cur + 1), &names.len()]));
+            ui.label(RichText::new(trf("{0} of {1}", &[&(cur + 1), &names.len()])).color(theme::dim(ui)));
         });
         select(ui, id, Some(cur));
         return cur;
