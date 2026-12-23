@@ -8,32 +8,32 @@ tiles = [
     ["Unlocked", "/Progress/Unlocked"],
 ]
 
-[[lists]]
+[[tables]]
 title = "Weapons"
 path = "/Weapons"
-shape = "map"
+cols = [["Unlocked", "/Unlocked"]]
 
-[[lists]]
+[[tables]]
 title = "Maps"
 path = "/Maps"
-shape = "map"
+cols = [["Unlocked", "/Unlocked"]]
 
-[[lists]]
+[[tables]]
 title = "Challenges"
 path = "/Challenges"
-shape = "map"
+cols = [["Unlocked", "/Unlocked"]]
 
-[[lists]]
+[[tables]]
 title = "Game styles"
 path = "/Game styles"
-shape = "map"
+cols = [["Unlocked", "/Unlocked"]]
 
-[[lists]]
+[[tables]]
 title = "Voices"
 path = "/Voices"
-shape = "map"
+cols = [["Unlocked", "/Unlocked"]]
 
-[[lists]]
+[[tables]]
 title = "Wormapedia"
 path = "/Wormapedia"
-shape = "map"
+cols = [["Unlocked", "/Unlocked"]]

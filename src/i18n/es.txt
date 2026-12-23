@@ -62444,3 +62444,12 @@ Tower
 
 Defensive
 = Defensiva
+
+# Rayman Redemption
+
+rayrede1.txt to rayrede3.txt from %LOCALAPPDATA%\\RaymanRedemption, one file per slot. Tings, lives and health. Close the game first.
+= De rayrede1.txt a rayrede3.txt en %LOCALAPPDATA%\RaymanRedemption, un archivo por ranura. Tings, vidas y salud. Cierra el juego antes.
+Game screen: tings, lives and health
+= Pantalla del juego: Tings, vidas y salud
+Rayman
+= Rayman

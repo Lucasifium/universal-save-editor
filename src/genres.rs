@@ -1250,4 +1250,5 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Grand Theft Auto 2", "action"),
     ("Worms 3D", "strategy"),
     ("Worms Forts: Under Siege", "strategy"),
+    ("Rayman Redemption", "action"),
 ];

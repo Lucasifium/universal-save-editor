@@ -62441,3 +62441,12 @@ Tower
 
 Defensive
 = Savunma
+
+# Rayman Redemption
+
+rayrede1.txt to rayrede3.txt from %LOCALAPPDATA%\\RaymanRedemption, one file per slot. Tings, lives and health. Close the game first.
+= %LOCALAPPDATA%\RaymanRedemption içindeki rayrede1.txt - rayrede3.txt, her yuva için bir dosya. Tings, canlar ve sağlık. Önce oyunu kapat.
+Game screen: tings, lives and health
+= Oyun ekranı: Tings, canlar ve sağlık
+Rayman
+= Rayman

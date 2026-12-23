@@ -62441,3 +62441,12 @@ Tower
 
 Defensive
 = 防御
+
+# Rayman Redemption
+
+rayrede1.txt to rayrede3.txt from %LOCALAPPDATA%\\RaymanRedemption, one file per slot. Tings, lives and health. Close the game first.
+= %LOCALAPPDATA%\RaymanRedemption の rayrede1.txt～rayrede3.txt（スロットごとに 1 ファイル）。Tings、残機、体力。先にゲームを閉じてください。
+Game screen: tings, lives and health
+= ゲーム画面: Tings、残機、体力
+Rayman
+= レイマン

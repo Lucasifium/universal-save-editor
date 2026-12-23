@@ -47,7 +47,13 @@ fn named(d: &[u8], o: &Range<usize>, from: usize, texts: &[&[u8]]) -> Option<(St
         ["FE", "B", "Name", era, mission] => format!("{} {}", ERAS.iter().find(|e| e.0 == era)?.1, mission.replace("Mission", "")),
         _ => label(text)?,
     };
-    Some((name.trim_end_matches(" Title").trim_end_matches("Title").trim_end().to_string(), u32_at(d, end)?, end + 4))
+    let name = match name.trim_end_matches(" Title").trim_end_matches("Title").trim_end() {
+        "Bridge K" => "Bridge Kit",
+        "EQuake" => "Earthquake",
+        "SSheep" => "Super Sheep",
+        name => name,
+    };
+    Some((name.to_string(), u32_at(d, end)?, end + 4))
 }
 
 fn locks(file: &File, d: &[u8]) -> Option<(bool, Vec<Lock>)> {
@@ -112,7 +118,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let is_open = d[lock.at] == 0;
             all += 1;
             open += u32::from(is_open);
-            b.choose_at(&[group, &name], is_open, lock.at.to_string());
+            b.choose_at(&[group, &name, "Unlocked"], is_open, lock.at.to_string());
         }
     }
     b.info(&["Progress", tx("Unlocked")], format!("{open} / {all}"));
@@ -167,8 +173,8 @@ mod tests {
         assert_eq!(doc.kind_name, WORMS_3D);
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Progress"]["Unlocked"], "1 / 3");
-        assert_eq!((&doc.view["Maps"]["Fun Fair"], &doc.view["Weapons"]["Bridge K"]), (&false.into(), &true.into()));
-        doc.set("/Voices/French Lover", true.into()).unwrap();
+        assert_eq!((&doc.view["Maps"]["Fun Fair"]["Unlocked"], &doc.view["Weapons"]["Bridge Kit"]["Unlocked"]), (&false.into(), &true.into()));
+        doc.set("/Voices/French Lover/Unlocked", true.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 1);
         assert_eq!(parse(&out).unwrap().view["Progress"]["Unlocked"], "2 / 3");
@@ -181,8 +187,8 @@ mod tests {
         let d = save(&[("Lock", lock), ("LevelLock", levels)], &["", "FE.Flag.Greek1", "FE.B.Name.E.Mission1", "Text.Level.Deathmatch2"]);
         let doc = parse(&d).unwrap();
         assert_eq!(doc.kind_name, FORTS);
-        assert_eq!(doc.view["Missions"], serde_json::json!({"Egyptian 1": true, "Deathmatch 2": false}));
-        assert_eq!(doc.view["Flags"]["Greek 1"], false);
+        assert_eq!(doc.view["Missions"], serde_json::json!({"Egyptian 1": {"Unlocked": true}, "Deathmatch 2": {"Unlocked": false}}));
+        assert_eq!(doc.view["Flags"]["Greek 1"]["Unlocked"], false);
     }
 
     #[test]

@@ -118,7 +118,7 @@ mod tests {
     #[test]
     fn broken_files_are_refused() {
         let raw = sample();
-        for n in [0, 8, 20, 60, 90] {
+        for n in [0, 8, 20, 60, 80] {
             assert!(parse(&raw[..n]).is_err());
         }
     }

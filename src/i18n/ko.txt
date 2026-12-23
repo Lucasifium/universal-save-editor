@@ -63633,3 +63633,12 @@ Tower
 
 Defensive
 = 방어
+
+# Rayman Redemption
+
+rayrede1.txt to rayrede3.txt from %LOCALAPPDATA%\\RaymanRedemption, one file per slot. Tings, lives and health. Close the game first.
+= %LOCALAPPDATA%\RaymanRedemption의 rayrede1.txt~rayrede3.txt, 슬롯마다 파일 하나. Tings, 목숨, 체력. 먼저 게임을 종료하세요.
+Game screen: tings, lives and health
+= 게임 화면: Tings, 목숨, 체력
+Rayman
+= 레이맨
