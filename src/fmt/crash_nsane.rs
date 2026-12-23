@@ -80,11 +80,11 @@ const LEVELS: [Level; 31] = [
 ];
 
 const POWERS: [(&str, &str); 5] = [
-    ("Super Charged Body Slam", "Upgrade_SuperChargedBodySlam"),
-    ("Double Jump", "Upgrade_DoubleJump"),
-    ("Death Tornado Spin", "Upgrade_DeathTornadoSpin"),
-    ("Fruit Bazooka", "Upgrade_FruitBazooka"),
-    ("Speed Shoes", "Upgrade_SpeedShoes"),
+    (tx("Super Charged Body Slam"), "Upgrade_SuperChargedBodySlam"),
+    (tx("Double Jump"), "Upgrade_DoubleJump"),
+    (tx("Death Tornado Spin"), "Upgrade_DeathTornadoSpin"),
+    (tx("Fruit Bazooka"), "Upgrade_FruitBazooka"),
+    (tx("Speed Shoes"), "Upgrade_SpeedShoes"),
 ];
 
 /// Where the fields of a level's session are.
@@ -382,7 +382,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     let lives = *save.menu.get("life_count").ok_or("This save has no lives in it.")?;
     b.ranged(&["Player", "Lives"], lives, Kind::I32, 0, MOST_LIVES);
-    for (name, key) in [("Gems", "gem_count"), ("Crystals", "crystal_count"), ("Sapphire relics", "sapphire_count"), ("Gold relics", "gold_count"), ("Platinum relics", "platinum_count")] {
+    for (name, key) in [(tx("Gems"), "gem_count"), (tx("Crystals"), "crystal_count"), (tx("Sapphire relics"), "sapphire_count"), (tx("Gold relics"), "gold_count"), (tx("Platinum relics"), "platinum_count")] {
         if let Some(&at) = save.menu.get(key) {
             b.info(&["Player", name], word(d, at));
         }
