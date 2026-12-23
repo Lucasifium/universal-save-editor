@@ -72,6 +72,16 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [game-tools-collection (Octopath Traveler and Octopath Traveler II item ids, kinds, names and the 99 stack limit; equipment slots, job and support skill names and ids)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Final Fantasy VII item and materia names; its test save used for checks only, not included)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [Daggerfall Unity (save field names and value ranges of SaveData.txt, read as facts; no code ported)](https://github.com/Interkarma/daggerfall-unity) | Daggerfall Workshop and contributors | MIT (Copyright (c) 2009-2023 Daggerfall Workshop) |
+| [Daggerfall Unity (record layouts of the original game's SAVETREE.DAT, item groups and region names)](https://github.com/Interkarma/daggerfall-unity) | Daggerfall Workshop and contributors | MIT (Copyright (c) 2009-2023 Daggerfall Workshop) |
+| [fheroes2 (Heroes of Might and Magic II save field order, creature and artifact names; reimplemented, not copied)](https://github.com/ihhub/fheroes2) | fheroes2 team | GPL-2.0-or-later |
+| [Tutankhamun (Pharaoh save blocks and the places of the city values)](https://github.com/dalerank/tutankhamun) | Tutankhamun authors | MIT |
+| [eZeus (Zeus and Poseidon goods and building numbers; format notes only, no code copied)](https://github.com/MaurycyLiebner/eZeus) | eZeus contributors | GPL-3.0 |
+| [Civ2-clone (Civilization II save layout)](https://github.com/axx0/Civ2-clone) | axx0 and Civ2-clone contributors | GPL-3.0 |
+| [sourcehold-maps (Stronghold file sections and goods)](https://github.com/sourcehold/sourcehold-maps) | sourcehold contributors | GPL-3.0 |
+| [stronghold-crusader-de-map-format (Stronghold player and building fields; facts only)](https://github.com/giulianowurster/stronghold-crusader-de-map-format) | Giuliano Wurster | No licence; facts only |
+| [OpenCiv3 (Civilization III save sections and the places of their values)](https://github.com/C7-Game/OpenCiv3) | OpenCiv3 contributors | MIT |
+| [c3sat (Civilization III save notes)](https://github.com/JimOfLeisure/c3sat) | Jim Nelson | MIT |
+| [DevilutionX (Diablo character record layout and save encoding; format notes only, no code copied)](https://github.com/diasurgical/DevilutionX) | DevilutionX contributors | Sustainable Use License |
 | Morrowind and Oblivion save layouts (record framing, the player's NPC change record; worked out from save files, with Wrye Bash's save reader as the reference for the Oblivion record layout) | Wrye Bash contributors | GPL-3.0 (layouts and field order ported with credit) |
 | [Nickeno's Oblivion Converter (Oblivion Remastered `.sav` container layout and the stored-block packing; format notes only, no code copied)](https://github.com/nickeno/oblivion-converter) | nickeno | GPL-3.0 |
 | [ORSE (Oblivion Remastered `.sav` container layout; format notes only, no code copied)](https://github.com/Microb4ek/OblivionRemastered-save-editor-ORSE) | ORSE contributors | MIT |
@@ -455,6 +465,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [pirates_savegame_editor (Sid Meier's Pirates! save tables, read for facts)](https://github.com/jlangsdo/pirates_savegame_editor) | Langsdorf | no licence, facts only |
 | [Penumbra: Overture source (limits of health and battery, read for facts)](https://github.com/FrictionalGames/PenumbraOverture) | Frictional Games | GPL-3.0 |
 | [GenomeSDK-R (Risen skill order and stack kinds, read for facts)](https://github.com/AdanosGotoman/GenomeSDK-R) | AdanosGotoman | no licence, facts only |
+| [ScummVM (save layouts and item names of Might and Magic: World of Xeen, Might and Magic I, Ultima IV, Ultima VIII and Eye of the Beholder)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [CnC_Renegade (Command & Conquer: Renegade save layout, read for facts)](https://github.com/electronicarts/CnC_Renegade) | Electronic Arts | GPL-3.0 |
 | [ScummVM Blade Runner engine (Blade Runner save layout)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [Medieval-Dynasty-Save-Editor (Medieval Dynasty item names and save layout)](https://github.com/sopleb/Medieval-Dynasty-Save-Editor) | sopleb | MIT |
@@ -462,7 +473,6 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [TR-SaveMaster (save layout of the first five Tomb Raider games, read for facts)](https://github.com/JulianOzelRose/TR-SaveMaster) | JulianOzelRose | no licence, facts only |
 | [dethrace (layout and checksum of the Carmageddon save, read for facts)](https://github.com/dethrace-labs/dethrace) | dethrace-labs | GPL-3.0 |
 | [Descent 3 (save file layout)](https://github.com/DescentDevelopers/Descent3) | Parallax Software and the Descent 3 contributors | GPL-3.0 |
-| [ScummVM Xeen engine (Might and Magic: World of Xeen save layout and item names)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [ReMoM (Master of Magic save layout, retort and spell names)](https://github.com/jbalcomb/ReMoM) | jbalcomb | GPL-3.0 |
 | [TIE Fighter Pilot Editor (Star Wars: TIE Fighter pilot layout and craft names)](https://github.com/j-mathes/TIE-Fighter-Pilot-Editor) | j-mathes | GPL-3.0 |
 | [imp (Imperialism II save layout)](https://github.com/chriswilding/imp) | Chris Wilding | Apache-2.0 |
@@ -478,6 +488,15 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [TrRebootModTools (item codes of the Tomb Raider games from 2013 on)](https://github.com/arcusmaximus/TrRebootModTools) | arcusmaximus | MIT |
 | [cheat-tables (the most of each resource in Shadow of the Tomb Raider)](https://github.com/neurone/cheat-tables) | Giuseppe Bertone | MIT |
 | [HWSEdit (Hammerwatch's save values, class, potion and difficulty names)](https://github.com/joedf/HWSEdit) | Joe DF, Drew Burden | MIT |
+| [WhereAreWe (Might and Magic I and II roster layout, Might and Magic II item names)](https://github.com/ericvanheest/WhereAreWe) | ericvanheest | MIT |
+| [OpenYAMM (Might and Magic IX item, skill and spell names)](https://github.com/pjasicek/openyamm) | OpenYAMM contributors | GPL-3.0 |
+| [ualbion (Albion save layout, item and spell names)](https://github.com/csinkers/ualbion) | Cam Sinclair | MIT |
+| [OpenSherwood (Robin Hood: The Legend of Sherwood save layout)](https://github.com/veosar/opensherwood) | OpenSherwood contributors | GPL-3.0 |
+| [u4ed (Ultima IV save layout)](https://github.com/bonkzwonil/u4ed) | Mathias Menzel-Nielsen | MIT |
+| [OpenNox libs and noxcrypt (Nox character file layout and encryption)](https://github.com/opennox/libs) | OpenNox | MIT |
+| [OpenTESArena and tes-arena-rs (The Elder Scrolls: Arena save layout and masking)](https://github.com/afritz1/OpenTESArena) | OpenTESArena developers; [Belphegor](https://github.com/7ucina/tes-arena-rs) | MIT |
+| [1oom (Master of Orion save layout, read as facts; no code ported)](https://github.com/1oom-fork/1oom) | 1oom contributors | GPL-2.0, so facts only, credited |
+| [Darklands (save layout, read as facts; no code ported)](https://github.com/vvendigo/Darklands) | Wendigo | facts only, credited |
 
 Copyright notices of the projects above whose code or tables were used:
 
@@ -598,6 +617,13 @@ Copyright notices of the projects above whose code or tables were used:
 - Drydock (Escape Velocity Nova pilot layout and encryption): Copyright (c) 2026 geuis. Licensed under MIT.
 - nsane-save-editor (Crash Bandicoot N. Sane Trilogy save layout, level table and rules): Copyright (c) 2026 blubster. Licensed under MIT.
 - OpenSC2K (SimCity 2000 city layout): Copyright (c) 2026 Nicholas Ochoa. Licensed under MIT.
+- WhereAreWe (Might and Magic I and II roster layout, item names): Copyright (c) 2023 ericvanheest. Licensed under MIT.
+- ualbion (Albion save layout, item and spell names): Copyright (c) 2020 Cam Sinclair. Licensed under MIT.
+- u4ed (Ultima IV save layout): Copyright (c) 2026 Mathias Menzel-Nielsen. Licensed under MIT.
+- OpenNox libs (Nox character file layout): Copyright (c) 2022 NoX World. Licensed under MIT.
+- OpenTESArena (The Elder Scrolls: Arena save layout): Copyright (c) 2016-2026 The OpenTESArena Developers. Licensed under MIT.
+- tes-arena-rs (The Elder Scrolls: Arena item records): Copyright (c) 2026 Belphegor. Licensed under MIT.
+- noxcrypt (Nox file encryption key): Copyright (c) 2021 OpenNox. Licensed under MIT.
 
 The MIT, Apache-2.0 and zlib licence texts are included below with the crates that use them.
 

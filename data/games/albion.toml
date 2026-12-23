@@ -1,0 +1,62 @@
+name = "Albion"
+tab = "Companions"
+accent = [60, 130, 140]
+kind = "Albion save"
+markers = ["/Companions", "/Backpack"]
+subtitle = '''A SAVE.001 file from the SAVES folder of the game. Gold, rations, attributes, skills, spells and backpacks of everyone who can join you. Close the game first.'''
+tiles = [
+    ["Party", "/Game/Party"],
+    ["Day", "/Game/Day"],
+]
+
+[[tables]]
+title = "Companions"
+path = "/Companions"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Training points", "/Training points"],
+    ["Life points", "/Life points"],
+    ["Spell points", "/Spell points"],
+    ["Gold", "/Gold"],
+    ["Rations", "/Rations"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Attributes"
+cols = [
+    ["Strength", "/Strength"],
+    ["Intelligence", "/Intelligence"],
+    ["Dexterity", "/Dexterity"],
+    ["Speed", "/Speed"],
+    ["Stamina", "/Stamina"],
+    ["Luck", "/Luck"],
+    ["Magic resistance", "/Magic resistance"],
+    ["Magic talent", "/Magic talent"],
+]
+
+[[tables]]
+title = "Skills"
+path = "/Skills"
+cols = [
+    ["Close combat", "/Close combat"],
+    ["Ranged combat", "/Ranged combat"],
+    ["Critical hit", "/Critical hit"],
+    ["Lock picking", "/Lock picking"],
+]
+
+[[tables]]
+title = "Backpack"
+path = "/Backpack"
+cols = [
+    ["Item", "/Item"],
+    ["Amount", "/Amount"],
+]
+
+[[tables]]
+title = "Spells"
+path = "/Spells"
+cols = [
+    ["Known", "/Known"],
+]

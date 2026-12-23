@@ -1,0 +1,81 @@
+name = "Civilization II"
+tab = "Civilizations"
+accent = [70, 120, 170]
+kind = "Civilization II save"
+markers = ["/Civilizations", "/Game/Release"]
+subtitle = '''A .sav file from the game folder of Civilization II, with or without its expansions, Multiplayer Gold Edition or Test of Time. Every civilization's gold and research, and your cities and units. Close the game first.'''
+tiles = [
+    ["Release", "/Game/Release"],
+    ["Turn", "/Game/Turn"],
+    ["Cities in the world", "/Game/Cities in the world"],
+    ["Units in the world", "/Game/Units in the world"],
+]
+
+[[tables]]
+title = "Civilizations"
+path = "/Civilizations"
+cols = [
+    ["Played by", "/Played by"],
+    ["Gold", "/Gold"],
+    ["Research done", "/Research done"],
+    ["Cities", "/Cities"],
+]
+
+[[tables]]
+title = "Your cities"
+path = "/Your cities"
+cols = [
+    ["Size", "/Size"],
+    ["Food in store", "/Food in store"],
+    ["Shields in store", "/Shields in store"],
+    ["Place", "/Place"],
+]
+
+[[tables]]
+title = "City improvements"
+path = "/City improvements"
+cols = [
+    ["Barracks", "/Barracks"],
+    ["Granary", "/Granary"],
+    ["Temple", "/Temple"],
+    ["Marketplace", "/Marketplace"],
+    ["Library", "/Library"],
+    ["Courthouse", "/Courthouse"],
+    ["City Walls", "/City Walls"],
+    ["Aqueduct", "/Aqueduct"],
+    ["Bank", "/Bank"],
+    ["Cathedral", "/Cathedral"],
+    ["University", "/University"],
+    ["Mass Transit", "/Mass Transit"],
+    ["Colosseum", "/Colosseum"],
+    ["Factory", "/Factory"],
+    ["Manufacturing Plant", "/Manufacturing Plant"],
+    ["SDI Defense", "/SDI Defense"],
+    ["Recycling Center", "/Recycling Center"],
+    ["Power Plant", "/Power Plant"],
+    ["Hydro Plant", "/Hydro Plant"],
+    ["Nuclear Plant", "/Nuclear Plant"],
+    ["Stock Exchange", "/Stock Exchange"],
+    ["Sewer System", "/Sewer System"],
+    ["Supermarket", "/Supermarket"],
+    ["Superhighways", "/Superhighways"],
+    ["Research Lab", "/Research Lab"],
+    ["SAM Missile Battery", "/SAM Missile Battery"],
+    ["Coastal Fortress", "/Coastal Fortress"],
+    ["Solar Plant", "/Solar Plant"],
+    ["Harbor", "/Harbor"],
+    ["Offshore Platform", "/Offshore Platform"],
+    ["Airport", "/Airport"],
+    ["Police Station", "/Police Station"],
+    ["Port Facility", "/Port Facility"],
+]
+
+[[tables]]
+title = "Your units"
+path = "/Your units"
+cols = [
+    ["Veteran", "/Veteran"],
+    ["Damage", "/Damage"],
+    ["Movement used", "/Movement used"],
+    ["Place", "/Place"],
+]
