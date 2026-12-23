@@ -11,6 +11,7 @@ title = "Missions"
 path = "/LatestProgressSnapshot/Campaigns/0/Maps"
 name = ["/Map"]
 cols = [["Unlocked", "/bUnlocked"], ["Finished", "/bMapCompleted"], ["Doctrine resets used", "/UsedDoctrineResetPoints"], ["Equipment resets used", "/UsedEquipmentResetPoints"]]
+only = ["!GDF 99", "!Tempest Dynasty 99"]
 names = [
     ["/Game/Tempest/Maps/Campaign/GDF/GDF_M01/MAP_SP_GDF_M01_P_MapInfo.MAP_SP_GDF_M01_P_MapInfo", "GDF 1"],
     ["/Game/Tempest/Maps/Campaign/GDF/GDF_M02/Map_SP_GDF_M02_P_MapInfo.Map_SP_GDF_M02_P_MapInfo", "GDF 2"],
