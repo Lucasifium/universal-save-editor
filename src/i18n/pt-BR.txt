@@ -1,5 +1,164 @@
 # src/app.rs
 
+Ballista
+= Balista
+
+Game screen: every player's gold and resources, and every hero's level, experience, attributes, spell points, movement, army, war machines, skills, spells and backpack, and the garrisons of the towns. Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer
+= Tela do jogo: o ouro e os recursos de cada jogador, o nível, a experiência, os atributos, os pontos de magia, o movimento, o exército, as máquinas de guerra, as habilidades, as magias e a mochila de cada herói, e as guarnições das cidades. Shadow of Death, Armageddon's Blade e Horn of the Abyss 1.8 ou mais recente
+
+Game screen: gold, runs, wins, streaks, play time and the bonuses on worn, carried and stashed gear
+= Tela do jogo: ouro, partidas, vitórias, sequências, tempo de jogo e os bônus do equipamento vestido, carregado e guardado
+
+Game screen: money, bounty and offenses (PC and PlayStation 2). On PC also every car's bounty, heat level, upgrades and Junkman parts, and the reward markers
+= Tela do jogo: dinheiro, recompensa e infrações (PC e PlayStation 2). No PC, também a recompensa, o nível de procurado, as melhorias e as peças Junkman de cada carro, e os marcadores de prêmio
+
+Close the game first. Level and experience are separate numbers in the save: change them together. Heroes 'not hired' are the unused pool.
+= Feche o jogo primeiro. Nível e experiência são números separados no save: mude os dois juntos. Heróis “not hired” são o grupo não usado.
+
+A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+).
+= Um save .GM1, .CGM ou .GM2 da pasta Games do jogo (Shadow of Death, Armageddon's Blade e Horn of the Abyss 1.8+).
+
+Basic skill
+= Nível básico
+
+Advanced skill
+= Nível avançado
+
+Expert skill
+= Nível especialista
+
+A 2005 profile. The PC version also shows the cars, their upgrades and the reward markers.
+= Um perfil de 2005. A versão de PC também mostra os carros, suas melhorias e os marcadores de recompensa.
+
+Total bounty
+= Recompensa total por captura
+
+Bounty of past cars
+= Recompensa dos carros antigos
+
+Blacklist rival
+= Rival da Blacklist
+
+Reward markers
+= Marcadores de recompensa
+
+Offenses of past cars
+= Infrações dos carros antigos
+
+Heat level
+= Nível de procurado
+
+Police escapes
+= Fugas da polícia
+
+Car upgrades
+= Melhorias dos carros
+
+Junkman parts
+= Peças Junkman
+
+Offenses
+= Infrações
+
+Speeding
+= Excesso de velocidade
+
+Excessive speeding
+= Excesso de velocidade grave
+
+Reckless driving
+= Direção perigosa
+
+Ramming a police vehicle
+= Bater em viatura policial
+
+Hit and run
+= Fuga após acidente
+
+Damage to property
+= Danos à propriedade
+
+Resisting arrest
+= Resistência à prisão
+
+Driving off roadway
+= Dirigir fora da pista
+
+My Cars upgrades
+= Melhorias de Meus carros
+
+My Cars Junkman parts
+= Peças Junkman de Meus carros
+
+Nitrous
+= Nitro
+
+Town garrisons
+= Guarnições das cidades
+
+War machines and spell books
+= Máquinas de guerra e livros de magias
+
+Spell book
+= Livro de magias
+
+Ammo cart
+= Carroça de munição
+
+First aid tent
+= Tenda de primeiros socorros
+
+Epic
+= Épico
+
+Mythic
+= Mítico
+
+Immortal
+= Imortal
+
+Hands
+= Mãos
+
+Waist
+= Cintura
+
+Ring
+= Anel
+
+Gear bonuses
+= Bônus dos equipamentos
+
+Unique items aren't listed: the game always gives them the same bonuses.
+= Os itens únicos não aparecem: o jogo sempre dá a eles os mesmos bônus.
+
+Raises every part to the best level the car can have and fits the Junkman's version of it.
+= Leva cada peça ao melhor nível que o carro permite e instala a versão Junkman.
+
+Max upgrades
+= Melhorias no máximo
+
+Every car already has the best parts.
+= Todos os carros já têm as melhores peças.
+
+Spells in the book
+= Magias no livro
+
+Learn every spell
+= Aprender todas as magias
+
+Writes every spell into this hero's spell book.
+= Escreve todas as magias no livro deste herói.
+
+Secondary skills
+= Habilidades secundárias
+
+A hero can have eight secondary skills.
+= Um herói pode ter oito habilidades secundárias.
+
+Artifacts go into the backpack. Put them on in the game, which then adds their bonuses.
+= Os artefatos vão para a mochila. Equipe-os no jogo, que então soma os bônus.
+
 Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
 = Tela do jogo: Zeni, medalhas TP, itens, cápsulas, superalmas e roupas por nome, as habilidades aprendidas e o nível, a experiência e os atributos de cada personagem criado. Edite somente offline
 
@@ -15071,14 +15230,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 A
 = A
 
-A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+). Each player's resources, and each hero's level, experience, attributes, spell points, movement, army and the skills they already have.
-= Um save .GM1, .CGM ou .GM2 da pasta Games do jogo (Shadow of Death, Armageddon's Blade e Horn of the Abyss 1.8+). Os recursos de cada jogador e, de cada herói, nível, experiência, atributos, pontos de magia, movimento, exército e as habilidades que já possui.
-
 A .prison save. The bank balance, the top-level settings and the bureaucracy research (each item's progress, 0 not started to 1 done) are shown; the rest of the file is left byte for byte as it was. Finishing research here doesn't spend money or staff time.
 = Um save .prison. São mostrados o saldo bancário, as configurações principais e a pesquisa burocrática (o progresso de cada item, de 0 não iniciado a 1 concluído); o resto do arquivo fica byte a byte como estava. Concluir pesquisas aqui não gasta dinheiro nem tempo da equipe.
-
-A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
-= Um perfil de 2005 (PC ou PlayStation 2); o MD5 do arquivo é gerado novamente ao salvar
 
 A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for you). Name, gold, experience, play time, party members, and the item, weapon and armor ids. Layout from BenjaminUrquhart's DeltatravelerSaveEditor.
 = Um SAVEn.sav (um arquivo .NET BinaryFormatter; ele é descompactado e gravado de volta para você). Nome, ouro, experiência, tempo de jogo, membros do grupo e ids de itens, armas e armaduras. Estrutura do DeltatravelerSaveEditor de BenjaminUrquhart.
@@ -20364,9 +20517,6 @@ Purple key (94)
 
 Purse
 = Bolsa
-
-Pursuit bounty
-= Recompensa de perseguição
 
 Puzzle mode unlocked (1 = yes)
 = Modo quebra-cabeça desbloqueado (1 = sim)
@@ -38055,9 +38205,6 @@ Game screen: every file in the flash with its coins, each party member's level, 
 Game screen: every party member's level, experience, attributes, skills and free points, and each inventory (rubles are the Money item). The save's gzip packing is opened and closed for you
 = Tela do jogo: nível, experiência, atributos, habilidades e pontos livres de cada membro do grupo, e cada inventário (rublos são o item Money). A compactação gzip do save é aberta e fechada para você
 
-Game screen: every player's gold and resources, and every hero's level, experience, attributes, spell points, movement, army (creature and count) and the skills they already have. Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer; the save's gzip packing is opened and closed for you
-= Tela do jogo: ouro e recursos de cada jogador, e nível, experiência, atributos, pontos de magia, movimento, exército (criatura e quantidade) e as habilidades que cada herói já tem. Shadow of Death, Armageddon's Blade e Horn of the Abyss 1.8 ou mais novo; a compactação gzip do save é aberta e fechada para você
-
 Game screen: every save slot's difficulty (Normal, Easy, Hard), health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo; equipment, items and the stage are shown. The freeware Cave Story's Profile.dat opens too
 = Tela do jogo: dificuldade (Normal, Easy, Hard), saúde, saúde máxima e Whimsical Stars de cada slot de save, e o tipo, nível, energia e munição de cada arma; equipamento, itens e a fase são mostrados. O Profile.dat do Cave Story freeware também abre
 
@@ -38183,9 +38330,6 @@ Game screen: gold, popularity, karma, experience and the whole inventory (ingred
 
 Game screen: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. The save container is opened and packed again
 = Tela do jogo: ouro, relic dust, alma, spire shards e o nível, experiência e pontos de habilidade de cada herói. O contêiner do save é aberto e compactado de novo
-
-Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings
-= Tela do jogo: ouro, partidas, vitórias, sequências e tempo de jogo. O JSON contido nas strings do save é aberto e gravado de volta como strings
 
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = Tela do jogo: ouro, o EXP em estoque do Dojo, pontos de habilidade compartilhados e maestria de armas em estoque, e a madeira, o mineral e o tecido do castelo; descriptografado com o número da sua conta Steam e criptografado de novo ao salvar
@@ -39636,9 +39780,6 @@ Close the game first. Edit one checkpoint at a time; the game reads Checkpoints\
 Close the game first. Item counts go up to 20; key items are single items. Techs, titles, recipes and the Collector's Book are not shown.
 = Feche o jogo primeiro. As quantidades de itens vão até 20; itens-chave são itens únicos. Techs, títulos, receitas e o Collector's Book não são mostrados.
 
-Close the game first. Level and experience are separate numbers in the save: change them together. Skills that a hero already has can change level; heroes 'not hired' are the unused pool.
-= Feche o jogo primeiro. Nível e experiência são números separados no save: mude os dois juntos. As habilidades que um herói já tem podem mudar de nível; heróis “not hired” são o grupo não usado.
-
 Close the game first. Life counts quarters: 4 is one cell (the game's most is 15 cells, 60). The load menu's copy of life and energy is written again for you.
 = Feche o jogo primeiro. A vida conta quartos: 4 é uma célula (o máximo do jogo é 15 células, 60). A cópia de vida e energia do menu de carregar é gravada de novo para você.
 
@@ -40091,9 +40232,6 @@ autosave1.dat, manualsave0.dat, quicksave0.dat ... (the profile file next to the
 
 Raises common and uncommon resources to 200, rare ones to 35 and very rare ones to 15, the largest Resource Pouch capacities the Horizon wiki lists. Legendary resources, food, ammunition, outfits and key items are left alone.
 = Eleva os recursos comuns e incomuns a 200, os raros a 35 e os muito raros a 15, as maiores capacidades da bolsa de recursos listadas na wiki de Horizon. Recursos lendários, comida, munição, roupas e itens-chave não são alterados.
-
-Game screen: money and pursuit bounty of a profile file (PC and PlayStation 2 layouts); the file's MD5 is made again on save
-= Tela do jogo: dinheiro e recompensa de perseguição de um arquivo de perfil (formatos de PC e PlayStation 2); o MD5 do arquivo é refeito ao salvar.
 
 # src/app.rs and src/formats.rs (opening progress)
 Reading the file

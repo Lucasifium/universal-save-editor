@@ -725,6 +725,9 @@
 - Sonic Mania: each Chaos Emerald, Debug Mode and the other options, and the Blue Spheres medallions.
 - LEGO Star Wars: The Complete Saga: minikits, red bricks, True Jedi, characters, extras, bounty hunter missions and bonus levels.
 - Dragon Ball Xenoverse 2: items, capsules, Super Souls, clothes and skills by name.
+- Heroes of Might and Magic III: new skills, spells, artifacts for the backpack, war machines, empty army slots and town garrisons.
+- Need for Speed: Most Wanted (2005): every car's upgrades, Junkman parts, bounty and heat level, and the reward markers.
+- Death Must Die: the bonuses on your gear.
 - X4: Foundations: faction standing, the pilot's inventory and crew skills. Late-game saves open faster.
 - Cryptark: new screen for money, wave, total revenue, kills and deaths.
 - Ghostrunner 2: new screen for data, shards, and the best and last deaths and times of every level.
