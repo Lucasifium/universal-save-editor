@@ -36241,9 +36241,6 @@ The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 값 검색을 위해 압축을 풉니다(아는 숫자를 찾은 다음 변경하세요). 저장할 때 다시 압축합니다
 
-Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
-= 값 검색을 위해 압축을 풉니다: RC4 암호화와 zlib 청크를 제거했다가 다시 적용하며 세이브의 MD5가 다시 기록됩니다
-
 Unpacked from gzip and opened as JSON: coins, gems, islands, units and mounts, every value by name; packed again on save
 = gzip 압축을 풀어 JSON으로 엽니다. 코인, 보석, 섬, 유닛, 탈것 등 모든 값을 이름으로 표시하며, 저장할 때 다시 압축합니다
 
@@ -54878,9 +54875,6 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = 게임 화면: 체력, 강화 포인트, 장전된 탄약, 소지하거나 보관함에 둔 아이템의 개수
 
-Sniper Ghost Warrior Contracts mission
-= Sniper Ghost Warrior Contracts 임무
-
 In the stash
 = 보관함
 
@@ -54913,9 +54907,6 @@ Mechanical parts
 
 Electronic parts
 = 전자 부품
-
-Prey
-= Prey
 
 save.CSF from %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon. Close the game first.
 = %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames의 save.CSF. 체력, 사이 포인트, 산소, 탄약, 뉴로모드, 구급상자 등 아이템, 제작 재료, 각 무기의 장전 탄약과 상태. 먼저 게임을 종료하세요.

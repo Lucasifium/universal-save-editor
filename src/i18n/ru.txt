@@ -36241,9 +36241,6 @@ The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Распаковывается для поиска значений (найдите известное вам число, затем измените его); при сохранении упаковывается снова
 
-Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
-= Распаковывается для поиска значений: шифрование RC4 и блоки zlib снимаются и возвращаются обратно, а MD5 сохранения записывается заново
-
 Unpacked from gzip and opened as JSON: coins, gems, islands, units and mounts, every value by name; packed again on save
 = Распаковывается из gzip и открывается как JSON: монеты, самоцветы, острова, юниты и скакуны, каждое значение по имени; при сохранении упаковывается снова
 
@@ -54719,9 +54716,6 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = Экран игры: здоровье, очки улучшений, патроны в оружии и количество каждого предмета с собой и в сундуке
 
-Sniper Ghost Warrior Contracts mission
-= Sniper Ghost Warrior Contracts: задание
-
 In the stash
 = В тайнике
 
@@ -54754,9 +54748,6 @@ Mechanical parts
 
 Electronic parts
 = Электронные детали
-
-Prey
-= Prey
 
 save.CSF from %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon. Close the game first.
 = save.CSF из %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Здоровье, очки пси, кислород, боеприпасы, нейромоды, аптечки и другие предметы, материалы для изготовления, а также заряд и состояние каждого оружия. Сначала закройте игру.

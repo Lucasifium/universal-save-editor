@@ -36239,9 +36239,6 @@ The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 値の検索用に展開します (知っている数値を探してから変更します)。保存時に再び圧縮します
 
-Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
-= 値の検索用に展開します: RC4 暗号化と zlib チャンクは取り除かれて元に戻され、セーブの MD5 は書き直されます
-
 Unpacked from gzip and opened as JSON: coins, gems, islands, units and mounts, every value by name; packed again on save
 = gzip から展開して JSON として開きます: コイン、ジェム、島、ユニット、マウント。すべての値が名前付きで表示されます。保存時に再び圧縮します
 
@@ -54863,9 +54860,6 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = ゲーム画面: 体力、強化ポイント、装填済みの弾、持ち物と収納箱のアイテムの数
 
-Sniper Ghost Warrior Contracts mission
-= Sniper Ghost Warrior Contracts ミッション
-
 In the stash
 = 保管庫内
 
@@ -54898,9 +54892,6 @@ Mechanical parts
 
 Electronic parts
 = 電子部品
-
-Prey
-= Prey
 
 save.CSF from %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon. Close the game first.
 = %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames の save.CSF。体力、サイポイント、酸素、弾薬、ニューロモッド、メディキットなどのアイテム、製作素材、各武器の装填数と状態。先にゲームを終了してください。

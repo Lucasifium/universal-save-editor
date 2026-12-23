@@ -36239,9 +36239,6 @@ The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 會解包以供數值搜尋（查詢一個你知道的數字，然後修改它）；儲存時重新打包
 
-Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
-= 會解包以供數值搜尋：RC4 加密和 zlib 資料塊會被去除並重新套上，同時重新寫入存檔的 MD5
-
 Unpacked from gzip and opened as JSON: coins, gems, islands, units and mounts, every value by name; packed again on save
 = 從 gzip 解包並以 JSON 開啟：硬幣、寶石、島嶼、單位和坐騎，每個數值按名稱列出；儲存時重新打包
 
@@ -54714,9 +54711,6 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = 遊戲畫面：生命值、升級點數、已裝填彈藥，以及攜帶和儲物箱中每種物品的數量
 
-Sniper Ghost Warrior Contracts mission
-= Sniper Ghost Warrior Contracts：任務
-
 In the stash
 = 儲藏處
 
@@ -54749,9 +54743,6 @@ Mechanical parts
 
 Electronic parts
 = 電子零件
-
-Prey
-= Prey
 
 save.CSF from %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon. Close the game first.
 = %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames 中的 save.CSF。生命、靈能點數、氧氣、彈藥、神經調節器、醫療包等物品，製作材料，以及每把武器的裝彈數和狀態。請先關閉遊戲。

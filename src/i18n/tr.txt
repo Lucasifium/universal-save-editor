@@ -36241,9 +36241,6 @@ The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Değer arama için açılır (bildiğiniz bir sayıyı bulun, sonra değiştirin); kaydederken yeniden paketlenir
 
-Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
-= Değer arama için açılır: RC4 şifrelemesi ve zlib parçaları çıkarılıp geri konur, kaydın MD5 değeri yeniden yazılır
-
 Unpacked from gzip and opened as JSON: coins, gems, islands, units and mounts, every value by name; packed again on save
 = gzip'ten açılır ve JSON olarak açılır: madeni paralar, mücevherler, adalar, birimler ve binekler, her değer adıyla; kaydederken yeniden paketlenir
 
@@ -54719,9 +54716,6 @@ FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade poin
 Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
 = Oyun ekranı: can, geliştirme puanı, doldurulmuş mermi ve taşıdığın ya da sandıkta tuttuğun her eşyanın sayısı
 
-Sniper Ghost Warrior Contracts mission
-= Sniper Ghost Warrior Contracts: görev
-
 In the stash
 = Zulada
 
@@ -54754,9 +54748,6 @@ Mechanical parts
 
 Electronic parts
 = Elektronik parça
-
-Prey
-= Prey
 
 save.CSF from %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon. Close the game first.
 = %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames içindeki save.CSF. Sağlık, psi puanı, oksijen, mühimmat, neuromod, ilk yardım kiti ve diğer eşyalar, üretim malzemeleri ile her silahın dolu mermisi ve durumu. Önce oyunu kapat.
