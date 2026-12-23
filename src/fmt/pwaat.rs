@@ -1,4 +1,5 @@
-//! Phoenix Wright: Ace Attorney Trilogy (PC and Switch) `systemdata`: a fixed 1,496,880-byte file.
+//! Phoenix Wright: Ace Attorney Trilogy (PC and Switch) `systemdata`: a file of a fixed size,
+//! 1,496,880 bytes on PC and a little less on Switch.
 //! The episodes unlocked in each game are the high four bits of the bytes at 0x12C4 … 0x12C6
 //! (episode n unlocked = n << 4); the options follow. The positions follow emiyl/PWAATeditor
 //! (GPL-3.0; see THIRD_PARTY_NOTICES.md). The file keeps no checksum.
@@ -8,10 +9,11 @@ use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Phoenix Wright: Ace Attorney Trilogy save";
 const SIZE: usize = 1_496_880;
+const SWITCH_SIZE: usize = 1_492_008;
 const GAMES: [(&str, i64); 3] = [("Phoenix Wright: Ace Attorney", 5), ("Justice for All", 4), ("Trials and Tribulations", 5)];
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE && (0x12C4..0x12C7).all(|i| (1..=5).contains(&(d[i] >> 4))) && (1..=10).contains(&d[0x12C8]) && (1..=10).contains(&d[0x12CA])
+    (d.len() == SIZE || d.len() == SWITCH_SIZE) && (0x12C4..0x12C7).all(|i| (1..=5).contains(&(d[i] >> 4))) && (1..=10).contains(&d[0x12C8]) && (1..=10).contains(&d[0x12CA])
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {

@@ -122,7 +122,8 @@ fn layout(d: &[u8]) -> Option<Layout> {
             }
         }
     }
-    (c.p == d.len()).then_some(Layout { area, head, objects })
+    // The Switch version fills the file up with zeros.
+    d[c.p..].iter().all(|&b| b == 0).then_some(Layout { area, head, objects })
 }
 
 pub fn looks(d: &[u8]) -> bool {

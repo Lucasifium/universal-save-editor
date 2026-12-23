@@ -21,6 +21,11 @@
 //! - Fight'N Rage: gzip with old bytes left after its end.
 //! - Disney Infinity, Mercenaries 2, Neverend, Deep Sky Derelicts, The Force Unleashed II: see the modules named after them.
 //! - Punch Club 2: XOR with a key text over a tree of values (see `gk`).
+//! - Switch versions of several Unity games: one text as .NET writes it (its length first), with
+//!   zeros up to a fixed file size.
+//! - Switch versions of Rogue Legacy and Salt and Sanctuary: a `BLOB` of the game's files.
+//! - Inscryption on Switch: JSON that holds the game's files as lists of bytes; the save is opened.
+//! - Minecraft Dungeons on Switch: JSON with the end of a longer, older save left after it.
 
 use super::wasteland3::{lzf_compress, lzf_inflate};
 use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
@@ -80,6 +85,14 @@ pub enum Frame {
     Plague(Arc<Vec<u8>>),
     /// The whole file.
     Pathless(Arc<Vec<u8>>),
+    /// The file size.
+    PaddedText(usize),
+    /// The whole file, and where the file that was opened sits in it.
+    SwitchBlob { file: Arc<Vec<u8>>, at: usize, len: usize },
+    /// The whole file, and where the save's list of bytes sits in it.
+    FileList { file: Arc<Vec<u8>>, from: usize, to: usize },
+    /// What follows the JSON.
+    JsonLeftover(Arc<Vec<u8>>),
 }
 
 impl Frame {
@@ -110,12 +123,21 @@ impl Frame {
             Frame::SizeLz4(_) => "LZ4",
             Frame::Pathless(_) => "The Pathless save (SHA-1, zlib)",
             Frame::Plague(_) => "Base64 LZF",
+            Frame::PaddedText(_) => "Text with its length, padded to a fixed size",
+            Frame::SwitchBlob { .. } => "Switch save file holding the game's files",
+            Frame::JsonLeftover(_) => "JSON with old bytes after it",
+            Frame::FileList { .. } => "Switch save file holding the game's files",
         }
     }
 }
 
 pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
+    if let Some(found) = switch_blob(d).or_else(|| padded_text(d)) {
+        return Some(found);
+    }
     match d {
+        [b'{', b'"', b'b', b'o', b'n', b'u', b's', b'_', ..] => json_leftover(d),
+        [b'{', b'"', b'_', b'f', b'i', b'l', b'e', b's', ..] => file_list(d),
         [b'1', b'0', b't', b'c', ..] => ten_tons(d),
         [b'1', b'0', b'T', b'O', ..] => Some((Frame::TenTonsSecret, super::tentons::open(d)?)),
         // One or two closing NULs are a terminator, not a block of a fixed size.
@@ -156,6 +178,29 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
 
 pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
     match f {
+        Frame::PaddedText(size) => {
+            let mut out = Vec::with_capacity(*size);
+            write_seven_bit(d.len(), &mut out);
+            out.extend_from_slice(d);
+            if out.len() > *size {
+                return Err("The save no longer fits in its file.".into());
+            }
+            out.resize(*size, 0);
+            Ok(out)
+        }
+        Frame::SwitchBlob { file, at, len } => {
+            if d.len() != *len {
+                return Err("The save no longer fits in its file.".into());
+            }
+            let mut out = file.to_vec();
+            out[*at..*at + *len].copy_from_slice(d);
+            Ok(out)
+        }
+        Frame::FileList { file, from, to } => {
+            let data = d.iter().map(u8::to_string).collect::<Vec<_>>().join(",");
+            Ok([&file[..*from], data.as_bytes(), &file[*to..]].concat())
+        }
+        Frame::JsonLeftover(left) => Ok([d, &left[..]].concat()),
         Frame::LearnTrue(parts) => {
             let packed = lzf_compress(&[&parts.0, d, &parts.1].concat());
             Ok([&Md5::digest(&packed)[..], &packed].concat())
@@ -353,6 +398,84 @@ fn gzip_leftover(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
     // Both are opened elsewhere.
     let xml = text.strip_prefix(b"\xEF\xBB\xBF").unwrap_or(&text).starts_with(b"<") && text.trim_ascii_end().ends_with(b">");
     (xml && left.iter().any(|&b| b != 0) && !left.starts_with(&[0x1F, 0x8B])).then(|| (Frame::GzipLeftover(Arc::new(left.to_vec())), text))
+}
+
+/// Splits the number .NET writes in front of a string: (the number, the bytes it took).
+fn seven_bit(d: &[u8]) -> Option<(usize, usize)> {
+    let mut n = 0usize;
+    for (i, &b) in d.iter().take(4).enumerate() {
+        n |= usize::from(b & 0x7F) << (7 * i);
+        if b & 0x80 == 0 {
+            return Some((n, i + 1));
+        }
+    }
+    None
+}
+
+fn write_seven_bit(mut n: usize, out: &mut Vec<u8>) {
+    while n >= 0x80 {
+        out.push(n as u8 | 0x80);
+        n >>= 7;
+    }
+    out.push(n as u8);
+}
+
+/// JSON, or a Base64 .NET message, written as one string in a file filled up with zeros.
+fn padded_text(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
+    let (n, head) = seven_bit(d)?;
+    let end = head.checked_add(n)?;
+    let text = d.get(head..end)?;
+    let json = text.starts_with(b"{\"") && text.ends_with(b"}");
+    let dotnet = text.starts_with(b"AAEAAAD/////");
+    ((json || dotnet) && end < d.len() && d[end..].iter().all(|&b| b == 0) && std::str::from_utf8(text).is_ok()).then(|| (Frame::PaddedText(d.len()), text.to_vec()))
+}
+
+/// The file in a `BLOB` that holds the character: its place and length.
+fn blob_entry(d: &[u8]) -> Option<(usize, usize)> {
+    if d.get(4..13)? != *b"\0\0\0\0BLOB\x01" {
+        return None;
+    }
+    let u32_at = |at: usize| Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize);
+    let count = u32_at(13)?;
+    let mut at = 17;
+    let (mut found, mut autosave) = (None, None);
+    for _ in 0..count {
+        let n = usize::from(*d.get(at)?);
+        let name = d.get(at + 1..at + 1 + n)?;
+        let len = u32_at(at + 1 + n + 8)?;
+        let start = at + 1 + n + 12;
+        at = start.checked_add(len).filter(|e| *e <= d.len())?;
+        let salt = name.starts_with(b"dat") && name.ends_with(b".slv");
+        if found.is_none() && (salt || name == b"Profile1/RogueLegacyPlayer.rcdat") {
+            found = Some((start, len));
+        }
+        // Rogue Legacy loads the automatic save when there is one.
+        if name == b"Profile1/AutoSave_RogueLegacyPlayer.rcdat" {
+            autosave = Some((start, len));
+        }
+    }
+    autosave.or(found)
+}
+
+fn switch_blob(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
+    let (at, len) = blob_entry(d)?;
+    Some((Frame::SwitchBlob { file: Arc::new(d.to_vec()), at, len }, d[at..at + len].to_vec()))
+}
+
+fn json_leftover(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
+    let mut all = serde_json::Deserializer::from_slice(d).into_iter::<serde::de::IgnoredAny>();
+    all.next()?.ok()?;
+    let end = all.byte_offset();
+    let left = &d[end..];
+    (!left.iter().all(|b| b.is_ascii_whitespace() || *b == 0)).then(|| (Frame::JsonLeftover(Arc::new(left.to_vec())), d[..end].to_vec()))
+}
+
+fn file_list(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
+    const START: &[u8] = b"\"_fullPath\":\"/SaveFile.gwsave\",\"_data\":[";
+    let from = crate::fmt::find_bytes(d, START)? + START.len();
+    let to = from + d[from..].iter().position(|&b| b == b']')?;
+    let data = std::str::from_utf8(&d[from..to]).ok()?.split(',').map(|n| n.parse().ok()).collect::<Option<Vec<u8>>>()?;
+    Some((Frame::FileList { file: Arc::new(d.to_vec()), from, to }, data))
 }
 
 /// The record that closes a .NET message.
@@ -691,6 +814,41 @@ mod tests {
         let back = pack(&f, &inner).unwrap();
         assert_eq!(open(&back), Some((f.clone(), inner.clone())), "{}", f.label());
         (f, inner)
+    }
+
+    #[test]
+    fn switch_texts_keep_their_file_size() {
+        let mut d = vec![8];
+        d.extend(br#"{"a": 1}"#);
+        d.resize(64, 0);
+        assert_eq!(round(&d).1, br#"{"a": 1}"#);
+        let (f, _) = round(&d);
+        assert_eq!(pack(&f, br#"{"a": 123}"#).unwrap().len(), 64);
+        assert!(pack(&f, &[b'x'; 80]).is_err());
+    }
+
+    #[test]
+    fn switch_save_files_open_the_character() {
+        let mut d = [&[1, 2, 3, 4, 0, 0, 0, 0][..], b"BLOB\x01", &1u32.to_le_bytes(), &[8]].concat();
+        d.extend(b"dat0.slv");
+        d.extend([0; 8]);
+        d.extend(3u32.to_le_bytes());
+        d.extend(b"abc");
+        let (f, inner) = round(&d);
+        assert_eq!(inner, b"abc");
+        assert_eq!(pack(&f, b"abd").unwrap().last(), Some(&b'd'));
+        assert!(pack(&f, b"abcd").is_err());
+    }
+
+    #[test]
+    fn file_lists_and_old_bytes_after_json() {
+        let list = br#"{"_files":[{"_fullPath":"/SaveFile.gwsave","_data":[1,2,3]}]}"#;
+        let (f, inner) = round(list);
+        assert_eq!(inner, [1, 2, 3]);
+        assert_eq!(pack(&f, &[9]).unwrap(), br#"{"_files":[{"_fullPath":"/SaveFile.gwsave","_data":[9]}]}"#);
+        let left = br#"{"bonus_prerequisites":[]}
+nt":1}"#;
+        assert_eq!(round(left).1, br#"{"bonus_prerequisites":[]}"#);
     }
 
     #[test]
