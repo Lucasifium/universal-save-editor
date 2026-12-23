@@ -401,3 +401,37 @@ fn ctrl_page_keys_step_through_the_section_tabs() {
     press(&mut app, egui::Key::PageDown);
     assert_eq!((app.tab == Tab::Game, app.game_section.as_str()), (true, titles[0].as_str()));
 }
+
+/// The window around the game screens (start page, toolbar, dialogs) keeps its text readable in
+/// the dark and the light theme.
+#[test]
+fn the_window_and_its_dialogs_have_enough_contrast() {
+    use super::palette::Cmd;
+    crate::i18n::set(Some("en"));
+    let path = knight_save("contrast");
+    let (w, h) = (1200.0, 900.0);
+    let mut bad = vec![];
+    for dark in [true, false] {
+        let cmds = [None, Some(Cmd::Preferences), Some(Cmd::SaveManager), Some(Cmd::BackupSpace), Some(Cmd::Shortcuts), Some(Cmd::SupportedGames), Some(Cmd::About), Some(Cmd::Licences), Some(Cmd::Compare), Some(Cmd::FindSaves), Some(Cmd::Report), Some(Cmd::RequestGame), Some(Cmd::Questions), Some(Cmd::ChangesPanel)];
+        for open in [false, true] {
+            for cmd in cmds {
+                let ctx = egui::Context::default();
+                theme::install_fonts(&ctx);
+                theme::apply(&ctx, dark);
+                let mut app = App::with(&ctx, Settings { dark, ..Settings::default() }, false);
+                if open {
+                    app.load(&path);
+                }
+                run_frames(&mut app, &ctx, w, h, 4);
+                if let Some(c) = cmd {
+                    app.run_cmd(c, &ctx);
+                }
+                let out = run_frames(&mut app, &ctx, w, h, 4);
+                for p in crate::layout_check::faint_text(&out, &theme::visuals(dark)) {
+                    bad.push(format!("{} save open={open} {cmd:?}: {p}", if dark { "dark" } else { "light" }));
+                }
+            }
+        }
+    }
+    assert!(bad.is_empty(), "{} pieces of text are hard to read:\n{}", bad.len(), bad.join("\n"));
+}

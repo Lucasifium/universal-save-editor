@@ -62454,3 +62454,272 @@ Game screen: tings, lives and health
 = Tela do jogo: Tings, vidas e vida
 Rayman
 = Rayman
+save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
+= save.<n> de %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, o que está guardado no bar de sucos, o nível, a experiência, a mana, o karma e os atributos base de cada personagem, e os atributos de cada item. Feche o jogo primeiro.
+
+Game screen: HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item
+= Tela do jogo: HL, o que está guardado no bar de sucos, o nível, a experiência, a mana, o karma e os atributos base de cada personagem, e os atributos de cada item
+
+HL
+= HL
+
+Juice Bar
+= Bar de sucos
+
+Throw
+= Arremesso
+
+HP extract
+= Extrato de HP
+
+SP extract
+= Extrato de SP
+
+ATK extract
+= Extrato de ATK
+
+DEF extract
+= Extrato de DEF
+
+INT extract
+= Extrato de INT
+
+RES extract
+= Extrato de RES
+
+HIT extract
+= Extrato de HIT
+
+SPD extract
+= Extrato de SPD
+
+ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav from %LOCALAPPDATA%\Postal4\Saved\SaveGames. Health, armor, ammo, money and items. Close the game first.
+= ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav de %LOCALAPPDATA%\Postal4\Saved\SaveGames. Vida, armadura, munição, dinheiro e itens. Feche o jogo primeiro.
+
+Game screen: health, armor, ammo, money and items
+= Tela do jogo: vida, armadura, munição, dinheiro e itens
+
+intData.txt, stringData.txt or permData.txt from %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood. Health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData). Close the game first.
+= intData.txt, stringData.txt or permData.txt de %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood. Vida, munição carregada e mapas (intData), os itens que você carrega (stringData), fitas de trapaça e desbloqueios (permData). Feche o jogo primeiro.
+
+Game screen: health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData)
+= Tela do jogo: vida, munição carregada e mapas (intData), os itens que você carrega (stringData), fitas de trapaça e desbloqueios (permData)
+
+SaveFile_<n>.es3 from %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City. Shinies, stamina, the map and the fast travel portals. Close the game first.
+= SaveFile_<n>.es3 de %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City. Brilhantes, vigor, o mapa e os portais de viagem rápida. Feche o jogo primeiro.
+
+Game screen: shinies, stamina, the map and the fast travel portals
+= Tela do jogo: brilhantes, vigor, o mapa e os portais de viagem rápida
+
+Kitty
+= Gatinha
+
+Shinies
+= Brilhantes
+
+Has the map
+= Tem o mapa
+
+Portal 1
+= Portal 1
+
+Portal 2
+= Portal 2
+
+Portal 3
+= Portal 3
+
+Portal 4
+= Portal 4
+
+Portal 5
+= Portal 5
+
+Portal 6
+= Portal 6
+
+Portal 7
+= Portal 7
+
+Portal 8
+= Portal 8
+
+Portal 9
+= Portal 9
+
+Loaded ammo
+= Munição carregada
+
+Loaded shotgun ammo
+= Munição de escopeta carregada
+
+Cheat tapes
+= Fitas de trapaça
+
+Studio map
+= Mapa do estúdio
+
+Exterior map
+= Mapa externo
+
+Basement map
+= Mapa do porão
+
+Mega wrench
+= Megachave
+
+Chipmunk voices
+= Vozes de esquilo
+
+Recording mode
+= Modo de gravação
+
+Speedrun mode
+= Modo speedrun
+
+The Dude
+= O Dude
+
+Ammo and items
+= Munição e itens
+
+*.sav from %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames. Heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community. Close the game first.
+= *.sav de %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames. Selos de calor, comida, carvão, petróleo, materiais, pré-fabricados, bens e núcleos de vapor da cidade e de cada colônia, e o tamanho de cada comunidade. Feche o jogo primeiro.
+
+Game screen: heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community
+= Tela do jogo: selos de calor, comida, carvão, petróleo, materiais, pré-fabricados, bens e núcleos de vapor da cidade e de cada colônia, e o tamanho de cada comunidade
+
+Heatstamps
+= Selos de calor
+
+City stockpile
+= Estoque da cidade
+
+People in each community
+= Pessoas em cada comunidade
+
+Colony stockpiles
+= Estoques das colônias
+
+Prefabs
+= Pré-fabricados
+
+Steam cores
+= Núcleos de vapor
+
+Tunche_savefile.tnch from %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n>. Shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run. Close the game first.
+= Tunche_savefile.tnch de %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n>. Fragmentos, cargas e comida, e as moedas, a experiência, a vida, a mana e as poções de cada herói, uma vez para o acampamento e outra para a expedição. Feche o jogo primeiro.
+
+Game screen: shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run
+= Tela do jogo: fragmentos, cargas e comida, e as moedas, a experiência, a vida, a mana e as poções de cada herói, uma vez para o acampamento e outra para a expedição
+
+SaveGame.nb from %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy. Health, every ability and the keys you carry in all three slots. Close the game first.
+= SaveGame.nb de %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy. Vida, todas as habilidades e as chaves que você carrega nos três espaços. Feche o jogo primeiro.
+
+Game screen: health, every ability and the keys you carry in all three slots
+= Tela do jogo: vida, todas as habilidades e as chaves que você carrega nos três espaços
+
+Heroes at camp
+= Heróis no acampamento
+
+Heroes in the run
+= Heróis na expedição
+
+Shoulder bash
+= Investida com o ombro
+
+Down stab
+= Estocada para baixo
+
+Dash stab
+= Estocada em corrida
+
+Floppyboard
+= Floppyboard
+
+Yellow aura
+= Aura amarela
+
+Blue aura
+= Aura azul
+
+Red aura
+= Aura vermelha
+
+Yellow wildfire
+= Fogo selvagem amarelo
+
+Blue wildfire
+= Fogo selvagem azul
+
+Red wildfire
+= Fogo selvagem vermelho
+
+Quantic Meditator
+= Meditador quântico
+
+Baba
+= Baba
+
+Shape-shifting
+= Mudança de forma
+
+Capital
+= Capital
+
+King's palace
+= Palácio do rei
+
+Worm bar
+= Bar da minhoca
+
+Servohorse
+= Servocavalo
+
+Lighthouse man
+= Homem do farol
+
+Onsen guru
+= Guru do onsen
+
+Onsen ancients
+= Anciões do onsen
+
+Onsen taiko
+= Taiko do onsen
+
+Capital balcony
+= Varanda da capital
+
+Fishkoi
+= Fishkoi
+
+Train stop
+= Parada de trem
+
+Main hall
+= Salão principal
+
+Studio
+= Estúdio
+
+Bar
+= Bar
+
+Abilities (slot 1)
+= Habilidades (espaço 1)
+
+Keys (slot 1)
+= Chaves (espaço 1)
+
+Abilities (slot 2)
+= Habilidades (espaço 2)
+
+Keys (slot 2)
+= Chaves (espaço 2)
+
+Abilities (slot 3)
+= Habilidades (espaço 3)
+
+Keys (slot 3)
+= Chaves (espaço 3)

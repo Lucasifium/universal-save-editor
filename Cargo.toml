@@ -53,8 +53,8 @@ zstd = "0.13"
 lz4_flex = "0.11"
 twox-hash = { version = "2.1", default-features = false, features = ["xxhash3_64"] }
 lzma-rs = "0.3"
-# The faster decoder for the raw LZMA streams of Total War saves (lzma-rs still writes them, so saves keep their exact bytes).
-lzma-rust2 = { version = "0.25", default-features = false, features = ["std"] }
+# The faster decoder for the raw LZMA streams of Total War saves (lzma-rs still writes them, so saves keep their exact bytes), and the packer for Disgaea 6.
+lzma-rust2 = { version = "0.25", default-features = false, features = ["std", "encoder"] }
 # Pure-Rust bzip2 (also builds for the browser version).
 bzip2 = "0.6"
 # Encrypted saves (Easy Save 3, Godot).

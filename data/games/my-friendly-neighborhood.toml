@@ -1,0 +1,36 @@
+name = "My Friendly Neighborhood"
+tab = "Player"
+accent = [200, 120, 60]
+kind = "My Friendly Neighborhood save"
+markers = []
+subtitle = '''intData.txt, stringData.txt or permData.txt from %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood. Health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData). Close the game first.'''
+tiles = [["Health", "/Player/Health"], ["Loaded ammo", "/Player/Loaded ammo"], ["Cheat tapes", "/Unlocks/Cheat tapes"]]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Loaded ammo", "/Player/Loaded ammo"],
+    ["Loaded shotgun ammo", "/Player/Loaded shotgun ammo"],
+    ["Grenades", "/Player/Grenades"],
+]
+
+[[sections]]
+title = "Maps"
+rows = [["Studio map", "/Maps/Studio map"], ["Exterior map", "/Maps/Exterior map"], ["Basement map", "/Maps/Basement map"]]
+
+[[sections]]
+title = "Unlocks"
+rows = [
+    ["Cheat tapes", "/Unlocks/Cheat tapes"],
+    ["Mega wrench", "/Unlocks/Mega wrench"],
+    ["Chipmunk voices", "/Unlocks/Chipmunk voices"],
+    ["Recording mode", "/Unlocks/Recording mode"],
+    ["Speedrun mode", "/Unlocks/Speedrun mode"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = ["/Item"]
+cols = [["Amount", "/Amount"]]
