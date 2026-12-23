@@ -17,6 +17,7 @@ use serde_json::Value;
 use std::io::{Cursor, Read, Write};
 use std::sync::Arc;
 
+const HERO_ENTRY: &str = r"entity_data\ent.xml";
 const MAX_LAYERS: usize = 10;
 const BOM: &[u8] = &[0xEF, 0xBB, 0xBF];
 
@@ -443,6 +444,10 @@ pub enum Layer {
     Dci { header: Arc<Vec<u8>> },
     /// A Dreamcast VMS file: its header CRC (at `off`) shows as zeros and is written on save.
     Vms { off: usize },
+    /// A GBA or GameCube save exported by a cheat cartridge or a card tool.
+    Cart { kind: fmt::cartsave::Kind, original: Arc<Vec<u8>> },
+    /// One game on a Nintendo 64 Controller Pak that holds several.
+    Pak { image: Arc<Vec<u8>>, game: fmt::mpk::Game },
     /// A single PS1/PS2 save exported by a cheat device or PC tool; `name` is the file open.
     PsSave { kind: fmt::pssave::Kind, original: Arc<Vec<u8>>, name: String },
     /// A single Sega Saturn save exported by a PC or flash-cart tool.
@@ -698,6 +703,8 @@ impl Layer {
             Layer::PsSave { kind, name, .. } => format!("{} ({name})", kind.label()),
             Layer::Apollo { id, .. } => format!("Console save unpacked by its patch file ({id})"),
             Layer::Dci { .. } => "Dreamcast save (.dci, Nexus)".into(),
+            Layer::Cart { kind, .. } => kind.label().into(),
+            Layer::Pak { game, .. } => format!("Nintendo 64 Controller Pak ({})", game.name),
             Layer::Vms { .. } => "Dreamcast VMU file (CRC kept right)".into(),
             Layer::Saturn { kind, name, .. } => format!("{} ({name})", kind.label()),
             Layer::SaturnImage { kind, save, .. } => format!("{} ({})", kind.label(), save.name),
@@ -1227,6 +1234,8 @@ fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         Some(n) => n.clone(),
         // Pillars of Eternity II has hundreds of maps beside the party's entry.
         None if names.iter().any(|n| n == fmt::pillars2::ENTRY) && names.iter().any(|n| n == "gameglobalobjects.lvl") => fmt::pillars2::ENTRY.to_string(),
+        // Hard to Be a God has the hero among hundreds of entries about the map.
+        None if names.iter().any(|n| n.ends_with(HERO_ENTRY)) => names.iter().find(|n| n.ends_with(HERO_ENTRY)).cloned()?,
         // Star Wars: Zero Company keeps the campaign in one entry among several Unreal ones.
         None if names.iter().any(|n| n == fmt::zero_company::ENTRY) && fmt::zero_company::BESIDE.iter().all(|b| names.iter().any(|n| n == b)) => fmt::zero_company::ENTRY.to_string(),
         // The Fall: the party is in the area it stands in, and the other areas can be as big.
@@ -1807,6 +1816,8 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::SaturnImage { image, save, .. } => fmt::saturn::write(image, save, &data)?,
         Layer::PsSave { kind, original, name } => fmt::pssave::save(*kind, original, name, &data)?,
         Layer::Dci { header } => fmt::dreamcast::dci_close(header, &data)?,
+        Layer::Cart { kind, original } => fmt::cartsave::close(*kind, original, &data)?,
+        Layer::Pak { image, game } => fmt::mpk::put_game(image, game, &data)?,
         Layer::Vms { off } => fmt::dreamcast::vms_close(&data, *off)?,
         Layer::Apollo { id, file, var, original } => crate::apollo::console::close(id, file, var, original, &data)?,
         Layer::Ps1Card { image, offset, blocks } => {
@@ -2014,6 +2025,30 @@ impl<'a> JsonOnce<'a> {
     fn into_parsed(self) -> Option<Option<Value>> {
         self.value.into_inner()
     }
+}
+
+/// Whether the editor has a screen for this save on its own.
+fn has_screen(save: &[u8]) -> bool {
+    thread_local!(static LOOKING: std::cell::Cell<bool> = const { std::cell::Cell::new(false) });
+    // A container inside the save doesn't look into its own saves again: files nested many
+    // times over would take twice as long at every level.
+    if LOOKING.replace(true) {
+        return false;
+    }
+    let found = match &decode_with(save, &Options::default()).content {
+        Content::Tree(t) => crate::game_ui::detect(&t.kind_name, &t.view).is_some(),
+        _ => false,
+    };
+    LOOKING.set(false);
+    found
+}
+
+/// Of the saves in one container, the first with a screen of its own, else the first.
+fn first_known<T>(saves: &[T], read: impl Fn(&T) -> Vec<u8>) -> Option<&T> {
+    if saves.len() < 2 {
+        return saves.first();
+    }
+    saves.iter().find(|s| has_screen(&read(s))).or(saves.first())
 }
 
 fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)> {
@@ -2355,13 +2390,30 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         let inner = fmt::saturn::read(data, &s);
         return Some((Layer::SaturnImage { kind, image: Arc::new(data.to_vec()), save: s }, inner));
     }
+    if let Some((kind, inner)) = fmt::cartsave::open(data) {
+        ctx.hint = Some(crate::i18n::trf("{0}: the save's own file is open. It is packed back the same way on save; each game checks its own data its own way, so test the edit in the emulator.", &[&kind.label()]));
+        let inner = fmt::cartsave::sizes(kind, &inner).into_iter().find(|s| has_screen(s)).unwrap_or(inner);
+        return Some((Layer::Cart { kind, original: Arc::new(data.to_vec()) }, inner));
+    }
+    let games = fmt::mpk::games(data);
+    if !games.is_empty() {
+        let named = ctx.opts.zip_entry.as_ref().and_then(|n| games.iter().find(|g| &g.name == n));
+        let g = named.or_else(|| first_known(&games, |g| fmt::mpk::game(data, g).unwrap_or_default())).unwrap_or(&games[0]).clone();
+        ctx.zip_entries = games.iter().map(|g| g.name.clone()).collect();
+        ctx.hint = Some(crate::i18n::trf("{0}: one save is open; Tools › Open another file in this archive lists the others. Its bytes are written back where they came from, so the save keeps its size. Each game checks its own data its own way, so use the value search and test the edit in the emulator.", &[&"Nintendo 64 Controller Pak"]));
+        let inner = fmt::mpk::game(data, &g)?;
+        return Some((Layer::Pak { image: Arc::new(data.to_vec()), game: g }, inner));
+    }
     if let Some((kind, files)) = fmt::pssave::open(data, &ctx.opts.ext) {
         let pick = |f: &&fmt::pssave::Entry| {
             let n = f.name.rsplit('/').next().unwrap_or("").to_ascii_lowercase();
             n != "icon.sys" && !n.ends_with(".ico") && !n.ends_with(".icn")
         };
-        // The biggest file that isn't the icon or its description is usually the game's data.
-        let f = ctx.opts.zip_entry.as_ref().and_then(|n| files.iter().find(|f| &f.name == n)).or_else(|| files.iter().filter(pick).max_by_key(|f| f.data.len())).unwrap_or(&files[0]).clone();
+        // The biggest file that isn't the icon or its description is usually the game's data,
+        // unless a smaller one is what the game's screen reads.
+        let mut order: Vec<_> = files.iter().filter(pick).collect();
+        order.sort_by_key(|f| std::cmp::Reverse(f.data.len()));
+        let f = ctx.opts.zip_entry.as_ref().and_then(|n| files.iter().find(|f| &f.name == n)).or_else(|| first_known(&order, |f| f.data.clone()).copied()).unwrap_or(&files[0]).clone();
         if files.len() > 1 {
             ctx.zip_entries = files.iter().map(|f| f.name.clone()).collect();
         }
@@ -2381,12 +2433,16 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             ctx.hint = Some(tx("This PlayStation 2 memory card holds no saves the editor can read.").into());
             return None;
         }
-        // Default to the first file that isn't the folder's icon or its description.
+        // Default to the first file with a screen, else the first that isn't the folder's icon or
+        // its description.
         let pick = |f: &&fmt::memcard::Ps2File| {
             let n = f.name.rsplit('/').next().unwrap_or("").to_ascii_lowercase();
             n != "icon.sys" && !n.ends_with(".ico") && !n.ends_with(".icn")
         };
-        let f = ctx.opts.zip_entry.as_ref().and_then(|n| files.iter().find(|f| &f.name == n)).or_else(|| files.iter().find(pick)).unwrap_or(&files[0]).clone();
+        let f = ctx.opts.zip_entry.as_ref().and_then(|n| files.iter().find(|f| &f.name == n)).or_else(|| {
+            let order: Vec<_> = files.iter().filter(pick).collect();
+            first_known(&order, |f| card.read_file(data, f).unwrap_or_default()).copied()
+        }).unwrap_or(&files[0]).clone();
         ctx.zip_entries = files.iter().map(|f| f.name.clone()).collect();
         ctx.hint = Some(tx("PlayStation 2 memory card: Tools › Open another file in this archive lists every file in every save folder. The card's ECC is written again on save; each game checks its own data its own way, so test the edit in the emulator.").into());
         let bytes = card.read_file(data, &f)?;
@@ -2398,9 +2454,10 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             ctx.hint = Some(tx("This PlayStation memory card is empty.").into());
             return None;
         }
-        let s = ctx.opts.zip_entry.as_ref().and_then(|n| saves.iter().find(|s| &s.name == n)).unwrap_or(&saves[0]).clone();
+        let named = ctx.opts.zip_entry.as_ref().and_then(|n| saves.iter().find(|s| &s.name == n));
+        let s = named.or_else(|| first_known(&saves, |s| fmt::memcard::ps1_read(&data[offset..], s))).unwrap_or(&saves[0]).clone();
         ctx.zip_entries = saves.iter().map(|s| s.name.clone()).collect();
-        ctx.hint = Some(tx("PlayStation memory card: the first save is open; Tools › Open another file in this archive lists the others. Each game checks its own data its own way, so use the value search and test the edit in the emulator.").into());
+        ctx.hint = Some(crate::i18n::trf("{0}: one save is open; Tools › Open another file in this archive lists the others. Its bytes are written back where they came from, so the save keeps its size. Each game checks its own data its own way, so use the value search and test the edit in the emulator.", &[&"PlayStation memory card"]));
         let save = fmt::memcard::ps1_read(&data[offset..], &s);
         return Some((Layer::Ps1Card { image: Arc::new(data.to_vec()), offset, blocks: s.blocks }, save));
     }

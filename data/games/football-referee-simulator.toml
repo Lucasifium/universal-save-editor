@@ -1,0 +1,26 @@
+name = "Football Referee Simulator"
+tab = "Referee"
+accent = [70, 150, 90]
+kind = ".NET BinaryFormatter (GameData)"
+markers = ["/Statistics/WrongDecisions", "/Player/JudgeKind"]
+subtitle = '''save_<n>_0 (one file per slot) from %USERPROFILE%\AppData\LocalLow\VladimirPlyashkun\Football Referee Simulator. Money, level, points, followers, and what you own from the shop. Close the game first.'''
+tiles = [
+    ["Money", "/Statistics/Money"],
+    ["Level", "/Player/Level"],
+    ["Matches", "/Statistics/TotalGames"],
+]
+
+[[sections]]
+title = "Referee"
+rows = [
+    ["Name", "/Player/Name"],
+    ["Level", "/Player/Level"],
+    ["Points", "/Player/Points"],
+    ["Money", "/Statistics/Money"],
+    ["Followers", "/Statistics/SocialNetworkSubscribers"],
+]
+
+[[tables]]
+title = "Shop"
+path = "/Shop"
+cols = [["Bought", "/IsBought"], ["Price", "/Cost"]]

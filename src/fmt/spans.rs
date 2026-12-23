@@ -16,8 +16,15 @@ pub enum Kind {
     Truth,
     /// A whole number between two limits.
     Number(i64, i64),
+    /// The same, written with a point behind it (`600.`). A fraction is dropped only when the
+    /// value is changed.
+    Dotted(i64, i64),
     /// A number with a decimal point, between two limits.
     Real(f64, f64),
+    /// The same with six digits behind the point, shown as a whole number when it is one.
+    Six(f64, f64),
+    /// The same with the digits it needs, at least one (`437.0`).
+    Point(f64, f64),
     /// One of these words.
     Word(&'static [&'static str]),
 }
@@ -47,7 +54,10 @@ impl Backend for Spans {
                 (Kind::Tick, Value::Bool(b)) => u8::from(*b).to_string(),
                 (Kind::Truth, Value::Bool(b)) => b.to_string(),
                 (_, Value::String(s)) => s.clone(),
+                (Kind::Dotted(..), v) => format!("{}.", v.as_i64().ok_or("expected a whole number")?),
                 (Kind::Real(..), v) => Value::from(v.as_f64().ok_or("expected a number")?).to_string(),
+                (Kind::Six(..), v) => format!("{:.6}", v.as_f64().ok_or("expected a number")?),
+                (Kind::Point(..), v) => format!("{:?}", v.as_f64().ok_or("expected a number")?),
                 (_, v) => v.as_i64().ok_or("expected a whole number")?.to_string(),
             };
             todo.extend(span.at.iter().map(|r| (r.clone(), text.clone(), &span.lengths)));
@@ -70,11 +80,13 @@ impl Backend for Spans {
         match self.spans[leaf].kind {
             Kind::Tick | Kind::Truth if v.is_boolean() => Ok(()),
             Kind::Tick | Kind::Truth => Err("must be true or false".into()),
-            Kind::Number(least, most) => match v.as_i64() {
+            Kind::Number(least, most) | Kind::Dotted(least, most) => match v.as_i64() {
                 Some(n) if (least..=most).contains(&n) => Ok(()),
                 _ => Err(format!("must be a whole number between {least} and {most}")),
             },
-            Kind::Real(least, most) => match v.as_f64() {
+            Kind::Real(least, most) | Kind::Six(least, most) | Kind::Point(least, most) => match v.as_f64() {
+                // Written out, a number this small would need an exponent.
+                Some(n) if n != 0.0 && n.abs() < 1e-5 => Err("too close to zero".into()),
                 Some(n) if (least..=most).contains(&n) => Ok(()),
                 _ => Err(format!("must be a number between {least} and {most}")),
             },
@@ -108,7 +120,16 @@ pub fn read(text: &[u8], kind: Kind) -> Option<Value> {
         Kind::Tick => matches!(s, "0" | "1").then(|| (s == "1").into()),
         Kind::Truth => matches!(s, "true" | "false").then(|| (s == "true").into()),
         Kind::Number(..) => s.parse::<i64>().ok().filter(|n| n.to_string() == s).map(Value::from),
+        Kind::Dotted(..) => {
+            let digits = !s.is_empty() && s.bytes().all(|b| b.is_ascii_digit() || b == b'.');
+            digits.then(|| s.split_once('.')?.0.parse::<i64>().ok().map(Value::from)).flatten()
+        }
         Kind::Real(..) => s.parse::<f64>().ok().map(Value::from).filter(|n| n.to_string() == s),
+        Kind::Six(..) | Kind::Point(..) => {
+            let write = |n: f64| if matches!(kind, Kind::Six(..)) { format!("{n:.6}") } else { format!("{n:?}") };
+            let n = s.parse::<f64>().ok().filter(|n| write(*n) == s)?;
+            Some(if n.fract() == 0.0 && n.abs() < 1e15 { Value::from(n as i64) } else { n.into() })
+        }
         Kind::Word(all) => all.contains(&s).then(|| s.into()),
     }
 }

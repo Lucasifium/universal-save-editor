@@ -6,6 +6,10 @@
 //! block 17 the statistics. The player's ped sits in block 1: health and armor as floats at 122 and
 //! 126 bytes in (counted from the block's inner size field), then one 24-byte record per weapon slot (type, state, rounds in the clip, total rounds,
 //! timer, padding). The offsets were checked against public saves of both games.
+//!
+//! The PlayStation 2 saves have the same frame and sum around a few larger blocks, each holding
+//! several of the PC's (padded, and followed by leftovers of memory). Player info and statistics
+//! read the same; weapon records are 20 bytes in GTA III, with health and armor 172 bytes before.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -27,6 +31,8 @@ struct Layout {
     weapons_at: usize,
     /// Weapon slots that can be edited, each with the weapons that fit it (type, name).
     slots: &'static [(usize, &'static str, &'static [(u64, &'static str)])],
+    /// On PlayStation 2: the sizes of the player info and the statistics.
+    ps2: (usize, usize),
     /// (label, offset, float, maximum)
     fields: &'static [(&'static str, usize, bool, i64)],
 }
@@ -44,6 +50,7 @@ const GTA3: Layout = Layout {
         (1, "Baseball bat", &[(1, "Baseball bat")]), (2, "Pistol", &[(2, "Pistol")]), (3, "Uzi", &[(3, "Uzi")]), (4, "Shotgun", &[(4, "Shotgun")]), (5, "AK-47", &[(5, "AK-47")]), (6, "M16", &[(6, "M16")]),
         (7, "Sniper rifle", &[(7, "Sniper rifle")]), (8, "Rocket launcher", &[(8, "Rocket launcher")]), (9, "Flamethrower", &[(9, "Flamethrower")]), (10, "Molotov cocktail", &[(10, "Molotov cocktail")]), (11, "Grenade", &[(11, "Grenade")]),
     ],
+    ps2: (0x114, 0x1A4),
     fields: &[
         ("Progress made", 112, false, 154),
         ("Total progress in the game", 116, false, 154),
@@ -80,6 +87,7 @@ const VC: Layout = Layout {
         (7, "Heavy weapon", &[(30, "Rocket launcher"), (31, "Flamethrower"), (32, "M60"), (33, "Minigun")]),
         (8, "Sniper rifle", &[(28, "Sniper rifle"), (29, "Laser sniper")]),
     ],
+    ps2: (0x16C, 0x24F),
     fields: &[
         ("Progress made", 120, true, 154),
         ("Total progress in the game", 124, true, 154),
@@ -118,36 +126,89 @@ fn blocks(d: &[u8], count: usize) -> Option<Vec<usize>> {
     (at == end && v.len() >= count && v.len() <= count + 4).then_some(v)
 }
 
-fn layout(d: &[u8]) -> Option<(&'static Layout, Vec<usize>)> {
-    [&GTA3, &VC].into_iter().find_map(|l| {
-        let b = blocks(d, l.blocks)?;
-        (u32_at(d, b[l.player]) == l.player_size && u32_at(d, b[l.stats]) == l.stats_size && u32_at(d, b[l.player] + 4) == l.player_size - 4).then_some((l, b))
-    })
+/// Where everything of one save is.
+struct Places {
+    l: &'static Layout,
+    player: usize,
+    stats: usize,
+    /// The first weapon record and the size of one.
+    weapons: Option<(usize, usize)>,
+    /// Health, with the armor after it.
+    health: Option<usize>,
+}
+
+fn places(d: &[u8]) -> Option<Places> {
+    [&GTA3, &VC].into_iter().find_map(|l| pc(d, l).or_else(|| ps2(d, l)))
+}
+
+fn pc(d: &[u8], l: &'static Layout) -> Option<Places> {
+    let b = blocks(d, l.blocks)?;
+    if u32_at(d, b[l.player]) != l.player_size || u32_at(d, b[l.stats]) != l.stats_size || u32_at(d, b[l.player] + 4) != l.player_size - 4 {
+        return None;
+    }
+    // The ped block: only when it is the size every public save has and every weapon record holds a weapon of its slot.
+    let ped = b[1] + 4;
+    let fits = u32_at(d, b[1]) == l.ped_size && weapons_fit(d, ped + l.weapons_at, 24, l) && d.len() >= ped + 130;
+    Some(Places { l, player: b[l.player] + 8, stats: b[l.stats] + 8, weapons: fits.then_some((ped + l.weapons_at, 24)), health: fits.then_some(ped + 122) })
+}
+
+fn ps2(d: &[u8], l: &'static Layout) -> Option<Places> {
+    let b = blocks(d, 6).filter(|b| b.len() < 12)?;
+    let (player, stats) = b.iter().find_map(|&at| {
+        let end = at + 4 + u32_at(d, at);
+        let mut p = at + 4;
+        while p + 4 <= end {
+            let n = u32_at(d, p);
+            if n == 0 || n > end - p - 4 {
+                return None;
+            }
+            let next = p + 4 + n;
+            if (n, u32_at(d, next)) == l.ps2 && next + 4 + l.ps2.1 <= end {
+                return Some((p + 4, next + 4));
+            }
+            p = next;
+        }
+        None
+    })?;
+    let (weapons, health) = if l.blocks == VC.blocks {
+        let at = b[1] + 4 + 1070;
+        (weapons_fit(d, at, 24, l).then_some((at, 24)), None)
+    } else {
+        let sane = |at: usize| f32::from_le_bytes(d[at..at + 4].try_into().unwrap());
+        // The player follows the scripts, whose size changes with the story.
+        let found = (172..b[1].saturating_sub(240)).find(|&q| {
+            u32_at(d, q) == 0
+                && (1..12).all(|k| u32_at(d, q + 20 * k + 4) < 5)
+                && (1..12).any(|k| u32_at(d, q + 20 * k) == k)
+                && weapons_fit(d, q, 20, l)
+                && (1.0..=200.0).contains(&sane(q - 172))
+                && (0.0..=200.0).contains(&sane(q - 168))
+        });
+        (found.map(|q| (q, 20)), found.map(|q| q - 172))
+    };
+    Some(Places { l, player, stats, weapons, health })
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    layout(d).is_some()
+    places(d).is_some()
 }
 
-fn fix_sum(d: &mut Vec<u8>) {
+pub(super) fn fix_sum(d: &mut Vec<u8>) {
     let n = d.len() - 4;
     let sum = d[..n].iter().fold(0u32, |a, &b| a.wrapping_add(u32::from(b)));
     d[n..].copy_from_slice(&sum.to_le_bytes());
 }
 
-/// Whether the weapon records of the ped block in `d` (starting `ped` bytes in) all hold a weapon that
-/// belongs to their slot, or nothing.
-fn weapons_fit(d: &[u8], ped: usize, l: &Layout) -> bool {
+/// Whether the weapon records from `at` all hold a weapon that belongs to their slot, or nothing.
+fn weapons_fit(d: &[u8], at: usize, size: usize, l: &Layout) -> bool {
     l.slots.iter().all(|&(slot, _, weapons)| {
-        let at = ped + l.weapons_at + 24 * slot;
+        let at = at + size * slot;
         d.get(at..at + 16).is_some() && (u32_at(d, at) == 0 || weapons.iter().any(|&(id, _)| id as usize == u32_at(d, at)))
-    }) && (122..130).all(|o| d.get(ped + o).is_some())
+    })
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (l, bl) = layout(d).ok_or("not a GTA III or Vice City save")?;
-    let p = bl[l.player] + 8;
-    let s = bl[l.stats] + 8;
+    let Places { l, player: p, stats: s, weapons, health } = places(d).ok_or("not a GTA III or Vice City save")?;
     let mut b = Builder::new(d);
     let g = "Player";
     b.ranged(&[g, "Money"], p, Kind::I32, -99_999_999, 99_999_999);
@@ -158,13 +219,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let kind = if float { Kind::F32Int } else { Kind::I32 };
         b.ranged(&["Statistics", label], s + off, kind, 0, max);
     }
-    // The ped block: only when it is the size every public save has and every weapon record holds a weapon of its slot.
-    let ped = bl[1] + 4;
-    if u32_at(d, bl[1]) == l.ped_size && weapons_fit(d, ped, l) {
-        b.ranged(&[g, "Health"], ped + 122, Kind::F32Int, 1, 100);
-        b.ranged(&[g, "Armor"], ped + 126, Kind::F32Int, 0, 100);
+    if let Some(at) = health {
+        b.ranged(&[g, "Health"], at, Kind::F32Int, 1, 100);
+        b.ranged(&[g, "Armor"], at + 4, Kind::F32Int, 0, 100);
+    }
+    if let Some((first, size)) = weapons {
         for &(slot, label, weapons) in l.slots {
-            let at = ped + l.weapons_at + 24 * slot;
+            let at = first + size * slot;
             let mut options = vec![("None".to_string(), 0u64)];
             options.extend(weapons.iter().map(|&(id, n)| (n.to_string(), id)));
             b.pick(&["Weapons", label, "Weapon"], at, Kind::U32, &options);
@@ -281,6 +342,42 @@ mod tests {
         fix_sum(&mut d);
         let doc = parse(&d).unwrap();
         assert!(doc.view.pointer("/Weapons").is_none() && doc.view.pointer("/Player/Health").is_none());
+    }
+
+    #[test]
+    fn playstation_2_saves() {
+        for l in [&GTA3, &VC] {
+            let ped = if l.blocks == VC.blocks { 1 } else { 0 };
+            let mut d = Vec::new();
+            for i in 0..8 {
+                let mut body = vec![0u8; 2000];
+                if i == 3 {
+                    body = [(12, 7u8), (l.ps2.0, 0), (l.ps2.1, 0)].into_iter().flat_map(|(n, b)| [(n as u32).to_le_bytes().to_vec(), vec![b; n]].concat()).collect();
+                    body.extend([0; 40]);
+                }
+                if i == ped {
+                    let (at, size) = if ped == 1 { (1070, 24) } else { (1001, 20) };
+                    let (slot, _, weapons) = l.slots[1];
+                    body[at + slot * size..][..4].copy_from_slice(&(weapons[0].0 as u32).to_le_bytes());
+                    body[at + slot * size + 12] = 40;
+                    body[at - 172..][..4].copy_from_slice(&100f32.to_le_bytes());
+                }
+                d.extend((body.len() as u32).to_le_bytes());
+                d.extend(body);
+            }
+            d.extend([0; 4]);
+            fix_sum(&mut d);
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            assert_eq!(doc.view.pointer("/Player/Health").is_some(), ped == 0);
+            let ammo = format!("/Weapons/{}/Ammo", l.slots[1].1);
+            assert_eq!(doc.view.pointer(&ammo), Some(&Value::from(40)));
+            doc.set(&ammo, Value::from(500)).unwrap();
+            doc.set("/Player/Money", Value::from(1234)).unwrap();
+            let out = doc.to_bytes().unwrap();
+            assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 2 + 2 + 2);
+            assert_eq!(parse(&out).unwrap().view.pointer("/Player/Money"), Some(&Value::from(1234)));
+        }
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.

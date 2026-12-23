@@ -1,0 +1,454 @@
+@progressions|0=-|1=Game Cleared
+@booleanCleared|0=-|1=Cleared
+@locations|0=The Great Wall|1=Venice|2=Bartoli's Hideout|3=Opera House|4=Offshore Rig|5=Diving Area|6=40 Fathoms|7=Wreck of the Maria Doria|8=Living Quarters|9=The Deck|10=Tibetan Foothills|11=Barkhang Monastery|12=Catacombs of the Talion|13=Ice Palace|14=Temple of Xian|15=Floating Islands|16=The Dragon's Lair|17=Home Sweet Home
+General>Progression|640|u8|@progressions
+General>Unlocked Locations>The Great Wall|240|b0
+General>Unlocked Locations>Venice|26c|b0
+General>Unlocked Locations>Bartoli's Hideout|298|b0
+General>Unlocked Locations>Opera House|2c4|b0
+General>Unlocked Locations>Offshore Rig|2f0|b0
+General>Unlocked Locations>Diving Area|31c|b0
+General>Unlocked Locations>40 Fathoms|348|b0
+General>Unlocked Locations>Wreck of the Maria Doria|374|b0
+General>Unlocked Locations>Living Quarters|3a0|b0
+General>Unlocked Locations>The Deck|3cc|b0
+General>Unlocked Locations>Tibetan Foothills|3f8|b0
+General>Unlocked Locations>Barkhang Monastery|424|b0
+General>Unlocked Locations>Catacombs of the Talion|450|b0
+General>Unlocked Locations>Ice Palace|47c|b0
+General>Unlocked Locations>Temple of Xian|4a8|b0
+General>Unlocked Locations>Floating Islands|4d4|b0
+General>Unlocked Locations>The Dragon's Lair|500|b0
+General>Unlocked Locations>Home Sweet Home|52c|b0
+Statistics>The Great Wall>Progression|26c|u8:0:1|@booleanCleared
+Statistics>The Great Wall>Kills|254|u16|0..65535
+Statistics>The Great Wall>Ammo Used|248|i32|0..2147483647
+Statistics>The Great Wall>Hits|24c|i32|0..2147483647
+Secrets>The Great Wall>Gold Dragon|256|b0
+Secrets>The Great Wall>Jade Dragon|256|b1
+Secrets>The Great Wall>Stone Dragon|256|b2
+Weapons>The Great Wall>Pistols|26c|b1
+Weapons>The Great Wall>Automatic Pistols|26c|b2
+Weapons>The Great Wall>Uzis|26c|b3
+Weapons>The Great Wall>Shotgun|26c|b4
+Weapons>The Great Wall>M16|26c|b5
+Weapons>The Great Wall>Grenade Launcher|26c|b6
+Weapons>The Great Wall>Harpoon Gun|26c|b7
+Ammo>The Great Wall>Pistols|258|u16|0..65535
+Ammo>The Great Wall>Automatic Pistols|25a|u16|0..65535
+Ammo>The Great Wall>Uzi|25c|u16|0..65535
+Ammo>The Great Wall>Shotgun|25e|u16|0..65535
+Ammo>The Great Wall>M16|260|u16|0..65535
+Ammo>The Great Wall>Grenades|262|u16|0..65535
+Ammo>The Great Wall>Harpoons|264|u16|0..65535
+Supplies>The Great Wall>Small Medi Pack|266|u8|0..255
+Supplies>The Great Wall>Large Medi Pack|267|u8|0..255
+Supplies>The Great Wall>Flare|269|u8|0..255
+Statistics>Venice>Progression|298|u8:0:1|@booleanCleared
+Statistics>Venice>Kills|280|u16|0..65535
+Statistics>Venice>Ammo Used|274|i32|0..2147483647
+Statistics>Venice>Hits|278|i32|0..2147483647
+Secrets>Venice>Gold Dragon|282|b0
+Secrets>Venice>Jade Dragon|282|b1
+Secrets>Venice>Stone Dragon|282|b2
+Weapons>Venice>Pistols|298|b1
+Weapons>Venice>Automatic Pistols|298|b2
+Weapons>Venice>Uzis|298|b3
+Weapons>Venice>Shotgun|298|b4
+Weapons>Venice>M16|298|b5
+Weapons>Venice>Grenade Launcher|298|b6
+Weapons>Venice>Harpoon Gun|298|b7
+Ammo>Venice>Pistols|284|u16|0..65535
+Ammo>Venice>Automatic Pistols|286|u16|0..65535
+Ammo>Venice>Uzi|288|u16|0..65535
+Ammo>Venice>Shotgun|28a|u16|0..65535
+Ammo>Venice>M16|28c|u16|0..65535
+Ammo>Venice>Grenades|28e|u16|0..65535
+Ammo>Venice>Harpoons|290|u16|0..65535
+Supplies>Venice>Small Medi Pack|292|u8|0..255
+Supplies>Venice>Large Medi Pack|293|u8|0..255
+Supplies>Venice>Flare|295|u8|0..255
+Statistics>Bartoli's Hideout>Progression|2c4|u8:0:1|@booleanCleared
+Statistics>Bartoli's Hideout>Kills|2ac|u16|0..65535
+Statistics>Bartoli's Hideout>Ammo Used|2a0|i32|0..2147483647
+Statistics>Bartoli's Hideout>Hits|2a4|i32|0..2147483647
+Secrets>Bartoli's Hideout>Gold Dragon|2ae|b0
+Secrets>Bartoli's Hideout>Jade Dragon|2ae|b1
+Secrets>Bartoli's Hideout>Stone Dragon|2ae|b2
+Weapons>Bartoli's Hideout>Pistols|2c4|b1
+Weapons>Bartoli's Hideout>Automatic Pistols|2c4|b2
+Weapons>Bartoli's Hideout>Uzis|2c4|b3
+Weapons>Bartoli's Hideout>Shotgun|2c4|b4
+Weapons>Bartoli's Hideout>M16|2c4|b5
+Weapons>Bartoli's Hideout>Grenade Launcher|2c4|b6
+Weapons>Bartoli's Hideout>Harpoon Gun|2c4|b7
+Ammo>Bartoli's Hideout>Pistols|2b0|u16|0..65535
+Ammo>Bartoli's Hideout>Automatic Pistols|2b2|u16|0..65535
+Ammo>Bartoli's Hideout>Uzi|2b4|u16|0..65535
+Ammo>Bartoli's Hideout>Shotgun|2b6|u16|0..65535
+Ammo>Bartoli's Hideout>M16|2b8|u16|0..65535
+Ammo>Bartoli's Hideout>Grenades|2ba|u16|0..65535
+Ammo>Bartoli's Hideout>Harpoons|2bc|u16|0..65535
+Supplies>Bartoli's Hideout>Small Medi Pack|2be|u8|0..255
+Supplies>Bartoli's Hideout>Large Medi Pack|2bf|u8|0..255
+Supplies>Bartoli's Hideout>Flare|2c1|u8|0..255
+Statistics>Opera House>Progression|2f0|u8:0:1|@booleanCleared
+Statistics>Opera House>Kills|2d8|u16|0..65535
+Statistics>Opera House>Ammo Used|2cc|i32|0..2147483647
+Statistics>Opera House>Hits|2d0|i32|0..2147483647
+Secrets>Opera House>Gold Dragon|2da|b0
+Secrets>Opera House>Jade Dragon|2da|b1
+Secrets>Opera House>Stone Dragon|2da|b2
+Weapons>Opera House>Pistols|2f0|b1
+Weapons>Opera House>Automatic Pistols|2f0|b2
+Weapons>Opera House>Uzis|2f0|b3
+Weapons>Opera House>Shotgun|2f0|b4
+Weapons>Opera House>M16|2f0|b5
+Weapons>Opera House>Grenade Launcher|2f0|b6
+Weapons>Opera House>Harpoon Gun|2f0|b7
+Ammo>Opera House>Pistols|2dc|u16|0..65535
+Ammo>Opera House>Automatic Pistols|2de|u16|0..65535
+Ammo>Opera House>Uzi|2e0|u16|0..65535
+Ammo>Opera House>Shotgun|2e2|u16|0..65535
+Ammo>Opera House>M16|2e4|u16|0..65535
+Ammo>Opera House>Grenades|2e6|u16|0..65535
+Ammo>Opera House>Harpoons|2e8|u16|0..65535
+Supplies>Opera House>Small Medi Pack|2ea|u8|0..255
+Supplies>Opera House>Large Medi Pack|2eb|u8|0..255
+Supplies>Opera House>Flare|2ed|u8|0..255
+Statistics>Offshore Rig>Progression|31c|u8:0:1|@booleanCleared
+Statistics>Offshore Rig>Kills|304|u16|0..65535
+Statistics>Offshore Rig>Ammo Used|2f8|i32|0..2147483647
+Statistics>Offshore Rig>Hits|2fc|i32|0..2147483647
+Secrets>Offshore Rig>Gold Dragon|306|b0
+Secrets>Offshore Rig>Jade Dragon|306|b1
+Secrets>Offshore Rig>Stone Dragon|306|b2
+Weapons>Offshore Rig>Pistols|31c|b1
+Weapons>Offshore Rig>Automatic Pistols|31c|b2
+Weapons>Offshore Rig>Uzis|31c|b3
+Weapons>Offshore Rig>Shotgun|31c|b4
+Weapons>Offshore Rig>M16|31c|b5
+Weapons>Offshore Rig>Grenade Launcher|31c|b6
+Weapons>Offshore Rig>Harpoon Gun|31c|b7
+Ammo>Offshore Rig>Pistols|308|u16|0..65535
+Ammo>Offshore Rig>Automatic Pistols|30a|u16|0..65535
+Ammo>Offshore Rig>Uzi|30c|u16|0..65535
+Ammo>Offshore Rig>Shotgun|30e|u16|0..65535
+Ammo>Offshore Rig>M16|310|u16|0..65535
+Ammo>Offshore Rig>Grenades|312|u16|0..65535
+Ammo>Offshore Rig>Harpoons|314|u16|0..65535
+Supplies>Offshore Rig>Small Medi Pack|316|u8|0..255
+Supplies>Offshore Rig>Large Medi Pack|317|u8|0..255
+Supplies>Offshore Rig>Flare|319|u8|0..255
+Statistics>Diving Area>Progression|348|u8:0:1|@booleanCleared
+Statistics>Diving Area>Kills|330|u16|0..65535
+Statistics>Diving Area>Ammo Used|324|i32|0..2147483647
+Statistics>Diving Area>Hits|328|i32|0..2147483647
+Secrets>Diving Area>Gold Dragon|332|b0
+Secrets>Diving Area>Jade Dragon|332|b1
+Secrets>Diving Area>Stone Dragon|332|b2
+Weapons>Diving Area>Pistols|348|b1
+Weapons>Diving Area>Automatic Pistols|348|b2
+Weapons>Diving Area>Uzis|348|b3
+Weapons>Diving Area>Shotgun|348|b4
+Weapons>Diving Area>M16|348|b5
+Weapons>Diving Area>Grenade Launcher|348|b6
+Weapons>Diving Area>Harpoon Gun|348|b7
+Ammo>Diving Area>Pistols|334|u16|0..65535
+Ammo>Diving Area>Automatic Pistols|336|u16|0..65535
+Ammo>Diving Area>Uzi|338|u16|0..65535
+Ammo>Diving Area>Shotgun|33a|u16|0..65535
+Ammo>Diving Area>M16|33c|u16|0..65535
+Ammo>Diving Area>Grenades|33e|u16|0..65535
+Ammo>Diving Area>Harpoons|340|u16|0..65535
+Supplies>Diving Area>Small Medi Pack|342|u8|0..255
+Supplies>Diving Area>Large Medi Pack|343|u8|0..255
+Supplies>Diving Area>Flare|345|u8|0..255
+Statistics>40 Fathoms>Progression|374|u8:0:1|@booleanCleared
+Statistics>40 Fathoms>Kills|35c|u16|0..65535
+Statistics>40 Fathoms>Ammo Used|350|i32|0..2147483647
+Statistics>40 Fathoms>Hits|354|i32|0..2147483647
+Secrets>40 Fathoms>Gold Dragon|35e|b0
+Secrets>40 Fathoms>Jade Dragon|35e|b1
+Secrets>40 Fathoms>Stone Dragon|35e|b2
+Weapons>40 Fathoms>Pistols|374|b1
+Weapons>40 Fathoms>Automatic Pistols|374|b2
+Weapons>40 Fathoms>Uzis|374|b3
+Weapons>40 Fathoms>Shotgun|374|b4
+Weapons>40 Fathoms>M16|374|b5
+Weapons>40 Fathoms>Grenade Launcher|374|b6
+Weapons>40 Fathoms>Harpoon Gun|374|b7
+Ammo>40 Fathoms>Pistols|360|u16|0..65535
+Ammo>40 Fathoms>Automatic Pistols|362|u16|0..65535
+Ammo>40 Fathoms>Uzi|364|u16|0..65535
+Ammo>40 Fathoms>Shotgun|366|u16|0..65535
+Ammo>40 Fathoms>M16|368|u16|0..65535
+Ammo>40 Fathoms>Grenades|36a|u16|0..65535
+Ammo>40 Fathoms>Harpoons|36c|u16|0..65535
+Supplies>40 Fathoms>Small Medi Pack|36e|u8|0..255
+Supplies>40 Fathoms>Large Medi Pack|36f|u8|0..255
+Supplies>40 Fathoms>Flare|371|u8|0..255
+Statistics>Wreck of the Maria Doria>Progression|3a0|u8:0:1|@booleanCleared
+Statistics>Wreck of the Maria Doria>Kills|388|u16|0..65535
+Statistics>Wreck of the Maria Doria>Ammo Used|37c|i32|0..2147483647
+Statistics>Wreck of the Maria Doria>Hits|380|i32|0..2147483647
+Secrets>Wreck of the Maria Doria>Gold Dragon|38a|b0
+Secrets>Wreck of the Maria Doria>Jade Dragon|38a|b1
+Secrets>Wreck of the Maria Doria>Stone Dragon|38a|b2
+Weapons>Wreck of the Maria Doria>Pistols|3a0|b1
+Weapons>Wreck of the Maria Doria>Automatic Pistols|3a0|b2
+Weapons>Wreck of the Maria Doria>Uzis|3a0|b3
+Weapons>Wreck of the Maria Doria>Shotgun|3a0|b4
+Weapons>Wreck of the Maria Doria>M16|3a0|b5
+Weapons>Wreck of the Maria Doria>Grenade Launcher|3a0|b6
+Weapons>Wreck of the Maria Doria>Harpoon Gun|3a0|b7
+Ammo>Wreck of the Maria Doria>Pistols|38c|u16|0..65535
+Ammo>Wreck of the Maria Doria>Automatic Pistols|38e|u16|0..65535
+Ammo>Wreck of the Maria Doria>Uzi|390|u16|0..65535
+Ammo>Wreck of the Maria Doria>Shotgun|392|u16|0..65535
+Ammo>Wreck of the Maria Doria>M16|394|u16|0..65535
+Ammo>Wreck of the Maria Doria>Grenades|396|u16|0..65535
+Ammo>Wreck of the Maria Doria>Harpoons|398|u16|0..65535
+Supplies>Wreck of the Maria Doria>Small Medi Pack|39a|u8|0..255
+Supplies>Wreck of the Maria Doria>Large Medi Pack|39b|u8|0..255
+Supplies>Wreck of the Maria Doria>Flare|39d|u8|0..255
+Statistics>Living Quarters>Progression|3cc|u8:0:1|@booleanCleared
+Statistics>Living Quarters>Kills|3b4|u16|0..65535
+Statistics>Living Quarters>Ammo Used|3a8|i32|0..2147483647
+Statistics>Living Quarters>Hits|3ac|i32|0..2147483647
+Secrets>Living Quarters>Gold Dragon|3b6|b0
+Secrets>Living Quarters>Jade Dragon|3b6|b1
+Secrets>Living Quarters>Stone Dragon|3b6|b2
+Weapons>Living Quarters>Pistols|3cc|b1
+Weapons>Living Quarters>Automatic Pistols|3cc|b2
+Weapons>Living Quarters>Uzis|3cc|b3
+Weapons>Living Quarters>Shotgun|3cc|b4
+Weapons>Living Quarters>M16|3cc|b5
+Weapons>Living Quarters>Grenade Launcher|3cc|b6
+Weapons>Living Quarters>Harpoon Gun|3cc|b7
+Ammo>Living Quarters>Pistols|3b8|u16|0..65535
+Ammo>Living Quarters>Automatic Pistols|3ba|u16|0..65535
+Ammo>Living Quarters>Uzi|3bc|u16|0..65535
+Ammo>Living Quarters>Shotgun|3be|u16|0..65535
+Ammo>Living Quarters>M16|3c0|u16|0..65535
+Ammo>Living Quarters>Grenades|3c2|u16|0..65535
+Ammo>Living Quarters>Harpoons|3c4|u16|0..65535
+Supplies>Living Quarters>Small Medi Pack|3c6|u8|0..255
+Supplies>Living Quarters>Large Medi Pack|3c7|u8|0..255
+Supplies>Living Quarters>Flare|3c9|u8|0..255
+Statistics>The Deck>Progression|3f8|u8:0:1|@booleanCleared
+Statistics>The Deck>Kills|3e0|u16|0..65535
+Statistics>The Deck>Ammo Used|3d4|i32|0..2147483647
+Statistics>The Deck>Hits|3d8|i32|0..2147483647
+Secrets>The Deck>Gold Dragon|3e2|b0
+Secrets>The Deck>Jade Dragon|3e2|b1
+Secrets>The Deck>Stone Dragon|3e2|b2
+Weapons>The Deck>Pistols|3f8|b1
+Weapons>The Deck>Automatic Pistols|3f8|b2
+Weapons>The Deck>Uzis|3f8|b3
+Weapons>The Deck>Shotgun|3f8|b4
+Weapons>The Deck>M16|3f8|b5
+Weapons>The Deck>Grenade Launcher|3f8|b6
+Weapons>The Deck>Harpoon Gun|3f8|b7
+Ammo>The Deck>Pistols|3e4|u16|0..65535
+Ammo>The Deck>Automatic Pistols|3e6|u16|0..65535
+Ammo>The Deck>Uzi|3e8|u16|0..65535
+Ammo>The Deck>Shotgun|3ea|u16|0..65535
+Ammo>The Deck>M16|3ec|u16|0..65535
+Ammo>The Deck>Grenades|3ee|u16|0..65535
+Ammo>The Deck>Harpoons|3f0|u16|0..65535
+Supplies>The Deck>Small Medi Pack|3f2|u8|0..255
+Supplies>The Deck>Large Medi Pack|3f3|u8|0..255
+Supplies>The Deck>Flare|3f5|u8|0..255
+Statistics>Tibetan Foothills>Progression|424|u8:0:1|@booleanCleared
+Statistics>Tibetan Foothills>Kills|40c|u16|0..65535
+Statistics>Tibetan Foothills>Ammo Used|400|i32|0..2147483647
+Statistics>Tibetan Foothills>Hits|404|i32|0..2147483647
+Secrets>Tibetan Foothills>Gold Dragon|40e|b0
+Secrets>Tibetan Foothills>Jade Dragon|40e|b1
+Secrets>Tibetan Foothills>Stone Dragon|40e|b2
+Weapons>Tibetan Foothills>Pistols|424|b1
+Weapons>Tibetan Foothills>Automatic Pistols|424|b2
+Weapons>Tibetan Foothills>Uzis|424|b3
+Weapons>Tibetan Foothills>Shotgun|424|b4
+Weapons>Tibetan Foothills>M16|424|b5
+Weapons>Tibetan Foothills>Grenade Launcher|424|b6
+Weapons>Tibetan Foothills>Harpoon Gun|424|b7
+Ammo>Tibetan Foothills>Pistols|410|u16|0..65535
+Ammo>Tibetan Foothills>Automatic Pistols|412|u16|0..65535
+Ammo>Tibetan Foothills>Uzi|414|u16|0..65535
+Ammo>Tibetan Foothills>Shotgun|416|u16|0..65535
+Ammo>Tibetan Foothills>M16|418|u16|0..65535
+Ammo>Tibetan Foothills>Grenades|41a|u16|0..65535
+Ammo>Tibetan Foothills>Harpoons|41c|u16|0..65535
+Supplies>Tibetan Foothills>Small Medi Pack|41e|u8|0..255
+Supplies>Tibetan Foothills>Large Medi Pack|41f|u8|0..255
+Supplies>Tibetan Foothills>Flare|421|u8|0..255
+Statistics>Barkhang Monastery>Progression|450|u8:0:1|@booleanCleared
+Statistics>Barkhang Monastery>Kills|438|u16|0..65535
+Statistics>Barkhang Monastery>Ammo Used|42c|i32|0..2147483647
+Statistics>Barkhang Monastery>Hits|430|i32|0..2147483647
+Secrets>Barkhang Monastery>Gold Dragon|43a|b0
+Secrets>Barkhang Monastery>Jade Dragon|43a|b1
+Secrets>Barkhang Monastery>Stone Dragon|43a|b2
+Weapons>Barkhang Monastery>Pistols|450|b1
+Weapons>Barkhang Monastery>Automatic Pistols|450|b2
+Weapons>Barkhang Monastery>Uzis|450|b3
+Weapons>Barkhang Monastery>Shotgun|450|b4
+Weapons>Barkhang Monastery>M16|450|b5
+Weapons>Barkhang Monastery>Grenade Launcher|450|b6
+Weapons>Barkhang Monastery>Harpoon Gun|450|b7
+Ammo>Barkhang Monastery>Pistols|43c|u16|0..65535
+Ammo>Barkhang Monastery>Automatic Pistols|43e|u16|0..65535
+Ammo>Barkhang Monastery>Uzi|440|u16|0..65535
+Ammo>Barkhang Monastery>Shotgun|442|u16|0..65535
+Ammo>Barkhang Monastery>M16|444|u16|0..65535
+Ammo>Barkhang Monastery>Grenades|446|u16|0..65535
+Ammo>Barkhang Monastery>Harpoons|448|u16|0..65535
+Supplies>Barkhang Monastery>Small Medi Pack|44a|u8|0..255
+Supplies>Barkhang Monastery>Large Medi Pack|44b|u8|0..255
+Supplies>Barkhang Monastery>Flare|44d|u8|0..255
+Statistics>Catacombs of the Talion>Progression|47c|u8:0:1|@booleanCleared
+Statistics>Catacombs of the Talion>Kills|464|u16|0..65535
+Statistics>Catacombs of the Talion>Ammo Used|458|i32|0..2147483647
+Statistics>Catacombs of the Talion>Hits|45c|i32|0..2147483647
+Secrets>Catacombs of the Talion>Gold Dragon|466|b0
+Secrets>Catacombs of the Talion>Jade Dragon|466|b1
+Secrets>Catacombs of the Talion>Stone Dragon|466|b2
+Weapons>Catacombs of the Talion>Pistols|47c|b1
+Weapons>Catacombs of the Talion>Automatic Pistols|47c|b2
+Weapons>Catacombs of the Talion>Uzis|47c|b3
+Weapons>Catacombs of the Talion>Shotgun|47c|b4
+Weapons>Catacombs of the Talion>M16|47c|b5
+Weapons>Catacombs of the Talion>Grenade Launcher|47c|b6
+Weapons>Catacombs of the Talion>Harpoon Gun|47c|b7
+Ammo>Catacombs of the Talion>Pistols|468|u16|0..65535
+Ammo>Catacombs of the Talion>Automatic Pistols|46a|u16|0..65535
+Ammo>Catacombs of the Talion>Uzi|46c|u16|0..65535
+Ammo>Catacombs of the Talion>Shotgun|46e|u16|0..65535
+Ammo>Catacombs of the Talion>M16|470|u16|0..65535
+Ammo>Catacombs of the Talion>Grenades|472|u16|0..65535
+Ammo>Catacombs of the Talion>Harpoons|474|u16|0..65535
+Supplies>Catacombs of the Talion>Small Medi Pack|476|u8|0..255
+Supplies>Catacombs of the Talion>Large Medi Pack|477|u8|0..255
+Supplies>Catacombs of the Talion>Flare|479|u8|0..255
+Statistics>Ice Palace>Progression|4a8|u8:0:1|@booleanCleared
+Statistics>Ice Palace>Kills|490|u16|0..65535
+Statistics>Ice Palace>Ammo Used|484|i32|0..2147483647
+Statistics>Ice Palace>Hits|488|i32|0..2147483647
+Secrets>Ice Palace>Gold Dragon|492|b0
+Secrets>Ice Palace>Jade Dragon|492|b1
+Secrets>Ice Palace>Stone Dragon|492|b2
+Weapons>Ice Palace>Pistols|4a8|b1
+Weapons>Ice Palace>Automatic Pistols|4a8|b2
+Weapons>Ice Palace>Uzis|4a8|b3
+Weapons>Ice Palace>Shotgun|4a8|b4
+Weapons>Ice Palace>M16|4a8|b5
+Weapons>Ice Palace>Grenade Launcher|4a8|b6
+Weapons>Ice Palace>Harpoon Gun|4a8|b7
+Ammo>Ice Palace>Pistols|494|u16|0..65535
+Ammo>Ice Palace>Automatic Pistols|496|u16|0..65535
+Ammo>Ice Palace>Uzi|498|u16|0..65535
+Ammo>Ice Palace>Shotgun|49a|u16|0..65535
+Ammo>Ice Palace>M16|49c|u16|0..65535
+Ammo>Ice Palace>Grenades|49e|u16|0..65535
+Ammo>Ice Palace>Harpoons|4a0|u16|0..65535
+Supplies>Ice Palace>Small Medi Pack|4a2|u8|0..255
+Supplies>Ice Palace>Large Medi Pack|4a3|u8|0..255
+Supplies>Ice Palace>Flare|4a5|u8|0..255
+Statistics>Temple of Xian>Progression|4d4|u8:0:1|@booleanCleared
+Statistics>Temple of Xian>Kills|4bc|u16|0..65535
+Statistics>Temple of Xian>Ammo Used|4b0|i32|0..2147483647
+Statistics>Temple of Xian>Hits|4b4|i32|0..2147483647
+Secrets>Temple of Xian>Gold Dragon|4be|b0
+Secrets>Temple of Xian>Jade Dragon|4be|b1
+Secrets>Temple of Xian>Stone Dragon|4be|b2
+Weapons>Temple of Xian>Pistols|4d4|b1
+Weapons>Temple of Xian>Automatic Pistols|4d4|b2
+Weapons>Temple of Xian>Uzis|4d4|b3
+Weapons>Temple of Xian>Shotgun|4d4|b4
+Weapons>Temple of Xian>M16|4d4|b5
+Weapons>Temple of Xian>Grenade Launcher|4d4|b6
+Weapons>Temple of Xian>Harpoon Gun|4d4|b7
+Ammo>Temple of Xian>Pistols|4c0|u16|0..65535
+Ammo>Temple of Xian>Automatic Pistols|4c2|u16|0..65535
+Ammo>Temple of Xian>Uzi|4c4|u16|0..65535
+Ammo>Temple of Xian>Shotgun|4c6|u16|0..65535
+Ammo>Temple of Xian>M16|4c8|u16|0..65535
+Ammo>Temple of Xian>Grenades|4ca|u16|0..65535
+Ammo>Temple of Xian>Harpoons|4cc|u16|0..65535
+Supplies>Temple of Xian>Small Medi Pack|4ce|u8|0..255
+Supplies>Temple of Xian>Large Medi Pack|4cf|u8|0..255
+Supplies>Temple of Xian>Flare|4d1|u8|0..255
+Statistics>Floating Islands>Progression|500|u8:0:1|@booleanCleared
+Statistics>Floating Islands>Kills|4e8|u16|0..65535
+Statistics>Floating Islands>Ammo Used|4dc|i32|0..2147483647
+Statistics>Floating Islands>Hits|4e0|i32|0..2147483647
+Secrets>Floating Islands>Gold Dragon|4ea|b0
+Secrets>Floating Islands>Jade Dragon|4ea|b1
+Secrets>Floating Islands>Stone Dragon|4ea|b2
+Weapons>Floating Islands>Pistols|500|b1
+Weapons>Floating Islands>Automatic Pistols|500|b2
+Weapons>Floating Islands>Uzis|500|b3
+Weapons>Floating Islands>Shotgun|500|b4
+Weapons>Floating Islands>M16|500|b5
+Weapons>Floating Islands>Grenade Launcher|500|b6
+Weapons>Floating Islands>Harpoon Gun|500|b7
+Ammo>Floating Islands>Pistols|4ec|u16|0..65535
+Ammo>Floating Islands>Automatic Pistols|4ee|u16|0..65535
+Ammo>Floating Islands>Uzi|4f0|u16|0..65535
+Ammo>Floating Islands>Shotgun|4f2|u16|0..65535
+Ammo>Floating Islands>M16|4f4|u16|0..65535
+Ammo>Floating Islands>Grenades|4f6|u16|0..65535
+Ammo>Floating Islands>Harpoons|4f8|u16|0..65535
+Supplies>Floating Islands>Small Medi Pack|4fa|u8|0..255
+Supplies>Floating Islands>Large Medi Pack|4fb|u8|0..255
+Supplies>Floating Islands>Flare|4fd|u8|0..255
+Statistics>The Dragon's Lair>Progression|52c|u8:0:1|@booleanCleared
+Statistics>The Dragon's Lair>Kills|514|u16|0..65535
+Statistics>The Dragon's Lair>Ammo Used|508|i32|0..2147483647
+Statistics>The Dragon's Lair>Hits|50c|i32|0..2147483647
+Secrets>The Dragon's Lair>Gold Dragon|516|b0
+Secrets>The Dragon's Lair>Jade Dragon|516|b1
+Secrets>The Dragon's Lair>Stone Dragon|516|b2
+Weapons>The Dragon's Lair>Pistols|52c|b1
+Weapons>The Dragon's Lair>Automatic Pistols|52c|b2
+Weapons>The Dragon's Lair>Uzis|52c|b3
+Weapons>The Dragon's Lair>Shotgun|52c|b4
+Weapons>The Dragon's Lair>M16|52c|b5
+Weapons>The Dragon's Lair>Grenade Launcher|52c|b6
+Weapons>The Dragon's Lair>Harpoon Gun|52c|b7
+Ammo>The Dragon's Lair>Pistols|518|u16|0..65535
+Ammo>The Dragon's Lair>Automatic Pistols|51a|u16|0..65535
+Ammo>The Dragon's Lair>Uzi|51c|u16|0..65535
+Ammo>The Dragon's Lair>Shotgun|51e|u16|0..65535
+Ammo>The Dragon's Lair>M16|520|u16|0..65535
+Ammo>The Dragon's Lair>Grenades|522|u16|0..65535
+Ammo>The Dragon's Lair>Harpoons|524|u16|0..65535
+Supplies>The Dragon's Lair>Small Medi Pack|526|u8|0..255
+Supplies>The Dragon's Lair>Large Medi Pack|527|u8|0..255
+Supplies>The Dragon's Lair>Flare|529|u8|0..255
+Statistics>Home Sweet Home>Progression|558|u8:0:1|@booleanCleared
+Statistics>Home Sweet Home>Kills|540|u16|0..65535
+Statistics>Home Sweet Home>Ammo Used|534|i32|0..2147483647
+Statistics>Home Sweet Home>Hits|538|i32|0..2147483647
+Secrets>Home Sweet Home>Gold Dragon|542|b0
+Secrets>Home Sweet Home>Jade Dragon|542|b1
+Secrets>Home Sweet Home>Stone Dragon|542|b2
+Weapons>Home Sweet Home>Pistols|558|b1
+Weapons>Home Sweet Home>Automatic Pistols|558|b2
+Weapons>Home Sweet Home>Uzis|558|b3
+Weapons>Home Sweet Home>Shotgun|558|b4
+Weapons>Home Sweet Home>M16|558|b5
+Weapons>Home Sweet Home>Grenade Launcher|558|b6
+Weapons>Home Sweet Home>Harpoon Gun|558|b7
+Ammo>Home Sweet Home>Pistols|544|u16|0..65535
+Ammo>Home Sweet Home>Automatic Pistols|546|u16|0..65535
+Ammo>Home Sweet Home>Uzi|548|u16|0..65535
+Ammo>Home Sweet Home>Shotgun|54a|u16|0..65535
+Ammo>Home Sweet Home>M16|54c|u16|0..65535
+Ammo>Home Sweet Home>Grenades|54e|u16|0..65535
+Ammo>Home Sweet Home>Harpoons|550|u16|0..65535
+Supplies>Home Sweet Home>Small Medi Pack|552|u8|0..255
+Supplies>Home Sweet Home>Large Medi Pack|553|u8|0..255
+Supplies>Home Sweet Home>Flare|555|u8|0..255

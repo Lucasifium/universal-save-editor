@@ -1,0 +1,14 @@
+name = "Chris Sawyer's Locomotion"
+tab = "Companies"
+accent = [90, 140, 90]
+kind = "Locomotion save"
+markers = ["/Date", "/Companies"]
+subtitle = '''<save name>.SV5 (one file per save, named after it) from <game folder>\Single Player Saved Games. Money and loan of every company. Close the game first.'''
+tiles = [
+    ["Date", "/Date"],
+]
+
+[[tables]]
+title = "Companies"
+path = "/Companies"
+cols = [["Money", "/Money"], ["Loan", "/Loan"], ["Performance", "/Performance"]]

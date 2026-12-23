@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Dark Cloud: new screen for gilda, characters, items and weapons (PlayStation 2).
+- God of War II: new screen for red orbs, health, magic and upgrades (PlayStation 2).
+- God of War (2005): new screen for red orbs, health, magic, rage and upgrades (PlayStation 2).
+- Metal Gear Solid: new screen for health, weapons, ammo, rations and gear (PlayStation).
+- Xenogears: new screen for gold and the level, HP, EP and stats of the whole party (PlayStation).
 - Tony Hawk's Pro Skater 2 (PC): new screen for every pro's cash and stats.
 - Duke Nukem Forever: new screen for ego and ammo.
 - Resident Evil 4 (2007): new screen for pesetas, health and ammo in every slot.
@@ -526,6 +531,42 @@
 - Ski-E-O! Ski Resort Tycoon: new screen for money, ticket price, experience, and the wage of the people you can hire.
 - Super Stunt Spectacular: new screen for points to spend, career level and best scores.
 - Adrenalin: Extreme Show: new screen for money.
+- Warrior Kings: new screen for food, wood and gold of every player on the map.
+- Gravity Circuit: new screen for money, rescue tokens, health and burst.
+- Afterimage: new screen for coins, health, mana, attack, defence, potions, ingredients, food and trade goods.
+- Yuppie Psycho: new screen for credits, and how many of each item you carry.
+- Shenmue III: new screen for money and training experience.
+- Alwa's Awakening: new screen for health, keys, orbs and magic.
+- Football Referee Simulator: new screen for money, level, points, followers, and what you own from the shop.
+- ANTONBLAST: new screen for points to spend, extra health, accessories, and the stages you have cleared.
+- Bendy and the Dark Revival: new screen for slugs, parts, batteries and other supplies, and upgrades.
+- Five Nights at Freddy's: Security Breach: new screen for security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores.
+- Resident Evil 6: new screen for skill points.
+- Castlevania: Lords of Shadow - Mirror of Fate HD: new screen for experience points, health, magic and ammo.
+- Castlevania: Lords of Shadow 2: new screen for experience points, potions and dodo eggs of both saves.
+- Chris Sawyer's Locomotion: new screen for money and loan of every company.
+- Divinity: Dragon Commander: new screen for gold and research points of every commander.
+- Tropico 3: new screen for the treasury, and the Swiss bank account once it holds money.
+- République: new screen for the money Hope can spend.
+- Warcraft II: Battle.net Edition: new screen for gold, lumber and oil of every player.
+- Command & Conquer: new screen for credits of every side.
+- Command & Conquer: Red Alert: new screen for credits of every side.
+- Command & Conquer: Yuri's Revenge: new screen for credits of every side.
+- Command & Conquer: Generals Zero Hour: new screen for money and general's points of every player.
+- StarCraft: new screen for minerals and gas of every player, in StarCraft and Brood War.
+- Disney Infinity: new screen for sparks, and the money of each play set.
+- Gauntlet: Slayer Edition: new screen for the gold of all five heroes.
+- HELLDIVERS: new screen for research samples and the service record.
+- Hard Reset Redux: new screen for level, experience, skill points, health and shield.
+- Mercenaries 2: World in Flames: new screen for money, fuel and the stock of airstrikes.
+- Neverend: new screen for money, experience, health, attributes and weapon skills.
+- Rise of Nations: Rise of Legends: new screen for wealth, and military, research, magic and hero points of the campaign.
+- Sports Car GT: new screen for credits and race results.
+- Just Die Already: new screen for the tickets you hold.
+- Hard to Be a God: new screen for money, experience, skill points, health, energy and skills.
+- Mars: War Logs: new screen for serum, experience, ammunition, potions and crafting parts.
+- Bound by Flame: new screen for gold, experience, potions, ammunition and crafting parts.
+- The Technomancer: new screen for serum, experience of the hero and the companions, potions and crafting parts.
 - Final Fantasy (NES), Phantasy Star, Super Mario Kart, Super Punch-Out!!, Yoshi's Story, Pokémon Snap and Sonic Rush: new screens for emulator saves.
 - Sonic Adventure 2: the main save now opens too, with lives, rings, story progress, upgrades and the rank, score, time and rings of every mission. Chao can also change type, looks, animal parts, medals and lessons. The GameCube version's saves work as well.
 - Solatorobo: Red the Hunter and Muramasa: The Demon Blade: new screens for emulator saves.
@@ -533,10 +574,31 @@
 - Sega Saturn saves on a backup RAM cartridge (`.bcr`) open as well as the console's own memory.
 - Castlevania and Quest 64 (Nintendo 64), Sonic 3 & Knuckles, Soleil (Crusader of Centy) and Tales of Phantasia (PlayStation): new screens for emulator saves.
 - Nintendo 64 Controller Pak saves from a DexDrive (`.n64`) open too.
+- A Nintendo 64 Controller Pak that holds saves of several games lists all of them, and the cartridge saves a DexDrive keeps on it open too.
 - Pokémon Mystery Dungeon: Red and Blue Rescue Team, Explorers of Time, Darkness and Sky: new screens for emulator saves, with money, every Pokémon that joined, their moves, the bag and the storage.
 - PlayStation memory cards from a DexDrive (`.gme`) that were cut after the last save open too.
 - 3D Dot Game Heroes: new screen for PlayStation 3 saves, with gold, life, magic, potions, tools, every sword and the bestiary.
 - Theatrhythm Final Fantasy: Curtain Call: new screen for 3DS saves, with Rhythmia, every character, items, scrolls and CollectaCards.
+- Final Fantasy XII: saves from the PlayStation 2 now open, both the first release and the International Zodiac Job System one, with the same gear, licenses, gambits and item lists as on PC.
+- Final Fantasy X-2: PlayStation 2 saves now open with gil, items, dresspheres, garment grids and the party's stats and abilities.
+- Persona 4: PlayStation 2 saves now open with yen, social stats, Social Links, Personas, the compendium, items and the party's levels, stats and skills.
+- Grand Theft Auto III and Vice City: PlayStation 2 saves now open with money, weapons, ammunition and statistics.
+- .hack//G.U. Vol. 1, 2 and 3: new screen for the level, experience, GP, HP, SP and stats of Haseo and the rest of the party (PlayStation 2).
+- Grand Theft Auto: Liberty City Stories: new screen for money, the clock, hidden packages, mission rewards and statistics (PlayStation 2).
+- Grand Theft Auto: Vice City Stories: new screen for money, the clock and statistics (PlayStation 2).
+- James Bond 007: Agent Under Fire: new screen for the current mission, high scores, medals and rewards (GameCube and PlayStation 2).
+- Konami Krazy Racers: new screen for coins, class, cups, characters and courses (Game Boy Advance).
+- Marvel vs. Capcom 2: new screen for points, level, and the characters and colors in the shop (Dreamcast and PlayStation 2).
+- Rayman 2: The Great Escape: new screen for levels, cages, masks and power fists (Nintendo 64).
+- SoulCalibur II: new screen for characters, weapons, modes, stages and Weapon Master gold (GameCube and PlayStation 2).
+- Tomb Raider II: new screen for the weapons, ammunition, medi packs and secrets of every level (PlayStation).
+- Resident Evil 2 (1998): new screen for health, the inventory and the item box (PlayStation).
+- Resident Evil 3: Nemesis: new screen for health, the inventory and the item box (PlayStation).
+- Resident Evil 4 (2005): new screen for pesetas, health, weapon levels, ammo and treasures (GameCube and PlayStation 2).
+- Devil May Cry 3 (2005): new screen for red orbs, items, health and style levels (PlayStation 2).
+- Saves exported from cheat cartridges for the Game Boy Advance and GameCube (.sps, .xps, .gsv, .gcs, .sav) and PSP and Vita memory cards for PlayStation games (.vmp) now open and are written back in the same format.
+- Memory cards and save archives with several saves now start on the first one that has a screen.
+- Tekken, Rayman, Dead or Alive 2, Luigi's Mansion, The Wind Waker and Silent Hill: more regions and more kinds of saves open on their screens.
 
 ## 0.9.16
 
