@@ -33,17 +33,6 @@ fn filter(ui: &mut Ui, id: &str, hint: &str) -> String {
     q.to_lowercase()
 }
 
-/// "Name  [quantity]" rows for every entry of the object at `base`, in columns.
-fn amount_rows(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, query: &str) {
-    let names: Vec<String> = keys(cx, base).into_iter().filter(|k| query.is_empty() || k.to_lowercase().contains(query)).collect();
-    if names.is_empty() {
-        ui.weak(tr("Nothing here."));
-        return;
-    }
-    let rows: Vec<(String, String)> = names.iter().map(|n| (n.clone(), join(base, n))).collect();
-    super::fit_rows(ui, cx, id, &rows, 80.0, 84.0);
-}
-
 // ------------------------------------------------------------------ Wasteland 3
 
 const W3_ATTRIBUTES: [&str; 7] = ["Coordination", "Luck", "Awareness", "Strength", "Speed", "Intelligence", "Charisma"];

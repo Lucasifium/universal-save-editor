@@ -135,7 +135,6 @@ const CAM_STRIDE2: usize = 0x80;
 const CAM_FLAG2: usize = 0x1A;
 const CAM_PARTNERS2: usize = 0x1C;
 const CAM_RECORDS2: usize = 56;
-const CAM_PARTNER_COUNT2: usize = 50;
 const CAM_MAX2: u16 = 150;
 const CAM_PLAYER2: usize = 37;
 const CAM_NIFA2: usize = 47;

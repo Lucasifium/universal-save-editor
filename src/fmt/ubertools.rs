@@ -23,7 +23,6 @@ const PACKED: &[u8] = b"CSVG";
 const MEDAL_HEAD: &[u8] = b"\x06\0\0\0MHAA";
 const INTEGER: u32 = 5;
 const FLOAT: u32 = 11;
-const OBJECT: u32 = 13;
 const TEXT: u32 = 14;
 
 struct Game {
@@ -205,6 +204,8 @@ fn ammo(b: &mut Builder, d: &[u8], names: &[(&str, &str)], kept: &[Range<usize>]
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    const OBJECT: u32 = 13;
 
     fn numbers(all: &[u32]) -> Vec<u8> {
         all.iter().flat_map(|n| n.to_le_bytes()).collect()

@@ -200,12 +200,6 @@ fn pretty(s: &str) -> String {
     }
 }
 
-/// The value of a global variable (e.g. CHAPTER).
-fn global(d: &[u8], name: &str) -> Option<(usize, i32)> {
-    let (off, n) = table(d, 0x38, VAR_SIZE)?;
-    (0..n).map(|i| off + i * VAR_SIZE).find(|&v| text(d, v, 32).eq_ignore_ascii_case(name)).and_then(|v| Some((v + 0x28, u32_at(d, v + 0x28)? as i32)))
-}
-
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let Some(lay) = layout(d) else {
         return Err("not a supported GAM save (V1.1, V2.0 or V2.1)".into());

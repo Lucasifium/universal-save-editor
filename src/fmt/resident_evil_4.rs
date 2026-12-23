@@ -30,7 +30,6 @@ const ASHLEY: usize = 0x3a;
 const ITEMS: usize = 0x3524;
 const ITEM: usize = 12;
 const PLACES: usize = 384;
-const NO_ITEM: u16 = 0xffff;
 
 const MOST_PESETAS: i64 = 9_999_999;
 const MOST_HEALTH: i64 = 2400;
@@ -136,6 +135,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    const NO_ITEM: u16 = 0xffff;
 
     fn put(d: &mut [u8], at: usize, v: u16) {
         d[at..at + 2].copy_from_slice(&v.to_le_bytes());

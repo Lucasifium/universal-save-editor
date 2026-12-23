@@ -27,6 +27,7 @@ struct Game {
     /// The first block: the version of the save, stored as it is.
     start: &'static [u8],
     /// The size of one player.
+    #[cfg_attr(not(test), allow(dead_code))]
     player: usize,
     /// How the sixteen of them are cut into blocks.
     cut: &'static [usize],

@@ -52,9 +52,7 @@ struct Skill {
 struct Progression {
     /// Offset of the version byte.
     start: usize,
-    level: u16,
     exp_next: i32,
-    points: u16,
     skills: Vec<Skill>,
     deficit: Option<i32>,
 }
@@ -69,9 +67,7 @@ fn progression_at(d: &[u8], start: usize, len: usize) -> Option<Progression> {
     if !(1..=3).contains(&version) {
         return None;
     }
-    let level = u16_at(d, start + 1)?;
     let exp_next = i32_at(d, start + 3)?;
-    let points = u16_at(d, start + 7)?;
     let count = i32_at(d, start + 9)?;
     if !(1..=5000).contains(&count) {
         return None;
@@ -100,7 +96,7 @@ fn progression_at(d: &[u8], start: usize, len: usize) -> Option<Progression> {
     } else {
         None
     };
-    (p == end).then_some(Progression { start, level, exp_next, points, skills, deficit })
+    (p == end).then_some(Progression { start, exp_next, skills, deficit })
 }
 
 /// Every place where a length word is followed by a progression block that fills it exactly.

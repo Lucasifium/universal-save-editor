@@ -55,10 +55,9 @@ fn plain(b: &[u8]) -> &str {
     std::str::from_utf8(b.strip_suffix(&[0]).unwrap_or(b)).unwrap_or("")
 }
 
-/// One object of a level: its class, the object it belongs to, and where its properties are.
+/// One object of a level: its class and where its properties are.
 struct Object<'a> {
     class: &'a [u8],
-    owner: i32,
     at: usize,
     end: usize,
 }
@@ -87,12 +86,12 @@ impl<'a> Level<'a> {
             let class = r.text()?;
             r.take(8)?;
             let flags = r.take(1)?[0];
-            let owner = r.int()?;
+            r.int()?; // the object it belongs to
             let size = r.len()?;
             let all = if flags & 4 > 0 { r.len()? } else { size };
             let at = r.at;
             r.take(size.max(all))?;
-            objects.push(Object { class, owner, at, end: at + size });
+            objects.push(Object { class, at, end: at + size });
         }
         let actors = r.len()?;
         for _ in 0..actors {

@@ -113,11 +113,7 @@ pub(crate) fn first_diff(a: &Value, b: &Value, at: String) -> Option<String> {
     }
 }
 
-fn edit_test(raw: &[u8], opts: &Options, report: &mut Vec<String>) {
-    edit_test_capped(raw, opts, report, None);
-}
-
-/// `edit_test` with at most `cap` edits (`None`: as many as the file size allows).
+/// Changes values one by one and checks each change, with at most `cap` edits (`None`: as many as the file size allows).
 pub(crate) fn edit_test_capped(raw: &[u8], opts: &Options, report: &mut Vec<String>, cap: Option<usize>) {
     let d = decode_with(raw, opts);
     if let Content::Tree(t) = &d.content {

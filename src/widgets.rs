@@ -349,26 +349,6 @@ pub fn choice_editor_named(ui: &mut Ui, id_src: &str, current: &str, list: &[Str
 const CHOICE_LIST_HEIGHT: f32 = 300.0;
 const CHOICE_POPUP_HEIGHT: f32 = 380.0;
 
-/// Past this many rows a drop-down list only lays out the rows in view.
-const LONG_LIST: usize = 200;
-
-/// `n` same-height selectable rows. Short lists are drawn whole; long ones in a scroll area that
-/// only lays out the visible rows, at the width the drop-down already has.
-fn long_list(ui: &mut Ui, id: egui::Id, n: usize, mut row: impl FnMut(&mut Ui, usize)) {
-    if n <= LONG_LIST {
-        (0..n).for_each(|i| row(ui, i));
-        return;
-    }
-    let w = ui.available_width();
-    let row_h = ui.spacing().interact_size.y;
-    egui::ScrollArea::vertical().id_salt(id).max_height(300.0).auto_shrink([false, true]).show_rows_locked(ui, row_h, n, |ui, range| {
-        ui.set_min_width(w);
-        for i in range {
-            row(ui, i);
-        }
-    });
-}
-
 thread_local! {
     static COMPACT: std::cell::Cell<bool> = const { std::cell::Cell::new(false) };
     static NO_STEPS: std::cell::Cell<bool> = const { std::cell::Cell::new(false) };
@@ -991,22 +971,6 @@ mod tests {
             });
         }
         assert_eq!(got, (egui::vec2(60.0, 0.0), 1.25));
-    }
-
-    #[test]
-    fn long_lists_only_lay_out_visible_rows() {
-        let ctx = egui::Context::default();
-        let mut drawn = [0usize; 2];
-        for (k, n) in [50usize, 5000].into_iter().enumerate() {
-            let _ = ctx.run(egui::RawInput::default(), |ctx| {
-                egui::CentralPanel::default().show(ctx, |ui| long_list(ui, egui::Id::new("t"), n, |ui, _| {
-                    let _ = ui.selectable_label(false, "row");
-                    drawn[k] += 1;
-                }));
-            });
-        }
-        assert_eq!(drawn[0], 50, "short lists are drawn whole");
-        assert!(drawn[1] > 0 && drawn[1] < 100, "long list drew {} rows", drawn[1]);
     }
 
     #[test]

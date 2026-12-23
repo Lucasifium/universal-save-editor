@@ -80,6 +80,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 }
 
 /// Does the stored CRC-16 match the data (both copies)?
+#[cfg(test)]
 pub fn crc_ok(d: &[u8]) -> bool {
     d.len() == 0x2000 && d[0x180..0x182] == crc16(&d[0x1d0..0x1520]).to_le_bytes() && d[0x1520..0x1522] == d[0x180..0x182]
 }
