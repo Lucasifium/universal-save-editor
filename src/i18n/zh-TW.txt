@@ -16250,7 +16250,7 @@ Cannon open
 = 大炮已開
 
 Caps
-= 帽子
+= 瓶蓋
 
 Captain Blubber's treasures
 = Blubber 船長的寶藏
@@ -53186,7 +53186,7 @@ Game screen: the dynasty's Swiss bank account, with the treasury, population and
 Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
 = 請先關閉遊戲或模擬器。勾選的力量之月仍需放入奧德賽號。推進王國劇情的月亮只能在遊戲中取得。名稱以英文顯示。
 
-File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, hats, souvenirs and stickers.
 = Switch 版的 File1.bin 至 File5.bin：金幣、各王國的力量之月、服裝、帽子、紀念品和貼紙。
 
 Moons collected
@@ -53216,7 +53216,7 @@ Souvenirs
 there is no free slot left
 = 沒有空位了
 
-Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, hats, souvenirs and stickers Mario owns
 = 遊戲畫面：金幣、生命上限心心、輔助模式、兩項小遊戲紀錄、各王國的全部力量之月，以及瑪利歐擁有的服裝、帽子、紀念品和貼紙
 
 File1.bin to File5.bin (title id 0100000000010000)

@@ -748,6 +748,7 @@
 - Saves exported from cheat cartridges for the Game Boy Advance and GameCube (.sps, .xps, .gsv, .gcs, .sav) and PSP and Vita memory cards for PlayStation games (.vmp) now open and are written back in the same format.
 - Memory cards and save archives with several saves now start on the first one that has a screen.
 - Tekken, Rayman, Dead or Alive 2, Luigi's Mansion, The Wind Waker and Silent Hill: more regions and more kinds of saves open on their screens.
+- German, French, Spanish, Italian and Brazilian Portuguese read more naturally and use the same word for the same thing on every screen.
 
 ## 0.9.16
 

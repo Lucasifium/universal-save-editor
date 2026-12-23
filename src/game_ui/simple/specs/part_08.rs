@@ -703,7 +703,7 @@ pub(super) const SMO: Spec = Spec {
     accent: (200, 60, 50),
     kind: Some(crate::fmt::smo::KIND),
     markers: &["/Mario/Coins"],
-    subtitle: "File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.",
+    subtitle: "File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, hats, souvenirs and stickers.",
     tiles: &[("Coins", "/Mario/Coins"), ("Moons collected", "/Mario/Moons collected")],
     sections: &[
         Section { title: "Mario", rows: &[("Life-Up Heart", "/Mario/Life-Up Heart"), ("Assist Mode", "/Mario/Assist Mode"), ("Coins collected in all", "/Mario/Coins collected in all")] },

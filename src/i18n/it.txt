@@ -29201,13 +29201,13 @@ Cleared
 = Completato
 
 Close the emulator first. Health is in quarter hearts, so 12 is three hearts. Changing the sword, shield or bracelets also sets the matching equipped flag. Each edited slot's sum is made again.
-= Chiudi prima l'emulatore. La salute è espressa in quarti di cuore, quindi 12 corrispondono a tre cuori. Modificando la spada, lo scudo o i bracciali viene impostato anche il relativo flag di equipaggiamento. La checksum di ogni slot modificato viene ricalcolata.
+= Chiudi prima l'emulatore. La salute è espressa in quarti di cuore, quindi 12 corrispondono a tre cuori. Modificando la spada, lo scudo o i bracciali viene impostato anche il relativo flag di equipaggiamento. Il checksum di ogni slot modificato viene ricalcolato.
 
 Close the emulator first. Rooms and boos are flags: a room you tick as visited is not drawn on the map by itself. Each edited section's sum is made again.
-= Chiudi prima l'emulatore. Le stanze e i Boo sono flag: una stanza segnata come visitata non viene disegnata da sola sulla mappa. La checksum di ogni sezione modificata viene ricalcolata.
+= Chiudi prima l'emulatore. Le stanze e i Boo sono flag: una stanza segnata come visitata non viene disegnata da sola sulla mappa. Il checksum di ogni sezione modificata viene ricalcolato.
 
 Close the emulator first. The count of shine sprites is kept in step with the ones you tick. Each edited section's sum is made again.
-= Chiudi prima l'emulatore. Il numero di Sole viene mantenuto allineato a quelli selezionati. La checksum di ogni sezione modificata viene ricalcolata.
+= Chiudi prima l'emulatore. Il numero di Sole viene mantenuto allineato a quelli selezionati. Il checksum di ogni sezione modificata viene ricalcolato.
 
 Club Key to 1F Courtyard obtained
 = Chiave di fiori ottenuta: Cortile (1F)
@@ -53200,7 +53200,7 @@ Game screen: the dynasty's Swiss bank account, with the treasury, population and
 Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
 = Chiudi prima il gioco o l'emulatore. Le lune che spunti vanno ancora caricate sulla Odyssey. Quelle che fanno avanzare la storia di un regno restano al gioco. I nomi sono in inglese.
 
-File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, hats, souvenirs and stickers.
 = Da File1.bin a File5.bin del gioco Switch: monete, lune per regno, costumi, cappelli, souvenir e adesivi.
 
 Moons collected
@@ -53230,7 +53230,7 @@ Souvenirs
 there is no free slot left
 = non c'è più nessuno slot libero
 
-Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, hats, souvenirs and stickers Mario owns
 = Schermata di gioco: monete, Cuore Vitamax, modalità assistita, due record dei minigiochi, ogni luna per regno e i costumi, cappelli, souvenir e adesivi di Mario
 
 File1.bin to File5.bin (title id 0100000000010000)
