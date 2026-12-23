@@ -3,7 +3,7 @@ tab = "Agency"
 accent = [235, 120, 40]
 kind = "MOAI Lua save"
 markers = ["/xp", "/num_games", "/saveSlots"]
-subtitle = '''savegame.lua, the profile of Invisible, Inc. (plain Lua text from the game's serializer). Your experience and totals, and what the campaign in each save slot holds: credits, the day, the hours used and the rewinds left. Agents, items and programs are in the Tree. Close the game first.'''
+subtitle = '''savegame.lua, the profile of Invisible, Inc. (plain Lua text from the game's serializer). Your experience and totals, and what the campaign in each save slot holds: credits, the day, the hours used, the rewinds left, its difficulty settings and each agent's skills. Close the game first.'''
 tiles = [
     ["Experience", "/xp"],
     ["Games played", "/num_games"],
@@ -28,6 +28,11 @@ rows = [
     ["Hours used", "/saveSlots/1/hours"],
     ["Missions played", "/saveSlots/1/missionTotal"],
     ["Rewinds left", "/saveSlots/1/difficultyOptions/rewindsLeft"],
+    ["Power", "/saveSlots/1/agency/cpus"],
+    ["Starting power each mission", "/saveSlots/1/difficultyOptions/startingPower"],
+    ["Turns a guard stays knocked out", "/saveSlots/1/difficultyOptions/koDuration"],
+    ["Consoles per level", "/saveSlots/1/difficultyOptions/consolesPerLevel"],
+    ["Safes per level", "/saveSlots/1/difficultyOptions/safesPerLevel"],
 ]
 
 [[sections]]
@@ -38,6 +43,11 @@ rows = [
     ["Hours used", "/saveSlots/2/hours"],
     ["Missions played", "/saveSlots/2/missionTotal"],
     ["Rewinds left", "/saveSlots/2/difficultyOptions/rewindsLeft"],
+    ["Power", "/saveSlots/2/agency/cpus"],
+    ["Starting power each mission", "/saveSlots/2/difficultyOptions/startingPower"],
+    ["Turns a guard stays knocked out", "/saveSlots/2/difficultyOptions/koDuration"],
+    ["Consoles per level", "/saveSlots/2/difficultyOptions/consolesPerLevel"],
+    ["Safes per level", "/saveSlots/2/difficultyOptions/safesPerLevel"],
 ]
 
 [[sections]]
@@ -48,4 +58,102 @@ rows = [
     ["Hours used", "/saveSlots/3/hours"],
     ["Missions played", "/saveSlots/3/missionTotal"],
     ["Rewinds left", "/saveSlots/3/difficultyOptions/rewindsLeft"],
+    ["Power", "/saveSlots/3/agency/cpus"],
+    ["Starting power each mission", "/saveSlots/3/difficultyOptions/startingPower"],
+    ["Turns a guard stays knocked out", "/saveSlots/3/difficultyOptions/koDuration"],
+    ["Consoles per level", "/saveSlots/3/difficultyOptions/consolesPerLevel"],
+    ["Safes per level", "/saveSlots/3/difficultyOptions/safesPerLevel"],
+]
+
+[[tables]]
+title = "Agents in slot 1"
+path = "/saveSlots/1/agency/unitDefs"
+name = ["/template"]
+cols = [
+    ["Speed", "/skills/1/level"],
+    ["Hacking", "/skills/2/level"],
+    ["Strength", "/skills/3/level"],
+    ["Anarchy", "/skills/4/level"],
+]
+names = [
+    ["stealth_1", "Deckard"],
+    ["stealth_1_a", "Deckard"],
+    ["stealth_2", "Banks"],
+    ["stealth_2_a", "Banks"],
+    ["engineer_1", "Tony Xu"],
+    ["engineer_1_a", "Tony Xu"],
+    ["engineer_2", "Internationale"],
+    ["engineer_2_a", "Internationale"],
+    ["sharpshooter_1", "Shalem 11"],
+    ["sharpshooter_1_a", "Shalem 11"],
+    ["sharpshooter_2", "Nika"],
+    ["sharpshooter_2_a", "Nika"],
+    ["cyborg_1", "Sharp"],
+    ["cyborg_1_a", "Sharp"],
+    ["disguise_1", "Prism"],
+    ["disguise_1_a", "Prism"],
+    ["central_pc", "Central"],
+    ["monst3r_pc", "Monst3r"],
+]
+
+[[tables]]
+title = "Agents in slot 2"
+path = "/saveSlots/2/agency/unitDefs"
+name = ["/template"]
+cols = [
+    ["Speed", "/skills/1/level"],
+    ["Hacking", "/skills/2/level"],
+    ["Strength", "/skills/3/level"],
+    ["Anarchy", "/skills/4/level"],
+]
+names = [
+    ["stealth_1", "Deckard"],
+    ["stealth_1_a", "Deckard"],
+    ["stealth_2", "Banks"],
+    ["stealth_2_a", "Banks"],
+    ["engineer_1", "Tony Xu"],
+    ["engineer_1_a", "Tony Xu"],
+    ["engineer_2", "Internationale"],
+    ["engineer_2_a", "Internationale"],
+    ["sharpshooter_1", "Shalem 11"],
+    ["sharpshooter_1_a", "Shalem 11"],
+    ["sharpshooter_2", "Nika"],
+    ["sharpshooter_2_a", "Nika"],
+    ["cyborg_1", "Sharp"],
+    ["cyborg_1_a", "Sharp"],
+    ["disguise_1", "Prism"],
+    ["disguise_1_a", "Prism"],
+    ["central_pc", "Central"],
+    ["monst3r_pc", "Monst3r"],
+]
+
+[[tables]]
+title = "Agents in slot 3"
+path = "/saveSlots/3/agency/unitDefs"
+name = ["/template"]
+cols = [
+    ["Speed", "/skills/1/level"],
+    ["Hacking", "/skills/2/level"],
+    ["Strength", "/skills/3/level"],
+    ["Anarchy", "/skills/4/level"],
+]
+names = [
+    ["stealth_1", "Deckard"],
+    ["stealth_1_a", "Deckard"],
+    ["stealth_2", "Banks"],
+    ["stealth_2_a", "Banks"],
+    ["engineer_1", "Tony Xu"],
+    ["engineer_1_a", "Tony Xu"],
+    ["engineer_2", "Internationale"],
+    ["engineer_2_a", "Internationale"],
+    ["sharpshooter_1", "Shalem 11"],
+    ["sharpshooter_1_a", "Shalem 11"],
+    ["sharpshooter_2", "Nika"],
+    ["sharpshooter_2_a", "Nika"],
+    ["cyborg_1", "Sharp"],
+    ["cyborg_1_a", "Sharp"],
+    ["disguise_1", "Prism"],
+    ["disguise_1_a", "Prism"],
+    ["central_pc", "Central"],
+    ["monst3r_pc", "Monst3r"],
 ]

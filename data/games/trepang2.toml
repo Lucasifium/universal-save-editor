@@ -1,0 +1,31 @@
+name = "Trepang2"
+tab = "Loadout"
+accent = [210, 40, 40]
+kind = "Unreal Engine save (UnlocksSaveObject_C)"
+markers = ["/SavedPlayerPersistentInventory/bShouldReplacePlayerInventory", "/UnlockedIntelFiles"]
+subtitle = '''Unlocks.sav from %LOCALAPPDATA%\CPPFPS\Saved\SaveGames. Armor, ammo, grenades and dual wielding. Close the game first.'''
+tiles = [
+    ["Armor", "/SavedPlayerPersistentInventory/Armor"],
+    ["First weapon", "/SavedPlayerPersistentInventory/Weapon1"],
+]
+
+[[sections]]
+title = "Loadout"
+rows = [
+    ["Armor", "/SavedPlayerPersistentInventory/Armor"],
+    ["Ammo of the first weapon", "/SavedPlayerPersistentInventory/Weapon1Ammo"],
+    ["Second weapon in both hands", "/SavedPlayerPersistentInventory/bWeapon2DualWield"],
+]
+
+[[sections]]
+title = "Unlocked"
+rows = [
+    ["Dual wielding", "/DualWieldUnlocked"],
+]
+
+[[tables]]
+title = "Grenades"
+path = "/SavedPlayerPersistentInventory/GrenadeInventory"
+name = ["/GrenadeProjectile"]
+names = [["*", "words"]]
+cols = [["Count", "/NumGrenades"]]

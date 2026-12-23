@@ -1,0 +1,27 @@
+name = "Plague Inc: Evolved"
+tab = "Plague"
+accent = [200, 40, 40]
+kind = "Plague Inc: Evolved save"
+markers = ["/DNA points", "/Cure progress"]
+subtitle = '''save_<number>.dat from %LOCALAPPDATA%\Ndemic Creations\Plague Inc. Evolved\Saves. DNA points, cure progress and the extra costs of transmissions, symptoms and abilities. Close the game first.'''
+tiles = [
+    ["DNA points", "/DNA points"],
+    ["Cure progress (%)", "/Cure progress"],
+    ["Day", "/Day"],
+]
+
+[[sections]]
+title = "Plague"
+rows = [
+    ["Name", "/Name"],
+    ["DNA points", "/DNA points"],
+    ["Cure progress (%)", "/Cure progress"],
+]
+
+[[sections]]
+title = "Costs"
+rows = [
+    ["Extra cost of transmissions", "/Extra cost of transmissions"],
+    ["Extra cost of symptoms", "/Extra cost of symptoms"],
+    ["Extra cost of abilities", "/Extra cost of abilities"],
+]

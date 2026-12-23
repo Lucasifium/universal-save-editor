@@ -147,4 +147,10 @@ mod tests {
         let want = SAVE.replace("money:i=1200", "money:i=90000").replace("  Shoot:b=yes\r\n", "  Shoot:b=no\r\n  Fireball:b=yes\r\n").replacen("  Fireball:b=yes\r\n}\r\n\r\nstats", "  Fireball:b=no\r\n}\r\n\r\nstats", 1);
         assert_eq!(out, want);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAVE", SAVE.as_bytes(), 30);
+    }
 }

@@ -1,0 +1,32 @@
+name = "FEZ"
+tab = "Gomez"
+accent = [220, 60, 60]
+kind = "FEZ save"
+markers = ["/Cubes", "/Owls"]
+subtitle = '''SaveSlot0 from %APPDATA%\FEZ. Keys, cubes, anti-cubes, cube bits, owls, heart cubes, first-person view and 3D glasses. Close the game first.'''
+tiles = [
+    ["Level", "/Level"],
+    ["Keys", "/Keys"],
+    ["Cubes", "/Cubes"],
+    ["Anti-cubes", "/Anti-cubes"],
+]
+
+[[sections]]
+title = "Gomez"
+rows = [
+    ["Keys", "/Keys"],
+    ["Cubes", "/Cubes"],
+    ["Anti-cubes", "/Anti-cubes"],
+    ["Cube bits", "/Cube bits"],
+    ["Owls", "/Owls"],
+    ["Heart cubes", "/Heart cubes"],
+]
+
+[[sections]]
+title = "Unlocked"
+rows = [
+    ["First-person view", "/First-person view"],
+    ["3D glasses", "/3D glasses"],
+    ["Finished with 32 cubes", "/Finished with 32 cubes"],
+    ["Finished with 64 cubes", "/Finished with 64 cubes"],
+]

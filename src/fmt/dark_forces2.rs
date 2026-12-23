@@ -256,4 +256,10 @@ mod tests {
         assert!(parse(&d[..HEAD + 300]).is_err());
         assert!(!looks(&d[..200]));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("made", &made(false), 30);
+    }
 }

@@ -1,0 +1,39 @@
+name = "Teenage Mutant Ninja Turtles: Mutants Unleashed"
+tab = "Turtles"
+accent = [90, 180, 60]
+kind = "JSON"
+markers = ["/dataValues/keyValues/=?key=PLAYER_Wisdom/value", "/dataValues/keyValues/=?key=PLAYER_CombatShard_Damage/value"]
+subtitle = '''MutantsSaveData1 from AppData\LocalLow\aheartfulofgames\mutants_unleashed. Wisdom, tokens, combat shards, the day and the level of every ally. Close the game first.'''
+tiles = [
+    ["Wisdom", "/dataValues/keyValues/=?key=PLAYER_Wisdom/value"],
+    ["Tokens", "/dataValues/keyValues/=?key=PLAYER_Tokens/value"],
+]
+
+[[sections]]
+title = "Turtles"
+rows = [
+    ["Wisdom", "/dataValues/keyValues/=?key=PLAYER_Wisdom/value"],
+    ["Tokens", "/dataValues/keyValues/=?key=PLAYER_Tokens/value"],
+    ["Damage shards", "/dataValues/keyValues/=?key=PLAYER_CombatShard_Damage/value"],
+    ["Assist shards", "/dataValues/keyValues/=?key=PLAYER_CombatShard_Assist/value"],
+    ["Health shards", "/dataValues/keyValues/=?key=PLAYER_CombatShard_Health/value"],
+    ["Fortune tokens", "/dataValues/keyValues/=?key=FORTUNES_CurrentTokens/value"],
+    ["Day", "/dataValues/keyValues/=?key=WORLD_Day/value"],
+    ["Mutagen pollution", "/dataValues/keyValues/=?key=WORLD_MutagenicPollution/value"],
+]
+
+[[sections]]
+title = "Ally levels"
+rows = [
+    ["April", "/dataValues/keyValues/=?key=ALLY_01_April_Level/value"],
+    ["Splinter", "/dataValues/keyValues/=?key=ALLY_02_Splinter_Level/value"],
+    ["CEO", "/dataValues/keyValues/=?key=ALLY_03_CEO_Level/value"],
+    ["Athlete", "/dataValues/keyValues/=?key=ALLY_04_Athlete_Level/value"],
+    ["Techie", "/dataValues/keyValues/=?key=ALLY_05_Techie_Level/value"],
+    ["Podcast host", "/dataValues/keyValues/=?key=ALLY_06_PodcastHost_Level/value"],
+    ["Mondo Gecko", "/dataValues/keyValues/=?key=ALLY_07_MondoGecko_Level/value"],
+    ["Ray Fillet", "/dataValues/keyValues/=?key=ALLY_08_RayFillet_Level/value"],
+    ["Scientist", "/dataValues/keyValues/=?key=ALLY_09_Scientist_Level/value"],
+    ["Barista", "/dataValues/keyValues/=?key=ALLY_10_Barista_Level/value"],
+    ["Wingnut", "/dataValues/keyValues/=?key=ALLY_12_Wingnut_Level/value"],
+]
