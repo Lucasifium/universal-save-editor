@@ -778,7 +778,7 @@ pub fn same_layers(a: &[Layer], b: &[Layer]) -> bool {
 /// and after a count is set to 0, everything but the entry that is now empty.
 pub fn verified(check: &Content, edited: &Content) -> bool {
     same_data(check, edited)
-        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.compared_by_values() && e.agrees_with(c) || e.emptied_in(c))
+        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.compared_by_values() && e.agrees_with(c) || e.emptied_in(c) || e.differs_in_offers(c))
 }
 
 /// Do two decoded contents carry the same data? Used to verify a save before writing it.
@@ -798,7 +798,7 @@ pub fn same_data(a: &Content, b: &Content) -> bool {
 
 /// Is it the same JSON when a whole number may be kept as a decimal one (`1e18` for
 /// 1000000000000000000), as the saves of web games do?
-fn same_json(a: &Value, b: &Value) -> bool {
+pub fn same_json(a: &Value, b: &Value) -> bool {
     match (a, b) {
         (Value::Object(x), Value::Object(y)) => x.len() == y.len() && x.iter().all(|(k, v)| y.get(k).is_some_and(|w| same_json(v, w))),
         (Value::Array(x), Value::Array(y)) => x.len() == y.len() && x.iter().zip(y).all(|(v, w)| same_json(v, w)),

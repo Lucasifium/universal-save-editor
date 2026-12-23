@@ -11,6 +11,9 @@
 - Sniper Ghost Warrior 3: new screen for money, crafting parts, skill points, skills and the stash.
 - Sniper: Ghost Warrior 2: new screen for health, ammo, grenades and medkits.
 - Prey (2017): new screen for health, psi points, oxygen, items, crafting materials and weapons, Mooncrash included.
+- Suikoden I & II HD Remaster: changes to characters, gear and bags can be saved again instead of being refused.
+- OpenXcom: bases can be renamed and soldiers moved from one base to another.
+- Depth Hunter 2: the profile's checksum is written again after a change.
 - Hammerwatch: new screen for each player's class, money, lives, health, mana and potion, the difficulty and the modifiers.
 - Jagged Alliance: new screen for money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in.
 - The Elder Scrolls Adventures: Redguard: new screen for gold, potions and other supplies, and which items Cyrus carries.
