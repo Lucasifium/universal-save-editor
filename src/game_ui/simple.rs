@@ -923,7 +923,10 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         only_keeps(t.only, &[&raw, &shown])
                     }).map(|(r, (key, key_name))| (r, key, key_name)).collect();
                 let n = rows.len();
-                if n == 0 {
+                // A column no row has a value in (a Balatro stake no deck has won at) is left out
+                // rather than shown as an empty heading that widens the table.
+                let used: Vec<usize> = (0..t.cols.len()).filter(|&ci| rows.iter().any(|(_, key, _)| cx.get(&resolve(cx.root, &cell_path(t_path, key, t.cols[ci].1))).is_some())).collect();
+                if n == 0 || used.is_empty() && !t.cols.is_empty() {
                     continue;
                 }
                 panel(ui, &format!("{} ({n})", tr_text(t.title)), |ui| {
@@ -944,9 +947,6 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     ui.style_mut().spacing.scroll = egui::style::ScrollStyle::solid();
                     // The handle in the text colour: the button colour is too close to the track.
                     ui.style_mut().spacing.scroll.foreground_color = true;
-                    // A column no row has a value in (a Balatro stake no deck has won at) is left out
-                    // rather than shown as an empty heading that widens the table.
-                    let used: Vec<usize> = (0..t.cols.len()).filter(|&ci| rows.iter().any(|(_, key, _)| cx.get(&resolve(cx.root, &cell_path(t_path, key, t.cols[ci].1))).is_some())).collect();
                     egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt(("simple_table_scroll", i, ti)).show_locked(ui, |ui| {
                         egui::Grid::new(("simple_table", i, ti)).num_columns(used.len() + 1).spacing([8.0, 4.0]).striped(true).show(ui, |ui| {
                             ui.label("");

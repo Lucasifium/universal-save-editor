@@ -507,7 +507,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Sekiro character" => Game::Sekiro,
         "Terraria player" => Game::Terraria,
         "Terraria world" => Game::TerrariaWorld,
-        k if k.starts_with("Pok\u{00E9}mon") && k != crate::fmt::classics::PTCG => Game::Pokemon,
+        k if k.starts_with("Pok\u{00E9}mon") && ![crate::fmt::classics::PTCG, crate::fmt::classics::more::SNAP].contains(&k) => Game::Pokemon,
         crate::fmt::essentials::KIND if crate::fmt::essentials::is_infinite_fusion(root) => Game::InfiniteFusion,
         crate::fmt::essentials::KIND | crate::fmt::essentials_classic::KIND => Game::Essentials,
         "Fallout 1 save" | "Fallout 2 save" => Game::Fallout12,
@@ -2221,6 +2221,7 @@ mod tests {
         assert_eq!(detect("Elden Ring character", &json!({})), Some(Game::EldenRing));
         assert_eq!(detect("Pok\u{00E9}mon Crystal", &json!({})), Some(Game::Pokemon));
         assert_ne!(detect(crate::fmt::classics::PTCG, &json!({"Medals": {}})), Some(Game::Pokemon));
+        assert_ne!(detect(crate::fmt::classics::more::SNAP, &json!({"Progress": {}})), Some(Game::Pokemon));
         assert_eq!(detect("Lua table", &json!({"GAME": {"dollars": 4}, "cardAreas": {}})), Some(Game::Balatro));
         assert_eq!(detect("Lua table", &json!({"unlocked": {"j_joker": true}, "discovered": {}, "alerted": {}})), Some(Game::BalatroMeta));
         assert_eq!(detect("JSON", &json!({"playerData": {"geo": 1}})), Some(Game::HollowKnight));

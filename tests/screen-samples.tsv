@@ -2,6 +2,9 @@
 # status: `sample` = a public save of the game was opened on this screen and checked; `none` = no public save found yet.
 .hack	sample	public fixture from the game-tools-collection repository
 Diddy Kong Racing	sample	public fixtures from the game-tools-collection repository
+Final Fantasy (NES)	sample	public fixtures from the game-tools-collection repository
+Phantasy Star	sample	public fixtures from the game-tools-collection repository
+Pokémon Snap	sample	public fixtures from the game-tools-collection repository
 Pokémon Trading Card Game	sample	public fixtures from the game-tools-collection repository
 SevenDays	sample	public player files of game versions 1.0 to 2.x from server backup repositories (file versions 55 and 57)
 9 Kings	sample	public starter save from its author's site
@@ -423,6 +426,7 @@ Sonic Advance 2	sample	public fixtures from the game-tools-collection repository
 Sonic Advance 3	sample	public fixtures from the game-tools-collection repository
 Sonic Adventure 2	sample	public save files from a save-sharing site
 Sonic Mania	sample	public fixture from the sonic-mania-save-editor repository
+Sonic Rush	sample	public fixtures from the game-tools-collection repository
 Sons of the Forest: companions	sample	public save folders from two GitHub repositories
 Sons of the Forest: game clock	sample	public fixture from the ZTest repository
 Sons of the Forest: inventory	sample	public fixture from the ZTest repository
@@ -447,9 +451,11 @@ SULFUR	sample	public save from a save-sharing site
 Super Kirby Clash	sample	public sample save from the savegame-editors repository (MIT)
 Super Mario 64	sample	public fixture from the game-tools-collection repository
 Super Mario Bros. Wonder	sample	public save from a Switch save repository
+Super Mario Kart	sample	public fixtures from the game-tools-collection repository
 Super Mario Odyssey	sample	public saves from a Switch save repository and a save editor's repository
 Super Mario Sunshine	sample	public fixture from the game-tools-collection repository
 Super Metroid	sample	public fixture from the game-tools-collection repository
+Super Punch-Out!!	sample	public fixtures from the game-tools-collection repository
 Super Smash Bros. (N64)	sample	public fixture from the game-tools-collection repository
 Super Smash Bros. Brawl	sample	public fixtures from the game-tools-collection repository
 Super Smash Bros. Ultimate	sample	public sample system save from the savegame-editors repository (MIT)
@@ -563,6 +569,7 @@ Yakuza 4 Remastered	sample	public fixture from the Game-Saves repository
 Yakuza 5 Remastered	sample	public fixture from the Game-Saves repository
 Yakuza0	sample	public fixture from the Game-Saves repository
 YakuzaDe	sample	public fixture from the Game-Saves repository
+Yoshi's Story	sample	public fixtures from the game-tools-collection repository
 Youtubers Life	sample	public save from a save-sharing site
 Ys: The Oath in Felghana	sample	public 100% save from a save-sharing site
 theHunter: Call of the Wild	sample	public save from a save-sharing site

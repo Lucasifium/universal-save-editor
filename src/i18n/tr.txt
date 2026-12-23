@@ -54535,3 +54535,273 @@ Chaingun rounds
 
 Shurikens
 = Şurikenler
+
+100cc: Flower Cup
+= 100cc: Çiçek Kupası
+
+100cc: Mushroom Cup
+= 100cc: Mantar Kupası
+
+100cc: Special Cup
+= 100cc: Özel Kupa
+
+100cc: Star Cup
+= 100cc: Yıldız Kupası
+
+150cc: Flower Cup
+= 150cc: Çiçek Kupası
+
+150cc: Mushroom Cup
+= 150cc: Mantar Kupası
+
+150cc: Special Cup
+= 150cc: Özel Kupa
+
+150cc: Star Cup
+= 150cc: Yıldız Kupası
+
+50cc: Flower Cup
+= 50cc: Çiçek Kupası
+
+50cc: Mushroom Cup
+= 50cc: Mantar Kupası
+
+50cc: Star Cup
+= 50cc: Yıldız Kupası
+
+<ROM name>.sav or .dsv
+= <ROM adı>.sav veya .dsv
+
+Adamant
+= Adamant
+
+Air Orb lit
+= Hava küresi yanıyor
+
+Airship
+= Hava gemisi
+
+Alis
+= Alis
+
+An emulator's save file. A Pokémon without a photo in the report has no score to change.
+= Bir emülatör kaydı. Raporda fotoğrafı olmayan bir Pokémon'un değiştirilecek puanı yoktur.
+
+An emulator's save file. A weapon or armor that is worn is only shown: take it off in the game to change it here.
+= Bir emülatör kaydı. Kuşanılmış silah ve zırhlar yalnızca gösterilir: burada değiştirmek için oyunda çıkarın.
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists. The whole party shares one bag with room for 24 items.
+= Bir emülatör kaydı. Kullanılan her yuvanın kendi paneli ve listelerde kendi sütunu vardır. Tüm grup 24 eşyalık tek bir çantayı paylaşır.
+
+An emulator's save file. Times are in hundredths of a second: 6000 is one minute.
+= Bir emülatör kaydı. Süreler saniyenin yüzde biri cinsindendir: 6000 bir dakikadır.
+
+Beach
+= Plaj
+
+Best times
+= En iyi süreler
+
+Black Yoshi
+= Siyah Yoshi
+
+Bottle
+= Bottle
+
+Canoe
+= Canoe
+
+Challenge Score
+= Challenge Score
+
+Challenge scores
+= Meydan okuma puanları
+
+Chime
+= Chime
+
+Courses
+= Parkurlar
+
+Crown
+= Crown
+
+Cube
+= Cube
+
+Cups
+= Kupalar
+
+Dash Engine
+= Turbo motor
+
+Earth Orb lit
+= Toprak küresi yanıyor
+
+Fire Orb lit
+= Ateş küresi yanıyor
+
+Floater
+= Floater
+
+Game screen: Black and White Yoshi, the trial courses, and the best scores of the story and every course
+= Oyun ekranı: siyah ve beyaz Yoshi, deneme parkurları, hikâyenin ve her parkurun en iyi puanları
+
+Game screen: Meseta, the party's levels, HP, MP, stats and spells, and every item for all five slots
+= Oyun ekranı: Meseta, grubun seviyeleri, HP, MP, özellikleri ve büyüleri, beş yuvanın tüm eşyaları
+
+Game screen: gil, every hero's class, level, stats, weapons, armor and spells, the orbs, items and key items
+= Oyun ekranı: gil, her kahramanın sınıfı, seviyesi, özellikleri, silahları, zırhları ve büyüleri, küreler, eşyalar ve anahtar eşyalar
+
+Game screen: how far Sonic and Blaze have come, lives, Chaos Emeralds, Time Attack, the sound test and the score of every act
+= Oyun ekranı: Sonic ve Blaze'in ilerlemesi, canlar, Kaos Zümrütleri, zamana karşı yarış, ses testi ve her bölümün puanı
+
+Game screen: open courses, food, Pester Balls, Poké Flute and Dash Engine, challenge scores and the score of every photo in the report
+= Oyun ekranı: açık parkurlar, mama, Pester Ball, Poké Flüt ve turbo motor, meydan okuma puanları ve rapordaki her fotoğrafın puanı
+
+Game screen: the cups of all three classes and the best times and drivers of every track
+= Oyun ekranı: üç sınıfın kupaları ve her pistin en iyi süreleri ile sürücüleri
+
+Game screen: the last opponent beaten, wins, losses, circuit scores and best times for all eight slots
+= Oyun ekranı: yenilen son rakip, galibiyetler, yenilgiler, lig puanları ve sekiz yuvanın en iyi süreleri
+
+Heal
+= Heal
+
+Herb
+= Herb
+
+Hero 1
+= Kahraman 1
+
+Hero 2
+= Kahraman 2
+
+Hero 3
+= Kahraman 3
+
+Hero 4
+= Kahraman 4
+
+Lives: Blaze
+= Canlar: Blaze
+
+Lives: Sonic
+= Canlar: Sonic
+
+Lute
+= Lute
+
+Myau
+= Myau
+
+Noah
+= Noah
+
+Odin
+= Odin
+
+Oxyale
+= Oxyale
+
+PKMN Report
+= PKMN Report
+
+Pester Balls
+= Pester Ball
+
+Place 1
+= 1. sıra
+
+Place 2
+= 2. sıra
+
+Place 3
+= 3. sıra
+
+Place 4
+= 4. sıra
+
+Place 5
+= 5. sıra
+
+Poké Flute
+= Poké Flüt
+
+Pokémon Food
+= Pokémon maması
+
+Progress: Blaze
+= İlerleme: Blaze
+
+Progress: Sonic
+= İlerleme: Sonic
+
+Pure
+= Pure
+
+Rainbow Cloud
+= Gökkuşağı bulutu
+
+Report scores
+= Rapor puanları
+
+River
+= Nehir
+
+Rod
+= Rod
+
+Scores
+= Puanlar
+
+Slab
+= Slab
+
+Slot 5: party
+= Yuva 5: grup
+
+Soft
+= Soft
+
+Spell charges
+= Büyü hakları
+
+Story scores
+= Hikâye puanları
+
+TNT
+= TNT
+
+Tail
+= Tail
+
+Tent
+= Tent
+
+The emulator's save folder: Kega Fusion keeps it next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= Emülatörün kayıt klasörü: Kega Fusion dosyayı ROM'un yanında veya pil RAM klasöründe, RetroArch saves\\ içinde tutar
+
+There is no room left in this bag.
+= Bu çantada yer kalmadı.
+
+Time Attack
+= Zamana karşı
+
+Trial courses
+= Deneme parkurları
+
+Trial scores
+= Deneme puanları
+
+Tunnel
+= Tünel
+
+Valley
+= Vadi
+
+Water Orb lit
+= Su küresi yanıyor
+
+White Yoshi
+= Beyaz Yoshi

@@ -54690,3 +54690,273 @@ Chaingun rounds
 
 Shurikens
 = Shuriken
+
+100cc: Flower Cup
+= 100cc: Copa Flor
+
+100cc: Mushroom Cup
+= 100cc: Copa Champiñón
+
+100cc: Special Cup
+= 100cc: Copa Especial
+
+100cc: Star Cup
+= 100cc: Copa Estrella
+
+150cc: Flower Cup
+= 150cc: Copa Flor
+
+150cc: Mushroom Cup
+= 150cc: Copa Champiñón
+
+150cc: Special Cup
+= 150cc: Copa Especial
+
+150cc: Star Cup
+= 150cc: Copa Estrella
+
+50cc: Flower Cup
+= 50cc: Copa Flor
+
+50cc: Mushroom Cup
+= 50cc: Copa Champiñón
+
+50cc: Star Cup
+= 50cc: Copa Estrella
+
+<ROM name>.sav or .dsv
+= <nombre de la ROM>.sav o .dsv
+
+Adamant
+= Adamant
+
+Air Orb lit
+= Orbe de aire encendido
+
+Airship
+= Aeronave
+
+Alis
+= Alis
+
+An emulator's save file. A Pokémon without a photo in the report has no score to change.
+= Un archivo de guardado de emulador. Un Pokémon sin foto en el informe no tiene puntuación que cambiar.
+
+An emulator's save file. A weapon or armor that is worn is only shown: take it off in the game to change it here.
+= Un archivo de guardado de emulador. Las armas y armaduras puestas solo se muestran: quítalas en el juego para cambiarlas aquí.
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists. The whole party shares one bag with room for 24 items.
+= Un archivo de guardado de emulador. Cada ranura en uso tiene su propio panel y su propia columna en las listas. Todo el grupo comparte una bolsa con espacio para 24 objetos.
+
+An emulator's save file. Times are in hundredths of a second: 6000 is one minute.
+= Un archivo de guardado de emulador. Los tiempos están en centésimas de segundo: 6000 es un minuto.
+
+Beach
+= Playa
+
+Best times
+= Mejores tiempos
+
+Black Yoshi
+= Yoshi negro
+
+Bottle
+= Bottle
+
+Canoe
+= Canoe
+
+Challenge Score
+= Challenge Score
+
+Challenge scores
+= Puntuaciones de desafío
+
+Chime
+= Chime
+
+Courses
+= Recorridos
+
+Crown
+= Crown
+
+Cube
+= Cube
+
+Cups
+= Copas
+
+Dash Engine
+= Motor turbo
+
+Earth Orb lit
+= Orbe de tierra encendido
+
+Fire Orb lit
+= Orbe de fuego encendido
+
+Floater
+= Floater
+
+Game screen: Black and White Yoshi, the trial courses, and the best scores of the story and every course
+= Pantalla del juego: Yoshi negro y blanco, las pistas de práctica y las mejores puntuaciones de la historia y de cada pista
+
+Game screen: Meseta, the party's levels, HP, MP, stats and spells, and every item for all five slots
+= Pantalla del juego: Meseta, los niveles, PV, PM, atributos y hechizos del grupo, y todos los objetos de las cinco ranuras
+
+Game screen: gil, every hero's class, level, stats, weapons, armor and spells, the orbs, items and key items
+= Pantalla del juego: gil, clase, nivel, atributos, armas, armaduras y hechizos de cada héroe, los orbes, objetos y objetos clave
+
+Game screen: how far Sonic and Blaze have come, lives, Chaos Emeralds, Time Attack, the sound test and the score of every act
+= Pantalla del juego: el avance de Sonic y Blaze, vidas, Chaos Emeralds, contrarreloj, prueba de sonido y la puntuación de cada acto
+
+Game screen: open courses, food, Pester Balls, Poké Flute and Dash Engine, challenge scores and the score of every photo in the report
+= Pantalla del juego: recorridos abiertos, comida, bolas molestas, Poké Flauta y motor turbo, puntuaciones de desafío y la de cada foto del informe
+
+Game screen: the cups of all three classes and the best times and drivers of every track
+= Pantalla del juego: las copas de las tres cilindradas y los mejores tiempos y pilotos de cada pista
+
+Game screen: the last opponent beaten, wins, losses, circuit scores and best times for all eight slots
+= Pantalla del juego: el último rival vencido, victorias, derrotas, puntuaciones de los circuitos y mejores tiempos de las ocho ranuras
+
+Heal
+= Heal
+
+Herb
+= Herb
+
+Hero 1
+= Héroe 1
+
+Hero 2
+= Héroe 2
+
+Hero 3
+= Héroe 3
+
+Hero 4
+= Héroe 4
+
+Lives: Blaze
+= Vidas: Blaze
+
+Lives: Sonic
+= Vidas: Sonic
+
+Lute
+= Lute
+
+Myau
+= Myau
+
+Noah
+= Noah
+
+Odin
+= Odin
+
+Oxyale
+= Oxyale
+
+PKMN Report
+= PKMN Report
+
+Pester Balls
+= Bolas molestas
+
+Place 1
+= Puesto 1
+
+Place 2
+= Puesto 2
+
+Place 3
+= Puesto 3
+
+Place 4
+= Puesto 4
+
+Place 5
+= Puesto 5
+
+Poké Flute
+= Poké Flauta
+
+Pokémon Food
+= Comida Pokémon
+
+Progress: Blaze
+= Progreso: Blaze
+
+Progress: Sonic
+= Progreso: Sonic
+
+Pure
+= Pure
+
+Rainbow Cloud
+= Nube arcoíris
+
+Report scores
+= Puntuaciones del informe
+
+River
+= Río
+
+Rod
+= Rod
+
+Scores
+= Puntuaciones
+
+Slab
+= Slab
+
+Slot 5: party
+= Ranura 5: grupo
+
+Soft
+= Soft
+
+Spell charges
+= Cargas de hechizo
+
+Story scores
+= Puntuaciones de la historia
+
+TNT
+= TNT
+
+Tail
+= Tail
+
+Tent
+= Tent
+
+The emulator's save folder: Kega Fusion keeps it next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= La carpeta de guardado del emulador: Kega Fusion lo deja junto a la ROM o en su carpeta de RAM con batería, RetroArch en saves\\
+
+There is no room left in this bag.
+= No queda sitio en esta bolsa.
+
+Time Attack
+= Contrarreloj
+
+Trial courses
+= Pistas de práctica
+
+Trial scores
+= Puntuaciones de práctica
+
+Tunnel
+= Túnel
+
+Valley
+= Valle
+
+Water Orb lit
+= Orbe de agua encendido
+
+White Yoshi
+= Yoshi blanco

@@ -4145,3 +4145,905 @@ dkr	Trophies	Snowflake Mountain	b	28	n0.2	0	3	dkr.trophies
 dkr	Keys	Dragon Forest	20	28	b4	0	0	dkr.keys
 dkr	Trophies	Dragon Forest	b	28	n2.2	0	3	dkr.trophies
 dkr	Trophies	Future Fun Land	b	28	n4.2	0	3	dkr.trophies
+=ff1.classes	0:Fighter	1:Thief	2:Black Belt	3:Red Mage	4:White Mage	5:Black Mage	6:Knight	7:Ninja	8:Master	9:Red Wizard	10:White Wizard	11:Black Wizard
+=ff1.conditions	0:Healthy	1:Dead	2:Stone	3:Poisoned
+=ff1.weapons	0:Nothing	1:Wooden Nunchuck	2:Small Dagger	3:Wooden Staff	4:Rapier	5:Iron Hammer	6:Short Sword	7:Hand Axe	8:Scimitar	9:Iron Nunchuck	10:Large Dagger	11:Iron Staff	12:Sabre	13:Long Sword	14:Great Axe	15:Falchion	16:Silver Knife	17:Silver Sword	18:Silver Hammer	19:Silver Axe	20:Flame Sword	21:Ice Sword	22:Dragon Sword	23:Giant Sword	24:Sun Sword	25:Coral Sword	26:Were Sword	27:Rune Sword	28:Power Staff	29:Light Axe	30:Heal Staff	31:Mage Staff	32:Defense	33:Wizard Staff	34:Vorpal	35:CatClaw	36:Thor's Hammer	37:Bane Sword	38:Katana	39:Xcalber	40:Masmune
+=ff1.armours	0:Nothing	1:Cloth	2:Wooden Armor	3:Chain Armor	4:Iron Armor	5:Steel Armor	6:Silver Armor	7:Flame Armor	8:Ice Armor	9:Opal Armor	10:Dragon Armor	11:Copper Bracelet	12:Silver Bracelet	13:Gold Bracelet	14:Opal Bracelet	15:White Shirt	16:Black Shirt	17:Wooden Shield	18:Iron Shield	19:Silver Shield	20:Flame Shield	21:Ice Shield	22:Opal Shield	23:Aegis Shield	24:Buckler	25:Protective Cape	26:Cap	27:Wooden Helmet	28:Iron Helmet	29:Silver Helmet	30:Opal Helmet	31:Heal Helmet	32:Ribbon	33:Gloves	34:Copper Gauntlet	35:Iron Gauntlet	36:Silver Gauntlet	37:Zeus Gauntlet	38:Power Gauntlet	39:Opal Gauntlet	40:Protective Ring
+=ff1.magic1	0:None	1:CURE	2:HARM	3:FOG	4:RUSE	5:FIRE	6:SLEP	7:LOCK	8:LIT
+=ff1.magic2	0:None	1:LAMP	2:MUTE	3:ALIT	4:INVS	5:ICE	6:DARK	7:TMPR	8:SLOW
+=ff1.magic3	0:None	1:CUR2	2:HRM2	3:AFIR	4:HEAL	5:FIR2	6:HOLD	7:LIT2	8:LOK2
+=ff1.magic4	0:None	1:PURE	2:FEAR	3:AICE	4:AMUT	5:SLP2	6:FAST	7:CONF	8:ICE2
+=ff1.magic5	0:None	1:CUR3	2:LIFE	3:HRM3	4:HEL2	5:FIR3	6:BANE	7:WARP	8:SLO2
+=ff1.magic6	0:None	1:SOFT	2:EXIT	3:FOG2	4:INV2	5:LIT3	6:RUB	7:QAKE	8:STUN
+=ff1.magic7	0:None	1:CUR4	2:HRM4	3:ARUB	4:HEL3	5:ICE3	6:BRAK	7:SABR	8:BLND
+=ff1.magic8	0:None	1:LIF2	2:FADE	3:WALL	4:XFER	5:NUKE	6:STOP	7:ZAP!	8:XXXX
+=smk.cups	0:Not won	1:Gold	2:Silver	3:Bronze
+=smk.drivers	0:Mario	1:Luigi	2:Bowser	3:Princess	4:Donkey Kong Jr.	5:Koopa Troopa	6:Toad	7:Yoshi
+=ps.Alis.battle	0:None	1:Heal	2:Heal, Bye	3:Heal, Bye, Chat	4:Heal, Bye, Chat, Fire	5:Heal, Bye, Chat, Fire, Rope
+=ps.Alis.menu	0:None	1:Heal	2:Heal, Fly
+=ps.Myau.battle	0:None	1:Cure	2:Cure, Terror	3:Cure, Terror, Wall	4:Cure, Terror, Wall, Help
+=ps.Myau.menu	0:None	1:Cure	2:Cure, Trap	3:Cure, Trap, Exit
+=ps.Noah.battle	0:None	1:Fire	2:Fire, Telepathy	3:Fire, Telepathy, Wind	4:Fire, Telepathy, Wind, Protect	5:Fire, Telepathy, Wind, Protect, Thunder
+=ps.Noah.menu	0:None	1:Cure	2:Cure, Exit	3:Cure, Exit, Trap	4:Cure, Exit, Trap, Open	5:Cure, Exit, Trap, Open, Rise
+=spo.last	0:Nobody yet	1:Gabby Jay	2:Bear Hugger	3:Piston Hurricane	4:Bald Bull	5:Bob Charlie	6:Dragon Chan	7:Masked Muscle	8:Mr. Sandman	9:Aran Ryan	10:Heike Kagero	11:Mad Clown	12:Super Macho Man	13:Narcis Prince	14:Hoy Quarlow	15:Rick Bruiser	16:Nick Bruiser
+=snap.courses	0:Beach	1:Everything up to Tunnel	2:Everything up to Volcano	3:Everything up to River	4:Everything up to Cave	5:Everything up to Valley	6:Everything up to Rainbow Cloud
+=sr.sonic	0:Zone 1	1:Zone 1: boss	2:Zone 1 cleared	3:Zone 2	4:Zone 2: boss	5:Zone 2 cleared	7:Zone 3	8:Zone 3: boss	9:Zone 3 cleared	11:Zone 4	12:Zone 4: boss	13:Zone 4 cleared	14:Cutscene 1	15:Zone 5	16:Zone 5: boss	17:Zone 5 cleared	18:Cutscene 2	19:Zone 6	20:Zone 6: boss	21:Zone 6 cleared	22:Zone 7	23:Zone 7: boss	24:Zone 7 cleared	25:Final Zone	26:Final Zone cleared
+=sr.blaze	0:Cutscene 1	1:Zone 1	2:Zone 1: boss	3:Zone 1 cleared	5:Zone 2	6:Zone 2: boss	7:Zone 2 cleared	8:Zone 3	9:Zone 3: boss	10:Zone 3 cleared	11:Cutscene 2	12:Zone 4	13:Zone 4: boss	14:Zone 4 cleared	15:Cutscene 3	16:Zone 5	17:Zone 5: boss	18:Zone 5 cleared	19:Cutscene 4	20:Zone 6	21:Zone 6: boss	22:Zone 6 cleared	23:Cutscene 5	24:Zone 7	25:Zone 7: boss	26:Zone 7 cleared	27:Final Zone	28:Final Zone cleared
+ff1	Status	Gil	41C	0	u24	0	999999	
+ff1	Status	Fire Orb lit	432	0	b0	0	1	
+ff1	Status	Water Orb lit	433	0	b0	0	1	
+ff1	Status	Air Orb lit	434	0	b0	0	1	
+ff1	Status	Earth Orb lit	435	0	b0	0	1	
+ff1	Status	Ship	400	0	b0	0	1	
+ff1	Status	Airship	404	0	b0	0	1	
+ff1	Party	Class	500	0	u8	0	0	ff1.classes
+ff1	Party	Level	526	0	less8	1	50	
+ff1	Party	Experience	507	0	u24	0	999999	
+ff1	Party	HP	50A	0	u16	0	999	
+ff1	Party	Highest HP	50C	0	u16	1	999	
+ff1	Party	Condition	501	0	u8	0	0	ff1.conditions
+ff1	Party	Strength	510	0	u8	0	99	
+ff1	Party	Agility	511	0	u8	0	99	
+ff1	Party	Intelligence	512	0	u8	0	99	
+ff1	Party	Vitality	513	0	u8	0	99	
+ff1	Party	Luck	514	0	u8	0	99	
+ff1	Weapons	Weapon 1	518	0	worn	0	0	ff1.weapons
+ff1	Weapons	Weapon 2	519	0	worn	0	0	ff1.weapons
+ff1	Weapons	Weapon 3	51A	0	worn	0	0	ff1.weapons
+ff1	Weapons	Weapon 4	51B	0	worn	0	0	ff1.weapons
+ff1	Armor	Armor 1	51C	0	worn	0	0	ff1.armours
+ff1	Armor	Armor 2	51D	0	worn	0	0	ff1.armours
+ff1	Armor	Armor 3	51E	0	worn	0	0	ff1.armours
+ff1	Armor	Armor 4	51F	0	worn	0	0	ff1.armours
+ff1	Spells	Level 1, spell 1	700	0	u8	0	0	ff1.magic1
+ff1	Spells	Level 1, spell 2	701	0	u8	0	0	ff1.magic1
+ff1	Spells	Level 1, spell 3	702	0	u8	0	0	ff1.magic1
+ff1	Spells	Level 2, spell 1	704	0	u8	0	0	ff1.magic2
+ff1	Spells	Level 2, spell 2	705	0	u8	0	0	ff1.magic2
+ff1	Spells	Level 2, spell 3	706	0	u8	0	0	ff1.magic2
+ff1	Spells	Level 3, spell 1	708	0	u8	0	0	ff1.magic3
+ff1	Spells	Level 3, spell 2	709	0	u8	0	0	ff1.magic3
+ff1	Spells	Level 3, spell 3	70A	0	u8	0	0	ff1.magic3
+ff1	Spells	Level 4, spell 1	70C	0	u8	0	0	ff1.magic4
+ff1	Spells	Level 4, spell 2	70D	0	u8	0	0	ff1.magic4
+ff1	Spells	Level 4, spell 3	70E	0	u8	0	0	ff1.magic4
+ff1	Spells	Level 5, spell 1	710	0	u8	0	0	ff1.magic5
+ff1	Spells	Level 5, spell 2	711	0	u8	0	0	ff1.magic5
+ff1	Spells	Level 5, spell 3	712	0	u8	0	0	ff1.magic5
+ff1	Spells	Level 6, spell 1	714	0	u8	0	0	ff1.magic6
+ff1	Spells	Level 6, spell 2	715	0	u8	0	0	ff1.magic6
+ff1	Spells	Level 6, spell 3	716	0	u8	0	0	ff1.magic6
+ff1	Spells	Level 7, spell 1	718	0	u8	0	0	ff1.magic7
+ff1	Spells	Level 7, spell 2	719	0	u8	0	0	ff1.magic7
+ff1	Spells	Level 7, spell 3	71A	0	u8	0	0	ff1.magic7
+ff1	Spells	Level 8, spell 1	71C	0	u8	0	0	ff1.magic8
+ff1	Spells	Level 8, spell 2	71D	0	u8	0	0	ff1.magic8
+ff1	Spells	Level 8, spell 3	71E	0	u8	0	0	ff1.magic8
+ff1	Spell charges	Level 1, left	720	0	u8	0	9	
+ff1	Spell charges	Level 1, most	728	0	u8	0	9	
+ff1	Spell charges	Level 2, left	721	0	u8	0	9	
+ff1	Spell charges	Level 2, most	729	0	u8	0	9	
+ff1	Spell charges	Level 3, left	722	0	u8	0	9	
+ff1	Spell charges	Level 3, most	72A	0	u8	0	9	
+ff1	Spell charges	Level 4, left	723	0	u8	0	9	
+ff1	Spell charges	Level 4, most	72B	0	u8	0	9	
+ff1	Spell charges	Level 5, left	724	0	u8	0	9	
+ff1	Spell charges	Level 5, most	72C	0	u8	0	9	
+ff1	Spell charges	Level 6, left	725	0	u8	0	9	
+ff1	Spell charges	Level 6, most	72D	0	u8	0	9	
+ff1	Spell charges	Level 7, left	726	0	u8	0	9	
+ff1	Spell charges	Level 7, most	72E	0	u8	0	9	
+ff1	Spell charges	Level 8, left	727	0	u8	0	9	
+ff1	Spell charges	Level 8, most	72F	0	u8	0	9	
+ff1	Items	Tent	436	0	u8	0	99	
+ff1	Items	Cabin	437	0	u8	0	99	
+ff1	Items	House	438	0	u8	0	99	
+ff1	Items	Heal	439	0	u8	0	99	
+ff1	Items	Pure	43A	0	u8	0	99	
+ff1	Items	Soft	43B	0	u8	0	99	
+ff1	Key items	Lute	421	0	b0	0	1	
+ff1	Key items	Crown	422	0	b0	0	1	
+ff1	Key items	Crystal	423	0	b0	0	1	
+ff1	Key items	Herb	424	0	b0	0	1	
+ff1	Key items	Key	425	0	b0	0	1	
+ff1	Key items	TNT	426	0	b0	0	1	
+ff1	Key items	Adamant	427	0	b0	0	1	
+ff1	Key items	Slab	428	0	b0	0	1	
+ff1	Key items	Ruby	429	0	b0	0	1	
+ff1	Key items	Rod	42A	0	b0	0	1	
+ff1	Key items	Floater	42B	0	b0	0	1	
+ff1	Key items	Chime	42C	0	b0	0	1	
+ff1	Key items	Tail	42D	0	b0	0	1	
+ff1	Key items	Cube	42E	0	b0	0	1	
+ff1	Key items	Bottle	42F	0	b0	0	1	
+ff1	Key items	Oxyale	430	0	b0	0	1	
+ff1	Key items	Canoe	431	0	canoe	0	1	
+smk	Cups	50cc: Mushroom Cup	7F2	0	n2.2	0	3	smk.cups
+smk	Cups	50cc: Flower Cup	7F3	0	n2.2	0	3	smk.cups
+smk	Cups	50cc: Star Cup	7F4	0	n2.2	0	3	smk.cups
+smk	Cups	100cc: Mushroom Cup	7F2	0	n0.2	0	3	smk.cups
+smk	Cups	100cc: Flower Cup	7F3	0	n0.2	0	3	smk.cups
+smk	Cups	100cc: Star Cup	7F4	0	n0.2	0	3	smk.cups
+smk	Cups	100cc: Special Cup	7F5	0	n0.2	0	3	smk.cups
+smk	Cups	150cc: Mushroom Cup	7F2	0	n4.2	0	3	smk.cups
+smk	Cups	150cc: Flower Cup	7F3	0	n4.2	0	3	smk.cups
+smk	Cups	150cc: Star Cup	7F4	0	n4.2	0	3	smk.cups
+smk	Cups	150cc: Special Cup	7F5	0	n4.2	0	3	smk.cups
+smk	Records	Mario Circuit 3: time 1	662	0	csm	0	59999	
+smk	Drivers	Mario Circuit 3: time 1	664	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 3: time 2	665	0	csm	0	59999	
+smk	Drivers	Mario Circuit 3: time 2	667	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 3: time 3	668	0	csm	0	59999	
+smk	Drivers	Mario Circuit 3: time 3	66A	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 3: time 4	66B	0	csm	0	59999	
+smk	Drivers	Mario Circuit 3: time 4	66D	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 3: time 5	66E	0	csm	0	59999	
+smk	Drivers	Mario Circuit 3: time 5	670	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 3: best lap	671	0	csm	0	59999	
+smk	Drivers	Mario Circuit 3: best lap	673	0	driver	0	0	smk.drivers
+smk	Records	Ghost Valley 2: time 1	676	0	csm	0	59999	
+smk	Drivers	Ghost Valley 2: time 1	678	0	driver	0	0	smk.drivers
+smk	Records	Ghost Valley 2: time 2	679	0	csm	0	59999	
+smk	Drivers	Ghost Valley 2: time 2	67B	0	driver	0	0	smk.drivers
+smk	Records	Ghost Valley 2: time 3	67C	0	csm	0	59999	
+smk	Drivers	Ghost Valley 2: time 3	67E	0	driver	0	0	smk.drivers
+smk	Records	Ghost Valley 2: time 4	67F	0	csm	0	59999	
+smk	Drivers	Ghost Valley 2: time 4	681	0	driver	0	0	smk.drivers
+smk	Records	Ghost Valley 2: time 5	682	0	csm	0	59999	
+smk	Drivers	Ghost Valley 2: time 5	684	0	driver	0	0	smk.drivers
+smk	Records	Ghost Valley 2: best lap	685	0	csm	0	59999	
+smk	Drivers	Ghost Valley 2: best lap	687	0	driver	0	0	smk.drivers
+smk	Records	Donut Plains 2: time 1	68A	0	csm	0	59999	
+smk	Drivers	Donut Plains 2: time 1	68C	0	driver	0	0	smk.drivers
+smk	Records	Donut Plains 2: time 2	68D	0	csm	0	59999	
+smk	Drivers	Donut Plains 2: time 2	68F	0	driver	0	0	smk.drivers
+smk	Records	Donut Plains 2: time 3	690	0	csm	0	59999	
+smk	Drivers	Donut Plains 2: time 3	692	0	driver	0	0	smk.drivers
+smk	Records	Donut Plains 2: time 4	693	0	csm	0	59999	
+smk	Drivers	Donut Plains 2: time 4	695	0	driver	0	0	smk.drivers
+smk	Records	Donut Plains 2: time 5	696	0	csm	0	59999	
+smk	Drivers	Donut Plains 2: time 5	698	0	driver	0	0	smk.drivers
+smk	Records	Donut Plains 2: best lap	699	0	csm	0	59999	
+smk	Drivers	Donut Plains 2: best lap	69B	0	driver	0	0	smk.drivers
+smk	Records	Bowser Castle 2: time 1	69E	0	csm	0	59999	
+smk	Drivers	Bowser Castle 2: time 1	6A0	0	driver	0	0	smk.drivers
+smk	Records	Bowser Castle 2: time 2	6A1	0	csm	0	59999	
+smk	Drivers	Bowser Castle 2: time 2	6A3	0	driver	0	0	smk.drivers
+smk	Records	Bowser Castle 2: time 3	6A4	0	csm	0	59999	
+smk	Drivers	Bowser Castle 2: time 3	6A6	0	driver	0	0	smk.drivers
+smk	Records	Bowser Castle 2: time 4	6A7	0	csm	0	59999	
+smk	Drivers	Bowser Castle 2: time 4	6A9	0	driver	0	0	smk.drivers
+smk	Records	Bowser Castle 2: time 5	6AA	0	csm	0	59999	
+smk	Drivers	Bowser Castle 2: time 5	6AC	0	driver	0	0	smk.drivers
+smk	Records	Bowser Castle 2: best lap	6AD	0	csm	0	59999	
+smk	Drivers	Bowser Castle 2: best lap	6AF	0	driver	0	0	smk.drivers
+smk	Records	Vanilla Lake 2: time 1	6B2	0	csm	0	59999	
+smk	Drivers	Vanilla Lake 2: time 1	6B4	0	driver	0	0	smk.drivers
+smk	Records	Vanilla Lake 2: time 2	6B5	0	csm	0	59999	
+smk	Drivers	Vanilla Lake 2: time 2	6B7	0	driver	0	0	smk.drivers
+smk	Records	Vanilla Lake 2: time 3	6B8	0	csm	0	59999	
+smk	Drivers	Vanilla Lake 2: time 3	6BA	0	driver	0	0	smk.drivers
+smk	Records	Vanilla Lake 2: time 4	6BB	0	csm	0	59999	
+smk	Drivers	Vanilla Lake 2: time 4	6BD	0	driver	0	0	smk.drivers
+smk	Records	Vanilla Lake 2: time 5	6BE	0	csm	0	59999	
+smk	Drivers	Vanilla Lake 2: time 5	6C0	0	driver	0	0	smk.drivers
+smk	Records	Vanilla Lake 2: best lap	6C1	0	csm	0	59999	
+smk	Drivers	Vanilla Lake 2: best lap	6C3	0	driver	0	0	smk.drivers
+smk	Records	Rainbow Road: time 1	6C6	0	csm	0	59999	
+smk	Drivers	Rainbow Road: time 1	6C8	0	driver	0	0	smk.drivers
+smk	Records	Rainbow Road: time 2	6C9	0	csm	0	59999	
+smk	Drivers	Rainbow Road: time 2	6CB	0	driver	0	0	smk.drivers
+smk	Records	Rainbow Road: time 3	6CC	0	csm	0	59999	
+smk	Drivers	Rainbow Road: time 3	6CE	0	driver	0	0	smk.drivers
+smk	Records	Rainbow Road: time 4	6CF	0	csm	0	59999	
+smk	Drivers	Rainbow Road: time 4	6D1	0	driver	0	0	smk.drivers
+smk	Records	Rainbow Road: time 5	6D2	0	csm	0	59999	
+smk	Drivers	Rainbow Road: time 5	6D4	0	driver	0	0	smk.drivers
+smk	Records	Rainbow Road: best lap	6D5	0	csm	0	59999	
+smk	Drivers	Rainbow Road: best lap	6D7	0	driver	0	0	smk.drivers
+smk	Records	Koopa Beach 2: time 1	6DA	0	csm	0	59999	
+smk	Drivers	Koopa Beach 2: time 1	6DC	0	driver	0	0	smk.drivers
+smk	Records	Koopa Beach 2: time 2	6DD	0	csm	0	59999	
+smk	Drivers	Koopa Beach 2: time 2	6DF	0	driver	0	0	smk.drivers
+smk	Records	Koopa Beach 2: time 3	6E0	0	csm	0	59999	
+smk	Drivers	Koopa Beach 2: time 3	6E2	0	driver	0	0	smk.drivers
+smk	Records	Koopa Beach 2: time 4	6E3	0	csm	0	59999	
+smk	Drivers	Koopa Beach 2: time 4	6E5	0	driver	0	0	smk.drivers
+smk	Records	Koopa Beach 2: time 5	6E6	0	csm	0	59999	
+smk	Drivers	Koopa Beach 2: time 5	6E8	0	driver	0	0	smk.drivers
+smk	Records	Koopa Beach 2: best lap	6E9	0	csm	0	59999	
+smk	Drivers	Koopa Beach 2: best lap	6EB	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 1: time 1	6EE	0	csm	0	59999	
+smk	Drivers	Mario Circuit 1: time 1	6F0	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 1: time 2	6F1	0	csm	0	59999	
+smk	Drivers	Mario Circuit 1: time 2	6F3	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 1: time 3	6F4	0	csm	0	59999	
+smk	Drivers	Mario Circuit 1: time 3	6F6	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 1: time 4	6F7	0	csm	0	59999	
+smk	Drivers	Mario Circuit 1: time 4	6F9	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 1: time 5	6FA	0	csm	0	59999	
+smk	Drivers	Mario Circuit 1: time 5	6FC	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 1: best lap	6FD	0	csm	0	59999	
+smk	Drivers	Mario Circuit 1: best lap	6FF	0	driver	0	0	smk.drivers
+smk	Records	Ghost Valley 3: time 1	702	0	csm	0	59999	
+smk	Drivers	Ghost Valley 3: time 1	704	0	driver	0	0	smk.drivers
+smk	Records	Ghost Valley 3: time 2	705	0	csm	0	59999	
+smk	Drivers	Ghost Valley 3: time 2	707	0	driver	0	0	smk.drivers
+smk	Records	Ghost Valley 3: time 3	708	0	csm	0	59999	
+smk	Drivers	Ghost Valley 3: time 3	70A	0	driver	0	0	smk.drivers
+smk	Records	Ghost Valley 3: time 4	70B	0	csm	0	59999	
+smk	Drivers	Ghost Valley 3: time 4	70D	0	driver	0	0	smk.drivers
+smk	Records	Ghost Valley 3: time 5	70E	0	csm	0	59999	
+smk	Drivers	Ghost Valley 3: time 5	710	0	driver	0	0	smk.drivers
+smk	Records	Ghost Valley 3: best lap	711	0	csm	0	59999	
+smk	Drivers	Ghost Valley 3: best lap	713	0	driver	0	0	smk.drivers
+smk	Records	Bowser Castle 3: time 1	716	0	csm	0	59999	
+smk	Drivers	Bowser Castle 3: time 1	718	0	driver	0	0	smk.drivers
+smk	Records	Bowser Castle 3: time 2	719	0	csm	0	59999	
+smk	Drivers	Bowser Castle 3: time 2	71B	0	driver	0	0	smk.drivers
+smk	Records	Bowser Castle 3: time 3	71C	0	csm	0	59999	
+smk	Drivers	Bowser Castle 3: time 3	71E	0	driver	0	0	smk.drivers
+smk	Records	Bowser Castle 3: time 4	71F	0	csm	0	59999	
+smk	Drivers	Bowser Castle 3: time 4	721	0	driver	0	0	smk.drivers
+smk	Records	Bowser Castle 3: time 5	722	0	csm	0	59999	
+smk	Drivers	Bowser Castle 3: time 5	724	0	driver	0	0	smk.drivers
+smk	Records	Bowser Castle 3: best lap	725	0	csm	0	59999	
+smk	Drivers	Bowser Castle 3: best lap	727	0	driver	0	0	smk.drivers
+smk	Records	Choco Island 2: time 1	72A	0	csm	0	59999	
+smk	Drivers	Choco Island 2: time 1	72C	0	driver	0	0	smk.drivers
+smk	Records	Choco Island 2: time 2	72D	0	csm	0	59999	
+smk	Drivers	Choco Island 2: time 2	72F	0	driver	0	0	smk.drivers
+smk	Records	Choco Island 2: time 3	730	0	csm	0	59999	
+smk	Drivers	Choco Island 2: time 3	732	0	driver	0	0	smk.drivers
+smk	Records	Choco Island 2: time 4	733	0	csm	0	59999	
+smk	Drivers	Choco Island 2: time 4	735	0	driver	0	0	smk.drivers
+smk	Records	Choco Island 2: time 5	736	0	csm	0	59999	
+smk	Drivers	Choco Island 2: time 5	738	0	driver	0	0	smk.drivers
+smk	Records	Choco Island 2: best lap	739	0	csm	0	59999	
+smk	Drivers	Choco Island 2: best lap	73B	0	driver	0	0	smk.drivers
+smk	Records	Donut Plains 3: time 1	73E	0	csm	0	59999	
+smk	Drivers	Donut Plains 3: time 1	740	0	driver	0	0	smk.drivers
+smk	Records	Donut Plains 3: time 2	741	0	csm	0	59999	
+smk	Drivers	Donut Plains 3: time 2	743	0	driver	0	0	smk.drivers
+smk	Records	Donut Plains 3: time 3	744	0	csm	0	59999	
+smk	Drivers	Donut Plains 3: time 3	746	0	driver	0	0	smk.drivers
+smk	Records	Donut Plains 3: time 4	747	0	csm	0	59999	
+smk	Drivers	Donut Plains 3: time 4	749	0	driver	0	0	smk.drivers
+smk	Records	Donut Plains 3: time 5	74A	0	csm	0	59999	
+smk	Drivers	Donut Plains 3: time 5	74C	0	driver	0	0	smk.drivers
+smk	Records	Donut Plains 3: best lap	74D	0	csm	0	59999	
+smk	Drivers	Donut Plains 3: best lap	74F	0	driver	0	0	smk.drivers
+smk	Records	Vanilla Lake 1: time 1	752	0	csm	0	59999	
+smk	Drivers	Vanilla Lake 1: time 1	754	0	driver	0	0	smk.drivers
+smk	Records	Vanilla Lake 1: time 2	755	0	csm	0	59999	
+smk	Drivers	Vanilla Lake 1: time 2	757	0	driver	0	0	smk.drivers
+smk	Records	Vanilla Lake 1: time 3	758	0	csm	0	59999	
+smk	Drivers	Vanilla Lake 1: time 3	75A	0	driver	0	0	smk.drivers
+smk	Records	Vanilla Lake 1: time 4	75B	0	csm	0	59999	
+smk	Drivers	Vanilla Lake 1: time 4	75D	0	driver	0	0	smk.drivers
+smk	Records	Vanilla Lake 1: time 5	75E	0	csm	0	59999	
+smk	Drivers	Vanilla Lake 1: time 5	760	0	driver	0	0	smk.drivers
+smk	Records	Vanilla Lake 1: best lap	761	0	csm	0	59999	
+smk	Drivers	Vanilla Lake 1: best lap	763	0	driver	0	0	smk.drivers
+smk	Records	Koopa Beach 1: time 1	766	0	csm	0	59999	
+smk	Drivers	Koopa Beach 1: time 1	768	0	driver	0	0	smk.drivers
+smk	Records	Koopa Beach 1: time 2	769	0	csm	0	59999	
+smk	Drivers	Koopa Beach 1: time 2	76B	0	driver	0	0	smk.drivers
+smk	Records	Koopa Beach 1: time 3	76C	0	csm	0	59999	
+smk	Drivers	Koopa Beach 1: time 3	76E	0	driver	0	0	smk.drivers
+smk	Records	Koopa Beach 1: time 4	76F	0	csm	0	59999	
+smk	Drivers	Koopa Beach 1: time 4	771	0	driver	0	0	smk.drivers
+smk	Records	Koopa Beach 1: time 5	772	0	csm	0	59999	
+smk	Drivers	Koopa Beach 1: time 5	774	0	driver	0	0	smk.drivers
+smk	Records	Koopa Beach 1: best lap	775	0	csm	0	59999	
+smk	Drivers	Koopa Beach 1: best lap	777	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 4: time 1	77A	0	csm	0	59999	
+smk	Drivers	Mario Circuit 4: time 1	77C	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 4: time 2	77D	0	csm	0	59999	
+smk	Drivers	Mario Circuit 4: time 2	77F	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 4: time 3	780	0	csm	0	59999	
+smk	Drivers	Mario Circuit 4: time 3	782	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 4: time 4	783	0	csm	0	59999	
+smk	Drivers	Mario Circuit 4: time 4	785	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 4: time 5	786	0	csm	0	59999	
+smk	Drivers	Mario Circuit 4: time 5	788	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 4: best lap	789	0	csm	0	59999	
+smk	Drivers	Mario Circuit 4: best lap	78B	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 2: time 1	78E	0	csm	0	59999	
+smk	Drivers	Mario Circuit 2: time 1	790	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 2: time 2	791	0	csm	0	59999	
+smk	Drivers	Mario Circuit 2: time 2	793	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 2: time 3	794	0	csm	0	59999	
+smk	Drivers	Mario Circuit 2: time 3	796	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 2: time 4	797	0	csm	0	59999	
+smk	Drivers	Mario Circuit 2: time 4	799	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 2: time 5	79A	0	csm	0	59999	
+smk	Drivers	Mario Circuit 2: time 5	79C	0	driver	0	0	smk.drivers
+smk	Records	Mario Circuit 2: best lap	79D	0	csm	0	59999	
+smk	Drivers	Mario Circuit 2: best lap	79F	0	driver	0	0	smk.drivers
+smk	Records	Ghost Valley 1: time 1	7A2	0	csm	0	59999	
+smk	Drivers	Ghost Valley 1: time 1	7A4	0	driver	0	0	smk.drivers
+smk	Records	Ghost Valley 1: time 2	7A5	0	csm	0	59999	
+smk	Drivers	Ghost Valley 1: time 2	7A7	0	driver	0	0	smk.drivers
+smk	Records	Ghost Valley 1: time 3	7A8	0	csm	0	59999	
+smk	Drivers	Ghost Valley 1: time 3	7AA	0	driver	0	0	smk.drivers
+smk	Records	Ghost Valley 1: time 4	7AB	0	csm	0	59999	
+smk	Drivers	Ghost Valley 1: time 4	7AD	0	driver	0	0	smk.drivers
+smk	Records	Ghost Valley 1: time 5	7AE	0	csm	0	59999	
+smk	Drivers	Ghost Valley 1: time 5	7B0	0	driver	0	0	smk.drivers
+smk	Records	Ghost Valley 1: best lap	7B1	0	csm	0	59999	
+smk	Drivers	Ghost Valley 1: best lap	7B3	0	driver	0	0	smk.drivers
+smk	Records	Bowser Castle 1: time 1	7B6	0	csm	0	59999	
+smk	Drivers	Bowser Castle 1: time 1	7B8	0	driver	0	0	smk.drivers
+smk	Records	Bowser Castle 1: time 2	7B9	0	csm	0	59999	
+smk	Drivers	Bowser Castle 1: time 2	7BB	0	driver	0	0	smk.drivers
+smk	Records	Bowser Castle 1: time 3	7BC	0	csm	0	59999	
+smk	Drivers	Bowser Castle 1: time 3	7BE	0	driver	0	0	smk.drivers
+smk	Records	Bowser Castle 1: time 4	7BF	0	csm	0	59999	
+smk	Drivers	Bowser Castle 1: time 4	7C1	0	driver	0	0	smk.drivers
+smk	Records	Bowser Castle 1: time 5	7C2	0	csm	0	59999	
+smk	Drivers	Bowser Castle 1: time 5	7C4	0	driver	0	0	smk.drivers
+smk	Records	Bowser Castle 1: best lap	7C5	0	csm	0	59999	
+smk	Drivers	Bowser Castle 1: best lap	7C7	0	driver	0	0	smk.drivers
+smk	Records	Choco Island 1: time 1	7CA	0	csm	0	59999	
+smk	Drivers	Choco Island 1: time 1	7CC	0	driver	0	0	smk.drivers
+smk	Records	Choco Island 1: time 2	7CD	0	csm	0	59999	
+smk	Drivers	Choco Island 1: time 2	7CF	0	driver	0	0	smk.drivers
+smk	Records	Choco Island 1: time 3	7D0	0	csm	0	59999	
+smk	Drivers	Choco Island 1: time 3	7D2	0	driver	0	0	smk.drivers
+smk	Records	Choco Island 1: time 4	7D3	0	csm	0	59999	
+smk	Drivers	Choco Island 1: time 4	7D5	0	driver	0	0	smk.drivers
+smk	Records	Choco Island 1: time 5	7D6	0	csm	0	59999	
+smk	Drivers	Choco Island 1: time 5	7D8	0	driver	0	0	smk.drivers
+smk	Records	Choco Island 1: best lap	7D9	0	csm	0	59999	
+smk	Drivers	Choco Island 1: best lap	7DB	0	driver	0	0	smk.drivers
+smk	Records	Donut Plains 1: time 1	7DE	0	csm	0	59999	
+smk	Drivers	Donut Plains 1: time 1	7E0	0	driver	0	0	smk.drivers
+smk	Records	Donut Plains 1: time 2	7E1	0	csm	0	59999	
+smk	Drivers	Donut Plains 1: time 2	7E3	0	driver	0	0	smk.drivers
+smk	Records	Donut Plains 1: time 3	7E4	0	csm	0	59999	
+smk	Drivers	Donut Plains 1: time 3	7E6	0	driver	0	0	smk.drivers
+smk	Records	Donut Plains 1: time 4	7E7	0	csm	0	59999	
+smk	Drivers	Donut Plains 1: time 4	7E9	0	driver	0	0	smk.drivers
+smk	Records	Donut Plains 1: time 5	7EA	0	csm	0	59999	
+smk	Drivers	Donut Plains 1: time 5	7EC	0	driver	0	0	smk.drivers
+smk	Records	Donut Plains 1: best lap	7ED	0	csm	0	59999	
+smk	Drivers	Donut Plains 1: best lap	7EF	0	driver	0	0	smk.drivers
+ps	Party	Level	505	0	u8	1	30	
+ps	Party	Experience	503	0	info16	0	0	
+ps	Party	HP	501	0	u8	0	255	
+ps	Party	Highest HP	506	0	u8	1	255	
+ps	Party	MP	502	0	u8	0	255	
+ps	Party	Highest MP	507	0	u8	0	255	
+ps	Party	Attack	508	0	u8	0	255	
+ps	Party	Defense	509	0	u8	0	255	
+ps	Status	Meseta	5E0	0	u16	0	65535	
+ps	Spells	Alis: in battle	50E	0	u8	0	0	ps.Alis.battle
+ps	Spells	Alis: from the menu	50F	0	u8	0	0	ps.Alis.menu
+ps	Spells	Myau: in battle	51E	0	u8	0	0	ps.Myau.battle
+ps	Spells	Myau: from the menu	51F	0	u8	0	0	ps.Myau.menu
+ps	Spells	Noah: in battle	53E	0	u8	0	0	ps.Noah.battle
+ps	Spells	Noah: from the menu	53F	0	u8	0	0	ps.Noah.menu
+ps	Items	Wood Cane	5C0	0	own	1	24	
+ps	Items	Short Sword	5C0	0	own	2	24	
+ps	Items	Iron Sword	5C0	0	own	3	24	
+ps	Items	Wand	5C0	0	own	4	24	
+ps	Items	Iron Fang	5C0	0	own	5	24	
+ps	Items	Iron Axe	5C0	0	own	6	24	
+ps	Items	Titanium Sword	5C0	0	own	7	24	
+ps	Items	Ceramic Sword	5C0	0	own	8	24	
+ps	Items	Needle Gun	5C0	0	own	9	24	
+ps	Items	Silver Fang	5C0	0	own	10	24	
+ps	Items	Heat Gun	5C0	0	own	11	24	
+ps	Items	Light Saber	5C0	0	own	12	24	
+ps	Items	Laser Gun	5C0	0	own	13	24	
+ps	Items	Laconian Sword	5C0	0	own	14	24	
+ps	Items	Laconian Axe	5C0	0	own	15	24	
+ps	Items	Leather Armor	5C0	0	own	16	24	
+ps	Items	White Mantle	5C0	0	own	17	24	
+ps	Items	Light Suit	5C0	0	own	18	24	
+ps	Items	Iron Armor	5C0	0	own	19	24	
+ps	Items	Thick Fur	5C0	0	own	20	24	
+ps	Items	Zirconian Armor	5C0	0	own	21	24	
+ps	Items	Diamond Armor	5C0	0	own	22	24	
+ps	Items	Laconian Armor	5C0	0	own	23	24	
+ps	Items	Frad Mantle	5C0	0	own	24	24	
+ps	Items	Leather Shield	5C0	0	own	25	24	
+ps	Items	Bronze Shield	5C0	0	own	26	24	
+ps	Items	Iron Shield	5C0	0	own	27	24	
+ps	Items	Ceramic Shield	5C0	0	own	28	24	
+ps	Items	Gloves	5C0	0	own	29	24	
+ps	Items	Laser Shield	5C0	0	own	30	24	
+ps	Items	Mirror Shield	5C0	0	own	31	24	
+ps	Items	Laconian Shield	5C0	0	own	32	24	
+ps	Key items	Land Rover	5C0	0	own	33	24	
+ps	Key items	Hovercraft	5C0	0	own	34	24	
+ps	Key items	Ice Digger	5C0	0	own	35	24	
+ps	Items	Cola	5C0	0	own	36	24	
+ps	Items	Burger	5C0	0	own	37	24	
+ps	Items	Flute	5C0	0	own	38	24	
+ps	Items	Flash	5C0	0	own	39	24	
+ps	Items	Escaper	5C0	0	own	40	24	
+ps	Items	Transfer	5C0	0	own	41	24	
+ps	Items	Magic Hat	5C0	0	own	42	24	
+ps	Items	Alsulin	5C0	0	own	43	24	
+ps	Items	Polymetryl	5C0	0	own	44	24	
+ps	Items	Dungeon Key	5C0	0	own	45	24	
+ps	Items	Sphere	5C0	0	own	46	24	
+ps	Key items	Torch	5C0	0	own	47	24	
+ps	Key items	Prism	5C0	0	own	48	24	
+ps	Key items	Nuts	5C0	0	own	49	24	
+ps	Items	Hapsby	5C0	0	own	50	24	
+ps	Key items	Roadpass	5C0	0	own	51	24	
+ps	Key items	Passport	5C0	0	own	52	24	
+ps	Key items	Compass	5C0	0	own	53	24	
+ps	Key items	Cake	5C0	0	own	54	24	
+ps	Key items	Letter	5C0	0	own	55	24	
+ps	Key items	Laconian Pot	5C0	0	own	56	24	
+ps	Key items	Magic Lamp	5C0	0	own	57	24	
+ps	Key items	Amber Eye	5C0	0	own	58	24	
+ps	Key items	Gas Shield	5C0	0	own	59	24	
+ps	Key items	Crystal	5C0	0	own	60	24	
+ps	Items	Master System	5C0	0	own	61	24	
+ps	Key items	Miracle Key	5C0	0	own	62	24	
+ps	Items	Zillion	5C0	0	own	63	24	
+ps	Items	Secrets	5C0	0	own	64	24	
+spo	Career	Last opponent beaten	105	0	beaten	0	16	spo.last
+spo	Career	Wins	17E	0	wins	0	255	
+spo	Career	Losses	17F	0	u8	0	255	
+spo	Career	Minor Circuit: losses	110	0	title4	0	3	
+spo	Career	Major Circuit: losses	111	0	title4	0	3	
+spo	Career	World Circuit: losses	112	0	title4	0	3	
+spo	Career	Special Circuit: losses	113	0	title4	0	3	
+spo	Career	Minor Circuit: score	164	0	digits	0	999990	
+spo	Career	Major Circuit: score	16A	0	digits	0	999990	
+spo	Career	World Circuit: score	170	0	digits	0	999990	
+spo	Career	Special Circuit: score	176	0	digits	0	999990	
+spo	Best times	Gabby Jay	114	0	fight	0	59999	
+spo	Best times	Bear Hugger	119	0	fight	0	59999	
+spo	Best times	Piston Hurricane	11E	0	fight	0	59999	
+spo	Best times	Bald Bull	123	0	fight	0	59999	
+spo	Best times	Bob Charlie	128	0	fight	0	59999	
+spo	Best times	Dragon Chan	12D	0	fight	0	59999	
+spo	Best times	Masked Muscle	132	0	fight	0	59999	
+spo	Best times	Mr. Sandman	137	0	fight	0	59999	
+spo	Best times	Aran Ryan	13C	0	fight	0	59999	
+spo	Best times	Heike Kagero	141	0	fight	0	59999	
+spo	Best times	Mad Clown	146	0	fight	0	59999	
+spo	Best times	Super Macho Man	14B	0	fight	0	59999	
+spo	Best times	Narcis Prince	150	0	fight	0	59999	
+spo	Best times	Hoy Quarlow	155	0	fight	0	59999	
+spo	Best times	Rick Bruiser	15A	0	fight	0	59999	
+spo	Best times	Nick Bruiser	15F	0	fight	0	59999	
+ys	Unlocks	Black Yoshi	0	0	b4	0	1	
+ys	Unlocks	White Yoshi	0	0	b5	0	1	
+ys	Trial courses	Surprise!!	3	0	b1	0	1	
+ys	Trial courses	Rail Lift	3	0	b2	0	1	
+ys	Trial courses	Tower Climb	3	0	b3	0	1	
+ys	Trial courses	Bone Dragon Pit	3	0	b4	0	1	
+ys	Trial courses	Blargg's Boiler	3	0	b5	0	1	
+ys	Trial courses	Jelly Pipe	3	0	b6	0	1	
+ys	Trial courses	Torrential Maze	3	0	b7	0	1	
+ys	Trial courses	Cloud Cruising	2	0	b0	0	1	
+ys	Trial courses	The Tall Tower	2	0	b1	0	1	
+ys	Trial courses	Poochy & Nippy	2	0	b2	0	1	
+ys	Trial courses	Frustration	2	0	b3	0	1	
+ys	Trial courses	Jungle Hut	2	0	b4	0	1	
+ys	Trial courses	Jungle Puddle	2	0	b5	0	1	
+ys	Trial courses	Piranha Grove	2	0	b6	0	1	
+ys	Trial courses	Neuron Jungle	2	0	b7	0	1	
+ys	Trial courses	Lots O'Jelly Fish	1	0	b0	0	1	
+ys	Trial courses	Lots O'Fish	1	0	b1	0	1	
+ys	Trial courses	Shy Guy Limbo	1	0	b2	0	1	
+ys	Trial courses	Shy Guy's Ship	1	0	b3	0	1	
+ys	Trial courses	Mecha Castle	1	0	b4	0	1	
+ys	Trial courses	Lift Castle	1	0	b5	0	1	
+ys	Trial courses	Ghost Castle	1	0	b6	0	1	
+ys	Trial courses	Magma Castle	1	0	b7	0	1	
+ys	Story scores	Place 1	4	0	U16	0	65535	
+ys	Story scores	Place 2	C	0	U16	0	65535	
+ys	Story scores	Place 3	14	0	U16	0	65535	
+ys	Story scores	Place 4	1C	0	U16	0	65535	
+ys	Story scores	Place 5	24	0	U16	0	65535	
+ys	Trial scores	Treasure Hunt: place 1	2C	0	U16	0	9999	
+ys	Trial scores	Treasure Hunt: place 2	34	0	U16	0	9999	
+ys	Trial scores	Treasure Hunt: place 3	3C	0	U16	0	9999	
+ys	Trial scores	Treasure Hunt: place 4	44	0	U16	0	9999	
+ys	Trial scores	Treasure Hunt: place 5	4C	0	U16	0	9999	
+ys	Trial scores	Surprise!!: place 1	54	0	U16	0	9999	
+ys	Trial scores	Surprise!!: place 2	5C	0	U16	0	9999	
+ys	Trial scores	Surprise!!: place 3	64	0	U16	0	9999	
+ys	Trial scores	Surprise!!: place 4	6C	0	U16	0	9999	
+ys	Trial scores	Surprise!!: place 5	74	0	U16	0	9999	
+ys	Trial scores	Rail Lift: place 1	7C	0	U16	0	9999	
+ys	Trial scores	Rail Lift: place 2	84	0	U16	0	9999	
+ys	Trial scores	Rail Lift: place 3	8C	0	U16	0	9999	
+ys	Trial scores	Rail Lift: place 4	94	0	U16	0	9999	
+ys	Trial scores	Rail Lift: place 5	9C	0	U16	0	9999	
+ys	Trial scores	Tower Climb: place 1	A4	0	U16	0	9999	
+ys	Trial scores	Tower Climb: place 2	AC	0	U16	0	9999	
+ys	Trial scores	Tower Climb: place 3	B4	0	U16	0	9999	
+ys	Trial scores	Tower Climb: place 4	BC	0	U16	0	9999	
+ys	Trial scores	Tower Climb: place 5	C4	0	U16	0	9999	
+ys	Trial scores	Bone Dragon Pit: place 1	CC	0	U16	0	9999	
+ys	Trial scores	Bone Dragon Pit: place 2	D4	0	U16	0	9999	
+ys	Trial scores	Bone Dragon Pit: place 3	DC	0	U16	0	9999	
+ys	Trial scores	Bone Dragon Pit: place 4	E4	0	U16	0	9999	
+ys	Trial scores	Bone Dragon Pit: place 5	EC	0	U16	0	9999	
+ys	Trial scores	Blargg's Boiler: place 1	F4	0	U16	0	9999	
+ys	Trial scores	Blargg's Boiler: place 2	FC	0	U16	0	9999	
+ys	Trial scores	Blargg's Boiler: place 3	104	0	U16	0	9999	
+ys	Trial scores	Blargg's Boiler: place 4	10C	0	U16	0	9999	
+ys	Trial scores	Blargg's Boiler: place 5	114	0	U16	0	9999	
+ys	Trial scores	Jelly Pipe: place 1	11C	0	U16	0	9999	
+ys	Trial scores	Jelly Pipe: place 2	124	0	U16	0	9999	
+ys	Trial scores	Jelly Pipe: place 3	12C	0	U16	0	9999	
+ys	Trial scores	Jelly Pipe: place 4	134	0	U16	0	9999	
+ys	Trial scores	Jelly Pipe: place 5	13C	0	U16	0	9999	
+ys	Trial scores	Torrential Maze: place 1	144	0	U16	0	9999	
+ys	Trial scores	Torrential Maze: place 2	14C	0	U16	0	9999	
+ys	Trial scores	Torrential Maze: place 3	154	0	U16	0	9999	
+ys	Trial scores	Torrential Maze: place 4	15C	0	U16	0	9999	
+ys	Trial scores	Torrential Maze: place 5	164	0	U16	0	9999	
+ys	Trial scores	Cloud Cruising: place 1	16C	0	U16	0	9999	
+ys	Trial scores	Cloud Cruising: place 2	174	0	U16	0	9999	
+ys	Trial scores	Cloud Cruising: place 3	17C	0	U16	0	9999	
+ys	Trial scores	Cloud Cruising: place 4	184	0	U16	0	9999	
+ys	Trial scores	Cloud Cruising: place 5	18C	0	U16	0	9999	
+ys	Trial scores	The Tall Tower: place 1	194	0	U16	0	9999	
+ys	Trial scores	The Tall Tower: place 2	19C	0	U16	0	9999	
+ys	Trial scores	The Tall Tower: place 3	1A4	0	U16	0	9999	
+ys	Trial scores	The Tall Tower: place 4	1AC	0	U16	0	9999	
+ys	Trial scores	The Tall Tower: place 5	1B4	0	U16	0	9999	
+ys	Trial scores	Poochy & Nippy: place 1	1BC	0	U16	0	9999	
+ys	Trial scores	Poochy & Nippy: place 2	1C4	0	U16	0	9999	
+ys	Trial scores	Poochy & Nippy: place 3	1CC	0	U16	0	9999	
+ys	Trial scores	Poochy & Nippy: place 4	1D4	0	U16	0	9999	
+ys	Trial scores	Poochy & Nippy: place 5	1DC	0	U16	0	9999	
+ys	Trial scores	Frustration: place 1	1E4	0	U16	0	9999	
+ys	Trial scores	Frustration: place 2	1EC	0	U16	0	9999	
+ys	Trial scores	Frustration: place 3	1F4	0	U16	0	9999	
+ys	Trial scores	Frustration: place 4	1FC	0	U16	0	9999	
+ys	Trial scores	Frustration: place 5	204	0	U16	0	9999	
+ys	Trial scores	Jungle Hut: place 1	20C	0	U16	0	9999	
+ys	Trial scores	Jungle Hut: place 2	214	0	U16	0	9999	
+ys	Trial scores	Jungle Hut: place 3	21C	0	U16	0	9999	
+ys	Trial scores	Jungle Hut: place 4	224	0	U16	0	9999	
+ys	Trial scores	Jungle Hut: place 5	22C	0	U16	0	9999	
+ys	Trial scores	Jungle Puddle: place 1	234	0	U16	0	9999	
+ys	Trial scores	Jungle Puddle: place 2	23C	0	U16	0	9999	
+ys	Trial scores	Jungle Puddle: place 3	244	0	U16	0	9999	
+ys	Trial scores	Jungle Puddle: place 4	24C	0	U16	0	9999	
+ys	Trial scores	Jungle Puddle: place 5	254	0	U16	0	9999	
+ys	Trial scores	Piranha Grove: place 1	25C	0	U16	0	9999	
+ys	Trial scores	Piranha Grove: place 2	264	0	U16	0	9999	
+ys	Trial scores	Piranha Grove: place 3	26C	0	U16	0	9999	
+ys	Trial scores	Piranha Grove: place 4	274	0	U16	0	9999	
+ys	Trial scores	Piranha Grove: place 5	27C	0	U16	0	9999	
+ys	Trial scores	Neuron Jungle: place 1	284	0	U16	0	9999	
+ys	Trial scores	Neuron Jungle: place 2	28C	0	U16	0	9999	
+ys	Trial scores	Neuron Jungle: place 3	294	0	U16	0	9999	
+ys	Trial scores	Neuron Jungle: place 4	29C	0	U16	0	9999	
+ys	Trial scores	Neuron Jungle: place 5	2A4	0	U16	0	9999	
+ys	Trial scores	Lots O'Jelly Fish: place 1	2AC	0	U16	0	9999	
+ys	Trial scores	Lots O'Jelly Fish: place 2	2B4	0	U16	0	9999	
+ys	Trial scores	Lots O'Jelly Fish: place 3	2BC	0	U16	0	9999	
+ys	Trial scores	Lots O'Jelly Fish: place 4	2C4	0	U16	0	9999	
+ys	Trial scores	Lots O'Jelly Fish: place 5	2CC	0	U16	0	9999	
+ys	Trial scores	Lots O'Fish: place 1	2D4	0	U16	0	9999	
+ys	Trial scores	Lots O'Fish: place 2	2DC	0	U16	0	9999	
+ys	Trial scores	Lots O'Fish: place 3	2E4	0	U16	0	9999	
+ys	Trial scores	Lots O'Fish: place 4	2EC	0	U16	0	9999	
+ys	Trial scores	Lots O'Fish: place 5	2F4	0	U16	0	9999	
+ys	Trial scores	Shy Guy Limbo: place 1	2FC	0	U16	0	9999	
+ys	Trial scores	Shy Guy Limbo: place 2	304	0	U16	0	9999	
+ys	Trial scores	Shy Guy Limbo: place 3	30C	0	U16	0	9999	
+ys	Trial scores	Shy Guy Limbo: place 4	314	0	U16	0	9999	
+ys	Trial scores	Shy Guy Limbo: place 5	31C	0	U16	0	9999	
+ys	Trial scores	Shy Guy's Ship: place 1	324	0	U16	0	9999	
+ys	Trial scores	Shy Guy's Ship: place 2	32C	0	U16	0	9999	
+ys	Trial scores	Shy Guy's Ship: place 3	334	0	U16	0	9999	
+ys	Trial scores	Shy Guy's Ship: place 4	33C	0	U16	0	9999	
+ys	Trial scores	Shy Guy's Ship: place 5	344	0	U16	0	9999	
+ys	Trial scores	Mecha Castle: place 1	34C	0	U16	0	9999	
+ys	Trial scores	Mecha Castle: place 2	354	0	U16	0	9999	
+ys	Trial scores	Mecha Castle: place 3	35C	0	U16	0	9999	
+ys	Trial scores	Mecha Castle: place 4	364	0	U16	0	9999	
+ys	Trial scores	Mecha Castle: place 5	36C	0	U16	0	9999	
+ys	Trial scores	Lift Castle: place 1	374	0	U16	0	9999	
+ys	Trial scores	Lift Castle: place 2	37C	0	U16	0	9999	
+ys	Trial scores	Lift Castle: place 3	384	0	U16	0	9999	
+ys	Trial scores	Lift Castle: place 4	38C	0	U16	0	9999	
+ys	Trial scores	Lift Castle: place 5	394	0	U16	0	9999	
+ys	Trial scores	Ghost Castle: place 1	39C	0	U16	0	9999	
+ys	Trial scores	Ghost Castle: place 2	3A4	0	U16	0	9999	
+ys	Trial scores	Ghost Castle: place 3	3AC	0	U16	0	9999	
+ys	Trial scores	Ghost Castle: place 4	3B4	0	U16	0	9999	
+ys	Trial scores	Ghost Castle: place 5	3BC	0	U16	0	9999	
+ys	Trial scores	Magma Castle: place 1	3C4	0	U16	0	9999	
+ys	Trial scores	Magma Castle: place 2	3CC	0	U16	0	9999	
+ys	Trial scores	Magma Castle: place 3	3D4	0	U16	0	9999	
+ys	Trial scores	Magma Castle: place 4	3DC	0	U16	0	9999	
+ys	Trial scores	Magma Castle: place 5	3E4	0	U16	0	9999	
+ysj	Unlocks	Black Yoshi	2	0	b0	0	1	
+ysj	Unlocks	White Yoshi	1	0	b7	0	1	
+ysj	Trial courses	Surprise!!	7	0	b0	0	1	
+ysj	Trial courses	Rail Lift	7	0	b1	0	1	
+ysj	Trial courses	Tower Climb	7	0	b2	0	1	
+ysj	Trial courses	Bone Dragon Pit	7	0	b3	0	1	
+ysj	Trial courses	Blargg's Boiler	7	0	b4	0	1	
+ysj	Trial courses	Jelly Pipe	7	0	b5	0	1	
+ysj	Trial courses	Torrential Maze	7	0	b6	0	1	
+ysj	Trial courses	Cloud Cruising	7	0	b7	0	1	
+ysj	Trial courses	The Tall Tower	6	0	b0	0	1	
+ysj	Trial courses	Poochy & Nippy	6	0	b1	0	1	
+ysj	Trial courses	Frustration	6	0	b2	0	1	
+ysj	Trial courses	Jungle Hut	6	0	b3	0	1	
+ysj	Trial courses	Jungle Puddle	6	0	b4	0	1	
+ysj	Trial courses	Piranha Grove	6	0	b5	0	1	
+ysj	Trial courses	Neuron Jungle	6	0	b6	0	1	
+ysj	Trial courses	Lots O'Jelly Fish	6	0	b7	0	1	
+ysj	Trial courses	Lots O'Fish	5	0	b0	0	1	
+ysj	Trial courses	Shy Guy Limbo	5	0	b1	0	1	
+ysj	Trial courses	Shy Guy's Ship	5	0	b2	0	1	
+ysj	Trial courses	Mecha Castle	5	0	b3	0	1	
+ysj	Trial courses	Lift Castle	5	0	b4	0	1	
+ysj	Trial courses	Ghost Castle	5	0	b5	0	1	
+ysj	Trial courses	Magma Castle	5	0	b6	0	1	
+ysj	Story scores	Place 1	8	0	U16	0	65535	
+ysj	Story scores	Place 2	10	0	U16	0	65535	
+ysj	Story scores	Place 3	18	0	U16	0	65535	
+ysj	Story scores	Place 4	20	0	U16	0	65535	
+ysj	Story scores	Place 5	28	0	U16	0	65535	
+ysj	Trial scores	Treasure Hunt: place 1	30	0	U16	0	9999	
+ysj	Trial scores	Treasure Hunt: place 2	38	0	U16	0	9999	
+ysj	Trial scores	Treasure Hunt: place 3	40	0	U16	0	9999	
+ysj	Trial scores	Treasure Hunt: place 4	48	0	U16	0	9999	
+ysj	Trial scores	Treasure Hunt: place 5	50	0	U16	0	9999	
+ysj	Trial scores	Surprise!!: place 1	58	0	U16	0	9999	
+ysj	Trial scores	Surprise!!: place 2	60	0	U16	0	9999	
+ysj	Trial scores	Surprise!!: place 3	68	0	U16	0	9999	
+ysj	Trial scores	Surprise!!: place 4	70	0	U16	0	9999	
+ysj	Trial scores	Surprise!!: place 5	78	0	U16	0	9999	
+ysj	Trial scores	Rail Lift: place 1	80	0	U16	0	9999	
+ysj	Trial scores	Rail Lift: place 2	88	0	U16	0	9999	
+ysj	Trial scores	Rail Lift: place 3	90	0	U16	0	9999	
+ysj	Trial scores	Rail Lift: place 4	98	0	U16	0	9999	
+ysj	Trial scores	Rail Lift: place 5	A0	0	U16	0	9999	
+ysj	Trial scores	Tower Climb: place 1	A8	0	U16	0	9999	
+ysj	Trial scores	Tower Climb: place 2	B0	0	U16	0	9999	
+ysj	Trial scores	Tower Climb: place 3	B8	0	U16	0	9999	
+ysj	Trial scores	Tower Climb: place 4	C0	0	U16	0	9999	
+ysj	Trial scores	Tower Climb: place 5	C8	0	U16	0	9999	
+ysj	Trial scores	Bone Dragon Pit: place 1	D0	0	U16	0	9999	
+ysj	Trial scores	Bone Dragon Pit: place 2	D8	0	U16	0	9999	
+ysj	Trial scores	Bone Dragon Pit: place 3	E0	0	U16	0	9999	
+ysj	Trial scores	Bone Dragon Pit: place 4	E8	0	U16	0	9999	
+ysj	Trial scores	Bone Dragon Pit: place 5	F0	0	U16	0	9999	
+ysj	Trial scores	Blargg's Boiler: place 1	F8	0	U16	0	9999	
+ysj	Trial scores	Blargg's Boiler: place 2	100	0	U16	0	9999	
+ysj	Trial scores	Blargg's Boiler: place 3	108	0	U16	0	9999	
+ysj	Trial scores	Blargg's Boiler: place 4	110	0	U16	0	9999	
+ysj	Trial scores	Blargg's Boiler: place 5	118	0	U16	0	9999	
+ysj	Trial scores	Jelly Pipe: place 1	120	0	U16	0	9999	
+ysj	Trial scores	Jelly Pipe: place 2	128	0	U16	0	9999	
+ysj	Trial scores	Jelly Pipe: place 3	130	0	U16	0	9999	
+ysj	Trial scores	Jelly Pipe: place 4	138	0	U16	0	9999	
+ysj	Trial scores	Jelly Pipe: place 5	140	0	U16	0	9999	
+ysj	Trial scores	Torrential Maze: place 1	148	0	U16	0	9999	
+ysj	Trial scores	Torrential Maze: place 2	150	0	U16	0	9999	
+ysj	Trial scores	Torrential Maze: place 3	158	0	U16	0	9999	
+ysj	Trial scores	Torrential Maze: place 4	160	0	U16	0	9999	
+ysj	Trial scores	Torrential Maze: place 5	168	0	U16	0	9999	
+ysj	Trial scores	Cloud Cruising: place 1	170	0	U16	0	9999	
+ysj	Trial scores	Cloud Cruising: place 2	178	0	U16	0	9999	
+ysj	Trial scores	Cloud Cruising: place 3	180	0	U16	0	9999	
+ysj	Trial scores	Cloud Cruising: place 4	188	0	U16	0	9999	
+ysj	Trial scores	Cloud Cruising: place 5	190	0	U16	0	9999	
+ysj	Trial scores	The Tall Tower: place 1	198	0	U16	0	9999	
+ysj	Trial scores	The Tall Tower: place 2	1A0	0	U16	0	9999	
+ysj	Trial scores	The Tall Tower: place 3	1A8	0	U16	0	9999	
+ysj	Trial scores	The Tall Tower: place 4	1B0	0	U16	0	9999	
+ysj	Trial scores	The Tall Tower: place 5	1B8	0	U16	0	9999	
+ysj	Trial scores	Poochy & Nippy: place 1	1C0	0	U16	0	9999	
+ysj	Trial scores	Poochy & Nippy: place 2	1C8	0	U16	0	9999	
+ysj	Trial scores	Poochy & Nippy: place 3	1D0	0	U16	0	9999	
+ysj	Trial scores	Poochy & Nippy: place 4	1D8	0	U16	0	9999	
+ysj	Trial scores	Poochy & Nippy: place 5	1E0	0	U16	0	9999	
+ysj	Trial scores	Frustration: place 1	1E8	0	U16	0	9999	
+ysj	Trial scores	Frustration: place 2	1F0	0	U16	0	9999	
+ysj	Trial scores	Frustration: place 3	1F8	0	U16	0	9999	
+ysj	Trial scores	Frustration: place 4	200	0	U16	0	9999	
+ysj	Trial scores	Frustration: place 5	208	0	U16	0	9999	
+ysj	Trial scores	Jungle Hut: place 1	210	0	U16	0	9999	
+ysj	Trial scores	Jungle Hut: place 2	218	0	U16	0	9999	
+ysj	Trial scores	Jungle Hut: place 3	220	0	U16	0	9999	
+ysj	Trial scores	Jungle Hut: place 4	228	0	U16	0	9999	
+ysj	Trial scores	Jungle Hut: place 5	230	0	U16	0	9999	
+ysj	Trial scores	Jungle Puddle: place 1	238	0	U16	0	9999	
+ysj	Trial scores	Jungle Puddle: place 2	240	0	U16	0	9999	
+ysj	Trial scores	Jungle Puddle: place 3	248	0	U16	0	9999	
+ysj	Trial scores	Jungle Puddle: place 4	250	0	U16	0	9999	
+ysj	Trial scores	Jungle Puddle: place 5	258	0	U16	0	9999	
+ysj	Trial scores	Piranha Grove: place 1	260	0	U16	0	9999	
+ysj	Trial scores	Piranha Grove: place 2	268	0	U16	0	9999	
+ysj	Trial scores	Piranha Grove: place 3	270	0	U16	0	9999	
+ysj	Trial scores	Piranha Grove: place 4	278	0	U16	0	9999	
+ysj	Trial scores	Piranha Grove: place 5	280	0	U16	0	9999	
+ysj	Trial scores	Neuron Jungle: place 1	288	0	U16	0	9999	
+ysj	Trial scores	Neuron Jungle: place 2	290	0	U16	0	9999	
+ysj	Trial scores	Neuron Jungle: place 3	298	0	U16	0	9999	
+ysj	Trial scores	Neuron Jungle: place 4	2A0	0	U16	0	9999	
+ysj	Trial scores	Neuron Jungle: place 5	2A8	0	U16	0	9999	
+ysj	Trial scores	Lots O'Jelly Fish: place 1	2B0	0	U16	0	9999	
+ysj	Trial scores	Lots O'Jelly Fish: place 2	2B8	0	U16	0	9999	
+ysj	Trial scores	Lots O'Jelly Fish: place 3	2C0	0	U16	0	9999	
+ysj	Trial scores	Lots O'Jelly Fish: place 4	2C8	0	U16	0	9999	
+ysj	Trial scores	Lots O'Jelly Fish: place 5	2D0	0	U16	0	9999	
+ysj	Trial scores	Lots O'Fish: place 1	2D8	0	U16	0	9999	
+ysj	Trial scores	Lots O'Fish: place 2	2E0	0	U16	0	9999	
+ysj	Trial scores	Lots O'Fish: place 3	2E8	0	U16	0	9999	
+ysj	Trial scores	Lots O'Fish: place 4	2F0	0	U16	0	9999	
+ysj	Trial scores	Lots O'Fish: place 5	2F8	0	U16	0	9999	
+ysj	Trial scores	Shy Guy Limbo: place 1	300	0	U16	0	9999	
+ysj	Trial scores	Shy Guy Limbo: place 2	308	0	U16	0	9999	
+ysj	Trial scores	Shy Guy Limbo: place 3	310	0	U16	0	9999	
+ysj	Trial scores	Shy Guy Limbo: place 4	318	0	U16	0	9999	
+ysj	Trial scores	Shy Guy Limbo: place 5	320	0	U16	0	9999	
+ysj	Trial scores	Shy Guy's Ship: place 1	328	0	U16	0	9999	
+ysj	Trial scores	Shy Guy's Ship: place 2	330	0	U16	0	9999	
+ysj	Trial scores	Shy Guy's Ship: place 3	338	0	U16	0	9999	
+ysj	Trial scores	Shy Guy's Ship: place 4	340	0	U16	0	9999	
+ysj	Trial scores	Shy Guy's Ship: place 5	348	0	U16	0	9999	
+ysj	Trial scores	Mecha Castle: place 1	350	0	U16	0	9999	
+ysj	Trial scores	Mecha Castle: place 2	358	0	U16	0	9999	
+ysj	Trial scores	Mecha Castle: place 3	360	0	U16	0	9999	
+ysj	Trial scores	Mecha Castle: place 4	368	0	U16	0	9999	
+ysj	Trial scores	Mecha Castle: place 5	370	0	U16	0	9999	
+ysj	Trial scores	Lift Castle: place 1	378	0	U16	0	9999	
+ysj	Trial scores	Lift Castle: place 2	380	0	U16	0	9999	
+ysj	Trial scores	Lift Castle: place 3	388	0	U16	0	9999	
+ysj	Trial scores	Lift Castle: place 4	390	0	U16	0	9999	
+ysj	Trial scores	Lift Castle: place 5	398	0	U16	0	9999	
+ysj	Trial scores	Ghost Castle: place 1	3A0	0	U16	0	9999	
+ysj	Trial scores	Ghost Castle: place 2	3A8	0	U16	0	9999	
+ysj	Trial scores	Ghost Castle: place 3	3B0	0	U16	0	9999	
+ysj	Trial scores	Ghost Castle: place 4	3B8	0	U16	0	9999	
+ysj	Trial scores	Ghost Castle: place 5	3C0	0	U16	0	9999	
+ysj	Trial scores	Magma Castle: place 1	3C8	0	U16	0	9999	
+ysj	Trial scores	Magma Castle: place 2	3D0	0	U16	0	9999	
+ysj	Trial scores	Magma Castle: place 3	3D8	0	U16	0	9999	
+ysj	Trial scores	Magma Castle: place 4	3E0	0	U16	0	9999	
+ysj	Trial scores	Magma Castle: place 5	3E8	0	U16	0	9999	
+snap	Progress	Courses	64	0	n5.3	0	6	snap.courses
+snap	Progress	Pokémon Food	66	0	b7	0	1	
+snap	Progress	Pester Balls	66	0	b6	0	1	
+snap	Progress	Poké Flute	66	0	b5	0	1	
+snap	Progress	Dash Engine	66	0	b2	0	1	
+snap	Progress	PKMN Report	66	0	b0	0	1	
+snap	Progress	Challenge Score	67	0	b3	0	1	
+snap	Challenge scores	Beach	34	0	U32	0	99999999	
+snap	Challenge scores	Tunnel	38	0	U32	0	99999999	
+snap	Challenge scores	Volcano	3C	0	U32	0	99999999	
+snap	Challenge scores	River	40	0	U32	0	99999999	
+snap	Challenge scores	Cave	44	0	U32	0	99999999	
+snap	Challenge scores	Valley	48	0	U32	0	99999999	
+snap	Challenge scores	Rainbow Cloud	4C	0	U32	0	99999999	
+snap	Report scores	Bulbasaur	6C	0	photo	0	99999	
+snap	Report scores	Charmander	70	0	photo	0	99999	
+snap	Report scores	Charmeleon	74	0	photo	0	99999	
+snap	Report scores	Charizard	78	0	photo	0	99999	
+snap	Report scores	Squirtle	7C	0	photo	0	99999	
+snap	Report scores	Metapod	80	0	photo	0	99999	
+snap	Report scores	Butterfree	84	0	photo	0	99999	
+snap	Report scores	Kakuna	88	0	photo	0	99999	
+snap	Report scores	Pidgey	8C	0	photo	0	99999	
+snap	Report scores	Pikachu	90	0	photo	0	99999	
+snap	Report scores	Sandshrew	94	0	photo	0	99999	
+snap	Report scores	Sandslash	98	0	photo	0	99999	
+snap	Report scores	Vulpix	9C	0	photo	0	99999	
+snap	Report scores	Jigglypuff	A0	0	photo	0	99999	
+snap	Report scores	Zubat	A4	0	photo	0	99999	
+snap	Report scores	Vileplume	A8	0	photo	0	99999	
+snap	Report scores	Diglett	AC	0	photo	0	99999	
+snap	Report scores	Dugtrio	B0	0	photo	0	99999	
+snap	Report scores	Meowth	B4	0	photo	0	99999	
+snap	Report scores	Psyduck	B8	0	photo	0	99999	
+snap	Report scores	Mankey	BC	0	photo	0	99999	
+snap	Report scores	Growlithe	C0	0	photo	0	99999	
+snap	Report scores	Arcanine	C4	0	photo	0	99999	
+snap	Report scores	Poliwag	C8	0	photo	0	99999	
+snap	Report scores	Weepinbell	CC	0	photo	0	99999	
+snap	Report scores	Victreebel	D0	0	photo	0	99999	
+snap	Report scores	Geodude	D4	0	photo	0	99999	
+snap	Report scores	Graveler	D8	0	photo	0	99999	
+snap	Report scores	Rapidash	DC	0	photo	0	99999	
+snap	Report scores	Slowpoke	E0	0	photo	0	99999	
+snap	Report scores	Slowbro	E4	0	photo	0	99999	
+snap	Report scores	Magnemite	E8	0	photo	0	99999	
+snap	Report scores	Magneton	EC	0	photo	0	99999	
+snap	Report scores	Doduo	F0	0	photo	0	99999	
+snap	Report scores	Grimer	F4	0	photo	0	99999	
+snap	Report scores	Muk	F8	0	photo	0	99999	
+snap	Report scores	Shellder	FC	0	photo	0	99999	
+snap	Report scores	Cloyster	100	0	photo	0	99999	
+snap	Report scores	Haunter	104	0	photo	0	99999	
+snap	Report scores	Electrode	108	0	photo	0	99999	
+snap	Report scores	Koffing	10C	0	photo	0	99999	
+snap	Report scores	Chansey	110	0	photo	0	99999	
+snap	Report scores	Kangaskhan	114	0	photo	0	99999	
+snap	Report scores	Goldeen	118	0	photo	0	99999	
+snap	Report scores	Staryu	11C	0	photo	0	99999	
+snap	Report scores	Starmie	120	0	photo	0	99999	
+snap	Report scores	Scyther	124	0	photo	0	99999	
+snap	Report scores	Jynx	128	0	photo	0	99999	
+snap	Report scores	Electabuzz	12C	0	photo	0	99999	
+snap	Report scores	Magmar	130	0	photo	0	99999	
+snap	Report scores	Magikarp	134	0	photo	0	99999	
+snap	Report scores	Gyarados	138	0	photo	0	99999	
+snap	Report scores	Lapras	13C	0	photo	0	99999	
+snap	Report scores	Ditto	140	0	photo	0	99999	
+snap	Report scores	Eevee	144	0	photo	0	99999	
+snap	Report scores	Porygon	148	0	photo	0	99999	
+snap	Report scores	Snorlax	14C	0	photo	0	99999	
+snap	Report scores	Articuno	150	0	photo	0	99999	
+snap	Report scores	Zapdos	154	0	photo	0	99999	
+snap	Report scores	Moltres	158	0	photo	0	99999	
+snap	Report scores	Dratini	15C	0	photo	0	99999	
+snap	Report scores	Dragonite	160	0	photo	0	99999	
+snap	Report scores	Mew	164	0	photo	0	99999	
+sr	Status	Time Attack	15	0	b0	0	1	
+sr	Status	Sound Test	15	0	b1	0	1	
+sr	Characters	Progress: Sonic	18	0	u16	0	0	sr.sonic
+sr	Characters	Progress: Blaze	70	0	u16	0	0	sr.blaze
+sr	Characters	Lives: Sonic	1A	0	u8	0	99	
+sr	Characters	Lives: Blaze	72	0	u8	0	99	
+sr	Chaos Emeralds	Red	1B	0	b0	0	1	
+sr	Chaos Emeralds	Blue	1B	0	b1	0	1	
+sr	Chaos Emeralds	Yellow	1B	0	b2	0	1	
+sr	Chaos Emeralds	Green	1B	0	b3	0	1	
+sr	Chaos Emeralds	White	1B	0	b4	0	1	
+sr	Chaos Emeralds	Cyan	1B	0	b5	0	1	
+sr	Chaos Emeralds	Purple	1B	0	b6	0	1	
+sr	Scores	Sonic: Zone 1: Leaf Storm, Act 1	1C	0	u32	0	999999	
+sr	Scores	Sonic: Zone 1: Leaf Storm, Act 2	20	0	u32	0	999999	
+sr	Scores	Sonic: Zone 1: Leaf Storm, Boss	24	0	u32	0	999999	
+sr	Scores	Sonic: Zone 2: Water Palace, Act 1	28	0	u32	0	999999	
+sr	Scores	Sonic: Zone 2: Water Palace, Act 2	2C	0	u32	0	999999	
+sr	Scores	Sonic: Zone 2: Water Palace, Boss	30	0	u32	0	999999	
+sr	Scores	Sonic: Zone 3: Mirage Road, Act 1	34	0	u32	0	999999	
+sr	Scores	Sonic: Zone 3: Mirage Road, Act 2	38	0	u32	0	999999	
+sr	Scores	Sonic: Zone 3: Mirage Road, Boss	3C	0	u32	0	999999	
+sr	Scores	Sonic: Zone 4: Night Carnival, Act 1	40	0	u32	0	999999	
+sr	Scores	Sonic: Zone 4: Night Carnival, Act 2	44	0	u32	0	999999	
+sr	Scores	Sonic: Zone 4: Night Carnival, Boss	48	0	u32	0	999999	
+sr	Scores	Sonic: Zone 5: Huge Crisis, Act 1	4C	0	u32	0	999999	
+sr	Scores	Sonic: Zone 5: Huge Crisis, Act 2	50	0	u32	0	999999	
+sr	Scores	Sonic: Zone 5: Huge Crisis, Boss	54	0	u32	0	999999	
+sr	Scores	Sonic: Zone 6: Altitude Limit, Act 1	58	0	u32	0	999999	
+sr	Scores	Sonic: Zone 6: Altitude Limit, Act 2	5C	0	u32	0	999999	
+sr	Scores	Sonic: Zone 6: Altitude Limit, Boss	60	0	u32	0	999999	
+sr	Scores	Sonic: Zone 7: Dead Line, Act 1	64	0	u32	0	999999	
+sr	Scores	Sonic: Zone 7: Dead Line, Act 2	68	0	u32	0	999999	
+sr	Scores	Sonic: Zone 7: Dead Line, Boss	6C	0	u32	0	999999	
+sr	Scores	Blaze: Zone 1: Night Carnival, Act 1	74	0	u32	0	999999	
+sr	Scores	Blaze: Zone 1: Night Carnival, Act 2	78	0	u32	0	999999	
+sr	Scores	Blaze: Zone 1: Night Carnival, Boss	7C	0	u32	0	999999	
+sr	Scores	Blaze: Zone 2: Leaf Storm, Act 1	80	0	u32	0	999999	
+sr	Scores	Blaze: Zone 2: Leaf Storm, Act 2	84	0	u32	0	999999	
+sr	Scores	Blaze: Zone 2: Leaf Storm, Boss	88	0	u32	0	999999	
+sr	Scores	Blaze: Zone 3: Mirage Road, Act 1	8C	0	u32	0	999999	
+sr	Scores	Blaze: Zone 3: Mirage Road, Act 2	90	0	u32	0	999999	
+sr	Scores	Blaze: Zone 3: Mirage Road, Boss	94	0	u32	0	999999	
+sr	Scores	Blaze: Zone 4: Water Palace, Act 1	98	0	u32	0	999999	
+sr	Scores	Blaze: Zone 4: Water Palace, Act 2	9C	0	u32	0	999999	
+sr	Scores	Blaze: Zone 4: Water Palace, Boss	A0	0	u32	0	999999	
+sr	Scores	Blaze: Zone 5: Altitude Limit, Act 1	A4	0	u32	0	999999	
+sr	Scores	Blaze: Zone 5: Altitude Limit, Act 2	A8	0	u32	0	999999	
+sr	Scores	Blaze: Zone 5: Altitude Limit, Boss	AC	0	u32	0	999999	
+sr	Scores	Blaze: Zone 6: Huge Crisis, Act 1	B0	0	u32	0	999999	
+sr	Scores	Blaze: Zone 6: Huge Crisis, Act 2	B4	0	u32	0	999999	
+sr	Scores	Blaze: Zone 6: Huge Crisis, Boss	B8	0	u32	0	999999	
+sr	Scores	Blaze: Zone 7: Dead Line, Act 1	BC	0	u32	0	999999	
+sr	Scores	Blaze: Zone 7: Dead Line, Act 2	C0	0	u32	0	999999	
+sr	Scores	Blaze: Zone 7: Dead Line, Boss	C4	0	u32	0	999999	

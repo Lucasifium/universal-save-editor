@@ -266,6 +266,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [game-tools-collection (Persona 3 and Persona 3 FES save layouts and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Advance Wars save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (save layouts, names and sums of The Legend of Zelda: Link's Awakening, Donkey Kong Country 1 to 3, Wario Land 1 to 4, Sonic Advance 1 to 3, Kirby's Adventure, Skies of Arcadia Legends, Resident Evil Zero, Super Smash Bros. Brawl, Mario Party 1 and 2, Shining Force, Diddy Kong Racing and Pokémon Trading Card Game)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (save layouts, names and sums of Final Fantasy, Phantasy Star, Super Mario Kart, Super Punch-Out!!, Yoshi's Story, Pokémon Snap and Sonic Rush)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Castlevania: Circle of the Moon, Harmony of Dissonance, Aria of Sorrow, Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia save layouts, names and sums; the Castlevania collections)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Paper Mario: The Thousand-Year Door save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Super Mario RPG save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
@@ -498,6 +499,7 @@ Copyright notices of the projects above whose code or tables were used:
 - game-tools-collection (Persona 3 and Persona 3 FES save layouts and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Advance Wars save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (save layouts, names and sums of The Legend of Zelda: Link's Awakening, Donkey Kong Country 1 to 3, Wario Land 1 to 4, Sonic Advance 1 to 3, Kirby's Adventure, Skies of Arcadia Legends, Resident Evil Zero, Super Smash Bros. Brawl, Mario Party 1 and 2, Shining Force, Diddy Kong Racing and Pokémon Trading Card Game): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- game-tools-collection (save layouts, names and sums of Final Fantasy, Phantasy Star, Super Mario Kart, Super Punch-Out!!, Yoshi's Story, Pokémon Snap and Sonic Rush): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Castlevania: Circle of the Moon, Harmony of Dissonance, Aria of Sorrow, Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia save layouts, names and sums; the Castlevania collections): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Paper Mario: The Thousand-Year Door save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Super Mario RPG save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.

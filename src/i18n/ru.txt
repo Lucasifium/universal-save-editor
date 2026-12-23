@@ -54535,3 +54535,273 @@ Chaingun rounds
 
 Shurikens
 = Сюрикены
+
+100cc: Flower Cup
+= 100cc: Кубок Цветка
+
+100cc: Mushroom Cup
+= 100cc: Кубок Гриба
+
+100cc: Special Cup
+= 100cc: Специальный кубок
+
+100cc: Star Cup
+= 100cc: Кубок Звезды
+
+150cc: Flower Cup
+= 150cc: Кубок Цветка
+
+150cc: Mushroom Cup
+= 150cc: Кубок Гриба
+
+150cc: Special Cup
+= 150cc: Специальный кубок
+
+150cc: Star Cup
+= 150cc: Кубок Звезды
+
+50cc: Flower Cup
+= 50cc: Кубок Цветка
+
+50cc: Mushroom Cup
+= 50cc: Кубок Гриба
+
+50cc: Star Cup
+= 50cc: Кубок Звезды
+
+<ROM name>.sav or .dsv
+= <имя ROM>.sav или .dsv
+
+Adamant
+= Adamant
+
+Air Orb lit
+= Сфера воздуха горит
+
+Airship
+= Воздушный корабль
+
+Alis
+= Alis
+
+An emulator's save file. A Pokémon without a photo in the report has no score to change.
+= Сохранение эмулятора. У покемона без снимка в отчёте нет очков, которые можно изменить.
+
+An emulator's save file. A weapon or armor that is worn is only shown: take it off in the game to change it here.
+= Сохранение эмулятора. Надетое оружие и броня только показаны: снимите их в игре, чтобы изменить здесь.
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists. The whole party shares one bag with room for 24 items.
+= Сохранение эмулятора. У каждого занятого слота своя панель и свой столбец в списках. У всей группы одна сумка на 24 предмета.
+
+An emulator's save file. Times are in hundredths of a second: 6000 is one minute.
+= Сохранение эмулятора. Время указано в сотых долях секунды: одна минута равна 6000.
+
+Beach
+= Пляж
+
+Best times
+= Лучшее время
+
+Black Yoshi
+= Чёрный Йоши
+
+Bottle
+= Bottle
+
+Canoe
+= Canoe
+
+Challenge Score
+= Challenge Score
+
+Challenge scores
+= Очки испытаний
+
+Chime
+= Chime
+
+Courses
+= Маршруты
+
+Crown
+= Crown
+
+Cube
+= Cube
+
+Cups
+= Кубки
+
+Dash Engine
+= Турбодвигатель
+
+Earth Orb lit
+= Сфера земли горит
+
+Fire Orb lit
+= Сфера огня горит
+
+Floater
+= Floater
+
+Game screen: Black and White Yoshi, the trial courses, and the best scores of the story and every course
+= Экран игры: чёрный и белый Йоши, пробные уровни и лучшие очки истории и каждого уровня
+
+Game screen: Meseta, the party's levels, HP, MP, stats and spells, and every item for all five slots
+= Экран игры: месета, уровни, ОЗ, ОМ, характеристики и заклинания группы и все предметы пяти слотов
+
+Game screen: gil, every hero's class, level, stats, weapons, armor and spells, the orbs, items and key items
+= Экран игры: гилы, класс, уровень, характеристики, оружие, броня и заклинания каждого героя, сферы, предметы и ключевые предметы
+
+Game screen: how far Sonic and Blaze have come, lives, Chaos Emeralds, Time Attack, the sound test and the score of every act
+= Экран игры: прогресс Соника и Блейз, жизни, Изумруды Хаоса, гонка на время, звуковой тест и очки каждого акта
+
+Game screen: open courses, food, Pester Balls, Poké Flute and Dash Engine, challenge scores and the score of every photo in the report
+= Экран игры: открытые маршруты, корм, шары-раздражители, Поке-флейта и турбодвигатель, очки испытаний и очки каждого снимка в отчёте
+
+Game screen: the cups of all three classes and the best times and drivers of every track
+= Экран игры: кубки всех трёх классов, лучшее время и гонщики каждой трассы
+
+Game screen: the last opponent beaten, wins, losses, circuit scores and best times for all eight slots
+= Экран игры: последний побеждённый соперник, победы, поражения, очки лиг и лучшее время всех восьми слотов
+
+Heal
+= Heal
+
+Herb
+= Herb
+
+Hero 1
+= Герой 1
+
+Hero 2
+= Герой 2
+
+Hero 3
+= Герой 3
+
+Hero 4
+= Герой 4
+
+Lives: Blaze
+= Жизни: Блейз
+
+Lives: Sonic
+= Жизни: Соник
+
+Lute
+= Lute
+
+Myau
+= Myau
+
+Noah
+= Noah
+
+Odin
+= Odin
+
+Oxyale
+= Oxyale
+
+PKMN Report
+= PKMN Report
+
+Pester Balls
+= Шары-раздражители
+
+Place 1
+= 1-е место
+
+Place 2
+= 2-е место
+
+Place 3
+= 3-е место
+
+Place 4
+= 4-е место
+
+Place 5
+= 5-е место
+
+Poké Flute
+= Поке-флейта
+
+Pokémon Food
+= Корм для покемонов
+
+Progress: Blaze
+= Прогресс: Блейз
+
+Progress: Sonic
+= Прогресс: Соник
+
+Pure
+= Pure
+
+Rainbow Cloud
+= Радужное облако
+
+Report scores
+= Очки в отчёте
+
+River
+= Река
+
+Rod
+= Rod
+
+Scores
+= Очки
+
+Slab
+= Slab
+
+Slot 5: party
+= Слот 5: группа
+
+Soft
+= Soft
+
+Spell charges
+= Заряды заклинаний
+
+Story scores
+= Очки истории
+
+TNT
+= TNT
+
+Tail
+= Tail
+
+Tent
+= Tent
+
+The emulator's save folder: Kega Fusion keeps it next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= Папка сохранений эмулятора: Kega Fusion хранит файл рядом с ROM или в своей папке батарейной памяти, RetroArch в saves\\
+
+There is no room left in this bag.
+= В этой сумке больше нет места.
+
+Time Attack
+= Гонка на время
+
+Trial courses
+= Пробные уровни
+
+Trial scores
+= Очки пробных уровней
+
+Tunnel
+= Туннель
+
+Valley
+= Долина
+
+Water Orb lit
+= Сфера воды горит
+
+White Yoshi
+= Белый Йоши

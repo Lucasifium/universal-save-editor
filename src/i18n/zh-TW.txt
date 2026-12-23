@@ -54530,3 +54530,273 @@ Chaingun rounds
 
 Shurikens
 = 手裏劍
+
+100cc: Flower Cup
+= 100cc：花朵盃
+
+100cc: Mushroom Cup
+= 100cc：香菇盃
+
+100cc: Special Cup
+= 100cc：特別盃
+
+100cc: Star Cup
+= 100cc：星星盃
+
+150cc: Flower Cup
+= 150cc：花朵盃
+
+150cc: Mushroom Cup
+= 150cc：香菇盃
+
+150cc: Special Cup
+= 150cc：特別盃
+
+150cc: Star Cup
+= 150cc：星星盃
+
+50cc: Flower Cup
+= 50cc：花朵盃
+
+50cc: Mushroom Cup
+= 50cc：香菇盃
+
+50cc: Star Cup
+= 50cc：星星盃
+
+<ROM name>.sav or .dsv
+= <ROM 名稱>.sav 或 .dsv
+
+Adamant
+= Adamant
+
+Air Orb lit
+= 風之寶珠點亮
+
+Airship
+= 飛空艇
+
+Alis
+= Alis
+
+An emulator's save file. A Pokémon without a photo in the report has no score to change.
+= 模擬器存檔。報告中沒有照片的寶可夢沒有可修改的分數。
+
+An emulator's save file. A weapon or armor that is worn is only shown: take it off in the game to change it here.
+= 模擬器存檔。已裝備的武器和防具僅供檢視：請先在遊戲中卸下，再在此修改。
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists. The whole party shares one bag with room for 24 items.
+= 模擬器存檔。每個使用中的存檔欄位都有自己的面板，在清單中也有自己的一欄。全隊共用一個可放 24 件物品的背包。
+
+An emulator's save file. Times are in hundredths of a second: 6000 is one minute.
+= 模擬器存檔。時間以百分之一秒為單位：6000 為一分鐘。
+
+Beach
+= 海灘
+
+Best times
+= 最佳時間
+
+Black Yoshi
+= 黑色耀西
+
+Bottle
+= Bottle
+
+Canoe
+= Canoe
+
+Challenge Score
+= Challenge Score
+
+Challenge scores
+= 挑戰分數
+
+Chime
+= Chime
+
+Courses
+= 路線
+
+Crown
+= Crown
+
+Cube
+= Cube
+
+Cups
+= 獎盃
+
+Dash Engine
+= 衝刺引擎
+
+Earth Orb lit
+= 土之寶珠點亮
+
+Fire Orb lit
+= 火之寶珠點亮
+
+Floater
+= Floater
+
+Game screen: Black and White Yoshi, the trial courses, and the best scores of the story and every course
+= 遊戲頁面：黑色和白色耀西、試玩關卡，以及故事和每個關卡的最高分
+
+Game screen: Meseta, the party's levels, HP, MP, stats and spells, and every item for all five slots
+= 遊戲頁面：美塞塔、隊伍的等級、HP、MP、屬性和魔法，以及全部五個存檔欄位的物品
+
+Game screen: gil, every hero's class, level, stats, weapons, armor and spells, the orbs, items and key items
+= 遊戲頁面：金錢、每位角色的職業、等級、屬性、武器、防具和魔法，以及寶珠、道具和關鍵道具
+
+Game screen: how far Sonic and Blaze have come, lives, Chaos Emeralds, Time Attack, the sound test and the score of every act
+= 遊戲頁面：索尼克和布蕾茲的進度、生命數、混沌翡翠、計時挑戰、音效測試以及每一幕的分數
+
+Game screen: open courses, food, Pester Balls, Poké Flute and Dash Engine, challenge scores and the score of every photo in the report
+= 遊戲頁面：已開放的路線、食物、騷擾球、寶可夢之笛和衝刺引擎、挑戰分數，以及報告中每張照片的分數
+
+Game screen: the cups of all three classes and the best times and drivers of every track
+= 遊戲頁面：全部三個級別的獎盃，以及每條賽道的最佳時間和車手
+
+Game screen: the last opponent beaten, wins, losses, circuit scores and best times for all eight slots
+= 遊戲頁面：最後擊敗的對手、勝負場數、巡迴賽分數和最佳時間，涵蓋全部八個存檔欄位
+
+Heal
+= Heal
+
+Herb
+= Herb
+
+Hero 1
+= 角色 1
+
+Hero 2
+= 角色 2
+
+Hero 3
+= 角色 3
+
+Hero 4
+= 角色 4
+
+Lives: Blaze
+= 生命數：布蕾茲
+
+Lives: Sonic
+= 生命數：索尼克
+
+Lute
+= Lute
+
+Myau
+= Myau
+
+Noah
+= Noah
+
+Odin
+= Odin
+
+Oxyale
+= Oxyale
+
+PKMN Report
+= PKMN Report
+
+Pester Balls
+= 騷擾球
+
+Place 1
+= 第 1 名
+
+Place 2
+= 第 2 名
+
+Place 3
+= 第 3 名
+
+Place 4
+= 第 4 名
+
+Place 5
+= 第 5 名
+
+Poké Flute
+= 寶可夢之笛
+
+Pokémon Food
+= 寶可夢食物
+
+Progress: Blaze
+= 進度：布蕾茲
+
+Progress: Sonic
+= 進度：索尼克
+
+Pure
+= Pure
+
+Rainbow Cloud
+= 彩虹雲
+
+Report scores
+= 報告分數
+
+River
+= 河流
+
+Rod
+= Rod
+
+Scores
+= 分數
+
+Slab
+= Slab
+
+Slot 5: party
+= 存檔欄位 5：隊伍
+
+Soft
+= Soft
+
+Spell charges
+= 魔法次數
+
+Story scores
+= 故事分數
+
+TNT
+= TNT
+
+Tail
+= Tail
+
+Tent
+= Tent
+
+The emulator's save folder: Kega Fusion keeps it next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= 模擬器的存檔資料夾：Kega Fusion 放在 ROM 旁邊或其電池記憶體資料夾中，RetroArch 放在 saves\\
+
+There is no room left in this bag.
+= 這個背包已經沒有空位了。
+
+Time Attack
+= 計時挑戰
+
+Trial courses
+= 試玩關卡
+
+Trial scores
+= 試玩分數
+
+Tunnel
+= 隧道
+
+Valley
+= 山谷
+
+Water Orb lit
+= 水之寶珠點亮
+
+White Yoshi
+= 白色耀西

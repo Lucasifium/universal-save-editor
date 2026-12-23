@@ -54694,3 +54694,273 @@ Chaingun rounds
 
 Shurikens
 = 수리검
+
+100cc: Flower Cup
+= 100cc: 플라워컵
+
+100cc: Mushroom Cup
+= 100cc: 버섯컵
+
+100cc: Special Cup
+= 100cc: 스페셜컵
+
+100cc: Star Cup
+= 100cc: 스타컵
+
+150cc: Flower Cup
+= 150cc: 플라워컵
+
+150cc: Mushroom Cup
+= 150cc: 버섯컵
+
+150cc: Special Cup
+= 150cc: 스페셜컵
+
+150cc: Star Cup
+= 150cc: 스타컵
+
+50cc: Flower Cup
+= 50cc: 플라워컵
+
+50cc: Mushroom Cup
+= 50cc: 버섯컵
+
+50cc: Star Cup
+= 50cc: 스타컵
+
+<ROM name>.sav or .dsv
+= <ROM 이름>.sav 또는 .dsv
+
+Adamant
+= Adamant
+
+Air Orb lit
+= 바람의 오브 빛남
+
+Airship
+= 비공정
+
+Alis
+= Alis
+
+An emulator's save file. A Pokémon without a photo in the report has no score to change.
+= 에뮬레이터 세이브 파일입니다. 리포트에 사진이 없는 포켓몬은 바꿀 점수가 없습니다.
+
+An emulator's save file. A weapon or armor that is worn is only shown: take it off in the game to change it here.
+= 에뮬레이터 세이브 파일입니다. 장착 중인 무기와 방어구는 표시만 됩니다. 여기서 바꾸려면 게임에서 먼저 벗으세요.
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists. The whole party shares one bag with room for 24 items.
+= 에뮬레이터 세이브 파일입니다. 사용 중인 슬롯마다 패널과 목록의 열이 따로 있습니다. 파티 전체가 24칸짜리 가방 하나를 함께 씁니다.
+
+An emulator's save file. Times are in hundredths of a second: 6000 is one minute.
+= 에뮬레이터 세이브 파일입니다. 시간은 100분의 1초 단위이며 6000이 1분입니다.
+
+Beach
+= 해변
+
+Best times
+= 최고 기록
+
+Black Yoshi
+= 검정 요시
+
+Bottle
+= Bottle
+
+Canoe
+= Canoe
+
+Challenge Score
+= Challenge Score
+
+Challenge scores
+= 챌린지 점수
+
+Chime
+= Chime
+
+Courses
+= 코스
+
+Crown
+= Crown
+
+Cube
+= Cube
+
+Cups
+= 컵
+
+Dash Engine
+= 대시 엔진
+
+Earth Orb lit
+= 땅의 오브 빛남
+
+Fire Orb lit
+= 불의 오브 빛남
+
+Floater
+= Floater
+
+Game screen: Black and White Yoshi, the trial courses, and the best scores of the story and every course
+= 게임 화면: 검정·하양 요시, 트라이얼 코스, 스토리와 각 코스의 최고 점수
+
+Game screen: Meseta, the party's levels, HP, MP, stats and spells, and every item for all five slots
+= 게임 화면: 메세타, 파티의 레벨, HP, MP, 능력치, 마법, 다섯 슬롯의 모든 아이템
+
+Game screen: gil, every hero's class, level, stats, weapons, armor and spells, the orbs, items and key items
+= 게임 화면: 길, 각 영웅의 직업, 레벨, 능력치, 무기, 방어구, 마법, 오브, 아이템과 중요 아이템
+
+Game screen: how far Sonic and Blaze have come, lives, Chaos Emeralds, Time Attack, the sound test and the score of every act
+= 게임 화면: 소닉과 블레이즈의 진행도, 목숨, 카오스 에메랄드, 타임어택, 사운드 테스트, 각 액트의 점수
+
+Game screen: open courses, food, Pester Balls, Poké Flute and Dash Engine, challenge scores and the score of every photo in the report
+= 게임 화면: 열린 코스, 먹이, 페스터볼, 포켓몬 피리와 대시 엔진, 챌린지 점수, 리포트의 각 사진 점수
+
+Game screen: the cups of all three classes and the best times and drivers of every track
+= 게임 화면: 세 클래스의 컵과 각 트랙의 최고 기록 및 드라이버
+
+Game screen: the last opponent beaten, wins, losses, circuit scores and best times for all eight slots
+= 게임 화면: 마지막으로 이긴 상대, 승패, 서킷 점수와 최고 기록 (여덟 슬롯 모두)
+
+Heal
+= Heal
+
+Herb
+= Herb
+
+Hero 1
+= 영웅 1
+
+Hero 2
+= 영웅 2
+
+Hero 3
+= 영웅 3
+
+Hero 4
+= 영웅 4
+
+Lives: Blaze
+= 목숨: 블레이즈
+
+Lives: Sonic
+= 목숨: 소닉
+
+Lute
+= Lute
+
+Myau
+= Myau
+
+Noah
+= Noah
+
+Odin
+= Odin
+
+Oxyale
+= Oxyale
+
+PKMN Report
+= PKMN Report
+
+Pester Balls
+= 페스터볼
+
+Place 1
+= 1위
+
+Place 2
+= 2위
+
+Place 3
+= 3위
+
+Place 4
+= 4위
+
+Place 5
+= 5위
+
+Poké Flute
+= 포켓몬 피리
+
+Pokémon Food
+= 포켓몬 푸드
+
+Progress: Blaze
+= 진행도: 블레이즈
+
+Progress: Sonic
+= 진행도: 소닉
+
+Pure
+= Pure
+
+Rainbow Cloud
+= 무지개 구름
+
+Report scores
+= 리포트 점수
+
+River
+= 강
+
+Rod
+= Rod
+
+Scores
+= 점수
+
+Slab
+= Slab
+
+Slot 5: party
+= 슬롯 5: 파티
+
+Soft
+= Soft
+
+Spell charges
+= 마법 횟수
+
+Story scores
+= 스토리 점수
+
+TNT
+= TNT
+
+Tail
+= Tail
+
+Tent
+= Tent
+
+The emulator's save folder: Kega Fusion keeps it next to the ROM or in its battery RAM folder, RetroArch in saves\\
+= 에뮬레이터의 세이브 폴더: Kega Fusion은 ROM 옆이나 배터리 RAM 폴더, RetroArch는 saves\\
+
+There is no room left in this bag.
+= 이 가방에는 남은 자리가 없습니다.
+
+Time Attack
+= 타임어택
+
+Trial courses
+= 트라이얼 코스
+
+Trial scores
+= 트라이얼 점수
+
+Tunnel
+= 터널
+
+Valley
+= 계곡
+
+Water Orb lit
+= 물의 오브 빛남
+
+White Yoshi
+= 하양 요시

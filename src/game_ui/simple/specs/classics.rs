@@ -401,3 +401,138 @@ pub const DKR: Spec = Spec {
         Table { title: "Trophies", path: "/Trophies", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
     ],
 };
+
+pub const FF1: Spec = Spec {
+    name: "Final Fantasy (NES)",
+    tab: "Party",
+    accent: (60, 80, 180),
+    kind: Some(crate::fmt::classics::more::FF1),
+    markers: &[],
+    subtitle: "An emulator's save file. A weapon or armor that is worn is only shown: take it off in the game to change it here.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Status", rows: &[("Gil", "/Status/Gil/Value"), ("Fire Orb lit", "/Status/Fire Orb lit/Value"), ("Water Orb lit", "/Status/Water Orb lit/Value"), ("Air Orb lit", "/Status/Air Orb lit/Value"), ("Earth Orb lit", "/Status/Earth Orb lit/Value"), ("Ship", "/Status/Ship/Value"), ("Airship", "/Status/Airship/Value")] },
+        Section { title: "Items", rows: &[("Tent", "/Items/Tent/Value"), ("Cabin", "/Items/Cabin/Value"), ("House", "/Items/House/Value"), ("Heal", "/Items/Heal/Value"), ("Pure", "/Items/Pure/Value"), ("Soft", "/Items/Soft/Value")] },
+        Section { title: "Key items", rows: &[("Lute", "/Key items/Lute/Value"), ("Crown", "/Key items/Crown/Value"), ("Crystal", "/Key items/Crystal/Value"), ("Herb", "/Key items/Herb/Value"), ("Key", "/Key items/Key/Value"), ("TNT", "/Key items/TNT/Value"), ("Adamant", "/Key items/Adamant/Value"), ("Slab", "/Key items/Slab/Value"), ("Ruby", "/Key items/Ruby/Value"), ("Rod", "/Key items/Rod/Value"), ("Floater", "/Key items/Floater/Value"), ("Chime", "/Key items/Chime/Value"), ("Tail", "/Key items/Tail/Value"), ("Cube", "/Key items/Cube/Value"), ("Bottle", "/Key items/Bottle/Value"), ("Oxyale", "/Key items/Oxyale/Value"), ("Canoe", "/Key items/Canoe/Value")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Party", path: "/Party", name: &[], only: &[], names: &[], cols: &[("Hero 1", "/Hero 1"), ("Hero 2", "/Hero 2"), ("Hero 3", "/Hero 3"), ("Hero 4", "/Hero 4")] },
+        Table { title: "Weapons", path: "/Weapons", name: &[], only: &[], names: &[], cols: &[("Hero 1", "/Hero 1"), ("Hero 2", "/Hero 2"), ("Hero 3", "/Hero 3"), ("Hero 4", "/Hero 4")] },
+        Table { title: "Armor", path: "/Armor", name: &[], only: &[], names: &[], cols: &[("Hero 1", "/Hero 1"), ("Hero 2", "/Hero 2"), ("Hero 3", "/Hero 3"), ("Hero 4", "/Hero 4")] },
+        Table { title: "Spells", path: "/Spells", name: &[], only: &[], names: &[], cols: &[("Hero 1", "/Hero 1"), ("Hero 2", "/Hero 2"), ("Hero 3", "/Hero 3"), ("Hero 4", "/Hero 4")] },
+        Table { title: "Spell charges", path: "/Spell charges", name: &[], only: &[], names: &[], cols: &[("Hero 1", "/Hero 1"), ("Hero 2", "/Hero 2"), ("Hero 3", "/Hero 3"), ("Hero 4", "/Hero 4")] },
+    ],
+};
+
+pub const KART: Spec = Spec {
+    name: "Super Mario Kart",
+    tab: "Cups",
+    accent: (200, 50, 50),
+    kind: Some(crate::fmt::classics::more::KART),
+    markers: &[],
+    subtitle: "An emulator's save file. Times are in hundredths of a second: 6000 is one minute.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Cups", rows: &[("50cc: Mushroom Cup", "/Cups/50cc: Mushroom Cup/Value"), ("50cc: Flower Cup", "/Cups/50cc: Flower Cup/Value"), ("50cc: Star Cup", "/Cups/50cc: Star Cup/Value"), ("100cc: Mushroom Cup", "/Cups/100cc: Mushroom Cup/Value"), ("100cc: Flower Cup", "/Cups/100cc: Flower Cup/Value"), ("100cc: Star Cup", "/Cups/100cc: Star Cup/Value"), ("100cc: Special Cup", "/Cups/100cc: Special Cup/Value"), ("150cc: Mushroom Cup", "/Cups/150cc: Mushroom Cup/Value"), ("150cc: Flower Cup", "/Cups/150cc: Flower Cup/Value"), ("150cc: Star Cup", "/Cups/150cc: Star Cup/Value"), ("150cc: Special Cup", "/Cups/150cc: Special Cup/Value")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Records", path: "/Records", name: &[], only: &[], names: &[], cols: &[("Time", "/Time"), ("Driver", "/Driver")] },
+    ],
+};
+
+pub const PHANTASY: Spec = Spec {
+    name: "Phantasy Star",
+    tab: "Party",
+    accent: (190, 70, 120),
+    kind: Some(crate::fmt::classics::more::PHANTASY),
+    markers: &[],
+    subtitle: "An emulator's save file. Every slot in use has its own panel, and its own column in the lists. The whole party shares one bag with room for 24 items.",
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[
+        Table { title: "Status", path: "/Status", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4"), ("Slot 5", "/Slot 5")] },
+        Table { title: "Slot 1: party", path: "/Party", name: &[], only: &[], names: &[], cols: &[("Alis", "/Slot 1: Alis"), ("Myau", "/Slot 1: Myau"), ("Odin", "/Slot 1: Odin"), ("Noah", "/Slot 1: Noah")] },
+        Table { title: "Slot 2: party", path: "/Party", name: &[], only: &[], names: &[], cols: &[("Alis", "/Slot 2: Alis"), ("Myau", "/Slot 2: Myau"), ("Odin", "/Slot 2: Odin"), ("Noah", "/Slot 2: Noah")] },
+        Table { title: "Slot 3: party", path: "/Party", name: &[], only: &[], names: &[], cols: &[("Alis", "/Slot 3: Alis"), ("Myau", "/Slot 3: Myau"), ("Odin", "/Slot 3: Odin"), ("Noah", "/Slot 3: Noah")] },
+        Table { title: "Slot 4: party", path: "/Party", name: &[], only: &[], names: &[], cols: &[("Alis", "/Slot 4: Alis"), ("Myau", "/Slot 4: Myau"), ("Odin", "/Slot 4: Odin"), ("Noah", "/Slot 4: Noah")] },
+        Table { title: "Slot 5: party", path: "/Party", name: &[], only: &[], names: &[], cols: &[("Alis", "/Slot 5: Alis"), ("Myau", "/Slot 5: Myau"), ("Odin", "/Slot 5: Odin"), ("Noah", "/Slot 5: Noah")] },
+        Table { title: "Spells", path: "/Spells", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4"), ("Slot 5", "/Slot 5")] },
+        Table { title: "Items", path: "/Items", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4"), ("Slot 5", "/Slot 5")] },
+        Table { title: "Key items", path: "/Key items", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4"), ("Slot 5", "/Slot 5")] },
+    ],
+};
+
+pub const PUNCH: Spec = Spec {
+    name: "Super Punch-Out!!",
+    tab: "Career",
+    accent: (40, 130, 90),
+    kind: Some(crate::fmt::classics::more::PUNCH),
+    markers: &[],
+    subtitle: "An emulator's save file. Times are in hundredths of a second: 6000 is one minute.",
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[
+        Table { title: "Career", path: "/Career", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4"), ("Slot 5", "/Slot 5"), ("Slot 6", "/Slot 6"), ("Slot 7", "/Slot 7"), ("Slot 8", "/Slot 8")] },
+        Table { title: "Best times", path: "/Best times", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3"), ("Slot 4", "/Slot 4"), ("Slot 5", "/Slot 5"), ("Slot 6", "/Slot 6"), ("Slot 7", "/Slot 7"), ("Slot 8", "/Slot 8")] },
+    ],
+};
+
+pub const YOSHI: Spec = Spec {
+    name: "Yoshi's Story",
+    tab: "Story",
+    accent: (80, 160, 60),
+    kind: Some(crate::fmt::classics::more::YOSHI),
+    markers: &[],
+    subtitle: "An emulator's save file.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Unlocks", rows: &[("Black Yoshi", "/Unlocks/Black Yoshi/Value"), ("White Yoshi", "/Unlocks/White Yoshi/Value")] },
+        Section { title: "Story scores", rows: &[("Place 1", "/Story scores/Place 1/Value"), ("Place 2", "/Story scores/Place 2/Value"), ("Place 3", "/Story scores/Place 3/Value"), ("Place 4", "/Story scores/Place 4/Value"), ("Place 5", "/Story scores/Place 5/Value")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Trial courses", path: "/Trial courses", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Value")] },
+        Table { title: "Trial scores", path: "/Trial scores", name: &[], only: &[], names: &[], cols: &[("Score", "/Value")] },
+    ],
+};
+
+pub const SNAP: Spec = Spec {
+    name: "Pokémon Snap",
+    tab: "Report",
+    accent: (60, 120, 200),
+    kind: Some(crate::fmt::classics::more::SNAP),
+    markers: &[],
+    subtitle: "An emulator's save file. A Pokémon without a photo in the report has no score to change.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Progress", rows: &[("Courses", "/Progress/Courses/Value"), ("Pokémon Food", "/Progress/Pokémon Food/Value"), ("Pester Balls", "/Progress/Pester Balls/Value"), ("Poké Flute", "/Progress/Poké Flute/Value"), ("Dash Engine", "/Progress/Dash Engine/Value"), ("PKMN Report", "/Progress/PKMN Report/Value"), ("Challenge Score", "/Progress/Challenge Score/Value")] },
+        Section { title: "Challenge scores", rows: &[("Beach", "/Challenge scores/Beach/Value"), ("Tunnel", "/Challenge scores/Tunnel/Value"), ("Volcano", "/Challenge scores/Volcano/Value"), ("River", "/Challenge scores/River/Value"), ("Cave", "/Challenge scores/Cave/Value"), ("Valley", "/Challenge scores/Valley/Value"), ("Rainbow Cloud", "/Challenge scores/Rainbow Cloud/Value")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Report scores", path: "/Report scores", name: &[], only: &[], names: &[], cols: &[("Score", "/Value")] },
+    ],
+};
+
+pub const RUSH: Spec = Spec {
+    name: "Sonic Rush",
+    tab: "Progress",
+    accent: (40, 90, 200),
+    kind: Some(crate::fmt::classics::more::RUSH),
+    markers: &[],
+    subtitle: "An emulator's save file.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Characters", rows: &[("Progress: Sonic", "/Characters/Progress: Sonic/Value"), ("Progress: Blaze", "/Characters/Progress: Blaze/Value"), ("Lives: Sonic", "/Characters/Lives: Sonic/Value"), ("Lives: Blaze", "/Characters/Lives: Blaze/Value")] },
+        Section { title: "Status", rows: &[("Time Attack", "/Status/Time Attack/Value"), ("Sound Test", "/Status/Sound Test/Value")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Chaos Emeralds", path: "/Chaos Emeralds", name: &[], only: &[], names: &[], cols: &[("Found", "/Value")] },
+        Table { title: "Scores", path: "/Scores", name: &[], only: &[], names: &[], cols: &[("Score", "/Value")] },
+    ],
+};

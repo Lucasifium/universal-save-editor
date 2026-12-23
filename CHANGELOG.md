@@ -338,6 +338,7 @@
 - Ski-E-O! Ski Resort Tycoon: new screen for money, ticket price, experience, and the wage of the people you can hire.
 - Super Stunt Spectacular: new screen for points to spend, career level and best scores.
 - Adrenalin: Extreme Show: new screen for money.
+- Final Fantasy (NES), Phantasy Star, Super Mario Kart, Super Punch-Out!!, Yoshi's Story, Pokémon Snap and Sonic Rush: new screens for emulator saves.
 
 ## 0.9.16
 
