@@ -5,9 +5,11 @@
 //!
 //! The zlib part is opened behind the file's own GVAS header (as with Ace Combat 8's packed
 //! data); the player's records are walked tag by tag so every number can be
-//! patched in place, without changing any size.
+//! patched in place. Skills, abilities and cosmetics are lists of names, so ticking one
+//! changes the size of every block around it (see `splice`).
 
 use super::fields::{Builder, Checksum, Kind};
+use super::wasteland3_add::spaced;
 use crate::tree::TreeDoc;
 use std::io::{Read, Write};
 use std::sync::Arc;
@@ -64,12 +66,15 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
         return None;
     }
     let mut inner = Vec::new();
-    flate2::read::ZlibDecoder::new(&d[start..end]).read_to_end(&mut inner).ok()?;
-    if !looks(&inner) {
+    flate2::read::ZlibDecoder::new(&d[start..end]).take(LARGEST).read_to_end(&mut inner).ok()?;
+    if inner.len() as u64 == LARGEST || !looks(&inner) {
         return None;
     }
     Some((Packed { original: Arc::new(d.to_vec()), size_at, count_at, start, end }, inner))
 }
+
+/// Whole journeys unpack to about 60 MB; anything past this isn't one.
+const LARGEST: u64 = 0x2000_0000;
 
 pub fn close(p: &Packed, inner: &[u8]) -> Result<Vec<u8>, String> {
     let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::new(6));
@@ -78,9 +83,16 @@ pub fn close(p: &Packed, inner: &[u8]) -> Result<Vec<u8>, String> {
     let o = &p.original;
     let mut out = o[..p.start].to_vec();
     out.extend_from_slice(&z);
+    // The next property is the unpacked length, which the game reads to make room for it.
+    let tag = [fstring("UncompressedActorRecordsSize"), fstring("UInt32Property"), 4u64.to_le_bytes().to_vec(), vec![0]].concat();
+    let length_at = out.len() + tag.len();
+    let told = o[p.end..].starts_with(&tag);
     out.extend_from_slice(&o[p.end..]);
     out[p.size_at..p.size_at + 4].copy_from_slice(&(z.len() as u32 + 4).to_le_bytes());
     out[p.count_at..p.count_at + 4].copy_from_slice(&(z.len() as u32).to_le_bytes());
+    if told {
+        out.get_mut(length_at..length_at + 4).ok_or("the save ends early")?.copy_from_slice(&(inner.len() as u32).to_le_bytes());
+    }
     Ok(out)
 }
 
@@ -115,7 +127,7 @@ fn fstr(d: &[u8], p: usize) -> Option<(String, usize)> {
 
 /// Structs whose value is plain bytes, not a list of properties.
 fn plain_struct(name: &str) -> bool {
-    matches!(name, "Vector" | "Quat" | "Transform" | "Rotator" | "Vector2D" | "Guid" | "LinearColor" | "DateTime" | "Timespan" | "IntPoint")
+    matches!(name, "Vector" | "Quat" | "Rotator" | "Vector2D" | "Guid" | "LinearColor" | "DateTime" | "Timespan" | "IntPoint" | "GameplayTagContainer") || name.starts_with("RsBitfield")
 }
 
 fn walk(d: &[u8], p: usize, end: usize, out: &mut Vec<Prop>) {
@@ -195,37 +207,277 @@ fn record(d: &[u8], id: &str, from: usize, to: usize) -> Option<Vec<Prop>> {
     None
 }
 
+// ------------------------------------------------------------------ lists of names
+
+/// Where the size fields of every block around byte `target` are, outermost first. `p` is the
+/// start of a run of property lists that ends at `end`.
+fn blocks_around(d: &[u8], mut p: usize, end: usize, target: usize, out: &mut Vec<usize>, depth: usize) -> Option<()> {
+    if depth > 64 {
+        return None;
+    }
+    while p < end {
+        let (name, q) = fstr(d, p)?;
+        if name == "None" || name.is_empty() {
+            p = q;
+            continue;
+        }
+        let (typ, q) = fstr(d, q)?;
+        let (size_at, size) = (q, u32_at(d, q)? as usize);
+        let mut q = q + 8;
+        let mut inner = String::new();
+        match typ.as_str() {
+            "StructProperty" => {
+                (inner, q) = fstr(d, q)?;
+                q += 16;
+            }
+            "ArrayProperty" | "SetProperty" | "ByteProperty" | "EnumProperty" => (inner, q) = fstr(d, q)?,
+            "MapProperty" => {
+                q = fstr(d, q)?.1;
+                q = fstr(d, q)?.1;
+            }
+            "BoolProperty" => {
+                p = q + 2;
+                continue;
+            }
+            _ => {}
+        }
+        q += 1;
+        let next = q.checked_add(size).filter(|n| *n <= end)?;
+        if !(q..next).contains(&target) {
+            p = next;
+            continue;
+        }
+        out.push(size_at);
+        if target == q {
+            return Some(());
+        }
+        let start = match (typ.as_str(), inner.as_str()) {
+            ("StructProperty", _) => q,
+            ("ArrayProperty", "ByteProperty") => {
+                out.push(q);
+                q + 4
+            }
+            ("ArrayProperty", "StructProperty") => {
+                // The list's own tag: name, type, size, index, struct, guid and a flag.
+                let i = fstr(d, fstr(d, q + 4)?.1)?.1;
+                out.push(i);
+                fstr(d, i + 8)?.1 + 17
+            }
+            _ => return None,
+        };
+        return blocks_around(d, start, next, target, out, depth + 1);
+    }
+    None
+}
+
+/// Puts `new` in place of the `size` bytes of the property value at `at`, and corrects the size
+/// of every block around it.
+fn splice(d: &mut Vec<u8>, at: usize, size: usize, new: Vec<u8>) -> Option<()> {
+    let mut sizes = vec![];
+    blocks_around(d, 0, d.len(), at, &mut sizes, 0)?;
+    for s in sizes {
+        let n = (u32_at(d, s)? as usize).checked_sub(size)?.checked_add(new.len())?;
+        d[s..s + 4].copy_from_slice(&u32::try_from(n).ok()?.to_le_bytes());
+    }
+    d.splice(at..at + size, new);
+    Some(())
+}
+
+/// How a list of names is written.
+#[derive(Clone, Copy, PartialEq)]
+enum Form {
+    /// One text: "(LeapUnlock, LeapDistance)".
+    Flags,
+    /// A count, then the names.
+    Names,
+}
+
+/// Things a save can have unlocked: which list they are in and what they are called there.
+struct Unlocks {
+    survivor: bool,
+    path: Vec<&'static str>,
+    record: &'static str,
+    list: String,
+    form: Form,
+    /// Goes before each id to make the name in the list.
+    prefix: &'static str,
+    ids: Vec<&'static str>,
+}
+
+fn unlocks() -> &'static [Unlocks] {
+    static ALL: std::sync::OnceLock<Vec<Unlocks>> = std::sync::OnceLock::new();
+    ALL.get_or_init(|| {
+        let row = |line: &'static str| {
+            let mut f = line.split('\t');
+            let (kind, part, ids) = (f.next()?, f.next()?, f.next()?.split('|').collect());
+            let (path, record, list, form, prefix) = match kind {
+                "abilities" | "sv-abilities" => (vec!["Abilities"], PLAYER, "LoadoutFlags", Form::Flags, ""),
+                "upgrades" => (vec!["Skills"], PLAYER, "UpgradeFlags", Form::Flags, ""),
+                "sv-upgrades" => (vec!["Skills"], PLAYER, "HeroUpgradeTags", Form::Names, "HeroUpgrades."),
+                "sv-perks" => (vec!["Perks"], GAME, "LevelTags", Form::Names, "ForceCharms."),
+                "sv-cosmetic" => (vec!["Cosmetics", part], GAME, "LevelTags", Form::Names, "Customization."),
+                _ => {
+                    let shown = COSMETICS.iter().find(|c| c.0 == part)?.1;
+                    let list = format!("Unlocked_{part}");
+                    return Some(Unlocks { survivor: false, path: vec!["Cosmetics", shown], record: WARDROBE, list, form: Form::Names, prefix: "Enum_Cosmetics::NewEnumerator", ids });
+                }
+            };
+            Some(Unlocks { survivor: kind.starts_with("sv-"), path, record, list: list.into(), form, prefix, ids })
+        };
+        include_str!("data/jedi_unlocks.tsv").lines().filter_map(row).collect()
+    })
+}
+
+/// Fallen Order's lists of cosmetics, whose entries are only numbered.
+const COSMETICS: [(&str, &str); 8] = [
+    ("Emitters", "Lightsaber emitters"),
+    ("Switches", "Lightsaber switches"),
+    ("Sleeves", "Lightsaber sleeves"),
+    ("Metal", "Lightsaber metals"),
+    ("PonchoSkins", "Ponchos"),
+    ("OutfitSkin", "Outfits"),
+    ("BD1Skins", "BD-1 colors"),
+    ("MantisSkins", "Mantis paints"),
+];
+
+impl Unlocks {
+    /// The list in this save: where its value is, how long it is, and the names in it.
+    fn find(&self, d: &[u8]) -> Option<(usize, usize, Vec<String>)> {
+        let props = record(d, self.record, 0, WINDOW)?;
+        let p = props.iter().find(|p| p.name == self.list)?;
+        let v = d.get(p.at..p.at + p.size)?;
+        let names = match self.form {
+            Form::Flags => {
+                let (text, end) = fstr(v, 0)?;
+                let inside = text.strip_prefix('(')?.strip_suffix(')')?;
+                (end == v.len()).then_some(())?;
+                inside.split(", ").filter(|s| !s.is_empty()).map(String::from).collect()
+            }
+            Form::Names => {
+                let (n, mut at) = (u32_at(v, 0)?, 4);
+                let mut names = vec![];
+                for _ in 0..n {
+                    let (name, next) = fstr(v, at)?;
+                    names.push(name);
+                    at = next;
+                }
+                (at == v.len()).then_some(())?;
+                names
+            }
+        };
+        Some((p.at, p.size, names))
+    }
+
+    fn write(&self, names: &[String]) -> Vec<u8> {
+        match self.form {
+            Form::Flags => fstring(&format!("({})", names.join(", "))),
+            Form::Names => (names.len() as u32).to_le_bytes().into_iter().chain(names.iter().flat_map(|n| fstring(n))).collect(),
+        }
+    }
+
+    /// What the list calls entry `n`, and what a player would.
+    fn shown(&self, n: usize) -> String {
+        let id = self.ids[n];
+        if self.prefix.starts_with("Enum") {
+            return format!("{} {}", self.path[1], n + 1);
+        }
+        // "Customization.Hero.Hair.Mullet" is under Hair already.
+        let id = match (self.prefix, id.split_once('.')) {
+            ("ForceCharms.", Some((_, name))) => name,
+            ("Customization.", Some(("Hero", rest))) => rest.split_once('.').map_or(rest, |r| r.1),
+            ("Customization.", Some(("MaterialPack", rest))) => return spaced(&rest.replace("BD.", "BD-1: ")).replace("  ", " "),
+            ("Customization.", Some((_, rest))) => return rest.split('.').map(spaced).collect::<Vec<_>>().join(": "),
+            _ => id,
+        };
+        let id = id.trim_end_matches("Unlocked").trim_end_matches("Unlock").replace("Lightsber", "Lightsaber").replace("UnlockB", "B").replace("UnlockD", "D").replace("UnlockM", "M").replace("UnlockProbe", "Probe");
+        let word = id.trim_end_matches(|c: char| c.is_ascii_digit());
+        match id[word.len()..].parse::<u32>() {
+            // "HackB1" is one droid's name, "MaxHealth01" the first step of a skill.
+            Ok(k) if !word.ends_with('B') => format!("{} {k}", spaced(word)),
+            _ => spaced(&id),
+        }
+    }
+}
+
+/// Offers a tick box for everything the save's own lists can hold.
+fn offer(b: &mut Builder, d: &[u8]) {
+    let survivor = record(d, PLAYER, 0, WINDOW).is_some_and(|p| p.iter().any(|p| p.name == "HeroUpgradeTags"));
+    for (i, u) in unlocks().iter().enumerate().filter(|(_, u)| u.survivor == survivor) {
+        let Some((_, _, have)) = u.find(d) else { continue };
+        for (n, id) in u.ids.iter().enumerate() {
+            let name = u.shown(n);
+            let path: Vec<&str> = u.path.iter().copied().chain([name.as_str()]).collect();
+            b.choose_at(&path, have.contains(&format!("{}{id}", u.prefix)), format!("{i}\t{id}"));
+        }
+    }
+}
+
+/// Writes the ticked and unticked names into their lists.
+fn unlock(out: &mut Vec<u8>, picked: &[(Arc<str>, String)]) -> Result<(), String> {
+    for (i, u) in unlocks().iter().enumerate() {
+        let mine: Vec<(String, bool)> = picked
+            .iter()
+            .filter_map(|(tag, v)| {
+                let (n, id) = tag.split_once('\t')?;
+                (n.parse() == Ok(i)).then(|| (format!("{}{id}", u.prefix), v == "true"))
+            })
+            .collect();
+        if mine.is_empty() {
+            continue;
+        }
+        let gone = || "the save's lists aren't laid out as expected, so unlocks can't be changed".to_string();
+        let (at, size, mut names) = u.find(out).ok_or_else(gone)?;
+        names.retain(|n| !mine.contains(&(n.clone(), false)));
+        for (name, on) in mine {
+            if on && !names.contains(&name) {
+                names.push(name);
+            }
+        }
+        splice(out, at, size, u.write(&names)).ok_or_else(gone)?;
+    }
+    Ok(())
+}
+
 // ------------------------------------------------------------------ the screen's values
 
 const PLAYER: &str = "BP_SwPlayerState_C";
+const GAME: &str = "SwGameState_C";
+const WARDROBE: &str = "BP_SwPlayerState_C:HC_Cosmetics";
+/// The player's records are all this close to the start.
+const WINDOW: usize = 0x40_0000;
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not a Jedi: Fallen Order save".into());
     }
-    let window = 0x40000;
-    let player = record(d, PLAYER, 0, window).ok_or("the player's record wasn't found")?;
+    let player = record(d, PLAYER, 0, WINDOW).ok_or("the player's record wasn't found")?;
     let mut b = Builder::new(d);
     let int = |b: &mut Builder, path: &[&str], props: &[Prop], name: &str, hi: i64| {
         if let Some(p) = props.iter().find(|p| p.name == name && p.typ == "IntProperty" && p.size == 4) {
             b.ranged(path, p.at, Kind::I32, 0, hi);
         }
     };
-    if let Some(fp) = record(d, "BP_SwPlayerState_C:HC_ForcePoint", 0, window) {
-        let g = "Skill points";
-        int(&mut b, &[g, "Total skill points earned"], &fp, "TotalForcePointsEarned", 999);
-        int(&mut b, &[g, "Unspent skill points"], &fp, "UnspentForcePoints", 999);
-        if let Some(p) = fp.iter().find(|p| p.name == "CurrentXPCollected" && p.typ == "FloatProperty") {
-            b.ranged(&[g, "XP collected toward the next point"], p.at, Kind::F32, 0, 99_999_999);
-        }
+    let part = |name: &str| record(d, &format!("{PLAYER}:{name}"), 0, WINDOW).unwrap_or_default();
+    let fp = part("HC_ForcePoint");
+    let g = "Skill points";
+    int(&mut b, &[g, "Total skill points earned"], &fp, "TotalForcePointsEarned", 999);
+    int(&mut b, &[g, "Unspent skill points"], &fp, "UnspentForcePoints", 999);
+    if let Some(p) = fp.iter().find(|p| p.name == "CurrentXPCollected" && p.typ == "FloatProperty") {
+        b.ranged(&[g, "XP collected toward the next point"], p.at, Kind::F32, 0, 99_999_999);
     }
     let g = "Health and Force";
     int(&mut b, &[g, "Stims carried"], &player, "HealthPotsCur", 99);
     int(&mut b, &[g, "Stim capacity"], &player, "HealthPotsMax", 99);
-    int(&mut b, &[g, "Health upgrades found"], &player, "HealthMeterPickUps", 99);
-    int(&mut b, &[g, "Force upgrades found"], &player, "ForceMeterPickUps", 99);
+    int(&mut b, &[g, "Stim canisters found"], &part("HC_Collectibles"), "HealthPotCount", 10);
+    for name in ["HealthMeterPickUps", "HealthPickUps"] {
+        int(&mut b, &[g, "Health upgrades found"], &player, name, 99);
+    }
+    for name in ["ForceMeterPickUps", "ForcePickUps"] {
+        int(&mut b, &[g, "Force upgrades found"], &player, name, 99);
+    }
     int(&mut b, &[g, "Health upgrade fragments"], &player, "HealthMeterFractions", 99);
     int(&mut b, &[g, "Force upgrade fragments"], &player, "ForceMeterFractions", 99);
+    int(&mut b, &[g, "Perk slots found"], &part("HC_ForceCharms"), "CollectedSlots", 7);
     let g = "Progress";
     int(&mut b, &[g, "Secrets collected"], &player, "CurrentCollectables", 9_999);
     int(&mut b, &[g, "Secrets in the game"], &player, "TotalCollectables", 9_999);
@@ -233,7 +485,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     int(&mut b, &[g, "Map sections in the game"], &player, "TotalMapSections", 9_999);
     int(&mut b, &[g, "Deaths"], &player, "NumDeaths", 999_999);
     int(&mut b, &[g, "Revives used"], &player, "TotalRevives", 999_999);
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.")))
+    offer(&mut b, d);
+    Ok(b.finish_with(KIND, Checksum::None, Some(unlock)).with_note(crate::i18n::tx("Close the game first. Skill points are what the skill tree spends.")))
 }
 
 #[cfg(test)]
@@ -303,12 +556,17 @@ mod tests {
     }
 
     fn sample() -> Vec<u8> {
+        packed(&inner())
+    }
+
+    fn packed(body: &[u8]) -> Vec<u8> {
         let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::new(6));
-        e.write_all(&inner()).unwrap();
+        e.write_all(body).unwrap();
         let z = e.finish().unwrap();
         let mut d = b"GVAS".to_vec();
         d.extend(vec![0; 60]);
         d.extend(bytes_array("CompressedActorRecords", &z));
+        d.extend(prop("UncompressedActorRecordsSize", "UInt32Property", 4, &[], &(body.len() as u32).to_le_bytes()));
         d.extend(fstring("None"));
         d
     }
@@ -331,11 +589,103 @@ mod tests {
         assert_eq!(doc.view_and_editable().0.pointer("/Progress/Deaths").cloned(), Some(Value::from(49)));
     }
 
+    fn boxed(name: &str, kind: &str, body: &[u8]) -> Vec<u8> {
+        let mut head = fstring(kind);
+        head.extend([0; 16]);
+        prop(name, "StructProperty", body.len() as u32, &head, body)
+    }
+
+    /// Two actors laid out as the game does, with every block's size right.
+    fn tree(survivor: bool, gap: usize) -> Vec<u8> {
+        let names = |list: &[&str]| -> Vec<u8> { (list.len() as u32).to_le_bytes().into_iter().chain(list.iter().flat_map(|n| fstring(n))).collect() };
+        let mut player = int("HealthPotsCur", 5);
+        player.extend(boxed("LoadoutFlags", "RsBitfield_HeroLoadoutFlags", &fstring("(WallRunUnlocked, BoganoUnlocked)")));
+        if survivor {
+            player.extend(boxed("HeroUpgradeTags", "GameplayTagContainer", &names(&["HeroUpgrades.AutoDeflect", "HeroUpgrades.CiGUnlocked"])));
+        } else {
+            player.extend(boxed("UpgradeFlags", "RsBitfield_HeroUpgradeFlags", &fstring("(LeapUnlock)")));
+        }
+        player.extend(int("NumDeaths", 49));
+        player.extend(fstring("None"));
+        let mut wardrobe = prop("Unlocked_Emitters", "ArrayProperty", 0, &fstring("ByteProperty"), &[]);
+        let list = names(&["Enum_Cosmetics::NewEnumerator22"]);
+        let at = wardrobe.len() - 1 - fstring("ByteProperty").len() - 8;
+        wardrobe[at..at + 4].copy_from_slice(&(list.len() as u32).to_le_bytes());
+        wardrobe.extend(list);
+        wardrobe.extend(fstring("None"));
+        let mut game = boxed("LevelTags", "GameplayTagContainer", &names(&["ForceCharms.Combat.BlockCharm", "Shop.Item1", "Customization.Hero.Hair.JFO"]));
+        game.extend(fstring("None"));
+        let part = |id: &str, body: &[u8]| [unique(id), bytes_array("ComponentData", body), fstring("None")].concat();
+        let list = |name: &str, kind: &str, items: &[Vec<u8>]| {
+            let inside = boxed(name, kind, &items.concat());
+            let body = [(items.len() as u32).to_le_bytes().to_vec(), inside].concat();
+            prop(name, "ArrayProperty", body.len() as u32, &fstring("StructProperty"), &body)
+        };
+        let parts = list("SerializedComponents", "RsComponentRecord", &[part(WARDROBE, &wardrobe)]);
+        let actor = |id: &str, body: &[u8], more: &[u8]| [unique(id), bytes_array("ActorData", body), more.to_vec(), fstring("None")].concat();
+        let filler = actor("Filler", &vec![0; gap], &[]);
+        let mut d = list("ActorRecords", "RsActorRecord", &[filler, actor(GAME, &game, &[]), actor(PLAYER, &player, &parts)]);
+        d.extend(fstring("None"));
+        d
+    }
+
+    #[test]
+    fn unlocking_keeps_every_size_right() {
+        // Survivor's records can start past the first quarter megabyte.
+        for (survivor, gap) in [(false, 5000), (true, 0x5_0000)] {
+            let d = tree(survivor, gap);
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            let set: &[(&str, bool)] = match survivor {
+                false => &[("/Skills/Leap", false), ("/Skills/Throw", true), ("/Abilities/Double Jump", true), ("/Cosmetics/Lightsaber emitters/Lightsaber emitters 2", true)],
+                true => &[("/Skills/Throw", true), ("/Perks/Block Charm", false), ("/Cosmetics/Hair/Mullet", true), ("/Cosmetics/BD-1/Body: Scrapper", true)],
+            };
+            for (at, on) in set {
+                assert_eq!(doc.view_and_editable().0.pointer(at), Some(&Value::from(!on)), "{at}");
+                doc.set(at, Value::from(*on)).unwrap();
+            }
+            let out = doc.to_bytes().unwrap();
+            assert_ne!(out.len(), d.len());
+            let (p, body) = open(&packed(&d)).unwrap();
+            assert_eq!(body, d);
+            let file = close(&p, &out).unwrap();
+            assert_eq!(file[p.start + u32_at(&file, p.count_at).unwrap() as usize..], packed(&out)[p.start + u32_at(&file, p.count_at).unwrap() as usize..]);
+            let mut again = parse(&open(&file).unwrap().1).unwrap();
+            for (at, on) in set {
+                assert_eq!(again.view_and_editable().0.pointer(at), Some(&Value::from(*on)), "{at}");
+            }
+            assert_eq!(again.view_and_editable().0.pointer("/Progress/Deaths"), Some(&Value::from(49)));
+            // What the lists hold that the screen doesn't offer stays, and the sizes still add up.
+            let text = String::from_utf8_lossy(&out).into_owned();
+            assert!(text.contains("BoganoUnlocked") && text.contains("Shop.Item1"));
+            let mut sizes = vec![];
+            let deaths = out.windows(9).position(|w| w == b"NumDeaths").unwrap();
+            let at = record(&out, PLAYER, 0, WINDOW).unwrap().iter().find(|p| p.name == "NumDeaths").unwrap().at;
+            assert!(at > deaths && blocks_around(&out, 0, out.len(), at, &mut sizes, 0).is_some());
+            assert_eq!(u32_at(&out, sizes[0]).unwrap() as usize + out.windows(15).position(|w| w == b"StructProperty\0").unwrap() + 16 + 9, out.len());
+        }
+    }
+
+    #[test]
+    fn every_unlock_has_a_name_of_its_own() {
+        let mut seen = std::collections::HashSet::new();
+        for u in unlocks() {
+            for n in 0..u.ids.len() {
+                let name = u.shown(n);
+                assert!(!name.is_empty() && name.trim() == name, "{name}");
+                assert!(seen.insert((u.survivor, u.path.clone(), name.clone())), "{:?} {name}", u.path);
+            }
+        }
+        assert_eq!(unlocks().len(), 22);
+    }
+
     /// Runs of edits, those that add or remove something included, save and read back.
     #[test]
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("inner", &inner(), 30);
         crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+        crate::edit_fuzz::edits_hold("fallen order", &tree(false, 5000), 30);
+        crate::edit_fuzz::edits_hold("survivor", &tree(true, 5000), 30);
     }
 }
 

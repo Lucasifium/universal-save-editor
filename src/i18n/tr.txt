@@ -4815,6 +4815,135 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Bir şeyi işaretleyip kaydet; artık Lunais'te olur. Yalnızca henüz sende olmayanlar listelenir; büyü veya yüzük için önce küresi gerekir. Eşyalar ve ekipman bir adetle başlar. Anahtar kartları ve hikâye eşyaları listede yoktur.
 
+# src/game_ui/Dying Light
+
+Agility, Power and Survivor go up to 24–25 (Legend higher). The game may work a level out again from the experience, so raise both.
+= Çeviklik, Güç ve Hayatta Kalan 24–25'e kadar çıkar (Efsane daha yüksek). Oyun seviyeyi deneyimden yeniden hesaplayabilir, bu yüzden ikisini de yükselt.
+
+Skill tree levels (every copy the save keeps is changed together). The game may work a level out again from the experience in that tree.
+= Yetenek ağacı seviyeleri (kayıttaki tüm kopyalar birlikte değişir). Oyun seviyeyi o ağacın deneyiminden yeniden hesaplayabilir.
+
+Stash ammo
+= Depodaki cephane
+
+Stash weapons
+= Depodaki silahlar
+
+# src/game_ui/Star Wars Jedi
+
+Adds every outfit, paint and part to choose from. What Cal is wearing stays the same.
+= Seçilebilecek tüm kıyafetleri, boyaları ve parçaları ekler. Cal'ın üzerindekiler aynı kalır.
+
+BD-1
+= BD-1
+
+BD-1 colors
+= BD-1 renkleri
+
+Blaster
+= Blaster
+
+Close the game first. Skill points are what the skill tree spends.
+= Önce oyunu kapat. Yetenek puanları yetenek ağacında harcanır.
+
+Everything is unlocked already.
+= Her şeyin kilidi zaten açık.
+
+Facial hair
+= Sakal ve bıyık
+
+Game screen (shared with Fallen Order): skill points, skills, abilities and perks, stims, health and Force upgrades, outfits, hair, lightsaber, blaster and BD-1 parts, paints and materials
+= Oyun ekranı (Fallen Order ile ortak): yetenek puanları, yetenekler, güçler ve avantajlar, stim'ler, sağlık ve Force yükseltmeleri, kıyafetler, saçlar, ışın kılıcı, blaster ve BD-1 parçaları, boyalar ve malzemeler
+
+Game screen: skill points, skills and abilities, stims, health and Force upgrades, lightsaber parts, ponchos, outfits and paints, secrets and map progress, deaths
+= Oyun ekranı: yetenek puanları, yetenekler ve güçler, stim'ler, sağlık ve Force yükseltmeleri, ışın kılıcı parçaları, pançolar, kıyafetler ve boyalar, sırlar ve harita ilerlemesi, ölümler
+
+Jackets
+= Ceketler
+
+Lightsaber emitters
+= Işın kılıcı yayıcıları
+
+Lightsaber metals
+= Işın kılıcı metalleri
+
+Lightsaber sleeves
+= Işın kılıcı kabzaları
+
+Lightsaber switches
+= Işın kılıcı anahtarları
+
+Mantis paints
+= Mantis boyaları
+
+Paints and materials
+= Boyalar ve malzemeler
+
+Pants
+= Pantolonlar
+
+Perk slots found
+= Bulunan avantaj yuvaları
+
+Ponchos
+= Pançolar
+
+SaveGame00.sav and on, one file for each journey.
+= SaveGame00.sav ve sonrası, her yolculuk için bir dosya.
+
+Shirts
+= Gömlekler
+
+Skill points stay as they are.
+= Yetenek puanları aynı kalır.
+
+Stim canisters found
+= Bulunan stim kutuları
+
+Story abilities
+= Hikâye güçleri
+
+The story hands these out one by one. Getting one early can let you reach places before the game expects you there.
+= Hikâye bunları birer birer verir. Birini erken almak, oyun seni beklemeden bazı yerlere ulaşmanı sağlayabilir.
+
+Unlock every cosmetic
+= Tüm kozmetiklerin kilidini aç
+
+Unlock every perk
+= Tüm avantajların kilidini aç
+
+Unlock every skill
+= Tüm yeteneklerin kilidini aç
+
+# src/game_ui/survival.rs
+
+Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
+= Para, seviye veya XP değişikliği yalnızca kaydı değiştirir; kayıt listesindeki özet, oyun bir sonraki kez kaydettiğinde güncellenir.
+
+Every perk is learned already.
+= Tüm avantajlar zaten öğrenilmiş.
+
+Every skill is at 10 already.
+= Tüm yetenekler zaten 10.
+
+Gives the ranger shown every perk listed here.
+= Gösterilen Rangera buradaki tüm avantajları verir.
+
+Learn every perk
+= Tüm avantajları öğren
+
+Perks the ranger already has stay ticked. A perk the game ties to a skill works best once that skill is high enough.
+= Rangerın zaten sahip olduğu avantajlar işaretli kalır. Bir yeteneğe bağlı avantaj, o yetenek yeterince yüksek olduğunda en iyi sonucu verir.
+
+Ranger HQ
+= Ranger karargâhı
+
+Sets every skill of the ranger shown to 10.
+= Gösterilen Rangerın tüm yeteneklerini 10 yapar.
+
+Things the party doesn't carry. Set how many to put in the inventory when you save.
+= Ekibin taşımadığı eşyalar. Kaydederken envantere kaç tane konacağını ayarla.
+
 # src/game_ui/kotor.rs
 
 Game screen: the player and party members (attributes, skills, feats, Force powers, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
@@ -15109,9 +15238,6 @@ Agent
 Agility
 = Çeviklik
 
-Agility, Power and Survivor go up to 24–25 (Legend higher). Inventory and money aren't decoded yet; use Value search for those.
-= Çeviklik, Güç ve Hayatta Kalan 24–25'e kadar çıkar (Efsane daha yükseğe). Envanter ve para henüz çözümlenmedi; bunlar için Değer araması kullanın.
-
 Air Dash
 = Havada Atılış
 
@@ -18603,9 +18729,6 @@ Items and currencies
 Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number. 999 is the most the editor lets you set.
 = Eşya adları oyunun verilerinden gelir; düzenleyicinin henüz tanımadığı bir eşya Eşya ve numarası olarak görünür. Düzenleyicinin ayarlamanıza izin verdiği azami değer 999'dur.
 
-Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
-= Eşyalar şablon adlarıyla gösterilir. Parayı, seviyeleri veya XP'yi değiştirmek yalnızca kaydı günceller; kayıt listesindeki özet oyun bir sonraki kaydedişinde güncellenir.
-
 Items by their game resource name. Stack sizes (arrows, potions) and charges (wands) can be changed; items without either show –. Items can't be added here.
 = Eşyalar oyun kaynak adlarına göre. Yığın boyutları (oklar, iksirler) ve şarjlar (asalar) değiştirilebilir; ikisi de olmayan eşyalarda – görünür. Burada eşya eklenemez.
 
@@ -19782,9 +19905,6 @@ Only the entries this save has are shown. Opening a stag station only unlocks th
 Only the host's save counts in a multiplayer game.
 = Çok oyunculu oyunda yalnızca ev sahibinin kaydı geçerlidir.
 
-Only the skills a ranger has put points in are saved. A skill the editor has no name for shows its number.
-= Yalnızca bir korucunun puan harcadığı yetenekler kaydedilir. Düzenleyicinin adını bilmediği bir yetenek numarasıyla gösterilir.
-
 Only useful if you own the DLC
 = Yalnızca DLC'ye sahipseniz işe yarar
 
@@ -20756,9 +20876,6 @@ Save slots
 
 SaveData-<n>_Character_<slot>.sav. Ergo held is what you can spend; the level is kept with the stats, so raise both together.
 = SaveData-<n>_Character_<slot>.sav. Eldeki Ergo harcayabileceğiniz miktardır; seviye istatistiklerle birlikte tutulur, bu yüzden ikisini birlikte artırın.
-
-SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and packed again on save.
-= SaveGame00.sav / SaveGameNN.sav. zlib ile paketlenmiş aktör kayıtları açılır ve kaydederken yeniden paketlenir.
 
 SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.
 = SaveGameData0.sav (SAVE başlığı ve zlib paketleme işlenir). pg, zorluk, her grup üyesinin seviyesi, deneyimi, HP, MP ve özel yetenek puanları ile eşya sayıları.
@@ -37406,9 +37523,6 @@ none found
 {0} {1} not changed, the save can't hold that: {2}
 = {0} {1} değiştirilmedi, kayıt bunu tutamaz: {2}
 
-Words in any order work ("witcher 3" or "3 witcher"), and so do short names made from the initials of the name with its numbers, such as bg3, gta5 or ff7.
-= Sözcükler herhangi bir sırada çalışır ("witcher 3" veya "3 witcher"); adın baş harfleri ve numaralarından oluşan kısa adlar da çalışır, örneğin bg3, gta5 veya ff7.
-
 Show all {0}
 = Tüm {0} öğelerini göster
 
@@ -37678,9 +37792,6 @@ Game screen (original 2017 release): Cole; the tagged profile has no checksum an
 
 Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (lower only), the weapon-element stacks you own with a Max crafting materials button, and each progressed officer's skill points; both AES blocks and their seeds are handled
 = Oyun ekranı (orijinal ve Ultimate): Mücevherler, Kristaller, Gelişim Puanları, Yetenek Küreleri (yalnızca düşürme), sahip olduğunuz silah element yığınları ve Üretim malzemelerini en üste çıkar düğmesi ile ilerleme kaydetmiş her subayın yetenek puanları; her iki AES bloğu ve tohumları işlenir
-
-Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save
-= Oyun ekranı (Fallen Order ile ortak): yetenek puanları (harcanmamış ve toplam), stim'ler, sağlık ve Force yükseltmeleri, sırlar ve harita ilerlemesi, ölümler. zlib ile paketlenmiş aktör kayıtları açılır ve kaydederken yeniden paketlenir
 
 Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save
 = Oyun ekranı (hikâye modu, PC): nakit, onur, sağlık, dayanıklılık ve Dead Eye çekirdekleri ile XP, ağırlık, kayıtlı sağlık, kamp parası, heybedeki cephane, tüketilebilirler, otlar ve erzak (altın külçeler dahil), atların bağ XP'si, kiri ve açlığı, her ateşli silahın aşınması, pası, isi ve kiri, 17 istatistik ve saat; ödül avları gösterilir. Eksik malzemeler heybeye eklenebilir (deneysel). Dokuz hikâye görevi için görev dereceleri ile rehberde incelenen, keşfedilen ve sahip olunan işaretler. Şifresi çözülür, her sağlama toplamı yeniden yazılır ve kaydederken şifrelenir
@@ -38296,9 +38407,6 @@ Game screen: shark level, play time and story progress. The save's extra data af
 
 Game screen: silver, health, stamina, mana, hunger, thirst, sleep and the burnt (reduced maximum) vitals of the character. The gzip-compressed XML is unpacked and packed again
 = Oyun ekranı: gümüş, can, dayanıklılık, mana, açlık, susuzluk, uyku ve karakterin yanmış (azaltılmış azami) yaşamsal değerleri. gzip ile sıkıştırılmış XML açılır ve yeniden paketlenir
-
-Game screen: skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save
-= Oyun ekranı: yetenek puanları (harcanmamış ve toplam), stimler, can ve Force yükseltmeleri, sırlar ve harita ilerlemesi, ölümler. zlib ile paketlenmiş aktör kayıtları açılır ve kaydederken yeniden paketlenir
 
 Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids
 = Oyun ekranı: her karakterin yetenek puanları, deneyimi, seviyesi ve envanter miktarları, üretim kaynakları deposu ve sığınak deposu. Eşyalar oyun kimliklerinden adlandırılır
@@ -39532,9 +39640,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = Önce oyunu kapatın. Para 10'a bölünmüş olarak saklanır; oyunun sınırı 99.990'dır. Başarımlar gösterilmez.
-
-Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
-= Önce oyunu kapatın. Yetenek puanları yetenek ağacının harcadığı puanlardır. Açılmış yetenekler uzunluğu değişen metin olarak saklanır, bu yüzden dokunulmaz.
 
 Close the game first. The checksum is rewritten, and CODE.BIN beside LSW.BIN is rewritten with the stud count.
 = Önce oyunu kapatın. Sağlama toplamı yeniden yazılır ve LSW.BIN'in yanındaki CODE.BIN stud sayısıyla yeniden yazılır.
@@ -42201,9 +42306,6 @@ The badge beside each game says how far editing goes: Screen (a screen of its ow
 
 The most this field takes. Click to set it to {0}.
 = Bu alanın kabul ettiği en yüksek değer. {0} yapmak için tıklayın.
-
-Type part of a name, or short names such as bg3 or ff7; the letters holding a match open by themselves.
-= Adın bir kısmını veya bg3 ya da ff7 gibi kısa adları yazın; eşleşme içeren harfler kendiliğinden açılır.
 
 What can it open?
 = Neleri açabilir?
@@ -51639,9 +51741,6 @@ SAVEGAME.sav: the player and the party members. Credits, party XP, influence, co
 Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav (pick it from the archive's entries).
 = player.sav dosyasından Shepard, kaynaklar ve takım. Paragon ve Renegade state.sav içindedir (arşivin girdilerinden seçin).
 
-Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
-= Beceri ağacı seviyeleri (kaydın tuttuğu tüm kopyalar birlikte değiştirilir). Oyun, o ağaçta kazanılan puanlardan bir seviyeyi yeniden hesaplayabilir.
-
 The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
 = Oyunun ayarları ve uygarlıkları. Her uygarlık bir insan oyuncuya veya yapay zekâya devredilebilir ve sıranın kimde olduğu değiştirilebilir (hotseat ve Play Your Damn Turn oyunlarındaki gibi). Altın, inanç ve harita kaydın henüz çözülmemiş sıkıştırılmış bölümündedir.
 
@@ -57453,6 +57552,394 @@ Watering Can
 5x mana regeneration
 = 5x mana yenilenmesi
 
+# More classic PC games
+
++2 Axe
+= +2 Balta
+
++2 Bow
+= +2 Yay
+
++2 Chain
+= +2 Zincir zırh
+
++2 Plate
+= +2 Plaka zırh
+
++2 Sword
+= +2 Kılıç
+
++4 Axe
+= +4 Balta
+
++4 Bow
+= +4 Yay
+
++4 Sword
+= +4 Kılıç
+
+2-H Sword
+= Çift elli kılıç
+
+A .HDR file from the game's SaveGames folder (the .MM9 file of the same name holds the map). Gold, experience, attributes, skills, spells and items of your four characters. Close the game first.
+= Oyunun SaveGames klasöründeki bir .HDR dosyası (aynı adlı .MM9 dosyası haritayı tutar). Dört karakterinizin altını, deneyimi, nitelikleri, becerileri, büyüleri ve eşyaları. Önce oyunu kapatın.
+
+A DKSAVE0.SAV to DKSAVE99.SAV file from the game's SAVES folder. Money, bank notes, reputation, attributes and skills of your party. Close the game first.
+= Oyunun SAVES klasöründeki DKSAVE0.SAV ile DKSAVE99.SAV arasındaki bir dosya. Grubunuzun parası, banknotları, itibarı, nitelikleri ve becerileri. Önce oyunu kapatın.
+
+A PLAYER1.U1 to PLAYER4.U1 file from the game's folder. Hit points, coin, food, attributes, gems, weapons, armor and spells. Close the game first.
+= Oyun klasöründeki PLAYER1.U1 ile PLAYER4.U1 arasındaki bir dosya. Can puanları, sikke, yiyecek, nitelikler, mücevherler, silahlar, zırh ve büyüler. Önce oyunu kapatın.
+
+A SAVE.001 file from the SAVES folder of the game. Gold, rations, attributes, skills, spells and backpacks of everyone who can join you. Close the game first.
+= Oyunun SAVES klasöründeki SAVE.001 gibi bir dosya. Size katılabilen herkesin altını, erzakı, nitelikleri, becerileri, büyüleri ve çantaları. Önce oyunu kapatın.
+
+A SAVEGAM0 to SAVEGAM9 file (.WL6, or .SOD from Spear of Destiny) from the game's folder. Lives, health, ammo, keys, weapon and score. Close the game first.
+= Oyun klasöründeki SAVEGAM0 ile SAVEGAM9 arasındaki bir dosya (.WL6 veya Spear of Destiny için .SOD). Canlar, sağlık, cephane, anahtarlar, silah ve puan. Önce oyunu kapatın.
+
+A Savegame file, QuickSave or Sherwood from Savegame\\Profile_001 in the game's folder (not the ones ending in _t, those are pictures). Money for the ransom, clovers, and the health, skills and supplies of every man. Close the game first.
+= Oyun klasöründeki Savegame\\Profile_001 içinden bir Savegame, QuickSave veya Sherwood dosyası (_t ile bitenler değil, onlar resim). Fidye parası, yoncalar ve her adamın sağlığı, becerileri ve malzemeleri. Önce oyunu kapatın.
+
+A U8SAVE.000 file from the SAVEGAME folder of the game. Hit points, mana, strength, dexterity and intelligence of the Avatar. Close the game first.
+= Oyunun SAVEGAME klasöründeki U8SAVE.000 gibi bir dosya. Avatar'ın can puanları, manası, gücü, çevikliği ve zekâsı. Önce oyunu kapatın.
+
+Added value
+= Ek değer
+
+Artifice
+= Zanaat
+
+Avatar
+= Avatar
+
+Backpack charges
+= Çantadaki şarjlar
+
+Bank notes
+= Banknotlar
+
+Bell of Courage
+= Cesaret Çanı
+
+Best weapon
+= En iyi silah
+
+Blue gem
+= Mavi mücevher
+
+Book of Truth
+= Hakikat Kitabı
+
+Candle of Love
+= Sevgi Mumu
+
+Coin
+= Sikke
+
+Critical hit
+= Kritik vuruş
+
+Design 1
+= Tasarım 1
+
+Design 2
+= Tasarım 2
+
+Design 3
+= Tasarım 3
+
+Design 4
+= Tasarım 4
+
+Design 5
+= Tasarım 5
+
+Design 6
+= Tasarım 6
+
+EOBDATA.SAV from the game's folder. Hit points, food, level, experience and attributes of your party. Close the game first.
+= Oyun klasöründeki EOBDATA.SAV. Grubunuzun can puanları, yiyeceği, seviyesi, deneyimi ve nitelikleri. Önce oyunu kapatın.
+
+Edged Weapon
+= Kesici silah
+
+Emperor
+= İmparator
+
+Enemies spared
+= Bağışlanan düşmanlar
+
+Equipped charges
+= Kuşanılanların şarjları
+
+Exotic
+= Egzotik
+
+Factories
+= Fabrikalar
+
+Flail Weapon
+= Döven silahı
+
+Full name
+= Tam ad
+
+Galaxy
+= Galaksi
+
+Game screen: gold, food, virtues, runes, stones, quest items, reagents, spells, weapons, armor and your companions, from the PC version and ScummVM
+= Oyun ekranı: altın, yiyecek, erdemler, rünler, taşlar, görev eşyaları, bileşenler, büyüler, silahlar, zırh ve yoldaşlarınız, PC sürümünden ve ScummVM'den
+
+Game screen: gold, health, mana, the quality and material of weapons and armor, ammunition and spell levels
+= Oyun ekranı: altın, sağlık, mana, silah ve zırhların kalitesi ve malzemesi, cephane ve büyü seviyeleri
+
+Game screen: gold, levels, experience, attributes, all 23 skills and 48 spells, and every item in the backpacks by name
+= Oyun ekranı: altın, seviyeler, deneyim, nitelikler, 23 becerinin ve 48 büyünün tümü ve çantalardaki her eşya adıyla
+
+Game screen: gold, rations, experience, attributes, skills, spells and backpack items of every companion
+= Oyun ekranı: her yoldaşın altını, erzakı, deneyimi, nitelikleri, becerileri, büyüleri ve çantasındaki eşyalar
+
+Game screen: hit points, coin, experience, food, attributes, gems, weapons, armor and spells
+= Oyun ekranı: can puanları, sikke, deneyim, yiyecek, nitelikler, mücevherler, silahlar, zırh ve büyüler
+
+Game screen: hit points, experience, attributes, gold, food, gems, keys, powders, weapons and armor of every character
+= Oyun ekranı: her karakterin can puanları, deneyimi, nitelikleri, altını, yiyeceği, mücevherleri, anahtarları, tozları, silahları ve zırhı
+
+Game screen: hit points, food, level, experience, attributes and alignment of every character
+= Oyun ekranı: her karakterin can puanları, yiyeceği, seviyesi, deneyimi, nitelikleri ve yönelimi
+
+Game screen: hit points, gold, experience, food, attributes, torches, keys, tools, weapons, armor, spells and items
+= Oyun ekranı: can puanları, altın, deneyim, yiyecek, nitelikler, meşaleler, anahtarlar, aletler, silahlar, zırh, büyüler ve eşyalar
+
+Game screen: hit points, mana, strength, dexterity and intelligence
+= Oyun ekranı: can puanları, mana, güç, çeviklik ve zekâ
+
+Game screen: level, experience, attributes, gold, gems, food and every item of your characters by name
+= Oyun ekranı: seviye, deneyim, nitelikler, altın, mücevherler, yiyecek ve karakterlerinizin her eşyası adıyla
+
+Game screen: lives, health, ammo, keys, weapon, score and difficulty, in Spear of Destiny too
+= Oyun ekranı: canlar, sağlık, cephane, anahtarlar, silah, puan ve zorluk, Spear of Destiny dahil
+
+Game screen: money, bank notes, reputation, the philosopher's stone, and the attributes and 19 skills of your party
+= Oyun ekranı: para, banknotlar, itibar, felsefe taşı ve grubunuzun nitelikleri ile 19 becerisi
+
+Game screen: money, clovers, score, and the health, combat and archery skill and supplies of every merry man
+= Oyun ekranı: para, yoncalar, puan ve her adamın sağlığı, dövüş ve okçuluk becerisi ve malzemeleri
+
+Game screen: treasury, race, difficulty, the people, factories and missile bases of your colonies, ships in orbit and the money of your rivals
+= Oyun ekranı: hazine, ırk, zorluk, kolonilerinizin nüfusu, fabrikaları ve füze üsleri, yörüngedeki gemiler ve rakiplerinizin parası
+
+Gold key
+= Altın anahtar
+
+Green gem
+= Yeşil mücevher
+
+Healing herbs
+= Şifalı otlar
+
+Highest attributes
+= En yüksek nitelikler
+
+Honesty
+= Dürüstlük
+
+Humility
+= Alçakgönüllülük
+
+Impact Weapon
+= Darbe silahı
+
+Key of Courage
+= Cesaret Anahtarı
+
+Key of Love
+= Sevgi Anahtarı
+
+Key of Truth
+= Hakikat Anahtarı
+
+Learned skills
+= Öğrenilen beceriler
+
+Life points
+= Yaşam puanı
+
+Magic resistance
+= Büyü direnci
+
+Magic talent
+= Büyü yeteneği
+
+Max spell points
+= Maks. büyü puanı
+
+Men so far
+= Şimdiye dek adamlar
+
+Merry men
+= Neşeli adamlar
+
+Missile Weapon
+= Atış silahı
+
+Missile bases
+= Füze üsleri
+
+More weapons
+= Diğer silahlar
+
+Most people
+= En fazla nüfus
+
+Nets
+= Ağlar
+
+PARTY.SAV from the game's folder, or a slot of ScummVM (ultima4.000 and up). Gold, food, virtues, runes, stones, quest items, reagents, spells and your companions. A virtue at 0 means you have become an Avatar in it. Close the game first.
+= Oyun klasöründeki PARTY.SAV veya bir ScummVM yuvası (ultima4.000 ve sonrası). Altın, yiyecek, erdemler, rünler, taşlar, görev eşyaları, bileşenler, büyüler ve yoldaşlarınız. 0 olan bir erdem, onda Avatar olduğunuz anlamına gelir. Önce oyunu kapatın.
+
+PARTY.SAV, ultima4.000 and up
+= PARTY.SAV, ultima4.000 ve sonrası
+
+Pfennigs
+= Pfennig
+
+Philosopher's stone
+= Felsefe taşı
+
+Plate
+= Plaka zırh
+
+Player.plr from a folder inside the game's Save folder. Gold, health, mana, what your weapons and armor are made of, ammunition and spell levels. Close the game first.
+= Oyunun Save klasörü içindeki bir klasörden Player.plr. Altın, sağlık, mana, silah ve zırhlarınızın malzemesi, cephane ve büyü seviyeleri. Önce oyunu kapatın.
+
+Powders
+= Tozlar
+
+Pure potions used
+= Kullanılan saf iksirler
+
+Purses
+= Para keseleri
+
+ROSTER.ULT or PARTY.ULT from the game's folder. While a party is on its journey its characters are in PARTY.ULT. Gold, food, attributes, weapons and armor. Close the game first.
+= Oyun klasöründeki ROSTER.ULT veya PARTY.ULT. Bir grup yolculuktayken karakterleri PARTY.ULT içindedir. Altın, yiyecek, nitelikler, silahlar ve zırh. Önce oyunu kapatın.
+
+Ranged combat
+= Uzak dövüş
+
+Rations
+= Erzak
+
+Read/Write
+= Okuma/yazma
+
+Red gem
+= Kırmızı mücevher
+
+Religion
+= Din
+
+Rivals
+= Rakipler
+
+Runes and stones
+= Rünler ve taşlar
+
+SAVE1.GAM to SAVE7.GAM from the game's folder (version 1.3). Number 7 is the game you left last. Treasury, colonies, ships in orbit and the money of your rivals. Close the game first.
+= Oyun klasöründeki SAVE1.GAM ile SAVE7.GAM arası (sürüm 1.3). 7 numara en son bıraktığınız oyundur. Hazine, koloniler, yörüngedeki gemiler ve rakiplerinizin parası. Önce oyunu kapatın.
+
+Sacrifice
+= Fedakârlık
+
+Second class experience
+= İkinci sınıf deneyimi
+
+Second class level
+= İkinci sınıf seviyesi
+
+Sextants
+= Sekstantlar
+
+Ship designs
+= Gemi tasarımları
+
+Ships in orbit
+= Yörüngedeki gemiler
+
+Silver Horn
+= Gümüş boru
+
+Silver key
+= Gümüş anahtar
+
+Skull of Mondain
+= Mondain'in Kafatası
+
+Sling
+= Sapan
+
+Speak Common
+= Ortak dil
+
+Speak Latin
+= Latince
+
+Spell level
+= Büyü seviyesi
+
+Spirituality
+= Maneviyat
+
+Strength (%)
+= Güç (%)
+
+The PLAYER file from the game's folder. Hit points, gold, food, attributes, supplies, weapons, armor, spells and items. Close the game first.
+= Oyun klasöründeki PLAYER dosyası. Can puanları, altın, yiyecek, nitelikler, malzemeler, silahlar, zırh, büyüler ve eşyalar. Önce oyunu kapatın.
+
+The ROSTER.DAT file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= Oyun klasöründeki ROSTER.DAT dosyası. Bir handa bekleyen her karakterin seviyesi, nitelikleri, altını, mücevherleri, yiyeceği ve eşyaları. Önce oyunu kapatın.
+
+The ROSTER.DTA file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= Oyun klasöründeki ROSTER.DTA dosyası. Bir handa bekleyen her karakterin seviyesi, nitelikleri, altını, mücevherleri, yiyeceği ve eşyaları. Önce oyunu kapatın.
+
+Third class experience
+= Üçüncü sınıf deneyimi
+
+Third class level
+= Üçüncü sınıf seviyesi
+
+Thrown Weapon
+= Fırlatma silahı
+
+Valor
+= Yiğitlik
+
+Virtues
+= Erdemler
+
+Wasp nests
+= Eşek arısı yuvaları
+
+Waste
+= Atık
+
+Wheel of H.M.S. Cape
+= H.M.S. Cape'in dümeni
+
+White gem
+= Beyaz mücevher
+
+Woodwise
+= Orman bilgisi
+
+A SAVEENGN.00 to SAVEENGN.09 file from the game's ARENA folder. Gold, experience, health, attributes, potions, charges of magic items, and the condition of weapons and armor. Close the game first.
+= Oyunun ARENA klasöründeki SAVEENGN.00 ile SAVEENGN.09 arasındaki bir dosya. Altın, deneyim, sağlık, nitelikler, iksirler, büyülü eşyaların şarjları ve silah ile zırhların durumu. Önce oyunu kapatın.
+
+Game screen: gold, experience, health, spell points, attributes, potions, charges of magic items, and the condition of weapons and armor
+= Oyun ekranı: altın, deneyim, sağlık, büyü puanları, nitelikler, iksirler, büyülü eşyaların şarjları ve silah ile zırhların durumu
+
+# SiN
+
 Playable shells
 = Kabuklar
 
@@ -59120,6 +59607,105 @@ Wooden boards
 Twine cord
 = Sicim
 
+Game screen: money, reputation points, the truck's odometer and fuel, garages and visited cities
+= Oyun ekranı: para, itibar puanları, kamyonun kilometresi ve yakıtı, garajlar ve ziyaret edilen şehirler
+
+Maximum life
+= Azami can
+
+Spell levels
+= Büyü seviyeleri
+
+Hero skills
+= Kahraman becerileri
+
+Castle garrisons
+= Kale garnizonları
+
+Creatures for hire
+= Kiralanabilir yaratıklar
+
+Personal savings
+= Kişisel birikim
+
+Wages paid by the kingdom
+= Krallıktaki ücretler
+
+City sentiment
+= Şehrin ruh hali
+
+Monument
+= Anıt
+
+Granaries
+= Tahıl ambarları
+
+Lettuce
+= Marul
+
+Chickpeas
+= Nohut
+
+Pomegranates
+= Nar
+
+Figs
+= İncir
+
+Game meat
+= Av eti
+
+Storage yards
+= Depolar
+
+Maximum spell points
+= Azami büyü puanı
+
+Gold value
+= Altın değeri
+
+%APPDATA%\\diasurgical\\devilution (DevilutionX) or the install folder
+= %APPDATA%\diasurgical\devilution (DevilutionX) veya kurulum klasörü
+
+A single_0.sv to single_9.sv file, from the original game or from DevilutionX (%APPDATA%\\diasurgical\\devilution). Gold, experience, attributes, spell levels, and the durability and charges of items. Close the game first.
+= Orijinal oyundan veya DevilutionX'ten (%APPDATA%\diasurgical\devilution) single_0.sv ile single_9.sv arası bir dosya. Altın, deneyim, özellikler, büyü seviyeleri ve eşyaların dayanıklılığı ile şarjları. Önce oyunu kapatın.
+
+Game screen: gold, experience, attributes, life and mana, spell levels, and the durability and charges of items. Works with DevilutionX saves too
+= Oyun ekranı: altın, deneyim, özellikler, can ve mana, büyü seviyeleri ve eşyaların dayanıklılığı ile şarjları. DevilutionX kayıtlarıyla da çalışır
+
+A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\\fheroes2\\files\\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
+= %APPDATA%\fheroes2\files\save içinde, fheroes2'nin oluşturduğu bir .sav, .savc, .savh veya .savm dosyası. Her oyuncunun kaynakları, becerileri, orduları ve artefaktlarıyla kahramanlar ve kalelerdeki birlikler. Önce oyunu kapatın.
+
+Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2
+= Oyun ekranı: her oyuncunun altını ve kaynakları, her kahramanın deneyimi, özellikleri, büyü puanları, beceri seviyeleri, ordusu ve artefaktları, ayrıca kale garnizonları ve kiralanabilir yaratıklar. fheroes2 kayıtları için
+
+A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.
+= Pharaoh veya Pharaoh + Cleopatra'nın Save klasöründen bir .sav dosyası. Hazine, ailenizin birikimi, vergiler, ücretler, derecelendirmeler, tanrıların ruh hali ve ambarlar ile depolardaki mallar. Önce oyunu kapatın.
+
+Game screen: the treasury, personal savings, tax rate, wages, prosperity and kingdom ratings, the mood of the gods, and the food and goods in every granary and storage yard. Cleopatra included
+= Oyun ekranı: hazine, kişisel birikim, vergi oranı, ücretler, refah ve krallık derecelendirmeleri, tanrıların ruh hali ve her ambar ile depodaki yiyecek ve mallar. Cleopatra dahil
+
+SAVETREE.DAT from a SAVE0 to SAVE5 folder of the original DOS game. Gold, level, health, attributes, skills, reputation, the bank in each region, and the condition of items. Close the game first.
+= Orijinal DOS oyununun SAVE0 ile SAVE5 arası klasörlerinden birindeki SAVETREE.DAT. Altın, seviye, sağlık, özellikler, beceriler, itibar, her bölgedeki banka ve eşyaların durumu. Önce oyunu kapatın.
+
+Game screen: gold, level, health, spell points, attributes, all 35 skills, reputation, the bank account and loan in every region, letters of credit, arrows, and the condition of items. For the original game
+= Oyun ekranı: altın, seviye, sağlık, büyü puanları, özellikler, 35 becerinin tümü, itibar, her bölgedeki banka hesabı ve kredi, kredi mektupları, oklar ve eşyaların durumu. Orijinal oyun için
+
+Urchins
+= Deniz kestaneleri
+
+Onions
+= Soğanlar
+
+Storehouses
+= Depolar
+
+A .sav file from the Save folder of Zeus or Poseidon. The treasury, and the food and goods in granaries, storehouses, piers and trading posts. In a colony, the city you are playing is shown. Close the game first.
+= Zeus veya Poseidon'un Save klasöründen bir .sav dosyası. Hazine ile tahıl ambarları, depolar, iskeleler ve ticaret noktalarındaki yiyecek ve mallar. Bir kolonide, o an oynadığınız şehir gösterilir. Önce oyunu kapatın.
+
+Game screen: the treasury, and the food and goods in every granary, storehouse, pier and trading post. Poseidon included
+= Oyun ekranı: hazine ile her tahıl ambarı, depo, iskele ve ticaret noktasındaki yiyecek ve mallar. Poseidon dahil
+
 In the stash
 = Zulada
 
@@ -59218,6 +59804,161 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Oyun ekranı: kristaller, Rot, sağlık geliştirmeleri, yetenekler ve şapkalar
+
+.sav, .savc (campaign), .savh (hot seat), .savm
+= .sav, .savc (sefer), .savh (sırayla oynama), .savm
+
+A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
+= Emperor: Rise of the Middle Kingdom'ın Save klasöründen bir .sav dosyası. Hazinede ne kadar para olacağını belirleyin. Önce oyunu kapatın.
+
+Game screen: the city's treasury
+= Oyun ekranı: şehrin hazinesi
+
+Your units
+= Birimleriniz
+
+Research done
+= Biriken araştırma
+
+Units in the world
+= Dünyadaki birimler
+
+Cities in the world
+= Dünyadaki şehirler
+
+A .SAV file from the Saves folder of Civilization III: Conquests or Play the World. Every civilization's gold and research, and the experience and damage of your units. Close the game first.
+= Civilization III: Conquests veya Play the World'ün Saves klasöründen bir .SAV dosyası. Her uygarlığın altını ve araştırması ile birimlerinizin deneyimi ve hasarı. Önce oyunu kapatın.
+
+Game screen: every civilization's gold and research, and the experience and damage of your units. For Conquests and Play the World
+= Oyun ekranı: her uygarlığın altını ve araştırması ile birimlerinizin deneyimi ve hasarı. Conquests ve Play the World için
+
+Your cities
+= Şehirlerin
+
+Food in store
+= Depodaki yiyecek
+
+Shields in store
+= Depodaki kalkan
+
+City improvements
+= Şehir geliştirmeleri
+
+Granary
+= Tahıl ambarı
+
+Marketplace
+= Pazar yeri
+
+Courthouse
+= Adliye
+
+City Walls
+= Şehir surları
+
+Aqueduct
+= Su kemeri
+
+Cathedral
+= Katedral
+
+University
+= Üniversite
+
+Mass Transit
+= Toplu taşıma
+
+Colosseum
+= Kolezyum
+
+Manufacturing Plant
+= Üretim tesisi
+
+SDI Defense
+= SDI savunması
+
+Recycling Center
+= Geri dönüşüm merkezi
+
+Power Plant
+= Elektrik santrali
+
+Hydro Plant
+= Hidroelektrik santrali
+
+Nuclear Plant
+= Nükleer santral
+
+Stock Exchange
+= Borsa
+
+Sewer System
+= Kanalizasyon
+
+Supermarket
+= Süpermarket
+
+Superhighways
+= Otoyollar
+
+Research Lab
+= Araştırma laboratuvarı
+
+SAM Missile Battery
+= SAM füze bataryası
+
+Coastal Fortress
+= Kıyı kalesi
+
+Solar Plant
+= Güneş santrali
+
+Harbor
+= Liman
+
+Offshore Platform
+= Açık deniz platformu
+
+Airport
+= Havaalanı
+
+Police Station
+= Polis karakolu
+
+Port Facility
+= Liman tesisi
+
+Movement used
+= Kullanılan hareket
+
+A .sav file from the game folder of Civilization II, with or without its expansions, Multiplayer Gold Edition or Test of Time. Every civilization's gold and research, and your cities and units. Close the game first.
+= Civilization II oyun klasöründeki bir .sav dosyası; ek paketli veya ek paketsiz, Multiplayer Gold Edition ya da Test of Time. Her uygarlığın altını ve araştırması, senin şehirlerin ve birliklerin. Önce oyunu kapat.
+
+Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time
+= Oyun ekranı: her uygarlığın altını ve araştırması, şehirlerinin yiyeceği, kalkanları ve geliştirmeleri, birliklerinin kıdemi, hasarı ve hareketi. İlk sürümden Test of Time'a kadar
+
+Taxes
+= Vergiler
+
+Stockpile
+= Stok alanı
+
+Armoury
+= Cephanelik
+
+Hops
+= Şerbetçiotu
+
+Pitch
+= Zift
+
+Flour
+= Un
+
+Pikes
+= Kargılar
+
+# Deadpool
 
 Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them; change one and check it in the game.
 = HQ'nun tuttuğu eşyalar, oyunun eşya numarasına göre (yalnızca sahip olduklarınız listelenir). Elerium, alaşımlar ve Meld bunların arasındadır; birini değiştirin ve oyunda kontrol edin.
@@ -60036,6 +60777,57 @@ Cloth armor
 Leather armor
 = Deri zırh
 
+Metal armor
+= Metal zırh
+
+A .sav file from Documents\\Stronghold\\Saves. Gold, popularity, taxes and rations of every castle, and the goods it stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Documents\Stronghold\Saves klasöründeki bir .sav dosyası. Her kalenin altını, popülerliği, vergileri, erzakı ve sakladığı mallar. Mal eklemek için önce stok alanı, tahıl ambarı veya cephanelik kurulmuş olmalı. Önce oyunu kapat.
+
+Game screen: gold, popularity, taxes and rations of every castle, and the goods in its stockpile, granary and armoury
+= Oyun ekranı: her kalenin altını, popülerliği, vergileri ve erzakı ile stok alanı, tahıl ambarı ve cephanelikteki mallar
+
+A .sav file from Documents\\Stronghold Crusader\\Saves, or SavesExtreme for Crusader Extreme. Gold, popularity, taxes and rations of every lord, and the goods each one stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Documents\Stronghold Crusader\Saves klasöründeki bir .sav dosyası; Crusader Extreme için SavesExtreme. Her lordun altını, popülerliği, vergileri, erzakı ve sakladığı mallar. Mal eklemek için önce stok alanı, tahıl ambarı veya cephanelik kurulmuş olmalı. Önce oyunu kapat.
+
+Game screen: gold, popularity, taxes and rations of every lord, and the goods in each stockpile, granary and armoury. Crusader Extreme too
+= Oyun ekranı: her lordun altını, popülerliği, vergileri ve erzakı ile stok alanı, tahıl ambarı ve cephanelikteki mallar. Crusader Extreme de dahil
+
+Agencies
+= Teşkilatlar
+
+Notoriety
+= Kötü şöhret
+
+Heat level
+= Dikkat düzeyi
+
+Super agent defeated
+= Süper ajan yenildi
+
+Henchmen
+= Sağ kollar
+
+Minions
+= Uşaklar
+
+Attention
+= Dikkat
+
+Evil genius
+= Şeytani deha
+
+Special abilities
+= Özel yetenekler
+
+Alert
+= Alarm
+
+A .lay file from DynamicResources\\Layouts in the game's folder. Money goes as high as the strongrooms can hold: another stack of gold makes room for 400,000. Health, loyalty and the rest go up to each minion type's own maximum. Close the game first.
+= Oyun klasöründeki DynamicResources\Layouts içinden bir .lay dosyası. Para, kasa odalarının alabildiği kadar artar: eklenen her altın yığını 400.000 için yer açar. Sağlık, sadakat ve diğerleri her uşak türünün kendi üst sınırına kadar çıkar. Önce oyunu kapatın.
+
+Game screen: money, every agency's heat and notoriety, henchmen with their lives and special abilities, and each minion's health, loyalty, smarts, attention and endurance
+= Oyun ekranı: para, her teşkilatın dikkati ve kötü şöhret, canları ve özel yetenekleriyle sağ kollar ve her uşağın sağlığı, sadakati, zekâsı, dikkati ve dayanıklılığı
+
 Plate armor
 = Plaka zırh
 
@@ -60278,6 +61070,27 @@ Ellie
 
 Abby
 = Abby
+
+A .mps file from Documents\\Max Payne Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= Belgeler\Max Payne Savegames klasöründeki bir .mps dosyası. Taşımak için bir silahı işaretleyin ve cephanesini ayarlayın. İki şekilde tutulan silahlar aynı cephaneyi kullanır.
+
+A .mp2s file from Documents\\Max Payne 2 Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= Belgeler\Max Payne 2 Savegames klasöründeki bir .mp2s dosyası. Taşımak için bir silahı işaretleyin ve cephanesini ayarlayın. İki şekilde tutulan silahlar aynı cephaneyi kullanır.
+
+Game screen: weapons carried, ammo for every weapon, grenades, Molotov cocktails and painkillers
+= Oyun ekranı: taşınan silahlar, her silahın cephanesi, el bombaları, molotof kokteylleri ve ağrı kesiciler
+
+From %APPDATA%\\SPORE\\Games\\Game0. A planet's .spo file has the ship's tools and spice for the Space Stage, and stars.db has the Sporebucks of every empire you have played. A tool or spice has to be on board before its amount can be changed. Close the game first.
+= %APPDATA%\SPORE\Games\Game0 klasöründen. Bir gezegenin .spo dosyasında geminin Uzay Aşaması araçları ve baharatı, stars.db dosyasında oynadığınız her imparatorluğun Sporebucks parası bulunur. Miktarı değiştirmek için araç ya da baharat gemide olmalıdır. Önce oyunu kapatın.
+
+Game screen: Sporebucks of every empire you have played, and in the Space Stage the uses left of each ship tool and the spice in the cargo hold
+= Oyun ekranı: oynadığınız her imparatorluğun Sporebucks parası, Uzay Aşamasında gemi araçlarının kalan kullanımları ve ambardaki baharat
+
+Tools on board
+= Gemideki araçlar
+
+Sporebucks
+= Sporebucks
 
 # Codename: Panzers, Phase One
 
@@ -62894,3 +63707,306 @@ Tower
 
 Defensive
 = Savunma
+
+save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
+= %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete içindeki save.<n>. HL, meyve suyu barında depolananlar, her karakterin seviyesi, deneyimi, manası, karması ve temel nitelikleri ile her eşyanın nitelikleri. Önce oyunu kapat.
+
+Game screen: HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item
+= Oyun ekranı: HL, meyve suyu barında depolananlar, her karakterin seviyesi, deneyimi, manası, karması ve temel nitelikleri ile her eşyanın nitelikleri
+
+HL
+= HL
+
+Juice Bar
+= Meyve suyu barı
+
+Throw
+= Fırlatma
+
+HP extract
+= HP özü
+
+SP extract
+= SP özü
+
+ATK extract
+= ATK özü
+
+DEF extract
+= DEF özü
+
+INT extract
+= INT özü
+
+RES extract
+= RES özü
+
+HIT extract
+= HIT özü
+
+SPD extract
+= SPD özü
+
+ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav from %LOCALAPPDATA%\Postal4\Saved\SaveGames. Health, armor, ammo, money and items. Close the game first.
+= %LOCALAPPDATA%\Postal4\Saved\SaveGames içindeki ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav. Sağlık, zırh, cephane, para ve eşyalar. Önce oyunu kapat.
+
+Game screen: health, armor, ammo, money and items
+= Oyun ekranı: sağlık, zırh, cephane, para ve eşyalar
+
+intData.txt, stringData.txt or permData.txt from %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood. Health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData). Close the game first.
+= %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood içindeki intData.txt, stringData.txt or permData.txt. Sağlık, yüklü cephane ve haritalar (intData), taşıdığın eşyalar (stringData), hile kasetleri ve açılanlar (permData). Önce oyunu kapat.
+
+Game screen: health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData)
+= Oyun ekranı: sağlık, yüklü cephane ve haritalar (intData), taşıdığın eşyalar (stringData), hile kasetleri ve açılanlar (permData)
+
+SaveFile_<n>.es3 from %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City. Shinies, stamina, the map and the fast travel portals. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Double Dagger Studio\Little Kitty, Big City içindeki SaveFile_<n>.es3. Parlak şeyler, dayanıklılık, harita ve hızlı seyahat portalları. Önce oyunu kapat.
+
+Game screen: shinies, stamina, the map and the fast travel portals
+= Oyun ekranı: parlak şeyler, dayanıklılık, harita ve hızlı seyahat portalları
+
+Kitty
+= Kedicik
+
+Shinies
+= Parlak şeyler
+
+Has the map
+= Haritası var
+
+Portal 1
+= Portal 1
+
+Portal 2
+= Portal 2
+
+Portal 3
+= Portal 3
+
+Portal 4
+= Portal 4
+
+Portal 5
+= Portal 5
+
+Portal 6
+= Portal 6
+
+Portal 7
+= Portal 7
+
+Portal 8
+= Portal 8
+
+Portal 9
+= Portal 9
+
+Loaded ammo
+= Yüklü cephane
+
+Loaded shotgun ammo
+= Yüklü pompalı cephanesi
+
+Cheat tapes
+= Hile kasetleri
+
+Studio map
+= Stüdyo haritası
+
+Exterior map
+= Dış alan haritası
+
+Basement map
+= Bodrum haritası
+
+Mega wrench
+= Mega anahtar
+
+Chipmunk voices
+= Sincap sesleri
+
+Recording mode
+= Kayıt modu
+
+Speedrun mode
+= Speedrun modu
+
+The Dude
+= Dude
+
+Ammo and items
+= Cephane ve eşyalar
+
+*.sav from %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames. Heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community. Close the game first.
+= %LOCALAPPDATA%\11bitstudios\Frostpunk2\Steam\Saved\SaveGames içindeki *.sav. Şehirdeki ve her kolonideki ısı pulları, yiyecek, kömür, petrol, malzeme, prefabrik, mal ve buhar çekirdekleri ile her topluluğun büyüklüğü. Önce oyunu kapat.
+
+Game screen: heatstamps, food, coal, oil, materials, prefabs, goods and steam cores in the city and in each colony, and the size of every community
+= Oyun ekranı: şehirdeki ve her kolonideki ısı pulları, yiyecek, kömür, petrol, malzeme, prefabrik, mal ve buhar çekirdekleri ile her topluluğun büyüklüğü
+
+Heatstamps
+= Isı pulları
+
+City stockpile
+= Şehir stoku
+
+People in each community
+= Her topluluktaki kişi sayısı
+
+Colony stockpiles
+= Koloni stokları
+
+Prefabs
+= Prefabrikler
+
+Steam cores
+= Buhar çekirdekleri
+
+Tunche_savefile.tnch from %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n>. Shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n> içindeki Tunche_savefile.tnch. Parçalar, yükler ve yiyecek ile her kahramanın paraları, deneyimi, sağlığı, manası ve iksirleri, bir kez kamp ve bir kez sefer için. Önce oyunu kapat.
+
+Game screen: shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run
+= Oyun ekranı: parçalar, yükler ve yiyecek ile her kahramanın paraları, deneyimi, sağlığı, manası ve iksirleri, bir kez kamp ve bir kez sefer için
+
+SaveGame.nb from %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy. Health, every ability and the keys you carry in all three slots. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy içindeki SaveGame.nb. Üç yuvanın hepsinde sağlık, tüm yetenekler ve taşıdığın anahtarlar. Önce oyunu kapat.
+
+Game screen: health, every ability and the keys you carry in all three slots
+= Oyun ekranı: üç yuvanın hepsinde sağlık, tüm yetenekler ve taşıdığın anahtarlar
+
+Heroes at camp
+= Kamptaki kahramanlar
+
+Heroes in the run
+= Seferdeki kahramanlar
+
+Shoulder bash
+= Omuz darbesi
+
+Down stab
+= Aşağı saplama
+
+Dash stab
+= Atılarak saplama
+
+Floppyboard
+= Floppyboard
+
+Yellow aura
+= Sarı aura
+
+Blue aura
+= Mavi aura
+
+Red aura
+= Kırmızı aura
+
+Yellow wildfire
+= Sarı yaban ateşi
+
+Blue wildfire
+= Mavi yaban ateşi
+
+Red wildfire
+= Kırmızı yaban ateşi
+
+Quantic Meditator
+= Kuantum meditasyoncusu
+
+Baba
+= Baba
+
+Shape-shifting
+= Şekil değiştirme
+
+Capital
+= Başkent
+
+King's palace
+= Kralın sarayı
+
+Worm bar
+= Solucan barı
+
+Servohorse
+= Servoat
+
+Lighthouse man
+= Fenerci
+
+Onsen guru
+= Onsen gurusu
+
+Onsen ancients
+= Onsen büyükleri
+
+Onsen taiko
+= Onsen davulu
+
+Capital balcony
+= Başkent balkonu
+
+Fishkoi
+= Fishkoi
+
+Train stop
+= Tren durağı
+
+Main hall
+= Ana salon
+
+Studio
+= Stüdyo
+
+Bar
+= Bar
+
+Abilities (slot 1)
+= Yetenekler (yuva 1)
+
+Keys (slot 1)
+= Anahtarlar (yuva 1)
+
+Abilities (slot 2)
+= Yetenekler (yuva 2)
+
+Keys (slot 2)
+= Anahtarlar (yuva 2)
+
+Abilities (slot 3)
+= Yetenekler (yuva 3)
+
+Keys (slot 3)
+= Anahtarlar (yuva 3)
+
+A to Z
+= A'dan Z'ye
+
+By series
+= Seriye göre
+
+By genre
+= Türe göre
+
+Other games
+= Diğer oyunlar
+
+How the list is grouped while no name is typed
+= Ad yazılmadığında listenin nasıl gruplandığı
+
+Part of a name is enough, in any order and with small typos. Short names work too, such as bg3, gta 5 or re4 remake. Enter picks the first game.
+= Adın bir kısmı yeterli; sırası önemli değil, küçük yazım hataları da olabilir. bg3, gta 5 veya re4 remake gibi kısa adlar da olur. Enter ilk oyunu seçer.
+
+No name matches exactly. Did you mean:
+= Tam eşleşen ad yok. Bunu mu demek istediniz:
+
+Games found: {0}
+= Bulunan oyunlar: {0}
+
+Type part of a name, or a short name such as bg3 or ff7. The closest match comes first.
+= Adın bir kısmını veya bg3, ff7 gibi kısa bir ad yazın. En yakın eşleşme başta yer alır.
+
+This save fits more than one game:
+= Bu kayıt birden fazla oyuna uyuyor:
+
+These games keep their saves the same way. Pick the one you play.
+= Bu oyunlar kayıtlarını aynı şekilde tutuyor. Oynadığınızı seçin.

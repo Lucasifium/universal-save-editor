@@ -1,0 +1,32 @@
+name = "Wolfenstein 3D"
+tab = "Player"
+accent = [70, 90, 150]
+kind = "Wolfenstein 3D save"
+markers = ["/Player/Health", "/Player/Best weapon"]
+subtitle = '''A SAVEGAM0 to SAVEGAM9 file (.WL6, or .SOD from Spear of Destiny) from the game's folder. Lives, health, ammo, keys, weapon and score. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+    ["Ammo", "/Player/Ammo"],
+    ["Lives", "/Player/Lives"],
+    ["Score", "/Game/Score"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Lives", "/Player/Lives"],
+    ["Health", "/Player/Health"],
+    ["Ammo", "/Player/Ammo"],
+    ["Gold key", "/Player/Gold key"],
+    ["Silver key", "/Player/Silver key"],
+    ["Best weapon", "/Player/Best weapon"],
+]
+
+[[sections]]
+title = "Game"
+rows = [
+    ["Name", "/Game/Name"],
+    ["Floor", "/Game/Floor"],
+    ["Difficulty", "/Game/Difficulty"],
+    ["Score", "/Game/Score"],
+]

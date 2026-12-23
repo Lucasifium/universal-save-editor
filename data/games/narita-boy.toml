@@ -1,0 +1,145 @@
+name = "Narita Boy"
+tab = "Abilities (slot 1)"
+accent = [250, 200, 60]
+kind = "Narita Boy save"
+markers = []
+subtitle = '''SaveGame.nb from %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy. Health, every ability and the keys you carry in all three slots. Close the game first.'''
+tiles = []
+
+[[sections]]
+title = "Abilities (slot 1)"
+rows = [
+    ["Health", "/Slot 1/NaritaCurrentHP"],
+    ["Dodge", "/Slot 1/Dodge"],
+    ["Heal", "/Slot 1/Heal"],
+    ["Shoulder bash", "/Slot 1/ShoulderBash"],
+    ["Uppercut", "/Slot 1/Uppercut"],
+    ["Down stab", "/Slot 1/DownStab"],
+    ["Dash stab", "/Slot 1/DashStab"],
+    ["Floppyboard", "/Slot 1/Floppyboard"],
+    ["Yellow aura", "/Slot 1/YellowAura"],
+    ["Blue aura", "/Slot 1/BlueAura"],
+    ["Red aura", "/Slot 1/RedAura"],
+    ["Yellow wildfire", "/Slot 1/FloppyWildFireYellow"],
+    ["Blue wildfire", "/Slot 1/FloppyWildFireBlue"],
+    ["Red wildfire", "/Slot 1/FloppyWildFireRed"],
+]
+
+[[sections]]
+title = "Keys (slot 1)"
+rows = [
+    ["Quantic Meditator", "/Slot 1/DK1_Key_QuanticMeditator"],
+    ["Garden", "/Slot 1/DK1_Key_Garden"],
+    ["Baba", "/Slot 1/DK1_Key_Baba"],
+    ["Shape-shifting", "/Slot 1/DK2_Key_ShapeShifting"],
+    ["Capital", "/Slot 1/DK3_Key_Capital"],
+    ["Tavern", "/Slot 1/AM_Key_Tabern"],
+    ["King's palace", "/Slot 1/AM_Key_KingPalace"],
+    ["Temple", "/Slot 1/AM_Key_Temple"],
+    ["Worm bar", "/Slot 1/AM_Key_BarGusano"],
+    ["Servohorse", "/Slot 1/AM_Key_Servohorse"],
+    ["Floppyboard", "/Slot 1/AZ_Key_Floppyboard"],
+    ["Lighthouse man", "/Slot 1/AZ_Key_Lighthouse_Man"],
+    ["Onsen guru", "/Slot 1/AZ_Key_Onsen_Guru"],
+    ["Onsen ancients", "/Slot 1/AZ_Key_Onsen_Ancients"],
+    ["Onsen taiko", "/Slot 1/AZ_Key_Onsen_Taiko"],
+    ["Capital balcony", "/Slot 1/AZ_Key_Capital_Balcony"],
+    ["Pirate", "/Slot 1/AZ_Key_Pirate"],
+    ["Fishkoi", "/Slot 1/AZ_Key_Fishkoi"],
+    ["Train stop", "/Slot 1/RED_Key_TrainStop"],
+    ["Main hall", "/Slot 1/RED_Key_MainHall"],
+    ["Studio", "/Slot 1/CAP_Key_Studio"],
+    ["Bar", "/Slot 1/CAP_Key_Bar"],
+]
+
+[[sections]]
+title = "Abilities (slot 2)"
+rows = [
+    ["Health", "/Slot 2/NaritaCurrentHP"],
+    ["Dodge", "/Slot 2/Dodge"],
+    ["Heal", "/Slot 2/Heal"],
+    ["Shoulder bash", "/Slot 2/ShoulderBash"],
+    ["Uppercut", "/Slot 2/Uppercut"],
+    ["Down stab", "/Slot 2/DownStab"],
+    ["Dash stab", "/Slot 2/DashStab"],
+    ["Floppyboard", "/Slot 2/Floppyboard"],
+    ["Yellow aura", "/Slot 2/YellowAura"],
+    ["Blue aura", "/Slot 2/BlueAura"],
+    ["Red aura", "/Slot 2/RedAura"],
+    ["Yellow wildfire", "/Slot 2/FloppyWildFireYellow"],
+    ["Blue wildfire", "/Slot 2/FloppyWildFireBlue"],
+    ["Red wildfire", "/Slot 2/FloppyWildFireRed"],
+]
+
+[[sections]]
+title = "Keys (slot 2)"
+rows = [
+    ["Quantic Meditator", "/Slot 2/DK1_Key_QuanticMeditator"],
+    ["Garden", "/Slot 2/DK1_Key_Garden"],
+    ["Baba", "/Slot 2/DK1_Key_Baba"],
+    ["Shape-shifting", "/Slot 2/DK2_Key_ShapeShifting"],
+    ["Capital", "/Slot 2/DK3_Key_Capital"],
+    ["Tavern", "/Slot 2/AM_Key_Tabern"],
+    ["King's palace", "/Slot 2/AM_Key_KingPalace"],
+    ["Temple", "/Slot 2/AM_Key_Temple"],
+    ["Worm bar", "/Slot 2/AM_Key_BarGusano"],
+    ["Servohorse", "/Slot 2/AM_Key_Servohorse"],
+    ["Floppyboard", "/Slot 2/AZ_Key_Floppyboard"],
+    ["Lighthouse man", "/Slot 2/AZ_Key_Lighthouse_Man"],
+    ["Onsen guru", "/Slot 2/AZ_Key_Onsen_Guru"],
+    ["Onsen ancients", "/Slot 2/AZ_Key_Onsen_Ancients"],
+    ["Onsen taiko", "/Slot 2/AZ_Key_Onsen_Taiko"],
+    ["Capital balcony", "/Slot 2/AZ_Key_Capital_Balcony"],
+    ["Pirate", "/Slot 2/AZ_Key_Pirate"],
+    ["Fishkoi", "/Slot 2/AZ_Key_Fishkoi"],
+    ["Train stop", "/Slot 2/RED_Key_TrainStop"],
+    ["Main hall", "/Slot 2/RED_Key_MainHall"],
+    ["Studio", "/Slot 2/CAP_Key_Studio"],
+    ["Bar", "/Slot 2/CAP_Key_Bar"],
+]
+
+[[sections]]
+title = "Abilities (slot 3)"
+rows = [
+    ["Health", "/Slot 3/NaritaCurrentHP"],
+    ["Dodge", "/Slot 3/Dodge"],
+    ["Heal", "/Slot 3/Heal"],
+    ["Shoulder bash", "/Slot 3/ShoulderBash"],
+    ["Uppercut", "/Slot 3/Uppercut"],
+    ["Down stab", "/Slot 3/DownStab"],
+    ["Dash stab", "/Slot 3/DashStab"],
+    ["Floppyboard", "/Slot 3/Floppyboard"],
+    ["Yellow aura", "/Slot 3/YellowAura"],
+    ["Blue aura", "/Slot 3/BlueAura"],
+    ["Red aura", "/Slot 3/RedAura"],
+    ["Yellow wildfire", "/Slot 3/FloppyWildFireYellow"],
+    ["Blue wildfire", "/Slot 3/FloppyWildFireBlue"],
+    ["Red wildfire", "/Slot 3/FloppyWildFireRed"],
+]
+
+[[sections]]
+title = "Keys (slot 3)"
+rows = [
+    ["Quantic Meditator", "/Slot 3/DK1_Key_QuanticMeditator"],
+    ["Garden", "/Slot 3/DK1_Key_Garden"],
+    ["Baba", "/Slot 3/DK1_Key_Baba"],
+    ["Shape-shifting", "/Slot 3/DK2_Key_ShapeShifting"],
+    ["Capital", "/Slot 3/DK3_Key_Capital"],
+    ["Tavern", "/Slot 3/AM_Key_Tabern"],
+    ["King's palace", "/Slot 3/AM_Key_KingPalace"],
+    ["Temple", "/Slot 3/AM_Key_Temple"],
+    ["Worm bar", "/Slot 3/AM_Key_BarGusano"],
+    ["Servohorse", "/Slot 3/AM_Key_Servohorse"],
+    ["Floppyboard", "/Slot 3/AZ_Key_Floppyboard"],
+    ["Lighthouse man", "/Slot 3/AZ_Key_Lighthouse_Man"],
+    ["Onsen guru", "/Slot 3/AZ_Key_Onsen_Guru"],
+    ["Onsen ancients", "/Slot 3/AZ_Key_Onsen_Ancients"],
+    ["Onsen taiko", "/Slot 3/AZ_Key_Onsen_Taiko"],
+    ["Capital balcony", "/Slot 3/AZ_Key_Capital_Balcony"],
+    ["Pirate", "/Slot 3/AZ_Key_Pirate"],
+    ["Fishkoi", "/Slot 3/AZ_Key_Fishkoi"],
+    ["Train stop", "/Slot 3/RED_Key_TrainStop"],
+    ["Main hall", "/Slot 3/RED_Key_MainHall"],
+    ["Studio", "/Slot 3/CAP_Key_Studio"],
+    ["Bar", "/Slot 3/CAP_Key_Bar"],
+]

@@ -1,0 +1,170 @@
+name = "Ultima IV: Quest of the Avatar"
+tab = "Party"
+accent = [60, 120, 130]
+kind = "Ultima IV save"
+markers = ["/Party/Gold", "/Reagents/Nightshade"]
+subtitle = '''PARTY.SAV from the game's folder, or a slot of ScummVM (ultima4.000 and up). Gold, food, virtues, runes, stones, quest items, reagents, spells and your companions. A virtue at 0 means you have become an Avatar in it. Close the game first.'''
+tiles = [
+    ["Gold", "/Party/Gold"],
+    ["Food", "/Party/Food"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Gold", "/Party/Gold"],
+    ["Food", "/Party/Food"],
+    ["Torches", "/Party/Torches"],
+    ["Gems", "/Party/Gems"],
+    ["Keys", "/Party/Keys"],
+    ["Sextants", "/Party/Sextants"],
+]
+
+[[sections]]
+title = "Virtues"
+rows = [
+    ["Honesty", "/Virtues/Honesty"],
+    ["Compassion", "/Virtues/Compassion"],
+    ["Valor", "/Virtues/Valor"],
+    ["Justice", "/Virtues/Justice"],
+    ["Sacrifice", "/Virtues/Sacrifice"],
+    ["Honor", "/Virtues/Honor"],
+    ["Spirituality", "/Virtues/Spirituality"],
+    ["Humility", "/Virtues/Humility"],
+]
+
+[[sections]]
+title = "Quest items"
+rows = [
+    ["Skull of Mondain", "/Quest items/Skull of Mondain"],
+    ["Candle of Love", "/Quest items/Candle of Love"],
+    ["Book of Truth", "/Quest items/Book of Truth"],
+    ["Bell of Courage", "/Quest items/Bell of Courage"],
+    ["Key of Courage", "/Quest items/Key of Courage"],
+    ["Key of Love", "/Quest items/Key of Love"],
+    ["Key of Truth", "/Quest items/Key of Truth"],
+    ["Silver Horn", "/Quest items/Silver Horn"],
+    ["Wheel of H.M.S. Cape", "/Quest items/Wheel of H.M.S. Cape"],
+]
+
+[[lists]]
+title = "Reagents"
+path = "/Reagents"
+shape = "map"
+names = [
+    ["Sulfurous Ash", "Sulfurous Ash"],
+    ["Ginseng", "Ginseng"],
+    ["Garlic", "Garlic"],
+    ["Spider Silk", "Spider Silk"],
+    ["Blood Moss", "Blood Moss"],
+    ["Black Pearl", "Black Pearl"],
+    ["Nightshade", "Nightshade"],
+    ["Mandrake Root", "Mandrake Root"],
+]
+
+[[lists]]
+title = "Spells"
+path = "/Spells"
+shape = "map"
+names = [
+    ["Awaken", "Awaken"],
+    ["Blink", "Blink"],
+    ["Cure", "Cure"],
+    ["Dispel", "Dispel"],
+    ["Energy Field", "Energy Field"],
+    ["Fireball", "Fireball"],
+    ["Gate Travel", "Gate Travel"],
+    ["Heal", "Heal"],
+    ["Iceball", "Iceball"],
+    ["Jinx", "Jinx"],
+    ["Kill", "Kill"],
+    ["Light", "Light"],
+    ["Magic Missile", "Magic Missile"],
+    ["Negate", "Negate"],
+    ["Open", "Open"],
+    ["Protection", "Protection"],
+    ["Quickness", "Quickness"],
+    ["Resurrect", "Resurrect"],
+    ["Sleep", "Sleep"],
+    ["Tremor", "Tremor"],
+    ["Undead", "Undead"],
+    ["View", "View"],
+    ["Winds", "Winds"],
+    ["X-it", "X-it"],
+    ["Y-up", "Y-up"],
+    ["Z-down", "Z-down"],
+]
+
+[[lists]]
+title = "Weapons"
+path = "/Weapons"
+shape = "map"
+names = [
+    ["Staff", "Staff"],
+    ["Dagger", "Dagger"],
+    ["Sling", "Sling"],
+    ["Mace", "Mace"],
+    ["Axe", "Axe"],
+    ["Sword", "Sword"],
+    ["Bow", "Bow"],
+    ["Crossbow", "Crossbow"],
+    ["Flaming Oil", "Flaming Oil"],
+    ["Halberd", "Halberd"],
+    ["Magic Axe", "Magic Axe"],
+    ["Magic Sword", "Magic Sword"],
+    ["Magic Bow", "Magic Bow"],
+    ["Magic Wand", "Magic Wand"],
+    ["Mystic Sword", "Mystic Sword"],
+]
+
+[[lists]]
+title = "Armor"
+path = "/Armor"
+shape = "map"
+names = [
+    ["Cloth", "Cloth"],
+    ["Leather", "Leather"],
+    ["Chain Mail", "Chain Mail"],
+    ["Plate Mail", "Plate Mail"],
+    ["Magic Chain", "Magic Chain"],
+    ["Magic Plate", "Magic Plate"],
+    ["Mystic Robe", "Mystic Robe"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Class", "/Class"],
+    ["Sex", "/Sex"],
+    ["Status", "/Status"],
+    ["Hit points", "/Hit points"],
+    ["Max hit points", "/Max hit points"],
+    ["Experience", "/Experience"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Attributes"
+cols = [
+    ["Strength", "/Strength"],
+    ["Dexterity", "/Dexterity"],
+    ["Intelligence", "/Intelligence"],
+    ["Magic", "/Magic"],
+]
+
+[[tables]]
+title = "Equipment"
+path = "/Equipment"
+cols = [
+    ["Weapon", "/Weapon"],
+    ["Armor", "/Armor"],
+]
+
+[[tables]]
+title = "Runes and stones"
+path = "/Runes and stones"
+cols = [
+    ["Rune", "/Rune"],
+    ["Stone", "/Stone"],
+]

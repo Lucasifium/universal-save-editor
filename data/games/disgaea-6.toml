@@ -1,0 +1,44 @@
+name = "Disgaea 6 Complete"
+tab = "Party"
+accent = [200, 70, 90]
+kind = "Disgaea 6 save"
+markers = ["/Characters/1/Level"]
+subtitle = '''save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.'''
+tiles = [["HL", "/Party/HL"], ["Mana", "/Juice Bar/Mana"]]
+
+[[sections]]
+title = "Party"
+rows = [["HL", "/Party/HL"]]
+
+[[sections]]
+title = "Juice Bar"
+rows = [
+    ["Experience", "/Juice Bar/Experience"],
+    ["Mana", "/Juice Bar/Mana"],
+    ["HP extract", "/Juice Bar/HP extract"],
+    ["SP extract", "/Juice Bar/SP extract"],
+    ["ATK extract", "/Juice Bar/ATK extract"],
+    ["DEF extract", "/Juice Bar/DEF extract"],
+    ["INT extract", "/Juice Bar/INT extract"],
+    ["RES extract", "/Juice Bar/RES extract"],
+    ["HIT extract", "/Juice Bar/HIT extract"],
+    ["SPD extract", "/Juice Bar/SPD extract"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = ["/Name"]
+cols = [["Class", "/Class"], ["Level", "/Level"], ["Experience", "/Experience"], ["Mana", "/Mana"], ["Karma", "/Karma"], ["Movement", "/Move"], ["Jump", "/Jump"], ["Throw", "/Throw"], ["Counter", "/Counter"], ["Critical", "/Critical"]]
+
+[[tables]]
+title = "Base stats"
+path = "/Characters"
+name = ["/Name"]
+cols = [["HP", "/HP"], ["SP", "/SP"], ["ATK", "/ATK"], ["DEF", "/DEF"], ["INT", "/INT"], ["RES", "/RES"], ["HIT", "/HIT"], ["SPD", "/SPD"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = ["/Name"]
+cols = [["HP", "/HP"], ["SP", "/SP"], ["ATK", "/ATK"], ["DEF", "/DEF"], ["INT", "/INT"], ["RES", "/RES"], ["HIT", "/HIT"], ["SPD", "/SPD"]]

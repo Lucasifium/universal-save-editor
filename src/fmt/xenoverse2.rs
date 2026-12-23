@@ -118,13 +118,15 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 /// The names by category letter and id, one `letter<TAB>id<TAB>name` a line.
-const NAMES: &str = include_str!("xenoverse2_names.txt");
+fn all_names() -> &'static str {
+    crate::packed_text!("fmt/xenoverse2_names.txt")
+}
 const PLACES: usize = 512;
 /// One bit for each item id that was ever owned, 64 bytes for each kind.
 const OWNED: usize = 848;
 /// cap: what one place of the bag holds in the game.
 pub const STACK: i64 = 99;
-/// Kinds of item: name, letter in `NAMES`, first place. The kind's number is its position; the
+/// Kinds of item: name, letter in `all_names`, first place. The kind's number is its position; the
 /// important items (7) are story and key items and aren't shown.
 const BAG: [(&str, &str, usize); 9] = [
     ("Tops", "t", 5_136),
@@ -137,14 +139,14 @@ const BAG: [(&str, &str, usize); 9] = [
     ("", "", 0),
     ("Capsules", "c", 37_904),
 ];
-/// Kinds of skill: name, letter in `NAMES`, first record.
+/// Kinds of skill: name, letter in `all_names`, first record.
 const SKILLS: [(&str, &str, usize); 4] = [("Super", "0", 46_128), ("Ultimate", "1", 54_320), ("Evasive", "2", 62_512), ("Awoken", "5", 87_088)];
 const SKILL_RECORDS: usize = 1024;
 /// Presents for one character in Conton City; they belong to that story.
 const GIFTS: std::ops::RangeInclusive<u32> = 55..=73;
 
 fn names(letter: &'static str) -> impl Iterator<Item = (u32, &'static str)> {
-    NAMES.lines().filter_map(move |l| {
+    all_names().lines().filter_map(move |l| {
         let mut p = l.splitn(3, '\t');
         (p.next()? == letter).then_some(())?;
         Some((p.next()?.parse().ok()?, p.next()?))

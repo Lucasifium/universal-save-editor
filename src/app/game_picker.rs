@@ -25,8 +25,84 @@ pub(super) struct GamePicker {
     pub(super) favs: Vec<String>,
     /// Only games of this genre (a key of `genres::GAME_GENRES`).
     pub(super) genre: Option<&'static str>,
+    /// How the list is grouped while no name is typed.
+    pub(super) grouped: Grouping,
     /// The search box takes the focus when the window opens.
     pub(super) focus_search: bool,
+    /// What the typed text finds, kept until it changes.
+    pub(super) matches: Option<(String, crate::game_search::Matches)>,
+}
+
+/// How the game list is grouped while no name is typed.
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub(super) enum Grouping {
+    #[default]
+    Letter,
+    Series,
+    Genre,
+}
+
+impl Grouping {
+    const ALL: [Grouping; 3] = [Grouping::Letter, Grouping::Series, Grouping::Genre];
+
+    fn label(self) -> &'static str {
+        match self {
+            Grouping::Letter => tr("A to Z"),
+            Grouping::Series => tr("By series"),
+            Grouping::Genre => tr("By genre"),
+        }
+    }
+}
+
+/// A heading over the groups below it, and the groups: a title and the games under it.
+type Groups = Vec<(Option<&'static str>, Vec<(String, Vec<usize>)>)>;
+
+/// The games `list` (places in the catalog) in groups. Games without a series or a genre come
+/// last, by letter.
+fn group_games(list: &[usize], by: Grouping) -> Groups {
+    fn put<K: PartialEq>(groups: &mut Vec<(K, Vec<usize>)>, key: K, i: usize) {
+        match groups.iter_mut().find(|(k, _)| *k == key) {
+            Some((_, v)) => v.push(i),
+            None => groups.push((key, vec![i])),
+        }
+    }
+    let mut own: Vec<(usize, Vec<usize>)> = vec![];
+    let mut letters: Vec<(char, Vec<usize>)> = vec![];
+    let mut consoles: Vec<(usize, Vec<usize>)> = vec![];
+    for &i in list {
+        let f = crate::game_search::facts(i);
+        let key = match by {
+            Grouping::Letter => None,
+            Grouping::Series => f.series,
+            Grouping::Genre => f.genre.and_then(|g| picker_extra::GENRES.iter().position(|k| *k == g)),
+        };
+        if let Some(k) = key {
+            put(&mut own, k, i);
+        } else if f.consoles.is_empty() {
+            // Digits and signs go under #.
+            let c = crate::games::GAMES[i].name.chars().next().and_then(|c| c.to_uppercase().next()).filter(|c| c.is_alphabetic()).unwrap_or('#');
+            put(&mut letters, c, i);
+        } else {
+            for c in &f.consoles {
+                put(&mut consoles, crate::games::CONSOLES.iter().position(|(n, _)| n == c).unwrap_or(usize::MAX), i);
+            }
+        }
+    }
+    own.sort_by_key(|(k, _)| *k);
+    letters.sort_by_key(|(c, _)| (*c != '#', *c));
+    consoles.sort_by_key(|(k, _)| *k);
+    let title = |k: usize| match by {
+        Grouping::Series => crate::series::SERIES[k].name,
+        _ => picker_extra::genre_label(picker_extra::GENRES[k]),
+    };
+    let others = (!own.is_empty()).then(|| tr("Other games"));
+    let mut out: Groups = vec![
+        (None, own.into_iter().map(|(k, v)| (title(k).to_string(), v)).collect()),
+        (others, letters.into_iter().map(|(c, v)| (c.to_string(), v)).collect()),
+        (Some(tr("Console games")), consoles.into_iter().map(|(k, v)| (crate::games::CONSOLES.get(k).map_or("", |c| c.0).to_string(), v)).collect()),
+    ];
+    out.retain(|(_, g)| !g.is_empty());
+    out
 }
 
 /// The saves found for each game in the catalog (`None`: not looked at yet).
@@ -81,7 +157,7 @@ pub(super) fn spawn_search(found: &SaveSearch, full: bool) {
 
 impl GamePicker {
     pub(super) fn with(found: SaveSearch) -> Self {
-        Self { query: String::new(), picked: None, group: None, found, only_found: None, level: None, save_groups: None, missing: None, favs: vec![], genre: None, focus_search: true }
+        Self { query: String::new(), picked: None, group: None, found, only_found: None, level: None, save_groups: None, missing: None, favs: vec![], genre: None, grouped: Grouping::Letter, focus_search: true, matches: None }
     }
 }
 
@@ -90,7 +166,9 @@ pub(super) const CARDS_SHOWN: usize = 60;
 
 /// Draws the "Find my game's saves" window; returns the save picked to open and whether it was closed.
 pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (Option<PathBuf>, bool) {
-        let found = gp.found.lock().map(|v| v.clone()).unwrap_or_default();
+        // Read in place: with every save on the computer in it, a copy on each frame was slow.
+        let store = gp.found.clone();
+        let found = store.lock().unwrap_or_else(|e| e.into_inner());
         if found.iter().any(Option::is_none) {
             ctx.request_repaint_after(std::time::Duration::from_millis(200));
         }
@@ -113,6 +191,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                 let here = |i: usize| found[i].as_ref().is_some_and(|f| !f.is_empty());
                 let any_here = (0..found.len()).any(here);
                 let only = gp.only_found.unwrap_or(!searching && any_here);
+                let mut enter = false;
                 ui.horizontal_wrapped(|ui| {
                     ui.label(tr("Search:"));
                     let search = ui.add(TextEdit::singleline(&mut gp.query).hint_text(tr("game name")).desired_width(200.0));
@@ -120,7 +199,8 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                     if std::mem::take(&mut gp.focus_search) {
                         search.request_focus();
                     }
-                    search.on_hover_text(tr("Words in any order work (\"witcher 3\" or \"3 witcher\"), and so do short names made from the initials of the name with its numbers, such as bg3, gta5 or ff7."));
+                    enter = search.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter));
+                    search.on_hover_text(tr("Part of a name is enough, in any order and with small typos. Short names work too, such as bg3, gta 5 or re4 remake. Enter picks the first game."));
                     let mut o = only;
                     if crate::widgets::checkbox(ui, &mut o, tr("Only games found here"))
                         .on_hover_text(tr("Show only the games whose saves were found on this computer. Typing a name searches every game."))
@@ -164,6 +244,23 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                         })
                         .response
                         .on_hover_text(tr("Only games of this kind. Games without a genre in the list are shown under Any genre."));
+                    let by_text = gp.grouped.label();
+                    let font = egui::TextStyle::Button.resolve(ui.style());
+                    let need = ui.fonts(|f| f.layout_no_wrap(by_text.to_string(), font, Color32::WHITE).size().x) + 40.0;
+                    if ui.available_size_before_wrap().x < need {
+                        ui.end_row();
+                    }
+                    egui::ComboBox::from_id_salt("gp_grouped")
+                        .wrap_mode(egui::TextWrapMode::Truncate)
+                        .width(need.min(ui.available_size_before_wrap().x))
+                        .selected_text(by_text)
+                        .show_named(ui, by_text, |ui| {
+                            for g in Grouping::ALL {
+                                ui.selectable_value(&mut gp.grouped, g, g.label());
+                            }
+                        })
+                        .response
+                        .on_hover_text(tr("How the list is grouped while no name is typed"));
                     if ui
                         .add_enabled(!searching, egui::Button::new(tr("Search again")))
                         .on_hover_text(tr("The saves found before are remembered and checked first. Search again looks through all the usual places on this computer for games added since."))
@@ -191,39 +288,60 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                     });
                 }
                 ui.separator();
-                let q = gp.query.trim().to_lowercase();
+                let q = gp.query.trim().to_string();
                 let (level, genre) = (gp.level, gp.genre);
-                // Browsing the whole list: the letters start closed. A typed name or a genre
-                // narrows it, and the letters holding what is left open by themselves.
-                let browsing = q.is_empty() && genre.is_none();
-                let matches = |i: usize| {
-                    let g = &crate::games::GAMES[i];
-                    crate::games::name_matches(g.name, &q) && level.is_none_or(|l| crate::games::level(g) == l) && genre.is_none_or(|k| picker_extra::genre_of(g.name) == Some(k))
+                if gp.matches.as_ref().map(|m| &m.0) != Some(&q) {
+                    gp.matches = Some((q.clone(), crate::game_search::search(&q)));
+                }
+                let (ranked, guessed) = gp.matches.as_ref().map(|(_, m)| (m.games.as_slice(), m.guessed)).unwrap_or_default();
+                // Browsing the whole list: the groups start closed. A genre picked narrows it, and
+                // the groups holding what is left open by themselves.
+                let browsing = genre.is_none();
+                let fits = |i: usize| {
+                    let f = crate::game_search::facts(i);
+                    level.is_none_or(|l| f.level == l) && genre.is_none_or(|k| f.genre == Some(k))
                 };
-                // Games with saves on this computer first, then the rest; a typed name looks through all of them.
-                // Starred games come first, wherever they are.
-                let favs = gp.favs.clone();
-                let is_fav = |i: usize| favs.iter().any(|f| f == crate::games::GAMES[i].name);
-                let starred: Vec<usize> = (0..crate::games::GAMES.len()).filter(|&i| is_fav(i) && matches(i)).collect();
-                let found_here: Vec<usize> = (0..crate::games::GAMES.len()).filter(|&i| here(i) && matches(i) && !is_fav(i)).collect();
-                let others: Vec<usize> = if only && q.is_empty() { vec![] } else { (0..crate::games::GAMES.len()).filter(|&i| !here(i) && matches(i) && !is_fav(i)).collect() };
-                let hidden = if only && q.is_empty() { (0..crate::games::GAMES.len()).filter(|&i| !here(i) && matches(i) && !is_fav(i)).count() } else { 0 };
-                // Well-known games, above the A to Z groups while no name is typed (a typed name
-                // opens the letters that hold it instead).
-                let popular: Vec<usize> = if q.is_empty() && !(only && any_here) { picker_extra::popular_indices().into_iter().filter(|&i| matches(i) && !is_fav(i) && !here(i)).collect() } else { vec![] };
+                let favs: Vec<usize> = gp.favs.iter().filter_map(|f| crate::games::GAMES.iter().position(|g| g.name == f)).collect();
+                let is_fav = |i: usize| favs.contains(&i);
+                let matching: Vec<usize> = ranked.iter().copied().filter(|&i| fits(i)).collect();
+                // A typed name looks through every game and lists the likeliest first.
+                let typed: &[usize] = if q.is_empty() { &[] } else { &matching };
+                // With nothing typed: starred games first, then the ones with saves on this
+                // computer, then the rest.
+                let browse: &[usize] = if q.is_empty() { &matching } else { &[] };
+                let starred: Vec<usize> = browse.iter().copied().filter(|&i| is_fav(i)).collect();
+                let found_here: Vec<usize> = browse.iter().copied().filter(|&i| here(i) && !is_fav(i)).collect();
+                let rest: Vec<usize> = browse.iter().copied().filter(|&i| !here(i) && !is_fav(i)).collect();
+                let hidden = if only { rest.len() } else { 0 };
+                let others = if only { vec![] } else { rest };
+                // Well-known games, above the groups.
+                let popular: Vec<usize> = if q.is_empty() && !(only && any_here) { picker_extra::popular_indices().into_iter().filter(|&i| fits(i) && !is_fav(i) && !here(i)).collect() } else { vec![] };
+                if enter {
+                    if let Some(&i) = typed.first() {
+                        gp.picked = Some(i);
+                    }
+                }
+                let gp_grouped = gp.grouped;
+                let row_h: std::cell::Cell<f32> = std::cell::Cell::new(0.0);
                 let star_clicked: std::cell::Cell<Option<usize>> = std::cell::Cell::new(None);
                 let mut show_all = false;
                 let list = |ui: &mut egui::Ui, picked: &mut Option<usize>, show_all: &mut bool| {
                     ScrollArea::vertical().id_salt("gp_list").auto_shrink([false, false]).show_locked(ui, |ui| {
                         let row = |ui: &mut egui::Ui, i: usize, picked: &mut Option<usize>| {
+                            // Rows out of sight only take up their room: the list can hold every game.
+                            let at = egui::Rect::from_min_size(ui.cursor().min, egui::vec2(ui.available_width(), row_h.get()));
+                            if row_h.get() > 0.0 && !ui.is_rect_visible(at) {
+                                ui.allocate_space(at.size());
+                                return;
+                            }
                             let g = &crate::games::GAMES[i];
                             let n = match &found[i] {
                                 Some(f) if f.is_empty() => tr("none found").to_string(),
                                 Some(f) => trf("{0} found", &[&f.len()]),
                                 None => tr("looking\u{2026}").to_string(),
                             };
-                            ui.horizontal(|ui| {
-                                let l = crate::games::level(g);
+                            let drawn = ui.horizontal(|ui| {
+                                let l = crate::game_search::facts(i).level;
                                 let color = match l {
                                     crate::games::Level::Screen => theme::OK,
                                     crate::games::Level::Values => theme::ACCENT,
@@ -253,7 +371,14 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                                 r.on_hover_text(text);
                                 App::chip(ui, l.label(), color).on_hover_text(l.hint());
                             });
+                            row_h.set(drawn.response.rect.height());
                         };
+                        if !typed.is_empty() {
+                            ui.label(RichText::new(if guessed { tr("No name matches exactly. Did you mean:").to_string() } else { trf("Games found: {0}", &[&typed.len()]) }).strong());
+                            for &i in typed {
+                                row(ui, i, picked);
+                            }
+                        }
                         if !starred.is_empty() {
                             ui.label(RichText::new(tr("Favourites")).strong());
                             for &i in &starred {
@@ -283,48 +408,15 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                         if !others.is_empty() && (!found_here.is_empty() || !popular.is_empty()) {
                             ui.label(RichText::new(tr("All games")).strong());
                         }
-                        // Grouped by first letter (digits and symbols under #), collapsed unless a name is typed.
-                        let letter = |i: usize| -> char {
-                            let c = crate::games::GAMES[i].name.chars().next().unwrap_or('#').to_uppercase().next().unwrap_or('#');
-                            if c.is_alphabetic() { c } else { '#' }
-                        };
-                        // PC games go under their first letter; console games under their console below.
-                        let mut groups: Vec<(char, Vec<usize>)> = vec![];
-                        let mut by_console: Vec<(&'static str, Vec<usize>)> = vec![];
-                        for &i in &others {
-                            let consoles = crate::games::consoles_of(crate::games::GAMES[i].name);
-                            if consoles.is_empty() {
-                                let c = letter(i);
-                                match groups.iter_mut().find(|(k, _)| *k == c) {
-                                    Some((_, v)) => v.push(i),
-                                    None => groups.push((c, vec![i])),
-                                }
+                        // Closed until a genre is picked: a long list stays short enough to look through.
+                        for (heading, groups) in group_games(&others, gp_grouped) {
+                            if let Some(h) = heading {
+                                ui.add_space(6.0);
+                                ui.label(RichText::new(h).strong());
                             }
-                            for c in consoles {
-                                match by_console.iter_mut().find(|(k, _)| *k == c) {
-                                    Some((_, v)) => v.push(i),
-                                    None => by_console.push((c, vec![i])),
-                                }
-                            }
-                        }
-                        groups.sort_by_key(|(c, _)| (*c != '#', *c));
-                        by_console.sort_by_key(|(c, _)| crate::games::CONSOLES.iter().position(|(n, _)| n == c));
-                        for (c, members) in &groups {
-                            let title = format!("{c}  ({})", members.len());
-                            let mut h = egui::CollapsingHeader::new(RichText::new(title).strong()).id_salt(("gp_letter", *c, found_here.is_empty(), browsing));
-                            h = if browsing { h.default_open(false) } else { h.open(Some(true)) };
-                            h.show(ui, |ui| {
-                                for &i in members {
-                                    row(ui, i, picked);
-                                }
-                            });
-                        }
-                        if !by_console.is_empty() {
-                            ui.add_space(6.0);
-                            ui.label(RichText::new(tr("Console games")).strong());
-                            for (c, members) in &by_console {
-                                let title = format!("{c}  ({})", members.len());
-                                let mut h = egui::CollapsingHeader::new(RichText::new(title).strong()).id_salt(("gp_console", *c, found_here.is_empty(), browsing));
+                            for (name, members) in &groups {
+                                let title = format!("{name}  ({})", members.len());
+                                let mut h = egui::CollapsingHeader::new(RichText::new(title).strong()).id_salt(("gp_group", heading, name, browsing));
                                 h = if browsing { h.default_open(false) } else { h.open(Some(true)) };
                                 h.show(ui, |ui| {
                                     for &i in members {
@@ -339,12 +431,12 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                                 *show_all = true;
                             }
                         }
-                        if starred.is_empty() && found_here.is_empty() && others.is_empty() && hidden == 0 {
+                        if matching.is_empty() {
                             ui.weak(tr("No game matches. Use Open\u{2026} to pick the file yourself."));
                             ui.horizontal_wrapped(|ui| {
                                 ui.weak(tr("Missing a game?"));
                                 // The request's title names what was typed, so asking takes one click.
-                                let typed: String = q.bytes().map(|b| if b.is_ascii_alphanumeric() { (b as char).to_string() } else { format!("%{b:02X}") }).collect();
+                                let typed: String = q.to_lowercase().bytes().map(|b| if b.is_ascii_alphanumeric() { (b as char).to_string() } else { format!("%{b:02X}") }).collect();
                                 ui.hyperlink_to(tr("ask for this game"), format!("{}{typed}", super::tools::REQUEST_GAME));
                             });
                         }
@@ -361,7 +453,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                         ui.add_space(4.0);
                         ui.label(tr("The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it)."));
                         ui.add_space(4.0);
-                        ui.weak(tr("Type part of a name, or short names such as bg3 or ff7; the letters holding a match open by themselves."));
+                        ui.weak(tr("Type part of a name, or a short name such as bg3 or ff7. The closest match comes first."));
                         return;
                     };
                     let g = &crate::games::GAMES[i];

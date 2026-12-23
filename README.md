@@ -1,7 +1,7 @@
 # Universal Save Editor
 
-A free save editor and save manager for 1440+ PC games, with no ads or tracking. Download it and it works offline, or use the browser version. It is written in Rust, and nothing you open is uploaded.
-A free save editor and save manager for 1440+ PC games, with no ads or tracking. Download it and it works offline, or use the browser version. It is written in Rust, and nothing you open is uploaded.
+A free save editor and save manager for 1480+ PC games, with no ads or tracking. Download it and it works offline, or use the browser version. It is written in Rust, and nothing you open is uploaded.
+A free save editor and save manager for 1480+ PC games, with no ads or tracking. Download it and it works offline, or use the browser version. It is written in Rust, and nothing you open is uploaded.
 
 [![Latest release](https://img.shields.io/github/v/release/Lucasifium/universal-save-editor)](../../releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Lucasifium/universal-save-editor/total)](../../releases)
@@ -27,7 +27,7 @@ The builds are not code-signed yet, so Windows SmartScreen may warn about a new 
 ## What it does
 
 - Opens a save and shows its values by name, grouped the way the game does. Games without a screen of their own open in a value editor.
-- Finds your saves for you. *Find my game's saves* looks through Steam, Epic, GOG, Game Pass and the usual Documents and AppData folders.
+- Finds your saves for you. *Find my game's saves* looks through Steam, Epic, GOG, Game Pass and the usual Documents and AppData folders. Type a name, or a short one such as bg3 or gta 5, to find a game in the list.
 - Backs up the file before every save, and keeps named backups you can restore from the Save manager.
 - Lists every change in words before it writes, so you can untick anything you don't want.
 - Checks that the new file reads back exactly before it touches your save, and tells you if the game changed the file in the meantime.

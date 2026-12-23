@@ -1,0 +1,96 @@
+name = "Might and Magic: Secret of the Inner Sanctum"
+tab = "Characters"
+accent = [130, 70, 60]
+kind = "Might and Magic I roster"
+markers = ["/Characters", "/Backpack"]
+subtitle = '''The ROSTER.DTA file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Class", "/Class"],
+    ["Race", "/Race"],
+    ["Sex", "/Sex"],
+    ["Alignment", "/Alignment"],
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Spell level", "/Spell level"],
+    ["Age", "/Age"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Attributes"
+cols = [
+    ["Might", "/Might"],
+    ["Intellect", "/Intellect"],
+    ["Personality", "/Personality"],
+    ["Endurance", "/Endurance"],
+    ["Speed", "/Speed"],
+    ["Accuracy", "/Accuracy"],
+    ["Luck", "/Luck"],
+]
+
+[[tables]]
+title = "Supplies"
+path = "/Supplies"
+cols = [
+    ["Gold", "/Gold"],
+    ["Gems", "/Gems"],
+    ["Food", "/Food"],
+    ["Hit points", "/Hit points"],
+    ["Max hit points", "/Max hit points"],
+    ["Spell points", "/Spell points"],
+    ["Max spell points", "/Max spell points"],
+]
+
+[[tables]]
+title = "Equipped"
+path = "/Equipped"
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+    ["Slot 4", "/Slot 4"],
+    ["Slot 5", "/Slot 5"],
+    ["Slot 6", "/Slot 6"],
+]
+
+[[tables]]
+title = "Backpack"
+path = "/Backpack"
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+    ["Slot 4", "/Slot 4"],
+    ["Slot 5", "/Slot 5"],
+    ["Slot 6", "/Slot 6"],
+]
+
+[[tables]]
+title = "Equipped charges"
+path = "/Equipped charges"
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+    ["Slot 4", "/Slot 4"],
+    ["Slot 5", "/Slot 5"],
+    ["Slot 6", "/Slot 6"],
+]
+
+[[tables]]
+title = "Backpack charges"
+path = "/Backpack charges"
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+    ["Slot 4", "/Slot 4"],
+    ["Slot 5", "/Slot 5"],
+    ["Slot 6", "/Slot 6"],
+]

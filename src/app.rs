@@ -31,6 +31,7 @@ mod in_place;
 use compare::Compare;
 pub(crate) mod window_size;
 mod picker_extra;
+pub(crate) use picker_extra::popular_indices as popular_games;
 mod pinning;
 mod open_as;
 mod review;
@@ -139,6 +140,8 @@ struct Doc {
     zip_entries: Vec<String>,
     /// The game screen for this save, if there is one.
     game: Option<crate::game_ui::Game>,
+    /// The screens to choose from when the save fits more than one, the likeliest first.
+    screens: Vec<crate::game_ui::Game>,
     /// The file's size and time when it was read or last saved, to notice when something
     /// else (the game, cloud sync) writes it in the meantime.
     stamp: Option<Stamp>,
@@ -440,13 +443,12 @@ impl App {
             app.saves_found = Some(search_saves());
         }
         // "--select-game" opens the game list instead of a file; "--select-game=elden" also
-        // picks the first game whose name contains that.
+        // picks the game whose name fits that best.
         let initial = match initial {
             Some(p) if p.to_string_lossy().starts_with("--select-game") => {
                 let mut gp = app.picker();
                 if let Some((_, q)) = p.to_string_lossy().split_once('=') {
-                    let q = q.to_lowercase();
-                    gp.picked = crate::games::GAMES.iter().position(|g| crate::games::name_matches(g.name, &q));
+                    gp.picked = crate::game_search::search(q).games.first().copied();
                 }
                 app.game_picker = Some(gp);
                 None
