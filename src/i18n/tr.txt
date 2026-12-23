@@ -2923,6 +2923,257 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Bir şeyi işaretleyip kaydet; artık Lunais'te olur. Yalnızca henüz sende olmayanlar listelenir; büyü veya yüzük için önce küresi gerekir. Eşyalar ve ekipman bir adetle başlar. Anahtar kartları ve hikâye eşyaları listede yoktur.
 
+# src/game_ui/wreckfest.rs and more
+
+A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Close the game first.
+= Bir Quicksave veya Autosave dosyası: ihtiyaçlarınız, becerileriniz, çantanız, köy deposu, köylüler, tarifler ve dünya kuralları. Para, çantadaki Coin eşyasıdır. Önce oyunu kapatın.
+
+A save from %LOCALAPPDATA%\\Medieval_Dynasty\\Saved\\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers and the world rules. Coins are in the bag. Close the game first.
+= Oyunun 2. sürümünden itibaren %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames içindeki bir kayıt. Her oyuncunun ihtiyaçları, becerileri ve çantası, köy deposu, köylüleriniz ve dünya kuralları. Paralar çantadadır. Önce oyunu kapatın.
+
+Add missions and grades
+= Görev ve not ekle
+
+Air filtering unit
+= Hava filtreleme ünitesi
+
+An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health, hideout and the stacks of roubles, dollars and euros in your stash.
+= Bir SPT profili (user/profiles/<id>.json), düz bir JSON dosyası. PMC'nizin seviyesi ve deneyimi, beceriler, tüccar itibarı, sağlık, sığınak ve deponuzdaki ruble, dolar ve euro yığınları.
+
+Animal damage (times)
+= Hayvan hasarı (kat)
+
+Animal health (times)
+= Hayvan sağlığı (kat)
+
+Armor wear (times)
+= Zırh aşınması (kat)
+
+Bandit damage (times)
+= Haydut hasarı (kat)
+
+Bitcoin farm
+= Bitcoin çiftliği
+
+Booze generator
+= İçki imbiği
+
+Brings every skill of your PMC to the elite level.
+= PMC'nizin tüm becerilerini elit seviyeye çıkarır.
+
+Build the whole hideout
+= Tüm sığınağı inşa et
+
+Building limit (times)
+= Bina sınırı (kat)
+
+Choose a color
+= Bir renk seç
+
+Counts every mission as completed with the best grade, which opens the gear and clothing it gives.
+= Her görevi en iyi notla tamamlanmış sayar, böylece verdiği ekipman ve kıyafetler açılır.
+
+Days per season
+= Mevsim başına gün
+
+Dropped items don't spoil
+= Yere bırakılan eşyalar bozulmaz
+
+Dynasty reputation
+= Hanedan itibarı
+
+Factory paint
+= Fabrika boyası
+
+Fast building
+= Hızlı inşa
+
+Fast crafting
+= Hızlı üretim
+
+Food storage
+= Yiyecek deposu
+
+Food villagers need (times)
+= Köylülerin yiyecek ihtiyacı (kat)
+
+Fuel in the tank
+= Depodaki yakıt
+
+Fuel tank size
+= Yakıt deposu boyutu
+
+Game screen: credits, experience and tournament fame from career.cres, and the paint of every car from cars5.ccrs
+= Oyun ekranı: career.cres içindeki krediler, deneyim ve turnuva ünü ile cars5.ccrs içindeki her aracın boyası
+
+Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels, the bag and the village storage by name (money is the Coin item), your villagers, recipes and the world rules
+= Oyun ekranı: sağlık, dayanıklılık, yiyecek ve su, itibar, vergi, teknoloji puanları, beceri seviyeleri, adlarıyla çanta ve köy deposu (para, Coin eşyasıdır), köylüleriniz, tarifler ve dünya kuralları
+
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). The roster opens for Tree editing
+= Oyun ekranı: her görevin en iyi puanı, en iyi süresi ve tamamlanma sayısı (LevelStats.sav) ile ödülleri açan görevler ve notlar (MetaGameProfile.sav). Kadro, Ağaç'ta düzenlenmek üzere açılır
+
+Game screen: the player's and the station's money, popularity, fuel, the station's levels, stock and decorations
+= Oyun ekranı: oyuncunun ve istasyonun parası, popülerlik, yakıt, istasyonun seviyeleri, stok ve süslemeler
+
+Game screen: your PMC's level, experience, skills, trader standing, health, hideout and the roubles, dollars and euros stacks in the stash
+= Oyun ekranı: PMC'nizin seviyesi, deneyimi, becerileri, tüccar itibarı, sağlığı, sığınağı ve depodaki ruble, dolar ve euro yığınları
+
+GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity, fuel, stock, decorations and the station's level. Close the game first.
+= %LOCALAPPDATA%\GSS2\Saved\SaveGames içindeki GameSave_N.sav veya AutoSaveN.sav. Para, popülerlik, yakıt, stok, süslemeler ve istasyon seviyesi. Önce oyunu kapatın.
+
+Garage income
+= Garaj geliri
+
+Garage level
+= Garaj seviyesi
+
+Generator
+= Jeneratör
+
+Grades
+= Notlar
+
+Hall of fame
+= Onur salonu
+
+Heating
+= Isıtma
+
+Hideout
+= Sığınak
+
+Illumination
+= Aydınlatma
+
+Intelligence center
+= İstihbarat merkezi
+
+Lavatory
+= Tuvalet
+
+Library
+= Kütüphane
+
+Lime
+= Limon yeşili
+
+Magenta
+= Macenta
+
+Medstation
+= Tıbbi istasyon
+
+MetaGameProfile.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames: the missions you have completed and the grades you earned on them, which open the gear and clothing rewards. Close the game first.
+= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames içindeki MetaGameProfile.sav: tamamladığınız görevler ve aldığınız notlar, ekipman ve kıyafet ödüllerini açar. Önce oyunu kapatın.
+
+Nutrition unit
+= Beslenme ünitesi
+
+Opens every building and crafting recipe, whatever technology you have.
+= Teknolojiniz ne olursa olsun tüm inşa ve üretim tariflerini açar.
+
+Own color
+= Özel renk
+
+Paint
+= Boya
+
+Paint every car
+= Tüm araçları boya
+
+Please every villager
+= Tüm köylüleri memnun et
+
+Reputation gain (times)
+= İtibar kazancı (kat)
+
+Rest space
+= Dinlenme alanı
+
+Scav case
+= Scav kutusu
+
+Sets every station except the stash to its highest level.
+= Depo dışındaki her istasyonu en yüksek seviyesine getirir.
+
+Sets the affection and mood of everyone in your village to 100.
+= Köyünüzdeki herkesin sevgisini ve ruh hâlini 100 yapar.
+
+Shooting range
+= Atış poligonu
+
+Skill experience (times)
+= Beceri deneyimi (kat)
+
+Sky blue
+= Gök mavisi
+
+Solar power
+= Güneş enerjisi
+
+Teal
+= Camgöbeği
+
+Technology gain (times)
+= Teknoloji kazancı (kat)
+
+Tick a mission or a grade and save. Only what you don't have yet is listed, and the missions of the add-ons are left out.
+= Bir görevi veya notu işaretleyip kaydedin. Yalnızca henüz sahip olmadıklarınız listelenir, ek paketlerin görevleri yer almaz.
+
+Tutorial completed
+= Eğitim tamamlandı
+
+Unlimited carry weight
+= Sınırsız taşıma ağırlığı
+
+Unlimited food
+= Sınırsız yiyecek
+
+Unlimited health
+= Sınırsız sağlık
+
+Unlimited stamina
+= Sınırsız dayanıklılık
+
+Unlimited water
+= Sınırsız su
+
+Unlock every recipe
+= Tüm tarifleri aç
+
+Unlock every reward
+= Tüm ödülleri aç
+
+Vents
+= Havalandırma
+
+Village
+= Köy
+
+Warehouse level
+= Depo seviyesi
+
+Water collector
+= Su toplayıcı
+
+Water villagers need (times)
+= Köylülerin su ihtiyacı (kat)
+
+Weapon wear (times)
+= Silah aşınması (kat)
+
+Wood villagers need (times)
+= Köylülerin odun ihtiyacı (kat)
+
+Workbench
+= Tezgâh
+
+career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder: credits, experience and tournament fame. Open cars5.ccrs beside it to paint your cars.
+= Steam\userdata\<account>\228380\local\wreckfest, Documents\My Games\wreckfest veya GOG profil klasöründeki career.cres: krediler, deneyim ve turnuva ünü. Araçlarınızı boyamak için yanındaki cars5.ccrs dosyasını açın.
+
+cars5.ccrs, beside career.cres in the game's profile folder. Give each car a color, or paint them all at once. Pick Factory paint to take a color off again. Close the game first.
+= Oyunun profil klasöründe career.cres dosyasının yanındaki cars5.ccrs. Her araca bir renk verin ya da hepsini birden boyayın. Rengi kaldırmak için Fabrika boyası seçin. Önce oyunu kapatın.
+
 # src/game_ui/src/game_ui/worldbox.rs, ftl.rs
 
 Age of Ash
@@ -12482,9 +12733,6 @@ Wrenches spent
 Yellow orbs
 = Sarı küreler
 
-career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder: credits, experience and tournament fame. The cars file opens as hex.
-= Steam\userdata\<account>\228380\local\wreckfest, Documents\My Games\wreckfest veya GOG profil klasöründeki career.cres: krediler, deneyim ve turnuva şöhreti. Arabalar dosyası onaltılık olarak açılır.
-
 dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: orbs and play time of each used slot.
 = Steam\userdata\<account>\631510\remote içindeki dmc1.sav: kullanılan her slotun küreleri ve oynama süresi.
 
@@ -12718,9 +12966,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = 2005 tarihli bir profil (PC veya PlayStation 2); dosyanın MD5'i kaydederken yeniden hesaplanır
-
-A Quicksave or Autosave file. Money is the Coin item in the bag; skill levels and the four technology point pools are below.
-= Bir Quicksave veya Autosave dosyası. Para, çantadaki Coin eşyasıdır; yetenek seviyeleri ve dört teknoloji puanı havuzu aşağıdadır.
 
 A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for you). Name, gold, experience, play time, party members, and the item, weapon and armor ids. Layout from BenjaminUrquhart's DeltatravelerSaveEditor.
 = Bir SAVEn.sav (bir .NET BinaryFormatter dosyası; sizin için açılır ve geri yazılır). Ad, altın, deneyim, oynama süresi, parti üyeleri ile eşya, silah ve zırh kimlikleri. Yapı, BenjaminUrquhart'ın DeltatravelerSaveEditor'ından alınmıştır.
@@ -13108,9 +13353,6 @@ Expenses
 
 Station
 = İstasyon
-
-GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity and the station's level. Close the game first.
-= %LOCALAPPDATA%\GSS2\Saved\SaveGames içindeki GameSave_N.sav veya AutoSaveN.sav. Para, popülerlik ve istasyonun seviyesi. Önce oyunu kapatın.
 
 Player's money
 = Oyuncunun parası
@@ -31772,9 +32014,6 @@ Times cheated
 Times wasted
 = Ölme sayısı
 
-An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health and the stacks of roubles, dollars and euros in your stash.
-= Bir SPT profili (user/profiles/<id>.json), düz bir JSON dosyası. PMC'nizin seviyesi ve tecrübesi, yetenekler, tüccar itibarı, sağlık ve deponuzdaki ruble, dolar ve euro yığınları.
-
 Currency stacks
 = Para birimi yığınları
 
@@ -36018,9 +36257,6 @@ Game screen: credits, Praxis kits, crafting parts and ammo stacks; experience is
 Game screen: credits, days, every licence test medal and the result of every league, special event and spot race. Garage cars: colour and dirtiness can be changed. Tuning parts are not edited yet
 = Oyun ekranı: krediler, günler, her ehliyet sınavı madalyası ve her lig, özel etkinlik ve spot yarışının sonucu. Garajdaki arabalar: renk ve kirlilik değiştirilebilir. Ayar parçaları henüz düzenlenmiyor
 
-Game screen: credits, experience and tournament fame from career.cres (the block-compressed file is unpacked, edited and packed again with fresh checksums). The garage and parts files open as hex
-= Oyun ekranı: career.cres'ten krediler, deneyim ve turnuva şöhreti (blok sıkıştırmalı dosya açılır, düzenlenir ve yeni sağlama toplamlarıyla yeniden paketlenir). Garaj ve parça dosyaları onaltılık olarak açılır
-
 Game screen: credits, level, experience and device upgrade tokens, and the crafting resources by name. The packed save is unpacked and packed again for you; ships and items are in the Tree
 = Oyun ekranı: krediler, seviye, deneyim ve cihaz yükseltme jetonları ile adlarıyla üretim kaynakları. Paketli kayıt sizin için açılır ve yeniden paketlenir; gemiler ve eşyalar Ağaç'ta
 
@@ -36266,9 +36502,6 @@ Game screen: health, oxygen, food and water with their maximums, the player inve
 
 Game screen: health, resin, and pistol, shotgun and rapidfire ammo in the backpack, changed in place; the weapons Alyx has are listed. The Load menu keeps showing the old numbers until the game saves again.
 = Oyun ekranı: sağlık, reçine ve sırt çantasındaki tabanca, pompalı tüfek ve hızlı atış cephanesi, yerinde değiştirilir; Alyx'in sahip olduğu silahlar listelenir. Yükle menüsü, oyun yeniden kaydedene kadar eski sayıları göstermeye devam eder.
-
-Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels and every stack in the bag (money is the Coin item)
-= Oyun ekranı: sağlık, dayanıklılık, yiyecek ve su, itibar, vergi, teknoloji puanları, yetenek seviyeleri ve çantadaki her yığın (para Coin eşyasıdır)
 
 Game screen: hearts, hearts offered to Palutena and Viridi, and the play statistics
 = Oyun ekranı: kalpler, Palutena ve Viridi'ye sunulan kalpler ve oyun istatistikleri
@@ -36525,9 +36758,6 @@ Game screen: the account balance, total money earned and orders finished. Large 
 Game screen: the bank balance, play time, the main prison settings and every bureaucracy research item (with a Finish all research button), changed in place in the (often very large) text save
 = Oyun ekranı: banka bakiyesi, oynama süresi, ana hapishane ayarları ve her bürokrasi araştırması (Tüm araştırmayı bitir düğmesiyle); (çoğunlukla çok büyük) metin kaydında yerinde değiştirilir
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav). Plain Unreal GVAS; the other files (roster, unlock tags) open for Tree editing
-= Oyun ekranı: her görevin en iyi puanı, en iyi süresi ve tamamlanma sayısı (LevelStats.sav). Düz Unreal GVAS; diğer dosyalar (kadro, kilit açma etiketleri) Ağaç'ta düzenlemek için açılır
-
 Game screen: the budget, ingredient points, restaurant level, rating, seats and city map points
 = Oyun ekranı: bütçe, malzeme puanları, restoran seviyesi, puan, koltuklar ve şehir haritası puanları
 
@@ -36572,9 +36802,6 @@ Game screen: the party's level and experience, gold and deaths. The length-prefi
 
 Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res.
 = Oyun ekranı: SAVEGAME.sav dosyasından oyuncu ve ekip üyeleri (nitelikler, yetenekler, HP ve Force puanları, XP) ile ekibin taşıdığı her eşyadan kaç tane olduğu; GLOBALVARS.res dosyasından her hikâye değişkeni (genel bayraklar ve sayılar: seçimler ve görev adımları, oyunun kendi adlarıyla); PARTYTABLE.res dosyasından krediler, ekip XP'si ve (KOTOR II) etki, bileşenler ve kimyasallar.
-
-Game screen: the player's and the station's money, popularity and station level. Plain Unreal GVAS
-= Oyun ekranı: oyuncunun ve istasyonun parası, popülerlik ve istasyon seviyesi. Düz Unreal GVAS
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
 = Oyun ekranı: oyuncunun kredileri, kaydın bunları tuttuğu üç yerin hepsine yazılır (bilgi satırı, oyuncu hizbi hesabı, istatistikler); geri kalan her şey XML ağacında. .xml.gz dosyasını doğrudan açar ve yeniden paketler.
@@ -36635,9 +36862,6 @@ Game screen: which campaign missions are marked complete
 
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS
 = Oyun ekranı: İngiliz anahtarları, harcanan İngiliz anahtarları, zorluk, sınıf, oyuncu seviyesi ve koşu istatistikleri. Düz Unreal GVAS
-
-Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file
-= Oyun ekranı: PMC'nizin seviyesi, deneyimi, yetenekleri, tüccar itibarı, canı ve depodaki ruble, dolar ve euro yığınları. Profil düz bir JSON dosyasıdır
 
 Game screen: your company's coins (the load screen's total is kept equal) and the rest of its storage by GUID; the save archive and its game data are unpacked and packed again
 = Oyun ekranı: şirketinizin madeni paraları (yükleme ekranındaki toplam eşit tutulur) ve deposunun geri kalanı GUID'ye göre; kayıt arşivi ve oyun verisi açılır ve yeniden paketlenir

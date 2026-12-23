@@ -273,6 +273,7 @@ Mario Party 2	sample	public fixtures from the game-tools-collection repository
 MassEffect	sample	public fixture from the trilogy-save-editor repository
 Master of Orion II	sample	public fixture from the masteroforion2 repository
 Medieval Dynasty	sample	public saves from savegameworld.com (pc-medieval-dynasty-savegame)
+Medieval Dynasty (co-op versions)	synthetic	built from the layout notes of Medieval-Dynasty-Save-Editor
 Metro	sample	public saves from savegameworld.com (Metro 2033 Redux, Last Light Redux and Exodus)
 Metroid Dread	sample	public saves of every stage of the game from a format research repository
 Mewgenics	none	no public save found
@@ -357,6 +358,7 @@ Rayman	sample	public fixture from the game-tools-collection repository
 Resident Evil Zero	sample	public fixtures from the game-tools-collection repository
 ReSlot	none	no public save found
 Ready or Not	sample	public save from savegameworld.com (pc-ready-or-not-savegame)
+Ready or Not profile	sample	public save from savegameworld.com (pc-ready-or-not-savegame)
 Red Dead Redemption	none	no public save found
 Red Dead Redemption 2	sample	public save from savegameworld.com (pc-red-dead-redemption-2-savegame-100)
 RenPy	sample	public saves from a public backup repository (Ren'Py visual novels)
@@ -552,6 +554,7 @@ World War Z (and Aftermath)	sample	public 100% save (user_progression.dat) from 
 WorldBox - God Simulator	sample	public 100% save from a save-sharing site
 WorldOfHorror	none	no public save found
 Wreckfest	sample	public career.cres of the older one-block form (header number 4) from savegame.pro
+Wreckfest garage	sample	public cars5.ccrs of both header numbers (4 from savegame.pro, 7 from the RSWreckGarage samples)
 X Rebirth	sample	public save from a save-sharing site (early build)
 X-COM: UFO Defense and Terror from the Deep (original saves)	sample	public original-game save from a save-sharing site
 X4	sample	public late-game saves (147 and 166 MB XML) from savegame.pro; opened with the credits-only reader

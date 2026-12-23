@@ -1128,6 +1128,10 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         "Thief Simulator" => super::workshop::thief_simulator(ui, cx),
         "Space Haven" => super::space::space_haven(ui, cx),
         "WorldBox - God Simulator" => super::worldbox::show(ui, cx),
+        "Wreckfest garage" => super::wreckfest::show(ui, cx),
+        "Medieval Dynasty" | "Medieval Dynasty (co-op versions)" => super::medieval_dynasty::show(ui, cx),
+        "Single Player Tarkov (SPT)" => super::tarkov::show(ui, cx),
+        "Ready or Not profile" => super::ready_or_not::show(ui, cx),
         "Kerbal Space Program" => super::space::kerbal(ui, cx),
         _ => {}
     }

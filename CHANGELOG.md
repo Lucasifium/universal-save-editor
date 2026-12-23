@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Wreckfest: open cars5.ccrs to paint each car, or all of them at once.
+- Medieval Dynasty: item names for the bag and village storage, your villagers' mood, affection and skills, every recipe in one click, and the world rules. Saves of the co-op versions open too.
+- Single Player Tarkov: hideout stations, and a button to max every skill.
+- Ready or Not: a screen for your profile, to add completed missions and grades and open their rewards.
+- Gas Station Simulator: fuel, garage and warehouse levels, what you carry, and decorations. Saves where the station has no money open their screen again.
 - FTL: Faster Than Light: the reactor, every system and crew skills. Your profile has a screen too, to unlock ships and their layouts.
 - WorldBox: world laws and ages, the traits of every creature, and every village's storage.
 - Travellers Rest: reputation, skill points, names and the calendar.

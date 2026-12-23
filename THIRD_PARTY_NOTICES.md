@@ -390,7 +390,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Universal Koei Tecmo Save Editor (Warriors Orochi 1, 3 Ultimate and 4, Samurai Warriors 2, 4-II and 5, Dynasty Warriors 7 XL and Warriors All-Stars envelopes, key derivation and field offsets, and the Atelier Sophie/Firis layouts, ported)](https://github.com/Sanrenan/Universal-Koei-Tecmo-Save-Editor) | Sanrenan | MIT |
 | [nier_replicant (save layout)](https://github.com/dskrypa/nier_replicant) | dskrypa | MIT |
 | [GenZ-Save-File-Editor (Generation Zero item hashes and names)](https://github.com/GrimChan/GenZ-Save-File-Editor) | GrimChan | MIT |
-| [RSWreckGarage (Wreckfest profile container and career layout)](https://github.com/RootSwitch/RSWreckGarage) | RootSwitch | Unlicense |
+| [RSWreckGarage (Wreckfest profile container, career and car paint layout)](https://github.com/RootSwitch/RSWreckGarage) | RootSwitch | Unlicense |
 | [The-Evil-Within-Checksum-Scripts (inventory.zwei checksum and layout)](https://github.com/xymox12/The-Evil-Within-Checksum-Scripts) | xymox12 | MIT |
 | [Gibbed.Borderlands (Borderlands character save layout)](https://github.com/gibbed/Gibbed.Borderlands) | Rick (gibbed) | zlib |
 | [Odin Serializer (binary entry layout used by Spiritfarer, Big Ambitions and BALL x PIT saves)](https://github.com/TeamSirenix/odin-serializer) | Sirenix | Apache-2.0; format facts only, no code copied |
@@ -434,6 +434,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [pirates_savegame_editor (Sid Meier's Pirates! save tables, read for facts)](https://github.com/jlangsdo/pirates_savegame_editor) | Langsdorf | no licence, facts only |
 | [Penumbra: Overture source (limits of health and battery, read for facts)](https://github.com/FrictionalGames/PenumbraOverture) | Frictional Games | GPL-3.0 |
 | [GenomeSDK-R (Risen skill order and stack kinds, read for facts)](https://github.com/AdanosGotoman/GenomeSDK-R) | AdanosGotoman | no licence, facts only |
+| [Medieval-Dynasty-Save-Editor (Medieval Dynasty item names and save layout)](https://github.com/sopleb/Medieval-Dynasty-Save-Editor) | sopleb | MIT |
+| [SPT-AKI-Profile-Editor (Single Player Tarkov hideout stations and their levels)](https://github.com/SkiTles55/SPT-AKI-Profile-Editor) | Dmitry Khudyakov (SkiTles55) | MIT |
 
 Copyright notices of the projects above whose code or tables were used:
 
@@ -536,6 +538,8 @@ Copyright notices of the projects above whose code or tables were used:
 - JadeForge (Jade Empire save layout, limits and names): Copyright (c) 2026 Nils Feierabend. Licensed under MIT.
 - ark-savegame-toolkit (ARK: Survival Evolved world and character file layout): Copyright (c) 2016 Roland Firmont. Licensed under MIT.
 - Core-Keeper-Save-Editor (Core Keeper level curve and world session): Copyright (c) 2026 YuYueSama. Licensed under MIT.
+- Medieval-Dynasty-Save-Editor (Medieval Dynasty item names and save layout): Copyright (c) 2026 sopleb. Licensed under MIT.
+- SPT-AKI-Profile-Editor (Single Player Tarkov hideout stations and their levels): Copyright (c) 2022 Дмитрий Худяков. Licensed under MIT.
 
 The MIT, Apache-2.0 and zlib licence texts are included below with the crates that use them.
 

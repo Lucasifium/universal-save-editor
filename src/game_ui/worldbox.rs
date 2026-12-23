@@ -207,7 +207,7 @@ fn traits(ui: &mut Ui, cx: &mut GameCtx) {
         let mut now = ui.data(|d| d.get_temp::<usize>(key)).filter(|&n| n < all.len()).unwrap_or(names.at[0]);
         ui.horizontal(|ui| {
             ui.label(tr("Creature"));
-            if let Some(Value::String(pick)) = crate::widgets::choice_editor_named(ui, "wb_creature", &creature(&all[now]), &names.shown, 240.0, tr("Creature")) {
+            if let Some(Value::String(pick)) = crate::widgets::choice_editor_named(ui, "wb_creature", &creature(&all[now]), &names.shown, 240f32.min(ui.available_width()), tr("Creature")) {
                 if let Some(n) = names.shown.iter().position(|n| *n == pick) {
                     now = names.at[n];
                     ui.data_mut(|d| d.insert_temp(key, now));
