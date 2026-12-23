@@ -2,6 +2,7 @@
 //! Simulator and Daymare: 1998. The unpacked save is a list of actors, each with values that have a
 //! name and an end but no type, so only fields whose type is known are shown.
 
+use super::bytes::u64_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::uprops::{props4 as tagged, structs4 as structs};
 use super::uprops::{get, int, int_at, text, text_of, u32_at};
@@ -35,10 +36,6 @@ struct Save {
 fn end_at(d: &[u8], at: usize, limit: usize) -> Option<usize> {
     let end = usize::try_from(u64_at(d, at)?).ok()?.checked_add(4)?;
     (end >= at + 8 && end <= limit).then_some(end)
-}
-
-fn u64_at(d: &[u8], at: usize) -> Option<u64> {
-    Some(u64::from_le_bytes(d.get(at..at.checked_add(8)?)?.try_into().ok()?))
 }
 
 /// `n` values from `at` on, none past `limit`, added to `out`; where the last one ends.

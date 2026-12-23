@@ -4,6 +4,7 @@
 //! counted over the game's whole 0x3AC00-byte buffer: its last 168 bytes are zeros the file
 //! leaves out. The field places are facts from the SR2-Decomp analysis notes.
 
+use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -12,13 +13,8 @@ const SIZE: usize = 0x3AB58;
 const BUFFER: usize = 0x3AC00;
 const VERSION: u32 = 0x6C;
 
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
-}
-
 fn crc(d: &[u8]) -> u32 {
-    let zeros = std::iter::repeat(&0u8).take(BUFFER - SIZE);
-    d[4..SIZE].iter().chain(zeros).fold(0, |c, &b| (0..8).fold(c ^ u32::from(b), |c, _| (c >> 1) ^ (0xEDB8_8320 & (c & 1).wrapping_neg())))
+    super::crc32_raw(super::crc32_raw(0, &d[4..SIZE]), &[0; BUFFER - SIZE])
 }
 
 fn fix(d: &mut Vec<u8>) {
@@ -27,13 +23,13 @@ fn fix(d: &mut Vec<u8>) {
 }
 
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
-    if d.len() != SIZE || u32_at(d, 4) != VERSION || u32_at(d, 0) != crc(d) {
+    if d.len() != SIZE || le32(d, 4) != VERSION || le32(d, 0) != crc(d) {
         return None;
     }
     let mut b = Builder::new(d);
     // The game holds cash between -20 and 20 million dollars.
     b.ranged(&["Player", "Cash"], 0xB4, Kind::CentsI32, 0, 20_000_000);
-    b.info(&["Player", "Completed (%)"], u32_at(d, 0x78));
+    b.info(&["Player", "Completed (%)"], le32(d, 0x78));
     Some(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first.")))
 }
 

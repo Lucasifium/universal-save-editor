@@ -8,10 +8,11 @@
 //! bytes; an edited one is put in place of the old, and nothing in the file points past it.
 
 use super::fields::{unique, Builder, Checksum};
+use super::zlib::zlib;
 use crate::tree::TreeDoc;
 use sha1::{Digest, Sha1};
 use std::collections::{HashMap, HashSet};
-use std::io::{Read, Write};
+use std::io::Read;
 use std::sync::{Arc, OnceLock};
 
 pub const KIND: &str = "Wartales save";
@@ -20,8 +21,8 @@ const MAX_SIZE: u64 = 256 << 20;
 const DEEPEST: usize = 256;
 /// Every stack keeps `SALT ^ 31 * count` beside its count.
 const SALT: i32 = 1_533_205_357;
-/// The most the number beside the count can stand for.
-const MOST: i64 = (i32::MAX / 31) as i64;
+/// Only keeps a number inside its field: the game has no such limit.
+const MOST: i64 = 999_999_999;
 /// The game's own limits.
 const MAX_LEVEL: i64 = 15;
 const MAX_JOB: i64 = 5;
@@ -106,14 +107,7 @@ fn put_back(original: &[u8], body: &[u8]) -> Vec<u8> {
     }
     let mut out = original[..sign.start].to_vec();
     out.extend(scramble(&signature(body)));
-    let data = if packed {
-        let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
-        // Writing to memory cannot fail.
-        let _ = z.write_all(body);
-        z.finish().unwrap_or_default()
-    } else {
-        body.to_vec()
-    };
+    let data = if packed { zlib(body, 6) } else { body.to_vec() };
     out.extend((data.len() as u32).to_le_bytes());
     out.extend(scramble(&data));
     out.extend(&original[at.end..]);
@@ -649,14 +643,14 @@ fn view(original: &[u8], d: &[u8]) -> Option<TreeDoc> {
             b.info(&["Party", &who, "Class"], name_of("c", kind));
         }
         whole(&mut b, &["Party", &who, "Level"], progress.get("level"), 1, MAX_LEVEL);
-        whole(&mut b, &["Party", &who, "Experience"], progress.get("xp"), 0, 1_000_000);
-        whole(&mut b, &["Party", &who, "Attribute points"], unit.get("aptitudePoints"), 0, 999);
-        whole(&mut b, &["Party", &who, "Wage"], unit.get("baseSalary"), 0, 9999);
+        whole(&mut b, &["Party", &who, "Experience"], progress.get("xp"), 0, MOST);
+        whole(&mut b, &["Party", &who, "Attribute points"], unit.get("aptitudePoints"), 0, MOST);
+        whole(&mut b, &["Party", &who, "Wage"], unit.get("baseSalary"), 0, MOST);
         for (id, name) in STATS {
             // Points put in by hand; what the class brings is marked "base".
             let mut own = unit.get("upgrades").list().iter().filter(|u| u.get("a").text() == Some(id));
             if let (Some(u), None) = (own.next(), own.next()) {
-                whole(&mut b, &["Bonuses", &who, name], u.get("v"), 0, 999);
+                whole(&mut b, &["Bonuses", &who, name], u.get("v"), 0, MOST);
             }
         }
         for t in unit.get("traits").list().iter().filter_map(at).map(|o| &o.fields) {
@@ -666,7 +660,7 @@ fn view(original: &[u8], d: &[u8]) -> Option<TreeDoc> {
             if known || t.get("xp").number().is_some_and(|x| x > 0) {
                 let label = unique(&mut trades, &format!("{who}: {}", name_of("t", id)));
                 whole(&mut b, &["Professions", &label, "Level"], t.get("level"), 0, MAX_JOB);
-                whole(&mut b, &["Professions", &label, "Experience"], t.get("xp"), 0, 1_000_000);
+                whole(&mut b, &["Professions", &label, "Experience"], t.get("xp"), 0, MOST);
             }
         }
         for item in GEAR.iter().filter_map(|slot| at(unit.get(slot))) {
@@ -691,7 +685,7 @@ fn view(original: &[u8], d: &[u8]) -> Option<TreeDoc> {
         for p in progress.get("pathInfo").list() {
             if let Some((_, name)) = PATHS.iter().find(|(id, _)| p.get("path").text() == Some(id)) {
                 whole(&mut b, &["Paths", name, "Level"], p.get("level"), 1, MAX_PATH);
-                whole(&mut b, &["Paths", name, "Experience"], p.get("xp"), 0, 1_000_000);
+                whole(&mut b, &["Paths", name, "Experience"], p.get("xp"), 0, MOST);
             }
         }
     }
@@ -801,13 +795,7 @@ mod tests {
     fn file(packed: bool) -> Vec<u8> {
         let part = |b: &[u8]| [(b.len() as u32).to_le_bytes().to_vec(), scramble(b)].concat();
         let b = body();
-        let raw = if packed {
-            let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
-            z.write_all(&b).unwrap();
-            z.finish().unwrap()
-        } else {
-            b.clone()
-        };
+        let raw = if packed { zlib(&b, 6) } else { b.clone() };
         [b"WTA5".to_vec(), part(b"oy8:gameNamey4:Saveg"), part(&signature(&b)), part(&raw)].concat()
     }
 

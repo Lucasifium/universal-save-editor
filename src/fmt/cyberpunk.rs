@@ -7,12 +7,9 @@
 //! time, and — for stackable items like money — the quantity. V's own items are sub-inventory
 //! 1, the stash's 1,000,000.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
-
-fn u32_at(d: &[u8], o: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(o..o + 4)?.try_into().ok()?))
-}
 
 /// TweakDB id of an item name.
 fn tdbid(name: &str) -> u64 {

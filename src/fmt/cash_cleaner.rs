@@ -2,10 +2,12 @@
 //! screen shows (level, coins) and a second stream with every object of the game, among them the
 //! player's own coins and reputation. Both streams are opened here and written again on saving.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
-use super::spans::u32_at;
+use super::sums::crc32;
+use super::zlib::{unzlib, zlib};
 use crate::tree::TreeDoc;
-use std::io::{Read, Write};
+use std::io::Read;
 use std::sync::Arc;
 
 pub const KIND: &str = "Cash Cleaner Simulator save";
@@ -28,12 +30,6 @@ pub struct Packed {
     tail: usize,
 }
 
-fn crc(d: &[u8]) -> u32 {
-    let mut c = flate2::Crc::new();
-    c.update(d);
-    c.sum()
-}
-
 fn find(d: &[u8], what: &[u8]) -> Option<usize> {
     memchr::memmem::find(d, what)
 }
@@ -45,15 +41,11 @@ fn unpack(d: &[u8]) -> Option<(Vec<u8>, usize)> {
         return None;
     }
     let end = HEAD.checked_add(packed)?;
-    let mut out = vec![];
-    flate2::read::ZlibDecoder::new(d.get(HEAD..end)?).take(size as u64 + 1).read_to_end(&mut out).ok()?;
-    (out.len() == size).then_some((out, end))
+    Some((unzlib(d.get(HEAD..end)?, size)?, end))
 }
 
 fn pack(d: &[u8]) -> Result<Vec<u8>, String> {
-    let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
-    z.write_all(d).map_err(|e| e.to_string())?;
-    let z = z.finish().map_err(|e| e.to_string())?;
+    let z = zlib(d, 6);
     let size = |n: usize| u32::try_from(n).map(u32::to_le_bytes).map_err(|_| "the save is too large".to_string());
     Ok([&1u32.to_le_bytes(), &size(d.len())?, &size(z.len())?, &z[..]].concat())
 }
@@ -77,11 +69,11 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
     }
     let (at, rest) = (list + LIST, &outer[list + 9 + packed..]);
     let body = [&outer[..at], &inner, rest].concat();
-    Some((Packed { file: Arc::new(d.to_vec()), was: crc(&body), len: body.len(), at, tail: rest.len() }, body))
+    Some((Packed { file: Arc::new(d.to_vec()), was: crc32(&body), len: body.len(), at, tail: rest.len() }, body))
 }
 
 pub fn close(p: &Packed, body: &[u8]) -> Result<Vec<u8>, String> {
-    if body.len() == p.len && crc(body) == p.was {
+    if body.len() == p.len && crc32(body) == p.was {
         return Ok((*p.file).clone());
     }
     let end = body.len().checked_sub(p.tail).filter(|&e| e >= p.at).ok_or("the save changed while it was open")?;

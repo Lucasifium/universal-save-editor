@@ -1,27 +1,16 @@
 //! Enshrouded characters: the level, the upgrades and durability of gear, and what is in the
 //! bags. See `fmt::enshrouded`.
 
-use super::{columns, fact, hero, panel, GameCtx};
+use super::ark::rows;
+use super::{columns, fact, hero, join, panel, GameCtx};
 use crate::fmt::enshrouded::TOP_LEVEL;
 use crate::i18n::{tr, tr_any, trf, tx};
-use crate::json_view::pointer_escape;
 use eframe::egui::{self, Color32, RichText, Ui};
-use serde_json::Value;
 
 const ACCENT: Color32 = Color32::from_rgb(214, 132, 48);
 
 /// The button's hover text (also in `crafting::about`).
 pub const ABOUT: &str = tx("Raises the ores, bars, wood, stone, plants, fabrics and other crafting materials you carry to a full stack each: 250 for most, 1,000 for stone and soil. Keys, trophies, food, potions and gear are left alone.");
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
-
-/// The rows under `base` ("1", "2"…) in number order.
-fn rows(cx: &GameCtx, base: &str) -> Vec<String> {
-    let n = cx.get(base).and_then(Value::as_object).map_or(0, |m| m.len());
-    (1..=n).map(|i| format!("{base}/{i}")).collect()
-}
 
 /// The material stacks "Max crafting materials" raises.
 pub fn material_stacks(cx: &GameCtx) -> Vec<super::crafting::Stack> {

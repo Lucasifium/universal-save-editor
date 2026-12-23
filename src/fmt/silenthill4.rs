@@ -3,6 +3,7 @@
 //! own size, which gives the numbers away. No checksum: saves of the same moment differ only in
 //! the word at 0x28.
 
+use super::bytes::{le16, le32};
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -36,14 +37,6 @@ const ITEMS: [(&str, &str, u16); 7] = [
 ];
 const MOST: i64 = 999;
 
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
-fn u32_at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().expect("four bytes"))
-}
-
 /// The list of saves and the saves, with the size each starts with.
 fn parts() -> impl Iterator<Item = (usize, usize)> {
     std::iter::once((LIST, LIST_SIZE)).chain((0..SLOTS).map(|i| (slot(i), SLOT)))
@@ -74,7 +67,7 @@ fn put(outer: &[u8], clear: &[u8]) -> Vec<u8> {
 }
 
 fn used(d: &[u8], at: usize) -> bool {
-    PARTS.iter().enumerate().all(|(i, p)| u32_at(d, at + 0x2C + 4 * i) == *p)
+    PARTS.iter().enumerate().all(|(i, p)| le32(d, at + 0x2C + 4 * i) == *p)
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -98,13 +91,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         let row = format!("Slot {}", i + 1);
         for (name, place) in [("Henry", at + HENRY), (tx("Eileen"), at + EILEEN)] {
-            let full = f32::from_bits(u32_at(&clear, place + FULL)).clamp(1.0, 1000.0);
+            let full = f32::from_bits(le32(&clear, place + FULL)).clamp(1.0, 1000.0);
             b.ranged(&["Health", &row, name], place, Kind::F32, 1, full as i64);
         }
         for entry in CHEST.step_by(8).map(|e| at + e) {
-            let item = u16_at(&clear, entry + 6);
+            let item = le16(&clear, entry + 6);
             if let Some((group, name, _)) = ITEMS.iter().find(|n| n.2 == item) {
-                let now = i64::from(u16_at(&clear, entry + 4));
+                let now = i64::from(le16(&clear, entry + 4));
                 b.ranged(&[group, &row, name], entry + 4, Kind::U16, 1, MOST.max(now));
             }
         }

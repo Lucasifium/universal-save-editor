@@ -3,6 +3,7 @@
 //! members, and for each member a record with their attributes, what they carry, and a short
 //! record with their name, experience and portrait. The last portrait ends the file.
 
+use super::bytes::{f32_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -39,14 +40,6 @@ const HUMANITY: usize = 0x38;
 const MOST_BLOOD: usize = 0x5c;
 /// Attributes, blood and humanity stand a second time this much later.
 const AGAIN: usize = 0x74;
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
-fn f32_at(d: &[u8], at: usize) -> Option<f32> {
-    u32_at(d, at).map(f32::from_bits)
-}
 
 /// Text in a slot of `size` bytes that ends with a zero.
 fn text(d: &[u8], at: usize, size: usize) -> Option<&str> {

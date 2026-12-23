@@ -23,15 +23,16 @@
 //! the screen names them by number and only items already owned can be copied.
 //!
 //! With Fire & Sword (`sg00.sav`, game version 1143) writes the same record list with three
-//! differences, worked out on public saves: each party has one more number, only the player's
-//! own stack goes without extra data, and every troop has gold and an inventory, not just heroes.
+//! differences: each party has one more number, only the player's own stack goes without extra
+//! data, and every troop has gold and an inventory, not just heroes.
 //!
-//! The first Mount & Blade (game versions 1003 and 1011) is the oldest form, worked out on
-//! public saves: eight notes of a shorter shape instead of sixteen, no info pages or troop
-//! classes, less in each party, and every troop with gold and an inventory, its unspent
-//! points after the gold and its notes last. Its items and troops have lists of their own, so
-//! troops go by number and the inventory is left alone.
+//! The first Mount & Blade (game versions 1003 and 1011) is the oldest form: eight notes of a
+//! shorter shape instead of sixteen, no info pages or troop classes, less in each party, and
+//! every troop with gold and an inventory, its unspent points after the gold and its notes
+//! last. Its items and troops have lists of their own, so troops go by number and the inventory
+//! is left alone.
 
+use super::bytes::ReadBytes;
 use crate::tree::{int_in, round_f32, Backend, Patches, TreeDoc};
 use serde_json::{json, Map, Value};
 use std::collections::HashMap;
@@ -109,24 +110,13 @@ struct Cur<'a> {
     p: usize,
 }
 
+impl<'a> ReadBytes<'a> for Cur<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.p)
+    }
+}
+
 impl<'a> Cur<'a> {
-    fn take(&mut self, n: usize) -> Option<&'a [u8]> {
-        let s = self.d.get(self.p..self.p.checked_add(n)?)?;
-        self.p += n;
-        Some(s)
-    }
-    fn skip(&mut self, n: usize) -> Option<()> {
-        self.take(n).map(|_| ())
-    }
-    fn i32(&mut self) -> Option<i32> {
-        Some(i32::from_le_bytes(self.take(4)?.try_into().ok()?))
-    }
-    fn u64(&mut self) -> Option<u64> {
-        Some(u64::from_le_bytes(self.take(8)?.try_into().ok()?))
-    }
-    fn u8(&mut self) -> Option<u8> {
-        Some(self.take(1)?[0])
-    }
     /// A count that must fit what is left of the file at `each` bytes per entry at least.
     fn count(&mut self, each: usize) -> Option<usize> {
         let n = usize::try_from(self.i32()?).ok()?;

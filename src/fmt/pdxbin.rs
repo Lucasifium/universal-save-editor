@@ -590,7 +590,7 @@ fn date_value(text: &str, hours: bool) -> Option<i32> {
     Some(((year + 5000) * 365 + doy) * 24 + hour - 1)
 }
 
-fn text_of(b: &[u8], utf8: bool) -> String {
+pub(super) fn text_of(b: &[u8], utf8: bool) -> String {
     if utf8 {
         String::from_utf8_lossy(b).into_owned()
     } else {

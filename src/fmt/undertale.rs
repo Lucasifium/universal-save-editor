@@ -6,9 +6,9 @@
 //! encrypted or checked. A line's value is rewritten on its own, so its trailing space,
 //! the line endings and every other line stay exactly as they were.
 //!
-//! Line maps: Undertale from FloweysTimeMachine's notes (no licence, facts only) checked
-//! on sample saves; Deltarune Chapter 1 from the game's own save routine order (facts only),
-//! Chapters 2 and later from tenna-editor's parser (zlib), checked on sample saves.
+//! Line maps: Undertale from FloweysTimeMachine's notes (no licence, facts only); Deltarune
+//! Chapter 1 from the game's own save routine order (facts only), Chapters 2 and later from
+//! tenna-editor's parser (zlib).
 
 use crate::fmt::deltarune_items as items;
 use crate::tree::{num, Backend, TreeDoc};

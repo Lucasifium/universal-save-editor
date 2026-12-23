@@ -8,6 +8,7 @@
 //! 0x38, 32 item ids from 0xD8, "FLAG" at 0x218. Cave Story+ stores the difficulty
 //! (0 Normal, 2 Easy, 4 Hard) at 0x610 of each slot, as published in speedrunners' notes.
 
+use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -42,10 +43,6 @@ fn slots(d: &[u8]) -> Vec<usize> {
     }
 }
 
-fn u32at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
-}
-
 pub fn looks(d: &[u8]) -> bool {
     let used = slots(d);
     // A player can start in the second or third slot and leave the first one empty.
@@ -68,12 +65,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&[s, "Health"], o + 0x20, Kind::U16, 1, 999);
         b.ranged(&[s, "Max health"], o + 0x1C, Kind::U16, 1, 999);
         b.ranged(&[s, "Whimsical stars"], o + 0x1E, Kind::U16, 0, 3);
-        b.info(&[s, "Stage number"], u32at(d, o + 0x08));
-        let eq = u32at(d, o + 0x2C);
+        b.info(&[s, "Stage number"], le32(d, o + 0x08));
+        let eq = le32(d, o + 0x2C);
         let worn: Vec<&str> = EQUIPMENT.iter().enumerate().filter(|(i, _)| eq & (1 << i) != 0).map(|(_, n)| *n).collect();
         b.info(&[s, "Equipment"], if worn.is_empty() { "none".to_string() } else { worn.join(", ") });
         let items: Vec<String> = (0..32)
-            .map(|i| u32at(d, o + 0xD8 + 4 * i) as usize)
+            .map(|i| le32(d, o + 0xD8 + 4 * i) as usize)
             .filter(|&id| id != 0)
             .map(|id| ITEMS.get(id).map_or_else(|| format!("Item {id}"), |n| n.to_string()))
             .collect();

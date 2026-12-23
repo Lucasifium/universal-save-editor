@@ -2,8 +2,6 @@
 //! image, a `.mcs`, `.psx`, `.psv`…) starts with the 0x2000-byte block header ("SC", the icon
 //! flag, the title in Shift-JIS, the icon palette and frames), followed by the game's data.
 
-use super::fields::{Builder, Kind};
-
 /// The save's title (Shift-JIS), with the full-width Latin letters and digits turned into plain
 /// ones: "ＣＡＳＴＬＥＶＡＮＩＡ" becomes "CASTLEVANIA".
 pub fn title(d: &[u8]) -> String {
@@ -45,12 +43,6 @@ pub fn is_save(d: &[u8], blocks: usize) -> bool {
 /// How many extra icon frames (0x80 bytes each) the header has beyond the first.
 pub fn extra_frames(d: &[u8]) -> usize {
     ((d[2] & 3) as usize).saturating_sub(1)
-}
-
-/// A plain number (unsigned, `lo..=hi`) at `at`.
-#[allow(dead_code)] // helper for the PS1 screens, kept next to its siblings
-pub fn num(b: &mut Builder, path: &[&str], at: usize, kind: Kind, hi: i64) {
-    b.ranged(path, at, kind, 0, hi);
 }
 
 /// A pick list of `(name, raw)`.

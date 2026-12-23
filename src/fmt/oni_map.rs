@@ -29,18 +29,6 @@ pub enum State {
     Solid,
 }
 
-impl State {
-    #[allow(dead_code)] // kept with the State enum, not used yet
-    pub fn word(self) -> &'static str {
-        match self {
-            State::Vacuum => "vacuum",
-            State::Gas => "gas",
-            State::Liquid => "liquid",
-            State::Solid => "solid",
-        }
-    }
-}
-
 #[derive(Debug)]
 pub struct Element {
     pub id: u32,

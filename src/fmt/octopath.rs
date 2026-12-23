@@ -7,8 +7,7 @@
 //! travellers by character id, then guests and empty slots.
 //!
 //! Character and job ids: Octopath Traveler II from RyudoSynbios' game-tools-collection
-//! template (MIT), Octopath Traveler from AppleBoiy's editor (GPL, facts only); both checked
-//! against the first job each character has in sample saves.
+//! template (MIT), Octopath Traveler from AppleBoiy's editor (GPL, facts only).
 
 use crate::tree::TreeDoc;
 use serde_json::{Map, Value};

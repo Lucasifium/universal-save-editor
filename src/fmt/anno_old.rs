@@ -17,6 +17,7 @@ use std::collections::{BTreeMap, HashMap};
 use std::io::Write;
 use std::ops::Range;
 use std::sync::Arc;
+use super::bytes::size_at;
 
 pub const KIND_1404: &str = "Anno 1404 save";
 pub const KIND_2070: &str = "Anno 2070 save";
@@ -32,10 +33,6 @@ const END: u32 = u32::MAX;
 const MOST: usize = 1 << 28;
 const MONEY: i64 = 1024;
 const TONNE: i64 = 1000;
-
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    super::spans::u32_at(d, at).map(|n| n as usize)
-}
 
 fn wide(d: &[u8]) -> String {
     let units = d.chunks_exact(2).map(|b| u16::from_le_bytes([b[0], b[1]])).take_while(|c| *c != 0);
@@ -54,13 +51,13 @@ fn has_magic(d: &[u8]) -> bool {
 /// The files of the archive with their names. Each has to follow the one before without a gap.
 fn files(d: &[u8]) -> Option<Vec<(String, Range<usize>)>> {
     has_magic(d).then_some(())?;
-    let (mut block, mut start, mut out) = (u32_at(d, HEAD - 4)?, HEAD, vec![]);
+    let (mut block, mut start, mut out) = (size_at(d, HEAD - 4)?, HEAD, vec![]);
     while start < d.len() {
         let entry = block.checked_sub(ENTRY)?;
-        let n = |i: usize| u32_at(d, block + 4 * i);
+        let n = |i: usize| size_at(d, block + 4 * i);
         (n(0)? == 0 && n(1)? == 1 && n(2)? == ENTRY && n(3)? == ENTRY && entry >= start).then_some(())?;
         let size = entry - start;
-        (u32_at(d, entry + 520)? == start && u32_at(d, entry + 524)? == size && u32_at(d, entry + 528)? == size).then_some(())?;
+        (size_at(d, entry + 520)? == start && size_at(d, entry + 524)? == size && size_at(d, entry + 528)? == size).then_some(())?;
         out.push((wide(&d[entry..entry + 520]), start..entry));
         start = block + BLOCK;
         block = n(4)?;
@@ -96,7 +93,7 @@ fn rebuild(d: &[u8], files: &[(String, Range<usize>)], mut swap: HashMap<usize, 
 }
 
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
-    let size = u32_at(d, 4)?;
+    let size = size_at(d, 4)?;
     (d.starts_with(b"ZZZZ") && size <= MOST).then_some(())?;
     // The games never close the packed data, so there is no end mark to read up to.
     let mut z = flate2::Decompress::new(true);
@@ -138,13 +135,13 @@ impl<'a> Tree<'a> {
             t.value(&mut p)?;
             t.skip(&mut p)?;
         }
-        let count = u32_at(d, p + 4)?;
+        let count = size_at(d, p + 4)?;
         p += 8;
         for _ in 0..count {
             let text = d.get(p + 1..p + 1 + *d.get(p)? as usize)?;
             p += 1 + text.len();
             let text = std::str::from_utf8(text).ok()?.trim_end_matches('\0');
-            t.names.insert(u32_at(d, p)? as u32, text);
+            t.names.insert(size_at(d, p)? as u32, text);
             p += 4;
         }
         Some(t)
@@ -152,7 +149,7 @@ impl<'a> Tree<'a> {
 
     /// Reads a node's value and moves behind it.
     fn value(&self, p: &mut usize) -> Option<Range<usize>> {
-        let size = u32_at(self.d, *p)? as u32;
+        let size = size_at(self.d, *p)? as u32;
         let at = *p + 4;
         if size == END {
             let end = at + self.d.get(at..)?.iter().position(|b| *b == 0)?;
@@ -169,7 +166,7 @@ impl<'a> Tree<'a> {
     fn skip(&self, p: &mut usize) -> Option<()> {
         let mut open = 1;
         while open > 0 {
-            let name = u32_at(self.d, *p)? as u32;
+            let name = size_at(self.d, *p)? as u32;
             *p += 4;
             if name == END {
                 open -= 1;
@@ -188,7 +185,7 @@ impl<'a> Tree<'a> {
             if self.d.get(*p..*p + 4)? == b"MAP " {
                 return Some(());
             }
-            let name = u32_at(self.d, *p)? as u32;
+            let name = size_at(self.d, *p)? as u32;
             *p += 4;
             if name == END {
                 return Some(());

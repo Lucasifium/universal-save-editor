@@ -2,9 +2,9 @@
 //! follows, then every actor of the town with its own property list. The money, the players and
 //! the company's fame are found by the names of their properties.
 
+use super::bytes::u32_at;
 use super::fields::{unique, Builder, Checksum, Kind};
-use super::spans::u32_at;
-use super::ue_tags::{tag, tags, Tag};
+use super::ue_tags::{tag, Tag};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "ContractVille save";

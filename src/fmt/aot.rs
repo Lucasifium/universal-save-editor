@@ -2,16 +2,17 @@
 //! (`Attack on Titan2_AOT2_PK_WIN0000.dat`, 3,687,964 bytes) on Windows. Both start with a
 //! little-endian 16-bit word sum and 16-bit seed, then a DWORD XOR stream (state = state *
 //! 0x5B1A7851 + 0xCE4E, advanced three times per word in the first game and once in the second)
-//! over the rest of the file. The sum is the 16-bit word sum of the decrypted body. The decrypted
-//! body opens with the completion figures as text, and the same figures follow as numbers at body
-//! offset 0x604, which is how the layouts are recognised. The first game's body is the PS Vita
-//! layout behind a 0x61C-byte header (money and item quantity rows as published in the public
-//! Vita patch lists, checked on a public save); the second game's gift table and its offset
-//! match the public PS4 patch list shifted by 0x114740, checked on a public save. The second
-//! game's regiment funds (0x114D74, with the total acquired beside it) and Wings of Freedom
-//! (0x247A4C) were matched to values read in the game from a save of its own, and so was the
-//! crafting material table (0x146E98, 999 each).
+//! over the rest of the file. The sum is the 16-bit word sum of the decrypted body. The
+//! decrypted body opens with the completion figures as text, and the same figures follow as
+//! numbers at body offset 0x604, which is how the layouts are recognised. The first game's body
+//! is the PS Vita layout behind a 0x61C-byte header (money and item quantity rows as published
+//! in the public Vita patch lists); the second game's gift table and its offset match the
+//! public PS4 patch list shifted by 0x114740. The second game's regiment funds (0x114D74, with
+//! the total acquired beside it) and Wings of Freedom (0x247A4C) were matched to values read in
+//! the game from a save of its own, and so was the crafting material table (0x146E98, 999
+//! each).
 
+use super::bytes::{le16, le32};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -134,7 +135,6 @@ const CAM_STRIDE2: usize = 0x80;
 const CAM_FLAG2: usize = 0x1A;
 const CAM_PARTNERS2: usize = 0x1C;
 const CAM_RECORDS2: usize = 56;
-const CAM_PARTNER_COUNT2: usize = 50;
 const CAM_MAX2: u16 = 150;
 const CAM_PLAYER2: usize = 37;
 const CAM_NIFA2: usize = 47;
@@ -178,10 +178,10 @@ fn cam_pairs(p: &[u8]) -> Vec<(usize, usize, String)> {
         for &b in &ids[n + 1..] {
             let x = CAM2 + a * CAM_STRIDE2 + CAM_PARTNERS2 + 2 * b;
             let y = CAM2 + b * CAM_STRIDE2 + CAM_PARTNERS2 + 2 * a;
-            if w16(p, x) != w16(p, y) || w16(p, x) > CAM_MAX2 {
+            if le16(p, x) != le16(p, y) || le16(p, x) > CAM_MAX2 {
                 continue;
             }
-            if w16(p, x) == 0 && a != CAM_PLAYER2 && b != CAM_PLAYER2 {
+            if le16(p, x) == 0 && a != CAM_PLAYER2 && b != CAM_PLAYER2 {
                 continue;
             }
             let (first, second) = if b == CAM_PLAYER2 { (b, a) } else { (a, b) };
@@ -244,14 +244,6 @@ const GEAR_NAMES2: [(u8, &str, &str, &str); 21] = [
 /// The upgrade of a fully upgraded piece, shown as "+99" with a star.
 const GEAR_UPGRADE_MAX2: u64 = 0x1C6;
 
-fn w16(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
-fn w32(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
-}
-
 fn stream(body: &mut [u8], seed: u32, advances: usize) {
     let mut st = seed;
     for c in body.chunks_exact_mut(4) {
@@ -290,15 +282,15 @@ fn figures_agree(p: &[u8], first: bool) -> bool {
     if first && nums.len() == 7 {
         nums.remove(0); // the leading 0000000 block
     }
-    nums.len() >= 5 && nums.iter().take(5).enumerate().all(|(i, &n)| w32(p, P + 0x604 + 4 * i) == n)
+    nums.len() >= 5 && nums.iter().take(5).enumerate().all(|(i, &n)| le32(p, P + 0x604 + 4 * i) == n)
 }
 
 fn unpack(d: &[u8]) -> Option<(Vec<u8>, bool)> {
     let adv = advances(d.len())?;
     let mut p = d.to_vec();
-    stream(&mut p[P..], u32::from(w16(d, 2)), adv);
+    stream(&mut p[P..], u32::from(le16(d, 2)), adv);
     let first = d.len() == SIZE1;
-    (word_sum(&p[P..]) == w16(d, 0) && figures_agree(&p, first)).then_some((p, first))
+    (word_sum(&p[P..]) == le16(d, 0) && figures_agree(&p, first)).then_some((p, first))
 }
 
 /// The flag byte after a material's quantity, for an owned row given the flag it has while unowned.
@@ -319,7 +311,7 @@ fn material_rows() -> impl Iterator<Item = usize> {
 /// no more points than the top level. The screen lists exactly these, and only these are synced
 /// on save, so nothing the screen doesn't show is changed.
 fn training_course(p: &[u8], at: usize) -> bool {
-    p[at + 5] == TRAINING_TAG2 && p[at + 4] <= TRAINING_MAX2 && w32(p, at) <= u32::from(TRAINING_MAX2) * TRAINING_POINTS_PER_LEVEL2
+    p[at + 5] == TRAINING_TAG2 && p[at + 4] <= TRAINING_MAX2 && le32(p, at) <= u32::from(TRAINING_MAX2) * TRAINING_POINTS_PER_LEVEL2
 }
 
 fn pack(p: &mut Vec<u8>) {
@@ -329,7 +321,7 @@ fn pack(p: &mut Vec<u8>) {
         // 100), as in every save the game writes; an untouched course already agrees.
         for k in 0..TRAINING_NAMES2.len() {
             let at = TRAINING2 + k * TRAINING_STRIDE2;
-            let level = w32(p, at) / TRAINING_POINTS_PER_LEVEL2;
+            let level = le32(p, at) / TRAINING_POINTS_PER_LEVEL2;
             if training_course(p, at) && level != u32::from(p[at + 4]) {
                 p[at + 4] = level as u8;
             }
@@ -337,7 +329,7 @@ fn pack(p: &mut Vec<u8>) {
         // A material given a quantity it didn't have is marked as owned, as the game does.
         for i in material_rows() {
             let at = MATERIALS2 + i * GIFT_STRIDE2;
-            if w16(p, at) != 0 {
+            if le16(p, at) != 0 {
                 if let Some(f) = owned_flag(p[at + 2]) {
                     p[at + 2] = f;
                 }
@@ -346,7 +338,7 @@ fn pack(p: &mut Vec<u8>) {
     }
     let ck = word_sum(&p[P..]);
     p[..2].copy_from_slice(&ck.to_le_bytes());
-    let seed = u32::from(w16(p, 2));
+    let seed = u32::from(le16(p, 2));
     stream(&mut p[P..], seed, adv);
 }
 
@@ -378,7 +370,7 @@ fn gear(b: &mut Builder, p: &[u8]) {
             }
             let row = format!("Slot {:02}", i + 1);
             b.pick(&[title, &row, "Piece"], at + 0x18, Kind::U8, &items);
-            let up = u64::from(w16(p, at + 0x19));
+            let up = u64::from(le16(p, at + 0x19));
             let mut ups: Vec<(String, u64)> = std::iter::once(("None".to_string(), 0))
                 .chain((1..=99).map(|n| (format!("+{n}"), n)))
                 .chain(std::iter::once(("+99 with star".to_string(), GEAR_UPGRADE_MAX2)))
@@ -402,7 +394,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Resources", "Funds"], MONEY1, Kind::U32, 0, 99_999_999);
         for i in 0..ITEM_ROWS1 {
             let at = ITEMS1 + i * ITEM_STRIDE1;
-            if w32(&p, at) != 0 && w32(&p, at) <= 999 {
+            if le32(&p, at) != 0 && le32(&p, at) <= 999 {
                 b.ranged(&["Items", &format!("Item {:02}", i + 1)], at, Kind::U16, 0, 999);
             }
         }
@@ -410,22 +402,22 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     } else {
         // Current funds sit beside the total acquired; both stay within the game's cap. Funds edited
         // above the recorded total must still read back, so the two are not compared.
-        if w32(&p, FUNDS2) <= 99_999_999 && w32(&p, FUNDS2 + 4) <= 99_999_999 {
+        if le32(&p, FUNDS2) <= 99_999_999 && le32(&p, FUNDS2 + 4) <= 99_999_999 {
             b.ranged(&["Resources", "Regiment funds"], FUNDS2, Kind::U32, 0, 99_999_999);
         }
-        if w32(&p, WINGS2) <= 999 {
+        if le32(&p, WINGS2) <= 999 {
             b.ranged(&["Resources", "Wings of Freedom"], WINGS2, Kind::U32, 0, 999);
         }
-        if i64::from(w32(&p, SUPPLIES2)) <= SUPPLIES_MAX2 {
+        if i64::from(le32(&p, SUPPLIES2)) <= SUPPLIES_MAX2 {
             b.ranged(&["Resources", "Base supplies"], SUPPLIES2, Kind::U32, 0, SUPPLIES_MAX2);
         }
         if p[LEVEL2] < 120 {
             b.bits(&["Player", "Level"], LEVEL2, Kind::U8, 0, 8, 1, 1, 120);
         }
-        if w32(&p, EXP2) <= EXP2_CAP {
+        if le32(&p, EXP2) <= EXP2_CAP {
             b.ranged(&["Player", "Experience"], EXP2, Kind::U32, 0, EXP2_CAP as i64);
         }
-        if w32(&p, RESEARCH2) <= RESEARCH_EXP_MAX2 && p[RESEARCH2 + 4] <= RESEARCH_LEVEL_MAX2 {
+        if le32(&p, RESEARCH2) <= RESEARCH_EXP_MAX2 && p[RESEARCH2 + 4] <= RESEARCH_LEVEL_MAX2 {
             b.ranged(&["Titan Research Room", "Level"], RESEARCH2 + 4, Kind::U8, 0, i64::from(RESEARCH_LEVEL_MAX2));
             b.ranged(&["Titan Research Room", "EXP"], RESEARCH2, Kind::U32, 0, i64::from(RESEARCH_EXP_MAX2));
         }
@@ -433,7 +425,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         // itself from the EXP when the save loads (checked with every character set to the top).
         for (k, (_, name)) in FRIEND_NAMES2.iter().take(CHAR_COUNT2).enumerate() {
             let at = CHAR2 + k * CHAR_STRIDE2;
-            if w32(&p, at + CHAR_EXP2) <= CHAR_EXP_MAX2 && p[at + CHAR_RANK2] < CHAR_RANK_MAX2 {
+            if le32(&p, at + CHAR_EXP2) <= CHAR_EXP_MAX2 && p[at + CHAR_RANK2] < CHAR_RANK_MAX2 {
                 b.ranged(&["Another Mode", name], at + CHAR_EXP2, Kind::U32, 0, i64::from(CHAR_EXP_MAX2));
             }
         }
@@ -448,7 +440,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let at = MATERIALS2 + i * GIFT_STRIDE2;
             let flag = p[at + 2];
             let known = p[at + 3] == 0 && (matches!(flag, 0x21 | 0x29) || owned_flag(flag).is_some());
-            if known && w16(&p, at) <= 999 {
+            if known && le16(&p, at) <= 999 {
                 b.ranged(&["Crafting materials", &format!("Material {:02}", i + 1)], at, Kind::U16, 0, 999);
             }
         }
@@ -457,7 +449,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for (k, name) in FRIEND_NAMES2 {
             let at = FRIENDS2 + k * FRIEND_STRIDE2;
             // Points add up over every level (1,000 at level 10); the bar is the share toward the next level.
-            if (w16(&p, at) != 0 || p[at + 2] != 0) && w16(&p, at) <= 1000 {
+            if (le16(&p, at) != 0 || p[at + 2] != 0) && le16(&p, at) <= 1000 {
                 b.ranged(&["Friendship points", name], at, Kind::U16, 0, 1000);
             }
         }
@@ -492,7 +484,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let at = GIFTS2 + i * GIFT_STRIDE2;
             // A gift row the game has set up (flag 0x01, or 0x41) is listed even at 0: giving it a
             // quantity is all the game needs to show it.
-            if w16(&p, at) <= 999 && (w16(&p, at) != 0 || matches!(p[at + 2], 0x01 | 0x41)) {
+            if le16(&p, at) <= 999 && (le16(&p, at) != 0 || matches!(p[at + 2], 0x01 | 0x41)) {
                 b.ranged(&["Gifts", &format!("Gift {:02}", i + 1)], at, Kind::U16, 0, 999);
             }
         }
@@ -649,8 +641,8 @@ mod tests {
         doc.set("/Another Mode/Levi", 472_000.into()).unwrap();
         let (q, _) = unpack(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(q[rec(11) + CHAR_RANK2], 0, "the rank is left to the game");
-        assert_eq!(w32(&q, rec(11) + CHAR_EXP2), 472_000);
-        assert_eq!(w32(&q, rec(0) + CHAR_EXP2), 11_720, "other characters are left alone");
+        assert_eq!(le32(&q, rec(11) + CHAR_EXP2), 472_000);
+        assert_eq!(le32(&q, rec(0) + CHAR_EXP2), 11_720, "other characters are left alone");
     }
 
     #[test]
@@ -719,7 +711,7 @@ mod tests {
         assert_eq!(&q[MATERIALS2 + 6 * GIFT_STRIDE2..][..4], &[3, 0, 0x21, 0]);
         assert_eq!(&q[MATERIALS2 + 53 * GIFT_STRIDE2..][..4], &[0, 0, 0x0D, 0]);
         assert_eq!(&q[FRIENDS2..][..2], &1000u16.to_le_bytes());
-        assert_eq!(w32(&q, SUPPLIES2), 999_999);
+        assert_eq!(le32(&q, SUPPLIES2), 999_999);
     }
 
     /// Camaraderie: a pair is listed once, edited in both characters' records, and only when both
@@ -756,9 +748,9 @@ mod tests {
         assert!(doc.set("/Camaraderie/Player & Mikasa", 151.into()).is_err());
         let out = doc.to_bytes().unwrap();
         let (q, _) = unpack(&out).unwrap();
-        assert_eq!(w16(&q, slot(1, 37)), 149);
-        assert_eq!(w16(&q, slot(37, 1)), 149);
-        assert_eq!(w16(&q, slot(37, 47)), 10);
+        assert_eq!(le16(&q, slot(1, 37)), 149);
+        assert_eq!(le16(&q, slot(37, 1)), 149);
+        assert_eq!(le16(&q, slot(37, 47)), 10);
     }
 
     /// Unlocking a soldier writes only that soldier's flag byte; a soldier holding another bit

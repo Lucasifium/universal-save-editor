@@ -1,9 +1,9 @@
 //! Risen 3, ELEX and ELEX II saves (`*.save`): the sections of Risen 2, newer and nested, with
-//! every name kept as its hash. The hero is the only one with a section of talents; the bag is
-//! the last one in front of it.
+//! every name kept as its hash. The hero has a section of talents, which a body taken over for a
+//! while has as well; the bag is the last one in front of it.
 
+use super::bytes::{u16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
-use super::spans::u32_at;
 use crate::tree::TreeDoc;
 
 pub const RISEN3: &str = "Risen 3 save";
@@ -15,6 +15,8 @@ const BAG: u32 = 0x6AFE_E755;
 const TALENTS: u32 = 0x4254_3946;
 const STACK: u32 = 0x2590_F0E9;
 const TEMPLATE: u32 = 0xCAD5_B895;
+/// Only keeps a number inside its field: the games have no such limit.
+const MOST: i64 = 999_999_999;
 /// The hash of the text in front of an attribute's name, and in front of the other values'.
 const ATTRIBUTE: u32 = 0x4FB6_7C94;
 const VALUE: u32 = 0x130A_282F;
@@ -38,10 +40,6 @@ fn heading(name: u32) -> [u8; 12] {
     h[..4].copy_from_slice(&n);
     h[8..].copy_from_slice(&n);
     h
-}
-
-fn u16_at(d: &[u8], at: usize) -> Option<u16> {
-    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?))
 }
 
 /// The version of the section at `at` and where what it holds ends, when it repeats its name inside.
@@ -78,12 +76,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err(bad());
     }
     let head = heading(TALENTS);
-    let mut heroes = memchr::memmem::find_iter(d, &head[..]);
-    let hero = heroes.next().ok_or_else(bad)?;
-    let (_, end) = section(d, hero, TALENTS).ok_or_else(bad)?;
-    if heroes.next().is_some() {
-        return Err(bad());
+    let mut heroes: Vec<usize> = memchr::memmem::find_iter(d, &head[..]).collect();
+    if heroes.len() > 1 {
+        heroes.retain(|&at| memchr::memmem::find(&d[at.saturating_sub(256)..at], b"\x06\0Player\x01").is_some());
     }
+    let [hero] = heroes[..] else { return Err(bad()) };
+    let (_, end) = section(d, hero, TALENTS).ok_or_else(bad)?;
     let bag = memchr::memmem::rfind(&d[..hero], &heading(BAG)).ok_or_else(bad)?;
     let (version, bag_end) = section(d, bag, BAG).ok_or_else(bad)?;
     let kind = match version {
@@ -109,20 +107,20 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         _ => &[("Strength", "Strength"), ("Toughness", "Constitution"), ("Dexterity", "Dexterity"), ("Intelligence", "Intelligence"), ("Cunning", "Cunning")],
     };
     let values: &[(&str, &str, i64)] = match kind {
-        RISEN3 => &[("Glory", "Glory", 999_999), ("Soul", "Soul", 100)],
+        RISEN3 => &[("Glory", "Glory", MOST), ("Soul", "Soul", 100)],
         _ => &[
-            ("XP", "Experience", i32::MAX as i64), ("AttributePoints", "Attribute points", 9_999), ("LearnPoints", "Learning points", 9_999), ("Soul", "Cold", 100),
+            ("XP", "Experience", MOST), ("AttributePoints", "Attribute points", MOST), ("LearnPoints", "Learning points", MOST), ("Soul", "Cold", 100),
         ],
     };
     let mut b = Builder::new(d);
     if let Some(at) = gold(d, bag + HEAD, bag_end) {
-        b.ranged(&["Hero", if kind == RISEN3 { "Gold" } else { "Elexit" }], at, Kind::I32, 1, 999_999);
+        b.ranged(&["Hero", if kind == RISEN3 { "Gold" } else { "Elexit" }], at, Kind::I32, 1, MOST);
     }
     for &(name, label, most) in values {
         b.ranged(&["Hero", label], place(hash(VALUE, name)).ok_or_else(bad)?, Kind::I32, 0, most);
     }
     for (name, label) in attributes {
-        b.ranged(&["Attributes", label], place(hash(ATTRIBUTE, name)).ok_or_else(bad)?, Kind::I32, 0, 999);
+        b.ranged(&["Attributes", label], place(hash(ATTRIBUTE, name)).ok_or_else(bad)?, Kind::I32, 0, MOST);
     }
     Ok(b.finish(kind, Checksum::None))
 }
@@ -170,6 +168,12 @@ pub(crate) mod tests {
         assert_eq!(t.view["Attributes"]["Constitution"], 12);
         assert_eq!(parse(&sample(6)).unwrap().kind_name, ELEX2);
         assert!(parse(&sample(7)).is_err());
+        // A second body with talents of its own: the hero is the one with the name.
+        let (one, head) = (sample(4), heading(TALENTS));
+        let at = memchr::memmem::find(&one, &head).unwrap();
+        let two = [&one[..at], b"\x06\0Player\x01\0", &one[at..], &one[at..]].concat();
+        assert_eq!(parse(&two).unwrap().view, parse(&one).unwrap().view);
+        assert!(parse(&[&one[..], &one[at..]].concat()).is_err());
     }
 
     #[test]

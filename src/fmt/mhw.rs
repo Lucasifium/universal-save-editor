@@ -23,6 +23,7 @@ use serde_json::{json, Map, Value};
 use sha1::{Digest, Sha1};
 use std::collections::HashMap;
 use std::sync::OnceLock;
+use super::bytes::le32_or_0;
 
 const KEY: &[u8] = b"xieZjoe#P2134-3zmaghgpqoe0z8$3azeq";
 const BASE_SIZE: usize = 9_438_432;
@@ -51,10 +52,6 @@ fn blowfish_all(d: &mut [u8], encrypt: bool) {
     }
 }
 
-fn u32_at(d: &[u8], o: usize) -> u32 {
-    d.get(o..o + 4).map_or(0, |b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
-}
-
 fn sha_field(d: &[u8]) -> [u8; 20] {
     let h = Sha1::digest(&d[64..]);
     let mut out = [0u8; 20];
@@ -67,7 +64,7 @@ fn sha_field(d: &[u8]) -> [u8; 20] {
 
 /// The decrypted header: version word 1, then the date stamp 2017-05-19 and the header size.
 fn header_ok(d: &[u8]) -> bool {
-    u32_at(d, 0) == 1 && u32_at(d, 4) == 0x2017_0519 && u32_at(d, 8) == 0x20
+    le32_or_0(d, 0) == 1 && le32_or_0(d, 4) == 0x2017_0519 && le32_or_0(d, 8) == 0x20
 }
 
 /// The pre-Iceborne size, and the first block decrypts to the save header.
@@ -180,7 +177,7 @@ struct Build<'a> {
 
 impl Build<'_> {
     fn num(&mut self, o: &mut Map<String, Value>, ptr: &str, key: &str, off: usize, edit: Option<Field>) {
-        o.insert(key.into(), json!(u32_at(self.d, off)));
+        o.insert(key.into(), json!(le32_or_0(self.d, off)));
         if let Some(f) = edit {
             self.editable.insert(crate::tree::child(ptr, key), self.leaves.len());
             self.leaves.push((off, f));
@@ -194,7 +191,7 @@ impl Build<'_> {
         let base = crate::tree::child(ptr, key);
         for i in 0..count {
             let at = off + i * 8;
-            let (id, n) = (u32_at(self.d, at), u32_at(self.d, at + 4));
+            let (id, n) = (le32_or_0(self.d, at), le32_or_0(self.d, at + 4));
             if id == 0 || n == 0 {
                 continue;
             }
@@ -229,7 +226,7 @@ pub fn parse(raw: &[u8]) -> Result<TreeDoc, String> {
         o.insert("Slot".into(), json!(n + 1));
         let s = BASE_SLOT + n * BASE_SLOT_SIZE;
         let name = name_at(&d, s);
-        let empty = name.is_empty() && u32_at(&d, s + 64) == 0;
+        let empty = name.is_empty() && le32_or_0(&d, s + 64) == 0;
         if empty {
             // An unused slot: only its number, so the screen leaves its panels out.
             hunters.push(Value::Object(o));

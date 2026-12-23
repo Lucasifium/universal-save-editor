@@ -80,9 +80,7 @@ fn party_exp(level: i64) -> i64 {
     if level < 2 { 0 } else { level * level * level * 196 / 100 + 14 }
 }
 
-pub(super) fn u16_at(d: &[u8], at: usize) -> u16 {
-    d.get(at..at + 2).map_or(0, |b| u16::from_le_bytes([b[0], b[1]]))
-}
+pub(super) use super::bytes::le16_or_0 as u16_at;
 
 pub(super) fn persona_name(id: u16) -> Option<&'static str> {
     PERSONAS.get(usize::from(id)).copied().filter(|n| !n.is_empty())

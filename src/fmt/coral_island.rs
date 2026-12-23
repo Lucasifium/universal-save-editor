@@ -1,7 +1,8 @@
 //! Coral Island saves: an Unreal save whose one large value is a list of bytes holding packed
 //! Unreal pieces. Unpacked, they are a size and a whole Unreal save, which is what the editor shows.
 
-use super::spans::u32_at;
+use super::bytes::u32_at;
+use super::sums::crc32;
 use super::ue_tags::{tag, Tag};
 use super::uepack::{sat_open, sat_pack, SatInfo};
 use std::sync::Arc;
@@ -19,12 +20,6 @@ pub struct Packed {
     at: usize,
 }
 
-fn crc(d: &[u8]) -> u32 {
-    let mut c = flate2::Crc::new();
-    c.update(d);
-    c.sum()
-}
-
 fn buffer(d: &[u8], at: usize) -> Option<Tag<'_>> {
     tag(d, at).filter(|t| t.kind == "ArrayProperty" && u32_at(d, t.at).is_some_and(|n| n as usize + 4 == t.end - t.at))
 }
@@ -39,11 +34,11 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
     let at = d.windows(NAME.len()).take(1 << 16).position(|w| w == NAME)?;
     let (_, mut body) = unpack(d, &buffer(d, at)?)?;
     body.drain(..4);
-    Some((Packed { file: Arc::new(d.to_vec()), was: crc(&body), len: body.len(), at }, body))
+    Some((Packed { file: Arc::new(d.to_vec()), was: crc32(&body), len: body.len(), at }, body))
 }
 
 pub fn close(p: &Packed, save: &[u8]) -> Result<Vec<u8>, String> {
-    if save.len() == p.len && crc(save) == p.was {
+    if save.len() == p.len && crc32(save) == p.was {
         return Ok((*p.file).clone());
     }
     let d = &p.file[..];

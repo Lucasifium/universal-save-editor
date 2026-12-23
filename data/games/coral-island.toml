@@ -42,6 +42,7 @@ title = "Friendships"
 path = "/saveData/players/0/npcRelationshipData"
 name = ["/npcId"]
 cols = [["Heart points", "/heartPoints"], ["Gifts this week", "/weeklyGiftsCount"]]
+only = ["!????", "!None", "!Child0*", "!BaristaRajCoffee*", "!ChoOyu_Mirror", "!Krakatao_Mirror", "!Naga_Mirror"]
 
 [[lists]]
 title = "Backpack"

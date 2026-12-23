@@ -2,6 +2,7 @@
 //! names, and Unreal Engine 3 properties whose names and kinds are numbers in that table. Behind
 //! the values of the whole game stand the chapters, then the checkpoints passed on the way.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -16,13 +17,9 @@ const MOST: usize = 2_000;
 const MOST_ORBS: i64 = 99_999_999;
 const MOST_AMMO: i64 = 99;
 
-fn long(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// A text with its length in front and a zero at the end.
 fn text(d: &[u8], at: usize) -> Option<(&str, usize)> {
-    let end = at.checked_add(4)?.checked_add(long(d, at)?.checked_sub(1)?)?;
+    let end = at.checked_add(4)?.checked_add(size_at(d, at)?.checked_sub(1)?)?;
     (d.get(end) == Some(&0)).then_some(())?;
     Some((std::str::from_utf8(&d[at + 4..end]).ok()?, end + 1))
 }
@@ -37,7 +34,7 @@ type Values<'a> = HashMap<&'a str, (&'a str, usize)>;
 
 impl<'a> Save<'a> {
     fn name(&self, at: usize) -> Option<&'a str> {
-        self.names.get(long(self.d, at)?).copied()
+        self.names.get(size_at(self.d, at)?).copied()
     }
 
     /// The properties from `at` up to the one named None, and where they end.
@@ -48,7 +45,7 @@ impl<'a> Save<'a> {
             if name == "None" {
                 return Some((all, at + 4));
             }
-            let (kind, size) = (self.name(at + 4)?, long(self.d, at + 8)?);
+            let (kind, size) = (self.name(at + 4)?, size_at(self.d, at + 8)?);
             if kind == "IntProperty" && size != 4 {
                 return None;
             }
@@ -63,11 +60,11 @@ impl<'a> Save<'a> {
 
     /// The objects of a list: each with its size in front.
     fn objects(&self, mut at: usize) -> Option<(Vec<Values<'a>>, usize)> {
-        let count = long(self.d, at).filter(|n| *n <= MOST)?;
+        let count = size_at(self.d, at).filter(|n| *n <= MOST)?;
         at += 4;
         let mut all = vec![];
         for _ in 0..count {
-            let end = at.checked_add(4)?.checked_add(long(self.d, at)?)?;
+            let end = at.checked_add(4)?.checked_add(size_at(self.d, at)?)?;
             all.push(self.values(at + 8).filter(|v| v.1 == end)?.0);
             at = end;
         }
@@ -80,7 +77,7 @@ impl<'a> Save<'a> {
 }
 
 fn open(d: &[u8]) -> Option<(Save<'_>, usize)> {
-    let count = long(d, NAMES).filter(|n| *n <= MOST)?;
+    let count = size_at(d, NAMES).filter(|n| *n <= MOST)?;
     let (mut at, mut names) = (NAMES + 4, vec![]);
     for _ in 0..count {
         let (name, next) = text(d, at)?;
@@ -96,7 +93,7 @@ fn seal(d: &mut Vec<u8>) {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    long(d, NAMES - 4).is_some_and(|n| NAMES + n == d.len()) && text(d, NAMES + 4).is_some_and(|t| t.0 == "m_iNumTechOrbs") && Sha1::digest(&d[SUM..])[..] == d[..SUM]
+    size_at(d, NAMES - 4).is_some_and(|n| NAMES + n == d.len()) && text(d, NAMES + 4).is_some_and(|t| t.0 == "m_iNumTechOrbs") && Sha1::digest(&d[SUM..])[..] == d[..SUM]
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -115,14 +112,14 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
 
     let whole = |b: &mut Builder, path: &[&str], of: &Values, name: &str, most: i64| {
         let Some((_, at)) = of.get(name).filter(|v| v.0 == "IntProperty") else { return };
-        if long(d, *at).is_some_and(|n| n as i64 <= most) {
+        if size_at(d, *at).is_some_and(|n| n as i64 <= most) {
             b.ranged(path, *at, Kind::I32, 0, most);
         }
     };
     let mut b = Builder::new(d);
     whole(&mut b, &["Monkey", tx("Tech orbs")], &game, "m_iNumTechOrbs", MOST_ORBS);
     for (label, name) in [(tx("Combat upgrades"), "m_iShopCombat"), (tx("Health upgrades"), "m_iShopHealth"), (tx("Staff upgrades"), "m_iShopStaff"), (tx("Shield upgrades"), "m_iShopShield")] {
-        if let Some(bought) = game.get(name).and_then(|v| long(d, v.1)) {
+        if let Some(bought) = game.get(name).and_then(|v| size_at(d, v.1)) {
             b.info(&["Monkey", label], bought.count_ones());
         }
     }

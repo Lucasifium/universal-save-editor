@@ -44,7 +44,7 @@ pub(super) const MWC: Spec = Spec {
             ],
         },
         Section {
-            title: "Bills",
+            title: "Unpaid bills",
             rows: &[
                 (tx("Unpaid fines"), "/PlayerFines"), ("Rent owed", "/RentDebt"), ("Home electricity", "/HomeElecUnpaidBills"), ("New home electricity", "/NewHomeElecUnpaidBills"),
                 ("Phone 1", "/Phone1UnpaidBills"), ("Phone 2", "/Phone2UnpaidBills"),

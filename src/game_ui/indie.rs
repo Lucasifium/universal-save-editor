@@ -3,14 +3,9 @@
 
 use crate::i18n::{tr, trf};
 use crate::widgets::ListBox;
-use super::{bar, columns, fmt_num, hero, meter, panel, GameCtx};
-use crate::json_view::pointer_escape;
+use super::{bar, columns, fmt_num, hero, join, meter, panel, GameCtx};
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
 
 /// Label + editor rows in a two-column grid (rows the save doesn't have are left out), split
 /// into columns where the panel is wide.

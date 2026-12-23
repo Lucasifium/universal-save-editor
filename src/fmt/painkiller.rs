@@ -2,6 +2,7 @@
 //! each of which puts one object of the level back. The first scripts keep the campaign, and one
 //! is the player. The gold stands in every script that keeps the campaign.
 
+use super::bytes::size_at;
 use super::text_values::{between, TextValues};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -83,21 +84,17 @@ struct Entry {
     size: usize,
 }
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// The scripts of a save, which stand one after the other, with the list of them at the end.
 fn entries(d: &[u8]) -> Option<Vec<Entry>> {
-    let list = (d.first() == Some(&1)).then(|| u32_at(d, 1))??;
-    let count = u32_at(d, list)?;
+    let list = (d.first() == Some(&1)).then(|| size_at(d, 1))??;
+    let count = size_at(d, list)?;
     if count == 0 || count > MOST_ENTRIES {
         return None;
     }
     let (mut at, mut next, mut all) = (list + 4, 5, vec![]);
     for _ in 0..count {
-        let end = at.checked_add(4)?.checked_add(u32_at(d, at)?)?;
-        let (start, size, packed) = (u32_at(d, end)?, u32_at(d, end + 4)?, u32_at(d, end + 8)?);
+        let end = at.checked_add(4)?.checked_add(size_at(d, at)?)?;
+        let (start, size, packed) = (size_at(d, end)?, size_at(d, end + 4)?, size_at(d, end + 8)?);
         if start != next || size > MOST_TEXT {
             return None;
         }

@@ -4,9 +4,9 @@
 //! numbered values. Each group starts with a list of its values: a byte with the count of short
 //! entries (a one-byte number and offset), with the top bit set when a 32-bit count of long
 //! entries follows. Offsets count from the end of the list. The gold is value 0x1D of group
-//! 0x14, and the most minions the player may lead is value 0x1C. The layout was worked out
-//! from public saves.
+//! 0x14, and the most minions the player may lead is value 0x1C.
 
+use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
@@ -19,10 +19,6 @@ const HEAD: &[u8] = &[0, 0, 0, 1, b'O', b'S', b'G', 0, 0, 0x46, 0, 0x37];
 /// What follows the packed part starts with these two numbers.
 const MARK: &[u8] = &[0xEF, 0xBE, 0xAD, 0xDE, 0xAF, 0xDE, 0xED, 0xFE];
 const MAX_INNER: usize = 64 << 20;
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     let size = u32_at(d, 0)? as usize;

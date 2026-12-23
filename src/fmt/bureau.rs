@@ -1,6 +1,7 @@
 //! The Bureau: XCOM Declassified saves (`XSave…`): Unreal Engine 3 campaign data, a CRC-32 in the
 //! header and the squad twice, as it is now and as it was when the mission began.
 
+use super::bytes::{i32_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -35,14 +36,6 @@ const CLASSES: [(&str, &str); 10] = [
     ("Recon", tx("Recon")),
     ("Support", tx("Support")),
 ];
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    u32_at(d, at).map(|v| v as i32)
-}
 
 /// An Unreal string: its length with the closing zero, negative for UTF-16.
 fn text(d: &[u8], at: usize) -> Option<(String, usize)> {

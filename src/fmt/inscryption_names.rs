@@ -1,5 +1,5 @@
-//! Inscryption's cards, items and sigils by id. The ids and English names are facts from the game,
-//! cross-checked with jlcrochet/inscryption_save_editor and public saves.
+//! Inscryption's cards, items and sigils by id. The ids and English names are facts from the
+//! game, the same as in jlcrochet/inscryption_save_editor.
 
 /// `(id, name, in act 1, in act 2, in act 3)`.
 pub const CARDS: &[(&str, &str, bool, bool, bool)] = &[

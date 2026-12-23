@@ -1,5 +1,5 @@
-//! Names for Suikoden I & II HD Remaster, from suisaveeditor (MIT) by faospark and the
-//! 0BSD Suikoden HD Remaster Save Editor, checked against public saves.
+//! Names for Suikoden I & II HD Remaster, from suisaveeditor (MIT) by faospark and the 0BSD
+//! Suikoden HD Remaster Save Editor.
 
 /// Suikoden I characters by number.
 pub const CHARACTERS_1: [&str; 110] = [

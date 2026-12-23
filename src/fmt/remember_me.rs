@@ -39,7 +39,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.info(&["Progress", label], v);
         }
     }
-    for (label, name, least, most) in [("PMP", "CurrentPMP", 0, 9_999_999), ("Health", "CurNilinHealth", 1, 9_999)] {
+    for (label, name, least, most) in [("PMP", "CurrentPMP", 0, 999_999_999), ("Health", "CurNilinHealth", 1, 999_999_999)] {
         if let Some(at) = place(d, name) {
             b.ranged(&["Nilin", label], at, Kind::I32, least, most);
         }

@@ -20,7 +20,7 @@ fn number(d: &[u8], name: &str) -> Option<usize> {
 /// The checksum of a profile, and where it is.
 fn sum(d: &[u8]) -> Option<(usize, [u8; 4])> {
     let at = d.len().checked_sub(4)?;
-    Some((at, super::borderlands::crc32(&d[..at]).to_le_bytes()))
+    Some((at, super::crc32(&d[..at]).to_le_bytes()))
 }
 
 fn put_sum(d: &mut Vec<u8>) {

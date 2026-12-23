@@ -4,6 +4,7 @@
 //! The item boxes (`InventoryItems`, `StorageItems`) are Unreal lists written into such bytes:
 //! per stack its item, a second text with the fitted parts, the amount, the place and the parts.
 
+use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use serde_json::Value;
@@ -37,10 +38,6 @@ const STACKS: &[(&str, i64)] = &[
     ("WeakMedicine", 3),
     ("WeakPsycho", 3),
 ];
-
-fn i32_at(d: &[u8], at: usize) -> Option<i32> {
-    Some(i32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
-}
 
 /// The bytes kept under this name: where they start and how many there are.
 fn bytes_of(d: &[u8], name: &str) -> Option<(usize, usize)> {

@@ -552,10 +552,8 @@ pub(crate) mod tests {
     /// A declared size of 200 MB over a few bytes of data is refused without making room for it.
     #[test]
     fn a_huge_declared_size_does_not_reserve_memory() {
-        use std::io::Write;
-        let mut gz = flate2::write::GzEncoder::new(vec![], flate2::Compression::default());
-        gz.write_all(&[7u8; 1000]).unwrap();
-        let gz = gz.finish().unwrap();
+        
+        let gz = crate::fmt::zlib::gzip(&[7u8; 1000], 6);
         let (r, peak) = crate::alloc_count::peak(|| gunzip(&gz, 200 << 20));
         assert!(r.is_err());
         assert!(peak < 8 << 20, "held {} MB", peak >> 20);

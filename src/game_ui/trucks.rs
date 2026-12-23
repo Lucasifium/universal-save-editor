@@ -2,6 +2,7 @@
 //! skills, the trucks' fuel and wear, garages and visited cities.
 
 use crate::i18n::{tr, trf};
+use crate::tree::esc;
 use super::{columns, hero, panel, GameCtx};
 use crate::fmt::trucks::{CITIES, GARAGES};
 use eframe::egui::{Checkbox, Color32, TextEdit, Ui};
@@ -14,10 +15,6 @@ const SKILLS: [(&str, &str, f64); 5] =
 
 /// Every wear field of a truck or trailer; the wheels' are lists.
 const WEAR: [&str; 7] = ["engine_wear", "transmission_wear", "cabin_wear", "chassis_wear", "wheels_wear", "trailer_body_wear", "body_wear"];
-
-fn esc(k: &str) -> String {
-    k.replace('~', "~0").replace('/', "~1")
-}
 
 /// Units whose type is `ty` ("vehicle : _nameless.…").
 fn units(cx: &GameCtx, ty: &str) -> Vec<String> {

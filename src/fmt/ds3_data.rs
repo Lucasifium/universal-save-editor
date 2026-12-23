@@ -1,8 +1,8 @@
 //! Dark Souls III limits and flags: how many of an item can be carried, durability of new
 //! equipment, the order items take in the menu, bonfires and gestures.
 //!
-//! Carry limits and durabilities are from er-save-manager 1.7.0 (MIT, Copyright (c) 2026 Hapfel)
-//! and agree with every value found in public saves. Menu order was read from public saves.
+//! Carry limits and durabilities are from er-save-manager 1.7.0 (MIT, Copyright (c) 2026
+//! Hapfel). Menu order is the one public saves have.
 
 /// Goods with a carry limit other than 99.
 #[rustfmt::skip]

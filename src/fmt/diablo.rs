@@ -7,6 +7,7 @@
 //!
 //! Layout and limits as documented by the devilution projects.
 
+use super::bytes::u32_at;
 use super::fields::{unique, Builder, Checksum, Kind};
 use super::implode::{explode, implode};
 use crate::tree::TreeDoc;
@@ -18,10 +19,6 @@ pub const KIND: &str = "Diablo save";
 const SECTOR: usize = 4096;
 /// Stored, in packed sectors, with no further encryption.
 const PLAIN_PACKED: u32 = 0x8000_0100;
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
 
 fn i32_at(d: &[u8], at: usize) -> i32 {
     u32_at(d, at).unwrap_or(0) as i32

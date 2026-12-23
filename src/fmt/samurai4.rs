@@ -1,6 +1,7 @@
 //! Way of the Samurai 4 (`S4-DATA_NN`). A plain file of one size with no checksum: money, the
 //! player, what is carried and stored, and one record per weapon with the name the game gives it.
 
+use super::bytes::le16_or_0;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -26,13 +27,9 @@ const NAMES: [(u16, &str); 53] = [
     (0xC7, "Shrimp"), (0xC9, "Lure"), (0xCB, "Rice Cake"),
 ];
 
-fn u16_at(d: &[u8], at: usize) -> u16 {
-    d.get(at..at + 2).map_or(0, |b| u16::from_le_bytes([b[0], b[1]]))
-}
-
 /// A name in UTF-16 that ends with a zero; nothing when it isn't one.
 fn text(d: &[u8], at: usize, max: usize) -> Option<String> {
-    let units: Vec<u16> = (0..max).map(|i| u16_at(d, at + 2 * i)).take_while(|&u| u != 0).collect();
+    let units: Vec<u16> = (0..max).map(|i| le16_or_0(d, at + 2 * i)).take_while(|&u| u != 0).collect();
     if units.is_empty() || units.len() == max {
         return None;
     }
@@ -45,7 +42,7 @@ pub fn looks(d: &[u8]) -> bool {
         && text(d, NAME.0, NAME.1).is_some()
         // The body and vitality meters and their tops, as decimals.
         && [0x35A4, 0x35A8, 0x35AC, 0x35B0].iter().all(|&at| f32::from_bits(u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])).is_finite())
-        && ITEMS.iter().all(|&(_, at, n)| (0..n).all(|i| u16_at(d, at + 8 * i) == 0xFFFF || u16_at(d, at + 8 * i) < 0x400))
+        && ITEMS.iter().all(|&(_, at, n)| (0..n).all(|i| le16_or_0(d, at + 8 * i) == 0xFFFF || le16_or_0(d, at + 8 * i) < 0x400))
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -64,8 +61,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (group, first, places) in ITEMS {
         for i in 0..places {
             let at = first + 8 * i;
-            let id = u16_at(d, at);
-            if id == 0xFFFF || u16_at(d, at + 2) == 0 {
+            let id = le16_or_0(d, at);
+            if id == 0xFFFF || le16_or_0(d, at + 2) == 0 {
                 continue;
             }
             let name = NAMES.iter().find(|n| n.0 == id).map_or_else(|| format!("Item {id}"), |n| n.1.to_string());
@@ -121,7 +118,7 @@ mod tests {
         doc.set("/Samurai/Money", 99_999.into()).unwrap();
         assert!(doc.set("/Samurai/Money", 100_000.into()).is_err());
         let out = doc.to_bytes().unwrap();
-        assert_eq!(u16_at(&out, 0xACEE + WEAPON + 22), 300);
+        assert_eq!(le16_or_0(&out, 0xACEE + WEAPON + 22), 300);
         assert_eq!(out[8..12], 99_999u32.to_le_bytes());
         d[NAME.0] = 0;
         assert!(!looks(&d));

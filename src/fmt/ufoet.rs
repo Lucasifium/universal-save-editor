@@ -10,6 +10,7 @@ use serde_json::{json, Map, Value};
 use std::collections::HashMap;
 use std::io::{Read, Write};
 use std::ops::Range;
+use super::bytes::size_at;
 
 pub const KIND: &str = "UFO: Extraterrestrials save";
 const GLOBE: &str = "globeSave.xsv";
@@ -64,10 +65,6 @@ fn unpack(d: &[u8]) -> Option<Vec<u8>> {
 fn pack(d: &[u8]) -> Result<Vec<u8>, String> {
     let mut z = ZlibEncoder::new(Vec::new(), Compression::best());
     z.write_all(d).and_then(|_| z.finish()).map_err(|e| e.to_string())
-}
-
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
 }
 
 impl Backend for Ufo {
@@ -180,12 +177,12 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 fn listed(d: &[u8]) -> Option<(Range<usize>, Vec<Entry>)> {
-    let start = u32_at(d, 6)?;
-    let list = start..start.checked_add(u32_at(d, 10)?).filter(|e| *e <= d.len())?;
+    let start = size_at(d, 6)?;
+    let list = start..start.checked_add(size_at(d, 10)?).filter(|e| *e <= d.len())?;
     let l = unpack(&d[list.clone()])?;
     let (mut files, mut at, mut next) = (vec![], 0, HEAD);
     while at < l.len() {
-        let (offset, packed, size) = (u32_at(&l, at)?, u32_at(&l, at + 4)?, u32_at(&l, at + 8)?);
+        let (offset, packed, size) = (size_at(&l, at)?, size_at(&l, at + 4)?, size_at(&l, at + 8)?);
         let len = u16::from_le_bytes(l.get(at + 12..at + 14)?.try_into().ok()?) as usize;
         let name = l.get(at + 14..at + 14 + len)?.to_vec();
         at += 14 + len;

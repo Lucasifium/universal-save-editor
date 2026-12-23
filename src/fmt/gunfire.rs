@@ -5,6 +5,7 @@
 //! point back at an earlier one by number, so an edited number that others point at keeps its
 //! place in that numbering and the others get the old number written out.
 
+use super::bytes::ReadBytes;
 use crate::apollo::crypt::{aes_cbc, Mode};
 use crate::tree::{child, insert_unique, int_in, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
@@ -86,15 +87,13 @@ struct Reader<'a> {
     text: usize,
 }
 
+impl<'a> ReadBytes<'a> for Reader<'a> {
+    fn place(&mut self) -> (&'a [u8], &mut usize) {
+        (self.d, &mut self.p)
+    }
+}
+
 impl Reader<'_> {
-    fn take(&mut self, n: usize) -> Option<&[u8]> {
-        let s = self.d.get(self.p..self.p.checked_add(n)?)?;
-        self.p += n;
-        Some(s)
-    }
-    fn i32(&mut self) -> Option<i32> {
-        Some(i32::from_le_bytes(self.take(4)?.try_into().ok()?))
-    }
     fn charge(&mut self, n: usize) -> Option<()> {
         self.text += n;
         (self.text <= MAX_TEXT).then_some(())

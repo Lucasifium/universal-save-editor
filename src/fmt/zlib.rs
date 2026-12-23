@@ -1,0 +1,67 @@
+//! Packing and unpacking whole zlib, gzip and raw deflate pieces of a save.
+
+use flate2::{read, write, Compression};
+use std::io::{Read, Write};
+
+fn up_to(from: impl Read, packed: usize, limit: usize) -> Option<Vec<u8>> {
+    let mut out = Vec::with_capacity(limit.min(packed.saturating_mul(4)));
+    from.take((limit as u64).saturating_add(1)).read_to_end(&mut out).ok()?;
+    (out.len() <= limit).then_some(out)
+}
+
+/// Unpacks zlib data that holds exactly `size` bytes.
+pub fn unzlib(z: &[u8], size: usize) -> Option<Vec<u8>> {
+    unzlib_up_to(z, size).filter(|out| out.len() == size)
+}
+
+/// Unpacks zlib data, unless it holds more than `limit` bytes.
+pub fn unzlib_up_to(z: &[u8], limit: usize) -> Option<Vec<u8>> {
+    up_to(read::ZlibDecoder::new(z), z.len(), limit)
+}
+
+/// Unpacks gzip data that holds exactly `size` bytes.
+pub fn ungzip(z: &[u8], size: usize) -> Option<Vec<u8>> {
+    ungzip_up_to(z, size).filter(|out| out.len() == size)
+}
+
+/// Unpacks gzip data, unless it holds more than `limit` bytes.
+pub fn ungzip_up_to(z: &[u8], limit: usize) -> Option<Vec<u8>> {
+    up_to(read::GzDecoder::new(z), z.len(), limit)
+}
+
+/// Packs at `level` 0 to 9. Zlib's own default is 6.
+pub fn zlib(d: &[u8], level: u32) -> Vec<u8> {
+    let mut z = write::ZlibEncoder::new(Vec::new(), Compression::new(level));
+    z.write_all(d).and_then(|()| z.finish()).expect("writing to memory")
+}
+
+pub fn gzip(d: &[u8], level: u32) -> Vec<u8> {
+    let mut z = write::GzEncoder::new(Vec::new(), Compression::new(level));
+    z.write_all(d).and_then(|()| z.finish()).expect("writing to memory")
+}
+
+pub fn deflate(d: &[u8], level: u32) -> Vec<u8> {
+    let mut z = write::DeflateEncoder::new(Vec::new(), Compression::new(level));
+    z.write_all(d).and_then(|()| z.finish()).expect("writing to memory")
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn unpacks_what_it_packs_within_the_limit() {
+        let d = [&b"gold and silver, "[..]; 40].concat();
+        for level in [1, 6, 9] {
+            let (z, g) = (zlib(&d, level), gzip(&d, level));
+            assert_eq!((unzlib(&z, d.len()).as_ref(), ungzip(&g, d.len()).as_ref()), (Some(&d), Some(&d)));
+            assert_eq!((unzlib(&z, d.len() - 1), unzlib(&z, d.len() + 1), ungzip(&g, d.len() + 1)), (None, None, None));
+            assert_eq!((unzlib_up_to(&z, d.len() + 1).as_ref(), unzlib_up_to(&z, d.len() - 1)), (Some(&d), None));
+            assert_eq!((ungzip_up_to(&g, usize::MAX).as_ref(), ungzip_up_to(&g, 3)), (Some(&d), None));
+            let mut plain = Vec::new();
+            read::DeflateDecoder::new(&deflate(&d, level)[..]).read_to_end(&mut plain).unwrap();
+            assert_eq!(plain, d);
+        }
+        assert_eq!((unzlib(&zlib(&d, 6)[..20], d.len()), unzlib(b"plain", 5)), (None, None));
+    }
+}

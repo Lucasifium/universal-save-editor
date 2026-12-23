@@ -9,6 +9,7 @@
 use aes::cipher::{block_padding::NoPadding, BlockDecryptMut, BlockEncryptMut, KeyIvInit};
 use base64::Engine;
 use std::sync::OnceLock;
+use super::bytes::le32;
 
 const SBOX: &str = "HC8DU6MBSdqmzeCKGacE1AYa2kkI4vaynuEiSc57fl6gCSpjr0nOcHs8I4D6F0fyYmJsWRDMKZy1RljHRBPnONWvJ4PU1aCe43Y7hQTZ1phgZtR4U+rKDo1WU0Ti772pmxAKoROT8EMLfDmKR9/TxQ40MaauWrjn5jFDwKoP4IISTNHfi6WscMU9G46TF015Ts5jxDMOFFfw2Blbm2Fx8iszfv0sC7YjILnUkRmUBKQwE4rx0AXsXqxK1NalF3/55fYAKdeTLV4s8YGjt2M5V8Izhy2oPwLMCGd0YNjw2mdAZIdVu3/yEMkDFLWAZsuR9h95WIi8lcIGX+kJMu2bhQ==";
 const HEADER_KEY1: &str = "NTEfzfhSTqJ5zFGSS1hI/g==";
@@ -223,10 +224,6 @@ fn nioh_encrypt(kind: Kind, plain: &mut [u8]) {
 
 const SEQ: [usize; 7] = [1, 2, 3, 0, 1, 2, 3];
 
-fn rd(t: &[u8], off: usize) -> u32 {
-    u32::from_le_bytes([t[off], t[off + 1], t[off + 2], t[off + 3]])
-}
-
 fn b(x: u32, n: u32) -> usize {
     ((x >> (8 * n)) & 0xFF) as usize
 }
@@ -234,26 +231,26 @@ fn b(x: u32, n: u32) -> usize {
 fn wl_decrypt(data: &mut [u8]) {
     let t = t();
     let (d0, d1) = (&t.d0[..], &t.d1[..]);
-    let u = |base: usize, k: usize| rd(d0, base + 4 * k);
-    let mut c: [u32; 4] = std::array::from_fn(|i| rd(&t.wl_iv, 4 * i));
+    let u = |base: usize, k: usize| le32(d0, base + 4 * k);
+    let mut c: [u32; 4] = std::array::from_fn(|i| le32(&t.wl_iv, 4 * i));
     for blk in data.chunks_exact_mut(16) {
-        let orig: [u32; 4] = std::array::from_fn(|i| rd(blk, 4 * i));
-        let mut a: [u32; 4] = std::array::from_fn(|i| orig[i] ^ rd(d1, 4 * i));
+        let orig: [u32; 4] = std::array::from_fn(|i| le32(blk, 4 * i));
+        let mut a: [u32; 4] = std::array::from_fn(|i| orig[i] ^ le32(d1, 4 * i));
         let mut bb = [0u32; 4];
         for i in 0..4 {
-            bb[i] = rd(d1, 4 * (4 + i)) ^ u(1, 2 * b(a[SEQ[i + 2]], 1)) ^ u(2, 2 * b(a[SEQ[i + 1]], 2)) ^ u(3, 2 * b(a[SEQ[i]], 3)) ^ u(4, 2 * b(a[SEQ[i + 3]], 0));
+            bb[i] = le32(d1, 4 * (4 + i)) ^ u(1, 2 * b(a[SEQ[i + 2]], 1)) ^ u(2, 2 * b(a[SEQ[i + 1]], 2)) ^ u(3, 2 * b(a[SEQ[i]], 3)) ^ u(4, 2 * b(a[SEQ[i + 3]], 0));
         }
         for i in 0..4 {
             for j in 0..4 {
-                a[j] = rd(d1, 32 + 4 * (i * 8 + SEQ[j + 3])) ^ u(1, 2 * b(bb[SEQ[j + 2]], 2)) ^ u(2, 2 * b(bb[SEQ[j + 1]], 1)) ^ u(3, 2 * b(bb[SEQ[j]], 0)) ^ u(4, 2 * b(bb[SEQ[j + 3]], 3));
+                a[j] = le32(d1, 32 + 4 * (i * 8 + SEQ[j + 3])) ^ u(1, 2 * b(bb[SEQ[j + 2]], 2)) ^ u(2, 2 * b(bb[SEQ[j + 1]], 1)) ^ u(3, 2 * b(bb[SEQ[j]], 0)) ^ u(4, 2 * b(bb[SEQ[j + 3]], 3));
             }
             for j in 0..4 {
-                bb[j] = rd(d1, 32 + 4 * (i * 8 + SEQ[j + 3] + 4)) ^ u(1, 2 * b(a[SEQ[j + 2]], 2)) ^ u(2, 2 * b(a[SEQ[j + 1]], 1)) ^ u(3, 2 * b(a[SEQ[j]], 0)) ^ u(4, 2 * b(a[SEQ[j + 3]], 3));
+                bb[j] = le32(d1, 32 + 4 * (i * 8 + SEQ[j + 3] + 4)) ^ u(1, 2 * b(a[SEQ[j + 2]], 2)) ^ u(2, 2 * b(a[SEQ[j + 1]], 1)) ^ u(3, 2 * b(a[SEQ[j]], 0)) ^ u(4, 2 * b(a[SEQ[j + 3]], 3));
             }
         }
         for i in 0..4 {
             let bytes = [d0[8 * b(bb[SEQ[i + 3]], 3)], d0[8 * b(bb[SEQ[i + 2]], 2)], d0[8 * b(bb[SEQ[i + 1]], 1)], d0[8 * b(bb[SEQ[i]], 0)]];
-            a[i] = u32::from_le_bytes(bytes) ^ rd(d1, 160 + 4 * i) ^ c[i];
+            a[i] = u32::from_le_bytes(bytes) ^ le32(d1, 160 + 4 * i) ^ c[i];
         }
         c = orig;
         for i in 0..4 {
@@ -265,25 +262,25 @@ fn wl_decrypt(data: &mut [u8]) {
 fn wl_encrypt(data: &mut [u8]) {
     let t = t();
     let (e0, e1) = (&t.e0[..], &t.e1[..]);
-    let u = |base: usize, k: usize| rd(e0, base + 4 * k);
-    let mut c: [u32; 4] = std::array::from_fn(|i| rd(&t.wl_iv, 4 * i));
+    let u = |base: usize, k: usize| le32(e0, base + 4 * k);
+    let mut c: [u32; 4] = std::array::from_fn(|i| le32(&t.wl_iv, 4 * i));
     for blk in data.chunks_exact_mut(16) {
-        let mut a: [u32; 4] = std::array::from_fn(|i| rd(blk, 4 * i) ^ c[i] ^ rd(e1, 4 * i));
+        let mut a: [u32; 4] = std::array::from_fn(|i| le32(blk, 4 * i) ^ c[i] ^ le32(e1, 4 * i));
         let mut bb = [0u32; 4];
         for i in 0..4 {
-            bb[i] = rd(e1, 4 * (4 + i)) ^ u(1, 2 * b(a[SEQ[i]], 1)) ^ u(2, 2 * b(a[SEQ[i + 1]], 2)) ^ u(3, 2 * b(a[SEQ[i + 2]], 3)) ^ u(4, 2 * b(a[SEQ[i + 3]], 0));
+            bb[i] = le32(e1, 4 * (4 + i)) ^ u(1, 2 * b(a[SEQ[i]], 1)) ^ u(2, 2 * b(a[SEQ[i + 1]], 2)) ^ u(3, 2 * b(a[SEQ[i + 2]], 3)) ^ u(4, 2 * b(a[SEQ[i + 3]], 0));
         }
         for i in 0..4 {
             for j in 0..4 {
-                a[j] = rd(e1, 32 + 4 * (i * 8 + SEQ[j])) ^ u(1, 2 * b(bb[SEQ[j + 1]], 2)) ^ u(2, 2 * b(bb[SEQ[j + 2]], 1)) ^ u(3, 2 * b(bb[SEQ[j + 3]], 0)) ^ u(4, 2 * b(bb[SEQ[j]], 3));
+                a[j] = le32(e1, 32 + 4 * (i * 8 + SEQ[j])) ^ u(1, 2 * b(bb[SEQ[j + 1]], 2)) ^ u(2, 2 * b(bb[SEQ[j + 2]], 1)) ^ u(3, 2 * b(bb[SEQ[j + 3]], 0)) ^ u(4, 2 * b(bb[SEQ[j]], 3));
             }
             for j in 0..4 {
-                bb[j] = rd(e1, 32 + 4 * (i * 8 + SEQ[j + 3] + 4)) ^ u(1, 2 * b(a[SEQ[j + 3]], 2)) ^ u(2, 2 * b(a[SEQ[j]], 1)) ^ u(3, 2 * b(a[SEQ[j + 1]], 0)) ^ u(4, 2 * b(a[SEQ[j + 2]], 3));
+                bb[j] = le32(e1, 32 + 4 * (i * 8 + SEQ[j + 3] + 4)) ^ u(1, 2 * b(a[SEQ[j + 3]], 2)) ^ u(2, 2 * b(a[SEQ[j]], 1)) ^ u(3, 2 * b(a[SEQ[j + 1]], 0)) ^ u(4, 2 * b(a[SEQ[j + 2]], 3));
             }
         }
         for i in 0..4 {
             let bytes = [e0[1 + 8 * b(bb[SEQ[i + 3]], 3)], e0[1 + 8 * b(bb[SEQ[i]], 2)], e0[1 + 8 * b(bb[SEQ[i + 1]], 1)], e0[1 + 8 * b(bb[SEQ[i + 2]], 0)]];
-            c[i] = u32::from_le_bytes(bytes) ^ rd(e1, 160 + 4 * i);
+            c[i] = u32::from_le_bytes(bytes) ^ le32(e1, 160 + 4 * i);
             blk[4 * i..4 * i + 4].copy_from_slice(&c[i].to_le_bytes());
         }
     }

@@ -6,6 +6,7 @@
 //! unique, set, runeword, magic and rare name tables and the stat texts, indexed the way the
 //! save refers to them (rows of each table, "Expansion" separator rows skipped).
 
+use super::d2s::CLASSES;
 use ::d2s::{BodyLocation, ExternalData, Item, ItemCode, ItemFlags, ItemMode, ItemQuality, ItemTypeInfo, QualityData, Stat, StatId, StatInfo, StorePage, TxtData};
 use std::collections::HashMap;
 use std::sync::OnceLock;
@@ -233,7 +234,6 @@ pub fn slot(it: &Item) -> Option<&'static str> {
     })
 }
 
-const CLASSES: [&str; 8] = ["Amazon", "Sorceress", "Necromancer", "Paladin", "Barbarian", "Druid", "Assassin", "Warlock"];
 
 /// Skill tab names by class, in the order the game numbers them (class × 8 + tab).
 const TABS: [[&str; 3]; 7] = [

@@ -4,8 +4,6 @@
 //! first: its title (1), the runner (3), the scene (4) and the nuyen (9). In the runner, field 4
 //! holds the points put into attributes (1), without the 1 everyone starts with or what the
 //! metatype and cyberware add. The game leaves out numbers that are 0.
-//!
-//! Found by comparing public saves with the table of totals the game keeps in each point.
 
 use crate::tree::{int_in, Backend, TreeDoc};
 use serde_json::{Map, Value};

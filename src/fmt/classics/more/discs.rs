@@ -10,7 +10,7 @@ pub const SONIC: &str = "Sonic Adventure 2 save";
 pub fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
     let one = |yes: bool, at: usize| if yes { vec![("Value".to_string(), at)] } else { vec![] };
     match key {
-        "sol" => one(d.len() >= 0xD00 && d.starts_with(b"CODASAVE_00000b") && u32_at(d, 0x14) != 0 && SOLATOROBO_SUMS.iter().all(|&(at, from, to)| d[at] == xor(d, from, to)), 0),
+        "sol" => one(d.len() >= 0xD00 && d.starts_with(b"CODASAVE_00000b") && le32_or_0(d, 0x14) != 0 && SOLATOROBO_SUMS.iter().all(|&(at, from, to)| d[at] == xor(d, from, to)), 0),
         "mura" => {
             let good = d.len() == 0x91C0 && d.starts_with(b"NPSD") && has(d, 8, &muramasa_sum(d));
             (0..5).filter(|s| good && big(d, s * MURAMASA_SLOT + 0x30) != 0).map(|s| (format!("Slot {}", s + 1), s * MURAMASA_SLOT)).collect()
@@ -20,7 +20,7 @@ pub fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
             match d.len() {
                 0x6040 if gamecube(d, b"SONIC2B__S") => one(big(d, 0x2880) == sum(0x2884), 0),
                 // The PC game has the same file without the memory card's 64 bytes, low byte first.
-                0x6000 => one(sum(0x2884 - PC) != 0 && u32_at(d, 0x2880 - PC) == sum(0x2884 - PC), 0usize.wrapping_sub(PC)),
+                0x6000 => one(sum(0x2884 - PC) != 0 && le32_or_0(d, 0x2880 - PC) == sum(0x2884 - PC), 0usize.wrapping_sub(PC)),
                 _ => vec![],
             }
         }
@@ -105,7 +105,7 @@ pub fn value(b: &mut Builder, r: &Row, path: &[&str], at: usize, d: &[u8]) -> bo
         // The list of saves shows the level and the rings from copies.
         "copy30" | "copy40" => {
             let (kind, back) = if r.kind == "copy30" { (Kind::U8, 30) } else { (Kind::U32, 40) };
-            let now = if kind == Kind::U8 { i64::from(raw) } else { i64::from(u32_at(d, at)) };
+            let now = if kind == Kind::U8 { i64::from(raw) } else { i64::from(le32_or_0(d, at)) };
             b.ranged(path, at, kind, r.lo.min(now), r.hi.max(now));
             b.mirror(path, at - back);
             b.mirror(path, at - back - 0x30);
@@ -189,7 +189,7 @@ pub fn change(d: &mut [u8], kind: &str, at: usize, id: Option<usize>, value: &st
     Some(match kind {
         "part" => number().map(|n| {
             // How many parts there are in all is kept in front of them.
-            let all = (u16_at(d, 0x80).saturating_add(n as u16)).saturating_sub(u16::from(d[at]));
+            let all = (le16_or_0(d, 0x80).saturating_add(n as u16)).saturating_sub(u16::from(d[at]));
             put(d, 0x80, &all.to_le_bytes());
             d[at] = n as u8;
         }),
@@ -343,13 +343,13 @@ fn xor(d: &[u8], from: usize, to: usize) -> u8 {
 }
 
 fn big(d: &[u8], at: usize) -> u32 {
-    u32_at(d, at).swap_bytes()
+    le32_or_0(d, at).swap_bytes()
 }
 
 fn muramasa_sum(d: &[u8]) -> [u8; 4] {
     let mut zeroed = d.to_vec();
     put(&mut zeroed, 8, &[0; 4]);
-    crate::fmt::borderlands::crc32(&zeroed).to_be_bytes()
+    crate::fmt::crc32(&zeroed).to_be_bytes()
 }
 
 /// The experience each level of Muramasa starts at.

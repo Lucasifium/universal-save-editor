@@ -8,8 +8,8 @@
 //!   facilities, and the days each still takes to build.
 //!
 //! The funds position is the one documented by Jeff Lawson's X-COM II save editor (3-clause
-//! BSD) and the UFOpaedia wiki; the soldier and base records are the UFOpaedia's. All were
-//! checked on a Terror from the Deep save; see THIRD_PARTY_NOTICES.md.
+//! BSD) and the UFOpaedia wiki; the soldier and base records are the UFOpaedia's. See
+//! THIRD_PARTY_NOTICES.md.
 
 use super::fields::{read, Builder, Checksum, Choices, Kind};
 use crate::tree::TreeDoc;

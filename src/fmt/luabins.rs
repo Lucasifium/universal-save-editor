@@ -6,25 +6,13 @@
 //! booleans, `-` nil). The container layer lives in `formats.rs`; this module
 //! handles the checksum/framing and edits luabins values in place.
 
+use super::adler32;
 use super::hades_unlocks::{self as unlocks, Edits, Unlock};
 use crate::tree::{child, insert_unique, num, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 
 // ------------------------------------------------------------------ container
-
-pub fn adler32(d: &[u8]) -> u32 {
-    let (mut a, mut b) = (1u32, 0u32);
-    for chunk in d.chunks(5552) {
-        for &x in chunk {
-            a += x as u32;
-            b += a;
-        }
-        a %= 65521;
-        b %= 65521;
-    }
-    (b << 16) | a
-}
 
 /// Split a save into (header before the state length, decompressed state).
 pub fn open(d: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {

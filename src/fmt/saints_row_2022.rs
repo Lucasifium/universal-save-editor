@@ -5,6 +5,7 @@
 //! number and its type in the last byte. There is no checksum. `SR_PROFILE.sf_pc` has the same
 //! layout but nothing about the player.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::spans::u32_at;
 use crate::tree::TreeDoc;
@@ -26,19 +27,15 @@ pub fn looks(d: &[u8]) -> bool {
     d.starts_with(b"evas\x01\0\0\0")
 }
 
-fn number(d: &[u8], at: usize) -> Option<usize> {
-    u32_at(d, at).map(|n| n as usize)
-}
-
 /// Where the records of the section with this id are.
 fn section(d: &[u8], id: u32) -> Option<Range<usize>> {
     let mut at = HEAD;
     loop {
         let now = u32_at(d, at)?;
-        let next = (at + 8).checked_add(number(d, at + 4)?)?;
+        let next = (at + 8).checked_add(size_at(d, at + 4)?)?;
         if now == id {
             let from = at + 24;
-            let end = (at + 20).checked_add(number(d, at + 16)?)?;
+            let end = (at + 20).checked_add(size_at(d, at + 16)?)?;
             return (from <= end && end <= next && end <= d.len()).then_some(from..end);
         }
         if now == 0 {
@@ -55,10 +52,10 @@ struct Record<'a> {
 }
 
 fn record(d: &[u8], at: usize, end: usize) -> Option<(Record<'_>, usize)> {
-    let next = at.checked_add(number(d, at)?).filter(|next| *next <= end)?;
+    let next = at.checked_add(size_at(d, at)?).filter(|next| *next <= end)?;
     (u32_at(d, at + 4)? & 0xFF00_0FFF == 0x0100_0000).then_some(())?;
     let text = at + 28;
-    let after = text.checked_add(number(d, at + 24)?).filter(|after| *after <= next)?;
+    let after = text.checked_add(size_at(d, at + 24)?).filter(|after| *after <= next)?;
     let name = std::str::from_utf8(d[text..after].strip_suffix(b"\0").unwrap_or_default()).ok()?;
     // The fields end with the record, and what does not fill eight bytes is left out in front.
     let first = after + (next - after) % 8;
@@ -103,7 +100,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Player", "Experience"], left, Kind::U32, 0, MOST_XP);
         } else if let Some(name) = perk(r.name) {
             // The next field says that the perk is in one of the five places.
-            let used = r.fields.get(3).is_some_and(|f| number(d, f.0) != Some(0));
+            let used = r.fields.get(3).is_some_and(|f| size_at(d, f.0) != Some(0));
             perks.push((name, left, used));
         } else if let Some(name) = r.name.strip_prefix("ws_") {
             skins.push((words(name), left, false));
@@ -113,7 +110,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         rows.sort();
         rows.dedup_by(|a, b| a.0 == b.0);
         for (name, at, used) in rows {
-            let count = number(d, at).unwrap_or(0);
+            let count = size_at(d, at).unwrap_or(0);
             if used || count > 1 {
                 b.info(&[group, &name, "Unlocked"], count > 0);
             } else {

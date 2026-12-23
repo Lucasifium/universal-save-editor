@@ -7,7 +7,7 @@ subtitle = '''<number>.msav or sector-<planet>-<number>.msav in %APPDATA%\Mindus
 tiles = [["Copper", "/Core/Copper"], ["Lead", "/Core/Lead"], ["Titanium", "/Core/Titanium"], ["Silicon", "/Core/Silicon"]]
 
 [[sections]]
-title = "Save"
+title = "Saved game"
 rows = [
     ["Map", "/Save/Map"],
     ["Wave", "/Save/Wave"],

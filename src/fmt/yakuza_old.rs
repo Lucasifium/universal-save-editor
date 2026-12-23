@@ -4,10 +4,10 @@
 //! "clear data" copies differ from the `.sav` only in values, never in a hash).
 //!
 //! The values were placed with the game's own memory map: the in-memory addresses of the
-//! player's money, experience and the rest keep the same distance from each other in the
-//! save, so one known value pins every other. Checked on a public save of each game whose
-//! values were all set to their maximum, which also confirmed the other offsets.
+//! player's money, experience and the rest keep the same distance from each other in the save,
+//! so one known value pins every other.
 
+use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -19,10 +19,6 @@ const Y3_LEN: usize = 103_104;
 const Y4_LEN: usize = 121_456;
 const Y5_LEN: usize = 179_392;
 
-fn u32at(d: &[u8], at: usize) -> u32 {
-    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
-}
-
 #[derive(PartialEq)]
 enum Which {
     Y3,
@@ -31,10 +27,10 @@ enum Which {
 }
 
 fn which(d: &[u8]) -> Option<Which> {
-    if d.len() < 64 || u32at(d, 4) != 1 || u32at(d, 12) != 0 {
+    if d.len() < 64 || le32(d, 4) != 1 || le32(d, 12) != 0 {
         return None;
     }
-    match (d.len(), u32at(d, 0)) {
+    match (d.len(), le32(d, 0)) {
         (Y3_LEN, 1) => Some(Which::Y3),
         (Y4_LEN, 3) => Some(Which::Y4),
         (Y5_LEN, 1) => Some(Which::Y5),
@@ -135,8 +131,8 @@ mod tests {
         assert_eq!(doc.view.pointer("/Kiryu/Money").unwrap(), 1234);
         doc.set("/Kiryu/Money", serde_json::Value::from(999_999_999u64)).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(u32at(&out, Y3_MONEY), 999_999_999);
-        assert_eq!(u32at(&out, Y3_EXP), 800);
+        assert_eq!(le32(&out, Y3_MONEY), 999_999_999);
+        assert_eq!(le32(&out, Y3_EXP), 800);
         assert_eq!(out.len(), d.len());
     }
 

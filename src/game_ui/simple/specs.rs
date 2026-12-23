@@ -1,5 +1,5 @@
 //! One `Spec` per game. Names and ids come from public editors (credited in
-//! THIRD_PARTY_NOTICES.md); values are only listed once they read correctly on a real save.
+//! THIRD_PARTY_NOTICES.md).
 
 use super::hardpc_specs::*;
 use super::ps_specs::*;

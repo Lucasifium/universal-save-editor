@@ -233,11 +233,11 @@ fn extra(r: &mut R) -> Result<(), String> {
 /// plus small stacks that carry extra data (who owned them, and so on); what the Pip-Boy
 /// shows is their sum.
 ///
-/// Fallout 4's item list differs from Skyrim's and is only partly worked out (from public
-/// saves): an item is its reference id, a 32-bit stack count, then per stack an extra-data
-/// list, the 32-bit count and two zero bytes. Only the extra data seen on cap stacks is
-/// known, so the caps entry is found by its id and must read cleanly to its end, and be
-/// the only such place; otherwise nothing is offered.
+/// Fallout 4's item list differs from Skyrim's and is only partly known: an item is its
+/// reference id, a 32-bit stack count, then per stack an extra-data list, the 32-bit count and
+/// two zero bytes. Only the extra data seen on cap stacks is known, so the caps entry is found
+/// by its id and must read cleanly to its end, and be the only such place; otherwise nothing is
+/// offered.
 pub fn fallout4_caps(d: &[u8]) -> Option<Vec<(usize, i32, bool)>> {
     let mut found = None;
     let mut at = 0;
@@ -304,12 +304,12 @@ pub struct Stack4 {
     pub plain: bool,
 }
 
-/// Fallout 4's whole item list, worked out from public saves. The list is a 32-bit item
-/// count, then per item its reference id and a 32-bit stack count, and per stack a counted
-/// run of extra data, the 32-bit count and two bytes. Right after the list comes the
-/// character's animation graph, so the list must end exactly where that block starts, and
-/// only one place in the form may read that way; otherwise nothing is offered.
-/// Also returns where the list is: from its item count to the end of its last stack.
+/// Fallout 4's whole item list. The list is a 32-bit item count, then per item its reference id
+/// and a 32-bit stack count, and per stack a counted run of extra data, the 32-bit count and
+/// two bytes. Right after the list comes the character's animation graph, so the list must end
+/// exactly where that block starts, and only one place in the form may read that way; otherwise
+/// nothing is offered. Also returns where the list is: from its item count to the end of its
+/// last stack.
 pub fn fallout4_items(d: &[u8]) -> Option<(Vec<Stack4>, std::ops::Range<usize>)> {
     const GRAPH: &[u8] = b"\x13\x00BShkbAnimationGraph";
     let mark = crate::fmt::find_bytes(d, GRAPH)?;
@@ -382,8 +382,8 @@ pub fn new_stack4(item: [u8; 3], count: i32, junk: bool) -> Vec<u8> {
     out
 }
 
-/// One entry of a stack's extra data: a type byte and its payload. Only the kinds seen in
-/// public saves are known; any other ends the read.
+/// One entry of a stack's extra data: a type byte and its payload. Any kind not listed here
+/// ends the read.
 fn extra4(r: &mut R) -> Option<()> {
     let size = match r.u8().ok()? {
         0x49 => 1,
@@ -479,12 +479,12 @@ pub struct Perk4 {
     pub rank_at: usize,
 }
 
-/// Fallout 4's perk list in the player's form, worked out from public saves: a counted run
-/// of (reference id, one rank byte), followed at once by a counted run of reference ids that
-/// names only perks of the first run. `known` says whether a reference id is a perk the
-/// caller knows; at least half the first run must be known ones. The one place in the form
-/// that reads this way is the list; none or more than one means nothing is offered.
-/// Also returns where the two runs are: from the first count to the end of the second run.
+/// Fallout 4's perk list in the player's form: a counted run of (reference id, one rank byte),
+/// followed at once by a counted run of reference ids that names only perks of the first run.
+/// `known` says whether a reference id is a perk the caller knows; at least half the first run
+/// must be known ones. The one place in the form that reads this way is the list; none or more
+/// than one means nothing is offered. Also returns where the two runs are: from the first count
+/// to the end of the second run.
 pub fn fallout4_perks(d: &[u8], known: impl Fn([u8; 3]) -> bool) -> Option<(Vec<Perk4>, std::ops::Range<usize>)> {
     let mut found = None;
     for at in 0..d.len() {
@@ -619,10 +619,9 @@ fn value_index(b: &[u8]) -> Option<u8> {
     b[1..4].iter().all(|&x| x == pad).then_some(b[0])
 }
 
-/// Skyrim's actor values list in the player's form, worked out from public saves: a
-/// counted run of (actor value index, 32-bit float), where the indices rise. It is the one
-/// such run holding the 18 skills (indices 6 to 23); none or more than one means nothing is
-/// offered.
+/// Skyrim's actor values list in the player's form: a counted run of (actor value index, 32-bit
+/// float), where the indices rise. It is the one such run holding the 18 skills (indices 6 to
+/// 23); none or more than one means nothing is offered.
 pub fn skyrim_values(d: &[u8]) -> Option<Values> {
     let mut found = None;
     for at in 0..d.len() {

@@ -2,6 +2,7 @@
 //! after the checksum, the title, a thumbnail, then the size of the zlib stream that runs to the
 //! end of the file. The hero's record is in the unpacked part.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::io::{Read, Write};
@@ -13,22 +14,18 @@ const STATS: usize = 39;
 /// The order the game numbers them in, from 1.
 const ATTRIBUTES: [&str; 5] = ["Vitality", "Spirit", "Strength", "Dexterity", "Intelligence"];
 
-fn word(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// Bernstein's hash, with the bytes taken as signed.
 fn checksum(d: &[u8]) -> u32 {
     d.iter().fold(0u32, |h, b| h.wrapping_mul(33).wrapping_add(*b as i8 as u32))
 }
 
 fn header(d: &[u8]) -> bool {
-    word(d, 0) == d.len().checked_sub(4) && word(d, 8) == d.len().checked_sub(12) && word(d, 16).is_some_and(|n| (1..256).contains(&n))
+    size_at(d, 0) == d.len().checked_sub(4) && size_at(d, 8) == d.len().checked_sub(12) && size_at(d, 16).is_some_and(|n| (1..256).contains(&n))
 }
 
 /// Where the zlib stream starts, right after its size.
 fn stream(d: &[u8]) -> Option<usize> {
-    (20..d.len().saturating_sub(5)).find(|p| word(d, *p) == Some(d.len() - p - 4) && d[p + 4] == 0x78).map(|p| p + 4)
+    (20..d.len().saturating_sub(5)).find(|p| size_at(d, *p) == Some(d.len() - p - 4) && d[p + 4] == 0x78).map(|p| p + 4)
 }
 
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
@@ -68,15 +65,15 @@ fn hero(d: &[u8]) -> Option<Hero> {
     // The skills follow the hero's name: 0, 70, their count, then 20 bytes each.
     let skills = loop {
         at = find(d, at, (start + 0x2000).saturating_sub(at), &[0, 0, 0, 0, 70, 0, 0, 0])?;
-        let n = word(d, at + 8)?;
-        if (20..=200).contains(&n) && (0..n).all(|i| word(d, at + 12 + 20 * i).is_some_and(|id| id < 1000) && word(d, at + 24 + 20 * i).is_some_and(|most| (1..=100).contains(&most))) {
+        let n = size_at(d, at + 8)?;
+        if (20..=200).contains(&n) && (0..n).all(|i| size_at(d, at + 12 + 20 * i).is_some_and(|id| id < 1000) && size_at(d, at + 24 + 20 * i).is_some_and(|most| (1..=100).contains(&most))) {
             break at + 12 + 20 * n;
         }
         at += 1;
     };
-    let points = skills + 8 + word(d, skills + 4).filter(|n| *n < 10_000)? * 4;
+    let points = skills + 8 + size_at(d, skills + 4).filter(|n| *n < 10_000)? * 4;
     let stats = find(d, points, 0x2000, &[PLAYER, &(STATS as u32).to_le_bytes()].concat())? + PLAYER.len() + 4;
-    ((0..STATS).all(|i| word(d, stats + 16 * i) == Some(i)) && word(d, stats + 16 * STATS)? <= 200).then_some(Hero { points, stats })
+    ((0..STATS).all(|i| size_at(d, stats + 16 * i) == Some(i)) && size_at(d, stats + 16 * STATS)? <= 200).then_some(Hero { points, stats })
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -88,7 +85,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let h = hero(&body).ok_or("the hero was not found in this save")?;
     let mut b = Builder::new(&body);
     b.inside(d, pack);
-    if let Some(level) = word(&body, h.stats + 16 * STATS) {
+    if let Some(level) = size_at(&body, h.stats + 16 * STATS) {
         b.info(&["Hero", "Level"], level as u64);
     }
     for (name, at, most) in [
@@ -159,7 +156,7 @@ mod tests {
             assert!(doc.set("/Attributes/Spirit", 101.into()).is_err());
             let out = doc.to_bytes().unwrap();
             assert!(looks(&out));
-            assert_eq!(word(&out, 4), Some(checksum(&out[12..]) as usize));
+            assert_eq!(size_at(&out, 4), Some(checksum(&out[12..]) as usize));
             assert_eq!(parse(&out).unwrap().view, doc.view);
         }
     }

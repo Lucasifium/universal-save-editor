@@ -6,6 +6,7 @@
 //! the file ending in `player.utc`: BioWare GFF, version 3.3. There is no checksum, so numbers
 //! are changed in place.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum};
 use super::gff::{Field, Gff};
 use crate::tree::{unique_key, TreeDoc};
@@ -22,22 +23,18 @@ const FOOD_STACK: i64 = 10;
 /// Items the story hands out.
 const QUEST: i64 = 40;
 
-fn u32_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize)
-}
-
 /// Where the player's file is: (start, end).
 fn player(d: &[u8]) -> Option<(usize, usize)> {
     if !d.starts_with(b"RGMH") || d.len() < 64 {
         return None;
     }
-    let (mut at, count) = (u32_at(d, d.len() - 8)?, u32_at(d, d.len() - 4)?);
+    let (mut at, count) = (size_at(d, d.len() - 8)?, size_at(d, d.len() - 4)?);
     let mut found = None;
     for _ in 0..count.min(100_000) {
-        let len = u32_at(d, at)?;
+        let len = size_at(d, at)?;
         let name = d.get(at + 4..(at + 4).checked_add(len)?)?;
         at += 4 + len;
-        let (size, start) = (u32_at(d, at)?, u32_at(d, at + 4)?);
+        let (size, start) = (size_at(d, at)?, size_at(d, at + 4)?);
         at += 8;
         if name.to_ascii_lowercase().ends_with(b"player.utc") {
             let end = start.checked_add(size).filter(|e| *e <= d.len())?;

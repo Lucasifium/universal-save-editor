@@ -8,12 +8,11 @@
 //! `id` 2 the worn equipment; `woIds` lists the item ids in it and `size` is its slot count),
 //! the stats, messages, story events, the game settings and more.
 //!
-//! The record layout is described by the community (savegame notes by Diego Martín and the
-//! game wiki); the fields used here were checked on a real late-game save. Every item takes
-//! one slot, so a material "count" is how many objects with that `gId` sit in the backpack:
-//! raising it writes new objects and lists their ids in the backpack, lowering it removes
-//! the last ones. Everything else is rewritten in place and the rest of the file stays byte
-//! for byte.
+//! The record layout is described by the community (savegame notes by Diego Martín and the game
+//! wiki). Every item takes one slot, so a material "count" is how many objects with that `gId`
+//! sit in the backpack: raising it writes new objects and lists their ids in the backpack,
+//! lowering it removes the last ones. Everything else is rewritten in place and the rest of the
+//! file stays byte for byte.
 
 use crate::i18n::tx;
 use crate::tree::{child, text_to_value, value_to_text, Backend, Patches, TreeDoc};

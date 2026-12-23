@@ -1,9 +1,10 @@
 //! Warriors Orochi 3 Ultimate Definitive Edition (`SAVEDATA.BIN`, exactly 0x2119CA bytes): a
 //! plain little-endian save with no cipher and no checksum. The first four bytes are the
 //! revision (`F1 18 03 14`); the officer and weapon records each start with the same vtable
-//! fragment (its low byte differs between game builds), which is how the layout is recognised. Field offsets follow the Universal Koei
-//! Tecmo Save Editor by Sanrenan (MIT), checked on a public save.
+//! fragment (its low byte differs between game builds), which is how the layout is recognised.
+//! Field offsets follow the Universal Koei Tecmo Save Editor by Sanrenan (MIT).
 
+use super::bytes::le16;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -28,10 +29,6 @@ pub fn looks(d: &[u8]) -> bool {
     om[1] == 0x6D && wm[1] == 0x62 && om[2..] == wm[2..] && (0..150).all(|i| d[OFFICERS - 10 + i * STRIDE..OFFICERS - 6 + i * STRIDE] == *om) && (0..145 * 16).step_by(97).all(|i| d[WEAPONS - 4 + i * WSTRIDE..WEAPONS + i * WSTRIDE] == *wm)
 }
 
-fn w16(d: &[u8], at: usize) -> u16 {
-    u16::from_le_bytes([d[at], d[at + 1]])
-}
-
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not a Warriors Orochi 3 Ultimate save".into());
@@ -41,7 +38,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Resources", "Gems"], 0x137C, Kind::U32, 0, 9_999_999);
     for i in 0..145usize {
         let at = OFFICERS + i * STRIDE;
-        if w16(d, at) == 0 {
+        if le16(d, at) == 0 {
             continue;
         }
         let n = format!("Officer {:03}", i + 1);

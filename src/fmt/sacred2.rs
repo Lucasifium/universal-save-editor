@@ -1,10 +1,12 @@
 //! Sacred 2 heroes (`heroNN.sacred2save`): a 132-byte header that ends with the unpacked size, then
 //! one zlib stream. The hero's own record in it keeps level, points, attributes and skills.
 
+use super::bytes::size16_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::uprops::u32_at;
 use crate::tree::TreeDoc;
-use std::io::{Read, Write};
+use std::io::Write;
+use super::zlib::unzlib;
 
 pub const KIND: &str = "Sacred 2 save";
 const MAGIC: &[u8] = b"EEX\0";
@@ -45,9 +47,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     let size = u32_at(d, HEADER - 4).filter(|&n| n <= MOST_UNPACKED)?;
-    let mut out = vec![];
-    flate2::read::ZlibDecoder::new(d.get(HEADER..)?).take(size as u64 + 1).read_to_end(&mut out).ok()?;
-    (out.len() == size).then_some(out)
+    unzlib(d.get(HEADER..)?, size)
 }
 
 fn pack(outer: &[u8], inner: &[u8]) -> Vec<u8> {
@@ -61,15 +61,11 @@ fn pack(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 fn hero(d: &[u8]) -> Option<(usize, usize)> {
     memchr::memmem::find_iter(d, b"\xff\xff\xaa\x07").map(|at| at + 2).find_map(|at| {
         let fixed = d.get(at + 24) == Some(&6) && d.get(at + 37) == Some(&4) && d.get(at + 46) == Some(&0xac) && d.get(at + 55..at + 61)? == b"\0\0\x80\x3f\xad\xae";
-        let skills = u16_at(d, at + 61)?;
+        let skills = size16_at(d, at + 61)?;
         let end = at + 63 + 5 * skills;
-        let level = u16_at(d, at + 2)? as i64;
+        let level = size16_at(d, at + 2)? as i64;
         (fixed && skills <= 10 && (1..=MOST_LEVEL).contains(&level) && d.get(end) == Some(&0xea) && end + 335 <= d.len()).then_some((at, skills))
     })
-}
-
-fn u16_at(d: &[u8], at: usize) -> Option<usize> {
-    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?).into())
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -79,7 +75,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.inside(d, pack);
     let class = u32_at(&inner, at + 16).and_then(|n| CLASSES.iter().find(|c| c.0 == n));
     b.info(&["Hero", "Class"], class.map_or("-", |c| c.1));
-    let level = u16_at(&inner, at + 2).unwrap_or(1);
+    let level = size16_at(&inner, at + 2).unwrap_or(1);
     b.info(&["Hero", "Level"], level as u64);
     b.ranged(&["Hero", "Gold"], at + 63 + 5 * skills + 331, Kind::U32, 0, i64::from(i32::MAX));
     b.ranged(&["Hero", "Skill points"], at + 6, Kind::U16, 0, MOST_SKILL_POINTS);

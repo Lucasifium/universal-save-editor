@@ -14,8 +14,9 @@ use super::oni_map::{self, OniMap, Poi, World};
 use crate::tree::{esc, unique_key, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
 use std::sync::Arc;
+use super::zlib::zlib;
 
 #[derive(Clone, Debug)]
 struct TypeInfo {
@@ -499,9 +500,7 @@ impl Backend for OniBackend {
         }
         let mut out = self.prefix.as_ref().clone();
         if self.compressed {
-            let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-            e.write_all(&body).map_err(|e| e.to_string())?;
-            out.extend(e.finish().map_err(|e| e.to_string())?);
+            out.extend(zlib(&body, 6));
         } else {
             out.extend(body);
         }

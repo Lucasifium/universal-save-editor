@@ -1,5 +1,6 @@
 //! Testing aid: the window saving a picture of itself.
 
+use crate::fmt::zlib::zlib;
 use super::*;
 
 /// Testing aid: the tab the next picture is of.
@@ -54,7 +55,7 @@ pub(super) fn self_shot(ctx: &egui::Context, loading: bool) {
 /// A plain RGBA PNG.
 #[cfg(not(target_os = "android"))]
 pub(super) fn png(img: &egui::ColorImage) -> Vec<u8> {
-    use std::io::Write;
+    
     fn chunk(out: &mut Vec<u8>, kind: &[u8; 4], data: &[u8]) {
         out.extend((data.len() as u32).to_be_bytes());
         let mut crc = flate2::Crc::new();
@@ -72,9 +73,7 @@ pub(super) fn png(img: &egui::ColorImage) -> Vec<u8> {
             raw.extend(p.to_srgba_unmultiplied());
         }
     }
-    let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::fast());
-    let _ = z.write_all(&raw);
-    let idat = z.finish().unwrap_or_default();
+    let idat = zlib(&raw, 1);
     let mut out = b"\x89PNG\r\n\x1a\n".to_vec();
     let mut ihdr = Vec::new();
     ihdr.extend((w as u32).to_be_bytes());

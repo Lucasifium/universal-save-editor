@@ -2,7 +2,7 @@
 //! LeafGreen: trainer card, badges, party, PC boxes and bag.
 
 use crate::i18n::{tr, trf};
-use super::{cell_grid, columns, fact, hero, meter, panel, quick_button, select, selection, tabs, Cell, GameCtx};
+use super::{cell_grid, columns, fact, hero, join, keys, meter, panel, quick_button, select, selection, tabs, Cell, GameCtx};
 use crate::widgets::ListBox;
 use crate::json_view::pointer_escape;
 use eframe::egui::{self, Color32, RichText, Ui};
@@ -10,17 +10,6 @@ use serde_json::Value;
 
 const ACCENT: Color32 = Color32::from_rgb(220, 70, 70);
 const NONE: &str = "(none)";
-
-fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
-    match cx.get(p) {
-        Some(Value::Object(m)) => m.keys().cloned().collect(),
-        _ => vec![],
-    }
-}
-
-fn join(base: &str, key: &str) -> String {
-    format!("{base}/{}", pointer_escape(key))
-}
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let name = cx.text("/Trainer/Name").unwrap_or_else(|| "Trainer".into());

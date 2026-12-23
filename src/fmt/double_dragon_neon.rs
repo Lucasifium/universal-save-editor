@@ -1,6 +1,5 @@
 //! Double Dragon Neon saves (`save0.sav`): the game's name in a 128-byte field, then a list of
-//! shop prices, unlock flags and the money at fixed places. No checksum. The layout was
-//! worked out from public saves.
+//! shop prices, unlock flags and the money at fixed places. No checksum.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

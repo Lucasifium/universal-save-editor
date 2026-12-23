@@ -11,7 +11,7 @@
 //! be rewritten on its own even when its new encoding is longer or shorter: each edited
 //! scalar is re-encoded in place and every other byte is kept.
 //!
-//! Format facts from blixt/py-starbound (MIT), checked against real characters.
+//! Format facts from blixt/py-starbound (MIT).
 
 use crate::tree::{child, int_in, num, unique_key, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};

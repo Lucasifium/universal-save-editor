@@ -6,6 +6,7 @@
 //! is new.
 
 use serde_json::{json, Value};
+use super::bytes::u32_at;
 
 const KEY: [u8; 32] = [
     0xea, 0xd5, 0xba, 0xd5, 0xee, 0xd5, 0xab, 0xee, 0xba, 0x57, 0xab, 0xaa, 0xab, 0xba, 0xab, 0xee, 0xba, 0x75, 0xaa, 0x57, 0xae, 0xd5, 0xab, 0xea, 0xba,
@@ -18,18 +19,7 @@ fn xor(d: &[u8]) -> Vec<u8> {
 }
 
 fn crc(d: &[u8]) -> u32 {
-    let mut r = 0xBCEA_C598u32;
-    for &b in d {
-        r ^= b as u32;
-        for _ in 0..8 {
-            r = if r & 1 != 0 { (r >> 1) ^ 0xEDB8_8320 } else { r >> 1 };
-        }
-    }
-    r ^ 0x7B7A_D18A
-}
-
-fn u32_at(d: &[u8], p: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(p..p + 4)?.try_into().ok()?))
+    super::crc32_raw(0xBCEA_C598, d) ^ 0x7B7A_D18A
 }
 
 /// Offsets of the scrap value: the record that follows `k, 4, k+1` / `k+1, 4, m` / `k+2, 4, scrap` / `k+3, 1, 1`.

@@ -4,7 +4,7 @@
 //! Profiles changed with a trainer hold three that disagree, so only the money is written.
 
 use super::fields::{Builder, Checksum, Kind};
-use super::luabins::adler32;
+use super::adler32;
 use super::unreal_package::u32_at;
 use crate::tree::TreeDoc;
 

@@ -41,7 +41,7 @@ rows = [
 title = "Trucks"
 path = "/SavedSpawnedActors"
 name = ["/Class"]
-cols = [["Fuel (1 is full)", "/SaveData/Data/FuelPercentage"], ["Mileage", "/SaveData/Data/Mileage"]]
+cols = [["Fuel (1 is full)", "/SaveData/Data/FuelPercentage"]]
 only = ["!PlayerCharacter_C", "!Player"]
 names = [
     ["PlayerCharacter", "Player"],

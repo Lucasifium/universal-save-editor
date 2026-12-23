@@ -8,8 +8,9 @@ use super::spans::u32_at;
 use super::ue_tags::{items, tags, text, Tag};
 use crate::tree::TreeDoc;
 use sha1::{Digest, Sha1};
-use std::io::{Read, Write};
+use std::io::Write;
 use std::ops::Range;
+use super::zlib::ungzip;
 
 pub const KIND: &str = "Aliens: Dark Descent save";
 
@@ -34,9 +35,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     let size = u32_at(d, 8).filter(|size| *size <= MOST)?;
-    let mut out = vec![];
-    flate2::read::GzDecoder::new(&d[HEAD..]).take(u64::from(size) + 1).read_to_end(&mut out).ok()?;
-    (out.len() == size as usize).then_some(out)
+    ungzip(&d[HEAD..], size as usize)
 }
 
 fn pack(outer: &[u8], inner: &[u8]) -> Vec<u8> {

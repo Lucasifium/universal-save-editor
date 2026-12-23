@@ -1,6 +1,6 @@
 //! Dark Souls (Remastered) items by id, from alfizari's Dark-Souls-Remastered-Save-Editor
-//! (Apache License 2.0). Key items whose names lost their first word there (and gained a
-//! digit on their id) are corrected; the corrected ids match a sample Remastered save.
+//! (Apache License 2.0). Key items whose names lost their first word there (and gained a digit
+//! on their id) are corrected.
 
 /// Weapons and shields (base ids).
 pub const WEAPONS: &[(u32, &str)] = &[
