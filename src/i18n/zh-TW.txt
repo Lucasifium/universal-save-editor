@@ -63566,6 +63566,115 @@ Lisa
 Lumber
 = 木材
 
+# Disney Epic Mickey: Rebrushed
+
+Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches. Close the game first.
+= Slot<n>_AutoSave<n>.sav，每個存檔位一組檔案。電子券、生命值、顏料、稀釋劑、守護者和草圖。請先關閉遊戲。
+Game screen: e-tickets, health, paint, thinner, guardians and sketches
+= 遊戲畫面：電子券、生命值、顏料、稀釋劑、守護者和草圖
+E-tickets
+= 電子券
+Thinner
+= 稀釋劑
+Guardians
+= 守護者
+Anvil sketches
+= 鐵砧草圖
+TV sketches
+= 電視草圖
+Watch sketches
+= 手錶草圖
+What Mickey can hold
+= 米奇的持有上限
+
+# Carnivores 2
+
+trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points. Close the game first.
+= 遊戲資料夾中的 trophy00.sav 到 trophy05.sav，每個獵人一個檔案。點數。請先關閉遊戲。
+Game screen: points
+= 遊戲畫面：點數
+Shots
+= 射擊次數
+
+# Thief (2014)
+
+Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies. Close the game first.
+= Thief<slot>C.sav（該存檔位的最後檢查點）或旁邊的其他 Thief<slot> 檔案。只列出已經找到過的補給品。金幣、專注點數、箭、食物和罌粟花。請先關閉遊戲。
+Game screen: gold, focus points, arrows, food and poppies
+= 遊戲畫面：金幣、專注點數、箭、食物和罌粟花
+Focus points
+= 專注點數
+Sawtooth arrows
+= 鋸齒箭
+Blunt arrows
+= 鈍頭箭
+Blast arrows
+= 爆破箭
+Choke arrows
+= 窒息箭
+Poppies
+= 罌粟花
+
+Mickey
+= 米奇
+
+# Agents of Mayhem
+
+aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech. Close the game first.
+= aom_save.sf_pc，整個遊戲只有一個檔案。現金、情報、暗物質和科技。請先關閉遊戲。
+Game screen: cash, intel, dark matter and tech
+= 遊戲畫面：現金、情報、暗物質和科技
+Agency
+= 特工組織
+Dark matter cores
+= 暗物質核心
+Dark matter shards
+= 暗物質碎片
+Common tech
+= 普通科技
+Rare tech A
+= 稀有科技 A
+Rare tech B
+= 稀有科技 B
+Rare tech C
+= 稀有科技 C
+
+# Grand Theft Auto 2
+
+plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.
+= player 資料夾中的 plyslot0.svg 至 plyslot7.svg，每名玩家一個檔案。現金、生命、倍數、生命值和彈藥。請先關閉遊戲。
+Game screen: cash, lives, multiplier, health and ammo
+= 遊戲畫面：現金、生命、倍數、生命值和彈藥
+Multiplier
+= 倍數
+Electro gun
+= 電擊槍
+Electro baton
+= 電擊棍
+Silenced machine gun
+= 消音機槍
+Dual pistols
+= 雙持手槍
+
+# Worms 3D
+
+SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.
+= 遊戲 Data 資料夾中的 SaveGame.xom。武器、地圖、挑戰和語音。請先關閉遊戲。
+Game screen: weapons, maps, challenges and voices
+= 遊戲畫面：武器、地圖、挑戰和語音
+Gravestones
+= 墓碑
+Wormapedia
+= Wormapedia
+Fortapedia
+= Fortapedia
+
+# Worms Forts: Under Siege
+
+SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.
+= 遊戲 Data 資料夾中的 SaveGame.xom。武器、任務、地圖、帽子和旗幟。請先關閉遊戲。
+Game screen: weapons, missions, maps, hats and flags
+= 遊戲畫面：武器、任務、地圖、帽子和旗幟
 Opened
 = 已開啟
 
@@ -63680,6 +63789,14 @@ Tower
 Defensive
 = 防禦
 
+# Rayman Redemption
+
+rayrede1.txt to rayrede3.txt from %LOCALAPPDATA%\\RaymanRedemption, one file per slot. Tings, lives and health. Close the game first.
+= %LOCALAPPDATA%\RaymanRedemption 中的 rayrede1.txt 到 rayrede3.txt，每個存檔欄位一個檔案。Tings、生命和生命值。請先關閉遊戲。
+Game screen: tings, lives and health
+= 遊戲畫面：Tings、生命和生命值
+Rayman
+= 雷曼
 save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
 = %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete 中的 save.<n>。HL、果汁吧的存量、每個角色的等級、經驗、瑪那、業力和基礎屬性，以及每件物品的屬性。請先關閉遊戲。
 

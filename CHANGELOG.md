@@ -5,6 +5,14 @@
 - Worms Revolution: a new screen for credits and the record of every worm.
 - Anno 1602: a new screen for money, the goods in your cities' warehouses, and peace and trade treaties.
 - Of Orcs and Men: a new screen for favor points and both heroes' experience, attributes and skill points.
+- Rayman Redemption: new screen for Tings, lives and health.
+- Worms Forts: Under Siege: new screen to unlock weapons, missions, maps, hats, flags, gravestones, voices and Fortapedia pages.
+- Worms 3D: new screen to unlock weapons, maps, challenges, game styles, voices and Wormapedia pages.
+- Grand Theft Auto 2: new screen for cash, lives, health, the multiplier and ammo.
+- Agents of Mayhem: new screen for cash, intel, dark matter and tech.
+- Thief (2014): new screen for gold, focus points, arrows, food and poppies.
+- Carnivores 2: new screen for the points that pay for weapons, areas and dinosaurs.
+- Disney Epic Mickey: Rebrushed: new screen for e-tickets, health, paint, thinner, guardians and sketches.
 - Max Payne and Max Payne 2: new screens for weapons, ammo and painkillers.
 - Spore: a new screen for each empire's Sporebucks, the uses left of ship tools and the spice in the hold.
 - Evil Genius: a new screen for money, agency heat and notoriety, henchmen and minions.

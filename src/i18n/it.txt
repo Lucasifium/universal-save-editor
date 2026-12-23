@@ -63503,6 +63503,115 @@ Lisa
 Lumber
 = Legname
 
+# Disney Epic Mickey: Rebrushed
+
+Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches. Close the game first.
+= Slot<n>_AutoSave<n>.sav, un gruppo di file per slot. E-ticket, salute, vernice, solvente, guardiani e schizzi. Chiudi prima il gioco.
+Game screen: e-tickets, health, paint, thinner, guardians and sketches
+= Schermata di gioco: e-ticket, salute, vernice, solvente, guardiani e schizzi
+E-tickets
+= E-ticket
+Thinner
+= Solvente
+Guardians
+= Guardiani
+Anvil sketches
+= Schizzi dell'incudine
+TV sketches
+= Schizzi della TV
+Watch sketches
+= Schizzi dell'orologio
+What Mickey can hold
+= Quanto può portare Topolino
+
+# Carnivores 2
+
+trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points. Close the game first.
+= Da trophy00.sav a trophy05.sav nella cartella del gioco, un file per cacciatore. Punti. Chiudi prima il gioco.
+Game screen: points
+= Schermata di gioco: punti
+Shots
+= Colpi sparati
+
+# Thief (2014)
+
+Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies. Close the game first.
+= Thief<slot>C.sav, l'ultimo checkpoint dello slot, o un altro file Thief<slot> accanto. Sono elencati solo i rifornimenti già trovati. Oro, punti concentrazione, frecce, cibo e papaveri. Chiudi prima il gioco.
+Game screen: gold, focus points, arrows, food and poppies
+= Schermata di gioco: oro, punti concentrazione, frecce, cibo e papaveri
+Focus points
+= Punti concentrazione
+Sawtooth arrows
+= Frecce seghettate
+Blunt arrows
+= Frecce smussate
+Blast arrows
+= Frecce esplosive
+Choke arrows
+= Frecce soffocanti
+Poppies
+= Papaveri
+
+Mickey
+= Topolino
+
+# Agents of Mayhem
+
+aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech. Close the game first.
+= aom_save.sf_pc, un solo file per tutta la partita. Contanti, informazioni, materia oscura e tecnologia. Chiudi prima il gioco.
+Game screen: cash, intel, dark matter and tech
+= Schermata di gioco: contanti, informazioni, materia oscura e tecnologia
+Agency
+= Agenzia
+Dark matter cores
+= Nuclei di materia oscura
+Dark matter shards
+= Frammenti di materia oscura
+Common tech
+= Tecnologia comune
+Rare tech A
+= Tecnologia rara A
+Rare tech B
+= Tecnologia rara B
+Rare tech C
+= Tecnologia rara C
+
+# Grand Theft Auto 2
+
+plyslot0.svg to plyslot7.svg in the player folder, one file per player. Cash, lives, multiplier, health and ammo. Close the game first.
+= Da plyslot0.svg a plyslot7.svg nella cartella player, un file per giocatore. Contanti, vite, moltiplicatore, salute e munizioni. Chiudi prima il gioco.
+Game screen: cash, lives, multiplier, health and ammo
+= Schermata di gioco: contanti, vite, moltiplicatore, salute e munizioni
+Multiplier
+= Moltiplicatore
+Electro gun
+= Fucile elettrico
+Electro baton
+= Manganello elettrico
+Silenced machine gun
+= Mitragliatrice silenziata
+Dual pistols
+= Doppie pistole
+
+# Worms 3D
+
+SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.
+= SaveGame.xom dalla cartella Data del gioco. Armi, mappe, sfide e voci. Chiudi prima il gioco.
+Game screen: weapons, maps, challenges and voices
+= Schermata di gioco: armi, mappe, sfide e voci
+Gravestones
+= Lapidi
+Wormapedia
+= Wormapedia
+Fortapedia
+= Fortapedia
+
+# Worms Forts: Under Siege
+
+SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.
+= SaveGame.xom dalla cartella Data del gioco. Armi, missioni, mappe, cappelli e bandiere. Chiudi prima il gioco.
+Game screen: weapons, missions, maps, hats and flags
+= Schermata di gioco: armi, missioni, mappe, cappelli e bandiere
 Opened
 = Aperto
 
@@ -63617,6 +63726,14 @@ Tower
 Defensive
 = Difensiva
 
+# Rayman Redemption
+
+rayrede1.txt to rayrede3.txt from %LOCALAPPDATA%\\RaymanRedemption, one file per slot. Tings, lives and health. Close the game first.
+= Da rayrede1.txt a rayrede3.txt in %LOCALAPPDATA%\RaymanRedemption, un file per slot. Tings, vite e salute. Chiudi prima il gioco.
+Game screen: tings, lives and health
+= Schermata di gioco: Tings, vite e salute
+Rayman
+= Rayman
 save.<n> from %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, what is stored in the Juice Bar, the level, experience, mana, karma and base stats of every character, and the stats of every item. Close the game first.
 = save.<n> da %APPDATA%\Nippon Ichi Software, Inc\Disgaea 6 Complete. HL, le riserve del bar dei succhi, il livello, l'esperienza, il mana, il karma e le statistiche base di ogni personaggio, e le statistiche di ogni oggetto. Chiudi prima il gioco.
 

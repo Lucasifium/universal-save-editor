@@ -1,0 +1,130 @@
+//! Agents of Mayhem saves (`aom_save.sf_pc`, 3 MB and mostly zeros): `evas`, a version and how many
+//! sections follow, each a name hash, its size and its records. A record is its size, a mark, the
+//! CRC-32 of its name without the usual complements, 12 zero bytes, the name with its length, and
+//! values that are each followed by a tag. Things in the inventory have how many were used up,
+//! how many are there, and whether they are new. No checksum.
+
+use super::fields::{Builder, Checksum, Kind};
+use crate::i18n::tx;
+use crate::tree::TreeDoc;
+
+pub const KIND: &str = "Agents of Mayhem save";
+const HEADER: usize = 12;
+const SECTION: u32 = 0xE4C7_BBD7;
+const RECORD: u32 = 0x0100_0000;
+const USED: u32 = 0x0800_0000;
+const HAVE: u32 = 0x0800_1000;
+
+/// What the save calls it, its group and name on the screen, and the most that can be set.
+const THINGS: [(&str, &str, &str, i64); 8] = [
+    ("cash", "Agency", tx("Cash"), 9_999_999),
+    ("intel", "Agency", tx("Intel"), 9999),
+    ("dark_matter_core", "Agency", tx("Dark matter cores"), 999),
+    ("dark_matter_shard", "Agency", tx("Dark matter shards"), 9999),
+    ("tech_common", "Tech", tx("Common tech"), 99_999),
+    ("tech_rare_a", "Tech", tx("Rare tech A"), 99_999),
+    ("tech_rare_b", "Tech", tx("Rare tech B"), 99_999),
+    ("tech_rare_c", "Tech", tx("Rare tech C"), 99_999),
+];
+
+fn word(d: &[u8], at: usize) -> Option<u32> {
+    Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
+}
+
+/// Where a record of this name has its count.
+fn owned(d: &[u8], name: &str) -> Option<usize> {
+    let mut head = Vec::with_capacity(48);
+    for v in [RECORD, super::crc32_raw(0, name.as_bytes()), 0, 0, 0, name.len() as u32 + 1] {
+        head.extend(v.to_le_bytes());
+    }
+    head.extend(name.as_bytes());
+    head.push(0);
+    let mut places = memchr::memmem::find_iter(d, &head);
+    let end = places.next()? + head.len();
+    if places.next().is_some() {
+        return None;
+    }
+    let first = end.next_multiple_of(4);
+    [first, first + 4].into_iter().find(|&at| word(d, at + 4) == Some(USED) && word(d, at + 12) == Some(HAVE)).map(|at| at + 8)
+}
+
+pub fn looks(d: &[u8]) -> bool {
+    d.starts_with(b"evas\x01\0\0\0") && word(d, HEADER + 8) == Some(SECTION)
+}
+
+pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    if !looks(d) {
+        return Err("Not an Agents of Mayhem save.".into());
+    }
+    let mut b = Builder::new(d);
+    for (name, group, shown, most) in THINGS {
+        if let Some(at) = owned(d, name) {
+            b.ranged(&[group, shown], at, Kind::U32, 0, most);
+        }
+    }
+    if b.is_empty() {
+        return Err("This Agents of Mayhem save has no inventory.".into());
+    }
+    Ok(b.finish(KIND, Checksum::None))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use serde_json::json;
+
+    fn put(d: &mut Vec<u8>, name: &str, used: u32, have: u32) {
+        let start = d.len();
+        d.extend([0; 4]);
+        for v in [RECORD, crate::fmt::crc32_raw(0, name.as_bytes()), 0, 0, 0, name.len() as u32 + 1] {
+            d.extend(v.to_le_bytes());
+        }
+        d.extend(name.as_bytes());
+        d.push(0);
+        d.resize(d.len().next_multiple_of(8), 0);
+        for v in [used, USED, have, HAVE, 0, 0x0200_2000] {
+            d.extend(v.to_le_bytes());
+        }
+        let size = (d.len() - start) as u32;
+        d[start..start + 4].copy_from_slice(&size.to_le_bytes());
+    }
+
+    fn sample() -> Vec<u8> {
+        let mut d = b"evas\x01\0\0\0\x01\0\0\0".to_vec();
+        for v in [0xAD18_2D1A, 0, SECTION, 11, 0] {
+            d.extend(v.to_le_bytes());
+        }
+        put(&mut d, "tech_common", 54_740, 11_265);
+        put(&mut d, "cash", 2_136_750, 418_040);
+        put(&mut d, "dark_matter_core", 99, 60);
+        d.resize(6000, 0);
+        d
+    }
+
+    #[test]
+    fn what_is_left_opens_not_what_was_used() {
+        let raw = sample();
+        let mut doc = crate::fmt::parse_binary(&raw).unwrap();
+        assert_eq!(doc.kind_name, KIND);
+        assert_eq!(doc.view["Agency"], json!({"Cash": 418_040, "Dark matter cores": 60}));
+        assert_eq!(doc.view["Tech"], json!({"Common tech": 11_265}));
+        assert_eq!(doc.to_bytes().unwrap(), raw);
+        doc.set("/Agency/Cash", json!(900_000)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.iter().zip(&raw).filter(|(a, b)| a != b).count(), 3);
+        assert_eq!(crate::fmt::parse_binary(&out).unwrap().view["Agency"]["Cash"], json!(900_000));
+    }
+
+    #[test]
+    fn broken_files_are_refused() {
+        let raw = sample();
+        for n in [0, 8, 20, 60, 80] {
+            assert!(parse(&raw[..n]).is_err());
+        }
+    }
+
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("aom_save.sf_pc", &sample(), 20);
+    }
+}
