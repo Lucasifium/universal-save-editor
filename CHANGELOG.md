@@ -1,45 +1,18 @@
 # Changelog
 
-## Unreleased
+## 0.9.18
 
-- An edit the save has no room for, such as one item too many for a full bag, is turned down right away with the reason. Before, saving failed. When you change many values at once, those that fit are kept.
-- Silent Hill 4: The Room and Terminator Salvation: the save's checksum is now updated after an edit.
-- GreedFall, Pillars of Eternity and Team Kirby Clash Deluxe: many saves that opened without their screen now open on it.
-- Chrono Cross, Plague Inc: Evolved, Legend of Grimrock II, Rain World, Nine Sols, Triangle Strategy, Crash Team Racing, Ni no Kuni II, PAYDAY 2, Caribbean Legend, Age of Pirates 2 and the Infinity Engine games: some edits could not be saved, and now can.
-- Rogue Legacy, Sekiro, Kingdom Hearts, GoldenEye 007, Sonic Mania, Stranger of Paradise, OpenTTD, Albion and Final Fantasy IV: The After Years: values the game never has, such as 0 health, are no longer accepted.
-- Heroes of Might and Magic III: a ninth skill is refused, and an army slot set to 0 becomes empty.
-- Resident Evil 2 and 3 (PlayStation), Fire Emblem: The Blazing Blade and Path of Radiance: an empty slot asks for an item before its count.
-- The Sims 3: in a town where two households share a name, changing a Sim's lifetime happiness could stop the save from being written. Fixed.
-- The Sims 4: a trait a Sim already has, or one that rules out another, is refused when you pick it.
-- Elden Ring: three bosses that were listed twice are listed once.
-- Batman: Arkham City: a save with much progress wrote back damaged after an edit. It is now written the way the game writes it.
-- Terraria: an empty chest slot no longer takes a count, and a count of 0 empties the slot.
-- Grand Theft Auto III (PlayStation 2): the last weapon can't be removed, because the save could not be read afterwards.
-- It Takes Two saves no longer open as Split Fiction.
-- Dark Souls III: the two flasks keep at least one use between them, and an Elden Ring spell can't be memorised twice.
-- Unnamed items in Skyrim and Fallout 4 no longer accept a count of 0, which could not be saved.
-- Command line: a save inside a zip archive could be refused after an edit that made it smaller. It is now written.
-- New screens for ELEX, ELEX II, Risen 3, Vampire: The Masquerade - Bloodlines 2, Banishers: Ghosts of New Eden, Asterigos: Curse of the Stars, Wartales and Dispatch.
-- New screens for Coral Island, Alaskan Road Truckers, My Winter Car, Gold Mining Simulator, Hydroneer, Cash Cleaner Simulator, ContractVille, Mindustry, Tempest Rising, Commandos: Origins and Remember Me.
-- New screens for 24 PC games, among them Untitled Goose Game, Hellblade: Senua's Sacrifice, Ratchet & Clank: Rift Apart, Escape the Backrooms, BONEWORKS, Reigns, Goat Simulator: Remastered and VVVVVV.
-- New screens for 32 Switch games, among them Cadence of Hyrule, No More Heroes 3, Tony Hawk's Pro Skater 1 + 2, Cat Quest and Advance Wars 1+2: Re-Boot Camp.
-- Batman: Arkham Knight: tick off Riddler Trophies, riddles, breakable objects and bomb rioters.
-- Crimson Desert: change your resources, inventory, storage and gear refinement, with a Max crafting materials button.
-- Devil May Cry 3 on PC: red orbs, health, items and styles, for the HD Collection and the 2006 release.
-- Digimon Story: Time Stranger: change yen, Anomaly Points and items, and the talent, bond and personality of your Digimon.
-- Fallout Tactics: heal and train your squad, set S.P.E.C.I.A.L. and change what they carry.
-- Neverwinter Nights 2: character files show their skills with the right names.
-- Skul: The Hero Slayer (Switch): Dark Quartz and rescued characters.
-- The Thing: Remastered: ammunition for every weapon.
-- Workers & Resources: Soviet Republic: change your rubles and dollars.
-- Geometry Dash: unlock icons.
-- Switch saves now open on their game screens for A Hat in Time, Bayonetta, FEZ, Gear.Club Unlimited 2, Inscryption, Minecraft Dungeons, Monster Sanctuary, Moonlighter, Ori and the Blind Forest, Phoenix Wright: Ace Attorney Trilogy, Rogue Legacy, Salt and Sanctuary and The Messenger.
-- Digimon Story Cyber Sleuth: Complete Edition: new screen for yen, party memory, the party's ABI, CAM and personality, and the items, in both stories. PC and Switch saves open.
-- Goat Simulator 3: new screen for karma tokens and the gear your goat owns. The save's encryption is handled.
-- Resident Evil 0 HD Remaster: new screen for the difficulty, the unlocked rewards, and the items and ammo Rebecca and Billy carry.
-- Resident Evil HD Remaster: new screen for the ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box.
-- Ys Origin: new screen for SP. PC and Switch saves open.
-- Ys VI: The Ark of Napishtim: new screen for gold, HP and maximum HP.
+> Saving fixes, about 90 more games, Crimson Desert
+
+- Many screens had edits that could not be saved, or that left a save the game would not load. They are fixed, among them Silent Hill 4, Terminator Salvation, Batman: Arkham City, The Sims 3, Chrono Cross, Rain World, Nine Sols and PAYDAY 2.
+- An edit the save has no room for, such as one item too many for a full bag, is now turned down with the reason. Values the game never has, such as 0 health, are refused too.
+- About 90 more games got a screen of their own, among them Crimson Desert, Batman: Arkham Knight, ELEX and ELEX II, Vampire: The Masquerade - Bloodlines 2, Wartales, Coral Island and Ratchet & Clank: Rift Apart.
+- Encrypted saves now open for Goat Simulator 3, Digimon Story: Time Stranger and Cyber Sleuth, Crimson Desert and Resident Evil 0 and HD Remaster.
+- Switch: new screens for games such as Cadence of Hyrule, No More Heroes 3 and Advance Wars 1+2: Re-Boot Camp, and Switch saves now open on the screens of Bayonetta, FEZ, Inscryption, Minecraft Dungeons and more.
+- Batman: Arkham Knight: tick off Riddler Trophies, riddles and breakable objects. Crimson Desert: change resources, items and gear refinement, with a Max crafting materials button.
+- GreedFall and Pillars of Eternity: many saves that opened without their screen now open on it.
+
+GAMES.md lists what each screen can change.
 
 ## 0.9.17
 
