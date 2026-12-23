@@ -96,4 +96,10 @@ mod tests {
         assert_eq!(doc.view["Dean"]["Health"], 100);
         assert!(!doc.editable.contains_key("/Dean/Health"));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("SAVE", SAVE.as_bytes(), 30);
+    }
 }

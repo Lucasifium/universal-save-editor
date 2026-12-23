@@ -1,0 +1,15 @@
+name = "Murder by Numbers"
+tab = "Case"
+accent = [220, 90, 140]
+kind = "JSON"
+markers = ["/CaseScore", "/YarnVariables", "/PartiallyCompletePuzzle"]
+subtitle = '''save<number>.txt from %USERPROFILE%\AppData\LocalLow\Mediatonic\Murder by Numbers. The score of the case. Close the game first.'''
+tiles = [
+    ["Case score", "/CaseScore"],
+]
+
+[[sections]]
+title = "Case"
+rows = [
+    ["Case score", "/CaseScore"],
+]

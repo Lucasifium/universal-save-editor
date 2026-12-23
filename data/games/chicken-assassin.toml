@@ -1,0 +1,37 @@
+name = "Chicken Assassin: Reloaded"
+tab = "Mean McCluckin"
+accent = [210, 60, 50]
+kind = "XML"
+markers = ["/UserData/_iUser/soulClicker", "/UserData/_iUser/xpLevel", "/UserData/_iUser/battleUpgrades"]
+subtitle = '''CASaveData.xml from AppData\LocalLow\<developer>\ChickenAssassin. Souls, level, experience, combat stats and the level of every upgrade. Close the game first.'''
+tiles = [
+    ["Souls", "/UserData/_iUser/souls"],
+    ["Level", "/UserData/_iUser/xpLevel"],
+    ["Experience", "/UserData/_iUser/xp"],
+]
+
+[[sections]]
+title = "Mean McCluckin"
+rows = [
+    ["Souls", "/UserData/_iUser/souls"],
+    ["Level", "/UserData/_iUser/xpLevel"],
+    ["Experience", "/UserData/_iUser/xp"],
+    ["Attack", "/UserData/_iUser/atk"],
+    ["Defense", "/UserData/_iUser/def"],
+    ["Critical", "/UserData/_iUser/crit"],
+    ["Soul rate", "/UserData/_iUser/soulsRate"],
+]
+
+[[tables]]
+title = "Battle upgrades"
+path = "/UserData/_iUser/battleUpgrades/BattleUpgrade"
+name = ["/name"]
+names = [["*", "words"]]
+cols = [["Level", "/level"]]
+
+[[tables]]
+title = "Resource upgrades"
+path = "/UserData/_iUser/resourceUpgrades/ResourceUpgrade"
+name = ["/name"]
+names = [["*", "words"]]
+cols = [["Level", "/level"]]

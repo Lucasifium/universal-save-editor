@@ -603,7 +603,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "God of War save" => Game::Gow2018,
         "God of War Ragnarök save" => Game::GowRagnarok,
         "Cairn save" => Game::Cairn,
-        crate::fmt::borderlands::KIND_BL2 | crate::fmt::borderlands::KIND_TPS => Game::Borderlands,
+        crate::fmt::borderlands::KIND_BL2 | crate::fmt::borderlands::KIND_TPS | crate::fmt::borderlands::KIND_KEEP => Game::Borderlands,
         crate::fmt::borderlands3::KIND | crate::fmt::borderlands3::KIND_PROFILE => Game::Borderlands3,
         crate::fmt::borderlands3::KIND_WL | crate::fmt::borderlands3::KIND_WL_PROFILE => Game::Wonderlands,
         // The trucking games before Euro Truck Simulator 2 have screens of their own.

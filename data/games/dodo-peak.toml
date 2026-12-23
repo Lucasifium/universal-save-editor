@@ -1,0 +1,22 @@
+name = "Dodo Peak"
+tab = "Dodo"
+accent = [90, 170, 200]
+kind = "Unreal Engine save (PortableSaveGame)"
+markers = ["/HighestLevelUnlocked", "/UnlockedOutfits", "/LevelData"]
+subtitle = '''DODO_SAVE.sav from %LOCALAPPDATA%\DodoPeak\Saved\SaveGames. Coins, the highest level unlocked, and the stars and best time of every level. Close the game first.'''
+tiles = [
+    ["Coins", "/Coins"],
+    ["Highest level unlocked", "/HighestLevelUnlocked"],
+]
+
+[[sections]]
+title = "Dodo"
+rows = [
+    ["Coins", "/Coins"],
+    ["Highest level unlocked", "/HighestLevelUnlocked"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/LevelData"
+cols = [["Unlocked", "/Unlocked"], ["Stars", "/Stars"], ["Best time (seconds)", "/BestTime"]]
