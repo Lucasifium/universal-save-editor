@@ -581,7 +581,7 @@ Wreckfest	sample	public career.cres of the older one-block form (header number 4
 Wreckfest garage	sample	public cars5.ccrs of both header numbers (4 from savegame.pro, 7 from the RSWreckGarage samples)
 X Rebirth	sample	public save from a save-sharing site (early build)
 X-COM: UFO Defense and Terror from the Deep (original saves)	sample	public original-game save from a save-sharing site
-X4	sample	public late-game saves (147 and 166 MB XML) from savegame.pro; opened with the credits-only reader
+X4: Foundations	sample	public late-game saves (147 and 166 MB XML) from savegame.pro
 Xcom	sample	public saves from a save-sharing site (XCOM: Enemy Unknown)
 Xcom2	sample	public saves from a save-sharing site (XCOM 2 and XCOM: Chimera Squad)
 Xenoblade Chronicles: Definitive Edition	sample	public main story saves (levels 6 to 53) shared in a public repository
@@ -1263,3 +1263,4 @@ Quarantine Zone: The Last Check	sample	public save from a save-sharing site
 Car Dealer Simulator	sample	public save from a save-sharing site
 GRIME	sample	public save from a save-sharing site
 Dead Island 2	sample	public save from a save-sharing site
+LEGO Star Wars: The Complete Saga	sample	public save from savegame.pro

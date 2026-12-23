@@ -26,6 +26,7 @@ use crate::tree::TreeDoc;
 use std::path::{Path, PathBuf};
 
 pub const KIND: &str = "LEGO classic save";
+pub const KIND_COMPLETE_SAGA: &str = "LEGO Star Wars: The Complete Saga save";
 const HEADER: usize = 0x2028;
 const SEED: u32 = 0x5c0999;
 const MAX_STUDS: i64 = 4_000_000_000;
@@ -164,6 +165,11 @@ fn fix_hmgr(d: &mut Vec<u8>) {
     d[n - 8..n - 4].copy_from_slice(&sum.to_le_bytes());
 }
 
+fn fix_complete_saga(d: &mut Vec<u8>, before: &[u8]) {
+    super::lego_tcs::follow(d, before);
+    fix_hmgr(d);
+}
+
 fn fix_lsw1(d: &mut Vec<u8>) {
     let n = d.len();
     let sum = words_sum(&d[..n - 4]);
@@ -176,9 +182,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Studs"], at, Kind::U32, 0, MAX_STUDS);
         b.info(&["Game"], title);
         b.info(&["Completion points"], u32at(d, d.len() - 4));
-        return Ok(b.finish(KIND, Checksum::Custom(fix_hmgr)).with_note(
-            crate::i18n::tx("Close the game first."),
-        ));
+        let note = crate::i18n::tx("Close the game first.");
+        if title == GAMES[0].0 {
+            super::lego_tcs::add(&mut b, d);
+            return Ok(b.finish(KIND_COMPLETE_SAGA, Checksum::Against(fix_complete_saga)).with_note(note));
+        }
+        return Ok(b.finish(KIND, Checksum::Custom(fix_hmgr)).with_note(note));
     }
     if let Some((title, places)) = bare_game(d) {
         b.ranged(&["Studs"], places[0], Kind::U64, 0, NEWER_MAX_STUDS);

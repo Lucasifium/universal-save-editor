@@ -1,5 +1,161 @@
 # src/app.rs
 
+Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
+= Oyun ekranı: Zeni, TP madalyaları, adlarıyla eşyalar, kapsüller, süper ruhlar ve giysiler, öğrenilen beceriler ve her özel karakterin seviyesi, deneyimi ve nitelikleri. Yalnızca çevrimdışıyken düzenle
+
+Game screen: studs, minikits, red bricks and True Jedi for every chapter, characters, extras, bounty hunter missions and bonus levels
+= Oyun ekranı: pullar, her bölümün mini kitleri, kırmızı tuğlaları ve Gerçek Jedi'ı, karakterler, ekstralar, ödül avcısı görevleri ve bonus bölümler
+
+Game screen: credits, faction standing, the pilot's inventory and the skills of the crew
+= Oyun ekranı: krediler, gruplardaki itibar, pilotun envanteri ve mürettebatın becerileri
+
+Game screen: all Mania Mode and Encore Mode slots with their Chaos Emeralds, the Mania Mode options and the Blue Spheres medallions
+= Oyun ekranı: Mania ve Encore modlarının tüm yuvaları ve Kaos Zümrütleri, Mania Modu seçenekleri ve Blue Spheres madalyonları
+
+Sets all five skills of everyone who works for you to 15, which is five stars in the game.
+= Senin için çalışan herkesin beş becerisini de 15 yapar; bu, oyunda beş yıldızdır.
+
+Everyone already has five stars in every skill.
+= Herkesin her becerisi zaten beş yıldız.
+
+Learn every Super Attack
+= Her süper saldırıyı öğren
+
+Learn every Ultimate Attack
+= Her nihai saldırıyı öğren
+
+Learn every Evasive Skill
+= Her kaçınma becerisini öğren
+
+Learn every Awoken Skill
+= Her uyanış becerisini öğren
+
+& Knuckles mode
+= & Knuckles modu
+
+A SaveGameN file. The gold brick total follows what you change.
+= Bir SaveGameN dosyası. Altın tuğla toplamı değişikliklerini izler.
+
+Awoken Skills
+= Uyanış becerileri
+
+Blue Spheres medallions
+= Blue Spheres madalyonları
+
+Boarding
+= Borda
+
+Bonus levels
+= Bonus bölümler
+
+Bottoms
+= Alt giysiler
+
+Bounty hunter missions
+= Ödül avcısı görevleri
+
+Buys every extra without its red brick.
+= Kırmızı tuğlası olmadan her ekstrayı satın alır.
+
+Capsules
+= Kapsüller
+
+Close the game first. Play times are not shown.
+= Önce oyunu kapat. Oynama süreleri gösterilmez.
+
+Credits, faction standing, the pilot's inventory and the crew. Ships, stations and the rest of the save stay as they are.
+= Krediler, gruplardaki itibar, pilotun envanteri ve mürettebat. Gemiler, istasyonlar ve kaydın geri kalanı olduğu gibi kalır.
+
+DBXV2.sav. Items and skills are shared by all your characters. Edit offline only.
+= DBXV2.sav. Eşyalar ve beceriler tüm karakterlerin arasında ortaktır. Yalnızca çevrimdışıyken düzenle.
+
+Debug Mode
+= Hata ayıklama modu
+
+Eight Mania Mode slots, three Encore Mode slots and the Blue Spheres medallions, from SaveData.bin.
+= SaveData.bin içinden sekiz Mania Modu yuvası, üç Encore Modu yuvası ve Blue Spheres madalyonları.
+
+Evasive Skills
+= Kaçınma becerileri
+
+Every stage already has gold.
+= Her bölümde zaten altın var.
+
+Extras
+= Ekstralar
+
+Gives every Blue Spheres stage a gold medallion.
+= Her Blue Spheres bölümüne altın madalyon verir.
+
+Gives your account every skill in this list.
+= Hesabına bu listedeki her beceriyi verir.
+
+Gold bricks
+= Altın tuğlalar
+
+Gold in every stage
+= Her bölümde altın
+
+Mania Mode options
+= Mania Modu seçenekleri
+
+Max capsules
+= Kapsülleri en üste çıkar
+
+Max crew skills
+= Mürettebat becerilerini en üste çıkar
+
+Medallion
+= Madalyon
+
+Minikits
+= Mini kitler
+
+Mix items
+= Karışım eşyaları
+
+No time limit
+= Süre sınırı yok
+
+Red brick
+= Kırmızı tuğla
+
+Sets every capsule in the list to 99, the most a stack holds.
+= Listedeki her kapsülü, bir yığının en üst sınırı olan 99 yapar.
+
+Sets the shards, crystals, mix capsules, badges and devices to 99, the most a stack holds. Food and presents stay as they are.
+= Parçaları, kristalleri, karışım kapsüllerini, rozetleri ve cihazları bir yığının en üst sınırı olan 99 yapar. Yiyecekler ve hediyeler olduğu gibi kalır.
+
+Sonic's ability
+= Sonic'in yeteneği
+
+Story finished
+= Hikâye bitti
+
+Studs in LEGO Star Wars (2005), Batman and Indiana Jones.
+= LEGO Star Wars (2005), Batman ve Indiana Jones oyunlarında pullar.
+
+Super Attacks
+= Süper saldırılar
+
+Super Souls
+= Süper ruhlar
+
+Tops
+= Üst giysiler
+
+True Jedi
+= Gerçek Jedi
+
+Ultimate Attacks
+= Nihai saldırılar
+
+Unlock every extra
+= Her ekstranın kilidini aç
+
+Unlocks every character and vehicle for Free Play.
+= Serbest oyun için her karakterin ve aracın kilidini açar.
+
 Open a save_n.dat from %LOCALAPPDATA%\\HoloCure. Close the game first.
 = %LOCALAPPDATA%\HoloCure içinden bir save_n.dat aç. Önce oyunu kapat.
 
@@ -15750,9 +15906,6 @@ Crazy Dave's shop (1 = bought)
 Creature
 = Yaratık
 
-Credits (info line)
-= Krediler (bilgi satırı)
-
 Credits and clock
 = Krediler ve saat
 
@@ -16492,9 +16645,6 @@ Every variable in the save, named by the game's own names, is in the Tree under 
 
 Everyone to S++
 = Herkes S++
-
-Everything else (ships, stations, wares) is in the Tree.
-= Geri kalan her şey (gemiler, istasyonlar, mallar) Ağaç içindedir.
 
 Exchange points
 = Takas puanları
@@ -19961,9 +20111,6 @@ Save slots
 SaveData-<n>_Character_<slot>.sav. Ergo held is what you can spend; the level is kept with the stats, so raise both together.
 = SaveData-<n>_Character_<slot>.sav. Eldeki Ergo harcayabileceğiniz miktardır; seviye istatistiklerle birlikte tutulur, bu yüzden ikisini birlikte artırın.
 
-SaveData.bin: eight Mania Mode and three Encore Mode slots. Emeralds are a bit field (127 = all seven).
-= SaveData.bin: sekiz Mania Mode ve üç Encore Mode slotu. Zümrütler bir bit alanıdır (127 = yedisi de).
-
 SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and packed again on save.
 = SaveGame00.sav / SaveGameNN.sav. zlib ile paketlenmiş aktör kayıtları açılır ve kaydederken yeniden paketlenir.
 
@@ -20095,9 +20242,6 @@ Servers with character checks (ELC/ILR) may refuse a character edited past the r
 
 Sessions played
 = Oynanan oturumlar
-
-Set credits everywhere
-= Krediyi her yerde ayarla
 
 Set each ammo type to what its SDU level holds (without relic or class mod bonuses).
 = Her cephane türünü SDU seviyesinin taşıdığı miktara ayarla (kalıntı veya sınıf modu bonusları olmadan).
@@ -20965,9 +21109,6 @@ Studied
 Studs
 = Studs
 
-Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
-= LEGO Star Wars (2005), The Complete Saga, Batman ve Indiana Jones'taki studs.
-
 Stuns
 = Sersemletmeler
 
@@ -21342,9 +21483,6 @@ The run's stats, doom and items are in the Values tab under town.
 
 The save has no checksum. Close the game before editing; it writes the file when you save and exit.
 = Kaydın sağlama toplamı yok. Düzenlemeden önce oyunu kapatın; kaydedip çıktığınızda dosyayı oyun yazar.
-
-The save keeps the player's credits in {0} places; these are the values as the game stores them.
-= Kayıt, oyuncunun kredilerini {0} yerde tutar; bunlar oyunun sakladığı hâliyle değerlerdir.
 
 The save lists 35 platform slots in order: Mother Base, then FOB 1 to 4, each Command, Combat, R&D, Base Development, Support, Intel, Medical (matches the in-game base screens). Not every FOB platform exists until built in the game.
 = Kayıt, 35 platform slotunu sırayla listeler: Mother Base, sonra FOB 1 ile 4; her biri Komuta, Muharebe, Ar-Ge, Üs Geliştirme, Destek, İstihbarat, Tıp (oyundaki üs ekranlarıyla eşleşir). Her FOB platformu, oyunda inşa edilene kadar mevcut değildir.
@@ -25494,9 +25632,6 @@ Wolf
 
 Worlds & rockets
 = Dünyalar ve roketler
-
-X4: Foundations
-= X4: Foundations
 
 XCOM 2 game data
 = XCOM 2 oyun verileri
@@ -37195,9 +37330,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day
 = Oyun ekranı: her oyuncunun element kaynakları ve kalan manası, her kahramanın seviyesi, deneyimi ve beceri geliştirmeleri, kampanyanın puanı ve günü
 
-Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place
-= Oyun ekranı: her Mania Mode ve Encore Mode slotu (durum, karakter, bölge, canlar, skor, Chaos Emerald'lar, devam hakları, sonraki special stage), yerinde değiştirilir
-
 Game screen: every faction's money, influence, operations, research, boost, mission control and space resources
 = Oyun ekranı: her hizbin parası, nüfuzu, operasyonları, araştırması, güçlendirmesi, görev kontrolü ve uzay kaynakları
 
@@ -37638,9 +37770,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = Oyun ekranı: ekibin seviyesi ve deneyimi, altın ve ölümler. Uzunluk önekli JSON sizin için açılır ve yeniden paketlenir
-
-Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
-= Oyun ekranı: oyuncunun kredileri, kaydın bunları tuttuğu üç yerin hepsine yazılır (bilgi satırı, oyuncu hizbi hesabı, istatistikler); geri kalan her şey XML ağacında. .xml.gz dosyasını doğrudan açar ve yeniden paketler.
 
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = Oyun ekranı: envanterdeki her silahın, kostümün, aksesuarın, merminin ve malzemenin miktarı, eşya adlarıyla. Kayıt, AES-256 şifreli bloklardan oluşur (yeni sürümlerde sonunda bir HMAC ile), sizin için açılır ve yeniden mühürlenir
@@ -38814,9 +38943,6 @@ Close the game first. Money is stored divided by 10; the game's cap is 99,990. A
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = Önce oyunu kapatın. Yetenek puanları yetenek ağacının harcadığı puanlardır. Açılmış yetenekler uzunluğu değişen metin olarak saklanır, bu yüzden dokunulmaz.
-
-Close the game first. The Chaos Emerald number is a bit field: Green 1, Yellow 2, Purple 4, Pink 8, Grey 16, Blue 32, Red 64 (127 = all). Play times and the extras are not shown.
-= Önce oyunu kapatın. Chaos Emerald sayısı bir bit alanıdır: Yeşil 1, Sarı 2, Mor 4, Pembe 8, Gri 16, Mavi 32, Kırmızı 64 (127 = hepsi). Oynama süreleri ve ekstralar gösterilmez.
 
 Close the game first. The checksum is rewritten, and CODE.BIN beside LSW.BIN is rewritten with the stud count.
 = Önce oyunu kapatın. Sağlama toplamı yeniden yazılır ve LSW.BIN'in yanındaki CODE.BIN stud sayısıyla yeniden yazılır.
@@ -45228,12 +45354,6 @@ Ki blast supers
 Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
 = Önce oyunu kapatın ve yalnızca çevrimdışı düzenleyin: çevrimiçi modlar hesabınızı denetler. Şifreleme ve başlık toplamları sizin için yeniden yapılır.
 
-DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
-= Steam\userdata\<id>\454650\remote\DBXV2 içindeki DBXV2.sav (1.0 sürümünün şifreli kaydı; sonraki sürümler aynı ofsetleri kullanır). Zeni, TP madalyaları ve her özel karakterin seviyesi, deneyimi, nitelik puanları ve altı niteliği. Şifreleme ve başlık toplamları sizin için yeniden yapılır. Yalnızca çevrimdışı düzenleyin: çevrimiçi modlar hesabınızı denetler. Önce oyunu kapatın.
-
-Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. The online modes check your account, so edit offline only
-= Oyun ekranı: Zeni, TP madalyaları ve her özel karakterin seviyesi, deneyimi, nitelik puanları ve altı niteliği. Şifreli kayıt açılır ve başlık toplamları ile MD5 ile birlikte yeniden şifrelenir. Çevrimiçi modlar hesabınızı denetler, bu yüzden yalnızca çevrimdışı düzenleyin
-
 # Disgaea PC
 HIT
 = İsabet
@@ -48071,9 +48191,6 @@ This Terraria player was saved by a version older than 1.4 (file version {0}), s
 
 This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
 = Bu Terraria dünyası 1.4'ten eski bir sürümle kaydedilmiş (dosya sürümü {0}), bu yüzden onaltılık olarak gösteriliyor. Dünyayı güncel oyunda yükleyin ve oyunun onu bir kez kaydetmesine izin verin; ardından oyun ekranında açılır.
-
-This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
-= Bu kayıt, bu bilgisayardaki boş bellekle tamamen açılamayacak kadar büyük; bu yüzden yalnızca oyuncunun kredileri okunur ve düzenlenir, dosyanın geri kalanı olduğu gibi korunur.
 
 # src/game_ui/simple/spec_texts.rs
 

@@ -1891,7 +1891,7 @@ pub(super) const SONIC_MANIA: Spec = Spec {
     accent: (50, 120, 230),
     kind: Some(crate::fmt::sonic_mania::KIND),
     markers: &["/Mania slot 1/Lives", "/Encore slot 1/Lives"],
-    subtitle: "SaveData.bin: eight Mania Mode and three Encore Mode slots. Emeralds are a bit field (127 = all seven).",
+    subtitle: tx("Eight Mania Mode slots, three Encore Mode slots and the Blue Spheres medallions, from SaveData.bin."),
     tiles: &[],
     sections: &[],
     lists: &[],
@@ -1903,7 +1903,7 @@ pub(super) const SONIC_MANIA: Spec = Spec {
             only: &["Mania slot 1", "Mania slot 2", "Mania slot 3", "Mania slot 4", "Mania slot 5", "Mania slot 6", "Mania slot 7", "Mania slot 8"],
             cols: &[
                 ("State", "/State"), ("Character", "/Character"), ("Zone", "/Zone"), ("Lives", "/Lives"), ("Score", "/Score"),
-                ("Emeralds", "/Chaos Emeralds (127 = all seven)"), ("Continues", "/Continues"), ("Next special stage", "/Next special stage"),
+                ("Continues", "/Continues"), ("Next special stage", "/Next special stage"),
             ],
             names: &[],
         },
@@ -1914,10 +1914,32 @@ pub(super) const SONIC_MANIA: Spec = Spec {
             only: &["Encore slot 1", "Encore slot 2", "Encore slot 3"],
             cols: &[
                 ("State", "/State"), ("Zone", "/Zone"), ("Score", "/Score"),
-                ("Emeralds", "/Chaos Emeralds (127 = all seven)"), ("Continues", "/Continues"), ("Next special stage", "/Next special stage"),
+                ("Continues", "/Continues"), ("Next special stage", "/Next special stage"),
             ],
             names: &[],
         },
+        Table {
+            title: "Chaos Emeralds",
+            path: "",
+            name: &[],
+            only: &["!Medallions"],
+            cols: &[
+                ("Green", "/Green emerald"), ("Yellow", "/Yellow emerald"), ("Purple", "/Purple emerald"), ("Pink", "/Pink emerald"),
+                ("Gray", "/Gray emerald"), ("Blue", "/Blue emerald"), ("Red", "/Red emerald"),
+            ],
+            names: &[],
+        },
+        Table {
+            title: tx("Mania Mode options"),
+            path: "",
+            name: &[],
+            only: &["Mania slot 1", "Mania slot 2", "Mania slot 3", "Mania slot 4", "Mania slot 5", "Mania slot 6", "Mania slot 7", "Mania slot 8"],
+            cols: &[
+                (tx("Sonic's ability"), "/Sonic's ability"), (tx("& Knuckles mode"), "/& Knuckles"), ("Debug Mode", "/Debug Mode"), (tx("No time limit"), "/No time limit"),
+            ],
+            names: &[],
+        },
+        Table { title: tx("Blue Spheres medallions"), path: "/Medallions", name: &[], only: &[], cols: &[(tx("Medallion"), "/Medallion")], names: &[] },
     ],
 };
 

@@ -586,6 +586,10 @@
 - Clicker Heroes: ancients, relics and mercenaries, and current versions' exported saves can be edited.
 - HoloCure: G ranks, stages, weapons, items and outfits.
 - Mon Bazou: every vehicle's fuel, distance and plate, the sugar shack and the bills.
+- Sonic Mania: each Chaos Emerald, Debug Mode and the other options, and the Blue Spheres medallions.
+- LEGO Star Wars: The Complete Saga: minikits, red bricks, True Jedi, characters, extras, bounty hunter missions and bonus levels.
+- Dragon Ball Xenoverse 2: items, capsules, Super Souls, clothes and skills by name.
+- X4: Foundations: faction standing, the pilot's inventory and crew skills. Late-game saves open faster.
 
 ## 0.9.16
 

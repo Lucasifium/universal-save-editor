@@ -1,5 +1,161 @@
 # src/app.rs
 
+Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
+= ゲーム画面：ゼニー、TPメダル、名前つきのアイテム・カプセル・スーパーソウル・衣装、習得したスキル、各アバターのレベル・経験値・能力値。オフラインでのみ編集してください
+
+Game screen: studs, minikits, red bricks and True Jedi for every chapter, characters, extras, bounty hunter missions and bonus levels
+= ゲーム画面：スタッズ、各チャプターのミニキット・レッドブロック・真のジェダイ、キャラクター、エクストラ、賞金稼ぎミッション、ボーナスレベル
+
+Game screen: credits, faction standing, the pilot's inventory and the skills of the crew
+= ゲーム画面：クレジット、勢力との関係、パイロットの所持品、クルーのスキル
+
+Game screen: all Mania Mode and Encore Mode slots with their Chaos Emeralds, the Mania Mode options and the Blue Spheres medallions
+= ゲーム画面：マニアモードとアンコールモードの全スロットとカオスエメラルド、マニアモードのオプション、Blue Spheresのメダル
+
+Sets all five skills of everyone who works for you to 15, which is five stars in the game.
+= あなたの下で働く全員の5つのスキルを15（ゲームでは星5つ）にします。
+
+Everyone already has five stars in every skill.
+= 全員がすでに全スキル星5つです。
+
+Learn every Super Attack
+= 必殺技をすべて習得
+
+Learn every Ultimate Attack
+= 究極技をすべて習得
+
+Learn every Evasive Skill
+= 回避技をすべて習得
+
+Learn every Awoken Skill
+= 覚醒技をすべて習得
+
+& Knuckles mode
+= & Knucklesモード
+
+A SaveGameN file. The gold brick total follows what you change.
+= SaveGameNファイルです。ゴールドブロックの合計は変更に合わせて変わります。
+
+Awoken Skills
+= 覚醒技
+
+Blue Spheres medallions
+= Blue Spheresのメダル
+
+Boarding
+= 移乗
+
+Bonus levels
+= ボーナスレベル
+
+Bottoms
+= ボトムス
+
+Bounty hunter missions
+= 賞金稼ぎミッション
+
+Buys every extra without its red brick.
+= レッドブロックなしですべてのエクストラを購入します。
+
+Capsules
+= カプセル
+
+Close the game first. Play times are not shown.
+= 先にゲームを終了してください。プレイ時間は表示されません。
+
+Credits, faction standing, the pilot's inventory and the crew. Ships, stations and the rest of the save stay as they are.
+= クレジット、派閥からの評判、パイロットの所持品、クルー。船、ステーション、その他のデータはそのまま残ります。
+
+DBXV2.sav. Items and skills are shared by all your characters. Edit offline only.
+= DBXV2.sav。アイテムとスキルは全キャラクターで共有されます。オフラインでのみ編集してください。
+
+Debug Mode
+= デバッグモード
+
+Eight Mania Mode slots, three Encore Mode slots and the Blue Spheres medallions, from SaveData.bin.
+= SaveData.binのマニアモード8枠、アンコールモード3枠、Blue Spheresのメダル。
+
+Evasive Skills
+= 回避技
+
+Every stage already has gold.
+= すべてのステージがすでにゴールドです。
+
+Extras
+= エクストラ
+
+Gives every Blue Spheres stage a gold medallion.
+= Blue Spheresの全ステージをゴールドメダルにします。
+
+Gives your account every skill in this list.
+= この一覧のスキルをすべてアカウントに追加します。
+
+Gold bricks
+= ゴールドブロック
+
+Gold in every stage
+= 全ステージをゴールドに
+
+Mania Mode options
+= マニアモードのオプション
+
+Max capsules
+= カプセルを最大に
+
+Max crew skills
+= クルーのスキルを最大に
+
+Medallion
+= メダル
+
+Minikits
+= ミニキット
+
+Mix items
+= ミックスアイテム
+
+No time limit
+= 時間制限なし
+
+Red brick
+= レッドブロック
+
+Sets every capsule in the list to 99, the most a stack holds.
+= 一覧のカプセルをすべて、1枠の上限の99にします。
+
+Sets the shards, crystals, mix capsules, badges and devices to 99, the most a stack holds. Food and presents stay as they are.
+= かけら、クリスタル、ミックスカプセル、バッジ、装置を1枠の上限の99にします。食べ物とプレゼントはそのままです。
+
+Sonic's ability
+= ソニックの能力
+
+Story finished
+= ストーリークリア
+
+Studs in LEGO Star Wars (2005), Batman and Indiana Jones.
+= レゴ スター・ウォーズ（2005）、バットマン、インディ・ジョーンズのスタッズ。
+
+Super Attacks
+= 必殺技
+
+Super Souls
+= スーパーソウル
+
+Tops
+= トップス
+
+True Jedi
+= 真のジェダイ
+
+Ultimate Attacks
+= 究極技
+
+Unlock every extra
+= すべてのエクストラを解放
+
+Unlocks every character and vehicle for Free Play.
+= フリープレイ用にすべてのキャラクターと乗り物を解放します。
+
 Open a save_n.dat from %LOCALAPPDATA%\\HoloCure. Close the game first.
 = %LOCALAPPDATA%\HoloCure の save_n.dat を開いてください。先にゲームを終了してください。
 
@@ -15750,9 +15906,6 @@ Crazy Dave's shop (1 = bought)
 Creature
 = クリーチャー
 
-Credits (info line)
-= クレジット（情報行）
-
 Credits and clock
 = クレジットと時計
 
@@ -16460,9 +16613,6 @@ Every variable in the save, named by the game's own names, is in the Tree under 
 
 Everyone to S++
 = 全員をS++に
-
-Everything else (ships, stations, wares) is in the Tree.
-= その他（船、ステーション、商品）はツリーにあります。
 
 Exchange points
 = 交換ポイント
@@ -19949,9 +20099,6 @@ Save slots
 SaveData-<n>_Character_<slot>.sav. Ergo held is what you can spend; the level is kept with the stats, so raise both together.
 = SaveData-<n>_Character_<slot>.sav。「Ergo held」は使用可能な量です。レベルはステータスと一緒に保存されるため、両方を同時に上げてください。
 
-SaveData.bin: eight Mania Mode and three Encore Mode slots. Emeralds are a bit field (127 = all seven).
-= SaveData.bin:マニアモード8スロットとアンコールモード3スロット。エメラルドはビットフィールドです(127=7個すべて)。
-
 SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and packed again on save.
 = SaveGame00.sav / SaveGameNN.sav。zlibで圧縮されたアクターのレコードは、展開され、保存時に再び圧縮されます。
 
@@ -20083,9 +20230,6 @@ Servers with character checks (ELC/ILR) may refuse a character edited past the r
 
 Sessions played
 = プレイしたセッション数
-
-Set credits everywhere
-= すべてのクレジットを設定
 
 Set each ammo type to what its SDU level holds (without relic or class mod bonuses).
 = 各弾薬をSDUレベルの値に設定します(レリックやクラスMODのボーナスは含みません)。
@@ -20968,9 +21112,6 @@ Studied
 Studs
 = スタッド
 
-Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
-= LEGO Star Wars(2005)、The Complete Saga、Batman、Indiana JonesのStuds。
-
 Stuns
 = スタン回数
 
@@ -21345,9 +21486,6 @@ The run's stats, doom and items are in the Values tab under town.
 
 The save has no checksum. Close the game before editing; it writes the file when you save and exit.
 = このセーブにチェックサムはありません。編集前にゲームを閉じてください。ゲームはセーブして終了する際にファイルを書き込みます。
-
-The save keeps the player's credits in {0} places; these are the values as the game stores them.
-= セーブにはプレイヤーのクレジットが{0}か所に保存されています。ゲームが保存しているそのままの値です。
 
 The save lists 35 platform slots in order: Mother Base, then FOB 1 to 4, each Command, Combat, R&D, Base Development, Support, Intel, Medical (matches the in-game base screens). Not every FOB platform exists until built in the game.
 = セーブには35のプラットフォーム枠が順に並んでいます。マザーベース、次にFOB 1~4で、それぞれ指令、戦闘、研究開発、基地開発、支援、諜報、医療です(ゲーム内の基地画面に対応)。FOBの各プラットフォームはゲーム内で建設するまで存在しません。
@@ -25503,9 +25641,6 @@ Wolf
 
 Worlds & rockets
 = ワールドとロケット
-
-X4: Foundations
-= X4: Foundations
 
 XCOM 2 game data
 = XCOM 2 のゲームデータ
@@ -37201,9 +37336,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day
 = ゲーム画面：各プレイヤーの元素資源と残りマナ、各ヒーローのレベル・経験値・スキル強化、キャンペーンのポイントと日数
 
-Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place
-= ゲーム画面: Mania Mode と Encore Mode のすべてのスロット (状態、キャラクター、ゾーン、ライフ、スコア、カオスエメラルド、コンティニュー、次のスペシャルステージ)。その場で変更します
-
 Game screen: every faction's money, influence, operations, research, boost, mission control and space resources
 = ゲーム画面: すべての勢力の資金、影響力、作戦、研究、ブースト、ミッションコントロール、宇宙資源
 
@@ -37644,9 +37776,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = ゲーム画面: パーティのレベルと経験値、ゴールド、死亡回数。長さ前置の JSON は自動で展開し、再び圧縮します
-
-Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
-= ゲーム画面: プレイヤーのクレジット。セーブが保持する 3 か所 (情報行、プレイヤー勢力の口座、統計) すべてに書き込みます。その他はすべて XML ツリーにあります。.xml.gz を直接開き、再び圧縮します。
 
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = ゲーム画面: インベントリ内のすべての武器、コスチューム、アクセサリー、弾丸、素材の数量 (アイテム名付き)。セーブは AES-256 で暗号化されたブロックで (新しいバージョンでは末尾に HMAC あり)、自動で開き、再び封じられます
@@ -38817,9 +38946,6 @@ Close the game first. Money is stored divided by 10; the game's cap is 99,990. A
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = 先にゲームを閉じてください。スキルポイントはスキルツリーで消費されます。解放済みのアビリティは長さが変わるテキストとして保存されているため、そのままです。
-
-Close the game first. The Chaos Emerald number is a bit field: Green 1, Yellow 2, Purple 4, Pink 8, Grey 16, Blue 32, Red 64 (127 = all). Play times and the extras are not shown.
-= 先にゲームを閉じてください。カオスエメラルドの数値はビットフィールドです。緑 1、黄 2、紫 4、ピンク 8、灰 16、青 32、赤 64（127 = すべて）。プレイ時間とおまけは表示されません。
 
 Close the game first. The checksum is rewritten, and CODE.BIN beside LSW.BIN is rewritten with the stud count.
 = 先にゲームを閉じてください。チェックサムは書き直され、LSW.BIN の隣の CODE.BIN にもスタッド数が書き直されます。
@@ -45224,12 +45350,6 @@ Ki blast supers
 Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
 = 先にゲームを終了し、オフラインでのみ編集してください。オンラインモードはアカウントを確認します。暗号化とヘッダーの合計値は自動的にやり直されます。
 
-DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
-= Steam\userdata\<id>\454650\remote\DBXV2 の DBXV2.sav（バージョン 1.0 の暗号化セーブ。以降のバージョンも同じオフセットを使います）。ゼニ、TPメダル、各カスタムキャラクターのレベル、経験値、アトリビュートポイントと 6 つのアトリビュート。暗号化とヘッダーの合計値は自動的にやり直されます。編集はオフラインでのみ行ってください。オンラインモードはアカウントを確認します。先にゲームを終了してください。
-
-Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. The online modes check your account, so edit offline only
-= ゲーム画面：ゼニ、TPメダル、各カスタムキャラクターのレベル、経験値、アトリビュートポイントと 6 つのアトリビュート。暗号化されたセーブを開き、ヘッダーの合計値と MD5 とともに再び暗号化します。オンラインモードはアカウントを確認するため、編集はオフラインでのみ行ってください
-
 # Disgaea PC
 HIT
 = 命中
@@ -48067,9 +48187,6 @@ This Terraria player was saved by a version older than 1.4 (file version {0}), s
 
 This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
 = この Terraria のワールドは 1.4 より前のバージョンで保存されています(ファイルバージョン {0})。そのため 16 進表示になります。現在のゲームでワールドを読み込み、一度ゲームに保存させると、ゲーム画面で開けるようになります。
-
-This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
-= このセーブはこのコンピューターの空きメモリでは全体を開けないほど大きいため、プレイヤーのクレジットだけを読み取って編集します。ファイルの残りはそのまま保たれます。
 
 # src/game_ui/simple/spec_texts.rs
 

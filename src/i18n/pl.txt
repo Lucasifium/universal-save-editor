@@ -1,5 +1,161 @@
 # src/app.rs
 
+Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
+= Ekran gry: Zeni, medale TP, przedmioty, kapsułki, superdusze i ubrania z nazwami, poznane umiejętności oraz poziom, doświadczenie i atrybuty każdej własnej postaci. Edytuj tylko offline
+
+Game screen: studs, minikits, red bricks and True Jedi for every chapter, characters, extras, bounty hunter missions and bonus levels
+= Ekran gry: monety, minizestawy, czerwone klocki i Prawdziwy Jedi w każdym rozdziale, postacie, dodatki, misje łowcy nagród i poziomy bonusowe
+
+Game screen: credits, faction standing, the pilot's inventory and the skills of the crew
+= Ekran gry: kredyty, reputacja u frakcji, ekwipunek pilota i umiejętności załogi
+
+Game screen: all Mania Mode and Encore Mode slots with their Chaos Emeralds, the Mania Mode options and the Blue Spheres medallions
+= Ekran gry: wszystkie miejsca trybów Mania i Encore z ich Chaos Emeralds, opcje trybu Mania i medaliony Blue Spheres
+
+Sets all five skills of everyone who works for you to 15, which is five stars in the game.
+= Ustawia wszystkie pięć umiejętności każdego, kto dla ciebie pracuje, na 15, czyli pięć gwiazdek w grze.
+
+Everyone already has five stars in every skill.
+= Wszyscy mają już pięć gwiazdek w każdej umiejętności.
+
+Learn every Super Attack
+= Naucz się każdego superataku
+
+Learn every Ultimate Attack
+= Naucz się każdego ataku ostatecznego
+
+Learn every Evasive Skill
+= Naucz się każdej umiejętności unikowej
+
+Learn every Awoken Skill
+= Naucz się każdej umiejętności przebudzenia
+
+& Knuckles mode
+= Tryb & Knuckles
+
+A SaveGameN file. The gold brick total follows what you change.
+= Plik SaveGameN. Suma złotych klocków zmienia się razem z twoimi zmianami.
+
+Awoken Skills
+= Umiejętności przebudzenia
+
+Blue Spheres medallions
+= Medaliony Blue Spheres
+
+Boarding
+= Abordaż
+
+Bonus levels
+= Poziomy bonusowe
+
+Bottoms
+= Dolne części stroju
+
+Bounty hunter missions
+= Misje łowcy nagród
+
+Buys every extra without its red brick.
+= Kupuje każdy dodatek bez czerwonego klocka.
+
+Capsules
+= Kapsułki
+
+Close the game first. Play times are not shown.
+= Najpierw zamknij grę. Czasy gry nie są pokazywane.
+
+Credits, faction standing, the pilot's inventory and the crew. Ships, stations and the rest of the save stay as they are.
+= Kredyty, reputacja u frakcji, ekwipunek pilota i załoga. Statki, stacje i reszta zapisu pozostają bez zmian.
+
+DBXV2.sav. Items and skills are shared by all your characters. Edit offline only.
+= DBXV2.sav. Przedmioty i umiejętności są wspólne dla wszystkich twoich postaci. Edytuj tylko offline.
+
+Debug Mode
+= Tryb debugowania
+
+Eight Mania Mode slots, three Encore Mode slots and the Blue Spheres medallions, from SaveData.bin.
+= Osiem miejsc trybu Mania, trzy trybu Encore i medaliony Blue Spheres, z pliku SaveData.bin.
+
+Evasive Skills
+= Umiejętności unikowe
+
+Every stage already has gold.
+= Każdy etap ma już złoto.
+
+Extras
+= Dodatki
+
+Gives every Blue Spheres stage a gold medallion.
+= Daje złoty medalion każdemu etapowi Blue Spheres.
+
+Gives your account every skill in this list.
+= Daje twojemu kontu każdą umiejętność z tej listy.
+
+Gold bricks
+= Złote klocki
+
+Gold in every stage
+= Złoto w każdym etapie
+
+Mania Mode options
+= Opcje trybu Mania
+
+Max capsules
+= Maksimum kapsułek
+
+Max crew skills
+= Maksimum umiejętności załogi
+
+Medallion
+= Medalion
+
+Minikits
+= Minizestawy
+
+Mix items
+= Przedmioty do mieszania
+
+No time limit
+= Bez limitu czasu
+
+Red brick
+= Czerwony klocek
+
+Sets every capsule in the list to 99, the most a stack holds.
+= Ustawia każdą kapsułkę z listy na 99, czyli maksimum stosu.
+
+Sets the shards, crystals, mix capsules, badges and devices to 99, the most a stack holds. Food and presents stay as they are.
+= Ustawia odłamki, kryształy, kapsułki do mieszania, odznaki i urządzenia na 99, czyli maksimum stosu. Jedzenie i prezenty pozostają bez zmian.
+
+Sonic's ability
+= Zdolność Sonica
+
+Story finished
+= Historia ukończona
+
+Studs in LEGO Star Wars (2005), Batman and Indiana Jones.
+= Monety w LEGO Star Wars (2005), Batman i Indiana Jones.
+
+Super Attacks
+= Superataki
+
+Super Souls
+= Superdusze
+
+Tops
+= Górne części stroju
+
+True Jedi
+= Prawdziwy Jedi
+
+Ultimate Attacks
+= Ataki ostateczne
+
+Unlock every extra
+= Odblokuj każdy dodatek
+
+Unlocks every character and vehicle for Free Play.
+= Odblokowuje każdą postać i pojazd w trybie swobodnej gry.
+
 Open a save_n.dat from %LOCALAPPDATA%\\HoloCure. Close the game first.
 = Otwórz save_n.dat z %LOCALAPPDATA%\HoloCure. Najpierw zamknij grę.
 
@@ -15750,9 +15906,6 @@ Crazy Dave's shop (1 = bought)
 Creature
 = Stworzenie
 
-Credits (info line)
-= Kredyty (wiersz informacyjny)
-
 Credits and clock
 = Kredyty i zegar
 
@@ -16492,9 +16645,6 @@ Every variable in the save, named by the game's own names, is in the Tree under 
 
 Everyone to S++
 = Wszyscy na S++
-
-Everything else (ships, stations, wares) is in the Tree.
-= Cała reszta (statki, stacje, towary) jest w Drzewie.
 
 Exchange points
 = Punkty wymiany
@@ -19961,9 +20111,6 @@ Save slots
 SaveData-<n>_Character_<slot>.sav. Ergo held is what you can spend; the level is kept with the stats, so raise both together.
 = SaveData-<n>_Character_<slot>.sav. Posiadane Ergo to kwota do wydania; poziom jest przechowywany ze statystykami, więc zwiększ oba razem.
 
-SaveData.bin: eight Mania Mode and three Encore Mode slots. Emeralds are a bit field (127 = all seven).
-= SaveData.bin: osiem slotów Mania Mode i trzy Encore Mode. Szmaragdy to pole bitowe (127 = wszystkie siedem).
-
 SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and packed again on save.
 = SaveGame00.sav / SaveGameNN.sav. Rekordy aktorów spakowane zlib są otwierane i pakowane ponownie przy zapisie.
 
@@ -20095,9 +20242,6 @@ Servers with character checks (ELC/ILR) may refuse a character edited past the r
 
 Sessions played
 = Rozegrane sesje
-
-Set credits everywhere
-= Ustaw kredyty wszędzie
 
 Set each ammo type to what its SDU level holds (without relic or class mod bonuses).
 = Ustaw każdy typ amunicji na wartość, jaką mieści jego poziom SDU (bez premii z relikwii i modów klasy).
@@ -20965,9 +21109,6 @@ Studied
 Studs
 = Studs
 
-Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
-= Studs w LEGO Star Wars (2005), The Complete Saga, Batman i Indiana Jones.
-
 Stuns
 = Ogłuszenia
 
@@ -21342,9 +21483,6 @@ The run's stats, doom and items are in the Values tab under town.
 
 The save has no checksum. Close the game before editing; it writes the file when you save and exit.
 = Zapis nie ma sumy kontrolnej. Zamknij grę przed edycją; zapisuje ona plik przy zapisie i wyjściu.
-
-The save keeps the player's credits in {0} places; these are the values as the game stores them.
-= Zapis przechowuje kredyty gracza w {0} miejscach; to wartości w takiej postaci, w jakiej przechowuje je gra.
 
 The save lists 35 platform slots in order: Mother Base, then FOB 1 to 4, each Command, Combat, R&D, Base Development, Support, Intel, Medical (matches the in-game base screens). Not every FOB platform exists until built in the game.
 = Zapis zawiera 35 slotów platform w kolejności: Mother Base, potem FOB 1 do 4, każda z działami Dowodzenie, Walka, B+R, Rozwój bazy, Wsparcie, Wywiad, Medyczny (zgodnie z ekranami baz w grze). Nie wszystkie platformy FOB istnieją, dopóki nie zostaną zbudowane w grze.
@@ -25494,9 +25632,6 @@ Wolf
 
 Worlds & rockets
 = Światy i rakiety
-
-X4: Foundations
-= X4: Foundations
 
 XCOM 2 game data
 = Dane gry XCOM 2
@@ -37195,9 +37330,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day
 = Ekran gry: zasoby żywiołów i pozostała mana każdego gracza, poziom, doświadczenie i ulepszenia umiejętności każdego bohatera oraz punkty i dzień kampanii
 
-Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place
-= Ekran gry: każdy slot Mania Mode i Encore Mode (stan, postać, strefa, życia, wynik, Chaos Emeraldy, kontynuacje, następny special stage), zmieniany w miejscu
-
 Game screen: every faction's money, influence, operations, research, boost, mission control and space resources
 = Ekran gry: pieniądze, wpływy, operacje, badania, wzmocnienie, kontrola misji i zasoby kosmiczne każdej frakcji
 
@@ -37638,9 +37770,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = Ekran gry: poziom i doświadczenie drużyny, złoto i śmierci. JSON z prefiksem długości jest rozpakowywany i pakowany ponownie za Ciebie
-
-Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
-= Ekran gry: kredyty gracza, zapisywane we wszystkich trzech miejscach, w których zapis je przechowuje (wiersz informacji, konto frakcji gracza, statystyki); wszystko inne w drzewie XML. Otwiera bezpośrednio .xml.gz i pakuje go ponownie.
 
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = Ekran gry: ilość każdej broni, kostiumu, akcesorium, pocisku i materiału w ekwipunku, z nazwami przedmiotów. Zapis to bloki szyfrowane AES-256 (w nowszych wersjach z HMAC na końcu), otwierane i ponownie zapieczętowywane za Ciebie
@@ -38817,9 +38946,6 @@ Close the game first. Money is stored divided by 10; the game's cap is 99,990. A
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = Najpierw zamknij grę. Punkty umiejętności to to, co wydaje drzewko umiejętności. Odblokowane zdolności są przechowywane jako tekst zmieniający długość, więc nie są ruszane.
-
-Close the game first. The Chaos Emerald number is a bit field: Green 1, Yellow 2, Purple 4, Pink 8, Grey 16, Blue 32, Red 64 (127 = all). Play times and the extras are not shown.
-= Najpierw zamknij grę. Liczba Szmaragdów Chaosu to pole bitowe: zielony 1, żółty 2, fioletowy 4, różowy 8, szary 16, niebieski 32, czerwony 64 (127 = wszystkie). Czasy gry i dodatki nie są pokazywane.
 
 Close the game first. The checksum is rewritten, and CODE.BIN beside LSW.BIN is rewritten with the stud count.
 = Najpierw zamknij grę. Suma kontrolna jest przepisywana, a CODE.BIN obok LSW.BIN jest przepisywany z liczbą studów.
@@ -45231,12 +45357,6 @@ Ki blast supers
 Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
 = Najpierw zamknij grę i edytuj tylko offline: tryby online sprawdzają twoje konto. Szyfrowanie i sumy nagłówka są za ciebie obliczane na nowo.
 
-DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
-= DBXV2.sav z Steam\userdata\<id>\454650\remote\DBXV2 (zaszyfrowany zapis wersji 1.0; późniejsze wersje używają tych samych przesunięć). Zeni, medale TP oraz poziom, doświadczenie, punkty atrybutów i sześć atrybutów każdej własnej postaci. Szyfrowanie i sumy nagłówka są za ciebie obliczane na nowo. Edytuj tylko offline: tryby online sprawdzają twoje konto. Najpierw zamknij grę.
-
-Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. The online modes check your account, so edit offline only
-= Ekran gry: Zeni, medale TP oraz poziom, doświadczenie, punkty atrybutów i sześć atrybutów każdej własnej postaci. Zaszyfrowany zapis jest otwierany i szyfrowany ponownie z sumami nagłówka i MD5. Tryby online sprawdzają twoje konto, więc edytuj tylko offline
-
 # Disgaea PC
 HIT
 = Celność
@@ -48074,9 +48194,6 @@ This Terraria player was saved by a version older than 1.4 (file version {0}), s
 
 This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
 = Ten świat Terrarii został zapisany przez wersję starszą niż 1.4 (wersja pliku {0}), dlatego jest pokazany jako hex. Wczytaj świat w obecnej wersji gry i pozwól grze raz go zapisać; potem otworzy się na ekranie gry.
-
-This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
-= Ten zapis jest za duży, by otworzyć go w całości przy wolnej pamięci tego komputera, więc odczytywane i edytowane są tylko kredyty gracza; reszta pliku zostaje dokładnie taka, jaka jest.
 
 # src/game_ui/simple/spec_texts.rs
 

@@ -1,5 +1,161 @@
 # src/app.rs
 
+Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
+= 게임 화면: 제니, TP 메달, 이름별 아이템·캡슐·슈퍼 소울·의상, 배운 스킬, 각 커스텀 캐릭터의 레벨·경험치·능력치. 오프라인에서만 편집하세요
+
+Game screen: studs, minikits, red bricks and True Jedi for every chapter, characters, extras, bounty hunter missions and bonus levels
+= 게임 화면: 스터드, 챕터별 미니 키트·레드 브릭·진정한 제다이, 캐릭터, 엑스트라, 현상금 사냥꾼 임무, 보너스 레벨
+
+Game screen: credits, faction standing, the pilot's inventory and the skills of the crew
+= 게임 화면: 크레딧, 세력 평판, 조종사의 소지품, 승무원의 기술
+
+Game screen: all Mania Mode and Encore Mode slots with their Chaos Emeralds, the Mania Mode options and the Blue Spheres medallions
+= 게임 화면: 매니아 모드와 앙코르 모드의 모든 슬롯과 카오스 에메랄드, 매니아 모드 옵션, Blue Spheres 메달
+
+Sets all five skills of everyone who works for you to 15, which is five stars in the game.
+= 당신을 위해 일하는 모두의 다섯 가지 기술을 15(게임에서 별 다섯 개)로 설정합니다.
+
+Everyone already has five stars in every skill.
+= 모두가 이미 모든 기술에서 별 다섯 개입니다.
+
+Learn every Super Attack
+= 모든 필살기 배우기
+
+Learn every Ultimate Attack
+= 모든 궁극기 배우기
+
+Learn every Evasive Skill
+= 모든 회피 스킬 배우기
+
+Learn every Awoken Skill
+= 모든 각성 스킬 배우기
+
+& Knuckles mode
+= & Knuckles 모드
+
+A SaveGameN file. The gold brick total follows what you change.
+= SaveGameN 파일입니다. 골드 브릭 합계는 바꾼 내용에 맞춰집니다.
+
+Awoken Skills
+= 각성 스킬
+
+Blue Spheres medallions
+= Blue Spheres 메달
+
+Boarding
+= 승선
+
+Bonus levels
+= 보너스 레벨
+
+Bottoms
+= 하의
+
+Bounty hunter missions
+= 현상금 사냥꾼 임무
+
+Buys every extra without its red brick.
+= 레드 브릭 없이 모든 엑스트라를 구입합니다.
+
+Capsules
+= 캡슐
+
+Close the game first. Play times are not shown.
+= 먼저 게임을 종료하세요. 플레이 시간은 표시되지 않습니다.
+
+Credits, faction standing, the pilot's inventory and the crew. Ships, stations and the rest of the save stay as they are.
+= 크레딧, 세력 평판, 조종사의 소지품, 승무원. 함선, 정거장 및 나머지 세이브는 그대로 유지됩니다.
+
+DBXV2.sav. Items and skills are shared by all your characters. Edit offline only.
+= DBXV2.sav. 아이템과 스킬은 모든 캐릭터가 공유합니다. 오프라인에서만 편집하세요.
+
+Debug Mode
+= 디버그 모드
+
+Eight Mania Mode slots, three Encore Mode slots and the Blue Spheres medallions, from SaveData.bin.
+= SaveData.bin의 매니아 모드 슬롯 8개, 앙코르 모드 슬롯 3개, Blue Spheres 메달.
+
+Evasive Skills
+= 회피 스킬
+
+Every stage already has gold.
+= 모든 스테이지가 이미 골드입니다.
+
+Extras
+= 엑스트라
+
+Gives every Blue Spheres stage a gold medallion.
+= 모든 Blue Spheres 스테이지에 골드 메달을 줍니다.
+
+Gives your account every skill in this list.
+= 이 목록의 모든 스킬을 계정에 추가합니다.
+
+Gold bricks
+= 골드 브릭
+
+Gold in every stage
+= 모든 스테이지 골드
+
+Mania Mode options
+= 매니아 모드 옵션
+
+Max capsules
+= 캡슐 최대로
+
+Max crew skills
+= 승무원 기술 최대로
+
+Medallion
+= 메달
+
+Minikits
+= 미니 키트
+
+Mix items
+= 믹스 아이템
+
+No time limit
+= 시간제한 없음
+
+Red brick
+= 레드 브릭
+
+Sets every capsule in the list to 99, the most a stack holds.
+= 목록의 모든 캡슐을 한 묶음의 최대치인 99로 설정합니다.
+
+Sets the shards, crystals, mix capsules, badges and devices to 99, the most a stack holds. Food and presents stay as they are.
+= 조각, 크리스털, 믹스 캡슐, 배지, 장치를 한 묶음의 최대치인 99로 설정합니다. 음식과 선물은 그대로 둡니다.
+
+Sonic's ability
+= 소닉의 능력
+
+Story finished
+= 스토리 완료
+
+Studs in LEGO Star Wars (2005), Batman and Indiana Jones.
+= LEGO 스타워즈(2005), 배트맨, 인디아나 존스의 스터드.
+
+Super Attacks
+= 필살기
+
+Super Souls
+= 슈퍼 소울
+
+Tops
+= 상의
+
+True Jedi
+= 진정한 제다이
+
+Ultimate Attacks
+= 궁극기
+
+Unlock every extra
+= 모든 엑스트라 잠금 해제
+
+Unlocks every character and vehicle for Free Play.
+= 자유 플레이용 모든 캐릭터와 탈것을 잠금 해제합니다.
+
 Open a save_n.dat from %LOCALAPPDATA%\\HoloCure. Close the game first.
 = %LOCALAPPDATA%\HoloCure의 save_n.dat를 여세요. 먼저 게임을 종료하세요.
 
@@ -15750,9 +15906,6 @@ Crazy Dave's shop (1 = bought)
 Creature
 = 생물
 
-Credits (info line)
-= 크레딧 (정보 줄)
-
 Credits and clock
 = 크레딧 및 시계
 
@@ -16492,9 +16645,6 @@ Every variable in the save, named by the game's own names, is in the Tree under 
 
 Everyone to S++
 = 모두 S++로
-
-Everything else (ships, stations, wares) is in the Tree.
-= 그 밖의 모든 것(함선, 스테이션, 상품)은 트리에 있습니다.
 
 Exchange points
 = 교환 포인트
@@ -19961,9 +20111,6 @@ Save slots
 SaveData-<n>_Character_<slot>.sav. Ergo held is what you can spend; the level is kept with the stats, so raise both together.
 = SaveData-<n>_Character_<slot>.sav. 보유한 Ergo는 사용할 수 있는 양이며, 레벨은 능력치와 함께 저장되므로 둘을 함께 올리세요.
 
-SaveData.bin: eight Mania Mode and three Encore Mode slots. Emeralds are a bit field (127 = all seven).
-= SaveData.bin: Mania Mode 슬롯 8개와 Encore Mode 슬롯 3개. 에메랄드는 비트 필드입니다(127 = 일곱 개 모두).
-
 SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and packed again on save.
 = SaveGame00.sav / SaveGameNN.sav. zlib으로 압축된 액터 레코드는 저장 시 열었다가 다시 압축합니다.
 
@@ -20095,9 +20242,6 @@ Servers with character checks (ELC/ILR) may refuse a character edited past the r
 
 Sessions played
 = 플레이한 세션
-
-Set credits everywhere
-= 모든 곳의 크레딧 설정
 
 Set each ammo type to what its SDU level holds (without relic or class mod bonuses).
 = 각 탄약 종류를 해당 SDU 레벨이 수용하는 양으로 설정합니다(유물 및 클래스 모드 보너스 제외).
@@ -20965,9 +21109,6 @@ Studied
 Studs
 = Studs
 
-Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
-= LEGO Star Wars (2005), The Complete Saga, Batman, Indiana Jones의 Studs입니다.
-
 Stuns
 = 기절
 
@@ -21342,9 +21483,6 @@ The run's stats, doom and items are in the Values tab under town.
 
 The save has no checksum. Close the game before editing; it writes the file when you save and exit.
 = 이 세이브에는 체크섬이 없습니다. 편집하기 전에 게임을 종료하세요. 게임은 저장 후 종료할 때 파일을 씁니다
-
-The save keeps the player's credits in {0} places; these are the values as the game stores them.
-= 이 세이브는 플레이어의 크레딧을 {0}곳에 저장합니다. 게임이 저장한 그대로의 값입니다.
 
 The save lists 35 platform slots in order: Mother Base, then FOB 1 to 4, each Command, Combat, R&D, Base Development, Support, Intel, Medical (matches the in-game base screens). Not every FOB platform exists until built in the game.
 = 이 세이브는 플랫폼 슬롯 35개를 순서대로 나열합니다. Mother Base, 이어서 FOB 1~4이며 각각 Command, Combat, R&D, Base Development, Support, Intel, Medical입니다 (게임 내 기지 화면과 일치). 게임에서 건설하기 전에는 모든 FOB 플랫폼이 존재하지는 않습니다.
@@ -25494,9 +25632,6 @@ Wolf
 
 Worlds & rockets
 = 월드 및 로켓
-
-X4: Foundations
-= X4: Foundations
 
 XCOM 2 game data
 = XCOM 2 게임 데이터
@@ -37195,9 +37330,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day
 = 게임 화면: 각 플레이어의 원소 자원과 남은 마나, 각 영웅의 레벨·경험치·기술 강화, 캠페인 점수와 일수
 
-Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place
-= 게임 화면: 모든 Mania Mode 및 Encore Mode 슬롯(상태, 캐릭터, 존, 목숨, 점수, 카오스 에메랄드, 컨티뉴, 다음 스페셜 스테이지)을 그 자리에서 변경합니다
-
 Game screen: every faction's money, influence, operations, research, boost, mission control and space resources
 = 게임 화면: 모든 진영의 돈, 영향력, 작전, 연구, 부스트, 미션 컨트롤, 우주 자원
 
@@ -37638,9 +37770,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = 게임 화면: 파티의 레벨과 경험치, 골드, 사망 횟수. 길이 접두 JSON은 자동으로 압축을 풀었다가 다시 압축합니다
-
-Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
-= 게임 화면: 플레이어의 크레딧. 세이브가 크레딧을 보관하는 세 곳(정보 줄, 플레이어 진영 계정, 통계) 모두에 기록됩니다. 그 외 모든 것은 XML 트리에 있습니다. .xml.gz를 직접 열고 다시 압축합니다.
 
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = 게임 화면: 인벤토리에 있는 모든 무기, 의상, 액세서리, 총알, 재료의 수량(아이템 이름 포함). 세이브는 AES-256으로 암호화된 블록이며(최신 버전은 끝에 HMAC 포함), 자동으로 열고 다시 봉인합니다
@@ -38817,9 +38946,6 @@ Close the game first. Money is stored divided by 10; the game's cap is 99,990. A
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = 먼저 게임을 종료하세요. 스킬 포인트는 스킬 트리가 소모하는 것입니다. 해제한 능력은 길이가 바뀌는 텍스트로 보관되므로 그대로 둡니다.
-
-Close the game first. The Chaos Emerald number is a bit field: Green 1, Yellow 2, Purple 4, Pink 8, Grey 16, Blue 32, Red 64 (127 = all). Play times and the extras are not shown.
-= 먼저 게임을 종료하세요. 카오스 에메랄드 숫자는 비트 필드입니다: 초록 1, 노랑 2, 보라 4, 분홍 8, 회색 16, 파랑 32, 빨강 64 (127 = 전부). 플레이 시간과 추가 요소는 표시되지 않습니다.
 
 Close the game first. The checksum is rewritten, and CODE.BIN beside LSW.BIN is rewritten with the stud count.
 = 먼저 게임을 종료하세요. 체크섬이 다시 기록되며, LSW.BIN 옆의 CODE.BIN도 스터드 수와 함께 다시 기록됩니다.
@@ -45231,12 +45357,6 @@ Ki blast supers
 Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
 = 먼저 게임을 종료하고 오프라인에서만 편집하십시오. 온라인 모드는 계정을 확인합니다. 암호화와 헤더 합계는 자동으로 다시 만들어집니다.
 
-DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
-= Steam\userdata\<id>\454650\remote\DBXV2의 DBXV2.sav(버전 1.0의 암호화된 세이브, 이후 버전도 같은 오프셋 사용). 제니, TP 메달, 각 커스텀 캐릭터의 레벨, 경험치, 능력 포인트와 여섯 가지 능력치. 암호화와 헤더 합계는 자동으로 다시 만들어집니다. 오프라인에서만 편집하십시오. 온라인 모드는 계정을 확인합니다. 먼저 게임을 종료하십시오.
-
-Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. The online modes check your account, so edit offline only
-= 게임 화면: 제니, TP 메달, 각 커스텀 캐릭터의 레벨, 경험치, 능력 포인트와 여섯 가지 능력치. 암호화된 세이브를 열고 헤더 합계와 MD5와 함께 다시 암호화합니다. 온라인 모드는 계정을 확인하므로 오프라인에서만 편집하십시오
-
 # Disgaea PC
 HIT
 = 명중
@@ -48074,9 +48194,6 @@ This Terraria player was saved by a version older than 1.4 (file version {0}), s
 
 This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
 = 이 Terraria 월드는 1.4 이전 버전으로 저장되어(파일 버전 {0}) 16진수로 표시됩니다. 현재 게임에서 월드를 불러와 게임이 한 번 저장하게 하면 게임 화면에서 열립니다.
-
-This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
-= 이 세이브는 이 컴퓨터의 여유 메모리로 전체를 열기에는 너무 커서 플레이어의 크레딧만 읽고 편집합니다. 파일의 나머지는 그대로 유지됩니다.
 
 # src/game_ui/simple/spec_texts.rs
 

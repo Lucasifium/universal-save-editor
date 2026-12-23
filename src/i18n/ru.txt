@@ -1,5 +1,161 @@
 # src/app.rs
 
+Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
+= Экран игры: зени, медали TP, предметы, капсулы, суперсущности и одежда по названиям, изученные навыки, а также уровень, опыт и характеристики каждого своего персонажа. Редактируйте только офлайн
+
+Game screen: studs, minikits, red bricks and True Jedi for every chapter, characters, extras, bounty hunter missions and bonus levels
+= Экран игры: монеты, мини-наборы, красные кубики и «Истинный джедай» каждой главы, персонажи, дополнения, задания охотника за головами и бонусные уровни
+
+Game screen: credits, faction standing, the pilot's inventory and the skills of the crew
+= Экран игры: кредиты, отношения с фракциями, инвентарь пилота и навыки экипажа
+
+Game screen: all Mania Mode and Encore Mode slots with their Chaos Emeralds, the Mania Mode options and the Blue Spheres medallions
+= Экран игры: все ячейки режимов Mania и Encore с Изумрудами Хаоса, настройки режима Mania и медальоны Blue Spheres
+
+Sets all five skills of everyone who works for you to 15, which is five stars in the game.
+= Устанавливает все пять навыков всех, кто на вас работает, на 15, в игре это пять звёзд.
+
+Everyone already has five stars in every skill.
+= У всех уже пять звёзд по каждому навыку.
+
+Learn every Super Attack
+= Изучить все суператаки
+
+Learn every Ultimate Attack
+= Изучить все ультимативные атаки
+
+Learn every Evasive Skill
+= Изучить все навыки уклонения
+
+Learn every Awoken Skill
+= Изучить все навыки пробуждения
+
+& Knuckles mode
+= Режим & Knuckles
+
+A SaveGameN file. The gold brick total follows what you change.
+= Файл SaveGameN. Число золотых кубиков меняется вместе с вашими правками.
+
+Awoken Skills
+= Навыки пробуждения
+
+Blue Spheres medallions
+= Медальоны Blue Spheres
+
+Boarding
+= Абордаж
+
+Bonus levels
+= Бонусные уровни
+
+Bottoms
+= Низ одежды
+
+Bounty hunter missions
+= Задания охотника за головами
+
+Buys every extra without its red brick.
+= Покупает все дополнения без красных кубиков.
+
+Capsules
+= Капсулы
+
+Close the game first. Play times are not shown.
+= Сначала закройте игру. Время игры не показывается.
+
+Credits, faction standing, the pilot's inventory and the crew. Ships, stations and the rest of the save stay as they are.
+= Кредиты, репутация у фракций, инвентарь пилота и экипаж. Корабли, станции и остальное сохранение не меняются.
+
+DBXV2.sav. Items and skills are shared by all your characters. Edit offline only.
+= DBXV2.sav. Предметы и навыки общие для всех ваших персонажей. Редактируйте только офлайн.
+
+Debug Mode
+= Режим отладки
+
+Eight Mania Mode slots, three Encore Mode slots and the Blue Spheres medallions, from SaveData.bin.
+= Восемь ячеек режима Mania, три ячейки режима Encore и медальоны Blue Spheres из SaveData.bin.
+
+Evasive Skills
+= Навыки уклонения
+
+Every stage already has gold.
+= На всех этапах уже золото.
+
+Extras
+= Дополнения
+
+Gives every Blue Spheres stage a gold medallion.
+= Даёт золотой медальон за каждый этап Blue Spheres.
+
+Gives your account every skill in this list.
+= Даёт вашей учётной записи все навыки из этого списка.
+
+Gold bricks
+= Золотые кубики
+
+Gold in every stage
+= Золото на всех этапах
+
+Mania Mode options
+= Настройки режима Mania
+
+Max capsules
+= Максимум капсул
+
+Max crew skills
+= Максимум навыков экипажа
+
+Medallion
+= Медальон
+
+Minikits
+= Мини-наборы
+
+Mix items
+= Предметы для смешивания
+
+No time limit
+= Без ограничения времени
+
+Red brick
+= Красный кубик
+
+Sets every capsule in the list to 99, the most a stack holds.
+= Устанавливает все капсулы из списка на 99, максимум для стопки.
+
+Sets the shards, crystals, mix capsules, badges and devices to 99, the most a stack holds. Food and presents stay as they are.
+= Устанавливает осколки, кристаллы, капсулы для смешивания, значки и устройства на 99, максимум для стопки. Еда и подарки не меняются.
+
+Sonic's ability
+= Способность Соника
+
+Story finished
+= Сюжет пройден
+
+Studs in LEGO Star Wars (2005), Batman and Indiana Jones.
+= Монеты в LEGO Star Wars (2005), Batman и Indiana Jones.
+
+Super Attacks
+= Суператаки
+
+Super Souls
+= Суперсущности
+
+Tops
+= Верх одежды
+
+True Jedi
+= Истинный джедай
+
+Ultimate Attacks
+= Ультимативные атаки
+
+Unlock every extra
+= Открыть все дополнения
+
+Unlocks every character and vehicle for Free Play.
+= Открывает всех персонажей и транспорт для свободной игры.
+
 Open a save_n.dat from %LOCALAPPDATA%\\HoloCure. Close the game first.
 = Откройте save_n.dat из %LOCALAPPDATA%\HoloCure. Сначала закройте игру.
 
@@ -15750,9 +15906,6 @@ Crazy Dave's shop (1 = bought)
 Creature
 = Существо
 
-Credits (info line)
-= Кредиты (информационная строка)
-
 Credits and clock
 = Кредиты и часы
 
@@ -16492,9 +16645,6 @@ Every variable in the save, named by the game's own names, is in the Tree under 
 
 Everyone to S++
 = Всем ранг S++
-
-Everything else (ships, stations, wares) is in the Tree.
-= Всё остальное (корабли, станции, товары) находится в Дереве.
 
 Exchange points
 = Очки обмена
@@ -19961,9 +20111,6 @@ Save slots
 SaveData-<n>_Character_<slot>.sav. Ergo held is what you can spend; the level is kept with the stats, so raise both together.
 = SaveData-<n>_Character_<slot>.sav. Ergo в наличии — то, что можно потратить; уровень хранится вместе с характеристиками, поэтому повышайте оба вместе.
 
-SaveData.bin: eight Mania Mode and three Encore Mode slots. Emeralds are a bit field (127 = all seven).
-= SaveData.bin: восемь слотов Mania Mode и три слота Encore Mode. Изумруды — битовое поле (127 = все семь).
-
 SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and packed again on save.
 = SaveGame00.sav / SaveGameNN.sav. Записи акторов, упакованные zlib, распаковываются и снова упаковываются при сохранении.
 
@@ -20095,9 +20242,6 @@ Servers with character checks (ELC/ILR) may refuse a character edited past the r
 
 Sessions played
 = Сыграно сессий
-
-Set credits everywhere
-= Установить кредиты везде
 
 Set each ammo type to what its SDU level holds (without relic or class mod bonuses).
 = Установить каждый тип боеприпасов на значение, которое вмещает его уровень SDU (без бонусов реликвий и модов классов).
@@ -20965,9 +21109,6 @@ Studied
 Studs
 = Studs
 
-Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
-= Studs в LEGO Star Wars (2005), The Complete Saga, Batman и Indiana Jones.
-
 Stuns
 = Оглушения
 
@@ -21342,9 +21483,6 @@ The run's stats, doom and items are in the Values tab under town.
 
 The save has no checksum. Close the game before editing; it writes the file when you save and exit.
 = В сохранении нет контрольной суммы. Закройте игру перед редактированием; она записывает файл при сохранении и выходе.
-
-The save keeps the player's credits in {0} places; these are the values as the game stores them.
-= Сохранение хранит кредиты игрока в {0} местах; это значения в том виде, в каком их хранит игра.
 
 The save lists 35 platform slots in order: Mother Base, then FOB 1 to 4, each Command, Combat, R&D, Base Development, Support, Intel, Medical (matches the in-game base screens). Not every FOB platform exists until built in the game.
 = Сохранение перечисляет 35 слотов платформ по порядку: Mother Base, затем FOB 1–4, в каждой Command, Combat, R&D, Base Development, Support, Intel, Medical (соответствует внутриигровым экранам баз). Не каждая платформа FOB существует, пока её не построят в игре.
@@ -25494,9 +25632,6 @@ Wolf
 
 Worlds & rockets
 = Миры и ракеты
-
-X4: Foundations
-= X4: Foundations
 
 XCOM 2 game data
 = Данные игры XCOM 2
@@ -37195,9 +37330,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day
 = Экран игры: ресурсы стихий и оставшаяся мана каждого игрока, уровень, опыт и улучшения навыков каждого героя, очки и день кампании
 
-Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place
-= Экран игры: каждый слот Mania Mode и Encore Mode (состояние, персонаж, зона, жизни, счёт, Изумруды Хаоса, продолжения, следующий специальный этап), правится на месте
-
 Game screen: every faction's money, influence, operations, research, boost, mission control and space resources
 = Экран игры: деньги, влияние, операции, исследования, усиление, управление миссией и космические ресурсы каждой фракции
 
@@ -37638,9 +37770,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = Экран игры: уровень и опыт отряда, золото и смерти. JSON с префиксом длины распаковывается и упаковывается снова за вас
-
-Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
-= Экран игры: кредиты игрока, записываются во все три места, где их хранит сохранение (информационная строка, счёт фракции игрока, статистика); все остальное — в дереве XML. Открывает .xml.gz напрямую и упаковывает его снова.
 
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = Экран игры: количество каждого оружия, костюма, аксессуара, пули и материала в инвентаре, с названиями предметов. Сохранение состоит из блоков, зашифрованных AES-256 (в новых версиях с HMAC в конце), и открывается и снова запечатывается за вас
@@ -38814,9 +38943,6 @@ Close the game first. Money is stored divided by 10; the game's cap is 99,990. A
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = Сначала закройте игру. Очки навыков — это то, что тратит дерево навыков. Открытые способности хранятся как текст, длина которого меняется, поэтому их не трогают.
-
-Close the game first. The Chaos Emerald number is a bit field: Green 1, Yellow 2, Purple 4, Pink 8, Grey 16, Blue 32, Red 64 (127 = all). Play times and the extras are not shown.
-= Сначала закройте игру. Число Изумрудов Хаоса — это битовое поле: зелёный 1, жёлтый 2, фиолетовый 4, розовый 8, серый 16, синий 32, красный 64 (127 = все). Время игры и дополнения не показаны.
 
 Close the game first. The checksum is rewritten, and CODE.BIN beside LSW.BIN is rewritten with the stud count.
 = Сначала закройте игру. Контрольная сумма переписывается, а CODE.BIN рядом с LSW.BIN переписывается с количеством шипов.
@@ -45228,12 +45354,6 @@ Ki blast supers
 Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
 = Сначала закройте игру и редактируйте только офлайн: онлайн-режимы проверяют ваш аккаунт. Шифрование и суммы заголовка пересчитываются за вас.
 
-DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
-= DBXV2.sav из Steam\userdata\<id>\454650\remote\DBXV2 (зашифрованное сохранение версии 1.0; более поздние версии используют те же смещения). Зени, медали TP, а также уровень, опыт, очки атрибутов и шесть атрибутов каждого собственного персонажа. Шифрование и суммы заголовка пересчитываются за вас. Редактируйте только офлайн: онлайн-режимы проверяют ваш аккаунт. Сначала закройте игру.
-
-Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. The online modes check your account, so edit offline only
-= Экран игры: зени, медали TP, а также уровень, опыт, очки атрибутов и шесть атрибутов каждого собственного персонажа. Зашифрованное сохранение открывается и шифруется заново вместе с суммами заголовка и MD5. Онлайн-режимы проверяют ваш аккаунт, поэтому редактируйте только офлайн
-
 # Disgaea PC
 HIT
 = Меткость
@@ -48071,9 +48191,6 @@ This Terraria player was saved by a version older than 1.4 (file version {0}), s
 
 This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
 = Этот мир Terraria сохранён версией старше 1.4 (версия файла {0}), поэтому показан в шестнадцатеричном виде. Загрузите мир в текущей версии игры и дайте игре один раз его сохранить; после этого он откроется на экране игры.
-
-This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
-= Это сохранение слишком велико, чтобы открыть его целиком при свободной памяти этого компьютера, поэтому читаются и правятся только кредиты игрока; остальная часть файла остаётся в точности как есть.
 
 # src/game_ui/simple/spec_texts.rs
 

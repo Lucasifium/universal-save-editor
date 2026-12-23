@@ -1,5 +1,161 @@
 # src/app.rs
 
+Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
+= 遊戲介面：索尼、TP 獎牌、按名稱列出的物品、膠囊、超級魂和服裝，已學會的技能，以及每個自創角色的等級、經驗和屬性。僅限離線編輯
+
+Game screen: studs, minikits, red bricks and True Jedi for every chapter, characters, extras, bounty hunter missions and bonus levels
+= 遊戲介面：積木幣，每個章節的迷你套件、紅磚和真正的絕地，角色，額外內容，賞金獵人任務和獎勵關卡
+
+Game screen: credits, faction standing, the pilot's inventory and the skills of the crew
+= 遊戲介面：信用點、派系聲望、駕駛員的物品欄和船員技能
+
+Game screen: all Mania Mode and Encore Mode slots with their Chaos Emeralds, the Mania Mode options and the Blue Spheres medallions
+= 遊戲介面：Mania 模式和 Encore 模式的所有存檔位及其混沌翡翠、Mania 模式選項和 Blue Spheres 獎章
+
+Sets all five skills of everyone who works for you to 15, which is five stars in the game.
+= 將所有為您工作的人的五項技能設為 15，即遊戲中的五星。
+
+Everyone already has five stars in every skill.
+= 所有人的每項技能都已是五星。
+
+Learn every Super Attack
+= 學會所有必殺技
+
+Learn every Ultimate Attack
+= 學會所有究極技
+
+Learn every Evasive Skill
+= 學會所有迴避技
+
+Learn every Awoken Skill
+= 學會所有覺醒技
+
+& Knuckles mode
+= & Knuckles 模式
+
+A SaveGameN file. The gold brick total follows what you change.
+= SaveGameN 檔案。金磚總數會隨您的更改而變化。
+
+Awoken Skills
+= 覺醒技
+
+Blue Spheres medallions
+= Blue Spheres 獎章
+
+Boarding
+= 登船
+
+Bonus levels
+= 獎勵關卡
+
+Bottoms
+= 下裝
+
+Bounty hunter missions
+= 賞金獵人任務
+
+Buys every extra without its red brick.
+= 無需紅磚即可購買所有額外內容。
+
+Capsules
+= 膠囊
+
+Close the game first. Play times are not shown.
+= 請先關閉遊戲。不顯示遊戲時間。
+
+Credits, faction standing, the pilot's inventory and the crew. Ships, stations and the rest of the save stay as they are.
+= 信用點、派系聲望、駕駛員的物品欄和船員。飛船、空間站和存檔的其餘部分保持不變。
+
+DBXV2.sav. Items and skills are shared by all your characters. Edit offline only.
+= DBXV2.sav。物品和技能由您的所有角色共用。僅限離線編輯。
+
+Debug Mode
+= 除錯模式
+
+Eight Mania Mode slots, three Encore Mode slots and the Blue Spheres medallions, from SaveData.bin.
+= SaveData.bin 中的八個 Mania 模式存檔位、三個 Encore 模式存檔位和 Blue Spheres 獎章。
+
+Evasive Skills
+= 迴避技
+
+Every stage already has gold.
+= 每個關卡都已是金牌。
+
+Extras
+= 額外內容
+
+Gives every Blue Spheres stage a gold medallion.
+= 為每個 Blue Spheres 關卡授予金質獎章。
+
+Gives your account every skill in this list.
+= 為您的賬戶新增此列表中的所有技能。
+
+Gold bricks
+= 金磚
+
+Gold in every stage
+= 所有關卡金牌
+
+Mania Mode options
+= Mania 模式選項
+
+Max capsules
+= 膠囊最大化
+
+Max crew skills
+= 船員技能最大化
+
+Medallion
+= 獎章
+
+Minikits
+= 迷你套件
+
+Mix items
+= 混合物品
+
+No time limit
+= 無時間限制
+
+Red brick
+= 紅磚
+
+Sets every capsule in the list to 99, the most a stack holds.
+= 將列表中的每種膠囊設為 99，即單組上限。
+
+Sets the shards, crystals, mix capsules, badges and devices to 99, the most a stack holds. Food and presents stay as they are.
+= 將碎片、水晶、混合膠囊、徽章和裝置設為 99，即單組上限。食物和禮物保持不變。
+
+Sonic's ability
+= 索尼克的能力
+
+Story finished
+= 故事已完成
+
+Studs in LEGO Star Wars (2005), Batman and Indiana Jones.
+= 《樂高星球大戰》(2005)、《蝙蝠俠》和《印第安納·瓊斯》中的積木幣。
+
+Super Attacks
+= 必殺技
+
+Super Souls
+= 超級魂
+
+Tops
+= 上裝
+
+True Jedi
+= 真正的絕地
+
+Ultimate Attacks
+= 究極技
+
+Unlock every extra
+= 解鎖所有額外內容
+
+Unlocks every character and vehicle for Free Play.
+= 解鎖自由模式的所有角色和載具。
+
 Open a save_n.dat from %LOCALAPPDATA%\\HoloCure. Close the game first.
 = 開啟 %LOCALAPPDATA%\HoloCure 中的 save_n.dat。請先關閉遊戲。
 
@@ -15750,9 +15906,6 @@ Crazy Dave's shop (1 = bought)
 Creature
 = 生物
 
-Credits (info line)
-= 信用點（資訊行）
-
 Credits and clock
 = 信用點與時鐘
 
@@ -16460,9 +16613,6 @@ Every variable in the save, named by the game's own names, is in the Tree under 
 
 Everyone to S++
 = 全員設為 S++
-
-Everything else (ships, stations, wares) is in the Tree.
-= 其他內容(飛船、空間站、商品)在「樹」中。
 
 Exchange points
 = 兌換點數
@@ -19949,9 +20099,6 @@ Save slots
 SaveData-<n>_Character_<slot>.sav. Ergo held is what you can spend; the level is kept with the stats, so raise both together.
 = SaveData-<n>_Character_<slot>.sav。「Ergo held」是可花費的數量；等級與屬性一併儲存，請同時提高兩者。
 
-SaveData.bin: eight Mania Mode and three Encore Mode slots. Emeralds are a bit field (127 = all seven).
-= SaveData.bin:八個 Mania Mode 存檔位和三個 Encore Mode 存檔位。翡翠為位欄位(127 = 全部七顆)。
-
 SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and packed again on save.
 = SaveGame00.sav / SaveGameNN.sav。經 zlib 壓縮的角色記錄會被解開，並在儲存時重新壓縮。
 
@@ -20083,9 +20230,6 @@ Servers with character checks (ELC/ILR) may refuse a character edited past the r
 
 Sessions played
 = 已玩會話數
-
-Set credits everywhere
-= 全部設定信用點
 
 Set each ammo type to what its SDU level holds (without relic or class mod bonuses).
 = 將每種彈藥設為其 SDU 等級對應的數量(不含遺物或職業模組加成)。
@@ -20965,9 +21109,6 @@ Studied
 Studs
 = Studs
 
-Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
-= LEGO Star Wars(2005)、The Complete Saga、Batman 和 Indiana Jones 中的 Studs。
-
 Stuns
 = 眩暈次數
 
@@ -21342,9 +21483,6 @@ The run's stats, doom and items are in the Values tab under town.
 
 The save has no checksum. Close the game before editing; it writes the file when you save and exit.
 = 此存檔沒有總和檢查碼。編輯前請關閉遊戲；遊戲會在存檔並退出時寫入檔案。
-
-The save keeps the player's credits in {0} places; these are the values as the game stores them.
-= 存檔在 {0} 處儲存了玩家的點數；以下為遊戲儲存的原始值。
 
 The save lists 35 platform slots in order: Mother Base, then FOB 1 to 4, each Command, Combat, R&D, Base Development, Support, Intel, Medical (matches the in-game base screens). Not every FOB platform exists until built in the game.
 = 存檔按順序列出 35 個平臺欄位：母基地，然後是 FOB 1 至 4，每個都包含指揮、戰鬥、研發、基地開發、支援、情報、醫療（與遊戲內基地介面一致）。FOB 平臺需在遊戲中建造後才會存在。
@@ -25497,9 +25635,6 @@ Wolf
 
 Worlds & rockets
 = 世界和火箭
-
-X4: Foundations
-= X4: Foundations
 
 XCOM 2 game data
 = XCOM 2 遊戲資料
@@ -37195,9 +37330,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day
 = 遊戲介面：每位玩家的元素資源和剩餘法力，每位英雄的等級、經驗和技能升級，以及戰役的點數和天數
 
-Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place
-= 遊戲畫面：每個 Mania Mode 和 Encore Mode 存檔位（狀態、角色、關卡區域、生命數、得分、Chaos Emerald、續關次數、下一個特殊關卡），就地修改
-
 Game screen: every faction's money, influence, operations, research, boost, mission control and space resources
 = 遊戲畫面：每個派系的金錢、影響力、行動、研究、助推、任務控制和太空資源
 
@@ -37638,9 +37770,6 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you
 = 遊戲畫面：隊伍的等級和經驗、金幣和死亡次數。帶長度字首的 JSON 會為你解包並重新打包
-
-Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
-= 遊戲畫面：玩家的 credits，會寫入存檔儲存它的全部三處位置（資訊行、玩家派系帳戶、統計資料）；其他所有內容都在 XML 樹中。可直接開啟 .xml.gz 並重新打包。
 
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = 遊戲畫面：物品欄中每件武器、服裝、飾品、子彈和材料的數量，並帶物品名稱。存檔為 AES-256 加密區塊（較新版本末尾帶有 HMAC），會為你開啟並重新封裝
@@ -38811,9 +38940,6 @@ Close the game first. Money is stored divided by 10; the game's cap is 99,990. A
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = 請先關閉遊戲。技能點用於技能樹消耗。已解鎖的能力以長度會變化的文字儲存，因此保持不動。
-
-Close the game first. The Chaos Emerald number is a bit field: Green 1, Yellow 2, Purple 4, Pink 8, Grey 16, Blue 32, Red 64 (127 = all). Play times and the extras are not shown.
-= 請先關閉遊戲。Chaos Emerald 數值是位欄位：綠 1、黃 2、紫 4、粉 8、灰 16、藍 32、紅 64（127 = 全部）。遊戲時間和額外內容不顯示。
 
 Close the game first. The checksum is rewritten, and CODE.BIN beside LSW.BIN is rewritten with the stud count.
 = 請先關閉遊戲。總和檢查碼會被重寫，LSW.BIN 旁的 CODE.BIN 也會隨 stud 數量重寫。
@@ -45225,12 +45351,6 @@ Ki blast supers
 Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
 = 請先關閉遊戲，並且只在離線狀態下編輯：線上模式會檢查你的帳號。加密和檔頭總和會自動重新產生。
 
-DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
-= 位於 Steam\userdata\<id>\454650\remote\DBXV2 的 DBXV2.sav（1.0 版的加密存檔；之後的版本使用相同偏移）。Zeni、TP 獎章，以及每個自創角色的等級、經驗、屬性點和六項屬性。加密和檔頭總和會自動重新產生。只在離線狀態下編輯：線上模式會檢查你的帳號。請先關閉遊戲。
-
-Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. The online modes check your account, so edit offline only
-= 遊戲畫面：Zeni、TP 獎章，以及每個自創角色的等級、經驗、屬性點和六項屬性。加密存檔會被開啟，並連同檔頭總和與 MD5 重新加密。線上模式會檢查你的帳號，請只在離線狀態下編輯
-
 # Disgaea PC
 HIT
 = 命中
@@ -48068,9 +48188,6 @@ This Terraria player was saved by a version older than 1.4 (file version {0}), s
 
 This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
 = 這個 Terraria 世界由 1.4 之前的版本儲存（檔案版本 {0}），因此以十六進位顯示。請在目前版本的遊戲中載入該世界，讓遊戲儲存一次；之後它就會在遊戲畫面中開啟。
-
-This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
-= 此存檔太大，無法用這台電腦的可用記憶體完整開啟，因此只讀取和編輯玩家的信用點；檔案的其餘部分保持原樣。
 
 # src/game_ui/simple/spec_texts.rs
 

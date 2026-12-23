@@ -709,6 +709,19 @@ fn equip_all_skills(ui: &Ui, cx: &mut GameCtx, t_path: &str, rows: &[(String, St
     }
 }
 
+/// Sonic Mania's button for a gold medallion in every Blue Spheres stage.
+fn gold_medallions(ui: &Ui, cx: &mut GameCtx, t_path: &str, keys: &[String]) {
+    let gold = crate::fmt::sonic_mania::MEDALLIONS[2];
+    let missing: Vec<String> =
+        keys.iter().map(|key| format!("{t_path}/{key}/Medallion")).filter(|p| cx.get(p).and_then(Value::as_str) != Some(gold)).collect();
+    let tip = tr("Gives every Blue Spheres stage a gold medallion.");
+    if super::quick_action(ui, tr("Gold in every stage"), tip, !missing.is_empty(), tr("Every stage already has gold.")) {
+        for p in missing {
+            cx.set(&p, Value::from(gold));
+        }
+    }
+}
+
 /// Attack on Titan 2's "Unlock all soldiers" button: opens camaraderie for every soldier still
 /// locked (the "?" cards in the game's list). It greys out once all are unlocked.
 fn unlock_all_soldiers(ui: &Ui, cx: &mut GameCtx, t_path: &str, keys: &[String]) {
@@ -1163,6 +1176,12 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     if lists_first && t.path == "/Skills" {
                         equip_all_skills(ui, cx, t_path, &rows.iter().map(|(_, k, n)| (k.clone(), n.clone())).collect::<Vec<_>>());
                     }
+                    if t.path == "/Medallions" {
+                        gold_medallions(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
+                    }
+                    if s.name == "X4: Foundations" {
+                        super::x4::max_skills(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
+                    }
                     if lists_first && t.path == "/Camaraderie unlock" {
                         unlock_all_soldiers(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
                     }
@@ -1420,6 +1439,12 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.name == "Hellpoint" {
         super::hellpoint::show(ui, cx);
+    }
+    if s.name == "LEGO Star Wars: The Complete Saga" {
+        super::lego_tcs::show(ui, cx);
+    }
+    if s.name == "Dragon Ball Xenoverse 2" {
+        super::xenoverse2::show(ui, cx);
     }
     if s.name == "My Summer Car" {
         super::my_summer_car::show(ui, cx);

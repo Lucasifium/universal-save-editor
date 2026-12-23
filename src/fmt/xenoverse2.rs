@@ -5,7 +5,9 @@
 //! by LazyBone152 (MIT); the code here is written for this editor.
 //!
 //! Zeni and TP medals sit in the first bytes of the data; the eight custom characters are 50,888
-//! bytes apart from offset 124,976.
+//! bytes apart from offset 124,976. The bag has 512 places of 8 bytes for each kind of item (id,
+//! kind, count, how many are worn), filled from the front; every item ever owned has a bit from
+//! offset 848. A skill is 8 bytes too: owned, id, kind, id within the kind.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -115,6 +117,98 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
     }
 }
 
+/// The names by category letter and id, one `letter<TAB>id<TAB>name` a line.
+const NAMES: &str = include_str!("xenoverse2_names.txt");
+const PLACES: usize = 512;
+/// One bit for each item id that was ever owned, 64 bytes for each kind.
+const OWNED: usize = 848;
+/// cap: what one place of the bag holds in the game.
+pub const STACK: i64 = 99;
+/// Kinds of item: name, letter in `NAMES`, first place. The kind's number is its position; the
+/// important items (7) are story and key items and aren't shown.
+const BAG: [(&str, &str, usize); 9] = [
+    ("Tops", "t", 5_136),
+    ("Bottoms", "b", 9_232),
+    ("Gloves", "g", 13_328),
+    ("Shoes", "s", 17_424),
+    ("Accessories", "a", 21_520),
+    ("Super Souls", "u", 25_616),
+    ("Mix items", "m", 29_712),
+    ("", "", 0),
+    ("Capsules", "c", 37_904),
+];
+/// Kinds of skill: name, letter in `NAMES`, first record.
+const SKILLS: [(&str, &str, usize); 4] = [("Super", "0", 46_128), ("Ultimate", "1", 54_320), ("Evasive", "2", 62_512), ("Awoken", "5", 87_088)];
+const SKILL_RECORDS: usize = 1024;
+/// Presents for one character in Conton City; they belong to that story.
+const GIFTS: std::ops::RangeInclusive<u32> = 55..=73;
+
+fn names(letter: &'static str) -> impl Iterator<Item = (u32, &'static str)> {
+    NAMES.lines().filter_map(move |l| {
+        let mut p = l.splitn(3, '\t');
+        (p.next()? == letter).then_some(())?;
+        Some((p.next()?.parse().ok()?, p.next()?))
+    })
+}
+
+fn item_id(d: &[u8], at: usize) -> Option<u32> {
+    let id = u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?);
+    (id != u32::MAX && d[at + 4] != 255).then_some(id)
+}
+
+fn bag(b: &mut Builder, d: &[u8]) {
+    for (kind, (title, letter, first)) in BAG.iter().enumerate().filter(|(_, k)| !k.0.is_empty()) {
+        let have: Vec<(u32, usize)> = (0..PLACES).filter_map(|i| Some((item_id(d, first + 8 * i)?, first + 8 * i))).collect();
+        // A damaged list, or a save laid out another way.
+        if have.iter().any(|h| usize::from(d[h.1 + 4]) != kind) {
+            continue;
+        }
+        // Ids grow with every update of the game, so one above all those owned may be unknown to it.
+        let newest = have.iter().map(|h| h.0).max().unwrap_or(0);
+        for (id, name) in names(letter) {
+            let path = [*title, name];
+            if let Some(&(_, at)) = have.iter().find(|h| h.0 == id) {
+                b.ranged(&path, at + 5, Kind::U8, 1, STACK);
+            } else if id <= newest && !(*letter == "m" && GIFTS.contains(&id)) {
+                b.missing(&path, Kind::U8, STACK, format!("{kind}|{id}"));
+            }
+        }
+    }
+}
+
+fn skills(b: &mut Builder, d: &[u8]) {
+    for (title, letter, first) in SKILLS {
+        let names: std::collections::HashMap<u32, &str> = names(letter).collect();
+        for at in (0..SKILL_RECORDS).map(|i| first + 8 * i) {
+            let Some(r) = d.get(at..at + 8) else { return };
+            let known = names.get(&u32::from(u16::from_le_bytes([r[6], r[7]])));
+            if let (Some(name), 0 | 1, 0) = (known, r[0], r[1]) {
+                b.tick(&["Skills", title, name], at, Kind::U16, 0);
+            }
+        }
+    }
+}
+
+/// Puts new items in the first free places of their kind and notes them as owned.
+fn add_items(d: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
+    for (tag, count) in chosen {
+        let (kind, id) = tag.split_once('|').ok_or("not an item")?;
+        let (kind, id): (usize, u32) = (kind.parse().map_err(|_| "not an item")?, id.parse().map_err(|_| "not an item")?);
+        let count: u8 = count.parse().map_err(|_| "not a count")?;
+        if count == 0 {
+            continue;
+        }
+        let first = BAG[kind].2;
+        let at = (0..PLACES).map(|i| first + 8 * i).find(|&at| item_id(d, at).is_none()).ok_or("The bag has no free place for this kind of item.")?;
+        d[at..at + 4].copy_from_slice(&id.to_le_bytes());
+        d[at + 4..at + 8].copy_from_slice(&[kind as u8, count, 0, 0]);
+        if (id as usize) < PLACES {
+            d[OWNED + 64 * kind + id as usize / 8] |= 1 << (id % 8);
+        }
+    }
+    Ok(())
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let o = open(d).ok_or("not a Dragon Ball Xenoverse 2 save")?;
     let mut b = Builder::new(&o.data);
@@ -135,8 +229,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Characters", &slot, s], at + LEVEL + 12 + 4 * k, Kind::I32, 0, 125);
         }
     }
+    bag(&mut b, &o.data);
+    skills(&mut b, &o.data);
     b.inside(d, put);
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.")))
+    Ok(b.finish_with(KIND, Checksum::None, Some(add_items)).with_note(crate::i18n::tx("Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.")))
 }
 
 #[cfg(test)]
@@ -157,6 +253,17 @@ mod tests {
             data[at + LEVEL..at + LEVEL + 4].copy_from_slice(&40i32.to_le_bytes());
             data[at + LEVEL + 12..at + LEVEL + 16].copy_from_slice(&80i32.to_le_bytes());
         }
+        for (_, _, first) in BAG.iter().filter(|k| !k.0.is_empty()) {
+            for i in 0..PLACES {
+                data[first + 8 * i..first + 8 * i + 8].copy_from_slice(&[255, 255, 255, 255, 255, 0, 0, 0]);
+            }
+        }
+        // Three regen shards, and Kamehameha not learned yet.
+        data[29_712..29_720].copy_from_slice(&[8, 0, 0, 0, 6, 3, 0, 0]);
+        for (_, _, first) in SKILLS {
+            data[first..first + 8 * SKILL_RECORDS].fill(255);
+        }
+        data[46_128..46_136].fill(0);
         let mut head: Vec<u8> = (0..0x80u32).map(|i| (i * 37 + 11) as u8).collect();
         head[..4].copy_from_slice(b"#SAV");
         head[5] = 0xE2;
@@ -199,6 +306,25 @@ mod tests {
         // The header sums match what the game writes for those bytes.
         let o = open(&out).unwrap();
         assert_eq!(o.head[0x1A], sum_every_32(&o.data));
+    }
+
+    #[test]
+    fn items_and_skills() {
+        let mut doc = parse(&made(1)).unwrap();
+        assert_eq!(doc.view.pointer("/Mix items/Regen Shard").unwrap(), 3);
+        assert_eq!(doc.view.pointer("/Mix items/Energy Shard").unwrap(), 0);
+        assert!(doc.view.pointer("/Mix items/Sushi").is_none(), "newer than the save");
+        assert!(doc.set("/Mix items/Regen Shard", serde_json::Value::from(0)).is_err());
+        doc.set("/Mix items/Regen Shard", serde_json::Value::from(99)).unwrap();
+        doc.set("/Mix items/Energy Shard", serde_json::Value::from(7)).unwrap();
+        doc.set("/Skills/Super/Kamehameha", serde_json::Value::Bool(true)).unwrap();
+        let out = open(&doc.to_bytes().unwrap()).unwrap().data;
+        assert_eq!(out[29_712..29_728], [8, 0, 0, 0, 6, 99, 0, 0, 4, 0, 0, 0, 6, 7, 0, 0]);
+        assert_eq!(out[OWNED + 64 * 6], 1 << 4);
+        assert_eq!(out[46_128], 1);
+        let mut full: Vec<(u32, &str)> = names("t").collect();
+        full.dedup_by_key(|n| n.0);
+        assert!(full.len() > 400);
     }
 
     #[test]
