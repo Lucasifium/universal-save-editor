@@ -749,7 +749,7 @@ impl App {
     }
 
     /// What the command's menu item does when clicked.
-    fn run_cmd(&mut self, c: Cmd, ctx: &egui::Context) {
+    pub(super) fn run_cmd(&mut self, c: Cmd, ctx: &egui::Context) {
         match c {
             Cmd::Open => self.ask(Ask::Open, None, None),
             Cmd::OpenInPlace => {

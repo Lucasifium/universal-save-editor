@@ -297,14 +297,14 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, info: Option<&Info>, m: &str, id: &st
         ui.horizontal_wrapped(|ui| {
             ui.label(RichText::new(nick.clone().unwrap_or_else(|| sp.clone())).size(crate::theme::size::PANEL).strong());
             if nick.is_some() {
-                ui.weak(&sp); // i18n-ok: a name or value from the save, or already translated
+                ui.label(RichText::new(&sp).color(crate::theme::dim(ui))); // i18n-ok: a name or value from the save, or already translated
             }
             if shiny(cx, m) {
                 ui.label(RichText::new(tr("\u{2605} Shiny")).color(GOLD));
             }
         });
         if let Some(p) = parts {
-            ui.weak(p); // i18n-ok: a name or value from the save, or already translated
+            ui.label(RichText::new(p).color(crate::theme::dim(ui))); // i18n-ok: a name or value from the save, or already translated
         }
         let known = fusion.and_then(|_| pif::mon(&cx.text(&f("@species"))?));
         let mut types: Vec<String> = match &known {
@@ -320,7 +320,7 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, info: Option<&Info>, m: &str, id: &st
             facts.push(crate::i18n::trf("Ability: {0}", &[&nice(&a)]));
         }
         if !facts.is_empty() {
-            ui.label(RichText::new(facts.join("  \u{00B7}  ")).size(crate::theme::size::CAPTION).color(ui.visuals().weak_text_color()));
+            ui.label(RichText::new(facts.join("  \u{00B7}  ")).size(crate::theme::size::CAPTION).color(crate::theme::dim(ui)));
         }
         if let (Some(c), Some(t)) = (cx.num(&f("@hp")), cx.num(&f("@totalhp")).filter(|&t| t > 0.0)) {
             meter(ui, "HP", c, t, Color32::from_rgb(80, 180, 90));
@@ -357,7 +357,7 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, info: Option<&Info>, m: &str, id: &st
             }
         });
         if known.is_none() && cx.get(&f("@species_data/@base_stats")).is_none() {
-            ui.weak(tr("This save doesn't carry the species' data (older game versions): a level is refused when the growth rates this Pokémon could have disagree on its Exp., and the stats shown here change when the game next works them out (on a level-up)."));
+            ui.label(RichText::new(tr("This save doesn't carry the species' data (older game versions): a level is refused when the growth rates this Pokémon could have disagree on its Exp., and the stats shown here change when the game next works them out (on a level-up).")).color(crate::theme::dim(ui)));
         }
         ui.add_space(4.0);
         stats_table(ui, cx, m, id, STATS.map(|(k, label, stat)| (k.to_string(), label, stat)));
@@ -477,7 +477,7 @@ pub(super) fn nickname_row(ui: &mut Ui, cx: &mut GameCtx, m: &str, max: usize, e
     // What is being typed can differ from what is set: a space at the end, or nothing yet.
     let key = egui::Id::new(("pif_nick", m));
     let mut text = ui.data(|d| d.get_temp::<String>(key)).unwrap_or(cur);
-    let edit = egui::TextEdit::singleline(&mut text).char_limit(max).hint_text(tr("(none)")).desired_width(row_width(ui, 8.0));
+    let edit = egui::TextEdit::singleline(&mut text).char_limit(max).hint_text(tr("(none)")).desired_width(row_width(ui, 8.0)).margin(egui::Margin::symmetric(4.0, 4.0));
     let r = widgets::named(ui.add_enabled(cx.can_edit(&p), edit), egui::WidgetType::TextEdit, &tr("Nickname"));
     if r.changed() {
         let new = text.trim();

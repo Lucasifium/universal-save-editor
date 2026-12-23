@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Faint text, chips and dialogs are easier to read in both themes, maps can be moved and zoomed from the keyboard, and screen readers now name the items in inventory grids.
 - WEBFISHING: tick the lures, bait, clothes, looks and titles you own.
 - Neon White: medals, gifts and best times for every level and side quest, plus missions and level rushes.
 - My Time at Sandrock: knowledge points and friendships.
