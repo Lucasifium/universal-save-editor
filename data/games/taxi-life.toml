@@ -1,0 +1,30 @@
+name = "Taxi Life: A City Driving Simulator"
+tab = "Career"
+accent = [240, 200, 50]
+kind = "Unreal Engine save (CarpoolCareerSave)"
+markers = ["/AutoCareerSnapshots"]
+subtitle = '''Career0.sav from %LOCALAPPDATA%\TaxiLife\Saved\SaveGames. Money (in cents), experience, skill points and skill levels of every autosave and save in the career file. The first autosave is the newest. Close the game first.'''
+tiles = [["Money", "/AutoCareerSnapshots/0/BasePlayerStateSaveData/Money"], ["Experience", "/AutoCareerSnapshots/0/BasePlayerStateSaveData/Experience"]]
+
+[[sections]]
+title = "Newest autosave"
+rows = [
+    ["Money", "/AutoCareerSnapshots/0/BasePlayerStateSaveData/Money"],
+    ["Experience", "/AutoCareerSnapshots/0/BasePlayerStateSaveData/Experience"],
+    ["Skill points", "/AutoCareerSnapshots/0/BasePlayerStateSaveData/PerksProgression/SkillPoints"],
+]
+
+[[tables]]
+title = "Autosaves"
+path = "/AutoCareerSnapshots"
+cols = [["Money", "/BasePlayerStateSaveData/Money"], ["Experience", "/BasePlayerStateSaveData/Experience"], ["Skill points", "/BasePlayerStateSaveData/PerksProgression/SkillPoints"]]
+
+[[tables]]
+title = "Your own saves"
+path = "/ManualCareerSnapshots"
+cols = [["Money", "/BasePlayerStateSaveData/Money"], ["Experience", "/BasePlayerStateSaveData/Experience"], ["Skill points", "/BasePlayerStateSaveData/PerksProgression/SkillPoints"]]
+
+[[tables]]
+title = "Skill levels, autosaves"
+path = "/AutoCareerSnapshots"
+cols = [["Driving", "/BasePlayerStateSaveData/PerksProgression/DrivingLevel"], ["Ride hailing", "/BasePlayerStateSaveData/PerksProgression/RideHailingLevel"], ["Maintenance", "/BasePlayerStateSaveData/PerksProgression/MaintenanceLevel"], ["Company", "/BasePlayerStateSaveData/PerksProgression/CompanyLevel"], ["Law obedience", "/BasePlayerStateSaveData/PerksProgression/LawObedienceLevel"]]

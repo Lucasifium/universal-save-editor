@@ -339,7 +339,7 @@ fn regions(p: &[u8]) -> Option<Vec<(usize, usize)>> {
     let mut out = Vec::new();
     let mut at = HEAD_2;
     let mut last = HEAD_2;
-    while let Some(i) = p[at..].windows(8).position(|w| w == b"CHKS\0\0\0\x14") {
+    while let Some(i) = crate::fmt::find_bytes(&p[at..], b"CHKS\0\0\0\x14") {
         let c = at + i;
         let len = be32(p, c + 8)? as usize;
         if len < 20 || c + 20 > p.len() || c + 20 < len || c + 20 - len < last || out.len() >= 64 {

@@ -110,13 +110,13 @@ pub fn property_type(f: usize, early: bool) -> (&'static str, usize) {
 /// the ones the game rolls on Pals, plus species and rare-only ones.
 pub fn passives() -> &'static [(&'static str, &'static str)] {
     static LIST: std::sync::OnceLock<Vec<(&'static str, &'static str)>> = std::sync::OnceLock::new();
-    LIST.get_or_init(|| table(include_str!("data/palworld_passives.tsv")))
+    LIST.get_or_init(|| table(crate::packed_text!("fmt/data/palworld_passives.tsv")))
 }
 
 /// Pal species, as (character id, English name).
 pub fn species() -> &'static [(&'static str, &'static str)] {
     static LIST: std::sync::OnceLock<Vec<(&'static str, &'static str)>> = std::sync::OnceLock::new();
-    LIST.get_or_init(|| table(include_str!("data/palworld_pals.tsv")))
+    LIST.get_or_init(|| table(crate::packed_text!("fmt/data/palworld_pals.tsv")))
 }
 
 /// Total experience at each level from 1 (player, Pal).
@@ -185,7 +185,7 @@ pub struct Item {
 pub fn item(id: &str) -> Option<&'static Item> {
     static LIST: std::sync::OnceLock<std::collections::HashMap<String, Item>> = std::sync::OnceLock::new();
     let list = LIST.get_or_init(|| {
-        include_str!("data/palworld_items.tsv")
+        crate::packed_text!("fmt/data/palworld_items.tsv")
             .lines()
             .filter(|l| !l.starts_with('#'))
             .filter_map(|l| {

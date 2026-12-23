@@ -1,0 +1,44 @@
+name = "For the King II"
+tab = "Party"
+accent = [200, 160, 60]
+markers = ["/LocalStats/TOTAL_LORE", "/PartyCharacters"]
+subtitle = '''User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health, focus and action points of the party, and the gold, experience and items everyone carries. Close the game first.'''
+tiles = [["Lore", "/LocalStats/TOTAL_LORE"]]
+
+[[sections]]
+title = "Lore"
+rows = [["Lore", "/LocalStats/TOTAL_LORE"]]
+
+[[tables]]
+title = "Party"
+path = "/PartyCharacters"
+name = ["/Components/CharacterComponent/DisplayName"]
+cols = [["Health", "/Components/CharacterComponent/CurrentHealth"], ["Focus", "/Components/CharacterComponent/CurrentFocus"], ["Action points", "/Components/PlayerComponent/ActionPoints"]]
+
+[[tables]]
+title = "Belongings 1"
+path = "/PartyCharacters/0/Components/CharacterComponent/Things"
+name = ["/ConfigName"]
+cols = [["Count", "/_stackCount"]]
+names = [["CURRENCY_ADVENTURE", "Gold"], ["XP", "Experience"], ["*", "words"]]
+
+[[tables]]
+title = "Belongings 2"
+path = "/PartyCharacters/1/Components/CharacterComponent/Things"
+name = ["/ConfigName"]
+cols = [["Count", "/_stackCount"]]
+names = [["CURRENCY_ADVENTURE", "Gold"], ["XP", "Experience"], ["*", "words"]]
+
+[[tables]]
+title = "Belongings 3"
+path = "/PartyCharacters/2/Components/CharacterComponent/Things"
+name = ["/ConfigName"]
+cols = [["Count", "/_stackCount"]]
+names = [["CURRENCY_ADVENTURE", "Gold"], ["XP", "Experience"], ["*", "words"]]
+
+[[tables]]
+title = "Belongings 4"
+path = "/PartyCharacters/3/Components/CharacterComponent/Things"
+name = ["/ConfigName"]
+cols = [["Count", "/_stackCount"]]
+names = [["CURRENCY_ADVENTURE", "Gold"], ["XP", "Experience"], ["*", "words"]]

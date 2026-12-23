@@ -41,7 +41,7 @@ pub fn open(d: &[u8], path: &str) -> Option<(String, bool, Vec<u8>)> {
         return None;
     }
     let (json, tail) = all.split_at(all.len() - 32);
-    if !tail.iter().all(u8::is_ascii_hexdigit) || json.first() != Some(&b'{') || !json.windows(17).any(|w| w == b"\"characterDataMap") {
+    if !tail.iter().all(u8::is_ascii_hexdigit) || json.first() != Some(&b'{') || !crate::fmt::find_bytes(json, b"\"characterDataMap").is_some() {
         return None;
     }
     serde_json::from_slice::<serde_json::Value>(json).ok()?;

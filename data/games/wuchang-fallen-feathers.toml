@@ -1,0 +1,130 @@
+name = "WUCHANG: Fallen Feathers"
+tab = "Wuchang"
+accent = [150, 40, 50]
+markers = ["/playerstatu/player_number_prop/playerintprop.coin_soul", "/beibao_tool"]
+subtitle = '''maingame0.sav from %LOCALAPPDATA%\Project_Plague\Saved\<user ID>\GameSlots. Red Mercury, Red Mercury Essence, and every consumable and material carried or in storage. Close the game first.'''
+tiles = [["Red Mercury", "/playerstatu/player_number_prop/playerintprop.coin_soul"], ["Red Mercury Essence", "/playerstatu/player_number_prop/playerintprop.coin_skillpt"]]
+
+[[sections]]
+title = "Wuchang"
+rows = [["Red Mercury", "/playerstatu/player_number_prop/playerintprop.coin_soul"], ["Red Mercury Essence", "/playerstatu/player_number_prop/playerintprop.coin_skillpt"], ["Madness", "/playerstatu/player_number_prop/playerintprop.klesa"], ["Red Mercury left where you fell", "/soulpackage/count"]]
+
+[[lists]]
+title = "Consumables"
+path = "/beibao_tool/number"
+shape = "map"
+names = [
+    ["20001", "Ancient Chisel"],
+    ["20002", "Aurum Ancient Chisel"],
+    ["20003", "Vermillion Ancient Chisel"],
+    ["20004", "Jade Ancient Chisel"],
+    ["20005", "Cyan Feather Chisel"],
+    ["20010", "Maddening Incense"],
+    ["20011", "Manna Vase"],
+    ["20012", "Bamboo Lantern"],
+    ["20013", "Temperance"],
+    ["20017", "Full-Grown Red Mercury"],
+    ["20018", "Glistering Red Mercury"],
+    ["20019", "Blood of Changhong"],
+    ["20020", "Steamed Bunny Bun"],
+    ["20021", "Bloodied Steamed Bunny Bun"],
+    ["20022", "Medicinal Powder"],
+    ["20025", "Health Pill"],
+    ["20026", "Raven Pill"],
+    ["20027", "Soulgrass"],
+    ["20028", "Recovery Pill"],
+    ["20029", "White Jade Dumpling"],
+    ["20030", "True Origin Pill"],
+    ["20031", "Dough Figurine of Mu Guiying"],
+    ["20032", "Dough Figurine of Yang Zongbao"],
+    ["20033", "Candied Haws"],
+    ["20034", "Medicine Residue"],
+    ["20035", "Lantern Fruit"],
+    ["20036", "Crimson Lantern Fruit"],
+    ["20037", "Special Pill"],
+    ["20038", "Half Vitalitus Pill"],
+    ["20039", "Red Blood"],
+    ["20040", "Flameward Pill"],
+    ["20041", "Stormward Pill"],
+    ["20042", "Fixed Origin Pill"],
+    ["20043", "Kong Wine"],
+    ["20044", "Soft Rush"],
+    ["20045", "Soft Rush Flowers"],
+    ["20046", "Burnt Meat"],
+    ["20047", "Vitalitus Pill"],
+    ["20048", "Everblend Brew"],
+    ["20049", "Cured Jerky"],
+    ["20050", "Zhenwu Temple Elixir"],
+    ["20060", "Topaz Lotus Seed"],
+    ["20061", "Emerald Lotus Seed"],
+    ["20062", "Purple Camellia"],
+    ["20063", "Sapphire Lotus Seed"],
+    ["20064", "Fire Lotus Seed"],
+    ["20065", "Mind Lotus Seed"],
+    ["20066", "Poison Neutralizer"],
+    ["20067", "Arnica Ointment"],
+    ["20068", "Spicy Soup"],
+    ["20069", "Cornucopia Elixir"],
+    ["20080", "Flying Dagger"],
+    ["20081", "Blight Dagger"],
+    ["20082", "Breaking Flying Dagger"],
+    ["20083", "Corrupted Flying Dagger"],
+    ["20084", "Fiery Flying Dagger"],
+    ["20085", "Thundering Flying Dagger"],
+    ["20090", "Fire Pot"],
+    ["20091", "Niter Fire Pot"],
+    ["20110", "Divination Crescent"],
+    ["20220", "Red Mercury Sprout"],
+    ["20221", "Budding Red Mercury"],
+    ["20222", "Red Mercury Shoot"],
+    ["20223", "Growing Red Mercury"],
+    ["20224", "Full-Grown Red Mercury"],
+    ["20225", "Crystallized Red Mercury"],
+    ["20226", "Glistering Red Mercury"],
+    ["20227", "Flawless Red Mercury"],
+    ["20228", "Blood of Changhong"],
+    ["20229", "Blood of Wangdi"],
+    ["20230", "Ring of Samsara - Cause"],
+    ["20231", "Ring of Samsara - Effect"],
+    ["20232", "Ring of Samsara - Rebirth"],
+    ["20233", "Avian Tear"],
+    ["20234", "Contaminated Crystal"],
+    ["20266", "Bone Whistle"],
+    ["20270", "Feather Pearl"],
+    ["20271", "Crimson Feather Pearl"],
+    ["20281", "Bamboo Shoot"],
+    ["20282", "Autumn Feather"],
+    ["20300", "Red Jade Wine"],
+    ["20310", "Plumed Branch"],
+    ["20320", "Golden Feather Pearl"],
+]
+
+[[lists]]
+title = "Materials"
+path = "/beibao_materials/number"
+shape = "map"
+names = [
+    ["22000", "Lost Remains"],
+    ["22010", "Forgotten Remembrance"],
+    ["22020", "Bo Blood"],
+    ["22107", "Faint Red Feather"],
+    ["22108", "Brilliant Red Feather"],
+    ["22109", "Radiant Red Feather"],
+    ["22110", "Lustrous Red Feather"],
+    ["22140", "Sharpnel Bomb"],
+    ["22150", "Trinity Bell"],
+    ["22151", "Divine Gift"],
+    ["22152", "Fragment of the Divine Gift"],
+]
+
+[[lists]]
+title = "Consumables in storage"
+path = "/beibao_tool_cangku/number"
+shape = "map"
+names_from = "Consumables"
+
+[[lists]]
+title = "Materials in storage"
+path = "/beibao_materials_cangku/number"
+shape = "map"
+names_from = "Materials"

@@ -1,7 +1,9 @@
-//! Homeworld: Deserts of Kharak `.sbsave` and `.sbfleet`: the stream lz4-net writes. A row of
+//! Homeworld: Deserts of Kharak (`.sbsave`, `.sbfleet`) and Rise of Industry (`.sav`): the
+//! stream lz4-net writes. A row of
 //! chunks, each with three numbers of seven bits a byte (flags, the size unpacked and, for a
 //! packed chunk, the size packed) and its bytes: one LZ4 block, or the plain text where packing
-//! gained nothing. The game writes JSON text in chunks of 1 MiB.
+//! gained nothing. Homeworld writes JSON text and Rise of Industry its objects, both in chunks
+//! of 1 MiB.
 
 use std::sync::Arc;
 
@@ -63,7 +65,7 @@ pub fn maybe(d: &[u8]) -> bool {
     // brace) the game's JSON opens with.
     let mut at = 0;
     let (flags, size, packed) = (number(d, &mut at), number(d, &mut at), number(d, &mut at));
-    matches!(flags, Some(1 | 3)) && size.is_some_and(|n| (64..=CHUNK).contains(&n)) && packed.is_some_and(|n| n > 0 && n <= d.len() - at) && d.get(at).is_some_and(|b| b >> 4 > 2) && d[at..].iter().take(4).any(|&b| b == b'\n')
+    matches!(flags, Some(1 | 3)) && size.is_some_and(|n| (64..=CHUNK).contains(&n)) && packed.is_some_and(|n| n > 0 && n <= d.len() - at) && d.get(at).is_some_and(|b| b >> 4 > 2) && (d[at..].iter().take(4).any(|&b| b == b'\n') || d[at + 1..].get(4..).is_some_and(|d| d.starts_with(super::rise_of_industry::HEAD)))
 }
 
 pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
@@ -75,8 +77,8 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
         chunk(d, &mut at, &mut text)?;
         ends.push((at, text.len()));
     }
-    let first = text.trim_ascii_start().first();
-    if !matches!(first, Some(b'[' | b'{')) || !text[..text.len().min(400)].windows(8).any(|w| w == b"SaveLoad") {
+    let homeworld = matches!(text.trim_ascii_start().first(), Some(b'[' | b'{')) && crate::fmt::find_bytes(&text[..text.len().min(400)], b"SaveLoad").is_some();
+    if !homeworld && !super::rise_of_industry::looks(&text) {
         return None;
     }
     Some((Packed { file: Arc::new(d.to_vec()), original: Arc::new(text.clone()), ends }, text))

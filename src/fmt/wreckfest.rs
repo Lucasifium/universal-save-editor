@@ -25,7 +25,7 @@ const PAINT: &[u8] = b"sccv\x01\0\0\0\x01\0\0\0";
 /// The empty tournament-events chunk that ends the 'leot' block, right before the fame counter.
 const NEOT_EMPTY: &[u8] = b"neot\x06\x00\x00\x00\x00\x00\x00\x00";
 
-fn crc32c(d: &[u8]) -> u32 {
+pub fn crc32c(d: &[u8]) -> u32 {
     let mut crc = 0xFFFF_FFFFu32;
     for &b in d {
         crc ^= u32::from(b);
@@ -135,7 +135,7 @@ fn fame_at(d: &[u8]) -> Option<usize> {
     let mut end = d.len();
     while let Some(pos) = d[..end].windows(NEOT_EMPTY.len()).rposition(|w| w == NEOT_EMPTY) {
         let off = pos + NEOT_EMPTY.len();
-        if d.get(off + 5..off + 9) == Some(b"nrpu") && d[..pos].windows(4).any(|w| w == b"leot") {
+        if d.get(off + 5..off + 9) == Some(b"nrpu") && crate::fmt::find_bytes(&d[..pos], b"leot").is_some() {
             return Some(off);
         }
         end = pos + NEOT_EMPTY.len() - 1;

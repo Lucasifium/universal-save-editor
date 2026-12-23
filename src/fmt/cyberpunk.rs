@@ -33,7 +33,7 @@ fn sections(tail: &[u8]) -> Option<Vec<Section>> {
         return None;
     }
     // The table's position is stored just before "DONE" — as a file offset; find "EDON".
-    let at = tail.windows(4).position(|w| w == b"EDON")?;
+    let at = crate::fmt::find_bytes(tail, b"EDON")?;
     let mut q = at + 4;
     let packed = |q: &mut usize| -> Option<i64> {
         let b = *tail.get(*q)?;
@@ -226,7 +226,7 @@ const POINTS: [(&str, &str); 3] = [
 ];
 
 /// FNV-1a 64 of a stat name (how `StatsSystem` names its stat modifiers).
-fn fnv1a64(s: &str) -> u64 {
+pub fn fnv1a64(s: &str) -> u64 {
     s.bytes().fold(0xcbf2_9ce4_8422_2325, |h, b| (h ^ u64::from(b)).wrapping_mul(0x100_0000_01b3))
 }
 
@@ -246,7 +246,7 @@ fn stat_copies(data: &[u8], head: usize, secs: &[Section]) -> std::collections::
     let mut hits: std::collections::HashMap<u64, Vec<usize>> = Default::default();
     if let Some((o, b)) = node(data, head, secs, "StatsSystem") {
         let mut pos = 0;
-        while let Some(k) = b.get(pos..).and_then(|r| r.windows(TAG.len()).position(|w| w == TAG)) {
+        while let Some(k) = b.get(pos..).and_then(|r| crate::fmt::find_bytes(r, TAG)) {
             let at = pos + k + TAG.len();
             pos = at;
             if let Some(h) = b.get(at..at + 8).filter(|_| at + 16 <= b.len()) {
@@ -482,7 +482,7 @@ pub mod tests {
         for n in 0..raw.len() {
             let _ = crate::formats::decode_with(&raw[..n], &crate::formats::Options::default());
         }
-        let tail_at = raw.windows(4).position(|w| w == b"EDON").unwrap();
+        let tail_at = crate::fmt::find_bytes(&raw, b"EDON").unwrap();
         for k in tail_at..raw.len() - 8 {
             let mut bad = raw.clone();
             bad[k] = 0xFF;

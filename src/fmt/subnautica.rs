@@ -33,7 +33,7 @@ fn items() -> &'static [Item] {
             let mut f = l.split('\t');
             Some(Item { class: f.next()?, cells: f.next()?.parse().ok()?, plain: f.next()? == "a", name: f.next()? })
         };
-        include_str!("data/subnautica_items.tsv").lines().filter(|l| !l.starts_with('#')).filter_map(row).collect()
+        crate::packed_text!("fmt/data/subnautica_items.tsv").lines().filter(|l| !l.starts_with('#')).filter_map(row).collect()
     })
 }
 
@@ -397,7 +397,7 @@ fn fresh_id(d: &[u8], seed: u32) -> String {
         let h = Sha256::new().chain_update(d).chain_update(n.to_le_bytes()).finalize();
         let x: String = h.iter().take(16).map(|b| format!("{b:02x}")).collect();
         let id = format!("{}-{}-4{}-a{}-{}", &x[..8], &x[8..12], &x[13..16], &x[17..20], &x[20..32]);
-        if !d.windows(36).any(|w| w == id.as_bytes()) {
+        if crate::fmt::find_bytes(d, id.as_bytes()).is_none() {
             return id;
         }
         n = n.wrapping_add(1000);

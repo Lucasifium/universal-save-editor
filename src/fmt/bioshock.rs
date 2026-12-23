@@ -50,7 +50,7 @@ pub fn unpack(d: &[u8]) -> Option<(Chunks, Vec<u8>)> {
     let mut chunks = Vec::new();
     let mut p = 16;
     let mut q = 16;
-    while let Some(i) = d[q..].windows(4).position(|w| w == MAGIC).map(|i| i + q) {
+    while let Some(i) = crate::fmt::find_bytes(&d[q..], &MAGIC).map(|i| i + q) {
         q = i + 4;
         let Some((raw, bs, end)) = chunk(d, i) else { continue };
         view.extend(&d[p..i - 4]);

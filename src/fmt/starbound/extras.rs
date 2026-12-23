@@ -74,7 +74,7 @@ struct Table {
 }
 
 static TABLE: LazyLock<Table> = LazyLock::new(|| {
-    let rows: Vec<Item> = include_str!("../data/starbound_items.tsv")
+    let rows: Vec<Item> = crate::packed_text!("fmt/data/starbound_items.tsv")
         .lines()
         .filter_map(|l| {
             let mut c = l.split('\t');

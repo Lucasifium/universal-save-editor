@@ -12,6 +12,8 @@ use serde_json::{Map, Number, Value};
 use std::collections::{HashMap, HashSet};
 use std::sync::Arc;
 
+mod texts;
+
 pub trait Backend: std::fmt::Debug + Send + Sync {
     /// Produce the file bytes with `changes` (leaf id, new value) applied.
     /// With no changes this must reproduce the original data.
@@ -1303,7 +1305,6 @@ mod tests {
 
     #[test]
     fn field_ranges_are_found_by_probing() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let view = serde_json::json!({"level": 5, "gold": 7, "name": "x", "special": 3, "crc32": 1});
         let editable: HashMap<String, usize> = [("/level".to_string(), 0), ("/gold".to_string(), 1), ("/name".to_string(), 2)].into();

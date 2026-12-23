@@ -1,0 +1,22 @@
+name = "Black Book"
+tab = "Vasilisa"
+accent = [110, 90, 150]
+kind = "Easy Save 3 data"
+markers = ["/autosave/value/CurrentMoney", "/autosave/value/CurrentSins"]
+subtitle = '''savefile from AppData\LocalLow\Morteshka\Black Book\Saves. Money, experience, sins and the day of both autosaves, and how many of each item you carry. Close the game first.'''
+tiles = [["Money", "/autosave/value/CurrentMoney"], ["Experience", "/autosave/value/CurrentExp"], ["Sins", "/autosave/value/CurrentSins"]]
+
+[[sections]]
+title = "Autosave"
+rows = [["Money", "/autosave/value/CurrentMoney"], ["Experience", "/autosave/value/CurrentExp"], ["Skill points spent", "/autosave/value/SpentSkillPoints"], ["Sins", "/autosave/value/CurrentSins"], ["Day", "/autosave/value/MapDay"]]
+
+[[sections]]
+title = "Home autosave"
+rows = [["Money", "/autosaveizba/value/CurrentMoney"], ["Experience", "/autosaveizba/value/CurrentExp"], ["Skill points spent", "/autosaveizba/value/SpentSkillPoints"], ["Sins", "/autosaveizba/value/CurrentSins"], ["Day", "/autosaveizba/value/MapDay"]]
+
+[[tables]]
+title = "Items"
+path = "/autosave/value/Items"
+name = ["/Type"]
+cols = [["Count", "/Quantity"]]
+names = [["*", "words"]]

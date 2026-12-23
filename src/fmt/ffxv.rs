@@ -285,7 +285,7 @@ fn item_names() -> &'static std::collections::HashMap<u32, String> {
     static T: std::sync::OnceLock<std::collections::HashMap<u32, String>> = std::sync::OnceLock::new();
     T.get_or_init(|| {
         let mut by_id = std::collections::HashMap::new();
-        for l in include_str!("data/ffxv_items.tsv").lines().filter(|l| !l.starts_with('#')) {
+        for l in crate::packed_text!("fmt/data/ffxv_items.tsv").lines().filter(|l| !l.starts_with('#')) {
             let Some((id, name)) = l.split_once('\t') else { continue };
             if let Ok(id) = id.parse::<u32>() {
                 by_id.insert(id, name.trim().to_string());

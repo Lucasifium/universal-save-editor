@@ -1,0 +1,37 @@
+name = "Gloomhaven"
+tab = "Party"
+accent = [130, 90, 60]
+kind = ".NET BinaryFormatter (CMapState)"
+markers = ["/MapParty/Characters", "/MapParty/ProsperityXP"]
+subtitle = '''Campaign_*.dat from AppData\LocalLow\FlamingFowlStudios\Gloomhaven\GloomSaves. Each mercenary's gold, experience, level and perk points, the prosperity, reputation (from -20 to 20) and party gold. Close the game first.'''
+tiles = [["Prosperity", "/MapParty/ProsperityXP"], ["Reputation", "/MapParty/Reputation"]]
+
+[[sections]]
+title = "Party"
+rows = [["Prosperity", "/MapParty/ProsperityXP"], ["Reputation", "/MapParty/Reputation"], ["Party gold", "/MapParty/m_PartyGold"], ["Gold donated to the temple", "/TempleState/GoldDonated"]]
+
+[[tables]]
+title = "Mercenaries"
+path = "/MapParty/Characters"
+name = ["/CharacterName", "/CharacterID"]
+cols = [["Gold", "/m_CharacterGold"], ["Experience", "/EXP"], ["Level", "/Level"], ["Perk points", "/PerkPoints"], ["Perk checks", "/PerkChecks"], ["Donations", "/Donations"]]
+names = [
+    ["*", "words"],
+    ["BruteID", "Brute"],
+    ["TinkererID", "Tinkerer"],
+    ["SpellweaverID", "Spellweaver"],
+    ["ScoundrelID", "Scoundrel"],
+    ["CragheartID", "Cragheart"],
+    ["MindthiefID", "Mindthief"],
+    ["SunkeeperID", "Sunkeeper"],
+    ["QuartermasterID", "Quartermaster"],
+    ["SummonerID", "Summoner"],
+    ["NightshroudID", "Nightshroud"],
+    ["PlagueheraldID", "Plagueherald"],
+    ["BerserkerID", "Berserker"],
+    ["SoothsingerID", "Soothsinger"],
+    ["DoomstalkerID", "Doomstalker"],
+    ["SawbonesID", "Sawbones"],
+    ["ElementalistID", "Elementalist"],
+    ["BeastTyrantID", "Beast Tyrant"],
+]

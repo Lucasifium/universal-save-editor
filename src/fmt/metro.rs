@@ -192,7 +192,7 @@ fn item_name(d: &[u8], at: usize) -> Option<usize> {
 pub fn looks(d: &[u8]) -> bool {
     // Level saves only (about 200 KB): an auto save (1 MB and up) also lists the items lying
     // around the level, which aren't the player's.
-    d.len() > 1000 && d.len() < 600_000 && matches!(d.get(4..9), Some(b"2033\\") | Some(b"2034\\")) | matches!(d.get(4..7), Some(b"m3\\")) && d.windows(5).any(|w| w == b"ammo_")
+    d.len() > 1000 && d.len() < 600_000 && matches!(d.get(4..9), Some(b"2033\\") | Some(b"2034\\")) | matches!(d.get(4..7), Some(b"m3\\")) && crate::fmt::find_bytes(d, b"ammo_").is_some()
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {

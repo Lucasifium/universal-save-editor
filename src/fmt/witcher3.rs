@@ -66,7 +66,7 @@ fn names(d: &[u8]) -> Option<Names> {
 }
 
 fn find(hay: &[u8], needle: &[u8]) -> Option<usize> {
-    hay.windows(needle.len()).position(|w| w == needle)
+    crate::fmt::find_bytes(hay, needle)
 }
 
 /// One story fact: its name and where its value is (a single entry's i16).
@@ -258,7 +258,7 @@ fn item_kinds() -> &'static HashMap<&'static str, ItemKind> {
     T.get_or_init(|| {
         let mut group = OTHER;
         let mut out = HashMap::new();
-        for l in include_str!("data/witcher3_items.tsv").lines() {
+        for l in crate::packed_text!("fmt/data/witcher3_items.tsv").lines() {
             if let Some(g) = l.strip_prefix('#') {
                 group = g;
                 continue;
@@ -283,7 +283,7 @@ struct Card {
 fn cards() -> &'static Vec<Card> {
     static T: OnceLock<Vec<Card>> = OnceLock::new();
     T.get_or_init(|| {
-        include_str!("data/witcher3_gwent.tsv")
+        crate::packed_text!("fmt/data/witcher3_gwent.tsv")
             .lines()
             .filter_map(|l| {
                 let mut f = l.split('\t');
@@ -296,7 +296,7 @@ fn cards() -> &'static Vec<Card> {
 /// The names of the item groups and Gwent decks, for the translation check.
 #[allow(dead_code)] // only the tests call it
 pub fn group_names() -> Vec<&'static str> {
-    let groups = include_str!("data/witcher3_items.tsv").lines().filter_map(|l| l.strip_prefix('#'));
+    let groups = crate::packed_text!("fmt/data/witcher3_items.tsv").lines().filter_map(|l| l.strip_prefix('#'));
     let mut out: Vec<&str> = groups.chain(cards().iter().map(|c| c.deck)).collect();
     out.sort_unstable();
     out.dedup();
