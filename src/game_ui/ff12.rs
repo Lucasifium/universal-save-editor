@@ -10,6 +10,7 @@ use crate::theme;
 use crate::widgets::{checkbox, ListBox};
 use eframe::egui::{self, RichText, Ui};
 use serde_json::Value;
+use crate::widgets::ScrollLock;
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let names: Vec<String> = PARTY.iter().map(|n| n.to_string()).collect();
@@ -64,7 +65,7 @@ pub(super) fn ticks(ui: &mut Ui, cx: &mut GameCtx, base: &str, all: &str) {
 fn setup(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
     let Some(Value::Object(m)) = cx.get(base) else { return };
     let rows: Vec<String> = m.keys().cloned().collect();
-    egui::ScrollArea::horizontal().id_salt(("ff12_gambits", base)).show(ui, |ui| {
+    egui::ScrollArea::horizontal().id_salt(("ff12_gambits", base)).show_wide(ui, |ui| {
         egui::Grid::new(("ff12_gambit_grid", base)).num_columns(4).spacing([14.0, 4.0]).striped(true).show(ui, |ui| {
             for h in ["", tr("On"), tr("Condition"), tr("Action")] {
                 ui.strong(h); // i18n-ok: translated above
