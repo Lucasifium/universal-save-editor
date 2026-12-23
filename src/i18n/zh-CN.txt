@@ -31777,7 +31777,7 @@ Meteor level 2
 = Meteor 等级2
 
 Michelle
-= Michelle
+= 米歇尔
 
 Mission
 = 任务
@@ -32113,7 +32113,7 @@ Grit
 = Grit
 
 Pink
-= Pink
+= 粉色
 
 Pace
 = Pace
@@ -56543,8 +56543,8 @@ Creativity
 Aspiration score
 = 志向分数
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= 存档文件夹中以关卡命名的 .sav 文件。生命值、护甲和弹药。请先关闭游戏。
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= 存档文件夹中你所在关卡的 .sav 文件。生命值、护甲和弹药。请先关闭游戏。
 
 10mm bullets
 = 10毫米子弹
@@ -59425,8 +59425,8 @@ User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health,
 Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
 = 游戏界面：学识，队伍的生命值、专注和行动点，以及每个人携带的金币、经验和物品
 
-Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
-= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save 中的 Macro。信用点、已解锁的角色和武器、装备组合、声望和代币。请先关闭游戏。
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Marco, Eri and Fio are there from the start and show as Off. Close the game first.
+= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save 中的 Macro。信用点、已解锁的角色和武器、装备组合、声望和代币。马可、艾莉和菲奥一开始就能用，显示为“关”。请先关闭游戏。
 
 Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
 = 游戏界面：信用点、已解锁的角色和武器、装备组合、声望和代币
@@ -62513,3 +62513,120 @@ Lisa
 
 Lumber
 = 木材
+
+Opened
+= 已开启
+
+Freezer ammo
+= 冷冻枪弹药
+
+Rack
+= 货架
+
+Immune
+= 免疫
+
+Fists
+= 徒手
+
+Thrown
+= 投掷武器
+
+Camera
+= 相机
+
+Gift
+= 礼物
+
+Detonator
+= 引爆器
+
+Changes on its own
+= 自动变化
+
+All done
+= 全部完成
+
+Sunny
+= 晴
+
+Cloudy
+= 多云
+
+Rainy
+= 雨
+
+Foggy
+= 雾
+
+Extra sunny
+= 大晴
+
+Hurricane
+= 飓风
+
+Extra sunny (Los Santos)
+= 大晴（Los Santos）
+
+Sunny (Los Santos)
+= 晴（Los Santos）
+
+Extra sunny with smog (Los Santos)
+= 大晴，有雾霾（Los Santos）
+
+Sunny with smog (Los Santos)
+= 晴，有雾霾（Los Santos）
+
+Cloudy (Los Santos)
+= 多云（Los Santos）
+
+Sunny (San Fierro)
+= 晴（San Fierro）
+
+Extra sunny (San Fierro)
+= 大晴（San Fierro）
+
+Cloudy (San Fierro)
+= 多云（San Fierro）
+
+Rainy (San Fierro)
+= 雨（San Fierro）
+
+Foggy (San Fierro)
+= 雾（San Fierro）
+
+Sunny (Las Venturas)
+= 晴（Las Venturas）
+
+Extra sunny (Las Venturas)
+= 大晴（Las Venturas）
+
+Cloudy (Las Venturas)
+= 多云（Las Venturas）
+
+Extra sunny (countryside)
+= 大晴（乡村）
+
+Sunny (countryside)
+= 晴（乡村）
+
+Cloudy (countryside)
+= 多云（乡村）
+
+Rainy (countryside)
+= 雨（乡村）
+
+Extra sunny (desert)
+= 大晴（沙漠）
+
+Sunny (desert)
+= 晴（沙漠）
+
+Sandstorm (desert)
+= 沙尘暴（沙漠）
+
+Tower
+= 塔楼
+
+Defensive
+= 防御

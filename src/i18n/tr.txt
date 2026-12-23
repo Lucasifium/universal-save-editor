@@ -32110,7 +32110,7 @@ Grit
 = Grit
 
 Pink
-= Pink
+= Pembe
 
 Pace
 = Hız
@@ -40055,7 +40055,7 @@ Potence
 = Potence
 
 Presence
-= Presence
+= Varlık
 
 Protean
 = Protean
@@ -47678,7 +47678,7 @@ Snapshots in the world
 = Dünyadaki fotoğraflar
 
 Unique jumps found
-= Bulunan özel atlayışlar
+= Bulunan benzersiz atlayışlar
 
 Unique jumps in the world
 = Dünyadaki özel atlayışlar
@@ -56837,8 +56837,8 @@ Creativity
 Aspiration score
 = Hedef puanı
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= Bir kaydın klasöründeki, bölümün adını taşıyan .sav dosyası. Sağlık, zırh ve mühimmat. Önce oyunu kapat.
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= Bir kaydın klasöründeki, bulunduğun bölümün .sav dosyası. Sağlık, zırh ve mühimmat. Önce oyunu kapat.
 
 10mm bullets
 = 10 mm mermi
@@ -59377,8 +59377,8 @@ User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health,
 Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
 = Oyun ekranı: bilgi, grubun sağlığı, odağı ve eylem puanları ile herkesin taşıdığı altın, deneyim ve eşyalar
 
-Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
-= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save içindeki Macro. Krediler, açılmış karakterler ve silahlar, donanımlar, prestij ve jetonlar. Önce oyunu kapat.
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Marco, Eri and Fio are there from the start and show as Off. Close the game first.
+= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save içindeki Macro. Krediler, açılmış karakterler ve silahlar, donanımlar, prestij ve jetonlar. Marco, Eri ve Fio baştan beri vardır ve "Kapalı" görünür. Önce oyunu kapat.
 
 Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
 = Oyun ekranı: krediler, açılmış karakterler ve silahlar, donanımlar, prestij ve jetonlar
@@ -62427,3 +62427,120 @@ Lisa
 
 Lumber
 = Kereste
+
+Opened
+= Erişilebilir
+
+Freezer ammo
+= Dondurucu silah mühimmatı
+
+Rack
+= Raf
+
+Immune
+= Bağışık
+
+Fists
+= Yumruklar
+
+Thrown
+= Fırlatılanlar
+
+Camera
+= Kamera
+
+Gift
+= Hediye
+
+Detonator
+= Ateşleyici
+
+Changes on its own
+= Kendiliğinden değişir
+
+All done
+= Hepsi tamamlandı
+
+Sunny
+= Güneşli
+
+Cloudy
+= Bulutlu
+
+Rainy
+= Yağmurlu
+
+Foggy
+= Sisli
+
+Extra sunny
+= Çok güneşli
+
+Hurricane
+= Kasırga
+
+Extra sunny (Los Santos)
+= Çok güneşli (Los Santos)
+
+Sunny (Los Santos)
+= Güneşli (Los Santos)
+
+Extra sunny with smog (Los Santos)
+= Çok güneşli, dumanlı (Los Santos)
+
+Sunny with smog (Los Santos)
+= Güneşli, dumanlı (Los Santos)
+
+Cloudy (Los Santos)
+= Bulutlu (Los Santos)
+
+Sunny (San Fierro)
+= Güneşli (San Fierro)
+
+Extra sunny (San Fierro)
+= Çok güneşli (San Fierro)
+
+Cloudy (San Fierro)
+= Bulutlu (San Fierro)
+
+Rainy (San Fierro)
+= Yağmurlu (San Fierro)
+
+Foggy (San Fierro)
+= Sisli (San Fierro)
+
+Sunny (Las Venturas)
+= Güneşli (Las Venturas)
+
+Extra sunny (Las Venturas)
+= Çok güneşli (Las Venturas)
+
+Cloudy (Las Venturas)
+= Bulutlu (Las Venturas)
+
+Extra sunny (countryside)
+= Çok güneşli (kırsal)
+
+Sunny (countryside)
+= Güneşli (kırsal)
+
+Cloudy (countryside)
+= Bulutlu (kırsal)
+
+Rainy (countryside)
+= Yağmurlu (kırsal)
+
+Extra sunny (desert)
+= Çok güneşli (çöl)
+
+Sunny (desert)
+= Güneşli (çöl)
+
+Sandstorm (desert)
+= Kum fırtınası (çöl)
+
+Tower
+= Kule
+
+Defensive
+= Savunma

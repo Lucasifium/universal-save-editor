@@ -40055,7 +40055,7 @@ Potence
 = Potence
 
 Presence
-= Presence
+= Присутствие
 
 Protean
 = Protean
@@ -56551,8 +56551,8 @@ Creativity
 Aspiration score
 = Очки стремления
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= Файл .sav с названием уровня из папки сохранения. Здоровье, броня и боеприпасы. Сначала закройте игру.
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= Файл .sav уровня, на котором вы находитесь, из папки сохранения. Здоровье, броня и боеприпасы. Сначала закройте игру.
 
 10mm bullets
 = Патроны 10 мм
@@ -59481,8 +59481,8 @@ User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health,
 Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
 = Экран игры: знания, здоровье, концентрация и очки действий отряда, а также золото, опыт и предметы каждого
 
-Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
-= Macro из AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Кредиты, открытые персонажи и оружие, наборы, престиж и жетоны. Сначала закройте игру.
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Marco, Eri and Fio are there from the start and show as Off. Close the game first.
+= Macro из AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Кредиты, открытые персонажи и оружие, наборы, престиж и жетоны. Марко, Эри и Фио доступны с самого начала и отмечены как «Выкл.». Сначала закройте игру.
 
 Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
 = Экран игры: кредиты, открытые персонажи и оружие, наборы, престиж и жетоны
@@ -62515,3 +62515,120 @@ Emblems
 
 Lisa
 = Лиза
+
+Opened
+= Доступно
+
+Freezer ammo
+= Заряды замораживателя
+
+Rack
+= Стеллаж
+
+Immune
+= Иммунитет
+
+Fists
+= Кулаки
+
+Thrown
+= Метательное
+
+Camera
+= Фотоаппарат
+
+Gift
+= Подарок
+
+Detonator
+= Детонатор
+
+Changes on its own
+= Меняется само
+
+All done
+= Все пройдены
+
+Sunny
+= Солнечно
+
+Cloudy
+= Облачно
+
+Rainy
+= Дождливо
+
+Foggy
+= Туманно
+
+Extra sunny
+= Очень солнечно
+
+Hurricane
+= Ураган
+
+Extra sunny (Los Santos)
+= Очень солнечно (Los Santos)
+
+Sunny (Los Santos)
+= Солнечно (Los Santos)
+
+Extra sunny with smog (Los Santos)
+= Очень солнечно, смог (Los Santos)
+
+Sunny with smog (Los Santos)
+= Солнечно, смог (Los Santos)
+
+Cloudy (Los Santos)
+= Облачно (Los Santos)
+
+Sunny (San Fierro)
+= Солнечно (San Fierro)
+
+Extra sunny (San Fierro)
+= Очень солнечно (San Fierro)
+
+Cloudy (San Fierro)
+= Облачно (San Fierro)
+
+Rainy (San Fierro)
+= Дождливо (San Fierro)
+
+Foggy (San Fierro)
+= Туманно (San Fierro)
+
+Sunny (Las Venturas)
+= Солнечно (Las Venturas)
+
+Extra sunny (Las Venturas)
+= Очень солнечно (Las Venturas)
+
+Cloudy (Las Venturas)
+= Облачно (Las Venturas)
+
+Extra sunny (countryside)
+= Очень солнечно (сельская местность)
+
+Sunny (countryside)
+= Солнечно (сельская местность)
+
+Cloudy (countryside)
+= Облачно (сельская местность)
+
+Rainy (countryside)
+= Дождливо (сельская местность)
+
+Extra sunny (desert)
+= Очень солнечно (пустыня)
+
+Sunny (desert)
+= Солнечно (пустыня)
+
+Sandstorm (desert)
+= Песчаная буря (пустыня)
+
+Tower
+= Башня
+
+Defensive
+= Защита

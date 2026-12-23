@@ -56508,8 +56508,8 @@ Creativity
 Aspiration score
 = Pontos de aspiração
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= O arquivo .sav com o nome da fase, da pasta de um save. Vida, armadura e munição. Feche o jogo antes.
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= O arquivo .sav da fase em que você está, da pasta de um save. Vida, armadura e munição. Feche o jogo antes.
 
 10mm bullets
 = Balas 10 mm
@@ -59438,8 +59438,8 @@ User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health,
 Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
 = Tela do jogo: saber, a vida, o foco e os pontos de ação do grupo, e o ouro, a experiência e os itens de cada um
 
-Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
-= Macro de AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Créditos, personagens e armas liberados, equipamentos, prestígio e fichas. Feche o jogo primeiro.
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Marco, Eri and Fio are there from the start and show as Off. Close the game first.
+= Macro de AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Créditos, personagens e armas liberados, equipamentos, prestígio e fichas. Marco, Eri e Fio estão disponíveis desde o início e aparecem como "Desativadas". Feche o jogo primeiro.
 
 Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
 = Tela do jogo: créditos, personagens e armas liberados, equipamentos, prestígio e fichas
@@ -62437,3 +62437,120 @@ Lisa
 
 Lumber
 = Madeira
+
+Opened
+= Aberto
+
+Freezer ammo
+= Munição da arma congelante
+
+Rack
+= Prateleira
+
+Immune
+= Imune
+
+Fists
+= Punhos
+
+Thrown
+= Arremesso
+
+Camera
+= Câmera
+
+Gift
+= Presente
+
+Detonator
+= Detonador
+
+Changes on its own
+= Muda sozinho
+
+All done
+= Todas concluídas
+
+Sunny
+= Ensolarado
+
+Cloudy
+= Nublado
+
+Rainy
+= Chuvoso
+
+Foggy
+= Com neblina
+
+Extra sunny
+= Muito ensolarado
+
+Hurricane
+= Furacão
+
+Extra sunny (Los Santos)
+= Muito ensolarado (Los Santos)
+
+Sunny (Los Santos)
+= Ensolarado (Los Santos)
+
+Extra sunny with smog (Los Santos)
+= Muito ensolarado com smog (Los Santos)
+
+Sunny with smog (Los Santos)
+= Ensolarado com smog (Los Santos)
+
+Cloudy (Los Santos)
+= Nublado (Los Santos)
+
+Sunny (San Fierro)
+= Ensolarado (San Fierro)
+
+Extra sunny (San Fierro)
+= Muito ensolarado (San Fierro)
+
+Cloudy (San Fierro)
+= Nublado (San Fierro)
+
+Rainy (San Fierro)
+= Chuvoso (San Fierro)
+
+Foggy (San Fierro)
+= Com neblina (San Fierro)
+
+Sunny (Las Venturas)
+= Ensolarado (Las Venturas)
+
+Extra sunny (Las Venturas)
+= Muito ensolarado (Las Venturas)
+
+Cloudy (Las Venturas)
+= Nublado (Las Venturas)
+
+Extra sunny (countryside)
+= Muito ensolarado (campo)
+
+Sunny (countryside)
+= Ensolarado (campo)
+
+Cloudy (countryside)
+= Nublado (campo)
+
+Rainy (countryside)
+= Chuvoso (campo)
+
+Extra sunny (desert)
+= Muito ensolarado (deserto)
+
+Sunny (desert)
+= Ensolarado (deserto)
+
+Sandstorm (desert)
+= Tempestade de areia (deserto)
+
+Tower
+= Torre
+
+Defensive
+= Defensiva

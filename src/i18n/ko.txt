@@ -31776,7 +31776,7 @@ Meteor level 2
 = Meteor 레벨 2
 
 Michelle
-= Michelle
+= 미셸
 
 Mission
 = 미션
@@ -32112,7 +32112,7 @@ Grit
 = Grit
 
 Pink
-= Pink
+= 분홍색
 
 Pace
 = Pace
@@ -40060,7 +40060,7 @@ Potence
 = Potence
 
 Presence
-= Presence
+= 존재감
 
 Protean
 = Protean
@@ -47683,7 +47683,7 @@ Snapshots in the world
 = 월드의 사진
 
 Unique jumps found
-= 찾은 유니크 점프
+= 찾은 고유 점프
 
 Unique jumps in the world
 = 월드의 유니크 점프
@@ -57670,8 +57670,8 @@ Creativity
 Aspiration score
 = 열망 점수
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= 세이브 폴더에 있는, 레벨 이름이 붙은 .sav 파일. 체력, 방어구, 탄약. 먼저 게임을 종료하세요.
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= 세이브 폴더에 있는, 지금 있는 레벨의 .sav 파일. 체력, 방어구, 탄약. 먼저 게임을 종료하세요.
 
 10mm bullets
 = 10mm 탄약
@@ -60600,8 +60600,8 @@ User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health,
 Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
 = 게임 화면: 전승, 파티의 체력, 집중력, 행동 포인트, 각자가 가진 골드, 경험치, 아이템
 
-Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
-= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save의 Macro. 크레딧, 잠금 해제된 캐릭터와 무기, 장비 구성, 프레스티지, 토큰. 먼저 게임을 종료하세요.
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Marco, Eri and Fio are there from the start and show as Off. Close the game first.
+= AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save의 Macro. 크레딧, 잠금 해제된 캐릭터와 무기, 장비 구성, 프레스티지, 토큰. 마르코, 에리, 피오는 처음부터 쓸 수 있어 "끔"(으)로 표시됩니다. 먼저 게임을 종료하세요.
 
 Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
 = 게임 화면: 크레딧, 잠금 해제된 캐릭터와 무기, 장비 구성, 프레스티지, 토큰
@@ -63625,3 +63625,120 @@ Bought for the saloon
 
 Vehicles you can drive
 = 운전할 수 있는 차량
+
+Opened
+= 열림
+
+Freezer ammo
+= 냉동총 탄약
+
+Rack
+= 선반
+
+Immune
+= 면역
+
+Fists
+= 맨손
+
+Thrown
+= 투척 무기
+
+Camera
+= 카메라
+
+Gift
+= 선물
+
+Detonator
+= 기폭 장치
+
+Changes on its own
+= 저절로 바뀜
+
+All done
+= 모두 완료
+
+Sunny
+= 맑음
+
+Cloudy
+= 흐림
+
+Rainy
+= 비
+
+Foggy
+= 안개
+
+Extra sunny
+= 매우 맑음
+
+Hurricane
+= 허리케인
+
+Extra sunny (Los Santos)
+= 매우 맑음 (Los Santos)
+
+Sunny (Los Santos)
+= 맑음 (Los Santos)
+
+Extra sunny with smog (Los Santos)
+= 매우 맑음, 스모그 (Los Santos)
+
+Sunny with smog (Los Santos)
+= 맑음, 스모그 (Los Santos)
+
+Cloudy (Los Santos)
+= 흐림 (Los Santos)
+
+Sunny (San Fierro)
+= 맑음 (San Fierro)
+
+Extra sunny (San Fierro)
+= 매우 맑음 (San Fierro)
+
+Cloudy (San Fierro)
+= 흐림 (San Fierro)
+
+Rainy (San Fierro)
+= 비 (San Fierro)
+
+Foggy (San Fierro)
+= 안개 (San Fierro)
+
+Sunny (Las Venturas)
+= 맑음 (Las Venturas)
+
+Extra sunny (Las Venturas)
+= 매우 맑음 (Las Venturas)
+
+Cloudy (Las Venturas)
+= 흐림 (Las Venturas)
+
+Extra sunny (countryside)
+= 매우 맑음 (시골)
+
+Sunny (countryside)
+= 맑음 (시골)
+
+Cloudy (countryside)
+= 흐림 (시골)
+
+Rainy (countryside)
+= 비 (시골)
+
+Extra sunny (desert)
+= 매우 맑음 (사막)
+
+Sunny (desert)
+= 맑음 (사막)
+
+Sandstorm (desert)
+= 모래 폭풍 (사막)
+
+Tower
+= 탑
+
+Defensive
+= 방어

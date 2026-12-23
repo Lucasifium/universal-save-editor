@@ -40060,7 +40060,7 @@ Potence
 = Potence
 
 Presence
-= Presence
+= Presenza
 
 Protean
 = Protean
@@ -56511,8 +56511,8 @@ Creativity
 Aspiration score
 = Punti aspirazione
 
-The .sav file named after the level, from the folder of a save. Health, armor and ammo. Close the game first.
-= Il file .sav con il nome del livello, dalla cartella di un salvataggio. Salute, armatura e munizioni. Chiudi prima il gioco.
+The .sav file of the level you are in, from the folder of a save. Health, armor and ammo. Close the game first.
+= Il file .sav del livello in cui ti trovi, dalla cartella di un salvataggio. Salute, armatura e munizioni. Chiudi prima il gioco.
 
 10mm bullets
 = Proiettili 10 mm
@@ -59441,8 +59441,8 @@ User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore, the health,
 Game screen: lore, the health, focus and action points of the party, and the gold, experience and items everyone carries
 = Schermata del gioco: sapere, salute, concentrazione e punti azione del gruppo, e oro, esperienza e oggetti di ognuno
 
-Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Close the game first.
-= Macro da AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Crediti, personaggi e armi sbloccati, equipaggiamenti, prestigio e gettoni. Chiudi prima il gioco.
+Macro from AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Credits, which characters and weapons are unlocked, loadouts, prestige and tokens. Marco, Eri and Fio are there from the start and show as Off. Close the game first.
+= Macro da AppData\LocalLow\Leikir Studio\Metal Slug Tactics\Save. Crediti, personaggi e armi sbloccati, equipaggiamenti, prestigio e gettoni. Marco, Eri e Fio ci sono dall'inizio e risultano "Disattivato". Chiudi prima il gioco.
 
 Game screen: credits, which characters and weapons are unlocked, loadouts, prestige and tokens
 = Schermata del gioco: crediti, personaggi e armi sbloccati, equipaggiamenti, prestigio e gettoni
@@ -62440,3 +62440,120 @@ Lisa
 
 Lumber
 = Legname
+
+Opened
+= Aperto
+
+Freezer ammo
+= Munizioni dell'arma congelante
+
+Rack
+= Scaffale
+
+Immune
+= Immune
+
+Fists
+= Pugni
+
+Thrown
+= Da lancio
+
+Camera
+= Fotocamera
+
+Gift
+= Regalo
+
+Detonator
+= Detonatore
+
+Changes on its own
+= Cambia da solo
+
+All done
+= Tutte completate
+
+Sunny
+= Soleggiato
+
+Cloudy
+= Nuvoloso
+
+Rainy
+= Piovoso
+
+Foggy
+= Nebbioso
+
+Extra sunny
+= Molto soleggiato
+
+Hurricane
+= Uragano
+
+Extra sunny (Los Santos)
+= Molto soleggiato (Los Santos)
+
+Sunny (Los Santos)
+= Soleggiato (Los Santos)
+
+Extra sunny with smog (Los Santos)
+= Molto soleggiato con smog (Los Santos)
+
+Sunny with smog (Los Santos)
+= Soleggiato con smog (Los Santos)
+
+Cloudy (Los Santos)
+= Nuvoloso (Los Santos)
+
+Sunny (San Fierro)
+= Soleggiato (San Fierro)
+
+Extra sunny (San Fierro)
+= Molto soleggiato (San Fierro)
+
+Cloudy (San Fierro)
+= Nuvoloso (San Fierro)
+
+Rainy (San Fierro)
+= Piovoso (San Fierro)
+
+Foggy (San Fierro)
+= Nebbioso (San Fierro)
+
+Sunny (Las Venturas)
+= Soleggiato (Las Venturas)
+
+Extra sunny (Las Venturas)
+= Molto soleggiato (Las Venturas)
+
+Cloudy (Las Venturas)
+= Nuvoloso (Las Venturas)
+
+Extra sunny (countryside)
+= Molto soleggiato (campagna)
+
+Sunny (countryside)
+= Soleggiato (campagna)
+
+Cloudy (countryside)
+= Nuvoloso (campagna)
+
+Rainy (countryside)
+= Piovoso (campagna)
+
+Extra sunny (desert)
+= Molto soleggiato (deserto)
+
+Sunny (desert)
+= Soleggiato (deserto)
+
+Sandstorm (desert)
+= Tempesta di sabbia (deserto)
+
+Tower
+= Torre
+
+Defensive
+= Difensiva

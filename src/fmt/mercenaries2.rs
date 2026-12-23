@@ -19,6 +19,8 @@ const SIZES: usize = 1120;
 const PACKED: usize = SIZES + 8;
 /// Where the two values shown in the menu are, and where the table has them.
 const MENU: [(usize, &str); 2] = [(24, "/tPmcInteriorData/tStockpileQty/money"), (28, "/tPmcData/nFuel")];
+/// More airstrikes of a kind than anyone could use.
+const MOST_STRIKES: f64 = 9999.0;
 /// Above this the money no longer fits the menu's number.
 const MOST: f64 = 1_000_000_000.0;
 
@@ -63,8 +65,9 @@ fn name(s: &str) -> Option<String> {
     }
 }
 
-/// The number of each airstrike is in two tables. Where both agree they are changed together.
-fn join(all: &Map<String, Value>, found: &mut Vec<(String, Span)>) {
+/// The number of each airstrike is in two tables. Where both agree they are shown once and
+/// changed together.
+fn join(all: &mut Map<String, Value>, found: &mut Vec<(String, Span)>) {
     let places: HashMap<&str, usize> = found.iter().enumerate().map(|(i, (p, _))| (p.as_str(), i)).collect();
     let mut pairs = vec![];
     let Some(strikes) = all.get("tPmcInteriorData").and_then(|v| v.get("tStockpileQty")).and_then(Value::as_object) else { return };
@@ -74,12 +77,16 @@ fn join(all: &Map<String, Value>, found: &mut Vec<(String, Span)>) {
         let second = places.get(stock.as_str());
         if let (Some(first), Some(second)) = (first, second) {
             if all["tPmcData"]["tStockpile"][name]["nAmt"] == *n {
-                pairs.push((*first, *second));
+                pairs.push((*first, *second, name.clone()));
             }
         }
     }
     let mut gone = HashSet::new();
-    for (first, second) in pairs {
+    for (first, second, name) in pairs {
+        // Left in the view, the copy would still show the old number after an edit.
+        if let Some(stock) = all["tPmcData"]["tStockpile"][&name].as_object_mut() {
+            stock.shift_remove("nAmt");
+        }
         let copy = found[second].1.at.clone();
         found[first].1.at.extend(copy);
         gone.insert(second);
@@ -105,7 +112,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             return None;
         }
         if line == "}" || line == "}," {
-            let (key, group) = open.pop()?;
+            let (key, mut group) = open.pop()?;
             match open.last_mut() {
                 Some(o) => {
                     o.1.insert(key, group.into());
@@ -115,7 +122,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
                     if !group.get("tPmcInteriorData").is_some_and(Value::is_object) {
                         return None;
                     }
-                    join(&group, &mut found);
+                    join(&mut group, &mut found);
                     return (at == d.len()).then(|| spans::finish(d, group.into(), found, KIND));
                 }
             }
@@ -133,14 +140,19 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         }
         let value = rest.strip_suffix(',').unwrap_or(rest);
         let kind = if matches!(value, "true" | "false") { Kind::Truth } else { Kind::Six(-MOST, MOST) };
-        let group = &mut open.last_mut()?.1;
+        let (outer, group) = open.last_mut()?;
+        let strike = key == "nAmt" || outer == "tStockpileQty";
         if group.contains_key(&key) {
             return None;
         }
         match spans::read(value.as_bytes(), kind) {
             Some(v) => {
                 // Neither goes below nothing, and the menu's copy could not hold it.
-                let kind = if matches!(key.as_str(), "money" | "nFuel") { Kind::Six(0.0, MOST) } else { kind };
+                let kind = match key.as_str() {
+                    "money" | "nFuel" => Kind::Six(0.0, MOST),
+                    _ if strike => Kind::Six(0.0, v.as_f64().map_or(MOST_STRIKES, |n| n.max(MOST_STRIKES))),
+                    _ => kind,
+                };
                 group.insert(key.clone(), v);
                 let path = open.iter().skip(1).map(|(k, _)| k).chain([&key]);
                 let path = path.map(|k| format!("/{}", k.replace('~', "~0").replace('/', "~1"))).collect();
@@ -194,8 +206,11 @@ mod tests {
         assert!(t.view_and_editable().1.get("/tPmcData/tStockpile/moab/nAmt").is_none());
         t.set("/tPmcInteriorData/tStockpileQty/moab", json!(7)).unwrap();
         let again = parse(&t.to_bytes().unwrap()).unwrap();
+        assert_eq!(again.view, t.view, "reads back as it was edited");
         assert_eq!(again.view["tPmcInteriorData"]["tStockpileQty"]["moab"], json!(7));
-        assert_eq!(again.view["tPmcData"]["tStockpile"]["moab"]["nAmt"], json!(7));
+        let text = String::from_utf8(t.to_bytes().unwrap()).unwrap();
+        assert_eq!(text.matches("7.000000").count(), 2);
+        assert!(t.set("/tPmcInteriorData/tStockpileQty/moab", json!(-1)).is_err());
     }
 
     #[test]
