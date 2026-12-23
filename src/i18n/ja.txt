@@ -64282,6 +64282,99 @@ This save fits more than one game:
 These games keep their saves the same way. Pick the one you play.
 = これらのゲームはセーブの形式が同じです。遊んでいるゲームを選んでください。
 
+# DuckTales: Remastered
+
+save0.sav from %APPDATA%\\Wayforward Technologies\\DuckTales, one file per slot. Money. Close the game first.
+= %APPDATA%\Wayforward Technologies\DuckTales の save0.sav（スロットごとに 1 ファイル）。お金。先にゲームを閉じてください。
+Scrooge
+= スクルージ
+
+# Kaze and the Wild Masks
+
+savefile.kaz from the game's Steam cloud folder. Levels. Close the game first.
+= ゲームの Steam クラウドフォルダーにある savefile.kaz。ステージ。先にゲームを閉じてください。
+Game screen: levels
+= ゲーム画面: ステージ
+Bonus 1
+= ボーナス 1
+Bonus 2
+= ボーナス 2
+
+# Ben 10: Power Trip
+
+SaveData0.save from AppData\\LocalLow\\PHL Collective\\Ben 10-2. Alien points and alien upgrades. Close the game first.
+= AppData\LocalLow\PHL Collective\Ben 10-2 の SaveData0.save。エイリアンポイント、エイリアンの強化。先にゲームを閉じてください。
+Game screen: alien points and alien upgrades
+= ゲーム画面: エイリアンポイント、エイリアンの強化
+Alien points
+= エイリアンポイント
+Alien upgrades (0 to 3)
+= エイリアンの強化（0～3）
+Heatblast
+= Heatblast
+Four Arms
+= Four Arms
+Cannonbolt
+= Cannonbolt
+Grey Matter
+= Grey Matter
+Wildvine
+= Wildvine
+XLR8
+= XLR8
+Upgrade (Mechamorph)
+= Upgrade (Mechamorph)
+Diamondhead
+= Diamondhead
+Overflow
+= Overflow
+Stinkfly
+= Stinkfly
+Omnitrix
+= Omnitrix
+
+# Gato Roboto
+
+save0.ini to save2.ini from %LOCALAPPDATA%\\GatoRoboto_patch_1_1\\default. Maximum health and palettes. Close the game first.
+= %LOCALAPPDATA%\GatoRoboto_patch_1_1\default の save0.ini～save2.ini。最大体力、パレット。先にゲームを閉じてください。
+Game screen: maximum health and palettes
+= A最大体力、パレット
+Palette 2
+= パレット 2
+Palette 3
+= パレット 3
+Palette 4
+= パレット 4
+Palette 5
+= パレット 5
+Palette 6
+= パレット 6
+Palette 7
+= パレット 7
+Palette 8
+= パレット 8
+Palette 9
+= パレット 9
+Palette 10
+= パレット 10
+Palette 11
+= パレット 11
+Palette 12
+= パレット 12
+Palette 13
+= パレット 13
+Palette 14
+= パレット 14
+Palette 15
+= パレット 15
+Palettes
+= パレット
+K
+= K
+Z
+= Z
+Kiki
+= キキ
 *.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest. Close the game first.
 = Documents\My Games\Amnesia Rebirth\Main\<user> の *.sav。タシが持っているすべての物の数（マッチブック、オイル、アヘンチンキなど）。先にゲームを終了してください。
 

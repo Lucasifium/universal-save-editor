@@ -1,0 +1,34 @@
+name = "Gato Roboto"
+tab = "Kiki"
+accent = [240, 240, 240]
+markers = ["/maxhp", "/palette_id", "/vents_cleared"]
+subtitle = '''save0.ini to save2.ini from %LOCALAPPDATA%\GatoRoboto_patch_1_1\default. Maximum health and palettes. Close the game first.'''
+tiles = [
+    ["Maximum health", "/maxhp"],
+    ["Completion (%)", "/completion"],
+]
+
+[[sections]]
+title = "Kiki"
+rows = [
+    ["Maximum health", "/maxhp"],
+]
+
+[[sections]]
+title = "Palettes"
+rows = [
+    ["Palette 2", "/palette2"],
+    ["Palette 3", "/palette3"],
+    ["Palette 4", "/palette4"],
+    ["Palette 5", "/palette5"],
+    ["Palette 6", "/palette6"],
+    ["Palette 7", "/palette7"],
+    ["Palette 8", "/palette8"],
+    ["Palette 9", "/palette9"],
+    ["Palette 10", "/palette10"],
+    ["Palette 11", "/palette11"],
+    ["Palette 12", "/palette12"],
+    ["Palette 13", "/palette13"],
+    ["Palette 14", "/palette14"],
+    ["Palette 15", "/palette15"],
+]
