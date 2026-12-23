@@ -10,6 +10,7 @@ use crate::i18n::{tr, trf};
 use crate::widgets::{self, ListBox};
 use eframe::egui::{self, Ui};
 use serde_json::{json, Map, Value};
+use crate::widgets::ScrollLock;
 
 const AREAS: [(&str, &str); 4] = [("deck", "Draw pile"), ("hand", "Hand"), ("discard", "Discard pile"), ("play", "In play")];
 
@@ -310,7 +311,7 @@ pub fn held(ui: &mut Ui, cx: &mut GameCtx, title: &str, area: &str) {
             return;
         }
         let stickers = ["eternal", "perishable", "rental"].iter().any(|k| cards.iter().any(|(_, p)| cx.get(&format!("{p}/ability/{k}")).is_some_and(Value::is_boolean)));
-        egui::ScrollArea::horizontal().id_salt(("bal_held", title)).show(ui, |ui| {
+        egui::ScrollArea::horizontal().id_salt(("bal_held", title)).show_wide(ui, |ui| {
             egui::Grid::new(("bal_cards", title)).num_columns(4).striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
                 widgets::header_row(ui, title, [tr("Name"), tr("Sells for"), tr("Edition"), if jokers && stickers { tr("Stickers") } else { "" }]);
                 for (_, p) in &cards {

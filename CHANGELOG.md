@@ -23,6 +23,11 @@
 - Tales of Symphonia: GameCube saves now open too.
 - Rogue Galaxy: new screen for zehn, hunter points and the whole party (PlayStation 2).
 - Suikoden IV: new screen for potch, characters, rune levels and items (PlayStation 2).
+- Gato Roboto: new screen for maximum health and the colour palettes.
+- Ben 10: Power Trip: new screen for alien points and the upgrade level of each alien.
+- Kaze and the Wild Masks: new screen for completed levels, bonus rooms and letters.
+- DuckTales: Remastered: new screen for the money you can spend.
+- Tables too wide for the window show a scroll bar, so no column goes unnoticed.
 - Cronos: The New Dawn: new screen for Energy, crafting resources and every stack of ammo and healing items.
 - Amnesia: Rebirth: new screen for matchbooks, oil, laudanum and everything else you carry.
 - Amnesia: The Bunker: new screen for health, generator fuel and everything in the bag.
