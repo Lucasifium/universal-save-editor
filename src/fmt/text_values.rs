@@ -16,6 +16,8 @@ enum Kind {
     Padded(i64, i64, usize),
     /// Off and on as `0` and `1`.
     Tick,
+    /// Off and on as `false` and `true`.
+    Flag,
     /// One bit of a number that is written with this many decimals.
     Bit(u32, usize),
 }
@@ -50,6 +52,7 @@ impl Backend for Text {
                 Kind::Decimal(_, _, places) => format!("{:.places$}", v.as_f64().unwrap_or_default()),
                 Kind::Padded(low, high, places) => format!("{:.places$}", crate::tree::int_in(v, low.into(), high.into(), "This")? as f64),
                 Kind::Tick => u8::from(v == &Value::Bool(true)).to_string(),
+                Kind::Flag => (v == &Value::Bool(true)).to_string(),
                 Kind::Bit(bit, places) => {
                     let at = bits.iter().position(|b| b.0 == leaf.at).unwrap_or_else(|| {
                         bits.push((leaf.at.clone(), number::<f64>(&self.raw, &leaf.at).unwrap_or_default() as u32, places));
@@ -93,8 +96,8 @@ impl Backend for Text {
             Kind::Whole(low, high) | Kind::Padded(low, high, _) => crate::tree::int_in(v, low.into(), high.into(), "This").map(|_| ()),
             Kind::Decimal(low, high, _) if v.as_f64().is_some_and(|n| (low..=high).contains(&n)) => Ok(()),
             Kind::Decimal(low, high, _) => Err(format!("must be between {low} and {high}")),
-            Kind::Tick | Kind::Bit(..) if v.is_boolean() => Ok(()),
-            Kind::Tick | Kind::Bit(..) => Err("must be on or off".into()),
+            Kind::Tick | Kind::Flag | Kind::Bit(..) if v.is_boolean() => Ok(()),
+            Kind::Tick | Kind::Flag | Kind::Bit(..) => Err("must be on or off".into()),
         }
     }
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -219,6 +222,12 @@ impl<'a> TextValues<'a> {
         if n <= 1 {
             self.edit(path, (n == 1).into(), Leaf { at, kind: Kind::Tick, count: None, around: None });
         }
+    }
+
+    /// Like `tick`, for a value written as `false` or `true`.
+    pub fn flag(&mut self, path: &[&str], at: Option<Range<usize>>) {
+        let Some((at, on)) = at.and_then(|at| Some((at.clone(), number::<bool>(self.raw, &at)?))) else { return };
+        self.edit(path, on.into(), Leaf { at, kind: Kind::Flag, count: None, around: None });
     }
 
     /// The text was packed inside `file`, and `put` writes the changed text back into it.

@@ -1,0 +1,72 @@
+name = "Heroes of Might and Magic II"
+tab = "Kingdoms"
+accent = [60, 110, 190]
+kind = "Heroes of Might and Magic II save (fheroes2)"
+markers = ["/Game/Map", "/Kingdoms/Blue/Mercury"]
+subtitle = '''A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\fheroes2\files\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.'''
+tiles = [
+    ["Map", "/Game/Map"],
+    ["Date", "/Game/Date"],
+]
+
+[[tables]]
+title = "Resources"
+path = "/Kingdoms"
+cols = [
+    ["Gold", "/Gold"],
+    ["Wood", "/Wood"],
+    ["Ore", "/Ore"],
+    ["Mercury", "/Mercury"],
+    ["Sulfur", "/Sulfur"],
+    ["Crystal", "/Crystal"],
+    ["Gems", "/Gems"],
+]
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+cols = [
+    ["Experience", "/Experience"],
+    ["Attack", "/Attack"],
+    ["Defense", "/Defense"],
+    ["Spell power", "/Spell power"],
+    ["Knowledge", "/Knowledge"],
+    ["Spell points", "/Spell points"],
+]
+
+[[tables]]
+title = "Hero skills"
+path = "/Skills"
+cols = [
+    ["Level", "/Level"],
+]
+
+[[tables]]
+title = "Armies"
+path = "/Armies"
+cols = [
+    ["Creature", "/Creature"],
+    ["Count", "/Count"],
+]
+
+[[tables]]
+title = "Artifacts"
+path = "/Artifacts"
+cols = [
+    ["Artifact", "/Artifact"],
+]
+
+[[tables]]
+title = "Castle garrisons"
+path = "/Garrisons"
+cols = [
+    ["Creature", "/Creature"],
+    ["Count", "/Count"],
+]
+
+[[tables]]
+title = "Creatures for hire"
+path = "/Castles"
+cols = [
+    ["Creatures for hire", "/Creatures for hire"],
+]

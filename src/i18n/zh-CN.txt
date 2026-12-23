@@ -56848,6 +56848,61 @@ Digipicks
 Game screen: credits, digipicks and the count of every carried resource, ammo, aid, food and junk item by name. Resources, ammo, aid and food can be added
 = 游戏界面：信用点、数字撬锁器，以及按名称列出的每种资源、弹药、药品、食物和杂物的数量。可以添加资源、弹药、药品和食物
 
+# More classic PC games
+
++2 Axe
+= 斧 +2
+
++2 Bow
+= 弓 +2
+
++2 Chain
+= 锁子甲 +2
+
++2 Plate
+= 板甲 +2
+
++2 Sword
+= 剑 +2
+
++4 Axe
+= 斧 +4
+
++4 Bow
+= 弓 +4
+
++4 Sword
+= 剑 +4
+
+2-H Sword
+= 双手剑
+
+A .HDR file from the game's SaveGames folder (the .MM9 file of the same name holds the map). Gold, experience, attributes, skills, spells and items of your four characters. Close the game first.
+= 游戏 SaveGames 文件夹中的 .HDR 文件（同名的 .MM9 文件保存地图）。四名角色的金币、经验、属性、技能、法术和物品。请先关闭游戏。
+
+A DKSAVE0.SAV to DKSAVE99.SAV file from the game's SAVES folder. Money, bank notes, reputation, attributes and skills of your party. Close the game first.
+= 游戏 SAVES 文件夹中的 DKSAVE0.SAV 至 DKSAVE99.SAV 文件。队伍的钱币、银行票据、声望、属性和技能。请先关闭游戏。
+
+A PLAYER1.U1 to PLAYER4.U1 file from the game's folder. Hit points, coin, food, attributes, gems, weapons, armor and spells. Close the game first.
+= 游戏文件夹中的 PLAYER1.U1 至 PLAYER4.U1 文件。生命值、钱币、食物、属性、宝石、武器、护甲和法术。请先关闭游戏。
+
+A SAVE.001 file from the SAVES folder of the game. Gold, rations, attributes, skills, spells and backpacks of everyone who can join you. Close the game first.
+= 游戏 SAVES 文件夹中的 SAVE.001 等文件。所有可加入同伴的金币、口粮、属性、技能、法术和背包。请先关闭游戏。
+
+A SAVEGAM0 to SAVEGAM9 file (.WL6, or .SOD from Spear of Destiny) from the game's folder. Lives, health, ammo, keys, weapon and score. Close the game first.
+= 游戏文件夹中的 SAVEGAM0 至 SAVEGAM9 文件（.WL6，Spear of Destiny 为 .SOD）。生命数、生命值、弹药、钥匙、武器和得分。请先关闭游戏。
+
+A Savegame file, QuickSave or Sherwood from Savegame\\Profile_001 in the game's folder (not the ones ending in _t, those are pictures). Money for the ransom, clovers, and the health, skills and supplies of every man. Close the game first.
+= 游戏文件夹 Savegame\\Profile_001 中的 Savegame、QuickSave 或 Sherwood 文件（以 _t 结尾的是图片，不是存档）。赎金、四叶草，以及每个人的生命值、技能和补给。请先关闭游戏。
+
+A U8SAVE.000 file from the SAVEGAME folder of the game. Hit points, mana, strength, dexterity and intelligence of the Avatar. Close the game first.
+= 游戏 SAVEGAME 文件夹中的 U8SAVE.000 等文件。圣者的生命值、法力、力量、敏捷和智力。请先关闭游戏。
+
+Added value
+= 附加值
+
+# SiN
+
 
 
 Monsties
@@ -58501,6 +58556,348 @@ None trained.
 Apples
 = 苹果
 
+Artifice
+= 机巧
+
+Avatar
+= 圣者
+
+Backpack charges
+= 背包物品充能
+
+Bank notes
+= 银行票据
+
+Bell of Courage
+= 勇气之钟
+
+Best weapon
+= 最佳武器
+
+Blue gem
+= 蓝宝石
+
+Book of Truth
+= 真理之书
+
+Candle of Love
+= 爱之烛
+
+Coin
+= 钱币
+
+Critical hit
+= 致命一击
+
+Design 1
+= 设计 1
+
+Design 2
+= 设计 2
+
+Design 3
+= 设计 3
+
+Design 4
+= 设计 4
+
+Design 5
+= 设计 5
+
+Design 6
+= 设计 6
+
+Divine Favor
+= 神恩
+
+EOBDATA.SAV from the game's folder. Hit points, food, level, experience and attributes of your party. Close the game first.
+= 游戏文件夹中的 EOBDATA.SAV。队伍的生命值、食物、等级、经验和属性。请先关闭游戏。
+
+Edged Weapon
+= 刃类武器
+
+Emperor
+= 皇帝
+
+Enemies spared
+= 放过的敌人
+
+Equipped charges
+= 装备充能
+
+Exotic
+= 异国武器
+
+Factories
+= 工厂
+
+Flail Weapon
+= 连枷类武器
+
+Full name
+= 全名
+
+Galaxy
+= 银河
+
+Game screen: gold, food, virtues, runes, stones, quest items, reagents, spells, weapons, armor and your companions, from the PC version and ScummVM
+= 游戏界面：金币、食物、美德、符文、石头、任务物品、施法材料、法术、武器、护甲和同伴，支持 PC 版和 ScummVM
+
+Game screen: gold, health, mana, the quality and material of weapons and armor, ammunition and spell levels
+= 游戏界面：金币、生命值、法力、武器与护甲的品质和材质、弹药和法术等级
+
+Game screen: gold, levels, experience, attributes, all 23 skills and 48 spells, and every item in the backpacks by name
+= 游戏界面：金币、等级、经验、属性、全部 23 项技能和 48 个法术，以及背包中每件物品的名称
+
+Game screen: gold, rations, experience, attributes, skills, spells and backpack items of every companion
+= 游戏界面：每名同伴的金币、口粮、经验、属性、技能、法术和背包物品
+
+Game screen: hit points, coin, experience, food, attributes, gems, weapons, armor and spells
+= 游戏界面：生命值、钱币、经验、食物、属性、宝石、武器、护甲和法术
+
+Game screen: hit points, experience, attributes, gold, food, gems, keys, powders, weapons and armor of every character
+= 游戏界面：每个角色的生命值、经验、属性、金币、食物、宝石、钥匙、粉末、武器和护甲
+
+Game screen: hit points, food, level, experience, attributes and alignment of every character
+= 游戏界面：每个角色的生命值、食物、等级、经验、属性和阵营
+
+Game screen: hit points, gold, experience, food, attributes, torches, keys, tools, weapons, armor, spells and items
+= 游戏界面：生命值、金币、经验、食物、属性、火把、钥匙、工具、武器、护甲、法术和物品
+
+Game screen: hit points, mana, strength, dexterity and intelligence
+= 游戏界面：生命值、法力、力量、敏捷和智力
+
+Game screen: level, experience, attributes, gold, gems, food and every item of your characters by name
+= 游戏界面：等级、经验、属性、金币、宝石、食物，以及角色每件物品的名称
+
+Game screen: lives, health, ammo, keys, weapon, score and difficulty, in Spear of Destiny too
+= 游戏界面：生命数、生命值、弹药、钥匙、武器、得分和难度，也支持 Spear of Destiny
+
+Game screen: money, bank notes, reputation, the philosopher's stone, and the attributes and 19 skills of your party
+= 游戏界面：钱币、银行票据、声望、贤者之石，以及队伍的属性和 19 项技能
+
+Game screen: money, clovers, score, and the health, combat and archery skill and supplies of every merry man
+= 游戏界面：金钱、四叶草、得分，以及每个人的生命值、战斗与箭术技能和补给
+
+Game screen: treasury, race, difficulty, the people, factories and missile bases of your colonies, ships in orbit and the money of your rivals
+= 游戏界面：国库、种族、难度，殖民地的人口、工厂和导弹基地，轨道上的舰船，以及对手的资金
+
+Gold key
+= 金钥匙
+
+Green gem
+= 绿宝石
+
+Healing herbs
+= 草药
+
+Highest attributes
+= 属性上限
+
+Honesty
+= 诚实
+
+Humility
+= 谦卑
+
+Impact Weapon
+= 打击类武器
+
+Key of Courage
+= 勇气之钥
+
+Key of Love
+= 爱之钥
+
+Key of Truth
+= 真理之钥
+
+Learned skills
+= 已学技能
+
+Life points
+= 生命点数
+
+Magic resistance
+= 魔法抗性
+
+Magic talent
+= 魔法天赋
+
+Max spell points
+= 法术点数上限
+
+Men so far
+= 累计人数
+
+Merry men
+= 绿林好汉
+
+Missile Weapon
+= 射击类武器
+
+Missile bases
+= 导弹基地
+
+More weapons
+= 更多武器
+
+Most people
+= 人口上限
+
+Nets
+= 网
+
+PARTY.SAV from the game's folder, or a slot of ScummVM (ultima4.000 and up). Gold, food, virtues, runes, stones, quest items, reagents, spells and your companions. A virtue at 0 means you have become an Avatar in it. Close the game first.
+= 游戏文件夹中的 PARTY.SAV，或 ScummVM 的存档（ultima4.000 及之后）。金币、食物、美德、符文、石头、任务物品、施法材料、法术和同伴。美德为 0 表示你已在该美德上成为圣者。请先关闭游戏。
+
+PARTY.SAV, ultima4.000 and up
+= PARTY.SAV、ultima4.000 及之后
+
+Pfennigs
+= 芬尼
+
+Philosopher's stone
+= 贤者之石
+
+Plate
+= 板甲
+
+Player.plr from a folder inside the game's Save folder. Gold, health, mana, what your weapons and armor are made of, ammunition and spell levels. Close the game first.
+= 游戏 Save 文件夹内各子文件夹中的 Player.plr。金币、生命值、法力、武器与护甲的材质、弹药和法术等级。请先关闭游戏。
+
+Powders
+= 粉末
+
+Pure potions used
+= 已用纯净药水
+
+Purses
+= 钱袋
+
+ROSTER.ULT or PARTY.ULT from the game's folder. While a party is on its journey its characters are in PARTY.ULT. Gold, food, attributes, weapons and armor. Close the game first.
+= 游戏文件夹中的 ROSTER.ULT 或 PARTY.ULT。队伍在旅途中时，其角色保存在 PARTY.ULT 中。金币、食物、属性、武器和护甲。请先关闭游戏。
+
+Ranged combat
+= 远程战斗
+
+Rations
+= 口粮
+
+Read/Write
+= 读写
+
+Red gem
+= 红宝石
+
+Religion
+= 宗教
+
+Rivals
+= 对手
+
+Runes and stones
+= 符文与石头
+
+SAVE1.GAM to SAVE7.GAM from the game's folder (version 1.3). Number 7 is the game you left last. Treasury, colonies, ships in orbit and the money of your rivals. Close the game first.
+= 游戏文件夹中的 SAVE1.GAM 至 SAVE7.GAM（1.3 版）。7 号是你最后离开的游戏。国库、殖民地、轨道上的舰船和对手的资金。请先关闭游戏。
+
+Sacrifice
+= 牺牲
+
+Second class experience
+= 第二职业经验
+
+Second class level
+= 第二职业等级
+
+Sextants
+= 六分仪
+
+Ship designs
+= 舰船设计
+
+Ships in orbit
+= 轨道上的舰船
+
+Silver Horn
+= 银号角
+
+Silver key
+= 银钥匙
+
+Skull of Mondain
+= 蒙代恩的头骨
+
+Sling
+= 投石索
+
+Speak Common
+= 通用语
+
+Speak Latin
+= 拉丁语
+
+Spell level
+= 法术等级
+
+Spirituality
+= 灵性
+
+Strength (%)
+= 力量（%）
+
+The PLAYER file from the game's folder. Hit points, gold, food, attributes, supplies, weapons, armor, spells and items. Close the game first.
+= 游戏文件夹中的 PLAYER 文件。生命值、金币、食物、属性、补给、武器、护甲、法术和物品。请先关闭游戏。
+
+The ROSTER.DAT file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= 游戏文件夹中的 ROSTER.DAT 文件。在旅店等候的每个角色的等级、属性、金币、宝石、食物和物品。请先关闭游戏。
+
+The ROSTER.DTA file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= 游戏文件夹中的 ROSTER.DTA 文件。在旅店等候的每个角色的等级、属性、金币、宝石、食物和物品。请先关闭游戏。
+
+Third class experience
+= 第三职业经验
+
+Third class level
+= 第三职业等级
+
+Thrown Weapon
+= 投掷类武器
+
+Torches
+= 火把
+
+Valor
+= 英勇
+
+Virtues
+= 美德
+
+Wasp nests
+= 马蜂窝
+
+Waste
+= 废料
+
+Wheel of H.M.S. Cape
+= 开普号的舵轮
+
+White gem
+= 白宝石
+
+Woodwise
+= 林地知识
+
+A SAVEENGN.00 to SAVEENGN.09 file from the game's ARENA folder. Gold, experience, health, attributes, potions, charges of magic items, and the condition of weapons and armor. Close the game first.
+= 游戏 ARENA 文件夹中的 SAVEENGN.00 至 SAVEENGN.09 文件。金币、经验、生命值、属性、药水、魔法物品的使用次数，以及武器和护甲的状态。请先关闭游戏。
+
+Game screen: gold, experience, health, spell points, attributes, potions, charges of magic items, and the condition of weapons and armor
+= 游戏界面：金币、经验、生命值、法术点数、属性、药水、魔法物品的使用次数，以及武器和护甲的状态
+
+Weapons and armor
+= 武器和护甲
+
 Oranges
 = 橙子
 
@@ -58587,6 +58984,105 @@ Wooden boards
 
 Twine cord
 = 细绳
+
+Game screen: money, reputation points, the truck's odometer and fuel, garages and visited cities
+= 游戏界面：金钱、声望点数、卡车里程和燃料、车库和已到访城市
+
+Maximum life
+= 最大生命值
+
+Spell levels
+= 法术等级
+
+Hero skills
+= 英雄技能
+
+Castle garrisons
+= 城堡驻军
+
+Creatures for hire
+= 可招募生物
+
+Personal savings
+= 个人积蓄
+
+Wages paid by the kingdom
+= 王国的工资
+
+City sentiment
+= 城市民心
+
+Monument
+= 纪念建筑
+
+Granaries
+= 粮仓
+
+Lettuce
+= 莴苣
+
+Chickpeas
+= 鹰嘴豆
+
+Pomegranates
+= 石榴
+
+Figs
+= 无花果
+
+Game meat
+= 野味
+
+Storage yards
+= 货场
+
+Maximum spell points
+= 最大法术点数
+
+Gold value
+= 金币价值
+
+%APPDATA%\\diasurgical\\devilution (DevilutionX) or the install folder
+= %APPDATA%\diasurgical\devilution（DevilutionX）或安装文件夹
+
+A single_0.sv to single_9.sv file, from the original game or from DevilutionX (%APPDATA%\\diasurgical\\devilution). Gold, experience, attributes, spell levels, and the durability and charges of items. Close the game first.
+= 原版游戏或 DevilutionX（%APPDATA%\diasurgical\devilution）的 single_0.sv 至 single_9.sv 文件。金币、经验、属性、法术等级，以及物品的耐久度和充能次数。请先关闭游戏。
+
+Game screen: gold, experience, attributes, life and mana, spell levels, and the durability and charges of items. Works with DevilutionX saves too
+= 游戏界面：金币、经验、属性、生命和法力、法术等级，以及物品的耐久度和充能次数。也支持 DevilutionX 存档
+
+A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\\fheroes2\\files\\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
+= fheroes2 在 %APPDATA%\fheroes2\files\save 中生成的 .sav、.savc、.savh 或 .savm 文件。每位玩家的资源，英雄的技能、军队和宝物，以及城堡中的部队。请先关闭游戏。
+
+Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2
+= 游戏界面：每位玩家的金币和资源，每位英雄的经验、属性、法术点数、技能等级、军队和宝物，以及城堡驻军和可招募生物。适用于 fheroes2 存档
+
+A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.
+= Pharaoh 或 Pharaoh + Cleopatra 的 Save 文件夹中的 .sav 文件。国库、家族积蓄、税收、工资、评价、众神的心情，以及粮仓和货场中的货物。请先关闭游戏。
+
+Game screen: the treasury, personal savings, tax rate, wages, prosperity and kingdom ratings, the mood of the gods, and the food and goods in every granary and storage yard. Cleopatra included
+= 游戏界面：国库、个人积蓄、税率、工资、繁荣与王国评价、众神的心情，以及每座粮仓和货场中的食物和货物。包含 Cleopatra
+
+SAVETREE.DAT from a SAVE0 to SAVE5 folder of the original DOS game. Gold, level, health, attributes, skills, reputation, the bank in each region, and the condition of items. Close the game first.
+= 原版 DOS 游戏 SAVE0 至 SAVE5 文件夹中的 SAVETREE.DAT。金币、等级、生命值、属性、技能、声望、各地区的银行，以及物品的状况。请先关闭游戏。
+
+Game screen: gold, level, health, spell points, attributes, all 35 skills, reputation, the bank account and loan in every region, letters of credit, arrows, and the condition of items. For the original game
+= 游戏界面：金币、等级、生命值、法术点数、属性、全部 35 项技能、声望、各地区的银行账户和贷款、信用证、箭矢，以及物品的状况。适用于原版游戏
+
+Urchins
+= 海胆
+
+Onions
+= 洋葱
+
+Storehouses
+= 仓库
+
+A .sav file from the Save folder of Zeus or Poseidon. The treasury, and the food and goods in granaries, storehouses, piers and trading posts. In a colony, the city you are playing is shown. Close the game first.
+= Zeus 或 Poseidon 的 Save 文件夹中的 .sav 文件。国库，以及粮仓、仓库、码头和贸易站中的食物和货物。在殖民地中显示的是您正在玩的城市。请先关闭游戏。
+
+Game screen: the treasury, and the food and goods in every granary, storehouse, pier and trading post. Poseidon included
+= 游戏界面：国库，以及每座粮仓、仓库、码头和贸易站中的食物和货物。包含 Poseidon
 
 In the stash
 = 储藏处
@@ -58686,6 +59182,161 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = 游戏界面：水晶、Rot、生命值升级、能力和帽子
+
+.sav, .savc (campaign), .savh (hot seat), .savm
+= .sav, .savc (战役), .savh (热座), .savm
+
+A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
+= Emperor: Rise of the Middle Kingdom 的 Save 文件夹中的 .sav 文件。设置国库中有多少钱。请先关闭游戏。
+
+Game screen: the city's treasury
+= 游戏界面：城市的国库
+
+Your units
+= 您的单位
+
+Research done
+= 已积累的研究
+
+Units in the world
+= 世界上的单位
+
+Cities in the world
+= 世界上的城市
+
+A .SAV file from the Saves folder of Civilization III: Conquests or Play the World. Every civilization's gold and research, and the experience and damage of your units. Close the game first.
+= Civilization III: Conquests 或 Play the World 的 Saves 文件夹中的 .SAV 文件。每个文明的黄金和研究，以及您的单位的经验和伤害。请先关闭游戏。
+
+Game screen: every civilization's gold and research, and the experience and damage of your units. For Conquests and Play the World
+= 游戏界面：每个文明的黄金和研究，以及您的单位的经验和伤害。适用于 Conquests 和 Play the World
+
+Your cities
+= 你的城市
+
+Food in store
+= 食物储备
+
+Shields in store
+= 盾牌储备
+
+City improvements
+= 城市建筑
+
+Granary
+= 粮仓
+
+Marketplace
+= 市场
+
+Courthouse
+= 法院
+
+City Walls
+= 城墙
+
+Aqueduct
+= 水渠
+
+Cathedral
+= 大教堂
+
+University
+= 大学
+
+Mass Transit
+= 公共交通
+
+Colosseum
+= 竞技场
+
+Manufacturing Plant
+= 制造厂
+
+SDI Defense
+= SDI 防御
+
+Recycling Center
+= 回收中心
+
+Power Plant
+= 发电厂
+
+Hydro Plant
+= 水电站
+
+Nuclear Plant
+= 核电站
+
+Stock Exchange
+= 证券交易所
+
+Sewer System
+= 下水道
+
+Supermarket
+= 超级市场
+
+Superhighways
+= 高速公路
+
+Research Lab
+= 研究实验室
+
+SAM Missile Battery
+= 防空导弹阵地
+
+Coastal Fortress
+= 海岸要塞
+
+Solar Plant
+= 太阳能发电厂
+
+Harbor
+= 港口
+
+Offshore Platform
+= 海上平台
+
+Airport
+= 机场
+
+Police Station
+= 警察局
+
+Port Facility
+= 港口设施
+
+Movement used
+= 已用移动力
+
+A .sav file from the game folder of Civilization II, with or without its expansions, Multiplayer Gold Edition or Test of Time. Every civilization's gold and research, and your cities and units. Close the game first.
+= 《文明 II》游戏文件夹中的 .sav 文件，包括资料片、Multiplayer Gold Edition 和 Test of Time。各文明的金币和研究，以及你的城市和单位。请先关闭游戏。
+
+Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time
+= 游戏界面：各文明的金币和研究，你的城市的食物、盾牌和建筑，以及单位的老兵状态、伤害和移动力。从最初版本到 Test of Time
+
+Taxes
+= 税收
+
+Stockpile
+= 仓库
+
+Armoury
+= 军械库
+
+Hops
+= 啤酒花
+
+Pitch
+= 沥青
+
+Flour
+= 面粉
+
+Pikes
+= 长矛
+
+# Deadpool
 
 Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them; change one and check it in the game.
 = 总部持有的物品(按游戏物品编号，仅列出已有的)。其中包括 Elerium、合金和 Meld,修改后请在游戏中确认。
@@ -59504,6 +60155,57 @@ Cloth armor
 Leather armor
 = 皮甲
 
+Metal armor
+= 金属盔甲
+
+A .sav file from Documents\\Stronghold\\Saves. Gold, popularity, taxes and rations of every castle, and the goods it stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Documents\Stronghold\Saves 中的 .sav 文件。每座城堡的金币、民望、税收和口粮，以及储存的货物。需要先建好仓库、粮仓或军械库才能放入货物。请先关闭游戏。
+
+Game screen: gold, popularity, taxes and rations of every castle, and the goods in its stockpile, granary and armoury
+= 游戏界面：每座城堡的金币、民望、税收和口粮，以及仓库、粮仓和军械库中的货物
+
+A .sav file from Documents\\Stronghold Crusader\\Saves, or SavesExtreme for Crusader Extreme. Gold, popularity, taxes and rations of every lord, and the goods each one stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Documents\Stronghold Crusader\Saves 中的 .sav 文件，Crusader Extreme 则在 SavesExtreme 中。每位领主的金币、民望、税收和口粮，以及储存的货物。需要先建好仓库、粮仓或军械库才能放入货物。请先关闭游戏。
+
+Game screen: gold, popularity, taxes and rations of every lord, and the goods in each stockpile, granary and armoury. Crusader Extreme too
+= 游戏界面：每位领主的金币、民望、税收和口粮，以及仓库、粮仓和军械库中的货物。也支持 Crusader Extreme
+
+Agencies
+= 机构
+
+Notoriety
+= 恶名
+
+Heat level
+= 关注度
+
+Super agent defeated
+= 超级特工已击败
+
+Henchmen
+= 亲信
+
+Minions
+= 手下
+
+Attention
+= 注意力
+
+Evil genius
+= 邪恶天才
+
+Special abilities
+= 特殊能力
+
+Alert
+= 警报
+
+A .lay file from DynamicResources\\Layouts in the game's folder. Money goes as high as the strongrooms can hold: another stack of gold makes room for 400,000. Health, loyalty and the rest go up to each minion type's own maximum. Close the game first.
+= 游戏文件夹中 DynamicResources\Layouts 里的 .lay 文件。金钱上限取决于金库能装多少：每多一堆黄金，就多出 400,000 的空间。生命值、忠诚度等最高可到各类手下自身的上限。请先关闭游戏。
+
+Game screen: money, every agency's heat and notoriety, henchmen with their lives and special abilities, and each minion's health, loyalty, smarts, attention and endurance
+= 游戏界面：金钱、各机构的关注度与恶名、亲信的生命数和特殊能力，以及每名手下的生命值、忠诚度、智慧、注意力和耐力
+
 Plate armor
 = 板甲
 
@@ -59746,6 +60448,27 @@ Ellie
 
 Abby
 = 艾比
+
+A .mps file from Documents\\Max Payne Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= 文档\Max Payne Savegames 中的 .mps 文件。勾选武器即可携带，并可设置弹药。有两种持握方式的武器共用弹药。
+
+A .mp2s file from Documents\\Max Payne 2 Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= 文档\Max Payne 2 Savegames 中的 .mp2s 文件。勾选武器即可携带，并可设置弹药。有两种持握方式的武器共用弹药。
+
+Game screen: weapons carried, ammo for every weapon, grenades, Molotov cocktails and painkillers
+= 游戏界面：携带的武器、每种武器的弹药、手榴弹、燃烧瓶和止痛药
+
+From %APPDATA%\\SPORE\\Games\\Game0. A planet's .spo file has the ship's tools and spice for the Space Stage, and stars.db has the Sporebucks of every empire you have played. A tool or spice has to be on board before its amount can be changed. Close the game first.
+= 位于 %APPDATA%\SPORE\Games\Game0。行星的 .spo 文件包含太空阶段飞船的工具和香料，stars.db 包含你玩过的每个帝国的 Sporebucks。工具或香料必须已在船上，才能更改数量。请先关闭游戏。
+
+Game screen: Sporebucks of every empire you have played, and in the Space Stage the uses left of each ship tool and the spice in the cargo hold
+= 游戏界面：你玩过的每个帝国的 Sporebucks，以及太空阶段飞船各工具的剩余使用次数和货舱中的香料
+
+Tools on board
+= 船上工具
+
+Sporebucks
+= Sporebucks
 
 # Codename: Panzers, Phase One
 

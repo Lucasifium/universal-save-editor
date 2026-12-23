@@ -1,0 +1,40 @@
+name = "Nox"
+tab = "Character"
+accent = [140, 60, 90]
+kind = "Nox save"
+markers = ["/Character/Gold", "/Equipment"]
+subtitle = '''Player.plr from a folder inside the game's Save folder. Gold, health, mana, what your weapons and armor are made of, ammunition and spell levels. Close the game first.'''
+tiles = [
+    ["Gold", "/Character/Gold"],
+    ["Health", "/Character/Health"],
+    ["Mana", "/Character/Mana"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Name", "/Character/Name"],
+    ["Health", "/Character/Health"],
+    ["Mana", "/Character/Mana"],
+    ["Gold", "/Character/Gold"],
+]
+
+[[lists]]
+title = "Ammunition"
+path = "/Ammunition"
+shape = "map"
+names = []
+
+[[lists]]
+title = "Spells"
+path = "/Spells"
+shape = "map"
+names = []
+
+[[tables]]
+title = "Equipment"
+path = "/Equipment"
+cols = [
+    ["Quality", "/Quality"],
+    ["Material", "/Material"],
+]

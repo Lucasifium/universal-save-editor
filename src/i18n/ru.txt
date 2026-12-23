@@ -56856,6 +56856,61 @@ Digipicks
 Game screen: credits, digipicks and the count of every carried resource, ammo, aid, food and junk item by name. Resources, ammo, aid and food can be added
 = Экран игры: кредиты, цифровые отмычки и количество всех носимых ресурсов, боеприпасов, медикаментов, еды и хлама по названиям. Ресурсы, боеприпасы, медикаменты и еду можно добавлять
 
+# More classic PC games
+
++2 Axe
+= Топор +2
+
++2 Bow
+= Лук +2
+
++2 Chain
+= Кольчуга +2
+
++2 Plate
+= Латы +2
+
++2 Sword
+= Меч +2
+
++4 Axe
+= Топор +4
+
++4 Bow
+= Лук +4
+
++4 Sword
+= Меч +4
+
+2-H Sword
+= Двуручный меч
+
+A .HDR file from the game's SaveGames folder (the .MM9 file of the same name holds the map). Gold, experience, attributes, skills, spells and items of your four characters. Close the game first.
+= Файл .HDR из папки SaveGames игры (в файле .MM9 с тем же именем хранится карта). Золото, опыт, характеристики, навыки, заклинания и предметы четырёх ваших персонажей. Сначала закройте игру.
+
+A DKSAVE0.SAV to DKSAVE99.SAV file from the game's SAVES folder. Money, bank notes, reputation, attributes and skills of your party. Close the game first.
+= Файл от DKSAVE0.SAV до DKSAVE99.SAV из папки SAVES игры. Деньги, банковские билеты, репутация, характеристики и навыки вашего отряда. Сначала закройте игру.
+
+A PLAYER1.U1 to PLAYER4.U1 file from the game's folder. Hit points, coin, food, attributes, gems, weapons, armor and spells. Close the game first.
+= Файл от PLAYER1.U1 до PLAYER4.U1 из папки игры. Очки здоровья, монеты, еда, характеристики, самоцветы, оружие, доспехи и заклинания. Сначала закройте игру.
+
+A SAVE.001 file from the SAVES folder of the game. Gold, rations, attributes, skills, spells and backpacks of everyone who can join you. Close the game first.
+= Файл вида SAVE.001 из папки SAVES игры. Золото, пайки, характеристики, навыки, заклинания и рюкзаки всех, кто может к вам присоединиться. Сначала закройте игру.
+
+A SAVEGAM0 to SAVEGAM9 file (.WL6, or .SOD from Spear of Destiny) from the game's folder. Lives, health, ammo, keys, weapon and score. Close the game first.
+= Файл от SAVEGAM0 до SAVEGAM9 (.WL6 или .SOD из Spear of Destiny) из папки игры. Жизни, здоровье, боеприпасы, ключи, оружие и счёт. Сначала закройте игру.
+
+A Savegame file, QuickSave or Sherwood from Savegame\\Profile_001 in the game's folder (not the ones ending in _t, those are pictures). Money for the ransom, clovers, and the health, skills and supplies of every man. Close the game first.
+= Файл Savegame, QuickSave или Sherwood из Savegame\\Profile_001 в папке игры (не те, что оканчиваются на _t, это картинки). Деньги на выкуп, клевер, а также здоровье, навыки и припасы каждого из людей. Сначала закройте игру.
+
+A U8SAVE.000 file from the SAVEGAME folder of the game. Hit points, mana, strength, dexterity and intelligence of the Avatar. Close the game first.
+= Файл вида U8SAVE.000 из папки SAVEGAME игры. Очки здоровья, мана, сила, ловкость и интеллект Аватара. Сначала закройте игру.
+
+Added value
+= Добавочное значение
+
+# SiN
+
 
 
 Monsties
@@ -58509,6 +58564,348 @@ None trained.
 Apples
 = Яблоки
 
+Artifice
+= Мастерство
+
+Avatar
+= Аватар
+
+Backpack charges
+= Заряды в рюкзаке
+
+Bank notes
+= Банковские билеты
+
+Bell of Courage
+= Колокол Отваги
+
+Best weapon
+= Лучшее оружие
+
+Blue gem
+= Синий самоцвет
+
+Book of Truth
+= Книга Истины
+
+Candle of Love
+= Свеча Любви
+
+Coin
+= Монеты
+
+Critical hit
+= Критический удар
+
+Design 1
+= Проект 1
+
+Design 2
+= Проект 2
+
+Design 3
+= Проект 3
+
+Design 4
+= Проект 4
+
+Design 5
+= Проект 5
+
+Design 6
+= Проект 6
+
+Divine Favor
+= Божья милость
+
+EOBDATA.SAV from the game's folder. Hit points, food, level, experience and attributes of your party. Close the game first.
+= EOBDATA.SAV из папки игры. Очки здоровья, еда, уровень, опыт и характеристики вашего отряда. Сначала закройте игру.
+
+Edged Weapon
+= Клинковое оружие
+
+Emperor
+= Император
+
+Enemies spared
+= Пощажённые враги
+
+Equipped charges
+= Заряды снаряжения
+
+Exotic
+= Экзотическое
+
+Factories
+= Заводы
+
+Flail Weapon
+= Цепное оружие
+
+Full name
+= Полное имя
+
+Galaxy
+= Галактика
+
+Game screen: gold, food, virtues, runes, stones, quest items, reagents, spells, weapons, armor and your companions, from the PC version and ScummVM
+= Экран игры: золото, еда, добродетели, руны, камни, предметы заданий, реагенты, заклинания, оружие, доспехи и ваши спутники, из версии для ПК и ScummVM
+
+Game screen: gold, health, mana, the quality and material of weapons and armor, ammunition and spell levels
+= Экран игры: золото, здоровье, мана, качество и материал оружия и доспехов, боеприпасы и уровни заклинаний
+
+Game screen: gold, levels, experience, attributes, all 23 skills and 48 spells, and every item in the backpacks by name
+= Экран игры: золото, уровни, опыт, характеристики, все 23 навыка и 48 заклинаний, а также каждый предмет в рюкзаках по имени
+
+Game screen: gold, rations, experience, attributes, skills, spells and backpack items of every companion
+= Экран игры: золото, пайки, опыт, характеристики, навыки, заклинания и предметы в рюкзаке каждого спутника
+
+Game screen: hit points, coin, experience, food, attributes, gems, weapons, armor and spells
+= Экран игры: очки здоровья, монеты, опыт, еда, характеристики, самоцветы, оружие, доспехи и заклинания
+
+Game screen: hit points, experience, attributes, gold, food, gems, keys, powders, weapons and armor of every character
+= Экран игры: очки здоровья, опыт, характеристики, золото, еда, самоцветы, ключи, порошки, оружие и доспехи каждого персонажа
+
+Game screen: hit points, food, level, experience, attributes and alignment of every character
+= Экран игры: очки здоровья, еда, уровень, опыт, характеристики и мировоззрение каждого персонажа
+
+Game screen: hit points, gold, experience, food, attributes, torches, keys, tools, weapons, armor, spells and items
+= Экран игры: очки здоровья, золото, опыт, еда, характеристики, факелы, ключи, инструменты, оружие, доспехи, заклинания и предметы
+
+Game screen: hit points, mana, strength, dexterity and intelligence
+= Экран игры: очки здоровья, мана, сила, ловкость и интеллект
+
+Game screen: level, experience, attributes, gold, gems, food and every item of your characters by name
+= Экран игры: уровень, опыт, характеристики, золото, самоцветы, еда и каждый предмет ваших персонажей по имени
+
+Game screen: lives, health, ammo, keys, weapon, score and difficulty, in Spear of Destiny too
+= Экран игры: жизни, здоровье, боеприпасы, ключи, оружие, счёт и сложность, в том числе в Spear of Destiny
+
+Game screen: money, bank notes, reputation, the philosopher's stone, and the attributes and 19 skills of your party
+= Экран игры: деньги, банковские билеты, репутация, философский камень, а также характеристики и 19 навыков вашего отряда
+
+Game screen: money, clovers, score, and the health, combat and archery skill and supplies of every merry man
+= Экран игры: деньги, клевер, счёт, а также здоровье, навыки боя и стрельбы из лука и припасы каждого из людей
+
+Game screen: treasury, race, difficulty, the people, factories and missile bases of your colonies, ships in orbit and the money of your rivals
+= Экран игры: казна, раса, сложность, население, заводы и ракетные базы ваших колоний, корабли на орбите и деньги соперников
+
+Gold key
+= Золотой ключ
+
+Green gem
+= Зелёный самоцвет
+
+Healing herbs
+= Целебные травы
+
+Highest attributes
+= Максимум характеристик
+
+Honesty
+= Честность
+
+Humility
+= Смирение
+
+Impact Weapon
+= Ударное оружие
+
+Key of Courage
+= Ключ Отваги
+
+Key of Love
+= Ключ Любви
+
+Key of Truth
+= Ключ Истины
+
+Learned skills
+= Изученные навыки
+
+Life points
+= Очки жизни
+
+Magic resistance
+= Сопротивление магии
+
+Magic talent
+= Магический дар
+
+Max spell points
+= Макс. очки заклинаний
+
+Men so far
+= Всего людей
+
+Merry men
+= Весёлые ребята
+
+Missile Weapon
+= Стрелковое оружие
+
+Missile bases
+= Ракетные базы
+
+More weapons
+= Другое оружие
+
+Most people
+= Максимум населения
+
+Nets
+= Сети
+
+PARTY.SAV from the game's folder, or a slot of ScummVM (ultima4.000 and up). Gold, food, virtues, runes, stones, quest items, reagents, spells and your companions. A virtue at 0 means you have become an Avatar in it. Close the game first.
+= PARTY.SAV из папки игры или ячейка ScummVM (ultima4.000 и далее). Золото, еда, добродетели, руны, камни, предметы заданий, реагенты, заклинания и ваши спутники. Добродетель, равная 0, означает, что вы стали в ней Аватаром. Сначала закройте игру.
+
+PARTY.SAV, ultima4.000 and up
+= PARTY.SAV, ultima4.000 и далее
+
+Pfennigs
+= Пфенниги
+
+Philosopher's stone
+= Философский камень
+
+Plate
+= Латы
+
+Player.plr from a folder inside the game's Save folder. Gold, health, mana, what your weapons and armor are made of, ammunition and spell levels. Close the game first.
+= Player.plr из папки внутри папки Save игры. Золото, здоровье, мана, материал оружия и доспехов, боеприпасы и уровни заклинаний. Сначала закройте игру.
+
+Powders
+= Порошки
+
+Pure potions used
+= Использовано чистых зелий
+
+Purses
+= Кошельки
+
+ROSTER.ULT or PARTY.ULT from the game's folder. While a party is on its journey its characters are in PARTY.ULT. Gold, food, attributes, weapons and armor. Close the game first.
+= ROSTER.ULT или PARTY.ULT из папки игры. Пока отряд в пути, его персонажи хранятся в PARTY.ULT. Золото, еда, характеристики, оружие и доспехи. Сначала закройте игру.
+
+Ranged combat
+= Дальний бой
+
+Rations
+= Пайки
+
+Read/Write
+= Чтение и письмо
+
+Red gem
+= Красный самоцвет
+
+Religion
+= Религия
+
+Rivals
+= Соперники
+
+Runes and stones
+= Руны и камни
+
+SAVE1.GAM to SAVE7.GAM from the game's folder (version 1.3). Number 7 is the game you left last. Treasury, colonies, ships in orbit and the money of your rivals. Close the game first.
+= От SAVE1.GAM до SAVE7.GAM из папки игры (версия 1.3). Номер 7 хранит последнюю оставленную игру. Казна, колонии, корабли на орбите и деньги соперников. Сначала закройте игру.
+
+Sacrifice
+= Жертвенность
+
+Second class experience
+= Опыт второго класса
+
+Second class level
+= Уровень второго класса
+
+Sextants
+= Секстанты
+
+Ship designs
+= Проекты кораблей
+
+Ships in orbit
+= Корабли на орбите
+
+Silver Horn
+= Серебряный рог
+
+Silver key
+= Серебряный ключ
+
+Skull of Mondain
+= Череп Мондейна
+
+Sling
+= Праща
+
+Speak Common
+= Обиходная речь
+
+Speak Latin
+= Латынь
+
+Spell level
+= Уровень заклинаний
+
+Spirituality
+= Духовность
+
+Strength (%)
+= Сила (%)
+
+The PLAYER file from the game's folder. Hit points, gold, food, attributes, supplies, weapons, armor, spells and items. Close the game first.
+= Файл PLAYER из папки игры. Очки здоровья, золото, еда, характеристики, припасы, оружие, доспехи, заклинания и предметы. Сначала закройте игру.
+
+The ROSTER.DAT file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= Файл ROSTER.DAT из папки игры. Уровень, характеристики, золото, самоцветы, еда и предметы каждого персонажа, ожидающего в таверне. Сначала закройте игру.
+
+The ROSTER.DTA file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn. Close the game first.
+= Файл ROSTER.DTA из папки игры. Уровень, характеристики, золото, самоцветы, еда и предметы каждого персонажа, ожидающего в таверне. Сначала закройте игру.
+
+Third class experience
+= Опыт третьего класса
+
+Third class level
+= Уровень третьего класса
+
+Thrown Weapon
+= Метательное оружие
+
+Torches
+= Факелы
+
+Valor
+= Доблесть
+
+Virtues
+= Добродетели
+
+Wasp nests
+= Осиные гнёзда
+
+Waste
+= Отходы
+
+Wheel of H.M.S. Cape
+= Штурвал корабля «Кейп»
+
+White gem
+= Белый самоцвет
+
+Woodwise
+= Знание леса
+
+A SAVEENGN.00 to SAVEENGN.09 file from the game's ARENA folder. Gold, experience, health, attributes, potions, charges of magic items, and the condition of weapons and armor. Close the game first.
+= Файл от SAVEENGN.00 до SAVEENGN.09 из папки ARENA игры. Золото, опыт, здоровье, характеристики, зелья, заряды магических предметов, состояние оружия и доспехов. Сначала закройте игру.
+
+Game screen: gold, experience, health, spell points, attributes, potions, charges of magic items, and the condition of weapons and armor
+= Экран игры: золото, опыт, здоровье, очки заклинаний, характеристики, зелья, заряды магических предметов, состояние оружия и доспехов
+
+Weapons and armor
+= Оружие и доспехи
+
 Oranges
 = Апельсины
 
@@ -58595,6 +58992,105 @@ Wooden boards
 
 Twine cord
 = Бечёвка
+
+Game screen: money, reputation points, the truck's odometer and fuel, garages and visited cities
+= Экран игры: деньги, очки репутации, пробег и топливо грузовика, гаражи и посещённые города
+
+Maximum life
+= Максимум здоровья
+
+Spell levels
+= Уровни заклинаний
+
+Hero skills
+= Навыки героев
+
+Castle garrisons
+= Гарнизоны замков
+
+Creatures for hire
+= Существа для найма
+
+Personal savings
+= Личные сбережения
+
+Wages paid by the kingdom
+= Жалованье в царстве
+
+City sentiment
+= Настроение города
+
+Monument
+= Монумент
+
+Granaries
+= Зернохранилища
+
+Lettuce
+= Салат
+
+Chickpeas
+= Нут
+
+Pomegranates
+= Гранаты
+
+Figs
+= Инжир
+
+Game meat
+= Дичь
+
+Storage yards
+= Склады
+
+Maximum spell points
+= Максимум очков магии
+
+Gold value
+= Стоимость в золоте
+
+%APPDATA%\\diasurgical\\devilution (DevilutionX) or the install folder
+= %APPDATA%\diasurgical\devilution (DevilutionX) или папка установки
+
+A single_0.sv to single_9.sv file, from the original game or from DevilutionX (%APPDATA%\\diasurgical\\devilution). Gold, experience, attributes, spell levels, and the durability and charges of items. Close the game first.
+= Файл от single_0.sv до single_9.sv из оригинальной игры или DevilutionX (%APPDATA%\diasurgical\devilution). Золото, опыт, характеристики, уровни заклинаний, прочность и заряды предметов. Сначала закройте игру.
+
+Game screen: gold, experience, attributes, life and mana, spell levels, and the durability and charges of items. Works with DevilutionX saves too
+= Экран игры: золото, опыт, характеристики, здоровье и мана, уровни заклинаний, прочность и заряды предметов. Работает и с сохранениями DevilutionX
+
+A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\\fheroes2\\files\\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
+= Файл .sav, .savc, .savh или .savm, созданный fheroes2, в %APPDATA%\fheroes2\files\save. Ресурсы каждого игрока, герои с навыками, армиями и артефактами и войска в замках. Сначала закройте игру.
+
+Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2
+= Экран игры: золото и ресурсы каждого игрока, опыт, характеристики, очки магии, уровни навыков, армия и артефакты каждого героя, а также гарнизоны замков и существа для найма. Для сохранений fheroes2
+
+A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.
+= Файл .sav из папки Save игры Pharaoh или Pharaoh + Cleopatra. Казна, сбережения семьи, налоги, жалованье, рейтинги, настроение богов и товары в зернохранилищах и на складах. Сначала закройте игру.
+
+Game screen: the treasury, personal savings, tax rate, wages, prosperity and kingdom ratings, the mood of the gods, and the food and goods in every granary and storage yard. Cleopatra included
+= Экран игры: казна, личные сбережения, ставка налога, жалованье, рейтинги процветания и царства, настроение богов, еда и товары в каждом зернохранилище и на каждом складе. Включая Cleopatra
+
+SAVETREE.DAT from a SAVE0 to SAVE5 folder of the original DOS game. Gold, level, health, attributes, skills, reputation, the bank in each region, and the condition of items. Close the game first.
+= SAVETREE.DAT из папки SAVE0–SAVE5 оригинальной игры для DOS. Золото, уровень, здоровье, характеристики, навыки, репутация, банк в каждом регионе и состояние предметов. Сначала закройте игру.
+
+Game screen: gold, level, health, spell points, attributes, all 35 skills, reputation, the bank account and loan in every region, letters of credit, arrows, and the condition of items. For the original game
+= Экран игры: золото, уровень, здоровье, очки магии, характеристики, все 35 навыков, репутация, банковский счёт и кредит в каждом регионе, аккредитивы, стрелы и состояние предметов. Для оригинальной игры
+
+Urchins
+= Морские ежи
+
+Onions
+= Лук
+
+Storehouses
+= Склады
+
+A .sav file from the Save folder of Zeus or Poseidon. The treasury, and the food and goods in granaries, storehouses, piers and trading posts. In a colony, the city you are playing is shown. Close the game first.
+= Файл .sav из папки Save игры Zeus или Poseidon. Казна, а также еда и товары в зернохранилищах, на складах, причалах и торговых постах. В колонии показан город, за который вы сейчас играете. Сначала закройте игру.
+
+Game screen: the treasury, and the food and goods in every granary, storehouse, pier and trading post. Poseidon included
+= Экран игры: казна, а также еда и товары в каждом зернохранилище, на каждом складе, причале и торговом посту. Включая Poseidon
 
 In the stash
 = В тайнике
@@ -58694,6 +59190,209 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Экран игры: кристаллы, Rot, улучшения здоровья, способности и шляпы
+
+.sav, .savc (campaign), .savh (hot seat), .savm
+= .sav, .savc (кампания), .savh (хотсит), .savm
+
+A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
+= Файл .sav из папки Save игры Emperor: Rise of the Middle Kingdom. Задайте, сколько денег в казне. Сначала закройте игру.
+
+Game screen: the city's treasury
+= Экран игры: казна города
+
+Your units
+= Ваши юниты
+
+Research done
+= Накоплено науки
+
+Units in the world
+= Юнитов в мире
+
+Cities in the world
+= Городов в мире
+
+A .SAV file from the Saves folder of Civilization III: Conquests or Play the World. Every civilization's gold and research, and the experience and damage of your units. Close the game first.
+= Файл .SAV из папки Saves игры Civilization III: Conquests или Play the World. Золото и наука каждой цивилизации, опыт и повреждения ваших юнитов. Сначала закройте игру.
+
+Game screen: every civilization's gold and research, and the experience and damage of your units. For Conquests and Play the World
+= Экран игры: золото и наука каждой цивилизации, опыт и повреждения ваших юнитов. Для Conquests и Play the World
+
+Your cities
+= Ваши города
+
+Food in store
+= Запас еды
+
+Shields in store
+= Запас щитов
+
+City improvements
+= Улучшения городов
+
+Granary
+= Амбар
+
+Marketplace
+= Рынок
+
+Courthouse
+= Здание суда
+
+City Walls
+= Городские стены
+
+Aqueduct
+= Акведук
+
+Cathedral
+= Собор
+
+University
+= Университет
+
+Mass Transit
+= Общественный транспорт
+
+Colosseum
+= Колизей
+
+Manufacturing Plant
+= Промышленный завод
+
+SDI Defense
+= Система СОИ
+
+Recycling Center
+= Центр переработки
+
+Power Plant
+= Электростанция
+
+Hydro Plant
+= Гидроэлектростанция
+
+Nuclear Plant
+= Атомная электростанция
+
+Stock Exchange
+= Биржа
+
+Sewer System
+= Канализация
+
+Supermarket
+= Супермаркет
+
+Superhighways
+= Автомагистрали
+
+Research Lab
+= Исследовательская лаборатория
+
+SAM Missile Battery
+= Батарея ЗРК
+
+Coastal Fortress
+= Береговая крепость
+
+Solar Plant
+= Солнечная электростанция
+
+Harbor
+= Гавань
+
+Offshore Platform
+= Морская платформа
+
+Airport
+= Аэропорт
+
+Police Station
+= Полицейский участок
+
+Port Facility
+= Портовый комплекс
+
+Movement used
+= Потрачено хода
+
+A .sav file from the game folder of Civilization II, with or without its expansions, Multiplayer Gold Edition or Test of Time. Every civilization's gold and research, and your cities and units. Close the game first.
+= Файл .sav из папки игры Civilization II, с дополнениями или без них, Multiplayer Gold Edition или Test of Time. Золото и исследования всех цивилизаций, ваши города и юниты. Сначала закройте игру.
+
+Game screen: every civilization's gold and research, the food, shields and improvements of your cities, and your units' veteran status, damage and movement. From the first release to Test of Time
+= Экран игры: золото и исследования всех цивилизаций, еда, щиты и улучшения ваших городов, а также статус ветерана, урон и ход ваших юнитов. От первого выпуска до Test of Time
+
+Taxes
+= Налоги
+
+Stockpile
+= Склад
+
+Armoury
+= Оружейная
+
+Hops
+= Хмель
+
+Pitch
+= Смола
+
+Flour
+= Мука
+
+Pikes
+= Пики
+
+Metal armor
+= Металлические доспехи
+
+A .sav file from Documents\\Stronghold\\Saves. Gold, popularity, taxes and rations of every castle, and the goods it stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Файл .sav из Documents\Stronghold\Saves. Золото, популярность, налоги и рационы каждого замка, а также его запасы. Чтобы добавить товары, сначала нужно построить склад, амбар или оружейную. Сначала закройте игру.
+
+Game screen: gold, popularity, taxes and rations of every castle, and the goods in its stockpile, granary and armoury
+= Экран игры: золото, популярность, налоги и рационы каждого замка, товары на складе, в амбаре и оружейной
+
+A .sav file from Documents\\Stronghold Crusader\\Saves, or SavesExtreme for Crusader Extreme. Gold, popularity, taxes and rations of every lord, and the goods each one stores. A stockpile, granary or armoury has to be built before goods can go in. Close the game first.
+= Файл .sav из Documents\Stronghold Crusader\Saves или SavesExtreme для Crusader Extreme. Золото, популярность, налоги и рационы каждого лорда, а также его запасы. Чтобы добавить товары, сначала нужно построить склад, амбар или оружейную. Сначала закройте игру.
+
+Game screen: gold, popularity, taxes and rations of every lord, and the goods in each stockpile, granary and armoury. Crusader Extreme too
+= Экран игры: золото, популярность, налоги и рационы каждого лорда, товары на складах, в амбарах и оружейных. Также Crusader Extreme
+
+Agencies
+= Агентства
+
+Notoriety
+= Дурная слава
+
+Heat level
+= Уровень внимания
+
+Super agent defeated
+= Суперагент побеждён
+
+Henchmen
+= Подручные
+
+Attention
+= Внимание
+
+Evil genius
+= Злой гений
+
+Special abilities
+= Особые способности
+
+Alert
+= Тревога
+
+A .lay file from DynamicResources\\Layouts in the game's folder. Money goes as high as the strongrooms can hold: another stack of gold makes room for 400,000. Health, loyalty and the rest go up to each minion type's own maximum. Close the game first.
+= Файл .lay из DynamicResources\Layouts в папке игры. Денег может быть столько, сколько вмещают хранилища: каждая новая груда золота даёт место ещё для 400 000. Здоровье, преданность и остальное растут до максимума своего типа приспешников. Сначала закройте игру.
+
+Game screen: money, every agency's heat and notoriety, henchmen with their lives and special abilities, and each minion's health, loyalty, smarts, attention and endurance
+= Экран игры: деньги, внимание и дурная слава у каждого агентства, подручные с жизнями и особыми способностями, а также здоровье, преданность, смекалка, внимание и выносливость каждого приспешника
+
+# Deadpool
 
 Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them; change one and check it in the game.
 = Предметы, которые есть в штабе, по номеру предмета в игре (перечислены только имеющиеся). Среди них элерий, сплавы и Meld; измените значение и проверьте в игре.
@@ -59754,6 +60453,27 @@ Ellie
 
 Abby
 = Эбби
+
+A .mps file from Documents\\Max Payne Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= Файл .mps из папки Документы\Max Payne Savegames. Отметьте оружие, чтобы носить его, и задайте боезапас. У оружия, которое держат двумя способами, патроны общие.
+
+A .mp2s file from Documents\\Max Payne 2 Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.
+= Файл .mp2s из папки Документы\Max Payne 2 Savegames. Отметьте оружие, чтобы носить его, и задайте боезапас. У оружия, которое держат двумя способами, патроны общие.
+
+Game screen: weapons carried, ammo for every weapon, grenades, Molotov cocktails and painkillers
+= Экран игры: носимое оружие, патроны к каждому оружию, гранаты, коктейли Молотова и обезболивающее
+
+From %APPDATA%\\SPORE\\Games\\Game0. A planet's .spo file has the ship's tools and spice for the Space Stage, and stars.db has the Sporebucks of every empire you have played. A tool or spice has to be on board before its amount can be changed. Close the game first.
+= Из %APPDATA%\SPORE\Games\Game0. В файле .spo планеты хранятся инструменты и специи корабля для этапа «Космос», а в stars.db — споробаксы каждой империи, за которую вы играли. Инструмент или специя должны быть на борту, чтобы их количество можно было изменить. Сначала закройте игру.
+
+Game screen: Sporebucks of every empire you have played, and in the Space Stage the uses left of each ship tool and the spice in the cargo hold
+= Экран игры: споробаксы каждой империи, за которую вы играли, а на этапе «Космос» — оставшиеся применения инструментов корабля и специи в трюме
+
+Tools on board
+= Инструменты на борту
+
+Sporebucks
+= Споробаксы
 
 # Codename: Panzers, Phase One
 
