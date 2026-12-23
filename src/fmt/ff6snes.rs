@@ -50,7 +50,8 @@ pub(crate) fn valid(d: &[u8], n: usize) -> bool {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == 0x2000 && (0..3).any(|n| valid(d, n))
+    // A PlayStation memory card block ("SC") has this size too.
+    d.len() == 0x2000 && !d.starts_with(b"SC") && (0..3).any(|n| valid(d, n))
 }
 
 /// The game's text: A-Z 0x80.., a-z 0x9a.., 0-9 0xb4.., 0xff is blank.
@@ -162,6 +163,10 @@ mod tests {
         d[0x9fe] = 1;
         fix(&mut d);
         assert!(valid(&d, 0));
+        let mut card = d.clone();
+        card[..2].copy_from_slice(b"SC");
+        fix(&mut card);
+        assert!(valid(&card, 0) && !looks(&card));
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Slot 1/Game/Money", 999_999.into()).unwrap();
