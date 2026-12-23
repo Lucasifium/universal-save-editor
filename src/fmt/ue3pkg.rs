@@ -6,8 +6,9 @@
 //! size, (packed, unpacked) per block, then the zlib blocks. The editor shows every chunk
 //! unpacked one after another and packs them again (with the section lengths) on save.
 
-use std::io::{Read, Write};
+use std::io::Read;
 use super::bytes::size_at;
+use super::zlib::zlib;
 
 const MAGIC: [u8; 4] = [0xC1, 0x83, 0x2A, 0x9E];
 
@@ -78,9 +79,7 @@ fn pack_chunk(data: &[u8], bs: usize, out: &mut Vec<u8>) {
     let mut blocks: Vec<Vec<u8>> = data
         .chunks(bs)
         .map(|b| {
-            let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-            z.write_all(b).unwrap();
-            z.finish().unwrap()
+            zlib(b, 6)
         })
         .collect();
     if blocks.is_empty() {

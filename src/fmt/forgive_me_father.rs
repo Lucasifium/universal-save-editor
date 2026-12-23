@@ -6,7 +6,8 @@ use super::fields::{read, Builder, Checksum, Kind};
 use super::uprops::{get, int, int_at, props4, u32_at, Props};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
-use std::io::{Read, Write};
+use std::io::Write;
+use super::zlib::unzlib;
 
 pub const KIND: &str = "Forgive Me Father save";
 const HEAD: usize = 48;
@@ -29,9 +30,7 @@ fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     if !d.starts_with(&TAG) || packed.checked_add(HEAD) != Some(d.len()) || size > CHUNK || u32_at(d, 32) != Some(packed) || u32_at(d, 40) != Some(size) {
         return None;
     }
-    let mut out = vec![];
-    flate2::read::ZlibDecoder::new(&d[HEAD..]).take(size as u64 + 1).read_to_end(&mut out).ok()?;
-    (out.len() == size).then_some(out)
+    unzlib(&d[HEAD..], size)
 }
 
 fn pack(file: &[u8], inner: &[u8]) -> Vec<u8> {

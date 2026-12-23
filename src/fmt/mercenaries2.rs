@@ -7,10 +7,11 @@
 
 use super::spans::{self, u32_at, Kind, Span};
 use crate::tree::TreeDoc;
-use flate2::{bufread::ZlibDecoder, write::ZlibEncoder, Compression};
+use flate2::bufread::ZlibDecoder;
 use serde_json::{Map, Value};
 use std::collections::{HashMap, HashSet};
-use std::io::{Read, Write};
+use std::io::Read;
+use super::zlib::zlib;
 
 pub const KIND: &str = "Mercenaries 2 save";
 
@@ -36,9 +37,7 @@ pub fn open(d: &[u8]) -> Option<Vec<u8>> {
 }
 
 pub fn pack(old: &[u8], text: &[u8]) -> Result<Vec<u8>, String> {
-    let mut z = ZlibEncoder::new(vec![], Compression::best());
-    z.write_all(text).map_err(|e| e.to_string())?;
-    let z = z.finish().map_err(|e| e.to_string())?;
+    let z = zlib(text, 9);
     let mut out = old.to_vec();
     out.get_mut(PACKED..PACKED + z.len()).ok_or("The save is too big")?.copy_from_slice(&z);
     out[SIZES..SIZES + 4].copy_from_slice(&(z.len() as u32).to_be_bytes());

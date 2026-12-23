@@ -6,8 +6,9 @@ use crate::i18n::tx;
 use super::bytes::size_at;
 use super::text_values::{quoted, TextValues};
 use crate::tree::TreeDoc;
-use std::io::{Read, Write};
+use std::io::Read;
 use std::ops::Range;
+use super::zlib::zlib;
 
 pub const KIND: &str = "Crysis save";
 
@@ -73,9 +74,7 @@ fn unpack(d: &[u8]) -> Option<Vec<u8>> {
 
 fn put(file: &[u8], text: &[u8]) -> Vec<u8> {
     let part = packed(file).expect("it was read from here");
-    let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::new(5));
-    z.write_all(text).expect("a Vec takes everything");
-    let z = z.finish().expect("a Vec takes everything");
+    let z = zlib(text, 5);
     let mut out = file[..part.start - 4].to_vec();
     out.extend((z.len() as u32 + 4).to_le_bytes());
     out.extend((text.len() as u32).to_le_bytes());

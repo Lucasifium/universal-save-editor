@@ -13,9 +13,10 @@
 use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
-use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
+use flate2::{write::ZlibEncoder, Compression};
 use std::collections::{HashMap, HashSet};
-use std::io::{Read, Write};
+use std::io::Write;
+use super::zlib::unzlib;
 
 pub const KIND: &str = "Vampyr save";
 
@@ -54,9 +55,7 @@ fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     if size > MAX_SIZE {
         return None;
     }
-    let mut out = vec![];
-    ZlibDecoder::new(d.get(at..)?).take(size as u64 + 1).read_to_end(&mut out).ok()?;
-    (out.len() == size).then_some(out)
+    unzlib(d.get(at..)?, size)
 }
 
 /// The file with its data replaced: the original bytes when it is what they already hold.

@@ -16,8 +16,9 @@ use super::uprops::u32_at;
 use crate::tree::{unique_key, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
 use std::sync::OnceLock;
+use super::zlib::zlib;
 
 pub const FIRST: &str = "Kingdoms of Amalur: Reckoning save";
 pub const REMASTER: &str = "Kingdoms of Amalur: Re-Reckoning save";
@@ -107,9 +108,7 @@ fn pack(file: &[u8], whole: &[u8]) -> Vec<u8> {
         let mut parts = (ZLIB as u32).to_le_bytes().to_vec();
         parts.extend_from_slice(&(body.len() as u32).to_le_bytes());
         for part in [body.get(..first)?, &body[first..]] {
-            let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
-            z.write_all(part).ok()?;
-            let z = z.finish().ok()?;
+            let z = zlib(part, 6);
             parts.extend_from_slice(&(z.len() as u32).to_le_bytes());
             parts.extend_from_slice(&z);
         }
@@ -370,9 +369,7 @@ mod tests {
         d.extend_from_slice(&(ZLIB as u32).to_le_bytes());
         d.extend_from_slice(&(body.len() as u32).to_le_bytes());
         for part in [&body[..70], &body[70..]] {
-            let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::fast());
-            z.write_all(part).unwrap();
-            let z = z.finish().unwrap();
+            let z = zlib(part, 1);
             d.extend_from_slice(&(z.len() as u32).to_le_bytes());
             d.extend_from_slice(&z);
         }

@@ -6,8 +6,9 @@
 //! (FluffyQuack's DDsavetool, ported to Python by RamKromberg, who says it may be used freely);
 //! the code here is new.
 
-use std::io::{Read, Write};
+use std::io::Read;
 use super::bytes::le32;
+use super::zlib::zlib;
 
 pub const FILE_SIZE: usize = 524_288;
 const HEAD: usize = 32;
@@ -42,9 +43,7 @@ pub fn open(data: &[u8]) -> Option<Vec<u8>> {
 
 /// The file for an XML text: packed, with the header written again and the rest zero.
 pub fn pack(xml: &[u8]) -> Result<Vec<u8>, String> {
-    let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::new(6));
-    z.write_all(xml).map_err(|e| e.to_string())?;
-    let packed = z.finish().map_err(|e| e.to_string())?;
+    let packed = zlib(xml, 6);
     if packed.len() > FILE_SIZE - HEAD {
         return Err("The edited save no longer fits the game's fixed 512 KB save file".into());
     }

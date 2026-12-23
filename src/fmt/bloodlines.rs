@@ -15,10 +15,7 @@
 use super::bytes::{size16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
-use flate2::read::ZlibDecoder;
-use flate2::write::ZlibEncoder;
-use flate2::Compression;
-use std::io::{Read, Write};
+use super::zlib::unzlib_up_to;
 
 pub const KIND: &str = "Vampire: Bloodlines save";
 
@@ -68,9 +65,7 @@ fn entries(d: &[u8]) -> Option<Vec<Ent>> {
 
 /// Unpacks one zlib piece of at most `limit` bytes (a larger one is refused, so a corrupt file cannot use all memory).
 fn unzlib(b: &[u8], limit: usize) -> Option<Vec<u8>> {
-    let mut out = Vec::new();
-    ZlibDecoder::new(b).take(limit as u64 + 1).read_to_end(&mut out).ok()?;
-    (out.len() <= limit).then_some(out)
+    unzlib_up_to(b, limit)
 }
 
 fn inflate(d: &[u8], e: &Ent) -> Option<Vec<u8>> {
@@ -87,9 +82,7 @@ fn inflate(d: &[u8], e: &Ent) -> Option<Vec<u8>> {
 }
 
 fn zlib(b: &[u8]) -> Vec<u8> {
-    let mut z = ZlibEncoder::new(Vec::new(), Compression::best());
-    let _ = z.write_all(b);
-    z.finish().unwrap_or_default()
+    crate::fmt::zlib::zlib(b, 9)
 }
 
 /// The entry's header and packed body for `data`.

@@ -20,8 +20,9 @@
 use aes::cipher::{BlockEncrypt, KeyInit};
 use aes::Aes256;
 use serde_json::{Map, Value};
-use std::io::{Read, Write};
+use std::io::Read;
 use super::bytes::{size16_at, size_at};
+use super::zlib::zlib;
 
 const TABLE_A: [u8; 32] = [
     0xf9, 0x29, 0x5b, 0x79, 0x5f, 0x2d, 0x10, 0x12, 0xbe, 0xa5, 0x64, 0xd9, 0xf9, 0x84, 0x94, 0x43, 0xac, 0xf0, 0x7e, 0x18, 0xda, 0x4c, 0x34, 0xf0, 0xe6, 0x99, 0x9f, 0x26, 0xe0, 0xd1, 0x42, 0x56,
@@ -241,9 +242,7 @@ pub fn pack(l: &Layout, json: &[u8]) -> Result<Vec<u8>, String> {
                 }
             }
             1 => {
-                let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-                e.write_all(&text).map_err(|e| e.to_string())?;
-                e.finish().map_err(|e| e.to_string())?
+                zlib(&text, 6)
             }
             _ => crate::oodle::compress(&text).ok_or("Couldn't pack the slot again (no compression library found)")?,
         };
@@ -286,11 +285,9 @@ pub(crate) mod tests {
     pub(crate) fn sample() -> Vec<u8> {
         let game = br#"{"PBZGameSystem":{"HasGameTime":2495,"CycleCount":0},"Inventory":{"InventoryInfos":{"Mat_Iron":{"CurrentAmount":12,"MaxAmount":999}}},"Player":{"RemainingDays":65,"Dust":1500,"UltimateCharge":68.77584838867188,"SpiritShadow":4}}"#;
         let adv = br#"{"Options":{"Lang":"en"}}"#;
-        let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-        z.write_all(game).unwrap();
         let slots: Vec<(&str, u8, usize, Vec<u8>)> = vec![
             ("__Advanced__", 0, adv.len(), seal_with(&[&[0xCC, 0x0A][..], adv].concat(), [1; 12])),
-            ("ManualSave1", 1, game.len(), seal_with(&z.finish().unwrap(), [2; 12])),
+            ("ManualSave1", 1, game.len(), seal_with(&zlib(game, 6), [2; 12])),
         ];
         let mut body = vec![];
         let mut off = 0;

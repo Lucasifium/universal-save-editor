@@ -62,10 +62,8 @@ pub fn decrypt(d: &[u8]) -> Result<Vec<u8>, String> {
 #[cfg(test)]
 pub fn encrypt(text: &[u8], iv: [u8; 16]) -> Result<Vec<u8>, String> {
     use aes::cipher::{block_padding::Pkcs7, BlockEncryptMut};
-    use std::io::Write;
-    let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::best());
-    z.write_all(text).map_err(|e| e.to_string())?;
-    let packed = z.finish().map_err(|e| e.to_string())?;
+    
+    let packed = super::zlib::zlib(text, 9);
     let body = cbc::Encryptor::<aes::Aes256>::new(&KEY.into(), &iv.into()).encrypt_padded_vec_mut::<Pkcs7>(&packed);
     let mut out = b"ScsC".to_vec();
     out.extend([0; 32]);

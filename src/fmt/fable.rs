@@ -20,8 +20,9 @@
 use crate::tree::{f32_value, round_f32, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
 use super::bytes::{u32_at, u64_at};
+use super::zlib::zlib;
 
 pub const KIND: &str = "Fable: The Lost Chapters save";
 pub const KIND_ANNIVERSARY: &str = "Fable Anniversary save";
@@ -81,9 +82,7 @@ fn inflate(z: &[u8], size: usize) -> Option<Vec<u8>> {
 }
 
 fn deflate(u: &[u8]) -> Vec<u8> {
-    let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::best());
-    z.write_all(u).expect("writing to memory");
-    z.finish().expect("writing to memory")
+    zlib(u, 9)
 }
 
 #[derive(Clone, Debug)]

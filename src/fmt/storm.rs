@@ -5,13 +5,14 @@
 //! zlib. The picture for the load menu follows and is kept as it is.
 
 use crate::tree::{Backend, TreeDoc};
-use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
+use flate2::read::ZlibDecoder;
 use serde_json::{json, Map, Value};
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
 use std::ops::Range;
 use std::sync::Arc;
 use super::bytes::size_at;
+use super::zlib::zlib;
 
 pub const PIRATES: &str = "Pirates of the Caribbean save";
 pub const TALES: &str = "Age of Pirates: Caribbean Tales save";
@@ -334,9 +335,7 @@ impl Backend for Storm {
             return Ok([&at.to_le_bytes(), &self.file[4..8], &vars, &self.file[picture..]].concat());
         }
         let picture = size_at(&self.file, 32).ok_or("the save is cut off")?;
-        let mut z = ZlibEncoder::new(Vec::new(), Compression::best());
-        z.write_all(&vars).map_err(|e| e.to_string())?;
-        let small = z.finish().map_err(|e| e.to_string())?;
+        let small = zlib(&vars, 9);
         let at = u32::try_from(HEAD + small.len()).map_err(too_big)?;
         let sizes = [u32::try_from(vars.len()).map_err(too_big)?.to_le_bytes(), (at - HEAD as u32).to_le_bytes()].concat();
         Ok([&self.file[..32], &at.to_le_bytes(), &self.file[36..40], &sizes, &small, &self.file[picture..]].concat())
@@ -542,9 +541,7 @@ mod tests {
         let vars = vars(THING);
         let plain = [&(8 + vars.len() as u32).to_le_bytes()[..], &7u32.to_le_bytes(), &vars, b"picture"].concat();
         check(&plain, PIRATES);
-        let mut z = ZlibEncoder::new(Vec::new(), Compression::best());
-        z.write_all(&vars).unwrap();
-        let small = z.finish().unwrap();
+        let small = zlib(&vars, 9);
         let head = [&b"ver 1.0.7\0"[..], &[0xCC; 22]].concat();
         let sizes = [48 + small.len() as u32, 65590, vars.len() as u32, small.len() as u32].map(u32::to_le_bytes).concat();
         check(&[&head, &sizes, &small, &b"picture"[..]].concat(), TALES);
@@ -553,9 +550,7 @@ mod tests {
     #[test]
     fn caribbean_legend_has_shorter_numbers_of_things() {
         let vars = vars(THING_LATER);
-        let mut z = ZlibEncoder::new(Vec::new(), Compression::best());
-        z.write_all(&vars).unwrap();
-        let small = z.finish().unwrap();
+        let small = zlib(&vars, 9);
         let head = [&b"ver 1.7.3\0"[..], &[0xCC; 22]].concat();
         let sizes = [48 + small.len() as u32, 65590, vars.len() as u32, small.len() as u32].map(u32::to_le_bytes).concat();
         let d = [&head, &sizes, &small, &b"picture"[..]].concat();

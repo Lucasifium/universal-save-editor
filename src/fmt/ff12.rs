@@ -20,8 +20,9 @@ use crate::tree::{esc, int_in, Backend, TreeDoc};
 use md5::{Digest, Md5};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
 use std::sync::Arc;
+use super::zlib::zlib;
 
 pub const KIND: &str = "Final Fantasy XII save";
 pub const KIND_PS2: &str = "Final Fantasy XII (PlayStation 2) save";
@@ -316,9 +317,7 @@ pub fn unpack(d: &[u8]) -> Option<(u32, Vec<u8>)> {
 }
 
 pub fn pack(turn: u32, data: &[u8]) -> Result<Vec<u8>, String> {
-    let mut e = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::best());
-    e.write_all(data).map_err(|e| e.to_string())?;
-    let mut z = e.finish().map_err(|e| e.to_string())?;
+    let mut z = zlib(data, 9);
     rc4(&key(turn), &mut z);
     let mut out = b"SAFH".to_vec();
     out.extend((data.len() as u32).to_le_bytes());

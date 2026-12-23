@@ -16,11 +16,12 @@
 //! Worked out independently from saves and the game's own program; no third-party Final
 //! Fantasy XVI tools or their documentation were used.
 
-use std::io::{Read, Write};
+use std::io::Read;
 use std::path::PathBuf;
 use std::sync::Mutex;
 use super::adler32;
 use super::bytes::{le32, u32_at, u64_at};
+use super::zlib::deflate;
 
 pub const CHUNK: [u8; 4] = *b"faTh";
 const MAGIC: &[u8; 4] = b"UMIF";
@@ -284,9 +285,7 @@ pub fn unpack_with(stored: &[u8], dict: &[u8]) -> Result<Vec<u8>, String> {
 
 /// Packs data for an entry: dictionary id, deflate (not using the dictionary), Adler-32, XOR.
 pub fn pack_with_id(data: &[u8], id: u32) -> Result<Vec<u8>, String> {
-    let mut e = flate2::write::DeflateEncoder::new(Vec::new(), flate2::Compression::default());
-    e.write_all(data).map_err(|e| e.to_string())?;
-    let body = e.finish().map_err(|e| e.to_string())?;
+    let body = deflate(data, 6);
     let mut out = id.to_be_bytes().to_vec();
     out.extend(body);
     out.extend(adler32(data).to_be_bytes());

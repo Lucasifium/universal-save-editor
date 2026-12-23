@@ -451,6 +451,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::fmt::zlib::zlib;
 
     /// A package with a player, his inventory and two stacks in it.
     struct Made {
@@ -529,9 +530,7 @@ mod tests {
         head.resize(HEAD, 0);
         let mut packed: Vec<Vec<u8>> = Vec::new();
         for c in raw.chunks(BLOCK) {
-            let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::fast());
-            z.write_all(c).unwrap();
-            let z = z.finish().unwrap();
+            let z = zlib(c, 1);
             let sizes = [(z.len() as u32).to_le_bytes(), (c.len() as u32).to_le_bytes()].concat();
             packed.push([&sizes[..if second { 8 } else { 4 }], &z].concat());
         }

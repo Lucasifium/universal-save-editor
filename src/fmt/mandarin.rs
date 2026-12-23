@@ -19,8 +19,9 @@
 
 use aes::cipher::{BlockEncrypt, KeyInit};
 use num_bigint::BigUint;
-use std::io::{Read, Write};
+use std::io::Read;
 use std::sync::OnceLock;
+use super::zlib::deflate;
 
 /// What a game's profile says: its Steam app id (or Epic namespace), seed, how the user id
 /// is formed, and whether the data is compressed.
@@ -419,9 +420,7 @@ pub fn decrypt(d: &[u8], game: &Game, user: u64) -> Option<Vec<u8>> {
 pub fn encrypt(plain: &[u8], like: &[u8], game: &Game, user: u64) -> Result<Vec<u8>, String> {
     let packed;
     let data = if compressed(like, game) {
-        let mut e = flate2::write::DeflateEncoder::new(Vec::new(), flate2::Compression::best());
-        e.write_all(plain).map_err(|e| e.to_string())?;
-        let c = e.finish().map_err(|e| e.to_string())?;
+        let c = deflate(plain, 9);
         let mut b = Vec::with_capacity(24 + c.len());
         b.extend((c.len() as u64 + 0x10).to_le_bytes());
         b.extend(1u32.to_le_bytes());

@@ -6,7 +6,8 @@ use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use memchr::memmem;
-use std::io::{Read, Write};
+use std::io::Read;
+use super::zlib::zlib;
 
 const MAGIC: [u8; 12] = [0xD4, 0xFD, 0x1C, 0x6B, 0x5F, 0x7B, 0x23, 0xCC, 1, 0, 0, 0];
 /// The checksum, the size of the rest, the unpacked size twice and a zero follow.
@@ -56,10 +57,7 @@ fn unpack(d: &[u8]) -> Option<Vec<u8>> {
 fn put(outer: &[u8], data: &[u8]) -> Vec<u8> {
     let mut out = outer[..CHUNKS - 4].to_vec();
     for chunk in data.chunks(CHUNK) {
-        let mut e = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
-        // Writing to memory can't fail.
-        let _ = e.write_all(chunk);
-        let packed = e.finish().unwrap_or_default();
+        let packed = zlib(chunk, 6);
         out.extend((packed.len() as u32).to_le_bytes());
         out.extend(packed);
     }

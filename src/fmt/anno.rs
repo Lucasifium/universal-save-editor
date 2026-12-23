@@ -21,8 +21,9 @@
 use crate::tree::{Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
 use super::bytes::{u32_at, u64_at};
+use super::zlib::zlib;
 
 pub const KIND: &str = "Anno 1800 save";
 const MAGIC: &[u8] = b"Resource File V2.2";
@@ -119,9 +120,7 @@ fn unpack(b: &[u8]) -> Option<Vec<u8>> {
 }
 
 fn pack(u: &[u8]) -> Vec<u8> {
-    let mut z = flate2::write::ZlibEncoder::new(Vec::with_capacity(u.len() / 20), flate2::Compression::best());
-    z.write_all(u).expect("writing to memory");
-    let mut out = z.finish().expect("writing to memory");
+    let mut out = zlib(u, 9);
     out.extend_from_slice(&EMPTY_ZLIB);
     out.extend_from_slice(&(u.len() as u32).to_le_bytes());
     out

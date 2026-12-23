@@ -5,7 +5,8 @@ use super::bytes::size16_at;
 use super::fields::{Builder, Checksum, Kind};
 use super::uprops::u32_at;
 use crate::tree::TreeDoc;
-use std::io::{Read, Write};
+use std::io::Write;
+use super::zlib::unzlib;
 
 pub const KIND: &str = "Sacred 2 save";
 const MAGIC: &[u8] = b"EEX\0";
@@ -46,9 +47,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     let size = u32_at(d, HEADER - 4).filter(|&n| n <= MOST_UNPACKED)?;
-    let mut out = vec![];
-    flate2::read::ZlibDecoder::new(d.get(HEADER..)?).take(size as u64 + 1).read_to_end(&mut out).ok()?;
-    (out.len() == size).then_some(out)
+    unzlib(d.get(HEADER..)?, size)
 }
 
 fn pack(outer: &[u8], inner: &[u8]) -> Vec<u8> {

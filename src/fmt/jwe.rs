@@ -13,8 +13,9 @@
 use crate::tree::{int_in, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
 use super::bytes::{size16_at, size_at};
+use super::zlib::deflate;
 
 pub const KIND: &str = "Jurassic World Evolution career";
 /// The most any island held in the public career checked (the file's 28 bits would hold more).
@@ -178,9 +179,7 @@ impl Backend for Jwe {
         }
         let crc = cobra_crc(&body[16..]);
         body[4..8].copy_from_slice(&crc.to_be_bytes());
-        let mut z = flate2::write::DeflateEncoder::new(Vec::new(), flate2::Compression::default());
-        z.write_all(&body).map_err(|e| e.to_string())?;
-        let packed = z.finish().map_err(|e| e.to_string())?;
+        let packed = deflate(&body, 6);
         let zip_crc = !super::crc32_raw(!0, &body);
 
         let mut out = Vec::with_capacity(d.len() + 64);
@@ -282,9 +281,7 @@ mod tests {
         let mut out = Vec::new();
         let mut central = Vec::new();
         for (n, data) in files {
-            let mut z = flate2::write::DeflateEncoder::new(Vec::new(), flate2::Compression::default());
-            z.write_all(data).unwrap();
-            let packed = z.finish().unwrap();
+            let packed = deflate(data, 6);
             let crc = !super::super::crc32_raw(!0, data);
             let off = out.len() as u32;
             let mut h = b"PK\x03\x04\x14\0\0\0\x08\0\0\0\0\0".to_vec();

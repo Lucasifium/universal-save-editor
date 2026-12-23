@@ -4729,9 +4729,7 @@ mod tests {
             inflate(&plain).unwrap()
         };
         let mut raw = {
-            let mut e = ZlibEncoder::new(Vec::new(), Compression::new(3));
-            e.write_all(&pickle_bytes).unwrap();
-            e.finish().unwrap()
+            crate::fmt::zlib::zlib(&pickle_bytes, 3)
         };
         raw.extend_from_slice(crate::renpy_sign::sign(&pickle_bytes).unwrap().as_bytes());
 
@@ -5153,9 +5151,7 @@ mod tests {
     }
 
     fn gz(data: &[u8]) -> Vec<u8> {
-        let mut e = GzEncoder::new(Vec::new(), Compression::default());
-        e.write_all(data).unwrap();
-        e.finish().unwrap()
+        crate::fmt::zlib::gzip(data, 6)
     }
 
     #[test]
@@ -5179,9 +5175,7 @@ mod tests {
 
     #[test]
     fn zlib_with_trailing_data_is_not_unwrapped() {
-        let mut e = ZlibEncoder::new(Vec::new(), Compression::default());
-        e.write_all(br#"{"gold":1}"#).unwrap();
-        let mut raw = e.finish().unwrap();
+        let mut raw = crate::fmt::zlib::zlib(br#"{"gold":1}"#, 6);
         raw.extend_from_slice(&[0, 0, 0, 0]);
         assert!(decode(&raw).layers.is_empty());
     }
@@ -5352,10 +5346,8 @@ mod gzip_name_tests {
 
     #[test]
     fn ocs_gzip_json_opens_by_name() {
-        use std::io::Write;
-        let mut z = flate2::write::GzEncoder::new(Vec::new(), flate2::Compression::default());
-        z.write_all(br#"{"Name":"Test","Level":5}"#).unwrap();
-        let gz = z.finish().unwrap();
+        
+        let gz = crate::fmt::zlib::gzip(br#"{"Name":"Test","Level":5}"#, 6);
         let d = decode_with(&gz, &Options::for_path(std::path::Path::new("player.ocs")));
         assert!(matches!(d.content, Content::Json { .. }), "{}", describe(&d.layers, &d.content));
     }
@@ -5508,9 +5500,7 @@ mod second_look_tests {
     #[test]
     fn json_behind_a_header_or_a_key_opens_by_name() {
         let json = format!("{{\"gold\":250,\"names\":[{}\"end\"]}}", "\"Harbor\",\"Lamp\",".repeat(40));
-        let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
-        z.write_all(json.as_bytes()).unwrap();
-        let z = z.finish().unwrap();
+        let z = crate::fmt::zlib::zlib(json.as_bytes(), 6);
         let file = [b"SAV1", &(json.len() as u32).to_le_bytes()[..], &(z.len() as u32).to_le_bytes(), &z].concat();
         let d = unchanged(&file);
         assert!(matches!((&d.layers[..], &d.content), ([Layer::Packed(_)], Content::Json { .. })));

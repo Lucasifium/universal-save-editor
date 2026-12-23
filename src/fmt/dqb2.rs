@@ -14,10 +14,11 @@ use super::bytes::le16;
 use super::dqb2_items::{ARMOUR, HAMMERS, ITEMS, SHIELDS, WEAPONS};
 use super::fields::{Builder, Checksum, Choices, Kind};
 use crate::tree::TreeDoc;
-use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
+use flate2::read::ZlibDecoder;
 use std::collections::{HashMap, HashSet};
-use std::io::{Read, Write};
+use std::io::Read;
 use std::sync::Arc;
+use super::zlib::zlib;
 
 pub const KIND: &str = "Dragon Quest Builders 2 common data";
 const HEADER: usize = 0x2A444;
@@ -58,9 +59,7 @@ pub fn pack(plain: &[u8], file: &[u8]) -> Result<Vec<u8>, String> {
     if inflate(file).is_some_and(|p| p == plain) {
         return Ok(file.to_vec());
     }
-    let mut z = ZlibEncoder::new(Vec::new(), Compression::fast());
-    z.write_all(plain).map_err(|e| e.to_string())?;
-    let body = z.finish().map_err(|e| e.to_string())?;
+    let body = zlib(plain, 1);
     let used = HEADER + body.len();
     let mut out = file.to_vec();
     out.resize(out.len().max(used).max(HEADER + plain.len()), 0);

@@ -5,8 +5,9 @@
 //! place, and packs them again when saving.
 
 use md5::Digest;
-use std::io::{Read, Write};
+use std::io::Read;
 use super::bytes::size_at;
+use super::zlib::zlib;
 
 const MAGIC: [u8; 4] = [0xC1, 0x83, 0x2A, 0x9E];
 
@@ -77,9 +78,7 @@ pub fn pack(chunks: &Chunks, view: &[u8]) -> Result<Vec<u8>, String> {
         let blocks: Vec<Vec<u8>> = data
             .chunks(bs)
             .map(|b| {
-                let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-                z.write_all(b).unwrap();
-                z.finish().unwrap()
+                zlib(b, 6)
             })
             .collect();
         let blocks = if blocks.is_empty() { vec![flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default()).finish().unwrap()] } else { blocks };

@@ -8,7 +8,8 @@
 //! block in place and, when saving, packs each one again into exactly the space it had
 //! (zlib stops at its own end, so the rest of the space is padding).
 
-use std::io::{Read, Write};
+use std::io::Read;
+use super::zlib::zlib;
 
 /// For each block: where it sits in the file, its space, where its data sits in the view, and its size.
 pub type Blocks = Vec<(usize, usize, usize, usize)>;
@@ -73,9 +74,7 @@ pub fn pack_from(original: &[u8], blocks: &Blocks, view: &[u8]) -> Result<Vec<u8
         if old.get(from..from + raw) == Some(data) {
             out.extend(&original[at..at + space]);
         } else {
-            let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::best());
-            z.write_all(data).map_err(|e| e.to_string())?;
-            let mut z = z.finish().map_err(|e| e.to_string())?;
+            let mut z = zlib(data, 9);
             if z.len() > space {
                 return Err("this change doesn't fit in the save's space for it; try a smaller change".into());
             }
@@ -104,9 +103,7 @@ mod tests {
     }
 
     fn block(data: &[u8]) -> Vec<u8> {
-        let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::fast());
-        z.write_all(data).unwrap();
-        let z = z.finish().unwrap();
+        let z = zlib(data, 1);
         let mut out = (z.len() as u32).to_le_bytes().to_vec();
         out.extend(z);
         out

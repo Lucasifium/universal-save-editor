@@ -5,10 +5,10 @@
 use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::{unique_key, TreeDoc};
-use flate2::{write::ZlibEncoder, Compression, Decompress, FlushDecompress, Status};
+use flate2::{Decompress, FlushDecompress, Status};
 use serde_json::{Map, Value};
-use std::io::Write;
 use std::rc::Rc;
+use super::zlib::zlib;
 
 pub const KIND: &str = "Darksiders save";
 const MAGIC: &[u8] = b"DSAV\0\x05\0\0\0";
@@ -255,9 +255,7 @@ fn write(d: &[u8], new: &[u8]) -> Option<Vec<u8>> {
         // The load menu has its own copy of how full both bars are, in stones.
         menu[15] = (f32_or_int(player, &root, "Health")? / PER_HEALTH_STONE as f32) as u8;
         menu[20] = (f32_or_int(player, &root, "Wrath")? / PER_WRATH_STONE as f32).ceil() as u8;
-        let mut z = ZlibEncoder::new(vec![], Compression::best());
-        z.write_all(player).ok()?;
-        let packed = z.finish().ok()?;
+        let packed = zlib(player, 9);
         menu[9..13].copy_from_slice(&u32::try_from(HEAD + packed.len()).ok()?.to_le_bytes());
         let old = &d[s.start..s.room.map_or(d.len(), |r| s.start + r)];
         let mut save = [&menu, &old[MENU..HEAD], &packed, &old[s.worlds..]].concat();
@@ -427,9 +425,7 @@ mod tests {
             m.object(class, 1);
             m.number("Level", 2, 3i32.to_le_bytes());
         }
-        let mut z = ZlibEncoder::new(vec![], Compression::fast());
-        z.write_all(&m.out).unwrap();
-        let packed = z.finish().unwrap();
+        let packed = zlib(&m.out, 1);
         let mut d = MAGIC.to_vec();
         d.extend(((HEAD + packed.len()) as u32).to_le_bytes());
         d.extend([1, 6, (health / 100) as u8, 6, 0, 0, 0, 3]);

@@ -7,6 +7,7 @@
 use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
+use super::zlib::{unzlib, zlib};
 
 const MAGIC: [u8; 8] = [0x12, 0xDD, 0x72, 0xDD, 3, 0, 0, 0];
 const HEAD: usize = 20;
@@ -49,24 +50,19 @@ fn parts(d: &[u8]) -> Option<Vec<Part>> {
 
 impl Part {
     fn data(&self, d: &[u8]) -> Option<Vec<u8>> {
-        use std::io::Read;
+        
         let body = &d[self.at + 16..self.at + 16 + self.len];
         if !self.packed {
             return Some(body.to_vec());
         }
-        let mut out = Vec::with_capacity(self.size);
-        flate2::read::ZlibDecoder::new(body).take(self.size as u64 + 1).read_to_end(&mut out).ok()?;
-        (out.len() == self.size).then_some(out)
+        unzlib(body, self.size)
     }
 
     /// The part with other contents, head included.
     fn write(&self, d: &[u8], data: &[u8]) -> Vec<u8> {
-        use std::io::Write;
+        
         let body = if self.packed {
-            let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-            // Writing to memory can't fail.
-            let _ = e.write_all(data);
-            e.finish().unwrap_or_default()
+            zlib(data, 6)
         } else {
             data.to_vec()
         };

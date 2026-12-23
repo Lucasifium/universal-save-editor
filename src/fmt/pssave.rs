@@ -8,6 +8,7 @@
 
 use super::bytes::{put32, u32_at};
 use super::crc32;
+use super::zlib::zlib;
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Kind {
@@ -376,9 +377,7 @@ pub fn save(kind: Kind, original: &[u8], name: &str, data: &[u8]) -> Result<Vec<
                 raw.extend(&f.data);
                 at += CBS_ENTRY + len;
             }
-            let mut enc = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::best());
-            std::io::Write::write_all(&mut enc, &raw).map_err(|e| e.to_string())?;
-            let mut z = enc.finish().map_err(|e| e.to_string())?;
+            let mut z = zlib(&raw, 9);
             rc4(&mut z);
             let mut out = original[..start].to_vec();
             put32(&mut out, 0x0C, raw.len() as u32);
@@ -585,9 +584,7 @@ mod tests {
             raw.extend(e);
             raw.extend(d);
         }
-        let mut enc = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
-        std::io::Write::write_all(&mut enc, &raw).unwrap();
-        let mut z = enc.finish().unwrap();
+        let mut z = zlib(&raw, 6);
         rc4(&mut z);
         let mut c = vec![0u8; CBS_HEADER];
         c[..4].copy_from_slice(CBS_MAGIC);

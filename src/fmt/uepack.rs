@@ -10,9 +10,10 @@
 //!   as it is (Remnant 2's CRC-32 is made again). Chunk layout as in satisfactory-file-parser
 //!   (etothepii4, MIT) and lib.remnant2.saves (AndrewSav, MIT).
 
-use std::io::{Read, Write};
+use std::io::Read;
 use super::adler32;
 use super::bytes::u32_at;
+use super::zlib::zlib;
 
 const ASTRO_MAGIC: [u8; 8] = [0xBE, 0x40, 0x37, 0x4A, 0xEE, 0x0B, 0x74, 0xA3];
 const SAT_TAG: [u8; 4] = [0xC1, 0x83, 0x2A, 0x9E];
@@ -130,9 +131,7 @@ pub fn sat_pack(info: &SatInfo, body: &[u8]) -> Result<Vec<u8>, String> {
     }
     let hs = if info.version == 0 { 48 } else { 49 };
     for part in body.chunks(info.max as usize) {
-        let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-        z.write_all(part).map_err(|e| e.to_string())?;
-        let comp = z.finish().map_err(|e| e.to_string())?;
+        let comp = zlib(part, 6);
         let mut h = vec![0u8; hs];
         h[0..4].copy_from_slice(&SAT_TAG);
         h[4..8].copy_from_slice(&info.version.to_le_bytes());

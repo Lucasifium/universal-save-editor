@@ -6,8 +6,9 @@ use super::fields::{Builder, Checksum, Kind};
 use super::uprops::{get, int_at, props4, structs4, text, u32_at};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
-use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
-use std::io::{Read, Write};
+use flate2::read::ZlibDecoder;
+use std::io::Read;
+use super::zlib::{unzlib, zlib};
 
 pub const KIND: &str = "Terminator: Resistance save";
 /// A finished game unpacks to 18 MB.
@@ -52,9 +53,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     let size = u32_at(d, d.len().checked_sub(4)?).filter(|&n| n <= MAX_SIZE)?;
-    let mut out = vec![];
-    ZlibDecoder::new(&d[..d.len() - 4]).take(size as u64 + 1).read_to_end(&mut out).ok()?;
-    (out.len() == size).then_some(out)
+    unzlib(&d[..d.len() - 4], size)
 }
 
 /// The file with its data replaced: the original bytes when it is what they already hold.
@@ -62,10 +61,7 @@ fn put_back(original: &[u8], data: &[u8]) -> Vec<u8> {
     if unpack(original).as_deref() == Some(data) {
         return original.to_vec();
     }
-    let mut z = ZlibEncoder::new(vec![], Compression::default());
-    // Writing to memory cannot fail.
-    let _ = z.write_all(data);
-    let mut out = z.finish().unwrap_or_default();
+    let mut out = zlib(data, 6);
     out.extend((data.len() as u32).to_le_bytes());
     out
 }

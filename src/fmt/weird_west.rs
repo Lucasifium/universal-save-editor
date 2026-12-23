@@ -7,6 +7,7 @@ use super::uprops::{get, int, int_at, props4, spaced, structs4, text_of, u32_at}
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::io::{Read, Write};
+use super::zlib::unzlib;
 
 pub const KIND: &str = "Weird West save";
 const HEAD: usize = 12;
@@ -30,9 +31,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     let size = u32_at(d, 0).filter(|n| *n <= BIGGEST)?;
-    let mut out = Vec::new();
-    flate2::read::ZlibDecoder::new(d.get(HEAD..)?).take(size as u64 + 1).read_to_end(&mut out).ok()?;
-    (out.len() == size).then_some(out)
+    unzlib(d.get(HEAD..)?, size)
 }
 
 fn pack(_: &[u8], inner: &[u8]) -> Vec<u8> {

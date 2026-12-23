@@ -873,15 +873,14 @@ fn texts() -> [&'static str; 33] {
 mod tests {
     use super::*;
     use serde_json::Value;
+    use crate::fmt::zlib::zlib;
 
     /// A GTA III save with every block, three variables' worth of names and one jump.
     fn sample() -> Vec<u8> {
         let text = "//Globalvariables V2 5\r\n//MissionName, VariableName, ArrayCount, Index, Used, Type\r\nMAIN,ONE_SIXTEENTH,1,0,3,1\r\nMAIN,ONE_THIRTYSECOND,1,4,3,1\r\nMAIN,ONE_SIXTYFOURTH,1,8,3,1\r\nUSJ,FLAG_USJ1_PASSED,1,12,3,0\r\nUSJ,TOTAL_COMPLETED_USJ,1,16,3,0\r\n//EndGlobalvariables\r\n";
         let mut open = (text.len() as u32).to_le_bytes().to_vec();
         open.extend(text.as_bytes());
-        let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
-        std::io::Write::write_all(&mut z, &open).unwrap();
-        let z = z.finish().unwrap();
+        let z = zlib(&open, 6);
         let mut d = MARK.to_vec();
         d.extend(16u32.to_le_bytes());
         d.extend([0; 16]);

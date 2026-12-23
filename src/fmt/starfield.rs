@@ -14,8 +14,9 @@ use super::bytes::{size16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::{HashMap, HashSet};
-use std::io::{Read, Write};
+use std::io::Read;
 use std::sync::{Arc, OnceLock};
+use super::zlib::zlib;
 
 pub const KIND: &str = "Starfield save";
 const MAGIC: &[u8] = b"BCPS";
@@ -93,9 +94,7 @@ fn pack(outer: &[u8], body: &[u8]) -> Option<Vec<u8>> {
         packed.push(match kept {
             Some((z, _)) => z.to_vec(),
             None => {
-                let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
-                z.write_all(plain).ok()?;
-                let z = z.finish().ok()?;
+                let z = zlib(plain, 6);
                 if z.len() < plain.len() { z } else { plain.to_vec() }
             }
         });

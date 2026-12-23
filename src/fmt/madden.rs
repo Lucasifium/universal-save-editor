@@ -24,9 +24,9 @@
 use crate::tree::{child, int_in, Backend, TreeDoc};
 use serde_json::{json, Map, Value};
 use std::collections::{HashMap, HashSet};
-use std::io::Write;
 use std::sync::Arc;
 use super::bytes::{size_at, u32_be_at};
+use super::zlib::zlib;
 
 pub const KIND: &str = "Madden NFL franchise file";
 
@@ -388,9 +388,7 @@ impl Backend for MaddenBackend {
             let w = (w & !mask) | ((n << s.shift) & mask);
             plain[s.word..s.word + 4].copy_from_slice(&w.to_be_bytes());
         }
-        let mut z = flate2::write::ZlibEncoder::new(Vec::with_capacity(plain.len() / 6), flate2::Compression::best());
-        z.write_all(&plain).map_err(|e| e.to_string())?;
-        let packed = z.finish().map_err(|e| e.to_string())?;
+        let packed = zlib(&plain, 9);
         let room = self.raw.len() - DATA;
         if packed.len() > room {
             return Err("the packed franchise data no longer fits the file's reserved size; nothing was written".into());
@@ -600,9 +598,7 @@ mod tests {
         p.extend_from_slice(&recs);
         p.extend_from_slice(&strings);
         p.extend_from_slice(&[0; 8]);
-        let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-        z.write_all(&p).unwrap();
-        let packed = z.finish().unwrap();
+        let packed = zlib(&p, 6);
         let reserved = p.len() + 64;
         let mut d = vec![0u8; DATA];
         d[..8].copy_from_slice(MAGIC);
@@ -659,9 +655,7 @@ mod tests {
         let list = t.records - 4 * t.offsets.len();
         let at = list + 4 * LAYOUTS[0].fields[0].1 as usize;
         p[at + 3] ^= 1;
-        let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-        z.write_all(&p).unwrap();
-        let packed = z.finish().unwrap();
+        let packed = zlib(&p, 6);
         let mut e = d[..DATA].to_vec();
         e[0x4A..0x4E].copy_from_slice(&(packed.len() as u32).to_le_bytes());
         e.extend_from_slice(&packed);

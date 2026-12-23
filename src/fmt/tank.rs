@@ -4,9 +4,10 @@
 
 use super::bytes::size16_at;
 use super::uprops::u32_at;
-use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
+use flate2::read::ZlibDecoder;
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
+use super::zlib::zlib;
 
 /// Every chunk but a file's last keeps this many bytes at its end as they are.
 const TAIL: usize = 16;
@@ -149,9 +150,7 @@ impl<'a> Tank<'a> {
                     let count = if f.chunk == 0 { 0 } else { bytes.len().div_ceil(f.chunk) };
                     for (c, part) in bytes.chunks(f.chunk.max(1)).take(count).enumerate() {
                         let tail = if c + 1 < count { TAIL } else { 0 };
-                        let mut z = ZlibEncoder::new(vec![], Compression::default());
-                        z.write_all(&part[..part.len() - tail]).ok()?;
-                        let z = z.finish().ok()?;
+                        let z = zlib(&part[..part.len() - tail], 6);
                         let from = out.len() - start;
                         let row = if z.len() + tail < part.len() {
                             out.extend(&z);

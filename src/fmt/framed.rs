@@ -23,10 +23,11 @@
 
 use super::bytes::size_at;
 use super::wasteland3::{lzf_compress, lzf_inflate};
-use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
+use flate2::read::ZlibDecoder;
 use md5::{Digest, Md5};
-use std::io::{Read, Write};
+use std::io::Read;
 use std::sync::Arc;
+use super::zlib::{gzip, zlib};
 
 const MAX_SIZE: usize = 1 << 28;
 const PC2_KEY: &[u8] = b"pc2_xor_encrypt_key";
@@ -143,9 +144,7 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
             c.extend(n.to_le_bytes());
             c.extend_from_slice(d);
             c.extend_from_slice(after);
-            let mut z = ZlibEncoder::new(Vec::new(), Compression::best());
-            z.write_all(&c).map_err(|e| e.to_string())?;
-            let z = z.finish().map_err(|e| e.to_string())?;
+            let z = zlib(&c, 9);
             let mut out = b"10tc".to_vec();
             out.extend((c.len() as u32).to_le_bytes());
             out.extend((z.len() as u32).to_le_bytes());
@@ -185,9 +184,7 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
         Frame::DeepSky(old) => super::deep_sky::pack(old, d),
         Frame::LostCastle(old) => super::lenjson::pack_first(old, d),
         Frame::GzipLeftover(left) => {
-            let mut z = flate2::write::GzEncoder::new(Vec::new(), Compression::default());
-            z.write_all(d).map_err(|e| e.to_string())?;
-            let mut out = z.finish().map_err(|e| e.to_string())?;
+            let mut out = gzip(d, 6);
             out.extend_from_slice(left);
             Ok(out)
         }
@@ -643,9 +640,7 @@ mod tests {
         c.extend((xml.len() as u32).to_le_bytes());
         c.extend_from_slice(xml);
         c.extend_from_slice(b"SEGMENT_END\0CONTAINER_END\0");
-        let mut z = ZlibEncoder::new(Vec::new(), Compression::best());
-        z.write_all(&c).unwrap();
-        let z = z.finish().unwrap();
+        let z = zlib(&c, 9);
         let mut file = b"10tc".to_vec();
         file.extend((c.len() as u32).to_le_bytes());
         file.extend((z.len() as u32).to_le_bytes());

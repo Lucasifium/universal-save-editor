@@ -233,11 +233,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::fmt::zlib::deflate;
 
     fn part(name: &str, d: &[u8]) -> Vec<u8> {
-        let mut z = flate2::write::DeflateEncoder::new(vec![], flate2::Compression::fast());
-        z.write_all(d).unwrap();
-        let z = z.finish().unwrap();
+        let z = deflate(d, 1);
         let mut out = b"PK\x03\x04\x14\0\0\x08\x08\0\0\0\0\0".to_vec();
         for n in [super::super::crc32(d), z.len() as u32, d.len() as u32, name.len() as u32] {
             out.extend(n.to_le_bytes());

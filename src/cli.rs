@@ -737,6 +737,7 @@ fn write(path: &Path, out: Option<&Path>, bytes: &[u8], no_backup: bool) -> Resu
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::fmt::zlib::gzip;
 
     #[test]
     fn set_get_decode_encode() {
@@ -751,11 +752,9 @@ mod tests {
         assert_eq!(v, json!({"gold": 999, "name": "Bo"}));
         assert_eq!(run(&s(&["set", &p, "/missing=1", "--no-backup"])), Some(1));
         // A gzip-packed save: decode, edit, encode back.
-        use std::io::Write;
+        
         let gz = dir.join("save.dat");
-        let mut e = flate2::write::GzEncoder::new(vec![], flate2::Compression::default());
-        e.write_all(br#"{"hp": 5}"#).unwrap();
-        std::fs::write(&gz, e.finish().unwrap()).unwrap();
+        std::fs::write(&gz, gzip(br#"{"hp": 5}"#, 6)).unwrap();
         let g = gz.to_string_lossy().to_string();
         let plain = dir.join("plain.json");
         assert_eq!(run(&s(&["decode", &g, "-o", &plain.to_string_lossy()])), Some(0));
@@ -850,10 +849,8 @@ mod tests {
         let _g = crate::backups::tests::LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::backups::set_root(None);
         let s = Scratch::new("decode-over");
-        use std::io::Write;
-        let mut e = flate2::write::GzEncoder::new(vec![], flate2::Compression::default());
-        e.write_all(br#"{"hp": 5}"#).unwrap();
-        let packed = e.finish().unwrap();
+        
+        let packed = gzip(br#"{"hp": 5}"#, 6);
         let save = s.0.join("save.dat");
         std::fs::write(&save, &packed).unwrap();
         let p = save.to_string_lossy().to_string();

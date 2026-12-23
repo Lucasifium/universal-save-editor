@@ -8,8 +8,9 @@
 
 use aes::cipher::{block_padding::NoPadding, BlockDecryptMut, BlockEncryptMut, KeyIvInit};
 use md5::{Digest, Md5};
-use std::io::{Read, Write};
+use std::io::Read;
 use super::bytes::u32_at;
+use super::zlib::{gzip, zlib};
 
 // ------------------------------------------------------------------ BND4
 
@@ -160,18 +161,9 @@ pub fn region_open(d: &[u8], index: usize) -> Option<(Vec<u8>, u8)> {
 }
 
 pub fn region_replace(d: &[u8], index: usize, data: &[u8], kind: u8) -> Result<Vec<u8>, String> {
-    let io = |e: std::io::Error| e.to_string();
     let body = match kind {
-        1 => {
-            let mut e = flate2::write::GzEncoder::new(Vec::new(), flate2::Compression::default());
-            e.write_all(data).map_err(io)?;
-            e.finish().map_err(io)?
-        }
-        2 => {
-            let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-            e.write_all(data).map_err(io)?;
-            e.finish().map_err(io)?
-        }
+        1 => gzip(data, 6),
+        2 => zlib(data, 6),
         _ => data.to_vec(),
     };
     let mut chunk = ((body.len() + 1) as u32).to_be_bytes().to_vec();

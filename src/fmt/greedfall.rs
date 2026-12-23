@@ -17,10 +17,11 @@
 use super::bytes::size_be_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
-use flate2::{read::GzDecoder, write::GzEncoder, Compression};
+use flate2::read::GzDecoder;
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
 use std::sync::Arc;
+use super::zlib::gzip;
 
 pub const KIND: &str = "GreedFall save";
 
@@ -70,9 +71,7 @@ pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
     if data == p.original.as_slice() {
         return Ok((*p.file).clone());
     }
-    let mut z = GzEncoder::new(Vec::new(), Compression::default());
-    z.write_all(data).map_err(|e| e.to_string())?;
-    let gz = z.finish().map_err(|e| e.to_string())?;
+    let gz = gzip(data, 6);
     let len_at = layout(&p.file).ok_or("not a GreedFall save")?.1;
     let mut out = p.head.to_vec();
     out[len_at..len_at + 4].copy_from_slice(&(gz.len() as u32).to_be_bytes());
@@ -581,9 +580,7 @@ pub(crate) mod tests {
         assert_eq!(supply("item_potionlife###").as_deref(), Some("Life potion"));
         assert_eq!(supply("item_que_schbook###"), None);
         let gz = |d: &[u8]| {
-            let mut z = GzEncoder::new(Vec::new(), Compression::fast());
-            z.write_all(d).unwrap();
-            z.finish().unwrap()
+            gzip(d, 1)
         };
         let inner = sample();
         let packed = gz(&inner);
@@ -609,9 +606,7 @@ pub(crate) mod tests {
         let inner = sample();
         let mut f = vec![0u8; GZ];
         f[..4].copy_from_slice(&[0xab, 0xcd, 0x00, 0x0a]);
-        let mut z = GzEncoder::new(Vec::new(), Compression::fast());
-        z.write_all(&inner).unwrap();
-        let gz = z.finish().unwrap();
+        let gz = gzip(&inner, 1);
         f[160..164].copy_from_slice(&(gz.len() as u32).to_be_bytes());
         f.extend(&gz);
         f.extend([0x1f, 0x8b, 8, 0, 1, 2, 3, 4, 5, 6, 7, 8]);

@@ -25,8 +25,9 @@
 use crate::tree::{Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
 use super::bytes::{u16_at, u32_at, u64_at};
+use super::zlib::zlib;
 
 pub const KIND: &str = "Deus Ex: Mankind Divided save";
 
@@ -271,9 +272,7 @@ impl Backend for B {
             let n = v.as_i64().ok_or("Must be a whole number")? as u32;
             state[at..at + 4].copy_from_slice(&n.to_le_bytes());
         }
-        let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-        z.write_all(&state).map_err(|e| e.to_string())?;
-        let packed = z.finish().map_err(|e| e.to_string())?;
+        let packed = zlib(&state, 6);
         let mut out = Vec::with_capacity(s.file.len() + packed.len());
         out.extend_from_slice(&s.file[..s.off]);
         out.extend_from_slice(&packed);
@@ -386,9 +385,7 @@ mod tests {
             st.extend(ent(rid, &[(0, 0, 0)], &v));
         }
         st.extend([0u8; 12]);
-        let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::fast());
-        z.write_all(&st).unwrap();
-        let packed = z.finish().unwrap();
+        let packed = zlib(&st, 1);
         let mut f = b"SGD6\x01\x00\x05\x00\x00\x00\x00\x00".to_vec();
         let mut off = 12 + 24 * 5;
         let mut body = Vec::new();

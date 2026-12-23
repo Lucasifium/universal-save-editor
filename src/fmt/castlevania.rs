@@ -394,6 +394,7 @@ pub fn parse_collection(d: &[u8]) -> Result<TreeDoc, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::fmt::zlib::zlib;
 
     /// A battery save with its first slot in use.
     fn image(key: &str) -> Vec<u8> {
@@ -459,9 +460,7 @@ mod tests {
     fn collection_images_are_packed_again() {
         let mut d = vec![0u8; 0x110000];
         for (key, at) in [("dos", 0x58588), ("por", 0x9C9C8)] {
-            let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
-            z.write_all(&image(key)).unwrap();
-            let z = z.finish().unwrap();
+            let z = zlib(&image(key), 6);
             d[at..at + 8].copy_from_slice(b"STATRAM0");
             d[at + 12..at + 16].copy_from_slice(&(z.len() as u32).to_le_bytes());
             d[at + 0x100..at + 0x100 + z.len()].copy_from_slice(&z);
@@ -482,9 +481,7 @@ mod tests {
 
     #[test]
     fn circle_of_the_moon_is_sealed_in_a_collection() {
-        let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
-        z.write_all(&image("cotm")).unwrap();
-        let z = z.finish().unwrap();
+        let z = zlib(&image("cotm"), 6);
         let (mut d, at) = (vec![0u8; 0x110000], 0x50D08);
         d[at..at + 8].copy_from_slice(b"STATRAM0");
         d[at + 12..at + 16].copy_from_slice(&(z.len() as u32).to_le_bytes());

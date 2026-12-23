@@ -10,8 +10,8 @@ use super::spans::u32_at;
 use super::ue_tags::{tag, tags, text, within, Tag};
 use crate::tree::TreeDoc;
 use std::collections::BTreeMap;
-use std::io::{Read, Write};
 use std::sync::Arc;
+use super::zlib::{unzlib, zlib};
 
 pub const KIND: &str = "Lords of the Fallen (2023) save";
 
@@ -43,9 +43,7 @@ fn chunk(d: &[u8]) -> Option<(&[u8], usize)> {
 }
 
 fn unpack(chunk: &[u8], size: usize) -> Option<Vec<u8>> {
-    let mut out = Vec::with_capacity(size);
-    flate2::read::ZlibDecoder::new(&chunk[CHUNK_HEAD..]).take(size as u64 + 1).read_to_end(&mut out).ok()?;
-    (out.len() == size).then_some(out)
+    unzlib(&chunk[CHUNK_HEAD..], size)
 }
 
 pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
@@ -79,9 +77,7 @@ pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
             out.extend_from_slice(one);
             continue;
         }
-        let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-        z.write_all(now).map_err(|_| bad())?;
-        let z = z.finish().map_err(|_| bad())?;
+        let z = zlib(now, 6);
         let sizes = [z.len() as u64, now.len() as u64].map(u64::to_le_bytes).concat();
         out.extend_from_slice(TAG);
         out.extend_from_slice(&(CHUNK as u64).to_le_bytes());

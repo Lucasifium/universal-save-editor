@@ -9,11 +9,12 @@
 
 use super::find_bytes;
 use crate::tree::{Backend, TreeDoc};
-use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
+use flate2::{write::ZlibEncoder, Compression};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Write;
 use std::sync::Arc;
+use super::zlib::unzlib_up_to;
 
 pub const KIND: &str = "Tropico 4 save";
 pub(super) const BLOCK: usize = 0x1_0000;
@@ -38,9 +39,7 @@ pub(super) fn blocks(d: &[u8]) -> Option<Vec<usize>> {
 }
 
 fn unpack(packed: &[u8]) -> Option<Vec<u8>> {
-    let mut out = Vec::with_capacity(BLOCK);
-    ZlibDecoder::new(packed).take(BLOCK as u64 + 1).read_to_end(&mut out).ok()?;
-    (out.len() <= BLOCK).then_some(out)
+    unzlib_up_to(packed, BLOCK)
 }
 
 pub(super) fn unpack_all(d: &[u8]) -> Option<Vec<u8>> {
@@ -265,9 +264,7 @@ pub(super) mod tests {
         let parts: Vec<Vec<u8>> = d
             .chunks(BLOCK)
             .map(|b| {
-                let mut z = ZlibEncoder::new(vec![], Compression::default());
-                z.write_all(b).unwrap();
-                z.finish().unwrap()
+                crate::fmt::zlib::zlib(b, 6)
             })
             .collect();
         let mut out = [&b"ZLIB"[..], &(d.len() as u32).to_le_bytes(), &(BLOCK as u32).to_le_bytes()].concat();

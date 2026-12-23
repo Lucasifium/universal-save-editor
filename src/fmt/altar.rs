@@ -4,14 +4,15 @@
 
 use crate::tree::{Backend, TreeDoc};
 use base64::Engine;
-use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
+use flate2::read::ZlibDecoder;
 use md5::Digest;
 use serde_json::{json, Map, Value};
 use std::collections::HashMap;
-use std::io::{Read, Write};
+use std::io::Read;
 use std::ops::Range;
 use std::sync::Arc;
 use super::bytes::size_at;
+use super::zlib::zlib;
 
 pub const AFTERMATH: &str = "UFO: Aftermath save";
 pub const AFTERSHOCK: &str = "UFO: Aftershock save";
@@ -104,9 +105,7 @@ fn unpack(mut d: &[u8]) -> Option<Vec<u8>> {
 fn pack(d: &[u8]) -> Result<Vec<u8>, String> {
     let mut out = vec![];
     for piece in d.chunks(PIECE) {
-        let mut z = ZlibEncoder::new(Vec::new(), Compression::default());
-        z.write_all(piece).map_err(|e| e.to_string())?;
-        let small = z.finish().map_err(|e| e.to_string())?;
+        let small = zlib(piece, 6);
         out.extend((small.len() as u32).to_le_bytes());
         out.extend(small);
     }

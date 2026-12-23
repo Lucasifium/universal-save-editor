@@ -344,6 +344,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::fmt::zlib::zlib;
 
     fn sample() -> Vec<u8> {
         let names: &[(&str, u8)] = &[
@@ -362,9 +363,7 @@ mod tests {
             pair(12, b"\x0B\x03\0Forager.royalsteel\0.\0Mod.thing\0"), pair(13, b"\x12\x03\x0012\x000\x007\0"),
         ];
         let pack = |d: &[u8]| {
-            let mut z = ZlibEncoder::new(vec![], Compression::default());
-            z.write_all(d).unwrap();
-            z.finish().unwrap()
+            zlib(d, 6)
         };
         let parts = [(b"KEY\0", pack(&key)), (b"INFO", b"\0\x004.1.8\0".to_vec()), (b"GLO\0", pack(&glo.concat())), (b"CHA\0", pack(&cha.concat())), (b"MOD\0", vec![])];
         let mut out = [&b"cndr\x03\0"[..], &[parts.len() as u8, 0, 0, 0]].concat();

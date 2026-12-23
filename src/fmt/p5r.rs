@@ -105,9 +105,7 @@ fn with_level(head: &[u8], data: &[u8]) -> Option<Vec<u8>> {
     }
     let mut out = head[..0x40].to_vec();
     if flags & 1 != 0 {
-        let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::best());
-        std::io::Write::write_all(&mut z, &screen).ok()?;
-        let z = z.finish().ok()?;
+        let z = zlib(&screen, 9);
         out[0x22..0x24].copy_from_slice(&u16::try_from(0x40 + z.len()).ok()?.to_le_bytes());
         out.extend(z);
     } else {
@@ -124,9 +122,7 @@ pub fn pack(head: &[u8], data: &[u8]) -> Vec<u8> {
     out[0x24..0x28].copy_from_slice(&(data.len() as u32).to_le_bytes());
     out[0x30..0x34].copy_from_slice(&crc(data).to_le_bytes());
     let body = if flags & 2 != 0 {
-        let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::best());
-        std::io::Write::write_all(&mut z, data).unwrap();
-        let z = z.finish().unwrap();
+        let z = zlib(data, 9);
         out[0x28..0x2C].copy_from_slice(&(z.len() as u32).to_le_bytes());
         z
     } else {
@@ -162,6 +158,7 @@ use super::p5r_items::ITEMS;
 use super::p5r_tables::{OTHER_SKILLS, PERSONAS, SKILLS, TRAITS};
 use super::persona::{self, by_id, Kinds, MAX_EXP};
 use crate::tree::TreeDoc;
+use super::zlib::zlib;
 
 pub const DATA_LEN: usize = 0x30720;
 const TABLE: usize = 0x18;
@@ -626,9 +623,7 @@ pub mod tests {
             head[0x20..0x22].copy_from_slice(&(0x40 + SCREEN_LEN as u16).to_le_bytes());
             head[0x2C..0x30].copy_from_slice(&flags.to_le_bytes());
             if flags & 1 == 1 {
-                let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::fast());
-                std::io::Write::write_all(&mut z, &screen).unwrap();
-                screen = z.finish().unwrap();
+                screen = zlib(&screen, 1);
                 head[0x22..0x24].copy_from_slice(&(0x40 + screen.len() as u16).to_le_bytes());
             }
             head.extend(screen);

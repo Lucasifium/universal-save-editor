@@ -15,12 +15,11 @@
 //! read by `kcd2`.
 
 use flate2::read::ZlibDecoder;
-use flate2::write::ZlibEncoder;
-use flate2::Compression;
 use md5::{Digest, Md5};
-use std::io::{Read, Write};
+use std::io::Read;
 use std::sync::Arc;
 use super::bytes::size_at;
+use super::zlib::zlib;
 
 const PIECE: usize = 0x8000;
 const TRAILER: usize = 64;
@@ -125,9 +124,7 @@ pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
     let mut out = Vec::with_capacity(p.head.len() + data.len() / 4);
     out.extend(p.head.iter());
     for c in data.chunks(PIECE) {
-        let mut z = ZlibEncoder::new(Vec::new(), Compression::default());
-        z.write_all(c).map_err(|e| e.to_string())?;
-        let z = z.finish().map_err(|e| e.to_string())?;
+        let z = zlib(c, 6);
         if p.raw_ok && z.len() >= c.len() {
             out.extend((RAW as u32).to_le_bytes());
             out.extend((c.len() as u32).to_le_bytes());

@@ -73,17 +73,13 @@ fn split_blocks(d: &[u8], first: usize, end: usize) -> Result<Vec<(&[u8], usize)
 }
 
 fn zlib_unpack(b: &[u8], n: usize) -> Option<Vec<u8>> {
-    use std::io::Read;
-    let mut out = Vec::with_capacity(n);
-    flate2::read::ZlibDecoder::new(b).take(n as u64 + 1).read_to_end(&mut out).ok()?;
-    (out.len() == n).then_some(out)
+    
+    unzlib(b, n)
 }
 
 fn zlib_pack(b: &[u8]) -> Option<Vec<u8>> {
-    use std::io::Write;
-    let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-    e.write_all(b).ok()?;
-    e.finish().ok()
+    
+    Some(zlib(b, 6))
 }
 
 /// Splits the file into the part before the blocks and the unpacked stream.
@@ -148,6 +144,7 @@ pub fn pack(l: &Layout, stream: &[u8]) -> Result<Vec<u8>, String> {
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use super::bytes::i32_at;
+use super::zlib::{unzlib, zlib};
 
 pub const KIND: &str = "Atomic Heart save";
 

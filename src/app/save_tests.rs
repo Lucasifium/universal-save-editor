@@ -1,6 +1,7 @@
 //! Saving on a worker thread: the same file and backups as saving on the window's thread,
 //! nothing can change the file while it is written, and no failure loses the changes.
 
+use crate::fmt::zlib::gzip;
 use super::*;
 use eframe::App as _;
 
@@ -950,10 +951,8 @@ fn exporting_over_an_existing_file_backs_it_up_first() {
     let s = Scratch::new("export");
     let ctx = window();
     // A gzip-packed save: its decoded data is not something the game can load.
-    use std::io::Write;
-    let mut e = flate2::write::GzEncoder::new(vec![], flate2::Compression::default());
-    e.write_all(br#"{"gold": 1}"#).unwrap();
-    let packed = e.finish().unwrap();
+    
+    let packed = gzip(br#"{"gold": 1}"#, 6);
     let path = s.0.join("save.dat");
     std::fs::write(&path, &packed).unwrap();
     let app = &mut opened(&ctx, &path);
