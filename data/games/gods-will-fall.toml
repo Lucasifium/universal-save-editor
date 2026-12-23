@@ -1,0 +1,40 @@
+name = "Gods Will Fall"
+tab = "Warriors"
+accent = [150, 190, 120]
+kind = ".NET BinaryFormatter (GameState)"
+markers = ["/HagsVisited", "/m_characters"]
+subtitle = '''DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.'''
+
+[[tables]]
+title = "Warriors"
+path = "/m_characters"
+name = ["/m_indexInParty"]
+cols = [
+    ["Vigour", "/m_traits/0/BasicStats/maxHealth"],
+    ["Strength", "/m_traits/0/BasicStats/bonusCount"],
+    ["Speed", "/m_traits/0/BasicStats/speed"],
+    ["Throw damage", "/m_traits/0/BasicStats/throwDamage"],
+]
+only = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19"]
+names = [
+    ["0", "Warrior 1"],
+    ["1", "Warrior 2"],
+    ["2", "Warrior 3"],
+    ["3", "Warrior 4"],
+    ["4", "Warrior 5"],
+    ["5", "Warrior 6"],
+    ["6", "Warrior 7"],
+    ["7", "Warrior 8"],
+    ["8", "Warrior 9"],
+    ["9", "Warrior 10"],
+    ["10", "Warrior 11"],
+    ["11", "Warrior 12"],
+    ["12", "Warrior 13"],
+    ["13", "Warrior 14"],
+    ["14", "Warrior 15"],
+    ["15", "Warrior 16"],
+    ["16", "Warrior 17"],
+    ["17", "Warrior 18"],
+    ["18", "Warrior 19"],
+    ["19", "Warrior 20"],
+]

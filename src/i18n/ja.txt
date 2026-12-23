@@ -4815,6 +4815,196 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 選んで保存すると、ルナイスが持った状態になります。まだ持っていないものだけが並び、スペルと指輪は先にそのオーブが必要です。アイテムと装備は1個から始まります。キーカードと物語のアイテムは含まれません。
 
+# src/game_ui/rain_world.rs
+
+Slugcat
+= スラッグキャット
+
+thp_player_profile_adf, animal_population_* (also in each slots folder)
+= thp_player_profile_adf、animal_population_*（各 slots フォルダーにもあります）
+
+# src/game_ui/cotw.rs
+
+Raises every crafting part, infected trophy and herb in the backpack to 999, the most one stack holds. UV shrooms and the stash are left alone.
+= バックパックの製作パーツ、感染者のトロフィー、ハーブをすべて 1 スタックの上限の 999 にします。UV キノコと保管庫は変わりません。
+
+Game screen: a character's health and mana, everything they carry by name with its amount, and items to add
+= ゲーム画面: キャラクターの体力とマナ、持ち物すべての名前と数、追加できるアイテム
+
+Game screen: cash, level, XP and the skill and perk points of the profile; every animal of a reserve with its weight, trophy score and medal, Great Ones, and hunting pressure
+= ゲーム画面: プロフィールの所持金、レベル、XP、スキルポイントとパークポイント。保護区のすべての動物の体重、トロフィースコア、メダル、グレートワン、狩猟圧
+
+Game screen: cash, the tools you own with their ammunition and upgrades, mission scores, characters and valuables
+= ゲーム画面: 所持金、持っているツールとその弾薬や強化、ミッションのスコア、キャラクター、貴重品
+
+Game screen: each slugcat's cycle, food, karma, passages, echoes and reputation, and the unlocked arenas, creatures and safari regions
+= ゲーム画面: 各スラッグキャットのサイクル、食料、カルマ、パッセージ、エコー、評判と、解除済みのアリーナ、生き物、サファリ地域
+
+# src/game_ui/necesse.rs
+
+Seeds and saplings
+= 種と苗木
+
+Void bag
+= 虚空の鞄
+
+Party supplies
+= パーティーの備品
+
+Held on the cursor
+= カーソルで持っている物
+
+The most is {0}, before what the gear adds.
+= 上限は{0}です(装備による上乗せは別)。
+
+Each item has its own stack size in the game, so stay near the amounts you normally see.
+= アイテムごとにスタック数の上限が違うため、普段見る数に近い値にしてください。
+
+Set how many you want. New items go into free slots of the inventory.
+= 欲しい数を設定してください。新しいアイテムは持ち物の空き枠に入ります。
+
+The inventory only has {0} free slots.
+= 持ち物の空き枠は{0}個だけです。
+
+# src/game_ui/rain_world.rs
+
+Mark of communication
+= 会話の印
+
+Neuron glow
+= ニューロンの光
+
+Citizen ID drone
+= 市民IDドローン
+
+Cycles survived
+= 生き延びたサイクル
+
+Seconds alive
+= 生存秒数
+
+Passages
+= パッセージ
+
+Last shelter: {0}
+= 最後のシェルター: {0}
+
+Hunter only has about 20 cycles to finish the story, so a lower cycle gives more time.
+= Hunterは約20サイクルで物語を終える必要があります。サイクルを下げると時間が増えます。
+
+A completed passage lets you travel to a shelter once. Set a used one back to Complete to travel again.
+= 達成したパッセージでシェルターへ一度だけ移動できます。使用済みのものを達成に戻すと、もう一度移動できます。
+
+Meeting an echo raises the karma cap. Set that above; this only decides whether the echo is still there.
+= エコーに会うとカルマの上限が上がります。上限は上で設定します。ここではエコーがまだいるかどうかだけが決まります。
+
+Make them friendly everywhere
+= すべての地域で友好的にする
+
+Sets the reputation with this kind of creature to 1 in every region.
+= この種類の生き物からの評判を全地域で1にします。
+
+They already like you as much as they can.
+= すでに最高まで好かれています。
+
+From -1 (they attack on sight) to 1 (friends).
+= -1(見るなり襲う)から1(友好的)まで。
+
+Finishing a campaign opens the next ones in the menu.
+= キャンペーンをクリアすると、メニューで次のものが選べるようになります。
+
+Unlock everything in this list
+= この一覧をすべて解放
+
+As if you had found the token of each.
+= それぞれのトークンを見つけたのと同じ状態になります。
+
+Everywhere
+= 全域
+
+Safari regions
+= サファリの地域
+
+Finished campaigns
+= クリアしたキャンペーン
+
+In progress
+= 進行中
+
+Used
+= 使用済み
+
+Not used
+= 未使用
+
+Not met
+= 未遭遇
+
+# src/game_ui/cotw.rs
+
+Clear hunting pressure
+= 狩猟圧を消す
+
+Kills in one place make animals leave it. This clears the marks on the whole map.
+= 同じ場所で仕留め続けると動物が去ります。マップ全体の痕跡を消します。
+
+There is no hunting pressure in this reserve.
+= この保護区に狩猟圧はありません。
+
+{0} animals
+= 動物 {0} 頭
+
+Animals: {0}, diamonds: {1}, Great Ones: {2}
+= 動物 {0} 頭、ダイヤモンド {1} 頭、グレートワン {2} 頭
+
+The weights and scores of this species are not known yet, so it is only counted.
+= この種の体重とスコアはまだ分かっていないため、頭数だけを表示します。
+
+Make them all diamonds
+= すべてダイヤモンドにする
+
+Raises the weight and trophy score of every animal of this species that can be one. Great Ones stay as they are.
+= この種のうちダイヤモンドになれる動物すべての体重とトロフィースコアを上げます。グレートワンはそのままです。
+
+Every animal that can be a diamond is one already.
+= ダイヤモンドになれる動物はすべてなっています。
+
+Picking a medal sets a weight and a score that earn it. Females without a trophy can't have one.
+= メダルを選ぶと、それに見合う体重とスコアになります。トロフィーのないメスには付けられません。
+
+Only males can be Great Ones.
+= グレートワンになれるのはオスだけです。
+
+Trophy score
+= トロフィースコア
+
+Great One
+= グレートワン
+
+Spots under hunting pressure
+= 狩猟圧のある地点
+
+Close the game first. The number in the file's name is the reserve, starting with 0 for Hirschfelden.
+= 先にゲームを終了してください。ファイル名の番号が保護区で、0 はヒルシュフェルデンです。
+
+animal_population_0 and the files after it in your Saves folder, one for each reserve. Every animal with its weight, trophy score and medal, and the hunting pressure on the map. Close the game first.
+= Saves フォルダーの animal_population_0 以降のファイル（保護区ごとに 1 つ）。すべての動物の体重、トロフィースコア、メダルと、マップの狩猟圧です。先にゲームを終了してください。
+
+Stretch
+= 伸び
+
+1 means learned.
+= 1 は習得済みです。
+
+savegame.xml from Documents\\Teardown. Cash, the tools you own with their ammunition and upgrades, mission scores, characters and the valuables you have found. Upgrades beyond what the shop sells can look odd in the game.
+= Documents\Teardownの savegame.xml。所持金、持っているツールとその弾薬や強化、ミッションのスコア、キャラクター、見つけた貴重品です。店で買える範囲を超えた強化は、ゲーム内で見た目がおかしくなることがあります。
+
+A character from saves\\characters, or players\\<steam id>.dat inside a world's save folder. Health, mana, everything the character carries, and items to add. Close the game first.
+= saves\characters のキャラクター、またはワールドのセーブフォルダー内の players\<steam id>.dat。体力、マナ、持ち物すべてと、追加できるアイテムです。先にゲームを終了してください。
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. Every slugcat's campaign with its karma, passages, echoes and reputation, and what you have unlocked. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Videocult\Rain World の sav。各スラッグキャットのキャンペーンのカルマ、パッセージ、エコー、評判と、解除済みのものです。先にゲームを終了してください。
+
 # src/game_ui/Dying Light
 
 Agility, Power and Survivor go up to 24–25 (Legend higher). The game may work a level out again from the experience, so raise both.
@@ -14909,9 +15099,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 0–100. Skills never trained sit a little below zero; the game levels them up from there.
 = 0–100。一度も訓練していないスキルはゼロより少し下になり、そこからゲームがレベルアップさせます。
 
-1 means learned. Everything else in the save (items, map, quests) is in the Values tab.
-= 1は習得済みを意味します。セーブのそれ以外（アイテム、マップ、クエスト）は「値」タブにあります。
-
 1-Up Deluxe
 = 1-Up Deluxe
 
@@ -15964,9 +16151,6 @@ Block
 Block:
 = ブロック:
 
-Blowtorch
-= ブロートーチ
-
 Blue
 = 青
 
@@ -16017,9 +16201,6 @@ Bomb Bag
 
 Bomb capacity upgrades (0-7)
 = 爆弾の容量アップグレード(0-7)
-
-Bomb damage
-= 爆弾のダメージ
 
 Bombchu
 = ボムチュウ
@@ -18166,12 +18347,6 @@ Gullwings
 Gun
 = 銃
 
-Gun damage
-= 銃のダメージ
-
-Gun range
-= 銃の射程
-
 Gungeoneers
 = Gungeoneers
 
@@ -20067,12 +20242,6 @@ Piloting
 Pineapple Beach
 = Pineapple Beach
 
-Pipe bomb
-= パイプ爆弾
-
-Pipe bomb damage
-= パイプ爆弾のダメージ
-
 Piton belt
 = ハーケンベルト
 
@@ -20081,15 +20250,6 @@ Pixels
 
 Place
 = 場所
-
-Plank
-= 板
-
-Plank length
-= 板の長さ
-
-Plank width
-= 板の幅
 
 Plasma
 = プラズマ
@@ -20421,9 +20581,6 @@ Raises the count of each item you already hold to 99.
 Raises the six nano-element and polymer crafting materials you already have to 1,000, the stack size the game's materials database lists. Gold, cores, bait, grenades, potions, gear and key items are left alone.
 = すでに所持している6種のナノエレメント・ポリマー製作素材を1,000にします。ゲームの素材データベースに載っているスタック数です。ゴールド、コア、エサ、グレネード、ポーション、装備、キーアイテムは変更されません。
 
-Range, damage and size upgrades
-= 射程・ダメージ・サイズの強化
-
 Ranger
 = レンジャー
 
@@ -20672,9 +20829,6 @@ Ring of Vlad
 
 Rivals beaten
 = 倒したライバル
-
-Rocket
-= ロケット
 
 Rocket damage
 = ロケットのダメージ
@@ -21098,12 +21252,6 @@ Short blade
 
 Shotgun
 = ショットガン
-
-Shotgun damage
-= ショットガンのダメージ
-
-Shotgun range
-= ショットガンの射程
 
 Shovel / flute
 = シャベル / 笛
@@ -23228,9 +23376,6 @@ file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Hea
 
 save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. Weapons, trinkets and slabs are stored as numbers and are not listed.
 = Saved Games\Arkane Studios\Deathloop\base\savegame\<Steam id>\SLOT01 の save.dloop。セーブの 圧縮データは展開され、このPCにある任意のゲームの 圧縮ライブラリ（ゲーム自体のもので可）で再圧縮され、ファイルのチェックサムも再作成されます。先にゲームを終了し、そのゲームの Steam クラウドをオフにしてください。そうしないと Steam が古いセーブを戻すことがあります。武器、トリンケット、スラブは数値で保存されるため一覧には表示されません。
-
-savegame.xml from Documents\\Teardown (inside the game's data folder). Cash, tool ammunition and tool upgrades, and each mission's score. Upgrades beyond what the shop sells can look odd in the game.
-= Documents\Teardown（ゲームのデータフォルダ内）の savegame.xml。現金、ツールの弾薬と強化、各ミッションのスコア。ショップで売られている以上の強化は、ゲーム内で不自然に見えることがあります。
 
 savegame\\SLOT<n>\\checkpoint.dat: Raw Whalebone, runes and ammo. Each ammo count goes up to what the save says the player can carry. The save is unpacked and packed again, with its check value, on save.
 = savegame\SLOT<n>\checkpoint.dat：生のクジラの骨、ルーン、弾薬。各弾薬数はセーブが示す所持上限まで設定できます。セーブは保存時に展開され、チェック値とともに再圧縮されます。
@@ -37892,12 +38037,6 @@ Game screen: cash and the crib stash (in cents), respect level and respect, stun
 Game screen: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition for each character save, and every piece of gear in the backpack, the lost loot machine and the bank by its kind and level, with the level to change (equipped gear in both places the save keeps it) and the item code to copy or replace. The save is unlocked with the Steam account found in its folder and packed again when you save
 = ゲーム画面: 各キャラクターセーブの所持金、Eridium、レベルと経験値、スペシャライゼーション、使用可能なスキルポイント、プレイ時間、弾薬。さらに、バックパック、ロストルートマシン、バンクにあるすべての装備を種類とレベルで表示し、レベルを変更（装備中のものはセーブ内の 2 か所とも）、アイテムコードをコピーまたは置き換えできます。セーブはフォルダー内にある Steam アカウントでロックを解除し、保存時に再び圧縮します
 
-Game screen: cash, every tool's ammunition and range, damage and size upgrades
-= ゲーム画面: 所持金、すべてのツールの弾薬と射程、ダメージとサイズの強化
-
-Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
-= ゲーム画面: プロフィールの所持金、レベル、XP、スキルポイントとパークポイント。ADF ファイル自身の型定義から読み取り、その場で編集します
-
 Game screen: cash
 = ゲーム画面: 所持金
 
@@ -38809,9 +38948,6 @@ the exported save .txt
 
 the folder the game writes SAVE0.sav to (a Deltatraveler folder under LocalLow is searched; otherwise open the file with the file browser)
 = ゲームが SAVE0.sav を書き込むフォルダー (LocalLow 配下の Deltatraveler フォルダーを検索します。見つからない場合はファイルブラウザーでファイルを開いてください)
-
-thp_player_profile_adf (also in each slots folder)
-= thp_player_profile_adf (各 slots フォルダーにもあります)
 
 user1.dat, user2.dat … (users.dat lists the profiles)
 = user1.dat、user2.dat … (users.dat にプロフィールの一覧があります)
@@ -42741,12 +42877,6 @@ Karma cap (0 to 9)
 
 Karma flower (0 or 1)
 = カルマの花(0か1)
-
-Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size
-= ゲーム画面: 各スラグキャットのキャンペーンのサイクル、食料、カルマ、カルマ上限、カルマの花。セーブのソルト付きチェックサムは作り直され、ファイルのサイズは変わりません
-
-sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
-= %USERPROFILE%\AppData\LocalLow\Videocult\Rain World の sav。各スラグキャットのキャンペーンのサイクル、食料、カルマ、カルマ上限、カルマの花。変更されるのはメインのコピーだけです(同じファイル内のバックアップは古い値のままです)。先にゲームを閉じてください。
 
 # Don't Starve Together screen
 Days into the season
@@ -46798,12 +46928,6 @@ Game screen: the first player's health and food, and the size of every stack in 
 = ゲーム画面：最初のプレイヤーの体力と食事、ホットバーとバックパック（バッグ含む）の各スタックの数（名前はワールド自身のアイテム一覧から）。「クラフト素材を最大に」ボタン付き
 
 # Necesse
-players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
-= ワールドのセーブフォルダ内の players/<SteamID>.dat。キャラクターの体力とマナ、メインインベントリの各スタックの数量（スタック上限はアイテムごとに異なるので、ゲームが許す範囲にしてください）。先にゲームを終了してください。
-
-Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place)
-= ゲーム画面：ワールドのプレイヤーファイル（プレーンテキスト、その場で変更）から、キャラクターの体力とマナ、メインインベントリの各スタックの数量
-
 # F1 Manager 2022
 Manager
 = マネージャー
@@ -64203,6 +64327,117 @@ Sanity upgrades
 
 Dark Shrine weapons
 = 闇の社の武器
+
+*.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious の *.savegame。所持金、体力、アーマー、クラフト素材、バッグの中と武器の中の弾薬。先にゲームを終了してください。
+
+Game screen: cash, health, armor, crafting materials, and the ammo in your bag and in your weapons
+= ゲーム画面: 所持金、体力、アーマー、クラフト素材、バッグの中と武器の中の弾薬
+
+PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves. Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades. Close the game first.
+= Documents\My Games\Prince Of Persia The Lost Crown\Saves の PopSaveGame*.AlkSave。時の結晶、クセルクセスのコイン、矢、回復薬、護符の枠、強化。先にゲームを終了してください。
+
+Game screen: Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades
+= ゲーム画面: 時の結晶、クセルクセスのコイン、矢、回復薬、護符の枠、強化
+
+AutoSave.sav from Documents\We Happy Few\SaveGames\<slot>. The amount and condition of everything you carry or keep in the stash, and the skills you have learned. Close the game first.
+= Documents\We Happy Few\SaveGames\<slot> の AutoSave.sav。持ち物と保管庫にあるすべての物の数と状態、習得したスキル。先にゲームを終了してください。
+
+Game screen: the amount and condition of everything you carry or keep in the stash, and the skills you have learned
+= ゲーム画面: 持ち物と保管庫にあるすべての物の数と状態、習得したスキル
+
+Rounds loaded, primary weapon
+= 装填済みの弾、メイン武器
+
+Condition, primary weapon
+= 状態、メイン武器
+
+Rounds loaded, sidearm
+= 装填済みの弾、サイドアーム
+
+Condition, sidearm
+= 状態、サイドアーム
+
+Sargon
+= サルゴン
+
+Time Crystals
+= 時の結晶
+
+Xerxes Coins
+= クセルクセスのコイン
+
+Azure Damascus Ingots
+= 紺碧のダマスカス鋼
+
+Soma Tree Petals
+= ソーマの樹の花びら
+
+Sword upgrades
+= 剣の強化
+
+Bow upgrades
+= 弓の強化
+
+Quiver upgrades
+= 矢筒の強化
+
+Healing potion upgrades
+= 回復薬の強化
+
+Healing effect upgrades
+= 回復効果の強化
+
+Amulet slots
+= 護符の枠
+
+Holster
+= ホルスター
+
+Pneumatic Stash
+= 気送管の保管庫
+
+*MuseDashSaves.sav from %LOCALAPPDATA%\Steam\MuseDash. Experience and the pieces won for every character and elfin. Close the game first.
+= %LOCALAPPDATA%\Steam\MuseDash の *MuseDashSaves.sav。経験値と、各キャラクターとエルフィンのために獲得した欠片。先にゲームを終了してください。
+
+Game screen: experience and the pieces won for every character and elfin
+= ゲーム画面: 経験値と、各キャラクターとエルフィンのために獲得した欠片
+
+Elfins
+= エルフィン
+
+saveFile*.uberstate from %LOCALAPPDATA%\Ori and the Will of The Wisps. Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards. Close the game first.
+= %LOCALAPPDATA%\Ori and the Will of The Wisps の saveFile*.uberstate。スピリットライト、ゴーレク鉱石、キーストーン、体力、エネルギー、難易度、能力、スピリットの欠片。先にゲームを終了してください。
+
+Game screen: Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards
+= ゲーム画面: スピリットライト、ゴーレク鉱石、キーストーン、体力、エネルギー、難易度、能力、スピリットの欠片
+
+Spirit Light
+= スピリットライト
+
+Gorlek Ore
+= ゴーレク鉱石
+
+Shard slots
+= 欠片の枠
+
+DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Vigour, strength, speed and throwing damage of every warrior. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id> の DATA。各戦士の活力、筋力、速さ、投げダメージ。先にゲームを終了してください。
+
+Game screen: vigour, strength, speed and throwing damage of every warrior
+= ゲーム画面: 各戦士の活力、筋力、速さ、投げダメージ
+
+Warriors
+= 戦士
+
+Vigour
+= 活力
+
+Throw damage
+= 投げダメージ
+
+%LOCALAPPDATA%\Ori and the Will of The Wisps
+= %LOCALAPPDATA%\Ori and the Will of The Wisps
 
 A .sav from Documents\\NeocoreGames\\KA_KT\\Users\\<Steam id>\\Save (the container is opened and packed again). Gold, relic dust, soul, spire shards, morality and faith, Camelot's buildings and every hero's level, experience and skill points. Close the game before editing.
 = Documents\\NeocoreGames\\KA_KT\\Users\\<Steam id>\\Save の .sav です(コンテナを開き、保存時に元どおりまとめます)。ゴールド、レリックダスト、ソウル、スパイアの破片、モラルと信仰、キャメロットの施設、各ヒーローのレベル・経験値・スキルポイントを編集できます。先にゲームを閉じてください。

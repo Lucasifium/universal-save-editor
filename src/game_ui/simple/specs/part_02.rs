@@ -913,6 +913,20 @@ pub(super) const COTW: Spec = Spec {
     tables: &[],
 };
 
+/// The animals of one reserve; `cotw.rs` draws the herds.
+pub(super) const COTW_ANIMALS: Spec = Spec {
+    name: "theHunter: Call of the Wild",
+    tab: "Reserve",
+    accent: (200, 150, 60),
+    kind: Some(crate::fmt::adf_pop::KIND),
+    markers: &["/Reserve/Animals"],
+    subtitle: "animal_population_0 and the files after it in your Saves folder, one for each reserve. Every animal with its weight, trophy score and medal, and the hunting pressure on the map. Close the game first.",
+    tiles: &[("Animals", "/Reserve/Animals"), ("Species", "/Reserve/Species"), ("Spots under hunting pressure", "/Reserve/Spots under hunting pressure")],
+    sections: &[],
+    lists: &[],
+    tables: &[],
+};
+
 // ------------------------------------------------------------------ BeamNG.drive
 
 pub(super) const BEAMNG: Spec = Spec {
