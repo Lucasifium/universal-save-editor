@@ -1,9 +1,9 @@
-//! Dynasty Warriors 7: Xtreme Legends Definitive Edition (`save.dat`, exactly 470,307 bytes):
-//! a little-endian 16-bit word checksum and 16-bit seed, then the payload run through a DWORD
-//! XOR stream (the state advances twice per word: state = state * 0x5B1A7851 + 0xCE4E) with a
+//! Dynasty Warriors 7: Xtreme Legends Definitive Edition (`save.dat`, exactly 470,307 bytes): a
+//! little-endian 16-bit word checksum and 16-bit seed, then the payload run through a DWORD XOR
+//! stream (the state advances twice per word: state = state * 0x5B1A7851 + 0xCE4E) with a
 //! separate byte stream for the last odd bytes. The checksum is the word sum of the payload
 //! without its final byte. Envelope and field offsets follow the Universal Koei Tecmo Save
-//! Editor by Sanrenan (MIT), checked on a public save.
+//! Editor by Sanrenan (MIT).
 
 use super::bytes::le16;
 use super::fields::{Builder, Checksum, Kind};

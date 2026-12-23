@@ -1,12 +1,12 @@
 //! Plants vs. Zombies (2009, Game of the Year Edition): `userN.dat`.
 //!
-//! A flat table of little-endian 32-bit values, no compression or checksum: the version (10,
-//! 11 or 12) at 0, the Adventure level at 4, money divided by 10 at 8, adventure completions at
+//! A flat table of little-endian 32-bit values, no compression or checksum: the version (10, 11
+//! or 12) at 0, the Adventure level at 4, money divided by 10 at 8, adventure completions at
 //! 12, Survival progress at 0x10–0x37, mini-game trophies at 0x4C–0xD0, puzzle trophies at
 //! 0xD8–0x12C, shop purchases at 0x1A0–0x214 (one flag each; fertilizer, bug spray, chocolate
 //! and tree food are stored as count + 1000), mode unlocks at 0x300/0x304, then the Zen Garden
 //! (plant count at 0x330, 88-byte records from 0x334). Layout from the Plants vs. Zombies
-//! wiki's "User file format" page (facts), checked on a public save.
+//! wiki's "User file format" page (facts).
 
 use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};

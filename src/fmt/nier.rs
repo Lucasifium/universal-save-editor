@@ -11,10 +11,9 @@
 //! storage bar of chip sets A, B and C (-1 when it isn't in the set). The chips of a set lie
 //! end to end.
 //!
-//! Layout, item and weapon names and the experience table from NieR.Automata.Editor
-//! (Alexandre Quoniou, MIT), matching the offsets in atilion's save editor (MIT) and
-//! Aemony's level editor (MIT); checked on a public real save. The chip records and names are
-//! from nier-automata-save-editor (x07x08, Unlicense).
+//! Layout, item and weapon names and the experience table from NieR.Automata.Editor (Alexandre
+//! Quoniou, MIT), matching the offsets in atilion's save editor (MIT) and Aemony's level editor
+//! (MIT). The chip records and names are from nier-automata-save-editor (x07x08, Unlicense).
 
 use crate::i18n::tx;
 use crate::tree::{esc, int_in, insert_unique, Backend, TreeDoc};

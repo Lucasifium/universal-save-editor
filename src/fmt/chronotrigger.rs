@@ -4,8 +4,7 @@
 //! 0x1ff0 + 2 * slot; 1b e4 marks the file's tail at 0x1ff8.
 //!
 //! Layout and item names follow the MIT-licensed save editor in
-//! RyudoSynbios/game-tools-collection (see THIRD_PARTY_NOTICES.md); the sums are checked on a
-//! public save.
+//! RyudoSynbios/game-tools-collection (see THIRD_PARTY_NOTICES.md).
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

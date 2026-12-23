@@ -14,9 +14,8 @@
 //! then the quantity. Values are edited in place as bit fields, nothing moves; both CRCs are
 //! computed again on save.
 //!
-//! Layout ported from Gibbed.MassEffectAndromeda by Rick (gibbed), zlib licence
-//! (SaveFile, SaveData, PartySquad, PartyMember, InventoryComponent, ItemData), and checked on
-//! sample saves: credits, crafting materials, levels and skill points.
+//! Layout ported from Gibbed.MassEffectAndromeda by Rick (gibbed), zlib licence (SaveFile,
+//! SaveData, PartySquad, PartyMember, InventoryComponent, ItemData).
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

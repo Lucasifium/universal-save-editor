@@ -1,8 +1,8 @@
 //! Warriors All-Stars (`SAVEDATA.BIN`, 4,955,400 bytes): ten AES-128-CBC blocks, the system
 //! block first (key 9) and then the nine campaign slots (keys 0 to 8). Each block ends in a
-//! four-byte seed that makes its IV, and its decrypted data ends in `FingerPrint01234`; there is
-//! no other checksum. Keys are LCG streams from ten fixed seeds. Envelope and field offsets follow
-//! the Universal Koei Tecmo Save Editor by Sanrenan (MIT), checked on a public save.
+//! four-byte seed that makes its IV, and its decrypted data ends in `FingerPrint01234`; there
+//! is no other checksum. Keys are LCG streams from ten fixed seeds. Envelope and field offsets
+//! follow the Universal Koei Tecmo Save Editor by Sanrenan (MIT).
 
 use super::bytes::{le16, le32};
 use super::fields::{Builder, Checksum, Kind};

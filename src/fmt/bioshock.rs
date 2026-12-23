@@ -1,8 +1,7 @@
-//! BioShock Infinite `.bkm` saves, worked out from sample saves: an MD5 of the rest of the
-//! file, then data with Unreal Engine 3 compressed chunks inside it, each after its total
-//! length (u32): magic 9E2A83C1, block size, packed size, unpacked size, (packed, unpacked)
-//! per block, then the zlib blocks. The editor shows the file with every chunk unpacked in
-//! place, and packs them again when saving.
+//! BioShock Infinite `.bkm` saves: an MD5 of the rest of the file, then data with Unreal Engine
+//! 3 compressed chunks inside it, each after its total length (u32): magic 9E2A83C1, block
+//! size, packed size, unpacked size, (packed, unpacked) per block, then the zlib blocks. The
+//! editor shows the file with every chunk unpacked in place, and packs them again when saving.
 
 use md5::Digest;
 use std::io::Read;

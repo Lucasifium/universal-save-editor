@@ -2,9 +2,8 @@
 //! with the 64-byte profile name, then four save-slot headers of 5,872 bytes; each header holds
 //! the money the agent has in that save. There is no checksum.
 //!
-//! The layout (offsets of the slot headers and of the money in each) follows the public notes of
-//! ReGlacier's BloodMoneySaveEditorWeb (no licence given, so only the facts are used) and was
-//! checked against a public profile.
+//! The layout (offsets of the slot headers and of the money in each) follows the public notes
+//! of ReGlacier's BloodMoneySaveEditorWeb (no licence given, so only the facts are used).
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

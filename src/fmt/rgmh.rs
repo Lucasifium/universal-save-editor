@@ -1,8 +1,7 @@
-//! BioShock Remastered / BioShock 2 Remastered `.bsb` saves, worked out from sample saves:
-//! "RGMH", version, header size, …, the size of a PNG thumbnail at 0x14, the thumbnail at
-//! the header's end, the save's title and the names of the level files inside, then each
-//! level file as an Unreal package whose data is a run of (u32 packed size, zlib → 32 KB)
-//! blocks.
+//! BioShock Remastered / BioShock 2 Remastered `.bsb` saves: "RGMH", version, header size, …,
+//! the size of a PNG thumbnail at 0x14, the thumbnail at the header's end, the save's title and
+//! the names of the level files inside, then each level file as an Unreal package whose data is
+//! a run of (u32 packed size, zlib → 32 KB) blocks.
 //!
 //! The package tables that point at those blocks aren't rewritten: the editor unpacks every
 //! block in place and, when saving, packs each one again into exactly the space it had

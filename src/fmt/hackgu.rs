@@ -5,8 +5,8 @@
 //!
 //! From 0x0C a slot has a 36-byte record per character: level, experience toward the next one
 //! (0 to 999), GP, HP, SP, four attack and defense values and six elements. Their order and
-//! meaning come from public cheat code lists (facts) and were checked on public saves of all three games. The
-//! character Grein never plays, so his level tells which volume a save is from.
+//! meaning come from public cheat code lists (facts). The character Grein never plays, so his
+//! level tells which volume a save is from.
 
 use super::bytes::le16;
 use super::fields::{Builder, Checksum, Kind};

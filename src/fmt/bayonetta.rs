@@ -1,8 +1,8 @@
 //! Bayonetta (the PC release, `data00` ... in Steam's remote folder, 70,992 bytes). The save is
 //! plain little-endian data. The header word at 0x14 is the XOR of every 32-bit word from 0x18
-//! to the end (found on the public saves; the `system_data` file follows the same rule). Halos
-//! sit at 0xEF64 and the item counts in a table of 4-byte entries at 0xEF78, as the open-source
-//! Bayonetta save editor by type0dev (GPL-3.0) documents.
+//! to the end (the `system_data` file follows the same rule). Halos sit at 0xEF64 and the item
+//! counts in a table of 4-byte entries at 0xEF78, as the open-source Bayonetta save editor by
+//! type0dev (GPL-3.0) documents.
 
 use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};

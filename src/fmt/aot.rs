@@ -2,15 +2,15 @@
 //! (`Attack on Titan2_AOT2_PK_WIN0000.dat`, 3,687,964 bytes) on Windows. Both start with a
 //! little-endian 16-bit word sum and 16-bit seed, then a DWORD XOR stream (state = state *
 //! 0x5B1A7851 + 0xCE4E, advanced three times per word in the first game and once in the second)
-//! over the rest of the file. The sum is the 16-bit word sum of the decrypted body. The decrypted
-//! body opens with the completion figures as text, and the same figures follow as numbers at body
-//! offset 0x604, which is how the layouts are recognised. The first game's body is the PS Vita
-//! layout behind a 0x61C-byte header (money and item quantity rows as published in the public
-//! Vita patch lists, checked on a public save); the second game's gift table and its offset
-//! match the public PS4 patch list shifted by 0x114740, checked on a public save. The second
-//! game's regiment funds (0x114D74, with the total acquired beside it) and Wings of Freedom
-//! (0x247A4C) were matched to values read in the game from a save of its own, and so was the
-//! crafting material table (0x146E98, 999 each).
+//! over the rest of the file. The sum is the 16-bit word sum of the decrypted body. The
+//! decrypted body opens with the completion figures as text, and the same figures follow as
+//! numbers at body offset 0x604, which is how the layouts are recognised. The first game's body
+//! is the PS Vita layout behind a 0x61C-byte header (money and item quantity rows as published
+//! in the public Vita patch lists); the second game's gift table and its offset match the
+//! public PS4 patch list shifted by 0x114740. The second game's regiment funds (0x114D74, with
+//! the total acquired beside it) and Wings of Freedom (0x247A4C) were matched to values read in
+//! the game from a save of its own, and so was the crafting material table (0x146E98, 999
+//! each).
 
 use super::bytes::{le16, le32};
 use super::fields::{Builder, Checksum, Kind};

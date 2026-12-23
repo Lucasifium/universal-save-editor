@@ -143,14 +143,12 @@ pub fn pack(head: &[u8], data: &[u8]) -> Vec<u8> {
 
 // ------------------------------------------------------------------ the game data
 //
-// Worked out from sample PC saves (data version 0x31): ten party records of 0x2B0 bytes
-// from 0x18 — the character's number at +0x10, HP +0x14, SP +0x18, the protagonist's own
-// level +0x20 and experience +0x24, then 12 Persona slots of 0x30 bytes from +0x4C (flags
-// +0, 1 = in use; the
-// Persona layout as documented for the PS4 saves: id +2, level +4, experience +8, eight
-// skills, then strength, magic, endurance, agility and luck from +0x1C). The party's
-// levels are their Persona's. A second copy of the table sits at 0x18528. Money is the
-// u32 at 0x35C0.
+// Data version 0x31: ten party records of 0x2B0 bytes from 0x18 — the character's number at
+// +0x10, HP +0x14, SP +0x18, the protagonist's own level +0x20 and experience +0x24, then 12
+// Persona slots of 0x30 bytes from +0x4C (flags +0, 1 = in use; the Persona layout as documented
+// for the PS4 saves: id +2, level +4, experience +8, eight skills, then strength, magic,
+// endurance, agility and luck from +0x1C). The party's levels are their Persona's. A second copy
+// of the table sits at 0x18528. Money is the u32 at 0x35C0.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::p5r_forms::FORMS;
@@ -259,7 +257,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 /// The experience a carried Persona's level starts at (the same sum as the game, in 32-bit
-/// floats; every compendium entry of the sample saves agrees).
+/// floats).
 fn persona_exp(level: i64) -> i64 {
     if level < 2 {
         return 0;
@@ -347,7 +345,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             flag => b.info(&path, flag & 1 == 1),
         }
     }
-    // Money: after the item counts (found by comparing saves from different days).
+    // Money: after the item counts.
     if u32_at(d, MONEY) <= 9_999_999 {
         b.ranged(&["Joker", "Money"], MONEY, Kind::U32, 0, 9_999_999);
     }

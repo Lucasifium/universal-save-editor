@@ -7,14 +7,13 @@
 //! count and 0x80 entries, a third list of the same size that stays empty, then the highest
 //! index in use. The storage box, after a table of varying length, is laid out the same way.
 //!
-//! Goods (0xB… handle, 0x4… id) and rings (0xA…, 0x2…) are the item itself; weapons (0x8…)
-//! and armor (0x9…) point into the item table by the handle's low 16 bits, where a weapon's id
-//! is base + infusion × 100 + level. An entry's index is its place in the menu × 4096 plus its
+//! Goods (0xB… handle, 0x4… id) and rings (0xA…, 0x2…) are the item itself; weapons (0x8…) and
+//! armor (0x9…) point into the item table by the handle's low 16 bits, where a weapon's id is
+//! base + infusion × 100 + level. An entry's index is its place in the menu × 4096 plus its
 //! position (from 0x80 up, key items from 0); equipment and quick items refer to it, and what
 //! is worn has its id copied twice. Adding a weapon or armor makes the table 52 bytes longer
 //! and moves every section behind it; the slot keeps its size by giving up filler at its end.
-//! Item ids from alfizari's Dark-Souls-3-Save-Editor; the layout was worked out on a run of
-//! public saves of one playthrough.
+//! Item ids from alfizari's Dark-Souls-3-Save-Editor.
 
 use super::bytes::{le32_or_0, put32};
 use super::ds3_data::{ARMOR_DURABILITY, ARMOR_ORDER, CARRY, GOODS_ORDER, RING_ORDER, WEAPON_DURABILITY, WEAPON_ORDER};

@@ -8,7 +8,7 @@
 //! title screen reads USER_DATA010: one "in use" byte per slot at 0x1954, then a 0x24C-byte
 //! summary per slot at 0x195E (name in UTF-16 first, level at +0x22). A copy is the slot's
 //! entry as it is (its MD5 covers only itself), plus the summary and the "in use" byte;
-//! USER_DATA010 then gets a new MD5. Offsets checked against a sample save with three characters.
+//! USER_DATA010 then gets a new MD5.
 //!
 //! Every copy is read back before it is offered for writing: the file still reads as the
 //! same kind of save, the target slot holds exactly the source slot's data, and every other

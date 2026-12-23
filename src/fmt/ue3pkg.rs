@@ -1,4 +1,4 @@
-//! Dishonored (2012) `.sav` files, worked out from sample saves.
+//! Dishonored (2012) `.sav` files.
 //!
 //! The file is a short plain header followed by sections. Each section is a u32 with the
 //! total length of the chunks after it, then those chunks back to back. A chunk is the Unreal

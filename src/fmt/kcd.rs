@@ -1,8 +1,8 @@
 //! Kingdom Come: Deliverance saves (`*.whs`): the save data cut into pieces of at most 32 KB,
 //! each stored as `[u32 packed size][u32 unpacked size][zlib stream]`, then a 64-byte trailer
-//! (`0XBP`, a 16-byte MD5, zeros). The MD5 is of the whole file with those 16 bytes set to zero
-//! (checked on public saves of both games); it is worked out again when the data changes. A piece
-//! that zlib can't make smaller is stored as it is, with `FF FF FF FF` as its packed size.
+//! (`0XBP`, a 16-byte MD5, zeros). The MD5 is of the whole file with those 16 bytes set to
+//! zero; it is worked out again when the data changes. A piece that zlib can't make smaller is
+//! stored as it is, with `FF FF FF FF` as its packed size.
 //!
 //! Kingdom Come: Deliverance II puts a description in front: `FF FF FF FF`, a u32 length and that
 //! many bytes of plain XML (`<C_SaveGameDescription …>`: save type, place, game build, DLC and mods).

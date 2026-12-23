@@ -15,8 +15,8 @@
 //! `SRRANCH` lists the land plots, each with its upgrades and what its silo or feeder holds.
 //!
 //! Records have no lengths, so each part is read in order from exact headers, and what doesn't
-//! read cleanly is left out along with everything after it. Early access was worked out from a
-//! public save; the later layouts are from SR2SE (MIT) and SavePrism's notes (MIT).
+//! read cleanly is left out along with everything after it. The layouts after early access are
+//! from SR2SE (MIT) and SavePrism's notes (MIT).
 
 use crate::tree::{esc, int_in, Backend, Patches, TreeDoc};
 use serde_json::{json, Map, Value};

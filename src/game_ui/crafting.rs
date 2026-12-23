@@ -383,8 +383,7 @@ fn terraria(cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
 
 // ------------------------------------------------------------------ Stardew Valley
 
-/// Materials by name, with the category the game files them under (checked on saves
-/// from 1.5); all stack to 999.
+/// Materials by name, with the category the game files them under; all stack to 999.
 const STARDEW: [(&str, i64); 23] = [
     ("Wood", -16),
     ("Stone", -16),

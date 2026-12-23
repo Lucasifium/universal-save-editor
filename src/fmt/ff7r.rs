@@ -8,9 +8,7 @@
 //! in Remake, and items 1, 2 and 11 are gil, Moogle Medals and Gold Saucer Points in Rebirth.
 //! Remake characters wear armor and accessories by inventory slot number.
 //!
-//! Worked out from real saves (current HP below max where a slot was saved hurt, levels
-//! matching the game's caps, and currency amounts matching what a memory table showed for
-//! the same slot); only these values are offered.
+//! Only the values with a known place are offered.
 
 use super::bytes::u32_at;
 use super::ff7r_items as items;

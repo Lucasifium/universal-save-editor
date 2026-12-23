@@ -2,14 +2,13 @@
 //! lit bonfires are kindled, the bonfires that can be warped to, attuned spells, the Estus
 //! Flask's level, the covenant and the New Game+ cycle.
 //!
-//! Event flags have no fixed place; they start 13 bytes after a record that appears once
-//! (FF FF FF FF, a number in three bytes, 00 00 08). A flag's number is group (1 digit),
-//! area (3), section (1) and bit (3); each area holds ten sections of 1000 bits, kept as u32
-//! words with the first flag in the highest bit. The New Game+ count lies 0xC13 bytes before
-//! the flags. Bonfires of the maps visited so far follow further on as objects: type 11, the
-//! bonfire's id and its state (10 lit, 20 to 40 kindled). Flag and bonfire numbers were
-//! checked against a run of public saves of one playthrough. The warp flags' names are those of
-//! ArsonAssassin's DSAP (MIT).
+//! Event flags have no fixed place; they start 13 bytes after a record that appears once (FF FF
+//! FF FF, a number in three bytes, 00 00 08). A flag's number is group (1 digit), area (3),
+//! section (1) and bit (3); each area holds ten sections of 1000 bits, kept as u32 words with
+//! the first flag in the highest bit. The New Game+ count lies 0xC13 bytes before the flags.
+//! Bonfires of the maps visited so far follow further on as objects: type 11, the bonfire's id
+//! and its state (10 lit, 20 to 40 kindled). The warp flags' names are those of ArsonAssassin's
+//! DSAP (MIT).
 //!
 //! Twelve attuned spells (goods id, uses left) are followed by the selected one's place. The
 //! game keeps no gap between them and refills them at a bonfire.

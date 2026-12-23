@@ -1,7 +1,7 @@
 //! Ys VIII: Lacrimosa of DANA (PC `savedata.dat`, 819,200 bytes, the same layout as the Switch
 //! version). The last eight bytes hold two checksums over every other 32-bit word: their sum
 //! and the sum of their complements. Layout facts follow turtle-insect/YS8 (GPL-3.0) and
-//! hsuanpai/Ys8SaveEditor; the strength, defense and experience fields were read off public saves.
+//! hsuanpai/Ys8SaveEditor.
 
 use super::bytes::le16;
 use super::fields::{Builder, Checksum, Choices, Kind};

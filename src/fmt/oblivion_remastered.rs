@@ -16,9 +16,9 @@
 //! the outer byte array is rebuilt: the segments are unpacked with the Oodle library the user's
 //! games install (see `oodle.rs`) and written as stored Kraken blocks (header `CC 06` and the raw
 //! bytes, a valid stream that needs no compressor). Stored blocks are what a public converter
-//! writes and has recorded as loading in the game; packing with Oodle (`PACK_WITH_OODLE`) stays
-//! off until a real save has been checked with the `real_save` test. The layout follows the public format notes of ORSE (MIT) and Nickeno's Oblivion
-//! Converter (GPL-3.0); no code was taken from either.
+//! writes and the game loads, so packing with Oodle (`PACK_WITH_OODLE`) is off. The layout
+//! follows the public format notes of ORSE (MIT) and Nickeno's Oblivion Converter (GPL-3.0); no
+//! code was taken from either.
 
 use super::bytes::u32_at;
 

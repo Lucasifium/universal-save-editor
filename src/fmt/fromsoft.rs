@@ -6,9 +6,9 @@
 //! consistency (level = attributes − a class constant, a valid name nearby), and only
 //! those values are rewritten, in place.
 //!
-//! Layouts were checked against sample saves and published editors: souls_givifier
-//! (Dark Souls III / Elden Ring souls next to the name), alfizari's Dark Souls II and
-//! Sekiro editors (stat offsets). Items are in `sekiro_inv` and `er_inv`.
+//! Layouts follow published editors: souls_givifier (Dark Souls III / Elden Ring souls next to
+//! the name), alfizari's Dark Souls II and Sekiro editors (stat offsets). Items are in
+//! `sekiro_inv` and `er_inv`.
 
 use super::bytes::{le16_or_0, le32_or_0};
 use super::{ds1_inv, ds1_more, ds2_inv, ds3_inv, er_inv, sekiro_inv};

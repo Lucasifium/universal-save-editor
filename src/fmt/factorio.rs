@@ -63,7 +63,7 @@ struct Header {
 fn header(d: &[u8]) -> Option<Header> {
     let mut r = Rd { d, p: 0 };
     let v: Vec<u16> = (0..4).map(|_| r.u16()).collect::<Option<_>>()?;
-    // Only the 2.x layout has been checked on a real save.
+    // Only the 2.x layout is known.
     if v[0] != 2 || v[1] > 99 {
         return None;
     }

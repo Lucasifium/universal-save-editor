@@ -4,10 +4,10 @@
 //! and the four header bytes are the CRC-32 of the plain data, so the file only opens with the
 //! right id and a matching checksum. The plain data is a LithTech chunk file (`SAVE` ...).
 //!
-//! The encryption follows the public descriptions by SystematicSkid's shadow-of-war-save-converter
-//! and Marcello Cuoghi's shadowofwar-save-tools (both MIT). The statistics are found by name:
-//! the game's lifetime counters are stored as `04 <CRC-32 of the CamelCase name> 04 <value>`; the
-//! names listed here were checked against the Steam statistics of two public saves.
+//! The encryption follows the public descriptions by SystematicSkid's
+//! shadow-of-war-save-converter and Marcello Cuoghi's shadowofwar-save-tools (both MIT). The
+//! statistics are found by name: the game's lifetime counters are stored as `04 <CRC-32 of the
+//! CamelCase name> 04 <value>`.
 
 use super::crc32;
 use super::fields::{Builder, Checksum, Kind};
@@ -21,7 +21,7 @@ pub const KIND: &str = "Shadow of War save";
 const RAW_KEY: &[u8; 32] = b"ad@210766@vac94Cd_?dVt5$alivjz$e";
 const IV: &[u8; 16] = b"yuwgb@oftv@gx$t3";
 
-/// The counters whose names and values were confirmed on two public saves (CRC-32 of each name).
+/// The counters whose names are known (CRC-32 of each name).
 const STATS: &[&str] = &[
     "Ambushed", "Balrog", "BladeCompleted", "BlindOrcs", "Branded", "BrandedArchers", "BrandedBerserkers", "BrandedCaptains",
     "BrandedDefenders", "BrandedOlog", "BrandedOverlords", "BrandedSpearmen", "BrandedWarchiefs", "BrandedWarriors",

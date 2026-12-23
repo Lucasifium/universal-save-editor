@@ -5,8 +5,7 @@
 //! money and chaos points.
 //!
 //! The record keys and the header copies follow the public-domain Horizon save editor
-//! (unknownv2/save-editor-tools, Unlicense); checked on public PC saves where the table matches the
-//! header. Values are written in place, both copies together.
+//! (unknownv2/save-editor-tools, Unlicense). Values are written in place, both copies together.
 
 use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};

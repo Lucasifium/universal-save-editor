@@ -1,12 +1,12 @@
-//! Dark Souls II: Scholar of the First Sin's item lists, at fixed places in the character
-//! slot: everything owned (carried, and in Bonfire storage, marked by a flag) and the key
-//! items. An entry is 16 bytes: item id, flags (0x100: in the item box), quantity (a spell's
-//! casts; for weapons, armor and rings the durability, as a float), and the upgrade level
-//! (low byte; a weapon's infusion in the next). An unused entry has id 0. Equipment is referred to by
-//! its position in the list (a table of 16-bit positions), so entries never move here.
-//! Levels, infusions, quantities and durability stop where the game's own tables stop them
-//! (`ds2_data`). Checked against public saves, alfizari's Dark-Souls-2-Save-Editor and
-//! er-save-manager's notes on the format.
+//! Dark Souls II: Scholar of the First Sin's item lists, at fixed places in the character slot:
+//! everything owned (carried, and in Bonfire storage, marked by a flag) and the key items. An
+//! entry is 16 bytes: item id, flags (0x100: in the item box), quantity (a spell's casts; for
+//! weapons, armor and rings the durability, as a float), and the upgrade level (low byte; a
+//! weapon's infusion in the next). An unused entry has id 0. Equipment is referred to by its
+//! position in the list (a table of 16-bit positions), so entries never move here. Levels,
+//! infusions, quantities and durability stop where the game's own tables stop them
+//! (`ds2_data`). The format follows alfizari's Dark-Souls-2-Save-Editor and er-save-manager's
+//! notes.
 
 use super::bytes::{le16_or_0, le32_or_0, put32};
 use super::ds2_data;

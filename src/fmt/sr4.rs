@@ -1,9 +1,9 @@
-//! Saints Row IV (`sr4save_N.sr4s_pc`): a small header, then a run of sections, each a
-//! `(id, version, size)` triple of u32s followed by its bytes, ended by an empty id-0 section.
-//! The u32 at offset 8 is a CRC-32 (zero start, no final inversion) of everything from offset 12.
+//! Saints Row IV (`sr4save_N.sr4s_pc`): a small header, then a run of sections, each a `(id,
+//! version, size)` triple of u32s followed by its bytes, ended by an empty id-0 section. The
+//! u32 at offset 8 is a CRC-32 (zero start, no final inversion) of everything from offset 12.
 //! Section 0x0C starts with the player record: cash in cents, data clusters, total respect,
 //! respect inside the current level and the level, in that order (the same order Saints Row:
-//! The Third uses). Worked out from public practice saves taken across the whole story.
+//! The Third uses).
 
 use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};

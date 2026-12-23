@@ -1,14 +1,13 @@
 //! Dark Souls III beyond the item lists: single bonfires, bosses, gestures, attuned spells,
 //! the Estus flasks and the New Game+ cycle.
 //!
-//! The slot starts with a directory of its sections, (offset, size) pairs counted from 4
-//! bytes into the slot. Event flags are the section at 0x38: blocks of 1280 bytes, one for
-//! the flags below 10,000 and one per map, each ten groups of 1000 flags kept as u32 words
-//! with the first flag in the highest bit. The New Game+ count ends the section at 0x30; the
-//! game also keeps one of the flags 50 to 56 set for it. Behind the storage box come 41
-//! gestures (u16: twice the number, plus one when unlocked). Fourteen attuned spells follow
-//! the carried items (goods id, 0xFFFFFFFF; unused 0xFFFFFFFF, 0), packed from the first,
-//! then the selected one. Checked against a run of public saves of one playthrough.
+//! The slot starts with a directory of its sections, (offset, size) pairs counted from 4 bytes
+//! into the slot. Event flags are the section at 0x38: blocks of 1280 bytes, one for the flags
+//! below 10,000 and one per map, each ten groups of 1000 flags kept as u32 words with the first
+//! flag in the highest bit. The New Game+ count ends the section at 0x30; the game also keeps
+//! one of the flags 50 to 56 set for it. Behind the storage box come 41 gestures (u16: twice
+//! the number, plus one when unlocked). Fourteen attuned spells follow the carried items (goods
+//! id, 0xFFFFFFFF; unused 0xFFFFFFFF, 0), packed from the first, then the selected one.
 
 use super::bytes::{le32_or_0, put32};
 use super::ds3_data::BONFIRES;

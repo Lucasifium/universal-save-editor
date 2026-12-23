@@ -1,7 +1,7 @@
-//! The first releases of Trails in the Sky (`SVDATnnn.SAV`, 212,160 bytes), Trails in the Sky SC (177,184 bytes) and
-//! Trails in the Sky the 3rd (184,176 bytes, also `Auto<n>.sav`): plain files of a fixed layout without a checksum.
-//! Offsets follow the GameSaveEditor by Andrew Cornforth and contributors (GPL-3.0); the character fields were checked
-//! against public saves.
+//! The first releases of Trails in the Sky (`SVDATnnn.SAV`, 212,160 bytes), Trails in the Sky
+//! SC (177,184 bytes) and Trails in the Sky the 3rd (184,176 bytes, also `Auto<n>.sav`): plain
+//! files of a fixed layout without a checksum. Offsets follow the GameSaveEditor by Andrew
+//! Cornforth and contributors (GPL-3.0).
 
 use super::bytes::{le16, le32};
 use super::falcom_bag::Records;

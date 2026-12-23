@@ -1,9 +1,9 @@
 //! Need for Speed: Underground 2 career profiles: a 54,966-byte `20CM` file (EA's save container)
 //! with a 28-byte header, two blocks and three CRC-32 words over them.
 //!
-//! The container, the CRC and where the money, the career stage and the driver name are kept come
-//! from NFSU2-Savegame-Editor (hackch, MIT); the CRC and header were also checked against a public
-//! profile. Only the money and the name are written; the stage is shown but not changed.
+//! The container, the CRC and where the money, the career stage and the driver name are kept
+//! come from NFSU2-Savegame-Editor (hackch, MIT). Only the money and the name are written; the
+//! stage is shown but not changed.
 
 use crate::tree::{Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};

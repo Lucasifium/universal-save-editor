@@ -4,9 +4,9 @@
 //! money and health, 384 items of twelve bytes, and at the end what the merchant sells, with the
 //! highest level he tunes each weapon to. A CRC-32 (MSB first, from 0) of the whole file follows.
 //!
-//! An item is its number, a count (or, for a weapon, its four levels in four bits each, from 0), the
-//! loaded rounds, and its place in the attaché case; the last byte is 1 while it is in there.
-//! Item numbers after nipkownix/re4_tweaks (facts only), checked against public saves.
+//! An item is its number, a count (or, for a weapon, its four levels in four bits each, from
+//! 0), the loaded rounds, and its place in the attaché case; the last byte is 1 while it is in
+//! there. Item numbers after nipkownix/re4_tweaks (facts only).
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

@@ -16,7 +16,7 @@
 //! and the 21 skills; form 0x14 (the player reference, kind 50) holds the inventory, whose
 //! entries are `item index u32, count u32, extra count u32`. The gold is the item whose form is
 //! 0x0000000F. The record layout of the NPC change record follows the community documentation
-//! of the format (Wrye Bash, GPL-3.0); the gold entry was found on public saves.
+//! of the format (Wrye Bash, GPL-3.0).
 
 use super::bytes::{u16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};

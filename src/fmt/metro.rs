@@ -1,4 +1,4 @@
-//! Metro (4A Engine: 2033 Redux, Last Light Redux) saves, worked out from sample saves.
+//! Metro (4A Engine: 2033 Redux, Last Light Redux) saves.
 //!
 //! Containers (every file ends in a CRC-32 of everything before it):
 //! - `*.player` (the player at the start of each level, used by chapter select): "artm",

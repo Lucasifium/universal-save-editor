@@ -14,9 +14,8 @@
 //! next GUIDs (each minus one), then one i32 amount per GUID. Coins are GUID 1010017. The load
 //! screen's copy is `CorporationProfile/TotalMoney` in `header.a7s`, kept equal.
 //!
-//! The RDA and FileDB layouts are as documented by RDAExplorer and FileDBReader (facts only; neither has a licence file);
-//! the storage encoding was checked on a public save. Amounts are changed in place, so the
-//! documents keep their layout; the changed files are packed again and the archive rebuilt.
+//! The RDA and FileDB layouts are as documented by RDAExplorer and FileDBReader (facts only; neither has a licence file).
+//! Amounts are changed in place, so the documents keep their layout; the changed files are packed again and the archive rebuilt.
 
 use crate::tree::{Backend, TreeDoc};
 use serde_json::{Map, Value};

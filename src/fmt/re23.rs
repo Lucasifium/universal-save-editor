@@ -5,7 +5,7 @@
 //! Resident Evil 2 draws its big weapons over two inventory slots, marked 1 and 2, or 3 in the item
 //! box. Resident Evil 3 keeps the colour of the number there.
 //!
-//! Item numbers after the lists on almarsguides.com, checked against public saves.
+//! Item numbers after the lists on almarsguides.com.
 
 use super::bytes::le16;
 use super::fields::{Builder, Checksum, Kind};

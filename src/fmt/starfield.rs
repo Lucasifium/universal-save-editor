@@ -7,8 +7,8 @@
 //! holds the carried items. The item list has the counts and extra data, and the forms they
 //! belong to are in the record's list of references, in the same order.
 //!
-//! There is no checksum. Layout facts from sf-save-reader's format notes (MIT), checked on
-//! saves of versions 104, 143 and 153. Item names and form ids from starfield-item-ids (MIT).
+//! There is no checksum. Layout facts from sf-save-reader's format notes (MIT). Item names and
+//! form ids from starfield-item-ids (MIT).
 
 use super::bytes::{size16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};

@@ -2,10 +2,10 @@
 //! archive (ten entries after the character's own): the world as the character left it.
 //!
 //! Every bonfire's id (u16, ascending) is listed in a run of 256, followed by a byte per
-//! bonfire that is 1 once it's lit and another with the Bonfire Ascetics burned there. The
-//! runs are found by the ids; most characters have a second copy further on. The bonfire last
-//! rested at lies 0xC00 bytes after the first run (map, bonfire, state). The layout was worked
-//! out by er-save-manager and checked on public saves.
+//! bonfire that is 1 once it's lit and another with the Bonfire Ascetics burned there. The runs
+//! are found by the ids; most characters have a second copy further on. The bonfire last rested
+//! at lies 0xC00 bytes after the first run (map, bonfire, state). The layout is from
+//! er-save-manager.
 
 use super::bytes::le32_or_0;
 use super::fields::{Builder, Checksum, Kind};

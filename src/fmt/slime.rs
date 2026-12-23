@@ -7,12 +7,12 @@
 //! Bodies have no lengths, so only a few records are read, found by their exact header bytes:
 //! the player (`SRPL` version 14: i32 health, energy, radiation, newbucks, slime keys, an i32,
 //! the game version text, two i32, two `SRV3` positions, then the upgrade list (i32 count and
-//! ids), two i32, the vacpack slot count and that many `SRAD` slots) and the load-screen summary
-//! (`SRGSUMM` version 4: game version text, i32, i32, newbucks), whose newbucks are kept equal to
-//! the player's. A slot is `SRAD` version 2: i32 item id, i32 count, then an `SRSED` record (i32
-//! n and n pairs of i32 and float: how the slime feels), the same record the ranch's storage
-//! (silos) keeps. Worked out from public speedrun saves; the record framing matches SavePrism's
-//! notes on Slime Rancher 2 (MIT), and upgrade ids follow the game's upgrade list.
+//! ids), two i32, the vacpack slot count and that many `SRAD` slots) and the load-screen
+//! summary (`SRGSUMM` version 4: game version text, i32, i32, newbucks), whose newbucks are
+//! kept equal to the player's. A slot is `SRAD` version 2: i32 item id, i32 count, then an
+//! `SRSED` record (i32 n and n pairs of i32 and float: how the slime feels), the same record
+//! the ranch's storage (silos) keeps. The record framing matches SavePrism's notes on Slime
+//! Rancher 2 (MIT), and upgrade ids follow the game's upgrade list.
 //!
 //! The rest of the player record is dictionaries and lists: the slots by vacpack mode, mail,
 //! the upgrades on sale and their locks, progress (two), blueprints, those on sale and their
@@ -88,8 +88,7 @@ pub const UPGRADES: &[(i32, &str)] = &[
 ];
 
 /// `(gadget id, name)`: what the gadget shop builds once its blueprint is known. Ids from a
-/// public list, checked against a finished save; names as in the game. Gadgets the game never
-/// gives out are left off.
+/// public list; names as in the game. Gadgets the game never gives out are left off.
 pub const GADGETS: &[(i32, &str)] = &[
     (100, "Novice Drill"),
     (101, "Advanced Drill"),

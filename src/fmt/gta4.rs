@@ -2,9 +2,9 @@
 //! `SAVE` at 0x0C, the last mission's name in UTF-16), then 32 sections that each start with `BLOCK` and the
 //! section's size (counted from the `B`), then a u32 sum of every byte before it, then a short end block.
 //!
-//! Where the values sit follows the public documentation of the layout (facts); the offsets were checked
-//! against a public save. Offsets below are counted from a section's size word (5 bytes into the section),
-//! as the documentation counts them.
+//! Where the values sit follows the public documentation of the layout (facts). Offsets below
+//! are counted from a section's size word (5 bytes into the section), as the documentation
+//! counts them.
 //!
 //! The sum is kept right by adding the change in the bytes before it to the stored value, so whatever the
 //! game puts in the size word while it adds up the bytes stays accounted for.

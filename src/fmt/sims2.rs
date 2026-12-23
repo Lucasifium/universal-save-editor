@@ -4,14 +4,14 @@
 //!
 //! The package is a DBPF 1.x file (see `dbpf`); the editor unpacks the `FAMI` (family), `SDSC`
 //! (Sim description) and the `STR#` that names each family into a flat form, and the layer in
-//! `formats` writes the package again. `FAMI` has its version at body offset 4, the lot
-//! at 12, then the funds at 20 (version 0x4E, the base game) or 28 (0x55), and the member
-//! count 12 bytes after the funds. `SDSC` has u16 values: personality at 0x10 (Nice),
-//! 0x12 (Active), 0x16 (Playful), 0x18 (Outgoing), 0x1A (Neat); skills at 0x1E (Cleaning), 0x20
-//! (Cooking), 0x22 (Charisma), 0x24 (Mechanical), 0x2A (Creativity), 0x2E (Body), 0x30 (Logic);
-//! age at 0x80, family number at 0x86 (the `FAMI` instance), job performance at 0x8A, gender at
-//! 0x8E, aspiration score at 0x14C. Offsets from the ModTheSims wiki and SimPE (GPL-2.0-or-later),
-//! checked on a public neighbourhood. Sim names are in other files, so Sims are listed by id.
+//! `formats` writes the package again. `FAMI` has its version at body offset 4, the lot at 12,
+//! then the funds at 20 (version 0x4E, the base game) or 28 (0x55), and the member count 12
+//! bytes after the funds. `SDSC` has u16 values: personality at 0x10 (Nice), 0x12 (Active),
+//! 0x16 (Playful), 0x18 (Outgoing), 0x1A (Neat); skills at 0x1E (Cleaning), 0x20 (Cooking),
+//! 0x22 (Charisma), 0x24 (Mechanical), 0x2A (Creativity), 0x2E (Body), 0x30 (Logic); age at
+//! 0x80, family number at 0x86 (the `FAMI` instance), job performance at 0x8A, gender at 0x8E,
+//! aspiration score at 0x14C. Offsets from the ModTheSims wiki and SimPE (GPL-2.0-or-later).
+//! Sim names are in other files, so Sims are listed by id.
 
 use super::bytes::{i32_at, u16_at};
 use super::dbpf::{self, flat_entries};

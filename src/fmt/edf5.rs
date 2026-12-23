@@ -3,7 +3,7 @@
 //! bytes `Edf5.*_Steam_Ver`, and the counter starts at the MD5 of `edf5<file name>.stm`. Decrypted, it starts with
 //! `MDB0`; the word at 0x0C is the bitwise complement of the CRC-32C of everything from 0x20 on. This reader takes
 //! the file named `MAIN.GST` only (the name is part of the key, and a renamed copy cannot be told from other files).
-//! The four armor totals at 0x140 to 0x14C are the one part of the file checked against public saves.
+//! The four armor totals are at 0x140 to 0x14C.
 //!
 //! The key recipe, the checksum range and the armor offsets follow the EDFSaveEditor by FevGrave (CC0-1.0).
 

@@ -1,7 +1,6 @@
-//! Transistor saves (`Profile1.sav`): an Adler-32 of everything after it, then the state of every
-//! place visited and, near the end, named counters in groups. A group is a name, a count and that
-//! many entries of name, 32-bit number and the time it last changed. The layout was worked out
-//! from public saves.
+//! Transistor saves (`Profile1.sav`): an Adler-32 of everything after it, then the state of
+//! every place visited and, near the end, named counters in groups. A group is a name, a count
+//! and that many entries of name, 32-bit number and the time it last changed.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::adler32;

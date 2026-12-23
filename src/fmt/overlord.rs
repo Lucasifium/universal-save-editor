@@ -1,10 +1,9 @@
-//! Overlord and Overlord II saves (`slotN.osg.tzf`, `slotN.osg`). The first game packs the file:
-//! its unpacked size, then one zlib stream. Inside is a big-endian 1, `OSG` and a tree of
+//! Overlord and Overlord II saves (`slotN.osg.tzf`, `slotN.osg`). The first game packs the
+//! file: its unpacked size, then one zlib stream. Inside is a big-endian 1, `OSG` and a tree of
 //! numbered values. Each group starts with a list of its values: a byte with the count of short
 //! entries (a one-byte number and offset), with the top bit set when a 32-bit count of long
 //! entries follows. Offsets count from the end of the list. The gold is value 0x1D of group
-//! 0x14, and the most minions the player may lead is value 0x1C. The layout was worked out
-//! from public saves.
+//! 0x14, and the most minions the player may lead is value 0x1C.
 
 use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};

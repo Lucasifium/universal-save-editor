@@ -1,10 +1,10 @@
 //! Yakuza 0 (PC) `SaveData00NN.sav`: "YZFH", no checksum. Field positions from the
-//! y0-save-editor layout (etra0, after Capitán Retraso's reversing) and the Nexus Mods
-//! offsets list; checked against sample saves (save time, difficulty, money, CP).
+//! y0-save-editor layout (etra0, after Capitán Retraso's reversing) and the Nexus Mods offsets
+//! list.
 //!
 //! Things carried and stored are 16-byte entries: id, wear left (weapons) or 1 (materials and
 //! parts), shots, count, and eight zero bytes. Positions and names from apocalyptech's
-//! y0-cli-save (BSD-3-Clause); every entry of the sample saves fits them.
+//! y0-cli-save (BSD-3-Clause).
 
 use super::bytes::le16;
 use super::fields::{Builder, Checksum, Kind};

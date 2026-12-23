@@ -236,7 +236,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 /// The hero of Gun. What he carries is kept twice: as it was at the last checkpoint and at the start of the mission.
 fn cole(b: &mut Builder, wide: &[u8], found: &Found, at: impl Fn(&[&str]) -> Option<usize>) {
-    // The group of the hero's own values has a name nobody has worked out.
+    // The group of the hero's own values has an unknown name.
     let own = |rest: &[&str]| {
         let rest: Vec<u32> = rest.iter().map(|x| id(x)).collect();
         found.iter().find(|f| f.0.first() == Some(&id("globalinfo")) && f.0.get(1) == Some(&0x8819_FF92) && f.0.ends_with(&rest)).map(|f| f.1)

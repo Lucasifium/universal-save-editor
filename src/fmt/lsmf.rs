@@ -24,7 +24,7 @@
 //!   without an entry is a single item.
 //!
 //! Layout facts from public research on BG3 saves (the unlicensed bg3-savefile-parser notes,
-//! used as facts only), checked here against public sample saves.
+//! used as facts only).
 
 use std::collections::HashMap;
 use super::bytes::{u16_at, u32_at, u64_at};

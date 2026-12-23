@@ -10,9 +10,9 @@
 //! block at the end: that block (the record holding level, gold, experience and force, laid out
 //! the same way, so the offsets above are 0x735C plus the record offsets below) lives in
 //! `SAVE_SYSTEM_<m>.DAT` instead, 1200 bytes holding the records of `SAVE_<m>00` to
-//! `SAVE_<m>02` one after another, also without a checksum. Worked out from public saves of
-//! such a version: their `SAVE_<n>.DAT` files hold none of these values. Those files are read
-//! by `looks_older` / `parse_older` only when every record is either empty or plausible.
+//! `SAVE_<m>02` one after another, also without a checksum. The `SAVE_<n>.DAT` files of such a
+//! version hold none of these values. Those files are read by `looks_older` / `parse_older`
+//! only when every record is either empty or plausible.
 
 use super::crc32;
 use super::fields::{Builder, Checksum, Kind};

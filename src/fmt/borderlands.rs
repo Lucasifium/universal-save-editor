@@ -7,11 +7,11 @@
 //! a leaf, 0 for a branch; bits most significant first). The character data is a
 //! protobuf message (`WillowTwoPlayerSaveGame`).
 //!
-//! Numbers in a protobuf change size, so an edit rewrites the fields it touches and
-//! codes the message again (new Huffman tree, CRC, sizes); everything else is copied as
-//! it was. Field numbers and the container from Gibbed's Borderlands 2 tools (zlib); the
-//! black market (SDU) order, currency slots, ammo capacities and item header bit widths
-//! from apocalyptech's borderlands2 (facts only), checked against sample saves.
+//! Numbers in a protobuf change size, so an edit rewrites the fields it touches and codes the
+//! message again (new Huffman tree, CRC, sizes); everything else is copied as it was. Field
+//! numbers and the container from Gibbed's Borderlands 2 tools (zlib); the black market (SDU)
+//! order, currency slots, ammo capacities and item header bit widths from apocalyptech's
+//! borderlands2 (facts only).
 
 use super::bl_serial;
 use crate::tree::{Backend, Patches, TreeDoc};

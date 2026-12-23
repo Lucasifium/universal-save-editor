@@ -3,8 +3,7 @@
 //! byte 0x20 is stored at 0x0C.
 //!
 //! The offsets follow the public documentation of the layout in the MIT-licensed TLR Save Editor (gold, lifetime
-//! gold, Battle Rank and its experience, play time, kills, Mr. Diggs attempts); they were checked against a
-//! public save here.
+//! gold, Battle Rank and its experience, play time, kills, Mr. Diggs attempts).
 //!
 //! The item table has a 12-byte record for each of the game's 1,705 items: the item's id (u32), how many are held
 //! (u8, at most 100), a mark set once the item was found (u8), its place in the bag's order of finding (u16) and

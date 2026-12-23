@@ -8,8 +8,7 @@
 //! and layout as the text form (`fmt::sii`), so one screen serves both, and edits are
 //! written in place.
 //!
-//! Layout checked against public saves of versions 2 and 3; the value types come from
-//! public notes on SII_Decrypt (facts only).
+//! The value types come from public notes on SII_Decrypt (facts only).
 
 use super::bytes::ReadBytes;
 use super::trucks::{self, Entry, Place};

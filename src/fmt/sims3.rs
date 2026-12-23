@@ -18,11 +18,10 @@
 //! first) and UTF-8 text.
 //!
 //! The editor reads households (`Sims3.Gameplay.CAS.Household`: funds), Sims
-//! (`Sims3.Gameplay.CAS.SimDescription`: names, lifetime happiness, lifetime reward points)
-//! and skill objects (any class with `SkillLevel` and `mSkillOwner`, which points at the Sim).
-//! The flat form is `S3FL` followed by the unpacked resource; every value is changed in place,
-//! so its size never changes. On save the resource is stored uncompressed in the package.
-//! Layout worked out from public saves.
+//! (`Sims3.Gameplay.CAS.SimDescription`: names, lifetime happiness, lifetime reward points) and
+//! skill objects (any class with `SkillLevel` and `mSkillOwner`, which points at the Sim). The
+//! flat form is `S3FL` followed by the unpacked resource; every value is changed in place, so
+//! its size never changes. On save the resource is stored uncompressed in the package.
 
 use super::bytes::u32_at;
 use super::dbpf::qfs;

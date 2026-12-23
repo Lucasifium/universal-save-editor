@@ -8,9 +8,9 @@
 //! highest counter, so that copy is the one shown and edited. Each edited block gets its
 //! checksum back.
 //!
-//! Layout facts from Dyrati's obababot (`gsfuncs.py`, MIT) and Hambaka's Golden Sun save
-//! tools (MIT); name tables from obababot's data; story event flags from Dyrati's Golden Sun
-//! password transfer script (MIT). Checked against sample saves.
+//! Layout facts from Dyrati's obababot (`gsfuncs.py`, MIT) and Hambaka's Golden Sun save tools
+//! (MIT); name tables from obababot's data; story event flags from Dyrati's Golden Sun password
+//! transfer script (MIT).
 
 use super::bytes::{le16, le32};
 use super::fields::{Builder, Checksum, Kind};

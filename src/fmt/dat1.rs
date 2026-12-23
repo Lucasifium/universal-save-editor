@@ -7,8 +7,6 @@
 //! without gaps. Values start and end on a multiple of four; text is stored with its
 //! length and two hashes, so it is shown and left alone. Numbers are written in place,
 //! and the file carries no checksum over them.
-//!
-//! Worked out from public saves.
 
 use crate::tree::{child, f32_value, insert_unique, int_in, num, round_f32, unique_key, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};

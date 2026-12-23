@@ -23,14 +23,14 @@
 //! the screen names them by number and only items already owned can be copied.
 //!
 //! With Fire & Sword (`sg00.sav`, game version 1143) writes the same record list with three
-//! differences, worked out on public saves: each party has one more number, only the player's
-//! own stack goes without extra data, and every troop has gold and an inventory, not just heroes.
+//! differences: each party has one more number, only the player's own stack goes without extra
+//! data, and every troop has gold and an inventory, not just heroes.
 //!
-//! The first Mount & Blade (game versions 1003 and 1011) is the oldest form, worked out on
-//! public saves: eight notes of a shorter shape instead of sixteen, no info pages or troop
-//! classes, less in each party, and every troop with gold and an inventory, its unspent
-//! points after the gold and its notes last. Its items and troops have lists of their own, so
-//! troops go by number and the inventory is left alone.
+//! The first Mount & Blade (game versions 1003 and 1011) is the oldest form: eight notes of a
+//! shorter shape instead of sixteen, no info pages or troop classes, less in each party, and
+//! every troop with gold and an inventory, its unspent points after the gold and its notes
+//! last. Its items and troops have lists of their own, so troops go by number and the inventory
+//! is left alone.
 
 use super::bytes::ReadBytes;
 use crate::tree::{int_in, round_f32, Backend, Patches, TreeDoc};

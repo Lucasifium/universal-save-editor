@@ -1,11 +1,10 @@
 //! Legend of Grimrock II saves (`savegameNN.sav`): the bytes `GRIM`, a version and one zlib
 //! stream. The unpacked data is a list of chunks as in the first game (a four-letter tag, a
-//! 32-bit length, the data), but values carry a one-byte type and are kept as small as they
-//! can be, and every text is a number into the string table in the first chunk (`STAB`). Each
+//! 32-bit length, the data), but values carry a one-byte type and are kept as small as they can
+//! be, and every text is a number into the string table in the first chunk (`STAB`). Each
 //! `CHAR` chunk holds one champion (`CHAM`): the name, race and class, the food left, then a
-//! `STAT` chunk for each stat and a `SKIL` chunk for each skill. A changed number may need
-//! more room, so the lengths of the chunks around it are written again. The layout was worked
-//! out from a public save.
+//! `STAT` chunk for each stat and a `SKIL` chunk for each skill. A changed number may need more
+//! room, so the lengths of the chunks around it are written again.
 
 use crate::tree::{Backend, TreeDoc};
 use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};

@@ -1,6 +1,6 @@
-//! The Legend of Heroes: Trails of Cold Steel (`saveNNN.dat`, 460,992 bytes): a plain file of a fixed layout.
-//! Offsets follow the GameSaveEditor by Andrew Cornforth and contributors (GPL-3.0); the character fields were checked
-//! against public saves.
+//! The Legend of Heroes: Trails of Cold Steel (`saveNNN.dat`, 460,992 bytes): a plain file of a
+//! fixed layout. Offsets follow the GameSaveEditor by Andrew Cornforth and contributors
+//! (GPL-3.0).
 
 use super::bytes::{le16, le32};
 use super::falcom_bag::Records;

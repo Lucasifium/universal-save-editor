@@ -2,9 +2,8 @@
 //! size and one zlib stream. The unpacked data is a list of chunks (a four-letter tag, a 32-bit
 //! length, the data). Each `CHAR` chunk is one party member: a champion record whose named
 //! blocks (`STAT` current stats, `BSTA` base stats, `COND` conditions, `SKIL` skill levels)
-//! hold the values as 64-bit floats. Values are changed in place and no length changes, so
-//! the chunk list stays valid. The layout was worked out from public saves (no editor or
-//! documentation of it is known).
+//! hold the values as 64-bit floats. Values are changed in place and no length changes, so the
+//! chunk list stays valid.
 
 use crate::tree::{Backend, TreeDoc};
 use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};

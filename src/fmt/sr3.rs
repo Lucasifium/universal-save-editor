@@ -1,8 +1,8 @@
 //! Saints Row: The Third and Remastered (`sr3save_NN.sr3s_pc`): a 108,776-byte memory image of
-//! the player's profile, uncompressed. Offsets and the checksum (CRC-32 with a zero start and no
-//! final inversion, over bytes 4 to the end of the 0x1AA00-byte save buffer, whose last 0x118
-//! bytes are zeros that aren't written to the file) are from the MIT-licensed
-//! IdolRecomp-Saints-Row-The-Third save format notes, and were checked against public saves.
+//! the player's profile, uncompressed. Offsets and the checksum (CRC-32 with a zero start and
+//! no final inversion, over bytes 4 to the end of the 0x1AA00-byte save buffer, whose last
+//! 0x118 bytes are zeros that aren't written to the file) are from the MIT-licensed
+//! IdolRecomp-Saints-Row-The-Third save format notes.
 
 use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};

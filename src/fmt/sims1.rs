@@ -15,8 +15,8 @@
 //! job at 56, age at 58, job performance at 63, gender at 65); then the neighbour id, the
 //! GUID, -1 and the relationship list.
 //!
-//! Layout and the person-data index names from SimObliterator Suite (Dnf_Jeff, MIT), itself
-//! a port of FreeSO's NBRS reader; checked on a public neighbourhood.
+//! Layout and the person-data index names from SimObliterator Suite (Dnf_Jeff, MIT), itself a
+//! port of FreeSO's NBRS reader.
 
 use super::bytes::i32_at;
 use super::fields::{Builder, Checksum, Kind};

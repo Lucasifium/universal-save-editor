@@ -3,8 +3,7 @@
 //! starts with the funds, a signed 32-bit number.
 //!
 //! The funds position is the one documented by Jeff Lawson's X-COM II save editor (3-clause
-//! BSD) and the UFOpaedia wiki, and was checked on a Terror from the Deep save; see
-//! THIRD_PARTY_NOTICES.md.
+//! BSD) and the UFOpaedia wiki; see THIRD_PARTY_NOTICES.md.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

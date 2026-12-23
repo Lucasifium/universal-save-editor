@@ -4,12 +4,11 @@
 //! stream with the preview, also kept.
 //!
 //! The PSSG database lists its node and attribute names first, then nodes as `id, size,
-//! attribute-block size, attributes (id, size, bytes)`, then the children (or, for a leaf,
-//! its value). The party and every companion are `ACTOR` nodes: the player is `pla_hero_*`,
-//! the shared state `GameState` (its `Inventory` holds the gold as the item `item_gold`),
-//! and a character's `ExperienceController` holds the experience and attribute levels as
-//! named leaf values. Every value edited here has a fixed size, so nothing moves.
-//! Layout and names found by reading public saves.
+//! attribute-block size, attributes (id, size, bytes)`, then the children (or, for a leaf, its
+//! value). The party and every companion are `ACTOR` nodes: the player is `pla_hero_*`, the
+//! shared state `GameState` (its `Inventory` holds the gold as the item `item_gold`), and a
+//! character's `ExperienceController` holds the experience and attribute levels as named leaf
+//! values. Every value edited here has a fixed size, so nothing moves.
 //!
 //! Mars: War Logs, Bound by Flame and The Technomancer are older games on the same engine. The
 //! first two have a header of 160 bytes, and all three keep the experience in `CharacterState`.

@@ -13,8 +13,8 @@
 //! more than one fits, the inventory is shown but not editable.
 //!
 //! Layout and name tables after fallout-se (Ali Raheem, MIT OR Apache-2.0), with two
-//! corrections checked against the game's character sheets: Fallout 2's critter data is one
-//! int longer (376 bytes), and its trait 13 is Sex Appeal. Every value is changed in place.
+//! corrections: Fallout 2's critter data is one int longer (376 bytes), and its trait 13 is Sex
+//! Appeal. Every value is changed in place.
 
 use super::bytes::{i16_be_at, i32_be_at};
 use super::fields::{Builder, Checksum, Kind};
@@ -36,7 +36,7 @@ const TRAITS_F1: [&str; 16] = [
     "Chem Reliant", "Chem Resistant", "Night Person", "Skilled", "Gifted",
 ];
 
-/// Fallout 2 replaced Night Person with Sex Appeal (checked on a character sheet).
+/// Fallout 2 replaced Night Person with Sex Appeal.
 const TRAITS_F2: [&str; 16] = [
     "Fast Metabolism", "Bruiser", "Small Frame", "One Hander", "Finesse", "Kamikaze", "Heavy Handed", "Fast Shot", "Bloody Mess", "Jinxed", "Good Natured",
     "Chem Reliant", "Chem Resistant", "Sex Appeal", "Skilled", "Gifted",

@@ -3,8 +3,7 @@
 //! (system, then gameplay), each followed by a four-byte seed that makes its IV. The key comes
 //! from ten steps of x = (3.66 * x) * (1 - x) starting at (block + 1) / 4, then an LCG. A block
 //! ends in the marker `FingerPrint01234`; there is no other checksum. Envelope and field
-//! offsets follow the Universal Koei Tecmo Save Editor by Sanrenan (MIT), checked on public
-//! saves of both editions.
+//! offsets follow the Universal Koei Tecmo Save Editor by Sanrenan (MIT).
 
 use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};

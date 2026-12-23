@@ -1,9 +1,9 @@
 //! Samurai Warriors 4-II (`SAVEDATA000n.dat`, exactly 0xC8210 bytes, payload revision 0x31A4):
 //! a 0x20C-byte header, then a little-endian 16-bit word checksum and 16-bit seed, then a
-//! 0xC8000-byte payload run through a DWORD XOR stream (the state advances three times per word:
-//! state = state * 0x5B1A7851 + 0xCE4E). Four section sums are stored inside the payload and
-//! all are written again. Envelope, section sums and field offsets follow the Universal Koei
-//! Tecmo Save Editor by Sanrenan (MIT), checked on a public save.
+//! 0xC8000-byte payload run through a DWORD XOR stream (the state advances three times per
+//! word: state = state * 0x5B1A7851 + 0xCE4E). Four section sums are stored inside the payload
+//! and all are written again. Envelope, section sums and field offsets follow the Universal
+//! Koei Tecmo Save Editor by Sanrenan (MIT).
 
 use super::bytes::{le16, le32};
 use super::fields::{Builder, Checksum, Kind};

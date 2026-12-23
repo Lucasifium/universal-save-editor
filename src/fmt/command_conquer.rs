@@ -1,8 +1,8 @@
 //! Command & Conquer saves: the first game, Red Alert, Red Alert 2, Yuri's Revenge and Generals
-//! Zero Hour. All keep the game's own objects, so the money sits at a fixed place in each side's
-//! record. Layouts follow the source code that Electronic Arts published under the GPL-3.0
-//! (Tiberian Dawn, Red Alert, Generals Zero Hour), checked against saves; Red Alert 2 and Yuri's
-//! Revenge from saves.
+//! Zero Hour. All keep the game's own objects, so the money sits at a fixed place in each
+//! side's record. Layouts follow the source code that Electronic Arts published under the
+//! GPL-3.0 (Tiberian Dawn, Red Alert, Generals Zero Hour); Red Alert 2 and Yuri's Revenge from
+//! saves.
 
 use super::bytes::{size16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};

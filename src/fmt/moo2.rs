@@ -1,7 +1,7 @@
 //! Master of Orion II saves (`SAVE1.GAM` to `SAVE10.GAM`, 208000 bytes). The file is the game's
 //! memory written block by block with no headers, so every value sits at a fixed offset. The
-//! layout is from the OpenOrion2 project's format notes (GPL-3.0), checked on public saves.
-//! Values are edited in place and the length never changes; no checksum is kept.
+//! layout is from the OpenOrion2 project's format notes (GPL-3.0). Values are edited in place
+//! and the length never changes; no checksum is kept.
 
 use super::bytes::size16_at;
 use super::fields::{Builder, Checksum, Kind};

@@ -169,10 +169,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 // ------------------------------------------------------------------ Final Fantasy X
 
-/// Final Fantasy X (PC) `ffx_NNN`: the same CRC, over 0x40..0x64F8, stored at 0x64F4 and
-/// 0x1A. Worked out from a sample save: gil at 0x3D88 (copy at 0x14), and 18 character
-/// records of 0x94 bytes from 0x5610 (HP, MP, max HP and max MP at +0x18..+0x27; the
-/// eight stats as the Sphere Grid has raised them, from +0x2B).
+/// Final Fantasy X (PC) `ffx_NNN`: the same CRC, over 0x40..0x64F8, stored at 0x64F4 and 0x1A.
+/// Gil at 0x3D88 (copy at 0x14), and 18 character records of 0x94 bytes from 0x5610 (HP, MP,
+/// max HP and max MP at +0x18..+0x27; the eight stats as the Sphere Grid has raised them, from
+/// +0x2B).
 mod ffx {
     pub const CRC_AT: usize = 0x64F4;
     pub const LEN: usize = 0x6900;
@@ -191,10 +191,10 @@ mod ffx {
     pub const ITEM_COUNTS: usize = 0x410C;
     pub const KEY_ITEMS: usize = 0x44CC;
     pub const MONSTERS: usize = 0x424C;
-    /// Weapons and armor: 200 records of 22 bytes, laid out as the community's save notes say and
-    /// as every public save checked has them. +0 name (u16, 0x5000 and up), +2 in use, +3 a mark
-    /// for story pieces, +4 whose it is, +5 weapon or armor, +6 who wears it (0xFF nobody),
-    /// +8 how it hits, +11 ability slots, +12 the look (u16), +14 four abilities (u16).
+    /// Weapons and armor: 200 records of 22 bytes, laid out as the community's save notes
+    /// say. +0 name (u16, 0x5000 and up), +2 in use, +3 a mark for story pieces, +4 whose
+    /// it is, +5 weapon or armor, +6 who wears it (0xFF nobody), +8 how it hits, +11
+    /// ability slots, +12 the look (u16), +14 four abilities (u16).
     pub const GEAR: usize = 0x44DC;
     pub const GEAR_SLOTS: usize = 200;
     pub const GEAR_LEN: usize = 22;

@@ -1175,11 +1175,10 @@ fn skyrim_spells(known: &[[u8; 3]], ids: &[u32], plugins: &[String], editable: &
     out
 }
 
-/// How many of a base-game item Skyrim's player character starts with. The save stores
-/// each count as the difference from this starting kit (so a new character who lost the
-/// kit in the opening shows them as negative numbers). Worked out from public saves: the
-/// stored counts never go below these, and "Most Gold Carried" is the stored gold plus 140
-/// whenever the character is at their richest.
+/// How many of a base-game item Skyrim's player character starts with. The save stores each
+/// count as the difference from this starting kit (so a new character who lost the kit in the
+/// opening shows them as negative numbers). The stored counts never go below these, and "Most
+/// Gold Carried" is the stored gold plus 140 whenever the character is at their richest.
 fn skyrim_start_count(form: u32) -> i32 {
     match form {
         0xF => 140,                                              // gold

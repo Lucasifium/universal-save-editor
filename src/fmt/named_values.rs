@@ -1,6 +1,6 @@
 //! Saves that are plain lists of named values, one list per type: Midnight Fight Express and
 //! Double Dragon Gaiden: Rise of the Dragons. Names and texts have a 7-bit encoded length in
-//! front. The layouts were worked out from public saves.
+//! front.
 
 use super::bytes::ReadBytes;
 use super::fields::{Builder, Checksum, Kind};

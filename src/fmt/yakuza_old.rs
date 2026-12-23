@@ -4,9 +4,8 @@
 //! "clear data" copies differ from the `.sav` only in values, never in a hash).
 //!
 //! The values were placed with the game's own memory map: the in-memory addresses of the
-//! player's money, experience and the rest keep the same distance from each other in the
-//! save, so one known value pins every other. Checked on a public save of each game whose
-//! values were all set to their maximum, which also confirmed the other offsets.
+//! player's money, experience and the rest keep the same distance from each other in the save,
+//! so one known value pins every other.
 
 use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};

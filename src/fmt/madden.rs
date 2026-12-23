@@ -15,11 +15,9 @@
 //! first word, starting at the header's next free record.
 //!
 //! The file does not name its fields (the names live in the game's own schema files, which are
-//! not used here). The player fields this reader knows were found by comparing public sample
-//! franchise files of Madden NFL 25 and 26 with publicly listed player facts (age, height,
-//! weight, jersey number, years in the league) and EA's published player ratings; a layout is
-//! only used when every one of its fields sits at the bit offset it was found at, so another
-//! game version is refused instead of misread. Contracts, teams and money are not read.
+//! not used here). The player fields this reader knows are those of Madden NFL 25 and 26; a
+//! layout is only used when every one of its fields sits at the bit offset it was found at, so
+//! another game version is refused instead of misread. Contracts, teams and money are not read.
 
 use crate::tree::{child, int_in, Backend, TreeDoc};
 use serde_json::{json, Map, Value};

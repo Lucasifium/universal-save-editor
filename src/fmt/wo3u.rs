@@ -1,8 +1,8 @@
 //! Warriors Orochi 3 Ultimate Definitive Edition (`SAVEDATA.BIN`, exactly 0x2119CA bytes): a
 //! plain little-endian save with no cipher and no checksum. The first four bytes are the
 //! revision (`F1 18 03 14`); the officer and weapon records each start with the same vtable
-//! fragment (its low byte differs between game builds), which is how the layout is recognised. Field offsets follow the Universal Koei
-//! Tecmo Save Editor by Sanrenan (MIT), checked on a public save.
+//! fragment (its low byte differs between game builds), which is how the layout is recognised.
+//! Field offsets follow the Universal Koei Tecmo Save Editor by Sanrenan (MIT).
 
 use super::bytes::le16;
 use super::fields::{Builder, Checksum, Kind};

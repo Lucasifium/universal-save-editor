@@ -5,7 +5,7 @@
 //! that id. The treasury is the number stored under the key `money` that agrees with the load
 //! menu. The Swiss bank account follows in the same table, and can be changed when it has a
 //! number of its own. Both are 32-bit whole numbers, so only the blocks they are in are packed
-//! again. The layout was worked out from public saves.
+//! again.
 
 use super::find_bytes;
 use crate::tree::{Backend, TreeDoc};

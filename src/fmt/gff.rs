@@ -2,10 +2,10 @@
 //! archive around them (`.sav`, `.mod`, `.erf`). Star Wars: KOTOR 1 and 2 and Neverwinter
 //! Nights keep their saves this way; `kotor.rs` and `nwn.rs` pick the values out.
 //!
-//! Written from the public BioWare Aurora format descriptions (GFF and ERF), checked on real
-//! saves. Numbers are edited in place by `fields::Builder` (a number's place never moves, so a
-//! GFF stays valid without being rebuilt). `Rebuild` changes the length of a list, and
-//! `replace_entry` puts the longer file back into its archive.
+//! Written from the public BioWare Aurora format descriptions (GFF and ERF). Numbers are edited
+//! in place by `fields::Builder` (a number's place never moves, so a GFF stays valid without
+//! being rebuilt). `Rebuild` changes the length of a list, and `replace_entry` puts the longer
+//! file back into its archive.
 //!
 //! GFF: a 56-byte header (type, "V3.2", then offset/count pairs of the struct, field,
 //! label, field data, field index and list index blocks). A struct (12 bytes) is a type,

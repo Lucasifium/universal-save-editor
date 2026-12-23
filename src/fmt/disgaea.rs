@@ -3,9 +3,9 @@
 //! `YKCMP_V1`, and the game's own byte compression (literal runs and back references). The
 //! unpacked data is 297,080 bytes; the characters are 0x6B8 bytes each from 0xBB8.
 //!
-//! Layouts follow the Disgaea PC save tools by Xkeeper0 (MIT) and the stats were checked against
-//! the screenshots stored with its sample saves. An edited save is packed again with the same
-//! codes (its bytes differ from the game's own packing but unpack to the same data).
+//! Layouts follow the Disgaea PC save tools by Xkeeper0 (MIT). An edited save is packed again
+//! with the same codes (its bytes differ from the game's own packing but unpack to the same
+//! data).
 
 use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};

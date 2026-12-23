@@ -3,10 +3,9 @@
 //! by objects (`SGDs`: object id, class number, then the fields in order). Every block
 //! states its size, so a field type we don't know only stops that one object.
 //!
-//! Type codes were worked out from sample saves (sizes checked against every block):
-//! 2 = u16, 3/9 = f32, 5/6/8 = 32-bit integers, 7 = i64, 0x0b = bool,
-//! 0x0c = string (u16 length), 0x0e = vector (3×f32), 0x14 = enum (u32 + its name),
-//! 0x55 = object reference, 0x56 = list of references, 0x1e = list of strings.
+//! Type codes: 2 = u16, 3/9 = f32, 5/6/8 = 32-bit integers, 7 = i64, 0x0b = bool, 0x0c = string
+//! (u16 length), 0x0e = vector (3×f32), 0x14 = enum (u32 + its name), 0x55 = object reference,
+//! 0x56 = list of references, 0x1e = list of strings.
 
 use super::bytes::{size16_at, size_at};
 use super::fields::{Builder, Checksum, Kind};

@@ -7,7 +7,7 @@
 //! * GameCube GameSaves (`.gcs`, 0x110 bytes in front) and Datel MaxDrive (`.sav`, 0x80 bytes),
 //!   both with the card's directory entry next, as in a `.gci`.
 //!
-//! Layouts after the documentation of mGBA and Dolphin, checked on real files.
+//! Layouts after the documentation of mGBA and Dolphin.
 
 use super::bytes::{put32, u32_at};
 

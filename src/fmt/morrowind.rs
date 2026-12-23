@@ -18,9 +18,8 @@
 //! Items and spells the player made have an id of digits; their names are in the save's own
 //! records. Every other name comes from the tables in `data/`.
 //!
-//! The `GAME` record's `GMDT` repeats the health for the load screen, so it is kept equal.
-//! Layouts worked out on public saves (a level-53 Breton and a cheated Dark Elf), with the
-//! record framing as described by the long-standing community documentation of the format.
+//! The `GAME` record's `GMDT` repeats the health for the load screen, so it is kept equal. The
+//! record framing is as described by the long-standing community documentation of the format.
 
 use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};

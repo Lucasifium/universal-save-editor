@@ -20,11 +20,11 @@
 //! title in UTF-16, a header checksum at 0x10C) and then `RSAV` data encrypted with
 //! AES-256-ECB. The data is a directory and several PSO frames (`PSIN`, `PMAP`, `PSCH`,
 //! `PSIG`), each followed by a `CHKS` record with Jenkins one-at-a-time (signed bytes, seed
-//! 0x3FAC7125) of the frame and the record with its size and checksum words zeroed. Every
-//! value is found through the frame's own schema (structure and member name hashes, types,
-//! offsets), never by searching for numbers. Format facts and the structure, member and
-//! script-global locations follow Universal Save Editor by DanCarrillo11 (GPL-3.0),
-//! cross-checked against Dxian998's RDR Save Crypto (MIT) and real saves.
+//! 0x3FAC7125) of the frame and the record with its size and checksum words zeroed. Every value
+//! is found through the frame's own schema (structure and member name hashes, types, offsets),
+//! never by searching for numbers. Format facts and the structure, member and script-global
+//! locations follow Universal Save Editor by DanCarrillo11 (GPL-3.0), and Dxian998's RDR Save
+//! Crypto (MIT).
 
 use super::bytes::u32_at;
 use super::crc32;

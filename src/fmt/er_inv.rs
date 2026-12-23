@@ -28,9 +28,9 @@
 //! Sites of Grace and bosses are bits in the event flags, which follow the items ever
 //! acquired and the tutorial data (see `walk`).
 //!
-//! The carried list sits a fixed distance after the attributes; storage follows the
-//! equipment, the variable-length ammunition list and the face data. Checked against real
-//! saves, ClayAmore's ER-Save-Editor and alfizari's Elden-Ring-Save-Editor.
+//! The carried list sits a fixed distance after the attributes; storage follows the equipment,
+//! the variable-length ammunition list and the face data. The layout follows ClayAmore's
+//! ER-Save-Editor and alfizari's Elden-Ring-Save-Editor.
 
 use super::bytes::{le32_or_0, put32};
 use super::er_ashes::{ASH_FITS, FITTED};

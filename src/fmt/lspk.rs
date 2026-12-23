@@ -8,7 +8,7 @@
 //! case-insensitive name order, then each digest byte is raised by one.
 //!
 //! Layout ported from LSLib (Norbyte, MIT): `PackageFormat.cs`, `PackageReader.cs`,
-//! `PackageWriter.cs`; checked against sample saves of both games.
+//! `PackageWriter.cs`.
 
 use md5::{Digest, Md5};
 use std::collections::HashMap;

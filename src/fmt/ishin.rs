@@ -3,8 +3,7 @@
 //! The distance between two values in the save is the distance between their addresses in
 //! the running game, so a cheat table that lists the in-game addresses of the items, the
 //! style experience and the orbs (the public one in niemasd/Game-Saves) pins all of them
-//! once one is known; the whole table was checked against a real save in which these are
-//! at their maximum. Item stacks cap at 999.
+//! once one is known. Item stacks cap at 999.
 //!
 //! Ryo (the money) is not mapped: no sample holds a Ryo figure that isn't maxed and the
 //! table doesn't list it, so it stays in the Tree/Hex view.

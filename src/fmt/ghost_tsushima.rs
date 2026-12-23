@@ -8,7 +8,7 @@
 //! ```
 //!
 //! The header and checksum follow the MIT-licensed notes of KOVRlN's
-//! ghostoftsushima-save-converter. The rest was worked out from public saves.
+//! ghostoftsushima-save-converter.
 //!
 //! The game keeps its items as a list behind a u32 count: each entry is a name (u32 length and
 //! ASCII text) and five u32 values. For resources the first value is 1 when the player has

@@ -2176,9 +2176,9 @@ pub const GOODS: &[(u32, &str)] = &[
 ];
 
 /// Gestures by the id the save's gesture list holds once one is unlocked (one less before
-/// that), with whether the editor lets it be ticked: pre-order and unused gestures are
-/// listed only so a save holding them still reads. Names are the game's; ids as public save
-/// editors list them, checked against real saves.
+/// that), with whether the editor lets it be ticked: pre-order and unused gestures are listed
+/// only so a save holding them still reads. Names are the game's; ids as public save editors
+/// list them.
 pub const GESTURES: &[(u32, &str, bool)] = &[
     (1, "Bow", true),
     (3, "Polite Bow", true),

@@ -3,9 +3,9 @@
 //! party, characters and arts sit 0x3c0 bytes further on. Future Connected saves are laid out the
 //! same way but have their own limits, and stay closed here.
 //!
-//! Layout and limits from jinghaihan/xbde-save-editor (MIT, see THIRD_PARTY_NOTICES),
-//! checked against public saves. An item record starts with its place and kind, its id and kind
-//! again, the amount, then its serial number at 0x0c and at 0x10 whether the place is used.
+//! Layout and limits from jinghaihan/xbde-save-editor (MIT, see THIRD_PARTY_NOTICES). An item
+//! record starts with its place and kind, its id and kind again, the amount, then its serial
+//! number at 0x0c and at 0x10 whether the place is used.
 
 use super::bytes::{le16, le32, put16, put32};
 use super::xc1_tables::{Gear, ARMS, ARTS, ART_MANUALS, BRANCHES, COLLECTABLES, FEET, HEAD, LEGS, MATERIALS, TORSO, WEAPONS};
