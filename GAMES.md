@@ -152,7 +152,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (51)</summary>
+<summary><strong>C</strong> (52)</summary>
 
 | Game | Screen |
 |---|---|
@@ -201,6 +201,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Crusader Kings II | *Empire*: the ruler's wealth, prestige, piety and attributes. Ironman saves can be edited too, dates included. |
 | Crusader Kings III | *Ruler*, *Traits* and *Family*: gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman. |
 | Crying Suns | *Run*: scrap, Neo-N and commandos of the current run. |
+| Cryptark | *Campaign*: money, wave, total revenue, kills and deaths. |
 | Crysis | *Player*: health, suit energy and ammo up to what you can carry |
 | Crysis Warhead | *Player*: health, suit energy and ammo up to what you can carry |
 | Cult of the Lamb | *Cult*: the Lamb's level, XP, hearts and fervour, the cult's name, faith, level, shrine and doctrine levels, and every item by name, with new items added. Followers: name, level, loyalty, age, needs and traits, with buttons to feed everyone or fill their loyalty. Swap a declared doctrine for the other of its pair, and unlock tarot cards, relics, weapons, curses, fleeces, outfits and follower forms. Opens the `.mp` slots of version 1.5 and later and the older `.json` ones. |
@@ -419,7 +420,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (43)</summary>
+<summary><strong>G</strong> (44)</summary>
 
 | Game | Screen |
 |---|---|
@@ -439,6 +440,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Ghost of a Tale | *Tilo*: florins, experience, health and stamina. |
 | Ghost of Tsushima Director's Cut | *Jin Sakai*: supplies, flowers, Ghost Flowers, bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides, with a **Max crafting materials** button, and technique points to spend. The legend earned on Tsushima and Iki Island is shown. Charms, gear levels and the difficulty can't be edited yet. |
 | Ghostrunner | *Levels*: the best deaths and times of every level and part, which abilities are unlocked, and the equipped sword. *Add items*: swords, artifacts and audio logs. |
+| Ghostrunner 2 | *Progress*: data, shards, and the best and last deaths and times of every level. |
 | Gladiator Guild Manager | *Guild*: gold, wood, iron, stone, mana crystals, loan and the day. |
 | Gloomhaven | *Party*: each mercenary's gold, experience, level and perk points, the prosperity, reputation and party gold. |
 | God of War (2018) | *Kratos*: every save in `game.sav` (newest first, by title and date): XP, hacksilver, every resource and Yggdrasil's dew, and the equipment each save owns. Armour, pommels and talismans it doesn't have yet can be added at their base level. |
@@ -470,7 +472,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>H</strong> (50)</summary>
+<summary><strong>H</strong> (51)</summary>
 
 | Game | Screen |
 |---|---|
@@ -492,6 +494,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Headlander | *Player*: upgrade points and experience. |
 | Hearts of Iron IV | *Country* and *Commanders*: political power, stability, war support, command power, experience, fuel, convoys, nuclear bombs and party popularity, and each general's, field marshal's and admiral's level and skills. Binary saves, which is the game's default and ironman, stay binary when edited. Fields outside this screen show as numbers. |
 | Heavy Metal: F.A.K.K. 2 | *Player*: health and the ammo of every weapon |
+| Hell is Other Demons | *Progress*: gems, kills and equipment load. |
 | HELLDIVERS | *Helldiver*: research samples and the service record. |
 | Hellpoint | *Spawn*: axions, health, energy, the healing charge and the eight stats, from the character's `.hp` file. *Equipment*: weapons, armor, modules and healing method. *Items*: everything you carry by name, with weapons, armor, modules, conductors and materials you can add. |
 | Hellsplit: Arena | *Fighter*: money, and the money earned and spent. |
@@ -548,7 +551,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>J</strong> (15)</summary>
+<summary><strong>J</strong> (16)</summary>
 
 | Game | Screen |
 |---|---|
@@ -559,6 +562,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Jagged Alliance: Crossfire | *Team*: money, and the level, experience, attributes and skills of your team and of every other mercenary. |
 | JDM: Japanese Drift Master | *Garage*: money, reputation and your driving records. |
 | Jet Kave Adventure | *Kave*: money, slingshot ammo, and the level of the jetpack, sack, health, weapon and slingshot. |
+| Jitsu Squad | *Characters*: level, health and SP level, scrolls, lives and score of every character. |
 | John Deere: American Farmer | *Farm*: money and loan. |
 | John Deere: Drive Green | *Driver*: coins and unlocked vehicles. |
 | Journey to the Savage Planet | *Stash*: the stash resources (carbon, silicon, aluminium, alien alloy), the bag's items and the completion percentage, from `PlayerSave_N.sav`. |
@@ -571,7 +575,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>K</strong> (22)</summary>
+<summary><strong>K</strong> (23)</summary>
+| Kena: Bridge of Spirits | *Kena*: crystals, the Rot you have found, health upgrades, the abilities bought in the upgrade menu, and how many of each hat you own, from `SaveSlot<n>.sav`. |
 | Kenshi | *Faction* (`quick.save`): cats, how each of the other factions feels about yours, and research to learn, with buttons to befriend everyone you've met and to learn it all. *Squad* (your `.platoon` files, such as `platoon\Nameless_0.platoon`): attributes and skills up to 100, health by body part, robotic limbs and reviving the fallen. For each member's bags it changes stack sizes, the uses left in food and first aid, and the grade of weapons and armour, takes items out and puts new ones into a worn backpack. A button fills the stacks of crafting materials. |
 | Kerbal Space Program | *Space program*: career funds, science and reputation. Set the level of each Space Center building, repair what was destroyed, train your kerbals, change their jobs and bring back lost ones. Every other value and vessel is in the Tree. |
 | King Arthur: Knight's Tale | *Camelot*: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. |

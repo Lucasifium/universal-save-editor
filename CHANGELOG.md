@@ -607,6 +607,10 @@
 - PlayStation memory cards from a DexDrive (`.gme`) that were cut after the last save open too.
 - 3D Dot Game Heroes: new screen for PlayStation 3 saves, with gold, life, magic, potions, tools, every sword and the bestiary.
 - Theatrhythm Final Fantasy: Curtain Call: new screen for 3DS saves, with Rhythmia, every character, items, scrolls and CollectaCards.
+- Cryptark: new screen for money, wave, total revenue, kills and deaths.
+- Ghostrunner 2: new screen for data, shards, and the best and last deaths and times of every level.
+- Hell is Other Demons: new screen for gems, kills and equipment load.
+- Jitsu Squad: new screen for level, health and SP level, scrolls, lives and score of every character.
 
 ## 0.9.16
 

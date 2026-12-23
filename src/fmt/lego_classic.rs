@@ -70,7 +70,7 @@ const V1: [u8; 8] = [1, 0, 0, 0, 0x5b, 0xf2, 0x12, 0x8f];
 const V2: [u8; 8] = [2, 0, 0, 0, 0x7a, 0xd8, 0x5e, 0xd2];
 const V3: [u8; 8] = [3, 0, 0, 0, 0xc5, 0x8b, 0x45, 0x11];
 const TAG_END: [u8; 4] = [0x6e, 0x48, 0x54, 0xeb];
-const BARE: [Bare; 8] = [
+const BARE: [Bare; 9] = [
     ("LEGO The Hobbit", 262164, V1, 0xd19c, 2, 0x20a64, false),
     ("LEGO Jurassic World", 163860, V1, 0x260f, 2, 0x24493, true),
     ("LEGO Batman 3: Beyond Gotham", 307220, V1, 0xf7d4, 4, 0x11833, true),

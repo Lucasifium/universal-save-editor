@@ -747,6 +747,149 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# data/games, indies 22
+
+<captain>.json from AppData\\LocalLow\\Failbetter Games\\Sunless Sea\\saves. Echoes, fuel, supplies, crew, hull, terror and the captain's five stats. Close the game first.
+= AppData\LocalLow\Failbetter Games\Sunless Sea\saves 中的 <captain>.json。Echoes、燃料、補給、船員、船體、恐懼和船長的五項屬性。請先關閉遊戲。
+
+<name>.binary from Documents\\My Games\\Stirring Abyss. Marrow, clues and supplies, and the level, health, sanity and attributes of every diver. Close the game first.
+= Documents\My Games\Stirring Abyss 中的 <name>.binary。骨髓、線索和補給，以及每名潛水員的等級、生命值、理智和屬性。請先關閉遊戲。
+
+Battle stamps
+= 戰鬥印章
+
+CQ_save_0 from %LOCALAPPDATA%\\Doublefine\\CostumeQuest. Candy, experience, battle stamps, costume patterns and costume pieces. Close the game first.
+= %LOCALAPPDATA%\Doublefine\CostumeQuest 中的 CQ_save_0。糖果、經驗、戰鬥印章、服裝圖樣和服裝部件。請先關閉遊戲。
+
+Campaign-<number>.sav from <game folder>\\Content\\SavedGames. Money, wave, total revenue, kills and deaths. Close the game first.
+= <game folder>\Content\SavedGames 中的 Campaign-<number>.sav。金錢、波次、總收入、擊殺和死亡。請先關閉遊戲。
+
+Clues
+= 線索
+
+Costume patterns
+= 服裝圖樣
+
+Costume upgrades
+= 服裝升級
+
+Data
+= 資料
+
+Dice
+= 骰子
+
+Divers
+= 潛水員
+
+Echoes
+= Echoes
+
+Equipment load
+= 裝備負重
+
+Extra ammo
+= 額外彈藥
+
+Game screen: Echoes, fuel, supplies, crew, hull, terror and the captain's five stats
+= 遊戲畫面：Echoes、燃料、補給、船員、船體、恐懼和船長的五項屬性
+
+Game screen: candy, experience, battle stamps, costume patterns and costume pieces
+= 遊戲畫面：糖果、經驗、戰鬥印章、服裝圖樣和服裝部件
+
+Game screen: candy, experience, costume patterns, pieces and upgrades
+= 遊戲畫面：糖果、經驗、服裝圖樣、部件和升級
+
+Game screen: data, shards, and the best and last deaths and times of every level
+= 遊戲畫面：資料、碎片以及每個關卡的最佳和上次死亡數與時間
+
+Game screen: gems, kills and equipment load
+= 遊戲畫面：寶石、擊殺數和裝備負重
+
+Game screen: level, health and SP level, scrolls, lives and score of every character
+= 遊戲畫面：每個角色的等級、生命等級、SP等級、卷軸、生命數和得分
+
+Game screen: marrow, clues and supplies, and the level, health, sanity and attributes of every diver
+= 遊戲畫面：骨髓、線索和補給，以及每名潛水員的等級、生命值、理智和屬性
+
+Game screen: money, wave, total revenue, kills and deaths
+= 遊戲畫面：金錢、波次、總收入、擊殺和死亡
+
+Game screen: points, unlocked levels and the upgrades of all four weapons
+= 遊戲畫面：點數、已解鎖關卡和四種武器的升級
+
+Game screen: supplies, hull and research, and the health, dice and stress of the crew
+= 遊戲畫面：補給、船體和研究，以及船員的生命值、骰子和壓力
+
+Game screen: upgrade points, skill points, finished missions, and the weapons and towers you have
+= 遊戲畫面：升級點數、技能點數、已完成的任務以及你擁有的武器和防禦塔
+
+Ghostrunner2.sav from %LOCALAPPDATA%\\Ghostrunner2\\Saved\\SaveGames. Data, shards, and the best and last deaths and times of every level. Close the game first.
+= %LOCALAPPDATA%\Ghostrunner2\Saved\SaveGames 中的 Ghostrunner2.sav。資料、碎片以及每個關卡的最佳和上次死亡數與時間。請先關閉遊戲。
+
+Last deaths
+= 上次死亡數
+
+Last time
+= 上次時間
+
+Marrow
+= 骨髓
+
+Maximum dice
+= 最大骰子數
+
+Mirrors
+= 鏡
+
+Pages
+= 書頁
+
+SP level
+= SP等級
+
+Save0 from Steam\\steamapps\\common\\Hell is other demons\\Saves. Gems, kills and equipment load. Close the game first.
+= Steam\steamapps\common\Hell is other demons\Saves 中的 Save0。寶石、擊殺數和裝備負重。請先關閉遊戲。
+
+Steam\\steamapps\\common\\Hell is other demons\\Saves
+= Steam\steamapps\common\Hell is other demons\Saves
+
+Stomp kills
+= 踩踏擊殺
+
+Submarine
+= 潛艇
+
+Terror
+= 恐懼
+
+Total gems
+= 寶石總數
+
+Total revenue
+= 總收入
+
+Unlimited ammo
+= 無限彈藥
+
+Veils
+= 面紗
+
+auto.sav from %APPDATA%\\Doublefine\\CostumeQuest2. Candy, experience, costume patterns, pieces and upgrades. Close the game first.
+= %APPDATA%\Doublefine\CostumeQuest2 中的 auto.sav。糖果、經驗、服裝圖樣、部件和升級。請先關閉遊戲。
+
+main_story from Documents\\X-Morph Defense\\playerinfo. Upgrade points, skill points, finished missions, and the weapons and towers you have. Close the game first.
+= Documents\X-Morph Defense\playerinfo 中的 main_story。升級點數、技能點數、已完成的任務以及你擁有的武器和防禦塔。請先關閉遊戲。
+
+playerSave.thkm from AppData\\LocalLow\\VRESKI\\The Hong Kong Massacre. Points, unlocked levels and the upgrades of all four weapons. Close the game first.
+= AppData\LocalLow\VRESKI\The Hong Kong Massacre 中的 playerSave.thkm。點數、已解鎖關卡和四種武器的升級。請先關閉遊戲。
+
+save.dat from %LOCALAPPDATA%\\Jitsu_Squad. Level, health and SP level, scrolls, lives and score of every character. Close the game first.
+= %LOCALAPPDATA%\Jitsu_Squad 中的 save.dat。每個角色的等級、生命等級、SP等級、卷軸、生命數和得分。請先關閉遊戲。
+
+savedata.sav from Steam\\userdata\\<account>\\323060\\remote. Supplies, hull and research, and the health, dice and stress of the crew. Close the game first.
+= Steam\userdata\<account>\323060\remote 中的 savedata.sav。補給、船體和研究，以及船員的生命值、骰子和壓力。請先關閉遊戲。
+
 # data/games, indies 21
 
 <name>.bin from Documents\\Endless Space\\Save. The Dust in the treasury. Close the game first.

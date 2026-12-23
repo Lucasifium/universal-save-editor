@@ -747,6 +747,149 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# data/games, indies 22
+
+<captain>.json from AppData\\LocalLow\\Failbetter Games\\Sunless Sea\\saves. Echoes, fuel, supplies, crew, hull, terror and the captain's five stats. Close the game first.
+= AppData\LocalLow\Failbetter Games\Sunless Sea\saves の <captain>.json。エコー、燃料、物資、乗組員、船体、恐怖、船長の5つの能力値。先にゲームを終了してください。
+
+<name>.binary from Documents\\My Games\\Stirring Abyss. Marrow, clues and supplies, and the level, health, sanity and attributes of every diver. Close the game first.
+= Documents\My Games\Stirring Abyss の <name>.binary。骨髄、手がかり、物資と、各ダイバーのレベル、体力、正気度、能力値。先にゲームを終了してください。
+
+Battle stamps
+= バトルスタンプ
+
+CQ_save_0 from %LOCALAPPDATA%\\Doublefine\\CostumeQuest. Candy, experience, battle stamps, costume patterns and costume pieces. Close the game first.
+= %LOCALAPPDATA%\Doublefine\CostumeQuest の CQ_save_0。キャンディ、経験値、バトルスタンプ、衣装の型紙とパーツ。先にゲームを終了してください。
+
+Campaign-<number>.sav from <game folder>\\Content\\SavedGames. Money, wave, total revenue, kills and deaths. Close the game first.
+= <game folder>\Content\SavedGames の Campaign-<number>.sav。お金、ウェーブ、総収入、キル数、死亡数。先にゲームを終了してください。
+
+Clues
+= 手がかり
+
+Costume patterns
+= 衣装の型紙
+
+Costume upgrades
+= 衣装の強化素材
+
+Data
+= データ
+
+Dice
+= ダイス
+
+Divers
+= ダイバー
+
+Echoes
+= エコー
+
+Equipment load
+= 装備重量
+
+Extra ammo
+= 追加弾薬
+
+Game screen: Echoes, fuel, supplies, crew, hull, terror and the captain's five stats
+= ゲーム画面：エコー、燃料、物資、乗組員、船体、恐怖、船長の5つの能力値
+
+Game screen: candy, experience, battle stamps, costume patterns and costume pieces
+= ゲーム画面：キャンディ、経験値、バトルスタンプ、衣装の型紙とパーツ
+
+Game screen: candy, experience, costume patterns, pieces and upgrades
+= ゲーム画面：キャンディ、経験値、衣装の型紙、パーツ、強化素材
+
+Game screen: data, shards, and the best and last deaths and times of every level
+= ゲーム画面：データ、シャード、各レベルのベストと前回の死亡数とタイム
+
+Game screen: gems, kills and equipment load
+= ゲーム画面：ジェム、キル数、装備重量
+
+Game screen: level, health and SP level, scrolls, lives and score of every character
+= ゲーム画面：各キャラクターのレベル、体力レベル、SPレベル、巻物、残機、スコア
+
+Game screen: marrow, clues and supplies, and the level, health, sanity and attributes of every diver
+= ゲーム画面：骨髄、手がかり、物資と、各ダイバーのレベル、体力、正気度、能力値
+
+Game screen: money, wave, total revenue, kills and deaths
+= ゲーム画面：お金、ウェーブ、総収入、キル数、死亡数
+
+Game screen: points, unlocked levels and the upgrades of all four weapons
+= ゲーム画面：ポイント、解放済みレベル、4種の武器の強化
+
+Game screen: supplies, hull and research, and the health, dice and stress of the crew
+= ゲーム画面：物資、船体、研究と、乗組員の体力、ダイス、ストレス
+
+Game screen: upgrade points, skill points, finished missions, and the weapons and towers you have
+= ゲーム画面：アップグレードポイント、スキルポイント、クリアしたミッション、所持している武器とタワー
+
+Ghostrunner2.sav from %LOCALAPPDATA%\\Ghostrunner2\\Saved\\SaveGames. Data, shards, and the best and last deaths and times of every level. Close the game first.
+= %LOCALAPPDATA%\Ghostrunner2\Saved\SaveGames の Ghostrunner2.sav。データ、シャード、各レベルのベストと前回の死亡数とタイム。先にゲームを終了してください。
+
+Last deaths
+= 前回の死亡数
+
+Last time
+= 前回のタイム
+
+Marrow
+= 骨髄
+
+Maximum dice
+= 最大ダイス
+
+Mirrors
+= 鏡
+
+Pages
+= ページ
+
+SP level
+= SPレベル
+
+Save0 from Steam\\steamapps\\common\\Hell is other demons\\Saves. Gems, kills and equipment load. Close the game first.
+= Steam\steamapps\common\Hell is other demons\Saves の Save0。ジェム、キル数、装備重量。先にゲームを終了してください。
+
+Steam\\steamapps\\common\\Hell is other demons\\Saves
+= Steam\steamapps\common\Hell is other demons\Saves
+
+Stomp kills
+= 踏みつけキル
+
+Submarine
+= 潜水艦
+
+Terror
+= 恐怖
+
+Total gems
+= ジェム合計
+
+Total revenue
+= 総収入
+
+Unlimited ammo
+= 無限弾薬
+
+Veils
+= ヴェール
+
+auto.sav from %APPDATA%\\Doublefine\\CostumeQuest2. Candy, experience, costume patterns, pieces and upgrades. Close the game first.
+= %APPDATA%\Doublefine\CostumeQuest2 の auto.sav。キャンディ、経験値、衣装の型紙、パーツ、強化素材。先にゲームを終了してください。
+
+main_story from Documents\\X-Morph Defense\\playerinfo. Upgrade points, skill points, finished missions, and the weapons and towers you have. Close the game first.
+= Documents\X-Morph Defense\playerinfo の main_story。アップグレードポイント、スキルポイント、クリアしたミッション、所持している武器とタワー。先にゲームを終了してください。
+
+playerSave.thkm from AppData\\LocalLow\\VRESKI\\The Hong Kong Massacre. Points, unlocked levels and the upgrades of all four weapons. Close the game first.
+= AppData\LocalLow\VRESKI\The Hong Kong Massacre の playerSave.thkm。ポイント、解放済みレベル、4種の武器の強化。先にゲームを終了してください。
+
+save.dat from %LOCALAPPDATA%\\Jitsu_Squad. Level, health and SP level, scrolls, lives and score of every character. Close the game first.
+= %LOCALAPPDATA%\Jitsu_Squad の save.dat。各キャラクターのレベル、体力レベル、SPレベル、巻物、残機、スコア。先にゲームを終了してください。
+
+savedata.sav from Steam\\userdata\\<account>\\323060\\remote. Supplies, hull and research, and the health, dice and stress of the crew. Close the game first.
+= Steam\userdata\<account>\323060\remote の savedata.sav。物資、船体、研究と、乗組員の体力、ダイス、ストレス。先にゲームを終了してください。
+
 # data/games, indies 21
 
 <name>.bin from Documents\\Endless Space\\Save. The Dust in the treasury. Close the game first.

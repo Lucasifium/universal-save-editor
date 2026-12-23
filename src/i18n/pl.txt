@@ -747,6 +747,149 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# data/games, indies 22
+
+<captain>.json from AppData\\LocalLow\\Failbetter Games\\Sunless Sea\\saves. Echoes, fuel, supplies, crew, hull, terror and the captain's five stats. Close the game first.
+= <captain>.json z AppData\LocalLow\Failbetter Games\Sunless Sea\saves. Echoes, paliwo, zapasy, załoga, kadłub, groza i pięć cech kapitana. Najpierw zamknij grę.
+
+<name>.binary from Documents\\My Games\\Stirring Abyss. Marrow, clues and supplies, and the level, health, sanity and attributes of every diver. Close the game first.
+= <name>.binary z Documents\My Games\Stirring Abyss. Szpik, wskazówki i zapasy oraz poziom, zdrowie, poczytalność i atrybuty każdego nurka. Najpierw zamknij grę.
+
+Battle stamps
+= Znaczki bojowe
+
+CQ_save_0 from %LOCALAPPDATA%\\Doublefine\\CostumeQuest. Candy, experience, battle stamps, costume patterns and costume pieces. Close the game first.
+= CQ_save_0 z %LOCALAPPDATA%\Doublefine\CostumeQuest. Cukierki, doświadczenie, znaczki bojowe, wykroje i części kostiumów. Najpierw zamknij grę.
+
+Campaign-<number>.sav from <game folder>\\Content\\SavedGames. Money, wave, total revenue, kills and deaths. Close the game first.
+= Campaign-<number>.sav z <game folder>\Content\SavedGames. Pieniądze, fala, łączne przychody, zabójstwa i zgony. Najpierw zamknij grę.
+
+Clues
+= Wskazówki
+
+Costume patterns
+= Wykroje kostiumów
+
+Costume upgrades
+= Ulepszenia kostiumów
+
+Data
+= Dane
+
+Dice
+= Kości
+
+Divers
+= Nurkowie
+
+Echoes
+= Echoes
+
+Equipment load
+= Obciążenie ekwipunkiem
+
+Extra ammo
+= Dodatkowa amunicja
+
+Game screen: Echoes, fuel, supplies, crew, hull, terror and the captain's five stats
+= Ekran gry: Echoes, paliwo, zapasy, załoga, kadłub, groza i pięć cech kapitana
+
+Game screen: candy, experience, battle stamps, costume patterns and costume pieces
+= Ekran gry: cukierki, doświadczenie, znaczki bojowe, wykroje i części kostiumów
+
+Game screen: candy, experience, costume patterns, pieces and upgrades
+= Ekran gry: cukierki, doświadczenie oraz wykroje, części i ulepszenia kostiumów
+
+Game screen: data, shards, and the best and last deaths and times of every level
+= Ekran gry: dane, odłamki oraz najlepsze i ostatnie zgony i czasy każdego poziomu
+
+Game screen: gems, kills and equipment load
+= Ekran gry: klejnoty, zabójstwa i obciążenie ekwipunkiem
+
+Game screen: level, health and SP level, scrolls, lives and score of every character
+= Ekran gry: poziom, poziom zdrowia i SP, zwoje, życia i wynik każdej postaci
+
+Game screen: marrow, clues and supplies, and the level, health, sanity and attributes of every diver
+= Ekran gry: szpik, wskazówki i zapasy oraz poziom, zdrowie, poczytalność i atrybuty każdego nurka
+
+Game screen: money, wave, total revenue, kills and deaths
+= Ekran gry: pieniądze, fala, łączne przychody, zabójstwa i zgony
+
+Game screen: points, unlocked levels and the upgrades of all four weapons
+= Ekran gry: punkty, odblokowane poziomy i ulepszenia wszystkich czterech broni
+
+Game screen: supplies, hull and research, and the health, dice and stress of the crew
+= Ekran gry: zapasy, kadłub i badania oraz zdrowie, kości i stres załogi
+
+Game screen: upgrade points, skill points, finished missions, and the weapons and towers you have
+= Ekran gry: punkty ulepszeń, punkty umiejętności, ukończone misje oraz posiadane bronie i wieże
+
+Ghostrunner2.sav from %LOCALAPPDATA%\\Ghostrunner2\\Saved\\SaveGames. Data, shards, and the best and last deaths and times of every level. Close the game first.
+= Ghostrunner2.sav z %LOCALAPPDATA%\Ghostrunner2\Saved\SaveGames. Dane, odłamki oraz najlepsze i ostatnie zgony i czasy każdego poziomu. Najpierw zamknij grę.
+
+Last deaths
+= Ostatnie zgony
+
+Last time
+= Ostatni czas
+
+Marrow
+= Szpik
+
+Maximum dice
+= Maksimum kości
+
+Mirrors
+= Zwierciadła
+
+Pages
+= Stronice
+
+SP level
+= Poziom SP
+
+Save0 from Steam\\steamapps\\common\\Hell is other demons\\Saves. Gems, kills and equipment load. Close the game first.
+= Save0 z Steam\steamapps\common\Hell is other demons\Saves. Klejnoty, zabójstwa i obciążenie ekwipunkiem. Najpierw zamknij grę.
+
+Steam\\steamapps\\common\\Hell is other demons\\Saves
+= Steam\steamapps\common\Hell is other demons\Saves
+
+Stomp kills
+= Zabójstwa przez nadepnięcie
+
+Submarine
+= Okręt podwodny
+
+Terror
+= Groza
+
+Total gems
+= Klejnoty łącznie
+
+Total revenue
+= Łączne przychody
+
+Unlimited ammo
+= Nieograniczona amunicja
+
+Veils
+= Zasłony
+
+auto.sav from %APPDATA%\\Doublefine\\CostumeQuest2. Candy, experience, costume patterns, pieces and upgrades. Close the game first.
+= auto.sav z %APPDATA%\Doublefine\CostumeQuest2. Cukierki, doświadczenie oraz wykroje, części i ulepszenia kostiumów. Najpierw zamknij grę.
+
+main_story from Documents\\X-Morph Defense\\playerinfo. Upgrade points, skill points, finished missions, and the weapons and towers you have. Close the game first.
+= main_story z Documents\X-Morph Defense\playerinfo. Punkty ulepszeń, punkty umiejętności, ukończone misje oraz posiadane bronie i wieże. Najpierw zamknij grę.
+
+playerSave.thkm from AppData\\LocalLow\\VRESKI\\The Hong Kong Massacre. Points, unlocked levels and the upgrades of all four weapons. Close the game first.
+= playerSave.thkm z AppData\LocalLow\VRESKI\The Hong Kong Massacre. Punkty, odblokowane poziomy i ulepszenia wszystkich czterech broni. Najpierw zamknij grę.
+
+save.dat from %LOCALAPPDATA%\\Jitsu_Squad. Level, health and SP level, scrolls, lives and score of every character. Close the game first.
+= save.dat z %LOCALAPPDATA%\Jitsu_Squad. Poziom, poziom zdrowia i SP, zwoje, życia i wynik każdej postaci. Najpierw zamknij grę.
+
+savedata.sav from Steam\\userdata\\<account>\\323060\\remote. Supplies, hull and research, and the health, dice and stress of the crew. Close the game first.
+= savedata.sav z Steam\userdata\<account>\323060\remote. Zapasy, kadłub i badania oraz zdrowie, kości i stres załogi. Najpierw zamknij grę.
+
 # data/games, indies 21
 
 <name>.bin from Documents\\Endless Space\\Save. The Dust in the treasury. Close the game first.

@@ -747,6 +747,149 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# data/games, indies 22
+
+<captain>.json from AppData\\LocalLow\\Failbetter Games\\Sunless Sea\\saves. Echoes, fuel, supplies, crew, hull, terror and the captain's five stats. Close the game first.
+= AppData\LocalLow\Failbetter Games\Sunless Sea\saves의 <captain>.json. 에코, 연료, 보급품, 선원, 선체, 공포, 선장의 다섯 가지 능력치. 먼저 게임을 종료하세요.
+
+<name>.binary from Documents\\My Games\\Stirring Abyss. Marrow, clues and supplies, and the level, health, sanity and attributes of every diver. Close the game first.
+= Documents\My Games\Stirring Abyss의 <name>.binary. 골수, 단서, 보급품과 각 잠수부의 레벨, 체력, 정신력, 능력치. 먼저 게임을 종료하세요.
+
+Battle stamps
+= 전투 스탬프
+
+CQ_save_0 from %LOCALAPPDATA%\\Doublefine\\CostumeQuest. Candy, experience, battle stamps, costume patterns and costume pieces. Close the game first.
+= %LOCALAPPDATA%\Doublefine\CostumeQuest의 CQ_save_0. 사탕, 경험치, 전투 스탬프, 의상 도안과 의상 조각. 먼저 게임을 종료하세요.
+
+Campaign-<number>.sav from <game folder>\\Content\\SavedGames. Money, wave, total revenue, kills and deaths. Close the game first.
+= <game folder>\Content\SavedGames의 Campaign-<number>.sav. 돈, 웨이브, 총수입, 처치 수, 사망 수. 먼저 게임을 종료하세요.
+
+Clues
+= 단서
+
+Costume patterns
+= 의상 도안
+
+Costume upgrades
+= 의상 업그레이드
+
+Data
+= 데이터
+
+Dice
+= 주사위
+
+Divers
+= 잠수부
+
+Echoes
+= 에코
+
+Equipment load
+= 장비 하중
+
+Extra ammo
+= 추가 탄약
+
+Game screen: Echoes, fuel, supplies, crew, hull, terror and the captain's five stats
+= 게임 화면: 에코, 연료, 보급품, 선원, 선체, 공포, 선장의 다섯 가지 능력치
+
+Game screen: candy, experience, battle stamps, costume patterns and costume pieces
+= 게임 화면: 사탕, 경험치, 전투 스탬프, 의상 도안과 의상 조각
+
+Game screen: candy, experience, costume patterns, pieces and upgrades
+= 게임 화면: 사탕, 경험치, 의상 도안, 의상 조각, 의상 업그레이드
+
+Game screen: data, shards, and the best and last deaths and times of every level
+= 게임 화면: 데이터, 파편, 각 레벨의 최고 기록과 최근 사망 수와 시간
+
+Game screen: gems, kills and equipment load
+= 게임 화면: 보석, 처치 수, 장비 하중
+
+Game screen: level, health and SP level, scrolls, lives and score of every character
+= 게임 화면: 각 캐릭터의 레벨, 체력 레벨, SP 레벨, 두루마리, 목숨, 점수
+
+Game screen: marrow, clues and supplies, and the level, health, sanity and attributes of every diver
+= 게임 화면: 골수, 단서, 보급품과 각 잠수부의 레벨, 체력, 정신력, 능력치
+
+Game screen: money, wave, total revenue, kills and deaths
+= 게임 화면: 돈, 웨이브, 총수입, 처치 수, 사망 수
+
+Game screen: points, unlocked levels and the upgrades of all four weapons
+= 게임 화면: 포인트, 해금된 레벨, 네 가지 무기의 업그레이드
+
+Game screen: supplies, hull and research, and the health, dice and stress of the crew
+= 게임 화면: 보급품, 선체, 연구와 승무원의 체력, 주사위, 스트레스
+
+Game screen: upgrade points, skill points, finished missions, and the weapons and towers you have
+= 게임 화면: 업그레이드 포인트, 스킬 포인트, 완료한 임무, 보유한 무기와 타워
+
+Ghostrunner2.sav from %LOCALAPPDATA%\\Ghostrunner2\\Saved\\SaveGames. Data, shards, and the best and last deaths and times of every level. Close the game first.
+= %LOCALAPPDATA%\Ghostrunner2\Saved\SaveGames의 Ghostrunner2.sav. 데이터, 파편, 각 레벨의 최고 기록과 최근 사망 수와 시간. 먼저 게임을 종료하세요.
+
+Last deaths
+= 최근 사망 수
+
+Last time
+= 최근 시간
+
+Marrow
+= 골수
+
+Maximum dice
+= 최대 주사위
+
+Mirrors
+= 거울
+
+Pages
+= 페이지
+
+SP level
+= SP 레벨
+
+Save0 from Steam\\steamapps\\common\\Hell is other demons\\Saves. Gems, kills and equipment load. Close the game first.
+= Steam\steamapps\common\Hell is other demons\Saves의 Save0. 보석, 처치 수, 장비 하중. 먼저 게임을 종료하세요.
+
+Steam\\steamapps\\common\\Hell is other demons\\Saves
+= Steam\steamapps\common\Hell is other demons\Saves
+
+Stomp kills
+= 밟기 처치
+
+Submarine
+= 잠수함
+
+Terror
+= 공포
+
+Total gems
+= 총 보석
+
+Total revenue
+= 총수입
+
+Unlimited ammo
+= 무한 탄약
+
+Veils
+= 베일
+
+auto.sav from %APPDATA%\\Doublefine\\CostumeQuest2. Candy, experience, costume patterns, pieces and upgrades. Close the game first.
+= %APPDATA%\Doublefine\CostumeQuest2의 auto.sav. 사탕, 경험치, 의상 도안, 의상 조각, 의상 업그레이드. 먼저 게임을 종료하세요.
+
+main_story from Documents\\X-Morph Defense\\playerinfo. Upgrade points, skill points, finished missions, and the weapons and towers you have. Close the game first.
+= Documents\X-Morph Defense\playerinfo의 main_story. 업그레이드 포인트, 스킬 포인트, 완료한 임무, 보유한 무기와 타워. 먼저 게임을 종료하세요.
+
+playerSave.thkm from AppData\\LocalLow\\VRESKI\\The Hong Kong Massacre. Points, unlocked levels and the upgrades of all four weapons. Close the game first.
+= AppData\LocalLow\VRESKI\The Hong Kong Massacre의 playerSave.thkm. 포인트, 해금된 레벨, 네 가지 무기의 업그레이드. 먼저 게임을 종료하세요.
+
+save.dat from %LOCALAPPDATA%\\Jitsu_Squad. Level, health and SP level, scrolls, lives and score of every character. Close the game first.
+= %LOCALAPPDATA%\Jitsu_Squad의 save.dat. 각 캐릭터의 레벨, 체력 레벨, SP 레벨, 두루마리, 목숨, 점수. 먼저 게임을 종료하세요.
+
+savedata.sav from Steam\\userdata\\<account>\\323060\\remote. Supplies, hull and research, and the health, dice and stress of the crew. Close the game first.
+= Steam\userdata\<account>\323060\remote의 savedata.sav. 보급품, 선체, 연구와 승무원의 체력, 주사위, 스트레스. 먼저 게임을 종료하세요.
+
 # data/games, indies 21
 
 <name>.bin from Documents\\Endless Space\\Save. The Dust in the treasury. Close the game first.

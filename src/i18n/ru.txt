@@ -747,6 +747,149 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# data/games, indies 22
+
+<captain>.json from AppData\\LocalLow\\Failbetter Games\\Sunless Sea\\saves. Echoes, fuel, supplies, crew, hull, terror and the captain's five stats. Close the game first.
+= <captain>.json из AppData\LocalLow\Failbetter Games\Sunless Sea\saves. Эхо, топливо, припасы, экипаж, корпус, ужас и пять характеристик капитана. Сначала закройте игру.
+
+<name>.binary from Documents\\My Games\\Stirring Abyss. Marrow, clues and supplies, and the level, health, sanity and attributes of every diver. Close the game first.
+= <name>.binary из Documents\My Games\Stirring Abyss. Костный мозг, улики и припасы, а также уровень, здоровье, рассудок и характеристики каждого водолаза. Сначала закройте игру.
+
+Battle stamps
+= Боевые марки
+
+CQ_save_0 from %LOCALAPPDATA%\\Doublefine\\CostumeQuest. Candy, experience, battle stamps, costume patterns and costume pieces. Close the game first.
+= CQ_save_0 из %LOCALAPPDATA%\Doublefine\CostumeQuest. Конфеты, опыт, боевые марки, выкройки и части костюмов. Сначала закройте игру.
+
+Campaign-<number>.sav from <game folder>\\Content\\SavedGames. Money, wave, total revenue, kills and deaths. Close the game first.
+= Campaign-<number>.sav из <game folder>\Content\SavedGames. Деньги, волна, общий доход, убийства и смерти. Сначала закройте игру.
+
+Clues
+= Улики
+
+Costume patterns
+= Выкройки костюмов
+
+Costume upgrades
+= Улучшения костюмов
+
+Data
+= Данные
+
+Dice
+= Кубики
+
+Divers
+= Водолазы
+
+Echoes
+= Эхо
+
+Equipment load
+= Нагрузка снаряжения
+
+Extra ammo
+= Дополнительные патроны
+
+Game screen: Echoes, fuel, supplies, crew, hull, terror and the captain's five stats
+= Экран игры: эхо, топливо, припасы, экипаж, корпус, ужас и пять характеристик капитана
+
+Game screen: candy, experience, battle stamps, costume patterns and costume pieces
+= Экран игры: конфеты, опыт, боевые марки, выкройки и части костюмов
+
+Game screen: candy, experience, costume patterns, pieces and upgrades
+= Экран игры: конфеты, опыт, выкройки, части и улучшения костюмов
+
+Game screen: data, shards, and the best and last deaths and times of every level
+= Экран игры: данные, осколки, а также лучшие и последние смерти и время каждого уровня
+
+Game screen: gems, kills and equipment load
+= Экран игры: самоцветы, убийства и нагрузка снаряжения
+
+Game screen: level, health and SP level, scrolls, lives and score of every character
+= Экран игры: уровень, уровень здоровья и SP, свитки, жизни и счёт каждого персонажа
+
+Game screen: marrow, clues and supplies, and the level, health, sanity and attributes of every diver
+= Экран игры: костный мозг, улики и припасы, а также уровень, здоровье, рассудок и характеристики каждого водолаза
+
+Game screen: money, wave, total revenue, kills and deaths
+= Экран игры: деньги, волна, общий доход, убийства и смерти
+
+Game screen: points, unlocked levels and the upgrades of all four weapons
+= Экран игры: очки, открытые уровни и улучшения всех четырёх видов оружия
+
+Game screen: supplies, hull and research, and the health, dice and stress of the crew
+= Экран игры: припасы, корпус и исследования, а также здоровье, кубики и стресс экипажа
+
+Game screen: upgrade points, skill points, finished missions, and the weapons and towers you have
+= Экран игры: очки улучшений, очки навыков, завершённые задания, а также ваше оружие и башни
+
+Ghostrunner2.sav from %LOCALAPPDATA%\\Ghostrunner2\\Saved\\SaveGames. Data, shards, and the best and last deaths and times of every level. Close the game first.
+= Ghostrunner2.sav из %LOCALAPPDATA%\Ghostrunner2\Saved\SaveGames. Данные, осколки, а также лучшие и последние смерти и время каждого уровня. Сначала закройте игру.
+
+Last deaths
+= Последние смерти
+
+Last time
+= Последнее время
+
+Marrow
+= Костный мозг
+
+Maximum dice
+= Максимум кубиков
+
+Mirrors
+= Зеркала
+
+Pages
+= Страницы
+
+SP level
+= Уровень SP
+
+Save0 from Steam\\steamapps\\common\\Hell is other demons\\Saves. Gems, kills and equipment load. Close the game first.
+= Save0 из Steam\steamapps\common\Hell is other demons\Saves. Самоцветы, убийства и нагрузка снаряжения. Сначала закройте игру.
+
+Steam\\steamapps\\common\\Hell is other demons\\Saves
+= Steam\steamapps\common\Hell is other demons\Saves
+
+Stomp kills
+= Убийства прыжком сверху
+
+Submarine
+= Подлодка
+
+Terror
+= Ужас
+
+Total gems
+= Всего самоцветов
+
+Total revenue
+= Общий доход
+
+Unlimited ammo
+= Бесконечные патроны
+
+Veils
+= Вуали
+
+auto.sav from %APPDATA%\\Doublefine\\CostumeQuest2. Candy, experience, costume patterns, pieces and upgrades. Close the game first.
+= auto.sav из %APPDATA%\Doublefine\CostumeQuest2. Конфеты, опыт, выкройки, части и улучшения костюмов. Сначала закройте игру.
+
+main_story from Documents\\X-Morph Defense\\playerinfo. Upgrade points, skill points, finished missions, and the weapons and towers you have. Close the game first.
+= main_story из Documents\X-Morph Defense\playerinfo. Очки улучшений, очки навыков, завершённые задания, а также ваше оружие и башни. Сначала закройте игру.
+
+playerSave.thkm from AppData\\LocalLow\\VRESKI\\The Hong Kong Massacre. Points, unlocked levels and the upgrades of all four weapons. Close the game first.
+= playerSave.thkm из AppData\LocalLow\VRESKI\The Hong Kong Massacre. Очки, открытые уровни и улучшения всех четырёх видов оружия. Сначала закройте игру.
+
+save.dat from %LOCALAPPDATA%\\Jitsu_Squad. Level, health and SP level, scrolls, lives and score of every character. Close the game first.
+= save.dat из %LOCALAPPDATA%\Jitsu_Squad. Уровень, уровень здоровья и SP, свитки, жизни и счёт каждого персонажа. Сначала закройте игру.
+
+savedata.sav from Steam\\userdata\\<account>\\323060\\remote. Supplies, hull and research, and the health, dice and stress of the crew. Close the game first.
+= savedata.sav из Steam\userdata\<account>\323060\remote. Припасы, корпус и исследования, а также здоровье, кубики и стресс экипажа. Сначала закройте игру.
+
 # data/games, indies 21
 
 <name>.bin from Documents\\Endless Space\\Save. The Dust in the treasury. Close the game first.

@@ -538,6 +538,10 @@ impl V<'_> {
         if name.starts_with("System.Collections.Generic.List`1") {
             if let (Some(Val::Ref(items) | Val::Back(items, _)), Some(Val::Prim(size, _))) = (Self::member(members, "_items"), Self::member(members, "_size")) {
                 let size = size.as_u64().unwrap_or(0) as usize;
+                if let Some(Obj::Bytes(_)) = self.objects.get(items) {
+                    // Without the bytes the count is no use, and a wrong one would break the save.
+                    return Value::String(format!("<{size} bytes>"));
+                }
                 if let Some(Obj::Array(elems)) = self.objects.get(items).cloned() {
                     return Value::Array(
                         elems.iter().take(size).enumerate().map(|(i, v)| self.val(v, &format!("{ptr}/{i}"), depth + 1)).collect(),
@@ -940,6 +944,20 @@ mod tests {
         assert_eq!(out.len(), d.len() - 1);
         assert_eq!(parse(&out).unwrap().view["few"], serde_json::json!([200, 200, 200, 7]));
         assert!(parse(&d[..d.len() / 2]).is_err());
+    }
+
+    #[test]
+    fn a_growing_list_of_many_bytes_hides_its_count() {
+        let name = "System.Collections.Generic.List`1[[System.Byte]]";
+        let mut list = [&[4][..], &2i32.to_le_bytes(), &lps_bytes(name), &3i32.to_le_bytes()].concat();
+        ["_items", "_size", "_version"].iter().for_each(|m| list.extend(lps_bytes(m)));
+        list.extend([7, 0, 0, 2, 8, 8]);
+        list.extend(back(3));
+        list.extend([140_000i32.to_le_bytes(), 9i32.to_le_bytes()].concat());
+        let bytes = [&[15][..], &3i32.to_le_bytes(), &(2 * BLOB as i32).to_le_bytes(), &[2], &vec![1; 2 * BLOB]].concat();
+        let doc = parse(&save(&["fog"], &[list, bytes].concat())).unwrap();
+        assert_eq!(doc.view["fog"], "<140000 bytes>");
+        assert!(doc.editable.is_empty(), "{:?}", doc.editable.keys());
     }
 
     #[test]

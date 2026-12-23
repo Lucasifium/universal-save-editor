@@ -1,0 +1,19 @@
+name = "Hell is Other Demons"
+tab = "Progress"
+accent = [190, 40, 80]
+kind = "JSON"
+markers = ["/Gems", "/AccumulatedGems", "/EquippedUltimate"]
+subtitle = '''Save0 from Steam\steamapps\common\Hell is other demons\Saves. Gems, kills and equipment load. Close the game first.'''
+tiles = [
+    ["Gems", "/Gems"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Gems", "/Gems"],
+    ["Total gems", "/AccumulatedGems"],
+    ["Kills", "/AccumulatedKills"],
+    ["Stomp kills", "/AccumulatedKillsStomp"],
+    ["Equipment load", "/EquipmentLoad"],
+]

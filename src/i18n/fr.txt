@@ -747,6 +747,149 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+# data/games, indies 22
+
+<captain>.json from AppData\\LocalLow\\Failbetter Games\\Sunless Sea\\saves. Echoes, fuel, supplies, crew, hull, terror and the captain's five stats. Close the game first.
+= <captain>.json dans AppData\LocalLow\Failbetter Games\Sunless Sea\saves. Les Echoes, le carburant, les provisions, l'équipage, la coque, la terreur et les cinq attributs du capitaine. Fermez d'abord le jeu.
+
+<name>.binary from Documents\\My Games\\Stirring Abyss. Marrow, clues and supplies, and the level, health, sanity and attributes of every diver. Close the game first.
+= <name>.binary dans Documents\My Games\Stirring Abyss. La moelle, les indices et les provisions, ainsi que le niveau, la santé, la raison et les attributs de chaque plongeur. Fermez d'abord le jeu.
+
+Battle stamps
+= Timbres de combat
+
+CQ_save_0 from %LOCALAPPDATA%\\Doublefine\\CostumeQuest. Candy, experience, battle stamps, costume patterns and costume pieces. Close the game first.
+= CQ_save_0 dans %LOCALAPPDATA%\Doublefine\CostumeQuest. Les bonbons, l'expérience, les timbres de combat, les patrons et les pièces de costume. Fermez d'abord le jeu.
+
+Campaign-<number>.sav from <game folder>\\Content\\SavedGames. Money, wave, total revenue, kills and deaths. Close the game first.
+= Campaign-<number>.sav dans <game folder>\Content\SavedGames. L'argent, la vague, les revenus totaux, les éliminations et les morts. Fermez d'abord le jeu.
+
+Clues
+= Indices
+
+Costume patterns
+= Patrons de costume
+
+Costume upgrades
+= Améliorations de costume
+
+Data
+= Données
+
+Dice
+= Dés
+
+Divers
+= Plongeurs
+
+Echoes
+= Echoes
+
+Equipment load
+= Charge d'équipement
+
+Extra ammo
+= Munitions supplémentaires
+
+Game screen: Echoes, fuel, supplies, crew, hull, terror and the captain's five stats
+= Écran de jeu : les Echoes, le carburant, les provisions, l'équipage, la coque, la terreur et les cinq attributs du capitaine
+
+Game screen: candy, experience, battle stamps, costume patterns and costume pieces
+= Écran de jeu : les bonbons, l'expérience, les timbres de combat, les patrons et les pièces de costume
+
+Game screen: candy, experience, costume patterns, pieces and upgrades
+= Écran de jeu : les bonbons, l'expérience, ainsi que les patrons, pièces et améliorations de costume
+
+Game screen: data, shards, and the best and last deaths and times of every level
+= Écran de jeu : les données, les éclats, ainsi que les meilleurs et derniers temps et morts de chaque niveau
+
+Game screen: gems, kills and equipment load
+= Écran de jeu : les gemmes, les éliminations et la charge d'équipement
+
+Game screen: level, health and SP level, scrolls, lives and score of every character
+= Écran de jeu : le niveau, le niveau de santé et de SP, les parchemins, les vies et le score de chaque personnage
+
+Game screen: marrow, clues and supplies, and the level, health, sanity and attributes of every diver
+= Écran de jeu : la moelle, les indices et les provisions, ainsi que le niveau, la santé, la raison et les attributs de chaque plongeur
+
+Game screen: money, wave, total revenue, kills and deaths
+= Écran de jeu : l'argent, la vague, les revenus totaux, les éliminations et les morts
+
+Game screen: points, unlocked levels and the upgrades of all four weapons
+= Écran de jeu : les points, les niveaux débloqués et les améliorations des quatre armes
+
+Game screen: supplies, hull and research, and the health, dice and stress of the crew
+= Écran de jeu : les provisions, la coque et la recherche, ainsi que la santé, les dés et le stress de l'équipage
+
+Game screen: upgrade points, skill points, finished missions, and the weapons and towers you have
+= Écran de jeu : les points d'amélioration, les points de compétence, les missions terminées, ainsi que vos armes et vos tours
+
+Ghostrunner2.sav from %LOCALAPPDATA%\\Ghostrunner2\\Saved\\SaveGames. Data, shards, and the best and last deaths and times of every level. Close the game first.
+= Ghostrunner2.sav dans %LOCALAPPDATA%\Ghostrunner2\Saved\SaveGames. Les données, les éclats, ainsi que les meilleurs et derniers temps et morts de chaque niveau. Fermez d'abord le jeu.
+
+Last deaths
+= Dernières morts
+
+Last time
+= Dernier temps
+
+Marrow
+= Moelle
+
+Maximum dice
+= Dés maximum
+
+Mirrors
+= Miroirs
+
+Pages
+= Pages
+
+SP level
+= Niveau de SP
+
+Save0 from Steam\\steamapps\\common\\Hell is other demons\\Saves. Gems, kills and equipment load. Close the game first.
+= Save0 dans Steam\steamapps\common\Hell is other demons\Saves. Les gemmes, les éliminations et la charge d'équipement. Fermez d'abord le jeu.
+
+Steam\\steamapps\\common\\Hell is other demons\\Saves
+= Steam\steamapps\common\Hell is other demons\Saves
+
+Stomp kills
+= Éliminations par écrasement
+
+Submarine
+= Sous-marin
+
+Terror
+= Terreur
+
+Total gems
+= Total des gemmes
+
+Total revenue
+= Revenus totaux
+
+Unlimited ammo
+= Munitions illimitées
+
+Veils
+= Voiles
+
+auto.sav from %APPDATA%\\Doublefine\\CostumeQuest2. Candy, experience, costume patterns, pieces and upgrades. Close the game first.
+= auto.sav dans %APPDATA%\Doublefine\CostumeQuest2. Les bonbons, l'expérience, ainsi que les patrons, pièces et améliorations de costume. Fermez d'abord le jeu.
+
+main_story from Documents\\X-Morph Defense\\playerinfo. Upgrade points, skill points, finished missions, and the weapons and towers you have. Close the game first.
+= main_story dans Documents\X-Morph Defense\playerinfo. Les points d'amélioration, les points de compétence, les missions terminées, ainsi que vos armes et vos tours. Fermez d'abord le jeu.
+
+playerSave.thkm from AppData\\LocalLow\\VRESKI\\The Hong Kong Massacre. Points, unlocked levels and the upgrades of all four weapons. Close the game first.
+= playerSave.thkm dans AppData\LocalLow\VRESKI\The Hong Kong Massacre. Les points, les niveaux débloqués et les améliorations des quatre armes. Fermez d'abord le jeu.
+
+save.dat from %LOCALAPPDATA%\\Jitsu_Squad. Level, health and SP level, scrolls, lives and score of every character. Close the game first.
+= save.dat dans %LOCALAPPDATA%\Jitsu_Squad. Le niveau, le niveau de santé et de SP, les parchemins, les vies et le score de chaque personnage. Fermez d'abord le jeu.
+
+savedata.sav from Steam\\userdata\\<account>\\323060\\remote. Supplies, hull and research, and the health, dice and stress of the crew. Close the game first.
+= savedata.sav dans Steam\userdata\<account>\323060\remote. Les provisions, la coque et la recherche, ainsi que la santé, les dés et le stress de l'équipage. Fermez d'abord le jeu.
+
 # data/games, indies 21
 
 <name>.bin from Documents\\Endless Space\\Save. The Dust in the treasury. Close the game first.
