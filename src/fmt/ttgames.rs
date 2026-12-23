@@ -4,8 +4,12 @@
 //! opens and closes the file. The key is the one published by the game's save decryptor
 //! (RealDarkCraft, 2026).
 //!
-//! Studs are kept in several places (`StudsCollected` and two `Saved_Total` fields); the
-//! game screen writes them all together.
+//! Every part of the save is an object of its own after the main properties (`gvas.rs` lists them
+//! under `SaveObjects`). `DinnerCurrency_Studs` and `DinnerCurrency_WayneTechChips` each hold their
+//! `Saved_Total`; the slot's metadata repeats the studs for the load menu.
+
+pub const STUDS: &str = "/SaveObjects/DinnerCurrency_Studs/Saved_Total";
+pub const CHIPS: &str = "/SaveObjects/DinnerCurrency_WayneTechChips/Saved_Total";
 
 const KEY: [u8; 32] = [
     0x21, 0x38, 0x11, 0x60, 0x17, 0x47, 0x2f, 0x53, 0x5d, 0x37, 0x24, 0x0e, 0x0e, 0x0f, 0x60, 0x43, 0x2f, 0x0e, 0x3f, 0x0a, 0x27, 0x55, 0x4b, 0x0b, 0x4f, 0x59, 0x25, 0x38, 0x0b, 0x3a, 0x44,
@@ -41,44 +45,27 @@ pub fn open(d: &[u8]) -> Option<Vec<u8>> {
     Some(rc4(d))
 }
 
-/// Every pointer to a property whose name (without the ` (n)` suffix the tree adds to repeats)
-/// is `name`.
-pub fn find_all(root: &serde_json::Value, name: &str) -> Vec<String> {
-    fn walk(v: &serde_json::Value, path: &str, name: &str, out: &mut Vec<String>) {
+/// The first number called `name` in the slot's metadata.
+pub fn metadata(root: &serde_json::Value, name: &str) -> Option<String> {
+    fn walk(v: &serde_json::Value, path: &str, name: &str) -> Option<String> {
+        let step = |k: &str, c: &serde_json::Value| {
+            let p = format!("{path}/{}", crate::tree::esc(k));
+            if k == name && c.is_number() { Some(p) } else { walk(c, &p, name) }
+        };
         match v {
-            serde_json::Value::Object(m) => {
-                for (k, c) in m {
-                    let p = format!("{path}/{}", crate::tree::esc(k));
-                    let bare = k.rsplit_once(" (").filter(|(_, n)| n.ends_with(')')).map_or(k.as_str(), |(a, _)| a);
-                    if bare == name && !c.is_object() && !c.is_array() {
-                        out.push(p.clone());
-                    }
-                    walk(c, &p, name, out);
-                }
-            }
-            serde_json::Value::Array(a) => {
-                for (i, c) in a.iter().enumerate() {
-                    walk(c, &format!("{path}/{i}"), name, out);
-                }
-            }
-            _ => {}
+            serde_json::Value::Object(m) => m.iter().find_map(|(k, c)| step(k, c)),
+            serde_json::Value::Array(a) => a.iter().enumerate().find_map(|(i, c)| step(&i.to_string(), c)),
+            _ => None,
         }
     }
-    let mut out = vec![];
-    walk(root, "", name, &mut out);
-    out
+    const AT: &str = "/SaveObjects/TtSaveSingleSlotMetadata";
+    walk(root.pointer(AT)?, AT, name)
 }
 
-/// A GVAS save that keeps the studs wallet is this game's.
+/// A save slot of this game: the one with the studs wallet, which holds no number before the first
+/// stud is collected.
 pub fn is_lego(root: &serde_json::Value) -> bool {
-    match root {
-        serde_json::Value::Object(m) => m.iter().any(|(k, v)| {
-            let studs = k.strip_prefix("StudsCollected").is_some_and(|rest| rest.is_empty() || rest.starts_with(" (") && rest.ends_with(')'));
-            studs && !v.is_object() && !v.is_array() || is_lego(v)
-        }),
-        serde_json::Value::Array(a) => a.iter().any(is_lego),
-        _ => false,
-    }
+    root.pointer("/SaveObjects/DinnerCurrency_Studs").is_some()
 }
 
 pub fn close(data: &[u8]) -> Vec<u8> {
