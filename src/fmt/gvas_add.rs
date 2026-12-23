@@ -276,6 +276,13 @@ const NAME_RULES: &[NameRule] = &[
         ],
     },
     NameRule {
+        class: "MetaGameProfile",
+        lists: &[
+            ("/CompletedLevels", tx("Missions"), super::gvas_items::READY_OR_NOT_MISSIONS),
+            ("/ProgressionTags", tx("Grades"), super::gvas_items::READY_OR_NOT_GRADES),
+        ],
+    },
+    NameRule {
         class: "GhostrunnerSaveGameBase",
         lists: &[
             ("/Swords/UnlockedList", tx("Swords"), super::gvas_items::GHOSTRUNNER_SWORDS),
@@ -326,7 +333,8 @@ impl NameAdder {
         let (mut out, mut places, mut known) = (Map::new(), vec![], false);
         for &(ptr, group, things) in rule.lists {
             let (Some(have), Some(spot)) = (view.pointer(ptr).and_then(Value::as_array), spot(ptr)) else { continue };
-            let has = |id: &str| have.contains(&entry(id));
+            // The engine compares names without regard to capitals, and saves mix both.
+            let has = |id: &str| have.iter().any(|v| v.as_str().map_or_else(|| *v == entry(id), |s| s.eq_ignore_ascii_case(id)));
             adder.lists.push((ptr, spot));
             known |= things.iter().any(|t| has(t.0));
             let mut m = Map::new();

@@ -18,10 +18,15 @@ mod unlocks;
 mod vampire;
 mod isaac;
 mod ftl;
+mod medieval_dynasty;
 mod space;
 mod worldbox;
+mod ready_or_not;
+mod wreckfest;
+mod wwz;
 mod spire;
 mod spire2;
+mod tarkov;
 mod gungeon;
 mod hades;
 mod team_cherry;
@@ -518,7 +523,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Sekiro character" => Game::Sekiro,
         "Terraria player" => Game::Terraria,
         "Terraria world" => Game::TerrariaWorld,
-        k if k.starts_with("Pok\u{00E9}mon") && ![crate::fmt::classics::PTCG, crate::fmt::pokemon_gc::COLOSSEUM, crate::fmt::pokemon_gc::XD].contains(&k) => Game::Pokemon,
+        k if k.starts_with("Pok\u{00E9}mon") && ![crate::fmt::classics::PTCG, crate::fmt::classics::more::SNAP, crate::fmt::pokemon_gc::COLOSSEUM, crate::fmt::pokemon_gc::XD].contains(&k) => Game::Pokemon,
         crate::fmt::essentials::KIND if crate::fmt::essentials::is_infinite_fusion(root) => Game::InfiniteFusion,
         crate::fmt::essentials::KIND | crate::fmt::essentials_classic::KIND => Game::Essentials,
         "Fallout 1 save" | "Fallout 2 save" => Game::Fallout12,
@@ -2271,6 +2276,7 @@ mod tests {
         assert_eq!(detect("Elden Ring character", &json!({})), Some(Game::EldenRing));
         assert_eq!(detect("Pok\u{00E9}mon Crystal", &json!({})), Some(Game::Pokemon));
         assert_ne!(detect(crate::fmt::classics::PTCG, &json!({"Medals": {}})), Some(Game::Pokemon));
+        assert_ne!(detect(crate::fmt::classics::more::SNAP, &json!({"Progress": {}})), Some(Game::Pokemon));
         assert_ne!(detect(crate::fmt::pokemon_gc::XD, &json!({"Trainer": {"Pok\u{00E9} Coupons": 0}})), Some(Game::Pokemon));
         assert_eq!(detect("Lua table", &json!({"GAME": {"dollars": 4}, "cardAreas": {}})), Some(Game::Balatro));
         assert_eq!(detect("Lua table", &json!({"unlocked": {"j_joker": true}, "discovered": {}, "alerted": {}})), Some(Game::BalatroMeta));
@@ -2351,7 +2357,6 @@ mod tests {
 
     #[test]
     fn quick_actions_register_and_report_clicks() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let ctx = egui::Context::default();
         crate::theme::install_fonts(&ctx);
@@ -2470,7 +2475,6 @@ mod tests {
 
     #[test]
     fn friendly_words() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         assert_eq!(words("MetaCardPointsCommon"), "Meta card points common");
         assert_eq!(words("current_health"), "Current health");
@@ -2581,7 +2585,6 @@ pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash +
 mod hero_subtitle_tests {
     #[test]
     fn hours_played_leaves_when_a_tile_shows_play_time() {
-        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         crate::i18n::set(Some("en"));
         let dot = "  \u{00B7}  ";
         assert_eq!(super::without_hours_played(&format!("Classic character{dot}5.9 hours played")), "Classic character");

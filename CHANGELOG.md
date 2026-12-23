@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- The program is about a quarter smaller on disk, and files it has no screen for open faster.
+- Star Wars: Knights of the Old Republic I and II: feats and Force powers for every party member, and items by name.
+- World War Z: max every class and weapon, set prestige, and unlock outfits, charms and rewards.
+- Wreckfest: open cars5.ccrs to paint each car, or all of them at once.
+- Medieval Dynasty: item names for the bag and village storage, your villagers' mood, affection and skills, every recipe in one click, and the world rules. Saves of the co-op versions open too.
+- Single Player Tarkov: hideout stations, and a button to max every skill.
+- Ready or Not: a screen for your profile, to add completed missions and grades and open their rewards.
+- Gas Station Simulator: fuel, garage and warehouse levels, what you carry, and decorations. Saves where the station has no money open their screen again.
 - FlatOut 2: new screen for money.
 - Need for Speed: Underground: new screen for money.
 - The Godfather: The Game: new screen for money.
@@ -489,6 +497,17 @@
 - Mars: War Logs: new screen for serum, experience, ammunition, potions and crafting parts.
 - Bound by Flame: new screen for gold, experience, potions, ammunition and crafting parts.
 - The Technomancer: new screen for serum, experience of the hero and the companions, potions and crafting parts.
+- Final Fantasy (NES), Phantasy Star, Super Mario Kart, Super Punch-Out!!, Yoshi's Story, Pokémon Snap and Sonic Rush: new screens for emulator saves.
+- Sonic Adventure 2: the main save now opens too, with lives, rings, story progress, upgrades and the rank, score, time and rings of every mission. Chao can also change type, looks, animal parts, medals and lessons. The GameCube version's saves work as well.
+- Solatorobo: Red the Hunter and Muramasa: The Demon Blade: new screens for emulator saves.
+- Shining Force III, Shining the Holy Ark, ActRaiser and Golden Axe Warrior: new screens for emulator saves.
+- Sega Saturn saves on a backup RAM cartridge (`.bcr`) open as well as the console's own memory.
+- Castlevania and Quest 64 (Nintendo 64), Sonic 3 & Knuckles, Soleil (Crusader of Centy) and Tales of Phantasia (PlayStation): new screens for emulator saves.
+- Nintendo 64 Controller Pak saves from a DexDrive (`.n64`) open too.
+- Pokémon Mystery Dungeon: Red and Blue Rescue Team, Explorers of Time, Darkness and Sky: new screens for emulator saves, with money, every Pokémon that joined, their moves, the bag and the storage.
+- PlayStation memory cards from a DexDrive (`.gme`) that were cut after the last save open too.
+- 3D Dot Game Heroes: new screen for PlayStation 3 saves, with gold, life, magic, potions, tools, every sword and the bestiary.
+- Theatrhythm Final Fantasy: Curtain Call: new screen for 3DS saves, with Rhythmia, every character, items, scrolls and CollectaCards.
 
 ## 0.9.16
 

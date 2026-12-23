@@ -29,7 +29,7 @@ struct Item {
 }
 
 fn items() -> Vec<Item> {
-    include_str!("data/dbz_zitems.tsv")
+    crate::packed_text!("fmt/data/dbz_zitems.tsv")
         .lines()
         .filter(|l| !l.starts_with('#') && !l.is_empty())
         .filter_map(|l| {

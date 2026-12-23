@@ -1,0 +1,11 @@
+name = "Medieval Dynasty (co-op versions)"
+tab = "Village"
+accent = [170, 130, 70]
+kind = "Unreal Engine save (SAVE_Game_C)"
+markers = ["/Multi_PlayersData/0"]
+subtitle = '''A save from %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers and the world rules. Coins are in the bag. Close the game first.'''
+tiles = [["Reputation", "/DynastyReputation"]]
+
+[[sections]]
+title = "Village"
+rows = [["Dynasty reputation", "/DynastyReputation"]]

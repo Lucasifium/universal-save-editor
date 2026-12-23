@@ -156,7 +156,7 @@ fn get<'p>(p: &'p [Prop], name: &str) -> Option<&'p Prop> {
 pub fn looks(d: &[u8]) -> bool {
     d.len() > 4096
         && u32_at(d, 8).is_some_and(|h| u32_at(d, h as usize) == Some(0x9E2A_83C1))
-        && d.windows(18).any(|w| w == b"BioSquadSaveObject")
+        && crate::fmt::find_bytes(d, b"BioSquadSaveObject").is_some()
 }
 
 fn squad_name(tag: &str) -> String {

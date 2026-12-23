@@ -113,7 +113,7 @@ pub(super) const WRECKFEST: Spec = Spec {
     accent: (230, 120, 40),
     kind: Some(crate::fmt::wreckfest::KIND),
     markers: &[],
-    subtitle: "career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder: credits, experience and tournament fame. The cars file opens as hex.",
+    subtitle: "career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder: credits, experience and tournament fame. Open cars5.ccrs beside it to paint your cars.",
     tiles: &[("Credits", "/Driver/Credits"), ("Experience", "/Driver/Experience"), ("Fame", "/Driver/Fame")],
     sections: &[Section { title: "Driver", rows: &[("Credits", "/Driver/Credits"), ("Experience", "/Driver/Experience"), ("Fame", "/Driver/Fame")] }],
     lists: &[],
@@ -870,13 +870,55 @@ pub(super) const FS15: Spec = Spec {
 };
 // ------------------------------------------------------------------ Gas Station Simulator
 
+/// Names for the item classes of Gas Station Simulator.
+const GAS_ITEMS: &[(&str, &str)] = &[
+    ("Decoration_Amplifier", "Amplifier"), ("Decoration_AntlersLight", "Antlers light"), ("Decoration_Antlers", "Antlers"),
+    ("Decoration_Bear", "Bear"), ("Decoration_BeerSign", "Beer sign"), ("Decoration_BlueBarrel", "Blue barrel"),
+    ("Decoration_BlueRocket", "Blue rocket"), ("Decoration_BuffaloHorns", "Buffalo horns"), ("Decoration_Clock", "Clock"),
+    ("Decoration_CoatRack", "Coat rack"), ("Decoration_Coffin", "Coffin"), ("Decoration_CowSkull", "Cow skull"), ("Decoration_Coyote", "Coyote"),
+    ("Decoration_Deer", "Deer"), ("Decoration_Drums_01", "Drums 1"), ("Decoration_Drums_02", "Drums 2"), ("Decoration_Drums_03", "Drums 3"),
+    ("Decoration_Drums_04", "Drums 4"), ("Decoration_Drums_05", "Drums 5"), ("Decoration_DustBowlPainting", "Dust Bowl painting"),
+    ("Decoration_Fish", "Fish"), ("Decoration_GoldWheelRim", "Gold wheel rim"), ("Decoration_Lamp1_Gold", "Gold lamp 1"),
+    ("Decoration_Lamp1_Silver", "Silver lamp 1"), ("Decoration_Lamp2_Gold", "Gold lamp 2"), ("Decoration_Lamp2_Silver", "Silver lamp 2"),
+    ("Decoration_Lamp3_Gold", "Gold lamp 3"), ("Decoration_Lamp3_Silver", "Silver lamp 3"), ("Decoration_Owl", "Owl"),
+    ("Decoration_Painting1", "Painting 1"), ("Decoration_Painting2", "Painting 2"), ("Decoration_Painting3", "Painting 3"),
+    ("Decoration_Painting4", "Painting 4"), ("Decoration_Painting5", "Painting 5"), ("Decoration_Photo1", "Photo 1"),
+    ("Decoration_Photo2", "Photo 2"), ("Decoration_Photo3", "Photo 3"), ("Decoration_Photo4", "Photo 4"), ("Decoration_Piano", "Piano"),
+    ("Decoration_Plant_01", "Plant 1"), ("Decoration_Plant_02", "Plant 2"), ("Decoration_Plant_03", "Plant 3"), ("Decoration_Plant_04", "Plant 4"),
+    ("Decoration_Plant_05", "Plant 5"), ("Decoration_RedBarrel", "Red barrel"), ("Decoration_RedRocket", "Red rocket"), ("Decoration_UFO", "UFO"),
+    ("Decoration_WagonWheel", "Wagon wheel"), ("Decoration_WallLamp1_Gold", "Gold wall lamp 1"),
+    ("Decoration_WallLamp1_Silver", "Silver wall lamp 1"), ("Decoration_WallLamp2_Gold", "Gold wall lamp 2"),
+    ("Decoration_WallLamp2_Silver", "Silver wall lamp 2"), ("Decoration_WallLantern", "Wall lantern"), ("Acumulator_Fix_BP", "Car battery"),
+    ("BigTrashBag_BP", "Big trash bag"), ("Broom_BP", "Broom"), ("Coolant_Fix_BP", "Coolant"), ("JerryCan_BP", "Jerry can"),
+    ("KeyToMagazineDoor", "Warehouse key"), ("Oil_Check_Fix_BP", "Engine oil"), ("PaintBrush_BP", "Paint brush"), ("Sparkplug_Fix_BP", "Spark plug"),
+    ("Wheel_Fix_BP", "Wheel"), ("MirroFix", "Car mirror"), ("Alcohol_1", "Alcohol 1"), ("Alcohol_2", "Alcohol 2"), ("Alcohol_3", "Alcohol 3"),
+    ("Alcohol_4", "Alcohol 4"), ("Alcohol_5", "Alcohol 5"), ("Alcohol_6", "Alcohol 6"), ("Cap_1", "Cap 1"), ("Cap_2", "Cap 2"), ("Cap_3", "Cap 3"),
+    ("Cap_4", "Cap 4"), ("Cap_5", "Cap 5"), ("Cap_6", "Cap 6"), ("Cap_7", "Cap 7"), ("Cap_8", "Cap 8"), ("Cap_9", "Cap 9"), ("Cap_10", "Cap 10"),
+    ("CarCare_1", "Car care product 1"), ("CarCare_2", "Car care product 2"), ("CarCare_3", "Car care product 3"),
+    ("CarCare_4", "Car care product 4"), ("CarCare_5", "Car care product 5"), ("CarCare_6", "Car care product 6"), ("Ciggarets_1", "Cigarettes 1"),
+    ("Ciggarets_2", "Cigarettes 2"), ("Ciggarets_3", "Cigarettes 3"), ("Ciggarets_4", "Cigarettes 4"), ("Ciggarets_5", "Cigarettes 5"),
+    ("Ciggarets_6", "Cigarettes 6"), ("Food_1", "Snack 1"), ("Food_2", "Snack 2"), ("Food_3", "Snack 3"), ("Food_4", "Snack 4"),
+    ("Food_5", "Snack 5"), ("Food_6", "Snack 6"), ("Glasses_1", "Sunglasses 1"), ("Glasses_2", "Sunglasses 2"), ("Glasses_3", "Sunglasses 3"),
+    ("Glasses_4", "Sunglasses 4"), ("Glasses_5", "Sunglasses 5"), ("Glasses_6", "Sunglasses 6"), ("IceCream_1", "Ice cream 1"),
+    ("IceCream_2", "Ice cream 2"), ("IceCream_3", "Ice cream 3"), ("IceCream_4", "Ice cream 4"), ("IceCream_5", "Ice cream 5"),
+    ("IceCream_6", "Ice cream 6"), ("NewsPaper_1", "Newspaper 1"), ("NewsPaper_2", "Newspaper 2"), ("NewsPaper_3", "Newspaper 3"),
+    ("NewsPaper_4", "Newspaper 4"), ("NewsPaper_5", "Newspaper 5"), ("NewsPaper_6", "Newspaper 6"), ("Newspaper_1", "Newspaper 1"),
+    ("Newspaper_2", "Newspaper 2"), ("Newspaper_3", "Newspaper 3"), ("Newspaper_4", "Newspaper 4"), ("Newspaper_5", "Newspaper 5"),
+    ("Newspaper_6", "Newspaper 6"), ("Pastries_1", "Pastries 1"), ("Pastries_2", "Pastries 2"), ("Pastries_3", "Pastries 3"),
+    ("Pastries_4", "Pastries 4"), ("Pastries_5", "Pastries 5"), ("Pastries_6", "Pastries 6"), ("SoftDrink_1", "Soft drink 1"),
+    ("SoftDrink_2", "Soft drink 2"), ("SoftDrink_3", "Soft drink 3"), ("SoftDrink_4", "Soft drink 4"), ("SoftDrink_5", "Soft drink 5"),
+    ("SoftDrink_6", "Soft drink 6"), ("SoftToy_1", "Soft toy 1"), ("SoftToy_2", "Soft toy 2"), ("SoftToy_3", "Soft toy 3"),
+    ("SoftToy_4", "Soft toy 4"), ("SoftToy_5", "Soft toy 5"), ("SoftToy_6", "Soft toy 6"), ("Toy_1", "Toy 1"), ("Toy_2", "Toy 2"), ("Toy_3", "Toy 3"),
+    ("Toy_4", "Toy 4"), ("Toy_5", "Toy 5"), ("Toy_6", "Toy 6"), ("Toy_7", "Toy 7"), ("Toy_8", "Toy 8"), ("Mask_Fix", "Mask"),
+];
+
 pub(super) const GAS_STATION_SIM: Spec = Spec {
     name: "Gas Station Simulator",
     tab: "Station",
     accent: (230, 160, 40),
     kind: Some("Unreal Engine save (GSSSaveGame)"),
-    markers: &["/PlayerSave/TotalMoney", "/GameStateSave/CashMoney"],
-    subtitle: "GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity and the station's level. Close the game first.",
+    markers: &["/PlayerSave/TotalMoney", "/GameStateSave/PopularityLevel"],
+    subtitle: "GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity, fuel, stock, decorations and the station's level. Close the game first.",
     tiles: &[("Player's money", "/PlayerSave/TotalMoney"), ("Station's money", "/GameStateSave/CashMoney"), ("Popularity level", "/GameStateSave/PopularityLevel")],
     sections: &[
         Section {
@@ -886,15 +928,19 @@ pub(super) const GAS_STATION_SIM: Spec = Spec {
                 ("Station's money", "/GameStateSave/CashMoney"),
                 ("Fuel sales income", "/GameStateSave/FuelEarnedMoney"),
                 ("Fuel purchases", "/GameStateSave/FuelSpendMoney"),
+                ("Garage income", "/GameStateSave/GarageMoney"),
             ],
         },
         Section {
             title: "Station",
-            rows: &[("Popularity level", "/GameStateSave/PopularityLevel"), ("Gas station level", "/SavedGasStation/GasStationLevel"), ("Quest progress", "/SavedQuest/CurrentProgress")],
+            rows: &[("Popularity level", "/GameStateSave/PopularityLevel"), ("Gas station level", "/SavedGasStation/GasStationLevel"), ("Garage level", "/SavedGasStation/GarageLevel"), ("Warehouse level", "/SavedGasStation/MagazineLevel"), ("Fuel in the tank", "/PlayerSave/SavedInventory/CurrentFuelCapacity"), ("Fuel tank size", "/PlayerSave/SavedInventory/MaxFuelCapacity"), ("Quest progress", "/SavedQuest/CurrentProgress")],
         },
     ],
     lists: &[],
-    tables: &[],
+    tables: &[
+        Table { title: "Inventory", path: "/PlayerSave/SavedInventory/Slots", name: &["/ItemClass"], only: &[], cols: &[("Count", "/QuantityItem")], names: GAS_ITEMS },
+        Table { title: "Decorations", path: "/GameStateSave/Decorations", name: &["/Item"], only: &[], cols: &[("Unlocked", "/bUnLocked")], names: GAS_ITEMS },
+    ],
 };
 
 // ------------------------------------------------------------------ Thief Simulator

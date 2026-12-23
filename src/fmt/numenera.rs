@@ -75,7 +75,7 @@ fn blocks(d: &[u8]) -> Option<Vec<(usize, usize)>> {
 pub fn looks(d: &[u8]) -> bool {
     let Some(b) = blocks(d) else { return false };
     let head = &d[b[0].0..b[0].1.min(b[0].0 + 256)];
-    head.starts_with(b"{") && head.windows(33).any(|w| w == b"InXile.SaveLoad.Surrogates.SavedG")
+    head.starts_with(b"{") && crate::fmt::find_bytes(head, b"InXile.SaveLoad.Surrogates.SavedG").is_some()
 }
 
 // ------------------------------------------------------------------ JSON with positions

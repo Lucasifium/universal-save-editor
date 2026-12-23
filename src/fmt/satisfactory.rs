@@ -44,7 +44,7 @@ pub struct Item {
 pub fn items() -> &'static HashMap<&'static str, Item> {
     static T: OnceLock<HashMap<&'static str, Item>> = OnceLock::new();
     T.get_or_init(|| {
-        include_str!("data/satisfactory_items.tsv")
+        crate::packed_text!("fmt/data/satisfactory_items.tsv")
             .lines()
             .filter(|l| !l.starts_with('#') && !l.trim().is_empty())
             .filter_map(|l| {
