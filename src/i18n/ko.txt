@@ -36616,9 +36616,6 @@ The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 값 검색을 위해 압축을 풉니다(아는 숫자를 찾은 다음 변경하세요). 저장할 때 다시 압축합니다
 
-Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
-= 값 검색을 위해 압축을 풉니다: RC4 암호화와 zlib 청크를 제거했다가 다시 적용하며 세이브의 MD5가 다시 기록됩니다
-
 Unpacked from gzip and opened as JSON: coins, gems, islands, units and mounts, every value by name; packed again on save
 = gzip 압축을 풀어 JSON으로 엽니다. 코인, 보석, 섬, 유닛, 탈것 등 모든 값을 이름으로 표시하며, 저장할 때 다시 압축합니다
 
@@ -57038,3 +57035,102 @@ Wooden boards
 
 Twine cord
 = 노끈
+
+In the stash
+= 보관함
+
+Switched on
+= 켜짐
+
+Psi points
+= 사이 포인트
+
+Most psi points
+= 최대 사이 포인트
+
+Sim points
+= 시뮬레이션 포인트
+
+Contract tokens
+= 계약 토큰
+
+Intel tokens
+= 정보 토큰
+
+Challenge tokens
+= 도전 토큰
+
+Bullet heads
+= 탄두
+
+Mechanical parts
+= 기계 부품
+
+Electronic parts
+= 전자 부품
+
+save.CSF from %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon. Close the game first.
+= %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames의 save.CSF. 체력, 사이 포인트, 산소, 탄약, 뉴로모드, 구급상자 등 아이템, 제작 재료, 각 무기의 장전 탄약과 상태. 먼저 게임을 종료하세요.
+
+Game screen: health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon
+= 게임 화면: 체력, 사이 포인트, 산소, 탄약, 뉴로모드, 구급상자 등 아이템, 제작 재료, 각 무기의 장전 탄약과 상태
+
+default_<level>.CSF from %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames. Health, and the ammo, grenades, explosives and medkits you carry. Close the game first.
+= %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames의 default_<level>.CSF. 체력, 그리고 소지한 탄약, 수류탄, 폭발물, 구급상자. 먼저 게임을 종료하세요.
+
+Game screen: health, and the ammo, grenades, explosives and medkits you carry
+= 게임 화면: 체력, 그리고 소지한 탄약, 수류탄, 폭발물, 구급상자
+
+default_main_GlobalData.CSF from %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames. Money, crafting parts, skill points, skills, and the ammo and gadgets in your stash. Close the game first.
+= %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames의 default_main_GlobalData.CSF. 돈, 제작 부품, 스킬 포인트, 스킬, 보관함의 탄약과 장비. 먼저 게임을 종료하세요.
+
+Game screen: money, crafting parts, skill points, skills, and the ammo and gadgets in your stash
+= 게임 화면: 돈, 제작 부품, 스킬 포인트, 스킬, 보관함의 탄약과 장비
+
+default_main_GlobalData.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. Money, the three kinds of tokens, and every skill. Close the game first.
+= <Steam>\userdata\<id>\973580\remote\SaveGames의 default_main_GlobalData.CSF. 돈, 세 종류의 토큰, 모든 스킬. 먼저 게임을 종료하세요.
+
+Game screen: money, the three kinds of tokens, and every skill
+= 게임 화면: 돈, 세 종류의 토큰, 모든 스킬
+
+default_main_globaldata.csf from <Steam>\userdata\<id>\1338770\remote\savegames. Money, the three kinds of tokens, and every skill. Close the game first.
+= <Steam>\userdata\<id>\1338770\remote\savegames의 default_main_globaldata.csf. 돈, 세 종류의 토큰, 모든 스킬. 먼저 게임을 종료하세요.
+
+default_main_<mission>.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. The ammo, grenades and gadgets you carry in this mission. Close the game first.
+= <Steam>\userdata\<id>\973580\remote\SaveGames의 default_main_<mission>.CSF. 이 임무에서 소지한 탄약, 수류탄, 장비. 먼저 게임을 종료하세요.
+
+Paper cartridges
+= 종이 탄약포
+
+Bottles of wine
+= 와인 병
+
+Save<number>.sf_pc from <install folder>\sr5\_cloudfolder\saves\SR. Cash, experience, perks and weapon skins. Close the game first.
+= <install folder>\sr5\_cloudfolder\saves\SR의 Save<number>.sf_pc. 현금, 경험치, 퍽, 무기 스킨. 먼저 게임을 종료하세요.
+
+Game screen: cash, experience, perks and weapon skins
+= 게임 화면: 현금, 경험치, 퍽, 무기 스킨
+
+Radiance
+= 광휘
+
+Stored weapons
+= 보관 중인 무기
+
+Save<number>.sav from %LOCALAPPDATA%\LOTF2\Saved\SaveGames. Vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage. Close the game first.
+= %LOCALAPPDATA%\LOTF2\Saved\SaveGames의 Save<number>.sav. 활력, 여섯 가지 능력치(레벨은 따라 바뀜), 아이템, 강화 재료, 무기 레벨, 보관함의 내용. 먼저 게임을 종료하세요.
+
+Game screen: vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage
+= 게임 화면: 활력, 여섯 가지 능력치(레벨은 따라 바뀜), 아이템, 강화 재료, 무기 레벨, 보관함의 내용
+
+Rot
+= Rot
+
+Kena
+= Kena
+
+SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, health upgrades, abilities and hats. Close the game first.
+= %LOCALAPPDATA%\Kena\Saved\SaveGames의 SaveSlot<number>.sav. 크리스탈, Rot, 체력 강화, 능력, 모자. 먼저 게임을 종료하세요.
+
+Game screen: crystals, Rot, health upgrades, abilities and hats
+= 게임 화면: 크리스탈, Rot, 체력 강화, 능력, 모자

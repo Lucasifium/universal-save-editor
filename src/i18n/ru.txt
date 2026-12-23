@@ -36616,9 +36616,6 @@ The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Распаковывается для поиска значений (найдите известное вам число, затем измените его); при сохранении упаковывается снова
 
-Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
-= Распаковывается для поиска значений: шифрование RC4 и блоки zlib снимаются и возвращаются обратно, а MD5 сохранения записывается заново
-
 Unpacked from gzip and opened as JSON: coins, gems, islands, units and mounts, every value by name; packed again on save
 = Распаковывается из gzip и открывается как JSON: монеты, самоцветы, острова, юниты и скакуны, каждое значение по имени; при сохранении упаковывается снова
 
@@ -57032,3 +57029,102 @@ Wooden boards
 
 Twine cord
 = Бечёвка
+
+In the stash
+= В тайнике
+
+Switched on
+= Включён
+
+Psi points
+= Очки пси
+
+Most psi points
+= Максимум очков пси
+
+Sim points
+= Очки симуляции
+
+Contract tokens
+= Жетоны контрактов
+
+Intel tokens
+= Жетоны разведданных
+
+Challenge tokens
+= Жетоны испытаний
+
+Bullet heads
+= Пули для патронов
+
+Mechanical parts
+= Механические детали
+
+Electronic parts
+= Электронные детали
+
+save.CSF from %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon. Close the game first.
+= save.CSF из %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Здоровье, очки пси, кислород, боеприпасы, нейромоды, аптечки и другие предметы, материалы для изготовления, а также заряд и состояние каждого оружия. Сначала закройте игру.
+
+Game screen: health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon
+= Экран игры: здоровье, очки пси, кислород, боеприпасы, нейромоды, аптечки и другие предметы, материалы для изготовления, а также заряд и состояние каждого оружия
+
+default_<level>.CSF from %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames. Health, and the ammo, grenades, explosives and medkits you carry. Close the game first.
+= default_<level>.CSF из %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames. Здоровье, а также боеприпасы, гранаты, взрывчатка и аптечки при себе. Сначала закройте игру.
+
+Game screen: health, and the ammo, grenades, explosives and medkits you carry
+= Экран игры: здоровье, а также боеприпасы, гранаты, взрывчатка и аптечки при себе
+
+default_main_GlobalData.CSF from %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames. Money, crafting parts, skill points, skills, and the ammo and gadgets in your stash. Close the game first.
+= default_main_GlobalData.CSF из %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames. Деньги, детали для изготовления, очки навыков, навыки, а также боеприпасы и снаряжение в тайнике. Сначала закройте игру.
+
+Game screen: money, crafting parts, skill points, skills, and the ammo and gadgets in your stash
+= Экран игры: деньги, детали для изготовления, очки навыков, навыки, а также боеприпасы и снаряжение в тайнике
+
+default_main_GlobalData.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. Money, the three kinds of tokens, and every skill. Close the game first.
+= default_main_GlobalData.CSF из <Steam>\userdata\<id>\973580\remote\SaveGames. Деньги, три вида жетонов и все навыки. Сначала закройте игру.
+
+Game screen: money, the three kinds of tokens, and every skill
+= Экран игры: деньги, три вида жетонов и все навыки
+
+default_main_globaldata.csf from <Steam>\userdata\<id>\1338770\remote\savegames. Money, the three kinds of tokens, and every skill. Close the game first.
+= default_main_globaldata.csf из <Steam>\userdata\<id>\1338770\remote\savegames. Деньги, три вида жетонов и все навыки. Сначала закройте игру.
+
+default_main_<mission>.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. The ammo, grenades and gadgets you carry in this mission. Close the game first.
+= default_main_<mission>.CSF из <Steam>\userdata\<id>\973580\remote\SaveGames. Боеприпасы, гранаты и снаряжение, которые вы носите в этом задании. Сначала закройте игру.
+
+Paper cartridges
+= Бумажные патроны
+
+Bottles of wine
+= Бутылки вина
+
+Save<number>.sf_pc from <install folder>\sr5\_cloudfolder\saves\SR. Cash, experience, perks and weapon skins. Close the game first.
+= Save<number>.sf_pc из <install folder>\sr5\_cloudfolder\saves\SR. Деньги, опыт, перки и облики оружия. Сначала закройте игру.
+
+Game screen: cash, experience, perks and weapon skins
+= Экран игры: деньги, опыт, перки и облики оружия
+
+Radiance
+= Сияние
+
+Stored weapons
+= Оружие в хранилище
+
+Save<number>.sav from %LOCALAPPDATA%\LOTF2\Saved\SaveGames. Vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage. Close the game first.
+= Save<number>.sav из %LOCALAPPDATA%\LOTF2\Saved\SaveGames. Жизненная сила, шесть характеристик (уровень меняется вслед за ними), предметы, материалы для улучшения, уровни оружия и содержимое хранилища. Сначала закройте игру.
+
+Game screen: vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage
+= Экран игры: жизненная сила, шесть характеристик (уровень меняется вслед за ними), предметы, материалы для улучшения, уровни оружия и содержимое хранилища
+
+Rot
+= Rot
+
+Kena
+= Kena
+
+SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, health upgrades, abilities and hats. Close the game first.
+= SaveSlot<number>.sav из %LOCALAPPDATA%\Kena\Saved\SaveGames. Кристаллы, Rot, улучшения здоровья, способности и шляпы. Сначала закройте игру.
+
+Game screen: crystals, Rot, health upgrades, abilities and hats
+= Экран игры: кристаллы, Rot, улучшения здоровья, способности и шляпы

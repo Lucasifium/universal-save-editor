@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Kena: Bridge of Spirits: new screen for crystals, Rot, health upgrades, abilities and hats.
+- Lords of the Fallen (2023): new screen for vigor, attributes, items, upgrade materials, weapon levels and the storage.
+- Saints Row (2022): new screen for cash, experience, perks and weapon skins.
+- Caribbean Legend: new screen for money, doubloons, reputation, skills, attributes, the ship, its crew and cargo.
+- Sniper Ghost Warrior Contracts 2: new screens for money, tokens, skills, and the ammo and gadgets you carry in a mission.
+- Sniper Ghost Warrior Contracts: new screens for money, tokens, skills, and the ammo and gadgets you carry in a mission.
+- Sniper Ghost Warrior 3: new screen for money, crafting parts, skill points, skills and the stash.
+- Sniper: Ghost Warrior 2: new screen for health, ammo, grenades and medkits.
+- Prey (2017): new screen for health, psi points, oxygen, items, crafting materials and weapons, Mooncrash included.
 - Master of Magic, Might and Magic: World of Xeen, Sid Meier's Colonization, SimCity 2000, Imperialism II, Escape Velocity Nova and Star Wars: TIE Fighter: new screens.
 - Suikoden I & II HD Remaster: changes to characters, gear and bags can be saved again instead of being refused.
 - OpenXcom: bases can be renamed and soldiers moved from one base to another.

@@ -36622,9 +36622,6 @@ The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Décompressée pour la Recherche de valeur (trouvez un nombre que vous connaissez, puis changez-le) ; recompressée à l'enregistrement
 
-Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
-= Décompressée pour la Recherche de valeur : le chiffrement RC4 et les blocs zlib sont retirés puis remis, avec le MD5 de la sauvegarde réécrit
-
 Unpacked from gzip and opened as JSON: coins, gems, islands, units and mounts, every value by name; packed again on save
 = Décompressée depuis gzip et ouverte en JSON : pièces, gemmes, îles, unités et montures, chaque valeur par nom ; recompressée à l'enregistrement
 
@@ -57045,3 +57042,102 @@ Wooden boards
 
 Twine cord
 = Ficelle
+
+In the stash
+= Dans la réserve
+
+Switched on
+= Activée
+
+Psi points
+= Points psi
+
+Most psi points
+= Points psi maximum
+
+Sim points
+= Points de simulation
+
+Contract tokens
+= Jetons de contrat
+
+Intel tokens
+= Jetons de renseignement
+
+Challenge tokens
+= Jetons de défi
+
+Bullet heads
+= Têtes de balle
+
+Mechanical parts
+= Pièces mécaniques
+
+Electronic parts
+= Pièces électroniques
+
+save.CSF from %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon. Close the game first.
+= save.CSF dans %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Santé, points psi, oxygène, munitions, neuromods, medikits et autres objets, matériaux de fabrication, ainsi que le chargeur et l'état de chaque arme. Fermez d'abord le jeu.
+
+Game screen: health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon
+= Écran de jeu : santé, points psi, oxygène, munitions, neuromods, medikits et autres objets, matériaux de fabrication, ainsi que le chargeur et l'état de chaque arme
+
+default_<level>.CSF from %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames. Health, and the ammo, grenades, explosives and medkits you carry. Close the game first.
+= default_<level>.CSF dans %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames. Santé, ainsi que les munitions, grenades, explosifs et medikits transportés. Fermez d'abord le jeu.
+
+Game screen: health, and the ammo, grenades, explosives and medkits you carry
+= Écran de jeu : santé, ainsi que les munitions, grenades, explosifs et medikits transportés
+
+default_main_GlobalData.CSF from %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames. Money, crafting parts, skill points, skills, and the ammo and gadgets in your stash. Close the game first.
+= default_main_GlobalData.CSF dans %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames. Argent, pièces de fabrication, points de compétence, compétences, ainsi que les munitions et gadgets de la réserve. Fermez d'abord le jeu.
+
+Game screen: money, crafting parts, skill points, skills, and the ammo and gadgets in your stash
+= Écran de jeu : argent, pièces de fabrication, points de compétence, compétences, ainsi que les munitions et gadgets de la réserve
+
+default_main_GlobalData.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. Money, the three kinds of tokens, and every skill. Close the game first.
+= default_main_GlobalData.CSF dans <Steam>\userdata\<id>\973580\remote\SaveGames. Argent, les trois types de jetons et toutes les compétences. Fermez d'abord le jeu.
+
+Game screen: money, the three kinds of tokens, and every skill
+= Écran de jeu : argent, les trois types de jetons et toutes les compétences
+
+default_main_globaldata.csf from <Steam>\userdata\<id>\1338770\remote\savegames. Money, the three kinds of tokens, and every skill. Close the game first.
+= default_main_globaldata.csf dans <Steam>\userdata\<id>\1338770\remote\savegames. Argent, les trois types de jetons et toutes les compétences. Fermez d'abord le jeu.
+
+default_main_<mission>.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. The ammo, grenades and gadgets you carry in this mission. Close the game first.
+= default_main_<mission>.CSF dans <Steam>\userdata\<id>\973580\remote\SaveGames. Les munitions, grenades et gadgets que vous portez dans cette mission. Fermez d'abord le jeu.
+
+Paper cartridges
+= Cartouches en papier
+
+Bottles of wine
+= Bouteilles de vin
+
+Save<number>.sf_pc from <install folder>\sr5\_cloudfolder\saves\SR. Cash, experience, perks and weapon skins. Close the game first.
+= Save<number>.sf_pc dans <install folder>\sr5\_cloudfolder\saves\SR. Argent, expérience, avantages et skins d'arme. Fermez d'abord le jeu.
+
+Game screen: cash, experience, perks and weapon skins
+= Écran de jeu : argent, expérience, avantages et skins d'arme
+
+Radiance
+= Éclat
+
+Stored weapons
+= Armes entreposées
+
+Save<number>.sav from %LOCALAPPDATA%\LOTF2\Saved\SaveGames. Vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage. Close the game first.
+= Save<number>.sav dans %LOCALAPPDATA%\LOTF2\Saved\SaveGames. Vigueur, les six attributs (le niveau suit), objets, matériaux d'amélioration, niveaux des armes et contenu du coffre. Fermez d'abord le jeu.
+
+Game screen: vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage
+= Écran de jeu : vigueur, les six attributs (le niveau suit), objets, matériaux d'amélioration, niveaux des armes et contenu du coffre
+
+Rot
+= Rot
+
+Kena
+= Kena
+
+SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, health upgrades, abilities and hats. Close the game first.
+= SaveSlot<number>.sav dans %LOCALAPPDATA%\Kena\Saved\SaveGames. Cristaux, Rot, améliorations de santé, capacités et chapeaux. Fermez d'abord le jeu.
+
+Game screen: crystals, Rot, health upgrades, abilities and hats
+= Écran de jeu : cristaux, Rot, améliorations de santé, capacités et chapeaux
