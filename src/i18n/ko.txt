@@ -1,5 +1,230 @@
 # src/app.rs
 
+Against blades
+= 칼날 방어
+
+Against blunt weapons
+= 둔기 방어
+
+Against arrows
+= 화살 방어
+
+Against fire
+= 불 방어
+
+Against ice
+= 얼음 방어
+
+Against lightning
+= 번개 방어
+
+Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana, the six attributes and protection, also for Forsaken Gods. Close the game first.
+= Documents\\gothic3의 세이브(.g3savcpdat, .g3savcpxdat, .g3savdat). Forsaken Gods는 Documents\\Gothic3ForsakenGods. 이름이 같은 작은 파일에는 불러오기 화면의 그림만 들어 있습니다. 골드, 레벨, 경험치, 학습 포인트, 생명력, 지구력, 마나, 여섯 가지 능력치와 방어. Forsaken Gods도 지원. 먼저 게임을 종료하세요.
+
+Module storage
+= 모듈 보관함
+
+Wagon storage
+= 차량 칸 보관함
+
+Magic circle
+= 마법 단계
+
+Lockpick breaks (%)
+= 락픽이 부러질 확률 (%)
+
+Caught pickpocketing (%)
+= 소매치기를 들킬 확률 (%)
+
+A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, the health and inventory of the first player, and what is stored in your drillship. Close the game first.
+= AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves의 *.sav. 세계의 난이도 설정, 첫 번째 플레이어의 체력과 인벤토리, 드릴십에 보관된 물건. 먼저 게임을 종료하세요.
+
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables, and the power and mass stored in each of your bases. Close the game first.
+= <게임 설치 폴더>\\Binaries\\Win32의 saveGame1.sav(슬롯마다 파일 하나). 일수, 시각, 체력, 힘, 허기, 수분, 단백질, 채소, 각 기지의 전력과 질량. 먼저 게임을 종료하세요.
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points, critical hits and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= 세이브 폴더에서 지금 있는 월드의 파일(예: WORLD.SAV). 능력치, 학습 포인트, 치명타, 아이템. 새로운 전투 자세는 여전히 스승에게 배워야 합니다. 먼저 게임을 종료하세요.
+
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points, weapon skills and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= 세이브 폴더에서 지금 있는 월드의 파일(예: NEWWORLD.SAV). 능력치, 학습 포인트, 무기 기술, 아이템. 새로운 전투 자세는 여전히 스승에게 배워야 합니다. 먼저 게임을 종료하세요.
+
+Bait unlocked
+= 해금한 미끼
+
+Best time (microseconds)
+= 최고 기록 (마이크로초)
+
+Book gifts
+= 책 선물
+
+Buildings
+= 건물
+
+Chef
+= 요리사
+
+Clothes, looks and titles
+= 옷, 외형, 칭호
+
+Depot storage
+= 차고 보관함
+
+Employees at a desk
+= 책상이 있는 직원
+
+Employees without a desk
+= 책상이 없는 직원
+
+Evil clown
+= 사악한 광대
+
+Medium cleaner
+= 청소부 (중급)
+
+Medium handyman
+= 잡역부 (중급)
+
+Medium repairman
+= 수리공 (중급)
+
+Expert cleaner
+= 청소부 (전문가)
+
+Expert handyman
+= 잡역부 (전문가)
+
+Expert repairman
+= 수리공 (전문가)
+
+Master cleaner
+= 청소부 (장인)
+
+Fake gift
+= 가짜 선물
+
+Fire dancer
+= 불쇼 무용수
+
+Food gifts
+= 음식 선물
+
+Gift found
+= 선물 찾음
+
+Gifts and services for tenants
+= 세입자 선물과 서비스
+
+Heaven Rush open
+= Heaven Rush 열림
+
+Hell Rush open
+= Hell Rush 열림
+
+Helpers
+= 도우미
+
+Hired clown
+= 고용한 광대
+
+Impoppable
+= 터뜨릴 수 없음 (Impoppable)
+
+Insight earned
+= 획득한 통찰
+
+Level rushes
+= 레벨 러시
+
+Lures
+= 루어
+
+Make-up artist
+= 메이크업 아티스트
+
+Manicure
+= 매니큐어
+
+Map medals
+= 맵 메달
+
+Masseur
+= 마사지사
+
+Medal (0 none to 4 ace)
+= 메달 (0 없음~4 에이스)
+
+More food gifts
+= 추가 음식 선물
+
+Movie gifts
+= 영화 선물
+
+Open in the archive
+= 기록 보관소에서 열림
+
+Other gifts
+= 기타 선물
+
+Plant gifts
+= 식물 선물
+
+Press gifts
+= 신문·잡지 선물
+
+Reverse
+= 반대 방향
+
+Sabotage
+= 방해 공작
+
+Side quests
+= 사이드 퀘스트
+
+Skunk
+= 스컹크
+
+Spiced cookies
+= 매운 쿠키
+
+Still to buy
+= 아직 구매 안 함
+
+Tenants
+= 세입자
+
+Tough pals
+= 험악한 친구들
+
+Train storage
+= 열차 보관함
+
+Tuba player
+= 튜바 연주자
+
+Video game gifts
+= 비디오 게임 선물
+
+A .save file. Gols, the points to spend in each knowledge tree, friendships up to the edge of the next relationship, and the counts of materials, food and ammo in the bag. Close the game first.
+= .save 파일. 골, 각 지식 트리에서 쓸 수 있는 포인트, 다음 관계 직전까지의 우정, 가방 속 재료·음식·탄약의 수량을 편집합니다. 먼저 게임을 종료하세요.
+
+PlayerProfile.sav from AppData\\Local\\hotwheels\\Saved\\SaveGames. Coins, gears, blind boxes and which tracks are open. Close the game first.
+= AppData\\Local\\hotwheels\\Saved\\SaveGames의 PlayerProfile.sav. 코인, 기어, 블라인드 박스, 열린 트랙을 편집합니다. 먼저 게임을 종료하세요.
+
+Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings, the monkey lab and map medals. Close the game first.
+= Steam\\userdata\\<account>\\306020\\local\\Data\\Docs의 Profile.save. 몽키 머니, 토큰, 랭크, 타워 경험치, 특수 요원, 전문 건물, 몽키 연구소, 맵 메달을 편집합니다. 먼저 게임을 종료하세요.
+
+save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Money, level, experience, skill points and the leases, helpers, gifts and sabotage you unlocked, with how each tenant feels. Close the game first.
+= AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files의 save0.sav(슬롯마다 파일 하나). 돈, 레벨, 경험치, 스킬 포인트, 해금한 임대 계약·도우미·선물·방해 공작, 각 세입자의 상태를 편집합니다. 먼저 게임을 종료하세요.
+
+savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character, the gifts you can give them, and the medals and gifts of every level. Close the game first.
+= AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>의 savedata.dat. 각 캐릭터의 통찰, 줄 수 있는 선물, 모든 레벨의 메달과 선물을 편집합니다. 먼저 게임을 종료하세요.
+
+sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points, your employees, and the components and modules in stock. Close the game first.
+= Saved Games\\Startup Company의 sg_<company>.json. 자금, 경험치, 연구 포인트, 직원, 보유한 컴포넌트와 모듈을 편집합니다. 먼저 게임을 종료하세요.
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\\VoidTrain\\Saved\\SaveGames. Research points, ammo, and the items in your backpack, on the train and at the depot. Close the game first.
+= %LOCALAPPDATA%\\VoidTrain\\Saved\\SaveGames 아래 SaveSlot 또는 Autosave 폴더의 world.sav. 연구 포인트, 탄약, 배낭·열차·차고의 아이템을 편집합니다. 먼저 게임을 종료하세요.
+
 large — may take a while to open
 = 용량이 큼 — 여는 데 시간이 걸릴 수 있습니다
 
@@ -2563,9 +2788,6 @@ neoverse_data from Steam\\userdata\\<account>\\994220\\remote. NEO coins, and th
 player.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. The coins you spend on skins and accessories. Close the game first.
 = %LOCALAPPDATA%\Override\Saved\SaveGames의 player.sav. 스킨과 액세서리에 쓰는 코인. 먼저 게임을 종료하세요.
 
-savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character and the gifts you can give them. Close the game first.
-= AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id>의 savedata.dat. 각 캐릭터의 인사이트와 줄 수 있는 선물. 먼저 게임을 종료하세요.
-
 savegame.sav from Documents\\SavedGames\\Bleed\\Bleed\\AllPlayers. Money, health and energy bars, and the turbo charger. Close the game first.
 = Documents\SavedGames\Bleed\Bleed\AllPlayers의 savegame.sav. 돈, 체력과 에너지 칸, 터보차저. 먼저 게임을 종료하세요.
 
@@ -2935,9 +3157,6 @@ PlayerProfile00.sav from AppData\\Local\\Daedalic Entertainment GmbH\\Caravan. M
 
 PlayerSaveFile_1.json (one file per slot) from AppData\\LocalLow\\Eat Pant Games\\Teeto. Points, acts, costumes and the finds in every level. Close the game first.
 = AppData\LocalLow\Eat Pant Games\Teeto의 PlayerSaveFile_1.json(슬롯마다 파일 하나). 점수, 액트, 의상, 각 레벨에서 찾은 것. 먼저 게임을 종료하세요.
-
-Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab. Close the game first.
-= Steam\userdata\<account>\306020\local\Data\Docs의 Profile.save. 몽키 머니, 토큰, 등급, 타워 경험치, 특수 요원, 특수 건물, 원숭이 연구소. 먼저 게임을 종료하세요.
 
 Rank experience
 = 등급 경험치
@@ -6909,9 +7128,6 @@ Parts repaired
 Pets waiting for a home
 = 입양을 기다리는 반려동물
 
-PlayerProfile.sav from AppData\\Local\\hotwheels\\Saved\\SaveGames. Coins, gears and blind boxes. Close the game first.
-= AppData\Local\hotwheels\Saved\SaveGames의 PlayerProfile.sav. 코인, 기어, 블라인드 박스. 먼저 게임을 종료하세요.
-
 PlayerProfile.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Historic mode money and races won. Close the game first.
 = AppData\Local\motogp20\Saved\SaveGames의 PlayerProfile.sav. 히스토릭 모드 돈과 우승 경주. 먼저 게임을 종료하세요.
 
@@ -6989,9 +7205,6 @@ global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechani
 
 profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
 = AppData\Local\Quadriga Games\Police Force 2의 profiles2.json. 각 프로필의 점수, 근무, 지지도. 먼저 게임을 종료하세요.
-
-saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables. Close the game first.
-= <게임 설치 폴더>\Binaries\Win32의 saveGame1.sav(슬롯마다 파일 하나). 일수, 시각, 체력, 힘, 허기, 수분, 단백질, 채소. 먼저 게임을 종료하세요.
 
 savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
 = AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves의 savedata.json. 능력 포인트, 능력 레벨, 반려동물 입양. 먼저 게임을 종료하세요.
@@ -8069,9 +8282,6 @@ tf_saveData from the game's install folder. The towers and archers you unlocked,
 0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit and the collected totals. Close the game first.
 = Steam\userdata\<account>\334940\remote 또는 AppData\Roaming\Villa Gorilla\Yoku's Island Express의 0.save(1, 2). 과일과 수집품 합계. 먼저 게임을 종료하세요.
 
-A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, and the health and inventory of the first player. The drillship's storage stays in the Tree. Close the game first.
-= AppData\LocalLow\Volcanoid\Volcanoids\Saves의 *.sav. 세계의 난이도 설정과 첫 번째 플레이어의 체력과 인벤토리. 드릴십의 창고는 트리에 남아 있습니다. 먼저 게임을 종료하세요.
-
 Acolyte
 = Acolyte
 
@@ -8660,9 +8870,6 @@ persistencesaveslot from Steam\\userdata\\<account>\\1140100\\remote. FAB chips,
 profile0.msav (one file per slot) from AppData\\Local\\Morbid\\savegame. Experience, skill points, sanity, potions and the level of every blessing. Close the game first.
 = AppData\Local\Morbid\savegame의 profile0.msav(슬롯마다 파일 하나). 경험치, 스킬 포인트, 정신력, 물약, 모든 축복의 레벨. 먼저 게임을 종료하세요.
 
-save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Money, level, experience, skill points and the leases, bank offers and storage you unlocked. Close the game first.
-= AppData\LocalLow\Ancient Forge Studio\The Tenants\Save Files의 save0.sav(슬롯마다 파일 하나). 돈, 레벨, 경험치, 스킬 포인트, 잠금 해제된 임대 계약, 은행 제안, 창고. 먼저 게임을 종료하세요.
-
 save0.sav (one file per slot) from AppData\\LocalLow\\BOMBSERVICE\\Minoria\\saves. Money, level, experience, maximum health and the attack and defense figures. Items are kept as numbers and stay in the Tree. Close the game first.
 = AppData\LocalLow\BOMBSERVICE\Minoria\saves의 save0.sav(슬롯마다 파일 하나). 돈, 레벨, 경험치, 최대 체력, 공격과 방어 수치. 아이템은 번호로 저장되어 트리에 남아 있습니다. 먼저 게임을 종료하세요.
 
@@ -8671,9 +8878,6 @@ save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experien
 
 savedata.bin from AppData\\Roaming\\Yacht Club Games\\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown. Close the game first.
 = AppData\Roaming\Yacht Club Games\Shovel Knight의 savedata.bin. 처음 열 개 세이브 슬롯의 골드와 체력·마법 강화, 그리고 Showdown 보석. 먼저 게임을 종료하세요.
-
-sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points and the components and modules in stock. Close the game first.
-= Saved Games\Startup Company의 sg_<company>.json. 돈, 경험치, 연구 포인트, 재고에 있는 모든 부품과 모듈. 먼저 게임을 종료하세요.
 
 slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair. Quills, T.W.I.T. Coins, butterflies and tonic ingredients. Close the game first.
 = AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair의 slot-patch-0.dat(1, 2). 깃펜, T.W.I.T. Coins, 나비, 토닉 재료. 먼저 게임을 종료하세요.
@@ -10461,9 +10665,6 @@ Stamina drain rate
 
 Carried items
 = 소지한 아이템
-
-world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
-= %LOCALAPPDATA%\VoidTrain\Saved\SaveGames 아래 SaveSlot 또는 Autosave 폴더의 world.sav. 연구 포인트, 탄약, 배낭 속 아이템을 편집합니다. 게임을 종료하세요.
 
 Maps completed
 = 완료한 맵
@@ -54511,9 +54712,6 @@ Shadow coins
 Game screen: gols and the counts of materials, food and ammo in the bag
 = 게임 화면: 골과 가방 속 재료, 음식, 탄약 수량
 
-A .save file. Gols and the counts of materials, food and ammo in the bag. Close the game first.
-= .save 파일. 골과 가방 속 재료, 음식, 탄약 수량. 먼저 게임을 종료하세요.
-
 Gols
 = 골
 
@@ -55824,9 +56022,6 @@ Expertise
 Kogasa's upgrades
 = 코가사의 강화
 
-Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods. Close the game first.
-= Documents\gothic3의 세이브(.g3savcpdat, .g3savcpxdat, .g3savdat). Forsaken Gods는 Documents\Gothic3ForsakenGods. 이름이 같은 작은 파일에는 불러오기 화면의 그림만 들어 있습니다. 골드, 레벨, 경험치, 학습 포인트, 생명력, 지구력, 마나와 여섯 가지 능력치. Forsaken Gods도 지원. 먼저 게임을 종료하세요.
-
 Game screen: gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods
 = 게임 화면: 골드, 레벨, 경험치, 학습 포인트, 생명력, 지구력, 마나와 여섯 가지 능력치. Forsaken Gods도 지원
 
@@ -56084,9 +56279,6 @@ The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Clos
 = 세이브 폴더의 game.ssv 파일. 현금, 탄약, 방어구, 무기. 먼저 게임을 종료하세요.
 
 # Gothic
-
-The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= 세이브 폴더에서 지금 있는 월드의 파일(예: WORLD.SAV). 능력치, 학습 포인트, 아이템. 먼저 게임을 종료하세요.
 
 # Miasmata
 
@@ -60259,9 +60451,6 @@ the world file and SAVEDAT.SAV in the folder of each save
 
 Torches
 = 횃불
-
-The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= 세이브 폴더에서 지금 있는 월드의 파일(예: NEWWORLD.SAV). 능력치, 학습 포인트, 아이템. 먼저 게임을 종료하세요.
 
 Game screen: needs, medicine and the canteen in every save
 = 게임 화면: 욕구, 약, 각 세이브의 수통

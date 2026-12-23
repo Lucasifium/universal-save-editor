@@ -3,7 +3,7 @@ tab = "Hero"
 accent = [150, 60, 45]
 kind = "Gothic 3 save"
 markers = ["/Hero/Learning points", "/Attributes/Hunting skill"]
-subtitle = '''Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\gothic3, or Documents\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods. Close the game first.'''
+subtitle = '''Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\gothic3, or Documents\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana, the six attributes and protection, also for Forsaken Gods. Close the game first.'''
 tiles = [
     ["Gold", "/Hero/Gold"],
     ["Level", "/Hero/Level"],
@@ -31,4 +31,15 @@ rows = [
     ["Smithing", "/Attributes/Smithing"],
     ["Alchemy", "/Attributes/Alchemy"],
     ["Thieving", "/Attributes/Thieving"],
+]
+
+[[sections]]
+title = "Protection"
+rows = [
+    ["Against blades", "/Protection/Against blades"],
+    ["Against blunt weapons", "/Protection/Against blunt weapons"],
+    ["Against arrows", "/Protection/Against arrows"],
+    ["Against fire", "/Protection/Against fire"],
+    ["Against ice", "/Protection/Against ice"],
+    ["Against lightning", "/Protection/Against lightning"],
 ]

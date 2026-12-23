@@ -1,5 +1,230 @@
 # src/app.rs
 
+Against blades
+= Kılıçlara karşı
+
+Against blunt weapons
+= Künt silahlara karşı
+
+Against arrows
+= Oklara karşı
+
+Against fire
+= Ateşe karşı
+
+Against ice
+= Buza karşı
+
+Against lightning
+= Yıldırıma karşı
+
+Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana, the six attributes and protection, also for Forsaken Gods. Close the game first.
+= Documents\\gothic3 içindeki kayıtlar (.g3savcpdat, .g3savcpxdat veya .g3savdat); Forsaken Gods için Documents\\Gothic3ForsakenGods. Aynı adlı küçük dosyada yalnızca yükleme menüsünün resmi var. Altın, seviye, deneyim, öğrenme puanları, yaşam enerjisi, dayanıklılık, mana, altı nitelik ve koruma, Forsaken Gods için de. Önce oyunu kapat.
+
+Module storage
+= Modül deposu
+
+Wagon storage
+= Vagon deposu
+
+Magic circle
+= Büyü çemberi
+
+Lockpick breaks (%)
+= Maymuncuğun kırılması (%)
+
+Caught pickpocketing (%)
+= Yankesicilikte yakalanma (%)
+
+A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, the health and inventory of the first player, and what is stored in your drillship. Close the game first.
+= AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves içindeki *.sav. Dünyanın zorluk ayarları, ilk oyuncunun canı ve envanteri ve matkap geminde depolananlar. Önce oyunu kapat.
+
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables, and the power and mass stored in each of your bases. Close the game first.
+= <oyun klasörü>\\Binaries\\Win32 içindeki saveGame1.sav (slot başına bir dosya). Gün, saat, can, güç, açlık, su, protein ve sebzeler, ayrıca her üssündeki enerji ve kütle. Önce oyunu kapat.
+
+The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points, critical hits and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= Bir kaydın klasöründen, bulunduğun dünyanın dosyası (örneğin WORLD.SAV). Nitelikler, öğrenme puanları, kritik vuruşlar ve eşyalar. Yeni bir dövüş duruşu için yine bir öğretmenden ders gerekir. Önce oyunu kapat.
+
+The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points, weapon skills and items. A new fighting stance still takes a lesson from a teacher. Close the game first.
+= Bir kaydın klasöründen, bulunduğun dünyanın dosyası (örneğin NEWWORLD.SAV). Nitelikler, öğrenme puanları, silah becerileri ve eşyalar. Yeni bir dövüş duruşu için yine bir öğretmenden ders gerekir. Önce oyunu kapat.
+
+Bait unlocked
+= Açılan yemler
+
+Best time (microseconds)
+= En iyi süre (mikrosaniye)
+
+Book gifts
+= Kitap hediyeleri
+
+Buildings
+= Binalar
+
+Chef
+= Aşçı
+
+Clothes, looks and titles
+= Giysiler, görünüm ve unvanlar
+
+Depot storage
+= Depo deposu
+
+Employees at a desk
+= Masası olan çalışanlar
+
+Employees without a desk
+= Masası olmayan çalışanlar
+
+Evil clown
+= Kötü palyaço
+
+Medium cleaner
+= Temizlikçi (orta düzey)
+
+Medium handyman
+= Tamirat ustası (orta düzey)
+
+Medium repairman
+= Tamirci (orta düzey)
+
+Expert cleaner
+= Temizlikçi (uzman düzey)
+
+Expert handyman
+= Tamirat ustası (uzman düzey)
+
+Expert repairman
+= Tamirci (uzman düzey)
+
+Master cleaner
+= Temizlikçi (usta düzey)
+
+Fake gift
+= Sahte hediye
+
+Fire dancer
+= Ateş dansçısı
+
+Food gifts
+= Yiyecek hediyeleri
+
+Gift found
+= Hediye bulundu
+
+Gifts and services for tenants
+= Kiracılara hediye ve hizmetler
+
+Heaven Rush open
+= Heaven Rush açık
+
+Hell Rush open
+= Hell Rush açık
+
+Helpers
+= Yardımcılar
+
+Hired clown
+= Kiralık palyaço
+
+Impoppable
+= Patlatılamaz
+
+Insight earned
+= Kazanılan içgörü
+
+Level rushes
+= Level Rush koşuları
+
+Lures
+= Suni yemler
+
+Make-up artist
+= Makyaj sanatçısı
+
+Manicure
+= Manikür
+
+Map medals
+= Harita madalyaları
+
+Masseur
+= Masör
+
+Medal (0 none to 4 ace)
+= Madalya (0 yok, 4 as)
+
+More food gifts
+= Daha fazla yiyecek hediyesi
+
+Movie gifts
+= Film hediyeleri
+
+Open in the archive
+= Arşivde açık
+
+Other gifts
+= Diğer hediyeler
+
+Plant gifts
+= Bitki hediyeleri
+
+Press gifts
+= Gazete ve dergi hediyeleri
+
+Reverse
+= Ters
+
+Sabotage
+= Sabotaj
+
+Side quests
+= Yan görevler
+
+Skunk
+= Kokarca
+
+Spiced cookies
+= Baharatlı kurabiyeler
+
+Still to buy
+= Henüz alınmadı
+
+Tenants
+= Kiracılar
+
+Tough pals
+= Sert dostlar
+
+Train storage
+= Tren deposu
+
+Tuba player
+= Tuba çalan adam
+
+Video game gifts
+= Video oyunu hediyeleri
+
+A .save file. Gols, the points to spend in each knowledge tree, friendships up to the edge of the next relationship, and the counts of materials, food and ammo in the bag. Close the game first.
+= Bir .save dosyası. Gol, her bilgi ağacında harcanacak puanlar, bir sonraki ilişkinin sınırına kadar dostluklar ve çantadaki malzeme, yiyecek ve mühimmat sayıları. Önce oyunu kapatın.
+
+PlayerProfile.sav from AppData\\Local\\hotwheels\\Saved\\SaveGames. Coins, gears, blind boxes and which tracks are open. Close the game first.
+= AppData\\Local\\hotwheels\\Saved\\SaveGames içindeki PlayerProfile.sav. Jetonlar, dişliler, sürpriz kutular ve açık pistler. Önce oyunu kapatın.
+
+Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings, the monkey lab and map medals. Close the game first.
+= Steam\\userdata\\<account>\\306020\\local\\Data\\Docs içindeki Profile.save. Maymun parası, jetonlar, rütbe, kule deneyimi, özel ajanlar, özel binalar, maymun laboratuvarı ve harita madalyaları. Önce oyunu kapatın.
+
+save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Money, level, experience, skill points and the leases, helpers, gifts and sabotage you unlocked, with how each tenant feels. Close the game first.
+= AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files içindeki save0.sav (yuva başına bir dosya). Para, seviye, deneyim, yetenek puanları, açtığınız kira sözleşmeleri, yardımcılar, hediyeler ve sabotajlar ile her kiracının durumu. Önce oyunu kapatın.
+
+savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character, the gifts you can give them, and the medals and gifts of every level. Close the game first.
+= AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id> içindeki savedata.dat. Her karakterle içgörü, onlara verebileceğiniz hediyeler ve her bölümün madalyaları ile hediyeleri. Önce oyunu kapatın.
+
+sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points, your employees, and the components and modules in stock. Close the game first.
+= Saved Games\\Startup Company içindeki sg_<company>.json. Nakit, deneyim, araştırma puanları, çalışanlarınız ve stoktaki bileşenler ile modüller. Önce oyunu kapatın.
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\\VoidTrain\\Saved\\SaveGames. Research points, ammo, and the items in your backpack, on the train and at the depot. Close the game first.
+= %LOCALAPPDATA%\\VoidTrain\\Saved\\SaveGames altındaki bir SaveSlot veya Autosave klasöründe world.sav. Araştırma puanları, mühimmat ve sırt çantanızdaki, trendeki ve depodaki eşyalar. Önce oyunu kapatın.
+
 large — may take a while to open
 = büyük — açılması biraz sürebilir
 
@@ -2563,9 +2788,6 @@ neoverse_data from Steam\\userdata\\<account>\\994220\\remote. NEO coins, and th
 player.sav from %LOCALAPPDATA%\\Override\\Saved\\SaveGames. The coins you spend on skins and accessories. Close the game first.
 = %LOCALAPPDATA%\Override\Saved\SaveGames içindeki player.sav. Görünüm ve aksesuarlara harcadığın jetonlar. Önce oyunu kapat.
 
-savedata.dat from AppData\\LocalLow\\Little Flag Software, LLC\\Neon White\\<user id>. Insight with every character and the gifts you can give them. Close the game first.
-= AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id> içindeki savedata.dat. Her karakterle yakınlık ve verebileceğin hediyeler. Önce oyunu kapat.
-
 savegame.sav from Documents\\SavedGames\\Bleed\\Bleed\\AllPlayers. Money, health and energy bars, and the turbo charger. Close the game first.
 = Documents\SavedGames\Bleed\Bleed\AllPlayers içindeki savegame.sav. Para, can ve enerji çubukları ve turbo şarj. Önce oyunu kapat.
 
@@ -2935,9 +3157,6 @@ PlayerProfile00.sav from AppData\\Local\\Daedalic Entertainment GmbH\\Caravan. M
 
 PlayerSaveFile_1.json (one file per slot) from AppData\\LocalLow\\Eat Pant Games\\Teeto. Points, acts, costumes and the finds in every level. Close the game first.
 = AppData\LocalLow\Eat Pant Games\Teeto içindeki PlayerSaveFile_1.json (slot başına bir dosya). Puanlar, perdeler, kostümler ve her bölümde bulunanlar. Önce oyunu kapat.
-
-Profile.save from Steam\\userdata\\<account>\\306020\\local\\Data\\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings and the monkey lab. Close the game first.
-= Steam\userdata\<account>\306020\local\Data\Docs içindeki Profile.save. Maymun parası, jetonlar, rütbe, kule deneyimi, özel ajanlar, özel binalar ve maymun laboratuvarı. Önce oyunu kapat.
 
 Rank experience
 = Rütbe deneyimi
@@ -6909,9 +7128,6 @@ Parts repaired
 Pets waiting for a home
 = Yuva bekleyen hayvanlar
 
-PlayerProfile.sav from AppData\\Local\\hotwheels\\Saved\\SaveGames. Coins, gears and blind boxes. Close the game first.
-= AppData\Local\hotwheels\Saved\SaveGames içindeki PlayerProfile.sav. Jeton, dişli ve sürpriz kutular. Önce oyunu kapat.
-
 PlayerProfile.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Historic mode money and races won. Close the game first.
 = AppData\Local\motogp20\Saved\SaveGames içindeki PlayerProfile.sav. Tarihi mod parası ve kazanılan yarışlar. Önce oyunu kapat.
 
@@ -6989,9 +7205,6 @@ global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechani
 
 profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
 = AppData\Local\Quadriga Games\Police Force 2 içindeki profiles2.json. Her profilin puanı, vardiyası ve onayı. Önce oyunu kapat.
-
-saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables. Close the game first.
-= <oyun klasörü>\Binaries\Win32 içindeki saveGame1.sav (slot başına bir dosya). Gün, saat, can, güç, açlık, su, protein ve sebzeler. Önce oyunu kapat.
 
 savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
 = AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves içindeki savedata.json. Yetenek puanları, yetenek seviyeleri ve hayvan sahiplendirme. Önce oyunu kapat.
@@ -8069,9 +8282,6 @@ tf_saveData from the game's install folder. The towers and archers you unlocked,
 0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit and the collected totals. Close the game first.
 = Steam\userdata\<account>\334940\remote ya da AppData\Roaming\Villa Gorilla\Yoku's Island Express içindeki 0.save (1, 2). Meyveler ve toplananların toplamları. Önce oyunu kapat.
 
-A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, and the health and inventory of the first player. The drillship's storage stays in the Tree. Close the game first.
-= AppData\LocalLow\Volcanoid\Volcanoids\Saves içindeki *.sav. Dünyanın zorluk ayarları ile ilk oyuncunun canı ve envanteri. Matkap gemisinin deposu Ağaç sekmesinde kalır. Önce oyunu kapat.
-
 Acolyte
 = Acolyte
 
@@ -8660,9 +8870,6 @@ persistencesaveslot from Steam\\userdata\\<account>\\1140100\\remote. FAB chips,
 profile0.msav (one file per slot) from AppData\\Local\\Morbid\\savegame. Experience, skill points, sanity, potions and the level of every blessing. Close the game first.
 = AppData\Local\Morbid\savegame içindeki profile0.msav (slot başına bir dosya). Deneyim, yetenek puanları, akıl sağlığı, iksirler ve her kutsamanın seviyesi. Önce oyunu kapat.
 
-save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Money, level, experience, skill points and the leases, bank offers and storage you unlocked. Close the game first.
-= AppData\LocalLow\Ancient Forge Studio\The Tenants\Save Files içindeki save0.sav (slot başına bir dosya). Para, seviye, deneyim, yetenek puanları ve açılmış kira sözleşmeleri, banka teklifleri ile depolar. Önce oyunu kapat.
-
 save0.sav (one file per slot) from AppData\\LocalLow\\BOMBSERVICE\\Minoria\\saves. Money, level, experience, maximum health and the attack and defense figures. Items are kept as numbers and stay in the Tree. Close the game first.
 = AppData\LocalLow\BOMBSERVICE\Minoria\saves içindeki save0.sav (slot başına bir dosya). Para, seviye, deneyim, azami can ile saldırı ve savunma değerleri. Eşyalar numara olarak saklanır ve Ağaç sekmesinde kalır. Önce oyunu kapat.
 
@@ -8671,9 +8878,6 @@ save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experien
 
 savedata.bin from AppData\\Roaming\\Yacht Club Games\\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown. Close the game first.
 = AppData\Roaming\Yacht Club Games\Shovel Knight içindeki savedata.bin. Ilk on slotun altını, can ve büyü yükseltmeleri ve Showdown mücevherleri. Önce oyunu kapat.
-
-sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points and the components and modules in stock. Close the game first.
-= Saved Games\Startup Company içindeki sg_<company>.json. Para, deneyim, araştırma puanları ve stoktaki tüm bileşenler ile modüller. Önce oyunu kapat.
 
 slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair. Quills, T.W.I.T. Coins, butterflies and tonic ingredients. Close the game first.
 = AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair içindeki slot-patch-0.dat (1, 2). Tüyler, T.W.I.T. Coins, kelebekler ve tonik malzemeleri. Önce oyunu kapat.
@@ -10461,9 +10665,6 @@ Stamina drain rate
 
 Carried items
 = Taşınan eşyalar
-
-world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
-= %LOCALAPPDATA%\VoidTrain\Saved\SaveGames altındaki bir SaveSlot veya Autosave klasöründeki world.sav. Araştırma puanları, cephane ve sırt çantandaki eşyalar. Önce oyunu kapatın.
 
 Maps completed
 = Tamamlanan haritalar
@@ -54544,9 +54745,6 @@ Shadow coins
 Game screen: gols and the counts of materials, food and ammo in the bag
 = Oyun ekranı: gol ve çantadaki malzeme, yiyecek ve cephane sayıları
 
-A .save file. Gols and the counts of materials, food and ammo in the bag. Close the game first.
-= Bir .save dosyası. Gol ve çantadaki malzeme, yiyecek ve cephane sayıları. Önce oyunu kapat.
-
 Gols
 = Gol
 
@@ -55854,9 +56052,6 @@ Expertise
 Kogasa's upgrades
 = Kogasa'nın geliştirmeleri
 
-Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods. Close the game first.
-= Documents\gothic3 içindeki kayıtlar (.g3savcpdat, .g3savcpxdat veya .g3savdat); Forsaken Gods için Documents\Gothic3ForsakenGods. Aynı adlı küçük dosyada yalnızca yükleme menüsünün resmi var. Altın, seviye, deneyim, öğrenme puanları, yaşam enerjisi, dayanıklılık, mana ve altı nitelik, Forsaken Gods için de. Önce oyunu kapat.
-
 Game screen: gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods
 = Oyun ekranı: altın, seviye, deneyim, öğrenme puanları, yaşam enerjisi, dayanıklılık, mana ve altı nitelik, Forsaken Gods için de
 
@@ -56114,9 +56309,6 @@ The game.ssv file from the folder of a save. Cash, ammo, armor and weapons. Clos
 = Bir kaydın klasöründeki game.ssv dosyası. Nakit, cephane, zırh ve silahlar. Önce oyunu kapat.
 
 # Gothic
-
-The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= Bir kaydın klasöründen, bulunduğun dünyanın dosyası (örneğin WORLD.SAV). Nitelikler, öğrenme puanları ve eşyalar. Önce oyunu kapat.
 
 # Miasmata
 
@@ -60292,9 +60484,6 @@ the world file and SAVEDAT.SAV in the folder of each save
 
 Torches
 = Meşaleler
-
-The file of the world you are in, such as NEWWORLD.SAV, from the folder of a save. Attributes, learning points and items. Close the game first.
-= Bir kaydın klasöründen, bulunduğun dünyanın dosyası (örneğin NEWWORLD.SAV). Nitelikler, öğrenme puanları ve eşyalar. Önce oyunu kapat.
 
 Game screen: needs, medicine and the canteen in every save
 = Oyun ekranı: ihtiyaçlar, ilaçlar ve her kayıttaki matara

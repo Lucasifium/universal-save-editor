@@ -3422,38 +3422,10 @@ pub(crate) fn crc32_raw(mut c: u32, d: &[u8]) -> u32 {
     c
 }
 
-/// Where `needle` first appears in `hay`: `hay.windows(needle.len()).position(|w| w == needle)`,
-/// skipping eight positions at a time where the needle's first two bytes can't start.
+/// Where `needle` first appears in `hay`: `hay.windows(needle.len()).position(|w| w == needle)`, but faster.
 pub(crate) fn find_bytes(hay: &[u8], needle: &[u8]) -> Option<usize> {
-    let n = needle.len();
-    assert!(n > 0, "window size must be non-zero");
-    let last = hay.len().checked_sub(n)?;
-    let first = needle[0];
-    let second = needle.get(1).copied();
-    // A lane of `x` that is zero gets its top bit set here (other lanes may too, but no zero
-    // lane is missed).
-    let zeros = |x: u64| x.wrapping_sub(0x0101_0101_0101_0101) & !x & 0x8080_8080_8080_8080;
-    let word = |at: usize| hay.get(at..at + 8).map(|w| u64::from_le_bytes(w.try_into().unwrap()));
-    let mut i = 0;
-    while i <= last {
-        let a = word(i).map(|w| zeros(w ^ u64::from_ne_bytes([first; 8])));
-        let b = match second {
-            Some(s) => word(i + 1).map(|w| zeros(w ^ u64::from_ne_bytes([s; 8]))),
-            None => Some(u64::MAX),
-        };
-        if let (Some(a), Some(b)) = (a, b) {
-            if a & b == 0 {
-                i += 8;
-                continue;
-            }
-        }
-        let end = (i + 8).min(last + 1);
-        if let Some(j) = (i..end).find(|&j| hay[j] == first && &hay[j..j + n] == needle) {
-            return Some(j);
-        }
-        i = end;
-    }
-    None
+    assert!(!needle.is_empty(), "nothing to search for");
+    memchr::memmem::find(hay, needle)
 }
 
 #[cfg(test)]
