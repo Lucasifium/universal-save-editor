@@ -130,7 +130,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let buf = ranks(&members);
     let mut b = Builder::new(&buf);
     for (i, m) in members.iter().enumerate() {
-        let key = format!("Character {}", i + 1);
+        let key = (i + 1).to_string();
         b.info(&["Party", &key, "Name"], m.name.as_str());
         for (label, name) in [("Level", "Uber"), ("Melee", "Melee"), ("Ranged", "Ranged"), ("Nature magic", "Nature Magic"), ("Combat magic", "Combat Magic"), ("Strength", "Strength"), ("Dexterity", "Dexterity"), ("Intelligence", "Intelligence")] {
             if let Some(s) = m.skills.iter().find(|s| s.name == name) {
@@ -201,9 +201,9 @@ mod tests {
         assert!(looks(&d));
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
-        assert_eq!(doc.view["Party"]["Character 1"]["Name"], "Player");
-        assert_eq!(doc.view["Party"]["Character 1"]["Level"], 43);
-        assert_eq!(doc.view["Party"]["Character 2"]["Name"], "Princess Eva");
+        assert_eq!(doc.view["Party"]["1"]["Name"], "Player");
+        assert_eq!(doc.view["Party"]["1"]["Level"], 43);
+        assert_eq!(doc.view["Party"]["2"]["Name"], "Princess Eva");
         // A rank with a fraction isn't one the game gives.
         assert_eq!(doc.view["Character 1"].as_object().unwrap().len(), 4);
         assert!(doc.set("/Character 1/Power: Energy Orb", 4.into()).is_err());

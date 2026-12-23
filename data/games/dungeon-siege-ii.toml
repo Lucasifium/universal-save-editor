@@ -2,11 +2,11 @@ name = "Dungeon Siege II"
 tab = "Party"
 accent = [150, 80, 50]
 kind = "Dungeon Siege II save"
-markers = ["/Party/Character 1/Level"]
+markers = ["/Party/1/Level"]
 subtitle = '''A .ds2party from My Games\Dungeon Siege 2\Save. Skill and power ranks for everyone in the party. Close the game first.'''
 tiles = [
-    ["Name", "/Party/Character 1/Name"],
-    ["Level", "/Party/Character 1/Level"],
+    ["Name", "/Party/1/Name"],
+    ["Level", "/Party/1/Level"],
 ]
 
 [[tables]]
