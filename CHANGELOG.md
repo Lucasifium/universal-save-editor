@@ -12,6 +12,12 @@
 - The Alters: new screen for the resources and items in storage.
 - The Dungeon of Naheulbeuk: The Amulet of Chaos: new screen for gold, every hero's experience, points, health and astral energy, and the backpack.
 - Pacific Drive: new screen for anchor energy, fuel, car parts and tools.
+- Dungeon Siege II: new screen for the skill and power ranks of everyone in the party.
+- Rise of the Tomb Raider: new screen for experience, skill points, Byzantine coins, materials and ammo.
+- Shadow of the Tomb Raider: new screen for experience, skill points, gold pieces, materials and ammo.
+- Tomb Raider (2013): new screen for experience, skill points, salvage and ammo.
+- Divinity II: Developer's Cut: new screen for gold, experience, unspent points and attributes.
+- Divine Divinity: new screens for experience and attributes, and for the gold you carry.
 - Dark Cloud: new screen for gilda, characters, items and weapons (PlayStation 2).
 - God of War II: new screen for red orbs, health, magic and upgrades (PlayStation 2).
 - God of War (2005): new screen for red orbs, health, magic, rage and upgrades (PlayStation 2).

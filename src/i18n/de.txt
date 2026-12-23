@@ -60976,6 +60976,57 @@ Bag size
 Game screen: gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon
 = Spielansicht: Gilda, HP und Verteidigung der sechs Figuren, die Tasche, das Lager und die Werte jeder Waffe
 
+Unspent dragon skill points
+= Nicht verteilte Drachenfertigkeitspunkte
+
+inv.b0 from the save's folder. The gold your hero carries, up to 32,767. Carry some gold before you save. Experience and attributes are in data.000, in the same folder. Close the game first.
+= inv.b0 aus dem Ordner des Spielstands. Das Gold, das dein Held bei sich trägt, bis 32.767. Trage etwas Gold bei dir, bevor du speicherst. Erfahrung und Attribute stehen in data.000 im selben Ordner. Schließe vorher das Spiel.
+
+data.000 from the save's folder. Experience and attributes. Gold is in inv.b0, in the same folder. Close the game first.
+= data.000 aus dem Ordner des Spielstands. Erfahrung und Attribute. Das Gold steht in inv.b0 im selben Ordner. Schließe vorher das Spiel.
+
+savegame<NN>.dxg from the Savegames folder. Gold, experience, unspent points and attributes. Close the game first.
+= savegame<NN>.dxg aus dem Ordner Savegames. Gold, Erfahrung, nicht verteilte Punkte und Attribute. Schließe vorher das Spiel.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, salvage and the ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= save<n>.dat, lastcamp.dat oder lastauto.dat aus dem Steam-Ordner des Spiels. Erfahrung, Fertigkeitspunkte, Bergungsgut und Laras Munition. Schalte die Steam Cloud für das Spiel aus und schließe es vorher.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, Byzantine coins, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= save<n>.dat, lastcamp.dat oder lastauto.dat aus dem Steam-Ordner des Spiels. Erfahrung, Fertigkeitspunkte, byzantinische Münzen sowie Laras Materialien und Munition. Schalte die Steam Cloud für das Spiel aus und schließe es vorher.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, gold pieces, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= save<n>.dat, lastcamp.dat oder lastauto.dat aus dem Steam-Ordner des Spiels. Erfahrung, Fertigkeitspunkte, Goldstücke sowie Laras Materialien und Munition. Schalte die Steam Cloud für das Spiel aus und schließe es vorher.
+
+Game screen: gold, experience, unspent attribute and skill points, and the five attributes
+= Spielansicht: Gold, Erfahrung, nicht verteilte Attribut- und Fertigkeitspunkte und die fünf Attribute
+
+Game screen: experience and attributes, and the gold your hero carries
+= Spielansicht: Erfahrung und Attribute sowie das Gold, das dein Held bei sich trägt
+
+Game screen: experience, skill points, salvage and ammo
+= Spielansicht: Erfahrung, Fertigkeitspunkte, Bergungsgut und Munition
+
+Game screen: experience, skill points, Byzantine coins, materials and ammo
+= Spielansicht: Erfahrung, Fertigkeitspunkte, byzantinische Münzen, Materialien und Munition
+
+Game screen: experience, skill points, gold pieces, materials and ammo
+= Spielansicht: Erfahrung, Fertigkeitspunkte, Goldstücke, Materialien und Munition
+
+Character 4
+= Charakter 4
+
+Character 5
+= Charakter 5
+
+Character 6
+= Charakter 6
+
+A .ds2party from My Games\Dungeon Siege 2\Save. Skill and power ranks for everyone in the party. Close the game first.
+= Eine .ds2party aus My Games\Dungeon Siege 2\Save. Ränge der Fertigkeiten und Kräfte für alle in der Gruppe. Schließe vorher das Spiel.
+
+Game screen: skill and power ranks for every character in the party, up to 20 and 3. Levels and attributes are shown
+= Spielansicht: Ränge der Fertigkeiten und Kräfte für jeden Charakter der Gruppe, bis 20 und 3. Stufen und Attribute werden angezeigt
+
 odsave1.sav from %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools. Close the game first.
 = odsave1.sav aus %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Stabile, instabile und verdorbene Ankerenergie, Gesundheit, Treibstoff, Zustand und Verschleiß jedes Autoteils sowie die Haltbarkeit der Werkzeuge. Schließe zuerst das Spiel.
 

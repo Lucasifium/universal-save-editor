@@ -60972,6 +60972,57 @@ Bag size
 Game screen: gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon
 = Экран игры: гилды, HP и защита шести персонажей, сумка, склад и характеристики каждого оружия
 
+Unspent dragon skill points
+= Неизрасходованные очки навыков дракона
+
+inv.b0 from the save's folder. The gold your hero carries, up to 32,767. Carry some gold before you save. Experience and attributes are in data.000, in the same folder. Close the game first.
+= inv.b0 из папки сохранения. Золото, которое несёт герой, до 32 767. Перед сохранением возьмите с собой немного золота. Опыт и характеристики находятся в data.000 в той же папке. Сначала закройте игру.
+
+data.000 from the save's folder. Experience and attributes. Gold is in inv.b0, in the same folder. Close the game first.
+= data.000 из папки сохранения. Опыт и характеристики. Золото находится в inv.b0 в той же папке. Сначала закройте игру.
+
+savegame<NN>.dxg from the Savegames folder. Gold, experience, unspent points and attributes. Close the game first.
+= savegame<NN>.dxg из папки Savegames. Золото, опыт, неизрасходованные очки и характеристики. Сначала закройте игру.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, salvage and the ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= save<n>.dat, lastcamp.dat или lastauto.dat из папки игры в Steam. Опыт, очки навыков, детали и боеприпасы Лары. Отключите Steam Cloud для игры и сначала закройте её.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, Byzantine coins, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= save<n>.dat, lastcamp.dat или lastauto.dat из папки игры в Steam. Опыт, очки навыков, византийские монеты, материалы и боеприпасы Лары. Отключите Steam Cloud для игры и сначала закройте её.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, gold pieces, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= save<n>.dat, lastcamp.dat или lastauto.dat из папки игры в Steam. Опыт, очки навыков, золотые монеты, материалы и боеприпасы Лары. Отключите Steam Cloud для игры и сначала закройте её.
+
+Game screen: gold, experience, unspent attribute and skill points, and the five attributes
+= Экран игры: золото, опыт, неизрасходованные очки характеристик и навыков и пять характеристик
+
+Game screen: experience and attributes, and the gold your hero carries
+= Экран игры: опыт и характеристики, а также золото, которое несёт герой
+
+Game screen: experience, skill points, salvage and ammo
+= Экран игры: опыт, очки навыков, детали и боеприпасы
+
+Game screen: experience, skill points, Byzantine coins, materials and ammo
+= Экран игры: опыт, очки навыков, византийские монеты, материалы и боеприпасы
+
+Game screen: experience, skill points, gold pieces, materials and ammo
+= Экран игры: опыт, очки навыков, золотые монеты, материалы и боеприпасы
+
+Character 4
+= Персонаж 4
+
+Character 5
+= Персонаж 5
+
+Character 6
+= Персонаж 6
+
+A .ds2party from My Games\Dungeon Siege 2\Save. Skill and power ranks for everyone in the party. Close the game first.
+= Файл .ds2party из My Games\Dungeon Siege 2\Save. Ранги навыков и сил всей группы. Сначала закройте игру.
+
+Game screen: skill and power ranks for every character in the party, up to 20 and 3. Levels and attributes are shown
+= Экран игры: ранги навыков и сил каждого персонажа группы, до 20 и 3. Уровни и характеристики показаны
+
 odsave1.sav from %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools. Close the game first.
 = odsave1.sav из %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Стабильная, нестабильная и искажённая энергия якорей, здоровье, топливо, состояние и износ каждой детали машины и прочность инструментов. Сначала закройте игру.
 

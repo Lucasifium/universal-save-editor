@@ -60974,6 +60974,57 @@ Bag size
 Game screen: gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon
 = Tela do jogo: gilda, HP e defesa dos seis personagens, a bolsa, o depósito e os atributos de cada arma
 
+Unspent dragon skill points
+= Pontos de habilidade de dragão não gastos
+
+inv.b0 from the save's folder. The gold your hero carries, up to 32,767. Carry some gold before you save. Experience and attributes are in data.000, in the same folder. Close the game first.
+= inv.b0 da pasta do save. O ouro que seu herói carrega, até 32.767. Carregue um pouco de ouro antes de salvar. A experiência e os atributos ficam em data.000, na mesma pasta. Feche o jogo antes.
+
+data.000 from the save's folder. Experience and attributes. Gold is in inv.b0, in the same folder. Close the game first.
+= data.000 da pasta do save. Experiência e atributos. O ouro fica em inv.b0, na mesma pasta. Feche o jogo antes.
+
+savegame<NN>.dxg from the Savegames folder. Gold, experience, unspent points and attributes. Close the game first.
+= savegame<NN>.dxg da pasta Savegames. Ouro, experiência, pontos não gastos e atributos. Feche o jogo antes.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, salvage and the ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= save<n>.dat, lastcamp.dat ou lastauto.dat da pasta do jogo no Steam. Experiência, pontos de habilidade, sucata e a munição que Lara carrega. Desative o Steam Cloud para o jogo e feche-o antes.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, Byzantine coins, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= save<n>.dat, lastcamp.dat ou lastauto.dat da pasta do jogo no Steam. Experiência, pontos de habilidade, moedas bizantinas e os materiais e a munição que Lara carrega. Desative o Steam Cloud para o jogo e feche-o antes.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, gold pieces, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= save<n>.dat, lastcamp.dat ou lastauto.dat da pasta do jogo no Steam. Experiência, pontos de habilidade, peças de ouro e os materiais e a munição que Lara carrega. Desative o Steam Cloud para o jogo e feche-o antes.
+
+Game screen: gold, experience, unspent attribute and skill points, and the five attributes
+= Tela do jogo: ouro, experiência, pontos de atributo e de habilidade não gastos e os cinco atributos
+
+Game screen: experience and attributes, and the gold your hero carries
+= Tela do jogo: experiência e atributos, e o ouro que seu herói carrega
+
+Game screen: experience, skill points, salvage and ammo
+= Tela do jogo: experiência, pontos de habilidade, sucata e munição
+
+Game screen: experience, skill points, Byzantine coins, materials and ammo
+= Tela do jogo: experiência, pontos de habilidade, moedas bizantinas, materiais e munição
+
+Game screen: experience, skill points, gold pieces, materials and ammo
+= Tela do jogo: experiência, pontos de habilidade, peças de ouro, materiais e munição
+
+Character 4
+= Personagem 4
+
+Character 5
+= Personagem 5
+
+Character 6
+= Personagem 6
+
+A .ds2party from My Games\Dungeon Siege 2\Save. Skill and power ranks for everyone in the party. Close the game first.
+= Um .ds2party de My Games\Dungeon Siege 2\Save. Níveis de habilidades e poderes de todo o grupo. Feche o jogo antes.
+
+Game screen: skill and power ranks for every character in the party, up to 20 and 3. Levels and attributes are shown
+= Tela do jogo: níveis de habilidades e poderes de cada personagem do grupo, até 20 e 3. Os níveis dos personagens e os atributos são mostrados
+
 odsave1.sav from %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools. Close the game first.
 = odsave1.sav de %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Energia de âncora estável, instável e corrompida, saúde, combustível, a saúde e o desgaste de cada peça do carro e a durabilidade das ferramentas. Feche o jogo primeiro.
 

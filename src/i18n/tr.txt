@@ -60972,6 +60972,57 @@ Bag size
 Game screen: gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon
 = Oyun ekranı: gilda, altı karakterin HP ve savunması, çanta, depo ve her silahın özellikleri
 
+Unspent dragon skill points
+= Harcanmamış ejderha beceri puanları
+
+inv.b0 from the save's folder. The gold your hero carries, up to 32,767. Carry some gold before you save. Experience and attributes are in data.000, in the same folder. Close the game first.
+= Kaydın klasöründeki inv.b0. Kahramanının taşıdığı altın, en fazla 32.767. Kaydetmeden önce üzerinde biraz altın bulundur. Deneyim ve nitelikler aynı klasördeki data.000 dosyasında. Önce oyunu kapat.
+
+data.000 from the save's folder. Experience and attributes. Gold is in inv.b0, in the same folder. Close the game first.
+= Kaydın klasöründeki data.000. Deneyim ve nitelikler. Altın aynı klasördeki inv.b0 dosyasında. Önce oyunu kapat.
+
+savegame<NN>.dxg from the Savegames folder. Gold, experience, unspent points and attributes. Close the game first.
+= Savegames klasöründeki savegame<NN>.dxg. Altın, deneyim, harcanmamış puanlar ve nitelikler. Önce oyunu kapat.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, salvage and the ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= Oyunun Steam klasöründeki save<n>.dat, lastcamp.dat veya lastauto.dat. Deneyim, beceri puanları, hurda ve Lara'nın taşıdığı cephane. Oyun için Steam Cloud'u kapat ve önce oyundan çık.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, Byzantine coins, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= Oyunun Steam klasöründeki save<n>.dat, lastcamp.dat veya lastauto.dat. Deneyim, beceri puanları, Bizans sikkeleri ve Lara'nın taşıdığı malzemelerle cephane. Oyun için Steam Cloud'u kapat ve önce oyundan çık.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, gold pieces, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= Oyunun Steam klasöründeki save<n>.dat, lastcamp.dat veya lastauto.dat. Deneyim, beceri puanları, altın parçaları ve Lara'nın taşıdığı malzemelerle cephane. Oyun için Steam Cloud'u kapat ve önce oyundan çık.
+
+Game screen: gold, experience, unspent attribute and skill points, and the five attributes
+= Oyun ekranı: altın, deneyim, harcanmamış nitelik ve beceri puanları ve beş nitelik
+
+Game screen: experience and attributes, and the gold your hero carries
+= Oyun ekranı: deneyim ve nitelikler, ayrıca kahramanının taşıdığı altın
+
+Game screen: experience, skill points, salvage and ammo
+= Oyun ekranı: deneyim, beceri puanları, hurda ve cephane
+
+Game screen: experience, skill points, Byzantine coins, materials and ammo
+= Oyun ekranı: deneyim, beceri puanları, Bizans sikkeleri, malzemeler ve cephane
+
+Game screen: experience, skill points, gold pieces, materials and ammo
+= Oyun ekranı: deneyim, beceri puanları, altın parçaları, malzemeler ve cephane
+
+Character 4
+= Karakter 4
+
+Character 5
+= Karakter 5
+
+Character 6
+= Karakter 6
+
+A .ds2party from My Games\Dungeon Siege 2\Save. Skill and power ranks for everyone in the party. Close the game first.
+= My Games\Dungeon Siege 2\Save klasöründeki bir .ds2party. Gruptaki herkesin beceri ve güç dereceleri. Önce oyunu kapat.
+
+Game screen: skill and power ranks for every character in the party, up to 20 and 3. Levels and attributes are shown
+= Oyun ekranı: gruptaki her karakterin beceri ve güç dereceleri, en fazla 20 ve 3. Seviyeler ve nitelikler gösterilir
+
 odsave1.sav from %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools. Close the game first.
 = %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames içindeki odsave1.sav. Kararlı, kararsız ve bozulmuş çapa enerjisi, sağlık, yakıt, her araba parçasının sağlığı ve aşınması ile aletlerin dayanıklılığı. Önce oyunu kapat.
 

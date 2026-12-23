@@ -60977,6 +60977,57 @@ Bag size
 Game screen: gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon
 = 게임 화면: 길더, 캐릭터 6명의 HP와 방어, 가방, 창고, 모든 무기의 능력치
 
+Unspent dragon skill points
+= 남은 드래곤 기술 포인트
+
+inv.b0 from the save's folder. The gold your hero carries, up to 32,767. Carry some gold before you save. Experience and attributes are in data.000, in the same folder. Close the game first.
+= 세이브 폴더의 inv.b0. 주인공이 가진 골드(최대 32,767). 저장하기 전에 골드를 조금 지니고 있으세요. 경험치와 능력치는 같은 폴더의 data.000에 있습니다. 먼저 게임을 종료하세요.
+
+data.000 from the save's folder. Experience and attributes. Gold is in inv.b0, in the same folder. Close the game first.
+= 세이브 폴더의 data.000. 경험치와 능력치. 골드는 같은 폴더의 inv.b0에 있습니다. 먼저 게임을 종료하세요.
+
+savegame<NN>.dxg from the Savegames folder. Gold, experience, unspent points and attributes. Close the game first.
+= Savegames 폴더의 savegame<NN>.dxg. 골드, 경험치, 남은 포인트와 능력치. 먼저 게임을 종료하세요.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, salvage and the ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= 게임의 Steam 폴더에 있는 save<n>.dat, lastcamp.dat 또는 lastauto.dat. 경험치, 기술 포인트, 고철, 라라가 가진 탄약. 이 게임의 Steam 클라우드를 끄고 먼저 게임을 종료하세요.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, Byzantine coins, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= 게임의 Steam 폴더에 있는 save<n>.dat, lastcamp.dat 또는 lastauto.dat. 경험치, 기술 포인트, 비잔틴 동전, 라라가 가진 재료와 탄약. 이 게임의 Steam 클라우드를 끄고 먼저 게임을 종료하세요.
+
+save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, gold pieces, and the materials and ammo Lara carries. Turn off Steam Cloud for the game and close it first.
+= 게임의 Steam 폴더에 있는 save<n>.dat, lastcamp.dat 또는 lastauto.dat. 경험치, 기술 포인트, 금화, 라라가 가진 재료와 탄약. 이 게임의 Steam 클라우드를 끄고 먼저 게임을 종료하세요.
+
+Game screen: gold, experience, unspent attribute and skill points, and the five attributes
+= 게임 화면: 골드, 경험치, 남은 능력치 포인트와 기술 포인트, 다섯 가지 능력치
+
+Game screen: experience and attributes, and the gold your hero carries
+= 게임 화면: 경험치와 능력치, 주인공이 가진 골드
+
+Game screen: experience, skill points, salvage and ammo
+= 게임 화면: 경험치, 기술 포인트, 고철, 탄약
+
+Game screen: experience, skill points, Byzantine coins, materials and ammo
+= 게임 화면: 경험치, 기술 포인트, 비잔틴 동전, 재료, 탄약
+
+Game screen: experience, skill points, gold pieces, materials and ammo
+= 게임 화면: 경험치, 기술 포인트, 금화, 재료, 탄약
+
+Character 4
+= 캐릭터 4
+
+Character 5
+= 캐릭터 5
+
+Character 6
+= 캐릭터 6
+
+A .ds2party from My Games\Dungeon Siege 2\Save. Skill and power ranks for everyone in the party. Close the game first.
+= My Games\Dungeon Siege 2\Save의 .ds2party 파일. 파티원 모두의 기술과 파워 랭크. 먼저 게임을 종료하세요.
+
+Game screen: skill and power ranks for every character in the party, up to 20 and 3. Levels and attributes are shown
+= 게임 화면: 파티의 모든 캐릭터의 기술과 파워 랭크(최대 20과 3). 레벨과 능력치도 표시됩니다
+
 odsave1.sav from %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools. Close the game first.
 = %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames의 odsave1.sav. 안정, 불안정, 오염된 앵커 에너지, 체력, 연료, 자동차 부품별 내구력과 마모, 도구의 내구도. 먼저 게임을 종료하세요.
 
