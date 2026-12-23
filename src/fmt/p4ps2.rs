@@ -63,7 +63,7 @@ impl Parts {
         let mut at = FIRST;
         while d.len() == LEN {
             let (id, n) = (u32_at(d, at)?, u32_at(d, at + 4)? as usize);
-            let next = at.checked_add(8 + n).filter(|&e| n > 0 && e <= LEN)?;
+            let next = n.checked_add(8).and_then(|s| at.checked_add(s)).filter(|&e| n > 0 && e <= LEN)?;
             list.push((id, at + 8, n));
             if id == SUM {
                 let parts = Parts(list);

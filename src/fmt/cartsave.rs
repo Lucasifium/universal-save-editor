@@ -78,7 +78,7 @@ fn sharkport(d: &[u8]) -> Option<Kind> {
     }
     let mut at = 21usize;
     for _ in 0..3 {
-        at = at.checked_add(4 + le32(d, at)? as usize).filter(|&a| a < d.len())?;
+        at = (at + 4).checked_add(le32(d, at)? as usize).filter(|&a| a < d.len())?;
     }
     let size = le32(d, at)? as usize;
     let body = d.get(at + 4..(at + 4).checked_add(size)?)?;

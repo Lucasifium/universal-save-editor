@@ -2011,10 +2011,18 @@ impl<'a> JsonOnce<'a> {
 
 /// Whether the editor has a screen for this save on its own.
 fn has_screen(save: &[u8]) -> bool {
-    match &decode_with(save, &Options::default()).content {
+    thread_local!(static LOOKING: std::cell::Cell<bool> = const { std::cell::Cell::new(false) });
+    // A container inside the save doesn't look into its own saves again: files nested many
+    // times over would take twice as long at every level.
+    if LOOKING.replace(true) {
+        return false;
+    }
+    let found = match &decode_with(save, &Options::default()).content {
         Content::Tree(t) => crate::game_ui::detect(&t.kind_name, &t.view).is_some(),
         _ => false,
-    }
+    };
+    LOOKING.set(false);
+    found
 }
 
 /// Of the saves in one container, the first with a screen of its own, else the first.

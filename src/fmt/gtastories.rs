@@ -82,7 +82,7 @@ fn places(d: &[u8]) -> Option<(&'static Game, [usize; 3])> {
         let head = d.get(at..at + 8).filter(|h| &h[..4] == *name)?;
         let n = u32::from_le_bytes(head[4..].try_into().ok()?) as usize;
         *f = (at + 8, n);
-        at = at.checked_add(8 + n).filter(|&e| e <= d.len() - 4)?;
+        at = (at + 8).checked_add(n).filter(|&e| e <= d.len() - 4)?;
     }
     ((found[0].1, found[3].1, found[4].1) == (g.simple, 400, g.stats)).then_some((g, [found[0].0, found[3].0, found[4].0]))
 }
