@@ -73,15 +73,57 @@ pub(super) const MON_BAZOU: Spec = Spec {
     accent: (200, 90, 50),
     kind: Some(".NET BinaryFormatter (PlayerData)"),
     markers: &["/intCash", "/Poutine"],
-    subtitle: "marguerite.txt from a save's folder in AppData\\LocalLow\\<company>\\Mon Bazou (.NET BinaryFormatter, read and written in place). Cash, the player's meters and the game mode. Close the game first.",
+    subtitle: "Open marguerite.txt from a save's folder for the player, and braaaap.txt beside it for the vehicles. Close the game first.",
     tiles: &[("Cash", "/intCash"), ("Energy", "/Energy"), ("Anxiety", "/Anxiety")],
     sections: &[
         Section { title: "Money", rows: &[("Cash", "/intCash"), ("Spent at the traveling van", "/CashSpentAtTravelingVan")] },
         Section { title: "Meters", rows: &[("Maple syrup", "/MappleSyrup"), ("Poutine", "/Poutine"), ("Energy", "/Energy"), ("Anxiety", "/Anxiety")] },
         Section { title: "Game", rows: &[("Hard mode", "/gameSaveData/isHardMode"), ("Permadeath", "/gameSaveData/isPermadeath"), ("Cheats activated", "/isCheatsActivated")] },
+        Section { title: "Day and time", rows: &[("Day", "/NumberOfDays"), ("Hour", "/Hour"), ("Minute", "/Minute")] },
+        Section {
+            title: tx("Sugar shack"),
+            rows: &[
+                (tx("Water in the tank"), "/WaterLevelInTank"), (tx("Water in the evaporator"), "/WaterLevelInEvap"), (tx("Syrup"), "/SyrupLevel"),
+                (tx("Lids at the canning machine"), "/CrimpingMachine_LidsAmount"), (tx("Logs on the slab"), "/AmountOfLogOnTheSlab"),
+            ],
+        },
+        Section {
+            title: tx("Property"),
+            rows: &[
+                (tx("Unpaid electricity bill"), "/hydroData/BillToPay"), (tx("Fuel in the generator"), "/Generator_Fuel"), (tx("Fuel in the speedway tank"), "/speedwayData/StorageFuelTank"),
+                (tx("Cheese curds at the fryer"), "/homeData/Fryer_FromageCurdsIn"), (tx("Compost at the cottage"), "/homeData/Cottage_Compost_Compost"), (tx("Fertilizer at the cottage"), "/homeData/Cottage_Compost_Fertilizer"),
+                (tx("Fertilizer in the bunker"), "/dealerBunkerData/FertilizerAmounInReservoir"),
+            ],
+        },
+        Section {
+            title: "Records",
+            rows: &[(tx("Best drag time"), "/speedwayData/Player_Best_Drag"), (tx("Best track time"), "/speedwayData/Player_Best_Track"), (tx("Best oval time"), "/speedwayData/Player_Best_Oval"), (tx("Derbies won"), "/speedwayData/DerbyWon")],
+        },
     ],
     lists: &[],
     tables: &[],
+};
+pub(super) const MON_BAZOU_VEHICLES: Spec = Spec {
+    name: "Mon Bazou: vehicles",
+    tab: "Vehicles",
+    accent: (200, 90, 50),
+    kind: Some(".NET BinaryFormatter"),
+    markers: &["/0/TotalKM", "/0/FuelLevel", "/0/InteriorLightMode"],
+    subtitle: tx("braaaap.txt from a save's folder. Your cash is in marguerite.txt beside it. Close the game first."),
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[Table {
+        title: "Vehicles",
+        path: "",
+        name: &["/id"],
+        cols: &[("Fuel", "/FuelLevel"), (tx("Distance (km)"), "/TotalKM"), (tx("Plate"), "/PlateText")],
+        only: &[],
+        names: &[
+            ("MainVehicle", tx("Main car")), ("OlTruck", "Ol' Truck"), ("SmollATV", "Smoll ATV"), ("LeMissile", "Le Missile"), ("Racecar", tx("Race car")), ("Buggy", "Buggy"),
+            ("SmallCruiser", "Small Cruiser"), ("AluminiumTrailer", tx("Aluminium trailer")), ("DollyTrailer", tx("Dolly trailer")), ("WoodSplitter", tx("Wood splitter")),
+        ],
+    }],
 };
 // ------------------------------------------------------------------ Dead Island
 
@@ -91,11 +133,16 @@ pub(super) const DEAD_ISLAND: Spec = Spec {
     accent: (200, 60, 50),
     kind: None,
     markers: &["/Money", "/Level", "/Maximum health"],
-    subtitle: "save_N.sav from the game's remote\\out\\save folder (the gzip wrapper is removed and put back; only these four values are shown and the rest of the file is kept). Money, level and health. Close the game first.",
+    subtitle: tx("Close the game before you save here. What you carry and what is in storage are in the same lists."),
     tiles: &[("Money", "/Money"), ("Level", "/Level"), ("Health", "/Health")],
     sections: &[Section { title: "Survivor", rows: &[("Money", "/Money"), ("Level", "/Level"), ("Maximum health", "/Maximum health"), ("Health", "/Health")] }],
     lists: &[],
-    tables: &[],
+    tables: &[
+        Table { title: tx("Melee weapons"), path: "/Melee weapons", name: &["/Name"], cols: &[(tx("Condition"), "/Condition"), ("Upgrades", "/Upgrades")], only: &[], names: &[] },
+        Table { title: tx("Firearms"), path: "/Firearms", name: &["/Name"], cols: &[(tx("Rounds loaded"), "/Rounds loaded"), ("Upgrades", "/Upgrades")], only: &[], names: &[] },
+        Table { title: tx("Crafting parts"), path: "/Crafting parts", name: &["/Name"], cols: &[("Amount", "/Amount")], only: &[], names: &[] },
+        Table { title: tx("Supplies"), path: "/Supplies", name: &["/Name"], cols: &[("Amount", "/Amount")], only: &[], names: &[] },
+    ],
 };
 
 // ------------------------------------------------------------------ Kid Icarus: Uprising and Team Kirby Clash Deluxe
@@ -188,9 +235,11 @@ pub(super) const POLICE_SIM: Spec = Spec {
     markers: &["/CareerData/DistrictsProgress", "/StatisticalData/PlaytimeSeconds"],
     subtitle: "Career_0.sav from %LOCALAPPDATA%\\Boston\\Saved\\SaveGames (Unreal GVAS). Play time, shifts, and each district's experience and duty stars. Close the game first.",
     tiles: &[("Play time (seconds)", "/StatisticalData/PlaytimeSeconds"), ("Shifts played", "/StatisticalData/NumShiftsPlayed"), ("Encounters", "/StatisticalData/NumTotalEncounters")],
-    sections: &[Section { title: "Career", rows: &[("Play time (seconds)", "/StatisticalData/PlaytimeSeconds"), ("Shifts played", "/StatisticalData/NumShiftsPlayed"), ("Days taken off", "/StatisticalData/NumDaysTakenOff"), ("Encounters", "/StatisticalData/NumTotalEncounters")] }],
+    sections: &[Section { title: "Career", rows: &[("Play time (seconds)", "/StatisticalData/PlaytimeSeconds"), ("Shifts played", "/StatisticalData/NumShiftsPlayed"), ("Days taken off", "/StatisticalData/NumDaysTakenOff"), ("Encounters", "/StatisticalData/NumTotalEncounters"), (tx("Week"), "/CareerData/CurrentWeek")] },
+        Section { title: tx("Shift and equipment"), rows: &[(tx("Conduct points"), "/ActiveShiftData/PendingPlayerScore/ConductPoints"), (tx("Handcuffs"), "/ActiveShiftData/PlayerInventory/NumberOfHandcuffs"), (tx("Taser cartridges"), "/ActiveShiftData/PlayerInventory/TaserGunAmmo"), (tx("Rounds in the gun"), "/ActiveShiftData/PlayerInventory/LoadedGunAmmo"), (tx("Spare magazines"), "/ActiveShiftData/PlayerInventory/SpareGunClips")] },
+    ],
     lists: &[],
-    tables: &[Table { title: "Districts", path: "/CareerData/DistrictsProgress", name: &[], only: &[], cols: &[("Unlocked", "/bIsUnlocked"), ("Experience", "/Xp"), ("Duty stars", "/DutyStars")], names: &[] }],
+    tables: &[Table { title: "Districts", path: "/CareerData/DistrictsProgress", name: &["/District"], only: &["!EDistrict::Dev_FeatureMap"], cols: &[("Unlocked", "/bIsUnlocked"), ("Experience", "/Xp"), ("Duty stars", "/DutyStars")], names: &[("EDistrict::MeltingPot", "Melting Pot"), ("EDistrict::FreeRoam", "Free Roam")] }],
 };
 
 // ------------------------------------------------------------------ Aliens: Fireteam Elite

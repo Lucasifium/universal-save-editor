@@ -649,6 +649,16 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
             p.spans.push(Span { start: 0, end: 0, kind: Kind::Table });
         }
     }
+    if root.get("heroes").is_some() {
+        // Kingdom Rush Alliance: the upgrades bought, one list of numbers for each tree.
+        for (tree, _) in super::kingdom_rush_names::UPGRADES {
+            let ptr = format!("/upgrades/{tree}");
+            if root.pointer(&ptr).is_some_and(Value::is_object) {
+                p.editable.insert(ptr, p.spans.len());
+                p.spans.push(Span { start: 0, end: 0, kind: Kind::Table });
+            }
+        }
+    }
     dont_starve_tables(&root, "/playerinfo/data", &mut p.spans, &mut p.editable);
     let backend = LuaBackend { raw: text.to_string(), spans: p.spans, globals };
     Ok(TreeDoc::new(root, p.editable, "Lua table", Box::new(backend)))
