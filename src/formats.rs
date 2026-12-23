@@ -1064,6 +1064,7 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
         // saves for it.)
         Some(Layer::Dqb2 { .. }) => fmt::dqb2::parse(&data).ok(),
         Some(Layer::Framed(fmt::framed::Frame::Plague(_))) => fmt::plague::parse(&data).ok(),
+        Some(Layer::Framed(fmt::framed::Frame::SwitchBlob { .. })) => fmt::rl1::parse_player(&data).or_else(|_| fmt::saltsanc::parse(&data)).ok(),
         Some(_) if layers.iter().any(|l| matches!(l, Layer::ZipEntry { name, .. } if name == "save.json")) && layers.iter().any(|l| matches!(l, Layer::Framed(fmt::framed::Frame::Constance))) => fmt::constance::parse(&data),
         // Europa Universalis IV and Crusader Kings II keep the date and the player beside
         // the game state, in the archive's `meta` entry.

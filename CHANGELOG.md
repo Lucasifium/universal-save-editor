@@ -17,6 +17,7 @@
 - It Takes Two saves no longer open as Split Fiction.
 - Dark Souls III: the two flasks keep at least one use between them, and an Elden Ring spell can't be memorised twice.
 - Unnamed items in Skyrim and Fallout 4 no longer accept a count of 0, which could not be saved.
+- Switch saves now open on their game screens for A Hat in Time, Bayonetta, FEZ, Gear.Club Unlimited 2, Inscryption, Minecraft Dungeons, Monster Sanctuary, Moonlighter, Ori and the Blind Forest, Phoenix Wright: Ace Attorney Trilogy, Rogue Legacy, Salt and Sanctuary and The Messenger.
 
 ## 0.9.17
 

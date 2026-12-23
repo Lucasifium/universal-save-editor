@@ -608,6 +608,26 @@ pub(super) const MOONLIGHTER: Spec = Spec {
     ],
 };
 
+/// The Switch version keeps every save slot in one file.
+pub(super) const MOONLIGHTER_SWITCH: Spec = Spec {
+    name: "Moonlighter",
+    tab: "Will",
+    accent: (226, 160, 56),
+    kind: None,
+    markers: &["/gameSlots", "/globalAchievementStats"],
+    subtitle: "The gameslot file in the game's save folder. Enchantment levels run 0 to 3. Gold is Will's gold; the banker's invested money is separate.",
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[
+        Table { title: "Save slots", path: "/gameSlots", name: &[], only: &[], cols: &[("Gold", "/willGold"), ("Days passed", "/daysPassed"), ("Money invested with the banker", "/bankerSaveInfo/moneyInvested")], names: &[] },
+        Table { title: "Backpack", path: "/gameSlots/0/willInventory", name: &["/name"], only: &["!"], cols: &[("Quantity", "/quantity"), ("Enchantment level", "/enchantmentLevel")], names: &[] },
+        Table { title: "Equipped", path: "/gameSlots/0/willEquippedItems", name: &["/name"], only: &["!"], cols: &[("Quantity", "/quantity"), ("Enchantment level", "/enchantmentLevel")], names: &[] },
+        Table { title: "Backpack, save slot 2", path: "/gameSlots/1/willInventory", name: &["/name"], only: &["!"], cols: &[("Quantity", "/quantity"), ("Enchantment level", "/enchantmentLevel")], names: &[] },
+        Table { title: "Backpack, save slot 3", path: "/gameSlots/2/willInventory", name: &["/name"], only: &["!"], cols: &[("Quantity", "/quantity"), ("Enchantment level", "/enchantmentLevel")], names: &[] },
+    ],
+};
+
 /// The backpack's crafting materials with their stack sizes, from the Crafting Materials page of
 /// the Moonlighter wiki and each item's own page ("Flamable Dust" is the game's own spelling).
 pub(in crate::game_ui::simple) const MOONLIGHTER_BACKPACK: List = List {
