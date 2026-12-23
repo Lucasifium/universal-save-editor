@@ -10,6 +10,8 @@
 //! OpenRCT2 (GPL-3.0); see THIRD_PARTY_NOTICES.md.
 
 use super::fields::{Builder, Checksum, Kind};
+use super::sv6_names::RIDES;
+use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::sync::Arc;
 
@@ -25,6 +27,39 @@ const INITIAL_CASH: usize = 32;
 const LOAN: usize = 36;
 const FEE: usize = 44;
 const MAX_LOAN: usize = 3380;
+const LOAN_HASH: usize = 5128;
+const FLAGS: usize = 40;
+const RESEARCH: usize = 67;
+const GUEST_HAPPINESS: usize = 3373;
+const GUEST_CASH: usize = 3384;
+const GUEST_HUNGER: usize = 3386;
+const GUEST_THIRST: usize = 3387;
+const OBJECTIVE: usize = 3388;
+const OBJECTIVE_YEAR: usize = 3389;
+const OBJECTIVE_MONEY: usize = 3392;
+const OBJECTIVE_GUESTS: usize = 3396;
+const LAND_PRICE: usize = 5044;
+const RIGHTS_PRICE: usize = 5046;
+const CASUALTIES: usize = 5234;
+const INTEREST: usize = 8078;
+/// Names the player gave, 1,024 of 32 bytes.
+const NAMES: usize = 13624;
+const RIDES_AT: usize = 46396;
+const RIDE: usize = 0x260;
+
+/// Rules of the park, by bit of its flags.
+const RULES: &[(u32, &str)] = &[
+    (2, tx("No landscape changes")),
+    (3, tx("No tree removal")),
+    (5, tx("No building above the trees")),
+    (7, tx("No marketing campaigns")),
+    (11, tx("Play without money")),
+    (13, tx("Free park entry")),
+    (12, tx("Guests are harder to attract")),
+    (14, tx("Park rating is harder to keep up")),
+    (6, tx("Guests prefer gentle rides")),
+    (9, tx("Guests prefer intense rides")),
+];
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Packed {
@@ -153,6 +188,13 @@ fn scramble(x: u32) -> u32 {
     x.rotate_right(13) ^ 0xF4EC_9621
 }
 
+/// The game's check over the starting cash, the loan and the maximum loan of the park data at `t`.
+fn loan_hash(d: &[u8], t: usize) -> Option<u32> {
+    let v = 0x0070_093A_u32.wrapping_sub(u32_at(d, t + INITIAL_CASH)?).rotate_right(5);
+    let v = v.wrapping_sub(u32_at(d, t + LOAN)?).rotate_right(7);
+    Some(v.wrapping_add(u32_at(d, t + MAX_LOAN)?).rotate_right(3))
+}
+
 /// Cheap test before any unpacking: the first chunk is the rotated 32-byte header.
 pub fn maybe(d: &[u8]) -> bool {
     d.len() > 100_000 && d[0] == 3 && u32_at(d, 1) == Some(0x20)
@@ -177,10 +219,7 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
     while p < body {
         let enc = d[p];
         let len = u32_at(d, p + 1)? as usize;
-        let end = p + 5 + len;
-        if end > body {
-            return None;
-        }
+        let end = (p + 5).checked_add(len).filter(|&e| e <= body)?;
         chunks.push((p, enc, end));
         p = end;
     }
@@ -205,6 +244,11 @@ pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
     inner[tail + CASH..tail + CASH + 4].copy_from_slice(&scramble(cash).to_le_bytes());
     if inner == **p.original {
         return Ok((*p.file).clone());
+    }
+    let before = tail_at(&p.original).ok_or("the park data has the wrong size")?;
+    if loan_hash(&p.original, before) == u32_at(&p.original, before + LOAN_HASH) {
+        let hash = loan_hash(&inner, tail).ok_or("short park data")?;
+        inner[tail + LOAN_HASH..tail + LOAN_HASH + 4].copy_from_slice(&hash.to_le_bytes());
     }
     let packed = rle_encode(&inner);
     let mut out = (*p.prefix).clone();
@@ -236,12 +280,96 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     money(&mut b, "Bank loan", LOAN, 200_000_000);
     money(&mut b, "Maximum loan", MAX_LOAN, 200_000_000);
     b.ranged(&["Park", "Entrance fee (tenths of a unit)"], t + FEE, Kind::I16, 0, 3_000);
-    b.info(&["Info", "Entities in the park"], (d.len() - TAIL - 4) / ENTITY);
+    b.ranged(&["Park", "Interest rate"], t + INTEREST, Kind::U8, 0, 80);
+    b.ranged(&["Park", "Land price"], t + LAND_PRICE, Kind::TenthsU16, 0, 200);
+    b.ranged(&["Park", "Construction rights price"], t + RIGHTS_PRICE, Kind::TenthsU16, 0, 200);
+    b.ranged(&["Park", "Rating penalty for accidents"], t + CASUALTIES, Kind::U16, 0, 1_000);
+    b.pick(&["Park", "Research funding"], t + RESEARCH, Kind::U8, &numbered(&["None", tx("Minimum funding"), tx("Normal funding"), tx("Maximum funding")], 0));
+    for (bit, rule) in RULES {
+        b.tick(&["Rules", rule], t + FLAGS, Kind::U32, *bit);
+    }
+    objective(&mut b, t);
+    b.ranged(&["New guests", "Cash in pocket"], t + GUEST_CASH, Kind::TenthsU16, 0, 1_000);
+    for (label, at) in [("Happiness", GUEST_HAPPINESS), ("Fullness", GUEST_HUNGER), ("Thirst quenched", GUEST_THIRST)] {
+        b.ranged(&["New guests", label], t + at, Kind::PercentU8, 0, 100);
+    }
+    rides(&mut b, d, t);
+    guests(&mut b, d, t);
     Ok(b.finish(KIND, Checksum::None).with_note(
-        crate::i18n::tx("Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). \
-         The park's chunk is unpacked and packed again on save, with the file's sum written right."),
+        tx("Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths)."),
     ))
 }
+
+/// Choices numbered from `first` on.
+fn numbered(names: &[&str], first: u64) -> Vec<(String, u64)> {
+    names.iter().zip(first..).map(|(n, i)| (n.to_string(), i)).collect()
+}
+
+/// What the scenario asks for. The other goals keep numbers of their own in the same places, so
+/// only these three can be swapped for each other.
+fn objective(b: &mut Builder, t: usize) {
+    let goals = numbered(&[tx("Guests by the end of a year"), tx("Park value by the end of a year"), tx("Just have fun")], 1);
+    if b.pick(&["Objective", "Goal"], t + OBJECTIVE, Kind::U8, &goals).is_none() {
+        return;
+    }
+    b.ranged(&["Objective", "By the end of year"], t + OBJECTIVE_YEAR, Kind::U8, 1, 25);
+    b.ranged(&["Objective", "Guests needed"], t + OBJECTIVE_GUESTS, Kind::U16, 0, 5_000);
+    b.ranged(&["Objective", "Park value needed"], t + OBJECTIVE_MONEY, Kind::TenthsI32, 0, 200_000_000);
+}
+
+fn u16_at(d: &[u8], at: usize) -> usize {
+    d.get(at..at + 2).map_or(0, |b| u16::from_le_bytes([b[0], b[1]]).into())
+}
+
+/// A name the player gave, by the number the park keeps for it.
+fn given_name(d: &[u8], t: usize, id: usize) -> Option<String> {
+    let at = t + NAMES + (id & 0x3FF) * 32;
+    let text = d.get(at..at + 32)?.split(|&c| c == 0).next()?;
+    let text: String = text.iter().filter(|&&c| c >= 32).map(|&c| c as char).collect();
+    ((0x8000..0xA000).contains(&id) && !text.trim().is_empty()).then_some(text)
+}
+
+fn rides(b: &mut Builder, d: &[u8], t: usize) {
+    let mut seen: std::collections::HashMap<String, usize> = Default::default();
+    for r in (0..255).map(|i| t + RIDES_AT + i * RIDE) {
+        let Some(&kind) = RIDES.get(d[r] as usize) else { continue };
+        let name = given_name(d, t, u16_at(d, r + 0x4A)).unwrap_or_else(|| format!("{kind} {}", u16_at(d, r + 0x4E)));
+        let n = seen.entry(name.clone()).or_insert(0);
+        *n += 1;
+        let name = if *n > 1 { format!("{name} ({n})") } else { name };
+        b.info(&["Rides", &name, "Kind"], kind);
+        b.ranged(&["Rides", &name, "Price"], r + 0x138, Kind::TenthsU16, 0, 20);
+        b.ranged(&["Rides", &name, "Reliability"], r + 0x197, Kind::U8, 0, 100);
+        b.info(&["Rides", &name, "Customers so far"], u32_at(d, r + 0x150).unwrap_or(0));
+    }
+}
+
+/// The guests inside the park. How they feel moves towards a target kept beside it, so both get
+/// the new number.
+fn guests(b: &mut Builder, d: &[u8], t: usize) {
+    for e in (4..t).step_by(ENTITY) {
+        let (peep, outside, staff) = (d[e] == 1, d[e + 0x2A] != 0, d[e + 0x2E] != 0);
+        if !peep || outside || staff {
+            continue;
+        }
+        let number = format!("Guest {}", u32_at(d, e + 0x9C).unwrap_or(0));
+        let name = match given_name(d, t, u16_at(d, e + 0x22)) {
+            Some(name) => format!("{name} ({number})"),
+            None => number,
+        };
+        for (label, at, target) in GUEST {
+            b.ranged(&["Guests", &name, label], e + at, Kind::PercentU8, 0, 100);
+            if let Some(target) = target {
+                b.mirror(&["Guests", &name, label], e + target);
+            }
+        }
+        b.ranged(&["Guests", &name, "Cash in pocket"], e + 0xA0, Kind::TenthsI32, 0, 6_000);
+    }
+}
+
+/// What a guest feels: label, place and the place of the target.
+const GUEST: [(&str, usize, Option<usize>); 5] =
+    [("Happiness", 0x3A, Some(0x3B)), ("Fullness", 0x3E, None), ("Thirst quenched", 0x3F, None), ("Nausea", 0x3C, Some(0x3D)), ("Need for a toilet", 0x40, None)];
 
 #[cfg(test)]
 mod tests {
@@ -262,6 +390,64 @@ mod tests {
         for x in [0u32, 1, 97_269_310, 0xFFFF_FFFF] {
             assert_eq!(unscramble(scramble(x)), x);
         }
+    }
+
+    #[test]
+    fn loan_check_matches_a_new_park() {
+        // A park with 10,000 in cash, the same loan and a maximum of 20,000.
+        let mut d = vec![0u8; 6000];
+        for (at, n) in [(INITIAL_CASH, 100_000u32), (LOAN, 100_000), (MAX_LOAN, 200_000)] {
+            d[at..at + 4].copy_from_slice(&n.to_le_bytes());
+        }
+        assert_eq!(loan_hash(&d, 0), Some(0x5D34_6223));
+    }
+
+    #[test]
+    fn guests_rides_and_rules_edit() {
+        let mut d = vec![0u8; 4 + 10_000 * ENTITY + TAIL];
+        let t = d.len() - TAIL;
+        d[t + 5120..t + 5124].copy_from_slice(&MAGIC.to_le_bytes());
+        d[t + OBJECTIVE] = 1;
+        for i in 0..255 {
+            d[t + RIDES_AT + i * RIDE] = 255;
+        }
+        // Dodgems 2, at a price of 1.5, and a named ride.
+        let r = t + RIDES_AT;
+        d[r] = 25;
+        d[r + 0x4E] = 2;
+        d[r + 0x138] = 15;
+        d[r + RIDE] = 11;
+        d[r + RIDE + 0x4A..r + RIDE + 0x4C].copy_from_slice(&0x8003u16.to_le_bytes());
+        d[t + NAMES + 96..t + NAMES + 100].copy_from_slice(b"Zoom");
+        // One guest in the park, one outside and one of the staff.
+        for (i, (outside, staff)) in [(0, 0), (1, 0), (0, 1)].into_iter().enumerate() {
+            let e = 4 + i * ENTITY;
+            d[e] = 1;
+            d[e + 0x2A] = outside;
+            d[e + 0x2E] = staff;
+            d[e + 0x9C] = 7 + i as u8;
+        }
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view["Rides"]["Dodgems 2"]["Price"], 1.5);
+        assert_eq!(doc.view["Rides"]["Zoom"]["Kind"], "Car Ride");
+        assert_eq!(doc.view["Guests"].as_object().unwrap().keys().collect::<Vec<_>>(), ["Guest 7"]);
+        for (p, v) in [
+            ("/Guests/Guest 7/Happiness", serde_json::json!(100)),
+            ("/Rides/Zoom/Reliability", serde_json::json!(100)),
+            ("/Rules/No tree removal", serde_json::json!(true)),
+            ("/Objective/Goal", serde_json::json!("Just have fun")),
+        ] {
+            doc.set(p, v).unwrap();
+        }
+        // One byte can't hold every percentage, so the screen shows what the save will hold.
+        let mut half = parse(&d).unwrap();
+        half.set("/Guests/Guest 7/Happiness", serde_json::json!(50)).unwrap();
+        half.set("/Rides/Zoom/Price", serde_json::json!(4.3)).unwrap();
+        assert_eq!(parse(&half.to_bytes().unwrap()).unwrap().view, half.view);
+        let out = doc.to_bytes().unwrap();
+        let changed: Vec<usize> = (0..d.len()).filter(|&i| d[i] != out[i]).collect();
+        assert_eq!(changed, [4 + 0x3A, 4 + 0x3B, t + FLAGS, t + OBJECTIVE, r + RIDE + 0x197]);
+        assert_eq!((out[4 + 0x3A], out[4 + 0x3B], out[t + FLAGS], out[t + OBJECTIVE]), (255, 255, 8, 3));
     }
 
     /// Run with `SV6_SAMPLE=<path to an .SV6>` to check a real park (not part of the normal test run).

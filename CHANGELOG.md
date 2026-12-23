@@ -752,6 +752,8 @@
 - PlayStation memory cards from a DexDrive (`.gme`) that were cut after the last save, or whose header is damaged, open too.
 - 3D Dot Game Heroes: new screen for PlayStation 3 saves, with gold, life, magic, potions, tools, every sword and the bestiary.
 - Theatrhythm Final Fantasy: Curtain Call: new screen for 3DS saves, with Rhythmia, every character, items, scrolls and CollectaCards.
+- RollerCoaster Tycoon 2: guests, rides, park rules, the goal and research funding.
+- Tokyo Xtreme Racer (2025): saves of the current version open, with every car's model, engine and tuning.
 - Outer Wilds: fill the ship log by place, and learn the signals of the signalscope.
 - Kingdom Rush games: the stars on each level. Frontiers, Origins, Alliance and Vengeance also have hero skills, and Alliance and Vengeance a list of upgrades to tick.
 - Darksiders Genesis: creature cores, weapons and gadgets.
@@ -796,6 +798,7 @@
 - Saves exported from cheat cartridges for the Game Boy Advance and GameCube (.sps, .xps, .gsv, .gcs, .sav) and PSP and Vita memory cards for PlayStation games (.vmp) now open and are written back in the same format.
 - Memory cards and save archives with several saves now start on the first one that has a screen.
 - Tekken, Rayman, Dead or Alive 2, Luigi's Mansion, The Wind Waker and Silent Hill: more regions and more kinds of saves open on their screens.
+- German, French, Spanish, Italian and Brazilian Portuguese read more naturally and use the same word for the same thing on every screen.
 - Lost Soul Aside: new screen for skill points, health and the count of every consumable you carry.
 - Orcs Must Die! Deathtrap: new screen for skulls, gold skulls and rift points kept for the next mission.
 - Solitairica: new screen for Wildstones, which buy new decks and upgrades.

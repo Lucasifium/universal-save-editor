@@ -212,6 +212,12 @@ pub fn trf(s: &'static str, args: &[&dyn std::fmt::Display]) -> String {
     out
 }
 
+/// `label` and what it names, with a colon spaced as the language in use writes it.
+pub fn labelled(label: &str, what: &str) -> String {
+    let space = if current().code == "fr" { "\u{a0}" } else { "" };
+    format!("{label}{space}: {what}")
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -343,6 +349,84 @@ mod tests {
             }
         }
         assert!(bad.is_empty(), "{} text(s) in the wrong language, e.g. {:#?}", bad.len(), &bad[..bad.len().min(8)]);
+    }
+
+    /// Each catalogue addresses the player one way (du, vous, tú, tu, você), uses one word for
+    /// a thing the program keeps naming, and follows its language's quotes and spacing.
+    #[test]
+    fn catalogues_keep_one_style() {
+        // What a catalogue must not contain: a word on its own, or any piece of text.
+        const WORDS: &[(&str, &[&str])] = &[
+            ("de", &["Ihnen", "Speicherstand", "Speicherstände", "Speicherständen"]),
+            ("fr", &["tu", "toi", "ton", "ta", "tes"]),
+            ("es", &["usted", "ustedes", "ordenador", "ordenadores"]),
+            ("pt-BR", &["ecrã", "ficheiro", "ficheiros", "utilizador"]),
+        ];
+        const PIECES: &[(&str, &[&str])] = &[
+            ("de", &["”", "«", "»", "Spielbildschirm:"]),
+            ("fr", &["’", "“", "”", "\u{202f}", " ;", " :", " !", " ?", "« ", " »", "Écran du jeu\u{a0}:"]),
+            ("es", &["“", "”", "suma de verificación", "sumas de verificación", "Pantalla de juego:"]),
+            ("it", &["«", "»", "somma di controllo", "Schermata del gioco:"]),
+            ("pt-BR", &["«", "»", "soma de verificação", "somas de verificação", "Tela de jogo:"]),
+        ];
+        const CLOSE_FIRST: &[(&str, &str)] = &[
+            ("de", "Schließe zuerst das Spiel."),
+            ("fr", "Fermez d'abord le jeu."),
+            ("es", "Cierra primero el juego."),
+            ("it", "Chiudi prima il gioco."),
+            ("pt-BR", "Feche o jogo primeiro."),
+        ];
+        const SCREEN: &[(&str, &[&str])] = &[
+            ("de", &["Spielansicht: "]),
+            ("fr", &["Écran de jeu\u{a0}: "]),
+            ("es", &["Pantalla del juego: "]),
+            ("it", &["Schermata di gioco: "]),
+            ("pt-BR", &["Tela do jogo: "]),
+            ("ja", &["ゲーム画面"]),
+            ("ko", &["게임 화면"]),
+            ("pl", &["Ekran gry"]),
+            ("ru", &["Экран игры", "Игровой экран"]),
+            ("tr", &["Oyun ekranı"]),
+            ("zh-CN", &["游戏"]),
+            ("zh-TW", &["遊戲"]),
+        ];
+        let of = |code: &str, table: &[(&str, &'static [&'static str])]| table.iter().find(|t| t.0 == code).map_or(&[][..], |t| t.1);
+        let mut bad = vec![];
+        for l in &LANGS[1..] {
+            let (words, pieces) = (of(l.code, WORDS), of(l.code, PIECES));
+            let screen = of(l.code, SCREEN);
+            let close = CLOSE_FIRST.iter().find(|c| c.0 == l.code);
+            for (k, v) in parse(l.catalog) {
+                if let Some(w) = v.split(|c: char| !c.is_alphanumeric()).find(|w| words.contains(w)) {
+                    bad.push(format!("{}: {w:?} in {v:?}", l.code));
+                }
+                if let Some(p) = pieces.iter().find(|p| v.contains(**p) && !k.contains(**p)) {
+                    bad.push(format!("{}: {p:?} in {v:?}", l.code));
+                }
+                if l.code == "de" && says_sie(v) {
+                    bad.push(format!("de: formal address in {v:?}"));
+                }
+                if k.starts_with("Game screen: ") && !screen.iter().any(|s| v.starts_with(s)) {
+                    bad.push(format!("{}: a game screen text starts otherwise: {v:?}", l.code));
+                }
+                if close.is_some_and(|c| k.contains("Close the game first.") && !v.contains(c.1)) {
+                    bad.push(format!("{}: {:?} missing from {v:?}", l.code, close.unwrap().1));
+                }
+            }
+        }
+        assert!(bad.is_empty(), "{} text(s) off style, e.g. {:#?}", bad.len(), &bad[..bad.len().min(8)]);
+    }
+
+    /// Whether a German text has a capital Sie or Ihr in the middle of a sentence, where it can
+    /// only be the formal "you".
+    fn says_sie(text: &str) -> bool {
+        ["Sie", "Ihr", "Ihre", "Ihren", "Ihrem", "Ihrer", "Ihres"].iter().any(|w| {
+            text.match_indices(w).any(|(at, _)| {
+                let whole = !text[at + w.len()..].starts_with(char::is_alphanumeric);
+                let before = text[..at].trim_end_matches(' ');
+                whole && before.len() < at && before.ends_with(|c: char| c.is_alphanumeric() || c == ',')
+            })
+        })
     }
 
     /// Game screens must not print English straight from a literal: a text shown through
