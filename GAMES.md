@@ -24,7 +24,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>A</strong> (59)</summary>
+<summary><strong>A</strong> (60)</summary>
 
 | Game | Screen |
 |---|---|
@@ -51,6 +51,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Anachronox | *Party*: money and how many HealGreases, Glodents and throwing supplies you carry, with the other items shown |
 | Ancestors: The Humankind Odyssey | *Clan*: neuronal energy, and the health, energy and stamina of every clan member. |
 | Anno 1404 | *Company*: gold, honour and the goods on each of your islands, with or without Venice. |
+| Anno 1602 | *Colony*: money, all 23 goods in every city's warehouse, and the rivals' money, peace and trade treaties. |
 | Anno 1800 | *Company*: your coins and the rest of your company's storage. The load screen's coin total changes with them. |
 | Anno 2070 | *Company*: credits, licences and the goods on each of your islands. |
 | Another Crab's Treasure | *Kril*: microplastics, umami crystals, upgrades and stats, and how many of each item, stowaway, technique, shell and costume you have. |
@@ -822,7 +823,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>O</strong> (23)</summary>
+<summary><strong>O</strong> (24)</summary>
 
 | Game | Screen |
 |---|---|
@@ -830,6 +831,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Oddworld: Abe's Exoddus | *Mudokons*: how many you have rescued, and the ones who died |
 | Oddworld: Abe's Oddysee | *Mudokons*: how many you have rescued, and the ones who died |
 | Of Ash and Steel | *Hero*: level, experience, and how fast you get hungry, thirsty and tired. |
+| Of Orcs and Men | *Heroes*: favor points, and for Arkail and Styx the experience, extra attribute points and skill points. |
 | Older LEGO games (TT Games: Harry Potter Collection, Marvel's Avengers, Worlds) | The saves are found for you (Find my game's saves) and open in the Hex view for Value search. No dedicated screen yet. |
 | Older LEGO games (TT Games: Harry Potter Collection, Worlds) | The saves are found for you (Find my game's saves) and open in the Hex view for Value search. No dedicated screen yet. |
 | Omega Quintet | *Party*: money, each character's level, experience, HP and SP, and the count of the items, materials, weapons and equipment you carry. |
@@ -1344,7 +1346,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>W</strong> (41)</summary>
+<summary><strong>W</strong> (42)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1384,6 +1386,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | World War Z (and Aftermath) | *Survivor*: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards, from `user_progression.dat`. *Weapons*: weapon levels, from `user_firearms.dat`. |
 | WorldBox - God Simulator | *World*: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare) and traits, the world laws and ages, and every village's stored resources, from `map.wbox`. |
 | Worms 4 Mayhem | *Shop*: coins, and every weapon, map, hat, voice and other item of the shop |
+| Worms Revolution | *Team*: credits earned and spent, and kills, deaths, damage, wins and more for every worm. |
 | Worms Ultimate Mayhem | *Shop*: coins, and every weapon, map, hat, voice and other item of the shop |
 | WRATH: Aeon of Ruin | *Player*: health, armor, dark armor and the ammunition of every weapon. |
 | Wreckfest | *Driver*: credits, experience and tournament fame, from `career.cres`. *Paint*: a color for each car, or one for all of them, from `cars5.ccrs`. |

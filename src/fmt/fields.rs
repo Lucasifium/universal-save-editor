@@ -559,7 +559,12 @@ impl Backend for FieldsBackend {
             // Above 16,777,216 a 32-bit float can't hold every whole number.
             Kind::F32Int => v.as_i64().map_or(v, |n| Value::from(n as f32 as i64)),
             // Money is shown as a decimal number, so `500` and `500.0` are the same amount.
-            Kind::CentsF32 | Kind::CentsI32 | Kind::TenthsI32 | Kind::TenthsU16 | Kind::PercentF32 | Kind::PercentU8 | Kind::PartsI32(_) => v.as_f64().map_or(v, crate::tree::num),
+            Kind::CentsF32 | Kind::CentsI32 | Kind::TenthsI32 | Kind::TenthsU16 | Kind::PercentF32 | Kind::PercentU8 => v.as_f64().map_or(v, crate::tree::num),
+            // An amount in 32nds can't hold every hundredth: show the one that is stored.
+            Kind::PartsI32(one) => v.as_f64().map_or(v, |f| {
+                let one = f64::from(one);
+                crate::tree::num(((f * one).round() / one * 100.0).round() / 100.0)
+            }),
             _ => v,
         }
     }

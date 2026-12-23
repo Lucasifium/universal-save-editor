@@ -62909,9 +62909,6 @@ Ice made
 Bottles (ml)
 = ボトル（ml）
 
-Spices
-= スパイス
-
 Storage room limits
 = 倉庫の上限
 
@@ -62941,9 +62938,6 @@ Rack
 
 Immune
 = 無効
-
-Fists
-= 素手
 
 Thrown
 = 投擲武器
@@ -63349,3 +63343,79 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = これらのゲームはセーブの形式が同じです。遊んでいるゲームを選んでください。
+
+A .fsav file from Documents\\Of Orcs and Men. Extra points add to the attributes a hero gets by levelling up: each point of endurance is 20 health. Close the game first.
+= ドキュメント\Of Orcs and Men の .fsav ファイルです。追加ポイントは、レベルアップで得た能力値に加算されます。持久力 1 ポイントにつき体力が 20 増えます。先にゲームを終了してください。
+
+Game screen: favor points, and for Arkail and Styx the experience, extra attribute points and skill points
+= ゲーム画面：好意ポイント、Arkail と Styx の経験値、追加の能力値ポイント、スキルポイント
+
+Favor points
+= 好意ポイント
+
+Extra strength
+= 追加の筋力
+
+Extra endurance
+= 追加の持久力
+
+Extra agility
+= 追加の敏捷性
+
+Extra mind
+= 追加の精神
+
+A gameNN.gam file, from the SAVEGAME folder of the game or Documents\\Anno 1602 History Edition. Also for 1602 A.D. Stocks are in tons. A city's warehouses take nothing more in while a stock is above what they hold. Close the game first.
+= ゲームの SAVEGAME フォルダーまたは ドキュメント\Anno 1602 History Edition の gameNN.gam ファイルです。1602 A.D. にも対応しています。在庫の単位はトンです。都市の倉庫の容量を超えている間は、その品物は搬入されません。先にゲームを終了してください。
+
+Game screen: money, the goods in every city's warehouse, and the rivals' money and treaties
+= ゲーム画面：所持金、各都市の倉庫の品物、ライバルの所持金と条約
+
+Wool
+= 羊毛
+
+Sugar cane
+= サトウキビ
+
+Cattle
+= 家畜
+
+Tobacco products
+= タバコ製品
+
+Spices
+= 香辛料
+
+Cocoa
+= カカオ
+
+Peace with you
+= あなたとの和平
+
+Trade with you
+= あなたとの交易
+
+Inhabitants
+= 住民
+
+Raw materials and weapons
+= 原料と武器
+
+MainData.dat, from Steam\\userdata\\<account>\\200170\\remote. The credits left for the shop are the ones earned less the ones spent. Close the game first, and turn off Steam Cloud for it before you copy an edited save back.
+= Steam\userdata\<account>\200170\remote の MainData.dat です。ショップで使えるクレジットは、獲得分から使用分を引いた値です。先にゲームを終了し、編集したセーブを戻す前にこのゲームの Steam クラウドをオフにしてください。
+
+Game screen: credits earned and spent, and the record of every worm
+= ゲーム画面：獲得・使用クレジットと各ワームの成績
+
+Credits earned
+= 獲得クレジット
+
+Enemies drowned
+= 溺れさせた敵
+
+Most damage in a turn
+= 1 ターンの最大ダメージ
+
+Crates collected
+= 回収した箱
+

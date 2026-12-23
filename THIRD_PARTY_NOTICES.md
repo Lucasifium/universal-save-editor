@@ -80,6 +80,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [sourcehold-maps (Stronghold file sections and goods)](https://github.com/sourcehold/sourcehold-maps) | sourcehold contributors | GPL-3.0 |
 | [stronghold-crusader-de-map-format (Stronghold player and building fields; facts only)](https://github.com/giulianowurster/stronghold-crusader-de-map-format) | Giuliano Wurster | No licence; facts only |
 | [OpenCiv3 (Civilization III save sections and the places of their values)](https://github.com/C7-Game/OpenCiv3) | OpenCiv3 contributors | MIT |
+| [Open1602 (Anno 1602 save blocks and their fields; reimplemented, not copied)](https://github.com/x4rd4s/open1602) | Open1602 contributors | GPL-3.0 |
 | [c3sat (Civilization III save notes)](https://github.com/JimOfLeisure/c3sat) | Jim Nelson | MIT |
 | [DevilutionX (Diablo character record layout and save encoding; format notes only, no code copied)](https://github.com/diasurgical/DevilutionX) | DevilutionX contributors | Sustainable Use License |
 | Morrowind and Oblivion save layouts (record framing, the player's NPC change record; worked out from save files, with Wrye Bash's save reader as the reference for the Oblivion record layout) | Wrye Bash contributors | GPL-3.0 (layouts and field order ported with credit) |

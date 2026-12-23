@@ -62917,6 +62917,45 @@ Ice made
 Bottles (ml)
 = Flaschen (ml)
 
+A .fsav file from Documents\\Of Orcs and Men. Extra points add to the attributes a hero gets by levelling up: each point of endurance is 20 health. Close the game first.
+= Eine .fsav-Datei aus Dokumente\Of Orcs and Men. Zusatzpunkte kommen zu den Attributen hinzu, die ein Held beim Stufenaufstieg erhält: Jeder Punkt Ausdauer bringt 20 Lebenspunkte. Schließe zuerst das Spiel.
+
+Game screen: favor points, and for Arkail and Styx the experience, extra attribute points and skill points
+= Spielansicht: Gunstpunkte sowie Erfahrung, zusätzliche Attributpunkte und Fertigkeitspunkte von Arkail und Styx
+
+Favor points
+= Gunstpunkte
+
+Extra strength
+= Zusätzliche Stärke
+
+Extra endurance
+= Zusätzliche Ausdauer
+
+Extra agility
+= Zusätzliche Beweglichkeit
+
+Extra mind
+= Zusätzlicher Geist
+
+A gameNN.gam file, from the SAVEGAME folder of the game or Documents\\Anno 1602 History Edition. Also for 1602 A.D. Stocks are in tons. A city's warehouses take nothing more in while a stock is above what they hold. Close the game first.
+= Eine Datei gameNN.gam aus dem Ordner SAVEGAME des Spiels oder aus Dokumente\Anno 1602 History Edition. Auch für 1602 A.D. Die Bestände sind in Tonnen. Liegt ein Bestand über dem Fassungsvermögen der Stadt, nimmt ihr Kontor nichts mehr davon an. Schließe zuerst das Spiel.
+
+Game screen: money, the goods in every city's warehouse, and the rivals' money and treaties
+= Spielansicht: Geld, die Waren im Kontor jeder Stadt sowie Geld und Verträge der Gegner
+
+Wool
+= Wolle
+
+Sugar cane
+= Zuckerrohr
+
+Cattle
+= Vieh
+
+Tobacco products
+= Tabakwaren
+
 Spices
 = Gewürze
 
@@ -62946,9 +62985,6 @@ Rack
 
 Immune
 = Immun
-
-Fists
-= Fäuste
 
 Thrown
 = Wurfwaffen
@@ -63354,3 +63390,37 @@ This save fits more than one game:
 
 These games keep their saves the same way. Pick the one you play.
 = Diese Spiele speichern auf die gleiche Weise. Wähle das, das du spielst.
+
+Cocoa
+= Kakao
+
+Peace with you
+= Frieden mit dir
+
+Trade with you
+= Handel mit dir
+
+Inhabitants
+= Einwohner
+
+Raw materials and weapons
+= Rohstoffe und Waffen
+
+MainData.dat, from Steam\\userdata\\<account>\\200170\\remote. The credits left for the shop are the ones earned less the ones spent. Close the game first, and turn off Steam Cloud for it before you copy an edited save back.
+= MainData.dat aus Steam\userdata\<account>\200170\remote. Für den Shop bleiben die verdienten Credits abzüglich der ausgegebenen. Schließe zuerst das Spiel und schalte die Steam Cloud dafür aus, bevor du einen bearbeiteten Spielstand zurückkopierst.
+
+Game screen: credits earned and spent, and the record of every worm
+= Spielansicht: verdiente und ausgegebene Credits sowie die Bilanz jedes Wurms
+
+Credits earned
+= Verdiente Credits
+
+Enemies drowned
+= Ertränkte Gegner
+
+Most damage in a turn
+= Meister Schaden in einem Zug
+
+Crates collected
+= Gesammelte Kisten
+

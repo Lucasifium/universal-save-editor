@@ -1,0 +1,23 @@
+name = "Of Orcs and Men"
+tab = "Heroes"
+accent = [120, 140, 60]
+kind = "Of Orcs and Men save"
+markers = ["/Heroes"]
+subtitle = '''A .fsav file from Documents\Of Orcs and Men. Extra points add to the attributes a hero gets by levelling up: each point of endurance is 20 health. Close the game first.'''
+tiles = [
+    ["Favor points", "/Party/Favor points"],
+    ["Area", "/Party/Area"],
+    ["Play time", "/Party/Play time"],
+]
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+cols = [
+    ["Experience", "/Experience"],
+    ["Extra strength", "/Extra strength"],
+    ["Extra endurance", "/Extra endurance"],
+    ["Extra agility", "/Extra agility"],
+    ["Extra mind", "/Extra mind"],
+    ["Skill points spent", "/Skill points spent"],
+]
