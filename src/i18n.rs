@@ -97,6 +97,10 @@ mod chosen {
     }
 }
 
+/// Not needed since each test has its own language; here for tests that still take it.
+#[cfg(test)]
+pub static LANG_TEST_LOCK: std::sync::Mutex<()> = std::sync::Mutex::new(());
+
 /// The translations of language `i` by text id, unpacked the first time that language is used
 /// (only the language in use, not all of them).
 fn table(i: usize) -> Option<&'static HashMap<u64, &'static str>> {
