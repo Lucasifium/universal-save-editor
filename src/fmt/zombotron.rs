@@ -189,6 +189,8 @@ mod tests {
         group(&mut d, "SaveSlot1", 0);
         group(&mut d, "SaveSlot2", 0);
         assert!(looks(&d));
+        let opened = crate::formats::decode_with(&d, &crate::formats::Options::default());
+        assert!(matches!(&opened.content, crate::formats::Content::Tree(t) if t.kind_name == KIND));
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["SaveSlot0"]["Backpack"], serde_json::json!([{"Item": "CopperCoin", "Amount": 81}]));

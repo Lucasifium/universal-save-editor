@@ -33,6 +33,10 @@ pub static FORMS: [Form; 3] = [
 
 /// The form this data is in, with its values as JSON.
 pub fn open(d: &[u8]) -> Option<(&'static Form, Vec<u8>)> {
+    // The same kind of file, but with a reader of its own that finds the level you are in.
+    if super::zombotron::looks(d) {
+        return None;
+    }
     FORMS.iter().find_map(|form| {
         let v = (form.read)(d)?;
         ((form.write)(&v)? == d).then_some(())?;
