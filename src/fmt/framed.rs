@@ -182,7 +182,8 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
             let mut out = Vec::with_capacity(*size);
             write_seven_bit(d.len(), &mut out);
             out.extend_from_slice(d);
-            if out.len() > *size {
+            // At least one zero stays after the text, which is how the file is told apart.
+            if out.len() >= *size {
                 return Err("The save no longer fits in its file.".into());
             }
             out.resize(*size, 0);

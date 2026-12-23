@@ -21,7 +21,7 @@ fn header_extra(d: &[u8]) -> usize {
 
 pub fn looks(d: &[u8]) -> bool {
     let from = header_extra(d);
-    (d.len() == SIZE || from > 0 && SWITCH_SIZES.contains(&d.len())) && d[from + 8..from + 16] == VERSION.to_le_bytes() && d[from + 24..from + 30].iter().all(|b| *b < 2)
+    (d.len() == SIZE || from > 0 && SWITCH_SIZES.contains(&d.len()) && d[..8] != [0; 8]) && d[from + 8..from + 16] == VERSION.to_le_bytes() && d[from + 24..from + 30].iter().all(|b| *b < 2)
 }
 
 /// The text at `at`, if there is one, and where it ends.
