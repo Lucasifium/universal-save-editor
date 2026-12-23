@@ -56534,12 +56534,6 @@ Tower {0}
 Championship {0}
 = Championnat {0}
 
-Your faction's account
-= Compte de votre faction
-
-Ships, stations and wares are in the Advanced tab.
-= Les vaisseaux, stations et marchandises sont dans l'onglet Avancé.
-
 What the Avenger has in storage.
 = Ce que contient la réserve de l'Avenger.
 

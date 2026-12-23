@@ -248,8 +248,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | DC League of Super-Pets: The Adventures of Krypto and Ace | *Heroes*: ability points, ability levels, adoption rank and experience, and the happiness of the pets waiting for a home. |
 | Dead Age 2 | *Camp*: medals, the level, experience, talent points, attribute points, health and stamina of the party and everyone in the camp, and the ammo, crafting parts and consumables in storage. |
 | Dead Cells | *Progress*: the permanent runes and Boss Stem Cells, every blueprint by name (weapons, skills, mutations, aspects, outfits, heads and upgrades), the Legendary Forge, Boss Rush stages, gold for the next run, the outfit you wear and the statistics, from `user_0.dat`. A run in progress is left as it is. |
-| Dead Island | *Survivor*: money, level, health, the condition and upgrades of each weapon, loaded rounds, crafting parts and supplies, from `save_N.sav`. |
 | Dead in Bermuda | *Camp*: water, the fire, the day and everything in the inventory. |
+| Dead Island | *Survivor*: money, level, health, the condition and upgrades of each weapon, loaded rounds, crafting parts and supplies, from `save_N.sav`. |
 | Dead Island 2 | *Slayer*: money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon. |
 | Dead Island: Riptide | *Survivor*: the same screen as Dead Island, from `save_N.sav`. |
 | Dead Rising | *Survivor*: Frank's level, PP, maximum health and skills, with buttons to learn every skill or reach level 50. |

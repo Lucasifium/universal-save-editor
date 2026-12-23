@@ -56491,12 +56491,6 @@ Tower {0}
 Championship {0}
 = 锦标赛 {0}
 
-Your faction's account
-= 你的势力账户
-
-Ships, stations and wares are in the Advanced tab.
-= 舰船、空间站和货物在“高级”选项卡中。
-
 What the Avenger has in storage.
 = 复仇者号仓库中的物品。
 

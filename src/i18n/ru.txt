@@ -56495,12 +56495,6 @@ Tower {0}
 Championship {0}
 = Чемпионат {0}
 
-Your faction's account
-= Счёт вашей фракции
-
-Ships, stations and wares are in the Advanced tab.
-= Корабли, станции и товары — на вкладке «Дополнительно».
-
 What the Avenger has in storage.
 = Что лежит на складе «Мстителя».
 

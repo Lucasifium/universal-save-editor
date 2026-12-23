@@ -56531,12 +56531,6 @@ Tower {0}
 Championship {0}
 = 選手権 {0}
 
-Your faction's account
-= 自分の勢力の口座
-
-Ships, stations and wares are in the Advanced tab.
-= 船、ステーション、商品は「詳細」タブにあります。
-
 What the Avenger has in storage.
 = アベンジャーの倉庫にある物。
 
