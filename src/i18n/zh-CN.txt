@@ -1,5 +1,161 @@
 # src/app.rs
 
+Ballista
+= 弩车
+
+Game screen: every player's gold and resources, and every hero's level, experience, attributes, spell points, movement, army, war machines, skills, spells and backpack, and the garrisons of the towns. Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer
+= 游戏界面：每位玩家的金币和资源，每位英雄的等级、经验、属性、魔法值、移动力、军队、战争机器、技能、法术和背包，以及城镇的驻军。支持 Shadow of Death、Armageddon's Blade 和 Horn of the Abyss 1.8 或更新版本
+
+Game screen: gold, runs, wins, streaks, play time and the bonuses on worn, carried and stashed gear
+= 游戏界面：金币、局数、胜利、连胜、游戏时间，以及已装备、携带和仓库中装备的加成
+
+Game screen: money, bounty and offenses (PC and PlayStation 2). On PC also every car's bounty, heat level, upgrades and Junkman parts, and the reward markers
+= 游戏界面：金钱、悬赏和违章（PC 和 PlayStation 2）。PC 版还包括每辆车的悬赏、通缉等级、升级和 Junkman 零件，以及奖励标记
+
+Close the game first. Level and experience are separate numbers in the save: change them together. Heroes 'not hired' are the unused pool.
+= 请先关闭游戏。等级和经验是存档中各自独立的数字：请一起更改。“not hired”的英雄是未使用的备选池。
+
+A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+).
+= 来自游戏 Games 文件夹的 .GM1、.CGM 或 .GM2 存档（Shadow of Death、Armageddon's Blade 和 Horn of the Abyss 1.8+）。
+
+Basic skill
+= 初级
+
+Advanced skill
+= 中级
+
+Expert skill
+= 高级
+
+A 2005 profile. The PC version also shows the cars, their upgrades and the reward markers.
+= 2005 年版的档案。PC 版还会显示车辆、改装等级和奖励标记。
+
+Total bounty
+= 总悬赏金
+
+Bounty of past cars
+= 已出售车辆的悬赏金
+
+Blacklist rival
+= 黑名单对手
+
+Reward markers
+= 奖励标记
+
+Offenses of past cars
+= 已出售车辆的违规记录
+
+Police escapes
+= 摆脱警察次数
+
+Car upgrades
+= 车辆升级
+
+Junkman parts
+= Junkman 部件
+
+Offenses
+= 违规记录
+
+Speeding
+= 超速
+
+Excessive speeding
+= 严重超速
+
+Reckless driving
+= 危险驾驶
+
+Ramming a police vehicle
+= 撞击警车
+
+Hit and run
+= 肇事逃逸
+
+Damage to property
+= 损坏财物
+
+Resisting arrest
+= 拒捕
+
+Driving off roadway
+= 驶离道路
+
+My Cars upgrades
+= “我的车辆”升级
+
+My Cars Junkman parts
+= “我的车辆”Junkman 部件
+
+Nitrous
+= 氮气
+
+Town garrisons
+= 城镇驻军
+
+War machines and spell books
+= 战争机器与魔法书
+
+Spell book
+= 魔法书
+
+Ammo cart
+= 弹药车
+
+First aid tent
+= 急救帐篷
+
+Epic
+= 史诗
+
+Mythic
+= 神话
+
+Immortal
+= 不朽
+
+Hands
+= 手部
+
+Waist
+= 腰部
+
+Ring
+= 戒指
+
+Gear bonuses
+= 装备加成
+
+Unique items aren't listed: the game always gives them the same bonuses.
+= 独特物品不在列表中：游戏始终赋予它们相同的加成。
+
+Raises every part to the best level the car can have and fits the Junkman's version of it.
+= 将每个部件提升到该车可达的最高等级，并装上其 Junkman 版本。
+
+Max upgrades
+= 升级全满
+
+Every car already has the best parts.
+= 所有车辆都已装上最好的部件。
+
+Spells in the book
+= 魔法书中的魔法
+
+Learn every spell
+= 学会所有魔法
+
+Writes every spell into this hero's spell book.
+= 将所有魔法写入该英雄的魔法书。
+
+Secondary skills
+= 次要技能
+
+A hero can have eight secondary skills.
+= 一名英雄最多拥有八项次要技能。
+
+Artifacts go into the backpack. Put them on in the game, which then adds their bonuses.
+= 宝物会放入背包。请在游戏中穿戴，游戏会自动加上其加成。
+
 Game screen: Zeni, TP medals, items, capsules, Super Souls and clothes by name, the skills you have learned, and each custom character's level, experience and attributes. Edit offline only
 = 游戏界面：索尼、TP 奖牌、按名称列出的物品、胶囊、超级魂和服装，已学会的技能，以及每个自创角色的等级、经验和属性。仅限离线编辑
 
@@ -14857,14 +15013,8 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 A
 = A
 
-A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+). Each player's resources, and each hero's level, experience, attributes, spell points, movement, army and the skills they already have.
-= 游戏Games文件夹中的.GM1、.CGM或.GM2存档（Shadow of Death、Armageddon's Blade和Horn of the Abyss 1.8+）。每位玩家的资源，以及每位英雄的等级、经验、属性、法术点、移动力、军队和已有技能。
-
 A .prison save. The bank balance, the top-level settings and the bureaucracy research (each item's progress, 0 not started to 1 done) are shown; the rest of the file is left byte for byte as it was. Finishing research here doesn't spend money or staff time.
 = .prison 存档。显示银行余额、主要设置和行政研究（每项的进度，0 为未开始，1 为完成）；文件其余部分逐字节保持不变。在这里完成研究不会花费金钱或员工时间。
-
-A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
-= 2005年的配置文件（PC或PlayStation 2）；保存时会重新生成文件的MD5
 
 A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for you). Name, gold, experience, play time, party members, and the item, weapon and armor ids. Layout from BenjaminUrquhart's DeltatravelerSaveEditor.
 = SAVEn.sav（.NET BinaryFormatter 文件，会自动解包并写回）。名称、金币、经验、游戏时间、队伍成员，以及道具、武器和护甲的 id。结构参考自 BenjaminUrquhart 的 DeltatravelerSaveEditor。
@@ -20149,9 +20299,6 @@ Purple key (94)
 
 Purse
 = 钱包
-
-Pursuit bounty
-= 追捕赏金
 
 Puzzle mode unlocked (1 = yes)
 = 已解锁解谜模式 (1 = 是)
@@ -37888,9 +38035,6 @@ Game screen: every file in the flash with its coins, each party member's level, 
 Game screen: every party member's level, experience, attributes, skills and free points, and each inventory (rubles are the Money item). The save's gzip packing is opened and closed for you
 = 游戏界面：每位队伍成员的等级、经验、属性、技能和未分配点数，以及每个物品栏（卢布即 Money 物品）。存档的 gzip 压缩会为你解开并重新压缩
 
-Game screen: every player's gold and resources, and every hero's level, experience, attributes, spell points, movement, army (creature and count) and the skills they already have. Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer; the save's gzip packing is opened and closed for you
-= 游戏界面：每位玩家的金币和资源，以及每位英雄的等级、经验、属性、法术点、移动力、军队（生物及数量）和已掌握的技能。适用于 Shadow of Death、Armageddon's Blade 以及 Horn of the Abyss 1.8 或更新版本；存档的 gzip 压缩会为你解开并重新压缩
-
 Game screen: every save slot's difficulty (Normal, Easy, Hard), health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo; equipment, items and the stage are shown. The freeware Cave Story's Profile.dat opens too
 = 游戏界面：每个存档位的难度（Normal、Easy、Hard）、生命值、最大生命值和 Whimsical Stars，以及每件武器的类型、等级、能量和弹药；会显示装备、物品和关卡。免费版 Cave Story 的 Profile.dat 同样可以打开
 
@@ -38016,9 +38160,6 @@ Game screen: gold, popularity, karma, experience and the whole inventory (ingred
 
 Game screen: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. The save container is opened and packed again
 = 游戏界面：金币、relic dust、soul、spire shards 以及每位英雄的等级、经验和技能点。存档容器会被打开并重新打包
-
-Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings
-= 游戏界面：金币、游玩次数、胜场、连胜和游戏时间。存档字符串中包含的 JSON 会被打开，并以字符串形式写回
 
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = 游戏界面：金币、Dojo 的库存 EXP、共享技能点和库存武器熟练度，以及城堡的木材、矿物和布料；使用你的 Steam 账号解密，并在保存时重新加密
@@ -39469,9 +39610,6 @@ Close the game first. Edit one checkpoint at a time; the game reads Checkpoints\
 Close the game first. Item counts go up to 20; key items are single items. Techs, titles, recipes and the Collector's Book are not shown.
 = 请先关闭游戏。物品数量最多 20；关键物品为单件。科技、称号、配方和收藏家手册不显示。
 
-Close the game first. Level and experience are separate numbers in the save: change them together. Skills that a hero already has can change level; heroes 'not hired' are the unused pool.
-= 请先关闭游戏。等级和经验是存档中各自独立的数字：请一起更改。英雄已有的技能可以改变等级；“未雇佣”的英雄是未使用的备选池。
-
 Close the game first. Life counts quarters: 4 is one cell (the game's most is 15 cells, 60). The load menu's copy of life and energy is written again for you.
 = 请先关闭游戏。生命以四分之一计：4 为一格（游戏最多 15 格，即 60）。读取菜单中的生命和能量副本会自动为你重写。
 
@@ -39924,9 +40062,6 @@ autosave1.dat, manualsave0.dat, quicksave0.dat ... (the profile file next to the
 
 Raises common and uncommon resources to 200, rare ones to 35 and very rare ones to 15, the largest Resource Pouch capacities the Horizon wiki lists. Legendary resources, food, ammunition, outfits and key items are left alone.
 = 将普通和不常见资源提高到 200，稀有资源提高到 35，非常稀有资源提高到 15，这是 Horizon 维基列出的资源袋最大容量。传奇资源、食物、弹药、服装和关键物品保持不变。
-
-Game screen: money and pursuit bounty of a profile file (PC and PlayStation 2 layouts); the file's MD5 is made again on save
-= 游戏界面：配置文件的金钱和追捕悬赏（PC 和 PlayStation 2 格式）；保存时重新计算文件的 MD5。
 
 # src/app.rs and src/formats.rs (opening progress)
 Reading the file

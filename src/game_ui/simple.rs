@@ -1292,6 +1292,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     if s.name == "X4: Foundations" {
                         super::x4::max_skills(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
                     }
+                    if t.title == "Car upgrades" || t.title == "My Cars upgrades" {
+                        super::nfsmw::max_upgrades(ui, cx, t.title, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
+                    }
                     if lists_first && t.path == "/Camaraderie unlock" {
                         unlock_all_soldiers(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
                     }
@@ -1558,6 +1561,12 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.name == into_the_breach_ids::PROFILE {
         super::into_the_breach::profile(ui, cx);
+    }
+    if s.name == "Death Must Die" {
+        super::death_must_die::show(ui, cx);
+    }
+    if s.name == "Heroes of Might and Magic III" {
+        super::heroes3::show(ui, cx);
     }
     if s.name == "Hellpoint" {
         super::hellpoint::show(ui, cx);

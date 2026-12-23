@@ -53,7 +53,6 @@ pub(crate) fn story_guard(ui: &mut Ui, body: impl FnOnce(&mut Ui)) {
     ui.add_enabled_ui(ok, body);
 }
 
-/// The keys of the object at `p`, in order.
 /// A filterable list of an Infinity Engine save's global variables.
 pub(crate) fn panel_globals(ui: &mut Ui, cx: &mut GameCtx, names: &[String]) {
     panel(ui, &trf("Global variables ({0})", &[&names.len()]), |ui| story_guard(ui, |ui| {
