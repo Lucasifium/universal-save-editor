@@ -12568,8 +12568,8 @@ LBAL.save (the run in progress). The save is one JSON object per line; each node
 gameN.sav is a list of 1,000 values, one per line (stored as base64 text); the screen names the lines worked out by the Luna Nights save editor. Abilities and keys are owned when the value equals their line number (80 to 84, 90 to 94) and 0 when not.
 = gameN.sav는 한 줄에 하나씩 1,000개의 값으로 이루어진 목록입니다(base64 텍스트로 저장됨). 화면에는 Luna Nights 세이브 에디터가 알아낸 줄 이름이 표시됩니다. 능력과 열쇠는 값이 해당 줄 번호(80~84, 90~94)와 같으면 보유 중이고, 아니면 0입니다.
 
-r_profile<id>.json in the QuickSave folder. Stardust is the meta currency; the unlocked items live in r_items.json, which the game encrypts (not opened). Mastery and records are in the r_stats file.
-= QuickSave 폴더의 r_profile<id>.json. 스타더스트는 메타 화폐이며, 해금된 아이템은 게임이 암호화하는 r_items.json에 있습니다(열 수 없음). 숙련과 기록은 r_stats 파일에 있습니다.
+r_profile<id>.json in the QuickSave folder: Stardust, reveries and preferences. Mastery and records are in the r_stats file.
+= QuickSave 폴더의 r_profile<id>.json: 별가루, 몽상, 기본 설정. 숙련도와 기록은 r_stats 파일에 있습니다.
 
 r_stats<id>.json in the QuickSave folder: mastery and the record of every traveler.
 = QuickSave 폴더의 r_stats<id>.json: 모든 여행자의 숙련과 기록입니다.
@@ -14490,9 +14490,6 @@ Coins, player 2
 Cold
 = 추위
 
-Collectible counters (gold bricks, chips, tokens) count entries in the save, not their state, so they are in the Tree. Save slot files come with a BackupCopy file; edit both.
-= 수집품 카운터(골드 브릭, 칩, 토큰)는 상태가 아니라 세이브에 있는 항목 수를 세므로 트리에 있습니다. 세이브 슬롯 파일에는 BackupCopy 파일이 함께 있으니 둘 다 편집하세요.
-
 Collectibles
 = 수집품
 
@@ -14588,9 +14585,6 @@ Cop XP
 
 Coppers
 = 구리 동전
-
-Copy the first value to every wallet field
-= 첫 번째 값을 모든 지갑 필드에 복사
 
 Core Eject
 = Core Eject
@@ -18360,8 +18354,8 @@ Profile.dat next to CaveStory+.exe: up to three save slots. Equipment, items and
 Profile.dat of the freeware release: one save.
 = 프리웨어 버전의 Profile.dat: 세이브 하나.
 
-Profit Factor
-= Profit Factor
+Base Profit Factor
+= 기본 Profit Factor
 
 Profit quota
 = 수익 할당량
@@ -19985,9 +19979,6 @@ Studs
 Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
 = LEGO Star Wars (2005), The Complete Saga, Batman, Indiana Jones의 Studs입니다.
 
-Studs now: {1}. The game keeps the wallet in {0} places; the buttons write all of them.
-= 현재 Studs: {1}. 게임은 지갑을 {0}곳에 보관하며, 버튼은 모두에 기록합니다.
-
 Stuns
 = 기절
 
@@ -20936,9 +20927,6 @@ Wall:
 Wallet
 = 지갑
 
-Wallet fields
-= 지갑 필드
-
 Wanderers beaten
 = 이긴 방랑자
 
@@ -21245,8 +21233,8 @@ count
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt입니다(items.txt에는 상점 아이템이 들어 있습니다). 돈은 마르크 단위입니다. 욕구는 0(양호)에서 100(기절)까지이며, 배고픔, 갈증 등은 낮게 설정하는 것이 좋습니다.
 
-drgs.dat. Plain JSON; close the game before editing.
-= drgs.dat입니다. 일반 JSON이므로 편집하기 전에 게임을 종료하세요.
+The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
+= 게임은 슬롯마다 파일 네 개(drg_save_slot<n>_0 ~ _3)를 번갈아 씁니다. 가장 최신 파일을 편집하세요. 먼저 게임을 종료하세요.
 
 e.g. Smithing
 = 예: Smithing
@@ -36731,17 +36719,14 @@ Game screen: souls, coins, keys, health potions, the horsemen's powers, and the 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = 게임 화면: 소지 현금, 해외 계좌, 레벨, 악명 랭크와 포인트, 스킬 포인트, 사용하지 않은 퍽 포인트, 콘티넨탈 코인. 세이브의 XOR 암호화, 블록 체크섬, 최종 해시는 자동으로 처리됩니다
 
-Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file. The unlocked items are in an encrypted file that is not opened
-= 게임 화면: 프로필 파일의 별먼지, 사용한 별먼지, 완료한 몽상, 선호하는 여행자와 난이도, 통계 파일의 모든 여행자의 숙련 레벨, 숙련 포인트, 기록. 해금한 아이템은 열 수 없는 암호화된 파일에 있습니다
+Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file
+= 게임 화면: 프로필 파일의 별먼지, 사용한 별먼지, 완료한 몽상, 선호하는 여행자와 난이도, 통계 파일의 모든 여행자의 숙련 레벨, 숙련 포인트, 기록
 
 Game screen: stats, gold, EXP, items, phone and equipment (by name), and the route record (kills per area, Genocide and Pacifist flags, boss outcomes); every line of the file can be edited.
 = 게임 화면: 스탯, 골드, EXP, 아이템, 휴대폰, 장비(이름 기준), 루트 기록(지역별 처치 수, 학살 및 평화주의 플래그, 보스 결과). 파일의 모든 줄을 편집할 수 있습니다.
 
 Game screen: strawberries, deaths and other totals, chapters unlocked, the assist options, and each chapter's cassette, completion, full clear and heart for the A, B and C sides
 = 게임 화면: 딸기, 사망 횟수 등의 합계, 해금한 챕터, 보조 옵션, A, B, C면 각 챕터의 카세트, 클리어, 풀 클리어, 하트
-
-Game screen: studs (every wallet field written together) and play time; the encryption is handled for you and everything else is in the Tree.
-= 게임 화면: 스터드(모든 지갑 필드를 함께 기록)와 플레이 시간. 암호화는 자동으로 처리되며 그 외 모든 것은 트리에 있습니다.
 
 Game screen: supplies, flowers, Ghost Flowers, bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides with a Max crafting materials button, and technique points to spend; the legend earned on Tsushima and Iki Island is shown
 = 게임 화면: 보급품, 꽃, 고스트 플라워, 대나무, 주목, 밀랍나무, 철, 강철, 금, 리넨, 가죽, 비단, 포식자 가죽(제작 재료 최대로 버튼 포함), 사용할 기술 포인트. 쓰시마와 이키 섬에서 얻은 전설이 표시됩니다
@@ -49323,9 +49308,6 @@ Mastery points: {0}
 {0}:{1} played
 = 플레이 시간 {0}:{1}
 
-{0} in this save
-= 이 세이브에 {0}개
-
 1 item
 = 아이템 1개
 
@@ -55307,3 +55289,305 @@ Chaingun rounds
 
 Shurikens
 = 수리검
+
+Air jump
+= 공중 점프
+
+Bond
+= 결합
+
+Campus
+= 캠퍼스
+
+Can jump attack
+= 점프 공격 가능
+
+Can spin attack
+= 회전 공격 가능
+
+Can throw the sword
+= 검 던지기 가능
+
+Cannon slag
+= 캐논 슬래그
+
+Chainsaw Blaster rounds
+= 전기톱 블래스터 탄약
+
+Christopher's items
+= 크리스토퍼의 아이템
+
+Crow skulls spent
+= 사용한 까마귀 해골
+
+Dark armor
+= 어둠의 방어구
+
+Dashes in the air
+= 공중 대시 횟수
+
+Heals left
+= 남은 회복 횟수
+
+Jumps in the air
+= 공중 점프 횟수
+
+Kudosh
+= Kudosh
+
+Lances
+= 랜스
+
+Left to pay
+= 남은 상환액
+
+Levels unlocked
+= 해금한 레벨
+
+Life restored by a heal
+= 회복 1회당 생명력
+
+Light bulbs
+= 전구
+
+Loaded rounds
+= 장전된 탄약
+
+Loans
+= 대출 목록
+
+Lollipops
+= 막대사탕
+
+Megabeam
+= 메가빔
+
+Most heals
+= 최대 회복 횟수
+
+Most life
+= 최대 생명력
+
+Nick tickets
+= 닉 티켓
+
+People on campus
+= 캠퍼스에 있는 사람
+
+Platinum medals
+= 플래티넘 메달
+
+Ranking mode
+= 랭킹 모드
+
+Recompile
+= 재컴파일
+
+Respawn
+= 부활
+
+Retcher cysts
+= 레처 낭포
+
+Roberto's items
+= 호베르투의 아이템
+
+Roberto's storage box
+= 호베르투의 보관함
+
+Slow time
+= 시간 감속
+
+Spin attack level
+= 회전 공격 레벨
+
+Spitter fangs
+= 스피터 송곳니
+
+Story mode
+= 스토리 모드
+
+Sword throw level
+= 검 던지기 레벨
+
+Weapons unlocked
+= 해금한 무기
+
+Zombie medals
+= 좀비 메달
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Money, loans, and every staff member's rank, experience, salary, energy and happiness. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud의 <number>.sav. 돈, 대출, 모든 직원의 직급, 경험치, 급여, 에너지, 행복. 먼저 게임을 종료하세요.
+
+Game screen: money, loans, and every staff member's rank, experience, salary, energy and happiness
+= 게임 화면: 돈, 대출, 모든 직원의 직급, 경험치, 급여, 에너지, 행복
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Money, loans, salaries, and the energy and happiness of everyone on campus. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud의 <number>.sav. 돈, 대출, 급여, 캠퍼스에 있는 모든 사람의 에너지와 행복. 먼저 게임을 종료하세요.
+
+Game screen: money, loans, salaries, and the energy and happiness of everyone on campus
+= 게임 화면: 돈, 대출, 급여, 캠퍼스에 있는 모든 사람의 에너지와 행복
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. The Kudosh you spend on new items. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud의 career.csav. 새 아이템에 쓰는 Kudosh. 먼저 게임을 종료하세요.
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. The Kudosh you spend on new items. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud의 career.csav. 새 아이템에 쓰는 Kudosh. 먼저 게임을 종료하세요.
+
+<map>.sav from <Steam>\steamapps\common\WRATH\kp1\data\profiles. Health, armor and the ammunition of every weapon. Close the game first.
+= <Steam>\steamapps\common\WRATH\kp1\data\profiles의 <map>.sav. 체력, 방어구와 모든 무기의 탄약. 먼저 게임을 종료하세요.
+
+Game screen: health, armor and the ammunition of every weapon
+= 게임 화면: 체력, 방어구와 모든 무기의 탄약
+
+Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, abilities, weapons, and jumps and dashes in the air. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Phigames\Recompile의 Recompile.sav. 비트, 능력, 무기, 공중 점프와 대시 횟수. 먼저 게임을 종료하세요.
+
+Game screen: bits, abilities, weapons, and jumps and dashes in the air
+= 게임 화면: 비트, 능력, 무기, 공중 점프와 대시 횟수
+
+slot1.sav from %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Money, life, stamina and heals. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates의 slot1.sav. 돈, 생명력, 스태미나, 회복 횟수. 먼저 게임을 종료하세요.
+
+Game screen: money, life, stamina and heals
+= 게임 화면: 돈, 생명력, 스태미나, 회복 횟수
+
+PlayerSlot<n>.sav from %LOCALAPPDATA%\Storybook\Saved\SaveGames. Light bulbs, moves and sword upgrades. Close the game first.
+= %LOCALAPPDATA%\Storybook\Saved\SaveGames의 PlayerSlot<n>.sav. 전구, 동작, 검 강화. 먼저 게임을 종료하세요.
+
+Game screen: light bulbs, moves and sword upgrades
+= 게임 화면: 전구, 동작, 검 강화
+
+lollipop.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode. Close the game first.
+= %LOCALAPPDATA%\<game>\Saved\SaveGames의 lollipop.sav. 메달, 체력, 막대사탕, 전기톱 블래스터 탄약, 닉 티켓(스토리 모드와 랭킹 모드). 먼저 게임을 종료하세요.
+
+Game screen: medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode
+= 게임 화면: 메달, 체력, 막대사탕, 전기톱 블래스터 탄약, 닉 티켓(스토리 모드와 랭킹 모드)
+
+GameSave.sav from %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. The crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked. Close the game first.
+= %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames의 GameSave.sav. 사용한 까마귀 해골(줄이면 다시 쓸 수 있음), 해금한 무기와 레벨. 먼저 게임을 종료하세요.
+
+Game screen: the crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked
+= 게임 화면: 사용한 까마귀 해골(줄이면 다시 쓸 수 있음), 해금한 무기와 레벨
+
+FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box. Close the game first.
+= %LOCALAPPDATA%\Fobia\Saved\SaveGames의 FobiaSave<n>.sav. 체력, 강화 포인트, 장전된 탄약, 소지하거나 보관함에 둔 아이템의 개수. 먼저 게임을 종료하세요.
+
+Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
+= 게임 화면: 체력, 강화 포인트, 장전된 탄약, 소지하거나 보관함에 둔 아이템의 개수
+
+# Starfield
+A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.
+= Starfield .sfs 세이브: 크레딧, 디지픽과 소지한 자원, 탄약, 치료제, 음식 및 기타 아이템. 자원, 탄약, 치료제, 음식을 추가할 수 있습니다.
+
+How many of each item the character carries. Weapons, apparel, books, keys, quest items and items from mods are shown but can't be changed.
+= 캐릭터가 가진 각 아이템의 수입니다. 무기, 의류, 책, 열쇠, 퀘스트 아이템, 모드 아이템은 표시되지만 변경할 수 없습니다.
+
+Digipicks
+= 디지픽
+
+Game screen: credits, digipicks and the count of every carried resource, ammo, aid, food and junk item by name. Resources, ammo, aid and food can be added
+= 게임 화면: 크레딧, 디지픽, 소지한 자원, 탄약, 치료제, 음식, 잡동사니의 이름별 수량. 자원, 탄약, 치료제, 음식을 추가할 수 있습니다
+
+# Monster Hunter Stories 3
+Monsties
+= 동료몬
+
+Growth items
+= 성장 아이템
+
+Bronze Points
+= 브론즈 포인트
+
+Silver Points
+= 실버 포인트
+
+Gold Points
+= 골드 포인트
+
+data001Slot.bin from Steam\\userdata\\<account>\\2852190\\remote\\win64_save (opened with your Steam account and encrypted again on save). The rider's experience, trade points, items, and every Monstie's experience and friendship. Close the game first.
+= Steam\\userdata\\<account>\\2852190\\remote\\win64_save의 data001Slot.bin(Steam 계정으로 열고 저장할 때 다시 암호화합니다). 라이더의 경험치, 교환 포인트, 아이템, 모든 동료몬의 경험치와 우정도. 먼저 게임을 종료하세요.
+
+Raises every material to 999, the most the game stores. Recipes, trade goods and story items are left alone.
+= 모든 소재를 게임이 저장하는 최대치인 999로 올립니다. 레시피, 교환품, 스토리 아이템은 그대로 둡니다.
+
+Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
+= 게임 화면: 라이더의 경험치, 브론즈·실버·골드 포인트, 이름별 전투 아이템, 소재, 교환품, 모든 동료몬의 경험치와 우정도
+
+MEOW Coupons
+= MEOW 쿠폰
+
+Island box
+= 섬 상자
+
+Dressers
+= 옷장
+
+Secret storage
+= 비밀 창고
+
+garden.dat, or garden_plus.dat after the Welcome amiibo update. Each resident's Bells, medals and items, turnip prices and the villagers.
+= garden.dat, 또는 Welcome amiibo 업데이트 이후의 garden_plus.dat. 각 플레이어의 벨, 메달, 아이템과 무 가격, 동물 주민.
+
+Close the game first. Wrapped presents and event items are shown but not changed.
+= 먼저 게임을 종료하세요. 포장된 선물과 이벤트 아이템은 표시만 되고 바꿀 수 없습니다.
+
+Game screen: each resident's Bells, medals, MEOW Coupons, pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers
+= 게임 화면: 각 플레이어의 벨, 메달, MEOW 쿠폰, 주머니, 섬 상자, 옷장, 비밀 창고, 무 가격, 특산 과일, 동물 주민
+
+Poké Coupons
+= 포켓쿠폰
+
+Heart gauge
+= 마음 게이지
+
+Scents
+= 향수
+
+Battle CDs
+= 배틀 CD
+
+Shadow move
+= 다크 기술
+
+IVs
+= 개체값
+
+EVs
+= 노력치
+
+Move 1
+= 기술 1
+
+Move 2
+= 기술 2
+
+Move 3
+= 기술 3
+
+Move 4
+= 기술 4
+
+{0}: this pocket has room for {1} different items
+= {0}: 이 주머니에는 서로 다른 도구를 {1}개까지 넣을 수 있습니다
+
+{0}: all EVs together can be at most 510
+= {0}: 노력치 합계는 최대 510입니다
+
+A .gci file from Dolphin or a memory card. Money, the bag and every Pokémon in the party and the PC, from the newest save in the file.
+= Dolphin이나 메모리 카드의 .gci 파일. 돈, 가방, 지닌 포켓몬과 PC의 모든 포켓몬을 파일의 최신 세이브에서 보여 줍니다.
+
+A .gci file from Dolphin or a memory card. Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file.
+= Dolphin이나 메모리 카드의 .gci 파일. 돈, 가방, 배틀 CD, 지닌 포켓몬과 PC의 모든 포켓몬을 파일의 최신 세이브에서 보여 줍니다.
+
+Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge
+= 게임 화면: 돈, 포켓쿠폰, 가방, 지닌 포켓몬과 PC의 모든 포켓몬: 레벨, 기술, 지닌 도구, 친밀도, 개체값, 노력치, 다크 포켓몬의 마음 게이지
+
+Pokémon
+= 포켓몬
+
+WayneTech Chips
+= 웨인테크 칩
+
+Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
+= 게임 화면: 스터드, 웨인테크 칩, 플레이 시간. 암호화는 자동으로 처리되며 나머지는 모두 트리에 있습니다.

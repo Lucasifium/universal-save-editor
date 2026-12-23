@@ -115,7 +115,11 @@ impl Backend for Limited {
         self.inner.normalize(leaf, v)
     }
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        if self.leaves.contains(&leaf) && !v.as_i64().is_some_and(|n| (self.lo..=self.hi).contains(&n)) {
+        let within = match v.as_i64() {
+            Some(n) => (self.lo..=self.hi).contains(&n),
+            None => v.as_f64().is_some_and(|n| (self.lo as f64..=self.hi as f64).contains(&n)),
+        };
+        if self.leaves.contains(&leaf) && !within {
             return Err(format!("Must be between {} and {}", self.lo, self.hi));
         }
         self.inner.check(leaf, v)

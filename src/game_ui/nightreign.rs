@@ -109,7 +109,7 @@ pub fn relics(ui: &mut Ui, cx: &mut GameCtx) {
         };
         let p = format!("{base}/{n}");
         let r = &list[n];
-        egui::Frame::none().fill(inset_fill(ui, accent)).rounding(8.0).inner_margin(10.0).show(ui, |ui| {
+        egui::Frame::none().fill(inset_fill(ui, accent)).inner_margin(10.0).show(ui, |ui| {
             ui.set_width(ui.available_width());
             ui.horizontal(|ui| {
                 ui.label(RichText::new(text(r, "Relic")).strong());
@@ -247,7 +247,7 @@ pub fn vessels(ui: &mut Ui, cx: &mut GameCtx) {
         };
         let p = format!("{base}/{n}");
         let v = &list[n];
-        egui::Frame::none().fill(inset_fill(ui, accent)).rounding(8.0).inner_margin(10.0).show(ui, |ui| {
+        egui::Frame::none().fill(inset_fill(ui, accent)).inner_margin(10.0).show(ui, |ui| {
             ui.set_width(ui.available_width());
             ui.horizontal(|ui| {
                 ui.label(RichText::new(text(v, "Vessel")).strong());

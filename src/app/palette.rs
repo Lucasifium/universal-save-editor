@@ -405,9 +405,9 @@ fn row(ui: &mut egui::Ui, h: &Hit, picked: bool) -> egui::Response {
     let (rect, resp) = ui.allocate_exact_size(egui::vec2(w, ROW_H), if h.enabled { Sense::click() } else { Sense::hover() });
     let v = ui.visuals();
     if picked {
-        ui.painter().rect_filled(rect, 4.0, v.selection.bg_fill);
+        ui.painter().rect_filled(rect, 0.0, v.selection.bg_fill);
     } else if h.enabled && resp.hovered() {
-        ui.painter().rect_filled(rect, 4.0, v.widgets.hovered.weak_bg_fill);
+        ui.painter().rect_filled(rect, 0.0, v.widgets.hovered.weak_bg_fill);
     }
     let (strong, weak) = if !h.enabled {
         (v.weak_text_color(), v.weak_text_color())

@@ -1070,7 +1070,7 @@ pub(super) const DRGS: Spec = Spec {
     accent: (232, 150, 24),
     kind: None,
     markers: &["/Credits", "/ClassRanks", "/MetaStatUpgrades"],
-    subtitle: "drgs.dat. Plain JSON; close the game before editing.",
+    subtitle: "The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.",
     tiles: &[("Credits", "/Credits"), ("Player rank", "/PlayerRank")],
     sections: &[
         Section {
@@ -1341,7 +1341,7 @@ pub(super) const ROGUE_TRADER: Spec = Spec {
     kind: None,
     markers: &["/player/Scrap/m_Value", "/player/ProfitFactor", "/party"],
     subtitle: "",
-    tiles: &[("Scrap", "/player/Scrap/m_Value"), ("Profit Factor", "/player/ProfitFactor/InitialValue"), ("Navigator's insight", "/player/WarpTravelState/NavigatorResource")],
+    tiles: &[("Scrap", "/player/Scrap/m_Value"), ("Base Profit Factor", "/player/ProfitFactor/InitialValue"), ("Navigator's insight", "/player/WarpTravelState/NavigatorResource")],
     sections: &[Section {
         title: "Difficulty",
         rows: &[
@@ -1859,8 +1859,8 @@ pub(super) const CAVE_STORY_PLUS: Spec = Spec {
     name: "Cave Story+",
     tab: "Quote",
     accent: (200, 60, 50),
-    kind: Some(crate::fmt::cave_story::KIND),
-    markers: &["/Slot 1/Health"],
+    kind: Some(crate::fmt::cave_story::PLUS_KIND),
+    markers: &[],
     subtitle: "Profile.dat next to CaveStory+.exe: up to three save slots. Equipment, items and the stage are shown for reference.",
     tiles: &[],
     sections: &[],

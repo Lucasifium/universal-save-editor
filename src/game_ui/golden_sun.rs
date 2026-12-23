@@ -127,7 +127,7 @@ fn member(ui: &mut Ui, cx: &mut GameCtx, p: &str, key: &str) {
     });
     ui.add_space(4.0);
     columns(ui, 330.0, 2, |ui, c| {
-        egui::Frame::none().fill(inset_fill(ui, color)).rounding(10.0).inner_margin(10.0).show(ui, |ui| {
+        egui::Frame::none().fill(inset_fill(ui, color)).inner_margin(10.0).show(ui, |ui| {
             ui.set_width(ui.available_width());
             if c == 0 {
                 ui.label(RichText::new(tr("HP and PP")).strong());
@@ -200,7 +200,7 @@ fn djinn_grid(ui: &mut Ui, cx: &mut GameCtx, party_p: &str, party: &[String], pe
     columns(ui, 250.0, 4, |ui, e| {
         let color = ELEMENT_COLORS[e];
         let el = ELEMENTS[e];
-        egui::Frame::none().fill(inset_fill(ui, color)).rounding(8.0).inner_margin(8.0).show(ui, |ui| {
+        egui::Frame::none().fill(inset_fill(ui, color)).inner_margin(8.0).show(ui, |ui| {
             ui.set_width(ui.available_width());
             let owned = (0..per).filter(|&bit| djinn_holder(cx, party_p, party, el, &djinn_name(e, bit)).is_some()).count();
             ui.label(RichText::new(format!("{el}  {owned} / {per}")).strong().color(crate::theme::fg(ui, color))); // i18n-ok
@@ -216,7 +216,7 @@ fn djinn_grid(ui: &mut Ui, cx: &mut GameCtx, party_p: &str, party: &[String], pe
                         Some(_) => (color.gamma_multiply(0.45), Color32::WHITE),
                         None => (ui.visuals().extreme_bg_color, ui.visuals().weak_text_color()),
                     };
-                    egui::Frame::none().fill(fill).rounding(10.0).inner_margin(egui::Margin::symmetric(8.0, 2.0)).show(ui, |ui| {
+                    egui::Frame::none().fill(fill).inner_margin(egui::Margin::symmetric(8.0, 2.0)).show(ui, |ui| {
                         ui.label(RichText::new(&dn).size(crate::theme::size::CAPTION).color(text));
                     });
                     let shown = match holder {
